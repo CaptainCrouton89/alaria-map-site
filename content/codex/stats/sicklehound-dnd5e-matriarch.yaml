@@ -1,0 +1,33 @@
+id: sicklehound-dnd5e-matriarch
+system: dnd5e
+variant: matriarch
+label: "Sicklehound Matriarch"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 60
+  hitDice: "8d10 + 16"
+  speed: { walk: 50 }
+abilities: { str: 16, dex: 16, con: 15, int: 4, wis: 14, cha: 11 }
+skills: { perception: 4, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Pack Tactics"
+    text: "The matriarch has advantage on an attack roll against a creature if at least one of her packmates is within 5 feet of the creature and the packmate isn't incapacitated."
+  - name: "Keen Hearing and Smell"
+    text: "The matriarch has advantage on Wisdom (Perception) checks that rely on hearing or smell. She can follow the scent of a wounded creature across open grass for a full day and night."
+  - name: "Running Down"
+    text: "If the matriarch moves at least 20 feet straight toward a creature and then hits it with a bite on the same turn, the target takes an extra 5 (2d4) piercing damage. If the target is a Large or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+actions:
+  - name: "Multiattack"
+    text: "The matriarch makes two attacks: one with her bite and one with her sickle-claw."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage."
+  - name: "Sickle-Claw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) slashing damage. The dewclaw opens a hamstring: the target's speed is reduced by 10 feet until the end of its next turn."
+bonusActions:
+  - name: "Coursing Cry (Recharge 5–6)"
+    text: "The matriarch looses a rising, carrying bay. Each sicklehound packmate within 60 feet of her that can hear her can immediately move up to its speed as a reaction, without provoking opportunity attacks. Until the start of the matriarch's next turn, those packmates have advantage on attack rolls against one creature the matriarch chooses that she can see."

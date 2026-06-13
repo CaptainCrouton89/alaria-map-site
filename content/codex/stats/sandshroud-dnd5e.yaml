@@ -1,0 +1,34 @@
+id: sandshroud-dnd5e
+system: dnd5e
+variant: standard
+label: "Sandshroud"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 85
+  hitDice: "10d10 + 30"
+  speed: { walk: 20, burrow: 40 }
+abilities: { str: 18, dex: 14, con: 16, int: 2, wis: 13, cha: 5 }
+saves: { dex: 4 }
+skills: { perception: 3, stealth: 6 }
+conditionImmunities:
+  - "blinded"
+senses: { blindsight: 30, tremorsense: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Sand Swimmer"
+    text: "The sandshroud can burrow through nonmagical sand and loose earth without disturbing the surface it moves under, and it leaves no tunnel behind. While submerged just beneath the surface it is heavily obscured, and it can hold there indefinitely without surfacing."
+  - name: "Massed Tremorsense"
+    text: "The sandshroud's tremorsense reads weight moving in concert, not a single tread. It can pinpoint the location of a creature on the ground only if that creature is Large or larger, or is within 10 feet of another creature that is also on the ground. A lone Medium-or-smaller creature that keeps no companion close is, to the sandshroud, silent — and a creature that is not in contact with the ground is undetectable to it."
+  - name: "Sudden Surge"
+    text: "The sandshroud deals an extra 9 (2d8) damage when it hits a creature that has not yet taken a turn in the combat."
+actions:
+  - name: "Smother"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage. If the target is Large or smaller it is grappled (escape DC 14) and restrained until the grapple ends. The sandshroud can grapple only one creature this way at a time, and can't make Smother attacks against other targets while it has a creature grappled."
+  - name: "Drag Under (Recharge 5–6)"
+    text: "The sandshroud sinks, pulling a creature it has grappled down beneath the sand with it. The buried creature is blinded and restrained, has total cover, can't breathe, and takes 14 (4d6) bludgeoning damage from the packed sand at the start of each of its turns. It can free itself by using its action to make a DC 14 Strength check, surfacing on a success. The sandshroud has total cover while buried."
+bonusActions:
+  - name: "Submerge"
+    text: "The sandshroud burrows up to half its burrow speed. If it ends this movement with no creature able to see it, it is hidden."

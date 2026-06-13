@@ -1,0 +1,45 @@
+id: creature-lodebound-dnd5e
+system: dnd5e
+variant: standard
+label: "Lodebound"
+subtitle: "Medium elemental (earth-bound), unaligned"
+defense:
+  ac: 16
+  acSource: "stone-fused body"
+  hp: 119
+  hitDice: "14d8 + 56"
+  speed: { walk: 25, burrow: 10 }
+abilities: { str: 19, dex: 7, con: 18, int: 6, wis: 10, cha: 8 }
+saves: { str: 6, con: 6 }
+skills: { athletics: 6, perception: 2 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "unconscious"
+senses: { darkvision: 60, tremorsense: 30, passivePerception: 12 }
+languages: ["understands Dwarvish but can't speak"]
+cr: 4
+traits:
+  - name: "Unquiet Remnant"
+    text: "The lodebound reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that would restore it to life or lay it to rest simply fail; the earth fused into its threads cannot be called back by those means. It can only be laid to rest by draining the lodged Golus into an open earth seam (see its lore)."
+  - name: "Earth Glide"
+    text: "The lodebound can burrow through nonmagical earth and stone. While doing so it doesn't disturb the material it moves through, though it moves slowly and leaves the gallery floor sagging behind it."
+  - name: "Set Weight"
+    text: "The lodebound has advantage on saving throws and ability checks made to resist being moved against its will, knocked prone, or grappled, and a creature attempting to move, lift, or shove it treats it as one size larger. The ground leans toward it: difficult terrain it stands in costs no extra movement for the lodebound, but loose objects within 5 feet of it tend to slide its way."
+  - name: "Set Stone"
+    text: "When the lodebound drops to 0 hit points and is not first drained at an earth seam, the Golus fused in it sinks into the ground where the body fell and sets as an immovable dead weight — a stone or slab that no force shifts and that grows heavier and more sunken over years, ruining the ground around it. The weight is harmless to touch but cannot be removed except by an earthshaper draining it back into a seam."
+  - name: "Stone Camouflage"
+    text: "The lodebound has advantage on Dexterity (Stealth) checks made to hide in rocky or underground terrain, where its stone-crusted body reads as part of the rock until it moves."
+actions:
+  - name: "Multiattack"
+    text: "The lodebound makes two Slam attacks."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage as a stone-laden fist lands with far more weight than its size should carry."
+  - name: "Crushing Blow (Recharge 5–6)"
+    text: "The lodebound brings its full set weight down on one target it can reach. *Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 20 (3d10 + 4) bludgeoning damage, and the target must succeed on a DC 14 Strength saving throw or be knocked prone and have its speed reduced to 0 until the end of its next turn, pinned by the sudden weight."

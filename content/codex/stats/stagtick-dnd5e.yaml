@@ -1,0 +1,28 @@
+id: stagtick-dnd5e
+system: dnd5e
+variant: standard
+label: "Stagtick"
+subtitle: "Tiny plant, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 17
+  hitDice: "5d4 + 5"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 6, dex: 16, con: 12, int: 1, wis: 12, cha: 4 }
+saves: { dex: 5 }
+skills: { stealth: 5, perception: 3 }
+senses: { blindsight: 10, darkvision: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Leap"
+    text: "A Stagtick can long-jump up to 20 feet from a standstill, launching from undergrowth onto a passing host. It does not provoke opportunity attacks when it leaps."
+  - name: "Quickening Seed"
+    text: "A Stagtick is a seed that learned to ride. A creature that dies while a Stagtick is attached to it sprouts a single Wildwood sapling from the wound over the following days, and the next clutch of ticks comes off that sapling — the only way they spread. Pulling a tick before death, or burning the body after, breaks the cycle."
+actions:
+  - name: "Latch"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 5 (1d4 + 3) piercing damage, and the Stagtick attaches. At the start of each of its turns while attached, it drains 2 (1d4) hit points from the host, and the host's hit point maximum is reduced by that amount until it finishes a long rest. The tick detaches when the host or the tick drops, or as a bonus action."
+bonusActions:
+  - name: "Spring Free"
+    text: "The Stagtick detaches and moves up to half its speed without provoking opportunity attacks, ready to leap to a fresh host."

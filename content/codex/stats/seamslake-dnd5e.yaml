@@ -1,0 +1,36 @@
+id: seamslake-dnd5e
+system: dnd5e
+variant: standard
+label: "Seamslake"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 8
+  hp: 45
+  hitDice: "6d10 + 12"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 15, dex: 6, con: 14, int: 2, wis: 6, cha: 2 }
+skills: { stealth: 0 }
+damageImmunities:
+  - "acid"
+damageResistances:
+  - "cold, fire"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, tremorsense: 30, passivePerception: 8 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Amorphous"
+    text: "The seamslake can move through a space as narrow as 1 inch wide without squeezing, flowing into hairline cracks and bedding planes in the stone."
+  - name: "Seam-Lurker"
+    text: "While it lies motionless against rock, the seamslake is indistinguishable from a wet mineral vein or a damp seam weeping out of the stone. A creature must succeed on a DC 15 Intelligence (Investigation) check to tell it from the wall before it moves."
+  - name: "Slow Corrosion"
+    text: "A creature that touches the seamslake or hits it with a melee attack while within 5 feet takes 4 (1d8) acid damage. Nonmagical metal or stone that stays in contact with it for a full turn is etched and pitted; a weapon that strikes it takes a permanent −1 penalty to damage, stacking, and is destroyed at −5."
+actions:
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) bludgeoning damage plus 7 (2d6) acid damage. If the target is Medium or smaller it is grappled (escape DC 12) and dragged half a foot into the nearest seam; until the grapple ends it is restrained and takes 7 (2d6) acid damage at the start of each of the seamslake's turns."

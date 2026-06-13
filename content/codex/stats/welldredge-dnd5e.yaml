@@ -1,0 +1,43 @@
+id: welldredge-dnd5e
+system: dnd5e
+variant: standard
+label: "Welldredge"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 20, burrow: 10 }
+abilities: { str: 14, dex: 14, con: 16, int: 5, wis: 13, cha: 6 }
+saves: { con: 6 }
+skills: { perception: 4 }
+damageVulnerabilities:
+  - "thunder"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+senses: { darkvision: 60, tremorsense: 30, passivePerception: 14 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Desert Residue"
+    text: "The welldredge is neither undead nor a constructed thing — it is a dead domain congealed out of the ground. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that mend or command constructs likewise fail. There is no restless self in it to lay to rest and no road it is trying to take."
+  - name: "Salt-Glass Shell"
+    text: "The welldredge's salt-and-bone crust is hard but brittle. Its resistance to nonmagical weapon damage comes from this shell, which a thunderous blow shatters outright — hence its vulnerability to thunder damage."
+  - name: "Drawn to the Dry Column"
+    text: "The welldredge lairs at the bottoms of dry wells, abandoned shafts, and cracked-open tombs, and orients unerringly toward such empty dry columns and toward the warmth and moisture of living creatures."
+actions:
+  - name: "Multiattack"
+    text: "The welldredge makes two Brine Spit attacks, or two Salt Slam attacks."
+  - name: "Brine Spit"
+    text: "*Ranged Weapon Attack:* +6 to hit, range 60/120 ft., one target. *Hit:* 12 (2d8 + 3) necrotic damage as the caustic brine pulls the water from flesh, and the target can't regain hit points until the start of the welldredge's next turn."
+  - name: "Salt Slam"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) bludgeoning damage."
+  - name: "Grave-Dust Plume (Recharge 5–6)"
+    text: "The welldredge heaves out a stinging cloud of salt and grave-dust in a 30-foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 22 (5d8) necrotic damage and being blinded until the end of its next turn on a failed save, or half as much damage and no blindness on a successful one."

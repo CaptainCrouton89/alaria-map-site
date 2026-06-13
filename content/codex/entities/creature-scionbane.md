@@ -1,0 +1,66 @@
+---
+id: "creature-scionbane"
+name: "Scionbane"
+entityType: creature
+blurb: "A Golden-Age war-beast made to end enemy houses — it hunts the heir, kills the line, and swallows the inheritance whole."
+tags: ["creature", "daemon-spawned", "god-war", "war-beast"]
+weight: major
+atmosphere: ancient
+role: brute
+statblocks:
+  - { id: scionbane-dnd5e-standard, system: dnd5e, label: "Standard", cr: 10 }
+relations:
+  - { rel: origin,  kind: createdBy,      target: "daemon-borraath", note: "made by the patrimony-god as a weapon turned against rival lineages — built to end a house by killing its heir" }
+  - { rel: history, kind: participatedIn, target: "era-god-war-and-long-winter", note: "loosed in the God War's campaign to break rival daemons' hereditary anchor-vessel orders faster than they could be replaced" }
+review:
+  aiWritten: false
+  action: keep
+---
+A scionbane is a war-beast made to kill not a person but a line. It is a Golden-Age weapon, one of the oldest things still walking, forged some seventy-five thousand years ago in the God War out of the one cruelty its maker understood best. Borráath was the small patient god of the seat at the table held in turn, of fatherhood and the register and the name handed down — and when the daemons turned on one another for the last of their worshippers, he made his domain into a blade. A house is a chain of inheritors. Break the chain and the house is gone, not defeated but ended, with no one left to sit the seat. The scionbane is that arithmetic given hooves and a low heavy head: a thing that hunts the heir, kills the inheritor, and walks on to the next of the line until the line is finished.
+
+### What it was for
+
+The God War's first and most deliberate campaign was not fought over land. Every faction understood at once that a rival god could be reached by killing the anchor-vessel priests who seated it on the world, and those binders took thirty to forty years to train and could not be replaced in the middle of a war. So the orders were hunted, and the surest way to end an order for good was not to kill its masters but to kill everyone who could inherit the rite from them — the trained, the half-trained, the children marked to be trained next. Borráath built the scionbane for exactly that work. It was made to read a hereditary order the way its maker read a family register, to find the next name down the line and the next after that, and to go on killing down the page until there was no one left to seat the god the order had held. It did not break the enemy. It disinherited him.
+
+The beast outlived the war and the reason for it. Borráath himself died in the same Winter that ended the war, on his own slow timetable, when sons stopped outliving fathers and the patient generations his worship required went uncompleted — so the thing he made to end lineages was, in the end, unfathered like everything else. No new scionbane has been forged since. The few that survive are the original war-stock, ranging the ruins of the houses they emptied, and they have never stopped doing the one thing they were made to do. A scionbane with no war to fight still hunts an heir. It will fix on any unbroken line of inheritance it can sense — a holding passed eldest to eldest, a craft-secret kept in one family, a child who is the last of a name — and it will start down the page.
+
+### How it hunts
+
+A scionbane runs an heir to ground the way a hound runs blood, except that what it scents is not a body but a succession. Give it a trail and it does not lose one: not across water, not through a crowd, not down a cold decade. It will pass over a hundred people to reach the one who is the living continuation of the line it has fixed on, and it is patient in the way only a made thing with nothing else to want can be patient. When it reaches the heir it is a brute and nothing subtle — a half-ton of low fast muscle behind a goring head, made to go through a household guard and a barred door and whatever the heir's people put between it and the work. It kills the inheritor and then it casts for the next name, a cousin, a hidden child, a claim someone thought was secret, and it sets off again. A family that knows what is hunting them learns the terrible shape of the only defense: the line has to scatter and hide and stop being a line, stop holding the seat and keeping the register and being findable as a succession, because the succession is the scent.
+
+It is no daemon and no risen dead, whatever its age suggests. It carries no spirit a working could send anywhere, and it does not breed — there is no second generation of scionbanes and never was, only the war-stock running down. A spirit-speaker gets nothing from it. Turning the dead does nothing to it. It is a weapon that has outlasted the hand and the war and the god, still cutting.
+
+### What it carries
+
+Borráath built the scionbane to end a line and to prove the line ended, and the proof is inside it. The beast swallows the inheritance-token of each house it finishes — the signet pressed into a thousand contracts, the name-bead a child wore, a leaf torn from the family register — the small object that said this house continues. Over an age these fuse behind its breastbone into a hard concretion the salvagers call the house-stone: a fist of resin-dark matter with the swallowed tokens caught in it like seeds in amber, one war-beast's whole tally of emptied Golden-Age houses pressed into a single ugly relic. Cut a dead scionbane open and the house-stone is the prize, and it is the thing that turns a kill into a campaign of its own. There are people who very much want it.
+
+A house-stone is the only surviving register of dozens of lineages that the God War wiped out of every other record, and there are factions for whom that is the point. Genealogists and the daemon-revival cults read the swallowed tokens as the last physical anchor of names long forgotten, and some of them believe — wrongly, but expensively — that a name held in a house-stone can be spoken back into Celestia and a dead line, or even a dead Golden-Age god, called partway home along it. The names in the stone are truly gone; their spirits ended when the last mind that held them died, and no token brings a finished forgetting back. But a cult that does not accept that will pay for the stone in blood, and a house that lost its founding line to a scionbane an age ago will pay more for the one object that proves what it was. Whoever butchers the beast is holding a relic that several dangerous parties already want, and is about to have to decide whose dead get disturbed.
+
+### Hooks
+
+*The last of the name.* A minor noble house has hired quietly and desperately because something has killed the head of the family, then the uncle, then a cousin two valleys over who had no public connection to them at all, and they have finally understood that the deaths are not a feud but a sweep — a scionbane has fixed on their line and is working down it. The youngest, a child, is the last clean name. Saving the child means either killing a Golden-Age war-beast or convincing a family of their rank to cease to be a family.
+
+*The stone-buyers.* Two parties are racing for a scionbane that a rockslide has trapped, injured and findable, in a high ravine: a genealogist's guild that wants the house-stone read, and a daemon-revival cult that believes the stone holds a road back for a god the Winter ate. Both need the beast killed and cut open, neither trusts the other to be the one holding the knife, and the beast is not as trapped as the ravine looks.
+
+*The heir who does not know.* A scionbane has come down out of the ruins and into a working town, and it is not attacking anyone — it is following one person, a tradesman who has no idea he is the buried last of a line someone erased an age ago, who the beast can smell is the continuation of a succession he never knew he carried. It will reach him eventually. The question of why his family was being hunted in the first place, and by whom, is a worse one than the beast.
+
+<!-- author-notes -->
+GM answers:
+
+SLOT — daemon war-beast: CR 10, role BRUTE, MAJOR weight, multi-section depth, EMPTY daemon-spawned niche. Made by a Golden-Age daemon for the God War (~75,000 ya — computed, not guessed: era-god-war-and-long-winter.md dates the God War to ~75,000 ya; now = 3376 SD; "some seventy-five thousand years ago" matches welldredge's correct usage and avoids the murrain-hound's stale-figure error). Carries the batch's ONE death-residue, which it EARNS per the wave steer ("a daemon-made beast that leaves something a cult wants is the one case it earns"): the house-stone.
+
+DAEMON-AS-MAKER (createdBy daemon-borraath), NOT lineage — and the lineage-defer gate is actively respected. Borráath is a DEAD Golden-Age daemon of fatherhood/lineage/inheritance (daemon-borraath.md), died in the God War & Long Winter when "sons did not outlive fathers." I weaponize his DOMAIN (inheritance) without touching the deferred daemon-lineage MECHANIC: the scionbane targets the inheritance of OTHERS (it hunts heirs / ends houses) — a behavior, not a reproduction rule — and the beast itself explicitly DOES NOT BREED (war-stock only, none made since the maker died; "Made for the War" trait). No daemon parent→child teaching/loyalty economics; no daemon reproduction. A dead daemon as MAKER via createdBy is in-scope (murrain-hound/Ozravak precedent).
+
+CANON INTEGRATION (load-bearing, not floated) — ties directly to the God War's documented FIRST campaign (era-god-war-and-long-winter.md): factions hunted the anchor-vessel orders, who "took thirty to forty years to train and could not be replaced in the middle of a war," and Krathokh (daemon of the binding rite) thinned and died as the orders broke. The scionbane is built for exactly that campaign — kill not the masters but everyone who could INHERIT the rite, so the order can never reseat its god. This makes the participatedIn → era-god-war-and-long-winter edge load-bearing, not decorative. Borráath's own Winter-death (sons not outliving fathers) is used as the tragic frame: the lineage-ender was itself unfathered.
+
+RESIDUE-BY-EARN (the single residue of the five) — the house-stone: the fused inheritance-tokens of every house the beast ended, a concretion behind its breastbone, recovered by butchering a kill. It is a live GM lever and a faction magnet (genealogist guilds, daemon-revival cults, a house wanting proof of its erased founding line). CANON GUARDRAIL on the cult's belief: I assert the swallowed names are TRULY, PERMANENTLY GONE (their spirit-strands ended when the last holder died — world-systems-invariants three-strand model: the spirit lasts only while the name is remembered; a finished forgetting is irreversible). The cults believe a name can be spoken back into Celestia along the token and a dead line/god called home; the body states flatly that they are WRONG ("expensively"). This keeps the deferred daemon-RETURN/lineage mechanics untouched (no daemon is actually revived; the belief is a hook, the cosmology stays locked) while giving the residue its danger. Logged as the one place where in-text belief is deliberately false, answered here.
+
+RESOLUTION BEAT — NOT any of the four banned/tracked beats: it does not self-renew from the dead (i — also wave-banned), does not disgorge its catch on death (ii — the house-stone is a relic, not held living victims), is not a rescue-clock that recovers a taken victim (iii), and does not seed the next of its kind (iv — it explicitly does not breed). The "defense" (a line must scatter and stop being a line) is a fiction beat, not a banned resolution close.
+
+DEDUP — no existing scion/heir/line beast; "-bane" is not a reserved naming head and "Scionbane" avoids the "[Name] the [Adjective]" dragon-epithet and daemon-title patterns. Distinct from creature-stillhaul (also a daemon-domain instrument, but Tromaran's, a CR 6 water controller funded by a LIVING cult's reserve) — the scionbane is a one-off forged war-beast of a DEAD maker, self-perpetuating only as surviving stock, a CR 10 brute. Distinct from the murrain-hound (a disease-vector lineage that breeds true) — the scionbane does NOT breed.
+
+EDGES (two, one direction each; reverses compute): origin/createdBy → daemon-borraath (verified). history/participatedIn → era-god-war-and-long-winter (verified). Reverses NOT authored. No scholar attribution (hook NPCs unnamed).
+
+STATBLOCK — scionbane-dnd5e-standard, CR 10, brute. SRD analog: a Large gore-charging brute (reflavored heavy-charger chassis). Hand-checked: str22→+6, con18→+4, wis14→+2, PB +4 (CR10); F=+4·16=64 ✓, hp avg 16·5.5+64=152 ✓; str save +10 (6+4), con save +8 (4+4), wis save +6 (2+4); perception +6 (2+4), survival +6 (2+4), pp 16=10+6 ✓; Gore/Slam +10 (str6+PB4); Sundering Rush & prone-rider DC 18 = 8+PB4+str6 ✓. Heir-Scent (unerring line-tracking) is the signature lever; Reliquary Gut sets up the residue. Non-legendary by design (major brute, not a lair singleton). statlint --strict clean.
+
+NAME — "Scionbane" = scion (a young shoot / an heir of a house) + bane. grep-collision-checked clean; no reserved naming head; not a daemon-title or dragon-epithet pattern.

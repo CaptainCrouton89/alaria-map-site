@@ -1,0 +1,42 @@
+id: skelter-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Skelter"
+subtitle: "Huge elemental, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 126
+  hitDice: "12d12 + 48"
+  speed: { walk: 50 }
+abilities: { str: 19, dex: 16, con: 18, int: 5, wis: 11, cha: 6 }
+saves: { str: 7, con: 7 }
+skills: { perception: 3, stealth: 6 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "unconscious"
+senses: { tremorsense: 60, darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Sound-Roused"
+    text: "The skelter wakes and feeds on noise. While a loud sound — a shout, a horn, a thunderous spell, a hammer-fall — has been made within 120 feet of it during the last round, the skelter has advantage on attack rolls and its walk speed increases by 20 feet, and it always moves toward the loudest such sound. If no loud sound occurs within 120 feet of it for 1 minute, it loses cohesion and collapses into ordinary scree; it is destroyed."
+  - name: "False Talus"
+    text: "While the skelter takes no action and does not move, it is indistinguishable from a fan of loose scree. A creature must succeed on a DC 15 Wisdom (Perception) or Intelligence (Investigation) check to recognize it as anything but a slope."
+  - name: "Avalanche Form"
+    text: "The skelter can move through any space occupied by another creature; it is loose stone in motion, not a body. A creature whose space it enters takes no damage from the passage alone, but cannot treat the skelter as cover."
+actions:
+  - name: "Multiattack"
+    text: "The skelter makes two Scouring Rush attacks."
+  - name: "Scouring Rush"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 15 (2d10 + 4) bludgeoning damage. If the skelter moved at least 20 feet straight toward the target this turn, the target must succeed on a DC 15 Strength saving throw or be knocked prone and buried — restrained beneath shifting stone until it or another creature uses an action to dig it free."
+  - name: "Coursing Slide (Recharge 5–6)"
+    text: "The skelter pours downslope through everything in its path, moving up to its speed in a straight line without provoking opportunity attacks. Each creature in the line must make a DC 15 Dexterity saving throw, taking 22 (4d10) bludgeoning damage and being knocked prone on a failure, or half as much damage and not prone on a success."

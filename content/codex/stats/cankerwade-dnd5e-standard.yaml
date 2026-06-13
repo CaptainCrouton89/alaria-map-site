@@ -1,0 +1,40 @@
+id: cankerwade-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cankerwade"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 123
+  hitDice: "13d10 + 52"
+  speed: { walk: 30, swim: 30 }
+abilities: { str: 18, dex: 15, con: 18, int: 3, wis: 15, cha: 7 }
+saves: { con: 7, wis: 5 }
+skills: { perception: 5, stealth: 8 }
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "False Stillness"
+    text: "While the cankerwade remains motionless in marsh water, mud, or reeds, it is indistinguishable from a half-sunk snag. It can take the Hide action even while being observed in such cover, and a creature must succeed on a DC 18 Wisdom (Perception) check to recognize it as a living thing before it strikes."
+  - name: "Deadly Ambush"
+    text: "The cankerwade has advantage on attack rolls against any creature that has not yet taken a turn in combat. If it hits a surprised creature with its lance, that creature automatically fails its first saving throw against marrow-fever."
+  - name: "Toxin Glutton"
+    text: "The cankerwade is immune to poison and is not slowed, sickened, or killed by venom of any kind. By scent it can pinpoint the location of any creature within 1 mile that is poisoned or diseased, and it will track such a creature for days, waiting for it to founder."
+  - name: "Marrow-Fever"
+    text: "Filth packed into the cankerwade's lance carries a wasting rot. A creature that fails its saving throw against marrow-fever shows no symptoms for 1d4 days, then sickens: it gains one level of exhaustion, regains only half the normal hit points from spending Hit Dice, and regains no hit points from finishing a long rest. At the end of each long rest, an infected creature must make a DC 15 Constitution saving throw, gaining one level of exhaustion on a failure or shedding one level on a success. It recovers from the disease once reduced to 0 levels of exhaustion this way."
+actions:
+  - name: "Multiattack"
+    text: "The cankerwade makes two attacks: one with its lance and one with its claws."
+  - name: "Lance"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage as the hooked, filth-crusted beak punches through skin. The target must succeed on a DC 15 Constitution saving throw or contract marrow-fever."
+  - name: "Claws"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage. If the target is a Large or smaller creature, it is grappled (escape DC 15). The cankerwade has two claws, each of which can grapple only one target."
+bonusActions:
+  - name: "Recede"
+    text: "The cankerwade moves up to half its speed through marsh water or mud without provoking opportunity attacks, then can take the Hide action. It rarely presses an attack home; once it has broken skin, it withdraws to let the rot do the rest."

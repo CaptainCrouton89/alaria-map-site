@@ -1,0 +1,38 @@
+id: creature-lacuna-dnd5e
+system: dnd5e
+variant: standard
+label: "Lacuna"
+subtitle: "Medium aberration (void), unaligned"
+defense:
+  ac: 15
+  hp: 112
+  hitDice: "15d8 + 45"
+  speed: { walk: 30 }
+abilities: { str: 10, dex: 17, con: 16, int: 16, wis: 18, cha: 19 }
+saves: { wis: 7, cha: 7 }
+skills: { perception: 7, stealth: 6, insight: 7 }
+damageResistances:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 30, darkvision: 120, passivePerception: 17 }
+languages: ["the languages of those it has unmade", "telepathy 120 ft."]
+cr: 7
+traits:
+  - name: "Unrememberable"
+    text: "When a creature that can see the lacuna loses line of sight to it, that creature must succeed on a DC 15 Wisdom saving throw or forget it saw the lacuna at all, treating the thing's last position as empty. Creatures have disadvantage on Wisdom (Perception) checks and Intelligence checks made to track, recall, or describe the lacuna, and it can't be the subject of divination magic. No two witnesses ever describe it the same way."
+  - name: "Void-Touched"
+    text: "The lacuna reads as neither living nor undead; magic that detects life, undeath, or thought finds only absence where it stands. When it drops to 0 hit points it does not leave a corpse — the negation it is made of turns on itself and it simply stops being there."
+  - name: "Thin-Place Hunter"
+    text: "The lacuna is drawn to places where the spirit-strand runs close to the surface — deathbeds, battlefields, and worn boundaries like the Tarni Spirit Gates. It has advantage on attack rolls against any creature that is dying (at 0 hit points) or that has already failed a saving throw against its Name-Eater this encounter."
+bonusActions:
+  - name: "Slip from Notice"
+    text: "The lacuna takes the Hide action. It can do so even while lightly obscured or while a creature is looking near (but not directly at) it."
+actions:
+  - name: "Multiattack"
+    text: "The lacuna makes two Erasing Touch attacks."
+  - name: "Erasing Touch"
+    text: "*Melee Spell Attack:* +7 to hit, reach 5 ft., one creature. *Hit:* 17 (3d8 + 4) psychic damage, and the target can't regain hit points until the end of its next turn as a thin edge of itself is rubbed away."
+  - name: "Name-Eater (Recharge 5–6)"
+    text: "The lacuna fixes on one creature it can see within 30 feet and feeds on its spirit-strand. The target must make a DC 15 Charisma saving throw, taking 27 (6d8) psychic damage and becoming Unnamed on a failed save, or half as much damage and no other effect on a success. While Unnamed, other creatures have disadvantage on checks to recall, name, describe, or scry the target, the target can't be the willing or unwilling subject of any spell that requires its name, and it has disadvantage on Charisma checks. A creature that starts its turn Unnamed within 30 feet of the lacuna must repeat the save or take the damage again. The Unnamed condition ends when the target finishes a long rest and is reminded of its own name by another creature — but a creature reduced to 0 hit points while Unnamed has its spirit-strand consumed: its true name is eaten from the memory of all who knew it, and it can't be restored to life by any means while the lacuna that ate it lives."

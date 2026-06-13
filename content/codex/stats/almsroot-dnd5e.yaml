@@ -1,0 +1,40 @@
+id: almsroot-dnd5e
+system: dnd5e
+variant: standard
+label: "Almsroot"
+subtitle: "Huge plant, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 152
+  hitDice: "16d12 + 48"
+  speed: { walk: 0, swim: 0 }
+abilities: { str: 20, dex: 9, con: 16, int: 11, wis: 16, cha: 18 }
+saves: { con: 7, wis: 7, cha: 8 }
+skills: { deception: 8, perception: 7 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 30, tremorsense: 90, passivePerception: 17 }
+languages: ["Sylvan"]
+cr: 9
+traits:
+  - name: "Rooted"
+    text: "The Almsroot is a single organism spread under acres of fen — one bole at the heart, a web of root and lure reaching out under the water. It cannot move. Killing it means reaching and destroying the bole; cutting the lures and tendrils only buys a few rounds before they regrow."
+  - name: "Regeneration"
+    text: "The Almsroot regains 15 hit points at the start of its turn. If it took fire damage since its last turn, this trait doesn't function. Only fire reliably outpaces it."
+  - name: "Living Larder"
+    text: "Creatures the Almsroot has drawn into its root-cradle (see Engulfing Cradle) are held alive and stuporous, drained slowly over weeks rather than killed. If the bole is destroyed, every creature cradled fewer than nine days can be cut free and revived within the hour; a creature held longer has been taken too far into the root and does not come back. This is the whole reason it can be answered: kill the bole in time and the marsh gives its people back."
+  - name: "False Footing"
+    text: "The Almsroot decides what the fen looks like underfoot. Open black water reads as firm reed-mat; solid ground reads as a sinkhole to be skirted. A creature relying on sight to cross within 60 feet of the bole must succeed on a DC 16 Wisdom saving throw the first time each turn it moves or step where the tree wants it — usually into deep water within reach of a tendril."
+actions:
+  - name: "Multiattack"
+    text: "The Almsroot makes two Root Tendril attacks."
+  - name: "Root Tendril"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage, and a Large or smaller target is grappled (escape DC 16) and pulled 10 feet toward the water."
+  - name: "Engulfing Cradle"
+    text: "The Almsroot draws one creature it is grappling under the surface into its root-cradle. The creature is restrained, can't breathe unless it can survive without air, and is subjected to Soporific Bloom automatically. While cradled it takes 7 (2d6) necrotic damage at the start of each of the Almsroot's turns as the root drinks — slow, by design. A cradled creature lulled to stupor stops struggling and joins the larder."
+  - name: "Soporific Bloom (Recharge 5–6)"
+    text: "Pale flowers open across the water and breathe out a sweet, heavy rest in a 30-foot radius. Each creature in the area must make a DC 16 Wisdom saving throw. On a failure a creature is charmed and incapacitated, certain that lying down here is the right and restful thing to do, and on its turns it moves toward the bole by the shortest path; it repeats the save at the end of each of its turns, ending the effect on itself on a success. The lure does not feel like an attack. It feels like permission to stop."

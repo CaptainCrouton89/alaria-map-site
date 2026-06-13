@@ -1,0 +1,48 @@
+id: hoargall-dnd5e
+system: dnd5e
+variant: standard
+label: "Hoargall"
+subtitle: "Huge ooze, unaligned"
+defense:
+  ac: 13
+  acSource: "rime-crust"
+  hp: 187
+  hitDice: "15d12 + 90"
+  speed: { walk: 20, swim: 30, climb: 20 }
+abilities: { str: 20, dex: 6, con: 22, int: 6, wis: 12, cha: 6 }
+saves: { str: 9, con: 10 }
+skills: { perception: 5 }
+damageVulnerabilities:
+  - "fire"
+damageImmunities:
+  - "acid, cold"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+senses: { blindsight: 120, tremorsense: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 9
+traits:
+  - name: "Amorphous"
+    text: "The hoargall can move through a space as narrow as 1 inch wide without squeezing."
+  - name: "Frigid Mass"
+    text: "A creature that touches the hoargall or hits it with a melee attack while within 5 feet takes 4 (1d8) cold damage. The ground within 10 feet of it is rimed and counts as difficult terrain for other creatures."
+  - name: "Drowned Memory"
+    text: "Everything the gel dissolves it keeps as a chemical impression in its mass. It slurs back the last words it swallowed and shapes a half-remembered face on its surface, none of it on purpose, all of it accurate. This is the thing it leaves when it dies, and the thing the fen folk and the leyline-prospectors come to sift for."
+actions:
+  - name: "Multiattack"
+    text: "The hoargall makes two Pseudopod attacks."
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one target. *Hit:* 18 (3d8 + 5) bludgeoning damage plus 7 (2d6) cold damage."
+  - name: "Engulf"
+    text: "The hoargall moves up to its speed. While doing so, it can enter the space of any Large or smaller creature. The first time it enters a creature's space on a turn, that creature must make a DC 17 Dexterity saving throw. On a success, the creature is pushed to the nearest unoccupied space out of the hoargall's path. On a failure, the creature is engulfed: it is blinded, restrained, unable to breathe, and takes 14 (4d6) cold damage plus 14 (4d6) acid damage at the start of each of the hoargall's turns. An engulfed creature can try to escape by taking an action to make a DC 17 Strength check, moving to an unoccupied space within 5 feet on a success."
+  - name: "Drowning Voice (Recharge 6)"
+    text: "The gel calls back a voice it once swallowed, pitched for a listener who would know it. Each creature within 60 feet that can hear must succeed on a DC 13 Wisdom saving throw or be charmed until the end of its next turn, spending its movement to approach the hoargall by the safest available route."

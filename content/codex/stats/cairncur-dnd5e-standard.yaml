@@ -1,0 +1,37 @@
+id: cairncur-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cairncur"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 40, climb: 20 }
+abilities: { str: 14, dex: 15, con: 14, int: 4, wis: 14, cha: 7 }
+skills: { perception: 4, stealth: 4 }
+damageResistances:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Carrion Sense"
+    text: "The cairncur can pinpoint by scent any dead or dying creature within 5 miles. It is drawn to a fresh kill and will cross open ground and bare rock to reach one, but it does not hunt the hale — it comes after the killing is done."
+  - name: "Iron Gut"
+    text: "The cairncur can eat rotted, diseased, or poisoned flesh with no ill effect and is unharmed by ingested poisons."
+  - name: "Pack Tactics"
+    text: "The cairncur has advantage on an attack roll against a creature if at least one of the cairncur's allies is within 5 feet of the creature and the ally isn't incapacitated."
+actions:
+  - name: "Multiattack"
+    text: "The cairncur makes one Bite attack and one Rending Claws attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 2) piercing damage. Against a prone or restrained creature the bite crushes bone, dealing an extra 3 (1d6) piercing damage."
+  - name: "Rending Claws"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) slashing damage."
+bonusActions:
+  - name: "Skitter"
+    text: "The cairncur takes the Disengage action."

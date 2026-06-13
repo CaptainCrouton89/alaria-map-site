@@ -1,0 +1,63 @@
+id: faultback-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Faultback"
+subtitle: "Gargantuan monstrosity (titan), unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor, reef-encrusted hide"
+  hp: 297
+  hitDice: "18d20 + 108"
+  speed: { swim: 60, burrow: 30 }
+abilities: { str: 28, dex: 6, con: 23, int: 3, wis: 14, cha: 12 }
+saves: { str: 14, con: 11, wis: 7 }
+skills: { perception: 7 }
+damageResistances:
+  - "cold, thunder"
+conditionImmunities:
+  - "frightened"
+  - "prone"
+senses: { tremorsense: 120, blindsight: 60, darkvision: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 16
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the faultback fails a saving throw, it can choose to succeed instead."
+  - name: "Reads the Floor"
+    text: "The faultback senses the shape and stress of the seabed for miles through its tremorsense, and knows where the rock is thin. It can't be surprised while in contact with the sea floor, and it always knows the direction of the nearest fault, shelf-edge, or trench."
+  - name: "Siege Monster"
+    text: "The faultback deals double damage to objects and structures, including the hull and keel of a ship."
+  - name: "Ponderous"
+    text: "The faultback is vast and slow above the seabed, but it is never still beneath it. It can't take reactions, and a creature has advantage on the first attack it makes against the faultback in a round if no other creature is within 30 feet of the faultback — its bulk is easy to strike and almost impossible to hurt."
+actions:
+  - name: "Multiattack"
+    text: "The faultback makes one Crushing Maw attack and one Fluke attack."
+  - name: "Crushing Maw"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 31 (4d10 + 9) piercing damage. A Large or smaller creature is grappled (escape DC 22) and swallowed whole on the faultback's next turn if it remains grappled; a Huge or smaller vessel struck by the maw takes the damage doubled by Siege Monster and is breached."
+  - name: "Fluke"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 30 ft., one target. *Hit:* 27 (4d8 + 9) bludgeoning damage, and the target must succeed on a DC 22 Strength saving throw or be knocked prone and pushed 20 feet. Against a vessel, a failed save capsizes it."
+  - name: "Heave the Floor (Recharge 5–6)"
+    text: "The faultback drives its bulk against a thin seam of the seabed and breaks it. Every creature and vessel within 90 feet of the faultback must make a DC 19 Constitution saving throw as the pressure-shock rings through the water. On a failure a creature takes 45 (10d8) thunder damage and is stunned until the end of its next turn; on a success it takes half damage and is not stunned. A vessel in the area takes the damage doubled by Siege Monster, and its crew is thrown from their feet. The broken seabed lifts a new shoal or opens a new sink where the floor used to lie."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The faultback makes a Wisdom (Perception) check."
+  - name: "Fluke Sweep"
+    text: "The faultback makes one Fluke attack."
+  - name: "Sounding Dive (Costs 2 Actions)"
+    text: "The faultback sounds, driving down and surfacing elsewhere within 60 feet, and the swell of its passing rolls outward. Each creature and vessel within 30 feet of the point it left or the point it surfaces must succeed on a DC 22 Strength saving throw or be pushed 20 feet and knocked prone; a struck boat ships water and may founder."
+lairIntro: "On initiative count 20 (losing initiative ties), the faultback takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Buckling Seabed"
+    text: "A 20-foot-radius stretch of sea floor that the faultback can sense within 120 feet heaves and splits. The area becomes difficult terrain of tumbling rock until initiative count 20 on the next round, and a creature standing on or swimming just above it must succeed on a DC 17 Dexterity saving throw or be restrained by shifting rubble until the start of its next turn."
+  - name: "Sucking Trough"
+    text: "The seabed drops away and the water pours down into the new trough. Each creature and unanchored vessel within 60 feet of a point the faultback can sense must succeed on a DC 17 Strength saving throw or be dragged 20 feet toward the faultback as the trough draws everything down its slope."
+  - name: "Silt Blackout"
+    text: "The faultback stirs the bottom and a wall of silt rolls up. A 30-foot-radius sphere of water centered on a point within 120 feet is heavily obscured until initiative count 20 on the next round. The faultback ignores this obscurement."
+regionalEffects:
+  - name: "Trembling Ground"
+    text: "Within 6 miles of the faultback's reach, the sea floor quakes without warning. Soundings taken one day are wrong the next, and no chart of the bottom stays true for a season."
+  - name: "Broken Bathymetry"
+    text: "New shoals rise and old channels silt closed across the faultback's range, so that safe water becomes a wreck-reef and a known reef opens into a deep with no pattern a pilot can learn — the reason these waters are sailed only by those who can read them hour to hour."
+  - name: "Carrion Court"
+    text: "The deep hunters and bottom-scavengers of the sea follow the faultback's wake to feed on what its quakes kill, gathering thickest where it has passed. Should the faultback die or quit the region, these effects fade over the course of 1d10 days — though the floor it has already broken stays broken."

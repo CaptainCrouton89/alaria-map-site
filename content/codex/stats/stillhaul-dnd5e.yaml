@@ -1,0 +1,38 @@
+id: stillhaul-dnd5e
+system: dnd5e
+variant: standard
+label: "Stillhaul"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 110
+  hitDice: "13d10 + 39"
+  speed: { walk: 10, swim: 40 }
+abilities: { str: 19, dex: 14, con: 17, int: 7, wis: 15, cha: 12 }
+saves: { str: 7, con: 6 }
+skills: { perception: 5, stealth: 5 }
+damageResistances:
+  - "cold"
+conditionImmunities:
+  - "charmed"
+  - "prone"
+senses: { darkvision: 120, blindsight: 30, passivePerception: 15 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "False Calm"
+    text: "The water within 30 feet of a submerged stillhaul goes glassy and dead-still, swallowing all current, ripple, and sign of the creature, so the surface reads as the safest water for miles. A creature that cannot see the stillhaul has disadvantage on Wisdom (Perception) checks to notice it or the danger, and the stillhaul has advantage on attack rolls against any creature it has surprised in this water."
+  - name: "Amphibious"
+    text: "The stillhaul breathes air and water alike."
+  - name: "Made, Not Born"
+    text: "The stillhaul is a thing Tromaran's domain shed, not a living animal. It reads as neither beast nor undead; magic that turns, commands, or detects undead has no effect on it, and it cannot be charmed or frightened into sparing what it has marked."
+actions:
+  - name: "Multiattack"
+    text: "The stillhaul makes two Grasping Limb attacks. It can have only one creature grappled by each limb at a time."
+  - name: "Grasping Limb"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage. If the target is a Large or smaller creature, it is grappled (escape DC 15). The stillhaul does not need to see a creature already in its still water to seize it."
+  - name: "Drag Under"
+    text: "The stillhaul swims up to its speed without provoking opportunity attacks and pulls each creature grappled by it along. A creature dragged beneath the surface is restrained (escape DC 15); while restrained this way and unable to breathe water, it must hold its breath or begin to drown."
+  - name: "Riptide (Recharge 5–6)"
+    text: "The stillhaul breaks its own calm into a sudden, silent pull. Each creature within 20 feet of it must succeed on a DC 15 Strength saving throw or be pulled 20 feet toward the stillhaul and knocked prone; a creature pulled into open water is dragged under as it falls."

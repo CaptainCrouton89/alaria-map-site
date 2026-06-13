@@ -1,0 +1,34 @@
+id: cogmite-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cogmite"
+subtitle: "Tiny construct, unaligned"
+defense:
+  ac: 14
+  acSource: "interlocking brass plates"
+  hp: 10
+  hitDice: "3d4 + 3"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 6, dex: 15, con: 12, int: 4, wis: 10, cha: 1 }
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 10 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Immutable Form"
+    text: "The Cogmite is immune to any spell or effect that would alter its form."
+  - name: "Winds Down"
+    text: "Away from the frozen clockwork stack it was made in, the Cogmite slows in still air. After an hour with no worked metal moving within 30 feet it goes dormant, indistinguishable from a knot of scrap or a dropped buckle, and it takes one round to come back to motion when metal next moves nearby."
+  - name: "Eats Made Metal"
+    text: "The Cogmite does not eat flesh. Left among ironwork it files a blade to a sliver, a hinge to powder, a lock to a rattle of loose pins, working without rest. It bites living creatures only for the metal they carry."
+actions:
+  - name: "Filing Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 2) slashing damage. If the target is wearing nonmagical metal armor or wielding a nonmagical metal weapon, one such item takes a permanent and cumulative −1 penalty as the Cogmite files a piece away — to AC for armor, or to damage rolls for a weapon. Armor reduced to a −5 penalty, or a weapon to a 0 damage bonus that leaves it unable to harm, is filed to uselessness and destroyed."

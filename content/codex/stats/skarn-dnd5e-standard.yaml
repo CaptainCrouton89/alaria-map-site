@@ -1,0 +1,38 @@
+id: skarn-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Skarn"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 142
+  hitDice: "15d10 + 60"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 18, dex: 8, con: 18, int: 6, wis: 14, cha: 12 }
+saves: { con: 7, wis: 5 }
+skills: { perception: 5 }
+damageResistances:
+  - "fire, necrotic"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "poisoned"
+senses: { darkvision: 60, tremorsense: 30, passivePerception: 15 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Warping Aura"
+    text: "Matter and flesh distort around the skarn. The space within 20 feet of it is difficult terrain for every creature other than the skarn, as floor, wall, and air buckle out of true. A creature that starts its turn within 15 feet of the skarn, or enters that area for the first time on a turn, must succeed on a DC 15 Constitution saving throw or take 10 (3d6) necrotic damage as its body is pulled out of square, and have its speed halved until the start of its next turn."
+  - name: "Misknit"
+    text: "A ranged weapon attack made from within 20 feet of the skarn, or that passes through that space, is made with disadvantage as the projectile warps in flight."
+  - name: "Radiant Saturation"
+    text: "The seams of the skarn leak a faint, steady sick-light that never dims, even in death. When the skarn is destroyed, the collapsing warp-field crushes inward over about a minute and sets into a single fist-sized press-stone — a glassy lump that holds a frozen knot of warped space and continues to shed that light."
+actions:
+  - name: "Multiattack"
+    text: "The skarn makes two Warp-Slam attacks."
+  - name: "Warp-Slam"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage plus 7 (2d6) necrotic damage as the struck flesh is wrung against its own grain."
+  - name: "Warp Flesh (Recharge 5–6)"
+    text: "The skarn fixes its attention on one creature it can see within 60 feet and pulls its substance out of true. The target must make a DC 15 Constitution saving throw, taking 31 (7d8) necrotic damage on a failed save, or half as much on a success. On a failed save, the target's flesh fuses briefly to the warped ground and it is restrained until the end of its next turn."

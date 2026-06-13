@@ -1,0 +1,25 @@
+id: sweetgill-dnd5e
+system: dnd5e
+variant: standard
+label: "Sweetgill"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 12
+  acSource: "natural armor"
+  hp: 30
+  hitDice: "4d10 + 8"
+  speed: { walk: 5, swim: 30 }
+abilities: { str: 15, dex: 8, con: 14, int: 2, wis: 11, cha: 5 }
+senses: { darkvision: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Poisonous Flesh"
+    text: "The sweetgill's fat and organs are saturated with the slow toxin it grazes from its reef, which does it no harm. A creature that eats any part of a sweetgill must succeed on a DC 12 Constitution saving throw. On a failure it feels nothing at first, but one hour later it becomes poisoned for 24 hours and takes 7 (2d6) poison damage at the end of each hour, repeating the save at the end of each hour and ending the effect on a success. Cooking, salting, and smoking do not destroy the toxin."
+  - name: "Venom-Tipped Spines"
+    text: "A creature that touches the sweetgill or hits it with a melee attack while within 5 feet of it takes 2 (1d4) poison damage from its jewel-bright spines."
+  - name: "Water Breathing"
+    text: "The sweetgill can breathe only underwater. Out of the water it can flop along on its broad belly but suffocates within minutes."
+actions:
+  - name: "Ram"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) bludgeoning damage as the heavy grazer throws its bulk."

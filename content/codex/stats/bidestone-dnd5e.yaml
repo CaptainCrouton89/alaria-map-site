@@ -1,0 +1,37 @@
+id: bidestone-dnd5e
+system: dnd5e
+variant: standard
+label: "Bidestone"
+subtitle: "Medium aberration (spirit), lawful neutral"
+defense:
+  ac: 15
+  acSource: "stone-wreathed"
+  hp: 52
+  hitDice: "8d8 + 16"
+  speed: { walk: 30 }
+abilities: { str: 14, dex: 12, con: 14, int: 10, wis: 14, cha: 12 }
+saves: { con: 4, wis: 4 }
+skills: { perception: 4 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["the tongue carved on its stone"]
+cr: 2
+traits:
+  - name: "Bound to the Marker"
+    text: "The bidestone can't move more than 30 feet from the grave-marker it keeps. While within 5 feet of the marker it has advantage on saving throws and a +2 bonus to AC."
+  - name: "Read True, Read False"
+    text: "A creature that speaks aloud, correctly, the true name carved on the marker is not attacked by the bidestone and may ask one thing of it. A creature that mispronounces the name or defaces the marker is taken for a defiler, and the bidestone attacks it with advantage. If the carved name is fully effaced or spoken wrong three times, the bidestone has disadvantage on all attack rolls and saving throws until the name is restored, as the un-naming wears at it. It is not the risen dead, and turning the undead does nothing to it."
+actions:
+  - name: "Multiattack"
+    text: "The bidestone makes two Warding Strike attacks."
+  - name: "Warding Strike"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) force damage."
+  - name: "Name a Defiler (Recharge 5–6)"
+    text: "The bidestone fixes on one creature within 30 feet that has defaced or misnamed its marker. The target must succeed on a DC 12 Wisdom saving throw or be frightened of the bidestone for 1 minute. While a creature is frightened this way, the bidestone has advantage on attack rolls against it. The target repeats the save at the end of each of its turns, ending the effect on itself on a success."
+reactions:
+  - name: "Hold the Post"
+    text: "When a creature the bidestone can see moves within 5 feet of the marker, the bidestone makes one Warding Strike against it."

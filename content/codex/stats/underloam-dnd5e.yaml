@@ -1,0 +1,37 @@
+id: underloam-dnd5e
+system: dnd5e
+variant: standard
+label: "Underloam Node"
+subtitle: "Large plant, neutral"
+defense:
+  ac: 14
+  acSource: "woody rind"
+  hp: 95
+  hitDice: "10d10 + 40"
+  speed: { walk: 5 }
+abilities: { str: 12, dex: 8, con: 18, int: 16, wis: 16, cha: 14 }
+saves: { int: 5, wis: 5 }
+skills: { insight: 5, perception: 5 }
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+senses: { tremorsense: 120, blindsight: 60, passivePerception: 15 }
+languages: ["understands every language spoken on its soil; answers in spore-scent within 1 mile"]
+cr: 4
+traits:
+  - name: "Network Mind"
+    text: "This fruiting node is one finger of a colony that fills acres beneath the forest floor. Destroy the node and the mind behind it is untouched; it grows another within a season. It wears no bodies and raises no dead — it grows its own fruit and tends the wild fungi and oozes around it, herding them the way a slow farmer works a field."
+  - name: "Slow Counsel"
+    text: "The node is genuinely intelligent and remembers across decades. It can be reasoned with, and it bargains — over days, in its own unhurried register — with anyone patient enough to read its spore-scent and answer in kind."
+  - name: "Tend the Garden"
+    text: "While the node is conscious, allied plant and ooze creatures within 30 feet that can sense its spore-signals gain a +2 bonus to attack rolls and saving throws."
+actions:
+  - name: "Lashing Roots"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 15 ft., one target. *Hit:* 10 (2d8 + 1) bludgeoning damage, and a Large or smaller target is grappled (escape DC 11) as questing roots wind around it."
+  - name: "Directed Bloom (Recharge 5–6)"
+    text: "The node ruptures a chosen fungus within 60 feet into a 15-foot-radius sphere of spores. Each creature in the area makes a DC 14 Constitution saving throw. On a failure, a creature takes 14 (4d6) poison damage and is incapacitated until the end of its next turn; on a success, it takes half damage and is not incapacitated."
+bonusActions:
+  - name: "Spur the Colony"
+    text: "The node directs one allied plant or ooze creature it can sense within 60 feet. That creature can immediately use its reaction to move up to its speed and make one attack."

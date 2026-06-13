@@ -1,0 +1,44 @@
+id: grudgefast-dnd5e
+system: dnd5e
+variant: standard
+label: "Grudgefast"
+subtitle: "Large aberration (haunt), neutral evil"
+defense:
+  ac: 16
+  acSource: "grasping stone"
+  hp: 152
+  hitDice: "16d10 + 64"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 18, dex: 12, con: 18, int: 12, wis: 16, cha: 18 }
+saves: { con: 8, wis: 7, cha: 8 }
+skills: { intimidation: 8, perception: 7 }
+damageResistances:
+  - "cold, necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { darkvision: 120, tremorsense: 60, passivePerception: 17 }
+languages: ["the tongue of the wronged; it understands all who enter its ruin"]
+cr: 10
+traits:
+  - name: "Bound to the Wrong"
+    text: "The grudgefast can't willingly move more than 120 feet from the locus of its wrong. If the structure it haunts is substantially destroyed while the grudgefast still lives, it is not destroyed — it is unbound, loses this limit, and thereafter fixes on whoever broke its place."
+  - name: "One With the Ruin"
+    text: "While within its ruin, the grudgefast can move through stone, it knows the location of anything in contact with the stone (reflected in its tremorsense), and it can make the floor and walls difficult terrain for any creature it chooses."
+  - name: "The Grievance Remembers"
+    text: "The grudgefast is not a revenant and not undead. The one it belonged to crossed and ended long ago; what remains is the wrong itself, worn into the place. It can't be reasoned with, turned, or satisfied by vengeance, and force alone won't lay it — only the wrong being answered."
+actions:
+  - name: "Multiattack"
+    text: "The grudgefast makes two Slamming Stone attacks, or one Slamming Stone and uses Relive the Wrong."
+  - name: "Slamming Stone"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 15 (2d10 + 4) bludgeoning damage, and a Large or smaller target must succeed on a DC 16 Strength saving throw or be knocked prone."
+  - name: "Relive the Wrong (Recharge 5–6)"
+    text: "The grudgefast presses the memory of its betrayal onto everything nearby. Each creature within 30 feet must make a DC 16 Wisdom saving throw, taking 18 (4d8) psychic damage and being frightened and incapacitated until the end of its next turn on a failure — standing helpless in the wronged's place — or half as much damage and no other effect on a success."
+  - name: "The Stones Turn (Recharge 4–6)"
+    text: "Masonry within 20 feet heaves up and grasps. Each creature in that area must succeed on a DC 16 Dexterity saving throw or take 10 (3d6) bludgeoning damage and be restrained by grasping stone (escape DC 16)."
+bonusActions:
+  - name: "Name the Wrongdoer"
+    text: "The grudgefast fixes on one creature it can see and calls that creature's own name as the wrongdoer. The target must succeed on a DC 16 Wisdom saving throw or, until it leaves the ruin, have disadvantage on saving throws against the grudgefast and take 7 (2d6) psychic damage at the start of each of its turns."

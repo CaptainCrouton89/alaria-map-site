@@ -1,0 +1,28 @@
+id: brinegrub-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Brinegrub"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 13
+  acSource: "salt-crust carapace"
+  hp: 27
+  hitDice: "6d6 + 6"
+  speed: { walk: 10, climb: 10, swim: 20 }
+abilities: { str: 7, dex: 14, con: 13, int: 3, wis: 11, cha: 5 }
+skills: { stealth: 4 }
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Altar-Blind"
+    text: "The brinegrub lodges in the blood-channel and sump-basin of a working altar and reads, to anyone glancing in, as part of the consecrated apparatus. It has advantage on Dexterity (Stealth) checks made to lie still among altar fittings, salt-crust, and standing blood."
+  - name: "Tithe-Siphon"
+    text: "The brinegrub draws on the offered life in a blood-altar's sump rather than hunting for itself. While it is lodged in an altar that is receiving a sacrifice, the offering is diverted into the grub instead of passing upward — a worshipping cult's granted miracles fail or come weak, and divination to find the cause shows only that the offering was made and never arrived."
+actions:
+  - name: "Siphon Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) piercing damage plus 3 (1d6) necrotic damage. If the target is a Medium or smaller creature, the grub attaches. While attached it moves with the target, and at the start of each of the target's turns the target takes 3 (1d6) necrotic damage and the grub regains that many hit points. The grub can be pried off with a DC 11 Strength check."

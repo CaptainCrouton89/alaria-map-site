@@ -1,0 +1,24 @@
+id: sickleburr-dnd5e
+system: dnd5e
+variant: standard
+label: "Sickleburr"
+subtitle: "Tiny plant, unaligned"
+defense:
+  ac: 11
+  acSource: "natural armor"
+  hp: 10
+  hitDice: "3d4 + 3"
+  speed: { walk: 0 }
+abilities: { str: 4, dex: 12, con: 12, int: 1, wis: 6, cha: 1 }
+skills: { stealth: 3 }
+senses: { blindsight: 5, passivePerception: 8 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Cling"
+    text: "The Sickleburr cannot move on its own. It waits among the reeds with its hooks set, and rides out of the marsh on whatever brushes past. When a creature enters its space or moves within 5 feet, the burr makes a Hook attack as a reaction."
+  - name: "Plague-Bearer"
+    text: "A creature struck by Hook must succeed on a DC 11 Constitution saving throw or contract the marsh-fever the burr carries — a wasting sickness out of Nashua that takes a day to show and a week to break a strong body. The contagion spreads from the sick to the close, which is why a hooked burr is best burned off rather than picked off and dropped."
+actions:
+  - name: "Hook"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 0 ft., one creature in the burr's space. *Hit:* 1 piercing damage, the burr attaches to the creature's clothing or hide, and the target is subjected to Plague-Bearer. The burr can be scraped off with an action, but a careless hand that crushes it is exposed in turn."

@@ -1,0 +1,26 @@
+id: wickbloom-dnd5e
+system: dnd5e
+variant: standard
+label: "Wickbloom"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 8
+  hp: 13
+  hitDice: "3d8"
+  speed: { walk: 5 }
+abilities: { str: 6, dex: 6, con: 10, int: 1, wis: 8, cha: 1 }
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { blindsight: 30, passivePerception: 9 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Cold Light"
+    text: "The bloom sheds dim chemical light in a 10-foot radius — a steady blue-green glow with no heat behind it. In the lightless deep passages, where a shaper's conjured light comes apart, the wickbloom is often the only light there is, and it draws the cave's fungivores in to crop it and carry its spores out on their bodies."
+  - name: "Sessile Colony"
+    text: "A wickbloom does not pursue and barely moves. Cropped to the mat, a colony fruits again within a season from the same threads, so a passage cleared of light does not stay dark for long."
+actions:
+  - name: "Spore Puff"
+    text: "When grazed or struck, the bloom coughs a cloud of irritant spores. Each creature within 5 feet must succeed on a DC 10 Constitution saving throw or be poisoned until the end of its next turn."

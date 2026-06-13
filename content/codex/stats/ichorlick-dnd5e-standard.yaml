@@ -1,0 +1,28 @@
+id: ichorlick-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ichorlick"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 12
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 12, dex: 12, con: 12, int: 2, wis: 10, cha: 5 }
+saves: {}
+skills: { perception: 2 }
+senses: { blindsight: 30, tremorsense: 30, passivePerception: 12 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Ichor-Tainted"
+    text: "The ichorlick grazes the dried titan-blood that pools as red dirt in the deep caverns, and the resonance settles in its flesh. A creature that eats it gains no real nourishment, but for one hour after, the next effect drawing on titan blood or bone used on or by that creature is unusually strong — a quirk that makes ichorlick meat worth more to a ritualist than to anyone hungry."
+  - name: "Skittish Herd"
+    text: "Ichorlicks graze in loose droves. When one bolts, every ichorlick that can sense it bolts too, and the drove scatters down whatever cracks are nearest, leaving its grazing-ground to the predator that spooked it."
+actions:
+  - name: "Butt"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 4 (1d6 + 1) bludgeoning damage from a blunt, rasping head-plate."
+reactions:
+  - name: "Bolt"
+    text: "When a creature the ichorlick can sense ends its turn within 10 feet, the ichorlick can move up to half its speed without provoking opportunity attacks."

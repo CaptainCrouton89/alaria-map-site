@@ -1,0 +1,36 @@
+id: glimscar-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Glimscar"
+subtitle: "Medium elemental (light), unaligned"
+defense:
+  ac: 14
+  acSource: "vitreous carapace"
+  hp: 45
+  hitDice: "7d8 + 14"
+  speed: { walk: 40, climb: 20 }
+abilities: { str: 12, dex: 17, con: 14, int: 6, wis: 13, cha: 10 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "radiant"
+conditionImmunities:
+  - "blinded"
+senses: { darkvision: 60, blindsight: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Hoarded Light"
+    text: "The glimscar holds captured daylight banked inside its dark glass shell rather than shedding it, so unlike the wild radiance of a sunscald it casts an ordinary shadow and can lie unlit in cover. As a bonus action it can drink the ambient light around it: dim light within 15 feet of it becomes darkness, and bright light becomes dim, until the start of its next turn."
+  - name: "Glare-Sighted"
+    text: "The glimscar perceives by the light it has stored and is never blinded. It ignores the obscuring effects of magical and nonmagical bright light or glare."
+actions:
+  - name: "Multiattack"
+    text: "The glimscar makes two Searing Lash attacks."
+  - name: "Searing Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) slashing damage plus 3 (1d6) radiant damage from the light banked along its edge."
+  - name: "Glare Burst (Recharge 5–6)"
+    text: "The glimscar vents a measure of its hoarded daylight in a soundless flash. Each creature in a 15-foot radius must make a DC 13 Dexterity saving throw, taking 10 (3d6) radiant damage on a failed save and being blinded until the end of its next turn, or half as much damage and not blinded on a success."
+bonusActions:
+  - name: "Glint Step"
+    text: "The glimscar takes the Dash or Disengage action."

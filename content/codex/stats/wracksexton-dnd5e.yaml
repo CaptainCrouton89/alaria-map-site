@@ -1,0 +1,36 @@
+id: wracksexton-dnd5e
+system: dnd5e
+variant: standard
+label: "Wracksexton"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 40, swim: 30, climb: 20 }
+abilities: { str: 13, dex: 16, con: 14, int: 3, wis: 13, cha: 6 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+senses: { blindsight: 10, darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Carrion Sense"
+    text: "The wracksexton can pinpoint by smell, and without seeing it, any creature that is dead, dying, or below half its hit points within 1 mile. It will cross open water and bare reef to reach a fresh kill and arrives only after one has been made."
+  - name: "Iron Gut"
+    text: "The wracksexton can eat tainted, rotten, and poisoned flesh with no ill effect, including the lethal flesh of a sweetgill. It is the cleaner of carrion that would kill anything else that tried to feed on it."
+  - name: "Pack Tactics"
+    text: "The wracksexton has advantage on an attack roll against a creature if at least one of the wracksexton's allies is within 5 feet of the creature and the ally isn't incapacitated. They gather on a carcass in numbers."
+actions:
+  - name: "Multiattack"
+    text: "The wracksexton makes two Claw attacks."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) slashing damage. If the target is below half its hit points, the claw scores an extra 3 (1d6) slashing damage as the wracksexton shears for the kill."
+bonusActions:
+  - name: "Skitter"
+    text: "The wracksexton takes the Disengage or Hide action."

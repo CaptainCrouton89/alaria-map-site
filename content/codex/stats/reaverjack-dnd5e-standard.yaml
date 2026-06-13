@@ -1,0 +1,34 @@
+id: reaverjack-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Reaverjack"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 14
+  acSource: "wiry hide"
+  hp: 55
+  hitDice: "10d8 + 10"
+  speed: { walk: 50 }
+abilities: { str: 13, dex: 16, con: 13, int: 5, wis: 13, cha: 8 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+senses: { darkvision: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Pack Tactics"
+    text: "The reaverjack has advantage on an attack roll against a creature if at least one of the reaverjack's allies is within 5 feet of the creature and isn't incapacitated. A lone reaverjack is a coward; a dozen is a different animal."
+  - name: "Keen Smell"
+    text: "The reaverjack has advantage on Wisdom (Perception) checks that rely on smell. It can wind a kill — its own or another hunter's — from miles downwind."
+  - name: "Kill-Thief"
+    text: "The reaverjack has advantage on attack rolls and ability checks made to seize an object a creature is holding or to drag away a prone creature or a carcass. It does most of its eating at meals it did not kill."
+actions:
+  - name: "Multiattack"
+    text: "The reaverjack makes two Bite attacks."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage."
+  - name: "Stampede Cackle (Recharge 5–6)"
+    text: "The pack looses a rising, yammering cackle that rolls across the grass. Each beast or mount within 60 feet that can hear it must succeed on a DC 11 Wisdom saving throw or be frightened of the reaverjacks for 1 minute, moving away from them on its turns. A spooked herd or a panicked line of horse does the reaverjacks' killing for them. A frightened creature can repeat the save at the end of each of its turns, ending the effect on a success."
+bonusActions:
+  - name: "Skulk"
+    text: "The reaverjack takes the Disengage or Dash action. It commits to nothing it cannot leave."

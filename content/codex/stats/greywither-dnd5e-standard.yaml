@@ -1,0 +1,38 @@
+id: greywither-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Greywither"
+subtitle: "Huge beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 184
+  hitDice: "16d12 + 80"
+  speed: { walk: 40, swim: 40 }
+abilities: { str: 23, dex: 8, con: 21, int: 3, wis: 12, cha: 7 }
+saves: { str: 10, con: 9 }
+skills: { perception: 5 }
+damageResistances:
+  - "poison"
+conditionImmunities:
+  - "frightened"
+  - "poisoned"
+senses: { passivePerception: 15 }
+languages: ["—"]
+cr: 9
+traits:
+  - name: "Wilt-Laden Hide"
+    text: "The greywither's hide weeps from open sores that never close. A creature that touches the greywither, hits it with a melee attack within 5 feet, or starts its turn grappled by it must succeed on a DC 17 Constitution saving throw or contract grey wilt. The disease, not a spell, sets the DC."
+  - name: "Siege Monster"
+    text: "The greywither deals double damage to objects and structures — including the timber causeways and stilt-platforms that carry trade across the fen."
+  - name: "Wading Charge"
+    text: "If the greywither moves at least 20 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 11 (2d10) piercing damage and must succeed on a DC 18 Strength saving throw or be knocked prone."
+actions:
+  - name: "Multiattack"
+    text: "The greywither makes one gore attack and one stomp attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 19 (3d8 + 6) piercing damage."
+  - name: "Stomp"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 5 ft., one prone or Medium-or-smaller target. *Hit:* 17 (2d10 + 6) bludgeoning damage."
+  - name: "Pestilent Breath (Recharge 5–6)"
+    text: "The greywither exhales a cone of foul, wilt-laden vapor in a 30-foot cone. Each creature in that area must make a DC 17 Constitution saving throw, taking 36 (8d8) poison damage on a failed save, or half as much on a success. A creature that fails the save also contracts grey wilt."

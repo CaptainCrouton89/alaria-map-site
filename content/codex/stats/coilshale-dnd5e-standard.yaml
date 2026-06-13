@@ -1,0 +1,31 @@
+id: coilshale-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Coilshale"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 16
+  acSource: "overlapping plate"
+  hp: 45
+  hitDice: "6d8 + 18"
+  speed: { walk: 25, climb: 15, burrow: 5 }
+abilities: { str: 15, dex: 8, con: 16, int: 3, wis: 11, cha: 5 }
+saves: { con: 5 }
+skills: { perception: 2 }
+senses: { blindsight: 30, tremorsense: 60, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Set the Plug"
+    text: "As a bonus action the coilshale curls into a passage, becoming a wedged, immovable armored plug that fills a space up to 10 feet across. While curled it can't move and makes no attacks, but its Armor Class becomes 19, it has resistance to nonmagical bludgeoning, piercing, and slashing damage, and it can't be moved, shoved, or knocked prone. Nothing larger than Tiny gets past it until the plates are broken or it uncurls."
+  - name: "Reads the Warren"
+    text: "The coilshale is blind and steers entirely by tremor and scent. It will not attack a creature carrying the pheromone-mark of the warren it keeps, and it reacts to the Lyzine web-codes the way a watchdog reacts to its handlers — which is exactly why the spider-queens post them, and exactly the hole an intruder who has stolen a mark can walk through."
+  - name: "Middens-Bred"
+    text: "Raised on rot and carrion, the coilshale has advantage on saving throws against poison and disease and is unbothered by foul air."
+actions:
+  - name: "Multiattack"
+    text: "The coilshale makes one Gnash attack and one Shoulder attack."
+  - name: "Gnash"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) piercing damage from grinding plate-mouth jaws built to crack chitin and bone."
+  - name: "Shoulder"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (2d4 + 2) bludgeoning damage, and a Medium or smaller creature must succeed on a DC 12 Strength saving throw or be pushed 5 feet back down the tunnel as the coilshale reclaims its spot."

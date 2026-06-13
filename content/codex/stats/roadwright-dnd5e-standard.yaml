@@ -1,0 +1,45 @@
+id: roadwright-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Roadwright"
+subtitle: "Huge construct, unaligned"
+defense:
+  ac: 19
+  acSource: "riveted dwarven plate"
+  hp: 243
+  hitDice: "18d12 + 126"
+  speed: { walk: 30, burrow: 20 }
+abilities: { str: 26, dex: 6, con: 24, int: 3, wis: 10, cha: 1 }
+saves: { str: 13, con: 12 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { tremorsense: 120, darkvision: 60, passivePerception: 10 }
+languages: ["understands Dwarvish but can't speak"]
+cr: 15
+traits:
+  - name: "The Last Survey"
+    text: "The roadwright holds, in stamped and pinned plates, the unfinished line of the deep-road it was commissioned to cut, and it drives toward the next unbroken stretch of that line by the shortest cut its tremorsense can read. It ignores creatures as such; anything standing in the surveyed line is spoil to be cleared. It can't be charmed, frightened, bargained with, or turned aside from the line by any means short of an obstacle it cannot cut through or being driven to 0 hit points. An earthshaper who reads the plates can re-survey it — the only way to send it somewhere other than where the dead order points."
+  - name: "Reads the Rock"
+    text: "The roadwright senses the shape and stress of the stone for miles. It can't be surprised while in contact with rock, and it always knows the direction of the nearest fault, thin seam, void, or open gallery."
+  - name: "Siege Engine"
+    text: "The roadwright deals double damage to objects and structures, including worked stone, gates, and the props and lintels that hold a gallery up."
+  - name: "Immutable Form"
+    text: "The roadwright is immune to any spell or effect that would alter its form. It has advantage on saving throws against effects that would seize, slow, or stop its workings, but a geomancer who sets the surrounding rock against its joints can foul the gear-train (see its lore)."
+actions:
+  - name: "Multiattack"
+    text: "The roadwright makes two attacks: one with its Cutting Head and one with its Tread."
+  - name: "Cutting Head"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 10 ft., one target. *Hit:* 30 (4d10 + 8) slashing damage from the turning bore-face. Against an object or structure the damage is doubled."
+  - name: "Tread"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 5 ft., one target. *Hit:* 26 (4d8 + 8) bludgeoning damage, and a Large or smaller creature must succeed on a DC 21 Strength saving throw or be knocked prone and pushed 10 feet as the rolling tread shoulders it aside."
+  - name: "Bore Forward (Recharge 5–6)"
+    text: "The roadwright throws its whole weight into the cut and drives ahead. It moves up to 30 feet in a straight line and every creature in a 40-foot line, 10 feet wide, must make a DC 21 Dexterity saving throw. On a failure a creature takes 55 (10d10) bludgeoning and slashing damage and is left prone in the rubble; on a success it takes half damage and is shoved to the nearer edge of the line. Worked stone and structures in the line take the damage doubled and are breached."

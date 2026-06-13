@@ -1,0 +1,48 @@
+id: creature-sunscald-dnd5e
+system: dnd5e
+variant: standard
+label: "Sunscald"
+subtitle: "Large elemental (light), unaligned"
+defense:
+  ac: 15
+  hp: 110
+  hitDice: "13d10 + 39"
+  speed: { walk: 0, fly: 50, hover: true }
+abilities: { str: 10, dex: 18, con: 16, int: 6, wis: 14, cha: 13 }
+saves: { dex: 7 }
+skills: { perception: 5, stealth: 7 }
+damageVulnerabilities:
+  - "necrotic"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "radiant, poison"
+conditionImmunities:
+  - "blinded"
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Light Body"
+    text: "The sunscald sheds bright light in a 30-foot radius and dim light for an additional 30 feet, and it casts no shadow — it is the source, not the lit thing, and a creature standing before it has its own shadow scoured flat. It can move through a space as narrow as 1 inch wide without squeezing, can't be made invisible, and gains no concealment from darkness. While it occupies a space of dim light or darkness, it has disadvantage on Dexterity (Stealth) checks, because it cannot stop giving itself away."
+  - name: "Glare Camouflage"
+    text: "While in bright light, the sunscald has advantage on Dexterity (Stealth) checks to hide, even while observed and in the open, flattening into a field of glare too strong to look at directly."
+  - name: "No Remains"
+    text: "The sunscald reads as neither living nor undead, and magic that detects, turns, rebukes, commands, restores, or speaks with the dead finds nothing to work on. When it drops to 0 hit points, its body comes apart into raw radiance that drains back toward the nearest Light leyline, leaving no corpse and no residue — only an afterimage on the eye of whoever watched, which fades within the hour. It can't be raised, and its substance can't be harvested."
+actions:
+  - name: "Multiattack"
+    text: "The sunscald makes two Light Lance attacks."
+  - name: "Light Lance"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 120 ft., one target. *Hit:* 15 (2d10 + 4) radiant damage as a narrowed shaft of light burns through it."
+  - name: "Radiant Lash"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) radiant damage."
+  - name: "Searing Flare (Recharge 5–6)"
+    text: "The sunscald floods the air ahead of it with unbearable light in a 30-foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 28 (8d6) radiant damage on a failed save, or half as much damage on a successful one. A creature that fails the save is also blinded until the end of its next turn as the glare overwhelms its sight."

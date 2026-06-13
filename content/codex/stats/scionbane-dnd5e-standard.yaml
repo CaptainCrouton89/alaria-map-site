@@ -1,0 +1,37 @@
+id: scionbane-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Scionbane"
+subtitle: "Large monstrosity (war-beast), neutral evil"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 152
+  hitDice: "16d10 + 64"
+  speed: { walk: 50 }
+abilities: { str: 22, dex: 11, con: 18, int: 6, wis: 14, cha: 12 }
+saves: { str: 10, con: 8, wis: 6 }
+skills: { perception: 6, survival: 6 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "frightened"
+senses: { darkvision: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Heir-Scent"
+    text: "The scionbane catches the living continuation of a bloodline the way a hound catches blood. Given an heirloom, a relative, or a place a line still holds, it can track the nearest inheritor of that line unerringly across any distance, ignoring cold trails, water, and crowds, until that inheritor is dead. While it can sense such an heir within 120 feet, it has advantage on attack rolls against that creature and on Wisdom (Survival) checks to follow it."
+  - name: "Made for the War"
+    text: "The scionbane is a weapon of flesh, not a daemon and not a beast that breeds — every one walking was forged in the God War and none has been made since. It carries no spirit that any road could carry out of the world, and magic that turns or commands undead does nothing to it."
+  - name: "Reliquary Gut"
+    text: "The scionbane was built to end a line and prove it ended, and it swallows the inheritance-token of each house it finishes — a signet, a name-bead, a leaf torn from a register. These fuse over centuries into a hard concretion lodged behind its breastbone. A creature that butchers a slain scionbane recovers the house-stone (see the lore body)."
+actions:
+  - name: "Multiattack"
+    text: "The scionbane makes one Gore attack and one Crushing Slam attack. If both hit the same creature, that creature must succeed on a DC 18 Strength saving throw or be knocked prone."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 20 (3d8 + 6) piercing damage. If the scionbane moved at least 20 feet straight toward the target before the attack, the target takes an extra 10 (3d6) piercing damage."
+  - name: "Crushing Slam"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 6) bludgeoning damage."
+  - name: "Sundering Rush (Recharge 5–6)"
+    text: "The scionbane lowers its head and drives in a straight line up to its speed, passing through the spaces of Large or smaller creatures. Each creature in the line must make a DC 18 Strength saving throw, taking 28 (5d8 + 6) bludgeoning damage and being knocked prone on a failed save, or half as much damage and not knocked prone on a success. It does not provoke opportunity attacks during this move."

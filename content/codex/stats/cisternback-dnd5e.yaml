@@ -1,0 +1,34 @@
+id: cisternback-dnd5e
+system: dnd5e
+variant: standard
+label: "Cisternback"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 51
+  hitDice: "6d10 + 18"
+  speed: { walk: 40 }
+abilities: { str: 18, dex: 10, con: 16, int: 3, wis: 12, cha: 7 }
+saves: { con: 5 }
+skills: { perception: 3 }
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Water Hoard"
+    text: "The cisternback stores water in the fibrous hump behind its shoulders and can cross a month of dry country without drinking. It has advantage on Constitution saving throws against exhaustion caused by heat or thirst. When it dies, the hump holds several gallons of drinkable water for anyone who opens it cleanly before the gut taints it."
+  - name: "Wall of Horns"
+    text: "While the cisternback is within 5 feet of at least one other cisternback, it has a +2 bonus to AC and can't be knocked prone. A closed ring of cisternbacks presents an unbroken hedge of lowered horn."
+  - name: "Charge"
+    text: "If the cisternback moves at least 20 feet straight toward a target and then hits it with a Gore on the same turn, the target takes an extra 9 (2d8) piercing damage and must succeed on a DC 14 Strength saving throw or be knocked prone."
+actions:
+  - name: "Multiattack"
+    text: "The cisternback makes one Gore attack and one Stamp attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage."
+  - name: "Stamp"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one prone creature. *Hit:* 15 (2d10 + 4) bludgeoning damage."
+reactions:
+  - name: "Close Ranks"
+    text: "When a creature the cisternback can see moves within 5 feet of another cisternback, the cisternback can make a Gore attack against that creature."

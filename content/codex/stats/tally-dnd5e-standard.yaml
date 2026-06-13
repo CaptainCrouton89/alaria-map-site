@@ -1,0 +1,67 @@
+id: tally-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Tally"
+subtitle: "Gargantuan swarm of Tiny beasts, neutral evil"
+defense:
+  ac: 17
+  acSource: "diffuse, fast-moving cloud"
+  hp: 261
+  hitDice: "18d20 + 72"
+  speed: { walk: 5, fly: 40 }
+abilities: { str: 6, dex: 16, con: 18, int: 11, wis: 16, cha: 6 }
+saves: { con: 9, wis: 8 }
+skills: { perception: 8 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 60, passivePerception: 18 }
+languages: ["—"]
+cr: 14
+traits:
+  - name: "Swarm"
+    text: "The Tally can occupy another creature's space and vice versa, and can move through any opening large enough for a single fly. It can't regain hit points or gain temporary hit points."
+  - name: "Quorum"
+    text: "The Tally is not a creature but a count of them, and the cold purpose that runs it exists only above a threshold of numbers. While it has more than half its hit points, it acts with a single deliberate will: it can take legendary actions, take lair actions, and use Decide. Once it drops to half its hit points or fewer it has lost too many of itself to hold a quorum — it can no longer take legendary or lair actions, can't use Decide, and fights on as a mindless biting cloud. Reduced to 65 hit points or fewer, or denied the road it has claimed for a full day, the count falls below anything that can re-form and the Tally disperses into ordinary flies."
+  - name: "Decide"
+    text: "At the start of each of its turns, while it holds a quorum, the Tally fixes on one creature it can sense within 120 feet and marks it. Until the start of the Tally's next turn, every fly orients on that creature: the Tally has advantage on attack rolls against the marked creature, and the marked creature has disadvantage on saving throws to resist the Tally's contagion."
+actions:
+  - name: "Multiattack"
+    text: "The Tally makes two Devouring Bites attacks."
+  - name: "Devouring Bites"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 0 ft., one creature in the Tally's space. *Hit:* 28 (8d6) piercing damage, or 14 (4d6) piercing damage if the Tally has half its hit points or fewer. A creature that takes this damage must succeed on a DC 16 Constitution saving throw or contract the grey tithe — a wasting contagion the flies carry between hosts. The disease, not a spell, sets the DC; while diseased a creature's hit point maximum drops by 5 (1d10) at each long rest and it can't recover from any other disease, until the grey tithe is cured."
+bonusActions:
+  - name: "Boil Up"
+    text: "The Tally rises and resettles, moving up to its fly speed. It does not provoke opportunity attacks by leaving a creature's reach."
+legendaryCount: 3
+legendary:
+  - name: "Crawl"
+    text: "The Tally moves up to its speed without provoking opportunity attacks."
+  - name: "Bite"
+    text: "The Tally makes one Devouring Bites attack."
+  - name: "Cast Off a Lesser Swarm (Costs 2 Actions)"
+    text: "The Tally sheds part of itself as a separate Medium swarm of biting flies (treat as a swarm of insects, CR 1/2) into an unoccupied space within 30 feet. The lesser swarm acts on the Tally's initiative, obeys it, and disperses at once if the Tally drops below a quorum. The Tally can have no more than three lesser swarms cast off at a time."
+lairIntro: "On initiative count 20 (losing initiative ties), the Tally takes a lair action to cause one of the following effects while it holds a quorum; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "The Road Goes Black"
+    text: "The cloud thickens over the ground it has claimed. A 20-foot-radius area centered on a point within 120 feet becomes heavily obscured until initiative count 20 on the next round, and a creature that ends its turn there must succeed on a DC 15 Constitution saving throw or be blinded and unable to speak above a whisper until the end of its next turn as flies pack its eyes and mouth."
+  - name: "Carrion Summons"
+    text: "Every biting, burrowing, gnawing thing for a mile answers. Until the next initiative count 20, the ground within 30 feet of a point the Tally can see is difficult terrain, churning with lesser vermin, and a creature that starts its turn there takes 7 (2d6) piercing damage."
+  - name: "Read the Sick"
+    text: "The Tally tastes the air for failing blood. It learns the location of every creature within 1 mile that is below half its hit points or carries a disease, and any one such creature of the Tally's choice must succeed on a DC 15 Wisdom saving throw or be unable to benefit from any effect that would restore its hit points until initiative count 20 on the next round."
+regionalEffects:
+  - name: "The Closed Road"
+    text: "Within 1 mile of the stretch the Tally has claimed, standing water spoils, draft animals sicken and refuse the trail, and open wounds fester within hours. Caravans that can read the country will not cross, and those that cannot do not finish crossing."
+  - name: "A Country of Flies"
+    text: "The air within 6 miles is never quite clear of flies, and the dead — animal or person — are stripped to bone in a day instead of a season. Should the Tally be broken below a quorum and driven from its road, these effects fade over the course of 1d10 days."

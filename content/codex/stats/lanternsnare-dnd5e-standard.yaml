@@ -1,0 +1,40 @@
+id: lanternsnare-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Lanternsnare"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 14
+  acSource: "calcified colony"
+  hp: 58
+  hitDice: "9d10 + 9"
+  speed: { walk: 0, swim: 5 }
+abilities: { str: 14, dex: 8, con: 12, int: 3, wis: 12, cha: 14 }
+saves: { wis: 3 }
+skills: { perception: 3, stealth: 1 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "cold"
+conditionImmunities:
+  - "blinded"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "False Coral"
+    text: "While the lanternsnare remains motionless with its light doused, it is indistinguishable from an ordinary outcrop of the reef. A creature that searches the colony can tell it is alive with a successful DC 14 Intelligence (Nature) check."
+  - name: "Cold Lantern"
+    text: "The colony sheds a pale, heatless light out to 30 feet. A creature that starts its turn within 30 feet and can see the light must succeed on a DC 13 Wisdom saving throw or be charmed until the start of its next turn. While charmed this way, the creature is compelled to use its movement to approach the lanternsnare by the most direct route, and does not avoid the colony's tendrils. A creature that succeeds on the save is immune to this lanternsnare's Cold Lantern for 24 hours. The light can be doused or kindled as a bonus action."
+  - name: "Heavied Water"
+    text: "The water within 10 feet of the colony is drawn dense and slack by the Pelus element bled through the reef. That area is difficult terrain for swimming creatures, and a creature grappled by the lanternsnare swims against the thickened water — it makes checks to escape the grapple with disadvantage."
+  - name: "Toxin-Steeped"
+    text: "The lanternsnare is immune to poison damage and the poisoned condition, and eats the slow-poisoned sweetgill of these reefs as readily as any other fish."
+actions:
+  - name: "Multiattack"
+    text: "The lanternsnare makes two Snaring Tendril attacks."
+  - name: "Snaring Tendril"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 15 ft., one creature. *Hit:* 7 (1d10 + 2) bludgeoning damage, and the target is grappled (escape DC 12). Until the grapple ends, the target is pulled 10 feet toward the colony at the start of each of the lanternsnare's turns. The lanternsnare can hold up to four creatures grappled at once."
+  - name: "Communicant's Draught"
+    text: "The lanternsnare folds its feeding-polyps over one creature it is grappling within 5 feet. The target must make a DC 12 Constitution saving throw, taking 14 (4d6) acid damage on a failed save, or half as much on a success."

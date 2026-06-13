@@ -1,0 +1,41 @@
+id: skeinwane-dnd5e
+system: dnd5e
+variant: standard
+label: "Skeinwane"
+subtitle: "Medium aberration (spirit), neutral evil"
+defense:
+  ac: 15
+  acSource: "shifting mist"
+  hp: 120
+  hitDice: "16d8 + 48"
+  speed: { walk: 30, fly: 30, hover: true }
+abilities: { str: 10, dex: 16, con: 16, int: 16, wis: 17, cha: 18 }
+saves: { int: 6, wis: 6, cha: 7 }
+skills: { deception: 7, insight: 6, perception: 6, stealth: 6 }
+damageResistances:
+  - "psychic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 120, blindsight: 30, passivePerception: 16 }
+languages: ["Common, and every tongue of the names it wears", "telepathy 60 ft."]
+cr: 8
+traits:
+  - name: "Wears a Stolen Name"
+    text: "The skeinwane speaks in the voice and true name of the last person whose name it peeled. A creature that knew that person must succeed on a DC 15 Wisdom (Insight) check to sense that something is wrong; in fog or dim light it makes that check with disadvantage."
+  - name: "Mist-Cloaked"
+    text: "While in fog, mist, or heavy obscurement — the standing weather of the Tolkarsus gorge — the skeinwane is invisible, and it can take the Hide action as a bonus action."
+  - name: "Reads the Dying"
+    text: "The skeinwane has advantage on Peel the Name against, and on attack rolls against, any creature that is dying (at 0 hit points) or whose name it already holds."
+  - name: "Held Names"
+    text: "The skeinwane carries every name it has peeled and not yet spent, and it is not undead — turning the undead does nothing to it. When it drops to 0 hit points, all held names come loose at once: a living creature whose name it held recovers that name over the next day, and a name taken from someone now dead settles to the nearest mind able to keep it."
+actions:
+  - name: "Multiattack"
+    text: "The skeinwane makes two Spectral Talon attacks, or one Spectral Talon and uses Borrowed Voice."
+  - name: "Spectral Talon"
+    text: "*Melee Spell Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) psychic damage."
+  - name: "Peel the Name (Recharge 5–6)"
+    text: "The skeinwane fixes on one creature it can see within 30 feet and lifts at its true name. The target must make a DC 15 Charisma saving throw, taking 18 (4d8) psychic damage and having its name peeled on a failure, or half as much damage and no other effect on a success. While its name is peeled, other creatures have disadvantage on checks to recall, name, or describe the target, the target can't be the willing or unwilling subject of a spell that uses its name, and the skeinwane wears the name. A creature that dies while its name is peeled has that name kept by the skeinwane, recoverable only when the skeinwane is destroyed; otherwise the name returns over the following day once the skeinwane no longer wears it."
+  - name: "Borrowed Voice (Recharge 4–6)"
+    text: "The skeinwane calls one creature within 60 feet by a name it wears that is dear to that creature. The target must succeed on a DC 15 Wisdom saving throw or be charmed until the end of its next turn and use its movement on its turn to approach the skeinwane by the safest available route."

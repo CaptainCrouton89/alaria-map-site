@@ -1,0 +1,49 @@
+id: quernmaw-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Quernmaw"
+subtitle: "Gargantuan beast (titan-blooded), unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor, blood-mineralized hide"
+  hp: 314
+  hitDice: "17d20 + 136"
+  speed: { walk: 50 }
+abilities: { str: 28, dex: 8, con: 26, int: 3, wis: 14, cha: 9 }
+saves: { str: 14, con: 13, wis: 7 }
+skills: { perception: 7 }
+conditionImmunities:
+  - "frightened"
+  - "prone"
+senses: { darkvision: 60, passivePerception: 17 }
+languages: ["—"]
+cr: 16
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the quernmaw fails a saving throw, it can choose to succeed instead."
+  - name: "Titan-Blooded"
+    text: "Generations of grazing the titan-grave have driven titan matter into the quernmaw's blood and bone, and that matter resists the workings of the living world the way titan bone holds a Deoric charge. The quernmaw has advantage on saving throws against spells and other magical effects, and a creature that drinks its blood or carries its bone can buffer a charge with it — weakly, and not for long."
+  - name: "Siege Monster"
+    text: "The quernmaw deals double damage to objects and structures. A drystone wall, a switchback's cut bank, a gate barring a pass — none of it survives its shoulder."
+  - name: "Unstoppable Plod"
+    text: "Difficult terrain made of rock, scree, or rubble costs the quernmaw no extra movement, and its speed can't be reduced below 25 feet by any effect. Once it has chosen a line of march it is very hard to turn."
+actions:
+  - name: "Multiattack"
+    text: "The quernmaw makes two Gore attacks and one Stamp attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 10 ft., one target. *Hit:* 25 (3d10 + 9) piercing damage. If the target is a Large or smaller creature, it must succeed on a DC 20 Strength saving throw or be pushed up to 15 feet and knocked prone."
+  - name: "Stamp"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 5 ft., one prone, grappled, or Medium or smaller target. *Hit:* 28 (3d12 + 9) bludgeoning damage."
+  - name: "Furrowing Charge (Recharge 5–6)"
+    text: "The quernmaw lowers its head and drives forward, re-cutting the ground as it goes. It moves up to its speed in a straight line and every creature in a 60-foot line 10 feet wide must make a DC 20 Dexterity saving throw, taking 33 (6d10) bludgeoning damage and being knocked prone on a failure, or half as much damage and not prone on a success. The line of churned, furrowed rock it leaves becomes difficult terrain."
+reactions:
+  - name: "Sheltering Gore"
+    text: "When an enemy moves within 10 feet of a creature the quernmaw is standing over — a calf, or anything within 5 feet of it — the quernmaw makes one Gore attack against that enemy."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The quernmaw makes a Wisdom (Perception) check."
+  - name: "Gore"
+    text: "The quernmaw makes one Gore attack."
+  - name: "Lumbering Heave (Costs 2 Actions)"
+    text: "The quernmaw moves up to half its speed without provoking opportunity attacks. Each creature it moves within 5 feet of must succeed on a DC 20 Strength saving throw or be knocked prone in its wake."

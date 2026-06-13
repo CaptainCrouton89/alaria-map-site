@@ -1,0 +1,36 @@
+id: hushfluke-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Clot of Hushflukes"
+subtitle: "Medium swarm of Tiny beasts, unaligned"
+defense:
+  ac: 12
+  acSource: "natural agility"
+  hp: 27
+  hitDice: "6d8"
+  speed: { walk: 5, swim: 30, climb: 20 }
+abilities: { str: 9, dex: 14, con: 11, int: 1, wis: 9, cha: 2 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, passivePerception: 9 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Swarm"
+    text: "The clot can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny worm. The clot can't regain hit points or gain temporary hit points."
+  - name: "Painless Bite"
+    text: "A creature bitten by the clot does not feel the bite. It takes the damage, but a creature unaware of the clot has no automatic prompt to notice it is bleeding — it registers only as a cold numbness — until it makes a Wisdom (Perception) check or another creature points it out."
+  - name: "Riding Latch"
+    text: "The clot has advantage on attack rolls against a creature it bit on its previous turn — the flukes that took hold do not let go."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 10 (4d4) piercing damage, or 5 (2d4) piercing damage if the swarm has half its hit points or fewer. A creature that takes this damage must succeed on a DC 11 Constitution saving throw or contract grey wilt (a wasting disease the flukes carry between hosts; the disease, not a spell, sets the DC)."

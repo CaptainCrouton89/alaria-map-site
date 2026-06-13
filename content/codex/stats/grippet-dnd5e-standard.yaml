@@ -1,0 +1,37 @@
+id: grippet-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Scrabble of Grippets"
+subtitle: "Medium swarm of Tiny beasts, unaligned"
+defense:
+  ac: 12
+  acSource: "natural armor"
+  hp: 36
+  hitDice: "8d8"
+  speed: { walk: 20, climb: 30 }
+abilities: { str: 6, dex: 15, con: 11, int: 2, wis: 11, cha: 4 }
+skills: { perception: 2 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, darkvision: 60, passivePerception: 12 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny beast. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Underside Cling"
+    text: "The grippets move across walls, ceilings, and the inverted reaches of the slab's underside as easily as level ground, ignoring the uneven pull and needing no check to keep their grip. A grippet that is somehow flung loose simply catches the nearest stone and scuttles on."
+  - name: "Carrion Sense"
+    text: "The swarm has advantage on Wisdom (Perception) checks that rely on smell, and can sense fresh carrion or spilled blood within 120 feet."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 14 (4d6) piercing damage, or 7 (2d6) if the swarm has half its hit points or fewer."

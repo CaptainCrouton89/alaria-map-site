@@ -1,0 +1,34 @@
+id: skelhound-dnd5e
+system: dnd5e
+variant: standard
+label: "Skelhound"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 78
+  hitDice: "12d8 + 24"
+  speed: { walk: 50, climb: 40 }
+abilities: { str: 16, dex: 18, con: 15, int: 6, wis: 14, cha: 8 }
+saves: { dex: 7, wis: 5 }
+skills: { perception: 5, stealth: 7, athletics: 6 }
+senses: { blindsight: 60, darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Pack Tactics"
+    text: "The skelhound has advantage on an attack roll against a creature if at least one of the skelhound's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Wallrunner"
+    text: "The labyrinth's gravity runs the wrong way and runs unevenly, and the skelhound is built for it. It can climb difficult surfaces, including straight up walls and across ceilings, without an ability check, and moving along a wall or ceiling doesn't provoke opportunity attacks from creatures bound to the floor."
+  - name: "Echo-Hunter"
+    text: "The skelhound is blind beyond the range of its blindsight. In the lightless corridors it runs prey by the echo of breath and footfall off the stone, and silence is no cover from it — a held breath only narrows the place it listens."
+actions:
+  - name: "Multiattack"
+    text: "The skelhound makes one Bite attack and one Raking Forelimbs attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage. If the target is prone or restrained, the bite deals an extra 7 (2d6) damage."
+  - name: "Raking Forelimbs"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage. If the target is Medium or smaller, it must succeed on a DC 14 Strength saving throw or be knocked prone as the skelhound rakes its footing out from under it."
+reactions:
+  - name: "Coordinated Takedown"
+    text: "When an ally the skelhound can see within 30 feet hits a creature with an attack, the skelhound can move up to half its speed toward that creature. This movement doesn't provoke opportunity attacks."

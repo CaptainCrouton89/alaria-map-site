@@ -1,0 +1,29 @@
+id: sodkin-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Sodkin"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 14
+  hitDice: "3d6 + 3"
+  speed: { walk: 30, burrow: 15 }
+abilities: { str: 8, dex: 14, con: 12, int: 3, wis: 12, cha: 6 }
+skills: { perception: 3, stealth: 4 }
+senses: { darkvision: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Pack Tactics"
+    text: "The sodkin has advantage on an attack roll against a creature if at least one of its colony-mates is within 5 feet of the creature and the colony-mate isn't incapacitated."
+  - name: "Keen Hearing and Smell"
+    text: "The sodkin has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+  - name: "Warren-Born"
+    text: "The sodkin can burrow through packed earth, sod, and loose stone, leaving a tunnel 1 foot in diameter behind it. It knows the layout of its home warren by scent and air-current and never loses its way underground."
+actions:
+  - name: "Gnawing Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage from the chisel-teeth."
+reactions:
+  - name: "Alarm Whistle"
+    text: "When the sodkin sees a creature larger than itself approach within 60 feet, it can loose a shrill whistle. Each sodkin within 60 feet that can hear it can immediately move up to its speed toward its nearest burrow entrance without provoking opportunity attacks."

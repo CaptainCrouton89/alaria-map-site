@@ -1,0 +1,39 @@
+id: creature-murrain-hound-dnd5e
+system: dnd5e
+variant: standard
+label: "Murrain-hound"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 65
+  hitDice: "10d8 + 20"
+  speed: { walk: 50 }
+abilities: { str: 14, dex: 16, con: 15, int: 4, wis: 13, cha: 7 }
+skills: { perception: 3, stealth: 5 }
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Pack Tactics"
+    text: "The murrain-hound has advantage on an attack roll against a creature if at least one of the hound's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Keen Smell"
+    text: "The hound has advantage on Wisdom (Perception) checks that rely on smell, and it can smell sickness, fresh blood, and dying flesh with particular sharpness."
+  - name: "Carrion Sense"
+    text: "The hound can pinpoint, by scent, any diseased, dying, or recently dead creature within 1 mile. Where a pack gathers near the living, a wasting sickness is already moving among them, whether or not anyone has yet named it."
+  - name: "Plague Carrier"
+    text: "The hound is a reservoir of the wasting sickness it spreads but is itself immune to it; the sores breaking across its hide are the disease, not an illness afflicting the hound. Its blood, hide, and the ground it beds on remain contagious. A creature that eats the hound's flesh, handles its carcass, or skins it without precaution must succeed on a DC 12 Constitution saving throw or contract the murrain (see Bite)."
+actions:
+  - name: "Multiattack"
+    text: "The murrain-hound makes one Bite attack and one Claw attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) piercing damage. If the target is a creature, it must succeed on a DC 12 Constitution saving throw or contract the murrain. While infected, the creature is poisoned; every 24 hours it repeats the save, reducing its hit point maximum by 5 (1d10) on a failure and ending the disease on a success. The disease ends if a remedy restores the lost maximum. The creature dies if the murrain reduces its hit point maximum to 0 — and a pack will return for the body."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) slashing damage."
+bonusActions:
+  - name: "Skirmish"
+    text: "The murrain-hound takes the Dash or Disengage action, breaking off to circle and harry rather than stand and trade blows."

@@ -1,0 +1,33 @@
+id: cragstoop-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cragstoop"
+subtitle: "Huge monstrosity, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 147
+  hitDice: "14d12 + 56"
+  speed: { walk: 10, fly: 80 }
+abilities: { str: 18, dex: 17, con: 18, int: 4, wis: 15, cha: 8 }
+saves: { dex: 7, con: 8, wis: 6 }
+skills: { perception: 6 }
+senses: { darkvision: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Sky-Stone Ballast"
+    text: "The cragstoop swallows small fallen sky-stones and holds them in a stone-lined crop to trim its weight, the way a sky-ship hangs from its lift-stone. While it carries ballast it can hover, and it loses no altitude when it takes no action to stay aloft. Spent or killed, the freed stones work loose and float upward on their own."
+  - name: "Keen Sight"
+    text: "The cragstoop has advantage on Wisdom (Perception) checks that rely on sight. From its hunting altitude it can pick a single grazing animal out of a herd a mile below."
+  - name: "Flyby"
+    text: "The cragstoop doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+actions:
+  - name: "Multiattack"
+    text: "The cragstoop makes two attacks with Loose Shard, or two Talon attacks, or one of each."
+  - name: "Talon"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) slashing damage."
+  - name: "Loose Shard"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 120/480 ft., one target directly below the cragstoop. *Hit:* 17 (2d12 + 4) bludgeoning damage as a dropped sky-stone shard punches down out of the thin air."
+  - name: "Ballast Drop (Recharge 5–6)"
+    text: "The cragstoop folds and voids its whole crop of sky-stones onto a point it can see within 120 feet directly below it. Each creature in a 15-foot-radius cylinder 40 feet high must make a DC 15 Dexterity saving throw, taking 28 (8d6) bludgeoning damage on a failure, or half as much on a success. The shards bury themselves in the ground on impact, then work free and rise over the following minute."

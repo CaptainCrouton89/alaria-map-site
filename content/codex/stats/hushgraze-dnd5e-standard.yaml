@@ -1,0 +1,39 @@
+id: hushgraze-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Hushgraze"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 144
+  hitDice: "17d10 + 51"
+  speed: { fly: 40, hover: true }
+abilities: { str: 8, dex: 16, con: 16, int: 7, wis: 18, cha: 14 }
+saves: { wis: 8, cha: 6 }
+skills: { perception: 8, insight: 8, stealth: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 60, darkvision: 60, passivePerception: 18 }
+languages: ["telepathy 120 ft."]
+cr: 9
+traits:
+  - name: "Grazes the Shed Thought"
+    text: "The Hushgraze feeds on the thin layer of intention every thinking creature sheds into the Psywinds. It senses, through blindsight, the location of any creature within 60 ft. that can form an intent, and knows whether that creature is holding a plan it means to act on."
+  - name: "Becalmed Wake"
+    text: "A creature that ends its turn within 10 ft. of the Hushgraze can't take reactions until the start of its next turn."
+actions:
+  - name: "Multiattack"
+    text: "The Hushgraze makes two Filament Lash attacks."
+  - name: "Filament Lash"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 12 (2d8 + 3) psychic damage, and the target can't take reactions until the start of its next turn."
+  - name: "Crop the Intent (Recharge 4–6)"
+    text: "The Hushgraze grazes the intention off every mind in a 30-foot cone. Each creature in the area must make a DC 16 Wisdom saving throw. On a failure, until the end of its next turn the creature can't take reactions, can't take the Ready action, and any concentration it was holding ends; if it fails by 5 or more, it is instead stunned until the end of its next turn as it loses hold of every intention at once. On a success, the creature is unaffected."
+reactions:
+  - name: "Snatch the Thought"
+    text: "When a creature the Hushgraze can sense within 30 ft. readies an action or begins casting a spell, the Hushgraze forces it to make a DC 16 Wisdom saving throw. On a failure, the readied action or spell is grazed away and wasted (a spell of 1st level or higher expends its slot)."

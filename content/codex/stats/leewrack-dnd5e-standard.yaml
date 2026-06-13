@@ -1,0 +1,44 @@
+id: leewrack-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Leewrack"
+subtitle: "Huge elemental, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 184
+  hitDice: "16d12 + 80"
+  speed: { fly: 60, hover: true }
+abilities: { str: 20, dex: 18, con: 20, int: 6, wis: 12, cha: 10 }
+saves: { str: 9, dex: 8, con: 9 }
+skills: { perception: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 12
+traits:
+  - name: "Living Current"
+    text: "The Leewrack is a length of astral current given a crude appetite. It does not occupy a fixed shape; it floods and thins through the weightless medium. Any object kept aloft by an astral stone — a sky-ship, a netted lift-stone, a drifting cargo — that begins its turn within 100 ft. of the Leewrack is drawn 30 ft. toward it along the current, with no save, as the medium it rides is hauled the same way."
+  - name: "Diffuse"
+    text: "The Leewrack can move through a space as narrow as 1 ft. wide without squeezing, and can occupy another creature's space."
+actions:
+  - name: "Multiattack"
+    text: "The Leewrack makes two Stone Hurl attacks, or two Slam attacks."
+  - name: "Stone Hurl"
+    text: "*Ranged Weapon Attack:* +9 to hit, range 60/240 ft., one target. *Hit:* 27 (4d10 + 5) bludgeoning damage. If the target is a Large or smaller creature it must succeed on a DC 17 Strength saving throw or be knocked prone by the buoyant stone driven into it."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 18 (3d8 + 5) bludgeoning damage."
+  - name: "Beaching Surge (Recharge 5–6)"
+    text: "The Leewrack throws its whole mass forward in a 60-foot line that is 10 feet wide. Each creature in the line must make a DC 17 Dexterity saving throw, taking 45 (10d8) bludgeoning damage and being pushed 30 ft. and knocked prone on a failure, or half as much damage and no push on a success. A sky-ship caught in the line is driven off its current and toward the nearest mass of buoyant stone."

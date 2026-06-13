@@ -1,0 +1,32 @@
+id: swathe-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Swathe"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 90
+  hitDice: "12d10 + 24"
+  speed: { walk: 40, burrow: 10 }
+abilities: { str: 18, dex: 16, con: 15, int: 3, wis: 14, cha: 6 }
+saves: { dex: 6, con: 5, wis: 5 }
+skills: { perception: 5, stealth: 9 }
+senses: { tremorsense: 30, darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Grass Shroud"
+    text: "While the swathe lies motionless in grassland, it is indistinguishable from a patch of wind-flattened grass. A creature must succeed on a Wisdom (Perception) check contested by the swathe's Dexterity (Stealth) to notice it before it strikes."
+  - name: "Killing Lunge"
+    text: "On the first hit the swathe lands against a creature that has not yet taken a turn in combat, the target takes an extra 14 (4d6) damage. Almost everything the swathe kills, it kills in that first second."
+actions:
+  - name: "Multiattack"
+    text: "The swathe makes one Lunge attack and one Smother attack."
+  - name: "Lunge"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage as the swathe throws its flat body up out of the thatch."
+  - name: "Smother"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one Large or smaller creature. *Hit:* 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 15) and restrained. Until this grapple ends the target is blinded and begins to suffocate, pinned flat beneath the swathe's body in the grass, and the swathe can't Smother another target."
+bonusActions:
+  - name: "Flatten"
+    text: "The swathe presses into the grass and takes the Hide action, even while being observed, so long as it is in grassland. If it is grappling a creature, that creature goes flat with it — and where the two lay, there is only a body-shaped swathe of pressed grass and no swathe to be found."

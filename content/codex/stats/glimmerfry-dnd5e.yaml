@@ -1,0 +1,35 @@
+id: glimmerfry-dnd5e
+system: dnd5e
+variant: standard
+label: "Shoal of Glimmerfry"
+subtitle: "Large swarm of Tiny beasts, unaligned"
+defense:
+  ac: 12
+  hp: 18
+  hitDice: "4d8"
+  speed: { swim: 40 }
+abilities: { str: 3, dex: 14, con: 11, int: 1, wis: 8, cha: 4 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { passivePerception: 9 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Swarm"
+    text: "The shoal can occupy another creature's space and vice versa, and can move through any opening large enough for a single glimmerfry. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Water Breathing"
+    text: "The shoal can breathe only underwater."
+  - name: "Filter-Grazer"
+    text: "A glimmerfry eats only the drifting motes of the reef-water and cannot bite a thing larger than a fingernail. The shoal attacks only when something blunders through it or strips the cloud it is feeding on; left alone it sieves the water and ignores swimmers entirely."
+actions:
+  - name: "Sieving Rasp"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 7 (2d6) piercing damage as ten thousand pinhead mouths rasp at once, or 3 (1d6) piercing damage if the shoal has half its hit points or fewer."

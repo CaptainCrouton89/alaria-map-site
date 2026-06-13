@@ -1,0 +1,74 @@
+id: litanarch-dnd5e
+system: dnd5e
+variant: standard
+label: "Litanarch"
+subtitle: "Medium aberration (spirit), lawful evil"
+defense:
+  ac: 17
+  acSource: "spectral wards"
+  hp: 209
+  hitDice: "22d8 + 110"
+  speed: { fly: 40, hover: true }
+abilities: { str: 10, dex: 16, con: 20, int: 19, wis: 18, cha: 22 }
+saves: { int: 9, wis: 9, cha: 11 }
+skills: { history: 14, insight: 9, perception: 9 }
+damageResistances:
+  - "necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+senses: { darkvision: 120, truesight: 30, passivePerception: 19 }
+languages: ["every tongue its hoarded names knew in life", "telepathy 120 ft."]
+cr: 14
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the litanarch fails a saving throw, it can choose to succeed instead."
+  - name: "Hoard of Names"
+    text: "The litanarch holds the true names of dozens of the dead. While it holds at least one, it can't be the target of any spell or effect that requires its name, divination that would locate or read it fails, and no working can compel it to speak its own true name. When it is reduced to 0 hit points, every spirit whose name it alone still held is forgotten in the same instant and ends permanently."
+  - name: "Incorporeal Procession"
+    text: "The litanarch can move through creatures and solid objects as difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+  - name: "The Court Heeds It"
+    text: "While an allied haunt the litanarch remembers is within 60 feet and able to perceive it, that haunt has advantage on saving throws and can't be turned, rebuked, or commanded by an outside effect."
+  - name: "Kept From Crossing"
+    text: "The litanarch is not undead. It stayed in the world by making itself unforgettable, and no road runs beneath it; an effect that turns, rebukes, or commands the undead does nothing to it."
+actions:
+  - name: "Multiattack"
+    text: "The litanarch uses Toll a Name if it is available, then makes one Withering Verse attack. If Toll a Name is not available, it makes two Withering Verse attacks."
+  - name: "Withering Verse"
+    text: "*Ranged Spell Attack:* +11 to hit, range 60 ft., one target. *Hit:* 15 (2d8 + 6) psychic damage as a line of the litany rubs at the edge of the target's self."
+  - name: "Toll a Name (Recharge 5–6)"
+    text: "The litanarch speaks toward one creature it can see within 60 feet and begins to enter its true name in the hoard. The target must make a DC 19 Charisma saving throw, taking 27 (6d8) psychic damage and becoming Entered on a failure, or half as much damage and no other effect on a success. While Entered, a creature has disadvantage on saving throws against the litanarch, can't regain hit points, and can't be raised or resurrected. A creature that dies while Entered has its true name taken into the hoard: it is forgotten by all who knew it and can't be restored to life while the litanarch lives. An Entered creature repeats the save at the end of each of its turns, ending the effect on a success, and the effect also ends if it finishes a long rest and is reminded of its own name by another creature."
+  - name: "Recite the Roll (Recharge 6)"
+    text: "The litanarch recites its court. Each allied haunt it remembers within 60 feet regains 15 hit points and can immediately move up to its speed and make one attack."
+  - name: "Sovereign's Rebuke"
+    text: "Each creature of the litanarch's choice within 30 feet that can hear it must succeed on a DC 19 Wisdom saving throw or be frightened for 1 minute. A frightened creature repeats the save at the end of each of its turns, ending the effect on itself on a success."
+legendaryCount: 3
+legendary:
+  - name: "Withering Verse"
+    text: "The litanarch makes one Withering Verse attack."
+  - name: "Recite a Name"
+    text: "One allied haunt the litanarch remembers within 60 feet regains 10 hit points and ends one condition affecting it."
+  - name: "Procession (Costs 2 Actions)"
+    text: "The litanarch moves up to its fly speed without provoking opportunity attacks. Each Entered creature it passes within 5 feet takes 9 (2d8) psychic damage."
+lairIntro: "On initiative count 20 (losing initiative ties), the litanarch takes a lair action to cause one of the following; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "The City Seals"
+    text: "Fused-stone doors slam and rubble heaves up across the dead streets. One creature the litanarch can see must succeed on a DC 19 Dexterity saving throw or be restrained by shifting stone until initiative count 20 on the next round."
+  - name: "The Walls Recite"
+    text: "Names whisper from every surface of the ruin. Each non-haunt creature in the lair must succeed on a DC 19 Wisdom saving throw or, until initiative count 20 on the next round, forget the name of one ally of the litanarch's choice — unable to speak it or to target that ally by name."
+  - name: "A Subject Rises"
+    text: "One of the dead city's own rises at the litanarch's word. A lesser haunt under the litanarch's command appears in an unoccupied space within 60 feet."
+regionalEffects:
+  - name: "The Unforgetting Dead"
+    text: "Within 1 mile of the lair, the dead do not decay and the recently dead are not held in memory by the living outside the ruin, who find the name on the tip of the tongue and never quite said."
+  - name: "Creeping Misnaming"
+    text: "A creature that spends more than an hour within 1 mile of the lair must succeed on a DC 15 Wisdom saving throw or misremember the name of one companion until it leaves. Should the litanarch be destroyed, these effects fade over 1d10 days as the names it held scatter into forgetting."

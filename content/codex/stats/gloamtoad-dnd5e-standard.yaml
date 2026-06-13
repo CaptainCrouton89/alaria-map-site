@@ -1,0 +1,30 @@
+id: gloamtoad-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Gloamtoad"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 12
+  acSource: "natural armor"
+  hp: 52
+  hitDice: "7d10 + 14"
+  speed: { walk: 20, swim: 30 }
+abilities: { str: 15, dex: 12, con: 15, int: 2, wis: 12, cha: 5 }
+skills: { perception: 3, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Hummock Camouflage"
+    text: "Sitting motionless under a crust of silt and swamp-moss, the gloamtoad is indistinguishable from a hummock of solid ground. It has advantage on Dexterity (Stealth) checks made while it does not move, and a creature must succeed on a DC 15 Wisdom (Perception) check to pick it out from the mire before it strikes."
+  - name: "Fog-Touched"
+    text: "While in fog or heavy obscurement — the ordinary weather of Ogzwad — the gloamtoad is treated as invisible to any creature relying on sight until it makes an attack."
+  - name: "Standing Leap"
+    text: "The gloamtoad's long jump is up to 20 feet and its high jump up to 10 feet, with or without a running start."
+actions:
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) piercing damage, and a Medium or smaller target is grappled (escape DC 12). Until this grapple ends, the gloamtoad can't bite another target."
+  - name: "Tongue"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 15 ft., one Medium or smaller creature. *Hit:* the target is pulled up to 10 feet toward the gloamtoad, and if the gloamtoad has a hand free — it does not — it could grapple; instead the target must immediately succeed on a DC 12 Dexterity saving throw or be knocked prone in the mire within reach of the gloamtoad's bite."
+  - name: "Swallow"
+    text: "The gloamtoad makes one bite attack against a Small or smaller creature it is grappling. If the attack hits, the target is swallowed and the grapple ends. The swallowed target is blinded and restrained, has total cover against attacks from outside the gloamtoad, and takes 7 (2d6) acid damage at the start of each of the gloamtoad's turns. The gloamtoad can have only one creature swallowed at a time. If the gloamtoad takes 10 damage or more on a single turn from the swallowed creature, it must succeed on a DC 11 Constitution saving throw at the end of that turn or regurgitate the creature, which falls prone within 5 feet. If the gloamtoad dies, a swallowed creature is no longer restrained and can escape from the corpse using 5 feet of movement, exiting prone."

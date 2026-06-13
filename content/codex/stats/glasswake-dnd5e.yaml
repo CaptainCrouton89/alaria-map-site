@@ -1,0 +1,37 @@
+id: glasswake-dnd5e
+system: dnd5e
+variant: standard
+label: "Glasswake"
+subtitle: "Large ooze, unaligned"
+defense:
+  ac: 8
+  hp: 68
+  hitDice: "8d10 + 24"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 16, dex: 6, con: 16, int: 1, wis: 8, cha: 2 }
+damageVulnerabilities:
+  - "cold"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "False Spring"
+    text: "While the glasswake remains motionless on open ground, it is indistinguishable from a shallow pool of clear standing water or a shimmer of heat-mirage. A creature that studies it can discern its true nature with a successful DC 13 Intelligence (Investigation) check, or by any means that reveals the unseen. A thirsty creature that approaches to drink moves into reach."
+  - name: "Transparent"
+    text: "Even in motion the glasswake is all but invisible against the salt-crust. It has advantage on Dexterity (Stealth) checks, and any creature that has not noticed it is surprised by it when it first attacks."
+  - name: "Crystalline Death"
+    text: "When the glasswake dies it neither melts, rots, nor seeps away. Over the next minute its whole mass hardens into a sheet of pale salt-glass fused to the ground. A creature engulfed when it died is held within the hardening pane (restrained; freeing it requires shattering the glass), pressed flat inside like an insect in amber."
+actions:
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) bludgeoning damage plus 3 (1d6) necrotic damage as moisture is drawn off, and the target can't regain hit points until the start of the glasswake's next turn."
+  - name: "Engulf"
+    text: "The glasswake moves up to its speed, and can enter the space of any Large or smaller creature it passes. Whenever it enters a creature's space, that creature must make a DC 13 Dexterity saving throw. On a success, the creature can choose to be pushed 5 feet out of the glasswake's path; a creature that chooses not to be pushed, or that fails the save, is engulfed. An engulfed creature is blinded, restrained, can't breathe, is fully enclosed, and takes 10 (3d6) necrotic damage at the start of each of the glasswake's turns as it is dried out. The glasswake can hold one Large creature or two Medium-or-smaller creatures at a time. An engulfed creature can escape by using its action to make a DC 13 Strength check, moving to a space within 5 feet of the glasswake on a success."

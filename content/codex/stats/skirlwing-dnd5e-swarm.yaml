@@ -1,0 +1,37 @@
+id: skirlwing-dnd5e-swarm
+system: dnd5e
+variant: swarm
+label: "Swarm of Skirlwings"
+subtitle: "Medium swarm of Tiny beasts, unaligned"
+defense:
+  ac: 12
+  hp: 44
+  hitDice: "8d8 + 8"
+  speed: { walk: 10, fly: 40 }
+abilities: { str: 6, dex: 15, con: 12, int: 1, wis: 12, cha: 4 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, passivePerception: 11 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Wind-Borne Front"
+    text: "On the open steppe the swarm rides the prevailing wind as a single moving wall. While moving downwind it can use the Dash action as a bonus action, and a creature trying to outrun it downwind has disadvantage on the contested check. The nomads do not flee a skirling front straight; they cut across the wind."
+  - name: "Blinding Cloud"
+    text: "A creature that starts its turn in the swarm's space is blinded until the start of its next turn as the insects pack into its eyes, nose, and mouth."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half its hit points or fewer."
+  - name: "Skirling Din (Recharge 5–6)"
+    text: "The swarm lifts a sudden, deafening shriek that carries across the flat country. Each creature within 20 feet of the swarm must make a DC 11 Constitution saving throw. On a failure, a creature is deafened for 1 minute and frightened of the swarm until the end of its next turn; on a success, it is deafened until the end of its next turn. A creature can repeat the saving throw at the end of each of its turns to end the deafness, ending the effect on itself on a success. Beasts and mounts make this save with disadvantage."

@@ -1,0 +1,66 @@
+id: undermaul-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Undermaul"
+subtitle: "Gargantuan monstrosity (titan), unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 262
+  hitDice: "15d20 + 105"
+  speed: { walk: 20, climb: 40, burrow: 30 }
+abilities: { str: 28, dex: 8, con: 24, int: 3, wis: 12, cha: 10 }
+saves: { str: 14, con: 12, wis: 6 }
+skills: { perception: 6 }
+damageResistances:
+  - "fire"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "prone"
+senses: { tremorsense: 120, darkvision: 60, blindsight: 30, passivePerception: 16 }
+languages: ["—"]
+cr: 15
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Undermaul fails a saving throw, it can choose to succeed instead."
+  - name: "Reshapes the Maze"
+    text: "The Undermaul can burrow through solid rock at its burrow speed, leaving behind a tunnel roughly 20 feet wide. Corridors it grinds through often collapse shut behind it or open where no passage was — which is why the maps of the labyrinth go stale wherever it has hauled, and why no two charts of its stretch ever agree."
+  - name: "Slab-Gripped"
+    text: "The Undermaul grips the underside of the world and treats every surface — floor, wall, or ceiling — as solid ground. It ignores the uneven, inverted pull of the labyrinth, can't be knocked prone, and can't be moved against its will."
+  - name: "Parasite-Crusted"
+    text: "Grippets, gallowstrides, and lesser scavengers ride the Undermaul's hide in their thousands, feeding on what it sheds and on what it kills. A creature that hits the Undermaul with a melee attack while within 5 feet of it is bitten by dislodged grippets, taking 3 (1d6) piercing damage."
+actions:
+  - name: "Multiattack"
+    text: "The Undermaul makes two attacks: one with its bite and one with its slam."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 10 ft., one target. *Hit:* 22 (3d8 + 9) piercing damage. If the target is a Large or smaller creature, it is grappled (escape DC 22). Until this grapple ends, the target is restrained, and the Undermaul can't bite another target."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 23 (4d6 + 9) bludgeoning damage. If the target is a Huge or smaller creature, it must succeed on a DC 22 Strength saving throw or be pushed 15 feet away and knocked sprawling off its footing."
+  - name: "Swallow"
+    text: "The Undermaul makes one bite attack against a Large or smaller creature it is grappling. If the attack hits, the target takes the bite damage, the grapple ends, and the target is swallowed into the grinding gut. A swallowed creature is blinded and restrained, has total cover against attacks and effects outside the Undermaul, and takes 17 (5d6) acid damage at the start of each of the Undermaul's turns. If the Undermaul takes 30 damage or more on a single turn from a creature inside it, the Undermaul must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet. If the Undermaul dies, a swallowed creature is no longer restrained and can escape the corpse using 20 feet of movement, exiting prone."
+  - name: "Sunder Corridor (Recharge 5–6)"
+    text: "The Undermaul heaves its whole bulk against the surrounding rock. Each creature in a 30-foot cube originating from the Undermaul must make a DC 20 Dexterity saving throw. On a failure, a creature takes 27 (5d10) bludgeoning damage and is buried and restrained by collapsing stone (escape DC 18); on a success, it takes half damage and is shoved to the nearest unobstructed space."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Undermaul makes a Wisdom (Perception) check."
+  - name: "Heave"
+    text: "The Undermaul moves up to half its speed along any solid surface."
+  - name: "Crush (Costs 2 Actions)"
+    text: "The Undermaul makes one slam attack."
+lairIntro: "On initiative count 20 (losing initiative ties), the Undermaul reshapes its surroundings to take a lair action; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Shifting Wall"
+    text: "A section of corridor grinds open or shut. Each creature in a 10-foot-wide line within the lair must succeed on a DC 18 Dexterity saving throw or be pushed 10 feet and pinned by the closing stone, restrained (escape DC 15)."
+  - name: "Lurch of the Pull"
+    text: "The inverted gravity of the labyrinth lurches in a 30-foot cube the Undermaul can sense. Each creature there must succeed on a DC 18 Strength saving throw or be torn off its footing and flung 15 feet toward the open drop, taking 14 (4d6) bludgeoning damage if it strikes a surface and falling if it does not."
+  - name: "Vermin Boil"
+    text: "Grippets and riding parasites boil from a fissure into a 10-foot-radius sphere. Each creature there must succeed on a DC 15 Constitution saving throw or take 7 (2d6) piercing damage and be blinded until the end of its next turn."
+regionalEffects:
+  - name: "The Maze Will Not Hold Still"
+    text: "Corridors within 6 miles of the Undermaul shift over days as it hauls through the rock, so any map of that stretch older than a day is unreliable."
+  - name: "Unsettled Pull"
+    text: "The inverted gravity within 1 mile of the Undermaul is uneven and prone to lurching, making climbing and balance treacherous for anything but the labyrinth's natives."
+  - name: "Infested Galleries"
+    text: "The galleries around the Undermaul teem with grippets and the predators that follow them. Should the Undermaul die or haul on to a new stretch, these effects fade over the next 1d10 days as the stone settles and the parasites disperse."

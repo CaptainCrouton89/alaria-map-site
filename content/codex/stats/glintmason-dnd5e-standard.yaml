@@ -1,0 +1,41 @@
+id: glintmason-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Glintmason"
+subtitle: "Large ooze, unaligned"
+defense:
+  ac: 17
+  acSource: "diamond-set crust"
+  hp: 133
+  hitDice: "14d10 + 56"
+  speed: { walk: 15, climb: 15, burrow: 10 }
+abilities: { str: 18, dex: 6, con: 18, int: 2, wis: 8, cha: 2 }
+saves: { con: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "acid"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, tremorsense: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Adamant Crust"
+    text: "The glintmason sets the rough diamonds it mines into its own skin as a hard, glittering shell. While it has more than half its hit points the crust holds: it keeps its Armor Class of 17 and its resistance to nonmagical bludgeoning, piercing, and slashing damage. At half hit points or fewer the crust is shattering — its Armor Class drops to 15 and it loses that resistance, and it sheds glinting fragments wherever it moves."
+  - name: "Seam-Bound"
+    text: "The glintmason can flow through a gap as narrow as 1 inch without slowing, and it can dissolve a path through nonmagical rock by burrowing, leaving a smooth glassy bore behind it. It senses every vein of diamond, gem, and ore in the stone within 60 feet, and it moves toward the richest."
+  - name: "Shattered Hoard"
+    text: "When the glintmason is destroyed, its crust bursts and scatters the raw uncut diamonds it carried — 2d6 × 100 gp of stones — across a 15-foot radius, half of them flung into cracks and dissolved bore-holes where they are slow and dangerous to recover (see its lore)."
+actions:
+  - name: "Multiattack"
+    text: "The glintmason makes two Pseudopod attacks."
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage plus 7 (2d6) acid damage. Nonmagical armor worn by the target takes a permanent and cumulative −1 penalty to the AC it offers as the acid pits it, and nonmagical weapons that strike the glintmason corrode the same way."
+  - name: "Press to the Seam"
+    text: "The glintmason flows over one Large or smaller creature it can reach and presses it into a dissolved seam in the stone. The target must succeed on a DC 15 Strength saving throw or be grappled (escape DC 15) and restrained while grappled this way. Until the grapple ends the target takes 10 (3d6) acid damage at the start of each of the glintmason's turns, and the glintmason can still attack and move, dragging the held creature with it through the seam."

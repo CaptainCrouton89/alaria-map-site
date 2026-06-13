@@ -1,0 +1,25 @@
+id: mosscony-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mosscony"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural agility"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 40, climb: 30 }
+abilities: { str: 13, dex: 15, con: 14, int: 3, wis: 13, cha: 6 }
+saves: { dex: 4 }
+skills: { athletics: 3, perception: 3 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Sure-Footed"
+    text: "The mosscony has advantage on saving throws against being knocked prone. Difficult terrain composed of rock or scree costs it no extra movement, and it can climb sheer rock at its climb speed."
+  - name: "Colony Alarm"
+    text: "When a mosscony takes damage or is frightened, every mosscony within 60 feet that can hear its whistle can use its reaction to move up to half its speed toward cover. A colony scatters into the scree the instant one of its number cries out."
+actions:
+  - name: "Ram"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 5 (1d8 + 1) bludgeoning damage. If the mosscony moved at least 20 feet straight toward the target, the target takes an extra 4 (1d8) bludgeoning damage and must succeed on a DC 11 Strength saving throw or be pushed 5 feet."

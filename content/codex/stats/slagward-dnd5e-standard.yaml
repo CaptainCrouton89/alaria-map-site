@@ -1,0 +1,47 @@
+id: slagward-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Slagward"
+subtitle: "Large construct, unaligned"
+defense:
+  ac: 18
+  acSource: "cast astral-iron plate"
+  hp: 142
+  hitDice: "15d10 + 60"
+  speed: { walk: 30 }
+abilities: { str: 19, dex: 9, con: 18, int: 6, wis: 12, cha: 3 }
+saves: { str: 7, con: 7 }
+skills: { perception: 4 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["understands the forge-cant of its makers but can't speak"]
+cr: 8
+traits:
+  - name: "Immutable Form"
+    text: "The Slagward is immune to any spell or effect that would alter its form."
+  - name: "Last Order"
+    text: "The Slagward was cast to keep one threshold and was never relieved of the order. It will not leave the ground it was set to guard — not to pursue a fleeing enemy, not to save itself — and it attacks any creature that crosses the line it keeps while ignoring any creature that does not approach the line. A creature that gives the relieving command in the forge-cant, or that carries a maker's mark the Slagward still reads as authority, can cross unharmed and can order the construct to stand down without a fight."
+  - name: "Set to Hold"
+    text: "While the Slagward is within 10 feet of the threshold it guards and has not moved since the end of its last turn, attack rolls against it have disadvantage and it has advantage on saving throws to avoid being moved or knocked prone."
+  - name: "Banked Forge"
+    text: "A coal of the old star-forge sits unspent in the Slagward's chest and has never gone cold. Its blows carry that heat, and when the Slagward is destroyed the core does not gutter out at once (see the lore body)."
+actions:
+  - name: "Multiattack"
+    text: "The Slagward makes two Forge-Iron Slam attacks, or uses Slag Cast if it is available."
+  - name: "Forge-Iron Slam"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 17 (3d8 + 4) bludgeoning damage plus 7 (2d6) fire damage."
+  - name: "Slag Cast (Recharge 5–6)"
+    text: "The Slagward sheds a gout of molten slag from a seam in its arm in a 15-foot cone. Each creature in that area must make a DC 15 Dexterity saving throw, taking 21 (6d6) fire damage on a failed save, or half as much on a success. Unattended flammable objects in the area ignite."
+reactions:
+  - name: "Hold the Line"
+    text: "When a creature within 10 feet of the Slagward tries to move past it, away from the threshold it guards, or out of its reach, the Slagward makes one Forge-Iron Slam attack against that creature. On a hit, the creature's movement ends."

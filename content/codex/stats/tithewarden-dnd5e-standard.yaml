@@ -1,0 +1,41 @@
+id: tithewarden-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Tithewarden"
+subtitle: "Medium fiend (demon), lawful evil"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 97
+  hitDice: "13d8 + 39"
+  speed: { walk: 30, fly: 40 }
+abilities: { str: 16, dex: 13, con: 16, int: 11, wis: 14, cha: 14 }
+saves: { str: 6, con: 6, wis: 5 }
+skills: { perception: 5, intimidation: 5 }
+damageResistances:
+  - "cold, fire, lightning"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+senses: { darkvision: 120, passivePerception: 15 }
+languages: ["Abyssal", "telepathy 60 ft."]
+cr: 5
+traits:
+  - name: "Phalanx Drill"
+    text: "The tithewarden has advantage on melee attack rolls against a creature if at least one of the tithewarden's allies is within 5 feet of that creature and the ally isn't incapacitated."
+  - name: "Warden's Mark"
+    text: "The tithewarden automatically senses any creature that has been condemned to a brazier, and any creature that is bleeding or below half its hit points, within 120 feet — even through stone. It can't be surprised by such a creature."
+  - name: "Lightless Sight"
+    text: "The tithewarden's darkvision sees normally through magical darkness."
+actions:
+  - name: "Multiattack"
+    text: "The tithewarden makes two attacks with its barbed goad."
+  - name: "Barbed Goad"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) piercing damage plus 3 (1d6) fire damage. If the target is a creature, the tithewarden can drive it 5 feet in a direction of the tithewarden's choice."
+  - name: "Frightful Writ (Recharge 5–6)"
+    text: "The tithewarden announces a creature's debt to the labyrinth in a voice felt in the chest. Each creature of the tithewarden's choice within 30 feet that can hear or sense it must succeed on a DC 13 Wisdom saving throw or be frightened of the tithewarden for 1 minute. While frightened this way, a creature must move toward the nearest sacrificial brazier on its turn if it can. A frightened creature can repeat the save at the end of each of its turns, ending the effect on a success."
+reactions:
+  - name: "Hooked Reach"
+    text: "When a creature within 10 feet of the tithewarden moves out of its reach, the tithewarden makes one Barbed Goad attack against it."

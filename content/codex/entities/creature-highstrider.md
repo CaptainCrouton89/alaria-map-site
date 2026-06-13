@@ -1,0 +1,62 @@
+---
+id: "creature-highstrider"
+name: "Highstrider"
+entityType: creature
+blurb: "The grass-sea's apex: a giant flightless raptor that hunts in total silence and stamps buffalo down in the river-fords, its first warning the strike itself."
+tags: ["creature", "grassland", "apex", "predator", "raptor"]
+weight: major
+atmosphere: dangerous
+relations:
+  - { rel: culture, kind: originatedIn, target: "3604", note: "the Rakite grass-sea; ranges the river-fords from the western heights to the Bejeweled coast" }
+role: brute
+statblocks:
+  - { id: highstrider-dnd5e-standard, system: dnd5e, label: "Standard", cr: 8 }
+review:
+  aiWritten: false
+  action: keep
+---
+The highstrider is the largest thing that hunts on foot on the Rakite grass, a flightless raptor that stands taller than a mounted rider and kills without ever making a sound. It is built like a bird only in the way a siege engine is built like a hammer: a deep keel-less body on two enormous striding legs, a neck that carries a hooked, axe-edged beak at the height of a man's head, and a pair of stub wings it never flies on and uses only to balance a turn at speed or to flare, once, in the instant before it kills. It does not roar, does not call, does not crash through the grass. The grass-sea has one apex and it arrives in silence.
+
+### The silent hunt
+
+Everything about the highstrider is arranged around giving no warning. It makes no vocalisation at all — not a hunting cry, not a challenge, not a sound to its own kind, which it tolerates only at a distance and otherwise ignores — and it moves through grass taller than a man without the rustle a stalking cat would make, setting each huge foot down with a care that looks almost finicky until it pays off. The first sign of a highstrider, for nearly everything it has ever eaten, is the strike. It runs prey down over a short, brutal sprint rather than a long course, and it does not bite to kill. It kills with its feet. A grown buffalo is run off its line, driven stumbling into the soft ground of a river-ford where its weight betrays it, knocked flat, and then stamped — hammer-blow kicks of a clawed foot heavy enough to stave a ribcage, delivered with patient method to a thing already down and drowning in the shallows. A highstrider takes its time over a kill on the ground because nothing on the grass-sea is going to take the kill from it. Almost nothing. The reaverjack packs and the carrion birds gather at the edge of a highstrider's ford and wait for it to finish and walk off heavy, and what it leaves at a ford feeds a long tail of smaller things — but it leaves when it chooses, and it has never once hurried for the things that follow it.
+
+### Not the storm-raptor
+
+The grass peoples are careful to distinguish the highstrider from the other great raptor of the world, because the two could not be less alike in everything that matters to a traveller. The lightning raptors are sky-hunters, pterosaur things that ride the thunderheads and haul their prey up into the storm to be struck and killed in the air; you watch the weather for them and you keep low. The highstrider cannot leave the ground. It has no quarrel with the sky and no interest in it; it hunts the flat and the fords, by daylight, in clear weather, on foot, and the sky is no refuge from it because it was never going to come from the sky. A party that has learned to fear the storm-front has learned nothing useful about the thing standing motionless in the noon grass a hundred feet ahead.
+
+### The Rakiten, who read it
+
+The highstrider exists at its greatest density on the Rakite grass-sea, and the Rakiten have made it part of how they live there. They are a people who gave up spoken sound entirely and speak in held gesture, and they have spent a very long time in the company of a predator that also says nothing and tells everything with how it holds its body. A Rakiten herder reads a highstrider the way a sailor reads a sky. The set of the neck, the angle of a folded wing, whether the great head tracks the buffalo or merely rests above the grass — these say plainly whether the thing is hunting now or only standing in the heat, and a herd is moved or held on that reading. The Rakiten do not hunt the highstrider and do not worship it. They follow the buffalo, the highstrider follows the buffalo, and the people have learned to share a country with it by learning to read a creature that, like them, never raises its voice.
+
+There is a harder edge to the sharing, and it sits on the one law every Rakiten keeps. The Rakiten hold a river to be a single living body and the fouling of one the gravest of all crimes — and the highstrider's whole method is to drive prey into the fords and kill it there, leaving the sacred water bloodied and bodied for days. The Rakiten do not count this as fouling. A predator killing in the living water is the water's own order, they hold, the river fed as it has always fed; fouling is the stopping of the river and the dirtying of it by hands that owe it better, the crime the downstream colonists commit with their dam and not the crime a beast commits by being a beast. It is a clean enough distinction in the convocation. It is less clean on the ground, in a dry year, when a highstrider has killed in the only ford a tribe's herd can drink from and the water below runs red for a week — and there is at least one tribe, the same one that is quietly testing the river-law in other ways, that has begun to say a ford is a ford and a fouled one should be cleared of what foul it, beast or not.
+
+### Hooks
+
+*The closed ford.* A highstrider has taken a ford on a stretch of the Ver Neles that a trade road must cross, and made it a killing-floor, and the crossing is simply shut — anything that comes down to the water is run into it and stamped. The merchants want the bird dead. The nearest Rakiten tribe will not lift a hand against it and will be watching to see whether the outsiders understand the difference between clearing a beast from a ford and fouling a river, because the outsiders are about to do something violent in the sacred water and the answer to which it was may decide whether the road stays open or the tribe closes it for good.
+
+*Reading the wrong sign.* A party crossing the grass-sea with a Rakiten guide is told, in signs they cannot read, to hold still, and does not, and now a highstrider that was merely standing in the heat is hunting in earnest, because the one thing that turns a passing highstrider into an attacking one is prey that breaks and runs. The guide knew. The guide could not say it in any language the party speaks fast enough. Surviving the next minute depends on doing the one thing every instinct forbids.
+
+*The tribe that would clear it.* A Rakiten tribe testing the old river-law has decided to kill a highstrider that has fouled their drinking-ford, and means to do it openly at the convocation's eye, as a statement that a river stopped by a colonist's dam and a ford bloodied by a beast are the same crime and both may be answered. The traditional tribes call it the first step off the law that holds the whole grass-sea together. Whoever the would-be ford-clearers hire to help them kill the thing is being handed a part in a schism, not a hunt.
+
+<!-- author-notes -->
+GM answers (mysteries-must-have-answers):
+
+WHAT IT IS — the grassland apex predator (role: brute, CR 8, major weight), a giant flightless cursorial terror-bird (phorusrhacid analog). NOT a dragon, NOT undead — ordinary (if enormous) wildlife, per the brief. Fresh angle: it hunts in TOTAL SILENCE (Silent Hunter — no call, no audible movement, first warning = the strike) and kills by STAMPING prey down in river-fords (Trampling Charge → prone → bonus-action Stamp underfoot; Talon/Beak melee), not by bite. The statblock expresses the fiction: a slow-to-find, can't-be-heard-coming bruiser that finishes downed prey underfoot.
+
+REASON IT EXISTS HERE (load-bearing canon integration) — Rakite (3604) per rakite.md: the Rakiten are sign-speaking elves who "gave up spoken language entirely" and "follow the buffalo," and who hold a river to be one living body whose FOULING (stopping/dirtying) is the gravest crime (the Roule colonists' downstream dam = "the stilling of the departing water," the canonical live conflict). I tie the apex to BOTH facts: (1) a people of silent gesture have learned to read a silent, gesture-only predator — a culture/creature mirror that earns the cultural section and the "reason it exists HERE"; (2) a lore-complication (method §5, .claude/rules/lore-complication.md) — the highstrider's ford-kills bloody the sacred river, yet the Rakiten do NOT count a predator's kill as "fouling" (only the stopping/dirtying of the river by owing hands is the crime — consistent with rakite.md's dam framing), and I invert that clean rule with a grounded, named exception: "one tribe, the same one quietly testing the river-law in other ways" (rakite.md states one of Rakite's own strongest tribes is testing the river-law) has begun to argue a fouled ford should be cleared, beast or not. Tension left unresolved. I did NOT invent which tribe or name it (rakite.md leaves it unnamed — "quietly, one of Rakite's own strongest tribes"); I only point at it.
+
+CANON SAFETY — Ver Neles (the eastern outflow river) is named from rakite.md. No claim about the Rakiten patron daemon Vaeloten or any daemon mechanic (the silence/gesture culture is cited from rakite.md directly, NOT routed through the daemon-lineage gate). No planar/strand/death claim. The Rakiten "do not worship it" — stated, to avoid any worship-edge implication. Seasons: I say "a dry year" (ecological, not a fixed-length-season claim), canon-safe per world-systems-invariants.md.
+
+DEDUP / "WHAT IT IS NOT" (method §8):
+- creature-lightning-raptor.md (aerial pterosaur, rides thunderstorms, hauls prey skyward): explicitly contrasted in a dedicated in-text section ("Not the storm-raptor") — the highstrider is FLIGHTLESS, ground-killing, fair-weather, silent; the lightning raptor is the sky-hunter. Both are "raptors," so the contrast is required.
+- creature-svorinthak.md (an ancient DRAGON of the centaur plains): not a collision (brief: NOT a dragon); the highstrider is a beast apex, a different kind of plains top-predator.
+- creature-vexlings.md ("apex predators of the Moon Wilds," spider-goblins): different biome/type, no overlap.
+
+FOOD WEB — apex of the batch: its ford-kills feed the reaverjack packs (this batch, Shiverplains — "the reaverjack packs and the carrion birds gather at the edge of a highstrider's ford and wait") and the carrion tail; it preys on buffalo (rakite.md canon — the Rakiten "follow the buffalo") and on dawnlope (this batch). Reaverjack hook 1/3 ("the big plains raptor") points back here. Species-level range across the grass belt; the apex/scavenger link is named as species behavior where ranges meet, not as a claim about specific distant individuals.
+
+RESOLUTION BEAT — none of the four banned beats (§9). NO death-residue section, by design — the whole batch lands on "none" per the wave steer; an apex's carcass is an ordinary carcass and gets no "what it leaves behind" closer. The entry closes on the river-law schism and Hooks, not a residue. Section order is varied vs the other four (silent-hunt method → dedup contrast → CULTURE + lore-complication → hooks; no appearance-first march, no residue closer). "Laying to rest"-style answer to the in-text mystery (hook 2: why a passing highstrider turns into an attacking one) is stated plainly in-text — prey that breaks and runs triggers the chase; holding still is the survival move the Rakiten guide knew and couldn't say in time.
+
+EDGE (one only, one direction; reverse computes): culture/originatedIn → 3604 (Rakite). Verified resolves to rakite.md. Reverse NOT authored. No creature currently originatedIn 3604 — fills an empty anchor. (Brief offered Azawahasi 440 as a fallback; Rakite 3604 verified and is the richer fit — its sign-speaking, river-sacred culture is what makes the apex's silence and ford-killing land — so I used the primary, not the fallback.)
+
+NAME — "highstrider" (it stands higher than a mounted rider and strides rather than flies). grep-collision-checked clean; not a reserved naming pattern; -strider is not a reserved compound head. NO scholar hedges, no boldface, straight quotes, no rule-of-three triads, hard burstiness, definitional opening. Statblock validated at 0 statlint warnings (highstrider-dnd5e-standard).

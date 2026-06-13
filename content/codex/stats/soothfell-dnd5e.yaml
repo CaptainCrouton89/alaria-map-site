@@ -1,0 +1,64 @@
+id: soothfell-dnd5e
+system: dnd5e
+variant: standard
+label: "Soothfell"
+subtitle: "Gargantuan plant, neutral evil"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 250
+  hitDice: "20d12 + 120"
+  speed: { walk: 0 }
+abilities: { str: 23, dex: 8, con: 22, int: 16, wis: 20, cha: 22 }
+saves: { con: 11, int: 8, wis: 10, cha: 11 }
+skills: { deception: 11, insight: 10, perception: 10 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "deafened"
+senses: { blindsight: 60, tremorsense: 120, passivePerception: 20 }
+languages: ["Sylvan", "Druidic"]
+cr: 15
+traits:
+  - name: "Rooted"
+    text: "The Soothfell cannot move from where it grew. It perceives the whole of its soured wood through its roots (its tremorsense) and through the false canopy it casts; it is never surprised by anything walking the ground it owns."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Soothfell fails a saving throw, it can choose to succeed instead."
+  - name: "Regeneration"
+    text: "The Soothfell regains 20 hit points at the start of its turn. If it takes fire damage, this trait doesn't function at the start of its next turn. The Soothfell dies only if it starts its turn with 0 hit points and doesn't regenerate — practically, only fire ends it."
+  - name: "Soured Faesong"
+    text: "The Soothfell grew around a pool of Melera's song gone wrong, and it broadcasts that wrongness as certainty. A creature that can sense the song (a druid, a bard, a fae) feels the Soothfell as a held, sour chord. The tree has advantage on any check or save to make a deception felt as true, and spells and effects that would reveal illusions within its wood are made at disadvantage."
+actions:
+  - name: "Multiattack"
+    text: "The Soothfell makes two Root Slam attacks and uses False Path."
+  - name: "Root Slam"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 20 ft., one target. *Hit:* 15 (2d8 + 6) bludgeoning damage. The ground heaves where the root surfaces, and a Large or smaller target is knocked prone."
+  - name: "False Path"
+    text: "The Soothfell shows one creature it can sense within its wood a way through that is not there. The target must succeed on a DC 19 Wisdom saving throw or be charmed until the end of its next turn; while charmed this way it uses its movement to walk the false path the tree lays — deeper in, never out — and treats the tree's chosen direction as the only safe ground. A creature that fails by 5 or more does not realize it has moved at all."
+  - name: "Maddening Chorus (Recharge 5–6)"
+    text: "The soured song swells through the canopy in a 60-foot radius. Each creature in the area must make a DC 19 Wisdom saving throw, taking 36 (8d8) psychic damage on a failed save and half as much on a success. A creature that fails is also frightened of the wood itself until the end of its next turn, unable to tell which way leads out."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Soothfell makes a Wisdom (Perception) check."
+  - name: "Root Strike"
+    text: "The Soothfell makes one Root Slam attack."
+  - name: "Reweave the Path (Costs 2 Actions)"
+    text: "The Soothfell redraws the false forest. Each creature charmed by False Path or lost in the wood repeats its save against being led, and the tree may swap the apparent positions of any two landmarks within a mile — a clearing, a river-ford, a burned village — so that a party that turned back finds itself walking in again."
+lairIntro: "On initiative count 20 (losing initiative ties), the Soothfell takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "The Wood Closes"
+    text: "Trees that were not there a moment ago stand across the way out. Each creature trying to leave the wood this round must succeed on a DC 17 Wisdom saving throw or find its path doubled back on itself, ending its movement where it began."
+  - name: "Borrowed Faces"
+    text: "The canopy shows a traveler a face it trusts — a guide, a lost companion, a child — beckoning deeper in. One creature the Soothfell can sense must succeed on a DC 17 Wisdom saving throw or move its speed toward the illusion before acting."
+  - name: "The Quiet"
+    text: "Sound goes wrong. Calls for help bend back as echoes from the wrong direction; until initiative count 20 next round, creatures in the wood can't tell where a noise came from and have disadvantage on Wisdom (Perception) checks relying on hearing."
+regionalEffects:
+  - name: "The Forest of Lies"
+    text: "Within six miles of the Soothfell, paths do not stay where they were walked. A traveler who keeps a straight line arrives somewhere they did not aim for; landmarks recur that were left behind hours ago; a map drawn inside the wood disagrees with itself by the next day."
+  - name: "Misremembered Ground"
+    text: "Creatures that spend a night within three miles wake unsure which way they came in, and recall a route through the wood they did not take. Druids and Faesong-hearers feel the sour chord at the edge of the trees and most will not enter. Should the Soothfell be burned out, these effects fade over the next 1d10 days as the soured pool drains and the canopy lets the real wood show through."

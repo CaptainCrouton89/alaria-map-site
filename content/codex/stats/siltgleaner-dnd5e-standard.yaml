@@ -1,0 +1,34 @@
+id: siltgleaner-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Siltgleaner"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { swim: 40 }
+abilities: { str: 11, dex: 16, con: 14, int: 4, wis: 14, cha: 6 }
+saves: { dex: 5 }
+skills: { perception: 6, stealth: 5 }
+conditionImmunities:
+  - "prone"
+senses: { darkvision: 120, blindsight: 30, passivePerception: 16 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Slackened Weight"
+    text: "The siltgleaner governs its own weight the way the deeper pressure-predators do, but only just. It can rise or sink without swimming and at any rate it chooses, it can't be moved against its will by any current or forced movement, and it has advantage on saving throws against effects that would push, pull, or restrain it."
+  - name: "Pressure-Riding"
+    text: "The siltgleaner ignores the crushing-pressure pulses of the Approaches and the difficult terrain they make. It takes no damage from nonmagical deep-water pressure that would implode an unprotected vessel."
+  - name: "Carrion Sense"
+    text: "The siltgleaner can pinpoint dead, dying, or freshly wounded flesh within 1 mile by the slow bloom it makes in the water, and has advantage on Wisdom (Perception) checks to locate it. It cannot open a press-stone — the wrung, stone-hard nodule a deeper hunter leaves is the one carrion in the trench it must drift past."
+actions:
+  - name: "Multiattack"
+    text: "The siltgleaner makes two Raking Bite attacks."
+  - name: "Raking Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) piercing damage. If the target is at half its hit points or fewer, or is incapacitated, the bite deals an extra 3 (1d6) piercing damage as the gleaner tears in the way it strips a carcass."
+bonusActions:
+  - name: "Jet"
+    text: "The siltgleaner voids a hard pulse of water and takes the Disengage action, then can swim up to half its speed."

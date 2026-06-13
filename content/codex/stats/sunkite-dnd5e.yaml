@@ -1,0 +1,33 @@
+id: sunkite-dnd5e
+system: dnd5e
+variant: standard
+label: "Sunkite"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 68
+  hitDice: "9d10 + 18"
+  speed: { walk: 0, fly: 60, hover: true }
+abilities: { str: 11, dex: 17, con: 14, int: 4, wis: 13, cha: 7 }
+saves: { dex: 5 }
+skills: { perception: 3 }
+damageResistances:
+  - "radiant"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Astral Buoyancy"
+    text: "The sunkite is native to the weightless astral medium and the transitional sky beneath it. It can hover, ignores difficult terrain while flying, and has advantage on saving throws against effects that would move it against its will. When it drops to 0 hit points it drifts on the current rather than falling."
+  - name: "Stone-Hunger"
+    text: "The sunkite senses any sizable mass of astral stone within 1 mile, including the lift-stone a sky-ship hangs from, and is drawn to graze the nearest. Left to itself near a moored vessel it will rasp at the ship's stone the way it would rasp any other, with no notion that a crew is depending on it."
+actions:
+  - name: "Multiattack"
+    text: "The sunkite makes two Grit Jet attacks."
+  - name: "Grit Jet"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 60/120 ft., one target. *Hit:* 12 (2d8 + 3) slashing damage as a recoil-driven jet of abrasive astral grit flays across it. The target must then succeed on a DC 12 Constitution saving throw or be blinded until the end of its next turn as the grit cakes its eyes."
+  - name: "Rasp"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage. Against an astral stone or an object made of astral steel, the rasp deals double damage as the sunkite grazes the matter away."
+  - name: "Sunlance (Recharge 5–6)"
+    text: "The sunkite discharges the White-Sun light banked in its hide as a lance in a 60-foot line that is 5 feet wide. Each creature in that line must make a DC 13 Dexterity saving throw, taking 21 (6d6) radiant damage on a failed save, or half as much on a successful one."

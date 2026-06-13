@@ -1,0 +1,36 @@
+id: nullgrike-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Nullgrike"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "warped space"
+  hp: 150
+  hitDice: "20d8 + 60"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 10, dex: 16, con: 16, int: 7, wis: 15, cha: 14 }
+saves: { con: 7, wis: 6 }
+skills: { perception: 6, stealth: 7 }
+damageImmunities:
+  - "psychic, poison"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 16 }
+languages: ["—"]
+cr: 11
+traits:
+  - name: "Dead Field"
+    text: "The nullgrike carries a 15-foot-radius sphere of canceled leyline with it everywhere it goes. Inside the field, spell attacks have disadvantage, and a creature that casts a spell of 1st level or higher must first succeed on a DC 14 spellcasting ability check or the spell fails and its slot or use is wasted. Ongoing spells and concentration of 3rd level or lower are suppressed while their subject is in the field, resuming when it leaves. The nullgrike is unharmed by its own field."
+  - name: "Reads Only Absence"
+    text: "The nullgrike does not see; it feels the shape of the leyline around it and the holes punched in it. A caster drawing on a leyline, or a charged magic item, is plain to the nullgrike through total cover of stone out to 120 feet — and is the thing it turns toward first."
+  - name: "Held Absence"
+    text: "When the nullgrike drops to 0 hit points the canceled field collapses and the surrounding leyline floods violently back into the space it had been holding empty. Each creature within 30 feet must make a DC 15 Dexterity saving throw, taking 22 (4d10) force damage on a failure, or half as much on a success. For one minute afterward the air there crackles with restored current, and the first spell cast in that space each round is cast as though one slot level higher."
+actions:
+  - name: "Multiattack"
+    text: "The nullgrike makes two Null Bolt attacks."
+  - name: "Null Bolt"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 120 ft., one target. *Hit:* 27 (6d8) force damage as a fist of canceled space closes on the target, and the target must succeed on a DC 15 Constitution saving throw or be unable to cast spells or activate magic items until the end of its next turn, the absence clinging to it like cold."
+  - name: "Cancel (Recharge 5–6)"
+    text: "The nullgrike dilates its dead field into a 20-foot-radius sphere centered on a point it can sense within 60 feet. Each creature in the sphere takes 36 (8d8) force damage (DC 15 Dexterity saving throw for half), and any spell of 3rd level or lower active on a creature or object there ends. Until the start of the nullgrike's next turn the sphere is a dead zone: no spell can be cast within it and no magic item functions there."

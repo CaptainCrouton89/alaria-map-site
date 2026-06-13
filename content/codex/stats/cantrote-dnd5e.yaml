@@ -1,0 +1,35 @@
+id: cantrote-dnd5e
+system: dnd5e
+variant: standard
+label: "Cantrote"
+subtitle: "Tiny aberration (spirit), unaligned"
+defense:
+  ac: 12
+  hp: 22
+  hitDice: "5d6 + 5"
+  speed: { fly: 30, hover: true }
+abilities: { str: 6, dex: 14, con: 12, int: 5, wis: 12, cha: 13 }
+skills: { stealth: 4 }
+damageVulnerabilities:
+  - "thunder"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "prone"
+  - "restrained"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 11 }
+languages: ["repeats one syllable of a name; understands nothing"]
+cr: 0.5
+traits:
+  - name: "Looping Syllable"
+    text: "A creature that starts its turn within 30 feet of the cantrote and can hear it must succeed on a DC 11 Wisdom saving throw or take 2 (1d4) psychic damage and be unable to take reactions until the start of its next turn, as the half-name worries at it."
+  - name: "Finish the Name"
+    text: "If a creature speaks aloud the whole true name the cantrote is a broken piece of — recoverable from the tomb's own inscription or records — the cantrote ends at once, laid to rest, and deals no further harm."
+  - name: "Incorporeal"
+    text: "The cantrote can move through creatures and solid objects as difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+actions:
+  - name: "Wail-Fragment"
+    text: "*Ranged Spell Attack:* +3 to hit, range 30 ft., one creature that can hear. *Hit:* 4 (1d6 + 1) psychic damage."

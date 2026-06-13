@@ -1,0 +1,27 @@
+id: tidelung-dnd5e
+system: dnd5e
+variant: standard
+label: "Tidelung"
+subtitle: "Small monstrosity, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 5, swim: 20 }
+abilities: { str: 8, dex: 15, con: 14, int: 3, wis: 11, cha: 7 }
+saves: { con: 4 }
+skills: { stealth: 4 }
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Living Bellows"
+    text: "A Tidelung grows a knot of twyl in a gut-sac and breathes out clean air the way it breathes out anything else. A creature that has swallowed a live Tidelung, or carries one latched to the chest, can breathe normally underwater and in the choking gas of the deep marsh. The yield rises and falls with the moons: at the full it gives air enough for two, and at the dark it labors and a diver who trusted it can be left short at the worst moment. This is why divers and gas-crossers prize it, and why it is stolen."
+  - name: "Combustive"
+    text: "The same gut runs rich with what it makes. Whenever the Tidelung takes fire damage, it bursts. Each creature within 10 feet must make a DC 12 Dexterity saving throw, taking 10 (3d6) fire damage on a failure and half as much on a success; the Tidelung is destroyed. A Tidelung killed by any other means does not explode — only flame sets it off, which is why no one carries an open lamp near a working one."
+actions:
+  - name: "Latch"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 4 (1d6 + 2) piercing damage, and the Tidelung attaches to the target. While attached it moves with the target and can't make Latch attacks against other creatures."
+  - name: "Venting Flare (Recharge 6)"
+    text: "The Tidelung voids a hard jet of pressurized air. Each creature in a 15-foot cone must succeed on a DC 12 Strength saving throw or be pushed 10 feet and knocked prone. Any open flame the jet crosses flares to a 5-foot burst, dealing 7 (2d6) fire damage to creatures in that square — and, near another Tidelung, the flare can set off a chain."

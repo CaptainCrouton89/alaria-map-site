@@ -1,0 +1,31 @@
+id: murkling-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Murkling"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 13
+  hitDice: "3d6 + 3"
+  speed: { fly: 30, hover: true }
+abilities: { str: 6, dex: 15, con: 12, int: 5, wis: 10, cha: 6 }
+skills: { stealth: 4 }
+damageResistances:
+  - "cold, necrotic"
+damageVulnerabilities:
+  - "radiant"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 120, passivePerception: 10 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Pack Tactics"
+    text: "The murkling has advantage on an attack roll against a creature if at least one of the murkling's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+  - name: "Sunlight Frailty"
+    text: "A murkling is the flood-dark of a Shadowrift given a brief, hungry shape. In sunlight it has disadvantage on attack rolls and ability checks, and it takes 5 radiant damage at the start of each of its turns. Reduced to 0 hit points, it leaves no body — it simply unravels back into the dark."
+actions:
+  - name: "Clutch"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) cold damage."

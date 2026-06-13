@@ -1,0 +1,39 @@
+id: coronach-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Coronach"
+subtitle: "Medium aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "sonorous deflection"
+  hp: 98
+  hitDice: "15d8 + 30"
+  speed: { walk: 5, fly: 40, hover: true }
+abilities: { str: 8, dex: 14, con: 15, int: 12, wis: 16, cha: 18 }
+saves: { wis: 6, cha: 7 }
+skills: { perception: 6, performance: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "thunder"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+senses: { blindsight: 60, passivePerception: 16 }
+languages: ["understands the tongues of those it has taken, but answers only in the refrain"]
+cr: 6
+traits:
+  - name: "Unkept Song"
+    text: "The coronach is no spirit of the dead. It carries no soul, no shadow, and no name that any road could carry out of the world, so magic that detects, turns, rebukes, or commands undead finds nothing to read; nor does laying-to-rest touch it. It is a song, persisting the only way a song can — in the hearing."
+  - name: "Self-Perpetuating"
+    text: "While at least one creature within 300 feet is held by the coronach's Binding Refrain and audibly carrying the song, the coronach regains 10 hit points at the start of each of its turns and has advantage on saving throws. A deafened creature cannot carry the refrain."
+  - name: "Heard, Not Seen"
+    text: "A creature that cannot hear has advantage on attack rolls against the coronach and cannot be affected by its Binding Refrain or Swelling Chorus. The coronach perceives only by sound and is effectively blinded against wholly silent creatures."
+actions:
+  - name: "Discordant Note"
+    text: "*Ranged Spell Attack:* +7 to hit, range 90 ft., one creature that can hear. *Hit:* 13 (2d8 + 4) psychic damage as a single wrong note drives into the ear."
+  - name: "Binding Refrain (Recharge 4–6)"
+    text: "The coronach lifts a phrase of its song toward up to two creatures it can see within 60 feet that can hear it. Each target must succeed on a DC 15 Wisdom saving throw or be charmed and incapacitated as it takes up the refrain, able to do nothing but sing the song on its turns. A held creature repeats the save at the end of each of its turns, ending the effect on itself on a success. A creature that succeeds is immune to this coronach's Binding Refrain for 24 hours."
+  - name: "Swelling Chorus (Recharge 5–6)"
+    text: "The song breaks open into full chorus. Each creature within 30 feet that can hear must make a DC 15 Wisdom saving throw, taking 18 (4d8) psychic damage and being affected by Binding Refrain on a failed save, or half as much damage and not held on a success."

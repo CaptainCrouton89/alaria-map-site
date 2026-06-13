@@ -1,0 +1,27 @@
+id: dawnlope-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Dawnlope"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 13
+  acSource: "wiry hide"
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 50 }
+abilities: { str: 13, dex: 15, con: 12, int: 2, wis: 12, cha: 5 }
+skills: { perception: 3 }
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Keen Smell"
+    text: "The dawnlope has advantage on Wisdom (Perception) checks that rely on smell. A grazing herd reads a predator on the wind long before it reads one by eye."
+  - name: "Herd Skittish"
+    text: "While it can see at least one other dawnlope within 30 feet, the dawnlope has advantage on saving throws against being frightened. Apart from the herd, it spends its fear on running."
+actions:
+  - name: "Ram"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 4 (1d6 + 1) bludgeoning damage. If the dawnlope moved at least 20 feet straight toward the target before the hit, the target takes an extra 3 (1d6) bludgeoning damage and must succeed on a DC 11 Strength saving throw or be knocked prone."
+bonusActions:
+  - name: "Bound"
+    text: "The dawnlope takes the Dash action. Over open grass nothing on four legs gains on it in the first furlong; the danger is always the fifth mile."

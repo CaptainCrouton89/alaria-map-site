@@ -1,0 +1,35 @@
+id: thrallcrown-dnd5e
+system: dnd5e
+variant: standard
+label: "Thrallcrown Host"
+subtitle: "Medium plant (cordyceps), unaligned"
+defense:
+  ac: 12
+  acSource: "fungal sheath"
+  hp: 75
+  hitDice: "10d8 + 30"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 14, dex: 12, con: 16, int: 6, wis: 14, cha: 6 }
+saves: { con: 6, wis: 5 }
+skills: { perception: 5, stealth: 4 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "poisoned"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 15 }
+languages: ["understands the languages its host knew in life but can't speak"]
+cr: 5
+traits:
+  - name: "Ridden Host"
+    text: "The statted creature is a living person the cordyceps drives — threaded through but not yet dead, and reading as alive to every sense and working. No shadow-trace shows on it, no road runs down beneath it, and an effect that turns or rebukes the undead does nothing. Every wound dealt here is dealt to the person still inside, who in the early days is sometimes still in there enough to flinch from it."
+  - name: "Driven Toward the Sky"
+    text: "The fungus steers its host toward high, exposed ground — a ridgeline, a watchtower stair, the crown of a tall tree — before it fruits, so the spores carry on the wind. A thrallcrown left to itself climbs."
+  - name: "Fruiting Death"
+    text: "When the host drops to 0 hit points, a crown of pale fruiting bodies splits the skull and bursts. Each creature within 10 feet must succeed on a DC 14 Constitution saving throw or be exposed to the infection. Over the following days the fallen spores take root in the ground and in any fresh corpse left nearby, and a new host rises from whatever the crown reached."
+actions:
+  - name: "Multiattack"
+    text: "The thrallcrown makes two Infested Slam attacks, or one Infested Slam and uses Spore Burst if it is available."
+  - name: "Infested Slam"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) bludgeoning damage, and the target must succeed on a DC 14 Constitution saving throw or be exposed to the infection."
+  - name: "Spore Burst (Recharge 5–6)"
+    text: "The host convulses and exhales a 15-foot cone of spores. Each creature in the area makes a DC 14 Constitution saving throw. On a failure, a creature takes 18 (4d8) poison damage, is poisoned for 1 minute (it can repeat the save at the end of each of its turns, ending the effect on a success), and is exposed to the infection. On a success, it takes half damage and is neither poisoned nor exposed."

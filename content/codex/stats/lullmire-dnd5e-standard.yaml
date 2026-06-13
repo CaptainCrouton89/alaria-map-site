@@ -1,0 +1,33 @@
+id: lullmire-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Lullmire"
+subtitle: "Large plant (fey-touched), neutral evil"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 78
+  hitDice: "12d8 + 24"
+  speed: { walk: 20, swim: 40 }
+abilities: { str: 17, dex: 14, con: 15, int: 7, wis: 13, cha: 14 }
+saves: { con: 4, wis: 3 }
+skills: { deception: 4, perception: 3, stealth: 4 }
+conditionImmunities:
+  - "prone"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 13 }
+languages: ["Common (mimicry only)"]
+cr: 4
+traits:
+  - name: "False Footing"
+    text: "The lullmire weaves a mat of root and bladderwort across the channel it lurks in, indistinguishable from firm ground at a glance — especially in fog. A creature can discern the mat for what it is with a successful DC 13 Wisdom (Perception) or Intelligence (Investigation) check; otherwise it reads the mat as solid footing. A creature that steps onto the mat falls prone in the water beneath it and is within reach of the lullmire's tendrils."
+  - name: "Beckoning Call"
+    text: "The lullmire vents a low resonant moan through its gas-bladders that the fog shapes into a half-heard human voice. A creature that can hear it and starts its turn within 120 feet must succeed on a DC 12 Wisdom saving throw or use its movement to approach the sound by the most direct safe-seeming route, taking no other action. A creature that fails three times in a row also believes the voice belongs to someone it knows. A creature that succeeds is immune to this lullmire's call for 24 hours. The effect ends if the creature takes damage from a source other than the lullmire."
+  - name: "Fog-Bound"
+    text: "While in fog or heavy obscurement, the lullmire has advantage on Dexterity (Stealth) checks and on attack rolls against any creature affected by its Beckoning Call."
+actions:
+  - name: "Multiattack"
+    text: "The lullmire makes two tendril attacks. It can replace one with a use of Drag Under against a creature it is grappling."
+  - name: "Weed Tendril"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) bludgeoning damage, and a Large or smaller target is grappled (escape DC 13). The lullmire can hold up to two creatures grappled at once."
+  - name: "Drag Under"
+    text: "The lullmire pulls a creature it is grappling into the water and folds it into its root-cage. The target is restrained and submerged, must hold its breath or begin to suffocate, and takes 9 (2d8) bludgeoning damage at the start of each of its turns from the crush of the roots. A creature reduced to 0 hit points this way is held intact in the root-cage rather than killed outright, and dies only if not freed before the lullmire finishes drinking it (over several days)."

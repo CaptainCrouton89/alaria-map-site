@@ -1,0 +1,34 @@
+id: highstrider-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Highstrider"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 133
+  hitDice: "14d10 + 56"
+  speed: { walk: 60 }
+abilities: { str: 22, dex: 15, con: 19, int: 3, wis: 14, cha: 8 }
+saves: { str: 9, dex: 5, con: 7 }
+skills: { perception: 5, stealth: 5 }
+senses: { passivePerception: 15 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Silent Hunter"
+    text: "The highstrider makes no call and moves through tall grass without sound. Wisdom (Perception) checks made to notice it that rely on hearing fail automatically, and it has advantage on Dexterity (Stealth) checks. A creature that has not noticed the highstrider is surprised by its first attack — which is, for most of what it kills, the only warning there is."
+  - name: "Keen Sight"
+    text: "The highstrider has advantage on Wisdom (Perception) checks that rely on sight."
+  - name: "Trampling Charge"
+    text: "If the highstrider moves at least 20 feet straight toward a creature and then hits it with a Talon attack on the same turn, the target must succeed on a DC 17 Strength saving throw or be knocked prone. If the target is knocked prone, the highstrider can make one Stamp attack against it as a bonus action."
+actions:
+  - name: "Multiattack"
+    text: "The highstrider makes one Beak attack and two Talon attacks."
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 6) piercing damage."
+  - name: "Talon"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 5 ft., one target. *Hit:* 15 (2d8 + 6) bludgeoning damage. The kick lands like a falling beam and drives the smaller things it hunts into the mud of a ford."
+bonusActions:
+  - name: "Stamp"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 5 ft., one prone creature. *Hit:* 19 (2d12 + 6) bludgeoning damage. The highstrider does not finish prey with its beak. It finishes prey underfoot."

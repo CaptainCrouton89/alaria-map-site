@@ -1,0 +1,28 @@
+id: gritburr-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Gritburr"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor, stone shell"
+  hp: 36
+  hitDice: "8d6 + 8"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 12, dex: 15, con: 13, int: 2, wis: 12, cha: 4 }
+saves: { dex: 4 }
+skills: { perception: 3, stealth: 6 }
+senses: { tremorsense: 30, darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "False Scree"
+    text: "While the gritburr is motionless amid rock or loose stone, it is indistinguishable from a fist-sized lump of gravel. A creature must succeed on a DC 16 Wisdom (Perception) or Intelligence (Investigation) check to tell it apart, and the gritburr can take the Hide action even while being observed so long as it is among stone. It has advantage on Dexterity (Stealth) checks made to hide in scree."
+  - name: "Heat-Sense"
+    text: "The gritburr senses the warmth and footfall of a living creature through the ground within 30 feet, even when it cannot see it. A creature surprised by the gritburr's first attack takes an extra 7 (2d6) piercing damage."
+actions:
+  - name: "Latch"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 5 (1d6 + 2) piercing damage, and the gritburr attaches to the target. While attached, the gritburr moves with the target, makes no further Latch attacks, and at the start of each of the target's turns the target takes 4 (1d8) piercing damage as the gritburr feeds, and the gritburr regains that many hit points. The gritburr can detach as part of its movement. A creature can use its action to make a DC 12 Strength check, prying the gritburr off on a success."
+bonusActions:
+  - name: "Spring"
+    text: "The gritburr leaps up to 15 feet, landing on or beside a creature it can sense. It doesn't provoke opportunity attacks with this movement."
