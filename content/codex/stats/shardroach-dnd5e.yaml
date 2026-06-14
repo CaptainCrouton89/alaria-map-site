@@ -1,0 +1,36 @@
+id: shardroach-dnd5e
+system: dnd5e
+variant: standard
+label: "Swarm of Shardroaches"
+subtitle: "Medium swarm of Tiny beasts, unaligned"
+defense:
+  ac: 14
+  acSource: "diamond-grit carapace"
+  hp: 55
+  hitDice: "10d8 + 10"
+  speed: { walk: 30, climb: 30, burrow: 10 }
+abilities: { str: 6, dex: 16, con: 12, int: 2, wis: 10, cha: 4 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Adamant Jaws"
+    text: "A lifetime of cutting diamond has hardened the swarm's mandibles past any natural edge. Its bite ignores resistance and immunity to piercing damage from nonmagical sources, and the swarm can chew through nonmagical stone, wood, and metal — it can cut a Tiny-creature-sized opening through a 1-foot thickness of such material in 1 minute."
+  - name: "Seam-Bound"
+    text: "The swarm fights to hold the crystal seam its warren is built on. It will not pursue a fleeing creature more than 30 feet from fungal-dark crystal-bearing stone; driven off, it falls back to the seam rather than following."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half its hit points or fewer."

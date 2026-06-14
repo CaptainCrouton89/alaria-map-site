@@ -1,0 +1,43 @@
+id: heartwode-dnd5e
+system: dnd5e
+variant: standard
+label: "Heartwode"
+subtitle: "Huge plant, neutral"
+defense:
+  ac: 17
+  acSource: "bark and packed root-armor"
+  hp: 150
+  hitDice: "13d12 + 65"
+  speed: { walk: 0 }
+abilities: { str: 22, dex: 8, con: 20, int: 14, wis: 18, cha: 16 }
+saves: { con: 9, wis: 8 }
+skills: { perception: 8 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { tremorsense: 120, passivePerception: 18 }
+languages: ["—"]
+cr: 9
+traits:
+  - name: "One Body, Many Trunks"
+    text: "The statblock represents the grove's core. The Heartwode is a single clonal organism spread across acres as many trunks joined by one root-mat. Felling a trunk away from the core deals no lasting harm — the mat regrows it within a season — and the only way to end the whole organism is fire enough to char the entire root-mat, or to resolve why it turned hostile."
+  - name: "Rooted Vigor"
+    text: "At the start of its turn, the Heartwode regains 15 hit points if it has at least 1 hit point and has not taken fire damage since its last turn."
+  - name: "Thirst of the Grove"
+    text: "The Heartwode draws the groundwater of its acres into itself. A creature that finishes a long rest within the grove without the Heartwode's leave gains no benefit from drinking and, by the second day, suffers one level of exhaustion from thirst (DC 16 Constitution save each day to avoid further levels)."
+  - name: "False Trails"
+    text: "The Heartwode reshapes its soil and deadfall to open and close paths. Travel through the grove against its will is a navigation hazard: holding a chosen course requires a DC 16 Wisdom (Survival) check each hour, and on a failure the party emerges where the Heartwode wills, not where it meant to go."
+actions:
+  - name: "Multiattack"
+    text: "The Heartwode makes two Bough Slam attacks."
+  - name: "Bough Slam"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 15 ft., one target. *Hit:* 19 (3d8 + 6) bludgeoning damage."
+  - name: "Hurl Deadwood"
+    text: "*Ranged Weapon Attack:* +10 to hit, range 60/180 ft., one target. *Hit:* 19 (3d8 + 6) bludgeoning damage."
+  - name: "Strangling Roots (Recharge 5–6)"
+    text: "The Heartwode erupts its roots in a 20-foot-radius area centered on a point on the ground it can sense within 60 feet. Each creature in the area makes a DC 16 Dexterity saving throw, taking 22 (4d10) bludgeoning damage and becoming restrained (escape DC 16) on a failure, or half as much damage and not restrained on a success."

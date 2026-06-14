@@ -1,0 +1,31 @@
+id: dreadwell-dnd5e
+system: dnd5e
+variant: standard
+label: "Dreadwell"
+subtitle: "Medium aberration, neutral evil"
+defense:
+  ac: 14
+  acSource: "unnatural quickness"
+  hp: 85
+  hitDice: "10d10 + 30"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 8, dex: 16, con: 16, int: 15, wis: 18, cha: 16 }
+saves: { wis: 7, cha: 6 }
+skills: { perception: 7, stealth: 6 }
+senses: { darkvision: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Mind, Not Sound"
+    text: "The dreadwell's broadcast terror is psychic, not audible. It passes through total cover and ignores anything that blocks hearing; a deafened creature is no safer, and stopping your ears does nothing. This is what sets it apart from the wind-singers' carrying call and the steppe swarms whose danger is mere noise."
+  - name: "The Wood Holds Its Breath"
+    text: "Beasts of challenge rating 1/2 or lower will not willingly come within 120 feet of the dreadwell, and the wind-singers of Howlwood fall silent in its presence. A quarter of forest going abruptly quiet at night is the surest warning the dreadwell is hunting."
+  - name: "Hunts the Routed"
+    text: "The dreadwell has advantage on attack rolls against any creature that is frightened."
+actions:
+  - name: "Multiattack"
+    text: "The dreadwell makes two Panic Lance attacks."
+  - name: "Panic Lance"
+    text: "*Ranged Spell Attack:* +7 to hit, range 120 ft., one target. *Hit:* 17 (3d8 + 4) psychic damage, and the target must succeed on a DC 15 Wisdom saving throw or be frightened of the dreadwell until the end of its next turn."
+  - name: "Broadcast Panic (Recharge 5–6)"
+    text: "The dreadwell floods a 30-foot-radius sphere centered on a point within 120 feet with unreasoning terror. Each creature in the area makes a DC 15 Wisdom saving throw. On a failure, a creature takes 22 (4d10) psychic damage, is frightened of the dreadwell for 1 minute, and must immediately use its reaction, if available, to move as far from the dreadwell as its speed allows by the safest route. On a success, a creature takes half damage and is not frightened. A frightened creature repeats the save at the end of each of its turns, ending the effect on itself on a success."

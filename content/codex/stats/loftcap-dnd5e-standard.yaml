@@ -1,0 +1,29 @@
+id: loftcap-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Loftcap"
+subtitle: "Small plant, unaligned"
+defense:
+  ac: 11
+  acSource: "no natural armor"
+  hp: 22
+  hitDice: "5d6 + 5"
+  speed: { walk: 5, fly: 20, hover: true }
+abilities: { str: 6, dex: 14, con: 12, int: 1, wis: 8, cha: 3 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { blindsight: 30, passivePerception: 9 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Wind-Tumbled"
+    text: "The loftcap is a gas-filled spore-sac, near weightless. At the start of its turn, if any wind at all is blowing, it drifts 15 feet downwind with no action and does not provoke opportunity attacks. Pinning one down in open country is mostly a matter of waiting for the air to go still."
+  - name: "Seed-Puff Body"
+    text: "When the loftcap drops to 0 hit points it bursts in a 5-foot cloud of stinging spores. Each creature in that space makes a DC 11 Constitution saving throw or is poisoned until the end of its next turn. Fire damage prevents the burst, charring the sac shut."
+actions:
+  - name: "Spore Cough"
+    text: "*Ranged Weapon Attack:* +4 to hit, range 15 ft., one target. *Hit:* 5 (2d4) poison damage, and the target must succeed on a DC 11 Constitution saving throw or be unable to take reactions until the start of its next turn as it doubles over coughing."

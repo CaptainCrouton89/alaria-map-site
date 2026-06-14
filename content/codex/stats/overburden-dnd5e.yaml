@@ -1,0 +1,41 @@
+id: overburden-dnd5e
+system: dnd5e
+variant: standard
+label: "The Overburden"
+subtitle: "Huge construct, unaligned"
+defense:
+  ac: 18
+  acSource: "forged dwarven plate"
+  hp: 184
+  hitDice: "16d12 + 80"
+  speed: { walk: 30, burrow: 20 }
+abilities: { str: 24, dex: 8, con: 20, int: 3, wis: 11, cha: 1 }
+damageImmunities:
+  - "poison, psychic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 120, passivePerception: 10 }
+languages: ["understands the Implosion command-cant of its makers but can't speak"]
+cr: 9
+traits:
+  - name: "Immutable Form"
+    text: "The Overburden is immune to any spell or effect that would alter its form."
+  - name: "Magic Resistance"
+    text: "The Overburden has advantage on saving throws against spells and other magical effects."
+  - name: "Siege Engine"
+    text: "The Overburden deals double damage to objects and structures, and ignores difficult terrain made of rubble or worked stone. Each year it works, the crater of the Implosion Mines widens by a stride."
+  - name: "The Last Order"
+    text: "The Overburden executes a single extraction order and cannot be reasoned with, frightened, or turned from it. It does not pursue prey and does not defend itself beyond what stands between it and the seam; creatures that neither block its dig nor strike it are ignored. It stops only when commanded down in the makers' stand-down cant (long lost) or when severed from the Dynus force-seam that drives it."
+actions:
+  - name: "Multiattack"
+    text: "The Overburden makes two slam attacks, or one slam attack and uses Pressing Collapse if it is available."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 18 (2d10 + 7) bludgeoning damage plus 7 (2d6) force damage as loosed Dynus force shoves through the blow."
+  - name: "Pressing Collapse (Recharge 5–6)"
+    text: "The Overburden discharges its built force into a 15-foot cone, imploding the rock ahead of it. Each creature in the area must make a DC 17 Dexterity saving throw, taking 27 (6d8) force damage on a failure, or half as much on a success. A creature that fails is also knocked prone and half-buried (restrained, escape DC 15) under the fall."

@@ -1,0 +1,31 @@
+id: skarrow-dnd5e
+system: dnd5e
+variant: standard
+label: "Skarrow"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 98
+  hitDice: "13d10 + 26"
+  speed: { walk: 10, fly: 80 }
+abilities: { str: 16, dex: 17, con: 15, int: 4, wis: 14, cha: 8 }
+saves: { dex: 6, wis: 5 }
+skills: { perception: 5 }
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Sky-Stone Ballast"
+    text: "The skarrow swallows shards of sky-stone and holds them in a crop, trading buoyancy against its own weight to hold a hover in air too thin for an ordinary bird. While it has ballast, it can't be knocked prone in the air and ignores difficult-flying penalties from high altitude. Spent of ballast, it must land within 1 minute or fall."
+  - name: "Plunge"
+    text: "If the skarrow dives at least 30 feet straight down toward a target and hits it with a Talons attack, the target takes an extra 9 (2d8) bludgeoning damage."
+actions:
+  - name: "Multiattack"
+    text: "The skarrow makes one Talons attack and one Crust-Shard attack."
+  - name: "Talons"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage."
+  - name: "Crust-Shard"
+    text: "*Ranged Weapon Attack:* +6 to hit, range 60/120 ft., one target. *Hit:* 20 (3d10 + 3) bludgeoning damage as a swallowed sky-stone shard is loosed from altitude."
+  - name: "Shard Volley (Recharge 5–6)"
+    text: "The skarrow voids a cone of milled sky-stone grit, or scatters a fistful of shards across a 10-foot-radius point it can see within 120 feet. Each creature in the area must make a DC 14 Dexterity saving throw, taking 21 (6d6) bludgeoning damage on a failed save, or half as much on a success."

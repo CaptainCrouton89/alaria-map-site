@@ -1,0 +1,31 @@
+id: brennox-dnd5e
+system: dnd5e
+variant: standard
+label: "Brennox"
+subtitle: "Huge beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 150
+  hitDice: "13d12 + 65"
+  speed: { walk: 40 }
+abilities: { str: 24, dex: 9, con: 21, int: 3, wis: 13, cha: 8 }
+saves: { str: 10, con: 8 }
+skills: { perception: 4 }
+senses: { passivePerception: 14 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Titan-Blooded"
+    text: "A faint Deoric charge runs in the brennox's blood and bone, the residue of the titan stock it grazes over. It has advantage on saving throws against being charmed or frightened, and a charged ritualist who bleeds a living brennox can draw a weak but genuine titan-substance from it without killing it — once."
+  - name: "Trampling Charge"
+    text: "If the brennox moves at least 20 feet straight toward a creature and then hits it with a Gore attack on the same turn, that target must succeed on a DC 18 Strength saving throw or be knocked prone. If the target is prone, the brennox can make one Stomp attack against it as a bonus action."
+  - name: "Herd Wall"
+    text: "While the brennox is within 10 feet of at least one other brennox, it has a +2 bonus to AC. A line of them set shoulder to shoulder is the formation the mountain elves once drove into orcish raiding columns."
+actions:
+  - name: "Multiattack"
+    text: "The brennox makes one Gore attack and one Stomp attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 21 (3d8 + 7) piercing damage."
+  - name: "Stomp"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 5 ft., one prone creature. *Hit:* 23 (3d10 + 7) bludgeoning damage."

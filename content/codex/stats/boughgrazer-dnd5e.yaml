@@ -1,0 +1,31 @@
+id: boughgrazer-dnd5e
+system: dnd5e
+variant: standard
+label: "Boughgrazer"
+subtitle: "Huge beast, unaligned"
+defense:
+  ac: 14
+  acSource: "thick moss-grown hide"
+  hp: 138
+  hitDice: "12d12 + 60"
+  speed: { walk: 30 }
+abilities: { str: 23, dex: 10, con: 20, int: 4, wis: 13, cha: 7 }
+saves: { str: 9, con: 8 }
+skills: { perception: 4 }
+senses: { passivePerception: 14 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Trail-Cutter"
+    text: "The boughgrazer ignores difficult terrain made of nonmagical plants, and can break a path through standing deadwood and undergrowth as it moves, leaving cleared trail behind it. The trails it keeps are the safe roads of the Green Wilds; where it stops grazing a quarter, the wood closes over within a season."
+  - name: "Wall of Wood"
+    text: "When the boughgrazer hits a creature with an opportunity attack, that creature's speed is reduced to 0 until the end of the current turn. A planted boughgrazer is a wall the herd shelters behind."
+  - name: "Trampling Charge"
+    text: "If the boughgrazer moves at least 20 feet straight toward a target and then hits it with a Gore attack on the same turn, the target must succeed on a DC 17 Strength saving throw or be knocked prone. If the target is prone, the boughgrazer can make one Stomp attack against it as a bonus action."
+actions:
+  - name: "Multiattack"
+    text: "The boughgrazer makes two Gore attacks."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 19 (2d12 + 6) piercing damage."
+  - name: "Stomp"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 5 ft., one prone creature. *Hit:* 22 (3d10 + 6) bludgeoning damage."

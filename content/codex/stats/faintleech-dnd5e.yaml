@@ -1,0 +1,30 @@
+id: faintleech-dnd5e
+system: dnd5e
+variant: standard
+label: "Faintleech"
+subtitle: "Small monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 44
+  hitDice: "8d6 + 16"
+  speed: { walk: 20, climb: 30 }
+abilities: { str: 8, dex: 16, con: 14, int: 3, wis: 12, cha: 6 }
+saves: { dex: 5 }
+skills: { stealth: 5, perception: 3 }
+senses: { blindsight: 10, darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Altitude Sense"
+    text: "The faintleech reads thinness of breath the way other things read blood. It has advantage on attack rolls against any creature that has one or more levels of exhaustion."
+  - name: "Cling"
+    text: "While attached to a host, the faintleech moves with it and has half cover. Another creature can use its action to pull the faintleech off with a successful DC 13 Strength check; the host can attempt the same check on itself with disadvantage."
+actions:
+  - name: "Proboscis"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage, and the faintleech attaches to the target."
+  - name: "Drain"
+    text: "The faintleech drains a host it is attached to. The host takes 7 (2d6) necrotic damage and the faintleech regains that many hit points. The host must then succeed on a DC 12 Constitution saving throw or gain one level of exhaustion; in air above the high passes, it makes this save with disadvantage."
+bonusActions:
+  - name: "Nimble Dart"
+    text: "The faintleech takes the Disengage or Hide action. If it is attached, it may first detach itself for free."

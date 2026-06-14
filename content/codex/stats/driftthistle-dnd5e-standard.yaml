@@ -1,0 +1,37 @@
+id: driftthistle-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Driftthistle"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 95
+  hitDice: "10d10 + 40"
+  speed: { walk: 20 }
+abilities: { str: 14, dex: 14, con: 18, int: 1, wis: 11, cha: 5 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "False Bramble"
+    text: "At rest among scrub the driftthistle is hard to tell from ordinary dead brush. It has advantage on Dexterity (Stealth) checks made to stay still, and a creature must succeed on a DC 14 Wisdom (Perception) check to recognize a settled stand for what it is before it volleys."
+  - name: "Wind-Driven"
+    text: "A strong wind moves the driftthistle with it: at the start of its turn, if a wind of at least moderate strength is blowing, it rolls up to 30 feet in the wind's direction with no action, and this movement does not provoke opportunity attacks. It crosses any ground a gale crosses — pasture, dune, salt-flat, or scree alike."
+  - name: "Ripe Dispersal"
+    text: "While the driftthistle has ripe seed-heads, each round that it stands in a moderate or stronger wind it sheds a drift of seed downwind. A pasture a stand has volleyed in is choked with barbed sprouts the next morning and useless for grazing until they are burned out or the season turns and they die back on their own."
+actions:
+  - name: "Multiattack"
+    text: "The driftthistle makes two Seed-Volley attacks, or two Bur-Lash attacks, or one of each."
+  - name: "Seed-Volley"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 60/180 ft., one target. *Hit:* 12 (3d6 + 2) piercing damage plus 5 (2d4) poison damage from the barbed seed's irritant."
+  - name: "Bur-Lash"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 10 ft., one target. *Hit:* 9 (2d6 + 2) slashing damage, and a Medium or smaller target is grappled (escape DC 13) by clinging runners."
+  - name: "Seed-Burst (Recharge 5–6)"
+    text: "The driftthistle splits a ripe head in a 15-foot cone of barbed seed and choking pollen. Each creature in the cone makes a DC 15 Constitution saving throw, taking 18 (4d8) piercing damage and becoming poisoned for 1 minute on a failure, or half damage and not poisoned on a success. A poisoned creature can repeat the save at the end of each of its turns."

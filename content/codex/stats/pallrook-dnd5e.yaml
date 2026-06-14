@@ -1,0 +1,33 @@
+id: pallrook-dnd5e
+system: dnd5e
+variant: standard
+label: "Pallrook"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 90
+  hitDice: "12d10 + 24"
+  speed: { walk: 20, fly: 60 }
+abilities: { str: 16, dex: 18, con: 14, int: 6, wis: 16, cha: 8 }
+saves: { dex: 7, wis: 6 }
+skills: { perception: 9, stealth: 7 }
+senses: { darkvision: 60, passivePerception: 19 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Carrion Sense"
+    text: "The Pallrook has advantage on Wisdom (Perception) checks that rely on smell and can pinpoint a corpse or buried worked metal within 1 mile. It is what lets the bird read a giant-smashed ruin like a map of its own dead."
+  - name: "Flyby"
+    text: "The Pallrook doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Pack Tactics"
+    text: "The Pallrook has advantage on an attack roll against a creature if at least one of the Pallrook's allies is within 5 feet of the creature and isn't incapacitated."
+actions:
+  - name: "Multiattack"
+    text: "The Pallrook makes one beak attack and one talons attack."
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) piercing damage."
+  - name: "Talons"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 9 (2d4 + 4) slashing damage. If the target is a Medium or smaller creature, it is grappled (escape DC 15). The Pallrook can carry one grappled creature, or a single heavy object, when it flies."
+  - name: "Snatch and Climb"
+    text: "The Pallrook flies up to half its speed and, if it is grappling a creature or carrying an object, takes it along. This movement doesn't provoke opportunity attacks."

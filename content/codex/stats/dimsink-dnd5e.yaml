@@ -1,0 +1,40 @@
+id: dimsink-dnd5e
+system: dnd5e
+variant: standard
+label: "Dimsink"
+subtitle: "Large ooze, unaligned"
+defense:
+  ac: 9
+  hp: 152
+  hitDice: "16d10 + 64"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 18, dex: 6, con: 18, int: 3, wis: 8, cha: 1 }
+skills: { stealth: 1 }
+damageResistances:
+  - "cold"
+damageImmunities:
+  - "acid"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Amorphous"
+    text: "The dimsink can move through a gap as narrow as 1 inch wide without squeezing."
+  - name: "Light-Drinking"
+    text: "The dimsink eats light as substance. Nonmagical light sources within 20 feet of it shed dim light only, and bright light within that radius becomes dim while dim light becomes darkness. A spell of 2nd level or lower that creates light is suppressed while its area overlaps this radius. The dimsink itself is shrouded in this gathered dark, giving creatures disadvantage on Wisdom (Perception) checks to spot it by sight."
+  - name: "False Appearance"
+    text: "While the dimsink remains motionless, it is indistinguishable from a slick of black water or a pool of deep shadow on the cave floor."
+  - name: "Trail-Eater"
+    text: "The dimsink feeds on the warmth, scent, and light a passing creature leaves on stone. Any square the dimsink has occupied since the end of its last turn is wiped of such traces: until the dimsink takes a long rest or leaves the cave, creatures attempting to retrace a route through those squares (by tracking, by memory, or by Survival to navigate) do so with disadvantage, and effects that detect creatures by heat or by recent passage fail in that area."
+actions:
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage plus 10 (3d6) acid damage, and the target's warmth and scent are drained as Trail-Eater (its own trail for the next minute can't be tracked or detected by heat)."
+  - name: "Engulf"
+    text: "The dimsink moves up to its speed. While doing so, it can enter a Large or smaller creature's space. Whenever it enters a creature's space, that creature must make a DC 15 Dexterity saving throw. On a success, the creature can choose to be pushed 5 feet back or to the side; a creature that chooses not to be pushed suffers the consequences of a failure. On a failure, the dimsink enters the creature's space, the creature takes 14 (4d6) acid damage, and is engulfed — blinded, restrained, unable to breathe, and taking 14 (4d6) acid damage at the start of each of the dimsink's turns. An engulfed creature can try to escape by taking an action to make a DC 15 Strength check; on a success it escapes into a space of its choice within 5 feet of the dimsink."

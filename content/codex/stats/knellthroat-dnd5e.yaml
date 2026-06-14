@@ -1,0 +1,33 @@
+id: knellthroat-dnd5e
+system: dnd5e
+variant: standard
+label: "Knellthroat"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 75
+  hitDice: "10d10 + 20"
+  speed: { walk: 5, fly: 60 }
+abilities: { str: 14, dex: 18, con: 14, int: 4, wis: 14, cha: 6 }
+saves: { dex: 6 }
+skills: { perception: 6, stealth: 6 }
+senses: { blindsight: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Echolocation"
+    text: "The knellthroat builds its picture of the world from the bell-like cry it rings constantly. Its blindsight functions only while it can hear. While deafened, in an area of magical silence, or otherwise unable to hear its own cry return, the knellthroat is blinded — its blindsight fails and it has no other way to perceive its surroundings."
+  - name: "Flyby"
+    text: "The knellthroat doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Keen Hearing"
+    text: "The knellthroat has advantage on Wisdom (Perception) checks that rely on hearing."
+actions:
+  - name: "Multiattack"
+    text: "The knellthroat makes one Bite attack and one Talon attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) piercing damage."
+  - name: "Talon"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 8 (1d8 + 4) slashing damage."
+  - name: "Sounding Shriek (Recharge 5–6)"
+    text: "The knellthroat looses a focused peal of its bell-cry in a 15-foot cone. Each creature in that area must make a DC 12 Constitution saving throw, taking 14 (4d8) thunder damage on a failure, or half as much on a success. A creature that fails is also deafened until the end of its next turn — and a deafened creature loses the use of any blindsight or hearing-based sense, going as blind in the dark as the knellthroat's prey."

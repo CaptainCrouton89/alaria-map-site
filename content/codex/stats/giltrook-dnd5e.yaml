@@ -1,0 +1,31 @@
+id: giltrook-dnd5e
+system: dnd5e
+variant: standard
+label: "Giltrook"
+subtitle: "Medium fey (beast), unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor and glamour-blur"
+  hp: 68
+  hitDice: "8d10 + 24"
+  speed: { walk: 30, fly: 40 }
+abilities: { str: 14, dex: 16, con: 16, int: 6, wis: 14, cha: 10 }
+saves: { con: 5, wis: 4 }
+skills: { perception: 4, stealth: 7 }
+senses: { passivePerception: 14 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Faewrought Glamour"
+    text: "The giltrook carries a borrowed scrap of Faesong that slides the eye away from it. It has advantage on Dexterity (Stealth) checks, and any creature relying on sight has disadvantage on Wisdom (Perception) checks to notice it. A corpse a giltrook has worked appears untouched and undisturbed; seeing through the glamour to tell that the body has been picked over and robbed requires a successful DC 15 Intelligence (Investigation) check."
+  - name: "Carrion Sense"
+    text: "The giltrook has advantage on Wisdom (Perception) checks that rely on smell, and can locate a corpse within 1 mile."
+  - name: "Pack Tactics"
+    text: "The giltrook has advantage on an attack roll against a creature if at least one of the giltrook's allies is within 5 feet of the creature and isn't incapacitated."
+actions:
+  - name: "Multiattack"
+    text: "The giltrook makes one Beak attack and one Talons attack."
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) piercing damage."
+  - name: "Talons"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) slashing damage, and the target must succeed on a DC 12 Strength saving throw or be knocked prone as the wake drags it down over the carcass."

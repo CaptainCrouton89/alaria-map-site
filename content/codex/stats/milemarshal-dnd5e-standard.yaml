@@ -1,0 +1,38 @@
+id: milemarshal-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Milemarshal"
+subtitle: "Medium construct, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 60
+  hitDice: "8d8 + 24"
+  speed: { walk: 30 }
+abilities: { str: 17, dex: 11, con: 16, int: 3, wis: 11, cha: 1 }
+skills: { perception: 2 }
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 12 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Reads the Road"
+    text: "The milemarshal sorts everything on its route into cargo and road-agents. A creature that travels its way unhurried, with no weapon drawn, is read as cargo and escorted unharmed — even guided to the next waystone. A creature that blocks the route, flanks the column, or draws steel on the road is read as a road-agent and attacked until it leaves the route or is down."
+  - name: "Unswerving Tread"
+    text: "The milemarshal cannot be turned from its surveyed route by persuasion, illusion, or fear, and it never tires. Walls and warbands have been routed around rather than stopped; it has been keeping the same line across every biome the road once crossed for longer than anyone now alive can say."
+actions:
+  - name: "Multiattack"
+    text: "The milemarshal makes two Haft-Strike attacks."
+  - name: "Haft-Strike"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) bludgeoning damage."
+reactions:
+  - name: "Hold the Line"
+    text: "When a creature the milemarshal can see moves within 10 feet of it, the milemarshal makes one Haft-Strike against that creature. On a hit, the creature's speed becomes 0 until the end of its current turn as the relic plants its haft across the road."

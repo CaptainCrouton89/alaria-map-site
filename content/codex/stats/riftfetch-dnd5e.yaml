@@ -1,0 +1,36 @@
+id: riftfetch-dnd5e
+system: dnd5e
+variant: standard
+label: "Riftfetch"
+subtitle: "Small aberration, lawful neutral"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "7d8 + 7"
+  speed: { walk: 40, climb: 30 }
+abilities: { str: 12, dex: 18, con: 12, int: 8, wis: 14, cha: 10 }
+saves: { dex: 6 }
+skills: { perception: 4, stealth: 6, survival: 4 }
+damageResistances:
+  - "necrotic"
+conditionImmunities:
+  - "charmed"
+senses: { darkvision: 120, passivePerception: 14 }
+languages: ["understands Deoric but does not speak"]
+cr: 2
+traits:
+  - name: "Ledger-Scent"
+    text: "The Riftfetch is set after one named shade or creature when it is made. It has advantage on Wisdom (Survival) checks to track that quarry, and always knows the direction to it while both are on the same plane."
+  - name: "Sunlight Sensitivity"
+    text: "While in sunlight, the Riftfetch has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight. It strays up a Shadowrift only as long as the dark holds."
+actions:
+  - name: "Multiattack"
+    text: "The Riftfetch makes two Raking Claw attacks."
+  - name: "Raking Claw"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 7 (1d6 + 4) slashing damage."
+  - name: "Snatch the Stray"
+    text: "The Riftfetch seizes a shade, ghost, or other incorporeal creature within 5 feet. The target must succeed on a DC 14 Dexterity saving throw or be grappled (escape DC 14). While grappling a quarry, the Riftfetch moves at full speed and drags it toward the nearest descent into Malstaris."
+bonusActions:
+  - name: "Nimble Flight"
+    text: "The Riftfetch takes the Dash or Disengage action."

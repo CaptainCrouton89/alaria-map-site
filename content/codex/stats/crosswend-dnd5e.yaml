@@ -1,0 +1,74 @@
+id: crosswend-dnd5e
+system: dnd5e
+variant: standard
+label: "Crosswend"
+subtitle: "Huge elemental (air), unaligned"
+defense:
+  ac: 17
+  acSource: "deflecting winds"
+  hp: 189
+  hitDice: "18d12 + 72"
+  speed: { walk: 0, fly: 90, hover: true }
+abilities: { str: 18, dex: 20, con: 18, int: 14, wis: 18, cha: 18 }
+saves: { dex: 9, wis: 8, cha: 8 }
+skills: { perception: 8 }
+damageResistances:
+  - "lightning, thunder"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 18 }
+languages: ["Auran", "Giant", "understands Common but speaks only on the wind"]
+cr: 10
+traits:
+  - name: "Standing Weather"
+    text: "Crosswend is the weather of the Breidlheiss Basin and cannot be permanently dispersed there. If it drops to 0 hit points within the basin, it scatters into ordinary air and reforms over the following dawn at full hit points unless it has been appeased by its true name (see *The Name It Answers To*). Reduced to 0 outside the basin, it is destroyed."
+  - name: "Air Form"
+    text: "Crosswend can move through a space as narrow as 1 inch wide without squeezing. It cannot be tracked by sight alone; creatures relying on sight have disadvantage on Wisdom (Perception) checks to pinpoint it while it takes no action."
+  - name: "The Name It Answers To"
+    text: "Crosswend has a true name known to the Güli giants of the basin. A creature that speaks the name correctly may bargain passage and herd-leave; Crosswend will not attack it while the bargain holds. A creature that speaks the name wrongly — a guess, a mangling, a borrowed word — must succeed on a DC 16 Charisma saving throw or Crosswend turns on it for the rest of the encounter, gaining advantage on attacks against that creature."
+  - name: "Innate Spellcasting"
+    text: |
+      Crosswend's innate spellcasting ability is Charisma (spell save DC 16). It can innately cast the following spells, requiring no components:
+
+      - At will: *gust of wind*, *fog cloud*
+      - 3/day each: *wind wall*, *sleet storm*
+actions:
+  - name: "Multiattack"
+    text: "Crosswend makes two Gale Slam attacks."
+  - name: "Gale Slam"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage."
+  - name: "Drover's Wind"
+    text: "Crosswend chooses one creature it can see within 60 feet. The target must succeed on a DC 16 Wisdom saving throw or be driven up to its speed in a direction Crosswend chooses, taking no other action, as the herding wind decides where it goes."
+  - name: "Whelming Gust (Recharge 5–6)"
+    text: "Crosswend looses a 60-foot cone of stacked, thundering air. Each creature in that area must make a DC 16 Strength saving throw. On a failure, a creature takes 36 (8d8) bludgeoning damage, is pushed 20 feet away from Crosswend, and is knocked prone. On a success, it takes half damage and is neither pushed nor knocked prone."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Crosswend makes a Wisdom (Perception) check."
+  - name: "Gust (Costs 1 Action)"
+    text: "Crosswend makes one Gale Slam attack."
+  - name: "Drive (Costs 2 Actions)"
+    text: "Crosswend uses Drover's Wind."
+lairIntro: "On initiative count 20 (losing initiative ties), Crosswend takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Whiteout"
+    text: "Blown snow and cloud fill a 40-foot-radius sphere centered on a point Crosswend can see. The area is heavily obscured until initiative count 20 on the next round."
+  - name: "Downdraft"
+    text: "A column of falling air slams down on a 20-foot-radius point Crosswend can see. Each creature there must succeed on a DC 16 Strength saving throw or be knocked prone and pinned, its speed halved until the end of its next turn."
+  - name: "Voice in the Cols"
+    text: "Crosswend speaks a name across the basin. One creature it can see must succeed on a DC 16 Wisdom saving throw or, hearing its own name carried on the wind, be frightened of Crosswend until the end of its next turn."
+regionalEffects:
+  - name: "Answered Air"
+    text: "Within 6 miles of the basin floor, weather turns the instant Crosswend takes notice of a traveler — still air to gale and back — so that crossing the basin against its will is a constant fight with the wind."
+  - name: "The Herds Gather"
+    text: "Grazing beasts of the high country drift toward whatever reach of the basin Crosswend is keeping, leaving the cols and passes strangely empty of game. Should Crosswend be appeased or destroyed, these effects fade over the course of 1d10 days."

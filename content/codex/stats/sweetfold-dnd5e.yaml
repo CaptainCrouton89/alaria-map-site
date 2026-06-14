@@ -1,0 +1,33 @@
+id: sweetfold-dnd5e
+system: dnd5e
+variant: standard
+label: "Sweetfold"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 76
+  hitDice: "9d10 + 27"
+  speed: { walk: 10 }
+abilities: { str: 18, dex: 8, con: 16, int: 4, wis: 12, cha: 6 }
+saves: { con: 5 }
+skills: { stealth: 3, perception: 3 }
+damageVulnerabilities:
+  - "fire"
+senses: { blindsight: 30, tremorsense: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "False Meadow"
+    text: "At rest the sweetfold is indistinguishable from ordinary alpine pasture — flower, sedge, soft turf. A creature must succeed on a DC 13 Intelligence (Nature) check or a Wisdom (Perception) check against the sweetfold's Stealth to recognize the ground as alive before stepping onto it."
+  - name: "Sweet Lure"
+    text: "The sweetfold exhales a heavy, restful scent. A creature that starts its turn within 10 feet of the sweetfold must succeed on a DC 13 Constitution saving throw or be incapacitated until the end of its next turn as it sinks down to rest in the soft turf. A creature that succeeds is immune to this sweetfold's Sweet Lure for the next 24 hours."
+  - name: "Closing Fold"
+    text: "When a prone or incapacitated creature is in the sweetfold's space, the sweetfold can fold its mat over that creature, grappling it (escape DC 14) without using an action."
+actions:
+  - name: "Multiattack"
+    text: "The sweetfold makes two Frond attacks."
+  - name: "Frond"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage. If the target is a Large or smaller creature, it must succeed on a DC 14 Strength saving throw or be grappled (escape DC 14)."
+  - name: "Smother"
+    text: "One creature grappled by the sweetfold takes 14 (3d6 + 4) bludgeoning damage and, if it has no remaining breath, begins to suffocate as the mat seals over its face."

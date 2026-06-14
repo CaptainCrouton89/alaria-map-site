@@ -1,0 +1,61 @@
+id: fordreeve-dnd5e
+system: dnd5e
+variant: standard
+label: "The Fordreeve"
+subtitle: "Large aberration, lawful neutral"
+defense:
+  ac: 18
+  acSource: "the accreted weight of the toll"
+  hp: 294
+  hitDice: "28d10 + 140"
+  speed: { walk: 0, fly: 40, hover: true }
+abilities: { str: 10, dex: 16, con: 20, int: 20, wis: 22, cha: 24 }
+saves: { con: 10, int: 10, wis: 11, cha: 12 }
+skills: { insight: 11, perception: 11, history: 10 }
+damageResistances:
+  - "cold, necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "exhaustion"
+senses: { darkvision: 120, truesight: 60, passivePerception: 21 }
+languages: ["Deoric", "telepathy 120 ft."]
+cr: 16
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Fordreeve fails a saving throw, it can choose to succeed instead."
+  - name: "Toll-Ledger"
+    text: "The Fordreeve knows the name-of-record of every shade and every living thing that has ever crossed its ford. While a creature owes the crossing an unpaid toll, the Fordreeve has advantage on attack rolls against it and the creature has disadvantage on saving throws against the Fordreeve's Sweep the Shadow."
+  - name: "Bound to the Crossing"
+    text: "The Fordreeve cannot leave the banks of its Malstaric ford. It is not destroyed when reduced to 0 hit points if any name in its ledger remains unsettled — instead it re-forms over its crossing after 24 hours. Settling or striking every name in its ledger (see lore) ends it permanently."
+actions:
+  - name: "Multiattack"
+    text: "The Fordreeve makes two Spectral Toll attacks. It can replace one attack with a use of Levy."
+  - name: "Spectral Toll"
+    text: "*Melee Spell Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 18 (4d6 + 4) necrotic damage plus 9 (2d8) cold damage, and the target's maximum hit points are reduced by an amount equal to the cold damage taken until it finishes a long rest."
+  - name: "Levy"
+    text: "The Fordreeve names the toll owed. One creature it can see within 60 feet must succeed on a DC 20 Charisma saving throw or be charged a toll it cannot pay: it takes 22 (4d10) psychic damage and is marked as in arrears until it pays or the Fordreeve is destroyed."
+  - name: "Sweep the Shadow (Recharge 5–6)"
+    text: "The Fordreeve sweeps a creature's shadow into the Malstaric current. One creature it can see within 60 feet must make a DC 20 Charisma saving throw. On a failure, the creature takes 36 (8d8) cold damage and its shadow is swept downstream and held: the creature is incapacitated and cannot leave the plane while its shadow is held. At the end of each of its turns it can repeat the save, ending the effect on a success. While a creature's shadow is held, the Fordreeve may ransom it (see lore). On a success, the creature takes half damage and is not swept."
+legendaryCount: 3
+legendary:
+  - name: "Read the Roll"
+    text: "The Fordreeve makes a Wisdom (Insight) check or learns the name-of-record of one creature it can see."
+  - name: "Levy a Toll"
+    text: "The Fordreeve uses Levy."
+  - name: "Sweep (Costs 2 Actions)"
+    text: "The Fordreeve uses Sweep the Shadow if it is available."
+lairIntro: "On initiative count 20 (losing initiative ties), the Fordreeve takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Rising Current"
+    text: "The Malstaric river at the crossing surges. Each creature within 20 feet of the bank must succeed on a DC 18 Strength saving throw or be pulled 15 feet toward the deep channel, where the current runs fastest."
+  - name: "The Crossing Closes"
+    text: "Gray fog thickens over the ford. Until the Fordreeve's next lair action, the far bank cannot be reached except by paying the toll it names; any creature that tries to wade across takes 14 (4d6) cold damage and is returned to the near bank."
+  - name: "Names on the Water"
+    text: "The river speaks the names of those it has swept. One creature the Fordreeve can see must succeed on a DC 18 Wisdom saving throw or hear its own name called from downstream and move its full speed toward the channel on its next turn."
+regionalEffects:
+  - name: "Tolled Ground"
+    text: "Within 1 mile of the crossing, no shade and no living traveler can pass a watercourse without the Fordreeve knowing it has done so."
+  - name: "The Long Current"
+    text: "Shadows cast within 1 mile of the ford drift downstream against the light, all leaning the same way toward the channel, whatever the source of the light. Should the Fordreeve be ended, these effects fade over the course of 1d10 days."

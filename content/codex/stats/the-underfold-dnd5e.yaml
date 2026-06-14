@@ -1,0 +1,49 @@
+id: the-underfold-dnd5e
+system: dnd5e
+variant: standard
+label: "The Underfold (Moot-Core)"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 171
+  hitDice: "18d10 + 72"
+  speed: { walk: 0, burrow: 10 }
+abilities: { str: 18, dex: 8, con: 18, int: 14, wis: 18, cha: 16 }
+saves: { con: 8, wis: 8 }
+skills: { perception: 8 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+senses: { blindsight: 60, passivePerception: 18 }
+languages: ["—"]
+cr: 9
+traits:
+  - name: "Colony Mind"
+    text: "This statblock is the moot-core, the dense fruiting mass where the colony's decisions are made. The pale fruiting bodies scattered through the surrounding galleries are expendable extensions, not creatures; destroying them does not harm the moot-core, which regrows them over a season. The colony is defeated only when the moot-core is reduced to 0 hit points — and because fire is the one thing its wet mass cannot regenerate through, only fire damage to the moot-core is permanent (see Slow Regrowth)."
+  - name: "Slow Regrowth"
+    text: "At the start of each of its turns, the moot-core regains 10 hit points if it has at least 1 hit point. If it took fire damage since its last turn, this trait doesn't function this turn. The moot-core dies only if it starts its turn with 0 hit points and does not regrow."
+  - name: "Sightless"
+    text: "The moot-core is blind beyond its blindsight, sensing the cave through the chemistry it reads on the air. It is immune to blindness and ignores effects that rely on sight, but it is helpless to read anything beyond 60 feet or in an area where scent cannot carry."
+  - name: "Reek of Husbandry"
+    text: "A beast that starts its turn within 30 feet of the moot-core and can smell the air must succeed on a DC 16 Wisdom saving throw or be charmed by the colony until the start of its next turn. While charmed this way it is one of the Underfold's herd and obeys its Drive the Herd action. A creature that is not a beast is unaffected. A beast that succeeds is immune to this trait for 24 hours."
+actions:
+  - name: "Multiattack"
+    text: "The moot-core makes two Tendril attacks."
+  - name: "Tendril"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage, and a Large or smaller target is grappled (escape DC 16). Until the grapple ends the target is restrained, and the moot-core can't use that tendril on another target."
+  - name: "Beckoning Reek (Recharge 5–6)"
+    text: "The moot-core floods the galleries with a herding scent. Each creature that can smell within 60 feet must succeed on a DC 16 Wisdom saving throw or be charmed for 1 minute. While charmed this way a creature must use its movement on each of its turns to move toward the moot-core or the nearest fungal ground by the safest route, and it takes 10 (3d6) poison damage the first time it ends a turn within 5 feet of the moot-core as fruiting bodies burst against it. A charmed creature repeats the save at the end of each of its turns, ending the effect on a success."
+bonusActions:
+  - name: "Drive the Herd"
+    text: "The moot-core directs one beast charmed by its Reek of Husbandry that it can sense. That beast immediately uses its reaction to move up to its speed and make one weapon attack against a target of the moot-core's choice."

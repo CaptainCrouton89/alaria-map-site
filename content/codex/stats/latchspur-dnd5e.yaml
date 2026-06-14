@@ -1,0 +1,31 @@
+id: latchspur-dnd5e
+system: dnd5e
+variant: standard
+label: "Latchspur"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 14
+  acSource: "barbed chitin"
+  hp: 28
+  hitDice: "5d6 + 10"
+  speed: { walk: 20, climb: 30 }
+abilities: { str: 12, dex: 17, con: 14, int: 2, wis: 12, cha: 5 }
+saves: { dex: 5 }
+skills: { stealth: 5, perception: 3 }
+senses: { blindsight: 10, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Host-Keeper"
+    text: "The latchspur feeds sublethally and never reduces a host it is attached to below 1 hit point. A dead host roots in place and strands the parasite, so it keeps what it rides alive and walking to carry it and its eggs into new country."
+  - name: "Cling"
+    text: "While attached to a host, the latchspur moves with it and has advantage on Dexterity (Stealth) checks, riding where the host cannot reach to dislodge it."
+  - name: "Nimble Escape"
+    text: "The latchspur can take the Disengage or Hide action as a bonus action on each of its turns."
+actions:
+  - name: "Latching Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage, and the latchspur attaches to the target. While attached, the target takes 2 (1d4) piercing damage at the start of each of its turns as the barbs work in, and the latchspur moves with the target."
+  - name: "Spur Volley"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 20/40 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage, and a barbed egg-spur lodges in the wound. Removing it requires an action and a successful DC 11 Wisdom (Medicine) check or a DC 11 Strength check, dealing 1d4 piercing damage on removal."
+  - name: "Spring Free"
+    text: "The latchspur detaches from a host and moves up to its speed without provoking opportunity attacks."

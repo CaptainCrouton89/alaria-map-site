@@ -1,0 +1,37 @@
+id: ashlar-weevil-dnd5e
+system: dnd5e
+variant: standard
+label: "Swarm of Ashlar Weevils"
+subtitle: "Medium swarm of Tiny beasts, unaligned"
+defense:
+  ac: 13
+  acSource: "carapace"
+  hp: 44
+  hitDice: "8d8 + 8"
+  speed: { walk: 20, climb: 20, burrow: 10 }
+abilities: { str: 10, dex: 15, con: 12, int: 1, wis: 10, cha: 1 }
+skills: { perception: 2 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, tremorsense: 30, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Stoneboring"
+    text: "The swarm burrows through worked stone and mortar as easily as through soil, leaving the dressed blocks honeycombed. A structure the swarm has nested in sheds stone steadily, and a section it has worked for a full day collapses on a failed DC 13 check by anyone who stresses it. This is why Nyavminthk keeps losing its walls."
+  - name: "Nest Defense"
+    text: "The swarm has advantage on attack rolls against any creature within 30 feet of its nest, and does not flee while the nest is threatened."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one target in the swarm's space. *Hit:* 14 (4d6) piercing damage, or 7 (2d6) if the swarm has half its hit points or fewer. On a hit against a creature wearing nonmagical metal or stone armor, the armor's AC bonus is reduced by 1 as the weevils bore the joints (to a minimum of base AC); a smith can repair it."

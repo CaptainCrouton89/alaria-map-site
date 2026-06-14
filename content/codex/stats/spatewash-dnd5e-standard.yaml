@@ -1,0 +1,42 @@
+id: spatewash-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Spatewash"
+subtitle: "Huge ooze, unaligned"
+defense:
+  ac: 8
+  acSource: "no natural armor"
+  hp: 136
+  hitDice: "13d12 + 52"
+  speed: { walk: 20, swim: 40, climb: 20 }
+abilities: { str: 18, dex: 6, con: 18, int: 3, wis: 8, cha: 3 }
+damageImmunities:
+  - "acid"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Amorphous"
+    text: "The spatewash can move through a gap as narrow as 1 inch wide without squeezing, and slides under a door or down a drain as readily as it climbs a levee."
+  - name: "Spate-Borne"
+    text: "In moving water the spatewash ignores difficult terrain, cannot be knocked back against the current, and has advantage on ability checks made to ride or hold a flood. It does not tire on a downstream run; a spate can carry one a hundred miles between dusk and dawn."
+  - name: "Corrosive Mass"
+    text: "A creature that touches the spatewash or hits it with a melee attack while within 5 feet takes 5 (1d10) acid damage. Any nonmagical weapon that hits it corrodes: after dealing damage, the weapon takes a permanent −1 penalty to damage rolls (a weapon reduced to −5 is destroyed). Nonmagical ammunition that hits it is destroyed after dealing damage."
+  - name: "Split"
+    text: "When the spatewash is subjected to lightning or slashing damage while it is Large or larger and has at least 10 hit points, it splits into two new spatewashes if there is room. Each new ooze has hit points equal to half the original's, rounded down. A flood that scours one basin commonly arrives in the next as two."
+actions:
+  - name: "Multiattack"
+    text: "The spatewash makes two attacks: one with its Slough and one Scouring Gout, or two Scouring Gouts."
+  - name: "Slough"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 17 (3d8 + 4) bludgeoning damage plus 9 (2d8) acid damage."
+  - name: "Scouring Gout"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 40/120 ft., one target. *Hit:* 22 (4d8 + 4) acid damage, and the target's armor (or carried wooden gear, if unarmored) is fouled with caustic silt until it spends an action scraping it clear."
+  - name: "Flood-Surge (Recharge 5–6)"
+    text: "The spatewash heaves a 30-foot line of caustic floodwater, 5 feet wide. Each creature in the line makes a DC 15 Dexterity saving throw, taking 27 (6d8) acid damage on a failure, or half as much on a success. The struck ground is left slick with poisoned silt and is difficult terrain until the next hard rain."
