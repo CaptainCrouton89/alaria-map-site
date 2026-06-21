@@ -2,7 +2,7 @@
 id: "creature-cairnmarch"
 name: "Cairnmarch"
 entityType: creature
-blurb: "A boundary-cairn raised over a chip of titan-bone that woke and now walks its old march-line, mistaking every modern traveler for a trespass to be put down."
+blurb: "A titan-bone boundary cairn that walks its old march-line, mistaking every modern traveler for trespass."
 tags: ["creature", "mountain", "construct", "brute"]
 weight: standard
 atmosphere: ancient

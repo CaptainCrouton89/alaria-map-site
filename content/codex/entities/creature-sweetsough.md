@@ -36,7 +36,7 @@ A sweetsough is barely there to fight. At rest and feeding it is a faint warp in
 
 *The flattened man.* A caravan guard who took a night-watch alone at a grass-spring has come back wrong — not hurt, not sick, just emptied, indifferent to his pay, his people, the road ahead, sitting where he is put and stirring for nothing. No healer can find a thing the matter, because nothing is the matter in the body. A sweetsough tapped him in the dark and drank the resonance thin, and whether he comes back to himself depends on whether anyone thinks to ask a druid instead of a physician.
 
-*The grove they want emptied.* Someone has worked out what a dead grove is worth: a sweetsough-drained song-pool is a pool with no fae left to guard it and no current left to ward it, open ground where a thriving court once made a place unenterable. A party that wants a holy spring stripped of its pixie wardens has been trying to lure or herd a sweetsough onto it, and what grows in the husk of a grove drunk dry is rarely better than what stood there before.
+*The grove they want emptied.* Someone has worked out what a dead grove is worth: a sweetsough-drained song-pool is a pool with no fae left to guard it and no current left to ward it, open ground where a thriving court once made a place unenterable. A party that wants a holy spring stripped of its pixie wardens has been trying to lure or herd a sweetsough onto it, knowing that a lureshuck can root in the husk afterward and bait the dead rim-grove with a false court. What grows in a grove drunk dry is rarely better than what stood there before.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

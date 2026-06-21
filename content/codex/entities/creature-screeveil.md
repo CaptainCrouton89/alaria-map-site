@@ -2,9 +2,9 @@
 id: "creature-screeveil"
 name: "Screeveil"
 entityType: creature
-blurb: "A cold-blooded cornice glider that hangs unseen on the updraft and drops on whatever crosses the scree below — easy to outlast if you know to wait it out."
+blurb: "A cold-blooded cornice glider that drops from updrafts onto the scree below, easy to outlast if you wait."
 tags: ["creature", "mountain", "flyer", "lurker"]
-weight: minor
+weight: standard
 atmosphere: nature
 relations:
   - { rel: culture, kind: originatedIn, target: "2218", note: "endemic to the Bellowing Mountains, riding the standing updrafts the range is named for" }
@@ -34,22 +34,22 @@ A screeveil is not a roc and not a snagwing, and the difference is the differenc
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS / SLOT. Batch W4-4-mountain creature #3: CR3 flyer, role lurker, biome mountain, weight minor. A cold-blooded ambush glider that hangs on cornice updrafts and spends one stored dive at a time; the live lever is the COUNTER-intuitive ecology — it is outwaitable because it runs cold, and people die by panicking into the open rather than sitting still. This is the wave's low-CR lurker (not a minion), reframed away from "predator/raptor" per the niche ban: it is a flyer defined by thin-air gliding + cold torpor, not a cat or hawk.
+WHAT IT IS / SLOT. Batch W4-4-mountain creature #3: CR3 flyer, role lurker, biome mountain, standard/minor slot; authored at standard weight because the entry uses sectioned contrast and hooks. A cold-blooded ambush glider that hangs on cornice updrafts and spends one stored dive at a time; the live lever is the COUNTER-intuitive ecology — it is outwaitable because it runs cold, and people die by panicking into the open rather than sitting still. This is the wave's low-CR lurker (not a minion), reframed away from "predator/raptor" per the niche ban: it is a flyer defined by thin-air gliding + cold torpor, not a cat or hawk.
 
-WHY HERE / CANON. originatedIn 2218 (Bellowing Mountains — "harsh range of peaks," and the seed flags the name as wind-bearing). It rides the standing updrafts the range's name evokes. No cosmological claim needed — pure ecological logic carries a minor-weight beast (method §3: "NOT every one needs cosmology; ecological logic alone can carry a footnote-weight beast"). Cold-blooded gliding on cornice updrafts is internally consistent mountain ecology.
+WHY HERE / CANON. originatedIn 2218 (Bellowing Mountains — "harsh range of peaks," and the seed flags the name as wind-bearing). It rides the standing updrafts the range's name evokes. No cosmological claim needed — pure ecological logic carries the beast (method §3: "NOT every one needs cosmology"). Cold-blooded gliding on cornice updrafts is internally consistent mountain ecology.
 
 DEDUP ("What it is not" beat in-body):
 - creature-northern-roc.md (roc that quarters the sky and runs prey down): the screeveil cannot chase — one stored drop, then a cold wait. Outwaitable; a roc is not. Stated.
 - creature-snagwing.md ("red, winged, bat-cats," pack flyers): the screeveil is solitary and ambush-only, not a pack hunter. Stated.
 - creature-skirlwing (steppe wind-insect front) and creature-griffin: checked; screeveil is a high-mountain solitary cold glider, distinct medium and behaviour; not confusable, not contrasted in-body to keep the minor entry tight.
 
-RESOLUTION-BEAT: none. The resolution is the knowable behaviour (get to cover and outwait its cold torpor; cross in the cold of dawn before it has lift). NO death-residue section (minor weight forbids it; and a dead screeveil is an ordinary carcass — said implicitly, given no residue claim). "Not undead" not invoked (irrelevant — it is a living beast).
+RESOLUTION-BEAT: none. The resolution is the knowable behaviour (get to cover and outwait its cold torpor; cross in the cold of dawn before it has lift). NO death-residue section (a dead screeveil is an ordinary carcass — said implicitly, given no residue claim). "Not undead" not invoked (irrelevant — it is a living beast).
 
 CROSS-LINKS (mountain cluster, prose only):
 - Hook #1 ties to creature-scourgale (sibling): screeveils flee a pass before a scourgale seals it; their absence is a warning sign. Food-web/behaviour tie.
 - Statblock/lore note: a screeveil will stoop on a drifting skymote (sibling) and spit out the inedible sky-stone grit — see creature-skymote. (Authored on the skymote side to avoid over-stuffing this minor entry; mentioned here in notes.)
 
-EDGE (one, outward, verified, reverse computes): culture/originatedIn → 2218 (Bellowing Mountains). No second edge (minor weight; one clean tie suffices). Shared target with creature-scourgale's range-anchor is fine (cluster co-location); scourgale anchors 905 (Kharvorn), screeveil anchors 2218 (Bellowing) — deliberately different ranges so the two place-edges diversify.
+EDGE (one, outward, verified, reverse computes): culture/originatedIn → 2218 (Bellowing Mountains). No second edge; one clean tie suffices. Shared target with creature-scourgale's range-anchor is fine (cluster co-location); scourgale anchors 905 (Kharvorn), screeveil anchors 2218 (Bellowing) — deliberately different ranges so the two place-edges diversify.
 
 NAMING. "Screeveil" — head -veil (0 corpus slug-heads; not reserved by any in-flight wave). scree (the slope it drops onto) + veil (the way it hangs unseen against the snow). grep-clean as a slug; ledger-appended.
 

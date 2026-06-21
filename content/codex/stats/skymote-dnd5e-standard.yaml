@@ -1,0 +1,24 @@
+id: skymote-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Skymote"
+subtitle: "Tiny beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "5d6 + 5"
+  speed: { walk: 5, fly: 40, hover: true }
+abilities: { str: 4, dex: 16, con: 12, int: 3, wis: 14, cha: 8 }
+skills: { perception: 4 }
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Sky-stone Ballast"
+    text: "The skymote trims its buoyancy with swallowed sky-stone grit. As a reaction to being attacked or frightened, it voids its ballast in a puff and shoots straight up to 40 feet, this movement provoking no opportunity attacks. While it has voided its ballast it cannot peck for grit and drifts on the current until it can settle and refill."
+  - name: "Omen of the Heights"
+    text: "A skymote that rides low and uneasy against the rock is sensing a disturbance in the astral current overhead. A character who succeeds on a DC 12 Wisdom (Survival) check, watching the skymotes, reads the coming change of weather an hour or more before it arrives."
+actions:
+  - name: "Peck"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage. A skymote uses this only to chip grit from stone or to fend off something already on top of it; it would always rather flee."

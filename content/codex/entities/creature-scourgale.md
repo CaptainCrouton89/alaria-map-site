@@ -2,7 +2,7 @@
 id: "creature-scourgale"
 name: "Scourgale"
 entityType: creature
-blurb: "The blizzard-wind of one high pass, grown wilful — roused by any loud sound, it climbs, seals the road with snow and whiteout, and holds it shut a season."
+blurb: "A willful blizzard-wind roused by loud sound, sealing one high pass in snow and whiteout for a season."
 tags: ["creature", "mountain", "wild-elemental", "air", "leader"]
 weight: standard
 atmosphere: dangerous

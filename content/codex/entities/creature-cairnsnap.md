@@ -2,7 +2,7 @@
 id: "creature-cairnsnap"
 name: "Cairnsnap"
 entityType: creature
-blurb: "A rooted grave-meadow bloom that grows fat on the buried dead and snaps its husk shut on whatever comes to crop the too-rich grass above them."
+blurb: "A rooted grave-meadow bloom that fattens on buried dead and snaps its husk shut on whatever crops the too-rich grass above."
 tags: ["creature", "plant", "grass", "ambush", "brute"]
 weight: minor
 atmosphere: nature
@@ -20,8 +20,6 @@ A cairnsnap is a rooted plant that grows in mass-graves and eats the things that
 It cannot move. A cairnsnap is rooted where it grew and will die where it grew; it has no ambush in it but stillness and the bait of better grass. What it has instead is hold and patience. The closed husk is fibrous and strong, and a caught beast thrashes itself bloody against it while the plant works tighter and crushes, in no hurry, drawing the body down to rot into the same root that lured it. A grave-meadow thick with cairnsnaps reseeds itself this way: the richest fields over the oldest battles carry the most of them, because every kill the husks make is another body fed into the ground that grows the next bloom. The Meadow of Laughing, where the dead lie close as cordwood under the grass, grows them by the hundred.
 
 People who work such fields treat a cairnsnap the way they treat a covered well — a known hazard you learn the look of and step around. The richest, flattest, greenest patch in a grave-meadow is the one you do not let your animals into, and a herder who keeps to the thinner grass keeps his stock. Burned out it stays dead; cut at the crown it dies; the only people it reliably takes are the ones who do not know that the best grass on a killing-field is the most dangerous.
-
-### Hooks
 
 *The good grass over the grave.* A drover crossing the Meadow of Laughing has lost three beasts to the lush ground and means to burn a path of safe grazing through the field, but the meadow is a war-grave the local dead still tend, and the people who keep it answer a fire across their ancestors the way they would answer grave-robbing.
 

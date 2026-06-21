@@ -2,7 +2,7 @@
 id: "creature-stillreek"
 name: "Stillreek"
 entityType: creature
-blurb: "A pocket of the Tethryn hot springs' scalding mineral breath that gathers in a windless hollow and rolls downhill — harmless in motion, lethal where it pools."
+blurb: "A Tethryn hot-spring reek that pools in windless hollows, harmless while moving and lethal where it settles."
 tags: ["creature", "mountain", "wild-elemental", "gas"]
 weight: minor
 atmosphere: dangerous
@@ -17,13 +17,9 @@ review:
 ---
 A stillreek is a breath the mountain lets out and forgets to take back. Where the high hot springs of the Tethryn vent their scalding mineral steam, most of it thins and blows off and troubles no one. Some of it does not. A pocket settles into a windless hollow, heavier than the clean air above it, and instead of dispersing it pools, and the longer it pools the more of itself it draws down out of the vent, until a still dip in the rock that looked like good shelter is a basin of invisible scald deep enough to drown a standing man. It has no shape and barely a will. What it has is weight, and patience, and the lethal habit of gathering where the air goes quiet.
 
-### Where it kills
-
 The whole danger of a stillreek is the word still. In moving air it is nothing — a faint sulphur warmth on the wind, a smell, harmless. Walk through it on an open slope and you will not even slow. It only becomes deadly where the air stops: the lee of a boulder, the floor of a sheltered hollow, a cave-mouth out of the wind, exactly the places a cold traveler picks to rest. There it banks, scalding and unbreathable, and because it is heavier than air it creeps downhill in a slow invisible tongue and fills the low ground first, so a party camped on the floor of a dip can be dead before the watch standing higher up the slope feels anything wrong. Disturb it and it disperses; a hard enough wind clears a pooled stillreek out of a hollow in minutes, which is the one mercy of the high passes, where a scourgale's fall-wind will scour a Tethryn basin clean of the stuff in a single bad night. The trick the guides teach is plain and saves lives: do not make camp in the lowest still place. Sleep where the air moves, even if it is colder, and let the warm quiet hollow stay empty.
 
 A stillreek is not a chokedamp. The chokedamp of the southern marshes is a thing that hunts — a sludge with a body that lurks inside its own gas, digesting what its cloud drops. The stillreek hunts nothing and wears no body. It is wild mineral breath with no more intent than a tide, and it kills not by reaching for you but by being where you chose to lie down. You cannot fight it and there is nothing to fight. You can only refuse it the still air it needs.
-
-### Hooks
 
 *The empty shepherds' hollow.* A sheltered dip on the Tethryn shoulder that herders used for generations as a windbreak camp has started killing whoever sleeps in it, and the survivors swear there was no beast and no sound — they simply did not wake. A new vent has opened uphill and a stillreek now pools in the old camp every windless night. The fix is to move the camp and seal or divert the vent, and the work is upslope, in the cold, in the one place no one wants to linger.
 
