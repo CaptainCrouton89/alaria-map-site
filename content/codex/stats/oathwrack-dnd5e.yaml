@@ -1,0 +1,32 @@
+id: oathwrack-dnd5e
+system: dnd5e
+variant: standard
+label: "The Oathwrack"
+subtitle: "Medium aberration, lawful neutral"
+defense:
+  ac: 13
+  acSource: "iron-light"
+  hp: 39
+  hitDice: "7d8 + 7"
+  speed: { fly: 40, hover: true }
+abilities: { str: 8, dex: 16, con: 12, int: 12, wis: 14, cha: 16 }
+saves: { wis: 4 }
+skills: { perception: 4 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities: ["charmed", "exhaustion", "frightened", "grappled", "prone", "restrained"]
+senses: { darkvision: 60, truesight: 30, passivePerception: 14 }
+languages: ["understands Common and Orc but speaks only the oath it carries"]
+cr: 2
+traits:
+  - name: "Bound to the Oath"
+    text: "The Oathwrack can deal damage only to the oathbreaker whose broken shield-oath called it forth, and to any creature that knowingly shields or aids that oathbreaker. Its attacks against all others automatically miss and its effects do not touch them. It strikes past anyone standing between it and its target."
+  - name: "Knows the Name"
+    text: "The Oathwrack holds the true name spoken in the broken oath. It always knows the oathbreaker's location on any plane and cannot be hidden from or deceived as to their identity. Its attacks against the oathbreaker ignore cover and the protection of armor and shields, passing through the violated bond."
+  - name: "Manifest on the Breaking"
+    text: "The Oathwrack exists only while the oath remains broken and unanswered. It unravels at once if the oathbreaker dies, atones by the warband's terms and is taken back, or is released aloud from the oath by the brother who was betrayed."
+actions:
+  - name: "Multiattack"
+    text: "The Oathwrack makes two Oathstrike attacks."
+  - name: "Oathstrike"
+    text: "*Ranged Spell Attack:* +5 to hit, range 120 ft., one valid target (see Bound to the Oath). *Hit:* 10 (2d6 + 3) force damage."

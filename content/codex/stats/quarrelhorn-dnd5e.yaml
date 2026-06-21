@@ -1,0 +1,31 @@
+id: quarrelhorn-dnd5e
+system: dnd5e
+variant: standard
+label: "Quarrelhorn"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "salt-crusted hide"
+  hp: 85
+  hitDice: "10d10 + 30"
+  speed: { walk: 40 }
+abilities: { str: 16, dex: 14, con: 16, int: 4, wis: 12, cha: 6 }
+saves: { con: 6 }
+skills: { perception: 4 }
+senses: { tremorsense: 30, passivePerception: 14 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Gaeic Harmonics"
+    text: "The Quarrelhorn hums the old earth-song through horn and jaw to loosen mineral salt from rock. It readies its own ammunition this way, and a feeding herd leaves the surrounding stone honeycombed and crumbling — difficult terrain that miners both prize and curse."
+  - name: "Embedded Salt"
+    text: "A creature struck by the Quarrelhorn's mineral quarrels carries the shards in the wound; the first time it takes any further piercing or slashing damage before the shards are dug out (an action, DC 12 Wisdom (Medicine)), it takes an extra 3 (1d6) piercing damage."
+actions:
+  - name: "Multiattack"
+    text: "The Quarrelhorn makes one Gore attack and one Mineral Quarrel attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage."
+  - name: "Mineral Quarrel"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 80/240 ft., one target. *Hit:* 11 (2d8 + 2) piercing damage."
+  - name: "Salvo (Recharge 5–6)"
+    text: "The Quarrelhorn fires a spray of quarrels in a 60-foot line that is 5 feet wide. Each creature in the line makes a DC 13 Dexterity saving throw, taking 18 (4d8) piercing damage on a failure, or half as much on a success."

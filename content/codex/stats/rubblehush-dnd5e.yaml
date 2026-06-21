@@ -1,0 +1,40 @@
+id: rubblehush-dnd5e
+system: dnd5e
+variant: standard
+label: "Rubblehush"
+subtitle: "Large construct (bound-haunt), unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 93
+  hitDice: "11d10 + 33"
+  speed: { walk: 20, burrow: 20 }
+abilities: { str: 18, dex: 12, con: 16, int: 6, wis: 12, cha: 8 }
+saves: { str: 6, con: 5 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "deafened"
+  - "exhaustion"
+  - "petrified"
+  - "prone"
+senses: { tremorsense: 60, darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "False Appearance"
+    text: "While the Rubblehush remains motionless, it is indistinguishable from an ordinary heap of fallen masonry."
+  - name: "The Hush"
+    text: "A region of magical silence fills a 20-foot radius around the Rubblehush. No sound can be created within, pass into, or pass out of the area. A creature in the area is deafened, can't be heard, and can't cast spells with verbal components. The Rubblehush can suppress or resume this effect as a bonus action."
+  - name: "Burrowing Footing"
+    text: "The Rubblehush can move through and pull apart loose rubble and the floors of collapsed stonework as though they were difficult terrain, leaving no opening behind it."
+actions:
+  - name: "Multiattack"
+    text: "The Rubblehush makes two slam attacks, or one slam attack and uses Unfooting."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage."
+  - name: "Unfooting"
+    text: "The Rubblehush loosens the rubble beneath a creature it can sense within 10 feet. The target must succeed on a DC 14 Constitution saving throw or be knocked prone as the floor slides out from under it."
+  - name: "Swallow"
+    text: "The Rubblehush attempts to drag a prone creature within 5 feet into itself. The target must succeed on a DC 14 Strength saving throw or be pulled into the heap: it is restrained, blinded, unable to breathe, and takes 7 (2d6) bludgeoning damage at the start of each of the Rubblehush's turns. A creature can free a swallowed ally by reducing the Rubblehush to 0 hit points (the captive is released into the now-inert rubble) or by spending its action to clear the right heap and succeeding on a DC 14 Strength check."

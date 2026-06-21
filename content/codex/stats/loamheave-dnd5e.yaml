@@ -1,0 +1,27 @@
+id: loamheave-dnd5e
+system: dnd5e
+variant: standard
+label: "Loamheave"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 34
+  hitDice: "4d10 + 12"
+  speed: { walk: 30, burrow: 10 }
+abilities: { str: 18, dex: 8, con: 16, int: 2, wis: 10, cha: 5 }
+senses: { tremorsense: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Earth-Song Sense"
+    text: "The Loamheave feels the pull of the old earth-song through the ground and drifts toward wherever it runs strongest. A herd churning loam in one direction is a reliable sign that a Heartwode, a Lithany, or some lesser earth-singer lies that way."
+  - name: "Churning Feeder"
+    text: "Where a Loamheave has fed, it leaves the ground turned and broken — a 10-foot-wide swath of difficult terrain that lasts until the soil settles."
+actions:
+  - name: "Multiattack"
+    text: "The Loamheave makes one Gore attack and one Stamp attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) piercing damage."
+  - name: "Stamp"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one prone target. *Hit:* 11 (2d6 + 4) bludgeoning damage."

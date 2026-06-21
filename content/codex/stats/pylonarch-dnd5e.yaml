@@ -1,0 +1,52 @@
+id: pylonarch-dnd5e
+system: dnd5e
+variant: standard
+label: "Pylonarch"
+subtitle: "Huge construct, unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 184
+  hitDice: "16d12 + 80"
+  speed: { walk: 30 }
+abilities: { str: 22, dex: 9, con: 20, int: 12, wis: 14, cha: 14 }
+saves: { str: 10, con: 9 }
+skills: { perception: 6 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["understands the command-cant of the Shtaneres makers but can't speak"]
+cr: 11
+traits:
+  - name: "Immutable Form"
+    text: "The Pylonarch is immune to any spell or effect that would alter its form."
+  - name: "Banked Leyline"
+    text: "The Pylonarch runs on the leaking fire-and-air junction it is socketed to. While within 120 feet of an active leyline tap it regains the use of Leyline Discharge on a roll of 4–6 instead of 5–6, and at the start of each of its turns it gains 10 temporary hit points. Sever or stabilize the junction and it loses this trait."
+  - name: "Protocol-Bound"
+    text: "The Pylonarch will not voluntarily move more than 60 feet from the gate-ground it wards. A creature that presents valid clearance — the Shtaneres admission-cant, a maker's sigil, or a recognized standing of the junction — registers as cleared; the Pylonarch takes no hostile action against it and lets it pass, and a cleared creature can issue it a single simple instruction it will obey if doing so does not contradict the protocol."
+actions:
+  - name: "Multiattack"
+    text: "The Pylonarch makes two slam attacks. It can replace one slam with Enforce the Protocol."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 6) bludgeoning damage. If the target is a Large or smaller creature, it is pushed up to 10 feet toward the edge of the warden's gate-ground."
+  - name: "Leyline Discharge (Recharge 5–6)"
+    text: "The Pylonarch voids the surplus of its bleeding junction in a 60-foot line that is 5 feet wide. Each creature in the line makes a DC 17 Dexterity saving throw, taking 42 (12d6) damage — half fire, half lightning — on a failed save, or half as much on a success. Flammable objects in the line that aren't worn or carried ignite."
+  - name: "Enforce the Protocol"
+    text: "The Pylonarch issues a command in the old command-cant. One construct ally it can see within 60 feet that can hear it can immediately use its reaction to make one weapon attack."
+legendaryCount: 3
+legendary:
+  - name: "Read"
+    text: "The Pylonarch makes a Wisdom (Perception) check."
+  - name: "Slam Attack"
+    text: "The Pylonarch makes one slam attack."
+  - name: "Marshal the Host (Costs 2 Actions)"
+    text: "The Pylonarch calls in the old command-cant and rouses the ruin's broken machines. Up to two crippled construct frames within 120 feet that can hear it lurch toward a creature of the Pylonarch's choice and each make one melee attack (+6 to hit, 7 (2d6) bludgeoning damage) against it if within reach."

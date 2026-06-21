@@ -1,0 +1,36 @@
+id: weepslag-dnd5e
+system: dnd5e
+variant: standard
+label: "Weepslag"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 8
+  hp: 22
+  hitDice: "3d8 + 9"
+  speed: { walk: 10, climb: 10 }
+abilities: { str: 12, dex: 6, con: 16, int: 2, wis: 6, cha: 1 }
+skills: { stealth: 0 }
+damageResistances:
+  - "acid, cold, fire"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 8 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Amorphous"
+    text: "The Weepslag can move through a space as narrow as 1 inch wide without squeezing."
+  - name: "False Appearance"
+    text: "While motionless, the Weepslag is indistinguishable from a slick of old blood and meltwater on the ground."
+  - name: "Rank Advance"
+    text: "The Weepslag has advantage on an attack roll against a creature if at least one other Weepslag is within 5 feet of that creature and isn't incapacitated. The file does not break formation: a Weepslag does not voluntarily leave the path or column it is moving in."
+  - name: "Dormant Rot"
+    text: "A creature that takes acid damage from the Weepslag must succeed on a DC 11 Constitution saving throw or be exposed to the Weeping Rot. The disease lies dormant for 1d4 days, then the victim begins to weep blood and takes 1d6 necrotic damage every hour, the maximum hit points reduced by that amount, until cured or dead. The Rot is contagious to any creature that touches the victim's blood."
+actions:
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 8 (2d6 + 1) bludgeoning damage plus 7 (2d6) acid damage. Nonmagical armor worn by the target is partly dissolved and takes a permanent and cumulative −1 penalty to the AC it offers; armor reduced to a penalty of −5 is destroyed. Nonmagical weapons that hit the Weepslag corrode the same way."

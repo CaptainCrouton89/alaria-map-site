@@ -1,0 +1,41 @@
+id: sanguard-dnd5e
+system: dnd5e
+variant: standard
+label: "The Sanguard"
+subtitle: "Medium construct, lawful neutral"
+defense:
+  ac: 18
+  acSource: "oath-iron plate"
+  hp: 124
+  hitDice: "13d10 + 52"
+  speed: { walk: 30 }
+abilities: { str: 18, dex: 11, con: 18, int: 8, wis: 13, cha: 14 }
+saves: { con: 7, wis: 4 }
+skills: { perception: 4, intimidation: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities: ["charmed", "exhaustion", "frightened", "paralyzed", "petrified", "poisoned"]
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["understands the languages of its line but can't speak"]
+cr: 7
+traits:
+  - name: "Forbidden Ground"
+    text: "The Sanguard claims the ground it guards. The area within 15 feet of it is difficult terrain for any creature other than the line it keeps faith with, and a creature that enters that area for the first time on a turn or starts its turn there has its speed reduced to 0 until the start of its next turn unless it succeeds on a DC 15 Strength saving throw. The oath-iron drags at trespassers; it does not pursue them past the ground it holds."
+  - name: "Ancestral Record"
+    text: "When the Sanguard is reduced to 0 hit points, it collapses into a heap of inert stained plate rather than being destroyed. While collapsed it cannot use Forbidden Ground or take actions. After 1 minute it re-forms with all its hit points if a member of its line dons the harness, or if a fresh kill is washed into the plate. It is destroyed for good only if the oath-iron is broken while it lies collapsed, or if the entire sap-record is burned from the plate."
+  - name: "Immutable Form"
+    text: "The Sanguard is immune to any spell or effect that would alter its form."
+  - name: "Magic Resistance"
+    text: "The Sanguard has advantage on saving throws against spells and other magical effects."
+actions:
+  - name: "Multiattack"
+    text: "The Sanguard makes two attacks: one with its Iron Slam and one with its Oathbinding Grasp."
+  - name: "Iron Slam"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage."
+  - name: "Oathbinding Grasp"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one creature. *Hit:* 9 (1d10 + 4) bludgeoning damage, and the target must succeed on a DC 15 Strength saving throw or be restrained as the harness's reaching straps bind it. A restrained creature can repeat the save at the end of each of its turns, ending the effect on a success."
+reactions:
+  - name: "Hold the Line"
+    text: "When a creature within 5 feet tries to move past the Sanguard into the ground it forbids, the Sanguard makes one Iron Slam attack against it. On a hit, the creature's movement is also reduced to 0 for the rest of the turn."

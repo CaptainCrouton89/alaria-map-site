@@ -1,0 +1,35 @@
+id: namelist-dnd5e
+system: dnd5e
+variant: standard
+label: "The Namelist"
+subtitle: "Medium aberration, neutral"
+defense:
+  ac: 14
+  acSource: "unnatural deflection"
+  hp: 78
+  hitDice: "12d8 + 24"
+  speed: { walk: 30 }
+abilities: { str: 10, dex: 16, con: 14, int: 12, wis: 16, cha: 15 }
+saves: { wis: 5 }
+skills: { stealth: 5, perception: 5, insight: 5 }
+damageResistances:
+  - "necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities: ["charmed", "frightened", "grappled", "prone", "restrained"]
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["Common", "and the tongues of the dead it carries"]
+cr: 4
+traits:
+  - name: "Witness Compulsion"
+    text: "The Namelist cannot make attacks against a creature unless, as a bonus action on the same turn, it has Named a true death — speaking aloud the full name of a real person who has died and the manner of their death. Each death can be Named only once, after which it is struck from the list and cannot be Named again. While the Namelist still carries unspoken names, it must Name before it strikes; the recitation is its tell."
+  - name: "Starved of Names"
+    text: "If the Namelist has no unspoken names left, the compulsion inverts. It may attack any living creature without Naming first, and it does so to generate a true death it can then add to its list and recite. A name-starved Namelist will kill methodically, one life for one name, until it is supplied with names or laid to rest."
+  - name: "Grief Given Shape"
+    text: "The Namelist is not undead and has no body. It is immune to effects that turn or rebuke undead, and to any effect that targets a living creature's physiology. Putting it to rest requires completing the recitation it carries, not destroying a corpse."
+  - name: "Incorporeal Passage"
+    text: "The Namelist can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+actions:
+  - name: "Mourning Touch"
+    text: "*Melee Spell Attack:* +5 to hit, reach 5 ft., one creature (the Namelist must have Named a death this turn, or be name-starved). *Hit:* 13 (3d8) psychic damage."
+  - name: "Recited Death (Recharge 5–6)"
+    text: "The Namelist replays a death it has just Named onto one creature it can see within 30 feet. The target must make a DC 13 Wisdom saving throw, taking 22 (4d10) psychic damage and being frightened of the Namelist until the end of its next turn on a failed save, or half as much damage and no fear on a success."

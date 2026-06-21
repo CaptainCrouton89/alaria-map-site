@@ -29,6 +29,12 @@ The black sap is not decoration and it is not only a daemon's bookkeeping. It is
 
 Put a sanguard down and you have not finished it. The harness comes apart, the animating weight goes out of it, and what drops to the floor is a heap of stained plate, inert and ordinary-looking and worth a fortune to exactly the wrong people. The record is intact. The sap-account that made the thing stand is still in the iron, and it wants to stand again, and it will, given either of two things: a living member of the line to put the harness on, or a new death washed into it to add to the count. A Bloodreaver who finds his ancestors' record on a ruin floor and dons it out of grief raises the sanguard around himself and is worn by it before he understands the gear has its own idea of who holds the hall. Add a fresh killing to the plate and it stands with no one inside at all. The only ways to end it for good are to break the oath-iron itself while the harness lies collapsed and unable to forbid the ground, which is the moment it is weakest and the only moment it can be reached, or to burn the sap-record off the plate entirely, which destroys the very thing a Bloodreaver line would kill you to keep. What stands is an account, not a body, and it answers to neither the cures for the living nor the cures for the dead. The relevant question is never how to kill it. It is who gets to keep the dead it is made of.
 
+### What it is not
+
+The Sanguard is not the Litanarch in armor. The Litanarch hoards true names and rules the dead through their record. The Sanguard is the guardian of one family's record in one harness, not a court-sovereign ruling death-records.
+
+It is not the Spurgall either. A Spurgall is a charging brute that tears itself open to make the charge count. A Sanguard is inert until its threshold is crossed, an area-denial guardian rooted in a doorway rather than a self-wounding thing in motion.
+
 ### Hooks
 
 *The hall no one can clear.* A salvage outfit has been hired to open a sealed Bloodreaver hold whose line died out a generation ago, and three crews have gone in and met something in the second doorway that none of them could get past and none of them could put down for longer than it took to turn their backs. The outfit wants the obstruction gone. It has not occurred to them that the obstruction is the only thing in the hold worth more than the salvage, and that the family who could call it off has been extinct for thirty years.

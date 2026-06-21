@@ -5,7 +5,7 @@ label: "The Arrears"
 subtitle: "Large aberration, lawful evil"
 defense:
   ac: 18
-  acSource: "unnatural"
+  acSource: "unnatural carriage"
   hp: 238
   hitDice: "25d8 + 125"
   speed: { walk: 30 }
@@ -14,38 +14,38 @@ saves: { con: 10, int: 11, wis: 10, cha: 12 }
 skills: { insight: 10, perception: 10, intimidation: 12 }
 damageResistances:
   - "bludgeoning, piercing, and slashing from nonmagical attacks"
-conditionImmunities:
-  - "charmed"
-  - "frightened"
+conditionImmunities: ["charmed", "frightened"]
 senses: { blindsight: 60, truesight: 30, darkvision: 120, passivePerception: 20 }
 languages: ["Common", "Deep Speech", "telepathy 120 ft."]
 cr: 16
 traits:
+  - name: "Reckoning Sense"
+    text: "The Arrears senses every unsettled blood-debt within 1 mile — a binding whose price was taken and never repaid. It perceives the location of each named payer through walls, earth, and any barrier short of total magical shielding, and always knows which debt is largest and how long it has gone unpaid."
   - name: "Legendary Resistance (3/Day)"
     text: "If the Arrears fails a saving throw, it can choose to succeed instead."
-  - name: "Reckoning Sense"
-    text: "The Arrears knows the location of every unpaid blood-debt within 1 mile, through any wall or barrier, and knows whose body owes which figure and how long it has gone unsettled. It cannot be deceived as to who an account names, and creatures cannot hide a debt from it by any nonmagical means."
   - name: "The Rite Convened"
-    text: "While the Arrears is conscious, any creature it has marked as a collector (see *Name the Debt*) that starts its turn within 30 feet of the Arrears has advantage on attack rolls against the marked debtor of that account."
+    text: "While the Arrears can see a creature it has marked with *Name the Debt*, any of its collectors (creatures it commands) that can see the same target have advantage on attack rolls against it."
+  - name: "Cannot Take the Unconsented"
+    text: "The Arrears cannot reduce a creature to 0 hit points unless that creature has, at any point during the encounter, willingly agreed aloud to pay the debt. Against the unconsenting it can wound to 1 hit point but no lower; the rite forbids it the final taking until consent is given."
   - name: "Innate Spellcasting"
     text: |
       The Arrears's innate spellcasting ability is Charisma (spell save DC 20, +12 to hit with spell attacks). It can innately cast the following spells, requiring no material components:
 
-      - At will: *detect thoughts*, *bane*
-      - 3/day each: *hold person*, *bestow curse*
+      - At will: *detect thoughts*, *bane*, *hold person*
+      - 3/day each: *fear*, *bestow curse*
       - 1/day each: *dominate person*, *contagion*
 actions:
   - name: "Multiattack"
     text: "The Arrears makes two Reckoning Touch attacks, or uses Open the Wound if it is available and makes one Reckoning Touch attack."
   - name: "Reckoning Touch"
-    text: "*Melee Spell Attack:* +12 to hit, reach 10 ft., one creature. *Hit:* 18 (4d8) necrotic damage as an old wound reopens, and the target can't regain hit points until the start of the Arrears's next turn."
+    text: "*Melee Spell Attack:* +12 to hit, reach 10 ft., one creature. *Hit:* 18 (4d8) necrotic damage, and if the target bears any old scar or healed wound, that wound reopens and the target takes an additional 9 (2d8) necrotic damage."
   - name: "Open the Wound (Recharge 5–6)"
-    text: "The Arrears reopens every closed wound on one creature whose account it can sense within 120 feet. The target makes a DC 20 Constitution saving throw, taking 44 (8d10) necrotic damage on a failed save, or half as much on a success. On a failed save the target also can't regain hit points until the end of its next turn, and is unable to take reactions until then as the old hurts hold it."
+    text: "The Arrears reaches into one creature it can sense within 120 feet and forces open every old hurt in its body. The target must make a DC 20 Constitution saving throw, taking 44 (8d10) necrotic damage on a failed save, or half as much on a success. On a failure, the target cannot regain hit points until the end of its next turn."
 legendaryCount: 3
 legendary:
   - name: "Detect"
     text: "The Arrears makes a Wisdom (Perception) check."
-  - name: "Reckoning Touch"
+  - name: "Reckoning Touch (Costs 1 Action)"
     text: "The Arrears makes one Reckoning Touch attack."
   - name: "Name the Debt (Costs 2 Actions)"
-    text: "The Arrears names one creature whose account it can sense within 120 feet. That creature makes a DC 20 Constitution saving throw, taking 22 (4d10) necrotic damage on a failure, and is marked as a debtor until the Arrears dies (see *The Rite Convened*). The Arrears may also mark a willing or unconscious creature within 30 feet as a collector with no save."
+    text: "The Arrears speaks the account of one creature it can sense within 120 feet. The target must succeed on a DC 20 Constitution saving throw or take 22 (4d10) necrotic damage and be marked by the rite until the end of the Arrears's next turn (see The Rite Convened)."

@@ -1,0 +1,44 @@
+id: sallowfen-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Sallowfen"
+subtitle: "Large elemental, neutral"
+defense:
+  ac: 15
+  acSource: "waterlogged root-mass"
+  hp: 137
+  hitDice: "13d10 + 65"
+  speed: { walk: 30, burrow: 20 }
+abilities: { str: 18, dex: 12, con: 20, int: 8, wis: 16, cha: 11 }
+saves: { con: 9, wis: 7 }
+skills: { perception: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { tremorsense: 60, passivePerception: 17 }
+languages: ["—"]
+cr: 9
+traits:
+  - name: "Hoard of the Water Table"
+    text: "The Sallowfen draws the groundwater of its reach into its own mass. Within 1,000 feet of it, springs, seeps, and dug wells run dry, and drinking gives no benefit. A creature that finishes a long rest in that reach gains no relief from thirst and, by the second day, suffers one level of exhaustion (DC 17 Constitution save each further day to avoid more). The dry ring moves with the Sallowfen."
+  - name: "Cannot Be Dried"
+    text: "The Sallowfen takes no harm from thirst, heat, or effects that would dehydrate it; the water it has taken is held in its body, not on its skin. Drowning it in more water than it can hold is the danger to it, not less (see the lore)."
+actions:
+  - name: "Multiattack"
+    text: "The Sallowfen makes two Root-Slam attacks."
+  - name: "Root-Slam"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16) if it is Large or smaller."
+  - name: "Withhold the Water"
+    text: "The Sallowfen pulls the moisture from creatures in a 30-foot cone. Each creature in the area makes a DC 17 Constitution saving throw, taking 27 (6d8) necrotic damage on a failure, or half as much on a success. A creature reduced to 0 hit points by this is left a dry, cracked husk."
+  - name: "Drowning Seep (Recharge 5–6)"
+    text: "The Sallowfen looses the water it holds into the ground around a point it can sense within 60 feet, opening a 20-foot-radius sinkhole of sucking mud. Each creature in the area makes a DC 17 Strength saving throw, taking 18 (4d8) bludgeoning damage and being restrained (escape DC 17) on a failure, or half as much and not restrained on a success."

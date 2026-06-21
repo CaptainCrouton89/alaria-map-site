@@ -1,0 +1,37 @@
+id: cairnlull-dnd5e
+system: dnd5e
+variant: standard
+label: "The Cairnlull"
+subtitle: "Medium elemental, unaligned"
+defense:
+  ac: 15
+  acSource: "piled stone"
+  hp: 46
+  hitDice: "7d8 + 14"
+  speed: { walk: 0 }
+abilities: { str: 14, dex: 10, con: 15, int: 6, wis: 14, cha: 12 }
+saves: { wis: 4 }
+skills: { perception: 4, stealth: 2 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { tremorsense: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "False Cairn"
+    text: "At rest the Cairnlull is indistinguishable from an ordinary roadside cairn (DC 16 Intelligence (Investigation) to tell it from real piled stone). It has advantage on the first attack roll against any creature that has not yet recognized it this encounter."
+  - name: "Snagged Residue"
+    text: "The Cairnlull is a pocket of the old earth-song caught in worked stone, not a living body. Reducing it to 0 hit points scatters the active cairn, but over the following weeks the residue re-pools in the same worked stones unless they are carried apart and set in unworked ground (see the lore)."
+actions:
+  - name: "Turning Stones"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 10 ft., one target. *Hit:* 11 (2d8 + 2) bludgeoning damage as the cairn-stones rise and strike."
+  - name: "Lulling Strain (Recharge 5–6)"
+    text: "The Cairnlull bends the snagged song outward. Each creature within 30 feet that can hear it makes a DC 12 Wisdom saving throw or is charmed for 1 minute, walking toward the cairn by an easy path on each of its turns and leaving any road it was on. A charmed creature repeats the save at the end of each of its turns and whenever it takes damage, ending the effect on a success."
+reactions:
+  - name: "Settle"
+    text: "When no creature that can see it is within 30 feet, the Cairnlull sinks back into the shape of an ordinary cairn and becomes hidden."

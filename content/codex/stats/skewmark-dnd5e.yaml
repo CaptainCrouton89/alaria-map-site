@@ -1,0 +1,38 @@
+id: skewmark-dnd5e
+system: dnd5e
+variant: standard
+label: "Skewmark"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "warped space"
+  hp: 112
+  hitDice: "15d10 + 30"
+  speed: { walk: 30 }
+abilities: { str: 11, dex: 16, con: 14, int: 15, wis: 16, cha: 13 }
+saves: { dex: 6, wis: 6 }
+skills: { perception: 6, stealth: 6 }
+damageResistances:
+  - "force, psychic"
+conditionImmunities:
+  - "prone"
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Warped Vicinity"
+    text: "The space within 30 feet of the Skewmark is folded. That area is difficult terrain for every creature except the Skewmark, and a creature that ends its turn there must succeed on a DC 14 Wisdom saving throw or, at the start of its next turn, find that the first 15 feet of its movement returns it to the space it started that movement in. Open ground without walls suppresses this trait."
+  - name: "Skewed Defense"
+    text: "Ranged attack rolls against the Skewmark have disadvantage; the angle to it is never quite where the attacker reads it."
+  - name: "Indistinct Position"
+    text: "The Skewmark is never exactly where it appears. The first attack roll against it on each turn that hits is rerolled by the attacker, and the lower result is used."
+actions:
+  - name: "Multiattack"
+    text: "The Skewmark makes two Wrong-Angle Strikes."
+  - name: "Wrong-Angle Strike"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft. (the blow arrives from a direction the target was not guarding), one target. *Hit:* 10 (2d6 + 3) slashing damage plus 7 (2d6) psychic damage."
+  - name: "Fold the Passage (Recharge 4–6)"
+    text: "The Skewmark turns the angles of a 30-foot cube it can see within 60 feet. Each creature in the area makes a DC 14 Wisdom saving throw. On a failure, the walls and floor fold inward around the creature and it is restrained until the end of its next turn; if no surface is near enough to fold, the creature is instead teleported to an unoccupied space of the Skewmark's choice within the area, facing a direction of the Skewmark's choice."
+reactions:
+  - name: "Turn the Step"
+    text: "When a creature the Skewmark can see within 30 feet moves, the Skewmark turns the geometry of that movement. The creature must succeed on a DC 14 Wisdom saving throw or its movement ends in the space it began the move, having traveled nowhere."
