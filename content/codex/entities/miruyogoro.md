@@ -2,6 +2,7 @@
 id: "1943"
 name: "Miruyogoro"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [288, 499]
 zoomLevel: 4

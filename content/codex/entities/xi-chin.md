@@ -4,7 +4,7 @@ name: "Xi Chin"
 entityType: city
 blurb: "A marble city grown into the wreck of a fallen Mira orb-ship, high in the Tethryns, whose aura traps anyone who stays past a few days."
 coordinates: [78, 349]
-zoomLevel: 4
+zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L949"]
 relations:
   - { rel: spatial, kind: within, target: "4446" }

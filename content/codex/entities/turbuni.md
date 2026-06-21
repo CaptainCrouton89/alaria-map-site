@@ -2,6 +2,7 @@
 id: "1936"
 name: "Turbuni"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [300, 479]
 zoomLevel: 4

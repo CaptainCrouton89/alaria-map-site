@@ -5,7 +5,7 @@ entityType: city
 blurb: "A city-state in Dalizi."
 coordinates: [309, 512]
 zoomLevel: 4
-tags: ["city", "state", "nation"]
+tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Aboyinzu.md#L4114"]
 relations:
   - { rel: spatial, kind: within, target: "1864" }

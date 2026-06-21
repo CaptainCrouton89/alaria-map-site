@@ -4,7 +4,7 @@ name: "Kokotintin"
 entityType: city
 blurb: "The jewel of the Free Isles and the wealthiest city in southern Alaria."
 coordinates: [210, 422]
-zoomLevel: 4
+zoomLevel: 5
 tags: ["city", "state", "nation", "free-isles"]
 sources: ["all_sections_formatted/Upoceax.md#L3285"]
 relations:

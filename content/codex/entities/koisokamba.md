@@ -2,6 +2,7 @@
 id: "1972"
 name: "Koisokamba"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [345, 521]
 zoomLevel: 4

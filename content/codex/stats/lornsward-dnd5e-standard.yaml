@@ -1,0 +1,37 @@
+id: lornsward-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Lornsward"
+subtitle: "Gargantuan plant, unaligned"
+defense:
+  ac: 16
+  acSource: "matted root-felt"
+  hp: 138
+  hitDice: "12d12 + 60"
+  speed: { walk: 10 }
+abilities: { str: 23, dex: 8, con: 21, int: 10, wis: 16, cha: 14 }
+saves: { con: 9, wis: 7 }
+skills: { perception: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageVulnerabilities:
+  - "fire"
+senses: { tremorsense: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 9
+traits:
+  - name: "False Meadow"
+    text: "While the Lornsward takes no action, it is indistinguishable from an unusually green, unusually still field of grass. A creature that examines the meadow can tell it is one organism with a successful DC 17 Intelligence (Nature) check; nothing short of that reads the whole field as a single living thing."
+  - name: "All One Field"
+    text: "Every part of the sward within 120 feet of the Lornsward's heart-knot is the creature. It has reach and presence across that whole area: it is not somewhere a party can step around, only something they are already standing inside. It cannot be flanked, and difficult terrain it creates does not slow it."
+  - name: "Fed by the Fallen"
+    text: "When a creature dies within the field, the Lornsward regains 10 hit points and the grass directly over the death greens and thickens within a day — a brighter patch that lasts a season and marks, to anyone who can read it, exactly where the last thing died."
+actions:
+  - name: "Multiattack"
+    text: "The Lornsward makes two Grasping Sward attacks, or it uses Quickening Sward."
+  - name: "Grasping Sward"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 15 ft., one target. *Hit:* 16 (3d6 + 6) bludgeoning damage. If the target is Large or smaller it is grappled (escape DC 18) and restrained as the grass winds tight around it."
+  - name: "Swallowing Ground"
+    text: "The Lornsward draws a creature it has restrained down against the root-felt. The target takes 18 (4d8) bludgeoning damage as the matted sward presses and digests, and must repeat the escape check at the end of its turn or remain restrained and take this damage again at the start of each of the Lornsward's turns."
+  - name: "Quickening Sward (1/Day)"
+    text: "The Lornsward heaves up two pillars of woven grass and roots and sets them moving as sward-lashers under its direction. Each lasher acts on the Lornsward's initiative and obeys it: AC 14, 27 hit points, walk 20 ft., +6 to hit, reach 10 ft., 11 (2d6 + 4) bludgeoning. A lasher that ends its turn more than 120 feet from the Lornsward's heart-knot collapses back into loose grass."

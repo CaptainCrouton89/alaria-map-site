@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { CodexEntry, EntityRef, OutEdge, InEdge } from '@/types/codex';
+import type { AdventureRef } from '@/types/adventure';
 import type { AtmosphereVisual } from '@/lib/atmosphere';
 import { atmosRgba } from '@/lib/atmosphere';
 import { typeLabel } from './EntityHero';
@@ -63,6 +64,31 @@ function ChipGroup({ label, items, accent }: { label: string; items: EntityRef[]
   );
 }
 
+// Like ChipGroup, but its chips deep-link to /adventures/<slug> (not /codex/<id>),
+// so the codex Chip can't be reused here. Shows the adventure title.
+function AdventureChipGroup({ items, accent }: { items: AdventureRef[]; accent: string }) {
+  if (!items.length) return null;
+  return (
+    <div className="flex flex-col gap-1.5">
+      <h3 className="text-[11px] uppercase tracking-[0.13em] font-display" style={{ color: accent }}>
+        Adventures here
+      </h3>
+      <div className="flex flex-wrap gap-1.5">
+        {items.map((a) => (
+          <Link
+            key={a.id}
+            href={`/adventures/${a.slug}`}
+            className="codex-chip inline-block px-2 py-0.5 text-[13px] leading-snug bg-parchment border border-border text-ink rounded-sm transition-colors"
+            style={{ '--accent': accent } as React.CSSProperties}
+          >
+            {a.title}
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function Fact({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="flex items-baseline justify-between gap-3 py-1.5">
@@ -77,6 +103,8 @@ interface InfoboxProps {
   visual: AtmosphereVisual;
   /** Coordinates of border neighbours, by id — supplied by the page for the adjacency map. */
   neighborCoords?: Record<string, [number, number]>;
+  /** Adventures that visit this location — rendered as an "Adventures here" chip group. */
+  adventuresHere?: AdventureRef[];
 }
 
 /**
@@ -85,7 +113,7 @@ interface InfoboxProps {
  * Symmetric relations are merged; borders are drawn as a small adjacency map.
  * The header carries the entity's seal (an on-brand SVG crest) for presence.
  */
-export function Infobox({ entry, visual, neighborCoords = {} }: InfoboxProps) {
+export function Infobox({ entry, visual, neighborCoords = {}, adventuresHere = [] }: InfoboxProps) {
   const accent = atmosRgba(visual, 1);
   const partOf = entry.partOf ?? null;
   const contains = entry.contains ?? [];
@@ -125,7 +153,7 @@ export function Infobox({ entry, visual, neighborCoords = {} }: InfoboxProps) {
   const showMap = entry.coordinates && mappedBorders.length >= 1;
 
   const hasRelations =
-    borderRefs.length || merged.size || groupOut.size || groupIn.size || contains.length || seeAlso.length;
+    borderRefs.length || merged.size || groupOut.size || groupIn.size || contains.length || seeAlso.length || adventuresHere.length;
 
   const shownContains = contains.slice(0, CONTAINS_CAP);
   const moreContains = contains.length - shownContains.length;
@@ -229,6 +257,9 @@ export function Infobox({ entry, visual, neighborCoords = {} }: InfoboxProps) {
             {[...groupIn.entries()].map(([kind, items]) => (
               <ChipGroup key={`i-${kind}`} label={inLabel(kind)} items={items} accent={accent} />
             ))}
+
+            {/* Reverse-link: adventures that visit this location (links to /adventures/<slug>). */}
+            <AdventureChipGroup items={adventuresHere} accent={accent} />
 
             {contains.length > 0 && (
               <div className="flex flex-col gap-1.5">

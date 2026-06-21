@@ -2,6 +2,7 @@
 id: "1966"
 name: "Negamo"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [338, 523]
 zoomLevel: 4

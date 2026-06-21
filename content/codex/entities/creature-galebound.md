@@ -8,6 +8,10 @@ weight: standard
 atmosphere: cursed
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-air", note: "Sulus fused into and displaced part of the strand-set" }
+role: skirmisher
+statblocks:
+  - { id: galebound-dnd5e-standard, system: dnd5e, label: "Standard",  cr: 2 }
+  - { id: galebound-dnd5e-storm,    system: dnd5e, label: "Storm-fed", cr: 5 }
 review:
   aiWritten: false
   action: keep

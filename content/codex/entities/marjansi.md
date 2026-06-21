@@ -2,6 +2,7 @@
 id: "1969"
 name: "Marjansi"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [342, 538]
 zoomLevel: 4

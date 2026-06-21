@@ -5,7 +5,7 @@ entityType: city
 blurb: "A city-state on Petrona Septia Island in the Seacleft Coast region."
 coordinates: [46, 346]
 zoomLevel: 4
-tags: ["state", "citystate", "nation"]
+tags: ["citystate", "state", "nation"]
 sources: ["all_sections_formatted/Upoceax.md#L663"]
 relations:
   - { rel: spatial, kind: within, target: "3346" }

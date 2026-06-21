@@ -4,7 +4,7 @@ name: "Syvlius"
 entityType: city
 blurb: "Status: Destroyed"
 coordinates: [361, 352]
-zoomLevel: 4
+zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L6257"]
 relations:
   - { rel: spatial, kind: within, target: "3206" }

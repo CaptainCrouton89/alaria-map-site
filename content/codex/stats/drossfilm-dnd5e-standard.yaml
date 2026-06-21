@@ -1,0 +1,31 @@
+id: drossfilm-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Drossfilm"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 8
+  hp: 26
+  hitDice: "4d8 + 8"
+  speed: { walk: 10, climb: 10 }
+abilities: { str: 12, dex: 6, con: 14, int: 1, wis: 6, cha: 1 }
+damageImmunities:
+  - "fire, poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 30, passivePerception: 8 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "False Slag"
+    text: "While the Drossfilm remains motionless, it is indistinguishable from an ordinary crust of cooled, inert forge-slag. A creature must succeed on a DC 13 Intelligence (Investigation) check to discern that the skim is alive before it brushes against it."
+  - name: "Clinging Burn"
+    text: "A creature that touches the Drossfilm or hits it with a melee attack while within 5 feet takes 2 (1d4) fire damage from the heat still banked in its film."
+actions:
+  - name: "Searing Cling"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 5 (1d8 + 1) fire damage, and the film adheres to the target, which is grappled (escape DC 11). Until the grapple ends, the target takes 3 (1d6) fire damage at the start of each of its turns as the dross clings and bites in."

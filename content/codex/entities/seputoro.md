@@ -2,6 +2,7 @@
 id: "1945"
 name: "Seputoro"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [308, 499]
 zoomLevel: 4

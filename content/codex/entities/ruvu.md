@@ -2,6 +2,7 @@
 id: "1971"
 name: "Ruvu"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [346, 528]
 zoomLevel: 4

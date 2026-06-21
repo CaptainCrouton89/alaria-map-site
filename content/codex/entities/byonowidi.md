@@ -5,7 +5,7 @@ entityType: city
 blurb: "A Sharabha city-state in western Atriik, the only non-Kor monarchy in the confederation."
 coordinates: [130, 275]
 zoomLevel: 4
-tags: ["city", "state"]
+tags: ["citystate", "city", "state"]
 sources: ["all_sections_formatted/Rimihuica.md#L1902"]
 relations:
   - { rel: spatial, kind: within, target: "2634" }

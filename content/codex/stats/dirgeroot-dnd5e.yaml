@@ -1,0 +1,37 @@
+id: dirgeroot-dnd5e
+system: dnd5e
+variant: standard
+label: "Dirgeroot"
+subtitle: "Huge plant, neutral evil"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 152
+  hitDice: "16d12 + 48"
+  speed: { walk: 0 }
+abilities: { str: 20, dex: 8, con: 16, int: 11, wis: 18, cha: 18 }
+saves: { con: 7, wis: 8, cha: 8 }
+skills: { perception: 8 }
+damageResistances:
+  - "bludgeoning, piercing"
+damageVulnerabilities:
+  - "fire"
+senses: { blindsight: 60, passivePerception: 18 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Rooted"
+    text: "The dirgeroot cannot move from the spring it grew in. Killing the plant does not clean the soured water — the dread already loosed downstream drains only as slowly as the bad water flushes through, a season or longer."
+  - name: "Regeneration"
+    text: "The dirgeroot regains 10 hit points at the start of its turn if it has at least 1 hit point and has taken no fire damage since its last turn."
+  - name: "Soured Water"
+    text: "The spring the dirgeroot roots in sings wrong, and the wrongness rides the water. A creature that drinks or bathes in water the spring feeds, or that starts its turn within 30 feet of the dirgeroot, must succeed on a DC 16 Wisdom saving throw or be gripped by a formless dread for 1 hour — disadvantage on Charisma checks and on saving throws against being frightened. Drinking the water again renews the effect. This is an emotional working of soured Faesong, not poison or disease: *remove curse* or a day clear of the water ends it, and antitoxin does nothing."
+  - name: "Conduct the Soured"
+    text: "While the dirgeroot is conscious, allied creatures attuned to its soured spring that it can perceive have advantage on attack rolls against any frightened target."
+actions:
+  - name: "Multiattack"
+    text: "The dirgeroot makes two Root Slam attacks."
+  - name: "Root Slam"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage."
+  - name: "Maddening Chord (Recharge 5–6)"
+    text: "The dirgeroot drives the soured chord up through the ground in a single sour pulse. Each creature within 30 feet must make a DC 16 Wisdom saving throw. On a failure, a creature takes 18 (4d8) psychic damage and is frightened until the end of its next turn; on a success, it takes half as much damage and is not frightened."

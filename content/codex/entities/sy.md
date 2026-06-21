@@ -2,6 +2,7 @@
 id: "3234"
 name: "Sy"
 entityType: city
+tags: ["citystate"]
 blurb: "The eastern city-state, smallest of the four, perched between the Eskagon Hills and the Traevluong werewolf territory."
 coordinates: [380, 355]
 zoomLevel: 4

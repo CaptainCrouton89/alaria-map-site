@@ -1,0 +1,40 @@
+id: glintflare-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Glintflare"
+subtitle: "Medium elemental, unaligned"
+defense:
+  ac: 13
+  acSource: "no flesh to strike"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { fly: 20, hover: true }
+abilities: { str: 8, dex: 16, con: 14, int: 6, wis: 13, cha: 11 }
+saves: { dex: 5, con: 4 }
+skills: { perception: 3 }
+damageImmunities:
+  - "fire"
+  - "radiant"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "blinded"
+  - "exhaustion"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "unconscious"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Crystal-Focused"
+    text: "The glintflare recharges by drawing on a light-leyline seam or grown crystal — it drinks the leak back up to full over a short rest spent against a seam. After it dumps its whole bank with Searing Burst it is spent: it sheds no light, can take no further Searing Burst until it recharges, and attack rolls against it have advantage until the start of its next turn."
+  - name: "Light Body"
+    text: "The glintflare is focused light holding itself together. It sheds bright light in a 20-foot radius and dim light for another 20 feet and cannot suppress this glow, so it cannot hide in a dark cave. It aims by contrast against the dark; while in an area of bright light from another source, it has disadvantage on attack rolls."
+actions:
+  - name: "Glare Lance"
+    text: "*Ranged Spell Attack:* +5 to hit, range 120 ft., one target. *Hit:* 10 (2d6 + 3) radiant damage as a hard line of stored glare crosses the chamber."
+  - name: "Searing Burst (Recharge 5–6)"
+    text: "The glintflare dumps its bank in a soundless flash of light and superheated air. Each creature within 20 feet must make a DC 13 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much on a success. A creature that fails and can see the burst is blinded until the end of its next turn. The glintflare is then spent (see Crystal-Focused)."

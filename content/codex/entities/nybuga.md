@@ -4,7 +4,7 @@ name: "Nybuga"
 entityType: city
 blurb: ""
 coordinates: [312, 493]
-zoomLevel: 4
+zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "1864" }
 ---

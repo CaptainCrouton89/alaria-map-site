@@ -1,0 +1,43 @@
+id: rimedam-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Rimedam"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 152
+  hitDice: "16d10 + 64"
+  speed: { walk: 10, climb: 40 }
+abilities: { str: 16, dex: 16, con: 18, int: 12, wis: 16, cha: 14 }
+saves: { con: 8, wis: 7 }
+skills: { perception: 7, stealth: 7 }
+damageImmunities:
+  - "cold"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "blinded"
+  - "frightened"
+senses: { blindsight: 90, passivePerception: 17 }
+languages: ["—"]
+cr: 9
+traits:
+  - name: "Heat Sense"
+    text: "The Rimedam is blind beyond 90 feet. Within that range it perceives by warmth rather than sight, ignoring darkness and most cover, and it has advantage on Wisdom (Perception) checks and on attack rolls to find or strike a creature that is warm-blooded, on fire, or within 10 feet of a flame or other heat source. It cannot be blinded, and it perceives a perfectly cold creature only by touch."
+  - name: "Brooding Furnace"
+    text: "The Rimedam banks the warmth it drains deep in its body and raises its young in that stolen heat. While it carries a brood, lesser heat-feeders ride it and live on its banked warmth. If the Rimedam is reduced to 0 hit points, its brood loses its only furnace and freezes still within the hour."
+  - name: "Void Cold"
+    text: "The Rimedam does not chill — it subtracts warmth, the way a void-pocket unmakes a flame. Its cold damage ignores resistance to cold damage, and any nonmagical fire smaller than a bonfire that begins its turn within 10 feet of the Rimedam is snuffed out."
+actions:
+  - name: "Multiattack"
+    text: "The Rimedam makes one Numbing Tendril attack and uses Heat Drain, or makes two Numbing Tendril attacks."
+  - name: "Numbing Tendril"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 3) cold damage, and the target's speed is reduced by 10 feet until the end of its next turn as the warmth goes out of its limbs."
+  - name: "Heat Drain"
+    text: "The Rimedam mantles one creature it can perceive within 5 feet and draws the warmth out of it. The target must succeed on a DC 16 Constitution saving throw or take 18 (4d8) cold damage, and its hit point maximum is reduced by an amount equal to the damage taken until it finishes a long rest. The Rimedam gains temporary hit points equal to half the damage dealt. A creature whose hit point maximum is reduced to 0 by this effect dies, frozen through."
+  - name: "Killing Cold (Recharge 5–6)"
+    text: "The Rimedam pulls the heat out of a 30-foot cone. Each creature in that area must make a DC 16 Constitution saving throw, taking 36 (8d8) cold damage on a failed save, or half as much on a success. Every nonmagical flame in the area is extinguished, and unattended objects that are not being worn or carried freeze solid."
+bonusActions:
+  - name: "Goad the Clutch"
+    text: "One heat-feeder of the Rimedam's brood within 30 feet that can perceive it can use its reaction to move up to its speed and make one attack."

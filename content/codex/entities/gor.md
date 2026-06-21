@@ -4,8 +4,8 @@ name: "Gor"
 entityType: city
 blurb: "A city-state within Griselia."
 coordinates: [255, 139]
-zoomLevel: 5
-tags: ["city", "state", "nation"]
+zoomLevel: 4
+tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L1155"]
 relations:
   - { rel: spatial, kind: within, target: "591" }

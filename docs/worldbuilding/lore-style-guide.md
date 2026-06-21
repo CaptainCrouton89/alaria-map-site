@@ -4,9 +4,25 @@ Every entity file in `content/codex/entities/` is authored against this standard
 
 ---
 
+### The purpose: gameable campaign material
+
+The codex is not a reference work that happens to describe a game world. It is the substrate for play — the source the map draws from, and the source published adventures are built on. Every entity is campaign-setting material first.
+
+A GM should be able to read an entry and find something to run inside a minute: a dispute to drop players into, a faction with reason to move this season, a place where something is about to go wrong. An entry that is accurate, well-sourced, and inert has failed. It reads like an encyclopedia, and the codex is not one.
+
+This is the first-class goal of the whole corpus, and the rest of this guide serves it. What gameable means, concretely:
+
+- A live lever — a contested resource, a succession in doubt, a grievance whose perpetrator still holds power. The Thematic register and Mysteries sections below are this same principle applied to grim content and to secrets.
+- Latent conflict over something only Alaria has — a sun-war over prayer coalitions, a ruin stranded when the sun changed course, a leyline tap a faction means to seize — not generic fantasy furniture.
+- Hooks that point outward. Every named person, faction, and rivalry is a thread someone at the table can pull. The page-topic method in `.claude/skills/lore-enrichment/SKILL.md` exists to add exactly this connective tissue.
+
+A settled, harmonious entity with nothing unresolved is filler — the same failure as an atrocity used as set-dressing or a mystery with no answer. Alaria's geography and factions already hold enough tension; the job is to surface it, not to manufacture grimness.
+
+---
+
 ### Voice and tone
 
-The register is encyclopedic: third person, present tense for standing facts, past tense for history.
+The register is encyclopedic: third person, present tense for standing facts, past tense for history. That governs the voice, not the substance (see The purpose) — a calm third-person sentence still has to hand the GM a live conflict, not a fact to file.
 
 No boldface anywhere, including first-use terms and proper nouns. The current corpus bolds first-use terms; the new standard drops it entirely.
 
@@ -20,7 +36,7 @@ No first-person. No editorializing. Lore prose is not chatbot correspondence, so
 
 Alaria is high fantasy. Its darkness draws on grounded real-world atrocity — genocide, slavery, conquest, plague, displacement — depicted with weight and consequence, not as edgy set-dressing or shock value.
 
-This connects directly to the process requirement that lore hand a GM a live lever. Grimness earns its place when it leaves something unresolved and actionable: a perpetrator who still holds power, a displaced population that wants return, a contested resource whose exploitation has a body count. An atrocity that is historical wallpaper is the same failure as filler mystery — it produces texture without tension.
+This is the gameability principle (see The purpose) applied to grim content. Grimness earns its place when it leaves something unresolved and actionable: a perpetrator who still holds power, a displaced population that wants return, a contested resource whose exploitation has a body count. An atrocity that is historical wallpaper is the same failure as filler mystery — it produces texture without tension.
 
 Before:
 > Vardenmoor was devastated by war decades ago and has never fully recovered.
@@ -136,7 +152,7 @@ The Wikipedia summary model governs how container and member articles relate to 
 
 Originality within a parent requires reading the siblings. Skim them. Find what defines each — its hook, its economy. Then write something different. One concrete specific beats three adjectives. Filler mystery ("none know its origins," "its purpose remains unclear") is one form of lazy mystery — see "Mysteries must have answers" below. Tropes should be earned or inverted: a standard fantasy beat is fine once per region, not once per town. The world has distinct levers — sky trade, leylines, three-strand death, daemon prayer-economics, Bryn's sentience and its political consequences — and those levers are more interesting than generic fantasy furniture.
 
-This is a TTRPG campaign setting, not a museum. Entities that hand a GM a live dispute, a contested resource, a rivalry, a grievance are stronger than settled, harmonious ones. Conflict is most useful when it turns on something specific to Alaria: a sun-war over prayer coalitions, or a ruin stranded when the sun changed course. Don't manufacture darkness for its own sake. Alaria's geography and factions already hold sufficient tension; the job is to surface it.
+Decide what the entity is about before the first sentence, and prefer the live lever over the settled fact. Gameability (see The purpose) is the goal of the whole corpus; this is the stage where you choose how a given entity serves it.
 
 When lore doesn't cohere, rewrite it to cohere. Do not rationalize a broken detail by inventing a justification that preserves it. The one exception is established canon — the locked invariants in `world-systems-invariants.md`. Those must be consulted before any cosmological claim, and conflicts with them must be flagged rather than papered over with an in-universe explanation. A contradiction with a locked invariant is a bug in the entity file, not a feature.
 

@@ -4,7 +4,7 @@ name: "Attla"
 entityType: town
 blurb: "A village on Phyr Island."
 coordinates: [601, 306]
-zoomLevel: 4
+zoomLevel: 5
 tags: ["village", "settlement"]
 sources: ["all_sections_formatted/Ve.md#L140"]
 relations:

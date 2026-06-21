@@ -5,7 +5,7 @@ entityType: city
 blurb: "A Xi'ivrach orc city-state on the shores of Lake Kro Nymos, in the remote northern Farlands."
 coordinates: [43, 380]
 zoomLevel: 4
-tags: ["city", "state", "orc", "farlands"]
+tags: ["citystate", "city", "state", "orc", "farlands"]
 sources: ["all_sections_formatted/Upoceax.md#L1697"]
 relations:
   - { rel: spatial, kind: within, target: "3476" }

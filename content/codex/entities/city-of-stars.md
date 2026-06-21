@@ -4,7 +4,7 @@ name: "City of Stars"
 entityType: city
 blurb: "A walled watch-tower town in the Nysanna foothills, home of the Velthari star-accountants; outsiders know it as the City of Stars."
 coordinates: [72, 38]
-zoomLevel: 4
+zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "1311" }
   - { rel: culture, kind: inhabitedBy, target: "race-velthari" }

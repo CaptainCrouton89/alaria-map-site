@@ -1,0 +1,32 @@
+id: slakeskin-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Slakeskin"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 8
+  acSource: "amorphous (a film on the rock)"
+  hp: 27
+  hitDice: "5d8 + 5"
+  speed: { walk: 10, climb: 10 }
+abilities: { str: 13, dex: 6, con: 13, int: 1, wis: 8, cha: 2 }
+damageImmunities:
+  - "acid"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Wet-Rock Sheath"
+    text: "The slakeskin spreads as a clear film no thicker than spit across wet stone, indistinguishable from slick rock until touched. The first creature to use a sheathed surface as a handhold or foothold — as when climbing a shaft it lines — is automatically grabbed (escape DC 11) as the film grips back. A creature that knows the surface is alive can avoid it."
+  - name: "False Footing"
+    text: "A creature grabbed by the slakeskin while climbing is held in place rather than caused to fall; it hangs stuck to the wall until it escapes, and the slakeskin feeds on it where it hangs."
+actions:
+  - name: "Engulfing Grip"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one creature it has grabbed or that is within reach. *Hit:* 4 (1d6 + 1) bludgeoning damage plus 3 (1d6) acid damage, and the target is grabbed (escape DC 11) if not already. While grabbed, the target takes 3 (1d6) acid damage at the start of each of its turns."

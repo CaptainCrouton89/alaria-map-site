@@ -2,6 +2,7 @@
 id: "1959"
 name: "Kapsayi"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [332, 520]
 zoomLevel: 4

@@ -16,11 +16,14 @@ import * as fs from 'fs';
 import * as path from 'path';
 import matter from 'gray-matter';
 import type { Location, LocationType } from '../src/types/location';
-import type { CodexEntry, EntryWeight, AtmosphereType, EntityRef, InEdge, OutEdge, SearchEntry } from '../src/types/codex';
+import type { CodexEntry, EntryWeight, AtmosphereType, EntityRef, InEdge, OutEdge, SearchEntry, MonsterRole, StatblockRef, Statblock, ResolvedStatblock } from '../src/types/codex';
+import { MONSTER_ROLES } from '../src/types/codex.ts';
 import { MENTION_SCAN_SKIP_NAMES } from './mention-scan-skipnames.mts';
+import { validateStatblocks, xpForCR, proficiencyBonusForCR, normalizeCR, wrapStatblockYaml } from './statblock-validate.mts';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const ENTITIES = path.join(REPO, 'content/codex/entities');
+const STATS = path.join(REPO, 'content/codex/stats');
 const DATA = path.join(REPO, 'data');
 const PUBLIC = path.join(REPO, 'public');
 
@@ -98,6 +101,10 @@ interface Entity {
   body: string;
   /** TTRPG rules text split off from the lore body at the `<!-- mechanics -->` sentinel. */
   mechanics?: string;
+  /** Intrinsic combat role (monster pages) — the always-present Neutral descriptor. */
+  role?: MonsterRole;
+  /** Lightweight statblock refs from frontmatter; resolved + attached by the build. */
+  statblocks?: StatblockRef[];
 }
 
 const MECH_SENTINEL = '<!-- mechanics -->';
@@ -125,7 +132,7 @@ function stripAuthorNotes(content: string): string {
 const RESERVED_FM = new Set([
   'id', 'name', 'entityType', 'parent', 'blurb', 'coordinates', 'zoomLevel',
   'tags', 'aliases', 'sources', 'relations', 'weight', 'atmosphere', 'review', 'category', 'banner',
-  'bannerPosition', 'bannerHeight', 'entityCategory',
+  'bannerPosition', 'bannerHeight', 'entityCategory', 'role', 'statblocks',
 ]);
 
 /** First image URL in a markdown body: `![alt](url)` or `<img src="url">`. Used as the
@@ -162,11 +169,22 @@ for (const file of fs.readdirSync(ENTITIES)) {
     banner: typeof d.banner === 'string' ? d.banner : undefined,
     bannerPosition: typeof d.bannerPosition === 'string' ? d.bannerPosition : undefined,
     bannerHeight: typeof d.bannerHeight === 'number' ? d.bannerHeight : undefined,
+    role: typeof d.role === 'string' ? (d.role as MonsterRole) : undefined,
+    statblocks: Array.isArray(d.statblocks) ? (d.statblocks as StatblockRef[]) : undefined,
     metadata: Object.fromEntries(Object.entries(d).filter(([k]) => !RESERVED_FM.has(k))),
     ...splitMechanics(stripAuthorNotes(parsed.content.trim())),
   });
 }
 const byId = new Map(entities.map((e) => [e.id, e]));
+
+// Validate the closed `role` enum (frontmatter-level, so the block-only statlint can't see it).
+// Lenient parse keeps a bad role flowing through (the chip still renders) — but warn loud + named.
+const ROLE_SET = new Set<string>(MONSTER_ROLES);
+for (const e of entities) {
+  if (e.role !== undefined && !ROLE_SET.has(e.role)) {
+    console.warn(`[statlint] entity ${e.id} has invalid role "${e.role}" — must be one of: ${MONSTER_ROLES.join(', ')}`);
+  }
+}
 
 // Containment is the `spatial/within` edge (the old `parent` frontmatter field is retired).
 // Resolve each entity's container from its within-edge and assign it to `parent`, so all the
@@ -644,6 +662,80 @@ for (const e of entities) {
 const mapEdges = [...edgeMap.values()];
 fs.writeFileSync(path.join(PUBLIC, 'codex-edges.json'), JSON.stringify(mapEdges));
 
+// ---- load + resolve monster statblocks (content/codex/stats/*.yaml) ----
+// Sidecar YAML, one block per file. Parsed via the existing gray-matter dep by wrapping the file
+// body in frontmatter fences (zero new deps). Keyed by `id` (must equal the filename sans .yaml).
+const statBlocks = new Map<string, Statblock>();
+if (fs.existsSync(STATS)) {
+  for (const file of fs.readdirSync(STATS)) {
+    if (!file.endsWith('.yaml')) continue;
+    const fileText = fs.readFileSync(path.join(STATS, file), 'utf8');
+    const block = matter(wrapStatblockYaml(fileText)).data as unknown as Statblock;
+    const expectedId = file.replace(/\.yaml$/, '');
+    if (block.id !== expectedId) console.warn(`[build] statblock id "${block.id}" != filename "${expectedId}" (${file})`);
+    if (statBlocks.has(block.id)) console.warn(`[build] duplicate statblock id "${block.id}" (${file})`);
+    statBlocks.set(block.id, block);
+  }
+}
+
+// Validate authored statblock arithmetic (WARN-only; never throws / never fails the build).
+// `validateStatblocks` is itself crash-proof (per-block try/catch), but we belt-and-suspenders
+// wrap the loop too so a validator throw can NEVER fail the build (the warn-only contract).
+try {
+  for (const f of validateStatblocks([...statBlocks.values()])) {
+    console.warn(`[statlint] ${f.blockId} ${f.field}: ${f.message}`);
+  }
+} catch (e) {
+  console.warn(`[statlint] statblock validation skipped — unexpected error: ${e instanceof Error ? e.message : String(e)}`);
+}
+
+// Many-to-many reverse: which entities reference each block id (in entity-iteration order).
+const blockReferencedBy = new Map<string, string[]>();
+for (const e of entities) {
+  for (const ref of e.statblocks ?? []) {
+    if (!blockReferencedBy.has(ref.id)) blockReferencedBy.set(ref.id, []);
+    blockReferencedBy.get(ref.id)!.push(e.id);
+  }
+}
+
+// Resolve an entity's frontmatter refs → ResolvedStatblock[] grouped by system (ref order kept).
+// Each resolved block carries derived xp + proficiencyBonus and the many-to-many `alsoUsedBy`
+// (the OTHER entities sharing this block id). Warn on a ref to a missing block.
+function resolveStatblocks(e: Entity): Record<string, ResolvedStatblock[]> | undefined {
+  if (!e.statblocks?.length) return undefined;
+  const grouped: Record<string, ResolvedStatblock[]> = {};
+  for (const ref of e.statblocks) {
+    const block = statBlocks.get(ref.id);
+    if (!block) { console.warn(`[build] entity ${e.id} references missing statblock "${ref.id}"`); continue; }
+    // The block is canonical; the entity ref's cr/system are display hints validated for
+    // consistency (they don't drive grouping or the card). Warn loud on drift so a stale ref
+    // can't silently disagree with the block.
+    if (ref.cr !== undefined && normalizeCR(ref.cr) !== normalizeCR(block.cr)) {
+      console.warn(`[statlint] entity ${e.id} ref cr ${ref.cr} != block "${block.id}" cr ${block.cr} (the block is canonical — fix the ref or the block)`);
+    }
+    if (ref.system !== block.system) {
+      console.warn(`[statlint] entity ${e.id} ref system "${ref.system}" != block "${block.id}" system "${block.system}" (the block is canonical)`);
+    }
+    const xp = xpForCR(block.cr);
+    const pb = proficiencyBonusForCR(block.cr);
+    const alsoUsedBy = (blockReferencedBy.get(ref.id) ?? [])
+      .filter((oid) => oid !== e.id)
+      .map(refOf)
+      .filter((r): r is EntityRef => Boolean(r));
+    const resolved: ResolvedStatblock = {
+      ...block,
+      ...(xp !== undefined ? { xp } : {}),
+      ...(pb !== undefined ? { proficiencyBonus: pb } : {}),
+      ...(alsoUsedBy.length ? { alsoUsedBy } : {}),
+      // switcher display name comes from the entity's frontmatter ref label (e.g. "Standard"),
+      // distinct from the block's own card-title label (e.g. "Galebound"); carry it when authored.
+      ...(ref.label ? { variantLabel: ref.label } : {}),
+    };
+    (grouped[block.system] ??= []).push(resolved);
+  }
+  return Object.keys(grouped).length ? grouped : undefined;
+}
+
 // ---- emit codex compiled JSON ----
 const codexEntries: CodexEntry[] = entities.map((e) => {
   const cat = categoryOf(e);
@@ -671,6 +763,8 @@ const codexEntries: CodexEntry[] = entities.map((e) => {
 
   // Card-preview image: the frontmatter `banner:`, else the first image in the body.
   const banner = e.banner ?? firstBodyImage(e.body);
+  // Resolved per-system statblocks (monster pages) — server-read only (compiled.json).
+  const statblocks = resolveStatblocks(e);
 
   return {
     id: e.id,
@@ -699,6 +793,8 @@ const codexEntries: CodexEntry[] = entities.map((e) => {
     incoming,
     seeAlso,
     derivedInhabitants: derivedInhabitantsOf.get(e.id)!,
+    ...(e.role ? { role: e.role } : {}),
+    ...(statblocks ? { statblocks } : {}),
   };
 });
 

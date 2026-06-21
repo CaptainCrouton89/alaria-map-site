@@ -2,6 +2,7 @@
 id: "1954"
 name: "Kibuhanda"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [317, 510]
 zoomLevel: 4

@@ -5,7 +5,7 @@ entityType: city
 blurb: "A city-state in Westrim."
 coordinates: [128, 220]
 zoomLevel: 4
-tags: ["city", "state", "nation"]
+tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Rimihuica.md#L1894"]
 relations:
   - { rel: spatial, kind: within, target: "2455" }

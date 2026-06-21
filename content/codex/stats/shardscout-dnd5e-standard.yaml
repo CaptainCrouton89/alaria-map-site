@@ -1,0 +1,32 @@
+id: shardscout-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Shardscout"
+subtitle: "Small elemental, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "5d6 + 5"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 8, dex: 16, con: 12, int: 8, wis: 14, cha: 6 }
+saves: { dex: 5 }
+skills: { perception: 4, stealth: 5 }
+senses: { tremorsense: 30, darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Ground-Reader"
+    text: "The shardscout reads the ground through its feet. It has advantage on Wisdom (Perception) checks that rely on vibration, and it senses the approach of anything moving heavily through earth or stone — a waking scarpfall, a thing shifting in a spring — long before it can be seen or heard."
+  - name: "Warning Rattle"
+    text: "When the shardscout detects an approaching hazard or a hidden creature, it throws its body against the nearest stone in a hard skittering rattle. Allies within 60 feet that can hear the rattle can't be surprised by that threat."
+  - name: "Stone-Born"
+    text: "The shardscout is grown, not built. It needs no air, food, or sleep, but it is not proof against feeling — it can be driven off, and a colony that loses its outcrop scatters and dwindles."
+actions:
+  - name: "Flung Shard"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 20/60 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage from a chip of struck stone."
+  - name: "Stone Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) bludgeoning damage."
+bonusActions:
+  - name: "Skitter"
+    text: "The shardscout takes the Disengage or Hide action."

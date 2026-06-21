@@ -2,6 +2,7 @@
 id: "1968"
 name: "Mubegiri"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [338, 532]
 zoomLevel: 4

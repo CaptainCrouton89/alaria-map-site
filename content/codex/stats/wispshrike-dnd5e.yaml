@@ -1,0 +1,29 @@
+id: wispshrike-dnd5e
+system: dnd5e
+variant: standard
+label: "Wispshrike"
+subtitle: "Small fey (beast), unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 58
+  hitDice: "9d8 + 18"
+  speed: { walk: 10, fly: 60 }
+abilities: { str: 10, dex: 17, con: 14, int: 6, wis: 15, cha: 16 }
+saves: { dex: 5 }
+skills: { perception: 4, stealth: 5, deception: 5 }
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Borrowed Glamour"
+    text: "The wispshrike can shape its stolen Faesong into a false fae-light — a drifting glow and a scrap of song indistinguishable from a pixie's. A creature that sees or hears the light and ends its turn within 60 feet of it must succeed on a DC 13 Wisdom saving throw or move toward the light on its next turn; it makes a new save if it takes damage. A creature can tell the lure for what it is with a DC 13 Wisdom (Insight) or Intelligence (Investigation) check."
+  - name: "Flyby"
+    text: "The wispshrike doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+actions:
+  - name: "Multiattack"
+    text: "The wispshrike makes one Glamour-Lance attack and one Talons attack."
+  - name: "Glamour-Lance"
+    text: "*Ranged Spell Attack:* +5 to hit, range 60/120 ft., one target. *Hit:* 14 (4d6) radiant damage as the wispshrike looses a stored bolt of the borrowed song-light."
+  - name: "Talons"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) slashing damage."

@@ -2,6 +2,7 @@
 id: "1937"
 name: "Masadi"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [294, 488]
 zoomLevel: 4

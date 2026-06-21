@@ -1,11 +1,14 @@
 import { notFound } from 'next/navigation';
 import { getEntryById } from '@/lib/codex-data';
+import { getAdventuresForLocation } from '@/lib/adventures-data';
 import { calculateEntryWeight } from '@/lib/entry-weight';
 import { determineAtmosphere, getAtmosphereVisual, atmosRgba } from '@/lib/atmosphere';
 import { EntityHero } from '@/components/codex/EntityHero';
 import { CodexBody } from '@/components/codex/CodexBody';
 import { CodexChrome } from '@/components/codex/CodexChrome';
 import { Infobox } from '@/components/codex/Infobox';
+import { RoleChip } from '@/components/codex/RoleChip';
+import { Statblock } from '@/components/codex/Statblock';
 
 interface PageProps {
   params: Promise<{ entryId: string }>;
@@ -19,6 +22,9 @@ export default async function EntryPage({ params }: PageProps) {
   const weight = calculateEntryWeight(entry);
   const atmosphere = entry.atmosphere ?? determineAtmosphere(entry.tags);
   const visual = getAtmosphereVisual(atmosphere);
+
+  // Reverse-link: adventures that visit this location, for the infobox "Adventures here" group.
+  const adventuresHere = getAdventuresForLocation(entry.id);
 
   // Resolve coordinates of bordering entities (both edge directions) so the
   // infobox can draw them as a spatial adjacency map rather than a chip list.
@@ -118,10 +124,12 @@ export default async function EntryPage({ params }: PageProps) {
 
       <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col-reverse gap-10 lg:grid lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
         <main className="min-w-0">
+          {entry.role && <RoleChip role={entry.role} />}
           <CodexBody entry={entry} weight={weight} />
+          <Statblock statblocks={entry.statblocks} />
         </main>
         <aside className="lg:sticky lg:top-6">
-          <Infobox entry={entry} visual={visual} neighborCoords={neighborCoords} />
+          <Infobox entry={entry} visual={visual} neighborCoords={neighborCoords} adventuresHere={adventuresHere} />
         </aside>
       </div>
     </div>

@@ -5,7 +5,7 @@ entityType: city
 blurb: "A Kor city-state in northwestern Atriik, built where the Sha Puniki emerges from the Milras Forest."
 coordinates: [130, 265]
 zoomLevel: 4
-tags: ["city", "state"]
+tags: ["citystate", "city", "state"]
 sources: ["all_sections_formatted/Rimihuica.md#L2681"]
 relations:
   - { rel: spatial, kind: within, target: "2634" }

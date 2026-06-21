@@ -1,0 +1,15 @@
+# Wave-5 Batch C — FOREST fill (5 packages)
+
+FIRST read your shared base in full: `context/prompts/writer-common-W5.md`. Then author these 5. These are forest fauna (not one pillar cluster), so they must NOT read as a set either — vary structure, and cross-reference each other + existing forest fauna (Heartwode, and whatever you find tagged `forest`/`elder-wilds`) into a real food web.
+
+## Sites (verified place ids) + edges
+Each creature needs ≥1 outward edge. Use `culture/originatedIn -> <place-id>` for endemic species (default here), or `cosmology/attunedTo -> magic-gaeic-melodies` for the one that genuinely works the earth-song. Place ids: `1806` Elder Wilds (ancient rainforest, Anchor Trees, Heartwode range), `3540` Iyaklomori Grera (old-growth, tree-bound ecology), `1563` Forest of Avarice (dense predator woodland, voice/deep-forest weirdness — canon hook for the name-luring entry).
+
+## YOUR 5 (slug · CR · role · niche · concept)
+1. **the Mulchsop** · `creature-mulchsop` · CR1 · minion · ooze · Elder Wilds `1806`. A leaf-mould colony ooze that creeps the forest floor digesting deadfall; appears in numbers (minion). Footnote weight, 2–3 tight sentences, NO headers, NO residue section. Ecology: the decomposer base others feed on.
+2. **the Whipleaf** · `creature-whipleaf` · CR1 · skirmisher · swarm · Iyaklomori Grera `3540`. A darting swarm of animate whip-vine tendrils that lash and retreat through the canopy; hit-and-run skirmisher. Footnote-to-minor weight.
+3. **the Limbsnare** · `creature-limbsnare` · CR2 · lurker · mimic · Forest of Avarice `1563` (originatedIn). A canopy ambush-mimic that holds itself as a dead bough until prey passes beneath. Dedup: name how it differs from any existing ambush/mimic neighbor you find.
+4. **the Echomoss** · `creature-echomoss` · CR3 · controller · true-name-spirit · Forest of Avarice `1563`. A moss-spirit of the deep wood that learns travelers' names and calls them back in a loved one's voice, herding them off the trail (the canon "voice/deep-forest weirdness" of Avarice). Controls by misdirection. May `attunedTo magic-gaeic-melodies` (it catches and replays resonance) — author's choice between that and `originatedIn 1563`. Dedup vs the Namelist (batch B grief-haunt) is unlikely to be seen, but differentiate from any forest-lure neighbor.
+5. **the Snagheap** · `creature-snagheap` · CR5 · brute · plant (deadfall-construct) · Elder Wilds `1806`. A heaped deadfall-golem that lurches up where the earth-song stirs old wood; a slow brute. This is the ONE that should `attunedTo magic-gaeic-melodies` (note: it answers the same old earth-song the Heartwode sings, lesser and mindless) — cross-link Heartwode as the greater singer that animates such deadfall as a side-effect. Mid length.
+
+## Spread check: CR 1/1/2/3/5 (≥1 ≤1; this batch has NO ≥8 by design — it is the corpus's low-CR fill, the wave's high anchors live in A/B/E). Roles minion·skirmisher·lurker·controller·brute (≤2 any). Residue section ≤1, never on Mulchsop/Whipleaf. Beats each ≤1.

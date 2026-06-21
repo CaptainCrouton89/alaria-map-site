@@ -2,6 +2,7 @@
 id: "1980"
 name: "Maruzi"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [347, 532]
 zoomLevel: 4

@@ -2,6 +2,7 @@
 id: "1955"
 name: "Kerikos"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [321, 502]
 zoomLevel: 4

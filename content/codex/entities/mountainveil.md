@@ -4,7 +4,7 @@ name: "Mountainveil"
 entityType: city
 blurb: "A hidden fortress in the southern Dragon's Spine, built four centuries ago by survivors of the Kingdom of Vael after Kanzekill destroyed their realm."
 coordinates: [310, 537]
-zoomLevel: 4
+zoomLevel: 5
 tags: ["fortress", "hidden", "force-leyline", "vael"]
 sources: ["all_sections_formatted/Aboyinzu.md#L7443"]
 relations:

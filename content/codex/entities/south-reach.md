@@ -4,7 +4,7 @@ name: "South Reach"
 entityType: town
 blurb: "The southern coast of SW Urok curves from Beauty Bay to the Gulf of Xoth, a stretch of shoreline that serves as the region's maritime…"
 coordinates: [77, 373]
-zoomLevel: 4
+zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L1117"]
 relations:
   - { rel: spatial, kind: within, target: "4446" }

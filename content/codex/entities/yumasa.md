@@ -2,6 +2,7 @@
 id: "1940"
 name: "Yumasa"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [306, 496]
 zoomLevel: 4

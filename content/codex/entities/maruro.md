@@ -2,6 +2,7 @@
 id: "1958"
 name: "Maruro"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [328, 515]
 zoomLevel: 4

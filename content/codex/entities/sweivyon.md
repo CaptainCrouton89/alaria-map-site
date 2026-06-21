@@ -5,7 +5,7 @@ entityType: city
 blurb: "A city-state of approximately twelve thousand occupying a defensible shelf between two peaks in the Silver Slopes."
 coordinates: [384, 562]
 zoomLevel: 4
-tags: ["city-state", "settlement", "silver-slopes"]
+tags: ["citystate", "settlement", "silver-slopes"]
 sources: ["all_sections_formatted/Aboyinzu.md#L8038"]
 relations:
   - { rel: spatial, kind: within, target: "2201" }

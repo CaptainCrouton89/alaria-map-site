@@ -2,6 +2,7 @@
 id: "1956"
 name: "Wetu"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [325, 504]
 zoomLevel: 4

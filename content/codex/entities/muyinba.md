@@ -2,6 +2,7 @@
 id: "1931"
 name: "Muyinba"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [326, 481]
 zoomLevel: 4

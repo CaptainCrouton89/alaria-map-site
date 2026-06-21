@@ -2,6 +2,7 @@
 id: "3229"
 name: "Vassum"
 entityType: city
+tags: ["citystate"]
 blurb: "The northwestern city-state, positioned where Moonwood meets Jungula Serpentine."
 coordinates: [353, 343]
 zoomLevel: 4

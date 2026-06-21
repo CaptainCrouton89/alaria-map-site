@@ -2,6 +2,7 @@
 id: "1938"
 name: "Wodhuubo"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [305, 490]
 zoomLevel: 4

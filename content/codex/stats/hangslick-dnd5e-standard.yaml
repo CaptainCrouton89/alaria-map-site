@@ -1,0 +1,39 @@
+id: hangslick-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Hangslick"
+subtitle: "Large ooze, unaligned"
+defense:
+  ac: 8
+  hp: 143
+  hitDice: "15d10 + 60"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 18, dex: 6, con: 18, int: 1, wis: 8, cha: 1 }
+damageImmunities:
+  - "acid"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Buoyant Cling"
+    text: "The Hangslick is made of sky-stone and pulls toward the underside, not away from it. It can climb and rest on the underside of the slab and on overhangs as easily as on a floor, moving along inverted surfaces at its full speed without a check, and it never falls toward the drop while in contact with sky-stone."
+  - name: "Corrosive Form"
+    text: "A creature that touches the Hangslick or hits it with a melee attack while within 5 feet of it takes 4 (1d8) acid damage. Any nonmagical weapon that hits the Hangslick corrodes — a melee weapon takes a permanent and cumulative -1 penalty to damage rolls, and ammunition is destroyed after dealing damage. The slick eats through 2 inches of sky-stone, nonmagical metal, or wood each round it remains in contact, which is how it hollows an anchor-shelf from within."
+  - name: "Amorphous"
+    text: "The Hangslick can move through a space as narrow as 1 inch wide without squeezing, weeping up into clamp-seams and crust-pockets."
+  - name: "Split"
+    text: "When a Hangslick that is Medium or larger is subjected to lightning or slashing damage, it splits into two new Hangslicks if it has at least 20 hit points. Each new slick has hit points equal to half the original's, rounded down. New slicks are one size smaller than the original."
+  - name: "Banked Crust"
+    text: "When the Hangslick dies, the half-dissolved sky-stone suspended in it comes loose and sets within minutes into a lump of false anchor-stone where it died — sound to the eye and the ear, rotten under load. A successful DC 15 Intelligence (Investigation) check, or any chandler who knows the grain, identifies the flaw."
+actions:
+  - name: "Multiattack"
+    text: "The Hangslick makes two Pseudopod attacks."
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage plus 14 (4d6) acid damage. Nonmagical armor worn by the target is partly dissolved and takes a permanent -1 penalty to the AC it offers (to a minimum of 10) each time it is struck."

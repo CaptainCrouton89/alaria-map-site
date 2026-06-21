@@ -2,6 +2,7 @@
 id: "1942"
 name: "Rurbanza"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [290, 495]
 zoomLevel: 4

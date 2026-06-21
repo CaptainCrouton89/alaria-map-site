@@ -1,0 +1,44 @@
+id: sweetsough-dnd5e
+system: dnd5e
+variant: standard
+label: "Sweetsough"
+subtitle: "Medium elemental (wild), unaligned"
+defense:
+  ac: 15
+  acSource: "deflection"
+  hp: 97
+  hitDice: "13d8 + 39"
+  speed: { walk: 40, fly: 40, hover: true }
+abilities: { str: 12, dex: 18, con: 16, int: 11, wis: 16, cha: 14 }
+saves: { dex: 7, wis: 6 }
+skills: { perception: 6, stealth: 10 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Bodiless Appetite"
+    text: "The sweetsough is a diffuse thing with barely a body to hold. It can move through a gap as narrow as 1 inch without squeezing, and it can't be grappled or restrained."
+  - name: "Drinker's Shimmer"
+    text: "While the sweetsough takes no action and makes no attack, it has advantage on Stealth checks even in the open, and creatures have disadvantage on Wisdom (Perception) checks to pinpoint it by sight — it reads as a heat-shimmer of nothing."
+  - name: "Drinks the Song"
+    text: "Where the sweetsough lingers, the local Faesong thins over hours from a felt rightness to nothing at all. Fae condensed there discondense or flee, and a druid attuned to the place feels the grove die. The drained current refills only over years. It is not undead, and the silence is not a grove that was simply cut quiet — it is an active appetite that ate the song."
+actions:
+  - name: "Multiattack"
+    text: "The sweetsough makes two Draining Touch attacks."
+  - name: "Draining Touch"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) psychic damage, and the target must succeed on a DC 14 Wisdom saving throw or have disadvantage on Charisma checks and saving throws until the end of its next turn as the faint resonance it carries is drunk thin."
+  - name: "Drink Dry (Recharge 5–6)"
+    text: "The sweetsough opens wide and pulls the song out of everything around it. Each creature in a 15-foot radius must make a DC 14 Wisdom saving throw, taking 18 (4d8) psychic damage and suffering the Draining Touch's apathy on a failure, or half as much damage and no apathy on a success. Any Faesong effect or fae ability active in the area is suppressed until the start of the sweetsough's next turn."

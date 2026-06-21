@@ -1,0 +1,31 @@
+id: echomoss-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Echomoss"
+subtitle: "Medium plant, neutral evil"
+defense:
+  ac: 12
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "7d8 + 14"
+  speed: { walk: 5, climb: 5 }
+abilities: { str: 6, dex: 12, con: 14, int: 11, wis: 17, cha: 16 }
+saves: { wis: 5 }
+skills: { deception: 5, perception: 5 }
+damageVulnerabilities: ["fire"]
+conditionImmunities: ["blinded", "charmed", "frightened", "prone"]
+senses: { blindsight: 60, tremorsense: 30, passivePerception: 15 }
+languages: ["understands every language it has heard spoken but speaks only through Mimicry"]
+cr: 3
+traits:
+  - name: "Mimicry"
+    text: "The echomoss can reproduce any voice it has heard, with perfect fidelity to a person's name and speech. A creature that hears the mimicry and tries to discern its true nature can do so with a successful DC 13 Wisdom (Insight) check; a creature grieving or expecting the mimicked voice makes this check with disadvantage."
+  - name: "False Appearance"
+    text: "While the echomoss remains motionless, it is indistinguishable from an ordinary cushion of damp moss on bark or stone."
+  - name: "Gaeic Ear"
+    text: "The echomoss feels the creation-echo every living thing of Gaea's lineage carries. It reads from that resonance the names and voices a creature holds dear, and replays them — it never needs to have overheard the loved one to call in their voice."
+actions:
+  - name: "Beckoning Voice"
+    text: "The echomoss calls in a chosen voice from somewhere off the trail. One creature within 120 feet that can hear it must succeed on a DC 13 Wisdom saving throw or be charmed until the end of its next turn. While charmed this way, the creature must move on its turn toward the source of the voice by the route that seems safest to it, avoiding obvious hazards but not the echomoss's intent. A creature that fails three of these saves in a row becomes convinced the voice is real and stops making the saves until it is physically restrained or the voice is exposed as false."
+  - name: "Rotmurk Spores (Recharge 5–6)"
+    text: "The echomoss releases a cloud of choking spores in a 15-foot radius. Each creature in the area must succeed on a DC 13 Constitution saving throw or take 10 (3d6) poison damage and be unable to speak or call out until the end of its next turn, as the spores coat its throat."

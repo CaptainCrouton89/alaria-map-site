@@ -39,8 +39,9 @@ A capital is a `polity/capitalOf` relation on the settlement (target = its natio
 
 ## Body
 
-The full markdown article. `blurb` is the summary; the body is the entry. Don't restate a member's
-lore in its container (see `docs/worldbuilding/lore-style-guide.md` §Process).
+The full markdown article — gameable campaign material, not an encyclopedia entry: every entry should
+hand a GM something to run (see `docs/worldbuilding/lore-style-guide.md` §The purpose). `blurb` is the
+summary; the body is the entry. Don't restate a member's lore in its container (§Process).
 
 The build DERIVES codex `category`/`section` (from `entityType`), `relatedIds` and containment
 (`contains`/`partOf`, from `within` edges in `relations`), and map links (from `coordinates`).

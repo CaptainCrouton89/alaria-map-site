@@ -2,6 +2,7 @@
 id: "1946"
 name: "Kampaga"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [315, 501]
 zoomLevel: 4

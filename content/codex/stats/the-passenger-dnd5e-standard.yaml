@@ -1,0 +1,40 @@
+id: the-passenger-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Passenger"
+subtitle: "Medium aberration (no fixed form), neutral evil"
+defense:
+  ac: 16
+  acSource: "no fixed form"
+  hp: 135
+  hitDice: "18d8 + 54"
+  speed: { fly: 40, hover: true }
+abilities: { str: 7, dex: 16, con: 16, int: 18, wis: 16, cha: 20 }
+saves: { int: 8, wis: 7, cha: 9 }
+skills: { deception: 9, insight: 7, perception: 7, stealth: 7 }
+damageResistances:
+  - "psychic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "prone"
+  - "restrained"
+senses: { truesight: 30, darkvision: 60, passivePerception: 17 }
+languages: ["Common", "Deep Speech", "telepathy 120 ft."]
+cr: 10
+traits:
+  - name: "No Body of Its Own"
+    text: "The Passenger has no flesh of its own. It can move through creatures and objects as difficult terrain and rides the Psywinds without restriction, but it takes 5 (1d10) force damage if it ends its turn inside an object. It can't be surprised, and a creature can't tell it apart from the empty current by sight — only a mind that knows to look feels it arrive."
+  - name: "Beacon Sense"
+    text: "The Passenger senses every thinking creature within 120 feet through the current and knows at once which of them are undefended — asleep, charmed, frightened, incapacitated, or becalmed (as by a Hushgraze). It cannot read specific thoughts at range, only the shape and the openness of each mind."
+  - name: "Tenant's Voice"
+    text: "While wearing a host (see Possession), the Passenger has the host's memories, mannerisms, and standing. It speaks with the host's voice and passes for them to anyone who knew them; telling host from rider takes more than a look — a Wisdom (Insight) check contested by the Passenger's Deception, and only after the rider slips, which it does a little more each day."
+actions:
+  - name: "Mind Lash"
+    text: "*Ranged Spell Attack:* +9 to hit, range 60 ft., one creature. *Hit:* 22 (4d8 + 4) psychic damage, and the target can't take reactions until the start of its next turn."
+  - name: "Possession (Recharge 5–6)"
+    text: "One humanoid or beast the Passenger can sense within 5 feet must succeed on a DC 17 Charisma saving throw or be possessed; the Passenger vanishes into the body and the tenant — the host's own self — is evicted to the edge of its own mind, incapacitated and helpless while the Passenger drives the body. The Passenger keeps its Intelligence, Wisdom, Charisma, and these traits, and uses the host's physical statistics and abilities. It has advantage on this save's DC against a target that is incapacitated, charmed, frightened, or becalmed. The possession lasts until the body drops to 0 hit points, the Passenger ends it, or it is forced out by an effect that ends possession; the host then gains one level of exhaustion. A creature that succeeds is immune to this Passenger's Possession for 24 hours."
+  - name: "Drive the Host"
+    text: "While possessing a body, the Passenger spends the host without care for it. At each dawn the host gains one level of exhaustion that no rest removes while the Passenger remains; a host driven to the sixth level dies, and the Passenger slides back into the current to find another."

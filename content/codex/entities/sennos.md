@@ -2,6 +2,7 @@
 id: "1290"
 name: "Sennos"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in the Celedrim Plains."
 coordinates: [295, 98]
 zoomLevel: 4

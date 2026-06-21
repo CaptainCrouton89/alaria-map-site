@@ -2,6 +2,7 @@
 id: "1965"
 name: "Luyuge"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [321, 515]
 zoomLevel: 4

@@ -2,6 +2,7 @@
 id: "1960"
 name: "Makuri"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [330, 522]
 zoomLevel: 4

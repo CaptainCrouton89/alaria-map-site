@@ -4,7 +4,7 @@ name: "Jüt"
 entityType: city
 blurb: "A port city of roughly twenty thousand people positioned on Kettle Bay, where the Westwilds coast meets the sea."
 coordinates: [29, 177]
-zoomLevel: 4
+zoomLevel: 5
 tags: ["city", "state", "port", "geography"]
 sources: ["all_sections_formatted/Clueanda.md#L4099"]
 relations:

@@ -5,7 +5,7 @@ entityType: city
 blurb: "A city-state on Survivor's Island, in the heart of the Sea of Sharks."
 coordinates: [62, 240]
 zoomLevel: 4
-tags: ["city", "state", "nation"]
+tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Western_Isles.md#L1711"]
 relations:
   - { rel: spatial, kind: within, target: "4305" }

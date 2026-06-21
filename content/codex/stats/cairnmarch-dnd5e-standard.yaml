@@ -1,0 +1,43 @@
+id: cairnmarch-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cairnmarch"
+subtitle: "Large construct, unaligned"
+defense:
+  ac: 17
+  acSource: "stacked stone"
+  hp: 178
+  hitDice: "17d10 + 85"
+  speed: { walk: 20 }
+abilities: { str: 22, dex: 9, con: 20, int: 5, wis: 11, cha: 5 }
+skills: { perception: 4 }
+damageImmunities:
+  - "poison, psychic"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Immutable Form"
+    text: "The cairnmarch is immune to any spell or effect that would alter its form."
+  - name: "Magic Resilience"
+    text: "The cairnmarch has advantage on saving throws against spells and other magical effects."
+  - name: "Boundary-Bound"
+    text: "The cairnmarch will not cross the march-line it keeps. A creature on the far side of that line is safe from it; the cairnmarch loses interest in any target that retreats across the boundary and returns to its post."
+  - name: "Re-Stacking"
+    text: "When the cairnmarch is reduced to 0 hit points it collapses into a heap of ordinary stone rather than being destroyed. Over the next 1d2 days the stones draw back together around its titan-bone keystone and it re-forms at full hit points. It is stopped permanently only if the keystone — a splinter of titan-bone in the rubble, which no nonmagical means can break — is carried off the march and past the end of its line. While the keystone remains anywhere along the line, the cairnmarch always re-stacks."
+actions:
+  - name: "Multiattack"
+    text: "The cairnmarch makes two slam attacks."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 5 ft., one target. *Hit:* 19 (3d8 + 6) bludgeoning damage."
+  - name: "Toppling Stones (Recharge 5–6)"
+    text: "The cairnmarch sloughs a mass of its own stone in a 15-foot cone. Each creature in the area makes a DC 18 Dexterity saving throw, taking 22 (4d10) bludgeoning damage and being knocked prone on a failure, or half as much damage and not prone on a success. The shed stone re-stacks onto the cairnmarch at the start of its next turn."

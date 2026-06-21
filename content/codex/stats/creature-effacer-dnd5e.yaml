@@ -1,0 +1,68 @@
+id: creature-effacer-dnd5e
+system: dnd5e
+variant: standard
+label: "The Effacer"
+subtitle: "Huge aberration, neutral evil"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 195
+  hitDice: "17d12 + 85"
+  speed: { walk: 20, fly: 40, hover: true }
+abilities: { str: 12, dex: 16, con: 20, int: 21, wis: 20, cha: 24 }
+saves: { con: 10, int: 10, wis: 10, cha: 12 }
+skills: { perception: 10, insight: 10 }
+damageResistances:
+  - "cold, necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "exhaustion"
+senses: { blindsight: 30, darkvision: 120, passivePerception: 20 }
+languages: ["Deep Speech", "telepathy 120 ft."]
+cr: 14
+traits:
+  - name: "Effacing Presence"
+    text: "At the start of each of its turns, every creature within 30 feet of the Effacer that can sense it must succeed on a DC 20 Charisma saving throw or gain one level of *effacement*. A creature also makes this save the first time on a turn it enters the area or starts its turn there. While a creature has any level of effacement, it has disadvantage on Charisma checks and saving throws and cannot benefit from being frightened, enraged, or otherwise emotionally driven. At 1–2 levels the effect is temporary, fading after a long rest spent outside the Effacer's reach. A creature that reaches 4 levels is *hollowed*: it falls catatonic for 1 minute, then rises with no memory of why it was where it is, no desire to leave, and acts as a *charmed* thrall of the Effacer. Hollowing is permanent, removed only by *greater restoration* cast at a thin place between the planes, or by a *wish*. Effacement levels are removed one per long rest taken outside the Effacer's reach."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Effacer fails a saving throw, it can choose to succeed instead."
+  - name: "Magic Resistance"
+    text: "The Effacer has advantage on saving throws against spells and other magical effects."
+  - name: "Innate Spellcasting"
+    text: |
+      The Effacer's innate spellcasting ability is Charisma (spell save DC 20, +12 to hit with spell attacks). It can innately cast the following spells, requiring no components:
+
+      - At will: *detect thoughts*, *darkness*, *silence*
+      - 3/day each: *fear*, *dominate person*, *hold monster*
+      - 1/day each: *dominate monster*, *feeblemind*
+actions:
+  - name: "Multiattack"
+    text: "The Effacer makes two Effacing Touch attacks. It can replace one of them with Unmaking Word if that action is available."
+  - name: "Effacing Touch"
+    text: "*Melee Spell Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 25 (4d8 + 7) psychic damage, and the target must succeed on a DC 20 Charisma saving throw or gain one level of effacement (see Effacing Presence)."
+  - name: "Unmaking Word (Recharge 5–6)"
+    text: "The Effacer speaks one flat syllable. Each creature of its choice within 30 feet must make a DC 20 Wisdom saving throw, taking 40 (9d8) psychic damage and gaining one level of effacement on a failed save, or half as much damage and no effacement on a success."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Effacer makes a Wisdom (Perception) check."
+  - name: "Drift"
+    text: "The Effacer moves up to its fly speed without provoking opportunity attacks."
+  - name: "Effacing Word (Costs 2 Actions)"
+    text: "One creature within 60 feet that the Effacer can sense must succeed on a DC 20 Wisdom saving throw or gain one level of effacement."
+lairIntro: "On initiative count 20 (losing initiative ties), the Effacer takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Gathering Court"
+    text: "Two emptied shades (use the shadow statblock, immune to effacement) rise from the gray within 30 feet of a creature and act on the Effacer's initiative until the next lair action."
+  - name: "Flattening Quiet"
+    text: "Until the next lair action, all creatures other than the Effacer have disadvantage on saving throws against gaining effacement, as the plane's draining deepens around it."
+  - name: "Unplaced Ground"
+    text: "The Effacer and its thralls ignore difficult terrain and can move through the press of the shadow-dead until the next lair action; other creatures treat every 5 feet of crowd as 10 feet of difficult terrain."
+regionalEffects:
+  - name: "The Long Draining"
+    text: "Within 1 mile of the Effacer's domain, a non-native creature that finishes a long rest must succeed on a DC 15 Charisma saving throw or wake with one fewer point of inspiration, ambition, or felt purpose — mechanically, disadvantage on the first Charisma save it makes that day."
+  - name: "Silence Without Source"
+    text: "Sound carries poorly within 1 mile of the domain; ranged attacks relying on hearing and verbal coordination beyond 30 feet are made at disadvantage. Should the Effacer be broken and the gray that mends it drained back, these effects fade over the course of 1d10 days."

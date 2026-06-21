@@ -1,0 +1,61 @@
+---
+id: "creature-belwether"
+name: "Belwether"
+entityType: creature
+blurb: "A warped lead-ram that caught one broken phrase of Gaea's creation-song and herds flocks — and the herders who follow them — wherever it walks, cliffs included."
+tags: ["creature", "aberration", "gaeic-melodies", "highland", "music"]
+weight: standard
+atmosphere: cursed
+relations:
+  - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "carries one feral fragment of Gaea's creation-melody lodged in it and works it as a herding compulsion — the same earth-song a bard catches, caught instead by a beast and never let go" }
+role: leader
+statblocks:
+  - { id: belwether-dnd5e-standard, system: dnd5e, label: "Standard", cr: 7 }
+review:
+  aiWritten: false
+  action: keep
+---
+A belwether is the lead-ram of a flock that has nothing left to lead, because it has long since walked its own flock off the heights and now goes looking for yours. It began as an ordinary bell-wether, the castrated ram a herder hangs a bell on so the flock will follow its sound. Somewhere in the Gwyndolsong Mountains, in the heights where Gwndolmere the Great is said to have first caught an infamous Gaeic melody out of the living rock, one such ram caught a melody of his own. A single broken phrase of it lodged in him and would not come out, and it remade him around itself, and now the bell is in his throat.
+
+### The phrase it carries
+
+What the belwether holds is a real fragment of the same music a bard reproduces when he reproduces a Gaeic Melody at all — the residue of Gaea's creation-song, the harmonics she left ringing in every living thing of her flesh-lineage when she sang the races into being. A bard catches that echo by ear, imperfectly, and lets it go. The belwether did neither. It caught one phrase whole and kept it, and the keeping warped it from a beast into something else: larger than a ram should be, its skull swollen and its jaw rebuilt around the noise it makes, its eyes set wrong, a thing that is shaped like livestock and is not livestock anymore. The phrase it carries is a herding-phrase, the part of the old song that called things of the flesh-lineage together and moved them as one. In a goddess's mouth that gathered a species into being. In a ruined ram's throat it gathers whatever can hear it into a flock and walks them.
+
+The belwether does not understand the music any more than the bell understood the herder. It only sounds it. But the sound reaches into the same deep resonance that runs through every creature Gaea made, and a sheep, a goat, a highland cow, a herdsman, a traveler — all of them carry that resonance, and all of them answer. They turn toward the belwether. They fall in behind it. They follow the bell in its throat the way a flock has always followed a bell, placidly and without alarm, and they keep following when the ground runs out.
+
+### How it works a flock
+
+Loose on the heights, a belwether is a slow disaster that no one sees coming until the count comes up short. It walks into the range of a grazing flock and sounds its phrase, and the flock leaves off grazing and gathers to it, and the belwether turns and walks, and the flock walks after. It leads them to its own range, or to water it favors, or — often enough that the highland herders have a particular dread of it — straight off a scarp, the whole flock pouring over an edge behind the bell with the same calm they would follow it into a fold. A herder who comes after his missing animals hears the bell and walks toward it himself, because he is flesh of the lineage too, and the resonance does not check a man's papers. Whole cooperative herds on the Durnigan plateau, run across family lines by people who have grazed that height for generations, have lost a season's stock and two or three of their own to a single belwether working a quiet valley, and the survivors cannot always say why they stopped, only that the walking had felt like the most ordinary thing in the world until someone deaf to it knocked them down.
+
+That is the belwether's whole art, and it makes the creature a leader rather than a brute: it does almost no harm with its body. It rams, when cornered, hard enough to break a man and send him off an edge, but the ramming is an afterthought. The danger is the flock it has gathered, which it can drive — a swelling note, and every charmed animal and dazed person in earshot lunges the way the belwether wants — and which it uses as a wall of bodies between itself and anything that means it harm. Kill the herders' own dogs and stock to reach the thing leading them, and you have done the belwether's work for it.
+
+A belwether is not a coronach, though both are highland songs that take the people who hear them, and the difference decides how you fight one. A coronach is a song that has become a creature, a thing of warped air with no animal in it, and it forces the throats it takes to sing it to death and feeds on the singing. A belwether is a beast that carries a song, an animal you can see and corner and kill, and it does not force anyone to sing or harm the ones it gathers — it only walks them, and the walking is what kills, off a cliff or into its range. Silence the coronach's choir to weaken it; with the belwether there is no choir, only the one bell in the one throat, and stopping it is as simple and as hard as getting deaf men close enough to put the ram down.
+
+### Hooks
+
+*The short count.* A Durnigan herding cooperative has come down off the dry-season plateau three families' worth of cattle short and missing a boy who went up after strays and did not come back, and they are blaming each other for the loss across old family lines that the shared grazing was supposed to have healed. None of them did it. A belwether is working the upper valley, and the boy is likely walking behind it still, somewhere, alive until the bell finds an edge — which makes this a rescue with a clock on it, if anyone can reach him before the ram does.
+
+*The bell in the fog.* A traveler crossing a Gwyndolsong pass reports following sheep-bells through the mist toward what he was sure was a shepherd's camp, coming to himself at the lip of a drop with no memory of the last mile and no camp anywhere. He got clear; the next traveler may not. Someone who knows the heights wants the thing found and stopped before the season's pilgrim traffic comes through, and the only safe hunters are the ones who cannot hear.
+
+*The bard who wants the phrase.* A bard has worked out what a belwether actually carries — one whole, unbroken phrase of a Gaeic melody, a thing no living singer has ever held entire — and means to take it down alive and learn the phrase off it before it dies. What a mortal throat would do with the herding-call of the creation-song is a question the bard has not thought through and the people of the heights very much have. They would rather the ram and its phrase went into the ground together, and they will move against anyone who tries to carry that music down to where the crowds are.
+
+<!-- author-notes -->
+GM answers (mysteries-must-have-answers):
+
+WHAT IT IS / NICHE. CR 7, role LEADER, aberration. The batch's mid-tier and its gaeic-melody cross-link to the Wave-5 Batch A pillar cluster (coronach et al.) "in spirit" per the brief: a LESSER, FERAL working of the same earth-song — a beast that caught one fragment and herds by it, where Batch A's creatures are the developed gaeic-music horrors. Built to the statblock: Herding Refrain (the 60-ft mass-charm that compels movement toward it / over edges — the core lever), Driving Bleat (drive the charmed flock), Drive the Flock (turn the gathered herd into attackers — the LEADER payoff; it fights with the flock, not its body), Earth-Song Fragment (deafened, it loses the song — the counter), Ram (the cornered afterthought). Leader not brute: almost no bodily harm; the threat is the gathered flock + the led walk.
+
+WHY HERE / CANON (magic-gaeic-melodies consumed, not restated). Gaeic Melodies (magic-gaeic-melodies.md): the lingering residue of Gaea's Kethic creation-song, ringing in every living thing of her flesh-lineage, caught imperfectly by bards as a learned craft — "a copy of a copy," not an attunement to a living source, operating on the emotional/perceptual register. I used exactly that: the belwether carries ONE phrase of that residue (a herding-call) lodged whole, and works it on the shared resonance every flesh-lineage creature carries (so sheep, cattle, AND people answer). I did NOT restate the Faesong-confusion or the source mechanics — the attunedTo edge carries the link; prose names Gaea / creation-song / flesh-lineage for auto-link. PROSE ORIGIN ANCHOR = the Gwyndolsong Mountains (id 1324, the titanwurm-vertebrae range where, per its file, "Gwndolmere the Great discovered an infamous Gaeic melody") — used as the place the ram caught its phrase. NOT made an edge (the assigned edge is attunedTo the pillar; place tie stays in prose per the brief). Durnigan Highlands (1990: dry-season cattle grazing, cooperative cross-family herding, open plateau easy to lose stock on) supplies the working flock-ecology and hooks 1. No daemon, no daemon-lineage; Gaea is the Earth Mother (canon), the song is residue of a COMPLETED act (no living source channeled), so no worship/daemon gate is touched.
+
+DEDUP / "WHAT IT IS NOT" (in-body, ~one paragraph, woven into the mechanism section, no own header). vs creature-coronach (the nearest neighbor — a highland SONG that became a creature, daemon-shed, forces throats to sing to death and feeds on it; killed by silencing its CHOIR first): the belwether is a BEAST that CARRIES a song, kills by WALKING its gathered flock off edges (not by forced singing), harms the gathered no further, and has no choir — you just get deaf hunters close and put the ram down. Different ontology (animal-with-song vs song-as-creature), different kill mechanic. Also implicitly distinct from the rest of the Batch-A gaeic cluster (lornsward/heartwode/talathere) — none is a herding lead-beast; "lesser and feral" is the axis. No existing ram/bellwether/herd-charmer creature in the corpus (grep clean). Slug + name grep-clean (belwether: 0).
+
+RESOLUTION BEAT = NONE. Killable cleanly (an animal); the wrinkle is "fight it deaf / through its flock-wall," tactical, not a banned beat. NOTE hook 1 carries a rescue-with-a-clock FLAVOR (the boy walking behind it), but the creature's RESOLUTION does not resolve on the rescue-clock beat — the dedicated beat (iii) rescue-clock is spent on the Seepcurd this batch; here it is a hook situation, not the creature's defining resolution. NO residue section (it leaves an ordinary carcass + the freed phrase; one implied clause, no section). Confirmed the batch carries exactly ONE residue section (Scarpfall).
+
+CANON-HYGIENE. No "not undead" disclaimer needed (it is a living, if warped, beast — never dead, so the hygiene clause does not apply and is correctly ABSENT, not recited). No scholar attribution (the bard in hook 3 and the "someone who knows the heights" are unnamed quest-givers).
+
+EDGE (one, outward, verified): cosmology/attunedTo → magic-gaeic-melodies (confirmed entityType magic in compiled.json; attunedTo → magic/cosmology is type-correct). Reverse not authored.
+
+NAME: "Belwether" — deliberately the single-L spelling of "bellwether" (the lead-ram with the bell), marking it as the warped thing rather than the husbandry term; -wether is the literal word for a castrated ram, apt and not a reserved head (-hound/-back/-wade/-wake/-maw/-kin). Distinct head in the batch. grep -rli clean.
+
+STAT MATH (CR7, PB+3): cha18(+4) wis15(+2) con16(+3) str16(+3); HP 110 = 13d10+39, flat 39 = 3·13 ✓, avg 71.5+39=110.5→110 ✓; saves wis +5 (2+3), cha +7 (4+3); perception +5 (2+3), pp 15 = 10+5 ✓; Herding Refrain DC 15 = 8+PB3+CHA4 ✓; Ram +6 = PB3+STR3, push DC 14 = 8+PB3+STR3 ✓. statlint --strict clean.
+
+VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of-three triads, no AI-vocab; ### sentence-case; hooks *italic titles*; quest-givers unnamed. Section order deliberately differs from Scarpfall's (phrase → working → dedup-as-closer-before-hooks; no residue section, no resolution section).

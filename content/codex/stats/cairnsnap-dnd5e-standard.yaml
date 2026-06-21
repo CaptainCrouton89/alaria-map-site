@@ -1,0 +1,30 @@
+id: cairnsnap-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cairnsnap"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 14
+  acSource: "fibrous husk"
+  hp: 45
+  hitDice: "6d10 + 12"
+  speed: { walk: 0 }
+abilities: { str: 17, dex: 8, con: 14, int: 1, wis: 10, cha: 3 }
+skills: { perception: 2 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "prone"
+senses: { tremorsense: 30, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "False Appearance"
+    text: "While the Cairnsnap holds still, it is indistinguishable from a low rich tangle of grave-grass and bracken. A creature that grazes, digs, or steps into its reach without noticing it springs the trap."
+  - name: "Rooted"
+    text: "The Cairnsnap cannot move from the spot it grew. It can pivot and lean but never relocates, and it cannot be knocked prone or shoved."
+actions:
+  - name: "Snap"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) piercing damage, and a Large or smaller target is grappled (escape DC 13) and restrained inside the closed husk."
+  - name: "Crush"
+    text: "A creature the Cairnsnap is grappling takes 10 (2d6 + 3) bludgeoning damage at the start of each of its turns as the husk works tighter."

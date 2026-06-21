@@ -5,7 +5,7 @@ entityType: city
 blurb: "The dominant city-state on the island of Migos—a trading hub perched on the southeastern crag, controlling the island's only sheltered deepwater harbor."
 coordinates: [82, 166]
 zoomLevel: 4
-tags: ["city", "state", "nation"]
+tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Western_Isles.md#L990"]
 relations:
   - { rel: spatial, kind: within, target: "4285" }

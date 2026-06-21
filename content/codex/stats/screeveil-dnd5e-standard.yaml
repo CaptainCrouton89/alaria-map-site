@@ -1,0 +1,32 @@
+id: screeveil-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Screeveil"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 58
+  hitDice: "9d10 + 9"
+  speed: { walk: 10, fly: 60 }
+abilities: { str: 14, dex: 16, con: 13, int: 4, wis: 14, cha: 6 }
+skills: { perception: 4, stealth: 5 }
+damageResistances:
+  - "cold"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Updraft Hang"
+    text: "While the screeveil holds station on a standing updraft and takes no action, it does not need to flap and has advantage on Dexterity (Stealth) checks made to hide against a snowfield or pale cliff. A creature that fails to notice it grants the screeveil the benefit of an unseen attacker on its next Dive."
+  - name: "Cold Torpor"
+    text: "The screeveil is cold-blooded and cannot warm itself. If it has not fed within the last hour or is out of direct sun and lift, its speed is halved and it has disadvantage on attack rolls and on Dexterity (Stealth) checks, and it will not pursue prey under cover. Roughly a minute of climbing in good sun restores it. A creature that breaks line of sight and waits can reliably outlast a torpid screeveil."
+  - name: "Dive"
+    text: "The screeveil can climb to height and make only one Diving Strike before it must spend a round regaining altitude; in cold or shade (see Cold Torpor) regaining height takes far longer."
+actions:
+  - name: "Multiattack"
+    text: "The screeveil makes two talon attacks. It cannot use Multiattack in the same turn it uses Diving Strike."
+  - name: "Talon"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage plus 3 (1d6) cold damage."
+  - name: "Diving Strike"
+    text: "The screeveil drops at least 30 feet onto a target beneath it. *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 19 (4d6 + 3 plus 1d6 cold) damage, and the target must succeed on a DC 13 Dexterity saving throw or be knocked prone. The screeveil lands in an unoccupied space within 5 feet of the target."

@@ -1,0 +1,36 @@
+id: wellwidow-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Wellwidow"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 136
+  hitDice: "16d10 + 48"
+  speed: { walk: 30, burrow: 20 }
+abilities: { str: 19, dex: 15, con: 17, int: 10, wis: 16, cha: 13 }
+saves: { dex: 5, con: 6, wis: 6 }
+skills: { perception: 6, stealth: 5 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 120, tremorsense: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Buried Repose"
+    text: "The wellwidow lies sunk in the wet sand and root-mat below a spring, its bulk submerged and its feeding-arms slack in the silt. While submerged it has advantage on Dexterity (Stealth) checks, and it is indistinguishable from the basin floor until it strikes. It can hold its repose for days without moving, feeding only when prey comes to the water."
+  - name: "The Only Water"
+    text: "The wellwidow has advantage on attack rolls against any creature that is drinking, filling a vessel, or otherwise within 5 feet of the water it guards and not focused on the wellwidow."
+  - name: "Keeps the Spring Sweet"
+    text: "The wellwidow drags its kills to the deep silt to rot where they will not foul the water. The spring it haunts stays clean and safe to every test — which is why the thirsty keep coming."
+actions:
+  - name: "Multiattack"
+    text: "The wellwidow makes two Tendril attacks and one Bite attack."
+  - name: "Tendril"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage. If the target is a creature of Large size or smaller, it is grappled (escape DC 15). The wellwidow has up to four tendrils, each of which can grapple only one target."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target the wellwidow is grappling. *Hit:* 13 (2d8 + 4) piercing damage."
+  - name: "Drowning Coil"
+    text: "The wellwidow drags one creature it is grappling into the water beneath the spring and holds it under. The creature is moved up to 15 feet, becomes restrained, and must hold its breath or begin to drown. The wellwidow can drag and hold one creature this way at a time."

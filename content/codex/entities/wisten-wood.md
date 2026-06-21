@@ -4,7 +4,7 @@ name: "Wisten Wood"
 entityType: town
 blurb: ""
 coordinates: [168, 191]
-zoomLevel: 4
+zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "2484" }
 ---

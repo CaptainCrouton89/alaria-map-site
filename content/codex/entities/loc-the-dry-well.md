@@ -1,0 +1,23 @@
+---
+id: "loc-the-dry-well"
+name: "The Dry Well"
+entityType: poi
+blurb: "A long-dry desert well marked with a dead goddess's signs, where the Unbinding prays and a caved-in Ederhi channel drops toward the buried hall."
+coordinates: [209, 182]
+zoomLevel: 5
+tags: ["poi", "kazul", "jahazai", "cult"]
+relations:
+  - { rel: spatial, kind: within, target: "652" }
+review:
+  aiWritten: false
+  action: keep
+---
+A well in the dunes between Bhutag [[659]] and the Jahazai Cut [[loc-the-jahazai-cut]], dry since before anyone living drew from it, its lip cut with the skull-and-empty-well marks of Asha [[daemon-asha]] — the Golden-Age goddess of dry places, dead these tens of thousands of years, who was prayed to only at wells that had failed, because only an empty shaft was a true mouth of her domain. Her worship is gone. Her marks are still in the stone, and the Unbinding [[faction-the-unbinding]] prays here now. At noon Sahja's [[person-sahja]] people kneel at the lip and speak a recovered form of the old prayer down the shaft — except Asha's rite needed a column of empty air with nothing at the bottom to answer, and this shaft no longer ends in empty air.
+
+It ends in one of the Ederhi's buried water-channels, the stone conduits that carried water across this country when it was still green. This one caved in an age ago, and the collapse that drained the well also opened it: below the dry shaft, someone willing to climb down and crawl can follow the broken channel as it drops, level by choked level, toward the sand-drowned hall where the bound thing kneels [[loc-the-binding-house]]. It is the cult's own road in — past the dig's guarded shaft, past Bhutag's catacombs, a third way to the circle that the Unbinding found first and means to keep. The channel is unshored and half-blocked and drops without warning in places. It is also the quietest way to arrive beneath the colossus, and the cult will be moving along it whether or not anyone follows.
+
+<!-- author-notes -->
+- Coordinate validation (no build run; map dist/shot read files live). Locked at [209, 182], zoomLevel 5, within → 652 (Kazül), matching the id-registry pattern (Bhutag 659, Towers 658, Jahazai 657 all sit within → 652, not within the desert wilderness). map dist from 209,182: Bhutag (659) 12.6 mi SW, Jahazai Desert (657) 9.9 mi SE, Towers of Ederhi (658) 18.3 mi E. map shot --id 659 --zoom 5 --radius 8 confirms [209,182] sits in solid desert interior NE of Bhutag, Kazül side, on land (not water). Sits between Bhutag and the Cut/binding-house cluster (Cut ≈[210,183] ~6 mi E, binding-house ≈[211,183] ~10 mi E) — distinct pin, no collision. ~4.44 mi/pin-unit. Verified live with map shot --id loc-the-dry-well after writing.
+- Edge: one frontmatter relation, spatial/within → 652. NO culture/worships edge despite the religious marks: Asha is DEAD (no live worship to edge), the Unbinding only borrows her rite, and the demon below is never given a worships edge (hard canon fence). Asha cited in prose, never staged.
+- Route 3 of 3 into the climax (design §3 shuffle-test): the caved-in Ederhi water-channel under the well drops toward loc-the-binding-house. Grounded on canon — Ederhi buried channels "carried water across country that is now open sand" (jahazai-desert.md, event-the-glassing.md). The physical affordance (climb-down + crawl, unshored, drops) is written in per the brief.
+- The horror beat (Asha's rite required an EMPTY shaft; this one is not empty now) is the cited-not-staged use of daemon-asha. The cult's full theology + the misreading live in faction-the-unbinding.md; this file gives the place and the route and defers (Wikipedia model). [[loc-the-jahazai-cut]] and [[loc-the-binding-house]] are sibling new entities (locked ids per id-registry) — links resolve in the consolidation build.

@@ -1,0 +1,36 @@
+id: seepcurd-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Seepcurd"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 8
+  hp: 45
+  hitDice: "6d8 + 18"
+  speed: { walk: 10, swim: 20 }
+abilities: { str: 16, dex: 6, con: 16, int: 1, wis: 8, cha: 2 }
+skills: { stealth: 0 }
+damageImmunities:
+  - "acid, cold"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Curdled Stillness"
+    text: "While it lies motionless in a spring, seep, or stock-trough, the seepcurd is indistinguishable from the curdled scum and silt that gather on cold standing water. It can hold this stillness for days, waiting for something to drink."
+  - name: "Amorphous"
+    text: "The seepcurd can move through a gap as narrow as 1 inch wide without squeezing, slipping between the stones of a trough or a spring-mouth."
+  - name: "Drinker's Cold"
+    text: "The water the seepcurd lies in runs unnaturally cold. A creature that drinks from it has disadvantage on its saving throw against the seepcurd's Engulf on that turn, the chill already in its throat."
+actions:
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) bludgeoning damage plus 3 (1d6) acid damage."
+  - name: "Engulf"
+    text: "The seepcurd moves up to its speed onto a Large or smaller creature that is drinking from, prone in, or within 5 feet of its water. The target makes a DC 13 Strength saving throw. On a failure it is engulfed — grappled (escape DC 13), restrained, unable to breathe, and it takes 7 (2d6) acid damage at the start of each of the seepcurd's turns. An engulfed creature can be pulled free by another creature that uses its action and succeeds on a DC 13 Strength check. On a success, the target is pushed 5 feet to the nearest unoccupied space outside the water."

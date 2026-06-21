@@ -1,0 +1,43 @@
+id: scarpfall-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Scarpfall"
+subtitle: "Huge elemental, unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 225
+  hitDice: "18d12 + 108"
+  speed: { walk: 40, burrow: 30 }
+abilities: { str: 24, dex: 8, con: 22, int: 6, wis: 12, cha: 7 }
+saves: { str: 11, con: 10 }
+skills: { athletics: 11, perception: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "unconscious"
+senses: { tremorsense: 60, darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 12
+traits:
+  - name: "Dormant Scree"
+    text: "While it holds still on a slope, the scarpfall is indistinguishable from ordinary scree and talus. The first sign of waking is the ground beginning to walk."
+  - name: "Earth Glide"
+    text: "The scarpfall can burrow through nonmagical earth and stone without disturbing it. While submerged in a slope it has total cover, and it can move under a road or wall and bring it down from beneath."
+  - name: "Siege Monster"
+    text: "The scarpfall deals double damage to objects and structures. A pass, a switchback, a garrison wall — it unmakes them as readily as it crushes a body, and that is why it closes routes rather than merely killing on them."
+  - name: "Avalanche Charge"
+    text: "If the scarpfall moves at least 20 feet straight toward a target and then hits it with a Slam on the same turn, the target takes an extra 11 (2d10) bludgeoning damage and must succeed on a DC 19 Strength saving throw or be knocked prone and pushed 10 feet down-slope."
+actions:
+  - name: "Multiattack"
+    text: "The scarpfall makes two Slam attacks."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 18 (2d10 + 7) bludgeoning damage."
+  - name: "Rockslide (Recharge 5–6)"
+    text: "The scarpfall sheds its mass down the slope as a moving wall of scree and boulder, filling a line 60 feet long and 30 feet wide. Each creature in that area makes a DC 19 Dexterity saving throw, taking 35 (10d6) bludgeoning damage and being buried (restrained, and the only exit is up, escape DC 15) on a failure, or half as much damage and not buried on a success. The shed rock becomes difficult terrain and, across a path or pass, blocks it until cleared."

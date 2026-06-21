@@ -5,7 +5,7 @@ entityType: city
 blurb: "A fortified city-state occupying a strategic island at the mouth of Phyndarr Sound—the self-proclaimed 'Gatekeepers of the North.' Tollgate charges tolls on ships passing between…"
 coordinates: [40, 220]
 zoomLevel: 4
-tags: ["city", "state", "nation"]
+tags: ["citystate", "city", "state", "nation"]
 sources:
   - "atlas_of_alaria/western_isles/Tollgate.md"
 review:

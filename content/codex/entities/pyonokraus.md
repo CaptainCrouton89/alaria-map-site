@@ -4,7 +4,7 @@ name: "Pyonokraus"
 entityType: city
 blurb: "A city-state built into the skull of a dead titan."
 coordinates: [73, 330]
-zoomLevel: 4
+zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L871"]
 relations:
   - { rel: spatial, kind: within, target: "4450" }

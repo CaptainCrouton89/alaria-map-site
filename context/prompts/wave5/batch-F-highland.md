@@ -1,0 +1,15 @@
+# Wave-5 Batch F — HIGHLAND + cross-biome fill (5 packages)
+
+FIRST read your shared base in full: `context/prompts/writer-common-W5.md`. Then author these 5. Not one pillar cluster — vary structure; cross-reference each other + existing highland fauna (grep `highland`/`jotunhills`/`durnigan`) into a food web.
+
+## Sites (verified place ids) + edges
+≥1 outward edge each. Default `culture/originatedIn -> <place-id>`. The Belwether uses `cosmology/attunedTo -> magic-gaeic-melodies`. Place ids: `1265` Jotunhills (rolling highlands, frost-giant predator ecology), `1990` Durnigan Highlands (broad upland grassland/rock outcrops, cattle grazing), and prose hook `gwyndolsong-mountains` (where Gwndolmere the Great discovered an infamous Gaeic melody — use as the Belwether's origin/prose anchor; edge via attunedTo the pillar, place tie in prose).
+
+## YOUR 5 (slug · CR · role · niche · concept)
+1. **the Scarpfall** · `creature-scarpfall` · CR12 · brute · wild-elemental · Jotunhills `1265` (originatedIn). The batch anchor: a rockslide-elemental that wakes on the high scarps and comes down as a living avalanche of scree and boulder — a brute that closes a pass and reshapes the slope. Full depth. Dedup vs any existing earth/stone elemental neighbor.
+2. **the Belwether** · `creature-belwether` · CR7 · leader · aberration · `attunedTo magic-gaeic-melodies` (prose origin: the Gwyndolsong Mountains, the infamous Gaeic melody). A lead-beast (a warped bellwether ram) that caught and carries one fragment of Gaea's old melody; it herds whole flocks AND the herders by the tune, leading them off cliffs or to its range. Leader. Cross-link the gaeic-cluster (batch A) in spirit — it works the same earth-song, lesser and feral. Mid-to-full.
+3. **the Seepcurd** · `creature-seepcurd` · CR2 · lurker · ooze · Durnigan Highlands `1990` (originatedIn). A cold upland-spring ooze that lurks curdled in a seep or cattle-trough and engulfs what drinks; a lurker. Minor weight. Ecology: drowns/digests grazing stock, why herders fear certain springs.
+4. **the Shardscout** · `creature-shardscout` · CR1 · skirmisher · symbiont · Durnigan Highlands `1990`. A small grown-stone homunculus that lives in symbiosis with cairn-builders and outcrops — it skitters ahead of a herd or party as an unbidden scout, warning of the Scarpfall and the Seepcurd. Footnote-to-minor, NO residue section. (Symbiont, not construct — it is grown/born, semi-wild.)
+5. **the Tumulkeen** · `creature-tumulkeen` · CR1 · controller · bound-haunt · Durnigan Highlands `1990` (originatedIn) or the Gwyndolsong barrows. A small barrow-haunt bound to an upland tumulus that keens to misdirect — turning a known path so travelers circle back to the grave. Controls by misdirection at low tier. State "not-undead" hygiene once if used.
+
+## Spread check: CR 1/1/2/7/12 (≥1 ≤1; this batch's ≥8 anchor is the Scarpfall CR12 ✓; ≥3 bands). Roles brute·leader·lurker·skirmisher·controller (≤2 any). Residue section ≤1, never on Shardscout. Beats each ≤1.

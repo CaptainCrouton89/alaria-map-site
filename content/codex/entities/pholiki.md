@@ -2,9 +2,10 @@
 id: "593"
 name: "Pholiki"
 entityType: city
+tags: ["citystate"]
 blurb: "Easternmost city-state, closest to Erasnus."
 coordinates: [272, 134]
-zoomLevel: 5
+zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L1225"]
 relations:
   - { rel: spatial, kind: within, target: "591" }

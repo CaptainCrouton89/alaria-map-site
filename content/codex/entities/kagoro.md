@@ -2,6 +2,7 @@
 id: "1927"
 name: "Kagoro"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [326, 477]
 zoomLevel: 4

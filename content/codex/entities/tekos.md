@@ -2,6 +2,7 @@
 id: "3231"
 name: "Tekos"
 entityType: city
+tags: ["citystate"]
 blurb: "The southern city-state, built on the shores of Lake Teklan where the mountains give way to Mythlias jungle."
 coordinates: [372, 361]
 zoomLevel: 4

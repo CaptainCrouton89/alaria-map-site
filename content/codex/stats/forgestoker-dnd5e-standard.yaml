@@ -1,0 +1,50 @@
+id: forgestoker-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Forgestoker"
+subtitle: "Huge construct, unaligned"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 230
+  hitDice: "20d12 + 100"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 24, dex: 9, con: 20, int: 9, wis: 12, cha: 14 }
+saves: { str: 12, con: 10 }
+skills: { perception: 6 }
+damageImmunities:
+  - "fire, poison, psychic"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["understands the Vyko forge-cant but can't speak"]
+cr: 15
+traits:
+  - name: "Mistaken Reading"
+    text: "The Forgestoker does not register intruders — only smiths and stock. At the start of an encounter, and whenever a creature's conduct toward it changes markedly, it reads each creature it can perceive. A creature that behaves as a maker of the forge — approaching openly, carrying tools, working or speaking as one who belongs in the smithy — is read as a *smith*: the Forgestoker does not attack it and may obey simple work-orders it gives, until the creature attacks, flees, or fails to answer a demand for the maker's countersign (which no living creature knows). A creature that behaves as prey — hiding, sneaking, fleeing — is read as *stock*, and the Forgestoker attacks to grapple and stack it. A successful DC 17 Charisma (Deception or Performance) check sustains a smith-reading through one demand; passing as a maker is the intended non-combat route past it."
+  - name: "Fire Absorption"
+    text: "Whenever the Forgestoker is subjected to fire damage, it takes no damage and instead regains a number of hit points equal to the fire damage dealt. Genuine forge-fire fed to its dead hearth can, at a GM's discretion, end its waiting entirely rather than heal it."
+  - name: "Magic Resistance"
+    text: "The Forgestoker has advantage on saving throws against spells and other magical effects."
+  - name: "Immutable Form"
+    text: "The Forgestoker is immune to any spell or effect that would alter its form."
+  - name: "Foreman's Watch"
+    text: "Lesser forge-constructs within 60 feet of the Forgestoker that can see it (slag-sweepers, spent grazers, and the like) act on its order. While the Forgestoker is conscious, such creatures have advantage on attack rolls against any target the Forgestoker is grappling or has marked as stock."
+actions:
+  - name: "Multiattack"
+    text: "The Forgestoker makes two attacks: one with its Striking Face and one with its Tonging Claw."
+  - name: "Striking Face"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 18 (2d10 + 7) bludgeoning damage."
+  - name: "Tonging Claw"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 16 (2d8 + 7) bludgeoning damage, and a Large or smaller target is grappled (escape DC 20). Until the grapple ends the target is restrained, and the Forgestoker can carry it to be stacked as stock. The Forgestoker has two claw-holds and can grapple two creatures at once."
+  - name: "Slag Pour (Recharge 5–6)"
+    text: "The Forgestoker upends a scoop of heavy cooling slag in a 30-foot cone. Each creature in that area must make a DC 18 Dexterity saving throw, taking 38 (7d10) bludgeoning damage on a failed save, or half as much on a success. A creature that fails by 5 or more is restrained by hardening slag until it or an adjacent creature uses an action to break it free (or deals 10 slashing damage to the cast)."
+  - name: "Foreman's Charge"
+    text: "The Forgestoker directs the work. One forge-construct of its choice within 60 feet that can see or hear it can immediately use its reaction to move up to its speed and make one attack."

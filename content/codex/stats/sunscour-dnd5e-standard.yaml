@@ -1,0 +1,67 @@
+id: sunscour-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Sunscour"
+subtitle: "Huge elemental, unaligned"
+defense:
+  ac: 18
+  acSource: "deflection (the heat-haze turns the blow)"
+  hp: 276
+  hitDice: "24d12 + 120"
+  speed: { walk: 40, fly: 90, hover: true }
+abilities: { str: 22, dex: 16, con: 21, int: 12, wis: 18, cha: 20 }
+saves: { dex: 8, con: 10, wis: 9, cha: 10 }
+skills: { perception: 9 }
+damageImmunities:
+  - "fire"
+  - "poison"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "blinded"
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 19 }
+languages: ["understands Ignan but can't speak"]
+cr: 15
+traits:
+  - name: "Storm Body"
+    text: "Sunscour is a churning column of driven sand and live heat, not flesh. It can move through a space as narrow as a hand's width without squeezing, and any creature that starts its turn within 10 feet of the column takes 7 (2d6) fire damage from the searing air. A creature that touches it or hits it with a melee attack while within 5 feet takes 4 (1d8) fire damage."
+  - name: "Blinding Haze"
+    text: "The driven grit and the glare off it heavily obscure everything within 10 feet of Sunscour and lightly obscure the air for 30 feet beyond. Sunscour ignores this obscurement entirely."
+  - name: "Custodian of the Waste"
+    text: "Sunscour does not pursue to the kill the way a predator does — it drives, buries, and keeps. When a creature it has reduced to 0 hit points or a wrecked vehicle lies on open sand, Sunscour can spend its action on a later turn to draw it down into the deep dune, where it is preserved dry and intact until dug out (see Regional Effects)."
+actions:
+  - name: "Multiattack"
+    text: "Sunscour makes two Sand-Fist attacks."
+  - name: "Sand-Fist"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 15 (2d8 + 6) bludgeoning damage plus 7 (2d6) fire damage. If the target is Large or smaller, it must succeed on a DC 18 Strength saving throw or be knocked prone and pushed 10 feet."
+  - name: "Searing Squall (Recharge 5–6)"
+    text: "Sunscour throws its banked heat forward in a 60-foot cone. Each creature in that area must make a DC 18 Dexterity saving throw, taking 35 (10d6) fire damage on a failed save, or half as much on a success. A creature that fails is blinded by the glare and grit until the end of its next turn."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Sunscour makes a Wisdom (Perception) check."
+  - name: "Drifting Step"
+    text: "Sunscour moves up to its fly speed without provoking opportunity attacks."
+  - name: "Blinding Glare (Costs 2 Actions)"
+    text: "Sunscour flares. One creature it can see within 60 feet must succeed on a DC 18 Constitution saving throw or be blinded until the end of its next turn."
+lairIntro: "On initiative count 20 (losing initiative ties), Sunscour takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Whiteout"
+    text: "A wall of driven sand rises across the field. A line of the GM's choice within the lair becomes heavily obscured and counts as difficult terrain until the next initiative count 20."
+  - name: "Swallowing Sand"
+    text: "The dune softens beneath a point Sunscour can see within 120 feet. Each creature within 10 feet of that point must succeed on a DC 16 Strength saving throw or sink to the waist, becoming restrained until it or an ally spends an action to dig it free."
+  - name: "Effacing Wind"
+    text: "Tracks, markers, and the firm gravel of the crossing within the lair are scoured away; until the next initiative count 20, creatures relying on a trail or landmark to navigate the lair have disadvantage on the check."
+regionalEffects:
+  - name: "The Held Road"
+    text: "While Sunscour haunts a waste, the firm crossings through it are choked with standing haze and driven sand; overland travel through the region takes twice the normal time and a caravan that pushes through loses its bearings without a guide who knows the dunes blind."
+  - name: "The Kept Dunes"
+    text: "Things Sunscour has buried lie preserved bone-dry in the deep lee of the dunes it tends — water-skins still stoppered, strongboxes, bodies whole — findable by anyone who can read where the storm returns. Should Sunscour be destroyed, the haze lifts and the crossings clear over the course of 1d10 days, but what it buried stays buried until dug out."

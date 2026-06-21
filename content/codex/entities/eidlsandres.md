@@ -4,8 +4,8 @@ name: "Eidlsandres"
 entityType: city
 blurb: "Eidlsandres doesn't exist."
 coordinates: [252, 232]
-zoomLevel: 5
-tags: ["city", "state", "nation"]
+zoomLevel: 4
+tags: ["citystate", "city", "state", "nation"]
 aliases: ["Eidlesandres"]
 sources: ["all_sections_formatted/Clueanda.md#L691"]
 relations:

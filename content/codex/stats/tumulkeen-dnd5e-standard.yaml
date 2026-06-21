@@ -1,0 +1,33 @@
+id: tumulkeen-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Tumulkeen"
+subtitle: "Small elemental (bound-haunt), unaligned"
+defense:
+  ac: 13
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 0, fly: 30, hover: true }
+abilities: { str: 6, dex: 14, con: 12, int: 10, wis: 14, cha: 16 }
+saves: { wis: 4, cha: 5 }
+skills: { perception: 4, stealth: 4 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Bound to the Barrow"
+    text: "The tumulkeen can't move more than 120 feet from its tumulus. Reduced to 0 hit points, its keen falls silent and its form comes apart — but unless the tumulus itself is opened and quieted, it re-gathers over the next day and keens again. Putting it down is not the same as laying it to rest."
+  - name: "Unquiet Remnant"
+    text: "The tumulkeen reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that raise or lay the dead simply fail. No corpse rises here; the keen is the barrow's grief gone feral, not a person refusing to leave."
+actions:
+  - name: "Keening Misdirection (Recharge 5–6)"
+    text: "The tumulkeen lifts a wandering keen over the height. Each creature within 60 feet that can hear it must succeed on a DC 13 Wisdom saving throw or become turned around for 1 minute: it cannot tell which way it is facing, treats the direction it believes is forward as a random direction, and unknowingly bends its course back toward the tumulus. A turned-around creature repeats the save at the end of each of its turns, ending the effect on a success."
+  - name: "Grave-Cold Touch"
+    text: "*Melee Spell Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (2d6) cold damage as the chill of the barrow closes on it."

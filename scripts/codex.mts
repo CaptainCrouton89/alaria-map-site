@@ -10,9 +10,13 @@ import { execFileSync } from 'child_process';
 import sharp from 'sharp';
 import matter from 'gray-matter';
 import { MENTION_SCAN_SKIP_NAMES } from './mention-scan-skipnames.mts';
+import { validateStatblocks, wrapStatblockYaml } from './statblock-validate.mts';
+import type { StatFinding } from './statblock-validate.mts';
+import type { Statblock } from '../src/types/codex';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const ENTITIES = path.join(REPO, 'content/codex/entities');
+const STATS = path.join(REPO, 'content/codex/stats');
 const TILES = 'https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/tiles';
 const TILE = 256;
 const CACHE = '/tmp/alaria-tiles';
@@ -127,6 +131,7 @@ Leaves
   status   corpus-wide counts (review coverage, containment, weights) | use to gauge overall progress
   list     filtered, paginated entity list                            | use to pull a worklist (e.g. unclaimed in a region)
   lint     graph-validity checks: dangling targets, capitalOf non-polity, both-ends-authored, orphans | exits 1 on errors
+  statlint statblock arithmetic over content/codex/stats/*.yaml: saves/skills/HP/passive/CR drift | warn-only (exit 0); --strict gates (exit 1 on any warning)
 `;
 
 // ===================================================================== HANDLERS
@@ -1024,6 +1029,49 @@ Output (JSON)
   process.exit(errors > 0 ? 1 : 0);
 }
 
+function reportStatlint() {
+  if (wantHelp) help(`
+codex report statlint — statblock arithmetic checks over content/codex/stats/*.yaml. Read-only.
+Default: WARN-only, exit 0 always (never gates the build path). Pass --strict to gate CI.
+
+Checks (all warn — catch authored arithmetic drift)
+  saves        each save bonus must equal the ability mod, or mod+PB (proficient)
+  skills       each skill bonus must equal mod, mod+PB (proficient), or mod+2·PB (expertise)
+  passive      passivePerception must equal 10 + (skills.perception ?? wisMod)
+  hp           hp must be within 1 of the hit-dice average N·((die+1)/2)+flat
+  hitDice      flat ≈ conMod·N — advisory secondary note (the SRD average-HP convention)
+  legendary    legendaryCount must be set when legendary actions are present
+  cr           cr must normalize to a known CR→XP table row (write 0.125 for 1/8, etc.)
+
+Flags
+  --strict     exit 1 when warnings > 0 (for the writer-effort CI). Default invocation stays exit 0.
+
+Output (JSON)
+  { ok, warnings: N, strict, findings: [{ blockId, field, severity, message }] }
+  ok is false only under --strict with warnings > 0.
+`);
+  const blocks: Statblock[] = [];
+  if (fs.existsSync(STATS)) {
+    for (const file of fs.readdirSync(STATS)) {
+      if (!file.endsWith('.yaml')) continue;
+      const fileText = fs.readFileSync(path.join(STATS, file), 'utf8');
+      blocks.push(matter(wrapStatblockYaml(fileText)).data as unknown as Statblock);
+    }
+  }
+  const strict = has('strict');
+  // `validateStatblocks` is crash-proof, but belt-and-suspenders: a validator throw must NEVER
+  // exit 1 by surprise — degrade it to a single warning (which --strict then gates on, by design).
+  let findings: StatFinding[];
+  try {
+    findings = validateStatblocks(blocks);
+  } catch (e) {
+    findings = [{ blockId: '(validator)', field: '(validation)', severity: 'warn', message: `statblock validation crashed: ${e instanceof Error ? e.message : String(e)}` }];
+  }
+  const failed = strict && findings.length > 0;
+  emit({ ok: !failed, warnings: findings.length, strict, findings });
+  process.exit(failed ? 1 : 0);
+}
+
 // ===================================================================== DISPATCH
 const route = cmd.join(' ');
 (async () => {
@@ -1044,6 +1092,7 @@ const route = cmd.join(' ');
     case 'report status': return reportStatus();
     case 'report list': return reportList();
     case 'report lint': return reportLint();
+    case 'report statlint': return reportStatlint();
     case 'build': return build();
     default: fail('unknown_command', `no such command: ${route}`, { received: route, next: 'Run `codex -h` for the command tree.' });
   }

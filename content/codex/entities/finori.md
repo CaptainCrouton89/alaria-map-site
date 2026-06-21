@@ -2,6 +2,7 @@
 id: "1973"
 name: "Finori"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [335, 518]
 zoomLevel: 4

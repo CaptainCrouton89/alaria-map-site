@@ -4,7 +4,7 @@ name: "Glik"
 entityType: city
 blurb: ""
 coordinates: [510, 261]
-zoomLevel: 4
+zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "71" }
 ---

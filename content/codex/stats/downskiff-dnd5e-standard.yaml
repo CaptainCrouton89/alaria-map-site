@@ -1,0 +1,25 @@
+id: downskiff-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Downskiff"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 13
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 0, fly: 60, hover: true }
+abilities: { str: 6, dex: 16, con: 12, int: 3, wis: 14, cha: 7 }
+skills: { perception: 4, stealth: 5 }
+damageResistances:
+  - "psychic"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Astral Drift"
+    text: "The downskiff weighs almost nothing. It rises and falls on thermals and astral eddies without effort, hovers without beating anything, and while it holds still among drifting seed-fluff or chaff it has advantage on Dexterity (Stealth) checks to go unseen."
+  - name: "Fair-Weather Sign"
+    text: "Downskiffs come down to the plains only ahead of a stretch of settled, rising air. A drift of them low over the grass is a reliable sign of a clear day or two; their sudden absence from a sky that had them means the air is about to turn, or that something below has driven them off."
+actions:
+  - name: "Static Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) lightning damage as a thread of stored astral charge earths through the target. The downskiff then drifts up to 30 feet away without provoking opportunity attacks."

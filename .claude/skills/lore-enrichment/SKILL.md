@@ -5,7 +5,7 @@ description: Enrich an Alaria codex page with specific, reciprocally-linked lore
 
 # Lore enrichment — the page-topic checklist method
 
-Lore is just nouns with connectivity. A page feels alive when it names *specific* people, wars, items, and places — and when those names point back. Add detail because it makes the page better and opens a live hook (a dispute, a contested resource, an actionable grievance), never to fill a quota. The method has two halves: **walk the checklist** to find specific lore worth adding, then **reciprocate** every reference so the graph stays two-way.
+Lore is just nouns with connectivity. A page feels alive when it names *specific* people, wars, items, and places — and when those names point back. The codex is the substrate adventures are built on, so connectivity is gameability: add detail because it makes the page more runnable and opens a live hook (a dispute, a contested resource, an actionable grievance), never to fill a quota. The method has two halves: **walk the checklist** to find specific lore worth adding, then **reciprocate** every reference so the graph stays two-way.
 
 ## Half 1 — Walk the topic checklist
 
@@ -34,7 +34,7 @@ Author edges **one direction only** — the build computes the back-edge automat
 ## Prereqs — read these, don't restate them
 - Edge families/kinds + one-direction discipline: `.claude/rules/entity-relations.md`
 - Creating a new entity (id rules, frontmatter, body): `.claude/rules/entity-files.md`; sentinel blocks: `content/codex/entities/CLAUDE.md`
-- Style (voice, banned vocab, burstiness): `docs/worldbuilding/lore-style-guide.md`
+- Purpose and style (gameable substance, voice, banned vocab, burstiness): `docs/worldbuilding/lore-style-guide.md`
 - Locked magic canon (closed four-source roster): `docs/worldbuilding/world-systems-invariants.md`
 - Build + lint + never-run-two-builds: `.claude/rules/codex-cli.md` and root `CLAUDE.md`
 - Scholar attribution (approval-gated blockquotes): `.claude/rules/scholar-attribution.md`

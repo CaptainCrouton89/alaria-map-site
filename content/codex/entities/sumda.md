@@ -2,6 +2,7 @@
 id: "1948"
 name: "Sumda"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [304, 508]
 zoomLevel: 4

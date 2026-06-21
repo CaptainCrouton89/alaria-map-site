@@ -1,0 +1,46 @@
+id: creature-graywrit-dnd5e
+system: dnd5e
+variant: standard
+label: "The Graywrit"
+subtitle: "Medium aberration, lawful evil"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 127
+  hitDice: "17d8 + 51"
+  speed: { walk: 30, fly: 30, hover: true }
+abilities: { str: 10, dex: 16, con: 16, int: 19, wis: 18, cha: 20 }
+saves: { int: 8, wis: 8, cha: 9 }
+skills: { perception: 8, insight: 8, history: 8 }
+damageResistances:
+  - "cold, necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "exhaustion"
+senses: { truesight: 30, darkvision: 120, passivePerception: 18 }
+languages: ["Common", "Deep Speech", "telepathy 60 ft."]
+cr: 9
+traits:
+  - name: "The Filed Names"
+    text: "The Graywrit holds the true names of every creature it has filed. A creature whose name is filed cannot be restored to life, contacted by *speak with dead* or similar magic, or located by *scrying* or *divination*, and its name fails when spoken aloud for any magical purpose. When the Graywrit drops to 0 hit points, every filed name is released at once: each affected creature still remembered by name completes its passage and may thereafter be raised normally; the rest end quietly. A *wish* or a *true resurrection* targeting one specific filed name can force that single name's release while the Graywrit lives."
+  - name: "Incorporeal Movement"
+    text: "The Graywrit can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+  - name: "Innate Spellcasting"
+    text: |
+      The Graywrit's innate spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). It can innately cast the following spells, requiring no components:
+
+      - At will: *detect thoughts*, *darkness*
+      - 3/day each: *hold person*, *bestow curse*
+      - 1/day each: *compulsion*, *dominate person*
+actions:
+  - name: "Multiattack"
+    text: "The Graywrit makes two Cold Rake attacks, or one Cold Rake and one use of Speak the Filed Name if that action is available."
+  - name: "Cold Rake"
+    text: "*Melee Spell Attack:* +9 to hit, reach 5 ft., one target. *Hit:* 16 (3d8 + 3) necrotic damage, and the target's hit point maximum is reduced by an amount equal to the necrotic damage taken until it finishes a long rest."
+  - name: "Speak the Filed Name (Recharge 5–6)"
+    text: "The Graywrit speaks a name out of its file. One creature it can see within 60 feet must succeed on a DC 17 Charisma saving throw or be *paralyzed* until the end of its next turn as it hears, unbidden, the unsayable name of someone it has lost. A creature whose own name the Graywrit has filed makes this save with disadvantage."
+reactions:
+  - name: "Withhold"
+    text: "When a creature within 30 feet casts a spell that would restore hit points to, raise, or contact a dead creature, the Graywrit can attempt to file the target name: the caster must succeed on a DC 17 Charisma saving throw or the spell fails and is wasted."

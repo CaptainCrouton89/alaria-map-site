@@ -1037,3 +1037,230 @@
     animation: none;
   }
 }
+
+/* ── Reader system toggle (active segment) ─────────────────────────────────
+   The Neutral · D&D 5e control in CodexChrome reuses the nav-pill chrome; the
+   selected segment gets the gold treatment. */
+.statblock-systemtoggle__on {
+  background: color-mix(in srgb, var(--gold) 18%, var(--parchment-light));
+  box-shadow: inset 0 0 0 1px var(--gold-muted);
+}
+
+/* ── Neutral role chip — the always-present descriptor ─────────────────────
+   A small heraldic pill atop the reading column naming the monster's combat
+   role (e.g. "Skirmisher"). Visible in every system. */
+.role-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1.4rem;
+  padding: 0.3rem 0.8rem 0.3rem 0.65rem;
+  border: 1px solid var(--gold-muted);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--gold) 8%, var(--parchment-light));
+  box-shadow: inset 0 1px 0 rgba(232, 224, 208, 0.06);
+}
+.role-chip__dot {
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  transform: rotate(45deg);
+  flex: none;
+}
+.role-chip__eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.58rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-muted);
+}
+.role-chip__label {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+/* ── Monster statblock card — authentic 5e block, Alaria-skinned ───────────
+   Rendered by <Statblock> behind the reader's system toggle (off by default).
+   Warm two-tone parchment, oxblood/gold tapered rules, serif body. */
+.statblock {
+  margin-top: 2.5rem;
+  max-width: 36rem;
+  --stat-accent: #9b2f1e; /* oxblood — the classic 5e block red */
+  --stat-accent-soft: #c0492f;
+}
+
+.statblock-variants {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-bottom: 0.65rem;
+  padding: 0.22rem;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--parchment-light);
+}
+.statblock-variant {
+  padding: 0.28rem 0.75rem;
+  border-radius: 4px;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+.statblock-variant:hover { color: var(--ink); }
+.statblock-variant--on {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--gold) 16%, var(--parchment-light));
+  box-shadow: inset 0 0 0 1px var(--gold-muted);
+}
+
+.statblock-card {
+  position: relative;
+  font-family: var(--font-serif), Georgia, 'Times New Roman', serif;
+  color: var(--ink);
+  background:
+    linear-gradient(180deg, rgba(201, 162, 39, 0.05), transparent 140px),
+    var(--parchment-light);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--stat-accent);
+  border-radius: 4px;
+  padding: 1.05rem 1.25rem 1.3rem;
+  box-shadow:
+    0 18px 42px -28px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(232, 224, 208, 0.05);
+}
+
+.statblock-system {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.95rem;
+  font-family: var(--font-display);
+  font-size: 0.58rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-muted);
+}
+
+.statblock-head { margin: 0 0 0.35rem; padding-right: 4rem; }
+.statblock-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.12;
+  color: var(--gold);
+}
+.statblock-subtitle {
+  margin: 0.12rem 0 0;
+  font-style: italic;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+/* The iconic tapered divider — full-thickness band pointed at both ends. */
+.statblock-divider {
+  height: 5px;
+  margin: 0.6rem 0;
+  background: var(--stat-accent);
+  clip-path: polygon(
+    0 50%,
+    7px 0,
+    calc(100% - 7px) 0,
+    100% 50%,
+    calc(100% - 7px) 100%,
+    7px 100%
+  );
+}
+
+.statblock-meta {
+  margin: 0.12rem 0;
+  font-size: 0.96rem;
+  line-height: 1.42;
+  color: var(--ink);
+  text-indent: -1em;
+  padding-left: 1em; /* hanging indent for wrapped meta lines */
+}
+.statblock-meta__label {
+  font-weight: 700;
+  color: var(--stat-accent-soft);
+}
+.statblock-defense .statblock-meta { font-size: 1rem; }
+
+.statblock-abilities {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.3rem;
+  margin: 0.15rem 0;
+  text-align: center;
+}
+.statblock-ability {
+  padding: 0.4rem 0.1rem;
+  border-radius: 3px;
+  background: rgba(201, 162, 39, 0.05);
+  border: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
+}
+.statblock-ability__name {
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--stat-accent-soft);
+}
+.statblock-ability__score {
+  margin-top: 0.12rem;
+  font-size: 1.02rem;
+  color: var(--ink);
+}
+.statblock-ability__mod { font-size: 0.88rem; color: var(--ink-muted); }
+
+.statblock-section { margin-top: 0.55rem; }
+.statblock-section__head {
+  margin: 0.7rem 0 0.45rem;
+  padding-bottom: 0.14rem;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--stat-accent-soft);
+  border-bottom: 1px solid var(--stat-accent);
+}
+.statblock-section__intro {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.statblock-entry { margin: 0 0 0.5rem; font-size: 0.97rem; line-height: 1.5; }
+.statblock-entry p { margin: 0 0 0.35rem; }
+.statblock-entry p:last-child { margin-bottom: 0; }
+.statblock-entry strong { color: var(--ink); font-weight: 700; }
+.statblock-entry em { font-style: italic; color: color-mix(in srgb, var(--ink) 90%, var(--gold)); }
+.statblock-entry a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-decoration-color: var(--gold-muted);
+  text-underline-offset: 2px;
+}
+.statblock-entry a:hover { color: #f3dd8a; }
+
+.statblock-alsousedby {
+  margin: 0.95rem 0 0;
+  padding-top: 0.55rem;
+  border-top: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+.statblock-alsousedby a {
+  color: var(--gold);
+  font-style: normal;
+  text-decoration: underline;
+  text-decoration-color: var(--gold-muted);
+  text-underline-offset: 2px;
+}
+.statblock-alsousedby a:hover { color: #f3dd8a; }

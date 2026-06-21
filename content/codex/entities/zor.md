@@ -5,7 +5,7 @@ entityType: city
 blurb: "Zor is the only permanent settlement in the Eyendra forest—a city-state of roughly 15,000 souls perched on the western shore of Moornik Bay, facing outward…"
 coordinates: [140, 553]
 zoomLevel: 4
-tags: ["city", "state", "nation", "wycendeula", "eyendra"]
+tags: ["citystate", "city", "state", "nation", "wycendeula", "eyendra"]
 sources: ["all_sections_formatted/Upoceax.md#L5867"]
 relations:
   - { rel: spatial, kind: within, target: "3902" }

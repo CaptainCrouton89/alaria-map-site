@@ -2,6 +2,7 @@
 id: "1957"
 name: "Magayi"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [329, 504]
 zoomLevel: 4

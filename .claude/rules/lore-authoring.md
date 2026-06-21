@@ -7,7 +7,7 @@ paths:
 
 Before authoring or editing ANY entity file, read both:
 
-1. `docs/worldbuilding/lore-style-guide.md` — how to write (voice, structure, process, originality)
+1. `docs/worldbuilding/lore-style-guide.md` — how to write gameable campaign material (purpose, voice, structure, process, originality)
 2. `docs/worldbuilding/world-systems-invariants.md` — what is canon (cosmology, locked invariants)
 
 This is not optional. These documents are the authoritative authoring standard.

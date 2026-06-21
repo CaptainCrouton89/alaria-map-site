@@ -1,0 +1,33 @@
+id: hailcourser-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Hailcourser"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 136
+  hitDice: "16d10 + 48"
+  speed: { walk: 20, fly: 50, hover: true }
+abilities: { str: 19, dex: 12, con: 16, int: 6, wis: 15, cha: 7 }
+saves: { str: 7, con: 6 }
+skills: { perception: 5 }
+damageResistances:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+senses: { blindsight: 120, darkvision: 30, passivePerception: 15 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Drawn to the Loud"
+    text: "The Hailcourser has no eyes for a quiet mind. Its blindsight pinpoints only a creature that is a beacon — one that has cast a spell, used telepathy or psy magic, prayed to a daemon, or otherwise broadcast across the current since the start of the courser's last turn. Such a creature is located automatically within 120 feet. A creature that has not broadcast is unseen by the courser, which has no other sense that finds it; deliberately going quiet (casting nothing, praying nothing, speaking on no current) for a full round drops a creature off the courser's perception entirely."
+  - name: "Beacon Frenzy"
+    text: "When a creature the Hailcourser can sense casts a spell of 1st level or higher, prays, or uses a psy ability within 120 feet, the courser can use its reaction to move up to its speed toward that creature."
+actions:
+  - name: "Multiattack"
+    text: "The Hailcourser makes one Gore attack and one Slam attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 22 (4d8 + 4) piercing damage. If the target is a beacon (it has broadcast on the current since the start of the courser's last turn), it takes an extra 9 (2d8) psychic damage as the courser rams the lit mind."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 17 (3d8 + 4) bludgeoning damage, and a target of Large size or smaller must succeed on a DC 15 Strength saving throw or be knocked prone."

@@ -1,0 +1,34 @@
+id: sumpgrip-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Sumpgrip"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 8
+  hp: 30
+  hitDice: "4d8 + 12"
+  speed: { walk: 10, climb: 10 }
+abilities: { str: 14, dex: 6, con: 16, int: 1, wis: 6, cha: 1 }
+skills: { stealth: 0 }
+damageImmunities:
+  - "acid"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 8 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Amorphous"
+    text: "The sumpgrip can squeeze through a space as narrow as 1 inch wide without squeezing."
+  - name: "Wet-Stone Disguise"
+    text: "While motionless on the flooded rock it lives on, the sumpgrip is indistinguishable from a sheet of standing water or a film of slime over the stone. A creature that touches it or wades through it springs the grip."
+  - name: "Corrosive Hold"
+    text: "A creature grappled by the sumpgrip takes 7 (2d6) acid damage at the start of each of its turns as the ooze works at flesh and gear alike. Nonmagical equipment that takes this damage and is not metal is destroyed if it is armor or a shield; other nonmetal gear corrodes."
+actions:
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) bludgeoning damage plus 3 (1d6) acid damage, and a Medium or smaller target is grappled (escape DC 12) as the ooze flows over it."

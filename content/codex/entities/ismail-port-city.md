@@ -4,7 +4,7 @@ name: "Ismail (Port City)"
 entityType: city
 blurb: "Where the Honor River empties into Munari Inlet stands Ismail, Avalon's window to the world."
 coordinates: [492, 247]
-zoomLevel: 4
+zoomLevel: 5
 sources: ["all_sections_formatted/Ve.md#L196"]
 relations:
   - { rel: spatial, kind: within, target: "18" }

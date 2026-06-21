@@ -5,7 +5,7 @@ entityType: city
 blurb: "A city-state in Malo Kon Greikh."
 coordinates: [91, 457]
 zoomLevel: 4
-tags: ["city", "state", "nation"]
+tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Upoceax.md#L4143"]
 relations:
   - { rel: polity, kind: capitalOf, target: "3859", note: "Largest city-state; claims precedence over others in the confederation" }

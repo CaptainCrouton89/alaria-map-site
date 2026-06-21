@@ -37,6 +37,94 @@ export interface InEdge {
   note?: string;
 }
 
+// ─── Monster statblock layer (per-system, sidecar-authored) ──────────────────
+// Structured DATA layer for monster mechanics — separate from the freeform
+// `mechanics` field, which is untouched. Authored as sidecar YAML in
+// content/codex/stats/<id>.yaml (one block per file); entities carry lightweight
+// refs in frontmatter; the build resolves + attaches them. See
+// content/codex/stats/README.md for the authoring contract.
+
+/** Game system a statblock is written for. A key, never a rewrite — pf2e later. */
+export type MonsterSystem = 'dnd5e';
+
+/** Closed set of intrinsic, system-agnostic combat roles — the always-present Neutral descriptor.
+ *  A runtime single source of truth: the build validates authored `role:` against it and the
+ *  {@link MonsterRole} type is derived from it so the two can never drift. */
+export const MONSTER_ROLES = [
+  'brute', 'skirmisher', 'artillery', 'controller',
+  'lurker', 'leader', 'soldier', 'minion',
+] as const;
+/** Intrinsic, system-agnostic combat role — derived from {@link MONSTER_ROLES}. */
+export type MonsterRole = typeof MONSTER_ROLES[number];
+
+export interface StatblockSpeed {
+  walk?: number; fly?: number; swim?: number; burrow?: number; climb?: number;
+  /** true when the fly speed can hover. */
+  hover?: boolean;
+}
+export interface StatblockAbilities {
+  str: number; dex: number; con: number; int: number; wis: number; cha: number;
+}
+export type AbilityKey = keyof StatblockAbilities;
+export interface StatblockDefense {
+  ac: number; acSource?: string;
+  hp: number; hitDice?: string;
+  speed: StatblockSpeed;
+}
+export interface StatblockSenses {
+  darkvision?: number; blindsight?: number; tremorsense?: number; truesight?: number;
+  passivePerception?: number;
+}
+/** Structure meets prose: a named feature whose body is freeform markdown. */
+export interface StatblockEntry { name: string; text: string; }
+
+/** A fully structured 5e statblock — the authored sidecar shape (YAML). */
+export interface Statblock {
+  id: string;                       // unique; equals the filename (sans .yaml)
+  system: MonsterSystem;
+  variant: string;                  // switcher key; one per (entity, system, variant)
+  label: string;                    // card display name (may differ from entity name)
+  subtitle?: string;                // "Gargantuan dragon (chromatic), chaotic evil"
+  defense: StatblockDefense;
+  abilities: StatblockAbilities;
+  saves?: Partial<Record<AbilityKey, number>>;   // final bonuses; lint-validated
+  skills?: Record<string, number>;               // final bonuses; lint-validated
+  damageVulnerabilities?: string[];
+  damageResistances?: string[];
+  damageImmunities?: string[];
+  conditionImmunities?: string[];
+  senses?: StatblockSenses;
+  languages?: string[];
+  cr: number;                       // XP + PB derived & lint-validated from this
+  traits?: StatblockEntry[];
+  actions?: StatblockEntry[];
+  bonusActions?: StatblockEntry[];
+  reactions?: StatblockEntry[];
+  legendary?: StatblockEntry[];     // per-action cost lives in the text
+  legendaryCount?: number;          // "can take N legendary actions"
+  lair?: StatblockEntry[];
+  lairIntro?: string;               // Lair Actions section intro (the "On initiative count 20…" lead; mirrors the legendary intro)
+  regionalEffects?: StatblockEntry[]; // Regional Effects section (canon for every legendary lair monster)
+}
+
+/** A lightweight statblock reference in entity frontmatter (no full block). */
+export interface StatblockRef {
+  id: string;
+  system: MonsterSystem;
+  label: string;
+  cr?: number;
+  level?: number;                   // pf2e later
+}
+
+/** A statblock after the build resolves it: authored data + derived fields
+ *  (xp, proficiencyBonus) + the many-to-many reverse (other entities sharing it). */
+export interface ResolvedStatblock extends Statblock {
+  xp?: number;                      // derived from cr (build)
+  proficiencyBonus?: number;        // derived from cr (build)
+  alsoUsedBy?: EntityRef[];         // OTHER entities referencing this block id
+  variantLabel?: string;            // switcher display name, from the entity's frontmatter ref `label` (≠ the block's own card-title `label`)
+}
+
 export interface CodexEntry {
   id: string;
   name: string;
@@ -73,6 +161,12 @@ export interface CodexEntry {
   incoming?: InEdge[];         // authored typed edges pointing at this entity
   seeAlso?: EntityRef[];       // mention-scan links not already covered above
   derivedInhabitants?: string[]; // race entity ids, computed by build (authored + inheritance)
+  // Monster statblock layer (baked by build from frontmatter refs + content/codex/stats/)
+  /** Intrinsic combat role — the always-present Neutral descriptor (monster pages). */
+  role?: MonsterRole;
+  /** Per-system resolved statblocks, grouped by system, variant order preserved.
+   *  Attached by the build from this entity's frontmatter `statblocks:` refs. */
+  statblocks?: Record<string, ResolvedStatblock[]>;
 }
 
 /** Lightweight record shipped to the client for codex search (public/codex-search.json). */

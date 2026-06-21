@@ -4,7 +4,7 @@ name: "Awobiso"
 entityType: city
 blurb: "The gatekeepers of the Free Isles, where paranoia is policy and strangers are screened before they're welcomed."
 coordinates: [199, 416]
-zoomLevel: 4
+zoomLevel: 5
 tags: ["city", "state", "nation", "free-isles"]
 sources: ["all_sections_formatted/Upoceax.md#L3148"]
 relations:

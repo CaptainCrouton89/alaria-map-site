@@ -7,7 +7,7 @@ import { BuyMapButton } from '@/components/BuyMapButton';
 
 interface PrimaryNavProps {
   /** Which surface is current — its pill renders in the active style. */
-  active: 'map' | 'codex';
+  active: 'map' | 'codex' | 'adventures';
   /** When provided, a Search pill is shown that calls this on click. */
   onSearch?: () => void;
   /** Keyboard hint shown on the Search pill (e.g. 'f'). */
@@ -57,6 +57,12 @@ export function PrimaryNav({ active, onSearch, searchKbd = 'f' }: PrimaryNavProp
       <Button asChild variant={active === 'codex' ? 'nav-active' : 'nav'} size="sm">
         <Link href="/codex" aria-label="Codex">
           Codex
+        </Link>
+      </Button>
+
+      <Button asChild variant={active === 'adventures' ? 'nav-active' : 'nav'} size="sm">
+        <Link href="/adventures" aria-label="Adventures">
+          Adventures
         </Link>
       </Button>
 

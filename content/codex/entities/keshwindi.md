@@ -4,7 +4,7 @@ name: "Keshwindi"
 entityType: city
 blurb: "The city-state of the nameless."
 coordinates: [511, 233]
-zoomLevel: 3
+zoomLevel: 4
 tags: ["citystate", "settlement"]
 sources: ["all_sections_formatted/Ve.md#L1801"]
 relations:

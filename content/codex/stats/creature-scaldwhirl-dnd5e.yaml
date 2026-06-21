@@ -1,0 +1,43 @@
+id: creature-scaldwhirl-dnd5e
+system: dnd5e
+variant: standard
+label: "The Scaldwhirl"
+subtitle: "Large elemental, unaligned"
+defense:
+  ac: 15
+  acSource: "deflecting winds"
+  hp: 60
+  hitDice: "8d10 + 16"
+  speed: { walk: 0, fly: 50, hover: true }
+abilities: { str: 14, dex: 18, con: 15, int: 5, wis: 10, cha: 8 }
+saves: { dex: 6 }
+skills: { perception: 2 }
+damageVulnerabilities:
+  - "cold"
+damageResistances:
+  - "fire"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { darkvision: 60, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Whirling Grit"
+    text: "A creature that ends its turn within 5 feet of the Scaldwhirl takes 3 (1d6) slashing damage from flying grit and must succeed on a DC 12 Constitution saving throw or be *blinded* until the end of its next turn."
+  - name: "Spun Off the Storm"
+    text: "The Scaldwhirl drifts toward warmth and movement and does not pursue past cover. When it drops to 0 hit points, it does not leave a body — its grit falls in a wide, hot, faintly glowing drift and it is simply gone, the way a dust-devil ends."
+actions:
+  - name: "Scouring Grit"
+    text: "*Ranged Weapon Attack:* +6 to hit, range 60/120 ft., one target. *Hit:* 7 (2d6) bludgeoning damage plus 3 (1d6) radiant damage."
+  - name: "Scald Burst (Recharge 5–6)"
+    text: "The Scaldwhirl flings a load of heated grit at a point it can see within 60 feet. Each creature within 10 feet of that point must make a DC 12 Dexterity saving throw, taking 14 (4d6) radiant damage on a failed save, or half as much on a success. Unattended flammable cloth and paper in the area is scorched."

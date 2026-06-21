@@ -1,0 +1,67 @@
+id: lithany-dnd5e
+system: dnd5e
+variant: standard
+label: "The Lithany"
+subtitle: "Huge construct, unaligned"
+defense:
+  ac: 18
+  acSource: "worked stone and bone"
+  hp: 225
+  hitDice: "18d12 + 108"
+  speed: { walk: 15 }
+abilities: { str: 24, dex: 6, con: 22, int: 14, wis: 20, cha: 22 }
+saves: { con: 11, wis: 10, cha: 11 }
+skills: { perception: 10 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { blindsight: 60, tremorsense: 120, passivePerception: 20 }
+languages: ["—"]
+cr: 15
+traits:
+  - name: "Resonant Core"
+    text: "This statblock is the Lithany's body. The song it reproduces reshapes the ground for a mile around it; toppling the body silences the reach but does not end the worked stone it sings through (see the lore). A Lithany felled in the field re-sets itself over months unless its resonant bone is drawn out and quenched."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Lithany fails a saving throw, it can choose to succeed instead."
+  - name: "Song of the Finished Making"
+    text: "The Lithany sings a fragment of the old creation-echo, real and unillusory. A creature that starts its turn within 60 feet and can hear the song must succeed on a DC 19 Wisdom saving throw or be incapacitated until the start of its next turn as it is fixed in place and turned to face the Lithany. A creature that succeeds is immune to this Lithany's song for 24 hours. Deafened creatures are unaffected."
+  - name: "Shaper of Old Ground"
+    text: "The Lithany heaves roads, ridges, and graves to face its melody. Within 1 mile, terrain shifts slowly to its will: paths close, cairns and grave-markers turn, and ground rises into walls. Travel against its arrangement is a navigation hazard (DC 17 Wisdom (Survival) each hour or emerge where the Lithany wills)."
+actions:
+  - name: "Multiattack"
+    text: "The Lithany makes two Stone Bough attacks."
+  - name: "Stone Bough"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 23 (3d10 + 7) bludgeoning damage."
+  - name: "Compelling Strain"
+    text: "The Lithany bends its song at one creature it can sense within 120 feet. The target must succeed on a DC 19 Wisdom saving throw or be charmed for 1 minute, walking toward the Lithany by the shortest route that avoids hazards on each of its turns. The target repeats the save at the end of each of its turns, ending the effect on a success."
+  - name: "Heaving Ground (Recharge 5–6)"
+    text: "The Lithany drives a 30-foot-radius stretch of ground upward. Each creature in the area makes a DC 20 Dexterity saving throw, taking 33 (6d10) bludgeoning damage and being knocked prone on a failure, or half as much damage and not prone on a success. The broken ground becomes difficult terrain."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Lithany makes a Wisdom (Perception) check."
+  - name: "Turn the Ground"
+    text: "The Lithany shifts the earth beneath one creature it can sense within 60 feet; that creature must succeed on a DC 20 Strength saving throw or be moved 10 feet and knocked prone."
+  - name: "Swell the Song (Costs 2 Actions)"
+    text: "The Lithany uses Compelling Strain."
+lairIntro: "On initiative count 20 (losing initiative ties), the Lithany takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Closing Way"
+    text: "Worked stone heaves across one 10-foot-wide passage within 120 feet, sealing it until the Lithany chooses otherwise or the stone is broken (AC 17, 30 hit points)."
+  - name: "Facing Stones"
+    text: "Every loose cairn-stone and grave-marker within 120 feet turns to face the Lithany. A creature standing among them when they turn must succeed on a DC 19 Wisdom saving throw or be charmed until the end of its next turn."
+  - name: "Drawn Spring"
+    text: "The Lithany pulls or looses groundwater within 120 feet — flooding one 15-foot square to make it difficult terrain, or draining another to bare, sucking mud."
+regionalEffects:
+  - name: "Turned Country"
+    text: "Within 1 mile of the Lithany, cairns, milestones, and grave-markers all face the ruin, and roads drift over a season to lead inward rather than past."
+  - name: "Standing Song"
+    text: "Travelers within 1 mile feel an unaccountable pull toward the ruin and an aching reluctance to leave it. Should the Lithany be silenced, these effects fade over 1d10 days, though turned stones stay turned until someone rights them."

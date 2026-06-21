@@ -5,7 +5,7 @@ entityType: city
 blurb: "A city-state at the heart of Mikisapi Forest, built around an ancient grove that the trees have never reclaimed."
 coordinates: [302, 464]
 zoomLevel: 4
-tags: ["city-state", "nation", "neutral"]
+tags: ["citystate", "nation", "neutral"]
 sources: ["all_sections_formatted/Aboyinzu.md#L2840"]
 relations:
   - { rel: spatial, kind: within, target: "1475" }

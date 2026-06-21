@@ -781,6 +781,7 @@
       "faction-druids",
       "magic-deoric",
       "nation-urzula",
+      "person-melera",
       "1861",
       "race-sevrai",
       "creature-titan",
@@ -4059,6 +4060,7 @@
       "514",
       "magic-deoric",
       "magic-kethic",
+      "person-melera",
       "race-human"
     ],
     "loreFile": "Clueanda.md",
@@ -5244,6 +5246,7 @@
       "creature-pixies",
       "3529",
       "3573",
+      "person-melera",
       "race-faeja"
     ],
     "loreFile": "Upoceax.md",
@@ -6571,7 +6574,8 @@
       "3573",
       "magic-deoric",
       "creature-titan",
-      "race-giant"
+      "race-giant",
+      "person-azus"
     ],
     "loreFile": "Upoceax.md",
     "tags": [
@@ -7986,6 +7990,7 @@
       "magic-faesong",
       "creature-monkin",
       "faction-druids",
+      "person-melera",
       "2735"
     ],
     "loreFile": "Rimihuica.md",
@@ -9431,7 +9436,7 @@
     "atmosphere": "civilization",
     "blurb": "A desert kingdom on the southern Middle Sea coast, ruled by King Salomor and his legendary summoning ring.",
     "parentName": "Middle Sea Lands",
-    "containsCount": 11,
+    "containsCount": 14,
     "borders": [
       {
         "id": "895",
@@ -9457,7 +9462,8 @@
       "3476",
       "3341",
       "magic-deoric",
-      "creature-titan"
+      "creature-titan",
+      "person-azus"
     ],
     "loreFile": "Upoceax.md",
     "tags": [
@@ -9511,40 +9517,6 @@
         "name": "Enymu"
       }
     ]
-  },
-  {
-    "id": "203",
-    "name": "Keshwindi",
-    "type": "city",
-    "coordinates": [
-      511,
-      233
-    ],
-    "zoomLevel": 3,
-    "parentId": "179",
-    "relatedIds": [
-      "179",
-      "race-halfling-nameless",
-      "person-masakane-higumori",
-      "faction-goldwatch",
-      "158",
-      "244",
-      "event-the-refusal",
-      "race-halfling",
-      "race-human-shontobi",
-      "148",
-      "322",
-      "338",
-      "race-krell"
-    ],
-    "loreFile": "Ve.md",
-    "tags": [
-      "citystate",
-      "settlement"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "The city-state of the nameless.",
-    "parentName": "Hills of Dolor"
   },
   {
     "id": "3833",
@@ -11978,6 +11950,7 @@
       "creature-titan",
       "race-human",
       "2996",
+      "person-azus",
       "race-elf-vyko"
     ],
     "loreFile": "Rimihuica.md",
@@ -15157,6 +15130,7 @@
       "652",
       "9000",
       "race-gnome-goshwen",
+      "faction-the-canyon-covenant",
       "774",
       "765",
       "race-gnome"
@@ -15366,6 +15340,7 @@
     ],
     "loreFile": "Clueanda.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -15514,6 +15489,33 @@
     "parentName": "Ayashk Island"
   },
   {
+    "id": "438",
+    "name": "Aster",
+    "type": "city",
+    "coordinates": [
+      267,
+      139
+    ],
+    "zoomLevel": 4,
+    "parentId": "591",
+    "relatedIds": [
+      "591",
+      "race-goblin-scalawag",
+      "536",
+      "493"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "citystate",
+      "city",
+      "state",
+      "nation"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A city-state within Griselia.",
+    "parentName": "Griselia"
+  },
+  {
     "id": "439",
     "name": "Ataç",
     "type": "city",
@@ -15528,6 +15530,7 @@
     ],
     "loreFile": "Clueanda.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -15582,28 +15585,6 @@
     "parentName": "Stipen"
   },
   {
-    "id": "17",
-    "name": "Attla",
-    "type": "town",
-    "coordinates": [
-      601,
-      306
-    ],
-    "zoomLevel": 4,
-    "parentId": "284",
-    "relatedIds": [
-      "284"
-    ],
-    "loreFile": "Ve.md",
-    "tags": [
-      "village",
-      "settlement"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A village on Phyr Island.",
-    "parentName": "Phyr Island"
-  },
-  {
     "id": "manual-mphax7gu-rmgvd",
     "name": "Atvar",
     "type": "water",
@@ -15643,34 +15624,6 @@
     "atmosphere": "nature",
     "blurb": "A stretch of dense woodland west of Syvlius, climbing into the mountain foothills.",
     "parentName": "Kyagos"
-  },
-  {
-    "id": "3733",
-    "name": "Awobiso",
-    "type": "city",
-    "coordinates": [
-      199,
-      416
-    ],
-    "zoomLevel": 4,
-    "parentId": "3725",
-    "relatedIds": [
-      "3725",
-      "race-human",
-      "3737",
-      "manual-mph54u1t-vr51s",
-      "3341"
-    ],
-    "loreFile": "Upoceax.md",
-    "tags": [
-      "city",
-      "state",
-      "nation",
-      "free-isles"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "The gatekeepers of the Free Isles, where paranoia is policy and strangers are screened before they're welcomed.",
-    "parentName": "Free Isles"
   },
   {
     "id": "3161",
@@ -16083,6 +16036,7 @@
     ],
     "loreFile": "Aboyinzu.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -16488,6 +16442,7 @@
     ],
     "loreFile": "Rimihuica.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -16561,40 +16516,6 @@
     "parentName": "Chimea"
   },
   {
-    "id": "3703",
-    "name": "Bonnetaz",
-    "type": "city",
-    "coordinates": [
-      198,
-      395
-    ],
-    "zoomLevel": 4,
-    "parentId": "3337",
-    "relatedIds": [
-      "3337",
-      "race-elf-kuzagt",
-      "faction-the-ivory-hand",
-      "3177",
-      "3725",
-      "3700",
-      "creature-bonnetaz",
-      "magic-diamonds",
-      "3317",
-      "3178",
-      "magic-deoric",
-      "race-human"
-    ],
-    "loreFile": "Upoceax.md",
-    "tags": [
-      "city",
-      "state",
-      "nation"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "Bonnetaz rises from the Salt Flats like a fever dream—towers of white salt-brick and bone, their surfaces carved with geometric patterns that catch the light.",
-    "parentName": "Tamadrez"
-  },
-  {
     "id": "3851",
     "name": "Bragkur",
     "type": "city",
@@ -16610,6 +16531,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -16739,6 +16661,34 @@
     "atmosphere": "nature"
   },
   {
+    "id": "468",
+    "name": "Bu",
+    "type": "city",
+    "coordinates": [
+      263,
+      140
+    ],
+    "zoomLevel": 4,
+    "parentId": "591",
+    "relatedIds": [
+      "591",
+      "race-goblin-scalawag",
+      "536",
+      "426",
+      "590"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "citystate",
+      "city",
+      "state",
+      "nation"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A city-state within Griselia.",
+    "parentName": "Griselia"
+  },
+  {
     "id": "469",
     "name": "Buffalo Islands",
     "type": "region",
@@ -16771,6 +16721,7 @@
     ],
     "loreFile": "Aboyinzu.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -16816,29 +16767,13 @@
     ],
     "loreFile": "Rimihuica.md",
     "tags": [
+      "citystate",
       "city",
       "state"
     ],
     "atmosphere": "civilization",
     "blurb": "A Sharabha city-state in western Atriik, the only non-Kor monarchy in the confederation.",
     "parentName": "Atriik"
-  },
-  {
-    "id": "manual-mph5roo0-pbdyp",
-    "name": "Byutarama",
-    "type": "city",
-    "coordinates": [
-      337,
-      510
-    ],
-    "zoomLevel": 4,
-    "parentId": "1864",
-    "relatedIds": [
-      "1864"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "2679",
@@ -17276,6 +17211,7 @@
     ],
     "loreFile": "Rimihuica.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -17316,6 +17252,7 @@
     ],
     "loreFile": "Clueanda.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -17323,29 +17260,6 @@
     "atmosphere": "civilization",
     "blurb": "A city-state in the United Free Nations.",
     "parentName": "United Free Nations"
-  },
-  {
-    "id": "manual-mpgcnjq7-ln8hp",
-    "name": "City of Stars",
-    "type": "city",
-    "coordinates": [
-      72,
-      38
-    ],
-    "zoomLevel": 4,
-    "parentId": "1311",
-    "relatedIds": [
-      "1311",
-      "race-velthari",
-      "453",
-      "1343",
-      "race-elf-starborn",
-      "creature-titan"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "A walled watch-tower town in the Nysanna foothills, home of the Velthari star-accountants; outsiders know it as the City of Stars.",
-    "parentName": "Northlands"
   },
   {
     "id": "4194",
@@ -17421,6 +17335,32 @@
     "tags": [],
     "atmosphere": "water",
     "parentName": "Wycendeula"
+  },
+  {
+    "id": "485",
+    "name": "Codunp",
+    "type": "city",
+    "coordinates": [
+      251,
+      138
+    ],
+    "zoomLevel": 4,
+    "parentId": "591",
+    "relatedIds": [
+      "591",
+      "race-goblin-scalawag",
+      "536"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "citystate",
+      "city",
+      "state",
+      "nation"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A city-state within Griselia.",
+    "parentName": "Griselia"
   },
   {
     "id": "1676",
@@ -17722,6 +17662,7 @@
     ],
     "loreFile": "Aboyinzu.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -17745,6 +17686,7 @@
     ],
     "loreFile": "Aboyinzu.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -17768,6 +17710,7 @@
     ],
     "loreFile": "Aboyinzu.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -18096,6 +18039,7 @@
     ],
     "loreFile": "Clueanda.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -18145,23 +18089,6 @@
     ],
     "atmosphere": "water",
     "blurb": "The main maritime highway connecting Gorath to the outside world—and the primary route for the Tamadrez slave trade."
-  },
-  {
-    "id": "manual-mpgcp7ls-dtht3",
-    "name": "Djokun",
-    "type": "city",
-    "coordinates": [
-      39,
-      3
-    ],
-    "zoomLevel": 4,
-    "parentId": "1321",
-    "relatedIds": [
-      "1321"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Anu'Itiklik"
   },
   {
     "id": "3817",
@@ -18732,6 +18659,33 @@
     "parentName": "Mueras"
   },
   {
+    "id": "493",
+    "name": "Dygon",
+    "type": "city",
+    "coordinates": [
+      271,
+      137
+    ],
+    "zoomLevel": 4,
+    "parentId": "591",
+    "relatedIds": [
+      "591",
+      "race-goblin-scalawag",
+      "536",
+      "race-goblin"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "citystate",
+      "city",
+      "state",
+      "nation"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A city-state within Griselia.",
+    "parentName": "Griselia"
+  },
+  {
     "id": "3051",
     "name": "Dylania",
     "type": "city",
@@ -18893,6 +18847,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -18900,6 +18855,34 @@
     "atmosphere": "civilization",
     "blurb": "A city-state in Malo Kon Greikh.",
     "parentName": "Malo Kon Greikh"
+  },
+  {
+    "id": "500",
+    "name": "Eidlsandres",
+    "type": "city",
+    "coordinates": [
+      252,
+      232
+    ],
+    "zoomLevel": 4,
+    "parentId": "630",
+    "relatedIds": [
+      "630",
+      "race-gnome-goshwen",
+      "470",
+      "race-elf-eloweir",
+      "race-goblin"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "citystate",
+      "city",
+      "state",
+      "nation"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "Eidlsandres doesn't exist.",
+    "parentName": "Joswik"
   },
   {
     "id": "2615",
@@ -19123,23 +19106,6 @@
     "containsCount": 1
   },
   {
-    "id": "manual-mphq11se-bds9x",
-    "name": "Emmet Nazzerath",
-    "type": "city",
-    "coordinates": [
-      262,
-      408
-    ],
-    "zoomLevel": 4,
-    "parentId": "1410",
-    "relatedIds": [
-      "1410"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Chaal Nazzerox"
-  },
-  {
     "id": "1260",
     "name": "Emtus",
     "type": "poi",
@@ -19340,23 +19306,6 @@
     "parentName": "Wanderlands"
   },
   {
-    "id": "manual-mph6xcrv-kuhjv",
-    "name": "Estrellus",
-    "type": "city",
-    "coordinates": [
-      197,
-      133
-    ],
-    "zoomLevel": 4,
-    "parentId": "1066",
-    "relatedIds": [
-      "1066"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Kobuk"
-  },
-  {
     "id": "1309",
     "name": "Ethundra",
     "type": "wilderness",
@@ -19444,7 +19393,8 @@
       "faction-tolarian-mage-kings",
       "2881",
       "magic-faesong",
-      "2962"
+      "2962",
+      "person-melera"
     ],
     "loreFile": "Rimihuica.md",
     "tags": [
@@ -19589,7 +19539,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -19923,26 +19875,6 @@
     "parentName": "Ve"
   },
   {
-    "id": "854",
-    "name": "Fynol",
-    "type": "city",
-    "coordinates": [
-      242,
-      203
-    ],
-    "zoomLevel": 4,
-    "parentId": "849",
-    "relatedIds": [
-      "849",
-      "850"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "A fishing and raiding settlement on Tykos's southern edge.",
-    "parentName": "Tykos"
-  },
-  {
     "id": "1574",
     "name": "Fyrsan Al Troikas",
     "type": "wilderness",
@@ -19969,6 +19901,41 @@
     "atmosphere": "nature",
     "blurb": "A jagged mountain range forming the eastern boundary of Satyr Wood, running roughly north-south for over a hundred miles.",
     "parentName": "Satyr Lands"
+  },
+  {
+    "id": "137",
+    "name": "Garlow",
+    "type": "city",
+    "coordinates": [
+      541,
+      260
+    ],
+    "zoomLevel": 4,
+    "parentId": "351",
+    "relatedIds": [
+      "351",
+      "race-human",
+      "383",
+      "1293",
+      "magic-languages",
+      "manual-mph6njar-srqmu",
+      "71",
+      "197",
+      "magic-aether",
+      "race-goblin",
+      "race-krell",
+      "382"
+    ],
+    "loreFile": "Ve.md",
+    "tags": [
+      "citystate",
+      "ve",
+      "frontier",
+      "industry"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "The industrial heart of the Twin Cities, Garlow produces the weapons, traps, and supplies that keep Yuki's defenses functional.",
+    "parentName": "Suki Hills"
   },
   {
     "id": "817",
@@ -20046,6 +20013,7 @@
     ],
     "loreFile": "Clueanda.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -20107,23 +20075,6 @@
     "containsCount": 2
   },
   {
-    "id": "manual-mph5rjw3-p7cb9",
-    "name": "Gikoganze",
-    "type": "city",
-    "coordinates": [
-      350,
-      505
-    ],
-    "zoomLevel": 4,
-    "parentId": "1895",
-    "relatedIds": [
-      "1895"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Chilala"
-  },
-  {
     "id": "559",
     "name": "Gilded Coast",
     "type": "water",
@@ -20161,23 +20112,6 @@
     "tags": [],
     "atmosphere": "nature",
     "parentName": "Tornia"
-  },
-  {
-    "id": "manual-mph5s4yd-qtsbo",
-    "name": "Giseze",
-    "type": "city",
-    "coordinates": [
-      330,
-      493
-    ],
-    "zoomLevel": 4,
-    "parentId": "1864",
-    "relatedIds": [
-      "1864"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "889",
@@ -20249,23 +20183,6 @@
     "atmosphere": "nature",
     "blurb": "Glidwyn Forest fills the transition zone between Eloweir coastal territory and the interior plains, a dense temperate woodland that marks where Eloesi ends and wilder…",
     "parentName": "Innerrim"
-  },
-  {
-    "id": "manual-mph4venj-lkmzf",
-    "name": "Glik",
-    "type": "city",
-    "coordinates": [
-      510,
-      261
-    ],
-    "zoomLevel": 4,
-    "parentId": "71",
-    "relatedIds": [
-      "71"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Chimea"
   },
   {
     "id": "144",
@@ -20449,6 +20366,32 @@
     "atmosphere": "nature",
     "blurb": "A sacred forest in western Avalon, between the settled heartland and Munari Inlet.",
     "parentName": "Avalon"
+  },
+  {
+    "id": "583",
+    "name": "Gor",
+    "type": "city",
+    "coordinates": [
+      255,
+      139
+    ],
+    "zoomLevel": 4,
+    "parentId": "591",
+    "relatedIds": [
+      "591",
+      "race-goblin-scalawag",
+      "536"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "citystate",
+      "city",
+      "state",
+      "nation"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A city-state within Griselia.",
+    "parentName": "Griselia"
   },
   {
     "id": "manual-mph70d25-8lhc0",
@@ -20648,6 +20591,32 @@
     "atmosphere": "nature",
     "blurb": "The eastern frontier of Mueras, where the Taflex Forest gives way to the rocky, fog-shrouded coastline above the Darkened Coast.",
     "parentName": "Mueras"
+  },
+  {
+    "id": "590",
+    "name": "Grisel",
+    "type": "city",
+    "coordinates": [
+      259,
+      140
+    ],
+    "zoomLevel": 4,
+    "parentId": "591",
+    "relatedIds": [
+      "591",
+      "race-goblin-scalawag",
+      "536"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "citystate",
+      "city",
+      "state",
+      "nation"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A city-state within Griselia.",
+    "parentName": "Griselia"
   },
   {
     "id": "3827",
@@ -21711,29 +21680,6 @@
     "containsCount": 2
   },
   {
-    "id": "22",
-    "name": "Ismail (Port City)",
-    "type": "city",
-    "coordinates": [
-      492,
-      247
-    ],
-    "zoomLevel": 4,
-    "parentId": "18",
-    "relatedIds": [
-      "18",
-      "race-human-temptari",
-      "23",
-      "189",
-      "165"
-    ],
-    "loreFile": "Ve.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "Where the Honor River empties into Munari Inlet stands Ismail, Avalon's window to the world.",
-    "parentName": "Avalon"
-  },
-  {
     "id": "manual-mph9uuk7-sk6cn",
     "name": "Istori Agnostus",
     "type": "ruins",
@@ -21793,6 +21739,7 @@
     ],
     "loreFile": "Western_Isles.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -21873,6 +21820,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "orc",
@@ -21984,84 +21932,11 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
-    "parentName": "Dalizi (Confederation)"
-  },
-  {
-    "id": "1058",
-    "name": "Jüt",
-    "type": "city",
-    "coordinates": [
-      29,
-      177
-    ],
-    "zoomLevel": 4,
-    "parentId": "981",
-    "relatedIds": [
-      "981",
-      "race-human",
-      "race-gnome-goshwen",
-      "race-orc-thrygun",
-      "4194",
-      "1183",
-      "1158",
-      "4165",
-      "4270",
-      "magic-languages",
-      "990",
-      "race-gnome-lacirean",
-      "1101",
-      "1084",
-      "nation-seyiki",
-      "manual-mph6mttf-l1v32",
-      "creature-orcs",
-      "magic-twyl"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [
-      "city",
-      "state",
-      "port",
-      "geography"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A port city of roughly twenty thousand people positioned on Kettle Bay, where the Westwilds coast meets the sea.",
-    "parentName": "Westwilds"
-  },
-  {
-    "id": "manual-mph5s13o-1icue",
-    "name": "Kababatia",
-    "type": "city",
-    "coordinates": [
-      326,
-      499
-    ],
-    "zoomLevel": 4,
-    "parentId": "1864",
-    "relatedIds": [
-      "1864"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Dalizi (Confederation)"
-  },
-  {
-    "id": "manual-mph5rxdg-fne8f",
-    "name": "Kagarobya",
-    "type": "city",
-    "coordinates": [
-      336,
-      497
-    ],
-    "zoomLevel": 4,
-    "parentId": "1864",
-    "relatedIds": [
-      "1864"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
     "parentName": "Dalizi (Confederation)"
   },
   {
@@ -22078,7 +21953,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -22120,6 +21997,7 @@
     ],
     "loreFile": "Clueanda.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -22142,7 +22020,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -22161,7 +22041,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -22180,31 +22062,12 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
-  },
-  {
-    "id": "24",
-    "name": "Karahoroz",
-    "type": "city",
-    "coordinates": [
-      520,
-      244
-    ],
-    "zoomLevel": 4,
-    "parentId": "18",
-    "relatedIds": [
-      "18",
-      "189",
-      "92"
-    ],
-    "loreFile": "Ve.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "Avalon's eastern city, Karahoroz sits where the Honor River approaches Dern.",
-    "parentName": "Avalon"
   },
   {
     "id": "4255",
@@ -22250,25 +22113,6 @@
     "parentName": "Wanderlands"
   },
   {
-    "id": "2050",
-    "name": "Kazisezi",
-    "type": "city",
-    "coordinates": [
-      313,
-      517
-    ],
-    "zoomLevel": 4,
-    "parentId": "2049",
-    "relatedIds": [
-      "2049"
-    ],
-    "loreFile": "Aboyinzu.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "A location in Kafula.",
-    "parentName": "Kafula"
-  },
-  {
     "id": "3856",
     "name": "Kebuz Bakh",
     "type": "city",
@@ -22284,6 +22128,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -22291,23 +22136,6 @@
     "atmosphere": "civilization",
     "blurb": "A city-state in Malo Kon Greikh.",
     "parentName": "Malo Kon Greikh"
-  },
-  {
-    "id": "manual-mph5rr54-p9cac",
-    "name": "Kenda",
-    "type": "city",
-    "coordinates": [
-      335,
-      502
-    ],
-    "zoomLevel": 4,
-    "parentId": "1864",
-    "relatedIds": [
-      "1864"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "1955",
@@ -22323,10 +22151,46 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
+  },
+  {
+    "id": "203",
+    "name": "Keshwindi",
+    "type": "city",
+    "coordinates": [
+      511,
+      233
+    ],
+    "zoomLevel": 4,
+    "parentId": "179",
+    "relatedIds": [
+      "179",
+      "race-halfling-nameless",
+      "person-masakane-higumori",
+      "faction-goldwatch",
+      "158",
+      "244",
+      "event-the-refusal",
+      "race-halfling",
+      "race-human-shontobi",
+      "148",
+      "322",
+      "338",
+      "race-krell"
+    ],
+    "loreFile": "Ve.md",
+    "tags": [
+      "citystate",
+      "settlement"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "The city-state of the nameless.",
+    "parentName": "Hills of Dolor"
   },
   {
     "id": "4270",
@@ -22368,6 +22232,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -22390,7 +22255,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -22587,43 +22454,12 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
-  },
-  {
-    "id": "3750",
-    "name": "Kokotintin",
-    "type": "city",
-    "coordinates": [
-      210,
-      422
-    ],
-    "zoomLevel": 4,
-    "parentId": "3725",
-    "relatedIds": [
-      "3725",
-      "race-human",
-      "person-red-the-screaming-blade",
-      "4363",
-      "3151",
-      "3341",
-      "3178",
-      "3206",
-      "411",
-      "3761"
-    ],
-    "loreFile": "Upoceax.md",
-    "tags": [
-      "city",
-      "state",
-      "nation",
-      "free-isles"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "The jewel of the Free Isles and the wealthiest city in southern Alaria.",
-    "parentName": "Free Isles"
   },
   {
     "id": "2268",
@@ -22679,6 +22515,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -22790,7 +22627,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -22841,40 +22680,6 @@
     "blurb": "A small state on the southern coast of the Frostmarch Peninsula, clinging to the harsh shoreline where the peninsula meets the Denrik Sea.",
     "parentName": "Frostmarch Peninsula",
     "containsCount": 3
-  },
-  {
-    "id": "1084",
-    "name": "Lacire",
-    "type": "city",
-    "coordinates": [
-      104,
-      135
-    ],
-    "zoomLevel": 4,
-    "parentId": "1186",
-    "relatedIds": [
-      "1186",
-      "race-gnome-lacirean",
-      "1187",
-      "nation-postronamas-empire",
-      "1200",
-      "1183",
-      "998",
-      "981",
-      "1117",
-      "1101",
-      "nation-seyiki",
-      "race-grayls"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [
-      "city",
-      "state",
-      "geography"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A city of perhaps fifteen thousand people built on and around the Springs of Vyowehr, deep within Ierya at the heart of the Walking Forest.",
-    "parentName": "Ierya"
   },
   {
     "id": "3228",
@@ -23131,6 +22936,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -23328,6 +23134,7 @@
     ],
     "loreFile": "Rimihuica.md",
     "tags": [
+      "citystate",
       "city",
       "state"
     ],
@@ -23370,7 +23177,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -23389,7 +23198,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -23485,7 +23296,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -23504,7 +23317,9 @@
       "1964"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Shemu"
@@ -23578,7 +23393,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -23597,7 +23414,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -23636,7 +23455,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -23701,7 +23522,9 @@
       "4488"
     ],
     "loreFile": "Greenwater_Isles.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A dwarven city-state on the southern coast of SW Urok, famous for its School of Music and Theater.",
     "parentName": "Urok"
@@ -23929,7 +23752,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -24032,7 +23857,9 @@
       "3390"
     ],
     "loreFile": "Upoceax.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state on Gyosha Island.",
     "parentName": "Gyosha"
@@ -24079,7 +23906,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -24284,6 +24113,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -24332,35 +24162,6 @@
     "tags": [],
     "atmosphere": "nature",
     "parentName": "Bestacia"
-  },
-  {
-    "id": "2283",
-    "name": "Mountainveil",
-    "type": "city",
-    "coordinates": [
-      310,
-      537
-    ],
-    "zoomLevel": 4,
-    "parentId": "2201",
-    "relatedIds": [
-      "2201",
-      "race-human-vaelish",
-      "2267",
-      "creature-true-name",
-      "creature-dragons",
-      "race-dwarf-nydor"
-    ],
-    "loreFile": "Aboyinzu.md",
-    "tags": [
-      "fortress",
-      "hidden",
-      "force-leyline",
-      "vael"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A hidden fortress in the southern Dragon's Spine, built four centuries ago by survivors of the Kingdom of Vael after Kanzekill destroyed their realm.",
-    "parentName": "Dragon's Spine Coast"
   },
   {
     "id": "4396",
@@ -24419,6 +24220,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation",
@@ -24469,7 +24271,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -24515,7 +24319,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -24599,7 +24405,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -24794,26 +24602,11 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
-    "parentName": "Dalizi (Confederation)"
-  },
-  {
-    "id": "manual-mph5sdhn-bhumh",
-    "name": "Namdama",
-    "type": "city",
-    "coordinates": [
-      320,
-      488
-    ],
-    "zoomLevel": 4,
-    "parentId": "1864",
-    "relatedIds": [
-      "1864"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
     "parentName": "Dalizi (Confederation)"
   },
   {
@@ -24844,7 +24637,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -25107,23 +24902,6 @@
     "parentName": "Sestros"
   },
   {
-    "id": "manual-mph5w798-17o5s",
-    "name": "Nybuga",
-    "type": "city",
-    "coordinates": [
-      312,
-      493
-    ],
-    "zoomLevel": 4,
-    "parentId": "1864",
-    "relatedIds": [
-      "1864"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Dalizi (Confederation)"
-  },
-  {
     "id": "1467",
     "name": "Nylen (Capital)",
     "type": "city",
@@ -25304,23 +25082,6 @@
     "atmosphere": "nature",
     "blurb": "The southernmost mountains of the Dragon's Spine, rising beyond the Shrapnel Strait in a wall of ice-sheathed stone.",
     "parentName": "Dragon's Spine Coast"
-  },
-  {
-    "id": "manual-mph9rf6r-m6007",
-    "name": "Peîndolyn",
-    "type": "city",
-    "coordinates": [
-      86,
-      208
-    ],
-    "zoomLevel": 4,
-    "parentId": "4175",
-    "relatedIds": [
-      "4175"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Aikon Tidal Islands"
   },
   {
     "id": "manual-mph526z9-2dvza",
@@ -25504,6 +25265,30 @@
         "name": "Eir"
       }
     ]
+  },
+  {
+    "id": "593",
+    "name": "Pholiki",
+    "type": "city",
+    "coordinates": [
+      272,
+      134
+    ],
+    "zoomLevel": 4,
+    "parentId": "591",
+    "relatedIds": [
+      "591",
+      "race-goblin-scalawag",
+      "529",
+      "533"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "citystate"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "Easternmost city-state, closest to Erasnus.",
+    "parentName": "Griselia"
   },
   {
     "id": "manual-mpghjh0b-k6040",
@@ -25783,6 +25568,7 @@
       "1606",
       "race-human",
       "race-naga",
+      "creature-stillwatch",
       "1388",
       "creature-dragons",
       "manual-mph6063i-vvg24",
@@ -25840,23 +25626,6 @@
       "geography"
     ],
     "atmosphere": "civilization"
-  },
-  {
-    "id": "manual-mpgc2etv-ce1go",
-    "name": "Prandionya",
-    "type": "city",
-    "coordinates": [
-      15,
-      17
-    ],
-    "zoomLevel": 4,
-    "parentId": "1321",
-    "relatedIds": [
-      "1321"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Anu'Itiklik"
   },
   {
     "id": "1406",
@@ -26004,26 +25773,6 @@
     "atmosphere": "dangerous",
     "blurb": "A green dragon who has ruled the Phriorys hills and northwestern Dygon Beastlands for over eight centuries—the longest continuously held dragon territory in Ve.",
     "parentName": "Phriorys"
-  },
-  {
-    "id": "4457",
-    "name": "Pyonokraus",
-    "type": "city",
-    "coordinates": [
-      73,
-      330
-    ],
-    "zoomLevel": 4,
-    "parentId": "4450",
-    "relatedIds": [
-      "4450",
-      "creature-titan"
-    ],
-    "loreFile": "Greenwater_Isles.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "A city-state built into the skull of a dead titan.",
-    "parentName": "Zelidia"
   },
   {
     "id": "4475",
@@ -26415,8 +26164,8 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
-      "state",
       "citystate",
+      "state",
       "nation"
     ],
     "atmosphere": "civilization",
@@ -26562,7 +26311,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -26581,26 +26332,11 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
-    "parentName": "Dalizi (Confederation)"
-  },
-  {
-    "id": "manual-mph5sb7x-i9lna",
-    "name": "Ruwe",
-    "type": "city",
-    "coordinates": [
-      325,
-      489
-    ],
-    "zoomLevel": 4,
-    "parentId": "1864",
-    "relatedIds": [
-      "1864"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
     "parentName": "Dalizi (Confederation)"
   },
   {
@@ -27008,7 +26744,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -27028,7 +26766,9 @@
       "race-dwarf-sennites"
     ],
     "loreFile": "Clueanda.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in the Celedrim Plains.",
     "parentName": "Celedrim Plains"
@@ -27047,7 +26787,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -27315,12 +27057,36 @@
     ],
     "loreFile": "Rimihuica.md",
     "tags": [
+      "citystate",
       "city",
       "state"
     ],
     "atmosphere": "civilization",
     "blurb": "A Kor city-state in eastern Atriik, positioned at the gateway to desert trade on the western edge of the Kunagi Hills.",
     "parentName": "Atriik"
+  },
+  {
+    "id": "596",
+    "name": "Shinishini",
+    "type": "city",
+    "coordinates": [
+      248,
+      136
+    ],
+    "zoomLevel": 4,
+    "parentId": "591",
+    "relatedIds": [
+      "591",
+      "race-goblin-scalawag",
+      "529"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "citystate"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "Interior city-state known for its performers.",
+    "parentName": "Griselia"
   },
   {
     "id": "3292",
@@ -27763,7 +27529,9 @@
       "creature-valkyries"
     ],
     "loreFile": "Clueanda.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state north of the Blistering Mountains, home to the valkyries.",
     "parentName": "Celedrim Plains",
@@ -27986,28 +27754,6 @@
     "atmosphere": "nature",
     "blurb": "The primary route connecting Argysis to Hephake and the lowlands beyond, a narrow defile cutting between towering peaks.",
     "parentName": "Argysis"
-  },
-  {
-    "id": "4486",
-    "name": "South Reach",
-    "type": "town",
-    "coordinates": [
-      77,
-      373
-    ],
-    "zoomLevel": 4,
-    "parentId": "4446",
-    "relatedIds": [
-      "4446",
-      "4392",
-      "4488",
-      "4471"
-    ],
-    "loreFile": "Greenwater_Isles.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "The southern coast of SW Urok curves from Beauty Bay to the Gulf of Xoth, a stretch of shoreline that serves as the region's maritime…",
-    "parentName": "Urok"
   },
   {
     "id": "615",
@@ -28448,7 +28194,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -28618,7 +28366,7 @@
     ],
     "loreFile": "Aboyinzu.md",
     "tags": [
-      "city-state",
+      "citystate",
       "settlement",
       "silver-slopes"
     ],
@@ -28650,7 +28398,9 @@
       "3231"
     ],
     "loreFile": "Rimihuica.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "The eastern city-state, smallest of the four, perched between the Eskagon Hills and the Traevluong werewolf territory.",
     "parentName": "Kyagos"
@@ -28682,31 +28432,6 @@
     "atmosphere": "dangerous",
     "blurb": "A deep, cold lake in the Wildwood's lake system, connected to Cykravikus Lake to the north.",
     "parentName": "Westwilds"
-  },
-  {
-    "id": "3226",
-    "name": "Syvlius",
-    "type": "city",
-    "coordinates": [
-      361,
-      352
-    ],
-    "zoomLevel": 4,
-    "parentId": "3206",
-    "relatedIds": [
-      "3206",
-      "race-sylthik",
-      "race-dwarf-drasnian",
-      "faction-dead-moon-tribe",
-      "3228",
-      "3208",
-      "3214"
-    ],
-    "loreFile": "Rimihuica.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "Status: Destroyed",
-    "parentName": "Kyagos"
   },
   {
     "id": "800",
@@ -28973,7 +28698,9 @@
       "race-human-kuru"
     ],
     "loreFile": "Rimihuica.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "The southern city-state, built on the shores of Lake Teklan where the mountains give way to Mythlias jungle.",
     "parentName": "Kyagos"
@@ -29002,6 +28729,7 @@
     ],
     "loreFile": "Western_Isles.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -29083,7 +28811,7 @@
     ],
     "loreFile": "Aboyinzu.md",
     "tags": [
-      "city-state",
+      "citystate",
       "nation",
       "neutral"
     ],
@@ -30067,27 +29795,6 @@
     "parentName": "Tarkhon Empire"
   },
   {
-    "id": "68",
-    "name": "The Swallowing Mire",
-    "type": "town",
-    "coordinates": [
-      566,
-      303
-    ],
-    "zoomLevel": 4,
-    "parentId": "61",
-    "relatedIds": [
-      "61",
-      "94",
-      "96"
-    ],
-    "loreFile": "Ve.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "A vast bog in southern Blyss where the boundary between land and water dissolves entirely.",
-    "parentName": "Blyss"
-  },
-  {
     "id": "2767",
     "name": "The Tarns",
     "type": "wilderness",
@@ -30209,23 +29916,6 @@
     "parentName": "Deo Esari"
   },
   {
-    "id": "manual-mph5s9if-eji1k",
-    "name": "Thimuru",
-    "type": "city",
-    "coordinates": [
-      323,
-      495
-    ],
-    "zoomLevel": 4,
-    "parentId": "1864",
-    "relatedIds": [
-      "1864"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Dalizi (Confederation)"
-  },
-  {
     "id": "2358",
     "name": "Thraken Lake",
     "type": "water",
@@ -30323,23 +30013,6 @@
     "atmosphere": "water",
     "blurb": "The strait south of Erpeus, between the island and Tykos to the south.",
     "parentName": "Middle Sea"
-  },
-  {
-    "id": "manual-mpig9391-hguod",
-    "name": "Tilinki",
-    "type": "city",
-    "coordinates": [
-      11,
-      163
-    ],
-    "zoomLevel": 4,
-    "parentId": "1114",
-    "relatedIds": [
-      "1114"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Piktiniti Desert"
   },
   {
     "id": "1357",
@@ -30481,6 +30154,7 @@
     ],
     "loreFile": "Tollgate.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -30836,7 +30510,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -31002,6 +30678,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -31233,7 +30910,9 @@
       "3226"
     ],
     "loreFile": "Rimihuica.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "The northwestern city-state, positioned where Moonwood meets Jungula Serpentine.",
     "parentName": "Kyagos"
@@ -31344,6 +31023,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -31453,6 +31133,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -31477,6 +31158,7 @@
     ],
     "loreFile": "Rimihuica.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -31649,7 +31331,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -31813,27 +31497,12 @@
       "4484"
     ],
     "loreFile": "Greenwater_Isles.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A dwarven city-state inland from Maun, built into the foothills where the Pearly Mountains descend toward the coast.",
     "parentName": "Urok"
-  },
-  {
-    "id": "manual-mpha56zq-9349z",
-    "name": "Wisten Wood",
-    "type": "town",
-    "coordinates": [
-      168,
-      191
-    ],
-    "zoomLevel": 4,
-    "parentId": "2484",
-    "relatedIds": [
-      "2484"
-    ],
-    "tags": [],
-    "atmosphere": "civilization",
-    "parentName": "Enymu"
   },
   {
     "id": "628",
@@ -31894,7 +31563,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -31995,6 +31666,7 @@
     ],
     "loreFile": "Rimihuica.md",
     "tags": [
+      "citystate",
       "city",
       "state"
     ],
@@ -32145,6 +31817,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -32152,35 +31825,6 @@
     "atmosphere": "civilization",
     "blurb": "A city-state in Malo Kon Greikh.",
     "parentName": "Malo Kon Greikh"
-  },
-  {
-    "id": "4467",
-    "name": "Xi Chin",
-    "type": "city",
-    "coordinates": [
-      78,
-      349
-    ],
-    "zoomLevel": 4,
-    "parentId": "4446",
-    "relatedIds": [
-      "4446",
-      "race-mira",
-      "race-gnome-techgnomes",
-      "race-human",
-      "race-dwarf-drasnian",
-      "4466",
-      "4363",
-      "4468",
-      "4392",
-      "453",
-      "4471"
-    ],
-    "loreFile": "Greenwater_Isles.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "A marble city grown into the wreck of a fallen Mira orb-ship, high in the Tethryns, whose aura traps anyone who stays past a few days.",
-    "parentName": "Urok"
   },
   {
     "id": "4355",
@@ -32267,6 +31911,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation",
@@ -32376,7 +32021,9 @@
       "1864"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [],
+    "tags": [
+      "citystate"
+    ],
     "atmosphere": "civilization",
     "blurb": "A city-state in Dalizi.",
     "parentName": "Dalizi (Confederation)"
@@ -32441,6 +32088,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -32507,6 +32155,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation",
@@ -32533,6 +32182,7 @@
     ],
     "loreFile": "Upoceax.md",
     "tags": [
+      "citystate",
       "city",
       "state",
       "nation"
@@ -34053,32 +33703,6 @@
     "parentName": "Tangiern"
   },
   {
-    "id": "438",
-    "name": "Aster",
-    "type": "city",
-    "coordinates": [
-      267,
-      139
-    ],
-    "zoomLevel": 5,
-    "parentId": "591",
-    "relatedIds": [
-      "591",
-      "race-goblin-scalawag",
-      "536",
-      "493"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [
-      "city",
-      "state",
-      "nation"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A city-state within Griselia.",
-    "parentName": "Griselia"
-  },
-  {
     "id": "manual-mphbcocp-dmw95",
     "name": "Astopol",
     "type": "town",
@@ -34147,6 +33771,28 @@
     "tags": [],
     "atmosphere": "civilization",
     "parentName": "Myorna"
+  },
+  {
+    "id": "17",
+    "name": "Attla",
+    "type": "town",
+    "coordinates": [
+      601,
+      306
+    ],
+    "zoomLevel": 5,
+    "parentId": "284",
+    "relatedIds": [
+      "284"
+    ],
+    "loreFile": "Ve.md",
+    "tags": [
+      "village",
+      "settlement"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A village on Phyr Island.",
+    "parentName": "Phyr Island"
   },
   {
     "id": "manual-mpigsozw-n14g1",
@@ -34260,6 +33906,34 @@
     "atmosphere": "civilization",
     "blurb": "Population: ~180",
     "parentName": "Klevnaf"
+  },
+  {
+    "id": "3733",
+    "name": "Awobiso",
+    "type": "city",
+    "coordinates": [
+      199,
+      416
+    ],
+    "zoomLevel": 5,
+    "parentId": "3725",
+    "relatedIds": [
+      "3725",
+      "race-human",
+      "3737",
+      "manual-mph54u1t-vr51s",
+      "3341"
+    ],
+    "loreFile": "Upoceax.md",
+    "tags": [
+      "city",
+      "state",
+      "nation",
+      "free-isles"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "The gatekeepers of the Free Isles, where paranoia is policy and strangers are screened before they're welcomed.",
+    "parentName": "Free Isles"
   },
   {
     "id": "3912",
@@ -35769,6 +35443,40 @@
     "parentName": "Istokos"
   },
   {
+    "id": "3703",
+    "name": "Bonnetaz",
+    "type": "city",
+    "coordinates": [
+      198,
+      395
+    ],
+    "zoomLevel": 5,
+    "parentId": "3337",
+    "relatedIds": [
+      "3337",
+      "race-elf-kuzagt",
+      "faction-the-ivory-hand",
+      "3177",
+      "3725",
+      "3700",
+      "creature-bonnetaz",
+      "magic-diamonds",
+      "3317",
+      "3178",
+      "magic-deoric",
+      "race-human"
+    ],
+    "loreFile": "Upoceax.md",
+    "tags": [
+      "city",
+      "state",
+      "nation"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "Bonnetaz rises from the Salt Flats like a fever dream—towers of white salt-brick and bone, their surfaces carved with geometric patterns that catch the light.",
+    "parentName": "Tamadrez"
+  },
+  {
     "id": "2920",
     "name": "Boo Rapids",
     "type": "water",
@@ -36036,33 +35744,6 @@
     "parentName": "Free Isles"
   },
   {
-    "id": "468",
-    "name": "Bu",
-    "type": "city",
-    "coordinates": [
-      263,
-      140
-    ],
-    "zoomLevel": 5,
-    "parentId": "591",
-    "relatedIds": [
-      "591",
-      "race-goblin-scalawag",
-      "536",
-      "426",
-      "590"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [
-      "city",
-      "state",
-      "nation"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A city-state within Griselia.",
-    "parentName": "Griselia"
-  },
-  {
     "id": "manual-mpih1kbg-qq2fl",
     "name": "Buga",
     "type": "town",
@@ -36304,6 +35985,23 @@
     "tags": [],
     "atmosphere": "civilization",
     "parentName": "Urok"
+  },
+  {
+    "id": "manual-mph5roo0-pbdyp",
+    "name": "Byutarama",
+    "type": "city",
+    "coordinates": [
+      337,
+      510
+    ],
+    "zoomLevel": 5,
+    "parentId": "1864",
+    "relatedIds": [
+      "1864"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "1510",
@@ -37319,6 +37017,30 @@
     "parentName": "Northlands"
   },
   {
+    "id": "manual-mpgcnjq7-ln8hp",
+    "name": "City of Stars",
+    "type": "city",
+    "coordinates": [
+      72,
+      38
+    ],
+    "zoomLevel": 5,
+    "parentId": "1311",
+    "relatedIds": [
+      "1311",
+      "race-velthari",
+      "creature-tally",
+      "453",
+      "1343",
+      "race-elf-starborn",
+      "creature-titan"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "A walled watch-tower town in the Nysanna foothills, home of the Velthari star-accountants; outsiders know it as the City of Stars.",
+    "parentName": "Northlands"
+  },
+  {
     "id": "1439",
     "name": "Clawsnatch Lake",
     "type": "water",
@@ -37424,31 +37146,6 @@
     "tags": [],
     "atmosphere": "water",
     "parentName": "Westwilds"
-  },
-  {
-    "id": "485",
-    "name": "Codunp",
-    "type": "city",
-    "coordinates": [
-      251,
-      138
-    ],
-    "zoomLevel": 5,
-    "parentId": "591",
-    "relatedIds": [
-      "591",
-      "race-goblin-scalawag",
-      "536"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [
-      "city",
-      "state",
-      "nation"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A city-state within Griselia.",
-    "parentName": "Griselia"
   },
   {
     "id": "2274",
@@ -38566,6 +38263,23 @@
     "parentName": "Myorna"
   },
   {
+    "id": "manual-mpgcp7ls-dtht3",
+    "name": "Djokun",
+    "type": "city",
+    "coordinates": [
+      39,
+      3
+    ],
+    "zoomLevel": 5,
+    "parentId": "1321",
+    "relatedIds": [
+      "1321"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Anu'Itiklik"
+  },
+  {
     "id": "manual-mph5ytc0-fs3u6",
     "name": "Dobar",
     "type": "town",
@@ -39029,32 +38743,6 @@
     "parentName": "Kazül"
   },
   {
-    "id": "493",
-    "name": "Dygon",
-    "type": "city",
-    "coordinates": [
-      271,
-      137
-    ],
-    "zoomLevel": 5,
-    "parentId": "591",
-    "relatedIds": [
-      "591",
-      "race-goblin-scalawag",
-      "536",
-      "race-goblin"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [
-      "city",
-      "state",
-      "nation"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A city-state within Griselia.",
-    "parentName": "Griselia"
-  },
-  {
     "id": "3139",
     "name": "Dywea",
     "type": "town",
@@ -39348,33 +39036,6 @@
     "tags": [],
     "atmosphere": "water",
     "parentName": "Gorath"
-  },
-  {
-    "id": "500",
-    "name": "Eidlsandres",
-    "type": "city",
-    "coordinates": [
-      252,
-      232
-    ],
-    "zoomLevel": 5,
-    "parentId": "630",
-    "relatedIds": [
-      "630",
-      "race-gnome-goshwen",
-      "470",
-      "race-elf-eloweir",
-      "race-goblin"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [
-      "city",
-      "state",
-      "nation"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "Eidlsandres doesn't exist.",
-    "parentName": "Joswik"
   },
   {
     "id": "manual-mph5hauq-0ts2e",
@@ -39877,6 +39538,23 @@
     "blurb": "A forest within Illron."
   },
   {
+    "id": "manual-mphq11se-bds9x",
+    "name": "Emmet Nazzerath",
+    "type": "city",
+    "coordinates": [
+      262,
+      408
+    ],
+    "zoomLevel": 5,
+    "parentId": "1410",
+    "relatedIds": [
+      "1410"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Chaal Nazzerox"
+  },
+  {
     "id": "manual-mphainof-2wgjf",
     "name": "Emsydos",
     "type": "town",
@@ -40005,7 +39683,8 @@
       "2881",
       "2890",
       "4145",
-      "faction-druids"
+      "faction-druids",
+      "person-melera"
     ],
     "loreFile": "Upoceax.md",
     "tags": [
@@ -40544,6 +40223,23 @@
     "atmosphere": "civilization",
     "blurb": "The northern gateway.",
     "parentName": "Gorath"
+  },
+  {
+    "id": "manual-mph6xcrv-kuhjv",
+    "name": "Estrellus",
+    "type": "city",
+    "coordinates": [
+      197,
+      133
+    ],
+    "zoomLevel": 5,
+    "parentId": "1066",
+    "relatedIds": [
+      "1066"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Kobuk"
   },
   {
     "id": "manual-mpghi49e-yrvkm",
@@ -41947,6 +41643,26 @@
     "parentName": "Old Tolaria"
   },
   {
+    "id": "854",
+    "name": "Fynol",
+    "type": "city",
+    "coordinates": [
+      242,
+      203
+    ],
+    "zoomLevel": 5,
+    "parentId": "849",
+    "relatedIds": [
+      "849",
+      "850"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "A fishing and raiding settlement on Tykos's southern edge.",
+    "parentName": "Tykos"
+  },
+  {
     "id": "manual-mph9vg6z-2usx6",
     "name": "Fyrst River",
     "type": "water",
@@ -42118,41 +41834,6 @@
     "tags": [],
     "atmosphere": "civilization",
     "parentName": "Dalizi (Confederation)"
-  },
-  {
-    "id": "137",
-    "name": "Garlow",
-    "type": "city",
-    "coordinates": [
-      541,
-      260
-    ],
-    "zoomLevel": 5,
-    "parentId": "351",
-    "relatedIds": [
-      "351",
-      "race-human",
-      "383",
-      "1293",
-      "magic-languages",
-      "manual-mph6njar-srqmu",
-      "71",
-      "197",
-      "magic-aether",
-      "race-goblin",
-      "race-krell",
-      "382"
-    ],
-    "loreFile": "Ve.md",
-    "tags": [
-      "citystate",
-      "ve",
-      "frontier",
-      "industry"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "The industrial heart of the Twin Cities, Garlow produces the weapons, traps, and supplies that keep Yuki's defenses functional.",
-    "parentName": "Suki Hills"
   },
   {
     "id": "manual-mphcmwys-o3zkz",
@@ -42509,6 +42190,23 @@
     "parentName": "Cherry Blossom River Valley"
   },
   {
+    "id": "manual-mph5rjw3-p7cb9",
+    "name": "Gikoganze",
+    "type": "city",
+    "coordinates": [
+      350,
+      505
+    ],
+    "zoomLevel": 5,
+    "parentId": "1895",
+    "relatedIds": [
+      "1895"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Chilala"
+  },
+  {
     "id": "manual-mpih1z3w-2tc5t",
     "name": "Gikonbari",
     "type": "town",
@@ -42598,6 +42296,23 @@
     "parentName": "Watchkeep Isles"
   },
   {
+    "id": "manual-mph5s4yd-qtsbo",
+    "name": "Giseze",
+    "type": "city",
+    "coordinates": [
+      330,
+      493
+    ],
+    "zoomLevel": 5,
+    "parentId": "1864",
+    "relatedIds": [
+      "1864"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Dalizi (Confederation)"
+  },
+  {
     "id": "3041",
     "name": "Gjetlak",
     "type": "town",
@@ -42657,6 +42372,7 @@
       "race-elf-eloweir",
       "creature-pixies",
       "514",
+      "person-melera",
       "race-goblin",
       "race-human"
     ],
@@ -42723,6 +42439,23 @@
     "atmosphere": "civilization",
     "blurb": "A central settlement near Vystril, functioning as an extension of the capital's commercial activity.",
     "parentName": "Vystrilik"
+  },
+  {
+    "id": "manual-mph4venj-lkmzf",
+    "name": "Glik",
+    "type": "city",
+    "coordinates": [
+      510,
+      261
+    ],
+    "zoomLevel": 5,
+    "parentId": "71",
+    "relatedIds": [
+      "71"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Chimea"
   },
   {
     "id": "3413",
@@ -42964,31 +42697,6 @@
     "tags": [],
     "atmosphere": "nature",
     "parentName": "Azawahasi"
-  },
-  {
-    "id": "583",
-    "name": "Gor",
-    "type": "city",
-    "coordinates": [
-      255,
-      139
-    ],
-    "zoomLevel": 5,
-    "parentId": "591",
-    "relatedIds": [
-      "591",
-      "race-goblin-scalawag",
-      "536"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [
-      "city",
-      "state",
-      "nation"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A city-state within Griselia.",
-    "parentName": "Griselia"
   },
   {
     "id": "manual-mpigt07j-0h7jo",
@@ -43367,31 +43075,6 @@
     "tags": [],
     "atmosphere": "ancient",
     "parentName": "Bynü Island Tribes"
-  },
-  {
-    "id": "590",
-    "name": "Grisel",
-    "type": "city",
-    "coordinates": [
-      259,
-      140
-    ],
-    "zoomLevel": 5,
-    "parentId": "591",
-    "relatedIds": [
-      "591",
-      "race-goblin-scalawag",
-      "536"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [
-      "city",
-      "state",
-      "nation"
-    ],
-    "atmosphere": "civilization",
-    "blurb": "A city-state within Griselia.",
-    "parentName": "Griselia"
   },
   {
     "id": "3091",
@@ -45503,6 +45186,29 @@
     "parentName": "Chechol"
   },
   {
+    "id": "22",
+    "name": "Ismail (Port City)",
+    "type": "city",
+    "coordinates": [
+      492,
+      247
+    ],
+    "zoomLevel": 5,
+    "parentId": "18",
+    "relatedIds": [
+      "18",
+      "race-human-temptari",
+      "23",
+      "189",
+      "165"
+    ],
+    "loreFile": "Ve.md",
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "Where the Honor River empties into Munari Inlet stands Ismail, Avalon's window to the world.",
+    "parentName": "Avalon"
+  },
+  {
     "id": "manual-mphbupya-j7pxv",
     "name": "Isokaros",
     "type": "town",
@@ -46055,6 +45761,47 @@
     "parentName": "Kyagos"
   },
   {
+    "id": "1058",
+    "name": "Jüt",
+    "type": "city",
+    "coordinates": [
+      29,
+      177
+    ],
+    "zoomLevel": 5,
+    "parentId": "981",
+    "relatedIds": [
+      "981",
+      "race-human",
+      "race-gnome-goshwen",
+      "race-orc-thrygun",
+      "4194",
+      "1183",
+      "1158",
+      "4165",
+      "4270",
+      "magic-languages",
+      "990",
+      "race-gnome-lacirean",
+      "1101",
+      "1084",
+      "nation-seyiki",
+      "manual-mph6mttf-l1v32",
+      "creature-orcs",
+      "magic-twyl"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "city",
+      "state",
+      "port",
+      "geography"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A port city of roughly twenty thousand people positioned on Kettle Bay, where the Westwilds coast meets the sea.",
+    "parentName": "Westwilds"
+  },
+  {
     "id": "manual-mphesawj-ib9en",
     "name": "Kaab",
     "type": "town",
@@ -46087,6 +45834,23 @@
     "tags": [],
     "atmosphere": "civilization",
     "parentName": "Lenora"
+  },
+  {
+    "id": "manual-mph5s13o-1icue",
+    "name": "Kababatia",
+    "type": "city",
+    "coordinates": [
+      326,
+      499
+    ],
+    "zoomLevel": 5,
+    "parentId": "1864",
+    "relatedIds": [
+      "1864"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "4436",
@@ -46159,6 +45923,23 @@
     "tags": [],
     "atmosphere": "civilization",
     "parentName": "Chaal Nazzerox"
+  },
+  {
+    "id": "manual-mph5rxdg-fne8f",
+    "name": "Kagarobya",
+    "type": "city",
+    "coordinates": [
+      336,
+      497
+    ],
+    "zoomLevel": 5,
+    "parentId": "1864",
+    "relatedIds": [
+      "1864"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "manual-mpghohae-t851o",
@@ -46447,6 +46228,27 @@
     "parentName": "Tamadrez"
   },
   {
+    "id": "24",
+    "name": "Karahoroz",
+    "type": "city",
+    "coordinates": [
+      520,
+      244
+    ],
+    "zoomLevel": 5,
+    "parentId": "18",
+    "relatedIds": [
+      "18",
+      "189",
+      "92"
+    ],
+    "loreFile": "Ve.md",
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "Avalon's eastern city, Karahoroz sits where the Honor River approaches Dern.",
+    "parentName": "Avalon"
+  },
+  {
     "id": "manual-mpihvpwz-853fy",
     "name": "Karamehmetler",
     "type": "town",
@@ -46698,6 +46500,25 @@
     "parentName": "Dhabisa"
   },
   {
+    "id": "2050",
+    "name": "Kazisezi",
+    "type": "city",
+    "coordinates": [
+      313,
+      517
+    ],
+    "zoomLevel": 5,
+    "parentId": "2049",
+    "relatedIds": [
+      "2049"
+    ],
+    "loreFile": "Aboyinzu.md",
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "A location in Kafula.",
+    "parentName": "Kafula"
+  },
+  {
     "id": "746",
     "name": "Kedari Emnath",
     "type": "wilderness",
@@ -46806,6 +46627,23 @@
     "tags": [],
     "atmosphere": "civilization",
     "parentName": "Roule"
+  },
+  {
+    "id": "manual-mph5rr54-p9cac",
+    "name": "Kenda",
+    "type": "city",
+    "coordinates": [
+      335,
+      502
+    ],
+    "zoomLevel": 5,
+    "parentId": "1864",
+    "relatedIds": [
+      "1864"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "manual-mpha3pvo-492u3",
@@ -47424,6 +47262,39 @@
     "parentName": "Shunde"
   },
   {
+    "id": "3750",
+    "name": "Kokotintin",
+    "type": "city",
+    "coordinates": [
+      210,
+      422
+    ],
+    "zoomLevel": 5,
+    "parentId": "3725",
+    "relatedIds": [
+      "3725",
+      "race-human",
+      "person-red-the-screaming-blade",
+      "4363",
+      "3151",
+      "3341",
+      "3178",
+      "3206",
+      "411",
+      "3761"
+    ],
+    "loreFile": "Upoceax.md",
+    "tags": [
+      "city",
+      "state",
+      "nation",
+      "free-isles"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "The jewel of the Free Isles and the wealthiest city in southern Alaria.",
+    "parentName": "Free Isles"
+  },
+  {
     "id": "3802",
     "name": "Kopanes",
     "type": "town",
@@ -47894,6 +47765,40 @@
     "atmosphere": "water",
     "blurb": "The defining feature of western Mueras: a maze of channels threading between cliff-walled islands, sea stacks, and submerged rock formations.",
     "parentName": "Mueras"
+  },
+  {
+    "id": "1084",
+    "name": "Lacire",
+    "type": "city",
+    "coordinates": [
+      104,
+      135
+    ],
+    "zoomLevel": 5,
+    "parentId": "1186",
+    "relatedIds": [
+      "1186",
+      "race-gnome-lacirean",
+      "1187",
+      "nation-postronamas-empire",
+      "1200",
+      "1183",
+      "998",
+      "981",
+      "1117",
+      "1101",
+      "nation-seyiki",
+      "race-grayls"
+    ],
+    "loreFile": "Clueanda.md",
+    "tags": [
+      "city",
+      "state",
+      "geography"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A city of perhaps fifteen thousand people built on and around the Springs of Vyowehr, deep within Ierya at the heart of the Walking Forest.",
+    "parentName": "Ierya"
   },
   {
     "id": "manual-mpii5xkq-wjemf",
@@ -49711,6 +49616,7 @@
       "magic-languages",
       "race-naruaghin",
       "magic-faesong",
+      "person-melera",
       "race-dwelyn",
       "2735"
     ],
@@ -50408,9 +50314,11 @@
       "plane-celestia",
       "magic-faesong",
       "creature-pixies",
+      "person-melera",
       "338",
       "race-krell",
-      "race-pixie"
+      "race-pixie",
+      "person-azus"
     ],
     "loreFile": "Ve.md",
     "tags": [
@@ -51000,6 +50908,35 @@
     "atmosphere": "nature",
     "blurb": "A mountain in Old Tolaria.",
     "parentName": "Old Tolaria"
+  },
+  {
+    "id": "2283",
+    "name": "Mountainveil",
+    "type": "city",
+    "coordinates": [
+      310,
+      537
+    ],
+    "zoomLevel": 5,
+    "parentId": "2201",
+    "relatedIds": [
+      "2201",
+      "race-human-vaelish",
+      "2267",
+      "creature-true-name",
+      "creature-dragons",
+      "race-dwarf-nydor"
+    ],
+    "loreFile": "Aboyinzu.md",
+    "tags": [
+      "fortress",
+      "hidden",
+      "force-leyline",
+      "vael"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A hidden fortress in the southern Dragon's Spine, built four centuries ago by survivors of the Kingdom of Vael after Kanzekill destroyed their realm.",
+    "parentName": "Dragon's Spine Coast"
   },
   {
     "id": "manual-mphbtt1b-0owfw",
@@ -51766,6 +51703,23 @@
     "tags": [],
     "atmosphere": "civilization",
     "parentName": "Shyona"
+  },
+  {
+    "id": "manual-mph5sdhn-bhumh",
+    "name": "Namdama",
+    "type": "city",
+    "coordinates": [
+      320,
+      488
+    ],
+    "zoomLevel": 5,
+    "parentId": "1864",
+    "relatedIds": [
+      "1864"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "manual-mpii1rg7-6byde",
@@ -52717,6 +52671,23 @@
     "tags": [],
     "atmosphere": "civilization",
     "parentName": "Nikpato"
+  },
+  {
+    "id": "manual-mph5w798-17o5s",
+    "name": "Nybuga",
+    "type": "city",
+    "coordinates": [
+      312,
+      493
+    ],
+    "zoomLevel": 5,
+    "parentId": "1864",
+    "relatedIds": [
+      "1864"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "970",
@@ -54187,6 +54158,23 @@
     "parentName": "Thunder Plains"
   },
   {
+    "id": "manual-mph9rf6r-m6007",
+    "name": "Peîndolyn",
+    "type": "city",
+    "coordinates": [
+      86,
+      208
+    ],
+    "zoomLevel": 5,
+    "parentId": "4175",
+    "relatedIds": [
+      "4175"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Aikon Tidal Islands"
+  },
+  {
     "id": "manual-mphdwy3e-jc5a0",
     "name": "Pelaka",
     "type": "town",
@@ -54578,28 +54566,6 @@
     "atmosphere": "water",
     "blurb": "The western coast of SW Urok curves inward to form Phiona Bay, a broad shallow anchorage sheltered by the Pearly Mountains' western extent.",
     "parentName": "Urok"
-  },
-  {
-    "id": "593",
-    "name": "Pholiki",
-    "type": "city",
-    "coordinates": [
-      272,
-      134
-    ],
-    "zoomLevel": 5,
-    "parentId": "591",
-    "relatedIds": [
-      "591",
-      "race-goblin-scalawag",
-      "529",
-      "533"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "Easternmost city-state, closest to Erasnus.",
-    "parentName": "Griselia"
   },
   {
     "id": "953",
@@ -55057,6 +55023,23 @@
     "parentName": "Iylovia"
   },
   {
+    "id": "manual-mpgc2etv-ce1go",
+    "name": "Prandionya",
+    "type": "city",
+    "coordinates": [
+      15,
+      17
+    ],
+    "zoomLevel": 5,
+    "parentId": "1321",
+    "relatedIds": [
+      "1321"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Anu'Itiklik"
+  },
+  {
     "id": "manual-mpifndok-s65ty",
     "name": "Prelapon River",
     "type": "water",
@@ -55456,6 +55439,26 @@
     "atmosphere": "civilization",
     "blurb": "Within the eastern Nysanna Range stands one of the most bizarre landmarks in the Northlands: Pyoa Noi, a hundred-mile-long stone serpent that twists through the…",
     "parentName": "Witvein"
+  },
+  {
+    "id": "4457",
+    "name": "Pyonokraus",
+    "type": "city",
+    "coordinates": [
+      73,
+      330
+    ],
+    "zoomLevel": 5,
+    "parentId": "4450",
+    "relatedIds": [
+      "4450",
+      "creature-titan"
+    ],
+    "loreFile": "Greenwater_Isles.md",
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "A city-state built into the skull of a dead titan.",
+    "parentName": "Zelidia"
   },
   {
     "id": "2804",
@@ -56371,6 +56374,23 @@
     "tags": [],
     "atmosphere": "civilization",
     "parentName": "Ubrik"
+  },
+  {
+    "id": "manual-mph5sb7x-i9lna",
+    "name": "Ruwe",
+    "type": "city",
+    "coordinates": [
+      325,
+      489
+    ],
+    "zoomLevel": 5,
+    "parentId": "1864",
+    "relatedIds": [
+      "1864"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Dalizi (Confederation)"
   },
   {
     "id": "837",
@@ -57999,27 +58019,6 @@
     "parentName": "Pesalolo"
   },
   {
-    "id": "596",
-    "name": "Shinishini",
-    "type": "city",
-    "coordinates": [
-      248,
-      136
-    ],
-    "zoomLevel": 5,
-    "parentId": "591",
-    "relatedIds": [
-      "591",
-      "race-goblin-scalawag",
-      "529"
-    ],
-    "loreFile": "Clueanda.md",
-    "tags": [],
-    "atmosphere": "civilization",
-    "blurb": "Interior city-state known for its performers.",
-    "parentName": "Griselia"
-  },
-  {
     "id": "414",
     "name": "Shipmarsh",
     "type": "city",
@@ -59336,6 +59335,28 @@
     "parentName": "Adron"
   },
   {
+    "id": "4486",
+    "name": "South Reach",
+    "type": "town",
+    "coordinates": [
+      77,
+      373
+    ],
+    "zoomLevel": 5,
+    "parentId": "4446",
+    "relatedIds": [
+      "4446",
+      "4392",
+      "4488",
+      "4471"
+    ],
+    "loreFile": "Greenwater_Isles.md",
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "The southern coast of SW Urok curves from Beauty Bay to the Gulf of Xoth, a stretch of shoreline that serves as the region's maritime…",
+    "parentName": "Urok"
+  },
+  {
     "id": "2145",
     "name": "South Wall",
     "type": "wilderness",
@@ -60375,6 +60396,31 @@
     "parentName": "Plains of Oblivion"
   },
   {
+    "id": "3226",
+    "name": "Syvlius",
+    "type": "city",
+    "coordinates": [
+      361,
+      352
+    ],
+    "zoomLevel": 5,
+    "parentId": "3206",
+    "relatedIds": [
+      "3206",
+      "race-sylthik",
+      "race-dwarf-drasnian",
+      "faction-dead-moon-tribe",
+      "3228",
+      "3208",
+      "3214"
+    ],
+    "loreFile": "Rimihuica.md",
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "Status: Destroyed",
+    "parentName": "Kyagos"
+  },
+  {
     "id": "1596",
     "name": "Tacuarembo",
     "type": "town",
@@ -61111,6 +61157,38 @@
     "parentName": "Mkinti"
   },
   {
+    "id": "loc-the-binding-house",
+    "name": "The Binding-House",
+    "type": "ruins",
+    "coordinates": [
+      211,
+      184
+    ],
+    "zoomLevel": 5,
+    "parentId": "652",
+    "relatedIds": [
+      "652",
+      "event-the-glassing",
+      "creature-the-prime-engine",
+      "658",
+      "loc-the-jahazai-cut",
+      "loc-the-dry-well",
+      "plane-malstaris",
+      "race-human-shapers",
+      "659",
+      "magic-deoric",
+      "creature-titan"
+    ],
+    "tags": [
+      "ederhi",
+      "ruins",
+      "binding-house"
+    ],
+    "atmosphere": "dangerous",
+    "blurb": "The sand-drowned Ederhi hall where the empire's prime mover kneels bound in a titan-bone circle, one stroke freshly scratched through.",
+    "parentName": "Kazül"
+  },
+  {
     "id": "2317",
     "name": "The Birintine River",
     "type": "water",
@@ -61438,6 +61516,33 @@
     "parentName": "Byvarnül Lake"
   },
   {
+    "id": "loc-the-dry-well",
+    "name": "The Dry Well",
+    "type": "poi",
+    "coordinates": [
+      209,
+      182
+    ],
+    "zoomLevel": 5,
+    "parentId": "652",
+    "relatedIds": [
+      "652",
+      "loc-the-jahazai-cut",
+      "faction-the-unbinding",
+      "659",
+      "daemon-asha"
+    ],
+    "tags": [
+      "poi",
+      "kazul",
+      "jahazai",
+      "cult"
+    ],
+    "atmosphere": "civilization",
+    "blurb": "A long-dry desert well marked with a dead goddess's signs, where the Unbinding prays and a caved-in Ederhi channel drops toward the buried hall.",
+    "parentName": "Kazül"
+  },
+  {
     "id": "1488",
     "name": "The Dying One",
     "type": "poi",
@@ -61655,6 +61760,33 @@
     "atmosphere": "nature",
     "blurb": "The two massive peaks that make up almost all of Echea's territory.",
     "parentName": "Echea"
+  },
+  {
+    "id": "loc-the-jahazai-cut",
+    "name": "The Jahazai Cut",
+    "type": "poi",
+    "coordinates": [
+      210,
+      183
+    ],
+    "zoomLevel": 5,
+    "parentId": "652",
+    "relatedIds": [
+      "652",
+      "person-davret",
+      "658",
+      "event-the-glassing",
+      "659",
+      "creature-titan"
+    ],
+    "tags": [
+      "dig",
+      "expedition",
+      "ederhi"
+    ],
+    "atmosphere": "dangerous",
+    "blurb": "A shaft camp sunk into the Jahazai dunes, racing toward a buried Ederhi binding-house — the dig whose pace every faction needs and fears.",
+    "parentName": "Kazül"
   },
   {
     "id": "4037",
@@ -62275,6 +62407,27 @@
     "parentName": "Urok"
   },
   {
+    "id": "68",
+    "name": "The Swallowing Mire",
+    "type": "town",
+    "coordinates": [
+      566,
+      303
+    ],
+    "zoomLevel": 5,
+    "parentId": "61",
+    "relatedIds": [
+      "61",
+      "94",
+      "96"
+    ],
+    "loreFile": "Ve.md",
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "A vast bog in southern Blyss where the boundary between land and water dissolves entirely.",
+    "parentName": "Blyss"
+  },
+  {
     "id": "4030",
     "name": "The Syla Mur",
     "type": "water",
@@ -62449,7 +62602,8 @@
       "magic-faesong",
       "245",
       "224",
-      "creature-pixies"
+      "creature-pixies",
+      "person-melera"
     ],
     "loreFile": "Ve.md",
     "tags": [],
@@ -62609,6 +62763,23 @@
     "parentName": "Lenora"
   },
   {
+    "id": "manual-mph5s9if-eji1k",
+    "name": "Thimuru",
+    "type": "city",
+    "coordinates": [
+      323,
+      495
+    ],
+    "zoomLevel": 5,
+    "parentId": "1864",
+    "relatedIds": [
+      "1864"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Dalizi (Confederation)"
+  },
+  {
     "id": "3304",
     "name": "Thizun",
     "type": "ruins",
@@ -62760,6 +62931,23 @@
     "atmosphere": "civilization",
     "blurb": "A southern town near the Bejeweled Palace, positioned to watch the cursed structure without getting too close.",
     "parentName": "Mkinti"
+  },
+  {
+    "id": "manual-mpig9391-hguod",
+    "name": "Tilinki",
+    "type": "city",
+    "coordinates": [
+      11,
+      163
+    ],
+    "zoomLevel": 5,
+    "parentId": "1114",
+    "relatedIds": [
+      "1114"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Piktiniti Desert"
   },
   {
     "id": "1736",
@@ -66412,6 +66600,23 @@
     "parentName": "Argysis"
   },
   {
+    "id": "manual-mpha56zq-9349z",
+    "name": "Wisten Wood",
+    "type": "town",
+    "coordinates": [
+      168,
+      191
+    ],
+    "zoomLevel": 5,
+    "parentId": "2484",
+    "relatedIds": [
+      "2484"
+    ],
+    "tags": [],
+    "atmosphere": "civilization",
+    "parentName": "Enymu"
+  },
+  {
     "id": "4468",
     "name": "Wister Valley",
     "type": "wilderness",
@@ -66544,6 +66749,35 @@
     "tags": [],
     "atmosphere": "water",
     "parentName": "Malo Kon Greikh"
+  },
+  {
+    "id": "4467",
+    "name": "Xi Chin",
+    "type": "city",
+    "coordinates": [
+      78,
+      349
+    ],
+    "zoomLevel": 5,
+    "parentId": "4446",
+    "relatedIds": [
+      "4446",
+      "race-mira",
+      "race-gnome-techgnomes",
+      "race-human",
+      "race-dwarf-drasnian",
+      "4466",
+      "4363",
+      "4468",
+      "4392",
+      "453",
+      "4471"
+    ],
+    "loreFile": "Greenwater_Isles.md",
+    "tags": [],
+    "atmosphere": "civilization",
+    "blurb": "A marble city grown into the wreck of a fallen Mira orb-ship, high in the Tethryns, whose aura traps anyone who stays past a few days.",
+    "parentName": "Urok"
   },
   {
     "id": "manual-mph6558x-37uls",

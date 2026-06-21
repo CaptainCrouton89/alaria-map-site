@@ -4,7 +4,7 @@ name: "The Swallowing Mire"
 entityType: town
 blurb: "A vast bog in southern Blyss where the boundary between land and water dissolves entirely."
 coordinates: [566, 303]
-zoomLevel: 4
+zoomLevel: 5
 sources: ["all_sections_formatted/Ve.md#L591"]
 relations:
   - { rel: spatial, kind: within, target: "61" }

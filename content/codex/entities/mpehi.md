@@ -5,7 +5,7 @@ entityType: city
 blurb: "The city of gold and chains, where a dragon sleeps beneath the streets and the ruling family's touch turns flesh to metal."
 coordinates: [203, 419]
 zoomLevel: 4
-tags: ["city", "state", "nation", "free-isles"]
+tags: ["citystate", "city", "state", "nation", "free-isles"]
 sources: ["all_sections_formatted/Upoceax.md#L3381"]
 relations:
   - { rel: spatial, kind: within, target: "3725" }

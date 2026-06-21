@@ -1,0 +1,26 @@
+id: driftnit-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Driftnit"
+subtitle: "Tiny aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "tiny and weightless"
+  hp: 25
+  hitDice: "7d4 + 7"
+  speed: { fly: 30, hover: true }
+abilities: { str: 2, dex: 16, con: 12, int: 5, wis: 11, cha: 12 }
+skills: { stealth: 5 }
+conditionImmunities:
+  - "prone"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Cling"
+    text: "A creature the Driftnit has attached to (see Burrowing Itch) has its passive Perception reduced by 2 and makes Constitution saving throws to maintain concentration at disadvantage as the itch nags under thought. A creature can scrape the Driftnit loose with an action and a successful DC 12 Dexterity check, or kill it; until then it rides along, weightless, unbothered by being struck at while it clings to a mind in motion."
+  - name: "Maddening in a Calm"
+    text: "Alone, a Driftnit is a trifle. But against a mind with no other noise in it — a creature that is unconscious, becalmed, or otherwise quiet — the single itch fills the whole of the silence. Such a creature with a Driftnit attached must succeed on a DC 11 Charisma saving throw at the end of each hour or take 2 (1d4) psychic damage and wake or stir, unable to rest, for as long as the nit holds."
+actions:
+  - name: "Burrowing Itch"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 3 (1d4 + 1) psychic damage, and the Driftnit attaches to the target's mind (see Cling)."

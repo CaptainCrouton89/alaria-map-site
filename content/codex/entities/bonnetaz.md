@@ -4,7 +4,7 @@ name: "Bonnetaz"
 entityType: city
 blurb: "Bonnetaz rises from the Salt Flats like a fever dream—towers of white salt-brick and bone, their surfaces carved with geometric patterns that catch the light."
 coordinates: [198, 395]
-zoomLevel: 4
+zoomLevel: 5
 tags: ["city", "state", "nation"]
 sources: ["all_sections_formatted/Upoceax.md#L2854"]
 relations:

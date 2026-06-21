@@ -1,0 +1,40 @@
+id: stillreek-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Stillreek"
+subtitle: "Large elemental (gas), unaligned"
+defense:
+  ac: 11
+  acSource: "formless"
+  hp: 60
+  hitDice: "7d10 + 21"
+  speed: { walk: 20 }
+abilities: { str: 12, dex: 8, con: 16, int: 3, wis: 10, cha: 6 }
+damageImmunities:
+  - "fire, poison"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Pools and Sinks"
+    text: "The stillreek is heavier than clean air. It cannot rise off the ground and flows downhill to fill the lowest enclosed space available, occupying that space the way water would. In open, moving air it disperses (see Dispersed by Wind) and cannot hold together."
+  - name: "Scalding Vapour"
+    text: "A creature that starts its turn in the stillreek's space, or enters it for the first time on a turn, must succeed on a DC 13 Constitution saving throw or take 10 (3d6) fire damage and be poisoned until the start of its next turn. A creature that is holding its breath or does not breathe is unaffected by the poisoned condition but still takes the scald."
+  - name: "Dispersed by Wind"
+    text: "A strong wind (such as that of a *gust of wind* spell, a bellows, or open weather) scatters the stillreek: it loses this space and re-forms only after the air goes still again, which can take minutes in shelter and far longer in the open. While dispersed it deals no damage. This is the reliable way to clear it from a hollow."
+actions:
+  - name: "Smother"
+    text: "The stillreek surges over one creature it shares space with. The target must succeed on a DC 13 Constitution saving throw or begin to suffocate as scalding vapour fills its lungs, unable to speak or cast a spell with a verbal component until it leaves the stillreek's space and takes a turn in clean air. On a success the target takes 7 (2d6) fire damage instead."

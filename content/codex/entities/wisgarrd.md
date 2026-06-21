@@ -2,6 +2,7 @@
 id: "4485"
 name: "Wisgarrd"
 entityType: city
+tags: ["citystate"]
 blurb: "A dwarven city-state inland from Maun, built into the foothills where the Pearly Mountains descend toward the coast."
 coordinates: [84, 365]
 zoomLevel: 4

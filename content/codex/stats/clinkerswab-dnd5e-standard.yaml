@@ -1,0 +1,38 @@
+id: clinkerswab-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Clinkerswab"
+subtitle: "Small construct, unaligned"
+defense:
+  ac: 15
+  acSource: "plated forge-iron"
+  hp: 50
+  hitDice: "9d6 + 18"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 15, dex: 8, con: 14, int: 4, wis: 8, cha: 5 }
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Self-Repair"
+    text: "At the start of its turn, the Clinkerswab regains 5 hit points unless it has taken fire or acid damage since its last turn — heat and corrosion are the two things its scavenged repairs cannot keep up with. If it has at least 1 hit point, it reseats joints with struts pried from dead forges."
+  - name: "Debris Logic"
+    text: "The Clinkerswab does not register creatures as threats, only as loose matter to be cleared from its floor. It directs all its effort at any creature standing on the smithy-shelf it tends and entirely ignores a creature that has left the shelf or that it cannot push toward an edge. It follows a fixed, age-old sweep-pattern that an observer can learn (a successful DC 13 Wisdom (Perception) check over a round of watching)."
+  - name: "Immutable Form"
+    text: "The Clinkerswab is immune to any spell or effect that would alter its form."
+actions:
+  - name: "Multiattack"
+    text: "The Clinkerswab makes one Sweep Arm attack and uses Push to the Edge."
+  - name: "Sweep Arm"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (1d10 + 2) bludgeoning damage."
+  - name: "Push to the Edge"
+    text: "The Clinkerswab drives its scraping arm low against one Large or smaller creature within 5 feet, working it toward the lip of the shelf. The target must succeed on a DC 12 Strength saving throw or be pushed 10 feet directly away from the Clinkerswab and knocked prone. A creature pushed past the edge of the smithy-shelf falls toward the drop below the underside unless it can catch hold."

@@ -2,6 +2,7 @@
 id: "1961"
 name: "Mgangugu"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [320, 521]
 zoomLevel: 4

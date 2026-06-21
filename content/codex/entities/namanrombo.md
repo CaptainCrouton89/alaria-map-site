@@ -2,6 +2,7 @@
 id: "1941"
 name: "Namanrombo"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [298, 497]
 zoomLevel: 4

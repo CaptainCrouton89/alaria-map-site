@@ -8,6 +8,9 @@ relations:
   - { rel: polity, kind: rivalOf, target: "creature-tepheranos" }
   - { rel: history, kind: participatedIn, target: "event-the-dragon-betrayal" }
   - { rel: history, kind: participatedIn, target: "event-return-of-dragons" }
+role: lurker
+statblocks:
+  - { id: black-dragon-dnd5e, system: dnd5e, label: "Black Dragon", cr: 14 }
 review:
   aiWritten: false
   action: keep

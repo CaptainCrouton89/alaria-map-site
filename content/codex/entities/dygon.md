@@ -4,8 +4,8 @@ name: "Dygon"
 entityType: city
 blurb: "A city-state within Griselia."
 coordinates: [271, 137]
-zoomLevel: 5
-tags: ["city", "state", "nation"]
+zoomLevel: 4
+tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L649"]
 relations:
   - { rel: spatial, kind: within, target: "591" }

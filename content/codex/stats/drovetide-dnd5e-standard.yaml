@@ -1,0 +1,36 @@
+id: drovetide-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Drovetide"
+subtitle: "Gargantuan swarm of Tiny beasts, unaligned"
+defense:
+  ac: 13
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 40, burrow: 10 }
+abilities: { str: 6, dex: 16, con: 16, int: 4, wis: 12, cha: 8 }
+skills: { perception: 3 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Swarm"
+    text: "The drove occupies another creature's space and vice versa, and can move through any opening large enough for a Tiny beast. It can't regain hit points or gain temporary hit points."
+  - name: "Tide of Grass"
+    text: "The drove does not run in a body. It runs as a moving line a quarter-mile wide, a hiss and shudder passing through the grass with nothing clearly visible inside it. A creature that cannot see the swarm itself still knows roughly where its front is by the wave it pushes through the field."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 14 (4d6) piercing damage, or 7 (2d6) if the swarm has half its hit points or fewer."
+  - name: "Driving Clamor (Recharge 4-6)"
+    text: "The drove throws up a wall of sound and motion to one side of itself. Each creature of the drove's choice within 30 feet that can hear it must succeed on a DC 13 Wisdom saving throw or, on its next turn, move its full speed in a direction the drove chooses — toward whatever the drove is herding it at. A creature that has nowhere open to flee in that direction is instead frightened of the swarm until the end of its next turn."

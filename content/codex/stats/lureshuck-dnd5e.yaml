@@ -1,0 +1,27 @@
+id: lureshuck-dnd5e
+system: dnd5e
+variant: standard
+label: "Lureshuck"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 52
+  hitDice: "7d10 + 14"
+  speed: { walk: 10 }
+abilities: { str: 17, dex: 8, con: 15, int: 3, wis: 10, cha: 12 }
+damageVulnerabilities:
+  - "fire"
+senses: { tremorsense: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "False Court"
+    text: "The lureshuck throws a hollow glamour of pale lights and faint song, mimicking a gathered fae court where none remains. A creature that sees or hears it must succeed on a DC 11 Wisdom saving throw or move toward the grove on its turn, certain that water, help, or some wonder waits there. The creature repeats the save at the end of each of its turns and whenever it takes damage."
+  - name: "False Seeming"
+    text: "While it stays motionless, the lureshuck is indistinguishable from ordinary dead desert brush."
+actions:
+  - name: "Multiattack"
+    text: "The lureshuck makes two Constricting Bough attacks. It can grapple two targets at once."
+  - name: "Constricting Bough"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 8 (1d10 + 3) bludgeoning damage, and a Large or smaller target is grappled (escape DC 13)."

@@ -1,0 +1,62 @@
+---
+id: "creature-namelist"
+name: "The Namelist"
+entityType: creature
+blurb: "A grief-haunt that cannot harm you until it names a real dead person and how they died — and turns lethal once its names run out."
+tags: ["creature", "aberration", "daemon-cult", "grief-haunt", "lurker"]
+weight: standard
+atmosphere: sacred
+relations:
+  - { rel: culture, kind: worships, target: "daemon-ash-bearer", note: "it keeps the Ash-Bearer's recitation rite — a prayer is the name of one dead person, the year, and the manner — but it keeps it alone and starving, reciting the dead it carries because it must, and turning to make new dead when the names give out" }
+  - { rel: culture, kind: originatedIn, target: "2862", note: "rose at Aglip Scha among the un-recited plague-dead and the mortality-pilgrims who sit with them; the village half-died of the Weeping Rot and fled, leaving the dead unnamed where they fell" }
+role: lurker
+statblocks:
+  - { id: namelist-dnd5e, system: dnd5e, label: "Standard", cr: 4 }
+review:
+  aiWritten: false
+  action: keep
+---
+The Namelist cannot hurt you until it has named someone who died and said how. It is a grief held too long and given a shape, and the shape keeps the one rule the grief was built on: that no death may be acted on until it has first been witnessed. So before it can lift a hand against the living it must recite a real person who is dead, their name and the manner of their dying, aloud and true, and only then is it loosed to strike. The recitation is not mercy and it is not warning, though it works as both. It is the price the thing pays itself for permission, and it pays it every time, and the danger is entirely in what happens when it has no more names to pay with.
+
+### The witness
+
+A Namelist carries a list. The names are real and the deaths are real, gathered from the dead it has sat with, and it speaks them one at a time, slowly, in the flat exact voice of a thing reciting an account it cannot get wrong. While it has names left it is almost gentle. It comes on a person reciting, working down its list, and the recitation is its tell and its leash both: a party that hears it naming the dead in the dark has a moment, the length of one name, before the named permission comes due and the thing is allowed to move on them. People who have lived through an encounter describe the awful patience of it, the sense of being read a roll of strangers' funerals by something that means you no harm yet and is only working through the necessary words first. It is a lurker that announces itself, and the announcement is the worst part, because you can count down your own turn in it.
+
+This is where people make the mistake that gets them killed. A Namelist is not undead. No one died into it and no road runs under it; the dead it names went their three ways at their own deaths and never came back, and turning it does nothing, prayer for the dead does nothing, because there is no dead person in it to lay down. It is grief itself, the unspent witnessing of the conquered and the forgotten, worn into a thing that walks. Treat it as a ghost to be exorcised and you have brought the wrong tool, and you have used up the time you could have spent on the only thing that actually moves it, which is the list.
+
+### When the names run out
+
+The list is finite, and a Namelist spends it. Every recitation is a name struck through, said and done with, and a thing that recites to earn each strike works down toward an empty roll. An emptied Namelist is the catastrophe. With no death left to witness and no permission left to earn, it stops needing the rite at all and starts making the deaths it requires, killing the living not as prey but as raw material, so that it will have a fresh name and a fresh manner to recite and be loosed again. A starved Namelist does not recite first. It kills first and recites after, over the body, adding the death it just made to a list it has begun keeping again from nothing. The places it is most dangerous are not the ones thick with the remembered dead. They are the ones where the names have been let lapse, where a village stopped saying its dead aloud and a haunt that lived on the saying ran dry.
+
+That is also the way to lay one to rest, and it is not a fight. A Namelist holds names that the living have stopped holding, the dead that were left unwitnessed, and what it wants underneath the killing is for the witnessing to be finished and the names given back to people who will keep them. Find whose dead it carries. Say the names with it, complete the account it has only half-kept, give the dead back to a living memory that will hold them, and the haunt comes apart gently, each completed name lifting off it like a debt paid, until there is nothing left to walk because there is nothing left unwitnessed. The grief was only ever waiting to be shared. The horror is what it does when no one will share it.
+
+### Hooks
+
+*The roll in the empty village.* A hamlet that lost half its people in a bad winter stopped naming its dead, the way the grieving sometimes do to get through, and within a season something began reciting them at the treeline at night — first the winter's dead, correctly, and then, when those ran out, the living, one by one, the night before each was found dead. The hamlet thinks it is cursed. It is being read its own roll, and the reciter is nearly to the bottom of the names it started with.
+
+*The pilgrim who fed it.* A mortality-pilgrim who came to Aglip Scha to sit with the plague-dead has been giving the Namelist names on purpose, reciting the village's lost to it through the nights, and has kept it gentle and full for a year doing so. Now the pilgrim is dying, and when the recitations stop the thing will empty, and the pilgrim wants someone to take up the saying or to end the haunt before it starves. Either is a season of work and the pilgrim has weeks.
+
+*The names that are wrong.* A Namelist has been heard reciting deaths that have not happened yet, naming living people and a manner of dying, and the named have begun to die exactly as recited. Either the thing has run empty and is choosing its raw material in advance, announcing the dead it intends to make, or someone has learned to feed it false names and aim it. The difference matters to everyone whose name has not yet come up.
+
+<!-- author-notes -->
+GM answers (mysteries-must-have-answers):
+
+WHAT IT IS / NICHE. A CR4 aberration (grief-haunt), role: lurker — the batch's low-mid entry. Concept off daemon-ash-bearer.md: "The cult does not pray. It recites. A prayer is the name of a specific dead person, the year they died, and the manner... any year a name is still spoken aloud is a year their war is unfinished" + "A worshipper who forgets a name is considered to have dropped a coal from the hearth." I built the haunt as that recitation-rite given a body and a hard constraint: it CANNOT act against the living until it has witnessed (named + manner) a real death — the Witness Compulsion — and it is most dangerous STARVED, when the names run out and it makes new dead to recite (Starved of Names). Lurker expression: it telegraphs (recites) before it can strike while fed, and ambush-kills first when empty — an inverted lurker whose tell is a countdown.
+
+CANON / DAEMON. The Ash-Bearer: rising cohort, recent (~3,020 SD) — ALIVE, no Golden-Age date. Domain consumed verbatim (war-witness / survival of the conquered / recitation of the burnt / the forgotten name as the cult's defeat). NUANCE FLAGGED: the Ash-Bearer's canonical dead are CONQUEST/war-dead (Chimean invasion, Hell Creek Fieri, refugee enclaves); Aglip Scha's dead are PLAGUE-dead (the Weeping Rot). I did NOT claim Aglip Scha is a conquest site. I generalized the daemon's rite to its underlying principle — the un-witnessed dead, erased by whatever cause (here, plague + flight that "left the dead unnamed where they fell," straight from aglip-scha.md: "The dead remain where they fell, and the faithful come to sit among them"). The worships note frames the haunt as keeping the recitation rite "alone and starving," i.e. the rite without the cult's discipline. This is a deliberate, flagged extension of the daemon's domain from war-erasure to erasure-in-general, NOT a contradiction of the daemon's war-witness identity (the cult proper stays about the conquered; the haunt is the rite gone feral at a different kind of unwitnessed death).
+
+REASON IT EXISTS HERE. Aglip Scha (id 2862, verified ruins): "A village abandoned during a plague called the Weeping Rot, now a pilgrimage site for death-cultists, plague-doctors, and those who seek to understand mortality. The dead remain where they fell, and the faithful come to sit among them." This is the ideal cradle for a recitation-haunt: un-buried, un-recited dead + pilgrims who already sit with them and could recite them. Hook 2 (the mortality-pilgrim feeding it names) and the seed's "Aglip Scha or a refugee ruin" option both land here. Used as the originatedIn target.
+
+EDGES (verified TYPE + existence). TWO edges:
+- culture/worships → daemon-ash-bearer (confirmed entityType: daemon) — the required spine; the haunt keeps the daemon's recitation rite. Correct wave-5 use.
+- culture/originatedIn → 2862 Aglip Scha (verified ruins) — geographic origin. Edge KIND originatedIn accepts a place; 2862 is a place. Both one-direction; reverses compute. The two edges answer different questions (whose rite / where it rose) and don't redundantly overlap.
+
+DEDUP / WHAT IT IS NOT (in-body). Nearest neighbor by FAR is creature-litanarch (a spirit that also deals in the names of the dead). Hard-distinguished, though not by name in-body since they don't co-occur — the in-body "not undead / it is grief itself" paragraph draws the line a reader needs: the Namelist holds ordinary names-and-manners (public memory, a funeral roll), NOT true-name spirit-strands; it does not HOARD or KEEP the dead (the litanarch's accumulation) and has no power over the spirit-strand at all — the dead it names "went their three ways and never came back." It witnesses; the litanarch owns. Logged explicitly: Namelist = witness-compulsion grief-haunt (Ash-Bearer), litanarch = true-name hoard-sovereign (Borráath); same subject matter (names of the dead), opposite operation and different strand-status. Also distinct from the same batch's Oathwrack (a true-name spirit that knows ONE name, the oath-name) — the Namelist knows MANY ordinary death-names and no true names. The "not undead" disclaimer is carried HERE and nowhere else in the batch (stated mid-body, second section, never the opener, with rotated wording — "no one died into it and no road runs under it").
+
+RESOLUTION BEAT = NONE. The lay-to-rest (complete the witnessing, give the names back to living memory, the haunt comes apart) is a "laying to rest" cure, not one of the four banned beats. Explicitly NOT a rescue-clock (the hooks are about the list running dry and the witnessing, not "save the victim in N rounds"), NOT self-renews (completing the names ENDS it for good), NOT disgorge, NOT corpse-becomes-next. NO residue section (a laid-to-rest grief leaves nothing — it "comes apart gently"; said in-clause).
+
+VOICE. No boldface, straight quotes, definitional opening via constraint ("cannot hurt you until it has named someone who died and said how" — a different opener-shape from the Arrears' metaphor, the Spurgall's species-definition, and the Sanguard's "forty years... stood up"). Burstiness, no rule-of-three. Section shape: opener → the witness (the rite + the tell) → when the names run out (the danger + the cure folded in) → hooks. No residue closer. Hook quest-givers unnamed (no scholar attribution); Aglip Scha named for autolink.
+
+NAME. "Namelist" = name + list (a roll of the dead it recites). grep head-check: "-list" appears only as a substring in unrelated bodies; no creature NAMED X-list exists — fresh head, batch's only one. Slug creature-namelist grep-clean. Seed-assigned name kept.
+
+STATBLOCK. namelist-dnd5e CR4, PB+2. Medium aberration. HP 78 (12d8+24; flat 24 = CON+2 × 12). Witness Compulsion + Starved of Names carry the fiction (cannot attack a creature until it Names a real death as a bonus action; when its list empties it attacks freely to make new dead). Mourning Touch +5 melee spell (3 DEX +2), 3d8=13 psychic. Recited Death DC 13 WIS (8+2+3). Incorporeal Passage. Lurker. WIS 16; Perception +5, Stealth +5 → passive 15. No legendary. statlint target 0w.

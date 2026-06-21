@@ -2,6 +2,7 @@
 id: "1967"
 name: "Mukorita"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [342, 528]
 zoomLevel: 4

@@ -2,6 +2,7 @@
 id: "1970"
 name: "Kyedibugyo"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [342, 544]
 zoomLevel: 4

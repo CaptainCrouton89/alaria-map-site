@@ -1,0 +1,29 @@
+id: whipleaf-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Whipleaf"
+subtitle: "Medium swarm of Tiny plants, unaligned"
+defense:
+  ac: 13
+  hp: 22
+  hitDice: "5d8"
+  speed: { walk: 10, climb: 40 }
+abilities: { str: 6, dex: 16, con: 11, int: 2, wis: 12, cha: 5 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities: ["charmed", "frightened", "grappled", "paralyzed", "petrified", "prone", "restrained", "stunned"]
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny plant. The swarm can't regain hit points or gain temporary hit points."
+  - name: "False Appearance"
+    text: "While the swarm hangs motionless among the boughs, it is indistinguishable from an ordinary curtain of canopy vine."
+actions:
+  - name: "Lashes"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target in the swarm's reach. *Hit:* 10 (4d4) slashing damage, or 5 (2d4) slashing damage if the swarm has half its hit points or fewer."
+bonusActions:
+  - name: "Whip and Withdraw"
+    text: "The swarm moves up to 20 feet through the canopy without provoking opportunity attacks."

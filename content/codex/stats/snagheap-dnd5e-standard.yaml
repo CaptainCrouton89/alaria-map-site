@@ -1,0 +1,34 @@
+id: snagheap-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Snagheap"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 136
+  hitDice: "16d10 + 48"
+  speed: { walk: 20 }
+abilities: { str: 18, dex: 8, con: 16, int: 2, wis: 8, cha: 3 }
+saves: { str: 7, con: 6 }
+damageVulnerabilities: ["fire"]
+damageResistances:
+  - "bludgeoning, piercing"
+conditionImmunities: ["blinded", "deafened", "exhaustion", "frightened"]
+senses: { blindsight: 30, tremorsense: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Earth-Song Animation"
+    text: "The snagheap has no mind of its own. It stands and moves only while the old Gaeic earth-song stirs the dead wood heaped in it. When reduced to 0 hit points it collapses into an inert pile of deadfall; where the song still sounds in that ground, a new snagheap gathers itself from the same wood over the following season."
+  - name: "False Appearance"
+    text: "While the snagheap remains motionless, it is indistinguishable from an ordinary heap of storm-fallen timber and brush."
+  - name: "Loose Tangle"
+    text: "The snagheap is a heap of dead wood, not a solid body. Piercing and slashing weapons and nonmagical missiles pass through the tangle and deal reduced damage to it, but fire catches in the dry deadfall and burns fast."
+actions:
+  - name: "Multiattack"
+    text: "The snagheap makes two slam attacks. If it has a creature smothered, it can use Smother in place of one slam."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage."
+  - name: "Smother"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one Medium or smaller target. *Hit:* the target is grappled (escape DC 15) and pulled into the heap. Until the grapple ends the target is restrained, blinded, unable to breathe, and takes 11 (2d6 + 4) bludgeoning damage at the start of each of the snagheap's turns. The snagheap can smother only one creature at a time and moves at half speed while it does."

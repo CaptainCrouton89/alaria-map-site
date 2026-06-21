@@ -2,6 +2,7 @@
 id: "1273"
 name: "Solhalven"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state north of the Blistering Mountains, home to the valkyries."
 coordinates: [331, 42]
 zoomLevel: 4

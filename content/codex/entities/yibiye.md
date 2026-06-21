@@ -5,7 +5,7 @@ entityType: city
 blurb: "The warded city, where ancient magic guards the harbor and old grudges run deeper than the sea."
 coordinates: [206, 413]
 zoomLevel: 4
-tags: ["city", "state", "nation", "free-isles"]
+tags: ["citystate", "city", "state", "nation", "free-isles"]
 sources: ["all_sections_formatted/Upoceax.md#L3555"]
 relations:
   - { rel: spatial, kind: within, target: "3725" }

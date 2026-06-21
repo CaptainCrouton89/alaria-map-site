@@ -4,8 +4,8 @@ name: "Codunp"
 entityType: city
 blurb: "A city-state within Griselia."
 coordinates: [251, 138]
-zoomLevel: 5
-tags: ["city", "state", "nation"]
+zoomLevel: 4
+tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L589"]
 relations:
   - { rel: spatial, kind: within, target: "591" }

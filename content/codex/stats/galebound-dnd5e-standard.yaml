@@ -1,0 +1,41 @@
+id: galebound-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Galebound"
+subtitle: "Medium elemental (air-bound), unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "6d8 + 18"
+  speed: { walk: 0, fly: 40, hover: true }
+abilities: { str: 8, dex: 16, con: 16, int: 7, wis: 12, cha: 10 }
+saves: { wis: 3 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Diffuse Form"
+    text: "The galebound can move through a space as narrow as 1 inch wide without squeezing, and can enter and occupy a space sealed against air no tighter than a closed door. It can't pass a barrier that is genuinely airtight."
+  - name: "Air Form"
+    text: "The galebound is never wholly in one place — it is the draft in the sealed room and the breath felt on a bare ridge with no weather to explain it. While it takes no action and does not attack, it has advantage on Dexterity (Stealth) checks made to hide in the open air, and creatures have disadvantage on Wisdom (Perception) checks to pinpoint it by sight alone."
+  - name: "Unquiet Remnant"
+    text: "The galebound reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that would restore it to life or lay it to rest simply fail; the strand the wind displaced cannot be called back once it scatters."
+actions:
+  - name: "Scouring Wind"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage as a sheet of grit-laden air flays the target."
+  - name: "Howling Gust"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 30/120 ft., one target. *Hit:* 8 (1d10 + 3) bludgeoning damage. If the target is a creature of Large size or smaller, it must succeed on a DC 13 Strength saving throw or be pushed 10 feet directly away from the galebound."

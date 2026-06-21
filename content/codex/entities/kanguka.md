@@ -2,6 +2,7 @@
 id: "1947"
 name: "Kanguka"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [308, 504]
 zoomLevel: 4

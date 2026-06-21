@@ -2,9 +2,10 @@
 id: "596"
 name: "Shinishini"
 entityType: city
+tags: ["citystate"]
 blurb: "Interior city-state known for its performers."
 coordinates: [248, 136]
-zoomLevel: 5
+zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L1237"]
 relations:
   - { rel: spatial, kind: within, target: "591" }

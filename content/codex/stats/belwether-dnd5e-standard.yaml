@@ -1,0 +1,32 @@
+id: belwether-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Belwether"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 110
+  hitDice: "13d10 + 39"
+  speed: { walk: 40 }
+abilities: { str: 16, dex: 12, con: 16, int: 10, wis: 15, cha: 18 }
+saves: { wis: 5, cha: 7 }
+skills: { perception: 5 }
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Herding Refrain"
+    text: "At the start of each of the belwether's turns, every creature within 60 feet that can hear it must succeed on a DC 15 Wisdom saving throw or be charmed until the start of the belwether's next turn. While charmed this way, a creature is compelled to move toward the belwether or in the direction it leads by the most direct route, even over a cliff edge or into deep water. A creature that succeeds on the save is immune to this belwether's Herding Refrain for 24 hours. The refrain is one broken phrase of a Gaeic melody and cannot be reasoned with, only stopped or out-shouted."
+  - name: "Earth-Song Fragment"
+    text: "The belwether always knows the direction to its home range and to the nearest stretch of open height. Deafened, it loses Herding Refrain and Driving Bleat but can still ram."
+actions:
+  - name: "Multiattack"
+    text: "The belwether makes two Ram attacks."
+  - name: "Ram"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) bludgeoning damage. If the target is Large or smaller, it must succeed on a DC 14 Strength saving throw or be pushed 10 feet directly away from the belwether and knocked prone."
+  - name: "Driving Bleat (Recharge 5–6)"
+    text: "The belwether sounds a swelling note. Each creature charmed by its Herding Refrain within 60 feet immediately moves its full speed in a direction the belwether chooses, taking the most direct route and ignoring its own safety. This movement does not provoke opportunity attacks."
+bonusActions:
+  - name: "Drive the Flock"
+    text: "The belwether commands its herd. Up to three creatures charmed by its Herding Refrain that can hear it each move up to their speed and make one melee attack against a creature of the belwether's choice."

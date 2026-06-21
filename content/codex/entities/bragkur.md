@@ -5,7 +5,7 @@ entityType: city
 blurb: "A city-state in Malo Kon Greikh."
 coordinates: [102, 460]
 zoomLevel: 4
-tags: ["city", "state", "nation"]
+tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Upoceax.md#L3989"]
 relations:
   - { rel: spatial, kind: within, target: "3859" }

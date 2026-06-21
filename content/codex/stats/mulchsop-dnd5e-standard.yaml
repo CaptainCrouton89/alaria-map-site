@@ -1,0 +1,25 @@
+id: mulchsop-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mulchsop"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 8
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 10, climb: 10 }
+abilities: { str: 12, dex: 7, con: 13, int: 1, wis: 6, cha: 1 }
+senses: { blindsight: 30, passivePerception: 8 }
+conditionImmunities: ["blinded", "charmed", "deafened", "exhaustion", "frightened", "prone"]
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Amorphous"
+    text: "The mulchsop can move through a space as narrow as 1 inch wide without squeezing."
+  - name: "False Appearance"
+    text: "While the mulchsop remains motionless, it is indistinguishable from an ordinary crust of wet leaf-litter and rotted deadfall."
+  - name: "Decomposer"
+    text: "The mulchsop digests only dead organic matter — fallen wood, carrion, hide, leather, cloth, paper. It parts around and cannot harm living wood or living flesh it has not first killed, but any nonmagical item made of dead plant or animal matter that touches it corrodes."
+actions:
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 1) acid damage. Nonmagical armor or a shield touched by the pseudopod takes a permanent and cumulative −1 penalty to the AC it offers once its total reaches −5; a creature wearing or wielding the item can end the corrosion by scraping the slime off with an action."

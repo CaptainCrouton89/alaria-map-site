@@ -1,0 +1,35 @@
+id: tithereave-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Tithereave"
+subtitle: "Medium aberration (spirit), neutral evil"
+defense:
+  ac: 15
+  acSource: "spirit-form"
+  hp: 91
+  hitDice: "14d8 + 28"
+  speed: { fly: 40, hover: true }
+abilities: { str: 6, dex: 18, con: 14, int: 14, wis: 16, cha: 16 }
+saves: { dex: 7, wis: 6 }
+skills: { perception: 6, stealth: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "prone"
+  - "restrained"
+senses: { blindsight: 60, darkvision: 60, passivePerception: 16 }
+languages: ["telepathy 60 ft."]
+cr: 5
+traits:
+  - name: "Invisible Drift"
+    text: "The Tithereave is invisible while it has neither skimmed nor attacked since the end of its last turn. It rides the prayer-currents unseen, a slack in the air where an offering should have passed."
+  - name: "Skim the Tithe"
+    text: "When a creature within 60 feet casts a spell, expends a spell slot, prays to a daemon, or invokes a daemon's boon, the Tithereave can use its reaction to skim the life-tithe owed upward by that working. The spell or prayer still functions on the Material side, but any daemon or power it would have fed receives nothing, and the Tithereave regains 9 (2d8) hit points. Nothing on the casting side reveals that the tithe was taken."
+  - name: "True Name on the Current"
+    text: "The first time the Tithereave skims a given creature, it catches that creature's true name off the current and keeps it. It has advantage on attack rolls against a creature whose name it holds and always knows that creature's location while both are on the same plane, until the name is wrested back or the Tithereave is destroyed."
+actions:
+  - name: "Tithe-Touch"
+    text: "*Melee Spell Attack:* +6 to hit, reach 5 ft., one creature. *Hit:* 18 (4d6 + 3) necrotic damage, and the Tithereave regains hit points equal to half the damage dealt."

@@ -2,6 +2,7 @@
 id: "1939"
 name: "Sendawane"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [303, 494]
 zoomLevel: 4

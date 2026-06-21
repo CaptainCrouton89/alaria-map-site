@@ -2,6 +2,7 @@
 id: "3376"
 name: "Mirko"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state on Gyosha Island."
 coordinates: [51, 279]
 zoomLevel: 4

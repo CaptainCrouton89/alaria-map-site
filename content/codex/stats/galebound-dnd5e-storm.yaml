@@ -1,0 +1,46 @@
+id: galebound-dnd5e-storm
+system: dnd5e
+variant: storm
+label: "Storm-fed"
+subtitle: "Medium elemental (air-bound), unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 85
+  hitDice: "10d8 + 40"
+  speed: { walk: 0, fly: 60, hover: true }
+abilities: { str: 10, dex: 18, con: 18, int: 8, wis: 14, cha: 12 }
+saves: { dex: 7, wis: 5 }
+skills: { perception: 5, stealth: 7 }
+damageResistances:
+  - "lightning, thunder"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Diffuse Form"
+    text: "The galebound can move through a space as narrow as 1 inch wide without squeezing, and can enter and occupy a space sealed against air no tighter than a closed door. It can't pass a barrier that is genuinely airtight."
+  - name: "Air Form"
+    text: "The storm-fed galebound is never wholly in one place. While it takes no action and does not attack, it has advantage on Dexterity (Stealth) checks made to hide in the open air, and creatures have disadvantage on Wisdom (Perception) checks to pinpoint it by sight alone."
+  - name: "Unquiet Remnant"
+    text: "The galebound reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that would restore it to life or lay it to rest simply fail."
+  - name: "Charged Air"
+    text: "A creature that touches the galebound or hits it with a melee attack while within 5 feet of it takes 4 (1d8) lightning damage as the storm-pressure earths itself through them."
+actions:
+  - name: "Multiattack"
+    text: "The galebound makes two Scouring Wind attacks."
+  - name: "Scouring Wind"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage plus 4 (1d8) lightning damage."
+  - name: "Thunderhead (Recharge 5–6)"
+    text: "The galebound collapses a knot of charged air at a point it can see within 60 feet. Each creature in a 20-foot-radius sphere centered on that point must make a DC 15 Dexterity saving throw, taking 27 (6d8) lightning damage on a failed save, or half as much damage on a successful one. A creature that fails the save is also deafened by the thunderclap until the end of its next turn."

@@ -2,6 +2,7 @@
 id: "1934"
 name: "Jowdo"
 entityType: city
+tags: ["citystate"]
 blurb: "A city-state in Dalizi."
 coordinates: [304, 486]
 zoomLevel: 4

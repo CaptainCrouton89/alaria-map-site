@@ -2,6 +2,7 @@
 id: "4484"
 name: "Maun"
 entityType: city
+tags: ["citystate"]
 blurb: "A dwarven city-state on the southern coast of SW Urok, famous for its School of Music and Theater."
 coordinates: [78, 368]
 zoomLevel: 4

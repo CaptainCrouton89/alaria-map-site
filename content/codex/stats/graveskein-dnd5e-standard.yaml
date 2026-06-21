@@ -1,0 +1,34 @@
+id: graveskein-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Graveskein"
+subtitle: "Large swarm of Tiny thought-echoes, unaligned"
+defense:
+  ac: 13
+  acSource: "diffuse form"
+  hp: 82
+  hitDice: "15d8 + 15"
+  speed: { fly: 30, hover: true }
+abilities: { str: 3, dex: 14, con: 13, int: 5, wis: 15, cha: 16 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 30, passivePerception: 12 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Swarm of Echoes"
+    text: "The Graveskein is a cloud of the dead's last thoughts, not a thing of meat. It can occupy another creature's space and move through any gap that air moves through; it can't regain hit points or gain temporary hit points. Weapons pass through it; it is the borrowed dying that does the harm, not the cloud."
+  - name: "Rises Where the Dead Lie"
+    text: "A Graveskein forms only over ground thick with the unburied and unmourned — a battle-field, a mass grave, the Massacre Hills with its fifteen thousand still in the open. Carried more than a mile from such ground, or scattered into a strong day-wind, it thins and comes apart within the hour; it cannot sustain itself away from the dead it rose from."
+actions:
+  - name: "Swamp of Borrowed Dying"
+    text: "Each creature in the Graveskein's space must make a DC 13 Charisma saving throw as the last moments of the dead flood in. On a failure, a creature takes 14 (4d6) psychic damage and until the start of its next turn cannot tell its own thoughts from the borrowed ones — it has disadvantage on attack rolls and ability checks and can't take reactions. On a success, it takes half damage and suffers no confusion. A creature that ends three consecutive turns in the swamp must succeed on the save or forget, for 1 minute, a single fact of its own life chosen by the dead's clamor — where it set out for, whose side it is on, its own name on its lips."

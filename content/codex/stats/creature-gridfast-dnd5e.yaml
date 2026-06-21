@@ -1,0 +1,40 @@
+id: creature-gridfast-dnd5e
+system: dnd5e
+variant: standard
+label: "The Gridfast"
+subtitle: "Medium aberration, neutral evil"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 82
+  hitDice: "11d8 + 33"
+  speed: { walk: 40 }
+abilities: { str: 12, dex: 16, con: 16, int: 11, wis: 15, cha: 16 }
+saves: { dex: 6, cha: 6 }
+skills: { stealth: 6, perception: 5 }
+damageResistances:
+  - "cold, necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "frightened"
+  - "exhaustion"
+  - "grappled"
+senses: { darkvision: 120, passivePerception: 15 }
+languages: ["understands Common but doesn't speak"]
+cr: 5
+traits:
+  - name: "Bound Fast"
+    text: "The Gridfast cannot willingly move more than 30 feet from its brazier. If it is forced beyond that range it has disadvantage on attack rolls and saving throws, and at the end of each of its turns spent beyond it the Gridfast takes 11 (2d10) force damage. While its brazier is unlit and cold, the Gridfast is *incapacitated*; left cold for 1d10 days, the Gridfast is destroyed."
+  - name: "Shadow Stealth"
+    text: "While in dim light or darkness, the Gridfast can take the Hide action as a bonus action. Anywhere its brazier casts a shadow within 30 feet, the Gridfast can be treated as occupying that shadow."
+  - name: "Sunlight Powerlessness"
+    text: "While in bright light, the Gridfast has disadvantage on attack rolls, ability checks, and saving throws. (The eternal braziers throw only firelight; bright light is rare in the labyrinth.)"
+  - name: "Ambusher"
+    text: "On the first round of combat, the Gridfast has advantage on attack rolls against any creature it has surprised, and a hit against a surprised creature is a critical hit."
+actions:
+  - name: "Multiattack"
+    text: "The Gridfast makes two Shadow Talon attacks. If both hit one creature, it can immediately use Drag to the Coals against that creature."
+  - name: "Shadow Talon"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) cold damage."
+  - name: "Drag to the Coals"
+    text: "The Gridfast grabs a Large or smaller creature within 5 feet (escape DC 14) and, on its next turn, can pull the grappled creature up to 15 feet toward its brazier as a bonus action. A creature that begins its turn grappled within 5 feet of the lit brazier takes 7 (2d6) fire damage."

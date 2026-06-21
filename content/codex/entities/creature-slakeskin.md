@@ -1,0 +1,39 @@
+---
+id: "creature-slakeskin"
+name: "Slakeskin"
+entityType: creature
+blurb: "A clear cave-ooze that sheathes the wet shaft below a sinkhole's lip, so the handholds a thirsty climber trusts on the way down are alive."
+tags: ["creature", "cave", "ooze", "ambush"]
+weight: footnote
+atmosphere: dangerous
+relations:
+  - { rel: culture, kind: originatedIn, target: "1982", note: "endemic to the Deception Creek sinkhole; it sheaths the wet rock of the shaft below the dry lip, where the only way down to the spring is the only way into it" }
+role: lurker
+statblocks:
+  - { id: slakeskin-dnd5e-standard, system: dnd5e, label: "Standard", cr: 1 }
+review:
+  aiWritten: false
+  action: keep
+---
+Slakeskin is the skin on the wet rock, a clear film of ooze no thicker than spit that sheaths the lower shaft of the Deception Creek sinkhole, below the dry lip and above the spring at the bottom. The water down there is real and clean; the trap is the climb. A thirsty traveler swings over the edge and reaches for the damp handholds the descent requires, and the holds take hold back — the film grips the gripping hand and the planted foot, gluing the climber to the wall a body-length above the water they came down for, where it grinds them slowly to broth at its leisure while they hang too stuck to climb and too high to drink. The water here is true, and the slakeskin is the wall, not the well. It is not glasswake's false pool out on the salt flats, not seamslake biting from inside the stone seams, not dimsink drinking the warmth off a body to keep it lost — only the wet handhold that grips back on the way down.
+
+### Hooks
+
+*Three skins in.* A spring-town that has always watered its flocks at the Deception Creek sinkhole has lost a goatherd and two head this month, all of them last seen going over the lip, and the elders want someone to climb down and learn what is taking them at the one reliable water in a dry season — without becoming the fourth thing stuck to the shaft.
+
+*The dry route.* A smuggler's road depends on the sinkhole as its only midway water, and the ooze has quietly sheathed the descent thick enough that the route is failing; whoever can scour or burn the shaft clear buys the road back, and learns who else has been paying to keep the only water on the route a death.
+
+<!-- author-notes -->
+GM answers (mysteries-must-have-answers):
+
+WHAT IT IS / SLOT. Batch W4-6 #4: CR1 ooze, lurker, CAVE filler (cave is thin; a desert sinkhole bridges desert→cave), FOOTNOTE weight. Per the footnote standard: a tight single body paragraph, no internal lore headers, plus two hooks that still hand a GM a live lever. The lever: the only reliable water on a route is reached by a descent that is itself the ambush — the handholds are alive.
+
+REFRAME / DEDUP — load-bearing. The seed's first phrasing ("the water is it") collides almost exactly with creature-glasswake.md (a salt-flats false-water LURE ooze that shimmers as a pool and dries the thirsty to a husk). I REFRAMED to a distinct mechanism and stated the non-collision IN THE BODY (one clause, footnote-appropriate): slakeskin does NOT fake water — the spring is real and clean; it sheaths the SHAFT WALL, so the trap is the climb/the handholds, not the drink. This also separates it from creature-seamslake.md (an acid-ooze inside stone seams that wedges prey — "a wall that bites": seamslake lives IN the stone and strikes from seams; slakeskin is a surface film on the wet descent that glues climbers) and from creature-dimsink.md (a cave-ooze that drinks light/warmth off stone to keep prey lost). Distinct mechanism (climbing-surface glue-and-hold), distinct trigger (the descent), distinct biome detail (a desert sinkhole shaft).
+
+ROLE = lurker (motionless ambush; grapple-and-hold on contact). Statblock slakeskin-dnd5e-standard, CR1: Wet-Rock Sheath (transparent, indistinguishable from slick wet stone until touched; the first creature to use it as a handhold is grappled), Engulfing Grip (pseudopod grapple + acid), blindsight, ooze condition-immunity set. No legendary, no residue (footnote bars it).
+
+WHY HERE / EDGE. culture/originatedIn → 1982 (Deception Creek, the palette's sinkhole/underground spring; verified water entity). originatedIn is the correct kind for a place-endemic (not inhabits, which targets a plane). One edge, one direction; reverse computes.
+
+CANON / VOICE. No cosmology claim (a plain ooze, no strand/death/daemon involvement) — appropriate to footnote weight and the "ecological logic alone carries a footnote beast" allowance (method §3). Straight quotes, no boldface, no rule-of-three, definitional opening. Hook quest-givers unnamed (elders, smuggler) per the attribution gate.
+
+NAMING. "Slakeskin" — slake (to quench thirst, the thing it denies) + skin (the film on the rock). Head -skin grep-clean as a name-ending (0 prior; the many corpus "skin" hits are body-text, not name-heads). Full name grep-clean. Ledger-appended (W4-6).
