@@ -1,0 +1,34 @@
+id: creature-ashknell-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ashknell"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 105
+  hitDice: "11d10 + 44"
+  speed: { walk: 35 }
+abilities: { str: 18, dex: 14, con: 18, int: 6, wis: 14, cha: 8 }
+saves: { str: 7, dex: 5, con: 7 }
+skills: { perception: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "cold"
+conditionImmunities:
+  - "paralyzed"
+  - "frightened"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 7
+actions:
+  - name: "Multiattack"
+    text: "The Ashknell makes two Heat-Claw attacks."
+  - name: "Heat-Claw"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 4) bludgeoning damage, and the target must succeed on a DC 15 Constitution saving throw or be deafened until the end of its next turn."
+  - name: "Concussive Toll"
+    text: "The Ashknell exhales a pressure burst in a 10-foot cone. Each creature in the area must succeed on a DC 15 Constitution saving throw or take 27 (6d8) thunder damage and lose hearing for 1 minute. A creature that fails by 5 or more is also prone."
+traits:
+  - name: "Heat-Shadow Tracker"
+    text: "The Ashknell is effectively blind, but as long as a creature is warm and not perfectly still, it can sense the shape of that creature's heat-shadow out to 90 feet. It ignores penalties for darkness when tracking heat silhouettes."

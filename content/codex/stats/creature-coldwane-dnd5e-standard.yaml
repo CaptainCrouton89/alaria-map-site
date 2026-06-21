@@ -1,0 +1,37 @@
+id: creature-coldwane-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Coldwane"
+subtitle: "Huge elemental (void), unaligned"
+defense:
+  ac: 17
+  hp: 138
+  hitDice: "12d12 + 60"
+  speed: { walk: 20 }
+abilities: { str: 20, dex: 10, con: 20, int: 8, wis: 15, cha: 12 }
+saves: { str: 9, con: 9, wis: 6 }
+skills: { perception: 6 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+  - "cold"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "prone"
+senses:
+  darkvision: 120
+  passivePerception: 16
+languages: ["—"]
+cr: 12
+actions:
+  - name: "Multiattack"
+    text: "The Coldwane makes two Chill Maul attacks."
+  - name: "Chill Maul"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 20 (3d10 + 6) bludgeoning damage plus 7 (2d6) cold damage, and the target's speed is reduced by 10 feet until the end of its next turn."
+  - name: "Absence Sweep (Recharge 5-6)"
+    text: "The Coldwane sends out a front of ordered absence in a 30-foot cone. Each creature in the area must succeed on a DC 17 Constitution saving throw or take 23 (5d8 + 1) cold damage and be deafened until the start of its next turn. The front extinguishes all nonmagical flames, and any warm-light in the area is dimmed to darkness until it leaves." 
+traits:
+  - name: "Rockward Drift"
+    text: "The Coldwane does not truly fly, yet everything around it tends toward the slabward side of the Wastes. While it is in a turn, the Coldwane moves 20 feet and any creature that has moved voluntarily from a warm source into its 20-foot front during that round is pulled 10 feet toward the rock unless it succeeds on a DC 17 Strength check."
+  - name: "Front of the Wastes"
+    text: "Within 20 feet of the Coldwane, normal torches, braziers, and signal lanterns cannot be lit for more than one round, and sounds from more than one source blur together for the duration. Affected creatures make checks to track, coordinate, and identify targets with disadvantage."

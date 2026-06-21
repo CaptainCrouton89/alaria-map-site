@@ -1,0 +1,31 @@
+id: creature-cinderspark-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cinderspark"
+subtitle: "Small elemental (fire), unaligned"
+defense:
+  ac: 13
+  hp: 26
+  hitDice: "4d8 + 8"
+  speed: { fly: 50 }
+abilities: { str: 8, dex: 18, con: 14, int: 3, wis: 12, cha: 6 }
+saves: { dex: 6, con: 4 }
+skills: { perception: 3, stealth: 6 }
+damageResistances:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Flicker Trail"
+    text: "The Cinderspark leaves no persistent heat trace where it moved and always shifts to nearby heat lines before any blow lands."
+  - name: "Split Bite"
+    text: "If the Cinderspark is reduced to 0 hit points, it shatters in a burst of ash and makes one 10-foot line of heat inside the first round of its death, but it does not leave a persistent remnant."
+actions:
+  - name: "Multiattack"
+    text: "The Cinderspark makes two Spark Bite attacks."
+  - name: "Spark Bite"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) fire damage, and the target has disadvantage on its next Wisdom (Perception) check if it can see clearly."

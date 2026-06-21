@@ -1,0 +1,36 @@
+id: ironclag-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ironclag"
+subtitle: "Small construct, unaligned"
+defense:
+  ac: 14
+  acSource: "interlocking rivet plates"
+  hp: 14
+  hitDice: "4d4 + 4"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 8, dex: 16, con: 12, int: 2, wis: 10, cha: 1 }
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Order-seeking"
+    text: "Ironclags are spawned from a single maintenance loop. Each time a seam opens or a pressure gap appears, they ignore all other targets and prioritize the gap that is most immediate to the loop they carry." 
+  - name: "Seam-frenzy"
+    text: "When an Ironclag succeeds on an attack against the same target in consecutive rounds, it gains one extra rivet shot the next round and the target must succeed on a DC 10 Constitution saving throw or become restrained for 1 round by freshly spiked pins until a non-arcane effect tears them off." 
+  - name: "Dormant Ring"
+    text: "If an Ironclag has no open seams to seal for 1 minute, it retreats into its compact posture and does not make opportunity attacks until a pressure edge appears again."
+actions:
+  - name: "Multiattack"
+    text: "The Ironclag makes two Rivet Spit attacks." 
+  - name: "Rivet Spit"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 30/120, one target. *Hit:* 4 (1d4 + 2) piercing damage and the target is marked as a seam source until the start of the Ironclag's next turn."

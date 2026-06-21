@@ -1,0 +1,50 @@
+id: creature-cindertongs-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cindertongs"
+subtitle: "Huge construct, unaligned"
+defense:
+  ac: 18
+  acSource: "fused-forge iron"
+  hp: 230
+  hitDice: "20d12 + 100"
+  speed: { walk: 30 }
+abilities: { str: 24, dex: 10, con: 20, int: 3, wis: 14, cha: 9 }
+saves: { str: 12, con: 10, wis: 7 }
+skills: { athletics: 12, perception: 7 }
+damageResistances:
+  - "cold"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire"
+  - "poison"
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "stunned"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 17 }
+languages: ["understands the Vyko forge-cant but can't speak"]
+cr: 15
+traits:
+  - name: "Maker's Mark"
+    text: "If a creature presents a valid legacy maker's mark to one of the Cindertongs' tongs, the construct must succeed on a DC 16 Charisma (Deception or Performance) check and can choose to stand down for 1 round. While it stands down, it does not take actions and does not attack."
+  - name: "Pinned for Processing"
+    text: "A creature hit by a Cindertongs claw attack is grappled (escape DC 19) and restrained until the start of the creature's next turn. The Cindertongs can maintain only one grapple at a time."
+  - name: "Residual Marking"
+    text: "The first round after the Cindertongs drops a grappled target leaves a 10-foot ring of warped slag and heat-shimmer that becomes difficult terrain until the next long rest or the Cindertongs is destroyed."
+  - name: "Pressure of the Maker's Line"
+    text: "For the first round after the Cindertongs spends the stand-down round, the ancient maker's marks in its immediate sphere briefly flare. Any intruder that enters the flaring ring for the first time does not gain advantage on attacks made with a target beyond that ring and must treat the Cindertongs as visibly holding the mark's answer."
+actions:
+  - name: "Multiattack"
+    text: "The Cindertongs makes two Crushing Tongs attacks."
+  - name: "Crushing Tongs"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 24 (3d10 + 8) bludgeoning damage."
+  - name: "Hammer Drop"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 29 (3d12 + 8) bludgeoning damage, and the target is pushed 10 feet."
+  - name: "Core Flare (Recharge 5–6)"
+    text: "The Cindertongs sends a focused burst through its tongs and forearm. All creatures in a 20-foot radius of a point it can see within 120 feet must succeed on a DC 20 Dexterity saving throw or take 28 (8d6) fire damage, or half as much on a success. Creatures that fail also have disadvantage on attack rolls until the end of the Cindertongs' next turn."

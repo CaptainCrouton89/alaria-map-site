@@ -1,0 +1,40 @@
+id: cauterwright-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cauterwright"
+subtitle: "Large construct, unaligned"
+defense:
+  ac: 17
+  acSource: "hardened cast-iron shell"
+  hp: 95
+  hitDice: "10d10 + 40"
+  speed: { walk: 30 }
+abilities: { str: 16, dex: 12, con: 18, int: 4, wis: 14, cha: 8 }
+saves: { con: 7, wis: 5 }
+skills: { perception: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["understands the forge-cant but can't speak"]
+cr: 5
+traits:
+  - name: "Relief Cant"
+    text: "A Cauterwright follows a spoken repair-cant in a tight, repeating rhythm. If the cant is spoken clearly while the Cauterwright is actively casting, it stops for one round and cannot make the casting action on the next round unless the cant is spoken again." 
+  - name: "Mortal Weld"
+    text: "Any creature that takes 10 or more damage from a cauter attack has its movement reduced to 0 until the end of its next turn unless it succeeds on a DC 14 Wisdom (Medicine) check. The Cauterwright is attempting to bind flesh, not kill." 
+  - name: "Counter-weld"
+    text: "At the start of its turn, a Cauterwright can remove one active cast shell it created this turn. Doing so ends the shell immediately but does not recover hit points." 
+actions:
+  - name: "Multiattack"
+    text: "The Cauterwright makes two Cauter Lash attacks and uses one Cauter Bind if available." 
+  - name: "Cauter Lash"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage plus 7 (2d6) fire damage." 
+  - name: "Cauter Bind"
+    text: "*Ranged Weapon Attack:* +6 to hit, range 40 ft., one target. *Hit:* 11 (2d6 + 4) piercing damage, and a shell of cast-metal wraps the target. The target's speed is halved and it has disadvantage on attack rolls and checks involving manipulation until the shell is broken (AC 13) or a successful DC 14 Intelligence check is made against the Cauterwright."

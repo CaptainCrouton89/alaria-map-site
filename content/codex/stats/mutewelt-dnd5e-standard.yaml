@@ -1,0 +1,34 @@
+id: mutewelt-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mutewelt"
+subtitle: "Medium aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 90
+  hitDice: "12d8 + 36"
+  speed: { walk: 25 }
+abilities: { str: 16, dex: 14, con: 16, int: 8, wis: 14, cha: 9 }
+saves: { con: 6, wis: 5 }
+skills: { perception: 5, stealth: 5 }
+damageResistances:
+  - "necrotic, psychic"
+conditionImmunities:
+  - "deafened"
+  - "frightened"
+senses: { blindsight: 30, passivePerception: 15 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Layered Unmaking"
+    text: "When a Mutewelt hits a creature, the target loses one layer of sensation: first hearing, then sight, then touch on the next round. A creature that loses all three layers is still alive, can still move, and is considered a half-present creature for all checks to track it; it can be recognized only at the DM's discretion."
+  - name: "Absence Halo"
+    text: "While the Mutewelt remains motionless, creatures that start their turn within 10 feet of it have disadvantage on initiative checks and on saving throws against fear, and the creature and all silent effects in the area are effectively invisible."
+actions:
+  - name: "Multiattack"
+    text: "The mutewelt makes two Muting Claw attacks."
+  - name: "Muting Claw"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 16 (2d10 + 5) necrotic damage, and the target must succeed on a DC 16 Wisdom saving throw or become stunned until the end of its next turn."
+  - name: "Stillness Wound"
+    text: "*Recharge 5–6:* The mutewelt opens a 20-foot-radius cocoon of absence centered on itself for 1 minute. Each creature in the area must succeed on a DC 16 Wisdom saving throw or become incapacitated until the start of its next turn and have disadvantage on Wisdom (Perception) checks. This effect suppresses all sound within the area."

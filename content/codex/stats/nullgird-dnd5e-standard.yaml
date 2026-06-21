@@ -1,0 +1,35 @@
+id: nullgird-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Nullgird"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 20
+  acSource: "void-forged hide"
+  hp: 310
+  hitDice: "20d20 + 100"
+  speed: { walk: 35 }
+abilities: { str: 24, dex: 10, con: 20, int: 13, wis: 20, cha: 22 }
+saves: { str: 12, con: 10, wis: 10, cha: 11 }
+skills: { perception: 10 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+  - "cold"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 120, passivePerception: 20 }
+languages: ["—"]
+cr: 16
+traits:
+  - name: "Regional Unwriting"
+    text: "For the first round after a nullgird moves into an area, all names spoken within 150 feet are uncertain to most listeners. Any creature that attempts to record, copy, or recall a name from within this radius must make a DC 20 Wisdom (Perception) check."
+  - name: "True-name Court"
+    text: "The nullgird can designate one named creature it sees each round as a court-target. That creature has disadvantage on attack rolls and saving throws made to resist the nullgird's Un-naming Siphon until it leaves a 300-foot radius." 
+actions:
+  - name: "Multiattack"
+    text: "The nullgird makes two Name Fist attacks."
+  - name: "Name Fist"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 20 ft., one target. *Hit:* 29 (4d10 + 7) bludgeoning damage, and the target is unable to speak a name for 1 minute."
+  - name: "Un-naming Siphon (Recharge 5–6)"
+    text: "The nullgird opens a 30-foot-radius pulse centered on itself. Each creature in the area must make a DC 20 Wisdom saving throw. On a failure, a creature cannot cast any spell with a verbal component, cannot remember one living creature's name learned in the last 24 hours, and takes 55 (10d10) psychic damage; on a success, the target takes half damage and can speak once before the pulse passes."

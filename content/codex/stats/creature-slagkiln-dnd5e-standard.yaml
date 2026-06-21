@@ -1,0 +1,41 @@
+id: creature-slagkiln-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Slagkiln"
+subtitle: "Medium elemental (fire), unaligned"
+defense:
+  ac: 16
+  hp: 94
+  hitDice: "9d12 + 36"
+  speed: { walk: 40, climb: 20 }
+abilities: { str: 18, dex: 14, con: 18, int: 5, wis: 10, cha: 8 }
+saves: { str: 6, con: 6 }
+skills: { athletics: 6, perception: 2 }
+damageResistances:
+  - "cold"
+damageImmunities:
+  - "fire"
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 12 }
+languages: ["understands the Forge-cant of the ancient forges but can't speak"]
+cr: 4
+traits:
+  - name: "Sheathing Heat"
+    text: "The Slagkiln is wrapped in a shell of cooled slag that keeps its core from spilling as long as it is near a live hearth. The shell cracks as it is damaged by cold and reforms when heat returns to it for 1 minute."
+  - name: "Seamborn Hunger"
+    text: "A Slagkiln is instinctively drawn to warm ore, dead slag, or any living thing that still carries warmth. Once it grips one thing for 1 minute, it treats that thing as part of the seam until it can pull away."
+actions:
+  - name: "Multiattack"
+    text: "The Slagkiln makes two Molt Lash attacks."
+  - name: "Molt Lash"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage plus 5 (1d10) fire damage."
+  - name: "Ash-Crack Burn (Recharge 5–6)"
+    text: "The Slagkiln exhales through its shell in a 20-foot cone. Each creature in the cone must make a DC 13 Constitution saving throw, taking 16 (4d6 + 2) fire damage on a failure, or half as much on a success."

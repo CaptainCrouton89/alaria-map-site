@@ -1,0 +1,28 @@
+id: hushknap-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Hushknap"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 13
+  hp: 15
+  hitDice: "2d10 + 3"
+  speed: { walk: 20, fly: 20, hover: true }
+abilities: { str: 8, dex: 17, con: 13, int: 4, wis: 14, cha: 10 }
+skills: { perception: 4, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 14 }
+conditionImmunities:
+  - "frightened"
+  - "prone"
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Silence Niche"
+    text: "The hushknap occupies a 5-foot radius of near-total quiet where normal sounds are suppressed to a whisper. A creature that begins its turn in this radius cannot use hearing to locate hidden creatures or to track movement, and nonmagical noises made there carry one step less in range for any check that depends on hearing."
+  - name: "Seam Marker"
+    text: "While the hushknap moves, it drifts toward active void seams and marks the path it passes as the start of a silence corridor. The area it moves out of remains quiet for 1 minute after it leaves, and a creature that moves through three consecutive silence-marked squares must succeed on a DC 11 Wisdom saving throw or move 10 feet in the direction of the nearest larger silence source at the end of its turn."
+  - name: "Nothing to Hold"
+    text: "A hushknap can be disrupted by a sustained thunderous sound (a single loud strike or shout). If this happens, it dissolves and is destroyed at the end of the round. It does not leave a lasting body remnant and cannot be called back by normal restoration magic."
+actions:
+  - name: "Silence Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) necrotic damage, and the target is deafened until the end of its next turn if it can hear and cannot repeat the same sound it has already made."

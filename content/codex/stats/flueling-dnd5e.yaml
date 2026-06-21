@@ -1,0 +1,31 @@
+id: flueling-dnd5e
+system: dnd5e
+variant: standard
+label: "Flueling"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 9
+  hp: 23
+  hitDice: "3d8 + 9"
+  speed: { walk: 5, climb: 20 }
+abilities: { str: 14, dex: 8, con: 16, int: 1, wis: 10, cha: 1 }
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+languages: ["—"]
+senses:
+  blindsight: 30
+  passivePerception: 10
+cr: 1
+traits:
+  - name: "Roofline Camouflage"
+    text: "The flueling spreads across wet fracture lines and seam-black rock and is nearly invisible until it begins to move. When it is still, it reads as a slick of soot and mineral oil on the wall, and a handhold on a seam will slide against it like a wet mirror if the crew is not checking by eye and hand together."
+  - name: "Inverted Drop"
+    text: "The flueling hangs from ceilings and flues, then lets gravity do the rest. A creature touching a wall within 10 feet of it is the first thing the ooze takes, because the ooze cannot miss what is held nearest to the rock it clings to."
+actions:
+  - name: "Drip Lash"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 10 ft., one target. *Hit:* 7 (1d6 + 3) bludgeoning damage, and if the target is leaning against the same flue wall or rail the target is pulled 10 feet toward the nearest upward rock face."

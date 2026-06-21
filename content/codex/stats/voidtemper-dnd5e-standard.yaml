@@ -1,0 +1,36 @@
+id: voidtemper-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Voidtemper"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 17
+  acSource: "sealed hide"
+  hp: 168
+  hitDice: "16d10 + 80"
+  speed: { walk: 30, fly: 20, hover: true }
+abilities: { str: 16, dex: 12, con: 20, int: 14, wis: 16, cha: 18 }
+saves: { con: 9, wis: 7, cha: 8 }
+skills: { perception: 7, intimidation: 8 }
+damageResistances:
+  - "cold, thunder"
+conditionImmunities:
+  - "frightened"
+  - "paralyzed"
+senses: { blindsight: 60, passivePerception: 17 }
+languages: ["—"]
+cr: 11
+traits:
+  - name: "Court of Silence"
+    text: "The voidtemper can mark up to three void-nodes and six creatures as if they were in the same court. While this mark is active, marked creatures can use half cover from attacks through silence corridors and have advantage on Dexterity saves against effects that rely on hearing."
+  - name: "Seam Anchor"
+    text: "A creature that starts its turn within 40 feet of the voidtemper in an active silence corridor must succeed on a DC 16 Constitution saving throw or be unable to use verbal components for 1 minute. They can still cast spells with somatic components and can still drink and eat normally."
+  - name: "Bound to Endings"
+    text: "If the voidtemper drops to 0 hit points, it does not collapse immediately. It remains in place for 1 minute as a void court until another creature with a true Void attunement uses an action to silence the seam from inside the corridor. Until then, marked seams remain open and all marked creatures have disadvantage on Wisdom checks in that area."
+actions:
+  - name: "Multiattack"
+    text: "The voidtemper makes two Veil Lash attacks."
+  - name: "Veil Lash"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 28 (4d8 + 8) necrotic damage, and the target cannot take reactions until the end of its next turn as the silence catches in its joints."
+  - name: "Null Wave (Recharge 5–6)"
+    text: "The voidtemper emits a 30-foot cone of collapsing resonance. Each creature in the cone must make a DC 18 Wisdom saving throw. On a failure, the creature takes 36 (8d8) psychic damage and is silenced until the end of its next turn; on a success, the damage is halved and the creature can still speak."

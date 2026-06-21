@@ -1,0 +1,36 @@
+id: slagglut-dnd5e
+system: dnd5e
+variant: standard
+label: "Slagglut"
+subtitle: "Large ooze, unaligned"
+defense:
+  ac: 11
+  hp: 51
+  hitDice: "6d10 + 18"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 18, dex: 10, con: 16, int: 2, wis: 8, cha: 4 }
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+  - "prone"
+languages: ["—"]
+senses:
+  blindsight: 60
+  passivePerception: 9
+cr: 4
+traits:
+  - name: "Banked Heat"
+    text: "A Slagglut soaks fire-seep and carries the heat of its feeding grounds in its core. While it remains in contact with burning water or ash heat, it can add 1d4 to its fire-damage rolls and has advantage on checks made to hold position against a shove."
+  - name: "Rupture Skin"
+    text: "Pressure and impact do not slow the Slagglut. When it drops below half hit points, its body bulges and splits along old veins of heat, opening a gap that spits a ring of scalding melt in a 5-foot circle around it each round until it leaves the area."
+actions:
+  - name: "Multiattack"
+    text: "The Slagglut makes two Scorching Slaps."
+  - name: "Scorching Slap"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 10 (1d8 + 6) bludgeoning damage plus 3 (1d6) fire damage."
+  - name: "Rupture Spurt (Recharge 6)"
+    text: "The Slagglut forcefully squeezes and bursts a pressure channel. Each creature in a 10-foot cone must make a DC 12 Dexterity saving throw, taking 13 (3d8) fire damage on a failure, or half as much on a success. The creature also takes 5 (1d10) fire damage at the end of its next turn if it moves through the burst area."

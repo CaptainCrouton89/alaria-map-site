@@ -1,0 +1,40 @@
+id: boltingot-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Boltingot"
+subtitle: "Medium construct, unaligned"
+defense:
+  ac: 16
+  acSource: "reinforced caster alloy"
+  hp: 48
+  hitDice: "5d10 + 20"
+  speed: { walk: 25 }
+abilities: { str: 18, dex: 10, con: 18, int: 3, wis: 10, cha: 9 }
+saves: { str: 6, con: 6 }
+skills: { perception: 2 }
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Load oath"
+    text: "The Boltingot carries one marked cargo ingot by constant pressure and cannot willingly stop while that ingot remains in its harness. As long as its cargo is present, it has advantage on Strength checks made to resist being moved." 
+  - name: "Grasp Discipline"
+    text: "The Boltingot can only act with a clear line to its cargo. If the ingot is struck and dislodged, the Boltingot has disadvantage on attack rolls until it regains the ingot or is destroyed." 
+  - name: "Obdurate Core"
+    text: "Heat damage heals the Boltingot 5 hit points at the start of its turn as old Vyko heat channels stabilize the ingot rig. Fire and lightning damage do not trigger this recovery." 
+actions:
+  - name: "Multiattack"
+    text: "The Boltingot makes two Ingot-Guard attacks." 
+  - name: "Ingot-Guard"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) bludgeoning damage, and the target must succeed on a DC 13 Constitution saving throw or be grappled (escape DC 14). While grappled, the target takes 7 (2d6) bludgeoning damage at the start of the Boltingot's next turn." 
+  - name: "Ingot Clamp"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 11 (2d8 + 2) bludgeoning damage."

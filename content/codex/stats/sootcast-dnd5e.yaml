@@ -1,0 +1,37 @@
+id: sootcast-dnd5e
+system: dnd5e
+variant: standard
+label: "Sootcast"
+subtitle: "Small ooze, unaligned"
+defense:
+  ac: 11
+  hp: 33
+  hitDice: "5d8 + 10"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 12, dex: 16, con: 14, int: 2, wis: 10, cha: 5 }
+skills:
+  perception: 2
+languages: ["—"]
+damageResistances:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses:
+  blindsight: 30
+  passivePerception: 12
+cr: 2
+traits:
+  - name: "Tornado Skin"
+    text: "A living, dry wind turns to a shell for the sootcast. In a rising current it moves fast, and it keeps its film together long enough to make the storm a launcher rather than a threat. In wind the flake-layer can ignore rough terrain and gain 10 feet of movement; in still air it drags itself and hangs behind everything it hates."
+  - name: "Drying Film"
+    text: "The sootcast does not breathe or drown. It throws a hard dust that strips warm moisture and irritates lungs, and the film lingers in a 10-foot radius around it."
+actions:
+  - name: "Soot Jet"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 120 ft., one target. *Hit:* 8 (1d6 + 3) bludgeoning damage, and the target must succeed on a DC 13 Constitution saving throw or begin coughing for 1 minute. While coughing, the target is stunned until it takes any action to recover itself."
+  - name: "Dry Fume (Recharge 5-6)"
+    text: "The sootcast exhales a black film in a 20-foot cone. Each creature in the cone must make a DC 13 Constitution saving throw. On a failure, the creature takes 9 (2d8) poison damage, takes 1 level of exhaustion as the lungs lock, and has disadvantage on Dexterity checks and Constitution checks for 1 minute. On a success, the creature takes half damage and no exhaustion."

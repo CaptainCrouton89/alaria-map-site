@@ -1,0 +1,32 @@
+id: creature-sumpdampen-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Sumpdampen"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 13
+  hp: 52
+  hitDice: "8d8 + 16"
+  speed: { walk: 10 }
+abilities: { str: 16, dex: 6, con: 14, int: 1, wis: 12, cha: 6 }
+saves: { con: 4 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+senses: { blindsight: 30, passivePerception: 11 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Silent Mire"
+    text: "Nonmagical fire inside the Sumpdampen's 20-foot spread is extinguished at the start of each round. While the ooze remains in this spread, creatures have disadvantage on Wisdom (Perception) checks that rely on hearing."
+  - name: "Damp Quell"
+    text: "The Sumpdampen itself cannot be ignited. When it hits a target with its Slick Lash, that target's voice is muted for 1 minute and the target has disadvantage on the next saving throw or check made to give verbal warnings. The target can spend an action to clear its voice and ignore this effect for the remainder of the turn."
+actions:
+  - name: "Slick Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage, and the target's nonmagical torch, lamp, or flare is extinguished if carried in a hand for 1 minute."

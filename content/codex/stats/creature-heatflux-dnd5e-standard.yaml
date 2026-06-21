@@ -1,0 +1,46 @@
+id: creature-heatflux-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Heatflux"
+subtitle: "Large elemental, unaligned"
+defense:
+  ac: 16
+  acSource: "distorted furnace skin"
+  hp: 138
+  hitDice: "12d12 + 60"
+  speed: { walk: 20, fly: 40, hover: true }
+abilities: { str: 20, dex: 16, con: 20, int: 11, wis: 14, cha: 16 }
+saves: { dex: 7, con: 9, wis: 6 }
+skills: { perception: 6, athletics: 9 }
+damageResistances:
+  - "cold"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire"
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["understands the old forge-cant of the forges"]
+cr: 9
+traits:
+  - name: "Seam-Forced"
+    text: "Heatflux is fed by a single open seam line under the floor. While it remains within that pressure, it regains 10 hit points at the start of its turn and the pressure ring around it expands by 10 feet."
+  - name: "Seeker's Ring"
+    text: "The Heatflux draws any creature carrying forge residue and living heat. Emberwicks, slagbound creatures, and similar fire-marked beings must succeed on a DC 14 Wisdom saving throw each round or be pulled 10 feet toward the center."
+  - name: "Leader of the Core"
+    text: "Any creature the Heatflux designates as stock is marked by a faint white vein. Marked creatures that start their turn within 30 feet of the Heatflux take 7 (2d6) fire damage and have their speed halved until it takes a round to act."
+actions:
+  - name: "Multiattack"
+    text: "The Heatflux makes two Tongs of Cinder attacks."
+  - name: "Tongs of Cinder"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one target. *Hit:* 22 (4d8 + 4) bludgeoning damage."
+  - name: "Fire-Mandrel"
+    text: "*Ranged Weapon Attack:* +9 to hit, range 80/160 ft., one target. *Hit:* 18 (2d10 + 5) fire damage."
+  - name: "Heat Bloom (Recharge 5–6)"
+    text: "The Heatflux erupts in a 30-foot cone. Each creature in the area must succeed on a DC 17 Dexterity saving throw or take 28 (8d6) fire damage on a failure, or half as much on a success. A creature that fails also has disadvantage on initiative rolls until the end of the next round as it shakes from the pressure."

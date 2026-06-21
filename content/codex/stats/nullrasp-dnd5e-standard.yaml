@@ -1,0 +1,34 @@
+id: nullrasp-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Nullrasp"
+subtitle: "Medium elemental, unaligned"
+defense:
+  ac: 15
+  acSource: "void-thrummed hide"
+  hp: 68
+  hitDice: "9d8 + 27"
+  speed: { walk: 30 }
+abilities: { str: 14, dex: 18, con: 16, int: 6, wis: 14, cha: 12 }
+saves: { dex: 4, con: 6 }
+skills: { perception: 5, stealth: 7 }
+damageResistances:
+  - "cold, thunder"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 90, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Dark Corridor"
+    text: "A nullrasp sheds a 15-foot-long, 5-foot-wide stripe of dead illumination as it moves. Light in this stripe is one category dimmer, and soft sounds are half as loud as normal. Creatures relying on either sight or hearing to track through the stripe do so at disadvantage."
+  - name: "Threaded Herd"
+    text: "As a bonus action, the nullrasp can force all creatures of Medium size or smaller currently in its Dark Corridor to make a DC 13 Wisdom saving throw. On a failure, those creatures are pulled 10 feet toward the corridor's far end and their speed becomes 0 until the start of the nullrasp's next turn."
+actions:
+  - name: "Multiattack"
+    text: "The nullrasp makes two Null Rake attacks."
+  - name: "Null Rake"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) psychic damage, and the target is silenced until the start of its next turn."
+  - name: "Corridor of Silence (Recharge 5–6)"
+    text: "The nullrasp sends a 30-foot line of sealed perception ahead of it. Each creature in the line must make a DC 13 Wisdom saving throw. On a failure, the creature takes 28 (4d10 + 8) psychic damage, cannot speak, and cannot hear anyone else speaking until the end of its next turn. On a success, the creature takes half damage and only the speech limitation fails for that round."

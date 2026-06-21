@@ -1,0 +1,43 @@
+id: sinktap-dnd5e
+system: dnd5e
+variant: standard
+label: "Sinktap"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 17
+  hp: 123
+  hitDice: "13d10 + 52"
+  speed: { walk: 25, climb: 25 }
+abilities: { str: 19, dex: 8, con: 18, int: 12, wis: 16, cha: 14 }
+saves:
+  str: 8
+  con: 8
+  wis: 7
+skills:
+  perception: 7
+languages: ["—"]
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "poisoned"
+senses:
+  truesight: 60
+  darkvision: 120
+  passivePerception: 17
+cr: 10
+actions:
+  - name: "Multiattack"
+    text: "The Sinktap makes two Grid Lashes."
+  - name: "Grid Lash"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 14 (2d10 + 3) piercing damage."
+  - name: "Life-Siphon"
+    text: "*Ranged Weapon Attack:* +8 to hit, range 60 ft., one target. *Hit:* 18 (4d8 + 2) necrotic damage, and the target must succeed on a DC 16 Constitution saving throw or be marked for the next grid turn, becoming half-stupefied as its life-rhythm desynchronizes; a marked creature cannot benefit from being healed while marked and starts the round at the end of its next turn stunned until it uses half its movement to break focus."
+traits:
+  - name: "Grid Sight"
+    text: "The Sinktap senses every square marked by the Zylogmus life-grid and every living thing whose death it has been denied. As a bonus action, it can hold its focus on one nearby square and gain advantage on checks made to track creatures moving toward a sacrificial brazier in that square."
+  - name: "Stored Catch"
+    text: "A target taken by a Life-Siphon is not always gone. The Sinktap can keep half-failed catches suspended in a pressure fold of its own body for a short time before releasing them through the same skin seam that opened it. It does not heal while this catch is held."

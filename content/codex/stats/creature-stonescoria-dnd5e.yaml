@@ -1,0 +1,44 @@
+id: creature-stonescoria-dnd5e
+system: dnd5e
+variant: standard
+label: "Stonescoria"
+subtitle: "Medium elemental (earth-bound), unaligned"
+defense:
+  ac: 16
+  hp: 110
+  hitDice: "13d10 + 39"
+  speed: { walk: 30, climb: 20, burrow: 20 }
+abilities: { str: 18, dex: 12, con: 16, int: 6, wis: 11, cha: 9 }
+saves: { str: 7, con: 6 }
+skills: { perception: 3, athletics: 7 }
+conditionImmunities:
+  - "exhaustion"
+  - "poisoned"
+
+actions:
+  - name: "Multiattack"
+    text: "The stonescoria makes two Scoria Spikes.
+"
+  - name: "Scoria Spike"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 120/360 ft., one target. *Hit:* 19 (3d8 + 6) bludgeoning damage, and the target is marked for one minute as a quarry; the stonescoria has advantage on its next Scoria Burst attack against a marked creature.
+"
+  - name: "Scoria Burst (Recharge 5–6)"
+    text: "The stonescoria rips a seam wide and hurls hot slag from it into a 30-foot cone. Each creature in the cone must make a DC 16 Dexterity saving throw, taking 29 (8d6) bludgeoning and fire damage on a failure, or half as much on a success.
+"
+
+traits:
+  - name: "Bound remnant"
+    text: "This is no living beast. The stonescoria is a bound remnant that keeps a world-shaking earth seam from healing. It can only be laid to rest by draining itself back into an open earth seam under strict ritual conditions.
+"
+  - name: "Seam furnace"
+    text: "For every 10 minutes the stonescoria spends with both feet fixed in the same earth-rift, the stones it throws are hotter and denser. It gains advantage on attack rolls against creatures that are moving and disadvantage against those that remain motionless.
+"
+  - name: "Mossless skin"
+    text: "The stonescoria takes half damage from nonmagical bludgeoning attacks while in natural stone cover. Open terrain gives no such protection."
+
+senses:
+  darkvision: 60
+  passivePerception: 13
+languages:
+  - "—"
+cr: 5

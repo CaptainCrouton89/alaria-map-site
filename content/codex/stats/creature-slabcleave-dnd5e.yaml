@@ -1,0 +1,42 @@
+id: creature-slabcleave-dnd5e
+system: dnd5e
+variant: standard
+label: "Slabcleave"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  hp: 68
+  hitDice: "8d10 + 24"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 18, dex: 10, con: 16, int: 5, wis: 10, cha: 6 }
+saves: { str: 6, con: 5 }
+skills: { perception: 2, athletics: 6 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+
+actions:
+  - name: "Multiattack"
+    text: "The slabcleave makes two Cleaving Blasts.
+"
+  - name: "Cleaving Blast"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage. A Large or smaller target struck by this attack is pinned against stone or concrete if it is on a flat surface and both it and the slabcleave are in open tension for the next 24 seconds.
+"
+  - name: "Fracture Throw (Recharge 5–6)"
+    text: "The slabcleave throws itself against stone for one round, then hurls the broken plane at a line 30 feet long and 10 feet wide. Each creature in the line must make a DC 14 Dexterity saving throw, taking 27 (5d8 + 4) piercing damage on a failure, or half as much damage on a success. On a failure, the creature is also shoved 10 feet toward the seam and must succeed on a DC 14 Dexterity saving throw to avoid falling prone."
+
+traits:
+  - name: "Seam-sense"
+    text: "The slabcleave hears fissure lines as if they were voices. It has advantage on Wisdom (Perception) checks based on sight and sound in rock-stress country, and no one hiding in a fresh seam edge can avoid it.
+"
+  - name: "Reshaping hunger"
+    text: "Each round the slabcleave can move through a 5-foot-wide crack without squeezing and chooses whether the crack stays open, closes, or shifts one point along its length. It prefers cracks that still carry vibration from living movement.
+"
+  - name: "Cleaving rebirth"
+    text: "The slabcleave does not simply die. The first time it reaches 0 hit points, it fractures along one deep fault line, the pressure carrying out one smaller but still dangerous fragment before it fully collapses. That fragment is still hostile, keeps the same damage style, and counts as one of the same quarry threat until it is reduced to 0 hit points as well."
+senses:
+  blindsight: 30
+  passivePerception: 12
+languages:
+  - "—"
+cr: 3

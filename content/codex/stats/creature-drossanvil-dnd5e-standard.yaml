@@ -1,0 +1,44 @@
+id: creature-drossanvil-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Drossanvil"
+subtitle: "Large construct, unaligned"
+defense:
+  ac: 17
+  acSource: "forged plating and pressure lock"
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 25, climb: 25 }
+abilities: { str: 20, dex: 8, con: 17, int: 8, wis: 14, cha: 7 }
+saves: { str: 8, con: 6 }
+skills: { athletics: 8, perception: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire, poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["understands the Vyko forge-cant but can't speak"]
+cr: 6
+traits:
+  - name: "Press-Lock"
+    text: "The Drossanvil is keyed to its own casting line. When a target enters or moves through that line, the press locks and pinches it, making the room count as an occupied zone that the Drossanvil can only clear by a controlled drop."
+  - name: "Forging Logic"
+    text: "The Drossanvil does not pursue prey. It does one thing: it keeps creatures on a controlled axis, as though every body in reach were stock to flatten and retime for a forge table that no longer exists."
+  - name: "Cold-Forge Memory"
+    text: "Effects that reduce its hit points by cold damage can strip one layer of slag and reduce the radius of the casting line by 5 feet for 1 minute. When the layer reforms, the line returns." 
+actions:
+  - name: "Multiattack"
+    text: "The Drossanvil makes two Press Arm attacks."
+  - name: "Press Arm"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16)."
+  - name: "Casting Bed"
+    text: "*Melee Weapon Attack:* +8 to hit, range 15 ft., one target. *Hit:* 15 (2d6 + 4) bludgeoning damage and the target is restrained until the end of its next turn if it is inside the press line." 
+  - name: "Castline Crush (Recharge 5–6)"
+    text: "The Drossanvil lowers its platen into a 20-foot-long, 10-foot-wide line from the target side. Each creature in the line must make a DC 14 Strength saving throw or take 18 (4d8) bludgeoning damage and be knocked prone."

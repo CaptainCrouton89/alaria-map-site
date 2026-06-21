@@ -1,0 +1,37 @@
+id: creature-emberwick-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Emberwick"
+subtitle: "Small construct, unaligned"
+defense:
+  ac: 14
+  hp: 26
+  hitDice: "4d8 + 8"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 8, dex: 16, con: 14, int: 5, wis: 14, cha: 5 }
+saves: { dex: 5, con: 4 }
+skills: { perception: 4 }
+damageResistances:
+  - "cold"
+damageImmunities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "exhaustion"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["understands the Vyko forge-cant but can't speak"]
+cr: 1
+traits:
+  - name: "Relic Spark"
+    text: "The Emberwick keeps a sealed furnace-sphere in its body. While it has stored fire, a nearby dead hearth is marked with faint heat and becomes a safe light source for the room for 10 minutes after the Emberwick leaves. When it is struck, the cavity vents in a 15-foot cone and then goes cold."
+  - name: "False Taper"
+    text: "The Emberwick's body sheds a coat of black soot and iron flakes. In dim rooms it blends with abandoned tooling as a spent taper unless a creature passes within 5 feet and notices the hot seam inside it."
+actions:
+  - name: "Spark Spur"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 40/80 ft., one target. *Hit:* 6 (1d6 + 3) fire damage."
+  - name: "Taper Press"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 2 (1d4) bludgeoning damage. If the target is within 5 feet of another Emberwick, the target must succeed on a DC 12 Constitution saving throw or catch fire and take 2 (1d4) fire damage at the start of its next turn."
