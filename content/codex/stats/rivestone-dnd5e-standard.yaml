@@ -1,0 +1,28 @@
+id: rivestone-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Rivestone"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "6d10 + 12"
+  speed: { walk: 45 }
+abilities: { str: 16, dex: 14, con: 14, int: 2, wis: 14, cha: 6 }
+skills: { perception: 4 }
+senses: { passivePerception: 14 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Crack-Sync"
+    text: "Rivestones read pressure along fractured stone better than open ground and gain advantage on Dexterity (Stealth) checks made among broken scree."
+actions:
+  - name: "Multiattack"
+    text: "Rivestone makes two Bite attacks."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage."
+  - name: "Shoulder Rush"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (2d4 + 3) bludgeoning damage. If the target is in open terrain, it must succeed on a DC 13 Dexterity saving throw or be knocked prone."
+  - name: "Line Break (Recharge 5-6)"
+    text: "Rivestone makes a sudden 30-foot line run. Each creature in a line between two terrain points it can see must succeed on a DC 13 Dexterity saving throw or be knocked prone as the ground ripples under the pressure."

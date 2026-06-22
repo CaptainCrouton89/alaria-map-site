@@ -1,0 +1,44 @@
+id: bloatloam-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Bloatloam"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 16
+  acSource: "sod-crust shell"
+  hp: 105
+  hitDice: "14d8 + 42"
+  speed: { walk: 25, swim: 25 }
+abilities: { str: 17, dex: 13, con: 16, int: 4, wis: 14, cha: 6 }
+saves:
+  str: 6
+  con: 6
+  wis: 5
+skills: { perception: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "poisoned"
+senses: { tremorsense: 30, passivePerception: 15 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Vented loam"
+    text: "At the start of its turn, the bloatloam can vent one burst of fermenting gas to either clear an obscuring fog in a 10-foot radius or fill it, giving itself half cover if the gas is full." 
+  - name: "Rot vents"
+    text: "A bloatloam can hold a charge of gas by lowering its center and pressing into mud channels for 1 minute. If it has done so, its next Spore Barrage is made with advantage." 
+  - name: "Burrowed Anchors"
+    text: "The bloatloam ignores difficult terrain in bog and marsh when it moves. If it does not move in an initiative turn, it gains a +2 bonus to AC from deeper anchoring." 
+actions:
+  - name: "Multiattack"
+    text: "The bloatloam makes one Spore Barrage and one Mire Slam." 
+  - name: "Mire Slam"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 14 (2d10 + 3) bludgeoning damage." 
+  - name: "Spore Barrage (Recharge 5–6)"
+    text: "The bloatloam spews a stinging cloud in a 20-foot-radius sphere at a point it can see within 60 feet. Each creature in the cloud makes a DC 14 Constitution saving throw. On a failed save, a creature takes 35 (10d6) poison damage and is poisoned for 1 minute. On a successful save, it takes half damage and is not poisoned. A poisoned creature can repeat the save at the end of each of its turns to end the condition." 

@@ -1,0 +1,38 @@
+id: marshbog-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Marshbog"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 14
+  acSource: "mud-slick hide"
+  hp: 85
+  hitDice: "10d10 + 30"
+  speed: { walk: 35, swim: 40 }
+abilities: { str: 19, dex: 14, con: 16, int: 2, wis: 14, cha: 8 }
+saves:
+  str: 6
+  dex: 4
+  con: 5
+skills: { perception: 4, stealth: 4 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "sleep"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Amphibious"
+    text: "The marshbog can breathe air and water. It can hold itself motionless on a surface while it reads the pressure of fish and frogs below." 
+  - name: "Rift-Slides"
+    text: "After it moves, the marshbog can leave a trail of loosened mud on a 10-foot line. Creatures not already in water that enter that trail during this turn must succeed on a DC 14 Dexterity saving throw or slip for 1d4 rounds."
+  - name: "Bog Camouflage"
+    text: "While in standing marsh water or saturated channels, the marshbog has advantage on Dexterity (Stealth) checks to hide from creatures at least one size larger." 
+actions:
+  - name: "Multiattack"
+    text: "The marshbog makes one Bog Bite and one Lurching Sweep." 
+  - name: "Bog Bite"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage." 
+  - name: "Lurching Sweep"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 15 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage. If the target is in water, it is knocked 10 feet prone and has disadvantage on its next attack roll until the end of its next turn."

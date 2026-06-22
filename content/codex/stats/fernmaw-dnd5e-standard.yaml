@@ -1,0 +1,31 @@
+id: fernmaw-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Fernmaw"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 15
+  acSource: "hard bracken hide"
+  hp: 78
+  hitDice: "12d8 + 24"
+  speed: { walk: 35, climb: 20 }
+abilities: { str: 18, dex: 16, con: 14, int: 4, wis: 13, cha: 9 }
+skills:
+  perception: 4
+  stealth: 6
+  athletics: 7
+senses: { darkvision: 90, passivePerception: 14 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Fern Camouflage"
+    text: "The Fernmaw has advantage on Dexterity (Stealth) checks made to hide while in dense bracken or fern cover. A creature that moves within 60 feet while the Fernmaw is hidden must succeed on a DC 14 Wisdom (Perception) check to notice it."
+  - name: "Bracken Bind"
+    text: "When the Fernmaw hits a creature with its Bite, it can use its bonus action to wrap the target with thorny bracken cords. The target is restrained until it escapes with a successful DC 15 Strength check using both hands, and the Fernmaw can drag the target 10 feet with each subsequent turn as long as it remains restrained."
+  - name: "Predator Pause"
+    text: "If the Fernmaw is not in combat for a round, it can withdraw into cover while keeping one restrained target's tracks covered for an extra round if terrain allows."
+actions:
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage."
+  - name: "Ambush Slam"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage. If the target is grappled by the Fernmaw, the target has disadvantage on the next Dexterity saving throw it makes this turn."

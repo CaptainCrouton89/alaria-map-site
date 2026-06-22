@@ -1,0 +1,31 @@
+id: frostdrift-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Frostdrift"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 133
+  hitDice: "14d10 + 56"
+  speed: { walk: 40 }
+abilities: { str: 23, dex: 10, con: 19, int: 2, wis: 14, cha: 12 }
+saves: { str: 9, con: 7, wis: 5 }
+skills: { perception: 5 }
+senses: { passivePerception: 15 }
+languages: ["—"]
+cr: 7
+actions:
+  - name: "Multiattack"
+    text: "Frostdrift makes one Hornsweep attack and one Hoof Crash attack."
+  - name: "Hornsweep"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 22 (3d10 + 6) piercing damage."
+  - name: "Hoof Crash"
+    text: "*Melee Weapon Attack:* +9 to hit, 5-foot radius. *Hit:* 19 (3d8 + 6) bludgeoning damage. The target must succeed on a DC 15 Constitution saving throw or be knocked prone."
+  - name: "Line Guard (Recharge 5-6)"
+    text: "Frostdrift chooses up to two creatures it can see within 60 feet and marks a 20-foot line between them. While it remains in this line, those creatures have disadvantage on Stealth checks and cannot benefit from advantage granted by cover not created by its own body."
+traits:
+  - name: "Herd-Marker"
+    text: "When a creature within 30 feet of Frostdrift makes its first saving throw against an effect, that creature must be within 10 feet of a marked line of herds or be considered in the open for this creature's attacks."
+  - name: "Ridge Memory"
+    text: "Frostdrift has advantage on Wisdom (Animal Handling) checks to direct a herd or on any check to keep one aligned when crossing open stone ground."

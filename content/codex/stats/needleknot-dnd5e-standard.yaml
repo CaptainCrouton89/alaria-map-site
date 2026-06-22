@@ -1,0 +1,29 @@
+id: needleknot-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Needleknot"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 14
+  acSource: "resin bark"
+  hp: 33
+  hitDice: "6d8 + 6"
+  speed: { walk: 20, climb: 30 }
+abilities: { str: 12, dex: 14, con: 12, int: 4, wis: 12, cha: 13 }
+senses: { blindsight: 10, darkvision: 30, passivePerception: 11 }
+languages: ["—"]
+cr: 1
+actions:
+  - name: "Multiattack"
+    text: "The needleknot makes two Needleknot Spear attacks."
+  - name: "Needleknot Spear"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 10 ft., one target. *Hit:* 6 (1d8 + 2) piercing damage."
+  - name: "Luring Knot"
+    text: "The needleknot exudes one burst of scent in a 30-foot line. Each creature in the line must succeed on a DC 12 Wisdom saving throw or be charmed until the start of the needleknot's next turn. A charmed creature's speed is reduced to 10 feet, and it must move toward the needleknot on its next turn if able. The effect ends early if the needleknot is reduced to 0 hit points."
+traits:
+  - name: "Adhesive Root"
+    text: "When a creature hits the needleknot with a melee attack, it can make a DC 12 Strength saving throw. On a failure, the creature is pulled 5 feet toward the needleknot unless the needleknot moves farther away."
+  - name: "Scent Archive"
+    text: "The needleknot can remember up to three blood-scent patterns for 24 hours. It gains advantage on the first Luring Knot attack against a creature it has observed in that time."
+  - name: "False Lull"
+    text: "The needleknot gains advantage on Dexterity (Stealth) checks while motionless and blending into wet leaf litter."

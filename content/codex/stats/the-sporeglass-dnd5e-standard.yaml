@@ -1,0 +1,29 @@
+id: the-sporeglass-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Sporeglass"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 14
+  acSource: "warty hide"
+  hp: 44
+  hitDice: "8d8 + 8"
+  speed: { walk: 25, climb: 15 }
+abilities: { str: 14, dex: 18, con: 12, int: 4, wis: 12, cha: 8 }
+senses: { darkvision: 60, passivePerception: 11 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Gas Vessel"
+    text: "The Sporeglass stores a chamber of volatile gas under a rigid fungal skull. If it is not in a spore release for at least 3 rounds, it regains one charge of pressure each minute in ambient heat."
+  - name: "Vent Reflex"
+    text: "When a creature the Sporeglass can see ends its turn within 10 feet of it, the Sporeglass can use its reaction to make one Viscid Club attack against that creature."
+actions:
+  - name: "Multiattack"
+    text: "The Sporeglass makes one Sporeblast attack and one Viscid Club attack."
+  - name: "Sporeblast"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 60/180 ft., one target. *Hit:* 13 (2d8 + 4) poison damage. The target must succeed on a DC 14 Constitution saving throw or be blinded until the end of its next turn."
+  - name: "Viscid Club"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage."
+  - name: "Sporeblast (Recharge 5-6)"
+    text: "The Sporeglass exhales a toxic cloud in a 30-foot cone. Each creature in the cone must succeed on a DC 14 Constitution saving throw or be blinded for 1 minute. While blinded, targets have disadvantage on the first attack roll they make each round. A blinded target can repeat the save at the end of each of its turns."

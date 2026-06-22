@@ -1,0 +1,33 @@
+id: ironsage-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ironsage"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 95
+  hitDice: "10d10 + 40"
+  speed: { walk: 40 }
+abilities: { str: 21, dex: 12, con: 19, int: 2, wis: 12, cha: 8 }
+saves: { str: 8, con: 7 }
+skills: { perception: 4 }
+senses: { passivePerception: 14 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Herdline Guard"
+    text: "While an ironsage remains within 15 feet of at least one mate, its allies gain a +1 bonus on saving throws against being frightened and the ironsage has advantage on checks made to avoid being disarmed or pushed.
+      Ironsage allies can use the ironclad body as cover from area effects."
+actions:
+  - name: "Multiattack"
+    text: "The ironsage makes two Gore attacks."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 16 (2d10 + 5) piercing damage."
+  - name: "Hoof Crash"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one creature. *Hit:* 14 (2d8 + 5) bludgeoning damage. If the target is Large or smaller, it must succeed on a DC 16 Strength saving throw or be knocked prone."
+  - name: "Line Hold (Recharge 5-6)"
+    text: "The ironsage thunders a head-down run and keeps its line for 1 minute. It can move up to twice its speed without provoking opportunity attacks. During this time, the first time it enters the range of a new enemy each round, it may make one Gore attack as part of the run and that attack deals an extra 2 (1d4) damage on a hit."
+reactions:
+  - name: "Shoulder Guard"
+    text: "When the ironsage is hit by a melee attack, it can use its reaction to force the attacker to make a DC 16 Strength saving throw. On a failure, the attacker is pushed 10 feet and knocked prone."

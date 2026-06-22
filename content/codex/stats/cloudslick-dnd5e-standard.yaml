@@ -1,0 +1,37 @@
+id: cloudslick-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cloudslick"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 14
+  acSource: "thick spore skin"
+  hp: 133
+  hitDice: "14d10 + 56"
+  speed: { walk: 20 }
+abilities: { str: 17, dex: 8, con: 18, int: 3, wis: 12, cha: 8 }
+saves: { str: 7, dex: 3, con: 8, wis: 5 }
+skills: { perception: 5 }
+damageResistances:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 120, passivePerception: 15 }
+languages: ["—"]
+cr: 9
+traits:
+  - name: "Pressure Bloom"
+    text: "As a bonus action, the cloudslick makes a deep pressure pulse in a 20-foot radius around itself. Creatures of its choice in the area must succeed on a DC 16 Constitution saving throw or take 10 (3d6) poison damage and lose access to reaction until the start of their next turn."
+  - name: "Pod Network"
+    text: "The cloudslick is linked to every active cloudslick pod it created. While it has at least one pod, it has advantage on attack rolls made with pod attacks and cannot be surprised while stationary."
+  - name: "Corpse Seed"
+    text: "A living creature reduced to 0 hit points by a cloudslick pod creates a new knotbed in the blast radius that gains this creature's spores as its first growth." 
+actions:
+  - name: "Pod Shot"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 120/360 ft., one target. *Hit:* 20 (4d8 + 3) poison damage."
+  - name: "Cloudburst Pod (Recharge 5-6)"
+    text: "The cloudslick launches a spore-laden pod at a point it can see within 150 feet. Creatures in a 15-foot radius sphere must make a DC 16 Constitution saving throw, taking 42 (12d6) poison damage on a failure or half as much on a success."
+  - name: "Spore Shell"
+    text: "The cloudslick makes a pod shell with AC 18 and 30 temporary hit points that lasts until broken. The shell can be destroyed before the next round by a single hit that exceeds 10 hit points."

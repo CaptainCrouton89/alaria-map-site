@@ -1,0 +1,31 @@
+id: mirethaw-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mirethaw"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "5d8"
+  speed: { walk: 45, climb: 20 }
+abilities: { str: 13, dex: 16, con: 10, int: 2, wis: 14, cha: 8 }
+skills:
+  athletics: 3
+  stealth: 5
+  perception: 4
+senses: { passivePerception: 14 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Thaw Dash"
+    text: "In the first round of a combat it can move 15 feet, make one Bite attack, and then take a bonus-action Dash."
+  - name: "Blind Fold"
+    text: "The Mirethaw can move through dense fern and brush without disadvantage at half speed, and can attempt a Dexterity (Stealth) check with half the normal penalties for difficult terrain there."
+actions:
+  - name: "Multiattack"
+    text: "The Mirethaw makes two Bite attacks."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage."
+  - name: "Rake"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) slashing damage. If the target is Medium or smaller, it has disadvantage on its next Wisdom (Perception) check to detect hidden threats until the start of its next turn."

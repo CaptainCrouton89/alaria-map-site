@@ -1,0 +1,35 @@
+id: fangfern-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Fangfern"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 16
+  acSource: "hardened fern plates"
+  hp: 85
+  hitDice: "10d10 + 30"
+  speed: { walk: 40, climb: 30 }
+abilities: { str: 18, dex: 14, con: 16, int: 3, wis: 12, cha: 8 }
+saves: { str: 7, dex: 5, con: 6 }
+skills: { perception: 4, stealth: 5, athletics: 7 }
+senses: { passivePerception: 14 }
+conditionImmunities:
+  - "poisoned"
+languages: ["—"]
+cr: 5
+actions:
+  - name: "Multiattack"
+    text: "The fangfern makes two Rake attacks."
+  - name: "Rake"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) slashing damage."
+  - name: "Spore Volley"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 40/120 ft., one target. *Hit:* 13 (2d6 + 6) poison damage and the target must succeed on a DC 14 Constitution saving throw or be frightened until the start of the fangfern's next turn as the ground pulses beneath it."
+  - name: "Spine Leap"
+    text: "The fangfern jumps up to 20 feet to an unoccupied space and can make one Rake attack at the end of the movement. If the target is hit, the fangfern can jump again after the attack."
+traits:
+  - name: "Skirmish Loop"
+    text: "The fangfern can move up to 10 feet without provoking opportunity attacks immediately after hitting a creature with a Spine Leap attack."
+  - name: "Ambush Pattern"
+    text: "While in natural foliage or fern cover, the fangfern has advantage on Dexterity (Stealth) checks and can take the Hide action as a bonus action."
+  - name: "Line Memory"
+    text: "The fangfern gains a +2 bonus to attack rolls against a creature it has hit this turn if it is in a corridor that has fresh fungal growth or a visible knotbed."

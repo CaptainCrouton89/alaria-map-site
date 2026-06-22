@@ -1,0 +1,23 @@
+id: tanglefen-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Tanglefen"
+subtitle: "Tiny beast, unaligned"
+defense:
+  ac: 14
+  acSource: "hard shell"
+  hp: 7
+  hitDice: "2d4 + 2"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 8, dex: 17, con: 12, int: 2, wis: 10, cha: 5 }
+senses: { passivePerception: 10 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Root-Run"
+    text: "The tanglefen can move across a thin film of wet fungal skin without leaving a footprint, and it can stay below line of sight from ground watchers while moving at full speed." 
+  - name: "Alarm Smell"
+    text: "A tanglefen that is struck by a melee attack releases a sharp, bitter scent. The first creature that moves through the same patch of film in the next minute has disadvantage on Wisdom (Perception) checks to notice nearby movement."
+actions:
+  - name: "Needlebite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage, and the target's speed is reduced by 5 feet until the start of the tanglefen's next turn as slime and thread cling to it."

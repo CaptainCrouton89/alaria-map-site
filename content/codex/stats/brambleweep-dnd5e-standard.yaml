@@ -1,0 +1,30 @@
+id: brambleweep-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Brambleweep"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 15
+  acSource: "thick hide"
+  hp: 52
+  hitDice: "8d10 + 8"
+  speed: { walk: 35 }
+abilities: { str: 17, dex: 14, con: 12, int: 4, wis: 12, cha: 8 }
+skills:
+  perception: 3
+  athletics: 5
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Pack Pressure"
+    text: "The Brambleweep has advantage on an attack roll against a creature if at least one ally is within 5 feet of the target and not incapacitated."
+  - name: "Claimed Route"
+    text: "A creature that enters a route where the Brambleweep has spent at least 1 minute at the start of its turn must succeed on a DC 12 Dexterity saving throw or take 8 (2d8) thunder damage as hidden branches scrape loose bark into the target. On a success, the target has disadvantage on the next Dexterity (Stealth) check."
+actions:
+  - name: "Multiattack"
+    text: "The Brambleweep makes two Bite attacks."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage."
+  - name: "Shoulder Bash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) bludgeoning damage. If the target is prone, it must succeed on a DC 13 Strength saving throw or be pushed 10 feet."

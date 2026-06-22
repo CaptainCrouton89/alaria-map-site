@@ -1,0 +1,59 @@
+id: the-gilded-apex-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Gilded Apex"
+subtitle: "Gargantuan beast, unaligned"
+defense:
+  ac: 20
+  acSource: "massive hide"
+  hp: 270
+  hitDice: "20d12 + 140"
+  speed: { walk: 40 }
+abilities: { str: 29, dex: 12, con: 24, int: 4, wis: 18, cha: 16 }
+saves: { str: 14, con: 12, wis: 9 }
+skills: { perception: 9 }
+conditionImmunities: ["frightened"]
+senses: { darkvision: 120, passivePerception: 19 }
+languages: ["—"]
+cr: 16
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Gilded Apex fails a saving throw, it can choose to succeed instead."
+  - name: "Route Memory"
+    text: "The Gilded Apex keeps a remembered line through every crossing it has ever won. It has advantage on Wisdom (Perception) checks made in its lair, and creatures moving through its territory with the intent to run a long distance have disadvantage on checks to avoid difficult terrain." 
+  - name: "One-Legion Gait"
+    text: "The Gilded Apex ignores nonmagical difficult terrain and can cross rough, unstable ground at full speed. Once per turn, a creature it knocks prone by this creature must succeed on a DC 22 Strength saving throw or be carried 5 feet backward."
+actions:
+  - name: "Multiattack"
+    text: "The Gilded Apex makes two Gilded Horn attacks."
+  - name: "Gilded Horn"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 28 (3d12 + 9) piercing damage."
+  - name: "Crushing Carriage"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 10 ft., one target. *Hit:* 27 (4d8 + 9) bludgeoning damage."
+  - name: "Riftfall Trample (Recharge 5–6)"
+    text: "The Gilded Apex slams down into the ground and moves up to 20 feet in a straight line. Each creature in its path must succeed on a DC 22 Dexterity saving throw or take 36 (8d8) bludgeoning damage and be knocked prone. On a success, a creature takes half damage and is not knocked prone."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Gilded Apex makes a Wisdom (Perception) check." 
+  - name: "Shoulder Crash (Costs 1 Action)"
+    text: "The Gilded Apex makes one Crushing Carriage attack." 
+  - name: "Pressure Line (Costs 2 Actions)"
+    text: "The Gilded Apex marks one 40-foot line in a direction it can see until the end of its next turn. Creatures of its choice in that line have their speed reduced to 10 feet and have disadvantage on Dexterity-based checks and saving throws." 
+  - name: "Crush the Passage (Costs 3 Actions)"
+    text: "The Gilded Apex uses Riftfall Trample without requiring it to be recharged and without changing its recharge state. Every creature that starts its turn in the affected area must make a DC 22 Constitution saving throw or become frightened until the end of its turn."
+lairIntro: "On initiative count 20 (losing initiative ties), the Gilded Apex takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row."
+lair:
+  - name: "Breaking Line"
+    text: "The Gilded Apex drives a 20-foot-wide line of instability across the ground within 120 feet. Creatures in the line fall prone as the crust shifts under them, and the area becomes difficult terrain until the next initiative count 20."
+  - name: "Bone-Deep Scent"
+    text: "Each creature within 120 feet can no longer hide from the Gilded Apex's hearing for 1 minute. The creature must make a DC 17 Wisdom (Animal Handling) check or become frightened until initiative count 20." 
+  - name: "Sway of the Lanes"
+    text: "For 1 minute, all difficult terrain caused by old ruts and channels within 1 mile is removed in the Gilded Apex's lair. At the same time, every square of open ground in that lair is treated as difficult terrain unless occupied by the Gilded Apex or its allies."
+regionalEffects:
+  - name: "Weighted Country"
+    text: "Within 1 mile of the Gilded Apex, migration lanes flatten into one practical route at a time. Travel over dry ground in that radius requires an additional minute every mile for unfamiliar parties to regain certainty in direction." 
+  - name: "Echoed Furrows"
+    text: "Fresh sinked channels and collapsed runnels appear in the land while the Gilded Apex lives. Wells, ditches, and old stone lanes become unreliable, and ground noise travels farther than normal." 
+  - name: "Passing Weather"
+    text: "Weather along established stock routes within 1 mile turns erratic, with storms arriving in short pulses and heat moving in sudden drops. Should the Gilded Apex be killed, these effects fade over 1d10 days as the routes settle."

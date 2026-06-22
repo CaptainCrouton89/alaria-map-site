@@ -1,0 +1,27 @@
+id: creature-briarrot-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Briarrot"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 14, dex: 12, con: 12, int: 3, wis: 11, cha: 6 }
+saves: { con: 3, str: 4 }
+skills: { perception: 2 }
+senses: { darkvision: 60, passivePerception: 12 }
+languages: ["—"]
+cr: 1
+actions:
+  - name: "Multiattack"
+    text: "The Briarrot makes two Rotted Bite attacks."
+  - name: "Rotted Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) necrotic damage."
+traits:
+  - name: "Compost Engine"
+    text: "The Briarrot regains 2 hit points at the start of each of its turns while in a patch of dead Choirhusk tissue or fresh Briarrot tunnels, up to a maximum of half its hit points." 
+  - name: "Humus Memory"
+    text: "A Briarrot leaves a wet-black tunnel in deadfall that grants advantage on the next Briarrot's checks to locate the same decomposition line within 24 hours."

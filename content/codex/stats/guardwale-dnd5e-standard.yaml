@@ -1,0 +1,33 @@
+id: guardwale-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Guardwale"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 15
+  acSource: "hardened hyphae"
+  hp: 68
+  hitDice: "8d10 + 24"
+  speed: { walk: 25 }
+abilities: { str: 16, dex: 12, con: 16, int: 4, wis: 10, cha: 8 }
+saves: { str: 5, con: 5 }
+skills: { perception: 2 }
+senses: { passivePerception: 12 }
+conditionImmunities:
+  - "poisoned"
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Guard Formation"
+    text: "The guardwale has advantage on ability checks and saving throws while a mirkmoss or needleknot within 30 feet is alive. When those allies are reduced to 0 hit points, the guardwale loses this edge until the start of its next turn." 
+  - name: "Mycelial Shield"
+    text: "The guardwale has resistance to poison damage and resistance to bludgeoning damage from nonmagical attacks made by non-plant creatures." 
+  - name: "Wailing Spine"
+    text: "When the guardwale takes fire damage, it immediately retracts behind nearby spores. Until the start of its next turn, the first creature to hit it with a melee attack takes 6 (1d12) bludgeoning damage as broken hyphae shear outward."
+actions:
+  - name: "Multiattack"
+    text: "The guardwale makes two Spine Lash attacks."
+  - name: "Spine Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 9 (1d10 + 3) bludgeoning damage." 
+  - name: "Knotted Bash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 15 ft., one target. *Hit:* 11 (2d8 + 2) bludgeoning damage and the target is knocked prone unless it succeeds on a DC 13 Strength saving throw."

@@ -1,0 +1,36 @@
+id: deepgrove-gloampress-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Deepgrove Gloampress"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 16
+  acSource: "dense carapace"
+  hp: 114
+  hitDice: "12d10 + 48"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 18, dex: 13, con: 18, int: 5, wis: 16, cha: 10 }
+saves:
+  con: 7
+  wis: 6
+skills:
+  perception: 6
+senses: { darkvision: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Musk Field"
+    text: "When initiative is rolled, each creature of the Deepgrove Gloampress's choice within 60 feet that can smell it must succeed on a DC 15 Constitution saving throw or be unable to take reactions until the end of its first turn."
+  - name: "Route Fouling"
+    text: "While a creature is within 30 feet of the Deepgrove Gloampress, the DC for Dexterity (Stealth) checks made to hide in this creature's current route increases by 2 due to bitter sap-musk and shifting canopy shadow."
+  - name: "Forest Signal"
+    text: "The Deepgrove Gloampress repeats bark knocks and wing-flush rhythms it has heard for one minute. It uses those sounds to steer nearby birds and small ground predators toward one chosen direction."
+actions:
+  - name: "Multiattack"
+    text: "The Deepgrove Gloampress makes two Pressing Lash attacks."
+  - name: "Pressing Lash"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 15 (2d10 + 4) bludgeoning damage."
+  - name: "Sap-Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage."
+  - name: "Understory Crush (Recharge 5–6)"
+    text: "Each creature of the Deepgrove Gloampress's choice within 30 feet must make a DC 15 Constitution saving throw. On a failed save, a creature takes 27 (6d8) bludgeoning damage, has its speed halved, and cannot take reactions until the end of its next turn. On a success, it takes half damage and has no speed reduction."

@@ -1,0 +1,31 @@
+id: creature-choirhusk-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Choirhusk"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 20 }
+abilities: { str: 18, dex: 10, con: 16, int: 6, wis: 14, cha: 9 }
+saves: { con: 6, wis: 5 }
+skills: { perception: 5 }
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Ring Conduit"
+    text: "The Choirhusk links all living fruiting nodes inside 120 feet as one responsive ring. If one node takes damage, the others react with a faint pull. They can hold a chosen route closed for 1 minute by redirecting local movement and making the area beneath heavy undergrowth feel wrong."
+  - name: "Lashing Thicket"
+    text: "The Choirhusk can hide beneath one layer of deadfall and fungus. While hidden, it has advantage on Dexterity (Stealth) checks made in difficult undergrowth."
+  - name: "Tend the Ring"
+    text: "While the Choirhusk is conscious, allied beasts and plants within 60 feet that can hear its pulse ignore difficult terrain made of undergrowth and have advantage on saving throws against being frightened. The ring steadies what feeds it."
+actions:
+  - name: "Multiattack"
+    text: "The Choirhusk makes two Choir Lash attacks."
+  - name: "Choir Lash"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 18 (2d10 + 4) bludgeoning damage and the target cannot take reactions until the start of its next turn unless it succeeds on a DC 15 Strength saving throw."
+  - name: "Mycelial Directive (Recharge 5–6)"
+    text: "The Choirhusk emits a focused pulse in a 60-foot radius. Each creature that can hear it must succeed on a DC 15 Wisdom saving throw or have its speed halved and move only along paths chosen by the Choirhusk for 1 minute. A creature can use an action on each of its turns to make a DC 13 Wisdom (Insight) check; on a success, it is no longer affected by this pulse."

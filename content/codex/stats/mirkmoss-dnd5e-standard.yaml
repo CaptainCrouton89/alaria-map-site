@@ -1,0 +1,27 @@
+id: mirkmoss-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mirkmoss"
+subtitle: "Tiny plant, unaligned"
+defense:
+  ac: 13
+  acSource: "rot-toughened spores"
+  hp: 14
+  hitDice: "3d6 + 3"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 3, dex: 16, con: 12, int: 1, wis: 10, cha: 4 }
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Decomposer"
+    text: "The mirkmoss survives only on dead organic matter. Nonliving wood, hide, cloth, and carrion can sustain it; living flesh is ignored until it is already dying, and the fungus does no damage from contact until death sets in."
+  - name: "Needle Drift"
+    text: "A mirkmoss can float a burst of spores 20 feet when harmed or reduced by half. Creatures in the area have disadvantage on Wisdom (Perception) checks until the start of the mirkmoss's next turn as their eyes sting." 
+  - name: "Spore Bloom"
+    text: "If a mirkmoss drops to 0 hit points, the spores in its body release once. Every creature within 5 feet takes 2 (1d4) poison damage. The knotbed crumbles and dies when the mirkmoss dies." 
+actions:
+  - name: "Fungal Spit"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 30/120 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage."
+  - name: "Rot Touch"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 2 (1d4) poison damage and the target can't regain hit points until the end of its next turn as the decay spreads."

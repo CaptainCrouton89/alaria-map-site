@@ -1,0 +1,39 @@
+id: needlereed-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Needlereed"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 15
+  acSource: "reinforced reed sheath"
+  hp: 69
+  hitDice: "8d10 + 24"
+  speed: { walk: 25, climb: 20 }
+abilities: { str: 18, dex: 13, con: 16, int: 4, wis: 11, cha: 6 }
+saves:
+  str: 6
+  con: 5
+skills: { perception: 2 }
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 12 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Root-shift gait"
+    text: "Needlereed can hold itself upright for one round before each long move, then drops to a slumping stance while its roots retighten to a new line in the channel." 
+  - name: "Needle Ambush"
+    text: "In bright fog or dim dusk, Needlereed can remain still and invisible by scent for one minute once per short rest, gaining +4 to passive perception checks against it and +2 to its next melee attack from stillness."
+  - name: "Bog-bond"
+    text: "Needlereed can only be forcibly dislodged from a rooted spot by a DC 14 Strength check, but a kill and retreat in heavy mud can tear it up and leave a fresh feeding patch for swarms nearby."
+actions:
+  - name: "Multiattack"
+    text: "The needlereed makes two Needle Impales."
+  - name: "Needle Impale"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage."
+  - name: "Severing Spear"
+    text: "*Ranged Weapon Attack:* +6 to hit, range 20/60 ft., one target. *Hit:* 9 (2d4 + 4) piercing damage. If the target moves through difficult terrain on its next turn, its speed is reduced by 10 feet as the reed's barbs catch and tear."

@@ -1,0 +1,29 @@
+id: the-gilded-burrower-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Gilded Burrower"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 25, burrow: 20 }
+abilities: { str: 14, dex: 12, con: 12, int: 2, wis: 12, cha: 6 }
+skills: { perception: 3 }
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Burrow Sense"
+    text: "A gilded burrower can sense sudden weight shifts through the soil in a 30-foot radius and has advantage on Wisdom (Perception) checks to notice unstable ground.
+      It does not sense creatures outside the top 5 feet of a normal plain by this method."
+actions:
+  - name: "Multiattack"
+    text: "The gilded burrower makes one bite and one rear kick."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) bludgeoning damage, and the target's speed is halved until the start of the burrower's next turn."
+  - name: "Rear Kick"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) bludgeoning damage."
+  - name: "Burrow Burst"
+    text: "The gilded burrower makes a short 15-foot burst of burrowing movement and emerges at the end of the burst. The area it tunnels through becomes difficult terrain for the next minute. If a creature is in that space, it must succeed on a DC 12 Dexterity saving throw or fall prone."

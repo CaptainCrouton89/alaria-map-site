@@ -1,0 +1,35 @@
+id: creature-choirwretch-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Choirwretch"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "toughened fungal bark"
+  hp: 52
+  hitDice: "8d8 + 16"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 16, dex: 16, con: 14, int: 7, wis: 14, cha: 8 }
+saves: { dex: 5, con: 4 }
+skills: { perception: 4, stealth: 5 }
+damageResistances: ["cold"]
+conditionImmunities:
+  - "grappled"
+  - "prone"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Cloaked as Lichen"
+    text: "The Choirwretch has advantage on Dexterity (Stealth) checks made in any forested area with deadfall and active fungal growth."
+  - name: "Pulse Thief"
+    text: "The Choirwretch can copy one sound pattern produced by a Choirhusk within 60 feet for 1 round. While that copy lasts, any creature that can hear both the Choirwretch and the Choirhusk has disadvantage on Wisdom checks to judge distance." 
+  - name: "False Step"
+    text: "Once per round, when a creature misses the Choirwretch with a melee attack, the Choirwretch can move 10 feet without provoking opportunity attacks."
+actions:
+  - name: "Multiattack"
+    text: "The Choirwretch makes two Thornbite attacks."
+  - name: "Thornbite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage and the target is grappled until the end of the Choirwretch's next turn unless it succeeds on a DC 13 Strength check to break away."
+  - name: "Borrowed Chorus (Recharge 5–6)"
+    text: "The Choirwretch emits a borrowed Choirhusk pulse in a 30-foot radius. Each creature in the area must succeed on a DC 13 Wisdom saving throw or be charmed by the Choirwretch until the end of its next turn and use its movement to leave the area if possible. A creature that succeeds is immune to the same Choirwretch's effect for 24 hours."

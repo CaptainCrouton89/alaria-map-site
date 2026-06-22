@@ -1,0 +1,44 @@
+id: sinkclay-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Sinkclay"
+subtitle: "Huge plant, unaligned"
+defense:
+  ac: 16
+  acSource: "hardened clay bark"
+  hp: 136
+  hitDice: "16d8 + 64"
+  speed: { walk: 20, swim: 20 }
+abilities: { str: 20, dex: 10, con: 18, int: 7, wis: 16, cha: 14 }
+saves:
+  str: 9
+  con: 8
+  wis: 7
+  cha: 2
+skills: { perception: 7 }
+damageResistances:
+  - "cold"
+conditionImmunities:
+  - "frightened"
+  - "poisoned"
+  - "charmed"
+  - "stunned"
+senses: { tremorsense: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Clay-Lattice"
+    text: "Sinkclay can reshape itself over 1 minute. While it reshapes, it may carve one sink pit at a point it can reach with a reach 15 foot limb and pull nearby water toward that point to hold position." 
+  - name: "Earthen memory"
+    text: "The creature reacts to pressure changes in nearby mud three rounds ahead of ordinary smell. It has advantage on Intelligence checks to make swamp-trap judgments and on Wisdom checks made to resist ambush-lure deception." 
+  - name: "Predator Ledge"
+    text: "Sinkclay can hold itself up as a stationary wall for one minute after any action without losing its next initiative turn." 
+actions:
+  - name: "Multiattack"
+    text: "The Sinkclay makes two Clay Grabs." 
+  - name: "Clay Grab"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 20 ft., one target. *Hit:* 18 (3d8 + 5) bludgeoning damage, and the target is pulled 10 feet into a sink pit if it is in water." 
+  - name: "Mud Hook"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one target. *Hit:* 16 (2d10 + 5) piercing damage. If the target is large or smaller, it is restrained until the end of its next turn unless it succeeds on a DC 17 Strength check to rip free." 
+  - name: "Drowning Lure (Recharge 5-6)"
+    text: "The Sinkclay emits a slow rhythm from below the waterline. Creatures of its choice in a 60-foot cone must succeed on a DC 15 Wisdom saving throw or be charmed by the rhythm until the end of their next turn and move their speed toward it. On a second failed save while charmed, a target has its speed reduced to 0 as its footing fails in mud."

@@ -1,0 +1,34 @@
+id: mire-silt-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mire-silt"
+subtitle: "Small swarm of Tiny beasts, unaligned"
+defense:
+  ac: 12
+  acSource: "acid-slick skin"
+  hp: 13
+  hitDice: "2d8 + 4"
+  speed: { walk: 20, swim: 10 }
+abilities: { str: 6, dex: 14, con: 14, int: 1, wis: 12, cha: 3 }
+skills: { perception: 3 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny beast."
+  - name: "Sour Current"
+    text: "A mire-silt follows the freshest scent of rot and will move toward any wound, corpse, or drowned refuse as if it can hear the wet metal inside it."
+  - name: "Mud-Glue"
+    text: "A mire-silt that drops a target's footing adds one extra round to checks to avoid becoming prone in soft channel ground by keeping its body pressed to the mud for one heartbeat." 
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one target in the swarm's space. *Hit:* 4 (1d4 + 2) piercing damage, or 2 (1d4) if the swarm has half its hit points or fewer."

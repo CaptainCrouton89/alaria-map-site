@@ -1,0 +1,60 @@
+id: creature-the-choirblight-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Choirblight"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 17
+  acSource: "hardened fungal bark"
+  hp: 145
+  hitDice: "17d10 + 51"
+  speed: { walk: 20 }
+abilities: { str: 20, dex: 10, con: 16, int: 18, wis: 18, cha: 16 }
+saves: { con: 8, wis: 9 }
+skills: { perception: 9 }
+damageResistances:
+  - "cold"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 120, passivePerception: 19 }
+languages: ["—"]
+cr: 15
+traits:
+  - name: "Commanding Bloom"
+    text: "The Choirblight projects a layered pulse that carries through 120 feet of connected growth. Creatures that begin their turns inside this area have disadvantage on initiative checks and movement checks that rely on hearing the true source of nearby sound."
+  - name: "Spore-Seed Continuance"
+    text: "When The Choirblight is reduced to 0 hit points, one black seed bursts from its core. A creature can neutralize this seed by immersing it in flowing water for 1 minute. Left dry, the seed grows into a new Choirblight within one wet season." 
+  - name: "Choir Line"
+    text: "The Choirblight gains resistance to forced movement from effects that are not rooted in fungal pressure." 
+actions:
+  - name: "Multiattack"
+    text: "The Choirblight makes two Resonant Lash attacks."
+  - name: "Resonant Lash"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 20 ft., one target. *Hit:* 20 (2d12 + 5) bludgeoning damage." 
+  - name: "Ward of the Wrong Hour (Recharge 5–6)"
+    text: "The Choirblight chooses a point within 120 feet and projects a command pulse. Each creature in a 40-foot radius sphere must succeed on a DC 17 Wisdom saving throw or become unable to take reactions and be charmed by the Choirblight until the end of its next turn. Charmed creatures can still make attacks and casts but move in the direction the pulse first names."
+legendaryCount: 3
+legendary:
+  - name: "Listen"
+    text: "The Choirblight makes a Wisdom (Perception) check."
+  - name: "Wrong Step"
+    text: "The Choirblight forces one creature it can sense within 60 feet to make a DC 17 Wisdom saving throw. On a failure, the creature moves 10 feet in a direction the Choirblight chooses; this movement does not provoke opportunity attacks."
+  - name: "Swell the Chord (Costs 2 Actions)"
+    text: "The Choirblight drives its pulse through every connected growth within 60 feet. Each creature in that area must succeed on a DC 17 Constitution saving throw or take 18 (4d8) thunder damage and be deafened until the end of its next turn."
+lairIntro: "On initiative count 20 (losing initiative ties), the Choirblight takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "The Path Reverses"
+    text: "The pulse rewrites every game trail in a 120-foot radius. Until the next lair action, that area is difficult terrain for any creature the Choirblight chooses, and a creature that ends its turn there must succeed on a DC 15 Wisdom saving throw or move 10 feet along a route the Choirblight names."
+  - name: "The Chorus Rises"
+    text: "Connected fruiting columns within 120 feet sound at once. Each creature in that area that can hear the Choirblight must succeed on a DC 15 Constitution saving throw or be unable to speak above a whisper or cast spells with verbal components until initiative count 20 on the next round."
+  - name: "The Ground Sings Wrong"
+    text: "The mycelium pulses underfoot in a 60-foot radius. Each creature in that area that is not flying must succeed on a DC 15 Strength saving throw or be knocked prone as the footing surges."
+regionalEffects:
+  - name: "The Misleading Wild"
+    text: "Within 1 mile of the Choirblight, travelers lose the feel of a route they have walked before; paths that ran straight now seem to bend, and a party without a fixed bearing tends to circle back toward the bloom."
+  - name: "The Single Note"
+    text: "Within 6 miles, the forest's mixed birdsong thins to one repeated low call, and beasts grow skittish and drift along the same hidden lanes — the early sign cartographers learn to read as a Choirblight taking hold."
+  - name: "Wet-Season Spread"
+    text: "Within 6 miles, any seed the Choirblight has dropped roots faster in standing water. Should the Choirblight be killed and its seed neutralized, these effects fade over the course of 1d10 days."

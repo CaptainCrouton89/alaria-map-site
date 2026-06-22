@@ -1,0 +1,35 @@
+id: the-mirethrone-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Mirethrone"
+subtitle: "Huge plant, unaligned"
+defense:
+  ac: 16
+  acSource: "interlocking bark-and-stem plating"
+  hp: 127
+  hitDice: "15d10 + 45"
+  speed: { walk: 20, climb: 20 }
+cr: 11
+abilities: { str: 18, dex: 8, con: 16, int: 14, wis: 15, cha: 18 }
+senses: { darkvision: 120, passivePerception: 12 }
+languages: ["—"]
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "poisoned"
+traits:
+  - name: "Root Pulse"
+    text: "The ground within 60 feet of the Mirethrone is difficult terrain for creatures other than the Mirethrone. A creature that starts its turn in this area and tries to move away from the Mirethrone must spend an additional 10 feet of movement to leave the area that turn."
+  - name: "Mire Skin"
+    text: "When the Mirethrone is hit by a melee attack, the attacker takes 4 (1d8) poison damage and must succeed on a DC 16 Dexterity saving throw or have its speed reduced to 0 until the end of its next turn as slick rot grips it. The Mirethrone can use this no more than once per round."
+  - name: "Rooted Lull"
+    text: "On its turn, the Mirethrone can take a bonus action to suspend Root Pulse for 1 minute. During that time the surrounding ground is normal terrain and the Mirethrone keeps its other defenses. It can end the lull early (no action required) at the start of its turn."
+actions:
+  - name: "Multiattack"
+    text: "The Mirethrone makes two Thorn Lash attacks, then one Root Grasp."
+  - name: "Thorn Lash"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage."
+  - name: "Root Grasp"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 20 ft., one target. *Hit:* 13 (2d6 + 4) bludgeoning damage, and the target is restrained until the end of the Mirethrone's next turn."
+  - name: "Canopy Command (Recharge 5-6)"
+    text: "The Mirethrone drives a deep tone through the basin in a 60-foot radius. Each creature in that area must succeed on a DC 16 Constitution saving throw or be stunned until the end of its next turn. A creature that fails by 5 or more is instead restrained until the end of its next turn as roots break the surface and bind it."
