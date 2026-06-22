@@ -1,0 +1,35 @@
+id: creature-glassbleach-dnd5e
+system: dnd5e
+variant: standard
+label: "Glassbleach"
+subtitle: "Medium aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 71
+  hitDice: "13d8 + 13"
+  speed: { walk: 40, climb: 40 }
+abilities: { str: 10, dex: 17, con: 13, int: 7, wis: 14, cha: 8 }
+saves: { dex: 5 }
+skills: { perception: 4, stealth: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "prone"
+senses: { blindsight: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "False Print"
+    text: "While the glassbleach lies motionless against a surface in bright light, it is indistinguishable from an ordinary scorch-shadow. A creature can discern it only with a successful DC 15 Intelligence (Investigation) check. If it has not been noticed, the glassbleach has advantage on the first attack it makes when it peels up, and the target is surprised."
+  - name: "Two-Dimensional"
+    text: "The glassbleach is a surface, not a body. It can move through any gap a shadow could pass and can occupy the same space as the surface it clings to. It can squeeze through any opening without being slowed."
+  - name: "Light-Starved Form"
+    text: "The glassbleach can only peel up off a surface and act where the light is bright enough to cast hard-edged shadows. While it is in dim light or darkness it cannot separate from its surface: its speed becomes 0, it can't take actions or reactions, and it lies flat as an inert print until bright light returns."
+actions:
+  - name: "Multiattack"
+    text: "The glassbleach makes two Shadefeed attacks."
+  - name: "Shadefeed"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 12 (2d8 + 3) cold damage as the print presses over the target with the chill of a sudden, total shade."
+  - name: "Bleach the Shade (Recharge 5–6)"
+    text: "The glassbleach reaches for the cast shadow of one creature it can sense within 10 feet that is standing in bright light. The target must succeed on a DC 13 Charisma saving throw or have its cast shadow peeled away and drawn into the glassbleach's print. While shadowless, the target has disadvantage on Dexterity (Stealth) checks and can't benefit from being lightly obscured by dim light. A stolen shadow returns to its owner if the glassbleach is destroyed, or if a *greater restoration* or comparable magic is used on the owner, before the print sets (see the lore); once set, the loss is permanent until the print itself is destroyed."

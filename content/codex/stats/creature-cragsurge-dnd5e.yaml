@@ -1,0 +1,33 @@
+id: creature-cragsurge-dnd5e
+system: dnd5e
+variant: standard
+label: "Cragsurge"
+subtitle: "Medium aberration, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "7d8 + 7"
+  speed: { walk: 10, fly: 60 }
+abilities: { str: 12, dex: 16, con: 13, int: 3, wis: 14, cha: 6 }
+saves: { dex: 5 }
+skills: { perception: 4 }
+senses: { blindsight: 120, passivePerception: 14 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Echolocation"
+    text: "The cragsurge is blind beyond the range of its blindsight, which it cannot use while deafened. It maps its surroundings — and pinpoints prey — by sound carried across open water; a creature that is silent and is not moving in a way that makes noise is, in effect, invisible to it."
+  - name: "Keen Hearing"
+    text: "The cragsurge has advantage on Wisdom (Perception) checks that rely on hearing."
+  - name: "Flyby"
+    text: "The cragsurge doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+actions:
+  - name: "Multiattack"
+    text: "The cragsurge makes one Raking Talons attack and one Stone-Shot attack."
+  - name: "Stone-Shot"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 60/180 ft., one target. *Hit:* 12 (2d8 + 3) bludgeoning damage as a hard-ground pellet of gizzard-shot is loosed at the sound the target makes."
+  - name: "Raking Talons"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) slashing damage."
+  - name: "Battering Volley (Recharge 5–6)"
+    text: "The cragsurge voids a scattering string of stone-shot at a point it can hear within 120 feet. Each creature in a 10-foot-radius sphere centered on that point must make a DC 13 Dexterity saving throw, taking 14 (4d6) bludgeoning damage on a failed save, or half as much on a success."

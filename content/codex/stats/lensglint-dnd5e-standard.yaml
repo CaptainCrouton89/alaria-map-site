@@ -1,0 +1,36 @@
+id: lensglint-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Lensglint"
+subtitle: "Medium construct, unaligned"
+defense:
+  ac: 16
+  acSource: "fused glass plating"
+  hp: 45
+  hitDice: "6d10 + 12"
+  speed: { walk: 20 }
+abilities: { str: 14, dex: 12, con: 14, int: 7, wis: 12, cha: 1 }
+saves: { con: 4 }
+skills: { perception: 3 }
+damageVulnerabilities: ["thunder"]
+damageImmunities: ["poison, psychic"]
+conditionImmunities: ["blinded", "charmed", "exhaustion", "frightened", "paralyzed", "petrified", "poisoned"]
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Immutable Form"
+    text: "The Lensglint is immune to any spell or effect that would alter its form."
+  - name: "Glass Body"
+    text: "Vulnerable to thunder; a war-hammer's blow or a thunder-working finds the stress in old desert-glass and cracks a limb or a lens."
+  - name: "Seam-Fed"
+    text: "While within the over-expressed Kunus glare of the Temple of Bryn's ruins (or any live Kunus seam), the Lensglint never lacks light: its Blinding Lane automatically recharges at the start of each of its turns. Away from a seam it is far less dangerous."
+actions:
+  - name: "Multiattack"
+    text: "The Lensglint makes two slam attacks, or uses Blinding Lane if available and makes one slam attack."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) bludgeoning damage."
+  - name: "Blinding Lane (Recharge 4–6)"
+    text: "The Lensglint focuses gathered glare into a line 30 ft long and 5 ft wide. Each creature in the line makes a DC 12 Dexterity saving throw. On a failure a creature takes 7 (2d6) radiant damage and is blinded until the end of its next turn; on a success, half damage and not blinded."
+  - name: "Wall of Dazzle (Recharge 6)"
+    text: "The Lensglint throws up a shimmering plane of light 20 ft long, 10 ft high, 1 ft thick, lasting 1 minute. The wall sheds bright light. The space within 5 ft of either face is heavily obscured by glare; a creature that enters that space for the first time on a turn or starts its turn there makes a DC 12 Constitution saving throw or is blinded until the start of its next turn. The Lensglint can have only one wall at a time."

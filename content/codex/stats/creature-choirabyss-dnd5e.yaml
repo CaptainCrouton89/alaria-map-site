@@ -1,0 +1,41 @@
+id: creature-choirabyss-dnd5e
+system: dnd5e
+variant: standard
+label: "Choirabyss"
+subtitle: "Huge aberration, lawful evil"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 189
+  hitDice: "18d12 + 72"
+  speed: { walk: 10, swim: 40 }
+abilities: { str: 21, dex: 10, con: 18, int: 18, wis: 17, cha: 18 }
+saves: { con: 8, int: 8, wis: 7 }
+skills: { history: 8, perception: 7 }
+damageResistances:
+  - "cold, psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 120, blindsight: 30, passivePerception: 17 }
+languages: ["telepathy 120 ft."]
+cr: 11
+traits:
+  - name: "Amphibious"
+    text: "The choirabyss can breathe air and water, though its broadcast carries only through water or through creatures currently submerged in water connected to its lair-depth."
+  - name: "The Broadcast"
+    text: "Each hostile creature that starts its turn in water within 120 feet of the choirabyss and can be heard by it must succeed on a DC 16 Wisdom saving throw or have disadvantage on the next Wisdom saving throw it makes before the start of its next turn. A creature that succeeds on this save is immune to The Broadcast for 24 hours."
+  - name: "Deep Court"
+    text: "Aquatic creatures of the choirabyss's choice within 120 feet of it can understand its telepathic commands. When such a creature hits with an attack against a target the choirabyss can sense, the attack deals an extra 3 (1d6) psychic damage."
+actions:
+  - name: "Multiattack"
+    text: "The choirabyss makes two Tentacle attacks, and it can use Call to the Choir if available."
+  - name: "Tentacle"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one target. *Hit:* 16 (3d6 + 5) bludgeoning damage plus 7 (2d6) psychic damage, and the target must succeed on a DC 16 Wisdom saving throw or be unable to take reactions until the start of the choirabyss's next turn."
+  - name: "Call to the Choir"
+    text: "One creature the choirabyss can sense within 120 feet must make a DC 16 Wisdom saving throw. On a failed save, the target is charmed by the choirabyss for 1 minute. While charmed in this way, the target is incapacitated and swims or moves by the safest available route toward the deepest water it can reach. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success; if it takes damage from a creature other than itself or the environment, it has advantage on the next save."
+  - name: "Maddening Call (Recharge 5–6)"
+    text: "The choirabyss sends a pressure-thought through the water. Each enemy in water within 60 feet must make a DC 16 Intelligence saving throw, taking 27 (6d8) psychic damage on a failed save, or half as much on a success. On a failed save, the creature is also pushed 20 feet toward the deepest water the choirabyss can sense."
+bonusActions:
+  - name: "Command the Court"
+    text: "The choirabyss chooses one allied aquatic creature within 120 feet that can understand its telepathic commands. That creature can immediately move up to half its swim speed without provoking opportunity attacks, or make one weapon attack against a target the choirabyss can sense."

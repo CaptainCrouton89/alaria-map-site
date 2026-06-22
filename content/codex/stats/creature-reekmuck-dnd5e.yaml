@@ -1,0 +1,32 @@
+id: creature-reekmuck-dnd5e
+system: dnd5e
+variant: standard
+label: "Reekmuck"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 58
+  hitDice: "9d8 + 18"
+  speed: { walk: 10, fly: 50 }
+abilities: { str: 12, dex: 15, con: 14, int: 3, wis: 13, cha: 6 }
+saves: { dex: 4 }
+skills: { perception: 3, stealth: 4 }
+damageImmunities:
+  - "poison"
+conditionImmunities: ["poisoned"]
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Poison Country Native"
+    text: "The reekmuck is immune to poison damage and the poisoned condition, and it ignores the toxic fumes of the Nashua marshes that hamper or sicken other creatures. It can perch and feed in a fume-pocket that would kill an unprotected creature."
+  - name: "Flyby"
+    text: "The reekmuck doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+actions:
+  - name: "Multiattack"
+    text: "The reekmuck makes one Talons attack and one Caustic Sling attack."
+  - name: "Talons"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 8 (2d6 + 1) slashing damage."
+  - name: "Caustic Sling"
+    text: "*Ranged Weapon Attack:* +4 to hit, range 60/120 ft., one target. *Hit:* 10 (3d6) acid damage, and the target must succeed on a DC 12 Constitution saving throw or be blinded until the end of its next turn as the caustic grit cakes its eyes."

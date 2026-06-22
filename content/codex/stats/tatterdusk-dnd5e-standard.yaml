@@ -1,0 +1,30 @@
+id: tatterdusk-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Tatterdusk"
+subtitle: "Tiny aberration, unaligned"
+defense:
+  ac: 13
+  acSource: "natural agility"
+  hp: 22
+  hitDice: "5d6 + 5"
+  speed: { fly: 60, hover: true }
+abilities: { str: 6, dex: 17, con: 13, int: 4, wis: 12, cha: 6 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "psychic"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Astral Drift"
+    text: "The tatterdusk is weightless in the astral medium. It can hover and move in any direction, ignores difficult terrain in the open current, and is unaffected by being knocked prone."
+  - name: "Flock Harrier"
+    text: "The tatterdusk has advantage on attack rolls against a creature or object if at least one other tatterdusk is within 5 feet of it and isn't incapacitated. A loose flock numbers a dozen or more; a single tatterdusk is little threat."
+actions:
+  - name: "Rasping Nip"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) slashing damage. Against an unattended object or a vessel's exposed lift-stone or rigging, the nip deals double damage, grinding off grit and chips."
+bonusActions:
+  - name: "Scatter"
+    text: "The tatterdusk takes the Disengage action and flies up to half its speed. A flock answered by any real blow scatters this way and re-forms a lane over."

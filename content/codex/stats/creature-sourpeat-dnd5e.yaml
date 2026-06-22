@@ -1,0 +1,30 @@
+id: creature-sourpeat-dnd5e
+system: dnd5e
+variant: standard
+label: "Sourpeat"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 8
+  hp: 45
+  hitDice: "6d8 + 18"
+  speed: { walk: 5, swim: 10 }
+abilities: { str: 14, dex: 6, con: 16, int: 1, wis: 6, cha: 1 }
+skills: { stealth: 0 }
+damageImmunities:
+  - "acid"
+conditionImmunities: ["blinded", "charmed", "deafened", "exhaustion", "frightened", "prone"]
+senses: { blindsight: 60, passivePerception: 8 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "False Pool"
+    text: "While the sourpeat remains motionless it is indistinguishable from a patch of stagnant bog-water. A creature that did not see it settle and is not actively probing the water must succeed on a DC 13 Wisdom (Perception) check to notice anything amiss before stepping into reach."
+  - name: "Amorphous"
+    text: "The sourpeat can move through a gap as narrow as 1 inch wide without squeezing."
+  - name: "Corrosive Form"
+    text: "A creature that touches the sourpeat or hits it with a melee attack while within 5 feet takes 4 (1d8) acid damage. Any nonmagical weapon that hits it corrodes: after dealing damage it takes a permanent −1 penalty to damage rolls. The penalty accumulates, and a weapon reduced to −5 is destroyed. Nonmagical ammunition that hits is destroyed after dealing damage."
+actions:
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) acid damage, and nonmagical armor worn by the target takes a permanent −1 penalty to the AC it offers as the acid eats it. Armor reduced to a penalty of −5 is destroyed."
+  - name: "Digesting Mire"
+    text: "A creature that enters the sourpeat's space for the first time on a turn or starts its turn there takes 7 (2d6) acid damage."

@@ -1,0 +1,37 @@
+id: creature-shoalkindle-dnd5e
+system: dnd5e
+variant: standard
+label: "Shoalkindle"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 5, swim: 30 }
+abilities: { str: 12, dex: 14, con: 16, int: 6, wis: 16, cha: 7 }
+saves: { con: 6 }
+skills: { perception: 6 }
+damageResistances:
+  - "fire"
+damageImmunities:
+  - "radiant"
+senses: { passivePerception: 16 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Living Lens"
+    text: "The shoalkindle's core is a fluid crystalline tissue that gathers and focuses the light around it. It can use Focal Beam and Sunshaft only while it is in bright light."
+  - name: "Light-Starved"
+    text: "In dim light, in darkness, or while it is heavily obscured by murk or stirred silt, the shoalkindle sees by no light it can focus: it is blinded, it has disadvantage on attack rolls, and it can use neither Focal Beam nor Sunshaft. Kicked-up silt or a dawn approach is the reliable way past it."
+  - name: "Water-Bound"
+    text: "The shoalkindle can breathe only water. Out of water it begins to suffocate, and away from the bright shallows it cannot feed at all."
+actions:
+  - name: "Multiattack"
+    text: "The shoalkindle makes two Focal Beam attacks. If it is not in bright light, it makes two Foil attacks instead."
+  - name: "Focal Beam"
+    text: "*Ranged Spell Attack:* +6 to hit, range 60 ft., one target it can see in clear water. *Hit:* 16 (3d10) radiant damage as a focused shaft of sunlight boils a line through the water onto it. The shoalkindle can use this only while in bright light."
+  - name: "Sunshaft (Recharge 5–6)"
+    text: "The shoalkindle pours its whole gathered bank into one burning column, a 30-foot line that is 5 feet wide. Each creature in the line must make a DC 14 Dexterity saving throw, taking 28 (8d6) radiant damage on a failed save, or half as much on a success. The water in the line flashes to scalding steam. The shoalkindle can use this only while in bright light."
+  - name: "Foil"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d6 + 1) bludgeoning damage as the broad body shoves the target off. This is all the shoalkindle can do when its light is gone."

@@ -1,0 +1,43 @@
+id: creature-glarebound-dnd5e
+system: dnd5e
+variant: standard
+label: "Glarebound"
+subtitle: "Medium elemental (light-bound), neutral"
+defense:
+  ac: 16
+  acSource: "unnatural radiance"
+  hp: 142
+  hitDice: "19d8 + 57"
+  speed: { walk: 30, fly: 30, hover: true }
+abilities: { str: 10, dex: 14, con: 16, int: 12, wis: 18, cha: 16 }
+saves: { wis: 8, cha: 7 }
+skills: { perception: 8, insight: 8 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "radiant"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+senses: { truesight: 60, passivePerception: 18 }
+languages: ["Common"]
+cr: 9
+traits:
+  - name: "Aura of the Unconcealed"
+    text: "The glarebound radiates an aura of honest light out to 30 feet. While in it, no creature can be invisible or benefit from the Hidden condition, no creature gains concealment from darkness (magical or not, magical darkness is suppressed), and nonmagical and 1st-level illusions fail. A creature that starts its turn in the aura must succeed on a DC 16 Wisdom saving throw or be unable to speak a deliberate lie until it leaves the aura."
+  - name: "Shadowless"
+    text: "The glarebound casts no shadow and cannot be hidden by any means. A creature's own cast shadow is scoured flat within the aura, and the glarebound itself has disadvantage on nothing for lack of one — it simply has no dark on it to use against it."
+  - name: "Unquiet Remnant"
+    text: "The glarebound reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that would restore it to life or lay it to rest simply fail — the strand-set the light fixed mid-departure cannot be called back."
+actions:
+  - name: "Multiattack"
+    text: "The glarebound makes two Bleaching Touch attacks."
+  - name: "Bleaching Touch"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 11 (2d8 + 2) radiant damage, and the target sheds bright light in a 10-foot radius and can't benefit from concealment until the end of its next turn."
+  - name: "Pitiless Day (Recharge 5–6)"
+    text: "The glarebound floods the ground around it with unbearable revealing light in a 20-foot radius. Each creature in the area must make a DC 16 Constitution saving throw, taking 28 (8d6) radiant damage on a failed save, or half as much on a success. A creature that fails is also blinded until the end of its next turn. Every hidden or invisible creature in the area is revealed."
+bonusActions:
+  - name: "Marshal the Choir"
+    text: "The glarebound calls one allied creature within 30 feet that can see or hear it. That ally can immediately use its reaction to move up to its speed or make one weapon attack."

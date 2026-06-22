@@ -1,0 +1,37 @@
+id: brinecipher-dnd5e
+system: dnd5e
+variant: standard
+label: "Brinecipher"
+subtitle: "Large aberration (spirit), neutral evil"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 110
+  hitDice: "13d10 + 39"
+  speed: { swim: 60, walk: 10 }
+abilities: { str: 16, dex: 16, con: 16, int: 14, wis: 16, cha: 14 }
+saves: { con: 6, wis: 6 }
+skills: { perception: 6, stealth: 6, insight: 6 }
+damageResistances:
+  - "cold"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["Aquan, Common; and the true name of any creature whose name it has collected"]
+cr: 5
+traits:
+  - name: "Name-Blind"
+    text: "The brinecipher can perceive and target only a creature whose true name it has collected (see Collected Names). Any other creature is effectively invisible to it — it has no scent, sight, hearing, or other sense that registers the unnamed, and it cannot be tracked, attacked, or otherwise affected by the brinecipher at all. A creature whose true name the brinecipher does not hold can move through the brinecipher's space and is never a valid target for any of its attacks or actions."
+  - name: "Collected Names"
+    text: "The brinecipher holds the true names of a number of creatures set by the GM (typically the roster of a ship or a coastal village it has been shadowing). Against a creature whose name it holds it has advantage on attack rolls, and on open water its Brine-Lance ignores cover and has no maximum range so long as the target is on the same body of water under the open sky. Collecting one whole true name takes the brinecipher time — overhearing it, reading it from a carved drowned-board, lifting it from a prayer — and a name only partly gathered cannot be used."
+  - name: "Water-Bound"
+    text: "The brinecipher can breathe air and water, but it withers out of the water; it can leave the water for no longer than 1 hour before it begins to take damage, and it is sluggish and near-helpless on dry land (10-ft. walk). All of its name-magic reaches only across a connected body of water under the open sky."
+actions:
+  - name: "Multiattack"
+    text: "The brinecipher makes two Brine-Lance attacks, or it makes one Brine-Lance attack and begins or continues Speak the Name."
+  - name: "Brine-Lance"
+    text: "*Ranged Spell Attack:* +6 to hit, range 120 ft. (no maximum range against a named target on open water; ignores cover against such a target), one creature whose true name the brinecipher holds. *Hit:* 21 (4d8 + 3) cold and psychic damage as the gathered name is driven home like a thrown line."
+  - name: "Speak the Name"
+    text: "The brinecipher begins pronouncing a whole true name it has collected, choosing one creature whose name it holds that is on the same body of water. The brinecipher must concentrate on this effect as if concentrating on a spell (it can speak nothing else and the saying can be broken by anything that breaks concentration — damage forcing the save, being silenced, or being dragged fully underwater). At the start of the brinecipher's next turn, if it is still concentrating, the named creature — wherever it is on that body of water, regardless of cover or line of sight — must make a DC 14 Constitution saving throw, taking 44 (8d10) cold and psychic damage on a failed save, or half as much on a success. If concentration is broken before then, the half-built name comes apart and the effect is spent with no damage."

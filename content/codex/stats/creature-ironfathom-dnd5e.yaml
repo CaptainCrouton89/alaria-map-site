@@ -1,0 +1,45 @@
+id: creature-ironfathom-dnd5e
+system: dnd5e
+variant: standard
+label: "Ironfathom"
+subtitle: "Large construct, unaligned"
+defense:
+  ac: 17
+  acSource: "plated iron"
+  hp: 138
+  hitDice: "12d10 + 72"
+  speed: { walk: 20, swim: 0 }
+abilities: { str: 22, dex: 8, con: 22, int: 3, wis: 10, cha: 1 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+senses: { darkvision: 120, blindsight: 30, passivePerception: 10 }
+languages: ["understands the language of its creator but can't speak"]
+cr: 7
+traits:
+  - name: "Last Order"
+    text: "The ironfathom obeys one standing patrol command and does nothing else. It attacks creatures and vessels that enter its patrol arc, but it will not pursue a target more than 60 feet beyond that boundary unless the command encoded in its plate explicitly requires it. A creature that knows its original release phrase or bears the matching command seal can use an action to force the ironfathom to succeed on a DC 17 Intelligence check or cease attacking that creature for 1 minute."
+  - name: "Immutable Form"
+    text: "The ironfathom is immune to any spell or effect that would alter its form."
+  - name: "Magic Resistance"
+    text: "The ironfathom has advantage on saving throws against spells and other magical effects."
+  - name: "Pressure-Worked Frame"
+    text: "The ironfathom suffers no penalty for fighting underwater and is immune to the effects of mundane water pressure. It walks the sea floor and does not swim."
+  - name: "Siege Monster"
+    text: "The ironfathom deals double damage to objects and structures, including ship hulls."
+actions:
+  - name: "Multiattack"
+    text: "The ironfathom makes two Crushing Fist attacks."
+  - name: "Crushing Fist"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 19 (3d8 + 6) bludgeoning damage, and if the target is a Large or smaller creature, it is grappled (escape DC 17). Until this grapple ends, the target is restrained."
+  - name: "Hull-Breaker (Recharge 5–6)"
+    text: "The ironfathom drives both fists through the water in a crushing sweep. Each creature in a 15-foot cone must make a DC 17 Strength saving throw, taking 27 (6d8) bludgeoning damage on a failed save, or half as much on a success. Objects and structures in the cone take double damage."

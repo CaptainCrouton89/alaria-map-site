@@ -1,0 +1,39 @@
+id: lockseam-dnd5e
+system: dnd5e
+variant: standard
+label: "Lockseam"
+subtitle: "Medium construct, unaligned"
+defense:
+  ac: 17
+  acSource: "carved stone plating"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 20 }
+abilities: { str: 16, dex: 9, con: 14, int: 3, wis: 11, cha: 1 }
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["understands the orders of its makers but can't speak"]
+cr: 2
+traits:
+  - name: "Threshold-Bound"
+    text: "The Lockseam was set to hold one doorway, gate, or stretch of passage and cannot be drawn more than 15 feet from it. It will not pursue a foe past that line; it steps back to its post and waits."
+  - name: "Immutable Stance"
+    text: "The Lockseam has advantage on saving throws and ability checks made to avoid being moved against its will, and it can't be knocked prone."
+  - name: "Magic-Free Mechanism"
+    text: "The Lockseam runs on geared stone and wound tension, not on any leyline or bound element. It functions normally in places where magic fails — including the dead deep of Nykthos — and antimagic has no effect on it."
+actions:
+  - name: "Multiattack"
+    text: "The Lockseam makes two maul attacks."
+  - name: "Stone Maul"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 8 (1d10 + 3) bludgeoning damage. If the target is Large or smaller, it is pushed up to 5 feet back the way it came."
+reactions:
+  - name: "Bar the Way"
+    text: "When a creature within 10 feet tries to move through or past the threshold the Lockseam holds, the Lockseam makes one maul attack against it. On a hit, the creature's movement ends and it can't move through the doorway until the start of its next turn."

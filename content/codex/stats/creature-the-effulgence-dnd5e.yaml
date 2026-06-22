@@ -1,0 +1,70 @@
+id: creature-the-effulgence-dnd5e
+system: dnd5e
+variant: standard
+label: "The Effulgence"
+subtitle: "Gargantuan aberration, unaligned"
+defense:
+  ac: 18
+  acSource: "bleaching radiance"
+  hp: 275
+  hitDice: "22d12 + 132"
+  speed: { walk: 0, fly: 40, hover: true }
+abilities: { str: 22, dex: 8, con: 22, int: 14, wis: 20, cha: 20 }
+saves: { con: 11, wis: 10, cha: 10 }
+skills: { perception: 10 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "radiant"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+senses: { truesight: 120, passivePerception: 20 }
+languages: ["—"]
+cr: 15
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Effulgence fails a saving throw, it can choose to succeed instead."
+  - name: "Bleaching Aura"
+    text: "The Effulgence radiates raw Aurus-light out to 30 feet. A creature that starts its turn in the aura takes 22 (4d10) radiant damage and must succeed on a DC 18 Constitution saving throw or have its hit point maximum reduced by an amount equal to the radiant damage taken, as its distinct form is washed back toward the undifferentiated White Sun. This reduction lasts until the creature finishes a long rest or is the target of a *greater restoration*. A creature reduced to a hit point maximum of 0 by this aura is unmade — dissolved into Astraeva, leaving no body and no road to the three afterlives."
+  - name: "Unbinding Light"
+    text: "Within 60 feet of the Effulgence, no creature can be invisible, illusions of 3rd level and lower fail, and magical darkness is suppressed. The Effulgence casts no shadow and cannot be hidden from."
+  - name: "Astral Drifter"
+    text: "The Effulgence is native to the weightless astral medium. It can hover, ignores difficult terrain, has advantage on saving throws against effects that would move it against its will, and does not fall."
+actions:
+  - name: "Multiattack"
+    text: "The Effulgence makes two Effacing Surge attacks."
+  - name: "Effacing Surge"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 15 ft., one target. *Hit:* 17 (2d10 + 6) bludgeoning damage from the sheer press of light, plus 16 (3d10) radiant damage. The target must succeed on a DC 18 Constitution saving throw or have its hit point maximum reduced by an amount equal to the radiant damage taken (as Bleaching Aura)."
+  - name: "Whitening Flood (Recharge 5–6)"
+    text: "The Effulgence floods a 60-foot cone with dissolving brilliance. Each creature in the area must make a DC 18 Dexterity saving throw, taking 63 (14d8) radiant damage on a failed save, or half as much on a success. A creature that fails is also blinded until the end of its next turn and has its hit point maximum reduced by the radiant damage taken (as Bleaching Aura)."
+legendaryCount: 3
+legendary:
+  - name: "Drift"
+    text: "The Effulgence moves up to its fly speed without provoking opportunity attacks."
+  - name: "Searing Glance (Costs 1 Action)"
+    text: "One creature within 60 feet takes 11 (2d10) radiant damage and must succeed on a DC 18 Constitution saving throw or be blinded until the end of its next turn."
+  - name: "Effacing Surge (Costs 2 Actions)"
+    text: "The Effulgence makes one Effacing Surge attack."
+lairIntro: "On initiative count 20 (losing initiative ties), the Effulgence takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Swelling Light"
+    text: "The brilliance surges. Each creature in the lair that can see must succeed on a DC 16 Constitution saving throw or be blinded until initiative count 20 on the next round."
+  - name: "Distinctness Fails"
+    text: "Forms blur and run together. Until the next lair action, each creature in the lair has disadvantage on attack rolls against any target more than 15 feet away, unable to hold the outline of a distant thing against the wash of light."
+  - name: "Astraeva's Draw"
+    text: "The source reaches for what is near it. One creature within 60 feet of the Effulgence must succeed on a DC 16 Strength saving throw or be pulled 30 feet toward the brightest point of the lair."
+regionalEffects:
+  - name: "Washed Reach"
+    text: "Within 6 miles, the colors of the Astral pale and the shadows the drifting stones throw shorten toward a flat noon and then vanish entirely."
+  - name: "Early Dissolution"
+    text: "Will-less soul-husks drifting within 6 miles are bleached early, losing what little form they kept and dispersing ahead of the time they would otherwise have returned to Astraeva."
+  - name: "Nothing Kept"
+    text: "Within 1 mile, invisibility and illusion magic falter and a secret feels impossible to keep. Should the Effulgence be dispersed by closing its Astraeva bleed, these effects fade over the course of 1d10 days."

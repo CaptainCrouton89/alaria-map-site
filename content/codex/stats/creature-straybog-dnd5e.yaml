@@ -1,0 +1,31 @@
+id: creature-straybog-dnd5e
+system: dnd5e
+variant: standard
+label: "Straybog"
+subtitle: "Medium aberration, neutral evil"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "7d8 + 14"
+  speed: { walk: 5, swim: 20 }
+abilities: { str: 8, dex: 14, con: 14, int: 12, wis: 16, cha: 14 }
+saves: { wis: 5, cha: 4 }
+skills: { perception: 5, stealth: 4, deception: 4 }
+damageResistances:
+  - "cold"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["understands Common but doesn't speak"]
+cr: 2
+traits:
+  - name: "Bound to the Water"
+    text: "The straybog is spread through the top of a body of standing water and cannot move more than 10 feet from it. Out of water for more than 1 minute it begins to dry and dies."
+  - name: "Stillwater Mirror"
+    text: "While the straybog is not incapacitated, the standing water within 60 feet of it lies glassy and flat and, in fog or dim light, perfectly reflective. A creature that relies on sight to choose its footing across that water must succeed on a DC 13 Wisdom (Perception) check or be unable to tell firm ground from open channel; on a failure, the straybog (using Beckon or simply the terrain) decides which apparent path reads as safe. True sight, fog that has lifted to bright light, or probing each step with a pole defeats the mirror."
+actions:
+  - name: "Beckon"
+    text: "One creature the straybog can sense within 60 feet that is choosing its footing by sight must succeed on a DC 13 Wisdom saving throw or move up to its speed toward the deepest open water it can see, taking the safest-looking route — which the straybog has arranged to end in the mire. The creature avoids obvious hazards it can plainly identify, but the mirror makes deep water look like firm ground. A creature that cannot see, or is being physically led by an ally, automatically succeeds."
+  - name: "Rising Mire (Recharge 5–6)"
+    text: "The straybog swells the standing water along a 30-foot line, drowning a path. Each creature on or adjacent to that line must succeed on a DC 13 Strength saving throw or be pulled into deep water and restrained by sucking mud; the ground the line covered becomes deep water until the start of the straybog's next turn. A restrained creature can free itself by succeeding on a DC 13 Strength (Athletics) check on its turn."
+  - name: "Chill Slap"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) cold damage. The straybog uses this only when something has waded close enough to threaten its film; it would always rather reroute than strike."

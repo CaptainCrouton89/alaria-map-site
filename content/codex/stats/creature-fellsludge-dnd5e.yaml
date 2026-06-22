@@ -1,0 +1,30 @@
+id: creature-fellsludge-dnd5e
+system: dnd5e
+variant: standard
+label: "Fellsludge"
+subtitle: "Huge aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 136
+  hitDice: "13d12 + 52"
+  speed: { walk: 20, swim: 30 }
+abilities: { str: 22, dex: 8, con: 18, int: 3, wis: 10, cha: 5 }
+saves: { str: 9, con: 7 }
+skills: { perception: 3 }
+conditionImmunities: ["charmed", "frightened"]
+senses: { blindsight: 30, darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Drowned Mending"
+    text: "While at least part of the fellsludge lies in the mending water of the Grand Tolkarsus (or a comparable source of magical healing), it regains 20 hit points at the start of each of its turns. If damage reduces it to 0 hit points while it is in such water, it drops to 1 hit point instead. The fellsludge dies only if it is reduced to 0 hit points while wholly out of the mending water and kept out for at least 1 minute."
+  - name: "Immutable Bulk"
+    text: "The fellsludge has advantage on saving throws against being grappled, restrained, or knocked prone, and it can't be pushed, pulled, or moved against its will by any nonmagical effect."
+actions:
+  - name: "Multiattack"
+    text: "The fellsludge makes two Grasping Limb attacks. It can use Crush in place of one of them against a creature it is grappling."
+  - name: "Grasping Limb"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 20 ft., one target. *Hit:* 17 (2d10 + 6) bludgeoning damage. If the target is a Large or smaller creature it is grappled (escape DC 17). The fellsludge can grapple up to two creatures at once with separate limbs."
+  - name: "Crush"
+    text: "One creature the fellsludge is grappling takes 17 (2d10 + 6) bludgeoning damage and must succeed on a DC 17 Strength saving throw or be dragged beneath the surface of the deep channel, where it is restrained and begins to suffocate. The mending water heals the drowning creature's hurts but does nothing for its breath."

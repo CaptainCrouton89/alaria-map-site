@@ -1,0 +1,29 @@
+id: cullvesper-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cullvesper"
+subtitle: "Medium aberration, neutral evil"
+defense:
+  ac: 15
+  acSource: "deflection"
+  hp: 84
+  hitDice: "13d8 + 26"
+  speed: { fly: 40, hover: true }
+abilities: { str: 8, dex: 16, con: 14, int: 17, wis: 16, cha: 14 }
+saves: { int: 6, wis: 6 }
+skills: { perception: 6, insight: 6, stealth: 6 }
+damageResistances: ["psychic", "bludgeoning, piercing, and slashing from nonmagical attacks"]
+conditionImmunities: ["charmed", "frightened"]
+senses: { blindsight: 120, darkvision: 120, passivePerception: 16 }
+languages: ["telepathy 120 ft."]
+cr: 7
+traits:
+  - name: "Thought-Sense"
+    text: "The cullvesper perceives the surface thoughts and the dominant fixation of any creature within 120 feet that is not behind a mind-shield, even through total cover. A mind kept deliberately scattered and unfixed is far harder for it to hold; the cullvesper has disadvantage on Excise against a creature that took no action requiring concentration or focus on its last turn."
+actions:
+  - name: "Multiattack"
+    text: "The cullvesper makes two Mind Lance attacks."
+  - name: "Mind Lance"
+    text: "*Ranged Spell Attack:* +6 to hit, range 120 ft., one target. *Hit:* 14 (4d6) psychic damage."
+  - name: "Excise (Recharge 5–6)"
+    text: "The cullvesper fixes on one creature it can sense within 120 feet that is fixated on a single thought (a spell it is concentrating on, a prayer, a rehearsed message, a held intention). The target makes a DC 14 Intelligence saving throw. On a failure, the cullvesper hooks one specific memory or thought — chosen by the GM with the player, e.g. a route, a name, a face, a combination — and begins drawing it out: the target has disadvantage on any check that relies on it and takes 10 (3d6) psychic damage at the start of each of the cullvesper's turns as the thread reels out. After the cullvesper completes three such draws, the thought is consumed permanently. If the cullvesper is destroyed, or the target ends its turn more than 120 feet away or behind an effect that blocks the cullvesper's sense, before the third draw, the thread snaps back and the thought re-settles over a short rest."

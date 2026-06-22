@@ -1,0 +1,38 @@
+id: trothcall-dnd5e
+system: dnd5e
+variant: standard
+label: "Trothcall"
+subtitle: "Medium aberration (spirit), neutral evil"
+defense:
+  ac: 13
+  acSource: "deflection"
+  hp: 33
+  hitDice: "6d8 + 6"
+  speed: { fly: 30, hover: true }
+abilities: { str: 6, dex: 14, con: 12, int: 11, wis: 15, cha: 16 }
+saves: { wis: 4, cha: 5 }
+skills: { deception: 5, perception: 4, stealth: 4 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "prone"
+  - "restrained"
+senses: { blindsight: 60, darkvision: 60, passivePerception: 14 }
+languages: ["understands every tongue it has heard called into its dark, but speaks only in borrowed names and borrowed voices"]
+cr: 1
+traits:
+  - name: "No Body"
+    text: "The trothcall has no physical form. It can't manipulate objects, can't be grappled or restrained, and deals no weapon damage. It can move through other creatures and through any gap that sound can pass."
+  - name: "Borrowed Voice"
+    text: "The trothcall cannot speak of its own accord. When a creature within 120 feet says a name aloud, the trothcall can answer in the voice that creature would most trust to hear that name spoken — a parent, a lover, a lost companion. It cannot answer a question whose answer it has not been given, and it repeats any name it has not heard before a half-beat late and slightly wrong."
+  - name: "Fouls the Echo"
+    text: "While the trothcall is answering (it has used Luring Call since the start of its last turn), any creature relying on a hearing-based blindsight or echolocation within 60 feet has disadvantage on Wisdom (Perception) checks and treats that sense as obscured — its false voices register as returns that map to nothing."
+actions:
+  - name: "Luring Call"
+    text: "The trothcall answers a name it has been given. One creature within 120 feet that can hear it must succeed on a DC 13 Wisdom saving throw or be charmed for 1 minute. While charmed, the creature is certain someone it trusts is calling for help from deeper in the dark, and on each of its turns it moves as far as it can toward the trothcall's voice by the route that seems safest — a route the trothcall lays through the deepest standing water available. A charmed creature that begins its turn fully submerged or that takes any damage can repeat the save, ending the effect on a success. A creature that asks the voice something only the real speaker could know automatically succeeds on its next save as the answer arrives wrong. A creature that succeeds is immune to that trothcall's Luring Call for 24 hours."
+reactions:
+  - name: "Keening"
+    text: "When a creature within 60 feet ends the charm imposed by Luring Call or names the trothcall's answer as false, the trothcall keens with the betrayed voice. That creature must succeed on a DC 13 Wisdom saving throw or take 7 (2d6) psychic damage as the trusted voice it hoped for collapses into noise."

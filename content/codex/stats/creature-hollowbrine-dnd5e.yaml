@@ -1,0 +1,38 @@
+id: creature-hollowbrine-dnd5e
+system: dnd5e
+variant: standard
+label: "Hollowbrine"
+subtitle: "Large ooze, unaligned"
+defense:
+  ac: 8
+  acSource: "amorphous"
+  hp: 52
+  hitDice: "7d10 + 14"
+  speed: { walk: 10, swim: 20, climb: 10 }
+abilities: { str: 14, dex: 6, con: 14, int: 1, wis: 8, cha: 1 }
+skills: { stealth: 0 }
+damageImmunities:
+  - "cold"
+  - "poison"
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "False Stillness"
+    text: "While motionless in a cavity, pool, or crevice, the hollowbrine is indistinguishable from the standing water around it. A creature that can see it must succeed on a DC 15 Intelligence (Investigation) check to recognize it as a living thing rather than water, and has disadvantage on the check if relying on sight alone. Probing the space with an object reveals it automatically."
+  - name: "Heat Sense"
+    text: "The hollowbrine has no eyes and senses living warmth out to the range of its blindsight; a creature with cold immunity, or that is no warmer than the surrounding water, does not register and can pass within reach unmolested."
+  - name: "Amorphous"
+    text: "The hollowbrine can move through a gap as narrow as 1 inch wide without squeezing, and can pour itself into and fill any cavity large enough to hold its bulk."
+actions:
+  - name: "Chill Grasp"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 9 (2d6 + 2) cold damage, and the target is grappled (escape DC 12) as the jelly sets around the touched limb. Until this grapple ends, the target takes 7 (2d6) cold damage at the start of each of its turns as the hollowbrine draws the warmth out of it, and the hollowbrine can't use Chill Grasp on another target."

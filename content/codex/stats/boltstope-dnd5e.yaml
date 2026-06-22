@@ -1,0 +1,33 @@
+id: boltstope-dnd5e
+system: dnd5e
+variant: standard
+label: "Boltstope"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 105
+  hitDice: "11d10 + 44"
+  speed: { walk: 20, burrow: 10, climb: 20 }
+abilities: { str: 17, dex: 12, con: 18, int: 5, wis: 14, cha: 6 }
+saves: { con: 7, wis: 5 }
+skills: { perception: 5 }
+damageResistances:
+  - "thunder"
+conditionImmunities:
+  - "deafened"
+senses: { blindsight: 30, tremorsense: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Reads the Rock"
+    text: "The boltstope perceives by vibration through the stone. It has tremorsense out to 60 feet, and a creature in contact with the same ground or rock it touches has disadvantage on Dexterity (Stealth) checks made to hide from it. A creature not in contact with the ground or walls is effectively invisible to it beyond 30 feet."
+  - name: "Pressure Body"
+    text: "The boltstope's own discharge does it no harm; it is immune to the deafened condition and resistant to thunder damage. Its compressed-air organ takes time to repack — see Pressure Lance."
+actions:
+  - name: "Multiattack"
+    text: "The boltstope makes two slam attacks. It uses Pressure Lance instead of one slam if it is available."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) bludgeoning damage."
+  - name: "Pressure Lance (Recharge 5–6)"
+    text: "The boltstope looses its packed charge in a line 60 feet long and 5 feet wide. Each creature in the line must make a DC 15 Dexterity saving throw, taking 28 (8d6) bludgeoning damage and being deafened for 1 minute on a failed save, or half as much damage and no deafness on a success. A creature in a passage or chamber no more than 10 feet wide takes an extra 7 (2d6) bludgeoning damage from the rebounding pressure and is knocked prone on a failed save."

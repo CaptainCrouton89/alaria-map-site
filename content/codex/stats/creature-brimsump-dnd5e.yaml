@@ -1,0 +1,69 @@
+id: creature-brimsump-dnd5e
+system: dnd5e
+variant: standard
+label: "Brimsump"
+subtitle: "Gargantuan aberration, neutral evil"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 297
+  hitDice: "18d20 + 108"
+  speed: { swim: 60 }
+abilities: { str: 21, dex: 14, con: 22, int: 18, wis: 20, cha: 18 }
+saves: { con: 11, wis: 10, int: 9 }
+skills: { perception: 10, insight: 10, history: 9 }
+damageImmunities:
+  - "poison"
+damageResistances:
+  - "acid, cold"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities: ["charmed", "exhaustion", "frightened", "grappled", "paralyzed", "petrified", "prone", "restrained"]
+senses: { blindsight: 120, darkvision: 120, passivePerception: 20 }
+languages: ["understands Common and Orc but speaks only in the recalled voices of the drowned"]
+cr: 16
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Brimsump fails a saving throw, it can choose to succeed instead."
+  - name: "Basin-Bound"
+    text: "The Brimsump is the standing water of its basin given a will, and it cannot be slain by violence. When it is reduced to 0 hit points it sinks into the water table and disperses; it re-coalesces with full hit points at the next dusk, unless the entire basin has been drained completely dry — a feat no army has accomplished and the rains and the river swiftly undo. For any party in the basin, escape past the basin's edge, not victory, is the only resolution."
+  - name: "Water Form"
+    text: "The Brimsump can move through and occupy any space filled with water, and through any opening water could pass. It cannot leave the standing water, mud, and waterlogged ground of its own basin. It can hold any number of creatures and objects within itself."
+  - name: "Basin Sense"
+    text: "The Brimsump knows the exact location of anything in contact with the standing water, mud, or fog of its basin, out to a range of several miles. It can't be surprised by anything touching its water and ignores total cover and obscurement against such creatures."
+  - name: "Names of the Drowned"
+    text: "The Brimsump knows the plain name and last words of every creature its water has ever drowned. Once on each of its turns (no action) it may speak in the recalled voice of one such drowned. A creature within 120 feet that knew that person and hears the voice must succeed on a DC 18 Wisdom saving throw or have disadvantage on its next attack roll, ability check, and saving throw."
+actions:
+  - name: "Multiattack"
+    text: "The Brimsump makes two Drowning Surge attacks, or one Drowning Surge and then uses Undertow if available."
+  - name: "Drowning Surge"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 30 ft., one target. *Hit:* 18 (3d8 + 5) bludgeoning damage, and the target must succeed on a DC 18 Strength saving throw or be pulled 15 feet toward the deepest water the Brimsump can reach and knocked prone."
+  - name: "Undertow (Recharge 5–6)"
+    text: "The water turns to a downward pull in a 30-foot-radius sphere centered on a point in the basin. Each creature in the area must make a DC 18 Strength saving throw. On a failure a creature takes 18 (4d8) bludgeoning damage, is dragged into deep water, and is restrained as the basin holds it under; while restrained this way it begins to suffocate (a creature can repeat the save at the end of each of its turns, ending the restraint and freeing itself to the surface on a success). On a success a creature takes half damage and is not restrained."
+bonusActions:
+  - name: "Drop the Flood"
+    text: "The Brimsump lowers the water across a 60-foot square within its basin, baring sucking flats. Until the start of its next turn that area is difficult terrain and counts as a bog: a creature that ends its turn there must succeed on a DC 18 Strength (Athletics) check or be restrained by the mud until it escapes (DC 18)."
+legendaryCount: 3
+legendary:
+  - name: "Survey"
+    text: "The Brimsump uses Basin Sense and makes a Wisdom (Perception) check."
+  - name: "Sinking Step"
+    text: "The ground beneath one creature the Brimsump can sense within 60 feet turns to sucking mire. The creature must succeed on a DC 18 Strength saving throw or be restrained until it frees itself (DC 18 Strength check to escape)."
+  - name: "Raise the Flood (Costs 2 Actions)"
+    text: "A surge of water rises at a point within the basin. Each creature within 20 feet of it must succeed on a DC 18 Strength saving throw or be knocked prone and swept 10 feet toward the nearest deep water."
+  - name: "Call a Drowned Name (Costs 2 Actions)"
+    text: "The Brimsump speaks a name across the water. One creature within 120 feet that can hear must succeed on a DC 18 Wisdom saving throw or spend its movement on its next turn moving toward the deepest water it can see by the most direct safe-looking route."
+lairIntro: "On initiative count 20 (losing initiative ties), the Brimsump takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Sudden Fog"
+    text: "Fog boils up off the water across a 40-foot-radius area the Brimsump can sense, heavily obscuring it until initiative count 20 on the next round."
+  - name: "Surge"
+    text: "A wave crosses a 20-foot-wide line up to 60 feet long. Each creature in the line must succeed on a DC 18 Strength saving throw or be knocked prone and pushed 10 feet."
+  - name: "The Risen Drowned"
+    text: "A preserved corpse the basin has kept rises from the deep at a point within 60 feet and clutches at the nearest creature, which must succeed on a DC 18 Strength saving throw or be grappled (escape DC 18) and pulled toward deep water. The drowned are not undead — they are bodies the water moves, and they sink again when the lair action ends or the grapple is broken."
+regionalEffects:
+  - name: "Standing Water Rises"
+    text: "Water sources within 6 miles of the basin swell and refuse to drain on their season; fords, causeways, and dry roads go under without rain, and the wet ground spreads outward year on year."
+  - name: "Drowned Voices"
+    text: "After dark the basin murmurs in the voices of those it has taken, and a grieving creature within earshot may hear a lost name called from the deep water — always accurate, always aimed."
+  - name: "Sucking Ground"
+    text: "The ground throughout the basin gives treacherously underfoot, counting as difficult terrain off the marked paths, with hidden sink-holes where the deep runs close. Should the Brimsump ever be driven to disperse from the basin, these effects ebb over 1d10 days — though the water table reclaims them when its will re-coalesces."

@@ -1,0 +1,36 @@
+id: weepsilt-dnd5e
+system: dnd5e
+variant: standard
+label: "Weepsilt"
+subtitle: "Small ooze, unaligned"
+defense:
+  ac: 8
+  acSource: "amorphous"
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 5, climb: 5 }
+abilities: { str: 13, dex: 6, con: 12, int: 1, wis: 6, cha: 1 }
+damageImmunities:
+  - "acid"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 30, passivePerception: 8 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "False Seep"
+    text: "Hanging motionless from a cave roof, the weepsilt is indistinguishable from a wet stalactite tip or a bead of flowstone. A creature must succeed on a DC 13 Wisdom (Perception) check to notice it is alive before it drops; a creature that moves directly beneath it gets no check."
+  - name: "Amorphous"
+    text: "The weepsilt can move through a space as narrow as 1 inch wide without squeezing, and can creep slowly across ceilings and overhangs."
+  - name: "Spider Climb"
+    text: "The weepsilt can climb difficult surfaces, including upside down on ceilings, without an ability check."
+actions:
+  - name: "Smothering Drop"
+    text: "When a creature moves to within 5 feet beneath the weepsilt, it can release its hold and fall. The creature must make a DC 11 Dexterity saving throw. On a failure it takes 10 (3d6) acid damage and is covered in clinging slime, leaving it blinded until it or another creature uses an action to scrape the slime away; on a success it takes half as much damage and is not covered. The weepsilt lands prone in the target's space."
+  - name: "Pseudopod"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 4 (1d6 + 1) bludgeoning damage plus 3 (1d6) acid damage."
