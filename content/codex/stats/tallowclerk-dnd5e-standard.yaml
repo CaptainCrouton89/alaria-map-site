@@ -1,0 +1,27 @@
+id: tallowclerk-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Tallowclerk"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 11
+  acSource: "fatty hide"
+  hp: 19
+  hitDice: "3d8 + 6"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 12, dex: 10, con: 14, int: 2, wis: 10, cha: 5 }
+skills: { perception: 2 }
+senses: { darkvision: 60, passivePerception: 12 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Stands to the Count"
+    text: "Bred for generations to be numbered without bolting, a tallowclerk freezes and holds still when approached slowly and deliberately. It will not attack a creature that has not harmed it or its herd, and a handler moving at a walk has advantage on Wisdom (Animal Handling) checks to drive or pen it."
+  - name: "Renders Hot"
+    text: "Its fat burns long and fierce. A tallowclerk killed and set in a sacrificial brazier keeps the fire fed through a full night — the reason the grid-governments breed it."
+actions:
+  - name: "Ram"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 4 (1d6 + 1) bludgeoning damage."
+bonusActions:
+  - name: "Bolt"
+    text: "When it has taken damage or seen a herd-mate fall, the tallowclerk can take the Dash action as a bonus action, scrambling for the nearest wall or corridor mouth. On the uneven pull of the labyrinth, a panicked bolt is often how one loses its footing."

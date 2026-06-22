@@ -1,0 +1,36 @@
+id: the-quorum-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Quorum"
+subtitle: "Large aberration, lawful evil"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 161
+  hitDice: "17d10 + 68"
+  speed: { walk: 30, fly: 40, hover: true }
+abilities: { str: 10, dex: 14, con: 18, int: 17, wis: 18, cha: 20 }
+saves: { int: 7, wis: 8, cha: 9 }
+skills: { deception: 9, insight: 8, perception: 8, persuasion: 9 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 30, darkvision: 120, passivePerception: 18 }
+languages: ["Common", "telepathy 120 ft."]
+cr: 11
+traits:
+  - name: "Reads the Uncounted"
+    text: "The Quorum knows the direction and rough distance to every uncounted creature — anything that has slipped the census — within 1 mile. A creature it has Bound cannot lose it by hiding."
+  - name: "Counterfeit Harmony"
+    text: "The Quorum's binding is a forged fragment of false belonging, a manufactured sense that all is in its right place, not a command spoken on a true name. A creature that cannot be charmed is immune to False Quorum and to the Bound condition the Quorum imposes."
+  - name: "False Quorum"
+    text: "At the start of each of the Quorum's turns, each uncounted creature within 60 feet that can hear or feel the harmony must succeed on a DC 17 Wisdom saving throw or become Bound. A Bound creature believes it is safely numbered: it treats the Quorum and its flock as trusted companions, will not flee, and at the start of each of its turns moves toward the nearest brazier or registered ground by the most direct route available. A Bound creature repeats the save at the end of each of its turns, whenever it takes damage, and whenever it is shown plain proof that it is uncounted, ending the effect on a success."
+actions:
+  - name: "Multiattack"
+    text: "The Quorum uses Numbering Word twice."
+  - name: "Numbering Word"
+    text: "The Quorum speaks one creature's place in the count. One creature it can see within 120 feet must make a DC 17 Wisdom saving throw, taking 27 (6d8) psychic damage on a failure or half as much on a success. An uncounted creature that fails is also Bound (see False Quorum)."
+  - name: "Recount (Recharge 5–6)"
+    text: "The Quorum reads the whole flock back onto the rolls. Each uncounted or Bound creature within 30 feet must make a DC 17 Wisdom saving throw. On a failure, a creature takes 22 (4d8 + 4) psychic damage, becomes Bound, and is pulled 15 feet toward the nearest brazier; on a success it takes half damage and is not moved or Bound."
+  - name: "Reaching Tally"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 12 (3d6 + 2) psychic damage."

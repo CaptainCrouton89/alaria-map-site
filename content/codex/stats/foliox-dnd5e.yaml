@@ -1,0 +1,31 @@
+id: foliox-dnd5e
+system: dnd5e
+variant: standard
+label: "Foliox"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 93
+  hitDice: "11d10 + 33"
+  speed: { walk: 30 }
+abilities: { str: 18, dex: 8, con: 16, int: 2, wis: 11, cha: 5 }
+saves: { con: 5 }
+skills: { perception: 2 }
+senses: { blindsight: 30, tremorsense: 30, passivePerception: 12 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Phalanx"
+    text: "While the foliox is within 5 feet of at least one other foliox, both have a +2 bonus to AC and advantage on saving throws against being moved, knocked prone, or frightened. A threatened herd closes into a horned ring around its young and holds rather than scattering."
+  - name: "Placid Grazer"
+    text: "The foliox does not initiate combat. It crops mold, mildew, and dried ink-bloom and fights only to defend itself, its young, or its herd."
+  - name: "Charge"
+    text: "If the foliox moves at least 20 feet straight toward a target and then hits it with a Gore attack on the same turn, the target takes an extra 9 (2d8) piercing damage and must succeed on a DC 14 Strength saving throw or be knocked prone."
+actions:
+  - name: "Multiattack"
+    text: "The foliox makes one Gore attack and one Stamping Hooves attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage."
+  - name: "Stamping Hooves"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one prone target or one Medium or smaller target. *Hit:* 11 (1d12 + 4) bludgeoning damage."

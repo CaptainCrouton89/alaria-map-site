@@ -1,0 +1,72 @@
+id: the-distraint-dnd5e
+system: dnd5e
+variant: standard
+label: "The Distraint"
+subtitle: "Huge aberration (record-spirit), lawful neutral"
+defense:
+  ac: 18
+  acSource: "sealed plating"
+  hp: 264
+  hitDice: "23d12 + 115"
+  speed: { walk: 40, climb: 40 }
+abilities: { str: 24, dex: 10, con: 20, int: 14, wis: 18, cha: 20 }
+saves: { str: 12, con: 10, wis: 9, cha: 10 }
+skills: { athletics: 12, intimidation: 10, insight: 9, perception: 9 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "stunned"
+senses: { truesight: 60, darkvision: 120, passivePerception: 19 }
+languages: ["Deoric", "Common"]
+cr: 16
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If The Distraint fails a saving throw, it can choose to succeed instead."
+  - name: "Writ of Distraint"
+    text: "The Distraint is served against one named defaulter — the creature whose defied entry summoned it. It knows that creature's location anywhere in the labyrinth, ignores any concealment or magic that would hide it, and has advantage on attack rolls against it."
+  - name: "Bound Authority"
+    text: "The Distraint is a verdict given mass — a writ, not an organism. Effects that target a mind or a living metabolism find nothing in it to grip, and no plea or compulsion turns it from the collection it was served to make."
+  - name: "Re-Served"
+    text: "If The Distraint is destroyed while the entry that summoned it still stands open in a register, its body sloughs into loose seals and cord — and it is served again, re-coalescing elsewhere in the labyrinth within 1d4 days to resume collection. The writ ends, and only then can the body be destroyed for good, when the debt is settled in full or the entry is struck from the register (de-enrolled) by the registrar that holds it."
+  - name: "Inverted Authority"
+    text: "Gravity inversion in the labyrinth does not impede The Distraint. It treats walls and ceiling as firm ground for movement and for positioning its attacks."
+actions:
+  - name: "Multiattack"
+    text: "The Distraint makes two Ledger-Maul attacks and uses Seize the Owed if it is available."
+  - name: "Ledger-Maul"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 25 (4d8 + 7) bludgeoning damage."
+  - name: "Seize the Owed (Recharge 5–6)"
+    text: "The Distraint reaches for what the defaulter owes. One creature within 15 feet must succeed on a DC 20 Strength saving throw or be grappled (escape DC 20) and dragged 15 feet toward the nearest sacrificial brazier or grid-edge. While grappled this way it takes 18 (4d8) bludgeoning damage at the start of each of The Distraint's turns."
+  - name: "Call the Account"
+    text: "The Distraint reads one enrolled creature's debt aloud. That creature, if within 120 feet, must succeed on a DC 18 Charisma saving throw or take 22 (4d10) psychic damage and have disadvantage on attack rolls until the end of its next turn."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Distraint makes a Wisdom (Perception) check."
+  - name: "Pursue (Costs 1 Action)"
+    text: "The Distraint moves up to its speed toward its named defaulter, ignoring difficult terrain and gravity and provoking no opportunity attacks."
+  - name: "Strike the Account (Costs 2 Actions)"
+    text: "The Distraint makes one Ledger-Maul attack."
+lairIntro: "On initiative count 20 (losing initiative ties), The Distraint takes a lair action to enforce one of the following; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Call the Roll"
+    text: "Names toll through the lair. Each enrolled creature and each creature The Distraint holds a writ against that can hear it must succeed on a DC 18 Wisdom saving throw or be frightened of The Distraint until initiative count 20 on the next round."
+  - name: "Brazier-Flare"
+    text: "A sacrificial brazier in the lair roars up. Each creature within 15 feet of any brazier in the lair must make a DC 18 Dexterity saving throw, taking 21 (6d6) fire damage on a failure or half as much on a success."
+  - name: "Shifting Account"
+    text: "Corridors reorder. The Distraint and any creature it has a writ against are each moved up to 30 feet to a position The Distraint chooses; a writ-target creature must succeed on a DC 18 Strength saving throw or be knocked prone on arrival."
+regionalEffects:
+  - name: "The Books Will Not Close"
+    text: "Within 1 mile of The Distraint, no enrolled creature can hide from the register — its debts are known wherever it goes — and a forged or struck entry anywhere in that reach announces itself to The Distraint as a fresh charge."
+  - name: "Braziers Unbidden"
+    text: "Sacrificial braziers within the lair will not be put out while The Distraint stands; smother one and it relights within the hour."
+  - name: "Arrears in the Air"
+    text: "Maps and records older than a day are wrong, the corridors having been reordered around the collection. Should The Distraint be served its last and the writ end, these effects fade over the next 1d10 days."

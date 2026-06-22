@@ -1,0 +1,28 @@
+id: fallowchronicle-dnd5e
+system: dnd5e
+variant: standard
+label: "Fallowchronicle"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 51
+  hitDice: "6d10 + 18"
+  speed: { walk: 40 }
+abilities: { str: 19, dex: 12, con: 16, int: 3, wis: 12, cha: 6 }
+skills: { perception: 3 }
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Muster"
+    text: "While the fallowchronicle is within 5 feet of two or more herd-mates, it gains a +2 bonus to AC and has advantage on saving throws against being frightened. The herd does not scatter when alarmed; it wheels into its bred formation, each animal taking its filed place in a wall of horns."
+  - name: "Charge"
+    text: "If the fallowchronicle moves at least 20 feet straight toward a target and then hits it with a Gore attack on the same turn, the target takes an extra 7 (2d6) piercing damage and must succeed on a DC 14 Strength saving throw or be knocked prone."
+actions:
+  - name: "Multiattack"
+    text: "The fallowchronicle makes one Gore attack and one Stamping Hooves attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage."
+  - name: "Stamping Hooves"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one prone target. *Hit:* 11 (2d6 + 4) bludgeoning damage."

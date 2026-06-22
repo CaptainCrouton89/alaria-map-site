@@ -1,0 +1,30 @@
+id: creature-huecry-dnd5e
+system: dnd5e
+variant: standard
+label: "Huecry"
+subtitle: "Medium aberration (spirit), neutral"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 84
+  hitDice: "13d8 + 26"
+  speed: { walk: 40, climb: 40 }
+abilities: { str: 12, dex: 18, con: 14, int: 13, wis: 16, cha: 15 }
+saves: { dex: 7, wis: 6 }
+skills: { perception: 6, stealth: 7, survival: 6 }
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["Common", "Deoric"]
+cr: 6
+traits:
+  - name: "Sworn Quarry"
+    text: "When the huecry learns the true name a creature swore a now-broken oath under, that creature becomes its quarry. While the quarry lives, the huecry always knows the exact direction and distance to it, on any plane, and cannot be made to lose the trail by *nondetection*, disguise, distance, or a changed face. The bond ends only when the broken oath is discharged or the quarry dies. The huecry tracks one quarry at a time."
+  - name: "Run to Ground"
+    text: "The huecry has advantage on attack rolls against its quarry, and ignores difficult terrain while moving toward it."
+actions:
+  - name: "Multiattack"
+    text: "The huecry makes two strikes."
+  - name: "Strike"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage. The first time each turn the huecry hits its quarry, the target takes an extra 7 (2d6) damage."
+bonusActions:
+  - name: "Coursing Step"
+    text: "The huecry moves up to its speed toward its quarry. This movement doesn't provoke opportunity attacks."

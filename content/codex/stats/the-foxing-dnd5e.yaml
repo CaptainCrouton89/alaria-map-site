@@ -1,0 +1,42 @@
+id: the-foxing-dnd5e
+system: dnd5e
+variant: standard
+label: "The Foxing"
+subtitle: "Huge swarm of Tiny vermin, unaligned"
+defense:
+  ac: 14
+  hp: 136
+  hitDice: "16d10 + 48"
+  speed: { walk: 20, climb: 30, fly: 20 }
+abilities: { str: 6, dex: 17, con: 16, int: 6, wis: 14, cha: 8 }
+skills: { perception: 6 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 30, passivePerception: 16 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Foxing"
+    text: "Paper, parchment, cloth, leather, and rope within 10 feet of the swarm brown, spot, and crumble toward lace over a few minutes of exposure — the swarm ruins archives and infrastructure simply by dwelling near them. An unattended object of this kind left in the area is destroyed; a carried or worn one must succeed on a DC 15 Dexterity saving throw at the start of each of the bearer's turns or be ruined."
+  - name: "Crop-Gorged"
+    text: "The swarm stores what it strips inside its collective gut. When it drops to 0 hit points it bursts, disgorging a sodden, half-digested mass of everything it has swallowed this season — records, ledgers, letters, deeds — much of it still legible to anyone willing to dry and sort the pile."
+actions:
+  - name: "Multiattack"
+    text: "The swarm makes one Bites attack and one Blight-Spit attack."
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half its hit points or fewer."
+  - name: "Blight-Spit"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 60/120 ft., one target. *Hit:* 17 (5d6) acid damage as a gob of corrosive ash-spore strikes home, and the target makes a DC 15 Dexterity saving throw for any paper or scrolls it carries or sees them browned and ruined."
+  - name: "Choking Bloom (Recharge 5–6)"
+    text: "The swarm exhales a 20-foot-radius cloud of ash-spore centered on a point within 60 feet. Each creature in the cloud must make a DC 15 Constitution saving throw, taking 21 (6d6) poison damage and being blinded until the end of its next turn on a failure, or half as much damage and no blindness on a success. Unattended paper, parchment, cloth, and leather in the area are ruined."

@@ -1,0 +1,36 @@
+id: hushseal-dnd5e
+system: dnd5e
+variant: standard
+label: "Hushseal"
+subtitle: "Medium aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "waxen plating"
+  hp: 104
+  hitDice: "16d8 + 32"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 12, dex: 16, con: 14, int: 13, wis: 18, cha: 12 }
+saves: { dex: 6, wis: 7 }
+skills: { stealth: 6, perception: 7 }
+damageResistances:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+senses: { darkvision: 60, blindsight: 30, passivePerception: 17 }
+languages: ["Deoric", "understands Common but can only whisper"]
+cr: 6
+traits:
+  - name: "Archive Parasite"
+    text: "The Hushseal lives within a record-hoard and feeds on the vermin drawn to it. It senses any creature or vermin touching a written record within 60 feet, and has advantage on attack rolls against a creature it is concealed from."
+  - name: "Wax Gland"
+    text: "The Hushseal secretes a sealing wax that hardens in seconds over text, locks, and small openings. A record or portal it has sealed can be reopened only by chipping the wax (an action and a DC 15 Strength check) or by the registrar re-issuing the entry — destroying the Hushseal does not melt a seal already set."
+actions:
+  - name: "Multiattack"
+    text: "The Hushseal makes one Sealing Bite and uses Spit Wax if it is available."
+  - name: "Sealing Bite"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage, and the target must succeed on a DC 15 Constitution saving throw or be unable to speak above a whisper (no verbal components, no shout) until the end of its next turn as wax films its throat."
+  - name: "Spit Wax (Recharge 5–6)"
+    text: "The Hushseal sprays sealing wax at one creature, doorway, or written record within 30 feet. A creature must succeed on a DC 15 Dexterity saving throw or be restrained by hardening wax; a restrained creature (or an ally within 5 feet) can use an action to make a DC 15 Strength check to break it free. Sprayed on a portal or record, the wax seals it shut (see Wax Gland)."
+bonusActions:
+  - name: "Cull the Roll"
+    text: "The Hushseal devours a swarm or vermin (such as a Swarm of Gnawrolls) within 5 feet that has half its hit points or fewer, destroying it and regaining 9 (2d8) hit points."

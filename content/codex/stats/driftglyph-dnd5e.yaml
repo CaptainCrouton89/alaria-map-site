@@ -1,0 +1,26 @@
+id: driftglyph-dnd5e
+system: dnd5e
+variant: standard
+label: "Driftglyph"
+subtitle: "Tiny aberration (mind), unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 7
+  hitDice: "3d4"
+  speed: { walk: 0, fly: 30, hover: true }
+abilities: { str: 1, dex: 14, con: 10, int: 3, wis: 10, cha: 6 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 0.125                      # CR 1/8 -> 25 XP, PB +2
+traits:
+  - name: "Mindless Drift"
+    text: "The driftglyph has almost no mind of its own. It cannot be reasoned with, bargained with, or commanded, and any effect that would read its thoughts or alter its memory finds nothing there to take hold of. Left alone, it drifts toward the nearest waking mind and grazes."
+  - name: "Haze"
+    text: "Driftglyphs gather in lightless hazes of a dozen or more. Each grazes independently, so a creature standing in a haze faces a separate Glean from every driftglyph that can reach it — the danger is never the one, but the drift."
+actions:
+  - name: "Glean"
+    text: "*Melee Spell Attack:* +2 to hit, reach 5 ft., one creature. *Hit:* 2 (1d4) psychic damage, and the target must succeed on a DC 10 Intelligence saving throw or lose one small recent memory of the GM's choice — the turn it just took, a face seen in passing, where it set something down. The loss is permanent; the driftglyph has eaten it."

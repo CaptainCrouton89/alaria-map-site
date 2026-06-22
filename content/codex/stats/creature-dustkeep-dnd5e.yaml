@@ -1,0 +1,24 @@
+id: creature-dustkeep-dnd5e
+system: dnd5e
+variant: standard
+label: "Dustkeep"
+subtitle: "Tiny beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 7
+  hitDice: "2d4 + 2"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 5, dex: 15, con: 12, int: 2, wis: 12, cha: 4 }
+skills: { stealth: 4, perception: 3 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 0.125
+traits:
+  - name: "False Stillness"
+    text: "While the dustkeep is motionless among paper, shelving, or debris, it is indistinguishable from a drift of shredded vellum until it moves or is touched. It has advantage on Dexterity (Stealth) checks made to hide in such clutter."
+  - name: "Paper-Eater"
+    text: "The dustkeep can chew through unbound parchment, paper, cloth, and leather bindings as easily as a rat through grain. Left undisturbed in an archive for a night, a colony reduces a shelf of records to lace."
+actions:
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage. The dustkeep then scrambles up to half its speed toward the nearest cover without provoking opportunity attacks."

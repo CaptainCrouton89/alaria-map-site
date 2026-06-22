@@ -1,0 +1,32 @@
+id: creature-vowslate-dnd5e
+system: dnd5e
+variant: standard
+label: "Vowslate"
+subtitle: "Medium construct (oath-sediment), lawful neutral"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 75
+  hitDice: "10d8 + 30"
+  speed: { walk: 30 }
+abilities: { str: 16, dex: 9, con: 16, int: 7, wis: 12, cha: 10 }
+saves: { con: 5, wis: 3 }
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities: ["charmed", "exhaustion", "frightened", "paralyzed", "poisoned"]
+senses: { darkvision: 60, passivePerception: 11 }
+languages: ["understands the oaths fused into it but can't speak"]
+cr: 4
+traits:
+  - name: "Bureaucratic Sediment"
+    text: "The vowslate is congealed from broken oaths — wax tablets, snapped seal-rings, cold slate — not flesh or forge-metal. It cannot be commanded, bargained with, or reasoned with. It carries no heat and bleeds no oil."
+  - name: "The Standing Vow"
+    text: "When the vowslate first sees a creature bound by an oath it enforces — an oath long since voided, forgotten, or annulled — it marks that creature. It pursues a marked creature relentlessly and has advantage on attack rolls against it. The mark ends only when the oath is formally and truthfully discharged in the vowslate's presence, at which the vowslate collapses into loose tablets and goes still."
+actions:
+  - name: "Multiattack"
+    text: "The vowslate makes two slam attacks."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) bludgeoning damage."
+reactions:
+  - name: "Hold to Account"
+    text: "When a creature the vowslate has marked moves out of its reach, the vowslate makes one slam attack against it. On a hit, the target's speed is reduced to 0 until the end of its next turn."

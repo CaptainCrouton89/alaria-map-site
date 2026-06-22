@@ -1,0 +1,38 @@
+id: marginscroll-dnd5e
+system: dnd5e
+variant: standard
+label: "Marginscroll"
+subtitle: "Medium swarm of Tiny beasts, unaligned"
+defense:
+  ac: 14
+  acSource: "carapace"
+  hp: 44
+  hitDice: "8d8 + 8"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 6, dex: 15, con: 12, int: 2, wis: 11, cha: 4 }
+skills: { perception: 2 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, tremorsense: 20, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Garrison Discipline"
+    text: "The marginscroll fights only to hold the roll it has colonized and the ground within 20 feet of it; it does not pursue a target beyond that range. While within 10 feet of its roll, the swarm has advantage on saving throws against being moved or frightened."
+actions:
+  - name: "Shearing Mandibles"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 14 (4d6) slashing damage, or 7 (2d6) if the swarm has half its hit points or fewer."
+reactions:
+  - name: "Sever the Hand"
+    text: "When a creature within 5 feet takes an object from, or tries to unroll or turn, the document the marginscroll garrisons, the swarm makes one Shearing Mandibles attack against it."

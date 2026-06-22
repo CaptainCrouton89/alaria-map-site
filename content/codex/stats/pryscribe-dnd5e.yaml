@@ -1,0 +1,32 @@
+id: pryscribe-dnd5e
+system: dnd5e
+variant: standard
+label: "Pryscribe"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 98
+  hitDice: "13d10 + 26"
+  speed: { walk: 40, climb: 40 }
+abilities: { str: 13, dex: 18, con: 14, int: 3, wis: 14, cha: 6 }
+saves: { dex: 7 }
+skills: { perception: 5, stealth: 7 }
+senses: { blindsight: 30, darkvision: 60, tremorsense: 30, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Bloom-Sense"
+    text: "The pryscribe can pinpoint the direction of any swarm, vermin colony, or patch of fresh carrion within 120 feet, and has advantage on Wisdom (Perception) checks to track one."
+  - name: "Shell-Cracker"
+    text: "The pryscribe has advantage on attack rolls against swarms and against any creature that hasn't yet taken a turn in the current combat."
+actions:
+  - name: "Multiattack"
+    text: "The pryscribe makes two attacks: one Prying Bite and one Raking Legs."
+  - name: "Prying Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage."
+  - name: "Raking Legs"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage."
+bonusActions:
+  - name: "Skitter"
+    text: "The pryscribe moves up to half its speed without provoking opportunity attacks."

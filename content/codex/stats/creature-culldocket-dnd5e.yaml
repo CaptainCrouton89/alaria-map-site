@@ -1,0 +1,29 @@
+id: creature-culldocket-dnd5e
+system: dnd5e
+variant: standard
+label: "Culldocket"
+subtitle: "Small aberration (scavenger), unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "5d6 + 5"
+  speed: { walk: 40, climb: 30 }
+abilities: { str: 8, dex: 16, con: 12, int: 6, wis: 12, cha: 7 }
+skills: { perception: 3, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Vault-Reader"
+    text: "The culldocket can smell dead oath-paper from 120 feet through stone: red-struck dockets, sour lapsed tablets, whatever the oath-vault has legally finished with. It unerringly knows the shortest corridor to the nearest dead-letter vault and will cross a fight to reach one."
+  - name: "Glut on the Void"
+    text: "When the culldocket spends a turn devouring an expired or annulled oath-record, it regains 4 (1d8) hit points and its bite damage increases by 2 (1d4) until the end of its next turn."
+actions:
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage."
+  - name: "Snatch and Bolt"
+    text: "The culldocket makes a bite attack against a creature holding a document, scroll, or tablet. On a hit it tears the item free, takes the item, and then moves up to half its speed without provoking opportunity attacks."
+bonusActions:
+  - name: "Skitter"
+    text: "The culldocket takes the Disengage or Hide action."

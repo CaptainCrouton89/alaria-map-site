@@ -1,0 +1,47 @@
+id: vellum-dnd5e
+system: dnd5e
+variant: standard
+label: "Vellum"
+subtitle: "Large construct, unaligned"
+defense:
+  ac: 17
+  acSource: "wax-sealed casing"
+  hp: 180
+  hitDice: "19d10 + 76"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 16, dex: 8, con: 18, int: 20, wis: 16, cha: 19 }
+saves: { int: 9, wis: 7, cha: 8 }
+skills: { history: 13, arcana: 9, insight: 7, perception: 7 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 120, passivePerception: 17 }
+languages: ["Deoric", "Common"]
+cr: 11
+traits:
+  - name: "The Standing Register"
+    text: "Vellum holds the true names of every creature enrolled in its stretch of the labyrinth. It knows the direction and rough distance to any enrolled creature on the same plane, and an enrolled creature can't hide from it or be concealed from it by magic. Enrolling the dying or the dead is automatic and needs no action; enrolling the living requires its Enroll action."
+  - name: "Made of Records"
+    text: "Vellum's body is fused paper, dripped wax, and dead clerks' bone. It has vulnerability to fire, and on any turn in which it has taken fire damage it can't use Enroll (the register smoulders and will not take a fresh entry)."
+  - name: "Authority of the File"
+    text: "Vellum is not unquiet dead and answers nothing that calls to the dead — no clerk's ghost steers it. Magic that detects, turns, or commands undead has no effect, and a death-rite read over it does nothing. It is a register the labyrinth gave a will."
+actions:
+  - name: "Multiattack"
+    text: "Vellum makes two Tallystring Lash attacks and uses Cite the Entry if it is available."
+  - name: "Tallystring Lash"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 12 (2d8 + 3) slashing damage from knotted tally-cord, and a Large or smaller target is grappled (escape DC 15). Vellum can hold up to four creatures grappled this way."
+  - name: "Enroll (Recharge 5–6)"
+    text: "Vellum speaks a creature it can see within 60 feet into the register. The target must succeed on a DC 16 Wisdom saving throw or be enrolled (see The Standing Register). While enrolled, the target has disadvantage on saving throws against Cite the Entry, and Vellum always knows where it is. The enrolled condition lasts until the creature is struck from the register (de-enrolled) or Vellum is destroyed."
+  - name: "Cite the Entry"
+    text: "Vellum reads aloud the full accounting of one enrolled creature it is aware of within 120 feet. The target takes 27 (6d8) psychic damage as the weight of its own record presses down, and must succeed on a DC 16 Wisdom saving throw or be incapacitated until the end of its next turn. On a successful save it takes half damage and is not incapacitated."
+bonusActions:
+  - name: "Direct the Sealwrights"
+    text: "Vellum commands one allied clerical construct (a finger-bone quill-clerk or sealwright of its own making) it can see within 60 feet. That construct can immediately move up to its speed and make one attack."

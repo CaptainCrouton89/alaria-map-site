@@ -1,0 +1,33 @@
+id: blotcreel-dnd5e
+system: dnd5e
+variant: standard
+label: "Blotcreel"
+subtitle: "Medium swarm of Tiny beasts, unaligned"
+defense:
+  ac: 12
+  hp: 18
+  hitDice: "4d8"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 2, dex: 14, con: 10, int: 1, wis: 8, cha: 2 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, passivePerception: 9 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Ink-Clot"
+    text: "When the swarm drops to 0 hit points, it bursts as a clot of wet ink rather than a clean carcass. Left undisturbed, the clot darkens over several days and crawls apart into a new blotcreel. Scraping it up and burning it prevents this."
+actions:
+  - name: "Drink Ink"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 5 (2d4) piercing damage, or 2 (1d4) if the swarm has half its hit points or fewer. Any unsealed ink, ledger, or written work the target is carrying is fouled black and made illegible."

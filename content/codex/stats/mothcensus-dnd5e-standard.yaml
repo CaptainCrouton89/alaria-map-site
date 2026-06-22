@@ -1,0 +1,33 @@
+id: mothcensus-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Swarm of Mothcensus"
+subtitle: "Medium swarm of Tiny beasts, unaligned"
+defense:
+  ac: 12
+  hp: 13
+  hitDice: "3d8"
+  speed: { walk: 5, fly: 20 }
+abilities: { str: 2, dex: 14, con: 10, int: 1, wis: 8, cha: 1 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, passivePerception: 9 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Drawn to the Count"
+    text: "The swarm feeds on lamplight and on fresh tally-marks. While within 30 feet of a lit lamp or a record actively being written or counted, it has advantage on attack rolls; deprived of both for a full minute, it scatters and disperses."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 5 (2d4) piercing damage, or 2 (1d4) if the swarm has half its hit points or fewer. A creature that ends its turn in the swarm's space and is counting, reading, or writing must succeed on a DC 10 Constitution saving throw or lose its place — its next such action that turn is wasted as the vermin foul the page and the light."

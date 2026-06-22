@@ -1,0 +1,34 @@
+id: bedlam-dnd5e
+system: dnd5e
+variant: standard
+label: "Bedlam"
+subtitle: "Medium aberration (mind), unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 60
+  hitDice: "11d8 + 11"
+  speed: { walk: 0, fly: 30, hover: true }
+abilities: { str: 8, dex: 15, con: 13, int: 12, wis: 14, cha: 16 }
+saves: { wis: 4, cha: 5 }
+skills: { arcana: 3, perception: 4 }
+damageImmunities:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 14 }
+languages: ["the tongues of every mind it has scraped", "telepathy 120 ft."]
+cr: 4                          # 1100 XP, PB +2
+traits:
+  - name: "Never One Mind"
+    text: "A bedlam is a crowd of stolen thinking with no single self at its center. Any effect that targets one specific mind — dominate person, a single mental command — fails against it, finding hundreds where it expected one."
+  - name: "Borrowed Murmur"
+    text: "The bedlam trails a constant low babble of the dead's preserved thoughts. A creature that starts its turn within 10 feet and is not immune to psychic damage has disadvantage on the next Constitution saving throw it makes to maintain concentration before the start of its next turn."
+actions:
+  - name: "Multiattack"
+    text: "The bedlam makes two Intruding Thought attacks."
+  - name: "Intruding Thought"
+    text: "*Ranged Spell Attack:* +5 to hit, range 120 ft., one creature. *Hit:* 10 (3d6) psychic damage as a stranger's preserved thought surfaces in the target's own inner voice, indistinguishable from its own and entirely unbidden."
+  - name: "Clamor of the Dead (Recharge 5–6)"
+    text: "The bedlam empties an armful of scraped voices into a 20-foot-radius sphere centered on a point it can see within 60 feet. Each creature in the area must make a DC 13 Wisdom saving throw, taking 18 (4d8) psychic damage on a failure, or half as much on a success. A creature that fails is so crowded with other people's thinking that it cannot take reactions until the end of its next turn."

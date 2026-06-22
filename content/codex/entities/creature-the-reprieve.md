@@ -1,0 +1,62 @@
+---
+id: "creature-the-reprieve"
+name: "The Reprieve"
+entityType: creature
+blurb: "A hoarder squatting in a vault of stored deaths bought back from the grid by brazier-sacrifice; kill it and they all come due at once."
+tags: ["creature", "zylogmus", "scavenger", "death-grid", "lurker"]
+weight: major
+atmosphere: cursed
+role: lurker
+statblocks:
+  - { id: creature-the-reprieve-dnd5e, system: dnd5e, label: "Standard", cr: 11 }
+relations:
+  - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "squats in a deep vault of the labyrinth, hoarding the grid-deaths that brazier-sacrifice bought back instead of letting them be spent" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-deoric", note: "the grid-death and its brazier-bought reprieve are a life-as-cost transaction; the Reprieve banks the deferred ends as Deoric life-charges, kept whole rather than discharged" }
+review:
+  aiWritten: false
+  action: keep
+---
+The Reprieve is a thing that hoards deaths nobody died. Once a month the death-grid of Zylogmus takes one sleeper in every square, painlessly, chosen by nothing anyone can name, and a square can buy itself out of that month by burning someone alive in a brazier — a life paid so a death is not. The labyrinth's governments run their sacrificial pools on exactly this arithmetic. What no one in those pools knows is that some of the deaths they buy back do not simply not happen. They are filed. Far down in a vault the sacrifice-clerks never see, a thing has been squatting for a very long time, and the bought-back death — the end that the brazier-life was supposed to cancel — does not cancel. It goes to the vault, whole and deferred and hungry, and the thing in the vault keeps it.
+
+### The vault
+
+The Reprieve looks, when it is still, like the vault itself: a low heap of death-tablets and filing-slate banked against the far wall, gone the color of old ash, a shape the eye reads as furniture until it shifts. It does not move much. It does not need to. Everything it eats is brought to it by the labyrinth's own economy — every brazier lit, every grid-square bought out, sends another deferred death down the filing-runs to its hoard, and the Reprieve feeds on them slowly, drawing a measure of held end out of the pile the way a fat thing draws on a winter store. A vault it has worked for a century holds a century of paid-for deaths, banked and not spent, each one a sleeper who should have died and did not because someone else burned in their place. The sacrifice still happened. The death the sacrifice was meant to cancel is in the heap.
+
+### How it differs from the tap
+
+This is not the sinktap's hunt, and a crew that confuses the two will plan the wrong rescue. A sinktap hangs over a marked square and holds a living victim mid-extraction — a person caught between breathing and not, recoverable if you reach them in time, because what it has is a life still in the taking. The Reprieve holds nothing living. Its hoard is deaths already filed, ends that were bought and banked, with no person left in them to pull back; the sleeper the death belonged to is alive and walking somewhere above, unaware they are carrying a death that was deferred rather than dismissed. There is no victim in the vault to rescue. There is only the charge of a great many endings, kept where they cannot complete.
+
+It is not undead, whatever the death-stink of its vault suggests, and it raises nothing — it is a scavenger of the grid's leavings, no more a corpse than a graywrit is, and a turning that would scatter the risen does nothing at all to a thing that only files what the braziers paid for. It shares the brazier economy with the gridfast, which haunts the burning end of the same transaction; where a gridfast is the shadow fastened to the brazier where the life is paid, the Reprieve is the gut that swallows the death the payment bought. Two creatures, one trade, opposite ends.
+
+### When it is killed
+
+Here is the whole danger, and it is the reason a Reprieve is a regional catastrophe and not a vault-boss. Everything it holds, it holds only while it lives. Kill it — break the hoarder and spill the vault — and every deferred death it had banked comes due at once. Not in the vault. In the squares. All across the stretch of labyrinth whose braziers fed this thing for however long it had been feeding, the sleepers who were bought out are carrying ends that were never truly cancelled, and the instant the Reprieve dies those ends arrive — a month's grid-deaths, a decade's, a century's, falling together in a single night onto every square that ever paid into this vault. A city that burned its weak for three generations to stay alive wakes to find it bought nothing, only borrowed, and the loan has been called in full in the dark. The strike team that killed the thing in the vault will not even know what they did until the death-counts come up from the squares above.
+
+So a Reprieve cannot simply be put down, and that is the lever. It has to be emptied first — the banked deaths discharged a few at a time, square by square, paid out slowly so they do not arrive together, which means finding the vault, reading the filing, and spending months returning deaths to squares that have been quietly safe for years and will not thank anyone for it. Or it has to be left exactly as it is, fed and undisturbed, a horror that everyone with power in the stretch has reason to protect, because the alternative to the hoarder is the hoard let loose. The grimmest peace in Zylogmus is a Reprieve left alone.
+
+### Hooks
+
+*The vault that must not be opened.* A reformist faction has found a Reprieve and means to kill it on principle — to end the obscene thing in the vault and free what it holds. They do not understand that freeing what it holds means a century of bought-back deaths falling on the squares in one night, and the grid-government that does understand is moving to stop them by any means. The party is hired by one side. The truth belongs to neither, and whoever learns it first decides whether a city dies to end a monster.
+
+*Paying it down.* A clerk who has worked out what the Reprieve is wants it emptied the only safe way — slowly, the banked deaths discharged a handful per square per month until the hoard is gone and the thing can be killed over an empty vault. The work takes a year, requires reaching the vault repeatedly past everything that guards a death-hoard, and asks each grid-square to take back a death it thought it had escaped. Some squares would rather pay to keep the secret than take their dead.
+
+*The borrowed generation.* A grid-city's whole sacrificial pool has been feeding one Reprieve for three generations, and a rival power has learned it — learned that the city's safety is not bought but borrowed, banked in a single vault, and that killing one thing collapses the whole loan at once. They mean to do it as an act of war: find the vault, break the hoarder, and let the city's bought-back dead come home in the night. The party can be hired to carry out the strike, to defend the vault, or to reach the city's rulers with a warning they have every reason not to believe.
+
+<!-- author-notes -->
+GM answers (mysteries): the bought-back deaths are not cancelled, only deferred and filed in the Reprieve's vault; they remain bound to the original sleepers (alive above, unaware). While the Reprieve lives, the deaths stay banked. On its death they all complete at once on the squares that paid in — the disgorge. The safe resolution is to discharge the hoard slowly (return deaths a few per square per month) BEFORE killing the emptied husk; the unsafe one is a clean kill, which is a regional mass-casualty event. Both are explicit, gameable, and costly.
+
+WEIGHT/FORM: major, multi-section, and the batch's ONE residue/disgorge section ("When it is killed"). It EARNS the residue section per §5: the residue (a night of mass grid-death across the paying squares) is findable, mechanically distinct, and the live lever the whole entry turns on — not a tacked-on "what it leaves behind." Section order: opener → the hoard → dedup → residue/disgorge → hooks; the residue-as-closer shape is used HERE and nowhere else in the batch, so the five do not all end on a "what it leaves behind."
+
+CR/ROLE: CR 11 lurker (creature-the-reprieve-dnd5e, 0 statlint warnings, NON-legendary by design — major, not a legendary singleton). Patient as the Vault (indistinguishable-from-furniture ambush, the lurker core), Vault of Stored Deaths (the hoard), Spend a Stored Death (non-captive necrotic discharge from the hoard), Disgorgement (the death-trigger). It is the batch's ≥CR8 entry (satisfies the spread gate; Gallvault at CR 1/8 satisfies the ≤CR1 end).
+
+BANNED-BEAT: this is the batch's ONE use of beat (ii) "holds its catch and disgorges everything on death." Allotted deliberately to the creature the brief assigned it to. No other B3 creature uses (ii); the other four resolve on non-banned levers (bookkeeping-cure, early-warning, oath-discharge ×2). (Sinktap also uses (ii) corpus-wide, but it is a different batch — the per-batch cap is what the gate checks, and within B3 only The Reprieve carries it. The sinktap dedup below keeps them distinct in fiction.)
+
+DEDUP / "what it is NOT" (brief requirement): explicit §"How it differs from the tap" — distinct from the sinktap, which holds a LIVING victim mid-extraction (recoverable, a rescue still possible). The Reprieve holds DEATHS ALREADY FILED — no living victim in the vault, nothing to rescue, the danger is the hoard's release not a captive's loss. The statblock now matches this: Spend a Stored Death is a non-captive necrotic discharge, not a grapple/hold/rescue-clock. Stated as the explicit axis (living-mid-extraction vs banked-ends). The public clarification about what kind of death-creature it is appears only in the Reprieve body, placed mid-entry and tied to a single neighbor-contrast (graywrit) rather than the banned bound-family litany.
+
+CANON: Zylogmus death-grid + brazier life-tithe economy consumed verbatim as settled backdrop (region-zylogmus-eternus): one painless sleep-death per square per month, a brazier-burning buys a square out. The Reprieve does NOT cause grid-deaths (the grid does, per region canon — preserved) and does NOT touch the three death-strands' routing — a completed grid-death still sends soul→Astral, shadow→Malstaris, spirit→Celestia as always; the Reprieve only DEFERS the moment of completion, banking the "end" as a charge. No fourth strand, no new way to end a spirit, no daemon, no lineage. The deferral-as-life-charge framing is anchored to magic-deoric (life-as-cost), NOT a claim that the grid's mechanism is Deoric (its cause stays "chosen by nothing identifiable").
+
+EDGES (two, both outward, verified): (1) culture/originatedIn → region-zylogmus-eternus (regional origin; corrected from cosmology/inhabits, which is for plane targets). (2) cosmology/attunedTo → magic-deoric — the grid-death/brazier-buyback is a life-as-cost transaction and the Reprieve banks the deferred ends as Deoric life-charges (brief offered magic-deoric OR plane-malstaris; chose deoric as the truer fit for a life-economy hoard, and to avoid implying the Reprieve inhabits/feeds Malstaris). Both target ids verified present. Reverse not authored.
+
+CROSS-LINK (batch + existing fauna, brief requirement): The Reprieve → hoards the deaths the brazier/grid economy buys (the batch's economic capstone). Existing-fauna links named in §"How it differs from the tap": gridfast (brazier-shadow at the paying end of the same transaction — opposite ends, one trade) and sinktap (grid life-rhythm — the dedup axis). Batch-sibling link: culldockets (B3-2) haunt the approaches to this vault and signal the keeper (named in culldocket's entry; reinforced here implicitly via the vault-finding hooks).
+
+NAME: "The Reprieve" — each bought-back death is, to the squares, a reprieve from the grid; the horror is that the reprieves are hoarded, not granted, and all called in at once on the thing's death. Definite-article singleton form (precedent: The Unsaying, The Effulgence), no compound naming-head, grep-clean (the lone "reprieve" hit corpus-wide is a common-word body usage in east-naruaghin-tribes.md, not an entity name). VOICE: no boldface, straight quotes, definitional opener, hard burstiness, no rule-of-three, no AI-vocab, one em-dash max per sentence, no scholar hedges; hook quest-givers unnamed.

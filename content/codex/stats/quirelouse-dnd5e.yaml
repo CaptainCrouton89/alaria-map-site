@@ -1,0 +1,35 @@
+id: quirelouse-dnd5e
+system: dnd5e
+variant: standard
+label: "Quirelouse"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 152
+  hitDice: "16d10 + 64"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 18, dex: 8, con: 18, int: 2, wis: 12, cha: 6 }
+saves: { con: 8, wis: 5 }
+skills: { perception: 5 }
+damageImmunities:
+  - "poison"
+damageResistances:
+  - "necrotic, acid"
+conditionImmunities:
+  - "poisoned"
+senses: { blindsight: 60, tremorsense: 30, passivePerception: 15 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Record-Blight"
+    text: "A creature that fails a saving throw against the quirelouse's blight, or that handles an object the blight has touched, contracts the record-blight. While blighted, a creature takes 7 (2d6) necrotic damage at the start of each of its turns, and any unsealed documents, leather, or organic gear it carries rot further each hour. The blight spreads to anything the blighted creature touches. It is ended for an object only by fire, and for a creature only by *lesser restoration* or *greater restoration*. The quirelouse is immune to its own blight."
+  - name: "Blight-Gut"
+    text: "The first time each turn the quirelouse takes piercing or slashing damage, blight sprays from the rupture. Each creature within 5 feet of it must succeed on a DC 16 Constitution saving throw or contract the record-blight."
+actions:
+  - name: "Multiattack"
+    text: "The quirelouse makes two Mandibles attacks, or one Mandibles attack and one Spit Blight if it is available."
+  - name: "Mandibles"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage plus 7 (2d6) necrotic damage."
+  - name: "Spit Blight (Recharge 4–6)"
+    text: "The quirelouse voids a clot of blight at a point it can sense within 60 feet. Each creature in a 10-foot-radius sphere centered on that point must make a DC 16 Dexterity saving throw, taking 27 (6d8) necrotic damage on a failed save or half as much on a successful one. A creature that fails also contracts the record-blight. The area becomes blighted ground — lightly obscured by rot-spore, and any unattended document or flammable matter in it begins to rot — until the gallery is burned or cleansed."

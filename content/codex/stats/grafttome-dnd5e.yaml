@@ -1,0 +1,32 @@
+id: grafttome-dnd5e
+system: dnd5e
+variant: standard
+label: "Grafttome"
+subtitle: "Small aberration (parasite), neutral evil"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 104
+  hitDice: "16d8 + 32"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 9, dex: 14, con: 15, int: 17, wis: 15, cha: 16 }
+saves: { int: 6, wis: 5 }
+skills: { deception: 6, history: 6, insight: 5, perception: 5 }
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["Common", "telepathy 60 ft."]
+cr: 6                          # 2300 XP, PB +3
+traits:
+  - name: "Believed True"
+    text: "Any effect that reads the mind or probes the honesty of a creature carrying one of the grafttome's false records — detect thoughts, zone of truth, and the like — reports the false record as wholly genuine, because the bearer believes it without reservation. The forgery cannot be exposed by magic that relies on the bearer's own certainty; only external evidence the bearer cannot explain away will do it."
+  - name: "Feeds on Dissonance"
+    text: "When a creature within 30 feet of the grafttome is confronted with a fact that contradicts a false record the grafttome wrote into it, the grafttome regains 9 (2d8) hit points and that creature takes 5 (1d10) psychic damage as the lie grinds against the truth."
+actions:
+  - name: "Multiattack"
+    text: "The grafttome makes one Proboscis attack and uses Graft a Memory if it is available."
+  - name: "Proboscis"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 6 (1d8 + 2) piercing damage plus 7 (2d6) psychic damage."
+  - name: "Graft a Memory (Recharge 5–6)"
+    text: "The grafttome writes a false past into one creature it can see within 60 feet. The target must make a DC 14 Intelligence saving throw. On a failure, it takes 18 (4d8) psychic damage and a false recollection of the grafttome's authorship is laid seamlessly over its memory — an event that did not happen, which the target now remembers as true. On a success, it takes half damage and no memory is installed. A grafted memory does not lift when the grafttome dies (see lore); removing it requires patient external proof."
+bonusActions:
+  - name: "Call the Record"
+    text: "The grafttome stirs one of its installed false memories in a creature it can sense within 60 feet. That creature must succeed on a DC 14 Wisdom saving throw or spend its next turn acting on the false memory — moving toward a place it 'remembers' as safe, striking someone it 'remembers' as an enemy, or otherwise behaving as the false past dictates, as the GM judges."

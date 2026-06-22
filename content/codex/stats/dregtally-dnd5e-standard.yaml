@@ -1,0 +1,29 @@
+id: dregtally-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Dregtally"
+subtitle: "Small monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "10d6 + 10"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 10, dex: 17, con: 12, int: 6, wis: 13, cha: 8 }
+saves: { dex: 5 }
+skills: { stealth: 5, perception: 3 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Scavenger's Nose"
+    text: "The Dregtally smells discarded or voided records — struck names, dead letters, spent tithe-receipts — within 120 feet, and has advantage on Wisdom (Perception) checks to locate them."
+  - name: "Nimble Escape"
+    text: "The Dregtally can take the Dash or Disengage action as a bonus action on each of its turns."
+actions:
+  - name: "Multiattack"
+    text: "The Dregtally makes two Rake attacks."
+  - name: "Rake"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) slashing damage from raking nib-tips. If the target is a creature and the Dregtally has advantage on the attack, the target also takes 3 (1d6) extra slashing damage."
+  - name: "Snatch"
+    text: "The Dregtally takes one loose document, record, or unsecured small object from a creature or space within 5 feet, then can immediately move up to half its speed without provoking opportunity attacks."

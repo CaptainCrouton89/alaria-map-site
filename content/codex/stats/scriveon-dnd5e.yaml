@@ -1,0 +1,38 @@
+id: scriveon-dnd5e
+system: dnd5e
+variant: standard
+label: "Scriveon"
+subtitle: "Medium aberration, lawful evil"
+defense:
+  ac: 15
+  acSource: "natural armor — a carapace of ink-stiffened vellum"
+  hp: 135
+  hitDice: "18d8 + 54"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 8, dex: 14, con: 16, int: 18, wis: 15, cha: 14 }
+saves: { int: 8, wis: 6 }
+skills: { history: 8, investigation: 8, deception: 6, perception: 6 }
+damageImmunities: ["poison"]
+conditionImmunities: ["charmed", "exhaustion", "frightened", "poisoned"]
+senses: { darkvision: 60, passivePerception: 16 }
+languages: ["Common", "Deoric (administrative cant)", "any language written in the records it inhabits"]
+cr: 9
+traits:
+  - name: "Body of Record"
+    text: "The scriveon's true self is its index-leaf — a single page hidden among the records it inhabits. The form encountered here is an extrusion of crawling text: when reduced to 0 hit points it collapses into loose script at no cost to the scriveon, which re-extrudes a new body within 1 day from the index-leaf. Only destroying the index-leaf ends the scriveon. The leaf is the one entry in the archive that rewrites itself when untouched; it is found by collating the records against an older true copy the scriveon never reached. The scriveon is not undead and was never alive — it cannot be turned, exorcised, or laid to rest."
+  - name: "Forgery"
+    text: "The scriveon can rewrite any record it has reached into. The change reads as original and lawful, as old as the ink around it, with no erasure to find and no forgery to detect by ordinary means. A debt it enters is collected by the town's own apparatus; a deed it amends transfers in good order."
+  - name: "Lawful by Proxy"
+    text: "The scriveon does its violence through the settlement's own enforcement — debts it enters are collected, names it strikes lose protection — so it rarely needs to fight. While at least one creature is acting under its Enter a Name effect, the scriveon has advantage on Dexterity (Stealth) checks made to keep to the stacks."
+actions:
+  - name: "Multiattack"
+    text: "The scriveon makes two Ink-Lash attacks, or one Ink-Lash attack and uses Enter a Name if available."
+  - name: "Ink-Lash"
+    text: "*Melee Spell Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 18 (4d6 + 4) psychic damage as crawling text floods over the target and reads it aloud against its will."
+  - name: "Enter a Name (Recharge 5–6)"
+    text: "The scriveon targets one creature whose name appears in the local records. The target must succeed on a DC 16 Intelligence saving throw or be written into the rolls in one of two ways, the scriveon's choice (save ends at the end of each of the target's turns):\n\n- *Indebted.* The target is bound as by *geas* to discharge a sudden, lawful debt: for 1 minute it must spend its actions working toward payment or surrender.\n- *Unnamed.* The target is struck from the rolls for 1 hour. Lawful NPCs and identity-keyed wards treat it as a non-person or intruder, and it cannot benefit from any aid that requires identity — contracts, sanctuary, guild standing, or healing tithes."
+  - name: "Animate the Stacks (1/Day)"
+    text: "The scriveon whips loose records into a binding swarm of paper filling a 20-foot cube within 30 feet for 1 minute. The area is difficult terrain, and a creature that enters it for the first time on a turn or starts its turn there must succeed on a DC 16 Dexterity saving throw or be restrained by cords of paper until it escapes (DC 16 Strength check as an action)."
+reactions:
+  - name: "Misfile (3/Day)"
+    text: "When hit by an attack it can see, the scriveon slips into a nearby document and re-extrudes within 30 feet in an unoccupied space. The triggering attack is wasted."
