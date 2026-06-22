@@ -1,0 +1,36 @@
+id: glarepace-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Glarepace"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 75
+  hitDice: "10d8 + 30"
+  speed: { walk: 50 }
+abilities: { str: 15, dex: 18, con: 16, int: 4, wis: 14, cha: 7 }
+saves: { dex: 6, con: 5 }
+skills: { perception: 4, stealth: 6, survival: 4 }
+damageResistances:
+  - "fire"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Relentless Pace"
+    text: "The Glarepace is immune to exhaustion brought on by a forced march or by heat, and it never loses a creature it has chosen to pace so long as that creature remains on open ground."
+  - name: "Pack Tactics"
+    text: "The Glarepace has advantage on an attack roll against a creature if at least one of its packmates is within 5 feet of the creature and the packmate isn't incapacitated."
+  - name: "Read the Stumble"
+    text: "The Glarepace has advantage on attack rolls against any creature that has one or more levels of exhaustion, is below half its hit points, or is prone. It hunts the failing by preference and knows a foundering animal on sight."
+actions:
+  - name: "Multiattack"
+    text: "The Glarepace makes two Bite attacks."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) piercing damage."
+  - name: "Founder's Lunge (Recharge 5–6)"
+    text: "The Glarepace moves up to its speed without provoking opportunity attacks and makes one Bite against a tiring target. On a hit, the target must succeed on a DC 14 Strength saving throw or be knocked prone and have its speed halved until the end of its next turn as the Glarepace hamstrings it. The target makes the save with disadvantage if it has any level of exhaustion."
+bonusActions:
+  - name: "Bounding Stride"
+    text: "The Glarepace takes the Dash action and does not provoke opportunity attacks for the rest of the turn."

@@ -1,0 +1,31 @@
+id: creature-wanspit-dnd5e
+system: dnd5e
+variant: standard
+label: "Wanspit"
+subtitle: "Small monstrosity (malstaric, parasite), unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 40
+  hitDice: "9d6 + 9"
+  speed: { walk: 10, fly: 30 }
+abilities: { str: 7, dex: 16, con: 12, int: 3, wis: 12, cha: 6 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "cold, necrotic"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Bloom-Bound"
+    text: "A wanspit cannot live away from a living hushbloom; it taps the bloom for the secret-shade it cannot make itself. While more than a mile from any hushbloom, or for as long as a day after its bloom is destroyed, it has disadvantage on attack rolls and ability checks, and it dies if the day passes with no bloom reached. Kill the bloom and the wanspits scatter and gutter out."
+  - name: "Pack Herald"
+    text: "A wanspit hunts nothing itself. The cold mark it spits is a beacon — gloamharrow packs and worse follow a marked target straight to it, and to the bloom the wanspit came from."
+actions:
+  - name: "Multiattack"
+    text: "The wanspit makes two Shade-Clot attacks."
+  - name: "Shade-Clot"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 40/120 ft., one target. *Hit:* 12 (2d8 + 3) cold damage, and the target is marked with cold shade for 1 hour. While marked, the target has disadvantage on Dexterity (Stealth) checks, and any creature tracking it has advantage. A creature can end the mark early by warming itself thoroughly at a fire or by stepping into direct sunlight or Aurus-light."
+  - name: "Tap"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage."

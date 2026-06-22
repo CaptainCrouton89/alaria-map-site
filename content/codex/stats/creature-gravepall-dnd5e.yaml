@@ -1,0 +1,52 @@
+id: creature-gravepall-dnd5e
+system: dnd5e
+variant: standard
+label: "Gravepall"
+subtitle: "Huge monstrosity (malstaric), unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 250
+  hitDice: "20d12 + 120"
+  speed: { walk: 40 }
+abilities: { str: 22, dex: 12, con: 22, int: 7, wis: 16, cha: 18 }
+saves: { con: 11, wis: 8, cha: 9 }
+skills: { perception: 8 }
+damageVulnerabilities:
+  - "radiant"
+damageResistances:
+  - "cold, necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 18 }
+languages: ["—"]
+cr: 14
+traits:
+  - name: "Walking Lee"
+    text: "A permanent night travels with the gravepall, filling a 30-foot radius with magical darkness that moves as it moves. Nonmagical light can't illuminate this darkness, and light cast by a spell of 2nd level or lower is suppressed within it. The gravepall and any creature it has gathered see through it freely; everything else is blinded inside it. This is accreted Malstaric shade, not the Vulus dark a shadow-shaper works — it is the plane's substance carried up into the world on a walking back."
+  - name: "Strand-Glutton"
+    text: "When the gravepall deals necrotic damage to a creature, that creature's hit point maximum is reduced by an amount equal to the necrotic damage dealt as its living shadow-strand is drawn into the pall. The reduction lasts until the creature finishes a long rest in full light. A creature reduced to 0 hit point maximum this way dies, its shadow sunk early to Malstaris, and the gravepall thickens. It eats the shadow-strand — not feeling, as the Effacer does, and not the true name, as a lacuna does."
+  - name: "Gather the Lesser"
+    text: "Shades, wanspits, gloamharrows, and hushbloom-spores caught within the Walking Lee act on the gravepall's initiative and will not willingly leave its darkness. The gravepall does not command them so much as own the only dark they can bear."
+  - name: "Legendary Resistance (2/Day)"
+    text: "If the gravepall fails a saving throw, it can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "The gravepall makes one Crushing Limb attack and one Strand-Drain attack."
+  - name: "Crushing Limb"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 15 ft., one target. *Hit:* 17 (2d10 + 6) bludgeoning damage."
+  - name: "Strand-Drain"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 19 (3d8 + 6) necrotic damage. Strand-Glutton applies to this damage."
+  - name: "Pall-Surge (Recharge 5–6)"
+    text: "The Walking Lee surges outward to a 60-foot radius. Each creature in that area must make a DC 19 Constitution saving throw, taking 36 (8d8) necrotic damage and being blinded until the end of its next turn on a failure, or half damage and no blindness on a success. Strand-Glutton applies to the damage dealt."
+legendaryCount: 3
+legendary:
+  - name: "Drift"
+    text: "The gravepall moves up to half its speed without provoking opportunity attacks."
+  - name: "Strand-Drain (Costs 1 Action)"
+    text: "The gravepall makes one Strand-Drain attack."
+  - name: "Loose the Gathered (Costs 2 Actions)"
+    text: "One shade, wanspit, or gloamharrow within the Walking Lee moves up to its speed and makes one attack."

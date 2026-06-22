@@ -1,0 +1,44 @@
+id: peaklevin-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Peaklevin"
+subtitle: "Large elemental, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 190
+  hitDice: "20d10 + 80"
+  speed: { fly: 90, hover: true }
+abilities: { str: 16, dex: 20, con: 18, int: 6, wis: 14, cha: 11 }
+saves: { dex: 10, con: 9 }
+skills: { perception: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "lightning, thunder, poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { passivePerception: 17 }
+languages: ["—"]
+cr: 13
+traits:
+  - name: "Storm Form"
+    text: "The peaklevin can move through a space as narrow as 1 inch wide without squeezing, and can enter a hostile creature's space and stop there. It is immune to any effect that requires it to have a solid form."
+  - name: "Static Field"
+    text: "A creature that touches the peaklevin or hits it with a melee attack while within 5 feet of it takes 9 (2d8) lightning damage."
+  - name: "Wild Squall"
+    text: "The peaklevin holds no will and no dead — there is no person inside the cell and it is not a haunt; magic that detects, turns, or commands undead finds nothing to grip. When it drops to 0 hit points it scatters into harmless static and dead wind, leaving nothing behind."
+actions:
+  - name: "Multiattack"
+    text: "The peaklevin makes two Levin-Bolt attacks."
+  - name: "Levin-Bolt"
+    text: "*Ranged Weapon Attack:* +10 to hit, range 120 ft., one target. *Hit:* 23 (4d8 + 5) lightning damage."
+  - name: "Hailfall (Recharge 5–6)"
+    text: "The peaklevin wrings driven hail and grit from a 20-foot-radius, 40-foot-high cylinder centered on a point it can see within 120 feet. Each creature in the area must make a DC 17 Dexterity saving throw, taking 36 (8d8) bludgeoning damage on a failed save, or half as much on a success. The area becomes difficult terrain until the start of the peaklevin's next turn."

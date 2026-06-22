@@ -1,0 +1,42 @@
+id: wendmold-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Wendmold"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 12
+  acSource: "natural armor"
+  hp: 114
+  hitDice: "12d10 + 48"
+  speed: { walk: 5 }
+abilities: { str: 14, dex: 8, con: 18, int: 2, wis: 12, cha: 6 }
+saves: { con: 7 }
+skills: { stealth: 2 }
+damageVulnerabilities:
+  - "fire"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 60, tremorsense: 60, passivePerception: 11 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Disorienting Spores"
+    text: "The air within 30 feet of the Wendmold carries its spore. A creature that starts its turn there and breathes must succeed on a DC 15 Constitution saving throw or have its sense of direction spoiled until the start of its next turn: the first time it moves on its turn it does not control the direction — roll randomly for the first half of that movement, then it may move normally. A creature steering by a fixed external reference it shares with allies (a paid-out rope, a held line of lanterns, a called and trusted heading) automatically succeeds, as does a creature that holds its breath or does not breathe."
+  - name: "Thickest at the Dead-End"
+    text: "The Wendmold grows densest in blind galleries with a single mouth. A creature spoiled by its spore that moves randomly closer to the mat suffers no further effect — the mat's whole strategy is to let bad bearings do the herding."
+  - name: "Body Is the Mat"
+    text: "This statblock is the fruiting sheet a crew can reach and burn. Destroying it ends the spore for a season, but the mycelium runs through the deep seams beyond any reach and the sheet re-creeps over the following months unless the cold seam itself is somehow denied to it."
+  - name: "Rooted"
+    text: "The Wendmold cannot be moved against its will and is immune to being knocked prone."
+actions:
+  - name: "Mycelial Tendrils"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one creature. *Hit:* 9 (2d6 + 2) bludgeoning damage, and the target is grappled (escape DC 13) and pulled up to 5 feet toward the densest mat."
+  - name: "Spore Gust (Recharge 5–6)"
+    text: "The Wendmold heaves a thick cloud from its fruiting bodies in a 30-foot cone. Each creature in the area must make a DC 15 Constitution saving throw. On a failure, a creature is poisoned for 1 minute and its sense of direction is spoiled (as Disorienting Spores) for the duration, repeating the save at the end of each of its turns and ending the effect on a success. The fixed-reference and not-breathing exceptions apply."

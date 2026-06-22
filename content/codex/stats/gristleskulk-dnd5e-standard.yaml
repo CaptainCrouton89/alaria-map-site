@@ -1,0 +1,27 @@
+id: gristleskulk-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Gristleskulk"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural"
+  hp: 52
+  hitDice: "8d8 + 16"
+  speed: { walk: 40 }
+abilities: { str: 13, dex: 16, con: 14, int: 4, wis: 13, cha: 7 }
+skills: { perception: 3, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Pack Tactics"
+    text: "The gristleskulk has advantage on an attack roll against a creature if at least one of the gristleskulk's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Carrion Sense"
+    text: "The gristleskulk has advantage on Wisdom (Perception) checks that rely on smell. It can wind a fresh kill or an open wound from miles off, and habitually trails the plain's larger killers to their leavings."
+bonusActions:
+  - name: "Snatch and Bolt"
+    text: "The gristleskulk takes the Disengage or Dash action."
+actions:
+  - name: "Worrying Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) piercing damage. If the target is prone or below half its hit points, the bite deals an extra 3 (1d6) piercing damage as the pack worries the wound."

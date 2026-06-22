@@ -1,0 +1,37 @@
+id: creature-duskseethe-dnd5e
+system: dnd5e
+variant: standard
+label: "The Duskseethe"
+subtitle: "Large swarm of Tiny beasts, unaligned"
+defense:
+  ac: 12
+  acSource: "size and number"
+  hp: 44
+  hitDice: "8d8 + 8"
+  speed: { walk: 25, burrow: 5, climb: 20 }
+abilities: { str: 4, dex: 15, con: 12, int: 1, wis: 9, cha: 1 }
+skills: { perception: 1 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { tremorsense: 30, darkvision: 30, passivePerception: 11 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny beast. It can't regain hit points or gain temporary hit points."
+  - name: "Strip the Fallen"
+    text: "The swarm's bites deal an extra 3 (1d6) damage to a creature that is prone, restrained, or incapacitated — a downed body is stripped far faster than a standing one."
+  - name: "Sunfade"
+    text: "In direct sunlight the swarm has disadvantage on attack rolls and on Wisdom (Perception) checks, and it will not willingly enter or cross a surface in full sun. At dawn an undispersed swarm burrows back under the cooling crust within minutes."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 11 (2d8 + 2) piercing damage, or 5 (1d8 + 1) piercing damage if the swarm has half its hit points or fewer."

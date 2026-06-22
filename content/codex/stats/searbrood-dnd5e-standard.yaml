@@ -1,0 +1,38 @@
+id: searbrood-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Brood of Searbrood"
+subtitle: "Medium swarm of Tiny vermin, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 44
+  hitDice: "8d8 + 8"
+  speed: { walk: 20, climb: 30 }
+abilities: { str: 8, dex: 14, con: 13, int: 2, wis: 9, cha: 3 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, darkvision: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny vermin. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Underside Cling"
+    text: "The searbrood moves across walls, ceilings, and the inverted reaches of the slab's underside as easily as level ground, ignoring the uneven pull and needing no check to keep its grip."
+  - name: "Hold the Seam"
+    text: "A creature that starts its turn in the swarm's space, or that tries to leave it, must succeed on a DC 12 Strength saving throw or have its speed halved until the start of its next turn as the clinging brood weighs it down. While the swarm has more than half its hit points, this save is made with disadvantage."
+  - name: "Seam-Bound"
+    text: "A searbrood will not pursue more than 30 feet from its warm seam. Drawn or driven beyond that, it breaks off and pours back to the crack."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 14 (4d6) piercing damage plus 3 (1d6) fire damage, or 7 (2d6) piercing damage if the swarm has half its hit points or fewer."

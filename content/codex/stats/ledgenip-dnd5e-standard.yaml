@@ -1,0 +1,24 @@
+id: ledgenip-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ledgenip"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural agility"
+  hp: 13
+  hitDice: "3d6 + 3"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 12, dex: 14, con: 12, int: 3, wis: 12, cha: 6 }
+skills: { perception: 3, stealth: 4 }
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Cliff-Born"
+    text: "The ledgenip can climb sheer rock without an ability check. It has advantage on saving throws against being knocked prone or shoved, and it ignores difficult terrain made of rock or loose scree."
+  - name: "Stone Stillness"
+    text: "While the ledgenip remains motionless against rock, it has advantage on Dexterity (Stealth) checks and is indistinguishable from the stone it lies against until a creature succeeds on a Wisdom (Perception) check to spot it or it moves."
+actions:
+  - name: "Headbutt"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 3 (1d4 + 1) bludgeoning damage."

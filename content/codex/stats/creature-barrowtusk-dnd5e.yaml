@@ -1,0 +1,33 @@
+id: creature-barrowtusk-dnd5e
+system: dnd5e
+variant: standard
+label: "Barrowtusk"
+subtitle: "Huge beast, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 150
+  hitDice: "13d12 + 65"
+  speed: { walk: 40, burrow: 20 }
+abilities: { str: 23, dex: 9, con: 21, int: 2, wis: 11, cha: 6 }
+saves: { str: 9, con: 8 }
+skills: { perception: 3 }
+senses: { tremorsense: 60, darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Trampling Charge"
+    text: "If the Barrowtusk moves at least 20 feet straight toward a creature and then hits it with a Gore attack on the same turn, that target must succeed on a DC 16 Strength saving throw or be knocked prone. If the target is prone, the Barrowtusk can make one Stomp attack against it as a bonus action."
+  - name: "Furrowing Wake"
+    text: "Ground the Barrowtusk moves through becomes difficult terrain, and the dust its plowing throws up lightly obscures the Barrowtusk until the start of its next turn."
+  - name: "Siege Monster"
+    text: "The Barrowtusk deals double damage to objects and structures."
+actions:
+  - name: "Multiattack"
+    text: "The Barrowtusk makes two attacks: one with its Gore and one with its Stomp."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 22 (3d10 + 6) piercing damage."
+  - name: "Stomp"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 5 ft., one prone target. *Hit:* 19 (3d8 + 6) bludgeoning damage."
+  - name: "Dust Plume (Recharge 5–6)"
+    text: "The Barrowtusk churns the ground into a 20-foot-radius cloud of fouled dust centered on itself. Each creature in that area must make a DC 16 Constitution saving throw, taking 10 (3d6) damage and being blinded until the end of its next turn on a failed save, or half as much damage and not blinded on a successful one."

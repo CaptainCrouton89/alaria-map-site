@@ -1,0 +1,35 @@
+id: stillswell-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Stillswell"
+subtitle: "Gargantuan monstrosity, unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 247
+  hitDice: "15d20 + 90"
+  speed: { walk: 40, burrow: 20 }
+abilities: { str: 28, dex: 7, con: 22, int: 3, wis: 14, cha: 5 }
+saves: { con: 11, wis: 7 }
+skills: { perception: 7, stealth: 3 }
+senses: { blindsight: 30, tremorsense: 60, passivePerception: 17 }
+languages: ["—"]
+cr: 15
+traits:
+  - name: "Drum-Reader"
+    text: "The stillswell locates prey by the seismic drum of hooves and the sudden flush of grass-birds, never by sight, reading a herd's position from a mile off across open grass. (See its tremorsense.)"
+  - name: "One With the Grass"
+    text: "The stillswell's back is matted with living grass, lichen, and soil. While it is motionless in grassland it is indistinguishable from a low rise, and a creature must beat its Stealth with a Wisdom (Perception) check to notice it before it strikes. It has advantage on attack rolls against any creature that has not yet taken a turn in the current combat, and a creature surprised by its breach takes an extra 21 (6d6) damage from the first Bite that hits it."
+  - name: "Swell Through the Grass"
+    text: "When the stillswell moves at half speed or less through grassland it breaks no surface; the only sign is a long swell crossing the field against the wind and a faint ground-tremor. It remains hidden while so moving."
+  - name: "Siege Monster"
+    text: "The stillswell deals double damage to objects and structures."
+actions:
+  - name: "Multiattack"
+    text: "The stillswell makes two attacks: one with its Bite and one with its Body Slam."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 10 ft., one target. *Hit:* 22 (3d8 + 9) piercing damage. If the target is a Large or smaller creature, it is grappled (escape DC 19) and at the start of the stillswell's next turn it is swallowed."
+  - name: "Body Slam"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 19 (3d6 + 9) bludgeoning damage, and a Large or smaller target must succeed on a DC 22 Strength saving throw or be knocked prone."
+  - name: "Swallowed"
+    text: "A creature swallowed by the stillswell is blinded and restrained, has total cover against attacks and other effects outside the stillswell, and takes 21 (6d6) crushing and acid damage at the start of each of the stillswell's turns as it is dragged down into the grass-throat. If the stillswell takes 30 damage or more on a single turn from a creature inside it, the stillswell must succeed on a DC 21 Constitution saving throw at the end of that turn or regurgitate the creature, which falls prone within 10 feet. If the stillswell dies, a swallowed creature is no longer restrained and can escape by using 15 feet of movement, exiting prone."

@@ -1,0 +1,39 @@
+id: vaulthulk-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Vaulthulk"
+subtitle: "Gargantuan monstrosity, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 172
+  hitDice: "15d12 + 75"
+  speed: { walk: 10, climb: 20 }
+abilities: { str: 23, dex: 8, con: 20, int: 2, wis: 12, cha: 5 }
+saves: { str: 10, con: 9 }
+skills: { athletics: 10, perception: 5 }
+damageResistances:
+  - "fire"
+conditionImmunities:
+  - "prone"
+  - "grappled"
+  - "restrained"
+senses: { tremorsense: 60, darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Slab-Gripped"
+    text: "The vaulthulk clings to the slab's underside with mineral holdfasts and ignores the inverted pull. It cannot be moved against its will, knocked prone, or made to lose its grip, and it makes Strength checks and saving throws to resist being moved with advantage. A vaulthulk that chooses to release its grip falls away from the slab into the long fall, as any creature would."
+  - name: "Mineral Holdfasts"
+    text: "Over years a vaulthulk's holdfasts fuse to the rock. While clamped, its speed is effectively 0 — it must spend a full round unclamping before it can use its climb speed — but it cannot be dislodged by any force short of breaking the stone it grips."
+  - name: "Living Refuge"
+    text: "The still, warm pocket beneath a clamped vaulthulk is a haven from the underside's heat-glare and tornadoes. Creatures of Small size or smaller sheltering directly beneath it have advantage on saving throws against exhaustion and extreme heat. The vaulthulk takes no notice of them."
+actions:
+  - name: "Multiattack"
+    text: "The vaulthulk makes two attacks: one with its Slam and one with its Rasp-Maw."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 15 ft., one target. *Hit:* 19 (3d8 + 6) bludgeoning damage. If the target is a creature, it must succeed on a DC 18 Strength saving throw or be pushed 10 feet and knocked from its footing."
+  - name: "Rasp-Maw"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 6) slashing damage as the grinding crust-plate scrapes the target the way it scrapes the rock."
+  - name: "Deadweight Drop (Recharge 5–6)"
+    text: "The vaulthulk releases part of its grip and lets a mass of its bulk swing down onto everything below it before re-clamping. Each creature in a 15-foot-radius area beneath it makes a DC 18 Dexterity saving throw, taking 33 (6d10) bludgeoning damage on a failure or half as much on a success. A creature that fails is also knocked from its footing (pushed 10 feet toward the open drop and knocked prone)."

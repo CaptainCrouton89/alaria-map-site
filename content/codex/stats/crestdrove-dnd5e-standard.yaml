@@ -1,0 +1,36 @@
+id: crestdrove-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Crestdrove"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 153
+  hitDice: "18d10 + 54"
+  speed: { walk: 50, climb: 40 }
+abilities: { str: 18, dex: 17, con: 16, int: 5, wis: 14, cha: 8 }
+saves: { dex: 7, con: 7, wis: 6 }
+skills: { perception: 6, stealth: 7, athletics: 8 }
+senses: { passivePerception: 16 }
+languages: ["—"]
+cr: 11
+traits:
+  - name: "Pack Tactics"
+    text: "The crestdrove has advantage on an attack roll against a creature if at least one of the crestdrove's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Sure-Footed"
+    text: "The crestdrove ignores difficult terrain made of rock or loose scree, can't be knocked prone while it is climbing, and provokes no opportunity attacks when it moves along a cliff or ledge."
+  - name: "Thin-Air Hunter"
+    text: "The crestdrove has advantage on saving throws against exhaustion and is unaffected by the rigors of high altitude."
+actions:
+  - name: "Multiattack"
+    text: "The crestdrove makes three attacks: one with its bite and two with its claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage."
+  - name: "Driving Rush (Recharge 5–6)"
+    text: "The crestdrove moves up to its speed without provoking opportunity attacks. Each Large or smaller creature it passes within 5 feet of must succeed on a DC 16 Strength saving throw or be driven 10 feet in a direction the crestdrove chooses. A creature driven over a ledge or edge falls."
+bonusActions:
+  - name: "Nimble Retreat"
+    text: "The crestdrove takes the Disengage action."

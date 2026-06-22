@@ -1,0 +1,34 @@
+id: charnjamb-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Charnjamb"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "6d8 + 18"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 16, dex: 12, con: 16, int: 3, wis: 12, cha: 6 }
+saves: { con: 5 }
+skills: { perception: 3, athletics: 5 }
+damageResistances:
+  - "fire"
+senses: { darkvision: 60, tremorsense: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Braced in the Seam"
+    text: "While the Charnjamb is wedged in a crack, seam, or other space that limits attackers to its front, its AC becomes 18 and it has advantage on saving throws against being moved, knocked prone, or pried from its position."
+  - name: "Iron Gut"
+    text: "The Charnjamb can eat charred, rotten, tainted, or poisoned flesh with no ill effect, and pinpoints a fresh carcass by scent within 1 mile. It is the cleaner of carrion that would sicken the things it drives off."
+  - name: "Wrong-Way Footing"
+    text: "Inverted gravity does not trouble it. The Charnjamb clings and fights as well on the underside of the slab as on level ground, and is never considered to be climbing for the purpose of its movement."
+actions:
+  - name: "Multiattack"
+    text: "The Charnjamb makes two Mandible attacks."
+  - name: "Mandible"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) slashing damage. Against a creature inside the seam the Charnjamb holds, the attack deals an extra 3 (1d6) slashing damage as it shears in the cramped space."
+reactions:
+  - name: "Seam Guard"
+    text: "When a creature the Charnjamb can see enters or leaves the seam it holds, the Charnjamb makes one Mandible attack against that creature."

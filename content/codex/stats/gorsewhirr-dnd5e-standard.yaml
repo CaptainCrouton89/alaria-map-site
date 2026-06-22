@@ -1,0 +1,27 @@
+id: gorsewhirr-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Gorsewhirr"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 33
+  hitDice: "6d8 + 6"
+  speed: { walk: 40, fly: 20 }
+abilities: { str: 11, dex: 15, con: 12, int: 3, wis: 13, cha: 7 }
+skills: { perception: 3, stealth: 4 }
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Cryptic Stillness"
+    text: "While the gorsewhirr holds motionless in grass or scrub it has advantage on Dexterity (Stealth) checks made to hide, and a creature relying on sight has disadvantage on the Wisdom (Perception) check to notice it until it flushes."
+  - name: "Keen Sight and Hearing"
+    text: "The gorsewhirr has advantage on Wisdom (Perception) checks that rely on sight or hearing."
+actions:
+  - name: "Raking Kick"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) slashing damage."
+reactions:
+  - name: "Explosive Flush"
+    text: "When a creature the gorsewhirr can see moves within 10 feet of it, or when it takes damage, the gorsewhirr (and any covey-mates that can also react) bursts upward in a clattering whirr. It moves up to its fly speed without provoking opportunity attacks, and each other creature within 10 feet of its starting space must succeed on a DC 11 Wisdom saving throw or be unable to take reactions until the end of its current turn, startled by the eruption of wings. A mount in that area must instead succeed on a DC 11 Wisdom saving throw or bolt; its rider must succeed on a DC 11 Dexterity saving throw or be thrown prone."

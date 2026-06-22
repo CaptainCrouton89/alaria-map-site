@@ -1,0 +1,33 @@
+id: thrallcyst-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Thrallcyst"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 85
+  hitDice: "13d8 + 26"
+  speed: { walk: 30, climb: 30, burrow: 5 }
+abilities: { str: 10, dex: 16, con: 14, int: 11, wis: 15, cha: 13 }
+saves: { con: 5, wis: 5 }
+skills: { perception: 5, stealth: 6 }
+conditionImmunities:
+  - "charmed"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["understands Undercommon but can't speak"]
+cr: 6
+traits:
+  - name: "Cyst-Rider"
+    text: "While a thrallcyst is implanted in a host (see Implant), it lies hidden within the host's body. Attacks and effects that target the pair strike the host, not the cyst; the thrallcyst can be reached only by cutting it out (a successful DC 15 Wisdom (Medicine) check over 1 minute, dealing 11 (2d10) damage to the host) or by killing the host. While implanted, the thrallcyst is the source of the host's Steered condition."
+  - name: "Heat-Seeking Compulsion"
+    text: "A thrallcyst is drawn to warmth and light and steers everything it rides toward the nearest hot seam. It has advantage on Wisdom (Perception) checks to locate a vented seam or open flame within 300 feet."
+actions:
+  - name: "Multiattack"
+    text: "The thrallcyst makes two Rake attacks, or one Rake and uses Goad."
+  - name: "Rake"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage."
+  - name: "Goad (Recharge 4–6)"
+    text: "The thrallcyst floods a creature it can see within 30 feet with a false, settled certainty that safety lies toward the nearest source of heat. The target must succeed on a DC 13 Wisdom saving throw or, on its next turn, be compelled to move as directly as it can toward the nearest hot seam or flame and can take no reactions. A creature that fails by 5 or more repeats this compulsion on each of its turns until it succeeds on the save (made at the end of each of its turns)."
+  - name: "Implant (Recharge 6)"
+    text: "Against a creature that is grappled, restrained, incapacitated, or willing within 5 feet, the thrallcyst drives a larva against the base of its nervous system. The target makes a DC 13 Constitution saving throw. On a failure, a thrallcyst is implanted (see Cyst-Rider) and the host gains the Steered condition: while Steered, the host acts normally except that it treats the direction of the nearest hot seam as the direction of safety, and the GM directs its movement toward that seam. The condition lasts until the cyst is cut out or the host dies."

@@ -1,0 +1,27 @@
+id: creature-blightauger-dnd5e
+system: dnd5e
+variant: standard
+label: "Blightauger"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 124
+  hitDice: "13d12 + 39"
+  speed: { walk: 10, burrow: 20 }
+abilities: { str: 18, dex: 13, con: 17, int: 3, wis: 12, cha: 5 }
+saves: { con: 6 }
+skills: { perception: 4, stealth: 4 }
+senses: { blindsight: 10, darkvision: 30, tremorsense: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Buried Ambusher"
+    text: "While buried in the hardpan with only the ground above it, the auger can take the Hide action even while observed, and it has advantage on Dexterity (Stealth) checks made to stay unnoticed under the crust. If it surprises a creature, it has advantage on the first attack roll it makes against that creature on its turn."
+actions:
+  - name: "Multiattack"
+    text: "The auger makes two Boring-Head attacks. If it is anchored to a creature, it can replace one Boring-Head attack with Drain."
+  - name: "Boring-Head"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage. If the target is Huge or smaller, it is grappled (escape DC 15), and the auger anchors to it: while anchored the auger moves with the target, has no separate space to attack, and can use Drain against it. The auger can be anchored to only one creature at a time."
+  - name: "Drain"
+    text: "The auger draws on a creature it is anchored to. No attack roll. The creature takes 22 (5d8) necrotic damage, and its hit point maximum is reduced by an amount equal to the damage taken. The creature dies if this reduces its hit point maximum to 0. Otherwise the reduction lasts until the creature finishes a long rest after the auger is removed, or until it is ended by *greater restoration* or comparable magic."

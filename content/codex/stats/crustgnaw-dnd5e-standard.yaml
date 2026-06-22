@@ -1,0 +1,24 @@
+id: crustgnaw-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Crustgnaw"
+subtitle: "Tiny beast, unaligned"
+defense:
+  ac: 13
+  acSource: "mineral carapace"
+  hp: 13
+  hitDice: "3d6 + 3"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 8, dex: 14, con: 12, int: 2, wis: 11, cha: 4 }
+skills: { stealth: 4 }
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Underside Cling"
+    text: "The crustgnaw moves across walls, ceilings, and the inverted reaches of the slab's underside as easily as level ground, ignoring the uneven pull and needing no check to keep its grip."
+  - name: "Crust-Grazer"
+    text: "The crustgnaw can rasp away the mineral crust it feeds on, clearing a 5-foot track of bare stone in a minute. It takes no notice of anything that is not crust, food, or the thing about to eat it."
+actions:
+  - name: "Rasp"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) slashing damage."

@@ -1,0 +1,33 @@
+id: creature-saltharrier-dnd5e
+system: dnd5e
+variant: standard
+label: "Saltharrier"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 75
+  hitDice: "10d10 + 20"
+  speed: { walk: 50 }
+abilities: { str: 15, dex: 17, con: 14, int: 5, wis: 13, cha: 8 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Pack Tactics"
+    text: "The saltharrier has advantage on an attack roll against a creature if at least one of the saltharrier's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Run to Ground"
+    text: "The saltharrier has advantage on attack rolls against any creature that is prone or restrained, including prey that has foundered in the salt-crust."
+  - name: "Sure-Crusted"
+    text: "The saltharrier ignores the brittle salt-crust of the Wastes as difficult terrain and does not break through it where heavier creatures founder. It moves across crust that swallows its prey without slowing or leaving a track."
+actions:
+  - name: "Multiattack"
+    text: "The saltharrier makes two attacks: one with its bite and one with its claw."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 14 (2d10 + 3) piercing damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage."
+  - name: "Pounce"
+    text: "The saltharrier moves up to its speed toward a creature it can see. If it moves at least 20 feet straight toward the target and ends within reach, it makes one bite attack against it. On a hit, the target must succeed on a DC 14 Strength saving throw or be knocked prone, and the saltharrier can make one claw attack against it as a bonus action."

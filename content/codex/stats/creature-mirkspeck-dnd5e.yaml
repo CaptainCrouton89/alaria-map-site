@@ -1,0 +1,33 @@
+id: creature-mirkspeck-dnd5e
+system: dnd5e
+variant: standard
+label: "Swarm of Mirkspecks"
+subtitle: "Medium swarm of Tiny monstrosities (malstaric), unaligned"
+defense:
+  ac: 12
+  hp: 22
+  hitDice: "5d8"
+  speed: { walk: 10, fly: 20, hover: true }
+abilities: { str: 4, dex: 14, con: 10, int: 2, wis: 8, cha: 4 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, passivePerception: 9 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny creature. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Bloom-Grazers"
+    text: "Mirkspecks graze the false shade a hushbloom casts and do the bloom no harm. They are the bottom of their food web — forage for wanspits and gloamharrows alike — and scatter from anything larger that does not already smell of the shade."
+actions:
+  - name: "Chillbite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 7 (2d6) cold damage, or 3 (1d6) cold damage if the swarm has half its hit points or fewer."

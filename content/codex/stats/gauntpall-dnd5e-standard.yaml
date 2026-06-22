@@ -1,0 +1,34 @@
+id: gauntpall-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Gauntpall"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 72
+  hitDice: "11d8 + 22"
+  speed: { walk: 40, fly: 40 }
+abilities: { str: 16, dex: 14, con: 14, int: 4, wis: 13, cha: 7 }
+saves: { con: 4 }
+skills: { perception: 3, athletics: 5 }
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Pack Tactics"
+    text: "The gauntpall has advantage on an attack roll against a creature if at least one of the gauntpall's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Keen Smell"
+    text: "The gauntpall has advantage on Wisdom (Perception) checks that rely on smell — it reads a fresh kill on the wind from across a valley."
+  - name: "Guard the Carcass"
+    text: "Opportunity attacks the gauntpall makes against a creature dragging off a downed creature or carcass within 5 feet of it have advantage. While the gauntpall holds a carcass or a grappled creature, it has advantage on saving throws and ability checks made to avoid being moved against its will."
+actions:
+  - name: "Multiattack"
+    text: "The gauntpall makes two attacks: one with its beak and one with its talons."
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) piercing damage."
+  - name: "Talons"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) slashing damage, and the target is grappled (escape DC 13)."
+reactions:
+  - name: "Mobbing"
+    text: "When a creature the gauntpall can see hits another gauntpall within 10 feet of it, the gauntpall can move up to half its speed toward that creature."

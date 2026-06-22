@@ -1,0 +1,34 @@
+id: creature-bonegorge-dnd5e
+system: dnd5e
+variant: standard
+label: "Bonegorge"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "6d10 + 12"
+  speed: { walk: 40 }
+abilities: { str: 16, dex: 13, con: 15, int: 4, wis: 12, cha: 7 }
+saves: { con: 4 }
+skills: { perception: 3 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Pack Tactics"
+    text: "The bonegorge has advantage on an attack roll against a creature if at least one of the bonegorge's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Carrion Sense"
+    text: "The bonegorge can pinpoint, by scent and the tremor of scavenging, the site of any large carcass within 5 miles. A muster of them over a kill is the most reliable death-sign in the Wastes."
+  - name: "Bone-Cracker"
+    text: "The bonegorge's bite deals double damage to objects and to a creature's remains, and it has advantage on Strength checks made to drag or break apart a carcass."
+actions:
+  - name: "Multiattack"
+    text: "The bonegorge makes two attacks: one with its bite and one with its raking claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage."
+  - name: "Raking Claws"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) slashing damage."
+reactions:
+  - name: "Hold the Line"
+    text: "When a creature the bonegorge can see moves into a space within 5 feet of it to reach a carcass or ally behind it, the bonegorge makes one bite attack against that creature."

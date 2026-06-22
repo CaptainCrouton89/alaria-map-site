@@ -1,0 +1,37 @@
+id: grimtor-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Grimtor"
+subtitle: "Huge monstrosity, unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor, rock-crusted hide"
+  hp: 270
+  hitDice: "20d12 + 140"
+  speed: { walk: 20, climb: 40 }
+abilities: { str: 26, dex: 9, con: 24, int: 4, wis: 16, cha: 10 }
+saves: { str: 13, con: 12, wis: 8 }
+skills: { perception: 8, stealth: 4 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+senses: { tremorsense: 60, blindsight: 30, passivePerception: 18 }
+languages: ["—"]
+cr: 16
+traits:
+  - name: "False Appearance"
+    text: "While the grimtor remains motionless, it is indistinguishable from a rock buttress or a cliff outcrop."
+  - name: "Siege Monster"
+    text: "The grimtor deals double damage to objects and structures — it can wrench down an adit mouth, a bridge, or a worked-stone gallery."
+  - name: "Mountain's Patience"
+    text: "The grimtor can remain motionless for years at a stretch, taking no harm from hunger or weather. It has advantage on the first attack roll it makes against a creature that has not yet acted in combat."
+  - name: "Living, Not Stone"
+    text: "The grimtor is living flesh beneath a stone-crusted hide, not animate rock. Magic that petrifies, that turns or commands earth elementals, or that binds or banishes elemental stone has no effect on it; it must be killed like any beast."
+actions:
+  - name: "Multiattack"
+    text: "The grimtor makes three attacks: one with its maw and two with its seizing limbs."
+  - name: "Maw"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 15 ft., one target. *Hit:* 30 (4d10 + 8) piercing damage. If the target is Medium or smaller, it is grappled (escape DC 21) and pinned against the rock (restrained while grappled this way). The grimtor can hold prey alive in its maw for a long while."
+  - name: "Seizing Limb"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 15 ft., one target. *Hit:* 21 (3d8 + 8) bludgeoning damage, and the target is grappled (escape DC 21)."
+  - name: "Rockfall (Recharge 5–6)"
+    text: "The grimtor wrenches the cliff loose in a 30-foot radius centered on a point it can see within 60 feet. Each creature in the area must make a DC 20 Dexterity saving throw, taking 33 (6d10) bludgeoning damage and being knocked prone on a failed save, or half as much damage and no prone on a success. The grimtor can also bring down worked stone caught in the area (see Siege Monster)."

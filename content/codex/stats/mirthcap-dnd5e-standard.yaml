@@ -1,0 +1,42 @@
+id: mirthcap-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mirthcap"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 12
+  hp: 97
+  hitDice: "13d8 + 39"
+  speed: { walk: 0 }
+abilities: { str: 12, dex: 8, con: 16, int: 2, wis: 14, cha: 6 }
+saves: { con: 6, wis: 5 }
+skills: { perception: 5 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Rooted"
+    text: "The mirthcap can't move. It is encountered as a single fruiting node of a fungal mat that fills the grave-meadow; destroying a node does not kill the mat in the soil, which fruits again within a season."
+  - name: "Too-Rich Pasture"
+    text: "The grass within 30 feet of the node is the lushest, greenest, most nutritious on the plain, drawn up out of the buried dead by the fungus, and grazing animals favor it over ordinary grass and crop their way in. A creature that eats the grass, or that ends its turn within 10 feet of the node, is exposed to the mirthcap's spores even if Laughing Spores has not recharged: it must succeed on a DC 14 Constitution saving throw or be poisoned until the start of its next turn."
+  - name: "Sightless Mat"
+    text: "The mirthcap is blind beyond its blindsight, sensing the world through the spores it sheds. It can't be blinded."
+actions:
+  - name: "Laughing Spores (Recharge 5–6)"
+    text: "The node fruits a 20-foot-radius burst of spores centered on itself. Each creature in the area must make a DC 14 Constitution saving throw, taking 14 (4d6) poison damage on a failed save, or half as much on a success. On a failure, the creature is gripped by helpless convulsive laughter: it is incapacitated for 1 minute and its speed is 0, so it can't flee. It repeats the saving throw at the end of each of its turns, ending the effect on a success."
+  - name: "Frond Lash"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 10 ft., one target. *Hit:* 6 (1d8 + 1) bludgeoning damage plus 3 (1d6) poison damage as fruiting bodies burst against the wound."

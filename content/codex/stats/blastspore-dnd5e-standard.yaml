@@ -1,0 +1,37 @@
+id: blastspore-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Blastspore"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 13
+  acSource: "hardened rind"
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 0 }
+abilities: { str: 14, dex: 8, con: 16, int: 1, wis: 11, cha: 3 }
+saves: { con: 6 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+  - "prone"
+senses: { tremorsense: 60, passivePerception: 10 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Rooted"
+    text: "The blastspore cannot move. It is rooted into the seam-rock and automatically fails Strength and Dexterity saving throws against effects that would move it, but cannot be knocked prone."
+  - name: "Seam-Pressure"
+    text: "The fungus draws the pressure for its pods from the heat of the seam it roots in. A blastspore prized loose from a hot seam loses the use of Spore Pod after one minute, retaining only its Spore Spit and Frond Lash."
+  - name: "Spore Haze"
+    text: "A creature that starts its turn within 10 feet of the blastspore must succeed on a DC 14 Constitution saving throw or take 4 (1d8) poison damage and be poisoned until the start of its next turn."
+actions:
+  - name: "Spore Spit"
+    text: "*Ranged Weapon Attack:* +6 to hit, range 30/120 ft., one target. *Hit:* 12 (2d8 + 3) poison damage, and the target coughs: it can speak only haltingly until the start of its next turn."
+  - name: "Frond Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 9 (2d6 + 2) bludgeoning damage."
+  - name: "Spore Pod (Recharge 5–6)"
+    text: "The blastspore lobs a pressurized pod at a point it can sense within 60 feet, bursting into a 10-foot-radius cloud. Each creature in the area makes a DC 14 Dexterity saving throw, taking 22 (5d8) poison damage on a failure or half as much on a success. A creature that fails is also poisoned for 1 minute (repeat the save at the end of each of its turns to end it). The area is lightly obscured by drifting spores until a wind disperses it or the rock is burned clear."
