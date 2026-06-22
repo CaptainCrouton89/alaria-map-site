@@ -27,7 +27,7 @@ This is the thing that sets it apart from the Wildwood's stagtick, which a carel
 
 *The game that rides too deep.* An Elder Wilds hunter finds every animal he takes this season carrying latchspurs, and carrying them on game that has wandered far deeper into the wood than it ever should, as if something is herding the big animals down a few narrow trails where the parasites lie thickest. The latchspurs are only the symptom he can see. What is moving the game is the question worth following, and it leads upslope toward whatever is opening and closing the paths of the deep wood.
 
-*The festering team.* A caravan that cut through the Elder Wilds margin comes out with its draft-beasts boarded, the barbed spurs worked deep and the wounds going hot, and the animals failing not from blood loss but from the festering. Pulling the spurs is grim, slow work, each one barbed to tear coming out, and leaving them means losing the team a mile from anywhere, and the eggs already under the hide mean the job is not done when the visible parasites are gone.
+*The festering team.* A caravan that cut through the Elder Wilds margin comes out with its draft-beasts boarded, the barbed spurs worked deep and the wounds going hot, and the animals failing from the festering wounds around the spurs. Pulling the spurs is grim, slow work, each one barbed to tear coming out, and leaving them means losing the team a mile from anywhere, and the eggs already under the hide mean the job is not done when the visible parasites are gone.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

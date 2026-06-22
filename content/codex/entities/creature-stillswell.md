@@ -19,7 +19,7 @@ A stillswell is a Gargantuan grass-leviathan of the Gilded Plains whose hidden t
 
 ### How it moves
 
-A stillswell is a grass-leviathan, a long-bodied beast as wide as a barn and longer than a barge, and its back is not skin but turf — living grass, lichen, and packed soil grown over the hide until the animal is a piece of the plain that happens to move. It does not walk the open ground if it can help it. It swims the grass. Lying just under the surface of the deep sward it slides forward at a slow steady push, breaking nothing, throwing up no spray of birds, and the only sign it leaves is a long swell crossing the field — a low rolling wave moving through the grass against the wind, with a faint shudder in the ground beneath it. Drovers call that swell the one thing that moves the grass when there is no wind, and a man who sees it crossing toward his herd has time, if he is quick, to move the herd and not much else.
+A stillswell is a grass-leviathan, a long-bodied beast as wide as a barn and longer than a barge, with a back of turf — living grass, lichen, and packed soil grown over the hide until the animal is a piece of the plain that happens to move. It does not walk the open ground if it can help it. It swims the grass. Lying just under the surface of the deep sward it slides forward at a slow steady push, breaking nothing, throwing up no spray of birds, and the only sign it leaves is a long swell crossing the field — a low rolling wave moving through the grass against the wind, with a faint shudder in the ground beneath it. Drovers call that swell the one thing that moves the grass when there is no wind, and a man who sees it crossing toward his herd has time, if he is quick, to move the herd and not much else.
 
 ### How it hunts
 
@@ -27,7 +27,7 @@ The stillswell is blind to the way the plain looks and deaf to nothing that touc
 
 ### Why the migration bends
 
-This is what makes the stillswell a fact of the map and not just a monster. A single one of them holds a stretch of country no herd will enter, and the great grazing migration of the Gilded Plains — and the drovers and the trade that move with it — bends its whole route around that ground year on year. When a stillswell shifts its territory, a grazing-range a settlement has counted on can close in a season, or a trade track that ran straight for a generation can be forced into a long detour through worse country. The herding folk of Kugotori, north of the worst of it, measure their grazing not by the grass but by where the swell has been seen, and a year the stillswell ranges wide is a hungry year for their stock. The plain is rich. The stillswell decides how much of it anyone may use.
+This is what makes the stillswell a fact of the map and not just a monster. A single one of them holds a stretch of country no herd will enter, and the great grazing migration of the Gilded Plains — and the drovers and the trade that move with it — bends its whole route around that ground year on year. When a stillswell shifts its territory, a grazing-range a settlement has counted on can close in a season, or a trade track that ran straight for a generation can be forced into a long detour through worse country. The herding folk of Kugotori, north of the worst of it, set their grazing by sightings of the swell, and a year the stillswell ranges wide is a hungry year for their stock. The plain is rich. The stillswell decides how much of it anyone may use.
 
 ### Not the grass-thatch ambusher
 

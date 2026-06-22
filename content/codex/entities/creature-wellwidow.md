@@ -35,7 +35,7 @@ This is not the cisternback's trick, and the two should not be confused by anyon
 
 *The sphinx's silence.* The sphinx that guards Benshu's Promise sets a rite of approach and exacts its toll, and it has guarded the oasis for an age, and it has never once mentioned the thing in the water below its feet — whether because the rite predates the wellwidow, or because a guardian of the only mercy in a waste has made a quiet peace with what the mercy costs, is a question worth the asking and dangerous to ask.
 
-*Poison the well.* A desert lord at war with the trade that crosses his waste has learned what lives under Benshu's Promise and means not to kill it but to feed it — to drive his rival's caravans onto the route and let the only water do the killing, deniably, for as long as the spring stays sweet. Breaking that arrangement means either ending the wellwidow, which reopens the waste to him by other means, or exposing a scheme that several powerful people would rather keep buried with the bodies in the silt.
+*Poison the well.* A desert lord at war with the trade that crosses his waste has learned what lives under Benshu's Promise and means to feed it — to drive his rival's caravans onto the route and let the only water do the killing, deniably, for as long as the spring stays sweet. Breaking that arrangement means either ending the wellwidow, which reopens the waste to him by other means, or exposing a scheme that several powerful people would rather keep buried with the bodies in the silt.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

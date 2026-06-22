@@ -28,7 +28,7 @@ It does not do the filing alone. Vellum makes its own clerks — small construct
 
 The register is not a memory. It is an instrument. To be enrolled is to be counted in a grid-square's accounting, and the labyrinth's whole brutal arithmetic of the death-grid is reconciled against Vellum's books — who is owed to a square, who has been spared, what a settlement's braziers have bought. When a town burns a body alive in a sacrificial brazier to spare its square the monthly death, the credit lands somewhere, and the somewhere is the register. Vellum does not choose who dies. The grid kills; Vellum only keeps the count true. But the count is the thing every magistrate, brazier-warden, and tithe-broker in that stretch of the maze has to bargain against, because a square's mercy is administered through its books, and Vellum holds the books.
 
-That makes the register more than a hazard. It is a map of an entire population rendered down to true names and standing — the single most complete account of who a great many people actually are. Vellum guards it the way a thing guards its own organ, because the register is not in the casing so much as the casing is wrapped around the register.
+That makes the register more than a hazard. It is a map of an entire population rendered down to true names and standing — the single most complete account of who a great many people actually are. Vellum guards it the way a thing guards its own organ, because the casing is wrapped around the register like flesh around an organ.
 
 ### What it is not
 
@@ -50,7 +50,7 @@ Killing Vellum scatters the register inert — the entries go quiet, the leashle
 
 *The square that fell off the books.* A grieving family pays a delving crew to strike a doomed relative's entry from Vellum's register so The Distraint will stop hunting them — and it works, and then the next grid-death takes the relative anyway, because de-enrolled means unprotected, and no one warned the family that the cage was also the roof. The crew is hired back to put the name *into* the books again before the next monthly culling, which means getting close enough to Vellum to enroll on purpose.
 
-*The intact ledger.* A tithe-syndicate has located Vellum and does not want it dead so much as quiet and portable. They mean to disable it and carry the casing out of the maze whole, every true name and standing intact, to run the square's mercy as a private concession. A rival faction hires the party to make sure the register is shattered, not lifted — and the two contracts collide over the same body, with a town's entire accounting in the balance.
+*The intact ledger.* A tithe-syndicate has located Vellum and wants it quiet and portable. They mean to disable it and carry the casing out of the maze whole, every true name and standing intact, to run the square's mercy as a private concession. A rival faction hires the party to make sure the register is shattered, not lifted — and the two contracts collide over the same body, with a town's entire accounting in the balance.
 
 *The miscount.* Names are vanishing from Vellum's rolls faster than deaths can explain, the count drifting wrong, and the brazier-wardens are crediting sacrifices against squares that no longer reconcile — so people are burning and the grid is killing anyway. Something is eating the register from inside. Following the blots down through the archive means meeting whatever has been at the rolls, and learning whether Vellum can be made to recount before a season's worth of misfiled mercy gets a quarter of the settlement killed.
 

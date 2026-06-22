@@ -39,7 +39,7 @@ This is the lever. A party that can get a falsely branded person into the Mercy-
 
 The sanctdoom is the anchor of its ground. Kill it, and the sanctuary it kept does not become kinder. It fails. The barred flood back across the line, old wards collapse in the span of a minute, and every creature that was kept out by the sentinel's doom learns that the holy place is suddenly only a room with frightened people in it. In a clean tale this would be liberation. In play it is a hard choice: leave the sentinel standing and let wrongful excommunication continue, or break it and watch the shelter it held open to everything it held at bay.
 
-A wiser victory is narrower. Cleanse the stigma. Re-consecrate the threshold. Force the precinct to honor its Mercy-Cell, if the old clause can still be found in the liturgy. The sanctdoom will accept a lawful re-sanctification, not because it has changed its mind, but because the line has been redrawn and it is a creature of the line.
+A wiser victory is narrower. Cleanse the stigma. Re-consecrate the threshold. Force the precinct to honor its Mercy-Cell, if the old clause can still be found in the liturgy. The sanctdoom will accept a lawful re-sanctification because the line has been redrawn and it is a creature of the line.
 
 ### Hooks
 

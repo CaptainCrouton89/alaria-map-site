@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A Fordreeve is an office that woke up. The Malstaric Rivers run gray through the shadow-realm and they can take a shade off its feet, sweep it down the channel and out into the deep current where it disperses, gone the way a struck name is gone. So the dead do not cross such a river anywhere they like. They cross at the fords, the shallow logged places where a toll is taken and a passage is granted, and every shade that has ever paid at one of those crossings has left its name on the water. Leave enough names in one place for long enough and the place starts to keep its own books. A Fordreeve is what a ford becomes when the ledger of it grows heavy enough to think: not a being, not a shade, but a crossing that has accreted into a warden and now collects what it is owed.
+A Fordreeve is an office that woke up. The Malstaric Rivers run gray through the shadow-realm and they can take a shade off its feet, sweep it down the channel and out into the deep current where it disperses, gone the way a struck name is gone. So the dead do not cross such a river anywhere they like. They cross at the fords, the shallow logged places where a toll is taken and a passage is granted, and every shade that has ever paid at one of those crossings has left its name on the water. Leave enough names in one place for long enough and the place starts to keep its own books. A Fordreeve is what a ford becomes when the ledger of it grows heavy enough to think: a crossing that has accreted into a warden and now collects what it is owed.
 
 ### The toll
 

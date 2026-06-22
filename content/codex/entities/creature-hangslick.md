@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A Hangslick is an ooze that eats the rock a sky-ship hangs from, and it does its eating upside down. It is made of the same buoyant stuff it feeds on — sky-stone, the iridescent matter of the slab's lower crust that pulls toward the underside instead of falling away from it — and so a Hangslick has the gravity of the thing it eats. It drips upward. A skin of it clings to the underbelly and weeps not down toward the long drop but up against the rock, gathering in the seams and pockets of the lower crust, and where it gathers it dissolves the stone, slow and patient and without any interest at all in the ships moored a few feet below the rock it is quietly eating out from under their anchors.
+A Hangslick is an ooze that eats the rock a sky-ship hangs from, and it does its eating upside down. It is made of the same buoyant stuff it feeds on — sky-stone, the iridescent matter of the slab's lower crust that pulls toward the underside instead of falling away from it — and so a Hangslick has the gravity of the thing it eats. It drips upward. A skin of it clings to the underbelly and weeps upward against the rock, gathering in the seams and pockets of the lower crust, and where it gathers it dissolves the stone, slow and patient and without any interest at all in the ships moored a few feet below the rock it is quietly eating out from under their anchors.
 
 ### What it eats
 

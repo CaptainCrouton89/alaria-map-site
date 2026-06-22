@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A faultback is an ocean titan whose passage breaks the floor of the sea. It is a vast slow thing, a ridge-backed bulk the length of a war-galley convoy, and it does not so much swim through the deep as plough the bottom of it, driving its mass along the seabed and breaking the rock where the rock is thin. Above it the water answers every break: the bottom heaves, the shoals jump where no shoal was charted, the trough opens under a keel that trusted a sounding taken yesterday. The Shattered Sea is the long record of one of these animals working a single archipelago for an age, and the maze of islands and atolls and killing shallows that has claimed countless hulls is, in the end, the wake of a thing too large and too slow for anyone to have ever seen do it.
+A faultback is an ocean titan whose passage breaks the floor of the sea. It is a vast slow thing, a ridge-backed bulk the length of a war-galley convoy, and it ploughs the bottom of the deep, driving its mass along the seabed and breaking the rock where the rock is thin. Above it the water answers every break: the bottom heaves, the shoals jump where no shoal was charted, the trough opens under a keel that trusted a sounding taken yesterday. The Shattered Sea is the long record of one of these animals working a single archipelago for an age, and the maze of islands and atolls and killing shallows that has claimed countless hulls is, in the end, the wake of a thing too large and too slow for anyone to have ever seen do it.
 
 ### Why the sea is shattered
 

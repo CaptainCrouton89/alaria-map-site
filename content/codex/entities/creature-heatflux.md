@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Heatflux is not a single beast so much as a room rule made visible: a standing updraft of banked forge-fire with two cracked hands that keep pulling the same old order back into shape. It rose around a star-core that should have gone dead with the forges, and the seam that fed that core stayed open.
+Heatflux is a room rule made visible: a standing updraft of banked forge-fire with two cracked hands that keep pulling the same old order back into shape. It rose around a star-core that should have gone dead with the forges, and the seam that fed that core stayed open.
 
 ### Why it gathers a hall instead of an enemy
 A Heatflux starts by pulling at things that still carry forge residue. Emberwicks drift toward it as if returning to a bell, Slagkilns drift into it as if the shell had finally found a wall to cook on, and any loose salvage in the chamber gets dragged into the same ring. What looks like hunger is mostly gravity, not mind: the vortex creates its own weather and then enforces it with heat. If you can keep the chamber empty for one full round, it loses interest. If you cannot, each round makes the next one easier for it to read.

@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A strayrune is a corridor-hunter that does not run its prey down so much as misplace them. It haunts the long blind galleries of Zylogmus Eternus, the stretches where the gravity tips from hall to hall and every passage looks like the last, and it kills by a single trick: it eats your memory of the way you came. A thing that can do that does not need to be faster than you. It only needs you to stop being able to leave.
+A strayrune is a corridor-hunter that misplaces its prey. It haunts the long blind galleries of Zylogmus Eternus, the stretches where the gravity tips from hall to hall and every passage looks like the last, and it kills by a single trick: it eats your memory of the way you came. A thing that can do that does not need to be faster than you. It only needs you to stop being able to leave.
 
 ### Running the halls
 

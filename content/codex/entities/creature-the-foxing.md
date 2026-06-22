@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Foxing is the binder's word for the rust-brown freckling that creeps across old paper as it ages, and folk gave the name to the swarm because the brown spots arrive first — a page blooms with them overnight, and a day later it goes to lace. The thing itself is a drifting colony of paper-mites too small to see one at a time, a low brown haze that smells of vinegar and wet leather. It does not bite the archive so much as exhale on it. Stand a records-house in its path and the shelves brown from the outside in.
+Foxing is the binder's word for the rust-brown freckling that creeps across old paper as it ages, and folk gave the name to the swarm because the brown spots arrive first — a page blooms with them overnight, and a day later it goes to lace. The thing itself is a drifting colony of paper-mites too small to see one at a time, a low brown haze that smells of vinegar and wet leather. It exhales on the archive. Stand a records-house in its path and the shelves brown from the outside in.
 
 ### The blight at range
 

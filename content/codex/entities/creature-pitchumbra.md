@@ -21,7 +21,7 @@ In the Sandreach scour-zone, where runaway glare throws shadows too deep to stay
 
 The Sandreach scour-zone is too bright in the wrong way. The raw Kunus seam under the Temple of Bryn still forces light-work past its intended size, and the black-glass foothills answer with shadows too deep for ordinary shade. Light only ever adds. Where something blocks that overfed glare, the blocked place becomes total: black with a pressure inside it.
 
-That pressure is where a pitchumbra condenses — not out of death or any curse, but out of cast shadow made thick enough to take a body and move. The first sign is a shadow-print that stays heavy after the flare has passed.
+That pressure is where a pitchumbra condenses: cast shadow made thick enough to take a body and move. The first sign is a shadow-print that stays heavy after the flare has passed.
 
 ### How it hunts
 
@@ -31,7 +31,7 @@ When it strikes, it does not cut. It slams. A forelimb like poured basalt drives
 
 ### The light that hurts it
 
-Radiance is the lever. Put it under bright Kunus-light and the body it wears begins to come apart. A seam flare can do it. So can sustained radiance carried into the lair. Light fills the substance it is made of. The pitchumbra staggers not because it fears light, but because light removes the dark that lets it have weight.
+Radiance is the lever. Put it under bright Kunus-light and the body it wears begins to come apart. A seam flare can do it. So can sustained radiance carried into the lair. Light fills the substance it is made of. The pitchumbra staggers as light removes the dark that lets it have weight.
 
 This is not a glassbleach. The glassbleach is a flatness, a lurker that lies still on the temple glass and peels up to steal the cast shadow off whatever walks past, leaving the body alive but shadowless — a thief of a shadow's edge, not a body at all. The pitchumbra steals nothing and lies flat for no one. It is heavy and corporeal, dark given mass, and where the glassbleach takes a shadow the pitchumbra is one. Nor is it a baregleam wearing the wrong color. The baregleam is the same canon read the other way — a drift of living radiance, honest light given a body, that floods a space until no shadow is left in it; the pitchumbra is the deep shade that flooding glare leaves behind, the dark the rule of light only ever adds keeps casting and cannot lift. It is no undead thing or Malstaric shade either: it was never a person, never a ghost animated by death. Kill it and the dark collapses back into ordinary shade around an inert black husk.
 

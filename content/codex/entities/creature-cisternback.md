@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The cisternback is a heavy, horned grazer of the Kunagi dunes that carries its own water in a swollen back-hump and crosses the desert in disciplined herds that fight as a wall. It is not a predator and not docile. A lone one grazing the margin will let you pass within a stone's throw, unbothered, chewing. Threaten the herd and the same animals turn as one body and present a hedge of horn that a sand wurm will break a tooth on before it gives. The desert peoples do not hunt the cisternback so much as wait on it, because where the herd goes and when it goes is the oldest clock the Kunagi basin keeps.
+The cisternback is a heavy, horned grazer of the Kunagi dunes that carries its own water in a swollen back-hump and crosses the desert in disciplined herds that fight as a wall. It is not a predator and not docile. A lone one grazing the margin will let you pass within a stone's throw, unbothered, chewing. Threaten the herd and the same animals turn as one body and present a hedge of horn that a sand wurm will break a tooth on before it gives. The desert peoples hunt the cisternback by waiting on it, because where the herd goes and when it goes is the oldest clock the Kunagi basin keeps.
 
 ### The water-hump
 

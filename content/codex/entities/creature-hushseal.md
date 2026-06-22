@@ -20,7 +20,7 @@ A hushseal is a long, soft-shelled thing that lives in record-hoards and protect
 
 ### What it seals
 
-The hushseal carries a gland of wax that hardens in seconds, and it lays that wax over anything it judges at risk: a line of text, a lock, a doorway, the gap under a door, the throat of anything that gets close. Spat across an entry, the wax sets into a blank glossy shell — the words still under there, sealed, unreadable, unrevisable. Spat across a passage it closes it like a stopper in a bottle. Bite something and the wax films its throat, so it cannot shout, cannot speak a spell, cannot call for the rest of its crew until the stuff cracks loose. In a fight the hushseal does not try to kill so much as to *quiet* — to wall the room into sealed pieces and take the noisy ones out of the conversation, sealing exits behind the living until the archive is still again.
+The hushseal carries a gland of wax that hardens in seconds, and it lays that wax over anything it judges at risk: a line of text, a lock, a doorway, the gap under a door, the throat of anything that gets close. Spat across an entry, the wax sets into a blank glossy shell — the words still under there, sealed, unreadable, unrevisable. Spat across a passage it closes it like a stopper in a bottle. Bite something and the wax films its throat, so it cannot shout, cannot speak a spell, cannot call for the rest of its crew until the stuff cracks loose. In a fight the hushseal tries to *quiet* — to wall the room into sealed pieces and take the noisy ones out of the conversation, sealing exits behind the living until the archive is still again.
 
 ### What it farms
 

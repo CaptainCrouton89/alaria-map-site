@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A Glarepace is a lean, long-legged pack-hunter of the Sandreach glare that walks its prey to death — built not to sprint but to outlast, and its hunt is the slowest killing on the flats. A pack cuts one animal from a herd and simply keeps pace with it — never closing, never quite falling back — through the worst hours of the day, while the sun and the open ground do the work. The prey runs, then trots, then staggers, then founders, and only when it is down and blown and cannot rise does the pack close. By then there is no fight left to have.
+A Glarepace is a lean, long-legged pack-hunter of the Sandreach glare that walks its prey to death — built for endurance, and its hunt is the slowest killing on the flats. A pack cuts one animal from a herd and simply keeps pace with it — never closing, never quite falling back — through the worst hours of the day, while the sun and the open ground do the work. The prey runs, then trots, then staggers, then founders, and only when it is down and blown and cannot rise does the pack close. By then there is no fight left to have.
 
 ### How it hunts
 

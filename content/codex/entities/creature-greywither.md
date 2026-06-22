@@ -19,7 +19,7 @@ A greywither is a wading beast the size of a barn whose body is a slow plague, a
 
 ### The grey wilt
 
-The wilt is a wasting. It greys the skin first, then the flesh under it, drawing a body down over weeks into something slack and ashen and finally still. It spreads by contact with the weeping hide, and on the foul vapor the beast breathes into the close fen air. It spreads, too, on anything that has fed on the beast and wandered off still carrying it. A greywither's sores never close. It leaks the sickness constantly, into the water it stands in and the mud it churns, and the channels downstream of a settled one run grey for a mile. Most of what the wilt kills, the greywither never meant to kill. It is an apex that produces a body count not by appetite but by simply existing in a place where other things have to drink.
+The wilt is a wasting. It greys the skin first, then the flesh under it, drawing a body down over weeks into something slack and ashen and finally still. It spreads by contact with the weeping hide, and on the foul vapor the beast breathes into the close fen air. It spreads, too, on anything that has fed on the beast and wandered off still carrying it. A greywither's sores never close. It leaks the sickness constantly, into the water it stands in and the mud it churns, and the channels downstream of a settled one run grey for a mile. Most of what the wilt kills, the greywither never meant to kill. It is an apex that produces a body count by simply existing in a place where other things have to drink.
 
 ### Why the fen and not the open river
 

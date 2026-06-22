@@ -25,7 +25,7 @@ The giants do not fence the Breidlheiss, because Crosswend fences it for them. T
 
 Crosswend has a true name, and the whole of dealing with it runs through that one fact. Speak the name correctly and you may cross, you may take an animal off the basin, you may stand in the open and not be flung down. The Güli teach the name to their children and to no one else willingly, because the name is the toll, and a toll given away is a toll no longer collected. Speak it wrong — a guess, a foreigner's mangling, a word bought secondhand from a giant who lied about the vowels — and the wind hears the wrongness and takes the speaker for an intruder and an insult at once. Travelers have died in the Breidlheiss on a single misplaced sound, certain to the end that they had been told the right name and never once suspecting they had been sold a wrong one.
 
-This is the worship in it. Khalweir is the ancestor-voice in the cold, the wind that answers a name spoken correctly, and Crosswend keeps that rite the way a shrine keeps a flame — not as a servant of the daemon but as the basin's own working instance of the same law. The giants who teach the name and the wind that demands it are, between them, running an older liturgy than either remembers starting.
+This is the worship in it. Khalweir is the ancestor-voice in the cold, the wind that answers a name spoken correctly, and Crosswend keeps that rite the way a shrine keeps a flame: the basin itself running the same law, with no daemon's command behind it. The giants who teach the name and the wind that demands it are, between them, running an older liturgy than either remembers starting.
 
 ### Crossing against it
 

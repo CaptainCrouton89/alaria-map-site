@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A screeveil does not hunt so much as fall on what passes beneath it. It is a broad grey glider, thin as a held breath and wide as a cart, that hangs on the standing updraft below a snow-cornice with its wings set and never a flap, the same dirty white as the slope behind it, waiting for something soft to cross the open scree. Then it tips off the air and drops. The first a traveler knows of a screeveil is the shadow and the cold and the weight.
+A screeveil hunts by falling on what passes beneath it. It is a broad grey glider, thin as a held breath and wide as a cart, that hangs on the standing updraft below a snow-cornice with its wings set and never a flap, the same dirty white as the slope behind it, waiting for something soft to cross the open scree. Then it tips off the air and drops. The first a traveler knows of a screeveil is the shadow and the cold and the weight.
 
 ### The cold patience
 
@@ -29,7 +29,7 @@ A screeveil is not a roc and not a snagwing, and the difference is the differenc
 
 *The pass that lost its screeveils.* A high Bellowing saddle that always had a screeveil or two hanging over its scree has gone empty of them, and the herders are uneasy, because the only thing that clears screeveils off a cornice is a scourgale waking — the gliders flee a pass before the storm seals it, and their absence is the high-country's oldest warning that the road is about to shut. Someone with business on the far side has a narrow window and a choice about whether to believe a sign read off the behaviour of birds.
 
-*The shadow on the trade-track.* A merchant has lost three porters on one stretch of open scree below a cornice and thinks the track is cursed; it is only a screeveil that has learned the carters keep to a schedule. The fix is not a blade but a change of habit — cross that span in the cold of dawn before the sun gives the thing its lift, in cover, in no hurry — and convincing a profit-driven house to slow its caravans for the sake of a cold-blooded bird is most of the work.
+*The shadow on the trade-track.* A merchant has lost three porters on one stretch of open scree below a cornice and thinks the track is cursed; it is only a screeveil that has learned the carters keep to a schedule. The fix is a change of habit — cross that span in the cold of dawn before the sun gives the thing its lift, in cover, in no hurry — and convincing a profit-driven house to slow its caravans for the sake of a cold-blooded bird is most of the work.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

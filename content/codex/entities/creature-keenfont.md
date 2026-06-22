@@ -19,7 +19,7 @@ A keenfont is a song that no one is singing anymore, gone thick enough to stand 
 
 ### What gathers here
 
-Most of what condenses into a keenfont is keening for the dead. And keening, in Alaria, carries names — you grieve someone by saying who they were, over and over, the way the bereaved have always done. So the font fills up not with abstract sorrow but with the true names of the mourned, thousands of them, sung and re-sung in a drift no one is conducting.
+Most of what condenses into a keenfont is keening for the dead. And keening, in Alaria, carries names — you grieve someone by saying who they were, over and over, the way the bereaved have always done. So the font fills with the true names of the mourned, thousands of them, sung and re-sung in a drift no one is conducting.
 
 That has a consequence the font never intended. A spirit persists in Celestia only while its true name is still held in some living mind; let the last mind forget it and the spirit ends, with no road left to take. The Keenfont, without trying and without knowing, keeps saying those names. Not all of them. Not forever. But while a name is still riding in the drone, the spirit it belongs to has not yet finished its forgetting — the font is holding it up by accident, one of thousands it carries the way a flooded river carries silt. It chose none of them. It curates nothing. It simply has not stopped singing, and so they have not yet ended.
 

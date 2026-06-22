@@ -21,7 +21,7 @@ It drips when something is attached to it. A miner leaning hard on seam-railing,
 
 That does not make it a cave oozing like a Seamslake. A Seamslake lives in a hairline seam where water and pressure keep it thin and low and still; the flueling lives in dry flues where the rock face itself is the hunting line. It is not a Slakeskin either, because a Slakeskin only exists long enough to drag a climber into a drop, while the flueling turns the wall itself into an ambush and does not leave anything but a slick patch where it fed.
 
-*The wrong wall.* A survey party marks every anchor and seam in a Wastes pass, then loses a man by the same wall at exactly the moment a relay team arrives with a new line. The missing man is found not where he should be, but where he was leaning when the line snapped, and the flueling has turned his route into a ladder for the next body.
+*The wrong wall.* A survey party marks every anchor and seam in a Wastes pass, then loses a man by the same wall at exactly the moment a relay team arrives with a new line. The missing man is found at the wall he was leaning on when the line snapped, and the flueling has turned his route into a ladder for the next body.
 
 *The rail keeper.* A relic caravan keeps its crew close to the stone because the wind above the wastes is rough, but that makes them perfect flueling targets. The party that wins a wager by crossing quickly comes back on the same rail and loses two guards to one drop because the ooze has already moved.
 

@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Pale Congregation is a single fungus that fills acres of the drowned wood as one connected mind, and the walking things it sends up out of the mud are not separate creatures but its fingers. Each of those — the river-folk and the orcs of Tarn call them communicants — is a drowned body the fungus has hollowed out, rebuilt, and stood back on its feet, threaded through with mycelium and crowned with soft pale fruiting bodies where the eyes and the open mouth used to be. A communicant shambles, gropes, and reaches. The thing that decides what it does is not inside its skull. It is in the ground under the whole grove, and it is thinking about every communicant at once.
+The Pale Congregation is a single fungus that fills acres of the drowned wood as one connected mind, and the walking things it sends up out of the mud are its fingers. Each of those — the river-folk and the orcs of Tarn call them communicants — is a drowned body the fungus has hollowed out, rebuilt, and stood back on its feet, threaded through with mycelium and crowned with soft pale fruiting bodies where the eyes and the open mouth used to be. A communicant shambles, gropes, and reaches. The thing that decides what it does is not inside its skull. It is in the ground under the whole grove, and it is thinking about every communicant at once.
 
 ### One mind, many bodies
 

@@ -33,7 +33,7 @@ A mercyburr comes off easily once you find it — a firm pull, a knife under the
 
 *The patient nobody can mend.* A Tarni healer at a shrine on the upper Tolkarsus has a man going grey under her hands, and her mending only ever holds for a day before he comes undone again, and she has begun to fear the water itself has turned. It has not. There is a mercyburr on him she has not thought to look for, sealed under a welt her own craft keeps closing, and the clock on him is shorter than she knows.
 
-*The reed-cutters' season.* A Glivornaxi work-party cutting cane in a new stand of the swamp has come back wrong, all of them tiring, all of them greying, and the elders are blaming the ground and talking of abandoning a stand the clan needs. The stand is thick with mercyburrs this year, and the question is not whether to abandon it but whether anyone will strip and search a dozen proud warriors in time, and who among them will sit still to be searched.
+*The reed-cutters' season.* A Glivornaxi work-party cutting cane in a new stand of the swamp has come back wrong, all of them tiring, all of them greying, and the elders are blaming the ground and talking of abandoning a stand the clan needs. The stand is thick with mercyburrs this year, and someone has to strip and search a dozen proud warriors in time, if any of them will sit still to be searched.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

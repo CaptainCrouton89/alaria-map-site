@@ -36,7 +36,7 @@ A gallery a quirelouse claims goes dark. The rolls rot, the clerks sicken and di
 
 The trouble is that Zylogmus runs on the death-grid, and a gallery's squares are spared their monthly death only while a sacrificial brazier there is fed. Burn out a blighted gallery and you cook the brazier cold and scatter the people who tended it — so cleansing the blight surrenders those squares back to the grid, and the monthly deaths resume along the path the fire took. Kill the blight and you condemn the square. Most corridors choose the blight they can wall off over the deaths they cannot, and a quirelouse gallery sits behind seals for years because no one can afford the cure.
 
-And there are those who do not want it cured at all. A registry-faction in the deep stacks farms quirelice on purpose — not to burn them, but to harvest the blight as a weapon. A clot in a rival's archive rots a century of their records to slime; a clot among their handlers does worse. To that faction the louse is not a disaster to be contained. It is the most patient siege engine in the world, and it breeds itself.
+And there are those who do not want it cured at all. A registry-faction in the deep stacks farms quirelice on purpose, keeping them alive long enough to harvest the blight as a weapon. A clot in a rival's archive rots a century of their records to slime; a clot among their handlers does worse. To that faction the louse is not a disaster to be contained. It is the most patient siege engine in the world, and it breeds itself.
 
 ### not a name-eater
 

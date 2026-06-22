@@ -35,7 +35,7 @@ When the mat gives, the lullmire's tendrils take hold and fold the catch down in
 
 *The voice that knew the name.* A grieving Dengar woman swears she heard her drowned husband calling her from the fog a month after his funeral, by name, and the priests of Maurevelious have declared it a sign and are building a shrine at the spot. What is actually at the spot is a lullmire that drank the husband and learned the shape of his voice from the drinking. If the shrine-builders keep gathering there at dusk to listen, the lullmire will have a congregation, and it will call every one of them by a name it has tasted.
 
-*The thing the fog feeds.* A naturalist in the queen's tolerated service has noticed that lullmires grow largest and weave fastest exactly where the fog sits thickest, and suspects the two are connected — that Phendexelas's mists are not just cover for the creature but somehow food for it. Proving it means going into the deepest fog with instruments and a reason, and the queen does not love being studied; she may decide the naturalist has learned a thing about her swamp that she would rather drown.
+*The thing the fog feeds.* A naturalist in the queen's tolerated service has noticed that lullmires grow largest and weave fastest exactly where the fog sits thickest, and suspects the two are connected — that Phendexelas's mists feed the creature as well as covering it. Proving it means going into the deepest fog with instruments and a reason, and the queen does not love being studied; she may decide the naturalist has learned a thing about her swamp that she would rather drown.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

@@ -23,7 +23,7 @@ A lockseam runs on nothing. It is the rare construct that holds no fragment of a
 
 ### Holding the seam
 
-What a lockseam does, it does in one place. It holds a span of ground a few strides wide and cannot be drawn off it; chase a foe to the edge of its post and it stops, steps back, and resets, because the order was to hold here, and a pursuit is not a hold. Inside that span it is very hard to pass. It feels a body coming through the gap and brings its maul down across the line, driving the trespasser back a pace and shutting the way for as long as it stands. It does not win a fight so much as refuse to lose its piece of floor, and it was built thick enough and tireless enough to outlast most things that would rather force the crossing than go around.
+What a lockseam does, it does in one place. It holds a span of ground a few strides wide and cannot be drawn off it; chase a foe to the edge of its post and it stops, steps back, and resets, because the order was to hold here, and a pursuit is not a hold. Inside that span it is very hard to pass. It feels a body coming through the gap and brings its maul down across the line, driving the trespasser back a pace and shutting the way for as long as it stands. It wins by refusing to lose its piece of floor, and it was built thick enough and tireless enough to outlast most things that would rather force the crossing than go around.
 
 ### Not a knight, not a patrol
 

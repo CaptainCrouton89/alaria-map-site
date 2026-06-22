@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The first thing a reckling does is mark you, and the marking is done from across the room before you have seen the thing at all. A row of burning strokes appears on your arm, your back, your face — short hard tally-cuts that did not break the skin so much as appear under it, glowing like a brand cooling — and from that moment a thread of your own life runs out of you and across the dark to the thing that set them. A reckling does not bite and does not close. It is a parasite that feeds at the length of a corridor, and what it draws off you, stroke by stroke, is the same life the braziers burn and the grid spends: your measure of the tithe, taxed out a little at a time by a creature that has worked out how to collect at range.
+The first thing a reckling does is mark you, and the marking is done from across the room before you have seen the thing at all. A row of burning strokes appears on your arm, your back, your face — short hard tally-cuts that appear under the skin without breaking it, glowing like a brand cooling — and from that moment a thread of your own life runs out of you and across the dark to the thing that set them. A reckling does not bite and does not close. It is a parasite that feeds at the length of a corridor, and what it draws off you, stroke by stroke, is the same life the braziers burn and the grid spends: your measure of the tithe, taxed out a little at a time by a creature that has worked out how to collect at range.
 
 ### How it feeds
 

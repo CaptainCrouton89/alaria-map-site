@@ -10,7 +10,7 @@ role: leader
 statblocks:
   - { id: rimedam-dnd5e-standard, system: dnd5e, label: "Standard", cr: 9 }
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-void", note: "its hunger is the Nilus principle of absence turned on heat — it does not freeze a thing so much as unmake the warmth in it, the way a void-pocket unmakes a flame" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-void", note: "its hunger is the Nilus principle of absence turned on heat — it unmakes the warmth in a thing, the way a void-pocket unmakes a flame" }
   - { rel: cosmology, kind: inhabits, target: "plane-astral-plane", note: "endemic to the lightless underbelly of the astral islands, where Aurus never reaches and the only warmth is what moors there" }
 review:
   aiWritten: false
@@ -20,7 +20,7 @@ Warmth is the rarest thing on the underside of the sky, and a Rimedam is the pre
 
 ### How it finds the warm
 
-A Rimedam is blind in the way a deep thing is blind, and it does not need eyes for what it hunts. It feels heat. Across a long reach of cold underside it feels the small warmths the way you would feel a fire in a dark room with your eyes shut, and it orients on the warmest and starts down the rock toward it, clinging upside down to the underside the whole way, a long pale thing folded close, unhurried, certain. It does not rush a kill. It settles over the warm hull, mantles it like a moth folded over a candle, and begins to take the heat out of it — not by breathing cold, not by freezing the air, but by simple subtraction, the warmth going out of the timbers and the lamp-oil and the blood the way a flame goes out inside a pocket of the Void, with nothing to mark the taking but the temperature falling and falling and the frost climbing the rigging from the wrong direction. A crew sealed below decks against a cold they cannot explain dies slowly and quietly, and never sees the thing that is on the hull above them drinking the last of them out through the boards.
+A Rimedam is blind in the way a deep thing is blind, and it does not need eyes for what it hunts. It feels heat. Across a long reach of cold underside it feels the small warmths the way you would feel a fire in a dark room with your eyes shut, and it orients on the warmest and starts down the rock toward it, clinging upside down to the underside the whole way, a long pale thing folded close, unhurried, certain. It does not rush a kill. It settles over the warm hull, mantles it like a moth folded over a candle, and begins to take the heat out of it by simple subtraction: the warmth goes out of the timbers and the lamp-oil and the blood the way a flame goes out inside a pocket of the Void, with nothing to mark the taking but the temperature falling and falling and the frost climbing the rigging from the wrong direction. A crew sealed below decks against a cold they cannot explain dies slowly and quietly, and never sees the thing that is on the hull above them drinking the last of them out through the boards.
 
 ### What it keeps warm
 
@@ -28,7 +28,7 @@ A Rimedam is a matriarch, and the cold it makes is in service of something it ke
 
 ### Where it nests
 
-A Rimedam follows warmth to its nest the same way it follows warmth to a kill, and the warmest fixed thing on the cold underside is not a ship — ships leave — but a working forge. A Forgestoker tends a hearth that never quite dies, banked coals warmer than the rock around them by the only margin that matters to a heat-blind hunter, and Rimedams hang in the dark above the old smithy-shelves to be near that steady warmth, brooding over the one fire on the underside that does not sail away. A foreman-construct sorting its cold floor pays no mind to the pale thing folded in the rafters; the Forgestoker reads smiths and stock, and a Rimedam is neither. So the two share the dark, the construct keeping a dead god's hearth and the matriarch warming her young at the edge of its heat, and a salvage crew that climbs down onto a forge-shelf to deal with the construct has not always counted the ceiling.
+A Rimedam follows warmth to its nest the same way it follows warmth to a kill, and the warmest fixed thing on the cold underside is a working forge. Ships leave; a forge stays. A Forgestoker tends a hearth that never quite dies, banked coals warmer than the rock around them by the only margin that matters to a heat-blind hunter, and Rimedams hang in the dark above the old smithy-shelves to be near that steady warmth, brooding over the one fire on the underside that does not sail away. A foreman-construct sorting its cold floor pays no mind to the pale thing folded in the rafters; the Forgestoker reads smiths and stock, and a Rimedam is neither. So the two share the dark, the construct keeping a dead god's hearth and the matriarch warming her young at the edge of its heat, and a salvage crew that climbs down onto a forge-shelf to deal with the construct has not always counted the ceiling.
 
 ### Why it is not a frost-haunt
 

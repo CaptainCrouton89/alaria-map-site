@@ -23,7 +23,7 @@ The gleaner eats what the deep's hunters leave. A gravewell wrings its kills int
 
 ### Reading the rise
 
-The wracksexton of the warm reefs gathers only after a kill and never before; the siltgleaner is the opposite reading, because it is always down in the deep, and what a diver fears is the moment it leaves. When the gleaners come up out of the lightless under-trench in a steady stream, something large has died below, or is dying, and in Slumber Deep the things large enough to make that fall are a gravewell feeding or worse. A salvor working the Suspended Graveyard learns to watch the gleaners the way a landsman watches birds: not for what they are, but for what their sudden rising says is in the water under him. By the time the gleaners reach his depth, whatever killed their meal may be reaching it too.
+The wracksexton of the warm reefs gathers only after a kill and never before; the siltgleaner is the opposite reading, because it is always down in the deep, and what a diver fears is the moment it leaves. When the gleaners come up out of the lightless under-trench in a steady stream, something large has died below, or is dying, and in Slumber Deep the things large enough to make that fall are a gravewell feeding or worse. A salvor working the Suspended Graveyard learns to watch the gleaners the way a landsman watches birds: their sudden rising tells him what is in the water under him. By the time the gleaners reach his depth, whatever killed their meal may be reaching it too.
 
 ### Hooks
 

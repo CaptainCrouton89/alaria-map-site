@@ -27,9 +27,9 @@ A shardroach swarm does not scatter and it does not chase. It holds. The crystal
 
 ### Hooks
 
-*The glittering gallery.* A deep-mining concern has found a shardroach warren and the assay is staggering — more raw diamond packed in its walls than the concern's whole season of digging — and they want it cleared, and they are being careful in the contract not to dwell on what cleared it. The job is not the swarm alone but the question of how to hold a chokepoint a mile underground long enough to bleed a tide of diamond-jawed vermin, and whether the diamond is worth what it will cost to stand there.
+*The glittering gallery.* A deep-mining concern has found a shardroach warren and the assay is staggering — more raw diamond packed in its walls than the concern's whole season of digging — and they want it cleared, and they are being careful in the contract not to dwell on what cleared it. The job is the whole chokepoint problem: how to hold a passage a mile underground long enough to bleed a tide of diamond-jawed vermin, and whether the diamond is worth what it will cost to stand there.
 
-*Chewed through.* A dwarven hold's sealed deep-vault has been breached from below — a clean round hole cut through stone no tool marked — and the strongroom beyond it stripped not of its gold but of a single cut diamond of great size. A shardroach swarm followed the stone to its prize and cut its way in, and it is somewhere in the deep-roads now with the hold's treasure broken up and packed into its shells, and recovering it means finding the warren before the swarm grinds the stone to grit.
+*Chewed through.* A dwarven hold's sealed deep-vault has been breached from below — a clean round hole cut through stone no tool marked — and the strongroom beyond it left its gold behind, missing only a single cut diamond of great size. A shardroach swarm followed the stone to its prize and cut its way in, and it is somewhere in the deep-roads now with the hold's treasure broken up and packed into its shells, and recovering it means finding the warren before the swarm grinds the stone to grit.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

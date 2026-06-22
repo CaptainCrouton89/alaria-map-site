@@ -7,7 +7,7 @@ tags: ["creature", "psywinds", "astral", "elemental", "legendary", "artillery"]
 weight: legendary
 atmosphere: dangerous
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-psy-magic", note: "it is not a drifter on the thought-current but a congelation of it — where worship climbs the Psywinds and finds no reserve to fall into, the undelivered prayer pools, and enough of it pooled long enough answers itself into a self-sustaining storm-mind" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-psy-magic", note: "it is a congelation on the thought-current — where worship climbs the Psywinds and finds no reserve to fall into, the undelivered prayer pools, and enough of it pooled long enough answers itself into a self-sustaining storm-mind" }
 role: artillery
 statblocks:
   - { id: the-clamor-dnd5e-standard, system: dnd5e, label: "Standard", cr: 16 }

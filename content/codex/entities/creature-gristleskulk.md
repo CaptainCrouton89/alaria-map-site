@@ -29,7 +29,7 @@ A gristleskulk is not a sicklehound. The sicklehound is a pony-sized courser tha
 
 *The pack that came early.* A column finds a gristleskulk pack already circling a stretch of grass where nothing has died yet, agitated, refusing to leave — which means the skulks know something the column does not: a kill is coming here, soon, and the only thing on the eastern plain that kills on the scale a whole pack will wait for is the one the herds refuse to cross.
 
-*The stolen evidence.* A caravan guard was killed in the night and his body is gone, and the trail of drag-marks and scattered hidefret leads not to a murderer but to a skulk pack that reached the corpse first and carried it off in pieces — and what the party needs to know about how the man actually died is now spread across a mile of grass in the bellies of a fleeing pack.
+*The stolen evidence.* A caravan guard was killed in the night and his body is gone, and the trail of drag-marks and scattered hidefret leads to the skulk pack that reached the corpse before anyone else and carried it off in pieces — and what the party needs to know about how the man actually died is now spread across a mile of grass in the bellies of a fleeing pack.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

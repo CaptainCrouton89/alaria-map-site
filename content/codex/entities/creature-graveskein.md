@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Over the Massacre Hills on a still afternoon, with the bones still lying where fifteen thousand fell, the dead get up — not in body, but as a thought. A Graveskein is the last thing a dying mind sheds, multiplied by a field of the dead and not yet gone. Every living creature pours thought into the Psywinds without stopping, and a mind in its final moment pours the hardest, a bright clot of terror and pain and one last clear image that the current is supposed to carry off and disperse. Most do disperse. Over ground thick enough with the unmourned, where the dying happened all at once and no one stayed to grieve it loose, the last-thoughts snag on each other instead and hang there, thousands of them, a low grazing cloud of other people's endings waiting for a living head to pour into.
+Over the Massacre Hills on a still afternoon, with the bones still lying where fifteen thousand fell, the dead get up as thought. A Graveskein is the last thing a dying mind sheds, multiplied by a field of the dead and not yet gone. Every living creature pours thought into the Psywinds without stopping, and a mind in its final moment pours the hardest, a bright clot of terror and pain and one last clear image that the current is supposed to carry off and disperse. Most do disperse. Over ground thick enough with the unmourned, where the dying happened all at once and no one stayed to grieve it loose, the last-thoughts snag on each other instead and hang there, thousands of them, a low grazing cloud of other people's endings waiting for a living head to pour into.
 
 ### What the cloud carries
 

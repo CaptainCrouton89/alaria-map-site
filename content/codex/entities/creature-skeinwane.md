@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A skeinwane is a predator of the Spirit Gates that does not eat a name but peels one off the dying and wears it. The Tarni keep their dead at the Gates of the Grand Tolkarsus, where the gorge stands full of cold mist and the spirits of the newly dead move through it on their way out of the world. That passage is the skeinwane's hunting ground. It has no use for the body and none for the soul. It waits at the threshold for the one moment a true name comes loose, lifts it clean off the crossing spirit, and walks away wearing the voice and the name of someone the dead's own family loved.
+A skeinwane is a predator of the Spirit Gates that peels the true name off the dying and wears it. The Tarni keep their dead at the Gates of the Grand Tolkarsus, where the gorge stands full of cold mist and the spirits of the newly dead move through it on their way out of the world. That passage is the skeinwane's hunting ground. It has no use for the body and none for the soul. It waits at the threshold for the one moment a true name comes loose, lifts it clean off the crossing spirit, and walks away wearing the voice and the name of someone the dead's own family loved.
 
 ### Reading the dying
 

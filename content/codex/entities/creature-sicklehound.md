@@ -35,7 +35,7 @@ Silwyn is mammoth country, and the Silzar walk the old migration route with thei
 
 A lion kills and is finished within the hour, and the place of it is a single trampled patch. A sicklehound kill is a smear a mile long. There is the foundering-point where the legs first failed, the dragging trail of blood and torn sod, and the carcass itself opened and abandoned half-eaten when the pack has had its fill. The whole plain feeds on what the hounds leave — the carrion birds, the smaller scavengers, the grass itself come the next rain — so a pack's territory is legible for weeks as a chain of these long wounds across the gold.
 
-To end a pack, you do not hunt the hounds. You take the matriarch. The relay is hers; the keen is hers; without her voice to set the turns the hunt comes apart, and a leaderless pack does not run prey to ground so much as squabble over what it can catch outright. A pack that loses its matriarch and raises no new one scatters to lone scavenging within a season, and the grass it held goes quiet. Herd-chiefs know this. It is why a Silzar raiding party that stumbles on a denning pack will spend everything it has to reach the one grey muzzle at the centre and ignore the rest.
+To end a pack, you do not hunt the hounds. You take the matriarch. The relay is hers; the keen is hers; without her voice to set the turns the hunt comes apart, and a leaderless pack squabbles over whatever it can catch outright. A pack that loses its matriarch and raises no new one scatters to lone scavenging within a season, and the grass it held goes quiet. Herd-chiefs know this. It is why a Silzar raiding party that stumbles on a denning pack will spend everything it has to reach the one grey muzzle at the centre and ignore the rest.
 
 ### Hooks
 

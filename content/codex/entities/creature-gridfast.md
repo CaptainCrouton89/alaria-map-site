@@ -21,7 +21,7 @@ A Gridfast is the accreted shadow of everyone ever burned at one brazier, fasten
 
 A Gridfast cannot leave its brazier, and this is the first thing to understand about fighting one, because it is also the way to never fight one at all. The creature is fastened to its stone the way heat is fastened to a coal; drag it off and it snaps back, weakening the farther it is pulled, useless past about thirty feet. So a Gridfast holds exactly one room. Walk wide of the brazier and it cannot touch you. The trouble is that braziers are not optional in Zylogmus. The grid-squares they buy out are squares full of people who will otherwise die in their sleep, and so the brazier must be lit and fed on schedule, and feeding it means coming within reach of the thing that lives in its shadow and hates the hand on the wood.
 
-Unlike the labyrinth's roaming night-shadows, it never sank and never wandered; it caught on this one brazier and carries no single dead person's strand. It is a sediment of many shadows, a thing the brazier grew the way a long-used threshold grows a stain, and what it remembers is not who it was but only what was done at this stone, over and over, to make it.
+Unlike the labyrinth's roaming night-shadows, it never sank and never wandered; it caught on this one brazier and carries no single dead person's strand. It is a sediment of many shadows, a thing the brazier grew the way a long-used threshold grows a stain, and it remembers only what was done at this stone, over and over, to make it.
 
 ### How it strikes
 

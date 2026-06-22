@@ -10,7 +10,7 @@ role: artillery
 statblocks:
   - { id: stonebellow-dnd5e, system: dnd5e, label: "Standard", cr: 5 }
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-earth", note: "not an air-thing but an earth-thing — the pressurized dead air a deep cavity holds is shaped and bound by the stone that encloses it, and a stonebellow is that pressure given a slow will, kin to the rock and not the wind" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-earth", note: "an earth-thing of pressurized dead air — the breath a deep cavity holds is shaped and bound by the stone that encloses it, and a stonebellow is that pressure given a slow will, kin to rock by enclosure and weight" }
 review:
   aiWritten: false
   action: keep

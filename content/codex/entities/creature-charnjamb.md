@@ -19,7 +19,7 @@ A Charnjamb is a low, plated carrion-eater that holds one snag-crack in the unde
 
 ### Why the underside feeds it
 
-On the surface a scavenger walks a circuit, because carrion is scattered and falls where it falls. The underside does not work that way. Carrion is scarce unless something catches it before the fall takes it, so the winning move is not to roam but to hold the places that catch. A Charnjamb that has claimed a rich seam below a hunting-shelf will never want for food; whatever the slab's big killers tear loose may slam into the crack, hang from an anchor-scar, or wedge under a lip before it drops away, charred half-cured by the lava-sky heat, and the Charnjamb shears it down and packs the seam clean. It is the underside's answer to the wastes carrion-mobs that squabble over a surface kill — not a crowd that gathers, but a single tenant that never leaves.
+On the surface a scavenger walks a circuit, because carrion is scattered and falls where it falls. The underside does not work that way. Carrion is scarce unless something catches it before the fall takes it, so the animal that survives is the one already braced in a catchpoint. A Charnjamb that has claimed a rich seam below a hunting-shelf will never want for food; whatever the slab's big killers tear loose may slam into the crack, hang from an anchor-scar, or wedge under a lip before it drops away, charred half-cured by the lava-sky heat, and the Charnjamb shears it down and packs the seam clean. It is the underside's answer to the wastes carrion-mobs that squabble over a surface kill — a fixed tenant in the crack, holding the larder before any crowd can form.
 
 ### Holding the line
 

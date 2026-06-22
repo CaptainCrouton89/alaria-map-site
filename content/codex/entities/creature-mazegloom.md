@@ -28,7 +28,7 @@ There is a colony far to the north that also rules a cave and herds the things i
 
 ### The name it finds
 
-The cruelest of its tricks runs on a true thing about the world. A name spoken anywhere ripples out through the Psywinds and finds the one it belongs to, which is why a person hears their true name no matter the distance, and the mazegloom sits in that current and listens. It does not need to learn the name a victim answers to. The current brings it. And so a thing that has never met you can speak, out of the black, in a voice pitched exactly to the name you turn to without thinking, from a direction that is always a little further in. People who have been pulled back from a mazegloom describe that voice as the worst part, not because it threatened them, but because it knew them, and called them on by the one word they could not help answering.
+The cruelest of its tricks runs on a true thing about the world. A name spoken anywhere ripples out through the Psywinds and finds the one it belongs to, which is why a person hears their true name no matter the distance, and the mazegloom sits in that current and listens. It does not need to learn the name a victim answers to. The current brings it. And so a thing that has never met you can speak, out of the black, in a voice pitched exactly to the name you turn to without thinking, from a direction that is always a little further in. People who have been pulled back from a mazegloom describe that voice as the worst part because it knew them, and called them on by the one word they could not help answering.
 
 ### Cutting the lure
 

@@ -40,7 +40,7 @@ Destroying it is hard, and it is the point. Drive enough force into the column a
 
 *The tended dune.* A nomad who can read the waste has marked a dune Sunscour keeps coming back to and is certain a caravan lost two years ago lies under it whole, strongboxes and all, dry and perfect. He wants diggers and he wants them fast, and he has not mentioned that to dig there is to work in a place the storm returns to tend, on a clock no one can read, for a haul no one can confirm until the sand is open and the storm is on the horizon.
 
-*The shrine-keepers.* A dune-cult tends Sunscour's wind-worn shrines and reads its burials as offerings kept for zarn-ik, and they have begun steering lost travelers onto the soft sand where the storm will take them — not as murder, in their telling, but as tithe. A caravan-house that has lost three trains too many to be chance wants to know why its guides keep choosing the wrong reach, and the answer runs back to a faith that holds the storm holy and the buried blessed.
+*The shrine-keepers.* A dune-cult tends Sunscour's wind-worn shrines and reads its burials as offerings kept for zarn-ik, and they have begun steering lost travelers onto the soft sand where the storm will take them, calling the deaths tithe. A caravan-house that has lost three trains too many to be chance wants to know why its guides keep choosing the wrong reach, and the answer runs back to a faith that holds the storm holy and the buried blessed.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A tumulkeen is the grief of an old barrow gone feral and given a voice, bound to the mound it rose from and unable to leave it, and it spends that voice turning travelers in circles until they walk back to the grave. The Durnigan plateau is dotted with tumuli, the grassed-over burial mounds of people the cooperatives no longer have names for, and most of them are nothing but humps of older earth that the cattle graze over. A few are not. On those few, something woke in the long quiet — not the dead, who are gone, but the keeping-place itself, the barrow's own long unanswered mourning, soured over the centuries into a thin half-real thing that drifts above the mound and keens.
+A tumulkeen is the grief of an old barrow gone feral and given a voice, bound to the mound it rose from and unable to leave it, and it spends that voice turning travelers in circles until they walk back to the grave. The Durnigan plateau is dotted with tumuli, the grassed-over burial mounds of people the cooperatives no longer have names for, and most of them are nothing but humps of older earth that the cattle graze over. A few are not. On those few, the dead are gone and the keeping-place itself woke in the long quiet: the barrow's own long unanswered mourning, soured over the centuries into a thin half-real thing that drifts above the mound and keens.
 
 ### The turned path
 

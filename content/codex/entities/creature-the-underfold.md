@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Underfold is a single fungus that fills the galleries of a dead cave and runs them as one slow appetite, and the cave-beasts walking its tunnels are not its prey so much as its stock. It has no head and no center you would recognize as one. It is a continuous pale web threaded through the rubble and the bone-litter of a whole cave system, and across that web a chemistry passes that is, in every way that matters, a mind making up its mind. It does not hunt. It farms. It decides which animals in its reach will live and breed and which will be cropped, and it makes those decisions the way you decide to thin a flock, and the animals obey because it has learned to talk to them in the one language a cave-beast cannot refuse, which is smell.
+The Underfold is a single fungus that fills the galleries of a dead cave and runs them as one slow appetite, and the cave-beasts walking its tunnels are its stock. It has no head and no center you would recognize as one. It is a continuous pale web threaded through the rubble and the bone-litter of a whole cave system, and across that web a chemistry passes that is, in every way that matters, a mind making up its mind. It does not hunt. It farms. It decides which animals in its reach will live and breed and which will be cropped, and it makes those decisions the way you decide to thin a flock, and the animals obey because it has learned to talk to them in the one language a cave-beast cannot refuse, which is smell.
 
 ### The herd it keeps
 

@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A Mutewelt is an ambush node where the underside goes hollow around one body at a time, and the first thing gone is not life but sensation. In the first breath, hearing slides away. In the second, touch and balance fail together. On the third, a person still stands and still breathes and is already missing from the room.
+A Mutewelt is an ambush node where the underside goes hollow around one body at a time, and sensation is the first thing it takes. In the first breath, hearing slides away. In the second, touch and balance fail together. On the third, a person still stands and still breathes and is already missing from the room.
 
 ### What it takes
 A Mutewelt does not feed on blood. It feeds on contact with what is present. A touch from it first takes warmth from reaction, then removes the nervous lock that lets a person notice themselves being taken. The victim becomes an outline to everyone else, as if the room has kept them and forgotten what to call them. In that state, Mutewelt has a minute to close the seam around the prey and finish the removal.

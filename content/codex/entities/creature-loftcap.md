@@ -7,7 +7,7 @@ tags: ["creature", "fungal", "air", "migratory", "skirmisher"]
 weight: footnote
 atmosphere: nature
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-air", note: "a gas-filled fruiting body light enough that any wind owns it; it does not travel so much as get traveled, riding moving air across every country between where it grew and where it grounds" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-air", note: "a gas-filled fruiting body light enough that any wind owns it; moving air carries it across every country between where it grew and where it grounds" }
 role: skirmisher
 statblocks:
   - { id: loftcap-dnd5e-standard, system: dnd5e, label: "Standard", cr: 1 }
@@ -17,7 +17,7 @@ review:
 ---
 A loftcap is a fungus light enough that the wind owns it, a pale gas-filled sac the size of a man's head that drifts and bounces across open country until the air goes still and drops it somewhere new to fruit. It grows nowhere on purpose. Wherever the last breeze set it down is where it lives, and the next breeze will move it again, so a single loftcap may cross a steppe, a salt-flat, and a mountain meadow in one windy season and never put down in any of them for long.
 
-A loftcap that is left alone is nearly harmless, a tumbling curiosity that herders' children chase. Crowd it, or try to pin it, and it coughs: a puff of stinging spores into the face of whatever has come too close, enough to set a grown man streaming and doubled over and a horse shying, and in that moment of coughing the loftcap bounces clear on the same wind that brought it and is twenty feet off before its victim can see straight. It does not fight so much as it harasses and goes. A struck one bursts in a last small cloud of spores and is gone, leaving nothing worth the burning — which is the surest way to be rid of one, since fire takes the dry sac whole and stops the cough before it starts. The danger is never the single drifter. It is the still hollow where a windy day has piled a dozen of them against a fence-line, all of them coughing at once when the stock blunders in.
+A loftcap that is left alone is nearly harmless, a tumbling curiosity that herders' children chase. Crowd it, or try to pin it, and it coughs: a puff of stinging spores into the face of whatever has come too close, enough to set a grown man streaming and doubled over and a horse shying, and in that moment of coughing the loftcap bounces clear on the same wind that brought it and is twenty feet off before its victim can see straight. Its whole defense is harassment and escape. A struck one bursts in a last small cloud of spores and is gone, leaving nothing worth the burning — which is the surest way to be rid of one, since fire takes the dry sac whole and stops the cough before it starts. The danger is never the single drifter. It is the still hollow where a windy day has piled a dozen of them against a fence-line, all of them coughing at once when the stock blunders in.
 
 ### Hooks
 

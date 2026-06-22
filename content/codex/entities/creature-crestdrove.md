@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A crestdrove hunts the one way the vertical heights allow anything its size to hunt: it does not run quarry down across open ground, because there is no open ground, and it does not stoop on it from the air, because it has no wings. It uses the rock itself as the weapon. A pack of the long-bodied, crested cliff-cats — each one bigger than a draft horse, low and heavy through the shoulders, the hide a streaked grey that vanishes against wet stone — spreads out along a ledge system above a seam of grazers and moves as one thing, and what it is herding the prey toward is not a set of jaws but an edge. The kill is the fall. By the time a crestdrove's bite matters, the work is mostly done; it eats what the drop has already broken.
+A crestdrove hunts the one way the vertical heights allow anything its size to hunt: it does not run quarry down across open ground, because there is no open ground, and it does not stoop on it from the air, because it has no wings. It uses the rock itself as the weapon. A pack of the long-bodied, crested cliff-cats — each one bigger than a draft horse, low and heavy through the shoulders, the hide a streaked grey that vanishes against wet stone — spreads out along a ledge system above a seam of grazers and moves as one thing, aiming the prey at the edge. The kill is the fall. By the time a crestdrove's bite matters, the work is mostly done; it eats what the drop has already broken.
 
 ### The drive
 

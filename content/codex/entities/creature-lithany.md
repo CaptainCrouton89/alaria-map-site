@@ -20,7 +20,7 @@ The Lithany is an instrument that learned to play itself. It stands in the broke
 
 ### What it is, and what it is not
 
-Gaea's creation-song was Kethic, her own emotion structured through leyline and Elemental Plane and poured into twelve million years of making. It did not end so much as diffuse, leaving a residue, a faint harmonic still resonating in the living things she made. A bard catches a thread of that residue by ear and reproduces it imperfectly, for a moment, with a throat and an instrument. The Lithany is what happens when the instrument is the size of a building, made of the right materials, standing where the residue runs strong, and never stops.
+Gaea's creation-song was Kethic, her own emotion structured through leyline and Elemental Plane and poured into twelve million years of making. It diffused, leaving a residue, a faint harmonic still resonating in the living things she made. A bard catches a thread of that residue by ear and reproduces it imperfectly, for a moment, with a throat and an instrument. The Lithany is what happens when the instrument is the size of a building, made of the right materials, standing where the residue runs strong, and never stops.
 
 It is not a Heartwode, and the difference is the whole of its danger. A Heartwode is a living root-mind that rules acres of forest floor by thirst and by deadfall, awake and judging and grown of its own wood. The Lithany judges nothing. It is dead stone and dead bone, a made thing with no appetite and no opinion of you, and it works the old earth-song the way a struck bell works the air, without choosing to. The Heartwode decides who passes. The Lithany cannot decide anything. It simply sings, and the ground answers, and you happen to be standing on the ground.
 

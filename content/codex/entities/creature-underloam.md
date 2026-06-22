@@ -35,7 +35,7 @@ A traveler who has heard of the Pale Congregation in the swamps to the west some
 
 ### Hooks
 
-*The slow negotiation.* The Ix'Lorett mean to extend the Unfinished Work into ground the Underloam has long held, and the only honest way through is to ask — a negotiation that will run a full season of planted messages and demands a go-between patient enough not to insult a thing that counts in years. The Council wants an outsider to carry the question, because the lizardfolk are too close to it to ask the part that might give offense, and an offended Underloam is not a war but a slow withdrawal of every quiet thing it does for the forest.
+*The slow negotiation.* The Ix'Lorett mean to extend the Unfinished Work into ground the Underloam has long held, and the only honest way through is to ask — a negotiation that will run a full season of planted messages and demands a go-between patient enough not to insult a thing that counts in years. The Council wants an outsider to carry the question, because the lizardfolk are too close to it to ask the part that might give offense, and an offended Underloam answers with a slow withdrawal of every quiet thing it does for the forest.
 
 *The poisoned acre.* Someone has been killing the Underloam in patches — a frightened refugee, a southern alchemist after a sample, no one yet knows — and the forest floor is starting to choke with un-rotted deadfall where the web has died back. The Ix'Lorett want the poisoner found before the Underloam concludes the forest itself has turned on it and decides to stop keeping the peace, which it can do simply by going still and letting the rot rise.
 

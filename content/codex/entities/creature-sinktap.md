@@ -24,7 +24,7 @@ To most crews, the life-grid is a rumor that keeps the dead count neat. To a sin
 A captured being does not die the first round. It slows, goes quiet, and then stays. The sinktap does this for one creature at once, never for many. It does not devour everything at once, because its power is not appetite, it is debt. If a strike team finds the sinktap while it is mid-hold, the held prey is still there. The creature under it does not breathe like a corpse and does not rise like a survivor.
 
 ### Why this place
-Zylogmus is a moving stack with a monthly ritual appetite: one dead in a square, every square by law in the grid. A sinktap lives where that logic is strongest, not because it invented it, but because that law gives it its edge. One corridor can feed two routes at once, a sacrifice lane and a rescue lane, and the sinktap knows both by the same vibration pulse.
+Zylogmus is a moving stack with a monthly ritual appetite: one dead in a square, every square by law in the grid. A sinktap lives where that logic is strongest, exploiting the edge that law gives it. One corridor can feed two routes at once, a sacrifice lane and a rescue lane, and the sinktap knows both by the same vibration pulse.
 
 ### What it is not
 It is not the Tithewarden, and that is the first distinction. The tithewarden is a demon whose authority is tax-like and whose prey are the condemned at brazier scale. The sinktap’s authority is mechanical and local; it does not command cults, and it does not wear any infernal mark. It is also not the Undermaul. The undermaul is titan weight in movement and collapse power. The sinktap is precision, patience, and the local theft of life-rhythm.
