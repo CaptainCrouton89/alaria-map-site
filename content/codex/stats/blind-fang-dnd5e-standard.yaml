@@ -1,0 +1,35 @@
+id: blind-fang-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Blind-Fang"
+subtitle: "Small monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 16
+  hitDice: "3d6 + 6"
+  speed: { walk: 40, climb: 30 }
+abilities: { str: 12, dex: 16, con: 14, int: 3, wis: 13, cha: 4 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+damageImmunities: []
+conditionImmunities:
+  - "blinded"
+senses: { blindsight: 40, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Pack Tactics"
+    text: "The blind-fang has advantage on an attack roll against a creature if at least one of the blind-fang's allies is within 5 feet of the target and the ally isn't incapacitated."
+  - name: "Stone-Reader"
+    text: "The blind-fang can sense the location of any creature within 30 feet that is in contact with stone or earth. It can sense vibration through stone up to 60 feet away."
+  - name: "Blindsight Only"
+    text: "The blind-fang is blind beyond its blindsight range. It cannot be blinded by nonmagical darkness."
+actions:
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) piercing damage."
+  - name: "Raking Slash"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) slashing damage."
+reactions:
+  - name: "Coordinated Strike"
+    text: "When another blind-fang within 10 feet of this one hits a creature with an attack, the blind-fang can use its reaction to make a bite attack against that same creature if it is within reach."

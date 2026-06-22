@@ -1,0 +1,40 @@
+id: silt-mire-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Silt-Mire"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 15
+  acSource: "silt-hardened hide"
+  hp: 85
+  hitDice: "10d10 + 30"
+  speed: { walk: 10, burrow: 40, swim: 40 }
+abilities: { str: 18, dex: 11, con: 16, int: 3, wis: 14, cha: 5 }
+saves: { str: 7 }
+skills: { perception: 5, stealth: 3 }
+damageResistances:
+  - "bludgeoning"
+conditionImmunities:
+  - "blinded, charmed, deafened, exhaustion, frightened"
+senses: { blindsight: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Mud Camouflage"
+    text: "The silt-mire has advantage on Stealth checks made in areas of mud, water, or silt."
+  - name: "Pressure Sense"
+    text: "The silt-mire can sense any creature that makes contact with the ground or water within 120 feet of it. It can pinpoint a creature within 60 feet."
+  - name: "Ambush Predator"
+    text: "If the silt-mire is hidden when it makes an attack, it has advantage on the attack roll. If it hits, the target has disadvantage on the first melee attack roll it makes before the end of its next turn."
+actions:
+  - name: "Multiattack"
+    text: "The silt-mire makes two attacks: one with its bite and one with its rending grasp."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage."
+  - name: "Rending Grasp"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage, and the target is grappled (escape DC 15). Until this grapple ends, the target is restrained and unable to breathe unless it can breathe water."
+  - name: "Silt Drag (Recharge 5–6)"
+    text: "One creature grappled by the silt-mire is dragged up to 30 feet toward a body of mud or water of the silt-mire's choice. The target must make a DC 15 Strength saving throw. On a failed save, the target is pulled into the silt and is restrained until it escapes the grapple. While restrained this way, the creature is unable to see or hear unless it can see or hear through the silt."
+reactions:
+  - name: "Opportunistic Pull"
+    text: "When a creature grappled by the silt-mire tries to move or escape, the silt-mire can use its reaction to make a Strength check contested by the creature's Strength or Dexterity check. On a success, the creature's speed is reduced to 0 until the end of the current turn."

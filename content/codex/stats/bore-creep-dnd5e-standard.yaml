@@ -1,0 +1,32 @@
+id: bore-creep-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Bore-Creep"
+subtitle: "Tiny swarm of tiny beasts, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 7
+  hitDice: "2d4 + 2"
+  speed: { walk: 20, burrow: 10 }
+abilities: { str: 8, dex: 14, con: 12, int: 1, wis: 10, cha: 3 }
+saves: {}
+skills: { perception: 2 }
+damageImmunities:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed, frightened, grappled, paralyzed, petrified, prone, restrained"
+senses: { blindsight: 30, passivePerception: 12 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny larva. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Heat-Seeking"
+    text: "The swarm has advantage on Wisdom (Perception) checks that rely on sensing heat or vibration. The swarm can sense the presence of a living creature within 30 feet of it."
+  - name: "Seam Glide"
+    text: "The swarm can enter a hostile creature's space and stop there. It can move through nonmagical solid stone if it ends its turn outside that stone."
+actions:
+  - name: "Gnaw Swarm"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one target in the swarm's space. *Hit:* 5 (2d4) piercing damage, or 2 (1d4) piercing damage if the swarm has half its hit points or fewer."
+reactions: []
