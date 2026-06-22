@@ -1,0 +1,33 @@
+id: creature-the-hollowtide-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Hollowtide"
+subtitle: "Large monstrosity (malstaric), unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 133
+  hitDice: "14d10 + 56"
+  speed: { walk: 40, climb: 20 }
+abilities: { str: 20, dex: 14, con: 18, int: 6, wis: 14, cha: 12 }
+saves: { str: 8, dex: 5, con: 7 }
+skills: { perception: 5 }
+senses: { darkvision: 120, passivePerception: 15 }
+languages: ["—"]
+cr: 8
+damageResistances:
+  - "cold, necrotic"
+traits:
+  - name: "Ambush Presence"
+    text: "While in dim light or darkness, the Hollowtide has advantage on Stealth checks and can take the Hide action as a bonus action at the start of its turn."
+  - name: "Dead-Seam Patience"
+    text: "If no creature has attacked the Hollowtide at the start of its turn, it does not need to reveal itself when it moves and attacks in this round."
+actions:
+  - name: "Multiattack"
+    text: "The Hollowtide makes two claw attacks."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 14 (2d8 + 5) slashing damage."
+  - name: "Tunnel Pull"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 18 (3d8 + 5) bludgeoning damage, and the target is pulled 10 feet into the nearest rift-mouth."
+  - name: "Eclipse Draw (Recharge 5–6)"
+    text: "Each creature of the Hollowtide's choice within 20 feet must make a DC 13 Wisdom saving throw. On a failure, the creature has disadvantage on its next attack roll as the basin falls silent around it."

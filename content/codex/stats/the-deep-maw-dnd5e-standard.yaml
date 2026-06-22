@@ -6,11 +6,11 @@ subtitle: "Gargantuan monstrosity, unaligned"
 defense:
   ac: 16
   acSource: "thick hide"
-  hp: 195
+  hp: 230
   hitDice: "17d20 + 51"
   speed: { walk: 20, burrow: 40 }
 abilities: { str: 22, dex: 8, con: 16, int: 2, wis: 15, cha: 6 }
-saves: { str: 9, con: 6 }
+saves: { str: 10, con: 7 }
 skills: { perception: 6 }
 damageResistances:
   - "bludgeoning, piercing, slashing"

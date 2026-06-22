@@ -1,0 +1,25 @@
+id: creature-riftglean-dnd5e
+system: dnd5e
+variant: standard
+label: "Riftglean"
+subtitle: "Tiny monstrosity (malstaric), unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 14
+  hitDice: "4d6"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 4, dex: 15, con: 10, int: 3, wis: 12, cha: 6 }
+saves: { dex: 4 }
+skills: { perception: 3 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Rift-fracture Taste"
+    text: "A riftglean can follow the chemical line of raw shadow-rime for one minute after leaving the crack, then loses the trail at once."
+  - name: "Rime Burst"
+    text: "If a riftglean takes damage, it spills its food paste in a 5-foot radius. A creature that enters the radius before its next turn must make a DC 10 Dexterity saving throw or have disadvantage on perception for 1 round."
+actions:
+  - name: "Severing Nip"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage."

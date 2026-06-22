@@ -1,0 +1,38 @@
+id: altargorge-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Altargorge"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "ridged hide"
+  hp: 75
+  hitDice: "10d10 + 20"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 16, dex: 14, con: 14, int: 4, wis: 12, cha: 8 }
+saves:
+  str: 6
+  con: 5
+skills: { perception: 4 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "frightened"
+  - "charmed"
+senses: { darkvision: 120, passivePerception: 14 }
+languages: ["—"]
+cr: 5
+actions:
+  - name: "Multiattack"
+    text: "The altargorge makes one Gore Carve attack and one Consume Leavings attack."
+  - name: "Gore Carve"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) slashing damage."
+  - name: "Consume Leavings"
+    text: "The altargorge makes a melee attack against one creature it can see that is bleeding or carrying an open sacrifice token. The target must succeed on a DC 13 Wisdom saving throw or be frightened until the end of its next turn while the altargorge reads the bloodline it has opened."
+  - name: "Read the Leavings"
+    text: "As a bonus action, the altargorge can examine any dead corpse or open sacrifice mark within 60 feet. It learns the creature's last two intentions and the direction of the last path that reached the altar before death."
+traits:
+  - name: "Carrion Memory"
+    text: "For each day without new sacrifice residue in its patrol ring, the altargorge loses one level of predatory efficiency and is easier to harass. A fresh spill restores full efficiency."
+  - name: "Altar-Sixth Sense"
+    text: "The altargorge has advantage on Wisdom (Perception) checks to detect blood residue and fresh ritual cloth."

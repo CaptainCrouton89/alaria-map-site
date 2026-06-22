@@ -1,0 +1,30 @@
+id: dreadwail-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Dreadwail"
+subtitle: "Medium aberration, neutral evil"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 44
+  hitDice: "8d8 + 8"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 7, dex: 14, con: 13, int: 8, wis: 13, cha: 16 }
+saves: { wis: 3, cha: 5 }
+skills: { perception: 3, stealth: 4 }
+conditionImmunities: ["frightened"]
+senses: { darkvision: 120, passivePerception: 13 }
+languages: ["—"]
+cr: 2                          # 450 XP, PB +2
+traits:
+  - name: "Throat of the Unlit"
+    text: "The dreadwail is the involuntary dread of a lightless room given a body, and it cannot be made afraid of anything. It sees in magical and nonmagical darkness alike. Light unmakes its pressure: while the dreadwail is in bright light it has disadvantage on attack rolls and saving throws, and the save DC of its Cone of Unlight drops by 2."
+  - name: "Offering to Lorus"
+    text: "The dreadwail keeps none of the terror it wrings out; the fear vents off it upward, an involuntary prayer to the daemon of the dark. While the dreadwail is in dim light or darkness and can see a creature that is frightened by it, the dreadwail regains 5 hit points at the start of each of its turns."
+actions:
+  - name: "Multiattack"
+    text: "The dreadwail makes two Dread Bolt attacks."
+  - name: "Dread Bolt"
+    text: "*Ranged Spell Attack:* +5 to hit, range 120 ft., one creature. *Hit:* 7 (2d6) psychic damage, and the target can't take reactions until the end of its next turn."
+  - name: "Cone of Unlight (Recharge 5–6)"
+    text: "The dreadwail throws the terror of the unlit in a 30-foot cone. Each creature in the cone must make a DC 13 Wisdom saving throw. On a failure a creature takes 10 (3d6) psychic damage and is frightened of the dreadwail for 1 minute, and while frightened this way it can't take reactions. A frightened creature repeats the save at the end of each of its turns, ending the effect on itself on a success. On a successful save a creature takes half damage and is not frightened."

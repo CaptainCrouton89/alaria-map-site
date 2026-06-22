@@ -19,13 +19,9 @@ Bore-Creep is a blind and relentless swarming cloud of cave larvae that moves as
 
 ### The way it works in a gallery
 
-A Bore-Creep is not one body but a single moving patch of life. Thousands of larvae spread across a fault hairline, keep together by pressure and heat, and move toward the warmest disturbance in the dark. They are not patient hunters. They are opportunists with a single instinct: find the same body that another creature touched and keep feeding until it goes still.
+A Bore-Creep is a single moving patch of life made of thousands of larvae. They spread across a fault hairline, keep together by pressure and heat, and move toward the warmest disturbance in the dark. They are opportunists with a single instinct: find the same body that another creature touched and keep feeding until it goes still.
 
 Its first warning is the quiet. A passage with Bore-Creep will lose echo and scent because the swarm eats the little things that signal a gallery’s normal life, then it keeps at the new warmth like a hand on one point. A miner who steps through the wrong seam after seeing the first bodies will discover the second body was the one that taught the swarm where to look.
-
-### What it is not
-
-Bore-Creep is not a seam-dweller in the seamcreep sense. Seamcreep moves by gripping stone and can live on pressure alone, but Bore-Creep cannot hold a wall unless there is live warmth to follow. It is also not a weepsilt. Weepsilt waits above, then falls. Bore-Creep starts in the line and moves as a spread, and it never drops from a ceiling.
 
 ### Hooks
 

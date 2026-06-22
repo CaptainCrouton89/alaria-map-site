@@ -23,13 +23,9 @@ A blind-fang keeps no watch-post and no den of its own for long. The pack spread
 
 What makes it dangerous is that it can keep this shape while hunting on stone too slick for most movement. A blind-fang can feel a body’s weight shift, then turn that information into pressure and send another hunter over the shoulder line in the same breath. It does not rely on one sight line, one target, or one angle. It relies on repetition.
 
-### What it is not
-
-Blind-Fang is not the knellthroat. A knellthroat hunts from air and breaks prey with sound bursts; Blind-Fang keeps the kill on stone and never needs height. Blind-Fang is not a quakeburrow. Quakeburrow makes its body into a bore that breaks geography. Blind-Fang stays in that geography and feeds on the moment of panic a quarry creates while still moving.
-
 ### What it eats and who eats it
 
-It takes blind-cave crawlers, fresh carrion, and the bright-scented meat worms it can corner. A full pack can strip a lone miner clean if that miner enters alone, because each blind-fang can finish what another starts once the pack closes both exits. People are not prey by design, but they are the best meal a blind-fang knows because panic is loud, and panic tastes like blood even before the alarm call leaves the mouth.
+It takes blind-cave crawlers, fresh carrion, and the bright-scented meat worms it can corner. A full pack can strip a lone miner clean if that miner enters alone, because each blind-fang can finish what another starts once the pack closes both exits. People are incidental prey. They are also the best meal a blind-fang knows because panic is loud, and panic tastes like blood even before the alarm call leaves the mouth.
 
 ### Hooks
 

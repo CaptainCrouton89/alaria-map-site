@@ -1,0 +1,29 @@
+id: hollowstalk-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Hollowstalk"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "natural agility"
+  hp: 31
+  hitDice: "7d6 + 7"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 8, dex: 16, con: 13, int: 3, wis: 13, cha: 6 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+conditionImmunities: ["blinded"]
+senses: { blindsight: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Pack Tactics"
+    text: "The hollowstalk has advantage on an attack roll against a creature if at least one of the hollowstalk's allies is within 5 feet of the creature and the ally isn't incapacitated. A pack works a roped line from several quarters at once."
+  - name: "Hunts the Dead Dark"
+    text: "The hollowstalk is eyeless and perceives its surroundings entirely through the blindsight given by the press of the air and the touch of the stone. It is immune to the blinded condition and unaffected by magical darkness or by the failure of flame and Kethic in the deep galleries. It fails no check for want of light. While in darkness it has advantage on Dexterity (Stealth) checks made to hide."
+actions:
+  - name: "Rake"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage. If the hollowstalk had advantage on the attack roll, the target takes an extra 3 (1d6) piercing damage as the pack shears at the straggler it has cut from the line."
+bonusActions:
+  - name: "Skitter"
+    text: "The hollowstalk takes the Disengage or Hide action. It fades back into the dark it came out of before a lamp can be turned its way."

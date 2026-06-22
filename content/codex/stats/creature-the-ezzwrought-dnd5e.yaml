@@ -1,0 +1,59 @@
+id: creature-the-ezzwrought-dnd5e
+system: dnd5e
+variant: standard
+label: "The Ezzwrought"
+subtitle: "Gargantuan monstrosity (malstaric), unaligned"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 253
+  hitDice: "22d12 + 110"
+  speed: { walk: 40, climb: 30 }
+abilities: { str: 24, dex: 12, con: 20, int: 6, wis: 14, cha: 12 }
+saves: { str: 12, con: 10, wis: 7 }
+skills: { perception: 7 }
+senses: { darkvision: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 16
+damageResistances:
+  - "cold, necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "frightened"
+traits:
+  - name: "Predator's Collapse"
+    text: "The Ezzwrought can move through a broken crack and leave no mark where its body passed. It also ignores difficult terrain caused by rubble and loose shadow-rime."
+  - name: "Seam Hunger"
+    text: "When a creature it sees is reduced to 0 hit points, the Ezzwrought can move up to 20 feet without provoking opportunity attacks as part of its next turn."
+  - name: "Legacy of Ezzaroth"
+    text: "Once per short rest, the Ezzwrought can sense the richest hunting seam within 2 miles and knows the direction to it."
+actions:
+  - name: "Multiattack"
+    text: "The Ezzwrought makes one bite attack and one tail attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 33 (4d12 + 7) piercing damage."
+  - name: "Tail Sweep"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 20 ft., one target. *Hit:* 23 (3d10 + 7) bludgeoning damage."
+  - name: "Seammaw (Recharge 5–6)"
+    text: "The Ezzwrought exhales black pressure into a 30-foot cone from its maw. Creatures in the cone must make a DC 18 Constitution saving throw. A creature that fails takes 22 (4d10) necrotic damage and is pulled 20 feet toward the nearest seam."
+legendaryCount: 3
+legendary:
+  - name: "Tide Step"
+    text: "The Ezzwrought moves up to half its speed without provoking opportunity attacks."
+  - name: "Riftlash"
+    text: "The Ezzwrought makes one bite attack."
+  - name: "Maw Pull (Costs 2 Actions)"
+    text: "The Ezzwrought targets one creature it can see within 20 feet. If the target is not in a protective shell and is Medium or smaller, it is pulled 20 feet and takes 14 (4d6) bludgeoning damage from impact with surrounding stone."
+lairIntro: "On initiative count 20 (losing initiative ties), the Ezzwrought takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row."
+lair:
+  - name: "Deadline Tides"
+    text: "The Ezzwrought summons a broad pulse through the nearest seam. One creature of its choice that is within 120 feet and touching a broken surface must succeed on a DC 18 Wisdom saving throw or be restrained for 1 minute. It can repeat the saving throw at the end of each turn."
+  - name: "Riftfall"
+    text: "The Ezzwrought makes a crack collapse in a 20-foot radius. Each creature in the area must make a DC 18 Dexterity saving throw. On a failure, the creature is knocked prone and takes 15 (4d6) bludgeoning damage from impact."
+  - name: "Pulled Quiet"
+    text: "All creature sounds in a 30-foot radius are muted for 1 round. Creatures in the area have disadvantage on Perception checks and initiative checks unless they can see clearly through the target seam line." 
+regionalEffects:
+  - name: "Basin Hunger"
+    text: "Within 6 miles of the Ezzwrought's lair, shadows gather in pools that deepen toward the nearest rift-mouth. People moving through these pools have disadvantage on Stealth and Survival checks that depend on hearing."
+  - name: "Dead-Cycle"
+    text: "For 6 miles, shadows in the area drift toward recent kills and leave no clean edge for ritual work. Should the Ezzwrought be destroyed, these effects fade over the course of 1d10 days."

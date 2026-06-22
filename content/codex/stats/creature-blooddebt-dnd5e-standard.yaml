@@ -1,0 +1,46 @@
+id: creature-blooddebt-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Blooddebt"
+subtitle: "Huge monstrosity (aberrant), unaligned"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 230
+  hitDice: "20d12 + 100"
+  speed: { walk: 35 }
+abilities: { str: 22, dex: 10, con: 20, int: 8, wis: 14, cha: 9 }
+saves: { str: 11, con: 10, wis: 7, intimidation: 4 }
+skills: { perception: 7, survival: 7, intimidation: 4 }
+conditionImmunities:
+  - "frightened"
+
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+  - "cold"
+
+damageVulnerabilities:
+  - "radiant"
+
+damageImmunities:
+  - "poison"
+
+senses: { darkvision: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 15
+traits:
+  - name: "Seamfall"
+    text: "When Blooddebt deals damage, it can pull marked creatures 20 feet toward it. A creature pulled into Blooddebt's reach is automatically marked for this cycle."
+  - name: "Debt Anchor"
+    text: "Blooddebt has advantage on saving throws to resist effects that would move it without its consent while at least one marked creature is within 30 feet of it."
+  - name: "Consequence Aura"
+    text: "A marked creature that moves within 30 feet of Blooddebt takes 5 necrotic damage at the start of each of its turns."
+actions:
+  - name: "Multiattack"
+    text: "Blooddebt makes two Debt Harrow attacks."
+  - name: "Debt Harrow"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 15 ft., one target. *Hit:* 18 (2d10 + 7) slashing damage, and the target gains a debt mark for 1 minute."
+  - name: "Breach of Debt"
+    text: "*Melee Weapon Attack:* +11 to hit, one target. *Hit:* 34 (4d10 + 7) necrotic damage, and the target must make a DC 20 Constitution saving throw or be pushed 15 ft. and marked for 1 minute."
+  - name: "Apex Contract (Recharge 5–6)"
+    text: "Each creature in a 60-foot cone must succeed on a DC 20 Wisdom saving throw or take 22 (4d10) necrotic damage and fall prone. A marked creature in the cone is restrained until the end of its next turn."

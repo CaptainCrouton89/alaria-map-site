@@ -1,0 +1,48 @@
+id: miracle-scar-horror-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Miracle-scar Horror"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 17
+  acSource: "scar tissue"
+  hp: 124
+  hitDice: "13d10 + 52"
+  speed: { walk: 35, climb: 25 }
+abilities: { str: 19, dex: 10, con: 18, int: 12, wis: 16, cha: 11 }
+saves:
+  str: 8
+  con: 8
+  wis: 7
+skills:
+  perception: 7
+  insight: 7
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+  - "necrotic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "stunned"
+senses:
+  truesight: 60
+  darkvision: 120
+  passivePerception: 17
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Seamborn"
+    text: "The miracle-scar horror is anchored to one active scar. While it is within 120 feet of that scar, it is difficult to dislodge: it has advantage on saving throws against forced movement and takes half damage from nonmagical bludgeoning attacks."
+  - name: "Scar Read"
+    text: "As a bonus action, the horror marks one creature it can see within 60 feet that has touched blood residue this round. On its next turn, that creature has disadvantage on the first Wisdom saving throw it makes and suffers 10 extra movement penalty until it spends an action to end the marked state."
+  - name: "Ritual Lure"
+    text: "The horror can sense the next intended use of any prepared sacrifice route within 120 feet. It has advantage on Wisdom (Perception) checks to find and track living creatures in that route."
+actions:
+  - name: "Multiattack"
+    text: "The miracle-scar horror makes one Scar Lash and one Seizure Pull."
+  - name: "Scar Lash"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage."
+  - name: "Seizure Pull"
+    text: "One target in 60 feet must succeed on a DC 16 Wisdom saving throw or be pulled 20 feet toward the scar and be frightened until the end of its next turn. If the target is pulled into difficult terrain created by fresh blood residue, it takes 14 (4d6) necrotic damage."
+  - name: "Scar Surge (Recharge 5–6)"
+    text: "The horror unleashes the pressure of its scar anchor in a 20-foot-radius circle. Each creature in the area must succeed on a DC 16 Constitution saving throw or take 28 (8d6) thunder damage and be stunned for 1 minute. A creature can repeat the save at the end of each turn to end the stun."

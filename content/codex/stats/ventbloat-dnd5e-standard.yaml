@@ -1,0 +1,39 @@
+id: ventbloat-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ventbloat"
+subtitle: "Medium aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "resinous hide"
+  hp: 39
+  hitDice: "7d8 + 7"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 11, dex: 16, con: 12, int: 4, wis: 11, cha: 8 }
+saves:
+  dex: 5
+  con: 3
+skills: { perception: 2 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "frightened"
+  - "charmed"
+  - "exhaustion"
+senses: { darkvision: 60, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Seam Dormancy"
+    text: "A ventbloat that has not fed on sacrifice residue for 24 hours becomes dormant, indistinguishable from a dry lump of stone. It reactivates the round after fresh blood or pain-residue touches it."
+  - name: "Seam Creep"
+    text: "The ventbloat prefers cracks and wall seams. While it is in a seam-pocket or behind an altar wall, it has advantage on Dexterity (Stealth) checks and has disadvantage on checks made to track it from the open corridor."
+actions:
+  - name: "Multiattack"
+    text: "The ventbloat makes one Pain Spit and one Scar Lash."
+  - name: "Pain Spit"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 30/120 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned until the end of its next turn as pain-residue fills its lungs."
+  - name: "Scar Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) piercing damage."
+  - name: "Bloat Spume (Recharge 5–6)"
+    text: "The ventbloat vents a 15-foot cone of pressure and pain residue. Each creature in the cone must succeed on a DC 13 Constitution saving throw or take 13 (3d8) thunder damage and be pushed 10 feet away."

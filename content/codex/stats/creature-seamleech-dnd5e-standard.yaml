@@ -1,0 +1,26 @@
+id: creature-seamleech-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Seamleech"
+subtitle: "Tiny monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 18
+  hitDice: "4d6 + 4"
+  speed: { walk: 25, climb: 20 }
+abilities: { str: 8, dex: 16, con: 12, int: 4, wis: 12, cha: 4 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+conditionImmunities:
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+actions:
+  - name: "Multiattack"
+    text: "The seamleech makes two Drain Suck attacks."
+  - name: "Drain Suck"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage, and the target becomes marked for 1 minute. A marked creature cannot take the Help action."
+  - name: "Debt Glide"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one creature. *Hit:* 3 (1d6) bludgeoning damage, and the seamleech can move 10 ft. without provoking opportunity attacks."

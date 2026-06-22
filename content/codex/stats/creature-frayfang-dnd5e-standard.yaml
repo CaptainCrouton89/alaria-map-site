@@ -1,0 +1,31 @@
+id: creature-frayfang-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Frayfang"
+subtitle: "Medium monstrosity (malstaric), unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 53
+  hitDice: "7d10 + 14"
+  speed: { walk: 40, climb: 25 }
+abilities: { str: 15, dex: 16, con: 14, int: 6, wis: 12, cha: 9 }
+saves: { dex: 5, con: 4 }
+skills: { perception: 3, survival: 3 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Pack Tactics"
+    text: "A frayfang has advantage on its bite attacks while at least one ally is within 5 feet of the target and that ally is not incapacitated."
+  - name: "Seam Sense"
+    text: "As a bonus action, a frayfang can gain tremorsense 10 feet from a living riftglean trail for 1 minute."
+  - name: "Ambush Reflex"
+    text: "If a frayfang is not in initiative order yet, it can move 10 feet without provoking opportunity attacks on its first turn this round."
+actions:
+  - name: "Multiattack"
+    text: "The frayfang makes two bite attacks."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage."
+  - name: "Seam Throw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) bludgeoning damage. If the target is a riftglean, it is dragged 5 feet into an adjacent fissure."

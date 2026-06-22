@@ -1,0 +1,28 @@
+id: creature-siltlurker-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Siltlurker"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 17
+  acSource: "mud-lacquered hide"
+  hp: 119
+  hitDice: "14d10 + 42"
+  speed: { walk: 25, swim: 40 }
+abilities: { str: 16, dex: 18, con: 16, int: 4, wis: 14, cha: 8 }
+saves: { dex: 7, con: 6, wis: 5 }
+skills: { perception: 5, stealth: 7 }
+senses: { darkvision: 90, passivePerception: 15 }
+conditionImmunities:
+  - "frightened"
+languages: ["—"]
+cr: 7
+actions:
+  - name: "Multiattack"
+    text: "The Siltlurker makes two Abyssal Lashes."
+  - name: "Abyssal Lash"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage. If the target is in water or mud, it has its speed halved until the end of its next turn."
+  - name: "Leaning Drag"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 20 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage and the target is pulled 20 feet toward the Siltlurker."
+  - name: "Dark-Water Sweep (Recharge 5-6)"
+    text: "The Siltlurker strikes the seam with a sudden pull. Each creature within 15 feet of a creature the Siltlurker can see must succeed on a DC 14 Dexterity saving throw or be pulled 10 feet toward it and become restrained. A restrained creature can use an action to make a DC 14 Strength check to escape."

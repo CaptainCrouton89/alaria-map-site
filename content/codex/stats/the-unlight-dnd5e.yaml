@@ -1,0 +1,42 @@
+id: the-unlight-dnd5e
+system: dnd5e
+variant: standard
+label: "The Unlight"
+subtitle: "Large aberration, neutral evil"
+defense:
+  ac: 15
+  acSource: "worked-dark shroud"
+  hp: 119
+  hitDice: "14d10 + 42"
+  speed: { walk: 20, hover: true, fly: 20 }
+abilities: { str: 14, dex: 12, con: 16, int: 14, wis: 16, cha: 16 }
+saves: { wis: 6, cha: 6 }
+skills: { perception: 6, intimidation: 6 }
+damageVulnerabilities:
+  - "radiant"
+damageResistances:
+  - "cold, necrotic, psychic"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["understands Common but rarely speaks", "telepathy 60 ft."]
+cr: 7
+traits:
+  - name: "Shroud of Unlight"
+    text: "The Unlight is wrapped in a 30-foot-radius sphere of magical darkness that moves with it. The darkness snuffs unprotected flames in the area and cannot be lit by nonmagical light or by a magical light of 2nd level or lower. The Unlight sees through its own darkness and through any other darkness, magical or not, and is never blinded by it. Bright light shed in the area by a magical source of 3rd level or higher suppresses the shroud where the two overlap."
+  - name: "Made, Never Alive"
+    text: "The Unlight reads as neither living nor undead. Magic that detects, turns, rebukes, commands, or restores the dead finds nothing to act on — nothing in it ever lived. It does not feed on flesh; it persists on the involuntary fear it harvests. While a creature frightened by the Unlight is within 30 feet of it, the Unlight regains 10 hit points at the start of each of its turns. The dread it does not spend on standing vents uphill to Lorus, the daemon who shed it."
+  - name: "Aura of Dread"
+    text: "At the start of each of its turns, each creature within 30 feet of the Unlight that can perceive the dark it casts must succeed on a DC 14 Wisdom saving throw or be frightened until the end of that turn. While frightened this way, a creature cannot willingly move closer to the Unlight."
+actions:
+  - name: "Multiattack"
+    text: "The Unlight makes two Unlight Lance attacks."
+  - name: "Unlight Lance"
+    text: "*Ranged Spell Attack:* +6 to hit, range 60/120 ft., one target. *Hit:* 21 (4d8 + 3) psychic damage, and if the target is already frightened it can't take reactions until the start of the Unlight's next turn."
+  - name: "Drown the Light (Recharge 5–6)"
+    text: "The Unlight pulls its dark in and looses it. Every nonmagical light within 30 feet is snuffed, and each creature in that radius must make a DC 14 Wisdom saving throw, taking 31 (7d8) psychic damage on a failed save, or half as much on a success. On a failed save, the creature is also blinded and frightened for 1 minute. A creature blinded this way can repeat the saving throw at the end of each of its turns, ending both conditions on itself on a success; a creature that ends its turn in any bright light succeeds automatically."
+bonusActions:
+  - name: "Marshal the Blinded"
+    text: "The Unlight fixes its will on one creature it can perceive within 60 feet that is frightened by it or that already serves it. That creature can immediately use its reaction to move up to its speed and make one weapon attack."

@@ -1,0 +1,34 @@
+id: bloodglut-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Bloodglut"
+subtitle: "Medium swarm of Tiny vermin, unaligned"
+defense:
+  ac: 12
+  acSource: "slick chitin"
+  hp: 18
+  hitDice: "4d8"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 3, dex: 13, con: 10, int: 1, wis: 7, cha: 1 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "prone"
+  - "restrained"
+  - "stunned"
+  - "paralyzed"
+  - "petrified"
+senses: { blindsight: 10, passivePerception: 8 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Swarm"
+    text: "The bloodglut can occupy another creature's space and vice versa. It cannot regain hit points, and it cannot gain temporary hit points while its swarm is active."
+  - name: "Ritual Scab"
+    text: "A bloodglut can gain sustenance only from fresh altar spill, blood-slick cloth, or sacrifice runoff. A minute of contact with any of these sources is enough to refill the swarm to full and grant it one feeding cycle; sealed or ritual-cleaned runoff is unusable."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 5 (2d4) piercing damage, or 2 (1d4) if the swarm has half its hit points or fewer."

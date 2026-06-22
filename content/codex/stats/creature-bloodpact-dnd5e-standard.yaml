@@ -1,0 +1,31 @@
+id: creature-bloodpact-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Bloodpact"
+subtitle: "Large monstrosity (aberrant), unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 152
+  hitDice: "16d10 + 64"
+  speed: { walk: 30 }
+abilities: { str: 20, dex: 12, con: 18, int: 11, wis: 10, cha: 16 }
+saves: { str: 8, dex: 4, con: 7 }
+skills: { perception: 6, investigation: 6 }
+senses: { darkvision: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Debt Ledger"
+    text: "Bloodpact keeps a visible mark on each creature it damages with its Debt Lash. A marked creature cannot reduce its debt-mark damage by half through healing until it completes a full hour outside Phlethageros for this pact event."
+  - name: "Line Pulse"
+    text: "As a bonus action, Bloodpact makes all marked creatures in 30 feet feel the nearest debt line. Each mark has disadvantage on checks made to hide while the mark lasts."
+  - name: "Seambound"
+    text: "Until this creature leaves the seam, forced movement against it is made with disadvantage, and it ignores difficult terrain caused by blood slicks or ritual residue."
+actions:
+  - name: "Multiattack"
+    text: "The bloodpact makes two Blood Lash attacks."
+  - name: "Blood Lash"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 13 (2d8 + 4) necrotic damage, and the target gains a debt mark for 1 hour. A marked creature cannot take a short rest until the mark is removed or it pays one point of hit point maximum per round as a forced ritual at the source of this creature's current line."
+  - name: "Debt Pulse"
+    text: "*Area Attack:* each creature marked by Bloodpact in a 20-foot radius must make a DC 16 Constitution saving throw, taking 21 (6d6) necrotic damage on a failure, or half as much damage on a success. A marked creature is also pushed 10 ft. toward the nearest corridor wall."

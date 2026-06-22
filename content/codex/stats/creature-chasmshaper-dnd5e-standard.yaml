@@ -1,0 +1,37 @@
+id: creature-chasmshaper-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Chasmshaper"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 18
+  acSource: "pressurized hide"
+  hp: 157
+  hitDice: "15d10 + 75"
+  speed: { walk: 35, climb: 40 }
+abilities: { str: 20, dex: 12, con: 20, int: 16, wis: 16, cha: 18 }
+saves: { str: 9, con: 9, wis: 7, cha: 8 }
+skills: { perception: 7, intimidation: 8 }
+senses: { darkvision: 120, tremorsense: 60, passivePerception: 17 }
+conditionImmunities:
+  - "frightened"
+languages: ["Abyssal", "Common", "telepathy 120 ft."]
+cr: 11
+traits:
+  - name: "Echo-Hull"
+    text: "The Chasmshaper can send a pressure pulse through stone and mud. It has advantage on Wisdom (Perception) checks in terrain at or below the surface of the seam and is always aware of movement in a 300-foot radius around it."
+  - name: "Depth Command"
+    text: "As a bonus action, the Chasmshaper can choose a 60-foot line and one creature it can see. That creature must succeed on a DC 16 Wisdom saving throw or be unable to take the Dash action until the end of its next turn."
+  - name: "Terrain Weave"
+    text: "When the Chasmshaper moves at least 10 feet on its turn, the ground or wall it leaves behind in its wake becomes unstable. A creature entering that space before the end of its next turn must succeed on a DC 16 Dexterity saving throw or be restrained until it spends an action to escape."
+actions:
+  - name: "Multiattack"
+    text: "The Chasmshaper makes one Seismic Slam and one Rift Maw attack."
+  - name: "Seismic Slam"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 20 (3d8 + 7) bludgeoning damage. If the target is in water or climbing, it is knocked prone."
+  - name: "Rift Maw"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 16 (2d10 + 5) piercing damage. If the target is Large or smaller, the Chasmshaper can grapple it (escape DC 16)."
+  - name: "Close the Line (Recharge 5-6)"
+    text: "The Chasmshaper chooses two points within 120 feet. Walls, broken ridges, or gallery seams within 30 feet of a line between those points become sealed for 1 minute. Any creature in the sealed zone is restrained and must succeed on a DC 16 Strength saving throw to escape. A restrained creature can attempt a new saving throw at the end of each turn."
+  - name: "Sinkhole Pulse (Recharge 6)"
+    text: "The Chasmshaper emits a pulse. Each creature within 60 feet that can hear the sound must make a DC 16 Wisdom saving throw. On a failure, the creature is frightened for 1 minute and can take only one attack, one action, or one movement this turn."

@@ -1,0 +1,29 @@
+id: creature-steamspore-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Steamspore"
+subtitle: "Small monstrosity, unaligned"
+defense:
+  ac: 15
+  acSource: "resin-thick hide"
+  hp: 33
+  hitDice: "5d8 + 10"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 11, dex: 16, con: 14, int: 4, wis: 12, cha: 6 }
+saves: { con: 4, dex: 5 }
+skills: { perception: 3, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Seam-Sealed Sacs"
+    text: "The steamspore can hold one load of toxic steam for 1 minute while stationary. After firing, it is blind and immobile for 1 round as the sacs refill."
+  - name: "Dark-Water Memory"
+    text: "The steamspore can sense recent blood loss and vibration through soaked stone within 300 feet and makes that direction its primary target arc."
+actions:
+  - name: "Multiattack"
+    text: "The steamspore makes two Spore Jets."
+  - name: "Spore Jet"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 40/120 ft., one target. *Hit:* 10 (2d6 + 3) poison damage, and the target must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. A poisoned creature has disadvantage on Wisdom (Perception) checks and cannot effectively hide until the effect ends."
+  - name: "Cloud Shear"
+    text: "The steamspore exhales a 15-foot cone of black vapor at one point it can see within 30 feet. Each creature in the cone takes 5 (1d10) poison damage, and the area becomes heavily obscured for 1 round from the steamspore's side; creatures in the cone have disadvantage on concentration checks. (Recharge 5-6)"

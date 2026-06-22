@@ -1,0 +1,31 @@
+id: creature-riftmangler-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Riftmangler"
+subtitle: "Large monstrosity (malstaric), unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 35, climb: 25 }
+abilities: { str: 18, dex: 12, con: 16, int: 8, wis: 13, cha: 10 }
+saves: { str: 7, con: 6 }
+skills: { perception: 4, survival: 4 }
+senses: { darkvision: 120, passivePerception: 14 }
+languages: ["—"]
+cr: 6
+damageResistances:
+  - "cold"
+traits:
+  - name: "Shear Step"
+    text: "After a successful bite, the riftmangler can move 15 feet without provoking opportunity attacks as long as it stays in a rifted corridor."
+  - name: "Deep Draw"
+    text: "The riftmangler chooses one creature hit by a bite and drags it 10 feet into the nearest crack at the start of its next turn. The target can attempt one Dexterity saving throw to avoid the drag."
+actions:
+  - name: "Multiattack"
+    text: "The riftmangler makes two bite attacks."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) slashing damage."

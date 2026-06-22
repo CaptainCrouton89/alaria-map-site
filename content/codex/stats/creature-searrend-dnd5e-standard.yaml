@@ -1,0 +1,31 @@
+id: creature-searrend-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Searrend"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 68
+  hitDice: "8d10 + 24"
+  speed: { walk: 35, climb: 25 }
+abilities: { str: 17, dex: 12, con: 16, int: 5, wis: 12, cha: 10 }
+saves: { str: 5, con: 5 }
+skills: { perception: 3, athletics: 5 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Blood-Lane Discipline"
+    text: "When a Searrend hits a creature, it leaves a black-red mark that persists for 24 hours. The Searrend has advantage on its next attack against that creature until it changes position by at least 30 feet."
+  - name: "Succession Stance"
+    text: "The Searrend holds to a blood line once it starts. While it stays in place this round, it has advantage on Athletics checks to hold a grapple and to keep from being pushed."
+actions:
+  - name: "Multiattack"
+    text: "The Searrend makes two Rending Fang attacks."
+  - name: "Rending Fang"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 4) piercing damage. If the target has blood marking, it cannot take the Dodge action until the start of the Searrend's next turn."
+  - name: "Summon Line (Recharge 5-6)"
+    text: "The Searrend roars and marks one creature within 30 feet that has blood marking. That creature has disadvantage on Wisdom saving throws until the end of its next turn, and the next attack roll made against it by the Searrend or another Searrend within this turn has advantage."
+  - name: "Chained Grasp"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 7 (1d6 + 4) bludgeoning damage, and the target is grappled if its size is Large or smaller. The Searrend can pull a grappled creature 10 feet toward a blood-marked corridor it is connected to. The grapple ends if the Searrend is incapacitated."

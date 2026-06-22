@@ -10,13 +10,13 @@ defense:
   hitDice: "9d8"
   speed: { walk: 0, fly: 20 }
 abilities: { str: 8, dex: 14, con: 10, int: 6, wis: 13, cha: 7 }
-saves: { wis: 4 }
-skills: { perception: 4 }
+saves: { wis: 3 }
+skills: { perception: 3 }
 damageImmunities:
   - "poison"
 conditionImmunities:
   - "blinded, charmed, deafened, frightened, poisoned, prone, restrained"
-senses: { blindsight: 60, passivePerception: 14 }
+senses: { blindsight: 60, passivePerception: 13 }
 languages: ["—"]
 cr: 3
 traits:

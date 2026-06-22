@@ -1,0 +1,35 @@
+id: creature-debtpurge-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Debtpurge"
+subtitle: "Medium aberration (construct), unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 124
+  hitDice: "13d10 + 52"
+  speed: { walk: 35 }
+abilities: { str: 18, dex: 12, con: 18, int: 9, wis: 14, cha: 6 }
+saves: { str: 7, dex: 4, con: 7, wis: 5 }
+skills: { perception: 5, intimidation: 1 }
+conditionImmunities:
+  - "poisoned"
+
+damageResistances:
+  - "cold"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Purge Seal"
+    text: "Creatures marked by Debtpurge cannot teleport while marked. At the start of its turn, Debtpurge can shift one marked creature 10 ft. toward the nearest dead-end corridor of its choice and make it unable to take reactions until end of turn."
+  - name: "Contract Lock"
+    text: "When Debtpurge hits two different creatures with the same turn, it automatically gains resistance to one source of damage of its choice until the end of its next turn."
+actions:
+  - name: "Multiattack"
+    text: "Debtpurge makes two Chain Clamp attacks."
+  - name: "Chain Clamp"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 15 (2d8 + 6) necrotic damage, and the target is pinned by a debt line. While pinned, the creature's speed is 0 until the end of its next turn."
+  - name: "Debt Pulse"
+    text: "*Ranged Spell Attack:* +7 to hit, range 30 ft., one marked creature. *Hit:* 12 (3d6 + 2) psychic damage, and the creature loses 2d6 hit points of temporary hit points if it has any."

@@ -1,0 +1,41 @@
+id: qethravox-dnd5e
+system: dnd5e
+variant: standard
+label: "Qethravox"
+subtitle: "Large aberration, neutral evil"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 171
+  hitDice: "18d10 + 72"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 16, dex: 16, con: 18, int: 19, wis: 16, cha: 20 }
+saves: { int: 8, wis: 7, cha: 9 }
+skills: { deception: 9, insight: 7, perception: 7, stealth: 7 }
+damageResistances:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 17 }
+languages: ["the languages of any creature whose call it has heard", "telepathy 120 ft."]
+cr: 12
+traits:
+  - name: "Answered Call"
+    text: "The qethravox knows the direction and distance to any creature within 120 feet that has spoken aloud, cast a spell with a verbal component, or formed a deliberate call — a name, a question, a heading held in words — within the last minute. It hears the call through stone and water, and there is no line of sight or solid barrier that hides a creature that has called."
+  - name: "Returned in Your Own Voice"
+    text: "While within 30 feet of the qethravox, a creature cannot tell its own surface thoughts from the ones the qethravox hands back in its voice. It has disadvantage on Wisdom (Insight) checks and on saving throws against being charmed or frightened by the qethravox. A creature that is steering by an external shared anchor it has agreed to obey over its own conviction — a heading called and trusted from outside its own head, a companion's grip, a paid-out rope — ignores this disadvantage, because the qethravox cannot spoil a bearing kept outside the body."
+  - name: "No Single Source"
+    text: "The qethravox's voice has no fixed origin in the rock. A creature that has not seen the qethravox this turn makes attack rolls against it with disadvantage, as the answer it is striking at seems to come from everywhere the galleries reach."
+actions:
+  - name: "Multiattack"
+    text: "The qethravox makes two attacks, only one of which can be a Lash. If The Wrong Answer is available, it can use that in place of one attack."
+  - name: "Returned Word"
+    text: "*Ranged Spell Attack:* +9 to hit, range 120 ft., one target that can hear or has called. *Hit:* 22 (4d8 + 4) psychic damage, and the target can't take reactions until the start of the qethravox's next turn."
+  - name: "Lash"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 14 (2d10 + 3) bludgeoning damage plus 7 (2d6) psychic damage, and a Large or smaller target is pulled up to 10 feet toward the qethravox."
+  - name: "The Wrong Answer (Recharge 5–6)"
+    text: "The qethravox returns the most recent call of each creature of its choice within 60 feet, bent and in that creature's own voice. Each target must make a DC 17 Wisdom saving throw, taking 28 (8d6) psychic damage on a failure, or half as much on a success. On a failure, the target is also seized by a false certainty until the end of its next turn, and the GM chooses one effect for it: the target spends its action moving as directly as it can toward the qethravox; or it treats the nearest creature as the qethravox and uses its action to attack that creature; or it is charmed by the qethravox. A target steering by an external shared anchor (as Returned in Your Own Voice) has advantage on the save, and on a success cannot be given a false certainty by the qethravox for 1 hour."
+reactions:
+  - name: "Wrong Answer Returned"
+    text: "When a creature the qethravox can sense within 60 feet speaks to be heard by another — a called heading, a warning, an order, a word of an agreed anchor — the qethravox returns the words wrong in the speaker's own voice. The speaker must succeed on a DC 17 Charisma saving throw or the communication does not reach its intended hearer this turn: an ally cannot act on the warning or order, and no creature can gain the benefit of a newly called external anchor against the qethravox until the start of the speaker's next turn."
