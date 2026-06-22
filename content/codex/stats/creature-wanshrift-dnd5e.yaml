@@ -1,0 +1,22 @@
+id: creature-wanshrift-dnd5e
+system: dnd5e
+variant: standard
+label: "Wanshrift"
+subtitle: "Tiny monstrosity (parasite), unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 13
+  hitDice: "5d4"
+  speed: { walk: 5, fly: 40 }
+abilities: { str: 4, dex: 16, con: 11, int: 3, wis: 12, cha: 6 }
+skills: { perception: 3, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Drawn to the Failing"
+    text: "The wanshrift has advantage on attack rolls against any creature that is below half its hit point maximum or is suffering one or more levels of exhaustion. It will not willingly close with a creature that is hale and aware of it — it has no defense against anything that can still pull it off."
+actions:
+  - name: "Siphon"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 5 (1d4 + 3) piercing damage, and the wanshrift attaches to the target. While attached, the wanshrift doesn't attack. Instead, at the start of each of its turns, the target takes 6 (1d6 + 3) necrotic damage as the parasite drinks the warmth and carried light out of it, and the target's hit point maximum is reduced by an equal amount until it finishes a long rest. The wanshrift detaches after it has drained 12 hit points this way, or if the target dies. The wanshrift can detach by moving up to half its speed. A creature, including the target, can use an action to detach it."

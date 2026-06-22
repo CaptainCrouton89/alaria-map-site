@@ -1,0 +1,36 @@
+id: quillsummons-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Quillsummons"
+subtitle: "Medium fiend (judicial spirit), lawful evil"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 50
+  hitDice: "9d8 + 9"
+  speed: { walk: 10, fly: 50, hover: true }
+abilities: { str: 10, dex: 17, con: 13, int: 12, wis: 14, cha: 13 }
+saves: { dex: 5, wis: 4 }
+skills: { acrobatics: 5, perception: 4, stealth: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["Deoric", "Common"]
+cr: 2
+traits:
+  - name: "Flyby"
+    text: "The quillsummons doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Homes on the Name"
+    text: "The quillsummons always knows the direction and distance to any creature whose true name it has been issued, so long as that creature is on the same plane — the name rides the prayer-current straight to the courier."
+  - name: "Service Is Served"
+    text: "Once the quillsummons touches a named creature with its writ (see Serve the Writ), the summons is served: the rest of the apparatus may lawfully act on that creature. Intercepting and destroying the quillsummons before it serves the writ denies the court its standing over the target."
+actions:
+  - name: "Multiattack"
+    text: "The quillsummons makes two Quill-Flense attacks, or one Quill-Flense attack and uses Serve the Writ."
+  - name: "Quill-Flense"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 40/120 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage from a volley of loosed writing-quills."
+  - name: "Serve the Writ"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature whose true name the quillsummons has been issued. *Hit:* 5 (1d6 + 2) force damage, and the target is Served — cited to the court so the rest of the apparatus can act on it."

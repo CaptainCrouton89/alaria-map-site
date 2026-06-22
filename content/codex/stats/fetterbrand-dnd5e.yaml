@@ -1,0 +1,30 @@
+id: fetterbrand-dnd5e
+system: dnd5e
+variant: standard
+label: "Fetterbrand"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 84
+  hitDice: "13d6 + 39"
+  speed: { walk: 10, climb: 30 }
+abilities: { str: 12, dex: 16, con: 16, int: 7, wis: 16, cha: 10 }
+saves: { dex: 6, con: 6 }
+skills: { stealth: 6, perception: 6 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 16 }
+languages: ["understands Deoric but can't speak"]
+cr: 5
+traits:
+  - name: "Binding-Word (Template)"
+    text: "The fetterbrand carries one fixed Deoric fetter-glyph. It executes that template exactly and cannot compose novel commands, alter the scope, or reason about the target beyond the glyph's fixed trigger."
+  - name: "Mark Outlives the Marker"
+    text: "The Unsanctified brand the fetterbrand burns persists even if the parasite is destroyed, and only a cleansing rite or re-sanctification removes it. The physical fetter is different: any restraint imposed by the fetterbrand ends when the fetterbrand dies, freeing the bound."
+actions:
+  - name: "Latch"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage, and the fetterbrand attaches to the target. While attached, the target is grappled (escape DC 14), and the fetterbrand moves with it."
+  - name: "Fetter the Unsanctified (Recharge 5–6)"
+    text: "One creature the fetterbrand is attached to, or one creature within 10 feet of it, must make a DC 14 Wisdom saving throw. On a failure, the target is restrained for 1 minute and branded Unsanctified. The restrained target repeats the saving throw at the end of each of its turns, ending the restraint on a success. The brand persists after the restraint ends."

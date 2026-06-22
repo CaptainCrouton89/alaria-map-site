@@ -1,0 +1,20 @@
+id: wanmatins-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Wanmatins"
+subtitle: "Tiny aberration (mote), unaligned"
+defense:
+  ac: 13
+  hp: 10
+  hitDice: "4d4"
+  speed: { walk: 0, fly: 30, hover: true }
+abilities: { str: 2, dex: 16, con: 10, int: 3, wis: 10, cha: 12 }
+senses: { passivePerception: 10 }
+languages: ["—"]
+cr: 0.25
+traits:
+  - name: "Drift"
+    text: "The wanmatin moves with the prayer-current and can hover. Reduced to 0 hit points, it simply disperses, leaving nothing behind."
+actions:
+  - name: "Mournful Touch"
+    text: "*Melee Spell Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 4 (1d4 + 1) psychic damage, and the target hums a stranger's grief — it can't take reactions until the end of its next turn."

@@ -1,0 +1,34 @@
+id: wendlane-dnd5e
+system: dnd5e
+variant: standard
+label: "Wendlane"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 82
+  hitDice: "11d10 + 22"
+  speed: { fly: 80, hover: true }
+abilities: { str: 13, dex: 18, con: 14, int: 4, wis: 14, cha: 7 }
+saves: { dex: 7 }
+skills: { perception: 5, stealth: 7 }
+damageResistances:
+  - "radiant"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Astral Buoyancy"
+    text: "The wendlane is native to the weightless astral medium. It can hover, ignores difficult terrain while flying, and has advantage on saving throws against effects that would move it against its will. When it drops to 0 hit points it drifts on the current rather than falling."
+  - name: "Flyby"
+    text: "The wendlane doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Husk-Blind"
+    text: "The wendlane cannot tell a soul housed in a living body from a will-less husk of the dead; it skims toward the brightest soul in reach. It has advantage on attack rolls against a creature that is shedding light or is the only living creature within 30 feet, and a living crew is endangered only because each living soul shines to it like the richest husk in the water."
+actions:
+  - name: "Multiattack"
+    text: "The wendlane makes three Raking Edge attacks. It typically does so on a single fast pass and then uses Cut and Drift to leave."
+  - name: "Raking Edge"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage as a light-charged edge flenses across it."
+bonusActions:
+  - name: "Cut and Drift"
+    text: "The wendlane takes the Dash or Disengage action."

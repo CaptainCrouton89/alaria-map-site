@@ -1,0 +1,31 @@
+id: bierdescant-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Bierdescant"
+subtitle: "Medium aberration (flyer), unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 82
+  hitDice: "11d10 + 22"
+  speed: { walk: 10, fly: 60 }
+abilities: { str: 14, dex: 18, con: 15, int: 6, wis: 16, cha: 10 }
+saves: { dex: 7, wis: 6 }
+skills: { perception: 6 }
+senses: { blindsight: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Flyby"
+    text: "The bierdescant doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Hunter of the Stolen"
+    text: "The bierdescant has advantage on Wisdom (Perception) checks to locate a creature that is carrying or siphoning song — a gallhymn, a wanmatin, a charmed pilgrim — and advantage on attack rolls against a gallhymn that is attached to something."
+actions:
+  - name: "Multiattack"
+    text: "The bierdescant makes one Beak attack and two Talon attacks."
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 9 (1d10 + 4) piercing damage plus 3 (1d6) psychic damage."
+  - name: "Talon"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 8 (1d8 + 4) slashing damage."
+  - name: "Keening Stoop (Recharge 5–6)"
+    text: "The bierdescant folds and dives, dragging a shriek of stolen song down a 30-foot line. Each creature in the line must make a DC 13 Constitution saving throw, taking 18 (4d8) psychic damage on a failed save, or half as much on a success. A gallhymn or wanmatin in the line automatically fails the save and is destroyed if the damage reduces it to 0 hit points."

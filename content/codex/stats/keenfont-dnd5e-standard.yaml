@@ -1,0 +1,38 @@
+id: keenfont-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Keenfont"
+subtitle: "Large aberration (spirit), neutral"
+defense:
+  ac: 16
+  acSource: "the song turns the blade"
+  hp: 178
+  hitDice: "21d8 + 84"
+  speed: { walk: 0, fly: 30, hover: true }
+abilities: { str: 6, dex: 16, con: 18, int: 14, wis: 20, cha: 22 }
+saves: { con: 8, wis: 9, cha: 10 }
+skills: { perception: 9, insight: 9 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 120, passivePerception: 19 }
+languages: ["all"]
+cr: 10
+traits:
+  - name: "Standing Song"
+    text: "The Keenfont has no body to move — it is a held chord of orphan grief. It moves through other creatures and objects as if they were difficult terrain, and takes 5 (1d10) force damage if it ends its turn inside an object."
+  - name: "Conductor"
+    text: "Allied spirits and motes within 60 feet that can hear the song have advantage on saving throws and can't be charmed or frightened. [LEADER]"
+  - name: "Made of Many Griefs"
+    text: "The first time each turn the Keenfont takes damage from a single source, that damage is halved — its self is spread thin across the thousands of mourned names that compose it, and no one blow lands on all of them."
+actions:
+  - name: "Multiattack"
+    text: "The Keenfont makes two Keening Strain attacks."
+  - name: "Keening Strain"
+    text: "*Ranged Spell Attack:* +10 to hit, range 60 ft., one target. *Hit:* 22 (3d10 + 6) psychic damage as a strand of the song lifts loose and wails through the target."
+  - name: "Antiphon of the Lost (Recharge 5–6)"
+    text: "The Keenfont raises every name it holds at once. Each creature in a 60-foot cone must make a DC 18 Wisdom saving throw, taking 36 (8d8) psychic damage on a failed save, or half as much on a success. A creature that fails is charmed by the song and must use its movement on each of its turns to move toward the Keenfont until the end of its next turn."

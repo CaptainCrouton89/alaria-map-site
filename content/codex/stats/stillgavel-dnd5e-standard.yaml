@@ -1,0 +1,38 @@
+id: stillgavel-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Stillgavel"
+subtitle: "Large fiend (judicial spirit), lawful evil"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 76
+  hitDice: "9d10 + 27"
+  speed: { walk: 30 }
+abilities: { str: 18, dex: 10, con: 16, int: 8, wis: 14, cha: 12 }
+saves: { str: 6, con: 5 }
+skills: { athletics: 6, perception: 4 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["Deoric", "Common"]
+cr: 4
+traits:
+  - name: "Bound to the Writ"
+    text: "The stillgavel acts only to enforce the one named sentence it has been set to. It ignores every creature except the condemned and anyone who physically interposes between it and the condemned. It can't be reasoned, bargained, or charmed off the writ."
+  - name: "Immovable Custody"
+    text: "The stillgavel has advantage on saving throws and ability checks against being moved, grappled, or knocked prone. A creature it has grappled can't be freed by another creature's Help action — only by escaping or by destroying the stillgavel."
+actions:
+  - name: "Multiattack"
+    text: "The stillgavel makes two Sentence-Maul attacks."
+  - name: "Sentence-Maul"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage. If the target is Large or smaller, it must succeed on a DC 14 Strength saving throw or be grappled (escape DC 14) as the stillgavel takes it into custody."
+  - name: "Take Into Custody"
+    text: "The stillgavel pins a creature it is grappling that is the condemned of its writ. The target is restrained until the grapple ends, and the stillgavel can still attack other interposing creatures while it maintains the pin."
+reactions:
+  - name: "Interpose"
+    text: "When the condemned of its writ tries to move out of the stillgavel's reach, the stillgavel moves up to its speed to remain between the condemned and its escape. This movement doesn't provoke opportunity attacks."

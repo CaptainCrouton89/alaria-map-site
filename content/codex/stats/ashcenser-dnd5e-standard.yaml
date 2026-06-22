@@ -1,0 +1,37 @@
+id: ashcenser-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ashcenser"
+subtitle: "Large elemental (psywind), unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 75
+  hitDice: "10d10 + 20"
+  speed: { walk: 10, fly: 40, hover: true }
+abilities: { str: 16, dex: 11, con: 15, int: 6, wis: 14, cha: 9 }
+saves: { con: 4, wis: 4 }
+skills: { perception: 4 }
+damageResistances:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Carrion of Dead Worship"
+    text: "The ashcenser senses spent and failed worship — prayer that has died on the current with nowhere left to climb — within 1 mile, and unerringly drifts toward the richest collection of it. It ignores living creatures it is not actively fighting."
+  - name: "Gorge"
+    text: "When the ashcenser starts its turn in an eddy of spent prayer (a region the GM designates), or whenever it reduces a creature that was concentrating, praying, or casting to 0 hit points, it regains 9 (2d8) hit points."
+actions:
+  - name: "Multiattack"
+    text: "The ashcenser makes two Raking Censer attacks."
+  - name: "Raking Censer"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage as its trailing gut of ground ash drags across the target."
+  - name: "Smother-Smoke (Recharge 5–6)"
+    text: "The ashcenser voids a 30-foot cone of choking devotional ash. Each creature in the area must make a DC 12 Constitution saving throw, taking 18 (4d8) psychic damage and being blinded and poisoned until the end of its next turn on a failure, or half as much damage and no other effect on a success."
+reactions:
+  - name: "Tollkeeper's Reach"
+    text: "When a creature the ashcenser can see moves out of its reach, or moves more than 5 feet while within its reach, the ashcenser makes one Raking Censer attack against it."

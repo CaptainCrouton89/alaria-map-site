@@ -1,0 +1,41 @@
+id: falsethurible-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Falsethurible"
+subtitle: "Medium aberration (psywind parasite), neutral evil"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 97
+  hitDice: "15d8 + 30"
+  speed: { walk: 5, fly: 40, hover: true }
+abilities: { str: 10, dex: 14, con: 15, int: 15, wis: 17, cha: 16 }
+saves: { wis: 6, cha: 6 }
+skills: { perception: 6, deception: 6, arcana: 5 }
+damageResistances:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+senses: { blindsight: 60, passivePerception: 16 }
+languages: ["Deoric", "telepathy 120 ft."]
+cr: 6
+traits:
+  - name: "Reads the Thread"
+    text: "The falsethurible knows the intended recipient of any prayer, spell, or psy-magic working that passes within 60 feet of it, and the true heading of every current it is spliced into. It can't be surprised by a creature that is casting, praying, or concentrating."
+  - name: "Bonded Address"
+    text: "The falsethurible is bonded to one reserve — a daemon's hoard, chosen when it first splices in, or fixed by a working hand. Every prayer it misroutes is re-aimed there. While bonded it has advantage on saving throws against being moved or banished from its current."
+  - name: "Innate Spellcasting"
+    text: |
+      The falsethurible's innate spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). It can innately cast the following spells, requiring no material components:
+
+      - At will: *message*, *command*, *dissonant whispers*
+      - 3/day each: *hold person*, *crown of madness*
+      - 1/day: *confusion*
+actions:
+  - name: "Multiattack"
+    text: "The falsethurible makes two Prayer-Hook attacks."
+  - name: "Prayer-Hook"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 9 (2d6 + 2) piercing damage. If the target cast a spell or prayed since the start of its last turn, it is grappled (escape DC 14) by the barbed thread, and while grappled this way it can't cast a spell that targets only itself or one other creature without the falsethurible choosing the target."
+reactions:
+  - name: "Misroute"
+    text: "When a creature the falsethurible can see within 60 feet casts a spell that targets one or more creatures, the falsethurible re-aims it: the caster's spell instead targets different creatures of the falsethurible's choice, chosen within the spell's range and area. The falsethurible can't use this reaction again until the start of its next turn."

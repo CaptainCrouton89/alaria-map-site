@@ -1,0 +1,42 @@
+id: creature-searpenance-dnd5e
+system: dnd5e
+variant: standard
+label: "Searpenance"
+subtitle: "Medium monstrosity (light-husk), unaligned"
+defense:
+  ac: 15
+  acSource: "seared husk"
+  hp: 97
+  hitDice: "13d8 + 39"
+  speed: { walk: 20, fly: 50 }
+abilities: { str: 16, dex: 16, con: 16, int: 5, wis: 12, cha: 11 }
+saves: { dex: 6, con: 6 }
+skills: { perception: 4 }
+damageVulnerabilities:
+  - "necrotic"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "radiant"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Light-Kept Husk"
+    text: "The searpenance reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that would restore it to life or lay it to rest find nothing to act on — its three strands left cleanly at death and nothing of the person remains. It is animated solely by the oath-light it was over-filled with, and persists only while that light burns."
+  - name: "Glare-Hidden"
+    text: "While in bright light, the searpenance has advantage on Dexterity (Stealth) checks to hide, even while observed and in the open, dropping into a field of glare too strong to look at directly before it stoops."
+actions:
+  - name: "Multiattack"
+    text: "The searpenance makes two Talon attacks."
+  - name: "Talon"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage plus 3 (1d6) radiant damage."
+  - name: "Sunder the Cord"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target carrying a light source, a light-shedding magic item, or an active light-based blessing. *Hit:* 7 (1d8 + 3) radiant damage, and one such light the target carries is drained dark until the target finishes a short rest. The searpenance robs the carried light rather than the life, and beats clear once it has."
+  - name: "Reave the Light (Recharge 5–6)"
+    text: "The searpenance looses the brightness it owes in a 30-foot cone of scouring glare. Each creature in the area must make a DC 14 Constitution saving throw, taking 27 (6d8) radiant damage on a failed save, or half as much on a success. A creature that fails can't regain hit points until the end of its next turn, and any light-based blessing or spell it is sustaining ends as the searpenance reaves the grace out of it."

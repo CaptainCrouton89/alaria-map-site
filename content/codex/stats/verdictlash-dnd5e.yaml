@@ -1,0 +1,41 @@
+id: verdictlash-dnd5e
+system: dnd5e
+variant: standard
+label: "Verdictlash"
+subtitle: "Medium aberration, lawful evil"
+defense:
+  ac: 14
+  hp: 90
+  hitDice: "12d8 + 36"
+  speed: { walk: 30, fly: 40, hover: true }
+abilities: { str: 9, dex: 14, con: 16, int: 13, wis: 18, cha: 14 }
+saves: { wis: 7, con: 6 }
+skills: { perception: 7, insight: 7 }
+damageResistances:
+  - "radiant"
+conditionImmunities:
+  - "blinded"
+senses: { truesight: 30, darkvision: 120, passivePerception: 17 }
+languages: ["Deoric", "telepathy 60 ft."]
+cr: 6
+traits:
+  - name: "Sees the Defiled"
+    text: "The verdictlash knows whether a creature it can see holds legitimate sanctity or a remembered name. It has advantage on attack rolls against any creature branded Defiled or Unsanctified."
+  - name: "Scouring Light"
+    text: "The verdictlash's workings ignore wards created by sanctified ground. It sheds bright light in a 20-foot radius; the light is over-bright and painful, leaving clean-edged shadows and burned outlines."
+  - name: "Innate Spellcasting"
+    text: |
+      The verdictlash's innate spellcasting ability is Wisdom (spell save DC 15, +7 to hit with spell attacks). It can innately cast the following spells, requiring no material components:
+
+      - At will: *light*
+      - 3/day each: *guiding bolt*, *see invisibility*
+      - 1/day: *daylight*
+actions:
+  - name: "Multiattack"
+    text: "The verdictlash makes two Scourging Lash attacks."
+  - name: "Scourging Lash"
+    text: "*Ranged Spell Attack:* +7 to hit, range 120 ft., one target. *Hit:* 11 (2d10) radiant damage plus 7 (2d6) psychic damage."
+  - name: "Brand of Defilement (Recharge 5–6)"
+    text: "One creature the verdictlash can see within 60 feet must make a DC 15 Wisdom saving throw. On a failure, the target takes 27 (6d8) radiant damage and bears a Defiled stigma. While stigmatized, the creature is revealed, can't benefit from sanctuary, and custodians have advantage on checks to find it and on attack rolls against it. The stigma is lifted by *remove curse* or a cleansing rite. On a success, the target takes half as much damage and is not stigmatized."
+  - name: "Strip Sanctuary (1/Day)"
+    text: "The verdictlash scours one sanctified ward or sanctuary effect it can see within 60 feet. The effect ends."

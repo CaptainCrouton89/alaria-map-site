@@ -1,0 +1,37 @@
+id: scarhalo-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Scarhalo"
+subtitle: "Large elemental (miracle-scar), unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 135
+  hitDice: "18d10 + 36"
+  speed: { walk: 10, fly: 80, hover: true }
+abilities: { str: 14, dex: 17, con: 15, int: 6, wis: 16, cha: 14 }
+saves: { dex: 6, wis: 6 }
+skills: { perception: 6 }
+damageImmunities:
+  - "radiant"
+conditionImmunities:
+  - "blinded"
+senses: { darkvision: 120, blindsight: 30, passivePerception: 16 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Grace-Banked Halo"
+    text: "The scarhalo sheds bright light in a 20-foot radius and dim light for an additional 20 feet — the grace it has drawn off the scar, banked as a corona around its body. While it has its halo, it can use Grace-Lance. Cutting the halo from a downed scarhalo while it is still bright yields grace that functions as a single casting of *lesser restoration*, or restores 34 hit points, once: a minor miracle, harvested. Extracting it requires a successful DC 15 Dexterity check with proper tools or a DC 15 Intelligence (Arcana) check. On a failure the banked grace discharges all at once, dealing 35 (10d6) radiant damage to each creature within 15 feet (DC 16 Dexterity saving throw for half)."
+  - name: "Scar-Bound"
+    text: "The scarhalo will not willingly leave the miracle-scar it nests in for as long as the scar still bleeds grace, and holds the nest against rivals while the grace runs."
+  - name: "Flyby"
+    text: "The scarhalo doesn't provoke opportunity attacks when it flies out of an enemy's reach. It works the drifts of the current in stoops, taking mothgilds and even ashcensers on the dive."
+actions:
+  - name: "Multiattack"
+    text: "The scarhalo makes one Talon attack and one Searing Mote attack, or two Talon attacks."
+  - name: "Talon"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 9 (1d10 + 2) slashing damage."
+  - name: "Searing Mote"
+    text: "*Ranged Spell Attack:* +6 to hit, range 80 ft., one target. *Hit:* 13 (3d8) radiant damage."
+  - name: "Grace-Lance (Recharge 5–6)"
+    text: "The scarhalo discharges its banked halo down a 120-foot line that is 5 feet wide. Each creature in the line must make a DC 14 Dexterity saving throw, taking 36 (8d8) radiant damage on a failed save, or half as much on a success. Its halo goes dim until it banks fresh grace from the scar."

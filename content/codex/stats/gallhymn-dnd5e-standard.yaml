@@ -1,0 +1,23 @@
+id: gallhymn-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Gallhymn"
+subtitle: "Tiny aberration (parasite), unaligned"
+defense:
+  ac: 13
+  hp: 18
+  hitDice: "5d4 + 5"
+  speed: { walk: 5, fly: 30, hover: true }
+abilities: { str: 4, dex: 15, con: 12, int: 3, wis: 12, cha: 6 }
+skills: { stealth: 4, perception: 3 }
+senses: { blindsight: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Siphon the Song"
+    text: "While attached to a song-creature, a prayer-current, or a creature concentrating on a spell, the gallhymn drains the working. It regains 5 (2d4) hit points at the start of each of its turns while attached."
+  - name: "Soured Patch"
+    text: "The gallhymn's space and the air within 10 feet of it is muffled. A creature that casts a spell with a verbal component or sends a telepathic message in that area must succeed on a DC 11 Wisdom saving throw or the casting or message fails and the action is wasted. [CONTROLLER]"
+actions:
+  - name: "Drinking Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage, and the gallhymn attaches to the target (see Siphon the Song). While attached its AC drops to 11 and it moves with the target."

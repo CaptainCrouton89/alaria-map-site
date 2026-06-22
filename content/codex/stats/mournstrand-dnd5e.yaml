@@ -1,0 +1,36 @@
+id: mournstrand-dnd5e
+system: dnd5e
+variant: standard
+label: "Mournstrand"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 68
+  hitDice: "8d10 + 24"
+  speed: { fly: 30, hover: true }
+abilities: { str: 17, dex: 8, con: 16, int: 3, wis: 12, cha: 5 }
+saves: { con: 5 }
+skills: { perception: 3 }
+damageResistances:
+  - "radiant"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Astral Buoyancy"
+    text: "The mournstrand is native to the weightless astral medium. It can hover, ignores difficult terrain while flying, and has advantage on saving throws against effects that would move it against its will. When it drops to 0 hit points it drifts on the current rather than falling."
+  - name: "Husk-Blind"
+    text: "The mournstrand cannot tell a soul still housed in a living body from a will-less husk of the dead; it simply turns toward the brightest soul in reach. It has advantage on attack rolls against a creature that is shedding light or is the only living creature within 30 feet, and it cannot be made to treat such a creature as anything but food."
+  - name: "Pack Feeder"
+    text: "The mournstrand has advantage on a melee attack roll against a creature if at least one other mournstrand is within 5 feet of the creature and isn't incapacitated."
+actions:
+  - name: "Multiattack"
+    text: "The mournstrand makes one Rake attack and one Crowd attack."
+  - name: "Rake"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 12 (2d8 + 3) slashing damage as the gill-rakers drag across it."
+  - name: "Crowd"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one Large or smaller target. *Hit:* 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 13) as the mournstrand leans its bulk over it and pins it into the throng. Until the grapple ends the target is restrained and takes 7 (2d6) slashing damage at the start of each of its turns from the working rakers. The mournstrand can keep only one creature grappled this way at a time."
+reactions:
+  - name: "Hold the Bank"
+    text: "When a creature the mournstrand can see moves out of its reach without taking the Disengage action, the mournstrand makes one Rake attack against it."

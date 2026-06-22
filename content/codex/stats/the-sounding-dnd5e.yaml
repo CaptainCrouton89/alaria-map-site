@@ -1,0 +1,64 @@
+id: the-sounding-dnd5e
+system: dnd5e
+variant: standard
+label: "The Sounding"
+subtitle: "Gargantuan monstrosity (titan), unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 297
+  hitDice: "18d20 + 108"
+  speed: { fly: 60, hover: true }
+abilities: { str: 26, dex: 10, con: 22, int: 5, wis: 16, cha: 12 }
+saves: { str: 13, con: 11, wis: 8 }
+skills: { perception: 13, stealth: 5 }
+damageResistances:
+  - "radiant, cold"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 120, darkvision: 240, passivePerception: 23 }
+languages: ["—"]
+cr: 14
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Sounding fails a saving throw, it can choose to succeed instead."
+  - name: "Hole in the Light"
+    text: "In the lit drift of the deep Astral, the Sounding reads as an absence of glow — a dark patch the eye takes for empty water. It has advantage on Dexterity (Stealth) checks made to hold still, and a creature that has not already noticed it has disadvantage on the Wisdom (Perception) check to do so. If the Sounding is hidden from a creature when it attacks, that attack is made with advantage and counts as a surprise even mid-encounter."
+  - name: "Astral Leviathan"
+    text: "The Sounding is native to the weightless astral medium. It can hover, ignores difficult terrain, has advantage on saving throws against effects that would move it against its will, and does not fall. When it drops to 0 hit points it does not sink; it drifts apart slowly, expelling any swallowed creatures into the surrounding space (no longer restrained) and loosing the pent reservoir of un-dissolved soul-light it carried as a bloom of will-less husks — a sudden, drifting glow that draws the scavengers of the deep into a days-long frenzy."
+actions:
+  - name: "Multiattack"
+    text: "The Sounding makes one Bite attack and one Sweep attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 15 ft., one target. *Hit:* 30 (4d10 + 8) piercing damage. If the target is Huge or smaller, it is grappled (escape DC 19). Until this grapple ends the target is restrained, and the Sounding can't Bite another target."
+  - name: "Sweep"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 20 ft., one target. *Hit:* 23 (3d8 + 8) bludgeoning damage, and the target must succeed on a DC 21 Strength saving throw or be pushed up to 20 feet and knocked tumbling (treat as prone in the weightless medium)."
+  - name: "Swallow"
+    text: "The Sounding makes one Bite attack against a Large or smaller creature it is grappling. If it hits, the target is swallowed and the grapple ends. A swallowed creature is blinded and restrained, has total cover against attacks and effects from outside the Sounding, and takes 28 (8d6) bludgeoning damage from the crush of the deep at the start of each of the Sounding's turns. If the Sounding takes 35 damage or more on a single turn from a creature inside it, it must succeed on a DC 20 Constitution saving throw at the end of that turn or expel all swallowed creatures, which fall free into a space within 10 feet. If the Sounding dies, a swallowed creature is expelled and is no longer restrained."
+  - name: "Sound (Recharge 5–6)"
+    text: "The Sounding drops into the dense deep with everything it holds, descending out of reach. It moves up to twice its fly speed straight down, doesn't provoke opportunity attacks, and carries any grappled or swallowed creatures with it. Swallowed creatures are borne down toward the Astraeva sink and can be recovered only by killing the Sounding before it returns to feed; a grappled creature can attempt to break free as the dark closes, but does so with disadvantage."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Sounding makes a Wisdom (Perception) check."
+  - name: "Surge"
+    text: "The Sounding moves up to half its fly speed without provoking opportunity attacks."
+  - name: "Wake (Costs 2 Actions)"
+    text: "The Sounding heaves its bulk through the drift. Each creature within 20 feet must succeed on a DC 21 Dexterity saving throw or take 19 (3d8 + 6) bludgeoning damage and be pushed 15 feet away from the Sounding."
+lairIntro: "On initiative count 20 (losing initiative ties), the Sounding takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "The Drift Stampedes"
+    text: "The husks of the deep flee the apex all at once. The space within 60 feet of the Sounding fills with a panicked crowd of drifting husks, becoming heavily obscured until the next lair action; the Sounding ignores this obscurement."
+  - name: "The Dark Closes"
+    text: "The light goes out of a stretch of the deep. Each creature within 30 feet of the Sounding that relies on sight must succeed on a DC 16 Wisdom saving throw or be unable to see anything more than 10 feet away until initiative count 20 on the next round."
+  - name: "The Sink Pulls"
+    text: "The pull of the deep source strengthens. Each creature within 60 feet of the Sounding must succeed on a DC 16 Strength saving throw or be dragged 20 feet straight down, toward the brightening dark below."
+regionalEffects:
+  - name: "Husk-Thin Water"
+    text: "Within 6 miles of the Sounding's deep, the drift of husks is eaten bare — a stretch of the soul-sea that should teem reads strangely empty, and the feeders that work the drift avoid it without knowing why."
+  - name: "Dead Reckoning Fails"
+    text: "Within 6 miles, the intuitions a deep pilot navigates by go quiet. A current the apex has emptied gives no read; captains lose the feel of the route and drift off their bearings, and the leg cannot be run on instinct the way every other leg can."
+  - name: "The Cold Patch"
+    text: "Within 1 mile, the water is colder and darker than the surrounding sea, and the light of a lantern or a husk seems to fall short and gutter. Should the Sounding be killed or driven from the deep, these effects fade over the course of 1d10 days — though the killing of one fills its water with a bloom of freed husks long before the cold lifts."

@@ -1,0 +1,36 @@
+id: vergepeal-dnd5e
+system: dnd5e
+variant: standard
+label: "Swarm of Vergepeals"
+subtitle: "Medium swarm of Tiny aberrations, unaligned"
+defense:
+  ac: 12
+  hp: 27
+  hitDice: "6d8"
+  speed: { walk: 10, fly: 30, hover: true }
+abilities: { str: 6, dex: 15, con: 10, int: 5, wis: 12, cha: 8 }
+skills: { perception: 3 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, passivePerception: 13 }
+languages: ["understands Deoric but can't speak"]
+cr: 0.25
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny aberration. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Peal of Summons"
+    text: "A creature branded or Unsanctified within 30 feet of the swarm can't hide or benefit from being unseen, and the custodians know its location. If the swarm is deafened or in a silenced area, this trait fails."
+  - name: "Drawn to the Marked"
+    text: "The swarm knows the direction to the nearest branded or Unsanctified creature within 300 feet and moves toward it by the shortest open route."
+actions:
+  - name: "Tolling Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 7 (2d6) piercing damage, or 3 (1d6) if the swarm has half its hit points or fewer."

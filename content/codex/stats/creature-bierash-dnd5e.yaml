@@ -1,0 +1,35 @@
+id: creature-bierash-dnd5e
+system: dnd5e
+variant: standard
+label: "Bierash"
+subtitle: "Large monstrosity (scavenger), unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 75
+  hitDice: "10d10 + 20"
+  speed: { walk: 30, burrow: 10 }
+abilities: { str: 17, dex: 12, con: 15, int: 4, wis: 14, cha: 6 }
+saves: { con: 4 }
+skills: { perception: 4, stealth: 5 }
+damageResistances:
+  - "radiant"
+senses: { darkvision: 60, tremorsense: 30, passivePerception: 14 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "False Heap"
+    text: "While the bierash remains motionless among ash, cairn-rubble, scree, or pyre-leavings, it is indistinguishable from an ordinary heap, down to its cold. It can take the Hide action even while being observed in such cover, and a creature must succeed on a DC 16 Wisdom (Perception) check to recognize it as a living thing before it strikes."
+  - name: "Deadly Ambush"
+    text: "The bierash has advantage on attack rolls against any creature that has not yet taken a turn in combat. If it hits a surprised creature with its Maw, that creature is also grappled (escape DC 13)."
+  - name: "Carrion-Sense"
+    text: "The bierash can pinpoint by scent the location of any dead, dying, or grace-bearing creature within 1 mile, and it will hold a burn-ground for days waiting for the road to deliver one."
+  - name: "Disgorged Grace"
+    text: "When the bierash drops to 0 hit points, its gorged crop ruptures and the banked grace discharges all at once. Each creature within 15 feet must make a DC 13 Constitution saving throw, taking 18 (4d8) radiant damage and being blinded until the end of its next turn on a failed save, or half as much damage and no blindness on a success. What remains is a cooled, inert lump of rendered grace that can be recovered once the flare subsides."
+actions:
+  - name: "Multiattack"
+    text: "The bierash makes two attacks: one with its Maw and one with its Rake."
+  - name: "Maw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 14 (2d10 + 3) piercing damage."
+  - name: "Rake"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage. If the target is a Large or smaller creature, it is grappled (escape DC 13)."

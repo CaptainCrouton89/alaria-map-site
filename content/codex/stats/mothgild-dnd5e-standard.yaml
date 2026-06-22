@@ -1,0 +1,31 @@
+id: mothgild-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mothgild"
+subtitle: "Tiny elemental (psywind), unaligned"
+defense:
+  ac: 13
+  acSource: "natural agility"
+  hp: 21
+  hitDice: "6d4 + 6"
+  speed: { walk: 5, fly: 60, hover: true }
+abilities: { str: 3, dex: 16, con: 12, int: 4, wis: 12, cha: 7 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "radiant"
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Flyby"
+    text: "The mothgild doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Prayerlit"
+    text: "The mothgild sheds dim light in a 5-foot radius. Adrift in the open sky-lanes it reads as one more fleck of the shimmer climbing the current, and it has advantage on Dexterity (Stealth) checks made to hide while aloft."
+  - name: "Current Sense"
+    text: "The mothgild unerringly senses the direction of the nearest thick worship — a fervent prayer, a working of psy-magic, a hard-drawn spell — within 1 mile, and grazes toward it. It has no other notable senses and is effectively blind to anything that is not lit on the current."
+actions:
+  - name: "Charge-Spark"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) radiant damage."
+  - name: "Drift-Mark"
+    text: "The mothgild settles on a creature it can reach that is concentrating on a spell, praying, or otherwise lit on the current. Until the mothgild is removed (an action) or killed, that creature sheds the mothgild's dim light and can't benefit from being hidden by darkness or obscurement. A creature so marked can be located on the prayer-current from up to 1 mile away by anything that hunts it."

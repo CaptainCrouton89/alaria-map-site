@@ -1,0 +1,31 @@
+id: lastvigil-dnd5e
+system: dnd5e
+variant: standard
+label: "Lastvigil"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "7d8 + 14"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 12, dex: 16, con: 14, int: 5, wis: 14, cha: 7 }
+saves: { dex: 5 }
+skills: { stealth: 5, perception: 4 }
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Carrion of the Condemned"
+    text: "The lastvigil has advantage on Wisdom (Perception) checks to locate a site of permanent death, or a soul or shadow anchor-vessel, within 1 mile. It is drawn toward such a thing and will travel far to reach it."
+  - name: "Anchor-Eater"
+    text: "Given one minute undisturbed, the lastvigil can devour a soul or shadow anchor-vessel. Once an anchor is eaten the tether it held is gone: the spirit it would have let return can never return, and divination that depends on the anchor fails."
+  - name: "Ambusher"
+    text: "The lastvigil has advantage on attack rolls against any creature that has not yet taken a turn in combat. When it hits such a creature, the attack deals an extra 7 (2d6) damage."
+actions:
+  - name: "Multiattack"
+    text: "The lastvigil makes one Bite attack and one Claws attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) piercing damage."
+  - name: "Claws"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) slashing damage."

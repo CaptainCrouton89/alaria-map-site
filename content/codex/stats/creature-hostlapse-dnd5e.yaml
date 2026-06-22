@@ -1,0 +1,52 @@
+id: creature-hostlapse-dnd5e
+system: dnd5e
+variant: standard
+label: "Hostlapse"
+subtitle: "Large monstrosity (aggregate), unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 180
+  hitDice: "19d10 + 76"
+  speed: { fly: 30, hover: true }
+abilities: { str: 12, dex: 14, con: 18, int: 16, wis: 18, cha: 18 }
+saves: { wis: 8, cha: 8 }
+skills: { insight: 8, perception: 8, persuasion: 8 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "psychic, poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+senses: { darkvision: 120, passivePerception: 18 }
+languages: ["Common", "telepathy 120 ft."]
+cr: 11
+traits:
+  - name: "Aggregate Mind"
+    text: "The hostlapse is not one mind but a congealed multitude. Any spell or effect that targets, senses, reads, or controls a single mind — such as *detect thoughts*, *hold monster*, or *dominate* — reaches only one of the countless longings within it and has no effect on the whole. The hostlapse can't be surprised."
+  - name: "Made of Failure"
+    text: "The hostlapse has no true name, no spirit-strand, and no reserve of worship. It is not undead, not a daemon, and not a spirit; magic that turns, rebukes, lays to rest, raises, or unsays finds nothing to act on, and it cannot be bargained with, for it has no self — only a pull. When it drops to 0 hit points, its coherence scatters into loose prayer-current and disperses. Where the failures that formed it continue, it sets again over 1d4 months, no smaller for having been broken."
+  - name: "Innate Spellcasting"
+    text: |
+      The hostlapse's innate spellcasting ability is Wisdom (spell save DC 16, +8 to hit with spell attacks). It can innately cast the following spells, requiring no components, each surfacing as the pull felt from inside:
+
+      - At will: *detect thoughts*, *dissonant whispers*
+      - 3/day each: *hold person*, *fear*
+      - 1/day each: *mass suggestion*, *dominate person*
+actions:
+  - name: "Multiattack"
+    text: "The hostlapse makes two Grasping Longing attacks."
+  - name: "Grasping Longing"
+    text: "*Melee Spell Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 17 (3d8 + 4) psychic damage, and the target is pulled up to 10 feet straight toward the hostlapse if it is Large or smaller."
+  - name: "Litany of the Unarrived (Recharge 5–6)"
+    text: "The hostlapse looses the longing of everyone within it in a 30-foot cone. Each creature in the area must make a DC 16 Wisdom saving throw, taking 36 (8d8) psychic damage on a failed save, or half as much on a success. A creature that fails is also compelled toward the hostlapse: until the end of its next turn, it must use its movement only to approach the hostlapse by the most direct route, and it can't willingly move away."
+bonusActions:
+  - name: "Marshal the Lapsed"
+    text: "The hostlapse calls one allied creature within 60 feet that can sense it — a searpenance, a wanshrift, or another of its court. That ally can immediately use its reaction to move up to its speed and make one attack."

@@ -1,0 +1,44 @@
+id: oathseal-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Oathseal"
+subtitle: "Large fiend (judicial spirit), lawful evil"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 142
+  hitDice: "15d10 + 60"
+  speed: { walk: 30, fly: 30, hover: true }
+abilities: { str: 16, dex: 12, con: 18, int: 17, wis: 18, cha: 20 }
+saves: { wis: 8, cha: 9 }
+skills: { insight: 8, intimidation: 9, perception: 8 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+senses: { darkvision: 120, truesight: 30, passivePerception: 18 }
+languages: ["Deoric", "Common", "telepathy 120 ft."]
+cr: 9
+traits:
+  - name: "Reads the True Name"
+    text: "The oathseal's truesight lets it perceive the true name written into any spirit within 30 feet. A creature whose true name the oathseal has read can't hide from it by any means and gains no benefit from being invisible to it."
+  - name: "Sealed into the Record"
+    text: "A creature the oathseal has bound into the column remains bound while its sentence stands in the court. Destroying the oathseal does not lift a sentence it has already set — the binding is written into the condemned's own name, not held in the oathseal's body."
+  - name: "Spirit, Not Risen"
+    text: "The oathseal is neither living nor undead. It is immune to effects that turn, rebuke, command, raise, or lay to rest the undead, and to any effect that would settle a restless spirit."
+  - name: "Innate Spellcasting"
+    text: |
+      The oathseal's innate spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). It can innately cast the following spells, requiring no material components:
+
+      - At will: *command*
+      - 3/day: *hold person*
+      - 1/day each: *hold monster*, *geas*
+actions:
+  - name: "Multiattack"
+    text: "The oathseal makes two Chain-Seal attacks, or one Chain-Seal attack and uses Pronounce the Sentence if it is available."
+  - name: "Chain-Seal"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) force damage, and the target must succeed on a DC 17 Strength saving throw or be restrained by spectral chain-seals until the end of the oathseal's next turn."
+  - name: "Pronounce the Sentence (Recharge 5–6)"
+    text: "The oathseal reads the verdict against one creature it can see within 60 feet whose true name it has read. The target must make a DC 17 Wisdom saving throw. On a failure, it takes 18 (4d8) psychic damage and is compelled, as the spell *geas*, to carry out the terms of its sentence; on a success, it takes half as much damage and is not compelled."

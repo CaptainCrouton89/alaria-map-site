@@ -1,0 +1,39 @@
+id: wanlumen-dnd5e
+system: dnd5e
+variant: standard
+label: "Wanlumen"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "light-scattering membrane"
+  hp: 142
+  hitDice: "15d10 + 60"
+  speed: { fly: 30, hover: true }
+abilities: { str: 10, dex: 14, con: 18, int: 7, wis: 16, cha: 20 }
+saves: { con: 8, wis: 7 }
+skills: { perception: 7, stealth: 6 }
+damageResistances:
+  - "radiant, necrotic"
+conditionImmunities:
+  - "charmed"
+  - "blinded"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 9
+traits:
+  - name: "Astral Buoyancy"
+    text: "The wanlumen is native to the weightless astral medium. It can hover, ignores difficult terrain while drifting, and has advantage on saving throws against effects that would move it against its will. When it drops to 0 hit points it drifts on the current rather than falling."
+  - name: "Dimming Field"
+    text: "While the wanlumen lives, it draws the light out of everything within 20 feet, and the air there dulls and grows lethargic. A creature that starts its turn within 20 feet must succeed on a DC 17 Charisma saving throw or take 9 (2d8) necrotic damage as its own light is drawn off and, until the start of its next turn, have its speed halved, be unable to take reactions, and have disadvantage on attack rolls — the placid first waning. A creature that has been emptied to the husk-state (see Draw Light) has no light left to take and is unaffected."
+  - name: "Husk-Blind"
+    text: "The wanlumen cannot tell a soul housed in a living body from a will-less husk of the dead; it latches toward the brightest soul in reach. A living creature shedding light, or the only living creature within 30 feet, is treated as the brightest thing in the water, and the wanlumen cannot be made to regard such a creature as anything but a latch."
+actions:
+  - name: "Multiattack"
+    text: "The wanlumen makes two Tendril attacks. If it has a creature latched, it can replace one Tendril attack with Draw Light."
+  - name: "Tendril"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 9 (2d6 + 2) bludgeoning damage plus 7 (2d6) necrotic damage as the fringe drinks at the light. If the target is Large or smaller, it is grappled (escape DC 14) and the wanlumen latches on, moving with the target. Until the latch ends the target is restrained, and the wanlumen has advantage on Draw Light against it. The wanlumen can latch onto only one creature at a time."
+  - name: "Draw Light"
+    text: "The wanlumen draws the soul-light out of one creature latched to it or within 5 feet. The target must make a DC 17 Constitution saving throw, taking 18 (4d8) necrotic damage on a failed save, or half as much on a success. On a failure its hit point maximum is reduced by an amount equal to the damage taken, as the light wanes out of it toward a placid, biddable calm. While its hit point maximum remains above 0, this reduction ends if the wanlumen dies or the creature is the target of a *greater restoration*, and over the following days the drawn light brightens back into it. A creature whose hit point maximum drops to 0 this way does not die — it falls still and emptied of will, a living husk, breathing but no longer anyone. Past this threshold the husk-state does not lift: it is not undone by the wanlumen's death or by *greater restoration*."
+reactions:
+  - name: "Hold the Latch"
+    text: "When a creature latched to the wanlumen attempts to move away or breaks the grapple, the wanlumen makes one Tendril attack against it."

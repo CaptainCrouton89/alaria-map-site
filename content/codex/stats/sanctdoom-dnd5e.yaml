@@ -1,0 +1,36 @@
+id: sanctdoom-dnd5e
+system: dnd5e
+variant: standard
+label: "Sanctdoom"
+subtitle: "Large aberration (daemon-spawned), lawful evil"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 136
+  hitDice: "16d10 + 48"
+  speed: { walk: 40 }
+abilities: { str: 20, dex: 11, con: 16, int: 12, wis: 18, cha: 14 }
+saves: { str: 8, con: 6, wis: 7 }
+skills: { athletics: 8, perception: 7, insight: 7 }
+damageResistances:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 120, passivePerception: 17 }
+languages: ["Deoric", "telepathy 60 ft."]
+cr: 8
+traits:
+  - name: "Consecrated Ground"
+    text: "The sanctdoom is bound to the one precinct it keeps. It has advantage on attack rolls while within that precinct, and it can't be moved out of it against its will by any effect. It will not pursue beyond the ground it holds."
+  - name: "Sanction"
+    text: "The sanctdoom has advantage on attack rolls against any creature that is branded Unsanctified, Defiled, or Excommunicate."
+  - name: "Sanctuary's Anchor"
+    text: "The consecration the sanctdoom holds depends on the sanctdoom. When it dies, that consecration fails: over the next minute, every ward and sanctified effect bound to its precinct collapses, the shelter it kept gives way, and whatever the consecration barred crosses freely back in."
+actions:
+  - name: "Multiattack"
+    text: "The sanctdoom makes two Reliquary Maul attacks."
+  - name: "Reliquary Maul"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage plus 4 (1d8) radiant damage. If the target is Large or smaller, the sanctdoom can choose to grapple it (escape DC 16) instead of dealing the bludgeoning damage, taking it into custody."
+  - name: "Cast Out (Recharge 5–6)"
+    text: "The sanctdoom pronounces excommunication on one creature it can see within 30 feet. The target must make a DC 15 Wisdom saving throw, taking 27 (6d8) radiant and psychic damage on a failure, or half as much on a success. On a failure the target is also Excommunicate: it can gain no benefit from any sanctuary or sanctified ward, the custodians of the precinct gain no obstruction from cover or concealment when acting against it, and it can't become invisible or hidden from them. The condition ends if the target is the subject of *remove curse* or a re-consecration rite."

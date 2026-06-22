@@ -1,0 +1,29 @@
+id: creature-pipfallow-dnd5e
+system: dnd5e
+variant: standard
+label: "Pipfallow"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 31
+  hitDice: "7d6 + 7"
+  speed: { walk: 10, fly: 50 }
+abilities: { str: 6, dex: 17, con: 12, int: 4, wis: 14, cha: 7 }
+skills: { perception: 4, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Flyby"
+    text: "The pipfallow doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Skittish"
+    text: "While it can see at least one other pipfallow within 30 feet, the pipfallow has advantage on saving throws against being frightened. Alone, it spends its fear entirely on flight."
+  - name: "Grace-Sense"
+    text: "The pipfallow can sense the location of any concentration of residual grace or active magic within 60 feet. It feeds where the sense is faint and flees where it is strong."
+actions:
+  - name: "Nip"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage."
+bonusActions:
+  - name: "Dart"
+    text: "The pipfallow takes the Disengage and Dash actions. In open air over the cold fields, nothing winged of its size closes the gap before it is gone."

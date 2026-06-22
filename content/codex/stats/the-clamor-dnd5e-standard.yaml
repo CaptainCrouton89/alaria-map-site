@@ -1,0 +1,74 @@
+id: the-clamor-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Clamor"
+subtitle: "Huge elemental (psywind, undelivered prayer), unaligned"
+defense:
+  ac: 18
+  acSource: "deflecting press of prayer"
+  hp: 250
+  hitDice: "20d12 + 120"
+  speed: { walk: 0, fly: 90, hover: true }
+abilities: { str: 14, dex: 20, con: 22, int: 16, wis: 20, cha: 24 }
+saves: { con: 11, wis: 10, cha: 12 }
+skills: { perception: 10 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "psychic"
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 120, truesight: 60, passivePerception: 20 }
+languages: ["understands every tongue it has ever carried but speaks none", "telepathy 120 ft."]
+cr: 16
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Clamor fails a saving throw, it can choose to succeed instead."
+  - name: "Made of Undelivered Prayer"
+    text: "If the Clamor is reduced to 0 hit points, its storm-body disperses rather than dies. It reforms over 1d10 days at the nearest place where worship pools undelivered, unless a living destination is restored there first — an answering god seated at the orphaned address, or the clearing of whatever was misrouting the prayer. Destroying its body cannot lay it to rest, and it is not undead — it is living prayer that never reached a god, not the dead."
+  - name: "Storm Body"
+    text: "The Clamor can move through a space as narrow as 1 inch wide without squeezing, and it can't be grappled or restrained."
+  - name: "Supplication Field"
+    text: "Whenever a creature within 30 feet of the Clamor casts a spell or prays, the Clamor regains 10 hit points, fed by the reaching itself."
+actions:
+  - name: "Multiattack"
+    text: "The Clamor makes two Prayer-Bolt attacks."
+  - name: "Prayer-Bolt"
+    text: "*Ranged Spell Attack:* +12 to hit, range 120 ft., one target. *Hit:* 33 (6d10) psychic damage."
+  - name: "Deafening Hosanna (Recharge 5–6)"
+    text: "The Clamor looses every voice in it at once in a 30-foot-radius burst of thunder centered on itself. Each creature in the area must make a DC 20 Constitution saving throw, taking 55 (10d10) thunder damage on a failed save, or half as much on a success. A creature that fails is also deafened and stunned until the end of its next turn."
+  - name: "Massed Voice (Recharge 6)"
+    text: "Every prayer the storm carries arrives in one place at once. Each creature within 60 feet of the Clamor must succeed on a DC 20 Wisdom saving throw or be incapacitated for 1 minute, overwhelmed by every supplication speaking through it together. An incapacitated creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Clamor makes a Wisdom (Perception) check."
+  - name: "Prayer-Bolt"
+    text: "The Clamor makes one Prayer-Bolt attack."
+  - name: "Gathering Surge (Costs 2 Actions)"
+    text: "The storm draws what is near it into its center. Each creature within 20 feet of the Clamor must succeed on a DC 20 Strength saving throw or be pulled 15 feet straight toward it and take 14 (4d6) psychic damage."
+lairIntro: "On initiative count 20 (losing initiative ties), the Clamor takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Orphaned Chorus"
+    text: "A knot of misrouted prayer with nowhere left to land strikes one creature the Clamor can see in the lair. That creature must succeed on a DC 20 Wisdom saving throw or take 16 (3d10) psychic damage as a congregation it never belonged to pours its whole need through it at once."
+  - name: "Backwash"
+    text: "A 20-foot-radius area centered on a point the Clamor can see in the lair fills with the backwash of prayer that cannot climb. Until the next lair action the area is difficult terrain, and a creature that ends its turn there must succeed on a DC 20 Wisdom saving throw or be unable to take reactions until the start of its next turn, its attention dragged into the churn."
+  - name: "False Answer"
+    text: "One creature that prayed, cast a spell, or otherwise reached onto the current since the last lair action receives an answer — confident, particular, and entirely false. That creature must succeed on a DC 20 Wisdom saving throw or act on the lie, wasting its next action on a heading that leads nowhere."
+regionalEffects:
+  - name: "Crossed Address"
+    text: "Within 6 miles, prayer misfires. Worship sent to one daemon arrives at another or arrives nowhere, miracles come late or come wrong, and no congregation in the radius can be sure its god is hearing it at all."
+  - name: "Thickening Gold"
+    text: "Within 6 miles, mothgilds gather into drifts far denser than the current should hold, pulled toward the gathering storm, until the sky-lanes crawl with gold and the things that feed on the drifts crowd in after them."
+  - name: "Cleared for a Season"
+    text: "Should the Clamor be dispersed, these effects fade over the course of 1d10 days — and return in full wherever the prayer that fed it is still pooling undelivered, for nothing about why it gathered has changed."

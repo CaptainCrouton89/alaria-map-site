@@ -1,0 +1,35 @@
+id: glowspire-dnd5e
+system: dnd5e
+variant: standard
+label: "Glowspire"
+subtitle: "Medium swarm of Tiny monstrosities, unaligned"
+defense:
+  ac: 12
+  hp: 36
+  hitDice: "8d8"
+  speed: { fly: 30, hover: true }
+abilities: { str: 3, dex: 15, con: 11, int: 2, wis: 12, cha: 6 }
+damageResistances:
+  - "bludgeoning, piercing, slashing, radiant"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, passivePerception: 11 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a single mite. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Astral Buoyancy"
+    text: "The mites are native to the weightless astral medium. The swarm can hover, ignores difficult terrain while drifting, and does not fall when reduced to 0 hit points — it simply disperses across the drift."
+  - name: "Lure-Light"
+    text: "A glowspire sheds bright light in a 30-foot radius and dim light for an additional 30 feet, kindled out of the husk it has colonized. The glow is read as a beacon by the living and as a feeding-call by the scavengers of the deep — both come to it."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 7 (2d6) piercing damage as the mites bore in to feed, or 3 (1d6) piercing damage if the swarm has half its hit points or fewer."
