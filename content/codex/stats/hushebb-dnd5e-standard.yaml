@@ -1,0 +1,36 @@
+id: hushebb-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Hushebb"
+subtitle: "Large aberration, neutral evil"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 119
+  hitDice: "14d10 + 42"
+  speed: { walk: 0, swim: 40 }
+abilities: { str: 12, dex: 14, con: 16, int: 12, wis: 15, cha: 18 }
+saves: { con: 6, wis: 5, cha: 7 }
+skills: { insight: 5, perception: 5, stealth: 5 }
+damageResistances:
+  - "cold, psychic"
+conditionImmunities:
+  - "charmed"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 15 }
+languages: ["telepathy 120 ft."]
+cr: 6
+traits:
+  - name: "Amphibious"
+    text: "The hushebb can breathe air and water, though its song carries only while the hushebb is in water or touching a creature that is."
+  - name: "Psychic Stillness"
+    text: "A creature that starts its turn within 30 feet of the hushebb while both are in the same body of still water must succeed on a DC 15 Wisdom saving throw or have its speed reduced by 10 feet until the start of its next turn."
+actions:
+  - name: "Multiattack"
+    text: "The hushebb makes two Psychic Tendril attacks."
+  - name: "Psychic Tendril"
+    text: "*Melee Spell Attack:* +7 to hit, reach 20 ft., one target. *Hit:* 14 (3d6 + 4) psychic damage, and the target can't take reactions until the start of the hushebb's next turn."
+  - name: "Stillwater Hymn (Recharge 5–6)"
+    text: "The hushebb sings through the water. Each creature of the hushebb's choice within 60 feet that can hear it must make a DC 15 Wisdom saving throw. On a failure, a creature takes 27 (6d8) psychic damage and is stunned until the end of its next turn. On a success, it takes half as much damage and isn't stunned."
+bonusActions:
+  - name: "Missed Breath"
+    text: "One creature the hushebb can see within 60 feet must succeed on a DC 15 Wisdom saving throw or be unable to speak and unable to cast spells with verbal components until the end of its next turn."

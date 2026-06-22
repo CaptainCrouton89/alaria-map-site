@@ -1,0 +1,43 @@
+id: creature-wreckbarnacle-dnd5e
+system: dnd5e
+variant: standard
+label: "Wreckbarnacle"
+subtitle: "Medium swarm of Tiny monstrosities, unaligned"
+defense:
+  ac: 16
+  acSource: "layered shell"
+  hp: 52
+  hitDice: "8d8 + 16"
+  speed: { walk: 10, climb: 15, swim: 20 }
+abilities: { str: 16, dex: 8, con: 14, int: 2, wis: 10, cha: 3 }
+saves: { str: 5, con: 4 }
+skills: { athletics: 5, perception: 2 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 30, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Swarm"
+    text: "The wreckbarnacle can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny barnacle. The wreckbarnacle can't regain hit points or gain temporary hit points."
+  - name: "Armored Colony"
+    text: "While the wreckbarnacle has more than half its hit points, it has advantage on Strength checks and Strength saving throws made to hold onto a creature, object, or surface."
+actions:
+  - name: "Multiattack"
+    text: "The wreckbarnacle makes two Clamping Mass attacks. If both attacks hit the same Large or smaller target, the target is grappled (escape DC 13)."
+  - name: "Clamping Mass"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) piercing damage, or 5 (1d4 + 3) piercing damage if the wreckbarnacle has half its hit points or fewer."
+  - name: "Drag Under"
+    text: "One creature grappled by the wreckbarnacle must succeed on a DC 13 Strength saving throw or be pulled up to 15 feet through the water and knocked prone. If this movement pulls the target underwater, the target also loses 1 minute of held breath."
+reactions:
+  - name: "Shell Lock"
+    text: "When the wreckbarnacle is hit by an attack while attached to a surface or grappling a creature, it adds 2 to its AC against that attack, potentially causing it to miss."

@@ -1,0 +1,38 @@
+id: bellgulf-dnd5e
+system: dnd5e
+variant: standard
+label: "Bellgulf"
+subtitle: "Gargantuan monstrosity, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 232
+  hitDice: "16d20 + 64"
+  speed: { walk: 0, swim: 60 }
+abilities: { str: 24, dex: 10, con: 18, int: 6, wis: 16, cha: 13 }
+saves: { str: 11, con: 8, wis: 7 }
+skills: { perception: 7, stealth: 8 }
+damageResistances:
+  - "cold"
+senses: { blindsight: 120, darkvision: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 12
+traits:
+  - name: "Carrion-Quiet"
+    text: "While the bellgulf is underwater and motionless beneath a dead creature or wreckage at least Large in size, it has advantage on Dexterity (Stealth) checks."
+  - name: "Water Breathing"
+    text: "The bellgulf can breathe only underwater."
+  - name: "Siege Monster"
+    text: "The bellgulf deals double damage to objects and structures."
+actions:
+  - name: "Multiattack"
+    text: "The bellgulf makes one Bite attack and one Tail Sweep attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 33 (4d12 + 7) piercing damage. If the target is a Huge or smaller creature, it must succeed on a DC 19 Strength saving throw or be pulled up to 20 feet toward the bellgulf."
+  - name: "Tail Sweep"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 20 ft., one target. *Hit:* 25 (4d8 + 7) bludgeoning damage."
+  - name: "Tolling Vacuum (Recharge 5–6)"
+    text: "The bellgulf tolls through the water in a 90-foot cone. Each creature in that area must make a DC 16 Constitution saving throw, taking 45 (10d8) thunder damage on a failed save, or half as much damage on a successful one. A Large or smaller creature that fails the save is also pulled up to 40 feet toward the bellgulf and deafened for 1 minute. A deafened creature can repeat the saving throw at the end of each of its turns, ending the deafness on itself on a success."
+bonusActions:
+  - name: "Sink Beneath"
+    text: "The bellgulf moves up to half its swim speed without provoking opportunity attacks if it ends this movement deeper underwater than where it started."

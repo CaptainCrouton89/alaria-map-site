@@ -1,0 +1,38 @@
+id: glimmerfray-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Glimmerfray"
+subtitle: "Huge aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 136
+  hitDice: "13d12 + 52"
+  speed: { walk: 10, climb: 20, fly: 0 }
+abilities: { str: 18, dex: 14, con: 18, int: 15, wis: 16, cha: 18 }
+saves: { con: 7, int: 5, wis: 6, cha: 7 }
+skills: { insight: 6, perception: 6 }
+damageResistances:
+  - "necrotic, psychic"
+conditionImmunities:
+  - "prone"
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["understands Deep Speech but can't speak"]
+cr: 8
+traits:
+  - name: "Rooted Battery"
+    text: "The glimmerfray has advantage on saving throws and ability checks made to resist being moved. While attached to a surface, it can climb difficult surfaces, including upside down, without needing to make an ability check."
+  - name: "Blind Above"
+    text: "Attack rolls against the glimmerfray have advantage if the attacker is directly above it and at least 20 feet higher than it."
+actions:
+  - name: "Multiattack"
+    text: "The glimmerfray makes two Thought-Spine attacks."
+  - name: "Thought-Spine"
+    text: "*Ranged Spell Attack:* +7 to hit, range 120/480 ft., one target. *Hit:* 17 (3d8 + 4) psychic damage, and the target's speed is reduced by 10 feet until the end of its next turn."
+  - name: "Root-Hook"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage, and the target is grappled (escape DC 15). Until this grapple ends, the target is restrained."
+  - name: "Memory Splinter Volley (Recharge 5–6)"
+    text: "The glimmerfray fires a burst of barbed aftershine in a 60-foot cone. Each creature in that area must make a DC 15 Wisdom saving throw, taking 36 (8d8) psychic damage on a failed save, or half as much damage on a successful one. A creature that fails the save is frightened until the end of its next turn."
+reactions:
+  - name: "Barbed Recoil"
+    text: "When a creature within 10 feet hits the glimmerfray with a melee attack, the attacker takes 9 (2d8) psychic damage."

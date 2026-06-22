@@ -1,0 +1,35 @@
+id: gloamlamprey-dnd5e
+system: dnd5e
+variant: standard
+label: "Gloamlamprey"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 135
+  hitDice: "18d10 + 36"
+  speed: { walk: 0, swim: 40, climb: 20 }
+abilities: { str: 18, dex: 14, con: 14, int: 8, wis: 16, cha: 12 }
+saves: { dex: 5, con: 5, wis: 6 }
+skills: { perception: 6, stealth: 5 }
+damageResistances:
+  - "cold, lightning"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 16 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Water Breathing"
+    text: "The gloamlamprey can breathe only underwater."
+  - name: "Pressure Lamp"
+    text: "If the gloamlamprey takes thunder damage or starts its turn within 30 feet of a creature that took bludgeoning, piercing, or slashing damage since the end of the gloamlamprey's last turn, its next Gloom Lance before the end of this turn deals an extra 4 (1d8) lightning damage."
+  - name: "Wall Clinger"
+    text: "The gloamlamprey can climb difficult surfaces underwater, including upside down on ceilings, without needing to make an ability check."
+actions:
+  - name: "Multiattack"
+    text: "The gloamlamprey makes two Gloom Lance attacks."
+  - name: "Gloom Lance"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 120/360 ft., one target. *Hit:* 22 (4d8 + 4) lightning damage, and the target can't take reactions until the start of the gloamlamprey's next turn."
+  - name: "Hooked Mouth"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 17 (3d8 + 4) piercing damage, and the gloamlamprey attaches to the target. While attached, the gloamlamprey has advantage on Hooked Mouth attacks against the target and moves with it. A creature can use an action to detach the gloamlamprey with a successful DC 15 Strength check."
+  - name: "Black-Lamp Flare (Recharge 5–6)"
+    text: "The gloamlamprey releases stored pressure-light in a 90-foot line that is 5 feet wide. Each creature in that line must make a DC 14 Constitution saving throw, taking 36 (8d8) lightning damage on a failed save, or half as much damage on a successful one. A creature that fails the save is also stunned until the end of its next turn."

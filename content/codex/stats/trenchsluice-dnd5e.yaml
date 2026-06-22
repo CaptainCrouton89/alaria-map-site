@@ -1,0 +1,34 @@
+id: trenchsluice-dnd5e
+system: dnd5e
+variant: standard
+label: "Trenchsluice"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 0, swim: 10 }
+abilities: { str: 16, dex: 12, con: 16, int: 6, wis: 14, cha: 7 }
+saves: { con: 6, wis: 5 }
+skills: { perception: 5, stealth: 4 }
+senses: { blindsight: 30, darkvision: 120, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Water Breathing"
+    text: "The trenchsluice can breathe only underwater."
+  - name: "Anchored Body"
+    text: "The trenchsluice has advantage on ability checks and saving throws made to avoid being moved. It can't stand up from prone, and its speed represents dragging itself along the wall if torn loose."
+  - name: "Pressure Chamber"
+    text: "The trenchsluice uses Constitution for the attack and damage rolls of its Bone Needle attack."
+actions:
+  - name: "Multiattack"
+    text: "The trenchsluice makes two Bone Needle attacks."
+  - name: "Bone Needle"
+    text: "*Ranged Weapon Attack:* +6 to hit, range 120/360 ft., one target. *Hit:* 17 (4d6 + 3) piercing damage."
+  - name: "Sluice Burst (Recharge 5–6)"
+    text: "The trenchsluice fires a fan of packed shell and bone in a 60-foot cone. Each creature in that area must make a DC 14 Dexterity saving throw, taking 27 (6d8) piercing damage on a failed save, or half as much damage on a successful one. A Large or smaller creature that fails the save is pushed 20 feet directly away from the trenchsluice."
+reactions:
+  - name: "Seal the Throat"
+    text: "When the trenchsluice takes cold or piercing damage, it gains a +2 bonus to AC against the next attack made against it before the start of its next turn."

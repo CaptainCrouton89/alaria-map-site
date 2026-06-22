@@ -1,0 +1,44 @@
+id: seamnull-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Seamnull"
+subtitle: "Huge aberration, chaotic neutral"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 189
+  hitDice: "18d12 + 72"
+  speed: { walk: 40, fly: 20, hover: true }
+abilities: { str: 24, dex: 10, con: 18, int: 8, wis: 15, cha: 16 }
+saves: { str: 11, con: 8, wis: 6 }
+skills: { athletics: 11, perception: 6 }
+damageResistances:
+  - "force, necrotic, psychic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+  - "prone"
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["understands Astral but cannot speak"]
+cr: 11
+traits:
+  - name: "Boundary Eater"
+    text: "Creatures of the Seamnull's choice that start their turn within 10 feet of it treat the area as difficult terrain until the start of their next turn. Nonmagical ropes, chains, and unlocked doors in that area become slack or open unless carried or worn."
+  - name: "Magic Resistance"
+    text: "The Seamnull has advantage on saving throws against spells and other magical effects."
+  - name: "Siege Monster"
+    text: "The Seamnull deals double damage to objects and structures."
+actions:
+  - name: "Multiattack"
+    text: "The Seamnull makes two Null Maul attacks."
+  - name: "Null Maul"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 20 (2d12 + 7) bludgeoning damage plus 9 (2d8) force damage. If the target is a creature, it must succeed on a DC 16 Constitution saving throw or its speed is reduced by 10 feet until the end of its next turn."
+  - name: "Chew the Edge"
+    text: "The Seamnull targets one object, wall section, magical barrier, or restrained creature within 10 feet. A creature must succeed on a DC 16 Strength saving throw or take 27 (6d8) force damage and be knocked prone. A nonmagical object or structure takes 54 (12d8) force damage."
+  - name: "Collapse Breath (Recharge 5-6)"
+    text: "The Seamnull exhales boundary-killing force in a 60-foot line that is 10 feet wide. Each creature in the line must make a DC 16 Dexterity saving throw, taking 54 (12d8) force damage on a failed save, or half as much damage on a successful one. Nonmagical objects in the line that aren't being worn or carried also take the damage."
+bonusActions:
+  - name: "Wrong Stride"
+    text: "The Seamnull moves up to half its speed. This movement can pass through a space as narrow as 5 feet wide without squeezing, and opportunity attacks against it are made with disadvantage during this movement."

@@ -1,0 +1,42 @@
+id: barrowgrind-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Barrowgrind"
+subtitle: "Huge aberration, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 161
+  hitDice: "14d12 + 70"
+  speed: { walk: 30, burrow: 20 }
+abilities: { str: 22, dex: 10, con: 20, int: 6, wis: 16, cha: 12 }
+saves: { str: 10, con: 9, wis: 7 }
+skills: { perception: 7, stealth: 4 }
+damageResistances:
+  - "necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "frightened"
+  - "prone"
+senses: { darkvision: 60, tremorsense: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Siege Monster"
+    text: "The barrowgrind deals double damage to objects and structures."
+  - name: "Tremor Menu"
+    text: "The barrowgrind has advantage on attack rolls against a creature it can detect with tremorsense if that creature moved at least 10 feet since the end of the barrowgrind's last turn."
+  - name: "Void-Softened Plates"
+    text: "The barrowgrind can burrow through nonmagical stone, salt, and packed earth without leaving a stable tunnel unless it chooses to brace the passage open."
+actions:
+  - name: "Multiattack"
+    text: "The barrowgrind makes two attacks: one with its bite and one with its grinding plates."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 22 (3d10 + 6) piercing damage. If the target is Large or smaller, it is grappled (escape DC 18). Until this grapple ends, the target is restrained, and the barrowgrind can't bite another target."
+  - name: "Grinding Plates"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 5 ft., one target. *Hit:* 28 (4d10 + 6) bludgeoning damage."
+  - name: "Barrow Collapse (Recharge 5–6)"
+    text: "The barrowgrind grinds the floor in a 30-foot cone. Each creature in that area must make a DC 18 Dexterity saving throw, taking 45 (10d8) bludgeoning damage on a failed save, or half as much damage on a successful one. A creature that fails the save is also knocked prone and restrained by rubble until the end of its next turn."
+reactions:
+  - name: "Brace Shell"
+    text: "When the barrowgrind would be moved against its will or knocked prone, it can reduce the forced movement to 0 and remain standing."

@@ -1,0 +1,28 @@
+id: saltcrawl-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Saltcrawl"
+subtitle: "Small monstrosity, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "5d6 + 5"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 8, dex: 14, con: 12, int: 2, wis: 12, cha: 5 }
+skills: { perception: 3, stealth: 4 }
+damageResistances:
+  - "necrotic"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Carrion Nose"
+    text: "The saltcrawl has advantage on Wisdom (Perception) checks that rely on smell to detect corpses, blood, or opened graves."
+  - name: "Salt-Flat Belly"
+    text: "The saltcrawl has advantage on saving throws against effects that would poison it or reduce its hit point maximum."
+actions:
+  - name: "Rasping Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (2d4 + 2) piercing damage plus 3 (1d6) necrotic damage."
+  - name: "Scouring Spit"
+    text: "*Ranged Weapon Attack:* +4 to hit, range 20/60 ft., one target. *Hit:* 5 (1d6 + 2) acid damage, and the target's speed is reduced by 10 feet until the start of the saltcrawl's next turn."

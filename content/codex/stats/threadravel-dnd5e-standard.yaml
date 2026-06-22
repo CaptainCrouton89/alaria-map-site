@@ -1,0 +1,38 @@
+id: threadravel-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Threadravel"
+subtitle: "Medium aberration, neutral evil"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 120
+  hitDice: "16d8 + 48"
+  speed: { walk: 20, fly: 40, hover: true }
+abilities: { str: 10, dex: 16, con: 16, int: 18, wis: 15, cha: 18 }
+saves: { dex: 6, int: 7, wis: 5, cha: 7 }
+skills: { deception: 7, insight: 5, perception: 5, stealth: 6 }
+damageResistances:
+  - "psychic"
+conditionImmunities:
+  - "charmed"
+senses: { darkvision: 90, passivePerception: 15 }
+languages: ["Astral", "telepathy 90 ft."]
+cr: 6
+traits:
+  - name: "Memory Scent"
+    text: "The Threadravel has advantage on Wisdom (Perception) checks to detect creatures that have taken psychic damage within the last hour."
+  - name: "Seam Slip"
+    text: "The Threadravel can move through a space as narrow as 1 inch wide without squeezing, provided the space is in dim light or darkness."
+actions:
+  - name: "Multiattack"
+    text: "The Threadravel makes two Filament Lash attacks. If both attacks hit the same creature, the Threadravel can use Steal Memory against that creature."
+  - name: "Filament Lash"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 15 ft., one target. *Hit:* 7 (1d8 + 3) slashing damage plus 10 (3d6) psychic damage."
+  - name: "Steal Memory"
+    text: "One creature the Threadravel can see within 15 feet must make a DC 15 Intelligence saving throw. On a failed save, the target takes 21 (6d6) psychic damage and forgets one recent instruction, route, face, or promise chosen by the Threadravel for 1 hour. The effect ends early if the Threadravel dies before the hour ends."
+  - name: "Unspool Certainty (Recharge 5-6)"
+    text: "Each creature of the Threadravel's choice within 30 feet must make a DC 15 Wisdom saving throw. On a failed save, a creature takes 28 (8d6) psychic damage and can't take reactions until the end of its next turn. On a successful save, a creature takes half as much damage and suffers no other effect."
+reactions:
+  - name: "Spend the Stolen Thread"
+    text: "When the Threadravel is hit by an attack from a creature whose memory it has stolen, it halves the attack's damage against itself, and the stolen-memory effect on that creature ends."

@@ -1,0 +1,37 @@
+id: gravescuttle-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Gravescuttle Swarm"
+subtitle: "Medium swarm of Tiny monstrosities, unaligned"
+defense:
+  ac: 14
+  acSource: "grave-grit carapaces"
+  hp: 45
+  hitDice: "7d8 + 14"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 8, dex: 16, con: 14, int: 1, wis: 10, cha: 3 }
+skills: { perception: 2, stealth: 5 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { darkvision: 60, tremorsense: 30, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny beetle. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Grave-Grit Shells"
+    text: "The swarm has advantage on saving throws against effects that would push it, knock it prone, or move it against its will while it is on stone or packed earth."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 14 (4d6) piercing damage, or 7 (2d6) piercing damage if the swarm has half its hit points or fewer."
+  - name: "Overrun"
+    text: "One creature in the swarm's space must succeed on a DC 13 Dexterity saving throw or be restrained by clinging beetles until the end of its next turn. A creature can use its action to scrape the beetles off itself or another creature within reach, ending the effect."

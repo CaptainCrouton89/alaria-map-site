@@ -1,0 +1,38 @@
+id: creature-shadowmill-dnd5e
+system: dnd5e
+variant: standard
+label: "Shadowmill"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 85
+  hitDice: "10d10 + 30"
+  speed: { walk: 10, fly: 80, swim: 30 }
+abilities: { str: 16, dex: 18, con: 16, int: 5, wis: 14, cha: 8 }
+saves: { dex: 6, wis: 4 }
+skills: { perception: 4, stealth: 6 }
+damageResistances:
+  - "necrotic"
+senses: { darkvision: 120, passivePerception: 14 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Flyby"
+    text: "The shadowmill doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Dimwheel"
+    text: "The shadowmill sheds a 10-foot-radius wake of dimming shadow until the start of its next turn whenever it flies at least 20 feet. Nonmagical bright light in that wake becomes dim light, and nonmagical dim light becomes darkness."
+  - name: "Deck Skimmer"
+    text: "The shadowmill has advantage on Dexterity (Stealth) checks made while within 10 feet of a water surface or a ship's deck in dim light or darkness."
+actions:
+  - name: "Multiattack"
+    text: "The shadowmill makes two Talon attacks. It can replace one Talon attack with Snatch Line."
+  - name: "Talon"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage."
+  - name: "Snatch Line"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one Large or smaller target. *Hit:* 9 (1d10 + 4) bludgeoning damage, and the target must succeed on a DC 14 Dexterity saving throw or be pulled up to 10 feet in a direction the shadowmill flew this turn."
+  - name: "Night Wheel (Recharge 5–6)"
+    text: "The shadowmill flies up to half its fly speed without provoking opportunity attacks, tracing a grinding circle of shadow. Each creature of the shadowmill's choice within 10 feet of the path must make a DC 14 Dexterity saving throw, taking 22 (4d10) necrotic damage on a failed save, or half as much on a success. Nonmagical flames in the path are extinguished."
+bonusActions:
+  - name: "Wheel Away"
+    text: "The shadowmill takes the Dash or Disengage action. It can use this bonus action only if it is in dim light or darkness."

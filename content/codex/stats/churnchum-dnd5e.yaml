@@ -1,0 +1,42 @@
+id: churnchum-dnd5e
+system: dnd5e
+variant: standard
+label: "Churnchum Mob"
+subtitle: "Large swarm of Small monstrosities, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 52
+  hitDice: "8d10 + 8"
+  speed: { walk: 0, swim: 40 }
+abilities: { str: 14, dex: 14, con: 12, int: 3, wis: 12, cha: 5 }
+skills: { athletics: 4, perception: 3 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Water Breathing"
+    text: "The mob can breathe only underwater."
+  - name: "Carrion Ground"
+    text: "The mob has advantage on Strength checks and Strength saving throws while it occupies the space of a dead or bloodied creature."
+  - name: "Swarm"
+    text: "The mob can occupy another creature's space and vice versa, and can move through any opening large enough for a Small fish. The mob can't regain hit points or gain temporary hit points."
+actions:
+  - name: "Multiattack"
+    text: "The mob makes two Bite attacks, or one Bite attack if it has half its hit points or fewer."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one target in the mob's space. *Hit:* 9 (2d6 + 2) piercing damage, or 5 (1d6 + 2) piercing damage if the mob has half its hit points or fewer."
+reactions:
+  - name: "Boiling Screen"
+    text: "When a creature the mob can see targets it with a ranged attack while the mob is underwater, the mob imposes disadvantage on the attack roll by churning silt, blood, and scales through its space."

@@ -1,0 +1,41 @@
+id: mournbrack-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mournbrack"
+subtitle: "Huge aberration, neutral evil"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 152
+  hitDice: "16d12 + 48"
+  speed: { walk: 0, swim: 50 }
+abilities: { str: 20, dex: 16, con: 16, int: 13, wis: 16, cha: 18 }
+saves: { dex: 7, wis: 7, cha: 8 }
+skills: { perception: 7, stealth: 11 }
+damageResistances:
+  - "cold, psychic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 90, darkvision: 120, passivePerception: 17 }
+languages: ["understands Deep Speech but can't speak", "telepathy 120 ft."]
+cr: 9
+traits:
+  - name: "Ambusher"
+    text: "In the first round of a combat, the mournbrack has advantage on attack rolls against any creature it surprised."
+  - name: "Memory Veil"
+    text: "While the mournbrack is underwater and hasn't moved more than 10 feet since the end of its last turn, it has advantage on Dexterity (Stealth) checks and can hide even while only lightly obscured by dim water, silt, or shadow."
+  - name: "Route-Eater"
+    text: "A creature that fails a saving throw against the mournbrack's Mnemonic Sting or Forgetting Bloom loses one recent route memory of the mournbrack's choice for 24 hours. The memory can be restored early by *greater restoration* or similar magic."
+actions:
+  - name: "Multiattack"
+    text: "The mournbrack makes two Tendril attacks. It can replace one attack with Mnemonic Sting."
+  - name: "Tendril"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 20 ft., one target. *Hit:* 16 (2d10 + 5) bludgeoning damage plus 7 (2d6) psychic damage. If the target is Large or smaller, it is grappled (escape DC 17). Until this grapple ends, the target is restrained."
+  - name: "Mnemonic Sting"
+    text: "*Melee Spell Attack:* +8 to hit, reach 15 ft., one creature. *Hit:* 26 (4d10 + 4) psychic damage, and the target must succeed on a DC 16 Wisdom saving throw or be unable to take reactions and unable to take the Dash action until the end of its next turn."
+  - name: "Forgetting Bloom (Recharge 5–6)"
+    text: "The mournbrack opens its body into a dark pulse of stolen recollection. Each creature of the mournbrack's choice within 60 feet must make a DC 16 Wisdom saving throw, taking 36 (8d8) psychic damage on a failed save, or half as much on a successful one. On a failed save, a creature is also stunned until the end of its next turn."
+reactions:
+  - name: "Sink from Notice"
+    text: "When a creature the mournbrack can see misses it with an attack, the mournbrack moves up to 15 feet without provoking opportunity attacks and can attempt to hide."

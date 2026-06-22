@@ -1,0 +1,26 @@
+id: glasspetrel-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Glasspetrel"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 13
+  hp: 18
+  hitDice: "4d6 + 4"
+  speed: { walk: 10, fly: 60, swim: 20 }
+abilities: { str: 6, dex: 15, con: 12, int: 2, wis: 14, cha: 6 }
+saves: { dex: 4, wis: 4 }
+skills: { perception: 4, stealth: 4 }
+senses: { passivePerception: 14 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Mirror Belly"
+    text: "While the glasspetrel is flying over open water or floating on a calm surface, attack rolls against it from creatures below it have disadvantage unless the attacker has blindsight or truesight."
+  - name: "Prey Alarm"
+    text: "When the glasspetrel starts its turn within 60 feet of an aberration or swarm it can see or smell, it must use its movement to move away by the safest available route. Friendly creatures within 30 feet that can see the glasspetrel have advantage on Wisdom (Perception) checks to notice that threat until the start of the glasspetrel's next turn."
+actions:
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage."
+  - name: "Flash Belly (Recharge 6)"
+    text: "The glasspetrel rolls in sunlight or moonlight, flashing its mirror-bright belly. One creature of the glasspetrel's choice within 30 feet that can see it must succeed on a DC 12 Wisdom saving throw or have disadvantage on the next attack roll it makes before the end of its next turn."

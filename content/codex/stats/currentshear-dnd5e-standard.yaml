@@ -1,0 +1,34 @@
+id: currentshear-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Currentshear"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 110
+  hitDice: "13d10 + 39"
+  speed: { walk: 0, fly: 80, hover: true }
+abilities: { str: 14, dex: 18, con: 16, int: 7, wis: 15, cha: 11 }
+saves: { dex: 7, wis: 5 }
+skills: { acrobatics: 7, perception: 5 }
+damageResistances:
+  - "psychic"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Current Rider"
+    text: "The currentshear ignores difficult terrain created by wind, astral currents, or magical effects that move air. Opportunity attacks against it are made with disadvantage while it is flying."
+  - name: "Seam-Sense Cut"
+    text: "A creature hit by two Wing Edge attacks on the same turn must succeed on a DC 15 Wisdom saving throw or have disadvantage on Wisdom (Survival) checks and vehicle checks made to navigate astral currents for 24 hours."
+actions:
+  - name: "Multiattack"
+    text: "The currentshear makes two Wing Edge attacks."
+  - name: "Wing Edge"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) slashing damage plus 4 (1d8) psychic damage."
+  - name: "Shearing Pass (Recharge 5–6)"
+    text: "The currentshear flies up to its speed in a straight line without provoking opportunity attacks. During this movement, it can make one Wing Edge attack against each of up to three creatures whose spaces it passes within 10 feet of."
+bonusActions:
+  - name: "Bank on the Flow"
+    text: "The currentshear moves up to half its flying speed."

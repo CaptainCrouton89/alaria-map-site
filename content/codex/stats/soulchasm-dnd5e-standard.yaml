@@ -1,0 +1,48 @@
+id: soulchasm-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Soulchasm"
+subtitle: "Huge aberration, unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 250
+  hitDice: "20d12 + 120"
+  speed: { walk: 20, fly: 40, hover: true }
+abilities: { str: 22, dex: 12, con: 22, int: 18, wis: 17, cha: 20 }
+saves: { con: 11, wis: 8, cha: 10 }
+skills: { insight: 8, perception: 8 }
+damageResistances:
+  - "force, necrotic, psychic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "prone"
+senses: { darkvision: 120, truesight: 60, passivePerception: 18 }
+languages: ["understands Astral but cannot speak", "telepathy 120 ft."]
+cr: 15
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Soulchasm fails a saving throw, it can choose to succeed instead."
+  - name: "Soul-Road Anchorage"
+    text: "Creatures of the Soulchasm's choice that start their turn within 30 feet of it have their speed reduced by 10 feet until the start of their next turn as the seam pulls at their souls. Undead and constructs are unaffected."
+  - name: "Nilus-Drinking Body"
+    text: "When the Soulchasm takes force or necrotic damage, it can reduce the damage by 10. If it does, the next Rift Tendril it hits before the end of its next turn deals an extra 7 (2d6) force damage."
+actions:
+  - name: "Multiattack"
+    text: "The Soulchasm makes three Rift Tendril attacks. It can replace one attack with Still the Passage."
+  - name: "Rift Tendril"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 20 ft., one target. *Hit:* 17 (2d10 + 6) bludgeoning damage plus 13 (3d8) psychic damage."
+  - name: "Still the Passage"
+    text: "One creature the Soulchasm can see within 90 feet must succeed on a DC 18 Wisdom saving throw or be restrained until the end of its next turn. A restrained creature repeats the save at the end of its turn, ending the effect on itself on a success."
+  - name: "Void Mantle (Recharge 5-6)"
+    text: "The Soulchasm releases swallowed Nilus in a 60-foot cone. Each creature in that area must make a DC 18 Constitution saving throw, taking 45 (10d8) force damage on a failed save, or half as much damage on a successful one. On a failed save, the creature also cannot regain hit points until the start of the Soulchasm's next turn."
+legendaryCount: 3
+legendary:
+  - name: "Sense the Road"
+    text: "The Soulchasm makes a Wisdom (Perception) check."
+  - name: "Draw Still"
+    text: "One creature within 30 feet of the Soulchasm must succeed on a DC 18 Strength saving throw or be pulled up to 20 feet straight toward it."
+  - name: "Tendril (Costs 2 Actions)"
+    text: "The Soulchasm makes one Rift Tendril attack."

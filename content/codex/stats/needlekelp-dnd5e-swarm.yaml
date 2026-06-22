@@ -1,0 +1,38 @@
+id: needlekelp-dnd5e-swarm
+system: dnd5e
+variant: swarm
+label: "Needlekelp Mat"
+subtitle: "Medium swarm of Tiny monstrosities, unaligned"
+defense:
+  ac: 13
+  hp: 52
+  hitDice: "8d8 + 16"
+  speed: { walk: 5, swim: 30 }
+abilities: { str: 8, dex: 14, con: 14, int: 1, wis: 10, cha: 3 }
+skills: { perception: 2, stealth: 4 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, passivePerception: 12 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Blood-Scent Mat"
+    text: "The needlekelp has advantage on Wisdom (Perception) checks to detect a creature in the water that doesn't have all its hit points."
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny strand. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Surface Net"
+    text: "Water in the swarm's space is difficult terrain for creatures other than the swarm. A creature that starts its turn in the swarm's space must succeed on a DC 12 Dexterity saving throw or have its speed reduced by 10 feet until the start of its next turn."
+actions:
+  - name: "Bites"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 22 (5d8) piercing damage, or 11 (2d8 + 2) piercing damage if the swarm has half its hit points or fewer."
+  - name: "Tighten the Net (Recharge 5–6)"
+    text: "Each creature in the swarm's space must make a DC 12 Strength saving throw. On a failure, a creature takes 13 (3d8) slashing damage and is restrained until the end of its next turn. On a success, it takes half as much damage and isn't restrained."

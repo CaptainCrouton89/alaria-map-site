@@ -1,0 +1,36 @@
+id: seamcreep-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Seamcreep"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "rubbery hide"
+  hp: 110
+  hitDice: "13d10 + 39"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 14, dex: 12, con: 16, int: 10, wis: 15, cha: 18 }
+saves: { con: 6, wis: 5, cha: 7 }
+skills: { perception: 5, stealth: 4 }
+damageResistances:
+  - "necrotic, psychic"
+conditionImmunities:
+  - "deafened"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 15 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Nilus Sink"
+    text: "Nonmagical flames within 20 feet of the seamcreep shed dim light instead of bright light. A creature that regains hit points within that area regains 5 fewer hit points, to a minimum of 1."
+  - name: "False Echoes"
+    text: "The seamcreep can mimic voices and simple sounds it has heard within the last 24 hours. A creature that hears a mimicked sound can tell it is false with a successful DC 15 Wisdom (Insight) check."
+actions:
+  - name: "Multiattack"
+    text: "The seamcreep makes two tendril attacks."
+  - name: "Tendril"
+    text: "*Melee Spell Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage plus 7 (2d6) necrotic damage, and the target is grappled (escape DC 15). Until this grapple ends, the target is restrained."
+  - name: "Quieting Pulse (Recharge 5–6)"
+    text: "Each creature of the seamcreep's choice within 30 feet must make a DC 15 Charisma saving throw. On a failed save, a creature takes 21 (6d6) psychic damage and can't speak, cast spells with verbal components, or benefit from magical healing until the end of its next turn. On a successful save, it takes half as much damage and suffers no other effect."
+reactions:
+  - name: "Draw Flat"
+    text: "When a creature grappled by the seamcreep misses the seamcreep with an attack, the seamcreep pulls the creature up to 10 feet to an unoccupied space adjacent to a wall, ceiling, or floor it is touching."

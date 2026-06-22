@@ -1,0 +1,34 @@
+id: skeinlave-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Skeinlave"
+subtitle: "Medium aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 75
+  hitDice: "10d8 + 30"
+  speed: { walk: 30, climb: 30, fly: 20, hover: true }
+abilities: { str: 16, dex: 12, con: 16, int: 6, wis: 14, cha: 8 }
+saves: { con: 5, wis: 4 }
+skills: { perception: 4, survival: 4 }
+damageResistances:
+  - "psychic"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Carrion Brightness"
+    text: "The skeinlave has advantage on Wisdom (Perception) checks to locate a creature that has taken necrotic, psychic, or radiant damage within the last hour."
+  - name: "Seam Scrubber"
+    text: "The skeinlave can climb difficult surfaces, including upside down on astral stone or seam-glass, without needing to make an ability check."
+actions:
+  - name: "Multiattack"
+    text: "The skeinlave makes two Scraping Claw attacks. It can replace one attack with Laving Maw."
+  - name: "Scraping Claw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) slashing damage."
+  - name: "Laving Maw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 12 (2d8 + 3) necrotic damage, and the target can't regain hit points until the start of the skeinlave's next turn."
+reactions:
+  - name: "Brace the Plate"
+    text: "When the skeinlave is hit by an attack it can see, it adds 2 to its AC against that attack."

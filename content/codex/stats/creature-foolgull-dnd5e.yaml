@@ -1,0 +1,29 @@
+id: creature-foolgull-dnd5e
+system: dnd5e
+variant: standard
+label: "Foolgull"
+subtitle: "Small monstrosity, unaligned"
+defense:
+  ac: 13
+  acSource: "quick plumage"
+  hp: 27
+  hitDice: "6d6 + 6"
+  speed: { walk: 10, fly: 50, swim: 10 }
+abilities: { str: 6, dex: 16, con: 12, int: 3, wis: 12, cha: 14 }
+saves: { dex: 5 }
+skills: { perception: 3 }
+damageResistances:
+  - "poison"
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Poison-Bright"
+    text: "The foolgull has advantage on saving throws against poison, and a creature that eats its flesh must succeed on a DC 12 Constitution saving throw or be poisoned for 1 hour. While poisoned this way, the creature has disadvantage on Wisdom (Survival) checks made to navigate reefs or shoals."
+actions:
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage plus 3 (1d6) poison damage."
+  - name: "Poison Spit"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 20/60 ft., one target. *Hit:* 7 (1d8 + 3) poison damage, and the target can't take reactions until the start of the foolgull's next turn."
+  - name: "Confounding Cry (Recharge 5–6)"
+    text: "The foolgull screams in a 30-foot cone. Each creature in that area that can hear it must succeed on a DC 12 Wisdom saving throw or be disoriented until the end of its next turn. A disoriented creature subtracts 1d4 from the next attack roll, ability check, or saving throw it makes, and it can't take reactions."

@@ -1,0 +1,38 @@
+id: creature-memorydrain-dnd5e
+system: dnd5e
+variant: standard
+label: "Memorydrain"
+subtitle: "Medium aberration, neutral evil"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 110
+  hitDice: "13d8 + 52"
+  speed: { walk: 10, swim: 40 }
+abilities: { str: 8, dex: 16, con: 18, int: 18, wis: 15, cha: 17 }
+saves: { int: 7, wis: 5, cha: 6 }
+skills: { insight: 5, perception: 5, stealth: 6 }
+damageResistances:
+  - "cold, psychic"
+conditionImmunities:
+  - "charmed"
+senses: { darkvision: 120, passivePerception: 15 }
+languages: ["telepathy 120 ft."]
+cr: 7
+traits:
+  - name: "Wreck-Reader"
+    text: "The memorydrain knows the direction and distance to each corpse, waterlogged chart, or creature with missing memories within 1 mile, provided the target has been submerged in the same body of water for at least 1 minute."
+  - name: "Route Hunger"
+    text: "When the memorydrain deals psychic damage to a creature that has traveled by water in the last 24 hours, the target must succeed on a DC 15 Intelligence saving throw or lose one clear route-memory chosen by the GM for 1 hour. A creature that loses a memory this way can't benefit from proficiency in navigator's tools for the duration."
+actions:
+  - name: "Multiattack"
+    text: "The memorydrain makes two Memory Lance attacks."
+  - name: "Memory Lance"
+    text: "*Ranged Spell Attack:* +7 to hit, range 120 ft., one target. *Hit:* 22 (4d8 + 4) psychic damage, and the target can't take reactions until the start of the memorydrain's next turn."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage plus 7 (2d6) psychic damage."
+  - name: "Blanking Burst (Recharge 5–6)"
+    text: "The memorydrain releases stolen routes in a 60-foot cone. Each creature in that area must make a DC 15 Intelligence saving throw, taking 35 (10d6) psychic damage on a failed save, or half as much on a success. On a failed save, the creature is also disoriented for 1 minute. While disoriented, it treats all directions as equally familiar and has disadvantage on Wisdom (Survival) checks made to navigate. The creature can repeat the saving throw at the end of each of its turns, ending the disorientation on itself on a success."
+reactions:
+  - name: "Spent Thought"
+    text: "When a creature the memorydrain can see within 60 feet misses it with an attack, the memorydrain forces the attacker to hear the last sound from a drowned memory. The attacker must succeed on a DC 15 Wisdom saving throw or take 7 (2d6) psychic damage."

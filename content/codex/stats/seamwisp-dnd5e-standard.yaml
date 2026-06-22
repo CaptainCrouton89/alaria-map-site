@@ -1,0 +1,26 @@
+id: seamwisp-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Seamwisp"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 13
+  hp: 27
+  hitDice: "6d6 + 6"
+  speed: { walk: 0, fly: 30, hover: true }
+abilities: { str: 4, dex: 16, con: 12, int: 8, wis: 13, cha: 14 }
+saves: { wis: 3, cha: 4 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "psychic"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Borrowed Grief"
+    text: "A creature that starts its turn within 5 feet of three or more seamwisps must succeed on a DC 12 Wisdom saving throw or have disadvantage on the next Wisdom saving throw it makes before the start of its next turn as foreign grief flickers across its mind."
+  - name: "Current-Light"
+    text: "The seamwisp sheds dim light in a 10-foot radius. It can extinguish or rekindle this light as a bonus action."
+actions:
+  - name: "Mind Prick"
+    text: "*Ranged Spell Attack:* +4 to hit, range 30 ft., one creature. *Hit:* 7 (2d4 + 2) psychic damage."
