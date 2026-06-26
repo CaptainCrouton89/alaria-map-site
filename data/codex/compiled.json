@@ -239767,6 +239767,40 @@
       ],
       "derivedInhabitants": []
     },
+    "magic-choir-amber": {
+      "id": "magic-choir-amber",
+      "name": "Choir Amber",
+      "category": "magic",
+      "section": "Magic & Knowledge",
+      "tags": [
+        "material"
+      ],
+      "content": "Choir amber is dark resin formed in wood that has held one communal feeling through a season or longer. Shrine beams sweat it after a year of funerals. Old instruments bead with it when the same hall sings the same victory song every market day. Groves where villagers gather for judgment, courting, harvest, or exile grow the largest pieces, banded honey-black around the feeling that soaked them. The resin is [Faesong](/codex/magic-faesong) condensed through habit, place, and shared breath.\n\n### Room weather\nA warmed bead of choir amber changes the emotional weather of the space around it. Mourning amber steadies grief into ceremony, letting a plague town bury its dead without tearing itself apart. Siege amber keeps panic below the breaking point while a wall is repaired. Festival amber makes a tired hall careless enough to dance and reckless enough to agree to things sober people would postpone. Burning the resin is stronger than wearing it; a censer can turn a whole courtroom, ward, or barracks toward the stored feeling within a minute.\n\nThe working follows Faesong's lane exactly. Choir amber tunes feeling. It does not plant ideas, issue commands, create loyalty, write courage into the cowardly, or make love where no affection can answer. A room already carrying the target feeling takes the amber cleanly and deepens. A room set against it fights the resonance: voices crack, songs fall out of tune, and the resin sweats sour drops that stain cloth. Skilled singers can guide the release, but they cannot change the feeling inside the bead. Amber cut from a season of fear remains fear, however sweetly it is sung.\n\n### The cost of tuning\nStrong use leaves a room flat. After a hard burn, people speak plainly and move carefully for hours, with grief, anger, joy, and mercy all damped to the same gray level. Healers use that flatness after disasters because it lets the wounded sleep. Magistrates use it before testimony because nobody grandstands. Both practices have enemies. A village that buries three generations under mourning amber may survive the funerals and still lose the raw grief that would have forced an accounting.\n\nThe personal cost is slower. Dependence on choir amber ruins emotional judgment. Diplomats who negotiate under calm resin begin trusting the feeling in the room more than the people producing it. Priests who burn penitence amber every week forget the difference between remorse and a well-tuned nave. The hard limit is ownership of feeling: choir amber can amplify, steady, or flatten what living people bring, but it cannot make the feeling belong to them afterward.\n\n### Groves, courts, and theft\nThe trade is ugly because the best amber grows from public emotion and is sold as private control. Rulers buy calm by the chest. Rebels steal rage from execution squares. Hospices guard mourning amber with the same care they give medicines, while families accuse them of embalming grief before it has done its work. Fae gather around old amber groves, not to mine them, but because stored feeling thickens the same substrate from which forest fae condense. A grove stripped too hard goes quiet for years.\n\nGood choir amber shows colored bands in the black resin when singing starts nearby. Old pieces hold tiny bubbles that tremble like notes under glass. The most disputed beads are the clear ones, formed in a room where a crowd believed itself unanimous. Whoever owns such a bead can make a future crowd feel that same unanimity, and for one evening that may be enough to pass a law, pardon a criminal, or start a riot that remembers itself as justice.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-choir-amber/banner.webp",
+      "sourceFile": "",
+      "sourceHeader": "Choir Amber",
+      "relatedIds": [
+        "magic-faesong"
+      ],
+      "entityType": "magic",
+      "blurb": "Faesong resin that tunes a room toward one stored communal feeling, then leaves the place emotionally flat.",
+      "weight": "standard",
+      "atmosphere": "default",
+      "partOf": null,
+      "contains": [],
+      "relations": [
+        {
+          "rel": "cosmology",
+          "kind": "channels",
+          "target": "magic-faesong",
+          "targetName": "Faesong",
+          "note": "stores a local emotional harmony and releases it as room-scale Faesong weather"
+        }
+      ],
+      "incoming": [],
+      "seeAlso": [],
+      "derivedInhabitants": []
+    },
     "magic-dark": {
       "id": "magic-dark",
       "name": "Dark",
@@ -240083,6 +240117,13 @@
           "source": "magic-the-school-of-summoning",
           "sourceName": "The School of Summoning",
           "note": "binding/summoning via Deoric ritual; communion remains Psywinds"
+        },
+        {
+          "rel": "cosmology",
+          "kind": "attunedTo",
+          "source": "magic-votive-ash",
+          "sourceName": "Votive Ash",
+          "note": "dead residue of life-paid Deoric command; detects spent working without storing charge"
         }
       ],
       "seeAlso": [
@@ -240402,6 +240443,13 @@
           "kind": "attunedTo",
           "source": "3515",
           "sourceName": "Enera Savaci"
+        },
+        {
+          "rel": "cosmology",
+          "kind": "channels",
+          "source": "magic-choir-amber",
+          "sourceName": "Choir Amber",
+          "note": "stores a local emotional harmony and releases it as room-scale Faesong weather"
         },
         {
           "rel": "cosmology",
@@ -241379,6 +241427,13 @@
       "incoming": [
         {
           "rel": "cosmology",
+          "kind": "channels",
+          "source": "magic-ley-knots",
+          "sourceName": "Ley-knots",
+          "note": "forms at Kethic seam-confluences and preserves the local pressure pattern after extraction"
+        },
+        {
+          "rel": "cosmology",
           "kind": "sourceOf",
           "source": "plane-elemental-planes",
           "sourceName": "Elemental Planes",
@@ -241638,6 +241693,51 @@
       ],
       "derivedInhabitants": []
     },
+    "magic-ley-knots": {
+      "id": "magic-ley-knots",
+      "name": "Ley-knots",
+      "category": "magic",
+      "section": "Magic & Knowledge",
+      "tags": [
+        "material"
+      ],
+      "content": "Ley-knots are mineral nodules grown at stable crossings in the leyline membrane, where one or more [Elemental Planes](/codex/plane-elemental-planes) press close to Material stone. They look like fist-sized knots of rock braided around nested metallic rings. Each ring records pressure: Golus earth coming up through shale, Sulus air skimming a ridge, Nilus void dimming a cave mouth, or a mixed confluence where two elements pull at the same ground. A knot is born from a place, and that place remains written through it.\n\n### The surveyor's compass\nA trained [Kethic](/codex/magic-kethic) surveyor can hold a ley-knot and feel its home seam as a pull across the skin. The warm side faces the birth confluence. The cool side marks away. With three knots from known nodes, a survey crew can triangulate hidden feeder lines under a town, test whether a workshop really sits on the seam it claims, and prove whether a noble's leyline lease has substance under the ink. Siege engineers carry them for the same reason. A wall built over a force seam, a cistern cut through water pressure, or a treasury sited above earth-rich stone changes the whole shape of an assault.\n\nThe knot supplies direction and signature. Power remains with the practitioner, who still spends their own emotion, still needs a reachable seam or the weaker ambient field, and still lives under the ordinary limits of Kethic discipline. A fire shaper holding an earth knot gains a map rather than a channel. A merchant holding a stolen void knot gains leverage in a contract rather than silence over magic in a room.\n\n### Bruising the confluence\nRemoving a knot wounds the node that made it. The injury is local, invisible to non-practitioners, and economically brutal. For a season or more, nearby Kethic workers misjudge strength and register. Earth [shapers](/codex/race-human-shapers) overcut foundations. Water workers open channels too wide. Fire workers draw too little and blame the fuel. In districts built around magical industry, a single removed knot can collapse a workshop's margins without a battle or a public curse.\n\nThe hard limit is memory. A moved knot remembers only its birth seam. It cannot found a new leyline, deepen a weak field, stabilize a scar, or make the Elemental Planes reachable where the membrane has no useful pressure. Broken rings leak colored dust keyed to the element and lose accuracy by the hour. Powdered knot dust is common fraud, useful as a dye for forged survey seals and almost nothing else.\n\n### Claims and theft\nLey-knots turn geography into title. States that already hold productive seams often ban extraction, arguing that the confluence belongs intact to the province around it. Survey guilds answer that an unlifted knot is a secret, and a secret seam is a tax farm waiting to happen. Speculators pay raiders to take knots from frontier nodes, then sell leases in distant cities where nobody can check the ground. A stolen knot can make worthless land look like a fortune long enough for the first investors to buy in.\n\nThe best conflicts start after the proof is genuine. A city founder may need one knot removed to map a feeder line before laying an aqueduct, knowing the removal will bruise the same node that will later feed the baths and mills. A mine owner may hide a knot in a counting house because revealing it would prove that three rival claims draw from one seam and one of the charters must fail. Their real power is exposure: lies about magic become harder to keep.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-ley-knots/banner.webp",
+      "sourceFile": "",
+      "sourceHeader": "Ley-knots",
+      "relatedIds": [
+        "magic-kethic",
+        "plane-elemental-planes",
+        "race-human-shapers"
+      ],
+      "entityType": "magic",
+      "blurb": "Mineral nodules from Kethic confluences that remember their birth seam and expose leyline claims.",
+      "weight": "standard",
+      "atmosphere": "default",
+      "partOf": null,
+      "contains": [],
+      "relations": [
+        {
+          "rel": "cosmology",
+          "kind": "channels",
+          "target": "magic-kethic",
+          "targetName": "Kethic",
+          "note": "forms at Kethic seam-confluences and preserves the local pressure pattern after extraction"
+        }
+      ],
+      "incoming": [],
+      "seeAlso": [
+        {
+          "id": "plane-elemental-planes",
+          "name": "Elemental Planes"
+        },
+        {
+          "id": "race-human-shapers",
+          "name": "Shapers"
+        }
+      ],
+      "derivedInhabitants": []
+    },
     "magic-light": {
       "id": "magic-light",
       "name": "Light",
@@ -241850,6 +241950,81 @@
       ],
       "derivedInhabitants": []
     },
+    "magic-nullsalt": {
+      "id": "magic-nullsalt",
+      "name": "Nullsalt",
+      "category": "magic",
+      "section": "Magic & Knowledge",
+      "tags": [
+        "material"
+      ],
+      "content": "Nullsalt is dull gray-white crystal left when a Void working collapses inside porous stone. It forms around training pits where void-[shapers](/codex/race-human-shapers) practice holding absence without an object, in old war tunnels repeatedly scoured by Nilus pockets, and in caves where a void seam has breathed through wet rock for generations. Fresh nullsalt looks too matte for mineral salt. A spill leaves a small quiet spot on the floor, as if sound has to step around it.\n\n### Deadening the seam\nPacked into a door seam, mixed through mortar, or sealed inside a thin reliquary, nullsalt makes a small space poor at carrying [Kethic](/codex/magic-kethic). Fire workings arrive weak and crooked. Earth shaping loses bite. Air and sound work thin out at the edge of the salted line. Void-trained guards use it around cells meant to hold elemental casters; workshops salt vault thresholds before moving volatile goods; duelists keep a pinch under the tongue and accept the risk to speech, breath, and friendly aid.\n\nThe salt carries Nilus passively, dragging the local leyline membrane toward absence in tiny measures. An active working near it spends more emotion for less result, without the clean boundary of a cast void-pocket. That unevenness makes it hard to plan around. A weak water working might fail entirely while a stronger fire working punches through with a ragged edge. The same packet that stops a prisoner's stone trick may also blunt the healer trying to close a guard's bleeding scalp.\n\n### Exhaustion and hazard\nNullsalt spends itself by collapsing small workings. Each canceled cantrip, misfired charm, or broken elemental push turns a few grains into ordinary bitter salt. Rich prison houses weigh their threshold lines every week. Poor ones wait until a prisoner manages a spark and then blame the night watch. The hard limit is source and timing: nullsalt interferes with Kethic while the working is forming or crossing the salted space. [Psywinds](/codex/plane-psywinds) thought-work passes through it. [Faesong](/codex/magic-faesong) moves around it as feeling and song. [Deoric](/codex/magic-deoric) command pays life and answers to a different law. [Aether](/codex/magic-aether) engines, [sky-stone](/codex/magic-sky-stone) lift, [twyl](/codex/magic-twyl) breath, and a stone already thrown by force remain outside its reach.\n\nStorage creates its own danger. Moisture pulls tiny pockets of absence through the container, not large enough to kill a room but enough to pock leather, sour ink, flatten candle flames, and make locks fail by losing the last hair of metal where the key should catch. A wet sack of contraband nullsalt can ruin a caravan's spare parts before anyone opens it. Stored in bulk, it has to be kept dry, divided, and marked by touch, since labels fade first.\n\n### The controlled mine\nNullsalt mines are politically radioactive. Mage guilds call them public hazards because they make magical policing and rescue unreliable. Prison builders call them infrastructure. Assassins pay more than both and need only a fingerbone vial to turn a bodyguard's Kethic reflexes into wasted emotion. The owner of a productive seam suddenly holds an anti-Kethic commodity every Kethic institution wants purchased, licensed, buried, or burned out.\n\nThe conflict is rarely a simple ban. A city with elemental crime needs nullsalt cells. A city with nullsalt cells creates a market for smugglers who can line a noble's panic room, a rebel's tunnel, or a dueling ground where the champion with the better sword wants the mages reduced to frightened people. Fresh crystals make nearby flames burn smaller without dimming, the tell that inspectors look for in a suspect wall. By the time they see it, the room has already been salted.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-nullsalt/banner.webp",
+      "sourceFile": "",
+      "sourceHeader": "Nullsalt",
+      "relatedIds": [
+        "magic-void",
+        "magic-sky-stone",
+        "plane-psywinds",
+        "magic-faesong",
+        "race-human-shapers",
+        "magic-aether",
+        "magic-deoric",
+        "magic-kethic",
+        "magic-twyl"
+      ],
+      "entityType": "magic",
+      "blurb": "Void-tainted salt from collapsed Nilus workings that deadens small Kethic effects until it exhausts.",
+      "weight": "standard",
+      "atmosphere": "default",
+      "partOf": null,
+      "contains": [],
+      "relations": [
+        {
+          "rel": "cosmology",
+          "kind": "channels",
+          "target": "magic-void",
+          "targetName": "Void",
+          "note": "carries the Nilus absence principle passively, weakening nearby Kethic workings until spent"
+        }
+      ],
+      "incoming": [],
+      "seeAlso": [
+        {
+          "id": "magic-sky-stone",
+          "name": "Sky-stone"
+        },
+        {
+          "id": "plane-psywinds",
+          "name": "Psywinds"
+        },
+        {
+          "id": "magic-faesong",
+          "name": "Faesong"
+        },
+        {
+          "id": "race-human-shapers",
+          "name": "Shapers"
+        },
+        {
+          "id": "magic-aether",
+          "name": "Aether"
+        },
+        {
+          "id": "magic-deoric",
+          "name": "Deoric"
+        },
+        {
+          "id": "magic-kethic",
+          "name": "Kethic"
+        },
+        {
+          "id": "magic-twyl",
+          "name": "Twyl"
+        }
+      ],
+      "derivedInhabitants": []
+    },
     "magic-psy-magic": {
       "id": "magic-psy-magic",
       "name": "Psy Magic",
@@ -242037,6 +242212,13 @@
           "kind": "flipSideOf",
           "source": "magic-faesong",
           "sourceName": "Faesong"
+        },
+        {
+          "rel": "cosmology",
+          "kind": "channels",
+          "source": "magic-thoughtglass",
+          "sourceName": "Thoughtglass",
+          "note": "holds deliberate thought through the Psywinds without carrying emotion or truth"
         },
         {
           "rel": "cosmology",
@@ -242390,6 +242572,56 @@
         {
           "id": "race-human",
           "name": "Human"
+        }
+      ],
+      "derivedInhabitants": []
+    },
+    "magic-thoughtglass": {
+      "id": "magic-thoughtglass",
+      "name": "Thoughtglass",
+      "category": "magic",
+      "section": "Magic & Knowledge",
+      "tags": [
+        "material"
+      ],
+      "content": "Thoughtglass is a cloudy mineral sheet that grows where the same deliberate thought has been repeated for years. Oath courts find it in the mortar behind witness benches. Monasteries scrape it from the backs of copying desks. Military signal rooms prize the thin gray panes that frost around old map boards, and daemon shrines quietly collect the pieces that form where prayer has crossed the same words into the [Psywinds](/codex/plane-psywinds) for generations. The substance is thought made brittle enough to cut.\n\n### The stored thought\nA shard holds one intentional thought. A command phrase, a remembered symbol, a route through a city, the exact words of an oath, or a fragment of a [true name](/codex/creature-true-name) can be pressed into it by touch and concentration. Reading it later is slower than speech. The reader warms the shard in both hands, filters out their own thoughts, and lets the gray threads inside the glass line up until the stored shape arrives in the mind whole and cold.\n\nThe glass works because Psywinds carry thought and intention. Thoughtglass catches a deliberate mental act at the moment it is cleanest and fixes that shape in mineral layers. The emotional weather scrapes off during the writing: a murderer's panic, a lover's longing, and a dying soldier's shame all fail to enter the shard. The planned thing remains: the words, the image, the instruction, the consciously held name-fragment. Courts like that cleanliness. Priests and spies distrust it for the same reason.\n\n### Price and proof\nWriting into thoughtglass takes the thought from the writer's own recall. Cheap cloudy shards leave a haze, a place in memory that can be talked around but not entered. Fine court glass cuts cleaner: the writer knows that something was given away and can remember the giving, yet the actual content is gone until the shard is read back or broken. Repeated writing leaves a person full of edges, able to perform a profession by habit while missing the decisions that taught it.\n\nThe limit is narrow. Thoughtglass holds only a thought the writer consciously possesses. Instinct, skill, emotion, dream logic, [Deoric](/codex/magic-deoric) grammar, and borrowed testimony do not take. A false route stores as cleanly as a true one, because the glass proves that a mind held a shape and nothing more. In trials, it settles who swore what; it never settles whether the sworn thing happened. In daemon matters, a shard containing a true-name fragment can keep a fading spirit's last thread in circulation or become the cleanest blackmail in a temple archive.\n\n### Trade and conflict\nCustody drives most violence around thoughtglass. Temples claim shards formed in prayer chambers as sacred residue of worship. Courts claim oath-glass as evidence. Intelligence houses buy the broken trimmings and use them for dead drops that cost the courier the message itself. Families of the half-forgotten steal them back when a shrine hoards the last surviving name-shard of a parent or child.\n\nFresh thoughtglass looks like milk-glass laid over smoke. When a reader nears the right thought-state, the gray threads twist into a diagram the eye cannot hold, then settle flat again. Old shards are catalogued by touch rather than sight, since two identical oaths can look different and two enemy orders can look nearly the same. A misplaced shard can start a war without anyone lying about what it says.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-thoughtglass/banner.webp",
+      "sourceFile": "",
+      "sourceHeader": "Thoughtglass",
+      "relatedIds": [
+        "magic-psy-magic",
+        "creature-true-name",
+        "plane-psywinds",
+        "magic-deoric"
+      ],
+      "entityType": "magic",
+      "blurb": "Clouded Psywinds glass that stores one deliberate thought by shaving the writer's own recall of it.",
+      "weight": "standard",
+      "atmosphere": "default",
+      "partOf": null,
+      "contains": [],
+      "relations": [
+        {
+          "rel": "cosmology",
+          "kind": "channels",
+          "target": "magic-psy-magic",
+          "targetName": "Psy Magic",
+          "note": "holds deliberate thought through the Psywinds without carrying emotion or truth"
+        }
+      ],
+      "incoming": [],
+      "seeAlso": [
+        {
+          "id": "creature-true-name",
+          "name": "True Name"
+        },
+        {
+          "id": "plane-psywinds",
+          "name": "Psywinds"
+        },
+        {
+          "id": "magic-deoric",
+          "name": "Deoric"
         }
       ],
       "derivedInhabitants": []
@@ -242904,6 +243136,13 @@
           "source": "creature-voidtemper",
           "sourceName": "Voidtemper",
           "note": "its court persists because one bound unmaking was never finished"
+        },
+        {
+          "rel": "cosmology",
+          "kind": "channels",
+          "source": "magic-nullsalt",
+          "sourceName": "Nullsalt",
+          "note": "carries the Nilus absence principle passively, weakening nearby Kethic workings until spent"
         }
       ],
       "seeAlso": [
@@ -242920,6 +243159,40 @@
           "name": "Kethic"
         }
       ],
+      "derivedInhabitants": []
+    },
+    "magic-votive-ash": {
+      "id": "magic-votive-ash",
+      "name": "Votive Ash",
+      "category": "magic",
+      "section": "Magic & Knowledge",
+      "tags": [
+        "material"
+      ],
+      "content": "Votive ash is the pale dust left after life has already been spent through [Deoric](/codex/magic-deoric). It gathers in the lamp trays of shrines after a costly miracle, in the grooves of a blood-sacrifice circle, under a handmage's nails after a rune burns hotter than the skin can bear, and along the edge of a contract clause that truly invoked command. The ash is dead cost. It is what remains when life has been paid and the command has passed through the world.\n\n### Reading the spent command\nThe material matters because Deoric leaves few honest witnesses. A daemon's miracle may heal a child, sink a bridge, or turn a battle at a distance from the worshippers whose prayers fed it. A blood ritual may be performed behind a locked door. Handmagic leaves scars, but scars can be forged. Votive ash gives auditors a rough account. Pressed into wax, rubbed across a threshold, or sifted over a wound, it darkens where recent Deoric command passed and branches into tiny black lines like burned script.\n\nThe lines give scale, medium, and freshness. A temple accountant can distinguish a small answered petition from a major reserve spend. A mercenary factor can prove that a Deoric enforcement clause actually fired before releasing payment. A battlefield surgeon can tell whether a wound was closed by medicine, handmagic, or a life-paid miracle. The reading is crude, but crude truth has value in a world where miracle debt can bankrupt a cult and blood sacrifice can be hidden inside respectable law.\n\n### Cost and spoilage\nReal votive ash requires real life expenditure first. No furnace, pigment mill, or powdered bone substitute produces the branching reaction unless Deoric command has already consumed life nearby. That cost sets the market's ugliness. A fresh thimble from a miracle site may be worth more than silver, while a fraudster can murder someone with a trivial blood working just to seed a convincing sample.\n\nThe hard limit is accounting. Votive ash records that Deoric spending happened here, roughly how much life the working consumed, and whether the trace is fresh enough to trust. It cannot hold charge, issue a command, reduce the price of a future working, name the speaker, certify consent, or prove the moral purpose of the act. Rain ruins it. Strong sunlight bleaches it. Ordinary handling mixes live traces with dead dust until the reading becomes courtroom theater. A sealed vial from the moment of discovery is evidence; a pouch carried for a week is a prop.\n\n### Miracle debt\nEvery power that traffics in miracle debt wants votive ash controlled. Temples use it to audit claimed miracles and to catch priests who promise more reserve than their daemon can safely spend. Banks and mercenary companies use it in contracts where a Deoric clause is too expensive to trust on oath. City guards keep a little for thresholds after assassinations, because a blood-paid command leaves a different edge from a knife or poison.\n\nThe live conflict begins when ash disappears. A daemon cult caught sweeping fresh ash from a shrine may be hiding a deficit miracle that nearly killed its god. It may also be protecting worshippers from panic, because a public reading would prove that last night's healing cost ten times what the priests admitted. In plague years, families bribe ash-readers to grade the miracles performed over their dead, hoping to learn whether the daemon refused them or simply could not afford to answer. The number it gives can be dark enough to start a schism.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-votive-ash/banner.webp",
+      "sourceFile": "",
+      "sourceHeader": "Votive Ash",
+      "relatedIds": [
+        "magic-deoric"
+      ],
+      "entityType": "magic",
+      "blurb": "Pale residue from life-paid Deoric workings, used to audit miracles and prove where command passed.",
+      "weight": "standard",
+      "atmosphere": "default",
+      "partOf": null,
+      "contains": [],
+      "relations": [
+        {
+          "rel": "cosmology",
+          "kind": "attunedTo",
+          "target": "magic-deoric",
+          "targetName": "Deoric",
+          "note": "dead residue of life-paid Deoric command; detects spent working without storing charge"
+        }
+      ],
+      "incoming": [],
+      "seeAlso": [],
       "derivedInhabitants": []
     },
     "magic-water": {
