@@ -1,0 +1,29 @@
+id: leechwithe-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Leechwithe"
+subtitle: "Small plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 5, climb: 20 }
+abilities: { str: 8, dex: 14, con: 12, int: 2, wis: 10, cha: 3 }
+skills: { stealth: 4 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "False Drape"
+    text: "While the leechwithe hangs motionless among reeds or hanging vines, a creature must succeed on a DC 14 Wisdom (Perception) check to tell it from dead vine before brushing into it. It has advantage on the first attack it makes against a creature that has not noticed it."
+  - name: "Rooted Regrowth"
+    text: "If reduced to 0 hit points without fire damage, a remnant of the vine survives in the mud and regrows over the next wet season unless the stand is burned out."
+actions:
+  - name: "Boring Mouth"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 5 (1d6 + 2) piercing damage, and the leechwithe latches on. While latched it does not attack, and at the start of each of its turns the target takes 3 (1d4 + 1) ongoing necrotic damage as the vine draws blood. A creature can use an action to tear the tendril free, taking 2 (1d4) damage as the feeding-mouth pulls loose."

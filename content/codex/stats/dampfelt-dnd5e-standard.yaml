@@ -1,0 +1,44 @@
+id: dampfelt-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Dampfelt"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 33
+  hitDice: "6d8 + 6"
+  speed: { walk: 30, climb: 30 }
+abilities: { str: 12, dex: 14, con: 13, int: 3, wis: 10, cha: 5 }
+skills: { stealth: 4 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+  - "prone"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Sightless Creep"
+    text: "The dampfelt is blind beyond its blindsight, sensing the marsh through the filaments it spreads across the ground. It can't be blinded, and it ignores effects that rely on sight."
+  - name: "Corrosion"
+    text: "Any nonmagical leather, cloth, wood, or rope a creature is wearing or carrying that the dampfelt touches is corroded: armor of those materials takes a permanent −1 penalty to the AC it offers each turn of contact (destroyed at −5), and other such gear left in contact rots through within a few minutes. Nonmagical metal corrodes far slower — a weapon that hits the dampfelt takes a −1 penalty to damage rolls (cumulative, the weapon destroyed at −5)."
+actions:
+  - name: "Rasping Creep"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (1d6 + 2) slashing damage plus 4 (1d8) acid damage as the rust-felt dissolves the wound."
+bonusActions:
+  - name: "Slough Off"
+    text: "The dampfelt flows away from a threat, taking the Disengage action. Moving across or into standing water on the same turn, it can also Hide as it sinks below the surface."
+reactions:
+  - name: "Spore Sting"
+    text: "When the dampfelt takes damage from a creature within 5 feet, it throws a stinging puff of rust-spore at the attacker, who must succeed on a DC 11 Constitution saving throw or have disadvantage on attack rolls until the end of its next turn as the spores sting its eyes."

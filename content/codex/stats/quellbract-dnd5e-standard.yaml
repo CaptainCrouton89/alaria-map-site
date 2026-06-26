@@ -1,0 +1,32 @@
+id: quellbract-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Quellbract"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 12, dex: 16, con: 14, int: 6, wis: 12, cha: 8 }
+saves: { dex: 5 }
+skills: { stealth: 5, perception: 3 }
+damageVulnerabilities:
+  - "fire"
+senses: { blindsight: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Smothering Graft"
+    text: "While the quellbract is grappling a creature or plant that produces sound or song, that target's spoken, sung, or sound-based effects (including a gaeic singer's worked melodies and any verbal-component casting) function only at half range and the target has disadvantage on Charisma checks made to be heard or to command. A grappled spellcaster must succeed on a DC 12 Constitution save to cast a spell with a verbal component."
+  - name: "Scrambling Root-Fringe"
+    text: "The quellbract ignores difficult terrain made of reeds, vines, or standing water, and moving through them does not provoke opportunity attacks from it."
+actions:
+  - name: "Multiattack"
+    text: "The quellbract makes two Lash attacks. If both hit the same creature, the target is grappled (escape DC 13) as the bracts fold around it."
+  - name: "Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 6 (1d6 + 3) bludgeoning damage."
+bonusActions:
+  - name: "Reed-Skip"
+    text: "While in reeds, vines, or shallow water, the quellbract moves up to half its speed without provoking opportunity attacks."

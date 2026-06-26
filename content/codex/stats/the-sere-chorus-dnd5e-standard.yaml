@@ -1,0 +1,69 @@
+id: the-sere-chorus-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Sere Chorus"
+subtitle: "Gargantuan plant, unaligned"
+defense:
+  ac: 13
+  acSource: "matted dead reed"
+  hp: 250
+  hitDice: "20d12 + 120"
+  speed: { walk: 0 }
+abilities: { str: 14, dex: 6, con: 22, int: 7, wis: 18, cha: 20 }
+saves: { con: 11, wis: 9, cha: 10 }
+skills: { perception: 9 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "psychic"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "prone"
+senses: { tremorsense: 120, blindsight: 60, passivePerception: 19 }
+languages: ["—"]
+cr: 14
+traits:
+  - name: "One Dying Voice"
+    text: "The Sere Chorus has no single body. The statblock represents the loud heart of the stand — the densest, oldest reeds where the held note is strongest. Reducing the heart to 0 hit points breaks the note and silences the square mile for one season (see Regional Effects); it does not destroy the working, which lies in the ground. All of the Chorus's saving-throw effects use a Charisma-based save, DC 18."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Chorus fails a saving throw, it can choose to succeed instead."
+  - name: "Unresolved Note"
+    text: "A creature that can hear and begins its turn within 1 mile of the Chorus and is not already affected must succeed on a DC 18 Wisdom saving throw or feel that the note is nearly meaning and worth attending. While affected it suffers no penalty but will not willingly move away from the stand and will drift toward it when idle, certain it may leave once the phrase resolves. The effect ends if the creature takes damage or is removed from earshot; an affected creature repeats the save each hour, ending the effect on a success and becoming immune for 24 hours."
+  - name: "Withering Air"
+    text: "The dead note carries into the body of anything that lingers in the stand. A creature that ends its turn within the stand (the heart's 120-foot radius) must succeed on a DC 18 Constitution saving throw or gain one level of exhaustion that cannot be removed while it remains in the stand. A creature that leaves the stand recovers normally."
+actions:
+  - name: "Multiattack"
+    text: "The Chorus makes two Reed-Snare attacks."
+  - name: "Reed-Snare"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 11 (2d8 + 2) bludgeoning damage, and a Large or smaller target is grappled (escape DC 15) as the dead reeds close and grip. The Chorus can grapple any number of creatures."
+  - name: "Dying Chord (Recharge 5–6)"
+    text: "The held note swells through a 60-foot-radius area centered on a point within the stand. Each creature in that area must make a DC 18 Constitution saving throw, taking 45 (10d8) psychic damage on a failed save, or half as much on a success. A creature that fails also has its speed halved and cannot take reactions until the end of its next turn, pressed down by the sound."
+legendaryCount: 3
+legendary:
+  - name: "Attend"
+    text: "The Chorus senses through the whole stand. It makes a Wisdom (Perception) check, ignoring obscurement within the reeds."
+  - name: "Reed Surge (Costs 1 Action)"
+    text: "The Chorus makes one Reed-Snare attack."
+  - name: "Swell (Costs 2 Actions)"
+    text: "The note rises sharply. Each creature within 30 feet of any reed of the stand must succeed on a DC 18 Constitution saving throw or take 9 (2d8) psychic damage and be deafened until the end of its next turn."
+lairIntro: "On initiative count 20 (losing initiative ties), the Chorus takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "The Stand Closes"
+    text: "Dead reeds rise into dense walls along a 100-foot line within the stand. The line is total cover and difficult terrain until the next lair action; a creature in the line's space when it forms must move to the nearest open space of its choice."
+  - name: "Underwater Pull"
+    text: "The brackish water and root-mat heave beneath one creature the Chorus can sense within the stand. That creature must succeed on a DC 15 Strength saving throw or be pulled 15 feet toward the heart and knocked prone."
+  - name: "The Chorus Swells"
+    text: "The whole stand leans on one held note. Each creature within the stand must succeed on a DC 18 Wisdom saving throw or be frightened of the heart until the end of its next turn, unable to approach it willingly."
+regionalEffects:
+  - name: "A Voice for Miles"
+    text: "Within 6 miles of the stand, a low dying tone is always faintly audible. Creatures that are not native to the Wilds cannot benefit from a long rest unless they cannot hear it (heavy ear-stopping or hard shelter), as the note works at the edge of sleep."
+  - name: "Sere Ground"
+    text: "Within 1 mile, living plants brown and fail, standing water turns brackish, and game animals abandon the area; only scavenger growth and the things that feed on it remain."
+  - name: "The Creeping Verge"
+    text: "The stand spreads outward by a few feet each season, new reeds coming up already dying. Should the heart be reduced to 0 hit points and the loud ground burned to the waterline, the stand falls silent and these effects lift — but over the following season the note creeps back from the unburned verges, the new reeds rise dying, and the Chorus finds its voice again."

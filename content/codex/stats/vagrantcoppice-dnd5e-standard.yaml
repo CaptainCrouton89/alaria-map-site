@@ -1,0 +1,39 @@
+id: vagrantcoppice-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Vagrantcoppice"
+subtitle: "Gargantuan plant, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 207
+  hitDice: "18d12 + 90"
+  speed: { walk: 30 }
+abilities: { str: 23, dex: 8, con: 21, int: 8, wis: 14, cha: 12 }
+saves: { str: 10, con: 9, wis: 6 }
+skills: { perception: 6 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing"
+senses: { tremorsense: 120, passivePerception: 16 }
+languages: ["—"]
+cr: 12
+traits:
+  - name: "Siege Monster"
+    text: "The vagrantcoppice deals double damage to objects and structures, and its sheer advancing mass tears worked stone and timber apart as readily as it crushes a fold."
+  - name: "False Forest"
+    text: "While the vagrantcoppice is stationary, it is indistinguishable from a dense stand of young woodland. A creature must succeed on a DC 16 Intelligence (Nature) check, or watch it for at least a minute, to discern it is a single moving creature."
+  - name: "Standing Chord"
+    text: "The vagrantcoppice is one colony bound by a vast gaeic chord. It is immune to being charmed or frightened, cannot be flanked, and has advantage on saving throws against effects that would split, scatter, or sever part of its mass. Each creature standing on open ground within 30 feet that can feel the soil must succeed on a DC 17 Wisdom saving throw at the start of its turn or have its speed halved and be unable to take reactions until the start of its next turn, as the chord runs ahead through the ground and dulls it."
+  - name: "Reseeding Stride"
+    text: "Wherever the vagrantcoppice moves, it sows seed. The ground in every space it leaves becomes difficult terrain at the start of its next turn as barbed sprout comes up, and remains seeded after the creature dies — sprouting a self-renewing band of gaeic thicket that the colony's death does not undo."
+actions:
+  - name: "Multiattack"
+    text: "The vagrantcoppice makes two Rending Bough attacks. It can replace one with Engulfing Advance if available."
+  - name: "Rending Bough"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 15 ft., one target. *Hit:* 20 (3d8 + 6) bludgeoning damage. If the target is a Large or smaller creature, it is grappled (escape DC 17) and pulled 10 feet into the mass."
+  - name: "Hurl Deadwood"
+    text: "*Ranged Weapon Attack:* +10 to hit, range 60/180 ft., one target. *Hit:* 24 (4d8 + 6) bludgeoning damage as a torn trunk is flung from the moving edge."
+  - name: "Engulfing Advance (Recharge 5–6)"
+    text: "The leading edge surges over a 20-foot square within 15 feet. Each creature in that area must make a DC 17 Dexterity saving throw. On a failure, a creature takes 18 (4d8) slashing damage from the barbed cane and is restrained by the closing mat (escape DC 17); on a success, it takes half damage and is shoved 10 feet to the nearest space outside the area. A creature that begins its turn restrained this way takes 9 (2d8) piercing damage as the rootlets work in."

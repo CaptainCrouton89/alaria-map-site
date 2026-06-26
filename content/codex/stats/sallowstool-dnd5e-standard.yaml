@@ -1,0 +1,45 @@
+id: sallowstool-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Sallowstool"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 0 }
+abilities: { str: 12, dex: 8, con: 16, int: 6, wis: 14, cha: 8 }
+saves: { con: 6, wis: 5 }
+skills: { perception: 5 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Ring Mind"
+    text: "The sallowstool is encountered as a ring of fruiting caps, one node of a single fungal mat laced through the peat of the hummock and the soft ground around it. It senses everything touching that ground and acts as one mind. Reducing the caps to 0 hit points destroys this fruiting ring but not the mat below it, which fruits a new ring within a season."
+  - name: "Sightless Mat"
+    text: "The sallowstool is blind beyond its blindsight, sensing the world through the threads it spreads underground. It can't be blinded, and it ignores effects that rely on sight."
+  - name: "Governed Ground"
+    text: "While a creature stands on the hummock within 30 feet of the ring, the sallowstool knows its exact location and the rot in the ground beneath it can flare without warning: the first time on a turn that such a creature moves, it must succeed on a DC 13 Strength saving throw or have its speed halved until the end of that turn as fruiting threads grip its legs."
+actions:
+  - name: "Multiattack"
+    text: "The sallowstool makes two frond lash attacks."
+  - name: "Frond Lash"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 10 ft., one target. *Hit:* 6 (1d8 + 1) bludgeoning damage plus 3 (1d6) necrotic damage as the rot bites the wound."
+  - name: "Quicken the Rot (Recharge 5–6)"
+    text: "The sallowstool wakes the buried decomposition across a 20-foot-radius area of ground it can sense within 60 feet. The area becomes difficult terrain of softened, sucking peat until the start of the sallowstool's next turn, and risen spore lightly obscures it. Each creature in the area must make a DC 14 Constitution saving throw, taking 18 (4d8) necrotic damage on a failure, or half as much on a success. A creature that fails is also restrained by a sudden bloom of fruiting threads (escape DC 14) until it breaks free."

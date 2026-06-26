@@ -1,0 +1,37 @@
+id: drownsedge-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Drownsedge"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "6d10 + 12"
+  speed: { walk: 0 }
+abilities: { str: 16, dex: 8, con: 15, int: 3, wis: 11, cha: 6 }
+saves: { con: 4 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "exhaustion"
+  - "prone"
+senses: { tremorsense: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Rooted Stand"
+    text: "The drownsedge cannot move from its bench and cannot be knocked prone. It has advantage on saving throws against effects that would push or pull it, and on checks to avoid being shoved."
+  - name: "False Bank"
+    text: "A drownsedge is indistinguishable from a firm tussock of marsh sedge until it strikes. A creature that approaches treating it as solid footing has disadvantage on saves against the first Sedge Lash that hits it."
+  - name: "Pressure-Read Blades"
+    text: "The drownsedge senses any creature in contact with its bench or the water around it within 30 feet, distinguishing weight from current. It cannot be surprised by a creature on the ground or in that water."
+actions:
+  - name: "Multiattack"
+    text: "The drownsedge makes two Sedge Lash attacks against different targets, or one against a target it has not yet grappled."
+  - name: "Sedge Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 7 (1d8 + 3) bludgeoning damage, and a Medium or smaller target is grappled (escape DC 13). The drownsedge can hold up to two creatures."
+  - name: "Drag Under"
+    text: "One creature grappled by the drownsedge is hauled off its feet and pressed down into the waterlogged root-bench. The target must succeed on a DC 13 Strength saving throw or be knocked prone and pulled into the water, where it takes 9 (2d8) bludgeoning damage and begins to drown if it cannot breathe water. On a success, it takes half damage and is not pulled under."

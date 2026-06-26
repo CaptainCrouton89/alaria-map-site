@@ -1,0 +1,43 @@
+id: wayrefrain-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Wayrefrain"
+subtitle: "Medium aberration (song-echo), unaligned"
+defense:
+  ac: 14
+  acSource: "shifting form"
+  hp: 78
+  hitDice: "12d8 + 24"
+  speed: { walk: 0, fly: 40, hover: true }
+abilities: { str: 6, dex: 16, con: 14, int: 11, wis: 15, cha: 17 }
+saves: { wis: 5, cha: 6 }
+skills: { perception: 5, stealth: 6 }
+damageResistances:
+  - "acid, cold, fire, lightning"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["understands the languages it heard sung, but only echoes them"]
+cr: 6
+traits:
+  - name: "Unsingered"
+    text: "The wayrefrain reads as neither living nor undead. Magic that detects, turns, rebukes, commands, or lays the undead has no effect on it, and effects that would restore a creature to life or bind a soul simply fail — it was never a person and holds no strand to bind or break."
+  - name: "Flicker"
+    text: "The wayrefrain has worn no fixed form, only a smear of light where its phrase passes. Creatures have disadvantage on Wisdom (Perception) checks to pinpoint it by sight, and while it takes no action it has advantage on Dexterity (Stealth) checks made in the open. When a creature ends its turn unable to see the wayrefrain, the wayrefrain can move up to 20 feet without provoking opportunity attacks."
+  - name: "Sustained by Song"
+    text: "When a creature within 60 feet of the wayrefrain drops to 0 hit points, the wayrefrain regains 10 hit points and its next Luring Refrain recharges automatically."
+actions:
+  - name: "Discordant Touch"
+    text: "*Melee Spell Attack:* +6 to hit, reach 5 ft., one creature. *Hit:* 18 (4d6 + 4) psychic damage as the wrong phrase drives into the ear, and the target can't take reactions until the start of its next turn."
+  - name: "Luring Refrain (Recharge 5–6)"
+    text: "The wayrefrain sings a few bars of a tune the target's home-country songs descend from. One creature within 90 feet that can hear it must succeed on a DC 14 Wisdom saving throw or be charmed for 1 minute. While charmed, the target must spend its movement each turn approaching the wayrefrain by the most direct route the terrain allows, even into obvious danger, and is unaware it is doing so. The target repeats the save at the end of each of its turns and whenever it takes damage from a source other than terrain, ending the effect on a success. A creature that succeeds is immune to this wayrefrain's Luring Refrain for 24 hours."

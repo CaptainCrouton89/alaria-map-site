@@ -1,0 +1,44 @@
+id: soddendirge-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Soddendirge"
+subtitle: "Medium spirit (haunt), neutral evil"
+defense:
+  ac: 14
+  hp: 128
+  hitDice: "17d8 + 51"
+  speed: { walk: 0, fly: 40, hover: true }
+abilities: { str: 6, dex: 16, con: 16, int: 12, wis: 16, cha: 18 }
+saves: { con: 7, wis: 7, cha: 8 }
+skills: { perception: 7, stealth: 7 }
+damageResistances:
+  - "acid, cold, lightning"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "necrotic, poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+senses: { darkvision: 60, passivePerception: 17 }
+languages: ["the languages it knew in life"]
+cr: 9
+traits:
+  - name: "Knotted to the Reach"
+    text: "The soddendirge cannot move more than 1 mile from the stretch of water where its song drowned. No necromancer raised it and none commands it; a cleric's Channel Divinity to turn or rebuke undead washes over it without effect, for it is a place's grief holding a shape over the water, bound to the reach that made it."
+  - name: "Incorporeal Movement"
+    text: "The soddendirge can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+  - name: "Dirge-Bound"
+    text: "Lesser haunts and animated dead within 60 feet that can hear the soddendirge's dirge add 1d6 to their attack rolls and saving throws, and can't be charmed or frightened."
+actions:
+  - name: "Multiattack"
+    text: "The soddendirge makes two Drowning Touch attacks."
+  - name: "Drowning Touch"
+    text: "*Melee Spell Attack:* +8 to hit, reach 5 ft., one creature. *Hit:* 18 (4d6 + 4) cold damage, and the target's hit point maximum is reduced by an amount equal to the damage taken as cold water seems to fill its lungs. This reduction lasts until the target finishes a long rest. The target dies if this reduces its maximum to 0."
+  - name: "Keening Command (Recharge 5–6)"
+    text: "The soddendirge raises the drowned dirge to a wail. Each enemy within 30 feet that can hear it must make a DC 16 Wisdom saving throw, taking 21 (6d6) psychic damage and becoming frightened of the soddendirge until the end of its next turn on a failure, or half damage and no fear on a success. Each haunt or animated dead within 30 feet regains 10 hit points."

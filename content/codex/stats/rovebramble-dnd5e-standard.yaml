@@ -1,0 +1,29 @@
+id: rovebramble-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Rovebramble"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "7d8 + 14"
+  speed: { walk: 30 }
+abilities: { str: 16, dex: 10, con: 15, int: 4, wis: 11, cha: 5 }
+saves: { str: 5, con: 4 }
+skills: { stealth: 2 }
+senses: { tremorsense: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "False Brush"
+    text: "While the rovebramble remains motionless, it is indistinguishable from a clump of dead thornbush. A creature must succeed on a DC 13 Intelligence (Nature) check to discern it is alive before it moves."
+  - name: "Dulling Hum"
+    text: "The rovebramble casts a low gaeic hum through the ground. Each creature within 20 feet that can feel the soil must succeed on a DC 13 Wisdom saving throw at the start of its turn or be unable to take reactions and treat the rovebramble as harmless until the start of its next turn (it may still act, but disregards the bramble as a threat). A creature that takes damage automatically shrugs off the effect. A creature that succeeds is immune to this rovebramble's hum for 24 hours."
+actions:
+  - name: "Multiattack"
+    text: "The rovebramble makes two Thorned Lash attacks."
+  - name: "Thorned Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 8 (1d10 + 3) slashing damage. If the target is a Medium or smaller creature, it is grappled (escape DC 13) and pulled into the bramble's space."
+  - name: "Enfold"
+    text: "The rovebramble closes its cane over a creature it has grappled. The target must make a DC 13 Strength saving throw, taking 9 (2d6 + 3) piercing damage on a failure as the barbed hooks set, or half as much on a success. While the target remains grappled, the bramble can use Enfold on it at the start of each of the bramble's turns without an attack roll."

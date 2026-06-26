@@ -1,0 +1,32 @@
+id: quagfrond-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Quagfrond"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 9
+  acSource: "matted fronds"
+  hp: 33
+  hitDice: "6d8 + 6"
+  speed: { swim: 5 }
+abilities: { str: 12, dex: 7, con: 13, int: 1, wis: 8, cha: 3 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+  - "prone"
+senses: { tremorsense: 30, passivePerception: 9 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Floating Mat"
+    text: "The quagfrond rides the surface of still water and counts as difficult terrain for any creature in its space. A creature that enters the mat or starts its turn there must succeed on a DC 11 Strength (Athletics) check or be unable to leave that space until the start of its next turn, held by the knitted fronds."
+  - name: "False Footing"
+    text: "A heavy mat will bear the weight of a Small or smaller creature, but a Medium or larger creature that steps onto it falls through into the water beneath and is considered prone and submerged."
+  - name: "Sustaining Hum"
+    text: "The quagfrond emits a faint gaeic low-note while it grows. It cannot move earth, mud, or stone, and the hum carries no compulsion; it only keeps the mat spreading and signals, to anything that has learned the marsh, where the grazers gather."
+actions:
+  - name: "Frond Wrap"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one creature in the mat's space. *Hit:* 4 (1d6 + 1) bludgeoning damage, and a Small or smaller target is grappled (escape DC 11). The quagfrond can hold only one creature at a time."

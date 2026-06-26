@@ -1,0 +1,66 @@
+id: the-fenmother-dnd5e
+system: dnd5e
+variant: standard
+label: "The Fenmother"
+subtitle: "Gargantuan monstrosity, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 315
+  hitDice: "18d20 + 126"
+  speed: { walk: 30, swim: 50, burrow: 20 }
+abilities: { str: 27, dex: 10, con: 24, int: 4, wis: 14, cha: 10 }
+saves: { str: 13, con: 12, wis: 7 }
+skills: { perception: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "frightened"
+  - "poisoned"
+  - "prone"
+senses: { tremorsense: 60, darkvision: 60, passivePerception: 17 }
+languages: ["—"]
+cr: 15
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Fenmother fails a saving throw, she can choose to succeed instead."
+  - name: "Amphibious Bulk"
+    text: "The Fenmother can breathe air and water. She is too vast and too deeply sunk to leave the deep channel: she cannot willingly move more than 60 feet from the standing water of her wallow, and a creature that reaches firm ground beyond it is beyond her reach."
+  - name: "Brood-Thick Water"
+    text: "The standing water within 60 feet of the Fenmother teems with her spawn. The first time on a turn that a creature other than the Fenmother enters this water or starts its turn there, it takes 7 (2d6) piercing damage as the brood bites."
+  - name: "Surfacing Ambush"
+    text: "While submerged in standing water, the Fenmother is heavily obscured. On the turn she surfaces, creatures within 30 feet that have not detected her are surprised, and she has advantage on the first attack she makes."
+actions:
+  - name: "Multiattack"
+    text: "The Fenmother makes one Bite attack and two Slam attacks."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 15 ft., one target. *Hit:* 24 (3d10 + 8) piercing damage. If the target is Large or smaller it is grappled (escape DC 21) and pulled into the Fenmother's space; until the grapple ends the target is restrained and begins suffocating as she draws it under."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 10 ft., one target. *Hit:* 19 (3d8 + 6) bludgeoning damage, and the target must succeed on a DC 21 Strength saving throw or be knocked prone into the water."
+  - name: "Brood-Surge (Recharge 5–6)"
+    text: "The Fenmother churns her clutches up out of the channels. Each creature in the brood-thick water within 60 feet must make a DC 20 Constitution saving throw, taking 33 (6d10) piercing damage on a failure, or half as much on a success. A creature that fails is also restrained until the end of its next turn by the boiling mass of spawn."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Fenmother makes a Wisdom (Perception) check."
+  - name: "Slam"
+    text: "The Fenmother makes one Slam attack."
+  - name: "Brood-Call (Costs 2 Actions)"
+    text: "The Fenmother calls her young to a point in the brood-thick water she can sense within 60 feet. Each creature within 10 feet of that point takes 10 (3d6) piercing damage and must succeed on a DC 20 Strength saving throw or be dragged 10 feet toward the deep channel."
+lairIntro: "On initiative count 20 (losing initiative ties), the Fenmother shapes the deep bog around her to take a lair action; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Rising Channel"
+    text: "The water level surges across a 30-foot-radius area within 90 feet. Each creature there must succeed on a DC 18 Strength saving throw or be swept 15 feet toward the deep channel and knocked prone."
+  - name: "False Floor"
+    text: "A 20-foot-square patch of ground that looked firm gives way into her wallow. Each creature on it must succeed on a DC 18 Dexterity saving throw or fall into deep water and sink 10 feet, becoming restrained until it swims free."
+  - name: "Drowning Dark"
+    text: "The deep pools belch a reeking dark. Until initiative count 20 on the next round, the area within 30 feet of any deep pool is heavily obscured to creatures that rely on sight, and the Fenmother ignores this obscurement."
+regionalEffects:
+  - name: "The Brood-Filled Fen"
+    text: "Within 6 miles of the Fenmother's wallow the channels run thick with her spawn — biting clouds, channel-lurkers, and drowned crawlers infest every stretch of standing water, and the deep wilds cannot be settled or safely traveled."
+  - name: "No Found Floor"
+    text: "Within 1 mile of the wallow the bog has no reliable bottom; ground that bears weight one day is a sucking sink the next, as her movement reshapes the saturated peat."
+  - name: "The Clear Season"
+    text: "Should the Fenmother be slain, her spawning stops and the clutches already in the water hatch no more. Over the following 1d10 weeks the swarms thin and the deep wilds grow passable for one season — until the saturated ground grows another Fenmother and the brood returns."

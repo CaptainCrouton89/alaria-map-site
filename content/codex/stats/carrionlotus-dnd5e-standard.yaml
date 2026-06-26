@@ -1,0 +1,37 @@
+id: carrionlotus-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Carrionlotus"
+subtitle: "Huge plant, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 147
+  hitDice: "14d12 + 56"
+  speed: { walk: 10, swim: 15 }
+abilities: { str: 20, dex: 8, con: 18, int: 4, wis: 13, cha: 14 }
+saves: { con: 7, wis: 4 }
+skills: { perception: 4 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { blindsight: 60, tremorsense: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "False Song-Scent"
+    text: "At the start of each of the carrionlotus's turns, each creature that can smell and is within 120 feet of it must succeed on a DC 15 Constitution saving throw or be charmed until the start of the lotus's next turn. While charmed this way, a creature must use its movement to approach the lotus by the most direct safe-seeming route, reading the scent as good water and clear ground. The save DC is Constitution-based. A creature that succeeds is immune to this lotus's scent for 24 hours. A creature damaged by the lotus or that sees a companion engulfed may repeat the save at the end of its turns."
+  - name: "Larder"
+    text: "The carrionlotus can hold up to three Medium or smaller creatures engulfed in its cup at once. An engulfed creature softens over days; a creature that has been engulfed for 24 hours or more without rescue dies."
+  - name: "Disgorge"
+    text: "When the carrionlotus drops to 0 hit points, its cup splits and throws out everything it holds. Each engulfed creature is expelled into an unoccupied space within 15 feet, no longer engulfed, prone and covered in digestive sap. A creature so expelled is still alive, however far gone, and can be stabilized normally — this is the only way to recover a swallowed victim."
+actions:
+  - name: "Multiattack"
+    text: "The carrionlotus makes two Tendril attacks, or one Tendril attack and one use of Engulf."
+  - name: "Tendril"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage, and a Medium or smaller target is grappled (escape DC 16). The lotus has multiple tendrils and can grapple several creatures."
+  - name: "Engulf"
+    text: "The carrionlotus folds one creature it is grappling into its cup. The target must succeed on a DC 16 Dexterity saving throw or be engulfed: it is no longer grappled and instead is blinded, restrained, unable to breathe, and takes 18 (4d8) acid damage at the start of each of the lotus's turns from the digestive sap. The cup can be cut open from inside (AC 13; 20 hit points; immunity to acid and poison) to free that creature, which then falls prone in a space within 5 feet of the lotus."

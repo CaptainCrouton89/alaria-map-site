@@ -1,0 +1,40 @@
+id: festerfrill-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Festerfrill"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 90
+  hitDice: "12d8 + 36"
+  speed: { walk: 10 }
+abilities: { str: 11, dex: 13, con: 17, int: 5, wis: 13, cha: 8 }
+saves: { con: 6, wis: 4 }
+skills: { perception: 4 }
+damageVulnerabilities:
+  - "fire"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+senses: { blindsight: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Sightless Bloom"
+    text: "The festerfrill is blind beyond its blindsight, sensing warm bodies through the spores it sheds. It can't be blinded, and it ignores effects that rely on sight."
+  - name: "Rooting Spore"
+    text: "A creature infected by the festerfrill (see Spore Spit and Spore Volley) takes 4 (1d8) necrotic damage at the start of each of its turns as pale gills root and push through skin and lung, and is poisoned for as long as it is infected. At the end of each of its turns, an infected creature that is within 5 feet of another creature exposes that creature, which must succeed on a DC 14 Constitution saving throw or also become infected. The infection ends on a creature if it receives a *lesser restoration* spell, has the fresh growth cut out (a successful DC 14 Wisdom (Medicine) check on a willing or restrained host, dealing 1d8 slashing damage), or finishes a long rest tended with the right marsh-herb. After a creature has been infected for 3 days, the growth has set too deep to dig out and only *lesser restoration* or stronger magic will end it."
+actions:
+  - name: "Spore Spit"
+    text: "*Ranged Weapon Attack:* +4 to hit, range 30/60 ft., one creature. *Hit:* 7 (2d6) poison damage, and the target must succeed on a DC 14 Constitution saving throw or become infected with Rooting Spore."
+  - name: "Spore Volley (Recharge 5–6)"
+    text: "The festerfrill cocks the whole bloom and looses a stinging 15-foot cone of barbed spores. Each creature in the area must make a DC 14 Constitution saving throw, taking 21 (6d6) poison damage on a failure, or half as much on a success. A creature that fails is also infected with Rooting Spore."
+  - name: "Frond"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 4 (1d8) bludgeoning damage."

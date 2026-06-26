@@ -1,0 +1,50 @@
+id: cryptlichen-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cryptlichen"
+subtitle: "Huge plant, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 178
+  hitDice: "17d10 + 85"
+  speed: { walk: 0 }
+abilities: { str: 18, dex: 8, con: 20, int: 12, wis: 16, cha: 14 }
+saves: { con: 9, wis: 7 }
+skills: { perception: 7 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+  - "prone"
+senses: { blindsight: 90, passivePerception: 17 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Sovereign Network"
+    text: "The grey tower is one fruiting body of a single lichen-mycelial network laced through acres of the drowned wood. It senses everything touching that ground and acts as one ancient mind. Reducing the tower to 0 hit points destroys this body but not the network. The death of so central a node throws the organism into a last hard fruiting: over the following season the bog around the fallen tower crusts grey and raises a new tower from the corpses left in the area, including any the cryptlichen had been finishing. The network is ended only by firing the peat to ash across acres or by starving it of the dead."
+  - name: "Sightless Crust"
+    text: "The cryptlichen is blind beyond its blindsight, sensing the world through the spores and threads it spreads. It can't be blinded, and it ignores effects that rely on sight."
+  - name: "Rooted Renewal"
+    text: "While the tower is in contact with marsh water or corpse-laced ground, it regains 10 hit points at the start of each of its turns. If it has taken fire damage since its last turn, this trait doesn't function. The tower dies only if it starts its turn with 0 hit points and doesn't regenerate."
+  - name: "Song-Eater"
+    text: "The network drinks the Gaeic creation-echo out of the dead and the air within 60 feet of the tower. A creature attempting to use a feature, spell, or bardic working drawn from Gaeic Melodies within that radius must succeed on a DC 17 Charisma saving throw or the working fails and any action spent on it is wasted, as the echo it reaches for has already been eaten."
+actions:
+  - name: "Multiattack"
+    text: "The cryptlichen makes two tendril attacks."
+  - name: "Tendril"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage plus 7 (2d6) necrotic damage as the rot bites the wound."
+  - name: "Rot-Tide Spores (Recharge 5–6)"
+    text: "The network wakes the buried decomposition in a 30-foot radius centered on a point it can sense within 60 feet. Each creature in the area must make a DC 17 Constitution saving throw, taking 36 (8d8) necrotic damage on a failure, or half as much on a success. A creature that fails is also restrained by a sudden bloom of fruiting threads (escape DC 17) until it breaks free, and the area is difficult terrain of softened peat until the start of the cryptlichen's next turn."
+bonusActions:
+  - name: "The Bog Answers"
+    text: "The cryptlichen rouses one lesser fungal creature (such as a bogsmut, dampfelt, or sallowstool) within 120 feet that it can sense. That creature can immediately use its reaction to move up to its speed or make one attack, directed by the network."

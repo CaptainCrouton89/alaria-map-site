@@ -1,0 +1,28 @@
+id: stonecarol-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Stonecarol"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 15
+  acSource: "stone crust"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 10, burrow: 5 }
+abilities: { str: 14, dex: 10, con: 15, int: 4, wis: 11, cha: 8 }
+saves: { con: 4 }
+damageVulnerabilities:
+  - "thunder"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Stonebinding Root"
+    text: "When a creature ends its turn within 5 feet of the stonecarol on loose or broken ground, the crusted roots run up under its footing. That creature must succeed on a DC 12 Strength saving throw or be restrained until it, or another creature within 5 feet of it, uses an action to break the grip with a DC 12 Strength check."
+  - name: "Tuning the Rock"
+    text: "Over a season a rooted stonecarol crusts and \"tunes\" the dead stone around it, spreading the highland song's resonance into rock that had none. This is slow terrain change, not a combat effect; it is why a worked slope left untended turns hostile."
+  - name: "Brittle Resonance"
+    text: "The stone crust rings, and the right counter-note shatters it. A thunder effect, or a single melee hit dealing 10 or more damage with a heavy bludgeoning weapon, causes the stonecarol to make a DC 12 Constitution saving throw; on a failure it is also knocked prone as the crust cracks across."
+actions:
+  - name: "Slag Bough"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (1d10 + 2) bludgeoning damage."

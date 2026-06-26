@@ -1,0 +1,36 @@
+id: roampollen-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Roampollen"
+subtitle: "Large plant (spore-cloud), unaligned"
+defense:
+  ac: 12
+  acSource: "diffuse form"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 0, fly: 30, hover: true }
+abilities: { str: 5, dex: 14, con: 14, int: 3, wis: 11, cha: 6 }
+saves: { con: 4 }
+skills: { stealth: 4 }
+damageVulnerabilities:
+  - "fire"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "prone"
+  - "restrained"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Diffuse Cloud"
+    text: "The roampollen is a drifting body of spore. It can move through a space as narrow as 1 inch wide without squeezing and occupies its space without blocking movement; a creature can enter its space. It can't be knocked prone, grappled, or restrained, and a wind of moderate strength or greater pushes it 10 feet in the wind's direction at the start of its turn."
+  - name: "Song-Rot Infection"
+    text: "A creature that fails the saving throw against Spore Burst, or that ends its turn inside the cloud's space, must succeed on a DC 12 Constitution saving throw or contract song-rot. An infected creature gains no benefit from finishing a long rest, weeps gold, and at the end of each of its long rests sheds a faint cloud that can infect others within 5 feet (same DC). Song-rot ends on a successful DC 12 Constitution save at the end of a long rest, or with a *lesser restoration* or comparable cure."
+actions:
+  - name: "Spore Lash"
+    text: "*Ranged Weapon Attack:* +4 to hit, range 30/60 ft., one creature. *Hit:* 7 (2d6) poison damage as a lance of gold spore drives into the lungs."
+  - name: "Spore Burst (Recharge 5–6)"
+    text: "The cloud convulses and vents its load. Each creature within a 15-foot radius must make a DC 12 Constitution saving throw, taking 14 (4d6) poison damage on a failure, or half as much on a success. A creature that fails is also exposed to song-rot (see Song-Rot Infection)."

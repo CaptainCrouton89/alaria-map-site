@@ -1,0 +1,32 @@
+id: siphonverse-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Siphonverse"
+subtitle: "Small plant, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 72
+  hitDice: "11d8 + 22"
+  speed: { walk: 10, climb: 20 }
+abilities: { str: 10, dex: 16, con: 14, int: 6, wis: 13, cha: 15 }
+saves: { dex: 6, wis: 4 }
+skills: { stealth: 6, perception: 4 }
+senses: { blindsight: 30, darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 6
+traits:
+  - name: "Songdrinker"
+    text: "While the siphonverse is attached to a creature or plant that can produce song or speech (see Siphon-Latch), that host cannot speak, sing, cast a spell with a verbal component, or use any feature that requires sound it makes itself. The siphonverse gains the benefit of any such feature it drinks until it detaches."
+  - name: "False Cadence"
+    text: "The siphonverse can mimic, badly but recognizably, the last melody it drank. A creature relying on a remembered song or voice to find its way has disadvantage on checks to do so within 60 feet of the siphonverse."
+actions:
+  - name: "Multiattack"
+    text: "The siphonverse makes two Tendril attacks. If both hit one creature, it can use Siphon-Latch against that creature as a bonus action."
+  - name: "Tendril"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 9 (2d4 + 3) piercing damage."
+  - name: "Siphon-Latch"
+    text: "The siphonverse fastens onto one creature or song-bearing plant it is touching. The target is grappled (escape DC 14) and the siphonverse attaches. While attached, the siphonverse moves with the host, has its Songdrinker trait active against it, and drains it: at the start of each of the host's turns it takes 10 (3d6) necrotic damage and the siphonverse regains that many hit points. The siphonverse can detach as a bonus action."
+bonusActions:
+  - name: "Stolen Refrain (Recharge 5–6)"
+    text: "The siphonverse plays back a drunk melody as a lure. One creature within 60 feet that can hear it must succeed on a DC 13 Wisdom saving throw or be charmed until the end of its next turn and move toward the siphonverse on its turn."

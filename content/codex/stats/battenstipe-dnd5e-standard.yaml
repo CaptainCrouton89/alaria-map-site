@@ -1,0 +1,33 @@
+id: battenstipe-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Battenstipe"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 68
+  hitDice: "9d8 + 27"
+  speed: { walk: 10 }
+abilities: { str: 12, dex: 12, con: 16, int: 5, wis: 12, cha: 8 }
+saves: { con: 5 }
+skills: { perception: 3 }
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+senses: { tremorsense: 30, blindsight: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Residue-Fruiting"
+    text: "The battenstipe roots only in song-residue — the slick of melody-rot left where a gaeic working has soured or a song-haunt has passed. In such ground it regrows a burst sporestalk over 1d4 days. Cut off from residue, it cannot reproduce."
+  - name: "Spore Bloom"
+    text: "When the battenstipe takes fire or slashing damage, each creature within 5 feet must succeed on a DC 13 Constitution saving throw or be poisoned until the end of its next turn as a puff of spores is knocked loose."
+actions:
+  - name: "Multiattack"
+    text: "The battenstipe makes two Spore-Burst attacks."
+  - name: "Spore-Burst"
+    text: "*Ranged Weapon Attack:* +3 to hit, range 30/60 ft., one target. *Hit:* 7 (2d6) poison damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned until the end of its next turn."
+  - name: "Bursting Sporestalk (Recharge 5–6)"
+    text: "The battenstipe splits a ripe stalk and vents infectious spores in a 15-foot radius. Each creature in the area must make a DC 13 Constitution saving throw, taking 14 (4d6) poison damage and becoming poisoned for 1 minute on a failure, or half damage and no poisoning on a success. A poisoned creature repeats the save at the end of each of its turns, ending the effect on a success."

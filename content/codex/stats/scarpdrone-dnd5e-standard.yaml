@@ -1,0 +1,29 @@
+id: scarpdrone-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Scarpdrone"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 14
+  acSource: "matted root"
+  hp: 68
+  hitDice: "9d8 + 27"
+  speed: { walk: 10 }
+abilities: { str: 16, dex: 13, con: 16, int: 5, wis: 12, cha: 9 }
+saves: { con: 5 }
+skills: { perception: 3 }
+damageVulnerabilities:
+  - "fire"
+senses: { blindsight: 30, tremorsense: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Slope Drone"
+    text: "The scarpdrone holds one sustained sub-audible note across its slope. A creature that starts its turn within 30 feet of the thicket and can hear must succeed on a DC 13 Constitution saving throw or have disadvantage on attack rolls and Wisdom (Perception) checks until the start of its next turn, its sense of direction muddled. A creature that cannot hear is unaffected."
+  - name: "Rooted Ambush"
+    text: "While motionless among loose stone, the scarpdrone is indistinguishable from ordinary highland scrub (DC 16 Wisdom (Perception) to discern). It has advantage on attack rolls against any creature that has not yet detected it."
+actions:
+  - name: "Multiattack"
+    text: "The scarpdrone makes two Root Lash attacks."
+  - name: "Root Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 15 ft., one target. *Hit:* 8 (1d10 + 3) bludgeoning damage. If the target is Large or smaller, it is pulled up to 10 feet toward the thicket's heart."

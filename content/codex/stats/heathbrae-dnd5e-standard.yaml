@@ -1,0 +1,26 @@
+id: heathbrae-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Heathbrae"
+subtitle: "Small plant, unaligned"
+defense:
+  ac: 12
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "5d6 + 5"
+  speed: { walk: 5 }
+abilities: { str: 11, dex: 8, con: 13, int: 3, wis: 10, cha: 6 }
+saves: { con: 3 }
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Lure-Hum"
+    text: "The heathbrae holds one low note without pause. A beast or humanoid that starts its turn within 30 feet and can hear it must succeed on a DC 10 Wisdom saving throw or move its speed toward the sapling by the most direct route, taking no other action that turn. A creature that succeeds is immune to this heathbrae's Lure-Hum for the next 24 hours, and a creature already in melee with the sapling automatically succeeds."
+  - name: "Chorus-Tied"
+    text: "While within 60 feet of a larger highland singer of its own kind-network, the heathbrae has advantage on saving throws against being charmed or frightened — it is only repeating a note already held for it."
+  - name: "Rooted"
+    text: "The heathbrae is anchored to its root-disc. It does not move from its space except by its own Frond Rake reach and cannot be knocked prone, but it can be uprooted (pulled from its space) by a successful DC 12 Strength check, which ends it within a round."
+actions:
+  - name: "Frond Rake"
+    text: "*Melee Weapon Attack:* +2 to hit, reach 5 ft., one target. *Hit:* 3 (1d6) bludgeoning damage as the woody stems scrape across the target."

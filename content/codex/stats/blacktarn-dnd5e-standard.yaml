@@ -1,0 +1,31 @@
+id: blacktarn-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Blacktarn"
+subtitle: "Huge beast, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 126
+  hitDice: "12d12 + 48"
+  speed: { walk: 30, swim: 30 }
+abilities: { str: 22, dex: 8, con: 18, int: 3, wis: 12, cha: 6 }
+saves: { str: 9, con: 7 }
+skills: { perception: 4 }
+senses: { darkvision: 30, passivePerception: 14 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Mire-Footed"
+    text: "The blacktarn ignores difficult terrain made of mud, peat, reeds, or shallow water, and it can't be knocked prone while it has at least one foot in such ground."
+  - name: "Ponderous Rush"
+    text: "If the blacktarn moves at least 20 feet in a straight line toward a creature and then hits it with a Gore on the same turn, the target takes an extra 10 (3d6) bludgeoning damage and must succeed on a DC 16 Strength saving throw or be knocked prone. The blacktarn can move through the spaces of Medium or smaller creatures, which must make this save or be knocked prone as it passes."
+actions:
+  - name: "Multiattack"
+    text: "The blacktarn makes one Gore attack and one Stamp attack."
+  - name: "Gore"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 6) piercing damage."
+  - name: "Stamp"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 5 ft., one prone target. *Hit:* 20 (3d8 + 6) bludgeoning damage."
+  - name: "Bellowing Wallow (Recharge 5–6)"
+    text: "The blacktarn churns the ground beneath it into sucking mire. Each creature within 15 feet must succeed on a DC 16 Strength saving throw or be restrained by the soft bottom until it uses an action to pull free (Strength check, DC 16). The affected area becomes difficult terrain until the next time the blacktarn moves out of it."

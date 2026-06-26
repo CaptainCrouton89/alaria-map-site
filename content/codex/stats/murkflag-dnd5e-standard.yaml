@@ -1,0 +1,35 @@
+id: murkflag-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Murkflag"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 75
+  hitDice: "10d10 + 20"
+  speed: { walk: 20, swim: 20 }
+abilities: { str: 17, dex: 14, con: 15, int: 3, wis: 12, cha: 7 }
+saves: { dex: 4, con: 4 }
+skills: { stealth: 6, perception: 3 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { tremorsense: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "False Stand"
+    text: "While the murkflag stays still among reeds, it is indistinguishable from a harmless stand of banner-reed. A creature must succeed on a DC 16 Wisdom (Perception) check to discern the threat. The murkflag has advantage on the first attack it makes against a creature that has not discerned it."
+  - name: "Banner Sway"
+    text: "The murkflag sways its blades on the gaeic pulse to mimic wind-moved reed, giving it advantage on Dexterity (Stealth) checks made to hide among other reeds even while it slowly drifts its root-crown."
+  - name: "Reed-shift"
+    text: "Immediately after the murkflag hits with a melee attack, it can move up to half its speed without provoking opportunity attacks, dragging its root-crown to a new position among the reeds."
+actions:
+  - name: "Multiattack"
+    text: "The murkflag makes two Banner Lash attacks."
+  - name: "Banner Lash"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 15 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage. If the target is Medium or smaller, it is grappled (escape DC 13) and pulled 5 feet toward the murkflag's root-crown as the edged blade wraps and hauls."

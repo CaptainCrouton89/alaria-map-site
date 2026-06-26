@@ -1,0 +1,64 @@
+id: bedrockstave-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Bedrockstave"
+subtitle: "Gargantuan plant (titan), unaligned"
+defense:
+  ac: 18
+  acSource: "living bedrock"
+  hp: 297
+  hitDice: "18d20 + 108"
+  speed: { walk: 10, burrow: 30 }
+abilities: { str: 24, dex: 6, con: 23, int: 11, wis: 18, cha: 20 }
+saves: { str: 12, con: 11, wis: 9 }
+skills: { perception: 9 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+senses: { tremorsense: 120, blindsight: 60, passivePerception: 19 }
+languages: ["—"]
+cr: 16
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the bedrockstave fails a saving throw, it can choose to succeed instead."
+  - name: "Siege Monster"
+    text: "The bedrockstave deals double damage to objects and structures, and the bedrock it moves crushes worked stone as readily as raw — a sung pass closes on a fortified gate the same as on bare rock."
+  - name: "Earthbound"
+    text: "The bedrockstave can burrow through solid stone, leaving no tunnel behind it, and it senses everything in contact with the ground within 120 feet. It can't be surprised by a creature on the ground, and it has no need of light or air."
+  - name: "Deep Working"
+    text: "The bedrockstave's true song moves bedrock on the timescale of seasons, not rounds — closing passes, raising ridges, deepening valleys. This is regional terrain change (see Regional Effects), not a combat action. The actions below are only what it does when something intrudes on a working close to its root."
+actions:
+  - name: "Multiattack"
+    text: "The bedrockstave makes two Slam attacks."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 20 (3d8 + 7) bludgeoning damage as a fist of risen bedrock heaves up beneath the target."
+  - name: "Deep Verse (Recharge 5–6)"
+    text: "The bedrockstave drives its deepest note up through the ground. Each creature within 120 feet that is in contact with the ground must make a DC 18 Constitution saving throw. On a failure, a creature takes 22 (4d10) thunder damage and is restrained by rising stone until the end of its next turn; on a success, it takes half damage and is not restrained."
+  - name: "Bedrock Heave (Recharge 6)"
+    text: "The bedrockstave reshapes the ground in a 60-foot-radius area centered on a point it can sense within 120 feet. The area becomes difficult terrain, and the bedrockstave can raise or lower the ground level there by up to 20 feet or raise a wall of stone up to 20 feet high. Each creature in the area must succeed on a DC 18 Dexterity saving throw or be knocked prone and moved with the shifting stone to the nearest unoccupied space."
+legendaryCount: 3
+legendary:
+  - name: "Deep Note"
+    text: "The bedrockstave swells its tone. Each creature in contact with the ground within 60 feet must succeed on a DC 18 Wisdom saving throw or have disadvantage on the next attack roll or ability check it makes before the end of its next turn, the note coming apart in its skull."
+  - name: "Stone Stride (Costs 1 Action)"
+    text: "The bedrockstave burrows up to half its burrow speed through solid stone without provoking opportunity attacks, surfacing wholly or partly wherever it stops."
+  - name: "Raise Bedrock (Costs 2 Actions)"
+    text: "A column of bedrock erupts at a point on the ground the bedrockstave can sense within 120 feet. Each creature within 10 feet of that point must succeed on a DC 18 Dexterity saving throw or take 14 (4d6) bludgeoning damage and be pushed 10 feet from the column."
+lairIntro: "On initiative count 20 (losing initiative ties), the bedrockstave takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Heaving Floor"
+    text: "The stone floor in a 20-foot square the bedrockstave can sense heaves and grips. Each creature in the square must succeed on a DC 18 Strength saving throw or be restrained until initiative count 20 on the next round."
+  - name: "Closing Stone"
+    text: "Walls of fresh bedrock grind up across the passages around an intruder, sealing one chosen 10-foot-wide opening with a 5-foot-thick stone wall (AC 17, 30 hit points, immune to poison and psychic damage) until it is broken or the bedrockstave wills it down."
+  - name: "Ground-Drone"
+    text: "The deep note rises until thought scatters. Each creature in contact with the ground within the lair must succeed on a DC 18 Constitution saving throw or be unable to take reactions until initiative count 20 on the next round."
+regionalEffects:
+  - name: "Walking Bedrock"
+    text: "Within 6 miles of the bedrockstave's root, the land slowly reshapes against every map: passes narrow and close, ridges rise where valleys were, slopes creep over seasons. Worked stone fuses oddly and solid faces pour like scree at a footfall. The change is geological in pace but relentless, and no survey of the area stays accurate for long."
+  - name: "Tuned Slopes"
+    text: "Within 6 miles, the lesser highland singers grow thick and feverish — heathbrae carpet every shelf, stonecarol-faces and scarpdrone thickets cluster, and lodechords gather close, all tuned hard to the deep note, which a creature on the ground feels in the long bones without hearing it. Should the bedrockstave ever fall silent, these slopes go dead to the network and the reshaped land settles, but the standing changes remain; the unnatural tuning fades over the course of 1d10 days."
