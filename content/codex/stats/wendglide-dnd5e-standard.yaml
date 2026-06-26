@@ -1,0 +1,30 @@
+id: wendglide-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Wendglide"
+subtitle: "Medium aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 33
+  hitDice: "6d8 + 6"
+  speed: { walk: 10, fly: 50, hover: true }
+abilities: { str: 10, dex: 17, con: 13, int: 9, wis: 14, cha: 12 }
+saves: { dex: 5 }
+skills: { perception: 4, stealth: 5 }
+senses: { passivePerception: 14 }
+languages: ["Telepathy 60 ft."]
+cr: 2
+traits:
+  - name: "Flyby"
+    text: "The wendglide doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Petition-Borne"
+    text: "The wendglide reads the prayer-current the way a courier reads a road. It senses the location of any prayer, telepathic message, or psy working begun within 1 mile, and can carry one such petition in its talons, releasing it onward up the current or letting it fall. It is a living animal of the thought-current, breathing and breeding as any beast does."
+actions:
+  - name: "Multiattack"
+    text: "The wendglide makes two Raking Pass attacks."
+  - name: "Raking Pass"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) slashing damage."
+bonusActions:
+  - name: "Updraft"
+    text: "The wendglide rides a thread of the current and flies up to half its flying speed without provoking opportunity attacks."

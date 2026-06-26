@@ -1,0 +1,42 @@
+id: creature-drownsand-dnd5e
+system: dnd5e
+variant: standard
+label: "Drownsand"
+subtitle: "Huge elemental, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 133
+  hitDice: "14d12 + 42"
+  speed: { walk: 10, burrow: 30 }
+abilities: { str: 20, dex: 8, con: 16, int: 5, wis: 14, cha: 10 }
+saves: { con: 6, wis: 5 }
+skills: { perception: 5, stealth: 2 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "exhaustion"
+  - "poisoned"
+  - "prone"
+  - "unconscious"
+senses: { tremorsense: 120, darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Desert Residue"
+    text: "A drownsand is a pocket of a dead goddess's dry-emptiness lodged under the dunes, an elemental sink that drinks the ground around it. Effects that turn or command undead pass through it untouched; dispersing its dead ground is the only way to make the road hold again."
+  - name: "Earth Glide"
+    text: "The drownsand can burrow through nonmagical sand and loose earth without disturbing the surface it moves through. While submerged it has advantage on Dexterity (Stealth) checks and is indistinguishable from ordinary dune until it strikes."
+  - name: "Dead Ground"
+    text: "The dunes within 20 feet of the drownsand are warped into a slow sink. That area is difficult terrain, and a creature that ends its turn there must succeed on a DC 16 Strength saving throw or be pulled 10 feet toward the drownsand and knocked prone as the sand gives under it. Any well, spring, or water-skin within that radius runs bone-dry."
+actions:
+  - name: "Multiattack"
+    text: "The drownsand makes two Sand-Drag attacks."
+  - name: "Sand-Drag"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage. If the target is a creature of Large size or smaller, it is grappled (escape DC 16). The drownsand can grapple up to two creatures at a time."
+  - name: "Founder"
+    text: "The drownsand drags one creature it is grappling under the dry sand, moving the creature up to 10 feet down into its sink. Until it escapes the grapple, the creature is blinded and restrained, can't breathe, and takes 12 (2d8 + 3) necrotic damage at the start of each of its turns as it is desiccated. While the drownsand holds a creature this way it can't use Founder on another."

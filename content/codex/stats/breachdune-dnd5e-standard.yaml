@@ -1,0 +1,33 @@
+id: breachdune-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Breachdune"
+subtitle: "Huge monstrosity, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 172
+  hitDice: "15d12 + 75"
+  speed: { walk: 30, burrow: 40 }
+abilities: { str: 22, dex: 10, con: 20, int: 3, wis: 12, cha: 8 }
+saves: { str: 10, con: 9 }
+skills: { perception: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+senses: { tremorsense: 60, darkvision: 30, passivePerception: 15 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Sand Swimmer"
+    text: "The breachdune can burrow through loose sand and gravel at full speed, leaving no tunnel behind. Its burrow speed does not work through worked stone or solid rock."
+  - name: "Submerged Ambusher"
+    text: "While buried in sand, the breachdune is heavily obscured and detects creatures in contact with the ground out to 60 feet by tremorsense. On the first round of combat, it has advantage on attack rolls against any creature that has not yet acted."
+actions:
+  - name: "Multiattack"
+    text: "The breachdune makes two attacks: one with its bite and one with its slam."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 19 (2d12 + 6) piercing damage."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 15 (2d8 + 6) bludgeoning damage, and a Large or smaller target must succeed on a DC 18 Strength saving throw or be knocked prone."
+  - name: "Breach (Recharge 5–6)"
+    text: "The breachdune erupts from the sand it lies buried in. Each creature within 15 feet must make a DC 17 Dexterity saving throw, taking 33 (6d10) bludgeoning damage and being knocked prone and flung 10 feet upward on a failed save, or half as much damage and no other effect on a success. The breachdune can move up to half its speed as part of this action."

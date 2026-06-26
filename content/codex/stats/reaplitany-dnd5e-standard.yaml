@@ -1,0 +1,27 @@
+id: reaplitany-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Reaplitany"
+subtitle: "Medium aberration, neutral evil"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 50
+  hitDice: "9d8 + 9"
+  speed: { walk: 30, fly: 30, hover: true }
+abilities: { str: 8, dex: 14, con: 13, int: 15, wis: 17, cha: 16 }
+saves: { wis: 5, cha: 5 }
+skills: { perception: 5, insight: 5, deception: 5 }
+senses: { passivePerception: 15 }
+languages: ["Telepathy 120 ft."]
+cr: 4
+traits:
+  - name: "Eavesdrop the Current"
+    text: "The reaplitany hears every petition crossing the current near it. It knows the surface thoughts — and the aim — of any creature within 60 feet that has prayed, sent a telepathic message, or cast a spell within the past minute."
+actions:
+  - name: "Petition Lash"
+    text: "*Ranged Spell Attack:* +5 to hit, range 60 ft., one target. *Hit:* 13 (3d8) psychic damage as the creature's own half-spoken wants are turned back on it."
+  - name: "Redirect the Litany (Recharge 5–6)"
+    text: "The reaplitany seizes the intent of every mind in a 30-foot radius. Each creature in the area must succeed on a DC 13 Wisdom saving throw or, on its next turn, be compelled to move toward and make one attack against a creature of the reaplitany's choosing, taking no other action. A crowd of pilgrims caught in this turns on itself or on its escort."
+  - name: "Bent Petition"
+    text: "The reaplitany bends one creature's devotion toward itself. The target must succeed on a DC 13 Wisdom saving throw or be charmed for 1 minute, regarding the reaplitany as the rightful object of its prayers. The target repeats the save at the end of each of its turns, ending the effect on a success."

@@ -1,0 +1,31 @@
+id: galecreed-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Galecreed"
+subtitle: "Medium aberration, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 82
+  hitDice: "11d8 + 33"
+  speed: { walk: 10, fly: 60, hover: true }
+abilities: { str: 12, dex: 18, con: 16, int: 8, wis: 14, cha: 15 }
+saves: { dex: 7, con: 6 }
+skills: { perception: 5, acrobatics: 7 }
+senses: { passivePerception: 15 }
+languages: ["Telepathy 60 ft.", "understands the prayers it carries"]
+cr: 6
+traits:
+  - name: "Stored Petitions"
+    text: "The galecreed is a moving reservoir of caravan-prayer, riding the dune-winds with a season's gathered desert petitions packed into it like shot. It draws its ranged attacks from that store, which refills as fast as it empties whenever devotion is worked nearby (see Devotion-Fed)."
+  - name: "Devotion-Fed"
+    text: "Whenever a creature the galecreed can sense casts a spell or completes a prayer within 30 feet of it, the galecreed regains 5 hit points — the fresh devotion tops up the store."
+actions:
+  - name: "Multiattack"
+    text: "The galecreed makes two Hurled Petition attacks."
+  - name: "Hurled Petition"
+    text: "*Ranged Weapon Attack:* +7 to hit, range 120/480 ft., one target. *Hit:* 15 (2d10 + 4) force damage as a packed bolt of stored prayer slams home."
+  - name: "Wind-Lash"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage."
+  - name: "Creed-Burst (Recharge 5–6)"
+    text: "The galecreed empties part of its store in one detonation centered on a point it can see within 120 feet. Each creature in a 20-foot-radius sphere must make a DC 15 Dexterity saving throw, taking 27 (6d8) force damage on a failed save and being pushed 10 feet from the center, or half as much damage and no push on a success."

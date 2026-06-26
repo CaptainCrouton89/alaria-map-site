@@ -1,0 +1,41 @@
+id: kilnblaze-dnd5e
+system: dnd5e
+variant: standard
+label: "Kilnblaze"
+subtitle: "Huge elemental, unaligned"
+defense:
+  ac: 15
+  acSource: "deflection (the heat-haze turns the blow)"
+  hp: 114
+  hitDice: "12d12 + 36"
+  speed: { fly: 60, hover: true }
+abilities: { str: 18, dex: 16, con: 16, int: 8, wis: 12, cha: 12 }
+saves: { dex: 6, con: 6 }
+skills: { perception: 4 }
+damageImmunities:
+  - "fire"
+  - "poison"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 14 }
+languages: ["understands Ignan but can't speak"]
+cr: 7
+traits:
+  - name: "Advancing Front"
+    text: "The kilnblaze is a rolling wall of superheated air, not flesh. It can move through a space as narrow as a hand's width without squeezing. Any creature that starts its turn within 5 feet of it takes 7 (2d6) fire damage from the searing air, and dry, flammable objects within 5 feet that aren't being worn or carried ignite."
+  - name: "Poorly Made for Close Quarters"
+    text: "The kilnblaze is built to harm at range. While a hostile creature is within 5 feet of it, the kilnblaze has disadvantage on its Ember-Grit Lash attack rolls — its scouring gusts need room to gather."
+actions:
+  - name: "Ember-Grit Lash"
+    text: "*Ranged Weapon Attack:* +6 to hit, range 60 ft., one target. *Hit:* 14 (2d10 + 3) slashing damage from the ember-hot grit plus 7 (2d6) fire damage."
+  - name: "Searing Sirocco (Recharge 5–6)"
+    text: "The kilnblaze throws its banked heat forward in a 60-foot cone. Each creature in that area must make a DC 14 Dexterity saving throw, taking 35 (10d6) fire damage on a failed save, or half as much on a success. A creature that fails is also blinded by the glowing grit until the end of its next turn."

@@ -1,0 +1,30 @@
+id: creature-wakepicker-dnd5e
+system: dnd5e
+variant: standard
+label: "Wakepicker"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 40 }
+abilities: { str: 14, dex: 14, con: 14, int: 4, wis: 14, cha: 7 }
+skills: { perception: 6 }
+senses: { darkvision: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Pack Tactics"
+    text: "The wakepicker has advantage on an attack roll against a creature if at least one of the wakepicker's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Reads the Wake"
+    text: "The wakepicker always knows the direction to the nearest corpse or creature at 0 hit points within 1 mile, and has advantage on Wisdom (Perception and Survival) checks to find carrion. A column of wakepickers wheeling over the dunes marks where a kill has just been made."
+  - name: "First to the Carcass"
+    text: "The wakepicker has advantage on attack rolls against any creature that is prone, and against a creature within 5 feet of a corpse or a creature at 0 hit points."
+actions:
+  - name: "Multiattack"
+    text: "The wakepicker makes one Bite attack and one Dragdown attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) piercing damage."
+  - name: "Dragdown"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) slashing damage. If the target is Medium or smaller, it must succeed on a DC 12 Strength saving throw or be knocked prone, pulled down to be held for the pack."

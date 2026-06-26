@@ -1,0 +1,31 @@
+id: crawlbarb-dnd5e
+system: dnd5e
+variant: standard
+label: "Crawlbarb"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 11
+  acSource: "natural armor"
+  hp: 22
+  hitDice: "4d10"
+  speed: { walk: 5 }
+abilities: { str: 12, dex: 8, con: 10, int: 1, wis: 6, cha: 1 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { tremorsense: 30, passivePerception: 8 }
+languages: ["—"]
+cr: 0.25                       # CR 1/4 → 50 XP, PB +2
+traits:
+  - name: "False Ground"
+    text: "Dormant and dust-greyed, a crawlbarb reads as ordinary dry scrub matted over sand. A creature that does not search the ground takes the carpet for footing; spotting the live barbs before stepping in needs a DC 12 Wisdom (Perception) check."
+  - name: "Barb Carpet"
+    text: "The crawlbarb's whole spread is difficult terrain. A creature that enters the carpet's space for the first time on a turn or starts its turn there takes 3 (1d6) piercing damage from the barbs and must succeed on a DC 11 Strength saving throw or have its speed halved until the end of its next turn as the barbed runners snag and hold."
+  - name: "Runner Spread"
+    text: "Left alone, the carpet creeps outward along its runners — a few feet of new ground each night. Fire clears a stretch outright; cutting or burning a lane buys a clean crossing for a season before the runners close it again."
+actions:
+  - name: "Lashing Runner"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 10 ft., one creature. *Hit:* 4 (1d6 + 1) piercing damage, and a Small or smaller target must succeed on a DC 11 Strength saving throw or be knocked prone into the carpet."

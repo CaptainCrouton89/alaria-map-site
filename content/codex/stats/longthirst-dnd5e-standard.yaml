@@ -1,0 +1,29 @@
+id: longthirst-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Longthirst"
+subtitle: "Large monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 95
+  hitDice: "10d10 + 40"
+  speed: { walk: 40 }
+abilities: { str: 19, dex: 12, con: 18, int: 4, wis: 14, cha: 7 }
+saves: { con: 7, wis: 5 }
+skills: { perception: 5, survival: 5 }
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Season Without Water"
+    text: "The longthirst is immune to exhaustion caused by heat, thirst, or forced march, and can go three months between drinks by drawing on water banked in its hump and gut. It cannot be reduced below 1 hit point by dehydration or an arid environment."
+  - name: "Bloodscent"
+    text: "The longthirst has advantage on Wisdom (Perception) and Wisdom (Survival) checks to find or track a creature that is bleeding, wounded, or suffering any level of exhaustion, out to 1 mile."
+actions:
+  - name: "Multiattack"
+    text: "The longthirst makes two attacks: one with its bite and one with its goring tusks."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage."
+  - name: "Goring Tusks"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) piercing damage. If the target is a Large or smaller creature and the longthirst moved at least 15 feet straight toward it, the target takes an extra 7 (2d6) piercing damage and must succeed on a DC 15 Strength saving throw or be knocked prone."

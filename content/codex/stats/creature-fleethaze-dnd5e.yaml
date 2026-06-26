@@ -1,0 +1,27 @@
+id: creature-fleethaze-dnd5e
+system: dnd5e
+variant: standard
+label: "Fleethaze"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural agility"
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 50 }
+abilities: { str: 11, dex: 16, con: 12, int: 3, wis: 13, cha: 6 }
+skills: { perception: 3 }
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Mirage-Drawn"
+    text: "The fleethaze has disadvantage on saving throws against any effect that presents water, an oasis, or deep shade — including a noonmirage's Promise of Water. A driven herd will run itself to ruin toward a vision none of the other beasts of the dunes will chase."
+  - name: "Skittish"
+    text: "When the fleethaze or a creature it can see within 30 feet takes damage, the fleethaze can move up to half its speed as a reaction, without provoking opportunity attacks."
+actions:
+  - name: "Kick"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) bludgeoning damage. A cornered fleethaze lashes out only to make room to run."
+bonusActions:
+  - name: "Bolt"
+    text: "The fleethaze takes the Dash action."

@@ -1,0 +1,33 @@
+id: snarespine-dnd5e
+system: dnd5e
+variant: standard
+label: "Snarespine"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 52
+  hitDice: "7d10 + 14"
+  speed: { walk: 0 }
+abilities: { str: 16, dex: 12, con: 14, int: 3, wis: 10, cha: 5 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { tremorsense: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 2                          # CR 2 → 450 XP, PB +2
+traits:
+  - name: "Strangle Field"
+    text: "The ground within 15 feet of the snarespine is choked with barbed vine and difficult terrain. A creature that starts its turn there takes 3 (1d6) piercing damage. The plant senses by tremor and ignores cover and darkness within this field."
+  - name: "Rooted"
+    text: "The snarespine cannot move. It does not provoke and cannot be knocked prone. Its vines reach across a defile or wadi mouth wide enough to seal it against passage."
+actions:
+  - name: "Multiattack"
+    text: "The snarespine makes two Tendril attacks against different targets where it can."
+  - name: "Tendril"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 15 ft., one creature. *Hit:* 8 (1d10 + 3) bludgeoning damage, and the target is grappled (escape DC 13). Until the grapple ends the target is restrained, and the snarespine can grapple up to two creatures at once."
+  - name: "Constrict"
+    text: "Each creature grappled by the snarespine takes 9 (2d6 + 3) bludgeoning damage as the vines draw tight. A creature reduced to 0 hit points this way is held in the hedge until cut loose."

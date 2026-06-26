@@ -1,0 +1,41 @@
+id: creature-gyrepinion-dnd5e
+system: dnd5e
+variant: standard
+label: "Gyrepinion"
+subtitle: "Huge beast, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 200
+  hitDice: "19d12 + 76"
+  speed: { walk: 20, fly: 90 }
+abilities: { str: 23, dex: 14, con: 19, int: 4, wis: 16, cha: 11 }
+saves: { dex: 6, con: 8, wis: 7 }
+skills: { perception: 11 }
+senses: { darkvision: 120, passivePerception: 21 }
+languages: ["—"]
+cr: 12
+traits:
+  - name: "Out of the Glare"
+    text: "When the gyrepinion dives at least 30 feet from a height in bright light, creatures below have disadvantage on Wisdom (Perception) checks to notice it until it strikes, and its first attack roll on that turn has advantage. It hunts down the white noon sky, where nothing on the ground can hold its shape against the glare."
+  - name: "Hunts the Gathered"
+    text: "The gyrepinion has advantage on attack rolls against any creature that is prone, restrained, frightened, or charmed — including prey drawn in and held at false water."
+  - name: "Keen Sight"
+    text: "The gyrepinion has advantage on Wisdom (Perception) checks that rely on sight."
+actions:
+  - name: "Multiattack"
+    text: "The gyrepinion makes one Beak attack and two Talon attacks."
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 15 (2d8 + 6) piercing damage."
+  - name: "Talon"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 5 ft., one target. *Hit:* 13 (2d6 + 6) slashing damage. If the target is Large or smaller, it is grappled (escape DC 18). The gyrepinion has two talons, each of which can grapple only one target."
+  - name: "Sunward Stoop (Recharge 5–6)"
+    text: "The gyrepinion folds and drops out of the high sky onto a target it can see within 90 feet, ending adjacent to it, and makes one Beak attack with advantage. On a hit the target takes an extra 18 (4d8) piercing damage and must succeed on a DC 18 Strength saving throw or be knocked prone. This movement does not provoke opportunity attacks."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The gyrepinion makes a Wisdom (Perception) check."
+  - name: "Talon Snatch (Costs 1 Action)"
+    text: "The gyrepinion makes one Talon attack."
+  - name: "Buffeting Wings (Costs 2 Actions)"
+    text: "The gyrepinion beats its wings. Each creature within 15 feet must succeed on a DC 18 Strength saving throw or take 13 (2d6 + 6) bludgeoning damage, be pushed 10 feet, and be knocked prone. The gyrepinion can then fly up to half its flying speed."

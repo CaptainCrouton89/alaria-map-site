@@ -1,0 +1,34 @@
+id: creature-faregust-dnd5e
+system: dnd5e
+variant: standard
+label: "Faregust"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 45
+  hitDice: "6d10 + 12"
+  speed: { walk: 50 }
+abilities: { str: 16, dex: 15, con: 14, int: 4, wis: 13, cha: 7 }
+saves: { dex: 4 }
+skills: { perception: 3, survival: 3 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Border-Runner"
+    text: "The faregust ignores difficult terrain made of loose dune-sand or tall steppe-grass, the two grounds it lives between. Burrs, seed-heads, and the ticks and rot of one biome ride its coat into the other; a herd's arrival seeds the dune-edge with grassland blight and the steppe with desert vermin."
+  - name: "Reads the Drought"
+    text: "The faregust crosses to the dune-edge only when the grass-springs behind it have failed, and back to the steppe only when the desert has briefly bloomed. Its direction of travel is a true sign of which side is dying — herders and caravan-masters who can read it know a season ahead of the wells."
+actions:
+  - name: "Multiattack"
+    text: "The faregust makes two attacks: one with its horns and one with its hooves."
+  - name: "Horns"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage."
+  - name: "Hooves"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one prone target. *Hit:* 7 (1d8 + 3) bludgeoning damage."
+  - name: "Charge"
+    text: "If the faregust moves at least 20 feet straight toward a target and then hits it with a horn attack on the same turn, the target takes an extra 7 (2d6) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+bonusActions:
+  - name: "Bounding Retreat"
+    text: "The faregust takes the Disengage action and moves up to half its speed."

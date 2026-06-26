@@ -1,0 +1,74 @@
+id: creature-the-long-noon-dnd5e
+system: dnd5e
+variant: standard
+label: "The Long Noon"
+subtitle: "Huge elemental, neutral evil"
+defense:
+  ac: 19
+  acSource: "the standing heat-haze warps every blow"
+  hp: 288
+  hitDice: "23d12 + 138"
+  speed: { walk: 40, fly: 60, hover: true }
+abilities: { str: 24, dex: 10, con: 22, int: 16, wis: 20, cha: 24 }
+saves: { dex: 6, con: 12, wis: 11, cha: 13 }
+skills: { perception: 11, intimidation: 13 }
+damageImmunities:
+  - "fire"
+  - "radiant"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "unconscious"
+senses: { blindsight: 120, darkvision: 120, passivePerception: 21 }
+languages: ["understands Ignan and Auran but can't speak"]
+cr: 17
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Long Noon fails a saving throw, it can choose to succeed instead."
+  - name: "Sunfed"
+    text: "The Long Noon draws on the untended Kunus seam under its dominion the way an open wound draws flies. While it stands in direct sunlight it regains 15 hit points at the start of its turn (it gets no benefit while in darkness or at 0 hit points). While the Long Noon is in darkness it can't use Legendary Resistance, and its Sunfed regeneration does not function. A region held in its own everlasting noon rarely offers the dark."
+  - name: "Standing Heat"
+    text: "A creature that starts its turn within 20 feet of the Long Noon takes 14 (4d6) fire damage from the dead, baking air. Open water, an unstoppered water-skin, or a liquid potion brought within 20 feet boils away to nothing over the course of one round."
+  - name: "The Sun Does Not Set Here"
+    text: "While the Long Noon lives, no rain falls and no shade holds in its dominion. Spells and effects of 3rd level or lower that create water, conjure rain or fog, or summon shadow or darkness automatically fail within the lair; higher-level effects of the same kind have their area and duration halved."
+actions:
+  - name: "Multiattack"
+    text: "The Long Noon uses Frightful Presence. It then makes two Sun-Lash attacks."
+  - name: "Sun-Lash"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 15 ft., one target. *Hit:* 18 (2d10 + 7) bludgeoning damage plus 9 (2d8) fire damage."
+  - name: "Glare"
+    text: "*Ranged Spell Attack:* +13 to hit, range 120 ft., one target. *Hit:* 25 (4d8 + 7) radiant damage, and the target must succeed on a DC 21 Constitution saving throw or be blinded until the end of its next turn."
+  - name: "Frightful Presence"
+    text: "Each creature of the Long Noon's choice within 120 feet and aware of it must succeed on a DC 21 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the save at the end of each of its turns, ending the effect on itself on a success. On a success or when the effect ends, the creature is immune to this Long Noon's Frightful Presence for 24 hours."
+  - name: "Drought-Breath (Recharge 5–6)"
+    text: "The Long Noon exhales a 60-foot cone of withering light. Each creature in that area must make a DC 20 Constitution saving throw, taking 56 (16d6) radiant damage on a failed save, or half as much on a success. A creature that fails can't regain hit points until the end of its next turn and gains one level of exhaustion as it is dried to the edge of collapse."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Long Noon makes a Wisdom (Perception) check."
+  - name: "Scorching Step"
+    text: "The Long Noon moves up to half its speed without provoking opportunity attacks. The space it leaves shimmers; the first creature to enter that space before the start of the Long Noon's next turn takes 7 (2d6) fire damage."
+  - name: "Wither (Costs 2 Actions)"
+    text: "One creature within 60 feet must succeed on a DC 20 Constitution saving throw or take 13 (3d8) necrotic damage and be unable to regain hit points until the end of its next turn as the water is pulled from it."
+  - name: "Command the Sun-Touched (Costs 2 Actions)"
+    text: "The Long Noon directs the lesser things that gather in its dominion. One beast or elemental of challenge rating 4 or lower within 60 feet that can see the Long Noon uses its reaction to move up to its speed and make one attack."
+lairIntro: "On initiative count 20 (losing initiative ties), the Long Noon takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Held Noon"
+    text: "The sun lurches back to the top of the sky. Until the next initiative count 20 the lair is brightly lit, every shadow in it shrinks to nothing, and a creature relying on darkness, dim light, or shade to hide or to soften the heat loses that benefit."
+  - name: "Failing Well"
+    text: "A water source the Long Noon can sense within the lair dries in an instant, and the ground for 20 feet around it splits into scorching, cracked hardpan that counts as difficult terrain. A creature in that area when it forms takes 11 (2d10) fire damage."
+  - name: "Mirage Court"
+    text: "A false oasis — cool water, deep shade, a way out — shimmers into being at a point the Long Noon chooses within 120 feet. Each creature that can see it must succeed on a DC 19 Wisdom saving throw or use its next turn to move as directly as it can toward the mirage by the safest available route."
+regionalEffects:
+  - name: "The Unmoving Sun"
+    text: "Within 6 miles of the lair it is always blazing noon: no rain falls, the nights give no relief from the heat, and the water a traveller must carry to cross the region is twice what the distance would otherwise demand."
+  - name: "The Dry Dominion"
+    text: "Wells, springs, and grass-springs within 6 miles fail or run brackish, and where the dominion's edge laps onto neighboring grassland the turf withers back to bare dirt within a season."
+  - name: "The Gathered Court"
+    text: "Scavengers, shimmer-things, and other lesser desert creatures grow numerous and bold within 6 miles, drawn to a place where everything else is dying of thirst. Should the Long Noon be destroyed, the rain returns and the wells refill over the course of 1d10 days, and the gathered creatures scatter back into the open waste."

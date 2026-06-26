@@ -1,0 +1,33 @@
+id: mistorison-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Mistorison"
+subtitle: "Medium swarm of Tiny aberrations, unaligned"
+defense:
+  ac: 12
+  hp: 22
+  hitDice: "5d8"
+  speed: { fly: 30, hover: true }
+abilities: { str: 3, dex: 14, con: 11, int: 5, wis: 12, cha: 13 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { blindsight: 10, passivePerception: 11 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Swarm"
+    text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny mote. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Drawn to Devotion"
+    text: "The swarm senses any creature within 120 feet that is praying, concentrating on a spell, or working psy magic, and unerringly knows that creature's location. It has advantage on attack rolls against such a creature — the half-formed prayers crowd toward a mind doing the one thing they could not finish."
+actions:
+  - name: "Crowding Petitions"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 7 (2d6) psychic damage, or 3 (1d6) psychic damage if the swarm has half its hit points or fewer. If the target is concentrating on a spell or praying, it must succeed on a DC 11 Constitution saving throw or its concentration ends and any prayer it was speaking is lost."

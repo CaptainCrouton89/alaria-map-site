@@ -1,0 +1,37 @@
+id: gritfeather-dnd5e
+system: dnd5e
+variant: standard
+label: "Gritfeather Flock"
+subtitle: "Large swarm of Tiny beasts, unaligned"
+defense:
+  ac: 13
+  acSource: "natural agility"
+  hp: 55
+  hitDice: "10d10"
+  speed: { walk: 10, fly: 50 }
+abilities: { str: 8, dex: 16, con: 11, int: 4, wis: 13, cha: 7 }
+skills: { perception: 3 }
+damageResistances:
+  - "bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Swarm"
+    text: "The flock can occupy another creature's space and vice versa, and can move through any opening large enough for a single gritfeather. The swarm can't regain hit points or gain temporary hit points."
+  - name: "Keen Sight"
+    text: "The flock has advantage on Wisdom (Perception) checks that rely on sight."
+  - name: "Mobbing Frenzy"
+    text: "The flock has advantage on attack rolls against a creature that is blinded, prone, or has no ally within 30 feet of it — it works the isolated and the half-blind, the stragglers a storm-front flushes into the open."
+actions:
+  - name: "Raking Talons"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 14 (4d6) slashing damage, or 7 (2d6) slashing damage if the flock has half its hit points or fewer. A Medium or smaller target that takes this damage must succeed on a DC 13 Constitution saving throw or be blinded until the end of its next turn as the birds go for its eyes."

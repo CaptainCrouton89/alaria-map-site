@@ -1,0 +1,57 @@
+id: dunsquall-dnd5e
+system: dnd5e
+variant: standard
+label: "Dunsquall"
+subtitle: "Gargantuan elemental, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor (driven sand turns the blow)"
+  hp: 190
+  hitDice: "20d12 + 60"
+  speed: { fly: 60, hover: true }
+abilities: { str: 20, dex: 14, con: 16, int: 6, wis: 14, cha: 10 }
+saves: { con: 8, wis: 7 }
+skills: { perception: 7 }
+damageImmunities:
+  - "poison"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 60, passivePerception: 17 }
+languages: ["—"]
+cr: 13
+traits:
+  - name: "Storm Body"
+    text: "The dunsquall is a churning mountain of driven sand, not flesh. It can move through a space as narrow as a hand's width without squeezing, and it can enter a hostile creature's space and stop there. A creature that starts its turn in the dunsquall's space takes 18 (4d8) bludgeoning damage from the driven sand and must succeed on a DC 16 Constitution saving throw or be deafened and choking, unable to speak or cast a spell with a verbal component, until the start of its next turn."
+  - name: "Engulfing Murk"
+    text: "The dunsquall and everything within 15 feet of it is heavily obscured to other creatures; the air for 60 feet beyond is lightly obscured. The dunsquall itself ignores this obscurement."
+actions:
+  - name: "Multiattack"
+    text: "The dunsquall makes two Sand-Slam attacks."
+  - name: "Sand-Slam"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 15 ft., one target. *Hit:* 16 (2d10 + 5) bludgeoning damage. If the target is Huge or smaller it must succeed on a DC 18 Strength saving throw or be pushed 15 feet and knocked prone."
+  - name: "Smother (Recharge 5–6)"
+    text: "The dunsquall drives sand down over a 20-foot-radius area centered on a point it can see within 60 feet. Each creature there must make a DC 16 Strength saving throw. On a failure, a creature is buried to the chest and restrained, and begins to suffocate; the sand is loose enough that the creature or an adjacent ally can free it by spending an action on a successful DC 14 Strength check. On a success, a creature is sunk only to the knees (its speed halved until it spends 5 feet of movement to pull free)."
+lairIntro: "On initiative count 20 (losing initiative ties), the dunsquall reshapes the ground beneath the fight, causing one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Shifting Footing"
+    text: "Soft sand and firm ground trade places across a 30-foot-radius area within 120 feet. Until the next initiative count 20, that area is difficult terrain, and a creature that ends its turn there must succeed on a DC 15 Dexterity saving throw or fall prone in the sliding sand."
+  - name: "Raised Dune"
+    text: "A dune heaves up along a 40-foot line within 120 feet, becoming a 10-foot-high wall of loose sand that grants total cover. It lasts until the next initiative count 20 or until a creature spends an action to dig through a section."
+  - name: "Effacing Wind"
+    text: "Tracks, cairns, and landmarks within the lair are scoured away. Until the next initiative count 20, any creature relying on a trail or a memorized landmark to navigate has disadvantage on the check, and ranged attacks beyond 30 feet are made with disadvantage in the driving grit."
+regionalEffects:
+  - name: "The Rewritten Reach"
+    text: "While a dunsquall walks a region, its crossings are unreliable from week to week: firm gravel reaches and soft sink-sand trade places behind the storm, so a route navigated by old cairns and remembered ground founders without a guide who has surveyed it since the last front passed. Overland travel through the region takes twice the normal time."
+  - name: "Buried Whole"
+    text: "Caravans and structures the dunsquall has passed over lie smothered intact in the deep dry sand where the storm dropped its load, preserved and findable by anyone who has tracked the front's path. A reach the storm has crossed stays treacherous until it is re-surveyed and re-marked: the old cairns and remembered lines now stand over moved ground, and a guide who trusts them founders a cart axle-deep, so the trade keeps the route closed to laden trains until a survey party has walked it and set fresh markers."

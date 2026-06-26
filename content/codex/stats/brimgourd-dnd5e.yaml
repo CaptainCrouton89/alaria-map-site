@@ -1,0 +1,40 @@
+id: brimgourd-dnd5e
+system: dnd5e
+variant: standard
+label: "Brimgourd"
+subtitle: "Huge plant, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 157
+  hitDice: "15d12 + 60"
+  speed: { walk: 0 }
+abilities: { str: 20, dex: 6, con: 18, int: 3, wis: 12, cha: 8 }
+saves: { con: 8 }
+skills: { perception: 5 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "exhaustion"
+  - "frightened"
+senses: { tremorsense: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 9                          # CR 9 → 5000 XP, PB +4
+traits:
+  - name: "Water Table"
+    text: "The brimgourd's taproot reaches the oasis aquifer and its pulp regulates the seep that feeds the surface pool. While the brimgourd lives, the oasis flows. If it is killed or burned out, the spring fails — the pool sinks over 1d10 days and does not return until another brimgourd grows, which takes a human lifetime."
+  - name: "Living Cistern"
+    text: "The brimgourd's trunk holds many tonnes of clean water in spongy pulp. A creature can tap a few gallons with a careful cut, but a deep wound spills the store and weakens the plant; the desert peoples treat tapping it as theft from the whole oasis."
+  - name: "Rooted Regeneration"
+    text: "The brimgourd cannot move and is never knocked prone. It regains 10 hit points at the start of its turn if it has at least 1 hit point and has taken no fire damage since its last turn. Fire damage suppresses this until the start of its next turn."
+actions:
+  - name: "Multiattack"
+    text: "The brimgourd makes two Limb attacks, or one Limb attack and uses Crushing Coil."
+  - name: "Limb"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one target. *Hit:* 16 (2d10 + 5) bludgeoning damage plus 5 (2d4) piercing damage from the spines."
+  - name: "Crushing Coil"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one Large or smaller creature. *Hit:* the target is grappled (escape DC 17) and restrained. At the start of each of the brimgourd's turns the grappled target takes 18 (3d8 + 5) bludgeoning damage."
+  - name: "Spine Spray (Recharge 5–6)"
+    text: "The brimgourd flexes its trunk and looses a sheet of spines in a 30-foot cone. Each creature there makes a DC 16 Dexterity saving throw, taking 28 (8d6) piercing damage on a failed save, or half as much on a success."

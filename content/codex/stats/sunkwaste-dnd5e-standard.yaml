@@ -1,0 +1,61 @@
+id: sunkwaste-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Sunkwaste"
+subtitle: "Gargantuan monstrosity (titan), unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 247
+  hitDice: "15d20 + 90"
+  speed: { walk: 30, burrow: 50 }
+abilities: { str: 28, dex: 7, con: 22, int: 3, wis: 14, cha: 10 }
+saves: { con: 11, wis: 7 }
+skills: { perception: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+senses: { tremorsense: 120, blindsight: 30, passivePerception: 17 }
+languages: ["—"]
+cr: 15
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the sunkwaste fails a saving throw, it can choose to succeed instead."
+  - name: "Tunneler"
+    text: "The sunkwaste burrows through sand, hardpan, and salt-crust at full speed; the dunes close over its passage and leave no readable tunnel. It cannot burrow through worked stone."
+  - name: "Buried Stillness"
+    text: "The sunkwaste can hold itself motionless beneath the dunes for years, sensing the surface only by tremorsense. A creature on the ground within its tremorsense range that has not detected it is surprised when it first surfaces, and the sunkwaste has advantage on the first attack it makes against that creature."
+  - name: "Siege Monster"
+    text: "The sunkwaste deals double damage to objects and structures, including cisterns, well-shafts, and the timber-and-rope rigging of a caravan."
+actions:
+  - name: "Multiattack"
+    text: "The sunkwaste makes two attacks: one with its bite and one with its tail barb."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 10 ft., one target. *Hit:* 22 (3d8 + 9) piercing damage. If the target is a Large or smaller creature, it is grappled (escape DC 22). Until this grapple ends, the target is restrained, and the sunkwaste can't bite another target."
+  - name: "Tail Barb"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 19 (3d6 + 9) piercing damage, and the target must make a DC 19 Constitution saving throw, taking 24 (7d6) poison damage on a failed save, or half as much on a success."
+  - name: "Swallow"
+    text: "The sunkwaste makes one bite attack against a Large or smaller creature it is grappling. On a hit, the target is swallowed and the grapple ends. A swallowed creature is blinded and restrained, has total cover against attacks from outside, and takes 21 (6d6) bludgeoning damage at the start of each of the sunkwaste's turns as the grinding gut crushes it. If the sunkwaste takes 40 damage or more on a single turn from a creature inside it, the sunkwaste must succeed on a DC 19 Constitution saving throw at the end of that turn or disgorge all swallowed creatures, which fall prone in a space within 10 feet. If the sunkwaste dies, a swallowed creature is no longer restrained and can escape from the corpse by using 20 feet of movement, exiting prone."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The sunkwaste makes a Wisdom (Perception) check."
+  - name: "Heave (Costs 1 Action)"
+    text: "The sunkwaste burrows up to half its burrow speed without provoking opportunity attacks."
+  - name: "Tail Barb (Costs 2 Actions)"
+    text: "The sunkwaste makes one tail barb attack."
+lairIntro: "On initiative count 20 (losing initiative ties), the sunkwaste takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Sinkhole"
+    text: "A 20-foot-radius patch of dune within 120 feet collapses into loose, sucking sand. The area becomes difficult terrain until the next lair action, and a creature that starts its turn there must succeed on a DC 19 Strength saving throw or sink and become restrained until it climbs free with the same save."
+  - name: "Groundquake"
+    text: "The sunkwaste flexes beneath the surface. Each creature on the ground within 60 feet of a point it chooses must succeed on a DC 19 Dexterity saving throw or be knocked prone."
+  - name: "Dust Plume"
+    text: "Sand fountains up in a 30-foot-radius sphere within 120 feet, heavily obscuring the area until the next lair action. A creature that ends its turn there must succeed on a DC 19 Constitution saving throw or be blinded until the end of its next turn."
+regionalEffects:
+  - name: "Dead Ground"
+    text: "Within 6 miles of the sunkwaste's resting place, beasts of burden refuse the route and grow skittish, and caravan-masters who know the signs route days out of their way around the silent stretch of dune."
+  - name: "Drinking Wells Fail"
+    text: "Wells and seep-cisterns within 1 mile of the sunkwaste run dry or turn brackish as it draws the buried water down to itself. Should the sunkwaste die or move on, these regional effects fade over the course of 1d10 days."

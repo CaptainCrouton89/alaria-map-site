@@ -1,0 +1,35 @@
+id: spitneedle-dnd5e
+system: dnd5e
+variant: standard
+label: "Spitneedle"
+subtitle: "Large plant, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 76
+  hitDice: "9d10 + 27"
+  speed: { walk: 0 }
+abilities: { str: 16, dex: 14, con: 16, int: 2, wis: 12, cha: 6 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { tremorsense: 60, passivePerception: 11 }
+languages: ["—"]
+cr: 4                          # CR 4 → 1100 XP, PB +2
+traits:
+  - name: "Pressure-Ripe Pods"
+    text: "The spitneedle swells barbed seedpods under turgor pressure all season and fires them when a warm-blooded thing crosses its tremorsense. It opens fire at up to 180 feet — a range no melee fighter closes before taking the volley."
+  - name: "Rooted"
+    text: "The spitneedle cannot move. It does not provoke and cannot be knocked prone."
+actions:
+  - name: "Multiattack"
+    text: "The spitneedle makes two Seedpod attacks."
+  - name: "Seedpod"
+    text: "*Ranged Weapon Attack:* +4 to hit, range 60/180 ft., one creature. *Hit:* 9 (2d6 + 2) piercing damage, and the barbed pod lodges in the wound. See Seedwound."
+  - name: "Seedwound"
+    text: "A creature struck by a Seedpod must succeed on a DC 13 Constitution saving throw or have a seed take root in the wound. At the start of each of its turns the host takes 5 (2d4) piercing damage as the seedling drives deeper, until the seed is cut out (a DC 13 Wisdom (Medicine) check, one action, dealing 5 (2d4) damage) or the host dies — in which case a new spitneedle sprouts from the body within days."
+  - name: "Pod Barrage (Recharge 5–6)"
+    text: "The spitneedle bursts a ripe cluster over a 20-foot-radius area within 120 feet. Each creature there makes a DC 13 Dexterity saving throw, taking 18 (4d8) piercing damage on a failed save, or half as much on a success. A creature that fails is also subject to Seedwound."

@@ -1,0 +1,31 @@
+id: stooptalon-dnd5e
+system: dnd5e
+variant: standard
+label: "Stooptalon"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 84
+  hitDice: "13d10 + 13"
+  speed: { walk: 10, fly: 90 }
+abilities: { str: 14, dex: 18, con: 12, int: 4, wis: 16, cha: 10 }
+saves: { dex: 7 }
+skills: { perception: 6, stealth: 7 }
+senses: { passivePerception: 16 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Keen Sight"
+    text: "The stooptalon has advantage on Wisdom (Perception) checks that rely on sight, and can pick out a moving target on the open sand from a height a creature below cannot see it against the glare."
+  - name: "Diving Stoop"
+    text: "If the stooptalon flies at least 30 feet in a straight line toward a target and then hits it with a Talons attack on the same turn, the target takes an extra 13 (3d8) damage from the speed of the dive. If the target is Large or smaller it must also succeed on a DC 15 Strength saving throw or be knocked prone."
+  - name: "Flyby"
+    text: "The stooptalon doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+actions:
+  - name: "Multiattack"
+    text: "The stooptalon makes two Talons attacks. It can replace one with a Beak attack."
+  - name: "Talons"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) slashing damage."
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 9 (1d10 + 4) piercing damage."

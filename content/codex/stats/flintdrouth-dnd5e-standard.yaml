@@ -1,0 +1,28 @@
+id: flintdrouth-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Flintdrouth"
+subtitle: "Medium beast (reptile), unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 60 }
+abilities: { str: 15, dex: 16, con: 14, int: 3, wis: 12, cha: 6 }
+skills: { perception: 3, stealth: 5 }
+senses: { darkvision: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Coursing Gait"
+    text: "When the flintdrouth takes the Dash action, opportunity attacks against it have disadvantage. It can sustain a full sprint across open sand for hours, and ignores difficult terrain made of loose sand or scree."
+  - name: "Heat-Driver"
+    text: "The flintdrouth has advantage on attack rolls against any creature that has one or more levels of exhaustion, or that has moved at least 20 feet on its most recent turn."
+actions:
+  - name: "Multiattack"
+    text: "The flintdrouth makes two attacks: one with its bite and one with its raking hindclaws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) piercing damage."
+  - name: "Raking Hindclaws"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) slashing damage. If the flintdrouth moved at least 20 feet straight toward the target before the attack, the target must succeed on a DC 12 Strength saving throw or be knocked prone."

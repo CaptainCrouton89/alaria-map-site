@@ -1,0 +1,49 @@
+id: creature-noonmirage-dnd5e
+system: dnd5e
+variant: standard
+label: "Noonmirage"
+subtitle: "Large elemental, unaligned"
+defense:
+  ac: 14
+  acSource: "the warped air will not hold still"
+  hp: 102
+  hitDice: "12d10 + 36"
+  speed: { walk: 10, hover: true }
+abilities: { str: 6, dex: 14, con: 16, int: 12, wis: 18, cha: 16 }
+saves: { wis: 7, cha: 6 }
+skills: { deception: 6, perception: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "unconscious"
+senses: { darkvision: 120, passivePerception: 17 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Bound to the Dry Mouth"
+    text: "The noonmirage cannot move more than 120 feet from the dry well or sun-hollow it haunts. Forced beyond that range, it thins to nothing and re-gathers at the anchor at the next noon."
+  - name: "Standing Residue"
+    text: "The noonmirage is the leftover shape of a dead goddess's noon-rite, an elemental of empty hot air. Magic that turns, rebukes, commands, or speaks with the dead treats it as the open desert it is made of, and finds only that air to work on."
+  - name: "False Oasis"
+    text: "By day, the noonmirage projects a convincing oasis — palms, standing water, the sound of it, a wall of cool shade — that can be seen for up to a mile across open ground. The vision works on sight and hearing; touch passes through it, and a creature that reaches the water finds only baked sand."
+  - name: "Innate Spellcasting"
+    text: |
+      The noonmirage's innate spellcasting ability is Wisdom (spell save DC 15, +7 to hit with spell attacks). It casts the following spells, requiring no components:
+
+      - At will: *minor illusion*, *silent image*
+      - 3/day each: *hallucinatory terrain*, *suggestion*
+      - 1/day: *phantasmal force*
+actions:
+  - name: "Promise of Water"
+    text: "The noonmirage fixes on one creature within 120 feet that can see its false oasis. The target must succeed on a DC 15 Wisdom saving throw or be charmed for 1 minute. While charmed, it must spend its movement each turn approaching the false water by the most direct route and cannot willingly move away from it. A creature suffering one or more levels of exhaustion makes this save with disadvantage. The charmed creature repeats the save at the end of each of its turns, ending the effect on a success."
+  - name: "Drink the Lie"
+    text: "*Melee or close effect (5 ft.):* the noonmirage draws the water out of a creature within 5 feet — most often one that has reached the false pool to drink. The target must make a DC 15 Constitution saving throw, taking 18 (4d8) necrotic damage on a failed save, or half as much on a success. A creature reduced to 0 hit points this way is left a dried husk."

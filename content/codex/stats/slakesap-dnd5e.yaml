@@ -1,0 +1,31 @@
+id: slakesap-dnd5e
+system: dnd5e
+variant: standard
+label: "Slakesap"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 12
+  acSource: "natural armor"
+  hp: 33
+  hitDice: "6d8 + 6"
+  speed: { walk: 0 }
+abilities: { str: 14, dex: 8, con: 12, int: 2, wis: 11, cha: 6 }
+damageVulnerabilities:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { tremorsense: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 1                          # CR 1 → 200 XP, PB +2
+traits:
+  - name: "Sweetsap Lure"
+    text: "The slakesap weeps beads of clear sap that throw a sugar-and-water scent for hundreds of feet downwind — to a thirsting nose, the smell of a sweet spring. A creature suffering any level of exhaustion or that has gone a day without water has disadvantage on the DC 12 Wisdom (Insight) check to read the plant as a trap before it reaches to drink."
+  - name: "Rooted"
+    text: "The slakesap cannot move. It does not provoke and cannot be knocked prone."
+actions:
+  - name: "Grasping Pads"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 6 (1d8 + 2) bludgeoning damage, and the target is grappled (escape DC 12) as barbed pads fold over it. The slakesap can hold one creature grappled this way."
+  - name: "Paralytic Sap"
+    text: "A creature grappled by the slakesap, or any creature that drinks the sap, must make a DC 11 Constitution saving throw. On a failure it takes 5 (2d4) poison damage and is poisoned for 1 minute; while poisoned this way its speed is halved. It repeats the save at the end of each of its turns, ending the effect on a success. A creature reduced to 0 hit points while grappled is held fast and drained over the following hours."

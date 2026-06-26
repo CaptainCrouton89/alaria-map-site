@@ -1,0 +1,68 @@
+id: gravesimoom-dnd5e
+system: dnd5e
+variant: standard
+label: "Gravesimoom"
+subtitle: "Gargantuan elemental, unaligned"
+defense:
+  ac: 18
+  acSource: "deflection (the storm-wall turns the blow)"
+  hp: 310
+  hitDice: "27d12 + 135"
+  speed: { walk: 40, fly: 90, hover: true }
+abilities: { str: 24, dex: 16, con: 20, int: 12, wis: 18, cha: 20 }
+saves: { dex: 8, con: 10, wis: 9, cha: 10 }
+skills: { perception: 9 }
+damageImmunities:
+  - "fire"
+  - "poison"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 19 }
+languages: ["understands Ignan but can't speak"]
+cr: 16
+traits:
+  - name: "Sovereign Storm"
+    text: "Gravesimoom is the banked heat and driven sand of the whole Sandreach drawn up into one body, not flesh. It can move through a space as narrow as a hand's width without squeezing. Any creature that starts its turn within 10 feet takes 11 (2d10) fire damage from the searing air; a creature that touches it or hits it with a melee attack while within 5 feet takes 7 (2d6) fire damage."
+  - name: "Whiteout"
+    text: "Gravesimoom and everything within 15 feet of it is heavily obscured to other creatures, and the air for 60 feet beyond is lightly obscured by driven sand and glare. Gravesimoom ignores this obscurement."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Gravesimoom fails a saving throw, it can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "Gravesimoom makes two Sand-Fist attacks."
+  - name: "Sand-Fist"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 18 (2d10 + 7) bludgeoning damage plus 11 (2d10) fire damage. If the target is Huge or smaller it must succeed on a DC 20 Strength saving throw or be knocked prone and pushed 15 feet."
+  - name: "Searing Simoom (Recharge 5–6)"
+    text: "Gravesimoom drives its banked heat forward in a 90-foot cone. Each creature in that area must make a DC 18 Dexterity saving throw, taking 49 (14d6) fire damage on a failed save, or half as much on a success. A creature that fails is also blinded by the glare and choking grit until the end of its next turn."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Gravesimoom makes a Wisdom (Perception) check."
+  - name: "Drifting Step"
+    text: "Gravesimoom moves up to its fly speed without provoking opportunity attacks."
+  - name: "Scouring Flare (Costs 2 Actions)"
+    text: "Gravesimoom flings a lash of ember-grit. One creature it can see within 60 feet takes 14 (4d6) slashing damage and must succeed on a DC 18 Constitution saving throw or be blinded until the end of its next turn."
+lairIntro: "On initiative count 20 (losing initiative ties), Gravesimoom takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Buried and Bared"
+    text: "The sand heaves across the field. A 30-foot-radius area within 120 feet either fills with new dune (becoming difficult terrain and 10 feet higher, total cover behind it) or is dragged clear to bare ground, structures, or the dry dead beneath — Gravesimoom's choice. The change lasts until the next initiative count 20."
+  - name: "Swallowing Drift"
+    text: "The dune softens beneath a point Gravesimoom can see within 120 feet. Each creature within 10 feet of that point must succeed on a DC 17 Strength saving throw or sink to the waist, becoming restrained until it or an ally spends an action to dig it free."
+  - name: "Killing Heat"
+    text: "The air across the lair turns to an oven. Each creature in the lair that is not behind full cover must succeed on a DC 17 Constitution saving throw or take 11 (2d10) fire damage and have disadvantage on its next attack roll as the heat-haze swims."
+regionalEffects:
+  - name: "The Owned Year"
+    text: "While Gravesimoom walks the Sandreach, the lesser storms of the season — the rolling dust-fronts and the searing siroccos — are shed from its passage and trail in its wake, so the whole desert's weather follows the sovereign's circuit; overland travel across the region is timed against the storm's known calendar, and a train that ignores it is a train betting its life on the desert's oldest clock."
+  - name: "Tomb-Walker"
+    text: "The storm's slow circuit drags the dunes off the Sandreach's sand-drowned tomb-cities and sets them down elsewhere, baring a different reach of dead courts and dry niches each season and reburying last year's. Should Gravesimoom be driven apart, the simoom's hold on the desert's weather lifts over the course of 1d10 days — but the Sandreach's heat draws another up the next storm season, and its circuit resumes."

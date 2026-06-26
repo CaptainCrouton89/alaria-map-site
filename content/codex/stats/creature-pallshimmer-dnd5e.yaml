@@ -1,0 +1,43 @@
+id: creature-pallshimmer-dnd5e
+system: dnd5e
+variant: standard
+label: "Pallshimmer"
+subtitle: "Medium elemental, unaligned"
+defense:
+  ac: 14
+  acSource: "the haze blurs the blow"
+  hp: 52
+  hitDice: "8d8 + 16"
+  speed: { walk: 30 }
+abilities: { str: 12, dex: 16, con: 14, int: 6, wis: 12, cha: 11 }
+saves: { dex: 5 }
+skills: { stealth: 5 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "unconscious"
+senses: { darkvision: 60, passivePerception: 11 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Desert Residue"
+    text: "A pallshimmer is a fragment of a dead goddess's dry-emptiness given just enough shape to drift: elemental dry air with no death-strand or crafted body. Effects that turn or command undead, and effects that repair or command constructs, pass through it untouched."
+  - name: "Heat Shimmer"
+    text: "The air boils around the pallshimmer and everything seen through or past it swims. A ranged weapon attack made through the pallshimmer's space has disadvantage, and the pallshimmer can take the Hide action whenever it is at least lightly obscured, which on a sunlit flat is nearly always."
+  - name: "Holds the Rank"
+    text: "Pallshimmers advance abreast and the air between them dies. While a pallshimmer is within 10 feet of another pallshimmer, each has advantage on saving throws, and a creature that starts its turn in a space between two pallshimmers and within 10 feet of both takes 5 (2d4) necrotic damage as the moisture is pulled out of it."
+actions:
+  - name: "Multiattack"
+    text: "The pallshimmer makes two Withering Touch attacks."
+  - name: "Withering Touch"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) necrotic damage."
+  - name: "Drink the Wet (Recharge 5–6)"
+    text: "The pallshimmer pulls the water out of the air and flesh in a 15-foot cone. Each creature in that area must make a DC 12 Constitution saving throw, taking 14 (4d6) necrotic damage on a failed save, or half as much on a success. A creature that fails can't regain hit points until the end of its next turn."
