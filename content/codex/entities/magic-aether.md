@@ -3,6 +3,7 @@ id: "magic-aether"
 name: "Aether"
 entityType: magic
 blurb: "Aether is the primary meta-fluid energy source of Lanthornia, a nearby planar stack; not native to Alaria, it powers sky ships."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-aether/banner.webp
 tags: ["material"]
 relations:
   - { rel: culture, kind: originatedIn, target: "plane-lanthornia", note: "native to the Lanthornia stack; an eruption deposited it across Alaria, where it hangs inert until tapped" }

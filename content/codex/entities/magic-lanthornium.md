@@ -3,6 +3,7 @@ id: "magic-lanthornium"
 name: "Lanthornium"
 entityType: magic
 blurb: "An uncommon gray-blue stone from the Lanthornia stack; purified and vibrated at frequency, it makes struck Aether discharge the work an Aether engine runs on."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-lanthornium/banner.webp
 tags: ["material"]
 relations:
   - { rel: culture, kind: originatedIn, target: "plane-lanthornia", note: "expelled from the Lanthornia stack by the same eruption that seeded Alaria's Aether" }

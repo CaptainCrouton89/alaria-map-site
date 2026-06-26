@@ -3,6 +3,7 @@ id: "magic-honygar"
 name: "Honygar"
 entityType: magic
 blurb: "Also known as hardstone."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-honygar/banner.webp
 tags: ["material"]
 sources:
   - "magic_and_knowledge/materials/Honygar.md"

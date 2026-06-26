@@ -3,6 +3,7 @@ id: "magic-sky-stone"
 name: "Sky-stone"
 entityType: magic
 blurb: "Sky-stones are stones that have broken off from the lower crust of the Astral Plane, usually during its incredibly powerful earthquakes."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-sky-stone/banner.webp
 tags: ["material"]
 sources:
   - "magic_and_knowledge/materials/Sky-stone.md"

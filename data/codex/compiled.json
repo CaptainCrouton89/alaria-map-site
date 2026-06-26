@@ -239622,6 +239622,7 @@
         "material"
       ],
       "content": "Aether is the primary meta-fluid source of energy on [Lanthornia](/codex/plane-lanthornia), a nearby planar stack. It is not native to Alaria, and it is not one of the four native sources of Alarian magic. An eruption on Lanthornia expelled a large quantity of Aether and [Lanthornium](/codex/magic-lanthornium) from that stack, and both came to rest here — an exotic planar substance stranded in a world whose own laws never made it.\n\nRaw Aether spends most of its time in the air, inert and invisible and immaterial. Drawing it out is not chemistry. It is an exotic working, and only certain creatures can perform it, above all the aether-tappers, whose sensitivity to the substance developed after the eruption seeded it across Alaria. They pull raw Aether from the air by a method that sits somewhere between breathing and weaving, then fix it with a measure of water into a liquid fuel. Attempts to reproduce the process without [goblin](/codex/race-goblin) hands have consistently failed, which leaves the fuel of an entire sky-trade in the keeping of the clans that guard the technique.\n\nThe fuel powers sky ships and a narrow range of other machines. On contact with purified Lanthornium vibrating at a specific frequency, the bound Aether expands, sheds its bond with the water, and discharges as it slips back toward the insubstantial. That discharge is the work. An engine behaves much like a steam engine: a struck Lanthornium plate begins a self-sustaining cycle that feeds further Aether and Lanthornium strikes, driving pistons or turning propellers. What it burns, though, is the release of an off-world planar substance, not a combustion any [foundry](/codex/manual-mph6njar-srqmu) could scale. The principle does not generalize past the goblins who feed it.\n\n### Lanthornium\nAn uncommon gray-blue stone that requires expensive processing to purify.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-aether/banner.webp",
       "sourceFile": "Aether.md",
       "sourceHeader": "Aether",
       "relatedIds": [
@@ -240137,6 +240138,7 @@
         "material"
       ],
       "content": "Diamonds are quite rare on Alaria. Small ones can be found at the surface, but the biggest ones lie deep undergound—miles, and miles underground—in caves and underground reservoirs. Extremely dangerous to retrieve—there are a lot of creatures (and natural hazards) deep underground.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-diamonds/banner.webp",
       "sourceFile": "Diamonds.md",
       "sourceHeader": "Diamonds",
       "relatedIds": [],
@@ -241319,6 +241321,7 @@
         "material"
       ],
       "content": "Honygar, called hardstone across the western trades, is a dense grey rock that resists [Kethic](/codex/magic-kethic) earth-shaping almost completely. An earth-worker who can fold common granite like wet clay finds honygar inert under the same effort. The leyline pressure slides off it and the stone does not move. Builders pay well for that. Vault doors and treasury walls are cut from honygar where the budget allows, and so are the foundations of anything a Kethic caster might otherwise reshape from the inside.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-honygar/banner.webp",
       "sourceFile": "Honygar.md",
       "sourceHeader": "Honygar",
       "relatedIds": [
@@ -241589,6 +241592,7 @@
         "material"
       ],
       "content": "Lanthornium is an uncommon gray-blue stone, and like the [Aether](/codex/magic-aether) it answers, it does not belong to Alaria. The two arrived together. An eruption on the neighbouring stack of [Lanthornia](/codex/plane-lanthornia) threw a great quantity of Aether and Lanthornium clear of that world, and both came to rest here, scattered through a world whose own laws never made either. It is no native mineral, and it is no leaving of the lost aetherial height — that height was [Kethic](/codex/magic-kethic) work raised by mortals and lost across [the Lost Ages](/codex/era-lost-ages), and it shares nothing with the foreign Aether but an unlucky echo in the name.\n\nRaw Lanthornium barely does anything. What comes out of the ground is dull and unresponsive, and bringing it to the state an engine needs is the expensive half of the whole trade. Purification reduces it to a worked gray-blue plate, and the cost runs steep enough that the sky-trade prices the refined plate rather than the rock it came from.\n\n### The struck plate\nA purified plate is set vibrating at one exact frequency, and the engine is built around that single trigger. Processed Aether brought against the vibrating stone strikes it and changes all at once. It expands, sheds the bond with the water that held it as fuel, and discharges as it slips back toward the insubstantial it came from. That discharge is the work — the shove that drives a piston, the turn that spins a propeller. The plate is not spent in the striking; the Aether is.\n\nA good plate does not need striking again by hand. The first discharge sets up the vibration that triggers the next strike, and that one the next, so the plate carries its own rhythm the way a steam engine carries its own fire. From there the engine runs itself, a sustained cycle of strike and discharge that holds for as long as fuel and stone last. What it releases, though, is an off-world substance unspooling back toward nothing, not heat off anything burning. The principle copies into no [foundry](/codex/manual-mph6njar-srqmu) and grows to no grid. It moves sky-ships and a thin handful of machines, and there it stops.\n\n### The price of an engine\nThe stone is only where the cost begins. An Aether engine wraps the plate in a mechanism that has to hold it at frequency and feed Aether against it in measured strikes, and building and tuning that mechanism takes knowledge held by few hands, so the finished engine stands among the largest single costs in a sky-ship, laid atop the fortune already sunk into an astral stone and its astral-steel chains. A plate that cracks or a mechanism knocked out of true can ground a vessel until both are set right. That is why an engine travels with the people who understand it, and why the understanding is guarded as closely as the fuel.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-lanthornium/banner.webp",
       "sourceFile": "",
       "sourceHeader": "Lanthornium",
       "relatedIds": [
@@ -242180,6 +242184,7 @@
         "material"
       ],
       "content": "Sky-stones are stones that have broken off from the lower crust of the [Astral Plane](/codex/plane-astral-plane), usually during its incredibly powerful earthquakes. \n\nThe stones generally plummet quite a ways before the buoyency they experience in the [Material Plane](/codex/plane-material-plane) cuases them to float back up—usually not before smashing into the ground first though. Low density (density means the opposite here—it's the density of the \"floaty\" substance per weight of stone) stones float lower to the ground, while higher density ones can reach as high as the stars themselves (and are often populated by Xaphriel).\n\n### The lift of the sky trade\n\nA sky ship does not float. It hangs. The hull is an ordinary sailing vessel slung on chains beneath a single sky-stone, and that stone carries the whole weight off the ground. Sails and [Aether](/codex/magic-aether) engines only move the ship sideways or trim its altitude; the buoyancy described above, chained and harnessed, is the one thing holding it in the air. A sky fleet rests, quite literally, on iridescent rock.\n\nThat rock is the most expensive thing in the trade. A stone large enough to lift a loaded hull costs more than a working captain can raise across a lifetime of voyages, so captains seldom own the thing their ship depends on. The stones belong instead to merchant houses and state navies, the bodies that already hold capital on that scale, and a captain sails beneath a stone he does not own. A master with his own lift has either inherited it or come by it in a way he would rather not explain over a drink.\n\nThis is where the sky trade's real lever sits. Lift pools where the money already is, so the routes answer not to whoever is bold enough to crew a ship but to whoever the stone-owners permit to fly. The houses and navies that hold the stones hold the trade itself, and a captain's ambition stops at the price of the one rock he cannot buy.\n\nSky-stone is only half of what keeps a vessel aloft. The other half is fuel: the Aether the engines burn and the [Lanthornium](/codex/magic-lanthornium) that fires it, which drive a ship rather than lift it. These are separate purchases and separate chokeholds. One is the buoyancy a hull hangs from; the other is the propulsion that pushes it across the currents. A sky power needs command of both, and the trade belongs to whoever can pay for both at once.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-sky-stone/banner.webp",
       "sourceFile": "Sky-stone.md",
       "sourceHeader": "Sky-stone",
       "relatedIds": [
@@ -242263,6 +242268,7 @@
         "material"
       ],
       "content": "Songsilk is woven from whale baleen drawn out into fine thread and set with the whale's blood, which is the part that carries the melody. Worn against the skin, it attunes the wearer to the song the whale was singing as it died, a sadness or a triumph or a joy, or the long low call of a thing that has no word for any of them. The cloth then amplifies or dampens the wearer's own feeling to bring it into line with that song. A mourner's shawl of one weave; a war-banner of another.\n\nThe attunement is not a figure of speech. A whale's melody is emotion carried in the same Ezz-substrate that [Faesong](/codex/magic-faesong) moves through, the emotional face of Ezz that [Melera](/codex/person-melera)'s own music runs along. Songsilk gathers a sliver of that resonance and binds it into something a person can wear, so the cloth holds a fragment of the same harmony a druid or a fae perceives as Faesong. It produces no force of its own. It routes an old one onto the body of whoever puts it on.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-songsilk/banner.webp",
       "sourceFile": "Songsilk.md",
       "sourceHeader": "Songsilk",
       "relatedIds": [
@@ -242697,6 +242703,7 @@
         "material"
       ],
       "content": "Twyl is a magical crystal that produces oxygen with no apparent energy input. The production of the oxygen is tied to the phase and movements of the moons.",
+      "banner": "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-twyl/banner.webp",
       "sourceFile": "Twyl.md",
       "sourceHeader": "Twyl",
       "relatedIds": [],

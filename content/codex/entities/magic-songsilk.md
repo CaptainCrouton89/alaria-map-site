@@ -3,6 +3,7 @@ id: "magic-songsilk"
 name: "Songsilk"
 entityType: magic
 blurb: "Cloth woven from whale baleen and blood; worn against the skin, it attunes the wearer to a whale's dying song and amplifies or dampens emotion."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-songsilk/banner.webp
 tags: ["material"]
 sources:
   - "magic_and_knowledge/materials/Songsilk.md"
