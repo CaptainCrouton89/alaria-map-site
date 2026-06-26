@@ -1,0 +1,34 @@
+id: scalethorn-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Scalethorn"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 13
+  acSource: "scaled bark"
+  hp: 26
+  hitDice: "4d8 + 8"
+  speed: { walk: 5 }
+abilities: { str: 14, dex: 8, con: 14, int: 1, wis: 10, cha: 1 }
+damageResistances:
+  - "fire"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+  - "frightened"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "False Appearance"
+    text: "While the Scalethorn remains motionless, it is indistinguishable from a patch of dead, ash-killed scrub."
+  - name: "Choking Roots"
+    text: "The ground within 10 feet of the Scalethorn is difficult terrain, snarled with barbed runners. The Scalethorn can extend or withdraw this growth as a bonus action, and over days the dead ring spreads outward as the plant sours the soil (see the lore body)."
+  - name: "Bred From Fire"
+    text: "Fire does not harm the Scalethorn; a creature that deals fire damage to it instead causes its canes to harden, and the Scalethorn's next Thorn Lash before the end of its next turn deals an extra 3 (1d6) piercing damage."
+actions:
+  - name: "Thorn Lash"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 10 ft., one creature. *Hit:* 6 (1d8 + 2) piercing damage, and the target must succeed on a DC 12 Strength saving throw or be restrained by barbed canes. A restrained creature can use its action to make a DC 12 Strength check, freeing itself on a success. The Scalethorn can restrain only one creature at a time."
+reactions:
+  - name: "Snap Shut"
+    text: "When a creature the Scalethorn can sense moves out of its reach, the Scalethorn makes one Thorn Lash attack against that creature."

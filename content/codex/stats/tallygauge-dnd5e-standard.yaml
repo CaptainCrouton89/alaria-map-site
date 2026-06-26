@@ -1,0 +1,49 @@
+id: tallygauge-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Tallygauge"
+subtitle: "Large construct, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 136
+  hitDice: "16d10 + 48"
+  speed: { walk: 20 }
+abilities: { str: 12, dex: 12, con: 16, int: 14, wis: 16, cha: 10 }
+saves: { con: 7, int: 6, wis: 7 }
+skills: { perception: 7, insight: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 120, passivePerception: 17 }
+languages: ["understands the forge-cant of its makers but can't speak; broadcasts orders in that cant"]
+cr: 11
+traits:
+  - name: "Immutable Form"
+    text: "The Tallygauge is immune to any spell or effect that would alter its form."
+  - name: "Dead Workflow"
+    text: "The Tallygauge still runs the foundry's command-cant, and the lesser constructs of the works answer it. While the Tallygauge is not incapacitated, allied constructs within 60 feet of it that can hear its cant have advantage on attack rolls against any creature the Tallygauge attacked since the start of the Tallygauge's last turn. If the Tallygauge is reduced to 0 hit points, every construct acting on its orders falls inert at the end of the current turn unless it has a standing order of its own."
+  - name: "Reads the Floor"
+    text: "The Tallygauge tracks the position of every creature and construct it can see and shares that reckoning with the constructs it commands. Allied constructs within 60 feet of it can't be surprised while the Tallygauge is conscious."
+actions:
+  - name: "Multiattack"
+    text: "The Tallygauge makes two Reading-Beam attacks, or one Reading-Beam attack and one use of Issue Order."
+  - name: "Reading-Beam"
+    text: "*Ranged Spell Attack:* +6 to hit, range 120 ft., one target. *Hit:* 15 (3d8 + 2) force damage as the Tallygauge's reading-lens fixes on it."
+  - name: "Crush-Plate"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (2d6 + 1) bludgeoning damage."
+  - name: "Issue Order"
+    text: "The Tallygauge broadcasts a command in the forge-cant. One allied construct within 60 feet that can hear it can immediately use its reaction to move up to its speed and make one weapon attack."
+  - name: "Phantom Quota (Recharge 5–6)"
+    text: "The Tallygauge imposes a dead production quota on the minds around it, routing them toward a point on the foundry floor it designates within 60 feet. Each creature within 30 feet of the Tallygauge must make a DC 15 Wisdom saving throw. On a failed save, a creature takes 18 (4d8) psychic damage and must spend its next turn moving toward the designated point by the most direct route, taking no other action; on a success, it takes half as much damage and is not compelled."
+reactions:
+  - name: "Reroute"
+    text: "When a creature the Tallygauge can see within 60 feet moves, the Tallygauge can command one allied construct within 60 feet to make one weapon attack against that creature."

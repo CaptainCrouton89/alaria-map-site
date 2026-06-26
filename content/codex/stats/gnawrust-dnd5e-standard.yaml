@@ -1,0 +1,33 @@
+id: gnawrust-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Gnawrust"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 14
+  acSource: "oxidized hide"
+  hp: 44
+  hitDice: "8d8 + 8"
+  speed: { walk: 40, climb: 20 }
+abilities: { str: 14, dex: 16, con: 13, int: 4, wis: 12, cha: 6 }
+skills: { perception: 3, stealth: 5 }
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Warm-Metal Sense"
+    text: "The Gnawrust smells the banked heat in a construct's core and the warmth of worked metal through up to a foot of rubble. It has advantage on Wisdom (Perception) checks to locate constructs, downed automatons, or carried metal, and can't be baited by anything cold."
+  - name: "Keen Footing"
+    text: "The Gnawrust ignores difficult terrain made of rubble and corrosion, and climbing costs it no extra movement."
+actions:
+  - name: "Multiattack"
+    text: "The Gnawrust makes one Bite attack and one Raking Claw attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) piercing damage."
+  - name: "Raking Claw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) slashing damage."
+  - name: "Pry Plate"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one construct or one creature wearing metal armor or wielding a metal weapon. *Hit:* 6 (1d6 + 3) slashing damage, and the Gnawrust wrenches loose one piece of plate, one metal weapon, or another worked-metal object the target is not holding tightly, flinging it up to 10 feet away."
+bonusActions:
+  - name: "Nimble Escape"
+    text: "The Gnawrust takes the Disengage or Hide action."

@@ -1,0 +1,31 @@
+id: loftsear-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Loftsear"
+subtitle: "Small beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 40
+  hitDice: "9d6 + 9"
+  speed: { walk: 10, fly: 60, hover: false }
+abilities: { str: 7, dex: 17, con: 12, int: 4, wis: 13, cha: 7 }
+saves: { dex: 5 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "fire"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Flyby"
+    text: "The Loftsear doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+  - name: "Thermal Rider"
+    text: "The Loftsear has advantage on Dexterity (Acrobatics) checks made in rising heat, and while in a column of forge-thermal or other rising hot air it can climb to gain altitude without spending extra movement to fly upward."
+actions:
+  - name: "Multiattack"
+    text: "The Loftsear makes two Searing Talons attacks."
+  - name: "Searing Talons"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) slashing damage plus 2 (1d4) fire damage."
+  - name: "Cinder-Spit (Recharge 5–6)"
+    text: "The Loftsear coughs a packed ember at one creature within 30 feet. That creature must make a DC 13 Dexterity saving throw, taking 7 (2d6) fire damage on a failed save, or half as much on a success."

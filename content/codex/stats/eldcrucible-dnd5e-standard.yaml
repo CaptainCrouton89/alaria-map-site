@@ -1,0 +1,69 @@
+id: eldcrucible-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Eldcrucible"
+subtitle: "Large fire-haunt, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 199
+  hitDice: "19d10 + 95"
+  speed: { walk: 30, fly: 30, hover: true }
+abilities: { str: 18, dex: 16, con: 20, int: 14, wis: 18, cha: 20 }
+saves: { con: 10, wis: 9, cha: 10 }
+skills: { perception: 9, stealth: 8 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire, poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 19 }
+languages: ["understands the forge-cant of the Vyko but speaks only in re-enacted foundry-clamor"]
+cr: 14
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Eldcrucible fails a saving throw, it can choose to succeed instead."
+  - name: "Bound to the Deep Forge"
+    text: "The Eldcrucible is the standing residue of an age of labor in the lowest gallery of the Celestial Forges, held in the Ezz of the place rather than in any captured soul. It cannot be turned, banished as a spirit, or laid to rest by workings that touch the dead, and it will not leave the gallery it haunts even to pursue a kill or escape destruction."
+  - name: "Molten Glare"
+    text: "In the heat-shimmer and forge-glow of its gallery the Eldcrucible is heavily obscured to any creature relying on sight, and it can take the Hide action as a bonus action. A creature that has not yet seen it strike treats it as part of the shimmer."
+  - name: "Searing Presence"
+    text: "A creature that starts its turn within 10 feet of the Eldcrucible takes 7 (2d6) fire damage."
+actions:
+  - name: "Multiattack"
+    text: "The Eldcrucible makes two Slag-Lash attacks."
+  - name: "Slag-Lash"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one target. *Hit:* 15 (2d10 + 4) bludgeoning damage plus 10 (3d6) fire damage."
+  - name: "Crucible-Pour (Recharge 5–6)"
+    text: "The Eldcrucible tips a vast phantom melt down a 30-foot cone. Each creature in that area must make a DC 18 Dexterity saving throw, taking 49 (14d6) fire damage on a failed save, or half as much on a success. The ground in the cone is coated in cooling slag and becomes difficult terrain until the end of the Eldcrucible's next turn."
+legendaryCount: 3
+legendary:
+  - name: "Drift"
+    text: "The Eldcrucible moves up to its speed without provoking opportunity attacks."
+  - name: "Ember-Cast"
+    text: "The Eldcrucible makes one ranged attack: *Ranged Weapon Attack:* +8 to hit, range 60 ft., one target. *Hit:* 13 (3d6 + 3) fire damage."
+  - name: "Searing Tide (Costs 2 Actions)"
+    text: "Heat rolls off the Eldcrucible in a wave. Each creature within 15 feet must make a DC 18 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much on a success."
+lairIntro: "On initiative count 20 (losing initiative ties), the Eldcrucible takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Rising Slag"
+    text: "A long-dead channel in the floor surges with molten residue. A 10-foot square the Eldcrucible can see within 60 feet becomes difficult terrain, and a creature that enters it or starts its turn there takes 5 (1d10) fire damage, until the next initiative count 20."
+  - name: "Forge-Roar"
+    text: "The clamor of an age of unfinished work crashes through the gallery. Each creature within 30 feet of the Eldcrucible that can hear must succeed on a DC 16 Wisdom saving throw or be deafened and unable to take reactions until the next initiative count 20."
+  - name: "Snuffed Light"
+    text: "The Eldcrucible pulls the warmth and glow out of a 20-foot-radius sphere within 60 feet, plunging it into magical darkness until the next initiative count 20. The Eldcrucible sees through this darkness."
+regionalEffects:
+  - name: "Banked Heat"
+    text: "Within 1 mile of the gallery the dead forges stay furnace-warm though no fire burns, and worked metal carried in slowly anneals soft and useless over a day."
+  - name: "Upward Ash"
+    text: "In the lowest halls cinders and ash drift upward toward the Eldcrucible's gallery rather than settling. Should the Eldcrucible be destroyed, these effects fade over the course of 1d10 days."

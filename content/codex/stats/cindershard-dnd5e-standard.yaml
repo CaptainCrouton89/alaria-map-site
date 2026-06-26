@@ -1,0 +1,31 @@
+id: cindershard-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cindershard"
+subtitle: "Small aberration, unaligned"
+defense:
+  ac: 14
+  acSource: "slag crust"
+  hp: 44
+  hitDice: "8d6 + 16"
+  speed: { walk: 30, climb: 30, burrow: 10 }
+abilities: { str: 10, dex: 16, con: 14, int: 4, wis: 12, cha: 6 }
+saves: { dex: 5 }
+skills: { stealth: 5, perception: 3 }
+damageResistances:
+  - "fire"
+senses: { darkvision: 60, tremorsense: 30, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "False Appearance"
+    text: "While the Cindershard remains motionless against a slag-heap or cooled forge-spill, it is indistinguishable from a lump of fused slag."
+  - name: "Ambusher"
+    text: "The Cindershard has advantage on attack rolls against any creature it has surprised."
+  - name: "Heated Carapace"
+    text: "A creature that touches the Cindershard or hits it with a melee attack while within 5 feet takes 3 (1d6) fire damage."
+actions:
+  - name: "Multiattack"
+    text: "The Cindershard makes two Shard Bite attacks."
+  - name: "Shard Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) piercing damage plus 3 (1d6) fire damage."

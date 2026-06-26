@@ -1,0 +1,30 @@
+id: thornchar-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Thornchar"
+subtitle: "Medium plant, unaligned"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 10 }
+abilities: { str: 15, dex: 8, con: 14, int: 1, wis: 10, cha: 1 }
+damageResistances:
+  - "fire"
+damageVulnerabilities:
+  - "cold"
+conditionImmunities:
+  - "blinded"
+  - "deafened"
+senses: { blindsight: 30, passivePerception: 10 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "False Appearance"
+    text: "While the Thornchar remains motionless, it is indistinguishable from an ordinary clump of burnt scrub rooted in cooling slag."
+  - name: "Cinder-Fed"
+    text: "At the start of its turn, if the Thornchar is rooted in ash, cinder, or slag, it regains 5 hit points. It gains nothing from this trait on a turn after it has taken cold damage."
+actions:
+  - name: "Raking Thorns"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) piercing damage. If the target is a creature, the Thornchar's barbs lodge in it and it cannot regain hit points until it or another creature spends an action to pull the thorns free."

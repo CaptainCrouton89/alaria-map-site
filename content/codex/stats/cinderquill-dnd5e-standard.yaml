@@ -1,0 +1,33 @@
+id: cinderquill-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cinderquill"
+subtitle: "Medium beast, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 78
+  hitDice: "12d8 + 24"
+  speed: { walk: 10, fly: 60 }
+abilities: { str: 10, dex: 18, con: 14, int: 6, wis: 14, cha: 8 }
+saves: { dex: 7, wis: 5 }
+skills: { perception: 5, stealth: 7 }
+damageResistances:
+  - "fire"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Flyby"
+    text: "The Cinderquill provokes no opportunity attack when it flies out of an enemy's reach."
+  - name: "Carrion Sense"
+    text: "The Cinderquill nests in the cinder-drifts and ranges wherever the foundry's spoil falls. It has advantage on Wisdom (Perception) checks to locate spent castings, dead metal, and recent kills — and it reliably finds the Drossbloom's leavings, riding the slag-horror's wake to strip what it cripples."
+actions:
+  - name: "Multiattack"
+    text: "The Cinderquill makes one Cinder-Beak attack and one Raking Talons attack."
+  - name: "Cinder-Beak"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 8 (1d8 + 4) piercing damage plus 3 (1d6) fire damage."
+  - name: "Raking Talons"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage."
+  - name: "Ash Plume (Recharge 5–6)"
+    text: "The Cinderquill beats a cloud of hot ash from its plumage in a 15-foot cone. Each creature in that area must succeed on a DC 13 Constitution saving throw or be blinded until the end of its next turn."

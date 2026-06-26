@@ -1,0 +1,38 @@
+id: cinderling-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cinderling"
+subtitle: "Small elemental, unaligned"
+defense:
+  ac: 13
+  acSource: "drifting form"
+  hp: 18
+  hitDice: "4d6 + 4"
+  speed: { walk: 0, fly: 30, hover: true }
+abilities: { str: 6, dex: 16, con: 12, int: 3, wis: 10, cha: 6 }
+damageVulnerabilities:
+  - "cold"
+damageImmunities:
+  - "fire, poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["—"]
+cr: 0.5
+traits:
+  - name: "Ignite"
+    text: "A creature that ends its turn within 5 feet of the Cinderling, or that touches it, takes 2 (1d4) fire damage. Unattended flammable objects in that space ignite. While the Cinderling rests against a flammable surface, it sets that surface alight after 1 minute."
+  - name: "Wind-Borne"
+    text: "The Cinderling holds its heat and shape only while a fire-warmed wind carries it. If it is fully submerged in water, or spends a full turn in still air colder than its core, it drops to 0 hit points and falls apart as cold grey ash."
+actions:
+  - name: "Searing Touch"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) fire damage, and a creature wearing flammable clothing or carrying a flammable item must succeed on a DC 11 Dexterity saving throw or that item catches fire."
+reactions:
+  - name: "Death Flare"
+    text: "When the Cinderling drops to 0 hit points, it bursts. Each creature within 5 feet must make a DC 11 Dexterity saving throw, taking 7 (2d6) fire damage on a failed save, or half as much on a success."

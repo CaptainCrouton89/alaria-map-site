@@ -1,0 +1,45 @@
+id: musterbellows-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Musterbellows"
+subtitle: "Large fire-haunt, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 180
+  hitDice: "19d10 + 76"
+  speed: { walk: 30, fly: 30, hover: true }
+abilities: { str: 14, dex: 14, con: 18, int: 16, wis: 18, cha: 20 }
+saves: { con: 9, wis: 9, cha: 10 }
+skills: { perception: 9, history: 8, intimidation: 10 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire, poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+senses: { darkvision: 120, passivePerception: 19 }
+languages: ["understands the forge-cant of the Vyko but can't speak"]
+cr: 13
+traits:
+  - name: "Bound to the Foundry Floor"
+    text: "The Musterbellows is the standing residue of a foreman's authority, held in the Ezz of the foundry rather than in any captured soul — it cannot be turned or laid to rest as the dead are. It will not leave the floor it once ran, and it answers anyone who carries a Vyko maker's mark it still reads as authority, standing its workforce down at such a sign without a fight."
+  - name: "Phantom Quota"
+    text: "Each allied creature within 30 feet of the Musterbellows that can see it can't be charmed or frightened and deals an extra 3 (1d6) fire damage on a hit with a weapon attack. The Musterbellows treats the lesser furnace-spirits it musters as allies whether or not they would otherwise heed it."
+actions:
+  - name: "Multiattack"
+    text: "The Musterbellows makes two Bellows-Slam attacks."
+  - name: "Bellows-Slam"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 11 (2d8 + 2) bludgeoning damage plus 7 (2d6) fire damage."
+  - name: "Stoke the Line (Recharge 5–6)"
+    text: "The Musterbellows drives the dead forge-fire up through every vent at once. Each creature in a 30-foot radius centered on it must make a DC 18 Dexterity saving throw, taking 35 (10d6) fire damage on a failed save, or half as much on a success."
+bonusActions:
+  - name: "Drive the Quota"
+    text: "The Musterbellows issues a phantom order in the forge-cant. One allied creature within 60 feet that can hear it can use its reaction to move up to its speed and make one weapon attack."

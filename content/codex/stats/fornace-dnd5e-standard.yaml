@@ -1,0 +1,74 @@
+id: fornace-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Fornace"
+subtitle: "Huge construct, unaligned"
+defense:
+  ac: 19
+  acSource: "cast astral-iron carapace"
+  hp: 284
+  hitDice: "21d12 + 147"
+  speed: { walk: 30 }
+abilities: { str: 26, dex: 8, con: 24, int: 14, wis: 16, cha: 18 }
+saves: { str: 13, con: 12, wis: 8 }
+skills: { perception: 8 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire"
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 120, passivePerception: 18 }
+languages: ["understands the forge-cant of the Vyko but speaks only through the foundry's own machinery"]
+cr: 16
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Fornace fails a saving throw, it can choose to succeed instead."
+  - name: "Immutable Form"
+    text: "The Fornace is immune to any spell or effect that would alter its form."
+  - name: "Magic Resistance"
+    text: "The Fornace has advantage on saving throws against spells and other magical effects."
+  - name: "Fire Absorption"
+    text: "Whenever the Fornace is subjected to fire damage, it takes no damage and instead regains a number of hit points equal to the fire damage dealt."
+  - name: "The Old Foundry Wakes"
+    text: "The Fornace is the will that still runs the dead Vyko forges. While it is active, the cold machinery around it stirs — lesser constructs that have stood spent for an age rise and resume their forgotten tasks within 1 mile, and any construct of the foundry that drops to 0 hit points within 120 feet of the Fornace is restored to 1 hit point at the start of the Fornace's next turn unless the killing damage was fire. Putting the Fornace down for good ends this; the work it has woken winds down over the following season."
+actions:
+  - name: "Multiattack"
+    text: "The Fornace makes two Forge-Iron Slam attacks. It can replace one of them with Issue the Old Orders."
+  - name: "Forge-Iron Slam"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 10 ft., one target. *Hit:* 24 (3d10 + 8) bludgeoning damage plus 11 (2d10) fire damage."
+  - name: "Issue the Old Orders"
+    text: "The Fornace transmits a forge-cant command through the foundry. One construct it can see within 120 feet immediately uses its reaction, if it has one, to move up to its speed and make one attack."
+  - name: "Molten Vent (Recharge 5–6)"
+    text: "A seam along the Fornace's flank splits and pours a line of molten star-fire 60 feet long and 10 feet wide. Each creature in that line must make a DC 20 Dexterity saving throw, taking 54 (12d8) fire damage on a failed save, or half as much on a success. Unattended flammable objects in the line ignite."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Fornace makes a Wisdom (Perception) check."
+  - name: "Forge-Iron Slam (Costs 1 Action)"
+    text: "The Fornace makes one Forge-Iron Slam attack."
+  - name: "Stoke a Servitor (Costs 2 Actions)"
+    text: "The Fornace wakes one spent construct within 120 feet. That construct rises, if it had fallen, and immediately takes its full turn under the Fornace's direction."
+  - name: "Vent Heat (Costs 2 Actions)"
+    text: "The Fornace exhales banked forge-heat in a 15-foot radius around itself. Each other creature in that area must succeed on a DC 20 Constitution saving throw or take 14 (4d6) fire damage."
+lairIntro: "On initiative count 20 (losing initiative ties), the Fornace takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Molten Seam"
+    text: "A seam in the foundry floor splits beneath a point the Fornace can see within 120 feet. Each creature within 5 feet of that point must succeed on a DC 18 Dexterity saving throw or take 11 (2d10) fire damage and fall prone as the floor heaves."
+  - name: "The Line Resumes"
+    text: "A dead conveyor of the old line grinds back into motion. Each creature standing on the foundry floor within 60 feet of the Fornace must succeed on a DC 18 Strength saving throw or be dragged 15 feet toward the nearest active machinery."
+  - name: "Bellows-Blast"
+    text: "The great bellows fire once. A 30-foot cone of forge-wind and grit blows from a wall the Fornace chooses; each creature in it must succeed on a DC 18 Strength saving throw or be pushed 10 feet and have its vision lightly obscured until the start of its next turn."
+regionalEffects:
+  - name: "The Glow Returns"
+    text: "Within 1 mile of an active Fornace, cold forge-fires gutter back to a dull red and long-spent constructs stand and shuffle through fragments of their old labor, harmless until disturbed."
+  - name: "Standing Heat"
+    text: "The air within 1 mile holds a dry forge-heat that does not disperse, and metal carried through it warms to the touch."
+  - name: "The Cant on the Walls"
+    text: "Forge-cant glyphs along the foundry walls within 1 mile light faintly and answer simple maker's commands, as they did when the Vyko worked here. Should the Fornace be destroyed, these regional effects fade over the course of 1d10 days."

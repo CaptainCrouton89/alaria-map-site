@@ -1,0 +1,39 @@
+id: verdigrime-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Verdigrime"
+subtitle: "Medium ooze, unaligned"
+defense:
+  ac: 14
+  acSource: "crusted corrosion"
+  hp: 98
+  hitDice: "13d8 + 39"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 14, dex: 12, con: 16, int: 7, wis: 13, cha: 14 }
+saves: { con: 6, wis: 4 }
+skills: { perception: 4 }
+damageImmunities:
+  - "acid"
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+  - "prone"
+senses: { blindsight: 30, darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Spreading Corrosion"
+    text: "The ground within 10 feet of the Verdigrime crusts with active rot and is difficult terrain for any creature other than the Verdigrime and the hosts it controls."
+  - name: "Metal-Drawn"
+    text: "The Verdigrime always knows the direction to the nearest unattended worked metal or construct within 120 feet, and moves toward warmth and metal by preference."
+actions:
+  - name: "Rust Touch"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 11 (2d8 + 2) acid damage. If the target is wearing or wielding a nonmagical metal item, that item takes a permanent and cumulative −1 penalty to the AC or attack rolls it provides; an item reduced to −5 is destroyed."
+  - name: "Corrosive Infestation"
+    text: "The Verdigrime sends its rot into one creature or construct within 5 feet. The target must succeed on a DC 14 Constitution saving throw or become infested. While infested, the target is rotted through: at the start of each of its turns it takes 7 (2d6) acid damage, and the Verdigrime can use Herd the Infested to control it. A creature can scrape and burn the rot free with an action and a successful DC 14 Constitution check; a construct must be cleaned by an outside hand. The Verdigrime can have up to four creatures infested at once."
+bonusActions:
+  - name: "Herd the Infested"
+    text: "The Verdigrime compels one creature it has infested to move up to its speed and make one melee attack, on the Verdigrime's turn. A construct host with no will of its own obeys without a save; a living host may attempt a DC 14 Wisdom saving throw to resist that single command."

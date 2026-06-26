@@ -1,0 +1,43 @@
+id: driftscorch-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Driftscorch"
+subtitle: "Medium elemental, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 65
+  hitDice: "10d8 + 20"
+  speed: { fly: 50, hover: true }
+abilities: { str: 8, dex: 17, con: 14, int: 5, wis: 12, cha: 11 }
+saves: { dex: 5 }
+skills: { perception: 3 }
+damageResistances:
+  - "lightning, thunder"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire, poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Cinder Form"
+    text: "The Driftscorch can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing."
+  - name: "Heat Wake"
+    text: "A creature that ends its turn within 5 feet of the Driftscorch takes 3 (1d6) fire damage, and dry brush, parchment, and other unattended flammables in that space catch alight."
+actions:
+  - name: "Multiattack"
+    text: "The Driftscorch makes two Cinder-Lash attacks."
+  - name: "Cinder-Lash"
+    text: "*Melee or Ranged Weapon Attack:* +5 to hit, reach 5 ft. or range 30/120 ft., one target. *Hit:* 10 (2d6 + 3) fire damage."
+  - name: "Scouring Gust (Recharge 5–6)"
+    text: "The Driftscorch flattens into a scouring wind down a 30-foot line that is 5 feet wide. Each creature in the line must make a DC 13 Dexterity saving throw, taking 21 (6d6) fire damage on a failed save, or half as much on a success, and a creature that fails is pushed 10 feet along the line."

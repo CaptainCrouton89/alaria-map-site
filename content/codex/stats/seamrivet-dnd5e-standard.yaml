@@ -1,0 +1,34 @@
+id: seamrivet-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Seamrivet"
+subtitle: "Tiny construct, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 18
+  hitDice: "4d6 + 4"
+  speed: { walk: 20, climb: 20 }
+abilities: { str: 8, dex: 14, con: 12, int: 4, wis: 10, cha: 3 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["understands the forge-cant of its makers but can't speak"]
+cr: 0.5
+traits:
+  - name: "Mending Mandate"
+    text: "The Seamrivet exists to close cold seams. As a bonus action it touches one construct it can reach and restores 4 (1d6 + 1) hit points to it; it cannot raise a target above the target's hit point maximum, and it will spend its whole turn doing this in preference to fighting whenever a damaged construct stands within reach."
+  - name: "Work in Number"
+    text: "The Seamrivet has advantage on attack rolls against a creature if at least one other Seamrivet is within 5 feet of that creature and isn't incapacitated."
+actions:
+  - name: "Rivet-Driver"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage. If the target is a construct or an unattended metal object, the Seamrivet instead treats the strike as a seam-closing and deals no damage."

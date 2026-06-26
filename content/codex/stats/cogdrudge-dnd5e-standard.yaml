@@ -1,0 +1,34 @@
+id: cogdrudge-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cogdrudge"
+subtitle: "Medium construct, unaligned"
+defense:
+  ac: 15
+  acSource: "rust-seized plate"
+  hp: 22
+  hitDice: "4d8 + 4"
+  speed: { walk: 25 }
+abilities: { str: 14, dex: 10, con: 12, int: 3, wis: 8, cha: 1 }
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 9 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Immutable Form"
+    text: "The Cogdrudge is immune to any spell or effect that would alter its form."
+  - name: "One Forgotten Command"
+    text: "The Cogdrudge runs a single order it was given an age ago and never completed — carry this, turn that, mend the seam that no longer exists. It performs the task tirelessly and will not be drawn off it by threat or reason. A creature that physically blocks the task becomes the focus of its attacks until the obstruction is cleared; otherwise it may ignore intruders entirely. The command is the Fornace's, and a forge-cant order from that authority redirects or halts the Cogdrudge without a fight."
+actions:
+  - name: "Multiattack"
+    text: "The Cogdrudge makes two Slam attacks."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (1d10 + 2) bludgeoning damage."

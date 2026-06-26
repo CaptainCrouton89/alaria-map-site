@@ -1,0 +1,38 @@
+id: crustgear-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Crustgear"
+subtitle: "Small construct, unaligned"
+defense:
+  ac: 14
+  acSource: "corroded plate, fused to the floor"
+  hp: 16
+  hitDice: "3d8 + 3"
+  speed: { walk: 5 }
+abilities: { str: 13, dex: 8, con: 13, int: 3, wis: 8, cha: 1 }
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+senses: { darkvision: 60, passivePerception: 9 }
+languages: ["understands the command-cant of dead Shtaneres but can't speak"]
+cr: 0.25
+traits:
+  - name: "Immutable Form"
+    text: "The Crustgear is immune to any spell or effect that would alter its form."
+  - name: "Seized Post"
+    text: "The Crustgear's legs are corroded fast to the floor. Its walk speed is reduced to a shuffle of a few feet, it can't be moved against its will from the stretch of corridor it guards, and it has advantage on saving throws against being knocked prone or pushed."
+  - name: "Lost Clearance"
+    text: "A creature that gives the Shtaneres clearance-cant, or that carries a maker's sigil the Crustgear still reads as authority, can pass unharmed and can order the construct to lower its arm without a fight. The cant is otherwise lost with the city's mage-wrights."
+actions:
+  - name: "Grasping Arm"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 5 (1d8 + 1) bludgeoning damage."
+reactions:
+  - name: "Grind the Arc"
+    text: "When a creature within 5 feet tries to move across the line the Crustgear guards, the Crustgear makes one Grasping Arm attack against it. On a hit, the creature's movement ends."

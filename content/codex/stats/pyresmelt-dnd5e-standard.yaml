@@ -1,0 +1,56 @@
+id: pyresmelt-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Pyresmelt"
+subtitle: "Huge elemental, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 225
+  hitDice: "18d12 + 108"
+  speed: { walk: 50, fly: 30, hover: true }
+abilities: { str: 18, dex: 18, con: 22, int: 8, wis: 14, cha: 14 }
+saves: { dex: 9, con: 11, wis: 7 }
+skills: { perception: 7 }
+damageVulnerabilities:
+  - "cold"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire, poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { darkvision: 120, passivePerception: 17 }
+languages: ["Ignan"]
+cr: 14
+traits:
+  - name: "Furnace Heat"
+    text: "A creature that touches the Pyresmelt or hits it with a melee attack while within 5 feet of it takes 7 (2d6) fire damage."
+  - name: "Closed Furnace"
+    text: "The Pyresmelt's slag shell keeps its inner fire feeding itself. At the start of its turn, if it dealt fire damage to a creature or object since the end of its last turn, it regains 10 hit points. It cannot be extinguished by nonmagical means, and being submerged does not end its burning."
+  - name: "Illumination"
+    text: "The Pyresmelt sheds bright light in a 30-foot radius and dim light for an additional 30 feet."
+actions:
+  - name: "Multiattack"
+    text: "The Pyresmelt makes two Slam attacks, or it makes one Slam attack and uses Ember Gout."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage plus 11 (2d10) fire damage. If the target is a flammable object that isn't being worn or carried, it ignites."
+  - name: "Ember Gout"
+    text: "*Ranged Weapon Attack:* +9 to hit, range 60 ft., one target. *Hit:* 18 (4d6 + 4) fire damage."
+  - name: "Slag Bloom (Recharge 5–6)"
+    text: "The Pyresmelt cracks its shell and erupts molten slag in a roaring bloom. Each creature within 20 feet of it must make a DC 19 Dexterity saving throw, taking 49 (14d6) fire damage on a failed save, or half as much on a success. Flammable objects in the area that aren't being worn or carried ignite."
+legendaryCount: 3
+legendary:
+  - name: "Drift"
+    text: "The Pyresmelt moves up to half its speed without provoking opportunity attacks."
+  - name: "Searing Lash (Costs 1 Action)"
+    text: "The Pyresmelt makes one Slam attack."
+  - name: "Flare (Costs 2 Actions)"
+    text: "Slag jets from the Pyresmelt's cracked shell. Each creature within 10 feet of it must make a DC 19 Dexterity saving throw, taking 11 (2d10) fire damage on a failed save, or half as much on a success."

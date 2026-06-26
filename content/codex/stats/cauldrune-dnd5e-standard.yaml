@@ -1,0 +1,68 @@
+id: cauldrune-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cauldrune"
+subtitle: "Huge aberration, unaligned"
+defense:
+  ac: 19
+  acSource: "fused ruin-iron plate"
+  hp: 284
+  hitDice: "21d12 + 147"
+  speed: { walk: 30 }
+abilities: { str: 26, dex: 7, con: 24, int: 5, wis: 12, cha: 9 }
+saves: { str: 13, con: 12, wis: 6 }
+skills: { perception: 6 }
+damageResistances:
+  - "lightning"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire"
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "stunned"
+senses: { darkvision: 120, tremorsense: 60, passivePerception: 16 }
+languages: ["—"]
+cr: 15
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Cauldrune fails a saving throw, it can choose to succeed instead."
+  - name: "Siege Monster"
+    text: "The Cauldrune deals double damage to objects and structures."
+  - name: "Seam-Fed"
+    text: "The Cauldrune is socketed into the torn Yolus fire-seam and runs on its bleed. When reduced to 0 hit points it collapses inert, a cooling mass of slag, rather than being destroyed. So long as the seam stays open, the breach refills its frame over the following 1d10 days, after which it stands again on the same spot at full hit points. Only closing or severing the seam ends the Cauldrune for good."
+actions:
+  - name: "Multiattack"
+    text: "The Cauldrune makes two Ruin-Iron Fist attacks."
+  - name: "Ruin-Iron Fist"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 15 ft., one target. *Hit:* 30 (4d10 + 8) bludgeoning damage plus 7 (2d6) fire damage."
+  - name: "Leyline Discharge (Recharge 5–6)"
+    text: "The Cauldrune vents the fire-plane surge it cannot hold in a 60-foot line that is 10 feet wide. Each creature in that line must make a DC 20 Dexterity saving throw, taking 63 (18d6) fire damage on a failed save, or half as much on a success."
+  - name: "Sundering Stamp"
+    text: "The Cauldrune brings a foot down. Each creature within 10 feet of it must make a DC 20 Dexterity saving throw or take 22 (4d10) bludgeoning damage and be knocked prone."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Cauldrune makes a Wisdom (Perception) check."
+  - name: "Fist"
+    text: "The Cauldrune makes one Ruin-Iron Fist attack."
+  - name: "Surge Step (Costs 2 Actions)"
+    text: "The Cauldrune moves up to its speed. Each creature it moves within 5 feet of must succeed on a DC 20 Dexterity saving throw or take 11 (2d10) fire damage from the heat boiling off its frame."
+lairIntro: "On initiative count 20 (losing initiative ties), the Cauldrune draws on the seam beneath it to take a lair action; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Geyser Burst"
+    text: "A fire-geyser erupts from a point on the ground the Cauldrune can sense within 60 feet. Each creature within 10 feet of that point must make a DC 15 Dexterity saving throw, taking 17 (5d6) fire damage on a failed save, or half as much on a success."
+  - name: "Molten Ground"
+    text: "The stone in a 20-foot-radius area within 60 feet softens and runs. The area becomes difficult terrain until the Cauldrune's next turn, and a creature that starts its turn there takes 7 (2d6) fire damage."
+  - name: "Draw the Bleed"
+    text: "The Cauldrune pulls hard on the seam and regains 20 hit points as fire-plane power floods its frame."
+regionalEffects:
+  - name: "Scorched Approaches"
+    text: "Within 1 mile of the Cauldrune's circuit the ground is cracked and ash-choked, water sources steam and foul, and open flame burns hot and hard to extinguish."
+  - name: "Restless Iron"
+    text: "Dead ironwork and old slag within 1 mile twitch and creep toward the seam, and small fires kindle in dry brush without a source. Should the Yolus seam ever be closed and the Cauldrune ended with it, these effects fade over the course of 1d10 days."

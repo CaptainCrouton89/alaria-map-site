@@ -1,0 +1,45 @@
+id: flarestoke-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Flarestoke"
+subtitle: "Medium elemental, unaligned"
+defense:
+  ac: 13
+  acSource: "unarmored"
+  hp: 45
+  hitDice: "7d8 + 14"
+  speed: { fly: 30, hover: true }
+abilities: { str: 10, dex: 16, con: 14, int: 6, wis: 10, cha: 8 }
+saves: { dex: 5 }
+damageVulnerabilities:
+  - "cold"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire, poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["Ignan"]
+cr: 3
+traits:
+  - name: "Spent Fire"
+    text: "The Flarestoke is a banked pocket of old forge-heat with no fuel of its own. It sheds bright light in a 15-foot radius and dim light for another 15 feet, and it cannot enter water without dousing: it takes 11 (2d10) cold damage at the start of each turn it begins in a body of water, and a creature can douse it for that same damage by emptying a large vessel of water over it."
+  - name: "Heat Mirage"
+    text: "The air around the Flarestoke buckles with rising heat. A creature relying on sight has disadvantage on ranged attack rolls against it from more than 30 feet away."
+actions:
+  - name: "Multiattack"
+    text: "The Flarestoke makes two Ember Lash attacks."
+  - name: "Ember Lash"
+    text: "*Ranged Spell Attack:* +5 to hit, range 60 ft., one target. *Hit:* 10 (2d6 + 3) fire damage."
+  - name: "Searing Touch"
+    text: "*Melee Spell Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) fire damage, and unattended flammable objects the target carries ignite."
+  - name: "Flare (Recharge 5–6)"
+    text: "The Flarestoke flares outward at a point it can see within 60 feet. Each creature within 10 feet of that point must make a DC 13 Dexterity saving throw, taking 17 (5d6) fire damage on a failed save, or half as much on a success."

@@ -1,0 +1,33 @@
+id: scrapclout-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Scrapclout"
+subtitle: "Medium monstrosity, unaligned"
+defense:
+  ac: 15
+  acSource: "salvaged plate"
+  hp: 72
+  hitDice: "11d8 + 22"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 16, dex: 13, con: 15, int: 5, wis: 12, cha: 6 }
+saves: { con: 4 }
+skills: { perception: 3, athletics: 5 }
+damageResistances:
+  - "acid"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 4
+traits:
+  - name: "Pack Tactics"
+    text: "The Scrapclout has advantage on an attack roll against a creature if at least one of the Scrapclout's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Metal Sense"
+    text: "The Scrapclout can pinpoint the location of unattended metal and inert constructs within 60 feet, and it knows the general direction of larger masses of dead automation farther off. It feeds on dead metal and will break off a fight to strip a downed construct."
+  - name: "Corrode"
+    text: "When the Scrapclout hits a construct or an unattended metal object with a bite, the bite deals an extra 9 (2d8) acid damage as it digests the metal."
+actions:
+  - name: "Multiattack"
+    text: "The Scrapclout makes one Bite attack and one Rake attack."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (1d10 + 3) piercing damage plus 4 (1d8) acid damage. If the target is a Medium or smaller creature, it is grappled (escape DC 13). The Scrapclout has two such grapples; while grappling it can still bite a different target."
+  - name: "Rake"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) slashing damage."

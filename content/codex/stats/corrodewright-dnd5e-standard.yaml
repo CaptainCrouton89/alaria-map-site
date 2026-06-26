@@ -1,0 +1,39 @@
+id: corrodewright-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Corrodewright"
+subtitle: "Large aberration, unaligned"
+defense:
+  ac: 16
+  acSource: "fused slag plating"
+  hp: 142
+  hitDice: "15d10 + 60"
+  speed: { walk: 30 }
+abilities: { str: 18, dex: 10, con: 18, int: 7, wis: 13, cha: 10 }
+saves: { str: 7, con: 7 }
+skills: { perception: 4 }
+damageResistances:
+  - "fire"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "acid, poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 8
+traits:
+  - name: "Drawn to Metal"
+    text: "The broken working at the Corrodewright's core steers it toward the largest mass of worked metal it can sense within 1 mile. Left to itself it moves toward that metal and ruins it; a larger mass of metal placed elsewhere will pull it off any other course."
+  - name: "Corrode Metal"
+    text: "Any nonmagical weapon made of metal takes a permanent and cumulative −1 penalty to damage rolls each time it hits the Corrodewright. If its penalty reaches −5, the weapon is destroyed. Nonmagical metal ammunition that hits is destroyed after dealing damage. A creature wearing nonmagical metal armor that ends its turn within 5 feet of the Corrodewright takes a permanent and cumulative −1 penalty to the AC its armor offers; at −5 the armor is destroyed."
+actions:
+  - name: "Multiattack"
+    text: "The Corrodewright makes two Slag-Fist attacks."
+  - name: "Slag-Fist"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage plus 3 (1d6) acid damage."
+  - name: "Warp Ground (Recharge 5–6)"
+    text: "The Corrodewright pulls warped iron up out of the ground in a 20-foot square it can see within 30 feet. That area becomes difficult terrain until cleared. Each creature in the area must succeed on a DC 15 Dexterity saving throw or be restrained by grasping iron. A restrained creature can use its action to make a DC 15 Strength check, freeing itself on a success."

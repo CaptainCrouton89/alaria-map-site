@@ -1,0 +1,75 @@
+id: brannvald-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Brannvald"
+subtitle: "Huge elemental, unaligned"
+defense:
+  ac: 17
+  acSource: "whirling cinder-form"
+  hp: 250
+  hitDice: "20d12 + 120"
+  speed: { walk: 40, fly: 40, hover: true }
+abilities: { str: 22, dex: 18, con: 22, int: 12, wis: 16, cha: 18 }
+saves: { dex: 9, con: 11, wis: 8 }
+skills: { perception: 8 }
+damageVulnerabilities:
+  - "cold"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "fire, poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { darkvision: 120, passivePerception: 18 }
+languages: ["understands Primordial but rarely speaks"]
+cr: 15
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Brannvald fails a saving throw, it can choose to succeed instead."
+  - name: "Fire Form"
+    text: "The Brannvald can move through a space as narrow as 1 foot wide without squeezing. A creature that touches the Brannvald or hits it with a melee attack while within 5 feet of it takes 10 (3d6) fire damage. The Brannvald can enter a hostile creature's space and stop there. The first time it enters a creature's space on a turn, that creature takes 10 (3d6) fire damage and catches fire, taking 5 (1d10) fire damage at the start of each of its turns until a creature uses an action to douse the flames. Any nonmagical flammable object the Brannvald touches ignites."
+  - name: "Conflagration Aura"
+    text: "Any creature that starts its turn within 10 feet of the Brannvald takes 10 (3d6) fire damage. The area within 30 feet of the Brannvald is lightly obscured by drifting cinders and ash."
+  - name: "Leyline-Fed"
+    text: "While the Brannvald is on or near a strong fire leyline, it regains 15 hit points at the start of each of its turns; reduced to 0 hit points there, it collapses to a bed of cinders and reforms over 1 hour unless that ground is doused with water or chilled below freezing. Far from any fire leyline it loses this trait and weakens, and prolonged immersion or heavy cold can end it outright (see the lore body)."
+actions:
+  - name: "Multiattack"
+    text: "The Brannvald makes two Cinder-Slam attacks, or one Cinder-Slam and uses Ember Gale if it is available."
+  - name: "Cinder-Slam"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 6) bludgeoning damage plus 10 (3d6) fire damage."
+  - name: "Ember Gale (Recharge 5–6)"
+    text: "The Brannvald looses a gale of white forge-fire and cinders in a 60-foot cone. Each creature in that area must make a DC 19 Dexterity saving throw, taking 49 (14d6) fire damage on a failed save, or half as much on a success. Unattended flammable objects in the area ignite."
+  - name: "Loose the Cinders"
+    text: "The Brannvald sheds a gout of live motes that settle into 1d4 Cinderlings in unoccupied spaces within 30 feet. They act on the Brannvald's initiative and obey its will, drifting where it directs them. The Brannvald can have no more than eight Cinderlings under its control at once."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The Brannvald makes a Wisdom (Perception) check."
+  - name: "Cinder-Slam"
+    text: "The Brannvald makes one Cinder-Slam attack."
+  - name: "Surge (Costs 2 Actions)"
+    text: "The Brannvald moves up to its speed. This movement doesn't provoke opportunity attacks, and the first time it enters each creature's space during the move, that creature takes 10 (3d6) fire damage."
+  - name: "Scatter Cinders (Costs 2 Actions)"
+    text: "The Brannvald flings burning ash in a 20-foot radius around itself. Each creature in that area must succeed on a DC 19 Dexterity saving throw or take 14 (4d6) fire damage."
+lairIntro: "On initiative count 20 (losing initiative ties), the Brannvald takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Choking Ashfall"
+    text: "Ash falls thick across the lair. Until initiative count 20 on the next round, the area within 60 feet of the Brannvald is heavily obscured to creatures that breathe, and each such creature that starts its turn there must succeed on a DC 17 Constitution saving throw or be unable to take reactions until the start of its next turn, coughing on the ash."
+  - name: "Updraft"
+    text: "A column of superheated air erupts under one creature the Brannvald can see within 60 feet. That creature must succeed on a DC 17 Strength saving throw or be hurled 20 feet upward and take 10 (3d6) fire damage, falling and taking fall damage if it has no way to stay aloft."
+  - name: "Banked Ground Flares"
+    text: "Cinders banked in the ground across the lair flare to life. Each creature on the ground within 60 feet of the Brannvald must succeed on a DC 17 Dexterity saving throw or take 7 (2d6) fire damage as the floor lights beneath it."
+regionalEffects:
+  - name: "Ash-Choked Sky"
+    text: "The sky for 6 miles around the Brannvald's lair is dimmed to a sullen orange by hanging ash, reducing all daylight in the area to dim light and fouling the air; crops and unprotected vegetation downwind sicken within days."
+  - name: "Scorched Ring"
+    text: "The ground for 1 mile around the lair is dead, warm, and salted with cinder, becoming difficult terrain that supports no living growth and reignites any fire readily."
+  - name: "The Warm Wind"
+    text: "A dry, ash-laden wind blows outward from the lair for miles, carrying drifting Cinderlings and announcing the Brannvald's presence to anything downwind long before it is seen. Should the Brannvald be destroyed, these regional effects fade over the course of 1d10 days."

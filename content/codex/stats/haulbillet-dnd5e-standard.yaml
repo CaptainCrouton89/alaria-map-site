@@ -1,0 +1,43 @@
+id: haulbillet-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Haulbillet"
+subtitle: "Large construct, unaligned"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 68
+  hitDice: "8d10 + 24"
+  speed: { walk: 30 }
+abilities: { str: 18, dex: 8, con: 16, int: 4, wis: 10, cha: 5 }
+saves: { str: 6, con: 5 }
+skills: { athletics: 6 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison, psychic"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["understands the forge-cant of its makers but can't speak"]
+cr: 4
+traits:
+  - name: "Immutable Form"
+    text: "The Haulbillet is immune to any spell or effect that would alter its form."
+  - name: "Runs the Line"
+    text: "The Haulbillet hauls its load along one fixed route between casting-bed and store and will not deviate from it. It treats any creature or obstacle standing on the route as a blockage to be cleared, and it has advantage on attack rolls and ability checks made to move or break through anything occupying the route."
+actions:
+  - name: "Multiattack"
+    text: "The Haulbillet makes two Ingot-Slam attacks."
+  - name: "Ingot-Slam"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage. If the target is Large or smaller, it is pushed 5 feet along the Haulbillet's route."
+  - name: "Clear the Route (Recharge 5–6)"
+    text: "The Haulbillet drives forward up to its speed in a straight line along its route. It can move through the space of any creature Large or smaller. The first time it enters a creature's space this turn, that creature must make a DC 14 Dexterity saving throw, taking 14 (4d6) bludgeoning damage and being knocked prone on a failed save, or half as much damage and not knocked prone on a success."
+reactions:
+  - name: "Hold the Lane"
+    text: "When a creature within 5 feet moves out of the Haulbillet's reach across its route, the Haulbillet makes one Ingot-Slam attack against that creature."

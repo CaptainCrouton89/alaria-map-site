@@ -1,0 +1,48 @@
+id: forgecairn-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Forgecairn"
+subtitle: "Medium aberration (haunt), unaligned"
+defense:
+  ac: 15
+  acSource: "shifting heat"
+  hp: 135
+  hitDice: "18d8 + 54"
+  speed: { fly: 40, hover: true }
+abilities: { str: 6, dex: 18, con: 16, int: 12, wis: 16, cha: 17 }
+saves: { wis: 7, cha: 7 }
+skills: { perception: 7, stealth: 8 }
+damageResistances:
+  - "fire"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+senses: { darkvision: 60, passivePerception: 17 }
+languages: ["understands the forge-cant of the Vyko but can't speak"]
+cr: 9
+traits:
+  - name: "Incorporeal Movement"
+    text: "The Forgecairn can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+  - name: "Heat-Shimmer Veil"
+    text: "The Forgecairn is invisible while it has not taken an action, bonus action, or reaction since the end of its last turn — it reads as a faint bend of heat over its cairn. It can take the Hide action as a bonus action even while only lightly obscured by that shimmer, and it has advantage on Dexterity (Stealth) checks made within 30 feet of the rubble-heap it haunts."
+  - name: "Anchored to the Hearth"
+    text: "The Forgecairn is bound to a heat-holding heap of rubble. It can't move more than 120 feet from that anchor. If the heap is pulled apart and allowed to go cold, the Forgecairn has 1 minute to find another heat-source within range or it disperses into the astral lanes and is gone from the site."
+actions:
+  - name: "Multiattack"
+    text: "The Forgecairn makes two Searing Grasp attacks."
+  - name: "Searing Grasp"
+    text: "*Melee Spell Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 21 (4d8 + 3) fire damage."
+  - name: "Surge from the Shimmer"
+    text: "Immediately after taking the Hide action or while invisible from Heat-Shimmer Veil, the Forgecairn makes one Searing Grasp attack with advantage. On a hit, the target takes an extra 18 (4d8) fire damage."
+  - name: "Reenactment Flare (Recharge 5–6)"
+    text: "The Forgecairn lets its stopped work finish all at once, venting banked heat in a 20-foot radius. Each creature in that area must make a DC 15 Dexterity saving throw, taking 35 (10d6) fire damage on a failed save, or half as much on a success. Unattended flammable objects in the area ignite."
