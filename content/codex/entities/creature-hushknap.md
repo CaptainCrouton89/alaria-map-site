@@ -23,9 +23,6 @@ The seam makes the thing, and the thing makes the seam readable. The Hushknap is
 ### Why it stays here
 On the underside, gravity runs toward the rock and seams run along that pull. A Hushknap drifts that way, skittering until it finds a weak point where sound drops fastest. That is where seam-breath and seam-mouth things pass, so the small knot is common above deeper absences in the slab-underside near the Wastes. If Nullrasp can shape a path and Mutewelt can ambush one end, this is how a living party sees the lane before they are in it.
 
-### What it is not
-It is not the same as a skymote, because skymotes are sky-stone organisms that dissolve matter in fixed shelves, while a Hushknap is void-pressure and works on hearing, not anchor-rock. It is not a Void-walker, because it does not un-make things in one touch and does not pass as a near-invisible field. A hushknap cannot end a camp alone, and it cannot close itself the way a Void-walker can. It can only mark silence.
-
 ### What it does to people
 A Hushknap has two effects that turn travel into a choice. It makes your party over-hear itself, because the knot pulls local vibration and removes small sounds before they finish. Then, if a creature remains inside it, the creature can feel its own movement in odd lag and step too early, stepping toward the next opening. In that way it functions as a lure line: hunters of larger absences use it as weather, and prey think they moved by habit while they drifted toward a mouth.
 

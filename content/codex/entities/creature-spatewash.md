@@ -23,11 +23,9 @@ The spatewash is a sheet of caustic gray sludge, thin as it travels and gatherin
 
 It grows by splitting. A spatewash that has fed well through one flood will tear in half when struck hard, or simply when it has grown too broad for the channel, and each half rides on as a whole animal. This is how a single ooze becomes a basin's recurring plague. One arrives on a hundred-year spate, feeds, splits in the scour, and the halves wash down separate channels into separate valleys, so that the disaster that visited one floodplain this decade visits four the next, none of them the same one twice.
 
-### Not a flood, and not a drowning
+### Reading the scour
 
-The river-folk who lose a season's planting to one are slow to believe in it, because everything it does, a bad flood does too. A flood scours topsoil. A flood drowns stock and leaves the carcasses rotting. A flood poisons a field with salt or sour silt for a year. The spatewash hides inside all of that, and a community that has always read the high water as weather will read its work as weather, and bury the dead it took as drowning-dead, and plant again into ground that will not grow. The tell is the scour itself. A flood lays silt down; it builds the floodplain, which is why people farm it. A reach a spatewash crossed is stripped instead of layered, cut to the subsoil in a clean wet swath that follows no channel a surveyor would expect, and nothing planted in it comes up for a long time. The other tell is the livestock that died on the high ground, above the waterline, with the flesh gone off them and the bones left clean — reached, not drowned.
-
-It is no relation to the cold gel of the southern fens that hoards the voices of the people it has drowned. That thing is a resident; it stays in its leyline-fed pool and waits for the water to bring it victims, and it remembers them. The spatewash remembers nothing and keeps nothing. It is the opposite animal: a traveler that never stops, with no pool to return to and no interest in what it ate, only in the next reach of drowned ground the falling water will carry it to.
+A community that has always read the high water as weather will read the spatewash's work as weather, bury the dead it took as drowning-dead, and plant again into ground that will not grow. The tell is the scour itself: a reach a spatewash crossed is cut to the subsoil in a clean wet swath that follows no channel a surveyor would expect, and nothing planted in it comes up for a long time. The other tell is livestock found on the high ground, above the waterline, with the flesh gone off them and the bones left clean — reached by the ooze as the water passed.
 
 ### What the water keeps
 

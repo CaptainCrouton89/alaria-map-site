@@ -3,6 +3,7 @@ id: "creature-trolls"
 name: "Trolls"
 entityType: creature
 blurb: "Stupid, large, brown to green humanoids."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-trolls/banner.webp
 tags: ["monster"]
 sources:
   - "bestiary/Trolls.md"

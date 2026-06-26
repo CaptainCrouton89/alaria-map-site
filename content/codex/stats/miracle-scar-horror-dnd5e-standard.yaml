@@ -34,7 +34,7 @@ traits:
   - name: "Seamborn"
     text: "The miracle-scar horror is anchored to one active scar. While it is within 120 feet of that scar, it is difficult to dislodge: it has advantage on saving throws against forced movement and takes half damage from nonmagical bludgeoning attacks."
   - name: "Scar Read"
-    text: "As a bonus action, the horror marks one creature it can see within 60 feet that has touched blood residue this round. On its next turn, that creature has disadvantage on the first Wisdom saving throw it makes and suffers 10 extra movement penalty until it spends an action to end the marked state."
+    text: "As a bonus action, the horror marks one creature it can see within 60 feet that has touched blood residue this round. On its next turn, that creature has disadvantage on the first Wisdom saving throw it makes and its speed is reduced by 10 feet until it spends an action to end the marked state."
   - name: "Ritual Lure"
     text: "The horror can sense the next intended use of any prepared sacrifice route within 120 feet. It has advantage on Wisdom (Perception) checks to find and track living creatures in that route."
 actions:

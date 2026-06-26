@@ -3,6 +3,7 @@ id: "creature-elebria"
 name: "Elebria"
 entityType: creature
 blurb: "The Furnace-Dweller."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-elebria/banner.webp
 tags: ["dragon", "earth", "fire", "pindolin-islands", "lava"]
 sources:
   - "bestiary/dragons/Elebria.md"

@@ -23,9 +23,6 @@ The room is the machine. The Drossanvil reads floor pressure, not enemies, and a
 ### Why it is in the forges at all
 In every surviving ledger, the forges died fast and cold, and the Drossanvil died later. The difference is what gets remembered. The press does not need food. It is not looking for prey the way a hunter does. It is looking for the next body to lay under its headstock. Crew lore says it was designed to hold impossible alloys in shape and stamp them straight. It kept that function after everything else stopped.
 
-### What it is not
-A Drossanvil is not a sentry. It does not hold a door and does not need to hold one. It is not a sweeper either. A Clinkerswab clears a room and never cares about that room afterward; a Drossanvil clears a room and keeps the cleared line for its own work.
-
 ### Hooks
 
 *The crew that should not have gone in at all.*

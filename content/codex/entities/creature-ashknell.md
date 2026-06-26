@@ -23,9 +23,6 @@ Where a warm traveler, packhorse, or furnace-drift crosses a fissure margin, the
 ### Why it hurts from farther away than the blade
 A normal attack is not the end. When the Ashknell lunges, the air around it hammers itself inward and everything in the first ten feet must resist a pressure burst or be deafened and confused for a breath. A hit target can still stand, but not hear its own team in time to dodge the next pounce. This is the part players learn to fear after the second one because the second one is often the one that finishes the first.
 
-### Not a shadow-ram of nearby beasts
-It is not Underrake, the ceiling-clinging vibration hunter that follows the tremor and stays in the dark; the Ashknell uses heat-shadows and has no true upward-hunt shape. It is not the Wracklimb, which is a blind construct of wreckage that shambles by movement alone; the Ashknell is a wet-chimera of pressure and appetite, a low-noise stalker that punishes exposed heat.
-
 ### Hooks
 
 *Cold first. Keep moving.* A caravan on the edge of a riverbank is still in a hot conversation, shouting orders and arguing while the heat map behind them stays loud. The Ashknell follows the shout-line, not the faces, and a single burst near the center of the group puts one handler out by the ear. The group learns to move in silence and in pairs with one man cold-carrying the water skin and one man carrying the rest of them.

@@ -2,7 +2,7 @@
 id: "creature-the-hollowtide"
 name: "The Hollowtide"
 entityType: creature
-blurb: "The Hollowtide waits in silent seam pockets, then drags a Riftmangler-sized prey under its own dark and keeps the basin quiet."
+blurb: "The Hollowtide is a silent seam-pocket predator that turns a loud Riftmangler kill into a vanished route."
 tags: ["creature", "malstaris", "lurker", "predator"]
 weight: standard
 atmosphere: dangerous
@@ -15,23 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-The Hollowtide is a patient pressure change wearing a body. It slides along the dark seam, lets a Riftmangler feed too loudly, then folds into the basin one breath before the kill is returned. It does not chase. It waits for the chain to deliver.
+The Hollowtide is a patient pressure change wearing a body. It slides along the dark seam, lets a Riftmangler feed too loudly, then folds into the basin one breath before the kill is returned. Its hunt is stillness until the chain delivers.
 
 ### The ambush
-It favors the moment between two sounds: when a pack has broken apart, and before the survivor reaches hard rock. At that instant, its body slips through the seam as if the seam belongs to it, and the next heartbeat belongs to it. A creature it hits takes no bonus action and no turn-back, only a long pull toward the nearest rift-mouth.
+It favors the moment between two sounds: after a pack has broken apart and before the survivor reaches hard rock. At that instant, its body slips through the seam as if the seam belongs to it, and the next heartbeat belongs to it. A creature it hits takes no turn-back, only a long pull toward the nearest rift-mouth.
 
 ### What holds the basin
-Where The Hollowtide is active, people learn silence for practical reasons. It changes where the dead are found, where traps still hold, and where a mine crew can still move without stepping into a fresh crack. Local settlements do not leave broken shadow-thin bait outside these basins anymore.
+A settlement living near The Hollowtide learns to stop making bait out of panic. Blooded tools are washed before dusk in a basin where old hunters have gone quiet. Ignore that custom and the dead begin appearing in the wrong places, each one closer to the pocket that has been listening.
 
-### What it is not
-It is not a pitchumbra, which is a dark mass grown from glasslight and broken by bright glare. It is not the Effacer, whose shadow touch drains more than a body can carry. It is not a name-beast, and it cannot make the dead walk in a new order.
+Pitchumbra weighs the dark into a brute body and breaks under bright glare. The Hollowtide keeps its weight hidden until the seam opens for it. The Effacer empties the mind; this creature empties a route.
 
 ### Hooks
 *The missing seam.* Two wells in the same ridge now draw no shadow at dawn and drown every crossing at dusk. Every Frayfang trail stops at the same blind pocket, and only the Hollowtide reaches into that pocket without entering it.
 
-*The wrong rescue.* A Riftmangler survivor drags one person out of a cut and then dies in a radius with no body left in place. The party may rescue the person and still lose the third person because the Hollowtide already chose whom to drag next.
+*The wrong rescue.* A Riftmangler survivor drags one person out of a cut and then dies in a radius with no body left in place. The party may rescue the person and still lose the one the Hollowtide chose next.
 
-*The clean line.* A scholar asks for a way to map the next burst of predation, because no creature dies where this thing kills. The answer is to count the empty spaces where Frayfangs and Riftmanglers used to be; those spaces are the true line.
+*The clean line.* A mapper asks for a way to chart the next burst of predation, because no creature dies where this thing kills. The answer is to count the empty spaces where Frayfangs and Riftmanglers used to be; those spaces are the true line.
+
+### The pocket's mercy
+The Hollowtide keeps worse things out while it feeds. That is the bargain no village admits to making. Drive it away too cleanly and the basin opens again, first to Riftmanglers, then to whatever old hunt-memory the Ezzwrought follows.
 
 <!-- author-notes -->
 GM answers:
@@ -46,6 +48,11 @@ DEDUP / "WHAT IT IS NOT":
 - `creature-pitchumbra`: pitchumbra is a broad dark brute born from shattered glare and vulnerable to radiance. The Hollowtide is an ambush specialist keyed to Malstaris seam timing.
 - `creature-effacer`: the effacer drains memory and emotion through presence effects and can sweep multiple targets with shadow influence. The Hollowtide is a physical predator with no memory-drain theme.
 - `creature-the-attainder`: the attainder is a name-keeper construct in the Parliament economy. The Hollowtide has no court role and no name ledger.
+
+HOOK ANSWERS:
+- The missing seam: the wells changed because the Hollowtide folded the old crossing pocket under the ridge; the dawn shadow is being pulled into that fold, and dusk water is backing up from the same pressure change.
+- The wrong rescue: the Hollowtide chose the quietest rescuer, not the loudest survivor. It marks whoever carries the least torn rime on their boots, because that one can still open a fresh route.
+- The clean line: the line resolves by mapping absences rather than tracks. Empty Frayfang blooms form an arc toward the lair; if the mapper follows the arc past its last missing kill, they find the pocket before it opens.
 
 FOOD-WEB LINKS: this entry is explicit on where Riftmangler goes up to it and how The Ezzwrought feeds under its collapse.
 

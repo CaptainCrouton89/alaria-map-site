@@ -3,6 +3,7 @@ id: "creature-wracklimb"
 name: "the Wracklimb"
 entityType: creature
 blurb: "A blind brute self-assembled from Wastes debris and chimeric bone that shambles toward any movement it can feel through the ground."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-wracklimb/banner.webp
 tags: ["creature", "wastes", "construct"]
 weight: footnote
 atmosphere: dangerous

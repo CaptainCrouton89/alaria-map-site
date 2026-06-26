@@ -23,9 +23,6 @@ The creature is a blind, multi-limbed aberration with broad shoulders and long g
 ### Who it eats
 A creature with a single loud step is its first target; a line that runs together is its second. The underrake knows a caravan by the synchronized rhythm of boots and harness links and drags the rhythm apart. It does not hunt in open circles. It eats what is exposed and what is in motion, then leaves the wall clean and quiet. If the same route goes back after one encounter, the silence tells you the wall is still occupied.
 
-### What it is not
-It is not the Wracklimb. The Wracklimb is a pile that learns the map of movement through gravity and the same debris; the underrake is a hunter that uses that same map and is fast enough to turn blind motion into a pull. It is also not the Undermaul. The Undermaul is a titan remnant with megadungeon-scale power, massing whole routes from the deep corridors. The underrake does not carve terrain. It only borrows one ceiling and empties one line of life.
-
 ### A useful counter
 People who fear it stand still and are heard by everyone else as dead weight. People who fear it move in silence and lose; that kills the vibration net before it can be used for counter-tracking. If you are hunting an underrake, you need a separate pair of eyes, one anchored at ground truth and one anchored in motion discipline, so the thing has to choose between the real route and your false one.
 

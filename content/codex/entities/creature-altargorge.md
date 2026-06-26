@@ -21,6 +21,10 @@ It feeds on leavings as a ledger. Each mark it reads tells it whether a victim w
 
 The danger is its hunger for pattern. It can stay in the corridor for a week on the same altar ring and not move if no new flesh arrives. Once a fresh rite starts nearby, it follows the exact line of the blooddrain to the carcass, and all that follows are smaller predators and the people who learn to follow a body where no one still lives. Prayer passes beyond it. Only dead matter and still corridors call it.
 
+### What it is not
+
+The Tithewarden is a demon that herds the living toward the fire under demon-host authority. The altargorge has no rank and herds nothing; it cleans the remains and reads what the fire missed. The Goreflense strips the offering spray before the blood cools. The altargorge waits until the corridor is empty and the rite is finished. It cannot touch prayer and does not feed on anything that is still alive.
+
 ### What comes after
 A party that kills the first altargorge in a district will often find a second one in the adjacent dead lane within an hour. That second one has already learned where the next altar keeps its leftovers. This is a food-web lever and a social problem: if the rites keep moving and the waste keeps gathering, carrion grows faster than the guards can burn it.
 
@@ -39,8 +43,8 @@ DEDUP / "WHAT IT IS NOT". Distinct from `creature-tithewarden.md` and `creature-
 
 EDGE CHOICE. `cosmology/inhabits → region-zylogmus-eternus` because this is site-bound carrion ecology and not a current-facing worship network. `originatedIn` would under-express the layer for an underface resident; `inhabits` is canonical for corridor fauna.
 
-FOOD-WEB CROSSING. Eats leavings from ritual failures and the victims the sacrificialflense has pre-scored. Its scavenging cleans the zone but spreads pressure to bloodglut and ventbloat cycles by stripping the remains quickly, which keeps the skimmer population predictable. Inversely, removing altargorge bodies lets the whole residue chain keep feeding and compounds the next loss.
+FOOD-WEB CROSSING. Eats leavings from ritual failures and the victims the goreflense has pre-scored. Its scavenging cleans the zone but spreads pressure to bloodglut and ventbloat cycles by stripping the remains quickly, which keeps the skimmer population predictable. Inversely, removing altargorge bodies lets the whole residue chain keep feeding and compounds the next loss.
 
-BEAT / CURE. Resolution is operational: remove post-rite leavings promptly. This creature is a cleanly killable lurker; no corpse-seed/resurrect mechanics, no residue section.
+RESOLUTION BEAT = NONE. The live lever is investigation: follow the altargorge's feeding trail to find what the rite actually left behind — a body that was not burned, a victim who was sold instead of sacrificed, a corridor that paid its grid-debt with the wrong blood. The creature is a cleanly killable lurker, but killing it destroys the reading it carried, and a party that tracks one instead of killing it learns the district's real ledger. This is an intelligence lever, distinct from the goreflense's cadence-change and the ventbloat's bait-and-relocate.
 
 NAME: `Altargorge` carries head `-gorge` and ties directly to the slot's assigned role.

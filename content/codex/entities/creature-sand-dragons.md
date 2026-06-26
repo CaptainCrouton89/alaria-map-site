@@ -3,6 +3,7 @@ id: "creature-sand-dragons"
 name: "Sand Dragons"
 entityType: creature
 blurb: "Sand dragons are not dragons, though they do have breath weapons like dragons, thus their names."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-sand-dragons/banner.webp
 tags: ["monster"]
 sources:
   - "bestiary/Sand Dragons.md"

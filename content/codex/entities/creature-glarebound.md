@@ -3,6 +3,7 @@ id: "creature-glarebound"
 name: "Glarebound"
 entityType: creature
 blurb: "Shadowless dead made by honest light: people who died fully exposed under a surging leyline and now let nothing near them stay hidden."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-glarebound/banner.webp
 tags: ["creature", "light", "bound-haunt", "leader", "threat"]
 weight: major
 atmosphere: cursed

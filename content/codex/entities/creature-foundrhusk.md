@@ -24,9 +24,6 @@ The Foundrhusk does not hunt the way a beast hunts. It commands. The old forge c
 
 Gravity is no constraint on it. The inversion that pins the underside's water to the ceiling and makes travelers cross by handhold means nothing to a frame this heavy and this certain — it treats wall, floor, and ceiling as the same firm ground, and arranges its court to do the same, so attacks come from every plane of a corridor at once.
 
-### What it is not
-It is not the Forgestoker, which still sorts salvage *crews* in the live forges by a frozen memory of one job — the Forgestoker organizes; the Foundrhusk rules and recasts. It is not Undermaul, the titan whose whole logic is collision and hull-breach hauled through the maze — the Foundrhusk holds a zone and builds inside it rather than smashing through. And it is not Draftframe, the route-running hauler that keeps a dead schedule across the open underside — Draftframe moves a convoy along a line; the Foundrhusk stays put and makes the line come to it.
-
 ### The cant that would dismiss it
 There is one mercy buried in its logic, and it is also the trap. The relief-cant the Foundrhusk uses to command its court is a true forge-protocol, and its closing phrase — the dismissal that once sent a finished crew home — would, if read aloud in its hearing, release the entire court at once: every recast frame would go still in the same breath. But the phrase survives only as relief-cant inscribed deep in the maze, on plates the Foundrhusk has rearranged the corridors to keep unreachable, and reading it requires reaching the core of a workshop that pours new guards faster than they fall. The lever exists. The maze is built to keep anyone from pulling it.
 

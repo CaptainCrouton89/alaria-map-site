@@ -30,9 +30,6 @@ A cairnmarch has one law and it is old. The land on its side of the march is kep
 
 Break a cairnmarch down and you have not killed it, because there is nothing in it to kill. The heap collapses, the stones go still, and over the next day or two they grind and shift and stack themselves back into a marker, drawn together around the bone the way iron filings draw to a lodestone. Smash it at noon and walk your goats through; by the next noon it will be standing in the path again. The keystone is the whole of the problem and the whole of the answer. To actually stop a cairnmarch, someone has to dig the splinter of titan-bone out of the rubble and carry it clean off the march — past the far end of the line the old folk drew — and titan-bone is heavy, and steel will not cut it smaller, and the stones come dragging after it the whole way as if the mountain itself were trying to take its marker back. Leave the bone anywhere along the line and the heap reassembles around it within the week. Carry it past the end and the line goes dead, and stays dead, and some valley's worth of forgotten boundary law goes quiet with it.
 
-### Not a golem, not a titan
-
-No one made a cairnmarch the way the gnomes make their walking iron, and no leyline knight stands inside it. It has no maker's art and no maker's commands, only an accident of resonance in a pile of stone someone stacked for an ordinary reason. And the chip that drives it is a splinter, not a sleeper — a cairnmarch is not a titan, not a buried cosmic thing waking up, only the faintest off-ringing of one in a fragment too small to be anything but stubborn. Treat it as a golem and you will look for a control word that was never spoken. Treat it as a titan and you will run from a thing that only ever wanted you back on your own side of a line.
 
 ### Hooks
 

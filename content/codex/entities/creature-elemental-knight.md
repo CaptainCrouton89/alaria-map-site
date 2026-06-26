@@ -3,6 +3,7 @@ id: "creature-elemental-knight"
 name: "Elemental Knight"
 entityType: creature
 blurb: "War-constructs in which a fragment of an elemental plane is bound inside a sealed suit of armor: deathless, hollow-willed, and long since maddened."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-elemental-knight/banner.webp
 tags: ["creature", "construct", "elemental", "cursed", "threat"]
 weight: standard
 atmosphere: cursed

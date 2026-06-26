@@ -3,6 +3,7 @@ id: "creature-gridfast"
 name: "the Gridfast"
 entityType: creature
 blurb: "A shadow-spirit fastened to one sacrificial brazier of Zylogmus, lurking in its shadow to strike the hands that light it."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-gridfast/banner.webp
 tags: ["creature", "zylogmus", "spirit", "lurker"]
 weight: standard
 atmosphere: cursed

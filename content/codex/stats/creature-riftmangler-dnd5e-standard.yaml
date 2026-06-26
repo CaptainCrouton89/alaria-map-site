@@ -21,7 +21,7 @@ traits:
   - name: "Shear Step"
     text: "After a successful bite, the riftmangler can move 15 feet without provoking opportunity attacks as long as it stays in a rifted corridor."
   - name: "Deep Draw"
-    text: "The riftmangler chooses one creature hit by a bite and drags it 10 feet into the nearest crack at the start of its next turn. The target can attempt one Dexterity saving throw to avoid the drag."
+    text: "The riftmangler chooses one creature hit by a bite and drags it 10 feet into the nearest crack at the start of its next turn. The target can attempt one DC 15 Dexterity saving throw to avoid the drag."
 actions:
   - name: "Multiattack"
     text: "The riftmangler makes two bite attacks."

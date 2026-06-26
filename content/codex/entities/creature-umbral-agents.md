@@ -3,6 +3,7 @@ id: "creature-umbral-agents"
 name: "Umbral Agents"
 entityType: creature
 blurb: "Shadow-beings native to Malstaris, never alive and never anyone's. The shadow-realm's enforcers, and the first things through a Shadowrift."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-umbral-agents/banner.webp
 tags: ["monster"]
 sources:
   - "bestiary/Umbral Agents.md"

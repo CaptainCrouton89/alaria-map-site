@@ -18,13 +18,11 @@ review:
 ---
 The Lithany is an instrument that learned to play itself. It stands in the broken heart of Elderran, a tower of hollowed worked stone and set bone the height of a guildhall, and it reproduces, through its own body, a fragment of the song Gaea sang when she made the world. The fragment is small. A few bars of the creation-echo, caught and held in stone the way the canon says the echo can be caught in the resonance of an instrument against wood or bone. But the song is real, and what it touches it moves: ground, water, stone, and the people who stand too long inside the sound of it.
 
-### What it is, and what it is not
+### Where the song comes from
 
 Gaea's creation-song was Kethic, her own emotion structured through leyline and Elemental Plane and poured into twelve million years of making. It diffused, leaving a residue, a faint harmonic still resonating in the living things she made. A bard catches a thread of that residue by ear and reproduces it imperfectly, for a moment, with a throat and an instrument. The Lithany is what happens when the instrument is the size of a building, made of the right materials, standing where the residue runs strong, and never stops.
 
-It is not a Heartwode, and the difference is the whole of its danger. A Heartwode is a living root-mind that rules acres of forest floor by thirst and by deadfall, awake and judging and grown of its own wood. The Lithany judges nothing. It is dead stone and dead bone, a made thing with no appetite and no opinion of you, and it works the old earth-song the way a struck bell works the air, without choosing to. The Heartwode decides who passes. The Lithany cannot decide anything. It simply sings, and the ground answers, and you happen to be standing on the ground.
-
-It tells no lies either, and that sets it against the soured-Faesong horrors a traveler might confuse it with. The Soothfell of Iylovia lays a false certainty over a wood and lets the lie do the walking. The Lithany lays nothing false. When it fixes a person in place it is not deceiving them into stillness. It is reaching the part of them that still remembers being sung into being, and that part answers the way iron filings answer a lodestone, with no belief involved at all. Everything it does is physical. Real stone heaves. Real graves turn. Real legs refuse to carry their owner away from the sound.
+Nothing it does is a lie or a choice. It is dead stone and dead bone, a made thing with no appetite and no opinion of you, and it works the old earth-song the way a struck bell works the air, without choosing to. When it fixes a person in place it is not deceiving them into stillness; it is reaching the part of them that still remembers being sung into being, and that part answers the way iron filings answer a lodestone, with no belief involved at all. Everything it does is physical. Real stone heaves. Real graves turn. Real legs refuse to carry their owner away from the sound.
 
 ### The song and the ground
 

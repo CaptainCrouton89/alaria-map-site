@@ -8,7 +8,7 @@ defense:
   acSource: "fungal membrane"
   hp: 40
   hitDice: "9d8"
-  speed: { walk: 0, fly: 20 }
+  speed: { walk: 0 }
 abilities: { str: 8, dex: 14, con: 10, int: 6, wis: 13, cha: 7 }
 saves: { wis: 3 }
 skills: { perception: 3 }
@@ -31,4 +31,3 @@ actions:
     text: "Each creature the spore-fester can see within 30 feet must make a DC 13 Wisdom saving throw. On a failed save, the creature is charmed by the spore-fester for up to 1 minute. While charmed this way, the creature is incapacitated and unaware of its surroundings. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the spore-fester's Infecting Spore Burst for the next 24 hours."
   - name: "Spore Filament"
     text: "*Melee Weapon Attack:* +4 to hit, reach 10 ft., one target. *Hit:* 7 (2d6) poison damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned until the end of its next turn."
-reactions: []

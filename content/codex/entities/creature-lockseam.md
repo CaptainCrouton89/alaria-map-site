@@ -25,10 +25,6 @@ A lockseam runs on nothing. It is the rare construct that holds no fragment of a
 
 What a lockseam does, it does in one place. It holds a span of ground a few strides wide and cannot be drawn off it; chase a foe to the edge of its post and it stops, steps back, and resets, because the order was to hold here, and a pursuit is not a hold. Inside that span it is very hard to pass. It feels a body coming through the gap and brings its maul down across the line, driving the trespasser back a pace and shutting the way for as long as it stands. It wins by refusing to lose its piece of floor, and it was built thick enough and tireless enough to outlast most things that would rather force the crossing than go around.
 
-### Not a knight, not a patrol
-
-Two other constructs get confused with it, and the confusion can decide the fight. An elemental knight is a fragment of a living plane sealed in armour, and the element inside it has gone mad over the long centuries; it wanders, it rages, and the thing driving it is hostile in a way a lockseam never is. A shardwarden tramps a dead patrol across the glass-waste, covering a perimeter the structure it once guarded no longer marks. The lockseam neither rages nor roams. It is empty of any element, fixed to no route, set to one seam, and it stands there answering nothing at all until a body enters the gap, at which point it is awake, exact, and without mercy.
-
 ### Getting past one
 
 The good news is the bad news: a lockseam will not follow. A held way can often be left held, if there is another way around, and in the broken-open deep there usually is. The trouble is that the builders put their guardians at the seams that mattered most, the choke-points a whole quarter of the cave hangs on, so the door a lockseam keeps is frequently the one a party most needs. The Underfold cannot drive its herded beasts through a held seam and routes its husbandry clear of them. Cave-crews making for the lower galleries learn which thresholds still stand sentinel, and either take the long way or come carrying more than it takes to break a thing that was built not to break.

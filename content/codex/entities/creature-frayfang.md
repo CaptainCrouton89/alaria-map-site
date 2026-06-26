@@ -2,7 +2,7 @@
 id: "creature-frayfang"
 name: "Frayfang"
 entityType: creature
-blurb: "Frayfangs are fast Malstaris pack hunters that follow riftglean trails and tear the seam open for one kill."
+blurb: "Frayfangs are seam-tearing Malstaris hunters that wait beside riftglean blooms and rip one fresh crack wide enough for prey."
 tags: ["creature", "malstaris", "predator", "pack", "skirmisher"]
 weight: standard
 atmosphere: dangerous
@@ -15,38 +15,43 @@ review:
   aiWritten: false
   action: keep
 ---
-A Frayfang is a narrow-muscled hunter with a long jaw and a hunger for movement itself. It keeps itself in sightline only for a breath, then drops into the next seam and comes out of the dark where the prey expects nothing. They form around a riftglean bloom and test it in three directions, one to break, one to pull, one to vanish.
+A Frayfang is a narrow-muscled seam-tearer that waits beside riftglean blooms until the grazer's feeding makes a crack soft enough to open. Blind-Fang packs map corridors through tremor-lines; Frayfangs worry a weak rime line until it tears, then shove the body across the lip before the seam seals cold again.
 
-### What it hunts
-The Frayfang's body is built for speed, and its pack is built for force. A trio can strip the seam around a live riftglean in moments and leave no body in one place; they never stand still long enough for a countercharge.
+### The riftglean bloom
+Frayfangs ignore old darkness. They need fresh rime, because the riftglean's black paste leaves a tacky edge a hunter can hook with its jaw and shoulder. A pair will shadow a riftglean bloom for hours, worrying the same seam by scent and touch until the bloom's edge loosens.
 
-### What it is not
-Frayfangs are not gloamharrow packs, even when the two move through the same black light. Gloamharrow packs use tracked scent markers from distant markers and then arrive as a pack of equal size and discipline. A Frayfang pack breaks a single seam, makes one narrow kill, and leaves before the basin settles.
+That makes the pack strange in play. The Frayfangs are easiest to find before they attack, when they have fixed on a bloom and refuse cleaner prey. The live encounter lever is the first tear: hang a false rime smear on empty stone, or flood the bloom edge with clean water before the jaws hook it.
 
-### Why Lethring's patience matters
-These hunters do not feed for a single meal. They move in the same rhythm as the one who waits in a long hunt, and that pattern is their true edge; they are strongest when the quarry tries to outrun the first attack and gets pulled into a second.
+### What follows it
+A Frayfang kill feeds the next chain. The blood and loose rime it leaves behind draw Riftmanglers to the crack, and a pack that tears too many blooms in one basin leaves a pattern large enough for the Hollowtide to learn. Gloamharrows follow marks across distance. Frayfangs make their own mark by damaging the place where the food web begins.
 
 ### Hooks
-*The seam that kept moving.* A border caravan marks a fissure as safe each day because it has no deep cracks, then loses three people over one night after a Frayfang watch begins. The party must map where the riftglean bloom started, not where the hunters are standing now.
+*The seam that kept moving.* A border caravan marks a fissure as safe each day because it has no deep cracks, then loses several people over one night after a Frayfang watch begins. The party must map where the riftglean bloom started, not where the hunters are standing now.
 
-*The wrong lure.* A temple guard gives the wrong blood-oil and wakes a Frayfang brood from three different seams that do not share scent. One of the three is real; the other two are fake draws, and only one baited route lets a living body live long enough to escape.
+*The wrong lure.* A temple guard gives the wrong blood-oil and wakes a Frayfang brood from two seams that do not share scent. One trail is a living bloom. The other is a dead smear laid to spend the party's first countermeasure in the wrong place.
 
-*The sealed passage.* A local mine crew insists on passing through an old seam at dusk to keep the Frayfangs hunting a dead path. The route works, but one of the hunters returns with a Riftmangler-shaped wound from a bigger mouth deeper in, and the crew wants a cure for the pattern now feeding there.
+*The sealed passage.* A local mine crew insists on passing through an old seam at dusk to keep the Frayfangs hunting a dead path. The route works until one hunter returns with a Riftmangler-shaped wound from a larger mouth deeper in, and the crew wants the pattern broken before that mouth learns the passage.
 
 <!-- author-notes -->
 GM answers:
 
-WHAT IT IS — Frayfang is a CR 2 skirmisher pack hunter unique to Malstaris seams. It exists to make riftglean swarms one-time prey and pass survivors toward higher predators.
+WHAT IT IS — Frayfang is a CR 2 skirmisher pack hunter unique to Malstaris seams. Rework answer: it is now about riftglean-bloom fixation and seam tearing, not synchronized pack geometry. Blind-Fang owns tremor-line corridor pressure; Frayfang owns bloom damage and one crack opened for a kill.
 
 CANON PROOF — `plane-malstaris` as primary habitat plus `daemon-lethring` as an affinity daemon through `culture/worships` is consistent with the deference gate: worship is allowed, parent-child daemon lineage is not used.
 
 EDGE DECISIONS — one outward edge: `culture/worships -> daemon-lethring`, because the pack ritual behavior and timed hunt pattern is the reliable signature for this chain.
 
 DEDUP / "WHAT IT IS NOT":
-- `creature-gloamharrow`: gloamharrow is a CR9 pack ambush that rides wanspit marks and fights in open pursuit. Frayfang hunts with seam knowledge, no wanspit dependency, no mark trail.
+- `creature-blind-fang`: Blind-Fang is a Nykthos corridor pack that reads tremor pressure and closes exits through synchronized line geometry. Frayfang is a Malstaris seam-tearer fixed on riftglean blooms; its encounter lever is bloom denial or false-tear bait, not corridor control.
+- `creature-gloamharrow`: Gloamharrow is a CR9 pack ambush that rides wanspit marks and fights in open pursuit. Frayfang hunts with fresh seam damage, no wanspit dependency, no mark trail.
 - `creature-wanspit`: a wanspit is a parasite that marks and attracts. Frayfang is directly predatory and does not require a marker host.
 - `creature-murkling`: the murkling is a blind little pack fighter. Frayfang packs are not cloud-form swarms and can carry a kill out of a crack.
 
-FOOD-WEB LINKS (required for cross-links): Riftglean is explicit prey; Riftmangler is the next stop in the chain as Frayfang's regular kill target when they overfeed.
+HOOK ANSWERS:
+- The seam that kept moving: the fissure is safe at inspection because the riftglean bloom is migrating along the underside lip; the correct map is the bloom's feeding edge, not the visible crack.
+- The wrong lure: the living bloom is the colder trail that beads black paste at its lower edge. The dead smear is bait rubbed with blood-oil by the guard's rival, meant to waste water and light before the real brood attacks.
+- The sealed passage: the cure is to scrape the dead-path rime clean, pack the old seam with saltstone, and bait the Riftmangler away with a false Frayfang kill. Killing only the visible Frayfangs leaves the larger mouth following the same torn-bloom pattern.
+
+FOOD-WEB LINKS: Riftglean is explicit prey-context; Riftmangler is drawn by Frayfang blood/rime damage; Hollowtide learns the basin-scale pattern after over-tearing.
 
 RESOLUTION BEAT — none. The closure is ecological: leave the Frayfang hunt alone and the chain remains balanced; push it off a seam and it pushes people into the Riftmangler's range.

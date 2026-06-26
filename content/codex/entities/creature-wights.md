@@ -3,6 +3,7 @@ id: "creature-wights"
 name: "Wights"
 entityType: creature
 blurb: "Corpse-undead that keep a dead person's cunning and spite without their mind, the held shadow having caught more than a skeleton's did."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-wights/banner.webp
 tags: ["monster"]
 relations:
   - { rel: cosmology, kind: inhabits, target: "plane-material-plane" }

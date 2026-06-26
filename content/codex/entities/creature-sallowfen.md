@@ -24,11 +24,7 @@ A Sallowfen's danger is the country it kills behind it. Within a thousand feet o
 
 People bargain. That is the strange grammar of a Sallowfen, and the reason the Elder Wilds tribes treat it as a creature to be negotiated with rather than fought. It is not hunting. It has no appetite for flesh and no interest in killing anyone. It is simply holding water, and a Sallowfen that has taken enough will sometimes loose a measure of it back into a seep if the ground around it is broken and rich enough to be worth settling into, the way a beast accepts a salt-lick. The tribes have learned to lead it: to break and flood a patch of low ground on its path, give it somewhere better to sit, and steer it away from a village by offering it a wetter country a valley over. It works as often as it fails. When it fails, the village moves.
 
-### Not the grove that rations
-
-A traveler who knows the Elder Wilds will think first of the Heartwode, and the mistake is a fatal one. A Heartwode also owns the water under its reach and also withholds it, but a Heartwode is a rooted living grove that rules fixed acres, judges who passes, and rations water as one lever among many. The Sallowfen rules nothing and judges no one. It does not stay. It is a wandering body of elemental mud that takes all the water there is, leaves nothing dispensed and no road open, and moves on when the ground is wrung out. You cannot earn passage from it the way you can from a grove, because it is not keeping anything for you to be granted. It is just full, and walking, and the country it crosses goes to dust.
-
-The two do not share ground. A Heartwode grove and a Sallowfen cannot draw on the same water table at once, and where one is moving toward the other's acres the grove hardens its margins, dries its own outer reaches to deny the elemental anything to take, and pens travelers harder than it ever has. The river-folk read a suddenly cruel grove as a sign that a Sallowfen is somewhere upslope, and they are usually right.
+A Sallowfen and a Heartwode grove cannot draw on the same water table at once, and where the elemental moves toward a grove's acres the Heartwode hardens its margins, dries its own outer reaches to deny it anything to take, and pens travelers harder than it ever has. The river-folk read a suddenly cruel grove as a sign that a Sallowfen is somewhere upslope, and they are usually right.
 
 ### Breaking the hold
 

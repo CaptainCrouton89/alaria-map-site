@@ -3,6 +3,7 @@ id: "creature-ice-wyrms"
 name: "Ice Wyrms"
 entityType: creature
 blurb: "Massive serpentine creatures that swim through ice as easily as fish swim through water."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-ice-wyrms/banner.webp
 tags: ["creature", "beast", "pale-peaks", "cold", "threat"]
 sources:
   - "bestiary/Ice Wyrms.md"

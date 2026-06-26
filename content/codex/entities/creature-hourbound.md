@@ -3,6 +3,7 @@ id: "creature-hourbound"
 name: "Hourbound"
 entityType: creature
 blurb: "People whose living slipped its moment when Izzus fused into them: animate but not living, desynced from the clock everything else keeps."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-hourbound/banner.webp
 tags: ["creature", "time", "haunting"]
 weight: standard
 atmosphere: cursed

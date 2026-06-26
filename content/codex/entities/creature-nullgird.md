@@ -23,9 +23,6 @@ At this scale, loss does not begin in the body. A Nullgird does not need blood t
 ### Why it is a mind-shaped threat
 The thing is a true-name-spirit, not a ghost and not a dead remnant. That means killing the body does not give back the name. Nothing in it takes back anything you do not already know. A dead Nullgird leaves no body, no shard, no cache of names. It leaves the silence around a seam where names are still being spent, and those names do not return on command.
 
-### What it is not
-It is not `creature-lacuna`, which is a mobile predator at the named-strand edge. A lacuna eats one name with each full bite and can sometimes hand that name back if it dies before the victim crosses into unremembered death. Nullgird is older and wider than a single bite; it strips the room-scale naming field around a mouth. It is also not `creature-nullgrike`, because the Nullgrike carries canceled magic and breaks casters. Nullgird strips names, not castings.
-
 ### The seam and the region
 Nullgird is where the largest names sit and where words fail first. The regional effects are part of its working: absolute silence in a 300-foot radius, all written names in that zone smeared into illegible script at dusk, and any speaker dropping name-nouns while the seam has seen blood or argument for the last full hour. The local crews call that “the un-scribable half-mile,” and it stays in the world for the length of the creature's work, even if it moves on.
 

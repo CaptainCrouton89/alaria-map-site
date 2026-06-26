@@ -3,6 +3,7 @@ id: "creature-the-prime-engine"
 name: "The Prime Engine"
 entityType: creature
 blurb: "The Ederhi empire's prime mover: a bound Malstaris demon in a colossus of dark glass, one scratched stroke from loose. A monster, never a god."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-the-prime-engine/banner.webp
 atmosphere: cursed
 tags: ["demon", "malstaris", "ederhi", "bound"]
 relations:

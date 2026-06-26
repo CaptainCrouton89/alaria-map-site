@@ -26,15 +26,9 @@ It does not do the filing alone. Vellum makes its own clerks — small construct
 
 ### The register
 
-The register is not a memory. It is an instrument. To be enrolled is to be counted in a grid-square's accounting, and the labyrinth's whole brutal arithmetic of the death-grid is reconciled against Vellum's books — who is owed to a square, who has been spared, what a settlement's braziers have bought. When a town burns a body alive in a sacrificial brazier to spare its square the monthly death, the credit lands somewhere, and the somewhere is the register. Vellum does not choose who dies. The grid kills; Vellum only keeps the count true. But the count is the thing every magistrate, brazier-warden, and tithe-broker in that stretch of the maze has to bargain against, because a square's mercy is administered through its books, and Vellum holds the books.
+The register is not a memory. It is an instrument. A rite for the dead finds no clerk's ghost behind the desk; Vellum is a register with a will, and its records are the thing to take away. To be enrolled is to be counted in a grid-square's accounting, and the labyrinth's whole brutal arithmetic of the death-grid is reconciled against Vellum's books — who is owed to a square, who has been spared, what a settlement's braziers have bought. When a town burns a body alive in a sacrificial brazier to spare its square the monthly death, the credit lands somewhere, and the somewhere is the register. Vellum does not choose who dies. The grid kills; Vellum only keeps the count true. But the count is the thing every magistrate, brazier-warden, and tithe-broker in that stretch of the maze has to bargain against, because a square's mercy is administered through its books, and Vellum holds the books.
 
 That makes the register more than a hazard. It is a map of an entire population rendered down to true names and standing — the single most complete account of who a great many people actually are. Vellum guards it the way a thing guards its own organ, because the casing is wrapped around the register like flesh around an organ.
-
-### What it is not
-
-There is another administrator in this labyrinth and the two are easy to confuse, which is dangerous, because they are opposite verbs. The [[creature-drovenomen|Drovenomen]] files the living and *drives* them — a name in its census is a working leash, and the filed walk and strike at its hand like puppets. Vellum does no such thing. It enrolls; it does not steer. An entry in Vellum's register is an accounting, not a leash; the labyrinth acts on the entry, but Vellum never reaches down the line into a body. Nor is it the [[creature-graywrit|Graywrit]], which hoards the true names of the grid-dead alone and locks them away so none can be raised or mourned. Vellum counts the living beside the dead, and it is no jailer — it does not hold names out of reach, it holds them in force.
-
-And do not read a death-rite over it. There is no clerk's ghost steering Vellum from behind the desk; nothing in it answers a call to the dead, because it is not unquiet dead at all. It is a ledger the labyrinth handed a will, and you cannot lay a register to rest. You can only take its records away from it.
 
 ### What gathers around it
 

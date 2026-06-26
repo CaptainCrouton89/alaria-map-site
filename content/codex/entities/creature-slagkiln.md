@@ -15,17 +15,13 @@ review:
   aiWritten: false
   action: keep
 ---
-The Slagkiln is a drifting shell of black slag with fire under the skin and an old seam-map written through the cracks. It should not be in the forges at all, because the forges are cold and the seismics are old, yet the Fleimrut crack still pushes raw heat into the underside, and things made of seam-heat sometimes follow it through before the order to stop is ever made.
+The Slagkiln is a drifting shell of black slag with fire under the skin and an old seam-map written through the cracks. It should not be in the forges at all, because the forges are cold and the seismics are old, yet the Fleimrut crack still pushes raw heat into the underside, and things made of seam-heat sometimes follow it through before the order to stop is ever made. It is no dead thing and no fused body — only seam-fire taking shape in slag, and nothing died to make it.
 
 ### Why it bakes its way around the shelves
 The thing arrives as a smear of heat on a calm face and then pulls the room around it into a kiln. The first thing it does is harden what it brushes. Dross, rope, padding, and flesh all skin over in minutes under that heat, and movement slows when the shell seals around it and drags. A crew can still cross around it if they do not step in the wake, but Slagkiln does not chase. It only follows what is loose.
 
 ### The forges it hurts by touch
 Slagkiln is a short route for the old fire itself. The more Slagmotes feed on the forge-heaps nearby, the quicker a Slagkiln's shell gains new crust, and the colder that crust looks before it cracks open again. If a Clinkerswab keeps a floor clear, it sweeps the loose flakes the Slagkiln leaves behind. If the floor is not swept, the flakes stay and the Slagkiln feeds another dusk on itself.
-
-### Not the old fires, and not the old dead
-A Slagkiln is not a Cinderbound. The cinder-wrong are never fully alive because a strand was displaced by the World Fire, while the Slagkiln is never a body, only seam-fire taking shape in slag. A Cinderbound never truly grows a crusted shell for feeding at all; this thing grows for that.
-It is also not a Sunscour. Sunscour is a sandstorm-beast of the dunelands, broad and loud, while the Slagkiln is forge-core drift. Its hunger is immediate: heat into crust, crust into feed, feed into another turn of heat.
 
 ### Hooks
 

@@ -3,6 +3,7 @@ id: "creature-musterbellows"
 name: "Musterbellows"
 entityType: creature
 blurb: "A dead foreman's authority still running its forge-floor, mustering the loose furnace-spirits into worked lines and driving them at a quota met an age ago."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-musterbellows/banner.webp
 tags: ["creature", "bound-haunt", "astral", "fire", "leader"]
 weight: standard
 atmosphere: ancient

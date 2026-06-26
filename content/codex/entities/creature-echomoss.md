@@ -3,6 +3,7 @@ id: "creature-echomoss"
 name: "Echomoss"
 entityType: creature
 blurb: "A moss-spirit of the Forest of Avarice that reads the name you grieve from the resonance you carry and calls you off the trail in a loved one's voice."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-echomoss/banner.webp
 tags: ["creature", "plant", "forest", "gaeic", "controller"]
 weight: standard
 atmosphere: cursed

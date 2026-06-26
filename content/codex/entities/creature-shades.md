@@ -3,6 +3,7 @@ id: "creature-shades"
 name: "Shades"
 entityType: creature
 blurb: "A freed shadow in the Malstaric kingdoms of the dead: a husk of borrowed dark that holds the dead's secrets, not the person who died."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-shades/banner.webp
 tags: ["monster"]
 sources:
   - "bestiary/Shades.md"

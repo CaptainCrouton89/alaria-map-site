@@ -3,6 +3,7 @@ id: "creature-findra-the-glassy-eyed"
 name: "Findra, the Glassy Eyed"
 entityType: creature
 blurb: "A Force dragon who lost her eyes three centuries ago and replaced them with something better."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-findra-the-glassy-eyed/banner.webp
 tags: ["dragon", "force", "pindolin-islands", "leyline"]
 sources:
   - "bestiary/dragons/Findra, the Glassy Eyed.md"

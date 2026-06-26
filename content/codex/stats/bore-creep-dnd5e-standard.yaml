@@ -10,7 +10,6 @@ defense:
   hitDice: "2d4 + 2"
   speed: { walk: 20, burrow: 10 }
 abilities: { str: 8, dex: 14, con: 12, int: 1, wis: 10, cha: 3 }
-saves: {}
 skills: { perception: 2 }
 damageImmunities:
   - "bludgeoning, piercing, slashing"
@@ -29,4 +28,3 @@ traits:
 actions:
   - name: "Gnaw Swarm"
     text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one target in the swarm's space. *Hit:* 5 (2d4) piercing damage, or 2 (1d4) piercing damage if the swarm has half its hit points or fewer."
-reactions: []

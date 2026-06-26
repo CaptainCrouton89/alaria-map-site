@@ -26,9 +26,6 @@ The Mines are a ruin you can navigate by the engine, if you are careful, because
 
 What makes the Overburden terrible is obedience. It has a single order in it and no capacity to question one, no sense that its city died around it, no instinct of self-preservation to override the task. It does not chase. It does not defend itself past clearing whatever blocks the dig. Stand aside and let it work and it will walk past you to the face as though you were a roof-prop. But it cannot be bargained with, cannot be frightened off, and cannot be persuaded that there is nothing left worth extracting, because persuasion is not a channel it has. Every year it works, the crater is a stride wider, the unstable ground reaches a stride further toward the old surface roads, and the slow opening of the wound the Mines died of goes on entirely because the machine that made it has never been told to put down its tools.
 
-### Not one of the fused dead
-
-A traveler who knows the Implosion Mines knows the Heftbound, the dwarves the breach caught and fused with loose Dynus force, animate and heavy and stranded between life and death. The Overburden is not one of them and is not their kin. It never lived; there is no strand in it, tangled or otherwise, only forged plate and a tapped seam of force and an order. The Heftbound are what the disaster made of the people. The Overburden is what made the disaster — its first runaway press is what tore the seam that fused them — and the two share the crater without sharing anything else. The Heftbound move through the ruin grieving, in their wrongness, the city that died. The engine does not grieve. It works.
 
 ### Standing it down
 

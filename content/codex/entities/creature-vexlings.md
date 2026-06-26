@@ -3,6 +3,7 @@ id: "creature-vexlings"
 name: "Vexlings"
 entityType: creature
 blurb: "The apex predators of the Moon Wilds: spider-goblin things with a hypnotic gaze and corrosive silver blood that have lately begun moving as one army."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-vexlings/banner.webp
 aliases: ["the Vexlings"]
 tags: ["moon-wilds", "gorath", "shacklands", "predator", "hive"]
 ---

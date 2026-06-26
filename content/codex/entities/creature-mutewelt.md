@@ -23,9 +23,6 @@ A Mutewelt does not feed on blood. It feeds on contact with what is present. A t
 ### Rescue clock
 The removal is not instant. A void-shaper can pull a victim out before the final layer lands, and that is the creature's one practical mercy: this is a rescue-clock with rounds, not a permanent curse. At first impact, the victim is dazed and takes no more than 6 rounds of active drag. If they are hauled out beyond 30 feet of the node before the fifth strike lands, they can be rebuilt by memory and care and survive. If no one gets them out, the seam takes the whole shape. What leaves is an absence with no corpse to identify.
 
-### Why it is not elsewhere
-It is not `creature-lacuna`, because a lacuna eats the spirit-strand directly and makes an entire name disappear by taking it. A Mutewelt works through layered sensation and body-hold, and can be countered with speed as much as with void craft. It is not `creature-sallowdrift` either; sallowdrift drains feeling out of people over distance, while this one strips one target in a still place.
-
 ### Who it serves
 A Mutewelt is most dangerous when tied to a Hushknap seam-knot and one Nullrasp corridor. The knot gives the warning, the Nullrasp moves the crowd, and this point takes one, then another, in the same breath. It is why local salvage crews stop with one torch in one hand and three hands full of rope: in this cluster, rope can outwork blades.
 

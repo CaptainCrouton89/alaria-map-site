@@ -3,6 +3,7 @@ id: "creature-pain-walkers"
 name: "Pain Walkers"
 entityType: creature
 blurb: "Cause slow, deep pain in a radius around them, growing more intense as you get closer."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-pain-walkers/banner.webp
 tags: ["monster"]
 sources:
   - "bestiary/Pain Walkers.md"

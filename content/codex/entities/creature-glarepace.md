@@ -25,9 +25,9 @@ The Glarepace is made for distance. It carries almost no fat, sheds heat through
 
 This only works where the country itself can kill, and the Sandreach is that country. Its scour-flats throw a glare that blinds and a midday heat that drops a laboring animal in hours, and the Glarepace hunts the hottest part of the day on purpose, because that is when its prey founders fastest and its own endurance counts for most. Take the same pack to a temperate steppe and it would starve; nothing there collapses on schedule. It is endemic to the killing glare, and it eats the base of the wastes food web — the vermin-swarms, the strays and yearlings cut from the chimera herds, and above all the sick. A beast already thinning under a load of quills, or wasting under some rider on its back, is a beast that founders early, and a Glarepace pack will trail a failing animal for days, reading its stumble, waiting for the fall the parasite is already arranging.
 
-### Not the salt-flat harriers
+### The starving pack
 
-The wastes have faster killers, and the Glarepace is not one of them. The harriers of the salt-crust flats strike and wheel and strike again, opening a prey with quick passes until it bleeds out; they kill in a furious quarter-hour. The Glarepace does the opposite. It never strikes early and never trades wounds, and it would lose a straight fight to a healthy adult of its own size — which is exactly why it refuses to have one. It does not beat its prey. It outlives its prey's strength.
+The Glarepace never strikes early and never trades wounds, and it would lose a straight fight to a healthy adult of its own size — which is exactly why it refuses to have one. It does not beat its prey. It outlives its prey's strength.
 
 That refusal has an edge, though, and the caravan-guards of the Sandreach know it. A Glarepace pack that closes early — that rushes a standing, unfoundered animal instead of pacing it — is not a bolder pack. It is a starving one, driven off its method by a bad season, and a starving Glarepace pack will take risks a fed one never would, a cornered party among them.
 

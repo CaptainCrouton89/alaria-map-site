@@ -23,9 +23,6 @@ The thing that makes Emberwicks dangerous is not a kill intent. It carries a sea
 ### Who taught it this route
 Forgestoker still runs one of the old casting beds by the old logic, and Emberwicks keep answering to the same old rhythm. They drift toward those beds and gather under the same dead cores the Forgestoker still checks, then spend their loops trying to bring warmth back through cold coals that never rise again. A living crew that arrives while one is active can be taken as stock: the thing will lean toward the nearest dead hearth, brush a shoulder against the target, and keep the sparks to the floor instead of the sky. A salvage crew that makes noise or reaches for a tool in the wrong order gets ignored, and the room decides for them.
 
-### Not the old names
-An Emberwick is not a Slagmote. The slagmote is a quick grazer that eats old slag and flares only when cornered. Emberwick does not graze. It keeps a fire map of a hearth and moves to relight it, with no appetite for heaps.
-It is also not a Drossfilm. A Drossfilm is a dead crust that stays inert until touched; an Emberwick is active at a distance and seeks a hearth by design. One is a spill, one is a hand trying to start a process.
 
 ### Hooks
 

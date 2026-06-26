@@ -3,6 +3,7 @@ id: "creature-mothcensus"
 name: "Mothcensus"
 entityType: creature
 blurb: "Pale paper-vermin that breed wherever a tally is kept — count them and the number climbs, because the counting itself is what feeds them."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-mothcensus/banner.webp
 tags: ["creature", "zylogmus", "swarm", "vermin", "minion"]
 weight: footnote
 atmosphere: dangerous

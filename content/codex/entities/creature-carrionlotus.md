@@ -3,6 +3,7 @@ id: "creature-carrionlotus"
 name: "Carrionlotus"
 entityType: creature
 blurb: "A huge fen bloom that lures prey with a forged song-scent, holds the catch alive in its cup, then bursts its larder when it dies."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-carrionlotus/banner.webp
 tags: ["creature", "swamp", "plant", "predator", "brute"]
 weight: major
 atmosphere: cursed

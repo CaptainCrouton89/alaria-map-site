@@ -3,6 +3,7 @@ id: "creature-scaldwhirl"
 name: "the Scaldwhirl"
 entityType: creature
 blurb: "A Wastes dust-devil of radiant grit spun off the burning rivers, flinging scouring debris at range until the wind that made it dies."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-scaldwhirl/banner.webp
 tags: ["creature", "wastes", "elemental", "hazard"]
 weight: minor
 atmosphere: dangerous

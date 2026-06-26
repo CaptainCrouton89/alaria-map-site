@@ -22,7 +22,7 @@ GM answers (mysteries-must-have-answers):
 
 WHAT IT IS. Riftgleans are small Malstaric animals born from a seam-thin rift where shadow-rime has not yet fully entered its return path. They are the first living step in the chain, so they sit at CR0.5, footnote weight.
 
-CANON SAFETY. Plane edge is `plane-malstaris`; this does not add a new daemon mechanism and respects the two-strand model: riftgleans use Nydus-filtered residue while the spirit and soul roads are untouched. Canon does not claim shadow hunger is undead, and these remain animal bodies.
+CANON SAFETY. Plane edge is `plane-malstaris`; this does not add a new daemon mechanism and respects the three-strand death model. Riftgleans implicate only the shadow/Malstaris path through Nydus-filtered residue; the soul road to the Astral and the spirit/name road to Celestia are untouched. Canon does not claim shadow hunger is undead, and these remain animal bodies.
 
 CANON-EDGE DECISION. A single outward edge to `cosmology/inhabits -> plane-malstaris` (verified in `plane-malstaris.md`) keeps the fauna anchored to the chain's plane. Origin in a named canon place is not required because this is a seam-native type with no fixed locale.
 

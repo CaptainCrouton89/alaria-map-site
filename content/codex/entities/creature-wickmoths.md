@@ -3,6 +3,7 @@ id: "creature-wickmoths"
 name: "Wickmoths"
 entityType: creature
 blurb: "Blind heat-seeking cave moths of Nykthos that swarm the only warmth in the dark and smother it — even the torch no spell will relight."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-wickmoths/banner.webp
 tags: ["creature", "swarm", "vermin", "subterranean", "minion"]
 weight: footnote
 atmosphere: dangerous

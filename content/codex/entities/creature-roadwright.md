@@ -32,10 +32,6 @@ The roadwright moves on treads and a low ring of legs, slow and patient and almo
 
 Anything in that line is spoil. A roadwright does not register a person as different from a seam of soft shale — both are material between it and the next gallery, both go through the head. People who have lived near one learn its line the way they learn a cliff edge, because the danger is not that it comes for you. It is that you are standing where the road is going, and it has all the time in the world to get there.
 
-### Not a knight, not a wurm
-
-It would be easy to file the roadwright with the other deathless made things of the deep, and wrong. An elemental knight is a fragment of the Golus plane sealed in armor, hollow-willed and maddened, a being wearing a suit; the stone knight that carries Golus is a person of sorts, however ruined. The roadwright is a machine with nothing inside it but gears and a survey. It has no plane-fragment, no bound spirit, no madness to reason with. The mechwurm that the gnomes built and lost is its nearest cousin in the world, another made thing that outlived its duty, but the mechwurm runs on aether and roams as a predator; the roadwright runs on dwarven craft and a written line and has never once chosen a direction. Break its hull open and you find no heart. You find the plates with the road stamped on them.
-
 ### What stops it
 
 A roadwright can be wrecked like any siege engine, given enough force and enough people willing to stand in front of a thing built to grind through stone. It can also be turned, which is cheaper and stranger. The plates that hold the survey can be read by an earthshaper, and a survey can be re-cut: give the engine a new line and it will drive that one instead, indifferent, which has made the deciphering of a roadwright's plates a quietly valuable skill among those who work the Kharvorn deeps. A geomancer who cannot move stone but can feel exactly where a thing is straining can do something subtler — read the gear-train under load and set the surrounding rock to seize it at the joint, locking the engine mid-cut until the pressure is bled off. Neither is easy. Both beat standing in the road.

@@ -23,9 +23,6 @@ The Nullrasp does not break flesh first. It edits the room. In a cone ten feet w
 ### Why it is here
 The seam of the Wastes underside is not uniform. In some faults, the Void pressure drops in short pulses, and those pulses leave short blind corridors where sound cannot hold. Nullrasp is endemic to those stretches and always near a larger seam. That is why a Nullrasp can show up around one Hushknap and one Mutewelt while staying itself small enough to miss in a standard sweep.
 
-### Why it is not this
-It is not `creature-dimsink`, because Dimsink is a dark-fed ooze that works on traces, not on seam-light and seam-sound at once. It is also not a `creature-void-walker`, because the Walker is a native void body that un-makes by contact and does not carve hunting corridors for others. A Nullrasp is an aversion mechanic, not a wandering null.
-
 ### What it pushes you toward
 A Nullrasp is a controller by behavior. It pushes a herd of survivors and a pair of scouts into the same line. It drags the loud, the bright, and the careful the same distance and then lets the seam mouth do the harder work. In this cluster that usually means Mutewelt receives the meat. In the old word of the underside crews, the Nullrasp is the silence before the absence.
 

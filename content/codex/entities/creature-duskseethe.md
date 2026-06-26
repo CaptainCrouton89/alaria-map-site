@@ -3,6 +3,7 @@ id: "creature-duskseethe"
 name: "the Duskseethe"
 entityType: creature
 blurb: "A dusk-rising tide of carrion-vermin that boils out of the Al G'hesh dune crust and strips a downed body to clean bone within the hour."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-duskseethe/banner.webp
 tags: ["creature", "the-wastes", "swarm", "vermin"]
 weight: footnote
 atmosphere: dangerous

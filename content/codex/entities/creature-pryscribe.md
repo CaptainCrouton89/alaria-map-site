@@ -25,10 +25,6 @@ The wedge-head is the whole animal's purpose. A marginscroll's fortress is built
 
 The pryscribe is a sign before it is a threat. It tracks vermin the way a vulture tracks the dying, and its presence in a gallery means the swarms there have crossed some line. Corridors that pay attention have learned to read it: follow a hunting pryscribe and it will take you to the bloom it is working — or to the body no one reported, the carrion someone in the corridor wanted left unfound. The animal does not care which. It only knows the smell of too much small life and of fresh death, and it goes to both.
 
-### not the ceiling-hunter
-
-The pryscribe is not the gallowstride, though both run the same corridors and both are quick. The gallowstride hunts you. It works the undersides and the inverted reaches, pitches a climber off its purchase, and waits in the moment after you think you have escaped — its whole craft is the drop. The pryscribe has no interest in dropping anyone. It wants the small fauna and the carrion, it hunts the bloom and not the person, and it runs the floors and walls cracking shells rather than lurking on a ceiling for a falling kill. Opposite quarry, opposite method. A party that mistakes one for the other prepares for the wrong fight: brace against being torn loose, and the pryscribe simply darts in, opens someone, and is gone before the brace matters.
-
 ### Hooks
 
 *Read the runner.* A corridor has gone quiet and no one will say why. A pryscribe has been seen working its galleries for a tenday — which means the vermin are winning somewhere upstream, and the thing the party was hired to find may already be in the bloom the hunter is eating its way toward.

@@ -17,31 +17,40 @@ review:
   aiWritten: false
   action: keep
 ---
-### Debt architecture
-A bloodpact is a wound in the seam economy. When a blood-mark is made and never paid, the mark gathers, then the creature gathers back.
+### Debt source
+Bloodpact is a knot in the seam economy. It appears when an obligation is marked and abandoned, then makes that mark physically legible.
 
-A bloodpact keeps one visible debt-line on each marked body. It uses that mark to pull that body toward places where the bargain is already corrupt: choke points, dead watch changes, and the first vault gate behind the crossing. It feeds on the unresolved residue itself, then uses that residue as a map.
+When a blood-pact is broken, the creature traces a pressure line from the mark to the old crossing gate. Clean routes drop out of its map, and debt geometry becomes its only field.
 
-### Chain role
-Bloodpact begins the blood-debt chain. Seamleeches inherit its residue. Seamstalkers ride the rising marks it leaves behind. Debtpurges are called only after one or more marks stack into an unclean pattern. If they fail, Blooddebt rises, and the corridor becomes a tax law made of teeth.
+### Ecological function
+Seamleeches seed the line in burst pockets. Seamstalkers then turn those marks into movement traps for the next predators in the chain.
 
-### Why it exists here
-The creature appears only where Phlethageros pressure, Zylogmus pathing, and Malstaris waste all touch. It is tied to seam-corridors where unpaid contract marks gather.
+### Distinctive neighbors
+Bloodpact is the pact ignition that starts the mark and keeps witness pressure in motion. Blooddebt is the later stage: it only appears when containment stacks and marked flow overflows the corridor.
+Hushbloom chains feed from secret-shade pockets and shadow-thin bloom surfaces. Bloodpact tracks unresolved obligations in corridor faults and keeps the prey list moving until a crossing route becomes unstable.
+
+Tithe creatures move devotion through prayer streams. Bloodpact follows sealed blood obligations and leaves worship untouched.
+
+### Resolution edge
+A bloodpact knot resists brute-force erasure. A counter-witness slate can split the ledger at a contested ritual station, and the creature retreats into a nearby seam for a short interval when the active witness ring is disrupted. Sealing that ring and then reopening it on a clean mark is how crews keep the crossing open.
 
 ### Encounters
-One crossing city wakes the creature by missing two witness checks in the same corridor over one watch. A blood ledger then appears in a side gallery, and guards vanish when they try to cross the same tunnel twice without re-witnessing the debt.
+One crossing city wakes the creature by missing two witness checks in one watch. A blood ledger appears in a side gallery, and guards vanish on repeated passes through the same tunnel.
 
-A treaty-break between two houses can trigger a second bloodpact before dawn; the two knots compete. One knot stays near the old oath site. The other shifts toward the new claim. Only a clean payment and a reopened witness ring can keep them from becoming two independent prey chains.
+A treaty break between two houses can spawn a second bloodpact overnight. The two knots drift apart and one stays near the old gate while the other claims the new claim site.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS. creature-bloodpact is the CR8 pact-source for the requested blood-debt ecology. It is the lore seed, not a random corridor beast.
+WHAT IT IS. creature-bloodpact is the CR8 pact-source for the required blood-debt ecology. It is the lore seed for the chain and sets the first public mark.
 
 CANON SAFETY. It anchors to canonical anchors only: `plane-phlethageros` for setting, `region-zylogmus-eternus` for local geography, and `daemon-hrugobbi` for the maker edge required by the brief. No daemon inheritance mechanics beyond `origin/createdBy` are claimed.
 
-DEDUP CHECK. Not equivalent to hushbloom/wanspit/gloamharrow/mirkspeck/gravepall, which live on secret-shade ecology. Not equivalent to tithereave/tithewarden/falsethurible, which are prayer-current parasites.
+DEDUP CHECK. The creature is adjacent to blood-debt ecology, so the public comparison now includes the nearest neighbor: Bloodpact is the pact ignition and first tally; Blooddebt is the consequence giant and corridor-collapse stage. It is also contrasted with hushbloom/wanspit/gloamharrow/mirkspeck/gravepall by behavior and habitat. Hushbloom neighbors stay in secret-shade pockets with fungal spread. Bloodpact stays in corridor faults and tracks unpaid marks. It is also contrasted with tithereave/tithewarden/falsethurible by route:
+- hushbloom/wanspit/gloamharrow/mirkspeck/gravepall move through shadow systems
+- tithereave/tithewarden/falsethurible read devotion currents.
 
-ROLE/STAT. frontmatter role leader with `creature-bloodpact-dnd5e-standard` CR8.
+
+HEAD ACCOUNTING. Ledger delta consumed: -pact. ROLE/STAT. frontmatter role leader with `creature-bloodpact-dnd5e-standard` CR8.
 
 EDGE DECISION. Three outward canonical edges above are intentional and non-redundant: createdBy -> daemon-hrugobbi, cosmology/inhabits -> plane-phlethageros, culture/originatedIn -> region-zylogmus-eternus.

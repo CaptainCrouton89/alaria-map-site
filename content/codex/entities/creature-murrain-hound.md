@@ -3,6 +3,7 @@ id: "creature-murrain-hound"
 name: "Murrain-hound"
 entityType: creature
 blurb: "A plague-carrion scavenger bred by the dead daemon Ozravak's domain; where it gathers, a plague is coming or has already come."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-murrain-hound/banner.webp
 tags: ["creature", "beast", "plague", "scavenger", "threat"]
 weight: standard
 atmosphere: cursed

@@ -3,6 +3,7 @@ id: "creature-specters"
 name: "Specters"
 entityType: creature
 blurb: "A soul or shadow that necromancy stranded mid-transit in the overlay, left without the spirit that gave it will, and bound to serve its maker."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-specters/banner.webp
 tags: ["monster"]
 sources:
   - "bestiary/Specters.md"

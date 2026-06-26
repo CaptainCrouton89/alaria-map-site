@@ -3,6 +3,7 @@ id: "creature-barrowtusk"
 name: "the Barrowtusk"
 entityType: creature
 blurb: "A Huge blighted digger-grazer whose furrowing plow turns the deep Wastes to dust — and buries the radiation that would otherwise spread faster."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-barrowtusk/banner.webp
 tags: ["creature", "the-wastes", "megafauna", "keystone"]
 weight: standard
 atmosphere: dangerous

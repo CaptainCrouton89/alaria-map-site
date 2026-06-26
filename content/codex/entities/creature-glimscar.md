@@ -22,9 +22,9 @@ A glimscar is captured daylight that has grown a body around its hunger to keep 
 
 Aurigeum holds the captured sun in trust, and his miracles are slow and measured, light decanted and passed down a chain on schedule. A glimscar is what a fast miracle leaves. When an Aureum hall went desperate — a deep-creature breach, a chain failing with the dark already coming up the shafts — and a glass-tender prayed for more light than the vessels could hold, the patron sometimes answered past the safe measure. The over-granted light burst the distribution vault, fused the rock around it to a black glass scar, and ran out raw with no chain left to carry it and no tender left to name the mirrors. In that scar, in the standing pool of spilled and sworn-over light, the radiance draws up into a shape and a appetite. The Blood Mountains hold the most of them, in the failed Aureum country Chimea overran, where the old sun-works stand dark and a few of them died loud.
 
-### Not a sunscald
+### The light it keeps
 
-It would be easy to call a glimscar a sunscald and be wrong in a way that gets people killed. A sunscald is wild light, raw Kunus drawn up a live elemental seam into a shape that is nothing but glow — it throws no shadow, it cannot dim, it cannot hide, because it is the source and not a thing the source falls on. A glimscar is the opposite animal. It is made, not native: a thing a daemon's miracle produced out of decanted, oath-bound light, and that light is shut inside a shell of cooled black glass that it carries like a lantern with the slide closed. It casts an ordinary shadow. It can lie unlit in a crack in the scar and be missed entirely. It does not pour light out the way the sunscald cannot stop doing — it keeps the light in, the way the Nydor keep theirs, and parts with a measure only to flay you with it. One is light that hunts. The other is a hunter that has swallowed a light and means to keep it.
+A glimscar is made from decanted, oath-bound light shut inside a shell of cooled black glass that it carries like a lantern with the slide closed. It casts an ordinary shadow. It can lie unlit in a crack in the scar and be missed entirely. It keeps the light in, the way the Nydor keep theirs, and parts with a measure only to flay you with it. This is a hunter that has swallowed a light and means to keep it.
 
 ### How it fights
 

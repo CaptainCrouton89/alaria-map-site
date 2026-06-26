@@ -26,6 +26,6 @@ actions:
   - name: "Multiattack"
     text: "The bloodpact makes two Blood Lash attacks."
   - name: "Blood Lash"
-    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 13 (2d8 + 4) necrotic damage, and the target gains a debt mark for 1 hour. A marked creature cannot take a short rest until the mark is removed or it pays one point of hit point maximum per round as a forced ritual at the source of this creature's current line."
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 14 (2d8 + 5) necrotic damage, and the target gains a debt mark for 1 hour. A marked creature cannot take a short rest until the mark is removed or it pays one point of hit point maximum per round as a forced ritual at the source of this creature's current line."
   - name: "Debt Pulse"
-    text: "*Area Attack:* each creature marked by Bloodpact in a 20-foot radius must make a DC 16 Constitution saving throw, taking 21 (6d6) necrotic damage on a failure, or half as much damage on a success. A marked creature is also pushed 10 ft. toward the nearest corridor wall."
+    text: "*Area Attack:* each creature marked by Bloodpact in a 20-foot radius must make a DC 15 Constitution saving throw, taking 21 (6d6) necrotic damage on a failure, or half as much damage on a success. A marked creature is also pushed 10 ft. toward the nearest corridor wall."

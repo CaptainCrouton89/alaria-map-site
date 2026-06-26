@@ -3,6 +3,7 @@ id: "creature-spore-fester"
 name: "Spore-Fester"
 entityType: creature
 blurb: "A blind fungal controller that grows from black walls in Nykthos and turns a single living body into the instrument it needs."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-spore-fester/banner.webp
 tags: ["creature", "cave", "fungal", "subterranean", "controller"]
 weight: standard
 atmosphere: cursed
@@ -19,32 +20,32 @@ Spore-Fester is a blind fungal mat with a single long bloom and no true body, an
 
 ### The way it works
 
-A Spore-Fester grows on a wall like a dark lung. Most creatures hear the breath-hum first, then the first twitch of a neighbor, then the first wrong move from themselves. It is not magic. It is pressure that finds nerve and a feeding rhythm that copies intent.
+A Spore-Fester grows on a wall like a dark lung. Most creatures hear a breath-hum, then a twitch in nearby flesh. Its body follows pressure and nerve, then guides prey along a feeding rhythm that mirrors intent.
 
-Its spores do not drift for show. They coat the face, the tongue, and the seam of a wound. A host can feel its muscles become someone else’s instructions before it can name the voice giving them. That is the feeding trick: it does not eat through flesh, it eats through decision.
+Its spores do not drift for show. They coat the face and tongue. A host can feel muscles become instructions before it can name the cue giving them. That is the feeding trick: it feeds through captured decision.
 
-### Not the pale congregation, not wendmold
+### Pale congregation and wendmold in contrast
 
-A spore-fester is not pale-congregation. Pale-congregation rebuilds dead bodies as walking masks through corpse-spawned flesh. Spore-Fester does not raise the dead and does not need the dead at all. It takes live minds and bends them into a narrow route.
+A pale-congregation is built from dead bodies raised as walking masks from corpse-spawned flesh. A spore-fester takes live minds and bends them into a narrow route. That keeps control clean, visible, and quickly gone.
 
-It is also not wendmold. Wendmold disturbs direction in oozed air, and that disorientation scatters prey. Spore-Fester gives prey a single narrow instruction, like an invisible leash. You still know what direction you are moving. You may not know why.
+Wendmold throws prey direction into all-at-once disorientation through oozed air. Spore-Fester gives prey one narrow instruction, like an invisible leash. You still know the direction you are moving, even if you cannot trust the reason.
 
 ### Who pays for this wrongness
 
-The first answer is the one thing it does to people. Infected prey are still alive, still strong, and very useful to the thing that infected them. A hunter can be turned against a teammate, and the warning is often a familiar voice asking one last question.
+The first answer is the thing it does to people. Infected prey stay alive and strong, useful to the thing that feeds through them. A hunter can be turned against a teammate, and the warning is often a familiar voice asking one last question.
 
-Its second answer is to the cave’s food-web. Spore-Fester feeds on the heat from active minds and the stress of the living pack itself; it does not keep itself with prey corpses. It can weaken local hunting lines without touching prey numbers directly by forcing one body to drag another where the thing can feed again.
+Its second answer is to the cave's food-web. Spore-Fester feeds on the heat from active minds and the stress of the living pack itself; it does not keep itself with prey corpses. It can weaken local hunting lines without touching prey numbers directly by forcing one body to drag another where the thing can feed again.
 
 ### Hooks
 
-*The wrong direction call.* A patrol from Nykthos reaches a collapsed junction and finds one of their own kneeling and giving an impossible route through a flooded pit where the passage is already known to be dead. The voice is theirs, and each command sounds normal.
+*The mirrored route call.* A patrol from Nykthos reaches a collapsed junction and finds one of their own kneeling and giving an impossible route through a flooded pit where the passage is already known to be dead. The voice is theirs, and each command sounds normal.
 
-*The dead camp in the right place.* A dead camp appears untouched from a hundred feet, with one body still upright and one body moving all the time. The moving body keeps no memory of what it does, but it still has the reflex pattern to carry water, food, and signal flares into the wrong side of the shaft.
+*The still watchpost.* A dead camp appears untouched from a hundred feet, with one body still upright and one body moving all the time. The moving body keeps no memory of what it does, but it still has the reflex pattern to carry water and signal flares toward the far side of the shaft.
 
-*The bargain of return.* The party can take back an infected ally, but not at speed. The host can still be used once as a lure before it forgets the wrong route itself, and that is the only safe window to cut the infection chain without losing the whole descent.
+*The borrowed route.* The party can take back an infected ally only if the host cannot hold a stable route. The host can still map where command paths begin, then the chain can be severed at the source before a second order lands.
 
 <!-- author-notes -->
-GM answers: the control effect is precise and local. It is a living puppet chain, not mass mind control. Kill the Spore-Fester and the host remains alive, but the chain breaks on the creature’s next breath and the host can be pulled back by normal care before it commits its next act.
+GM answers: the control effect is precise and local. It works as a living puppet chain, and kill the Spore-Fester leaves the host alive. The chain breaks as soon as the command link is severed, and normal care can pull the host back before it gives another order.
 
 CANON PROOF: 916 is the unique dark seam where blind and pressure-sensitive predation is already a core feature, and a fungal controller has a clear niche under the same signature conditions. The edge is to 916, not to any daemon or cursed plane.
 

@@ -25,9 +25,9 @@ It takes a name at the one moment the strand is reachable from outside, the cros
 
 The litanarch reigns in Shtaneres, a city of Breia that died in a single instant. When the fire-and-air leyline tore loose and the detonation went through the streets, thousands were killed in the same breath, and the death-boundary tore along with them. The litanarch outlasted every one of them. The lesser haunts that still wander the ruin keep their shape only because the litanarch holds their names; they are the stranded, the ones the catastrophe caught mid-transit, and they are its subjects now. It moves through the broken streets at the head of a court that exists at its word. Stop its mouth and the court goes out all at once. They know this, and it is the whole of its rule over them.
 
-### Not the name-eater
+### The rite it keeps
 
-A lacuna does the opposite thing with the same strand. Where a lacuna devours a true name so that the dead it takes are ended and the living it bites go unrememberable, a litanarch hoards names so that its dead persist, kept and ruled. The lacuna's work is subtraction. The litanarch's is accumulation, and the two cannot share a country, because a lacuna that came near the hoard would eat the very names the litanarch lives by. Wherever a thin place holds both, they are mortal enemies. It is not the Unmade either, that fixed remnant lessening in place under the negation of Nilus; the litanarch gathers, and reigns, and does not stay still. What it keeps is a rite gone wrong. In life the daemon Borráath set the spoken name at the family meal and the name handed down at a death, the register of a line; the litanarch keeps that devotion and has bent it into a hoard of other people's names.
+What the litanarch keeps is a rite gone wrong. In life the daemon Borráath set the spoken name at the family meal and the name handed down at a death, the register of a line; the litanarch keeps that devotion and has bent it into a hoard of other people's names.
 
 ### What killing it costs
 

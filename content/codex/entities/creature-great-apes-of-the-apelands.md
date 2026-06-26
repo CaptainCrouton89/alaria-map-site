@@ -3,6 +3,7 @@ id: "creature-great-apes-of-the-apelands"
 name: "Great Apes of the Apelands"
 entityType: creature
 blurb: "The dominant predators of the Apelands region in the Elder Wilds—massive primates standing forty feet tall, possessed of terrifying strength and violent territorial instincts."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-great-apes-of-the-apelands/banner.webp
 tags: ["beast", "monster", "elder_wilds"]
 sources:
   - "bestiary/Apelands.md"

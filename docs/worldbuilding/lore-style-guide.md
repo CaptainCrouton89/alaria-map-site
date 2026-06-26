@@ -79,6 +79,7 @@ Adapted from `ai/output/sounding-human` for neutral reference prose.
 - AI-vocab words: delve, tapestry, intricate, testament, vibrant, pivotal, landscape (abstract), showcase, underscore, foster, garner, interplay, key (as adjective), crucial, enduring, enhance, highlight.
 - Copula avoidance: write "is" or "has," not "serves as" or "stands as."
 - Negative parallelisms: "not just X, but Y," and tailing negation fragments.
+- Define-by-negation sections: a dedicated paragraph or `###` header that explains an entity by contrast to ANOTHER entry ("What it is not," "Not the X," "How it differs from Y," "Not a golem, not a titan"). Public prose defines positively; a reader who never heard of the neighbor must not be made to learn it to understand this one. Dedup reasoning lives in `<!-- author-notes -->`, not the body. If a distinction is a live at-the-table lever, state it as one positive clause in the relevant section, never its own section or a contrast list.
 - Rule of three: see the section above.
 - Elegant variation / synonym cycling: one referent keeps one name. Proper nouns especially — do not cycle "the Syndicate," "the organization," "the body," "the group" to avoid repetition.
 - False ranges: "from X to Y" only when X and Y are actual endpoints on a scale.

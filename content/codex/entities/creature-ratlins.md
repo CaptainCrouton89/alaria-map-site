@@ -3,6 +3,7 @@ id: "creature-ratlins"
 name: "Ratlins"
 entityType: creature
 blurb: "A disgusting cross between goblins and rats, these creatures multiply tremendously fast, aren't super bright, and plague cities."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-ratlins/banner.webp
 tags: ["monster"]
 sources:
   - "bestiary/Ratlins.md"

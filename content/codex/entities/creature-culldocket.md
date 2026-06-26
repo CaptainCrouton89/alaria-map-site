@@ -17,9 +17,9 @@ review:
 ---
 A culldocket is vermin that eats only the dead paper of Zylogmus: the oaths the labyrinth has finished with. It does not touch a living record. What it wants is the discard — the struck docket, the oath-tablet gone lapsed — and it can smell a room full of them through a wall of stone. A culldocket runs the corridors on long fingers and a flat back, fast and low, ceiling as readily as floor, threading the gravity-shifts of the maze with the ease of a thing that grew up in them, and it spends its life on a circuit of the dead-letter vaults where the archive dumps what it has closed.
 
-### Not the general scavengers
+### Oath-vault specialist
 
-The labyrinth's other paper-eaters work the whole refuse-stream — any struck entry, any spoiled census-leaf, whatever the clerks throw out. The culldocket is a specialist. It works the OATH vaults and only those, and it will cross a fight and ignore a meal of ordinary discard to reach a room of expired vows, because a lapsed oath still carries a trace of its old binding-charge and that trace is the thing the culldocket actually feeds on. Where the broad scavengers are a sanitation problem, a culldocket is a security one: it eats the proof that an oath was ever sworn, and a vault it has worked clean is a vault where no one can later show what was promised.
+The culldocket works the OATH vaults and only those, crossing a fight and ignoring ordinary discard to reach a room of expired vows, because a lapsed oath still carries a trace of its old binding-charge and that trace is the thing the culldocket actually feeds on. A culldocket is a security problem: it eats the proof that an oath was ever sworn, and a vault it has worked clean is a vault where no one can later show what was promised.
 
 This puts it at the door of bigger things. The culldocket noses constantly at the sealed vault of stored deaths a Reprieve squats in, drawn by the binding-charge banked inside, and cannot crack it — the keeper is too much, the vault too deep — so it haunts the approaches instead, picking the spillage and bolting when the hoarder stirs. Crews tracking a Reprieve learn to read the culldockets first: a corridor suddenly thick with them means a death-vault near, and a corridor where they have all gone quiet means the keeper is awake.
 

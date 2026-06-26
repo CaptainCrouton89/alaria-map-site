@@ -49,7 +49,7 @@ lair:
   - name: "Deadline Tides"
     text: "The Ezzwrought summons a broad pulse through the nearest seam. One creature of its choice that is within 120 feet and touching a broken surface must succeed on a DC 18 Wisdom saving throw or be restrained for 1 minute. It can repeat the saving throw at the end of each turn."
   - name: "Riftfall"
-    text: "The Ezzwrought makes a crack collapse in a 20-foot radius. Each creature in the area must make a DC 18 Dexterity saving throw. On a failure, the creature is knocked prone and takes 15 (4d6) bludgeoning damage from impact."
+    text: "The Ezzwrought makes a crack collapse in a 20-foot radius. Each creature in the area must make a DC 18 Dexterity saving throw. On a failure, the creature is knocked prone and takes 14 (4d6) bludgeoning damage from impact."
   - name: "Pulled Quiet"
     text: "All creature sounds in a 30-foot radius are muted for 1 round. Creatures in the area have disadvantage on Perception checks and initiative checks unless they can see clearly through the target seam line." 
 regionalEffects:

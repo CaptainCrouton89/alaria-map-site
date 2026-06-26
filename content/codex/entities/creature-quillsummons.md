@@ -3,6 +3,7 @@ id: "creature-quillsummons"
 name: "Quillsummons"
 entityType: creature
 blurb: "The writ-courier of En'tashri's spirit-side court — a swift flyer that homes on a true name across the plane and serves the opening summons."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-quillsummons/banner.webp
 tags: ["creature", "celestia", "spirit", "true-name", "skirmisher"]
 weight: standard
 atmosphere: cursed

@@ -2,7 +2,7 @@
 id: "creature-riftmangler"
 name: "Riftmangler"
 entityType: creature
-blurb: "Riftmanglers are solitary seam predators that tear through Frayfang packs, drag one kill into a crack, and feed the basin's shadow economy."
+blurb: "Riftmanglers are solitary seam predators that turn overfed Frayfang packs into one sealed kill-pocket."
 tags: ["creature", "malstaris", "soldier", "predator", "mid-tier"]
 weight: standard
 atmosphere: dangerous
@@ -15,16 +15,18 @@ review:
   aiWritten: false
   action: keep
 ---
-A Riftmangler is a hard-faced hunter built for one clean kill and one clean retreat into a fresh cut. It keeps its body low, its jaws tucked, and its head pointed at the direction a Frayfang pack cannot escape. When it moves, a seam sings where its shoulders pass over it, and that tone is the sound everyone learns to avoid.
+A Riftmangler is a hard-faced hunter built for one clean kill and one clean retreat into a fresh cut. It carries its jaw close to the ground, reading the torn paste a Frayfang leaves behind, and the seam hums before its shoulders pass over the lip. That tone is the warning people remember.
 
-### What it eats
-Riftgleans are too small and Frayfangs too fast for a Riftmangler to hunt efficiently. It works best on the edge of a broken pack, when two hunters have already crossed paths and one has overreached, and then it drags the blooded prey under a crack that takes the fight away from open ground. The riftglean bed grows quieter every night the Riftmangler eats.
+### Feeding edge
+Riftgleans are too small and Frayfangs too fast for a Riftmangler to hunt efficiently at the start of a bloom. It feeds after the pack has opened the place, when one Frayfang is blooded and the crack is still wet enough to drag a body through. The riftglean bed grows quieter every night a Riftmangler eats from it.
+
+A gravepall gathers a moving court of shadow. The Riftmangler has a narrower verb: split the line, take one body, close the route. Gloamharrow packs chase marks across distance; this creature stays with the damaged seam and waits for the next overreach.
+
+### Reading the closed crack
+A sealed Riftmangler pocket is safest when it stays closed. Break it for a rescue and the route reopens for the lower chain. Leave it alone and the trapped kill becomes a cold lure for the Hollowtide. The field procedure is simple and ugly: weight the pocket shut from the outside, mark it as lost ground, and move the crossing before hunger learns the new route.
 
 ### Why it is feared
-A Riftmangler is built like a closing gate. Its stride is broad, it can hold itself inside a half-turn, and its second bite lands before its quarry can run toward cover. It hunts alone because the chain's next balance point is singular: if a pack dies too slowly, the basin fills with dead prey and the Hollowtide rises.
-
-### What it is not
-It is not a gravepall, which gathers the shadow dead as a larger force and keeps a moving night behind it. A Riftmangler holds no court and rules no crowd; it kills once and withdraws. It is not the Effacer either, because it does not empty anyone's will and does not keep memories as its power source.
+A Riftmangler is built like a closing gate. Its stride is broad enough to block a fresh tear, and its second bite lands before most quarry can turn toward safer stone. It hunts alone because a basin only needs one of them to change the chain; if it feeds too slowly, the Hollowtide learns the dead pocket and rises behind it.
 
 ### Hooks
 *The broken crossing.* A descent guild keeps a Frayfang watch on one known seam because it once held off Riftmanglers. The watch has started missing food and the guild suspects a larger Riftmangler learned a second route.
@@ -45,8 +47,13 @@ DEDUP / "WHAT IT IS NOT":
 - `creature-gloamharrow`: Gloamharrow is a much larger pack hunter with long-range tracking from marks and a different combat pattern. Riftmangler is not mark-dependent and does not arrive in a full pack.
 - `creature-wanspit`: Wanspit is a parasite that marks and lures. Riftmangler is the predator that comes after the marks settle.
 
+HOOK ANSWERS:
+- The broken crossing: yes, a larger Riftmangler exists, but it is the same individual after it found an upper seam through the old watch route. The missing food is bait taken to keep Frayfangs entering that upper cut.
+- The sealed lair: the crack is held shut by a rib cage from a Frayfang brood kill, wedged in place by cooling shadow-rime. Opening it without scraping the rime releases both the trapped kill scent and the route back toward town.
+- The one-legged witness: the witness saw one Riftmangler use a reflection pocket. It pulled one body into the slit and crossed through a side fold to appear with the second; the town's fear of a second predator is useful pressure, but the immediate monster is singular.
+
 FOOD-WEB LINKS: The entry names riftgleans and Frayfang directly as prey-chain lower tiers, and The Hollowtide as the next higher lure on the chain.
 
 EDGE DECISION: one edge only, toward plane-malstaris, because this is not a worship or creation relationship and keeps the species as a native predator line.
 
-RESOLUTION BEAT: none. Combat resolves at camp-level logistics when parties deny the creature its chosen crack and prevent it from carrying a full kill.
+RESOLUTION BEAT: route abandonment / claimed-ground marking. The public answer is to accept one pocket as lost ground and move the crossing, rather than cleaning the seam or denying the source.

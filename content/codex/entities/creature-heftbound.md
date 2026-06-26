@@ -3,6 +3,7 @@ id: "creature-heftbound"
 name: "Heftbound"
 entityType: creature
 blurb: "Miners the Implosion breach fused with loose Dynus force, animate but not living, that crush and pull at the gravity-bent crater where they were made."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-heftbound/banner.webp
 tags: ["creature", "force", "haunting", "the-collapse"]
 weight: standard
 atmosphere: cursed

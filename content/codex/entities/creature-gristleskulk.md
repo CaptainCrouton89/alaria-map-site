@@ -21,9 +21,6 @@ A gristleskulk never makes the kill it eats. It is built wrong for it — a lean
 
 A skulk runs in loose packs of eight or ten, spread wide across the grass, noses up. They wind a fresh kill or an open wound from miles off, and they read the plain's own signs better than any tracker: a tower of hidefret standing over the grass, the long smear of a coursing-kill, the sudden silence after a herd's panic. When the stillswell takes a herd-bull and lies up gorged, the skulks are already drifting in, hanging at the edge of its reach, darting to the carcass in ones and twos to tear a mouthful and bolt before the great thing can shift. They fight each other over the scraps as readily as they share, and a straggler that the hidefret has bled ragged — too weak to fend off a quick pack but too alive for the carrion birds — is the one thing a skulk pack will finish itself, swarming it and worrying it down by numbers because nothing else has claimed it yet. They cannot run anything healthy to ground. They wait for the killers, and the killers are never long.
 
-### What it is not
-
-A gristleskulk is not a sicklehound. The sicklehound is a pony-sized courser that runs prey to ruin over miles and opens it with the dewclaw — a maker of kills, few and large and led by a matriarch. The skulk is its opposite at the same table: small, many, leaderless, and incapable of the kill, present only after it. Nor is it a cairncur. The cairncur is a heavy, long-jawed bone-crusher that comes to battle-dead and grinds the fallen to cairn-stone; it is a daemon-made undertaker of the high holds. The skulk crushes nothing — it snatches soft meat and flees — and it has no interest in the dead of men except as one more carcass on a plain full of them.
 
 ### Hooks
 

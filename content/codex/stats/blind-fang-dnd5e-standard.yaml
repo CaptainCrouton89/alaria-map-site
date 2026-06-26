@@ -12,7 +12,6 @@ defense:
 abilities: { str: 12, dex: 16, con: 14, int: 3, wis: 13, cha: 4 }
 saves: { dex: 5 }
 skills: { perception: 3, stealth: 5 }
-damageImmunities: []
 conditionImmunities:
   - "blinded"
 senses: { blindsight: 40, passivePerception: 13 }

@@ -42,6 +42,7 @@ actions:
 reactions:
   - name: "Reactive Bite"
     text: "When a creature the deep maw can sense within 10 feet moves or makes an attack, the deep maw can make a bite attack against that creature."
+legendaryCount: 3
 legendaryActions:
   - name: "Move"
     text: "The deep maw moves up to its burrow speed."

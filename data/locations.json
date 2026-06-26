@@ -7656,7 +7656,8 @@
     "tags": [],
     "atmosphere": "nature",
     "blurb": "Great, beautiful plains of golden grass located north of the Sunrise Mountains.",
-    "parentName": "Shyona"
+    "parentName": "Shyona",
+    "containsCount": 1
   },
   {
     "id": "2509",
@@ -9075,7 +9076,8 @@
     ],
     "atmosphere": "nature",
     "blurb": "The Jotunhills are a range of rolling highlands southwest of Konai Mora, home to the Jotun—smaller frost giants with cold attunement and remarkable regenerative abilities.",
-    "parentName": "Celedrim Plains"
+    "parentName": "Celedrim Plains",
+    "containsCount": 2
   },
   {
     "id": "291",
@@ -13803,7 +13805,7 @@
     "atmosphere": "nature",
     "blurb": "A moderate-sized mountain range runs diagonally from the southwest to the northeast, roughly bisecting the continent.",
     "parentName": "Ve",
-    "containsCount": 3
+    "containsCount": 5
   },
   {
     "id": "816",

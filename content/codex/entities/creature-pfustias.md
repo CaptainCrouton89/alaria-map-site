@@ -3,6 +3,7 @@ id: "creature-pfustias"
 name: "Pfustias"
 entityType: creature
 blurb: "A swamp dragon of unusual temperament who dwells in the Ogzwad Swamp at the southeastern edge of Phirexes."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-pfustias/banner.webp
 tags: ["dragon", "swamp", "emerald coast", "phirexes"]
 sources:
   - "bestiary/dragons/Pfustias.md"

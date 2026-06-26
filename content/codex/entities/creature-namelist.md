@@ -32,9 +32,6 @@ It is not undead, whatever the unburied dead of the place might suggest. When a 
 
 The thing that ends a Namelist is the thing it is starving for: a real rememberer doing the work properly. The haunt recites because no one living will, and it formed where the dead outran the mourners. Bring it someone who will take up the names and say them right, the full account and the proper grieving, and complete the recitation the haunt has been carrying alone, and the rite is satisfied and the grief is spent and the shape comes apart, the names passing into a living memory that will keep them the way the haunt never could. This is slow and it is specific and it cannot be faked; a recited list said carelessly only insults the dead and angers the thing. But it is real, and it is gentler than the alternative, which is to put the haunt down while it is still full of names and watch a dozen people go permanently unremembered in the same instant, ended for good because the only thing still saying them was the monster you just killed.
 
-### What it is not
-
-A litanarch does the opposite thing with the dead. Where the litanarch hoards true names to keep the dead as ruled subjects and grows a court out of them, the Namelist holds ordinary names only to discharge them, spending each one to buy a single act and grieving them out of itself rather than ruling them. The litanarch accumulates and reigns. The Namelist depletes and mourns, and it is at its worst precisely when it has nothing left to mourn. The two are not kin and do not share a strand; one is a sovereign of stolen names and the other is a rite that cannot stop performing itself.
 
 ### Hooks
 

@@ -3,6 +3,7 @@ id: "creature-blightauger"
 name: "the Blightauger"
 entityType: creature
 blurb: "A buried Wastes parasite that lunges from the hardpan, bores into a passing Barrowtusk or caravan beast, and rides for weeks draining it hollow."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-blightauger/banner.webp
 tags: ["creature", "the-wastes", "parasite"]
 weight: standard
 atmosphere: dangerous

@@ -18,9 +18,9 @@ review:
 ---
 The welldredge is a salt-rimed, bone-flecked thing that congeals at the bottom of the dry wells and tomb-shafts of Al G'hesh and rises out of them to spit a withering brine. It is not undead, whatever it looks like crawling up a grave-shaft in the white noon glare. No shadow-road runs beneath it, no necromancer reads a death on it, and turning it as one would turn the walking dead does nothing at all. It is something stranger and older. It is what is left of a domain after the goddess of that domain has been dead for seventy thousand years, and it is the necropolis that breeds it now, not her.
 
-### What made them, and what did not
+### What made them
 
-Asha was the Golden Age goddess of deserts, wastes, and dry emptiness, and she died in a single frozen season of the Long Winter when the wells that were her temples froze instead of drying. She has no worshippers now and works no miracles, because a daemon with no reserve of prayer cannot, and a forgotten one cannot exist at all. The welldredge is not her doing in any present sense. She does not reach down a grave-shaft and shape it. Nothing does.
+Asha was the Golden Age goddess of deserts, wastes, and dry emptiness, and she died in a single frozen season of the Long Winter when the wells that were her temples froze instead of drying. She has no worshippers now and works no miracles, because a daemon with no reserve of prayer cannot, and a forgotten one cannot exist at all.
 
 What she left was a domain with no successor and no theology to inherit it, and in most of the world that domain simply ended with her. The exception is Al G'hesh. The necropolis is the one country dry enough and bone-rich enough that the conditions she once presided over, the column of perfectly empty dry air, the deep desiccation, the silence with nothing living in it, still gather of their own accord at the bottom of every abandoned well and sealed-then-cracked tomb. Where they gather thickly enough, salt creeps up out of the ground, grave-dust and bone-meal sift down into it, and over years the two cake together into a thing that moves. No will authors it. The place authors it, because the place is still shaped like her domain even though she is gone from it. The well remembers the shape of what used to listen at its mouth, and fills the shape with salt.
 

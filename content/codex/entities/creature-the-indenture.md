@@ -28,13 +28,6 @@ A registry this size was never one room, and the Indenture is the entire buildin
 
 Record and memory go soft for miles around the ruin. Carried contracts grow clauses overnight; muster-rolls quietly shed a name. Linger in its country more than a day and you begin to mislay why you came — your errand has been entered somewhere you can no longer reach, and you recall it only when someone hands you a written reminder. The roads themselves lean inward. Travelers who meant to pass the ruin by find the signs rewritten and the easy path always bending toward its doors.
 
-### What it is not
-It is not the registrar that works deep inside Zylogmus Eternus, filing the labyrinth's own archive from within. That thing is a clerk of the megadungeon; the Indenture is a single stranded fragment of that record-keeping, shipped up out of the dark and grown into a building-sized will of its own — a registry that became a place, not a creature that keeps one.
-
-It is not the Foundrhusk. The Foundrhusk pours bodies from melted scrap and rules by recasting an army that never runs out; break its court and the same metal walks again by the next watch. The Indenture has no forge, no army, and recasts nothing. It writes travelers into rolls and rules by enrollment. Its hold over you is a line of script, not a poured frame, and it spends no bodies because it never needed any but yours.
-
-And it is not Zylogmus itself. The labyrinth is infinite and native to the underside of the slab. The Indenture is a smaller, exported echo — one ruined archive seeded by records that escaped the maze, an outpost that caught the labyrinth's record-pathology the way a crate catches damp.
-
 ### The only way out is a discharge
 You cannot destroy your way free of it. Reduce its core to rubble and the will only goes dormant; over the following days it re-collates from the rolls and resumes intake where it left off, with your entry still open. Force buys a dormancy, not an ending.
 

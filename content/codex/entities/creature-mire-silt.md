@@ -3,6 +3,7 @@ id: "creature-mire-silt"
 name: "Mire-silt"
 entityType: creature
 blurb: "A blind larval rot-swarm from swamp channels, feeding on what already breathes no longer and flagging where the next step is about to fail."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-mire-silt/banner.webp
 tags: ["creature", "swamp", "swarm", "decomposer", "vermin", "minion"]
 weight: minor
 atmosphere: cursed

@@ -3,6 +3,7 @@ id: "creature-frostwalkers"
 name: "Frostwalkers"
 entityType: creature
 blurb: "Humanoid figures of animated ice and frozen flesh that emerge from the Pale Peaks during deep winter, drawn northward toward heat and life."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-frostwalkers/banner.webp
 tags: ["creature", "undead", "pale-peaks", "cold", "threat"]
 sources:
   - "bestiary/Frostwalkers.md"

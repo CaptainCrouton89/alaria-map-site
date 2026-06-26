@@ -3,6 +3,7 @@ id: "creature-aphoryis"
 name: "Aphoryis"
 entityType: creature
 blurb: "Aphoryis is the sunken fortress of Mirsalyenar the Cruel, constructed at the heart of Slumber Deep—the abyssal trench where Force and Water leylines intersect to…"
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-aphoryis/banner.webp
 tags: ["fortress", "dungeon", "undead", "lich", "underwater"]
 sources:
   - "bestiary/Aphoryis.md"

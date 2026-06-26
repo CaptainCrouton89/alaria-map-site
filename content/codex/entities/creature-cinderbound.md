@@ -3,6 +3,7 @@ id: "creature-cinderbound"
 name: "Cinderbound"
 entityType: creature
 blurb: "Ash-bodied beings made when the World Fire's rupture fused Yolus-fire into those caught at its center, leaving them animate but not living."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-cinderbound/banner.webp
 tags: ["creature", "fire", "haunting", "threat"]
 weight: standard
 atmosphere: cursed

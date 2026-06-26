@@ -29,4 +29,4 @@ actions:
   - name: "Multiattack"
     text: "The seamstalker makes two Seam Bite attacks."
   - name: "Seam Bite"
-    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 4) piercing damage, and the target is marked for 1 minute."
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage, and the target is marked for 1 minute."

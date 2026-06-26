@@ -3,6 +3,7 @@ id: "creature-slakeskin"
 name: "Slakeskin"
 entityType: creature
 blurb: "A clear cave-ooze that sheathes the wet shaft below a sinkhole's lip, so the handholds a thirsty climber trusts on the way down are alive."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-slakeskin/banner.webp
 tags: ["creature", "cave", "ooze", "ambush"]
 weight: footnote
 atmosphere: dangerous

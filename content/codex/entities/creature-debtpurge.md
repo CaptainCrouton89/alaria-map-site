@@ -17,23 +17,20 @@ review:
   aiWritten: false
   action: keep
 ---
-### Enforcement pattern
-Debtpurge is not a daemon and not a prophet. It is a pressure machine with a simple purpose: it finds a marked creature, pins it, and keeps the line moving toward the seam that generated the breach.
+### Deployment signal
+A sealed shrine call summons a Debtpurge whenever a seamline goes hot. The construct arrives through the same fault, takes one route, and pulls marked offenders toward dead-end deadfalls.
 
-It does not chase every intruder. It hunts debt-marked bodies and dead routes. Its hold-and-shift behavior prevents people from buying time while the chain continues to fail.
+A marked rider cannot stall the correction. Debtpurge holds the current line for one full cycle and keeps the route from settling.
 
-### Role in the ecology
-Seamleeches create the residue load, seamstalkers concentrate routes, and debtpurge removes the worst knots before a full consequence rises. If the chain keeps failing, this enforcement tier cannot hold it forever.
+### Enforcement loop
+Debtpurge behaves like a moving correction detail, not a free predator. It pins marked riders, then moves them through designated dead-ends before releasing control.
 
-### What it is not
-Debtpurge is not a hushbloom-form entity and not a part of the hushbloom/wanspit/gloamharrow/mirkspeck/gravepall shadow line.
+A hushbloom web makes silence by spread and shadow drift, and its shape stays close to shadowed mats while Debtpurge enforces marked debt and corridor pressure. A tithewarden field steals devotion from processions, while this one targets a ledger mark and leaves shrine-prayer routes untouched.
 
-Debtpurge is not a prayer-stream parasite. Tithereave, tithewarden, and falsethurible move through devotion geometry, while this creature acts on blood-debt marks and corridor contracts.
+### Counterplay
+A short relay can be broken by cutting a marker string and restoring a neutral checkpoint. The marked route resets for that passage when one marked creature is released before the next tide marker.
 
-### Encounters
-A tribunal may insist on witness process while the corridor collapses. Debtpurge ignores the tribunal and executes line correction unless the mark is released.
-
-A sealed passage with repeated missing guards can trigger Debtpurge deployment by one local shrine signal. Marked caravan leaders must either feed the correct settlement witness and restore the line or force a full withdrawal through a different seam.
+A sealed shrine signal can summon a Debtpurge without ceremony. Interference at that signal buys time to move marked people into a fresh route and end the extraction sweep without a full slaughter run.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -42,8 +39,8 @@ WHAT IT IS. creature-debtpurge is the CR7 enforcement soldier and construct-lean
 
 CANON SAFETY. Made-by edge uses `daemon-kuzvarakt` only, preserving the daemon-lineage defer rule. Habitat is `plane-phlethageros` plus `region-zylogmus-eternus`.
 
-DEDUP CHECK. Explicit distinction from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall and from tithereave/tithewarden/falsethurible.
+DEDUP CHECK. Public text distinguishes Debtpurge from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall by behavior (enforcement-only corridor correction) and from tithereave/tithewarden/falsethurible by target domain (debt marks vs devotion flow).
 
 EDGE DECISION. Three canonical outward edges encode creation and habitat.
 
-ROLE/STAT. frontmatter role soldier with `creature-debtpurge-dnd5e-standard` CR7.
+HEAD ACCOUNTING. Ledger delta consumed: -purge. ROLE/STAT. frontmatter role soldier with `creature-debtpurge-dnd5e-standard` CR7.

@@ -3,6 +3,7 @@ id: "creature-quirelouse"
 name: "Quirelouse"
 entityType: creature
 blurb: "A swollen archive-louse whose gut ferments a record-blight it spits at range — a self-spreading rot that eats the rolls and the hands that turn them."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-quirelouse/banner.webp
 tags: ["creature", "zylogmus", "swarm-vermin", "artillery", "blight"]
 weight: major
 atmosphere: cursed
@@ -37,10 +38,6 @@ A gallery a quirelouse claims goes dark. The rolls rot, the clerks sicken and di
 The trouble is that Zylogmus runs on the death-grid, and a gallery's squares are spared their monthly death only while a sacrificial brazier there is fed. Burn out a blighted gallery and you cook the brazier cold and scatter the people who tended it — so cleansing the blight surrenders those squares back to the grid, and the monthly deaths resume along the path the fire took. Kill the blight and you condemn the square. Most corridors choose the blight they can wall off over the deaths they cannot, and a quirelouse gallery sits behind seals for years because no one can afford the cure.
 
 And there are those who do not want it cured at all. A registry-faction in the deep stacks farms quirelice on purpose, keeping them alive long enough to harvest the blight as a weapon. A clot in a rival's archive rots a century of their records to slime; a clot among their handlers does worse. To that faction the louse is not a disaster to be contained. It is the most patient siege engine in the world, and it breeds itself.
-
-### not a name-eater
-
-The quirelouse looks, at a distance, like it belongs to the true-name horrors of the deep stacks — the graywrit, the drovenomen, the lacuna, the Unsaying. It does not. Those things consume names and file them and erase the spirit-strands written into a record; they reach into what a document means. The quirelouse reaches into what a document is made of. It is a physical rot. It eats paper and ink, leather and flesh. It cannot touch a name any more than mold can. A roll its blight has eaten is simply gone to slime, and the spirits named in that roll end the only ordinary way a named spirit ends — with no one left who can read them — never consumed, never unsaid. Nothing raised it and no necromancer made it; it is alive and stupid, only a louse that grew. That is the horror of it. The deadliest thing in the archive is not a curse. It is the vermin everyone always had.
 
 ### Hooks
 

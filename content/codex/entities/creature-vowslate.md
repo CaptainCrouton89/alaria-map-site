@@ -22,10 +22,6 @@ A vowslate is a soldier with no body, assembled out of the oaths people stopped 
 
 Up close a vowslate is legible, almost obscenely so. Its plates are tablets, and the tablets are still inscribed; a scribe who survives a brush with one can read the oaths in its hide, a thousand griefs stacked edgewise — marriage-bonds, fealty-oaths, the small frightened pledges people make to the braziers and then break when the burning comes due. Broken seal-rings stud it like rivets. It carries no heat. It bleeds no oil. When it moves there is a dry slithering clack, tablet on tablet, the sound of a filing cabinet learning to walk.
 
-### What it is not
-
-It is not the Foundrhusk, and the difference is the whole of what it is. The Foundrhusk is a fallen forge that melts wreckage down and pours fresh metal — heat, scrap, molten star-iron recast into a court. A vowslate has no forge in it and no metal worth the name. Nothing about it is recast; it is sediment, bureaucratic and cold, broken promises compacted into a marching shape, and where the Foundrhusk makes new bodies the vowslate only enforces old words. It is not forge-work of any kind. It will not pour, will not reshape, will not build. It keeps. That is its single verb.
-
 ### The oath it keeps
 
 A vowslate enforces. When it comes on a creature still bound by one of the oaths it carries — an oath voided decades back, annulled, forgotten by everyone but the slate — it fixes on them and will not be turned. It is a soldier, not a brute: it does not chase a fight, it closes a target, blocking the corridor, taking the chance-blow when the marked one tries to slip past, pressing its dead vow with the patience of a thing that has nowhere else to be. The cruelty is that the oath is usually one the living victim has every right to consider closed. A marriage dissolved. A vassalage ended by a war two centuries old. The vowslate does not know the word was released. It only knows the word was sworn.

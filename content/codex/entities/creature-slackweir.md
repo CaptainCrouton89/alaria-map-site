@@ -23,10 +23,6 @@ The Tarkhon narrows are a throat of fast, contrary water at the best of times, a
 
 When a ship grounds, the slackweir feeds. A holed or beached hull spills people into the water, and people in the water are easy in a way people on a sound deck are not; the slackweir takes them with slow surging coils and eats at leisure once the bottom has done the drowning, while the current it still controls keeps the rest of the wreck pinned where it wants it. It is in no hurry. It made the wreck. It can let the survivors tire.
 
-### Not the gulper, not the made calm
-
-Two other things close the Tarkhon water, and a captain's life can hang on knowing which one he faces. The swallowdark is an animal that lies in the deep channel and eats crews one at a time off the rail until no one will sail; it takes the people and leaves the ship. The slackweir is the reverse — it takes the ship, by moving the water until the hull destroys itself, and the people are an afterthought it collects from the wreckage. And it is not the stillhaul, the dead flat patch a deep-cult seeds into a contested passage as a standing working that fails when its daemon's worship thins. No one seeded the slackweir. It is an animal with an unnatural gift, not a prayer-fed working, and there is no cult to starve and no priest to pressure; the only way to open the strait it has closed is to go down into water it commands utterly and kill the thing whose home advantage is the entire channel.
-
 ### Hooks
 
 *The strait that lies.* A toll-port on the Tarkhon narrows is losing ships at a rate its pilots cannot explain — sound captains running grounded on bars that the soundings say are deep, in weather that should be safe — and the harbourmaster is being blamed for charts that are not wrong. He will pay quietly to learn what is moving the water, before the port's reputation drowns with the next hull, and before someone works out the same thing he fears: that a strait whose current can be steered could be steered against any one ship on purpose.

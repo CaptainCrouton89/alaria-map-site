@@ -3,6 +3,7 @@ id: "creature-miracle-scar-horror"
 name: "Miracle-scar Horror"
 entityType: creature
 blurb: "An aberration born from a miracle scar where a blood rite tore the seam, now feeding on the wreckage it leaves behind."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-miracle-scar-horror/banner.webp
 tags: ["creature", "zylogmus", "slab", "aberration", "controller"]
 weight: major
 atmosphere: cursed
@@ -24,7 +25,7 @@ The miracle-scar horror reaches into a corridor with distance and command. It do
 It lives in a ring around one broken miracle, three body lengths from the first altar marker and five from the first casualty marker. That ring is why survivors hear warnings before they see the thing: every creature in the ring grows heavy with certainty, then does the wrong thing once, then another time, and never again can name the first wrong thing clearly.
 
 ### What it does to a district
-A miracle-scar horror can make an already dangerous altar season collapse. A guard unit that clears one rite and moves on too quickly keeps feeding the scar, because it has not changed the flow. A party that follows the residue map and collapses the dead seam can starve the creature by starving the ring, then only then can the district’s rites return to being predictable.
+A miracle-scar horror can make an already dangerous altar season collapse. Every failed rite near its ring feeds it, and a guard unit that clears one rite and moves on too quickly keeps the ring hot. The cure is to find the scar and kill the horror at its anchor point. The scar remains after the creature dies and leaks residue for months before it closes, so the district stays dangerous in the short term, but the horror itself is a one-time aberration and does not re-form.
 
 *The district that refuses an interrupted rite.* A district starts losing the same three offerings in a week, all from the same wall-side altar. The victims are alive on arrival and dead in transit, and the survivors carry no ritual wound except a quiet, repeating fear. The source is a miracle-scar horror around an old failed rite with no sign of current prayer theft, only the silent ring of the dead seam.
 
@@ -39,12 +40,12 @@ WHAT IT IS / NICHE. CR10 controller for the miracle-scar residue layer. The crea
 
 CANON BASIS. `region-zylogmus-eternus.md` supports the labyrinth-altar framework and the miracle-corridor economy. `daemon-sainu.md` provides the violence/pain pressure that can push residue into unstable scar behavior. `plane-phlethageros.md` explains the under-slab setting where this can occur. No daemon-lineage dependency beyond a maker edge.
 
-DEDUP / "WHAT IT IS NOT". Distinct from `creature-the-clamor.md`, `creature-ashcenser.md`, and `creature-scarhalo.md` by feeding source and mode: Clamor is a prayer-storm on a winded thread, Scarhalo drains spent blessing glow at altitude, this horror eats the physical residue of a failed miracle scar at the altar edge. Distinct from `creature-mythic?` and the other Wave 11 entries by being locus-bound and long-range controlling, not a swarm or a skimmer.
+DEDUP / "WHAT IT IS NOT". Distinct from `creature-the-clamor.md`, `creature-ashcenser.md`, and `creature-scarhalo.md` by feeding source and mode: Clamor is a prayer-storm on a winded thread, Scarhalo drains spent blessing glow at altitude, this horror eats the physical residue of a failed miracle scar at the altar edge. Distinct from every other Wave 11 batch entry: the horror is locus-bound and long-range controlling, where bloodglut is a swarm, ventbloat is a spitter, goreflense is a skimmer, and altargorge is a carrion-reader.
 
-EDGE CHOICE. `origin/createdBy → daemon-sainu` as a canonical scar-maker relation for this slot. The creature is not itself a daemon, but this is a residual made-being of a miracle event tied to Sainu’s domain pressure. `cosmology/inhabits → plane-phlethageros` is true at terrain-level, but this entity’s defining truth is scar genesis and residual making, so createdBy is the tighter fit.
+EDGE CHOICE. `origin/createdBy → daemon-sainu` as a canonical scar-maker relation for this slot. The creature is not itself a daemon. It is a residual made-being of a miracle event tied to Sainu's domain pressure. `cosmology/inhabits → plane-phlethageros` is true at terrain-level, but this entity's defining truth is scar genesis and residual making, so createdBy is the tighter fit.
 
 REASON IT EXISTS HERE. It exists where a massive altar miracle hit a seam and failed at the same instant: too much pain in too short a route, too much intent in a place that cannot hold the result. The horror is the fixed remnant of that overload.
 
-RESOLUTION. None of the four rotated resolution beats. It is controlled by logistics and residue surgery: seal drains, reroute altars, and starve the scar. Killing it is an option, but the corridor stays unsafe until the old seam is corrected.
+RESOLUTION BEAT = NONE. The horror is a one-time spawn of a specific miracle failure and can be killed for good at its scar site. The scar itself persists after the creature dies and closes slowly over months, but the horror does not re-form — this is a direct combat kill with a terrain consequence, distinct from the goreflense's cadence-change, the ventbloat's bait-and-relocate, the altargorge's investigation lever, and the bloodglut's simple extermination. The party that kills it inherits a scar that leaks residue until it seals, which is an ongoing hazard but not a second creature.
 
 NAME. `Miracle-scar Horror` is descriptive with no compound head. Head prohibition from Wave 11 is respected; this is the reserved non-compound slot.

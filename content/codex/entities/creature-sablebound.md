@@ -3,6 +3,7 @@ id: "creature-sablebound"
 name: "Sablebound"
 entityType: creature
 blurb: "Dark-bound haunts of lightless deaths, ruling small courts of the unlit where Malstaris bleeds close to the deep world."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-sablebound/banner.webp
 tags: ["creature", "dark", "haunting", "malstaris"]
 weight: major
 atmosphere: cursed

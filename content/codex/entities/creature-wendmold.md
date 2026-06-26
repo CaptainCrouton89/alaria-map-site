@@ -25,9 +25,6 @@ Breathe the spore and your bearings drift. Not all at once and not obviously —
 
 A fungus this patient needs ground nothing else contests, and the Caves of Nykthos are that ground. The leylines there are dead — burned out and void-bitten, carrying no current at all — so the cave grows none of the leyline-fed life that crowds richer dark. Nothing outcompetes the Wendmold because nothing else will have the place. It asks for no magic and feeds on no current; it wants only cold stone and still air, and a steady trickle of things that wander in and cannot wander out. The dead cave gives it all of that. That is why the mat is a Nykthos creature and not a cave-creature in general: it is the thing that inherits a place after the magic that lit it has gone out.
 
-### What it is not
-
-The Wendmold sits near several better-known horrors, and a survey crew's life can depend on telling them apart. It is not the Pale Congregation of the drowned wood, which stands its dead back up as puppets and breathes a lure that walks the living in willingly; the Wendmold animates nothing and persuades no one — it has no use for a whole body and no voice in your head, only a wrongness in your stride. It is not the mazegloom, which builds false passages in the mind itself, a psychic illusion you can disbelieve; the Wendmold lays no illusion at all, and there is nothing to see through, because your eyes are telling you the truth and your sense of straight is not. And it is not the seam-things of the underside that strip the hearing and sight off their prey to open a silent corridor; the Wendmold leaves every sense you have intact and corrupts only the one that points you home.
 
 ### Walking it roped
 

@@ -3,6 +3,7 @@ id: "creature-the-sounding"
 name: "The Sounding"
 entityType: creature
 blurb: "The apex of the soul-sea: a vast dark leviathan that lurks as a hole in the drift, takes its catch, and dives where nothing follows."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-the-sounding/banner.webp
 tags: ["creature", "astral", "soul-drift", "lurker", "apex", "legendary"]
 weight: legendary
 atmosphere: dangerous
@@ -33,9 +34,6 @@ People who have never crossed the deep imagine the apex as a devourer of the dea
 
 A husk that drifts down to Astraeva dissolves and, in time, is drawn forth again as a new soul, with no memory of what it was — this is how the world refills itself, how every life to come is paid for out of the reservoir of the spent. A husk the Sounding takes never reaches the source. It is eaten short of dissolution, gone from the cycle entirely, subtracted from the pool the future is drawn from. One leviathan working one deep route for a century does not murder anyone. It quietly thins the reservoir the world's coming lives are made of, by the bank-load, where no one is counting and no one would know how to count.
 
-### Not the Effulgence
-
-The deep has another terror of the source, and the two are nothing alike. The Effulgence is Aurus-light bleeding through where Astraeva thins, a radiant phenomenon that unmakes whatever comes near by addition, washing a distinct thing pale and dissolving it early back into the undifferentiated White Sun. It is not an animal and it does not hunt; it is a stretch of the sea gone wrong, and you die in it the way you die in a fire. The Sounding is an animal — the top of a food web, a beast with an appetite, a body you can find and a body you can kill. The Effulgence dissolves you into the source. The Sounding eats you and carries you down toward it. One is the water turning into light. The other is a hungry thing in the water that has learned the deep is where the food is thickest.
 
 ### When one dies
 

@@ -3,6 +3,7 @@ id: "creature-stone-titans"
 name: "Stone Titans"
 entityType: creature
 blurb: "Earth-plane substance given coherent form: living stone that walks the deep seams once a century and leaves nothing when destroyed."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-stone-titans/banner.webp
 tags: ["traveling encounter", "monster"]
 sources:
   - "bestiary/Stone Titans.md"

@@ -16,23 +16,24 @@ review:
   aiWritten: false
   action: keep
 ---
-### Hunting logic
-A seamstalker is a lean predator that reads marked movement and closes gaps in route geometry. It does not make a wide claim. It takes one line, one mark, one kill when the body cannot choose a safer turn.
+### Definition
+A seamstalker is a corridor predator that keeps marked prey on repeating wrong turns, then hunts them in a narrow seam corridor until route choices collapse.
 
-In an active corridor, a marked creature moves toward the wrong side of the route. That wrong movement is what the seamstalker uses. It does not create marks, it does not create debt. It forces prey to move where the debt can be paid.
+A marked caravan can still trip one pattern. A seamstalker waits beside a familiar bend, and the second pass becomes a long, hard run into packed rock and narrow choice.
 
-### Food web
-Seamleech clusters make the first alert. A seamstalker appears where those clusters bloom, then converts marked clutter into huntable weight. Debtpurge enters only when the corridor is already noisy and the marks are too many for one cleanup band.
+A seamstalker can keep a convoy from splitting by reading a single bad turn and then forcing repeated turns toward the same seam. That motion is what makes its predation work.
 
-### What it is not
-This is not a hushbloom web-creature, and it is not part of the hushbloom/wanspit/gloamharrow/mirkspeck/gravepall chain.
+### Route logic
+Bloodpact marks the route, then seamleeches carry residue into it. A seamstalker turns that movement into catch. Its trigger is pure motion through the seam: a prey body already close to a debt seam keeps choosing the same turn.
 
-This is not a prayer parasite. Tithereave, tithewarden, and falsethurible handle worship-current mechanics, while this creature responds to blood-debt marks and corridor structure.
+Hushbloom forms keep close to mold surfaces and shadow-thick surfaces. This hunter stays inside pressure geometry and keeps its action in open corridor bends.
 
-### Encounters
-A convoy may find itself marked by a seamleech and then blocked by one seamstalker at a turn where every alternate route loops back into the first breach. The survivors must either reset the mark trail or clear the stalkers before the next turn, when a purged line closes behind them.
+Tithe-tractors such as tithereave and tithewarden track worship routes and tithe currents. This one tracks marked body movement and corridor bottlenecks.
 
-A tunnel crew can clear one dead-end only to find a second tunnel marked the same hour. Seamstalkers move in pairs by geometry, not by number. Removing every leech without resolving the oath line leaves prey on repeat routes and guarantees a second return.
+### Counterplay
+A sealed false marker laid on a neutral wall can lure a seamstalker into one chosen branch. If a scout drives all marked bodies into that branch, the remaining route can reopen before the second sweep.
+
+A collapsed crawl segment also breaks the creature's line-logic. Teams that close one seam and leave the next one open can force repeated false marks to happen where guards can defend.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -41,8 +42,8 @@ WHAT IT IS. creature-seamstalker is the CR5 predator in the requested chain, wit
 
 CANON SAFETY. Canon targets are `plane-phlethageros` and `region-zylogmus-eternus` only. No doctrine about new transport planes is introduced.
 
-DEDUP CHECK. Not shadow-chain equivalent (hushbloom/wanspit/gloamharrow/mirkspeck/gravepall), not prayer-cycle equivalent (tithereave/tithewarden/falsethurible).
+DEDUP CHECK. Distinctions in public text are ecological and behavioral: hushbloom-line forms live in shadow-thin environments and scale to fungal spread, while seamstalker hunts marked movement inside active seams. Prayer parasites reroute devotion flows, while this creature closes route geometry.
 
 EDGE DECISION. Two outward edges to canonical targets encode predator habitat and origin.
 
-ROLE/STAT. frontmatter role skirmisher with `creature-seamstalker-dnd5e-standard` CR5.
+HEAD ACCOUNTING. Ledger delta consumed: -stalker. ROLE/STAT. frontmatter role skirmisher with `creature-seamstalker-dnd5e-standard` CR5.

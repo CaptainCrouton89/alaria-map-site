@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A Voidtemper is what is left when a bound unmaking never reached completion. It gathers the pressure that should have ended one thing and turns it into a court that keeps itself fed. The court is not a flock of spirits and not a pack with shared hunger. It is a legal circle made of emptiness, and its voice is the shape of silence where the void should have been a line.
+A Voidtemper is what is left when a bound unmaking never reached completion. It gathers the pressure that should have ended one thing and turns it into a court that keeps itself fed. The court is a legal circle made of emptiness, its voice the shape of silence where the void should have been a line.
 
 ### Court of the cold seam
 Where a seam stays open on the underside, creatures come through it, go through it, and vanish into it. Most disappear one by one. Voidtemper does not vanish things alone. It takes those exits and links them with itself so the seam remains open. In trade, people call that a court because every lesser thing that feeds in its ring answers to a pull it does not choose. A Hushknap that marks a mouth draws the first attention. A Nullrasp that shapes light and sound sends a body to the edge. Mutewelt takes one from the crowd. Voidtemper holds the ring that says the seam is still alive.
@@ -23,8 +23,6 @@ Where a seam stays open on the underside, creatures come through it, go through 
 ### What it does to a seam
 The thing is an active leader by register, not by voice. It turns a weak point into a hunting law: no one keeps what they catch from the same mouth for long. One silence can become a dozen absences if no one reorders it. If the same seam is used without restraint, the ring deepens and a single walk can become a route into a region where hearing, naming, and distance stop being reliable. The thing does not heal. It does not bargain. It keeps a place open.
 
-### What it is not
-Voidtemper is not `creature-the-unmade`; the unmade is a fixed remnant at the Caves of Nykthos, half-erased and bound to one place. Voidtemper still moves, chooses, and orders. It is not Rimedam either. Rimedam drifts and drains warmth from hulls to keep young in its cold nest. Voidtemper feeds the seam and does not brood warmth. Its court is not a brood, even when it looks like one.
 
 ### Why only one void-shaper can close it
 The seam can be held open by law and fed by the fear of the same route. That is why a Void-shaper is still the only reliable close. The same hands that can make absence pull back into channel are the hands that can break a bound remnant. Without that reverse, every ordinary cure fails. The only thing that works is to remove the line from the mouth itself and break the court into nothing.

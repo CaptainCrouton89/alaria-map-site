@@ -29,9 +29,9 @@ A held name is a hostage. The Parliament of Shadows did not build the keeping ou
 
 That is where the order frays. The Children of Anubis, marked among the living to hunt the dead to their proper place, are taught that the keeping is the proper place — that a shade sorted and held is a shade where it belongs. Some of the marked have learned which names their own region's Attainder holds, and found their own dead among them, filed as collateral on a lord's old debt. A Servant who knows her grandmother's shade is filed as surety in the Black Citadel has a problem her doctrine does not solve. Freeing the name does not free the grandmother. It disperses her. The shade stays exactly where it is or it stops being anyone, and there is no third door, and the marked are left to decide which of those they can live having chosen.
 
-### What it is not, and what it cannot do
+### The narrow art
 
-The Attainder is not undead and was never a person; it is native to the keeping the way the umbral agents are native to the herding, an organ the plane grew because the plane's powers needed one. It does not feed. The hollower at the arrival-shores eats the last warmth off a fresh shade; the Attainder takes nothing and wants nothing, indifferent as the gray it serves. Neither is it a namespeaker — it does not learn a living person's true name to puppet them, and it has no reach into the spirit-strand a lacuna preys on out in the thin places of the Material world. Its whole art is narrower and colder than any of those. It holds shadow-names already in its keeping, and it holds them the way a lien holds a property: not to use, only to forbid the loss of.
+The Attainder was never a person. It is native to the keeping, an organ the plane grew because the plane's powers needed one. It takes nothing and wants nothing, indifferent as the gray it serves. Its whole art is narrow and cold: it holds shadow-names already in its Roll, and it holds them the way a lien holds a property, not to use, only to forbid the loss of.
 
 ### If the Roll is broken
 

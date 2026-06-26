@@ -3,6 +3,7 @@ id: "creature-blind-fang"
 name: "Blind-Fang"
 entityType: creature
 blurb: "Blind-Fangs hunt the Caves of Nykthos as packs of low-sound predators, driving their quarry into choke points no one can see coming from."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-blind-fang/banner.webp
 tags: ["creature", "cave", "subterranean", "predator", "pack"]
 weight: standard
 atmosphere: dangerous
@@ -19,24 +20,24 @@ Blind-Fang is an eyeless cave hunter that rides tremor-lines in perfect groups, 
 
 ### The dark in numbers
 
-A blind-fang keeps no watch-post and no den of its own for long. The pack spreads into three lines: touch-line, flank-line, and bite-line. Each line learns the same movement from the first footfall to enter a gallery, then each line moves to the same end. A quarry that survives the first rush is already counted twice, because the other lines are reading that same panic.
+A blind-fang keeps no watch-post and no den of its own for long. The pack splits into a front line and a flank line, then reunites around the first panic the quarry causes. A quarry that survives the first rush is already in the kill funnel because each hunter has a different route through the same silence.
 
-What makes it dangerous is that it can keep this shape while hunting on stone too slick for most movement. A blind-fang can feel a body’s weight shift, then turn that information into pressure and send another hunter over the shoulder line in the same breath. It does not rely on one sight line, one target, or one angle. It relies on repetition.
+What makes it dangerous is its shape while hunting on slick stone. A blind-fang reads a body's weight shift, then turns that signal into pressure and sends another hunter over a shoulder line in the same breath. It builds encounters as a sequence, not a single strike.
 
 ### What it eats and who eats it
 
-It takes blind-cave crawlers, fresh carrion, and the bright-scented meat worms it can corner. A full pack can strip a lone miner clean if that miner enters alone, because each blind-fang can finish what another starts once the pack closes both exits. People are incidental prey. They are also the best meal a blind-fang knows because panic is loud, and panic tastes like blood even before the alarm call leaves the mouth.
+It takes blind-cave crawlers and bright-scented meat worms when it can corner them. A full pack can strip a lone miner clean if that miner enters alone, because each blind-fang can finish what another starts once the pack closes both exits. People are incidental prey. They are also the best meal a blind-fang knows because panic is loud, and panic tastes like blood even before the alarm call leaves the mouth.
 
 ### Hooks
 
-*The third click in the dark.* A Nykthos guide says they heard only two sets of feet before the chase started. A blind-fang pack does not make three sets; it makes one, then two, then three. The signal that tells the third line has entered is the same one that tells your party one line is already gone. The answer is not to hold the corridor. It is to split it before the hunt does.
+*The third click in the dark.* A Nykthos guide says they heard only two sets of feet before the chase started. A blind-fang pack does not make three sets. It makes one set again, then one set that folds the first. The signal that tells the next wave has entered is the same one that tells your party one line is already gone. The answer is to split the corridor before the hunt folds it around you.
 
-*The wrong door in 916.* A side stair into the old ritual chamber now smells warm at the lintel and cold behind it. The party has to pass a dead wall to reach the chamber they need, and the wall is full of blind-fang tracks that do not stop at blood. The living answer is to force a crossing without heat and without sound, even if it means crossing where nobody wanted to cross.
+*The stale stair in 916.* A side stair into the old ritual chamber now smells warm at the lintel and cold behind it. The party has to pass a dead wall to reach the chamber they need, and the wall is full of blind-fang tracks that do not stop at blood. The living answer is to force a crossing without heat and without sound, even if it means crossing where nobody wanted to cross.
 
 *The hunt that learned a route.* The same blind-fang pack has hit three nearby camps in six nights. Each camp used lamps. None used stone-dampened movement maps. In every kill, the pack entered from the same shadow and left through the same side seam, because the pack can reuse a pressure map once it has one. Breaking that memory is the only way to stop the next kill.
 
 <!-- author-notes -->
-GM answers: Blind-Fang combat is not about one monster. It is about pack timing and corridor control. The hard answer is that you cannot outfight one blind-fang unless the first two never enter the same line. If the party gets a full first exchange with one, the second line appears before retreat options clear.
+GM answers: Blind-Fang combat turns on pack timing and corridor control. The hard answer is that you cannot outfight one blind-fang unless the first two never enter the same line. If the party gets a full first exchange with one, the second line appears before retreat options clear.
 
 CANON PROOF: 916 is the Caves of Nykthos with canceled leyline conditions and unstable dark that supports blind hunting behavior and narrow choke ecosystems. The edge is to place this predator in that specific ecological pressure.
 

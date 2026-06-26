@@ -16,16 +16,16 @@ senses: { darkvision: 60, passivePerception: 13 }
 languages: ["—"]
 cr: 2
 traits:
-  - name: "Pack Tactics"
-    text: "A frayfang has advantage on its bite attacks while at least one ally is within 5 feet of the target and that ally is not incapacitated."
-  - name: "Seam Sense"
-    text: "As a bonus action, a frayfang can gain tremorsense 10 feet from a living riftglean trail for 1 minute."
-  - name: "Ambush Reflex"
-    text: "If a frayfang is not in initiative order yet, it can move 10 feet without provoking opportunity attacks on its first turn this round."
+  - name: "Bloom Fixation"
+    text: "A frayfang has advantage on Wisdom (Survival) checks to follow a riftglean bloom or a trail of fresh shadow-rime paste."
+  - name: "Seam Tear"
+    text: "Once on each of its turns, when the frayfang hits a creature standing on fresh shadow-rime, it can move that creature 5 feet toward an adjacent crack."
+  - name: "Spent on Stone"
+    text: "If the frayfang uses Seam Tear against an empty rift-mouth or a false rime smear, it cannot use Seam Tear again until the end of its next turn."
 actions:
   - name: "Multiattack"
     text: "The frayfang makes two bite attacks."
   - name: "Bite"
     text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage."
-  - name: "Seam Throw"
-    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) bludgeoning damage. If the target is a riftglean, it is dragged 5 feet into an adjacent fissure."
+  - name: "Rime Shove"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) bludgeoning damage. If the target is a riftglean or is standing on fresh shadow-rime, it is dragged 5 feet toward an adjacent fissure."

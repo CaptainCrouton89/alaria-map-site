@@ -30,9 +30,6 @@ It has one economy, one predator, and one prey loop. Its prey loop is not flesh;
 
 Its route is not a lair, but it behaves like one. The three markers at each pass, and the short pause after a load, make a map in a line. A place where the convoy has halted for a day is where the next crash or extraction happens, and a place where the draft has turned is where a route marker is always broken.
 
-### What it is not
-Roadwright is a cutter and survey machine: it drives toward a survey end and does not gather a train. Slagward is a threshold guard tied to one place. Draftframe is a route-hauler that stays on a dead schedule until the convoy is no longer useful or the route itself frays.
-
 ### Hooks
 
 *The unkept waybill.* A mapmaker who can read broken forge runes has the waybill for one dead sky-dock and can show the next turn in time. The Draftframe will ignore the warning if she cannot keep a full convoy behind it for the same window, so the party must decide whether to protect a stranger or protect the next village under its wake.

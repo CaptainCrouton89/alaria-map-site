@@ -3,6 +3,7 @@ id: "creature-galebound"
 name: "Galebound"
 entityType: creature
 blurb: "Beings of the high open air into whom Sulus fused where it pressed close enough to bind, left thin and scattered, animate but not living."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-galebound/banner.webp
 tags: ["creature", "air", "haunting"]
 weight: standard
 atmosphere: cursed

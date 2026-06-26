@@ -23,4 +23,4 @@ actions:
   - name: "Drain Suck"
     text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage, and the target becomes marked for 1 minute. A marked creature cannot take the Help action."
   - name: "Debt Glide"
-    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one creature. *Hit:* 3 (1d6) bludgeoning damage, and the seamleech can move 10 ft. without provoking opportunity attacks."
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one creature. *Hit:* 6 (1d6 + 3) bludgeoning damage, and the seamleech can move 10 ft. without provoking opportunity attacks."

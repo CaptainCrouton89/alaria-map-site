@@ -16,18 +16,20 @@ review:
   aiWritten: false
   action: keep
 ---
-### Failure consequence
-Blooddebt is what the chain becomes when local fixes fail in sequence. It rises at seam fractures and turns every unresolved obligation into a field of weight and violence.
+### Apex consequence
+Blooddebt is the final weight of a dead debt-line. It arrives after repeated failures stack and makes the corridor itself untradeable.
 
-The creature is massive and direct. It drags marked prey together, then keeps the tunnel locked to every other crossing. It is the first consequence people see after every lower enforcer run ends in one more loss.
+A blooddebt drags marked bodies together and turns every bypass into a funnel. The creature uses one broad corridor as if it were a lock and closes routes that should still be open.
 
-### Why it comes now
-A bloodpact marks the line. Seamleeches spread it. Seamstalkers hunt its noise. Debtpurge tries to hold it. Blooddebt appears when those stages have already failed and the corridor cannot absorb another unresolved mark.
+### Difference from the pact node
+Bloodpact makes the first tally and keeps marks moving. Blooddebt consumes marked movement at lair scale and turns a single crossing into a region-level hazard.
 
-### Encounters
-A city with two witness failures in one cycle may wake blooddebt at the oldest crossing. Trade halts, arbitration fails, and every marked rider becomes both witness and payment.
+Hushbloom forms stay with secret-shade ecosystems and scale by fungal spread, while this one builds pressure on open seam corridors. Tithe-driven monsters reroute prayer routes; this one breaks transport geometry and body movement.
 
-A debt map taken in the moment of rise shows all unresolved marks converging inward. Breaking one old pact does not end it. The chain resets only when the root seam line is corrected.
+### Battlefield control
+A ruined checkpoint anchored to three conduit pylons can hold one Blooddebt inside a corridor for a full campaign scene. If all three pylons are shattered, the creature loses its pressure anchor and withdraws before the next watch.
+
+A debt map shows unresolved marks converging inward around the lair. Field crews can contain the encounter by sealing pylon lines and splitting the map into two active seams.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -36,8 +38,8 @@ WHAT IT IS. creature-blooddebt is the required CR15 failure-consequence brute.
 
 CANON SAFETY. Created-by is `daemon-hrugobbi`; habitat anchor is Zylogmus. This keeps the creature in the seam consequence frame and avoids daemon-tier mechanics.
 
-DEDUP CHECK. Explicitly distinct from both hushbloom/wanspit/gloamharrow/mirkspeck/gravepall and tithereave/tithewarden/falsethurible.
+DEDUP CHECK. Public checks compare Blooddebt to neighboring forms by scale and encounter shape: pact-seeded marking versus apex corridor collapse for this form; shadow-ecology forms and prayer parasites are differentiated by ecological substrate and behavior.
 
 EDGE DECISION. Two canonical outward edges were authored: createdBy daemon-hrugobbi and originatedIn region-zylogmus-eternus.
 
-ROLE/STAT. frontmatter role brute with `creature-blooddebt-dnd5e-standard` CR15.
+HEAD ACCOUNTING. Ledger delta consumed: -debt. ROLE/STAT. frontmatter role brute with `creature-blooddebt-dnd5e-standard` CR15.

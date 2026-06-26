@@ -3,6 +3,7 @@ id: "creature-void-walker"
 name: "Void Walker"
 entityType: creature
 blurb: "The void element given coherent form and a thread of agency: a near-invisible ripple that un-makes whatever crowds it."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-void-walker/banner.webp
 weight: standard
 atmosphere: dangerous
 tags: ["creature", "elemental", "void", "threat"]

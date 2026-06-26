@@ -23,9 +23,6 @@ The radiation seams are the only steady heat on a stretch of underside otherwise
 ### How the mobbing goes
 A searbrood does not bite to kill. It bites to hold. The brood swarms up a leg in a clinging, gnawing mat that grows heavier by the second, weighing the limb down until a creature that meant to step over a seam finds it cannot lift its foot to step away — and a thing pinned at a seam-mouth in the dark is a thing other, larger residents have time to reach. That is the soldier's whole trade: it does not finish the kill, it fixes you in place at the worst possible address on the underside.
 
-### Not the grippet
-The two are easy to confuse from a distance — both are clinging swarms of the gray country, both crust the same rock. They are opposite animals. The grippet is a scavenger that takes the endless fall of debris and flees anything bigger than itself; it holds no ground and defends nothing, a passive mat that scatters when a shadow crosses it. The searbrood holds ground and nothing else: it sits on its warm seam and attacks outward, and a stretch of underside where a swarm comes toward you instead of away is a searbrood, not a grippet, and means there is heat behind it worth the fight.
-
 ### Where it sits in the web
 The searbrood grazes the crust alongside the crustgnaw and competes with it for the warm rind near a seam. It is prey, in turn, for the things that work those seams: a thrallcyst will bore into a brood-vermin as readily as anything else and steer the whole infested curl toward a hotter crack, and a vaulthulk's slow reach sweeps a held fissure clean when its grazing passes over it. Its defense is built for the underside's small predators, not for a party — which is exactly why a party that treats a colony as a monster to be cleared, rather than a wall to be skirted, bleeds for the mistake.
 

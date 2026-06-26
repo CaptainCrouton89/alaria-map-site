@@ -23,8 +23,6 @@ A warm fissure, a lamp line, even a line of heated plate can pull Coldwane towar
 ### What it does to ecology
 Heatvent and Cinderspark both lose their edge inside the front, and Sumpdampen spends longer to spread when the absence is already pulling the heat away from the cracks. The big effect is not a single kill, it is a corridor denial: birds and scouts disappear first because every warm breath turns into a bad trail and nothing tracks the front reliably.
 
-### Why it is not what hunts it first
-The Rimedam drains warmth as a deep aberration and can still nest around pressure, but it works by touch and brood, not absence. The Sallowdrift can flatten feeling over months on the Wastes plains, but it is a void-born ambient sink, not a moving wall that drives a route shut in one pass. Coldwane is movement and unmaking together, and that makes it a brute in the Wastes wayfinding game.
 
 ### Hooks
 

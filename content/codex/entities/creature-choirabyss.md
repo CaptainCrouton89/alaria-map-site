@@ -3,6 +3,7 @@ id: "creature-choirabyss"
 name: "Choirabyss"
 entityType: creature
 blurb: "A colossal abyssal mind in the Slumber Deep that sings through thought, gathering lesser horrors into a court and teaching crews to wreck themselves."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-choirabyss/banner.webp
 tags: ["creature", "aberration", "mind-psychic", "aquatic", "abyssal"]
 weight: major
 atmosphere: cursed

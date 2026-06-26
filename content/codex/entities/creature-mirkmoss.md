@@ -3,6 +3,7 @@ id: "creature-mirkmoss"
 name: "Mirkmoss"
 entityType: creature
 blurb: "A black-green patch that blooms on fresh death, consuming the initial decay before moving on."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-mirkmoss/banner.webp
 tags: ["creature", "forest", "fungal", "plant", "forest-decomposer", "decomposer", "minion"]
 weight: footnote
 atmosphere: nature

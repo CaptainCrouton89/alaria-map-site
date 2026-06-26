@@ -16,23 +16,15 @@ review:
   aiWritten: false
   action: keep
 ---
-### Debt residue
-Seamleeches are not hunters first. They are residue sentries. They appear where an unpaid mark drips into a corridor and wait for the body that can carry it away.
+A seamleech appears in the minutes after a mark splits. It grips cloth and wet iron with a narrow jawline and settles where residue gathers fastest.
 
-A seamleech latches, drains only a measured strip of ritual blood, and leaves a fresh mark on itself and nearby prey. The mark is debt-memory, not soul-memory. One marked wound can feed a brood line if it is not resolved before the next watch.
+The mark on a seamleech acts as the first route cue. It works like a lantern that points to the next turn, and that marked body becomes the next anchor point for a brood. The creature prefers the first dark seam and stays there until an unpaid line starts moving again.
 
-### Position in the chain
-A bloodpact creates the source for the brood. Seamleeches cluster first, then feed into higher pressure events that a seamstalker can exploit. Debtpurge is called when the lines become dense enough that multiple marks move like one flow.
+Hushblooms stay in shadow-friction and spread through silent mats. Tithewardens steer prayer flow and tithe traffic. A seamleech follows blood residue inside corridor faults, then drags bodies into narrow turns where marks are already dense.
 
-### What it is not
-This creature is not a hushbloom. It does not bloom with secret-shade, does not thicken shadow-friction, and does not belong to the hushbloom/wanspit/gloamharrow/mirkspeck/gravepall ecology.
+A single bad transfer at a night watch can seed dozens. Sealing the seep line with cold salt and broken chalk keeps one brood from reaching a second turn, and two clean transfer rites in a row can empty an active seamleech cluster before dawn.
 
-This creature is not a prayer economy parasite. Tithereave, tithewarden, and falsethurible scan devotion current, not blood residue on a corridor mark.
-
-### Encounters
-A single crossing witness can hide a missing oath under a weak ceremony. A seamleech appears by dawn and the watch loses two more men before the second mark can be traced.
-
-An old vessel with one bad seal can seed dozens. Every unclosed transfer leaves more residue, and every residue becomes a brood point. The fix is not force alone; the chain only drops when the original debt is paid or erased by correct ritual witness.
+A market of marked riders with one bad seal often fails first at the same gate every few hours. The crew that burns the transfer line fails to find the creatures if it leaves the seep wet; only a dry substrate and scrubbed fault seams prevent another brood wave.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -41,8 +33,8 @@ WHAT IT IS. creature-seamleech is the CR1 feeder/minion in the required blood-de
 
 CANON SAFETY. Inhabitant plane and region targets are canonical `plane-malstaris` and `region-zylogmus-eternus`. No new planes, no daemon transport claims.
 
-DEDUP CHECK. Explicitly distinct from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall (shade-sequence) and tithereave/tithewarden/falsethurible (prayer-sequence).
+DEDUP CHECK. The creature is set apart from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall through ecology: this one remains in debt residue corridors, while those forms occupy shade ecology. It is also set apart from tithereave/tithewarden/falsethurible by behavior: this one follows residue cues, they follow devotion channels.
 
-EDGE DECISION. Two canonical outward edges are used to ground origin and habitat.
+EDGE DECISION. Two canonical edges ground origin and habitat.
 
-ROLE/STAT. frontmatter role minion with `creature-seamleech-dnd5e-standard` CR1.
+HEAD ACCOUNTING. Ledger delta consumed: -leech. ROLE/STAT. frontmatter role minion with `creature-seamleech-dnd5e-standard` CR1.

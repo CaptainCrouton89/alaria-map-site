@@ -3,6 +3,7 @@ id: "creature-leather-skeleton"
 name: "Leather Skeleton"
 entityType: creature
 blurb: "Leather skeletons look like horribly malnourished humanoids—just skin and bones."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-leather-skeleton/banner.webp
 tags: ["monster"]
 sources:
   - "bestiary/Leather Skeleton.md"

@@ -25,5 +25,5 @@ actions:
     text: "The steamspore makes two Spore Jets."
   - name: "Spore Jet"
     text: "*Ranged Weapon Attack:* +5 to hit, range 40/120 ft., one target. *Hit:* 10 (2d6 + 3) poison damage, and the target must succeed on a DC 12 Constitution saving throw or be poisoned for 1 minute. A poisoned creature has disadvantage on Wisdom (Perception) checks and cannot effectively hide until the effect ends."
-  - name: "Cloud Shear"
-    text: "The steamspore exhales a 15-foot cone of black vapor at one point it can see within 30 feet. Each creature in the cone takes 5 (1d10) poison damage, and the area becomes heavily obscured for 1 round from the steamspore's side; creatures in the cone have disadvantage on concentration checks. (Recharge 5-6)"
+  - name: "Cloud Shear (Recharge 5-6)"
+    text: "The steamspore exhales a 15-foot cone of black vapor at one point it can see within 30 feet. Each creature in the cone takes 5 (1d10) poison damage, and the area becomes heavily obscured for 1 round from the steamspore's side; creatures in the cone have disadvantage on concentration checks."

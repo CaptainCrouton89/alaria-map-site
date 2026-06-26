@@ -3,6 +3,7 @@ id: "creature-wanmatins"
 name: "Wanmatins"
 entityType: creature
 blurb: "Drifting motes of condensed prayer-spray that shed off the orphan-song at the Celestia seam; when they thicken, a collapse is coming."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-wanmatins/banner.webp
 tags: ["creature", "celestia", "psy-magic", "mote", "minion"]
 weight: footnote
 atmosphere: sacred

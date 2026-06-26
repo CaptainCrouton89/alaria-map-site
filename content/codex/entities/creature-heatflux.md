@@ -23,10 +23,6 @@ A Heatflux starts by pulling at things that still carry forge residue. Emberwick
 ### Why this chamber changes every season
 Once one round is cleared, the first ring cools, the forges go still, and crews can move. Then the second ring forms from the same broken core in three hours. The third does not fail. If Heatflux is driven from the updraft, the forges become usable for a narrow window, but the seam has not been closed and the same pressure returns with a cold, patient force when the season turns. The clearance buys time only, never peace.
 
-### What it is not
-Heatflux is not a Sunscour. Sunscour is a dune-scale storm and uses broad weather; Heatflux is forge-room architecture and never leaves its underbelly shelf unless the room breaks it.
-It is not a Forgestoker. The Forgestoker still sorts tools and stock with a frozen memory of a command; Heatflux does not sort anything, and it does not care whether what it lifts is a maker or a trespasser.
-
 ### Hooks
 
 *The season you are not allowed to lose.*

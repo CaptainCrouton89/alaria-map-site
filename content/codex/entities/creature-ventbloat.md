@@ -26,7 +26,7 @@ It is not the Falsethurible. The falsethurible rides live prayer and bends its d
 
 ### Hooks
 
-*The breath that returns as fire.* A temple caravan reports that every altar visit now ends with an invisible cough and a ring of dead birds around the brazier. The first sign of the culprit is not an attack but a dry crack along the wall where a ventbloat has swollen the seam pocket. Find and collapse that pocket and the spray stops reaching the procession; ignore it and the ventbloat learns a new arc and starts lining the next corridor.
+*The breath that returns as fire.* A temple caravan reports that every altar visit now ends with an invisible cough and a ring of dead birds around the brazier. The first sign is a dry crack along the wall where a ventbloat has swollen the seam pocket. Find and collapse that pocket and the spray stops reaching the procession; ignore it and the ventbloat learns a new arc and starts lining the next corridor.
 
 *The false clean-room.* A steward has moved all altars into a new sealed wing and found the old wing still dead for three days. Nobody died in the old wing, yet every worker there now hears a bell in one ear before every sacrifice and drops blood pressure in the minutes after. A ventbloat sitting in the abandoned seam still draws and vents the old injury-pattern from the previous altar, and only a full spill-seal with a pressure pin will keep the corridor from being emptied into the next month of labor.
 
@@ -45,6 +45,8 @@ DEDUP / "WHAT IT IS NOT". Clear distinction from `creature-falsethurible.md` and
 
 EDGE CHOICE. `cosmology/inhabits → plane-phlethageros` only. Its physiology is fixed to the slab-underside pressure behavior of that plane. Reverse effects are inferred by build.
 
-FOOD-WEB. The creature eats spilled pain-scab after a sacrifice, then opens a corridor cue for larger predators that can ride fresh residue. A sacrificial rite that is repeated at one node draws ventbloat pressure, and bloodglut follows once the first spill has dried enough to hold a moted layer. Inverse, its sprays are what push people into the same lanes where a sacrifice-skimmer later takes the untouched offering.
+FOOD-WEB. The creature eats spilled pain-scab after a sacrifice, then opens a corridor cue for larger predators that can ride fresh residue. A sacrificial rite that is repeated at one node draws ventbloat pressure, and bloodglut follows once the first spill has dried enough to hold a moted layer.
+
+RESOLUTION BEAT = NONE. The live lever is bait-and-relocate: a ventbloat that cannot find fresh residue for 24 hours goes dormant and can be moved or destroyed safely. Lure it to a cold, dead seam with a false spill, wait a day, and it hardens into an inert lump. This is a fieldcraft/timing lever, distinct from the goreflense's cadence-change and from simple extermination.
 
 NAME: `Ventbloat` uses the assigned reserved head `-bloat` with a one-syllable noun body.

@@ -3,6 +3,7 @@ id: "creature-lodebound"
 name: "Lodebound"
 entityType: creature
 blurb: "Uline deep-miners into whom Golus fused when a Wurmspine gallery struck a live earth seam and came down: animate but not living, heavy and stuck."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-lodebound/banner.webp
 tags: ["creature", "earth", "haunting", "dwarf", "threat"]
 weight: standard
 atmosphere: cursed

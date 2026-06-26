@@ -25,9 +25,6 @@ A quakeburrow moves by failing the stone ahead of it. The front of it is a grind
 
 Everything in the lower dark has arranged its life around the quakeburrow's slow circuits, most of all the things that are nominally in charge. The Underfold, the fungal colony that farms the upper galleries of Nykthos, herds its stock as much to keep them clear of the quakeburrow's lanes as for any other reason; a fold built across a path the brute is due to grind through is a fold the colony loses whole, herd and all, in a single afternoon of falling stone. The smaller fauna read the grinding the way surface beasts read weather and clear out ahead of it, so that a stretch of the deep goes strangely empty for days before a quakeburrow comes through and fills again behind it. It does not hunt, exactly. It eats the rock it breaks and whatever was living in the rock it breaks, and the difference between being its prey and being in its way is a difference it has never once needed to draw.
 
-### Not a titan, not a mind
-
-It gets compared to two larger legends, and neither fits. The faultback is a titan of the sea-floor whose moving cracks the ocean bed and raises shoals; it is a creature of the deep water and the open quake, vast beyond the quakeburrow's scale and tied to no cave. And the Underfold, which also rules a stretch of the deep, rules it with a spread mind and a long memory, deciding and routing and remembering. The quakeburrow decides nothing. It has no more mind than it needs to feel the rock and want the next of it, and it rules the deep as the one fact every other thing down there has to plan around. The Underfold thinks about the quakeburrow constantly. The quakeburrow has never thought about the Underfold at all.
 
 ### The roads it leaves
 

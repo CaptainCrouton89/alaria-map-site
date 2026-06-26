@@ -3,6 +3,7 @@ id: "creature-spore-finch"
 name: "Spore Finch"
 entityType: creature
 blurb: "A tiny forest bird that eats Choirhusk fruiting bodies and carries living spores onto clearings through its down-fluff and seed gut."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-spore-finch/banner.webp
 tags: ["creature", "animal", "forest", "elder-wilds", "gaeic-melodies", "disperser"]
 atmosphere: nature
 weight: minor

@@ -3,6 +3,7 @@ id: "creature-coin-imp"
 name: "Coin Imp"
 entityType: creature
 blurb: "A pet for many merchants in the West."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-coin-imp/banner.webp
 tags: ["monster"]
 sources:
   - "bestiary/Coin Imp.md"

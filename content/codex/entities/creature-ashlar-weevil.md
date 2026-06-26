@@ -3,6 +3,7 @@ id: "creature-ashlar-weevil"
 name: "Ashlar Weevil"
 entityType: creature
 blurb: "A stone-boring beetle that nests in dressed masonry and eats the joints out of it — the reason Nyavminthk Castle keeps shedding its own walls."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-ashlar-weevil/banner.webp
 tags: ["creature", "ruins", "swarm-vermin", "soldier"]
 weight: minor
 atmosphere: dangerous
