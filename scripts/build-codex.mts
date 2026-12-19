@@ -74,6 +74,7 @@ acquireBuildLock();
 
 interface Relation { rel: string; kind: string; target: string; when?: string; note?: string }
 interface Entity {
+  file: string;
   id: string;
   name: string;
   entityType: string;
@@ -151,6 +152,7 @@ for (const file of fs.readdirSync(ENTITIES)) {
   const parsed = matter(fs.readFileSync(path.join(ENTITIES, file), 'utf8'));
   const d = parsed.data as Record<string, unknown>;
   entities.push({
+    file,
     id: String(d.id),
     name: String(d.name ?? ''),
     entityType: String(d.entityType ?? 'uncategorized'),
@@ -778,6 +780,7 @@ const codexEntries: CodexEntry[] = entities.map((e) => {
     ...(typeof e.bannerHeight === 'number' ? { bannerHeight: e.bannerHeight } : {}),
     ...(e.mechanics ? { mechanics: e.mechanics } : {}),
     sourceFile: loreFileOf(e) ?? '',
+    entityFile: e.file,
     sourceHeader: e.name,
     relatedIds: [...related.get(e.id)!],
     ...(e.coordinates ? { mapLocationId: e.id, coordinates: e.coordinates, zoomLevel: e.zoomLevel } : {}),
