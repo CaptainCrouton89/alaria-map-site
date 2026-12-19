@@ -7,8 +7,8 @@ export default function AdminsPage() {
     <main className="mx-auto max-w-2xl px-6 py-16 text-ink">
       <h1 className="mb-2 text-2xl">Admins</h1>
       <p className="mb-8 text-sm opacity-80">
-        Admins can edit codex entries. To invite someone, add their Google email address; they become an admin the next
-        time they sign in with Google on this site.
+        Admins can edit codex entries. Send an invite to any email address. The person opens the link in that email and
+        signs in with Google; the Google account they choose becomes an admin.
       </p>
       <AdminsManager />
     </main>
