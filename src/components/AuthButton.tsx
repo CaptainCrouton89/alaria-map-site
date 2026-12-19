@@ -1,12 +1,12 @@
 'use client';
 
 import { usePathname } from 'next/navigation';
-import { LogIn, LogOut } from 'lucide-react';
+import { LogIn, LogOut, Users } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useAuth } from '@/hooks/useAuth';
 
 export function AuthButton() {
-  const { user, loaded } = useAuth();
+  const { user, canEdit, loaded } = useAuth();
   const pathname = usePathname();
   if (!loaded) return null;
 
@@ -22,6 +22,15 @@ export function AuthButton() {
   }
 
   return (
+    <>
+    {canEdit && (
+      <Button asChild variant="nav" size="sm">
+        <a href="/admins" aria-label="Manage admins">
+          <Users className="w-4 h-4" />
+          <span className="hidden sm:inline">Admins</span>
+        </a>
+      </Button>
+    )}
     <Button
       variant="nav"
       size="sm"
@@ -40,5 +49,6 @@ export function AuthButton() {
       )}
       <span className="hidden sm:inline">Sign out</span>
     </Button>
+    </>
   );
 }

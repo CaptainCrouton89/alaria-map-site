@@ -1,7 +1,8 @@
 import { createHash } from 'crypto';
 import type { NextRequest } from 'next/server';
 import { ADMIN_COOKIE } from './admin-cookie';
-import { getSessionFromRequest, isAdminEmail } from './session';
+import { getSessionFromRequest } from './session';
+import { isAdminEmailAsync } from './admins-store';
 
 // Single hardcoded admin password. Override via the ADMIN_PASSWORD env var in
 // production (set it in the host dashboard). This is deliberately low-security —
@@ -20,10 +21,10 @@ export function verifyPassword(password: string): boolean {
 }
 
 // Admin = signed in with Google as an address in ADMIN_EMAILS, or holding the
-// legacy password cookie.
-export function isAdmin(request: NextRequest): boolean {
+// legacy password cookie. Invited admins (content/admins.json) count too.
+export async function isAdmin(request: NextRequest): Promise<boolean> {
   if (request.cookies.get(ADMIN_COOKIE)?.value === ADMIN_TOKEN) return true;
-  return isAdminEmail(getSessionFromRequest(request)?.email);
+  return isAdminEmailAsync(getSessionFromRequest(request)?.email);
 }
 
 export { ADMIN_COOKIE };

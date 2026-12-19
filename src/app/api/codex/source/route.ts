@@ -15,7 +15,7 @@ function resolve(id: string | null) {
 
 // GET ?id=<entryId> — the entry's raw .md source (admins only).
 export async function GET(request: NextRequest) {
-  if (!isAdmin(request)) return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
+  if (!(await isAdmin(request))) return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
   const r = resolve(request.nextUrl.searchParams.get('id'));
   if (!r) return NextResponse.json({ error: 'unknown entry' }, { status: 404 });
   const src = await readSource(r.file);
@@ -25,7 +25,7 @@ export async function GET(request: NextRequest) {
 
 // PUT { id, text, sha? } — save the entry's .md source.
 export async function PUT(request: NextRequest) {
-  if (!isAdmin(request)) return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
+  if (!(await isAdmin(request))) return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
   const body = (await request.json().catch(() => null)) as { id?: string; text?: string; sha?: string } | null;
   const r = resolve(body?.id ?? null);
   if (!r || typeof body?.text !== 'string') return NextResponse.json({ error: 'bad request' }, { status: 400 });
