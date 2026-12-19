@@ -1,5 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { encodeSession, SESSION_COOKIE, SESSION_MAX_AGE } from '@/lib/session';
+import { acceptInvite, INVITE_COOKIE } from '@/lib/admins-store';
+
+export const runtime = 'nodejs';
 
 // Google redirects here with ?code&state. Exchange the code for an ID token over a
 // direct TLS call to Google, so the token's claims can be trusted without verifying
@@ -39,7 +42,18 @@ export async function GET(request: NextRequest) {
   };
   if (!claims.email_verified) return NextResponse.redirect(new URL('/codex?login=unverified', origin));
 
-  const res = NextResponse.redirect(new URL(next, origin));
+  // Arrived from an invite link: this Google account becomes an admin.
+  const inviteCookie = request.cookies.get(INVITE_COOKIE)?.value;
+  let target = next;
+  if (inviteCookie) {
+    const ok = await acceptInvite(inviteCookie, claims.email).catch((e) => {
+      console.error('invite accept failed', e);
+      return false;
+    });
+    target = ok ? '/invite?status=accepted' : '/invite?status=invalid';
+  }
+
+  const res = NextResponse.redirect(new URL(target, origin));
   res.cookies.set(
     SESSION_COOKIE,
     encodeSession({
@@ -52,5 +66,6 @@ export async function GET(request: NextRequest) {
   );
   res.cookies.delete('alaria_oauth_state');
   res.cookies.delete('alaria_oauth_next');
+  res.cookies.delete(INVITE_COOKIE);
   return res;
 }
