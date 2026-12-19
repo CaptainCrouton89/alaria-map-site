@@ -1,11 +1,10 @@
 {
-  "admins": [],
-  "invites": [
+  "admins": [
     {
-      "id": "a-_sPf-s0dvND2qj",
       "email": "rhyneer.silas@gmail.com",
       "invitedBy": "rhyneer.silas@gmail.com",
-      "sentAt": "2026-12-19T20:17:50.459Z"
+      "acceptedAt": "2026-12-19T20:20:24.463Z"
     }
-  ]
+  ],
+  "invites": []
 }
