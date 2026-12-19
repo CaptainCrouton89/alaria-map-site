@@ -9,6 +9,7 @@ import { CodexChrome } from '@/components/codex/CodexChrome';
 import { Infobox } from '@/components/codex/Infobox';
 import { RoleChip } from '@/components/codex/RoleChip';
 import { Statblock } from '@/components/codex/Statblock';
+import { EntryEditor } from '@/components/codex/EntryEditor';
 
 interface PageProps {
   params: Promise<{ entryId: string }>;
@@ -124,6 +125,7 @@ export default async function EntryPage({ params }: PageProps) {
 
       <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col-reverse gap-10 lg:grid lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
         <main className="min-w-0">
+          <div className="mb-4 flex justify-end"><EntryEditor entryId={entry.id} /></div>
           {entry.role && <RoleChip role={entry.role} />}
           <CodexBody entry={entry} weight={weight} />
           <Statblock statblocks={entry.statblocks} />

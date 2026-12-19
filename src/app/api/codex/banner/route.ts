@@ -102,7 +102,7 @@ function patchCompiled(
 // PATCH { id, position?: string|null, height?: number|null }
 // A field set to null clears the override; omitting it leaves it unchanged.
 export async function PATCH(request: NextRequest) {
-  if (!isAdmin(request)) return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
+  if (!(await isAdmin(request))) return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
 
   const body = (await request.json().catch(() => null)) as {
     id?: unknown;

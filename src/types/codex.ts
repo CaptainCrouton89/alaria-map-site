@@ -135,6 +135,8 @@ export interface CodexEntry {
   /** TTRPG rules text, shown behind a toggle (off by default). */
   mechanics?: string;
   sourceFile: string;
+  /** Entity .md filename under content/codex/entities (the canonical source). */
+  entityFile?: string;
   sourceHeader: string;
   relatedIds?: string[];
   mapLocationId?: string;

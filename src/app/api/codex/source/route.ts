@@ -1,0 +1,45 @@
+import { NextRequest, NextResponse } from 'next/server';
+import { isAdmin } from '@/lib/admin';
+import { getSessionFromRequest } from '@/lib/session';
+import { getEntryById } from '@/lib/codex-data';
+import { readSource, writeSource, safeEntityFile, StaleEditError } from '@/lib/codex-source';
+
+export const runtime = 'nodejs';
+
+function resolve(id: string | null) {
+  if (!id) return null;
+  const entry = getEntryById(id);
+  const file = entry?.entityFile && safeEntityFile(entry.entityFile);
+  return entry && file ? { entry, file } : null;
+}
+
+// GET ?id=<entryId> — the entry's raw .md source (admins only).
+export async function GET(request: NextRequest) {
+  if (!(await isAdmin(request))) return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
+  const r = resolve(request.nextUrl.searchParams.get('id'));
+  if (!r) return NextResponse.json({ error: 'unknown entry' }, { status: 404 });
+  const src = await readSource(r.file);
+  if (!src) return NextResponse.json({ error: 'source file missing' }, { status: 404 });
+  return NextResponse.json({ ...src, name: r.entry.name, remote: !!process.env.GITHUB_TOKEN });
+}
+
+// PUT { id, text, sha? } — save the entry's .md source.
+export async function PUT(request: NextRequest) {
+  if (!(await isAdmin(request))) return NextResponse.json({ error: 'unauthorized' }, { status: 401 });
+  const body = (await request.json().catch(() => null)) as { id?: string; text?: string; sha?: string } | null;
+  const r = resolve(body?.id ?? null);
+  if (!r || typeof body?.text !== 'string') return NextResponse.json({ error: 'bad request' }, { status: 400 });
+
+  const s = getSessionFromRequest(request);
+  try {
+    const result = await writeSource(r.file, body.text, {
+      sha: body.sha,
+      entryName: r.entry.name,
+      author: { name: s?.name ?? 'Alaria admin', email: s?.email ?? 'admin@alariawiki.online' },
+    });
+    return NextResponse.json({ ok: true, ...result });
+  } catch (e) {
+    const status = e instanceof StaleEditError ? 409 : 400;
+    return NextResponse.json({ error: (e as Error).message }, { status });
+  }
+}
