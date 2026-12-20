@@ -36,7 +36,7 @@ export function SystemToggle() {
               type="button"
               onClick={() => setSystem(opt.value)}
               aria-pressed={active}
-              className={`h-7 rounded px-2.5 text-xs font-medium tracking-wide transition-colors ${
+              className={`h-7 cursor-pointer rounded px-2.5 text-xs font-medium tracking-wide transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring ${
                 active
                   ? 'statblock-systemtoggle__on text-[var(--ink)]'
                   : 'text-[var(--ink-muted)] hover:text-[var(--ink)]'
