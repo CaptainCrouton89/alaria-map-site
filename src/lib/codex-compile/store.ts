@@ -60,6 +60,18 @@ export const SCHEMA: string[] = [
      json TEXT NOT NULL,
      hash TEXT NOT NULL
    )`,
+  // Invited admins and pending invites (src/lib/admins-store.ts).
+  `CREATE TABLE IF NOT EXISTS admin (
+     email TEXT PRIMARY KEY,
+     invited_by TEXT,
+     accepted_at TEXT
+   )`,
+  `CREATE TABLE IF NOT EXISTS invite (
+     id TEXT PRIMARY KEY,
+     email TEXT NOT NULL,
+     invited_by TEXT NOT NULL,
+     sent_at TEXT NOT NULL
+   )`,
 ];
 
 /** The sha git gives a file's contents, so a row can be compared with the repo without reading the file. */

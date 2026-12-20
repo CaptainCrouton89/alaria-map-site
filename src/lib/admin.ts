@@ -21,7 +21,7 @@ export function verifyPassword(password: string): boolean {
 }
 
 // Admin = signed in with Google as an address in ADMIN_EMAILS, or holding the
-// legacy password cookie. Invited admins (content/admins.json) count too.
+// legacy password cookie. Invited admins (admins-store.ts) count too.
 export async function isAdmin(request: NextRequest): Promise<boolean> {
   if (request.cookies.get(ADMIN_COOKIE)?.value === ADMIN_TOKEN) return true;
   return isAdminEmailAsync(getSessionFromRequest(request)?.email);

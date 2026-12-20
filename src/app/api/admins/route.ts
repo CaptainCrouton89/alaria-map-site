@@ -50,10 +50,9 @@ export async function POST(request: NextRequest) {
 export async function DELETE(request: NextRequest) {
   if (!(await isAdmin(request))) return deny();
   const body = (await request.json().catch(() => null)) as { email?: string; inviteId?: string } | null;
-  const actor = getSessionFromRequest(request)?.email ?? 'an admin';
   try {
-    if (body?.inviteId) await revokeInvite(body.inviteId, actor);
-    else if (body?.email) await removeAdmin(body.email, actor);
+    if (body?.inviteId) await revokeInvite(body.inviteId);
+    else if (body?.email) await removeAdmin(body.email);
     else return NextResponse.json({ error: 'bad request' }, { status: 400 });
   } catch (e) {
     return NextResponse.json({ error: (e as Error).message }, { status: 502 });

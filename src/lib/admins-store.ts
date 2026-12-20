@@ -2,11 +2,11 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { createHmac, randomBytes, timingSafeEqual } from 'crypto';
 import { adminEmails } from './session';
+import { d1ConfigFromEnv, d1Query, d1Write, type D1Config, type D1Statement } from './codex-compile/d1';
 
-// Admins and pending invites. Stored as content/admins.json in the repo.
-// - Locally (no GITHUB_TOKEN): read and write the file in the checkout.
-// - On Vercel: read and commit it through the GitHub contents API, so a change
-//   takes effect at once instead of after a redeploy.
+// Admins and pending invites.
+// - With the codex database configured (production): the `admin` and `invite` tables in D1.
+// - Without it (local development): content/admins.json in the checkout.
 // The owners in the ADMIN_EMAILS env are always admins and cannot be removed here.
 //
 // An invite is emailed as a link carrying `<id>.<hmac(id)>`. Opening it and signing
@@ -14,8 +14,9 @@ import { adminEmails } from './session';
 // link works once. Revoking an invite deletes its id, which kills the link.
 
 const FILE = 'content/admins.json';
-const REPO = process.env.GITHUB_REPO ?? 'CaptainCrouton89/alaria-map-site';
-const BRANCH = process.env.GITHUB_BRANCH ?? 'main';
+// Every admin check reads the list, and a database query is a network round trip, so the list
+// is held in memory this long. A removed admin can keep access on another server instance
+// until its copy expires.
 const CACHE_MS = 30_000;
 export const INVITE_TTL_MS = 14 * 24 * 60 * 60 * 1000;
 export const INVITE_COOKIE = 'alaria_invite';
@@ -35,24 +36,8 @@ interface Data {
   admins: AdminRow[];
   invites: InviteRow[];
 }
-interface Stored extends Data {
-  sha?: string;
-}
 
-let cache: { at: number; value: Stored } | null = null;
-
-function gh(init?: RequestInit) {
-  return fetch(`https://api.github.com/repos/${REPO}/contents/${FILE}?ref=${BRANCH}`, {
-    ...init,
-    headers: {
-      Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
-      Accept: 'application/vnd.github+json',
-      'X-GitHub-Api-Version': '2022-11-28',
-      ...(init?.headers ?? {}),
-    },
-    cache: 'no-store',
-  });
-}
+let cache: { at: number; value: Data } | null = null;
 
 function parse(text: string): Data {
   const j = JSON.parse(text) as Partial<Data> | string[];
@@ -60,18 +45,34 @@ function parse(text: string): Data {
   return { admins: j.admins ?? [], invites: j.invites ?? [] };
 }
 
-async function load(fresh = false): Promise<Stored> {
+async function loadFromDb(cfg: D1Config): Promise<Data> {
+  const [admins, invites] = await Promise.all([
+    d1Query<{ email: string; invited_by: string | null; accepted_at: string | null }>(
+      cfg, 'SELECT email, invited_by, accepted_at FROM admin ORDER BY accepted_at'),
+    d1Query<{ id: string; email: string; invited_by: string; sent_at: string }>(
+      cfg, 'SELECT id, email, invited_by, sent_at FROM invite ORDER BY sent_at'),
+  ]);
+  return {
+    admins: admins.map((a) => ({
+      email: a.email,
+      ...(a.invited_by ? { invitedBy: a.invited_by } : {}),
+      ...(a.accepted_at ? { acceptedAt: a.accepted_at } : {}),
+    })),
+    invites: invites.map((i) => ({ id: i.id, email: i.email, invitedBy: i.invited_by, sentAt: i.sent_at })),
+  };
+}
+
+async function load(fresh = false): Promise<Data> {
   if (!fresh && cache && Date.now() - cache.at < CACHE_MS) return cache.value;
-  let value: Stored = { admins: [], invites: [] };
-  if (process.env.GITHUB_TOKEN) {
-    const res = await gh();
-    if (res.ok) {
-      const j = (await res.json()) as { content: string; sha: string };
-      value = { ...parse(Buffer.from(j.content, 'base64').toString('utf8')), sha: j.sha };
-    } else if (res.status !== 404) {
-      // Keep the last known list rather than locking everyone out on a GitHub hiccup.
+  const cfg = d1ConfigFromEnv();
+  let value: Data = { admins: [], invites: [] };
+  if (cfg) {
+    try {
+      value = await loadFromDb(cfg);
+    } catch (err) {
+      // Keep the last known list rather than locking everyone out on a database hiccup.
       if (cache && !fresh) return cache.value;
-      throw new Error(`GitHub read failed: ${res.status}`);
+      throw err;
     }
   } else {
     const full = path.resolve(process.cwd(), FILE);
@@ -81,25 +82,12 @@ async function load(fresh = false): Promise<Stored> {
   return value;
 }
 
-async function save(prev: Stored, next: Data, message: string) {
-  const text = JSON.stringify(next, null, 2) + '\n';
-  if (process.env.GITHUB_TOKEN) {
-    const res = await gh({
-      method: 'PUT',
-      body: JSON.stringify({
-        message,
-        content: Buffer.from(text, 'utf8').toString('base64'),
-        sha: prev.sha,
-        branch: BRANCH,
-      }),
-    });
-    if (!res.ok) throw new Error(`GitHub write failed: ${res.status} ${await res.text()}`);
-    const j = (await res.json()) as { content: { sha: string } };
-    cache = { at: Date.now(), value: { ...next, sha: j.content.sha } };
-  } else {
-    fs.writeFileSync(path.resolve(process.cwd(), FILE), text);
-    cache = { at: Date.now(), value: next };
-  }
+/** Apply a change: `statements` to the database, or the whole `next` list to the local file. */
+async function save(next: Data, statements: D1Statement[]) {
+  const cfg = d1ConfigFromEnv();
+  if (cfg) await d1Write(cfg, statements);
+  else fs.writeFileSync(path.resolve(process.cwd(), FILE), JSON.stringify(next, null, 2) + '\n');
+  cache = { at: Date.now(), value: next };
 }
 
 const live = (i: InviteRow) => Date.now() - Date.parse(i.sentAt) < INVITE_TTL_MS;
@@ -156,14 +144,24 @@ export async function createInvite(email: string, invitedBy: string): Promise<In
     sentAt: new Date().toISOString(),
   };
   // One live invite per address: a new one replaces (and so revokes) the old link.
-  const invites = [...d.invites.filter((i) => live(i) && i.email !== invite.email), invite];
-  await save(d, { admins: d.admins, invites }, `admins: invite sent (via site, ${invitedBy})`);
+  // Expired invites are dropped at the same time.
+  const kept = d.invites.filter((i) => live(i) && i.email !== invite.email);
+  const dropped = d.invites.filter((i) => !kept.includes(i));
+  await save({ admins: d.admins, invites: [...kept, invite] }, [
+    ...dropped.map((i) => ({ sql: 'DELETE FROM invite WHERE id = ?', params: [i.id] })),
+    {
+      sql: 'INSERT INTO invite (id, email, invited_by, sent_at) VALUES (?, ?, ?, ?)',
+      params: [invite.id, invite.email, invite.invitedBy, invite.sentAt],
+    },
+  ]);
   return invite;
 }
 
-export async function revokeInvite(id: string, actor: string) {
+export async function revokeInvite(id: string) {
   const d = await load(true);
-  await save(d, { admins: d.admins, invites: d.invites.filter((i) => i.id !== id) }, `admins: invite revoked (via site, ${actor})`);
+  await save({ admins: d.admins, invites: d.invites.filter((i) => i.id !== id) }, [
+    { sql: 'DELETE FROM invite WHERE id = ?', params: [id] },
+  ]);
 }
 
 /** Use up the invite in `token` for the Google account `email`. False when the invite is gone. */
@@ -174,16 +172,22 @@ export async function acceptInvite(token: string | undefined, email: string): Pr
   const invite = d.invites.find((i) => i.id === id && live(i));
   if (!invite) return false;
   const e = email.toLowerCase();
-  const admins = [
-    ...d.admins.filter((a) => a.email !== e),
-    { email: e, invitedBy: invite.invitedBy, acceptedAt: new Date().toISOString() },
-  ];
-  await save(d, { admins, invites: d.invites.filter((i) => i.id !== id) }, 'admins: invite accepted (via site)');
+  const admin: AdminRow = { email: e, invitedBy: invite.invitedBy, acceptedAt: new Date().toISOString() };
+  await save({ admins: [...d.admins.filter((a) => a.email !== e), admin], invites: d.invites.filter((i) => i.id !== id) }, [
+    { sql: 'DELETE FROM invite WHERE id = ?', params: [id] },
+    {
+      sql: `INSERT INTO admin (email, invited_by, accepted_at) VALUES (?, ?, ?)
+            ON CONFLICT (email) DO UPDATE SET invited_by = excluded.invited_by, accepted_at = excluded.accepted_at`,
+      params: [admin.email, admin.invitedBy, admin.acceptedAt],
+    },
+  ]);
   return true;
 }
 
-export async function removeAdmin(email: string, actor: string) {
+export async function removeAdmin(email: string) {
   const e = email.toLowerCase();
   const d = await load(true);
-  await save(d, { admins: d.admins.filter((a) => a.email !== e), invites: d.invites }, `admins: admin removed (via site, ${actor})`);
+  await save({ admins: d.admins.filter((a) => a.email !== e), invites: d.invites }, [
+    { sql: 'DELETE FROM admin WHERE email = ?', params: [e] },
+  ]);
 }
