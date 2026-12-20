@@ -40,18 +40,18 @@ export function WatchCampaign({ discordInvite }: { discordInvite: string }) {
           aria-label="Watch all sessions on YouTube: Renewal by Payneless (opens in a new tab)"
           className="group block rounded-t-xl focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gold"
         >
-          <div className="relative isolate overflow-hidden px-6 pt-32 sm:pt-40">
+          <div className="relative isolate overflow-hidden px-4 min-[360px]:px-6 pt-32 sm:pt-40">
             <Image src={VE_BANNER} alt="" fill unoptimized className="-z-20 object-cover object-[center_30%] motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105" />
             <div className="absolute inset-0 -z-10 bg-linear-to-t from-parchment via-parchment/50 via-30% to-transparent to-75%" />
             <h2 id="campaign-title" className="font-display text-4xl font-semibold">Renewal</h2>
             <p className="mt-1 text-sm text-ink">A D&amp;D campaign by Payneless</p>
           </div>
-          <div className="p-6 pt-4">
+          <div className="px-4 min-[360px]:px-6 pt-4 pb-6">
             <p className="text-base leading-relaxed text-ink">
               Three groups set out on the island of Ve. The locals say that if you sail east, you’ll end up right back where you started.
             </p>
-            <span className="mt-5 flex min-h-11 items-center justify-center gap-2 rounded-md bg-gold px-3 text-sm font-semibold text-parchment-dark transition-colors group-hover:bg-ink group-active:bg-gold-muted">
-              <Play className="size-4 fill-current" aria-hidden="true" />
+            <span className="mt-5 flex min-h-11 items-center justify-center gap-2 rounded-md bg-gold px-2 text-center text-sm font-semibold text-parchment-dark transition-colors group-hover:bg-ink group-active:bg-gold-muted">
+              <Play className="size-4 shrink-0 fill-current" aria-hidden="true" />
               Watch all sessions on YouTube
             </span>
           </div>
@@ -60,7 +60,7 @@ export function WatchCampaign({ discordInvite }: { discordInvite: string }) {
           href={discordInvite}
           target="_blank"
           rel="noopener noreferrer"
-          className="group block border-t border-border bg-parchment-light px-6 py-4 transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gold"
+          className="group block border-t border-border bg-parchment-light px-4 min-[360px]:px-6 py-4 transition-colors hover:bg-secondary/60 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gold"
         >
           <span className="flex items-center gap-1 text-sm font-medium text-gold underline-offset-4 group-hover:underline">
             Want your campaign featured?
@@ -76,7 +76,7 @@ export function WatchCampaign({ discordInvite }: { discordInvite: string }) {
           size="icon"
           aria-label="Close campaign preview"
           onClick={() => dialog.current?.close()}
-          className="absolute right-3 top-3 rounded-full bg-parchment/90"
+          className="absolute right-3 top-3 size-11 rounded-full bg-parchment/90"
         >
           <X aria-hidden="true" />
         </Button>
