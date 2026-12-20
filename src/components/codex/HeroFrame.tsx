@@ -186,6 +186,8 @@ export function HeroFrame({
 
       {/* Dark bottom gradient so the overlay text reads clearly */}
       <div className="pointer-events-none absolute inset-0" style={{ background: gradient }} />
+      {/* Top shade so the breadcrumb and nav stay readable over bright art */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-24" style={{ background: 'linear-gradient(180deg, rgba(15,13,10,0.7), transparent)' }} />
 
       {flourishes && (
         <>

@@ -100,7 +100,7 @@ export function EntityHero({ entry, weight, visual, glanceFacts }: EntityHeroPro
         <div className="absolute top-0 left-0 right-0 z-10 max-w-6xl mx-auto px-6 pt-4">
           <nav
             aria-label="Breadcrumb"
-            className="flex items-center gap-1 text-xs uppercase tracking-[0.12em] text-ink-muted"
+            className="hidden sm:flex items-center gap-1 text-xs uppercase tracking-[0.12em] text-ink-muted"
             style={{ textShadow: '0 1px 6px rgba(0,0,0,0.9)' }}
           >
             <Link href="/codex" className="hover:text-gold transition-colors">Codex</Link>

@@ -191,9 +191,9 @@ export function Infobox({ entry, visual, neighborCoords = {}, adventuresHere = [
           </div>
         )}
 
-        {/* Quick facts */}
+        {/* Quick facts — the type already sits under the name in the header */}
+        {(partOf || contains.length > 0) && (
         <dl className="divide-y divide-border/60">
-          <Fact label="Type">{typeLabel(entry)}</Fact>
           {partOf && (
             <Fact label="Region">
               <Link href={`/codex/${partOf.id}`} className="text-gold hover:text-[#f3dd8a] underline underline-offset-2 decoration-gold-muted">
@@ -205,10 +205,11 @@ export function Infobox({ entry, visual, neighborCoords = {}, adventuresHere = [
             <Fact label="Contains">{contains.length.toLocaleString()} {contains.length === 1 ? 'place' : 'places'}</Fact>
           )}
         </dl>
+        )}
 
         {/* Relations */}
         {hasRelations ? (
-          <div className="mt-4 pt-4 border-t border-border flex flex-col gap-4">
+          <div className={`flex flex-col gap-4 ${partOf || contains.length > 0 || entry.coordinates ? 'mt-4 pt-4 border-t border-border' : ''}`}>
             {/* Borders, visualised */}
             {borderRefs.length > 0 && (
               <div className="flex flex-col gap-2">

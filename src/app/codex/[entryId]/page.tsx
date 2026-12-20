@@ -104,8 +104,7 @@ export default async function EntryPage({ params }: PageProps) {
   type GlanceFact = { label: string; value: string; href?: string };
   const glanceFacts: GlanceFact[] = [];
 
-  glanceFacts.push({ label: 'Type', value: entryTypeLabel });
-
+  // The type already shows in the hero's eyebrow and the infobox, so the strip starts after it.
   if (entry.entityCategory && ENTITY_CATEGORY_LABELS[entry.entityCategory]) {
     glanceFacts.push({ label: 'Category', value: ENTITY_CATEGORY_LABELS[entry.entityCategory] });
   }
