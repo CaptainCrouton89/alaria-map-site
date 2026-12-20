@@ -14,7 +14,6 @@ export function EntryEditor({ entryId }: { entryId: string }) {
   const [text, setText] = useState('');
   const [original, setOriginal] = useState('');
   const [sha, setSha] = useState<string | undefined>();
-  const [remote, setRemote] = useState(false);
   const [status, setStatus] = useState<{ kind: 'idle' | 'loading' | 'saving' | 'saved' | 'error'; msg?: string }>({ kind: 'idle' });
 
   useEffect(() => {
@@ -26,7 +25,6 @@ export function EntryEditor({ entryId }: { entryId: string }) {
         setText(j.text);
         setOriginal(j.text);
         setSha(j.sha);
-        setRemote(!!j.remote);
         setStatus({ kind: 'idle' });
       })
       .catch((e) => setStatus({ kind: 'error', msg: e.message }));
@@ -48,12 +46,8 @@ export function EntryEditor({ entryId }: { entryId: string }) {
       setStatus({ kind: 'error', msg: j.error ?? `HTTP ${r.status}` });
       return;
     }
-    if (j.mode === 'local') {
-      window.location.reload();
-      return;
-    }
-    setOriginal(text);
-    setStatus({ kind: 'saved', msg: 'Saved. The site redeploys with this change in about two minutes.' });
+    // The save is already live: reload so the page shows it.
+    window.location.reload();
   }
 
   function close() {
@@ -94,7 +88,7 @@ export function EntryEditor({ entryId }: { entryId: string }) {
                 disabled={!dirty || status.kind === 'saving' || status.kind === 'loading'}
                 className="rounded bg-gold/90 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.1em] text-black disabled:opacity-40"
               >
-                {status.kind === 'saving' ? 'Saving…' : remote ? 'Save & publish' : 'Save'}
+                {status.kind === 'saving' ? 'Saving…' : 'Save'}
               </button>
               <button type="button" onClick={close} aria-label="Close editor" className="p-1.5 text-ink-muted hover:text-ink">
                 <X className="w-4 h-4" />

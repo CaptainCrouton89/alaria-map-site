@@ -3,8 +3,14 @@ import * as fs from 'fs';
 import * as path from 'path';
 import matter from 'gray-matter';
 import { isAdmin } from '@/lib/admin';
+import { getSessionFromRequest } from '@/lib/session';
+import { d1ConfigFromEnv } from '@/lib/codex-compile/d1';
+import { readEntitySource } from '@/lib/codex-compile/store';
+import { writeSource } from '@/lib/codex-source';
 
-// Admin-only, local-authoring endpoint: persist hero-banner crop overrides
+export const maxDuration = 60;
+
+// Admin-only endpoint: persist hero-banner crop overrides
 // (bannerPosition / bannerHeight) for a codex entity.
 //
 // The canonical source is the entity .md frontmatter (per CLAUDE.md), so we
@@ -14,6 +20,9 @@ import { isAdmin } from '@/lib/admin';
 // then mirror the same two scalar fields into the generated compiled.json so
 // the change shows on reload without a full `build-codex` run; build-codex now
 // reads these fields too, so a later full rebuild regenerates them identically.
+//
+// With the database configured, the entity's source row is edited instead and saved
+// through the same path as the entry editor (src/lib/codex-source.ts).
 
 const ENTITIES_DIR = path.resolve(process.cwd(), 'content/codex/entities');
 const COMPILED_PATH = path.resolve(process.cwd(), 'data/codex/compiled.json');
@@ -136,10 +145,12 @@ export async function PATCH(request: NextRequest) {
     return NextResponse.json({ error: 'Nothing to update' }, { status: 400 });
   }
 
-  const file = findFile(id);
-  if (!file) return NextResponse.json({ error: `Entity not found: ${id}` }, { status: 404 });
+  const db = d1ConfigFromEnv();
+  const row = db ? await readEntitySource(db, { id }) : null;
+  const file = db ? null : findFile(id);
+  if (!row && !file) return NextResponse.json({ error: `Entity not found: ${id}` }, { status: 404 });
 
-  let src = fs.readFileSync(file, 'utf8');
+  let src = row ? row.text : fs.readFileSync(file!, 'utf8');
   if (position !== undefined) {
     const next = setFrontmatterScalar(src, 'bannerPosition', position === null ? null : `"${position}"`);
     if (next === null) return NextResponse.json({ error: 'No frontmatter in entity file' }, { status: 500 });
@@ -150,9 +161,17 @@ export async function PATCH(request: NextRequest) {
     if (next === null) return NextResponse.json({ error: 'No frontmatter in entity file' }, { status: 500 });
     src = next;
   }
-  fs.writeFileSync(file, src);
 
-  patchCompiled(id, position, height);
+  if (row) {
+    // Database mode: the same save path as the entry editor.
+    const s = getSessionFromRequest(request);
+    await writeSource(row.file, src, {
+      author: { name: s?.name ?? 'Alaria admin', email: s?.email ?? 'admin@alariawiki.online' },
+    });
+  } else {
+    fs.writeFileSync(file!, src);
+    patchCompiled(id, position, height);
+  }
 
   return NextResponse.json({
     success: true,

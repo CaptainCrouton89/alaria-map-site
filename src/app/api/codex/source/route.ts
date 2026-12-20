@@ -5,6 +5,8 @@ import { getEntryById } from '@/lib/codex-data';
 import { readSource, writeSource, safeEntityFile, StaleEditError } from '@/lib/codex-source';
 
 export const runtime = 'nodejs';
+// A save loads every source and recompiles the whole codex.
+export const maxDuration = 60;
 
 async function resolve(id: string | null) {
   if (!id) return null;
@@ -20,7 +22,7 @@ export async function GET(request: NextRequest) {
   if (!r) return NextResponse.json({ error: 'unknown entry' }, { status: 404 });
   const src = await readSource(r.file);
   if (!src) return NextResponse.json({ error: 'source file missing' }, { status: 404 });
-  return NextResponse.json({ ...src, name: r.entry.name, remote: !!process.env.GITHUB_TOKEN });
+  return NextResponse.json({ ...src, name: r.entry.name, });
 }
 
 // PUT { id, text, sha? } — save the entry's .md source.
@@ -34,7 +36,6 @@ export async function PUT(request: NextRequest) {
   try {
     const result = await writeSource(r.file, body.text, {
       sha: body.sha,
-      entryName: r.entry.name,
       author: { name: s?.name ?? 'Alaria admin', email: s?.email ?? 'admin@alariawiki.online' },
     });
     return NextResponse.json({ ok: true, ...result });

@@ -9,8 +9,8 @@ import type { CodexOutputName } from '@/lib/codex-compile/store';
  * Server-only access to the compiled codex.
  *
  * With the database configured (CLOUDFLARE_ACCOUNT_ID, CODEX_D1_DATABASE_ID, CODEX_D1_TOKEN) it
- * reads compiled rows from Cloudflare D1 through Next's data cache, tagged CODEX_CACHE_TAG;
- * /api/codex/revalidate drops that cache after an import. Without it (local development) it
+ * reads compiled rows from Cloudflare D1 through Next's data cache. /api/codex/revalidate drops
+ * that cache after an import; a site save drops the entries it changed. Without it (local development) it
  * reads the files scripts/build-codex.mts writes.
  *
  * The codex navigates by relation, so this is a flat id index — there is no category tree.
@@ -36,14 +36,21 @@ function loadFile(): Compiled {
   return fileCache;
 }
 
-const dbEntry = unstable_cache(
-  async (id: string): Promise<CodexEntry | null> => {
-    const rows = await d1Query<{ json: string }>(d1ConfigFromEnv()!, 'SELECT json FROM entity_compiled WHERE id = ?', [id]);
-    return rows[0] ? (JSON.parse(rows[0].json) as CodexEntry) : null;
-  },
-  ['codex-entry'],
-  { tags: [CODEX_CACHE_TAG] },
-);
+export const entryCacheTag = (id: string) => `codex-entry:${id}`;
+export const outputCacheTag = (name: CodexOutputName) => `codex-output:${name}`;
+
+// Each cached value carries CODEX_CACHE_TAG (dropped after an import) and its own tag (dropped
+// after a site save that changed it).
+function dbEntry(id: string): Promise<CodexEntry | null> {
+  return unstable_cache(
+    async (): Promise<CodexEntry | null> => {
+      const rows = await d1Query<{ json: string }>(d1ConfigFromEnv()!, 'SELECT json FROM entity_compiled WHERE id = ?', [id]);
+      return rows[0] ? (JSON.parse(rows[0].json) as CodexEntry) : null;
+    },
+    ['codex-entry', id],
+    { tags: [CODEX_CACHE_TAG, entryCacheTag(id)] },
+  )();
+}
 
 // Not cached: a common tag returns more than the 2 MB a cached value may hold.
 async function dbEntriesByTag(needle: string): Promise<CodexEntry[]> {
@@ -55,14 +62,16 @@ async function dbEntriesByTag(needle: string): Promise<CodexEntry[]> {
   return rows.map((r) => JSON.parse(r.json) as CodexEntry);
 }
 
-const dbOutput = unstable_cache(
-  async (name: CodexOutputName): Promise<string | null> => {
-    const rows = await d1Query<{ json: string }>(d1ConfigFromEnv()!, 'SELECT json FROM codex_output WHERE name = ?', [name]);
-    return rows[0]?.json ?? null;
-  },
-  ['codex-output'],
-  { tags: [CODEX_CACHE_TAG] },
-);
+function dbOutput(name: CodexOutputName): Promise<string | null> {
+  return unstable_cache(
+    async (): Promise<string | null> => {
+      const rows = await d1Query<{ json: string }>(d1ConfigFromEnv()!, 'SELECT json FROM codex_output WHERE name = ?', [name]);
+      return rows[0]?.json ?? null;
+    },
+    ['codex-output', name],
+    { tags: [CODEX_CACHE_TAG, outputCacheTag(name)] },
+  )();
+}
 
 export async function getEntryById(id: string): Promise<CodexEntry | undefined> {
   if (d1ConfigFromEnv()) return (await dbEntry(id)) ?? undefined;
