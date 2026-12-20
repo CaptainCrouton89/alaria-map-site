@@ -168,7 +168,8 @@ export async function importSources(
     d1Query<{ file: string; source: string }>(cfg, 'SELECT file, source FROM entity WHERE source_sha != git_sha'),
   ]);
   const now = new Date().toISOString();
-  const fileTime = opts.fileTime ?? now;
+  // Normalised to UTC: a commit timestamp may carry a zone offset, and the comparison below is on text.
+  const fileTime = opts.fileTime ? new Date(opts.fileTime).toISOString() : now;
   const writes: D1Statement[] = [];
   const rowByFile = new Map(entityRows.map((r) => [r.file, r]));
   const siteText = new Map(unexported.map((r) => [r.file, r.source]));
