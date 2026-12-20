@@ -7,11 +7,13 @@
  *
  * Only rows whose file changed are written, so a repeat run with no changes writes nothing.
  * With CODEX_SITE_URL and CODEX_REVALIDATE_SECRET set, it then calls the site's revalidate endpoint.
+ * With GITHUB_TOKEN set, it then commits site saves that are not in the repo yet.
  */
 import * as fs from 'fs';
 import * as path from 'path';
 import { d1ConfigFromEnv } from '../src/lib/codex-compile/d1.ts';
 import { importSources } from '../src/lib/codex-compile/store.ts';
+import { exportUnexported, gitHubTargetFromEnv } from '../src/lib/codex-compile/export.ts';
 import type { CodexSourceFile } from '../src/lib/codex-compile/compile.ts';
 
 const REPO = path.resolve(import.meta.dirname, '..');
@@ -36,11 +38,12 @@ const result = await importSources(
     entities: readSources(path.join(REPO, 'content/codex/entities'), '.md'),
     statblocks: readSources(path.join(REPO, 'content/codex/stats'), '.yaml'),
   },
-  { author: process.env.CODEX_IMPORT_AUTHOR ?? 'file import', log: quiet },
+  { author: process.env.CODEX_IMPORT_AUTHOR ?? 'file import', fileTime: process.env.CODEX_FILE_TIME, log: quiet },
 );
-console.log(JSON.stringify(result));
+const { change, ...summary } = result;
+console.log(JSON.stringify(summary));
 
-const changed = result.compiled.written + result.compiled.deleted + result.outputs.length > 0;
+const changed = change.ids.length + change.outputs.length > 0;
 const site = process.env.CODEX_SITE_URL;
 const secret = process.env.CODEX_REVALIDATE_SECRET;
 if (changed && site && secret) {
@@ -54,3 +57,8 @@ if (changed && site && secret) {
   }
   console.log('Site cache dropped.');
 }
+
+// Commit any site save that is not in the repo yet (a commit that failed earlier, or a site
+// version that stood against an older file).
+const gh = gitHubTargetFromEnv();
+if (gh) console.log(JSON.stringify({ export: await exportUnexported(cfg, gh) }));

@@ -3,51 +3,36 @@ import * as path from 'path';
 import { execFile } from 'child_process';
 import { promisify } from 'util';
 import matter from 'gray-matter';
+import { after } from 'next/server';
+import { revalidateTag } from 'next/cache';
+import { d1ConfigFromEnv } from '@/lib/codex-compile/d1';
+import { readEntitySource, saveEntity, StaleSaveError } from '@/lib/codex-compile/store';
+import { exportUnexported, gitHubTargetFromEnv } from '@/lib/codex-compile/export';
+import { entryCacheTag, outputCacheTag } from '@/lib/codex-data';
 
-// Reads and writes a codex entity's canonical .md file.
-// - Locally (no GITHUB_TOKEN): write the file in the checkout and re-run the codex
-//   generator, so the change shows on reload.
-// - On Vercel (GITHUB_TOKEN set; the filesystem is read-only): commit the file to
-//   the repo's production branch through the GitHub contents API. That push
-//   redeploys the site, and the build regenerates the compiled codex.
+// Reads and writes a codex entity's source (frontmatter + markdown).
+// - With the database configured: the row in the database is the source. A save writes it,
+//   recompiles, drops the cached pages it changed, and after responding commits the markdown
+//   file to the repo so the files stay an up-to-date export.
+// - Without it (local development): write the file in the checkout and re-run the codex build.
 
 const ENTITIES_DIR = path.resolve(process.cwd(), 'content/codex/entities');
-const REPO = process.env.GITHUB_REPO ?? 'CaptainCrouton89/alaria-map-site';
-const BRANCH = process.env.GITHUB_BRANCH ?? 'main';
 const run = promisify(execFile);
 
 export function safeEntityFile(file: string): string | null {
   return /^[a-z0-9][a-z0-9._-]*\.md$/i.test(file) && !file.includes('..') ? file : null;
 }
 
-async function gh(pathname: string, init?: RequestInit) {
-  return fetch(`https://api.github.com/repos/${REPO}/${pathname}`, {
-    ...init,
-    headers: {
-      Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
-      Accept: 'application/vnd.github+json',
-      'X-GitHub-Api-Version': '2022-11-28',
-      ...(init?.headers ?? {}),
-    },
-    cache: 'no-store',
-  });
-}
-
 export interface SourceFile {
   file: string;
   text: string;
-  /** GitHub blob sha (remote mode) — sent back on save to reject a stale overwrite. */
+  /** Database mode: the version this text is — sent back on save to reject a stale overwrite. */
   sha?: string;
 }
 
 export async function readSource(file: string): Promise<SourceFile | null> {
-  if (process.env.GITHUB_TOKEN) {
-    const res = await gh(`contents/content/codex/entities/${encodeURIComponent(file)}?ref=${BRANCH}`);
-    if (res.status === 404) return null;
-    if (!res.ok) throw new Error(`GitHub read failed: ${res.status}`);
-    const j = (await res.json()) as { content: string; sha: string };
-    return { file, text: Buffer.from(j.content, 'base64').toString('utf8'), sha: j.sha };
-  }
+  const db = d1ConfigFromEnv();
+  if (db) return readEntitySource(db, { file });
   const full = path.join(ENTITIES_DIR, file);
   if (!fs.existsSync(full)) return null;
   return { file, text: fs.readFileSync(full, 'utf8') };
@@ -58,27 +43,32 @@ export class StaleEditError extends Error {}
 export async function writeSource(
   file: string,
   text: string,
-  opts: { sha?: string; author: { name: string; email: string }; entryName: string },
-): Promise<{ mode: 'github' | 'local'; commitUrl?: string }> {
-  // Refuse text the generator cannot parse, so one bad save cannot break the build.
+  opts: { sha?: string; author: { name: string; email: string } },
+): Promise<{ mode: 'database' | 'local' }> {
+  // Refuse text the compile cannot parse, so one bad save cannot break the codex.
   const parsed = matter(text);
   if (parsed.data?.id == null) throw new Error('Frontmatter must keep its `id` field');
 
-  if (process.env.GITHUB_TOKEN) {
-    const res = await gh(`contents/content/codex/entities/${encodeURIComponent(file)}`, {
-      method: 'PUT',
-      body: JSON.stringify({
-        message: `codex: edit ${opts.entryName} (via site, ${opts.author.email})`,
-        content: Buffer.from(text, 'utf8').toString('base64'),
-        sha: opts.sha,
-        branch: BRANCH,
-        author: opts.author,
-      }),
-    });
-    if (res.status === 409 || res.status === 422) throw new StaleEditError('The entry changed since you opened it');
-    if (!res.ok) throw new Error(`GitHub write failed: ${res.status} ${await res.text()}`);
-    const j = (await res.json()) as { commit: { html_url: string } };
-    return { mode: 'github', commitUrl: j.commit.html_url };
+  const db = d1ConfigFromEnv();
+  if (db) {
+    const quiet = { info: () => {}, warn: () => {}, error: () => {} };
+    let change;
+    try {
+      change = await saveEntity(db, { file, text, expectedSha: opts.sha, author: opts.author.email, log: quiet });
+    } catch (e) {
+      if (e instanceof StaleSaveError) throw new StaleEditError(e.message);
+      throw e;
+    }
+    for (const id of change.ids) revalidateTag(entryCacheTag(id), { expire: 0 });
+    for (const name of change.outputs) revalidateTag(outputCacheTag(name), { expire: 0 });
+
+    const gh = gitHubTargetFromEnv();
+    if (gh) {
+      // A failed commit does not fail the save: the row stays marked as not exported and the
+      // next save or import commits it.
+      after(() => exportUnexported(db, gh).catch((e) => console.error('[codex] export to GitHub failed:', e)));
+    }
+    return { mode: 'database' };
   }
 
   fs.writeFileSync(path.join(ENTITIES_DIR, file), text);
