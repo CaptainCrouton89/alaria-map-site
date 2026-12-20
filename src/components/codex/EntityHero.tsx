@@ -11,7 +11,7 @@ const TYPE_LABELS: Record<string, string> = {
   city: 'City', town: 'Town', village: 'Village', fortress: 'Fortress',
   ruins: 'Ruin', poi: 'Landmark', nation: 'Nation', faction: 'Organization',
   deity: 'Deity', plane: 'Plane', event: 'Event', era: 'Era', person: 'Person',
-  artifact: 'Artifact', race: 'People', creature: 'Creature', template: 'Template',
+  adventure: 'Adventure', artifact: 'Artifact', race: 'People', creature: 'Creature', template: 'Template',
 };
 
 const ENTITY_CATEGORY_LABELS: Record<string, string> = {
@@ -61,6 +61,8 @@ interface EntityHeroProps {
   weight: EntryWeight;
   visual: AtmosphereVisual;
   glanceFacts: GlanceFact[];
+  /** First breadcrumb link. Defaults to the codex; adventures point at their own index. */
+  root?: { href: string; label: string };
 }
 
 /**
@@ -68,7 +70,7 @@ interface EntityHeroProps {
  * breadcrumb at top, and at bottom-left: seal + title + type + blurb epigraph +
  * tag chips. Followed directly by a horizontal "at a glance" stat strip.
  */
-export function EntityHero({ entry, weight, visual, glanceFacts }: EntityHeroProps) {
+export function EntityHero({ entry, weight, visual, glanceFacts, root = { href: '/codex', label: 'Codex' } }: EntityHeroProps) {
   const w = WEIGHT_STYLE[weight];
   const parent = entry.partOf ?? null;
   const accent = atmosRgba(visual, 1);
@@ -103,7 +105,7 @@ export function EntityHero({ entry, weight, visual, glanceFacts }: EntityHeroPro
             className="hidden sm:flex items-center gap-1 text-xs uppercase tracking-[0.12em] text-ink-muted"
             style={{ textShadow: '0 1px 6px rgba(0,0,0,0.9)' }}
           >
-            <Link href="/codex" className="hover:text-gold transition-colors">Codex</Link>
+            <Link href={root.href} className="hover:text-gold transition-colors">{root.label}</Link>
             {parent && (
               <>
                 <ChevronRight className="w-3 h-3 opacity-60" />
@@ -119,7 +121,7 @@ export function EntityHero({ entry, weight, visual, glanceFacts }: EntityHeroPro
 
         {/* Bottom overlay content */}
         <div
-          className={`absolute bottom-0 left-0 right-0 z-10 max-w-6xl mx-auto px-6 pb-8 pt-12 ${w.centered ? 'text-center' : ''}`}
+          className={`relative z-10 w-full max-w-6xl mx-auto px-6 pb-8 pt-36 md:pt-24 ${w.centered ? 'text-center' : ''}`}
         >
           {/* Seal + title row */}
           <div className={`flex items-center gap-3 ${w.centered ? 'flex-col' : ''}`}>

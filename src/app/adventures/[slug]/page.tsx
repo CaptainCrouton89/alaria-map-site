@@ -56,6 +56,7 @@ export default async function AdventurePage({ params }: PageProps) {
     name: adv.title,
     category: '',
     section: '',
+    entityType: 'adventure',
     tags: adv.tags ?? [],
     content: adv.content,
     sourceFile: '',
@@ -85,7 +86,13 @@ export default async function AdventurePage({ params }: PageProps) {
     >
       <CodexChrome active="adventures" />
 
-      <EntityHero entry={heroEntry} weight={weight} visual={visual} glanceFacts={glanceFacts} />
+      <EntityHero
+        entry={heroEntry}
+        weight={weight}
+        visual={visual}
+        glanceFacts={glanceFacts}
+        root={{ href: '/adventures', label: 'Adventures' }}
+      />
 
       <div className="mx-auto flex max-w-6xl flex-col-reverse gap-10 px-6 py-10 lg:grid lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
         <main className="min-w-0">
