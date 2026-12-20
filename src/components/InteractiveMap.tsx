@@ -130,8 +130,8 @@ export function InteractiveMap({
     //   delta == 1 → one zoom closer in — slightly faded
     //   anything else → hidden
     const tierFor = (delta: number) => {
-      if (delta === 0) return { size: 28, svg: 18, iconOpacity: 1, bgOpacity: 0.85, badgeOpacity: 1 };
-      if (delta === 1) return { size: 24, svg: 16, iconOpacity: 0.85, bgOpacity: 0.55, badgeOpacity: 0.8 };
+      if (delta === 0) return { size: 28, svg: 18, iconOpacity: 1, bgOpacity: 1, badgeOpacity: 1 };
+      if (delta === 1) return { size: 24, svg: 16, iconOpacity: 0.85, bgOpacity: 0.8, badgeOpacity: 0.8 };
       return null;
     };
 
@@ -142,7 +142,7 @@ export function InteractiveMap({
       const [x, y] = location.coordinates;
       const color = LOCATION_COLORS[location.type];
       const isSelected = location.id === selectedLocationId;
-      const iconSvg = getLocationIconSvgV2(location.type, color);
+      const iconSvg = getLocationIconSvgV2(location.type);
 
       // Match /pin's coordinate system: image-y stored as-is, placed at -y in CRS.Simple
       const latLng: L.LatLngExpression = [-y, x];
@@ -285,9 +285,9 @@ export function InteractiveMap({
           position: absolute;
           inset: 0;
           border-radius: 50%;
-          background: rgba(250, 248, 243, 0.85);
+          background: #f6f0e1;
           border: 1.5px solid var(--marker-color);
-          box-shadow: 0 1px 2px rgba(0,0,0,0.18);
+          box-shadow: 0 0 0 1px rgba(44,36,22,0.35), 0 1px 3px rgba(0,0,0,0.35);
           z-index: 0;
           transition: opacity 120ms ease, border-width 120ms ease, box-shadow 120ms ease;
         }
@@ -298,6 +298,7 @@ export function InteractiveMap({
           align-items: center;
           justify-content: center;
           z-index: 1;
+          color: color-mix(in srgb, var(--marker-color) 62%, #1d170c);
           transition: opacity 120ms ease;
         }
 
@@ -341,6 +342,7 @@ export function InteractiveMap({
           gap: 7px;
         }
         .pin-tip-icon {
+          color: var(--marker-color);
           display: inline-flex;
           align-items: center;
           justify-content: center;

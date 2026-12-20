@@ -44,7 +44,7 @@ function buildPinLayer(
     const [x, y] = pinned.coordinates;
     const latLng: L.LatLngExpression = [-y, x];
     const color = LOCATION_COLORS[pinned.type];
-    const iconSvg = getLocationIconSvgV2(pinned.type, color);
+    const iconSvg = getLocationIconSvgV2(pinned.type);
     const badgeHtml = tier.badgeOpacity > 0
       ? `<span class="pinned-marker-badge" style="opacity: ${tier.badgeOpacity}">${pinned.zoomLevel}</span>`
       : '';
@@ -195,7 +195,7 @@ export function PinningMap({
     // Convert image coords to Leaflet coords (negative y space)
     const latLng: L.LatLngExpression = [-y, x];
     const color = LOCATION_COLORS[pendingType];
-    const iconSvg = getLocationIconSvgV2(pendingType, color);
+    const iconSvg = getLocationIconSvgV2(pendingType);
     const labelText = pendingLabel && pendingLabel.trim() ? pendingLabel.trim() : '';
     const labelHtml = labelText
       ? `<span class="pending-marker-label">${escapeHtml(labelText)}</span>`
@@ -281,6 +281,7 @@ export function PinningMap({
           align-items: center;
           justify-content: center;
           z-index: 2;
+          color: color-mix(in srgb, var(--marker-color) 62%, #1d170c);
         }
 
         .pending-marker-icon svg {
@@ -339,9 +340,9 @@ export function PinningMap({
           position: absolute;
           inset: 0;
           border-radius: 50%;
-          background: rgba(250, 248, 243, 0.85);
+          background: #f6f0e1;
           border: 1.5px solid var(--marker-color);
-          box-shadow: 0 1px 2px rgba(0,0,0,0.18);
+          box-shadow: 0 0 0 1px rgba(44,36,22,0.35), 0 1px 3px rgba(0,0,0,0.35);
           z-index: 0;
           transition: opacity 120ms ease;
         }
@@ -352,6 +353,7 @@ export function PinningMap({
           align-items: center;
           justify-content: center;
           z-index: 1;
+          color: color-mix(in srgb, var(--marker-color) 62%, #1d170c);
         }
 
         .pinned-marker-icon svg {
