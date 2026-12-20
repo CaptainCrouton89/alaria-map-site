@@ -386,8 +386,8 @@ export default function Home() {
           z-index, so an open location panel cleanly covers it. */}
       <PrimaryNav active="map" onSearch={() => setSearchOpen(true)} searchKbd="f" offsetRight={selectedLocation ? 420 : 0} />
 
-      {/* Keyboard hints */}
-      <div className="absolute bottom-4 left-4 flex items-center gap-3 text-xs text-ink-muted bg-sidebar/80 backdrop-blur-sm px-3 py-1.5 rounded border border-border/40 z-[900]">
+      {/* Keyboard hints — only where there is a keyboard to use them */}
+      <div className="absolute bottom-4 left-4 hidden pointer-fine:flex items-center gap-3 text-xs text-ink-muted bg-sidebar/80 backdrop-blur-sm px-3 py-1.5 rounded border border-border/40 z-[900]">
         <span>
           <kbd className="font-mono text-[10px] px-1.5 py-0.5 bg-ink/10 rounded border border-border/40">space</kbd>
           <span className="ml-2">{pinsVisible ? 'pins on' : 'pins off'}</span>

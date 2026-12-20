@@ -556,7 +556,7 @@
     position: absolute;
     width: clamp(60px, 12vw, 120px);
     height: clamp(60px, 12vw, 120px);
-    border-color: rgba(201, 162, 39, 0.4);
+    border: 0 solid rgba(201, 162, 39, 0.4);
     opacity: 0;
     animation: flourish-draw 0.8s ease-out forwards;
   }
@@ -564,32 +564,32 @@
   .cinematic-flourish-tl {
     top: 5%;
     left: 5%;
-    border-top: 2px solid;
-    border-left: 2px solid;
+    border-top-width: 2px;
+    border-left-width: 2px;
     animation-delay: 0.8s;
   }
 
   .cinematic-flourish-tr {
     top: 5%;
     right: 5%;
-    border-top: 2px solid;
-    border-right: 2px solid;
+    border-top-width: 2px;
+    border-right-width: 2px;
     animation-delay: 0.9s;
   }
 
   .cinematic-flourish-bl {
     bottom: 5%;
     left: 5%;
-    border-bottom: 2px solid;
-    border-left: 2px solid;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
     animation-delay: 1s;
   }
 
   .cinematic-flourish-br {
     bottom: 5%;
     right: 5%;
-    border-bottom: 2px solid;
-    border-right: 2px solid;
+    border-bottom-width: 2px;
+    border-right-width: 2px;
     animation-delay: 1.1s;
   }
 
@@ -636,6 +636,23 @@
     inset: 0;
     background: radial-gradient(ellipse at center, transparent 0%, transparent 40%, rgba(5, 4, 3, 0.6) 100%);
     pointer-events: none;
+  }
+
+  /* Reduced motion: keep the title card and the fade, drop the moving rings */
+  @media (prefers-reduced-motion: reduce) {
+    .cinematic-ripples,
+    .cinematic-compass {
+      display: none;
+    }
+    .cinematic-flourish,
+    .cinematic-title {
+      animation: none;
+      opacity: 1;
+    }
+    .cinematic-subtitle {
+      animation: none;
+      opacity: 0.7;
+    }
   }
 
   /* Markdown rendering inside the location sidebar */
