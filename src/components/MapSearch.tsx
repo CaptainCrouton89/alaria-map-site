@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Location } from '@/types/location';
 import { LOCATION_COLORS } from '@/types/location';
-import { LOCATION_ICONS } from '@/lib/icons';
+import { LocationIcon } from '@/lib/icons';
 
 interface MapSearchProps {
   locations: Location[];
@@ -108,7 +108,7 @@ export function MapSearch({ locations, onSelect, onClose }: MapSearchProps) {
         {results.length > 0 && (
           <ul className="max-h-[360px] overflow-y-auto py-1">
             {results.map((loc, i) => {
-              const Icon = LOCATION_ICONS[loc.type];
+              const iconType = loc.type;
               const color = LOCATION_COLORS[loc.type];
               const isActive = i === activeIndex;
               return (
@@ -121,7 +121,7 @@ export function MapSearch({ locations, onSelect, onClose }: MapSearchProps) {
                       isActive ? 'bg-ink/10' : ''
                     }`}
                   >
-                    <Icon className="w-4 h-4 shrink-0" style={{ color }} />
+                    <LocationIcon type={iconType} className="w-4 h-4 shrink-0" style={{ color }} />
                     <span className="flex-1 text-ink truncate">{loc.name}</span>
                     <span className="text-xs capitalize text-ink-muted">{loc.type}</span>
                   </button>

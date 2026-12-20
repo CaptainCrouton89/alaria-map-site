@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
 import type { MapConfig, LocationType } from '@/types/location';
 import { LOCATION_COLORS } from '@/types/location';
-import { LOCATION_ICONS } from '@/lib/icons';
+import { LocationIcon } from '@/lib/icons';
 import { TILES_BASE_URL, fetchTileConfig } from '@/lib/tiles';
 import type { LoreEntry, PinnedData, EntryContext, ManualPin } from '@/types/pinning';
 import { Button } from '@/components/ui/button';
@@ -149,7 +149,7 @@ function QuickLabelPanel({
         </label>
         <div className="grid grid-cols-3 gap-1">
           {QUICK_TYPE_CONFIG.map(({ type, key, description }) => {
-            const Icon = LOCATION_ICONS[type];
+            const iconType = type;
             return (
               <button
                 key={type}
@@ -161,7 +161,7 @@ function QuickLabelPanel({
                     : 'bg-parchment border-border text-ink-muted hover:border-ink-muted'
                 }`}
               >
-                <Icon className="w-3 h-3 flex-shrink-0" />
+                <LocationIcon type={iconType} className="w-3 h-3 flex-shrink-0" />
                 <span className="truncate">{type}</span>
                 <kbd className="ml-auto text-[10px] opacity-60 font-mono">{key}</kbd>
               </button>
@@ -214,7 +214,7 @@ function QuickLabelPanel({
         ) : (
           <div className="space-y-1">
             {manualPins.map((p) => {
-              const Icon = LOCATION_ICONS[p.type];
+              const iconType = p.type;
               const isSelected = p.id === selectedManualId;
               return (
               <div
@@ -226,7 +226,7 @@ function QuickLabelPanel({
                     : 'bg-parchment/40 hover:bg-parchment/70'
                 }`}
               >
-                <Icon
+                <LocationIcon type={iconType}
                   className="w-4 h-4 flex-shrink-0"
                   style={{ color: LOCATION_COLORS[p.type] }}
                 />
@@ -722,9 +722,9 @@ export default function PinPage() {
               )}
               <div className="flex items-center gap-2 mb-1">
                 {(() => {
-                  const Icon = LOCATION_ICONS[selectedType];
+                  const iconType = selectedType;
                   const color = LOCATION_COLORS[selectedType];
-                  return <Icon className="w-5 h-5" style={{ color }} />;
+                  return <LocationIcon type={iconType} className="w-5 h-5" style={{ color }} />;
                 })()}
                 <h2 className="font-display text-xl font-semibold text-ink">
                   {currentEntry.name}
@@ -838,7 +838,7 @@ export default function PinPage() {
               <label className="block text-xs font-medium text-ink-muted mb-1">Type</label>
               <div className="grid grid-cols-4 gap-1">
                 {LOCATION_TYPE_CONFIG.map(({ type, key, description }) => {
-                  const Icon = LOCATION_ICONS[type];
+                  const iconType = type;
                   return (
                     <button
                       key={type}
@@ -850,7 +850,7 @@ export default function PinPage() {
                           : 'bg-parchment border-border text-ink-muted hover:border-ink-muted'
                       }`}
                     >
-                      <Icon className="w-3 h-3" />
+                      <LocationIcon type={iconType} className="w-3 h-3" />
                       <span className="truncate">{type}</span>
                       <kbd className="ml-auto text-[10px] opacity-60 font-mono">{key}</kbd>
                     </button>
