@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { Search, Map as MapIcon, MessagesSquare } from 'lucide-react';
 
 /** Never-expiring invite to the Alaria Discord server; lands in #general. */
@@ -19,6 +19,8 @@ interface PrimaryNavProps {
   searchKbd?: string;
   /** Rendered on its own row under the buttons, so it stays below them when they wrap. */
   below?: ReactNode;
+  /** Right offset in px on wide screens, so the cluster slides clear of an open side panel. */
+  offsetRight?: number;
 }
 
 /**
@@ -32,9 +34,12 @@ interface PrimaryNavProps {
  * visible. Each surface wires its own Search target: the map opens place-search,
  * the codex opens the codex overlay.
  */
-export function PrimaryNav({ active, onSearch, searchKbd = 'f', below }: PrimaryNavProps) {
+export function PrimaryNav({ active, onSearch, searchKbd = 'f', below, offsetRight = 0 }: PrimaryNavProps) {
   return (
-    <div className="fixed top-3 right-3 sm:top-4 sm:right-4 z-[900] flex flex-wrap items-center justify-end gap-2 max-w-[calc(100vw-1.5rem)]">
+    <div
+      className="fixed top-3 right-3 sm:top-4 sm:right-4 z-[900] flex flex-wrap items-center justify-end gap-2 max-w-[calc(100vw-1.5rem)] transition-[translate] duration-300 ease-[cubic-bezier(0.2,0,0,1)] lg:-translate-x-[var(--nav-shift)]"
+      style={{ '--nav-shift': `${offsetRight}px` } as CSSProperties}
+    >
       {onSearch && (
         <Button
           variant="nav"
