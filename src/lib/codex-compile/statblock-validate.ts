@@ -1,13 +1,13 @@
 /**
  * Pure, dependency-free statblock validation — the single source of truth shared by the
- * codex build (scripts/build-codex.mts) and the lint CLI (scripts/codex.mts). Owns the
+ * codex compile function (./compile.ts) and the lint CLI (scripts/codex.mts). Owns the
  * CR→XP / CR→PB tables, the canonical `normalizeCR` coercer, and the ability/PB/XP helpers
  * the build imports to derive each resolved block's `xp` + `proficiencyBonus`. Also owns the
  * shared YAML-fence loader normalizer (`wrapStatblockYaml`) so the build and the lint parse
  * sidecar files identically. Every check is WARN-only (spec §7): the findings catch arithmetic
  * drift in authored numbers; they NEVER gate a build or a lint.
  */
-import type { Statblock, AbilityKey } from '../src/types/codex';
+import type { Statblock, AbilityKey } from '../../types/codex.ts';
 
 /** A single warn-level statblock finding. */
 export interface StatFinding {

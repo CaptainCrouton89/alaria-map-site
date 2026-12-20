@@ -9,9 +9,9 @@ import * as path from 'path';
 import { execFileSync } from 'child_process';
 import sharp from 'sharp';
 import matter from 'gray-matter';
-import { MENTION_SCAN_SKIP_NAMES } from './mention-scan-skipnames.mts';
-import { validateStatblocks, wrapStatblockYaml } from './statblock-validate.mts';
-import type { StatFinding } from './statblock-validate.mts';
+import { MENTION_SCAN_SKIP_NAMES } from '../src/lib/codex-compile/mention-scan-skipnames.ts';
+import { validateStatblocks, wrapStatblockYaml } from '../src/lib/codex-compile/statblock-validate.ts';
+import type { StatFinding } from '../src/lib/codex-compile/statblock-validate.ts';
 import type { Statblock } from '../src/types/codex';
 
 const REPO = path.resolve(import.meta.dirname, '..');
@@ -699,7 +699,7 @@ Checks
   orphansGeographic      (warning) geographic entities (region/town/city/water/wilderness/ruins/fortress/poi) with no within edge
   mentionScanCollisions  (warning) single-word entity names not in MENTION_SCAN_SKIP_NAMES with ≥ threshold cross-body
                                    prose hits — candidate common-English collisions polluting See Also. Review and
-                                   add to scripts/mention-scan-skipnames.mts if appropriate. Threshold via --hits (default 25).
+                                   add to src/lib/codex-compile/mention-scan-skipnames.ts if appropriate. Threshold via --hits (default 25).
   parentRaceInhabitant   (error)   inhabitedBy edges whose target is a parent race that has subraces — resolve to a specific
                                    subrace. race-human is exempt (accepted generic fallback); a small per-region allowlist
                                    (FALLBACK_INHABITANT_ALLOW) covers non-human regions where no subrace fits. Any other

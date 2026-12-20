@@ -8,7 +8,7 @@
  * authored `relations` edges still resolve normally for intentional cross-references.
  *
  * Imported by:
- *   - scripts/build-codex.mts      (skips during the mention-scan)
+ *   - src/lib/codex-compile/compile.ts (skips during the mention-scan)
  *   - scripts/codex.mts            (lint check warns when a new high-hit single-word name
  *                                   appears that should likely be added here)
  *
