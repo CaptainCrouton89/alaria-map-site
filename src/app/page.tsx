@@ -10,7 +10,6 @@ import { TILES_BASE_URL, fetchTileConfig } from '@/lib/tiles';
 import { determineAtmosphere, getAtmosphereVisual, atmosRgba } from '@/lib/atmosphere';
 import { Button } from '@/components/ui/button';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import { Separator } from '@/components/ui/separator';
 import { EntitySeal } from '@/components/codex/EntitySeal';
 
 import { MapSearch } from '@/components/MapSearch';
@@ -251,12 +250,13 @@ export default function Home() {
         const hasCodex = !codexIds || codexIds.has(loc.id);
         return (
           <div
-            className="absolute right-0 top-0 h-full w-[420px] bg-sidebar flex flex-col z-[1000]"
-            style={{ boxShadow: '-4px 0 24px rgba(44, 36, 22, 0.15)' }}
+            key={loc.id}
+            className="absolute right-0 top-0 h-full w-[420px] max-w-full bg-sidebar flex flex-col z-[1000] border-l border-white/[0.06] animate-panel-in"
+            style={{ boxShadow: '-1px 0 0 rgba(0,0,0,0.4), -16px 0 48px -8px rgba(0,0,0,0.55)' }}
           >
             {/* Atmosphere hero band — mirrors the codex EntityHero */}
             <div
-              className="relative overflow-hidden border-b border-border"
+              className="relative overflow-hidden"
               style={{ background: `linear-gradient(180deg, ${atmosRgba(visual, 0.18)} 0%, ${atmosRgba(visual, 0.06)} 50%, transparent 100%)` }}
             >
               <div
@@ -269,7 +269,7 @@ export default function Home() {
                     type="button"
                     onClick={() => setSelectedLocation(null)}
                     aria-label="Close"
-                    className="-mr-1.5 rounded-md p-1.5 text-ink-muted hover:text-ink hover:bg-ink/10 transition-colors cursor-pointer"
+                    className="-mr-2 rounded-md p-2 text-ink-muted hover:text-ink hover:bg-ink/10 active:scale-[0.96] transition-[color,background-color,scale] cursor-pointer"
                   >
                     <X className="w-5 h-5" />
                   </button>
@@ -286,7 +286,7 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-                <div className="mt-4 h-px w-full" style={{ background: `linear-gradient(90deg, ${accent}, transparent)` }} />
+                <div className="mt-5 h-px w-full" style={{ background: `linear-gradient(90deg, ${atmosRgba(visual, 0.7)}, transparent)` }} />
               </div>
             </div>
 
@@ -317,7 +317,6 @@ export default function Home() {
               )}
 
               <dl className="mt-5 divide-y divide-border/60">
-                <Fact label="Type">{typeText}</Fact>
                 {loc.parentId && loc.parentName && (
                   <Fact label="Within">
                     <Link
@@ -359,18 +358,17 @@ export default function Home() {
             </ScrollArea>
 
             {/* Slim contribute footer */}
-            <Separator />
-            <div className="px-6 py-4 space-y-3">
+            <div className="px-6 py-4 space-y-3 border-t border-border/50">
               <BuyMapButton
-                variant="accent"
+                variant="outline"
                 size="default"
-                className="w-full justify-center"
+                className="w-full justify-center bg-transparent text-ink-muted hover:text-ink hover:bg-white/[0.04] border-border/80"
                 label="Buy the full-resolution map · $20"
               />
               <p className="text-sm text-ink-muted leading-relaxed">
                 Know more about this place?{' '}
                 <a
-                  href="https://discord.com/users/304156551210467328"
+                  href="https://discord.gg/YdD9WBpC4z"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gold hover:text-[#f3dd8a] transition-colors"
@@ -386,7 +384,7 @@ export default function Home() {
       {/* Shared nav cluster (top-right). Search here opens the map's place-search
           — the same overlay `f` opens. The cluster sits below the sidebar's
           z-index, so an open location panel cleanly covers it. */}
-      <PrimaryNav active="map" onSearch={() => setSearchOpen(true)} searchKbd="f" />
+      <PrimaryNav active="map" onSearch={() => setSearchOpen(true)} searchKbd="f" offsetRight={selectedLocation ? 420 : 0} />
 
       {/* Keyboard hints */}
       <div className="absolute bottom-4 left-4 flex items-center gap-3 text-xs text-ink-muted bg-sidebar/80 backdrop-blur-sm px-3 py-1.5 rounded border border-border/40 z-[900]">
