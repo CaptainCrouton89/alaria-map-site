@@ -1,0 +1,19 @@
+import type { MetadataRoute } from 'next';
+import { getIndexRows } from '@/lib/seo';
+import { getAllAdventures } from '@/lib/adventures-data';
+
+const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://world.alariawiki.online';
+const PRIORITY: Record<string, number> = { legendary: 0.9, major: 0.8, standard: 0.6, minor: 0.4, footnote: 0.3 };
+
+export const revalidate = 3600;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const rows = await getIndexRows();
+  return [
+    { url: `${BASE}/`, priority: 1 },
+    { url: `${BASE}/codex`, priority: 1 },
+    { url: `${BASE}/adventures`, priority: 0.8 },
+    ...getAllAdventures().map((a) => ({ url: `${BASE}/adventures/${a.slug}`, priority: 0.7 })),
+    ...rows.map((r) => ({ url: `${BASE}/codex/${r.id}`, priority: PRIORITY[r.weight ?? 'standard'] ?? 0.5 })),
+  ];
+}

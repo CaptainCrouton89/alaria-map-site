@@ -1,4 +1,6 @@
 import { notFound } from 'next/navigation';
+import type { Metadata } from 'next';
+import { entryDescription } from '@/lib/seo';
 import { getEntryById, getEntriesByIds } from '@/lib/codex-data';
 import { getAdventuresForLocation } from '@/lib/adventures-data';
 import { calculateEntryWeight } from '@/lib/entry-weight';
@@ -13,6 +15,31 @@ import { EntryEditor } from '@/components/codex/EntryEditor';
 
 interface PageProps {
   params: Promise<{ entryId: string }>;
+}
+
+const META_TYPE_LABELS: Record<string, string> = {
+  region: 'Region', wilderness: 'Wilderness', water: 'Body of Water', city: 'City', town: 'Town',
+  village: 'Village', fortress: 'Fortress', ruins: 'Ruin', poi: 'Landmark', nation: 'Nation',
+  faction: 'Organization', deity: 'Deity', plane: 'Plane', event: 'Event', era: 'Era', person: 'Person',
+  artifact: 'Artifact', race: 'People', creature: 'Creature', template: 'Template',
+};
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { entryId } = await params;
+  const entry = await getEntryById(entryId);
+  if (!entry) return { title: 'Not found', robots: { index: false } };
+  const typeLabel = (entry.entityType && META_TYPE_LABELS[entry.entityType]) || 'Entry';
+  const title = `${entry.name} (${typeLabel})`;
+  const description = entryDescription(entry, typeLabel);
+  const url = `/codex/${entry.id}`;
+  const images = entry.banner ? { images: [entry.banner] } : {};
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: { type: 'article', title, description, url, ...images },
+    twitter: { card: 'summary_large_image', title, description, ...images },
+  };
 }
 
 export default async function EntryPage({ params }: PageProps) {
@@ -104,6 +131,27 @@ export default async function EntryPage({ params }: PageProps) {
     glanceFacts.push({ label: 'Peoples', value: inhabitantNames.join(' · ') });
   }
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: entry.name,
+    about: { '@type': 'Thing', name: entry.name, additionalType: entryTypeLabel },
+    description: entry.blurb || undefined,
+    image: entry.banner || undefined,
+    keywords: entry.tags.join(', ') || undefined,
+    isPartOf: { '@type': 'WebSite', name: 'The Codex of Alaria' },
+    breadcrumb: entry.partOf
+      ? {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Codex', item: 'https://world.alariawiki.online/codex' },
+            { '@type': 'ListItem', position: 2, name: entry.partOf.name, item: `https://world.alariawiki.online/codex/${entry.partOf.id}` },
+            { '@type': 'ListItem', position: 3, name: entry.name },
+          ],
+        }
+      : undefined,
+  };
+
   return (
     <div
       className="min-h-screen"
@@ -111,6 +159,7 @@ export default async function EntryPage({ params }: PageProps) {
         background: `linear-gradient(180deg, ${atmosRgba(visual, 0.05)} 0, transparent 640px), var(--parchment)`,
       }}
     >
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       {/* Floating search + Map/Codex cluster (top-right). The hero's breadcrumb
           (Codex › … ›) stays at top-left; the cluster adds the search overlay
           and the Map switch this page otherwise lacks. */}
