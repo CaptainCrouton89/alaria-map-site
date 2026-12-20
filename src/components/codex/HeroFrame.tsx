@@ -170,7 +170,7 @@ export function HeroFrame({
   return (
     <header
       ref={headerRef}
-      className="relative overflow-hidden border-b border-border"
+      className="relative flex flex-col justify-end overflow-hidden border-b border-border"
       style={{ minHeight: `${height}px` }}
     >
       {/* Background: full-bleed banner image (sigil fallback handled inside) */}

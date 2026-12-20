@@ -32,7 +32,7 @@ export default function AdventuresPage() {
       {/* Floating search + Map/Codex/Adventures cluster, shared across codex surfaces */}
       <CodexChrome active="adventures" />
 
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14">
+      <div className="mx-auto max-w-6xl px-4 pt-36 pb-12 sm:px-6 md:pt-28 sm:pb-14">
         {/* Title block — mirrors the codex tag page's header */}
         <div className="mb-9 text-center">
           <div className="mb-4 flex items-center justify-center gap-3 text-gold-muted" aria-hidden>
