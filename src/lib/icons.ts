@@ -32,9 +32,6 @@ export function LocationIcon({
   });
 }
 
-/** Ink colour on the parchment-coloured marker: the type colour, darkened so it holds at 16px. */
-const inkFor = (color: string) => `color-mix(in srgb, ${color} 62%, #1d170c)`;
-
 // SVG string for Leaflet divIcons (marker and tooltip). Colour comes from the CSS `color` of the parent.
 export function getLocationIconSvgV2(type: LocationType): string {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">${ICON_PATHS[type]}</svg>`;
