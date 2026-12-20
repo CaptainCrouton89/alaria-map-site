@@ -41,11 +41,7 @@ export function CodexChrome({
 
   return (
     <>
-      <PrimaryNav active={active} onSearch={() => setSearchOpen(true)} searchKbd="f" />
-      {/* Reader system toggle — seated just under the nav cluster, same chrome. */}
-      <div className="fixed right-3 top-[3.25rem] z-[900] sm:right-4 sm:top-[3.5rem]">
-        <SystemToggle />
-      </div>
+      <PrimaryNav active={active} onSearch={() => setSearchOpen(true)} searchKbd="f" below={<SystemToggle />} />
       <CodexSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
     </>
   );
