@@ -18,6 +18,7 @@ export function WatchCampaign({ discordInvite }: { discordInvite: string }) {
         size="sm"
         aria-label="Watch a campaign set in Alaria"
         aria-haspopup="dialog"
+        title="Watch a campaign set in Alaria"
         onClick={() => dialog.current?.showModal()}
         onKeyDown={(event) => {
           if (event.key === ' ') event.stopPropagation();
@@ -33,29 +34,27 @@ export function WatchCampaign({ discordInvite }: { discordInvite: string }) {
         onKeyDown={(event) => event.stopPropagation()}
         className="fixed inset-0 m-auto w-[calc(100%-2rem)] max-w-md max-h-[calc(100dvh-2rem)] overflow-y-auto overscroll-contain rounded-xl border border-border bg-parchment text-ink shadow-2xl backdrop:bg-parchment-dark/70 backdrop:backdrop-blur-sm motion-safe:open:animate-in motion-safe:open:fade-in motion-safe:open:zoom-in-95 duration-300"
       >
-        <a
-          href={RENEWAL_PLAYLIST}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Watch all sessions on YouTube: Renewal by Payneless (opens in a new tab)"
-          className="group block rounded-t-xl focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gold"
-        >
-          <div className="relative isolate overflow-hidden px-4 min-[360px]:px-6 pt-32 sm:pt-40">
-            <Image src={VE_BANNER} alt="" fill unoptimized className="-z-20 object-cover object-[center_30%] motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105" />
-            <div className="absolute inset-0 -z-10 bg-linear-to-t from-parchment via-parchment/50 via-30% to-transparent to-75%" />
-            <h2 id="campaign-title" className="font-display text-4xl font-semibold">Renewal</h2>
-            <p className="mt-1 text-sm text-ink">A D&amp;D campaign by Payneless</p>
-          </div>
-          <div className="px-4 min-[360px]:px-6 pt-4 pb-6">
-            <p className="text-base leading-relaxed text-ink">
-              Three groups set out on the island of Ve. The locals say that if you sail east, you’ll end up right back where you started.
-            </p>
-            <span className="mt-5 flex min-h-11 items-center justify-center gap-2 rounded-md bg-gold px-2 text-center text-sm font-semibold text-parchment-dark transition-colors group-hover:bg-ink group-active:bg-gold-muted">
-              <Play className="size-4 shrink-0 fill-current" aria-hidden="true" />
-              Watch all sessions on YouTube
-            </span>
-          </div>
-        </a>
+        <div className="relative isolate overflow-hidden px-4 min-[360px]:px-6 pt-32 sm:pt-40">
+          <Image src={VE_BANNER} alt="" fill unoptimized className="-z-20 object-cover object-[center_30%]" />
+          <div className="absolute inset-0 -z-10 bg-linear-to-t from-parchment via-parchment/50 via-30% to-transparent to-75%" />
+          <h2 id="campaign-title" className="font-display text-4xl font-semibold">Renewal</h2>
+          <p className="mt-1 text-sm text-ink">A D&amp;D campaign by Payneless</p>
+        </div>
+        <div className="px-4 min-[360px]:px-6 pt-4 pb-6">
+          <p className="text-base leading-relaxed text-ink">
+            Three groups set out on the island of Ve. The locals say that if you sail east, you’ll end up right back where you started.
+          </p>
+          <a
+            href={RENEWAL_PLAYLIST}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 flex min-h-11 items-center justify-center gap-2 rounded-md bg-gold px-2 text-center text-sm font-semibold text-parchment-dark transition-colors hover:bg-ink active:bg-gold-muted focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+          >
+            <Play className="size-4 shrink-0 fill-current" aria-hidden="true" />
+            Watch all sessions on YouTube
+            <span className="sr-only">(opens in a new tab)</span>
+          </a>
+        </div>
         <a
           href={discordInvite}
           target="_blank"
