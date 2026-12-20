@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { getEntryById } from '@/lib/codex-data';
+import { getEntryById, getEntriesByIds } from '@/lib/codex-data';
 import { getAdventuresForLocation } from '@/lib/adventures-data';
 import { calculateEntryWeight } from '@/lib/entry-weight';
 import { determineAtmosphere, getAtmosphereVisual, atmosRgba } from '@/lib/atmosphere';
@@ -17,7 +17,7 @@ interface PageProps {
 
 export default async function EntryPage({ params }: PageProps) {
   const { entryId } = await params;
-  const entry = getEntryById(entryId);
+  const entry = await getEntryById(entryId);
   if (!entry) notFound();
 
   const weight = calculateEntryWeight(entry);
@@ -33,9 +33,8 @@ export default async function EntryPage({ params }: PageProps) {
   for (const r of entry.relations ?? []) if (r.kind === 'borders') borderIds.add(r.target);
   for (const r of entry.incoming ?? []) if (r.kind === 'borders') borderIds.add(r.source);
   const neighborCoords: Record<string, [number, number]> = {};
-  for (const id of borderIds) {
-    const n = getEntryById(id);
-    if (n?.coordinates) neighborCoords[id] = n.coordinates;
+  for (const n of await getEntriesByIds([...borderIds])) {
+    if (n.coordinates) neighborCoords[n.id] = n.coordinates;
   }
 
   // ── At-a-glance facts ─────────────────────────────────────────────────────
@@ -73,11 +72,7 @@ export default async function EntryPage({ params }: PageProps) {
   for (const r of entry.incoming ?? []) if (r.kind === 'borders') allBorderIds.add(r.source);
 
   // Derived inhabitants: resolve ids to names for the "Peoples" fact.
-  const inhabitantNames: string[] = [];
-  for (const id of entry.derivedInhabitants ?? []) {
-    const race = getEntryById(id);
-    if (race) inhabitantNames.push(race.name);
-  }
+  const inhabitantNames = (await getEntriesByIds(entry.derivedInhabitants ?? [])).map((race) => race.name);
 
   type GlanceFact = { label: string; value: string; href?: string };
   const glanceFacts: GlanceFact[] = [];

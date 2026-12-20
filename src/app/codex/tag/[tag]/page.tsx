@@ -27,7 +27,7 @@ export default async function TagPage({ params }: PageProps) {
 
   // Order most-prominent first, then alphabetically — the same ranking the
   // codex search uses for its "start here" list, so the two read the same way.
-  const entries = getEntriesByTag(decoded)
+  const entries = (await getEntriesByTag(decoded))
     .map((e) => ({ entry: e, weight: calculateEntryWeight(e) }))
     .sort(
       (a, b) =>
