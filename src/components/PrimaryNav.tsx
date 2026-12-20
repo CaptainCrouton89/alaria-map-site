@@ -4,11 +4,13 @@ import Link from 'next/link';
 import type { CSSProperties, ReactNode } from 'react';
 import { Search, Map as MapIcon, MessagesSquare } from 'lucide-react';
 
-/** Never-expiring invite to the Alaria Discord server; lands in #general. */
-const DISCORD_INVITE = 'https://discord.gg/YdD9WBpC4z';
 import { Button } from '@/components/ui/button';
 import { BuyMapButton } from '@/components/BuyMapButton';
 import { AuthButton } from '@/components/AuthButton';
+import { WatchCampaign } from '@/components/WatchCampaign';
+
+/** Never-expiring invite to the Alaria Discord server; lands in #general. */
+const DISCORD_INVITE = 'https://discord.gg/YdD9WBpC4z';
 
 interface PrimaryNavProps {
   /** Which surface is current — its pill renders in the active style. */
@@ -24,7 +26,7 @@ interface PrimaryNavProps {
 }
 
 /**
- * The shared floating navigation cluster — `[ Search f ] [ Map ] [ Codex ] [ Adventures ] [ Discord ]` —
+ * The shared floating navigation cluster,
  * pinned top-right on every surface. The map and the codex both render this, so
  * the buttons live on the same side and stay in sync from one source.
  *
@@ -37,7 +39,11 @@ interface PrimaryNavProps {
 export function PrimaryNav({ active, onSearch, searchKbd = 'f', below, offsetRight = 0 }: PrimaryNavProps) {
   return (
     <div
-      className="fixed top-3 right-3 sm:top-4 sm:right-4 z-[900] flex flex-wrap items-center justify-end gap-2 max-w-[calc(100vw-1.5rem)] transition-[translate] duration-300 ease-[cubic-bezier(0.2,0,0,1)] lg:-translate-x-[var(--nav-shift)]"
+      className={`fixed top-3 right-3 sm:top-4 sm:right-4 z-[900] flex flex-wrap items-center justify-end gap-2 max-sm:gap-x-1.5 max-sm:[&>[data-slot=button]]:px-2 transition-[translate] duration-300 ease-[cubic-bezier(0.2,0,0,1)] lg:-translate-x-[var(--nav-shift)] ${
+        active === 'map'
+          ? 'max-w-[calc(100vw-4rem)] lg:max-w-[calc(100vw-4rem-var(--nav-shift))]'
+          : 'max-w-[calc(100vw-1.5rem)]'
+      }`}
       style={{ '--nav-shift': `${offsetRight}px` } as CSSProperties}
     >
       {onSearch && (
@@ -78,6 +84,8 @@ export function PrimaryNav({ active, onSearch, searchKbd = 'f', below, offsetRig
         </Link>
       </Button>
 
+      <WatchCampaign discordInvite={DISCORD_INVITE} />
+
       <Button asChild variant="nav" size="sm">
         <a
           href={DISCORD_INVITE}
@@ -86,7 +94,7 @@ export function PrimaryNav({ active, onSearch, searchKbd = 'f', below, offsetRig
           aria-label="Join the Alaria community on Discord (opens in a new tab)"
           title="Join the Alaria community on Discord: find a game, share campaigns, help with the wiki"
         >
-          <MessagesSquare className="w-4 h-4" />
+          <MessagesSquare className="hidden sm:block" />
           <span>Discord</span>
         </a>
       </Button>
