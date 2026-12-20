@@ -46,7 +46,7 @@ export default async function TagPage({ params }: PageProps) {
       {/* Floating search + Map/Codex cluster (top-right), shared across codex pages */}
       <CodexChrome />
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-14">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-36 pb-12 md:pt-28 sm:pb-14">
         {/* Title block */}
         <div className="mb-9 text-center">
           {/* fleuron divider */}
