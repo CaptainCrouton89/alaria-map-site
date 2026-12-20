@@ -32,9 +32,9 @@ export default async function DownloadPage({
               <Download className="h-6 w-6" />
             </div>
             <h1 className="font-display text-2xl font-semibold leading-tight">Thank you!</h1>
-            <p className="mt-2 text-sm text-ink-muted">
-              Your purchase of the {PRODUCT_LABEL} is complete
-              {result.email ? <> — a receipt is on its way to <strong className="text-ink">{result.email}</strong></> : null}.
+            <p className="mt-2 text-sm text-ink-muted text-balance">
+              Your purchase of the {PRODUCT_LABEL} is complete.
+              {result.email ? <> A receipt is on its way to <strong className="break-words text-ink">{result.email}</strong>.</> : null}
             </p>
 
             <Button asChild variant="accent" className="mt-6 w-full justify-center">
@@ -44,8 +44,8 @@ export default async function DownloadPage({
               </a>
             </Button>
 
-            <p className="mt-4 text-xs leading-relaxed text-ink-muted">
-              This link stays available on this page — bookmark it to download again later.
+            <p className="mt-4 text-xs leading-relaxed text-ink-muted text-pretty">
+              This link stays available on this page. Bookmark it to download again later.
               The map is licensed for personal use; please don&apos;t redistribute or resell the file.
             </p>
 
@@ -61,9 +61,9 @@ export default async function DownloadPage({
             <h1 className="font-display text-2xl font-semibold leading-tight">
               {session_id ? 'Payment not found' : 'Nothing to download'}
             </h1>
-            <p className="mt-2 text-sm text-ink-muted">
+            <p className="mt-2 text-sm text-ink-muted text-balance">
               {session_id
-                ? "We couldn't confirm this payment. If you were charged, give it a moment and refresh — otherwise try the purchase again."
+                ? "We couldn't confirm this payment. If you were charged, give it a moment and refresh. Otherwise, try the purchase again."
                 : 'This page becomes a download link after you purchase the full-resolution map.'}
             </p>
 
