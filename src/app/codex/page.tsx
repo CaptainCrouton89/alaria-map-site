@@ -193,7 +193,7 @@ function FeatureCard({ entry }: { entry: SearchEntry }) {
   return (
     <Link
       href={`/codex/${entry.id}`}
-      className="group block overflow-hidden rounded-[0.55rem] border transition-all"
+      className="group block overflow-hidden rounded-[0.55rem] border transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
       style={{ borderColor: `rgba(${r},${g},${b},0.38)`, background: 'var(--parchment-light)' }}
       {...cardHover(r, g, b)}
     >
@@ -250,7 +250,7 @@ function RealmCard({ overview }: { overview: SearchEntry }) {
   return (
     <Link
       href={`/codex/${overview.id}`}
-      className="group relative block overflow-hidden rounded-[0.5rem] border transition-all"
+      className="group relative block overflow-hidden rounded-[0.5rem] border transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
       style={{ borderColor: `rgba(${r},${g},${b},0.38)`, aspectRatio: '4 / 3', background: 'rgba(15,13,10,0.6)' }}
       {...cardHover(r, g, b)}
     >
@@ -457,13 +457,16 @@ export default function CodexPage() {
 
           {/* THE single search box — stable position across query states */}
           <div
-            className="flex items-center gap-2"
+            className="flex items-center gap-2 transition-[border-color,box-shadow] duration-150 focus-within:border-gold focus-within:shadow-[0_0_0_3px_rgba(201,162,39,0.18)]"
             style={{
+              textAlign: 'left',
               width: q ? '100%' : 'min(36rem, 90%)',
               padding: '0.7rem 0.9rem',
               borderRadius: '0.4rem',
               background: q ? 'rgba(20,17,13,0.55)' : 'rgba(20,17,13,0.6)',
-              border: '1px solid var(--gold-muted)',
+              borderWidth: 1,
+              borderStyle: 'solid',
+              borderColor: 'var(--gold-muted)',
             }}
           >
             <Search className="shrink-0" size={18} style={{ color: 'var(--ink-muted)' }} />
@@ -490,7 +493,7 @@ export default function CodexPage() {
             <div className="flex items-center gap-5 mt-2.5" style={{ fontSize: '0.8rem', textShadow: '0 1px 3px rgba(0,0,0,0.98), 0 1px 8px rgba(0,0,0,0.85)' }}>
               <Link
                 href="/"
-                className="flex items-center gap-1.5 transition-opacity hover:opacity-80"
+                className="flex items-center gap-1.5 transition-opacity hover:opacity-80 focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-gold"
                 style={{ color: 'var(--gold)', borderBottom: '1px solid var(--gold-muted)' }}
               >
                 <Map size={12} />
@@ -499,8 +502,8 @@ export default function CodexPage() {
               <button
                 type="button"
                 onClick={wander}
-                className="flex items-center gap-1.5 transition-opacity hover:opacity-80"
-                style={{ all: 'unset', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.375rem', color: 'var(--gold)', borderBottom: '1px solid var(--gold-muted)' }}
+                className="flex items-center gap-1.5 cursor-pointer bg-transparent p-0 transition-opacity hover:opacity-80 focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-gold"
+                style={{ color: 'var(--gold)', borderBottom: '1px solid var(--gold-muted)' }}
               >
                 <Shuffle size={12} />
                 Wander to a random entry
@@ -514,8 +517,8 @@ export default function CodexPage() {
           <div
             style={{
               position: 'absolute', bottom: 0, left: 0, right: 0, zIndex: 5,
-              fontFamily: 'ui-monospace, monospace', fontSize: '0.58rem',
-              color: 'rgba(232,224,208,0.6)',
+              fontFamily: 'ui-monospace, monospace', fontSize: '0.65rem',
+              color: 'rgba(232,224,208,0.7)',
               background: 'linear-gradient(transparent, rgba(0,0,0,0.5))',
               padding: '0.55rem 1rem 0.35rem',
             }}
