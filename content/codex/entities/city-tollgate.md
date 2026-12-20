@@ -99,3 +99,4 @@ This is why Tarkhon's standing threat against Tollgate is more than bluster and 
 - **Employment**: The Gatekeepers hire sailors, soldiers, and specialists
 - **Negotiation**: Establishing standing agreements that reduce future toll rates
 - **Espionage**: Various powers want intelligence on who's shipping what through the strait
+
