@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = `${entry.name} (${typeLabel})`;
   const description = entryDescription(entry, typeLabel);
   const url = `/codex/${entry.id}`;
-  const images = entry.banner ? { images: [entry.banner] } : {};
+  const images = { images: [entry.banner ?? '/opengraph-image.jpg'] };
   return {
     title,
     description,
