@@ -1,7 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { Search, Map as MapIcon } from 'lucide-react';
+import type { ReactNode } from 'react';
+import { Search, Map as MapIcon, MessagesSquare } from 'lucide-react';
+
+/** Never-expiring invite to the Alaria Discord server; lands in #general. */
+const DISCORD_INVITE = 'https://discord.gg/YdD9WBpC4z';
 import { Button } from '@/components/ui/button';
 import { BuyMapButton } from '@/components/BuyMapButton';
 import { AuthButton } from '@/components/AuthButton';
@@ -13,10 +17,12 @@ interface PrimaryNavProps {
   onSearch?: () => void;
   /** Keyboard hint shown on the Search pill (e.g. 'f'). */
   searchKbd?: string;
+  /** Rendered on its own row under the buttons, so it stays below them when they wrap. */
+  below?: ReactNode;
 }
 
 /**
- * The shared floating navigation cluster — `[ Search f ] [ Map ] [ Codex ]` —
+ * The shared floating navigation cluster — `[ Search f ] [ Map ] [ Codex ] [ Adventures ] [ Discord ]` —
  * pinned top-right on every surface. The map and the codex both render this, so
  * the buttons live on the same side and stay in sync from one source.
  *
@@ -26,9 +32,9 @@ interface PrimaryNavProps {
  * visible. Each surface wires its own Search target: the map opens place-search,
  * the codex opens the codex overlay.
  */
-export function PrimaryNav({ active, onSearch, searchKbd = 'f' }: PrimaryNavProps) {
+export function PrimaryNav({ active, onSearch, searchKbd = 'f', below }: PrimaryNavProps) {
   return (
-    <div className="fixed top-3 right-3 sm:top-4 sm:right-4 z-[900] flex items-center gap-2">
+    <div className="fixed top-3 right-3 sm:top-4 sm:right-4 z-[900] flex flex-wrap items-center justify-end gap-2 max-w-[calc(100vw-1.5rem)]">
       {onSearch && (
         <Button
           variant="nav"
@@ -67,8 +73,22 @@ export function PrimaryNav({ active, onSearch, searchKbd = 'f' }: PrimaryNavProp
         </Link>
       </Button>
 
+      <Button asChild variant="nav" size="sm">
+        <a
+          href={DISCORD_INVITE}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Join the Alaria community on Discord (opens in a new tab)"
+          title="Join the Alaria community on Discord: find a game, share campaigns, help with the wiki"
+        >
+          <MessagesSquare className="w-4 h-4" />
+          <span>Discord</span>
+        </a>
+      </Button>
+
       <BuyMapButton variant="nav" size="sm" label="Buy map" />
       <AuthButton />
+      {below && <div className="basis-full flex justify-end">{below}</div>}
     </div>
   );
 }
