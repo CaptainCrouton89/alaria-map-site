@@ -183,6 +183,7 @@ export function InteractiveMap({
         </div>`,
         { direction: 'top', offset: [0, -tier.size / 2 - 2], className: 'pin-tooltip', opacity: 1 },
       );
+      marker.getElement()?.setAttribute('aria-label', `${location.name}, ${typeText}`);
       marker.on('click', () => onLocationSelect?.(location));
 
       markersRef.current.push(marker);
@@ -422,6 +423,25 @@ export function InteractiveMap({
         .leaflet-control-zoom a:hover {
           background: #3d3426 !important;
           color: #c9a227 !important;
+        }
+
+        .leaflet-control-zoom a.leaflet-disabled,
+        .leaflet-control-zoom a.leaflet-disabled:hover {
+          background: #2c2416 !important;
+          color: #6b6152 !important;
+          cursor: default;
+        }
+
+        .leaflet-control-zoom a:focus-visible {
+          outline: 2px solid #c9a227;
+          outline-offset: -2px;
+        }
+
+        .pinned-marker:focus-visible {
+          outline: none;
+        }
+        .pinned-marker:focus-visible .pinned-marker-bg {
+          box-shadow: 0 0 0 2px #c9a227, 0 1px 3px rgba(0,0,0,0.35);
         }
 
         .leaflet-control-zoom a:first-child {

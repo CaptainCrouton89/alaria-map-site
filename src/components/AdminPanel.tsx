@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { Lock, LockOpen } from 'lucide-react';
 import type { MapEdge, EdgeKind } from '@/types/location';
 import { EDGE_KINDS } from '@/types/location';
 
@@ -41,10 +42,10 @@ export function AdminPanel({
       <button
         onClick={() => setOpen((v) => !v)}
         aria-label="Admin panel"
-        className="flex h-9 w-9 items-center justify-center rounded-full border border-[#4d4436] bg-[#2c2416]/90 text-[#9a8f7a] shadow-lg backdrop-blur-sm transition hover:text-[#c9a227]"
+        aria-expanded={open}
+        className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#4d4436] bg-[#2c2416]/90 text-[#9a8f7a] shadow-lg backdrop-blur-sm transition-colors hover:text-[#c9a227] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a227]"
       >
-        {/* lock / unlock glyph */}
-        <span className="text-base leading-none">{isAdmin ? '🔓' : '🔒'}</span>
+        {isAdmin ? <LockOpen className="h-4 w-4" aria-hidden /> : <Lock className="h-4 w-4" aria-hidden />}
       </button>
       {open && (
         <div className="w-64 rounded-lg border border-[#4d4436] bg-[#2c2416]/95 p-4 text-[#e8e0d0] shadow-xl backdrop-blur-sm">

@@ -69,20 +69,25 @@ export function MapSearch({ locations, onSelect, onClose }: MapSearchProps) {
 
   return (
     <div
-      className="fixed inset-0 z-[2000] flex items-start justify-center pt-[12vh]"
+      className="fixed inset-0 z-[2000] flex items-start justify-center pt-[12vh] px-4"
       onMouseDown={onClose}
+      role="presentation"
     >
       {/* Backdrop */}
-      <div className="absolute inset-0 bg-ink/30 backdrop-blur-[2px]" />
+      <div className="absolute inset-0 bg-[rgba(15,13,10,0.55)] backdrop-blur-[3px]" />
 
       {/* Palette */}
       <div
-        className="relative w-[520px] max-w-[90vw] bg-sidebar border-2 border-border rounded-lg overflow-hidden shadow-2xl"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Search for a place"
+        className="relative w-[520px] max-w-full bg-sidebar border border-gold-muted rounded-lg overflow-hidden shadow-[0_24px_64px_rgba(0,0,0,0.6),inset_0_0_0_1px_rgba(201,162,39,0.12)]"
         onMouseDown={(e) => e.stopPropagation()}
       >
         <div className="flex items-center gap-3 px-4 py-3 border-b border-border">
           <svg
-            className="w-5 h-5 text-ink-muted shrink-0"
+            className="w-5 h-5 text-gold-muted shrink-0"
+            aria-hidden
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
@@ -98,9 +103,10 @@ export function MapSearch({ locations, onSelect, onClose }: MapSearchProps) {
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={handleKeyDown}
             placeholder="Search for a place…"
+            aria-label="Search for a place"
             className="flex-1 bg-transparent outline-none text-ink text-lg font-display placeholder:text-ink-muted"
           />
-          <kbd className="font-mono text-[10px] px-1.5 py-0.5 bg-ink/10 rounded border border-border/40 text-ink-muted">
+          <kbd className="font-mono text-[10px] px-1.5 py-0.5 bg-ink/10 rounded border border-border text-ink-muted shrink-0">
             esc
           </kbd>
         </div>
@@ -117,7 +123,7 @@ export function MapSearch({ locations, onSelect, onClose }: MapSearchProps) {
                     type="button"
                     onMouseEnter={() => setActiveIndex(i)}
                     onClick={() => onSelect(loc)}
-                    className={`w-full flex items-center gap-3 px-4 py-2.5 text-left transition-colors ${
+                    className={`w-full flex cursor-pointer items-center gap-3 px-4 py-2.5 text-left transition-colors ${
                       isActive ? 'bg-ink/10' : ''
                     }`}
                   >
