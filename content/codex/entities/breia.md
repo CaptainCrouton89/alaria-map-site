@@ -26,6 +26,6 @@ The fire leyline from Belu Jenari passes through Breia on its southward course. 
 
 #### Shtaneres
 
-At Breia's eastern edge, the fire leyline crosses the air leyline. The ancient city of Shtaneres was built precisely at that intersection to harness both currents simultaneously. The experiment ended catastrophically — the city is rubble, its structures collapsed by a magical detonation whose exact cause is still debated. What survives is Hermelia's Lair, a fortified sub-complex within the ruins, and a landscape of fused stone and glassy craters that gives the site its current reputation as one of the more dangerous locations in the Sandreach.
+At Breia's eastern edge, the fire leyline crosses the air leyline. The ancient city of Shtaneres was built precisely at that intersection to harness both currents simultaneously. The experiment ended catastrophically — the city is rubble, its structures collapsed by a magical detonation whose exact cause is still debated. What survives is Hermelia's Spires, a fortified sub-complex within the ruins, and a landscape of fused stone and glassy craters that gives the site its current reputation as one of the more dangerous locations in the Sandreach.
 
 The five living settlements of Breia treat Shtaneres with respectful distance. Scavengers pick through the outer ruins and a modest trade in recovered artifacts moves through Iara's markets, but the inner site stays avoided except by those with a specific reason to go — and the means to survive it.

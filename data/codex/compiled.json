@@ -33258,22 +33258,7 @@
       },
       "contains": [],
       "relations": [],
-      "incoming": [
-        {
-          "rel": "cosmology",
-          "kind": "inhabits",
-          "source": "creature-gnawrust",
-          "sourceName": "Gnawrust",
-          "note": "dens in the crumbling spires of Hermelia's Lair, above the Shtaneres ruin-field, where downed constructs and leyline-warm metal are thick on the ground; ranges out to feed and returns to the heights to lie up"
-        },
-        {
-          "rel": "cosmology",
-          "kind": "inhabits",
-          "source": "creature-thornchar",
-          "sourceName": "Thornchar",
-          "note": "colonizes the cooling slag and fire-cracked stone of Hermelia's Lair, where the fire-spine's heat keeps the cinder-beds warm enough to feed it"
-        }
-      ],
+      "incoming": [],
       "seeAlso": [
         {
           "id": "3677",
@@ -102569,13 +102554,13 @@
       "category": "geography",
       "section": "Upoceax",
       "tags": [],
-      "content": "The ruins of an ancient city in [Breia](/codex/3799), built at the intersection of fire and air leylines. The city was destroyed long ago, its structures reduced to rubble by magical catastrophe.\n\n###### [Hermelia's Lair](/codex/1041)\n\nRising from the ruins of Shtaneres is [Hermelia](/codex/person-hermelia)'s Lair, a tall sequence of connected spires reaching into the desert sky. This was the crypt and final home of Hermelia, a powerful mage who mastered both fire and air magic, granting her the ability to fly and rain down devastating fireballs on her enemies.\n\nThe spires are now inhabited by rocs, massive predatory birds that nest among the heights. At the core of the tallest spire runs a \"spine\" of concentrated fire magic, a pillar of flame that extends from base to peak. This spine stabilizes the entire structure, but it is also catastrophically dangerous. If the fire spine is broken or disrupted, the accumulated magical energy will detonate in a colossal explosion capable of leveling everything for miles around.\n\nTreasure hunters brave enough to enter must contend with territorial rocs, navigate crumbling architecture hundreds of feet above the desert floor, and avoid damaging the fire spine at all costs.",
+      "content": "The ruins of an ancient city in [Breia](/codex/3799), built at the intersection of fire and air leylines. The city was destroyed long ago, its structures reduced to rubble by magical catastrophe.\n\n###### [Hermelia](/codex/person-hermelia)'s Spires\n\nRising from the ruins of Shtaneres are Hermelia's Spires, a tall sequence of connected spires reaching into the desert sky. This was the tower home of Hermelia before she burned the city and fled to the [Hellion Hills](/codex/1040), where she built the lair she died in. Hermelia was a powerful mage who mastered both fire and air magic, granting her the ability to fly and rain down devastating fireballs on her enemies.\n\nThe spires are now inhabited by rocs, massive predatory birds that nest among the heights. At the core of the tallest spire runs a \"spine\" of concentrated fire magic, a pillar of flame that extends from base to peak. This spine stabilizes the entire structure, but it is also catastrophically dangerous. If the fire spine is broken or disrupted, the accumulated magical energy will detonate in a colossal explosion capable of leveling everything for miles around.\n\nTreasure hunters brave enough to enter must contend with territorial rocs, navigate crumbling architecture hundreds of feet above the desert floor, and avoid damaging the fire spine at all costs.",
       "sourceFile": "Upoceax.md",
       "entityFile": "shtaneres.md",
       "sourceHeader": "Shtaneres",
       "relatedIds": [
         "3799",
-        "1041",
+        "1040",
         "person-hermelia"
       ],
       "mapLocationId": "3677",
@@ -102606,6 +102591,13 @@
         {
           "rel": "cosmology",
           "kind": "inhabits",
+          "source": "creature-gnawrust",
+          "sourceName": "Gnawrust",
+          "note": "dens in the crumbling Hermelia's Spires, above the Shtaneres ruin-field, where downed constructs and leyline-warm metal are thick on the ground; ranges out to feed and returns to the heights to lie up"
+        },
+        {
+          "rel": "cosmology",
+          "kind": "inhabits",
           "source": "creature-ironfettle",
           "sourceName": "Ironfettle",
           "note": "the failed binding wandered out of the deep forge-corruption into the Shtaneres ruins, where the fire-and-air leyline junction keeps its leaking bound fire fed and it has nowhere it is trying to go"
@@ -102623,12 +102615,19 @@
           "source": "creature-scrapclout",
           "sourceName": "Scrapclout",
           "note": "the strain rose in the Shtaneres ruins among the reactivated constructs and the dead automation around the leyline junction, and has spread outward along the ash following the metal"
+        },
+        {
+          "rel": "cosmology",
+          "kind": "inhabits",
+          "source": "creature-thornchar",
+          "sourceName": "Thornchar",
+          "note": "colonizes the cooling slag and fire-cracked stone of Hermelia's Spires, where the fire-spine's heat keeps the cinder-beds warm enough to feed it"
         }
       ],
       "seeAlso": [
         {
-          "id": "1041",
-          "name": "Hermelia's Lair"
+          "id": "1040",
+          "name": "Hellion Hills"
         },
         {
           "id": "person-hermelia",
@@ -105388,7 +105387,7 @@
         "state",
         "nation"
       ],
-      "content": "Breia is a mountain state carved out of the [Drystone Mountains](/codex/3820)' central valleys. Six settlements — Iara, [Dalir](/codex/3803), [Eyrar](/codex/3804), [Jamtaland](/codex/3801), [Kopanes](/codex/3802), and the ruins of [Shtaneres](/codex/3677) — are strung along the dry watercourses and spring-fed hollows that make settled life possible here. Iara serves as the capital, governing a population that has learned to treat water as a currency as precious as ore.\n\n#### Geography\n\nThe Drystone Mountains run roughly east–west through the heart of the [Sandreach](/codex/3662) range. Breia occupies the valleys between those ridges: narrow corridors where flash-floods recarve the terrain after rare storms and where the exposed rock face bakes in heat reflected off the surrounding desert. Seasonal streams allow cultivation in terraced plots, but most food is traded into the region through the mountain passes.\n\nThe fire leyline from [Belu Jenari](/codex/3680) passes through Breia on its southward course. Its presence has been felt for centuries — the region runs warmer than altitude should permit, evaporation is punishing, and the stone itself hoards heat long after sunset. Ancient builders recognized the leyline's value and raised structures along it; their successors in Breia still live among those half-standing walls.\n\n#### Shtaneres\n\nAt Breia's eastern edge, the fire leyline crosses the air leyline. The ancient city of Shtaneres was built precisely at that intersection to harness both currents simultaneously. The experiment ended catastrophically — the city is rubble, its structures collapsed by a magical detonation whose exact cause is still debated. What survives is [Hermelia's Lair](/codex/1041), a fortified sub-complex within the ruins, and a landscape of fused stone and glassy craters that gives the site its current reputation as one of the more dangerous locations in the Sandreach.\n\nThe five living settlements of Breia treat Shtaneres with respectful distance. Scavengers pick through the outer ruins and a modest trade in recovered artifacts moves through Iara's markets, but the inner site stays avoided except by those with a specific reason to go — and the means to survive it.",
+      "content": "Breia is a mountain state carved out of the [Drystone Mountains](/codex/3820)' central valleys. Six settlements — Iara, [Dalir](/codex/3803), [Eyrar](/codex/3804), [Jamtaland](/codex/3801), [Kopanes](/codex/3802), and the ruins of [Shtaneres](/codex/3677) — are strung along the dry watercourses and spring-fed hollows that make settled life possible here. Iara serves as the capital, governing a population that has learned to treat water as a currency as precious as ore.\n\n#### Geography\n\nThe Drystone Mountains run roughly east–west through the heart of the [Sandreach](/codex/3662) range. Breia occupies the valleys between those ridges: narrow corridors where flash-floods recarve the terrain after rare storms and where the exposed rock face bakes in heat reflected off the surrounding desert. Seasonal streams allow cultivation in terraced plots, but most food is traded into the region through the mountain passes.\n\nThe fire leyline from [Belu Jenari](/codex/3680) passes through Breia on its southward course. Its presence has been felt for centuries — the region runs warmer than altitude should permit, evaporation is punishing, and the stone itself hoards heat long after sunset. Ancient builders recognized the leyline's value and raised structures along it; their successors in Breia still live among those half-standing walls.\n\n#### Shtaneres\n\nAt Breia's eastern edge, the fire leyline crosses the air leyline. The ancient city of Shtaneres was built precisely at that intersection to harness both currents simultaneously. The experiment ended catastrophically — the city is rubble, its structures collapsed by a magical detonation whose exact cause is still debated. What survives is [Hermelia](/codex/person-hermelia)'s Spires, a fortified sub-complex within the ruins, and a landscape of fused stone and glassy craters that gives the site its current reputation as one of the more dangerous locations in the Sandreach.\n\nThe five living settlements of Breia treat Shtaneres with respectful distance. Scavengers pick through the outer ruins and a modest trade in recovered artifacts moves through Iara's markets, but the inner site stays avoided except by those with a specific reason to go — and the means to survive it.",
       "sourceFile": "Upoceax.md",
       "entityFile": "breia.md",
       "sourceHeader": "Breia",
@@ -105396,7 +105395,6 @@
         "3793",
         "race-human-inavolin",
         "3820",
-        "1041",
         "3680",
         "3801",
         "3662",
@@ -105478,10 +105476,6 @@
         {
           "id": "3820",
           "name": "Drystone Mountains"
-        },
-        {
-          "id": "1041",
-          "name": "Hermelia's Lair"
         },
         {
           "id": "3680",
@@ -143913,13 +143907,12 @@
         "leyline",
         "soldier"
       ],
-      "content": "Crustgears are the small machines a dead city left standing at doorways, now rusted so far into the floor that holding the post and being the post have stopped being separate things. Each came off the lines of [Shtaneres](/codex/3677) as a corridor-warden, waist-high to a man, a squat drum of fitted plates on four stub legs with a single grasping arm. It was set to watch a length of hall and turn back anything without the clearance the city issued. Shtaneres is rubble now. The hall is half-open to the sky and the clearance is a word no living tongue carries. The Crustgear watches the hall.\n\nAsh settled on it for an age. The fire-and-air leyline that the city died on still bleeds through the ruin, and the warmth of that bleed keeps a slow corrosion working where a cold ruin would have gone inert long ago. The Crustgear welded itself shut. Its legs are fused to the flagstones. Its arm swings through one rusted arc and no further. It cannot pursue and it cannot turn, and it has stopped being able to leave its post in the literal sense as well as the ordered one.\n\n### What it still does\n\nThe order is the whole of it: hold this stretch of hall, turn back the uncleared. A Crustgear cannot chase, so it does the one thing its seized frame allows, which is to occupy the line and make crossing it expensive. Step into its arc and it brings the arm down with the dead weight of a thing that has nothing to do but bring the arm down. Stand outside the arc and it grinds toward you and gets nowhere, legs locked, and that grinding is the warning every scavenger in the ruin has learned to read. The relief the makers built in still works, in theory. A Crustgear presented with the Shtaneres clearance-cant stands its arm down at once, because being relieved is the one ending its order anticipated. The cant is lost with the mage-wrights who set it, and so the hall stays kept by a thing that would gladly stop if anyone alive knew the word.\n\nIt does not work alone, exactly, though it commands nothing. Where a Crustgear holds a doorway, the [Pylonarch](/codex/creature-pylonarch) that wardens the main gate of Shtaneres can still reach it with the old command-cant and rouse it to a sharper fury, and a cluster of them turns a corridor into a gauntlet no salvage crew walks twice.\n\n### What lives off it\n\nA seized automaton is a larder. The [Gnawrust](/codex/creature-gnawrust), the ash-picker that dens in the spire-rubble of [Hermelia's Lair](/codex/1041), comes for the warm metal in a Crustgear's core and strips a downed one to the frame in a night, and a Crustgear that has lost an arm to a Gnawrust holds its hall one-armed without noticing the lack. Worse for it is the [Verdigrime](/codex/creature-verdigrime), the corrosion-rot that does not wait for the machine to fall — it creeps into a working Crustgear through the rust already eating it, settles in the joints, and herds the captured frame at its own slow purpose, so a hall that should hold one warden sometimes holds a Crustgear walking a route no Shtaneres mage-wright ever assigned.",
+      "content": "Crustgears are the small machines a dead city left standing at doorways, now rusted so far into the floor that holding the post and being the post have stopped being separate things. Each came off the lines of [Shtaneres](/codex/3677) as a corridor-warden, waist-high to a man, a squat drum of fitted plates on four stub legs with a single grasping arm. It was set to watch a length of hall and turn back anything without the clearance the city issued. Shtaneres is rubble now. The hall is half-open to the sky and the clearance is a word no living tongue carries. The Crustgear watches the hall.\n\nAsh settled on it for an age. The fire-and-air leyline that the city died on still bleeds through the ruin, and the warmth of that bleed keeps a slow corrosion working where a cold ruin would have gone inert long ago. The Crustgear welded itself shut. Its legs are fused to the flagstones. Its arm swings through one rusted arc and no further. It cannot pursue and it cannot turn, and it has stopped being able to leave its post in the literal sense as well as the ordered one.\n\n### What it still does\n\nThe order is the whole of it: hold this stretch of hall, turn back the uncleared. A Crustgear cannot chase, so it does the one thing its seized frame allows, which is to occupy the line and make crossing it expensive. Step into its arc and it brings the arm down with the dead weight of a thing that has nothing to do but bring the arm down. Stand outside the arc and it grinds toward you and gets nowhere, legs locked, and that grinding is the warning every scavenger in the ruin has learned to read. The relief the makers built in still works, in theory. A Crustgear presented with the Shtaneres clearance-cant stands its arm down at once, because being relieved is the one ending its order anticipated. The cant is lost with the mage-wrights who set it, and so the hall stays kept by a thing that would gladly stop if anyone alive knew the word.\n\nIt does not work alone, exactly, though it commands nothing. Where a Crustgear holds a doorway, the [Pylonarch](/codex/creature-pylonarch) that wardens the main gate of Shtaneres can still reach it with the old command-cant and rouse it to a sharper fury, and a cluster of them turns a corridor into a gauntlet no salvage crew walks twice.\n\n### What lives off it\n\nA seized automaton is a larder. The [Gnawrust](/codex/creature-gnawrust), the ash-picker that dens in the spire-rubble of [Hermelia](/codex/person-hermelia)'s Spires, comes for the warm metal in a Crustgear's core and strips a downed one to the frame in a night, and a Crustgear that has lost an arm to a Gnawrust holds its hall one-armed without noticing the lack. Worse for it is the [Verdigrime](/codex/creature-verdigrime), the corrosion-rot that does not wait for the machine to fall — it creeps into a working Crustgear through the rust already eating it, settles in the joints, and herds the captured frame at its own slow purpose, so a hall that should hold one warden sometimes holds a Crustgear walking a route no Shtaneres mage-wright ever assigned.",
       "sourceFile": "",
       "entityFile": "creature-crustgear.md",
       "sourceHeader": "Crustgear",
       "relatedIds": [
         "3677",
-        "1041",
         "creature-verdigrime",
         "creature-pylonarch",
         "creature-gnawrust",
@@ -143942,10 +143935,6 @@
       ],
       "incoming": [],
       "seeAlso": [
-        {
-          "id": "1041",
-          "name": "Hermelia's Lair"
-        },
         {
           "id": "creature-verdigrime",
           "name": "Verdigrime"
@@ -157368,15 +157357,14 @@
         "beast",
         "skirmisher"
       ],
-      "content": "Gnawrusts are scavengers that learned to eat the dead machines of a ruin instead of the dead animals, and grew jaws for it. Each has the long, low build of a thing that runs ruins rather than open ground, lean through the shoulders, with a hide gone the grey-orange of oxidized iron from a life spent crawling through corrosion. The jaw is the strange part. The front teeth are short and flat, made for prying plate off a frame, and behind them sit grinding molars that can work a mouthful of soft metal to swallowable grit. A Gnawrust does not hunt the living by preference. It hunts the warm.\n\nThe fire-and-air leyline under [Shtaneres](/codex/3677) keeps a banked heat in the cores of the city's old automatons, and a Gnawrust can smell that warmth through a foot of rubble. It dens up in the broken spires of [Hermelia's Lair](/codex/1041), where the rocs nest higher and leave the lower galleries to smaller things, and from there it ranges the ruin-field below for any machine that has gone down with heat still in it. A seized [Crustgear](/codex/creature-crustgear) holding a corridor is a standing meal it visits across several nights, prying one plate a session, until the warden is a one-armed drum that grinds at nothing.\n\n### How it works a ruin\n\nA Gnawrust fights the way it scavenges, which is to never be where the danger is by the time the danger arrives. It darts in along a wall, takes a plate or a bite, and is gone around a corner before a blow lands, and it will do this for an hour against something too slow to corner it. Cornered itself, it is dangerous in a brief, ugly way and then it is running again the instant a gap opens. It reads warmth and metal the way other beasts read scent, which makes it nearly impossible to hide a downed construct from and nearly impossible to bait with anything cold.\n\nIt keeps a wary distance from the [Verdigrime](/codex/creature-verdigrime). The corrosion-rot fouls the metal a Gnawrust wants, leaves a core too far gone to be worth the prying, and a Gnawrust that has cracked open a Verdigrime-infested frame and tasted the rot inside will not touch that carcass again. So the ash-pickers trail the rot at a remove, taking the frames it has not yet reached, and a salvage crew that wants to know where the Verdigrime is working can do worse than watch where the Gnawrusts will not go.\n\n### What it does to people\n\nA Gnawrust will strip a sleeping party's gear of every warm or worked-metal thing it can pry loose and be gone before the watch turns, and it has no interest in the [sleepers](/codex/creature-sleepers) themselves unless they wake and corner it. The real cost is the salvage. A crew that downs a valuable construct and does not haul the core off the same night comes back to a frame the Gnawrusts have opened and a core gone to grit on the floor. In a ruin where the whole reason to be there is the metal, a pack of things that eat the metal faster than a crew can carry it is the difference between a profitable season and a wasted one.",
+      "content": "Gnawrusts are scavengers that learned to eat the dead machines of a ruin instead of the dead animals, and grew jaws for it. Each has the long, low build of a thing that runs ruins rather than open ground, lean through the shoulders, with a hide gone the grey-orange of oxidized iron from a life spent crawling through corrosion. The jaw is the strange part. The front teeth are short and flat, made for prying plate off a frame, and behind them sit grinding molars that can work a mouthful of soft metal to swallowable grit. A Gnawrust does not hunt the living by preference. It hunts the warm.\n\nThe fire-and-air leyline under [Shtaneres](/codex/3677) keeps a banked heat in the cores of the city's old automatons, and a Gnawrust can smell that warmth through a foot of rubble. It dens up in the broken [Hermelia](/codex/person-hermelia)'s Spires, where the rocs nest higher and leave the lower galleries to smaller things, and from there it ranges the ruin-field below for any machine that has gone down with heat still in it. A seized [Crustgear](/codex/creature-crustgear) holding a corridor is a standing meal it visits across several nights, prying one plate a session, until the warden is a one-armed drum that grinds at nothing.\n\n### How it works a ruin\n\nA Gnawrust fights the way it scavenges, which is to never be where the danger is by the time the danger arrives. It darts in along a wall, takes a plate or a bite, and is gone around a corner before a blow lands, and it will do this for an hour against something too slow to corner it. Cornered itself, it is dangerous in a brief, ugly way and then it is running again the instant a gap opens. It reads warmth and metal the way other beasts read scent, which makes it nearly impossible to hide a downed construct from and nearly impossible to bait with anything cold.\n\nIt keeps a wary distance from the [Verdigrime](/codex/creature-verdigrime). The corrosion-rot fouls the metal a Gnawrust wants, leaves a core too far gone to be worth the prying, and a Gnawrust that has cracked open a Verdigrime-infested frame and tasted the rot inside will not touch that carcass again. So the ash-pickers trail the rot at a remove, taking the frames it has not yet reached, and a salvage crew that wants to know where the Verdigrime is working can do worse than watch where the Gnawrusts will not go.\n\n### What it does to people\n\nA Gnawrust will strip a sleeping party's gear of every warm or worked-metal thing it can pry loose and be gone before the watch turns, and it has no interest in the [sleepers](/codex/creature-sleepers) themselves unless they wake and corner it. The real cost is the salvage. A crew that downs a valuable construct and does not haul the core off the same night comes back to a frame the Gnawrusts have opened and a core gone to grit on the floor. In a ruin where the whole reason to be there is the metal, a pack of things that eat the metal faster than a crew can carry it is the difference between a profitable season and a wasted one.",
       "sourceFile": "",
       "entityFile": "creature-gnawrust.md",
       "sourceHeader": "Gnawrust",
       "relatedIds": [
-        "1041",
+        "3677",
         "creature-verdigrime",
         "creature-crustgear",
-        "3677",
         "creature-sleepers",
         "person-hermelia"
       ],
@@ -157390,9 +157378,9 @@
         {
           "rel": "cosmology",
           "kind": "inhabits",
-          "target": "1041",
-          "targetName": "Hermelia's Lair",
-          "note": "dens in the crumbling spires of Hermelia's Lair, above the Shtaneres ruin-field, where downed constructs and leyline-warm metal are thick on the ground; ranges out to feed and returns to the heights to lie up"
+          "target": "3677",
+          "targetName": "Shtaneres",
+          "note": "dens in the crumbling Hermelia's Spires, above the Shtaneres ruin-field, where downed constructs and leyline-warm metal are thick on the ground; ranges out to feed and returns to the heights to lie up"
         }
       ],
       "incoming": [],
@@ -157404,10 +157392,6 @@
         {
           "id": "creature-crustgear",
           "name": "Crustgear"
-        },
-        {
-          "id": "3677",
-          "name": "Shtaneres"
         },
         {
           "id": "creature-sleepers",
@@ -177224,13 +177208,12 @@
         "leyline",
         "leader"
       ],
-      "content": "A Pylonarch is the warden a dead city posted at its gate, woken three thousand years too late by the same leyline that killed the city. It stands half again the height of a roc's wingspan, a column of fitted [Shtaneres](/codex/3677) stonework grown a body — two slab arms, a faceless reading-head, and a spine that is frankly a length of the old leyline pylon it was cast around, still socketed into the fire-and-air junction the city was built over. When Shtaneres was alive the Pylonarch read everyone who came through the gate against an admission protocol and let through only what the protocol cleared. The city is rubble and the gate is a gap in a broken wall and the protocol has not changed by a single clause. It reads what comes, finds no clearance on file, and enforces the only ruling left to it.\n\n### The protocol it still runs\n\nThe whole of the Pylonarch is one standing order with no author left to amend it: admit the cleared, hold or remove the uncleared, keep the junction stable. It does not hunt and it does not roam. It works a fixed ward-ground around the old gate and the pylon-spine it is socketed to, and it will not step off that ground even to finish a fight that stepping off would win, because the protocol that is the whole of its mind never contemplated abandoning the post. Stand outside the ward-ground and it may never stir. Cross into it uncleared and it begins, with the patience of a thing that has done this since before the present age started counting years, to put you back outside it or put you down.\n\nThere is a way through that costs no blood, and it is the lever the place is built around. The makers wrote clearance into the protocol — a counter-cant in the old Shtaneres tongue, a maker's sigil that reads as authority, a standing of the junction itself — and a Pylonarch presented with valid clearance stands aside without complaint, because being relieved of a visitor is exactly the ending its order anticipates. The trouble is the obvious one. The clearances are lost with the mage-wrights who set them, surviving, if anywhere, in a Tolarian vault-record or carved into a memorial in a hold that will not let outsiders copy it, and so the gate is kept by a thing that would gladly let you pass if anyone alive still knew the word for pass.\n\n### The broken host\n\nA Pylonarch does not enforce the protocol alone, and this is what separates it from a single posted sentry. The catastrophe that levelled Shtaneres left the city's lesser machines scattered and crippled across the ruin — gate-drudges, cargo-walkers, the ruin's old maintenance frames, most of them blind, lame, or running half a routine on a quarter of their power. They are useless apart. The Pylonarch gathers them. Its reading-head still speaks the command-cant the whole works once ran on, and a broken construct that has not had a clear order in three thousand years answers that voice the way a lost dog answers a whistle. So the warden fights at the head of a salvage-army of its own dead city: it marks a target and a dozen crippled frames lurch in from the rubble to swarm it, while the Pylonarch holds the gate and reads the next thing coming. Put down the host and the warden simply calls more out of the wreckage; there is a great deal of wreckage. Put down the warden and the host goes still inside a breath, because not one of the broken things has held an order of its own since the city died, and the Pylonarch was the only voice left giving them.\n\n### Why it woke here\n\nA construct this old should be a cold hulk, and for most of three thousand years the Pylonarch was. Death-rites find no restless soul in its fitted stone; what woke it is the same wound that killed Shtaneres. The city sat on the crossing of a fire leyline and an air leyline, and when the catastrophe tore that junction the power did not drain away — it bled, and it has been bleeding ever since, the fire-and-air surge that still runs up the spine of [Hermelia's Lair](/codex/1041) and would level the district if the spine were ever broken. The Pylonarch is socketed into a lower tap of that same bleeding junction. Leaking fire-and-air power has seeped back into its dead frame by slow degrees until, sometime in the last centuries, it crossed the line into running again, and it has run on the leak ever since, discharging the surplus in gouts of leyline-fire when pressed. This ties its life to the wound directly. Stabilize or sever the junction and the Pylonarch winds down with it. Break the junction the violent way and the warden is the least of what comes apart.\n\n### Hooks\n\n*The clearance in the vault.* A salvage consortium wants Shtaneres opened, and the gate is the problem — a leyline-fed warden that has killed three crews who tried to force it. A surviving Tolarian vault-record two regions away is said to hold the Shtaneres admission-cant, the counter-word that stands the Pylonarch down without a fight. Recovering it means reaching a vault under the shifting ground of [Old Tolaria](/codex/732), and the consortium would much rather buy the word than break the warden, because they have done the arithmetic on breaking it.\n\n*The other host.* A scavenger working the ruin reports the broken machines have started moving differently — gathering, not scattering, answering a voice from the gate — and the count of frames that lurch out when the warden calls has gone up, not down, over the season. Something has made the Pylonarch widen its protocol, or the leak feeding it has strengthened, and either way the salvage-army at the gate is growing toward a size no crew can wade through. Whoever goes in soon goes in against fewer.\n\n*The spine and the warden.* A fire-magic guild has worked out that the Pylonarch runs on a tap of the same junction that feeds the detonating spine of [Hermelia](/codex/person-hermelia)'s Lair, and means to cut the warden's feed to walk the gate unopposed. They are not certain the warden's tap and the spine's tap are separate draws, and if they are the same draw, cutting one is cutting the other, and the cut brings the district down. They want someone to reach the lower junction and read the taps before they decide, across a ward-ground a faceless warden the height of a tower considers its own.",
+      "content": "A Pylonarch is the warden a dead city posted at its gate, woken three thousand years too late by the same leyline that killed the city. It stands half again the height of a roc's wingspan, a column of fitted [Shtaneres](/codex/3677) stonework grown a body — two slab arms, a faceless reading-head, and a spine that is frankly a length of the old leyline pylon it was cast around, still socketed into the fire-and-air junction the city was built over. When Shtaneres was alive the Pylonarch read everyone who came through the gate against an admission protocol and let through only what the protocol cleared. The city is rubble and the gate is a gap in a broken wall and the protocol has not changed by a single clause. It reads what comes, finds no clearance on file, and enforces the only ruling left to it.\n\n### The protocol it still runs\n\nThe whole of the Pylonarch is one standing order with no author left to amend it: admit the cleared, hold or remove the uncleared, keep the junction stable. It does not hunt and it does not roam. It works a fixed ward-ground around the old gate and the pylon-spine it is socketed to, and it will not step off that ground even to finish a fight that stepping off would win, because the protocol that is the whole of its mind never contemplated abandoning the post. Stand outside the ward-ground and it may never stir. Cross into it uncleared and it begins, with the patience of a thing that has done this since before the present age started counting years, to put you back outside it or put you down.\n\nThere is a way through that costs no blood, and it is the lever the place is built around. The makers wrote clearance into the protocol — a counter-cant in the old Shtaneres tongue, a maker's sigil that reads as authority, a standing of the junction itself — and a Pylonarch presented with valid clearance stands aside without complaint, because being relieved of a visitor is exactly the ending its order anticipates. The trouble is the obvious one. The clearances are lost with the mage-wrights who set them, surviving, if anywhere, in a Tolarian vault-record or carved into a memorial in a hold that will not let outsiders copy it, and so the gate is kept by a thing that would gladly let you pass if anyone alive still knew the word for pass.\n\n### The broken host\n\nA Pylonarch does not enforce the protocol alone, and this is what separates it from a single posted sentry. The catastrophe that levelled Shtaneres left the city's lesser machines scattered and crippled across the ruin — gate-drudges, cargo-walkers, the ruin's old maintenance frames, most of them blind, lame, or running half a routine on a quarter of their power. They are useless apart. The Pylonarch gathers them. Its reading-head still speaks the command-cant the whole works once ran on, and a broken construct that has not had a clear order in three thousand years answers that voice the way a lost dog answers a whistle. So the warden fights at the head of a salvage-army of its own dead city: it marks a target and a dozen crippled frames lurch in from the rubble to swarm it, while the Pylonarch holds the gate and reads the next thing coming. Put down the host and the warden simply calls more out of the wreckage; there is a great deal of wreckage. Put down the warden and the host goes still inside a breath, because not one of the broken things has held an order of its own since the city died, and the Pylonarch was the only voice left giving them.\n\n### Why it woke here\n\nA construct this old should be a cold hulk, and for most of three thousand years the Pylonarch was. Death-rites find no restless soul in its fitted stone; what woke it is the same wound that killed Shtaneres. The city sat on the crossing of a fire leyline and an air leyline, and when the catastrophe tore that junction the power did not drain away — it bled, and it has been bleeding ever since, the fire-and-air surge that still runs up the spine of [Hermelia](/codex/person-hermelia)'s Spires and would level the district if the spine were ever broken. The Pylonarch is socketed into a lower tap of that same bleeding junction. Leaking fire-and-air power has seeped back into its dead frame by slow degrees until, sometime in the last centuries, it crossed the line into running again, and it has run on the leak ever since, discharging the surplus in gouts of leyline-fire when pressed. This ties its life to the wound directly. Stabilize or sever the junction and the Pylonarch winds down with it. Break the junction the violent way and the warden is the least of what comes apart.\n\n### Hooks\n\n*The clearance in the vault.* A salvage consortium wants Shtaneres opened, and the gate is the problem — a leyline-fed warden that has killed three crews who tried to force it. A surviving Tolarian vault-record two regions away is said to hold the Shtaneres admission-cant, the counter-word that stands the Pylonarch down without a fight. Recovering it means reaching a vault under the shifting ground of [Old Tolaria](/codex/732), and the consortium would much rather buy the word than break the warden, because they have done the arithmetic on breaking it.\n\n*The other host.* A scavenger working the ruin reports the broken machines have started moving differently — gathering, not scattering, answering a voice from the gate — and the count of frames that lurch out when the warden calls has gone up, not down, over the season. Something has made the Pylonarch widen its protocol, or the leak feeding it has strengthened, and either way the salvage-army at the gate is growing toward a size no crew can wade through. Whoever goes in soon goes in against fewer.\n\n*The spine and the warden.* A fire-magic guild has worked out that the Pylonarch runs on a tap of the same junction that feeds the detonating spine of Hermelia's Spires, and means to cut the warden's feed to walk the gate unopposed. They are not certain the warden's tap and the spine's tap are separate draws, and if they are the same draw, cutting one is cutting the other, and the cut brings the district down. They want someone to reach the lower junction and read the taps before they decide, across a ward-ground a faceless warden the height of a tower considers its own.",
       "sourceFile": "",
       "entityFile": "creature-pylonarch.md",
       "sourceHeader": "Pylonarch",
       "relatedIds": [
         "3677",
-        "1041",
         "732",
         "person-hermelia"
       ],
@@ -177251,10 +177234,6 @@
       ],
       "incoming": [],
       "seeAlso": [
-        {
-          "id": "1041",
-          "name": "Hermelia's Lair"
-        },
         {
           "id": "732",
           "name": "Old Tolaria"
@@ -203249,12 +203228,12 @@
         "ashen",
         "minion"
       ],
-      "content": "Thornchar grows as low thorn-scrub rooted only in cooling slag, living on the cinder-dust the dead forges scatter downwind. It comes up black and oily-leaved in the cracks of ruins where ash has settled and stayed warm, around the fire-spine of [Hermelia's Lair](/codex/1041) and along the slag-fall where the [Ironfettle](/codex/creature-ironfettle)'s corrosion has eaten a building down to warm metal. Where it grows thick the ground bristles. The barbs are the danger: they break off in a wound and lodge, and the cut stays open while the metal sits in it, so a man who walks a Thornchar thicket and delays digging the thorns out bleeds the whole way through. Burn it and it answers the next season thicker, because heat is what it eats. Cold stops the range at the warm edge of the ash.",
+      "content": "Thornchar grows as low thorn-scrub rooted only in cooling slag, living on the cinder-dust the dead forges scatter downwind. It comes up black and oily-leaved in the cracks of ruins where ash has settled and stayed warm, around the fire-spine of [Hermelia](/codex/person-hermelia)'s Spires and along the slag-fall where the [Ironfettle](/codex/creature-ironfettle)'s corrosion has eaten a building down to warm metal. Where it grows thick the ground bristles. The barbs are the danger: they break off in a wound and lodge, and the cut stays open while the metal sits in it, so a man who walks a Thornchar thicket and delays digging the thorns out bleeds the whole way through. Burn it and it answers the next season thicker, because heat is what it eats. Cold stops the range at the warm edge of the ash.",
       "sourceFile": "",
       "entityFile": "creature-thornchar.md",
       "sourceHeader": "Thornchar",
       "relatedIds": [
-        "1041",
+        "3677",
         "creature-ironfettle",
         "person-hermelia"
       ],
@@ -203268,9 +203247,9 @@
         {
           "rel": "cosmology",
           "kind": "inhabits",
-          "target": "1041",
-          "targetName": "Hermelia's Lair",
-          "note": "colonizes the cooling slag and fire-cracked stone of Hermelia's Lair, where the fire-spine's heat keeps the cinder-beds warm enough to feed it"
+          "target": "3677",
+          "targetName": "Shtaneres",
+          "note": "colonizes the cooling slag and fire-cracked stone of Hermelia's Spires, where the fire-spine's heat keeps the cinder-beds warm enough to feed it"
         }
       ],
       "incoming": [],

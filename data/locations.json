@@ -5874,7 +5874,6 @@
       "3793",
       "race-human-inavolin",
       "3820",
-      "1041",
       "3680",
       "3801",
       "3662",
@@ -58190,7 +58189,7 @@
     "parentId": "3799",
     "relatedIds": [
       "3799",
-      "1041",
+      "1040",
       "person-hermelia"
     ],
     "loreFile": "Upoceax.md",
