@@ -16,7 +16,7 @@ import { MapSearch } from '@/components/MapSearch';
 import { AdminPanel } from '@/components/AdminPanel';
 import { PrimaryNav } from '@/components/PrimaryNav';
 import { BuyMapButton } from '@/components/BuyMapButton';
-import { useAdmin } from '@/hooks/useAdmin';
+import { useAuth } from '@/hooks/useAuth';
 
 /** A wiki-infobox row: label on the left, value on the right. */
 function Fact({ label, children }: { label: string; children: ReactNode }) {
@@ -82,7 +82,7 @@ export default function Home() {
   const [visibleEdgeKinds, setVisibleEdgeKinds] = useState<Set<EdgeKind>>(
     () => new Set((Object.keys(EDGE_KINDS) as EdgeKind[]).filter((k) => EDGE_KINDS[k].defaultOn)),
   );
-  const { isAdmin, error: adminError, login, logout } = useAdmin();
+  const { canEdit: isAdmin } = useAuth();
 
   useEffect(() => {
     fetchTileConfig()
@@ -220,16 +220,9 @@ export default function Home() {
         />
       )}
 
-      {/* Admin panel: login + relationship overlay controls */}
-      <AdminPanel
-        isAdmin={isAdmin}
-        error={adminError}
-        login={login}
-        logout={logout}
-        edges={edges}
-        visibleEdgeKinds={visibleEdgeKinds}
-        toggleEdgeKind={toggleEdgeKind}
-      />
+      {isAdmin && (
+        <AdminPanel edges={edges} visibleEdgeKinds={visibleEdgeKinds} toggleEdgeKind={toggleEdgeKind} />
+      )}
 
       {/* Place search (press "f") */}
       {searchOpen && (

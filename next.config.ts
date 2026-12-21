@@ -7,6 +7,8 @@ const codexFromDatabase = Boolean(
 );
 
 const nextConfig: NextConfig = {
+  // The pinning tool edits files in the local checkout.
+  pageExtensions: process.env.NODE_ENV === 'development' ? ['dev.tsx', 'dev.ts', 'tsx', 'ts', 'jsx', 'js'] : undefined,
   async rewrites() {
     return {
       beforeFiles: codexFromDatabase
