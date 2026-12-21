@@ -20,10 +20,10 @@ function escapeHtml(s: string): string {
 // delta < 0: not yet reached (hidden) · 0: peak · >0: faded background context.
 function tierFor(delta: number) {
   if (delta < 0) return null;
-  if (delta === 0) return { size: 28, svg: 18, iconOpacity: 1, bgOpacity: 0.7, badgeOpacity: 1 };
-  if (delta === 1) return { size: 24, svg: 16, iconOpacity: 0.75, bgOpacity: 0.4, badgeOpacity: 0.7 };
-  if (delta === 2) return { size: 20, svg: 14, iconOpacity: 0.5, bgOpacity: 0.25, badgeOpacity: 0.4 };
-  return { size: 18, svg: 12, iconOpacity: 0.35, bgOpacity: 0.15, badgeOpacity: 0.25 };
+  if (delta === 0) return { size: 28, iconOpacity: 1, bgOpacity: 0.7, badgeOpacity: 1 };
+  if (delta === 1) return { size: 24, iconOpacity: 0.75, bgOpacity: 0.4, badgeOpacity: 0.7 };
+  if (delta === 2) return { size: 20, iconOpacity: 0.5, bgOpacity: 0.25, badgeOpacity: 0.4 };
+  return { size: 18, iconOpacity: 0.35, bgOpacity: 0.15, badgeOpacity: 0.25 };
 }
 
 // Rebuild a marker layer onto `map`, returning the created markers.
@@ -60,7 +60,7 @@ function buildPinLayer(
         <div class="pinned-marker-container" style="--marker-color: ${color}; width: ${tier.size}px; height: ${tier.size}px;">
           <span class="pinned-marker-bg" style="opacity: ${isHighlighted ? 0.95 : tier.bgOpacity};"></span>
           <span class="pinned-marker-icon" style="opacity: ${isHighlighted ? 1 : tier.iconOpacity};">
-            <span style="display: inline-flex; width: ${tier.svg}px; height: ${tier.svg}px;">${iconSvg}</span>
+            <span style="display: inline-flex; width: 100%; height: 100%;">${iconSvg}</span>
           </span>
           ${badgeHtml}
           ${labelHtml}
@@ -353,6 +353,8 @@ export function PinningMap({
           align-items: center;
           justify-content: center;
           z-index: 1;
+          width: 60%;
+          height: 60%;
           color: color-mix(in srgb, var(--marker-color) 62%, #1d170c);
         }
 
