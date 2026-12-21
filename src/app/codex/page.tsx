@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Map, Shuffle, Search } from 'lucide-react';
 import type { SearchEntry } from '@/types/codex';
+import { StubBadge } from '@/components/codex/StubEntry';
+import { pickWanderEntry } from '@/lib/entry-stub';
 import { CodexChrome } from '@/components/codex/CodexChrome';
 import { EntityImage } from '@/components/codex/EntityImage';
 import { getAtmosphereVisual } from '@/lib/atmosphere';
@@ -100,6 +102,7 @@ function ResultRow({ entry }: { entry: SearchEntry }) {
             <span className="text-[10px] uppercase tracking-[0.12em] shrink-0" style={{ color: 'var(--ink-muted)' }}>
               {entry.entityType}
             </span>
+            {entry.stub && <StubBadge />}
           </span>
           {entry.blurb && !isFootnote && (
             <span className="text-sm truncate" style={{ color: 'var(--ink-muted)' }}>{entry.blurb}</span>
@@ -219,6 +222,7 @@ function FeatureCard({ entry }: { entry: SearchEntry }) {
         <div className="absolute top-0 left-0 right-0" style={{ height: 3, background: `linear-gradient(90deg, rgba(${r},${g},${b},1), rgba(${r},${g},${b},0.1))`, zIndex: 2 }} />
         <div className="pointer-events-none absolute inset-0" style={{ background: COVER_SCRIM }} />
         <CardCaption title={entry.name} eyebrow={eyebrow} accent={`rgba(${r},${g},${b},0.95)`} big />
+        {entry.stub && <StubBadge className="absolute right-2.5 top-3 z-[3] bg-parchment-dark/85" />}
       </div>
       {/* body */}
       {entry.blurb && (
@@ -325,8 +329,8 @@ export default function CodexPage() {
   // Wander: pick a random entry on click (random in an event handler is pure-safe,
   // unlike during render) and navigate there.
   const wander = () => {
-    if (!index?.length) return;
-    const e = index[Math.floor(Math.random() * index.length)];
+    const e = index && pickWanderEntry(index);
+    if (!e) return;
     router.push(`/codex/${e.id}`);
   };
 

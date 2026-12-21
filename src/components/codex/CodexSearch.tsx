@@ -4,6 +4,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Search, Shuffle } from 'lucide-react';
 import type { SearchEntry } from '@/types/codex';
+import { StubBadge } from './StubEntry';
+import { pickWanderEntry } from '@/lib/entry-stub';
 import { entryVisual, rankResults } from '@/lib/codex-search';
 import { EntitySeal } from '@/components/codex/EntitySeal';
 
@@ -98,9 +100,8 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
   };
 
   const wander = () => {
-    if (!index?.length) return;
-    const e = index[Math.floor(Math.random() * index.length)];
-    go(e.id);
+    const e = index && pickWanderEntry(index);
+    if (e) go(e.id);
   };
 
   const onKeyDown = (e: React.KeyboardEvent) => {
@@ -275,6 +276,7 @@ function ResultRow({
             <span className="text-[10px] uppercase tracking-[0.12em] shrink-0" style={{ color: 'var(--ink-muted)' }}>
               {entry.entityType}
             </span>
+            {entry.stub && <StubBadge />}
           </span>
           {entry.blurb && (
             <span className="text-sm truncate" style={{ color: 'var(--ink-muted)' }}>
