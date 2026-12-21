@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { Compass } from 'lucide-react';
 import type { AdventureSearchEntry } from '@/types/adventure';
 import { CodexChrome } from '@/components/codex/CodexChrome';
 import { AdventureCard, AdventureFeature } from '@/components/adventures';
@@ -32,18 +31,12 @@ export default function AdventuresPage() {
       {/* Floating search + Map/Codex/Adventures cluster, shared across codex surfaces */}
       <CodexChrome active="adventures" />
 
-      <div className="mx-auto max-w-6xl px-4 pt-36 pb-12 sm:px-6 md:pt-28 sm:pb-14">
+      <div className="mx-auto max-w-6xl px-4 pt-16 pb-12 sm:px-6 sm:pt-28 md:pt-20 sm:pb-14">
         {/* Title block — mirrors the codex tag page's header */}
-        <div className="mb-9 text-center">
-          <div className="mb-4 flex items-center justify-center gap-3 text-gold-muted" aria-hidden>
-            <span className="h-px w-12 bg-gradient-to-r from-transparent to-gold-muted" />
-            <Compass className="h-3.5 w-3.5 text-gold" />
-            <span className="h-px w-12 bg-gradient-to-l from-transparent to-gold-muted" />
-          </div>
-          <div className="mb-3 text-xs uppercase tracking-[0.2em] text-gold-muted">Published Adventures</div>
-          <h1 className="mb-3 font-display text-4xl font-semibold text-ink sm:text-5xl">Adventures of Alaria</h1>
-          <p className="text-lg text-ink-muted">
-            Runnable, rules-agnostic scenarios — each set among the people and places of the codex.
+        <div className="mb-4 text-center sm:mb-6">
+          <h1 className="mb-2 font-display text-3xl font-semibold text-ink sm:text-4xl">Adventures of Alaria</h1>
+          <p className="text-base text-ink-muted">
+            Runnable, rules-agnostic scenarios<span className="hidden sm:inline"> — each set among the people and places of the codex</span>.
           </p>
         </div>
 
