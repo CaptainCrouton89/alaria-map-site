@@ -82,6 +82,7 @@ interface InteractiveMapProps {
   onLocationSelect?: (location: Location) => void;
   selectedLocationId?: string;
   onMapReady?: () => void;
+  onMapDrag: (widths: number) => void;
   pinsVisible?: boolean;
   flyTo?: { coordinates: [number, number]; zoomLevel: number } | null;
   edges?: MapEdge[];
@@ -95,6 +96,7 @@ export function InteractiveMap({
   onLocationSelect,
   selectedLocationId,
   onMapReady,
+  onMapDrag,
   pinsVisible = true,
   flyTo,
   edges,
@@ -194,6 +196,9 @@ export function InteractiveMap({
     // Start at zoom level 2 for the cinematic reveal, centred on the world
     map.setZoom(2);
 
+    // Only manual drags count, not the opening pan, zoom or a search result’s flyTo.
+    map.on('dragend', ({ distance }) => onMapDrag(distance / map.getSize().x));
+
     // Track zoom changes
     map.on('zoomend', () => {
       setCurrentZoom(map.getZoom());
@@ -206,7 +211,7 @@ export function InteractiveMap({
       map.remove();
       leafletMapRef.current = null;
     };
-  }, [config, tilesPath, onMapReady]);
+  }, [config, tilesPath, onMapReady, onMapDrag]);
 
   // Update markers based on zoom level
   useEffect(() => {

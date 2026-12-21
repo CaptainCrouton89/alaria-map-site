@@ -172,7 +172,7 @@ export default async function EntryPage({ params }: PageProps) {
       {/* Floating search + Map/Codex cluster (top-right). The hero's breadcrumb
           (Codex › … ›) stays at top-left; the cluster adds the search overlay
           and the Map switch this page otherwise lacks. */}
-      <CodexChrome />
+      <CodexChrome entryId={entry.id} />
 
       <EntityHero entry={entry} weight={weight} visual={visual} glanceFacts={glanceFacts} />
 

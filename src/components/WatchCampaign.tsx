@@ -4,11 +4,12 @@ import Image from 'next/image';
 import { useRef } from 'react';
 import { ArrowUpRight, CirclePlay, Play, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { markInvited, SESSION_VIDEOS_INVITE } from '@/lib/discord';
 
 const RENEWAL_PLAYLIST = 'https://www.youtube.com/playlist?list=PLMEhezMcpCSz3QEG6rtgwP4PZQiJOETB0';
 const VE_BANNER = 'https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1/banner.webp';
 
-export function WatchCampaign({ discordInvite }: { discordInvite: string }) {
+export function WatchCampaign() {
   const dialog = useRef<HTMLDialogElement>(null);
 
   return (
@@ -56,7 +57,8 @@ export function WatchCampaign({ discordInvite }: { discordInvite: string }) {
           </a>
         </div>
         <a
-          href={discordInvite}
+          href={SESSION_VIDEOS_INVITE}
+          onClick={markInvited}
           target="_blank"
           rel="noopener noreferrer"
           className="group block border-t border-border bg-parchment-light px-4 min-[360px]:px-6 py-4 transition-colors hover:bg-secondary/60 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gold"
@@ -66,7 +68,7 @@ export function WatchCampaign({ discordInvite }: { discordInvite: string }) {
             <ArrowUpRight className="size-4" aria-hidden="true" />
           </span>
           <span className="mt-1 block text-sm leading-relaxed text-ink-muted">
-            Post your campaign name and a video link in #general on the Alaria Discord.
+            In <span className="inline-block">#session-videos</span> on the Alaria Discord, post your campaign name, a video link and a request to be featured.
           </span>
           <span className="sr-only">Opens Discord in a new tab</span>
         </a>
