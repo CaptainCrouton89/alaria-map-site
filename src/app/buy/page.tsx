@@ -144,7 +144,7 @@ export default async function BuyPage() {
             <ul className="mt-5 space-y-3 text-sm text-ink-muted">
               <li className="flex gap-3">
                 <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
-                <span>You pay on Stripe&apos;s secure checkout page, then come straight back here.</span>
+                <span>You pay on Stripe&apos;s secure checkout page, then return to this site with your download.</span>
               </li>
               <li className="flex gap-3">
                 <FileImage className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
