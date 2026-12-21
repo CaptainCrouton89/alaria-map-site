@@ -98,7 +98,7 @@ export default async function AdventurePage({ params }: PageProps) {
         <main className="min-w-0">
           <AdventureBody adventure={adv} />
         </main>
-        <aside className="lg:sticky lg:top-6">
+        <aside className="lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain">
           <AdventureInfobox adventure={adv} visual={visual} />
         </aside>
       </div>
