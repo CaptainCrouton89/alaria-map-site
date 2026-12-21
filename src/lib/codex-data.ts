@@ -41,8 +41,31 @@ export async function getEntryById(id: string): Promise<CodexEntry | undefined> 
 
 /** Several entries at once, in the order asked; ids that no longer exist are dropped. */
 export async function getEntriesByIds(ids: string[]): Promise<CodexEntry[]> {
-  const found = await Promise.all(ids.map((id) => getEntryById(id)));
-  return found.filter((e): e is CodexEntry => Boolean(e));
+  const db = codexDb();
+  let byId: Map<string, CodexEntry>;
+  if (!db) {
+    const all = loadFile().byId;
+    byId = new Map(ids.flatMap((id) => (all[id] ? [[id, all[id]] as const] : [])));
+  } else if (ids.length === 0) {
+    byId = new Map();
+  } else {
+    // D1 binds at most 100 parameters per statement.
+    const unique = [...new Set(ids)];
+    const chunks = Array.from({ length: Math.ceil(unique.length / 100) }, (_, i) => unique.slice(i * 100, i * 100 + 100));
+    const rows = (
+      await Promise.all(
+        chunks.map((chunk) =>
+          d1Query<{ id: string; json: string }>(
+            db,
+            `SELECT id, json FROM entity_compiled WHERE id IN (${chunk.map(() => '?').join(', ')})`,
+            chunk,
+          ),
+        ),
+      )
+    ).flat();
+    byId = new Map(rows.map((r) => [r.id, JSON.parse(r.json) as CodexEntry]));
+  }
+  return ids.flatMap((id) => byId.get(id) ?? []);
 }
 
 /**

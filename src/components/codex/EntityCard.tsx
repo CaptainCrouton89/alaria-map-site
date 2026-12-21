@@ -42,7 +42,11 @@ export function EntityCard({ entry, className = '' }: EntityCardProps) {
 
       {/* banner preview (sigil fallback for missing art) */}
       <div className="entity-card__banner">
-        <EntityImage src={entry.banner} entry={entry} visual={visual} aspect="3 / 1" />
+        <EntityImage
+          src={entry.banner}
+          // A client component: pass only the fields it reads, so the record's article text stays out of the page payload.
+          entry={{ id: entry.id, entityType: entry.entityType, tags: entry.tags, name: entry.name }}
+          visual={visual} aspect="3 / 1" />
       </div>
 
       {/* body */}

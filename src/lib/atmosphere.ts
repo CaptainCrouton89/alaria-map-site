@@ -155,7 +155,8 @@ const ATMOSPHERE_VISUALS: Record<AtmosphereType, AtmosphereVisual> = {
 };
 
 export function getAtmosphereVisual(type: AtmosphereType): AtmosphereVisual {
-  return ATMOSPHERE_VISUALS[type];
+  // Entity frontmatter is free text, so an unknown mood ("eerie", "cosmic") gets the default look.
+  return ATMOSPHERE_VISUALS[type] ?? ATMOSPHERE_VISUALS.default;
 }
 
 /** `rgba(r,g,b,a)` string for an atmosphere accent at the given opacity. */
