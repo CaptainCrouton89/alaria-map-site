@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Check, GripHorizontal, Loader2, Move, RotateCcw, TriangleAlert } from 'lucide-react';
 import type { CodexEntry } from '@/types/codex';
 import type { AtmosphereVisual } from '@/lib/atmosphere';
-import { useAdmin } from '@/hooks/useAdmin';
+import { useAuth } from '@/hooks/useAuth';
 import { EntityImage } from './EntityImage';
 
 const MIN_HEIGHT = 140;
@@ -54,7 +54,7 @@ export function HeroFrame({
   defaultHeight,
   children,
 }: HeroFrameProps) {
-  const { isAdmin } = useAdmin();
+  const { canEdit: isAdmin } = useAuth();
   const hasBanner = Boolean(entry.banner);
 
   const [editing, setEditing] = useState(false);
