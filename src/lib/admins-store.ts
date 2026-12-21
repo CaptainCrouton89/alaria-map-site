@@ -2,7 +2,8 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { createHmac, randomBytes, timingSafeEqual } from 'crypto';
 import { adminEmails } from './session';
-import { d1ConfigFromEnv, d1Query, d1Write, type D1Config, type D1Statement } from './codex-compile/d1';
+import { d1Query, d1Write, type D1Config, type D1Statement } from './codex-compile/d1';
+import { codexDb } from './cloudflare';
 
 // Admins and pending invites.
 // - With the codex database configured (production): the `admin` and `invite` tables in D1.
@@ -64,7 +65,7 @@ async function loadFromDb(cfg: D1Config): Promise<Data> {
 
 async function load(fresh = false): Promise<Data> {
   if (!fresh && cache && Date.now() - cache.at < CACHE_MS) return cache.value;
-  const cfg = d1ConfigFromEnv();
+  const cfg = codexDb();
   let value: Data = { admins: [], invites: [] };
   if (cfg) {
     try {
@@ -84,7 +85,7 @@ async function load(fresh = false): Promise<Data> {
 
 /** Apply a change: `statements` to the database, or the whole `next` list to the local file. */
 async function save(next: Data, statements: D1Statement[]) {
-  const cfg = d1ConfigFromEnv();
+  const cfg = codexDb();
   if (cfg) await d1Write(cfg, statements);
   else fs.writeFileSync(path.resolve(process.cwd(), FILE), JSON.stringify(next, null, 2) + '\n');
   cache = { at: Date.now(), value: next };

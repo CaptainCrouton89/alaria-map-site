@@ -4,7 +4,7 @@ import * as path from 'path';
 import matter from 'gray-matter';
 import { isAdmin } from '@/lib/admin';
 import { getSessionFromRequest } from '@/lib/session';
-import { d1ConfigFromEnv } from '@/lib/codex-compile/d1';
+import { codexDb } from '@/lib/cloudflare';
 import { readEntitySource } from '@/lib/codex-compile/store';
 import { writeSource } from '@/lib/codex-source';
 
@@ -145,7 +145,7 @@ export async function PATCH(request: NextRequest) {
     return NextResponse.json({ error: 'Nothing to update' }, { status: 400 });
   }
 
-  const db = d1ConfigFromEnv();
+  const db = codexDb();
   const row = db ? await readEntitySource(db, { id }) : null;
   const file = db ? null : findFile(id);
   if (!row && !file) return NextResponse.json({ error: `Entity not found: ${id}` }, { status: 404 });

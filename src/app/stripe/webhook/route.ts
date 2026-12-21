@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import type Stripe from 'stripe';
 import { getStripe } from '@/lib/stripe';
 
-// Stripe signature verification needs the Node runtime and the raw request body.
+// Stripe signature verification needs the raw request body.
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
@@ -30,7 +30,7 @@ export async function POST(req: NextRequest) {
 
   let event: Stripe.Event;
   try {
-    event = getStripe().webhooks.constructEvent(raw, sig, secret);
+    event = await getStripe().webhooks.constructEventAsync(raw, sig, secret);
   } catch (err) {
     console.error('[stripe/webhook] signature verification failed:', (err as Error).message);
     return NextResponse.json({ error: 'invalid signature' }, { status: 400 });

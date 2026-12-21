@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "alaria-map",
+  "account_id": "8c13ab7fc53dc5dfb06c42c05a0e58eb",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-05-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    // These three are served from the database (next.config.ts rewrites them); without this the
+    // copies the repo keeps in public/ for local development would be served instead.
+    "run_worker_first": ["/codex-search.json", "/locations.json", "/codex-edges.json"]
+  },
+  "d1_databases": [
+    // The codex database: sources, compiled rows, admins and invites.
+    { "binding": "DB", "database_name": "alaria-codex", "database_id": "69b3c2c5-2542-460c-aacf-29dc2997df6c" }
+  ],
+  "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["silas@rhyneer.com"] }],
+  "observability": { "enabled": true },
+  // world.alariawiki.online is attached in Cloudflare. Code deployments do not manage DNS.
+  "workers_dev": false,
+  "preview_urls": false
+}

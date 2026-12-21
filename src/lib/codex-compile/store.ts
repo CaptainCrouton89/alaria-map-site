@@ -93,42 +93,34 @@ const UPSERT_ENTITY = `INSERT INTO entity (file, id, source, source_sha, git_sha
     git_sha = excluded.git_sha, updated_at = excluded.updated_at, updated_by = excluded.updated_by`;
 const INSERT_REVISION = 'INSERT INTO entity_revision (file, source, author, origin, created_at) VALUES (?, ?, ?, ?, ?)';
 
-export interface CompiledChange {
-  /** Entry ids whose compiled row was written or deleted. */
-  ids: string[];
-  outputs: CodexOutputName[];
-}
-
 /** Compile `input` and return the statements that bring the compiled rows and outputs up to date. */
 async function compiledWrites(
   cfg: D1Config,
   input: CodexCompileInput,
   log?: CodexCompileLog,
-): Promise<{ writes: D1Statement[]; change: CompiledChange; written: number; deleted: number }> {
+): Promise<{ writes: D1Statement[]; outputs: CodexOutputName[]; written: number; deleted: number }> {
   const out = compileCodex(input, log);
   const [compiledRows, outputRows] = await Promise.all([
     d1Query<{ id: string; hash: string }>(cfg, 'SELECT id, hash FROM entity_compiled'),
     d1Query<{ name: string; hash: string }>(cfg, 'SELECT name, hash FROM codex_output'),
   ]);
   const writes: D1Statement[] = [];
-  const ids: string[] = [];
+  let written = 0;
 
   const compiledHash = new Map(compiledRows.map((r) => [r.id, r.hash]));
   for (const [id, entry] of Object.entries(out.compiled.byId)) {
     const json = JSON.stringify(entry);
     const hash = hashOf(json);
     if (compiledHash.get(id) === hash) continue;
-    ids.push(id);
+    written++;
     writes.push({
       sql: `INSERT INTO entity_compiled (id, json, hash) VALUES (?, ?, ?)
             ON CONFLICT (id) DO UPDATE SET json = excluded.json, hash = excluded.hash`,
       params: [id, json, hash],
     });
   }
-  const written = ids.length;
   const gone = [...compiledHash.keys()].filter((id) => !(id in out.compiled.byId));
   for (const id of gone) writes.push({ sql: 'DELETE FROM entity_compiled WHERE id = ?', params: [id] });
-  ids.push(...gone);
 
   const outputJson: Record<CodexOutputName, string> = {
     search: JSON.stringify(out.searchIndex),
@@ -147,7 +139,7 @@ async function compiledWrites(
       params: [name, outputJson[name], hash],
     });
   }
-  return { writes, change: { ids, outputs }, written, deleted: gone.length };
+  return { writes, outputs, written, deleted: gone.length };
 }
 
 export interface ImportResult {
@@ -155,7 +147,6 @@ export interface ImportResult {
   statblocks: { written: number; deleted: number };
   compiled: { written: number; deleted: number };
   outputs: CodexOutputName[];
-  change: CompiledChange;
 }
 
 /**
@@ -244,8 +235,7 @@ export async function importSources(
     entities: { written: entitiesWritten, deleted: entitiesDeleted.length, keptSiteVersion },
     statblocks: { written: statChanged.length, deleted: statDeleted.length },
     compiled: { written: compiled.written, deleted: compiled.deleted },
-    outputs: compiled.change.outputs,
-    change: compiled.change,
+    outputs: compiled.outputs,
   };
 }
 
@@ -283,7 +273,7 @@ export class StaleSaveError extends Error {}
 export async function saveEntity(
   cfg: D1Config,
   save: { file: string; text: string; expectedSha?: string; author: string; log?: CodexCompileLog },
-): Promise<CompiledChange> {
+): Promise<void> {
   const input = await loadSources(cfg);
   const i = input.entities.findIndex((e) => e.file === save.file);
   if (i < 0) throw new Error(`No entity row for ${save.file}`);
@@ -291,7 +281,7 @@ export async function saveEntity(
   if (save.expectedSha && gitBlobSha(current) !== save.expectedSha) {
     throw new StaleSaveError('The entry changed since you opened it');
   }
-  if (current === save.text) return { ids: [], outputs: [] };
+  if (current === save.text) return;
 
   const id = frontmatterId(save.text);
   if (!id) throw new Error('Frontmatter must keep its `id` field');
@@ -307,5 +297,4 @@ export async function saveEntity(
     { sql: INSERT_REVISION, params: [save.file, save.text, save.author, 'site', now] },
     ...compiled.writes,
   ]);
-  return compiled.change;
 }

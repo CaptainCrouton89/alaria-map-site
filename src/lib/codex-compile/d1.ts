@@ -1,15 +1,19 @@
+import type { D1Database } from '@cloudflare/workers-types';
+
 /**
- * Minimal client for the Alaria Codex database: Cloudflare D1, reached over Cloudflare's HTTP
- * API because the site runs on Vercel, not on a Worker. A query costs a network round trip
- * (a few hundred milliseconds), so server code reads through Next's cache (see codex-data.ts).
+ * Minimal client for the Alaria Codex database (Cloudflare D1). The site, a Cloudflare Worker,
+ * uses its `DB` binding (src/lib/cloudflare.ts). Scripts, the GitHub import job and local
+ * development use Cloudflare's HTTP API with a token.
  *
  * No `@/` imports here: scripts/codex-db.mts runs this file under Node type-stripping.
  */
-export interface D1Config {
+interface D1HttpConfig {
   accountId: string;
   databaseId: string;
   token: string;
 }
+
+export type D1Config = D1HttpConfig | { binding: D1Database };
 
 export interface D1Statement {
   sql: string;
@@ -17,7 +21,7 @@ export interface D1Statement {
 }
 
 /** The database settings from the environment, or null when the site should read files instead. */
-export function d1ConfigFromEnv(env: Record<string, string | undefined> = process.env): D1Config | null {
+export function d1ConfigFromEnv(env: Record<string, string | undefined> = process.env): D1HttpConfig | null {
   const accountId = env.CLOUDFLARE_ACCOUNT_ID;
   const databaseId = env.CODEX_D1_DATABASE_ID;
   const token = env.CODEX_D1_TOKEN;
@@ -30,7 +34,7 @@ interface D1Response<T> {
   result?: { results: T[]; success: boolean }[];
 }
 
-async function post<T>(cfg: D1Config, body: unknown): Promise<T[][]> {
+async function post<T>(cfg: D1HttpConfig, body: unknown): Promise<T[][]> {
   const res = await fetch(
     `https://api.cloudflare.com/client/v4/accounts/${cfg.accountId}/d1/database/${cfg.databaseId}/query`,
     {
@@ -49,10 +53,11 @@ async function post<T>(cfg: D1Config, body: unknown): Promise<T[][]> {
 }
 
 export async function d1Query<T>(cfg: D1Config, sql: string, params: unknown[] = []): Promise<T[]> {
+  if ('binding' in cfg) return (await cfg.binding.prepare(sql).bind(...params).all<T>()).results;
   return (await post<T>(cfg, { sql, params }))[0];
 }
 
-// D1 limits: a bound value up to 2 MB, and the HTTP API rejects very large request bodies.
+// D1 limits: a bound value up to 2 MB, and very large requests are rejected.
 const MAX_BATCH_STATEMENTS = 40;
 const MAX_BATCH_BYTES = 900_000;
 
@@ -68,7 +73,12 @@ export async function d1Write(cfg: D1Config, statements: D1Statement[]): Promise
   let bytes = 0;
   const flush = async () => {
     if (!batch.length) return;
-    await post(cfg, { batch: batch.map((s) => ({ sql: s.sql, params: s.params ?? [] })) });
+    if ('binding' in cfg) {
+      const db = cfg.binding;
+      await db.batch(batch.map((s) => db.prepare(s.sql).bind(...(s.params ?? []))));
+    } else {
+      await post(cfg, { batch: batch.map((s) => ({ sql: s.sql, params: s.params ?? [] })) });
+    }
     batch = [];
     bytes = 0;
   };

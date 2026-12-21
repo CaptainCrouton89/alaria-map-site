@@ -6,7 +6,6 @@
  *   CLOUDFLARE_ACCOUNT_ID=… CODEX_D1_DATABASE_ID=… CODEX_D1_TOKEN=… node scripts/codex-db.mts
  *
  * Only rows whose file changed are written, so a repeat run with no changes writes nothing.
- * With CODEX_SITE_URL and CODEX_REVALIDATE_SECRET set, it then calls the site's revalidate endpoint.
  * With GITHUB_TOKEN set, it then commits site saves that are not in the repo yet.
  */
 import * as fs from 'fs';
@@ -40,23 +39,7 @@ const result = await importSources(
   },
   { author: process.env.CODEX_IMPORT_AUTHOR ?? 'file import', fileTime: process.env.CODEX_FILE_TIME, log: quiet },
 );
-const { change, ...summary } = result;
-console.log(JSON.stringify(summary));
-
-const changed = change.ids.length + change.outputs.length > 0;
-const site = process.env.CODEX_SITE_URL;
-const secret = process.env.CODEX_REVALIDATE_SECRET;
-if (changed && site && secret) {
-  const res = await fetch(`${site.replace(/\/$/, '')}/api/codex/revalidate`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${secret}` },
-  });
-  if (!res.ok) {
-    console.error(`Revalidate failed: ${res.status} ${await res.text()}`);
-    process.exit(1);
-  }
-  console.log('Site cache dropped.');
-}
+console.log(JSON.stringify(result));
 
 // Commit any site save that is not in the repo yet (a commit that failed earlier, or a site
 // version that stood against an older file).

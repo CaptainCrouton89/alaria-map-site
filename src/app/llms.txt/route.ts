@@ -3,7 +3,7 @@ import { getIndexRows } from '@/lib/seo';
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://world.alariawiki.online';
 const SHOWN = new Set(['legendary', 'major', 'standard']);
 
-export const revalidate = 3600;
+export const dynamic = 'force-dynamic';
 
 /** llms.txt (llmstxt.org): a Markdown map of the codex for AI assistants and answer engines. */
 export async function GET() {
