@@ -49,10 +49,6 @@ And there are those who do not want it cured at all. A registry-faction in the d
 
 *The hog in the dark.* Something the size of a hog is dragging itself through the deep galleries below an inhabited corridor, slow and certain, and it has not spat yet. There is a window — narrow, closing — to deal with it before the first clot lands and the gallery starts to die. After that the only answer left is fire.
 
-<!-- mechanics -->
-
-See `content/codex/stats/quirelouse-dnd5e.yaml`.
-
 <!-- author-notes -->
 GM answers / build log:
 

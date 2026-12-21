@@ -33,10 +33,6 @@ The pryscribe is a sign before it is a threat. It tracks vermin the way a vultur
 
 *Crack the lock for us.* A faction wants a marginscroll-sealed roll opened and would rather not lose fingers doing it. They propose luring a pryscribe to the roll and harvesting whatever survives the peeling. The plan works. Controlling where the hunter goes next does not.
 
-<!-- mechanics -->
-
-See `content/codex/stats/pryscribe-dnd5e.yaml`.
-
 <!-- author-notes -->
 GM answers / build log:
 

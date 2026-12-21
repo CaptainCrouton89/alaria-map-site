@@ -29,10 +29,6 @@ But some archive-factions have learned that a mite garrison is cheaper than a po
 
 *Short a finger.* A scribe the party needs is missing two fingers and will not say to what. The roll that took them is still on its shelf, still whole to look at, still patrolled — and still the only copy of the thing the party came to read.
 
-<!-- mechanics -->
-
-See `content/codex/stats/marginscroll-dnd5e.yaml`.
-
 <!-- author-notes -->
 GM answers / build log:
 
