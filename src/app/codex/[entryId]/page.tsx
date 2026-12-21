@@ -176,7 +176,7 @@ export default async function EntryPage({ params }: PageProps) {
 
       <EntityHero entry={entry} weight={weight} visual={visual} glanceFacts={glanceFacts} />
 
-      <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col-reverse gap-10 lg:grid lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
+      <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col gap-10 lg:grid lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
         <main className="min-w-0">
           <div className="mb-4 flex justify-end"><EntryEditor entryId={entry.id} /></div>
           {entry.role && <RoleChip role={entry.role} />}
