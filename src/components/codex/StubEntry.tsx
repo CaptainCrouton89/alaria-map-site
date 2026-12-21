@@ -60,7 +60,6 @@ export function StubEntry({ entry }: { entry: CodexEntry }) {
   for (const r of entry.incoming ?? []) add(`${LABELS[r.kind] ?? humanize(r.kind)} (from)`, { id: r.source, name: r.sourceName });
   const contains = entry.contains ?? [];
   const CAP = 24;
-  const [x, y] = entry.coordinates ?? [];
 
   return (
     <div className="max-w-prose">
@@ -70,9 +69,8 @@ export function StubEntry({ entry }: { entry: CodexEntry }) {
         </div>
       )}
 
-      <p className={`flex items-center gap-2 text-sm text-ink-muted ${real ? 'mt-6' : ''}`}>
+      <p className={real ? 'mt-6' : ''}>
         <StubBadge />
-        {real ? 'The rest of this entry is still to be written.' : 'Nothing has been written about this yet.'}
       </p>
 
       {(groups.size > 0 || contains.length > 0 || entry.coordinates) && (
@@ -82,12 +80,9 @@ export function StubEntry({ entry }: { entry: CodexEntry }) {
           {entry.coordinates && (
             <div>
               <h3 className="mb-1.5 font-display text-[11px] uppercase tracking-[0.13em] text-gold-muted">On the map</h3>
-              <p className="text-sm text-ink-muted">
-                Pinned at {x}, {y}.{' '}
-                <Link href={`/?loc=${entry.id}`} className="text-gold underline decoration-gold-muted underline-offset-2 hover:text-[#f3dd8a]">
-                  Find {entry.name} on the map
-                </Link>
-              </p>
+              <Link href={`/?loc=${entry.id}`} className="text-sm text-gold underline decoration-gold-muted underline-offset-2 hover:text-[#f3dd8a]">
+                Find {entry.name} on the map
+              </Link>
             </div>
           )}
         </section>
