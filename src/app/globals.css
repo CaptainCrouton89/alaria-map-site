@@ -1293,3 +1293,34 @@
 @media (prefers-reduced-motion: reduce) {
   .animate-panel-in { animation: none; }
 }
+
+/* ── Codex entry unit: reading scale for the entry page body only ─────────
+   Scoped to .codex-entry-body and to direct children, so adventure pages sharing .codex-prose
+   and the nested .codex-mechanics block keep their own scale. */
+.codex-entry-body.codex-prose > p,
+.codex-entry-body.codex-prose > ul,
+.codex-entry-body.codex-prose > ol,
+.codex-entry-body.codex-prose > blockquote { font-size: 1.3rem; line-height: 1.7; }
+.codex-entry-body.codex-prose > p { margin-bottom: 1.2em; }
+.codex-entry-body.codex-prose > h2 { font-size: 1.95rem; margin-top: 2.6em; margin-bottom: 0.7em; }
+.codex-entry-body.codex-prose > h3 { font-size: 1.5rem; margin-top: 2.1em; }
+.codex-entry-body.codex-prose > h4 { font-size: 1.15rem; }
+@media (max-width: 640px) {
+  .codex-entry-body.codex-prose > p,
+  .codex-entry-body.codex-prose > ul,
+  .codex-entry-body.codex-prose > ol,
+  .codex-entry-body.codex-prose > blockquote { font-size: 1.15rem; }
+  .codex-entry-body.codex-prose > h2 { font-size: 1.6rem; }
+  .codex-entry-body.codex-prose > h3 { font-size: 1.3rem; }
+}
+
+/* ── Codex entry unit: infobox relation links (replaces the .codex-chip pills there) ── */
+.codex-rel-list { list-style: none; margin: 0; padding: 0; }
+.codex-rel-list > li + li { border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent); }
+.codex-rel-link { min-height: 40px; display: flex; align-items: center; padding-left: 0.75rem; border-left: 2px solid transparent; }
+.codex-rel-link:hover,
+.codex-rel-link:focus-visible {
+  color: var(--gold);
+  border-left-color: var(--gold-muted);
+  background: color-mix(in srgb, var(--gold) 5%, transparent);
+}

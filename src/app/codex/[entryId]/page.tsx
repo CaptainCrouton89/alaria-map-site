@@ -64,6 +64,14 @@ export default async function EntryPage({ params }: PageProps) {
     if (n.coordinates) neighborCoords[n.id] = n.coordinates;
   }
 
+  // Overviews (e.g. the Bestiary) name the entries they discuss; surface them as a browsable index.
+  const indexEntries =
+    entry.entityType === 'overview'
+      ? (await getEntriesByIds([...(entry.contains ?? []), ...(entry.seeAlso ?? [])].map((r) => r.id))).sort((a, b) =>
+          a.name.localeCompare(b.name),
+        )
+      : [];
+
   // ── At-a-glance facts ─────────────────────────────────────────────────────
   // Derived server-side from the fully resolved entry. Only include facts that
   // are cheaply available; omit any fact whose data is missing.
@@ -170,7 +178,7 @@ export default async function EntryPage({ params }: PageProps) {
         <main className="min-w-0">
           <div className="mb-4 flex justify-end"><EntryEditor entryId={entry.id} /></div>
           {entry.role && <RoleChip role={entry.role} />}
-          <CodexBody entry={entry} weight={weight} />
+          <CodexBody entry={entry} weight={weight} accent={atmosRgba(visual, 1)} indexEntries={indexEntries} />
           <Statblock statblocks={entry.statblocks} />
         </main>
         <aside className="lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain">

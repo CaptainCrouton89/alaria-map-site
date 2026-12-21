@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { extractHeadings } from './headings';
 
 /**
  * Renders an entity body (markdown) the same way the map sidebar does.
@@ -59,7 +60,7 @@ const components: Components = {
           className="block w-full h-auto rounded border border-border/60"
         />
         {caption && (
-          <figcaption className="mt-2 text-center font-serif italic text-[0.85rem] text-ink-muted">
+          <figcaption className="mx-auto mt-3 max-w-[34rem] text-center font-serif italic text-base leading-relaxed text-[color-mix(in_srgb,var(--ink)_82%,var(--parchment))]">
             {caption}
           </figcaption>
         )}
@@ -68,6 +69,17 @@ const components: Components = {
   },
 };
 
+/** Headings get stable ids (same slugs as EntryToc) and clear the fixed nav when jumped to. */
+function headingComponents(content: string): Components {
+  const idByLine = new Map(extractHeadings(content).map((h) => [h.line, h.id]));
+  const heading = (Tag: 'h2' | 'h3' | 'h4' | 'h5' | 'h6') =>
+    function Heading({ node, children }: { node?: { position?: { start: { line: number } } }; children?: React.ReactNode }) {
+      const id = node?.position ? idByLine.get(node.position.start.line) : undefined;
+      return <Tag id={id} className="scroll-mt-24">{children}</Tag>;
+    };
+  return { h2: heading('h2'), h3: heading('h3'), h4: heading('h4'), h5: heading('h5'), h6: heading('h6') };
+}
+
 export function MarkdownContent({ content }: { content: string }) {
-  return <ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>{content}</ReactMarkdown>;
+  return <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ ...components, ...headingComponents(content) }}>{content}</ReactMarkdown>;
 }

@@ -72,6 +72,8 @@ interface EntityHeroProps {
  */
 export function EntityHero({ entry, weight, visual, glanceFacts, root = { href: '/codex', label: 'Codex' } }: EntityHeroProps) {
   const w = WEIGHT_STYLE[weight];
+  const portraitless = !entry.banner;
+  const titleClass = portraitless ? 'text-4xl sm:text-5xl md:text-6xl tracking-[0.01em]' : w.title;
   const parent = entry.partOf ?? null;
   const accent = atmosRgba(visual, 1);
   const accentFaint = atmosRgba(visual, 0.18);
@@ -98,8 +100,23 @@ export function EntityHero({ entry, weight, visual, glanceFacts, root = { href: 
         defaultPosition={DEFAULT_BANNER_POSITION}
         defaultHeight={defaultHeight}
       >
+        {/* No banner: a typographic plate replaces the generic sigil — a ghosted initial and a gold rule. */}
+        {portraitless && (
+          <div aria-hidden className="pointer-events-none absolute inset-0 z-[1] overflow-hidden" style={{
+            background: `radial-gradient(ellipse 70% 90% at 82% 40%, ${atmosRgba(visual, 0.2)}, transparent 70%), linear-gradient(180deg, #1a1612, #12100c)`,
+          }}>
+            <span
+              className="absolute -right-4 -bottom-[22%] select-none font-display font-semibold leading-none sm:right-10"
+              style={{ fontSize: 'clamp(11rem, 34vw, 24rem)', color: atmosRgba(visual, 0.09), WebkitTextStroke: `1px ${atmosRgba(visual, 0.28)}` }}
+            >
+              {entry.name.replace(/^(the|a|an)\s+/i, '').charAt(0).toUpperCase()}
+            </span>
+            <div className="absolute inset-x-0 bottom-0 h-px" style={{ background: `linear-gradient(90deg, transparent, ${accent}, transparent)`, opacity: 0.5 }} />
+          </div>
+        )}
+
         {/* Breadcrumb — top-left overlay */}
-        <div className="absolute top-0 left-0 right-0 z-10 max-w-6xl mx-auto px-6 pt-4">
+        <div className="absolute top-0 left-0 right-0 z-10 max-w-6xl mx-auto px-6 pt-5">
           <nav
             aria-label="Breadcrumb"
             className="hidden sm:flex items-center gap-1 text-xs uppercase tracking-[0.12em] text-ink-muted"
@@ -125,10 +142,10 @@ export function EntityHero({ entry, weight, visual, glanceFacts, root = { href: 
         >
           {/* Seal + title row */}
           <div className={`flex items-center gap-3 ${w.centered ? 'flex-col' : ''}`}>
-            <EntitySeal entry={entry} visual={visual} size={w.seal} />
+            <EntitySeal entry={entry} visual={visual} size={portraitless ? 'lg' : w.seal} />
             <div className={w.centered ? '' : 'min-w-0'}>
               <h1
-                className={`font-display font-semibold text-ink leading-tight ${w.title}`}
+                className={`font-display font-semibold text-ink leading-[1.08] ${titleClass}`}
                 style={{ textShadow: '0 2px 16px rgba(0,0,0,0.95)' }}
               >
                 {entry.name}
@@ -160,7 +177,7 @@ export function EntityHero({ entry, weight, visual, glanceFacts, root = { href: 
           {/* Blurb as serif-italic epigraph */}
           {entry.blurb && (
             <p
-              className={`mt-2 font-serif italic text-[1.05rem] leading-snug max-w-[40rem] ${w.centered ? 'mx-auto' : ''}`}
+              className={`mt-3 font-serif italic leading-snug max-w-[40rem] ${portraitless ? 'text-[1.25rem] sm:text-[1.35rem]' : 'text-[1.05rem]'} ${w.centered ? 'mx-auto' : ''}`}
               style={{
                 color: `color-mix(in srgb, var(--ink) 90%, rgb(${visual.rgb.join(',')}))`,
                 textShadow: '0 1px 10px rgba(0,0,0,0.95)',
@@ -202,21 +219,38 @@ export function EntityHero({ entry, weight, visual, glanceFacts, root = { href: 
           }}
         >
           <div className="max-w-6xl mx-auto px-6">
-            <dl className="flex flex-wrap gap-x-6 gap-y-2 py-3">
-              {glanceFacts.map(({ label, value, href }) => (
-                <div key={label} className="flex flex-col">
-                  <dt className="text-[10px] uppercase tracking-[0.12em] text-ink-muted">{label}</dt>
-                  <dd className="text-sm font-display text-ink">
-                    {href ? (
-                      <Link href={href} className="text-gold hover:text-[#f3dd8a] transition-colors">
-                        {value}
-                      </Link>
+            <dl className="flex flex-wrap gap-x-10 gap-y-4 py-4">
+              {glanceFacts.map(({ label, value, href }) => {
+                const items = value.split(' · ');
+                const isList = items.length > 2;
+                return (
+                  <div key={label} className={`flex min-w-0 flex-col gap-1 ${isList ? 'basis-full' : ''}`}>
+                    <dt className="text-[11px] uppercase tracking-[0.14em] text-ink-muted">{label}</dt>
+                    {isList ? (
+                      <dd>
+                        <ul className="flex flex-wrap gap-x-5 gap-y-1 font-display text-base text-ink">
+                          {items.map((item) => (
+                            <li key={item} className="flex items-center gap-2">
+                              <span aria-hidden className="inline-block h-1 w-1 rotate-45 shrink-0" style={{ background: accent }} />
+                              {item}
+                            </li>
+                          ))}
+                        </ul>
+                      </dd>
                     ) : (
-                      value
+                      <dd className="font-display text-base text-ink">
+                        {href ? (
+                          <Link href={href} className="text-gold hover:text-[#f3dd8a] transition-colors">
+                            {value}
+                          </Link>
+                        ) : (
+                          value
+                        )}
+                      </dd>
                     )}
-                  </dd>
-                </div>
-              ))}
+                  </div>
+                );
+              })}
             </dl>
           </div>
         </div>

@@ -36,30 +36,31 @@ function dedupe(refs: EntityRef[]): EntityRef[] {
   return refs.filter((r) => (seen.has(r.id) ? false : (seen.add(r.id), true)));
 }
 
-function Chip({ id, name, accent }: EntityRef & { accent: string }) {
+function Chip({ id, name }: EntityRef & { accent: string }) {
   return (
-    <Link
-      href={`/codex/${id}`}
-      className="codex-chip inline-block px-2 py-0.5 text-[13px] leading-snug bg-parchment border border-border text-ink rounded-sm transition-colors"
-      style={{ '--accent': accent } as React.CSSProperties}
-    >
-      {name}
-    </Link>
+    <li>
+      <Link
+        href={`/codex/${id}`}
+        className="codex-rel-link block py-2 text-[15px] leading-snug text-ink transition-colors"
+      >
+        {name}
+      </Link>
+    </li>
   );
 }
 
 function ChipGroup({ label, items, accent }: { label: string; items: EntityRef[]; accent: string }) {
   if (!items.length) return null;
   return (
-    <div className="flex flex-col gap-1.5">
-      <h3 className="text-[11px] uppercase tracking-[0.13em] font-display" style={{ color: accent }}>
+    <div className="flex flex-col gap-1">
+      <h3 className="text-[11px] uppercase tracking-[0.14em] font-display" style={{ color: accent }}>
         {label}
       </h3>
-      <div className="flex flex-wrap gap-1.5">
+      <ul className="codex-rel-list">
         {items.map((it) => (
           <Chip key={it.id} {...it} accent={accent} />
         ))}
-      </div>
+      </ul>
     </div>
   );
 }
@@ -69,22 +70,19 @@ function ChipGroup({ label, items, accent }: { label: string; items: EntityRef[]
 function AdventureChipGroup({ items, accent }: { items: AdventureRef[]; accent: string }) {
   if (!items.length) return null;
   return (
-    <div className="flex flex-col gap-1.5">
-      <h3 className="text-[11px] uppercase tracking-[0.13em] font-display" style={{ color: accent }}>
+    <div className="flex flex-col gap-1">
+      <h3 className="text-[11px] uppercase tracking-[0.14em] font-display" style={{ color: accent }}>
         Adventures here
       </h3>
-      <div className="flex flex-wrap gap-1.5">
+      <ul className="codex-rel-list">
         {items.map((a) => (
-          <Link
-            key={a.id}
-            href={`/adventures/${a.slug}`}
-            className="codex-chip inline-block px-2 py-0.5 text-[13px] leading-snug bg-parchment border border-border text-ink rounded-sm transition-colors"
-            style={{ '--accent': accent } as React.CSSProperties}
-          >
-            {a.title}
-          </Link>
+          <li key={a.id}>
+            <Link href={`/adventures/${a.slug}`} className="codex-rel-link block py-2 text-[15px] leading-snug text-ink transition-colors">
+              {a.title}
+            </Link>
+          </li>
         ))}
-      </div>
+      </ul>
     </div>
   );
 }
@@ -209,7 +207,7 @@ export function Infobox({ entry, visual, neighborCoords = {}, adventuresHere = [
 
         {/* Relations */}
         {hasRelations ? (
-          <div className={`flex flex-col gap-4 ${partOf || contains.length > 0 || entry.coordinates ? 'mt-4 pt-4 border-t border-border' : ''}`}>
+          <div className={`flex flex-col gap-6 ${partOf || contains.length > 0 || entry.coordinates ? 'mt-4 pt-4 border-t border-border' : ''}`}>
             {/* Borders, visualised */}
             {borderRefs.length > 0 && (
               <div className="flex flex-col gap-2">
@@ -229,19 +227,19 @@ export function Infobox({ entry, visual, neighborCoords = {}, adventuresHere = [
                       />
                     </div>
                     {unmappedBorders.length > 0 && (
-                      <div className="flex flex-wrap gap-1.5">
+                      <ul className="codex-rel-list">
                         {unmappedBorders.map((r) => (
                           <Chip key={r.id} {...r} accent={accent} />
                         ))}
-                      </div>
+                      </ul>
                     )}
                   </>
                 ) : (
-                  <div className="flex flex-wrap gap-1.5">
+                  <ul className="codex-rel-list">
                     {borderRefs.map((r) => (
                       <Chip key={r.id} {...r} accent={accent} />
                     ))}
-                  </div>
+                  </ul>
                 )}
               </div>
             )}
@@ -263,15 +261,15 @@ export function Infobox({ entry, visual, neighborCoords = {}, adventuresHere = [
             <AdventureChipGroup items={adventuresHere} accent={accent} />
 
             {contains.length > 0 && (
-              <div className="flex flex-col gap-1.5">
-                <h3 className="text-[11px] uppercase tracking-[0.13em] font-display" style={{ color: accent }}>
+              <div className="flex flex-col gap-1">
+                <h3 className="text-[11px] uppercase tracking-[0.14em] font-display" style={{ color: accent }}>
                   Contains{contains.length > CONTAINS_CAP ? ` (${contains.length})` : ''}
                 </h3>
-                <div className="flex flex-wrap gap-1.5">
+                <ul className="codex-rel-list">
                   {shownContains.map((c) => (
                     <Chip key={c.id} {...c} accent={accent} />
                   ))}
-                </div>
+                </ul>
                 {moreContains > 0 && (
                   <p className="text-xs text-ink-muted mt-0.5">+{moreContains} more — search to find them</p>
                 )}
