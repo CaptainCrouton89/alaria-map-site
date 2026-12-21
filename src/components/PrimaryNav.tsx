@@ -8,9 +8,7 @@ import { Button } from '@/components/ui/button';
 import { BuyMapButton } from '@/components/BuyMapButton';
 import { AuthButton } from '@/components/AuthButton';
 import { WatchCampaign } from '@/components/WatchCampaign';
-
-/** Never-expiring invite to the Alaria Discord server; lands in #general. */
-const DISCORD_INVITE = 'https://discord.gg/YdD9WBpC4z';
+import { DISCORD_INVITE } from '@/lib/discord';
 
 interface PrimaryNavProps {
   /** Which surface is current — its pill renders in the active style. */
@@ -136,10 +134,10 @@ export function PrimaryNav({ active, onSearch, searchKbd = 'f', below, offsetRig
         }}
         className={`${
           menuOpen ? 'flex' : 'max-xl:hidden'
-        } max-xl:absolute max-xl:right-0 max-xl:top-full max-xl:mt-1.5 max-xl:w-56 max-xl:flex-col max-xl:items-stretch max-xl:gap-0.5 max-xl:rounded-lg max-xl:border max-xl:border-[var(--border)] max-xl:bg-[var(--parchment)] max-xl:p-1.5 max-xl:shadow-xl max-xl:[&_[data-slot=button]]:w-full max-xl:[&_[data-slot=button]]:justify-start max-xl:[&_[data-slot=button]]:bg-transparent xl:flex xl:items-center xl:gap-1 xl:border-l xl:border-[var(--border)] xl:pl-2`}
+        } max-xl:absolute max-xl:right-0 max-xl:top-full max-xl:mt-1.5 max-xl:w-56 max-xl:flex-col max-xl:items-stretch max-xl:gap-0.5 max-xl:rounded-lg max-xl:border max-xl:border-[var(--border)] max-xl:bg-[var(--parchment)] max-xl:p-1.5 max-xl:shadow-xl max-xl:[&>[data-slot=button]]:w-full max-xl:[&>[data-slot=button]]:justify-start max-xl:[&>[data-slot=button]]:bg-transparent xl:flex xl:items-center xl:gap-1 xl:border-l xl:border-[var(--border)] xl:pl-2`}
       >
         {below}
-        <WatchCampaign discordInvite={DISCORD_INVITE} />
+        <WatchCampaign />
 
         <Button asChild variant="nav-quiet" size="sm">
           <a

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { DiscordInvite } from '@/components/DiscordInvite';
 import { PrimaryNav } from '@/components/PrimaryNav';
 import { CodexSearch } from '@/components/codex/CodexSearch';
 import { SystemToggle } from '@/components/codex/SystemToggle';
@@ -17,8 +18,10 @@ import { SystemToggle } from '@/components/codex/SystemToggle';
  */
 export function CodexChrome({
   active = 'codex',
+  entryId,
 }: {
   active?: 'map' | 'codex' | 'adventures';
+  entryId?: string;
 } = {}) {
   const [searchOpen, setSearchOpen] = useState(false);
 
@@ -42,6 +45,7 @@ export function CodexChrome({
   return (
     <>
       <PrimaryNav active={active} onSearch={() => setSearchOpen(true)} searchKbd="f" below={<SystemToggle />} />
+      {active === 'codex' && !searchOpen && <DiscordInvite entryId={entryId} />}
       <CodexSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
     </>
   );

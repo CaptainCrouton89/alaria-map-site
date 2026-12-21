@@ -14,6 +14,7 @@ import { EntitySeal } from '@/components/codex/EntitySeal';
 
 import { MapSearch } from '@/components/MapSearch';
 import { AdminPanel } from '@/components/AdminPanel';
+import { DISCORD_INVITE } from '@/lib/discord';
 import { PrimaryNav } from '@/components/PrimaryNav';
 import { BuyMapButton } from '@/components/BuyMapButton';
 import { useAuth } from '@/hooks/useAuth';
@@ -213,6 +214,7 @@ export default function Home() {
           onLocationSelect={setSelectedLocation}
           selectedLocationId={selectedLocation?.id}
           onMapReady={handleMapReady}
+          inviteBlocked={searchOpen || overlayVisible}
           pinsVisible={pinsVisible}
           flyTo={flyTo}
           edges={isAdmin ? edges : undefined}
@@ -393,7 +395,7 @@ export default function Home() {
               <p className="text-sm text-ink-muted leading-relaxed">
                 Know more about this place?{' '}
                 <a
-                  href="https://discord.gg/YdD9WBpC4z"
+                  href={DISCORD_INVITE}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gold hover:text-[#f3dd8a] transition-colors"

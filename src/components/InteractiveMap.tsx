@@ -7,6 +7,8 @@ import type { Location, MapConfig, MapEdge, EdgeKind } from '@/types/location';
 import { LOCATION_COLORS, EDGE_KINDS } from '@/types/location';
 import type { LocationType } from '@/types/location';
 import { getLocationIconSvgV2, LocationIcon } from '@/lib/icons';
+import { DiscordInvite } from '@/components/DiscordInvite';
+import { readyForInvite } from '@/lib/discord';
 
 // Marker key entries, in the order a reader meets them (settlements, then land, then the rest).
 const LEGEND: { type: LocationType; label: string }[] = [
@@ -21,8 +23,7 @@ const LEGEND: { type: LocationType; label: string }[] = [
   { type: 'uncategorized', label: 'Not yet typed' },
 ];
 
-function MapLegend() {
-  const [open, setOpen] = useState(false);
+function MapLegend({ open, setOpen }: { open: boolean; setOpen: (open: boolean) => void }) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!open) return;
@@ -31,7 +32,7 @@ function MapLegend() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [open]);
+  }, [open, setOpen]);
   return (
     <div
       ref={ref}
@@ -62,7 +63,7 @@ function MapLegend() {
         type="button"
         aria-expanded={open}
         aria-controls="map-legend-list"
-        onClick={() => setOpen((v) => !v)}
+        onClick={() => setOpen(!open)}
         className="flex cursor-pointer items-center gap-2 rounded border border-border/40 bg-sidebar/80 px-3 py-1.5 text-xs text-ink-muted backdrop-blur-sm transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-gold"
       >
         <span aria-hidden className="inline-block h-2 w-2 rotate-45 bg-gold" />
@@ -82,6 +83,7 @@ interface InteractiveMapProps {
   onLocationSelect?: (location: Location) => void;
   selectedLocationId?: string;
   onMapReady?: () => void;
+  inviteBlocked: boolean;
   pinsVisible?: boolean;
   flyTo?: { coordinates: [number, number]; zoomLevel: number } | null;
   edges?: MapEdge[];
@@ -95,6 +97,7 @@ export function InteractiveMap({
   onLocationSelect,
   selectedLocationId,
   onMapReady,
+  inviteBlocked,
   pinsVisible = true,
   flyTo,
   edges,
@@ -106,6 +109,8 @@ export function InteractiveMap({
   const edgeLayerRef = useRef<L.LayerGroup | null>(null);
   const hasNotifiedReady = useRef(false);
   const [currentZoom, setCurrentZoom] = useState(2);
+  const [legendOpen, setLegendOpen] = useState(false);
+  const [inviteReady, setInviteReady] = useState(() => readyForInvite());
 
   useEffect(() => {
     if (!mapRef.current || leafletMapRef.current) return;
@@ -193,6 +198,11 @@ export function InteractiveMap({
     map.fitBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR });
     // Start at zoom level 2 for the cinematic reveal, centred on the world
     map.setZoom(2);
+
+    // Zoom, fit and flyTo also move the map, but only manual drags fire dragend.
+    map.on('dragend', ({ distance }) => {
+      setInviteReady(readyForInvite({ widths: distance / map.getSize().x }));
+    });
 
     // Track zoom changes
     map.on('zoomend', () => {
@@ -282,7 +292,10 @@ export function InteractiveMap({
         );
       }
       marker.getElement()?.setAttribute('aria-label', `${location.name}, ${typeText}`);
-      marker.on('click', () => onLocationSelect?.(location));
+      marker.on('click', () => {
+        onLocationSelect?.(location);
+        setInviteReady(readyForInvite({ pin: location.id }));
+      });
 
       markersRef.current.push(marker);
     });
@@ -600,7 +613,8 @@ export function InteractiveMap({
       `}</style>
       <div className="relative h-full w-full">
         <div ref={mapRef} className="h-full w-full" />
-        <MapLegend />
+        <MapLegend open={legendOpen} setOpen={setLegendOpen} />
+        {inviteReady && !inviteBlocked && !selectedLocationId && !legendOpen && <DiscordInvite />}
       </div>
     </>
   );
