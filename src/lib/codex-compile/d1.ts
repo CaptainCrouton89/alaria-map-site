@@ -2,7 +2,7 @@ import type { D1Database } from '@cloudflare/workers-types';
 
 /**
  * Minimal client for the Alaria Codex database (Cloudflare D1). The site, a Cloudflare Worker,
- * uses its `DB` binding (src/lib/codex-db.ts). Scripts, the GitHub import job and local
+ * uses its `DB` binding (src/lib/cloudflare.ts). Scripts, the GitHub import job and local
  * development use Cloudflare's HTTP API with a token.
  *
  * No `@/` imports here: scripts/codex-db.mts runs this file under Node type-stripping.

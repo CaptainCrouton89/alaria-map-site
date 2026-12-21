@@ -4,7 +4,7 @@ import * as path from 'path';
 import matter from 'gray-matter';
 import { isAdmin } from '@/lib/admin';
 import { getSessionFromRequest } from '@/lib/session';
-import { codexDb } from '@/lib/codex-db';
+import { codexDb } from '@/lib/cloudflare';
 import { readEntitySource } from '@/lib/codex-compile/store';
 import { writeSource } from '@/lib/codex-source';
 

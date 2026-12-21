@@ -4,7 +4,7 @@ import { execFile } from 'child_process';
 import { promisify } from 'util';
 import matter from 'gray-matter';
 import { after } from 'next/server';
-import { codexDb } from '@/lib/codex-db';
+import { codexDb } from '@/lib/cloudflare';
 import { readEntitySource, saveEntity, StaleSaveError } from '@/lib/codex-compile/store';
 import { exportUnexported, gitHubTargetFromEnv } from '@/lib/codex-compile/export';
 

@@ -18,6 +18,7 @@
     // The codex database: sources, compiled rows, admins and invites.
     { "binding": "DB", "database_name": "alaria-codex", "database_id": "69b3c2c5-2542-460c-aacf-29dc2997df6c" }
   ],
+  "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["silas@rhyneer.com"] }],
   "observability": { "enabled": true },
   // world.alariawiki.online is attached in Cloudflare. Code deployments do not manage DNS.
   "workers_dev": false,

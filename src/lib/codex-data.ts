@@ -2,13 +2,13 @@ import * as fs from 'fs';
 import * as path from 'path';
 import type { CodexEntry } from '@/types/codex';
 import { d1Query } from '@/lib/codex-compile/d1';
-import { codexDb } from '@/lib/codex-db';
+import { codexDb } from '@/lib/cloudflare';
 import type { CodexOutputName } from '@/lib/codex-compile/store';
 
 /**
  * Server-only access to the compiled codex.
  *
- * With the database available (see codex-db.ts) every read queries Cloudflare D1 directly.
+ * With the database available (see cloudflare.ts) every read queries Cloudflare D1 directly.
  * Without it (local development) it reads the files scripts/build-codex.mts writes.
  *
  * The codex navigates by relation, so this is a flat id index — there is no category tree.

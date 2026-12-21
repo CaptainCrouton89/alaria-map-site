@@ -3,7 +3,7 @@ import * as path from 'path';
 import { createHmac, randomBytes, timingSafeEqual } from 'crypto';
 import { adminEmails } from './session';
 import { d1Query, d1Write, type D1Config, type D1Statement } from './codex-compile/d1';
-import { codexDb } from './codex-db';
+import { codexDb } from './cloudflare';
 
 // Admins and pending invites.
 // - With the codex database configured (production): the `admin` and `invite` tables in D1.
