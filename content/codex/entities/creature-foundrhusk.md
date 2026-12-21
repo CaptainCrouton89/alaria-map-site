@@ -37,7 +37,7 @@ There is one mercy buried in its logic, and it is also the trap. The relief-cant
 
 <!-- mechanics -->
 
-See the linked statblock (`creature-foundrhusk-dnd5e`). Encounter levers: the relief-cant **dismissal plate** (reaching and reading it ends the court instantly — a non-combat win condition gated behind the lair), the **one-minute-of-silence** disruption (denies the court-cant for a round, the only reliable opening), and the **recast loop** (lesser constructs return unless the pour-source is denied — fighting attrition is a losing game).
+Encounter levers: the relief-cant **dismissal plate** (reaching and reading it ends the court instantly — a non-combat win condition gated behind the lair), the **one-minute-of-silence** disruption (denies the court-cant for a round, the only reliable opening), and the **recast loop** (lesser constructs return unless the pour-source is denied — fighting attrition is a losing game).
 
 <!-- author-notes -->
 GM answers:
