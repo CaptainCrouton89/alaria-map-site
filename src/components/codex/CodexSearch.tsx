@@ -2,11 +2,11 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Search, Shuffle } from 'lucide-react';
+import { Search, Shuffle, X } from 'lucide-react';
 import type { SearchEntry } from '@/types/codex';
 import { StubBadge } from './StubEntry';
 import { pickWanderEntry } from '@/lib/entry-stub';
-import { entryVisual, rankResults } from '@/lib/codex-search';
+import { entryVisual, matchContext, rankResults, type MatchContext } from '@/lib/codex-search';
 import { EntitySeal } from '@/components/codex/EntitySeal';
 
 interface CodexSearchProps {
@@ -86,6 +86,21 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
     listRef.current?.querySelector<HTMLElement>('[data-active="true"]')?.scrollIntoView({ block: 'nearest' });
   }, [activeIndex]);
 
+  // Escape closes from anywhere (input focused or not), before other handlers see it.
+  useEffect(() => {
+    if (!open) return;
+    const onEsc = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      e.preventDefault();
+      e.stopPropagation();
+      setQuery('');
+      setActiveIndex(0);
+      onClose();
+    };
+    window.addEventListener('keydown', onEsc, true);
+    return () => window.removeEventListener('keydown', onEsc, true);
+  }, [open, onClose]);
+
   if (!open) return null;
 
   const close = () => {
@@ -105,10 +120,7 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
   };
 
   const onKeyDown = (e: React.KeyboardEvent) => {
-    if (e.key === 'Escape') {
-      e.preventDefault();
-      close();
-    } else if (e.key === 'ArrowDown') {
+    if (e.key === 'ArrowDown') {
       e.preventDefault();
       setActiveIndex((i) => Math.min(i + 1, results.length - 1));
     } else if (e.key === 'ArrowUp') {
@@ -127,7 +139,7 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
 
   return (
     <div
-      className="fixed inset-0 z-[2000] flex items-start justify-center pt-[12vh] px-4"
+      className="fixed inset-0 z-[2000] flex items-start justify-center pt-[8vh] px-4"
       onMouseDown={close}
       role="presentation"
     >
@@ -139,12 +151,12 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
         role="dialog"
         aria-modal="true"
         aria-label="Search the Codex"
-        className="relative w-[600px] max-w-[92vw] rounded-lg overflow-hidden flex flex-col"
+        className="relative w-[760px] max-w-[calc(100vw-2rem)] rounded-lg overflow-hidden flex flex-col"
         style={{
           background: 'var(--parchment-light)',
           border: '1px solid var(--gold-muted)',
           boxShadow: '0 24px 64px rgba(0,0,0,0.6), inset 0 0 0 1px rgba(201,162,39,0.12)',
-          maxHeight: '76vh',
+          maxHeight: '84vh',
         }}
         onMouseDown={(e) => e.stopPropagation()}
       >
@@ -162,12 +174,19 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
             className="flex-1 bg-transparent outline-none text-lg font-display placeholder:text-ink-muted"
             style={{ color: 'var(--ink)', letterSpacing: '0.01em' }}
           />
-          <kbd
-            className="font-mono text-[10px] px-1.5 py-0.5 rounded shrink-0"
-            style={{ background: 'rgba(232,224,208,0.08)', border: '1px solid var(--border)', color: 'var(--ink-muted)' }}
+          <button
+            type="button"
+            onClick={close}
+            aria-label="Close search"
+            title="Close (Esc)"
+            className="inline-flex items-center gap-1.5 shrink-0 rounded-md px-1.5 py-1 cursor-pointer transition-colors hover:bg-[rgba(232,224,208,0.1)] outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            style={{ color: 'var(--ink-muted)' }}
           >
-            esc
-          </kbd>
+            <kbd className="hidden sm:inline font-mono text-[10px] px-1.5 py-0.5 rounded" style={{ background: 'rgba(232,224,208,0.08)', border: '1px solid var(--border)' }}>
+              esc
+            </kbd>
+            <X className="w-5 h-5" />
+          </button>
         </div>
 
         {/* Results / states */}
@@ -192,6 +211,7 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
               <ResultRow
                 key={entry.id}
                 entry={entry}
+                query={query}
                 active={i === activeIndex}
                 onActivate={() => setActiveIndex(i)}
                 onSelect={() => go(entry.id)}
@@ -238,31 +258,38 @@ function Kbd({ children }: { children: React.ReactNode }) {
 
 function ResultRow({
   entry,
+  query,
   active,
   onActivate,
   onSelect,
 }: {
   entry: SearchEntry;
+  query: string;
   active: boolean;
   onActivate: () => void;
   onSelect: () => void;
 }) {
   const visual = entryVisual(entry);
   const [r, g, b] = visual.rgb;
+  const ctx = matchContext(entry, query);
   return (
     <li data-active={active}>
       <button
         type="button"
         onMouseEnter={onActivate}
         onClick={onSelect}
-        className="group w-full flex items-center gap-3 pl-4 pr-3.5 py-2.5 text-left transition-colors cursor-pointer relative"
-        style={{ background: active ? `rgba(${r},${g},${b},0.12)` : 'transparent' }}
+        aria-current={active || undefined}
+        className="group w-full flex items-start gap-3 pl-5 pr-4 py-3 text-left transition-colors cursor-pointer relative"
+        style={{
+          background: active ? `rgba(${r},${g},${b},0.2)` : 'transparent',
+          boxShadow: active ? `inset 0 0 0 1px rgba(${r},${g},${b},0.55)` : undefined,
+        }}
       >
         {/* atmosphere spine */}
         <span
           aria-hidden
           className="absolute left-0 top-0 bottom-0"
-          style={{ width: 3, background: `rgba(${r},${g},${b},${active ? 1 : 0.6})` }}
+          style={{ width: active ? 5 : 3, background: `rgba(${r},${g},${b},${active ? 1 : 0.6})` }}
         />
         <EntitySeal entry={{ entityType: entry.entityType, tags: [] }} visual={visual} size="sm" />
         <span className="flex flex-col min-w-0 flex-1">
@@ -271,20 +298,54 @@ function ResultRow({
               className="font-display truncate transition-colors"
               style={{ fontSize: '1rem', color: active ? 'var(--gold)' : 'var(--ink)' }}
             >
-              {entry.name}
+              <Highlight text={entry.name} query={query} />
             </span>
             <span className="text-[10px] uppercase tracking-[0.12em] shrink-0" style={{ color: 'var(--ink-muted)' }}>
               {entry.entityType}
             </span>
             {entry.stub && <StubBadge />}
           </span>
-          {entry.blurb && (
-            <span className="text-sm truncate" style={{ color: 'var(--ink-muted)' }}>
-              {entry.blurb}
+          {ctx ? (
+            <span className="text-sm leading-snug line-clamp-2 mt-0.5" style={{ color: 'var(--ink)', opacity: 0.88 }}>
+              <span className="text-[10px] uppercase tracking-[0.12em] mr-1.5" style={{ color: 'var(--gold-muted)' }}>
+                {ctx.label}
+              </span>
+              <Marked ctx={ctx} />
             </span>
+          ) : (
+            entry.blurb && (
+              <span className="text-sm leading-snug line-clamp-2 mt-0.5" style={{ color: 'var(--ink)', opacity: 0.88 }}>
+                {entry.blurb}
+              </span>
+            )
           )}
         </span>
       </button>
     </li>
+  );
+}
+
+const MARK_STYLE = { background: 'rgba(201,162,39,0.28)', color: 'var(--gold)', borderRadius: 2, padding: '0 1px' } as const;
+
+function Highlight({ text, query }: { text: string; query: string }) {
+  const q = query.trim().toLowerCase();
+  const i = q ? text.toLowerCase().indexOf(q) : -1;
+  if (i < 0) return <>{text}</>;
+  return (
+    <>
+      {text.slice(0, i)}
+      <mark style={MARK_STYLE}>{text.slice(i, i + q.length)}</mark>
+      {text.slice(i + q.length)}
+    </>
+  );
+}
+
+function Marked({ ctx }: { ctx: MatchContext }) {
+  return (
+    <>
+      {ctx.text.slice(0, ctx.at)}
+      <mark style={MARK_STYLE}>{ctx.text.slice(ctx.at, ctx.at + ctx.len)}</mark>
+      {ctx.text.slice(ctx.at + ctx.len)}
+    </>
   );
 }

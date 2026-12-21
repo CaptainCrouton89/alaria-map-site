@@ -14,7 +14,7 @@ export function WatchCampaign({ discordInvite }: { discordInvite: string }) {
   return (
     <>
       <Button
-        variant="nav"
+        variant="nav-quiet"
         size="sm"
         aria-label="Watch a campaign set in Alaria"
         aria-haspopup="dialog"

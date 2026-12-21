@@ -78,3 +78,34 @@ export function rankResults(index: SearchEntry[], query: string, limit = 50): Se
     .slice(0, limit)
     .map((x) => x.e);
 }
+
+// ─── match context ───────────────────────────────────────────────────────────
+
+export interface MatchContext {
+  /** Why the row matched, shown as a small label ("Also called", "Summary", …). */
+  label: string;
+  text: string;
+  /** Start and length of the match inside `text`, when the query appears literally. */
+  at: number;
+  len: number;
+}
+
+/**
+ * The text that explains a match: the alias that matched, else the blurb
+ * windowed around the matched words. Returns null when the name itself matched
+ * (the title is highlighted) or nothing literal matched.
+ */
+export function matchContext(entry: SearchEntry, query: string): MatchContext | null {
+  const q = query.trim().toLowerCase();
+  if (!q) return null;
+  if (entry.name.toLowerCase().includes(q)) return null;
+  const alias = (entry.aliases ?? []).find((a) => a.toLowerCase().includes(q));
+  if (alias) return { label: 'Also called', text: alias, at: alias.toLowerCase().indexOf(q), len: q.length };
+  const blurb = entry.blurb;
+  const i = blurb.toLowerCase().indexOf(q);
+  if (i < 0) return null;
+  const start = Math.max(0, i - 50);
+  const end = Math.min(blurb.length, i + q.length + 90);
+  const text = (start > 0 ? '…' : '') + blurb.slice(start, end) + (end < blurb.length ? '…' : '');
+  return { label: 'Mentioned', text, at: i - start + (start > 0 ? 1 : 0), len: q.length };
+}

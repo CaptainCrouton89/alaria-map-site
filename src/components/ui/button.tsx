@@ -31,6 +31,9 @@ const buttonVariants = cva(
         link: "text-[var(--ink)] underline-offset-4 hover:underline",
         // Navigation tab style (for Map/Codex buttons)
         nav: "border border-[var(--border)] bg-[var(--parchment-light)] text-[var(--ink-muted)] shadow-md hover:bg-[var(--parchment)] hover:text-[var(--ink)]",
+        // Secondary navigation: no box or shadow until hovered
+        "nav-quiet":
+          "text-[var(--ink-muted)] hover:bg-[var(--parchment-light)] hover:text-[var(--ink)] bg-[var(--parchment-dark)]/60 backdrop-blur-sm xl:bg-transparent xl:backdrop-blur-none",
         // Active navigation tab
         "nav-active":
           "border border-[var(--gold-muted)] bg-[var(--parchment-light)] text-[var(--ink)] shadow-md",
