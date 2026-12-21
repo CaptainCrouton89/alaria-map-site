@@ -12,10 +12,10 @@ export function AuthButton() {
 
   if (!user) {
     return (
-      <Button asChild variant="nav" size="sm">
+      <Button asChild variant="nav-quiet" size="sm">
         <a href={`/api/auth/google?next=${encodeURIComponent(pathname)}`} aria-label="Sign in with Google">
           <LogIn className="w-4 h-4" />
-          <span className="hidden sm:inline">Sign in</span>
+          <span className="">Sign in</span>
         </a>
       </Button>
     );
@@ -24,15 +24,15 @@ export function AuthButton() {
   return (
     <>
     {canEdit && (
-      <Button asChild variant="nav" size="sm">
+      <Button asChild variant="nav-quiet" size="sm">
         <a href="/admins" aria-label="Manage admins">
           <Users className="w-4 h-4" />
-          <span className="hidden sm:inline">Admins</span>
+          <span className="">Admins</span>
         </a>
       </Button>
     )}
     <Button
-      variant="nav"
+      variant="nav-quiet"
       size="sm"
       title={`Signed in as ${user.email} — click to sign out`}
       aria-label="Sign out"
@@ -47,7 +47,7 @@ export function AuthButton() {
       ) : (
         <LogOut className="w-4 h-4" />
       )}
-      <span className="hidden sm:inline">Sign out</span>
+      <span className="">Sign out</span>
     </Button>
     </>
   );
