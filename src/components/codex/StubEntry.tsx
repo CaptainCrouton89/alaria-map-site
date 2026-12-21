@@ -41,8 +41,8 @@ function Group({ label, items }: { label: string; items: EntityRef[] }) {
 }
 
 /**
- * The reading column of an entry whose body is still a placeholder: says plainly that it is not
- * written, keeps whatever real text it has, and lays out the places it is tied to and where it sits on the map.
+ * The reading column of an entry whose body is still a placeholder: its real text first, one quiet
+ * unfinished note, then the places it is tied to and where it sits on the map.
  */
 export function StubEntry({ entry }: { entry: CodexEntry }) {
   const real = withoutPlaceholders(entry.content);
@@ -64,22 +64,19 @@ export function StubEntry({ entry }: { entry: CodexEntry }) {
 
   return (
     <div className="max-w-prose">
-      <div className="rounded-md border border-dashed border-gold-muted bg-parchment-light px-5 py-4">
-        <StubBadge />
-        <p className="mt-2 font-display text-lg leading-snug text-ink">The scribes have not written this entry yet.</p>
-        <p className="mt-1 text-sm leading-relaxed text-ink-muted">
-          Only the lines below are on record for {entry.name}. Everything else on this page is taken from how the codex already places it.
-        </p>
-      </div>
-
       {real && (
-        <div className="codex-prose mt-8">
+        <div className="codex-prose">
           <MarkdownContent content={real} />
         </div>
       )}
 
+      <p className={`flex items-center gap-2 text-sm text-ink-muted ${real ? 'mt-6' : ''}`}>
+        <StubBadge />
+        {real ? 'The rest of this entry is still to be written.' : 'Nothing has been written about this yet.'}
+      </p>
+
       {(groups.size > 0 || contains.length > 0 || entry.coordinates) && (
-        <section className="mt-8 flex flex-col gap-5 border-t border-border pt-6" aria-label="Where this sits">
+        <section className="mt-6 flex flex-col gap-5 border-t border-border pt-6" aria-label="Where this sits">
           {[...groups].map(([label, items]) => <Group key={label} label={label} items={items} />)}
           <Group label={`Contains${contains.length > CAP ? ` (${CAP} of ${contains.length})` : ''}`} items={contains.slice(0, CAP)} />
           {entry.coordinates && (
