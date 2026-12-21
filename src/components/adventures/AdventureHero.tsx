@@ -48,7 +48,7 @@ export function AdventureHero({
         background: `radial-gradient(ellipse 60% 120% at 82% 40%, ${atmosRgba(visual, 0.16)}, transparent 70%), linear-gradient(180deg, ${atmosRgba(visual, 0.08)}, rgba(15,13,10,0.6))`,
       }}
     >
-      <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-6 pb-12 pt-24 md:grid-cols-[minmax(0,1fr)_240px] md:pt-24 lg:grid-cols-[minmax(0,1fr)_280px]">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-6 pb-12 pt-36 md:grid-cols-[minmax(0,1fr)_240px] md:pt-24 lg:grid-cols-[minmax(0,1fr)_280px]">
         <div className="min-w-0">
           <nav aria-label="Breadcrumb" className="mb-8 hidden items-center gap-1 text-xs uppercase tracking-[0.12em] text-ink-muted sm:flex">
             <Link href="/adventures" className="transition-colors hover:text-gold">Adventures</Link>
