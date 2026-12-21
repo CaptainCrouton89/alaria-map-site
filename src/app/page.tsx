@@ -320,15 +320,47 @@ export default function Home() {
                     </Link>
                   </Fact>
                 )}
-                {loc.containsCount ? (
-                  <Fact label="Contains">
-                    {loc.containsCount.toLocaleString()} {loc.containsCount === 1 ? 'place' : 'places'}
-                  </Fact>
-                ) : null}
                 {loc.meta?.map((m) => (
                   <Fact key={m.label} label={m.label}>{m.value}</Fact>
                 ))}
               </dl>
+
+              {(() => {
+                const contained = locations
+                  .filter((l) => l.parentId === loc.id)
+                  .sort((a, b) => a.name.localeCompare(b.name));
+                if (contained.length === 0) return null;
+                return (
+                  <div className="mt-5">
+                    <h3 className="text-[11px] uppercase tracking-[0.13em] font-display mb-2" style={{ color: accent }}>
+                      Contains {contained.length.toLocaleString()} {contained.length === 1 ? 'place' : 'places'}
+                    </h3>
+                    <ul className="divide-y divide-border/40 rounded-sm border border-border/60 bg-parchment/60">
+                      {contained.map((c) => (
+                        <li key={c.id} className="flex items-center gap-2 pl-3 pr-1 py-0.5">
+                          <button
+                            type="button"
+                            onClick={() => handleSearchSelect(c)}
+                            title="Show on the map"
+                            className="flex-1 min-w-0 truncate py-1.5 text-left text-[14px] text-ink hover:text-gold cursor-pointer transition-colors"
+                          >
+                            {c.name}
+                            <span className="ml-2 text-[10px] uppercase tracking-[0.12em] text-ink-muted">{c.type}</span>
+                          </button>
+                          <Link
+                            href={`/codex/${c.id}`}
+                            aria-label={`Open the codex entry for ${c.name}`}
+                            title="Open codex entry"
+                            className="shrink-0 rounded p-2 text-ink-muted hover:text-gold hover:bg-ink/10 transition-colors"
+                          >
+                            <BookOpen className="w-4 h-4" />
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })()}
 
               {loc.borders && loc.borders.length > 0 && (
                 <div className="mt-5">
