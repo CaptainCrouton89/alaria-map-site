@@ -41,8 +41,8 @@ function Group({ label, items }: { label: string; items: EntityRef[] }) {
 }
 
 /**
- * The reading column of an entry whose body is still a placeholder: says plainly that it is not
- * written, keeps whatever real text it has, and lays out the places it is tied to and where it sits on the map.
+ * The reading column of an entry whose body is still a placeholder: its real text first, one quiet
+ * unfinished note, then the places it is tied to and where it sits on the map.
  */
 export function StubEntry({ entry }: { entry: CodexEntry }) {
   const real = withoutPlaceholders(entry.content);
@@ -52,7 +52,6 @@ export function StubEntry({ entry }: { entry: CodexEntry }) {
     if (!list.some((r) => r.id === ref.id)) list.push(ref);
     groups.set(label, list);
   };
-  if (entry.partOf) add('Within', entry.partOf);
   for (const r of entry.relations ?? []) {
     if (r.kind === 'within') continue;
     add(LABELS[r.kind] ?? humanize(r.kind), { id: r.target, name: r.targetName });
@@ -60,37 +59,28 @@ export function StubEntry({ entry }: { entry: CodexEntry }) {
   for (const r of entry.incoming ?? []) add(`${LABELS[r.kind] ?? humanize(r.kind)} (from)`, { id: r.source, name: r.sourceName });
   const contains = entry.contains ?? [];
   const CAP = 24;
-  const [x, y] = entry.coordinates ?? [];
 
   return (
     <div className="max-w-prose">
-      <div className="rounded-md border border-dashed border-gold-muted bg-parchment-light px-5 py-4">
-        <StubBadge />
-        <p className="mt-2 font-display text-lg leading-snug text-ink">The scribes have not written this entry yet.</p>
-        <p className="mt-1 text-sm leading-relaxed text-ink-muted">
-          Only the lines below are on record for {entry.name}. Everything else on this page is taken from how the codex already places it.
-        </p>
-      </div>
-
       {real && (
-        <div className="codex-prose mt-8">
+        <div className="codex-prose">
           <MarkdownContent content={real} />
         </div>
       )}
 
+      <p className={real ? 'mt-6' : ''}>
+        <StubBadge className="!px-2 !py-0.5 !text-xs" />
+      </p>
+
       {(groups.size > 0 || contains.length > 0 || entry.coordinates) && (
-        <section className="mt-8 flex flex-col gap-5 border-t border-border pt-6" aria-label="Where this sits">
+        <section className="mt-6 flex flex-col gap-5 border-t border-border pt-6" aria-label="Where this sits">
           {[...groups].map(([label, items]) => <Group key={label} label={label} items={items} />)}
           <Group label={`Contains${contains.length > CAP ? ` (${CAP} of ${contains.length})` : ''}`} items={contains.slice(0, CAP)} />
           {entry.coordinates && (
             <div>
-              <h3 className="mb-1.5 font-display text-[11px] uppercase tracking-[0.13em] text-gold-muted">On the map</h3>
-              <p className="text-sm text-ink-muted">
-                Pinned at {x}, {y}.{' '}
-                <Link href={`/?loc=${entry.id}`} className="text-gold underline decoration-gold-muted underline-offset-2 hover:text-[#f3dd8a]">
-                  Find {entry.name} on the map
-                </Link>
-              </p>
+              <Link href={`/?loc=${entry.id}`} className="text-sm text-gold underline decoration-gold-muted underline-offset-2 hover:text-[#f3dd8a]">
+                Find {entry.name} on the map
+              </Link>
             </div>
           )}
         </section>

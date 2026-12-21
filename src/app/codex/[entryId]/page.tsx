@@ -168,7 +168,7 @@ export default async function EntryPage({ params }: PageProps) {
           and the Map switch this page otherwise lacks. */}
       <CodexChrome entryId={entry.id} />
 
-      <EntityHero entry={entry} weight={weight} visual={visual} glanceFacts={glanceFacts} />
+      <EntityHero entry={isStubEntry(entry) ? { ...entry, blurb: '' } : entry} weight={weight} visual={visual} glanceFacts={glanceFacts} />
 
       <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col gap-10 lg:grid lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
         <main className="min-w-0">
