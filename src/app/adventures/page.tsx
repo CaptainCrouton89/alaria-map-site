@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Compass } from 'lucide-react';
 import type { AdventureSearchEntry } from '@/types/adventure';
 import { CodexChrome } from '@/components/codex/CodexChrome';
-import { AdventureCard } from '@/components/adventures';
+import { AdventureCard, AdventureFeature } from '@/components/adventures';
 
 export default function AdventuresPage() {
   const [index, setIndex] = useState<AdventureSearchEntry[] | null>(null);
@@ -52,10 +52,15 @@ export default function AdventuresPage() {
         ) : visible.length === 0 ? (
           <p className="py-8 text-center text-ink-muted">No adventures published yet — check back soon.</p>
         ) : (
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
-            {visible.map((adventure) => (
-              <AdventureCard key={adventure.id} adventure={adventure} />
-            ))}
+          <div className="flex flex-col gap-6 sm:gap-8">
+            <AdventureFeature adventure={visible[0]} />
+            {visible.length > 1 && (
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+                {visible.slice(1).map((adventure) => (
+                  <AdventureCard key={adventure.id} adventure={adventure} />
+                ))}
+              </div>
+            )}
           </div>
         )}
       </div>
