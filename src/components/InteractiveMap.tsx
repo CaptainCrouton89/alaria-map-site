@@ -5,7 +5,72 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { Location, MapConfig, MapEdge, EdgeKind } from '@/types/location';
 import { LOCATION_COLORS, EDGE_KINDS } from '@/types/location';
-import { getLocationIconSvgV2 } from '@/lib/icons';
+import type { LocationType } from '@/types/location';
+import { getLocationIconSvgV2, LocationIcon } from '@/lib/icons';
+
+// Marker key entries, in the order a reader meets them (settlements, then land, then the rest).
+const LEGEND: { type: LocationType; label: string }[] = [
+  { type: 'city', label: 'City' },
+  { type: 'town', label: 'Town' },
+  { type: 'fortress', label: 'Fortress' },
+  { type: 'ruins', label: 'Ruins' },
+  { type: 'region', label: 'Region' },
+  { type: 'wilderness', label: 'Wilderness' },
+  { type: 'water', label: 'Water' },
+  { type: 'poi', label: 'Point of interest' },
+  { type: 'uncategorized', label: 'Not yet typed' },
+];
+
+function MapLegend() {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open]);
+  return (
+    <div
+      ref={ref}
+      className="absolute left-4 bottom-4 pointer-fine:bottom-14 z-[900] text-ink"
+    >
+      {open && (
+        <div
+          id="map-legend-list"
+          className="mb-2 w-52 max-h-[calc(100vh-11rem)] overflow-y-auto rounded-lg border border-border/60 bg-sidebar/95 backdrop-blur-sm p-3 shadow-[0_6px_22px_rgba(0,0,0,0.5)]"
+        >
+          <h2 className="mb-2 font-display text-[11px] uppercase tracking-[0.14em] text-ink-muted">Marker key</h2>
+          <ul className="space-y-1.5">
+            {LEGEND.map(({ type, label }) => (
+              <li key={type} className="flex items-center gap-2.5 text-[13px]">
+                <span className="pinned-marker-container" style={{ ['--marker-color' as string]: LOCATION_COLORS[type], width: 28, height: 28, cursor: 'default' }}>
+                  <span className="pinned-marker-bg" />
+                  <span className="pinned-marker-icon">
+                    <LocationIcon type={type} className="h-4 w-4" />
+                  </span>
+                </span>
+                {label}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-controls="map-legend-list"
+        onClick={() => setOpen((v) => !v)}
+        className="flex cursor-pointer items-center gap-2 rounded border border-border/40 bg-sidebar/80 px-3 py-1.5 text-xs text-ink-muted backdrop-blur-sm transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-gold"
+      >
+        <span aria-hidden className="inline-block h-2 w-2 rotate-45 bg-gold" />
+        Key
+      </button>
+    </div>
+  );
+}
 
 const escapeHtml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -45,7 +110,7 @@ export function InteractiveMap({
   useEffect(() => {
     if (!mapRef.current || leafletMapRef.current) return;
 
-    // Calculate bounds in tile coordinate space
+    // Tile grid bounds (whole tiles, so a little larger than the image)
     const scale = Math.pow(2, config.maxZoom);
     const tilesX = Math.ceil(config.imageWidth / (config.tileSize * scale));
     const tilesY = Math.ceil(config.imageHeight / (config.tileSize * scale));
@@ -56,18 +121,50 @@ export function InteractiveMap({
     // Our tiles: y=0 at top of image
     // Solution: put image in negative y space so y=0 tile row is at the top
     const bounds = L.latLngBounds([-boundsHeight, 0], [0, boundsWidth]);
+    // The painted world itself, in the same units (image pixels at zoom 0), used for framing.
+    const worldW = config.imageWidth / scale;
+    const worldH = config.imageHeight / scale;
+    const world = L.latLngBounds([-worldH, 0], [0, worldW]);
+    // Extra room on top keeps the world clear of the floating nav (56px tall).
+    const FIT_PAD_TL = L.point(24, 64);
+    const FIT_PAD_BR = L.point(24, 24);
 
     const map = L.map(mapRef.current, {
       crs: L.CRS.Simple,
       minZoom: config.minZoom,
       maxZoom: config.maxZoom,
-      maxBounds: bounds.pad(0.1),
+      maxBounds: world.pad(0.15),
       maxBoundsViscosity: 1.0,
       zoomControl: true,
       attributionControl: false,
       preferCanvas: true,
       fadeAnimation: false,
     });
+
+    // Thin gold hairline marking the edge of the world against the dark surround.
+    L.rectangle(world, { color: '#c9a227', weight: 1, opacity: 0.35, fill: false, interactive: false }).addTo(map);
+
+    // The smallest zoom shows the whole world fitted to the viewport (fractional, so it
+    // fills any window size); wheel/button zoom below it is clamped here.
+    const fitZoom = () => map.getBoundsZoom(world, false, FIT_PAD_TL.add(FIT_PAD_BR));
+    const applyMinZoom = () => map.setMinZoom(Math.min(fitZoom(), config.minZoom));
+    applyMinZoom();
+    map.on('resize', applyMinZoom);
+
+    const FitControl = L.Control.extend({
+      onAdd() {
+        const btn = L.DomUtil.create('button', 'map-fit-control') as HTMLButtonElement;
+        btn.type = 'button';
+        btn.title = 'Show the whole world';
+        btn.setAttribute('aria-label', 'Show the whole world');
+        btn.innerHTML =
+          '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg>';
+        L.DomEvent.disableClickPropagation(btn);
+        L.DomEvent.on(btn, 'click', () => map.flyToBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR, duration: 0.8 }));
+        return btn;
+      },
+    });
+    new FitControl({ position: 'topleft' }).addTo(map);
 
     const tileLayer = L.tileLayer(`${tilesPath}/{z}/{x}/{y}.webp`, {
       minZoom: config.minZoom,
@@ -93,11 +190,9 @@ export function InteractiveMap({
     // Fallback timeout in case tiles fail to load
     const timeoutId = setTimeout(notifyReady, 3000);
 
-    map.fitBounds(bounds);
-    // Start at zoom level 2 for cinematic reveal, offset north-west
+    map.fitBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR });
+    // Start at zoom level 2 for the cinematic reveal, centred on the world
     map.setZoom(2);
-    const center = map.getCenter();
-    map.panTo([center.lat + boundsHeight * 0.15, center.lng - boundsWidth * 0.15], { animate: false });
 
     // Track zoom changes
     map.on('zoomend', () => {
@@ -136,7 +231,7 @@ export function InteractiveMap({
     };
 
     locations.forEach((location) => {
-      const tier = tierFor(currentZoom - location.zoomLevel);
+      const tier = tierFor(Math.round(currentZoom) - location.zoomLevel);
       if (!tier) return;
 
       const [x, y] = location.coordinates;
@@ -153,7 +248,7 @@ export function InteractiveMap({
           <div class="pinned-marker-container" style="--marker-color: ${color}; width: ${tier.size}px; height: ${tier.size}px;">
             <span class="pinned-marker-bg" style="opacity: ${tier.bgOpacity};"></span>
             <span class="pinned-marker-icon" style="opacity: ${tier.iconOpacity};">
-              <span style="display: inline-flex; width: ${tier.svg}px; height: ${tier.svg}px;">${iconSvg}</span>
+              <span style="display: inline-flex; width: 100%; height: 100%;">${iconSvg}</span>
             </span>
           </div>
         `,
@@ -169,20 +264,23 @@ export function InteractiveMap({
       const blurbHtml = location.blurb
         ? `<div class="pin-tip-blurb">${escapeHtml(location.blurb)}</div>`
         : '';
-      marker.bindTooltip(
-        `<div class="pin-tip">
-          <div class="pin-tip-head">
-            <span class="pin-tip-icon" style="--marker-color: ${color};">${iconSvg}</span>
-            <span class="pin-tip-id">
-              <span class="pin-tip-name">${escapeHtml(location.name)}</span>
-              <span class="pin-tip-type">${escapeHtml(typeText)}</span>
-            </span>
-          </div>
-          ${blurbHtml}
-          <span class="pin-tip-hint">Click for more &rarr;</span>
-        </div>`,
-        { direction: 'top', offset: [0, -tier.size / 2 - 2], className: 'pin-tooltip', opacity: 1 },
-      );
+      // The open side panel already says everything the card does, so the selected pin gets no card.
+      if (!isSelected) {
+        marker.bindTooltip(
+          `<div class="pin-tip">
+            <div class="pin-tip-head">
+              <span class="pin-tip-icon" style="--marker-color: ${color};">${iconSvg}</span>
+              <span class="pin-tip-id">
+                <span class="pin-tip-name">${escapeHtml(location.name)}</span>
+                <span class="pin-tip-type">${escapeHtml(typeText)}</span>
+              </span>
+            </div>
+            ${blurbHtml}
+            <span class="pin-tip-hint">Click for more &rarr;</span>
+          </div>`,
+          { direction: 'top', offset: [0, -tier.size / 2 - 2], className: 'pin-tooltip', opacity: 1 },
+        );
+      }
       marker.getElement()?.setAttribute('aria-label', `${location.name}, ${typeText}`);
       marker.on('click', () => onLocationSelect?.(location));
 
@@ -269,28 +367,42 @@ export function InteractiveMap({
           transition: opacity 120ms ease, width 120ms ease, height 120ms ease, transform 120ms ease;
         }
 
+        /* Badge: a warm ink-brown disc with a thin ring in the category colour, inset 3px inside
+           the 28px hit area so the clickable size is unchanged. Hover and selected brighten it. */
         .pinned-marker-container:hover {
-          transform: scale(1.12);
+          transform: scale(1.18);
+          z-index: 2;
         }
 
         .pinned-marker-selected .pinned-marker-container {
-          transform: scale(1.15);
-        }
-
-        .pinned-marker-selected .pinned-marker-bg {
-          border-width: 2.5px !important;
-          box-shadow: 0 0 0 2px rgba(201, 162, 39, 0.55), 0 1px 3px rgba(0,0,0,0.3) !important;
+          transform: scale(1.25);
         }
 
         .pinned-marker-bg {
           position: absolute;
-          inset: 0;
+          inset: 3px;
           border-radius: 50%;
-          background: #f6f0e1;
-          border: 1.5px solid var(--marker-color);
-          box-shadow: 0 0 0 1px rgba(44,36,22,0.35), 0 1px 3px rgba(0,0,0,0.35);
+          background: rgba(34, 27, 17, 0.82);
+          border: 1px solid color-mix(in srgb, var(--marker-color) 70%, #221b11);
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
           z-index: 0;
-          transition: opacity 120ms ease, border-width 120ms ease, box-shadow 120ms ease;
+          transition: opacity 120ms ease, background-color 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+        }
+
+        .pinned-marker-container:hover .pinned-marker-bg,
+        .pinned-marker:focus-visible .pinned-marker-bg {
+          background: #f6f0e1;
+          border-color: var(--marker-color);
+          border-width: 1.5px;
+          box-shadow: 0 0 0 2px rgba(201, 162, 39, 0.5), 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .pinned-marker-selected .pinned-marker-bg,
+        .pinned-marker-selected:hover .pinned-marker-bg {
+          background: #f6f0e1;
+          border-color: #c9a227;
+          border-width: 2px;
+          box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.7), 0 0 14px 3px rgba(201, 162, 39, 0.45);
         }
 
         .pinned-marker-icon {
@@ -299,8 +411,15 @@ export function InteractiveMap({
           align-items: center;
           justify-content: center;
           z-index: 1;
+          width: 70%;
+          height: 70%;
+          color: color-mix(in srgb, var(--marker-color) 55%, #f6f0e1);
+          transition: opacity 120ms ease, color 120ms ease;
+        }
+
+        .pinned-marker-container:hover .pinned-marker-icon,
+        .pinned-marker-selected .pinned-marker-icon {
           color: color-mix(in srgb, var(--marker-color) 62%, #1d170c);
-          transition: opacity 120ms ease;
         }
 
         .pinned-marker-icon svg {
@@ -327,9 +446,9 @@ export function InteractiveMap({
           color: #e8e0d0;
           border: 1px solid #4d4436;
           border-radius: 8px;
-          padding: 10px 13px;
+          padding: 12px 15px;
           width: max-content;
-          max-width: 300px;
+          max-width: 360px;
           white-space: normal;
           box-shadow: 0 6px 22px rgba(0, 0, 0, 0.5);
           font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -340,53 +459,59 @@ export function InteractiveMap({
         .pin-tip-head {
           display: flex;
           align-items: center;
-          gap: 7px;
+          gap: 10px;
         }
         .pin-tip-icon {
           color: var(--marker-color);
           display: inline-flex;
           align-items: center;
           justify-content: center;
-          width: 18px;
-          height: 18px;
+          width: 24px;
+          height: 24px;
           flex-shrink: 0;
         }
         .pin-tip-icon svg {
-          width: 16px;
-          height: 16px;
+          width: 22px;
+          height: 22px;
         }
         .pin-tip-name {
           display: block;
           font-family: var(--font-display), ui-serif, Georgia, serif;
           font-weight: 600;
-          font-size: 13px;
-          line-height: 1.15;
+          font-size: 17px;
+          line-height: 1.2;
           color: #e8e0d0;
         }
         .pin-tip-type {
           display: block;
           margin-top: 1px;
-          font-size: 9px;
+          font-size: 11px;
           letter-spacing: 0.12em;
           text-transform: uppercase;
           color: #a69a86;
         }
         .pin-tip-blurb {
-          margin: 6px 0 5px;
+          margin: 9px 0 8px;
           font-family: var(--font-serif), Georgia, serif;
-          font-size: 12px;
-          line-height: 1.4;
+          font-size: 14.5px;
+          line-height: 1.5;
           color: #cfc6b4;
         }
         .pin-tip-hint {
           display: inline-flex;
           align-items: center;
-          font-size: 10px;
+          font-size: 12px;
           color: #c9a227;
         }
 
         .leaflet-container {
-          background: #1a1612;
+          /* Deep warm ink with a vignette and very faint light grain (alpha capped at 0.06, static,
+             drawn in the container background so it sits behind the tiles and never covers the map). */
+          background-color: #14100b;
+          background-image:
+            radial-gradient(ellipse at center, rgba(46, 36, 22, 0.55) 0%, rgba(20, 16, 11, 0) 60%, rgba(0, 0, 0, 0.45) 100%),
+            url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 0.92 0 0 0 0 0.78 0 0 0 9 -4'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0.06'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+          background-size: 100% 100%, 200px 200px;
           font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
         }
 
@@ -440,8 +565,28 @@ export function InteractiveMap({
         .pinned-marker:focus-visible {
           outline: none;
         }
-        .pinned-marker:focus-visible .pinned-marker-bg {
-          box-shadow: 0 0 0 2px #c9a227, 0 1px 3px rgba(0,0,0,0.35);
+
+        .map-fit-control {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 34px;
+          height: 34px;
+          margin-top: 8px;
+          cursor: pointer;
+          background: #2c2416;
+          color: #e8e0d0;
+          border: 1px solid #4d4436;
+          border-radius: 8px;
+          box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+        }
+        .map-fit-control:hover {
+          background: #3d3426;
+          color: #c9a227;
+        }
+        .map-fit-control:focus-visible {
+          outline: 2px solid #c9a227;
+          outline-offset: 1px;
         }
 
         .leaflet-control-zoom a:first-child {
@@ -453,7 +598,10 @@ export function InteractiveMap({
           border-top: none !important;
         }
       `}</style>
-      <div ref={mapRef} className="h-full w-full" />
+      <div className="relative h-full w-full">
+        <div ref={mapRef} className="h-full w-full" />
+        <MapLegend />
+      </div>
     </>
   );
 }
