@@ -1,10 +1,11 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import { PrimaryNav } from '@/components/PrimaryNav';
 import { BuyCheckoutButton } from './BuyCheckoutButton';
 import { getStripe } from '@/lib/stripe';
 import { getPriceId } from '@/lib/purchase';
-import { TILES_BASE_URL, fetchTileConfig } from '@/lib/tiles';
+import { fetchTileConfig } from '@/lib/tiles';
 
 // Price comes live from Stripe; never serve a cached amount.
 export const dynamic = 'force-dynamic';
@@ -73,28 +74,17 @@ export default async function BuyPage() {
         </Link>
 
         <div className="mt-5 grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,17rem)] md:items-center md:gap-10">
-          {/* Preview: the four zoom-1 tiles that make up the whole map */}
-          <div
-            role="img"
-            aria-label="Reduced preview of the whole Alaria world map"
-            className="mx-auto w-full max-w-[min(100%,34rem)] overflow-hidden rounded-xl border border-border bg-[var(--parchment-dark)] shadow-md"
-          >
-            {/* Zoom 0 is a 3x3 tile grid; the image fills its top-left 2.5 x 2.5 tiles. */}
-            <div className="relative aspect-square overflow-hidden">
-              <div className="grid grid-cols-3 w-[120%]">
-                {[0, 1, 2].flatMap((y) =>
-                  [0, 1, 2].map((x) => (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      key={`${x}-${y}`}
-                      src={`${TILES_BASE_URL}/0/${x}/${y}.webp`}
-                      alt=""
-                      className="block aspect-square w-full"
-                    />
-                  )),
-                )}
-              </div>
-            </div>
+          {/* Preview: the same whole-world image as /world-map */}
+          <div className="mx-auto w-full max-w-[min(100%,34rem)] overflow-hidden rounded-xl border border-border bg-[var(--parchment-dark)] shadow-md">
+            <Image
+              src="/alaria-world-map.webp"
+              alt="Reduced preview of the whole Alaria world map"
+              width={2048}
+              height={2048}
+              priority
+              sizes="(min-width: 768px) 544px, 100vw"
+              className="block h-auto w-full"
+            />
           </div>
 
           <section className="order-first md:order-none">
