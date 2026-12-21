@@ -79,21 +79,21 @@ export default async function BuyPage() {
             aria-label="Reduced preview of the whole Alaria world map"
             className="mx-auto w-full max-w-[min(100%,34rem)] overflow-hidden rounded-xl border border-border bg-[var(--parchment-dark)] shadow-md"
           >
-            <div className="grid grid-cols-2 aspect-square">
-              {[
-                [0, 0],
-                [1, 0],
-                [0, 1],
-                [1, 1],
-              ].map(([x, y]) => (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  key={`${x}-${y}`}
-                  src={`${TILES_BASE_URL}/1/${x}/${y}.webp`}
-                  alt=""
-                  className="block h-full w-full object-cover"
-                />
-              ))}
+            {/* Zoom 0 is a 3x3 tile grid; the image fills its top-left 2.5 x 2.5 tiles. */}
+            <div className="relative aspect-square overflow-hidden">
+              <div className="grid grid-cols-3 w-[120%]">
+                {[0, 1, 2].flatMap((y) =>
+                  [0, 1, 2].map((x) => (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      key={`${x}-${y}`}
+                      src={`${TILES_BASE_URL}/0/${x}/${y}.webp`}
+                      alt=""
+                      className="block aspect-square w-full"
+                    />
+                  )),
+                )}
+              </div>
             </div>
           </div>
 
