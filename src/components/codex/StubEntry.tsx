@@ -52,7 +52,6 @@ export function StubEntry({ entry }: { entry: CodexEntry }) {
     if (!list.some((r) => r.id === ref.id)) list.push(ref);
     groups.set(label, list);
   };
-  if (entry.partOf) add('Within', entry.partOf);
   for (const r of entry.relations ?? []) {
     if (r.kind === 'within') continue;
     add(LABELS[r.kind] ?? humanize(r.kind), { id: r.target, name: r.targetName });
@@ -70,7 +69,7 @@ export function StubEntry({ entry }: { entry: CodexEntry }) {
       )}
 
       <p className={real ? 'mt-6' : ''}>
-        <StubBadge />
+        <StubBadge className="!px-2 !py-0.5 !text-xs" />
       </p>
 
       {(groups.size > 0 || contains.length > 0 || entry.coordinates) && (
@@ -79,7 +78,6 @@ export function StubEntry({ entry }: { entry: CodexEntry }) {
           <Group label={`Contains${contains.length > CAP ? ` (${CAP} of ${contains.length})` : ''}`} items={contains.slice(0, CAP)} />
           {entry.coordinates && (
             <div>
-              <h3 className="mb-1.5 font-display text-[11px] uppercase tracking-[0.13em] text-gold-muted">On the map</h3>
               <Link href={`/?loc=${entry.id}`} className="text-sm text-gold underline decoration-gold-muted underline-offset-2 hover:text-[#f3dd8a]">
                 Find {entry.name} on the map
               </Link>
