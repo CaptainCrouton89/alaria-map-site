@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { cache } from 'react';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { BookOpen } from 'lucide-react';
@@ -15,6 +16,9 @@ export const dynamic = 'force-dynamic';
 const FEATURED_COUNT = 12;
 const INTRO_PARAGRAPHS = 2;
 
+/** The overview entry, read once per request: metadata and the page both need it. */
+const getOverview = cache(getEntryById);
+
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
@@ -22,7 +26,7 @@ interface PageProps {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const section = sectionBySlug((await params).slug);
   if (!section) return { title: 'Not found', robots: { index: false } };
-  const overview = await getEntryById(section.overviewId);
+  const overview = await getOverview(section.overviewId);
   const description = overview?.blurb ? plainText(overview.blurb) : `${section.title}: every entry in the Codex of Alaria.`;
   const url = `/codex/section/${section.slug}`;
   return {
@@ -47,13 +51,11 @@ export default async function SectionPage({ params }: PageProps) {
   const section = sectionBySlug((await params).slug);
   if (!section) notFound();
 
-  const [overview, index] = await Promise.all([getEntryById(section.overviewId), getSearchIndex()]);
+  const [overview, index] = await Promise.all([getOverview(section.overviewId), getSearchIndex()]);
   // Thin entries are noindex, so the section indexes the rest.
   const entries = index.filter((e) => e.category === section.category && e.entityType !== 'overview' && !e.thin);
   const featuredIds = entries.slice().sort(byProminence).slice(0, FEATURED_COUNT).map((e) => e.id);
-  const featured = (await getEntriesByIds(featuredIds)).sort(
-    (a, b) => featuredIds.indexOf(a.id) - featuredIds.indexOf(b.id),
-  );
+  const featured = await getEntriesByIds(featuredIds);
   const alphabetical = entries.slice().sort((a, b) => a.name.localeCompare(b.name));
   const intro = overview ? openingParagraphs(overview.content, INTRO_PARAGRAPHS) : [];
 
@@ -70,9 +72,9 @@ export default async function SectionPage({ params }: PageProps) {
       className="min-h-screen"
       style={{ background: `linear-gradient(180deg, rgba(201,162,39,0.05) 0, transparent 520px), var(--parchment)` }}
     >
-      <CodexChrome />
+      <CodexChrome entryId={section.overviewId} />
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-36 pb-14 md:pt-28">
+      <main className="max-w-6xl mx-auto px-4 sm:px-6 pt-36 pb-14 md:pt-28">
         <nav aria-label="Breadcrumb" className="mb-4 text-xs uppercase tracking-[0.2em] text-gold-muted">
           <Link href="/codex" className="hover:text-gold transition-colors">Codex</Link>
           <span aria-hidden className="mx-2">›</span>
@@ -115,9 +117,9 @@ export default async function SectionPage({ params }: PageProps) {
                 <ul className="columns-2 sm:columns-3 lg:columns-4 gap-x-6 text-[0.92rem]">
                   {list.map((e) => (
                     <li key={e.id} className="break-inside-avoid py-0.5">
-                      <Link href={`/codex/${e.id}`} className="text-ink hover:text-gold transition-colors">
+                      <a href={`/codex/${e.id}`} className="text-ink hover:text-gold transition-colors">
                         {e.name}
-                      </Link>
+                      </a>
                     </li>
                   ))}
                 </ul>
@@ -125,7 +127,7 @@ export default async function SectionPage({ params }: PageProps) {
             ))}
           </div>
         </section>
-      </div>
+      </main>
     </div>
   );
 }
