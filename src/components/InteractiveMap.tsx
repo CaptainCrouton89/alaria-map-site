@@ -50,7 +50,7 @@ function MapLegend({ open, setOpen }: { open: boolean; setOpen: (open: boolean) 
                 <span className="pinned-marker-container" style={{ ['--marker-color' as string]: LOCATION_COLORS[type], width: 28, height: 28, cursor: 'default' }}>
                   <span className="pinned-marker-bg" />
                   <span className="pinned-marker-icon">
-                    <LocationIcon type={type} className="h-4 w-4" />
+                    <LocationIcon type={type} className="h-full w-full" />
                   </span>
                 </span>
                 {label}
@@ -254,8 +254,8 @@ export function InteractiveMap({
     //   delta == 1 → one zoom closer in — slightly faded
     //   anything else → hidden
     const tierFor = (delta: number) => {
-      if (delta === 0) return { size: 28, svg: 18, iconOpacity: 1, bgOpacity: 1, badgeOpacity: 1 };
-      if (delta === 1) return { size: 24, svg: 16, iconOpacity: 0.85, bgOpacity: 0.8, badgeOpacity: 0.8 };
+      if (delta === 0) return { size: 28, iconOpacity: 1, bgOpacity: 1, badgeOpacity: 1 };
+      if (delta === 1) return { size: 24, iconOpacity: 0.85, bgOpacity: 0.8, badgeOpacity: 0.8 };
       return null;
     };
 
@@ -443,8 +443,9 @@ export function InteractiveMap({
           align-items: center;
           justify-content: center;
           z-index: 1;
-          width: 70%;
-          height: 70%;
+          /* Sized from the marker, not in pixels: 52% leaves an even gap between the glyph and the ring at every tier. */
+          width: 52%;
+          height: 52%;
           color: color-mix(in srgb, var(--marker-color) 55%, #f6f0e1);
           transition: opacity 120ms ease, color 120ms ease;
         }
