@@ -14,6 +14,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/codex`, priority: 1 },
     { url: `${BASE}/adventures`, priority: 0.8 },
     ...getAllAdventures().map((a) => ({ url: `${BASE}/adventures/${a.slug}`, priority: 0.7 })),
-    ...rows.map((r) => ({ url: `${BASE}/codex/${r.id}`, priority: PRIORITY[r.weight ?? 'standard'] ?? 0.5 })),
+    ...rows.filter((r) => !r.thin).map((r) => ({ url: `${BASE}/codex/${r.id}`, priority: PRIORITY[r.weight ?? 'standard'] ?? 0.5 })),
   ];
 }

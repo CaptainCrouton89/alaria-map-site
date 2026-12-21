@@ -9,6 +9,7 @@ export interface SearchRow {
   blurb?: string;
   weight?: string;
   tags?: string[];
+  thin?: boolean;
 }
 
 /** Every real codex entry, from the search index; drops blank rows the build emits. */

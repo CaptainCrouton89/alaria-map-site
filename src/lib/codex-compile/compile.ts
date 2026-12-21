@@ -15,7 +15,7 @@ import matter from 'gray-matter';
 import type { Location, LocationType } from '../../types/location.ts';
 import type { CodexEntry, EntryWeight, AtmosphereType, EntityRef, InEdge, OutEdge, SearchEntry, MonsterRole, StatblockRef, Statblock, ResolvedStatblock } from '../../types/codex.ts';
 import { MONSTER_ROLES } from '../../types/codex.ts';
-import { PLACEHOLDER_RE, isStubBody } from '../entry-stub.ts';
+import { PLACEHOLDER_RE, isStubBody, isThinEntry } from '../entry-stub.ts';
 import { MENTION_SCAN_SKIP_NAMES } from './mention-scan-skipnames.ts';
 import { validateStatblocks, xpForCR, proficiencyBonusForCR, normalizeCR, wrapStatblockYaml } from './statblock-validate.ts';
 
@@ -788,6 +788,7 @@ export function compileCodex(input: CodexCompileInput, log: CodexCompileLog = co
         weight: ce.weight!,
         tags: ce.tags,
         ...(isStubBody(ce.content) ? { stub: true } : {}),
+        ...(isThinEntry(ce) ? { thin: true } : {}),
         ...(ce.entityCategory ? { entityCategory: ce.entityCategory } : {}),
         ...(byId.get(ce.id)!.aliases.length ? { aliases: byId.get(ce.id)!.aliases } : {}),
         ...(derivedNames.length ? { derivedInhabitantNames: derivedNames } : {}),

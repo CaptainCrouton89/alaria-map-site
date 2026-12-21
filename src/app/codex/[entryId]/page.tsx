@@ -13,7 +13,7 @@ import { RoleChip } from '@/components/codex/RoleChip';
 import { Statblock } from '@/components/codex/Statblock';
 import { EntryEditor } from '@/components/codex/EntryEditor';
 import { StubEntry } from '@/components/codex/StubEntry';
-import { isStubEntry } from '@/lib/entry-stub';
+import { isStubEntry, isThinEntry } from '@/lib/entry-stub';
 
 interface PageProps {
   params: Promise<{ entryId: string }>;
@@ -39,6 +39,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title,
     description,
     alternates: { canonical: url },
+    ...(isThinEntry(entry) ? { robots: { index: false, follow: true } } : {}),
     openGraph: { type: 'article', title, description, url, ...images },
     twitter: { card: 'summary_large_image', title, description, ...images },
   };
