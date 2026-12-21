@@ -23,20 +23,6 @@ const OVERVIEW_ORDER = [
   'overview-personae', 'overview-artifacts',
 ];
 
-/** Portal subtitles for each overview category. */
-const CATEGORY_SUBTITLE: Record<string, string> = {
-  geography: 'Realms, cities & wilds',
-  races: 'Peoples of Alaria',
-  creatures: 'Beasts & monsters',
-  factions: 'Powers & orders',
-  magic: 'Forces & arts',
-  deities: 'Gods & the divine',
-  cosmology: 'Planes & the astral',
-  history: 'Ages & events',
-  personae: 'Figures of note',
-  artifacts: 'Relics of power',
-};
-
 // The codex landing hero — a hand-written 16:9 oil painting of Bryn, Alaria's
 // awakened sun, over the flat warmth-band-to-sunless-latitudes world. (The world
 // is a flat plane: walk to the edge and you wrap into Celestia, so there is no
@@ -146,7 +132,7 @@ function cardHover(r: number, g: number, b: number) {
 /** Bottom-anchored title + accent eyebrow, overlaid on a card's cover image. */
 function CardCaption({
   title, eyebrow, accent, big = false,
-}: { title: string; eyebrow: string; accent: string; big?: boolean }) {
+}: { title: string; eyebrow?: string; accent: string; big?: boolean }) {
   return (
     <div className="absolute bottom-0 left-0 right-0" style={{ padding: big ? '0.7rem 0.8rem' : '0.8rem 0.95rem' }}>
       <div
@@ -155,12 +141,14 @@ function CardCaption({
       >
         {title}
       </div>
-      <div
-        className="mt-1"
-        style={{ fontSize: big ? '0.66rem' : '0.72rem', textTransform: 'uppercase', letterSpacing: '0.11em', color: accent, textShadow: '0 1px 6px rgba(0,0,0,0.95)' }}
-      >
-        {eyebrow}
-      </div>
+      {eyebrow && (
+        <div
+          className="mt-1"
+          style={{ fontSize: big ? '0.66rem' : '0.72rem', textTransform: 'uppercase', letterSpacing: '0.11em', color: accent, textShadow: '0 1px 6px rgba(0,0,0,0.95)' }}
+        >
+          {eyebrow}
+        </div>
+      )}
     </div>
   );
 }
@@ -204,19 +192,19 @@ function FeatureCard({ entry }: { entry: SearchEntry }) {
   return (
     <Link
       href={`/codex/${entry.id}`}
-      className="group block overflow-hidden rounded-[0.55rem] border transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+      className="group flex h-full w-full min-w-0 min-h-[13.5rem] flex-col overflow-hidden rounded-[0.55rem] border transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
       style={{ borderColor: CARD_KEYLINE, background: 'var(--parchment-light)' }}
       {...cardHover(r, g, b)}
     >
       {/* cover */}
-      <div className="relative overflow-hidden" style={{ height: 150 }}>
+      <div className="relative min-h-[150px] flex-1 overflow-hidden">
         {entry.banner ? (
           <EntityImage
             src={entry.banner}
             entry={{ id: entry.id, name: entry.name, entityType: entry.entityType, tags: [] }}
             visual={visual}
             objectPosition="50% 40%"
-            className="w-full h-full transition-transform duration-[650ms] ease-out group-hover:scale-[1.06]"
+            className="absolute inset-0 w-full h-full transition-transform duration-[650ms] ease-out group-hover:scale-[1.06]"
           />
         ) : (
           <div className="absolute inset-0" aria-hidden>
@@ -247,7 +235,7 @@ function FeatureCard({ entry }: { entry: SearchEntry }) {
       </div>
       {/* body */}
       {entry.blurb && (
-        <div style={{ padding: '0.65rem 0.8rem 0.85rem' }}>
+        <div className="shrink-0" style={{ padding: '0.65rem 0.8rem 0.85rem' }}>
           <div
             className="text-[0.84rem] leading-[1.5]"
             style={{ color: 'var(--ink-muted)', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}
@@ -269,8 +257,6 @@ function RealmCard({ overview, wide }: { overview: SearchEntry; wide: boolean })
   const category = overview.category;
   const visual = categoryVisual(category);
   const [r, g, b] = visual.rgb;
-  const subtitle = CATEGORY_SUBTITLE[category];
-  if (subtitle === undefined) throw new Error(`No subtitle for category: ${category}`);
 
   return (
     <Link
@@ -290,7 +276,7 @@ function RealmCard({ overview, wide }: { overview: SearchEntry; wide: boolean })
       </div>
       <div className="pointer-events-none absolute inset-0" style={{ background: REALM_SCRIM }} />
       <div className="absolute top-0 left-0 right-0" style={{ height: 2, background: `linear-gradient(90deg, rgba(${r},${g},${b},0.85), rgba(${r},${g},${b},0.05))` }} />
-      <CardCaption title={overview.name} eyebrow={subtitle} accent={`rgba(${r},${g},${b},0.95)`} />
+      <CardCaption title={overview.name} accent={`rgba(${r},${g},${b},0.95)`} />
     </Link>
   );
 }
@@ -354,13 +340,16 @@ function CornerstoneCarousel({ entries }: { entries: SearchEntry[] }) {
   return (
     <div>
       <style dangerouslySetInnerHTML={{ __html: CORNERSTONE_CSS }} />
-      <div className="mb-2 flex justify-end gap-2">
-        <StripButton dir="prev" disabled={edge.start} onClick={() => page(-1)} />
-        <StripButton dir="next" disabled={edge.end} onClick={() => page(1)} />
+      <div className="mb-3 flex items-center justify-between gap-2">
+        <h2 className="font-display text-[1.25rem] leading-tight" style={{ color: 'var(--ink)' }}>Cornerstones</h2>
+        <div className="flex gap-2">
+          <StripButton dir="prev" disabled={edge.start} onClick={() => page(-1)} />
+          <StripButton dir="next" disabled={edge.end} onClick={() => page(1)} />
+        </div>
       </div>
       <div ref={ref} onScroll={sync} className="cornerstone-strip" role="group" aria-label="Cornerstone entries">
         {entries.map((entry) => (
-          <div key={entry.id}>
+          <div key={entry.id} className="flex">
             <FeatureCard entry={entry} />
           </div>
         ))}
@@ -629,12 +618,6 @@ export default function CodexPage() {
               {/* ── Begin with — the cornerstones ── */}
               {cornerstones.length > 0 && (
                 <section className="mb-8">
-                  <p
-                    className="mb-3"
-                    style={{ fontSize: '0.66rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--ink-muted)' }}
-                  >
-                    Begin with — the cornerstones
-                  </p>
                   <CornerstoneCarousel entries={cornerstones} />
                 </section>
               )}
@@ -642,12 +625,7 @@ export default function CodexPage() {
               {/* ── Browse the world ── */}
               {overviews.length > 0 && (
                 <section>
-                  <p
-                    className="mb-3"
-                    style={{ fontSize: '0.66rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--ink-muted)' }}
-                  >
-                    Browse the world — ten realms of lore
-                  </p>
+                  <h2 className="font-display mb-3 text-[1.25rem] leading-tight" style={{ color: 'var(--ink)' }}>Browse the world</h2>
                   {/* 2 columns on small screens (5 even rows), 4 from lg. Ten does not
                       divide by 4, so the last two cards each span two columns and
                       fill the final row. */}
