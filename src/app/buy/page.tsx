@@ -104,7 +104,7 @@ export default async function BuyPage() {
             </figcaption>
           </figure>
 
-          <section className="rounded-xl border border-border bg-[var(--parchment-light)] p-6 shadow-md">
+          <section className="order-first md:order-none rounded-xl border border-border bg-[var(--parchment-light)] p-6 shadow-md">
             <p className="text-xs uppercase tracking-[0.18em] text-gold-muted">Digital download</p>
             <h1 className="mt-1 font-display text-2xl font-semibold leading-tight text-balance">
               {offer?.name ?? PRODUCT_LABEL}

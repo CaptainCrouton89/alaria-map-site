@@ -1,5 +1,6 @@
 'use client';
 
+import { AuthButton } from '@/components/AuthButton';
 import { useCallback, useEffect, useState } from 'react';
 import { Button } from '@/components/ui/button';
 
@@ -64,6 +65,9 @@ export function AdminsManager() {
         <p className="mt-1 text-sm text-ink-muted">
           Only admins can see this page. Sign in with an admin Google account, then come back.
         </p>
+        <div className="mt-3">
+          <AuthButton />
+        </div>
       </div>
     );
   const l = lists!;

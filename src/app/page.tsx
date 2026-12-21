@@ -151,6 +151,15 @@ export default function Home() {
   }, [mapReady]);
 
   // Keyboard shortcuts (ignore when typing in an input)
+  const [wideScreen, setWideScreen] = useState(true);
+  useEffect(() => {
+    const mq = window.matchMedia('(min-width: 1024px)');
+    const update = () => setWideScreen(mq.matches);
+    update();
+    mq.addEventListener('change', update);
+    return () => mq.removeEventListener('change', update);
+  }, []);
+
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
@@ -166,8 +175,9 @@ export default function Home() {
         return;
       }
 
-      // Space toggles pin visibility
+      // Space toggles pin visibility, unless it is activating a focused control
       if (e.code === 'Space' || e.key === ' ') {
+        if (target?.closest('button, a, [role="button"]')) return;
         e.preventDefault();
         setPinsVisible((v) => !v);
       }
@@ -246,12 +256,12 @@ export default function Home() {
         return (
           <div
             key={loc.id}
-            className="absolute right-0 top-0 h-full w-[420px] max-w-full bg-sidebar flex flex-col z-[1000] border-l border-white/[0.06] animate-panel-in"
+            className="absolute right-0 top-0 h-full w-[420px] max-w-full bg-sidebar flex flex-col z-[1000] border-l [@media(max-height:560px)]:overflow-y-auto overscroll-contain border-white/[0.06] animate-panel-in"
             style={{ boxShadow: '-1px 0 0 rgba(0,0,0,0.4), -16px 0 48px -8px rgba(0,0,0,0.55)' }}
           >
             {/* Atmosphere hero band — mirrors the codex EntityHero */}
             <div
-              className="relative overflow-hidden"
+              className="relative overflow-hidden [@media(max-height:560px)]:shrink-0"
               style={{ background: `linear-gradient(180deg, ${atmosRgba(visual, 0.18)} 0%, ${atmosRgba(visual, 0.06)} 50%, transparent 100%)` }}
             >
               <div
@@ -286,7 +296,7 @@ export default function Home() {
             </div>
 
             {/* Scrollable summary: blurb → CTA → quick facts → borders */}
-            <ScrollArea className="flex-1 min-h-0 px-6 py-5">
+            <ScrollArea className="flex-1 min-h-0 px-6 py-5 [@media(max-height:560px)]:flex-none [@media(max-height:560px)]:shrink-0">
               {loc.blurb ? (
                 <p className="text-[15px] leading-relaxed text-ink mb-4" style={{ fontFamily: 'var(--font-serif)' }}>
                   {loc.blurb}
@@ -385,7 +395,7 @@ export default function Home() {
             </ScrollArea>
 
             {/* Slim contribute footer */}
-            <div className="px-6 py-4 space-y-3 border-t border-border/50">
+            <div className="px-6 py-4 space-y-3 border-t border-border/50 [@media(max-height:560px)]:shrink-0">
               <BuyMapButton
                 variant="outline"
                 size="default"
@@ -411,7 +421,10 @@ export default function Home() {
       {/* Shared nav cluster (top-right). Search here opens the map's place-search
           — the same overlay `f` opens. The cluster sits below the sidebar's
           z-index, so an open location panel cleanly covers it. */}
-      <PrimaryNav active="map" onSearch={() => setSearchOpen(true)} searchKbd="f" offsetRight={selectedLocation ? 420 : 0} />
+      {/* Below 1024px the open panel covers the nav, so it leaves the tab order. */}
+      <div inert={!!selectedLocation && !wideScreen}>
+        <PrimaryNav active="map" onSearch={() => setSearchOpen(true)} searchKbd="f" offsetRight={selectedLocation ? 420 : 0} />
+      </div>
 
       {/* Keyboard hints — only where there is a keyboard to use them */}
       <div className="absolute bottom-4 left-4 hidden pointer-fine:flex items-center gap-3 text-xs text-ink-muted bg-sidebar/80 backdrop-blur-sm px-3 py-1.5 rounded border border-border/40 z-[900]">

@@ -109,6 +109,13 @@ export function AdventureBody({ adventure }: { adventure: Adventure }) {
           </figure>
         );
       },
+      table({ children }) {
+        return (
+          <div className="mb-[1.3em] max-w-full overflow-x-auto">
+            <table className="!mb-0">{children}</table>
+          </div>
+        );
+      },
       p({ node, children }) {
         const hnode = node as unknown as HastNode;
         if (isLoneImageParagraph(hnode)) return <>{children}</>;
