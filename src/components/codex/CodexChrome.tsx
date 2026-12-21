@@ -45,7 +45,7 @@ export function CodexChrome({
   return (
     <>
       <PrimaryNav active={active} onSearch={() => setSearchOpen(true)} searchKbd="f" below={<SystemToggle />} />
-      {entryId && !searchOpen && <DiscordInvite entryId={entryId} />}
+      {active === 'codex' && !searchOpen && <DiscordInvite entryId={entryId} />}
       <CodexSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
     </>
   );

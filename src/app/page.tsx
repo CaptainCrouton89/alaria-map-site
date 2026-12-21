@@ -14,8 +14,7 @@ import { EntitySeal } from '@/components/codex/EntitySeal';
 
 import { MapSearch } from '@/components/MapSearch';
 import { AdminPanel } from '@/components/AdminPanel';
-import { DiscordInvite } from '@/components/DiscordInvite';
-import { DISCORD_INVITE, markInvited, readyForInvite } from '@/lib/discord';
+import { DISCORD_INVITE } from '@/lib/discord';
 import { PrimaryNav } from '@/components/PrimaryNav';
 import { BuyMapButton } from '@/components/BuyMapButton';
 import { useAuth } from '@/hooks/useAuth';
@@ -72,7 +71,6 @@ export default function Home() {
   const [locations, setLocations] = useState<Location[]>([]);
   const [selectedLocation, setSelectedLocation] = useState<Location | null>(null);
   const [mapReady, setMapReady] = useState(false);
-  const [inviteReady, setInviteReady] = useState(false);
   const [overlayVisible, setOverlayVisible] = useState(true);
   const [pinsVisible, setPinsVisible] = useState(true);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -138,18 +136,8 @@ export default function Home() {
     });
   }, []);
 
-  const handlePinSelect = useCallback((location: Location) => {
-    setSelectedLocation(location);
-    setInviteReady(readyForInvite({ pin: location.id }));
-  }, []);
-
-  const handleMapDrag = useCallback((widths: number) => {
-    setInviteReady(readyForInvite({ widths }));
-  }, []);
-
   const handleMapReady = useCallback(() => {
     setMapReady(true);
-    setInviteReady(readyForInvite());
   }, []);
 
   // Remove overlay from DOM after fade animation completes
@@ -223,10 +211,10 @@ export default function Home() {
           locations={locations}
           config={config}
           tilesPath={TILES_BASE_URL}
-          onLocationSelect={handlePinSelect}
+          onLocationSelect={setSelectedLocation}
           selectedLocationId={selectedLocation?.id}
           onMapReady={handleMapReady}
-          onMapDrag={handleMapDrag}
+          inviteBlocked={searchOpen || overlayVisible}
           pinsVisible={pinsVisible}
           flyTo={flyTo}
           edges={isAdmin ? edges : undefined}
@@ -408,7 +396,6 @@ export default function Home() {
                 Know more about this place?{' '}
                 <a
                   href={DISCORD_INVITE}
-                  onClick={markInvited}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gold hover:text-[#f3dd8a] transition-colors"
@@ -425,8 +412,6 @@ export default function Home() {
           — the same overlay `f` opens. The cluster sits below the sidebar's
           z-index, so an open location panel cleanly covers it. */}
       <PrimaryNav active="map" onSearch={() => setSearchOpen(true)} searchKbd="f" offsetRight={selectedLocation ? 420 : 0} />
-
-      {inviteReady && !selectedLocation && !overlayVisible && !searchOpen && <DiscordInvite />}
 
       {/* Keyboard hints — only where there is a keyboard to use them */}
       <div className="absolute bottom-4 left-4 hidden pointer-fine:flex items-center gap-3 text-xs text-ink-muted bg-sidebar/80 backdrop-blur-sm px-3 py-1.5 rounded border border-border/40 z-[900]">

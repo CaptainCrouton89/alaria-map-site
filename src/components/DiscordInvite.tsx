@@ -15,8 +15,8 @@ export function DiscordInvite({ entryId }: { entryId?: string }) {
   const { loaded, canEdit } = useAuth();
 
   useEffect(() => {
-    if (!loaded || canEdit || !('showPopover' in HTMLElement.prototype)) return;
-    if (entryId && !readyForInvite({ article: entryId })) return;
+    if (show || !loaded || canEdit || !('showPopover' in HTMLElement.prototype)) return;
+    if (!readyForInvite(entryId ? { article: entryId } : undefined)) return;
 
     let timer: number;
     const schedule = () => {
@@ -24,7 +24,7 @@ export function DiscordInvite({ entryId }: { entryId?: string }) {
       if (document.hidden) return;
       timer = window.setTimeout(() => {
         if (document.hidden || document.querySelector(':modal')) return;
-        if (markInvited()) setShow(true);
+        setShow(true);
       }, 2500);
     };
     schedule();
@@ -35,10 +35,10 @@ export function DiscordInvite({ entryId }: { entryId?: string }) {
       document.removeEventListener('visibilitychange', schedule);
       document.removeEventListener('close', schedule, true);
     };
-  }, [loaded, canEdit, entryId]);
+  }, [loaded, canEdit, entryId, show]);
 
   useEffect(() => {
-    if (show) popup.current?.showPopover();
+    if (show && popup.current && markInvited()) popup.current.showPopover();
   }, [show]);
 
   if (!show) return null;
@@ -48,7 +48,7 @@ export function DiscordInvite({ entryId }: { entryId?: string }) {
       popover="auto"
       aria-labelledby="discord-title"
       onKeyDown={(event) => event.stopPropagation()}
-      className="fixed inset-auto bottom-16 left-4 m-0 w-96 max-w-[calc(100vw-2rem)] max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain rounded-xl border border-gold-muted/60 bg-parchment text-ink shadow-2xl motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-3 duration-200"
+      className="fixed inset-auto bottom-16 pointer-fine:bottom-24 left-4 m-0 w-96 max-w-[calc(100vw-2rem)] max-h-[calc(100dvh-5rem)] pointer-fine:max-h-[calc(100dvh-7rem)] overflow-y-auto overscroll-contain rounded-xl border border-gold-muted/60 bg-parchment text-ink shadow-2xl motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-3 duration-200"
     >
       <div className="relative isolate overflow-hidden px-5 pt-24 sm:pt-28">
         <Image src={PEOPLES_BANNER} alt="" fill unoptimized className="-z-20 object-cover object-[center_26%]" />
@@ -57,7 +57,7 @@ export function DiscordInvite({ entryId }: { entryId?: string }) {
       </div>
       <div className="p-5 pt-2">
         <p className="text-sm leading-relaxed text-pretty">
-          Find a group in <span className="inline-block text-gold">#find-a-game</span>. Watch or share recordings in <span className="inline-block text-gold">#session-videos</span>. Trade campaign stories or help write the Codex.
+          Find a group in <span className="inline-block font-semibold">#find-a-game</span>. Watch or share recordings in <span className="inline-block font-semibold">#session-videos</span>. Trade campaign stories or help write the Codex.
         </p>
         <a
           href={SESSION_VIDEOS_INVITE}

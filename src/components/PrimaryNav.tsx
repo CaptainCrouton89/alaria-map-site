@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { BuyMapButton } from '@/components/BuyMapButton';
 import { AuthButton } from '@/components/AuthButton';
 import { WatchCampaign } from '@/components/WatchCampaign';
-import { DISCORD_INVITE, markInvited } from '@/lib/discord';
+import { DISCORD_INVITE } from '@/lib/discord';
 
 interface PrimaryNavProps {
   /** Which surface is current — its pill renders in the active style. */
@@ -142,7 +142,6 @@ export function PrimaryNav({ active, onSearch, searchKbd = 'f', below, offsetRig
         <Button asChild variant="nav-quiet" size="sm">
           <a
             href={DISCORD_INVITE}
-            onClick={markInvited}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Join the Alaria community on Discord (opens in a new tab)"

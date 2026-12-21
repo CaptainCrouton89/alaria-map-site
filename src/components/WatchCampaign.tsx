@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useRef } from 'react';
 import { ArrowUpRight, CirclePlay, Play, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { markInvited, SESSION_VIDEOS_INVITE } from '@/lib/discord';
+import { SESSION_VIDEOS_INVITE } from '@/lib/discord';
 
 const RENEWAL_PLAYLIST = 'https://www.youtube.com/playlist?list=PLMEhezMcpCSz3QEG6rtgwP4PZQiJOETB0';
 const VE_BANNER = 'https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1/banner.webp';
@@ -58,7 +58,6 @@ export function WatchCampaign() {
         </div>
         <a
           href={SESSION_VIDEOS_INVITE}
-          onClick={markInvited}
           target="_blank"
           rel="noopener noreferrer"
           className="group block border-t border-border bg-parchment-light px-4 min-[360px]:px-6 py-4 transition-colors hover:bg-secondary/60 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gold"
