@@ -39,6 +39,18 @@ function RefChip({ id, name, accent }: { id: string; name: string; accent: strin
   );
 }
 
+function TagChip({ tag }: { tag: string }) {
+  return (
+    <Link
+      href={`/codex/tag/${encodeURIComponent(tag)}`}
+      title={`See all entries tagged "${tag}"`}
+      className="inline-block rounded-sm border border-border bg-parchment px-2 py-0.5 text-[13px] leading-snug text-ink-muted transition-colors hover:text-gold"
+    >
+      {tag}
+    </Link>
+  );
+}
+
 function KeywordChip({ label }: { label: string }) {
   return (
     <span className="inline-block rounded-sm border border-border bg-parchment px-2 py-0.5 text-[13px] leading-snug text-ink-muted">
@@ -94,14 +106,6 @@ export function AdventureInfobox({
       />
 
       <div className="p-5">
-        {/* Header */}
-        <div className="mb-4 border-b border-border pb-4">
-          <div className="font-display leading-tight text-ink">{adventure.title}</div>
-          <div className="text-[11px] uppercase tracking-[0.12em] text-ink-muted">
-            Adventure{visual.label ? ` · ${visual.label}` : ''}
-          </div>
-        </div>
-
         {/* Scene map */}
         {hub && neighbors.length > 0 && (
           <div className="flex flex-col gap-3">
@@ -125,7 +129,7 @@ export function AdventureInfobox({
             {tags.length > 0 && (
               <ChipGroup label="Tags" accent={accent}>
                 {tags.map((t) => (
-                  <KeywordChip key={t} label={t} />
+                  <TagChip key={t} tag={t} />
                 ))}
               </ChipGroup>
             )}

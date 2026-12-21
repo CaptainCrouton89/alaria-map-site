@@ -22,7 +22,6 @@ export function AdventureFeature({
     (adventure.atmosphere ?? "default") as AtmosphereType,
   );
   const accent = atmosRgba(visual, 1);
-  const chips = [...(adventure.themes ?? []), ...(adventure.tags ?? [])];
   const meta = [
     { label: "Length", value: LENGTH_LABEL[adventure.length] },
     ...(adventure.playtime
@@ -40,7 +39,7 @@ export function AdventureFeature({
     >
       <div className="flex flex-1 flex-col md:flex-row">
         <div
-          className="relative flex shrink-0 items-center justify-center border-b border-border p-8 md:w-[300px] md:border-b-0 md:border-r lg:w-[340px]"
+          className="relative flex shrink-0 items-center justify-center border-b border-border p-6 md:w-[220px] md:border-b-0 md:border-r lg:w-[240px]"
           style={{
             background: `radial-gradient(circle at 50% 50%, ${atmosRgba(visual, 0.2)}, rgba(15,13,10,0.55) 75%)`,
           }}
@@ -48,18 +47,12 @@ export function AdventureFeature({
           <AdventureSigil
             title={adventure.title}
             accent={accent}
-            className="h-auto w-[180px] md:w-full md:max-w-[240px]"
+            className="h-auto w-[120px] md:w-full md:max-w-[170px]"
           />
         </div>
 
         <div className="flex min-w-0 flex-1 flex-col gap-5 p-6 md:p-8">
           <div>
-            <div
-              className="mb-2 text-xs uppercase tracking-[0.18em] font-display"
-              style={{ color: accent }}
-            >
-              Featured adventure
-            </div>
             <h2 className="font-display text-3xl font-semibold leading-tight text-ink transition-colors group-hover:text-gold sm:text-4xl">
               {adventure.title}
             </h2>
@@ -79,19 +72,6 @@ export function AdventureFeature({
               </div>
             ))}
           </dl>
-
-          {chips.length > 0 && (
-            <div className="flex flex-wrap gap-1.5">
-              {chips.slice(0, 8).map((c) => (
-                <span
-                  key={c}
-                  className="rounded-sm border border-border bg-parchment px-2 py-0.5 text-[13px] text-ink-muted"
-                >
-                  {c}
-                </span>
-              ))}
-            </div>
-          )}
 
           <span
             className="mt-auto inline-flex items-center gap-2 text-sm uppercase tracking-[0.14em] font-display"
