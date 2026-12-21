@@ -15,6 +15,7 @@ import matter from 'gray-matter';
 import type { Location, LocationType } from '../../types/location.ts';
 import type { CodexEntry, EntryWeight, AtmosphereType, EntityRef, InEdge, OutEdge, SearchEntry, MonsterRole, StatblockRef, Statblock, ResolvedStatblock } from '../../types/codex.ts';
 import { MONSTER_ROLES } from '../../types/codex.ts';
+import { PLACEHOLDER_RE, isStubBody } from '../entry-stub.ts';
 import { MENTION_SCAN_SKIP_NAMES } from './mention-scan-skipnames.ts';
 import { validateStatblocks, xpForCR, proficiencyBonusForCR, normalizeCR, wrapStatblockYaml } from './statblock-validate.ts';
 
@@ -559,7 +560,6 @@ export function compileCodex(input: CodexCompileInput, log: CodexCompileLog = co
 
   /** Sidebar blurb: the authored blurb verbatim, else the body's first real sentence + an ellipsis.
    *  Skips headings and placeholder paragraphs (TODO/WIP/stub) so we never surface scaffolding. */
-  const PLACEHOLDER_RE = /^(todo|tbd|wip|stub|n\/?a|xxx|placeholder|\.\.\.)\b/i;
   function deriveBlurb(e: Entity): string {
     if (e.blurb.trim()) return e.blurb.trim();
     for (const raw of e.body.split('\n')) {
@@ -787,6 +787,7 @@ export function compileCodex(input: CodexCompileInput, log: CodexCompileLog = co
         ...(ce.banner ? { banner: ce.banner } : {}),
         weight: ce.weight!,
         tags: ce.tags,
+        ...(isStubBody(ce.content) ? { stub: true } : {}),
         ...(ce.entityCategory ? { entityCategory: ce.entityCategory } : {}),
         ...(byId.get(ce.id)!.aliases.length ? { aliases: byId.get(ce.id)!.aliases } : {}),
         ...(derivedNames.length ? { derivedInhabitantNames: derivedNames } : {}),

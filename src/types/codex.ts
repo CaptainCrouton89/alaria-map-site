@@ -182,6 +182,8 @@ export interface SearchEntry {
   banner?: string;
   weight: EntryWeight;
   tags: string[];
+  /** Unfinished entry (placeholder body, see lib/entry-stub.ts) — cards and results mark it. */
+  stub?: boolean;
   entityCategory?: string;
   aliases?: string[];
   derivedInhabitantNames?: string[]; // resolved race names for search (from derivedInhabitants)
