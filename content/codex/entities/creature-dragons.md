@@ -39,25 +39,21 @@ The rarer kinds take their name from a force rather than a hue. A time dragon br
 <!-- mechanics -->
 
 ### Statblock
-960, 800, 640, 480, 320, 160 d20s across board. Size L6 (Push extra 30 (60x5) feet further)
 
-+14 defense
+960, 800, 640, 480, 320, 160 d20s across board.
 
-600 foot flight speed, 400 foot move
+- **Size:** L6 (Push extra 30 (60x5) feet further)
+- **Defense:** +14
+- **Movement:** 600 foot flight speed, 400 foot move
 
-Attacks. Each bodypart can enter engagement separately. 
+### Attacks
 
-Breath: 20d6. Telegraphs action. 1/heart die
+Each body part can enter engagement separately.
 
-Claws: Slashing, +23/+27
-
-Tail: Bludgeoning, +25/+29
-
-Bite: Piercing, +23/+27. Also, contested might/agility or 2 levels restrained. If you haven’t moved more than 40 feet by the end of turn, then dragon can make this attack. Next turn, CN 26/15/11 agility check or else swallowed. Immediately begin taking wounds.
-
-+14 defense
-
-Lair Action Ideas
+- **Breath:** 20d6. Telegraphs action. 1/heart die
+- **Claws:** Slashing, +23/+27
+- **Tail:** Bludgeoning, +25/+29
+- **Bite:** Piercing, +23/+27. Also, contested might/agility or 2 levels restrained. If you haven’t moved more than 40 feet by the end of turn, then dragon can make this attack. Next turn, CN 26/15/11 agility check or else swallowed. Immediately begin taking wounds.
 
 <!-- author-notes -->
 Full A1 prose rewrite (dragon-canon mini-wave, W-overview). Replaced the self-deleted History stub and the bare bullet type-list; mechanics statblock above is untouched.
