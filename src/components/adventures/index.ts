@@ -6,3 +6,7 @@ export { LeadList } from './LeadList';
 export { BangCard, parseBeatTag, type BeatTag } from './BangCard';
 export { ReadAloud } from './ReadAloud';
 export { GMCallout } from './GMCallout';
+export { AdventureHero } from './AdventureHero';
+export { AdventureSpecs } from './AdventureSpecs';
+export { AdventureSigil } from './AdventureSigil';
+export { AdventureFeature } from './AdventureFeature';
