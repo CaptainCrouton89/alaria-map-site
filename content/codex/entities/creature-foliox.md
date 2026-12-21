@@ -31,10 +31,6 @@ To a poor corridor a foliox herd is not livestock, it is wealth — sometimes th
 
 *Buy the mops.* A failing corridor will sell its herd to clear a debt, and a rival corridor wants them. Driving a phalanx-forming, near-blind herd through galleries that hold pryscribe and gallowstride is the job — and the seller has not mentioned that the herd is the only thing keeping its own bloom in check.
 
-<!-- mechanics -->
-
-See `content/codex/stats/foliox-dnd5e.yaml`.
-
 <!-- author-notes -->
 GM answers / build log:
 
