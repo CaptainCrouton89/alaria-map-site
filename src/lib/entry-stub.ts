@@ -45,3 +45,24 @@ export function pickWanderEntry<T extends { stub?: boolean }>(index: T[]): T | u
   const pool = finished.length ? finished : index;
   return pool[Math.floor(Math.random() * pool.length)];
 }
+
+/**
+ * The body without sections whose whole text is placeholder lines (a heading followed only by TODO).
+ * A section runs from its heading to the next heading of any level; one with no text at all is kept,
+ * since it may only introduce subsections.
+ */
+export function withoutPlaceholderSections(body: string): string {
+  const all = body.split('\n');
+  const out: string[] = [];
+  let i = 0;
+  while (i < all.length) {
+    if (!/^#{1,6}\s/.test(all[i])) { out.push(all[i++]); continue; }
+    let j = i + 1;
+    while (j < all.length && !/^#{1,6}\s/.test(all[j])) j++;
+    const text = all.slice(i + 1, j).map((l) => l.trim()).filter(Boolean);
+    const placeholderOnly = text.length > 0 && text.every((l) => PLACEHOLDER_RE.test(l));
+    if (!placeholderOnly) out.push(...all.slice(i, j));
+    i = j;
+  }
+  return out.join('\n').replace(/\n{3,}/g, '\n\n');
+}

@@ -1,6 +1,7 @@
 import type { CodexEntry, EntryWeight } from '@/types/codex';
 import { MarkdownContent } from './MarkdownContent';
 import { EntryToc } from './EntryToc';
+import { withoutPlaceholderSections } from '@/lib/entry-stub';
 import { EntryIndex, ENTRY_INDEX_ID } from './EntryIndex';
 
 interface CodexBodyProps {
@@ -18,17 +19,18 @@ interface CodexBodyProps {
  * by MarkdownContent), so the column carries no hardcoded image of its own.
  */
 export function CodexBody({ entry, weight, indexEntries = [], accent }: CodexBodyProps) {
+  const content = withoutPlaceholderSections(entry.content);
   const dropcap = weight === 'legendary' || weight === 'major';
 
   return (
     <div>
       <EntryToc
-        content={entry.content}
+        content={content}
         accent={accent}
         extra={indexEntries.length ? [{ id: ENTRY_INDEX_ID, text: 'Index of creatures, peoples and places', level: 2, line: 0 }] : []}
       />
       <div className={`codex-prose codex-entry-body${dropcap ? ' codex-prose--dropcap' : ''}`}>
-        <MarkdownContent content={entry.content} />
+        <MarkdownContent content={content} />
 
         {entry.mechanics && (
           <details className="codex-mechanics">

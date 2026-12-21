@@ -304,7 +304,10 @@ function RealmCard({ overview, wide }: { overview: SearchEntry; wide: boolean })
 const CORNERSTONE_CSS = `
 .cornerstone-strip { display: flex; gap: 0.875rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 0.2rem 0.1rem 0.5rem; scroll-padding-inline: 0.1rem; }
 .cornerstone-strip::-webkit-scrollbar { display: none; }
-.cornerstone-strip > * { flex: 0 0 18rem; max-width: 80%; scroll-snap-align: start; }
+.cornerstone-strip > * { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+@media (min-width: 640px) { .cornerstone-strip > * { flex-basis: calc((100% - 0.875rem) / 2); } }
+@media (min-width: 1024px) { .cornerstone-strip > * { flex-basis: calc((100% - 1.75rem) / 3); } }
+@media (min-width: 1400px) { .cornerstone-strip > * { flex-basis: calc((100% - 2.625rem) / 4); } }
 `;
 
 function StripButton({ dir, disabled, onClick }: { dir: 'prev' | 'next'; disabled: boolean; onClick: () => void }) {
@@ -343,7 +346,7 @@ function CornerstoneCarousel({ entries }: { entries: SearchEntry[] }) {
     if (!el) return;
     const card = el.firstElementChild as HTMLElement | null;
     const step = (card?.offsetWidth ?? 288) + 14;
-    const perPage = Math.max(1, Math.floor(el.clientWidth / step));
+    const perPage = Math.max(1, Math.round((el.clientWidth + 14) / step));
     const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     el.scrollBy({ left: dir * perPage * step, behavior: smooth ? 'smooth' : 'auto' });
   };

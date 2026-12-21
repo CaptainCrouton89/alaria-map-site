@@ -49,6 +49,15 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
   const [prevQuery, setPrevQuery] = useState('');
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  // A native modal dialog keeps Tab inside it and returns focus to the opener when it closes.
+  useEffect(() => {
+    const d = dialogRef.current;
+    if (!d) return;
+    if (open && !d.open) d.showModal();
+    else if (!open && d.open) d.close();
+  }, [open]);
 
   // Load the index the first time the palette opens; focus the field every open.
   useEffect(() => {
@@ -101,8 +110,6 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
     return () => window.removeEventListener('keydown', onEsc, true);
   }, [open, onClose]);
 
-  if (!open) return null;
-
   const close = () => {
     setQuery('');
     setActiveIndex(0);
@@ -138,19 +145,19 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
   };
 
   return (
-    <div
-      className="fixed inset-0 z-[2000] flex items-start justify-center pt-[8vh] px-4"
+    <dialog
+      ref={dialogRef}
+      aria-label="Search the Codex"
+      onCancel={(e) => e.preventDefault()}
+      className="fixed inset-0 m-0 h-full max-h-none w-full max-w-none items-start justify-center bg-transparent p-0 pt-[8vh] px-4 text-inherit open:flex backdrop:bg-transparent"
       onMouseDown={close}
-      role="presentation"
     >
+      {open && (<>
       {/* Backdrop */}
       <div className="absolute inset-0" style={{ background: 'rgba(15,13,10,0.55)', backdropFilter: 'blur(3px)' }} />
 
       {/* Palette */}
       <div
-        role="dialog"
-        aria-modal="true"
-        aria-label="Search the Codex"
         className="relative w-[760px] max-w-[calc(100vw-2rem)] rounded-lg overflow-hidden flex flex-col"
         style={{
           background: 'var(--parchment-light)',
@@ -239,7 +246,8 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
           </button>
         </div>
       </div>
-    </div>
+      </>)}
+    </dialog>
   );
 }
 

@@ -116,10 +116,10 @@ export function EntityHero({ entry, weight, visual, glanceFacts, root = { href: 
         )}
 
         {/* Breadcrumb — top-left overlay */}
-        <div className="absolute top-0 left-0 right-0 z-10 max-w-6xl mx-auto px-6 pt-5">
+        <div className="absolute top-0 left-0 right-0 z-10 max-w-6xl mx-auto px-6 pt-14 sm:pt-5">
           <nav
             aria-label="Breadcrumb"
-            className="hidden sm:flex items-center gap-1 text-xs uppercase tracking-[0.12em] text-ink-muted"
+            className="flex flex-wrap items-center gap-1 text-xs uppercase tracking-[0.12em] text-ink-muted"
             style={{ textShadow: '0 1px 6px rgba(0,0,0,0.9)' }}
           >
             <Link href={root.href} className="hover:text-gold transition-colors">{root.label}</Link>

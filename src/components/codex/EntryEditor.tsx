@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Pencil, X } from 'lucide-react';
 import { useAuth } from '@/hooks/useAuth';
 import { FieldGuide, Preview, Problems, validate } from './entry-editor/EditorPanes';
@@ -16,6 +16,16 @@ const FIELD = 'resize-none bg-transparent font-mono text-[14px] leading-[1.7] tr
 export function EntryEditor({ entryId }: { entryId: string }) {
   const { canEdit } = useAuth();
   const [open, setOpen] = useState(false);
+  const openerRef = useRef<HTMLButtonElement>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  // A native modal dialog moves focus in and keeps Tab inside; closing hands it back to the opener.
+  useEffect(() => {
+    if (!open) return;
+    const opener = openerRef.current;
+    dialogRef.current?.showModal();
+    return () => opener?.focus();
+  }, [open]);
   const [text, setText] = useState('');
   const [original, setOriginal] = useState('');
   const [sha, setSha] = useState<string | undefined>();
@@ -87,6 +97,7 @@ export function EntryEditor({ entryId }: { entryId: string }) {
   return (
     <>
       <button
+        ref={openerRef}
         type="button"
         onClick={() => {
           setStatus({ kind: 'loading' });
@@ -98,7 +109,7 @@ export function EntryEditor({ entryId }: { entryId: string }) {
       </button>
 
       {open && (
-        <div role="dialog" aria-modal="true" aria-label="Edit codex entry" className="fixed inset-0 z-[1000] flex flex-col bg-[var(--parchment)]">
+        <dialog ref={dialogRef} aria-label="Edit codex entry" onCancel={(e) => { e.preventDefault(); close(); }} className="fixed inset-0 m-0 h-full max-h-none w-full max-w-none flex-col border-0 bg-[var(--parchment)] p-0 text-inherit open:flex">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-[var(--border)] px-4 py-3 pr-4">
             <h2 className="text-sm uppercase tracking-[0.12em] text-ink-muted">Editing entry</h2>
             <div role="group" aria-label="Source layout" className="flex overflow-hidden rounded border border-[var(--border)] text-xs">
@@ -189,7 +200,7 @@ export function EntryEditor({ entryId }: { entryId: string }) {
               </div>
             </div>
           )}
-        </div>
+        </dialog>
       )}
     </>
   );
