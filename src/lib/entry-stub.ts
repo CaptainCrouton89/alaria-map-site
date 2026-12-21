@@ -66,3 +66,24 @@ export function withoutPlaceholderSections(body: string): string {
   }
   return out.join('\n').replace(/\n{3,}/g, '\n\n');
 }
+
+/** An entry with fewer real words than this (headings, links' URLs and placeholder lines excluded) is too thin to index. */
+export const THIN_MAX_WORDS = 30;
+
+/**
+ * A thin entry is a name and a line: under THIN_MAX_WORDS words of prose and nothing linked to it
+ * (no children, no authored relations in either direction). Search engines get noindex for these
+ * and the sitemap omits them; the rule is recomputed on every build, so writing the entry up lifts it.
+ */
+export function isThinEntry(entry: { content: string; contains?: unknown[]; incoming?: unknown[]; relations?: unknown[] }): boolean {
+  if (entry.contains?.length || entry.incoming?.length || entry.relations?.length) return false;
+  const words = entry.content
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .split('\n')
+    .map((l) => l.trim())
+    .filter((l) => l && !l.startsWith('#') && !PLACEHOLDER_RE.test(l))
+    .join(' ')
+    .split(/\s+/)
+    .filter(Boolean).length;
+  return words < THIN_MAX_WORDS;
+}
