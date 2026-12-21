@@ -48,56 +48,85 @@ export function AdminsManager() {
     }
   }
 
-  if (status === 'loading') return <p>Loading…</p>;
-  if (status === 'denied') return <p>Only admins can see this page. Sign in with an admin Google account.</p>;
+  const card = 'rounded-lg border border-border bg-parchment-light/60 p-5';
+  const row = 'flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3';
+
+  if (status === 'loading')
+    return (
+      <p role="status" className={`${card} text-sm text-ink-muted`}>
+        Loading the list of admins…
+      </p>
+    );
+  if (status === 'denied')
+    return (
+      <div role="alert" className={card}>
+        <h2 className="font-display text-lg">Admins only</h2>
+        <p className="mt-1 text-sm text-ink-muted">
+          Only admins can see this page. Sign in with an admin Google account, then come back.
+        </p>
+      </div>
+    );
   const l = lists!;
+  const heading = 'font-display text-lg tracking-wide';
+  const meta = 'text-xs text-ink-muted';
 
   return (
-    <div className="space-y-8">
-      <form
-        className="flex gap-2"
-        onSubmit={(e) => {
-          e.preventDefault();
-          if (email.trim()) send('POST', { email: email.trim() });
-        }}
-      >
-        <label htmlFor="invite-email" className="sr-only">
-          Email address to invite
-        </label>
-        <input
-          id="invite-email"
-          type="email"
-          required
-          placeholder="name@example.com"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          className="flex-1 rounded border border-current/30 bg-transparent px-3 py-2"
-        />
-        <Button type="submit" disabled={busy}>
-          {busy ? 'Sending…' : 'Send invite'}
-        </Button>
-      </form>
-      {error && (
-        <p role="alert" className="text-red-700">
-          {error}
-        </p>
-      )}
-      {notice && (
-        <p role="status" className="break-all">
-          {notice}
-        </p>
-      )}
+    <div className="space-y-6">
+      <section className={card} aria-labelledby="invite-heading">
+        <h2 id="invite-heading" className={heading}>
+          Invite an admin
+        </h2>
+        <form
+          className="mt-3"
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (email.trim()) send('POST', { email: email.trim() });
+          }}
+        >
+          <label htmlFor="invite-email" className="mb-1.5 block text-sm font-medium">
+            Email address
+          </label>
+          <div className="flex flex-wrap gap-2">
+            <input
+              id="invite-email"
+              type="email"
+              required
+              autoComplete="off"
+              placeholder="name@example.com"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              className="h-9 min-w-0 flex-1 basis-56 rounded-lg border border-border bg-parchment-dark/60 px-3 text-sm text-ink placeholder:text-ink-muted/60 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/30"
+            />
+            <Button type="submit" disabled={busy}>
+              {busy ? 'Sending…' : 'Send invite'}
+            </Button>
+          </div>
+        </form>
+        {error && (
+          <p role="alert" className="mt-3 text-sm text-red-400">
+            {error}
+          </p>
+        )}
+        {notice && (
+          <p role="status" className="mt-3 break-all text-sm text-gold">
+            {notice}
+          </p>
+        )}
+      </section>
 
-      <section>
-        <h2 className="mb-2 text-lg">Pending invites</h2>
+      <section className={card} aria-labelledby="pending-heading">
+        <h2 id="pending-heading" className={heading}>
+          Pending invites <span className={meta}>({l.invites.length})</span>
+        </h2>
         {l.invites.length === 0 ? (
-          <p className="opacity-70">No pending invites.</p>
+          <p className="mt-2 text-sm text-ink-muted">No invites waiting. Anyone you invite appears here until they sign in.</p>
         ) : (
-          <ul className="space-y-2">
+          <ul className="mt-1 divide-y divide-border">
             {l.invites.map((i) => (
-              <li key={i.id} className="flex items-center justify-between gap-4">
-                <span>
-                  {i.email} <span className="text-sm opacity-70">· sent {day(i.sentAt)}</span>
+              <li key={i.id} className={row}>
+                <span className="min-w-0 break-all">
+                  {i.email}
+                  <span className={`${meta} block`}>Sent {day(i.sentAt)}</span>
                 </span>
                 <Button variant="outline" size="sm" disabled={busy} onClick={() => send('DELETE', { inviteId: i.id })}>
                   Revoke
@@ -108,19 +137,22 @@ export function AdminsManager() {
         )}
       </section>
 
-      <section>
-        <h2 className="mb-2 text-lg">Admins</h2>
-        <ul className="space-y-2">
+      <section className={card} aria-labelledby="admins-heading">
+        <h2 id="admins-heading" className={heading}>
+          Who has access <span className={meta}>({l.owners.length + l.admins.length})</span>
+        </h2>
+        <ul className="mt-1 divide-y divide-border">
           {l.owners.map((e) => (
-            <li key={e}>
-              {e} <span className="text-sm opacity-70">· owner</span>
+            <li key={e} className={row}>
+              <span className="min-w-0 break-all">{e}</span>
+              <span className="rounded-full border border-gold-muted px-2 py-0.5 text-xs text-gold">Owner</span>
             </li>
           ))}
           {l.admins.map((a) => (
-            <li key={a.email} className="flex items-center justify-between gap-4">
-              <span>
+            <li key={a.email} className={row}>
+              <span className="min-w-0 break-all">
                 {a.email}
-                {a.acceptedAt && <span className="text-sm opacity-70"> · joined {day(a.acceptedAt)}</span>}
+                {a.acceptedAt && <span className={`${meta} block`}>Joined {day(a.acceptedAt)}</span>}
               </span>
               <Button variant="outline" size="sm" disabled={busy} onClick={() => send('DELETE', { email: a.email })}>
                 Remove
@@ -128,6 +160,7 @@ export function AdminsManager() {
             </li>
           ))}
         </ul>
+        {l.admins.length === 0 && <p className="border-t border-border pt-3 text-sm text-ink-muted">No admins besides the owners yet.</p>}
       </section>
     </div>
   );
