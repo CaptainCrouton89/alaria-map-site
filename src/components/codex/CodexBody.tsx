@@ -31,11 +31,18 @@ export function CodexBody({ entry, weight, indexEntries = [], accent }: CodexBod
         <MarkdownContent content={entry.content} />
 
         {entry.mechanics && (
-          <details className="codex-mechanics mt-8 border-t border-border pt-4">
-            <summary className="cursor-pointer select-none text-sm font-medium uppercase tracking-wide text-ink-muted hover:text-gold transition-colors">
-              Game mechanics
+          <details className="codex-mechanics">
+            <summary className="codex-mechanics__summary">
+              <span className="codex-mechanics__title">Game mechanics</span>
+              <span className="codex-mechanics__hint" aria-hidden="true">
+                <span className="codex-mechanics__hint-closed">Show rules</span>
+                <span className="codex-mechanics__hint-open">Hide rules</span>
+              </span>
+              <svg className="codex-mechanics__chevron" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+                <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </summary>
-            <div className="mt-4">
+            <div className="codex-mechanics__body">
               <MarkdownContent content={entry.mechanics} />
             </div>
           </details>
