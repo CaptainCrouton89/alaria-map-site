@@ -30,23 +30,6 @@ export interface Location {
   meta?: { label: string; value: string }[]; // extensible facts from frontmatter (population, ruler…)
 }
 
-// Authored relationship edges between pins, emitted to public/codex-edges.json.
-export type EdgeKind = 'within' | 'capitalOf' | 'separatedBy';
-
-export interface MapEdge {
-  source: string; // entity id
-  target: string; // entity id
-  kind: EdgeKind;
-  note?: string;
-}
-
-// Per-kind line styling + label for the relationship overlay.
-export const EDGE_KINDS: Record<EdgeKind, { label: string; color: string; defaultOn: boolean }> = {
-  capitalOf: { label: 'Capital of', color: '#c9a227', defaultOn: true },
-  separatedBy: { label: 'Separated by', color: '#14b8a6', defaultOn: true },
-  within: { label: 'Within (containment)', color: '#5a8fd6', defaultOn: false },
-};
-
 export interface MapConfig {
   imageWidth: number;
   imageHeight: number;
