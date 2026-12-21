@@ -39,7 +39,7 @@ export function AdventureFeature({
     >
       <div className="flex flex-1 flex-col md:flex-row">
         <div
-          className="relative flex shrink-0 items-center justify-center border-b border-border p-3 md:p-6 md:w-[220px] md:border-b-0 md:border-r lg:w-[240px]"
+          className="relative hidden shrink-0 items-center justify-center border-b border-border md:flex md:p-6 md:w-[220px] md:border-b-0 md:border-r lg:w-[240px]"
           style={{
             background: `radial-gradient(circle at 50% 50%, ${atmosRgba(visual, 0.2)}, rgba(15,13,10,0.55) 75%)`,
           }}
@@ -47,11 +47,11 @@ export function AdventureFeature({
           <AdventureSigil
             title={adventure.title}
             accent={accent}
-            className="h-auto w-[72px] md:w-full md:max-w-[170px]"
+            className="h-auto w-full max-w-[170px]"
           />
         </div>
 
-        <div className="flex min-w-0 flex-1 flex-col gap-5 p-6 md:p-8">
+        <div className="flex min-w-0 flex-1 flex-col gap-3 p-5 md:gap-5 md:p-8">
           <div>
             <h2 className="font-display text-3xl font-semibold leading-tight text-ink transition-colors group-hover:text-gold sm:text-4xl">
               {adventure.title}
@@ -74,8 +74,7 @@ export function AdventureFeature({
           </dl>
 
           <span
-            className="mt-auto inline-flex items-center gap-2 text-sm uppercase tracking-[0.14em] font-display"
-            style={{ color: accent }}
+            className="mt-auto inline-flex items-center gap-2 text-sm uppercase tracking-[0.14em] text-gold font-display"
           >
             Open adventure
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

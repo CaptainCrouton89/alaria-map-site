@@ -31,12 +31,12 @@ export default function AdventuresPage() {
       {/* Floating search + Map/Codex/Adventures cluster, shared across codex surfaces */}
       <CodexChrome active="adventures" />
 
-      <div className="mx-auto max-w-6xl px-4 pt-28 pb-12 sm:px-6 md:pt-20 sm:pb-14">
+      <div className="mx-auto max-w-6xl px-4 pt-16 pb-12 sm:px-6 sm:pt-28 md:pt-20 sm:pb-14">
         {/* Title block — mirrors the codex tag page's header */}
-        <div className="mb-6 text-center">
+        <div className="mb-4 text-center sm:mb-6">
           <h1 className="mb-2 font-display text-3xl font-semibold text-ink sm:text-4xl">Adventures of Alaria</h1>
           <p className="text-base text-ink-muted">
-            Runnable, rules-agnostic scenarios — each set among the people and places of the codex.
+            Runnable, rules-agnostic scenarios<span className="hidden sm:inline"> — each set among the people and places of the codex</span>.
           </p>
         </div>
 
