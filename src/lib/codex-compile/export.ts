@@ -45,6 +45,7 @@ export async function exportUnexported(cfg: D1Config, gh: GitHubTarget): Promise
         headers: {
           Authorization: `Bearer ${gh.token}`,
           Accept: 'application/vnd.github+json',
+          'User-Agent': 'alaria-codex',
           'X-GitHub-Api-Version': '2022-11-28',
         },
         body: JSON.stringify({

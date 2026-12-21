@@ -5,7 +5,7 @@ import { getAllAdventures } from '@/lib/adventures-data';
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://world.alariawiki.online';
 const PRIORITY: Record<string, number> = { legendary: 0.9, major: 0.8, standard: 0.6, minor: 0.4, footnote: 0.3 };
 
-export const revalidate = 3600;
+export const dynamic = 'force-dynamic';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const rows = await getIndexRows();

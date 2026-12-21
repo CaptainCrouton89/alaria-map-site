@@ -71,3 +71,7 @@ tmp-*.json
 # Python bytecode (codex audit scripts)
 __pycache__/
 *.pyc
+
+# OpenNext build output for Cloudflare Workers
+.open-next/
+.dev.vars

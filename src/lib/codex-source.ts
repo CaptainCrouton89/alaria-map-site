@@ -4,15 +4,13 @@ import { execFile } from 'child_process';
 import { promisify } from 'util';
 import matter from 'gray-matter';
 import { after } from 'next/server';
-import { revalidateTag } from 'next/cache';
-import { d1ConfigFromEnv } from '@/lib/codex-compile/d1';
+import { codexDb } from '@/lib/codex-db';
 import { readEntitySource, saveEntity, StaleSaveError } from '@/lib/codex-compile/store';
 import { exportUnexported, gitHubTargetFromEnv } from '@/lib/codex-compile/export';
-import { entryCacheTag, outputCacheTag } from '@/lib/codex-data';
 
 // Reads and writes a codex entity's source (frontmatter + markdown).
 // - With the database configured: the row in the database is the source. A save writes it,
-//   recompiles, drops the cached pages it changed, and after responding commits the markdown
+//   recompiles, and after responding commits the markdown
 //   file to the repo so the files stay an up-to-date export.
 // - Without it (local development): write the file in the checkout and re-run the codex build.
 
@@ -31,7 +29,7 @@ export interface SourceFile {
 }
 
 export async function readSource(file: string): Promise<SourceFile | null> {
-  const db = d1ConfigFromEnv();
+  const db = codexDb();
   if (db) return readEntitySource(db, { file });
   const full = path.join(ENTITIES_DIR, file);
   if (!fs.existsSync(full)) return null;
@@ -49,18 +47,15 @@ export async function writeSource(
   const parsed = matter(text);
   if (parsed.data?.id == null) throw new Error('Frontmatter must keep its `id` field');
 
-  const db = d1ConfigFromEnv();
+  const db = codexDb();
   if (db) {
     const quiet = { info: () => {}, warn: () => {}, error: () => {} };
-    let change;
     try {
-      change = await saveEntity(db, { file, text, expectedSha: opts.sha, author: opts.author.email, log: quiet });
+      await saveEntity(db, { file, text, expectedSha: opts.sha, author: opts.author.email, log: quiet });
     } catch (e) {
       if (e instanceof StaleSaveError) throw new StaleEditError(e.message);
       throw e;
     }
-    for (const id of change.ids) revalidateTag(entryCacheTag(id), { expire: 0 });
-    for (const name of change.outputs) revalidateTag(outputCacheTag(name), { expire: 0 });
 
     const gh = gitHubTargetFromEnv();
     if (gh) {
