@@ -12,6 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     { url: `${BASE}/`, priority: 1 },
     { url: `${BASE}/codex`, priority: 1 },
+    { url: `${BASE}/world-map`, priority: 0.9, images: [`${BASE}/alaria-world-map.webp`] },
     { url: `${BASE}/adventures`, priority: 0.8 },
     ...getAllAdventures().map((a) => ({ url: `${BASE}/adventures/${a.slug}`, priority: 0.7 })),
     ...rows.map((r) => ({ url: `${BASE}/codex/${r.id}`, priority: PRIORITY[r.weight ?? 'standard'] ?? 0.5 })),
