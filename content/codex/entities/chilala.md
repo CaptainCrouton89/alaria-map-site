@@ -3,6 +3,7 @@ id: "1895"
 name: "Chilala"
 entityType: region
 blurb: "The largest state in the Dalizi Confederation—by population, by territory, by economic output, and by ambition."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1895/banner.webp
 coordinates: [352, 506]
 zoomLevel: 4
 tags: ["state", "elector", "lakeshore circle"]

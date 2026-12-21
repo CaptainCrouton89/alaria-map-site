@@ -14,17 +14,11 @@ import { Statblock } from '@/components/codex/Statblock';
 import { EntryEditor } from '@/components/codex/EntryEditor';
 import { StubEntry } from '@/components/codex/StubEntry';
 import { isStubEntry, isThinEntry } from '@/lib/entry-stub';
+import { META_TYPE_LABELS } from './type-labels';
 
 interface PageProps {
   params: Promise<{ entryId: string }>;
 }
-
-const META_TYPE_LABELS: Record<string, string> = {
-  region: 'Region', wilderness: 'Wilderness', water: 'Body of Water', city: 'City', town: 'Town',
-  village: 'Village', fortress: 'Fortress', ruins: 'Ruin', poi: 'Landmark', nation: 'Nation',
-  faction: 'Organization', deity: 'Deity', plane: 'Plane', event: 'Event', era: 'Era', person: 'Person',
-  artifact: 'Artifact', race: 'People', creature: 'Creature', template: 'Template',
-};
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { entryId } = await params;
@@ -34,14 +28,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = `${entry.name} (${typeLabel})`;
   const description = entryDescription(entry, typeLabel);
   const url = `/codex/${entry.id}`;
-  const images = { images: [entry.banner ?? '/opengraph-image.jpg'] };
   return {
     title,
     description,
     alternates: { canonical: url },
     ...(isThinEntry(entry) ? { robots: { index: false, follow: true } } : {}),
-    openGraph: { type: 'article', title, description, url, ...images },
-    twitter: { card: 'summary_large_image', title, description, ...images },
+    openGraph: { type: 'article', title, description, url },
+    twitter: { card: 'summary_large_image', title, description },
   };
 }
 
