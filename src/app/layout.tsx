@@ -21,7 +21,13 @@ const ebGaramond = EB_Garamond({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3001";
+// Resolved at build time. Set NEXT_PUBLIC_SITE_URL in production so Open Graph /
+// canonical URLs are absolute; falls back to the Vercel host, then localhost.
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3001");
 
 const SITE_NAME = "The Codex of Alaria";
 const SITE_DESCRIPTION =
