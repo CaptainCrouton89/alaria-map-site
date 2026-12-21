@@ -4,8 +4,7 @@ import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { useState, useEffect, useCallback, useRef, type ReactNode } from 'react';
 import { BookOpen, ArrowRight, X } from 'lucide-react';
-import type { Location, MapConfig, MapEdge, EdgeKind } from '@/types/location';
-import { EDGE_KINDS } from '@/types/location';
+import type { Location, MapConfig } from '@/types/location';
 import { TILES_BASE_URL, fetchTileConfig } from '@/lib/tiles';
 import { determineAtmosphere, getAtmosphereVisual, atmosRgba } from '@/lib/atmosphere';
 import { Button } from '@/components/ui/button';
@@ -79,10 +78,6 @@ export default function Home() {
   // A location maps to its codex entry by shared id (location.id === codex entry id),
   // so this set tells us whether to surface the "full codex entry" link.
   const [codexIds, setCodexIds] = useState<Set<string> | null>(null);
-  const [edges, setEdges] = useState<MapEdge[]>([]);
-  const [visibleEdgeKinds, setVisibleEdgeKinds] = useState<Set<EdgeKind>>(
-    () => new Set((Object.keys(EDGE_KINDS) as EdgeKind[]).filter((k) => EDGE_KINDS[k].defaultOn)),
-  );
   const { canEdit: isAdmin } = useAuth();
 
   useEffect(() => {
@@ -114,27 +109,6 @@ export default function Home() {
       .then((data: { id: string }[]) => setCodexIds(new Set(data.map((e) => e.id))))
       .catch(console.error);
   }, [selectedLocation, codexIds]);
-
-  // Relationship edges are an admin-only overlay — only fetch them once logged in.
-  useEffect(() => {
-    if (!isAdmin || edges.length > 0) return;
-    fetch('/codex-edges.json')
-      .then((res) => {
-        if (!res.ok) throw new Error(`Failed to fetch edges: ${res.status}`);
-        return res.json();
-      })
-      .then((data: MapEdge[]) => setEdges(data))
-      .catch(console.error);
-  }, [isAdmin, edges.length]);
-
-  const toggleEdgeKind = useCallback((kind: EdgeKind) => {
-    setVisibleEdgeKinds((prev) => {
-      const next = new Set(prev);
-      if (next.has(kind)) next.delete(kind);
-      else next.add(kind);
-      return next;
-    });
-  }, []);
 
   const handleMapReady = useCallback(() => {
     setMapReady(true);
@@ -227,13 +201,11 @@ export default function Home() {
           inviteBlocked={searchOpen || overlayVisible}
           pinsVisible={pinsVisible}
           flyTo={flyTo}
-          edges={isAdmin ? edges : undefined}
-          visibleEdgeKinds={isAdmin ? visibleEdgeKinds : undefined}
         />
       )}
 
       {isAdmin && (
-        <AdminPanel edges={edges} visibleEdgeKinds={visibleEdgeKinds} toggleEdgeKind={toggleEdgeKind} />
+        <AdminPanel />
       )}
 
       {/* Place search (press "f") */}
