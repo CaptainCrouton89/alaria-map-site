@@ -14,7 +14,7 @@ const buttonVariants = cva(
           "bg-[var(--ink)] text-[var(--parchment)] hover:bg-[var(--ink)]/90 shadow-sm",
         // Gold accent button
         accent:
-          "bg-[var(--gold)] text-[var(--ink)] hover:bg-[var(--gold-muted)] shadow-sm",
+          "bg-[var(--gold)] text-[var(--parchment-dark)] hover:bg-[var(--gold-muted)] shadow-sm",
         // Destructive: muted red
         destructive:
           "bg-destructive text-[var(--parchment-light)] hover:bg-destructive/90 shadow-sm",

@@ -41,7 +41,7 @@ function MapLegend({ open, setOpen }: { open: boolean; setOpen: (open: boolean) 
       {open && (
         <div
           id="map-legend-list"
-          className="mb-2 w-52 max-h-[calc(100vh-11rem)] overflow-y-auto rounded-lg border border-border/60 bg-sidebar/95 backdrop-blur-sm p-3 shadow-[0_6px_22px_rgba(0,0,0,0.5)]"
+          className="mb-2 w-52 max-h-[calc(100dvh-11.5rem)] pointer-fine:max-h-[calc(100dvh-14rem)] overflow-y-auto rounded-lg border border-border/60 bg-sidebar/95 backdrop-blur-sm p-3 shadow-[0_6px_22px_rgba(0,0,0,0.5)]"
         >
           <h2 className="mb-2 font-display text-[11px] uppercase tracking-[0.14em] text-ink-muted">Marker key</h2>
           <ul className="space-y-1.5">
@@ -151,7 +151,17 @@ export function InteractiveMap({
 
     // The smallest zoom shows the whole world fitted to the viewport (fractional, so it
     // fills any window size); wheel/button zoom below it is clamped here.
-    const fitZoom = () => map.getBoundsZoom(world, false, FIT_PAD_TL.add(FIT_PAD_BR));
+    // getBoundsZoom rounds to whole zoom levels (zoomSnap) and clamps to the current minZoom;
+    // both are lifted while measuring, so the fit honours its padding.
+    const fitZoom = () => {
+      const { zoomSnap, minZoom } = map.options;
+      map.options.zoomSnap = 0;
+      map.options.minZoom = -Infinity;
+      const zoom = map.getBoundsZoom(world, false, FIT_PAD_TL.add(FIT_PAD_BR));
+      map.options.zoomSnap = zoomSnap;
+      map.options.minZoom = minZoom;
+      return zoom;
+    };
     const applyMinZoom = () => map.setMinZoom(Math.min(fitZoom(), config.minZoom));
     applyMinZoom();
     map.on('resize', applyMinZoom);
@@ -165,14 +175,23 @@ export function InteractiveMap({
         btn.innerHTML =
           '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg>';
         L.DomEvent.disableClickPropagation(btn);
-        L.DomEvent.on(btn, 'click', () => map.flyToBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR, duration: 0.8 }));
+        L.DomEvent.on(btn, 'click', () => {
+          // Leaflet rounds a fit to whole zoom levels (zoomSnap), which ignores the padding;
+          // lift the snap for this one flight.
+          const snap = map.options.zoomSnap;
+          map.options.zoomSnap = 0;
+          map.once('moveend', () => { map.options.zoomSnap = snap; });
+          map.flyToBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR, duration: 0.8 });
+        });
         return btn;
       },
     });
     new FitControl({ position: 'topleft' }).addTo(map);
 
     const tileLayer = L.tileLayer(`${tilesPath}/{z}/{x}/{y}.webp`, {
-      minZoom: config.minZoom,
+      // Fitting a small window zooms out below the lowest tile level; show those tiles scaled down.
+      minZoom: config.minZoom - 2,
+      minNativeZoom: config.minZoom,
       maxZoom: config.maxZoom,
       noWrap: true,
       tileSize: config.tileSize,

@@ -21,7 +21,7 @@ export async function POST(req: NextRequest) {
       line_items: [{ price: getPriceId(), quantity: 1 }],
       // The success page re-verifies this session server-side before revealing the file.
       success_url: `${origin}/download?session_id={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${origin}/?purchase=cancelled`,
+      cancel_url: `${origin}/buy`,
       // Checkout collects the email; Stripe emails the receipt when "successful payment"
       // emails are enabled in the dashboard (Settings → Customer emails).
     });
