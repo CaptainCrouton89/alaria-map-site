@@ -5,6 +5,8 @@ import { calculateEntryWeight } from '@/lib/entry-weight';
 import { EntitySeal } from './EntitySeal';
 import { EntityImage } from './EntityImage';
 import { typeLabel } from './EntityHero';
+import { StubBadge } from './StubEntry';
+import { isStubEntry } from '@/lib/entry-stub';
 
 // Only the two top tiers earn a second-line label; everything else just shows
 // its type, so the metadata row stays quiet for the long tail of entries.
@@ -60,6 +62,7 @@ export function EntityCard({ entry, className = '' }: EntityCardProps) {
               <span>{weightLabel}</span>
             </>
           )}
+          {isStubEntry(entry) && <StubBadge />}
         </div>
 
         {entry.blurb && (

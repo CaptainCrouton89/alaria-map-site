@@ -12,6 +12,8 @@ import { Infobox } from '@/components/codex/Infobox';
 import { RoleChip } from '@/components/codex/RoleChip';
 import { Statblock } from '@/components/codex/Statblock';
 import { EntryEditor } from '@/components/codex/EntryEditor';
+import { StubEntry } from '@/components/codex/StubEntry';
+import { isStubEntry } from '@/lib/entry-stub';
 
 interface PageProps {
   params: Promise<{ entryId: string }>;
@@ -178,7 +180,7 @@ export default async function EntryPage({ params }: PageProps) {
         <main className="min-w-0">
           <div className="mb-4 flex justify-end"><EntryEditor entryId={entry.id} /></div>
           {entry.role && <RoleChip role={entry.role} />}
-          <CodexBody entry={entry} weight={weight} accent={atmosRgba(visual, 1)} indexEntries={indexEntries} />
+          {isStubEntry(entry) ? <StubEntry entry={entry} /> : <CodexBody entry={entry} weight={weight} accent={atmosRgba(visual, 1)} indexEntries={indexEntries} />}
           <Statblock statblocks={entry.statblocks} />
         </main>
         <aside className="lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain">
