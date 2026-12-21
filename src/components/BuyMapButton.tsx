@@ -1,6 +1,4 @@
-'use client';
-
-import { useState } from 'react';
+import Link from 'next/link';
 import { Download } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import type { VariantProps } from 'class-variance-authority';
@@ -12,10 +10,8 @@ type BuyMapButtonProps = {
 } & Pick<VariantProps<typeof buttonVariants>, 'variant' | 'size'>;
 
 /**
- * Kicks off a Stripe Checkout for the full-resolution map PNG: POSTs to
- * /api/buy/checkout, then redirects the browser to Stripe's hosted page.
- * On success Stripe returns the buyer to /download?session_id=… which verifies
- * the payment and reveals the file.
+ * Leads to /buy, the product page that shows the price, format and delivery before
+ * the buyer continues to Stripe Checkout (see BuyCheckoutButton).
  */
 export function BuyMapButton({
   label = 'Buy map',
@@ -23,29 +19,12 @@ export function BuyMapButton({
   variant = 'accent',
   size = 'sm',
 }: BuyMapButtonProps) {
-  const [loading, setLoading] = useState(false);
-
-  const start = async () => {
-    if (loading) return;
-    setLoading(true);
-    try {
-      const res = await fetch('/api/buy/checkout', { method: 'POST' });
-      const data = (await res.json()) as { url?: string };
-      if (res.ok && data.url) {
-        window.location.href = data.url;
-        return; // leaving the page; keep the spinner
-      }
-      throw new Error('no url');
-    } catch {
-      setLoading(false);
-      alert('Could not start checkout. Please try again in a moment.');
-    }
-  };
-
   return (
-    <Button variant={variant} size={size} className={className} onClick={start} disabled={loading}>
-      <Download className="w-4 h-4" />
-      <span>{loading ? 'Starting…' : label}</span>
+    <Button asChild variant={variant} size={size} className={className}>
+      <Link href="/buy">
+        <Download className="w-4 h-4" />
+        <span>{label}</span>
+      </Link>
     </Button>
   );
 }
