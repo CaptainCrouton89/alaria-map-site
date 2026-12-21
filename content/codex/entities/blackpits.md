@@ -3,6 +3,7 @@ id: "36"
 name: "Blackpits"
 entityType: wilderness
 blurb: "A sprawling swamp in the north-central Dygon Beastlands, where dark water pools beneath a broken canopy and the dead do not always stay dead."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/36/banner.webp
 coordinates: [542, 296]
 zoomLevel: 4
 tags: ["swamp", "geography", "ve"]

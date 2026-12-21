@@ -3,6 +3,7 @@ id: "city-tollgate"
 name: "Tollgate"
 entityType: city
 blurb: "A fortified city-state occupying a strategic island at the mouth of Phyndarr Sound—the self-proclaimed 'Gatekeepers of the North.' Tollgate charges tolls on ships passing between…"
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/city-tollgate/banner.webp
 coordinates: [40, 220]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]

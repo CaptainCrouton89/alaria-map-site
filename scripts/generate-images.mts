@@ -205,6 +205,11 @@ async function toWebp(raw: Buffer, job: Job): Promise<Buffer> {
   return sharp(raw).resize(spec.w, spec.h, { fit: 'cover', position: 'attention' }).webp({ quality: 88 }).toBuffer();
 }
 
+/** 1200×630 JPEG of a banner — the background of the entry's link preview (src/app/codex/[entryId]/opengraph-image.tsx). */
+async function toSocialJpeg(banner: Buffer): Promise<Buffer> {
+  return sharp(banner).resize(1200, 630, { fit: 'cover', position: 'attention' }).jpeg({ quality: 82 }).toBuffer();
+}
+
 // ── R2 ──────────────────────────────────────────────────────────────────────
 function r2Exists(objectPath: string): boolean {
   try {
@@ -213,12 +218,12 @@ function r2Exists(objectPath: string): boolean {
     return true;
   } catch { return false; }
 }
-function uploadR2(buf: Buffer, objectPath: string): void {
-  const tmp = path.join(REPO, `.tmp-${objectPath.replace(/[^a-z0-9]/gi, '_')}.webp`);
+function uploadR2(buf: Buffer, objectPath: string, contentType = 'image/webp'): void {
+  const tmp = path.join(REPO, `.tmp-${objectPath.replace(/[^a-z0-9]/gi, '_')}`);
   fs.writeFileSync(tmp, buf);
   try {
     execFileSync('wrangler',
-      ['r2', 'object', 'put', `${BUCKET}/${objectPath}`, '--file', tmp, '--content-type', 'image/webp', '--remote'],
+      ['r2', 'object', 'put', `${BUCKET}/${objectPath}`, '--file', tmp, '--content-type', contentType, '--remote'],
       { stdio: ['ignore', 'ignore', 'inherit'] });
   } finally { fs.unlinkSync(tmp); }
 }
@@ -265,6 +270,8 @@ async function runJob(job: Job): Promise<void> {
       console.log(`  ✓ ${op} → ${path.relative(REPO, dest)} (${(webp.length / 1024).toFixed(0)} KB)`);
     } else {
       uploadR2(webp, op);
+      // Link previews are drawn from a JPEG copy: the social card renderer cannot decode WebP.
+      if (job.slot === 'banner') uploadR2(await toSocialJpeg(webp), `images/${job.id}/social.jpg`, 'image/jpeg');
       console.log(`  ✓ ${op} (${(webp.length / 1024).toFixed(0)} KB) → ${publicUrl(job)}`);
       urls.push(publicUrl(job));
     }

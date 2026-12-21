@@ -3,6 +3,7 @@ id: "3703"
 name: "Bonnetaz"
 entityType: city
 blurb: "Bonnetaz rises from the Salt Flats like a fever dream—towers of white salt-brick and bone, their surfaces carved with geometric patterns that catch the light."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3703/banner.webp
 coordinates: [198, 395]
 zoomLevel: 5
 tags: ["city", "state", "nation"]
