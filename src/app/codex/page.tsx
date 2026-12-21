@@ -164,6 +164,8 @@ function CardCaption({
 
 // Gradient that seats the caption against the cover so text always reads.
 const COVER_SCRIM = 'linear-gradient(180deg, rgba(15,13,10,0) 30%, rgba(15,13,10,0.5) 64%, rgba(15,13,10,0.93) 100%)';
+// Realm cards carry two-line titles over busy art, so their scrim starts higher and is denser.
+const REALM_SCRIM = 'linear-gradient(180deg, rgba(15,13,10,0.1) 10%, rgba(15,13,10,0.72) 45%, rgba(15,13,10,0.96) 100%)';
 
 // Deterministic shuffle: the order is stable within a seed window (here, one hour)
 // but reshuffles as the seed advances, so the cornerstone marquee feels different
@@ -282,7 +284,7 @@ function RealmCard({ overview, wide }: { overview: SearchEntry; wide: boolean })
           className="w-full h-full transition-transform duration-[650ms] ease-out group-hover:scale-[1.07]"
         />
       </div>
-      <div className="pointer-events-none absolute inset-0" style={{ background: COVER_SCRIM }} />
+      <div className="pointer-events-none absolute inset-0" style={{ background: REALM_SCRIM }} />
       <div className="absolute top-0 left-0 right-0" style={{ height: 2, background: `linear-gradient(90deg, rgba(${r},${g},${b},0.85), rgba(${r},${g},${b},0.05))` }} />
       <CardCaption title={overview.name} eyebrow={subtitle} accent={`rgba(${r},${g},${b},0.95)`} />
     </Link>
@@ -363,6 +365,8 @@ function CornerstoneCarousel({ entries }: { entries: SearchEntry[] }) {
 export default function CodexPage() {
   const router = useRouter();
   const [index, setIndex] = useState<SearchEntry[] | null>(null);
+  // Read once on mount (lazy initializer) so render stays pure; seeds the hourly shuffle.
+  const [hourSeed] = useState(() => Math.floor(Date.now() / 3_600_000));
   const [query, setQuery] = useState('');
 
   useEffect(() => {
@@ -404,11 +408,10 @@ export default function CodexPage() {
     const pool = index.filter(
       (e) => e.entityType !== 'overview' && (e.weight === 'legendary' || e.weight === 'major'),
     );
-    const hourSeed = Math.floor(Date.now() / 3_600_000); // advances once per hour
     // Cap the marquee at a rotating subset so the loop stays watchable and the
     // DOM stays light; the hourly reseed cycles different cornerstones through the day.
     return seededShuffle(pool, hourSeed).slice(0, 24);
-  }, [index]);
+  }, [index, hourSeed]);
 
   const results = useMemo(() => {
     if (!index) return [];
