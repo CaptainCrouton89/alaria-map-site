@@ -173,7 +173,7 @@ export default async function EntryPage({ params }: PageProps) {
           <CodexBody entry={entry} weight={weight} />
           <Statblock statblocks={entry.statblocks} />
         </main>
-        <aside className="lg:sticky lg:top-6">
+        <aside className="lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain">
           <Infobox entry={entry} visual={visual} neighborCoords={neighborCoords} adventuresHere={adventuresHere} />
         </aside>
       </div>
