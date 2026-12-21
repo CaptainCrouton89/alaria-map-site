@@ -1,12 +1,13 @@
 'use client';
 
-import { useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { Map, Shuffle, Search } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Map, Shuffle, Search } from 'lucide-react';
 import type { SearchEntry } from '@/types/codex';
 import { CodexChrome } from '@/components/codex/CodexChrome';
 import { EntityImage } from '@/components/codex/EntityImage';
+import { Sigil } from '@/components/codex/Sigil';
 import { getAtmosphereVisual } from '@/lib/atmosphere';
 import { categoryVisual, entryVisual, rankResults } from '@/lib/codex-search';
 
@@ -117,17 +118,22 @@ function ResultRow({ entry }: { entry: SearchEntry }) {
  * Shared hover behaviour for the landing's image cards: lift, tighten the
  * atmosphere-tinted border, and cast a hue-matched glow. Restored on leave.
  */
+// One warm gold keyline shared by every landing card; the category hue lives only
+// in the top bar, the eyebrow and the hover glow, so the grid reads as one set.
+const CARD_KEYLINE = 'rgba(201,162,39,0.3)';
+const CARD_KEYLINE_HOVER = 'rgba(201,162,39,0.75)';
+
 function cardHover(r: number, g: number, b: number) {
   return {
     onMouseEnter: (e: React.MouseEvent<HTMLElement>) => {
       const el = e.currentTarget;
-      el.style.borderColor = `rgba(${r},${g},${b},0.95)`;
+      el.style.borderColor = CARD_KEYLINE_HOVER;
       el.style.transform = 'translateY(-3px)';
-      el.style.boxShadow = `0 12px 28px -10px rgba(${r},${g},${b},0.5)`;
+      el.style.boxShadow = `0 12px 28px -10px rgba(${r},${g},${b},0.45)`;
     },
     onMouseLeave: (e: React.MouseEvent<HTMLElement>) => {
       const el = e.currentTarget;
-      el.style.borderColor = `rgba(${r},${g},${b},0.38)`;
+      el.style.borderColor = CARD_KEYLINE;
       el.style.transform = 'translateY(0)';
       el.style.boxShadow = 'none';
     },
@@ -139,16 +145,16 @@ function CardCaption({
   title, eyebrow, accent, big = false,
 }: { title: string; eyebrow: string; accent: string; big?: boolean }) {
   return (
-    <div className="absolute bottom-0 left-0 right-0" style={{ padding: big ? '0.7rem 0.8rem' : '0.6rem 0.7rem' }}>
+    <div className="absolute bottom-0 left-0 right-0" style={{ padding: big ? '0.7rem 0.8rem' : '0.8rem 0.95rem' }}>
       <div
         className="font-display leading-tight"
-        style={{ fontSize: big ? '1.12rem' : '0.97rem', color: 'var(--ink)', textShadow: '0 2px 10px rgba(0,0,0,0.95)' }}
+        style={{ fontSize: big ? '1.12rem' : '1.3rem', color: 'var(--ink)', textShadow: '0 2px 10px rgba(0,0,0,0.95)' }}
       >
         {title}
       </div>
       <div
-        className="mt-0.5"
-        style={{ fontSize: big ? '0.61rem' : '0.6rem', textTransform: 'uppercase', letterSpacing: '0.11em', color: accent, textShadow: '0 1px 6px rgba(0,0,0,0.95)' }}
+        className="mt-1"
+        style={{ fontSize: big ? '0.66rem' : '0.72rem', textTransform: 'uppercase', letterSpacing: '0.11em', color: accent, textShadow: '0 1px 6px rgba(0,0,0,0.95)' }}
       >
         {eyebrow}
       </div>
@@ -194,7 +200,7 @@ function FeatureCard({ entry }: { entry: SearchEntry }) {
     <Link
       href={`/codex/${entry.id}`}
       className="group block overflow-hidden rounded-[0.55rem] border transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-      style={{ borderColor: `rgba(${r},${g},${b},0.38)`, background: 'var(--parchment-light)' }}
+      style={{ borderColor: CARD_KEYLINE, background: 'var(--parchment-light)' }}
       {...cardHover(r, g, b)}
     >
       {/* cover */}
@@ -209,14 +215,27 @@ function FeatureCard({ entry }: { entry: SearchEntry }) {
           />
         ) : (
           <div className="absolute inset-0" aria-hidden>
-            <div className="absolute inset-0" style={{ background: `linear-gradient(135deg, rgba(${r},${g},${b},0.24), rgba(15,13,10,0.9) 78%)` }} />
-            <div className="absolute inset-0" style={{ background: `radial-gradient(95% 130% at 82% -12%, rgba(${r},${g},${b},0.34), transparent 60%)` }} />
-            <div className="absolute inset-0" style={{ background: `repeating-linear-gradient(118deg, transparent 0 16px, rgba(${r},${g},${b},0.05) 16px 17px)` }} />
-            <span style={{ position: 'absolute', top: 10, left: 10, width: '1.7rem', height: '1.7rem', borderTop: `1px solid rgba(${r},${g},${b},0.55)`, borderLeft: `1px solid rgba(${r},${g},${b},0.55)` }} />
-            <span style={{ position: 'absolute', bottom: 10, right: 10, width: '1.7rem', height: '1.7rem', borderBottom: `1px solid rgba(${r},${g},${b},0.55)`, borderRight: `1px solid rgba(${r},${g},${b},0.55)` }} />
+            <div className="absolute inset-0" style={{ background: `linear-gradient(160deg, rgba(${r},${g},${b},0.2), rgba(15,13,10,0.92) 80%)` }} />
+            <div className="absolute inset-0" style={{ background: `radial-gradient(70% 110% at 78% 40%, rgba(${r},${g},${b},0.22), transparent 70%)` }} />
+            {/* the entry's own generated crest, large and faint, like a wax seal pressed into the cover */}
+            <Sigil
+              entry={{ id: entry.id, entityType: entry.entityType, tags: [] }}
+              visual={visual}
+              size={190}
+              className="absolute -right-5 -top-5 opacity-[0.38] transition-opacity duration-500 group-hover:opacity-60"
+            />
+            {/* illuminated initial */}
+            <span
+              className="font-display absolute left-4 top-2 leading-none"
+              style={{ fontSize: '3.6rem', color: 'var(--gold)', opacity: 0.8, textShadow: '0 2px 12px rgba(0,0,0,0.8)' }}
+            >
+              {entry.name.charAt(0)}
+            </span>
+            {/* inset gold frame in place of an image edge */}
+            <span style={{ position: 'absolute', inset: 6, border: '1px solid rgba(201,162,39,0.28)', borderRadius: '0.3rem' }} />
           </div>
         )}
-        <div className="absolute top-0 left-0 right-0" style={{ height: 3, background: `linear-gradient(90deg, rgba(${r},${g},${b},1), rgba(${r},${g},${b},0.1))`, zIndex: 2 }} />
+        <div className="absolute top-0 left-0 right-0" style={{ height: 2, background: `linear-gradient(90deg, rgba(${r},${g},${b},0.85), rgba(${r},${g},${b},0.05))`, zIndex: 2 }} />
         <div className="pointer-events-none absolute inset-0" style={{ background: COVER_SCRIM }} />
         <CardCaption title={entry.name} eyebrow={eyebrow} accent={`rgba(${r},${g},${b},0.95)`} big />
       </div>
@@ -240,7 +259,7 @@ function FeatureCard({ entry }: { entry: SearchEntry }) {
  * has a 16:9 banner, cropped to a 4:3 tile with the realm name + subtitle
  * overlaid. Hover zooms the art and lights the atmosphere-hued border.
  */
-function RealmCard({ overview }: { overview: SearchEntry }) {
+function RealmCard({ overview, wide }: { overview: SearchEntry; wide: boolean }) {
   const category = overview.category;
   const visual = categoryVisual(category);
   const [r, g, b] = visual.rgb;
@@ -250,8 +269,8 @@ function RealmCard({ overview }: { overview: SearchEntry }) {
   return (
     <Link
       href={`/codex/${overview.id}`}
-      className="group relative block overflow-hidden rounded-[0.5rem] border transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-      style={{ borderColor: `rgba(${r},${g},${b},0.38)`, aspectRatio: '4 / 3', background: 'rgba(15,13,10,0.6)' }}
+      className={`group relative block overflow-hidden rounded-[0.5rem] border transition-all aspect-[4/3] lg:aspect-auto ${wide ? 'lg:col-span-2' : ''} focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold`}
+      style={{ borderColor: CARD_KEYLINE, background: 'rgba(15,13,10,0.6)' }}
       {...cardHover(r, g, b)}
     >
       <div className="absolute inset-0">
@@ -264,7 +283,7 @@ function RealmCard({ overview }: { overview: SearchEntry }) {
         />
       </div>
       <div className="pointer-events-none absolute inset-0" style={{ background: COVER_SCRIM }} />
-      <div className="absolute top-0 left-0 right-0" style={{ height: 3, background: `linear-gradient(90deg, rgba(${r},${g},${b},1), rgba(${r},${g},${b},0.08))` }} />
+      <div className="absolute top-0 left-0 right-0" style={{ height: 2, background: `linear-gradient(90deg, rgba(${r},${g},${b},0.85), rgba(${r},${g},${b},0.05))` }} />
       <CardCaption title={overview.name} eyebrow={subtitle} accent={`rgba(${r},${g},${b},0.95)`} />
     </Link>
   );
@@ -272,40 +291,71 @@ function RealmCard({ overview }: { overview: SearchEntry }) {
 
 // ─── main page ───────────────────────────────────────────────────────────────
 
-// Auto-scrolling marquee of cornerstone cards. The track holds the list twice and
-// translates by -50% on a loop, so the scroll is seamless; the duration scales with
-// the card count to keep a constant, slow pace no matter how many there are. Pauses
-// on hover, and honours reduced-motion (the CSS drops the animation and lets the row
-// scroll manually). Per-item marginRight — not flex `gap` — keeps the doubled track
-// exactly 2× one copy, which is what makes -50% line up seam-free.
-const MARQUEE_CSS = `
-@keyframes cornerstone-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-.cornerstone-marquee { position: relative; overflow: hidden; }
-.cornerstone-marquee-track { display: flex; width: max-content; animation: cornerstone-marquee linear infinite; will-change: transform; }
-.cornerstone-marquee:hover .cornerstone-marquee-track { animation-play-state: paused; }
-@media (prefers-reduced-motion: reduce) {
-  .cornerstone-marquee { overflow-x: auto; }
-  .cornerstone-marquee-track { animation: none; }
-}
+// Cornerstone strip: a snap-scrolling row with previous/next buttons. It never moves
+// on its own, so a card is never clipped mid-read; native scroll (touch, trackpad,
+// keyboard focus on a card) keeps working. Each button press moves one page of
+// whole cards, and the buttons grey out at the ends.
+const CORNERSTONE_CSS = `
+.cornerstone-strip { display: flex; gap: 0.875rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 0.2rem 0.1rem 0.5rem; scroll-padding-inline: 0.1rem; }
+.cornerstone-strip::-webkit-scrollbar { display: none; }
+.cornerstone-strip > * { flex: 0 0 18rem; max-width: 80%; scroll-snap-align: start; }
 `;
 
-function CornerstoneCarousel({ entries }: { entries: SearchEntry[] }) {
-  // ~6s of travel per card keeps a calm, readable pace; floor so a short list still drifts.
-  const duration = `${Math.max(133, entries.length * 20)}s`;
-  const loop = [...entries, ...entries];
+function StripButton({ dir, disabled, onClick }: { dir: 'prev' | 'next'; disabled: boolean; onClick: () => void }) {
+  const Icon = dir === 'prev' ? ChevronLeft : ChevronRight;
   return (
-    <div className="cornerstone-marquee">
-      <style dangerouslySetInnerHTML={{ __html: MARQUEE_CSS }} />
-      <div className="cornerstone-marquee-track" style={{ animationDuration: duration }}>
-        {loop.map((entry, i) => (
-          <div key={`${entry.id}-${i}`} style={{ flex: '0 0 18rem', maxWidth: '18rem', marginRight: '0.875rem' }} aria-hidden={i >= entries.length}>
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={disabled}
+      aria-label={dir === 'prev' ? 'Previous cornerstones' : 'Next cornerstones'}
+      className="flex h-8 w-8 items-center justify-center rounded-full border transition-colors enabled:cursor-pointer enabled:hover:bg-gold/10 enabled:hover:border-gold disabled:opacity-30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+      style={{ borderColor: 'var(--gold-muted)', color: 'var(--gold)', background: 'rgba(20,17,13,0.6)' }}
+    >
+      <Icon size={16} />
+    </button>
+  );
+}
+
+function CornerstoneCarousel({ entries }: { entries: SearchEntry[] }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [edge, setEdge] = useState({ start: true, end: false });
+
+  const sync = useCallback(() => {
+    const el = ref.current;
+    if (!el) return;
+    setEdge({ start: el.scrollLeft < 4, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 4 });
+  }, []);
+  useEffect(() => {
+    sync();
+    window.addEventListener('resize', sync);
+    return () => window.removeEventListener('resize', sync);
+  }, [sync, entries]);
+
+  const page = (dir: 1 | -1) => {
+    const el = ref.current;
+    if (!el) return;
+    const card = el.firstElementChild as HTMLElement | null;
+    const step = (card?.offsetWidth ?? 288) + 14;
+    const perPage = Math.max(1, Math.floor(el.clientWidth / step));
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollBy({ left: dir * perPage * step, behavior: smooth ? 'smooth' : 'auto' });
+  };
+
+  return (
+    <div>
+      <style dangerouslySetInnerHTML={{ __html: CORNERSTONE_CSS }} />
+      <div className="mb-2 flex justify-end gap-2">
+        <StripButton dir="prev" disabled={edge.start} onClick={() => page(-1)} />
+        <StripButton dir="next" disabled={edge.end} onClick={() => page(1)} />
+      </div>
+      <div ref={ref} onScroll={sync} className="cornerstone-strip" role="group" aria-label="Cornerstone entries">
+        {entries.map((entry) => (
+          <div key={entry.id}>
             <FeatureCard entry={entry} />
           </div>
         ))}
       </div>
-      {/* parchment edge fades so cards melt in/out at the margins */}
-      <div className="pointer-events-none absolute inset-y-0 left-0" style={{ width: '3rem', background: 'linear-gradient(90deg, var(--parchment), transparent)', zIndex: 2 }} />
-      <div className="pointer-events-none absolute inset-y-0 right-0" style={{ width: '3rem', background: 'linear-gradient(270deg, var(--parchment), transparent)', zIndex: 2 }} />
     </div>
   );
 }
@@ -384,7 +434,7 @@ export default function CodexPage() {
         className={q ? 'max-w-3xl mx-auto px-4 sm:px-6' : ''}
         style={
           q
-            ? { paddingTop: '1.5rem' }
+            ? { paddingTop: '4.5rem' }
             : { position: 'relative', height: 460, overflow: 'hidden' }
         }
       >
@@ -588,11 +638,12 @@ export default function CodexPage() {
                   >
                     Browse the world — ten realms of lore
                   </p>
-                  {/* 10 realms in a balanced 5×2 grid. Only 2 and 5 divide 10
-                      evenly, so the breakpoints are 2↔5 — never an orphan row. */}
-                  <div className="grid gap-3 grid-cols-2 lg:grid-cols-5">
-                    {overviews.map((o) => (
-                      <RealmCard key={o.id} overview={o} />
+                  {/* 2 columns on small screens (5 even rows), 4 from lg. Ten does not
+                      divide by 4, so the last two cards each span two columns and
+                      fill the final row. */}
+                  <div className="grid gap-4 grid-cols-2 lg:grid-cols-4 lg:auto-rows-[11.5rem]">
+                    {overviews.map((o, i) => (
+                      <RealmCard key={o.id} overview={o} wide={i >= overviews.length - 2 && overviews.length % 4 === 2} />
                     ))}
                   </div>
                 </section>
