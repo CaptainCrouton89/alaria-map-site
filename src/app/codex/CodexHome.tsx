@@ -344,7 +344,7 @@ function CornerstoneCarousel({ entries }: { entries: SearchEntry[] }) {
  */
 export function CodexHome({ overviews, cornerstones }: { overviews: SearchEntry[]; cornerstones: SearchEntry[] }) {
   const router = useRouter();
-  const { index, failed, load, wander, cancelWander } = useSearchIndex();
+  const { index, failed, wanderFailed, load, wander, cancelWander } = useSearchIndex();
   const [query, setQuery] = useState('');
 
   // `q` (immediate) drives the snappy view switch hero↔results; `dq` (deferred)
@@ -366,7 +366,7 @@ export function CodexHome({ overviews, cornerstones }: { overviews: SearchEntry[
       style={{ background: 'var(--parchment)', color: 'var(--ink)', fontFamily: 'var(--sans)' }}
     >
       {/* Floating search + Map/Codex cluster (top-right), shared across codex pages */}
-      <CodexChrome />
+      <CodexChrome onSearchOpen={cancelWander} />
 
       {/* ════════════════ PERSISTENT SEARCH SHELL ════════════════ */}
       {/* A single, always-mounted <input> lives here. Hero decoration mounts and
@@ -503,7 +503,7 @@ export function CodexHome({ overviews, cornerstones }: { overviews: SearchEntry[
                 style={{ color: 'var(--gold)', borderBottom: '1px solid var(--gold-muted)' }}
               >
                 <Shuffle size={12} />
-                {failed ? 'Could not load entries. Try again' : 'Wander to a random entry'}
+                {wanderFailed ? 'Wander failed — try again' : 'Wander to a random entry'}
               </button>
             </div>
           )}

@@ -32,12 +32,14 @@ function fetchIndex(): Promise<SearchEntry[]> {
 export function useSearchIndex() {
   const [index, setIndex] = useState<SearchEntry[] | null>(cachedIndex);
   const [failed, setFailed] = useState(false);
+  const [wanderFailed, setWanderFailed] = useState(false);
   const wanderPending = useRef(false);
   const mounted = useRef(true);
 
   /** Resolves to null when the download failed; `failed` is then true until the next attempt. */
   const load = useCallback(async (): Promise<SearchEntry[] | null> => {
     setFailed(false);
+    setWanderFailed(false);
     try {
       const data = await fetchIndex();
       if (mounted.current) setIndex(data);
@@ -56,7 +58,11 @@ export function useSearchIndex() {
     try {
       const data = index ?? (await load());
       if (!wanderPending.current) return;
-      const entry = data && pickWanderEntry(data);
+      if (!data) {
+        if (mounted.current) setWanderFailed(true);
+        return;
+      }
+      const entry = pickWanderEntry(data);
       if (entry) go(entry.id);
     } finally {
       wanderPending.current = false;
@@ -75,5 +81,5 @@ export function useSearchIndex() {
     };
   }, []);
 
-  return { index, failed, load, wander, cancelWander };
+  return { index, failed, wanderFailed, load, wander, cancelWander };
 }
