@@ -3,7 +3,7 @@ id: "4342"
 name: "Thergon"
 entityType: ruins
 blurb: "The coral city Xynoth Azkonor ruled, died in, and raised as his first undead host before the Pity Knights silenced it to ruins."
-coordinates: [85, 177]
+coordinates: [85.03, 177.42]
 zoomLevel: 5
 tags: ["poi"]
 sources: ["all_sections_formatted/Western_Isles.md#L1813"]

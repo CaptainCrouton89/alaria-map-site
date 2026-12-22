@@ -3,7 +3,7 @@ id: "1468"
 name: "Roye (Town)"
 entityType: town
 blurb: "The only other settlement large enough to call a town, Roye sits in the northeastern lowlands where several secondary roads converge."
-coordinates: [248, 372]
+coordinates: [248.12, 372.05]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L690"]
 relations:

@@ -3,7 +3,7 @@ id: "16"
 name: "Sunshatter Palace"
 entityType: poi
 blurb: "A structure of impossible geometry hovering above the waves, home to a being called the Seahorse King—supposedly a god from another plane of existence."
-coordinates: [487, 302]
+coordinates: [486.03, 302.11]
 zoomLevel: 3
 sources: ["all_sections_formatted/Ve.md#L134"]
 relations:

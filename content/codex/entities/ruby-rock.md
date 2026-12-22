@@ -3,7 +3,7 @@ id: "990"
 name: "Ruby Rock"
 entityType: poi
 blurb: "West of the Deadwalk desert, within the Scorches, stands Ruby Rock—a massive stone outcropping that erupted from the ground in ancient times."
-coordinates: [170, 148]
+coordinates: [169.94, 148.05]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3556"]
 relations:

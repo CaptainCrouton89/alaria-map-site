@@ -3,7 +3,7 @@ id: "558"
 name: "Gherdikhisar"
 entityType: city
 blurb: "A city-state in the United Free Nations."
-coordinates: [285, 250]
+coordinates: [284.91, 250.24]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L1011"]

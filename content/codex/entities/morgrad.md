@@ -3,7 +3,7 @@ id: "3880"
 name: "Morgrad"
 entityType: city
 blurb: "A city-state in Malo Kon Greikh."
-coordinates: [91, 457]
+coordinates: [91.03, 457.49]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Upoceax.md#L4143"]

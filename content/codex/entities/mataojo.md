@@ -3,7 +3,7 @@ id: "1677"
 name: "Mataojo"
 entityType: town
 blurb: "A northern port city on Freshwater Sound, serving as Qintas's primary maritime trade hub."
-coordinates: [298, 406]
+coordinates: [297.93, 406.32]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L2428"]
 relations:

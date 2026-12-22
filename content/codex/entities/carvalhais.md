@@ -3,7 +3,7 @@ id: "3191"
 name: "Carvalhais"
 entityType: town
 blurb: "The timber capital."
-coordinates: [288, 312]
+coordinates: [288.05, 312.38]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5978"]
 relations:

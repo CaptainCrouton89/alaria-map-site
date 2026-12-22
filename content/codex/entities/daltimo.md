@@ -3,7 +3,7 @@ id: "1981"
 name: "Daltimo"
 entityType: city
 blurb: "A city-state in Dalizi."
-coordinates: [344, 509]
+coordinates: [344.38, 509.17]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Aboyinzu.md#L4725"]

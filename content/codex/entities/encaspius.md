@@ -3,7 +3,7 @@ id: "923"
 name: "Encaspius"
 entityType: ruins
 blurb: "The northern gatehouse of Argysis, Encaspius controlled access from the Celedrim Plains and the frozen north."
-coordinates: [256, 110]
+coordinates: [256.51, 109.63]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3083"]
 relations:

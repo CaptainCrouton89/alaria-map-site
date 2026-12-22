@@ -3,7 +3,7 @@ id: "4400"
 name: "Kung"
 entityType: town
 blurb: "An isolated village in the southwest interior, far from the pilgrim routes."
-coordinates: [135, 358]
+coordinates: [134.88, 358.29]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L387"]
 relations:

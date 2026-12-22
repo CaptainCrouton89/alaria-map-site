@@ -3,7 +3,7 @@ id: "3148"
 name: "Elbow"
 entityType: town
 blurb: "A coastal settlement south of Garum, serving fishing communities and providing an alternate port for coastal traffic."
-coordinates: [317, 275]
+coordinates: [316.83, 274.89]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5615"]
 relations:

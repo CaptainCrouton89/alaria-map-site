@@ -3,7 +3,7 @@ id: "3596"
 name: "Palace of Flickering Lights"
 entityType: fortress
 blurb: "A marble fortress at the northern edge of Tyror Miig, where the plains give way to the Ver Kanis headwaters."
-coordinates: [45, 391]
+coordinates: [44.65, 390.98]
 zoomLevel: 5
 tags: ["poi", "sarakiel", "rakite"]
 sources: ["all_sections_formatted/Upoceax.md#L2100"]

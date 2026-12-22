@@ -3,7 +3,7 @@ id: "manual-mphc3q3y-82nui"
 name: "Ghostdark"
 entityType: ruins
 blurb: "An emptied waystation of the Waterdark shadow-arm, disowned at the Megélren Exile and never reclaimed."
-coordinates: [319, 187]
+coordinates: [318.89, 187.27]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "411" }

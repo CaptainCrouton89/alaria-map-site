@@ -3,7 +3,7 @@ id: "621"
 name: "Cheykiov"
 entityType: ruins
 blurb: "Fortress ruins in the hills southwest of Spinefir Forest."
-coordinates: [196, 228]
+coordinates: [195.82, 227.71]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1423"]
 relations:

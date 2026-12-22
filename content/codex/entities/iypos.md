@@ -3,7 +3,7 @@ id: "4262"
 name: "Iypos"
 entityType: city
 blurb: "The dominant city-state on the island of Migos—a trading hub perched on the southeastern crag, controlling the island's only sheltered deepwater harbor."
-coordinates: [82, 166]
+coordinates: [81.79, 166.46]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Western_Isles.md#L990"]

@@ -3,7 +3,7 @@ id: "2862"
 name: "Aglip Scha"
 entityType: ruins
 blurb: "A village abandoned during a plague called the Weeping Rot, now a pilgrimage site for death-cultists, plague-doctors, and those who seek to understand mortality."
-coordinates: [213, 261]
+coordinates: [212.64, 260.44]
 zoomLevel: 5
 tags: ["ruins", "plague", "pilgrimage", "religion"]
 sources: ["all_sections_formatted/Rimihuica.md#L3553"]

@@ -3,7 +3,7 @@ id: "916"
 name: "Caves of Nykthos"
 entityType: ruins
 blurb: "Deep in the eastern Aqueandrekons, carved into a mountainside that catches no direct sunlight, lie the Caves of Nykthos."
-coordinates: [221, 70]
+coordinates: [221.42, 70.15]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3037"]
 relations:

@@ -3,7 +3,7 @@ id: "959"
 name: "Traitor's Watch"
 entityType: poi
 blurb: "A fortified watchtower northwest of Erebinthias, overlooking the approaches to Wisdom Creek and the ruins of Argysis beyond."
-coordinates: [275, 120]
+coordinates: [275.26, 120.03]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3342"]
 relations:

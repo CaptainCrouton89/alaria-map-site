@@ -3,7 +3,7 @@ id: "3321"
 name: "Regina"
 entityType: city
 blurb: "The capital of Ethadia sprawls across the southern shore of Strymün's main harbor—a natural bay so perfect for shipping that the city's founding was essentially…"
-coordinates: [201, 377]
+coordinates: [200.52, 377.04]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L7123"]
 relations:

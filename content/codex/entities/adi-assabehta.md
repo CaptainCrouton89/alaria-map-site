@@ -3,7 +3,7 @@ id: "495"
 name: "Adi Assabehta"
 entityType: city
 blurb: "The capital city, built into and around the larger of the two Iri peaks."
-coordinates: [285, 174]
+coordinates: [284.98, 173.56]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L665"]
 relations:

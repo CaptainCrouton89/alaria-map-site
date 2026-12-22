@@ -3,7 +3,7 @@ id: "3122"
 name: "Uvedr"
 entityType: town
 blurb: "An eastern settlement near Deadwood Swamp."
-coordinates: [278, 271]
+coordinates: [278.28, 270.67]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5466"]
 relations:

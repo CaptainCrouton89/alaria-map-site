@@ -3,7 +3,7 @@ id: "2433"
 name: "Snøvgar (Village)"
 entityType: town
 blurb: "Population: ~200"
-coordinates: [332, 566]
+coordinates: [331.94, 566.26]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8750"]
 relations:

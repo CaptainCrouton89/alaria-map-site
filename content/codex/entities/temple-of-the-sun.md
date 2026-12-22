@@ -3,7 +3,7 @@ id: "3723"
 name: "Temple of the Sun"
 entityType: poi
 blurb: "An ancient temple complex in the central Luquihn Desert, south of the Dunes of Kalamesh."
-coordinates: [168, 423]
+coordinates: [167.62, 422.55]
 zoomLevel: 5
 tags: ["poi", "ruin"]
 sources: ["all_sections_formatted/Upoceax.md#L3020"]

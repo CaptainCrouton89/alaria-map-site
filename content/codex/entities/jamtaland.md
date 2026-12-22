@@ -3,7 +3,7 @@ id: "3801"
 name: "Jamtaland"
 entityType: town
 blurb: "A northern mountain town positioned at a key pass through the Drystone Mountains."
-coordinates: [130, 439]
+coordinates: [130.37, 439.37]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L3681"]
 relations:

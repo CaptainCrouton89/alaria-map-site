@@ -3,7 +3,7 @@ id: "428"
 name: "Nidzhoni"
 entityType: city
 blurb: "The other major city, located in the center of the basin."
-coordinates: [259, 128]
+coordinates: [259.1, 127.92]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L228"]
 relations:

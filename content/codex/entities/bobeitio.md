@@ -3,7 +3,7 @@ id: "1449"
 name: "Bobeitio"
 entityType: city
 blurb: "A southern city along the Mhunta River, the agricultural heart of loyalist Poum Titch."
-coordinates: [253, 396]
+coordinates: [253.2, 395.52]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L537"]
 relations:

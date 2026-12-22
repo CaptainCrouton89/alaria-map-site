@@ -3,7 +3,7 @@ id: "3394"
 name: "Mjiqa"
 entityType: city
 blurb: "The capital of Iqes, situated at the mouth of the Shulka River."
-coordinates: [50, 290]
+coordinates: [50.41, 290.02]
 zoomLevel: 4
 sources: ["all_sections_formatted/Upoceax.md#L425"]
 relations:

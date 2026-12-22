@@ -3,7 +3,7 @@ id: "2449"
 name: "Favind (Village)"
 entityType: town
 blurb: "Population: ~250"
-coordinates: [324, 555]
+coordinates: [323.57, 555.16]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8889"]
 relations:

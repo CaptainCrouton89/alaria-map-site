@@ -3,7 +3,7 @@ id: "2444"
 name: "Nøsen (Capital)"
 entityType: city
 blurb: "Population: ~4,000"
-coordinates: [319, 556]
+coordinates: [319.59, 555.63]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L8857"]
 relations:

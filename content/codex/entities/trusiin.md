@@ -3,7 +3,7 @@ id: "4398"
 name: "Trusiin"
 entityType: poi
 blurb: "A meadow in the east-central interior, another swampy clearing where the jungle's intensity lessens."
-coordinates: [141, 354]
+coordinates: [140.73, 353.67]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L361"]
 relations:

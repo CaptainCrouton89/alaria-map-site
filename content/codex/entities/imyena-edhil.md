@@ -3,7 +3,7 @@ id: "3532"
 name: "Imyena Edhil"
 entityType: town
 blurb: "The City of the Grieving."
-coordinates: [34, 432]
+coordinates: [33.59, 432.34]
 zoomLevel: 5
 tags: ["city", "lenora", "exile", "sacred"]
 sources: ["all_sections_formatted/Upoceax.md#L1559"]

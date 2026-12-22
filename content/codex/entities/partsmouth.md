@@ -3,7 +3,7 @@ id: "705"
 name: "Partsmouth"
 entityType: town
 blurb: "An interior Joswik settlement at the edge of the Singing Trees, where timber work and the strange sounds from the forest keep the town perpetually uneasy."
-coordinates: [267, 204]
+coordinates: [267.38, 204.2]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1878"]
 relations:

@@ -3,7 +3,7 @@ id: "manual-mpha3di4-etrb5"
 name: "Evertorch"
 entityType: poi
 blurb: "The eternally burning flame in Tarkhetan's cathedral—lit at the Neferati founding, never extinguished, and the empire's most contested symbol."
-coordinates: [131, 203]
+coordinates: [131.2, 203.43]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "2555" }

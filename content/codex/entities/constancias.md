@@ -3,7 +3,7 @@ id: "1676"
 name: "Constancias"
 entityType: city
 blurb: "The capital of Qintas, a city of white stone and silver filigree built on terraces rising from the coastal plain."
-coordinates: [299, 415]
+coordinates: [299.39, 414.53]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L2420"]
 relations:

@@ -3,7 +3,7 @@ id: "673"
 name: "Lucsha"
 entityType: town
 blurb: "A market town in the Hills of Soromun, the largest inland settlement after Hessam."
-coordinates: [237, 189]
+coordinates: [236.98, 188.52]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1697"]
 relations:

@@ -3,7 +3,7 @@ id: "769"
 name: "Atra"
 entityType: city
 blurb: "The capital, such as it is—the largest tree-settlement in Stipen."
-coordinates: [213, 163]
+coordinates: [212.77, 162.74]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L2280"]
 relations:

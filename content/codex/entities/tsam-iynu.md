@@ -3,7 +3,7 @@ id: "2988"
 name: "Tsam'iynu"
 entityType: city
 blurb: "gnome theocracy."
-coordinates: [250, 273]
+coordinates: [249.69, 272.92]
 zoomLevel: 4
 tags: ["citystate"]
 sources: ["all_sections_formatted/Rimihuica.md#L4526"]

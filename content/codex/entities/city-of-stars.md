@@ -3,7 +3,7 @@ id: "manual-mpgcnjq7-ln8hp"
 name: "City of Stars"
 entityType: city
 blurb: "A walled watch-tower town in the Nysanna foothills, home of the Velthari star-accountants; outsiders know it as the City of Stars."
-coordinates: [72, 38]
+coordinates: [72.51, 38.34]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "1311" }

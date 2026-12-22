@@ -3,7 +3,7 @@ id: "4410"
 name: "Tyunigogo"
 entityType: town
 blurb: "\"Where the Fire Meets the Sea\""
-coordinates: [110, 326]
+coordinates: [109.66, 326.27]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L477"]
 relations:

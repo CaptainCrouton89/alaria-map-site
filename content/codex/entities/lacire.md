@@ -3,7 +3,7 @@ id: "1084"
 name: "Lacire"
 entityType: city
 blurb: "A city of perhaps fifteen thousand people built on and around the Springs of Vyowehr, deep within Ierya at the heart of the Walking Forest."
-coordinates: [104, 135]
+coordinates: [104.21, 134.75]
 zoomLevel: 5
 tags: ["city", "state", "geography"]
 sources: ["all_sections_formatted/Clueanda.md#L4333"]

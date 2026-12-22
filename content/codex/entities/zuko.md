@@ -3,7 +3,7 @@ id: "3397"
 name: "Zuko"
 entityType: town
 blurb: "The southern interior city, controlling land routes through Iqes's forested heart."
-coordinates: [47, 293]
+coordinates: [47.47, 293.39]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L449"]
 relations:

@@ -3,7 +3,7 @@ id: "4472"
 name: "Umlas"
 entityType: city
 blurb: "The holy capital rises from the central plains where the original covenant was struck."
-coordinates: [85, 353]
+coordinates: [84.68, 353.19]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L993"]
 relations:

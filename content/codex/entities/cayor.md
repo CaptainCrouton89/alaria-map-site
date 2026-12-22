@@ -3,7 +3,7 @@ id: "3073"
 name: "Cayor"
 entityType: town
 blurb: "A coastal settlement south of New Chimus."
-coordinates: [313, 261]
+coordinates: [312.92, 261.03]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5177"]
 relations:

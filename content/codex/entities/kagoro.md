@@ -4,7 +4,7 @@ name: "Kagoro"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [326, 477]
+coordinates: [325.57, 476.83]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4507"]
 relations:

@@ -3,7 +3,7 @@ id: "2266"
 name: "Implosion Mines"
 entityType: ruins
 blurb: "Ruins of a dwarven civilization that mined by force, not pick, until the over-drawn Dynus seam collapsed a whole range inward and killed them."
-coordinates: [319, 538]
+coordinates: [319.23, 538.24]
 zoomLevel: 5
 tags: ["ruins", "mines", "dwarven", "force", "the-collapse"]
 sources: ["all_sections_formatted/Aboyinzu.md#L7302"]

@@ -3,7 +3,7 @@ id: "manual-mpii72yw-mnsjt"
 name: "Feza"
 entityType: town
 blurb: ""
-coordinates: [43, 292]
+coordinates: [42.8, 292.28]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "3390" }

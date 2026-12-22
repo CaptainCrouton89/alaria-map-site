@@ -3,7 +3,7 @@ id: "manual-mpghgrxx-mqpra"
 name: "Omegra's Crypt"
 entityType: ruins
 blurb: "An Eloweir tomb in the southern hills of Eloesi, cut long before Old Tolaria fell and the Glass Forest watch was set."
-coordinates: [240, 214]
+coordinates: [240.2, 214.37]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "514" }

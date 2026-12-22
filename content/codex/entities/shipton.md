@@ -3,7 +3,7 @@ id: "703"
 name: "Shipton"
 entityType: city
 blurb: "The capital—if a town of a few thousand can claim that title."
-coordinates: [272, 198]
+coordinates: [271.47, 197.94]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1866"]
 relations:

@@ -3,7 +3,7 @@ id: "1597"
 name: "Belén"
 entityType: town
 blurb: "A southern city near the Skyloft Castle ruins, drawing scholars and treasure-hunters interested in whatever caused the fortress to fall."
-coordinates: [277, 428]
+coordinates: [277.18, 427.86]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L1734"]
 relations:

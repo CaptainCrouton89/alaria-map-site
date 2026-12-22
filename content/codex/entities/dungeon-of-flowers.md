@@ -3,7 +3,7 @@ id: "3741"
 name: "Dungeon of Flowers"
 entityType: ruins
 blurb: "Filled with flowers that never decay."
-coordinates: [209, 425]
+coordinates: [208.92, 425.44]
 zoomLevel: 5
 tags: ["poi", "dungeon"]
 sources: ["all_sections_formatted/Upoceax.md#L3212"]

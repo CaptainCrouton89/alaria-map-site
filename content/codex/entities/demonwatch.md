@@ -3,7 +3,7 @@ id: "2714"
 name: "Demonwatch"
 entityType: ruins
 blurb: "A large darkstone palace on the southern cape of the Ishnit Jungles, its towers now strangled by centuries of vine growth."
-coordinates: [123, 336]
+coordinates: [123.5, 335.6]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2469"]
 relations:

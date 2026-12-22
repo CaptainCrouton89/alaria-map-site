@@ -3,7 +3,7 @@ id: "3053"
 name: "Gozwana"
 entityType: town
 blurb: "A town in northern Eoga along the Ellis Cozwa river."
-coordinates: [287, 275]
+coordinates: [286.53, 275.19]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5042"]
 relations:

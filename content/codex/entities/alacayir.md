@@ -3,7 +3,7 @@ id: "425"
 name: "Alacayir"
 entityType: city
 blurb: "A city-state in the United Free Nations."
-coordinates: [255, 258]
+coordinates: [254.95, 258.27]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L208"]

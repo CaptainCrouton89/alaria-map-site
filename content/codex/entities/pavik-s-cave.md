@@ -3,7 +3,7 @@ id: "664"
 name: "Pavik's Cave"
 entityType: ruins
 blurb: "A coastal cave system on the western shore, near the Gulf of Kazül."
-coordinates: [195, 187]
+coordinates: [195.44, 186.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1647"]
 relations:

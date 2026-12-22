@@ -3,7 +3,7 @@ id: "3301"
 name: "Vila Bonsa"
 entityType: city
 blurb: "The capital rises from the central archipelago on wooden platforms and stone foundations driven deep into the muck."
-coordinates: [321, 393]
+coordinates: [320.59, 392.93]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L6888"]
 relations:

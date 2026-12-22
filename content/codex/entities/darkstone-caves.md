@@ -3,7 +3,7 @@ id: "406"
 name: "Darkstone Caves"
 entityType: poi
 blurb: "Located approximately one hundred miles south of Kyorda, deep beneath the Denrik Sea at the intersection of earth and dark leylines, lies an extensive underwater…"
-coordinates: [358, 167]
+coordinates: [358.4, 166.46]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L118"]
 relations:

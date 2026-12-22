@@ -3,7 +3,7 @@ id: "4449"
 name: "Iirmos"
 entityType: ruins
 blurb: "Once the capital of Zelidia, Iirmos now stands empty—a wound in the jungle where the canopy refuses to close."
-coordinates: [70, 319]
+coordinates: [69.69, 318.85]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L827"]
 relations:

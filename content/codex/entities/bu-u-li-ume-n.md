@@ -3,7 +3,7 @@ id: "802"
 name: "Büüli Umén"
 entityType: city
 blurb: "The capital, located in the central plains."
-coordinates: [229, 148]
+coordinates: [229.08, 147.63]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L2438"]
 relations:

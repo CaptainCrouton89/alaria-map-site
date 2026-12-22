@@ -3,7 +3,7 @@ id: "1117"
 name: "Enimogos"
 entityType: ruins
 blurb: "At the desert's heart stands Enimogos—the shattered capital of the Postronamas Empire."
-coordinates: [38, 157]
+coordinates: [37.8, 157.26]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L4641"]
 relations:

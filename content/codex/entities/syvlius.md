@@ -3,7 +3,7 @@ id: "3226"
 name: "Syvlius"
 entityType: city
 blurb: "Status: Destroyed"
-coordinates: [361, 352]
+coordinates: [360.95, 351.55]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L6257"]
 relations:

@@ -3,7 +3,7 @@ id: "3955"
 name: "Azkirk"
 entityType: wilderness
 blurb: "A calving sea-cliff at the western edge of Wycendeula where a titan's bone breaks the rock; satyrs shun the poisoned ground around it."
-coordinates: [50, 541]
+coordinates: [50.24, 540.89]
 zoomLevel: 4
 sources: ["all_sections_formatted/Upoceax.md#L4780"]
 relations:

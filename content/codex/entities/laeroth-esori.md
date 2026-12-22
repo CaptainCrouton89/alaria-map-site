@@ -3,7 +3,7 @@ id: "3567"
 name: "Laeroth Esori"
 entityType: poi
 blurb: "The meeting ground of the elven confederation."
-coordinates: [52, 436]
+coordinates: [52.41, 435.62]
 zoomLevel: 5
 tags: ["poi", "sacred", "confederation"]
 sources: ["all_sections_formatted/Upoceax.md#L1876"]

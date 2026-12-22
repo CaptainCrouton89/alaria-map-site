@@ -3,7 +3,7 @@ id: "772"
 name: "Shamwet"
 entityType: town
 blurb: "A tree-settlement in the northern part of Stipen, near the Chedwin Strait coast."
-coordinates: [214, 162]
+coordinates: [214.08, 161.76]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2292"]
 relations:

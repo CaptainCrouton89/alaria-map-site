@@ -4,7 +4,7 @@ name: "Mirko"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state on Gyosha Island."
-coordinates: [51, 279]
+coordinates: [51.53, 278.68]
 zoomLevel: 4
 sources: ["all_sections_formatted/Upoceax.md#L283"]
 relations:

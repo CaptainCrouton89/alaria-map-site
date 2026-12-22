@@ -4,7 +4,7 @@ name: "Namanrombo"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [298, 497]
+coordinates: [297.94, 496.89]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4563"]
 relations:

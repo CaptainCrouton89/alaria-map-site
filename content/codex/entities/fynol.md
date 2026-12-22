@@ -3,7 +3,7 @@ id: "854"
 name: "Fynol"
 entityType: city
 blurb: "A fishing and raiding settlement on Tykos's southern edge."
-coordinates: [242, 203]
+coordinates: [242.35, 203.24]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2692"]
 relations:

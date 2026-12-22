@@ -3,7 +3,7 @@ id: "1397"
 name: "Zamrat Aqabah"
 entityType: town
 blurb: "A northern port city on Masaad Takid, Aal Salma's second city and its moral opposite."
-coordinates: [239, 402]
+coordinates: [239.39, 401.66]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L78"]
 relations:

@@ -3,7 +3,7 @@ id: "3362"
 name: "Dijana"
 entityType: town
 blurb: "The southernmost village, nearest the waters around Gyosha."
-coordinates: [58, 278]
+coordinates: [58.47, 277.68]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L179"]
 relations:

@@ -3,7 +3,7 @@ id: "468"
 name: "Bu"
 entityType: city
 blurb: "A city-state within Griselia."
-coordinates: [263, 140]
+coordinates: [262.72, 139.88]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L477"]

@@ -3,7 +3,7 @@ id: "4440"
 name: "Tezina"
 entityType: town
 blurb: "The city closest to Murderwood, Tezina exists in the forest's shadow—sometimes literally, when the afternoon sun falls behind the treeline."
-coordinates: [98, 390]
+coordinates: [98.09, 390.15]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L769"]
 relations:

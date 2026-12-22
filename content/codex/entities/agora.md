@@ -3,7 +3,7 @@ id: "954"
 name: "Agora"
 entityType: town
 blurb: "The third great city of Hephake, positioned in the western reaches of the kingdom along the trade routes to Camaran and Adron."
-coordinates: [283, 125]
+coordinates: [283.36, 124.61]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3308"]
 relations:

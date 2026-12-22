@@ -4,7 +4,7 @@ name: "Fort Tenze"
 aliases: ["Fort Tenze (Ruined)"]
 entityType: ruins
 blurb: "The cursed ruins of a once-vital fortress on Pyris Island's eastern coast."
-coordinates: [113, 214]
+coordinates: [112.8, 213.87]
 zoomLevel: 5
 tags: ["fortress", "ruins", "poi"]
 sources: ["all_sections_formatted/Rimihuica.md#L432"]

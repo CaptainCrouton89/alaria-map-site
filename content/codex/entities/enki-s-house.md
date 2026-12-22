@@ -3,7 +3,7 @@ id: "3806"
 name: "Enki's House"
 entityType: poi
 blurb: "A mysterious structure in the southwestern mountains, near Eyrar."
-coordinates: [118, 448]
+coordinates: [118.36, 448.16]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L3703"]
 relations:

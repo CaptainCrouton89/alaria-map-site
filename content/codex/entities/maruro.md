@@ -4,7 +4,7 @@ name: "Maruro"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [328, 515]
+coordinates: [327.8, 514.98]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4631"]
 relations:

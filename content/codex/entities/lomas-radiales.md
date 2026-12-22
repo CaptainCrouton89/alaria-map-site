@@ -3,7 +3,7 @@ id: "1678"
 name: "Lomas Radiales"
 entityType: town
 blurb: "A town in the Sothills, serving as the center of Qintas's pastoral economy."
-coordinates: [299, 408]
+coordinates: [298.82, 408.41]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L2434"]
 relations:

@@ -3,7 +3,7 @@ id: "manual-mpih7ofj-ep17i"
 name: "Coysinn"
 entityType: town
 blurb: ""
-coordinates: [140, 470]
+coordinates: [139.99, 469.58]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "3807" }

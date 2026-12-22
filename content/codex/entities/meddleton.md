@@ -3,7 +3,7 @@ id: "3077"
 name: "Meddleton"
 entityType: town
 blurb: "A central town in the Seawatch Mountains, positioned at a major crossroads where several mountain trails converge."
-coordinates: [303, 261]
+coordinates: [302.97, 261.4]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5191"]
 relations:

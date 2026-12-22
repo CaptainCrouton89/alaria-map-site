@@ -3,7 +3,7 @@ id: "3093"
 name: "Maurevelious"
 entityType: city
 blurb: "The capital of Phirexes rises from the swamp on stilts and floating platforms, a city that seems grown rather than built."
-coordinates: [341, 286]
+coordinates: [340.49, 285.56]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L5277"]
 relations:

@@ -3,7 +3,7 @@ id: "675"
 name: "Coyzevan"
 entityType: town
 blurb: "A settlement in the southern hills, known for its vineyards and the distinctive wine they produce."
-coordinates: [239, 190]
+coordinates: [238.68, 189.81]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1705"]
 relations:

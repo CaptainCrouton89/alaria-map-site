@@ -3,7 +3,7 @@ id: "460"
 name: "Pastrova"
 entityType: town
 blurb: "A town famous for one of the best law schools in Alaria."
-coordinates: [280, 161]
+coordinates: [279.43, 160.6]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L425"]
 relations:

@@ -3,7 +3,7 @@ id: "2533"
 name: "Tarkha"
 entityType: city
 blurb: "The capital of Kerwin—an ancient city that predates Tarkhon itself."
-coordinates: [179, 188]
+coordinates: [179.35, 188.25]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L748"]
 relations:

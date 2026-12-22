@@ -3,7 +3,7 @@ id: "667"
 name: "Hessam"
 entityType: city
 blurb: "The capital and only true city, built around the best natural harbor on Erpeus's eastern coast."
-coordinates: [241, 190]
+coordinates: [241.12, 189.6]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1661"]
 relations:

@@ -3,7 +3,7 @@ id: "3547"
 name: "Jeh Bli"
 entityType: city
 blurb: "A Xi'ivrach orc city-state on the shores of Lake Kro Nymos, in the remote northern Farlands."
-coordinates: [43, 380]
+coordinates: [42.68, 380.04]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "orc", "farlands"]
 sources: ["all_sections_formatted/Upoceax.md#L1697"]

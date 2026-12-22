@@ -3,7 +3,7 @@ id: "1653"
 name: "Nyavminthk Castle"
 entityType: ruins
 blurb: "A crumbling fortress at the heart of Echem Yiakraxes, Nyavminthk Castle is the reason the Terrogones are here—or at least, the reason they stay."
-coordinates: [293, 445]
+coordinates: [292.5, 445.05]
 zoomLevel: 5
 tags: ["fortress", "poi", "ruins", "dungeon", "mystery"]
 sources: ["all_sections_formatted/Aboyinzu.md#L2204"]

@@ -3,7 +3,7 @@ id: "2487"
 name: "Zaru"
 entityType: city
 blurb: "Capital of Enymu, sitting at the junction of the Greenway (the main road to Tarkhetan) and the river that waters the central farmlands."
-coordinates: [145, 201]
+coordinates: [144.91, 201.32]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L296"]
 relations:

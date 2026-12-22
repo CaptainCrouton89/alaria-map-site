@@ -3,7 +3,7 @@ id: "manual-mph4qcyn-cvaug"
 name: "Shadowkeep"
 entityType: ruins
 blurb: "A keep in northern Shyona drowned in permanent shadow, where a long-dead dark-shaper tore open a Vulus seam and never closed it."
-coordinates: [569, 193]
+coordinates: [569.19, 193.28]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "338" }

@@ -4,7 +4,7 @@ name: "Sy"
 entityType: city
 tags: ["citystate"]
 blurb: "The eastern city-state, smallest of the four, perched between the Eskagon Hills and the Traevluong werewolf territory."
-coordinates: [380, 355]
+coordinates: [379.81, 355.53]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L6315"]
 relations:

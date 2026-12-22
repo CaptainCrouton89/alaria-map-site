@@ -3,7 +3,7 @@ id: "1870"
 name: "Cynker's Den"
 entityType: poi
 blurb: "The hidden headquarters of Cynker, a mastermind of dimensional travel who has achieved paragon attunement to force magic."
-coordinates: [398, 531]
+coordinates: [397.45, 531.11]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L4053"]
 relations:

@@ -3,7 +3,7 @@ id: "711"
 name: "Vad Ilghak"
 entityType: city
 blurb: "The capital city, built into the Grey Mountains."
-coordinates: [296, 136]
+coordinates: [296.31, 135.94]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L1914"]
 relations:

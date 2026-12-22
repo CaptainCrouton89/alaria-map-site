@@ -3,7 +3,7 @@ id: "850"
 name: "Slavos"
 entityType: city
 blurb: "The capital and largest settlement, built around the primary slave market."
-coordinates: [244, 205]
+coordinates: [244.02, 204.62]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2674"]
 relations:

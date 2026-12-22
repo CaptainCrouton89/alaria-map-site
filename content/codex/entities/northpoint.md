@@ -3,7 +3,7 @@ id: "832"
 name: "Northpoint"
 entityType: town
 blurb: "The northernmost settlement, a fishing town on a rocky promontory."
-coordinates: [263, 172]
+coordinates: [262.75, 172.1]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2598"]
 relations:

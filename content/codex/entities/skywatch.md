@@ -3,7 +3,7 @@ id: "973"
 name: "Skywatch"
 entityType: ruins
 blurb: "Skywatch is an ancient observatory perched near the summit of one of the tallest peaks in the Kharvorn Mountains, on the northern edge of the…"
-coordinates: [247, 102]
+coordinates: [246.8, 102.29]
 zoomLevel: 5
 tags: ["ruins", "poi"]
 sources: ["all_sections_formatted/Clueanda.md#L3436"]

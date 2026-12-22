@@ -3,7 +3,7 @@ id: "3578"
 name: "Choking Mines"
 entityType: poi
 blurb: "Abandoned mine in the Mathavia Mountains where a void-air leyline intersection causes air to appear and vanish without warning."
-coordinates: [69, 459]
+coordinates: [69.06, 458.93]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L1968"]
 relations:

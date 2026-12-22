@@ -3,7 +3,7 @@ id: "2431"
 name: "Svedlind (Capital)"
 entityType: city
 blurb: "Population: ~2,500"
-coordinates: [334, 563]
+coordinates: [334.52, 563.07]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L8732"]
 relations:

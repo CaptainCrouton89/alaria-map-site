@@ -3,7 +3,7 @@ id: "1880"
 name: "Bisaro"
 entityType: city
 blurb: "A city-state in Dalizi."
-coordinates: [309, 512]
+coordinates: [308.69, 512.35]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Aboyinzu.md#L4114"]

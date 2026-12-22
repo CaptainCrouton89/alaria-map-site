@@ -3,7 +3,7 @@ id: "653"
 name: "Urzahd"
 entityType: city
 blurb: "The capital, in the northwest where the river from Glorin provides life."
-coordinates: [202, 177]
+coordinates: [202.19, 176.72]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L1603"]
 relations:

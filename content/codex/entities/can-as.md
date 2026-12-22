@@ -3,7 +3,7 @@ id: "1514"
 name: "Cañas"
 entityType: city
 blurb: "The capital city of Grustos."
-coordinates: [283, 423]
+coordinates: [282.98, 422.78]
 zoomLevel: 4
 tags: ["city", "capital"]
 sources: ["all_sections_formatted/Aboyinzu.md#L1077"]

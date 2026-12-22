@@ -3,7 +3,7 @@ id: "3189"
 name: "Azantir"
 entityType: city
 blurb: "The capital."
-coordinates: [263, 336]
+coordinates: [262.6, 336.13]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L5964"]
 relations:

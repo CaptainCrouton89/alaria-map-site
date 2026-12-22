@@ -3,7 +3,7 @@ id: "231"
 name: "Lurza"
 entityType: ruins
 blurb: "A fortress of black volcanic glass standing at the western edge of the Red Desert, where the Shepherds' Stones meet the arid sands."
-coordinates: [476, 220]
+coordinates: [476.23, 220.01]
 zoomLevel: 5
 tags: ["fortress", "ruins", "poi", "ve", "sestros", "daemon"]
 sources: ["all_sections_formatted/Ve.md#L2041"]

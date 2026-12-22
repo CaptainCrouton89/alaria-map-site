@@ -4,7 +4,7 @@ name: "Shinishini"
 entityType: city
 tags: ["citystate"]
 blurb: "Interior city-state known for its performers."
-coordinates: [248, 136]
+coordinates: [247.74, 136.33]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L1237"]
 relations:

@@ -3,7 +3,7 @@ id: "3579"
 name: "Mosimor"
 entityType: ruins
 blurb: "A ruined processing settlement in Tomgryir Eror, within Deo Esari's territory."
-coordinates: [71, 449]
+coordinates: [70.6, 449.26]
 zoomLevel: 5
 tags: ["village", "ruins", "contaminated"]
 sources: ["all_sections_formatted/Upoceax.md#L1974"]

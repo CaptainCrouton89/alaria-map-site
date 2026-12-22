@@ -3,7 +3,7 @@ id: "2980"
 name: "Traut"
 entityType: town
 blurb: "The northern outpost, positioned near the Croaking Briars."
-coordinates: [313, 292]
+coordinates: [312.47, 291.69]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4468"]
 relations:

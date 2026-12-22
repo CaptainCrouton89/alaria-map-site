@@ -3,7 +3,7 @@ id: "4352"
 name: "Vel Ithagas"
 entityType: fortress
 blurb: "Home to the lich queen Sirinas."
-coordinates: [79, 183]
+coordinates: [78.48, 183.15]
 zoomLevel: 5
 tags: ["poi", "fortress"]
 sources: ["all_sections_formatted/Western_Isles.md#L1908"]

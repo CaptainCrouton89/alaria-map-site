@@ -3,7 +3,7 @@ id: "3661"
 name: "Yzre's Grave"
 entityType: poi
 blurb: "Grave of an ord goldminer."
-coordinates: [75, 447]
+coordinates: [75.56, 447.52]
 zoomLevel: 5
 tags: ["poi"]
 sources: ["all_sections_formatted/Upoceax.md#L2587"]

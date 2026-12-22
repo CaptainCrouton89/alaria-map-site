@@ -3,7 +3,7 @@ id: "manual-mph5r16f-ucyiz"
 name: "Metato"
 entityType: city
 blurb: ""
-coordinates: [347, 516]
+coordinates: [346.6, 515.91]
 zoomLevel: 4
 relations:
   - { rel: spatial, kind: within, target: "1977" }

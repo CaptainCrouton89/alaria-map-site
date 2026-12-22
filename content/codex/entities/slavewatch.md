@@ -3,7 +3,7 @@ id: "3306"
 name: "Slavewatch"
 entityType: fortress
 blurb: "A Gorathi fortress carved into the central Freedom Mountains, overlooking the Slaver's Coast and the shipping lanes that connect the slave ports to Divinity Passage."
-coordinates: [222, 345]
+coordinates: [221.47, 345.09]
 zoomLevel: 5
 tags: ["fortress", "poi", "tamadrez", "shacklands"]
 sources: ["all_sections_formatted/Rimihuica.md#L6944"]

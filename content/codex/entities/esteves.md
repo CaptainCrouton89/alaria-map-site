@@ -3,7 +3,7 @@ id: "3190"
 name: "Esteves"
 entityType: town
 blurb: "The northern gateway."
-coordinates: [265, 299]
+coordinates: [265.07, 299.22]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5972"]
 relations:

@@ -3,7 +3,7 @@ id: "3396"
 name: "Zukisani"
 entityType: town
 blurb: "The northern city on the Myusha River, controlling river trade from the northern forests and serving as Iqes's connection to Gyosha and the waters beyond."
-coordinates: [47, 281]
+coordinates: [47.33, 280.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L441"]
 relations:

@@ -3,7 +3,7 @@ id: "2550"
 name: "Eynmore"
 entityType: city
 blurb: "The Rhea capital on Mt."
-coordinates: [108, 184]
+coordinates: [107.61, 183.5]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L911"]
 relations:

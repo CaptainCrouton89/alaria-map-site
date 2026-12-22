@@ -3,7 +3,7 @@ id: "4236"
 name: "Iron Academy"
 entityType: city
 blurb: "The greatest combat school in Alaria, and the de facto capital of Knova."
-coordinates: [67, 193]
+coordinates: [66.41, 192.87]
 zoomLevel: 4
 tags: ["poi", "school"]
 sources: ["all_sections_formatted/Western_Isles.md#L750"]

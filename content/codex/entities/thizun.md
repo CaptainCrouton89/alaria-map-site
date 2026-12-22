@@ -3,7 +3,7 @@ id: "3304"
 name: "Thizun"
 entityType: ruins
 blurb: "A ruined temple complex on a small island northwest of the main archipelago, visible only at low tide."
-coordinates: [307, 385]
+coordinates: [306.72, 384.72]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L6926"]
 relations:

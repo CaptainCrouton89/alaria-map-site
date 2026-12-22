@@ -3,7 +3,7 @@ id: "4441"
 name: "Ovabasi"
 entityType: town
 blurb: "Near Ezcelmez Lake in the agricultural heartland, Ovabasi is the center of Roule's honey industry."
-coordinates: [95, 393]
+coordinates: [94.73, 392.65]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L777"]
 relations:

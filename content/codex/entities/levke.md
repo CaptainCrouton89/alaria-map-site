@@ -3,7 +3,7 @@ id: "2977"
 name: "Levke"
 entityType: city
 blurb: "The capital, carved into the heart of the central Thunderdark range."
-coordinates: [318, 296]
+coordinates: [317.58, 295.66]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L4444"]
 relations:

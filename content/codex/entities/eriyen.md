@@ -3,7 +3,7 @@ id: "1848"
 name: "Eriyen"
 entityType: poi
 blurb: "The primary gathering place of the Gamori republic in L'Coth D'hari."
-coordinates: [386, 405]
+coordinates: [386.27, 405.17]
 zoomLevel: 5
 tags: ["poi", "settlement", "gamori"]
 sources: ["all_sections_formatted/Aboyinzu.md#L3840"]

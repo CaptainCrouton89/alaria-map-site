@@ -3,7 +3,7 @@ id: "577"
 name: "Taufig"
 entityType: town
 blurb: "Southern town, near the border with Kazül."
-coordinates: [196, 171]
+coordinates: [195.97, 171.39]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1127"]
 relations:

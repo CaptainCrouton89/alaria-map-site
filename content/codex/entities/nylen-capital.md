@@ -3,7 +3,7 @@ id: "1467"
 name: "Nylen (Capital)"
 entityType: city
 blurb: "The largest settlement in Windor sits where the main road from the south meets the primary pass into the Green Mountains."
-coordinates: [243, 373]
+coordinates: [243.23, 372.94]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L682"]
 relations:

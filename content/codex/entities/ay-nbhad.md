@@ -3,7 +3,7 @@ id: "3912"
 name: "Ay'Nbhad"
 entityType: ruins
 blurb: "Like burning man, but is located on the River Yuforhi, which cuases ephoria when drunk."
-coordinates: [149, 479]
+coordinates: [148.7, 478.74]
 zoomLevel: 5
 tags: ["poi"]
 sources: ["all_sections_formatted/Upoceax.md#L4345"]

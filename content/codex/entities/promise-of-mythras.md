@@ -3,7 +3,7 @@ id: "1262"
 name: "Promise of Mythras"
 entityType: poi
 blurb: "A massive stone object, permanently trapping the Sennites within Ennros Lake."
-coordinates: [294, 100]
+coordinates: [293.55, 99.58]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L5839"]
 relations:

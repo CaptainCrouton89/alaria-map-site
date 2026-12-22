@@ -3,7 +3,7 @@ id: "2881"
 name: "Elderran"
 entityType: ruins
 blurb: "The ruined capital of Old Tolaria, and the epicenter of one of the most catastrophic magical disasters in Alarian history."
-coordinates: [242, 256]
+coordinates: [241.86, 255.71]
 zoomLevel: 4
 tags: ["city", "ruins", "magical-disaster", "old-tolaria"]
 sources: ["all_sections_formatted/Rimihuica.md#L3698"]

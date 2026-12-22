@@ -3,7 +3,7 @@ id: "2424"
 name: "Bjornheim (Village)"
 entityType: town
 blurb: "Population: ~200"
-coordinates: [343, 566]
+coordinates: [342.56, 565.66]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8656"]
 relations:

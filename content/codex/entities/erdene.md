@@ -3,7 +3,7 @@ id: "530"
 name: "Erdene"
 entityType: city
 blurb: "The capital city, seat of both the House of Nobles and the House of Commerce."
-coordinates: [276, 149]
+coordinates: [275.93, 148.57]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L873"]
 relations:

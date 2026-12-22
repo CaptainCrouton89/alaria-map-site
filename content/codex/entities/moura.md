@@ -3,7 +3,7 @@ id: "4396"
 name: "Moura"
 entityType: city
 blurb: "The capital, built around the Pool of Names—the sacred site where pilgrims undergo the ritual to learn their true name."
-coordinates: [135, 353]
+coordinates: [135.49, 352.51]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L331"]
 relations:

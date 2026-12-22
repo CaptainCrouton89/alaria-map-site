@@ -3,7 +3,7 @@ id: "3742"
 name: "Hik"
 entityType: city
 blurb: "The city at the edge of the impossible, where exiles built a kingdom in the shadow of alien light."
-coordinates: [219, 417]
+coordinates: [219.39, 416.87]
 zoomLevel: 4
 tags: ["citystate", "free-isles", "teflin"]
 sources: ["all_sections_formatted/Upoceax.md#L3218"]

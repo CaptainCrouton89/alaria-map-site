@@ -3,7 +3,7 @@ id: "3677"
 name: "Shtaneres"
 entityType: ruins
 blurb: "The ruins of an ancient city in Breia, built at the intersection of fire and air leylines."
-coordinates: [136, 441]
+coordinates: [135.89, 440.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L2680"]
 relations:

@@ -3,7 +3,7 @@ id: "2979"
 name: "Kavnendal"
 entityType: town
 blurb: "The southernmost major settlement, positioned where the mountains give way to foothills."
-coordinates: [321, 304]
+coordinates: [320.69, 304.15]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4462"]
 relations:

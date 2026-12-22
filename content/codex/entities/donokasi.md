@@ -3,7 +3,7 @@ id: "492"
 name: "Donokasi"
 entityType: ruins
 blurb: "Abandoned ruins along the poisoned Zodine river, the confederation's sharpest political wound."
-coordinates: [271, 253]
+coordinates: [271.25, 253.32]
 zoomLevel: 4
 tags: ["poi"]
 sources: ["all_sections_formatted/Clueanda.md#L641"]

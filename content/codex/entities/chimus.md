@@ -4,7 +4,7 @@ name: "Chimus"
 entityType: city
 atmosphere: civilization
 blurb: "The Fieri empire's marble capital on the southern plains, built above ground to be seen: a display city run by a people who would rather be underground."
-coordinates: [510, 276]
+coordinates: [510.21, 276.32]
 zoomLevel: 4
 tags: ["capital", "city", "chimea", "fieri"]
 relations:

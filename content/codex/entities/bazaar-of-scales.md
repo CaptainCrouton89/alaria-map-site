@@ -3,7 +3,7 @@ id: "3679"
 name: "Bazaar of Scales"
 entityType: ruins
 blurb: "A sprawling desert market in the southern Luquihn Desert, positioned at the edge of the Lyagnadarr Mountains."
-coordinates: [164, 427]
+coordinates: [164.24, 426.9]
 zoomLevel: 5
 tags: ["poi", "settlement", "trade"]
 sources: ["all_sections_formatted/Upoceax.md#L2692"]

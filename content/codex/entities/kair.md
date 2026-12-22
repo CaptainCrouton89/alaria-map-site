@@ -3,7 +3,7 @@ id: "515"
 name: "Kair"
 entityType: city
 blurb: "The capital city, built around a natural harbor on Elessi Bay."
-coordinates: [232, 226]
+coordinates: [231.49, 226.16]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L805"]
 relations:

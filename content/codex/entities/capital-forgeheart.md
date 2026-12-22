@@ -3,7 +3,7 @@ id: "2513"
 name: "Dar Qisu"
 entityType: city
 blurb: "Built around the Great Forge, Dar Qisu is a city of artists, craftsmen, and those who serve them."
-coordinates: [102, 231]
+coordinates: [102.43, 231.06]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L518"]
 relations:

@@ -3,7 +3,7 @@ id: "2747"
 name: "Milreun Palace"
 entityType: ruins
 blurb: "In the forest's northeastern depths, where the trees grow thickest and the Wyrm Teeth begin their rise, stands Milreun Palace—a structure that should not exist…"
-coordinates: [121, 260]
+coordinates: [121.31, 259.83]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2715"]
 relations:

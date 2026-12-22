@@ -3,7 +3,7 @@ id: "manual-mphai60e-q7lti"
 name: "Atlangsow"
 entityType: city
 blurb: "The largest of Vogenfeld's three dwarf-holds, carved into the mountain above the Pass of Oaths; its great gates have never fallen, and the Council of Thanes meets behind them."
-coordinates: [129, 182]
+coordinates: [129.43, 182.47]
 zoomLevel: 4
 relations:
   - { rel: spatial, kind: within, target: "2582" }

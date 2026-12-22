@@ -3,7 +3,7 @@ id: "1320"
 name: "Temple of Zicadia"
 entityType: poi
 blurb: "At the northern tip of the Wurmling Mountains, where force and air leylines intersect, stands the Temple of Zicadia."
-coordinates: [98, 59]
+coordinates: [97.79, 58.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6209"]
 relations:

@@ -3,7 +3,7 @@ id: "15"
 name: "Brightstone Mines"
 entityType: poi
 blurb: "Underwater mines producing brightstone—crystal formations that emit brilliant, permanent light."
-coordinates: [484, 304]
+coordinates: [483.71, 304.36]
 zoomLevel: 3
 sources: ["all_sections_formatted/Ve.md#L128"]
 relations:

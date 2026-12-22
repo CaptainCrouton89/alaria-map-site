@@ -3,7 +3,7 @@ id: "3140"
 name: "Klovuk"
 entityType: town
 blurb: "A west-central town positioned between the jungle and the mountain foothills."
-coordinates: [297, 276]
+coordinates: [296.88, 275.59]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5585"]
 relations:

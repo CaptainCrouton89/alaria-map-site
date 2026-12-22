@@ -4,7 +4,7 @@ name: "Wisgarrd"
 entityType: city
 tags: ["citystate"]
 blurb: "A dwarven city-state inland from Maun, built into the foothills where the Pearly Mountains descend toward the coast."
-coordinates: [84, 365]
+coordinates: [83.97, 364.53]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L1111"]
 relations:

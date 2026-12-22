@@ -4,7 +4,7 @@ name: "Waterdark"
 aliases: ["Wateytrdark"]
 entityType: ruins
 blurb: "Hidden within the Gozwin Mountains."
-coordinates: [334, 169]
+coordinates: [334.11, 168.93]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L192"]
 relations:

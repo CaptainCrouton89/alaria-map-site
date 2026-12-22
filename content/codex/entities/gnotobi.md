@@ -3,7 +3,7 @@ id: "148"
 name: "Gnotobi"
 entityType: city
 blurb: "Lakeside monopoly city in the Dunes of Evioli where the oligarchic Harvest Council grows obscenely rich selling Orange Flake to the world."
-coordinates: [529, 223]
+coordinates: [528.56, 222.55]
 zoomLevel: 4
 tags: ["citystate", "settlement"]
 sources: ["all_sections_formatted/Ve.md#L1307"]

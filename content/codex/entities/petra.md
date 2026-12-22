@@ -3,7 +3,7 @@ id: "458"
 name: "Petra"
 entityType: city
 blurb: "The capital city."
-coordinates: [289, 157]
+coordinates: [288.56, 156.63]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L417"]
 relations:

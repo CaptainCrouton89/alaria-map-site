@@ -3,7 +3,7 @@ id: "2806"
 name: "Sandskull"
 entityType: ruins
 blurb: "A ruined fortress or temple at the southern extent of the Kunagi Hills, where the ridges flatten into the desert plain."
-coordinates: [161, 278]
+coordinates: [161.03, 277.52]
 zoomLevel: 5
 tags: ["poi", "ruin"]
 sources: ["all_sections_formatted/Rimihuica.md#L3086"]

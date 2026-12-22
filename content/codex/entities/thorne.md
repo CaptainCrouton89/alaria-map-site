@@ -3,7 +3,7 @@ id: "1861"
 name: "Thorne"
 entityType: poi
 blurb: "A region in the interior of L'Coth D'hari where an ancient druid of the same name has dwelt since before the Gamori arrived."
-coordinates: [410, 411]
+coordinates: [410.07, 410.85]
 zoomLevel: 5
 tags: ["poi", "druid_territory"]
 sources: ["all_sections_formatted/Aboyinzu.md#L3932"]

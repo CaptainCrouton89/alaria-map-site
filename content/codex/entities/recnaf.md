@@ -3,7 +3,7 @@ id: "4439"
 name: "Recnaf"
 entityType: town
 blurb: "On the southern shore of the eastern peninsula, Recnaf is Roule's quietest city—a sheltered harbor town more focused on fishing than politics."
-coordinates: [110, 386]
+coordinates: [110.35, 385.7]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L761"]
 relations:

@@ -3,7 +3,7 @@ id: "922"
 name: "Morphi"
 entityType: ruins
 blurb: "The second city of Argysis, Morphi was a center of learning and craft."
-coordinates: [257, 114]
+coordinates: [257.03, 114.14]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3077"]
 relations:

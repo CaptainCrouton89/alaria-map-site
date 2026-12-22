@@ -3,7 +3,7 @@ id: "2421"
 name: "Tuur (Capital)"
 entityType: city
 blurb: "Population: ~3,000"
-coordinates: [341, 565]
+coordinates: [341.18, 564.36]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L8632"]
 relations:

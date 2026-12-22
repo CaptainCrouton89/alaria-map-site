@@ -3,7 +3,7 @@ id: "262"
 name: "Palace of Light"
 entityType: fortress
 blurb: "A fortress-monastery built directly over the point where the light leyline surfaces, located in the high Widebarrow Mountains on the border between Dern and Thorum."
-coordinates: [535, 240]
+coordinates: [535.39, 240.07]
 zoomLevel: 5
 sources: ["all_sections_formatted/Ve.md#L2287"]
 relations:

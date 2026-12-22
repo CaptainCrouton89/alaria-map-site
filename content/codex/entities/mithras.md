@@ -3,7 +3,7 @@ id: "830"
 name: "Mithras"
 entityType: fortress
 blurb: "A secondary city on the southern peninsula, overlooking the Passage."
-coordinates: [270, 183]
+coordinates: [269.64, 183.13]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2588"]
 relations:

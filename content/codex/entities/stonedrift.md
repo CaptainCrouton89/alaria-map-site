@@ -3,7 +3,7 @@ id: "14"
 name: "Stonedrift"
 entityType: poi
 blurb: "A navigational hazard and curiosity: a field of massive floating stones that drift through the central Alrock on unpredictable paths."
-coordinates: [488, 311]
+coordinates: [487.81, 311.52]
 zoomLevel: 3
 sources: ["all_sections_formatted/Ve.md#L122"]
 relations:

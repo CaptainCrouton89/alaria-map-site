@@ -3,7 +3,7 @@ id: "4442"
 name: "Kilik"
 entityType: town
 blurb: "The most forward outpost of Roule as it ventures into Rakite."
-coordinates: [57, 390]
+coordinates: [56.51, 390.4]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L785"]
 relations:

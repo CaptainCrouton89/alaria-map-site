@@ -3,7 +3,7 @@ id: "745"
 name: "Mereiki"
 entityType: city
 blurb: "The capital city, built within Mount Kajiit's caldera."
-coordinates: [285, 208]
+coordinates: [284.76, 208.26]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2112"]
 relations:

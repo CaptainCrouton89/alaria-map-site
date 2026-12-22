@@ -3,7 +3,7 @@ id: "2342"
 name: "Sweivyon"
 entityType: city
 blurb: "A city-state of approximately twelve thousand occupying a defensible shelf between two peaks in the Silver Slopes."
-coordinates: [384, 562]
+coordinates: [383.53, 561.8]
 zoomLevel: 4
 tags: ["citystate", "settlement", "silver-slopes"]
 sources: ["all_sections_formatted/Aboyinzu.md#L8038"]

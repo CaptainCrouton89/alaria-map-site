@@ -3,7 +3,7 @@ id: "4413"
 name: "Yanayazi"
 entityType: town
 blurb: "\"Water-That-Remembers-Fire\""
-coordinates: [101, 338]
+coordinates: [101.29, 337.77]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L532"]
 relations:

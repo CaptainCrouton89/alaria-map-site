@@ -3,7 +3,7 @@ id: "3360"
 name: "Vukaden"
 entityType: town
 blurb: "The northernmost village, closest to Edkovic and practically its suburb."
-coordinates: [60, 273]
+coordinates: [60.09, 273.02]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L167"]
 relations:

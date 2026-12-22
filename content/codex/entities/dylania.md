@@ -3,7 +3,7 @@ id: "3051"
 name: "Dylania"
 entityType: city
 blurb: "The capital and largest city in Eoga."
-coordinates: [293, 290]
+coordinates: [293.31, 289.55]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L5032"]
 relations:

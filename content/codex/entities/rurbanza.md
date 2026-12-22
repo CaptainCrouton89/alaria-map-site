@@ -4,7 +4,7 @@ name: "Rurbanza"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [290, 495]
+coordinates: [290.04, 494.45]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4567"]
 relations:

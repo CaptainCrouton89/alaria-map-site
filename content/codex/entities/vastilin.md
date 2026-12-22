@@ -3,7 +3,7 @@ id: "2551"
 name: "Vastilin"
 entityType: city
 blurb: "The human capital on Mt."
-coordinates: [108, 186]
+coordinates: [107.66, 185.65]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L923"]
 relations:

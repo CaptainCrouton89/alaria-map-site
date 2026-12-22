@@ -3,7 +3,7 @@ id: "manual-mphbueiq-4tvzu"
 name: "Zenobryos"
 entityType: city
 blurb: ""
-coordinates: [363, 191]
+coordinates: [362.69, 190.9]
 zoomLevel: 4
 relations:
   - { rel: spatial, kind: within, target: "9" }

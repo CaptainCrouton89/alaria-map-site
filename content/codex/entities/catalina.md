@@ -3,7 +3,7 @@ id: "399"
 name: "Catalina"
 entityType: city
 blurb: "The capital city of Tornia, located on a river delta."
-coordinates: [266, 183]
+coordinates: [265.67, 183.4]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L88"]
 relations:

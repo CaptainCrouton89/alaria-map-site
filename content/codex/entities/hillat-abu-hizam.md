@@ -3,7 +3,7 @@ id: "1396"
 name: "Hillat Abu Hizam"
 entityType: city
 blurb: "The capital of Aal Salma, an ancient port city built in concentric tiers above the cliffs of Prison Bay."
-coordinates: [244, 409]
+coordinates: [243.69, 408.8]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L70"]
 relations:

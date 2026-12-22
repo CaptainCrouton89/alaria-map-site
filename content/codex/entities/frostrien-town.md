@@ -3,7 +3,7 @@ id: "2445"
 name: "Frostrien (Town)"
 entityType: town
 blurb: "Population: ~1,200"
-coordinates: [322, 557]
+coordinates: [321.73, 556.6]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8865"]
 relations:

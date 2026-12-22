@@ -3,7 +3,7 @@ id: "3583"
 name: "Myrth"
 entityType: ruins
 blurb: "A ruined processing settlement in Eshbya Hills, within Deo Esari's territory."
-coordinates: [71, 444]
+coordinates: [70.71, 444.32]
 zoomLevel: 5
 tags: ["village", "ruins", "contaminated"]
 sources: ["all_sections_formatted/Upoceax.md#L2002"]

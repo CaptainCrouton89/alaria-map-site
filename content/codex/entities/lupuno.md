@@ -3,7 +3,7 @@ id: "2742"
 name: "Lupuno"
 entityType: city
 blurb: "A Kor city-state in northwestern Atriik, built where the Sha Puniki emerges from the Milras Forest."
-coordinates: [130, 265]
+coordinates: [129.8, 264.79]
 zoomLevel: 4
 tags: ["citystate", "city", "state"]
 sources: ["all_sections_formatted/Rimihuica.md#L2681"]

@@ -3,7 +3,7 @@ id: "418"
 name: "Stillwater"
 entityType: poi
 blurb: "Within Ámas Kiori, north of Adrak in the central basin."
-coordinates: [327, 162]
+coordinates: [326.93, 161.96]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L174"]
 relations:

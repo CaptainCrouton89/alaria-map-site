@@ -3,7 +3,7 @@ id: "2978"
 name: "Andvik"
 entityType: town
 blurb: "South of Levke, Andvik guards the approaches from Nashua."
-coordinates: [319, 299]
+coordinates: [319.3, 298.9]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4454"]
 relations:

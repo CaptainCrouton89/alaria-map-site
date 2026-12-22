@@ -3,7 +3,7 @@ id: "3042"
 name: "Tygoss"
 entityType: town
 blurb: "A mountain settlement in the Green Mountains themselves, Tygoss occupies a defensible position along one of the main passes."
-coordinates: [290, 259]
+coordinates: [290.3, 258.72]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4971"]
 relations:

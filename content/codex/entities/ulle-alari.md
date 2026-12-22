@@ -3,7 +3,7 @@ id: "3897"
 name: "Ulle Alari"
 entityType: town
 blurb: "A settlement on the western edge of the plateau where it meets the Mathavia Mountains."
-coordinates: [83, 452]
+coordinates: [83.35, 451.92]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L4249"]
 relations:

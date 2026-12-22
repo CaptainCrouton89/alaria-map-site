@@ -3,7 +3,7 @@ id: "3515"
 name: "Enera Savaci"
 entityType: poi
 blurb: "The fae court's seat at the heart of Amholia Greras, where Faesong pools thickest and condenses into the unnamed queen of the forest."
-coordinates: [40, 439]
+coordinates: [40.33, 439.37]
 zoomLevel: 5
 tags: ["poi", "fae", "sacred"]
 sources: ["all_sections_formatted/Upoceax.md#L1423"]

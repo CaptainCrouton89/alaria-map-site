@@ -3,7 +3,7 @@ id: "688"
 name: "Tiknurtir"
 entityType: town
 blurb: "A southern town near the Bejeweled Palace, positioned to watch the cursed structure without getting too close."
-coordinates: [234, 199]
+coordinates: [233.79, 198.52]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1777"]
 relations:

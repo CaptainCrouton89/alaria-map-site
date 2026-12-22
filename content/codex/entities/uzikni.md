@@ -3,7 +3,7 @@ id: "686"
 name: "Uzikni"
 entityType: town
 blurb: "A mountain town at one of the few reliable passes through the Gemstone Peaks."
-coordinates: [235, 194]
+coordinates: [234.61, 194.28]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1769"]
 relations:

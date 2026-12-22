@@ -3,7 +3,7 @@ id: "414"
 name: "Shipmarsh"
 entityType: city
 blurb: "The largest city in Adron after Adrak, built where the Tenori River meets the sea."
-coordinates: [311, 180]
+coordinates: [310.56, 180.26]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L158"]
 relations:

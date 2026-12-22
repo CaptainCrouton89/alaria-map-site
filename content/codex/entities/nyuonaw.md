@@ -3,7 +3,7 @@ id: "3043"
 name: "Nyuonaw"
 entityType: city
 blurb: "The largest settlement in Da Trang, Nyuonaw sits in a clearing in the central jungle along the Nuodyak."
-coordinates: [287, 263]
+coordinates: [286.56, 262.81]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4975"]
 relations:

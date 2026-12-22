@@ -3,7 +3,7 @@ id: "957"
 name: "Erebinthias"
 entityType: city
 blurb: "Hephake's northern fortress-city on the Argysis border—once a trade hub between dwarven kingdoms, now the military stronghold that watches dragon-occupied territory."
-coordinates: [276, 122]
+coordinates: [276.28, 121.97]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3326"]
 relations:

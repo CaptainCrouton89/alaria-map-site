@@ -3,7 +3,7 @@ id: "manual-mph6mog2-n4le9"
 name: "Stonetop Mines"
 entityType: ruins
 blurb: "A ruined mine on the Egül frontier, once worked jointly by Camaran and the Güli giants until the border tension closed it."
-coordinates: [307, 144]
+coordinates: [307.06, 144.33]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "477" }

@@ -3,7 +3,7 @@ id: "3684"
 name: "Dustforge"
 entityType: city
 blurb: "A city-state in the southeastern Luquihn Desert, built around Esedin Lake—a large oasis fed by underground aquifers."
-coordinates: [144, 429]
+coordinates: [143.84, 428.96]
 zoomLevel: 4
 tags: ["citystate", "settlement"]
 sources: ["all_sections_formatted/Upoceax.md#L2730"]

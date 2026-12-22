@@ -4,7 +4,7 @@ name: "Kerikos"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [321, 502]
+coordinates: [321.27, 502.27]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4619"]
 relations:

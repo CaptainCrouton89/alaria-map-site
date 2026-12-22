@@ -3,7 +3,7 @@ id: "manual-mphcvgcl-rt1fj"
 name: "White Oracle"
 entityType: poi
 blurb: "A seer who works a western surfacing of the Izzus time-seam, selling hard judgment to the pirate isles and owing Tarkhon nothing."
-coordinates: [62, 200]
+coordinates: [61.58, 200.49]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "4165" }

@@ -3,7 +3,7 @@ id: "953"
 name: "Phorysia"
 entityType: city
 blurb: "The capital city of Hephake, a major dwarven mining settlement with massive silver extraction operations."
-coordinates: [292, 130]
+coordinates: [291.52, 130.38]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3304"]
 relations:

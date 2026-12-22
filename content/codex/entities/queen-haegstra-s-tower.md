@@ -3,7 +3,7 @@ id: "294"
 name: "Queen Haegstra's Tower"
 entityType: ruins
 blurb: "A ruined fortress in the northwestern interior of Phyr Island, deep within the Jungle of Spines."
-coordinates: [586, 304]
+coordinates: [585.68, 303.74]
 zoomLevel: 5
 sources: ["all_sections_formatted/Ve.md#L2548"]
 relations:

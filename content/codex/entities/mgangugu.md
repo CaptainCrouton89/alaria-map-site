@@ -4,7 +4,7 @@ name: "Mgangugu"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [320, 521]
+coordinates: [319.94, 521.37]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4643"]
 relations:

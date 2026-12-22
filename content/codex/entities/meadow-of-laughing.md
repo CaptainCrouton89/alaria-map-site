@@ -3,7 +3,7 @@ id: "636"
 name: "Meadow of Laughing"
 entityType: wilderness
 blurb: "A strange region in the Oshkensi Plateau where the grass grows in patterns that, viewed from the right angle, look like faces frozen in mirth."
-coordinates: [253, 214]
+coordinates: [253.2, 213.37]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1531"]
 relations:

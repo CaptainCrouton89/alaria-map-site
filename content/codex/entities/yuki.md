@@ -3,7 +3,7 @@ id: "382"
 name: "Yuki"
 entityType: city
 blurb: "A fortified city-state in the Suki Hills, standing as the first line of defense against Krell expansion into Chimean territory."
-coordinates: [538, 257]
+coordinates: [538.36, 256.51]
 zoomLevel: 4
 tags: ["citystate", "ve", "frontier", "goblin"]
 sources: ["all_sections_formatted/Ve.md#L3375"]

@@ -3,7 +3,7 @@ id: "2734"
 name: "Tul Azreitnok"
 entityType: fortress
 blurb: "In the southern hills and dunes region of Kura stands Tul Azreitnok—a fortress and specialized academy dedicated to the study of midnight fire, a rare…"
-coordinates: [115, 250]
+coordinates: [115.36, 249.96]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2613"]
 relations:

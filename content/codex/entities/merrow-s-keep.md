@@ -3,7 +3,7 @@ id: "917"
 name: "Merrow's Keep"
 entityType: ruins
 blurb: "On the western slopes of the Aqueandrekons, overlooking Sorrow Lake, stand the ruins of Merrow's Keep."
-coordinates: [224, 82]
+coordinates: [224.36, 82.36]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L3047"]
 relations:

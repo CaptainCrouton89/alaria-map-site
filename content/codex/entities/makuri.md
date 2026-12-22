@@ -4,7 +4,7 @@ name: "Makuri"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [330, 522]
+coordinates: [329.52, 521.84]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4639"]
 relations:

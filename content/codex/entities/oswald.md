@@ -3,7 +3,7 @@ id: "3083"
 name: "Oswald"
 entityType: town
 blurb: "A western settlement in the jungle lowlands, near the border with Da Trang and Vystrilik."
-coordinates: [301, 265]
+coordinates: [301.15, 264.63]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5213"]
 relations:

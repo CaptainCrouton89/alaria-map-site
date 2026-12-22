@@ -3,7 +3,7 @@ id: "913"
 name: "Temple of Icefire"
 entityType: poi
 blurb: "North of Gymelstik (a goblin-dominated state) and south of the Aquendrakons mountains, at the convergence of water and fire leylines, stands the Temple of Icefire."
-coordinates: [231, 84]
+coordinates: [230.91, 83.82]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L3019"]
 relations:

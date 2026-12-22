@@ -3,7 +3,7 @@ id: "4217"
 name: "Firefell"
 entityType: ruins
 blurb: "The shattered remains of an ancient Neferati colony in the Ember Isles—a city that tried to harness volcanic power and paid the price."
-coordinates: [33, 228]
+coordinates: [32.82, 227.93]
 zoomLevel: 4
 tags: ["poi", "ruins"]
 sources: ["all_sections_formatted/Western_Isles.md#L549"]

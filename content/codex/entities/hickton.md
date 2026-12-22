@@ -3,7 +3,7 @@ id: "2796"
 name: "Hickton"
 entityType: town
 blurb: "Deeper in the forest, Hickton serves the hunting and trapping trade."
-coordinates: [85, 268]
+coordinates: [84.93, 268.11]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L3014"]
 relations:

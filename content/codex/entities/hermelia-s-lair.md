@@ -3,7 +3,7 @@ id: "1041"
 name: "Hermelia's Lair"
 entityType: ruins
 blurb: "Near the center of the Hellion Hills, built into the side of a collapsed volcanic cone, lies the ruin known as Hermelia's Lair."
-coordinates: [194, 113]
+coordinates: [194.44, 113.36]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3951"]
 relations:

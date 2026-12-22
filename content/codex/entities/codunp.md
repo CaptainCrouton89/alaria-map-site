@@ -3,7 +3,7 @@ id: "485"
 name: "Codunp"
 entityType: city
 blurb: "A city-state within Griselia."
-coordinates: [251, 138]
+coordinates: [251.2, 138.19]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L589"]

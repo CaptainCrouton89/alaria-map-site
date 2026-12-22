@@ -4,7 +4,7 @@ name: "Kyedibugyo"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [342, 544]
+coordinates: [341.97, 543.86]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4679"]
 relations:

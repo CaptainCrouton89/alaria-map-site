@@ -4,7 +4,7 @@ name: "Sennos"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in the Celedrim Plains."
-coordinates: [295, 98]
+coordinates: [295.15, 97.83]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L6001"]
 relations:

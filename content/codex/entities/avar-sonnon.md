@@ -3,7 +3,7 @@ id: "805"
 name: "Avar Sonnon"
 entityType: town
 blurb: "Eastern city, near the Crags of Geth and Griselia."
-coordinates: [239, 148]
+coordinates: [238.62, 147.83]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2450"]
 relations:

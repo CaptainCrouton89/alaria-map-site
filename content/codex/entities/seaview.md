@@ -3,7 +3,7 @@ id: "860"
 name: "Seaview"
 entityType: town
 blurb: "A settlement on Tykos's southeastern edge, overlooking open water."
-coordinates: [251, 203]
+coordinates: [250.67, 203.04]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2714"]
 relations:

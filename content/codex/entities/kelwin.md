@@ -3,7 +3,7 @@ id: "2776"
 name: "Kelwin"
 entityType: town
 blurb: "Controls the central passage through Labyrinth Sound—the Kelwin Throat, the most technically demanding stretch of navigation in the region."
-coordinates: [69, 260]
+coordinates: [68.98, 260.26]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2912"]
 relations:

@@ -3,7 +3,7 @@ id: "2927"
 name: "Vosx"
 entityType: town
 blurb: "The second city, positioned where the Jiji River approaches the coast."
-coordinates: [308, 315]
+coordinates: [308.3, 314.78]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4062"]
 relations:

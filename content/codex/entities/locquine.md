@@ -3,7 +3,7 @@ id: "224"
 name: "Locquine"
 entityType: city
 blurb: "A city-state deep in the jungles of southern Ve, ruled by pixies whose perception of reality has fundamentally diverged from that of other races."
-coordinates: [550, 241]
+coordinates: [550.47, 241.11]
 zoomLevel: 4
 tags: ["citystate", "ve", "pixie", "fae"]
 sources: ["all_sections_formatted/Ve.md#L1987"]

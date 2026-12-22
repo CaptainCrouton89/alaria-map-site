@@ -3,7 +3,7 @@ id: "3918"
 name: "Plainwatch"
 entityType: town
 blurb: "The frontier outpost, built on a ridge where the mountains give way to the plains."
-coordinates: [115, 520]
+coordinates: [114.7, 519.59]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L4383"]
 relations:

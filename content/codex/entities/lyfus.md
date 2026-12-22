@@ -3,7 +3,7 @@ id: "3054"
 name: "Lyfus"
 entityType: town
 blurb: "A central-western settlement at the edge of the Misty Marsh."
-coordinates: [288, 278]
+coordinates: [287.93, 277.94]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5046"]
 relations:

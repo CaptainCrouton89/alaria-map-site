@@ -3,7 +3,7 @@ id: "1871"
 name: "Kroikylo's Tomb"
 entityType: ruins
 blurb: "Located at the exact intersection of the force and void leylines on Terwin Lake, Kroikylo's Tomb is one of the most dangerous dungeons in Alaria."
-coordinates: [401, 530]
+coordinates: [401.27, 530.22]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L4059"]
 relations:

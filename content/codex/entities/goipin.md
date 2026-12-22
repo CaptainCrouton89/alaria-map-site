@@ -3,7 +3,7 @@ id: "1448"
 name: "Goipin"
 entityType: town
 blurb: "A strategic crossroads city in the central region, where the Tyura River commerce meets overland trade routes."
-coordinates: [253, 386]
+coordinates: [253.2, 385.59]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L531"]
 relations:

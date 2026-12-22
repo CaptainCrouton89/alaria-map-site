@@ -3,7 +3,7 @@ id: "3716"
 name: "Castle Alexandr"
 entityType: ruins
 blurb: "Castle Alexandr stands on a promontory overlooking the channel between Bonnetaz and the Strymün Isles—a fortress of dark stone utterly unlike the salt-and-bone architecture of…"
-coordinates: [199, 380]
+coordinates: [199.56, 380.13]
 zoomLevel: 5
 tags: ["poi", "fortress", "ruins"]
 sources: ["all_sections_formatted/Upoceax.md#L2960"]

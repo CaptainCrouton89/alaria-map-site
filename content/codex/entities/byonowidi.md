@@ -3,7 +3,7 @@ id: "2650"
 name: "Byonowidi"
 entityType: city
 blurb: "A Sharabha city-state in western Atriik, the only non-Kor monarchy in the confederation."
-coordinates: [130, 275]
+coordinates: [129.74, 275.19]
 zoomLevel: 4
 tags: ["citystate", "city", "state"]
 sources: ["all_sections_formatted/Rimihuica.md#L1902"]

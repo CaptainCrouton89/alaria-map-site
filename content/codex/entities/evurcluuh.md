@@ -3,7 +3,7 @@ id: "3044"
 name: "Evurcluuh"
 entityType: town
 blurb: "A southern town on the lower Nuodyak, near Da Trang's borders with Qet Yemani and New Chimea."
-coordinates: [285, 266]
+coordinates: [284.62, 266.09]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4979"]
 relations:

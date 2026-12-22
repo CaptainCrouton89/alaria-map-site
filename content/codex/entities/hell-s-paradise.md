@@ -3,7 +3,7 @@ id: "3023"
 name: "Hell's Paradise"
 entityType: town
 blurb: "The overland crystal road from New Chimea's coast to Vystrilik's passes: the richest haul on the Emerald Coast, and the deadliest."
-coordinates: [293, 266]
+coordinates: [293.25, 266.29]
 zoomLevel: 5
 atmosphere: dangerous
 sources: ["all_sections_formatted/Rimihuica.md#L4816"]

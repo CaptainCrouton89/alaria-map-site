@@ -4,7 +4,7 @@ name: "Mubegiri"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [338, 532]
+coordinates: [337.82, 532.04]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4671"]
 relations:

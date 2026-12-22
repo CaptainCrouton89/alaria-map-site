@@ -4,7 +4,7 @@ name: "Kapsayi"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [332, 520]
+coordinates: [331.8, 519.9]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4635"]
 relations:

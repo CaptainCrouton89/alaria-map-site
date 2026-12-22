@@ -3,7 +3,7 @@ id: "2683"
 name: "Melera Skeyad"
 entityType: ruins
 blurb: "Deep in the Green Wilds, where the Byzkus River curves around an ancient hill, stand the ruins of Melera Skeyad—\"Melera's Rest\" in the old tongue."
-coordinates: [208, 300]
+coordinates: [207.65, 300.34]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2145"]
 relations:

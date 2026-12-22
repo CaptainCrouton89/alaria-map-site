@@ -3,7 +3,7 @@ id: "3327"
 name: "Sivirine"
 entityType: town
 blurb: "The second city of Ethadia occupies the archipelago's northwest coast, facing the open Gindrik rather than the sheltered waters of the main harbor."
-coordinates: [197, 376]
+coordinates: [197.27, 376.48]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L7169"]
 relations:

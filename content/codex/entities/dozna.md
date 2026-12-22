@@ -3,7 +3,7 @@ id: "674"
 name: "Dozna"
 entityType: town
 blurb: "A town on the road toward Mkinti, positioned at the last comfortable stopping point before the gnomish mountains."
-coordinates: [234, 189]
+coordinates: [234.35, 189.06]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1701"]
 relations:

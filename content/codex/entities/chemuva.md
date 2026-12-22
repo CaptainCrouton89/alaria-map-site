@@ -3,7 +3,7 @@ id: "3123"
 name: "Chemuva"
 entityType: town
 blurb: "A central-southern town at the edge of Dreamroot Marsh."
-coordinates: [272, 273]
+coordinates: [272.41, 273.28]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5470"]
 relations:

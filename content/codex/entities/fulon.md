@@ -3,7 +3,7 @@ id: "2765"
 name: "Fulon"
 entityType: ruins
 blurb: "A fishing town of perhaps three thousand souls, nestled in a protected cove between the Hammer Points."
-coordinates: [87, 247]
+coordinates: [86.87, 247.39]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2848"]
 relations:

@@ -3,7 +3,7 @@ id: "885"
 name: "Solera"
 entityType: city
 blurb: "The capital, seat of the Soleri family."
-coordinates: [267, 150]
+coordinates: [266.85, 150.43]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L2860"]
 relations:

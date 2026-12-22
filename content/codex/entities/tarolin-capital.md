@@ -3,7 +3,7 @@ id: "19"
 name: "Tarolin (Capital)"
 entityType: city
 blurb: "The seat of the Grand Imperial Ecclesiarch sits where the Honor River bends through the heart of Avalon."
-coordinates: [507, 247]
+coordinates: [507.0, 247.13]
 zoomLevel: 4
 sources: ["all_sections_formatted/Ve.md#L166"]
 relations:

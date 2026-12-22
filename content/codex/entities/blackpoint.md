@@ -3,7 +3,7 @@ id: "3451"
 name: "Blackpoint"
 entityType: poi
 blurb: "The salvage town that grew up to service Shredwreck sits on a volcanic headland overlooking the wreck site."
-coordinates: [58, 294]
+coordinates: [58.12, 293.86]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L871"]
 relations:

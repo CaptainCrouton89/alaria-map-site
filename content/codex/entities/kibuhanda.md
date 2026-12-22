@@ -4,7 +4,7 @@ name: "Kibuhanda"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [317, 510]
+coordinates: [317.51, 510.31]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4615"]
 relations:

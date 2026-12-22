@@ -3,7 +3,7 @@ id: "2729"
 name: "Bani Bari"
 entityType: city
 blurb: "The capital of Kura sits at the heart of the nation, carefully positioned to straddle the Ley Line of Fire."
-coordinates: [114, 240]
+coordinates: [114.47, 239.76]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L2571"]
 relations:

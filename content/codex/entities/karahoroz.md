@@ -3,7 +3,7 @@ id: "24"
 name: "Karahoroz"
 entityType: city
 blurb: "Avalon's eastern city, Karahoroz sits where the Honor River approaches Dern."
-coordinates: [520, 244]
+coordinates: [520.07, 243.86]
 zoomLevel: 5
 sources: ["all_sections_formatted/Ve.md#L212"]
 relations:

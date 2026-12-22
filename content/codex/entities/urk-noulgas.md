@@ -3,7 +3,7 @@ id: "2855"
 name: "Urk Noulgas"
 entityType: ruins
 blurb: "On the southwest point of the Wyrm Teeth stands Urk Noulgas—a ruined fortress that was once home to the Keeper of the Wyrms."
-coordinates: [129, 254]
+coordinates: [128.73, 254.21]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L3500"]
 relations:

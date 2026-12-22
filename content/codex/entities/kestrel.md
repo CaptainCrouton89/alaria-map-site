@@ -3,7 +3,7 @@ id: "773"
 name: "Kestrel"
 entityType: town
 blurb: "Another tree-settlement, positioned between the two forests."
-coordinates: [212, 165]
+coordinates: [212.08, 164.93]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2296"]
 relations:

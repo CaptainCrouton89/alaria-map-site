@@ -3,7 +3,7 @@ id: "3040"
 name: "Tunrrus"
 entityType: town
 blurb: "A fortified town in the northern jungle, positioned near the approaches to the Green Mountain passes."
-coordinates: [283, 258]
+coordinates: [282.68, 258.04]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4963"]
 relations:

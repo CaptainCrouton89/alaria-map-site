@@ -3,7 +3,7 @@ id: "2597"
 name: "Al Maqlubah"
 entityType: city
 blurb: "Built on the rim of the volcanic basin that contains the Pit of First Fire, Al Maqlubah is a city that exists in constant awareness of…"
-coordinates: [90, 237]
+coordinates: [90.12, 236.87]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L1370"]
 relations:

@@ -3,7 +3,7 @@ id: "951"
 name: "Gülheim"
 entityType: fortress
 blurb: "Massive fortress built for Filgerran II, king of the Güli giants."
-coordinates: [312, 141]
+coordinates: [312.23, 141.28]
 zoomLevel: 5
 tags: ["poi"]
 sources: ["all_sections_formatted/Clueanda.md#L3294"]

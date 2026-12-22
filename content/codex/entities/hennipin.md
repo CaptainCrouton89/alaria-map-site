@@ -3,7 +3,7 @@ id: "2777"
 name: "Hennipin"
 entityType: town
 blurb: "Controls the southern passage into Corpse Bay—the Hennipin Gate."
-coordinates: [73, 258]
+coordinates: [73.21, 257.71]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2918"]
 relations:

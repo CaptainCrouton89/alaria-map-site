@@ -3,7 +3,7 @@ id: "3681"
 name: "Temple of Bryn"
 entityType: ruins
 blurb: "Ruins of a Bryn sun-temple in the foothills north of Belu Jenari, scoured when the volcano formed but its light leyline still dangerously live."
-coordinates: [125, 416]
+coordinates: [125.36, 416.43]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L2710"]
 relations:

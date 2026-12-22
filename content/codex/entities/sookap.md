@@ -3,7 +3,7 @@ id: "4454"
 name: "Sookap"
 entityType: town
 blurb: "A fishing village where the Sovia widens into lazy pools."
-coordinates: [75, 320]
+coordinates: [74.77, 320.28]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L857"]
 relations:

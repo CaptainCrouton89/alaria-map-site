@@ -3,7 +3,7 @@ id: "574"
 name: "Gamgara"
 entityType: town
 blurb: "The capital, a surface settlement above the main mine complex."
-coordinates: [193, 167]
+coordinates: [192.99, 166.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1115"]
 relations:

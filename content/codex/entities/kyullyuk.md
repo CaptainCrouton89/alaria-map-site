@@ -3,7 +3,7 @@ id: "4426"
 name: "Kyullyuk"
 entityType: town
 blurb: "In the heart of the Murderwood, the survivors built a town."
-coordinates: [98, 393]
+coordinates: [97.69, 392.86]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L669"]
 relations:

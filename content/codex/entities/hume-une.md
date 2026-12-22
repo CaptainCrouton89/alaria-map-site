@@ -3,7 +3,7 @@ id: "133"
 name: "Hume Une"
 entityType: ruins
 blurb: "Ruins of a Kor colony on the largest of the Estri Islands."
-coordinates: [487, 195]
+coordinates: [486.92, 195.15]
 zoomLevel: 4
 sources: ["all_sections_formatted/Ve.md#L1191"]
 relations:

@@ -3,7 +3,7 @@ id: "323"
 name: "Mu (Capital)"
 entityType: city
 blurb: "Sestros's whitewashed capital on Nuin Bay: palace-temple of the Spoken Throne, archive of the prophecy-journals, and the foremost market for Sestran silk."
-coordinates: [482, 235]
+coordinates: [481.8, 234.52]
 zoomLevel: 4
 sources: ["all_sections_formatted/Ve.md#L2870"]
 relations:

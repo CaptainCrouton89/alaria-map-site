@@ -3,7 +3,7 @@ id: "1316"
 name: "Circle of Stone"
 entityType: poi
 blurb: "Like Stonehenge but far more imposing—colossal stones arranged in an ancient circle, each stone unbreakable and emanating massive magical power."
-coordinates: [82, 81]
+coordinates: [82.16, 80.98]
 zoomLevel: 5
 atmosphere: ancient
 sources: ["all_sections_formatted/Clueanda.md#L6187"]

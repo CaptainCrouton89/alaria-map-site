@@ -3,7 +3,7 @@ id: "3192"
 name: "Ageito"
 entityType: town
 blurb: "The eastern anchor."
-coordinates: [292, 353]
+coordinates: [291.53, 352.65]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5984"]
 relations:

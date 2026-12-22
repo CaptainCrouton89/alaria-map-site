@@ -3,7 +3,7 @@ id: "1789"
 name: "Serisa's Palace"
 entityType: ruins
 blurb: "The crumbling fortress of a pirate queen who made a bargain with the deep—and whose heir broke it."
-coordinates: [313, 426]
+coordinates: [313.09, 426.38]
 zoomLevel: 5
 weight: major
 atmosphere: cursed

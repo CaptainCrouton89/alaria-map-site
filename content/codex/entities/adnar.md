@@ -3,7 +3,7 @@ id: "manual-mphr471a-m34fc"
 name: "Adnar"
 entityType: town
 blurb: "Erasnus's southern grain port, swollen with refugees from the silvertongue plague; its failed grain bond is now the case that may break the Alliance."
-coordinates: [275, 146]
+coordinates: [274.97, 145.88]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "529" }

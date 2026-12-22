@@ -3,7 +3,7 @@ id: "1447"
 name: "Lekia"
 entityType: city
 blurb: "The cultural co-capital, a coastal city on Whitefin Bay famous for its amphitheaters, festival grounds, and the Philosopher's Wharf—a long stone pier where Scalawag thinkers…"
-coordinates: [259, 392]
+coordinates: [258.76, 392.35]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L523"]
 relations:

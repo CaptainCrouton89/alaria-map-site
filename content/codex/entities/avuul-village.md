@@ -3,7 +3,7 @@ id: "2434"
 name: "Avuul (Village)"
 entityType: town
 blurb: "Population: ~180"
-coordinates: [336, 561]
+coordinates: [335.87, 561.35]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8756"]
 relations:

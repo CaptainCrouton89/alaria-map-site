@@ -3,7 +3,7 @@ id: "3211"
 name: "Skyreach"
 entityType: ruins
 blurb: "A fortress carved into a high mountain saddle, built in a style that predates the Sylthik city-states by centuries."
-coordinates: [363, 344]
+coordinates: [363.36, 344.43]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L6153"]
 relations:

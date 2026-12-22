@@ -3,7 +3,7 @@ id: "manual-mphbxx52-8k3hb"
 name: "Bank of Infindior"
 entityType: poi
 blurb: "The material-world door to the Bank of Infindior, the time-stilled vault where the great houses keep what must never be reached."
-coordinates: [361, 146]
+coordinates: [361.03, 146.23]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "405" }

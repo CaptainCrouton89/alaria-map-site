@@ -3,7 +3,7 @@ id: "658"
 name: "Towers of Ederhi"
 entityType: ruins
 blurb: "Ancient spires of fused glass rising from the Jahazai sands."
-coordinates: [213, 181]
+coordinates: [212.88, 181.4]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1623"]
 relations:

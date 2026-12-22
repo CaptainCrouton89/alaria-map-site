@@ -4,7 +4,7 @@ name: "Vassum"
 entityType: city
 tags: ["citystate"]
 blurb: "The northwestern city-state, positioned where Moonwood meets Jungula Serpentine."
-coordinates: [353, 343]
+coordinates: [353.48, 342.86]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L6279"]
 relations:

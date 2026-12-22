@@ -3,7 +3,7 @@ id: "1912"
 name: "Dalibela"
 entityType: city
 blurb: "A city-state in Dalizi."
-coordinates: [315, 482]
+coordinates: [315.32, 481.76]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Aboyinzu.md#L4437"]

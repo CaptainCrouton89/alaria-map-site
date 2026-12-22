@@ -3,7 +3,7 @@ id: "3591"
 name: "Ot'Pelyon"
 entityType: ruins
 blurb: "A ruined mining village in Tomgryir Eror, within Deo Esari's territory."
-coordinates: [68, 452]
+coordinates: [67.83, 451.66]
 zoomLevel: 5
 tags: ["village", "ruins", "contaminated"]
 sources: ["all_sections_formatted/Upoceax.md#L2062"]

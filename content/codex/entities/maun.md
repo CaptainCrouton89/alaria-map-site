@@ -4,7 +4,7 @@ name: "Maun"
 entityType: city
 tags: ["citystate"]
 blurb: "A dwarven city-state on the southern coast of SW Urok, famous for its School of Music and Theater."
-coordinates: [78, 368]
+coordinates: [77.95, 367.59]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L1105"]
 relations:

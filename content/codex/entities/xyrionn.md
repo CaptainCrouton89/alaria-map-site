@@ -3,7 +3,7 @@ id: "3255"
 name: "Xyrionn"
 entityType: ruins
 blurb: "In the hills at the center of Lethos stands a tree stump the size of a castle."
-coordinates: [317, 347]
+coordinates: [317.22, 346.81]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L6467"]
 relations:

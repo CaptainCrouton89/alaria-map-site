@@ -3,7 +3,7 @@ id: "2791"
 name: "Al Muqlib"
 entityType: town
 blurb: "Upriver from Al Khamilah, Al Muqlib sits where the river narrows enough to bridge."
-coordinates: [104, 246]
+coordinates: [104.46, 245.81]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2992"]
 relations:

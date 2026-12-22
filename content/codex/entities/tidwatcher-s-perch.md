@@ -3,7 +3,7 @@ id: "manual-mph5mc6n-wgq95"
 name: "Tidwatcher's Perch"
 entityType: poi
 blurb: ""
-coordinates: [567, 423]
+coordinates: [566.55, 423.31]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "2306" }

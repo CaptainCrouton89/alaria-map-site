@@ -3,7 +3,7 @@ id: "556"
 name: "Gemecas"
 entityType: ruins
 blurb: "Statues of redgold built by the dwarves who once lived here."
-coordinates: [340, 157]
+coordinates: [339.71, 157.14]
 zoomLevel: 5
 tags: ["poi"]
 sources: ["all_sections_formatted/Clueanda.md#L995"]

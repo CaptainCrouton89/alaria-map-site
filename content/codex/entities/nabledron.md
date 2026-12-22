@@ -3,7 +3,7 @@ id: "4004"
 name: "Nabledron"
 entityType: ruins
 blurb: "A ruined fortress on Wycendeula's eastern coast, built at the intersection of the force and fire leylines where they cross into God's Bathtub."
-coordinates: [164, 486]
+coordinates: [163.59, 486.34]
 zoomLevel: 5
 tags: ["fortress", "ruins", "poi", "leyline"]
 sources: ["all_sections_formatted/Upoceax.md#L5268"]

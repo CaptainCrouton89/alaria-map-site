@@ -3,7 +3,7 @@ id: "4455"
 name: "Yift"
 entityType: town
 blurb: "The village closest to Glezamos, practically a suburb of the capital."
-coordinates: [74, 319]
+coordinates: [74.24, 318.57]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L861"]
 relations:

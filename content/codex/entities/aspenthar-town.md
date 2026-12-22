@@ -3,7 +3,7 @@ id: "2446"
 name: "Aspenthar (Town)"
 entityType: town
 blurb: "Population: ~900"
-coordinates: [320, 558]
+coordinates: [319.75, 558.16]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8871"]
 relations:

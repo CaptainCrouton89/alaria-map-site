@@ -3,7 +3,7 @@ id: "3853"
 name: "Drigard Gakh"
 entityType: ruins
 blurb: "A ruined city-state on the Xeltri Plateau, destroyed by hill giants."
-coordinates: [84, 437]
+coordinates: [84.29, 437.37]
 zoomLevel: 4
 tags: ["city", "ruin"]
 sources: ["all_sections_formatted/Upoceax.md#L4005"]

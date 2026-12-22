@@ -3,7 +3,7 @@ id: "3816"
 name: "Salt Tomb"
 entityType: ruins
 blurb: "On the western shore of Deadman's Lake stands the Salt Tomb, a burial structure made entirely of salt blocks, gleaming white against the dark water."
-coordinates: [122, 477]
+coordinates: [121.74, 476.87]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L3770"]
 relations:

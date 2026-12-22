@@ -3,7 +3,7 @@ id: "4451"
 name: "Glezamos"
 entityType: city
 blurb: "The current capital of Zelidia sprawls across both banks of the Sovia, connected by bridges woven from living vines."
-coordinates: [76, 317]
+coordinates: [75.62, 317.22]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L843"]
 relations:

@@ -3,7 +3,7 @@ id: "1450"
 name: "Uara"
 entityType: town
 blurb: "An eastern coastal town on Whitefin Bay, traditionally focused on fishing and salt-drying."
-coordinates: [261, 390]
+coordinates: [261.16, 390.34]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L543"]
 relations:

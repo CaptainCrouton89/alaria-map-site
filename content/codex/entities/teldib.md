@@ -3,7 +3,7 @@ id: "4438"
 name: "Teldib"
 entityType: town
 blurb: "The great port on the Bay of Roule, Teldib is the commercial and naval heart of southern Roule."
-coordinates: [100, 394]
+coordinates: [100.36, 394.39]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L753"]
 relations:

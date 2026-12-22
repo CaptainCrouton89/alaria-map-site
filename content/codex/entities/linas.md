@@ -3,7 +3,7 @@ id: "3404"
 name: "Linas"
 entityType: city
 blurb: "A city-state on the Seacleft Coast."
-coordinates: [61, 267]
+coordinates: [60.66, 267.15]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Upoceax.md#L491"]

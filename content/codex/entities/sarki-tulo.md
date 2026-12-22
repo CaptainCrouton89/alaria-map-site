@@ -3,7 +3,7 @@ id: "3557"
 name: "Sarki Tulo"
 entityType: poi
 blurb: "The only significant settlement in Kirthdron Soytas."
-coordinates: [72, 454]
+coordinates: [72.01, 453.8]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L1794"]
 relations:

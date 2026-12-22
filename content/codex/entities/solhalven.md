@@ -4,7 +4,7 @@ name: "Solhalven"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state north of the Blistering Mountains, home to the valkyries."
-coordinates: [331, 42]
+coordinates: [331.28, 42.33]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L5903"]
 relations:

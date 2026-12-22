@@ -3,7 +3,7 @@ id: "2779"
 name: "Port Echo"
 entityType: city
 blurb: "The largest settlement on the Beak, named for the acoustic phenomenon in its harbor."
-coordinates: [79, 268]
+coordinates: [78.71, 267.84]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2928"]
 relations:

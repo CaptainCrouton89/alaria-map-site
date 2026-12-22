@@ -3,7 +3,7 @@ id: "4436"
 name: "Kabilcuz"
 entityType: town
 blurb: "The oldest port in Roule, Kabilcuz on the northwestern coast is where halfling colonists first made landfall three centuries ago."
-coordinates: [95, 385]
+coordinates: [94.79, 385.01]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L737"]
 relations:

@@ -3,7 +3,7 @@ id: "928"
 name: "Stormfather"
 entityType: ruins
 blurb: "In the Blueshale Peaks dwells Stormfather, an earth-attuned cyclops of tremendous power."
-coordinates: [241, 106]
+coordinates: [241.37, 105.52]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3111"]
 relations:

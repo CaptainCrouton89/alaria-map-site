@@ -3,7 +3,7 @@ id: "3447"
 name: "Shredwreck"
 entityType: ruins
 blurb: "The scattered remains of the Golden Sovereignty, a treasure galleon that went down in the waters near the Golem's Teeth three generations ago."
-coordinates: [56, 293]
+coordinates: [55.6, 292.95]
 zoomLevel: 5
 tags: ["shipwreck", "poi", "salvage"]
 sources: ["all_sections_formatted/Upoceax.md#L839"]

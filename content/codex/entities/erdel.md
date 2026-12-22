@@ -3,7 +3,7 @@ id: "538"
 name: "Erdel"
 entityType: city
 blurb: "Use water and jungle plants to make dyes."
-coordinates: [272, 258]
+coordinates: [272.44, 257.98]
 zoomLevel: 4
 tags: ["citystate"]
 sources: ["all_sections_formatted/Clueanda.md#L905"]

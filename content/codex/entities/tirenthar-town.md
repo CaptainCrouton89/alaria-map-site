@@ -3,7 +3,7 @@ id: "2447"
 name: "Tirenthar (Town)"
 entityType: town
 blurb: "Population: ~800"
-coordinates: [320, 561]
+coordinates: [319.54, 560.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8877"]
 relations:

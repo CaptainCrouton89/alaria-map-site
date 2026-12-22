@@ -3,7 +3,7 @@ id: "747"
 name: "Doga"
 entityType: town
 blurb: "The only coastal settlement of any size, positioned on Pii's western shore."
-coordinates: [283, 207]
+coordinates: [282.8, 206.62]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2126"]
 relations:

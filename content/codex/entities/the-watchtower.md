@@ -3,7 +3,7 @@ id: "1293"
 name: "The Watchtower"
 entityType: town
 blurb: "A grim settlement clinging to a sheltered valley at the western edge of the Pelmar Mountains, visible from the approaches to Wind Gap."
-coordinates: [202, 15]
+coordinates: [201.79, 15.33]
 zoomLevel: 5
 tags: ["settlement", "penal colony", "mystery"]
 sources: ["all_sections_formatted/Clueanda.md#L6017"]

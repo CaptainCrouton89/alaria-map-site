@@ -25,5 +25,5 @@ export const MENTION_SCAN_SKIP_NAMES = new Set<string>([
   // magic-element names — collide with everyday prose
   'water', 'time', 'light', 'fire', 'air', 'force', 'earth', 'void',
   // extraction-artifact / generic-noun entity names
-  'era', 'states', 'brown', 'freed',
+  'era', 'states', 'brown', 'freed', 'lush', 'mote', 'shrug',
 ]);

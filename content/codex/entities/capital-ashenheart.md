@@ -3,7 +3,7 @@ id: "2615"
 name: "El Djele"
 entityType: city
 blurb: "Yaif's capital is built into the slopes of an extinct volcano, its buildings carved from the same dark stone that surrounds it."
-coordinates: [105, 225]
+coordinates: [104.76, 225.27]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L1590"]
 relations:

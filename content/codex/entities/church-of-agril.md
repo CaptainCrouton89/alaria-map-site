@@ -3,7 +3,7 @@ id: "964"
 name: "Church of Agril"
 entityType: poi
 blurb: "The easternmost church, closest to the Myorna border, honors the stone-father aspect—endurance, patience, and the slow wisdom that comes from centuries of contemplation."
-coordinates: [292, 127]
+coordinates: [292.35, 126.8]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3374"]
 relations:

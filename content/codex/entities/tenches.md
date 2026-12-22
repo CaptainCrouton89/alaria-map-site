@@ -3,7 +3,7 @@ id: "1729"
 name: "Tenches"
 entityType: city
 blurb: "A city-state at the heart of Mikisapi Forest, built around an ancient grove that the trees have never reclaimed."
-coordinates: [302, 464]
+coordinates: [301.52, 464.16]
 zoomLevel: 4
 tags: ["citystate", "nation", "neutral"]
 sources: ["all_sections_formatted/Aboyinzu.md#L2840"]

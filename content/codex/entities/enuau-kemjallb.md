@@ -3,7 +3,7 @@ id: "1555"
 name: "Enuau Kemjallb"
 entityType: city
 blurb: "The radiant House of the Sun—a golden city-state of the Kryaaji sun elves, forbidden to outsiders."
-coordinates: [276, 417]
+coordinates: [275.83, 416.91]
 zoomLevel: 4
 tags: ["citystate"]
 sources: ["all_sections_formatted/Aboyinzu.md#L1424"]

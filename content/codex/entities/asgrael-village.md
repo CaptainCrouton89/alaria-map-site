@@ -3,7 +3,7 @@ id: "2423"
 name: "Asgrael (Village)"
 entityType: town
 blurb: "Population: ~250"
-coordinates: [342, 563]
+coordinates: [342.43, 562.61]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8650"]
 relations:

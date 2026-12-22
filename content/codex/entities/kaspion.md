@@ -3,7 +3,7 @@ id: "2771"
 name: "Kaspion"
 entityType: ruins
 blurb: "The old capital of Mueras, built on a dramatic headland overlooking Corpse Bay."
-coordinates: [84, 264]
+coordinates: [83.69, 264.64]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2878"]
 relations:

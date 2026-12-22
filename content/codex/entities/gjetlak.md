@@ -3,7 +3,7 @@ id: "3041"
 name: "Gjetlak"
 entityType: town
 blurb: "A settlement on the upper Nuodyak River, Gjetlak functions as a waypoint between Tunrrus and the interior."
-coordinates: [285, 260]
+coordinates: [284.87, 259.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4967"]
 relations:

@@ -3,7 +3,7 @@ id: "2422"
 name: "Bejakørn (Town)"
 entityType: town
 blurb: "Population: ~600"
-coordinates: [344, 561]
+coordinates: [343.64, 561.23]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8642"]
 relations:

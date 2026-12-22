@@ -3,7 +3,7 @@ id: "996"
 name: "Temple of the Wind"
 entityType: poi
 blurb: "High in the Mountains Semaphois stands the wind-racked, abandoned Temple of the Wind."
-coordinates: [160, 86]
+coordinates: [160.32, 85.79]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3597"]
 relations:

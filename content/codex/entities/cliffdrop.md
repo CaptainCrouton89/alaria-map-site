@@ -3,7 +3,7 @@ id: "2772"
 name: "Cliffdrop"
 entityType: ruins
 blurb: "The execution cliffs adjacent to Kaspion, where Kasper's \"traitors\" were thrown to their deaths."
-coordinates: [84, 265]
+coordinates: [84.11, 264.88]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2886"]
 relations:

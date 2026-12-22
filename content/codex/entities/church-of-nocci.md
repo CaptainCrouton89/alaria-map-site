@@ -3,7 +3,7 @@ id: "963"
 name: "Church of Nocci"
 entityType: poi
 blurb: "Positioned in the central passes, the Church of Nocci serves the warrior aspect—honor in battle, protection of the weak, and the righteous fury of the…"
-coordinates: [287, 126]
+coordinates: [287.37, 126.25]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3366"]
 relations:

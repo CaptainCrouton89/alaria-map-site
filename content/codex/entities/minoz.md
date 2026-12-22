@@ -3,7 +3,7 @@ id: "531"
 name: "Minoz"
 entityType: city
 blurb: "Major city in the east, near the Camaran border."
-coordinates: [284, 142]
+coordinates: [284.09, 142.09]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L877"]
 relations:

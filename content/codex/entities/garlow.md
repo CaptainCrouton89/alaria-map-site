@@ -3,7 +3,7 @@ id: "137"
 name: "Garlow"
 entityType: city
 blurb: "The industrial heart of the Twin Cities, Garlow produces the weapons, traps, and supplies that keep Yuki's defenses functional."
-coordinates: [541, 260]
+coordinates: [541.05, 259.67]
 zoomLevel: 4
 tags: ["citystate", "ve", "frontier", "industry"]
 sources: ["all_sections_formatted/Ve.md#L1222"]

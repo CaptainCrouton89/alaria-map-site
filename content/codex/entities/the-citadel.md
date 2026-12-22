@@ -3,7 +3,7 @@ id: "3932"
 name: "The Citadel"
 entityType: ruins
 blurb: "At the heart of the Carcass Hills stands the ruin of an ancient city-state, known simply as The Citadel."
-coordinates: [97, 530]
+coordinates: [97.17, 530.25]
 zoomLevel: 4
 sources: ["all_sections_formatted/Upoceax.md#L4519"]
 relations:

@@ -3,7 +3,7 @@ id: "4437"
 name: "Samandoken"
 entityType: town
 blurb: "The western port of Samandoken faces the Inside Passage and serves as Roule's administrative center for Nylos."
-coordinates: [91, 392]
+coordinates: [90.89, 391.84]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L745"]
 relations:

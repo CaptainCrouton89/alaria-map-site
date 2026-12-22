@@ -3,7 +3,7 @@ id: "684"
 name: "Zunuki"
 entityType: city
 blurb: "The second city, traditionally controlled by one of the now-headless houses."
-coordinates: [230, 197]
+coordinates: [230.01, 196.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1761"]
 relations:

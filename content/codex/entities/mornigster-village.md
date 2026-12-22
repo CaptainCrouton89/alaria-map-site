@@ -3,7 +3,7 @@ id: "2448"
 name: "Mornigster (Village)"
 entityType: town
 blurb: "Population: ~300"
-coordinates: [320, 553]
+coordinates: [319.71, 553.03]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L8883"]
 relations:

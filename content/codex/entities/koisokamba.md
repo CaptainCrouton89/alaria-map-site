@@ -4,7 +4,7 @@ name: "Koisokamba"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [345, 521]
+coordinates: [344.83, 521.2]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4687"]
 relations:

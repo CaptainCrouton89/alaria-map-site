@@ -3,7 +3,7 @@ id: "949"
 name: "Gruthnik's Rest"
 entityType: ruins
 blurb: "At the northern edge of Gymlstik, where the mountains begin their descent toward the Temple of Icefire, lies Gruthnik's Rest—a flat-topped peak that serves as…"
-coordinates: [230, 92]
+coordinates: [230.22, 91.65]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3282"]
 relations:

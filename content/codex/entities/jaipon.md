@@ -3,7 +3,7 @@ id: "197"
 name: "Jaipon"
 entityType: ruins
 blurb: "The ruined fortress-city of Jaipon stands at the edge of Blisterswamp, its towers still visible above the jungle canopy after two centuries of abandonment."
-coordinates: [539, 273]
+coordinates: [538.81, 272.54]
 zoomLevel: 5
 tags: ["ruins", "fortress", "ve", "krell"]
 aliases: ["The Jaipon Ruins"]

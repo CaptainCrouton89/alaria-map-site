@@ -4,7 +4,7 @@ name: "Wetu"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [325, 504]
+coordinates: [324.69, 503.66]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4623"]
 relations:

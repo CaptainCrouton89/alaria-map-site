@@ -3,7 +3,7 @@ id: "2793"
 name: "Sirm al Banna"
 entityType: town
 blurb: "A village on a tributary stream, Sirm al Banna is known for its date palms—the finest in the Sal'emri region."
-coordinates: [103, 242]
+coordinates: [102.59, 241.99]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L3000"]
 relations:

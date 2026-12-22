@@ -3,7 +3,7 @@ id: "4109"
 name: "Ekri Towers"
 entityType: fortress
 blurb: "Twin spires of dark stone rising from the ice plain between Morelous and the Selengreyb Plateau—the only structures in Venalthier's interior, standing where no structures…"
-coordinates: [57, 605]
+coordinates: [56.97, 605.75]
 zoomLevel: 5
 tags: ["ruins", "poi", "geography"]
 sources: ["all_sections_formatted/Upoceax.md#L6245"]

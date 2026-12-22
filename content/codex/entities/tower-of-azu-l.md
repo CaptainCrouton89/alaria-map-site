@@ -3,7 +3,7 @@ id: "1317"
 name: "Tower of Azül"
 entityType: fortress
 blurb: "Where the Beathamuir River crosses a water leyline, the Tower of Azül rises from an island in the river's center."
-coordinates: [175, 50]
+coordinates: [175.5, 49.91]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6193"]
 relations:

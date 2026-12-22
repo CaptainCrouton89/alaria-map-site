@@ -3,7 +3,7 @@ id: "427"
 name: "Tephrakus"
 entityType: city
 blurb: "The capital city, built at the base of the Black Hills near Tepheranos's lair."
-coordinates: [250, 124]
+coordinates: [250.08, 124.25]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L224"]
 relations:

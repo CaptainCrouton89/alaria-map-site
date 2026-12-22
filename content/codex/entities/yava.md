@@ -3,7 +3,7 @@ id: "3278"
 name: "Yava"
 entityType: town
 blurb: "The largest city on Pesalolo, at the island's southwestern tip where the Ryujilin Hills meet the sea."
-coordinates: [152, 387]
+coordinates: [152.02, 386.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L6708"]
 relations:

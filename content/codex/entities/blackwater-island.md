@@ -3,7 +3,7 @@ id: "4281"
 name: "Blackwater Island"
 entityType: fortress
 blurb: "North of the main island, Blackwater takes its name from the dark, deep waters of its harbor."
-coordinates: [68, 191]
+coordinates: [67.64, 190.93]
 zoomLevel: 5
 sources: ["all_sections_formatted/Western_Isles.md#L1206"]
 relations:

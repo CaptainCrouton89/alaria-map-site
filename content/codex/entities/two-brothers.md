@@ -3,7 +3,7 @@ id: "958"
 name: "Two Brothers"
 entityType: ruins
 blurb: "A distinctive pair of peaks north of Erebinthias, visible for miles along the approaches to Argysis."
-coordinates: [274, 118]
+coordinates: [274.16, 118.37]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3334"]
 relations:

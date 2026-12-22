@@ -3,7 +3,7 @@ id: "840"
 name: "Oakheart"
 entityType: town
 blurb: "A town near Blue Lake, surrounded by old-growth forest."
-coordinates: [272, 188]
+coordinates: [272.34, 187.79]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2626"]
 relations:

@@ -4,7 +4,7 @@ name: "Muyinba"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [326, 481]
+coordinates: [325.6, 481.37]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4523"]
 relations:

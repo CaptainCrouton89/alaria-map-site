@@ -3,7 +3,7 @@ id: "1446"
 name: "Tadinu"
 entityType: city
 blurb: "The administrative co-capital of Poum Titch, an inland city of limestone warrens and bureaucratic complexity."
-coordinates: [253, 389]
+coordinates: [252.61, 388.49]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L515"]
 relations:

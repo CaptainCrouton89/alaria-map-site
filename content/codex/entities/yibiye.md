@@ -3,7 +3,7 @@ id: "3786"
 name: "Yibiye"
 entityType: city
 blurb: "The warded city, where ancient magic guards the harbor and old grudges run deeper than the sea."
-coordinates: [206, 413]
+coordinates: [206.51, 413.21]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation", "free-isles"]
 sources: ["all_sections_formatted/Upoceax.md#L3555"]

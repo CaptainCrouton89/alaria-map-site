@@ -3,7 +3,7 @@ id: "988"
 name: "Dragon Spout"
 entityType: poi
 blurb: "Located in the plains north of Shazuihn and southwest of the Scorches (a region of hotsprings and geysers), Dragon Spout is a site where the…"
-coordinates: [161, 151]
+coordinates: [161.36, 151.16]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3544"]
 relations:

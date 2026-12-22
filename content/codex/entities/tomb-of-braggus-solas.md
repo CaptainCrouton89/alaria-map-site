@@ -3,7 +3,7 @@ id: "3775"
 name: "Tomb of Braggus Solas"
 entityType: ruins
 blurb: "Dungeon tomb of the greatest light mage to have ever lived."
-coordinates: [209, 424]
+coordinates: [209.22, 424.04]
 zoomLevel: 5
 tags: ["poi", "dungeon"]
 sources: ["all_sections_formatted/Upoceax.md#L3491"]

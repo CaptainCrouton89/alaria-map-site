@@ -3,7 +3,7 @@ id: "manual-mpha89oe-xtqya"
 name: "Dazzal Grien"
 entityType: town
 blurb: ""
-coordinates: [160, 170]
+coordinates: [159.69, 169.66]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "1137" }

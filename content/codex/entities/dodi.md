@@ -3,7 +3,7 @@ id: "95"
 name: "Dodi"
 entityType: city
 blurb: "The capital city of Dern."
-coordinates: [523, 253]
+coordinates: [523.03, 253.47]
 zoomLevel: 4
 tags: ["city", "capital"]
 sources: ["all_sections_formatted/Ve.md#L839"]

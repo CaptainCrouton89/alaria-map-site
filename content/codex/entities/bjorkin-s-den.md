@@ -3,7 +3,7 @@ id: "3977"
 name: "Bjorkin's Den"
 entityType: poi
 blurb: "In the heart of Fylvrae Sylvrym, where the Twilight River bends north, lies the territory of Bjorkin—a void-attuned werewolf overlord who rules the most powerful…"
-coordinates: [92, 493]
+coordinates: [91.93, 492.98]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L5002"]
 relations:

@@ -3,7 +3,7 @@ id: "1336"
 name: "Last Chance"
 entityType: ruins
 blurb: "High on the northern face of the Nysanna Range, where the peaks give way to the polar wastes beyond, stands the ruined fortress of Last…"
-coordinates: [201, 26]
+coordinates: [201.4, 25.87]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6331"]
 relations:

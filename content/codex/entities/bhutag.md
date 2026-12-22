@@ -3,7 +3,7 @@ id: "659"
 name: "Bhutag"
 entityType: ruins
 blurb: "A town in the eastern desert near the coast, built atop millennia-old catacombs."
-coordinates: [207, 184]
+coordinates: [206.71, 183.59]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1627"]
 relations:

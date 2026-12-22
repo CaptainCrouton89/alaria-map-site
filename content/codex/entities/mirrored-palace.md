@@ -3,7 +3,7 @@ id: "2749"
 name: "Mirrored Palace"
 entityType: ruins
 blurb: "A giant, scorching hot labrynth of mirrors, full of your clones who attack you."
-coordinates: [149, 241]
+coordinates: [149.47, 241.44]
 zoomLevel: 5
 tags: ["poi", "ruins"]
 sources: ["all_sections_formatted/Rimihuica.md#L2731"]

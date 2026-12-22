@@ -3,7 +3,7 @@ id: "1337"
 name: "Inthikrilix Dungeon"
 entityType: ruins
 blurb: "On the northern side of the Nysanna Range, where water and force leylines intersect, lies the Inthikrilix Dungeon—a massive fortress carved into the mountainside."
-coordinates: [128, 26]
+coordinates: [127.93, 25.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6341"]
 relations:

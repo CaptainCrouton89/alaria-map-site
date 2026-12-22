@@ -3,7 +3,7 @@ id: "2640"
 name: "Mykala"
 entityType: ruins
 blurb: "At the center of Atriik stands Mykala—a ruined fortress built at the base of the largest tree in all of Alaria."
-coordinates: [138, 276]
+coordinates: [137.6, 275.93]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L1819"]
 relations:

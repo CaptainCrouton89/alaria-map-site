@@ -3,7 +3,7 @@ id: "717"
 name: "Myrnal's Tower"
 entityType: ruins
 blurb: "Ruined tower of the air wizard Myrnal."
-coordinates: [249, 212]
+coordinates: [248.53, 211.9]
 zoomLevel: 5
 tags: ["poi"]
 aliases: ["Myrnol's Tower"]

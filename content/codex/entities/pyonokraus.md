@@ -3,7 +3,7 @@ id: "4457"
 name: "Pyonokraus"
 entityType: city
 blurb: "A city-state built into the skull of a dead titan."
-coordinates: [73, 330]
+coordinates: [73.13, 330.11]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L871"]
 relations:

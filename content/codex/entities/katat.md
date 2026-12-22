@@ -3,7 +3,7 @@ id: "4453"
 name: "Katat"
 entityType: town
 blurb: "An agricultural village upriver from Glezamos, where the Zelle cultivate the jungle's bounty: fruits that induce prophetic dreams, fungi that enhance blood-magic, flowers whose nectar…"
-coordinates: [77, 316]
+coordinates: [77.0, 315.93]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L853"]
 relations:

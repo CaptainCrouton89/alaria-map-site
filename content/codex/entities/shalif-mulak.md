@@ -3,7 +3,7 @@ id: "2730"
 name: "Shalif Mulak"
 entityType: town
 blurb: "A village of perhaps two thousand souls, located half a day's travel from Bani Bari on the western side of the ley line."
-coordinates: [117, 240]
+coordinates: [116.6, 240.13]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2581"]
 relations:

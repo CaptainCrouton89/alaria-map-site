@@ -3,7 +3,7 @@ id: "496"
 name: "Adal"
 entityType: poi
 blurb: "The second city, on the smaller Iri peak."
-coordinates: [282, 169]
+coordinates: [281.97, 169.49]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L671"]
 relations:

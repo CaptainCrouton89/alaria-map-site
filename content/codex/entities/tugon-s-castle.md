@@ -3,7 +3,7 @@ id: "2989"
 name: "Tugon's Castle"
 entityType: fortress
 blurb: "A fortress in Raric Bay that has stood for six centuries despite being built by a man who died before laying the first stone."
-coordinates: [230, 302]
+coordinates: [229.58, 302.21]
 zoomLevel: 5
 tags: ["ruins", "fortress", "poi"]
 sources: ["all_sections_formatted/Rimihuica.md#L4532"]

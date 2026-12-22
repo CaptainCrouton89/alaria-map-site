@@ -3,7 +3,7 @@ id: "3610"
 name: "Salenial"
 entityType: ruins
 blurb: "A ruined mining village in Eshbya Hills, within Deo Esari's territory."
-coordinates: [69, 446]
+coordinates: [69.03, 446.5]
 zoomLevel: 5
 tags: ["village", "ruins", "contaminated"]
 sources: ["all_sections_formatted/Upoceax.md#L2228"]

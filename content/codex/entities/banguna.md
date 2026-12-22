@@ -3,7 +3,7 @@ id: "4399"
 name: "Banguna"
 entityType: town
 blurb: "A small village east of Moura, in a clearing near the jungle's edge."
-coordinates: [139, 351]
+coordinates: [139.35, 351.2]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L375"]
 relations:

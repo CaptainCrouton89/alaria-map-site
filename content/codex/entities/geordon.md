@@ -3,7 +3,7 @@ id: "817"
 name: "Geordon"
 entityType: city
 blurb: "The capital, in the center of Thespia."
-coordinates: [200, 159]
+coordinates: [200.28, 159.33]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L2518"]
 relations:

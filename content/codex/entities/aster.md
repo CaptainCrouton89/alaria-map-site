@@ -3,7 +3,7 @@ id: "438"
 name: "Aster"
 entityType: city
 blurb: "A city-state within Griselia."
-coordinates: [267, 139]
+coordinates: [267.16, 138.49]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L275"]

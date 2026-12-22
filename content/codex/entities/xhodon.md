@@ -3,7 +3,7 @@ id: "3898"
 name: "Xhodon"
 entityType: city
 blurb: "A city-state in Malo Kon Greikh."
-coordinates: [87, 466]
+coordinates: [86.71, 465.73]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources: ["all_sections_formatted/Upoceax.md#L4253"]

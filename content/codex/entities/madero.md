@@ -3,7 +3,7 @@ id: "887"
 name: "Madero"
 entityType: town
 blurb: "Major city controlled by the Madero family, in the south near the strait."
-coordinates: [269, 160]
+coordinates: [269.47, 160.18]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2868"]
 relations:

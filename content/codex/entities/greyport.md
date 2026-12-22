@@ -3,7 +3,7 @@ id: "415"
 name: "Greyport"
 entityType: town
 blurb: "A southern port that suffers from the dragon Chavux's raids on nearby shipping."
-coordinates: [309, 185]
+coordinates: [308.74, 184.77]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L162"]
 relations:

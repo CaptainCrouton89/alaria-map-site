@@ -3,7 +3,7 @@ id: "4435"
 name: "Fozyader"
 entityType: city
 blurb: "The capital of Roule sprawls along the northeastern coast where the Arins Plains meet the sea."
-coordinates: [104, 383]
+coordinates: [103.8, 382.54]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L727"]
 relations:

@@ -3,7 +3,7 @@ id: "2523"
 name: "Al Iwash"
 entityType: city
 blurb: "The largest city in the Kingdoms of Fire, built around the natural harbor protected by the Great Lighthouse."
-coordinates: [92, 221]
+coordinates: [91.65, 221.2]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L633"]
 relations:

@@ -3,7 +3,7 @@ id: "962"
 name: "Church of Margia"
 entityType: poi
 blurb: "The westernmost of the three, built at a crossroads where routes diverge toward Argysis and the Blueshale Peaks."
-coordinates: [282, 122]
+coordinates: [282.05, 121.87]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3358"]
 relations:

@@ -3,7 +3,7 @@ id: "2783"
 name: "Yorx"
 entityType: town
 blurb: "A frontier town at the edge of the Taflex Forest, serving as the gateway to Grimreach proper."
-coordinates: [93, 262]
+coordinates: [93.43, 261.5]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2952"]
 relations:

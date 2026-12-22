@@ -3,7 +3,7 @@ id: "856"
 name: "Pyndar"
 entityType: city
 blurb: "A port town that handles legitimate trade—the non-slave commerce that Tykos needs to survive."
-coordinates: [243, 202]
+coordinates: [243.4, 201.62]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2700"]
 relations:

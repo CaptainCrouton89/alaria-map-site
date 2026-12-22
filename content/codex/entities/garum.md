@@ -3,7 +3,7 @@ id: "3146"
 name: "Garum"
 entityType: town
 blurb: "The primary port on Vystrilik's eastern coast."
-coordinates: [315, 271]
+coordinates: [315.05, 271.32]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5607"]
 relations:

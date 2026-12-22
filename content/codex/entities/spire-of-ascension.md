@@ -3,7 +3,7 @@ id: "3767"
 name: "Spire of Ascension"
 entityType: ruins
 blurb: "A pale, unweathering pinnacle in Sunshine Meadows whose apex opens a door out of the Alarian planar stack — for a price few survive paying."
-coordinates: [209, 429]
+coordinates: [209.31, 428.99]
 zoomLevel: 5
 tags: ["poi"]
 sources: ["all_sections_formatted/Upoceax.md#L3431"]

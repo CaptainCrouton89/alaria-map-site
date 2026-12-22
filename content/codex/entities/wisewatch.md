@@ -3,7 +3,7 @@ id: "925"
 name: "Wisewatch"
 entityType: poi
 blurb: "At the headwaters of Wisdom Creek, overlooking the ruins of Othyndria from a safe distance, stands Wisewatch—a small fortification that predates even the Argysisean kingdom."
-coordinates: [267, 118]
+coordinates: [266.65, 118.3]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3095"]
 relations:

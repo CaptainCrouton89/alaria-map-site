@@ -3,7 +3,7 @@ id: "3141"
 name: "Shyonn"
 entityType: town
 blurb: "A southwestern settlement near the border with Eoga."
-coordinates: [298, 278]
+coordinates: [298.37, 277.49]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5589"]
 relations:

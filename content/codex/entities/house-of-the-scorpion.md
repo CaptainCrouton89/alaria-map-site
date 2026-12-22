@@ -3,7 +3,7 @@ id: "2693"
 name: "House of the Scorpion"
 entityType: ruins
 blurb: "Half-buried in the northern reaches of Husakas, where the dunes pile highest against some invisible barrier, stands a palace of black chitin and sun-bleached stone."
-coordinates: [176, 266]
+coordinates: [176.15, 266.19]
 zoomLevel: 5
 tags: ["poi", "landmark"]
 sources: ["all_sections_formatted/Rimihuica.md#L2247"]

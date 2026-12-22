@@ -4,7 +4,7 @@ name: "Seputoro"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [308, 499]
+coordinates: [308.23, 498.84]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4579"]
 relations:

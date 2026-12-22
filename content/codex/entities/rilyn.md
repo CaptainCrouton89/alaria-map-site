@@ -3,7 +3,7 @@ id: "3426"
 name: "Rilyn"
 entityType: city
 blurb: "A city-state on Petrona Septia Island in the Seacleft Coast region."
-coordinates: [46, 346]
+coordinates: [46.11, 345.76]
 zoomLevel: 4
 tags: ["citystate", "state", "nation"]
 sources: ["all_sections_formatted/Upoceax.md#L663"]

@@ -4,7 +4,7 @@ name: "Mukorita"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
-coordinates: [342, 528]
+coordinates: [341.91, 527.7]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4667"]
 relations:

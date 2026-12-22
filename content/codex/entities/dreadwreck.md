@@ -3,7 +3,7 @@ id: "3401"
 name: "Dreadwreck"
 entityType: ruins
 blurb: "The location of a cursed shipwreck — a Gruynmar vessel that ran aground after its entire crew was petrified by a gorgon."
-coordinates: [64, 264]
+coordinates: [63.7, 263.97]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L479"]
 relations:

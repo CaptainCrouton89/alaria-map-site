@@ -3,7 +3,7 @@ id: "4412"
 name: "Kanamazi"
 entityType: town
 blurb: "\"Those Who Walk Without Light\""
-coordinates: [102, 332]
+coordinates: [101.69, 331.91]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L513"]
 relations:

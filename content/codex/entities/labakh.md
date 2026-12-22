@@ -3,7 +3,7 @@ id: "2731"
 name: "Labakh"
 entityType: town
 blurb: "The northernmost city in Kura, Labakh sits in the foothills where the dunes give way to the mountains of the Eronia Range."
-coordinates: [109, 231]
+coordinates: [109.12, 231.23]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2587"]
 relations:

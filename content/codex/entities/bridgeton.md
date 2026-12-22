@@ -3,7 +3,7 @@ id: "786"
 name: "Bridgeton"
 entityType: city
 blurb: "Capital of the Sylke kingdom, built where a major river crosses from the interior to the western coast."
-coordinates: [262, 197]
+coordinates: [262.6, 196.87]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L2368"]
 relations:

@@ -3,7 +3,7 @@ id: "3838"
 name: "Viktryapos"
 entityType: fortress
 blurb: "A tower carved into the red mountainside of the central Scarlet Peaks, rising from a high ridge with commanding views of the surrounding terrain."
-coordinates: [143, 455]
+coordinates: [142.99, 454.65]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L3904"]
 relations:

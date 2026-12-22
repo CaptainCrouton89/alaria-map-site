@@ -3,7 +3,7 @@ id: "4401"
 name: "Solis"
 entityType: poi
 blurb: "A marked location on the remote northeast peninsula, deep in jungle that grows differently than the rest of the island."
-coordinates: [148, 341]
+coordinates: [148.43, 341.14]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L399"]
 relations:

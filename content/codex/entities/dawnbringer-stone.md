@@ -3,7 +3,7 @@ id: "manual-mph4psob-48u4u"
 name: "Dawnbringer Stone"
 entityType: poi
 blurb: "A standing stone on Shyona's far-northern coast that holds Dawnbringer, the fire-and-light sword forged at the distant Temple of Bryn and borne north."
-coordinates: [585, 114]
+coordinates: [584.72, 113.67]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "338" }

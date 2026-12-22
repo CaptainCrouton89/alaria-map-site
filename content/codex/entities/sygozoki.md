@@ -3,7 +3,7 @@ id: "4414"
 name: "Sygozoki"
 entityType: town
 blurb: "\"Burning Without End\""
-coordinates: [108, 341]
+coordinates: [107.67, 340.71]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L549"]
 relations:

@@ -3,7 +3,7 @@ id: "1363"
 name: "Tomb of Angi"
 entityType: ruins
 blurb: "High in the Ashy Mountains, carved into the side of a dormant peak, lies the Tomb of Angi."
-coordinates: [394, 35]
+coordinates: [394.18, 35.08]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6542"]
 relations:

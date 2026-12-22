@@ -3,7 +3,7 @@ id: "3587"
 name: "Novranas"
 entityType: ruins
 blurb: "The largest of the abandoned villages in Eshbya Hills."
-coordinates: [67, 447]
+coordinates: [66.59, 447.16]
 zoomLevel: 5
 tags: ["village", "ruins", "contaminated"]
 sources: ["all_sections_formatted/Upoceax.md#L2032"]

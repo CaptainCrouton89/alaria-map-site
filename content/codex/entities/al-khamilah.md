@@ -3,7 +3,7 @@ id: "2788"
 name: "Al Khamilah"
 entityType: town
 blurb: "The largest of the Sal'emri settlements, a proper town of perhaps five thousand."
-coordinates: [103, 244]
+coordinates: [103.03, 244.19]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2980"]
 relations:

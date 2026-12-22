@@ -3,7 +3,7 @@ id: "1681"
 name: "Barro Triste"
 entityType: town
 blurb: "A village in the eastern region whose name—\"sad mud\"—reflects its primary characteristic."
-coordinates: [301, 410]
+coordinates: [300.57, 410.16]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L2452"]
 relations:

@@ -3,7 +3,7 @@ id: "3415"
 name: "Murder Point"
 entityType: ruins
 blurb: "A rocky headland on Iqes's eastern coast, jutting into the dangerous waters near the Golem's Teeth."
-coordinates: [56, 288]
+coordinates: [56.45, 288.28]
 zoomLevel: 5
 tags: ["poi", "landmark", "history"]
 sources: ["all_sections_formatted/Upoceax.md#L587"]

@@ -3,7 +3,7 @@ id: "423"
 name: "Stillstone"
 entityType: ruins
 blurb: "A dead bond-forge of the Wyrmward, where Nagashi riders were once joined to their war-dragons."
-coordinates: [342, 155]
+coordinates: [342.18, 155.23]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L200"]
 relations:

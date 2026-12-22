@@ -3,7 +3,7 @@ id: "3358"
 name: "Edkovic"
 entityType: city
 blurb: "The capital, if Enavadi can be said to have one."
-coordinates: [58, 273]
+coordinates: [58.25, 272.76]
 zoomLevel: 4
 sources: ["all_sections_formatted/Upoceax.md#L143"]
 relations:

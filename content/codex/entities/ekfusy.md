@@ -3,7 +3,7 @@ id: "2477"
 name: "Ekfusy"
 entityType: fortress
 blurb: "A functional but miserable fortress on Midton Island, watching the eastern approaches to the Tarkhon Passage."
-coordinates: [148, 204]
+coordinates: [147.78, 203.56]
 zoomLevel: 5
 tags: ["fortress", "poi"]
 sources: ["all_sections_formatted/Rimihuica.md#L226"]

@@ -3,7 +3,7 @@ id: "955"
 name: "Easthelm"
 entityType: poi
 blurb: "A fortified town in the eastern passes, controlling the approaches from the Grey Mountains and Myorna beyond."
-coordinates: [286, 127]
+coordinates: [286.41, 127.13]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3314"]
 relations:

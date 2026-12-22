@@ -3,7 +3,7 @@ id: "1598"
 name: "Tropizo"
 entityType: town
 blurb: "A town in the corridor route, existing primarily to service giant herder caravans."
-coordinates: [288, 417]
+coordinates: [288.48, 417.23]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L1740"]
 relations:

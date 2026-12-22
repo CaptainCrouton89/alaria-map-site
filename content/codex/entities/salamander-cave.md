@@ -3,7 +3,7 @@ id: "1366"
 name: "Salamander Cave"
 entityType: poi
 blurb: "Despite its name suggesting fire creatures, Salamander Cave in northern Scheyolonae is home to ice salamanders—pale, cold-adapted amphibians the size of large dogs that breathe…"
-coordinates: [397, 28]
+coordinates: [396.63, 28.4]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6558"]
 relations:

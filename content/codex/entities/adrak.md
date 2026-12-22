@@ -3,7 +3,7 @@ id: "412"
 name: "Adrak"
 entityType: city
 blurb: "The capital city, seat of the monarchy, and home to the Royal Adrak Bank."
-coordinates: [330, 165]
+coordinates: [329.52, 165.13]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L150"]
 relations:
