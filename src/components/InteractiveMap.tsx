@@ -76,6 +76,51 @@ function MapLegend({ open, setOpen }: { open: boolean; setOpen: (open: boolean) 
 const escapeHtml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+// Pins are kept this far beyond each edge of the view, as a fraction of its size.
+const VIEW_MARGIN = 0.25;
+
+interface PinTier { size: number; iconOpacity: number; bgOpacity: number }
+
+// Visibility by tier (matches /pin):
+//   delta = current zoom - pin.zoomLevel
+//   delta == 0 → at the pin's main zoom — full brightness
+//   delta == 1 → one zoom closer in — slightly faded
+//   anything else → hidden
+const MAIN_TIER: PinTier = { size: 28, iconOpacity: 1, bgOpacity: 1 };
+const CLOSER_TIER: PinTier = { size: 24, iconOpacity: 0.85, bgOpacity: 0.8 };
+const tierFor = (delta: number) => (delta === 0 ? MAIN_TIER : delta === 1 ? CLOSER_TIER : null);
+
+const typeLabel = (type: LocationType) => type.charAt(0).toUpperCase() + type.slice(1);
+
+const pinIcon = (type: LocationType, tier: PinTier) =>
+  L.divIcon({
+    className: 'pinned-marker',
+    html: `
+      <div class="pinned-marker-container" style="--marker-color: ${LOCATION_COLORS[type]}; width: ${tier.size}px; height: ${tier.size}px;">
+        <span class="pinned-marker-bg" style="opacity: ${tier.bgOpacity};"></span>
+        <span class="pinned-marker-icon" style="opacity: ${tier.iconOpacity};">
+          <span style="display: inline-flex; width: 100%; height: 100%;">${getLocationIconSvgV2(type)}</span>
+        </span>
+      </div>
+    `,
+    iconSize: [tier.size, tier.size],
+    iconAnchor: [tier.size / 2, tier.size / 2],
+  });
+
+// Hover peek: name + type, plus the blurb when we have one, and a "click for more"
+// hint. The richer card is the desktop tier-1 of hover → click (sidebar) → codex page.
+const pinCardHtml = (location: Location) => `<div class="pin-tip">
+    <div class="pin-tip-head">
+      <span class="pin-tip-icon" style="--marker-color: ${LOCATION_COLORS[location.type]};">${getLocationIconSvgV2(location.type)}</span>
+      <span class="pin-tip-id">
+        <span class="pin-tip-name">${escapeHtml(location.name)}</span>
+        <span class="pin-tip-type">${escapeHtml(typeLabel(location.type))}</span>
+      </span>
+    </div>
+    ${location.blurb ? `<div class="pin-tip-blurb">${escapeHtml(location.blurb)}</div>` : ''}
+    <span class="pin-tip-hint">Click for more &rarr;</span>
+  </div>`;
+
 interface InteractiveMapProps {
   locations: Location[];
   config: MapConfig;
@@ -101,9 +146,9 @@ export function InteractiveMap({
 }: InteractiveMapProps) {
   const mapRef = useRef<HTMLDivElement>(null);
   const leafletMapRef = useRef<L.Map | null>(null);
-  const markersRef = useRef<L.Marker[]>([]);
+  const markersRef = useRef<Map<string, L.Marker>>(new Map());
+  const selectedIdRef = useRef<string | undefined>(undefined);
   const hasNotifiedReady = useRef(false);
-  const [currentZoom, setCurrentZoom] = useState(2);
   const [legendOpen, setLegendOpen] = useState(false);
   const [inviteReady, setInviteReady] = useState(() => readyForInvite());
 
@@ -218,11 +263,6 @@ export function InteractiveMap({
       setInviteReady(readyForInvite({ widths: distance / map.getSize().x }));
     });
 
-    // Track zoom changes
-    map.on('zoomend', () => {
-      setCurrentZoom(map.getZoom());
-    });
-
     leafletMapRef.current = map;
 
     return () => {
@@ -232,88 +272,103 @@ export function InteractiveMap({
     };
   }, [config, tilesPath, onMapReady]);
 
-  // Update markers based on zoom level
+  // Keep a marker in the page only for pins near the view. Every pin at the closest zoom is
+  // thousands of elements, and the browser repaints all of them on each frame of a drag.
   useEffect(() => {
     const map = leafletMapRef.current;
-    if (!map) return;
+    if (!map || !pinsVisible) return;
 
-    // Remove existing markers
-    markersRef.current.forEach((marker) => marker.remove());
-    markersRef.current = [];
+    const markers = new Map<string, L.Marker>();
+    let candidates: { location: Location; tier: PinTier }[] = [];
+    let covered: L.LatLngBounds | null = null;
+    let zooming = false;
 
-    if (!pinsVisible) return;
-
-    // Visibility by tier (matches /pin):
-    //   delta = currentZoom - pin.zoomLevel
-    //   delta == 0 → at the pin's main zoom — full brightness
-    //   delta == 1 → one zoom closer in — slightly faded
-    //   anything else → hidden
-    const tierFor = (delta: number) => {
-      if (delta === 0) return { size: 28, iconOpacity: 1, bgOpacity: 1, badgeOpacity: 1 };
-      if (delta === 1) return { size: 24, iconOpacity: 0.85, bgOpacity: 0.8, badgeOpacity: 0.8 };
-      return null;
-    };
-
-    locations.forEach((location) => {
-      const tier = tierFor(Math.round(currentZoom) - location.zoomLevel);
-      if (!tier) return;
-
+    const addMarker = (location: Location, tier: PinTier) => {
       const [x, y] = location.coordinates;
-      const color = LOCATION_COLORS[location.type];
-      const isSelected = location.id === selectedLocationId;
-      const iconSvg = getLocationIconSvgV2(location.type);
-
       // Match /pin's coordinate system: image-y stored as-is, placed at -y in CRS.Simple
-      const latLng: L.LatLngExpression = [-y, x];
-
-      const icon = L.divIcon({
-        className: `pinned-marker${isSelected ? ' pinned-marker-selected' : ''}`,
-        html: `
-          <div class="pinned-marker-container" style="--marker-color: ${color}; width: ${tier.size}px; height: ${tier.size}px;">
-            <span class="pinned-marker-bg" style="opacity: ${tier.bgOpacity};"></span>
-            <span class="pinned-marker-icon" style="opacity: ${tier.iconOpacity};">
-              <span style="display: inline-flex; width: 100%; height: 100%;">${iconSvg}</span>
-            </span>
-          </div>
-        `,
-        iconSize: [tier.size, tier.size],
-        iconAnchor: [tier.size / 2, tier.size / 2],
+      const marker = L.marker([-y, x], { icon: pinIcon(location.type, tier) }).addTo(map);
+      // Leaflet calls this each time the card opens. The open side panel already says everything
+      // the card does, so the selected pin gets no card (see the tooltipopen handler).
+      marker.bindTooltip(() => pinCardHtml(location), {
+        direction: 'top',
+        offset: [0, -tier.size / 2 - 2],
+        className: 'pin-tooltip',
+        opacity: 1,
       });
-
-      const marker = L.marker(latLng, { icon }).addTo(map);
-
-      // Hover peek: name + type, plus the blurb when we have one, and a "click for more"
-      // hint. The richer card is the desktop tier-1 of hover → click (sidebar) → codex page.
-      const typeText = location.type.charAt(0).toUpperCase() + location.type.slice(1);
-      const blurbHtml = location.blurb
-        ? `<div class="pin-tip-blurb">${escapeHtml(location.blurb)}</div>`
-        : '';
-      // The open side panel already says everything the card does, so the selected pin gets no card.
-      if (!isSelected) {
-        marker.bindTooltip(
-          `<div class="pin-tip">
-            <div class="pin-tip-head">
-              <span class="pin-tip-icon" style="--marker-color: ${color};">${iconSvg}</span>
-              <span class="pin-tip-id">
-                <span class="pin-tip-name">${escapeHtml(location.name)}</span>
-                <span class="pin-tip-type">${escapeHtml(typeText)}</span>
-              </span>
-            </div>
-            ${blurbHtml}
-            <span class="pin-tip-hint">Click for more &rarr;</span>
-          </div>`,
-          { direction: 'top', offset: [0, -tier.size / 2 - 2], className: 'pin-tooltip', opacity: 1 },
-        );
-      }
-      marker.getElement()?.setAttribute('aria-label', `${location.name}, ${typeText}`);
-      marker.on('click', () => {
+      marker.on('tooltipopen', () => {
+        if (selectedIdRef.current === location.id) marker.closeTooltip();
+      });
+      marker.on('click', (e) => {
+        // A mouse click leaves the pin focused, and the page ignores space (hide pins) while a
+        // control has focus. Enter also arrives here as a click, and keeps its focus.
+        if (e.originalEvent.type === 'click') marker.getElement()?.blur();
         onLocationSelect?.(location);
         setInviteReady(readyForInvite({ pin: location.id }));
       });
+      const el = marker.getElement();
+      el?.setAttribute('aria-label', `${location.name}, ${typeLabel(location.type)}`);
+      el?.classList.toggle('pinned-marker-selected', selectedIdRef.current === location.id);
+      markers.set(location.id, marker);
+    };
 
-      markersRef.current.push(marker);
-    });
-  }, [locations, currentZoom, onLocationSelect, selectedLocationId, pinsVisible]);
+    const showNearby = () => {
+      covered = map.getBounds().pad(VIEW_MARGIN);
+      const near = new Set<string>();
+      for (const { location, tier } of candidates) {
+        const [x, y] = location.coordinates;
+        if (!covered.contains([-y, x])) continue;
+        near.add(location.id);
+        if (!markers.has(location.id)) addMarker(location, tier);
+      }
+      markers.forEach((marker, id) => {
+        if (near.has(id)) return;
+        marker.remove();
+        markers.delete(id);
+      });
+    };
+
+    // A new zoom level changes which pins show and how big they are, so start again.
+    const applyZoom = () => {
+      zooming = false;
+      markers.forEach((marker) => marker.remove());
+      markers.clear();
+      const zoom = Math.round(map.getZoom());
+      candidates = [];
+      for (const location of locations) {
+        const tier = tierFor(zoom - location.zoomLevel);
+        if (tier) candidates.push({ location, tier });
+      }
+      showNearby();
+    };
+    const onZoomStart = () => { zooming = true; };
+    const onMove = () => {
+      if (!zooming && !covered?.contains(map.getBounds())) showNearby();
+    };
+
+    markersRef.current = markers;
+    applyZoom();
+    map.on('zoomstart', onZoomStart);
+    map.on('zoomend', applyZoom);
+    map.on('move resize', onMove);
+    return () => {
+      map.off('zoomstart', onZoomStart);
+      map.off('zoomend', applyZoom);
+      map.off('move resize', onMove);
+      markers.forEach((marker) => marker.remove());
+      markers.clear();
+    };
+  }, [locations, onLocationSelect, pinsVisible, config, tilesPath, onMapReady]);
+
+  // Restyle only the pins whose selection changed.
+  useEffect(() => {
+    const previous = selectedIdRef.current;
+    selectedIdRef.current = selectedLocationId;
+    if (previous) markersRef.current.get(previous)?.getElement()?.classList.remove('pinned-marker-selected');
+    if (!selectedLocationId) return;
+    const marker = markersRef.current.get(selectedLocationId);
+    marker?.getElement()?.classList.add('pinned-marker-selected');
+    marker?.closeTooltip();
+  }, [selectedLocationId]);
 
   // Fly to a target location when requested (e.g. from search)
   useEffect(() => {
