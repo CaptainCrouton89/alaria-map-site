@@ -19,11 +19,17 @@ import { SystemToggle } from '@/components/codex/SystemToggle';
 export function CodexChrome({
   active = 'codex',
   entryId,
+  onSearchOpen,
 }: {
   active?: 'map' | 'codex' | 'adventures';
   entryId?: string;
+  onSearchOpen?: () => void;
 } = {}) {
   const [searchOpen, setSearchOpen] = useState(false);
+  const openSearch = () => {
+    onSearchOpen?.();
+    setSearchOpen(true);
+  };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -35,16 +41,17 @@ export function CodexChrome({
       if (isTyping) return;
       if (e.key === 'f' || e.key === 'F' || e.key === '/') {
         e.preventDefault();
+        onSearchOpen?.();
         setSearchOpen(true);
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, []);
+  }, [onSearchOpen]);
 
   return (
     <>
-      <PrimaryNav active={active} onSearch={() => setSearchOpen(true)} searchKbd="f" below={<SystemToggle />} />
+      <PrimaryNav active={active} onSearch={openSearch} searchKbd="f" below={<SystemToggle />} />
       {active === 'codex' && !searchOpen && <DiscordInvite entryId={entryId} />}
       <CodexSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
     </>

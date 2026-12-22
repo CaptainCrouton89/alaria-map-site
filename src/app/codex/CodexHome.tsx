@@ -6,7 +6,7 @@ import { useRouter } from 'next/navigation';
 import { ChevronLeft, ChevronRight, Map, Shuffle, Search } from 'lucide-react';
 import type { SearchEntry } from '@/types/codex';
 import { StubBadge } from '@/components/codex/StubEntry';
-import { pickWanderEntry } from '@/lib/entry-stub';
+import { useSearchIndex } from '@/components/codex/useSearchIndex';
 import { CodexChrome } from '@/components/codex/CodexChrome';
 import { EntityImage } from '@/components/codex/EntityImage';
 import { Sigil } from '@/components/codex/Sigil';
@@ -340,27 +340,12 @@ function CornerstoneCarousel({ entries }: { entries: SearchEntry[] }) {
 /**
  * The codex landing. The overview tiles and cornerstone cards arrive as props from
  * the server page, so they are real links in the server HTML; the full search index
- * still loads in the browser, only for search and "Wander".
+ * loads in the browser only once someone types a query, opens search or wanders.
  */
 export function CodexHome({ overviews, cornerstones }: { overviews: SearchEntry[]; cornerstones: SearchEntry[] }) {
   const router = useRouter();
-  const [index, setIndex] = useState<SearchEntry[] | null>(null);
+  const { index, failed, wanderFailed, load, wander, cancelWander } = useSearchIndex();
   const [query, setQuery] = useState('');
-
-  useEffect(() => {
-    fetch('/codex-search.json')
-      .then((r) => r.json())
-      .then((data: SearchEntry[]) => setIndex(data))
-      .catch(() => setIndex([]));
-  }, []);
-
-  // Wander: pick a random entry on click (random in an event handler is pure-safe,
-  // unlike during render) and navigate there.
-  const wander = () => {
-    const e = index && pickWanderEntry(index);
-    if (!e) return;
-    router.push(`/codex/${e.id}`);
-  };
 
   // `q` (immediate) drives the snappy view switch hero↔results; `dq` (deferred)
   // drives the expensive filter/list render so it never blocks a keystroke.
@@ -381,7 +366,7 @@ export function CodexHome({ overviews, cornerstones }: { overviews: SearchEntry[
       style={{ background: 'var(--parchment)', color: 'var(--ink)', fontFamily: 'var(--sans)' }}
     >
       {/* Floating search + Map/Codex cluster (top-right), shared across codex pages */}
-      <CodexChrome />
+      <CodexChrome onSearchOpen={cancelWander} />
 
       {/* ════════════════ PERSISTENT SEARCH SHELL ════════════════ */}
       {/* A single, always-mounted <input> lives here. Hero decoration mounts and
@@ -482,7 +467,11 @@ export function CodexHome({ overviews, cornerstones }: { overviews: SearchEntry[
               type="search"
               autoFocus
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                cancelWander();
+                if (!index && e.target.value.trim()) void load();
+              }}
               placeholder="Search places, powers, people…"
               aria-label="Search the codex"
               style={{
@@ -509,12 +498,12 @@ export function CodexHome({ overviews, cornerstones }: { overviews: SearchEntry[
               </Link>
               <button
                 type="button"
-                onClick={wander}
+                onClick={() => void wander((id) => router.push(`/codex/${id}`))}
                 className="flex items-center gap-1.5 cursor-pointer bg-transparent p-0 transition-opacity hover:opacity-80 focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-gold"
                 style={{ color: 'var(--gold)', borderBottom: '1px solid var(--gold-muted)' }}
               >
                 <Shuffle size={12} />
-                Wander to a random entry
+                {wanderFailed ? 'Wander failed — try again' : 'Wander to a random entry'}
               </button>
             </div>
           )}
@@ -540,7 +529,21 @@ export function CodexHome({ overviews, cornerstones }: { overviews: SearchEntry[
       {q && (
         <div className="max-w-3xl mx-auto px-4 sm:px-6 py-6">
           {!index ? (
-            <p className="text-center" style={{ color: 'var(--ink-muted)' }}>Loading the archive…</p>
+            failed ? (
+              <p role="status" className="text-center" style={{ color: 'var(--ink-muted)' }}>
+                Could not load the archive.{' '}
+                <button
+                  type="button"
+                  onClick={() => void load()}
+                  className="underline cursor-pointer bg-transparent p-0 hover:opacity-80"
+                  style={{ color: 'var(--gold)' }}
+                >
+                  Retry
+                </button>
+              </p>
+            ) : (
+              <p className="text-center" style={{ color: 'var(--ink-muted)' }}>Loading the archive…</p>
+            )
           ) : (
             <>
               <p className="text-xs uppercase mb-4" style={{ letterSpacing: '0.14em', color: 'var(--ink-muted)' }}>

@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import { Search, Shuffle, X } from 'lucide-react';
 import type { SearchEntry } from '@/types/codex';
 import { StubBadge } from './StubEntry';
-import { pickWanderEntry } from '@/lib/entry-stub';
+import { useSearchIndex } from './useSearchIndex';
 import { entryVisual, matchContext, rankResults, type MatchContext } from '@/lib/codex-search';
 import { EntitySeal } from '@/components/codex/EntitySeal';
 
@@ -16,34 +16,9 @@ interface CodexSearchProps {
 
 const MAX_RESULTS = 50;
 
-// ── module-level index cache ─────────────────────────────────────────────────
-// The whole codex search index (public/codex-search.json) is ~800KB, so we fetch
-// it once and share it across every place the palette opens. The landing page
-// fetches the same file, so by the time the palette opens there it's usually
-// already in the browser's HTTP cache too.
-let cachedIndex: SearchEntry[] | null = null;
-let inflight: Promise<SearchEntry[]> | null = null;
-
-function loadIndex(): Promise<SearchEntry[]> {
-  if (cachedIndex) return Promise.resolve(cachedIndex);
-  if (!inflight) {
-    inflight = fetch('/codex-search.json')
-      .then((r) => r.json())
-      .then((data: SearchEntry[]) => {
-        cachedIndex = data;
-        return data;
-      })
-      .catch(() => {
-        inflight = null; // allow a retry on the next open
-        return [];
-      });
-  }
-  return inflight;
-}
-
 export function CodexSearch({ open, onClose }: CodexSearchProps) {
   const router = useRouter();
-  const [index, setIndex] = useState<SearchEntry[] | null>(cachedIndex);
+  const { index, failed, load, wander: wanderTo, cancelWander } = useSearchIndex();
   const [query, setQuery] = useState('');
   const [activeIndex, setActiveIndex] = useState(0);
   const [prevQuery, setPrevQuery] = useState('');
@@ -59,13 +34,19 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
     else if (!open && d.open) d.close();
   }, [open]);
 
-  // Load the index the first time the palette opens; focus the field every open.
+  // Load the index when the palette opens; closing it drops a wander still waiting on the download.
   useEffect(() => {
     if (!open) return;
-    if (!index) loadIndex().then(setIndex);
+    void load();
+    return cancelWander;
+  }, [open, load, cancelWander]);
+
+  // Focus the field every open, but not when the index arrives: that would select text already typed.
+  useEffect(() => {
+    if (!open) return;
     inputRef.current?.focus();
     inputRef.current?.select();
-  }, [open, index]);
+  }, [open]);
 
   // Lock body scroll while the palette is up so the page behind it doesn't move.
   useEffect(() => {
@@ -121,15 +102,12 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
     close();
   };
 
-  const wander = () => {
-    const e = index && pickWanderEntry(index);
-    if (e) go(e.id);
-  };
+  const wander = () => void wanderTo(go);
 
   const onKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === 'ArrowDown') {
       e.preventDefault();
-      setActiveIndex((i) => Math.min(i + 1, results.length - 1));
+      if (results.length > 0) setActiveIndex((i) => Math.min(i + 1, results.length - 1));
     } else if (e.key === 'ArrowUp') {
       e.preventDefault();
       setActiveIndex((i) => Math.max(i - 1, 0));
@@ -174,7 +152,11 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
             ref={inputRef}
             type="text"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              cancelWander();
+              if (failed && e.target.value.trim()) void load();
+            }}
             onKeyDown={onKeyDown}
             placeholder="Search the Codex — places, powers, people…"
             aria-label="Search the Codex"
@@ -199,7 +181,21 @@ export function CodexSearch({ open, onClose }: CodexSearchProps) {
         {/* Results / states */}
         {!index ? (
           <div className="px-4 py-8 text-center text-sm" style={{ color: 'var(--ink-muted)' }}>
-            Opening the archive…
+            {failed ? (
+              <span role="status" className="inline-flex items-center gap-2">
+                Could not open the archive.
+                <button
+                  type="button"
+                  onClick={() => void load()}
+                  className="underline cursor-pointer hover:text-gold"
+                  style={{ color: 'var(--gold)' }}
+                >
+                  Retry
+                </button>
+              </span>
+            ) : (
+              'Opening the archive…'
+            )}
           </div>
         ) : !query.trim() ? (
           <div className="px-4 py-7 text-center text-sm" style={{ color: 'var(--ink-muted)' }}>
