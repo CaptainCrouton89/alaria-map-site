@@ -15,11 +15,11 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Chilala as dominant Dalizi state seeking Paramount leadership is a good political hook. Capital is Gikoganze; Kisro belongs to Mpaso (corrected to match the map). Mwenekazi's political campaign adds immediate conflict."
+  notes: "Chilala as dominant Dalizi state seeking Paramount leadership is a good political hook. Capital Kisro (80k population) well described. Mwenekazi's political campaign adds immediate conflict."
 ---
-The largest state in the Dalizi Confederation—by population, by territory, by economic output, and by ambition. Chilala holds a stretch of the northern shore of Lake Tonactlet Chipe and dominates the Lakeshore Circle's politics. Its ruler, Regent-Queen Mwenekazi, is positioning to become the next Paramount, and everyone knows what that would mean: the end of the Confederation as a loose alliance, and the beginning of Chilala hegemony.
+The largest state in the Dalizi Confederation—by population, by territory, by economic output, and by ambition. Chilala controls the eastern shore of Lake Tonactlet Chipe and dominates the Lakeshore Circle's politics. Its ruler, Regent-Queen Mwenekazi, is positioning to become the next Paramount, and everyone knows what that would mean: the end of the Confederation as a loose alliance, and the beginning of Chilala hegemony.
 
-The state stretches from the lake shore into the highlands northeast, encompassing rich fishing grounds, productive farmland, and control of trade routes to the Elder Wilds. Its population exceeds the next three states combined. Its capital, Gikoganze, lies inland, two days' ride from the lake the state's fortunes depend on. Its armies—while less professional than Shunde's—can field more soldiers than any other member state.
+The state stretches from the lake shore into the highlands northeast, encompassing rich fishing grounds, productive farmland, and control of trade routes to the Elder Wilds. Its population exceeds the next three states combined. Its capital, Kisro, rivals Metato as the Confederation's largest city. Its armies—while less professional than Shunde's—can field more soldiers than any other member state.
 
 Chilala's neighbors fear it. Chilala's allies benefit from its protection while resenting its dominance. The Confederation's political structure was designed to prevent any single state from becoming too powerful. Chilala is testing whether that design can hold.
 
@@ -50,7 +50,7 @@ Mwenekazi plays these factions against each other expertly. She gives the Legiti
 
 Chilala is the spiritual center of the Lake's Children faith. The lake is a living god; its moods are prophecy; its depths are sacred. Every significant decision—from royal marriages to military campaigns—must be blessed by lake-sign: a particular pattern of waves, a configuration of fish, a dream revealed to the priests.
 
-This gives the Lake's Children priesthood enormous power. The Temple of Waters stands across the border in Kisro, the capital of Mpaso, but its word carries here all the same: when the High Priest declares that the lake "speaks against" a royal edict, the edict waits. Mwenekazi has spent years cultivating temple support, and the current High Priest is her creature—but the relationship remains delicate.
+This gives the Lake's Children priesthood enormous power. The Temple of Waters in Kisro can delay royal edicts by declaring the lake "speaks against it." Mwenekazi has spent years cultivating temple support, and the current High Priest is her creature—but the relationship remains delicate.
 
 **Fisher Culture**
 
@@ -60,7 +60,7 @@ Mwenekazi has cultivated fisher support carefully. She's reduced noble fishing m
 
 **Highland Integration**
 
-The highland territories northeast of the lake were conquered two generations ago. Their population—Ancestors' Way followers with highland culture—has never fully integrated. They pay taxes, obey laws, and quietly resent Gikoganze's rule.
+The highland territories northeast of the lake were conquered two generations ago. Their population—Ancestors' Way followers with highland culture—has never fully integrated. They pay taxes, obey laws, and quietly resent Kisro's rule.
 
 Mwenekazi has tried to win highland loyalty through development projects and religious tolerance. Results are mixed. The highlands remain Chilala's least stable region, and if the state faces serious crisis, highland revolt is possible.
 
@@ -86,7 +86,6 @@ Some states would benefit—those who ally with Chilala early. Most would lose a
 
 - **Shunde** will never support her. General Shundari sees her as a threat and has his own ambitions.
 - **Lanwadanzi** fears her. A strong Paramount would threaten their trade autonomy.
-- **Mpaso** holds an Elector's vote, and King Rukandiro will not say how he means to cast it. Mwenekazi wants the lake to answer for him, with a blessing read at the temple in his own capital.
 - **The smaller states** are scared. Chilala dominance means absorption.
 - **Kafula** has genealogical grudges against Mwenekazi's bloodline dating back centuries.
 
@@ -96,23 +95,23 @@ Currently, Mwenekazi has one confirmed Elector vote (Chilala itself) and one pro
 
 Chilala's army is large but uneven. The core is 8,000 professional soldiers—well-equipped, adequately trained, loyal to the Regent-Queen. Beyond that, Chilala can call up 20,000+ militia from the fishing villages and farming communities—enthusiastic but poorly trained.
 
-The state also maintains a small lake fleet: armed fishing boats, really, but effective for patrol and piracy suppression. No other Confederation state has naval capacity. By treaty the fleet shelters in Mpaso's harbor at Kisro, and it depends on Mpaso's lighthouses to get in after dark.
+The state also maintains a small lake fleet: armed fishing boats, really, but effective for patrol and piracy suppression. No other Confederation state has naval capacity.
 
 Mwenekazi has been quietly professionalizing the army, hiring Shunde veterans as trainers and investing in equipment. If civil war comes, Chilala will be ready.
 
 #### Notable Locations
 
-**Gikoganze (Capital)**
+**Kisro (Capital)**
 
-The seat of the royal court, in the state's northwest below the Toothlar Mountains. One road runs south from it through Muholenzi and Paila toward the lake, and every report from the fishing villages comes up that road. Mwenekazi governs the Confederation's largest state from a city smaller than the one across the border at Kisro, and her court is sensitive about the comparison.
+A sprawling city of 80,000 on the eastern lake shore. The royal palace, the Temple of Waters, and the commercial districts cluster near the water; poorer neighborhoods sprawl inland. The city is beautiful, wealthy, and utterly certain of its own importance.
 
 **The Temple of Waters**
 
-The Lake's Children's holiest site, in Kisro, the capital of neighboring Mpaso—a complex of pools, channels, and meditation chambers where priests interpret the lake's will. Pilgrims come from across the Confederation to seek blessings. The High Priest's pronouncements can move markets and topple governments.
+The Lake's Children's holiest site—a complex of pools, channels, and meditation chambers where priests interpret the lake's will. Pilgrims come from across the Confederation to seek blessings. The High Priest's pronouncements can move markets and topple governments.
 
 **The River of Petals**
 
-A river flowing south out of the Cerulean Crests and into Lake Tonactlet Chipe at Kisro, named for the flowering trees along its banks. The river marks the boundary between core Chilala and the conquered highlands. Crossing it means entering territory that doesn't quite feel like the same state.
+A river flowing into Lake Tonactlet Chipe from the northeast, named for the flowering trees along its banks. The river marks the boundary between core Chilala and the conquered highlands. Crossing it means entering territory that doesn't quite feel like the same state.
 
 #### Player Hooks
 

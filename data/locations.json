@@ -10931,31 +10931,14 @@
       "1864",
       "1895",
       "1977",
-      "1978",
-      "race-human",
-      "1867",
-      "1882",
-      "2098",
-      "manual-mphb5r3l-pcbtw",
-      "manual-mpigyf2q-de9xq",
-      "manual-mpigwoze-wcivm",
-      "manual-mphb73kp-3ka80",
-      "manual-mphb774m-3fdt3",
-      "manual-mph5r16f-ucyiz",
-      "manual-mph5r6im-wurpc",
-      "manual-mpigwr21-zrk2l",
-      "race-ogre",
-      "manual-mpigwt4n-c96r1"
+      "1978"
     ],
     "loreFile": "Aboyinzu.md",
-    "tags": [
-      "state",
-      "elector"
-    ],
+    "tags": [],
     "atmosphere": "civilization",
-    "blurb": "The Dalizi state that rings the northern end of Lake Tonactlet Chipe and tolls the lake road. Its Elector's vote is uncommitted.",
+    "blurb": "A state in Dalizi.",
     "parentName": "Dalizi (Confederation)",
-    "containsCount": 8,
+    "containsCount": 7,
     "borders": [
       {
         "id": "1895",
@@ -17266,18 +17249,13 @@
       "race-human",
       "1867",
       "1883",
-      "2173",
-      "1882",
       "1520",
       "1806",
       "1974",
-      "manual-mph5rjw3-p7cb9",
-      "manual-mpigy9fx-y7g4i",
       "2049",
+      "manual-mph5r16f-ucyiz",
       "1951",
-      "manual-mph5r6im-wurpc",
-      "1979",
-      "manual-mpigy40s-ran7l"
+      "manual-mph5r6im-wurpc"
     ],
     "loreFile": "Aboyinzu.md",
     "tags": [
@@ -17288,7 +17266,7 @@
     "atmosphere": "civilization",
     "blurb": "The largest state in the Dalizi Confederation—by population, by territory, by economic output, and by ambition.",
     "parentName": "Dalizi (Confederation)",
-    "containsCount": 5
+    "containsCount": 6
   },
   {
     "id": "manual-mph4tcjt-4wsqf",
@@ -22619,25 +22597,13 @@
       509.11
     ],
     "zoomLevel": 4,
-    "parentId": "1979",
+    "parentId": "1895",
     "relatedIds": [
-      "1979",
-      "1867",
-      "race-human",
-      "1883",
-      "1882",
-      "1520",
-      "2473",
-      "1899",
-      "manual-mpigwoze-wcivm",
-      "1895",
-      "manual-mph5r16f-ucyiz",
-      "manual-mpigwr21-zrk2l"
+      "1895"
     ],
     "tags": [],
     "atmosphere": "civilization",
-    "blurb": "Mpaso's capital, 80,000 strong, built where three highland rivers enter Lake Tonactlet Chipe and priests read the mingled water as prophecy.",
-    "parentName": "Mpaso"
+    "parentName": "Chilala"
   },
   {
     "id": "manual-mphedoav-902ne",
@@ -46225,7 +46191,6 @@
     ],
     "tags": [],
     "atmosphere": "civilization",
-    "blurb": "Chilala's inland capital, seat of Regent-Queen Mwenekazi's court, two days' ride from the lake.",
     "parentName": "Chilala"
   },
   {
