@@ -501,6 +501,10 @@ export function InteractiveMap({
           box-shadow: 0 6px 22px rgba(0, 0, 0, 0.5);
           font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
         }
+        .pin-tooltip.leaflet-tooltip-top::before,
+        .pin-tooltip.leaflet-tooltip-bottom::before {
+          translate: calc(var(--slide, 0px) * -1);
+        }
         .pin-tooltip.leaflet-tooltip-top::before {
           border-top-color: #4d4436;
         }
@@ -564,6 +568,10 @@ export function InteractiveMap({
         }
 
         /* Tile rendering optimizations */
+        /* Leaflet adds overlapping tile edges together, which draws bright lines over the tiles below. */
+        .leaflet-container .backdrop-tiles img.leaflet-tile {
+          mix-blend-mode: normal;
+        }
         .leaflet-tile {
           backface-visibility: hidden;
           transform: translate3d(0, 0, 0);

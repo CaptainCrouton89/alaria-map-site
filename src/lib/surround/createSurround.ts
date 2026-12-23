@@ -55,14 +55,13 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   probe.style.cssText = 'position:absolute;width:100px;height:100px;visibility:hidden';
 
   const lines = lineCanvas.getContext('2d')!;
-  const fontFamily = getComputedStyle(document.documentElement).getPropertyValue('--font-cinzel') || getComputedStyle(document.body).getPropertyValue('--font-cinzel') || 'Georgia, serif';
+  const fontFamily = getComputedStyle(document.documentElement).getPropertyValue('--font-serif') || getComputedStyle(document.body).getPropertyValue('--font-serif') || 'Georgia, serif';
   const gl = skyCanvas.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: false, powerPreference: 'low-power' });
   const worldUnits = world.getEast() - world.getWest();
 
   let size = map.getSize();
   let ratio = 1;
-  let wide = true;
-  let margin = 0;
+  let room = { x: 0, y: 0 };
   let fit = 0;
   let stars: Star[] = [];
   let zooming = false;
@@ -120,23 +119,57 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
       canvas.style.width = `${size.x}px`;
       canvas.style.height = `${size.y}px`;
     }
-    wide = size.x >= size.y;
     fit = fitZoom();
-    const worldPx = worldUnits * 2 ** fit;
-    margin = Math.max(((wide ? size.x : size.y) / worldPx - 1) / 2, 0.08);
-    const nearest = (frameWidth(size.x) + 12) / worldPx;
-    // Each star is level with its place (or straight above or below it, in a tall window), past
-    // the nearer edge of the world.
-    stars = daemonStars.map(({ daemon, place, x, y }) => {
-      const at = { x: x / worldUnits, y: y / worldUnits };
-      const depth = nearest + vary(daemon + place) * Math.max(margin * 0.94 - nearest, 0);
-      const along = wide ? at.x : at.y;
-      const out = along < 0.5 ? -depth : 1 + depth;
-      return {
-        x: wide ? out : at.x, y: wide ? at.y : out,
-        place: at, size: 26 + 20 * vary(place + daemon), vary: vary(daemon),
-      };
-    });
+    const worldPx = worldUnits * 2 ** Math.min(fit, map.getMinZoom());
+    room = { x: Math.max((size.x / worldPx - 1) / 2, 0.08), y: Math.max((size.y / worldPx - 1) / 2, 0.08) };
+    const places = daemonStars.map(({ x, y }) => ({ x: x / worldUnits, y: y / worldUnits }));
+    const spots = scatter(daemonStars.length, worldPx);
+    // Each daemon takes the free spot closest to its place, the shortest reach first.
+    const pairs = places.flatMap((p, i) => spots.map((q, j) => ({ i, j, away: Math.hypot(p.x - q.x, p.y - q.y) })));
+    pairs.sort((a, b) => a.away - b.away);
+    const spotOf = new Map<number, Point>();
+    const used = new Set<number>();
+    for (const { i, j } of pairs) {
+      if (spotOf.has(i) || used.has(j)) continue;
+      spotOf.set(i, spots[j]);
+      used.add(j);
+    }
+    stars = daemonStars.map(({ daemon, place }, i) => ({
+      ...spotOf.get(i)!, place: places[i], size: 26 + 20 * vary(place + daemon), vary: vary(daemon),
+    }));
+  };
+
+  /**
+   * Spots spread over all the sky in the window around the world at its smallest, clear of the
+   * page's buttons. The same window always gives the same spots.
+   */
+  const scatter = (count: number, worldPx: number): Point[] => {
+    const left = (size.x - worldPx) / 2;
+    const top = (size.y - worldPx) / 2;
+    const gap = frameWidth(worldPx) + 12;
+    const phone = size.x < 640;
+    const free = (p: Point) => {
+      if (p.x > left - gap && p.x < left + worldPx + gap && p.y > top - gap && p.y < top + worldPx + gap) return false;
+      if (p.y < 58 && (phone || p.x > size.x - 830)) return false;
+      if (p.x < 60 && p.y < 130) return false;
+      return !(p.x < 250 && p.y > size.y - 100);
+    };
+    const spots: Point[] = [];
+    for (let i = 0, n = 0; i < count; i++) {
+      // The steps fill the window evenly; of several free spots, take the one furthest from the rest.
+      let best: Point = { x: 14, y: size.y / 2 };
+      let most = -1;
+      for (let tries = 0; tries < 5; ) {
+        const p = { x: 14 + ((n * 0.7548776662) % 1) * (size.x - 28), y: 14 + ((n * 0.5698402910) % 1) * (size.y - 28) };
+        if (++n > count * 400) break;
+        if (!free(p)) continue;
+        tries++;
+        const away = Math.min(1e6, ...spots.map((q) => Math.hypot(p.x - q.x, p.y - q.y)));
+        if (away > most) { most = away; best = p; }
+      }
+      spots.push(best);
+    }
+    return spots.map((p) => ({ x: (p.x - left) / worldPx, y: (p.y - top) / worldPx }));
   };
 
   const seconds = () => (still.matches ? 0 : performance.now() / 1000);
@@ -152,12 +185,12 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     return { x: corner.x, y: corner.y, size: worldUnits * 2 ** map.getZoom() };
   };
 
-  const orbits = () => [moonOrbit(margin, wide, 0.46, 0.35), moonOrbit(margin, wide, 0.76, 0.46)];
+  const orbits = () => [moonOrbit(room, 0.46, 0.35), moonOrbit(room, 0.76, 0.46)];
   const moonsOn = (rect: WorldRect) => {
     const t = seconds();
     // One trip around the map takes a minute for each day of the moon's cycle.
     const turns = [0.955 + t / (AURIS_DAYS * 60), 0.545 + t / (NYXARA_DAYS * 60)];
-    const radius = Math.min(0.041, margin * 0.24);
+    const radius = Math.min(0.041, Math.max(room.x, room.y) * 0.24);
     return orbits().map((orbit, i) => {
       const p = orbit.at(turns[i]);
       return {
@@ -198,7 +231,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
       starData.set([p.x, p.y, star.size, star.vary], i * 4);
     });
     gl.enable(gl.BLEND);
-    gl.blendFunc(gl.ONE, gl.ONE);
+    gl.blendFuncSeparate(gl.ONE, gl.ONE, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     gl.useProgram(starProgram);
     gl.bindBuffer(gl.ARRAY_BUFFER, starBuffer);
     gl.bufferData(gl.ARRAY_BUFFER, starData, gl.DYNAMIC_DRAW);
@@ -238,7 +271,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     });
     lines.restore();
 
-    drawFrame(lines, rect, frameWidth(size.x), fontFamily);
+    drawFrame(lines, rect, size, fontFamily);
 
     const star = stars[hovered];
     if (!star) return;
@@ -284,17 +317,41 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     lastDraw = performance.now();
   };
 
+  // An open card travels with its moon.
+  const followMoon = () => {
+    if (namedMoon < 0) return;
+    const moon = moonsOn(worldRect())[namedMoon];
+    card.setLatLng(map.containerPointToLatLng([moon.x, moon.y]));
+  };
+
   const tick = () => {
     frame = requestAnimationFrame(tick);
     if (zooming) draw();
-    else if (!still.matches && shown && performance.now() - lastDraw >= IDLE_FRAME_MS) draw(false);
+    else if (!still.matches && shown && performance.now() - lastDraw >= IDLE_FRAME_MS) {
+      draw(false);
+      followMoon();
+    }
   };
 
   // --- Names on hover or tap ---
   const card = L.tooltip({ className: 'pin-tooltip', direction: 'auto', offset: [14, 0], opacity: 1 });
   const cardHtml = (name: string, kind: string, text: string) =>
     `<div class="pin-tip"><span class="pin-tip-name">${name}</span><span class="pin-tip-type">${kind}</span><div class="pin-tip-blurb" style="margin-bottom:0">${text}</div></div>`;
+  const showCard = (at: Point, html: string, dir: 'left' | 'right' | 'top' | 'bottom', gap: number) => {
+    card.options.direction = dir;
+    card.options.offset = dir === 'left' ? [-gap, 0] : dir === 'right' ? [gap, 0] : [0, dir === 'bottom' ? gap : -gap];
+    card.setLatLng(map.containerPointToLatLng([at.x, at.y])).setContent(html).openOn(map);
+    // Above or below, the card slides sideways to stay in the window; its arrow stays on the star.
+    const element = card.getElement()!;
+    const half = element.offsetWidth / 2 + 8;
+    const slide = dir === 'top' || dir === 'bottom' ? Math.min(Math.max(at.x, half), size.x - half) - at.x : 0;
+    element.style.setProperty('--slide', `${slide}px`);
+    if (!slide) return;
+    card.options.offset = [slide, dir === 'bottom' ? gap : -gap];
+    card.update();
+  };
   let named = '';
+  let namedMoon = -1;
   const point = (e: L.LeafletMouseEvent) => {
     const rect = worldRect();
     const p = e.containerPoint;
@@ -302,13 +359,16 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     let star = -1;
     let html = '';
     let where: Point | null = null;
+    let gap = 14;
+    let moon = -1;
     if (!inside && shown) {
       const reach = e.originalEvent.type === 'click' ? HOVER_PX * 1.7 : HOVER_PX;
       const moons = gl ? moonsOn(rect) : [];
-      const moon = moons.findIndex((m) => Math.hypot(m.x - p.x, m.y - p.y) < m.r + 4);
+      moon = moons.findIndex((m) => Math.hypot(m.x - p.x, m.y - p.y) < m.r + 4);
       if (moon >= 0) {
         const { day, face } = moonDay(moon ? NYXARA_DAYS : AURIS_DAYS);
         where = moons[moon];
+        gap = moons[moon].r + 6;
         html = moon
           ? cardHtml('Nyxara', 'The Dark Moon', `${face}, day ${day} of ${NYXARA_DAYS}.`)
           : cardHtml('Auris', 'The Bright Moon', `${face}, day ${day} of ${AURIS_DAYS}. Today is ${weekday()}.`);
@@ -324,12 +384,16 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     }
     if (html === named) return;
     named = html;
+    namedMoon = moon;
     container.style.cursor = html ? 'help' : '';
     // Opens away from the world, so it does not cover the line to the daemon's place.
-    const below = !wide && p.y > rect.y;
-    card.options.direction = wide ? (p.x < size.x / 2 ? 'left' : 'right') : below ? 'bottom' : 'top';
-    card.options.offset = wide ? [p.x < size.x / 2 ? -14 : 14, 0] : [0, below ? 14 : -14];
-    if (where) card.setLatLng(map.containerPointToLatLng([(where as Point).x, (where as Point).y])).setContent(html).openOn(map);
+    const beside = p.x < rect.x || p.x > rect.x + rect.size;
+    const west = p.x < rect.x;
+    const below = p.y > rect.y + rect.size / 2;
+    // Beside the world but near the window's edge, it opens above or below, where there is space.
+    const fits = west ? p.x > 260 : size.x - p.x > 260;
+    const dir = beside && fits ? (west ? 'left' : 'right') : below ? (p.y < size.y - 130 ? 'bottom' : 'top') : p.y > 130 ? 'top' : 'bottom';
+    if (where) showCard(where, html, dir, gap);
     else card.close();
     if (star !== hovered) {
       hovered = star;
@@ -338,6 +402,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   };
   const leave = () => {
     named = '';
+    namedMoon = -1;
     container.style.cursor = '';
     card.close();
     if (hovered >= 0) { hovered = -1; draw(); }
@@ -358,7 +423,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   layOut();
   draw();
   frame = requestAnimationFrame(tick);
-  document.fonts.load(`500 10px ${fontFamily}`).then(() => { if (!disposed) draw(); });
+  Promise.all(['italic 500', '500', '600'].map((style) => document.fonts.load(`${style} 12px ${fontFamily}`))).then(() => { if (!disposed) draw(); });
   map.on('move', onMove).on('zoomanim', onZoomAnim).on('zoomend', onZoomEnd).on('resize', onResize);
   map.on('mousemove', point).on('click', point).on('mouseout zoomstart dragstart', leave);
   still.addEventListener('change', onStill);

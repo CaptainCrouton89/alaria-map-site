@@ -38,11 +38,14 @@ export const brynX = (seconds: number) => 0.62 - (((seconds / BRYN_SECONDS) % 1)
 
 /**
  * A moon's place on its path around the map, as an offset from the centre in world widths.
- * `margin` is the room beside the world, on the axis where there is more of it. The moon slows
- * down in that room and hurries through the stretch hidden behind the map.
+ * `room` is the space beside and above the world. The moon slows down where there is more of it
+ * and hurries through the stretch hidden behind the map.
  */
-export function moonOrbit(margin: number, wide: boolean, reach: number, across: number) {
-  const along = 0.5 + margin * reach;
+export function moonOrbit(room: { x: number; y: number }, reach: number, narrow: number) {
+  const wide = room.x >= room.y;
+  const along = 0.5 + Math.max(room.x, room.y) * reach;
+  // With little room on the other axis the moon goes behind the map instead of off the window.
+  const across = Math.min(room.x, room.y) > 0.16 ? 0.5 + Math.min(room.x, room.y) * reach : narrow;
   return {
     rx: wide ? along : across,
     ry: wide ? across : along,

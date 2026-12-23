@@ -18,6 +18,7 @@ export function createBackdropTiles(tilesPath: string, config: MapConfig, world:
     noWrap: true,
     tileSize: config.tileSize,
     zIndex: 0,
+    className: 'backdrop-tiles',
     bounds: world,
   });
   // Leaflet loads only the tiles in view. Covering the world here loads them all once and keeps them.

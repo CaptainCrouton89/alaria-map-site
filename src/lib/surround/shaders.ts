@@ -4,7 +4,8 @@ void main() { gl_Position = vec4(corner, 0.0, 1.0); }`;
 
 /**
  * Paints everything outside the world, and only the light and the night inside it. Output is
- * premultiplied, so a colour with zero alpha adds light to the map tiles below the canvas.
+ * premultiplied and no channel may exceed alpha: colour-managed displays drop the excess, which
+ * shows as a hard line where alpha reaches zero.
  */
 export const SKY_FRAGMENT = `#version 300 es
 precision highp float;
@@ -55,7 +56,9 @@ vec4 moon(vec2 px, vec4 m, vec3 bright, vec3 dark, out vec3 halo) {
   vec3 n = vec3(p, sqrt(max(1.0 - r * r, 0.0)));
   float a = m.w * 6.2831853;
   float lit = smoothstep(-0.06, 0.32, dot(n, vec3(sin(a), 0.0, -cos(a))));
-  vec2 q = p / (0.55 + 0.45 * n.z) * 1.7 + m.z * 0.01;
+  // The face turns once in about four minutes on a slightly tilted axis.
+  vec2 t = mat2(0.96, 0.28, -0.28, 0.96) * p;
+  vec2 q = vec2(atan(t.x, n.z) + time * 0.026, asin(clamp(t.y, -1.0, 1.0))) * 1.7;
   float seas = smoothstep(0.38, 0.66, fbm(q + 11.0));
   float grain = fbm(q * 4.0 + 3.0);
   vec3 ground = mix(bright, dark, seas * 0.62) * (0.80 + 0.38 * grain);
@@ -73,14 +76,18 @@ void main() {
   float dx = mod(w.x - bryn + brynPath * 0.5, brynPath) - brynPath * 0.5;
   vec2 sun = vec2(dx, w.y - 0.5);
   float day = exp(-(sun.x * sun.x * 2.1 + sun.y * sun.y * 0.9));
-  float night = 1.0 - smoothstep(0.12, 0.82, day);
-  float dusk = smoothstep(0.10, 0.42, day) * (1.0 - smoothstep(0.42, 0.85, day));
+  float night = 1.0 - smoothstep(0.02, 0.98, day);
+  float dusk = smoothstep(0.04, 0.45, day) * (1.0 - smoothstep(0.35, 0.95, day));
 
   if (d <= 0.0) {
-    float a = night * 0.60 * light;
-    vec3 c = vec3(0.020, 0.030, 0.085) * a;
-    c += (vec3(0.085, 0.058, 0.018) * smoothstep(0.55, 1.0, day) + vec3(0.075, 0.026, 0.004) * dusk) * light;
-    color = vec4(c, a);
+    float shade = night * 0.60 * light;
+    float warm = 0.13 * day * day * light;
+    float glow = 0.10 * dusk * light;
+    vec4 c = vec4(vec3(0.020, 0.030, 0.085), 1.0) * shade;
+    c = vec4(vec3(1.0, 0.45, 0.14), 1.0) * glow + c * (1.0 - glow);
+    c = vec4(vec3(1.0, 0.80, 0.42), 1.0) * warm + c * (1.0 - warm);
+    c += (hash(gl_FragCoord.xy) - 0.5) / 255.0 * c.a; // hides banding in the wide gradient
+    color = vec4(min(c.rgb, c.a), c.a);
     return;
   }
 
@@ -147,5 +154,6 @@ void main() {
   float halo = 0.26 * exp(-r * r * 16.0);
   float rays = 0.55 * (exp(-p.y * 48.0) * exp(-p.x * 5.0) + exp(-p.x * 48.0) * exp(-p.y * 5.0));
   vec3 c = vec3(1.0, 0.96, 0.86) * core + vec3(1.0, 0.80, 0.42) * (halo + rays);
-  color = vec4(c * glow * smoothstep(1.0, 0.75, r), 0.0);
+  c *= glow * smoothstep(1.0, 0.75, r);
+  color = vec4(c, min(max(c.r, max(c.g, c.b)), 1.0));
 }`;
