@@ -9,6 +9,7 @@ import type { LocationType } from '@/types/location';
 import { getLocationIconSvgV2, LocationIcon } from '@/lib/icons';
 import { DiscordInvite } from '@/components/DiscordInvite';
 import { readyForInvite } from '@/lib/discord';
+import { createBackdropTiles } from '@/lib/backdropTiles';
 import { enableSmoothWheelZoom } from '@/lib/smoothWheelZoom';
 
 // Marker key entries, in the order a reader meets them (settlements, then land, then the rest).
@@ -243,6 +244,8 @@ export function InteractiveMap({
     };
 
     tileLayer.on('load', notifyReady);
+    // After the first sharp tiles, so the backdrop does not slow the opening view.
+    tileLayer.once('load', () => createBackdropTiles(tilesPath, config, world).addTo(map));
 
     // Fallback timeout in case tiles fail to load
     const timeoutId = setTimeout(notifyReady, 3000);
