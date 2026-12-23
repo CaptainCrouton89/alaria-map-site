@@ -3,6 +3,7 @@ id: "magic-gaeic-melodies"
 name: "Gaeic Melodies"
 entityType: magic
 blurb: "Gaeic Melodies are the lingering echo of Gaea's creation-song, still reverberating in living things she made — caught and reproduced by mortal bards as a learned craft."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-gaeic-melodies/banner.webp
 tags: ["magic", "kethic"]
 sources:
   - "magic_and_knowledge/gaeic_melodies/Gaeic_Melodies.md"

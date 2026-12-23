@@ -5,6 +5,7 @@ entityType: race
 entityCategory: race
 tags: ["playable"]
 blurb: "Dwarves are a short but hearty people, and are generally more pragmatic than the other races."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/race-dwarf/banner.webp
 sources:
   - "races/Dwarf.md"
 review:

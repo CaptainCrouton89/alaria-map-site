@@ -3,6 +3,7 @@ id: "magic-fire"
 name: "Fire"
 entityType: magic
 blurb: "The Kethic element of flame and heat, channeled through the Yolus leyline, whose surfacing beneath Tarkhetan feeds the Evertorch and the Firemage Corps."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-fire/banner.webp
 tags: ["magic", "elemental"]
 sources:
   - "magic_and_knowledge/elemental_magic/Fire.md"

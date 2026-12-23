@@ -5,6 +5,7 @@ entityType: race
 entityCategory: race
 tags: ["playable"]
 blurb: "Goblins are born in broods, from a single father and up to hundreds of mothers."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/race-goblin/banner.webp
 sources:
   - "races/Goblin.md"
 review:

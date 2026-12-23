@@ -3,6 +3,7 @@ id: "magic-light"
 name: "Light"
 entityType: magic
 blurb: "The Kethic element of radiance, channeled through the Kunus leyline. Prized by sun-temples who credit Bryn for power borrowed from the leyline stack."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-light/banner.webp
 tags: ["magic", "elemental"]
 sources:
   - "magic_and_knowledge/elemental_magic/Light.md"

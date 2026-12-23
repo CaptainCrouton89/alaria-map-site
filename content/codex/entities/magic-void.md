@@ -3,6 +3,7 @@ id: "magic-void"
 name: "Void"
 entityType: magic
 blurb: "The strangest of the nine: the Kethic element of absence, channeled through the Nilus leyline, the canceling principle that unmakes other elements' workings."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-void/banner.webp
 tags: ["magic", "elemental"]
 sources:
   - "magic_and_knowledge/elemental_magic/Void.md"
