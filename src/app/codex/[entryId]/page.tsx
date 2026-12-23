@@ -51,7 +51,7 @@ export default async function EntryPage({ params }: PageProps) {
   const adventuresHere = getAdventuresForLocation(entry.id);
 
   // Resolve coordinates of bordering entities (both edge directions) so the
-  // infobox can draw them as a spatial adjacency map rather than a chip list.
+  // infobox can name them on its map.
   const borderIds = new Set<string>();
   for (const r of entry.relations ?? []) if (r.kind === 'borders') borderIds.add(r.target);
   for (const r of entry.incoming ?? []) if (r.kind === 'borders') borderIds.add(r.source);
@@ -59,6 +59,14 @@ export default async function EntryPage({ params }: PageProps) {
   for (const n of await getEntriesByIds([...borderIds])) {
     if (n.coordinates) neighborCoords[n.id] = n.coordinates;
   }
+
+  // The places inside, with their type and position: the infobox groups them and marks settlements on its map.
+  const places =
+    entry.entityType === 'overview'
+      ? (entry.contains ?? [])
+      : (await getEntriesByIds((entry.contains ?? []).map((r) => r.id))).map((p) => ({
+          id: p.id, name: p.name, type: p.entityType, coordinates: p.coordinates,
+        }));
 
   // Overviews (e.g. the Bestiary) name the entries they discuss; surface them as a browsable index.
   const indexEntries =
@@ -178,7 +186,7 @@ export default async function EntryPage({ params }: PageProps) {
           <Statblock statblocks={entry.statblocks} />
         </main>
         <aside className="lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain">
-          <Infobox entry={entry} visual={visual} neighborCoords={neighborCoords} adventuresHere={adventuresHere} />
+          <Infobox entry={entry} visual={visual} neighborCoords={neighborCoords} places={places} adventuresHere={adventuresHere} />
         </aside>
       </div>
     </div>

@@ -1,160 +1,160 @@
 import Link from 'next/link';
-import type { CodexEntry, EntityRef, OutEdge, InEdge } from '@/types/codex';
+import type { ReactNode } from 'react';
+import { ChevronDown } from 'lucide-react';
+import type { CodexEntry, EntityRef } from '@/types/codex';
 import type { AdventureRef } from '@/types/adventure';
 import type { AtmosphereVisual } from '@/lib/atmosphere';
 import { atmosRgba } from '@/lib/atmosphere';
-import { typeLabel } from './EntityHero';
-import { NeighborMap, type MapPoint } from './NeighborMap';
-import { MiniMap } from './MiniMap';
-import { EntitySeal } from './EntitySeal';
+import { PlaceMap, type MapPoint } from './PlaceMap';
 
-const CONTAINS_CAP = 40;
+/** Names shown in one row before the rest fold away. */
+const ROW_LIMIT = 8;
+/** The first group of places starts open unless it is longer than this. */
+const OPEN_LIMIT = 16;
 
 // Edge kinds whose two directions describe the same fact (A borders B ⇔ B borders A).
 // For these we merge outbound + inbound into one group instead of listing twice.
-const SYMMETRIC = new Set(['borders', 'separatedBy', 'alliedWith', 'atWarWith', 'tradesWith']);
+const SYMMETRIC = new Set(['borders', 'separatedBy', 'alliedWith', 'allyOf', 'rivalOf', 'atWarWith', 'tradesWith']);
 
-// Outbound edge labels (this entity → other).
-const KIND_LABELS: Record<string, string> = {
-  capitalOf: 'Capital of', borders: 'Borders', partOf: 'Part of', memberOf: 'Member of',
-  alliedWith: 'Allied with', atWarWith: 'At war with', tradesWith: 'Trades with',
-  vassalOf: 'Vassal of', ruledBy: 'Ruled by', founded: 'Founded', worships: 'Worships',
-  sacredTo: 'Sacred to', homeOf: 'Home of', originOf: 'Origin of', separatedBy: 'Separated by',
-};
+// Outbound edge labels (this entity → other); any other kind is spelled out from its name.
+const KIND_LABELS: Record<string, string> = { allyOf: 'Allied with', rivalOf: 'Rivals', inhabits: 'Lives in', participatedIn: 'Took part in' };
 // Inbound edge labels (other → this entity), phrased from this entity's vantage.
 const REVERSE_LABELS: Record<string, string> = {
   capitalOf: 'Capital', ruledBy: 'Rules', memberOf: 'Members', vassalOf: 'Vassals',
-  founded: 'Founded by',
+  founded: 'Founded by', foundedBy: 'Founded', inhabitedBy: 'Lives in', inhabits: 'Inhabited by',
+  originatedIn: 'Origin of', worships: 'Worshipped by', subraceOf: 'Subraces', participatedIn: 'Participants',
+  occurredDuring: 'Events', createdBy: 'Created', precededBy: 'Followed by', caused: 'Caused by',
+  attunedTo: 'Attuned to it', protects: 'Protected by', guards: 'Guarded by', produces: 'Produced by',
+  sourceOf: 'Source', channels: 'Channelled by', tributaryOf: 'Tributaries', ruinsOf: 'Ruins',
 };
-const humanize = (k: string) =>
-  k.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/^./, (c) => c.toUpperCase());
+const humanize = (k: string) => k.replace(/([A-Z])/g, (c) => ` ${c.toLowerCase()}`).replace(/^./, (c) => c.toUpperCase());
 const outLabel = (k: string) => KIND_LABELS[k] ?? humanize(k);
-const inLabel = (k: string) => REVERSE_LABELS[k] ?? `${humanize(k)} (referenced by)`;
+const inLabel = (k: string) => REVERSE_LABELS[k] ?? `${humanize(k)} (from)`;
 
-function dedupe(refs: EntityRef[]): EntityRef[] {
-  const seen = new Set<string>();
-  return refs.filter((r) => (seen.has(r.id) ? false : (seen.add(r.id), true)));
+const SETTLEMENTS = new Set(['city', 'town', 'village', 'fortress']);
+
+/** Places inside, by type, in the order a traveller would ask for them. */
+const PLACE_GROUPS: Array<[label: string, types: string[]]> = [
+  ['Nations', ['nation']],
+  ['Regions', ['region']],
+  ['Cities', ['city']],
+  ['Towns', ['town', 'village']],
+  ['Fortresses', ['fortress']],
+  ['Ruins', ['ruins']],
+  ['Landmarks', ['poi']],
+  ['Wilds', ['wilderness']],
+  ['Waters', ['water']],
+];
+
+export interface ContainedPlace extends EntityRef {
+  type?: string;
+  coordinates?: [number, number];
 }
 
-function Chip({ id, name }: EntityRef & { accent: string }) {
-  return (
-    <li>
-      <Link
-        href={`/codex/${id}`}
-        className="codex-rel-link block py-2 text-[15px] leading-snug text-ink transition-colors"
-      >
-        {name}
-      </Link>
-    </li>
-  );
+function Names({ items, base = '/codex' }: { items: EntityRef[]; base?: string }) {
+  return items.map((it, i) => (
+    <span key={it.id}>
+      <Link href={`${base}/${it.id}`} className="infobox-link">{it.name}</Link>
+      {i < items.length - 1 && ', '}
+    </span>
+  ));
 }
 
-function ChipGroup({ label, items, accent }: { label: string; items: EntityRef[]; accent: string }) {
+function Row({ label, items, base }: { label: string; items: EntityRef[]; base?: string }) {
   if (!items.length) return null;
+  // Folding away one or two names costs more than showing them.
+  const limit = items.length > ROW_LIMIT + 2 ? ROW_LIMIT : items.length;
   return (
-    <div className="flex flex-col gap-1">
-      <h3 className="text-[11px] uppercase tracking-[0.14em] font-display" style={{ color: accent }}>
-        {label}
-      </h3>
-      <ul className="codex-rel-list">
-        {items.map((it) => (
-          <Chip key={it.id} {...it} accent={accent} />
-        ))}
-      </ul>
+    <div className="infobox-row">
+      <dt>{label}</dt>
+      <dd>
+        <Names items={items.slice(0, limit)} base={base} />
+        {items.length > limit && (
+          <details className="infobox-more">
+            <summary>{items.length - limit} more</summary>
+            <Names items={items.slice(limit)} base={base} />
+          </details>
+        )}
+      </dd>
     </div>
   );
 }
 
-// Like ChipGroup, but its chips deep-link to /adventures/<slug> (not /codex/<id>),
-// so the codex Chip can't be reused here. Shows the adventure title.
-function AdventureChipGroup({ items, accent }: { items: AdventureRef[]; accent: string }) {
-  if (!items.length) return null;
-  return (
-    <div className="flex flex-col gap-1">
-      <h3 className="text-[11px] uppercase tracking-[0.14em] font-display" style={{ color: accent }}>
-        Adventures here
-      </h3>
-      <ul className="codex-rel-list">
-        {items.map((a) => (
-          <li key={a.id}>
-            <Link href={`/adventures/${a.slug}`} className="codex-rel-link block py-2 text-[15px] leading-snug text-ink transition-colors">
-              {a.title}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
+function PlacesInside({ places }: { places: ContainedPlace[] }) {
+  const known = new Set(PLACE_GROUPS.flatMap(([, types]) => types));
+  const groups = [
+    ...PLACE_GROUPS.map(([label, types]) => ({ label, items: places.filter((p) => p.type && types.includes(p.type)) })),
+    { label: 'Other', items: places.filter((p) => !p.type || !known.has(p.type)) },
+  ].filter((g) => g.items.length);
 
-function Fact({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="flex items-baseline justify-between gap-3 py-1.5">
-      <dt className="text-[11px] uppercase tracking-[0.12em] text-ink-muted shrink-0">{label}</dt>
-      <dd className="text-sm text-ink text-right min-w-0">{children}</dd>
-    </div>
+    <section className="border-t border-border px-5 py-4">
+      <h3 className="mb-1 flex items-baseline justify-between font-display text-sm text-ink">
+        Places inside
+        <span className="font-sans text-xs tabular-nums text-ink-muted">{places.length}</span>
+      </h3>
+      {groups.map((g, i) => (
+        <details key={g.label} className="infobox-group" open={places.length <= ROW_LIMIT || (i === 0 && g.items.length <= OPEN_LIMIT)}>
+          <summary>
+            <span className="flex-1">{g.label}</span>
+            <span className="tabular-nums text-ink-muted">{g.items.length}</span>
+            <ChevronDown aria-hidden className="infobox-chevron h-3.5 w-3.5 text-ink-muted" />
+          </summary>
+          <p><Names items={g.items} /></p>
+        </details>
+      ))}
+    </section>
   );
 }
 
 interface InfoboxProps {
   entry: CodexEntry;
   visual: AtmosphereVisual;
-  /** Coordinates of border neighbours, by id — supplied by the page for the adjacency map. */
+  /** Coordinates of border neighbours, by id. */
   neighborCoords?: Record<string, [number, number]>;
-  /** Adventures that visit this location — rendered as an "Adventures here" chip group. */
+  /** The places directly inside this one, with the type and position the page resolved. */
+  places?: ContainedPlace[];
+  /** Adventures that visit this location. */
   adventuresHere?: AdventureRef[];
 }
 
 /**
- * The wiki infobox: a scribe's marginal panel summarising where the entity sits
- * in the world (quick facts) and how it connects to everything else (relations).
- * Symmetric relations are merged; borders are drawn as a small adjacency map.
- * The header carries the entity's seal (an on-brand SVG crest) for presence.
+ * The panel beside an entry: the painted map around the place, then how it connects to
+ * everything else. The name, type and parent are in the hero, so they are not repeated here.
  */
-export function Infobox({ entry, visual, neighborCoords = {}, adventuresHere = [] }: InfoboxProps) {
-  const accent = atmosRgba(visual, 1);
-  const partOf = entry.partOf ?? null;
-  const contains = entry.contains ?? [];
+export function Infobox({ entry, visual, neighborCoords = {}, places = [], adventuresHere = [] }: InfoboxProps) {
+  // One row per label, so both directions of a relation that read the same become one list.
+  const rows = new Map<string, EntityRef[]>();
+  const add = (label: string, ref: EntityRef) => {
+    const items = rows.get(label) ?? [];
+    if (!items.some((it) => it.id === ref.id)) items.push(ref);
+    rows.set(label, items);
+  };
+  for (const r of entry.relations ?? []) add(outLabel(r.kind), { id: r.target, name: r.targetName });
+  for (const r of entry.incoming ?? [])
+    add(SYMMETRIC.has(r.kind) ? outLabel(r.kind) : inLabel(r.kind), { id: r.source, name: r.sourceName });
+
+  const borders = rows.get('Borders') ?? [];
+  rows.delete('Borders');
   const seeAlso = entry.seeAlso ?? [];
+  const adventures = adventuresHere.map((a) => ({ id: a.slug, name: a.title }));
+  const hasRows = borders.length + rows.size + seeAlso.length + adventures.length > 0;
+  if (!entry.coordinates && !hasRows && !places.length) return null;
 
-  // Group typed edges by kind, preserving first-seen order.
-  const groupOut = new Map<string, EntityRef[]>();
-  for (const r of (entry.relations ?? []) as OutEdge[]) {
-    if (!groupOut.has(r.kind)) groupOut.set(r.kind, []);
-    groupOut.get(r.kind)!.push({ id: r.target, name: r.targetName });
+  const onMap = (refs: ContainedPlace[]): MapPoint[] =>
+    refs.flatMap((r) => (r.coordinates ? [{ id: r.id, name: r.name, coordinates: r.coordinates }] : []));
+
+  let relations: ReactNode = null;
+  if (hasRows) {
+    relations = (
+      <dl className="px-5 py-4">
+        <Row label="Adventures" items={adventures} base="/adventures" />
+        <Row label="Borders" items={borders} />
+        {[...rows].map(([label, items]) => <Row key={label} label={label} items={items} />)}
+        <Row label="See also" items={seeAlso} />
+      </dl>
+    );
   }
-  const groupIn = new Map<string, EntityRef[]>();
-  for (const r of (entry.incoming ?? []) as InEdge[]) {
-    if (!groupIn.has(r.kind)) groupIn.set(r.kind, []);
-    groupIn.get(r.kind)!.push({ id: r.source, name: r.sourceName });
-  }
-
-  // Merge symmetric kinds (both directions are the same fact) into one deduped group.
-  const merged = new Map<string, EntityRef[]>();
-  for (const kind of new Set([...groupOut.keys(), ...groupIn.keys()])) {
-    if (!SYMMETRIC.has(kind)) continue;
-    merged.set(kind, dedupe([...(groupOut.get(kind) ?? []), ...(groupIn.get(kind) ?? [])]));
-    groupOut.delete(kind);
-    groupIn.delete(kind);
-  }
-
-  // Borders → adjacency map. Split neighbours into mapped (have coords) and listed.
-  const borderRefs = merged.get('borders') ?? [];
-  merged.delete('borders');
-  const mappedBorders: MapPoint[] = [];
-  const unmappedBorders: EntityRef[] = [];
-  for (const r of borderRefs) {
-    const c = neighborCoords[r.id];
-    if (c) mappedBorders.push({ id: r.id, name: r.name, coordinates: c });
-    else unmappedBorders.push(r);
-  }
-  const showMap = entry.coordinates && mappedBorders.length >= 1;
-
-  const hasRelations =
-    borderRefs.length || merged.size || groupOut.size || groupIn.size || contains.length || seeAlso.length || adventuresHere.length;
-
-  const shownContains = contains.slice(0, CONTAINS_CAP);
-  const moreContains = contains.length - shownContains.length;
 
   return (
     <div
@@ -164,122 +164,19 @@ export function Infobox({ entry, visual, neighborCoords = {}, adventuresHere = [
         boxShadow: '0 1px 3px rgba(0,0,0,0.35)',
       }}
     >
-      {/* Atmosphere accent bar */}
-      <div className="h-[3px] w-full" style={{ background: `linear-gradient(90deg, ${accent}, ${atmosRgba(visual, 0.15)})` }} />
-
-      <div className="p-5">
-        {/* Header — seal + name, wiki-style */}
-        <div className="flex items-center gap-3 pb-4 mb-4 border-b border-border">
-          <EntitySeal entry={entry} visual={visual} size="sm" />
-          <div className="min-w-0">
-            <div className="font-display text-ink leading-tight truncate">{entry.name}</div>
-            <div className="text-[11px] uppercase tracking-[0.12em] text-ink-muted">{typeLabel(entry)}</div>
-          </div>
+      {entry.coordinates && (
+        <div className="border-b border-border last:border-b-0">
+          <PlaceMap
+            place={{ id: entry.id, name: entry.name, coordinates: entry.coordinates }}
+            zoomLevel={entry.zoomLevel}
+            neighbors={onMap(borders.map((b) => ({ ...b, coordinates: neighborCoords[b.id] })))}
+            settlements={onMap(places.filter((p) => p.type && SETTLEMENTS.has(p.type)))}
+            accent={atmosRgba(visual, 1)}
+          />
         </div>
-
-        {/* Where in the world — a live tile minimap, click to open the full map. */}
-        {entry.coordinates && (
-          <div className="mb-4">
-            <MiniMap
-              id={entry.id}
-              coordinates={entry.coordinates}
-              zoomLevel={entry.zoomLevel}
-              accent={accent}
-            />
-          </div>
-        )}
-
-        {/* Quick facts — the type already sits under the name in the header */}
-        {(partOf || contains.length > 0) && (
-        <dl className="divide-y divide-border/60">
-          {partOf && (
-            <Fact label="Region">
-              <Link href={`/codex/${partOf.id}`} className="text-gold hover:text-[#f3dd8a] underline underline-offset-2 decoration-gold-muted">
-                {partOf.name}
-              </Link>
-            </Fact>
-          )}
-          {contains.length > 0 && (
-            <Fact label="Contains">{contains.length.toLocaleString()} {contains.length === 1 ? 'place' : 'places'}</Fact>
-          )}
-        </dl>
-        )}
-
-        {/* Relations */}
-        {hasRelations ? (
-          <div className={`flex flex-col gap-6 ${partOf || contains.length > 0 || entry.coordinates ? 'mt-4 pt-4 border-t border-border' : ''}`}>
-            {/* Borders, visualised */}
-            {borderRefs.length > 0 && (
-              <div className="flex flex-col gap-2">
-                <h3 className="text-[11px] uppercase tracking-[0.13em] font-display" style={{ color: accent }}>
-                  Journey to — borders
-                </h3>
-                {showMap && entry.coordinates ? (
-                  <>
-                    <div
-                      className="rounded border border-border/70 px-1 py-2"
-                      style={{ background: atmosRgba(visual, 0.05) }}
-                    >
-                      <NeighborMap
-                        center={{ name: entry.name, coordinates: entry.coordinates }}
-                        neighbors={mappedBorders}
-                        accent={accent}
-                      />
-                    </div>
-                    {unmappedBorders.length > 0 && (
-                      <ul className="codex-rel-list">
-                        {unmappedBorders.map((r) => (
-                          <Chip key={r.id} {...r} accent={accent} />
-                        ))}
-                      </ul>
-                    )}
-                  </>
-                ) : (
-                  <ul className="codex-rel-list">
-                    {borderRefs.map((r) => (
-                      <Chip key={r.id} {...r} accent={accent} />
-                    ))}
-                  </ul>
-                )}
-              </div>
-            )}
-
-            {/* Remaining merged symmetric relations */}
-            {[...merged.entries()].map(([kind, items]) => (
-              <ChipGroup key={`m-${kind}`} label={outLabel(kind)} items={items} accent={accent} />
-            ))}
-
-            {/* Directional relations */}
-            {[...groupOut.entries()].map(([kind, items]) => (
-              <ChipGroup key={`o-${kind}`} label={outLabel(kind)} items={items} accent={accent} />
-            ))}
-            {[...groupIn.entries()].map(([kind, items]) => (
-              <ChipGroup key={`i-${kind}`} label={inLabel(kind)} items={items} accent={accent} />
-            ))}
-
-            {/* Reverse-link: adventures that visit this location (links to /adventures/<slug>). */}
-            <AdventureChipGroup items={adventuresHere} accent={accent} />
-
-            {contains.length > 0 && (
-              <div className="flex flex-col gap-1">
-                <h3 className="text-[11px] uppercase tracking-[0.14em] font-display" style={{ color: accent }}>
-                  Contains{contains.length > CONTAINS_CAP ? ` (${contains.length})` : ''}
-                </h3>
-                <ul className="codex-rel-list">
-                  {shownContains.map((c) => (
-                    <Chip key={c.id} {...c} accent={accent} />
-                  ))}
-                </ul>
-                {moreContains > 0 && (
-                  <p className="text-xs text-ink-muted mt-0.5">+{moreContains} more — search to find them</p>
-                )}
-              </div>
-            )}
-
-            <ChipGroup label="See also" items={seeAlso} accent={accent} />
-          </div>
-        ) : null}
-      </div>
+      )}
+      {relations}
+      {places.length > 0 && <PlacesInside places={places} />}
     </div>
   );
 }

@@ -9,3 +9,8 @@ export async function fetchTileConfig(): Promise<MapConfig> {
   }
   return res.json();
 }
+
+/** The painted world is a square this many coordinate units wide (20480 px at the deepest zoom, 5). */
+export const WORLD_UNITS = 640;
+export const TILE_PIXELS = 256;
+export const DEEPEST_ZOOM = 5;

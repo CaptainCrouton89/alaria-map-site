@@ -1314,16 +1314,43 @@
   .codex-entry-body.codex-prose > h3 { font-size: 1.3rem; }
 }
 
-/* ── Codex entry unit: infobox relation links (replaces the .codex-chip pills there) ── */
-.codex-rel-list { list-style: none; margin: 0; padding: 0; }
-.codex-rel-list > li + li { border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent); }
-.codex-rel-link { min-height: 40px; display: flex; align-items: center; padding-left: 0.75rem; border-left: 2px solid transparent; }
-.codex-rel-link:hover,
-.codex-rel-link:focus-visible {
-  color: var(--gold);
-  border-left-color: var(--gold-muted);
-  background: color-mix(in srgb, var(--gold) 5%, transparent);
+/* ── Codex entry unit: infobox (PlaceMap + relation rows) ── */
+.infobox-row { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0.75rem; padding: 0.375rem 0; }
+.infobox-row dt { font-size: 0.8125rem; line-height: 1.5rem; color: var(--ink-muted); }
+.infobox-row dd { font-size: 0.9375rem; line-height: 1.5rem; color: var(--ink-muted); }
+.infobox-link {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--gold-muted) 45%, transparent);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
 }
+.infobox-link:hover { color: var(--gold); text-decoration-color: currentColor; }
+.infobox-more summary { cursor: pointer; font-size: 0.8125rem; color: var(--gold); }
+.infobox-group { font-size: 0.875rem; }
+.infobox-group + .infobox-group { border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent); }
+.infobox-group summary { display: flex; align-items: center; gap: 0.5rem; min-height: 2.25rem; cursor: pointer; list-style: none; color: var(--ink); }
+.infobox-group summary::-webkit-details-marker { display: none; }
+.infobox-group summary:hover { color: var(--gold); }
+.infobox-group p { padding-bottom: 0.75rem; line-height: 1.5rem; color: var(--ink-muted); }
+.infobox-chevron { transition: transform 0.15s ease; }
+.infobox-group[open] .infobox-chevron { transform: rotate(180deg); }
+.infobox-link:focus-visible, .infobox-more summary:focus-visible, .infobox-group summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 2px; }
+
+.place-map-dot, .place-map-label { position: absolute; transform: translate(-50%, -50%); }
+.place-map-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 1.5px #0f0d0a; }
+.place-map-dot:has(svg) { width: 12px; height: 12px; background: none; box-shadow: none; }
+.place-map-label {
+  white-space: nowrap;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 18px;
+  color: var(--ink);
+  text-shadow: 0 0 2px #0f0d0a, 0 0 3px #0f0d0a, 0 0 5px #0f0d0a, 0 1px 8px #0f0d0a;
+}
+.place-map-pin:hover .place-map-label { color: #f3dd8a; }
+.place-map-pin--self .place-map-dot { width: 11px; height: 11px; background: var(--accent); box-shadow: 0 0 0 2px #0f0d0a, 0 0 0 4px var(--accent); }
+.place-map-pin--self .place-map-label { font-family: var(--font-display); font-size: 0.8125rem; color: #f3dd8a; }
 
 /* ── Game mechanics disclosure + reference plate (statblock unit) ──────────
    The <details> at the end of a codex entry (CodexBody). The summary is a full-width
