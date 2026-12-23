@@ -9,6 +9,7 @@ import type { LocationType } from '@/types/location';
 import { getLocationIconSvgV2, LocationIcon } from '@/lib/icons';
 import { DiscordInvite } from '@/components/DiscordInvite';
 import { readyForInvite } from '@/lib/discord';
+import { enableSmoothWheelZoom } from '@/lib/smoothWheelZoom';
 
 // Marker key entries, in the order a reader meets them (settlements, then land, then the rest).
 const LEGEND: { type: LocationType; label: string }[] = [
@@ -79,32 +80,29 @@ const escapeHtml = (s: string) =>
 // Pins are kept this far beyond each edge of the view, as a fraction of its size.
 const VIEW_MARGIN = 0.25;
 
-interface PinTier { size: number; iconOpacity: number; bgOpacity: number }
+const PIN_SIZE = 28;
 
-// Visibility by tier (matches /pin):
-//   delta = current zoom - pin.zoomLevel
-//   delta == 0 → at the pin's main zoom — full brightness
-//   delta == 1 → one zoom closer in — slightly faded
+// Which pins show, by how far the zoom level is past the pin's own (matches /pin):
+//   0 → at the pin's main zoom, full brightness
+//   1 → one zoom closer in, slightly smaller and faded
 //   anything else → hidden
-const MAIN_TIER: PinTier = { size: 28, iconOpacity: 1, bgOpacity: 1 };
-const CLOSER_TIER: PinTier = { size: 24, iconOpacity: 0.85, bgOpacity: 0.8 };
-const tierFor = (delta: number) => (delta === 0 ? MAIN_TIER : delta === 1 ? CLOSER_TIER : null);
+const showsAt = (levelsPast: number) => levelsPast === 0 || levelsPast === 1;
 
 const typeLabel = (type: LocationType) => type.charAt(0).toUpperCase() + type.slice(1);
 
-const pinIcon = (type: LocationType, tier: PinTier) =>
+const pinIcon = (type: LocationType) =>
   L.divIcon({
     className: 'pinned-marker',
     html: `
-      <div class="pinned-marker-container" style="--marker-color: ${LOCATION_COLORS[type]}; width: ${tier.size}px; height: ${tier.size}px;">
-        <span class="pinned-marker-bg" style="opacity: ${tier.bgOpacity};"></span>
-        <span class="pinned-marker-icon" style="opacity: ${tier.iconOpacity};">
+      <div class="pinned-marker-container" style="--marker-color: ${LOCATION_COLORS[type]};">
+        <span class="pinned-marker-bg"></span>
+        <span class="pinned-marker-icon">
           <span style="display: inline-flex; width: 100%; height: 100%;">${getLocationIconSvgV2(type)}</span>
         </span>
       </div>
     `,
-    iconSize: [tier.size, tier.size],
-    iconAnchor: [tier.size / 2, tier.size / 2],
+    iconSize: [PIN_SIZE, PIN_SIZE],
+    iconAnchor: [PIN_SIZE / 2, PIN_SIZE / 2],
   });
 
 // Hover peek: name + type, plus the blurb when we have one, and a "click for more"
@@ -184,21 +182,22 @@ export function InteractiveMap({
       attributionControl: false,
       preferCanvas: true,
       fadeAnimation: false,
+      // Zoom rests anywhere between levels, so nothing snaps at the end of a scroll or pinch.
+      zoomSnap: 0,
+      scrollWheelZoom: false,
     });
+    const disableSmoothWheelZoom = enableSmoothWheelZoom(map);
 
     // Thin gold hairline marking the edge of the world against the dark surround.
     L.rectangle(world, { color: '#c9a227', weight: 1, opacity: 0.35, fill: false, interactive: false }).addTo(map);
 
     // The smallest zoom shows the whole world fitted to the viewport (fractional, so it
     // fills any window size); wheel/button zoom below it is clamped here.
-    // getBoundsZoom rounds to whole zoom levels (zoomSnap) and clamps to the current minZoom;
-    // both are lifted while measuring, so the fit honours its padding.
+    // getBoundsZoom clamps to the current minZoom, which is lifted while measuring.
     const fitZoom = () => {
-      const { zoomSnap, minZoom } = map.options;
-      map.options.zoomSnap = 0;
+      const { minZoom } = map.options;
       map.options.minZoom = -Infinity;
       const zoom = map.getBoundsZoom(world, false, FIT_PAD_TL.add(FIT_PAD_BR));
-      map.options.zoomSnap = zoomSnap;
       map.options.minZoom = minZoom;
       return zoom;
     };
@@ -216,11 +215,6 @@ export function InteractiveMap({
           '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg>';
         L.DomEvent.disableClickPropagation(btn);
         L.DomEvent.on(btn, 'click', () => {
-          // Leaflet rounds a fit to whole zoom levels (zoomSnap), which ignores the padding;
-          // lift the snap for this one flight.
-          const snap = map.options.zoomSnap;
-          map.options.zoomSnap = 0;
-          map.once('moveend', () => { map.options.zoomSnap = snap; });
           map.flyToBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR, duration: 0.8 });
         });
         return btn;
@@ -237,7 +231,6 @@ export function InteractiveMap({
       tileSize: config.tileSize,
       keepBuffer: 3,
       updateWhenIdle: false,
-      updateWhenZooming: false,
       bounds: bounds,
     }).addTo(map);
 
@@ -267,6 +260,7 @@ export function InteractiveMap({
 
     return () => {
       clearTimeout(timeoutId);
+      disableSmoothWheelZoom();
       map.remove();
       leafletMapRef.current = null;
     };
@@ -279,19 +273,19 @@ export function InteractiveMap({
     if (!map || !pinsVisible) return;
 
     const markers = new Map<string, L.Marker>();
-    let candidates: { location: Location; tier: PinTier }[] = [];
+    let level = NaN;
+    let candidates: Location[] = [];
     let covered: L.LatLngBounds | null = null;
-    let zooming = false;
 
-    const addMarker = (location: Location, tier: PinTier) => {
+    const addMarker = (location: Location) => {
       const [x, y] = location.coordinates;
       // Match /pin's coordinate system: image-y stored as-is, placed at -y in CRS.Simple
-      const marker = L.marker([-y, x], { icon: pinIcon(location.type, tier) }).addTo(map);
+      const marker = L.marker([-y, x], { icon: pinIcon(location.type) }).addTo(map);
       // Leaflet calls this each time the card opens. The open side panel already says everything
       // the card does, so the selected pin gets no card (see the tooltipopen handler).
       marker.bindTooltip(() => pinCardHtml(location), {
         direction: 'top',
-        offset: [0, -tier.size / 2 - 2],
+        offset: [0, -PIN_SIZE / 2 - 2],
         className: 'pin-tooltip',
         opacity: 1,
       });
@@ -314,11 +308,12 @@ export function InteractiveMap({
     const showNearby = () => {
       covered = map.getBounds().pad(VIEW_MARGIN);
       const near = new Set<string>();
-      for (const { location, tier } of candidates) {
+      for (const location of candidates) {
         const [x, y] = location.coordinates;
         if (!covered.contains([-y, x])) continue;
         near.add(location.id);
-        if (!markers.has(location.id)) addMarker(location, tier);
+        if (!markers.has(location.id)) addMarker(location);
+        markers.get(location.id)?.getElement()?.classList.toggle('pinned-marker-closer', level > location.zoomLevel);
       }
       markers.forEach((marker, id) => {
         if (near.has(id)) return;
@@ -327,33 +322,24 @@ export function InteractiveMap({
       });
     };
 
-    // A new zoom level changes which pins show and how big they are, so start again.
-    const applyZoom = () => {
-      zooming = false;
-      markers.forEach((marker) => marker.remove());
-      markers.clear();
-      const zoom = Math.round(map.getZoom());
-      candidates = [];
-      for (const location of locations) {
-        const tier = tierFor(zoom - location.zoomLevel);
-        if (tier) candidates.push({ location, tier });
+    // Pins change as the zoom passes halfway between levels, where the tiles change too. Pins that
+    // stay on screen keep their element, so they shrink or grow instead of blinking.
+    const update = () => {
+      const nextLevel = Math.round(map.getZoom());
+      if (nextLevel !== level) {
+        level = nextLevel;
+        candidates = locations.filter((location) => showsAt(level - location.zoomLevel));
+        showNearby();
+      } else if (!covered?.contains(map.getBounds())) {
+        showNearby();
       }
-      showNearby();
-    };
-    const onZoomStart = () => { zooming = true; };
-    const onMove = () => {
-      if (!zooming && !covered?.contains(map.getBounds())) showNearby();
     };
 
     markersRef.current = markers;
-    applyZoom();
-    map.on('zoomstart', onZoomStart);
-    map.on('zoomend', applyZoom);
-    map.on('move resize', onMove);
+    update();
+    map.on('move zoomend resize', update);
     return () => {
-      map.off('zoomstart', onZoomStart);
-      map.off('zoomend', applyZoom);
-      map.off('move resize', onMove);
+      map.off('move zoomend resize', update);
       markers.forEach((marker) => marker.remove());
       markers.clear();
     };
@@ -386,6 +372,35 @@ export function InteractiveMap({
         .pinned-marker {
           background: transparent !important;
           border: none !important;
+        }
+
+        @keyframes pin-appear {
+          from { opacity: 0; }
+        }
+
+        .pinned-marker {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        .pinned-marker .pinned-marker-container {
+          width: 28px;
+          height: 28px;
+          animation: pin-appear 160ms ease-out;
+        }
+
+        .pinned-marker-closer .pinned-marker-container {
+          width: 24px;
+          height: 24px;
+        }
+
+        .pinned-marker-closer .pinned-marker-bg {
+          opacity: 0.8;
+        }
+
+        .pinned-marker-closer .pinned-marker-icon {
+          opacity: 0.85;
         }
 
         .pinned-marker-container {
