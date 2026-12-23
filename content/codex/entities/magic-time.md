@@ -3,6 +3,7 @@ id: "magic-time"
 name: "Time"
 entityType: magic
 blurb: "The Kethic element of time's local rate, channeled through the Izzus leyline. It can stretch or hasten a moment, never touch the world's true clock."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-time/banner.webp
 tags: ["magic", "elemental"]
 sources:
   - "magic_and_knowledge/elemental_magic/Time.md"

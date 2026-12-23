@@ -5,6 +5,7 @@ entityType: race
 entityCategory: race
 tags: ["playable"]
 blurb: "Gnomes are small, naturally magical creatures, resembling miniature humans."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/race-gnome/banner.webp
 sources:
   - "races/Gnome.md"
 review:

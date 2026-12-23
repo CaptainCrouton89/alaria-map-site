@@ -3,6 +3,7 @@ id: "magic-psy-magic"
 name: "Psy Magic"
 entityType: magic
 blurb: "Psy magic harnesses the Psywinds, the swirling mass of thought that every living being sheds across Alaria; it is the counterpart to Faesong."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-psy-magic/banner.webp
 tags: ["magic"]
 sources:
   - "magic_and_knowledge/psy_magic/Psy_Magic.md"

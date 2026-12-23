@@ -4,6 +4,7 @@ name: "Elf"
 entityType: race
 entityCategory: race
 blurb: "Elves are a race of fiercely independent, ancient, culturally rich people."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/race-elf/banner.webp
 tags: ["playable"]
 sources:
   - "races/Elf.md"

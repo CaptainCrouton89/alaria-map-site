@@ -4,6 +4,7 @@ name: "Beastman"
 entityType: race
 entityCategory: race
 blurb: "Gaea's minor animal-children: dozens of distinct animal-shaped peoples, all made at the Birth of Man and scattered too widely for the Shattering to find."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/race-beastman/banner.webp
 tags: ["beastman", "gaea-flesh", "playable"]
 relations:
   - { rel: origin, kind: createdBy, target: "person-gaea" }
