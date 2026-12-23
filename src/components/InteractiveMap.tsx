@@ -9,9 +9,10 @@ import type { LocationType } from '@/types/location';
 import { getLocationIconSvgV2, LocationIcon } from '@/lib/icons';
 import { DiscordInvite } from '@/components/DiscordInvite';
 import { readyForInvite } from '@/lib/discord';
-import { createBackdropTiles } from '@/lib/backdropTiles';
+import { BACKDROP_ZOOM, createBackdropTiles } from '@/lib/backdropTiles';
 import { enableSmoothWheelZoom } from '@/lib/smoothWheelZoom';
 import { clipTilesToWorld } from '@/lib/clipTilesToWorld';
+import { createSurround } from '@/lib/surround/createSurround';
 
 // Marker key entries, in the order a reader meets them (settlements, then land, then the rest).
 const LEGEND: { type: LocationType; label: string }[] = [
@@ -170,9 +171,9 @@ export function InteractiveMap({
     const worldW = config.imageWidth / scale;
     const worldH = config.imageHeight / scale;
     const world = L.latLngBounds([-worldH, 0], [0, worldW]);
-    // Extra room on top keeps the world clear of the floating nav (56px tall).
-    const FIT_PAD_TL = L.point(24, 64);
-    const FIT_PAD_BR = L.point(24, 24);
+    // Room for the border, and on top for the floating nav (56px tall).
+    const FIT_PAD_TL = L.point(24, 84);
+    const FIT_PAD_BR = L.point(24, 48);
 
     const map = L.map(mapRef.current, {
       crs: L.CRS.Simple,
@@ -189,9 +190,6 @@ export function InteractiveMap({
       scrollWheelZoom: false,
     });
     const disableSmoothWheelZoom = enableSmoothWheelZoom(map);
-
-    // Thin gold hairline marking the edge of the world against the dark surround.
-    L.rectangle(world, { color: '#c9a227', weight: 1, opacity: 0.35, fill: false, interactive: false }).addTo(map);
 
     // The smallest zoom shows the whole world fitted to the viewport (fractional, so it
     // fills any window size); wheel/button zoom below it is clamped here.
@@ -247,7 +245,17 @@ export function InteractiveMap({
 
     tileLayer.on('load', notifyReady);
     // After the first sharp tiles, so the backdrop does not slow the opening view.
-    tileLayer.once('load', () => createBackdropTiles(tilesPath, config, world).addTo(map));
+    tileLayer.once('load', () => {
+      const backdrop = createBackdropTiles(tilesPath, config, world).addTo(map);
+      // Zoomed out, the backdrop is the more detailed of the two, so it goes on top.
+      const order = () => {
+        const zIndex = map.getZoom() < BACKDROP_ZOOM - 0.5 ? 2 : 0;
+        if (backdrop.options.zIndex !== zIndex) backdrop.setZIndex(zIndex);
+      };
+      map.on('zoomend', order);
+      if (backdrop.isLoading()) backdrop.once('load', order);
+      else order();
+    });
 
     // Fallback timeout in case tiles fail to load
     const timeoutId = setTimeout(notifyReady, 3000);
@@ -255,6 +263,7 @@ export function InteractiveMap({
     map.fitBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR });
     // Start at zoom level 2 for the cinematic reveal, centred on the world
     map.setZoom(2);
+    const removeSurround = createSurround(map, world, fitZoom);
 
     // Zoom, fit and flyTo also move the map, but only manual drags fire dragend.
     map.on('dragend', ({ distance }) => {
@@ -266,6 +275,7 @@ export function InteractiveMap({
     return () => {
       clearTimeout(timeoutId);
       disableSmoothWheelZoom();
+      removeSurround();
       map.remove();
       leafletMapRef.current = null;
     };
