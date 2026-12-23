@@ -9,8 +9,12 @@ import type { MapConfig } from '@/types/location';
 export function clipTilesToWorld(layer: TileLayer, config: MapConfig): TileLayer {
   return layer.on('tileloadstart', ({ tile, coords }) => {
     const tilePixels = config.tileSize * Math.pow(2, config.maxZoom - coords.z);
-    const right = Math.max(coords.x + 1 - config.imageWidth / tilePixels, 0);
-    const bottom = Math.max(coords.y + 1 - config.imageHeight / tilePixels, 0);
-    if (right || bottom) tile.style.clipPath = `inset(0 ${right * 100}% ${bottom * 100}% 0)`;
+    const right = coords.x + 1 - config.imageWidth / tilePixels;
+    const bottom = coords.y + 1 - config.imageHeight / tilePixels;
+    if (right <= 0 && bottom <= 0) return;
+    // A clip that ends exactly on an edge shared with another tile is antialiased, and Leaflet's
+    // plus-lighter blending shows that as a bright line, so those sides are clipped 1px outside.
+    const inset = (padding: number) => (padding > 0 ? `${padding * 100}%` : '-1px');
+    tile.style.clipPath = `inset(-1px ${inset(right)} ${inset(bottom)} -1px)`;
   });
 }
