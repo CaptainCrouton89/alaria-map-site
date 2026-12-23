@@ -11,6 +11,8 @@ sources:
 review:
   aiWritten: false
   action: keep
+bannerPosition: "50% 35.0%"
+bannerHeight: 320
 ---
 Humans are resilient and abundant. They are far the most prolific across Alaria, and have the greatest breadth of culture. Contributing to their success as a species is their perseverance; just when you think you've knocked one down for good, they're back up for more.
 
