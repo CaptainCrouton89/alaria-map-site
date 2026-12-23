@@ -16,7 +16,6 @@ review:
 relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-griffin" }
 bannerPosition: "50% 28.0%"
-bannerHeight: 360
 ---
 Upoceax (pronounced "YOO-poe-say") is one of the three major continents of Alaria, located in the southwest. It stacks itself in bands, from a barren northern desert coast down through forested elven kingdoms, a mountain-ringed giant heartland, and broad boreal plains, before ending in the polar ice of Venalthier. The Ocean of Elorinia bounds it to the west. God's Bathtub and the Sea of Daggers separate it from Aboyinzu to the east.
 

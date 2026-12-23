@@ -11,7 +11,6 @@ review:
   aiWritten: false
   action: keep
 bannerPosition: "50% 15.5%"
-bannerHeight: 400
 ---
 A death is a transit. The soul rises through the Ethereal overlay toward the Astral, and the shadow sinks through the Nethereal toward Malstaris, each riding the thread that bound it to the living. The overlays are corridors, not resting places. A specter forms when that passage is stopped partway through.
 

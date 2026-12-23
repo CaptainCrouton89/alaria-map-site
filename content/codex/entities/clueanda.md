@@ -15,7 +15,6 @@ review:
   action: keep
   notes: "Continent overview of Clueanda. Coherent, matches map: twin ranges (Nysanna N, Kharvorn diagonal), Middle Sea, Westwilds. Keep."
 bannerPosition: "50% 87.5%"
-bannerHeight: 360
 ---
 Clueanda is the frozen crown of northwestern Alaria, a great landmass that sits too far from the sun's warm band to be counted among the central continents. Two mountain systems give it its shape. The Nysanna Range walls off the western pole, the tallest peaks in the world and never free of blizzard. The Kharvorn Mountains run a long diagonal down the continent's spine, and that diagonal is a climate line: perpetual winter to its north, a temperate farming belt to its south. The warm belt drains into the Middle Sea, an inland trade water ringed by city-states, and a ship reaches that sea from the western oceans only through the Tarkhon Strait, which the Tarkhon Empire holds and taxes. East of all this the land thins into the Frostmarch Peninsula and breaks apart into the Northern Isles, scattered across the Ocean of Azeros.
 

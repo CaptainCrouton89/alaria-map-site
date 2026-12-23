@@ -13,7 +13,6 @@ review:
 relations:
   - { rel: cosmology, kind: sourceOf, target: "event-oblivion-years", note: "A void-heavy convergence collapsing eroded coherence across a population in the Oblivion Years" }
 bannerPosition: "50% 43.4%"
-bannerHeight: 320
 ---
 Void is the element of absence, and it takes a moment to grant that absence is an element at all. The other eight are presences, flame and stone and water and light and their various partners. Void is the layer the rest define themselves against. A shaper channels emotion through Nilus, the void layer of the Elemental Planes, and what answers is nothing: a pocket of true absence laid into the world, where sound will not travel, fire finds nothing to feed on, and the air itself thins toward empty.
 

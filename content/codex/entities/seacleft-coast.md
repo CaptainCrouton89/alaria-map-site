@@ -17,7 +17,6 @@ review:
   action: keep
   notes: "Rewrote: kept accurate geography section, fixed States list (removed unpinned Ios/Rilyn, clarified Moigos is within Petrona Septia Island not a direct member), filled Political Climate (Iqes merchant dominance vs coalition, piracy), What Makes It Interesting (gateway trade, cliffs), and What Will Go Wrong (Iqes overextension, Shardmaw escalation)"
 bannerPosition: "50% 22.4%"
-bannerHeight: 360
 ---
 ### Geography
 

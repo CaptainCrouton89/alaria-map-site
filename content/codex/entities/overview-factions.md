@@ -7,7 +7,6 @@ atmosphere: trade
 blurb: "How organized power works in Alaria: the churches, orders, alliances, and cabals that outlast any single ruler."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/overview-factions/banner.webp
 bannerPosition: "50% 51.4%"
-bannerHeight: 400
 ---
 
 ### Power that outlives the powerful

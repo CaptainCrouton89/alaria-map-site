@@ -16,7 +16,6 @@ review:
   action: keep
   notes: "Geography section is the AI-trimmed sea-overview (retained). Wave-2: added a human-authored 'Politics of the inner sea' section (the stateless city-state system, the Tarkhon strait toll, the Bryn-trail freeze vulnerability, the Vogenfeld/Hedroscobb northern-flank lever). Original trim note: cut from ~16k to sea-geography overview; removed embedded sub-entity articles and ~15 TODO stubs; retained shape/position, coastal-states lists, Ofrenia overview, surrounding-waters (Oblivion/Maw of Chao)."
 bannerPosition: "50% 68.2%"
-bannerHeight: 320
 ---
 ### Geography
 

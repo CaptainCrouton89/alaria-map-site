@@ -9,6 +9,8 @@ import { EntityImage } from './EntityImage';
 
 const MIN_HEIGHT = 140;
 const MAX_HEIGHT = 1000;
+/** On narrow screens a full-height banner would crop the sides of the 16:9 art, so it shrinks to this share. */
+const NARROW_SCALE = 0.74;
 
 interface HeroFrameProps {
   entry: CodexEntry;
@@ -74,7 +76,7 @@ export function HeroFrame({
 
   // Serialized, latest-wins saver so rapid drags never overlap requests.
   const savingRef = useRef(false);
-  const pendingRef = useRef<{ position: string | null; height: number | null } | null>(null);
+  const pendingRef = useRef<{ position?: string | null; height?: number | null } | null>(null);
 
   const flush = useCallback(async () => {
     if (savingRef.current) return;
@@ -100,8 +102,8 @@ export function HeroFrame({
   }, [entry.id]);
 
   const save = useCallback(
-    (pos: string | null, h: number | null) => {
-      pendingRef.current = { position: pos, height: h };
+    (change: { position?: string | null; height?: number | null }) => {
+      pendingRef.current = { ...pendingRef.current, ...change };
       void flush();
     },
     [flush],
@@ -139,16 +141,18 @@ export function HeroFrame({
   };
 
   const endDrag = () => {
-    if (!dragRef.current) return;
+    const d = dragRef.current;
+    if (!d) return;
     dragRef.current = null;
-    save(liveRef.current.position, liveRef.current.height);
+    // Save only what this drag changed, so moving the crop does not pin the default height.
+    save(d.mode === 'move' ? { position: liveRef.current.position } : { height: liveRef.current.height });
   };
 
   const reset = () => {
     liveRef.current = { position: defaultPosition, height: defaultHeight };
     setPosition(defaultPosition);
     setHeight(defaultHeight);
-    save(null, null);
+    save({ position: null, height: null });
   };
 
   // Enter (save & close) / Escape (close) finish editing. Drags already autosave
@@ -171,7 +175,7 @@ export function HeroFrame({
     <header
       ref={headerRef}
       className="relative flex flex-col justify-end overflow-hidden border-b border-border"
-      style={{ minHeight: `${height}px` }}
+      style={{ minHeight: hasBanner ? `min(${height}px, max(56.25vw, ${Math.round(height * NARROW_SCALE)}px))` : `${Math.round(height * NARROW_SCALE)}px` }}
     >
       {/* Background: full-bleed banner image (sigil fallback handled inside) */}
       <div className="absolute inset-0">

@@ -7,7 +7,6 @@ atmosphere: sacred
 blurb: "The four sources every magic draws on, what each one costs, and the traditions that work them."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/overview-magic/banner.webp
 bannerPosition: "50% 31.2%"
-bannerHeight: 400
 ---
 
 Magic in Alaria has four sources, and almost everything a mortal can do with power traces back to one of them. The four sources do not blend, do not substitute for one another, and are not arranged on a ladder from weak to strong. They are simply different in kind, the way fire and water are different, and a practitioner trained in one usually cannot touch the others at all. What this rules out is a single practitioner drawing on two sources at once; two separate practitioners can each bring a different art to bear on one working, and the result carries the marks of both without either source having crossed into the other. Understanding any spell, miracle, song, or rune in this world starts with knowing which of the four it draws on, because that single fact tells you where the power comes from, what it costs, and who is going to end up paying.

@@ -12,7 +12,6 @@ relations:
   - { rel: spatial, kind: within, target: "2620" }
   - { rel: culture, kind: inhabitedBy, target: "race-goblin-blitzling" }
 bannerPosition: "50% 30.2%"
-bannerHeight: 230
 ---
 The Dunes of Kunagi fill the interior of Westrim, a kidney-shaped sea of sand walled along its northern edge by the Eronia Range. Those mountains take the weather coming down from the north and wring it dry before it reaches the basin. The dunes are what grows in that shadow. Nothing crosses them quickly, and most things that try do not cross them at all.
 

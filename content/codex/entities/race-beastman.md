@@ -14,7 +14,6 @@ review:
   aiWritten: false
   action: keep
 bannerPosition: "50% 68.0%"
-bannerHeight: 320
 ---
 Beastmen are Gaea's minor animal-children. She shaped them in the likeness of one animal or another, gave each a person's hands and a person's mind, and turned them loose across Alaria. There are dozens of kinds, and they share almost nothing except where they came from. A bull-headed minotaur of the war-camps and a frog-small bogy of the southern marsh would not take each other for kin, but kin they are. Both were made in the same brief season of Gaea's work, and both hold the same rank in her order, well beneath the sacred three who were her true sons. The beastmen are the lesser making, and there are very many of them.
 

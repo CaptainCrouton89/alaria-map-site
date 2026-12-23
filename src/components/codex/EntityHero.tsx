@@ -44,7 +44,7 @@ const WEIGHT_STYLE: Record<EntryWeight, WeightStyle> = {
 
 /** Weight-derived default banner min-height (px), restored by the editor's "Reset". */
 const WEIGHT_DEFAULT_HEIGHT: Record<EntryWeight, number> = {
-  legendary: 400, major: 360, standard: 320, minor: 260, footnote: 230,
+  legendary: 540, major: 480, standard: 440, minor: 360, footnote: 320,
 };
 
 /** Default banner crop — biases toward the upper third, matching EntityImage. */
