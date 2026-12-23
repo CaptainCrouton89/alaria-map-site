@@ -11,6 +11,7 @@ sources:
 review:
   aiWritten: false
   action: keep
+bannerPosition: "50% 45.5%"
 ---
 Dwarves are a short but hearty people, and are generally more pragmatic than the other races. While some live underground, many more do not.
 
