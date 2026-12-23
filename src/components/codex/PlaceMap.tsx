@@ -16,6 +16,8 @@ interface PlaceMapProps {
   /** Settlements inside this place, drawn as small dots. */
   settlements: MapPoint[];
   accent: string;
+  /** Number the pins in the order given, `place` first, for a list beside the map to refer to. */
+  numbered?: boolean;
 }
 
 // Label positions are worked out at the sidebar's width; a wider panel only adds room.
@@ -57,7 +59,8 @@ function frame({ place, zoomLevel = 3, neighbors, settlements }: PlaceMapProps) 
  * nearest to it, with an arrow.
  */
 export function PlaceMap(props: PlaceMapProps) {
-  const { place, neighbors, settlements, accent } = props;
+  const { place, neighbors, settlements, accent, numbered = false } = props;
+  const radius = numbered ? 10 : 6;
   const { scale, left, top } = frame(props);
   const project = ([x, y]: [number, number]) => ({ x: (x - left) * scale, y: (y - top) * scale });
 
@@ -75,15 +78,15 @@ export function PlaceMap(props: PlaceMapProps) {
     const outside = dot.x !== at.x || dot.y !== at.y;
     return { ...p, dot, angle: outside ? (Math.atan2(at.y - dot.y, at.x - dot.x) * 180) / Math.PI : null };
   });
-  for (const { dot } of pins) placed.push({ x: dot.x - 6, y: dot.y - 6, w: 12, h: 12 });
+  for (const { dot } of pins) placed.push({ x: dot.x - radius, y: dot.y - radius, w: 2 * radius, h: 2 * radius });
   const labelled = pins.map((p, i) => {
-    const w = p.name.length * (i === 0 ? 8.2 : 6.7) + 8;
+    const w = p.name.length * (i === 0 && !numbered ? 8.2 : 6.7) + 8;
     const { x, y } = p.dot;
     const spots: Box[] = [
-      { x: x - w / 2, y: y + 8, w, h: LABEL_H },
-      { x: x - w / 2, y: y - 8 - LABEL_H, w, h: LABEL_H },
-      { x: x + 9, y: y - LABEL_H / 2, w, h: LABEL_H },
-      { x: x - 9 - w, y: y - LABEL_H / 2, w, h: LABEL_H },
+      { x: x - w / 2, y: y + radius + 2, w, h: LABEL_H },
+      { x: x - w / 2, y: y - radius - 2 - LABEL_H, w, h: LABEL_H },
+      { x: x + radius + 3, y: y - LABEL_H / 2, w, h: LABEL_H },
+      { x: x - radius - 3 - w, y: y - LABEL_H / 2, w, h: LABEL_H },
     ].map((b) => ({ ...b, x: clamp(b.x, 4, Math.max(4, W - w - 4)) }));
     const label = spots.find((b) => b.y >= 2 && b.y + b.h <= H - 2 && !placed.some((o) => overlaps(b, o)));
     if (label) placed.push(label);
@@ -137,18 +140,19 @@ export function PlaceMap(props: PlaceMapProps) {
           );
         })}
         {labelled.map((p, i) => {
-          const self = i === 0;
+          const self = i === 0 && !numbered;
           return (
             <Link
               key={p.id}
               href={self ? `/?loc=${p.id}` : `/codex/${p.id}`}
               tabIndex={-1}
               title={p.name}
-              className={`place-map-pin ${self ? 'place-map-pin--self' : ''}`}
+              className={`place-map-pin ${self ? 'place-map-pin--self' : ''} ${numbered ? 'place-map-pin--numbered' : ''}`}
               style={{ '--accent': accent } as React.CSSProperties}
             >
               <span className="place-map-dot" style={{ left: pct(p.dot.x, W), top: pct(p.dot.y, H) }}>
-                {p.angle !== null && (
+                {numbered && i + 1}
+                {!numbered && p.angle !== null && (
                   <svg viewBox="0 0 12 12" width="12" height="12" style={{ transform: `rotate(${p.angle}deg)` }}>
                     <path d="M2 1.5 10.5 6 2 10.5Z" fill="var(--ink)" stroke="#0f0d0a" />
                   </svg>

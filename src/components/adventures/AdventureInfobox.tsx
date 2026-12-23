@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import type { Adventure } from '@/types/adventure';
 import type { AtmosphereVisual } from '@/lib/atmosphere';
 import { atmosRgba } from '@/lib/atmosphere';
-import { NeighborMap, type MapPoint } from '@/components/codex/NeighborMap';
+import { PlaceMap, type MapPoint } from '@/components/codex/PlaceMap';
 import { humanizeId } from './sceneUtil';
 
 // Mirrors Infobox's `ChipGroup`/`Chip` markup. `Chip` hardcodes `/codex/<id>` there, so this
@@ -61,7 +61,7 @@ function KeywordChip({ label }: { label: string }) {
 
 /**
  * The adventure sidebar (the model is codex `Infobox`): quick facts (length, playtime, party
- * band), a `NeighborMap` scene map (primary anchor at the hub, each scene's place plotted at
+ * band), a `PlaceMap` of the scenes (numbered in scene order, each scene's place plotted at
  * true coords), and chip groups for themes/tags, pregens, and the codex locations it visits.
  * Visually consistent with the codex infobox — same panel chrome, accent bar, and chip idiom.
  */
@@ -76,7 +76,7 @@ export function AdventureInfobox({
   const nameById: Record<string, string> = {};
   for (const r of adventure.visitsResolved ?? []) nameById[r.id] = r.name;
 
-  // One point per scene place, in scene order; the primary anchor (else the first place) is the hub.
+  // One point per scene place, in scene order.
   const seen = new Set<string>();
   const points: MapPoint[] = [];
   for (const sc of adventure.scenes) {
@@ -84,8 +84,7 @@ export function AdventureInfobox({
     seen.add(sc.place);
     points.push({ id: sc.place, name: nameById[sc.place] ?? humanizeId(sc.id), coordinates: sc.coordinates });
   }
-  const hub = points.find((p) => p.id === adventure.anchors[0]) ?? points[0];
-  const neighbors = points.filter((p) => p !== hub);
+  const [first, ...later] = points;
 
   const themes = adventure.themes ?? [];
   const tags = adventure.tags ?? [];
@@ -105,20 +104,24 @@ export function AdventureInfobox({
         style={{ background: `linear-gradient(90deg, ${accent}, ${atmosRgba(visual, 0.15)})` }}
       />
 
-      <div className="p-5">
-        {/* Scene map */}
-        {hub && neighbors.length > 0 && (
-          <div className="flex flex-col gap-3">
-            <h3 className="text-[11px] uppercase tracking-[0.13em] font-display" style={{ color: accent }}>
-              Scenes &amp; places from {hub.name}
-            </h3>
-            <NeighborMap center={hub} neighbors={neighbors} accent={accent} keepOrder />
-          </div>
-        )}
+      {first && (
+        <div className="border-b border-border last:border-b-0">
+          <PlaceMap place={first} neighbors={later} settlements={[]} accent={accent} numbered />
+          <ol className="px-5 py-3">
+            {points.map((p, i) => (
+              <li key={p.id} className="flex items-baseline gap-3 py-1 text-[15px]">
+                <span className="w-4 shrink-0 text-right text-xs tabular-nums text-ink-muted">{i + 1}</span>
+                <Link href={`/codex/${p.id}`} className="infobox-link">{p.name}</Link>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
 
+      <div className="p-5 empty:hidden">
         {/* Relations / keyword chip groups */}
         {(themes.length || tags.length || pregens.length || locations.length) > 0 && (
-          <div className={`flex flex-col gap-4 ${neighbors.length > 0 ? 'mt-5 border-t border-border pt-5' : ''}`}>
+          <div className="flex flex-col gap-4">
             {themes.length > 0 && (
               <ChipGroup label="Themes" accent={accent}>
                 {themes.map((t) => (
