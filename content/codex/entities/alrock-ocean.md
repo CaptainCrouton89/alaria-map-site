@@ -9,7 +9,6 @@ zoomLevel: 1
 tags: ["region", "ocean", "ve"]
 sources: ["all_sections_formatted/Ve.md#L70"]
 bannerPosition: "50% 59.4%"
-bannerHeight: 320
 ---
 A vast ocean between Ve and the central continents, the Alrock is claimed entirely by the triton theocracy of Vetral—a claim no surface nation recognizes but few openly defy. The waters are contested, valuable, and dangerous: ancient shipping lanes weave between triton holy sites, Bfaspeen hunting grounds, and the rare surface islands that dot the expanse.
 

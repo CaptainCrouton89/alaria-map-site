@@ -7,7 +7,6 @@ atmosphere: dangerous
 blurb: "The beasts of Alaria, from common fauna to the monsters that haunt its wild places."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/overview-creatures/banner.webp
 bannerPosition: "50% 69.5%"
-bannerHeight: 400
 ---
 
 Most of what lives in Alaria is just an animal. A traveler walking the trade roads between settled lands will meet deer and wolves and crows, the same as anywhere, and will mostly worry about weather and bandits. The wild here is not uniformly monstrous. But the world was flooded with raw spirit and emotion twelve million years ago, in the event the cosmology calls the Ezz Rift, and that flood never fully drained. It pooled in the deep places. It soaked into the corpses of dead titans and the runoff of broken planes. And where it pooled, the line between a beast and a monster stopped being clean.

@@ -8,6 +8,5 @@ coordinates: [424, 12]
 zoomLevel: 0
 sources: ["all_sections_formatted/Clueanda.md#L6610"]
 bannerPosition: "50% 33.1%"
-bannerHeight: 230
 ---
 TODO

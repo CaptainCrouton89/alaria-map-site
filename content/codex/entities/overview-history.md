@@ -7,7 +7,6 @@ atmosphere: ancient
 blurb: "The shape of Alarian time: three great eons, the catastrophes that ended each, and the world they left behind."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/overview-history/banner.webp
 bannerPosition: "50% 38.8%"
-bannerHeight: 400
 ---
 
 Alarian history runs in eons, and every eon so far has ended the same way. A long age builds something, the building reaches some height it cannot hold, and then a single reality-warping event tears it down and starts the count over. There have been three such eons. The world is presently in the third, and the third is young. Read the whole span at once and the pattern is hard to miss: the catastrophes are not interruptions of the story, they are the joints the story turns on, and a great deal of what a traveler can dig up out of the ground today is the wreckage one of them left behind.

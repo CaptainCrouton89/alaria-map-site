@@ -17,7 +17,6 @@ review:
   action: keep
   notes: "Enriched (Fork C3): three-kingdom feud reframed as Sylke/Renato's managed equilibrium; ruler-siblings named; Myrnal's Tower reference corrected to canon (air-wizard Myrnal's floating ruin within Joswik in the south, not 'northern coast / uncertain origin'). Geography (Gilded Coast, Oshkensi Plateau, Gnomestone Mts, Gulf of Joswik) kept."
 bannerPosition: "50% 32.3%"
-bannerHeight: 360
 ---
 Ofrenia is the largest island of the inner Middle Sea, set at the crossing of the north–south sea lanes where the Clueandan coast breaks off toward the open passage to Rimihuica. Whoever holds its harbors holds the traffic that moves between the two coasts, and that single fact has made the island worth taking. It has been occupied, freed, partitioned, and fought over for centuries. It has never once settled.
 

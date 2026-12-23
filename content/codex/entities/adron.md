@@ -25,7 +25,6 @@ review:
   action: keep
   notes: "Coherent, on-theme Naga-kingdom region body. Map-confirmed: easternmost state on Middle Sea (E coast), Gozwin Mtns E (pin 585), Shrieking Peaks S (pin 764). Drakespine (central N-S) and Majesty Mtns (NE) have NO pins yet; Gemecas POI also unpinned — missing-pin refs for reconciliation, not inflation."
 bannerPosition: "50% 6.9%"
-bannerHeight: 360
 ---
 Adron is the easternmost state on the Middle Sea, a proud Naga kingdom set between mountain ranges. For most of the early Seventh Dawn its Nagashi rode bonded war-dragons and warded the eastern sea from the air, the long age the rest of the coast named the Wyrmward. The riders won their mounts across the sea at Nagayeshi, the hatch-ground at the eye of Oblivion, where Nagatayora's eldest living child Eyatora chose who would bond a dragon and who would sail home empty. That age ended at the Severing, when the dragon-bonds were cut in a single night, and Adron now trades on banking, shipbuilding, and the red gold mined from its peaks. The climate is Mediterranean: warm coastlines, temperate forests in the valleys, snow-capped mountains along the horizon.
 

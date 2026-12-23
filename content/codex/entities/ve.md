@@ -16,7 +16,6 @@ review:
 relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-dinosaurs" }
 bannerPosition: "50% 28.0%"
-bannerHeight: 360
 ---
 Ve is the isolated continent of the far east, a great landmass set apart from the rest of Alaria by open water on every side. The Alrock Ocean walls it off to the west, a crossing so wide that no fleet from the central continents has ever made it a trade route. The Norswell Sea closes the north. To the east lie the bright, poisoned shallows of the Sea of Fools, and beyond them the wrecking dark of Shadowreap. The continent divides cleanly into halves: a dry north of savannah, plains, and desert, and a southern jungle so deep and old that the maps simply run out in it.
 

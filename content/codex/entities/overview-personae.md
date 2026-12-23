@@ -7,7 +7,6 @@ atmosphere: civilization
 blurb: "The mortals whose choices outlived them, and the thin line in Alaria between a great life and a new god."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/overview-personae/banner.webp
 bannerPosition: "50% 46.2%"
-bannerHeight: 400
 ---
 
 Alaria runs on deep time. The titans made the world more than twelve million years ago, the first humans woke barely five hundred thousand years past, and the sun overhead has been awake and lonely the whole while. Against numbers like that, a mortal life is a flicker. The figures in this section are the flickers that left a burn mark. They are not the most powerful beings in the world, as a rule. They are the ones whose choices the world is still living inside.

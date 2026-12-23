@@ -13,7 +13,6 @@ review:
 relations:
   - { rel: cosmology, kind: sourceOf, target: "plane-belagria" }
 bannerPosition: "50% 47.2%"
-bannerHeight: 400
 ---
 Bryn is not a god, nor a titan, nor any creature that ever walked or breathed. Bryn is the sun, or rather the sun's awakened spirit.
 
