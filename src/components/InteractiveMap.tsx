@@ -11,6 +11,7 @@ import { DiscordInvite } from '@/components/DiscordInvite';
 import { readyForInvite } from '@/lib/discord';
 import { createBackdropTiles } from '@/lib/backdropTiles';
 import { enableSmoothWheelZoom } from '@/lib/smoothWheelZoom';
+import { clipTilesToWorld } from '@/lib/clipTilesToWorld';
 
 // Marker key entries, in the order a reader meets them (settlements, then land, then the rest).
 const LEGEND: { type: LocationType; label: string }[] = [
@@ -233,7 +234,8 @@ export function InteractiveMap({
       keepBuffer: 3,
       updateWhenIdle: false,
       bounds: bounds,
-    }).addTo(map);
+    });
+    clipTilesToWorld(tileLayer, config).addTo(map);
 
     // Notify when tiles have loaded
     const notifyReady = () => {

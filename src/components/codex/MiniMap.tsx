@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Maximize2 } from 'lucide-react';
 import 'leaflet/dist/leaflet.css';
 import { TILES_BASE_URL, fetchTileConfig } from '@/lib/tiles';
+import { clipTilesToWorld } from '@/lib/clipTilesToWorld';
 
 interface MiniMapProps {
   /** Entity id, for the "open full map" deep link. */
@@ -56,13 +57,14 @@ export function MiniMap({ id, coordinates, zoomLevel, accent }: MiniMapProps) {
         fadeAnimation: false,
       });
 
-      L.tileLayer(`${TILES_BASE_URL}/{z}/{x}/{y}.webp`, {
+      const tileLayer = L.tileLayer(`${TILES_BASE_URL}/{z}/{x}/{y}.webp`, {
         minZoom: config.minZoom,
         maxZoom: config.maxZoom,
         noWrap: true,
         tileSize: config.tileSize,
         bounds,
-      }).addTo(map);
+      });
+      clipTilesToWorld(tileLayer, config).addTo(map);
 
       map.setView([-y, x], z);
 

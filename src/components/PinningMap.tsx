@@ -7,6 +7,7 @@ import type { MapConfig, LocationType } from '@/types/location';
 import { LOCATION_COLORS } from '@/types/location';
 import { getLocationIconSvgV2 } from '@/lib/icons';
 import type { PinnedData } from '@/types/pinning';
+import { clipTilesToWorld } from '@/lib/clipTilesToWorld';
 
 function escapeHtml(s: string): string {
   return s
@@ -145,7 +146,7 @@ export function PinningMap({
       preferCanvas: true,
     });
 
-    L.tileLayer(`${tilesPath}/{z}/{x}/{y}.webp`, {
+    const tileLayer = L.tileLayer(`${tilesPath}/{z}/{x}/{y}.webp`, {
       minZoom: config.minZoom,
       maxZoom: config.maxZoom,
       noWrap: true,
@@ -154,7 +155,8 @@ export function PinningMap({
       updateWhenIdle: false,
       updateWhenZooming: false,
       bounds: bounds,
-    }).addTo(map);
+    });
+    clipTilesToWorld(tileLayer, config).addTo(map);
 
     map.fitBounds(bounds);
 
