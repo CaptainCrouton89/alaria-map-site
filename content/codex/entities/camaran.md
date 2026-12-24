@@ -40,7 +40,7 @@ The statutes draw no line between life-spending Deoric and the elemental schools
 
 #### The Ubrik frontier
 
-Camaran's border with [[864|Ubrik]] runs through the hills in the southwest and reaches Rathscar Bay about seven miles west of the capital. The republic has fortified it against the silvertongues and closed it to the dwarves who are running from them. Six hundred Uline refugees are kept outside the timber wall of Ennington, the first Camaran town on the track from Ubrik.
+Camaran's border with [[864|Ubrik]] runs through the hills in the southwest and reaches Rathscar Bay about seven miles west of the capital. The republic has fortified it against the silvertongues and closed it to the dwarves who are running from them. Six hundred Uline refugees are kept outside the timber wall of [[manual-mph6l0up-gvxf7|Ennington]], the first Camaran town on the track from Ubrik.
 
 South of the bay the republic has gone further. In 3374 SD it landed a company of 120 soldiers at [[manual-mph6m4h9-gkhng|Taluskylä]], an Ubrik port that faces [[478|Rathscar]] across the water, and announced that the town was under its protection. The company is still there. It enforces the magic ban on dwarves who never voted for it, among them people whose sense for stone was born in them, and Rathscar's newer maps draw the border south of the town. Ubrik has no government strong enough to object.
 

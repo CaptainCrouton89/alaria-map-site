@@ -22,8 +22,8 @@ The chain-works cannot light its other furnaces without more hands, and Captain 
 <!-- author-notes -->
 Moved from Camaran (477) to Ubrik (864): the painted border reaches the bay about seven miles west of Rathscar, so the south shore is Ubrik's. Silas confirmed on 24 December that it is an Ubrik town occupied by a Camaran garrison since 3374 SD. The painted spelling is Taluskylä.
 
-Used in the campaign Four Hundred at Low Ford (chapter midwinter-at-taluskyla). Camaran's statutes have no legal force here. Three things prove it: Zephryx Sandelyx's reading of the charter, the boundary stone at the head of the bay, and the tax rolls in Kisko. Santori knows.
+Used in the campaign Four Hundred at Low Ford (chapter midwinter-at-taluskyla). Camaran's statutes have no legal force here. Three things prove it: Zephryx Sandelyx's reading of the charter, the boundary stone on the north shore of the bay, seven miles west of Rathscar, and the tax rolls in Kisko. Santori knows.
 
-Where the listed families went: the ships landed them at Adnar, in Erasnus, and most of them are still in its grain halls. Dagrun does not know this. Santori knows only that the ships were bound west.
+Where the listed families went: the ships landed them at Adnar, in Erasnus, and most of them are still in its grain halls. Dagrun does not know this. Santori knows only that the ships were bound west. The families have written home, and their letters were kept in Rathscar.
 
 Provisional: where the families went, the chain-works and its four furnaces, the ninety empty houses, the listing of 3375, and Dagrun Hølmar (dwarf sheet, Norse branch).
