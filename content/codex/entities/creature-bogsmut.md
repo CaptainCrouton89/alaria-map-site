@@ -2,7 +2,7 @@
 id: "creature-bogsmut"
 name: "Bogsmut"
 entityType: creature
-blurb: "A bog puffball swollen on drowned carrion that coughs a choking brown spore-cloud the instant a wading boot or a probing blade disturbs it."
+blurb: "A knee-high bog puffball that feeds on small drowned animals and bursts into a blinding, choking cloud of brown spores when a boot or a blade disturbs it."
 tags: ["creature", "fungal", "swamp", "decomposer"]
 weight: footnote
 atmosphere: nature
@@ -15,7 +15,9 @@ review:
   aiWritten: false
   action: keep
 ---
-A bogsmut is a brown leather puffball, knee-high and taut as a drum, that swells over a drowned beetle or a sunk bird and turns it to spore. It sits half-submerged among the reed-roots, soft and unremarkable, and it is the first thing in the Plenjorn shallows to reach a fresh small carcass. Touch it — a wading boot, a pole sounding the channel for footing, the flat of a blade pushed through the reeds — and the skin splits and it coughs its whole load of spores up into the air in one brown gout, a cloud thick enough to blind and choke a person bent over it before they understand what burst. The cloud is how it spreads to the next corpse and it is the only harm it does, and a marsh-runner who has learned which soft brown lumps to step wide of crosses the shallows with dry eyes while the stranger behind him goes down hacking in a fog that smells of wet rot.
+A bogsmut is a brown, leathery puffball that grows knee-high over a drowned beetle or a sunken bird and feeds on the carcass to make its spores. Its skin is stretched as taut as a drum. It sits half-submerged among the reed-roots of the Plenjorn shallows, where it is easy to overlook, and it is the first decomposer to reach any small animal that dies there.
+
+The skin splits at a touch. A wading boot will do it, and so will a pole sounding the channel for footing or the flat of a blade pushed through the reeds. The bogsmut then coughs out its whole load of spores in one brown cloud that smells of wet rot, thick enough to blind and choke anyone bent over it before they know what burst. The spores spread the fungus to the next carcass, and the cloud is the only harm a bogsmut does. Marsh-runners learn to recognize the soft brown lumps and step wide of them. Strangers following behind often don't, and end up on their knees, coughing and unable to see.
 
 <!-- author-notes -->
 WHAT IT IS / NICHE. CR 0.5 artillery footnote, biome swamp, niche scavenger/decomposer. The bottom rung of the swamp decomposer chain (the brief's "spore-burster that closes the bog's nutrient loop"): a passive proximity puffball that converts small bog-dead to spore and broadcasts on disturbance. True footnote — one paragraph, NO headers, NO residue section (forbidden on footnote weight); the live lever is inline (a disturbed cloud blinds/chokes anyone stooped over it, e.g. a party sounding an unknown channel for safe footing).
