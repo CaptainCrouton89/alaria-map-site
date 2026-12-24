@@ -1,0 +1,18 @@
+# Plan for middle-sea-lands
+- pisural-strait (50): sheltered channel; ships wait out storms in it
+- turiin-peninsula (50): Oznak pasture young stallions; a few riders close the narrow neck
+- chedwin-strait (110): main lane is on the other side of the peninsula; Violoin the only anchorage in Stipen
+- folwood (60): lichen for Joybi's dye grows near the foggy shore
+- silver-hills (50): thin silver veins, shallow pits prospectors camp in
+- freedom-s-way (50): passes named by deserters from the Tarkhon army
+- tootby-hills (50): ridges like teeth; raptors take goats from the ledges
+- sea-of-reflection (110): calm; horse ships carry double fodder and water; needlekelp
+- hechu-n (75): Gozi market town left when trade moved to Wyum
+- trickle-creek (65): dries up in the Wastes of Dezolos
+- shyakl (55): nineteen miles by raptor, two days on foot
+- lightning-gorges (120): canyon floors are the roads; floods; camp above the silt line
+- hesket-river (110): course and towns; grain for Glorin goes by donkey above Seneka
+- u-l (60): monks left when the only spring turned salty; fishing crews shelter there
+- devil-s-crest (50): pilgrims go round by the Murder Hills
+- hills-of-soromun (55): hired pickers follow the three crops
+- buffalo-islands (85): wild buffalo swim between islands; ships go round the big island
