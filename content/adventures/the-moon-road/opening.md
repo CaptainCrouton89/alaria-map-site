@@ -48,7 +48,7 @@ visits:
 
 ## What this campaign is
 
-[[3178|Gorath]] has held the [[race-dwarf-drasnian|Drasnian]] dwarves of the [[3305|Slaver's Coast]] in bondage for three centuries. The [[faction-the-moon-road|Moon Road]] is a chain of people who get some of them out. It takes them over the mountains past the fortress of [[3306|Slavewatch]], across the sea from [[manual-mphdwfwf-2xx6w|Wasoo]], and through the [[manual-mphcqwrl-01eaj|Moon Wilds]], a jungle that has already broken three legions. They cannot stop on the north side of the mountains. Gorath has agreed not to invade the north as long as no town there takes in runaways, and several years ago it burned a town to ash, with thousands of people in it, for hiding hundreds.
+[[3178|Gorath]] has held the [[race-dwarf-drasnian|Drasnian]] dwarves of the [[3305|Slaver's Coast]] in bondage for three centuries. The [[faction-the-moon-road|Moon Road]] is a chain of people who get some of them out. It takes them over the mountains past the fortress of [[3306|Slavewatch]], across the sea from [[manual-mphdwfwf-2xx6w|Wasoo]], and through the [[manual-mphcqwrl-01eaj|Moon Wilds]], a jungle that has already broken three legions. They cannot settle openly on the north side of the mountains. Gorath has agreed not to invade the north as long as no town there takes in runaways, and several years ago it burned a town to ash, with thousands of people in it, for hiding hundreds.
 
 The party is hired to walk nine people along one part of that route. Later trips take twenty people, then thirty-one, then sixty. Between trips the party repairs the Road. All the while, a hunting expedition is moving toward the queen of the [[creature-vexlings|Vexlings]], the creatures that keep Gorath out of the jungle.
 
@@ -95,7 +95,7 @@ A player character may be an escaped Drasnian. In that case he or she came out y
 On the first evening, lay out the [cards for the first nine](/adventures/the-moon-road/the-escapees). Each player picks one as a second character. You keep Norrun, and you speak for anyone nobody picks.
 
 - Each card gives a skill, a want and one thing the person will not do. No other statistics are needed. When the skill fits a problem, the escapee solves it, or gives the party the best chance your rules allow.
-- Most people in the pens were sold to the port by other Drasnians, and some were born there. Let the player decide which is true of the escapee, and whether to say so.
+- Most people in the pens were sold to the port by other Drasnians. Some were taken in raids, and some were born there. Let the player decide which is true of the escapee, and whether to say so.
 - An escapee is well, hurt or gone. A hurt escapee needs help to keep up until he or she has rested for three days.
 - When the group argues or votes, the players stop speaking as the party and speak as the escapees. Ask each one by name. For those you play, say in one sentence which way they lean and why.
 - A player whose two characters disagree should play the disagreement. It does not have to be settled.

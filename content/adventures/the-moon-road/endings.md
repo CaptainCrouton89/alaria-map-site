@@ -31,6 +31,7 @@ visits:
   - person-vorra-haldekan
   - person-dorrum-varnekan
   - person-norrun-tessekan
+  - person-matanu
 ---
 
 There is no single good ending. Answer the six questions with the Road sheet in front of you, and read or tell the players the answers. Then play the last scenes, one for each escapee and one for the party. Allow an hour, and don't hurry.
@@ -55,6 +56,7 @@ If the players ask whether they won, read them the names of the people who got o
 | The pass is closed and the tunnel is clear | It has moved. People walk under [[3306|Slavewatch]], past the names of its builders. Somebody has begun to cut new names below the old ones |
 | The jungle is closed because the queen is dead | It is shut until another queen has taken her place, for a season at least. People wait in Wasoo and in barns in [[manual-mphdxtwk-r7c9d|Kuloo]], and nobody can tell them how long |
 | The jungle is closed and the village has moved to the headland | There may be a new line by sea. Salu thinks so. Her father is thinking about it |
+| Soldiers found runaways in Wasoo | The village is empty, and the ship has burned it or soon will. [[person-matanu|Matanu]] has everyone in the hills, where they mend nets under the trees. People still cross, twelve at a time, from the beach west of the point |
 | Nobody can guide, or three legs besides the pen are closed | It is broken. Some of the people who ran it are alive and know one another now, which was never allowed before. It could be built again by somebody with their patience |
 
 ### 2. What became of the rising?
@@ -66,7 +68,7 @@ If the players ask whether they won, read them the names of the people who got o
 | It waited | [[person-ixchanil|Ixchanil]] still has her people, and [[person-sigvar-dnyhak|Sigvar]] has his crates. The emperor fell down once. They all saw how close it was |
 | The camps refused | [[person-torven-vorekan|Torven]] and the others will choose their own day. Trømgar pays and is no longer asked. Sigvar has written to Trømgar to explain this, and he has not ruled any sheets |
 
-If people in the north rose as well, the treaty is broken. Nobody in Wasoo knows yet whether a warship will come.
+If people in the north rose as well, the treaty is broken. Nobody in the north knows yet what Gorath will do.
 
 ### 3. Who holds Slavewatch?
 

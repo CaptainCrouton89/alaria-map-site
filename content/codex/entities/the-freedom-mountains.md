@@ -14,7 +14,7 @@ review:
   action: keep
   notes: "Freedom Mountains: central range bisecting Pesalolo, full island length. Map-consistent (spine matches drawn highlands). Names sub-sections Apuindi(3160)/Gesichi/Tishkung & Slavewatch fortress; on-theme Gorath-vs-Drasnian-dwarf framing. Keep."
 ---
-The central mountain range bisecting Pesalolo, running the full length of the island. The island is one country, Tamadrez, and the mountains divide its free north from the southern coast that Gorath controls. The name is bitterly ironic or desperately hopeful depending on who uses it. The mountains make the north hard to invade, and they are the escape route for slaves fleeing the southern coast. Crossing them does not make a runaway safe. A treaty forbids the northern towns to take anyone in, and in exchange Gorath does not invade them.
+The central mountain range bisecting Pesalolo, running the full length of the island. The island is one country, Tamadrez, and the mountains divide its free north from the southern coast that Gorath controls. The name is bitterly ironic or desperately hopeful depending on who uses it. The mountains make the north hard to invade, and they are the escape route for slaves fleeing the southern coast. Crossing them does not make a runaway safe. A treaty forbids the northern towns to take runaways in, and in exchange Gorath does not invade them.
 
 The range comprises several named sections:
 - **Apuindi Mountains**: The central section, where Slavewatch fortress commands the major passes

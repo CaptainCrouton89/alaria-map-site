@@ -44,7 +44,7 @@ The faith marches with the army. The Iron of the Eternal March is Gorath's war-c
 
 Three centuries of advance ran into the Moon Wilds and stopped. Veramus sent three legions west under Drauso to take the jungle on Gorath's own border, and the Vexlings broke them and sent them home. It was the first frontier in living memory the Eternal March could not cross. The empire that tells itself it conquered the unconquerable now has a reminder on its western edge that some ground does not yield, and the failure is quietly unmaking the emperor who ordered the campaign.
 
-The wars leave few soldiers for anything else. Gorath is fighting Nashua in the east and pushing slowly into giant country in the northwest, and that is the main reason why it has not invaded the north of Pesalolo. It has a treaty there instead. The northern towns of Tamadrez refuse shelter to slaves who escape from the Slaver's Coast, and Gorath leaves them alone.
+The wars leave few soldiers for anything else. Gorath is fighting Nashua in the east and pushing slowly into giant country in the northwest, and that is the main reason why it has not invaded the north of Pesalolo. It has a treaty there instead. The northern towns of Tamadrez refuse shelter to slaves who escape from the Slaver's Coast, and Gorath does not invade them.
 
 #### The Three Rivers
 

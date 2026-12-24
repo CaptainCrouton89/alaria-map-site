@@ -2,7 +2,7 @@
 id: "3327"
 name: "Sivirine"
 entityType: town
-blurb: "The second city of Ethadia, a fishing port of about fifteen thousand on the archipelago's northwest coast. Its people resent the capital, Regina, and what it takes in tax."
+blurb: "The second city of Ethadia, a fishing port of about fifteen thousand on the southwest coast of Strymün. Its people resent the capital, Regina, and what it takes in tax."
 coordinates: [197.27, 376.48]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L7169"]
@@ -12,9 +12,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Second city of Ethadia on archipelago NW coast; matches coord [197,376] W of island center. Coherent fishing-town writeup with Regina-rivalry theme. Placed within 3314."
+  notes: "Second city of Ethadia on the southwest coast of Strymün; matches coord [197,376] W of island center. Coherent fishing-town writeup with Regina-rivalry theme. Placed within 3314."
 ---
-Sivirine is the second city of Ethadia. It stands on the archipelago's northwest coast, facing the open Gindrik, while the capital, Regina, has the sheltered water of the main harbor. About fifteen thousand people live here. Many are sailors and fishers, and others came to get away from Regina's politics.
+Sivirine is the second city of Ethadia. It stands on the southwest coast of Strymün, facing the open Gindrik to the west, while the capital, Regina, has the sheltered water of the main harbor, about 25 miles to the east. About fifteen thousand people live here. Many are sailors and fishers, and others came to get away from Regina's politics.
 
 ### The people
 
@@ -24,7 +24,7 @@ The city lives by fishing. The richest waters in the Gindrik lie northeast of th
 
 ### Layout and government
 
-Sivirine is built along the spine of a rocky peninsula with very little natural harbor. Large trading ships have few places to dock, but fishing boats can be pulled up on any beach. The sheds where fish is processed are on the leeward side, so the wind carries the smell out to sea. Most people live on the windward side.
+Sivirine is built along the neck of a rocky peninsula with very little natural harbor. Large trading ships have few places to dock, but fishing boats can be pulled up on any beach. The sheds where fish is processed are on the leeward side, so the wind carries the smell out to sea. Most people live on the windward side.
 
 None of Ethadia's twelve great Families keeps a compound here, though a few minor noble houses run fishing operations. The Fisher's Council holds the real political power. Its members are elected to represent the major fishing cooperatives. The Crown appoints a governor to look after royal interests, and the governors who do well listen to the council more than they give it orders.
 
@@ -38,9 +38,11 @@ For now the city is sullen but stable. The governor is Aldric Thorne, a distant 
 
 ### Visitors and smugglers
 
-Ships coming from the northwest can reach Sivirine without passing Regina's watchers, which suits captains who have cargo or passengers to hide. The Fisher's Council officially opposes smuggling but does not have the resources to stop it.
+The peninsula lies between Sivirine and the sea lane to Regina. Ships coming from the west can land here without rounding it, so Regina's watchers never see them, which suits captains who have cargo or passengers to hide. The Fisher's Council officially opposes smuggling but does not have the resources to stop it.
 
 Sivirine is rougher and poorer than Regina, and its people are open about their grievances. Characters who ask questions here will hear about matters that people in Regina prefer to ignore.
 
 <!-- author-notes -->
 The processing sheds and the homes have swapped sides. The earlier text put the sheds on the windward side "where the smell blows out to sea," but wind on a windward shore blows inland, over the town. The stated purpose was kept and the sides were corrected.
+
+The city was said to be on the northwest coast. The map paints it on the southwest coast, so the reason that smugglers use it is now the peninsula south of the city.

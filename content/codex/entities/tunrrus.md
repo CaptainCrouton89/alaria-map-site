@@ -2,7 +2,7 @@
 id: "3040"
 name: "Tunrrus"
 entityType: town
-blurb: "A village below the pass to Kalemeydani. Its warriors hunt anyone who crosses, and two months ago they killed a party of nearly forty."
+blurb: "A village below the pass to Kalemeydani. Its warriors hunt anyone who crosses, and two months ago they killed thirty-seven of a party of forty."
 coordinates: [282.68, 258.04]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L4963"]

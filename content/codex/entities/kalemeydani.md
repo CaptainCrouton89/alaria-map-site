@@ -2,7 +2,7 @@
 id: "650"
 name: "Kalemeydani"
 entityType: city
-blurb: "Harbor city where everyone serves in the militia. A chief from Da Trang offers to make the closed mountain pass safe, for three hundred spears."
+blurb: "Harbor city where everyone serves in the militia. A chief from Da Trang offers to keep one village's warriors off the closed mountain pass, for three hundred spears."
 coordinates: [279.12, 253.15]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]

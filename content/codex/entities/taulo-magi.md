@@ -10,7 +10,7 @@ relations:
   - { rel: spatial, kind: within, target: "1864" }
   - { rel: spatial, kind: borders, target: "1964", note: "NE" }
   - { rel: spatial, kind: borders, target: "2049", note: "NW" }
-  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human states; named human governance (capital cities, confederation councils, old families described)" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human" }
 review:
   aiWritten: true
   archetype: ai-ok

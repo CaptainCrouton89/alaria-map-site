@@ -24,7 +24,7 @@ review:
 ---
 The United Free Nations is a confederation of seven sovereign city-states occupying the open country between the Sharabha savanna to the north, the Jungles of Godahi to the east and south, the Foxborne valleys to the southwest, and the haunted remnants of Old Tolaria to the west. Each city-state retains its own laws, militia, and trade arrangements; the confederation holds authority only over collective defense, shared road maintenance, and inter-city disputes escalated to neutral arbitration.
 
-The seven cities confederated from pragmatic necessity. Surrounded by the Sharabha, Da Trang, Innerrim, Qet Yemani, and the unpredictable Faesong bleed out of Old Tolaria, an uncoordinated collection of independent cities would have been raided to ruin or absorbed within a generation. The pact is old enough that most residents have no memory of its formation, though the city-states have never resolved the internal tensions that make Federal Council sessions contentious—chiefly the ongoing crisis over the Zodine river.
+The seven cities confederated from pragmatic necessity. Surrounded by the Sharabha, Da Trang, Innerrim, Qet Yemani, and the unpredictable Faesong bleed out of Old Tolaria, an uncoordinated collection of independent cities would have been absorbed or vassalized within a generation. The pact is old enough that most residents have no memory of its formation, though the city-states have never resolved the internal tensions that make Federal Council sessions contentious—chiefly the ongoing crisis over the Zodine river.
 
 ### The Federal Council
 

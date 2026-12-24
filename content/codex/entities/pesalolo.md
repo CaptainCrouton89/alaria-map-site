@@ -34,7 +34,7 @@ The operation that fills those ships is described under the Slaver's Coast. In s
 
 Gorath has promised not to invade the northern coast. In exchange, the northern towns may not accept slaves who have fled from the south. Several years ago one of them was found to be sheltering hundreds, and a Gorathi warship firebombed it to ash and killed thousands of people. Many northerners turn a blind eye to the runaways who come over the mountains, and few dare to help them openly.
 
-The treaty suits Gorath as well. Its armies are spread thin by wars on its eastern and northwestern borders, so it has no forces for an invasion, and it can profit from Tamadrez only while the country stays divided. The northern villages also pay it a levy of people and supplies, which is separate from the treaty. The entry on Tamadrez has a fuller account.
+The treaty suits Gorath as well. Its armies are spread thin by wars on its eastern and northwestern borders, so it has no forces for an invasion, and it can profit from Tamadrez only while the country stays divided. The northern villages also pay it a tribute, which is separate from the treaty. Part of it is supplies, and part is a levy of people each season. The entry on Tamadrez has a fuller account.
 
 #### Escape geography
 
@@ -56,7 +56,7 @@ The strait between Pesalolo and Agorf Island to the south. Slave ships use this 
 
 #### Divinity Passage
 
-The major maritime corridor separating Pesalolo from Gorath's mainland. All slave traffic ultimately flows through Divinity Passage on its way to Azantir. The passage is heavily traveled, well-patrolled by Gorathi naval vessels, and, for the enslaved, the last sight of home they will ever see.
+The major maritime corridor separating Pesalolo from Gorath's mainland. Gorath's slave ships all pass through it on their way to Azantir. The passage is heavily traveled, well-patrolled by Gorathi naval vessels, and, for the enslaved, the last sight of home they will ever see.
 
 See Divinity Passage for full details.
 

@@ -89,7 +89,7 @@ Xaluna's forty leave with the iron on the night of day 94, and Hallum goes with 
 | 94 | Nelitza comes down the river at noon. The council in the evening. Anyone who is going to fight leaves tonight |
 | 96 | The party leaves for [[manual-mphdxfo1-jx9ha|Paktala]] |
 
-If Wasoo was closed to the party earlier, the shed lets them in for these three days. Nobody has time to be angry with them.
+If Wasoo was closed to the party earlier, the shed lets them in for these three days. Nobody has time to be angry with them. If soldiers found runaways there, the village is empty, and this evening takes place in the hills.
 
 ## The news
 
