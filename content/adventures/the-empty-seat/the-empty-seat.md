@@ -80,20 +80,26 @@ A rope has been thrown over the beam that lifts ships' timbers. The young woman 
 
 Corrado reads the sentence, slowly. Any of these stops him:
 
-- **Proof.** The old mallet is enough, and so is the burial fund's payment. If the mallet burned, its iron collar is enough once Elarwen says that the poison entered through the skin. Corrado cuts the rope himself.
+- **Proof.** The old mallet is enough, and so is the burial fund's payment. If the mallet burned, the copy on the peg is enough together with the numb fingers of Cecco, the yard boy. Corrado cuts the rope himself.
 - **Tommasa's name.** The crowd turns to look at her. "Yes," she says. "Let the girl down." She holds out her own hands.
 - **Caterina's word.** If a player asks her in front of the crowd whether Pia did it, she says no, and Corrado asks her how she knows.
 - **Delay.** Corrado half believes Pia, and will wait until after the bout if anyone gives him a reason. The new patrón then decides. Only Don Emilio would let her hang.
 
 If the players do nothing, [[person-tommasa-lanti|Tommasa]] steps forward when the drum stops.
 
-If Tommasa's part comes out this morning, or came out last night, Corrado asks Caterina in public when she found out. She tells him the truth. She then says, loudly enough for the yard to hear, that she will not ask for mercy for Tommasa. Tommasa is held until there is a patrón to judge her.
+### If nobody has named Tommasa in public
 
-### If Don Emilio knows about Tommasa
+Use this if Caterina claims the seat. What happens depends on who knows:
 
-He knows if the players sold it to him, or if he heard the council. Before the players arrive, he has told Caterina that he will keep quiet if she does not claim the seat. If Corrado is the heir, he makes Corrado the same offer. Caterina asks the players what they would do.
+- **If Don Emilio knows,** because the players sold it to him or because he heard the council, he offers Caterina his silence if she stays out of the pit. She refuses. If nobody has said it in public by noon, he does.
+- **If he does not know, and there was no council,** some of the cousins who oppose Caterina accuse her, in front of the families, of having had her uncle killed. They have no proof.
+- **If he does not know, and the council named her,** the family knows already and says nothing before the bout.
 
-Once she says it in public herself, he has nothing left to sell. If the players advise her to accept, the Marrovini have no claimant. If they give no advice, she refuses him, and he tells the benches just before the bell. Tommasa is arrested, and Caterina's company stays with her.
+In the first two cases Caterina asks the players what she should say. If nobody names Tommasa, she says that she did not order it, which is true. The bout goes ahead, and she has protected Tommasa.
+
+### When Tommasa is named
+
+This applies whoever names her, this morning or last night. If she is free, she comes forward by herself. Corrado asks Caterina in public when she found out, and she tells him the truth. Then she says that she will not ask for mercy for Tommasa. From then on she has given her up. Tommasa is held until there is a patrón to judge her. None of Caterina's fighters leave her over this.
 
 ### If the players have the proof against Don Emilio
 
@@ -134,7 +140,7 @@ Each claimant sends for the players. Run the two or three meetings they accept. 
 
 **Aurelio** has no company and makes no offer. He answers one question about the terms truthfully, and in return he asks what the players intend to do.
 
-**Accepting an heir.** Aurelio accepts one if the council was full and he is told of Tommasa's part, which he keeps to himself. Serephina accepts one who promises in writing to go on paying a fifth of the 60,000 marks every year. She also accepts in return for the favor she has owed the players since evening 5, or if they threaten to reveal the dragon's demand. The threat makes her their enemy.
+**Accepting an heir.** Aurelio accepts one if the council was full and he is told of Tommasa's part, which he keeps to himself. Serephina accepts one who promises in writing to go on paying a fifth of the 60,000 marks every year. She also accepts in return for the favor she has owed the players since evening 5, or if they threaten to reveal the dragon's demand. The threat makes her their enemy. The favor is gone if they told Don Aurelio about the dragon.
 
 If the players visit nobody, a boy brings them all the offers on one sheet.
 

@@ -91,9 +91,11 @@ They paid it, won it or had it torn up. They are free and nobody else is. The de
 
 ### The strike fails
 
-The vote was lost, or one fighter stayed standing and won the seat for a claimant. Sorelin's debt is sold to [[3761|Mpehi]]. She is put on a boat with her wrists tied, and she spends the crossing explaining to the crew how a city that votes is run. The next time there is trouble in the arenas, it starts in Mpehi.
+*The fighters knelt, but one of them stayed standing and won the seat for a claimant.*
 
-If the players win their own debts and nobody else's, and there was no strike, use only the one before.
+Everybody on the ledge saw who knelt first. The Gattorini sell Sorelin's paper to the Valdrossi. She is put on a boat to Kokotintin with her wrists tied, and she spends the crossing explaining to the crew how a city that votes is run. The next time there is trouble in the arenas, it starts in Kokotintin.
+
+If the vote was lost in evening 9 and the fighters never knelt, nobody was betrayed. Sorelin goes back to the yard in [[3761|Mpehi]] and starts asking again. Use the ending for the players' own freedom, if they have it.
 
 ## Red
 
