@@ -48,7 +48,7 @@ WHAT IT IS / NICHE. CR15 lurker, niche predator/megafauna apex, weight major, bi
 
 ECOLOGY / FOOD-WEB. The apex that makes the big kills the whole web lives off; hunts by the herd-drum and the gorsewhirr flush. Cross-referenced IN PROSE (named): hunts by the gorsewhirr flush (the locked #1→#5 tell), its kills draw the hidefret-bloom and the gristleskulk packs (links #5→#2,#3), and the residue windfall reshapes the whole scavenger ecology a season.
 
-WHY HERE. originatedIn 340 (Gilded Plains) — verified wilderness in compiled.json; the fresh, un-fauna'd eastern plain with its great grazing herds has an open apex niche, which this fills. One edge, one direction; reverse computes. Prose names the Gilded Plains and the verified nearby settlement Kugotori (map: ~14mi N of 340) as the herding folk whose grazing it threatens — no invented onomastics/culture beyond naming the settlement, per the geography brief.
+WHY HERE. originatedIn 340 (Gilded Plains) — verified wilderness in compiled.json; the fresh, un-fauna'd eastern plain with its great grazing herds has an open apex niche, which this fills. One edge, one direction; reverse computes. Prose names the Gilded Plains and the verified nearby settlement Kugotori (map: ~25mi N of 340) as the herding folk whose grazing it threatens — no invented onomastics/culture beyond naming the settlement, per the geography brief.
 
 CANON. A natural megafaunal predator (entityType monstrosity for the Gargantuan grass-leviathan scale). No planar/strand/death-cosmology/daemon claim — its hidden movement and turf-back are biological camouflage, not magic. NOT undead; no disclaimer needed. Kugotori is treated only as a herding settlement that reads the swell; the Japanese-coded region's culture is left untouched.
 
