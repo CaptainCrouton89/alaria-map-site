@@ -2,7 +2,7 @@
 id: "creature-lanternsnare"
 name: "Lanternsnare"
 entityType: creature
-blurb: "A reef-colony that hangs a cold, heatless light over still water it thickens to a grip, so what swims in to look never swims out."
+blurb: "A reef colony in the Sea of Fools that lures fish and swimmers with a cold light, then traps them in water it has thickened."
 tags: ["creature", "aquatic", "reef", "water", "controller"]
 weight: standard
 atmosphere: cursed
@@ -15,23 +15,27 @@ review:
   aiWritten: false
   action: keep
 ---
-A lanternsnare is a reef-colony that fishes with a light. It grows where the Pelus element seeps up through the coral of the Sea of Fools, and it has turned that seep into a trade: it holds a pale flame over a patch of dead-still water, the water below it goes heavy and slack, and the small bright lives of the reef drift in toward the glow the way moths come to a candle that has learned to wait. They do not drift back out. The light is the lure and the heavy water is the wall, and somewhere in the calm the tendrils are already reaching.
+A lanternsnare is a reef colony that catches fish and swimmers with a light. It grows in the Sea of Fools, where the water element seeps up from the Pelus leyline through the coral. The colony uses that seep to hang a pale flame over a patch of still water and to thicken the water underneath. Small reef fish drift in toward the glow and cannot swim back out, and the colony's tendrils reach up and take them.
 
 ### The cold light
 
-The flame a lanternsnare holds gives no heat. It is the cold register of Water made to shine, the same chill that the element keeps down in its deep places, drawn up the polyp-stalks and kindled at the tips into a steady pale lantern that hangs over the colony and pulls the eye. Things with eyes cannot easily leave it alone. A reef-fish that catches the glow turns toward it and keeps turning, and a swimmer who treads water a moment too long in its light feels the same quiet certainty that the bright thing ahead is worth a closer look, and closes the distance without deciding to. The colony can snuff the light in an instant and sit dark as any rock, which is how it survives the things too big to lure and too dangerous to fight. Strangers to the Sea of Fools learn the reef by its lanterns and learn to mistrust a patch of water that is calmer and prettier than the chop around it has any right to be.
+The flame gives no heat. The colony draws up the same chill that elemental Water holds in its deep places, carries it along its polyp-stalks, and gives it off at the tips as a steady pale light. Anything with eyes finds that light hard to ignore. A reef fish that sees it turns toward it and keeps turning. A swimmer who treads water in the glow for a moment too long feels sure that the bright thing ahead is worth a closer look, and starts swimming toward it without deciding to.
+
+The colony can put out its light in an instant, and while dark it looks like any other rock on the reef. It hides this way from animals that are too big to lure and too dangerous to fight. Newcomers to the Sea of Fools learn to find the reef by its lanterns, and they learn to distrust any patch of water that is calmer and prettier than the chop around it.
 
 ### How it feeds
 
-Under the lantern the water is the trap. A lanternsnare works the heavy medium directly, drawing the water around itself dense and slow until a fish that swims in is swimming through something nearer to cold syrup than sea, and a person caught in it kicks hard and goes nowhere. Then the tendrils come up out of the colony, fold around whatever the calm has gathered, and draw it down into the feeding-polyps, where the slow acids of the colony do the rest. It is in no hurry. A lanternsnare can hold several catches at once, pinned in the thick water, and work them down over a day while the lantern goes on shining for the next. It eats the sweetgill among everything else, shrugging off the reef-toxin that the fat slow fish is made of — and the two are the Sea of Fools' two deaths, which a crew had better not confuse. The sweetgill is a passive poison that kills only the family who eats it, hours and miles later; the lanternsnare is the active hunger that kills the swimmer who came to look, now.
+The water around a lanternsnare is dense and slow, closer to cold syrup than to sea. A person caught in it can kick hard and go nowhere. The tendrils fold around whatever is stuck there and pull it down to the feeding-polyps, which dissolve it with slow acids. A colony can hold several catches at once in the thick water and digest them over a day, with its light still burning to draw in more.
+
+Lanternsnares also eat sweetgill, the fat, slow fish that stores the reef's poison in its flesh, and the poison does them no harm. Crews in the Sea of Fools need to know both dangers. A sweetgill poisons the people who eat it, and they die hours later and miles away. A lanternsnare kills swimmers on the spot, when they come to look at the light.
 
 ### Hooks
 
-*The kind anchorage.* A becalmed strait in the Sea of Fools holds one reliable patch of flat water in any weather, and the small boats have always sheltered there, and lately the small boats that shelter there overnight are found drifting empty at dawn with their painters still made fast. The flat water is a lanternsnare grown wide enough to take a moored skiff's crew one by one over a quiet night, and the harbor that depends on the anchorage cannot afford to lose it and cannot afford to keep it.
+*The kind anchorage.* One strait in the Sea of Fools, where the wind often fails, has a patch of water that stays flat in any weather. Small boats have always sheltered there. Lately the ones that stay overnight are found empty at dawn, still tied at their moorings. The flat water belongs to a lanternsnare that has grown wide enough to take a moored skiff's crew one by one over a quiet night. The nearby harbor depends on the anchorage and cannot afford to lose it, but it cannot keep losing crews either.
 
-*The pearl that glows.* A diving crew works a productive bank by a lanternsnare's light, telling themselves the cold glow is only foxfire on the coral, because the diving is good and the glow has not reached for anyone yet. The youngest of them has started to dream of the light on her off nights and to swim toward it a little farther each dive. Someone has to decide the bank is not worth it before she stops surfacing.
+*The pearl that glows.* A diving crew works a rich pearl bank by the light of a lanternsnare. The diving is good and nobody has been taken yet, so they tell themselves the cold glow is only foxfire on the coral. The youngest diver has started to dream about the light on her nights off, and on each dive she swims a little farther toward it. Someone has to persuade the crew to give up the bank before she fails to surface.
 
-*Fire on the water.* A coastal lord wants a fouled channel cleared of the lanternsnares that have closed it, and the only thing that reliably kills a colony is burning it out — fire enough to char living coral underwater, which means oil, and rafts, and a tide's careful work, and a real chance of taking the whole reef with it. The fishers who live off that reef would rather lose the channel than the reef. The merchants who need the channel would rather lose the reef.
+*Fire on the water.* Lanternsnares have closed a channel, and a coastal lord wants it cleared. The only reliable way to kill a colony is to burn it, with a fire hot enough to char living coral underwater. That takes oil, rafts and a full tide of careful work, and it could easily destroy the whole reef. The fishers who live off the reef would rather lose the channel. The merchants who need the channel would rather lose the reef.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -53,3 +57,5 @@ EDGE (one, one direction; reverse computes): cosmology/attunedTo → magic-water
 NAME — "lanternsnare" = lantern (the cold-light lure) + snare (the thickened-water grapple). Plain English compound, house voice. Grep-collision-checked clean. "-snare" is NOT a reserved compound head; not a -bound; not a daemon-title.
 
 VOICE — definitional opening ("A lanternsnare is a reef-colony that fishes with a light"); burstiness varied; no boldface; straight quotes; no rule-of-three; no AI-vocab; section order intentionally different from the other four (lure → feed-with-folded-sweetgill-contrast → hooks). CR 3, controller — fills the batch's CR 3-7 band and the controller role (one of five distinct roles).
+
+PROSE REWRITE — "The kind anchorage" used to say the boats were found "drifting empty" with their painters "still made fast". A tied boat does not drift, so they are now found empty at their moorings.
