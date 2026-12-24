@@ -2,7 +2,7 @@
 id: "4093"
 name: "Akratian Plateau"
 entityType: wilderness
-blurb: "The southernmost landmass of Venalthier—a windswept plateau extending toward the polar ice cap, where the boundary between land and permanent sea ice becomes impossible to…"
+blurb: "A windswept ice plateau at the southern end of Venalthier, where the land ice runs into the polar sea ice and expeditions hear the ice sing."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/4093/banner.webp
 coordinates: [83, 631]
 zoomLevel: 2
@@ -16,45 +16,40 @@ review:
   action: keep
   notes: "Trimmed Conditions, Why Anyone Goes, and For Travelers boilerplate; kept Geography, Polar Approach, Ice Singers, and Nabuhe knowledge sections."
 ---
-The southernmost landmass of Venalthier—a windswept plateau extending toward the polar ice cap, where the boundary between land and permanent sea ice becomes impossible to determine. The Akratian Plateau represents the end of the world in the most literal sense: beyond it lies only the frozen ocean and the pole itself.
+The Akratian Plateau is the southernmost landmass of Venalthier, a windswept sheet of ice that runs south until it merges with the polar ice cap. Beyond it are the frozen ocean and the pole. Expeditions that come this way report that the ice sings, and none of them has reached the pole.
 
-#### Geography
+### Geography
 
-The Akratian Plateau rises south of the Selengreyb Plateau, separated by a broad glacial valley. It extends roughly 200 miles east to west and at least 150 miles north to south—"at least" because no one has mapped its southern extent. At some point, the land ice merges with the sea ice, and the distinction becomes meaningless.
+The plateau rises south of the Selengreyb Plateau, across a broad glacial valley. It is roughly 200 miles from east to west and at least 150 miles from north to south. Nobody has mapped its southern edge, because the land ice there joins the sea ice and a traveler cannot tell one from the other.
 
-Elevation averages 4,000-5,000 feet, lower than Selengreyb but still punishingly high. The surface is smoother than the northern plateau, with fewer undulations and less visible variation. The ice here is older, more compressed, bluer in color. In places, it's nearly transparent, revealing dark rock hundreds of feet below.
+The surface averages 4,000-5,000 feet above sea level, which is lower than Selengreyb but still high enough to be punishing. It is also smoother than Selengreyb, with fewer rises and dips. The ice is older, more compressed and bluer. In places it is almost transparent, and dark rock shows hundreds of feet below.
 
-The plateau's edges are marked by ice cliffs where glaciers calve into the surrounding sea—extensions of the Whitewall system that wraps around Venalthier's coast. These southern cliffs are lower and less dramatic than the northern Whitewalls, but they extend for hundreds of miles in both directions.
+Where the plateau meets the sea, its glaciers break off in ice cliffs. These belong to the same system as the Whitewalls, which wraps around Venalthier's coast. The southern cliffs are lower than the northern Whitewalls, but they run for hundreds of miles in both directions.
 
-#### The Polar Approach
+### The polar approach
 
-The Akratian Plateau is the gateway to Alaria's southern pole—or would be, if reaching the pole were possible.
+Any overland attempt on Alaria's southern pole starts here. South of the plateau is a transition zone of perhaps 100 miles where land ice gives way to sea ice. After that, the polar ice cap covers more than 500 miles of frozen ocean before it reaches the pole.
 
-The plateau gradually merges with the polar ice sheet, a transition zone of perhaps 100 miles where land-based ice and sea-based ice become indistinguishable. Beyond that transition, the polar ice cap extends to the geographic pole itself, an additional 500+ miles of frozen ocean that no expedition has successfully crossed.
+Several expeditions have tried to cross it, and all have failed. The one that went furthest got approximately 200 miles onto the sea ice before it turned back. Its survivors had trouble explaining why. They said the ice itself had become wrong, the compass spun uselessly, and time seemed to stretch and compress without warning.
 
-Several attempts have been made. All have failed. The furthest known penetration reached approximately 200 miles onto the sea ice before being forced to turn back by conditions that made continued travel impossible. What those conditions were, the survivors couldn't fully articulate—something about the ice itself becoming wrong, the compass spinning uselessly, time seeming to stretch and compress unpredictably.
+### The singing ice
 
-The pole remains unconquered, its nature unknown. Some scholars theorize it's simply more ice extending to a mathematical point. Others believe something exists at the pole—something that doesn't want to be found.
+Every expedition to the plateau hears the same thing. Tones rise and fall inside the ice, and harmonics shift and layer over one another. It resembles music, but it follows no pattern anyone recognizes. The sound comes from deep in the glacier, far to the south. It is loudest in the coldest periods and stops entirely in warmer spells.
 
-#### The Ice Singers
+The singing is the voice of Keth-Vorun, an entity imprisoned at the southern pole before the current age began. Keth-Vorun is older than the God War and the titans, and possibly older than the primordials. The few fragmentary records that mention it describe a consciousness left over from an earlier attempt at creation that went wrong, before the planes were arranged as they are now. The beings who became the primordials could not destroy it, so they bound it at the pole and froze it there. The prison has held for epochs.
 
-One phenomenon is consistently reported by Akratian expeditions: the ice sings.
+The prison leaks. The far south is cold because Bryn's warmth never reaches it, and Keth-Vorun gives off a deeper cold of its own that spreads through the ice cap and across Venalthier. That added cold is what makes the continent's polar climate uninhabitable.
 
-Not metaphorically. The ice produces sounds—tones that rise and fall, harmonics that shift and layer, something that resembles music but follows no recognizable pattern. The singing is loudest during the coldest periods and disappears entirely during warmer spells. It seems to emanate from deep within the glacier, from far to the south.
+Keth-Vorun has been trying to communicate for millions of years, and the singing is its language. The ideas in it are so alien that mortals hear only abstract sound. A person who listens for too long begins to understand the words. Understanding them means thinking in patterns a sane mind cannot hold, and the listener starts to go mad.
 
-The singing is a voice. Specifically, it's the voice of Keth-Vorun, a primordial entity that was imprisoned at the southern pole before the current age began.
+This is what turned the polar expeditions back. The singing had started to make sense to them.
 
-Keth-Vorun predates the God War, the titans, possibly the primordials themselves. The fragmentary records that mention it describe something that existed before the current arrangement of planes—a consciousness from an earlier attempt at creation that went wrong. The beings who became the primordials didn't destroy Keth-Vorun; they couldn't. Instead, they bound it at the axis of the world and froze it there, using the planet's rotation to power a containment that has held for epochs.
+### What the Nabuhe know
 
-The ice cap isn't natural. It exists because Keth-Vorun is cold, profoundly cold, in ways that transcend temperature. Its prison leaks, and that leakage creates Venalthier's climate. The polar conditions that make this continent uninhabitable are a side effect of something far worse being kept contained.
+The Nabuhe dwarves know what is at the pole, and they stay away from the plateau because of it. They learned it from Velkoreth, the titan whose body is part of The Face. Velkoreth witnessed the binding epochs ago, and the memory survives in Frostfire, the fuel that forms from the titan's life force. Nabuhe who consume unprocessed Frostfire during certain rituals can reach fragments of what Velkoreth knew, including its understanding of Keth-Vorun.
 
-The singing is Keth-Vorun attempting to communicate. It has been attempting to communicate for millions of years. The "music" is actually a language, but the concepts it encodes are so alien that mortal minds experience them as abstract sound rather than meaning. Those who listen too long begin to parse it—and that's when the madness starts. Understanding Keth-Vorun's language means thinking in patterns incompatible with sanity.
+They do not share this with outsiders, because the knowledge itself is dangerous. Keth-Vorun can sense any mind that comprehends it. Anyone who learns what it truly is becomes audible to it, and draws its attention.
 
-#### What The Nabuhe Know
-
-The Nabuhe learned about Keth-Vorun from Velkoreth's memories—the titan whose corpse is The Face. Before dying, Velkoreth witnessed the binding, epochs ago, and that memory persists in the Frostfire. Nabuhe who consume unprocessed Frostfire during certain rituals can access fragments of the titan's knowledge, including its understanding of what lies at the pole.
-
-The Nabuhe don't go to the Akratian Plateau because they know exactly what's there. They don't share this knowledge because understanding Keth-Vorun invites its attention. The entity can sense minds that comprehend it; those who learn what it truly is become audible to something that has been trying to communicate for millions of years.
-
-The failed polar expeditions didn't turn back because of harsh conditions. They turned back because the singing started making sense.
-
+<!-- author-notes -->
+- The binding was previously powered by "the planet's rotation" at "the axis of the world". Removed: Alaria is a slab under a moving sun (planar-stack and seasons canon), so there is no rotation to use. What powers the binding is currently unstated.
+- The ice cap was previously said to exist only because of Keth-Vorun. Locked seasons canon makes the poles cold because Bryn's band never reaches them, so Keth-Vorun's leak now adds to that cold.

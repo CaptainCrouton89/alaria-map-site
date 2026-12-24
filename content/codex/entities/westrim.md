@@ -2,7 +2,7 @@
 id: "2620"
 name: "Westrim"
 entityType: region
-blurb: "Westrim occupies the northwestern quadrant of Rimihuica, dominated by the massive Dunes of Kunagi desert and ringed by mountains and deadly jungles."
+blurb: "The northwestern quadrant of Rimihuica, where mountains and deadly jungles surround a desert called the Dunes of Kunagi."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2620/banner.webp
 coordinates: [144, 252]
 zoomLevel: 1
@@ -19,141 +19,80 @@ review:
   action: keep
   notes: "Rich, specific content for Husakas (scorpion riders, memory curse), Mueras (merchant-king oligarchy, Corpse Bay), Atriik (city-state confederation). Has TODO placeholders for Political Climate and thematic sections but substantial real lore. Distinctive details earned."
 ---
+Westrim is the northwestern quadrant of Rimihuica. Most of its interior is a desert, the Dunes of Kunagi, with the Eronia Range along its northern edge and the Ishnit Jungles along its southern one. Scorpion riders live in the southwest of the desert. The region's three main states lie around the sand: Mueras on the western coast, Atriik in the southwest, and Enapay at the edge of the jungle.
+
 ### Geography
 
-Westrim occupies the northwestern quadrant of Rimihuica, dominated by the massive Dunes of Kunagi desert and ringed by mountains and deadly jungles. This is a land of extremes—scorching desert sands, impenetrable jungle, and the mountain fortresses of dwarven city-states.
+The Eronia Range separates Westrim from the Tarkhon Empire to the north. To the east, Westrim gives way to the jungle basin of the Innerrim. The Agreben Sea lies to the southwest, south of Mueras and west of the Ishnit Jungles, with the Greenwater Isles beyond the coast. The Gulf of Norag is south of the Ishnit, and the Western Isles are offshore to the west.
 
-#### Boundaries and Position
+#### Eronia Range
 
-- **North**: The Eronia Range forms the northern boundary, separating Westrim from the Tarkhon Empire. This mountain range includes several smaller ranges home to dwarven city-states.
-- **East**: Transitions into the Innerrim jungle basin
-- **South**: The Ishnit Jungles wrap around the southern edge of the Dunes of Kunagi
-- **Southwest**: The Agreben Sea and the Greenwater Isles
-- **West**: The Western Isles lie offshore; the state of Mueras occupies the western coastal region
+The Eronia is made up of several smaller ranges, and dwarven city-states are built among the peaks. Moist air from the north drops its rain on the mountains. Little is left for the land to the south, which is part of the reason the Dunes of Kunagi are a desert.
 
-##### Dunes of Kunagi
+#### Dunes of Kunagi
 
-The dominant feature of Westrim—a vast, kidney-shaped desert of golden sand stretching across the interior. Home to giant sand wurms reminiscent of *Dune*. The only reliable water source for hundreds of miles is Benshu's Promise, an oasis guarded by a deadly sphinx who demands riddles be answered before any may drink.
+The Dunes are a vast, kidney-shaped desert of golden sand, and giant sand wurms hunt in them. The only reliable water for hundreds of miles is an oasis called Benshu's Promise. A deadly sphinx guards it, and nobody may drink before answering its riddles.
 
-##### Ishnit Jungles
+#### Ishnit Jungles
 
-Covering the entire southern side of the Dunes of Kunagi, the Ishnit Jungles are among the most dangerous wilderness areas in Alaria. Home to the Naruaghin people and countless deadly monsters. Notable locations include:
-- **Ekomorn**: A rift extending to the center of the material plane, feared by all
-- **Demonwatch**: A darkstone palace on the southern cape, overrun by confined but immortal demons
+The Ishnit Jungles cover the whole southern side of the Dunes and are among the most dangerous wilderness in Alaria. The Naruaghin people live here alongside countless monsters. One of the worst is the dragon Senwyn the Agonizer, who hunts the west and south of the jungle.
 
-##### Eronia Range
+Two places in the Ishnit are feared more than the rest. Ekomorn is a rift that goes down to the center of the material plane. Demonwatch is a darkstone palace on the southern cape, overrun by immortal demons that cannot leave it.
 
-The northern mountain barrier, home to multiple dwarven city-states nestled among the peaks. These mountains catch moisture from the north, contributing to the rain shadow that creates the Dunes of Kunagi.
+### The southern desert and its margins
 
-#### Surrounding Seas
+#### Husakas
 
-- **Agreben Sea**: Southwest of Westrim, south of Mueras, west of the Ishnit Jungles
-- **Gulf of Norag**: South of the Ishnit Jungles
+Husakas is the southwestern part of the Dunes of Kunagi. Its water is cursed, and anyone who drinks it loses their long-term memory completely. The clans who live here, also called the Husakas, ride giant scorpions and have built their customs around protecting what they remember. They call people who have lost their memories to the water the Twice-Born.
 
-### Political Climate
+#### House of the Scorpion
 
-TODO
+The House of the Scorpion is a half-buried palace in northern Husakas. The Prince of Scorpions lives there, a man who was transformed long ago and now keeps every scorpion in the desert alive. Once every two hundred years the Husakas make a pilgrimage to him and give up memories so that their bonded mounts will go on living. If he were killed, the scorpions would die, and the Husakas could not survive the desert without them.
 
-### What Makes It Interesting
+#### Gyerekas
 
-TODO
+Gyerekas is a range of fossil reef hills on the southern boundary of Husakas, made of ancient coral and the bones of animals from a vanished sea. The Husakas call it the Bone Garden and use it as neutral ground for trade. Its best-known landmark is a giant skeleton called the Leviathan's Rest. The caves under the hills are dangerous and run down to depths nobody has explored, where pale, eyeless creatures called the Dwellers Below live.
 
-### What Will Go Wrong
+#### Spotted Forest
 
-TODO
+The Spotted Forest is a scatter of oases where the Dunes give way to savanna, each one a patch of trees fed by an underground spring. Its people, the Spotted Ones, are of mixed Husakas and Chule descent. They act as go-betweens for the desert clans and the Chule herders of the grassland. Both of those peoples claim the oases, and tension over them is rising.
 
-##### Husakas
+### Mueras
 
-A desert region in the southwest Dunes of Kunagi, roamed by scorpion riders who have adapted to the harsh conditions. The water here carries a terrible curse—drinking causes complete loss of long-term memory. This has shaped the Husakas people's entire culture around memory preservation and scorpion symbiosis.
+Mueras is the westernmost state of Rimihuica. Its coast is broken into cliff-walled islands, treacherous channels, and hidden harbors, so ships depend on people who know the water. The families who control that knowledge control the trade, and they rule Mueras as merchant-kings.
 
-See the full Husakas entry for the scorpion rider culture, the Twice-Born, and notable locations.
+The coast runs roughly 400 miles north to south, from the Mueras Highlands and the Hammer Coast to a peninsula called the Beak of Mueras. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the Taflex Forest, Grimreach, and the Darkened Coast in the east. The Darkened Coast is a stretch of shoreline that is always in shadow, and the sea creatures there are attuned to darkness.
 
-##### House of the Scorpion
+The old capital, Kaspion, has been a ruin full of ghosts since King Kasper fell 118 years ago and a death-curse struck the city. The Council of Seven, made up of the merchant-king houses, now meets in Bazz, which is the capital in practice.
 
-A half-buried palace in northern Husakas where the Prince of Scorpions dwells—a tragic, transformed figure who maintains all scorpions in the desert. The Husakas make bicentennial pilgrimages here, trading memories for the continued survival of their bonded mounts.
+Bazz overlooks Labyrinth Sound, a maze of treacherous channels controlled by pilot guilds loyal to the merchant-kings. The dead often wash ashore in nearby Corpse Bay. In the northeast, the Kuran trading towns of Sal'emri Bay stay carefully neutral in merchant-king politics.
 
-See the full House of the Scorpion entry for the Prince, the pilgrimage ritual, and why killing him would be catastrophic.
+### Atriik
 
-##### Gyerekas
+Atriik is a confederation of four city-states in southwestern Westrim. Lupuno, Shinii, and Wykakas are Kor monarchies, and Byonowidi is ruled by the Sharabha. The two peoples share a culture of elaborate courtesy, and their rulers use it to hide constant political maneuvering.
 
-The fossil reef hills marking Husakas's southern boundary—ancient coral formations and the bones of creatures from a vanished sea. The Husakas call it the Bone Garden. It serves as neutral trading ground and contains dangerous cave systems leading into unknown depths.
+The Milras Forest, a dense old-growth woodland, forms the northern border and contains the ruins of Milreun Palace. To the east, the Kunagi Hills lead into the Dunes and carry the desert trade. The Bloodlands, scarred by fighting, separate Atriik from Naruaghin territory in the Ishnit Jungles to the south. Fatiik Forest, on the same border, is also contested.
 
-See the full Gyerekas entry for the reef's resources, the Leviathan's Rest, and the Dwellers Below.
+Shark Bay, to the west, is Atriik's access to the sea, and the Kendor sea-folk of Watalina control it. Sprenwood, a managed forest on the coast, supplies timber and furs.
 
-##### Spotted Forest
-
-Where the Dunes of Kunagi surrender to the savanna, the land fractures into scattered oases—the Spotted Forest. A patchwork of verdant islands fed by underground springs, home to the Spotted Ones (mixed Husakas-Chule descent) who serve as intermediaries between desert and grassland cultures.
-
-See the full Spotted Forest entry for the oasis ecology, trading crossroads, and current tensions.
-
-#### Mueras
-
-The westernmost state of Rimihuica, Mueras occupies a stretch of brutally fragmented coastline where the land has shattered against the sea. Cliff-walled islands, treacherous channels, and hidden harbors define this region—geography that created the merchant-king oligarchy. Those who know the waters control the trade; those who control the trade rule Mueras.
-
-The coast runs roughly 400 miles north to south, from the Mueras Highlands and Hammer Coast in the north to the Beak of Mueras peninsula in the south. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the darker eastern reaches—the Taflex Forest, Grimreach, and the shadow-haunted Darkened Coast.
-
-Key features include:
-- **Labyrinth Sound**: A maze of treacherous channels controlled by pilot guilds loyal to the merchant-kings
-- **Corpse Bay**: Waters where the dead wash ashore with disturbing regularity
-- **Kaspion**: The old capital, death-cursed when King Kasper fell 118 years ago, now a ghost-haunted ruin
-- **Bazz**: The de facto capital, seat of the Council of Seven merchant-king houses
-- **The Darkened Coast**: A stretch of shoreline perpetually shrouded in shadow, home to dark-attuned sea creatures
-- **Sal'emri Bay**: Tarkhon trading enclaves maintaining careful neutrality in merchant-king politics
-
-See the full Mueras entry for detailed coverage of settlements, merchant houses, and regional hazards.
-
-#### Atriik
-
-A confederation of four city-states in southwestern Westrim, occupying the territory between the Milras Forest (north), the Dunes of Kunagi (east), the Bloodlands and Ishnit Jungles (south), and Shark Bay (west). The Kor and Sharabha peoples here share a culture of elaborate courtesy that masks constant political maneuvering.
-
-Key features include:
-- **The City-States**: Lupuno, Byonowidi, Shinii, and Wykakas—three Kor monarchies and one Sharabha
-- **Mykala**: A ruined fortress at the base of a colossal tree (30-mile canopy), sacred to all four city-states
-- **Milras Forest**: Dense old-growth woodland containing the time-warped ruins of Milreun Palace
-- **Fatiik Forest**: Contested woodland on the Naruaghin border
-- **Sprenwood**: Managed coastal forest providing timber and furs
-- **Shark Bay**: Maritime access controlled by the Kendor sea-folk of Watalina
-- **The Bloodlands**: Scarred buffer zone between Atriik and Naruaghin territory
-- **Kunagi Hills**: Eastern transitional zone, gateway to the desert trade
-
-See the full Atriik entry for detailed coverage of the city-states and regional features.
-
-### Emyrron the Vile
-
-A dragon of Westrim.
-
-TODO
+All four city-states hold Mykala sacred. It is a ruined fortress at the base of a colossal tree whose canopy is 30 miles across.
 
 ### Enapay
 
-The ancient Dwelyn monarchy occupying the Green Wilds at the edge of the Ishnit Jungles. Enapay has been the Dwelyn homeland since before written history, its queens bonded to the emerald dragon Surrey Mahaila through a ritual known only to the royal line.
+Enapay is the monarchy of the Dwelyn, who have lived in the Green Wilds at the edge of the Ishnit Jungles since before written history. Its queens are bonded to the emerald dragon Surrey Mahaila through a ritual known only to the royal line. The present queen is Teyara Greenmantle. Surrey Mahaila is sick, and Enapay is at war with the East Naruaghin tribes without her full protection.
 
-For full details on government, culture, and current crisis, see the state entry: Enapay
+Enapay claims all of the Green Wilds but controls only the land around its settlements and patrol routes. Its heartland lies along the Ishtar River. The capital, Lise, stands at the river's delta, and Surrey Mahaila's lair, the Dragon's Roost, is built into a colossal tree there.
 
-#### Territory
+The eastern territories, called the Green Marches, are contested with the East Naruaghin, and the frontier settlements there are vulnerable. The two sides also fight over the border crossing at Ishtar Ford.
 
-Enapay claims the entirety of the Green Wilds, though effective control extends only as far as Dwelyn settlements and patrol routes. The nation's heartland lies along the Ishtar River, with the capital Lise at its delta. Eastern territories—the Green Marches—remain contested with East Naruaghin tribes.
+Enapay has no coastline. The Gulf of Norag is thirty miles south of Lise, but Naruaghin tribes and cursed waters block the way to it. All trade moves overland or upriver.
 
-The nation has no coastline. The Gulf of Norag lies thirty miles south of Lise, but Naruaghin tribes and cursed waters prevent direct access. All trade flows overland or upriver.
+<!-- author-notes -->
+Facts changed in the prose pass, to agree with the member pages:
 
-#### Key Locations
+- Sal'emri Bay was described as "Tarkhon trading enclaves". sal-emri-bay.md and al-khamilah.md make the settlements Kuran.
+- Milreun Palace was described as "time-warped". milreun-palace.md says this Milreun shows no time distortion, and milras-forest.md says time flows normally in the forest. atriik.md still calls the palace time-distorting.
+- The Dragon's Roost was "near Lise". lise.md and creature-surrey-mahaila.md put it in the city.
+- Emyrron the Vile was listed as a dragon of Westrim. emyrron-the-vile.md puts it in the Mighty Mountains, within Old Tolaria, and innerrim.md lists it too, so the entry was removed here.
 
-- **Lise**: Capital city, seat of Queen Teyara Greenmantle
-- **Green Wilds**: The forest territory Enapay claims
-- **Dragon's Roost**: Surrey Mahaila's lair, built into a colossal tree near Lise
-- **Ishtar Ford**: Contested border crossing with East Naruaghin
-- **The Green Marches**: Vulnerable frontier settlements
-
-### Juda's Perch
-
-TODO
-
-### Mount Kthaki
-
-TODO
-
-### Senwyn the Agonizer
-
-A dragon of Westrim.
-
-TODO
+Empty headings removed, still to be written: Political Climate, What Makes It Interesting, What Will Go Wrong, Juda's Perch, Mount Kthaki. Neither place has a page under that name. jun-a-s-perch.md (Juña's Perch, in the Innerrim) may be the same place as Juda's Perch.
