@@ -1,0 +1,23 @@
+# Plan for malo-kon-greikh
+- aylac-hills, 45 words: sheep and onion farms; both go to the market at Myath Alari
+- ver-miri, 55: streams from Myath Alari and Faa Unarith meet; this spring's flood cut a new channel. Joins the Ver Venori to become the Kilgre Venora above Ishl Anore
+- ver-venori, 60: runs through the closed country; shepherds water flocks at the Ver Miri instead
+- painted-hills, 45: bands of colored clay; Ulbrizil digs the red
+- xcraya-river, 170: course, cities in order, high water in spring, wading by harvest, Vog Dridril's barges
+- xcraya-river-valley, 45: grain so tall that humans keep to the road
+- xcraya-pallir (Xcraya Paliir), 45: snowmelt gives the river its high water
+- gezzeri-river, 120: frontier with Breia; rises fast after storms in the Drystones
+- prisoner-hills, 120: the Xcraya bends around three sides; the only way out without crossing it leads to the wolf forest
+- vikker-trokken, 45: stones sifted in the dry months
+- vikker-somewl, 50: caravan water; goats in the morning, tigers after dark
+- vikker-lonus, 45: shrinks to pools; water dug from the sand
+- vikker-kestrl, 55: rises in Syphos Kestrl; carved ogre beams drift down to a country without timber
+- syphos-kestrl, 45: lake; ogre stone fish traps still fill
+- drigard-gakh, 45: armor too small for giants
+- grug-rirmor, 50: records on bronze sheets
+- cherruzil, 45: temples, pallrooks hold the bones
+- urkrakr, 45: Gezzerin take water from its cisterns
+- zremmad-khag, 70: Morgrad and Zord Oshbag both loot it
+- entrek, 45: wide meadow on the lower river
+- ygratheon, 40: salmon and bears
+- skfel-mur, 40: beaver dams
