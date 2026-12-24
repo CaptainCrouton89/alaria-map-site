@@ -2,7 +2,7 @@
 id: "creature-choirabyss"
 name: "Choirabyss"
 entityType: creature
-blurb: "A colossal abyssal mind in the Slumber Deep that sings through thought, gathering lesser horrors into a court and teaching crews to wreck themselves."
+blurb: "A colossal creature of the Slumber Deep whose thoughts carry through the water, gathering lesser creatures into a court and making crews wreck their ships."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-choirabyss/banner.webp
 tags: ["creature", "aberration", "mind-psychic", "aquatic", "abyssal"]
 weight: major
@@ -16,33 +16,49 @@ review:
   aiWritten: false
   action: keep
 ---
-A choirabyss is a mind big enough for the deep to hear. Its body lies far below the workable reaches of the Slumber Deep, enormous and soft and folded around stone, but the dangerous part of it is not the body. The dangerous part is the broadcast. It thinks outward through the cold water in a pressure-song that no ear hears and every mind in range understands badly, as hunger or as the certainty that the right course is down. Lesser things answer it. Siltgleaners too old to rise and hollowbrine warmed into movement by the kills around it gather in the dark around the thought and become, for a while, a court.
+A choirabyss is an enormous, soft-bodied creature that lies folded around the rock of the Slumber Deep, far below the depths where salvage crews can work. Its thoughts are more dangerous than its body. They spread through the cold water as a kind of song, which no ear can hear but every mind in range receives. Most minds misunderstand it. They feel it as hunger, or as a certainty that the right course is down.
+
+Lesser creatures are drawn to the broadcast and gather around it in the dark. Some are siltgleaners too old to rise, and some are hollowbrine warmed into movement by the kills nearby. For as long as the song holds them, they act together as the choirabyss's court.
 
 ### The court below the soundings
 
-The court is why a choirabyss is not merely another deep horror. Alone it is slow. It does not have to be fast. The broadcast gives every lesser creature near it the same direction and the same cruel timing. Things that would normally feed on one another turn outward instead and hold a stretch of water like soldiers around a king they cannot see. Siltgleaners rise too early and foul the salvage lines; a hollowbrine that should have slept cold in a shell has been warmed by the bodies the court leaves and moves into the next wreck before the divers arrive. A gravewell belongs to silence and pressure, not to any social order, and gives the choirabyss a wider berth than it gives anything else. The two are the deep's opposite apexes: the gravewell is the silent ambusher you cannot see until it closes; the choirabyss is the loud mind you cannot stop hearing once the water has carried it into you.
+A choirabyss is slow, and it relies on its court to act for it. The broadcast sends every lesser creature nearby in the same direction at the same moment. Animals that would normally eat one another hold a stretch of water together, like soldiers guarding a king they cannot see, and attack whatever comes into it.
 
-That sound is not sound. Sailors who survive it describe a hymn with no notes and a pressure in the memory of their mother's voice. They start trimming the sail a little wrong, then forget which line runs clear and which crosses the rail. On a bad night the ship wrecks itself without a tentacle ever touching it, and the survivors who swim down instead of up do so with tears of relief on their faces, because the choir has promised them there will be no more surface and no bright air burning in the lungs.
+Salvage crews notice the difference in animals they thought they understood. Siltgleaners rise too early and foul the salvage lines. A hollowbrine should lie cold and still inside a shell, but the bodies the court leaves behind warm it, and it moves into the next wreck before the divers arrive.
+
+Gravewells never join a court, and they keep farther away from a choirabyss than from anything else in the trench. The two are the apex predators of the Slumber Deep, and they hunt in opposite ways. A gravewell is silent, and its prey does not see it until it has closed its jaws. A choirabyss makes itself known from a distance, and once its song has reached someone through the water, they cannot stop hearing it.
+
+### What the song does to a crew
+
+Sailors who survive the song describe a hymn with no notes, and a pressure that feels like remembering their mother's voice. The first signs are small mistakes. The crew trim the sail a little wrong, then forget which line runs clear and which crosses the rail. On a bad night they wreck the ship themselves, and no tentacle ever touches it.
+
+Some of those who survive the wreck swim down instead of up. They weep with relief as they go, because the song has promised them that they will never have to reach the surface or feel the air burn in their lungs again.
 
 ### What the song wants
 
-The song wants a court. Hunger explains the wrecked ships, because a mind that can make a crew steer onto the rocks does not need a fast body, but hunger does not explain the lesser creatures it keeps. It does not eat most of them. It feeds them scraps and holds them in the pressure-song for months, their bodies becoming company as much as weapons. That is the part old captains fear most. A hungry animal can be left to starve; a lonely mind large enough to rule a trench will keep asking the water to answer back.
+A choirabyss wrecks ships because it is hungry. It keeps a court because it is lonely. It eats few of the creatures it gathers. It feeds the rest on scraps and holds them in the song for months, as company as much as weapons.
+
+Old captains fear the loneliness more than the hunger. A hungry animal can be starved until it leaves or dies. A lonely one that is strong enough to rule a trench will keep calling for as long as anything can answer.
 
 ### Why killing it is the wrong plan
 
-A choirabyss can be wounded. It can be driven from a shelf and blinded for a tide, folding its great body around its hurts and going quiet long enough for a ship to flee. That is not the same thing as killing it. The Slumber Deep is too much water, too much dark, too many blind gullies for anyone sane to call a hunt finished because one mind went quiet. If the body that was singing dies, the court breaks and the water clears for a season. Then another old mind farther down, woken by the sudden silence, begins to sing into the empty place. The deep does not run out of dark enough to think in.
+A choirabyss can be wounded. A strong enough attack can drive it off a shelf or blind it for a tide, and it will fold its body around its injuries and go quiet long enough for a ship to flee. Its silence does not prove that it is dead. The Slumber Deep is too large and too dark to search, and it has too many blind gullies where a wounded creature can hide.
 
-The practical cure is leaving its water. Break the broadcast by getting above the depth where it carries. Then cut the salvage lines and pilgrim-routes that keep crews returning to wrecks in its reach, starving the court of new bodies until the lesser things scatter back into their ordinary hungers. Captains who understand this mark the affected water in black and do not sail it for a generation. Captains who need the route opened hire heroes and call that cowardice. Both are right in the way people are right when they are afraid and broke. You cannot kill the deep. You can leave its water, and sometimes that is the whole victory.
+If the choirabyss does die, its court breaks up and the water is clear for a season. Then the silence wakes another old mind farther down, which begins to sing in its place. The trench is deep enough to hold many of them.
+
+The practical answer is to leave its water. A crew that gets above the depth where the broadcast carries is free of it. After that, someone has to close the salvage lines and pilgrim routes that keep bringing crews back to the wrecks within its reach. Without new bodies to feed on, the lesser creatures scatter and go back to hunting for themselves.
+
+Captains who understand this mark the affected water in black on their charts and do not sail it for a generation. Captains who cannot afford to lose the route call that cowardice, and they hire heroes to open it.
 
 ### Hooks
 
-*The hymn in the pump.* A deep-water salvage rig above the Slumber Deep has begun losing workers to quiet mistakes — valves opened in the wrong order, and one diver swimming down with full air in his tank and no memory of deciding to go. The rig owner wants the creature below killed before the investors hear a word. The old pilots want the rig to leave, because the mistakes are the first verse and everyone down there already knows the next.
+*The hymn in the pump.* A deep-water salvage rig above the Slumber Deep has begun losing workers to quiet mistakes. Valves have been opened in the wrong order, and one diver swam down with full air in his tank and no memory of deciding to go. The rig owner wants the creature below killed before the investors hear a word. The old pilots want the rig to leave, because they recognize these mistakes as the start of the song's hold on a crew and know that worse ones follow.
 
-*The court rises.* Siltgleaners are coming up in numbers along a stretch of coast where no large kill has been found, and the fishers who read them as death-omens are right to be afraid: something below is driving the scavengers upward ahead of its own court. If the choirabyss is shifting its feeding water, every wreck and reef in the path will fill with things acting in concert for once, and that unity is worse than hunger.
+*The court rises.* Siltgleaners are coming up in numbers along a stretch of coast where no large kill has been found. The local fishers read them as death omens, and they are right to be afraid, because a choirabyss may be moving to new feeding water and driving the scavengers up ahead of its court. If it is, every wreck and reef in its path will fill with creatures that attack together, which makes them far more dangerous than they are when each hunts for itself.
 
-*The captain who came back singing.* A captain wrecked in the black water was rescued after three days adrift and has returned home with useful chart corrections and the choir's command hidden underneath all of them. His advice is saving ships in the short term and slowly steering the whole company toward the deep channel where the broadcast is strongest. Exposing him means proving the best navigator in the house is not lying and not mad, only still being listened through.
+*The captain who came back singing.* A captain wrecked in the black water was rescued after three days adrift. He came home with useful chart corrections, and with the choirabyss's command hidden underneath all of them. His advice is saving ships in the short term while it slowly steers the whole company toward the deep channel where the broadcast is strongest. He is honest and sane, and he is the best navigator in the house. Exposing him means proving that the choirabyss is still listening through him.
 
-*The silence bargain.* A rival deep thing — perhaps a gravewell made bold by hunger, perhaps something no chart names — has driven the choirabyss quiet for a week, and for the first time in decades the marked water is passable. The trade houses want to run the route immediately. The pilots want to know what was strong enough to silence the choir before they sail over it.
+*The silence bargain.* The choirabyss has been quiet for a week, and for the first time in decades the marked water is passable. Some rival in the deep has silenced it. The rival may be a gravewell made bold by hunger, or it may be something that no chart names. The trade houses want to run the route immediately. The pilots want to know what was strong enough to silence the choirabyss before they sail over it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
