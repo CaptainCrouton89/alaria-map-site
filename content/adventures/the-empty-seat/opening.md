@@ -156,6 +156,13 @@ Each city decides which yields it accepts:
 
 The fight in evening 8 follows Awobiso's rule. For evening 10 the patróns have agreed that every yield is accepted.
 
+Magic is allowed in all four cities, and the crowds like it. It follows the same rules as a weapon:
+
+- Where a bout forbids weapons or blades, it also forbids magic that wounds. Magic that moves, hides, lifts or frightens is allowed.
+- Magic that hits a fighter whose yield has been accepted loses the bout, as a blow would.
+- Magic cannot score or decide for somebody else. In evening 2 only red chalk is a touch, and in evening 6 a side caught using magic on the audience loses that act.
+- Magic that gives an order counts as an order. Used on Livio, it has the same effect on the other fighters as a spoken command.
+
 ## What to keep track of
 
 There are four things, and the [record sheet](/adventures/the-empty-seat/record-sheet) has a place for each.
