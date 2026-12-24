@@ -39,6 +39,6 @@ Three things she sold this season were untrue. A ship she reported sunk came int
 <!-- author-notes -->
 The false news: the three people who told her believed it themselves. Don Aurelio had each story planted, a different one for each of three clerks at the bank, because one of them is selling what he hears. The story about the dead captain has already been repeated in Mpehi, so the guilty clerk is the one who was given that story, Isacco. Don Aurelio chose Nerina to carry them because she would notice if anyone lied to her. He has not told her, and he will restore her price afterward.
 
-Ciro's debt: it was cleared in 3374 SD, and the bank's copies of the receipts prove it. The Valdrossi debt office did not record the payments. Everything Nerina has sent since then has gone to the Valdrossi for nothing.
+Ciro's debt: it was cleared in 3374 SD, and the bank's copies of the receipts prove it. The Valdrossi debt office has entered only about half of the payments, long after they were made, which is why its letter still says 52 marks. Everything Nerina has sent since then has gone to the Valdrossi for nothing.
 
 In the campaign The Empty Seat she fights for Caterina. Finding her brother's receipts makes her a friend.

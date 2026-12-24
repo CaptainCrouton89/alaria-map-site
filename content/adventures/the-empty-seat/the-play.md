@@ -336,6 +336,8 @@ If they ask what the answer was, she says, "That whoever it is likes me." She wi
 
 **If you are leaving out evening 7,** the players sail on the 6th for [[3733|Awobiso]]. Nerina is on the same ship. On the second watch of the night she gives them the fighters' receipts, which she has stolen from the bank. [Evening 8](/adventures/the-empty-seat/the-tide) begins with that. They have no proof against Don Emilio and none against Tommasa, and they do not need either.
 
+In that version, Don Aurelio also asks them to tea on the 5th. He pays 100 marks for a true thing that he does not know, and the only one that he will pay for is the dragon's demand under Mpehi. If they sell it, Donna Serephina knows by the Crown who told him, and she makes them no offer in evening 10. If they ask for papers instead of silver, he says that he is not selling papers this week.
+
 **Otherwise** go on to [the Bank of Memories](/adventures/the-empty-seat/the-bank-of-memories). Three things point there: the lead tag, Pini's paper and the clerk on the quay. If Rosalba gave the players a letter in evening 3, that is a fourth.
 
 ## What to carry forward
