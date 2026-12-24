@@ -2,7 +2,7 @@
 id: "4016"
 name: "The Pugrai Lakes"
 entityType: water
-blurb: "Three lakes in eastern Wycendeula, in the country between the White Wastes and God's Bathtub."
+blurb: "Three lakes on the eastern edge of the White Wastes in Wycendeula."
 coordinates: [154, 482]
 zoomLevel: 5
 tags: ["lakes", "geography", "leyline"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L5386"]
 relations:
   - { rel: spatial, kind: within, target: "4054" }
 ---
-Three lakes in eastern Wycendeula, in the country between the White Wastes and God's Bathtub. Pugrai Naihim is about 20 miles from the sea, Pugrai D'had about 50 and Pugrai Shisk about 70. The lakes—Pugrai D'had, Pugrai Shisk, and Pugrai Naihim—share one strange trait: their waters are unnaturally still.
+Three lakes on the eastern edge of the White Wastes in Wycendeula. Pugrai Naihim is about 20 miles from the sea, Pugrai D'had about 50 and Pugrai Shisk about 70. The water in all three lakes is unnaturally still.
 
 #### The Stillwater Phenomenon
 

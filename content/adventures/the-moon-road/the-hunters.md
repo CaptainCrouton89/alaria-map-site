@@ -172,7 +172,7 @@ She has paid for four belts that were not his, so she is careful. She asks what 
 
 **If they do not have it,** she believes that they believe it. She will not turn a hundred people round on a story. She asks where he is.
 
-That is the hard question of the evening. The answer tells a former officer of Gorath that people walk through the Wilds, and roughly where. It also points a woman with three siege weapons at the one brood that lets the Road through. Make sure the players see both, and let them choose. They can ask for her word first. She promises not to repeat the route and not to take a weapon onto Olivar's ground, and she keeps both promises. If she has no belt to go by, she asks to tell one other person, Quiteria, whom Bastiao would know.
+That is the hard question of the evening. The answer tells a former officer of Gorath that people walk through the Wilds, and roughly where. It also points a woman with three siege weapons at the one brood that escorts the Road's columns. Make sure the players see both, and let them choose. They can ask for her word first. She promises not to repeat the route and not to take a weapon onto Olivar's ground, and she keeps both promises. If she has no belt to go by, she asks to tell one other person, Quiteria, whom Bastiao would know.
 
 She works out quickly who must be using such a path. "I used to count them in," she says. "At Penlang. Every evening. I never asked what the number was for."
 
