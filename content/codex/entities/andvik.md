@@ -1,7 +1,7 @@
 ---
 id: "2978"
 name: "Andvik"
-entityType: town
+entityType: city
 blurb: "South of Levke, Andvik guards the approaches from Nashua."
 coordinates: [319.3, 298.9]
 zoomLevel: 5

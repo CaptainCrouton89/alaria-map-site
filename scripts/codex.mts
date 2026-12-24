@@ -144,8 +144,9 @@ Input
   --center <x,y>   explicit center in pin units; required when --id is absent
   --radius <u>     half-extent in pin units; default 30
   --zoom <z>       tile zoom 0..5; default auto (targets ~1400px across)
-  --labels <mode>  all | capitals | none; default all. capitals = entityType:city (capitals and
-                   city-states are always type city; regular settlements are type town). City dots
+  --labels <mode>  all | capitals | none; default all. capitals = entityType:city (capitals,
+                   city-states and towns painted with the city square are type city; other
+                   settlements are type town). City dots
                    get label priority. Dot color = entityType: focus=red, region/nation=yellow,
                    city=orange, town=blue, fortress=purple, ruins=grey, wilderness=green,
                    water=light-blue, poi=white.
@@ -209,7 +210,7 @@ Effects
   // one color per entityType so the legend is scannable at a glance
   const TYPE_FILL: Record<string, string> = {
     region: '#ffd60a', nation: '#ffd60a', // territory (yellow)
-    city: '#ff9f0a',                       // capital / city-state (orange)
+    city: '#ff9f0a',                       // capital, city-state or painted city square (orange)
     town: '#0a84ff',                       // ordinary settlement (blue)
     fortress: '#af52de',                   // purple
     ruins: '#98989d',                      // grey

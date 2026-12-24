@@ -1,7 +1,7 @@
 ---
 id: "kuboichi"
 name: "Kuboichi"
-entityType: town
+entityType: city
 blurb: "The largest town on the northern plains, below the mountain road to Dacha-cho, where a window with a view can belong to someone else."
 coordinates: [580.99, 195.99]
 zoomLevel: 5

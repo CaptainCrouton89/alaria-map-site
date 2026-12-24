@@ -1,7 +1,7 @@
 ---
 id: "887"
 name: "Madero"
-entityType: town
+entityType: city
 blurb: "Major city controlled by the Madero family, in the south near the strait."
 coordinates: [269.47, 160.18]
 zoomLevel: 5

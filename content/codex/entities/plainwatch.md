@@ -1,7 +1,7 @@
 ---
 id: "3918"
 name: "Plainwatch"
-entityType: town
+entityType: city
 blurb: "Balduahr's frontier outpost, built on a ridge where the mountains give way to the plains."
 coordinates: [114.7, 519.59]
 zoomLevel: 5

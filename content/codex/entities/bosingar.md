@@ -1,7 +1,7 @@
 ---
 id: "manual-mphcw7az-22snj"
 name: "Bosingar"
-entityType: town
+entityType: city
 blurb: ""
 coordinates: [71, 233]
 zoomLevel: 5

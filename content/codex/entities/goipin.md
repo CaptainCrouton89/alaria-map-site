@@ -1,7 +1,7 @@
 ---
 id: "1448"
 name: "Goipin"
-entityType: town
+entityType: city
 blurb: "A strategic crossroads city in the central region, where river trade bound for Tadinu meets the overland routes."
 coordinates: [253.2, 385.59]
 zoomLevel: 5

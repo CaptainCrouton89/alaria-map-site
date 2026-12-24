@@ -1,7 +1,7 @@
 ---
 id: "954"
 name: "Agora"
-entityType: town
+entityType: city
 blurb: "The third great city of Hephake, near the middle of the kingdom on the trade routes to Camaran and Adron."
 coordinates: [283.36, 124.61]
 zoomLevel: 5

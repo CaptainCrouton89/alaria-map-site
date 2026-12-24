@@ -1,7 +1,7 @@
 ---
 id: "manual-mph5jmlv-475bd"
 name: "Ususuki"
-entityType: town
+entityType: city
 blurb: "A large river town where rice brokers set the price of rice on a three-armed bridge."
 coordinates: [556.16, 205.99]
 zoomLevel: 5

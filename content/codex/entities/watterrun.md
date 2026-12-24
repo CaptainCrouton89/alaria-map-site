@@ -2,7 +2,7 @@
 id: "manual-mphadbdj-0zqy2"
 name: "Waterrun"
 aliases: ["Watterrun"]
-entityType: town
+entityType: city
 blurb: "Garrison town below Morgnor's mountains, where Thespia used to hand over the dragon's tribute. The last payment is still locked in the barracks."
 coordinates: [199.37, 154.21]
 zoomLevel: 5

@@ -2,7 +2,7 @@
 id: "805"
 name: "Javär Somon"
 aliases: ["Avar Sonnon"]
-entityType: town
+entityType: city
 blurb: "Eastern city, near the Crags of Geth and Griselia."
 coordinates: [238.62, 147.83]
 zoomLevel: 5

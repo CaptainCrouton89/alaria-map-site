@@ -1,7 +1,7 @@
 ---
 id: "manual-mph6kct3-50v0s"
 name: "Goulburn"
-entityType: town
+entityType: city
 blurb: "Clockmaking town at the main bridge over the Midas, where the two banks have disagreed about the time for sixty years."
 coordinates: [305.63, 150.9]
 zoomLevel: 5

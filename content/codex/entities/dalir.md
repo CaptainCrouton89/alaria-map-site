@@ -1,7 +1,7 @@
 ---
 id: "3803"
 name: "Dalir"
-entityType: town
+entityType: city
 blurb: "A central settlement positioned in the largest of Breia's interior valleys."
 coordinates: [131.92, 446.98]
 zoomLevel: 5

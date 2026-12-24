@@ -1,7 +1,7 @@
 ---
 id: "2927"
 name: "Vosx"
-entityType: town
+entityType: city
 blurb: "The second city, inland where Torin Creek joins the Jiji River, about 125 miles from the coast."
 coordinates: [308.3, 314.78]
 zoomLevel: 5

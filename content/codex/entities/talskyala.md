@@ -2,7 +2,7 @@
 id: "manual-mph6m4h9-gkhng"
 name: "Taluskylä"
 aliases: ["Talskyalä"]
-entityType: town
+entityType: city
 blurb: "Ubrik ferry port and chain-making town on Rathscar Bay, held since 3374 SD by a Camaran garrison that lists its earth-attuned dwarves."
 coordinates: [305.39, 160.69]
 zoomLevel: 5

@@ -1,7 +1,7 @@
 ---
 id: "manual-mphac7wz-528r9"
 name: "Everdein"
-entityType: town
+entityType: city
 blurb: "Thespia's largest grain market, where two rivers and three roads meet. Unpaid mercenaries hold the bridge and charge everyone who passes."
 coordinates: [205.07, 162.05]
 zoomLevel: 5

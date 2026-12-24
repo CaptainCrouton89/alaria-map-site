@@ -1,7 +1,7 @@
 ---
 id: "manual-mpihw5va-0wwau"
 name: "Alifaki"
-entityType: town
+entityType: city
 blurb: "A busy bay port southeast of Fozyader where ships with sickness aboard must wait before entering the capital."
 coordinates: [105.99, 384.55]
 zoomLevel: 5

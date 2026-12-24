@@ -1,7 +1,7 @@
 ---
 id: "manual-mph6gibd-b89bf"
 name: "Lowwater"
-entityType: town
+entityType: city
 blurb: "A port at a river mouth that floods at the highest tides, where everyone lives above the ground floor."
 coordinates: [267.76, 174.93]
 zoomLevel: 5

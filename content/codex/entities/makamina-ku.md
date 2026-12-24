@@ -1,7 +1,7 @@
 ---
 id: "manual-mph4r4xy-w7dw9"
 name: "Makamina-ku"
-entityType: town
+entityType: city
 blurb: "The largest port on the Kusaki Niri, where a fire crew saved the town by pulling down twenty-six houses and the owners want them back."
 coordinates: [577.84, 213.55]
 zoomLevel: 5

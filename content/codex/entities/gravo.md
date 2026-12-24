@@ -1,7 +1,7 @@
 ---
 id: "886"
 name: "Gravo"
-entityType: town
+entityType: city
 blurb: "Major city controlled by the Gravo family, at the foot of the mountains in western Watar."
 coordinates: [268, 155]
 zoomLevel: 5

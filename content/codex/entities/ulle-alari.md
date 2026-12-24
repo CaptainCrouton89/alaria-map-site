@@ -2,7 +2,7 @@
 id: "3897"
 name: "Ulfe Alari"
 aliases: ["Ulle Alari"]
-entityType: town
+entityType: city
 blurb: "A lawless scavengers' settlement on the western edge of the Xeltri Plateau, where it meets the Mathavia Mountains."
 coordinates: [83.35, 451.92]
 zoomLevel: 5

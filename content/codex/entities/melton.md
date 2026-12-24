@@ -1,7 +1,7 @@
 ---
 id: "manual-mph6k7cl-enl8g"
 name: "Melton"
-entityType: town
+entityType: city
 blurb: "Large cloth town where two rivers join to form the Midas, known for the thick, rainproof wool worn by Middle Sea sailors."
 coordinates: [302.09, 146.07]
 zoomLevel: 5

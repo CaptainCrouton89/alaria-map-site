@@ -1,7 +1,7 @@
 ---
 id: "manual-mph6ln4b-o1jjv"
 name: "Urola"
-entityType: town
+entityType: city
 blurb: "A crowded copper town in the middle of Ubrik's mountains, where three shifts share every bed and nobody may stay longer than one shift."
 coordinates: [295.76, 162.18]
 zoomLevel: 5

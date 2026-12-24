@@ -2,7 +2,7 @@
 id: "manual-mphbbr0f-xkeej"
 name: "Yeletity"
 aliases: ["Yelitity"]
-entityType: town
+entityType: city
 blurb: ""
 coordinates: [290.07, 474.55]
 zoomLevel: 5

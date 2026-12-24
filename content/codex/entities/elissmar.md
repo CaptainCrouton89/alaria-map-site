@@ -2,7 +2,7 @@
 id: "manual-mph6ez5s-w2wfv"
 name: "Ellissmar"
 aliases: ["Elissmar"]
-entityType: town
+entityType: city
 blurb: "The market town of the Oshkensi herders, at the edge of the plateau. Its warehouses hold two years of wool the war has kept unsold."
 coordinates: [257.63, 209.32]
 zoomLevel: 5

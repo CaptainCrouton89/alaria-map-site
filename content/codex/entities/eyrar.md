@@ -1,7 +1,7 @@
 ---
 id: "3804"
 name: "Eyrar"
-entityType: town
+entityType: city
 blurb: "A southwestern settlement near the edge of Breian territory, where the Drystone Mountains begin their descent toward the Giant Lands."
 coordinates: [120.24, 446.74]
 zoomLevel: 5

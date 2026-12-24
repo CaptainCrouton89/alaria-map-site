@@ -1,7 +1,7 @@
 ---
 id: "manual-mphbbwkg-3x5ei"
 name: "Pyadrov"
-entityType: town
+entityType: city
 blurb: ""
 coordinates: [290.32, 470.83]
 zoomLevel: 5

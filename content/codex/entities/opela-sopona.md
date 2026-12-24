@@ -1,7 +1,7 @@
 ---
 id: "1600"
 name: "Opela Sopona"
-entityType: town
+entityType: city
 blurb: "A lake resort on the road between Cañas and the winter fair, where giant speakers sleep on the beach and get lobbied."
 coordinates: [280, 425]
 zoomLevel: 5

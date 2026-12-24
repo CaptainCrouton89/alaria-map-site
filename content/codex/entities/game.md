@@ -1,7 +1,7 @@
 ---
 id: "manual-mphafhzk-rlngz"
 name: "Gamé"
-entityType: town
+entityType: city
 blurb: "A town that makes the red powder used in Kazül's costliest glass, and hides the fact that the powder is made from gold."
 coordinates: [202.28, 170.05]
 zoomLevel: 5

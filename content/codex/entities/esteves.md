@@ -1,7 +1,7 @@
 ---
 id: "3190"
 name: "Esteves"
-entityType: town
+entityType: city
 blurb: "The northern gateway."
 coordinates: [265.07, 299.22]
 zoomLevel: 5

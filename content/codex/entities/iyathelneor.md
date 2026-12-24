@@ -1,7 +1,7 @@
 ---
 id: "manual-mpihd8yj-lbsoq"
 name: "Iyathelneor"
-entityType: town
+entityType: city
 blurb: "The town that maintains the warning markers around the poisoned south. Someone has moved them and camped inside the line."
 coordinates: [76.09, 440.79]
 zoomLevel: 5

@@ -2,7 +2,7 @@
 id: "804"
 name: "Toli Hural"
 aliases: ["Toh Hural"]
-entityType: town
+entityType: city
 blurb: "Northern city, positioned near the contested border with Anarak."
 coordinates: [226.48, 140.03]
 zoomLevel: 5

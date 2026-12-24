@@ -1,7 +1,7 @@
 ---
 id: "manual-mphafyax-kvvx0"
 name: "Niakra"
-entityType: town
+entityType: city
 blurb: "A lead-mining town near the Thespian border, whose people let their neighbors believe that Glorin is poor."
 coordinates: [195.63, 163.17]
 zoomLevel: 5

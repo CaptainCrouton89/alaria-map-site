@@ -1,7 +1,7 @@
 ---
 id: "manual-mph6wa7z-pjn7c"
 name: "Delgerkhet"
-entityType: town
+entityType: city
 blurb: "A crossroads town of eastern Ta Minn where the cavalry winters and goblin actors must fight their stage duels for real."
 coordinates: [242.57, 141.8]
 zoomLevel: 5

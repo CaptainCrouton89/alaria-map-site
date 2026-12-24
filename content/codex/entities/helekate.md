@@ -1,7 +1,7 @@
 ---
 id: "manual-mph6e8ku-31zmz"
 name: "Helekate"
-entityType: town
+entityType: city
 blurb: "A harbor town at the mouth of Urchin Bay whose crews hunt giant urchins and raise cargo from wrecks."
 coordinates: [230.7, 235.22]
 zoomLevel: 5

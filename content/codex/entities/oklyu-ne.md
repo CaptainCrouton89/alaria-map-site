@@ -1,7 +1,7 @@
 ---
 id: "3138"
 name: "Oklyüne"
-entityType: town
+entityType: city
 blurb: "A northwestern town near the borders with New Chimea and Da Trang."
 coordinates: [294.16, 272.49]
 zoomLevel: 5

@@ -1,7 +1,7 @@
 ---
 id: "manual-mphav9bl-xgcxh"
 name: "Arez"
-entityType: town
+entityType: city
 blurb: ""
 coordinates: [303.4, 345.18]
 zoomLevel: 5

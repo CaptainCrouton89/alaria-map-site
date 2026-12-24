@@ -1,7 +1,7 @@
 ---
 id: "3397"
 name: "Zuko"
-entityType: town
+entityType: city
 blurb: "A fortified coastal city in southern Iqes, where the ring-holders garrison their troops and collect taxes from the villages of the forested interior."
 coordinates: [47.47, 293.39]
 zoomLevel: 5

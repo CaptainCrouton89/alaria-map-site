@@ -1,7 +1,7 @@
 ---
 id: "840"
 name: "Oakheart"
-entityType: town
+entityType: city
 blurb: "A town near Blue Lake, surrounded by old-growth forest."
 coordinates: [272.34, 187.79]
 zoomLevel: 5

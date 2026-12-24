@@ -1,7 +1,7 @@
 ---
 id: "manual-mphbcjrd-gz3h4"
 name: "Stulovka"
-entityType: town
+entityType: city
 blurb: ""
 coordinates: [284.51, 479.56]
 zoomLevel: 5

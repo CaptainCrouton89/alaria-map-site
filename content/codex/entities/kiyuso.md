@@ -1,7 +1,7 @@
 ---
 id: "manual-mph5jruj-yirb7"
 name: "Kiyuso"
-entityType: town
+entityType: city
 blurb: "The largest town in western Shyona, home of a survey house with the whole country mapped in its courtyard."
 coordinates: [544.44, 212.12]
 zoomLevel: 5
