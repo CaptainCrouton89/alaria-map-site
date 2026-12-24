@@ -1,0 +1,20 @@
+# Plan for thunder-plains
+- koilos-mountains (85 words): range between the Phantom Forest, the Thunder Plains and the Cherry Blossom River Valley; its streams leave in three directions
+- diamond-creek (45): clear quartz in the gravel, which gave the name
+- phantom-forest (55): morning mist hides it from the plains; branches of the Twindle meet in it
+- giantswatch (50): Foxborne watchtower; fox-riders carry warning of Gorgers down to Tsam'iynu
+- zetl-jendori (50): lake above Tsam'iynu; new knights teach their foxes to swim with a rider
+- glasswood-forest (60): fallen brittle branches make every step loud, so deer sleep there
+- jun-a-s-perch (55): ledge where a Foxborne mapmaker drew the Thunder Plains; her hut is still a shelter
+- twindle-creek (60): lost people who follow it downstream go deeper into the forest
+- zetl-iswatch (65): hunters from the packs at Dy camp here in the rains
+- zetl-morno (50): head of the Peewin; in shadow until late morning
+- zetl-tamakani (20): duplicate pin, the map paints only one lake of this name; a pointer to the other page
+- peewin-river (50): ford broken into the banks by mammoths
+- ekir (55): a grove eight miles east is the best firewood near the shore
+- zetl-tamakani-manual (60): biggest lake of the western Myjornis; watchers from Vykus keep boats there on the way to Raric Bay
+- mathon (45): last bend before the Green Wilds, where migrating herds drink
+- northfolk, painted Northfork (65): clay banks too steep for mammoths, so grass survives at the bottom
+- croystland (125): largest river of the plains; dying giants follow one headstream up; no port because nobody can live on Raric Bay
+- nular (40): cranes nest at its mouth because nobody lives on the bay
+- southfork (45): cattle families; salt beef goes by wagon to Quartaxles
