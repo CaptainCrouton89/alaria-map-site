@@ -1,0 +1,18 @@
+# Plan for amas-kiori
+- paluva-amati, 45w: goats from Teleron graze the scrub; ships buy them alive for fresh meat
+- jinxwood-forest, 40w: painted in Erasnus; truffles for Erdene, hunters stop at the Bestacian border
+- mossy-mountains, 110w: wet wind off the strait feeds the moss; imported animals graze it under the snow; one paved road over, Kissoi-Gondri-Lepti
+- espeth-s-elbow, 50w: neck joining Echea to Watar, under three miles; fishing boats dragged over on rollers
+- scarcook-glade, 45w: wood on narrow headlands beside Aschaba; firewood is fetched by boat because no tree is far from the shore
+- blade-straits, 60w: second way in through a gap from the west, with no harbor to wait in
+- hag-s-hallow, 40w: named for hagberry; Cannon Bay makes brandy of it for the Gruynmar crews
+- midas-river, 130w: course and towns; what each loads; boats go back up nearly empty
+- nautali-reach, 50w: no town on it; Cannon Bay fishing boats fetch salt from the Salt Moors shore
+- nodery-bay, 60w: two lanes out of Rathscar; a lone rock tells pilots they have drifted
+- adrak-forest, 65w: patchwork of tall oak and thin charcoal poles, which shows who holds each part (from misit)
+- derst-forest, 45w: wild aurochs strayed from the giants' herds
+- erelia-hills, 60w: shepherds' huts on the Hoan-Mullabulak trail stand open to travelers in winter
+- havloc-inlet, 60w: herring boats from Xandur camp on the north shore only, away from the Forest of Statues
+- slomreyid, 45w: blue-barked trunks from Buleeri T'han on the beach at its mouth
+- troll-hills, 45w: trolls hunt seals on the beaches where ships fetch water
+- usani-fai, 45w: smooth paths where parents staying at Sakari walk their babies
