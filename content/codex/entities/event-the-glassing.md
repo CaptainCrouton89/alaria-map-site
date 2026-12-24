@@ -12,7 +12,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Before the Jahazai Desert there were the Ederhi, and the coast they held was not a desert at all. They built in glass, not the trade-glass that makes Kazül rich today but a grown, worked, aetherial glass their casters coaxed out of sand by magic, harder and clearer than anything a modern furnace can pour. Their towers held back the dunes. Their buried channels carried water across country that is now open sand, and for as long as the arts held, the southern coast was green enough to feed an empire.
+Before the Jahazzi Desert there were the Ederhi, and the coast they held was not a desert at all. They built in glass, not the trade-glass that makes Kazül rich today but a grown, worked, aetherial glass their casters coaxed out of sand by magic, harder and clearer than anything a modern furnace can pour. Their towers held back the dunes. Their buried channels carried water across country that is now open sand, and for as long as the arts held, the southern coast was green enough to feed an empire.
 
 The arts did not hold. Around 12,000 BSD the Blight of Arcanus reached the Ederhi the way it reached everyone who had built their world on magic. The magic they shaped glass with began to kill whoever used it. For a people whose every load-bearing thing was a working, this was an execution, and it came one hand at a time.
 
@@ -20,7 +20,7 @@ They could not simply stop. A civilization that grows its towers cannot leave th
 
 > A shaper's tower, sectioned by treasure-cutters two centuries ago and abandoned where it lay. The cut face shows no rooms. It shows the inside of the man who raised it: a darker seam of glass run through with the curve of a spine and the shadow of a hand still lifted, fused into the work at the instant the working turned on him.
 
-What is left is scattered across the kingdom. The Towers stand sealed in the deep Jahazai. The catacombs under Bhutag hold the Ederhi dead the desert did not take. And the desert itself is the rest of the monument: the Jahazai is younger than the Ederhi, the ground their failure uncovered. Modern Kazül still works glass and works it well, and the kings still keep one Ederhi thing that answers. The art that grew the towers is gone. Treasure-hunters bring back scraps of Ederhi script from the sand, but few living people can make sense of even a few strokes.
+What is left is scattered across the kingdom. The Towers stand sealed in the deep Jahazzi. The catacombs under Bhutag hold the Ederhi dead the desert did not take. And the desert itself is the rest of the monument: the Jahazzi is younger than the Ederhi, the ground their failure uncovered. Modern Kazül still works glass and works it well, and the kings still keep one Ederhi thing that answers. The art that grew the towers is gone. Treasure-hunters bring back scraps of Ederhi script from the sand, but few living people can make sense of even a few strokes.
 
 <!-- author-notes -->
 Cosmogony pull-down: this is the Kazül-LOCAL fall under the Blight of Arcanus (12,000 BSD, Lost Ages; "magic itself was cursed; using it killed the caster; brought down an empire built on aetherial foundations" — era-lost-ages.md L30-32, world-systems-invariants Magic/Deoric rows). NOT a separate Blight event — tied to the era via `occurredDuring → era-lost-ages` only. The Ederhi were a limb of (or kin to) the canonical aetherial-founded empire the Blight destroyed; the Glassing is how that catastrophe read on this stretch of coast.

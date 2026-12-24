@@ -15,7 +15,7 @@ relations:
 review:
   aiWritten: true
 ---
-Most of the salt in [[3859|Malo Kon Greikh]] comes through Vog Dridril. The city is on the [[manual-mpihb2cl-27ncu|Xcraya]] about halfway along the valley, and it keeps six flat barges, each as long as a street. Once a year, when the spring water is high, they are loaded with grain, hides and dried fruit and steered down the river past the last giant city, through dry grassland and then forest, and finally to the sea. Elves from [[manual-mpihb6u5-600t7|Hassera]] and other harbors come down the coast in small boats to meet them at the river mouth, a few at a time over several weeks. They bring sea salt, dried fish and seashells, which giant children wear as earrings.
+Most of the salt in [[3859|Malo Kon-Greikh]] comes through Vog Dridril. The city is on the [[manual-mpihb2cl-27ncu|Xcraya]] about halfway along the valley, and it keeps six flat barges, each as long as a street. Once a year, when the spring water is high, they are loaded with grain, hides and dried fruit and steered down the river past the last giant city, through dry grassland and then forest, and finally to the sea. Elves from [[manual-mpihb6u5-600t7|Hassera]] and other harbors come down the coast in small boats to meet them at the river mouth, a few at a time over several weeks. They bring sea salt, dried fish and seashells, which giant children wear as earrings.
 
 ### The rope
 

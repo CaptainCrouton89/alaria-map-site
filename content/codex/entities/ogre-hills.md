@@ -24,13 +24,13 @@ The vegetation is denser here than in the higher mountains: scrub oak, pine stan
 
 #### The Ogre Clans
 
-The Ogre Hills support an estimated 800 to 1,200 ogres, divided among five to eight clans depending on how one counts seasonal splits and mergers. The clans are territorial, claiming specific valleys and hillsides, but territories shift with the fortunes of war and the availability of food.
+The Ogre Hills support an estimated 800 to 1,200 ogres. The men and the women live in separate tribes, as ogres do elsewhere. The men's tribes are the raiding clans, and there are five to eight of them depending on how one counts seasonal splits and mergers. The clans are territorial, claiming specific valleys and hillsides, but territories shift with the fortunes of war and the availability of food.
 
-Dalizi ogres are of the Groyza subtype, heavier-built than their plains-dwelling Silzar cousins, with mottled gray-green skin that blends into the rocky terrain. They stand eight to ten feet tall, with powerful builds suited to climbing and grappling. They're not particularly intelligent, but they're cunning in their environment and have long memories for grudges.
+These are hill ogres, belonging to neither the Groyza of the swamps nor the Silzar of the plains, with gray-green skin that blends into the rock. They stand seven to eight feet tall, with powerful builds suited to climbing and grappling. They are cunning and have long memories for grudges.
 
 ##### Social Structure
 
-Ogre clans are organized around dominant males who maintain their position through violence. Clan membership is fluid; ogres will switch allegiance after defeats or when better opportunities appear elsewhere. Females and young travel with the clans but don't participate in raids.
+Ogre clans are organized around dominant males who maintain their position through violence. Clan membership is fluid; ogres will switch allegiance after defeats or when better opportunities appear elsewhere. The women's tribes hold other valleys in the hills. The men's and women's tribes meet only in mating seasons and at festivals.
 
 The clans raid the Dalizi lowlands opportunistically, taking livestock, stored food, and occasionally people. Raids are most common in late autumn when the clans are building reserves for winter. Human captives are sometimes ransomed; more often they become food.
 
@@ -67,3 +67,5 @@ A valley in the southern hills where regular clan warfare has destroyed most veg
 <!-- author-notes -->
 - Position, from the map: the southwestern slopes of the Troyans, near the bend of the Chalaari. The page had the hills at the eastern end of the range.
 - Size, from the map: about sixty miles by twenty, replacing fifty square miles.
+- The ogres are hill ogres, seven to eight feet tall. The page called them Groyza, eight to ten feet tall and heavier than the Silzar, but race-ogre-groyza.md makes the Groyza lean swamp ogres.
+- Men and women live in separate tribes, as on race-ogre.md. The page had females traveling with the raiding clans.

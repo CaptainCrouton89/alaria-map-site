@@ -20,4 +20,7 @@ A forest in a sheltered valley. See Casa Eleo for details.
 
 ##### Dreske Gemalis
 
-A river or waterway in the southeastern Cloud Mountains. See Dreske Gemalis for details.
+A mountain range in the southeastern Cloud Mountains, with a river of the same name. See Dreske Gemalis for details.
+
+<!-- author-notes -->
+- Dreske Gemalis is a mountain range with a river of the same name. The page used to call it a river or waterway.

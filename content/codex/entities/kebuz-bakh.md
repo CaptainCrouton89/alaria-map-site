@@ -27,4 +27,4 @@ A council rules the city. By old law a councillor is anyone who can enter the co
 
 Last year a carrier's grandson, three-quarters giant and still growing, walked in and touched it. He is too big for the ledges and has never carried a load, but he was raised in a carrier house and says that he will speak for the carriers. The council has seated him, as the law requires. Some councillors want the lintel raised before his younger cousins grow up. Others have carrier grandchildren of their own and will not hear of it. The carriers are glad of the seat, but they still want a law that does not depend on a person's height.
 
-Visitors of human size are treated better here than anywhere else in [[3859|Malo Kon Greikh]]. There are inns with proper beds, run by carrier families, and people who will explain what a giant host expects.
+Visitors of human size are treated better here than anywhere else in [[3859|Malo Kon-Greikh]]. There are inns with proper beds, run by carrier families, and people who will explain what a giant host expects.

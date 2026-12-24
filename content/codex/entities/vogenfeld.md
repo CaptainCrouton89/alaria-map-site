@@ -39,9 +39,9 @@ The dwarves don't live on the surface. They live in the mountains, in vast tunne
 
 #### The Three Settlements
 
-**Atlangsow** — Western, largest (~5,000). Built into a mountain overlooking the main pass between Tarkhon and the Wildwood. The great gates have never fallen to enemy assault; the tunnels extend miles into the mountain, with forges, living quarters, and mushroom farms. The Council of Thanes meets here most often.
+**Atlangsow** — Central, largest (~5,000). Built into a mountain overlooking the main pass between Tarkhon and the Wildwood. The great gates have never fallen to enemy assault; the tunnels extend miles into the mountain, with forges, living quarters, and mushroom farms. The Council of Thanes meets here most often.
 
-**Kaisa** — Central (~4,000). Kaisa's tunnels extend furthest north, with secret passages emerging in the Wildwood itself, allowing scouts to observe orc movements without exposure. Kaisa produces Vogenfeld's best scouts and most aggressive warriors.
+**Kaisa** — Western (~4,000). Kaisa's tunnels extend furthest north, with secret passages emerging in the Wildwood itself, allowing scouts to observe orc movements without exposure. Kaisa produces Vogenfeld's best scouts and most aggressive warriors.
 
 **Glashof** — Eastern (~3,000). Controls the eastern approaches where the Vogenfeld range meets the Wurn Mountains. Glashof maintains uneasy contact with the Stone Men, neighboring mountain peoples who understand one another without being allies.
 
@@ -66,3 +66,4 @@ The patrols do more than count orc banners. Watch the six tribal states long eno
 <!-- author-notes -->
 - The tribute is paid late and short, never stopped (the relation note said unpaid). Tarkhon pays Vogenfeld, so the relation that made Vogenfeld a tributary of Tarkhon is gone.
 - The Wurn valleys let raiding parties through, never an army, matching `wurn-mountains`.
+- From west to east the holds are painted Kaisa, Atlangsow, Glashof. The page used to have the first two the other way round.

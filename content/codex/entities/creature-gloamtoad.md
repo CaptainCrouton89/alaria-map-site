@@ -2,12 +2,12 @@
 id: "creature-gloamtoad"
 name: "Gloamtoad"
 entityType: creature
-blurb: "A fog-touched ambush amphibian of Ogzwad that sits motionless as a hummock and swallows whatever the swamp's larger hunters overlook."
+blurb: "A fog-touched ambush amphibian of Ogzwad and the Plenjorn fens that sits motionless as a hummock and swallows whatever the swamp's larger hunters overlook."
 tags: ["creature", "swamp", "amphibian", "ambush", "lurker"]
 weight: minor
 atmosphere: nature
 relations:
-  - { rel: culture, kind: originatedIn, target: "3104", note: "endemic to Ogzwad Swamp, the fog-touched corner of Phirexes the queen does not direct" }
+  - { rel: culture, kind: originatedIn, target: "3104", note: "native to Ogzwad Swamp, the fog-touched corner of Phirexes the queen does not direct; also found in the Plenjorn fens" }
 role: lurker
 statblocks:
   - { id: gloamtoad-dnd5e-standard, system: dnd5e, label: "Standard", cr: 2 }
@@ -15,13 +15,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A gloamtoad is a broad, silt-crusted amphibian that hunts by passing for solid ground. It lives in Ogzwad Swamp, the southeastern corner of Phirexes, where the fog seldom clears. It settles in the shallows under a coat of swamp-moss and dried scum and stays there for hours without moving. In a marsh full of hummocks it looks like one more, and the fog makes it harder still to pick out. When a wading bird or a careless dog comes close enough, the toad pulls it off its feet with its tongue and into a wide trap-jaw.
+A gloamtoad is a broad, silt-crusted amphibian that hunts by passing for solid ground. It lives in two places: Ogzwad Swamp, the southeastern corner of Phirexes, where the fog seldom clears, and the fens of Plenjorn on another continent. It settles in the shallows under a coat of swamp-moss and dried scum and stays there for hours without moving. In a marsh full of hummocks it looks like one more, and fog makes it harder still to pick out. When a wading bird or a careless dog comes close enough, the toad pulls it off its feet with its tongue and into a wide trap-jaw.
 
 ### Feeding and predators
 
-Gloamtoads eat the small prey that the swamp's bigger animals pass over. Where they share a wetland with a greywither, a wading beast the size of a barn, they wait along the edge of its path. The greywither flushes out frogs, fish and fledglings by the score as it moves through the deep fen and eats almost none of them, so the toads swallow what it stirs up.
+Gloamtoads eat the small prey that the swamp's bigger animals pass over. In Plenjorn they share the fens with the greywither, a wading beast the size of a barn, and they wait along the edge of its path. The greywither flushes out frogs, fish and fledglings by the score as it moves through the deep fen and eats almost none of them, so the toads swallow what it stirs up.
 
-An adult gloamtoad is also large enough to be worth eating. Greywithers take them where the two ranges overlap in the broader wetlands. In Ogzwad itself, the domain of the dragon Pfustias, plenty of other hunters can crack one open with little effort. Fog and stillness are the toad's main protection, and most gloamtoads are eventually caught and eaten. The marsh is rich enough that they breed faster than they are killed.
+An adult gloamtoad is also large enough to be worth eating. Greywithers take them in Plenjorn. In Ogzwad, the domain of the dragon Pfustias, plenty of other hunters can crack one open with little effort. Fog and stillness are the toad's main protection, and most gloamtoads are eventually caught and eaten. The marsh is rich enough that they breed faster than they are killed.
 
 ### Hooks
 
@@ -32,9 +32,9 @@ An adult gloamtoad is also large enough to be worth eating. Greywithers take the
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS — the AMBUSH AMPHIBIAN of the batch (slot 4): a sit-and-wait fog-touched amphibian endemic to Ogzwad Swamp (id 3104 — verified, no fallback to Lethos needed), role lurker, CR 2, weight minor. Built on a giant-toad chassis (camouflage + tongue-pull + grapple + swallow) reflavored to a hummock-mimic with fog-invisibility. Minor weight → kept tight (one short ecology section + two hooks), NO death-residue section (forbidden register for a minor beast; honored).
+WHAT IT IS — the AMBUSH AMPHIBIAN of the batch (slot 4): a sit-and-wait fog-touched amphibian of Ogzwad Swamp (id 3104) and the fens of Plenjorn (993), role lurker, CR 2, weight minor. Built on a giant-toad chassis (camouflage + tongue-pull + grapple + swallow) reflavored to a hummock-mimic with fog-invisibility. Minor weight → kept tight (one short ecology section + two hooks), NO death-residue section (forbidden register for a minor beast; honored).
 
-FOOD-WEB LINKS NAMED (§8.5) — the brief's two ties: (1) "takes what the apex misses" — it swallows the small prey a greywither (slot 5) flushes and leaves while wading the fen; (2) "itself prey for slot 5" — the grey waders take adult gloamtoads where ranges overlap in the broader wetlands. Geographic honesty: Ogzwad (3104, within Phirexes 3087, within Emerald Coast 3014) is far from Plenjorn (993), so the link is framed as "where the two ranges overlap in the broader wetlands" rather than asserting the Plenjorn apex hunts in Ogzwad — the greywither and the gloamtoad are both wide-ranging wetland species with named strongholds. Also tied to the LOCAL apex of its own place: Pfustias (creature-pfustias) and her servants in Ogzwad are named as the predators that crack gloamtoads open, grounding it in the place it actually lives.
+FOOD-WEB LINKS NAMED (§8.5) — the brief's two ties: (1) "takes what the apex misses" — it swallows the small prey a greywither (slot 5) flushes and leaves while wading the fen; (2) "itself prey for slot 5" — the grey waders take adult gloamtoads in Plenjorn. Greywithers live only in Plenjorn, about 2,150 miles from Ogzwad on another continent, so both ties belong to the Plenjorn toads. The page used to give Ogzwad as the toad's only home; creature-hushfluke already had gloamtoads in Plenjorn. Also tied to the LOCAL apex of its own place: Pfustias (creature-pfustias) and her servants in Ogzwad are named as the predators that crack gloamtoads open, grounding it in the place it actually lives.
 
 CANON consumed from ogzwad-swamp.md: the southeastern corner of Phirexes where Queen Phendexelas's control is weakest; the dragon Pfustias's claimed domain and her tribute custom; "fog-touched but not directed" creatures, "mists respond to weather rather than royal moods" — the gloamtoad's Fog-Touched trait sits exactly on that established fact (weather-fog, not the queen's directed fog of Phirexes proper). Dengar refugees who shelter in Ogzwad (per the place file) supply hook 1. Nothing contradicted; no new claim about Pfustias beyond ogzwad-swamp.md.
 

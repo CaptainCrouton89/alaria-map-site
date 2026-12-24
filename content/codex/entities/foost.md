@@ -1,6 +1,7 @@
 ---
 id: "manual-mphegy1u-m5feo"
-name: "Foost"
+name: "Foosi"
+aliases: ["Foost"]
 entityType: water
 blurb: ""
 coordinates: [164, 378]

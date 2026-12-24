@@ -26,7 +26,7 @@ Time and weather have damaged some of the statues. Arms have broken off. Faces h
 
 Most of them regret it. The curse lingers strongest here, at the site of its origin. Spending too long among the statues—sleeping in their shadow, touching them, disturbing their belongings—accelerates the spine sickness dramatically. Treasure hunters who fill their packs with ancient coins often find their fingers hardening before they reach the coast.
 
-The people of Attla occasionally harvest from the hills, but carefully. They know which areas are safer, how long they can stay, which items carry more of the curse than others. They do not share this knowledge freely.
+The people of Attlu occasionally harvest from the hills, but carefully. They know which areas are safer, how long they can stay, which items carry more of the curse than others. They do not share this knowledge freely.
 
 **The Soldiers' Faces**: Most statues show confusion or terror. But roughly two hundred show something else: recognition, calm acceptance, faint smiles.
 
@@ -34,6 +34,9 @@ These were Haegstra's agents—cultists and spies planted within the Chimean arm
 
 She petrified them with everyone else.
 
-The Attla elders know this history. They can identify the smiling statues by unit position—the spies were concentrated in the command staff and supply trains, where they could do the most damage. Some treasure hunters specifically seek these statues, believing the agents carried hidden valuables or coded information. A few have found small caches. Most have found only stone and spine sickness.
+The Attlu elders know this history. They can identify the smiling statues by unit position—the spies were concentrated in the command staff and supply trains, where they could do the most damage. Some treasure hunters specifically seek these statues, believing the agents carried hidden valuables or coded information. A few have found small caches. Most have found only stone and spine sickness.
 
 The smiling faces are not a mystery. They're a reminder that Haegstra used people, then discarded them.
+
+<!-- author-notes -->
+- The village is Attlu, as painted. The page used to spell it Attla.

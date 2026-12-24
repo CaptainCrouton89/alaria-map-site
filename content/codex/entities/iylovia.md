@@ -10,7 +10,7 @@ tags: ["state", "nation", "region"]
 sources: ["all_sections_formatted/Clueanda.md#L1305"]
 relations:
   - { rel: spatial, kind: borders, target: "2817", note: "W" }
-  - { rel: spatial, kind: borders, target: "539", note: "N" }
+  - { rel: spatial, kind: borders, target: "539", note: "NW" }
   - { rel: spatial, kind: borders, target: "586", note: "E (offshore)" }
   - { rel: spatial, kind: within, target: "2620" }
   - { rel: culture, kind: inhabitedBy, target: "race-gyv" }
@@ -18,7 +18,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Region body coherent and strongly map-consistent: W=Silwyn war front, N=Eros, E=coast/Gray Isles, S=Howlwood/Graymist all confirmed by drawn borders. Lengthy 'rules for outsiders' section is padded but on-theme. References capital Theochori + Krania/Balastafika/Malesi (Theochori & Balastafika lack pins)."
+  notes: "Region body coherent and strongly map-consistent: W=Silwyn war front, N=Eros, E=coast/Gray Isles, S=Howlwood/Graymist all confirmed by drawn borders. Lengthy 'rules for outsiders' section is padded but on-theme. Major settlements: Theochori (the capital), Krania, Balastaiika, Malesi and Varvares."
 ---
 Iylovia is the forest homeland of the Gyv, a people who can plant a thought in someone's mind by talking to them. Outsiders call it the forests of lies, because almost every Gyv they meet there wants something and will not say what it is. The Gyv treat each other the same way.
 
@@ -30,7 +30,7 @@ Iylovia is also losing a war. The Silzar, the plains ogres of Silwyn, are pushin
 
 The war front is in the west, where Gwyrdyr Forest runs along the border with Silwyn. Silzar raiders and Gyv ambushers clash there every few days, and a traveler following the border passes another burned village every few miles.
 
-To the north is Eros, a forest haunted by the Nemo, the spirits of elves bound to the trees. The Gyv avoid it as thoroughly as the Silzar do. The Nemo cannot be manipulated, and that frightens the Gyv more than any physical threat. A few desperate Gyv talk in private about asking the Nemo to help against the Silzar. Most who hear the idea call it insane, but some of them are considering it anyway.
+To the northwest is Eros, a forest haunted by the Nemo, the spirits of elves bound to the trees. The Gyv avoid it as thoroughly as the Silzar do. The Nemo cannot be manipulated, and that frightens the Gyv more than any physical threat. A few desperate Gyv talk in private about asking the Nemo to help against the Silzar. Most who hear the idea call it insane, but some of them are considering it anyway.
 
 The east is open coast, with the Gray Isles lying offshore. Trade ships keep Iylovia supplied, and more and more Gyv are using them to leave.
 
@@ -38,7 +38,7 @@ In the south, the forests thin out past Howlwood and into the Graymist region be
 
 ### The rivers
 
-The River Sorrow flows through both Eros and the northwestern war zone, and its name comes from the number of people who have died in the settlements along its banks. The Gwyrdyr River is the main waterway of the west and becomes navigable at Malesi. Trade and troops both move along it when the Silzar are not raiding it.
+The River Sorrow flows through both Eros and the northwestern war zone, and its name comes from the number of people who have died in the settlements along its banks. The Gwyrdyr River is the main waterway of the west. It reaches the sea at Malesi, and boats come up it as far as Kumidaina. Trade and troops both move along it when the Silzar are not raiding it.
 
 The Skleidyon River cuts through the middle of Iylovia and passes the capital, Theochori. It is the safest trade route in the country, and most of what is left of Gyv civilization depends on it.
 
@@ -76,15 +76,19 @@ The capital stands where the Skleidyon River emerges from Spinefir Forest. The C
 
 #### Krania
 
-Krania is a fortress-city in the north and the anchor of the Gwyrdyr defense. It has held against the Silzar for decades behind thick walls, with a garrison that suspects everyone. The city runs on written communication and strict protocols. It is more militarized than anywhere else in Iylovia, and its people trust each other more than other Gyv do because they could not hold the walls otherwise.
+Krania is a fortress-city and port on the northern coast, at the mouth of the River Sorrow. It guards the northern end of the front, about 80 miles north of the middle of Gwyrdyr Forest. It has held against the Silzar for decades behind thick walls, with a garrison that suspects everyone. The city runs on written communication and strict protocols. It is more militarized than anywhere else in Iylovia, and its people trust each other more than other Gyv do because they could not hold the walls otherwise.
 
-#### Balastafika
+#### Balastaiika
 
-Balastafika is a central city on the edge of Astrella Forest. It is an administrative center and a market town, and it has become a refuge for Gyv fleeing the war in the west. The city is crowded and tense, and many of the newcomers have lost everything. Crime is high, and people trust each other even less than Gyv usually do.
+Balastaiika is a central city on the edge of Aestrella Forest. It is an administrative center and a market town, and it has become a refuge for Gyv fleeing the war in the west. The city is crowded and tense, and many of the newcomers have lost everything. Crime is high, and people trust each other even less than Gyv usually do.
 
 #### Malesi
 
-Malesi is the trading town where the Gwyrdyr River becomes navigable, so goods and travelers for the west pass through it. The Silzar have raided it several times. The Gyv rebuild it after each raid because it is too valuable to abandon, but it is too exposed to be made secure.
+Malesi is the port at the mouth of the Gwyrdyr River. Boats go upriver from here to Kumidaina, so goods and travelers for the west pass through it. The Silzar have raided it several times. The Gyv rebuild it after each raid because it is too valuable to abandon, but it is too exposed to be made secure.
+
+#### Varvares
+
+Varvares is the main town of the southeast, on the Savarin River beside Howlwood. Roads from the interior settlements meet here, and one follows the river north to the port of Potokaki.
 
 ### Traveling in Iylovia
 
@@ -100,6 +104,9 @@ The eastern trade routes are the easiest for outsiders. Merchants come and go, b
 
 <!-- author-notes -->
 - The River Sorrow runs through Eros as well as the war zone.
+- Krania is painted on the coast at the mouth of the River Sorrow. The page used to call it the anchor of the Gwyrdyr defense.
+- Malesi is painted at the mouth of the Gwyrdyr River. The page used to say the river becomes navigable there.
+- Balastaiika is the painted spelling. The page used to write it with an f.
 
 Possible answers: what howls in Howlwood, and what is the arrangement?
 

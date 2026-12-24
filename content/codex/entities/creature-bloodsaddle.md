@@ -60,7 +60,7 @@ DEDUP / WHAT IT IS NOT (the batch's two parasites must read as different beasts;
 - NOT my own B6 #1 (Rustquill): that is a TINY, RANGED brood/blight VECTOR that infests many small hosts and spreads a contagion (a host is just a nursery). Bloodsaddle is saddle-sized, an ambush blood-DRINKER, takes ONE huge host, spreads nothing, drinks for a season. Opposite scale, method, and lever — the brief's required "tiny ranged blight-spitter vs large ambush blood-drinker" split, recorded here.
 - NOT the wastes BORERS (W10-2 Blightauger, CR7 lurker parasite, by role): creature-blightauger.md describes an exposed body trailing down the flank, with only the boring-head and anchor-plates embedded; Bloodsaddle rides openly on the spine of a megafauna and sedates it. Different danger (CR12 vs 7) and method.
 
-FOOD-WEB CROSS-REFERENCE. Prime hosts are the wastes megafauna keystone (W10-2 Barrowtusk, CR8, named as "a barrow-tusked grazer") and rogue chimera bulls. A ridden, wasting apex is exactly what B6 #3 (Glarepace) packs trail and what B6 #1 (Rustquill) infests (the foundering-host hook is shared three ways). Scavengers (W10-2 Bonegorge by role) gather when the drained host finally drops.
+FOOD-WEB CROSS-REFERENCE. Prime hosts are the wastes megafauna keystone (W10-2 Barrowtusk, CR8, named as "a barrow-tusked grazer") and rogue chimera bulls. A ridden, wasting apex is exactly what B6 #1 (Rustquill) infests. Glarepaces do not trail it: they live only in the Sandreach, and Bloodsaddles live in Al G'hesh. Scavengers (W10-2 Bonegorge by role) gather when the drained host finally drops.
 
 EDGE (one, one direction): culture/originatedIn -> manual-mpkmfw20-zmzyd (the Wastes of Al G'hesh). Reverse NOT authored.
 

@@ -37,7 +37,7 @@ WHAT IT IS / CANON. Fills the EMPTY ooze niche (method §3) with a passive sessi
 DEDUP (required — there are oozes/sludges nearby):
 - creature-chokedamp: a gas-cloud HUNTER that rolls through its own choking cloud and spreads as rot when killed. The sourpeat is the opposite operation — sessile, no cloud, no pursuit, no spread-on-death. Stated by contrast in-prose (one clause), not a litany.
 - creature-glasswake (desert heat-leech that shimmers as false CLEAN water to lure): the sourpeat lures NOTHING and mimics nothing clean — it reads as a darker stagnant patch, which is exactly what it is. Contrast in-prose.
-- creature-hoargall (a vast cold leyline GEL that remembers/voices the drowned): the sourpeat has no memory, no voice, no leyline origin, no scale — a small dumb pit. No collision.
+- creature-hoargall (a huge cold gel, born of a water leyline, that remembers/voices the drowned): the sourpeat has no memory, no voice, no leyline origin, no scale — a small dumb pit. No collision.
 - creature-almsroot / creature-lullmire (Ogzwad/Phirexes LURES): FOOD-WEB corrected per review. Almsroot KEEPS its living victims and gives back nothing but more fen, so it leaves no scraps — it is NOT a sourpeat food source; the two merely share the same black water (overlap/avoidance, stated in-prose), not a feeding link. The sourpeat scavenges the bodies a lullmire LOSES to floods (lullmire drinks the ones it keeps), the small drowned, and the carrion the marsh delivers. Cross-link rewritten in-body accordingly.
 
 NO RESIDUE SECTION (correct for a minor-weight beast per §5): killed, it is a puddle of fouled acid water that the bog dilutes in a day — not worth a section, not stated as one.

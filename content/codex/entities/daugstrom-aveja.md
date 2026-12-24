@@ -1,6 +1,7 @@
 ---
 id: "manual-mpihfzz1-9c2iu"
-name: "Daugstrom Aveja"
+name: "Daugstrom Avedja"
+aliases: ["Daugstrom Aveja"]
 entityType: wilderness
 blurb: ""
 coordinates: [80, 420]

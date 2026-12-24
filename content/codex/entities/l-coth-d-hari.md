@@ -20,16 +20,15 @@ The northern peninsula of the Elder Wilds, a multi-lobed landmass of dense jungl
 
 #### Geography
 
-L'Coth D'hari comprises several forested peninsulas separated by:
-- **Breathless Bay**: The western inlet, fog-shrouded and still
+L'Coth D'hari comprises several forested peninsulas divided by long inlets. The main inlets are:
+- **Breathless Bay**: The western inlet, fog-shrouded and still. It separates L'Coth D'hari from the Apelands to the south, and the two join by land east of the bay
 - **Paradise Inlet**: The central waterway dividing the main lobes
-- **Farthing Inlet**: The inlet between the Apelands and Bloodwood, farther south
 
 The entire territory is densely forested with minimal clearings. Outsiders find navigation nearly impossible without guides.
 
 #### The Gamori Republic
 
-L'Coth D'hari functions as a loose republic. Multiple Gamori communities exist throughout the peninsula, each with elected leadership. These leaders gather at Eriyen to make decisions affecting the whole territory.
+L'Coth D'hari functions as a loose republic. Multiple Gamori communities, or tribes, exist throughout the peninsula. The Gamori are matriarchal, and each tribe elects women to lead it. These leaders gather at Eriyen to make decisions affecting the whole territory.
 
 The Gamori are elves who have developed a culture centered on:
 - **Death and rebirth cycles** — They view death as transformation rather than an ending
@@ -55,3 +54,7 @@ The grove called Thorne is no fortress. It is a place where the forest itself ha
 The Gamori give it wide berth. They have an understanding with the druid, the terms of which they do not discuss.
 
 ---
+
+<!-- author-notes -->
+- Breathless Bay is the water between L'Coth D'hari and the Apelands on the map. Farthing Inlet is on the far side of the Apelands, so it is no longer listed here.
+- The Gamori communities elect women as leaders, which joins the republic here to the matriarchy on race-elf-gamori.

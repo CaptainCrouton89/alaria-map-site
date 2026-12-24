@@ -11,7 +11,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Nyka Vyntheryx is a death-keeper of the Gozi, the gnomes of canyon-country Zintacas, and a member of the Canyon Covenant. Her charge is the sending, the spoken knowledge of how to return a bound demon to Malstaris, the plane where shadows belong. She learned it line by line, as her lineage always has, though a keeper almost never has to use it. Now a Kazüli dig is a few days from breaking through to an Ederhi binding-circle with a demon chained inside. Nyka has flown down from the high canyons to the Dzobi frontier, on the border with Kazül, to stop the dig or perform the sending herself.
+Nyka Vyntheryx is a death-keeper of the Gozi, the gnomes of canyon-country Zintacas, and a member of the Canyon Covenant. Her charge is the sending, the spoken knowledge of how to return a bound demon to Malstaris, the plane where shadows belong. She learned it line by line, as her lineage always has, though a keeper almost never has to use it. Now a Kazüli dig is a few days from breaking through to an Ederhi binding-circle with a demon chained inside. Nyka has flown down from the high canyons to the Djobi frontier, on the border with Kazül, to stop the dig or perform the sending herself.
 
 The strokes carved into a binding-circle do two jobs. Some form the anchor, which holds the demon in the living world, and the rest form the yoke, which forces it to work. Cutting the anchor sends the demon home. Cutting the yoke alone sets it loose on the sand. Nyka has memorized which strokes are which, and she knows better than anyone alive what happens if a careless digger cuts the wrong ones.
 

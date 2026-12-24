@@ -1,6 +1,7 @@
 ---
 id: "2897"
-name: "Giants Cradle"
+name: "Giant's Cradle"
+aliases: ["Giants Cradle"]
 entityType: wilderness
 blurb: "A bowl-shaped valley nestled between the Koilos and Myjornis mountain ranges, containing two sacred lakes central to giant spiritual tradition."
 coordinates: [251, 282]
@@ -14,13 +15,13 @@ A bowl-shaped valley set between the Koilos and Myjornis mountain ranges, contai
 
 #### Geography
 
-Giants Cradle is a natural amphitheater carved by ancient glaciers, approximately fifteen miles across at its widest point. The valley floor sits several thousand feet below the surrounding peaks, creating a sheltered microclimate significantly warmer than the surrounding mountains.
+Giant's Cradle is a natural amphitheater carved by ancient glaciers, approximately forty miles across at its widest point. The valley floor sits several thousand feet below the surrounding peaks, creating a sheltered microclimate significantly warmer than the surrounding mountains.
 
 Two lakes dominate the valley:
 
-**Zetl Heski Voth** ("Lake of First Breath") occupies the valley's eastern basin. Fed by geothermal springs, its waters remain warm year-round, steaming in the cold mountain air. Giant legends claim this is where the first giant emerged from the earth, pulled from the hot stone by the world's own labor pains.
+**Zetl Heski Voth** ("Lake of First Breath") occupies the valley's western basin. Fed by geothermal springs, its waters remain warm year-round, steaming in the cold mountain air. Giant legends claim this is where the first giant emerged from the earth, pulled from the hot stone by the world's own labor pains.
 
-**Zetl Hesk Rou** ("Lake of Last Breath") fills the western basin. Cold, still, and impossibly deep; no one has ever found its bottom. Its surface rarely ripples, even in strong winds. Giants come here to die, walking into the water and never emerging. The lake accepts them without a sound.
+**Zetl Heski Rou** ("Lake of Last Breath") fills the eastern basin. Cold, still, and impossibly deep; no one has ever found its bottom. Its surface rarely ripples, even in strong winds. Giants come here to die, walking into the water and never emerging. The lake accepts them without a sound.
 
 Between the two lakes, a ridge of ancient stone rises from the valley floor, carved with petroglyphs so old that even the giants have forgotten their meaning. This is the Spine of Sleeping Giants, and the guardian community makes its home along its length.
 
@@ -38,7 +39,7 @@ Giants from across Alaria make the journey to the Cradle at two points in their 
 
 **Birth**: Pregnant giants who can make the journey travel to Zetl Heski Voth to deliver their children. It is believed that giants born in the warm waters carry a blessing: longer life, greater wisdom, a connection to the ancestral spirits. Not all can make the journey, and giants born elsewhere are not considered lesser, but those born in the Cradle are marked as special.
 
-**Death**: When a giant feels their end approaching, tradition demands they walk to Zetl Hesk Rou. The journey itself is considered part of the dying: the final act of will, the last demonstration of giant strength. Those who make it enter the cold water and are never seen again. The guardians believe they return to the stone from which the first giant emerged, completing the cycle.
+**Death**: When a giant feels their end approaching, tradition demands they walk to Zetl Heski Rou. The journey itself is considered part of the dying: the final act of will, the last demonstration of giant strength. Those who make it enter the cold water and are never seen again. The guardians believe they return to the stone from which the first giant emerged, completing the cycle.
 
 Giants who die elsewhere, in battle, by accident, far from the Cradle, are mourned differently. Their spirits are considered "wandering," unable to complete the cycle. Some giants believe these spirits become the winds that howl through mountain passes. Others believe they simply cease to be.
 
@@ -56,10 +57,16 @@ This is not a bluff. The guardians have done it before, generations ago, when an
 
 - **The Dying Giant**: A giant hires the party to escort them to the Cradle. They are dying and wish to complete the pilgrimage, but enemies, or family who don't want them to go, stand in the way.
 
-- **Something Wrong in the Deep**: Giants who enter Zetl Hesk Rou have started coming back out. Changed. Wrong. They don't speak, don't respond to their names, and their eyes are empty. The guardians need help discovering what has corrupted the Lake of Last Breath without themselves entering its waters.
+- **Something Wrong in the Deep**: Giants who enter Zetl Heski Rou have started coming back out. Changed. Wrong. They don't speak, don't respond to their names, and their eyes are empty. The guardians need help discovering what has corrupted the Lake of Last Breath without themselves entering its waters.
 
 - **Preventing a War**: The Thunder Plains warband is coming. The guardians refuse to fight. Someone needs to stop the conflict without bloodshed, because if giant blood is spilled in the Cradle, the consequences will be felt across Alaria.
 
 - **The First Giant's Bones**: A scholar believes the petroglyphs on the Spine of Sleeping Giants are a map—directions to the actual remains of the first giant, buried somewhere in the valley. The remains would be priceless to collectors, mages, or giant traditionalists. The guardians will not permit excavation. The scholar doesn't intend to ask permission.
 
 - **A Birth in Danger**: A pregnant giant has made the pilgrimage to the Cradle, but complications have arisen. Giant midwifery is beyond the party's expertise, but the guardian giants need supplies, protection from something hunting the valley, or help reaching a healer who can assist.
+
+<!-- author-notes -->
+- The map spells the name Giant's Cradle. The old spelling is an alias.
+- Zetl Heski Voth is the western lake and Zetl Heski Rou the eastern one, as painted. The page used to have them the other way round.
+- The two painted lakes together span about 38 miles, so the valley is about forty miles across. The page used to say fifteen.
+- The eastern lake is Zetl Heski Rou, as painted. The page used to have Zetl Hesk Rou.

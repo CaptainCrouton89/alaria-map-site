@@ -38,10 +38,12 @@ Symonair is rumored to keep a hoard in the caverns, built up over millennia. Rea
 
 - The party must recover something from the lake bottom and survive Symonair's attention while they do it.
 - Someone wants to know the truth about the dragon and the Hag Queen, and sends the party to discover it.
-- An urgent mission has to cross the lake, and the party must negotiate passage with Symonair.
+- An urgent mission has to cross the lake. Symonair does not bargain, so the party must find a way across without his noticing.
 - The lake's water level has been rising, and the party is asked to investigate why.
 
 <!-- author-notes -->
 Geography corrected to the painted map: Cykravikus Lake lies northeast (the text said north); one short channel joins the lakes (the text said a series of channels); the shores are open grassland (the text said forested), with the nearest woods some miles off; the outlet is the painted Symonair River, running west from the lake to an inlet of Phyndarr Sound. The map also paints a "Symonair" site marker on the western shore, where the river leaves the lake.
+
+Symonair does not negotiate, as `creature-symonair` says. One hook used to have the party negotiate passage with him.
 
 Still undecided: what lies between Symonair and the Hag Queen, and why the water level is rising.

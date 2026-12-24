@@ -38,19 +38,19 @@ The Troikan Strait carries almost no trade. Ios, on Petrona Septia Island, is on
 
 ### The three elven kingdoms
 
-The settled elven kingdoms begin south of the Vokas Pendi mountains. Lenora, Illron, and Deo Esari have been bound together by the Three Kingdoms Treaty since they signed it at Laeroth Esori about 4,000 years ago.
+The settled elven kingdoms begin south of the Vokas Pendl mountains. Lenora, Illron, and Deo Esari have been bound together by the Three Kingdoms Treaty since they signed it at Laeroth Esori about 4,000 years ago.
 
 #### Lenora
 
 Lenora occupies the fertile lowlands and coastal forests, and its farms feed the whole confederation. It has the largest population of the three kingdoms, about 400,000, and is governed by the Landsmeet, a council of landholders.
 
-Three rivers water it. The Kilgre Kevi, in the north, rises in the Vokas Pendi and runs to the coast through Elorshin Grera, a coastal forest with river towns and a working timber trade. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital, Jien Asari. The Kilgre Thovrys, in the south, runs to the port of Imyena Edhil.
+Three rivers water it. The Kilgre Kevi, in the north, rises in the Vokas Pendl and runs to the coast through Elorshin Grera, a coastal forest with river towns and a working timber trade. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital, Jien Asari. The Kilgre Thovrys, in the south, runs to the port of Imyena Edhil.
 
 Elves who let a dead person's true name be forgotten are exiled to Imyena Edhil, the City of the Grieving, in southern Lenora. Its walls keep them in. Visitors arrive by river or sea, since no road reaches the city.
 
 #### Illron
 
-Illron is the southernmost kingdom and the most traditional. Its borders are wide, but most of the land inside them is Iyaklomori Grera, a vast forest that belongs to the fae under an ancient treaty. The treaty forbids the Illronese to settle there. The fae allow the Ythari elves to live among the trees, each bound to a single tree from birth. The Illronese live around its edges, which leaves them the least usable land of the three kingdoms and the smallest population. A road joins the coastal settlements of A'valenor, Olymethemar, and Hassera. The capital, Ishla'Anore, and the town of E'lethelas stand on the forest's eastern margin.
+Illron is the southernmost kingdom and the most traditional. Its borders are wide, but most of the land inside them is Iyaklomori Grera, a vast forest that belongs to the fae under an ancient treaty. The treaty forbids the Illronese to settle there. The fae allow the Ythari elves to live among the trees, each bound to a single tree from birth. The Illronese live around its edges, which leaves them the least usable land of the three kingdoms and the smallest population. A road joins the coastal settlements of A'valenor, Olymethemar, and Hassera. The capital, Ishl Anore, and the town of E'lethelas stand on the forest's eastern margin.
 
 Three rivers cross the forest: the Kilgre Venora in the north, the Ver Ta'Eres in the center, and the Ver Suterela in the south. The road along the Kilgre Venora is one of only two routes the fae allow elves to use.
 
@@ -80,11 +80,11 @@ Rakite is the plains country northwest of the Kelder Mountains. The Rakiten who 
 
 #### The rivers
 
-The Ver Kanis flows east from the Vokas Enrisikna mountains to the Bejeweled Sea. Farther south, the Ver Pes rises where the Vokas Enrisikna meet the Vokas Pendi and feeds Kro Shiik. The Ver Neles drains the lake toward the eastern coast. These rivers are the closest thing Rakite has to roads. By Rakiten custom anyone may drink from a river or cross it, but fouling one is the gravest crime a Rakiten can commit. Colonists from Roule, who have built villages in the east, break that law every day with their dams and the runoff from their farms.
+The Ver Kanis flows east from the Vokas Enrisikna mountains to the Bejeweled Sea. Farther south, the Ver Pes rises on the northern slopes of the Vokas Pendl and feeds Kro Shiik. The Ver Neles drains the lake toward the eastern coast. These rivers are the closest thing Rakite has to roads. By Rakiten custom anyone may drink from a river or cross it, but fouling one is the gravest crime a Rakiten can commit. Colonists from Roule, who have built villages in the east, break that law every day with their dams and the runoff from their farms.
 
 #### Kro Shiik
 
-Kro Shiik is a long, shallow lake in the center of Rakite. Its name means "gathering water" in Rakiten. Every Rakiten tribe meets here each autumn for a five-day convocation where they arrange marriages, negotiate, and settle disputes by consensus.
+Kro Shiik is a small, shallow lake in the center of Rakite. Its name means "gathering water" in Rakiten. Every Rakiten tribe meets here each autumn for a five-day convocation where they arrange marriages, negotiate, and settle disputes by consensus.
 
 The marshy southeastern bank is called the Bone Shore. Buffalo have died there in winter crossings for generations, and the Rakiten hold the place sacred because they believe the animals' spirits stay.
 
@@ -93,7 +93,7 @@ At each convocation the tribes can see smoke from the Roule villages on the east
 <!-- author-notes -->
 Changes made in the prose pass:
 
-- "Seacliff" is now "Seacleft," the name on the region's own page (seacleft-coast.md). "Vokas Pendl" is now "Vokas Pendi," per vokas-pendi.md.
+- "Seacliff" is now "Seacleft," the name on the region's own page (seacleft-coast.md).
 - The page said titan bone "never leaves the confederation except through defectors." That contradicts the supply of about 95% of the world's titan bone. Per deo-esari.md and kelder-mountains.md, the priesthood releases bone by its own measure and hunts defectors.
 - The page said no one knows whether the southern contamination has faded. The cause and its permanence now follow deo-esari.md, kelder-mountains.md and event-titan-contamination.md.
 - The page put contaminated zones in the Mathavia Mountains. They are in the southern Kelder foothills, per deo-esari.md and the four district pages.
@@ -101,7 +101,10 @@ Changes made in the prose pass:
 - The Drakwald is in the southwestern corner of Rakite, per drakwald-forest.md and rakite.md. The page had said "western."
 - Lenora's demand to renegotiate and the secession draft are summarized from lenora.md.
 - The makers of the Sunset Mountains ruins are identified in the author notes of drakwald-forest.md and jeh-bli.md.
-- Jeh Bli is hundreds of miles from the elven kingdoms, not from all its neighbors: map dist from 3547 to 3596 and 4442 gives 88.9 and 138.2 miles. The river courses follow ver-kanis.md, ver-pes.md and ver-neles.md; the Ver Neles begins at the lake. The largest group at the convocation follows faction-kro-shiik-convocation.md.
+- Jeh Bli is hundreds of miles from the elven kingdoms, not from all its neighbors: map dist from 3547 to 3596 and 4442 gives 88.9 and 138.2 miles. The course of the Ver Kanis follows ver-kanis.md, and the Ver Neles begins at the lake. The largest group at the convocation follows faction-kro-shiik-convocation.md.
 - Length and wilderness follow the painted map: about 1,000 miles from the Troikan Strait to the Peleletra Hills, with about 220 miles of empty country north of the Ver Kanis. The text had 600 miles and two-thirds.
 - The confederation decides by majority: one vote for each kingdom, and two of the three carry a question.
 - The coastal forest in Lenora is Elorshin Grera, as on the map and its own page. It was "Elorshianod" here.
+- The Ver Pes rises on the northern side of the central Vokas Pendl, as painted. The page used to put its source where the two ranges meet, about 80 miles farther west.
+- Kro Shiik is painted about four and a half miles by three and a half. The page used to call it long.
+- Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.

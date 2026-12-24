@@ -9,7 +9,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Shroud Isles sit at the eastern edge of the Northern Isles, the last scatter of rock before the Ocean of Azeros opens into deep water and then nothing. A bank of fog stands over them and does not move. The rest of the archipelago gets its hard clear days, the cold sunlight that throws blue shadows off the ice; the Shroud Isles get none of them. The mist is there at dawn, there at dusk, and there in the dead of a windless night, which is the first thing that tells a sailor it is not weather. It is held in place. The one holding it is [[person-gelnor]], and the islands are named for the work he does.
+The Shroud Isles sit at the eastern edge of the Northern Isles, the last scatter of rock before the Ocean of Azuros opens into deep water and then nothing. A bank of fog stands over them and does not move. The rest of the archipelago gets its hard clear days, the cold sunlight that throws blue shadows off the ice; the Shroud Isles get none of them. The mist is there at dawn, there at dusk, and there in the dead of a windless night, which is the first thing that tells a sailor it is not weather. It is held in place. The one holding it is [[person-gelnor]], and the islands are named for the work he does.
 
 A ship that enters the shroud loses the rest of its convoy inside a cable's length. The channels between the islands run crooked, rock sits where a chart promises open water, and sound carries wrong, so a crew rowing toward what they take for surf is often rowing toward stone. The only reliable pilots through are the islands' own crabs.
 
@@ -21,3 +21,5 @@ Giant hermit crabs work the shorelines, beasts the size of a coracle that drag t
 Unpinned by decision: northern-isles.md fixes no position for the old "Foggy Isles," and the islands were never a map pin. The `within: "1346"` edge keeps this out of the orphan sweep. If a coordinate is wanted later, place it in open archipelago water east of Pherezi Imnuttut (east of ~[508,55]) without colliding with an existing pin.
 
 Mystery answer (stripped from public output): the fog is unnatural, maintained by Gelnor's fog-and-water attunement. He once used that same gift to disguise his slaughter of rebelling Tuktuk kin as ordinary attrition; the eternal fog is penance, the one who hid murder now hiding himself. Full account in person-gelnor.md.
+
+The ocean was spelled Azeros. The map prints Ocean of Azuros.

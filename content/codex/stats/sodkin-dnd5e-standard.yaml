@@ -2,12 +2,12 @@ id: sodkin-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Sodkin"
-subtitle: "Small beast, unaligned"
+subtitle: "Tiny beast, unaligned"
 defense:
   ac: 13
   acSource: "natural armor"
-  hp: 14
-  hitDice: "3d6 + 3"
+  hp: 10
+  hitDice: "3d4 + 3"
   speed: { walk: 30, burrow: 15 }
 abilities: { str: 8, dex: 14, con: 12, int: 3, wis: 12, cha: 6 }
 skills: { perception: 3, stealth: 4 }

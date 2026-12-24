@@ -21,7 +21,7 @@ Its ecology is simple enough to mislead. The ingot is not cargo, and cargo is no
 
 People do pull it off rails. Two hands and a winch can break its harness, but only if the harness is still attached; once you force the ingot loose, the Boltingot enters a panic loop and does not stop until another weight binds it. Teams that understand this still pay a guide to count the rounds before the loop starts.
 
-It is not a beast and not a scavenger. It does not hunt except for that one load, and it only defends the ingot as if the world were still issuing dispatches. Milemarshal guards work the same salvage routes in a wider band, but those are route-logic, while this one is ingot-logic.
+It is not a beast and not a scavenger. It does not hunt except for that one load, and it only defends the ingot as if the world were still issuing dispatches.
 
 Its one loop also sets the local chain. Cogmites, sappers, and the smaller riggers who work the dead forges all wait for Boltingots to stall before entering a shelf; the ingot is a magnet, and a stalled Boltingot gives them the only window of quiet in a place full of old orders.
 
@@ -51,3 +51,5 @@ DEDUP / WHAT IT IS NOT: Compared to Milemarshal, this concept is fixed-load sold
 EDGE (one direction, one edge): cosmology/inhabits -> plane-celestial-forges. No createdBy or daemon link used.
 
 STAT-CHECK STATUS: `boltingot-dnd5e-standard` computed for CR2 with manual mod/saves/HP. No caster text included, so no spell DC/attack checks needed.
+
+CHANGED FACT. Milemarshals walk an abandoned trade road on the ground and have nothing to do with the forges, as `creature-milemarshal` says. The body used to put them on the Boltingot's salvage routes.

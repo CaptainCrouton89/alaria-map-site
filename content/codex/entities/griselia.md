@@ -43,11 +43,11 @@ Aster is the westernmost of the three eastern city-states. It has a more militan
 
 #### Bu
 
-Bu is the smallest city-state, in a narrow valley near the northern rim. It trades more with Anarak than with Erasnus. Its goblins are quieter than other Griselians, which makes the rest of the confederation suspicious of them.
+Bu is the smallest city-state, in a narrow valley in the middle of the range, east of Grisel. It trades more with Anarak than with Erasnus. Its goblins are quieter than other Griselians, which makes the rest of the confederation suspicious of them.
 
 #### Grisel
 
-Grisel is the largest city-state and occupies the deepest valley in the bowl. Its brood-father claims ceremonial precedence over the others. The other seven city-states politely ignore the claim.
+Grisel is the largest city-state and occupies the deepest valley in the bowl. Its brood-father holds the title First Among Goblins of the Crags, which the other seven city-states have neither acknowledged nor rejected. They show his household deference, because Grisel pays for the shared roads and mediates disputes, but they do not take orders from it.
 
 #### Gor
 
@@ -64,4 +64,5 @@ Shinishini, at the western end of the range, is known for its performers. Its th
 <!-- author-notes -->
 - Map corrections: the painted range is a shallow curve open to the north, so the text no longer says it walls in an interior on all sides. Bu is no longer contrasted with "southern cousins," because the map puts it level with Grisel and south of the other six. "Browthiel Hills" is now "Browtheil Hills," matching the map label and that place's own page.
 - Pholiki and Shinishini were missing from the list of eight. Their entries here come from their own pages, and Shinishini's position comes from the map.
-- Unsettled: this page and Bu's put Bu near the northern rim. The map draws it in the middle of the range's width, about level with Grisel.
+- The page used to put Bu near the northern rim. The map draws it in the middle of the range's width, about level with Grisel.
+- The other city-states used to ignore the claim of Grisel's brood-father. Their deference now matches `grisel`.

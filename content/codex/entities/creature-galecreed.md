@@ -19,7 +19,7 @@ A Galecreed is a wind creature formed from the prayers said along a desert carav
 
 ### The stored prayers
 
-A Galecreed carries about a caravan-season's worth of prayers and uses them as ammunition. It packs some of them into a bolt and flings it across as much as half a mile of open dune. The bolt is fast and accurate even at that range, and it hits as hard as a thrown beam. When travelers bunch together, the creature can spend a larger share of its store in one burst that knocks the whole group flat.
+A Galecreed carries about a caravan-season's worth of prayers and uses them as ammunition. It packs some of them into a bolt and flings it as far as 160 yards across open dune. The bolt is fast and hits as hard as a thrown beam, but it is less accurate beyond about 40 yards. When travelers bunch together, the creature can spend a larger share of its store in one burst that knocks the whole group flat.
 
 Fresh devotion refills the store as fast as the Galecreed empties it. Any prayer said or spell cast close to the creature adds to its supply, so a caravan that starts praying when the attack begins is giving it more to throw.
 
@@ -53,3 +53,4 @@ EDGE (one, one direction; reverse computes): culture/worships → daemon-zarn-ik
 NAME: "Galecreed" = gale (the dune-wind it rides) + -creed (a creed = a fixed prayer-formula, exactly what it hoards and fires). Head -creed: exclusive Batch-D pool, used once, grep-verified 0 prior creature-name uses, 0 in corpus-names.txt. Slug fresh.
 
 VOICE: definitional opening ("what a dune-route's prayers become when too many gather"); no boldface; straight quotes; burstiness; no rule-of-three; no "not X but Y"; standard-weight (two sections + hooks); structure leads on origin/ammunition, distinct from siblings. Statblock galecreed-dnd5e-standard lints --strict clean (PB+3; Hurled Petition +7 = 3+dex4, 2d10+4; Creed-Burst DC 15 = 8+3+dex4, 6d8; Devotion-Fed self-heal; dex save +7, con +6; perception +5 = wis2+3, acrobatics +7; passive 15 = 10+5; hp 82 vs 11d8+33, flat 33 = con3×11).
+- The bolt carries 160 yards and is most accurate within 40, matching the range of 120/480 ft. in the statblock. The page used to say half a mile, with no loss of accuracy.

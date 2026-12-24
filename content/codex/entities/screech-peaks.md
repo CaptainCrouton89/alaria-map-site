@@ -2,7 +2,7 @@
 id: "3440"
 name: "Screech Peaks"
 entityType: wilderness
-blurb: "A jagged mountain range running roughly northeast to southwest across Petrona Septia Island, dividing the landmass into distinct regions."
+blurb: "A jagged mountain range running roughly northwest to southeast across Petrona Septia Island, dividing the landmass into distinct regions."
 coordinates: [39, 347]
 zoomLevel: 4
 tags: ["mountains", "geography"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L779"]
 relations:
   - { rel: spatial, kind: within, target: "3346" }
 ---
-A jagged mountain range running roughly northeast to southwest across Petrona Septia Island, dividing the landmass into distinct regions. Ios occupies the southwestern slopes, Rilyn sits in the Puma Wood on the northeastern side, and Moigos spreads across the lowlands to the north. The peaks are not especially tall, none reaching above the treeline for more than a few hundred feet, but they're steep, broken, and difficult to traverse.
+A jagged mountain range running roughly northwest to southeast across Petrona Septia Island, dividing the landmass into distinct regions. Ios occupies the southwestern slopes, Rilyn sits in Pumawood on the northeastern side, and Moigos spreads across the lowlands to the north. The peaks are not especially tall, none reaching above the treeline for more than a few hundred feet, but they're steep, broken, and difficult to traverse.
 
 The name comes from the creatures that inhabit the upper reaches: flying predators whose hunting calls echo across the peaks at night. The sound is distinctive, a rising shriek that carries for miles, and gives the mountains their grim reputation.
 
@@ -24,7 +24,7 @@ The creatures are most active in the upper elevations, above where the forest th
 
 #### Geography
 
-The Screech Peaks formed from volcanic activity in the distant past, though no active volcanism remains. The rock is dark basalt in most places, with occasional veins of lighter stone and mineral deposits that have attracted prospectors over the centuries. The mountains trap moisture from the eastern winds, creating wetter conditions on the Rilyn side (where Puma Wood grows) and drier terrain on the Ios side.
+The Screech Peaks formed from volcanic activity in the distant past, though no active volcanism remains. The rock is dark basalt in most places, with occasional veins of lighter stone and mineral deposits that have attracted prospectors over the centuries. The mountains trap moisture from the eastern winds, creating wetter conditions on the Rilyn side (where Pumawood grows) and drier terrain on the Ios side.
 
 The range contains three significant passes:
 
@@ -42,10 +42,14 @@ The quarries at Petras are located in the foothills, extracting stone from the m
 
 #### The Peaks and Rilyn
 
-The northeastern slopes of the Screech Peaks are gentler, descending into the Puma Wood where Rilyn is located. The Splinkreen have little reason to venture into the high peaks, since their culture is oriented toward forests rather than mountains, but they maintain the trails through their territory and occasionally guide travelers to the Eastern Traverse.
+The northeastern slopes of the Screech Peaks are gentler, descending into Pumawood, where Rilyn is located. The Splinkreen have little reason to venture into the high peaks, since their culture is oriented toward forests rather than mountains, but they maintain the trails through their territory and occasionally guide travelers to the Eastern Traverse.
 
 #### Dangers
 
 Beyond the screechers, the Screech Peaks present standard mountain hazards: unstable slopes, sudden weather changes, difficult terrain, and the simple danger of getting lost in unfamiliar country. The passes are safe enough for experienced travelers in good weather. The higher elevations are dangerous for anyone.
 
 Rumors persist of other things in the peaks: ruins from before any current settlement, cave systems that descend into darkness, creatures stranger than the screechers. Whether these stories are true or simply the embellishments that accumulate around any wild place, the Screech Peaks remain largely unexplored above the treeline.
+
+<!-- author-notes -->
+- The range used to run northeast to southwest. The painted map runs it northwest to southeast.
+- Pumawood is the painted spelling. The page used to have Puma Wood.

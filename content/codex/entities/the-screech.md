@@ -46,7 +46,7 @@ The Screech hosts several species adapted to its acoustic environment:
 
 **Screech owls** (locally called "wind-readers") have evolved to hunt despite the constant background noise. They can filter the mountain's sounds and detect prey movement through vibration rather than hearing. Their own calls are pitched to cut through the ambient screech, a distinctive two-tone cry that carries for miles.
 
-**Wind-singers** are small, bat-like creatures that seem to enjoy the mountain's acoustics. They gather at particularly resonant formations and add their voices to the wind-sounds, creating complex harmonic patterns. Whether this serves a purpose or is simply play remains debated.
+**Chimebats** are small, bat-like creatures that seem to enjoy the mountain's acoustics. They gather at particularly resonant formations and add their voices to the wind-sounds, creating complex harmonic patterns. Whether this serves a purpose or is simply play remains debated.
 
 **Rock drakes** nest in the higher spires, large winged reptiles rather than true dragons, hunting by dropping on prey from above. The wind noise masks their approach. Travelers learn to watch the sky.
 
@@ -60,6 +60,6 @@ The eastern coastal strip supports a few fishing villages, most notably Cogwheel
 
 **The Speaking Stone**: A natural formation in the central Screech has begun producing sounds that multiple listeners agree are recognizable words, fragments of an unknown language, repeating in patterns that suggest meaning. Scholars want to study it. The Shriek Gap operators want it destroyed before it attracts worse attention.
 
-**The Wind-Singer Colony**: A particularly large gathering of wind-singers has formed at a formation near Whisper Pass, and their combined song is interfering with the acoustic navigation methods locals rely on. Someone needs to disperse them without killing them all; wind-singers are considered good luck, and harming them invites bad fortune.
+**The Chimebat Colony**: A particularly large gathering of chimebats has formed at a formation near Whisper Pass, and their combined song is interfering with the acoustic navigation methods locals rely on. Someone needs to disperse them without killing them all; chimebats are considered good luck, and harming them invites bad fortune.
 
 **The Silent Gap**: Shriek Gap has gone quiet. Not reduced, but completely silent, despite wind conditions that should produce constant sound. The operators at the station have stopped responding to signals. No one knows what could silence a mountain.

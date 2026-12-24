@@ -30,7 +30,7 @@ The growing crystals also made the caves, by displacing the stone around them. T
 
 ### What the crystals do
 
-The crystals light the caverns a shifting blue-white. Small ones glow steadily. Larger and older ones are brighter, and the largest flare and dim in a slow rhythm that follows the pulses of the leyline.
+The crystals light the caverns a shifting blue-white. Small ones glow steadily. Larger and older ones are brighter, and the largest flare and dim in a slow rhythm that follows the pulses of the leyline. Some grottoes branching off the caverns are dry and have none of these glowing crystals, and in a few of them the light leyline Kunus leaks up through ordinary crystal.
 
 When a crystal shatters, it releases its stored force in the direction that force was moving when the crystal absorbed it. This property is called "frozen intent." A crystal that grew in an underwater current may fire a horizontal blast. One that grew during an earthquake may discharge straight down into the stone. The oldest and largest have absorbed so many forces over the centuries that they fire in several directions at once, and nobody can predict which.
 
@@ -81,6 +81,7 @@ The Cendoriln keep no envoys on land. Wandering Kendor called the Pelaendor carr
 <!-- author-notes -->
 Wave-4 addition (crystal writer): named the Cendoriln (race-kendor-cendoriln) as the deep-cave Kendor running the sabotage, and the Pelaendor (race-kendor-pelaendor) as the wanderer-liaisons who carry warnings to surface courts. This subrace assignment is a provisional authorial pick for Silas's review/veto — the original body said only "the Kendor." Grounding: Cendoriln are deep-trench/cave specialists (master secret-keepers, willing to use fear and indirect violence; their existence among the Riptear is known only through "rare Pelaendor encounters" per race-kendor-cendoriln.md), so they fit cave-cavern habitation and covert sabotage; Pelaendor are the nomadic contact-bearers. The inhabitedBy edge to race-kendor-cendoriln lives in this file's frontmatter. The leyline cross-link edges (channels → 3030) are authored on magic-force.md and magic-earth.md, mirroring their existing channels → 1316 (Circle of Stone). No individual Kendor was named.
 - Garum belongs to Vystrilik, and New Chimea leases a dock there. Eoga has no coast on the map, so its crews use coves on the Vystrilik shore. The coastal states still do not understand the danger (emerald-coast.md). The Cendoriln keep no envoys above the water (race-kendor-cendoriln.md). The stories of the deepest chambers are attributed to the crystal divers.
+- The dry, dark side grottoes were added because creature-glintflare lives in them.
 Possible answers: What is the First Pressure?
 
 A shard of the third moon, made of celestial glass. It fell into the sea here during the Ezz Rift, 12 million years ago, and the blow bent both leylines until they crossed. The shard is therefore older than the crossing. A force crystal has since grown around it, the oldest in the caverns. If that casing broke, it would fire in several directions at once. The smaller crystals around it are all that keeps the strain off it.

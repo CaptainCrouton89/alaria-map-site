@@ -31,13 +31,13 @@ Lenora lies between the Ocean of Elorinia on the west and the Kelder Mountains o
 
 Elorshin Grera, the coastal forest, runs north to south along the western shore. Elves live and work in it, unlike Illron's forest of Iyaklomori Grera, where the fae allow no settlement. River towns stand along the banks of the Kilgre Kevi and the Kilgre Apnuk.
 
-The Starluck Hills in the south separate Lenora's farmland from Amholia Greras. They are named for the phosphorescent fungi that bloom there on autumn nights. In the north, the Vokas Pendi mountains divide Lenora from the plains of Rakite. The Drakwald Forest lies beyond them in Rakite's southwestern corner, at the edge of the empty wilderness.
+The Starluck Hills in the south separate Lenora's farmland from Amholia Greras. They are named for the phosphorescent fungi that bloom there on autumn nights. In the north, the Vokas Pendl mountains divide Lenora from the plains of Rakite. The Drakwald Forest lies beyond them in Rakite's southwestern corner, at the edge of the empty wilderness.
 
-Three rivers cross the kingdom. The Kilgre Kevi, in the north, rises in the Vokas Pendi and flows through Elorshin Grera to the coast. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital. The Kilgre Thovrys, in the south, reaches the sea at Imyena Edhil.
+Three rivers cross the kingdom. The Kilgre Kevi, in the north, rises in the Vokas Pendl and flows through Elorshin Grera to the coast. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital. The Kilgre Thovrys, in the south, reaches the sea at Imyena Edhil.
 
 ### Major settlements
 
-The capital, Jien Asari, stands inland on the Kilgre Apnuk. The main port is Ellren Thalas, on the southwestern coast. Imsegroth, Ufa Caelora, and Galaena Ancalen are coastal settlements along the Kilgre Kevi.
+The capital, Jien Asari, stands inland on the Kilgre Apnuk. The main port is Ellren Thalas, on the southwestern coast. Imsegroth stands on the coast at the mouth of the Kilgre Kevi. Upriver are Ufa Caelora, about 20 miles inland, and Galaena Ancalen, about 32 miles inland.
 
 Imyena Edhil, the City of the Grieving, is an isolated port that can be reached only by river or by sea. An elf who lets a dead person's true name be forgotten is exiled there for life, and the exile extends to their children. The city is walled to keep them in.
 
@@ -68,9 +68,11 @@ The Landsmeet delegation will raise all three matters when the confederation nex
 <!-- author-notes -->
 Changes made in the prose pass:
 
-- "Eilren Thalas" is now "Ellren Thalas," per the map and ellren-thalas.md. "Vokas Pendl" is now "Vokas Pendi," per vokas-pendi.md.
+- "Eilren Thalas" is now "Ellren Thalas," per the map and ellren-thalas.md.
 - The page listed the Drakwald as a northern forest of Lenora. It is in the southwestern corner of Rakite, per the map, drakwald-forest.md, and rakite.md.
 - The page called the coming meeting a "Landsmeet session at Laeroth Esori." The Landsmeet is Lenora's own council. The meeting is a confederation session that a Landsmeet delegation will attend, per laeroth-esori.md.
 - The page said the other kingdoms have only trails. It now says "mostly," because farlands.md gives Illron a coastal road.
 - The coastal forest is Elorshin Grera, as on the map and in elorshin-grera.md. It was "Elorshianod" here.
 - Per laeroth-esori.md, the stones preserve a record of promises. The enchantment does not enforce compliance. The usual split on tradition does not settle the outcome of the next session.
+- Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.
+- Only Imsegroth is on the coast, as painted. The page used to call Ufa Caelora and Galaena Ancalen coastal too.

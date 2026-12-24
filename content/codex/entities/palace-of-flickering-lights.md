@@ -2,7 +2,7 @@
 id: "3596"
 name: "Palace of Flickering Lights"
 entityType: fortress
-blurb: "A marble fortress at the northern edge of Tyror Miig, where the plains give way to the Ver Kanis headwaters."
+blurb: "A marble fortress on the western side of Tyror Miig, where the plains give way to the Ver Kanis headwaters."
 coordinates: [44.65, 390.98]
 zoomLevel: 5
 tags: ["poi", "sarakiel", "rakite"]
@@ -14,9 +14,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent on-theme fortress of fallen Sarakiel at N edge of Tyror Miig; geography matches map (inside Rakite, NW). Keep."
+  notes: "Coherent on-theme fortress of fallen Sarakiel on the W side of Tyror Miig; geography matches map (inside Rakite, NW). Keep."
 ---
-A marble fortress at the northern edge of Tyror Miig, where the plains give way to the Ver Kanis headwaters. Home to a community of fallen Sarakiel who've been here for a thousand years, slowly forgetting what they used to be.
+A marble fortress on the western side of Tyror Miig, where the plains give way to the Ver Kanis headwaters. Home to a community of fallen Sarakiel who've been here for a thousand years, slowly forgetting what they used to be.
 
 The Palace sits where the Light and Void leylines cross, the seams of Kunus and Nilus running together beneath the marble. The crossing is a fact of the site, not the reason the Sarakiel settled it.
 
@@ -28,11 +28,11 @@ The walls glow. Faintly during the day, more noticeably at dusk and dawn, brilli
 
 The leyline intersection produces stranger effects. Shadows inside the Palace fall in impossible directions: sometimes toward light sources, sometimes perpendicular to any visible illumination, occasionally not at all. Objects left in certain chambers lose their shadows permanently. Others acquire too many. The Sarakiel have mapped which rooms are safe and which require caution, though the geography shifts with the seasons.
 
-Inside, the Palace is a maze of high-ceilinged chambers and narrow corridors, all marble, all glowing. There are no stairs, since the original inhabitants didn't need them, but ladders and rope bridges have been added over the centuries. The current residents have adapted, but the architecture remains a reminder of what they've lost.
+Inside, the Palace is a maze of high-ceilinged chambers and narrow corridors, all marble, all glowing. There are no stairs. The builders copied the towers of the stars and left stairs out, because they expected their wings to be restored. Ladders and rope bridges have been added over the centuries. The current residents have adapted, but the architecture remains a reminder of what they've lost.
 
 #### The Inhabitants
 
-Approximately two hundred Sarakiel live in the Palace, the descendants of a squadron that fell a thousand years ago. They still have wings, vestigial things now, too weak to lift them but too much a part of their identity to remove. They still have the pale skin and luminous eyes of their celestial ancestors. They still practice the rituals of purification that Sarakiel believe will one day restore them to the stars.
+Approximately two hundred Sarakiel live in the Palace, the descendants of a squadron of Fallen Sarakiel who came here and built the Palace a thousand years ago. They still have wings, vestigial things now, too weak to lift them but too much a part of their identity to remove. They still have the pale skin and luminous eyes of their celestial ancestors. They still practice the rituals of purification that Sarakiel believe will one day restore them to the stars.
 
 But they've been on the ground a long time.
 
@@ -69,3 +69,7 @@ Some whisper about the Roule. The halflings are burning the plains, disrupting t
 Others whisper about the leylines. The glow in the marble is Kunus, the Light element seeping up through the seam the Palace stands on, and over the centuries the Sarakiel have mistaken it for something it never was: the last of their celestial nature, kept burning in the walls, a thread they might follow back to the heaven that made them. Whatever they once were did not come from a leyline, and no light pooling in the stone will carry them home. But the belief gives the oldest of them a reason to hope. If they could only wake that light and take it up, they tell each other, they might stop waiting to be angels and simply be angels again.
 
 And a few, the oldest, the most devout, whisper about return. Not to the stars, but to relevance. A thousand years of hiding has accomplished nothing. Maybe it's time to be angels again, even if they have to do it on foot.
+
+<!-- author-notes -->
+- The squadron built the Palace long after the Fall. Per race-fallen-angels.md there was one fall, in deep prehistory, so the founders were already grounded and the thousand years counts from the building of the Palace.
+- The palace is on the western side of Tyror Miig, as painted. The page used to put it at the northern edge.

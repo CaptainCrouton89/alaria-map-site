@@ -2,12 +2,12 @@ id: faintleech-dnd5e
 system: dnd5e
 variant: standard
 label: "Faintleech"
-subtitle: "Small monstrosity, unaligned"
+subtitle: "Tiny monstrosity, unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 44
-  hitDice: "8d6 + 16"
+  hp: 36
+  hitDice: "8d4 + 16"
   speed: { walk: 20, climb: 30 }
 abilities: { str: 8, dex: 16, con: 14, int: 3, wis: 12, cha: 6 }
 saves: { dex: 5 }
@@ -19,7 +19,7 @@ traits:
   - name: "Altitude Sense"
     text: "The faintleech reads thinness of breath the way other things read blood. It has advantage on attack rolls against any creature that has one or more levels of exhaustion."
   - name: "Cling"
-    text: "While attached to a host, the faintleech moves with it and has half cover. Another creature can use its action to pull the faintleech off with a successful DC 13 Strength check; the host can attempt the same check on itself with disadvantage."
+    text: "While attached to a host, the faintleech moves with it and has half cover. Another creature can use its action to pull the faintleech off with a successful DC 10 Strength check. The host can use its action to attempt the same check on itself, with disadvantage while it has one or more levels of exhaustion."
 actions:
   - name: "Proboscis"
     text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage, and the faintleech attaches to the target."

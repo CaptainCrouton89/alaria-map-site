@@ -65,7 +65,7 @@ Each family guards its refinement techniques jealously. The broad strokes are si
 
 All roads lead to Orangeport, or rather, all water does.
 
-The **Golden River** flows through Gnotobi's lake and continues north to Droughd Sound on Turquish Bay. This is the only practical route for moving product to market. Overland caravans through the desert are slow, expensive, and vulnerable to raiders. The river is faster, cheaper, and easier to defend.
+The **Golden River** flows through Gnotobi's lake and continues north to Droughd Sound on Turquish Bay. This is the only practical route for moving product to market. Overland caravans through the desert are slow, expensive, and vulnerable to raiders. The road east runs more than 130 miles through dry country to Idate, a river town in Shyona. Shipping down the Golden River to Orangeport is faster, cheaper and easier to defend than sending a caravan.
 
 Gnotobi maintains a fleet of shallow-draft cargo boats that shuttle Orange Flake downstream to Orangeport. The **Goldwatch**, mercenaries from Keshwindi under the Goldwatch Compact, escort every shipment. River pirates are a persistent problem, despite (or because of) the enormous value of the cargo.
 
@@ -97,9 +97,10 @@ The Council maintains extensive security operations:
 
 **Orangeport**: Gnotobi's gateway to the world, and a perpetual headache. The Council would prefer to control Orangeport directly but has never managed to unite long enough to conquer it. Instead, they bribe, threaten, and manipulate Orangeport's factions, trying to ensure favorable treatment without provoking unified resistance.
 
-**Shyona**: The largest market for Orange Flake, and the most complicated relationship. Shyona's noble houses publicly condemn the drug trade while privately consuming enormous quantities. This hypocrisy suits everyone: Shyona maintains moral authority, Gnotobi maintains profits, and no one examines the arrangement too closely.
+**Shyona**: The largest market for Orange Flake, and the most complicated relationship. Shyona's noble houses publicly condemn the drug trade while privately consuming enormous quantities. This hypocrisy suits everyone: Shyona maintains moral authority, Gnotobi maintains profits, and no one examines the arrangement too closely. Flake for the western provinces goes by sea from Orangeport to Boseura, at the mouth of the Gray River. Laborers who have left the lake go home to Shyona by the road to Idate, where the whole town wears gloves so that orange palms do not stand out.
 
 **Sestros**: Minimal direct trade. Sestros lacks the wealth to afford Orange Flake in quantity, and Gnotobi has little interest in Sestros's goods. Some smuggling passes through Sestros territory to avoid Shyona's nominal tariffs.
 
 <!-- author-notes -->
 The river's old name is the Evioli, as on golden-river.
+Idate is at the Shyonan end of the overland road (idate). Boseura receives Orange Flake by sea from Orangeport (boseura, orangeport).

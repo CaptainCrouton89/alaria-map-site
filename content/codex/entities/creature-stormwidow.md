@@ -47,7 +47,7 @@ The time to attack is the clear day before its storm arrives, and the hunters ha
 
 ### Hooks
 
-*The reader who is always wrong now.* A steppe clan's trusted weather-reader has been wrong about the sky for a month, and the clan is splitting over it. Half of them want to cast her out as faithless, and the other half fear she has been cursed. The real cause is a stormwidow that has settled in the district. Her readings will stay false until it moves on or is killed. To clear her name, someone has to find it, but it stays hidden until the day before a storm, and with her readings spoiled nobody can say when the next storm will come.
+*The reader who is always wrong now.* A steppe clan's trusted weather-reader has been wrong about the sky for a month, and the clan is splitting over it. Half of them want to cast her out as faithless, and the other half fear she has been cursed. The real cause is a stormwidow that has come back to the district with one out-of-season storm after another for a month. Each time it comes near, it spoils her forecast for the coming month. To clear her name, someone has to spot it on the clear day before a storm, and nobody knows when the next one will come.
 
 *The herders who follow it.* A southern Aziirn band has taken to trailing a stormwidow for its out-of-season rain. They have more grass than their neighbors and fewer people left to work it. They will hire outsiders for the dangerous job of staying near the stormwidow when its storm breaks. The older clans say that following it amounts to worshipping a dead and forbidden god, and they are starting to talk of putting the followers down.
 
@@ -72,4 +72,4 @@ CANON CHECK. Long Winter / God War daemon-death timing taken from world-systems-
 
 NAME. "Stormwidow" = it follows the storm the way a widow follows a hearse — out of phase, in mourning for weather whose god is dead. Head -widow: grep-clean (0 corpus creature-name hits; full "stormwidow" 0). Distinct from batch heads -wash/-thistle/-marshal/-cap. Not a reserved daemon-title/-bound/dragon pattern.
 
-PROSE REWRITE. No dates, distances or numbers changed. The body says a stormwidow leaves with its storm, while the first hook has one staying in a district for a month. Both are kept as written and the difference is unsettled.
+PROSE REWRITE. No dates, distances or numbers changed. A stormwidow always leaves with its storm; the one in the first hook has returned with each of a month's storms.

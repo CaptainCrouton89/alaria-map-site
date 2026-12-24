@@ -19,4 +19,7 @@ The largest concentration of monasteries lies between the Stulov and Riki valley
 
 **The Pyramid of Five Sides**
 
-In the highlands between the Chechik and Stulov valleys, southeast of Pyadrov. See the full entry for details. The Pyramid predates human settlement—a stepped structure whose fifth face exists only in Celestia. Pilgrims come from across Aboyinzu to meditate in its shadow.
+In the highlands between the Chechik and Stulov valleys, southwest of Pyadrov. See the full entry for details. The Pyramid predates human settlement—a stepped structure whose fifth face exists only in Celestia. Pilgrims come from across Aboyinzu to meditate in its shadow.
+
+<!-- author-notes -->
+- The Pyramid is southwest of Pyadrov, which fits its place between the Chechik and Stulov valleys. The page used to say southeast. The map does not name it.

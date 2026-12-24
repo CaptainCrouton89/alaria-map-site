@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Western coastal forest worked by Byonowidi; coords (124,266) on Atriik's west edge at Shark Bay. Consistent."
 ---
-A coastal forest stretching along Shark Bay's eastern shore, providing Byonowidi and western Atriik with timber, game, and a buffer against the salt winds. The Sha Ulokoni flows through its heart.
+A coastal forest stretching along Shark Bay's eastern shore, providing Byonowidi and western Atriik with timber, game, and a buffer against the salt winds. The Sha Puniki flows through its heart to Shark Bay, and the Sha Ulukoni passes its southern edge.
 
 #### Character
 
@@ -33,8 +33,12 @@ Sprenwood exports include:
 
 #### Notable Features
 
-**The Ulokoni Mills**: Water-powered sawmills on the Sha Ulokoni, processing logs floated down from the interior. The mills are the industrial heart of Byonowidi's timber trade.
+**The Ulukoni Mills**: Water-powered sawmills on the Sha Ulukoni, processing logs floated down from the interior. The mills are the industrial heart of Byonowidi's timber trade.
 
 **The Salt Margin**: Where Sprenwood meets Shark Bay, the trees give way to salt marshes and tidal flats. This transitional zone supports a distinct ecology—wading birds, shellfish beds, and the occasional sea-going predator venturing inland.
 
 **The Cavalry Grounds**: Open meadows in Sprenwood's southern reaches, used by Byonowidi's Sharabha cavalry for training. The combination of open ground, scattered trees, and varied terrain makes excellent practice for the mounted warfare the Sharabha are known for.
+
+<!-- author-notes -->
+- The map spells the river Sha Ulukoni. The page used to have Ulokoni.
+- The river painted through the middle of Sprenwood is the Sha Puniki. The page used to put the Sha Ulukoni there.

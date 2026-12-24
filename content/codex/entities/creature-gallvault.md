@@ -35,3 +35,5 @@ CANON: Zylogmus filing/death-grid backdrop consumed as settled (region-zylogmus-
 CROSS-LINK (batch): gallvault → infests the broken oaths the vowslate (B3-3) enforces; the vowslate's passage is named as the parasite's richest breeding ground. Distinct from every named neighbor (it is a parasite of OATH-breaches, not a name-eater/hoarder/eraser); no "what it is NOT" needed at footnote weight (no near-neighbor to confuse it with).
 
 NAME: "Gallvault" — gall (a parasite-induced swelling on a host + bitterness/guilt) + -vault (it seals itself into the oath's breach; the batch's THINGS-THAT-HOLD register). Head -vault grep-clean across creature names (corpus-0). Modifier "gall" is not a head. VOICE: no boldface, straight quotes, definitional opener, no rule-of-three, no AI-vocab, burstiness, no scholar hedges.
+
+CHANGED FACT. Prying a gallvault off takes an action and a DC 11 Strength check, as in the statblock.

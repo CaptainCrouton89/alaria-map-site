@@ -2,7 +2,7 @@
 id: "manual-mph6fdiy-zoese"
 name: "Anghorson"
 entityType: town
-blurb: "A river-mouth harbor where the road from Tornia ends. Its ferry carries barrels of river mud to the gardens of Shipton."
+blurb: "A river-mouth harbor on the coast road from Tornia to Bridgeton. Its ferry carries barrels of river mud to the gardens of Shipton."
 coordinates: [265, 194]
 zoomLevel: 5
 relations:
@@ -11,4 +11,8 @@ relations:
 review:
   aiWritten: true
 ---
-The ferry from Anghorson to Shipton carries mud. Crops die in the soil of Paluva Amati, so its people raise their vegetables in tubs of black silt from the mouth of Attlethon Run. Anghorson digs the silt, drains it and ships it in barrels. The town is in Sylke, but its only road runs north into Tornia. For a fee, Sylke lets Tornia's officials and prisoners come down it unarmed, and they cross to the penal colony sitting among the barrels.
+The ferry from Anghorson to Shipton carries mud. Crops die in the soil of Myastor, so its people raise their vegetables in tubs of black silt from the mouth of Attlethon Run. Anghorson digs the silt, drains it and ships it in barrels. The town is in Sylke, on the coast road that runs from Tornia to Bridgeton. For a fee, Sylke lets Tornia's officials and prisoners come down the road unarmed as far as the ferry, and they cross to the penal colony sitting among the barrels.
+
+<!-- author-notes -->
+- Myastor is the island. Paluva Amati is only the scrubland in its southeast.
+- The map also paints the road south along the coast to Bridgeton. The page used to say the only road ran north.

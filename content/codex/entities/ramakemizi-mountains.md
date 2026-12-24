@@ -1,8 +1,9 @@
 ---
 id: "1685"
-name: "Ramakemizi Mountains"
+name: "Remakemizi Mountains"
+aliases: ["Ramakemizi Mountains"]
 entityType: wilderness
-blurb: "The Ramakemizi Mountains form the eastern boundary of Kadroka, separating the dragon-ruled savanna state from the Dalizi Confederation and Chechol beyond."
+blurb: "The Remakemizi Mountains form the eastern boundary of Kadroka, separating the dragon-ruled savanna state from the Dalizi Confederation and Chechol beyond."
 coordinates: [279, 497]
 zoomLevel: 4
 tags: ["mountains", "geography"]
@@ -10,7 +11,7 @@ sources: ["all_sections_formatted/Aboyinzu.md#L2478"]
 relations:
   - { rel: spatial, kind: within, target: "1606" }
 ---
-The Ramakemizi Mountains form the eastern boundary of Kadroka, separating the dragon-ruled savanna state from the Dalizi Confederation and Chechol beyond. They are Kadroka's lifeline, the only reliable route for long-distance trade, and the reason the state has not been completely isolated by the Tytheri blockade.
+The Remakemizi Mountains form the eastern boundary of Kadroka, separating the dragon-ruled savanna state from the Dalizi Confederation and Chechol beyond. They are Kadroka's lifeline, the only reliable route for long-distance trade, and the reason the state has not been completely isolated by the Tytheri blockade.
 
 #### Geography
 
@@ -22,7 +23,7 @@ The range runs roughly north-south for over 200 miles, with peaks reaching 8,000
 
 #### The Passes
 
-Several routes cross the Ramakemizi:
+Several routes cross the Remakemizi:
 
 **The Sukinada Pass:** The primary trade route, connecting the Kadrokan city of Sukinada to the Dalizi city-states east of the range. Goods for Chechol go on north from there. Wide enough for pack trains, maintained by both sides, and patrolled to discourage bandits. Most Kadrokan external trade flows through here.
 
@@ -32,7 +33,7 @@ Several routes cross the Ramakemizi:
 
 #### Economic Importance
 
-With Bluesong Bay controlled by the Tytheri, the Ramakemizi passes are Kadroka's only connection to broader trade networks. Apart from local traffic on the road north of Ponoigari, everything that enters or leaves the state by legitimate means crosses these mountains.
+With Bluesong Bay controlled by the Tytheri, the Remakemizi passes are Kadroka's only connection to broader trade networks. Apart from local traffic on the road north of Ponoigari, everything that enters or leaves the state by legitimate means crosses these mountains.
 
 This gives the eastern cities, particularly Sukinada, disproportionate influence. Control of the passes means control of trade, and control of trade means wealth and power. The relationship between Sukinada's merchant families and the dragon in Ponoigari is complex and occasionally tense.
 
@@ -63,3 +64,4 @@ Changed: a local road also runs north from Ponoigari. It carries local trade wit
 
 - Chechol is a separate territory north of the Dalizi Confederation, as on its own page. This page used to call it Dalizi territory.
 - Sukinada is painted near the southern end of the range, opposite the Dalizi city-states. The page used to run its pass straight to Chechol, which is off the northern end.
+- The name was Ramakemizi. The painted label reads Remakemizi.

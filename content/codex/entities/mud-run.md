@@ -2,7 +2,7 @@
 id: "3107"
 name: "Mud Run"
 entityType: water
-blurb: "A sluggish, turbid waterway that feeds the Misty Marshes from the northwest, the dark twin of the Sweet Water River."
+blurb: "Mud Run is a sluggish, turbid stream in western Phirexes. It joins the river that flows north to the Gulf of Tears."
 coordinates: [325, 286]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5389"]
@@ -12,9 +12,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Mud Run, fog-infused NW feeder of Misty Marshes [325,286]; hallucination theme coherent, geo consistent."
+  notes: "Mud Run, fog-infused tributary of the river to the Gulf of Tears [325,286]; hallucination theme coherent, geo consistent."
 ---
-A sluggish, turbid waterway that drains into the Misty Marshes from the northwest, the dark twin of the Sweet Water River. Where the Sweet Water runs too fast for the fog to settle in it, Mud Run barely moves at all, and the mist has soaked all the way through. The color is not sediment alone; the same fog that blankets the swamp hangs suspended in the water itself, so that a jar drawn at noon still glows faintly at its bottom.
+Mud Run is a sluggish, turbid waterway in western Phirexes, the dark twin of the Sweet Water River. It joins the river that flows north to the Gulf of Tears. Where the Sweet Water runs too fast for the fog to settle in it, Mud Run barely moves at all, and the mist has soaked all the way through. The color is not sediment alone; the same fog that blankets the swamp hangs suspended in the water itself, so that a jar drawn at noon still glows faintly at its bottom.
 
 Drink it and you see things. The swamp as it was before the queen came, or as it might be after she falls, or as it runs in some other Phirexes where the choices went differently. Some of the visions are beautiful. Most are not. A few have come true.
 
@@ -24,3 +24,4 @@ Refugees keep away. The water shows them what they have lost and cannot have aga
 
 <!-- author-notes -->
 GM answer to the Wisling thread: it is both, by design. Most of Wisling's "true" visions are seeded by the fog and therefore by Phendexelas, baited to draw the refugees out of Old One's Wood into ground the queen controls. But Wisling has had at least one genuine vision the fog did not author and could not have, which is why the cult around her holds: she has been right once in a way that cannot be explained as a trap. The campaign-resolvable question is which of her current prophecies is the real one.
+- The map joins Mud Run to the river that reaches the Gulf of Tears. The page used to drain it into the Misty Marshes.

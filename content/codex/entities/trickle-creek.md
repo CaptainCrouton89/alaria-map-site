@@ -6,5 +6,8 @@ blurb: ""
 coordinates: [191, 170]
 zoomLevel: 5
 relations:
-  - { rel: spatial, kind: within, target: "manual-mpk2v7lk-92aoi" }
+  - { rel: spatial, kind: within, target: "9000" }
 ---
+
+<!-- author-notes -->
+- Painted outside Glorin's border, so it belongs to the Middle Sea Lands. It used to be set within Glorin.

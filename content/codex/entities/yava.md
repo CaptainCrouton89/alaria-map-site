@@ -2,14 +2,14 @@
 id: "3278"
 name: "Yava"
 entityType: town
-blurb: "The largest city on Pesalolo, at the island's southwestern tip where the Ryujilin Hills meet the sea."
+blurb: "The largest city on Pesalolo, at the island's southwestern tip where the Ryujiin Hills meet the sea."
 coordinates: [152.02, 386.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L6708"]
 relations:
   - { rel: spatial, kind: within, target: "3337" }
 ---
-The largest city on Pesalolo, at the island's southwestern tip where the Ryujilin Hills meet the sea. Yava exists because everyone needs it to exist.
+The largest city on Pesalolo, at the island's southwestern tip where the Ryujiin Hills meet the sea. Yava exists because everyone needs it to exist.
 
 The city is the only major deepwater port between Screamstrait and the Slave Coast—a geographic necessity for any vessel crossing the Gindrik Sea. Ships from Ethadia, Shir Island, Windori, and points beyond require Yava for resupply, repair, and shelter from the storms that sweep through Screamstrait seasonally. Merchants from a dozen nations use the port as neutral ground.
 

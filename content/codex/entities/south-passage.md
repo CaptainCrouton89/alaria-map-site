@@ -13,6 +13,9 @@ The primary route connecting Argysis to Hephake and the lowlands beyond, a narro
 
 Under Rothogomos, the passage is technically open but heavily surveilled. No dwarves man it; none are left in Argysis to. The checkpoints are held by Shyka garrisons, the dragon's bred servants, who report straight to Othyndria. Tariffs are high, searches are invasive, and certain goods are forbidden outright: weapons, maps, anything written.
 
-Smugglers use alternate routes: the goblin-controlled tunnels through Gymlstik (expensive but reliable) or the treacherous high passes where weather kills more travelers than bandits. Hephakean merchants grudgingly accept the official route's costs as the price of maintaining trade with their lost cousins.
+Smugglers use alternate routes: the goblin-controlled tunnels through Gymlstik (expensive but reliable) or the treacherous high passes where weather kills more travelers than bandits. Hephakean merchants grudgingly accept the official route's costs as the price of trading with the Shyka who now hold Argysis.
 
-The passage is also the most likely invasion corridor if Hephake ever decides to "liberate" Argysis—or if Rothogomos decides to expand south. Both possibilities keep the checkpoint garrisons alert and the fortifications maintained.
+The passage is also the most likely invasion corridor if Hephake ever decides to retake Argysis, or if Rothogomos decides to expand south. Both possibilities keep the checkpoint garrisons alert and the fortifications maintained.
+
+<!-- author-notes -->
+- The merchants used to trade with their lost cousins in Argysis, and Hephake might have liberated it. No dwarves are left there (argysis.md).

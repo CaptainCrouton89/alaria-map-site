@@ -38,6 +38,9 @@ A vast expanse of thorn-covered wetland forming Phirexes' western border, separa
 
 The Dengar say Phendexelas planted the briars as a living wall against invasion, but older halflings remember: the briars were always here. The queen didn't create them. She woke them up.
 
-The Strømgodden battle dwarves have tried to cut through many times. They war constantly with everyone, and Phirexes' weakness seems like easy conquest. But the briars grow back overnight, faster where blood has been spilled. A Strømgodden war party that breaches the barrier at dawn finds it whole again by dusk, often with their fallen comrades' bones already tangled in the thorns.
+The Strømgodden battle dwarves have tried to cut through many times. They war constantly with everyone, and Phirexes' weakness seems like easy conquest. But the briars grow back overnight, faster where blood has been spilled. A Strømgodden war party that breaches the barrier at dusk finds it whole again by dawn, often with their fallen comrades' bones already tangled in the thorns.
 
 The briars do not attack the Dengar who live near them, but they don't welcome them either. Passage through the Croaking Briars is possible for those who know the safe paths, but those paths change weekly, and the briars seem to delight in trapping the unwary.
+
+<!-- author-notes -->
+- The briars grow back overnight, as on the-croaking-briars and traut. A breach made at dusk is closed by dawn; the page used to say the reverse.

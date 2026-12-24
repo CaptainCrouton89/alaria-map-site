@@ -1,7 +1,8 @@
 ---
 id: "manual-mpheguzz-1baa5"
-name: "Manghonay"
-entityType: water
+name: "Manghanoy"
+aliases: ["Manghonay"]
+entityType: town
 blurb: ""
 coordinates: [165.46, 378.64]
 zoomLevel: 5

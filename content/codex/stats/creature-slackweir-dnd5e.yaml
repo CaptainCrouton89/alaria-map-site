@@ -6,9 +6,9 @@ subtitle: "Huge aberration, unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 94
-  hitDice: "11d10 + 33"
-  speed: { walk: 5, swim: 40 }
+  hp: 95
+  hitDice: "10d12 + 30"
+  speed: { walk: 0, swim: 0 }
 abilities: { str: 18, dex: 12, con: 16, int: 7, wis: 14, cha: 8 }
 saves: { con: 5, wis: 4 }
 skills: { perception: 4 }
@@ -19,14 +19,14 @@ traits:
   - name: "Current Master"
     text: "The slackweir is rooted to the bed of the strait but extends its will through the moving water around it. It knows the exact location of anything in contact with the water within 1 mile, and can sense the set and strength of every current in that range. It never needs to surface to find or to act on a ship."
   - name: "Water Bound"
-    text: "The slackweir can't be moved against its will by water, current, or any effect that would push, pull, or slide it, and has advantage on saving throws against being grappled or restrained. Out of water it is helpless: its speed is halved, it has disadvantage on attack rolls, and it begins to suffocate."
+    text: "The slackweir can't be moved against its will by water, current, or any effect that would push, pull, or slide it, and has advantage on saving throws against being grappled or restrained. Out of water it is helpless: it has disadvantage on attack rolls, and it begins to suffocate."
 actions:
   - name: "Multiattack"
     text: "The slackweir makes two Surge Slam attacks."
   - name: "Surge Slam"
     text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage. If the target is a creature of Large size or smaller, it must succeed on a DC 14 Strength saving throw or be knocked prone and pushed 10 feet through the water in a direction of the slackweir's choosing."
   - name: "Set the Race (Recharge 5–6)"
-    text: "The slackweir wrenches the current into a driving back-race along a line 60 feet long and 20 feet wide. Each creature in the line, and each unanchored boat or hull, is carried 30 feet along the line; a creature can resist with a successful DC 14 Strength saving throw, and is otherwise also knocked prone. A vessel driven into shoal, bar, or rock by this movement runs aground."
+    text: "The slackweir wrenches the current into a driving back-race along a line 60 feet long and 20 feet wide, placed anywhere in the water within half a mile of it. Each creature in the line, and each unanchored boat or hull, is carried 30 feet along the line; a creature can resist with a successful DC 14 Strength saving throw, and is otherwise also knocked prone. A vessel driven into shoal, bar, or rock by this movement runs aground."
 reactions:
   - name: "Undertow"
     text: "When a creature the slackweir can sense in the water within 30 feet moves, the slackweir can throw a counter-current against it. That creature must succeed on a DC 14 Strength saving throw or its speed becomes 0 until the end of its current turn."

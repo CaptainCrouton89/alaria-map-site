@@ -2,7 +2,7 @@
 id: "1767"
 name: "Donclik Sound"
 entityType: water
-blurb: "A large bay on the northern edge of the Wanderlands, bounded by the Donclik Peninsula to the east and the mainland coast to the west."
+blurb: "A large, cursed bay on the northern edge of the Wanderlands, between the Donclik Peninsula and the mainland."
 coordinates: [317, 438]
 zoomLevel: 3
 tags: ["bay", "geography", "cursed", "water"]
@@ -10,13 +10,13 @@ sources: ["all_sections_formatted/Aboyinzu.md#L3201"]
 relations:
   - { rel: spatial, kind: within, target: "1754" }
 ---
-A large bay on the northern edge of the Wanderlands, bounded by the Donclik Peninsula to the east and the mainland coast to the west. The waters are cursed—anything living that spends too long in contact with them becomes drawn to drown.
+A large bay on the northern edge of the Wanderlands, bounded by the Donclik Peninsula to the northeast and the mainland to the south and west. The waters are cursed—anything living that spends too long in contact with them becomes drawn to drown.
 
 #### Geography
 
-Donclik Sound opens to the South Sea in the north, with the mountainous islands of Serisa's Palace marking the boundary. The sound is relatively shallow compared to the open ocean, with depths rarely exceeding a hundred feet except in a few trenches near the islands. Grendel Inlet branches south from the sound's eastern edge, cutting between the peninsula and the mainland.
+Donclik Sound opens to the South Sea in the north, around the mountainous end of the Donclik Peninsula, where Serisa's Palace stands. The sound is relatively shallow compared to the open ocean, with depths rarely exceeding a hundred feet except in a few trenches near the palace. Grendel Inlet branches south from the sound's southeastern corner, between the Eshire Moors and the base of the peninsula.
 
-The western shore is dominated by the Eshire Moors—rolling, boggy terrain that offers no good harbors. The eastern shore belongs to the Donclik Peninsula, equally inhospitable. The only notable feature is the entrance to the Troughs on the peninsula's western edge, where tidal gorges cut into the rock.
+The Eshire Moors take up the southern shore, rolling and boggy, with no good harbors. The northeastern shore belongs to the Donclik Peninsula, equally inhospitable. The only notable feature is the entrance to the Troughs, at the western tip of the moors and across the sound from the peninsula, where tidal gorges cut into the rock.
 
 #### The Cursed Waters
 
@@ -32,7 +32,7 @@ Gray water under gray sky. The sound is rarely calm—wind funnels between the p
 
 That's what makes it dangerous. People forget.
 
-The islands to the north are visible on clear days: dark shapes on the horizon, crowned with the broken towers of Serisa's Palace. Seabirds wheel above them constantly. Nothing else lives there anymore.
+The hills at the end of the peninsula are visible on clear days: dark shapes on the horizon, crowned with the broken towers of Serisa's Palace. Seabirds wheel above them constantly. Nothing else lives there anymore.
 
 #### For Adventurers
 
@@ -42,3 +42,7 @@ Donclik Sound offers:
 - **The entrance** to the Troughs and Serisa's Palace
 - **Cursed waters** that can accelerate or trigger Donclik's Curse
 - **Salvage opportunities** for those willing to risk diving in cursed water
+
+<!-- author-notes -->
+- The Troughs used to be on the peninsula, and Serisa's Palace on islands to the north. The map paints the Troughs at the western tip of the Eshire Moors, and the palace on the northwestern end of the peninsula, joined to the rest by land.
+- The Eshire Moors used to be on the western shore. The map paints them on the southern shore.

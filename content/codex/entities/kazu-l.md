@@ -12,7 +12,7 @@ relations:
   - { rel: spatial, kind: within, target: "9000" }
   - { rel: polity, kind: ruledBy, target: "person-salomor" }
   - { rel: polity, kind: rivalOf, target: "2455", note: "the Tarkhon strait toll; Kazül is the last Middle Sea harbor before the narrows and skims trade around the empire's count" }
-  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human kingdoms; royal governance (King Salomor, Prince Izeran, Queen Alisandra) and named human political structures described" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human kingdoms; royal governance (King Salomor, Prince Izeran) and named human political structures described" }
 review:
   aiWritten: false
   archetype: ai-ok
@@ -21,9 +21,9 @@ review:
 ---
 A desert kingdom on the southern Middle Sea coast, ruled by King Salomor and his legendary summoning ring. Famous for producing the finest glass in Alaria. A rigid caste system keeps the nobility wealthy and the laborers trapped.
 
-South of Glorin, southwest of Zintacas. The interior is the Jahazai Desert, harsh and ancient and full of buried ruins.
+South of Glorin, southwest of Zintacas. The interior is the Jahazzi Desert, harsh and ancient and full of buried ruins.
 
-Kazül is the second civilization to hold this coast. The first was the Ederhi, a people who built in living glass and watered the country by magic until the Glassing brought them down and the desert took back the ground they had held. Modern Kazül still works glass and works it better than anywhere in Alaria, but the art that grew the Towers of Ederhi died with them, and the trade-glass on which the kingdom's wealth rests is a mundane craft by comparison. Camaran buys the finest of the furnace glass and pays in precision instruments no Kazüli crafter has matched. Its merchants carry papers certifying that no Deoric working touched their cargo. The one Ederhi binding in royal hands is on the king's finger: Salomor's summoning ring was pulled from the deep Jahazai two generations before his birth. His family bought it at ruinous cost. It answers him alone, and Kazül's whole order of caste and tariff and throne rests on that.
+Kazül is the second civilization to hold this coast. The first was the Ederhi, a people who built in living glass and watered the country by magic until the Glassing brought them down and the desert took back the ground they had held. Modern Kazül still works glass and works it better than anywhere in Alaria, but the art that grew the Towers of Ederhi died with them, and the trade-glass on which the kingdom's wealth rests is a mundane craft by comparison. Camaran buys the finest of the furnace glass and pays in precision instruments no Kazüli crafter has matched. Its merchants carry papers certifying that no Deoric working touched their cargo. The one Ederhi binding in royal hands is on the king's finger: Salomor's summoning ring was pulled from the deep Jahazzi two generations before his birth. His family bought it at ruinous cost. It answers him alone, and Kazül's whole order of caste and tariff and throne rests on that.
 
 #### The strait toll
 

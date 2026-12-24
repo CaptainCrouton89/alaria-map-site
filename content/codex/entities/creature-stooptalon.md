@@ -10,7 +10,7 @@ relations:
   - { rel: cosmology, kind: inhabits, target: "3711", note: "eyries on the wind-cut ridges of the Bone Hills, where the salt-flat edge breaks into true desert and the updrafts run steep" }
 role: skirmisher
 statblocks:
-  - { id: stooptalon-dnd5e, system: dnd5e, label: "Standard", cr: 5 }
+  - { id: stooptalon-dnd5e, system: dnd5e, label: "Standard", cr: 4 }
 review:
   aiWritten: false
   action: keep
@@ -32,7 +32,7 @@ The falconers of the dune-cities prize a stooptalon eyas, a chick taken from the
 <!-- author-notes -->
 GM answers / canon-coherence:
 
-WHAT IT IS / SLOT — Batch E #2: CR5 skirmisher, flyer/predator niche, desert biome, standard weight. A great desert falcon — the APEX of the desert mid-air food web. Fills the thin desert flyer niche at the predator tier (the gritfeather, E1, is the minion-flyer below it). Live GM lever: a stoop-hunting pair that holds a crossing's open ground and bleeds a caravan's animals, with the nest on contested sacred ground (hook 1) — a route-pressure + faction lever.
+WHAT IT IS / SLOT — Batch E #2: CR4 skirmisher, flyer/predator niche, desert biome, standard weight. A great desert falcon — the APEX of the desert mid-air food web. Fills the thin desert flyer niche at the predator tier (the gritfeather, E1, is the minion-flyer below it). Live GM lever: a stoop-hunting pair that holds a crossing's open ground and bleeds a caravan's animals, with the nest on contested sacred ground (hook 1) — a route-pressure + faction lever.
 
 FOOD WEB — eats the gritfeather (E1) on the wing (E1 feeds E2); takes cisternback calves (existing herd) through gaps in the horn-wall; hunts prey flushed up into clear air by the storm elementals (Kilnblaze E3, Dunsquall E4, Gravesimoom E5), the aerial mirror of the gritfeathers working behind them. Apex of the mid-air web (nothing hunts it aloft). In-prose links to E1, cisternback, and the wild-elementals.
 
@@ -45,3 +45,5 @@ EDGE (one, one direction) — cosmology/inhabits → "3711" (Bone Hills, verifie
 VOICE — definitional opener, burstiness, straight quotes, no boldface, no rule-of-three, no negation construction, quest-givers unnamed (caravan master, falconer, dune-cult).
 
 NAMING — "Stooptalon": stoop (the falcon's vertical kill-dive) + talon. Head -talon fresh (0 prior); single use in batch. Prefix "stoop" distinct from cragstoop (which uses -stoop as a HEAD; here stoop is the prefix).
+
+CHANGED FACT. Challenge rating 4, was 5. It deals 39 damage a round, two Talons at 13 each and 13 more from the stoop, which is the damage of CR 6. Its 71 hit points at AC 14 are those of CR 1.

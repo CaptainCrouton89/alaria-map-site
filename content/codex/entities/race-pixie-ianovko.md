@@ -24,7 +24,7 @@ People who have watched the decline in more than one place know the order it fol
 
 After that the people leave, though they would not call it leaving. They go to visit kin, or to see a market two valleys over, and they do not come back. The city they remember has grown brighter than the one made of brick, and they would rather live in the memory. Nobody is driven out and there is no violence. By the time the wells turn and the roofs sag, the Ianovko are three hundred miles away and have been gone for years.
 
-One of these dead cities, Istori Agnostus, stands in the Wastes of Al G'hesh. Its market still sounds crowded at dusk, though no one has traded there in three hundred years.
+One of these dead cities, Istori Agnostus, stands in the Wastes of Al G'hesh. It is an exception to the usual decay. Its roofs and well-houses still stand after nearly three centuries. The band that emptied it made one illusion permanent, so its market still sounds crowded at dusk, though no one has traded there in all that time.
 
 ### Ikvanel and the great prank
 
@@ -32,7 +32,7 @@ Their patron is Ikvanel, daemon of illusion and the negotiated reality. His foll
 
 ### Guests for a season
 
-The Ianovko have no homeland and never kept one for long. The groves they came from died like every other place they loved. They now travel in bands of a dozen or fewer and hire out as illusionists. They are pleasant company for exactly one season, and hosts find it hard to turn them away. They have learned not to ask for a second season, because asking makes people refuse. Refusing them does not end the danger, since the band goes on to the next town that will take it in.
+The Ianovko have no homeland and never kept one for long. The groves they came from died like every other place they loved. They now travel in bands of a dozen or fewer and hire out as illusionists. They are pleasant company for exactly one season, and hosts find it hard to turn them away. They have learned not to ask for a second season, because asking makes people refuse. Many bands move on when the season ends. Others simply stay without asking, and those are the bands that kill a city. Refusing a band does not end the danger, since it goes on to the next town that will take it in.
 
 > When the pixies with the dark wings ask to winter in your walls, you let them, and you smile, and you send your daughters to your sister in the next valley that same night. They will not stay long. Nothing they like ever does.
 > — a caravan rule kept along the Tarkhon roads
@@ -42,3 +42,7 @@ A great many cities have learned this rule too late. The Tarkhon Empire learned 
 #### Aspects
 - Reality is negotiable
 - Gone before the collapse
+
+<!-- author-notes -->
+- Istori Agnostus has not decayed (istori-agnostus), so it is named as an exception.
+- Some bands stay past one season without asking, and those kill cities.

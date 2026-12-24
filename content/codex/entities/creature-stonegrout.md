@@ -26,7 +26,7 @@ It is also the end of the tangle-run. Tanglefens cross the new crust first and a
 
 ### What it is not
 
-Highland folk who have lost a road to Stonegrout often blame the wrong thing, so the distinction matters. It is not a Heartwode, the grove-scale root-mind that grows a living forest around itself; Stonegrout grows nothing and tends nothing, it only seals and reopens. It is not a Lithany either, which reshapes whole slopes of ground as terrain; Stonegrout works one seam at a time and cannot move earth it has not already gripped. Its mineral body and earth-song habit put it close to a Quarrelhorn, but a Quarrelhorn is a passive growth in the rock while Stonegrout actively grips and reopens.
+Highland folk who have lost a road to Stonegrout often blame the wrong thing, so the distinction matters. It is not a Heartwode, the grove-scale root-mind that grows a living forest around itself; Stonegrout grows nothing and tends nothing, it only seals and reopens. It is not a Lithany either, which reshapes whole slopes of ground as terrain; Stonegrout works one seam at a time and cannot move earth it has not already gripped.
 
 ### Hooks
 
@@ -41,7 +41,7 @@ GM answers (mysteries-must-have-answers): Stonegrout is the Golus-seam highland 
 
 WHAT IT IS / NICHE. CR 7, role SOLDIER, highland guardian of fungus and mineral. Required Golus-seam guardian slot — a creature of containment and redirection rather than pursuit.
 
-DEDUP. vs Heartwode (grove root-mind that grows a forest), vs Lithany (reshapes whole slopes of ground), vs Quarrelhorn (passive Golus-seam mineral growth): explicit "what it is not" section. Stonegrout seals/reopens single seams, grows nothing, and acts where a Quarrelhorn merely persists.
+DEDUP. vs Heartwode (grove root-mind that grows a forest), vs Lithany (reshapes whole slopes of ground): explicit "what it is not" section. Stonegrout seals/reopens single seams and grows nothing. The page used to compare it with a Quarrelhorn, which it called a passive growth in the rock; creature-quarrelhorn is a horned grazing animal.
 
 EDGE (outward). cosmology/attunedTo -> magic-gaeic-melodies. culture/originatedIn -> 3 (Widebarrow Mountains).
 

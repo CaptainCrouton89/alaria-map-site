@@ -23,7 +23,7 @@ A highstrider never makes a call, even to its own kind, which it tolerates at a 
 
 It catches prey in a short, hard sprint and kills with its feet. When it hunts a grown buffalo, it runs the animal off its line and into the soft ground of a river-ford, where the buffalo's own weight bogs it down. The highstrider knocks it flat and stamps on it as it drowns in the shallows. Each kick of the clawed foot is heavy enough to break in a ribcage.
 
-It does not hurry a kill, since almost nothing on the grass-sea will try to take the carcass from it. Reaverjack packs and carrion birds gather at the edge of the ford and wait until it has eaten its fill and walked away. What it leaves behind feeds them and many smaller animals.
+It does not hurry a kill, since almost nothing on the grass-sea will try to take the carcass from it. Wild dogs and carrion birds gather at the edge of the ford and wait until it has eaten its fill and walked away. What it leaves behind feeds them and many smaller animals.
 
 ### Living beside the Rakiten
 
@@ -59,7 +59,7 @@ DEDUP / "WHAT IT IS NOT" (method §8):
 - creature-svorinthak.md (an ancient DRAGON of the centaur plains): not a collision (brief: NOT a dragon); the highstrider is a beast apex, a different kind of plains top-predator.
 - creature-vexlings.md ("apex predators of the Moon Wilds," spider-goblins): different biome/type, no overlap.
 
-FOOD WEB — apex of the batch: its ford-kills feed the reaverjack packs (this batch, Shiverplains — "the reaverjack packs and the carrion birds gather at the edge of a highstrider's ford and wait") and the carrion tail; it preys on buffalo (rakite.md canon — the Rakiten "follow the buffalo") and on dawnlope (this batch). Reaverjack hook 1/3 ("the big plains raptor") points back here. Species-level range across the grass belt; the apex/scavenger link is named as species behavior where ranges meet, not as a claim about specific distant individuals.
+FOOD WEB — top predator of the Rakite grass. It preys on buffalo (rakite.md: the Rakiten "follow the buffalo"), and its ford-kills feed wild dogs, carrion birds and smaller animals. The reaverjack and the dawnlope live on other continents and are no part of this food web.
 
 RESOLUTION BEAT — none of the four banned beats (§9). NO death-residue section, by design — the whole batch lands on "none" per the wave steer; an apex's carcass is an ordinary carcass and gets no "what it leaves behind" closer. The entry closes on the river-law schism and Hooks, not a residue. Section order is varied vs the other four (silent-hunt method → dedup contrast → CULTURE + lore-complication → hooks; no appearance-first march, no residue closer). "Laying to rest"-style answer to the in-text mystery (hook 2: why a passing highstrider turns into an attacking one) is stated plainly in-text — prey that breaks and runs triggers the chase; holding still is the survival move the Rakiten guide knew and couldn't say in time.
 

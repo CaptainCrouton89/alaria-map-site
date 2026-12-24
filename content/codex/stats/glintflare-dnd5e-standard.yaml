@@ -2,12 +2,12 @@ id: glintflare-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Glintflare"
-subtitle: "Medium elemental, unaligned"
+subtitle: "Tiny elemental, unaligned"
 defense:
   ac: 13
   acSource: "no flesh to strike"
-  hp: 39
-  hitDice: "6d8 + 12"
+  hp: 40
+  hitDice: "9d4 + 18"
   speed: { fly: 20, hover: true }
 abilities: { str: 8, dex: 16, con: 14, int: 6, wis: 13, cha: 11 }
 saves: { dex: 5, con: 4 }

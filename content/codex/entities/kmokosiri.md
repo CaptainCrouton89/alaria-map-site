@@ -1,6 +1,7 @@
 ---
 id: "210"
-name: "Kmokosiri"
+name: "Kimokosiri"
+aliases: ["Kmokosiri"]
 entityType: wilderness
 blurb: "A forest within Shyona."
 coordinates: [580, 207]
@@ -13,3 +14,6 @@ relations:
 A forest within Shyona.
 
 TODO
+
+<!-- author-notes -->
+- Renamed from Kmokosiri. The painted label reads Kimokosiri.

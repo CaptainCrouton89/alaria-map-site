@@ -34,13 +34,13 @@ The taller peoples sensed something of this long before they could explain it, a
 - **Fieri** — Halflings who built cities beneath Hell Creek in Chimea to spite the surface folk who abandoned them. They channel magma to heat their homes and forges. They hate the people above, whom they consider soft, and believe the fires below chose the Fieri over them. See [[race-halfling-fieri]].
 - **Dengar** — Swamp alchemists of the Phirexes who make useful compounds from toxic bog materials. They hold festivals for the disasters they survive. Their saying, "the worse it gets, the better it was," means that once you survive something awful, everything else seems wonderful by comparison. See [[race-halfling-dengar]].
 - **Wispen** — Silver-skinned nomadic halflings whose bare touch absorbs the histories of objects. Others would call it a curse, but it has made them the greatest trackers and investigators in Grendenheim. See [[race-halfling-wispen]].
-- **Shailin** — Yellow-eyed halflings of Sestros guided by daemon whispers from Talresses. They build cities for kings not yet born and maintain armies for wars not yet declared. They age strangely, and can look decades older or younger than they are. See [[race-halfling-shailin]].
+- **Shailin** — Yellow-eyed halflings of Sestros guided by daemon whispers from Talressses. They build cities for kings not yet born and maintain armies for wars not yet declared. They age strangely, and can look decades older or younger than they are. See [[race-halfling-shailin]].
 - **Windorf** — Seafaring halflings whose navigators chart the odds of events at sea to find routes where favorable winds are most likely and pirates least likely. They trade luck itself as currency and store it in whalebone dice. See [[race-halfling-windorf]].
 - **Whiteling** — Undead halflings risen from extreme emotional turmoil who keep perfect memory but lose all empathy. They haunt their former communities and use shared memories as weapons against those they once loved. See [[race-halfling-whiteling]].
 - **Hookling** — Halflings of the frozen wastes of Morelous who count every calorie and every breath of warm air. They learn to control their metabolism. In Conservation Mode they slow it almost to hibernation. In Expenditure Mode they burn through food quickly to move faster and work harder. See [[race-halfling-hookling]].
 - **Arinsfold** — Merchant colonists of the Greenwater Isles. After a plague killed most of the humans on Roule and the survivors fled inland, the Arinsfold built a wealthy trading empire on their land. They do not speak of the people they displaced. Their Parliament of Flowers debates at length while merchant councils make the real decisions. See [[race-halfling-arinsfold]].
 - **Nameless Ones** — Desert halflings of the Hills of Dolor who took the "half-people" slur for their own, carry no family name, and judge a person only by what they have done since arriving at the desert wells. See [[race-halfling-nameless]].
-- **Shelwin** — The halfling branch of the Qindo people of Iqes, dark-skinned and blue-eyed. Their ancestors lived in caves in the western highlands. Many now work the docks or pilot small craft on the coast, and nearly all the pilots who guide ships through Ripmaw Sound are Shelwin. See [[race-halfling-shelwin]].
+- **Shelwin** — The halfling branch of the Qindo people of Iqes, with dark bluish skin and blue eyes. Their ancestors lived in caves in the western highlands. Many now work the docks or pilot small craft on the coast, and nearly all the pilots who guide ships through Ripmaw Sound are Shelwin. See [[race-halfling-shelwin]].
 
 <!-- mechanics -->
 
@@ -79,7 +79,7 @@ Your touch reveals the hidden history of objects. By spending a minute in skin c
 
 ### Shailin — Daemon Whispers
 **Major ability.**
-Talresses whispers secrets to you. Once per day, you may ask a yes or no question about the immediate future (next 10 minutes) and receive a truthful answer. You may use this ability additional times each day, taking a level of mental vulnerability each additional time you do so. Vulnerability resets after a long rest.
+Talressses whispers secrets to you. Once per day, you may ask a yes or no question about the immediate future (next 10 minutes) and receive a truthful answer. You may use this ability additional times each day, taking a level of mental vulnerability each additional time you do so. Vulnerability resets after a long rest.
 
 ### Windorf — Fortune's Current
 **Passive ability.**
@@ -112,3 +112,4 @@ You have mastered the ability to consciously regulate your metabolism between tw
 
 <!-- author-notes -->
 - Shelwin added to the heritages, from race-halfling-shelwin. It has no racial ability yet.
+- Shelwin skin is dark bluish, as on race-human-qindo. The page used to say dark-skinned.

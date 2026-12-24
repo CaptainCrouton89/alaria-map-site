@@ -46,7 +46,7 @@ When: deep past, older than the World Fire (10 BSD) and older than the Flame Kin
 
 Builders: deliberately unknown. Not the Wendi/Flame Kindred (later arrivals who avoid the place) and not the Neferati/Tarkhetan Fire cluster (geographically distant). An unnamed deep-past Fire-working people; a hook for later expansion, not resolved here.
 
-Distinct from the World Fire: that was a later, far larger rupture of the same element. No edge authored to era-world-fire; this event is older and separate. Blight of Arcanus untouched (host is geographically far from the Jahazai). The navigable Fire link is the authored magic-fire → channels → 3824 edge wired on magic-fire by the World Fire slice, NOT here.
+Distinct from the World Fire: that was a later, far larger rupture of the same element. No edge authored to era-world-fire; this event is older and separate. Blight of Arcanus untouched (host is geographically far from the Jahazzi). The navigable Fire link is the authored magic-fire → channels → 3824 edge wired on magic-fire by the World Fire slice, NOT here.
 
 Position corrected to the painted map: the page used to put the hills between the southern Caffas Mountains and the White Wastes. The map paints them against the southeastern foot of the Grognil Mountains, southwest of the Caffas, with the White Wastes to the east and southeast.
 

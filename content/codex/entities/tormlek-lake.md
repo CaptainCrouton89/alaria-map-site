@@ -1,6 +1,7 @@
 ---
 id: "4057"
-name: "Tormlek Lake"
+name: "Tormluk Lake"
+aliases: ["Tormlek Lake"]
 entityType: water
 blurb: "A shallow, misty lake in the coastal scrubland between Fylvrae Sylvrym and the western sea, southwest of the Bay of Wolves."
 coordinates: [28, 530]
@@ -10,7 +11,7 @@ sources: ["all_sections_formatted/Upoceax.md#L5689"]
 relations:
   - { rel: spatial, kind: within, target: "3972" }
 ---
-Tormlek Lake is a shallow, misty lake in the coastal scrubland west of the forest of Fylvrae Sylvrym, southwest of the Bay of Wolves. The nearest trees are about 45 miles to the east, and the sea is about 20 miles to the west. Travelers on the coastal route around the forest can stop here for food and fresh water, but the ulvsjael, the wolf-shifters who rule the forest, patrol the area around the lake.
+Tormluk Lake is a shallow, misty lake in the coastal scrubland west of the forest of Fylvrae Sylvrym, southwest of the Bay of Wolves. The nearest trees are about 45 miles to the east, and the sea is about 20 miles to the west. Travelers on the coastal route around the forest can stop here for food and fresh water, but the ulvsjael, the wolf-shifters who rule the forest, patrol the area around the lake.
 
 ### The water
 
@@ -36,4 +37,4 @@ Stay out of the mist where possible. Ulvsjael can track by scent when nobody can
 
 <!-- author-notes -->
 - Corrected from the painted map. The lake is drawn about three miles across (this page said six). It stands in open country about 45 miles from the nearest trees (this page put it at the forest edge, with the forest thinning along its southern shore). One river enters from the east, fed by branches inside the forest. The outlet runs south and then west and reaches the sea about 20 miles west of the lake (this page said it flowed southwest).
-- The painted label appears to read "Tormluk Lake". The page name is unchanged.
+- Tormluk is the painted spelling. The page used to have Tormlek.

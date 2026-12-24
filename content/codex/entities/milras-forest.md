@@ -12,7 +12,7 @@ relations:
 ---
 A dense old-growth forest in southwestern Westrim, forming the northern boundary of Atriik. The Milras stretches from the Wyrm Teeth hills in the northeast toward Shark Bay in the west, separating the Atriik city-states from Kura and the northern desert margins.
 
-The forest is ancient and deep, not as supernaturally disorienting as its distant cousin Milrar in the Westwilds, but old enough to discourage casual exploration. The Sha Puniki river flows from its eastern edge past Lupuno, and the timber trade from the forest's margins supports much of northwestern Atriik's economy.
+The forest is ancient and deep, not as supernaturally disorienting as its distant cousin Milrar in the Westwilds, but old enough to discourage casual exploration. The timber trade from the forest's margins supports much of northwestern Atriik's economy.
 
 #### Character
 
@@ -22,8 +22,11 @@ The Kor of Lupuno maintain careful logging operations along the forest's souther
 
 #### Notable Features
 
-**The Puniki Headwaters**: The Sha Puniki rises from springs at the forest's eastern edge, collecting smaller streams before emerging near Lupuno. The headwater region is sacred to Atriik's druidic tradition.
+**The Eastern Springs**: Springs at the forest's eastern edge feed a seasonal stream that runs into Shark Bay. The headwater region is sacred to Atriik's druidic tradition.
 
 **The Timber Road**: A maintained track running from Lupuno into the forest's edge, used by logging operations. The road extends perhaps ten miles before becoming an unmaintained game trail.
 
 **The Wyrm Teeth Border**: The northeastern forest gives way to rocky, thorn-scrub hills, the beginning of the Wyrm Teeth range. Urk Noulgas, the ruined wyrm-keeper fortress, stands visible on the hills above the treeline.
+
+<!-- author-notes -->
+- The Eastern Springs are a provisional name. The stream at Lupuno is seasonal and runs to Shark Bay. The Sha Puniki rises north of Byonowidi (atriik).

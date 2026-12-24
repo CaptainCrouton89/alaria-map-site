@@ -13,4 +13,7 @@ The central river, smaller than the Chechik but supporting the most productive f
 
 **Major Settlements:**
 - **Stulovka** (~7,000): The valley's main town, a prosperous agricultural center known for grain markets.
-- **Yeletity** (~4,000): A smaller town upriver, increasingly dominated by a nearby Rentar monastery.
+- **Yeletity** (~4,000): A smaller town downriver, increasingly dominated by a nearby Rentar monastery.
+
+<!-- author-notes -->
+- Yeletity is downriver of Stulovka, as painted. The page used to say upriver.

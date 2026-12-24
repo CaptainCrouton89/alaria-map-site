@@ -2,7 +2,7 @@
 id: "daemon-helluneth"
 name: "Hellúneth"
 entityType: daemon
-blurb: "Domain: music, song, oral memory; dead cohort (Golden Age); goddess of the sung remembrance, the reason no Golden-Age song survives."
+blurb: "Domain: music, song, oral memory; dead cohort (Golden Age); goddess of the sung remembrance, the reason almost no Golden-Age song survives."
 weight: minor
 tags: ["daemon"]
 aliases: []
@@ -19,6 +19,9 @@ review:
 
 Worship of Hellúneth took the form of performance, and performance was the worship. Where Graelith presided over written knowledge — the scroll, the wax tablet, the library — Hellúneth was the deliberately oral counterpart, sung out at every hearing and unfixed by ink. The bardic schools justified the choice theologically: a song that was written was a song that had been taken from the goddess and kept; a song that was sung was a song given back. Her cult therefore left almost nothing the libraries could have preserved.
 
-The Long Winter cut the chain in the simplest possible way. Apprentices died before their masters could finish them; masters died before their apprentices could learn the closing verses; the last song-keepers held what they remembered in private and then froze, and what they remembered froze with them. Her death is the structural reason that no Golden-Age song survives — even the surviving libraries, which kept what they could, kept no music, because Hellúneth's worship had insisted there was none to keep.
+The Long Winter cut the chain in the simplest possible way. Apprentices died before their masters could finish them; masters died before their apprentices could learn the closing verses; the last song-keepers held what they remembered in private and then froze, and what they remembered froze with them. Her death is the reason that no Golden-Age song survives as remembered music. Even the surviving libraries, which kept what they could, kept no music, because Hellúneth's worship had insisted there was none to keep. The one exception is the [[creature-coronach|coronach]], a song she made and let go of, which lives on by forcing people to sing it.
 
-She is distinct from Graelith by medium and by intent: Graelith fixed knowledge so it would last; Hellúneth refused to. The Winter punished the refusal absolutely.
+She is distinct from Graelith by medium and by intent: Graelith fixed knowledge so it would last; Hellúneth refused to. The Winter punished the refusal.
+
+<!-- author-notes -->
+- One Golden-Age song survives, the coronach (creature-coronach). The page used to say that none did.

@@ -11,5 +11,3 @@ relations:
   - { rel: spatial, kind: within, target: "1913" }
 ---
 A lake in the Dalizi Wildlands.
-
-TODO

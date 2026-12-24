@@ -38,7 +38,7 @@ The Skraigos River, in the neighboring state of Moigos, reaches the ocean farthe
 
 The bay opens to the south. A ship leaving Methons for the west sails southwest and rounds the tip of the peninsula to reach the Ocean of Elorinia. Getting clear of the shallows and into deep water takes hours, and the crew must watch the bottom carefully the whole way.
 
-A series of rocky islets marks the bay's mouth. They provide some protection from storms, but they also narrow the entrance, and in bad weather the waves breaking over the rocks make the approach dangerous. Sensible captains wait for calmer conditions before they try it.
+The mouth itself is open. Three rocky islets stand inside the bay, west of Methons and Rhodanos. In bad weather waves break over the islets and the shoals around them, which makes the last part of the approach dangerous. Sensible captains wait for calmer conditions before they try it.
 
 ### Isolation
 
@@ -49,4 +49,4 @@ This mattered less while the stone dolls could haul Ios's goods overland. Now th
 <!-- author-notes -->
 - Geography corrected to the painted map. This page used to have the Skraigos River empty into the northern reaches of the bay. The map draws the Skraigos reaching the open west coast just past Ragusa, well north of the bay and across the Screech Peaks. The river it draws entering the northern part of the bay is the unnamed one from Petras, with its mouth at Rhodanos, so the description of a shallow, silted river mouth now belongs to that river.
 - The page used to describe the bay as opening straight onto the western sea. The map draws a long peninsula along its west side and the mouth at the south, with the shipping lane from Methons running southwest around the peninsula's tip.
-- The map draws three islets inside the bay and none across the mouth. The rocky islets at the mouth are kept from the original text.
+- The rocky islets used to stand across the bay's mouth. The map draws three islets inside the bay and none across the mouth.

@@ -12,7 +12,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Hanli River: from Hako SW to Inside Passage near Karamehmetler. Endpoints match pin coords. Consistent."
+  notes: "Hanli River: from the edge of the Murderwood at Tezina northwest past Gevenlik to the inlet below Kabilcuz. Endpoints match pin coords. Consistent."
 ---
 The Hanli rises at the edge of the Murderwood near Tezina and flows northwest past Gevenlik to the inlet below Kabilcuz. It's the main commercial artery of interior Roule—flat-bottomed barges carry grain, honey, and goods between the inland towns and the coast.
 

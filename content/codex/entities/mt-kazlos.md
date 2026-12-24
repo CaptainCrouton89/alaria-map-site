@@ -1,8 +1,9 @@
 ---
 id: "696"
-name: "Mt. Kazlos"
+name: "Mt. Kazlus"
+aliases: ["Mt. Kazlos"]
 entityType: poi
-blurb: "A major peak in the eastern part of the domain."
+blurb: "A major peak near the middle of the domain."
 coordinates: [192, 148]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1827"]
@@ -12,6 +13,9 @@ review:
   aiWritten: false
   archetype: stub
   action: keep
-  notes: "One-liner peak (47 chars). Pin 192,148 N of center; prose says 'eastern part' — minor directional looseness, peak placement fine on map."
+  notes: "One-liner peak. Pin 192,148 N of center."
 ---
-A major peak in the eastern part of the domain.
+A major peak near the middle of the domain.
+
+<!-- author-notes -->
+- The name was Mt. Kazlos. The painted label reads Mt. Kazlus and stands just north of Morgnor's seat. The page used to put the peak in the east.

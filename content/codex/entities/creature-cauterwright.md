@@ -29,7 +29,7 @@ This construct is not the lone healer and not the lone guard. Forgestoker is a p
 ### Food-web and use
 People who can still read the old relief-cant use a Cauterwright as a blunt tool, and people who cannot read it use it as a warning line. The one who gets first help from it is the one who keeps a clear way to run the lever inside its own chest and lets it off before the cast seals the wrong arm.
 
-Nearby construct life is not indifferent to that metal. Cogmites and Sumpgrip crews strip discarded casing where the Cauterwright has over-sealed, and those crews can then reach an open bay the machine can no longer control.
+Nearby construct life is not indifferent to that metal. Cogmites eat the casing it discards where it has over-sealed, and salvage crews cut the rest away. Those crews can then reach an open bay the machine can no longer control.
 
 ### Hooks
 
@@ -57,3 +57,5 @@ EDGE: one outward edge only, one direction, cosmology/inhabits -> plane-celestia
 RESOLUTION BEAT: none; the living lever is in understanding the relief-cant and removing the subject from the wrong shell in time.
 
 STAT-CHECK STATUS: `cauterwright-dnd5e-standard` paired by CR5 with manual stats and no caster block, so no spell DC/attack text required.
+
+FACT CHANGED: cogmites and salvage crews clear the discarded casing. The page used to say sumpgrip crews, but a sumpgrip is a mindless cave ooze.

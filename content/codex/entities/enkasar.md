@@ -21,4 +21,4 @@ Enkasar's three elders must all agree to a sale. Lipako is for it. He says that 
 Gravena is waiting in the guest hut. Lipako has begun filling jars for her from his own skin. He has eleven.
 
 <!-- author-notes -->
-The Kosko page says that the council of Lopolo coordinates the venom trade and decides which broker gets which jars. This page has Enkasar's own elders decide about the jars made in Enkasar, because the same page says that each village governs itself.
+- The council of Lopolo sets the season's price and warns villages off certain buyers. Enkasar's own elders approve its sales, as `nation-kosko` says.

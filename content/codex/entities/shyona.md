@@ -20,21 +20,21 @@ review:
   action: keep
   notes: "Corrected: removed fabricated Marthavia Mountains section (no such entity in graph, lore borrowed from unrelated choking-mines POI); fixed Shadowkeep direction from 'west' to 'north' (Shadowkeep [569,193] is north of Shyona center [563,209]). CAPITAL-LESS BY DESIGN: Shyona is a decentralized confederation governed by a council of provincial lords with no formal capital (per prose + user decision 2026-05-24). The absence of a capitalOf edge is intentional, not a graph error — do not flag in future sweeps."
 ---
-Shyona is the largest state on Ve, a broad sweep of the continent's northeastern reach: golden plains in the interior, dense forest along every margin, and sea-cliffs down the eastern coast, running from the Turquish Bay in the north to Meadow Sound in the south. It is also the strangest-governed state on the continent. Shyona has no capital and no monarch. Authority rests with a council of provincial lords, each holding a cluster of close-packed towns, and the culture that fills those towns prizes craft, ceremony, and the careful ordering of daily life.
+Shyona is the largest state on Ve, a broad sweep of the continent's northeastern reach: golden plains in the interior, dense forest along every margin, and sea-cliffs along the middle of the eastern coast. It runs from the Norswell Sea in the north to Meadow Sound in the south, with the Turquish Bay on the west. It is also the strangest-governed state on the continent. Shyona has no capital and no monarch. Authority rests with a council of provincial lords, each holding a cluster of close-packed towns, and the culture that fills those towns prizes craft, ceremony, and the careful ordering of daily life.
 
 ## Geography
 
 The Gilded Plains anchor the central-northern interior. When the sun crests the Sunrise Mountains to the east, the whole expanse burns gold; Shyonans hold it the finest sight on Ve, and say so at every opportunity. The plains give way to forest in every direction. Sunigama and Hashigama crowd the northern edge, Tugachi and the Hills of Gray Stone mark the western margins, and Bladewood and Bloodwood Forest press in from the south. The hills of Goataya and the Heights of Gray Stone break the flat interior with ragged ridges.
 
-The Yokani Cliffs form the entire eastern facade, sea-walls dropping sheer to the water. East-facing settlements are sparse; most of Shyona's towns cluster in the protected interior valleys.
+The Yokani Cliffs drop sheer to the water along the middle of the eastern coast, for about 180 miles from the town of [[manual-mph5izz6-6wyvp|Yaki]] south toward the inlet of Kusaki Niri. [[shimocha|Shimocha]], [[kakumi|Kakumi]], [[manual-mph5c2y5-i67o3|Owariasahi]] and [[totsuda|Totsuda]] also stand on or beside them. Towns are spread over the whole country, coasts included, and a line of ports stands on the Kusaki Niri in the southeast.
 
 The Sunrise Mountains rise in the northeast, dividing the Gilded Plains from the Yokani coast. They are not the tallest range on the continent, but their silhouette against the dawn gives them their name.
 
 ## Settlements
 
-Shyona's interior is threaded with towns bearing the distinctive cadence of the local tongue: Kitsuregawa, Nashitsukuri, Higashi-kochi, Kunugatachi, Susakino, Tazawa, Ususuki, Ohama, and a score of others. None dominates the rest by size, and none is a capital. Shyona's governance rests with a council of provincial lords, each administering a cluster of towns, answerable to no single seat. Shadowkeep, a ruin to the north, stands apart from this network entirely: its stone predates the current naming culture, and locals give it a wide berth.
+Shyona's interior is threaded with towns bearing the distinctive cadence of the local tongue: Kitsuregawa, Nashitsukuri, Higashi-kochi, Kunugatachi, Susakino, Tazawa, Ususuki, Ohama, and a score of others. None dominates the rest by size, and none is a capital. Shyona's governance rests with a council of provincial lords, each administering a cluster of towns, answerable to no single seat. Shadowkeep, a ruin to the north, is older than all of them, and its stone predates the current naming culture. The road from [[tsukidate|Tsukidate]] to [[manual-mph5co6i-6hswk|Totoroki]] runs along the edge of its shadow, and carters hire blind oxen to get past it.
 
-The water margins hold quieter features. Einazawa, Fataku, Kugotori, Okarisumaba, Shurinato, and Tirawasun mark river mouths, coastal inlets, and sheltered bays worked by fishing vessels.
+Einazawa, Fataku, Kugotori, Okarisumaba, Shurinato, and Tirawasun are rivers, with towns along their banks.
 
 ## The council and the southern wall
 
@@ -46,4 +46,13 @@ This sits badly with the older lords, and its loudest voice on the council is Lo
 
 ## Borders
 
-Shyona's western edge runs with Edari, the unclaimed savannah of the nomadic Korel, and its southwestern highlands border Thorum, the northernmost Widebarrow state. Neither frontier is closely administered, and neither neighbor holds a formal agreement with Shyona's council. The hard border is the south. Below Thorum's mountains, where Shyona's coastal lowland reaches the sea at Meadow Sound, the realm faces the Krell jungle directly. It is the only frontier Shyona has ever had to wall.
+Shyona's western edge runs with Edari, the unclaimed savannah of the nomadic Korel, and its southern highlands border Thorum, the northernmost Widebarrow state. Neither frontier is closely administered, and neither neighbor holds a formal agreement with Shyona's council. The hard border is the south. Below Thorum's mountains, where Shyona's coastal lowland reaches the sea at Meadow Sound, the realm faces the Krell jungle directly. It is the only frontier Shyona has ever had to wall.
+
+<!-- author-notes -->
+Changed to match the painted map:
+
+- The Turquish Bay was given as the northern limit. The north coast is on the Norswell Sea, and the Turquish Bay is on the west.
+- The Yokani Cliffs were said to form the whole eastern coast, with few towns there. The map paints them from Yaki, at y 181.5, to about y 204, which is about 180 miles.
+- Einazawa, Fataku, Kugotori, Okarisumaba, Shurinato and Tirawasun were called river mouths, inlets and bays. All six are painted as rivers.
+- Thorum was placed to the southwest. It is due south.
+- Shadowkeep was said to stand apart from the towns. The road from Tsukidate to Totoroki is painted beside it.

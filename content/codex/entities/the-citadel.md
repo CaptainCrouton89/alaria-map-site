@@ -2,7 +2,7 @@
 id: "3932"
 name: "The Citadel"
 entityType: ruins
-blurb: "A ruined limestone city on the largest of the Carcass Hills, abandoned for at least 3,000 years, with deep tunnels nobody has reliably mapped."
+blurb: "A ruined limestone city on the largest of the Carcasse Hills, abandoned for at least 3,000 years, with deep tunnels nobody has reliably mapped."
 coordinates: [97.17, 530.25]
 zoomLevel: 4
 sources: ["all_sections_formatted/Upoceax.md#L4519"]
@@ -12,9 +12,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Ancient ruined city-state in heart of Carcass Hills; coords [97,530] match 3929 [98,532]. Coherent."
+  notes: "Ancient ruined city-state in heart of Carcasse Hills; coords [97,530] match 3929 [98,532]. Coherent."
 ---
-The Citadel is a ruined city-state in the middle of the Carcass Hills. It has been abandoned for at least 3,000 years, and possibly much longer. Nobody remembers its original name, or whether it had one.
+The Citadel is a ruined city-state in the middle of the Carcasse Hills. It has been abandoned for at least 3,000 years, and possibly much longer. Nobody remembers its original name, or whether it had one.
 
 The builders set the city on top of the largest hill and cut part of it into the slope. They used the same white limestone that makes up the hills, so from a distance the ruins look like more hillside. Travelers have to come close before they can tell the worked stone from the natural rock.
 

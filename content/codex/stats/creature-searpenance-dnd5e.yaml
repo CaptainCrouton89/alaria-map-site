@@ -37,6 +37,6 @@ actions:
   - name: "Talon"
     text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage plus 3 (1d6) radiant damage."
   - name: "Sunder the Cord"
-    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target carrying a light source, a light-shedding magic item, or an active light-based blessing. *Hit:* 7 (1d8 + 3) radiant damage, and one such light the target carries is drained dark until the target finishes a short rest. The searpenance robs the carried light rather than the life, and beats clear once it has."
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target carrying a light source, a light-shedding magic item, or an active light-based blessing. *Hit:* 7 (1d8 + 3) radiant damage, and one such light the target carries is drained dark until the target finishes a short rest. A pilgrim's oath-light does not come back with a rest, because the searpenance has it. The searpenance robs the carried light rather than the life, and beats clear once it has."
   - name: "Reave the Light (Recharge 5–6)"
     text: "The searpenance looses the brightness it owes in a 30-foot cone of scouring glare. Each creature in the area must make a DC 14 Constitution saving throw, taking 27 (6d8) radiant damage on a failed save, or half as much on a success. A creature that fails can't regain hit points until the end of its next turn, and any light-based blessing or spell it is sustaining ends as the searpenance reaves the grace out of it."

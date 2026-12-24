@@ -38,12 +38,16 @@ The Giant Lands are characterized by hilly terrain, less dramatic than the surro
 
 #### Inhabitants
 
-The region is home to various giant populations, including the Güli mountain giants who inhabit the Gül Mountains. Most giants here are relatively peaceful, subsisting on hunting megafauna and large oxen.
+The region is home to various giant populations, including some clans of the Güli mountain giants, whose heartland is the Gül Mountains and the [[479]] on Clueanda. Most giants here are relatively peaceful, subsisting on hunting megafauna and large oxen.
 
-#### Enimogos
+#### Enimogos, the titan helmet and battleaxe
 
 Giant helmet and battleaxe, likely used by the titans, that have never sunk into the ground. Would be troublesome if Hykravones got ahold of them.
 
 #### Forges of Phlethageros
 
 Cyclops forges where 6 Cyclops rule together as joint owners, each specializing in a different skill. A huge mountain wall with magma flowing out. The Cyclops can wade straight through it unharmed. They can craft some of the best weapons in the world.
+
+<!-- author-notes -->
+- The titan helmet and battleaxe share the name Enimogos with the painted ruined capital in the Piktiniti Desert, on another continent (enimogos). The map does not mark the helmet and battleaxe.
+- The Gül Mountains are on Clueanda. The Güli in the Giant Lands are clans living away from that heartland (race-giant-guli).

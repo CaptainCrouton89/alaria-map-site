@@ -8,7 +8,7 @@ defense:
   acSource: "natural armor"
   hp: 133
   hitDice: "14d12 + 42"
-  speed: { walk: 10, burrow: 30 }
+  speed: { walk: 0, burrow: 10 }
 abilities: { str: 20, dex: 8, con: 16, int: 5, wis: 14, cha: 10 }
 saves: { con: 6, wis: 5 }
 skills: { perception: 5, stealth: 2 }
@@ -32,7 +32,7 @@ traits:
   - name: "Earth Glide"
     text: "The drownsand can burrow through nonmagical sand and loose earth without disturbing the surface it moves through. While submerged it has advantage on Dexterity (Stealth) checks and is indistinguishable from ordinary dune until it strikes."
   - name: "Dead Ground"
-    text: "The dunes within 20 feet of the drownsand are warped into a slow sink. That area is difficult terrain, and a creature that ends its turn there must succeed on a DC 16 Strength saving throw or be pulled 10 feet toward the drownsand and knocked prone as the sand gives under it. Any well, spring, or water-skin within that radius runs bone-dry."
+    text: "The dunes within 20 feet of the drownsand are warped into a slow sink. That area is difficult terrain, and a creature that ends its turn there must succeed on a DC 16 Strength saving throw or be pulled 10 feet toward the drownsand and knocked prone as the sand gives under it. Any water-skin within that radius runs bone-dry. Wells and springs fail over a much wider area: while the drownsand lives, those within about a day's travel dry up one after another over months or years."
 actions:
   - name: "Multiattack"
     text: "The drownsand makes two Sand-Drag attacks."

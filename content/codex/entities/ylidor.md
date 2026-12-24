@@ -1,9 +1,10 @@
 ---
 id: "838"
-name: "Ylidor"
+name: "Yelsdee"
+aliases: ["Ylidor"]
 entityType: town
 blurb: "An eastern town near the broken coastline."
-coordinates: [272, 184]
+coordinates: [271.73, 183.82]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2620"]
 relations:
@@ -15,3 +16,6 @@ review:
   notes: "Two sentences. Smoked fish + contempt for Catalina is a clean distinct identity."
 ---
 An eastern town near the broken coastline. Known for its smoked fish and quiet contempt for whoever rules in Catalina.
+
+<!-- author-notes -->
+- Ylidor corrected to Yelsdee, the painted spelling, and the pin moved from the water onto the town.

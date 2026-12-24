@@ -3,7 +3,7 @@ id: "creature-glarepace"
 name: "Glarepace"
 entityType: creature
 blurb: "A lean Sandreach pack-hunter that follows one animal through the worst heat of the day until it collapses, then moves in to kill it."
-tags: ["creature", "wastes", "predator"]
+tags: ["creature", "predator"]
 weight: standard
 atmosphere: dangerous
 relations:
@@ -27,7 +27,7 @@ One hunter follows the chosen animal while the rest of the pack lopes along wide
 
 The Glarepace depends on the climate of the Sandreach. The scour-flats there throw a blinding glare, and the midday heat can drop a laboring animal in hours. The packs hunt through the hottest part of the day on purpose, because that is when prey tires fastest and their own endurance gives them the greatest advantage. The Glarepace lives only in this country. On a temperate steppe the same pack would starve, because the animals there would not collapse from the heat.
 
-Glarepaces eat the smaller and weaker animals of the wastes: swarming vermin, strays and yearlings cut from the chimera herds, and above all the sick. An animal already growing thin from a load of parasite quills in its hide, or wasting under a parasite that rides on its back, will collapse sooner than a healthy one. A pack will trail such an animal for days, watching how badly it stumbles and waiting for it to fall.
+Glarepaces eat the smaller and weaker animals of the Sandreach: swarming vermin, faregusts, calves cut from the cisternback herds, and above all the sick. An animal already growing thin from disease, or from borers feeding under its hide, will collapse sooner than a healthy one. A pack will trail such an animal for days, watching how badly it stumbles and waiting for it to fall.
 
 ### The starving pack
 
@@ -41,25 +41,27 @@ The caravan-guards of the Sandreach know the exception. When a pack rushes an an
 
 *The early rush.* A waystation has had three Glarepace attacks in a month. All of them were frontal, and all were on healthy travelers. The keeper is baffled, because everything known about the animal says it does not hunt this way. Something has driven off the herds and the vermin the packs live on, and the packs are now desperate with hunger. Whatever did it is still out on the flats, and the attacks will go on until someone deals with it.
 
-*The host that founders.* A drover's prize ox has turned slow and strange, and a Glarepace pack is trailing the caravan at a distance, waiting for it to drop. The drover wants the pack gone and the ox saved, and does not know that both problems have one cause. A parasite is riding the ox under its hide and killing it, and the pack has noticed the animal weakening. If the parasite is found and removed in time, the ox may live and the pack will have no reason to follow.
+*The host that founders.* A drover's prize ox has turned slow and strange, and a Glarepace pack is trailing the caravan at a distance, waiting for it to drop. The drover wants the pack gone and the ox saved, and does not know that both problems have one cause. A borer has dug in under the ox's hide and is killing it, and the pack has noticed the animal weakening. If the borer is found and cut out early, the ox will live and the pack will have no reason to follow.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS / concept. CR4 skirmisher predator (B6 #3), the-wastes. A lean cursorial PACK predator whose method is persistence — it never sprints; it paces one cut-out animal through the day's killing heat, the pack spelling each other in relay, until the prey founders from heat and exhaustion, then closes. Role = skirmisher: high mobility, hit-and-run, runs down the failing. It eats the base of the food web (vermin, strays, the sick). The live lever: it reads weakness no one else can — a Glarepace pack on an animal is a sign the animal is already failing (e.g. parasite-ridden), and a pack hunting OUT of method (rushing healthy prey) is a read on the ecology having collapsed. Resolution beat: NONE. NO residue section.
+WHAT IT IS / concept. CR4 skirmisher predator (B6 #3) of the Sandreach. A lean cursorial PACK predator whose method is persistence — it never sprints; it paces one cut-out animal through the day's killing heat, the pack spelling each other in relay, until the prey founders from heat and exhaustion, then closes. Role = skirmisher: high mobility, hit-and-run, runs down the failing. It eats the base of the food web (vermin, strays, the sick). The live lever: it reads weakness no one else can — a Glarepace pack on an animal is a sign the animal is already failing (e.g. parasite-ridden), and a pack hunting OUT of method (rushing healthy prey) is a read on the ecology having collapsed. Resolution beat: NONE. NO residue section.
 
 LORE-COMPLICATION (load-bearing, §lore-complication). Rule: it never closes until prey founders. Inversion (grounded, named via the caravan-guards' lore): a STARVING pack breaks the pattern and rushes healthy prey — so an early rush is not boldness but desperation, and the more dangerous pack. Left unresolved.
 
-WHY HERE. originatedIn 3662 (Sandreach — the scour-zone of harsh glare; scout findings §4A). The glare/heat is the weapon: it hunts midday on purpose. Endemic — it would starve where nothing collapses on schedule. Canon consumed: Sandreach harsh-glare scour-zone; region-the-wastes radiation/heat. No daemon, no strand, no planar claim. (Note: pitchumbra also originatedIn 3662 — shared anchor is fine, different niche.)
+WHY HERE. originatedIn 3662 (Sandreach — the scour-zone of harsh glare; scout findings §4A). The glare/heat is the weapon: it hunts midday on purpose. Endemic — it would starve where nothing collapses on schedule. Canon consumed: Sandreach harsh-glare scour-zone and midday heat. No daemon, no strand, no planar claim. (Note: pitchumbra also originatedIn 3662 — shared anchor is fine, different niche.)
 
-DEDUP / WHAT IT IS NOT (acute cross-batch convergence — two CR4 wastes predators + a lean pack-predator live in the shared tree):
-- NOT creature-saltharrier (W10-2, CR4 skirmisher predator, the-wastes salt-crust flats). Explicit "what it is NOT" section in body: harriers STRIKE-AND-WHEEL and kill fast by repeated passes; the Glarepace NEVER strikes early, trades no wounds, and would lose a straight fight — it kills by OUTLASTING, not by speed. Different anchor (Sandreach glare vs salt-crust flats). Re-designed off an earlier "-harrier"/pack-marker concept precisely to clear Saltharrier.
-- NOT creature-wakegaunt (W10-1, lean Malstaris pack-predator that hunts by following its parasites' clot-MARKS to a bloom). Different biome (Wastes vs Malstaris); different method (persistence/heat-exhaustion vs scent-mark trail-following to a gathered pack); no marks, no bloom. Avoided head -gaunt (Wakegaunt) and -harrier (Saltharrier) entirely.
+DEDUP / WHAT IT IS NOT (acute cross-batch convergence — two CR4 desert predators + a lean pack-predator live in the shared tree):
+- NOT creature-saltharrier (W10-2, CR4 skirmisher predator, the salt-crust flats of Al G'hesh). Harriers STRIKE-AND-WHEEL and kill fast by repeated passes; the Glarepace NEVER strikes early, trades no wounds, and would lose a straight fight — it kills by OUTLASTING, not by speed. Different anchor (Sandreach glare vs salt-crust flats). Re-designed off an earlier "-harrier"/pack-marker concept precisely to clear Saltharrier.
+- NOT creature-wakegaunt (W10-1, lean Malstaris pack-predator that hunts by following its parasites' clot-MARKS to a bloom). Different biome (Sandreach vs Malstaris); different method (persistence/heat-exhaustion vs scent-mark trail-following to a gathered pack); no marks, no bloom. Avoided head -gaunt (Wakegaunt) and -harrier (Saltharrier) entirely.
 
-FOOD-WEB CROSS-REFERENCE. Preys the small base, hardest on the SICK — explicitly the quill-rusted (B6 #1 Rustquill) and the parasite-ridden, wasting hosts (B6 #5 Bloodsaddle; hook 3 + the "rider on its back" line cross-link both). Its run-down kills are cleaned by Wastes carrion-eaters (W10-2 Bonegorge by role). Vermin-swarms (W10-2 Duskseethe by role) are staple prey.
+FOOD-WEB CROSS-REFERENCE. Preys the small base, hardest on the SICK. Named Sandreach prey: creature-faregust, and calves cut from the Sandreach herds of creature-cisternback. Vermin are staple prey.
 
 EDGE (one, one direction): culture/originatedIn -> 3662. Verified region (scout §4A). Reverse NOT authored.
 
 NAME. "Glarepace" — glare (the Sandreach's killing glare, its weapon) + pace (the relentless coursing pace; its horror is that it keeps pace, never hurrying, until you fall). Head "-pace": grep-clean, 0 prior corpus use; not retired or at-2. (Glare- prefix also in Glarebound; prefix echo only, not a head collision.) Ledger-appended.
 
 STATBLOCK: glarepace-dnd5e-standard, CR4, role skirmisher. Medium beast, pack. walk 50; Relentless Pace (immune to march/heat exhaustion; never loses a paced target on open ground), Pack Tactics, Read the Stumble (advantage vs the exhausted/bloodied/prone — it hunts the failing), Founder's Lunge recharge (mobile hamstring of a tiring target, save at disadvantage if already exhausted), Bounding Stride bonus-action Dash (hit-and-run). All numbers by hand; statlint-clean target.
+
+CORRECTIONS. The page is now set wholly in the Sandreach: the prey are Sandreach animals, and the chimera herds, which live on the flats of Al G'hesh, are gone. The parasite in the third hook is an ordinary borer under the hide, and cutting it out early saves the ox. It is not a Rustquill or a Bloodsaddle, which both live in Al G'hesh.

@@ -8,11 +8,10 @@ zoomLevel: 5
 atmosphere: dangerous
 sources: ["all_sections_formatted/Rimihuica.md#L4816"]
 relations:
-  - { rel: spatial, kind: within, target: "3014" }
-  - { rel: spatial, kind: borders, target: "3066", note: "NE; the New Chimea coast where the crystals are landed" }
+  - { rel: spatial, kind: within, target: "3066" }
   - { rel: spatial, kind: borders, target: "manual-mpjrcf71-vystr", note: "S; the road delivers to Vystril, below the Tambrielle passes" }
 ---
-Hell's Paradise is the stretch of jungle the crystal caravans have to cross. Force crystals from the Crystalwatch platform are landed near New Chimus, New Chimea's capital. Many of the buyers are inland, in Vystrilik, which holds the Tambrielle passes, and in the markets beyond it. The caravans cross the Seawatch Mountains at Domri's Pass, come down to Oswald, and follow the river west for about sixty-five miles into this corridor. There they ford the Siber and turn back southeast to Vystril, another 110 miles away. Two shorter ways exist, and a loaded wagon can use neither. The straight road south from the coast runs past the Smokestack volcano, and heat sets the crystals off. The foothills west of the volcano are cooler, but the river south of Oswald runs there between steep, soft banks. The first ford with a firm bed and banks low enough for a full load is in the corridor. The place was named for its beauty and its danger. To the haulers, the paradise is the money. A single large crystal can outvalue the ship that would otherwise carry it, and the overland run avoids the long voyage around the cape to Garum and the portage on the Vortek River, where the pilots take a cut of every cargo. The hell is everything in between.
+Hell's Paradise is the stretch of jungle in southwestern New Chimea that the crystal caravans have to cross. Force crystals from the Crystalwatch platform are landed near New Chimus, New Chimea's capital. Many of the buyers are inland, in Vystrilik, which holds the Tambrielle passes, and in the markets beyond it. The caravans cross the Seawatch Mountains at Domri's Pass, come down to Oswald, and follow the river west for about sixty-five miles into this corridor. There they ford the Siber and turn back southeast to Vystril, another 110 miles away. Two shorter ways exist, and a loaded wagon can use neither. The straight road south from the coast runs past the Smokestack volcano, and heat sets the crystals off. The foothills west of the volcano are cooler, but the river south of Oswald runs there between steep, soft banks. The first ford with a firm bed and banks low enough for a full load is in the corridor. The place was named for its beauty and its danger. To the haulers, the paradise is the money. A single large crystal can outvalue the ship that would otherwise carry it, and the overland run avoids the long voyage around the cape to Garum and the portage on the Vortek River, where the pilots take a cut of every cargo. The hell is everything in between.
 
 The wealth does not belong to the road. It belongs to the two ends of it. Chimeyan brokers price the crystals before they ever leave the coast, and Vystril's warehouse-masters tax them again the moment they arrive. What passes through Hell's Paradise between those points is carried by hauler crews working for a cut and a hazard wage, and those crews do not, as a rule, get old. The last fixed stop before the corridor is Oswald, on the western side of the mountains, where a crew can resupply and hire on guides before the worst of it. Crews going home with empty wagons take the short road past the volcano and rest at Smokestack, the sulfur town on its slope.
 
@@ -36,7 +35,7 @@ Decision 3 (Emerald Coast wave): Hell's Paradise combines the crystal-transit co
 
 Canon anchors (all consulted, not reinvented):
 - Crystal Caverns crisis from crystal-caverns.md / emerald-coast.md: Force(Dynus)/Earth(Golus) intersection beneath New Chimea; crystals store directed force and "execute" when shattered; harvest is destabilizing the leylines; Cendoriln run underwater sabotage; Pelaendor carry warnings to coastal courts. Crystals surface at the Crystalwatch platform (crystal-caverns.md).
-- New Chimea (3066, read-only): Hell's Paradise is its SW border with Vystrilik; Smokestack = sulfur waystation town on the volcano, used by travelers and empty wagons but not by loaded crystal caravans; Siber River = NC's SW boundary. Referenced, not edited.
+- New Chimea (3066, read-only): Hell's Paradise is in its southwest, next to the border with Vystrilik; Smokestack = sulfur waystation town on the volcano, used by travelers and empty wagons but not by loaded crystal caravans; Siber River = NC's SW boundary. Referenced, not edited.
 - Vystrilik (manual-mpjrcf71-vystr, read-only): controls Tambrielle passes; caravans must use its routes; jungle-canoe + pack-train transshipment at Vystril warehouses.
 - Pelaendor (race-kendor-pelaendor): canon already grants them surface operation + "violence, while regrettable, is necessary for survival" — basis for the Oraendor escalation.
 
@@ -47,8 +46,9 @@ lore-complication applied: load-bearing rule "the richest road on the coast" inv
 Leyline care (world-systems-invariants): no new leyline asserted. Discharge framed via existing canon (crystals execute stored Force; corridor runs near the same Dynus current that feeds the caverns). No 'mind' leyline used.
 
 Cross-file edges wanted but NOT authored (targets read-only this wave) — flag for orchestrator:
-- New Chimea (3066) and/or Crystal Caverns (3030): a prose backlink naming Hell's Paradise as the overland crystal route would close the loop. Outbound borders edges to 3066 + vystrilik authored on THIS file only.
+- New Chimea (3066) and/or Crystal Caverns (3030): a prose backlink naming Hell's Paradise as the overland crystal route would close the loop. The outbound borders edge to vystrilik is authored on THIS file only.
 - Optional: economy edge Hell's Paradise -> Crystal Caverns (3030) if a "carries/tradesWith" semantics is wanted; left to orchestrator.
 - The caravan road now starts at a landing near New Chimus. It used to start at Garum, which is in Vystrilik, 179 miles east of the corridor and only 93 miles from Vystril.
 - The last stop before the corridor moved from Smokestack to Oswald, because Smokestack is about 100 miles east of the corridor on the map.
 - Loaded caravans go this far west to reach the first ford that can take them, which is also why the Oraendor wait there. The name comes from the beauty and danger of the place, as on new-chimea.
+- The page was filed under the Emerald Coast and bordered New Chimea. The map paints it inside New Chimea, west of the mountains, so New Chimea is now its parent.

@@ -21,24 +21,23 @@ Kadroka is a savanna region in southwestern Central Aboyinzu, dominated by open 
 
 #### Geography
 
-The landscape is classic African-style savanna: golden grass beneath wide skies, scattered acacia-like trees, and seasonal watering holes that draw both wildlife and settlement. The terrain rises gradually toward the Ramakemizi Mountains in the east and descends toward the coastal lowlands in the west (though Kadrokan territory does not reach the coast).
+The landscape is classic African-style savanna: golden grass beneath wide skies, scattered acacia-like trees, and seasonal watering holes that draw both wildlife and settlement. The terrain rises gradually toward the Remakemizi Mountains in the east and descends toward the coastal lowlands in the west (though Kadrokan territory does not reach the coast).
 
 **Key Features:**
-- **Ramakemizi Mountains**: Eastern boundary, separating Kadroka from the Dalizi Confederation
+- **Remakemizi Mountains**: Eastern boundary, separating Kadroka from the Dalizi Confederation
 - **Penor Syalki / Sokorgül**: Dense forests forming the northern and northwestern boundaries
 - **Bloodswamp**: Wetland in the southwest where multiple rivers converge
 - **Tythikerys**: Arid scrubland to the south, controlled by blood orcs
 
 #### River System
 
-The rivers of Kadroka drain generally southwest toward Bluesong Bay, though they pass through Tytheri territory before reaching the coast:
+The rivers of Kadroka drain southwest into the Royko, which crosses Tytheri territory and reaches the open sea south of Bluesong Bay:
 
-- **Noara River**: Major northern river, flowing south through the settled heartland
-- **Molotai River**: Feeds into the Royko from the Lonesome Lake region
-- **Hurikono**: Stream system in the north, joining the Molotai
+- **Moiatai River**: Feeds into the Royko from the Lonesome Lake region
+- **Hurikono**: Stream system in the north, joining the Moiatai
 - **Sikuri River**: Southern tributary joining the Royko at the Bloodswamp
-- **Royko River**: The main drainage, collecting all tributaries and flowing southwest through Tythikerys to the sea
-- **Lagasuki River**: Eastern river draining the Ramakemizi foothills
+- **Royko River**: The main river, flowing south through the settled heartland, collecting the others, and running southwest through Tythikerys to the sea
+- **Lagasuki River**: Eastern river draining the Remakemizi foothills
 
 #### Settlements
 
@@ -53,7 +52,7 @@ Kadroka is relatively densely settled for Central Aboyinzu, with a road network 
 
 **Towns:** Seyezka, Gaku, Eshesei, Skara, Toan
 
-**Villages:** Gomato, Noka, Tomgichi, Kandaki, Apuku, Ika, Jehikita, Bwaruta, Sira, and others
+**Villages:** Gomato, Noka, Tonigichi, Kandaki, Apuku, Ika, Ichikita, and others
 
 Settlement density decreases sharply toward the south and southwest, where Tytheri raids make permanent habitation dangerous.
 
@@ -61,7 +60,7 @@ Settlement density decreases sharply toward the south and southwest, where Tythe
 
 Wet and dry seasons dominate the annual cycle. The wet season brings flooding to low-lying areas (particularly near the Bloodswamp), while the dry season turns the grasslands golden and concentrates wildlife around permanent water sources.
 
-Temperatures are warm year-round, though the eastern highlands near the Ramakemizi Mountains are noticeably cooler.
+Temperatures are warm year-round, though the eastern highlands near the Remakemizi Mountains are noticeably cooler.
 
 #### Wildlife
 
@@ -72,3 +71,9 @@ More dangerous fauna include various magical beasts drawn to the leyline-adjacen
 #### Political Control
 
 For detailed political information, see the state entry for Kadroka in Nations & Powers. The region is ruled by the dragon Melekas from Ponoigari, with a mixed human-naga administration handling day-to-day governance.
+
+<!-- author-notes -->
+- Tonigichi, Ichikita and Remakemizi are spelled as painted (were Tomgichi, Jehikita and Ramakemizi).
+- The Royko reaches the open sea south of Bluesong Bay, as painted. The page used to send Kadroka's rivers to the bay.
+- The map letters the river through Seyezka and Ibasaka Royko River. The page used to call it the Noara. The Moiatai was spelled Molotai.
+- Bwaruta and Sira are gone from the village list. They are Bwarutana and Siraza, painted east of the border.

@@ -43,7 +43,7 @@ DEDUP / WHAT IT IS NOT (acute cross-batch convergence risk — checked live agai
 - NOT my own B6 #5 (Bloodsaddle): that is a LARGE buried ambush blood-DRINKER that rides one megafauna host for a season. Rustquill is tiny, ranged, spreads a contagion across many small hosts, drinks nothing of note. Opposite scale and method (the brief's required "tiny ranged blight-spitter vs large ambush blood-drinker" split).
 - NOT a tick/leech: it doesn't attach to feed; it plants brood + rot and leaves.
 
-FOOD-WEB CROSS-REFERENCE. Its quill-sick, foundering hosts are exactly the failing prey B6 #3 (Glarepace) coursers trail and run down first (named in Glarepace's "host that founders" register). Beasts the rust kills are cleaned by Al G'hesh carrion-eaters (W10-2 Bonegorge by role). A Bloodsaddle-ridden, wasting apex is prime ground for rust infestation.
+FOOD-WEB CROSS-REFERENCE. Beasts the rust kills are cleaned by Al G'hesh carrion-eaters (W10-2 Bonegorge by role). A Bloodsaddle-ridden, wasting apex is prime ground for rust infestation.
 
 EDGE (one, one direction; reverse computes): culture/originatedIn -> manual-mpkmfw20-zmzyd. Verified region (scout findings §4A). Reverse NOT authored.
 
@@ -54,3 +54,5 @@ STATBLOCK: rustquill-dnd5e-standard, CR1, role artillery. Tiny monstrosity. Rang
 PROSE REWRITE. The "not a marker and it serves no hunter" line quoted under DEDUP is no longer in the body, which now describes the Rustquill positively; the design distinction from Clotspit/Wanspit still holds. The salvager's-rash hook now states that burning the sores out cures the rust, taken from the statblock's Rust-Blight trait.
 
 Al G'hesh is a desert on the surface and has no radiation. The Wastes, under the world, are a different place.
+
+Statblock: hp 14 = 4d4 + 4, because a Tiny creature uses d4 hit dice.

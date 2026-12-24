@@ -13,7 +13,7 @@ relations:
 review:
   aiWritten: true
 ---
-Morgrad is the largest city in [[3859|Malo Kon Greikh]]. It stands on a river that comes down from the [[3888|Xeltri Plateau]] and joins the [[manual-mpihb2cl-27ncu|Xcraya]] a day's walk to the south. Its houses are heaped stone under roofs of whole tree trunks, and its grain fields run along both banks for miles. In the middle of the city is a hall with no doors, where the chief gives a meal every evening to anyone who comes.
+Morgrad is the largest city in [[3859|Malo Kon-Greikh]]. It stands on a river that comes down from the [[3888|Xeltri Plateau]] and joins the [[manual-mpihb2cl-27ncu|Xcraya]] a day's walk to the south. Its houses are heaped stone under roofs of whole tree trunks, and its grain fields run along both banks for miles. In the middle of the city is a hall with no doors, where the chief gives a meal every evening to anyone who comes.
 
 ### The chief's table
 

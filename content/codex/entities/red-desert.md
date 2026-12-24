@@ -14,13 +14,13 @@ The Red Desert covers the arid northern reaches of Sestros. Its sands are rich i
 
 ### Geography
 
-The desert covers roughly 400 square miles. The Shepherds' Stones border it to the northeast, the savannah grasslands to the south, and the coast to the west. Most of it is flat, broken by occasional rock outcroppings and by dry wadis that flood briefly during the winter rains. The iron in the sand makes it rust-red by day, and the color deepens as the sun goes down.
+The desert is about 115 miles from west to east and 125 from north to south, more than 10,000 square miles. The Shepherds' Stones border it to the northeast, the savannah grasslands to the south, and the coast to the west. Most of it is flat, broken by occasional rock outcroppings and by dry wadis that flood briefly during the winter rains. The iron in the sand makes it rust-red by day, and the color deepens as the sun goes down.
 
 ### Climate
 
 Summer heat will kill an unprotected human who stays out in it for long. The Shailin of Sestros enter the desert only in winter, when a brief rainy season brings up grass for their flocks. By late spring they have all gone back south.
 
-Water is scarce. A few permanent springs come out of the rock near the Shepherds' Stones, and in certain places a shallow well will reach groundwater. Travelers who do not know where these are can die of thirst on the crossing.
+Water is scarce. One river crosses the desert, from the western Shepherds' Stones to the coast at Lurza. It flows during the winter rains and is a dry bed for the rest of the year. A few permanent springs come out of the rock near the Shepherds' Stones, and in certain places, some of them in the river's bed, a shallow well will reach groundwater. Travelers who do not know where these are can die of thirst on the crossing.
 
 ### Inhabitants
 
@@ -37,3 +37,5 @@ The desert also limits how far Sestros spreads north. The Shailin could settle t
 <!-- author-notes -->
 - Directions checked against the painted map. The Shepherds' Stones lie northeast of the desert (the text said north), and the range's central and eastern stretches have Sestran towns south of them, with no desert between. The page therefore says only a force crossing the western end would have to cross the desert; it used to say any invader from the north would.
 - Spelling of the daemon's name changed from "Talresses" to "Talressses" to match the daemon's own page.
+- Size corrected from 400 square miles to the extent of the painted red ground.
+- The river is painted from the Shepherds' Stones to the sea at Lurza. That it is seasonal was invented to fit the page's scarce water and winter floods.

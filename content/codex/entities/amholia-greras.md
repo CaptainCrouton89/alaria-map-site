@@ -40,7 +40,7 @@ What the queen wants the elves have learned not to ask — though her stake is p
 
 #### Laeroth Esori
 
-The confederation's sacred meeting ground sits within Amholia Greras, at a site geometrically centered between the three capitals. Trails from Jien Asari, Ishla'Anore, and Thillesari converge here.
+The confederation's sacred meeting ground sits within Amholia Greras, at a site geometrically centered between the three capitals. Trails from Jien Asari, Ishl Anore, and Thillesari converge here.
 
 Laeroth Esori is covered in detail in its own entry. In brief: it is one of the safest places in the world, enchanted over millennia, where the ancestors witness all agreements.
 

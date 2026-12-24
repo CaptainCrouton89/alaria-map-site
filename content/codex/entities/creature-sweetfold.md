@@ -21,7 +21,7 @@ The ogres who once held the plateau kept sweetfold in check. Since their civiliz
 
 ### Telling it from real meadow
 
-Real alpine meadow covers great reaches of the plateau, and brennox herds and bands of travelers cross it daily without harm. Sweetfold grows in patches through that ordinary grass, with the same flowers and the same turf. Most people cannot tell the two apart until they are standing on it.
+Real alpine meadow covers great reaches of the plateau, and herds of wild oxen and bands of travelers cross it daily without harm. Sweetfold grows in patches through that ordinary grass, with the same flowers and the same turf. Most people cannot tell the two apart until they are standing on it.
 
 The people who still cross the plateau learn the signs. A sweetfold patch is slightly too green for the season, and it stays still when the wind moves the grass around it. It smells like the rest of the meadow, only sweeter and heavier, more like the inside of a warm room than a cold mountainside. It also looks unusually inviting to lie on, which experienced travelers treat as a warning. Those who miss the signs and bed down on it are gone by morning.
 
@@ -54,7 +54,7 @@ CANON. Xeltri Plateau = id 3888 ("a broad elevated tableland in the northern Gia
 
 WHAT THE OGRES FARMED IT FOR — ANSWER (mystery has an answer). The ogres farmed sweetfold for its lure-resin: the restful exhalation, harvested and reduced, is a potent sedative/anesthetic — they used it in medicine and in humane slaughter of their own megafauna stock, keeping the plant fenced and cropped so it never closed on a person. When the civilization fell the fences failed and the crop reverted to wild predation. GM-facing; the "What the ogres knew" hook pays this off in the ruins.
 
-EDGE (one, one direction; reverse computes): culture/originatedIn → 3888 (Xeltri Plateau, verified place). Endemic-origin edge, the correct kind for a place-bound flora. REJECTED culture/worships → daemon-drom-the-patient-mountain (offered in the seed): a plant "worshipping" a daemon overreaches — sweetfold is biological, with no cult or rite; originatedIn is the honest relation. Prose names the Xeltri Plateau, the ogres, brennox for readability; no second edge.
+EDGE (one, one direction; reverse computes): culture/originatedIn → 3888 (Xeltri Plateau, verified place). Endemic-origin edge, the correct kind for a place-bound flora. REJECTED culture/worships → daemon-drom-the-patient-mountain (offered in the seed): a plant "worshipping" a daemon overreaches — sweetfold is biological, with no cult or rite; originatedIn is the honest relation. Prose names the Xeltri Plateau and the ogres for readability; no second edge.
 
 DEDUP / WHAT IT IS NOT. The "what it is NOT" contrast is placed EARLY (section 2, "Not the grass it grows among") — deliberately varying the slot from the other batch entries (anti-convergence action #1). Distinct from existing plants (only ents developed per method §3): sweetfold is not a tree/treant and not mobile-as-a-walker — it is a carnivorous LURE-MEADOW, the §3 "lure-flora / ambush-vines" way in. Distinct from any swamp lure (it is dry alpine, altitude-exploiting). Name "Sweetfold" = sweet (the lure) + fold (it folds over the sleeper); head -fold, grep-clean, distinct from batch heads (-wend/-ox/-arrow/-leech) and from banned/reserved heads. No -bound, no daemon-title.
 
@@ -62,7 +62,7 @@ RESIDUE. NONE (deliberately — keeps batch residue ≤2: brennox + skarrow carr
 
 RESOLUTION BEAT. None of the four banned beats. Resolution is a clean kill (burn the crown — it does NOT regrow from roots, deliberately AVOIDING beat (i)'s "clearing buys a season"); the scale problem is "too many patches to burn them all," a logistics lever, not a self-renewal beat. No rescue-clock, no corpse-seeds-next.
 
-FOOD-WEB (highland cluster): takes what lies down — the brennox calves and travelers that the altitude, the cold, the faintleech (creature-faintleech), or a skarrow's harrying have already worn to exhaustion; it is the plateau's patient bottom-feeder on everything the high country wears out. Cross-referenced with creature-brennox, creature-faintleech, creature-skarrow.
+FOOD-WEB (highland cluster): takes what lies down — the ox calves and travelers that the altitude and the cold have already worn to exhaustion; it is the plateau's patient bottom-feeder on everything the high country wears out.
 
 STATBLOCK: sweetfold-dnd5e.yaml, CR4. mods/saves(con5)/skills(stealth3 expertise, perc3)/HP(76≈9d10+27)/passive(13)/Lure DC13(=8+2+3 CON)/grapple DC14(=8+2+4 STR), fire vulnerability, computed by hand; statlint --strict clean.
 
@@ -70,3 +70,4 @@ PROSE PASS. The tableland road hook keeps the original descendants among the sur
 
 CHANGED FACTS.
 - The statblock's speed is now 0, because a patch creeps only a few feet a season.
+- The herds that cross the plateau are wild oxen. Brennox graze only the titan-grave pastures of the Farlands.

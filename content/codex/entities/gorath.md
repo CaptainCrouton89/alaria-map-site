@@ -52,7 +52,7 @@ The Lucenia is Gorath's spine, flowing south from the Myjornis Mountains through
 
 The Droaz runs roughly parallel, further east, draining the Purlin Hills and central Jungles of Titania. The Droaz valley is Gorath's logging heartland; the great bloodwood and ironwood groves that supply the empire's construction and export industries cluster along its banks. Log rafts float downstream to coastal mills and export docks.
 
-The Torga drains the southeastern jungle between the Bata Nujo and Deserted Hills, emptying near the eastern coast. The youngest of Gorath's river corridors, the Torga valley has been actively settled over the past three generations as the empire pushes toward Nashua. It carries heavy military traffic alongside colonial barges and commerce.
+The Torga drains the southeastern jungle between the Bata Nujo and Deserted Hills, and reaches the sea at Ageito, on the southern coast. Its lowest stretch, below Aviz, is called the Sharma River. The youngest of Gorath's river corridors, the Torga valley has been actively settled over the past three generations as the empire pushes toward Nashua. It carries heavy military traffic alongside colonial barges and commerce.
 
 #### The Hill Regions
 
@@ -66,7 +66,7 @@ Bata Nujo Hills east of the Droaz mark the transition to the expanding frontier,
 
 The Deserted Hills run along Gorath's eastern edge as a natural buffer with Nashua. The name is misleading: they are sparsely populated rather than empty, the result of difficult terrain and proximity to the active front. Military outposts watch for Ix'Vasyla incursions; the few civilians here are stubborn settlers or those who benefit from reduced imperial attention.
 
-Jungles of Titania fill the heart of Gorath between the Lucenia and Droaz, the empire's central jungle expanse and the original territory from which Gorathi power spread. See that entry for detail.
+Jungles of Titania fill the heart of Gorath between the Poison Hills and the Droaz, with the Lucenia running through the middle. They are the empire's central jungle expanse and the original territory from which Gorathi power spread. See that entry for detail.
 
 #### The Wilds Between
 
@@ -76,3 +76,5 @@ The jungle sustains Gorath: its timber, its exotic resources, its very identity 
 
 <!-- author-notes -->
 - Sea of Selagos was misspelled Selegos.
+- The Jungles of Titania used to lie between the Lucenia and the Droaz. The map letters them from the Poison Hills across the Lucenia toward the Droaz, as their own page says.
+- The map letters the lowest stretch of the Torga as the Sharma River and brings it to the sea at Ageito. The page used to end it near the eastern coast.

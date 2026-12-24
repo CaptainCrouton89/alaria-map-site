@@ -10,7 +10,7 @@ relations:
   - { rel: culture, kind: originatedIn, target: "340", note: "a scavenger pack of the Gilded Plains that trails the plain's large killers to their leavings" }
 role: skirmisher
 statblocks:
-  - { id: gristleskulk-dnd5e-standard, system: dnd5e, label: "Standard", cr: 3 }
+  - { id: gristleskulk-dnd5e-standard, system: dnd5e, label: "Standard", cr: 1 }
 review:
   aiWritten: false
   action: keep
@@ -34,7 +34,7 @@ A pack will finish off one kind of living prey, which is a straggler that the hi
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS / NICHE. CR3 skirmisher, niche scavenger, weight standard, biome grass (Gilded Plains, east). Skirmisher role = a fast hit-and-run striker (Snatch and Bolt bonus-action Disengage/Dash; single Worrying Bite, no Multiattack — the pack supplies the math). Live lever: a skulk pack's behavior is a readable forecast — they gather where a kill is about to happen, and they reach corpses first. Skeleton (open negative-def → Reading the kill → What it is not → Hooks ×2) shares no order with #1/#2/#4/#5.
+WHAT IT IS / NICHE. CR1 skirmisher, niche scavenger, weight standard, biome grass (Gilded Plains, east). Skirmisher role = a fast hit-and-run striker (Snatch and Bolt bonus-action Disengage/Dash; single Worrying Bite, no Multiattack — the pack supplies the math). Live lever: a skulk pack's behavior is a readable forecast — they gather where a kill is about to happen, and they reach corpses first. Skeleton (open negative-def → Reading the kill → What it is not → Hooks ×2) shares no order with #1/#2/#4/#5.
 
 ECOLOGY / FOOD-WEB. Shadows the apex's herd-kills, snatches-and-bolts, fights over scraps, finishes hidefret-bled stragglers nothing else has claimed. Cannot make a kill — waits for the killers. Cross-referenced IN PROSE (named): trails the stillswell to its carcasses (link #3→#5), reads the hidefret-bloom and finishes hidefret-bled stragglers (link #3→#2), reads the gorsewhirr-flush silence among the plain's signs.
 
@@ -48,4 +48,6 @@ RESIDUE / BEAT. NO death-residue; resolution beat = none.
 
 NAME. "Gristleskulk" = gristle (the scrap-meat it works) + -skulk (its furtive, snatch-and-flee manner; also a collective for a group of foxes/jackals). Naming-head -skulk: grep-clean, 0 prior slug uses, distinct within batch, not retired/at-2; appended to the repo ledger Wave 10 block.
 
-STATBLOCK. gristleskulk-dnd5e-standard, CR3, PB+2. Reflavored jackal/dhole: Pack Tactics + Carrion Sense (smell advantage, winds kills miles off) + Snatch and Bolt (BA Disengage/Dash, the skirmisher signature) + Worrying Bite (1d8+3, +1d6 on prone/bloodied). HP 52 = 8d8+16 (con+2·8); skills perception 3 (wis1+PB2), stealth 5 (dex3+PB2); darkvision 60; passive 13; all hand-computed. Statlint --strict clean.
+STATBLOCK. gristleskulk-dnd5e-standard, CR1, PB+2. Reflavored jackal/dhole: Pack Tactics + Carrion Sense (smell advantage, winds kills miles off) + Snatch and Bolt (BA Disengage/Dash, the skirmisher signature) + Worrying Bite (1d8+3, +1d6 on prone/bloodied). Small, HP 44 = 8d6+16 (con+2·8); skills perception 3 (wis1+PB2), stealth 5 (dex3+PB2); darkvision 60; passive 13; all hand-computed. Statlint --strict clean.
+
+SIZE. The statblock was Medium with 52 hit points. It is now Small, to match a body the size of a jackal. Its challenge rating is 1, was 3, because one skulk has 44 hit points and a single bite.

@@ -33,7 +33,7 @@ Prospectors have searched the hills and the surrounding Cerulean Crests ever sin
 
 This section is for the GM. Meus was real, and so was his copper, but it had already been refined. He had stumbled on an abandoned mining site of the Vetharak civilization, the pre-human builders whose ruins stand throughout the highlands. They extracted copper here for the works that channeled the dreams of the titan sleeping beneath the Thundering Mountains. The sheets and nuggets were refined metal they left behind when they abandoned the site.
 
-The site still exists, buried under centuries of sediment in a narrow canyon in the eastern Cerulean Crests. It is also a dream-node, a place where the titan's dream-energy gathers, and the refined copper is saturated with that energy. Extended exposure causes vivid hallucinations and disorientation, and eventually a waking dream from which victims don't return. This is what killed the expedition. Meus and his people died of exposure in the canyon while their minds wandered the titan's dreams, and their minds are still there.
+The site still exists, buried under centuries of sediment in a narrow canyon in the eastern Cerulean Crests. It is also a dream-node, a place where the titan's dream-energy gathers, and the refined copper is saturated with that energy. Extended exposure causes vivid hallucinations and disorientation, and eventually a waking dream from which victims don't return. This is what killed the expedition. Meus and his people died of exposure in the canyon while their minds wandered the titan's dreams. The charged copper caught their spirits as they died and has held them in the dream ever since.
 
 A party that finds the deposit gains a supply of dream-touched copper. It could be valuable for certain kinds of magic, or it could be used to enter the titan's dream-space deliberately. The site is also evidence of the Vetharak civilization, and it could lead a party to the city of Vetharak itself.
 
@@ -59,3 +59,4 @@ The Jackal Mountains rise to the east, and the Hills of False Rubies, known for 
 - The painted map puts the Cerulean Crests and the River of Petals west of the hills, not south, and the main Jackal range east of them, not north.
 - Size, from the map: about forty miles by thirty, replacing "roughly forty square miles".
 - The travelers here come from the Titan Stairs by way of Stone Ford. The Chull Lands are far to the west and off this route.
+- What holds the expedition: the dream-charged copper caught their spirits at the moment of death. If the copper is melted or its charge is drained, they cross to Celestia, and any whose true name nobody remembers end for good.

@@ -45,3 +45,5 @@ RESIDUE. NONE (forbidden on footnote weight).
 RESOLUTION BEAT = NONE. A bloodglut is ordinary vermin: kill the swarm, scrub the stone, and it is gone. The encounter is the swarm itself and the damage it does to the rite while it feeds — a straight extermination, not a logistics puzzle.
 
 NAME: `Bloodglut` is the naming hook for a clot that eats blood. Head `-glut` is fresh within this batch; corpus check still sees existing `Slagglut`, so this is a one-off in a live branch and must be tracked as a Wave-11 naming proposal.
+
+FEEDING ORDER: the goreflense feeds first, on the victim. The bloodglut follows on the floor spill, and the other scavengers follow the bloodglut. This matches creature-goreflense.

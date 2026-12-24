@@ -33,10 +33,13 @@ Anu'Itiklik is home to the Atowatowa, a confederation of caribou-herding clans w
 
 The Atowatowa are fiercely territorial and deeply suspicious of outsiders. This xenophobia is more than cultural isolationism. They guard secrets they believe are too dangerous for the outside world. The peaks to their northwest, where the planar border between Material and Celestia grows thin, are sacred ground. The mining operations in the Anderegnons represent an existential threat to everything the Atowatowa hold holy.
 
-Their caribou herds follow the lichen across Anu'Itiklik in seasonal migrations, ranging as far as the Senaveer Mountains in spring where special high-altitude lichen grows. Caribou fed on this mountain lichen grow enormous, up to fourteen feet at the shoulder, and are reserved for clan leaders and war-chiefs.
+Their caribou herds follow the lichen across Anu'Itiklik in seasonal migrations, ranging as far as the Senaveer Mountains in spring where special high-altitude lichen grows. Caribou fed on this mountain lichen grow enormous, up to fourteen feet at the shoulder, and are reserved for clan leaders and war-chiefs. They are raised in Djokun, the clans' one permanent city, in a sheltered valley of the Nysanna Range.
 
 #### The Wind-Roads
 
 Despite the chaos of the surface winds, the Atowatowa have mapped what they call the Wind-Roads: channels of relatively predictable airflow that snake across Anu'Itiklik. Travelers who know these roads can move faster and more safely than those who fight against the wind. The Wind-Roads shift with the seasons, and keeping track of their current positions is a specialized knowledge passed down within certain families.
 
 Outsiders who enter Anu'Itiklik without guides usually die within days, either frozen, lost, or simply worn down by the wind until they can no longer stand.
+
+<!-- author-notes -->
+- Djokun and its caribou come from djokun.md.

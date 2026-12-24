@@ -33,9 +33,9 @@ The Deep Maw is fully conscious, and it takes care over who gets away. Survivors
 
 ### What people know of it
 
-Few people have reported seeing the Deep Maw, because most who reach it die there. The Mez settlements and the Nykthos expeditions share a saying about the place: "The deep galleries are the deep galleries, and you either come back or you don't." The Deep Maw is what they are talking about. The few survivors all describe the same order of events. The corridor went silent first, and then the way out was gone. After that they lost everything else around them.
+Few people have reported seeing the Deep Maw, because most who reach it die there. The Aqueandrekons clans and the Nykthos expeditions share a saying about the place: "The deep galleries are the deep galleries, and you either come back or you don't." The Deep Maw is what they are talking about. The few survivors all describe the same order of events. The corridor went silent first, and then the way out was gone. After that they lost everything else around them.
 
-Expeditions that stay in the shallower galleries are mostly safe from it. The danger is to those that push down toward the old ritual chambers and the rumored Lyzine caches, because the Deep Maw's corridor lies among them. A party that keeps searching there will eventually walk into it.
+Expeditions that stay in the shallower galleries are mostly safe from it. The danger is to those that push down toward the old ritual chambers and the packs and gear that lost expeditions are rumored to have left there, because the Deep Maw's corridor lies among them. A party that keeps searching there will eventually walk into it.
 
 The depths of Nykthos also hold the Unmade, a half-erased remnant left by the Nilus working that canceled the leyline. The Unmade grows fainter every year. The Deep Maw is a living animal at full strength.
 
@@ -63,3 +63,5 @@ NAME / ID / FILES: id creature-the-deep-maw and stat id the-deep-maw-dnd5e-stand
 BEAT: none; no self-renewal, no rescue-clock, no corpse-seeds, no disgorge. The resolution is pure evasion and pressure-mapping, and corpses do not remain.
 
 PROSE REWRITE: the public section "What it is not" was removed. Its facts moved: the Unmade comparison is under "What people know of it", and the Quakeburrow comparison opens "How it hunts". The dedup reasoning above still holds.
+
+FACTS CHANGED. Mez and the Lyzine are on Ve, about 2,760 miles from Nykthos, so the saying now belongs to the Aqueandrekons clans, who keep watch on the caves (caves-of-nykthos), and the Lyzine caches became gear left by lost expeditions. The statblock lost its burrow speed and its Rend (it digs no tunnels and has no limbs), gained Crush, and has Intelligence 8 because it plans who escapes. To fit CR 9 it has 175 hit points (was 229), no resistance to weapon damage, and no legendary actions or Legendary Resistance.

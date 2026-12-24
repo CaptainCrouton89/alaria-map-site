@@ -35,7 +35,7 @@ During summer, the tribes establish temporary camps along the river valleys. The
 
 #### The Palace's Shadow
 
-The Palace of Flickering Lights stands at the northern edge of Tyror Miig, where the plains give way to the Ver Kanis headwaters. The Rakiten don't camp within sight of it. They don't hunt near it. They pretend it isn't there.
+The Palace of Flickering Lights stands on the western side of Tyror Miig, where the plains give way to the Ver Kanis headwaters. The Rakiten don't camp within sight of it. They don't hunt near it. They pretend it isn't there.
 
 The angels inside pretend the same about them. It's worked for a thousand years.
 
@@ -44,3 +44,6 @@ The angels inside pretend the same about them. It's worked for a thousand years.
 The grass conceals more than buffalo. **Tyror cats**—tawny predators the size of ponies—hunt the herds and occasionally take isolated elves. The tall grass makes them nearly invisible until they're already moving. Rakiten hunters learn to read the grass-patterns that indicate a cat's presence, but mistakes still happen.
 
 During dry summers, fire is the greater threat. A single spark can ignite miles of grass in hours. The Rakiten have learned to use fire as a tool—controlled burns clear old growth and drive game—but uncontrolled fires have destroyed entire camps and scattered tribes for seasons.
+
+<!-- author-notes -->
+- The Palace of Flickering Lights is on the western side of Tyror Miig, as painted. The page used to put it at the northern edge.

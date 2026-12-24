@@ -1,33 +1,44 @@
 id: coalcrow-dnd5e-standard
 system: dnd5e
 variant: standard
-label: "Coalcrow"
-subtitle: "Medium beast, unaligned"
+label: "Coalcrow Flock"
+subtitle: "Medium swarm of Tiny beasts, unaligned"
 defense:
   ac: 15
   acSource: "natural armor"
-  hp: 85
+  hp: 84
   hitDice: "13d8 + 26"
   speed: { walk: 10, fly: 60 }
 abilities: { str: 12, dex: 18, con: 14, int: 6, wis: 14, cha: 8 }
 saves: { dex: 7, wis: 5 }
 skills: { perception: 5, stealth: 7 }
 damageResistances:
-  - "fire"
+  - "fire, bludgeoning, piercing, slashing"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "prone"
+  - "restrained"
+  - "stunned"
 senses: { darkvision: 60, passivePerception: 15 }
 languages: ["—"]
 cr: 6
 traits:
+  - name: "Swarm"
+    text: "The flock can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny bird. The flock can't regain hit points or gain temporary hit points."
   - name: "Flyby"
-    text: "The Coalcrow doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+    text: "The flock doesn't provoke opportunity attacks when it flies out of an enemy's reach."
   - name: "Flock Tactics"
-    text: "The Coalcrow has advantage on an attack roll against a creature if at least one other Coalcrow is within 5 feet of the creature and isn't incapacitated."
+    text: "The flock has advantage on an attack roll against a creature if at least one other Coalcrow Flock is within 5 feet of the creature and isn't incapacitated."
   - name: "Banked Down"
-    text: "The glow along the Coalcrow's feathers can be banked at will. While banked, it has advantage on Dexterity (Stealth) checks made to hide in dim light, ash, or smoke."
+    text: "The flock can bank the glow along its feathers at will. While banked, it has advantage on Dexterity (Stealth) checks made to hide in dim light, ash, or smoke."
 actions:
   - name: "Multiattack"
-    text: "The Coalcrow makes two Cinder-Beak attacks."
+    text: "The flock makes two Cinder-Beak attacks."
   - name: "Cinder-Beak"
     text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) piercing damage plus 3 (1d6) fire damage."
   - name: "Cinder Screech (Recharge 5–6)"
-    text: "The Coalcrow throws back its head and blasts live cinders from its gullet in a 15-foot cone. Each creature in that area must make a DC 13 Constitution saving throw. On a failure, a creature takes 21 (6d6) fire damage and is blinded until the end of its next turn; on a success, it takes half damage and isn't blinded."
+    text: "The birds throw back their heads and blast live cinders from their gullets in a 15-foot cone. Each creature in that area must make a DC 13 Constitution saving throw. On a failure, a creature takes 21 (6d6) fire damage and is blinded until the end of its next turn; on a success, it takes half damage and isn't blinded."

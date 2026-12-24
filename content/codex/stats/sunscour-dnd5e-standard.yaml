@@ -62,6 +62,6 @@ lair:
     text: "Tracks, markers, and the firm gravel of the crossing within the lair are scoured away; until the next initiative count 20, creatures relying on a trail or landmark to navigate the lair have disadvantage on the check."
 regionalEffects:
   - name: "The Held Road"
-    text: "While Sunscour haunts a waste, the firm crossings through it are choked with standing haze and driven sand; overland travel through the region takes twice the normal time and a caravan that pushes through loses its bearings without a guide who knows the dunes blind."
+    text: "While Sunscour haunts a waste, the firm crossings through it are choked with standing haze and driven sand. Overland travel through the region takes twice the normal time. The one crossing Sunscour has settled on is closed: carts cannot pass it while the storm stands there, and the way around is soft sand that kills a caravan in high summer."
   - name: "The Kept Dunes"
     text: "Things Sunscour has buried lie preserved bone-dry in the deep lee of the dunes it tends — water-skins still stoppered, strongboxes, bodies whole — findable by anyone who can read where the storm returns. Should Sunscour be destroyed, the haze lifts and the crossings clear over the course of 1d10 days, but what it buried stays buried until dug out."

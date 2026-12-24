@@ -29,4 +29,5 @@ The Ios side is gentler: the Koilos forest comes down to rocky beaches, with occ
 - Occasionally, something large moving beneath the surface, probably whales, probably
 
 <!-- author-notes -->
-- Seacleft is the region's name on its own page. The distance to the elven kingdoms is measured to the Vokas Pendi, about 330 miles.
+- Seacleft is the region's name on its own page. The distance to the elven kingdoms is measured to the Vokas Pendl, about 330 miles.
+- Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.

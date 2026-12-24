@@ -27,7 +27,7 @@ It does not work alone, exactly, though it commands nothing. Where a Crustgear h
 
 ### What lives off it
 
-A seized automaton is a larder. The Gnawrust, the ash-picker that dens in the spire-rubble of Hermelia's Spires, comes for the warm metal in a Crustgear's core and strips a downed one to the frame in a night, and a Crustgear that has lost an arm to a Gnawrust holds its hall one-armed without noticing the lack. Worse for it is the Verdigrime, the corrosion-rot that does not wait for the machine to fall — it creeps into a working Crustgear through the rust already eating it, settles in the joints, and herds the captured frame at its own slow purpose, so a hall that should hold one warden sometimes holds a Crustgear walking a route no Shtaneres mage-wright ever assigned.
+A seized automaton is a larder. The Gnawrust, the ash-picker that dens in the spire-rubble of Hermelia's Spires, comes for the warm metal in a Crustgear's core and strips a downed one to the frame in a night, and a Crustgear that has lost an arm to a Gnawrust holds its hall one-armed without noticing the lack. Worse for it is the Verdigrime, the corrosion-rot that does not wait for the machine to fall. It creeps into a working Crustgear through the rust already eating it and settles in the joints. The rot also eats through the crust that fuses the legs to the flagstones, so the captured frame comes free of the floor and shuffles slowly away from its post, herded by the Verdigrime. A hall that should hold one warden sometimes holds a Crustgear walking a route no Shtaneres mage-wright ever assigned.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -46,4 +46,6 @@ EDGE: culture/originatedIn → 3677 (Shtaneres, verified). One direction. Distin
 
 NAMING-HEAD: "Crustgear" — head -gear (assigned D1), prefix crust- (corrosion crust). Grep-0 on disk. -gear unused in corpus.
 
-STATBLOCK: crustgear-dnd5e-standard.yaml, CR 1/4, PB +2. Slam +3 (3 bludgeoning), Grind the Arc reaction (punish a cross), Seized Post + Immutable Form + Lost Clearance traits. hp 16 = 3d8+3 avg 16.5; flat 3 = conMod(+1)×3. passivePerception 9 = 10 + wisMod(−1). Statlint --strict clean.
+STATBLOCK: crustgear-dnd5e-standard.yaml, CR 1/4, PB +2. Grasping Arm +3 (1d8+1 bludgeoning), Grind the Arc reaction (punish a cross), Seized Post + Immutable Form + Lost Clearance traits. hp 16 = 3d8+3 avg 16.5; flat 3 = conMod(+1)×3. passivePerception 9 = 10 + wisMod(−1). Statlint --strict clean.
+
+CHANGED FACT. A Crustgear infested by a Verdigrime comes free of the floor, because the rot eats through the crust fusing its legs. This is made up here, so that the walking Crustgear on `creature-verdigrime` works. In the statblock a fused Crustgear has speed 0. Seized Post stops applying to an infested one, which has a speed of 5 feet.

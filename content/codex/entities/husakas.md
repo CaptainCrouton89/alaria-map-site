@@ -62,7 +62,7 @@ Some people drink on purpose, because they carry grief, guilt or memories they c
 
 ### Geography
 
-Husakas takes up the southeastern Kunagi. It runs about 300 miles from the Kunagi Hills to the Spotted Forest, and about 150 miles from north to south. The deeper Dunes lie to the north, including the approaches to Benshu's Promise. To the northeast is the Spotted Forest, where the desert gives way to savanna. The fossil hills of Gyerekas mark the southern edge, with the Ishnit Jungles beyond them. To the west are the main Kunagi Hills, with the ruin of Sandskull at their southern end.
+Husakas takes up the southeastern Kunagi. It runs about 300 miles from the Kunagi Hills to the Spotted Forest, and about 150 miles from north to south. The deeper Dunes lie to the north, including the approaches to Benshu's Promise. To the northeast is the Spotted Forest, where the desert gives way to savanna. The fossil hills of Gyerekas mark the southern edge, with the Ishnit Jungles beyond them. To the west are the Kunagi Hills, with the ruin of Sandskull at their northern end.
 
 Most of the country is sand. The dunes range from gentle swells to towering crescents, broken by rocky outcrops and by old channels that carry water only in season. Cursed water is found throughout. There are a few clean sources, usually deep wells that draw on water from beyond the region's borders, but there is no reliable way to tell clean water from cursed.
 
@@ -100,3 +100,4 @@ The next pilgrimage is due in 47 years. Some clans have already begun choosing t
 - The Weeping Wells supply clean water. The curse erases all personal memories at once, while language, skills and general knowledge survive, as the original account specifies. The Memory Pool at the House takes only the memory a pilgrim offers (`house-of-the-scorpion.md`).
 - Husakas was described as about 200 miles of the southwestern Dunes. On the painted map it is in the southeast, about 300 miles by 150, measured by its landmarks because no border is painted.
 - The red dust comes from `race-human-husakas.md`. The corpse-reader's count comes from `daemon-skuznek.md`.
+- Sandskull is painted north of the Kunagi Hills lettering. The page used to put it at the hills' southern end.

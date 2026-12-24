@@ -2,7 +2,7 @@
 id: "1754"
 name: "Wanderlands"
 entityType: region
-blurb: "The Wanderlands form the long southern peninsula of Aboyinzu—a great curved finger of land stretching southward into the South Sea."
+blurb: "A country of plains, moors, hills and old forest in northern Aboyinzu, between the South Sea and the Thundering Mountains."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1754/banner.webp
 coordinates: [352, 465]
 zoomLevel: 1
@@ -20,32 +20,32 @@ review:
 ---
 ### Geography
 
-The Wanderlands form the long southern peninsula of Aboyinzu, a great curved finger of land stretching southward into the South Sea. This diverse region is characterized by rolling plains, scattered forests, and rugged hill country, distinct from both the savannas of Central Aboyinzu to the north and the ancient rainforests of the Elderwilds to the east.
+The Wanderlands lie in the north of Aboyinzu, between the South Sea and the Thundering Mountains. From their northwestern corner the Donclik Peninsula runs out into the sea. This diverse region is characterized by rolling plains, scattered forests, and rugged hill country, distinct from both the savannas of Central Aboyinzu to the west and the ancient rainforests of the Elder Wilds to the east.
 
 #### Boundaries and Position
 
-- **North**: Central Aboyinzu and the interior savanna
-- **East**: The Elderwilds peninsula; the South Sea separates them at the southern extent
-- **South**: The South Sea
-- **West**: Western coastline; the South Sea curves around the peninsula
+- **North**: The South Sea
+- **East**: The Elder Wilds, beyond Thrumbling Bay
+- **South**: The Thundering Mountains, with the Dalizi Highlands beyond them
+- **West**: Donclik Sound and the Deadloop, with Echem Yiakraxes on the far shore
 
 #### Terrain
 
 The Wanderlands encompass several distinct zones:
 
 **The Cursed North:**
-- **Donclik Peninsula**: A windswept finger of land extending into Donclik Sound, uninhabitable due to Donclik's Curse
+- **Donclik Peninsula**: A windswept finger of land running northwest from the mainland, between Donclik Sound and the South Sea, uninhabitable due to Donclik's Curse
 - **Donclik Sound**: Cursed waters that draw the unwary to drown
-- **Grendel Inlet**: A shallow, useless waterway separating the peninsula from the mainland
-- **The Troughs**: Tidal gorges on the peninsula's western edge, rich with shipwreck salvage
-- **Serisa's Palace**: Ruins of a pirate queen's fortress on the northern islands, guarded by kraken spawn
+- **Grendel Inlet**: A shallow, useless waterway running inland from Donclik Sound, between the Eshire Moors on the west and the base of the peninsula on the east
+- **The Troughs**: Tidal gorges at the western tip of the Eshire Moors, rich with shipwreck salvage
+- **Serisa's Palace**: Ruins of a pirate queen's fortress at the northwestern end of the Donclik Peninsula, guarded by kraken spawn
 
 **The Moors and Hills:**
 - **Eshire Moors**: Boggy moorland along the western mainland
 - **Karik Hills**: Barren hills east of Grendel Inlet
 - **Argum Hills**: Low hills on the Donclik Peninsula's eastern bulge
 - **Gray Hills**: Hills in central Grendenheim
-- **Snakefoot Hills**: Prominent range south of Grendenheim
+- **Snakefoot Hills**: Prominent range west of Grendenheim
 
 **The Pastoral Heart:**
 - **Grendenheim**: Open meadowlands, the only relatively safe area, wandered by Wispen halfling nomads
@@ -64,13 +64,13 @@ The Wanderlands encompass several distinct zones:
 The Wanderlands have no permanent settlements for good reason:
 
 - **The North** is cursed. Donclik's Curse prevents anyone from staying on the peninsula or its surrounding waters for more than a few days without being drawn to drown.
-- **The West** borders Echem Yiakraxes, Terrogone killing grounds that no sane person crosses.
+- **The West** faces Echem Yiakraxes across the water, Terrogone killing grounds that no sane person crosses.
 - **The East** belongs to Ziru and the ancient Dragonsong forests. The dragon tolerates no intrusion near Dragon's Gate.
 - **The Center** (Grendenheim) is the only area where extended habitation is possible, and even there, the Wispen halflings choose to wander rather than settle.
 
 #### Relationship to the South Sea
 
-The South Sea lies to the west of the Elderwilds and north of the Wanderlands peninsula. This body of water separates the Wanderlands/Elderwilds region from the eastern Shacklands. The peninsula's position could make it a major waypoint for maritime traffic, if not for the curse, the dragon, and the Terrogones.
+The South Sea lies to the north of the Wanderlands and the Elder Wilds and separates them from the eastern Shacklands. The position of the Wanderlands could make them a major waypoint for maritime traffic, if not for the curse, the dragon, and the Terrogones.
 
 ### Political Climate
 
@@ -124,3 +124,8 @@ Dragon's Gate offers:
 - Ziru as gatekeeper: she can be negotiated with, but the price is always steep
 - The question that haunts the brave: what is on the other side, and why does it want to come through?
 - Potential planar connections for campaigns dealing with portals, other realms, or dragon origins
+
+<!-- author-notes -->
+- The Wanderlands used to be a peninsula running south into the South Sea, with Central Aboyinzu to the north. The map has the South Sea on the north and the Thundering Mountains on the south.
+- The Troughs used to be on the Donclik Peninsula, and the Snakefoot Hills south of Grendenheim. The map paints the Troughs at the western tip of the Eshire Moors and the hills to the west of Grendenheim.
+- Serisa's Palace used to be on northern islands. The map paints it on the northwestern end of the Donclik Peninsula, joined to the rest by land.

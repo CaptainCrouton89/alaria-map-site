@@ -16,7 +16,7 @@ languages: ["—"]
 cr: 1
 traits:
   - name: "Mirage-Drawn"
-    text: "The fleethaze has disadvantage on saving throws against any effect that presents water, an oasis, or deep shade — including a noonmirage's Promise of Water. A driven herd will run itself to ruin toward a vision none of the other beasts of the dunes will chase."
+    text: "The fleethaze has disadvantage on saving throws against any effect that presents water, an oasis, or deep shade — including a noonmirage's Promise of Water. A driven herd will run itself to ruin chasing the mirage."
   - name: "Skittish"
     text: "When the fleethaze or a creature it can see within 30 feet takes damage, the fleethaze can move up to half its speed as a reaction, without provoking opportunity attacks."
 actions:

@@ -71,11 +71,11 @@ The goblins claim the hills and the foggy slopes around them. In certain seasons
 
 Moon Goblins do not trade or negotiate. Every attempt to communicate with them has failed, and the Dalizi still argue over whether the goblins cannot understand or simply refuse to answer.
 
-Deception Creek rises in these hills and flows southeast toward the coast. It vanishes underground repeatedly along the way and presumably reaches the sea.
+Deception Creek rises in these hills and flows southeast toward the coast. It vanishes underground repeatedly along the way, comes up for the last time a few miles from the coast, and runs into the sea.
 
 ### Surrounding country
 
-The Misty Valley lies to the northeast, where the fog drains toward the sea. The Banesnap Hills are to the east, above the Shipwreck Coast. The Hills of Tharoz lie to the northwest, toward the Wanderlands. To the southwest, the Marrow Valley leads along the western slopes of the Elder Mountains and gives travelers a way around the Jackal Mountains into the central highlands.
+The Misty Valley lies to the northeast, where the fog drains toward the sea. The Bonesnap Hills are to the east, above the Shipwreck Coast. The Hills of Tharoz lie to the northwest, toward the Wanderlands. To the southwest, the Marrow Valley leads along the western slopes of the Elder Mountains and gives travelers a way around the Jackal Mountains into the central highlands.
 
 <!-- author-notes -->
 - The page placed the Hills of Tharoz to the northeast in one passage and to the north in another. The painted map draws them northwest of the range, so they are now northwest.
@@ -84,3 +84,4 @@ The Misty Valley lies to the northeast, where the fog drains toward the sea. The
 - The Marrow Valley route follows the west side of the Elder Mountains as drawn on the map and described in elder-mountains.md.
 - Length, from the map: about 170 miles, replacing eighty.
 - The Marrow Valley leads to the central highlands. The page said the western highlands.
+- Deception Creek reaches the sea, as painted and as on deception-creek.md.

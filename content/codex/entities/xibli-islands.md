@@ -2,7 +2,7 @@
 id: "4355"
 name: "Xibli Islands"
 entityType: region
-blurb: "A scattered archipelago east of the Aikon Tidal Islands, where the inhabitants have built their entire culture around competitive gift-giving."
+blurb: "A scattered archipelago east of the Alkron Tidal Islands, where the inhabitants have built their entire culture around competitive gift-giving."
 coordinates: [93, 200]
 zoomLevel: 4
 tags: ["archipelago", "geography"]
@@ -16,14 +16,14 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Gift-economy archipelago, coherent & on-theme. Geography matches map: W of Aikon Tidal Islands (4175), N open water, E toward mainland/Tarkhon coast. Lengthy with padded Military/Festival sections but internally consistent specific worldbuilding, not generic filler. Could trim length but content keeps."
+  notes: "Gift-economy archipelago, coherent & on-theme. Geography matches map: E of Alkron Tidal Islands (4175), N open water, E toward mainland/Tarkhon coast. Lengthy with padded Military/Festival sections but internally consistent specific worldbuilding, not generic filler. Could trim length but content keeps."
 ---
-A scattered archipelago east of the Aikon Tidal Islands, where the inhabitants have built their entire culture around competitive gift-giving. The Xibli don't trade; they give, and the giving creates debts that shape every relationship.
+A scattered archipelago east of the Alkron Tidal Islands, where the inhabitants have built their entire culture around competitive gift-giving. The Xibli don't trade; they give, and the giving creates debts that shape every relationship.
 
 ### Position
 
-The Xibli Islands occupy waters between the Aikon Tidal Islands and the Sea of Merchants:
-- **West**: The Aikon Tidal Islands
+The Xibli Islands occupy waters between the Alkron Tidal Islands and the Sea of Merchants:
+- **West**: The Alkron Tidal Islands
 - **East**: The Sea of Merchants and the Tarkhon coast
 - **South**: Sheîr's northern reaches
 - **North**: Open water toward Phyndarr Sound

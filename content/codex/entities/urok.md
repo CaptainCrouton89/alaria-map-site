@@ -61,7 +61,7 @@ The Siddaneas River runs through the eastern part of Pyrgion Forest. People in S
 
 Dense rainforest covers the northeastern peninsula of Urok. It is split by the Firespine, a fissure where the Yolus fire leyline breaks the surface and fire spirits emerge. The Neka gnomes live here in a confederacy of five villages: Tyunigogo, Hyhi, Kanamazi, Yanayazi and Sygozoki. Much of their culture is built around negotiating with the spirits.
 
-The Neka guard their territory and trade with foreign ships only at Tyunigogo. They sell fire-resistant materials and flame-touched metalwork from Sygozoki, where spirits power the forges. The Nekanzi Jungle entry covers the villages, the Firespine and Neka society in detail.
+The Neka guard their territory. They trade with foreign ships only at Tyunigogo's harbor, an inlet on the east coast about 50 miles from the village. They sell fire-resistant materials and flame-touched metalwork from Sygozoki, where spirits power the forges. The Nekanzi Jungle entry covers the villages, the Firespine and Neka society in detail.
 
 <!-- author-notes -->
 - River courses follow the painted map of Urok. The southeast journey on the Freolian is upriver from the direction of Deadwater Bay, and the Myestrones drain separately to Anemone Sound. The Vyandrik runs from the heights around Xi Chin through Wister Valley and meets the Prelapon at the coast north of Shenchen Forest. The Expation runs north, west of Deadwater Bay. Phiona Bay receives the Thyogres from the east and the Suverain from the south. The previous descriptions in urok, tethryn-mountains, pearly-mountains and phiona-bay would put boats on the wrong rivers.

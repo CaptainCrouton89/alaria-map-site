@@ -2,12 +2,12 @@ id: loftcap-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Loftcap"
-subtitle: "Small plant, unaligned"
+subtitle: "Tiny plant, unaligned"
 defense:
   ac: 11
   acSource: "no natural armor"
-  hp: 22
-  hitDice: "5d6 + 5"
+  hp: 21
+  hitDice: "6d4 + 6"
   speed: { walk: 5, fly: 20, hover: true }
 abilities: { str: 6, dex: 14, con: 12, int: 1, wis: 8, cha: 3 }
 damageVulnerabilities:

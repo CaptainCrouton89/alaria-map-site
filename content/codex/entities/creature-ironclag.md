@@ -23,9 +23,9 @@ The loop is narrow and therefore easy to trigger. A live breach, open pressure l
 
 It eats by the smallest measure: one warm rivet, one lock washer, one shiver of steel plating. When its patch is wrong, it abandons the edge and drifts to the next open seam.
 
-The old forges still make its table of prey and danger. Cogmites and sumpgrip crews strip what it drops, and salvage crews on the slab-underside now wait for a quiet beat before stepping inside any repair ring, because a stalled Ironclag cluster can still drive itself into a room as if the room were the forges.
+The old forges still make its table of prey and danger. Stray cogmites eat what the Ironclag drops, and salvage crews on the underside of the forge islands now wait for a quiet beat before stepping inside any repair ring, because a stalled Ironclag cluster can still drive itself into a room as if the room were the forges.
 
-Not a Cogmite, which files locks and gears for resale and ignores repair loops, and not a Clinkerswab, which sweeps intruders toward the drop; this one seals only an opening and treats everyone else as temporary weather.
+A cogmite eats worked metal and ignores repair loops, and a Clinkerswab sweeps intruders toward the drop. The Ironclag only seals openings, and it treats everyone else as temporary weather.
 
 ### Hooks
 
@@ -51,3 +51,5 @@ EDGE (one outward, one direction): cosmology/inhabits -> plane-celestial-forges.
 RESIDUE: Footnote craft gets no full residue section; the operational risk is immediate while the loop is active, and any residue is ordinary pin-scrap.
 
 STAT-CHECK STATUS: `ironclag-dnd5e-standard` prepared to pair with this file; stats computed manually to CR0.5. No spellcaster traits included, so no caster DC/attack required.
+
+FACTS CHANGED: cogmites eat the dropped metal and sell nothing. The page used to name sumpgrip crews, but a sumpgrip is a mindless cave ooze. The salvage crews work the underside of the forge islands, because the slab is the Material Plane.

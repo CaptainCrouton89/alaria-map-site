@@ -27,7 +27,7 @@ traits:
   - name: "Reads the Road"
     text: "The milemarshal sorts everything on its route into cargo and road-agents. A creature that travels its way unhurried, with no weapon drawn, is read as cargo and escorted unharmed — even guided to the next waystone. A creature that blocks the route, flanks the column, or draws steel on the road is read as a road-agent and attacked until it leaves the route or is down."
   - name: "Unswerving Tread"
-    text: "The milemarshal cannot be turned from its surveyed route by persuasion, illusion, or fear, and it never tires. Walls and warbands have been routed around rather than stopped; it has been keeping the same line across every biome the road once crossed for longer than anyone now alive can say."
+    text: "The milemarshal cannot be turned from its surveyed route by persuasion, illusion, or fear, and it never tires. It does not go around an obstacle: it stops at whatever blocks the surveyed line and strikes anyone who crowds it until the line is clear. It has been keeping the same line across every biome the road once crossed for longer than anyone now alive can say."
 actions:
   - name: "Multiattack"
     text: "The milemarshal makes two Haft-Strike attacks."

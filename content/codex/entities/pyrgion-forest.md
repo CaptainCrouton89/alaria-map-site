@@ -23,4 +23,4 @@ The Siddaneas River provides the main route through Pyrgion. Deru'or, Fonirisxes
 The forest itself is less sacred than Kumi Wood—no special rituals for timber harvest, no particular patron claiming it. But it's still Xothic territory, and the settlements maintain temples to all Seven. Travelers passing through will find the faith omnipresent even in the frontier.
 
 <!-- author-notes -->
-- The river through Pyrgion is the Siddaneas, as on the map. The Meilaenias runs farther east.
+- The river through Pyrgion is the Siddaneas, as on the map. The Miclaenius runs farther east.

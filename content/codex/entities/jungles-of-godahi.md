@@ -21,7 +21,7 @@ The Jungles of Godahi fill the eastern basin of the [[2857|Innerrim]], roughly 3
 
 Mountains stand on most sides of the basin. The Green Mountains are to the north, between the jungle and the lowlands around Micah Inlet. The Seawatch and Tambrielle ranges are to the east, the Cloud Mountains to the south, and the Myjornis Mountains to the southwest.
 
-Several of the main rivers meet at a small lake near the middle of the basin, below the [[3022|Cascades of Ygg]], the most sacred place in the jungle. The Nuodyak comes down from the north and the Greenflow from the west. The Vorlek leaves the lake eastward, is joined by the Siber from the northeast, and runs on through Vystrilik. The Ellis Gozwa leads south into Eoga. The Hekat drains the far west by a course of its own.
+Several of the main rivers meet at a small lake near the middle of the basin, below the [[3022|Cascades of Ygg]], the most sacred place in the jungle. The Nuodyak comes down from the north and the Greenflow from the west. The Vorlek comes west out of Vystrilik and is joined by the Siber, from the northeast, just before it reaches the lake. The Ellis Gozwa leaves the lake and runs south into Eoga. The Hekat drains the far west by a course of its own.
 
 ### Climate and terrain
 
@@ -33,10 +33,11 @@ Where the ground drains poorly there are large marshes, and they are often more 
 
 Thick undergrowth and dangerous animals slow even experienced jungle travelers to 10 to 15 miles a day on foot. Most goods move by canoe and barge on the rivers.
 
-The jungle exports rare hardwoods, spices, medicinal plants, dyes, feathers, pelts, and venoms. They go down the rivers to ports on the coast, and from there to markets across Alaria.
+The jungle exports rare hardwoods, spices, medicinal plants, dyes, feathers, pelts, and venoms. Canoes take much of this up the rivers to Vystril, and pack trains carry it over the Tambrielle passes. Flatboats carry the goods down the Vortek River. Two days above Garum the crews pay the river pilots and carry every load around the falls. At Garum they load the goods onto ships bound for markets across Alaria.
 
 <!-- author-notes -->
 - The map spells the river Ellis Gozwa, not Ellis Cozwa.
 - The five states are now on innerrim only, and the falls on cascades-of-ygg.
 - The southwestern range was spelled Mylornir. The map and its own page have Myjornis.
 - The map has the Nuodyak, Greenflow, Vorlek and Ellis Gozwa meet at the lake by the Cascades.
+- The Siber and the Vorlek used to run east toward the coast. The map has both flow west to the lake at the Cascades of Ygg, so exports now cross the passes to the Vortek, as on vystril.md and vortek-river.md.

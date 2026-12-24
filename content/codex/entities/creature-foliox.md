@@ -52,7 +52,7 @@ FOOD-WEB CROSS-LINKS (named in prose) — crops the ink/mildew/mold bloom the ve
 
 NO RESIDUE (honest — an ordinary carcass; the keepers butcher it; "the beasts are eaten down" states it in-clause). NO banned beat.
 
-DEDUP — no near-neighbor conflict (it is the only mundane grazer/livestock in the Zylogmus bestiary). No name-mechanics, no spirit-strand, no undeath. Kept to this note at standard weight (no dedup header — there is no confusable neighbor to disambiguate, unlike the pryscribe/gallowstride pair).
+DEDUP — the tallowclerk (creature-tallowclerk) is the other grazing herd animal kept in Zylogmus. Foliox are kept to eat mold, and tallowclerks are bred for fat to feed the braziers. No name-mechanics, no spirit-strand, no undeath. Kept to this note at standard weight (no dedup header).
 
 EDGE — culture/originatedIn → region-zylogmus-eternus (verified id; mandated region edge for endemic archive fauna). Reverse not authored.
 

@@ -37,4 +37,3 @@ She dismisses some questions as sentiment, and the confederation's survival may 
 Changes made in the prose pass:
 
 - The blurb said Myrelin had half-arranged terms "with Deo Esari." Her understanding is with a minority faction of the Titanic Priesthood, per the body of this page, faction-titanic-priesthood.md and laeroth-esori.md.
-- Not settled: this page, lenora.md, illron.md and upoceax.md have Lenora outvoted two to one. laeroth-esori.md says all three kingdoms must agree on any binding decision.

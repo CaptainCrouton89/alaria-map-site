@@ -14,7 +14,7 @@ A rugged north-south ridge in the central Westwilds, the Desendrum range marks t
 
 #### Geography
 
-The Desendrum stretch roughly 120 miles from the Grelli Hills in the north to the approaches of Grieb territory in the south. The range averages 20-30 miles wide, with peaks reaching 3,000-4,000 feet—high enough to catch weather and channel winds, but low enough that determined travelers can cross at many points.
+The Desendrum stretch roughly 150 miles from the open plains in the north to the approaches of Grieb territory in the south. The range averages 20-30 miles wide, with peaks reaching 3,000-4,000 feet—high enough to catch weather and channel winds, but low enough that determined travelers can cross at many points.
 
 **The Spine**: The central ridge is rocky and exposed, a weathered backbone of ancient stone that has resisted the erosion that smoothed the surrounding terrain. Local legend claims the Spine is the skeleton of a dead titan, which accounts for its unnatural straightness.
 
@@ -45,3 +45,7 @@ The Desendrum create their own weather patterns, forcing moisture from westerly 
 #### Why It Matters
 
 The Desendrum are a natural barrier that shapes trade, migration, and politics throughout the central Westwilds. They separate the Walking Forest's influence from the eastern plains, channel travel through predictable routes, and provide refuge for those who want to avoid the orc states' attention.
+
+<!-- author-notes -->
+- The range is about 150 miles long on the painted map. The page used to say 120.
+- The Grelli Hills are about 145 miles west of the northern end. The page used to name them as that end.

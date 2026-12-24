@@ -18,7 +18,7 @@ The Salt Flats mark where the Luquihn Desert meets the Gindrik Sea—a blinding 
 The Flats occupy the northeastern corner of the Luquihn Desert, bounded by:
 - **North**: The Gindrik Sea coastline, with the Strymün Isles offshore
 - **East**: The open water of the Gindrik Sea
-- **South**: The Bone Hills, rising from the salt like the spine of some buried leviathan
+- **Southwest**: The Bone Hills, rising from the salt like the spine of some buried leviathan
 - **West**: The endless dunes of the Luquihn Desert proper
 
 The salt crust varies in thickness and stability. Near the coast, it's firm enough to support wagons and even small structures. Further inland, treacherous thin patches conceal brine pools that can swallow the unwary. Seasonal flooding during winter storms deposits new salt layers and reshapes the terrain annually.
@@ -41,3 +41,4 @@ The Bone Hills provide a different resource entirely—ancient fossils and occas
 
 <!-- author-notes -->
 - The Strymün Isles are north of the Salt Flats, as painted.
+- The Bone Hills are southwest of the flats, as painted. The page used to say south.

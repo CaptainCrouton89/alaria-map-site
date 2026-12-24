@@ -1,12 +1,16 @@
 ---
 id: "833"
-name: "Highwater & Lowwater"
+name: "Highwater"
+aliases: ["Highwater & Lowwater"]
 entityType: town
-blurb: "Twin towns on opposite banks of a tidal estuary."
-coordinates: [264, 177]
+blurb: "A lakeside town in the hills of northern Tornia, joined by river and road to its rival, the port of Lowwater."
+coordinates: [264.1, 176.9]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2602"]
 relations:
   - { rel: spatial, kind: within, target: "398" }
 ---
-Twin towns on opposite banks of a tidal estuary. Highwater sits on the bluffs; Lowwater floods at king tides and has adapted accordingly—buildings on stilts, boats tied to second-floor balconies. The rivalry between them is generations old and mostly friendly.
+Highwater stands beside a small lake in the hills of northern Tornia. A river and a road join it to Lowwater, the port at the river's mouth, about 33 miles away. Boats bring up the cargo that Lowwater unloads from seagoing ships. The rivalry between the two towns is generations old and mostly friendly.
+
+<!-- author-notes -->
+- This page covered Highwater and Lowwater as twin towns on opposite banks of an estuary. The map paints them about 33 miles apart. Lowwater, with its floods and balconies, has its own page.

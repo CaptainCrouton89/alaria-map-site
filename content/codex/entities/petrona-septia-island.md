@@ -11,4 +11,7 @@ sources: ["all_sections_formatted/Upoceax.md#L35"]
 relations:
   - { rel: spatial, kind: within, target: "3342" }
 ---
-A major island in the Seacleft Coast containing the states of Ios and Moigos, as well as the city-state of Rilyn. The Screech Peaks mountain range divides the island, with Ios on the southwestern side and Rilyn in Puma Wood forest on the northeastern slopes.
+A major island in the Seacleft Coast containing the states of Ios and Moigos, as well as the city-state of Rilyn. The Screech Peaks mountain range divides the island, with Ios on the southwestern side and Rilyn in Pumawood forest on the northeastern slopes.
+
+<!-- author-notes -->
+- Pumawood is the painted spelling. The page used to have Puma Wood.

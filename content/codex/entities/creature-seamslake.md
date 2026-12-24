@@ -23,7 +23,7 @@ In the Caves of Nykthos, seamslakes live along the same passages as the wickbloo
 
 ### Dealing with one
 
-For a delving party, the danger is in where they put their hands. A seamslake that is brushed by mistake grabs the limb, drags it into the crack, and begins dissolving the skin. A weapon used against it pits and fails within a turn. The ooze resists both the torches and the cold that a cave crew carries, and starving it out takes too long to be useful.
+For a delving party, the danger is in where they put their hands. A seamslake that is brushed by mistake grabs the limb, drags it into the crack, and begins dissolving the skin. A weapon used against it pits with every blow and falls apart after about five. The ooze resists both the torches and the cold that a cave crew carries, and starving it out takes too long to be useful.
 
 The best defense is to check the wall before touching it. A damp seam weeping in otherwise dry rock is more often a seamslake than water, and so is a mineral vein that looks too glossy for the stone around it. The deep-clans of the Aqueandrekons throw a stone at a doubtful seam before they set a palm to it. On open floor, away from its seams, a seamslake is slow and nearly helpless, so a party that can draw one out of the rock has the advantage.
 
@@ -51,3 +51,5 @@ FOOD-WEB CROSS-REF (required within the cave cluster): wickbloom (slot 1, light-
 EDGE (one, one direction; reverse computes): culture/originatedIn → "916" (Caves of Nykthos). Verified target resolves. No reverse authored.
 
 NAME — "Seamslake": seam (the stone cracks it lives in) + slake (to quench/dissolve; also the slaking of lime, an apt acid image). Grep-clean. Not a reserved naming-head. No bold, straight quotes, definitional opening, hard burstiness, no rule-of-three, no scholar hedge.
+
+CORRECTION: a weapon is destroyed at a −5 penalty, after five blows, as in the statblock. Hit dice are 7d8 + 14 (45), to match Medium size.

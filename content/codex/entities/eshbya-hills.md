@@ -20,11 +20,11 @@ The Eshbya Hills lie west of the main Kelder range, in the transitional zone bet
 
 The southern harvesting disaster struck the Eshbya Hills hardest. The villages of Novranas, Salenial, and Myrth all had to be evacuated when workers began showing symptoms: wasting sickness, skin discoloration, children born wrong.
 
-The specific cause remains sealed in priesthood archives. What's known publicly is that certain titan remains in this region were contaminated with something worse than disease: it spread through contact and persisted across generations.
+The specific cause remains sealed in priesthood archives. The public record gives no cause for the sickness. People blame tainted titan remains and believe the sickness spread by touch. The villagers fell ill from drinking contaminated water from springs and shallow groundwater. Some of their descendants still suffer a milder form of the wasting.
 
 #### Current State
 
-The villages still stand. The priesthood maintains warning markers at every approach. The contamination may have faded after two centuries, or it may be waiting. No one has been willing to test it.
+The villages still stand. The priesthood maintains warning markers at every approach. It lets people think the contamination may have faded after two centuries. It has not, and it never will. The priesthood's leaders know this from a survey they keep secret, which covers all the ground poisoned in the [[event-titan-contamination|Southern Wasting]].
 
 Occasionally, desperate treasure-hunters or scholars petition the priesthood for permission to explore the ruins. They are refused. The priesthood's position is that the abandoned lands remain closed until someone develops a reliable way to detect and neutralize the contamination. No such method exists.
 
@@ -35,3 +35,6 @@ Occasionally, desperate treasure-hunters or scholars petition the priesthood for
 - **Myrth**: Processing settlement where raw bone was prepared for transport.
 
 All three are intact, frozen in time. Personal belongings remain where they were left. The evacuation was orderly but permanent.
+
+<!-- author-notes -->
+- The contamination's spread through water and its permanence follow event-titan-contamination.md and person-esorin.md. The page used to leave open whether it had faded.

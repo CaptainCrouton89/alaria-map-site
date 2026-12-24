@@ -13,7 +13,7 @@ relations:
 review:
   aiWritten: true
 ---
-Many of the giants on the council of Egzahd used to rule somewhere else. When a chief in [[3859|Malo Kon Greikh]] is overthrown and gets away alive, he usually comes here, with his family and whoever is still loyal to him. The city is on the [[manual-mpihb2cl-27ncu|Xcraya]] where the road leaves the river and divides, one branch going to [[3857|Khurgril]] and the other to [[3882|Ulbrizil]], and it is a long way from the cities that do most of the overthrowing.
+Many of the giants on the council of Egzahd used to rule somewhere else. When a chief in [[3859|Malo Kon-Greikh]] is overthrown and gets away alive, he usually comes here, with his family and whoever is still loyal to him. The city is on the [[manual-mpihb2cl-27ncu|Xcraya]] where the road leaves the river and divides, one branch going to [[3857|Khurgril]] and the other to [[3882|Ulbrizil]], and it is a long way from the cities that do most of the overthrowing.
 
 ### Those who came
 

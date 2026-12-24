@@ -6,8 +6,8 @@ subtitle: "Tiny construct, unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 18
-  hitDice: "4d6 + 4"
+  hp: 17
+  hitDice: "5d4 + 5"
   speed: { walk: 20, climb: 20 }
 abilities: { str: 8, dex: 14, con: 12, int: 4, wis: 10, cha: 3 }
 damageResistances:

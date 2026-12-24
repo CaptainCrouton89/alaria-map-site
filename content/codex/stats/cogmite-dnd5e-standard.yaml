@@ -26,7 +26,7 @@ traits:
   - name: "Immutable Form"
     text: "The Cogmite is immune to any spell or effect that would alter its form."
   - name: "Winds Down"
-    text: "Away from the frozen clockwork stack it was made in, the Cogmite slows in still air. After an hour with no worked metal moving within 30 feet it goes dormant, indistinguishable from a knot of scrap or a dropped buckle, and it takes one round to come back to motion when metal next moves nearby."
+    text: "Away from the frozen clockwork stack it was made in, the Cogmite slows in still air. After an hour with no worked metal left within reach to file, it goes dormant, indistinguishable from a knot of scrap or a dropped buckle, and it takes one round to come back to motion when metal next moves nearby."
   - name: "Eats Made Metal"
     text: "The Cogmite does not eat flesh. Left among ironwork it files a blade to a sliver, a hinge to powder, a lock to a rattle of loose pins, working without rest. It bites living creatures only for the metal they carry."
 actions:

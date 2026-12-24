@@ -9,7 +9,7 @@ sources: ["all_sections_formatted/Clueanda.md#L1866"]
 relations:
   - { rel: spatial, kind: within, target: "702" }
   - { rel: polity, kind: capitalOf, target: "702" }
-  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human settlements; named human governance and cultural evidence (Attla elders, Jaipon refugees with council, Alisandra's appointed governors)" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Alisandra's appointed governors" }
 review:
   aiWritten: true
   archetype: ai-ok
@@ -25,3 +25,4 @@ The prison complex sprawls along the northern edge of town. It is a group of con
 <!-- author-notes -->
 - The harbor was described as being on the western coast. The painted map puts Shipton on the island's northern coast, on the Ofrenia Passage, so the text now says northern. The older wording survives in the `review.notes` frontmatter.
 - "The prisoners don't try" to escape became "few prisoners try", because the Myastor and Singing Trees pages both describe prisoners who escaped into the interior.
+- The relation note about who lives here named Attlu elders and Jaipon refugees. Those belong to Phyr Island and the Twin Cities.

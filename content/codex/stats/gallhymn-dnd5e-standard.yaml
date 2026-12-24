@@ -17,7 +17,7 @@ traits:
   - name: "Siphon the Song"
     text: "While attached to a creature made of song, or to a creature concentrating on a spell, the gallhymn drinks from it and regains 5 (2d4) hit points at the start of each of its turns. Each day a gallhymn feeds on a keenfont, it swallows a few of the voices. A name can't be learned there any more once the last voice repeating it is swallowed."
   - name: "Soured Patch"
-    text: "Sound is muffled within 10 feet of the gallhymn, whether or not it is attached to anything. A creature that casts a spell with a verbal component or sends a telepathic message in that area must succeed on a DC 11 Wisdom saving throw or the casting or message fails and the action is wasted. [CONTROLLER]"
+    text: "Sound is muffled within 10 feet of the gallhymn, whether or not it is attached to anything. A creature that casts a spell with a verbal component or sends a telepathic message in that area must succeed on a DC 11 Wisdom saving throw or the casting or message fails and the action is wasted."
 actions:
   - name: "Drinking Bite"
     text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage, and the gallhymn attaches to the target (see Siphon the Song). While attached its AC drops to 11 and it moves with the target."

@@ -19,7 +19,7 @@ review:
   action: keep
   notes: "Avalon theocracy entry is detailed and coherent. Central-western Ve position, Honor River system, capital Tarolin all map-consistent."
 ---
-The heartland of Ve's time-magic theocracy, where the Grand Imperial Ecclesiarch has sat unblinking upon the throne for generations, seeing futures that guide every aspect of Temptari life. Avalon is a land of rolling grasslands and ancient forests, temperate and fertile, ruled by priests who declare children's destinies before they can walk.
+The heartland of Ve's time-magic theocracy, where the Grand Imperial Ecclesiarch has sat unblinking upon the throne for generations, seeing futures that guide every aspect of Temptari life. Avalon is a land of rolling grasslands and ancient forests, temperate and fertile, ruled by priests who declare every child's destiny at the age of eight.
 
 ### Geography
 
@@ -43,7 +43,7 @@ Four major forests define Avalon's landscape:
 
 **Promisewood** dominates the south, a vast forest stretching toward the Widebarrow Mountains. The name refers to the promises made to children during their Declarations—the forest is where those declared for forestry, hunting, or druidic paths spend their training decades. Deep Promisewood is off-limits to casual visitors.
 
-**Shorolyn Forest** covers the eastern highlands where Avalon meets Dern. Logging operations work its edges; the interior remains wild.
+**Shorolyn Forest** covers the eastern highlands, with open ground between it and the Dern border. Logging operations work its edges; the interior remains wild.
 
 ### Society
 
@@ -81,4 +81,5 @@ The theocracy also delivers stability of a thorough and airless kind. Fields are
 Settled (stated in body): the Ecclesiarch Maurolin (person-maurolin) is immortal via a Kethic slowed-time sphere; his foresight always selects the future that keeps HIM alive longest; the country is being quietly hollowed (the "drift" in the rolls) as a result. The null-Declaration crack (Tamari / Doremin) is settled and live; leave it unresolved.
 
 Deferred (NOT in body — see person-maurolin author-notes for the full split): the slow-time sphere is near its ceiling, and Maurolin has foreseen that only a DEORIC working could extend him further. Deoric SPENDS LIFE (world-systems-invariants, Magic + Daemons rows), so that path is paid for in the nation's lives — the drift is him steering Avalon toward the conditions that would make such a working possible. He has NOT crossed into Deoric practice and is not a Deoric practitioner (daemon knowledge-gate + titan-material invariants forbid asserting he is). Keep it a trajectory; do not resolve who could supply the working or at what death-toll.
-
+- Declarations happen at age eight throughout. The opening used to say "before they can walk".
+- Shorolyn Forest stops short of the painted Dern border.

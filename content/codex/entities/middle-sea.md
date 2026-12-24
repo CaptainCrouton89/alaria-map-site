@@ -59,7 +59,7 @@ A large island (technically separated from the mainland by Swampdeep) that exten
 
 #### Surrounding Waters
 
-- **Gray Sea**: The waters north of Swampdeep, between Ofrenia and the mainland
+- **Gray Sea**: The fog-covered waters west and northwest of Swampdeep, west of Ofrenia and Erpeus and north of the Rimihuican coast
 - **Oblivion**: A permanent supernatural storm east of the Middle Sea proper and south of Adron, a hundred-mile-wide whorl of fog that strips the memory from anyone who enters. Those who sail in forget everything and drift back out in confusion, with no recollection of what lies within. At its eye stands Nagayeshi, a volcanic island that has been the hatching ground of dragons since before the Naga. The storm guards it. The memory-fog is the last act of the dragon-father Nagatayora, set to keep the hatch-ground from ever being mapped or taken, and only those whose blood answers to his, the Naga, can hold their way through it. There Eyatora, his eldest living child, raises the young dragons and chooses who may bond them. In the age of the Wyrmward the dragon riders of Adron would cross to Nagayeshi and leave bonded to a dragon for life
 
 ### Politics of the inner sea
@@ -83,4 +83,4 @@ Bryn-trail framing is canon per clueanda.md:62 (warm belt held by the Solar Acco
 Vogenfeld/Hedroscobb lever referenced in prose; reciprocal prose backlink added in vogenfeld.md (no fitting edge kind for a water→shield-state geopolitical dependence — kept prose-only both directions).
 
 No edges authored on this water entity (political edges live on the land polities: Kazül rivalOf Tarkhon, Adron tradesWith Camaran, Camaran tradesWith Kazül). No new names coined.
-
+- Gray Sea moved from north of Swampdeep, which is land, to west of Ofrenia and Erpeus, where the map paints it.

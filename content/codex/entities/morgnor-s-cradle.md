@@ -16,7 +16,7 @@ review:
   aiWritten: false
   archetype: ai-ok
   action: keep
-  notes: "Coherent, on-theme dragon-domain region. Map confirms mountain territory NW of Thespia. Border claims mostly match: Thespia SE/E (correct), Deadwalk W/NW (correct). Glorin SE per prose but map labels GLORIN to the S; Glorin has no entity (missing). Goblin settlement names (Lagunas/Shegaat/Dir/Addis/Norwun/Scuilli/Telleni/Goldir) are map labels with no pins (missing entities)."
+  notes: "Coherent, on-theme dragon-domain region. Map confirms mountain territory NW of Thespia. Border claims mostly match: Thespia SE/E (correct), Deadwalk W/NW (correct). Glorin SE per prose but map labels GLORIN to the S."
 ---
 The domain of Morgnor, an ancient earth-attuned dragon who rules over Etherweaver goblins in the Wurmspine Mountains northwest of Thespia. The goblins mine precious metals and enchant them for the dragon's ever-growing hoard.
 
@@ -28,7 +28,7 @@ The central mountain region where the dragon makes his home. The peaks here are 
 
 #### Goblin Settlements
 
-Mining and crafting towns scattered through the mountains: Lagunas, Shegaat, Dir, Addis, Norwun, Scuilli, Telleni, Goldir. Each serves the dragon, mining or enchanting as their skills dictate.
+Goblin towns scattered through the mountains: [[kilkoos|Kilkoos]], [[lyzuras|Lyzuras]], Shegwat, [[dir|Dir]], Addis, [[tefferi|Tefferi]], Notwurst, Scundl, [[ioket|Ioket]] and [[gobon|Gobon]]. Most mine or enchant metal for Morgnor. The goblins of Dir grow mushrooms in the old workings, and the women of Kilkoos keep inns and graze goats.
 
 #### The Etherweaver Crafters
 
@@ -40,3 +40,6 @@ The goblins here are Etherweavers—born with attunements to time, void, force, 
 - **Southeast**: Glorin (hiding massive gold wealth; Morgnor has noticed)
 - **Northwest**: Deadwalk (wasteland)
 - **North**: Mountains continuing toward the coast
+
+<!-- author-notes -->
+- The towns are spelled as painted: Shegwat, Notwurst and Scundl (were Shegaat, Norwun and Scuilli). Lagunas, Telleni and Goldir are not painted and look like misreadings of Lyzuras, Tefferi and Gobon. Kilkoos and Ioket were missing.

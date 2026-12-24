@@ -22,7 +22,7 @@ traits:
   - name: "Cold Torpor"
     text: "The screeveil is cold-blooded and cannot warm itself. If it has not fed within the last hour or is out of direct sun and lift, its speed is halved and it has disadvantage on attack rolls and on Dexterity (Stealth) checks, and it will not pursue prey under cover. Roughly a minute of climbing in good sun restores it. A creature that breaks line of sight and waits can reliably outlast a torpid screeveil."
   - name: "Dive"
-    text: "The screeveil can climb to height and make only one Diving Strike before it must spend a round regaining altitude; in cold or shade (see Cold Torpor) regaining height takes far longer."
+    text: "After a Diving Strike, the screeveil can't use Diving Strike again until it has spent 1 minute climbing in good sun and lift. In cold or shade (see Cold Torpor) it needs 1 hour."
 actions:
   - name: "Multiattack"
     text: "The screeveil makes two talon attacks. It cannot use Multiattack in the same turn it uses Diving Strike."

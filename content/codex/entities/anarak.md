@@ -32,10 +32,13 @@ A range of dark hills in the northern part of the basin, where Tepheranos makes 
 #### Borders
 
 - **North**: Argysis (enemy) in the Kharvorn Mountains
-- **South**: The Crags of Geth (Griselia) — source of goblin raids
+- **South**: The Crags of Geth (Griselia), source of goblin raids and also of a steady trade, most of it through the city-state of Bu
 
 #### The Dragon Feud
 
 Anarak is the kingdom Tepheranos was driven to take after his brother cheated him. The two dragons invaded dwarven Argysis together; at the moment of victory Rothogomos seized the whole hoard and forced Tepheranos south, and the full account belongs to the Dragon Betrayal. What matters for Anarak is what came after. Tepheranos took the lesser prize and made it work, building a poor basin into a military state while Rothogomos sat on dead gold in the north.
 
 The feud never resolved into a war. Neither dragon can move on a third target while the other waits at his back, so the two kingdoms hold a frozen standoff that has outlasted everyone who remembers it beginning. Anarak is the stronger and the hungrier, but it cannot spend that strength while Argysis stands fortified behind the passes.
+
+<!-- author-notes -->
+- Added the trade with Griselia, most of it through Bu, to match `bu` and `griselia`. The page used to mention only raids.

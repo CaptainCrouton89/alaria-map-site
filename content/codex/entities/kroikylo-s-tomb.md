@@ -15,4 +15,3 @@ Adventurers still come for the void stones buried with Kroikylo. These are cryst
 
 <!-- author-notes -->
 - Location: the page used to put the tomb and the leyline crossing on Terwin Lake. The painted map draws the lake about 30 miles west of the crossing, and the tomb's pin and painted label are at the crossing, on land. The text and blurb now follow the map.
-- Unsettled: the Cynker's Den page also claims the force and void crossing. The map draws only one of the two lines there, beside Terwin Lake, and the crossing here.

@@ -17,13 +17,14 @@ damageResistances:
 damageImmunities:
   - "poison"
 conditionImmunities:
+  - "blinded"
   - "exhaustion"
   - "paralyzed"
   - "petrified"
   - "poisoned"
   - "prone"
   - "unconscious"
-senses: { tremorsense: 60, darkvision: 60, passivePerception: 13 }
+senses: { tremorsense: 60, passivePerception: 13 }
 languages: ["—"]
 cr: 8
 traits:

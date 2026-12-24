@@ -7,12 +7,12 @@ coordinates: [288, 203]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2132"]
 relations:
-  - { rel: spatial, kind: borders, target: "750", note: "SW (across open water; nearest island-region, the Phii group)" }
+  - { rel: spatial, kind: borders, target: "750", note: "SW (across open water; nearest island-region, Pii)" }
 review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent, on-theme uninhabited-island vignette. Geography consistent with map: small isolated island NE of the Phii/Phiora cluster, open water all around. Basalt/Kajiit-eruption legend ties it plausibly to Phii. No member pins; no contradictions with coordinates."
+  notes: "Coherent, on-theme uninhabited-island vignette. Geography consistent with map: small isolated island NE of the Pii/Phiora cluster, open water all around. Basalt/Kajiit-eruption legend ties it plausibly to Pii. No member pins; no contradictions with coordinates."
 ---
 Eir is a small rocky island northeast of Pii. Nobody lives there except seabirds and the occasional hermit. It has no harbor and no fresh water, and its only use is as a landmark for passing ships.
 
@@ -22,3 +22,4 @@ Shipwrecked sailors occasionally wash up on Eir's shores, and most die before an
 
 <!-- author-notes -->
 Direction corrected from "north of Pii" to "northeast of Pii" in the blurb and body. The painted map shows Eir off Pii's northeast coast, and phiora.md also places it to the northeast.
+- The border note spelled Pii as Phii.

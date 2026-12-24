@@ -33,8 +33,11 @@ During summer hunts, Rakiten parties establish temporary camps at the transition
 
 #### What Watches
 
-The Rakiten say the Ektolmni Grif is inhabited, though they're vague about what inhabits it. Not orcs—the Xi'ivrach stay on the far side of the mountains. Not animals—the wildlife here is unremarkable. Something else.
+The Rakiten say the Ektolmni Grif is inhabited, though they're vague about what inhabits it. Not orcs: the Xi'ivrach live around Jeh Bli, about 130 miles to the north, and do not come down into Rakite. Not animals—the wildlife here is unremarkable. Something else.
 
 Hunting parties report being followed. They hear footsteps that stop when they stop. They find their campsites disturbed when they return to them. They glimpse movement on ridgelines that turns out to be nothing when they investigate.
 
 Most dismiss it as nerves—the hills are disorienting, and the broken terrain plays tricks. But enough hunters have reported enough strange experiences that the tradition holds: hunt in the Ektolmni Grif, but don't stay past sunset.
+
+<!-- author-notes -->
+- The Xi'ivrach used to live on the far side of the mountains. The painted map has only the ocean coast there, and Jeh Bli is 130 miles north.

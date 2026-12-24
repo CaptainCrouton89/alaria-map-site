@@ -1,6 +1,7 @@
 ---
 id: "1972"
-name: "Koisokamba"
+name: "Kisokamba"
+aliases: ["Koisokamba"]
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."
@@ -11,3 +12,6 @@ relations:
   - { rel: spatial, kind: within, target: "1864" }
 ---
 A city-state in Dalizi.
+
+<!-- author-notes -->
+- Kisokamba is the painted spelling. The page used to have Koisokamba.

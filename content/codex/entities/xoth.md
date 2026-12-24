@@ -31,9 +31,9 @@ Roads connect everything. The Xothic don't just maintain roads for trade—pilgr
 
 #### Rivers of Xoth
 
-**Meilaenias River**: The main artery of the central plains. It comes down from the Pearly Mountains above Ku'or, passes the northeastern edge of Pyrgion Forest, and runs by Speusippos and Hippotas before turning south across the plains to the Gulf of Xoth at Pisxes. Navigable for most of its length, it carries the farm trade between the heartland and the coast. Temple-towns cluster along its banks.
+**Miclaenius River**: The main artery of the central plains. It comes down from the Pearly Mountains above Ku'or, passes the northeastern edge of Pyrgion Forest, and runs by Speusippos and Hippotas before turning south across the plains to the Gulf of Xoth at Pisxes. Navigable for most of its length, it carries the farm trade between the heartland and the coast. Temple-towns cluster along its banks.
 
-**Tipholes River**: Flows through northern Xoth, skirting the edge of Kumi Wood before reaching the coast near the Bay of Lords. Smaller than the Meilaenias but important for lumber transport—logs float downstream from Kumi harvesting sites to coastal mills.
+**Tipholes River**: Flows through northern Xoth, skirting the edge of Kumi Wood before reaching the coast near the Bay of Lords. Smaller than the Miclaenius but important for lumber transport—logs float downstream from Kumi harvesting sites to coastal mills.
 
 **Siddaneas River**: Rises near Umlas and runs southeast through Pyrgion Forest, past Hippasus and Qo'koven, to the Gulf of Xoth at Sicule'os. It carries trade between Xoth and the western territories. People in SW Urok treat it as the rough beginning of Xoth, though Xothic settlements stand on both banks and the whole upper river is inside Xoth.
 
@@ -52,4 +52,5 @@ Xothic settlements follow a clear hierarchy:
 The road network connects these layers. Pilgrimage routes link villages to temple-towns, temple-towns to Sacred Cities, and Sacred Cities to Umlas. The geography of Xoth is the geography of faith.
 
 <!-- author-notes -->
-- The Meilaenias and Siddaneas follow the painted map. The Siddaneas crosses Pyrgion Forest; the Meilaenias passes its northeastern edge and crosses the central plains.
+- The Miclaenius and Siddaneas follow the painted map. The Siddaneas crosses Pyrgion Forest; the Miclaenius passes its northeastern edge and crosses the central plains.
+- The map spells the river Miclaenius. The page used to have Meilaenias.

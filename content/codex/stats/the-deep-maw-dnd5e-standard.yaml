@@ -6,49 +6,35 @@ subtitle: "Gargantuan monstrosity, unaligned"
 defense:
   ac: 16
   acSource: "thick hide"
-  hp: 230
-  hitDice: "17d20 + 51"
-  speed: { walk: 20, burrow: 40 }
-abilities: { str: 22, dex: 8, con: 16, int: 2, wis: 15, cha: 6 }
+  hp: 175
+  hitDice: "13d20 + 39"
+  speed: { walk: 30 }
+abilities: { str: 22, dex: 8, con: 16, int: 8, wis: 15, cha: 6 }
 saves: { str: 10, con: 7 }
 skills: { perception: 6 }
-damageResistances:
-  - "bludgeoning, piercing, slashing"
 conditionImmunities:
   - "blinded, charmed, deafened, exhaustion, frightened, prone"
 senses: { blindsight: 120, passivePerception: 16 }
 languages: ["—"]
 cr: 9
 traits:
-  - name: "Legendary Resistance (3/Day)"
-    text: "If the deep maw fails a saving throw, it can choose to succeed instead."
   - name: "Pressure Sense"
     text: "The deep maw can sense any creature that moves or makes vibrations within 1 mile of it, provided both the deep maw and the creature are in contact with the same body of earth or stone."
   - name: "Blind Apex"
     text: "The deep maw is blind but is not blinded. It cannot be blinded by nonmagical darkness. It has advantage on saving throws against spells and effects that rely on sight."
   - name: "Corridor Closure"
-    text: "When the deep maw is in a confined corridor (20 feet or less in width), it can use its body to block passage. A creature that would pass through the deep maw must succeed on a DC 17 Strength (Athletics) check or be unable to move through that space."
+    text: "When the deep maw is in a confined corridor (20 feet or less in width), it can use its body to block passage. A creature that would pass through the deep maw must succeed on a DC 18 Strength (Athletics) check or be unable to move through that space."
 actions:
   - name: "Multiattack"
-    text: "The deep maw makes one bite attack and one gulp attack, or it makes two rend attacks."
+    text: "The deep maw makes one bite attack and one gulp attack, or it makes two crush attacks."
   - name: "Bite"
-    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 22 (4d8 + 4) piercing damage. If the target is a Large or smaller creature, it must succeed on a DC 17 Strength saving throw or be grappled (escape DC 17)."
-  - name: "Rend"
-    text: "*Melee Weapon Attack:* +9 to hit, reach 15 ft., one target. *Hit:* 18 (3d8 + 4) slashing damage."
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 24 (4d8 + 6) piercing damage. If the target is a Large or smaller creature, it must succeed on a DC 18 Strength saving throw or be grappled (escape DC 18)."
+  - name: "Crush"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 15 ft., one target. *Hit:* 19 (3d8 + 6) bludgeoning damage as the deep maw presses its body against the target."
   - name: "Gulp (Recharge 5–6)"
     text: "The deep maw can swallow one Large or smaller creature grappled by it. The swallowed creature is blinded and restrained, has total cover against attacks and other effects outside the deep maw, and takes 10 (3d6) acid damage at the start of each of the deep maw's turns. If the deep maw takes 30 damage or more on a single turn from a creature inside it, the deep maw must succeed on a DC 15 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of the deep maw."
   - name: "Pressure Wave (Recharge 6)"
-    text: "The deep maw sends a shockwave of pressure through the earth. Each creature within 30 feet that is in contact with the same ground or stone must make a DC 17 Strength saving throw, taking 27 (5d10) bludgeoning damage on a failed save, or half as much on a successful one."
+    text: "The deep maw sends a shockwave of pressure through the earth. Each creature within 30 feet that is in contact with the same ground or stone must make a DC 18 Strength saving throw, taking 27 (5d10) bludgeoning damage on a failed save, or half as much on a successful one."
 reactions:
   - name: "Reactive Bite"
     text: "When a creature the deep maw can sense within 10 feet moves or makes an attack, the deep maw can make a bite attack against that creature."
-legendaryCount: 3
-legendaryActions:
-  - name: "Move"
-    text: "The deep maw moves up to its burrow speed."
-  - name: "Rend Attack"
-    text: "The deep maw makes one rend attack."
-  - name: "Pressure Sense"
-    text: "The deep maw senses all creatures within 1 mile that are in contact with stone or earth and pinpoints the location of those it is aware of."
-  - name: "Swallow (Costs 2 Actions)"
-    text: "The deep maw uses Gulp if one creature is grappled by it."

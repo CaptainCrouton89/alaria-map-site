@@ -2,7 +2,7 @@
 id: "3056"
 name: "Gulf of Tears"
 entityType: water
-blurb: "The body of water separating Phirexes from the broader Emerald Coast region to the northwest, where the Sweet Water River empties into the sea and…"
+blurb: "The Gulf of Tears separates Phirexes from the rest of the Emerald Coast to the northwest. The swamp fog ends a few miles offshore."
 coordinates: [325, 272]
 zoomLevel: 3
 tags: ["sea", "bay", "geography", "emerald coast"]
@@ -11,7 +11,7 @@ relations:
   - { rel: spatial, kind: within, target: "3014" }
   - { rel: culture, kind: inhabitedBy, target: "race-halfling-dengar" }
 ---
-The body of water separating Phirexes from the broader Emerald Coast region to the northwest, where the Sweet Water River empties into the sea and the fogs of the swamp finally release their hold. The gulf is named for the tears of Dengar refugees who have made it this far, close enough to smell freedom, to see the fog-free horizons, only to realize they cannot go further.
+The Gulf of Tears separates Phirexes from the rest of the Emerald Coast to the northwest. The swamp fog ends a few miles offshore. The gulf is named for the tears of Dengar refugees who have made it this far, close enough to smell freedom, to see the fog-free horizons, only to realize they cannot go further.
 
 #### The Fog Line
 
@@ -25,7 +25,7 @@ Most refugees who make it to the fog line turn back. They have no choice. The fe
 
 The gulf itself is unremarkable by Emerald Coast standards: warm tropical waters, moderate depths, seasonal storms that can turn nasty but rarely catastrophic. The currents flow generally northward along the coast, which makes escape from Phirexes slightly easier (sailing with the current) and return slightly harder (sailing against it).
 
-The Sweet Water River's outflow creates a freshwater lens near the shore, where the river water floats atop the denser seawater. This layered zone has unusual properties. The fog seems to have trouble maintaining coherence here, and some refugees report that swimming in the mixed waters eases their withdrawal symptoms. Whether this is true or merely wishful thinking, the river mouth has become a gathering point for those trying to build up tolerance before attempting the crossing.
+An unnamed river runs north past the Sweetwoods into the gulf. Its outflow creates a freshwater lens near the shore, where the river water floats atop the denser seawater. This layered zone has unusual properties. The fog seems to have trouble maintaining coherence here, and some refugees report that swimming in the mixed waters eases their withdrawal symptoms. Whether this is true or merely wishful thinking, the river mouth has become a gathering point for those trying to build up tolerance before attempting the crossing.
 
 #### The Watching Ships
 
@@ -40,3 +40,6 @@ The smugglers play a constant cat-and-mouse game with the watching ships, using 
 "Gulf of Tears" is a Dengar name, predating the queen by centuries. The original meaning has been lost. Perhaps it referred to some ancient tragedy, some long-forgotten sorrow. But the modern Dengar have reinterpreted it. They say the gulf is fed by the tears of everyone who's ever had to choose between freedom and life, between escape and survival.
 
 The refugees who gather at the river mouth, working up courage for the crossing they might not survive, say you can taste salt in the water that isn't from the sea.
+
+<!-- author-notes -->
+- The Sweet Water River used to empty into the gulf here. The map has it reach the sea on the Crocodile Coast. The river mouth on this page is that of the unnamed river painted running north past the Sweetwoods.

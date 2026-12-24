@@ -28,7 +28,7 @@ traits:
   - name: "Swarm"
     text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
   - name: "Maddening Drone"
-    text: "A creature that starts its turn in the swarm's space must succeed on a DC 10 Wisdom saving throw or have disadvantage on the next attack roll it makes before the start of its next turn."
+    text: "A creature that starts its turn in the swarm's space and can hear the rasp must succeed on a DC 10 Wisdom saving throw or have disadvantage on the next attack roll it makes before the start of its next turn, and on Constitution saving throws to maintain concentration until the start of its next turn."
 actions:
   - name: "Rasps"
-    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 10 (4d4) piercing damage, or 5 (2d4) if the swarm has half its hit points or fewer."
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space that can hear the rasp. *Hit:* 10 (4d4) psychic damage from the sound, or 5 (2d4) if the swarm has half its hit points or fewer."

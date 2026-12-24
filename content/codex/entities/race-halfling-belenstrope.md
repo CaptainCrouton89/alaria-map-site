@@ -9,6 +9,7 @@ relations:
   - { rel: culture, kind: subraceOf, target: "race-halfling" }
   - { rel: culture, kind: worships, target: "daemon-nellwen" }
   - { rel: culture, kind: worships, target: "daemon-the-ladder-blesser" }
+  - { rel: culture, kind: worships, target: "daemon-bylzar" }
 sources:
   - "races/Halfling.md"
 review:
@@ -28,3 +29,6 @@ The Belenstrope see the world as an endless series of chances to buy cheap in on
 #### Aspects
 - My family's routes are written in my blood
 - There's always a better deal three towns over
+
+<!-- author-notes -->
+- Belenstrope houses also worship Bylzar, paired with the Ladder-Blesser (daemon-the-ladder-blesser). Foedros has no relation here, because only some of the notaries pray to him (daemon-foedros).

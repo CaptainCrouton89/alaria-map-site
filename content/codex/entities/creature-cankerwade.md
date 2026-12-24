@@ -31,7 +31,7 @@ The disease also spreads through the water. Prey that a cankerwade kills rots wh
 
 ### The cankerwade and the Ix'Vasyla
 
-The Ix'Vasyla are the black-scaled, venomous lizardfolk who rule Nashua, and they learned their way of war from the cankerwade. They strike from hiding, deliver their poison, and retreat while it works. Later they return to finish whoever is left.
+The Ix'Vasyla are the black-scaled, venomous lizardfolk who rule Nashua. Their slow venom was the work of Ixveltuk, the name-cutter who made them as a people. He spoke it into a chosen band, and it held in their children. They learned how to use it by watching the cankerwade. They strike from hiding, deliver their poison, and retreat while it works. Later they return to finish whoever is left.
 
 None of this works on the cankerwade itself. Its kind has lived in the marsh's poisoned water for so long that no venom can slow it, sicken it or kill it. It can also smell a poisoned or diseased creature from a mile away. When an Ix'Vasyla hunter bites something and leaves it to die over several days, a cankerwade can follow the scent to the dying prey and eat it before the hunter comes back. Sometimes it keeps following the trail to the hunters. The Ix'Vasyla call it the thing that answers the venom, and they do not hunt it on purpose.
 
@@ -72,3 +72,5 @@ EDGE (one only, one direction; reverse computes):
 - culture/originatedIn → 2921 (Nashua). Verified target resolves to nashua.md. Reverse NOT authored on Nashua. Prose names Ix'Vasyla / Vosx / Arcane Consortium / Svintiste for readability; no second edge.
 
 NAMING — "cankerwade" (canker = spreading sore/rot, the disease vector; wade = its method) and "the Almsman" (it takes only what the marsh has already drowned) are free coinages, grep-collision-checked clean against content/codex/entities/ and the naming clusters to avoid (no Ix'-/Vr-/Kr-/-eth/-óth, not a -bound). NO scholar hedges; no boldface; straight quotes; no rule-of-three triads; assertions direct. Hook quest-givers (Consortium toxicologist, Ix'Vasyla clan, river-folk factions) are unnamed NPCs. Statblock validated at 0 statlint warnings (cankerwade-dnd5e-standard).
+
+CHANGED FACT. The slow venom of the Ix'Vasyla came from the name-cutter Ixveltuk, as `race-lizardfolk-ixvasyla` says, and they learned how to use it from the cankerwade. The page used to explain only where they learned their tactics.

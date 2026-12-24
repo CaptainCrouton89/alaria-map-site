@@ -28,7 +28,7 @@ Under a pile of stone, that resonance amounts to a faint will without a mind. Th
 
 The cairnmarch treats the land on its side of the march as closed. The shepherd-folk who raised it crossed with a token and a rite, and it let them pass. Almost everyone has since forgotten both, so it takes nearly every modern traveler for a trespasser.
 
-It does not roar or charge. What looked like an ordinary marker rises and plants itself in the path. Anyone who keeps walking across the line is struck with a fist of stacked granite that can break a skull. Anyone who steps back over the boundary is safe, because the cairnmarch loses interest at once and will not follow. It will kill a traveler who keeps trying to cross.
+It does not roar or charge. The stones of what looked like an ordinary marker restack themselves into a figure about ten feet tall. It plants itself in the path. Anyone who keeps walking across the line is struck with a fist of stacked granite that can break a skull. Anyone who steps back over the boundary is safe, because the cairnmarch loses interest at once and will not follow. It will kill a traveler who keeps trying to cross.
 
 ### When its stones are scattered
 
@@ -72,3 +72,5 @@ NAMING. "Cairnmarch" — head -march (0 corpus slug-heads; not reserved by any i
 STATBLOCK. cairnmarch-dnd5e-standard.yaml, CR10, brute. Reflavored from the SRD stone-golem chassis (CR10): Immutable Form, magic-weapon resilience, slam brute, plus the bespoke Re-Stacking trait (the residue lever) and Boundary-Bound (it will not cross its own march — flee across the line to escape). PB +4. All numbers computed by hand; statlint-clean target.
 
 PLAIN-PROSE REWRITE, facts changed. (1) Hook 2 called titan-bone "the only thing that holds Deoric charge" and "the rarest material in the world"; magic-titan-blood-bones says titan blood and bone both hold it and are "among the rarest", so the hook now matches. (2) The body said every living person had forgotten the token and rite, while hook 1 has an old herd-woman who knows the rite; the body and blurb now say nearly everyone.
+
+SIZE. The resting cairn is shoulder-high; risen, it restacks to about ten feet, which matches the Large statblock.

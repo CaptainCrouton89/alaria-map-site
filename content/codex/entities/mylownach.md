@@ -1,6 +1,7 @@
 ---
 id: "1787"
-name: "Mylownach"
+name: "Mylowach"
+aliases: ["Mylownach"]
 entityType: wilderness
 blurb: "A forest within the Dragonsong region."
 coordinates: [357, 464]
@@ -13,3 +14,6 @@ relations:
 A forest within the Dragonsong region.
 
 TODO
+
+<!-- author-notes -->
+- The name is spelled Mylowach, as painted. The page used to say Mylownach.

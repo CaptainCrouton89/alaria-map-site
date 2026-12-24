@@ -11,4 +11,7 @@ relations:
 ---
 Population: ~200
 
-A fishing village north of Svedlind, clinging to the coast where Murder Creek empties into the Void. The villagers are hardened by proximity to both cursed water and open sea. They catch silverfin in waters other fishermen avoid, claiming the fish here taste better—touched by the creek's strange power without being poisoned by it.
+A fishing village about 33 miles southwest of Svedlind, clinging to the coast where Murder Creek empties into the Void. The villagers are hardened by proximity to both cursed water and open sea. They catch silverfin in waters other fishermen avoid, claiming the fish here taste better—touched by the creek's strange power without being poisoned by it.
+
+<!-- author-notes -->
+- Position, from the map: 33 miles southwest of Svedlind. The page had it north.

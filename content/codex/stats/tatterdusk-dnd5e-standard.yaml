@@ -2,7 +2,7 @@ id: tatterdusk-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Tatterdusk"
-subtitle: "Tiny aberration, unaligned"
+subtitle: "Small aberration, unaligned"
 defense:
   ac: 13
   acSource: "natural agility"

@@ -13,9 +13,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Drakwald Forest SW corner of Rakite between Tyror Weklis & Vokas Pendi; consistent with map coords [35,403]. Atmospheric, on-theme. Keep."
+  notes: "Drakwald Forest SW corner of Rakite between Tyror Weklis & Vokas Pendl; consistent with map coords [35,403]. Atmospheric, on-theme. Keep."
 ---
-The Drakwald is a dense, silent forest in the southwestern corner of Rakite, where the plains meet the western foothills of the Vokas Pendi. The Rakiten do not enter it, and they do not explain why.
+The Drakwald is a dense, silent forest in the southwestern corner of Rakite, where the plains meet the western foothills of the Vokas Pendl. The Rakiten do not enter it, and they do not explain why.
 
 The trees are oak, ash, and hornbeam, the same kinds that grow in copses across the plains, but here they stand much too close together. Their branches lace overhead until no sky shows through, and the undergrowth is too tangled to walk through. The forest also swallows sound. Out on the plains, the wind and the rumble of distant herds carry for miles. Past the treeline a traveler hears none of it, as if heavy snow had fallen, in any season and with no snow on the ground.
 
@@ -39,7 +39,7 @@ The Rakiten believe that something was taken out of the Drakwald long ago, and t
 
 The Lenoran elves who have heard of the forest call this superstition. In their view the Rakiten are a grassland people who mistrust trees because they have never lived among them. When pressed, the Lenorans admit that none of their own people has gone to the Drakwald to check.
 
-The ban has kept the Drakwald undisturbed, but it binds only the Rakiten. Lenoran traders cross the Vokas Pendi every summer and have no such law. Neither do the Roule colonists on the coast, and sooner or later a surveyor will decide that a stand of uncut hardwood is timber going to waste. The Rakiten elders have considered warning the outsiders and decided against it. If other people insist on finding out what answers when someone enters the Drakwald, the elders want them to do it without Rakiten help.
+The ban has kept the Drakwald undisturbed, but it binds only the Rakiten. Lenoran traders cross the Vokas Pendl every summer and have no such law. Neither do the Roule colonists on the coast, and sooner or later a surveyor will decide that a stand of uncut hardwood is timber going to waste. The Rakiten elders have considered warning the outsiders and decided against it. If other people insist on finding out what answers when someone enters the Drakwald, the elders want them to do it without Rakiten help.
 
 <!-- author-notes -->
 GM-knowable cause (deliberately withheld from the public body, per the lore-style-guide "mysteries must have answers" rule — the ambiguity above is licensed because the cause is recorded here):
@@ -54,4 +54,5 @@ Sunset Mountains graph edge: a directed origin edge Drakwald -> Sunset Mountains
 
 Containment note: this file plus rakite.md, vokas-pendi.md, and tyror-weklis.md all place the Drakwald in Rakite (within 3604). farlands.md previously mislabeled it "Northern forest of Lenora"; corrected at the boundary to "Western forest of the Rakite plains."
 
-Prose-pass change: the opening used to say the forest stands where the Tyror Weklis meets the Vokas Pendi foothills. The painted map letters Tyror Weklis along Rakite's east coast, its pin about 179 miles from this one, and paints the Drakwald on the west coast between the southern end of the Vokas Enrisikna and the western end of the Vokas Pendi. The opening now says "the plains."
+Prose-pass change: the opening used to say the forest stands where the Tyror Weklis meets the Vokas Pendl foothills. The painted map letters Tyror Weklis along Rakite's east coast, its pin about 179 miles from this one, and paints the Drakwald on the west coast between the southern end of the Vokas Enrisikna and the western end of the Vokas Pendl. The opening now says "the plains."
+- Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.

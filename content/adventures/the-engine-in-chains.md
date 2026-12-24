@@ -3,7 +3,7 @@ id: adv-the-engine-in-chains
 title: "The Engine in Chains"
 kind: adventure
 blurb: "A desert dig cracks open a sealed Ederhi hall, and three powers race to free, master, or banish the colossus chained inside."
-summary: "Under the Jahazai dunes, an archaeological dig has breached a sealed Ederhi hall and the colossus that kneels at its heart, one stroke from loose. A freeing cult, a desperate heir, and a desert covenant all converge on the circle, and the party decides whose hand reaches it first."
+summary: "Under the Jahazzi dunes, an archaeological dig has breached a sealed Ederhi hall and the colossus that kneels at its heart, one stroke from loose. A freeing cult, a desperate heir, and a desert covenant all converge on the circle, and the party decides whose hand reaches it first."
 length: one-shot
 playtime: "3–4 hours"
 partyBand:
@@ -53,10 +53,10 @@ systems: []
 
 ## Hook / premise
 
-In [[652|Kazül]] the throne is an object, not a bloodline: King [[person-salomor|Salomor]] rules by a ring that summons a servant of dark glass and answers him alone, and the day he dies it may answer no one. Now a dig in the [[657|Jahazai]] dunes has cracked into a sealed Ederhi hall and found the binding that ring is a finger-sized fragment of — a colossus kneeling inside a circle of titan-bone script, one stroke of that script freshly broken by a careless pick. Three powers are already racing for it: a cult of the dispossessed who mean to free the chained thing they take for a stolen god, the heir — Salomor's son — who needs it re-keyed to answer him before the ring stays silent for him as it stayed silent for his grandfather, the king before Salomor, and a desert covenant who have always known what it is and mean to send it home. The party is hired into the middle of that race, two days' ride south, before any of the three has reached the circle — because whoever holds the bone when the standoff breaks decides Kazül's next age, or looses what is chained into it.
+In [[652|Kazül]] the throne is an object, not a bloodline: King [[person-salomor|Salomor]] rules by a ring that summons a servant of dark glass and answers him alone, and the day he dies it may answer no one. Now a dig in the [[657|Jahazzi]] dunes has cracked into a sealed Ederhi hall and found the binding that ring is a finger-sized fragment of — a colossus kneeling inside a circle of titan-bone script, one stroke of that script freshly broken by a careless pick. Three powers are already racing for it: a cult of the dispossessed who mean to free the chained thing they take for a stolen god, the heir — Salomor's son — who needs it re-keyed to answer him before the ring stays silent for him as it stayed silent for his grandfather, the king before Salomor, and a desert covenant who have always known what it is and mean to send it home. The party is hired into the middle of that race, two days' ride south, before any of the three has reached the circle — because whoever holds the bone when the standoff breaks decides Kazül's next age, or looses what is chained into it.
 
 ```read-aloud
-Word came up the road: a dig in the deep Jahazai is hiring hands and guards for hard ground and a fast pace, good coin paid up front, no questions asked about the work. Whatever it is cutting toward, two days south under the dunes, has lain sealed since this desert was green, and three people have ridden a long way to see it opened their own way. The hiring is at Yalami, where the caravans fill their waterskins before the sand, and the table is open.
+Word came up the road: a dig in the deep Jahazzi is hiring hands and guards for hard ground and a fast pace, good coin paid up front, no questions asked about the work. Whatever it is cutting toward, two days south under the dunes, has lain sealed since this desert was green, and three people have ridden a long way to see it opened their own way. The hiring is at Yalami, where the caravans fill their waterskins before the sand, and the table is open.
 ```
 
 ## The Situation (the fronts)
@@ -71,7 +71,7 @@ Grim portents:
 2. The cult has just cleared the last fall of sand from the channel under the dry well. [[person-sahja|Sahja]] gathers her people there for one last noon-rite before the descent.
 3. Sahja reaches the circle and makes the final cut; the Engine comes loose.
 
-Impending doom — A Malstaris demon walks out of the Jahazai into a kingdom whose only counter is a ring that summons a lesser demon of its own.
+Impending doom — A Malstaris demon walks out of the Jahazzi into a kingdom whose only counter is a ring that summons a lesser demon of its own.
 
 Stakes — Will the party feel the grievance that radicalized these people, or only the danger they carry? Do they split the dispossessed from the false god, or hand them back to the crown that broke them?
 
@@ -138,14 +138,14 @@ Six scenes, four core and two mutable, all feeding one convergent climax. The we
 <!-- lead to=the-jahazai-cut type=geography via="the job itself — the road into the dunes to the dig" reveals=loc-the-jahazai-cut -->
 <!-- lead to=the-dry-well type=clue via="the desert woman's warning points to the dry-well cult" reveals=faction-the-unbinding -->
 
-Hook — A well town on the way to the [[657|Jahazai]] is hiring hands for a dig in the sand, and within the hour three people who want very different things from that dig all reach for the same crew.
+Hook — A well town on the way to the [[657|Jahazzi]] is hiring hands for a dig in the sand, and within the hour three people who want very different things from that dig all reach for the same crew.
 
 ```read-aloud
 Yalami smells of cut grain and dried fish, carted in from the river towns to the west. Under the awnings of the hiring-yard a man in court cloth has set out a strongbox and a wax tablet, calling for diggers and guards for a camp two days south in the dunes: good coin, paid up front, for those who do not mind hard ground and a fast pace. A hawk the size of a man's chest has ridden the noon updraft over the yard since you arrived and has not once left it, and down at the well-trough a woman in desert grey is watching the court man's table with her water untouched.
 ```
 
 GM bullets — what's true here, in the order the party meets it:
-- **The job, plainly:** the court man is **the heir's factor**, hiring a crew for [[loc-the-jahazai-cut|the Jahazai Cut]], an archaeology dig two days south. He wants bodies on the road by morning and **the pace pushed**, and he will not name his patron; pressed, he allows only "an interest in [[653|Urzahd]], in old glass." His supply wagons resupply through [[659|Bhutag]] on the way down, where a fence named [[person-qassim|Qassim]] quietly buys whatever the dig's laborers carry up.
+- **The job, plainly:** the court man is **the heir's factor**, hiring a crew for [[loc-the-jahazai-cut|the Jahazzi Cut]], an archaeology dig two days south. He wants bodies on the road by morning and **the pace pushed**, and he will not name his patron; pressed, he allows only "an interest in [[653|Urzahd]], in old glass." His supply wagons resupply through [[659|Bhutag]] on the way down, where a fence named [[person-qassim|Qassim]] quietly buys whatever the dig's laborers carry up.
 - **The lever — three wanters, one crew, one hour.** The factor wants the dig *rushed*, the desert woman wants it *left alone*, the rider wants it *stopped and sent home*. The question the scene puts to the party is **whose coin and whose word they carry into the sand, and who they tell about the rest.**
 - Clue — *the heir's bid.* The factor's urgency is wrong for archaeology: bonuses for speed, not care, and a slip that "the work must be done before the season turns." A Yalami grain-factor at the next table mutters that **the court has been buying quietly in the desert, in a hurry, and the old king is not dead yet.**
 - Clue — *the cult.* The desert woman warns the party off: whatever they dig toward at the Cut, **the dry-well people mean to wake** — and, she insists, the dry-well people are *right* that the kingdom owes the desert a reckoning, and *wrong* about how to collect it. She can name a dry well out in the dunes where they keep a noon-prayer. (reveals [[faction-the-unbinding]])
@@ -177,7 +177,7 @@ Codex — [[person-nyka-vyntheryx]], [[faction-the-canyon-covenant]], [[race-gno
 
 #### Whose Coin, Whose Word
 Social · Choice · Hard
-Situation — Within the hour all three have spoken, and the party must walk into the [[657|Jahazai]] carrying someone's purpose. Three hands reach for the same crew, and the three roads cannot all be taken cleanly.
+Situation — Within the hour all three have spoken, and the party must walk into the [[657|Jahazzi]] carrying someone's purpose. Three hands reach for the same crew, and the three roads cannot all be taken cleanly.
 Values in tension — Coin and access (the factor) against the truth (the rider) against a wronged people's trust (the woman); speed against care; and whom the party lets believe it is theirs.
 Resolutions —
 - **Sign the factor's contract** — ride in funded and fast; the heir's clock starts turning toward the party, and the rider counts them among the desecrators until they prove otherwise.
@@ -305,7 +305,7 @@ Levers — Read the old channel and trust the Ederhi grade over the cult's patch
 Codex — [[loc-the-dry-well]] to [[loc-the-binding-house]] via the Ederhi works; [[event-the-glassing]] (the channels that broke when the arts failed).
 <!-- stats encounter=the-dry-well.sand-choked-channel band=Standard -->
 
-### The Jahazai Cut
+### The Jahazzi Cut
 <!-- scene id=the-jahazai-cut type=location place=loc-the-jahazai-cut tag=core must-reach=false -->
 <!-- lead to=the-drowned-hall type=geography via="the dig's own shaft — the obvious descent" reveals=loc-the-binding-house -->
 <!-- lead to=the-towers-of-ederhi type=clue via="the circle's script matches the script on the Towers" reveals=658 -->
@@ -314,7 +314,7 @@ Codex — [[loc-the-dry-well]] to [[loc-the-binding-house]] via the Ederhi works
 Hook — The dig [[loc-the-jahazai-cut|camp]] coming apart at the seam, a day or two from the circle and cutting toward it every hour: half the crew are cult, the heir's binder has arrived with his paste, and a death-keeper's raptor is holding a circle overhead that everyone has stopped pretending not to see.
 
 ```read-aloud
-The Jahazai Cut is a wound in the dunes — a stepped shaft sunk into the sand and shored with salvaged timber, ringed by a camp of tents and spoil-heaps. A line of laborers hauls baskets of spoil up the steps and the line does not stop. A man in a scholar's sun-coat stands at the shaft-head turning a charcoal rubbing over and over in his fingers, talking to no one in particular about what it says. And high over the camp, too high for a vulture and too steady on the wind to be hunting, a great raptor holds a slow circle and does not leave.
+The Jahazzi Cut is a wound in the dunes — a stepped shaft sunk into the sand and shored with salvaged timber, ringed by a camp of tents and spoil-heaps. A line of laborers hauls baskets of spoil up the steps and the line does not stop. A man in a scholar's sun-coat stands at the shaft-head turning a charcoal rubbing over and over in his fingers, talking to no one in particular about what it says. And high over the camp, too high for a vulture and too steady on the wind to be hunting, a great raptor holds a slow circle and does not leave.
 ```
 
 GM bullets — what's true here, in the order it lands:
@@ -508,7 +508,7 @@ Codex — [[person-vessarin]], [[person-nyka-vyntheryx]], [[creature-the-prime-e
 
 #### What the Glass Does
 Combat · Reversal/Climax · Overwhelming
-Situation — If the yoke fails while the anchor holds — a finished cut, a botched re-key, a violent strike, a panicked hand — the colossus lifts its head. It does not bloom. It does not green the desert. It does not answer the cult that freed it or thank the hand that did. A Malstaris demon wakes inside a shell built for labor and turns the shell to killing, and it reaches for the nearest living thing first. This is the freeing made flesh, and it is the adventure's terminal failure: a demon walking out of the Jahazai into a kingdom whose only counter is a ring that summons a lesser demon of its own.
+Situation — If the yoke fails while the anchor holds — a finished cut, a botched re-key, a violent strike, a panicked hand — the colossus lifts its head. It does not bloom. It does not green the desert. It does not answer the cult that freed it or thank the hand that did. A Malstaris demon wakes inside a shell built for labor and turns the shell to killing, and it reaches for the nearest living thing first. This is the freeing made flesh, and it is the adventure's terminal failure: a demon walking out of the Jahazzi into a kingdom whose only counter is a ring that summons a lesser demon of its own.
 Stakes — There is no winning the stand-up fight. The real outs are flight, sealing the hall behind it, or — if anyone present still can — taking the anchor even now, the sending against a *waking* demon, far harder than against a kneeling one. Success here is survival and containment, not victory; failure is death and a demon loose on the world.
 Telegraph — Everything telegraphed this: the half-glassed laborer in Bhutag, Vessarin's terror, Nyka's warning, the dimming stroke. Use the warnings the party heard. If they came straight here, show them the dead stroke and the glass leaning toward the hand that touches the yoke before they commit.
 Levers — Flee the shaft; collapse the hall or the channel behind it to buy the kingdom time; the sending mid-rise (Nyka, or a PC who knows the anchor strokes) at ruinous cost; bargaining is no lever — it has nothing human to bargain with.
@@ -563,7 +563,7 @@ The direct ride from Yalami takes two hard days. Allow three by way of Bhutag. A
 
 Five roads out of the hall, each a real act with a real after-state. For each, what the world looks like the next season, and which codex relationships and fronts it moves — the living-world payoff a later adventure can inherit.
 
-**Free it.** The yoke breaks and a [[creature-the-prime-engine|Malstaris demon]] walks out of the Jahazai. The Unbinding's impulse is "answered" into catastrophe: the people who freed it die first, and the grievance that was true dies with them, slandered forever as the cult that loosed the desert's ruin. [[652|Kazül]] is thrown into open crisis with no counter but a ring that summons a lesser demon of its own. The Covenant's Reckoning becomes a war it was always willing to fight, now hopeless and too late. The binding-house no longer imprisons the Engine. It can leave the hall and hunt across the desert. This is also the *default* end of any panic, botch, or violent strike: the easiest cut is this one.
+**Free it.** The yoke breaks and a [[creature-the-prime-engine|Malstaris demon]] walks out of the Jahazzi. The Unbinding's impulse is "answered" into catastrophe: the people who freed it die first, and the grievance that was true dies with them, slandered forever as the cult that loosed the desert's ruin. [[652|Kazül]] is thrown into open crisis with no counter but a ring that summons a lesser demon of its own. The Covenant's Reckoning becomes a war it was always willing to fight, now hopeless and too late. The binding-house no longer imprisons the Engine. It can leave the hall and hunt across the desert. This is also the *default* end of any panic, botch, or violent strike: the easiest cut is this one.
 
 **Re-key it (to Izeran, or to whoever the party names).** Vessarin's art holds and the yoke answers a new master. [[person-izeran|Izeran]] — or whoever's name the party put in the binder's mouth — holds a throne-making weapon bigger than the king's ring, and Kazül's succession is decided not by [[person-salomor|Salomor]]'s silence but by who owns the Engine. The king's monopoly is destroyed the instant a second re-keyable object exists; the Crown's whole instrument is gone. The Engine obeys the person named in the new yoke. That person now has a claim to the throne. If the party named *themselves* or an ally, the throne-question follows them home. Vessarin, if he lived, is the most valuable and most hunted man in the desert.
 

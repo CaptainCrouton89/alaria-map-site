@@ -3,7 +3,7 @@ id: "water-kro-shiik"
 name: "Kro Shiik"
 entityType: water
 blurb: "The shallow lake at the center of Rakite, fed by the Ver Pes and drained by the Ver Neles, where every Rakiten tribe gathers each autumn."
-coordinates: [55, 400]
+coordinates: [47.5, 393.9]
 zoomLevel: 4
 tags: ["lake", "geography", "rakite"]
 sources:
@@ -42,7 +42,7 @@ Some tribes believe that a white buffalo died here in the mythic past and that i
 
 ### The departing water
 
-Halfling colonists from Roule have built villages downstream along the Ver Neles. On clear days the smoke from the grass they burn is visible on the eastern horizon. They have also dammed the lower river. Behind the dam the channel backs up, warm and stagnant, and in dry years it shrinks to a string of rotting pools, so the water gathered at Kro Shiik no longer reaches the sea. The Rakiten believe that a river has to move to live. To them, the colony has killed it.
+Halfling colonists from Roule have built farms downstream along the Ver Neles. On clear days the smoke from the grass they burn is visible on the eastern horizon. They have also dammed the lower river. Behind the dam the channel backs up, warm and stagnant, and in dry years it shrinks to a string of rotting pools, so the water gathered at Kro Shiik no longer reaches the sea. The Rakiten believe that a river has to move to live. To them, the colony has killed it.
 
 The convocation has argued about the colony for twenty autumns, and the tribes have settled into three positions. Some would withdraw farther from the colony, and some would ride east and destroy it. The largest group cannot choose, and asks every year to defer the decision for one more. The tribes watch the smoke each autumn to judge how much longer they can wait.
 
@@ -56,6 +56,7 @@ Under Rakiten law, stopping a river is the gravest of crimes. No one at the conv
 
 <!-- author-notes -->
 - Width corrected in the prose pass. The page had the lake "perhaps five miles long and a mile wide" and called it long. The map paints it about four and a half miles east to west and three and a half north to south at the widest.
-- Unsettled: the map draws the lake's outlet as an unlabelled river running northeast to the Bejeweled Sea. The river labelled Ver Neles is a separate one that rises in the Vokas Pendi and reaches the coast farther southeast. This page, ver-neles.md, rakite.md, farlands.md, faction-kro-shiik-convocation.md and person-wendel-corvos.md all have the Ver Neles draining the lake, and the dispute with Roule depends on it, so the text stays until that is decided for all of them.
-- The pin is about 77 miles southeast of the painted lake, which is near [47.5, 393.9].
+- Unsettled: the map draws the lake's outlet as an unlabelled river running northeast to the Bejeweled Sea. The river labelled Ver Neles is a separate one that rises in the Vokas Pendl and reaches the coast farther southeast. This page, ver-neles.md, rakite.md, farlands.md, faction-kro-shiik-convocation.md and person-wendel-corvos.md all have the Ver Neles draining the lake, and the dispute with Roule depends on it, so the text stays until that is decided for all of them.
 - The meaning of "sight-bond" and the rule that stopping a river counts as fouling it come from rakite.md.
+- Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.
+- The colonists on the Ver Neles are farmers. The three Roule villages are on a cape north of the river, as painted. The page used to put villages on the river.

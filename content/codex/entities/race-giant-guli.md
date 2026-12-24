@@ -33,4 +33,3 @@ Above the clans sits a king, who has less power than the title suggests. He sett
 - The Giant Lands (3844) are on Upoceax, and the Breidlheiss Basin (479) is on Clueanda. This page used to say Güli clans range "through the Giant Lands beyond" the basin, which read as if the two adjoined. It now names the continent.
 - This page used to say that hill giants, like Gorgers, never learned to stay in one place. race-giant-hill.md and race-giant.md both call hill giants sedentary, so the remark now applies to Gorgers only.
 - The king's duties, and the clans obeying their elders first, come from person-filgerran-ii.md.
-- Height is unsettled: this page and breidlheiss-basin.md say fifteen to twenty feet, and race-giant.md gives 12-16 feet for all giants.

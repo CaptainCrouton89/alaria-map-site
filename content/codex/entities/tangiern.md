@@ -23,7 +23,7 @@ Tangiern is the largest state on the Crimson Coast by territory, and the only on
 
 Tangiern holds the western two-thirds of the Crimson Coast. The Dragon's Spine walls it off to the north, Klevnaf lies on its eastern march, where rangers from both elven kingdoms fight over the Suftos Hills, and the Void runs unbroken along the whole southern shore. Most of the kingdom is the Fragenstor Mielthøn, the dark conifer forest the Tangier call the Forest of a Thousand Thoughts. Settlement clings to the river valleys and the coastal fringe; the deep interior is left to itself, and the people prefer it that way.
 
-Two rivers carry the country down to the sea. The Rabbit River runs through the heartland past the capital at Nøsen, and the Magrask falls cold and fast out of the northern mountains. In the northwest stand the older woods, Hilda's Forest and the ruins of Hildaneir, which the Tangier avoid for reasons their grandparents could not name, alongside the Pools of Tragedy, dark lakes no one drinks from twice. The coast itself is poor ground for a seafaring people: rocky, fogbound, and treacherous, with few harbors worth the word. The Tangier have made the sea sacred anyway, because the sea is where they send their dead.
+One river carries the country down to the sea. It falls cold and fast out of the northern mountains as the Mogrask, takes the name Rabbit at the capital, Nøsen, and runs on through the heartland to the coast. In the northwest stand the older woods, Hilda's Forest and the ruins of Hildaneir, which the Tangier avoid for reasons their grandparents could not name, alongside the Pools of Tragedy, dark lakes no one drinks from twice. The coast itself is poor ground for a seafaring people: rocky, fogbound, and treacherous, with few harbors worth the word. The Tangier have made the sea sacred anyway, because the sea is where they send their dead.
 
 ### Giving the dead to the Void
 
@@ -36,13 +36,13 @@ The funeral fleet is a civic office, not a private grief. Every coastal town kee
 > Out on the ebb, never the flow. A man who buries his father in the dirt has buried only half of him.
 > — common saying along the Void coast
 
-What the Tangier truly fear is a death far up the Rabbit or the Magrask in deep winter, when the rivers are ice and the coast is a month away. The cold keeps the body fresh, but nobody can move it until the thaw clears the roads, and in the thaw it begins to rot. By the time the family reaches the coast, the fleet may refuse it. What the family does then is not discussed in Nøsen.
+What the Tangier truly fear is a death far up the Mogrask in deep winter, when the river is ice and the coast is a month away. The cold keeps the body fresh, but nobody can move it until the thaw clears the roads, and in the thaw it begins to rot. By the time the family reaches the coast, the fleet may refuse it. What the family does then is not discussed in Nøsen.
 
 ### Timber, fur, and the sea road
 
 Tangiern lives on timber, fur, and the Void trade. The Fragenstor yields lumber faster than any single market can take it, and Tangier ships carry worked wood and trapped fur around the shores of the Void to ports the inland kingdoms have never charted. Hunting and trapping feed the same fleets; Tangier furs are good enough that buyers tolerate the long, cold crossing to get them. Farming barely figures. The season is short, the soil is sour with centuries of pine needles, and cleared ground reverts to forest inside a generation unless it is fought for. Most food is hunted or shipped in.
 
-The capital, Nøsen, sits at the Rabbit's junction and still smells of the logging camp it grew from. Tirenthar, on the lower Rabbit about thirty miles inland, is the kingdom's chief port despite a coast that fights every hull that uses it. Frostrien holds the eastern road and the garrison that watches the elven march. The smaller towns are sawmills and waystations strung along the rivers, feeding timber down to the coast and the dead down with it.
+The capital, Nøsen, sits where the Mogrask becomes the Rabbit, and still smells of the logging camp it grew from. Tirenthar, on the lower Rabbit about thirty miles inland, is the kingdom's chief port despite a coast that fights every hull that uses it. Frostrien holds the eastern road and the garrison that watches the elven march. The smaller towns are sawmills and waystations strung along the rivers, feeding timber down to the coast and the dead down with it.
 
 ### The king and his jarls
 
@@ -50,7 +50,7 @@ Tangiern is a kingdom in name and a confederation of jarls in fact. King Halvard
 
 The elven war on the eastern march is, to Tangiern, a managed nuisance and not a drama. Older accounts make much of a tribute the Tangier once paid the unified Winter Elf crown, but that was never more than a toll for passage along the forest roads; it lapsed when the elven kingdom broke, and no one in Nøsen misses it. Halvard favors neither Klevnaf nor Istora and wants no elven ground. He keeps Frostrien garrisoned, lets the rangers of both sides bleed each other through the Suftos uplands, and turns his attention south, to the trade and to his quarrelsome jarls.
 
-Not every jarl keeps the faith of the ebb. Up the Rabbit's headwaters, where the forest closes in and the coast is a winter's journey off, the Vøllund family of Brattholt bury their dead in the Fragenstor, and have done so longer than anyone can shame them out of it. They are not lapsed believers. They hold that the Forest of a Thousand Thoughts keeps its dead awake, and they want theirs kept near, close enough to be asked. Whether the Brattholt dead lie quieter than the elven river-dead, or worse, is a question Nøsen would rather leave unanswered.
+Not every jarl keeps the faith of the ebb. Eight miles above Nøsen on the Mogrask, where the forest closes in and the coast is a winter's journey off, the Vøllund family of Brattholt bury their dead in the Fragenstor, and have done so longer than anyone can shame them out of it. They are not lapsed believers. They hold that the Forest of a Thousand Thoughts keeps its dead awake, and they want theirs kept near, close enough to be asked. Whether the Brattholt dead lie quieter than the elven river-dead, or worse, is a question Nøsen would rather leave unanswered.
 
 <!-- author-notes -->
 FORK C reframe (locked-decisions.md §Fork C): Tangiern re-oriented sea-facing. Tribute dropped as
@@ -78,3 +78,5 @@ EDGES: added polity/ruledBy → person-halvard (authored on this region, reverse
 Kept within → 2368 (Crimson Coast) and culture/inhabitedBy → race-human.
 
 Changed: only Murder Creek is to the east. The River of Wights and the Pools of Tragedy are in the northwest.
+
+- Changed: the Mogrask (painted spelling; the page had Magrask) and the Rabbit are one river, renamed at Nøsen. The page used to call them two rivers that meet there.

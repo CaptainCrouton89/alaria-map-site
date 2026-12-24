@@ -23,4 +23,7 @@ Neka oral tradition says the Firespine really is a spine. It belongs to a titani
 
 In the stories, Yolu-Kazyn was neither good nor evil, any more than fire is. It burned its way across the world until something brought it low. Some versions blame a rival titan, others a coalition of gods or the serpent's own hubris. It fell into the sea and the land rose around it, but it never fully died. Its spine still glows and its blood still burns. The fire spirits are its children, and they climb out of the wound confused and hungry, looking for their parent.
 
-The Neka consider themselves the heirs of Yolu-Kazyn. They had no part in striking it down, which happened before there were any Neka. They say they have made peace with its remains and learned to speak to its children, and that this earned them the right to carry fire in their blood.
+The Neka consider themselves the heirs of Yolu-Kazyn. They had no part in striking it down, which happened before there were any Neka. They say they have made peace with its remains and learned to speak to its children, and that this earned them the right to live beside the Firespine and use its power. The fire in their blood has another origin, which they also tell. It dates from Tyboryx, a gnome who tried to finish the magical command that every gnome carries.
+
+<!-- author-notes -->
+- The page used to say peace with the serpent earned the Neka the fire in their blood. `race-gnome-neka` traces that to Tyboryx.

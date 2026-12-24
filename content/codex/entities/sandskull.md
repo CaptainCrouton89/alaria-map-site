@@ -2,7 +2,7 @@
 id: "2806"
 name: "Sandskull"
 entityType: ruins
-blurb: "A ruined fortress or temple on the eastern edge of the southern Kunagi Hills, where the ridges flatten into the desert plain."
+blurb: "A ruined fortress or temple at the northern end of the Kunagi Hills, where the ridges flatten into the desert plain."
 coordinates: [161.03, 277.52]
 zoomLevel: 5
 tags: ["poi", "ruin"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Rimihuica.md#L3086"]
 relations:
   - { rel: spatial, kind: within, target: "2722" }
 ---
-A ruined fortress or temple on the eastern edge of the southern Kunagi Hills, where the ridges flatten into the desert plain. The distinctive skull-shaped rock formation that gives it its name is visible for miles across the flat terrain.
+A ruined fortress or temple at the northern end of the Kunagi Hills, where the ridges flatten into the desert plain. The distinctive skull-shaped rock formation that gives it its name is visible for miles across the flat terrain.
 
 Sandskull predates Atriik's founding by unknown centuries. The architecture shares some features with Urk Noulgas in the Wyrm Teeth—suggesting a connection to the ancient wyrm-keepers who once controlled the giant sand wurms of the Kunagi. However, no direct link has been established, and the ruins' true purpose remains unknown.
 
@@ -37,3 +37,6 @@ Treasure hunters have explored Sandskull repeatedly over the centuries. Surface 
 Sandskull is too remote for permanent occupation but too interesting to ignore. Atriik considers it technically within Shinii's territory, but no one bothers to enforce that claim. Expeditions mount from Shinii every few years; traders passing through the Kunagi Hills sometimes camp in the skull's shade, though most prefer to keep their distance.
 
 Something watches from the deeper chambers. The treasure hunters who return know this. They don't go back.
+
+<!-- author-notes -->
+- Sandskull is painted at the northern end of the Kunagi Hills (kunagi-hills, husakas). The page used to put it on their southern part.

@@ -2,13 +2,13 @@ id: cauldrune-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Cauldrune"
-subtitle: "Huge aberration, unaligned"
+subtitle: "Gargantuan aberration, unaligned"
 defense:
   ac: 19
   acSource: "fused ruin-iron plate"
-  hp: 284
-  hitDice: "21d12 + 147"
-  speed: { walk: 30 }
+  hp: 280
+  hitDice: "16d20 + 112"
+  speed: { walk: 20 }
 abilities: { str: 26, dex: 7, con: 24, int: 5, wis: 12, cha: 9 }
 saves: { str: 13, con: 12, wis: 6 }
 skills: { perception: 6 }

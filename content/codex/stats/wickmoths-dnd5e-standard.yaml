@@ -27,7 +27,7 @@ traits:
   - name: "Swarm"
     text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a single moth. The swarm can't regain hit points or gain temporary hit points."
   - name: "Blind, Drawn to Warmth"
-    text: "The wickmoths have no eyes and steer by heat and breath alone. They move unerringly toward the warmest thing in the dark — a living body, or any open flame. A swarm that enters the space of an unattended fire (a torch laid down, a campfire, a lamp) snuffs it at the start of the swarm's next turn, and a creature carrying an open flame in the swarm's space must use an action to shield it or lose it."
+    text: "The wickmoths have no eyes and steer by heat alone. They move unerringly toward the warmest thing in the dark — a living body, or any open flame. A swarm that enters the space of an unattended fire (a torch laid down, a campfire, a lamp) snuffs it at the start of the swarm's next turn, and a creature carrying an open flame in the swarm's space must use an action to shield it or lose it."
 actions:
   - name: "Bites"
     text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half its hit points or fewer."

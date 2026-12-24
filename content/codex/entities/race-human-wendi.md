@@ -19,8 +19,11 @@ The Wendi are a fierce human culture of the Caffas Mountains, defined by their s
 
 They ride lesser drakes through the alpine skies, hurling lightning spears at the giants who threaten their settlements. To a Wendi, the ground is just a place to land and refuel; real life happens in the clouds, dodging giant-thrown boulders and diving through thunderstorms. Their warriors compete to see who can pull off the most daring aerial maneuvers, and their festivals feature death-defying sky races through the mountain passes.
 
-The fire leyline beneath eastern Caffas feeds their magic from birth. Wendi fire-speakers train at Freynthiak, the Flame Kindred's renowned training ground, where they learn to channel leyline heat into spear-flame and drake-bond. The same leyline that makes them formidable against giants keeps them locked in a centuries-old war with the Ironbound — the force-attuned people of western Caffas who cannot be burned and will not yield. The confederacy's southern claim, the Firefrost Hills, is held in name but never worked: the seam there answers erratically, and on it Wendi fire-craft gutters or runs past control, so they leave the hills to the nomads who can read the ground.
+The fire leyline beneath eastern Caffas feeds their magic from birth. Wendi fire-speakers train at Freynthiak, the Flame Kindred's renowned training ground, where they learn to channel leyline heat into spear-flame and drake-bond. The same leyline that makes them formidable against giants keeps them locked in a centuries-old war with the Ironbound — the force-attuned people of western Caffas who cannot be burned and will not yield. The confederacy's southern claim, the Firefrost Hills, is held in name but never worked. The hills are far from the leyline that feeds Wendi magic, and the only seam under them is a piece torn off it in the deep past. That piece runs hot and cold in no pattern, so Wendi fire-craft there gutters or runs past control, and they leave the hills to the nomads who can read the ground.
 
 #### Aspects
 - Storm rider
 - Giant slayer
+
+<!-- author-notes -->
+- The seam under the Firefrost Hills is a piece torn off the fire leyline, which runs well to the east (firefrost-hills). The page used to read as if the leyline itself ran there.

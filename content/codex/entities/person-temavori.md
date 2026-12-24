@@ -12,7 +12,7 @@ review:
   aiWritten: true
   action: keep
 ---
-Temavori of Drachma was a human scholar who wrote in the early Age of Craggus, when people were still working out which of the old gods had survived the Long Winter. None had. He was born into a family of scribes among the merchants of Drachma, a people of the southern coast who spoke a Romance tongue, and artifacts from before the Winter sometimes turned up along their trade routes. He spent thirty years among nomadic tribes, collecting what they remembered of ancestors who had lived through the end of the Golden Age. He then spent another twenty comparing those fragments with the ruins he could reach.
+Temavori of Drachma was a human scholar who wrote in the early Age of Craggus, when people were still working out which of the old gods had survived the Long Winter. Only a few had. He was born into a family of scribes among the merchants of Drachma, a people of the western coasts who spoke a Romance tongue, and artifacts from before the Winter sometimes turned up along their trade routes. He spent thirty years among nomadic tribes, collecting what they remembered of ancestors who had lived through the end of the Golden Age. He then spent another twenty comparing those fragments with the ruins he could reach.
 
 Temavori wrote as a mourner. He believed that the Golden Age of Man, the 125,000 years of civilization before the God War, was the world as it was meant to be, and that no later age had come close to repairing its loss. He worshipped Dyos, a Golden Age daemon of sacrifice and divine war who was already dead, and he never apologized for it. One of Dyos's followers had ended the God War by forcing Mount Kajiit to erupt, which brought on the Long Winter. Temavori rejected the charge that Dyos had been reckless. In his account the world murdered Dyos by losing faith in him, and the Long Winter was its punishment.
 
@@ -24,4 +24,5 @@ His work covers the Golden Age's accounts of how the world began, its full panth
 - The page used to call the Golden Age a "two-hundred-thousand-year flourishing." `era-golden-age-of-man.md` runs it from 200,000 to 75,000 years ago, which is 125,000 years, so the length was corrected.
 - The page used to say the tribes' "grandmothers' grandmothers" had walked the edge of the Golden Age. The Long Winter puts about 30,000 years between that age and Temavori, so they are now ancestors.
 - The page used to credit the Kajiit eruption to Dyos's "followers." `daemon-dyos.md` and `era-god-war-and-long-winter.md` both make it one follower.
-- "None had" (survived the Long Winter) follows `era-age-of-craggus.md`.
+- "Only a few had" (survived the Long Winter) follows `era-age-of-craggus.md` and `era-god-war-and-long-winter.md`, which name Ahzel-Ori as one of them.
+- The Drachma live on Alaria's western coasts (`race-human-drachma.md`). The page used to put them on the southern coast.

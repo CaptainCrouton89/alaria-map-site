@@ -16,9 +16,9 @@ conditionImmunities:
   - "blinded"
   - "deafened"
   - "frightened"
-senses: { tremorsense: 60, passivePerception: 11 }
+senses: { tremorsense: 180, passivePerception: 11 }
 languages: ["—"]
-cr: 4                          # CR 4 → 1100 XP, PB +2
+cr: 3                          # CR 3 → 700 XP, PB +2
 traits:
   - name: "Pressure-Ripe Pods"
     text: "The spitneedle swells barbed seedpods under turgor pressure all season and fires them when a warm-blooded thing crosses its tremorsense. It opens fire at up to 180 feet — a range no melee fighter closes before taking the volley."
@@ -30,6 +30,6 @@ actions:
   - name: "Seedpod"
     text: "*Ranged Weapon Attack:* +4 to hit, range 60/180 ft., one creature. *Hit:* 9 (2d6 + 2) piercing damage, and the barbed pod lodges in the wound. See Seedwound."
   - name: "Seedwound"
-    text: "A creature struck by a Seedpod must succeed on a DC 13 Constitution saving throw or have a seed take root in the wound. At the start of each of its turns the host takes 5 (2d4) piercing damage as the seedling drives deeper, until the seed is cut out (a DC 13 Wisdom (Medicine) check, one action, dealing 5 (2d4) damage) or the host dies — in which case a new spitneedle sprouts from the body within days."
+    text: "A creature struck by a Seedpod must succeed on a DC 13 Constitution saving throw or have a seed take root in the wound. At the end of every 24 hours the host's hit point maximum drops by 5 (2d4) as the seedling drives deeper. The host dies if this reduces its hit point maximum to 0. If the host dies while the seed is still rooted in the wound, a new spitneedle sprouts from the body within days. A creature can use its action to cut the seed out with a successful DC 13 Wisdom (Medicine) check, which deals 5 (2d4) piercing damage to the host. Once the seed is out, the host's hit point maximum returns to normal."
   - name: "Pod Barrage (Recharge 5–6)"
     text: "The spitneedle bursts a ripe cluster over a 20-foot-radius area within 120 feet. Each creature there makes a DC 13 Dexterity saving throw, taking 18 (4d8) piercing damage on a failed save, or half as much on a success. A creature that fails is also subject to Seedwound."

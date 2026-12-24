@@ -8,7 +8,7 @@ weight: standard
 atmosphere: dangerous
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "reed-spread in the mire amplifies the same low-note pulses as the gaeic veins" }
-  - { rel: culture, kind: originatedIn, target: "171", note: "Hana Mosa's open marsh margins feed reed growth without exposing the roots to sustained flow" }
+  - { rel: culture, kind: originatedIn, target: "171", note: "the flooded clearings of Hana Mosa, a wet woodland, feed reed growth without exposing the roots to sustained flow; it also grows in Snakemarsh and Plenjorn Swamp" }
 role: soldier
 statblocks:
   - { id: needlereed-dnd5e-standard, system: dnd5e, label: "Standard", cr: 3 }
@@ -23,7 +23,7 @@ It begins as a short row of upright stalks around a single sink line. In one min
 ### The bank lesson
 A Needlereed waits with its lower sheath in wet ground and only half its body visible. When a body steps through the trigger reeds, it surges, drives barbed spikes through whatever gives first, then folds back below the waterline with the kill. It can stand again in a different channel two heartbeats later. Its best prey are small herbivores and skimmers, though it also kills anything foolish enough to step after a panicked animal.
 
-The creature's directness is the warning that matters in Hana Mosa. When Needlereed breaks concealment, it shows the thrust line and the place where roots can be cut. Surviving it is timing work: see the rise, cut the root, get out before the fold below the waterline.
+Needlereed grows in the flooded clearings of Hana Mosa, a wet woodland in eastern Avalon, and along the channels of Snakemarsh. It also grows in the reed-lines at the edge of Plenjorn Swamp, in the Wildwood. The creature's directness is the warning that matters in all three places. When Needlereed breaks concealment, it shows the thrust line and the place where roots can be cut. Surviving it is timing work: see the rise, cut the root, get out before the fold below the waterline.
 
 ### Channel company
 Mire-silt swarms gather on a fresh kill and become the species' first meal, while Needlereed uses those same mats to map weak mud. Marshbogs often hunt near Needlereed because a half-freed creature pulls into the channel line where the reed can stab twice. Bloatloam can clear a channel with gas and force reed lines to stand down. Sinkclay sometimes lures prey beneath reed stands because their panic helps a Needlereed gather two kills before it slips away.
@@ -42,3 +42,4 @@ GM answers:
 - FOOD-WEB: explicitly cross-referenced with Mire-silt, Marshbog, Bloatloam, and Sinkclay as predator-prey and disturbance links in one internal chain.
 - DEDUP (required): Distinct from Lullmire/Brimsump/Lullmire-style lures because it is mobile and spike-driven. Its danger is thrust and relocation, not illusion of footing or basin-wide voice compulsion.
 - EDGE + VOICE: edges are one directed `originatedIn` and one `attunedTo`; no non-canonical place-plane edge used. Voice-gate sweep was applied and no forbidden contrast phrase was used; the first sentence opens with anatomy and behavior.
+- FACTS CHANGED: the map paints Hana Mosa (171) as a forest, so its ground is wet woodland. Snakemarsh (343) is a second home, because creature-sinkclay lives beside needlereed there. Plenjorn Swamp (993) is a third, because creature-rovebramble, creature-quagfrond and creature-bogsmut have needlereed there.

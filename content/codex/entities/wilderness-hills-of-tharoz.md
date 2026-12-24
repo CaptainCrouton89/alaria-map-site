@@ -31,7 +31,7 @@ The Dalizi made no further attempts to expand north. The hills became a boundary
 
 The Hills of Tharoz remain unclaimed by any Dalizi state. Shepherds from Kagoro and neighboring states occasionally bring flocks up for the summer and graze them in the southern reaches by day, but they camp south of the hills and none stay in them overnight. The northern hills, closest to the Wanderlands, are avoided entirely.
 
-The hills serve primarily as a landmark—visible from much of the eastern Dalizi Highlands, they mark the edge of known territory. Travelers heading east toward the Misty Valley or Banesnap Hills use them for navigation, though none approach closely.
+The hills serve primarily as a landmark—visible from much of the eastern Dalizi Highlands, they mark the edge of known territory. Travelers heading east toward the Misty Valley or Bonesnap Hills use them for navigation, though none approach closely.
 
 - Misty Valley: northeast, toward the coast
 - Foggy Mountains: southeast, the perpetually shrouded range

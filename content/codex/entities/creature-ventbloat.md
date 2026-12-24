@@ -45,7 +45,7 @@ DEDUP / "WHAT IT IS NOT". Clear distinction from `creature-falsethurible.md` and
 
 EDGE CHOICE. `cosmology/inhabits → plane-phlethageros` only. Its physiology is fixed to the slab-underside pressure behavior of that plane. Reverse effects are inferred by build.
 
-FOOD-WEB. The creature eats spilled pain-scab after a sacrifice, then opens a corridor cue for larger predators that can ride fresh residue. A sacrificial rite that is repeated at one node draws ventbloat pressure, and bloodglut follows once the first spill has dried enough to hold a moted layer.
+FOOD-WEB. The goreflense feeds first, on the victim. The bloodglut follows on the blood spilled on the floor, and the other scavengers come after it. The ventbloat eats the pain-residue a rite leaves behind, and a rite that is repeated at one node draws more of them.
 
 RESOLUTION BEAT = NONE. The live lever is bait-and-relocate: a ventbloat that cannot find fresh residue for 24 hours goes dormant and can be moved or destroyed safely. Lure it to a cold, dead seam with a false spill, wait a day, and it hardens into an inert lump. This is a fieldcraft/timing lever, distinct from the goreflense's cadence-change and from simple extermination.
 
