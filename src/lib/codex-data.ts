@@ -87,6 +87,24 @@ export async function getEntriesByTag(tag: string): Promise<CodexEntry[]> {
   return rows.map((r) => JSON.parse(r.json) as CodexEntry);
 }
 
+/** Those of `tags` that at least one entry carries, so that their tag page exists. Matched like `getEntriesByTag`. */
+export async function getTagsInUse(tags: string[]): Promise<string[]> {
+  if (tags.length === 0) return [];
+  const db = codexDb();
+  let used: Set<string>;
+  if (!db) {
+    used = new Set(Object.values(loadFile().byId).flatMap((e) => (e.tags ?? []).map((t) => t.toLowerCase())));
+  } else {
+    const rows = await d1Query<{ tag: string }>(
+      db,
+      `SELECT DISTINCT lower(t.value) AS tag FROM entity_compiled c, json_each(c.json, '$.tags') t WHERE lower(t.value) IN (${tags.map(() => '?').join(', ')})`,
+      tags.map((t) => t.toLowerCase()),
+    );
+    used = new Set(rows.map((r) => r.tag));
+  }
+  return tags.filter((t) => used.has(t.toLowerCase()));
+}
+
 const OUTPUT_FILES: Record<CodexOutputName, string> = {
   search: 'public/codex-search.json',
   locations: 'public/locations.json',

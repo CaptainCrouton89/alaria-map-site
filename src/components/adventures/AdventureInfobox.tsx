@@ -67,9 +67,12 @@ function KeywordChip({ label }: { label: string }) {
  */
 export function AdventureInfobox({
   adventure,
+  linkedTags = [],
   visual,
 }: {
   adventure: Pick<Adventure, 'scenes' | 'visitsResolved' | 'themes' | 'tags' | 'pregens'>;
+  /** The adventure's tags that have a codex tag page; the others show as plain chips. */
+  linkedTags?: string[];
   visual: AtmosphereVisual;
 }) {
   const accent = atmosRgba(visual, 1);
@@ -131,9 +134,9 @@ export function AdventureInfobox({
             )}
             {tags.length > 0 && (
               <ChipGroup label="Tags" accent={accent}>
-                {tags.map((t) => (
-                  <TagChip key={t} tag={t} />
-                ))}
+                {tags.map((t) =>
+                  linkedTags.includes(t) ? <TagChip key={t} tag={t} /> : <KeywordChip key={t} label={t} />,
+                )}
               </ChipGroup>
             )}
             {pregens.length > 0 && (
