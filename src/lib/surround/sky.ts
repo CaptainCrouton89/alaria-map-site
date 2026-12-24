@@ -30,6 +30,22 @@ export function moonDay(cycleDays: number, date = Date.now()) {
   return { day, face };
 }
 
+/**
+ * The phase to draw, which matches the name of the moon's face. A true gibbous moon near full looks
+ * full at this size, so the shadow is deeper than it would be: 0 is new, 0.5 is full.
+ */
+export function moonFace(cycleDays: number, date = Date.now()) {
+  const { day, face } = moonDay(cycleDays, date);
+  if (face === 'New') return 0;
+  if (face === 'Full') return 0.5;
+  const full = (cycleDays + 1) / 2;
+  const fromFull = Math.abs(day - full);
+  const last = day < full ? full - 2 : full - 1;
+  const dark = 0.30 + 0.48 * ((fromFull - 1) / (last - 1));
+  const shadow = face.endsWith('gibbous') ? Math.min(dark, 0.44) : Math.max(dark, 0.57);
+  return day < full ? 0.5 - shadow / 2 : 0.5 + shadow / 2;
+}
+
 // Bryn crosses from east to west. The path is longer than the world, so night follows the light.
 const BRYN_SECONDS = 240;
 /** Length of the path in world widths. Longer than the widest view, so there is only ever one sun in it. */
