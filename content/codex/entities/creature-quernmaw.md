@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A quernmaw is a huge grazing animal that feeds on the ground where titans are buried, and over a long life the titan matter it swallows builds up in its blood and bones. It is the largest four-legged animal in the Kelder highlands and the slowest, a gray hill of muscle under a hide hardened by blood minerals. The titans buried there were the first beings Azus made. Titan blood and bone are among the most valuable materials in the world. Even the traces that accumulate in a quernmaw make its carcass worth a fortune.
+A quernmaw is a huge grazing animal that feeds on the ground where titans are buried, and over a long life the titan matter it swallows builds up in its blood and bones. It is the largest four-legged animal in the Kelder highlands, a gray hill of muscle under a hide hardened by blood minerals. It ambles while it grazes, slower than a person walks, but it charges faster than a person can run. The titans buried there were the first beings Azus made. Titan blood and bone are among the most valuable materials in the world. Even the traces that accumulate in a quernmaw make its carcass worth a fortune.
 
 ### What it eats
 
@@ -80,3 +80,4 @@ VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of
 
 PROSE PASS. The body paragraph contrasting the quernmaw with creature-cisternback, Desert Mammoth and Imalayka was cut, because the style guide now bans define-by-negation passages in public prose; this supersedes "in-body, required" under DEDUP above. The solitary habit is stated directly and the imalayka stays as ordinary highland game. One fact corrected: body-harvesters take titan-blood tattoos from handmagicians' hands (the page had said skin "off their backs"), matching magic-titan-blood-bones, which puts the runes on the back of the hands.
 - The size in the blurb follows the original description of a gray hill. The restriction on durable charge and the use of both blood and bone for tattoos follow magic-titan-blood-bones.md. Grazing concentrates material already in the soil. The public account of the sickness and the harm before birth follow event-titan-contamination.md. The overdue animal in the first hook has entered the pass but never emerged. The original comparison with the desert cisternback belongs here: its herds defend their young in a ring with horns out, and the desert peoples reckon their calendar by its migrations.
+- The quernmaw is slow while grazing and uses its full speed of 50 feet only when it charges, is attacked or defends a calf. The page had called it the slowest animal in the highlands.

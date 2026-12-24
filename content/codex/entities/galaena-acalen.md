@@ -1,6 +1,6 @@
 ---
 id: "manual-mpihlgct-hg2xf"
-name: "Galaena Acalen"
+name: "Galaena Ancalen"
 entityType: town
 blurb: ""
 coordinates: [36, 417]

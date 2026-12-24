@@ -2,7 +2,7 @@
 id: "creature-cairncur"
 name: "Cairncur"
 entityType: creature
-blurb: "A highland carrion-beast that comes only to battle-dead; minotaur generals read a gathering of them as the field's last rites being said."
+blurb: "A highland scavenger that prefers the battle-dead and eats any large carcass. Minotaur generals read a gathering on a battlefield as the last rites of the dead."
 tags: ["creature", "highland", "scavenger", "daemon-spawned"]
 weight: minor
 atmosphere: nature
@@ -15,9 +15,9 @@ review:
   aiWritten: false
   action: keep
 ---
-A cairncur is the undertaker of a lost battle: a lean, dun, long-jawed scavenger of the high holds that turns up only once the fighting is finished and never while it is being fought. Tareki, the minotaurs' patron of the general's burden, made the first of them for a tidy reason. His Lorean worship holds that an officer who lives while his charges die has failed, so the field where the line was held to the last is a kind of altar, and the dead on it are the offering, and someone has to tend them. The cairncur tends them. It crunches the fallen down to clean cairn-stone, and the war-cult that made it does not raise a hand against it, because a gathering of cairncurs is the field's last rites being said.
+A cairncur is the undertaker of a lost battle: a lean, dun, long-jawed scavenger of the high holds that turns up once the fighting is finished and never while it is being fought. It prefers the battle-dead, but it will eat any large carcass, such as a dead quernmaw. Tareki, the minotaurs' patron of the general's burden, made the first of them for a tidy reason. His Lorean worship holds that an officer who lives while his charges die has failed, so the field where the line was held to the last is a kind of altar, and the dead on it are the offering, and someone has to tend them. The cairncur tends them. It crunches the fallen down to clean cairn-stone, and the war-cult that made it does not raise a hand against it, because a gathering of cairncurs is the field's last rites being said.
 
-That is the whole of why a careful commander watches for them. A cairncur scents the dead and the dying from miles off and comes at a run, so a hill that goes suddenly alive with them is a hill where killing has just happened, recently, and at scale — and on broken highland ground where a column cannot see the next valley, the curs are often the first word a general gets that the screen ahead of him has already died. The Lorean read it as Tareki keeping the count. The Korlan of Tykos, who turned the same patron's scripture into a doctrine of ownership, read a cairncur swarm as a debt being collected. Both leave the beasts alone, and both step quietly around a field the curs are working.
+That is the whole of why a careful commander watches for them. A cairncur scents the dead and the dying from miles off and comes at a run, so a hill that goes suddenly alive with them is a hill where a battle has just ended or something very large has just died. On broken highland ground where a column cannot see the next valley, the curs are often the first word a general gets that the screen ahead of him has already died. The Lorean read it as Tareki keeping the count. The Korlan of Tykos, who turned the same patron's scripture into a doctrine of ownership, read a cairncur swarm as a debt being collected. Both leave the beasts alone, and both step quietly around a field the curs are working.
 
 They are not undead and they raise nothing; they only clean. A lone cairncur is a nuisance to a wounded straggler and no more, fast and bone-jawed and gone the moment a hale weapon turns its way. A pack of them on a fresh field is a different arithmetic, bold on the smell of so much blood, and they will pull down anything too hurt to stand and finish what the battle started.
 
@@ -41,3 +41,5 @@ EDGE (one, one direction; reverse computes): origin/createdBy → daemon-tareki 
 STATBLOCK — cairncur-dnd5e-standard, CR 2, skirmisher. SRD analog: a jackal/hyena-scale pack scavenger (Pack Tactics + Skitter disengage) reflavored. Hand-checked: str14→+2, dex15→+2, con14→+2, wis14→+2, F=+2·6=12 ✓, hp avg 6·4.5+12=39 ✓, perception +4 (wis2+PB2), stealth +4 (dex2+PB2), pp 14=10+4 ✓, Bite/Claws +4 (str2+PB2). Carrion Sense (5-mile dead/dying scent) is the GM-lever trait; Iron Gut = eats rot/poison (poison resistance + poisoned-immunity). statlint --strict clean.
 
 NAME — "Cairncur" = cairn (the highland stone grave-marker / the stone it crunches the dead to) + cur (a lean scavenging mongrel — keeps the jackal-like register of the original beast while dropping the now-saturated "-jack" head). RENAMED from "Cairnjack" in Wave-1 rework (concept, CR 2, skirmisher role, and createdBy daemon-tareki edge all unchanged — name only). grep-collision-checked clean on name AND concept; plain compound in house register; no reserved naming head.
+
+- Cairncurs prefer the battle-dead and also eat any large carcass (creature-quernmaw). The page had them coming only to battle-dead.

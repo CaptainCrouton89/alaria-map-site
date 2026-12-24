@@ -4,14 +4,14 @@ name: "Rokunuri"
 entityType: race
 entityCategory: race
 tags: ["playable"]
-blurb: "The Rokunuri are a terrifying race of predators inhabiting the southern region of Aboyuinzu."
+blurb: "The Rokunuri are a terrifying race of predators inhabiting the southern region of Aboyinzu."
 sources:
   - "races/Rokunuri.md"
 review:
   aiWritten: false
   action: keep
 ---
-The Rokunuri are a terrifying race of predators inhabiting the southern region of Aboyuinzu. At first glance, they appear to be normal humans, allowing them to blend into settlements. However, their true form is revealed when they hunt: their necks can extend up to 15 feet like a constrictor snake, and their mouths house a second row of razor-sharp incisors behind their human teeth.
+The Rokunuri are a terrifying race of predators inhabiting the southern region of Aboyinzu. At first glance, they appear to be normal humans, allowing them to blend into settlements. However, their true form is revealed when they hunt: their necks can extend up to 15 feet like a constrictor snake, and their mouths house a second row of razor-sharp incisors behind their human teeth.
 
 They are extremely quick, intelligent, and feast on human flesh. A Rokunuri can snap a victim's neck from across a room before anyone realizes they aren't human. They infiltrate communities, living among their prey for months or years before striking, and their victims often never know what killed them.
 

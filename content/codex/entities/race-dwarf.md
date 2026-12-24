@@ -127,7 +127,7 @@ You require no sunlight and can survive on any organic matter, including normall
 **Passive ability.**
 You can craft and use firearms, which count as heavy ranged weapons with 90-foot range that deal piercing damage. Firearms require gunpowder charges and take a full action to reload after each shot.
 
-You can craft a basic firearm in 3 days with access to a forge and 50 ducats worth of materials. You can create gunpowder charges from sulfur, charcoal, and saltpeter (5 ducats of materials yields 20 charges). In settlements, charges typically cost 1 ducat each when available.
+You can craft a basic firearm in 3 days with access to a forge and 50 ducats worth of materials. You cannot make gunpowder, because the clans keep the method aboard their ships. You start with 20 charges and can buy more for 1 ducat each wherever a clan-ship trades.
 
 ### Fengruk (Forgewardens) — Master of the Forge
 **Passive ability.** Your deep understanding of metallurgy and transformative processes grants you the following benefits:
@@ -157,3 +157,4 @@ You gain the Beast Companion talent as a racial ability (it does not count towar
 - The Cendelle heritage line used to credit "millennia of planar exposure" for their traits. It now matches race-dwarf-cendelle, where a single tearing of a Celesté threshold made them.
 - The detail that the plague spreads through its laughter comes from era-lost-ages.
 - The start date and prolonged exposure follow era-lost-ages.md. The date is 30,000 BSD, not 30,000 years before 3376 SD. Glyssen is a separate stack per plane-the-cosmos.md. The Uline settled deep to mine iron per race-dwarf-uline.md. The armor rite, single night of the Surry change, later change of the Hestrube and duties of the Dernish and Trakkozur follow their heritage pages. The mental attack condition follows Celestial Resonance.
+- Gruynmar characters buy powder from the clan-ships instead of making it, since the method never leaves the ships (race-dwarf-gruynmar).

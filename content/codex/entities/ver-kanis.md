@@ -52,3 +52,11 @@ The Light leyline affects the whole length of the river. Colors look sharper nea
 - Course corrected in the prose pass. The page had the river turning southeast toward Kro Shiik in its opening and blurb, but ending in coastal marsh north of Tyror Miig in its last section. The map draws it running east past the Palace, then northeast through Tyror Miig to the Bejeweled Sea. Kro Shiik lies on a separate river, the Ver Pes.
 - The page had hunters at the Listening Pools "speak softly or not at all." The Rakiten have no spoken language (race-elf-rakiten.md), so they now keep silent.
 - The rock remembers and the water repeats words in the original account of the Listening Pools. The Sarakiel believe the water carries the effects of the crossing, not the leylines themselves.
+
+Possible answers: why the Listening Pools seem to repeat old words
+
+The basin is worked stone left by the people who built in the Sunset Mountains before the elves. It records speech, and still holds what the last of them said there. The orcs of Jeh Bli call the high peaks keth-vorai, "stone that remembers", and their shamans would recognize some of the sounds.
+
+The voices are Rakiten. The pools hold words spoken before the Rakiten gave up speech. Hunters who sleep beside the water that night dream of the speakers, who sign the words as they say them, so the hunters know they are hearing their own ancestors. That is why no one will say what they heard.
+
+The voices are the fallen Sarakiel. The Light leyline carries what they say at the Palace of Flickering Lights back up to the springs, sometimes centuries late. One of the names spoken is one a Sarakiel would pay to keep quiet.

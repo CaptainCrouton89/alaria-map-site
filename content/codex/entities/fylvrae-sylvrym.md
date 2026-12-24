@@ -38,6 +38,8 @@ The ulvsjael of this forest spend most of their lives as massive wolves, and the
 
 A pack has between thirty and a little over a hundred members. Some are content with the hunting grounds they have, while others take land from their neighbors whenever they see a chance. Skirmishes and bargaining constantly shift the borders. The balance of power changes with each generation.
 
+One pack has broken that pattern. For a century it has held roughly the central third of the forest and grown by absorbing weaker packs. Its current leader, Bjorkin, is attuned to the Void. Two places on the margins belong to no pack. The ulvsjael will not go near Deadman's Lake in the north, and none of them claims the open Carcass Hills in the south, though they hunt there now and then.
+
 There is a rumor that some packs have been breeding with the cursed werewolves of the north. The aim would be to give their children the magic of the curse as well as the power they already inherit. Perhaps the packs hope those children could pass unnoticed among humans. No one has lived to bring back proof.
 
 ### Buried skystones
@@ -56,9 +58,9 @@ Walking along a riverbank is faster than walking through the trees, and much mor
 
 The margins are slightly safer than the interior. Along the Bay of Wolves the trees thin into marsh and scrub. Near the Eceraen Mountains, higher ground and rocky soil open gaps in the canopy. The Kilbyurn foothills have some positions a small group could defend.
 
-Dwarves from Balduahr occasionally patrol the eastern edge to check where the boundary lies, and they rarely step inside it. Satyr from the plains sometimes come in from the east when food is short, but they seldom go far. On the western coast, a few shipwreck survivors have made it out alive by moving fast and staying out of the interior.
+On the far side of the mountains, dwarves from Balduahr occasionally patrol the eastern approaches to the passes, but they do not cross. Satyrs from the plains sometimes risk the passes when food is short, and those who reach the forest seldom go far into it. On the western coast, a few shipwreck survivors have made it out alive by moving fast and staying out of the interior.
 
-Travelers crossing Wycendeula go around. They can follow the coast along the Bay of Wolves, take the mountain passes through the Kilbyurns, or make the long eastern journey across the satyr plains. The ulvsjael do not sell or bargain for passage through the forest.
+Travelers crossing Wycendeula go around. They can follow the coast along the Bay of Wolves or make the long eastern journey across the satyr plains. The ulvsjael do not sell or bargain for passage through the forest.
 
 ### Deep winter and Faesummer
 
@@ -77,4 +79,22 @@ Leave the skystones alone. A pack may let a small party go if it looks harmless 
 <!-- author-notes -->
 - Ulvsjael origin corrected. This page used to call Ulvma Gaea's wolf son and give the line "millions of years." The locked races canon makes Ulvma the wolf-mother and the one daughter of the sacred three, and `race-ulvsjael` and `era-hykravones` start the people at the Last Line (10,210-10,209 BSD, roughly 13,500 years ago).
 - Faesummer is described as in `event-faesummer`: a phase of Aurus's drift, not a season of the calendar year.
-- The packs control the forest but avoid Deadman's Lake and the Citadel (deadman-s-lake-3942.md and carcass-hills.md). The changing balance of power allows for the long growth of Bjorkin's pack in bjorkin-s-den.md. The light on the plains remains a possible explanation. Faesummer is the exception to the advice on travel because it limits hunting to dawn and dusk. A thief may escape undetected; a pack that sees the theft will not grant passage.
+- Bjorkin's pack, Deadman's Lake and the Carcass Hills are the three exceptions to the usual pattern of territory (bjorkin-s-den.md, deadman-s-lake-3942.md, carcass-hills.md). The packs also avoid the Citadel. The light on the plains remains a possible explanation. Faesummer is the exception to the advice on travel because it limits hunting to dawn and dusk. A thief may escape undetected; a pack that sees the theft will not grant passage.
+
+Possible answers: whether the packs have bred with the cursed werewolves
+
+One pack has. Driven to the western margin, it took in cursed werewolves who came ashore on the Bay of Wolves. Four children have lived. They can hold human shape for weeks, and two already live in a port town.
+
+None has. The rumor began when sailors saw a pack drag a cursed werewolf off the beach. The packs regard someone stuck between two forms as an insult to Ulvma, and they were going to kill the captive.
+
+Bjorkin is the only one. His mother was ulvsjael and his father carried the curse, and his attunement to the Void came with it. He takes in weaker packs to find a mate whose children would have it.
+
+Possible answers: what held the skystones down before leaf litter buried them
+
+They struck wet clay hard enough for the ground to close over them, and the roots of the heartwood oaks grew around them. When an old oak falls, the stone it held can rise, which is what opens some of the clearings.
+
+The first ulvsjael buried them, each one weighted with rock over the grave of someone who died at the Last Line. The packs have since forgotten the graves. They kill diggers as trespassers, and do not know what is under the stones.
+
+These stones have very little lift. They lodged in shallow pits where they struck, and the first few autumns of fallen leaves were heavy enough to hold them there. A buyer who hangs a ship from one will find that it cannot lift a rowing boat. Too few have been carried out for anyone to have learned this.
+
+- Ulvsjael live at most 80 years (race-ulvsjael), so the century belongs to the pack and not to Bjorkin himself.

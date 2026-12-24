@@ -25,16 +25,16 @@ The Seacleft Coast occupies the northwestern edge of Upoceax—a rugged coastal 
 #### Boundaries and Position
 
 - **Northeast**: Eskiloko
-- **South**: The Farlands; the Vokas Enrisikna mountain range marks the boundary
+- **South**: The Farlands, across the Troikan Strait
 - **West**: Ocean of Elorinia
 
 #### Islands and States
 
 The Seacleft Coast is an archipelago region. Its major islands and island-groups running roughly south to north:
 
-- **Tyvern Isles** (southernmost)
+- **Petrona Septia Island** (southernmost) — contains the states of Ios and Moigos
+- **Tyvern Isles**
 - **Iqes** — large forested island; the region's most populous state
-- **Petrona Septia Island** — contains the state of Moigos
 - **Gyosha** — rocky island; capital Mirko
 - **Enavadi** (northernmost confirmed state)
 
@@ -68,3 +68,7 @@ The waters are visually extraordinary: deep blue-green channels cutting between 
 Iqes's merchant families are overextended. Their commercial dominance depends on the Shulka River trade route and control of Mjiqa's docks—both of which are under quiet challenge from a coalition of smaller island-states pooling resources. If the coalition establishes a rival free port, Iqes loses its pricing power and the entire regional balance shifts overnight.
 
 The Shardmaw Isles are escalating from tolerated piracy to organized raiding. Recent attacks on vessels flagged to Gyosha have pushed Mirko toward requesting formal Iqes military support—which would give Iqes an excuse to station warships in Gyosha harbor, something the city-state has resisted for years.
+
+<!-- author-notes -->
+- The Troikan Strait is the boundary with the Farlands, per troikan-strait. The Vokas Enrisikna are inland.
+- The islands are listed by their pins, south to north. Petrona Septia is the southernmost and faces the Farlands across the Troikan Strait. The list had started with the Tyvern Isles.

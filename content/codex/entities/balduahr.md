@@ -38,7 +38,7 @@ Balduahr faces threats from multiple directions:
 
 **The Satyr Question**: The plains hold perhaps a hundred thousand satyrs in scattered, disorganized camps. Individually or in small groups, they're manageable. United under a single leader, they would overwhelm Balduahr through sheer numbers. The kingdom's foreign policy consists largely of ensuring that unification never happens.
 
-**The Kilbyurn Problem**: The western mountains are impassable, not because of terrain but because of what lives there. Granite wyrms, cloudwalkers, mountain drakes—the Kilbyurns are a bestiary of apex predators. Balduahr's western flank is secure only because nothing that enters the deep mountains survives. This also means the kingdom is trapped. There's no escape route west.
+**The Kilbyurn Problem**: Three passes cross the mountains to the west, and none of them is safe. Granite wyrms, cloudwalkers, and mountain drakes hunt there. Balduahr's western flank is secure only because almost nothing that enters the deep mountains survives. This also means the kingdom is trapped. Refugees would lose most of their number in the passes, and the survivors would come out in Fylvrae Sylvrym, where the ulvsjael hunt.
 
 **Economic Decline**: The mines are depleting. Trade is difficult—the only viable routes run through satyr territory or across the dangerous White Wastes. Balduahr produces what it needs but has little surplus. The forges run on stockpiled ore that won't last forever.
 
@@ -49,3 +49,6 @@ Balduahr trades minimally with the outside world. Occasional caravans risk the n
 Internal trade between the three cities is the economic backbone. Graystone provides governance and deep-mine ore; Ironforge provides finished goods; Plainwatch provides security. The system is self-sustaining but not prosperous.
 
 Diplomatic contact with other nations is rare. Balduahr is too isolated and too poor to matter to continental politics. This is, in its way, a form of protection.
+
+<!-- author-notes -->
+- The Kilbyurns have three dangerous passes (kilbyurn-mountains). The text had called the range impassable.

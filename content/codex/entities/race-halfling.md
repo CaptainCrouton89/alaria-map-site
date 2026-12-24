@@ -40,6 +40,7 @@ The taller peoples sensed something of this long before they could explain it, a
 - **Hookling** — Halflings of the frozen wastes of Morelous who count every calorie and every breath of warm air. They learn to control their metabolism. In Conservation Mode they slow it almost to hibernation. In Expenditure Mode they burn through food quickly to move faster and work harder. See [[race-halfling-hookling]].
 - **Arinsfold** — Merchant colonists of the Greenwater Isles. After a plague killed most of the humans on Roule and the survivors fled inland, the Arinsfold built a wealthy trading empire on their land. They do not speak of the people they displaced. Their Parliament of Flowers debates at length while merchant councils make the real decisions. See [[race-halfling-arinsfold]].
 - **Nameless Ones** — Desert halflings of the Hills of Dolor who took the "half-people" slur for their own, carry no family name, and judge a person only by what they have done since arriving at the desert wells. See [[race-halfling-nameless]].
+- **Shelwin** — The halfling branch of the Qindo people of Iqes, dark-skinned and blue-eyed. Their ancestors lived in caves in the western highlands. Many now work the docks or pilot small craft on the coast, and nearly all the pilots who guide ships through Ripmaw Sound are Shelwin. See [[race-halfling-shelwin]].
 
 <!-- mechanics -->
 
@@ -108,3 +109,6 @@ You have mastered the ability to consciously regulate your metabolism between tw
 - Add +1 to all skill checks
 - Your movement speed increases by 10 feet
 - Remove two ranks instead of one when you succeed on your sleep check
+
+<!-- author-notes -->
+- Shelwin added to the heritages, from race-halfling-shelwin. It has no racial ability yet.

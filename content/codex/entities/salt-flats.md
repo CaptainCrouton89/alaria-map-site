@@ -16,8 +16,8 @@ The Salt Flats mark where the Luquihn Desert meets the Gindrik Sea—a blinding 
 #### Geography
 
 The Flats occupy the northeastern corner of the Luquihn Desert, bounded by:
-- **North**: The Gindrik Sea coastline
-- **East**: Open water toward the Strymün Isles and Gindrik Sea
+- **North**: The Gindrik Sea coastline, with the Strymün Isles offshore
+- **East**: The open water of the Gindrik Sea
 - **South**: The Bone Hills, rising from the salt like the spine of some buried leviathan
 - **West**: The endless dunes of the Luquihn Desert proper
 
@@ -38,3 +38,6 @@ Salt is the obvious export, but not all salt is equal. The Kuzagt have identifie
 The Bone Hills provide a different resource entirely—ancient fossils and occasional mineral deposits. See below.
 
 ---
+
+<!-- author-notes -->
+- The Strymün Isles are north of the Salt Flats, as painted.

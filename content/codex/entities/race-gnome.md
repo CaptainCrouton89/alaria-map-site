@@ -12,7 +12,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Gnomes are small, naturally magical creatures, resembling miniature humans. They range in height from two to three feet, and are frequently quite slender and nimble. Gnomish adventurers are generally more magically adept than hearty, and will often have entire sleeves of handmagic tattoos stretching up their arms.
+Gnomes are small, naturally magical creatures, resembling miniature humans. They range in height from two and a half to three and a half feet, and are frequently quite slender and nimble. Gnomish adventurers are generally more magically adept than hearty, and will often have entire sleeves of handmagic tattoos stretching up their arms.
 
 Gnomes owe their gift for magic to an unfinished command in Deoric, the language of the titans. Writing in Deoric costs life. An inscriber wrote the first lines of a command on living flesh and died from the effort, before they could write the binding that would have ended it. An unfinished command stays active and keeps trying to complete itself. This one took root in the flesh it was written on and began copying itself into each new generation. Those descendants are the gnomes. Every gnome is born carrying the same unfinished command, and its constant effort to complete itself is what other peoples call natural magic.
 
@@ -114,3 +114,4 @@ You can vanish into the undergrowth with preternatural ease. You can hide even w
 <!-- author-notes -->
 The content of the original unfinished command — what the inscriber was trying to make — is deliberately left open for future authoring. The load-bearing fact is that the working was interrupted and bred true incomplete, not what it was for. Do not pin its purpose without coordinating, since it would touch every gnome heritage at once.
 - The Ohblex account of birth from gems is their own explanation per race-gnome-ohblex.md, “The making.” Their monopoly is on the finest clockwork, since the guilds of Camaran make less precise instruments. The mechwurm, the Qipi clicks, the Seyiki robes and the age at which Lacirean children learn Stillspeech follow the respective heritage pages.
+- The height in the opening paragraph now matches the Vitals, 2.5-3.5 feet.

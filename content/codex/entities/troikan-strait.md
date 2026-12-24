@@ -2,17 +2,17 @@
 id: "3624"
 name: "Troikan Strait"
 entityType: water
-blurb: "The channel separating the northern Farlands from the Seacliff Coast islands."
+blurb: "The channel separating the northern Farlands from the Seacleft Coast islands."
 coordinates: [35, 362]
 zoomLevel: 5
 tags: ["strait", "water", "geography"]
 sources: ["all_sections_formatted/Upoceax.md#L2329"]
 ---
-The channel separating the northern Farlands from the Seacliff Coast islands. Roughly fifteen miles wide at its narrowest point, with Ios visible as a dark forested line on clear days.
+The channel separating the northern Farlands from the Seacleft Coast islands. Roughly fifteen miles wide at its narrowest point, with Ios visible as a dark forested line on clear days.
 
 Nobody uses it.
 
-The strait isn't dangerous: the currents are manageable, the weather predictable, the waters deep enough for any vessel. It simply doesn't go anywhere useful. Ios has nothing the Farlands want; the Farlands have nothing Ios needs. The elven kingdoms are five hundred miles south. Jeh Bli's orcs occasionally fish here, but they're not traders.
+The strait isn't dangerous: the currents are manageable, the weather predictable, the waters deep enough for any vessel. It simply doesn't go anywhere useful. Ios has nothing the Farlands want; the Farlands have nothing Ios needs. The elven kingdoms begin more than three hundred miles to the south. Jeh Bli's orcs occasionally fish here, but they're not traders.
 
 Sailors from Moigos or Iqes sometimes shelter in the strait during storms, using the Farlands coast as a windbreak. They don't land. There's nothing to land for.
 
@@ -27,3 +27,6 @@ The Ios side is gentler: the Koilos forest comes down to rocky beaches, with occ
 - Migratory fish in spring and autumn, following currents between the open ocean and the Middle Sea
 - Storm-driven vessels seeking shelter
 - Occasionally, something large moving beneath the surface, probably whales, probably
+
+<!-- author-notes -->
+- Seacleft is the region's name on its own page. The distance to the elven kingdoms is measured to the Vokas Pendi, about 330 miles.

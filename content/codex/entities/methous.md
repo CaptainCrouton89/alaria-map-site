@@ -1,6 +1,6 @@
 ---
 id: "manual-mpii2hsg-ngnm2"
-name: "Methous"
+name: "Methons"
 entityType: town
 blurb: ""
 coordinates: [33.43, 352.82]

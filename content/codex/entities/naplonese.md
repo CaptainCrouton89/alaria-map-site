@@ -1,6 +1,6 @@
 ---
 id: "manual-mpii1rg7-6byde"
-name: "Naplonese"
+name: "Nioplenese"
 entityType: water
 blurb: ""
 coordinates: [47, 352]

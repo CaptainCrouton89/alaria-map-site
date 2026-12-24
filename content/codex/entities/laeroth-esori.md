@@ -46,7 +46,7 @@ This is why confederation disputes, however heated, never escalate to war. The t
 
 Representatives gather at Laeroth Esori when major decisions must be made. Each kingdom sends four representatives, two men and two women, following ancient protocol. Meetings can last days or weeks depending on the matter at hand.
 
-The one-kingdom-one-voice principle means all three must agree on any binding decision. This frustrates Lenora, which has the largest population and feels entitled to more influence. Illron and Deo Esari remind them that population wasn't the basis for the original agreement.
+Each kingdom has one vote, and two of the three carry any binding decision. The rule frustrates Lenora, which has the largest population and loses whenever Illron and Deo Esari vote together. They remind Lenora that population wasn't the basis for the original agreement.
 
 #### The session the stones are waiting for
 
@@ -57,3 +57,6 @@ The site's protection has an edge its makers never designed for. The stones make
 #### Getting There
 
 The trails to Laeroth Esori are well-maintained but not public roads. Travel is by permission only—representatives carry tokens of authorization that the fae of Amholia Greras recognize. Unauthorized travelers on these trails may find them less safe than they appear.
+
+<!-- author-notes -->
+- The confederation decides by majority: one vote for each kingdom, and two of the three carry a question. The page had all three kingdoms needing to agree.

@@ -24,7 +24,7 @@ Perhaps a hundred thousand satyrs live on the plains, scattered across thousands
 
 The satyrs have never been organized enough to farm, and they look down on settled life in any case. Outsiders have tried to settle the plains many times. Every attempt has failed, because the satyrs overran the settlers before they could finish a fortification.
 
-The satyrs have no formal government, but rumors are spreading of one who calls himself their king and means to unite them all. Nobody knows where he came from, and the stories told about him are dark. The rumors terrify Balduahr, the small dwarven kingdom in the southwest. If every satyr in Wycendeula marched together, Balduahr could not defend itself.
+The satyrs have no formal government, but rumors are spreading of one who calls himself their king and means to unite them all. Nobody on the plains can say where he came from, and the stories told about him are dark. The rumors terrify Balduahr, the small dwarven kingdom in the southwest. If every satyr in Wycendeula marched together, Balduahr could not defend itself.
 
 ### The buried civilization
 
@@ -32,7 +32,7 @@ Humans lived on these plains in the distant past. They built cities and temples,
 
 Pieces of it surface regularly. Erosion exposes foundation stones, burrowing animals turn up metal objects, and floods cut carved fragments out of the riverbanks. The satyrs ignore these finds, since they have no interest in the past and no use for stone buildings.
 
-No surviving record says what happened to the humans. They may have been conquered, driven out, or absorbed by the satyrs, or destroyed by something else. Nor is it known whether the satyrs invaded or simply migrated here. The satyrs have no oral history of a conquest. As far as they are concerned, the plains have always been theirs.
+No surviving record says what happened to the humans. They may have been conquered, driven out, or absorbed by the satyrs, or destroyed by something else. Nor is it known whether the satyrs invaded or simply migrated here. The satyrs tell outsiders that they have no story of a conquest and that the plains have always been theirs.
 
 ### Ways into the ruins
 
@@ -42,7 +42,7 @@ The Mydruli and its tributaries have cut through the buried city layer, exposing
 
 Elsewhere the ground has fallen into old basements, cisterns, or tunnels. The satyrs avoid these sinkholes and say they are haunted or cursed. Explorers who have climbed down report extensive underground construction, largely intact, with no light or sound in it.
 
-The valley of the Lygrone River has the densest ruins on the plains, and more of them stand above ground than anywhere else. It also has noticeably fewer satyrs. They will not say whether something in the valley frightens them now or whether they remember something that happened there.
+The valley of the Lygrone River, along the northern edge of the Eyendra forest, has the densest ruins on the plains, and more of them stand above ground than anywhere else. These are not the work of the humans who built the buried cities. The Riin built them, before they merged with the Eyendra two thousand years ago. The traveling satyr camps avoid the valley. They will not say whether something in the valley frightens them now or whether they remember something that happened there.
 
 ### Treasure hunters and their theories
 
@@ -60,3 +60,36 @@ The few established routes cross the northern plains near the White Wastes, wher
 
 <!-- author-notes -->
 - The satyrs' contempt for settled life follows race-satyr.md. Treasure hunters are the group already recovering artifacts here; their explanations for the fall are the three old theories, not established history. The ruins and artifacts support inferences about wealth, organization and trade, not a measured trade distance.
+- The Riin built the ruins in the Lygrone valley (eyendra). Humans built the cities under the plains (the-mydruli).
+
+Possible answers: what destroyed the buried civilization
+
+The Laughing Plague emptied the cities after 30,000 BSD. The people who resisted it sealed themselves in the cisterns and tunnels, which is why the lower levels are intact and barred from inside. They dug down to the deep stone, where the discharge that made the dwarves changed them, and the oldest halls of Balduahr have the same masonry.
+
+The Riin did it without meaning to. When they merged with the Eyendra two thousand years ago, the working spread up the Lygrone and under the plains, and the people of the cities dissolved with them. The satyrs came later to empty grass, so they have no story of a conquest.
+
+A satyr king united the camps once before and took the cities in a summer. The satyrs who know this will not speak of it, and the dark stories about the new king repeat the old one's.
+
+Possible answers: what lives beneath the plains
+
+Kackles, who have come up from the deep tunnels into the lowest cisterns and carry the Laughing Plague. They go quiet when they hear footsteps. Hearing their laughter for long enough infects the listener.
+
+Dwarves. Balduahr's deepest galleries broke into the buried cities a generation ago, and the crown keeps it secret. Crews live there stripping worked metal, which is why Ironforge still runs while the mines fail.
+
+A few hundred descendants of the city people, who went under to escape and never came up. They put out their lights when strangers enter.
+
+Possible answers: what keeps satyrs out of the Lygrone valley
+
+The Riin. Satyrs who slept there woke speaking a language nobody knew and walked into the trees. The camps teach children to stay out and will not say why.
+
+The herds refuse to go in. The buried stones hum at a pitch that horses and cattle cannot bear, and the satyrs are too proud to admit that their animals decide where they live.
+
+The satyr king's riders turn herders back at the approaches, because his own camp is hidden there.
+
+Possible answers: who the satyr king is
+
+A satyr taken as a child hostage and raised in Graystone. He knows its gates and the tunnels between the three valleys. Balduahr's rulers know who he is and have not told their people.
+
+Nobody. Balduahr's agents invented him to set the camps against one another. Then a real claimant took the name and began uniting the camps, which is why Balduahr is terrified.
+
+A herder who went into the Lygrone valley after strayed cattle and came out a year later knowing the ways into the buried cities. He arms his followers with steel from the ruins.

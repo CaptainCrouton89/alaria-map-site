@@ -38,7 +38,7 @@ Terrenia occupies the northwestern reaches of Aboyinzu, a region of temperate st
 
 #### Connection to Central Aboyinzu
 
-East of Chaal Nazzerox lie Grustos and Quintas, two more states that serve as the transition zone between Terrenia and the interior regions around the Deadloop inner sea.
+East of Chaal Nazzerox lie Grustos and Qintas, two more states that serve as the transition zone between Terrenia and the interior regions around the Deadloop inner sea.
 
 ### Climate
 

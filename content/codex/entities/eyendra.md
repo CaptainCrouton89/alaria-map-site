@@ -24,7 +24,7 @@ Eyendra occupies the southeastern corner of Wycendeula, covering roughly 50,000 
 - **Lean D'Riin**: the central forest, the oldest and most dangerous section
 - **Lean D'Kas**: the northwestern forest, slightly less treacherous
 - **Wer Azenzi**: the lake district where Riin presence pools most densely
-- **The Lygrone Valley**: the river corridor showing the densest ancient ruins
+- **The Lygrone Valley**: the river corridor along the forest's northern edge, with the densest Riin ruins outside the trees
 - **Moornik Bay**: the eastern coast where Zor is the sole settlement
 
 The forest grows denser and older as one moves inland. The coastal fringe, a day's travel at most, is navigable boreal woodland. Beyond that, the canopy thickens until light barely reaches the forest floor. The deepest interior has never been properly mapped.
@@ -43,7 +43,7 @@ What exactly happened is unclear. The only witness is a dragon who does not expl
 
 They succeeded.
 
-The Riin did not die. They became the forest. Their individual selves dissolved into Eyendra, their essence spreading through root and soil and water until the boundary between person and place ceased to exist. The Riin are still here, in every tree, every stone, every lake. They simply stopped being people.
+The Riin did not die. They became the forest. Their individual selves dissolved into Eyendra, their essence spreading through root and soil and water until the boundary between person and place ceased to exist. The Riin are still here, in every tree, every stone, every lake. They are dimly aware, the way a sleeper is aware of someone in the room. The only person they call to is Ekri, the last of their people who is still separate, in her tower on the ice of Venalthier.
 
 The ruins they left behind are not abandoned. The forest grew through them, around them, from them. Structures half-stone and half-wood, walls that have become trunks, streets that have become clearings. The forest incorporates the ruins rather than destroying them. And sometimes, in certain light, the ruins seem to remember what they were.
 
@@ -53,7 +53,7 @@ The Riin merger was not clean. Their civilization did not vanish uniformly. It p
 
 The lakes of Wer Azenzi are where the Riin presence pools most densely. These small lakes scattered through the northern forest occasionally display images on their surfaces: glimpses of Riin life, scenes from a civilization that no longer exists. People who linger too long near Wer Azenzi sometimes acquire knowledge they shouldn't have, or feel drawn toward the water in ways they can't explain. Extended exposure carries risks of a more permanent nature.
 
-The ruins in the Lygrone valley are the most accessible, and the most disturbing. Foundation stones that hum when touched. Buried roads that glow faintly at night. The satyr who roam the Wycendeula plains refuse to enter this valley, and they won't explain why. Those who camp there report dreams of faces they don't recognize, speaking a language they almost understand.
+The ruins in the Lygrone valley are Riin work, and they are the most accessible, and the most disturbing. Foundation stones that hum when touched. Buried roads that glow faintly at night. The traveling satyr camps of the Wycendeula plains avoid this valley, and the satyrs won't explain why. Those who camp there report dreams of faces they don't recognize, speaking a language they almost understand.
 
 The deep interior around Lean D'Riin is simply avoided. The few expeditions that have returned describe a forest that seems to notice them. Trees that weren't there a moment ago. Paths that loop back on themselves. The sense of being watched by something too large to have eyes. Most expeditions don't return at all.
 
@@ -111,8 +111,12 @@ If you must go, stay in the coastal fringe. Hire a guide from Zor; they know the
 
 If you go deeper despite all warning, leave something behind. A token, a name, a drop of blood. The forest notices those who enter without offering anything. Whether this actually helps is debated, but Zor's hunters swear by it.
 
-If you feel the forest noticing you, if paths start closing, if game vanishes, if you hear your name spoken by no one, leave immediately. Don't look back. Don't return for anything you left behind.
+If you feel the forest noticing you, if paths start closing, if game vanishes, leave immediately. Don't look back. Don't return for anything you left behind.
 
 And if you see the dragon, do not run. Running triggers pursuit. Stand still, show your hands, and wait. If she wants to speak with you, she will. If she doesn't, she'll let you go.
 
 Probably.
+
+<!-- author-notes -->
+- The merged Riin are dimly aware and call only to Ekri (ekri-towers, wer-azenzi), so travelers no longer hear their own names spoken.
+- The Riin built the ruins in the Lygrone valley. Humans built the cities under the plains (plains-of-wycendeula).

@@ -29,11 +29,11 @@ Settlement is dense here. Much of the land has been cleared for farms, and roads
 
 Lenora lies between the Ocean of Elorinia on the west and the Kelder Mountains on the east. The Amholia Greras forest closes off the south. Most of the kingdom is forested lowland and fertile plain.
 
-Elorshianod, the coastal forest, runs north to south along the western shore. Elves live and work in it, unlike Illron's forest of Iyaklomori Grera, where the fae allow no settlement. River towns stand along the banks of the Kilgre Kevi and the Kilgre Apnuk.
+Elorshin Grera, the coastal forest, runs north to south along the western shore. Elves live and work in it, unlike Illron's forest of Iyaklomori Grera, where the fae allow no settlement. River towns stand along the banks of the Kilgre Kevi and the Kilgre Apnuk.
 
 The Starluck Hills in the south separate Lenora's farmland from Amholia Greras. They are named for the phosphorescent fungi that bloom there on autumn nights. In the north, the Vokas Pendi mountains divide Lenora from the plains of Rakite. The Drakwald Forest lies beyond them in Rakite's southwestern corner, at the edge of the empty wilderness.
 
-Three rivers cross the kingdom. The Kilgre Kevi, in the north, rises in the Vokas Pendi and flows through Elorshianod to the coast. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital. The Kilgre Thovrys, in the south, reaches the sea at Imyena Edhil.
+Three rivers cross the kingdom. The Kilgre Kevi, in the north, rises in the Vokas Pendi and flows through Elorshin Grera to the coast. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital. The Kilgre Thovrys, in the south, reaches the sea at Imyena Edhil.
 
 ### Major settlements
 
@@ -45,7 +45,7 @@ Imyena Edhil, the City of the Grieving, is an isolated port that can be reached 
 
 Lenora owes the confederation a contribution of grain, timber, and labor. The amount was fixed when the Three Kingdoms Treaty was signed at Laeroth Esori four thousand years ago, and it has never been renegotiated. The Landsmeet argues that Lenora pays far more than its share. Illron receives Lenoran grain and produces almost nothing material in return. Deo Esari controls nearly all of the world's titan bone, eats food grown on Lenoran farms, and sends the confederation less labor than Lenora does.
 
-Each kingdom has one voice regardless of its size, so when Illron and Deo Esari agree on a question of tradition, Lenora loses two to one. They agree most of the time.
+Each kingdom has one vote regardless of its size, so when Illron and Deo Esari agree on a question of tradition, Lenora loses two to one. They agree most of the time.
 
 Lenorans have resented this for a long time, and they used to keep it to themselves. Now the Landsmeet is demanding that the three kingdoms renegotiate the contribution at Laeroth Esori. The memory stones there preserve every word spoken, so nobody could later misstate the new terms.
 
@@ -72,5 +72,5 @@ Changes made in the prose pass:
 - The page listed the Drakwald as a northern forest of Lenora. It is in the southwestern corner of Rakite, per the map, drakwald-forest.md, and rakite.md.
 - The page called the coming meeting a "Landsmeet session at Laeroth Esori." The Landsmeet is Lenora's own council. The meeting is a confederation session that a Landsmeet delegation will attend, per laeroth-esori.md.
 - The page said the other kingdoms have only trails. It now says "mostly," because farlands.md gives Illron a coastal road.
-- The coastal forest is "Elorshianod" here, in farlands.md, and in iyaklomori-grera.md, but "Elorshin Grera" on the map and in elorshin-grera.md. Not settled.
+- The coastal forest is Elorshin Grera, as on the map and in elorshin-grera.md. It was "Elorshianod" here.
 - Per laeroth-esori.md, the stones preserve a record of promises. The enchantment does not enforce compliance. The usual split on tradition does not settle the outcome of the next session.

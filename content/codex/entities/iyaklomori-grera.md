@@ -12,13 +12,13 @@ relations:
   - { rel: polity, kind: ruledBy, target: "3515", note: "the queen of the forest, seated at Enera Savaci, rules the fae of Iyaklomori under the treaty" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-ythari" }
 ---
-Iyaklomori Grera is the great forest at the heart of Illron. The elves have settled and worked Elorshianod, the coastal forest in Lenora, but they have no settlements here. Iyaklomori Grera belongs to the fae, under a treaty older than the elven confederation. The fae who hold it answer to the queen of the forest, whose seat is far to the north at Enera Savaci in Amholia Greras. The Illronese live around the forest's edges and cross it by two permitted routes. A second elven people, the Ythari, lives inside it.
+Iyaklomori Grera is the great forest at the heart of Illron. The elves have settled and worked Elorshin Grera, the coastal forest in Lenora, but they have no settlements here. Iyaklomori Grera belongs to the fae, under a treaty older than the elven confederation. The fae who hold it answer to the queen of the forest, whose seat is far to the north at Enera Savaci in Amholia Greras. The Illronese live around the forest's edges and cross it by two permitted routes. A second elven people, the Ythari, lives inside it.
 
 ### Geography
 
-Iyaklomori Grera fills most of Illron's nominal territory with hundreds of square miles of old-growth forest. Three rivers run through it: Kilgre Venora in the north, Ver Ta'Eres in the center, and Ver Suterela in the south. The land along any of them could support thriving settlements, but the treaty forbids building there.
+Iyaklomori Grera fills most of Illron's nominal territory with old-growth forest. It runs about 220 miles from north to south and is as much as 160 miles across. Three rivers run through it: Kilgre Venora in the north, Ver Ta'Eres in the center, and Ver Suterela in the south. The land along any of them could support thriving settlements, but the treaty forbids building there.
 
-The forest is bounded by the Ocean of Elorinia to the west and by coastal scrubland to the south, near Hassera. To the east are the Poscuni Gretanu grasslands, which lead on to Amholia Greras.
+The forest is bounded by the Ocean of Elorinia to the west and by the mouth of the Xcraya River to the south, about 40 miles beyond Hassera. To the northeast, past Ishla'Anore, open grassland surrounds the small wood of Porcuni Greranu and leads on to Amholia Greras.
 
 ### The fae treaty
 
@@ -63,3 +63,5 @@ So the Caerene refused to live under the treaty. They withdrew to the Green Wild
 
 <!-- author-notes -->
 - The reason the fae tolerate the Ythari follows race-elf-ythari.md. The alternative explanation belongs to the Illronese, whose records begin at the treaty. Kilren's loss of speech and desire follows kilren-s-palace.md.
+- Size and edges follow the painted map. The text had hundreds of square miles, a southern edge at Hassera, and grasslands called Poscuni Gretanu to the east. The map paints Porcuni Greranu as a wood north of Ishla'Anore.
+- The coastal forest in Lenora is Elorshin Grera. It was "Elorshianod" here.
