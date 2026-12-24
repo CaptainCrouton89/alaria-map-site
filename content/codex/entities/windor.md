@@ -34,7 +34,7 @@ The Mountain Fringe marks where farmland gives way to rocky slopes. Villages her
 
 Apart from Nylen, the capital, and Roye, the market town for the eastern villages, Windor's settlements are villages of a few dozen to a few hundred families. They fall into three groups:
 
-Coastal Villages (Hanssevelde, Gorstraat, Mazits, Hanset, Lavischois, Paperode): Fishing communities. The first three are on the northern shore, and the others are on the west coast. Gorstraat handles most trade with Aal Salma. Hanssevelde is the largest fishing harbor. Mazits sits on a small peninsula, isolated but picturesque.
+Coastal Villages (Hanssevelde, Gorstraat, Mazits, Hanset, Lavischois, Paperode): Fishing communities. The first three are on the northern shore, and the others are on the west coast. Gorstraat handles most trade with Aal Salma. Hanssevelde is the largest fishing harbor. Mazits sits on a bay at the base of a small peninsula, isolated but picturesque.
 
 Lowland Villages (Biesestraat, Egelplas, Naast, Panottes, Gentbosch, Zalfen, Utsenstraat, Bergwijk): Agricultural communities scattered across the farming country. Most are unremarkable in the best way—quiet, prosperous, boring. Biesestraat, where the farm country meets the sea, is the largest, serving as a local market center for surrounding farmsteads.
 

@@ -5,4 +5,6 @@ entityType: wilderness
 blurb: ""
 coordinates: [292, 513]
 zoomLevel: 5
+relations:
+  - { rel: spatial, kind: within, target: "1864" }
 ---

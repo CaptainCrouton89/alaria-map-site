@@ -32,7 +32,7 @@ The Ironbound draw on the force leyline in the western Caffas. Their magic makes
 
 ### The war
 
-Neither side can drive the other out. Wendi fire does little against defenses hardened by force magic, and the Ironbound cannot carry an attack far enough into Kindred territory to take ground. They could not settle it if they did, because their strength fades within a year or two away from the force leyline. Most of the fighting is raids and skirmishes, with an occasional pitched battle. A few neutral trading posts operate in the buffer zones between them.
+Neither side can drive the other out. Wendi fire does little against defenses hardened by force magic, and the Ironbound cannot carry an attack far enough into Kindred territory to take ground. Away from the force leyline, Ironbound adults lose their strength within a year or two. Even at [[manual-mpih7l0k-xdup0|Ilmin]] they have to spend part of every winter in [[manual-mpih7ofj-ep17i|Choysinn]] to recover it. Most of the fighting is raids and skirmishes, with an occasional pitched battle. A few neutral trading posts operate in the buffer zones between them.
 
 ### Flame Kindred settlements
 

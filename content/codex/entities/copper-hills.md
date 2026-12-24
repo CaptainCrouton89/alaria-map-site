@@ -27,9 +27,9 @@ The hills mark the transition between Kerwin's agricultural heartland and the wi
 
 #### Mining
 
-The city-state of **Chykum** serves as the center of Kerwin's mining industry. Halflings and a smattering of dwarven advisors extract copper from the earth, producing enough to meet Kerwin's needs and trade surplus to Tarkhon merchants.
+The city-state of [[2472|Chykum]] is the center of Kerwin's mining industry. Halflings and a smattering of dwarven advisors extract copper from the earth, producing enough to meet Kerwin's needs and trade surplus to Tarkhon merchants.
 
-The mining is modest by Tarkhon standards, and there is no slave labor. For generations the halflings dug what they needed, traded what they didn't, and left the rest in the ground. Two years ago the families who own the furnaces at Chykum doubled their number, to sell more copper to the empire. The smoke has killed the lichen on the hills downwind, and three of the desert mammoths that the Ruddings ride have starved there. The Ruddings are demanding copper in payment.
+The mining is modest by Tarkhon standards, and there is no slave labor. For generations the halflings dug what they needed, traded what they didn't, and left the rest in the ground. Two years ago Chykum's seven furnace families doubled the number of furnaces, to sell more copper to the empire's merchants. The smoke has killed the lichen on the hills downwind, and three of the desert mammoths that the Ruddings ride have starved there. The Ruddings are demanding copper in payment.
 
 #### The Old Workings
 

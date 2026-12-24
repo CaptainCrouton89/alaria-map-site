@@ -48,7 +48,7 @@ The ring is made of the same deep stone as the titan crystals that grow among th
 
 ### Relations with Enymu
 
-Trade with the lowlands is regular but unfriendly. The Stone Men bring wool, cheese, and mountain herbs to lowland markets and buy metal tools, grain, and the occasional luxury. Some of the herders bring their flocks down to winter at Nenusir. Both sides profit, and neither pretends to like the other. Lowlanders are unsettled by the Stone Men's gray skin, blunt speech, and unfamiliar customs. The Stone Men think lowlanders are soft, dishonest, and too concerned with appearances.
+Trade with the lowlands is regular but unfriendly. The Stone Men bring wool, cheese, and mountain herbs to lowland markets and buy metal tools, grain, and the occasional luxury. Both sides profit, and neither pretends to like the other. Lowlanders are unsettled by the Stone Men's gray skin, blunt speech, and unfamiliar customs. The Stone Men think lowlanders are soft, dishonest, and too concerned with appearances. [[manual-mph9wwjh-30wt0|Nenusir]] is an exception. Some Stone Men winter their flocks there, and lowland families have been marrying them for generations.
 
 Occasionally a band of Stone Men raids lowland farms. Most raiders are young warriors proving themselves, though some bands are organized and come for wealth. Enymu's army responds, there is fighting, and eventually the two sides negotiate. Late each autumn the raiders come down to Djenoru, recite what they took, and pay for it in wool and cheese. This has been going on for centuries. Neither side wants a full war, because the Stone Men can't conquer the lowlands and Enymu can't pacify the mountains.
 

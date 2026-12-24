@@ -37,7 +37,7 @@ The goblins here are Etherweavers—born with attunements to time, void, force, 
 #### Borders
 
 - **Southeast**: Thespia (formerly paid tribute; Queen Akta has stopped)
-- **South**: Glorin (hiding massive gold wealth; Morgnor has noticed)
+- **South**: Glorin, whose northwestern tip touches the Cradle. Its dwarves hide massive gold wealth, and Morgnor has noticed
 - **West**: Deadwalk (wasteland)
 - **North**: Mountains continuing toward the coast
 

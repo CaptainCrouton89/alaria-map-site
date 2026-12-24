@@ -56,7 +56,7 @@ The dragonfly-mounted cavalry is feared across the region. War-dancer breeds are
 **Treasure Hunters:** A constant irritation. Outsiders seeking crystal cores are tolerated if they ask permission; those who try to claim pillars by force discover why the Seyiki have held this territory for millennia.
 
 ### Notable Locations
-See atlas entry for Chakatann. The pillars themselves are the notable locations—each one a vertical village with its own character, history, and specializations. The main towns are [[manual-mpig9391-hguod|Tilinki]], [[narodo|Narodo]], [[pelemele|Pelemele]], [[alasoko|Alasoko]], [[fonorati|Fonorati]], [[leroko|Leroko]] and [[bhuku|Bhuku]].
+See atlas entry for Chakatann. Most Seyiki towns are vertical villages, each with its own history and trades. At Pelemele the pillar fell long ago, and people walk along the old climbing shafts. The main towns are [[manual-mpig9391-hguod|Tilinki]], [[narodo|Narodo]], [[pelemele|Pelemele]], [[alasoko|Alasoko]], [[fonorati|Fonorati]], [[leroko|Leroko]] and [[bhuku|Bhuku]].
 
 ### Player Hooks
 - Hire Seyiki guides to cross the Piktiniti safely

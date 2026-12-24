@@ -56,7 +56,7 @@ The hills are older than the halflings—older than Tarkhon. Ancient mine shafts
 
 Kerwin's towns are modest affairs—farming communities, market villages, waypoints on roads that once carried imperial traffic. Notable settlements include:
 
-- **Sharmaremu**: The largest market outside Tarkha, between the wheat fields and the sheep pastures
+- **Sharmaremu**: The largest town after Tarkha, with the largest market outside the capital, between the wheat fields and the sheep pastures
 - **Chykum**: City-state and mining center in the Copper Hills
 - **Hebbythus**, **Hebmu**: Towns on the Nazaruhdum River, which runs down from the Copper Hills
 - **Nedjenutjer**: A town on the road between Hebmu and Sharmaremu

@@ -13,7 +13,7 @@ review:
 relations:
   - { rel: spatial, kind: within, target: "872" }
 ---
-The Zodine river drains through the interior of the United Free Nations, historically supplying fresh water to several member city-states. Its course runs through the tributary branches where Erdel's dye industry processed jungle plants into textile pigments, and reaches the sea at what was once the settlement of Donokasi.
+The Zodine river drains through the interior of the United Free Nations, historically supplying fresh water to several member city-states. Erdel's dyers process jungle plants into textile pigments along the tributaries that feed it. Downstream the river empties into Micah Inlet at the ruins of Donokasi.
 
 Erdel's processors discharged decades of unregulated effluent into the Zodine, completely poisoning it. Donokasi, dependent on Zodine water for drinking and farming, could no longer sustain its population and was evacuated. The ruins remain along the river's banks; the water remains undrinkable.
 
