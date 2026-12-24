@@ -158,6 +158,30 @@ She is in this group only if the party went to Penlang for her.
 - **Wants:** To sleep in a room with a door that he can shut.
 - **Will not:** Carry a weapon.
 
+### Nerra Bellekan, 52, second group
+
+- **Skill:** Salt-raker. She can swim, which hardly anyone from the pens can do.
+- **Wants:** To go first at something, once.
+- **Will not:** Let go of anyone in the water.
+
+### Garrum Pellekan, 47, second group
+
+- **Skill:** Stone-cutter. He makes people laugh when it matters.
+- **Wants:** To see where he is going.
+- **Will not:** Lie in the dark under a deck again.
+
+### Sessa Ovrekan, 29, second group
+
+- **Skill:** Loader. She can pack anything into any space.
+- **Wants:** To learn to write her name.
+- **Will not:** Be hurried.
+
+### Perrum Vennekan, 19, second group
+
+- **Skill:** Cooper's hand. He can make or mend anything small out of wood.
+- **Wants:** Never to be taken back.
+- **Will not:** Give up the knife he made.
+
 ### Berrum Vellekan, 63, third group
 
 - **Skill:** He was foreman of a work gang for eleven years, and he knows how guards think.
