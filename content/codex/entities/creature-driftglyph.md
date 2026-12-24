@@ -2,7 +2,7 @@
 id: "creature-driftglyph"
 name: "Driftglyph"
 entityType: creature
-blurb: "A near-mindless mote of the archive-haze that eats one memory at a touch; harmless alone, a haze of them strips a mind blank."
+blurb: "A drifting, near-mindless mote from the archive of Zylogmus Eternus that eats one memory at a touch. One is a nuisance; a haze of them can empty a mind."
 tags: ["creature", "zylogmus", "mind-psychic", "minion", "vermin"]
 weight: footnote
 atmosphere: cursed
@@ -16,9 +16,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A driftglyph is a mote of stray recollection that feeds on one memory and wants nothing else. They collect where the archive of Zylogmus Eternus leaks its stored thinking into the air, drifting in slow lightless hazes through the record-halls, each one a fleck of borrowed light no brighter than a candle seen through fog. Brush against a single driftglyph and you lose one small thing: the face of the clerk who waved you through, say, or which turn you took two halls back. One is a nuisance. A haze of them works inward — the errand first, then the way you came in, and in the end the reason you came at all — until you are turning slow circles in the stacks with no memory that you ever had a purpose, and no sense that anything has been taken. They do not bite, and they cannot be driven off by anything you could say to them, because there is almost nothing in a driftglyph to speak to. It is closer to weather than to a beast. Where one of these takes a single memory, a [[creature-strayrune|strayrune]] takes the whole road out.
+A driftglyph is a floating mote of stray memory that feeds on the memories of others, one at each touch. Driftglyphs collect where the archive of Zylogmus Eternus leaks its stored thoughts into the air, and they drift through the record-halls in slow hazes. Each mote glows about as brightly as a candle seen through fog, so even a whole haze leaves a hall dark.
 
-*The blanked archivist.* A records-keeper deep in the labyrinth has gone strange — she reports for a shift she finished hours ago, turns away visitors she already turned away that morning, and cannot say which hall her own office sits on. A haze has been nesting in her vault and grazing her a memory at a time. Clear the drift and she stops losing ground, but the weeks it has already eaten do not come back, and whoever wants her testimony has perhaps a day before there is nothing left of it to give.
+Brush against a single driftglyph and you lose one small memory for good, such as the face of the clerk who waved you through or which turn you took two halls back. One mote is only a nuisance. A haze keeps feeding for as long as you stand in it. You forget your errand first, then the way you came in, and finally why you came to the labyrinth at all. Victims end up walking in slow circles through the stacks, unaware that they have lost anything.
+
+Driftglyphs do not bite. They have almost no mind, so nothing you say to them will drive them off. The [[creature-strayrune|strayrune]], which hunts the same labyrinth, is more dangerous to a traveler because it takes the memory of the whole route out.
+
+*The blanked archivist.* A records-keeper deep in the labyrinth has started acting strangely. She reports for a shift she finished hours ago, turns away visitors she already turned away that morning, and cannot say which hall her own office is in. A haze has settled in her vault and is eating her memories one at a time. If the party clears it out, she stops getting worse, but the weeks of memory it has already eaten do not come back. Someone wants her testimony, and they have perhaps a day before she has forgotten all of it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
