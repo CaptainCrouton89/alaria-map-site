@@ -2,7 +2,7 @@
 id: "creature-wakepicker"
 name: "Wakepicker"
 entityType: creature
-blurb: "A pack scavenger that reads a sky-lord's circles to reach the kill, and marks death across the dunes with its own wheeling column."
+blurb: "A pack scavenger of the Kalamesh dunes that follows a gyrepinion to its kills. A circling column of them is a sign of death."
 tags: ["creature", "desert", "scavenger", "pack", "soldier"]
 weight: minor
 atmosphere: nature
@@ -15,13 +15,15 @@ review:
   aiWritten: false
   action: keep
 ---
-A wakepicker is a pack scavenger that lives by knowing where the hunters are. Its gift, and its trade, is reading the sky: a gyrepinion wheeling in its high gyre, then folding into a stoop, is a wakepicker's dinner bell, and the pack is moving toward the kill before the bird has finished it. The pack keeps to the killer and lets the killer find the prey. A gyrepinion's wake — its circles, its stoops, the line it draws across the dunes through a day's hunting — is a map the wakepickers read all day.
+A wakepicker is a pack scavenger of the Kalamesh dunes that finds its food by following a bigger hunter. The hunter is the gyrepinion, a huge bird of prey that circles high over one stretch of the dunes and dives on whatever gathers below. Wakepickers watch it all day. They learn its route from where it circles and where it dives, and when it folds its wings to drop, the pack starts moving and is on its way before the kill is finished. The pack leaves the search for prey to the bird.
 
-This makes them an omen, and the desert folk read them as one. A column of wakepickers wheeling and dropping over a far dune means something has just died there, or is about to, and a caravan that sees the column knows to go around. Where they gather thick, a sky-lord is working a stretch and a mirage-ground is doing its job below. Their own wheeling marks death the way the gyrepinion's circles do, one rung lower.
+Packs are thickest around the mirage-grounds, the dry hollows where a noonmirage throws up a false oasis and thirsty animals crowd in to drink. The gyrepinion hunts there because the prey is weak and bunched together, and the wakepickers live by cleaning up what it kills.
 
-At the carcass they stop being followers and turn ugly. A wakepicker pack holds a kill against all comers, snapping and dragging and pulling stragglers down into the press, and it will face down a beast that could kill any one of them, because there is never only one of them. The wakepicker has made itself the specialist of the mirage-courts, where the killing is done by others and the cleaning is the whole living.
+The desert folk read wakepickers as an omen. A column of them circling and dropping over a far dune means that something there has just died or is about to, and a caravan that sees one goes around. A large gathering is a warning of its own, because it means that a gyrepinion is hunting that stretch and that there is a mirage-ground below.
 
-*The column on the horizon.* A relief caravan racing water to a stranded party sees a column of wakepickers wheeling exactly where the party should be, and has to decide whether the birds mark the dead already or a kill still in progress that a fast push might reach in time. The wakepickers will not say. They only gather where death is, and they have gathered.
+Wakepickers turn vicious once they reach a carcass. The pack holds it against all comers, snapping at anything that comes close and dragging stragglers down into the crowd. It will face down a beast that could kill any one of them, because a wakepicker is never alone.
+
+*The column on the horizon.* A relief caravan is racing water to a stranded party when it sees wakepickers circling exactly where the party should be. Wakepickers gather for the dead and the dying alike, so the column does not tell the caravan which it will find. The party may be dead already, or the killing may still be going on, in which case a fast push might arrive in time to save someone. The caravan has to decide whether to risk it.
 
 <!-- author-notes -->
 GM answer: the wakepicker is a pack scavenger whose defining behavior is reading the gyrepinion's hunting (statblock Reads the Wake: always knows the bearing to the nearest fresh kill/dying creature within a mile). The lever is the living omen — its wheeling column reliably marks death, a readable battlefield sign. The hook's answer is deliberately open at the table (dead already, or a rescue-clock still running) — the GM decides which by where the party actually is; the wakepickers are an honest detector either way.
