@@ -34,4 +34,3 @@ The cult called the Moonwatchers shares the tribe's obsession with a lunar body,
 - Home is Moonwood (id 3214), stated in prose only. Factions are non-geographic, so no spatial/within edge is authored. Moonwood's own entry points here.
 - The Moonwatcher origin is deliberately left open per the Wave-2 plan and carried in the rivalOf note. Not a single locked truth; the GM chooses founders-who-lapsed vs survivors-who-rejected. Mirror of the note on faction-the-moonwatchers.
 - Healing source intentionally unresolved in-world (Psy / Kethic dark-element / older). Both are existing sources; no new magic source is introduced. If a definitive answer is ever needed, route it through one of the locked four, never a fifth.
-- Xyrionn (the maze-stump druid) shares Moonwood but operates independently of the tribe; covered on the Moonwood entry, not here.

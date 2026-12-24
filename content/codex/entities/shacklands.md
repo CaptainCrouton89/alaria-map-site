@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Specific, coherent: slave-trade-defined region, Gorath as dominant military republic, Tamadrez/Pesalolo as dwarf-slave source, Kyagos as isolated southeastern peninsula. Geographic concept (economy-defined, not border-defined) is well-articulated. No filler."
 ---
-The Shacklands are the slave-trading lands of southern Rimihuica. They run from the jungles of the mainland out to distant island chains, and many of them share no border. What puts a state in the Shacklands is its part in the trade, so the region grows or shrinks as states join the trade or leave it. The name comes from the shackles worn by enslaved dwarves.
+The Shacklands are the slave-trading lands of southern Rimihuica. They run from the jungles of the mainland out to distant island chains, and many of them share no border. What puts a state in the Shacklands is its part in the trade, so the region grows or shrinks as states join the trade or leave it. Two lands inside the region take no part. The Alekroin of Shykasas have no interest in the trade, and the Mudzwiti goblins of Lyoki Ingi Ingi want nothing from outsiders. The name comes from the shackles worn by enslaved dwarves.
 
 Most of the enslaved are Drasnian dwarves taken from the island of Pesalolo, though other peoples are caught in the trade too. Gorath, the military empire on the mainland, buys the most slaves and supplies the soldiers and ports that keep the trade running.
 
@@ -92,3 +92,5 @@ Facts changed in the prose pass, to agree with the member pages:
 - The painted map and the sea entries name the waters around Pesalolo the Sea of Selagos and the Gindrik Sea, previously written here as Selegos and Cindrak.
 - Tamadrez was said to cover all of Pesalolo and to be the source of the dwarves. tamadrez.md and pesalolo.md make it the northern half only. The Drasnian extraction is Gorath's, on the southern Slaver's Coast.
 - Nashua was listed as north of Gorath as well as east. gorath.md and nashua.md put it to the east.
+
+- Shykasas and Lyoki Ingi Ingi lie inside the region but take no part in the slave trade, as their own pages say.

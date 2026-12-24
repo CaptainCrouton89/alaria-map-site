@@ -26,34 +26,33 @@ actions:
     text: "The Foundrhusk makes two Foundry Hammer attacks.
 "
   - name: "Foundry Hammer"
-    text: "*Melee Weapon Attack:* +13 to hit, reach 15 ft., one target. *Hit:* 27 (4d8 + 9) bludgeoning damage.
+    text: "*Melee Weapon Attack:* +13 to hit, reach 15 ft., one target. *Hit:* 25 (4d8 + 7) bludgeoning damage.
 "
   - name: "Foundry Ram"
-    text: "*Melee Weapon Attack:* +13 to hit, reach 10 ft., one target. *Hit:* 31 (6d6 + 10) bludgeoning damage, and the target must succeed on a DC 21 Strength saving throw or be pushed 20 feet toward the nearest wall.
+    text: "*Melee Weapon Attack:* +13 to hit, reach 10 ft., one target. *Hit:* 28 (6d6 + 7) bludgeoning damage, and the target must succeed on a DC 21 Strength saving throw or be pushed 20 feet toward the nearest wall.
 "
   - name: "Casting Order (Recharge 5–6)"
-    text: "The Foundrhusk issues its relief-cant and sends one command to the mazes. One lesser construct of CR 3 or lower within 120 feet can use its reaction to move up to its speed and make one melee attack." 
+    text: "The Foundrhusk signals in relief-cant. One member of its court of CR 3 or lower within 120 feet that can see or hear it can use its reaction to move up to its speed and make one melee attack." 
   - name: "Ironfall Bolt"
     text: "The Foundrhusk hurls a chunk of heated metal in a 90-foot line 10 feet wide. Each creature in the line must make a DC 21 Dexterity saving throw, taking 27 (6d8) bludgeoning damage and 27 (6d8) fire damage on a failure, or half as much damage on a success. Any object not being carried or worn in the line is damaged by the same effect and is no longer considered reliable shelter until repaired.
 "
 
 traits:
   - name: "Court of the Mold"
-    text: "Any construct made in or for the old celestial forges within 1 mile of the Foundrhusk obeys its specific calls. The Foundrhusk can issue one court-order command as a bonus action each turn to any one construct that can see or hear it.
+    text: "The Foundrhusk's court consists of the masterless constructs made in or for the old celestial forges within 1 mile of it, including the frames it recasts. As a bonus action it can order one member of its court that can see or hear it to perform a task on that construct's next turn.
 "
   - name: "Recast from Scrap"
-    text: "The Foundrhusk's court does not deplete. At the end of each of its turns, if there is a destroyed construct, a Large or larger pile of metal scrap, or a metal-bearing corpse within 30 feet, the Foundrhusk draws it into its banked heat and recasts it: a CR 3 or lower construct under its command rises (or is repaired to half its hit points) at the start of the Foundrhusk's next turn. Denying it raw material — clearing scrap from its reach, or sealing the pour-channels in its shell — is the only way to stop the loop.
+    text: "The Foundrhusk's court does not deplete. At the end of each of its turns, if there is a destroyed construct, a Large or larger pile of metal scrap, or a metal-bearing corpse within 30 feet, the Foundrhusk draws it into its banked heat and recasts it: a CR 3 or lower construct under its command rises (or is repaired to half its hit points) at the start of the Foundrhusk's next turn. Denying it raw material — clearing scrap from its reach, or sealing the pour-channels in its shell — stops the loop.
 "
-  - name: "Inverted burden"
-    text: "Gravity inversion on the underside does not impede the Foundrhusk. It treats the rock as stable floor and walls as firm ground for movement and attack positioning.
-"
+  - name: "Shifting Footing"
+    text: "Changes in the direction of weight do not impede the Foundrhusk. It treats walls and ceilings as firm ground for movement and attack positioning."
   - name: "Relief-cant discipline"
-    text: "The Foundrhusk is not compelled by pain in the usual way. It is not stunned by low or failing morale and can fight on while at half hit points or lower if the court-cant remains intact.
+    text: "After 1 full minute of absolute silence in the workshop core, the court is incapacitated with speed 0 for 1 round. During that round the Foundrhusk can't give orders or use Recast from Scrap, and no new frames emerge. If the Foundrhusk hears someone read the dismissal phrase aloud, it permanently loses command of its court, every recast frame stops moving, and it can no longer use Recast from Scrap.
 "
 
 reactions:
   - name: "Rebound"
-    text: "When the Foundrhusk is hit by a creature that can carry metal and move within 20 feet of it, the attacker must succeed on a DC 21 Strength saving throw or have its tool or weapon torn from hand.
+    text: "When a creature within 20 feet of the Foundrhusk hits it with a metal weapon or tool it is holding, the Foundrhusk can force the attacker to make a DC 21 Strength saving throw. On a failure the attacker drops that weapon or tool.
 "
 
 senses:
@@ -65,24 +64,24 @@ legendary:
   - name: "Detect"
     text: "The Foundrhusk makes a Wisdom (Perception) check."
   - name: "Relief command"
-    text: "The Foundrhusk issues a short command. One lesser construct allied with it within 120 feet can make one melee attack as a reaction."
+    text: "The Foundrhusk issues a short command. One member of its court within 120 feet that can see or hear it can make one melee attack as a reaction."
   - name: "Cast the corridor (Costs 2 Actions)"
-    text: "The Foundrhusk shifts a corridor line for 1 mile: each creature in a 20-foot-wide corridor from the Foundrhusk to a chosen open space must make a DC 21 Dexterity saving throw or be shoved 15 feet and knocked prone, then the Foundrhusk can use one reaction this round if it still remains.
+    text: "The Foundrhusk shifts a 20-foot-wide stretch of corridor from itself to a point up to 1 mile away. Each other creature in it must succeed on a DC 21 Dexterity saving throw or be pushed 15 feet and knocked prone.
 "
 lairIntro: "On initiative count 20 (losing initiative ties), the Foundrhusk takes a lair action to reorder nearby stone pathways: it can't use the same effect two rounds in a row."
 lair:
   - name: "Reordered Floor"
     text: "The Foundrhusk re-routes every nearby corridor within 120 feet. Creatures in those corridors must make a DC 21 Dexterity saving throw or be moved 10 feet and take 21 (6d6) bludgeoning damage from collapsing stone."
   - name: "Foundry Recall"
-    text: "The Foundrhusk summons every lesser construct it can perceive within 1 mile that can move through the lair. Each summoned construct can make one attack as a bonus action before the turn passes."
+    text: "The Foundrhusk summons every member of its court it can perceive in the lair. Each one that can hear the call can use its reaction to make one attack."
   - name: "Relief-Cant Rattle"
     text: "A wave of mechanical resonance shakes a 120-foot radius. All creatures that are not constructs and are not immune to thunder have disadvantage on Wisdom checks for the next minute, and any creature that can hear the Foundrhusk must make a DC 21 Constitution save or be unable to cast spells that require spoken command this round."
 regionalEffects:
   - name: "The Court's Route"
     text: "Within 1 mile of the Foundrhusk, corridors and old maintenance shafts shift every hour to match the order the Foundrhusk enforces. Maps age instantly, and maps older than one hour near the core sector are wrong for planning movement."
   - name: "Construct Chorus"
-    text: "Scavengers and salvage crews can feel a low mechanical hum when the Foundrhusk is awake. Lesser forges, scrap-drones, and dormant repair frames nearby start moving at once and keep moving toward the same dead source.
+    text: "Scavengers and salvage crews can feel a low mechanical hum when the Foundrhusk is awake. Scrap-drones and dormant repair frames in its court start moving toward it.
 "
 languages:
-  - "understands forge-cant but can't speak"
+  - "relief-cant, given as mechanical signals; it has no voice"
 cr: 17

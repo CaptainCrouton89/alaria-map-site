@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Firefell is detailed and internally consistent with Ember Isles entity. Three-zone ruin breakdown (Upper, Rim, Sunken City) works well. Kingdoms of Fire connection adds political stakes. Ember Lord rumor is good hook."
 ---
-Firefell is what remains of Pyrathes, a Neferati colony in the Ember Isles that tried to harness the volcano beneath it and collapsed into the magma. Half of the ruin now lies under slowly cooling lava, and fire elementals hold the rest. The Kingdoms of Fire would kill to control the knowledge still buried there.
+Firefell is what remains of Pyrathes, a Neferati colony in the Ember Isles that tried to harness the volcano beneath it and collapsed into the magma. Most of the city now lies beneath slowly cooling lava. Fire elementals patrol the ruins above the lake and the sunken streets below. The Kingdoms of Fire would kill to control the knowledge still buried there.
 
 ### The Ember Isles
 
@@ -41,7 +41,7 @@ A careful party can reach the upper ruins and move around in them, though the fo
 
 #### The rim
 
-The heat at the edge of the caldera is intense enough that the stone glows dull red in places, and vents in the rock give off toxic fumes. From here a visitor can see down into the lava lake and make out parts of the drowned city. Fire elementals patrol the rim and attack any living thing that comes too close.
+The heat at the edge of the caldera is intense enough that the stone glows dull red in places, and vents in the rock give off toxic fumes. From here a visitor can see parts of the drowned city jutting above the surface of the lava lake. Fire elementals patrol the rim and attack any living thing that comes too close.
 
 #### The sunken city
 
@@ -86,4 +86,19 @@ A few visitors have other reasons. The Neferati made enemies, and some of those 
 - The warning was called a "founding principle" of the Kingdoms of Fire. The kingdoms are older than Tarkhon, and so older than Pyrathes, so it is now a guiding principle.
 - The page used to say all the eternal flames are controlled. `wadiyah` says the flame in the Pit of First Fire cannot be.
 - The fire energy draws elementals here, as in the original Fire Elementals section. The original account of the rim leaves open whether the Fall created some or dying mages summoned them. The bound servants are a rumor, with no date for their binding. The original mentions intact magical systems, not machinery, and does not rank Khalira against other sponsors.
-- Still open, for the owner: whether the Ember Lord is real and what it wants, and what Khalira is looking for.
+
+Possible answers: is the Ember Lord real, and what does it want?
+
+It is real, and it wants to be free. Dying mages bound it under the city to hold up what was left, and it has carried the upper ruins on its back for five centuries. Anyone who breaks the binding finishes the eruption, and the rest of Pyrathes goes into the lake. It will tell a visitor the first part and leave out the second.
+
+It does not exist. Some of the power conduits under the lake still work. When one surges, every elemental near it moves at once, and from the upper ruins this looks like a single huge creature turning over. The surges come at regular hours. Each one draws the guards down from the rim for a few minutes, long enough for a party waiting above to cross.
+
+It is the leader of the colony, whose spirit was caught in a binding chamber at the moment of the Fall and held there in fire. It wants news of the refugees and a witness to its account of what went wrong. It knows how the conduits were built, and it will trade that knowledge to be released from the chamber.
+
+Possible answers: what is Queen Khalira looking for?
+
+A weapon. The mages' method of drawing power from a volcano's core would let Wadiyah threaten Tarkhetan without the other three kingdoms. She has the first half of the procedure from an earlier expedition.
+
+A way to save her own kingdom. The Pit of First Fire has begun to surge the way the vents at Pyrathes did in the months before the Fall. She wants the colony's records of those months, and she has not told the Council of Four Flames, because the other monarchs would order Wadiyah emptied.
+
+A document. Pyrathes was founded a century after the Evertorch was lit, and its temple held a copy of the terms on which Yaif lent the fire. High Priest Ashvareth keeps the original in Yaif. With a copy of her own, Khalira could read the promise aloud to the Council of Four Flames and press Seraphel to back a formal demand from the priests of Yaif.

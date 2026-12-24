@@ -29,7 +29,7 @@ The harbor is well-defended but welcoming to trade. Ships from across the Free I
 
 #### The Velathi Family
 
-The Velathi are teflin, the horned peoples whose daemon ancestry makes them outcasts in most of Alaria. Centuries ago, a teflin community fleeing persecution found Xabraedia and its strange purple pool. Rather than avoid Starfall, they embraced proximity to it. The energy changed them, slowly, over generations. Now the Velathi are something more than teflin, or something less, depending on who you ask.
+The Velathi are Teflin, the red-skinned elves whose blood carries an ancient Deoric curse. Centuries ago, a teflin community fleeing persecution found Xabraedia and its strange purple pool. Rather than avoid Starfall, they embraced proximity to it. The energy changed them, slowly, over generations. Now the Velathi are something more than teflin, or something less, depending on who you ask.
 
 Donna Seraveth Velathi, the current patrón, has skin that shimmers with undertones of purple and eyes that occasionally reflect things that aren't there. She speaks rarely, communicates through trusted intermediaries, and has been known to answer questions before they're asked. The other families find her deeply unnerving. This is intentional, and it is also convenient, because a patrón who unsettles people is a patrón no one looks at closely enough to notice how tired she is, or how much of her day she spends deciding not to decide something.
 

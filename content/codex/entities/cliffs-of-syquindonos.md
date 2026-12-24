@@ -2,7 +2,7 @@
 id: "4201"
 name: "Cliffs of Syquindonos"
 entityType: wilderness
-blurb: "A dramatic wall of stone marking the northern boundary of the Western Isles—sheer cliffs rising hundreds of feet from the Iron Sea, carved by millennia…"
+blurb: "A hundred miles of sheer basalt cliffs on the northern boundary of the Western Isles, rising hundreds of feet from the Shattered Sea."
 coordinates: [17, 179]
 zoomLevel: 4
 tags: ["cliffs", "geography"]
@@ -10,21 +10,21 @@ sources: ["all_sections_formatted/Western_Isles.md#L376"]
 relations:
   - { rel: spatial, kind: within, target: "4165" }
 ---
-A dramatic wall of stone marking the northern boundary of the Western Isles—sheer cliffs rising hundreds of feet from the Iron Sea, carved by millennia of waves and wind. The cliffs are as much barrier as landmark, separating the island region from the mainland coast beyond.
+A dramatic wall of stone marking the northern boundary of the Western Isles—sheer cliffs rising hundreds of feet from the Shattered Sea, carved by millennia of waves and wind. The cliffs are as much barrier as landmark, separating the island region from the mainland coast beyond.
 
 ### Geography
 
-The Cliffs of Syquindonos stretch for roughly sixty miles along the northern edge of the Western Isles region:
-- **North**: The Iron Sea
-- **South**: The Shattered Sea and the island maze
-- **East**: The mainland coast and routes to Tarkhon
-- **West**: Open water toward the Stratlan Sea
+The Cliffs of Syquindonos stretch for roughly a hundred miles along the northern edge of the Western Isles region:
+- **North**: The mainland and the Piktiniti Desert
+- **South**: The Shattered Sea and the Siren Islands
+- **East**: The headland on the west side of Kettle Bay
+- **West**: The coast bends southwest toward the Stratlan Sea
 
 The cliffs range from 200 to over 500 feet high—sheer faces of dark stone that seem to grow directly from the sea. There are no beaches at their base, only rocks and churning water.
 
 ### Formation
 
-The cliffs are the exposed edge of a volcanic plateau—the same geological forces that created the Western Isles. Where the plateau meets the Iron Sea, it simply ends in a vertical face.
+The cliffs are the exposed edge of a volcanic plateau—the same geological forces that created the Western Isles. Where the plateau meets the Shattered Sea, it simply ends in a vertical face.
 
 The stone is primarily basalt, dark gray to black, columnar in places where ancient lava cooled in distinctive hexagonal patterns. Wind and wave have carved caves, arches, and grottos into the lower sections, but the upper cliffs remain stark and unbroken.
 
@@ -34,7 +34,7 @@ The Cliffs of Syquindonos have claimed countless ships over the centuries. The d
 
 **Limited Visibility**: Fog collects at the cliff base, hiding the rocks until it's too late.
 
-**Unpredictable Currents**: The meeting of Iron Sea and Shattered Sea waters creates swirling currents that can push ships toward the rocks.
+**Unpredictable Currents**: Water coming in from the Stratlan Sea meets the Shattered Sea here, creating swirling currents that can push ships toward the rocks.
 
 **No Shelter**: Ships caught in storms along this coast have nowhere to hide. The cliffs offer no harbors, no anchorages, no beaches to run aground safely.
 
@@ -46,7 +46,7 @@ Several watchtowers stand along the cliff top, maintained by various powers to w
 
 **Key Stations:**
 
-- **Syquindonos Light**: The eastern lighthouse, marking the approach to Phyndarr Sound
+- **Syquindonos Light**: The eastern lighthouse, where ships from the west turn for the long run to Phyndarr Sound
 - **The Western Watch**: Warning station at the cliffs' western extent
 - **Fog Station**: Manned during frequent fog events to sound horns warning ships away
 
@@ -82,3 +82,7 @@ Exploring the caves is dangerous. Tides flood some chambers rapidly; others coll
 The cliffs prevent land assault on the Western Isles from the north. Any army wanting to invade would need to either sail around or somehow descend 500-foot cliff faces while defending against attacks from above.
 
 This has never been attempted seriously. The cliffs are too formidable, the alternatives too practical. The Cliffs of Syquindonos remain what they've always been: a barrier, a hazard, and a boundary.
+
+<!-- author-notes -->
+- Follows the painted map: about 100 miles long (was 60), mainland and Piktiniti Desert to the north, Shattered Sea to the south, Kettle Bay's headland to the east. The Iron Sea is about 380 miles east and no longer appears on the page.
+- Phyndarr Sound is about 600 miles away. Syquindonos Light stands on the trade route to it, not at its approach.

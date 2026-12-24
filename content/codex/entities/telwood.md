@@ -14,7 +14,7 @@ The southernmost of the three eastern forests, Telwood lies between Milrar Fores
 
 #### Geography
 
-Telwood covers roughly 40 miles east to west and 25 miles north to south, making it the smallest of the three eastern forests. It is bounded by Milrar Forest to the north, the Steppe of Aziirn to the east, Grieb territory to the southwest, and open plains transitioning toward Tarn territory to the south.
+Telwood covers roughly 105 miles east to west and 80 miles north to south, making it the largest of the three eastern forests. It is bounded by Milrar Forest to the north, the Steppe of Aziirn to the east, Grieb territory to the southwest, and open plains transitioning toward Tarn territory to the south.
 
 **The Council Clearing**: A large natural meadow near the forest's center where, centuries ago, representatives of seven different peoples met to establish trade agreements and territorial boundaries. The clearing is maintained by periodic burning and is still used for important negotiations.
 
@@ -38,8 +38,11 @@ Telwood's historical significance stems from its position. When the orc states w
 
 #### Climate
 
-Continental temperate, similar to the surrounding region. Telwood's relatively small size and open structure means it doesn't create its own microclimate the way Milrar does.
+Continental temperate, similar to the surrounding region. Telwood's open structure means it doesn't create its own microclimate the way Milrar does.
 
 #### Why It Matters
 
-Telwood is a rare thing in the Westwilds: safe, neutral territory where different factions can meet without risking ambush. The Telwood Compact may be old and fraying, but it still provides a framework for diplomacy in a region where diplomacy is otherwise dangerous. Trade routes pass through Telwood specifically because it's safer than alternatives, making the forest economically important despite its modest size.
+Telwood is a rare thing in the Westwilds: safe, neutral territory where different factions can meet without risking ambush. The Telwood Compact may be old and fraying, but it still provides a framework for diplomacy in a region where diplomacy is otherwise dangerous. Trade routes pass through Telwood specifically because it's safer than alternatives, making the forest economically important.
+
+<!-- author-notes -->
+- Telwood is painted about 105 miles by 80, and Milrar, at 25 by 35, is the smallest of the three eastern forests (milrar-forest). The page used to give 40 by 25 and call Telwood the smallest.

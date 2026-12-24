@@ -25,11 +25,11 @@ The Dunes occupy the low basin between the Hills of Dolor to the west and the be
 
 The sand is fine and mobile, making permanent structures difficult outside the lake basin. Dunes migrate slowly but relentlessly, occasionally swallowing abandoned camps or burying roads that weren't maintained. Navigation requires either following the Golden River or knowing the patterns well enough to read the landscape.
 
-The climate is brutal: scorching days, cold nights, and almost no rainfall. What precipitation does fall evaporates before reaching the ground or drains quickly into the porous sand. The only reliable water is Gnotobi's lake and the rivers that feed it.
+The climate is brutal: scorching days, cold nights, and almost no rainfall. What precipitation does fall evaporates before reaching the ground or drains quickly into the porous sand. The only reliable water is Gnotobi's lake and the Golden River, which flows into it from the east and out of it to the north.
 
 ### The Golden River
 
-The **Golden River** is the lifeblood of the region, flowing from Gnotobi's lake north through the dunes to Orangeport on Droughd Sound. The river is the only practical route for moving goods out of the Dunes of Evioli; overland caravans through the shifting sands are slow, expensive, and dangerous.
+The **Golden River** is the lifeblood of the region. It enters the dunes from the east, passes through Gnotobi's lake, and flows north to Orangeport on Droughd Sound. The stretch below the lake is the only practical route for moving goods out of the Dunes of Evioli; overland caravans through the shifting sands are slow, expensive, and dangerous.
 
 The river carved its course before the dunes existed, when this basin was wetter. Now it flows through a relatively stable channel where the water table remains high enough to prevent sand encroachment. The banks support scattered vegetation—date palms, reeds, scrubby trees—creating a green ribbon through the otherwise barren landscape.
 
@@ -59,8 +59,11 @@ Scattered throughout the dunes are temporary camps—nomadic herders who follow 
 
 Those crossing the Dunes typically choose one of two routes:
 
-**The River Road**: Following the Golden River from Orangeport to Gnotobi. Slower but safer—water is available, the path is clear, and Goldwatch patrols provide some security. This is how goods move.
+**The River Road**: Following the Golden River from Orangeport to Gnotobi. Slower but safer—water is available, the path is clear, and Goldwatch patrols provide some security. Travelers and small loads use the road, and commercial cargo goes by boat.
 
 **The Mobari Trail**: The overland route from Shyona through the Mobari Reach. Faster but harder, used by travelers who want to avoid Orangeport entirely or can't afford river passage. High casualty rate among the unprepared.
 
 Crossing the dunes directly—away from rivers or established trails—is possible but inadvisable. Even experienced desert travelers disappear regularly.
+
+<!-- author-notes -->
+The Golden River passes through the lake, as on the map.

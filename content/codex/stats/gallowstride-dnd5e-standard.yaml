@@ -12,12 +12,12 @@ defense:
 abilities: { str: 14, dex: 18, con: 16, int: 5, wis: 14, cha: 8 }
 saves: { dex: 6 }
 skills: { perception: 4, stealth: 6 }
-senses: { darkvision: 90, blindsight: 10, passivePerception: 14 }
+senses: { blindsight: 60, passivePerception: 14 }
 languages: ["—"]
 cr: 4
 traits:
-  - name: "Inverted Footing"
-    text: "The gallowstride can climb any surface, including ceilings, without an ability check, and it chooses for itself which direction is 'down.' The uneven, inverted pull of Zylogmus never dislodges it, and difficult terrain made of unstable footing costs it no extra movement."
+  - name: "Shifting Footing"
+    text: "The gallowstride can climb any surface, including ceilings, without an ability check. The uneven, shifting pull of Zylogmus never dislodges it, and difficult terrain made of unstable footing costs it no extra movement."
   - name: "Drop-Hunter"
     text: "The gallowstride has advantage on attack rolls against any creature that is falling, that has no surface to stand or climb on, or that has been torn loose of its purchase since the start of the gallowstride's last turn."
 actions:
@@ -26,4 +26,4 @@ actions:
   - name: "Hooked Claw"
     text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 8 (1d8 + 4) slashing damage."
   - name: "Pitch (Recharge 4–6)"
-    text: "The gallowstride hooks a creature within 5 feet and wrenches it off its purchase. The target takes 7 (1d6 + 4) slashing damage and must succeed on a DC 14 Strength saving throw or be torn free of the surface it stands or climbs on and flung 15 feet straight away from that surface. In the inverted reaches of the underside, a creature flung off a ceiling or wall with no climb speed or other handhold within reach falls away from the slab — 'up,' into the open drop — and keeps falling until it strikes something or leaves the area."
+    text: "The gallowstride hooks a creature within 5 feet and wrenches it off its feet. The target takes 7 (1d6 + 4) slashing damage and must succeed on a DC 14 Strength saving throw or be torn free of the surface it stands or climbs on and thrown up to 15 feet in a direction the gallowstride chooses. A creature thrown over an edge falls as normal, to the floor of a lower hall or into the abyss under the labyrinth."

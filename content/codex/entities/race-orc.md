@@ -23,7 +23,7 @@ The mortals sheltering nearest the mountain should have died. Deoric, the langua
 
 Every orc since has inherited that hardiness and can live where other peoples cannot. The eruption also shaped how orcs think. They treat survival and warfare as a single discipline. Other peoples often find that alarming and call it savagery.
 
-Orcs know how they were made. Their tradition places the start of the Long Winter at Yugurbas Dyos, a marsh on the contested border between Hedroscobb and Glivornax. The orcs have kept the daemon's name for the marsh longer than anyone can remember. No one knows whether the first orcs knew who Dyos was or simply believed they had been made there.
+Orcs know how they were made. Their tradition places the start of the Long Winter at Yugurbas Dyos, a marsh on the contested border between Hedroscobb and Glivornax. The orcs have kept the daemon's name for the marsh longer than anyone can remember. No one knows whether the orcs who settled the marsh knew who Dyos was or had simply inherited the name.
 
 > Other peoples ask where they came from and answer with a story. We were spared the asking. We come from here, from the cold that ate the gods, and not one of us has ever mistaken it for a home.
 > — held among the orcs of Yugurbas Dyos
@@ -32,7 +32,7 @@ Orcs know how they were made. Their tradition places the start of the Long Winte
 - **Size:** Medium
 - **Height:** 5.5-7 feet
 - **Weight:** 160-280 pounds
-- **Age:** 50-70 years
+- **Age:** 50-70 years, except the Uihonaii, who live for centuries
 
 ### Heritages
 - **Hedroscobbi** (Black Orc) — Master smiths who forge algae-iron alloys into abrasive heavy armor; nearly impervious to conventional weapons. See [[race-orc-hedroscobbi]].
@@ -67,7 +67,7 @@ Rather than dying when you reach hitpoints equal to your negative maximum, you i
 
 ### Uihonaii (Wooden Men) — Tree-Soul Bond
 **Major ability.**
-You may spend 1 hour to transform into a tree. While in tree form, you are immobile but gain +10 defense, and gain tremorsense out to 100 feet. You may use this ability again to spend an hour transforming back. If you die, you may choose to become a tree permanently, allowing for potential future rebirth.
+You may spend 1 hour to transform into a tree. While in tree form, you are immobile but gain +10 defense, and gain tremorsense out to 100 feet. You may use this ability again to spend an hour transforming back. You can do this on any ground. If you die, your body takes root and becomes a tree only if it is buried in the sacred soil of your homeland. This ability cannot turn that tree back, but you may one day be reborn from it.
 
 ### Shazuihni (Boar Rider) — Boar Bond
 **Passive ability.**
@@ -102,3 +102,9 @@ You have advantage on intimidation checks against creatures smaller than you. Wh
 ### Xi'ivrach (Stone Bearers) — Stone Bearer's Strength
 **Passive ability.**
 Your body has adapted to bearing tremendous weight as an act of worship. You treat your might die as one size larger for determining encumbrance, and armor penalties to movement are reduced by 5 feet (minimum 0). When wearing stone ornaments or jewelry worth at least 100 ducats, you gain +1 to all presence checks when dealing with religious matters. If you have ritual scarification covering at least half your body, you may use your might die instead of your presence die when making religious or intimidation checks, as your devotion is written in your flesh.
+
+<!-- author-notes -->
+
+Changed facts: the Uihonaii are the exception to the usual orc lifespan, as their own page says. They can take tree form anywhere, but their dead take root only in the sacred soil of their homeland.
+
+The first orcs were made at Mount Kajiit on Pii, 1,316.5 miles from Yugurbas Dyos, as the Griebi, Uihonaii and Hedroscobbi pages also say. Yugurbas Dyos is where orcish tradition puts the start of the Long Winter.

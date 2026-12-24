@@ -50,4 +50,18 @@ The Kingdom of Theoron used these mountains for religious purposes before the Co
 - The page used to say the absence of Krell was unique within the Krell Lands. That line was cut because the Krell Lands page says Krell also stay out of Blisterswamp and never go inside Jaipon.
 - The tomb's position near the edge of the range comes from the Tomb of Theoron page. It explains how workers can circle the tomb while Krell stay out of the peaks.
 - The four explanations for the stone that burns, and the two for the tomb patrols, had no named source. They now belong to the treasure hunters, whom the page already described.
-- No answer is recorded yet for what the stone that burns is, why workers circle the tomb, or what causes the lights and the underground sounds.
+
+Possible answers: What is the stone that burns?
+A mineral salt that the vents deposit on the red rock. It eats through the waxy layer that keeps a Krell's shell from drying out, so a Krell that walks on it dies within a day. Humans get only a rash. A sack of it would be worth more to Yuki than any trap it owns.
+Rock charged by a small fire leyline that surfaces under the range. The heat scrambles the pheromones the Krell use to speak, and a Krell cut off from its hive panics and flees. Carried out of the mountains, the rock loses its charge within weeks, which is why nobody has brought back proof.
+A ward cut into the shrines of the old Kingdom of Theoron. Each shrine holds a red stone that grows hot when Krell come near. Several have been pried out by treasure hunters, and the Krell already come a little farther up those slopes.
+
+Possible answers: Why do Krell workers circle the Tomb of Theoron?
+The Crown of Binding is still working. Theoron III lies in the vault as an undead king and orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
+The Krell are keeping something in. A queen lost a whole column of workers in the tomb during the Consumption, and they came back out dead and walking. The patrols kill whatever emerges, and they have stopped it from reaching a hive.
+The stone that repels them runs through the tomb's northern wall. A queen has ordered the workers to find a gap in it, and they walk the edge of the painful ground every day to test whether it has moved.
+
+Possible answers: What causes the lights on the peaks and the sounds underground?
+Burning gas and moving water. Vent gas catches fire on the ridges at night, and the hot springs drain and refill through hollow rock. A party that maps the lights will have a map of the poisonous ground.
+People. Descendants of Theoron's priests still live in the upper shrines. They carry lamps between them at night and sound a great horn underground to warn one another of strangers.
+Whatever the old priests bound under the shrines. It turns in its sleep, and the lights appear over the shrine nearest to it. They have been moving toward the tomb for the past ten years.

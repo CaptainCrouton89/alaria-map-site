@@ -28,7 +28,7 @@ Warm and cold currents meet here, so the water is full of sea life, which helps 
 
 A Seafloor Giant is a predator made of living stone. The smallest stand about 60 feet tall and the largest over 200. Giants cannot swim, so they walk along the bottom, and the spires on their backs break the surface. Barnacles and coral cover the rest of the body. From the deck of a ship, a Giant looks exactly like a reef or a small island.
 
-A hunting Giant waits in a shipping lane until a vessel comes close, then moves into its path. If the ship runs aground on the spires, the Giant lifts the hull and tilts it. The crew has only a few seconds to cut free before the Giant dives and drags the ship under to feed. Giants walk at perhaps a mile an hour, so they depend on ambush.
+A hunting Giant waits in a shipping lane until a vessel comes close, then moves into its path. If the ship runs aground on the spires, the Giant lifts the hull and tilts it. The crew has only a few seconds to cut free before the Giant crouches on the seabed and pulls the ship under to feed. Giants walk at perhaps a mile an hour, so they depend on ambush.
 
 The spires take decades to grow. Giants choose their positions well, but sailors who have watched them disagree about whether they think.
 
@@ -68,4 +68,11 @@ Most people come for the gold, since one good haul is enough to retire on. Many 
 - The original text placed the Seacleft Coast in Rimihuica. It is in Upoceax (`seacleft-coast` is within 3341), and the map shows the Starfish Isles as the nearest land to the south, so the position section now says that. Teku is northeast on the map.
 - The original described sparse vegetation on the islands and jungle on the largest one. The page now gives the jungle to the largest island only.
 - The original said Giants never come ashore and also that caves might be Giant lairs. The page now limits lairs to caves that open underwater.
-- Still open: who built the ruins, what happened to them, and whether they made the Seafloor Giants. The style guide requires a GM answer here.
+
+Possible answers: who built the ruins, what happened to them, and did they make the Seafloor Giants?
+
+Titans built the place as a workshop and made the Seafloor Giants to guard it. The unread inscriptions are Deoric in an unusual hand. The builders died in the madness that followed the Ezz Rift, and the Giants still follow their last order, which was to let no ship leave. A Deoric speaker who completes the broken inscription on the largest island could give them a new one.
+
+An early people of Gaea's giants built it before the Birth of Man, as a refuge from the dragons. The dragons found them and burned the island, and the carvings of unknown beasts show the dragons' servants. The Seafloor Giants came long afterward, drawn by the rich water, and have nothing to do with the ruins.
+
+The builders became the Seafloor Giants. They worked their own bodies with living stone and gold so that they could walk into the sea when an enemy came, and they could not change back. This is why some Giants have gold in their flesh and why they do not come ashore. The oldest still turn toward the island when a bell in the ruins is struck.

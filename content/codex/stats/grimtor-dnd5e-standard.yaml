@@ -2,12 +2,12 @@ id: grimtor-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Grimtor"
-subtitle: "Huge monstrosity, unaligned"
+subtitle: "Gargantuan monstrosity, unaligned"
 defense:
   ac: 18
   acSource: "natural armor, rock-crusted hide"
-  hp: 270
-  hitDice: "20d12 + 140"
+  hp: 262
+  hitDice: "15d20 + 105"
   speed: { walk: 20, climb: 40 }
 abilities: { str: 26, dex: 9, con: 24, int: 4, wis: 16, cha: 10 }
 saves: { str: 13, con: 12, wis: 8 }
@@ -23,7 +23,7 @@ traits:
   - name: "Siege Monster"
     text: "The grimtor deals double damage to objects and structures — it can wrench down an adit mouth, a bridge, or a worked-stone gallery."
   - name: "Mountain's Patience"
-    text: "The grimtor can remain motionless for years at a stretch, taking no harm from hunger or weather. It has advantage on the first attack roll it makes against a creature that has not yet acted in combat."
+    text: "The grimtor can remain motionless for years at a stretch, taking no harm from hunger or weather in that time. It starves only after years without food. It has advantage on the first attack roll it makes against a creature that has not yet acted in combat."
   - name: "Living, Not Stone"
     text: "The grimtor is living flesh beneath a stone-crusted hide, not animate rock. Magic that petrifies, that turns or commands earth elementals, or that binds or banishes elemental stone has no effect on it; it must be killed like any beast."
 actions:

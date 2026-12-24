@@ -24,7 +24,7 @@ The Flame Kindred are a confederacy of the Wendi, a human people known across th
 
 The Kindred believe that only those who shape fire have a right to the mountains. They keep trying to take more ground even as they defend the high passes against the Ironbound and the giants who come down from the highland ridges.
 
-They claim the Firefrost Hills as their southern boundary but do not patrol them. The weather there is bad and raiders come up from the White Wastes, but the main reason is the leyline. It is unstable under the hills, and fire magic worked there can fail or run out of the shaper's control.
+They claim the Firefrost Hills as their southern boundary but do not patrol them. The weather there is bad and raiders come up from the White Wastes, but the main reason is the seam of fire under the hills. It is a piece torn off the fire leyline long ago, and it is unstable. Fire magic worked there can fail or run out of the shaper's control.
 
 ### The Ironbound
 
@@ -38,7 +38,7 @@ Neither side can drive the other out. Wendi fire does little against defenses ha
 
 Eptriak, in the central Caffas, is the administrative center of the Flame Kindred. Fire-speakers train at Freynthiak, in the central east. Tüth, farther east, stands near the place where the fire leyline breaks the surface.
 
-Pellosyir, in the northeast, is well placed to trade with the coastal communities, and Dvornuth is an eastern town facing the coast. Shaffiak overlooks the White Wastes from the southeast. Benüd lies north of Eptriak and south of Freynthiak. It is the Kindred settlement closest to neutral territory.
+Pellosyir, in the northeast, is well placed to trade with the coastal communities, and Dvornuth is an eastern town facing the coast. Shaffiak overlooks the White Wastes from the southeast. Benüd lies northeast of Eptriak and south of Freynthiak. Most of the neutral trading posts are closer to it than to any other Kindred settlement.
 
 ### Ironbound settlements
 
@@ -46,10 +46,11 @@ Pertheniak, in the west, is the largest and most heavily fortified Ironbound set
 
 ### The leyline crossing
 
-The fire and force leylines cross somewhere in the central Caffas. The crossing moves over time, and only the most powerful magic users of the two peoples know where it is. It is extremely dangerous, because the two energies combine there and produce effects no one can predict. Both peoples hold the place sacred and forbid anyone to go there.
+The fire and force leylines run southeast out of the range and cross at Nabledron, on the coast about 220 miles away. The crossing is extremely dangerous, because the two energies combine there and produce effects no one can predict. Roysann of the Free Isles built a fortress on it to make weapons from both, and he was killed when the work blew up. Both peoples hold the place sacred and forbid their shapers to go there.
 
 <!-- author-notes -->
-- The Kindred's administrative center was spelled "Eptriaki" here. The painted map and the town's own page both have "Eptriak", so this page now matches them. The map prints "Choysinn"; the town's own page (`coysinn`) has "Coysinn".
-- Unsettled: the painted map draws the fire and force leylines crossing at Nabledron, on the coast to the southeast, and the Nabledron page agrees. The map shows no crossing in the Caffas.
+- The Kindred's administrative center was spelled "Eptriaki" here. The painted map and the town's own page both have "Eptriak", so this page now matches them. The map prints "Choysinn". The file `coysinn` keeps an older spelling, and that page now displays Choysinn.
+- Changed fact: the fire and force leylines cross at Nabledron and nowhere in the Caffas, and the crossing stays in one place, as the painted map and `nabledron.md` have it. The page used to put a moving crossing in the central Caffas.
 
-- The painted map puts Benüd north of Eptriak and south of Freynthiak; Ilmin is southeast of Eptriak but west of the Caffas pin. The text uses those towns for bearings. The nearest neutral territory is not identified here. `ptequin-lakes.md` names one neutral meeting place, nearer Eptriak than Benüd in a straight line.
+- The painted map puts Benüd northeast of Eptriak and south of Freynthiak; Ilmin is southeast of Eptriak but west of the Caffas pin. The text uses those towns for bearings. New fact: most of the neutral trading posts are nearest Benüd. It was chosen here to keep the old line that Benüd is the settlement closest to neutral territory. The Ptequin Lakes, the other neutral ground, are nearer Eptriak on the map.
+- The fire leyline is painted about 160 miles east of the Firefrost Hills, so what lies under them is a piece torn off it (firefrost-hills). The page used to put the leyline itself there.

@@ -26,7 +26,6 @@ conditionImmunities:
   - "frightened"
 senses:
   blindsight: 120
-  darkvision: 60
   passivePerception: 15
 cr: 6
 actions:
@@ -35,9 +34,9 @@ actions:
   - name: "Raking Limb"
     text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage, and the target must succeed on a DC 14 Strength saving throw or be pulled 10 feet along the nearest rock face toward the Underrake."
   - name: "Ceiling Snap (Recharge 5-6)"
-    text: "The Underrake jerks three limbs in a linked motion. Each creature in a 15-foot line must make a DC 14 Dexterity saving throw, taking 14 (2d8 + 5) bludgeoning damage on a failure, or half as much on a success."
+    text: "The Underrake jerks three limbs in a linked motion. Each creature in a 15-foot line must make a DC 14 Dexterity saving throw, taking 13 (2d8 + 4) bludgeoning damage on a failure, or half as much on a success."
 traits:
   - name: "Ceiling Latch"
-    text: "The Underrake keeps its limbs clamped to the underside and drifts as if it has a second gravity map. It moves at full speed on rock ceilings and only half speed on flat floor, and it has no penalty climbing through narrow tunnel ceilings where a human cannot shoulder through."
+    text: "The Underrake keeps its limbs clamped to the rock overhead. It moves at full speed on rock ceilings and only half speed on flat floor, and it has no penalty climbing through narrow tunnel ceilings where a human cannot shoulder through."
   - name: "Vibration Reach"
     text: "A creature running, walking, or hammering within 120 feet leaves a vibration thread that the Underrake can follow. It has advantage on Wisdom (Perception) checks to locate motion in a 120-foot radius and ignores normal cover for attacks made after it has moved at least 10 feet toward that point."

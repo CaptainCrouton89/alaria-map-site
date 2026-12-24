@@ -29,7 +29,7 @@ Millions of miles of labrythine passages stretching across the entire plane, for
 
 ##### The Wastes
 
-The barren, lava covered, poison-gas filled, tornado ridden surface of Phethageros. Nothing gets past this—a barrier between the demons above, and the prisoners of Zylogmus Eternus below. 
+The barren, lava covered, poison-gas filled, tornado ridden surface of Phlethageros. The Meat Grinder lies between the Wastes and the labyrinth, and nothing gets through it. A few cracks in the slab bypass the labyrinth and open on the Wastes. They lead back through Emphathum to the Underrealms.
 
 ##### Stalactites of Geth
 
@@ -41,3 +41,6 @@ Massive, low hanging stalactites constantly pour forth lava from above the Waste
 **Up**: Although it is difficult, by traveling directly up far enough, you eventually reach the Astral Sea, and then the Astral Plane itself.
 
 **Down**: The material slab continues physically downward through rock into Emphathum, then Phlethageros, then the Wastes. Continuing past the Wastes—off the underside of the slab itself—brings you into Malstaris. Malstaris is both the direct counterpart to the Astral Plane (Astral is up; shadows, Nydus, the Black Sun are down) and the literal destination of physical descent past the Wastes.
+
+<!-- author-notes -->
+- The Wastes are no longer sealed off completely. The Meat Grinder is still impassable, but a few cracks in the slab open on the Wastes (region-zylogmus-eternus, creature-scoryn).

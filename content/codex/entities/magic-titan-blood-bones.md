@@ -13,7 +13,7 @@ review:
 The blood and bones of the titans are among the rarest and most valuable substances in Alaria. They are the only known materials capable of holding Deoric charge durably, the reality-warping power of the language of creation.
 
 ### Origins
-The titans were the first beings created by Azus, 23.5 million years ago. They were cosmic entities of pure structure and will, powered by Deoric itself rather than by soul and shadow. When the Ezz Rift flooded Alaria with Melera's music 12 million years ago, most titans experienced emotion for the first time, an agony they had no framework to process. Many killed themselves. Others fled to distant planar stacks across the cosmos.
+The titans were among the first beings created by Azus, 23.5 million years ago. Only the three titan-gods, from whom they descend, are older. They were cosmic entities of pure structure and will. They had souls and shadows, but no spirit, and their will came from Deoric itself. When the Ezz Rift flooded Alaria with Melera's music 12 million years ago, most titans experienced emotion for the first time, an agony they had no framework to process. Many killed themselves. Others fled to distant planar stacks across the cosmos. A very few stayed in Alaria and lived on. One of them was Velkoreth, whose body is part of The Face and who died in the God War about 75,000 years ago.
 
 The bodies that remain are the source of all titan blood and titan bone used today.
 
@@ -39,7 +39,7 @@ For functional handmagic and charged ritual use, nothing else works: no mortal b
 ### Uses
 Handmagic is the most common application. Titan blood or bone paste is used to tattoo Deoric runes onto the back of the hands, and the runes are activated through specific hand articulations.
 
-The same materials can be processed into ink for recording Deoric text. Writing Deoric is draining. Each rune or simple command takes about an hour to inscribe and costs the scribe 10 hitpoints, recovered at only 1 hitpoint per week. Once Deoric text is read by anyone other than the author, it disintegrates into ash. The titans also inscribed Deoric on stone and varied media across ancient Alaria, but most of those inscriptions have weathered to illegibility over millions of years, which leaves titan-bone records as the primary surviving source for scholars attempting to reconstruct the language.
+The same materials can be processed into ink for recording Deoric text. Writing Deoric is draining. Each rune or simple command takes about an hour to inscribe and costs the scribe 10 hitpoints, recovered at only 1 hitpoint per week. Once a finished, charged Deoric text is read through by anyone other than the author, it disintegrates into ash. The titans also inscribed Deoric on stone and varied media across ancient Alaria, but most of those inscriptions have weathered to illegibility over millions of years, which leaves titan-bone records as the primary surviving source for scholars attempting to reconstruct the language.
 
 Some Deoric rituals call for titan blood as a component, though the sacrifice of mortal life remains the primary power source.
 
@@ -72,3 +72,6 @@ Unscrupulous merchants sometimes sell "dragon blood" as a cheaper alternative to
 Dragon blood does cause visible changes when tattooed: skin discoloration, heightened aggression, mild hallucinations, and other effects depending on the dragon's elemental nature. Buyers attribute these symptoms to "the magic working."
 
 It is not working. Dragon blood cannot hold Deoric charge. It does not resonate with Aurus and Nydus. The runes inscribed in dragon blood are just ink. Any "handmagic" activated this way is placebo and poison, and the buyer walks away convinced they got a bargain while their threads remain exactly as weak as before.
+
+<!-- author-notes -->
+Changed: the titan-gods came before the titans (era-age-of-titans); titans had a soul and a shadow but no spirit (approved by Silas on 24 December); Velkoreth is a rare titan who survived the Ezz Rift and died in the God War (the-face); only a finished, charged Deoric text turns to ash when read (magic-deoric).

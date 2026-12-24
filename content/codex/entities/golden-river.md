@@ -8,22 +8,22 @@ zoomLevel: 4
 tags: ["river", "geography", "trade"]
 sources: ["all_sections_formatted/Ve.md#L1409"]
 relations:
-  - { rel: spatial, kind: within, target: "129" }
+  - { rel: spatial, kind: within, target: "108" }
 review:
   aiWritten: false
   archetype: ai-ok
   action: keep
-  notes: "Corrected: within edge moved from Shyona 338 to Edari 129. Pin [536,224] sits at the eastern edge of Edari's savannah, and the entire body describes geography consistent with Edari (Gnotobi's lake, Dunes of Evioli, Droughd Sound, Orangeport, Cydoris/Marshal Rivers). Body is accurate; Shyona containment was mis-claimed."
+  notes: "Within the Dunes of Evioli (108). The pin [536,224] marks the painted river name, about 60 miles east of Gnotobi and upstream of the lake."
 ---
-The Golden River is the most profitable waterway in Ve. It flows north from Gnotobi's lake through the Dunes of Evioli and empties into Droughd Sound at Orangeport. Virtually every dose of Orange Flake that leaves the desert travels on it, and that trade has made fortunes, broken treaties, and shaped the politics of the whole region.
+The Golden River is the most profitable waterway in Ve. It comes out of the Dappled Forest in the southeast, passes through Gnotobi's lake in the Dunes of Evioli, and runs north to empty into Droughd Sound at Orangeport. Virtually every dose of Orange Flake that leaves the desert travels on it, and that trade has made fortunes, broken treaties, and shaped the politics of the whole region.
 
 ### Course
 
-The river begins at Gnotobi's lake and is the lake's only outlet. The Cydoris and Marshal Rivers feed the lake from the southwest, and it overflows northward through a channel that is older than the dunes around it.
+The river rises on the western slopes of the Steadfast Mountains and flows northwest through the Dappled Forest and past the town of Motojiku. The Marshal River joins it from the south about 50 miles east of Gnotobi. The combined river enters Gnotobi's lake from the east. It is also the lake's only outlet, and leaves northward through a channel that is older than the dunes around it.
 
 From Gnotobi, the Golden River winds roughly seventy miles through increasingly sparse desert before reaching the green margins of Turquish Bay. The final stretch passes through cultivated land, where small farms and fishing villages live off the river, and ends at Orangeport on Droughd Sound.
 
-Shallow-draft vessels can navigate the entire length. Deeper ships can travel the lower reaches from Orangeport to the edge of the dunes. Beyond that point, sandbars and narrow channels stop anything but specialized craft.
+Shallow-draft vessels can navigate the entire stretch between the lake and the sea. Deeper ships can travel the lower reaches from Orangeport to the edge of the dunes. Beyond that point, sandbars and narrow channels stop anything but specialized craft. Above the lake the river is too shallow for cargo boats, so even the Orange Flake bound for Shyona mostly goes north to Orangeport and around by sea.
 
 ### The name
 
@@ -39,7 +39,7 @@ Cargo boats carry Orange Flake downstream to Orangeport, already processed and p
 
 Boats returning upstream carry what Gnotobi can't produce locally: foodstuffs, manufactured goods, and luxuries for the Harvest Council families. They also bring laborers for the harvest, some of them against their will.
 
-Dozens of boats are on the river on any given day. That makes it one of Ve's busiest waterways, even though Gnotobi and Orangeport are the only two settlements of any size on it.
+Dozens of boats are on the river on any given day. That makes it one of Ve's busiest waterways, even though Gnotobi and Orangeport are the only two settlements of any size below the lake.
 
 ### Security
 
@@ -62,4 +62,6 @@ A track called the River Road follows the Golden River from Orangeport to Gnotob
 Walking the River Road takes roughly a week. Riding cuts that to three or four days, about the same as a cargo boat heading downstream. People take the road when they want to avoid the water, can't afford passage, or need to move faster than a slow stretch of river traffic allows.
 
 <!-- author-notes -->
-- The page gave three to five days downstream by boat and three to four on horseback, so riding can match or beat a slow boat. Gnotobi and Orangeport are the only major settlements on the river, which also serves smaller villages. Evioli is the name in academic texts, consistent with the loss of local memory described in gnotobi.md.
+- The page gave three to five days downstream by boat and three to four on horseback, so riding can match or beat a slow boat. Gnotobi and Orangeport are the only major settlements below the lake, where the river also serves smaller villages. Evioli is the name in academic texts, consistent with the loss of local memory described in gnotobi.md.
+- The course now follows the map: the river passes through the lake, the Marshal joins upstream of it, and the Cydoris is a separate river with its own mouth on Droughd Sound.
+- Cargo does not go upriver toward Shyona because the river above the lake is too shallow for cargo boats.

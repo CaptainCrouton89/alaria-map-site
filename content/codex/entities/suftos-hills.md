@@ -2,7 +2,7 @@
 id: "2442"
 name: "Suftos Hills"
 entityType: wilderness
-blurb: "The contested spine between Klevnaf and Istora: a depopulated no-man's-land that belongs to neither kingdom and is claimed by both."
+blurb: "The Suftos Hills lie near Tangiern, west of the border between Klevnaf and Istora. Both elven kingdoms claim them. The war has emptied most of their villages."
 coordinates: [329, 558]
 zoomLevel: 4
 tags: ["hills", "geography"]
@@ -10,13 +10,12 @@ sources: ["all_sections_formatted/Aboyinzu.md#L8828"]
 relations:
   - { rel: spatial, kind: within, target: "2368" }
   - { rel: spatial, kind: borders, target: "2430" }
-  - { rel: spatial, kind: borders, target: "2420" }
 ---
-The Suftos Hills run north to south down the middle of the Crimson Coast, a band of rocky scrub broken by sudden ravines and hidden draws that separates Klevnaf from Istora. They belong to neither kingdom, and both claim them. Before the war the Winter Elf nobility hunted here; in the first winters of the split the villages were emptied or burned, and the hills became a no-man's-land where rangers from each side stalk one another through the rocks. The early dead of that fighting were never carried home, and the ground holds them the way the creeks hold their drowned, leaving the residue of the violently killed behind in the high country. Patrols do not camp long in the draws after dark, and enough of them have come back short that the habit goes unquestioned.
+The Suftos Hills run north to south through the middle of the Crimson Coast, near Tangiern's eastern border. Ravines and hidden draws cut through the rocky scrub. Klevnaf and Istora both claim the hills, though the present border between them lies farther east. Neither army controls the hills. Before the war the Winter Elf nobility hunted here. In the first winters of the split the villages were emptied or burned, and rangers from each side have stalked one another through the rocks ever since. Avuul is the exception. It has been evacuated and resettled three times, and soldiers and their families live there now.
+
+The early dead of that fighting were never carried home. A sentry camped in one of the draws hears a man calling for help from the next ravine, and there is nobody there. The man was killed years ago. A killing leaves an echo in the place where it happened. Ordinarily it takes a trained diviner to hear one, but so many people were killed here in those first winters that anyone can. Sentries who go to look fall into the ravines in the dark, or walk into rangers from the other side, who have learned which draws the voices come from and wait beside them. Patrols do not camp long in the draws after dark, and enough of them have come back short that the habit goes unquestioned.
 
 <!-- author-notes -->
-The Suftos haunting is the same mechanic as the rest of the cluster, not a separate curse: shadow
-strand → Malstaris (`world-systems-invariants.md`, three-strand death), the shadow-residue of the
-violently dead accumulating where the early-war casualties fell and were left. Murder Creek carries
-the marquee version; the hills are a smaller, dry-land instance of the identical cause. No new
-cosmology.
+The voices are echoes of the early killings, the same cause as the visions in Murder Creek. The First Dark runs at its usual speed under these hills, so the dead stay down. The voices draw sentries into falls and ambushes.
+
+Changed: Avuul is inhabited, so the hills are no longer called depopulated. The painted border runs east of the hills' label.

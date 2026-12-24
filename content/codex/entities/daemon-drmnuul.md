@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Drmnuul coalesced after the Frost Fall, when the deep Hestrube colonies first coordinated a multi-decade migration through solid rock and discovered the practice required a witness who could keep time at the rate the stone kept it.
 
-**Worshipped by:** The Hestrube. No other clan, no diaspora, no surface community — the Hestrube share their patron with no one, because the worship requires standing inside the colony's breath-rhythm for years before the patron will register a presence at all. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Hestrube. No other clan, no diaspora, no surface community — the Hestrube share their patron with no one, because the worship requires standing inside the colony's breath-rhythm for years before the patron will register a presence at all.
 
 The written name has no vowels. This is not a transliteration choice; this is the name. Hestrube speak it as the resonance a held breath makes against stone, a pressure-pulse in the chest cavity rather than a sound at the mouth. Outsider scribes mark the consonants and leave the rest, because there is no other way to render it. A Hestrube colony at full migration breathes in and out at intervals of fourteen to nineteen days; Drmnuul's pulse is the same pulse, and the migration itself is the prayer. A colony covers four hundred miles in fifty years. The stone parts ahead of them and closes behind. He is the one who keeps the seam true.
 

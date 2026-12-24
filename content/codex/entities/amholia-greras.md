@@ -20,7 +20,7 @@ The central forest of the Farlands, positioned between all three elven kingdoms.
 
 #### Geography
 
-Amholia Greras occupies the lowlands between Lenora's Starluck Hills to the north, Illron's Poscuni Gretanu grasslands to the south, and the Kelder foothills to the east. The forest is dense, old-growth, and thoroughly inhabited by creatures that do not welcome uninvited guests.
+Amholia Greras occupies the lowlands between Lenora's Starluck Hills to the north, the grassland around Illron's Porcuni Greranu to the south, and the Kelder foothills to the east. The forest is dense, old-growth, and thoroughly inhabited by creatures that do not welcome uninvited guests.
 
 Trails lead from each of the three elven capitals to Laeroth Esori, the confederation's meeting ground. These trails are maintained by the elves but exist at the fae's sufferance. Beyond the trails, the forest is trackless.
 
@@ -52,3 +52,6 @@ Amholia Greras is not a place to wander casually. Non-elven parties entering the
 - No help from the elves (who won't risk their relationship with the fae for outsiders)
 
 If you must enter, bring offerings. Be unfailingly polite. Don't take anything. Don't stay past nightfall if you can help it. And understand that the fae may simply decide you don't leave.
+
+<!-- author-notes -->
+- Porcuni Greranu is the painted name. The text had Poscuni Gretanu.

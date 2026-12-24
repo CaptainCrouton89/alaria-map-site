@@ -25,7 +25,7 @@ The land here transitions from the deep forests of the north through savanna and
 
 #### Geography
 
-**Northern Boundary**: The Milras Forest, a dense old-growth woodland extending to the Wyrm Teeth hills. The forest contains Milreun Palace, an ancient time-distorting ruin.
+**Northern Boundary**: The Milras Forest, a dense old-growth woodland extending to the Wyrm Teeth hills. The forest contains the ruins of Milreun Palace.
 
 **Eastern Boundary**: The Kunagi Hills, a transitional zone of scrub-covered ridges that give way to the Dunes of Kunagi proper. This is desert-margin territory—dry but not yet lifeless.
 
@@ -83,3 +83,6 @@ See also: Atriik (state entry)
 The Kor and Sharabha of Atriik share a culture of elaborate courtesy, formal speech, and social hierarchy. Direct confrontation is avoided; indirect implication is the weapon of choice. Political disputes play out through carefully worded letters, deliberate scheduling of meetings, and the studied application of hospitality or its absence.
 
 Outsiders find this exhausting. Atriik nobles consider directness barbaric.
+
+<!-- author-notes -->
+- Milreun Palace was called time-distorting. `milreun-palace.md` says it shows no time distortion.

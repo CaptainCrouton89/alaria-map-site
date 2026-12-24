@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L1800"]
 relations:
   - { rel: spatial, kind: within, target: "3476" }
 ---
-The lake at the heart of Xi'ivrach territory, a crescent-shaped body of water cradled in a mountain valley, its western shore rising into the Sunset Mountains, its eastern shore home to the city of Jeh Bli.
+The lake at the heart of Xi'ivrach territory, a crescent-shaped body of water cradled in a mountain valley, its western shore rising into the Sunset Mountains, its northeastern shore home to the city of Jeh Bli.
 
 The name means "still eye" in the Xi'ivrach tongue, and the description fits. Kro Nymos is deep, cold, and unnervingly calm. Even when wind tears through the valley, the lake's surface barely ripples. The orcs have lived on its shores for centuries; they've never seen it freeze, never seen it flood, never seen it change level by more than a hand's width.
 
@@ -26,11 +26,11 @@ The orcs don't dive anymore. They fish from the surface and don't ask what lives
 
 #### The Crescent Shore
 
-The lake curves around a central ridge of submerged rock, creating two arms of water that reach toward the mountains. The city of Jeh Bli occupies the southern shore, built on a natural harbor where the water is shallow enough to wade.
+The lake curves around a central ridge of submerged rock, creating two arms of water that reach toward the mountains. The city of Jeh Bli occupies the northeastern shore, built on a natural harbor where the water is shallow enough to wade.
 
-The northern arm is avoided. The water there is deeper, colder, and the fish won't enter it. The northern shore is bare rock, polished smooth by something other than waves, great curved surfaces that look almost deliberate, almost carved. The orcs call it Kro Gheth, "the still side," and treat it as sacred ground. No hunting, no fishing, no building.
+The southern arm is avoided. The water there is deeper, colder, and the fish won't enter it. The southern shore is bare rock, polished smooth by something other than waves, great curved surfaces that look almost deliberate, almost carved. The orcs call it Kro Gheth, "the still side," and treat it as sacred ground. No hunting, no fishing, no building.
 
-Once a year, on the longest night, the shamans paddle across to the northern shore and spend the night there alone. They don't discuss what happens. They come back quieter, more thoughtful, occasionally marked by pale scars that weren't there before.
+Once a year, on the longest night, the shamans paddle across to the southern shore and spend the night there alone. They don't discuss what happens. They come back quieter, more thoughtful, occasionally marked by pale scars that weren't there before.
 
 #### The Island
 
@@ -43,3 +43,6 @@ The shamans say Ghural-Kro is where the lake thinks. This is not meant as metaph
 Whatever bargain the Xi'ivrach struck to live here, the island is part of it. They feed it, not with sacrifice, exactly, but with offerings: carved bone, worked metal, occasionally something alive. They row out as close as the water allows and throw their gifts toward the shore.
 
 The offerings sink. They never wash up again.
+
+<!-- author-notes -->
+- By the map, Jeh Bli stands on the northeastern shore of Kro Nymos. The sacred shore, Kro Gheth, is now the southern one, across the water from the city.

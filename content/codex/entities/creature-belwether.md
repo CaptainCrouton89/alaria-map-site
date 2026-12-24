@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A belwether is a warped ram whose call makes animals and people follow it, often off a cliff. It began as an ordinary bell-wether, a castrated ram that wears a bell so the flock will follow the sound. High in the Gwyndolsong Mountains, where Gwndolmere the Great discovered an infamous Gaeic melody, one such ram caught a phrase from a melody of his own. The phrase lodged in him and changed his body. The bell now sounds in his throat. He has already led his own flock off the heights and goes looking for others.
+A belwether is a warped ram whose call makes animals and people follow it, often off a cliff. It began as an ordinary bell-wether, a castrated ram that wears a bell so the flock will follow the sound. The first one known came from high in the Gwyndolsong Mountains, where Gwndolmere the Great discovered an infamous Gaeic melody. The ram caught a phrase of Gaea's song in those same mountains. It lodged in his throat and changed him until his own voice sounded like the bell. He led his own flock off the heights and went looking for others. The same thing has since happened to rams in other highlands, and herders on the distant Durnigan plateau have lost stock to at least one.
 
 ### The phrase it carries
 
@@ -35,13 +35,13 @@ On the Durnigan plateau, families have grazed their stock together for generatio
 
 The belwether does little harm with its own body. When cornered it rams hard enough to break a man or send him off an edge, but the greater danger is the flock around it. It keeps the gathered animals and people between itself and anyone who means it harm. When its note swells, every charmed creature in earshot lunges the way the belwether wants. Hunters who cut through the herders' dogs and stock to reach it are killing the animals they came to save.
 
-A coronach is a living song in a column of warped air. It forces people to sing themselves to death and feeds on their voices, so hunters weaken it by silencing the singers. A belwether never forces its followers to sing. The surest way to stop it is for deaf hunters to track the ram by sight, corner it and kill it.
+A coronach is a living song in a column of warped air. It forces people to sing themselves to death and feeds on their voices, so hunters weaken it by silencing the singers. A belwether never forces its followers to sing. Deaf hunters can track the ram by sight without falling under its spell. Deafening the ram itself breaks its hold on the whole flock, though it can still charge.
 
 ### Hooks
 
-*The short count.* A Durnigan herding cooperative has come down off the dry-season plateau three families' worth of cattle short. A boy who went up after strays is missing too. The families had hoped that sharing the grazing would end their old rivalries. Now they blame each other for the losses, though none of them is responsible. A belwether is working the upper valley, and the boy is probably still walking behind it. Rescuers have until the ram reaches the next cliff to get him away from the flock.
+*The short count.* A Durnigan herding cooperative has come down off the dry-season plateau three families' worth of cattle short. A boy who went up after strays is missing too. The families had hoped that sharing the grazing would end their old rivalries. Now they blame each other for the losses, though none of them is responsible. A belwether has led the cattle onto a shelf above the valley. The boy has followed their tracks to the foot of the climb. He is still out of earshot of the ram, but another few steps will take him within reach of its call.
 
-*The bell in the fog.* A traveler crossing a Gwyndolsong pass followed sheep-bells through the mist toward what he was sure was a shepherd's camp. He came to himself at the lip of a drop, with no memory of the last mile and no camp anywhere. Someone who knows the heights wants the thing found and stopped before the season's pilgrim traffic comes through. The only safe hunters are the ones who cannot hear.
+*The bell in the fog.* A traveler crossing a Gwyndolsong pass followed sheep-bells through the mist toward what he was sure was a shepherd's camp. He had nearly reached the sheep when he felt himself turn away from the path. He stopped at the lip of a drop, a few steps behind a ram. There was no camp. Someone who knows the heights wants the thing found and stopped before the season's pilgrim traffic comes through. Hunters who cannot hear the call still have to dodge the ram.
 
 *The bard who wants the phrase.* A bard has worked out that the belwether carries a complete phrase from a Gaeic melody. No living singer has ever managed to hold that much of the song. The bard means to take the ram alive and learn the phrase from it before it dies. The bard has given little thought to what might happen if a person sang the herding call to a crowd. The highlanders want the ram killed and the phrase buried with it. They will try to stop anyone who takes the song down from the heights.
 
@@ -67,3 +67,5 @@ STAT MATH (CR7, PB+3): cha18(+4) wis15(+2) con16(+3) str16(+3); HP 110 = 13d10+3
 VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of-three triads, no AI-vocab; ### sentence-case; hooks *italic titles*; quest-givers unnamed. Section order deliberately differs from Scarpfall's (phrase → working → dedup-as-closer-before-hooks; no residue section, no resolution section).
 
 PROSE PASS. Cut "out of the living rock" from the Gwndolmere clause: the Gwyndolsong heights are titanwurm vertebrae (1324), and Gaeic residue sounds in living things (magic-gaeic-melodies). "Broken phrase" means one phrase broken off from a longer melody; the phrase itself is complete, which is what the bard in hook 3 wants. The coronach comparison explains why silencing the singers works on the coronach but not the belwether. The original comparison is also recorded under DEDUP above. The way the coronach feeds is described in `creature-coronach.md`.
+
+Changed fact: there are several belwethers. The first known one came from the Gwyndolsong Mountains, and the one on the Durnigan plateau is a different ram, since the two ranges are far apart on the map.

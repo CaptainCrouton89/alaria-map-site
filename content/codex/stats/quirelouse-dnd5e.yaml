@@ -2,12 +2,12 @@ id: quirelouse-dnd5e
 system: dnd5e
 variant: standard
 label: "Quirelouse"
-subtitle: "Large monstrosity, unaligned"
+subtitle: "Medium monstrosity, unaligned"
 defense:
   ac: 16
   acSource: "natural armor"
-  hp: 152
-  hitDice: "16d10 + 64"
+  hp: 153
+  hitDice: "18d8 + 72"
   speed: { walk: 20, climb: 20 }
 abilities: { str: 18, dex: 8, con: 18, int: 2, wis: 12, cha: 6 }
 saves: { con: 8, wis: 5 }
@@ -32,4 +32,4 @@ actions:
   - name: "Mandibles"
     text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) piercing damage plus 7 (2d6) necrotic damage."
   - name: "Spit Blight (Recharge 4–6)"
-    text: "The quirelouse voids a clot of blight at a point it can sense within 60 feet. Each creature in a 10-foot-radius sphere centered on that point must make a DC 16 Dexterity saving throw, taking 27 (6d8) necrotic damage on a failed save or half as much on a successful one. A creature that fails also contracts the record-blight. The area becomes blighted ground — lightly obscured by rot-spore, and any unattended document or flammable matter in it begins to rot — until the gallery is burned or cleansed."
+    text: "The quirelouse voids a clot of blight at a point it can sense within 60 feet. Each creature in a 10-foot-radius sphere centered on that point must make a DC 16 Dexterity saving throw, taking 27 (6d8) necrotic damage on a failed save or half as much on a successful one. A creature that fails also contracts the record-blight. The area becomes blighted ground — lightly obscured by rot-spore, and any unattended document or flammable matter in it begins to rot — until the gallery is burned."

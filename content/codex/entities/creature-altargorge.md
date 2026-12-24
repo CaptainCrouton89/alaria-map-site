@@ -17,20 +17,20 @@ review:
 ---
 An altargorge is the cleaner that comes after everyone has already paid. It does not strike at the living altar-goer; it arrives when the smoke drops and the guards go quiet. Its tongue is a blunt plate, made for lifting what the rite missed: the blood film under fingernails, the cloth soaked at the lip, the cracked bone and wet hide the sacrifice leaves.
 
-It feeds on leavings as a ledger. Each mark it reads tells it whether a victim was spared, sold, or dragged from a higher price than the corridor deserved. A creature that has eaten this feed becomes part of the altar memory. A survivor who can smell it feels the same dread as if someone had read their debt.
+An altargorge can tell what the victim meant to do just before dying and which way they came to the altar. Follow one into a side passage and it may lead you to a body the guards never put in the fire.
 
 The danger is its hunger for pattern. It can stay in the corridor for a week on the same altar ring and not move if no new flesh arrives. Once a fresh rite starts nearby, it follows the exact line of the blooddrain to the carcass, and all that follows are smaller predators and the people who learn to follow a body where no one still lives. Prayer passes beyond it. Only dead matter and still corridors call it.
 
 ### What it is not
 
-The Tithewarden is a demon that herds the living toward the fire under demon-host authority. The altargorge has no rank and herds nothing; it cleans the remains and reads what the fire missed. The Goreflense strips the offering spray before the blood cools. The altargorge waits until the corridor is empty and the rite is finished. It cannot touch prayer and does not feed on anything that is still alive.
+The Tithewarden is a demon that herds the living toward the fire. The altargorge has no rank and herds nothing; it cleans the remains and reads what the fire missed. The Goreflense strips the offering spray before the blood cools. The altargorge waits until the corridor is empty and the rite is finished. It cannot touch prayer and does not feed on anything that is still alive.
 
 ### What comes after
 A party that kills the first altargorge in a district will often find a second one in the adjacent dead lane within an hour. That second one has already learned where the next altar keeps its leftovers. This is a food-web lever and a social problem: if the rites keep moving and the waste keeps gathering, carrion grows faster than the guards can burn it.
 
-*The ledger of small leftovers.* A shrine district has started missing its unfit workers. No one is taken in combat. They are only the ones found with clean cuts and clean prayers, but the scraps are gone before dawn. A fresh altargorge is under the altar-furrow, and every corpse has a long trail of bite-halo behind it before anyone ever sees a predator.
+*The ledger of small leftovers.* A shrine district is losing workers too sick to earn their keep. The guards say they burned them. Someone finds a body with a knife wound and no burns. An altargorge feeds under the altar before dawn. If the party follows the trail of bites back to the bodies, the guards will have to account for the missing sacrifices.
 
-*The long corridor game.* A squad clears one altar line, seals the floor drains, and moves the remains at once. A second squad does neither, and the altargorge chain teaches them what that means when the third altar burns: every cleaner from the region arrives with memory and feed. One clean lane or none are the options.
+*The long corridor game.* One squad seals the drains and clears the remains after each burning. The next leaves the drains open. By the third burning, altargorges are following the blood through the drains into both galleries. The first squad wants the party to make the second clear its share.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

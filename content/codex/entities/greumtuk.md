@@ -8,7 +8,7 @@ zoomLevel: 3
 tags: ["plains", "geography"]
 sources: ["all_sections_formatted/Ve.md#L1493"]
 relations:
-  - { rel: spatial, kind: within, target: "359" }
+  - { rel: spatial, kind: within, target: "1" }
 ---
 Plains in Ve.
 

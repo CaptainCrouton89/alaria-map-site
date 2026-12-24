@@ -2,7 +2,7 @@
 id: "4004"
 name: "Nabledron"
 entityType: ruins
-blurb: "A ruined fortress on Wycendeula's eastern coast, built at the intersection of the force and fire leylines where they cross into God's Bathtub."
+blurb: "A ruined fortress on Wycendeula's eastern coast, built at the intersection of the force and fire leylines, near the shore of God's Bathtub."
 coordinates: [163.59, 486.34]
 zoomLevel: 5
 tags: ["fortress", "ruins", "poi", "leyline"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L5268"]
 relations:
   - { rel: spatial, kind: within, target: "3902" }
 ---
-A ruined fortress on Wycendeula's eastern coast, built at the intersection of the force and fire leylines where they cross into God's Bathtub. Once the ambitious project of a Free Isles noble, now a shattered monument to the dangers of leyline experimentation.
+A ruined fortress on Wycendeula's eastern coast, built at the intersection of the force and fire leylines, near the shore of God's Bathtub. Once the ambitious project of a Free Isles noble, now a shattered monument to the dangers of leyline experimentation.
 
 #### History
 
@@ -50,12 +50,16 @@ Effects near the crossing include:
 - Sudden temperature spikes or drops
 - Glass that forms spontaneously from superheated sand and dust
 
-The leylines continue into God's Bathtub from here, their effects dissipating over the water. Sailors report occasional thermal plumes and strange currents offshore.
+The leylines continue southeast from here, across the headland and out to sea, their effects dissipating over the water. Sailors report occasional thermal plumes and strange currents offshore.
 
 #### Approaching Nabledron
 
 The ruins are visible from considerable distance—the blackened walls stand out against the pale coastal terrain. No roads lead here anymore; the land route requires crossing either the White Wastes or the coastal scrublands, both difficult terrain.
 
-Approach by sea is theoretically possible but complicated by the leyline effects on coastal waters. Ships report unpredictable currents and occasional steam vents. The Pugrai lakes to the south create navigation hazards of their own.
+Approach by sea is theoretically possible but complicated by the leyline effects on coastal waters. Ships report unpredictable currents and occasional steam vents. Two rivers from the Pugrai lakes, which lie inland to the northwest, reach the sea north of the ruins and create navigation hazards of their own.
 
-Most expeditions approach overland from the north, following the coast from Caffas territory. The journey takes several days and requires careful provisioning—there's nothing between Nabledron and the mountains but empty wasteland.
+Most expeditions approach overland from the northwest, coming down to the coast from Caffas territory and following it south. The journey is about 220 miles, fifteen days or more on foot, and requires careful provisioning. The coast route crosses three rivers, the Krelfassa and the two that drain Pugrai D'had and Pugrai Naihim, and there is nowhere along it to count on for supplies.
+
+<!-- author-notes -->
+- Directions, from the map: the Pugrai lakes are to the northwest, not the south, and the leylines cross at the ruins and run on southeast over the headland.
+- The Caffas Mountains are about 220 miles to the northwest, so the overland journey takes fifteen days or more, replacing several days. Three painted rivers cross the coast route.

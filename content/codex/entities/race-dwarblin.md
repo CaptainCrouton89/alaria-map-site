@@ -15,7 +15,7 @@ The Dwarblin look like a cross between a dwarf and a goblin, and almost everyone
 
 ### The making
 
-Goblins do not breed the way dwarves do. They come up out of a brood-substrate, a kind of living spawn-bed at the heart of every goblin warren, and that substrate hums with the same accident that first made goblins out of raw magic. A dwarf trading-clan had lived for generations inside the warrens of Watar, packed in close around the brood-beds because that was where the business was, and it sat too long in that hum. When the brood-heart of their warren was struck by a Deoric working the goblins aimed at their own spawn, the resonance jumped the wrong way and caught the resident dwarves. It wrote goblin form onto them between one breath and the next: green skin, small wiry frames, the goblin knack for surviving anything. They kept their dwarven build and their beards, and they bred true. The Dwarblin call it the Greening. It bound them to the very nest-economy that made them, despised by the goblins as substrate-thieves and by dwarves as substrate-tainted, and unable to be anything now but the brokers between two markets that both wish they did not exist.
+Goblins are born to mothers in a brood-hall, and every brood depends on a resonance, a trace of loose magic that has passed from brood-father to heir since the first goblins. A dwarf trading clan had lived for generations inside the warrens of Watar, in rooms built against the wall of the brood-hall, because that was where the business was. When the goblins aimed a Deoric working at their own brood, it struck the resonance in the hall, and the resonance caught the dwarves living beside it. It wrote goblin form onto them between one breath and the next: green skin, small wiry frames, the goblin knack for surviving anything. They kept their dwarven build and their beards, and they bred true. The Dwarblin call it the Greening. It bound them to the trade of the warren that made them, despised by the goblins as brood-thieves and by dwarves as goblin-tainted, and unable to be anything now but the brokers between two markets that both wish they did not exist.
 
 They are fantastic tradesmen, the bridge between markets that would otherwise never interact. While they lack magical aptitude, their craftsmanship is practical and solid. A Dwarblin-made tool may not be beautiful, but it will never break.
 
@@ -37,3 +37,6 @@ The Greening rewrote your frame goblin-small without spending your dwarven hardi
 ### Eye for Value
 **Passive ability.**
 Your survival depends on trade. You can instantly appraise the value of any item within 10% accuracy by examining it for one round. You have A2 on checks to spot counterfeits, hidden flaws, or magical properties in items. When haggling or negotiating prices, you have A2 on all relevant presence checks.
+
+<!-- author-notes -->
+- Goblins are born to mothers in a brood-hall and depend on an inherited resonance (race-goblin). The page had them rising from a living spawn-bed.

@@ -18,7 +18,7 @@ Centuries ago at least, and possibly millennia ago, mermaids traveled up the riv
 
 They look little like the merfolk of the sea. Their skin and hair are white, and their milky eyes do not work. They find prey by sound and by vibrations in the water, precisely enough that they have no need of sight. They have sharper teeth than sea merfolk, webbed and clawed fingers, and none of the social life merfolk normally have.
 
-Travelers cannot negotiate with them. The mermaids don't speak or make tools, and they don't seem to communicate beyond simple coordination while hunting. They burst out of the water, drag their prey under, and tear it apart. Groups that lose members to them rarely recover the bodies.
+Travelers cannot negotiate with them. Nobody has seen them make tools. Guides hear them click to one another when they hunt, but no guide has recognized words in the sounds. They burst out of the water, drag their prey under, and tear it apart. Groups that lose members to them rarely recover the bodies.
 
 Their range has grown over time. They have colonized every connected lake system in the Shasalassere, and their underground waterways extend north into the foothills of The Screech and west toward the Pinnacles of Rosensaw. Any body of water with an underground connection might contain them, and so might any river that flows out of these mountains.
 
@@ -42,13 +42,13 @@ People who follow all of these rules are still sometimes taken. The mermaids are
 
 ### The Shasalassere Way
 
-People travel through the Shasalassere despite the danger because the mountains contain the most direct route between the Gaplands and the Shrapnel Strait region. Going around adds weeks to any journey.
+People travel through the Shasalassere despite the danger because the mountains contain the most direct route from the Gaplands to the south coast. Going around adds weeks to any journey.
 
-The established path is called the Shasalassere Way. It is maintained by guides who have spent lifetimes learning which water sources are safe, or at least less dangerous, and which routes stay farthest from the mermaids. Crossing the mountains on the Way takes roughly eight days on foot. Guides charge substantial fees and refuse to guarantee anything.
+The established path is called the Shasalassere Way. It is maintained by guides who have spent lifetimes learning which water sources are safe, or at least less dangerous, and which routes stay farthest from the mermaids. Crossing the mountains on the Way takes roughly eight days on foot, and travelers bound for the Shrapnel Strait then have a sea voyage of more than five hundred miles ahead of them. Guides charge substantial fees and refuse to guarantee anything.
 
 The route enters the mountains from the north at Rosensaw Pass, which is too high and dry for the mermaids and so relatively safe. Halfway through is Whisper Lake, a surface lake that the guides claim has no underground connections. Travelers camp there, though no one sleeps easily.
 
-The Blind Mile is a stretch where the route has to follow a river valley. Guides insist on crossing it only in daylight and in groups, with someone watching the water at all times. The last stage is the Southern Descent, which takes travelers down toward the routes leading west to the Shrapnel Strait. These lower elevations are safer, because the water flows too fast for the mermaids to ambush anyone effectively.
+The Blind Mile is a stretch where the route has to follow a river valley. Guides insist on crossing it only in daylight and in groups, with someone watching the water at all times. The last stage is the Southern Descent, which takes travelers down to a cove on the south coast. Coasting ships put in there from late spring until the autumn storms and carry passengers west to the Shrapnel Strait. Anyone who arrives out of season waits or walks back. These lower elevations are safer, because the water flows too fast for the mermaids to ambush anyone effectively.
 
 ### Other wildlife
 
@@ -81,3 +81,10 @@ During the coldest months some of the underground lakes freeze, which may trap o
 - The Birintine River used to be listed here among the rivers draining this range. `the-birintine-river` has it rising in the central Pinnacles and avoiding mermaid-colonized systems, and the map draws it that way, so this page now agrees.
 - The opening used to call the mermaids something that should not exist "this far from the sea". The map puts the range on the south coast, so the phrase was cut.
 - The mermaids' pallor, blindness, teeth and claws used to be explained as change over generations in the dark. Locked canon says species do not biologically drift, so the traits stay and the explanation was cut. What made them differ from sea merfolk is undecided.
+- The Way ends at a cove on the south coast, because the Shrapnel Strait is about 570 miles west of the range. The eight days cover the mountains only.
+
+Possible answers: What made the Shasalassere mermaids different from sea merfolk?
+
+An inscription changed them. On the floor of the deepest lake lies a slab of titan bone. A command written on it in titan blood defines a creature that hunts in the dark. Merfolk who lived beside it became what it describes, and so does anyone who stays too long. Deoric costs life, and the slab spends the lives of the people the mermaids drag under. This is the starting point the scholar in The Source is looking for, and breaking the slab would stop new ones from being made.
+
+They were always a separate people. Gaea named them for dark water, and they are related to sea merfolk only in shape. Their clicks are a language that no traveler has recognized as one. The woman in The Mermaid Speaker has learned about forty words of it, and the mermaids take people because they consider the lakes and everything beside them to be theirs.

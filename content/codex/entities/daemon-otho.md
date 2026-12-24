@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Golden Age of Man (~155,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when the polities ended, the doors that mattered closed, and the gestures that had constituted his worship had nowhere to land.
 
-**Worshipped by:** The household traditions of the Golden Age across every culture that built doors — and the institutional gatekeepers: the city-wall warders, the embassy protocol-keepers, the border-crossing officials of polities that maintained formal borders at all. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The household traditions of the Golden Age across every culture that built doors — and the institutional gatekeepers: the city-wall warders, the embassy protocol-keepers, the border-crossing officials of polities that maintained formal borders at all. No living culture maintains his worship.
 
 Otho's iconography was the *doubled lintel-mark*: one stroke painted on the inside of a threshold, one on the outside, so that the god could read the crossing in both directions and know who was leaving as well as who was arriving. The rite was the brief touch-of-fingers to the lintel at every passage — performed thousands of times a day across the Golden-Age polities, never as a major ceremony, never recorded individually, and almost never mentioned in texts because everybody did it. The whole of his cult was distributed in this way. He was the only Golden-Age daemon whose entire faith-base was *gesture-frequency* rather than congregation-size.
 

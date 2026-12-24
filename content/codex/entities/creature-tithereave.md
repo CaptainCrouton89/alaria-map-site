@@ -26,7 +26,7 @@ One stolen tithe hardly matters. Over a season of a devout city's prayers, a res
 
 ### What the names buy it
 
-True names travel the Psywinds too, which is how a person can hear their own name spoken anywhere in Alaria. The first time a Tithereave skims a worshipper, it catches that person's true name from the same current and keeps it. From then on, whenever the two are on the same plane, it knows where that person is, and it attacks them more accurately than it does anyone else.
+True names travel the Psywinds too, which is how a person can hear their own name spoken anywhere in Alaria. The first time a Tithereave skims a worshipper, it catches that person's true name from the same current and keeps it. From then on, whenever the two are on the same plane, it knows where that person is, and it attacks them more accurately than it does anyone else. It spends most of its time on the currents above, but it can enter the Material Plane by following a prayer back down to whoever spoke it.
 
 It uses the names to feed. A Tithereave returns to the same few faithful for years, skimming them again and again, until their daemon's reserve is close to ruin. The Attainder of Malstaris keeps the shadow-names of the dead. Without those names, the shadows they left behind would be lost in the crowd of other shades. The names a Tithereave holds belong to living people it means to rob again.
 
@@ -42,7 +42,7 @@ The way to stop it is to find the Tithereave on that current and kill it. The Ti
 
 *The reserve that will not fill.* A daemon's priesthood reports that their god's answers have gone thin. The rites work and the comfort comes, but the strength behind them is fading as if the faith were dying, when by every count it is growing. The priests will pay to learn why. The cause lies outside the Material Plane. A Tithereave has been sitting on the prayer-current above their city for three years, and every time they urge their people to pray more, they feed it.
 
-*The name it kept.* A far-speaker discovers that something on the current knows her true name. It can find her anywhere on the same plane and strikes at her with uncanny precision, though she has never spoken the name aloud where an enemy could hear. A Tithereave took it along with the tithe when she prayed on a current it was working. To get the name back, she needs someone to find and kill the creature before it finds her one last time.
+*The name it kept.* A far-speaker discovers that something on the current knows her true name. It follows prayers down to the Material Plane, finds her wherever she has gone, and strikes at her with uncanny precision, though she has never spoken the name aloud where an enemy could hear. A Tithereave took it along with the tithe when she prayed on a current it was working. To get the name back, she needs someone to find and kill the creature before it finds her one last time.
 
 *The rival's accusation.* Two priesthoods on the same sky-trade lane accuse each other of a working that drains a god's reserve. Both reserves are falling, each side is certain the other is to blame, and the quarrel is close to open war. A single Tithereave is drifting the lane that both cities pray across and skimming both faiths at once. To stop the war, someone has to prove to both priesthoods that the creature exists and belongs to neither of them.
 
@@ -70,3 +70,4 @@ VOICE: no boldface, straight quotes, definitional-spiral opening (the gap betwee
 ROLE/STAT: lurker (Invisible Drift; ambush Tithe-Touch with self-heal; Skim the Tithe reaction; True Name on the Current = always-find + advantage on a named mark — a patient, unseen, single-target predator). CR 5. Numbers by hand: PB+3; Tithe-Touch +6 = 3+cha3(16); HP 91 = 14×4.5+28, flat 28 = con2×14; saves dex+7/wis+6; perception+6 = wis3+3, stealth+7 = dex4+3; passive 16 = 10+6. Statlint --strict clean.
 
 The rite still gives its usual benefits, not any requested favor. The rate of loss follows daemon-economics: a stolen tithe adds nothing, and each additional miracle spends life already in reserve. Only a living daemon can recover (plane-celestia). The first hook again locates the theft outside the Material Plane; the second keeps the same-plane limit on finding a named person (tithereave-dnd5e-standard).
+- It can enter the Material Plane, by following a prayer back down. The statblock says so too, and still limits finding a named creature to the plane the two share.

@@ -20,7 +20,7 @@ Darklings stand three to four feet tall, slight and wiry, with skin so deeply bl
 Inside the darkness they make, Darklings are effectively invisible. Even the gleam of their eyes disappears, though a person standing nearby may still feel watched.
 
 ### The darkness
-Every Darkling is born with a magical attunement to shadow. Nobody has to teach it to them. A Darkling can call darkness, thicken it, and shape it, and the shadows nearby shift to hide them.
+Every Darkling is born with a magical attunement to shadow. Nobody has to teach it to them. How the first of them came by it is told on [[race-goblin-darkling|the page about them as a people]]. A Darkling can call darkness, thicken it, and shape it, and the shadows nearby shift to hide them.
 
 Ordinary light fails against this darkness. Torches, lanterns, and even daylight filtered through the canopy grow dim and go no further. Magical light can get through, but it is weakened. Darklings see perfectly inside their own darkness, and outsiders see nothing.
 
@@ -40,7 +40,7 @@ Darkling society is loosely organized around family groups. Elders earn respect 
 They live peacefully with the other peoples of Lethos. They also keep their own counsel, share little with outsiders, and prefer to be left alone. When they do deal with the Faeja or the occasional outsider, they are polite but brief, and always seem eager to return to the shadows.
 
 ### Role in Lethos
-The Darklings maintain the darkness in the Binding, which fades without regular tending. Those of Ohoka perform rituals and walk the boundaries to keep it deep enough to contain the dead. If they stopped, the Binding would weaken, and the Gorathi souls woven into the jungle might escape or lash out.
+The Darklings maintain the darkness in the Binding, which fades without regular tending. Those of Ohoka perform rituals and walk the boundaries to keep it deep enough to contain the dead. If they stopped, the Binding would weaken, and the Gorathi spirits woven into the jungle might escape or lash out.
 
 They are also the main defense force of Lethos. When bandits, Gorathi deserters, or adventurers who won't take no for an answer enter the jungle, the Darklings handle them. They surround their targets with darkness, strike without warning, and vanish before anyone can hit back. Bodies are rarely found. Rumors of what happens to those who threaten Lethos have spread through the Shacklands and discourage others from trying.
 
@@ -77,3 +77,17 @@ A party member with darkness-related magic finds that their abilities work diffe
 - The druids were "the forefathers of elves according to some accounts." The page now says they made the elves, following faction-druids.md and race-elf.md.
 - The page gave "three native peoples" without naming the other two. They are named here as the Faeja and the druids, from the list of inhabitants in lethos.md, where the fourth group, the Rootborn, descends from Gorathi.
 - Vulus is the layer through which Darklings draw elemental darkness (magic-dark). A spirit lasts in Celestia while the true name is remembered, even if it is not spoken (First Death).
+
+- The Binding holds the spirits of the Gorathi dead, not their souls (lethos).
+
+Possible answers: what has entered Lethos in "Ohoka's hunters"
+
+- A party hired by the old family in Azantir to find one ancestor. They are cutting out roots that hold Gorathi spirits and checking the faces. The Darklings will not explain, because the explanation tells a stranger how to take the Binding apart.
+- A soldier's spirit in a root that was cut out and carried to Azantir. The root still holds him, so he has not crossed. It has grown into a body, and he has walked back over the border to fetch the rest of his company. Bound spirits stir in the roots wherever he passes.
+- A chaplain of the Iron of the Eternal March, carrying a consecrated lamp that burns the Darklings' darkness away. He has come to free the legion's dead and expects them to march home with him. He does not know that a freed spirit crosses at once, and that any whose true name is forgotten will end.
+
+Possible answers: what recognizes the character in "The darkness speaks"
+
+- A bound Gorathi spirit that sees a descendant. It wants its true name remembered.
+- The darkness itself. The Darklings have shaped it for three centuries, and it answers anyone who works Vulus as they do.
+- Veleth, who is looking for an heir from outside Lethos and is listening through the dark.

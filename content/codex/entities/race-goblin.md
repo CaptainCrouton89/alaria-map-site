@@ -44,6 +44,8 @@ A goblin lineage ends abruptly. If a brood-father dies before he has chosen a qu
 - **Stravlar** — Fire-attuned goblin scholars, now scattered. Their raised tattoos record family history in living ink. They fear a scar more than death because it can erase the record. See [[race-goblin-stravlar]].
 - **Aciabro** — Goblins who use what survives of an ancient craft to graft mechanisms into their bodies with handmagic. Every graft runs on their blood. They cannot stop adding more, even as the grafts starve their own flesh. See [[race-goblin-aciabro]].
 - **Xibli** — Blue-skinned goblins of the islands around Melrox who live both on land and in the sea. They prize freedom and pleasure, sleep on the beach, and hold parties in the surf. See [[race-goblin-xibli]].
+- **Aether-tapper** — Goblins who draw Aether out of the air and fix it with water into the liquid fuel that sky-ships burn. No one else can do it. Much of Ve keeps them as livestock, but in Yuki they are citizens with a seat on the council. See [[race-goblin-aether-tapper]].
+- **Moon Goblin** — Pale, huge-eyed goblins of the southern Foggy Mountains, rarely more than three feet tall. They hunt through the fog by sound and scent, raid the lowlands about twice a year, and have killed the emissaries sent into their hills. See [[2034|Hills of the Moon Goblins]].
 
 <!-- mechanics -->
 
@@ -57,7 +59,7 @@ Rules for moving through and climbing on creatures larger than yourself apply ev
 
 ### Etherweaver — Etherweaver
 **Passive ability.**
-Choose and gain two attunements from the following list:
+You were born attuned to one element and learned a second after leaving your brood. Choose and gain two attunements from the following list:
 
 - Time
 - Void
@@ -131,3 +133,5 @@ Your skin secretes a slick coating that makes you difficult to hold. You have A2
 <!-- author-notes -->
 The origin substrate is deliberately left ungeographic ("low, wet country") rather than pinned to a named swamp. If a future author wants to site the first brood, coordinate first; the self-copying brood-loop is the load-bearing canon here, not the location.
 - The general account allows siblings to share a mother when one father has thousands of children by hundreds of mothers. The brood-hall inset keeps the original wording. Brood sizes follow the Etherweaver and Wydling pages. The examples of Coghead grafts, the inherited Spine Goblin condition, the scattering of the Stravlar and the cost of Aciabro grafts follow their heritage pages.
+- Aether-tapper and Moon Goblin added to the heritages, from race-goblin-aether-tapper and hills-of-the-moon-goblins. Neither has a racial ability yet.
+- An Etherweaver has one attunement at birth. Those who leave the brood learn a second, which is why a player character has two.

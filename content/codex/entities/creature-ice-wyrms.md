@@ -39,7 +39,7 @@ The attack pattern is consistent. The wyrm surfaces directly beneath or beside i
 Ice wyrms are not intelligent in any meaningful sense. They set no ambushes, do not coordinate with one another, and show no problem-solving. They are predators running on instinct, and their instinct is very good at what it does.
 
 ### Territory
-Ice wyrms are native to the deep glaciers of the Pale Peaks and the polar waste beyond. Under ordinary conditions they do not venture north of the peaks. The ice is not thick enough, the ground is not frozen deep enough, and they cannot cross the Shrapnel Strait while it runs liquid.
+Ice wyrms are native to the deep glaciers of the Pale Peaks and the polar waste beyond. Under ordinary conditions they do not venture north of the peaks. They cannot cross the Shrapnel Strait while it runs liquid. The land route, through the passes below Azanfrain, is closed to them by warm ground. The Bellowing Mountains are volcanic, and heat from below keeps the soil in the passes from freezing under the snow. A frostwalker can walk over it, but a wyrm has no ice there deep enough to swim in. Only in the coldest winters does the frost reach far enough down to let a wyrm through, and the fortress keeps its defenses ready for those years.
 
 During exceptionally cold winters, when the strait freezes solid and the northern ice sheet reaches south to meet it, ice wyrms sometimes follow their prey north. These incursions are rarer than frostwalker crossings and far more destructive when they happen. A single large wyrm can gut a fishing village in minutes.
 
@@ -87,3 +87,6 @@ How ice wyrms and frostwalkers relate is not clear. They do not interact. A wyrm
 **The Frozen Ship**: A trading vessel was found frozen into the strait ice, its crew dead and partly eaten. The attack pattern points to an ice wyrm, but the ship was in water that should have been too warm for one. Something brought the cold with it.
 
 **The Tame Wyrm**: Rumors persist of a Fengruk exile in the Pale Peaks who has somehow tamed a small ice wyrm and uses it as a mount or guard beast. The Council dismisses this as impossible. Several merchants swear they have seen it.
+
+<!-- author-notes -->
+- Changed fact: volcanic heat keeps the ground in the passes below Azanfrain unfrozen in most winters. The Pale Peaks join the Bellowing Mountains by land, as painted, and the page used to give only the open strait as the barrier.

@@ -19,7 +19,7 @@ traits:
   - name: "Fresh-Line Sense"
     text: "The cleftwretch can sense fresh blood and exposed tissue within 1 mile through the stone and stone-smell it carries."
   - name: "Seam-Fleet Body"
-    text: "The cleftwretch can move through a narrow crack half its size without extra movement cost and ignores inverted pull in the deep roads."
+    text: "The cleftwretch can move through a narrow crack half its size without extra movement cost."
 actions:
   - name: "Bite"
     text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage. If the target is a creature with more than 10 hit points, the cleftwretch has advantage on its next attack against it before the creature escapes the seam line."

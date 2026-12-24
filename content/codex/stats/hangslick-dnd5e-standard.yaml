@@ -23,9 +23,9 @@ languages: ["—"]
 cr: 8
 traits:
   - name: "Buoyant Cling"
-    text: "The Hangslick is made of sky-stone and pulls toward the underside, not away from it. It can climb and rest on the underside of the slab and on overhangs as easily as on a floor, moving along inverted surfaces at its full speed without a check, and it never falls toward the drop while in contact with sky-stone."
+    text: "The Hangslick is made of sky-stone, which pulls upward. It can climb and rest on the underside of a floating island and on overhangs as easily as on a floor, moving along them at its full speed without a check, and it never falls while in contact with sky-stone."
   - name: "Corrosive Form"
-    text: "A creature that touches the Hangslick or hits it with a melee attack while within 5 feet of it takes 4 (1d8) acid damage. Any nonmagical weapon that hits the Hangslick corrodes — a melee weapon takes a permanent and cumulative -1 penalty to damage rolls, and ammunition is destroyed after dealing damage. The slick eats through 2 inches of sky-stone, nonmagical metal, or wood each round it remains in contact, which is how it hollows an anchor-shelf from within."
+    text: "A creature that touches the Hangslick or hits it with a melee attack while within 5 feet of it takes 4 (1d8) acid damage. Any nonmagical weapon that hits the Hangslick corrodes — a melee weapon takes a permanent and cumulative -1 penalty to damage rolls, and ammunition is destroyed after dealing damage. The acid damages weapons and armor only in a fight. When the Hangslick feeds, it dissolves about 6 inches of sky-stone a day and leaves clamps and chains unharmed."
   - name: "Amorphous"
     text: "The Hangslick can move through a space as narrow as 1 inch wide without squeezing, weeping up into clamp-seams and crust-pockets."
   - name: "Split"

@@ -25,9 +25,11 @@ The southernmost and most isolated of the Kingdoms of Fire. While other kingdoms
 
 #### Position and Borders
 
-Wadiyah occupies the southern tip of the Neferati peninsula:
+Wadiyah lies along the southwestern side of the Neferati peninsula:
 - **North**: Gissemari
-- **South, East, and West**: Open ocean
+- **East**: The Kana Jakel Mountains
+- **South**: The foothills of the Kana Jakel Mountains
+- **West**: The Bay of Wizards
 
 The most isolated of the four kingdoms, separated from the others by mountains and distance. This isolation has bred independence, and resentment.
 
@@ -45,7 +47,7 @@ This shapes Wadiyah's culture. Where other kingdoms have tamed their flames, Wad
 
 The harshest of the four kingdoms—volcanic soil, limited rainfall, and thermal vents that make parts of the landscape literally uninhabitable. The population clusters in the few areas where the earth's heat doesn't seep through.
 
-The southern coast is dramatic: black volcanic cliffs dropping into crashing waves, geysers of steam rising from the water where hot rock meets cold ocean, and the ever-present smell of sulfur.
+On the Bay of Wizards, black volcanic cliffs drop into the waves. Steam rises where the cold water strikes hot rock, and the shore smells of sulfur.
 
 Outsiders find Wadiyah uncomfortable at best, dangerous at worst. The Wadiyans find it home.
 
@@ -57,7 +59,7 @@ Khalira is passionate even by Neferati standards—fierce, impatient, and absolu
 
 **Appearance**: Striking rather than beautiful. Bright red skin that seems to genuinely flicker with inner fire. Sharp features, short-cropped hair, and eyes that blaze with intensity. She carries herself like a weapon waiting to be used.
 
-**Philosophy**: The Neferati created Tarkhon. The humans stole it. Every day the Evertorch burns in Tarkhetan is an insult to Neferati honor. Accommodation is surrender. Patience is cowardice. The fire kingdoms have the power to take back what's theirs. They lack only the will.
+**Philosophy**: The Neferati created Tarkhon. The humans stole it. Every day Tarkhetan keeps the Evertorch is an insult to Neferati honor. Accommodation is surrender. Patience is cowardice. The fire kingdoms have the power to take back what's theirs. They lack only the will.
 
 **Role in the Council**: The voice of confrontation. Khalira pushes for action: demanding the Evertorch's return, threatening withdrawal from Tarkhon, proposing alliances with Tarkhon's enemies. The other monarchs have spent considerable effort restraining her.
 
@@ -105,4 +107,8 @@ Unlike the other kingdoms, Wadiyah's military isn't defensive. It's built to att
 
 **With Gissemari**: Cold. Prince-Consort Vhelan's artistic focus seems frivolous to Khalira. She has no use for beauty that doesn't serve the cause.
 
-**With Tarkhon**: None. Wadiyah has no diplomatic relationship with Tarkhetan, no merchants in its markets, no presence at court. Khalira refuses to engage with the thieves who stole the Neferati empire.
+**With Tarkhon**: Khalira has cut back direct contact with Tarkhetan. Wadiyah still pays tribute and deals with the empire through the Council of Four Flames, but it keeps no merchants in the capital's markets and no representative at court.
+
+<!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
+- The eastern side is mountains on the map (the Kana Jakel range), not coast.

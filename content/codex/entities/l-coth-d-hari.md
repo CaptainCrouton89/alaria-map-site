@@ -8,7 +8,7 @@ zoomLevel: 3
 sources: ["all_sections_formatted/Aboyinzu.md#L3584"]
 relations:
   - { rel: spatial, kind: within, target: "1806" }
-  - { rel: spatial, kind: borders, target: "1821", note: "south, across Farthing Inlet" }
+  - { rel: spatial, kind: borders, target: "1821", note: "south, between Breathless Bay and Farthing Inlet" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-gamori" }
 review:
   aiWritten: true
@@ -23,7 +23,7 @@ The northern peninsula of the Elder Wilds, a multi-lobed landmass of dense jungl
 L'Coth D'hari comprises several forested peninsulas separated by:
 - **Breathless Bay**: The western inlet, fog-shrouded and still
 - **Paradise Inlet**: The central waterway dividing the main lobes
-- **Farthing Inlet**: The southern boundary separating L'Coth D'hari from the Apelands
+- **Farthing Inlet**: The inlet between the Apelands and Bloodwood, farther south
 
 The entire territory is densely forested with minimal clearings. Outsiders find navigation nearly impossible without guides.
 

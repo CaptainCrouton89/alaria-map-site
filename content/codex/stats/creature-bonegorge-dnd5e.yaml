@@ -19,7 +19,7 @@ traits:
   - name: "Pack Tactics"
     text: "The bonegorge has advantage on an attack roll against a creature if at least one of the bonegorge's allies is within 5 feet of the creature and the ally isn't incapacitated."
   - name: "Carrion Sense"
-    text: "The bonegorge can pinpoint, by scent and the tremor of scavenging, the site of any large carcass within 5 miles. A muster of them over a kill is the most reliable death-sign in the Wastes."
+    text: "The bonegorge can pinpoint, by scent and the tremor of scavenging, the site of any large carcass within 5 miles. A muster of them over a kill is the most reliable death-sign in Al G'hesh."
   - name: "Bone-Cracker"
     text: "The bonegorge's bite deals double damage to objects and to a creature's remains, and it has advantage on Strength checks made to drag or break apart a carcass."
 actions:

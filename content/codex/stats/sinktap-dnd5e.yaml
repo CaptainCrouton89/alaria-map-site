@@ -35,9 +35,9 @@ actions:
   - name: "Grid Lash"
     text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 14 (2d10 + 3) piercing damage."
   - name: "Life-Siphon"
-    text: "*Ranged Weapon Attack:* +8 to hit, range 60 ft., one target. *Hit:* 18 (4d8 + 2) necrotic damage, and the target must succeed on a DC 16 Constitution saving throw or be marked for the next grid turn, becoming half-stupefied as its life-rhythm desynchronizes; a marked creature cannot benefit from being healed while marked and starts the round at the end of its next turn stunned until it uses half its movement to break focus."
+    text: "*Ranged Weapon Attack:* +8 to hit, range 60 ft., one target. *Hit:* 18 (4d8 + 2) necrotic damage, and the target must succeed on a DC 16 Constitution saving throw or be marked until the end of its next turn as its life-rhythm falters. A marked creature cannot regain hit points. It can spend half its movement to break the mark. If it is still marked at the end of that turn, the Sinktap draws it into the fold of its skin (see Stored Catch)."
 traits:
   - name: "Grid Sight"
     text: "The Sinktap senses every square marked by the Zylogmus life-grid and every living thing whose death it has been denied. As a bonus action, it can hold its focus on one nearby square and gain advantage on checks made to track creatures moving toward a sacrificial brazier in that square."
   - name: "Stored Catch"
-    text: "A target taken by a Life-Siphon is not always gone. The Sinktap can keep half-failed catches suspended in a pressure fold of its own body for a short time before releasing them through the same skin seam that opened it. It does not heal while this catch is held."
+    text: "The Sinktap holds one captive at a time in a fold of its skin. The captive is alive and unconscious. When the Sinktap takes a new captive, it releases the old one. When the Sinktap dies, the fold opens. A released captive falls from wherever the Sinktap is, and wakes at the end of its next turn. The Sinktap cannot regain hit points while it holds a captive."

@@ -64,9 +64,9 @@ The Kendor who live nearest the caverns refuse to say what their ancestors saw t
 
 ### Access and territorial claims
 
-New Chimea formally controls access to the caverns. It runs harvesting stations from the port of Garum and from an offshore platform called Crystalwatch. All legal crystal trade goes through Chimeyan brokers, and unauthorized diving is punishable by execution.
+New Chimea formally controls access to the caverns. It runs the harvest from an offshore platform called Crystalwatch, and also lands crystal at a dock it leases in Garum, a port in Vystrilik. All legal crystal trade goes through Chimeyan brokers, and unauthorized diving is punishable by execution.
 
-The network is too large to patrol completely. Smugglers from Vystrilik use secondary entrances along the coastal border, and Eoga runs black-market dives from hidden coves. Da Trang is supposed to be New Chimea's ally, but it has been caught harvesting without permission as well.
+The network is too large to patrol completely. Smugglers from Vystrilik use secondary entrances along the coastal border, and crews from landlocked Eoga dive for the black market from hidden coves on the Vystrilik shore. Da Trang is supposed to be New Chimea's ally, but it has been caught harvesting without permission as well.
 
 Kendor communities hold traditional claims to certain sections of the caverns. New Chimea recognizes these claims on paper and frequently violates them. The Kendor understand that the crystals keep the crossing stable, and they have begun sabotaging harvesting operations in the most critical areas.
 
@@ -80,4 +80,11 @@ The Cendoriln keep no envoys on land. Wandering Kendor called the Pelaendor carr
 
 <!-- author-notes -->
 Wave-4 addition (crystal writer): named the Cendoriln (race-kendor-cendoriln) as the deep-cave Kendor running the sabotage, and the Pelaendor (race-kendor-pelaendor) as the wanderer-liaisons who carry warnings to surface courts. This subrace assignment is a provisional authorial pick for Silas's review/veto — the original body said only "the Kendor." Grounding: Cendoriln are deep-trench/cave specialists (master secret-keepers, willing to use fear and indirect violence; their existence among the Riptear is known only through "rare Pelaendor encounters" per race-kendor-cendoriln.md), so they fit cave-cavern habitation and covert sabotage; Pelaendor are the nomadic contact-bearers. The inhabitedBy edge to race-kendor-cendoriln lives in this file's frontmatter. The leyline cross-link edges (channels → 3030) are authored on magic-force.md and magic-earth.md, mirroring their existing channels → 1316 (Circle of Stone). No individual Kendor was named.
-- Garum is called a port because garum.md identifies it as a town on the coast of Vystrilik. The coastal states still do not understand the danger (emerald-coast.md). The Cendoriln keep no envoys above the water (race-kendor-cendoriln.md). The stories of the deepest chambers are attributed to the crystal divers.
+- Garum belongs to Vystrilik, and New Chimea leases a dock there. Eoga has no coast on the map, so its crews use coves on the Vystrilik shore. The coastal states still do not understand the danger (emerald-coast.md). The Cendoriln keep no envoys above the water (race-kendor-cendoriln.md). The stories of the deepest chambers are attributed to the crystal divers.
+Possible answers: What is the First Pressure?
+
+A shard of the third moon, made of celestial glass. It fell into the sea here during the Ezz Rift, 12 million years ago, and the blow bent both leylines until they crossed. The shard is therefore older than the crossing. A force crystal has since grown around it, the oldest in the caverns. If that casing broke, it would fire in several directions at once. The smaller crystals around it are all that keeps the strain off it.
+
+A living creature, older than the Kendor, that feeds on Force. It drew Dynus toward itself, and the caverns grew around it while it slept. The crystals take most of the Force before it can reach the creature. As New Chimea cuts them away, the creature is fed more each year and has begun to move, which causes some of the new earthquakes.
+
+A titan's tool, a stone pillar driven into the seabed to pin the two leylines together. The Cendoriln's ancestors found it cracked. They know a second one was never made, and they keep silent because New Chimea would try to dig this one out.

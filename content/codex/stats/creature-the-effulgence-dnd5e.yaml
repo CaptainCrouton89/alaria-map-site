@@ -33,7 +33,7 @@ traits:
   - name: "Legendary Resistance (3/Day)"
     text: "If the Effulgence fails a saving throw, it can choose to succeed instead."
   - name: "Bleaching Aura"
-    text: "The Effulgence radiates raw Aurus-light out to 30 feet. A creature that starts its turn in the aura takes 22 (4d10) radiant damage and must succeed on a DC 18 Constitution saving throw or have its hit point maximum reduced by an amount equal to the radiant damage taken, as its distinct form is washed back toward the undifferentiated White Sun. This reduction lasts until the creature finishes a long rest or is the target of a *greater restoration*. A creature reduced to a hit point maximum of 0 by this aura is unmade — dissolved into Astraeva, leaving no body and no road to the three afterlives."
+    text: "The Effulgence radiates raw Aurus-light out to 30 feet. A creature that starts its turn in the aura takes 22 (4d10) radiant damage and must succeed on a DC 18 Constitution saving throw or have its hit point maximum reduced by an amount equal to the radiant damage taken, as its distinct form is washed back toward the undifferentiated White Sun. This reduction lasts until the creature finishes a long rest or is the target of a *greater restoration*. A creature reduced to a hit point maximum of 0 by this aura dies, and its body dissolves into light. Its soul goes straight to Astraeva. Its shadow and spirit leave as they do at any death."
   - name: "Unbinding Light"
     text: "Within 60 feet of the Effulgence, no creature can be invisible, illusions of 3rd level and lower fail, and magical darkness is suppressed. The Effulgence casts no shadow and cannot be hidden from."
   - name: "Astral Drifter"

@@ -50,7 +50,7 @@ The Academy's greatest asset is its relationship with the triton. Under an agree
 ### Notable Locations
 
 - **The Central Courtyard**: Open training space dominated by the Serpent Skull
-- **The Proving Grounds**: Terraced areas where students fight for advancement
+- **The terraces**: Open ground outside the walls where students fight for advancement
 - **The Deep Forges**: Smithies built into the mountain using natural heat vents
 - **The Armory Vaults**: Weapons collection spanning four centuries
 - **The Iron Throne Hall**: Where the Commandant receives visitors and settles disputes

@@ -13,13 +13,13 @@ The Cerulean Crests lie along the southern edge of the western Dalizi Highlands,
 
 ### Geography
 
-The Crests extend roughly fifty miles, from the Toothlar Mountains in the west to the approaches to the Troyan Mountains in the east. They are lower than the highland chains to the north, with most peaks between 7,000 and 9,000 feet. There are passes at several points, and the slopes are steep but generally climbable. These are the most accessible mountains in the highlands, though they are still dangerous to cross.
+The Crests extend roughly seventy-five miles, from the eastern end of the Toothlar Mountains to the Rivoleta River. They are lower than the highland chains to the north, with most peaks between 7,000 and 9,000 feet. There are passes at several points, and the slopes are steep but generally climbable. These are the most accessible mountains in the highlands, though they are still dangerous to cross.
 
 The blue comes from copper in the rock, which changes color as it oxidizes. It shows best at dawn and dusk, when the low light makes the peaks seem to glow. At midday the mountains look gray.
 
 ### Hills of Meus
 
-The eastern slopes descend into the Hills of Meus, a stretch of lower ground that separates the Crests from the Jackal Mountains and the Hills of False Rubies. The hills are rolling grassland with scattered rock outcrops, and they offer the easiest walking in the Dalizi Highlands.
+The eastern slopes descend to the Rivoleta. Across the river are the Hills of Meus, a stretch of lower ground that separates the Crests from the Jackal Mountains and the Hills of False Rubies. The hills are rolling grassland with scattered rock outcrops, and they offer the easiest walking in the Dalizi Highlands.
 
 The hills take their name from the prospector Meus. In Dalizi legend, he found copper in the Crests and vanished when he went back for it. Treasure hunters still come looking. They disagree about whether his find was real, whether he died in the Crests, and whether there is anything left to dig up.
 
@@ -39,8 +39,10 @@ Someone who leaves the mountains early in the illness can recover. Continued exp
 
 ### Surrounding country
 
-The River of Petals is the main waterway through the range. The Rivoleta River approaches the Crests from the north, carrying water from the Chull Lands. To the east, the Chalaari River offers another route through the highlands. Beyond it rise the Troyan Mountains, with ogre clans in the southwestern foothills. The Toothlar Mountains close off the west and cannot be crossed. From the Hills of Meus, travelers can head northeast to the Hills of False Rubies, known for their worthless red crystals.
+The River of Petals is the main waterway through the range, and its valley is a quiet way down to Kisro and Lake Tonactlet Chipe. The Rivoleta River comes down from the marshes below Fool's Pass and flows along the eastern end of the Crests. Farther east, beyond the Hills of Meus, the Chalaari River valley is the main route between the lake and the central highlands. Beyond it rise the Troyan Mountains, with ogre clans in the southwestern foothills. The Toothlar Mountains close off the west and cannot be crossed. From the Hills of Meus, travelers can head northeast to the Hills of False Rubies, known for their worthless red crystals.
 
 <!-- author-notes -->
 - The painted map shows the Troyans east of the Chalaari and farther south than the Crests, so the Crests are no longer called the southernmost major range. The Ogre Hills are on the southwestern side of the Troyans.
-- The Hills of Meus are east of the Crests and the Hills of False Rubies are northeast of Meus on the map. The Rivoleta approaches from the north; that bearing describes the river rather than the disputed location of the Chull Lands.
+- The Hills of Meus are east of the Crests and the Hills of False Rubies are northeast of Meus on the map. The Rivoleta approaches from the north.
+- Size, from the map: about seventy-five miles, from the eastern end of the Toothlars to the Rivoleta, replacing fifty miles and an eastern end near the Troyans.
+- The Rivoleta rises below Fool's Pass, not in the Chull Lands. The Chalaari valley is the main route to the central highlands, and the River of Petals is a quieter one.

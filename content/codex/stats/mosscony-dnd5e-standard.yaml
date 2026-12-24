@@ -2,19 +2,19 @@ id: mosscony-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Mosscony"
-subtitle: "Medium beast, unaligned"
+subtitle: "Tiny beast, unaligned"
 defense:
   ac: 13
   acSource: "natural agility"
-  hp: 39
-  hitDice: "6d8 + 12"
+  hp: 27
+  hitDice: "6d4 + 12"
   speed: { walk: 40, climb: 30 }
 abilities: { str: 13, dex: 15, con: 14, int: 3, wis: 13, cha: 6 }
 saves: { dex: 4 }
 skills: { athletics: 3, perception: 3 }
 senses: { darkvision: 60, passivePerception: 13 }
 languages: ["—"]
-cr: 1
+cr: 0.5
 traits:
   - name: "Sure-Footed"
     text: "The mosscony has advantage on saving throws against being knocked prone. Difficult terrain composed of rock or scree costs it no extra movement, and it can climb sheer rock at its climb speed."

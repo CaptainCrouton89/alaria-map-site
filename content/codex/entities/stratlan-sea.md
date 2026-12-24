@@ -55,6 +55,20 @@ Every so often, someone funds an expedition to find out what lies beyond. None t
 <!-- author-notes -->
 - East border corrected from the Cliffs of Shondromos to the Cliffs of Syquindonos. `cliffs-of-shondromos` was moved to match the drawn map and is now east of Kettle Bay, and `cliffs-of-syquindonos` gives the Stratlan as the open water to its west.
 - The page used to say that expeditions don't return, and also quoted explorers who had returned. It now says that none returned from past the known distance (about 500 miles).
-- What canon says about the missing ships: crossing the world's outer edge in any direction leads into Celestia, at the mirrored counterpart of the crossing point (`plane-celestia`, `overview-cosmology`). Return needs a soul or shadow anchor kept on the material side. That would explain ships that reach the edge. Still to be decided: whether the edge is close enough to account for every loss past 500 miles, and what causes the Last Light and the compass and star changes.
+- What canon says about the missing ships: crossing the world's outer edge in any direction leads into Celestia, at the mirrored counterpart of the crossing point (`plane-celestia`, `overview-cosmology`). Return needs a soul or shadow anchor kept on the material side. That would explain ships that reach the edge.
 - The five explanations and the bottomless sea are sailors' beliefs. The Material Plane is a slab of finite thickness, so the sea does have a bottom.
 - `creature-bellgulf` has bellgulfs returning scarred from the Stratlan and hints at a deep predator there. The lifeless water here is what crews have seen from the surface.
+
+Possible answers: what causes the Last Light
+
+The limit of Bryn's light, which falls on the world the way a lamp's does. Nothing grows past it for the same reason.
+
+The sky of Celestia, seen from close to the world's edge. Crews who sail on cross over alive and can't get back, because they left no anchor behind.
+
+A Dark leyline that surfaces in the seabed. Lanterns dim there too, and a ship that sails around it finds ordinary daylight on the other side.
+
+Possible answers: what changes the compass and the stars
+
+Two ordinary causes. A magnetic fragment of the third moon lies on the seabed, like the one at Selengreyb, and pulls the needle. The world is flat, so sailing hundreds of miles west changes which stars are overhead.
+
+The nearness of Celestia causes both. The unfamiliar constellations are Celestia's, and the needle is pointing at the crossing.

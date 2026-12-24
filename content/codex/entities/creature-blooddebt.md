@@ -19,7 +19,7 @@ review:
 ### Apex consequence
 Blooddebt is the final weight of a dead debt-line. It arrives after repeated failures stack and makes the corridor itself untradeable.
 
-A blooddebt drags marked bodies together and turns every bypass into a funnel. The creature uses one broad corridor as if it were a lock and closes routes that should still be open.
+A blooddebt drags marked bodies together and turns every bypass into a funnel. Its mark is the scent of a blood debt, which lasts a minute and puts nobody in debt. The creature uses one broad corridor as if it were a lock and closes routes that should still be open.
 
 ### Difference from the pact node
 Bloodpact makes the first tally and keeps marks moving. Blooddebt consumes marked movement at lair scale and turns a single crossing into a region-level hazard.

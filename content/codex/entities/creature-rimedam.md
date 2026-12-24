@@ -11,12 +11,12 @@ statblocks:
   - { id: rimedam-dnd5e-standard, system: dnd5e, label: "Standard", cr: 9 }
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-void", note: "its hunger is the Nilus principle of absence turned on heat — it unmakes the warmth in a thing, the way a void-pocket unmakes a flame" }
-  - { rel: cosmology, kind: inhabits, target: "plane-astral-plane", note: "endemic to the lightless underbelly of the astral islands, where Aurus never reaches and the only warmth is what moors there" }
+  - { rel: cosmology, kind: inhabits, target: "plane-astral-plane", note: "endemic to the lightless underbelly of the astral islands, where Aurus never reaches; it hunts moored crews and nests above warm forge-hearths" }
 review:
   aiWritten: false
   action: keep
 ---
-Warmth is the rarest thing on the underside of the sky, and a Rimedam is the predator that grew up to take it. The underbelly of the astral islands is a country the White Sun never touches — Aurus lights the open astral sea and the upper crusts, and none of that light bends round to the dark rock beneath, so the underside is cold the way the gaps between stars are cold, and nothing warm crosses it except the ships. A moored hull is a furnace down there. Galley-fire, the heat of forty bodies, a lamp, a banked forge — to a Rimedam, hanging in the lightless rock above the lanes, a moored ship is a coal dropped into a midnight field, and it comes down the underside toward that one warm thing and it drinks the warmth out of it until the ship is as cold as the rock and the crew are frost inside their coats.
+Warmth is the rarest thing on the underside of the sky, and a Rimedam is the predator that grew up to take it. The underbelly of the astral islands is a country the White Sun never touches — Aurus lights the open astral sea and the upper crusts, and none of that light bends round to the dark rock beneath, so the underside is cold the way the gaps between stars are cold, and nothing warm crosses it except the ships. Ships can moor only under the few islands that dip into the low currents. A moored hull is a furnace down there. Galley-fire, the heat of forty bodies, a lamp, a banked forge — to a Rimedam, hanging in the lightless rock above the lanes, a moored ship is a coal dropped into a midnight field, and it comes down the underside toward that one warm thing and it drinks the warmth out of it until the ship is as cold as the rock and the crew are frost inside their coats.
 
 ### How it finds the warm
 
@@ -61,3 +61,4 @@ EDGES (two; one-direction, reverse computes):
 NAME: "Rimedam" — rime (the frost it leaves where it drinks warmth) + dam (a brooding mother — the matriarch). Compound head -dam, FRESH (0 corpus uses), ledger-appended; grep-clean (rimedam = 0). Not a reserved/at-2 head.
 
 ROLE/STAT: role leader (sustains + buffs the brood; Killing Cold area; Heat Drain). CR9, PB+4, Large aberration. SRD analog: a CR9 aberration chassis (nabassu/cloaker-scaled) reflavored to a void warmth-negator with blindsight-by-heat. Statlint --strict computed by hand, target ok:true / 0 warnings.
+- Ships reach only the few islands whose undersides dip into the transitional zone (plane-celestial-forges). Rimedams that meet crews live under those.

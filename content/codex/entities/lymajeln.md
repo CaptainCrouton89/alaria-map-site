@@ -6,5 +6,5 @@ blurb: ""
 coordinates: [140.09, 149.16]
 zoomLevel: 5
 relations:
-  - { rel: spatial, kind: within, target: "1150" }
+  - { rel: spatial, kind: within, target: "1022" }
 ---

@@ -19,7 +19,7 @@ A skirlwing is a finger-long steppe insect that spends most of its life undergro
 
 ### The front
 
-A risen brood is not a cloud that drifts. It is a wall that travels. The skirlwings climb the constant wind of the Steppe of Aziirn — east in the warm season, north in the cold — and ride it as a moving front that can run a hundred miles before it spends itself, stripping the grass to bare dirt in the breadth it crosses. Behind the front the plains are brown stubble and root. Ahead of it the herds are already running. A column of riders caught in the open when the front arrives loses the day: the air goes solid with insects, mounts blind and bolt, and the noise alone is enough to break a line that has held against worse.
+A risen brood is not a cloud that drifts. It is a wall that travels. The skirlwings climb the constant wind of the Steppe of Aziirn — which blows from the east in the warm season and from the north in the cold — and ride it as a moving front that can run a hundred miles before it spends itself, stripping the grass to bare dirt in the breadth it crosses. Behind the front the plains are brown stubble and root. Ahead of it the herds are already running. A column of riders caught in the open when the front arrives loses the day: the air goes solid with insects, mounts blind and bolt, and the noise alone is enough to break a line that has held against worse.
 
 The noise is the half of it the name keeps. A massed brood skirls — a shrill, scraping din off a million wings that rises ahead of the front like weather and carries for miles across flat country, loud enough up close to deafen and to send a horse past any hand on its reins. The nomads hear it before they see anything, and what they do next is the whole of staying alive out here.
 
@@ -56,3 +56,4 @@ RESOLUTION BEAT — none of the four banned beats (§9). The "resolution" is rea
 EDGE (one only, one direction; reverse computes): culture/originatedIn → 1141 (Steppe of Aziirn). Verified target resolves to steppe-of-aziirn.md. Reverse NOT authored. No creature currently originatedIn 1141, so this also fills an empty anchor.
 
 NAME — "skirlwing": skirl (a shrill, scraping wail — the swarm's signature deafening din, also the sound of wind) + wing. grep-collision-checked clean. -wing is not a reserved compound head; it is the only batch name using it (the other four use -lope, none, -jack, -strider). NO scholar hedges, no boldface, straight quotes, no rule-of-three triads. Statblock validated at 0 statlint warnings (skirlwing-dnd5e-swarm).
+- The wind blows from the east in the warm season and from the north in the cold, matching `steppe-of-aziirn`, so a brood travels west or south.

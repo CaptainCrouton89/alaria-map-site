@@ -12,10 +12,8 @@ defense:
 abilities: { str: 21, dex: 8, con: 20, int: 3, wis: 11, cha: 5 }
 saves: { str: 8, con: 8 }
 skills: { athletics: 8, perception: 3 }
-damageImmunities:
-  - "fire"
 damageResistances:
-  - "necrotic, poison"
+  - "fire, necrotic, poison"
 conditionImmunities:
   - "frightened"
   - "exhaustion"
@@ -26,8 +24,8 @@ cr: 8
 traits:
   - name: "Wasting Glow"
     text: "The radiation soaked into the scoryn's fused parts never settles. Any creature that starts its turn within 10 feet of the scoryn must succeed on a DC 16 Constitution saving throw, taking 7 (2d6) necrotic damage on a failed save, or half as much on a successful one."
-  - name: "Underside Grip"
-    text: "The scoryn clings to the slab's underside against the pull that wants to drop it toward Malstaris. It can move across walls, overhangs, and ceilings — and along the underside itself — without an ability check, and it has advantage on saving throws against being pushed or knocked prone, including by the Wastes' daily tornadoes."
+  - name: "Rock Grip"
+    text: "The scoryn keeps its claws hooked into the rock. It can move across walls, overhangs, and ceilings without an ability check, and it has advantage on saving throws against being pushed or knocked prone, including by the Wastes' daily tornadoes."
   - name: "Grafted Frame"
     text: "The scoryn is welded from parts that never belonged to one animal, with no single arrangement of vitals to find. It can't be critically hit; an attack that would score a critical hit against it deals only its normal damage."
 actions:

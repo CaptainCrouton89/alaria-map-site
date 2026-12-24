@@ -48,7 +48,7 @@ She stays loyal enough to avoid the empire's displeasure and independent enough 
 
 ### The Astrellans
 
-Most Astrellans are human, with smaller numbers of Craven and other peoples. They share Nektuna's language, customs and religion, which centers on the Evertorch in Tarkhetan. Even so, they call themselves Astrellans and do not consider themselves Nektunans.
+Most Astrellans are human, with smaller numbers of Craven and other peoples. They share Nektuna's language, customs and religion, which centers on the Evertorch beyond Kisne. Even so, they call themselves Astrellans and do not consider themselves Nektunans.
 
 Some of them quietly resent being vassals, above all the old noble families, who have not forgotten that Astrelle was once independent. Most people have adapted. They benefit from the trade terms, and they know that open defiance would be a catastrophe.
 
@@ -57,3 +57,6 @@ Some of them quietly resent being vassals, above all the old noble families, who
 Astrelle lives mainly by farming olives, grapes for wine, and grain. Fishing and minor trade add to that, and the fortresses bring in some business. The large profits are made across the water in Tarkhetan.
 
 Astrellans complain that they do the work while Nektuna takes the profit, and they are largely right. They also admit that without Nektuna's protection, some other power would take over both the work and the profit.
+
+<!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.

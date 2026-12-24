@@ -16,8 +16,8 @@ senses: { darkvision: 60, passivePerception: 16 }
 languages: ["—"]
 cr: 8
 traits:
-  - name: "Debt Ledger"
-    text: "Bloodpact keeps a visible mark on each creature it damages with its Debt Lash. A marked creature cannot reduce its debt-mark damage by half through healing until it completes a full hour outside Phlethageros for this pact event."
+  - name: "Blood Tally"
+    text: "Bloodpact leaves a visible mark on each creature it damages with its Blood Lash. The mark carries the scent of a blood debt, and seamstalkers hunt whoever bears it. It is not a debt, and a Debtpurge ignores it. A marked creature regains only half the usual hit points from healing while the mark lasts."
   - name: "Line Pulse"
     text: "As a bonus action, Bloodpact makes all marked creatures in 30 feet feel the nearest debt line. Each mark has disadvantage on checks made to hide while the mark lasts."
   - name: "Seambound"
@@ -26,6 +26,6 @@ actions:
   - name: "Multiattack"
     text: "The bloodpact makes two Blood Lash attacks."
   - name: "Blood Lash"
-    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 14 (2d8 + 5) necrotic damage, and the target gains a debt mark for 1 hour. A marked creature cannot take a short rest until the mark is removed or it pays one point of hit point maximum per round as a forced ritual at the source of this creature's current line."
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 14 (2d8 + 5) necrotic damage, and the target is marked for 1 hour (see Blood Tally). A marked creature cannot take a short rest until the mark is removed or it pays one point of hit point maximum per round as a forced ritual at the source of this creature's current line."
   - name: "Debt Pulse"
     text: "*Area Attack:* each creature marked by Bloodpact in a 20-foot radius must make a DC 15 Constitution saving throw, taking 21 (6d6) necrotic damage on a failure, or half as much damage on a success. A marked creature is also pushed 10 ft. toward the nearest corridor wall."

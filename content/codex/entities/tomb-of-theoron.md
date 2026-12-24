@@ -2,13 +2,13 @@
 id: "360"
 name: "Tomb of Theoron"
 entityType: ruins
-blurb: "The burial complex of King Theoron III, last ruler of the Kingdom of Theoron, lies in the Winger Mountains—one of the few locations within the…"
+blurb: "Krell workers circle the tomb of King Theoron III at the southwestern end of the Winger Mountains. They never enter it."
 coordinates: [544, 281]
 zoomLevel: 5
 tags: ["ruins", "poi", "ve", "krell"]
 sources: ["all_sections_formatted/Ve.md#L3163"]
 relations:
-  - { rel: spatial, kind: within, target: "114" }
+  - { rel: spatial, kind: within, target: "376" }
 ---
 The burial complex of King Theoron III, last ruler of the Kingdom of Theoron, lies in the Winger Mountains, one of the few locations within the Krell Lands where the insects maintain visible interest without apparent purpose. Workers patrol the tomb's perimeter endlessly, circling but never entering.
 
@@ -18,7 +18,7 @@ The Kingdom of Theoron ruled the central Krell Lands for three centuries before 
 
 King Theoron III, the kingdom's final ruler, spent the last decades of his reign constructing his tomb. He drew on the kingdom's treasury, its magical resources, and rumors say darker sources to create a burial complex unlike any in Ve. The project was still incomplete when the Krell arrived.
 
-Theoron III died during the evacuation, attempting to reach his unfinished tomb rather than fleeing west with the refugees. His body was reportedly recovered by loyalists who completed the internment according to his wishes—though how they managed this during a Krell swarm remains unexplained.
+Theoron III died during the evacuation, attempting to reach his unfinished tomb rather than fleeing west with the refugees. His body was reportedly recovered by loyalists who completed the interment according to his wishes—though how they managed this during a Krell swarm remains unexplained.
 
 ### The Complex
 
@@ -41,11 +41,11 @@ The grimoire attracts the most scholarly interest. Pre-Consumption Theoron was k
 
 ### The Krell Behavior
 
-What makes the Tomb of Theoron unique: the Krell pay attention to it.
+The Krell ignore most of the ruins in their territory, but they pay attention to the Tomb of Theoron.
 
 Worker patrols circle the complex's perimeter in regular, organized circuits that continue day and night, unlike the random scouting typical elsewhere. They don't approach the entrance. They don't attempt to excavate. They simply... watch.
 
-This behavior has continued for as long as observers have monitored the site. The Krell show no such interest in any other ruin within their territory.
+This behavior has continued for as long as observers have monitored the site. The only other ruin known to draw such interest is Jaipon, about eighty miles to the northwest, where Krell circle the old city walls, examine the stones, and stay outside.
 
 Theories include:
 
@@ -60,10 +60,10 @@ None of these theories is satisfying. The Krell don't explain themselves.
 
 The Winger Mountains are the safest region within the Krell Lands—the insects avoid the interior for unknown reasons. But reaching the Wingers requires crossing active Krell territory, and the tomb itself lies near enough to the range's edge that the patrol behavior complicates approach.
 
-Successful expeditions have typically:
+Expeditions that reached the entrance have usually taken this route:
 
 1. Traveled through Snakemarsh to avoid the Hardshell hives
-2. Approached the Wingers from the south, where Krell presence is lightest
+2. Followed the western foot of the Wingers south, then turned north toward the tomb where Krell patrols are thinnest
 3. Observed the tomb patrols from concealment to identify gaps in coverage
 4. Attempted entry during patrol transitions
 
@@ -75,8 +75,22 @@ Refugees who escaped the Kingdom of Theoron carried warnings about the tomb. The
 
 "Do not wake the king. Do not take what he took. Do not speak the name he found."
 
-What these warnings mean is unclear. The refugees refuse to elaborate, insisting that some knowledge is better lost. Whether this reflects genuine magical danger or simply cultural trauma from the Consumption, no one can say.
+What these warnings mean is unclear. The families in Garlow refuse to elaborate, insisting that some knowledge is better lost. Whether this reflects genuine magical danger or simply cultural trauma from the Consumption, no one can say.
 
 What is known: every expedition that has confirmed entry to the tomb has disappeared. No bodies recovered. No equipment found. No explanation offered.
 
 The tomb keeps its secrets.
+
+<!-- author-notes -->
+The tomb is within the Winger Mountains (376), at the southwestern end of the range, where the map paints it.
+
+Possible answers: Why do Krell workers circle the Tomb of Theoron?
+The Crown of Binding is still working. Theoron III lies in the vault as an undead king and orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
+The Krell are keeping something in. A queen lost a whole column of workers in the tomb during the Consumption, and they came back out dead and walking. The patrols kill whatever emerges, and they have stopped it from reaching a hive.
+The stone that repels them runs through the tomb's northern wall. A queen has ordered the workers to find a gap in it, and they walk the edge of the painful ground every day to test whether it has moved.
+- The Krell also patrol the walls of Jaipon (jaipon, krell-lands), so the tomb is one of two such ruins.
+Possible answers: What do the warnings mean, how was the king buried, and what happens to the parties who go in?
+
+The name is on the crown. Theoron stole the Crown of Binding from a mountain shrine, and the loyalists carried his body in through a builders' passage that starts at that shrine. Speaking the name engraved on the crown wakes him, a revenant who still means to finish his tomb. He orders whoever read it to stay and work. Two new levels hold the graves of earlier parties, and the last crew is still digging. Someone who stops their ears can reach the vault without hearing the order.
+
+The tomb is a trap set around a stolen idol. The loyalists reached the vault between the Krell scouts and the swarm and sealed themselves in with the king. Theoron had taken a gold idol from a mountain temple and found the god's name on its base. The guardians flank the entrance because the priests used to call them to service by that name, and they seal the doors when they hear it. Lifting the idol releases a counterweight, which raises the king's bier and tips the thieves into a flooded shaft. A party can wedge the counterweight and leave the inscription unread.

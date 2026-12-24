@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion (~3,400 BSD). **Cohort: current.** Shrazvi's pool grew from the Frialve practice of bird-call communication across the upper canopy of Bygos Shemazari — a culture whose social fabric is held together by calls that travel half a mile through leaf cover and need to be answered before the caller's mouth has closed.
 
-**Worshipped by:** The Frialve. Every canopy district answers to a caller whose voice is dedicated to him at the rite of investiture; a Frialve who has been chosen as caller and refused the role has refused the daemon, and is not asked again. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Frialve. Every canopy district answers to a caller whose voice is dedicated to him at the rite of investiture; a Frialve who has been chosen as caller and refused the role has refused the daemon, and is not asked again.
 
 His name is itself a carrying call: the shr- cluster opens, the z-interior projects, the -vi terminal closes cleanly. A whispered name is an outsider's mistake, not a Frialve's. He is a daemon of reach, not speech: of the call that finds its listener, of the answer that does not get lost between branches. A Frialve who shouts and is not answered counts the silence as Shrazvi's judgment, and goes home to consider what they did wrong.
 

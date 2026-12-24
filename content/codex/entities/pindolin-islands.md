@@ -2,7 +2,7 @@
 id: "2306"
 name: "Pindolin Islands"
 entityType: region
-blurb: "A cold, foggy archipelago off the Dragon's Spine Coast, about 800 miles by 500, divided among three dragons and almost empty of people."
+blurb: "A cold, foggy archipelago off the Dragon's Spine Coast, about 1,100 miles from north to south, divided among three dragons and almost empty of people."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2306/banner.webp
 coordinates: [579, 479]
 zoomLevel: 1
@@ -15,18 +15,18 @@ review:
   notes: "Region body coherent and on-theme: archipelago of drowned Dragon's Spine peaks, three-dragon truce, three leylines. Matches NE-SW island chain on map and the 3 dragon member pins. Long but rich worldbuilding, not generic filler."
 relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-oboros-the-cunning" }
-  - { rel: culture, kind: inhabitedBy, target: "creature-elebria" }
+  - { rel: culture, kind: inhabitedBy, target: "2228" }
   - { rel: culture, kind: inhabitedBy, target: "creature-findra-the-glassy-eyed" }
 ---
-The Pindolin Islands are a cold, foggy archipelago off the Dragon's Spine Coast, where the mountain range breaks apart into the sea. They stretch roughly 800 miles from east to west and 500 miles from north to south before giving way to the Abyssal Ocean. Three dragons claim separate territories here, and almost nobody else lives on the islands.
+The Pindolin Islands are a cold, foggy archipelago off the Dragon's Spine Coast, where the mountain range breaks apart into the sea. They form a long arc that leaves the mainland heading northeast and then bends north, roughly 800 miles from east to west and 1,100 miles from north to south, with the Abyssal Ocean beyond. Three dragons claim separate territories here, and almost nobody else lives on the islands.
 
 ### Geography
 
-The islands are the drowned peaks of the Dragon's Spine, the volcanic range that dominates southern Aboyinzu. Ancient earthquakes broke this end of it apart and left the pieces scattered across hundreds of miles of ocean. Some of the islands are over a hundred miles long. Others are rocks that barely clear the waves.
+The islands are the drowned peaks of the Dragon's Spine, the volcanic range that dominates southern Aboyinzu. Ancient earthquakes broke this end of it apart and left the pieces scattered across a thousand miles of ocean. Some of the islands are over a hundred miles long. Others are rocks that barely clear the waves.
 
 The western Pindolins are the larger islands, closest to the mainland, and the straits between them are fairly easy to sail. The few human settlements were founded here, before the dragons made living in the islands impractical.
 
-The central Pindolins are the densest cluster, a maze of channels and hidden coves under heavy fog. Three leylines converge here: Water, Force, and a combined Earth-Fire line that runs south. Sailing these channels would be dangerous even without the dragons.
+The central Pindolins are the densest cluster, a maze of channels and hidden coves under heavy fog. The Water and Earth leylines both run through here from north to south, and the Fire leyline passes close by to the south. Sailing these channels would be dangerous even without the dragons.
 
 In the east the islands thin out and the seabed drops away into deep ocean. Local sailors call this part of the archipelago Nazish, an old word that means roughly "where the map ends."
 
@@ -44,15 +44,15 @@ Oboros, the Cunning, is a blue-scaled Water dragon who lairs in the central isla
 
 Elebria, a lava dragon, claims the volcanic southwestern islands where the Earth and Fire leylines intersect. Lava occasionally reaches the surface there. Her scales shift between black stone and molten orange as her temperature changes. She is the most territorial of the three, and entering her waters is effectively suicide.
 
-The three keep an informal truce because they have nothing to fight over. Their territories and hunting grounds barely touch, and none of them wants what the others have. A new dragon could end that, and so could a leyline that moved. An outside threat might force them to work together or set them against each other.
+The three keep an informal truce because they have nothing to fight over. Their territories and hunting grounds barely touch, and none of them wants what the others have. A new dragon could end the truce. So could a failure of the magic that sustains one of the lairs. An outside threat might force them to work together or set them against each other.
 
 ### The leylines
 
-The Force leyline comes in from the Dragon's Spine mainland and runs through the northeastern islands before it dissipates into the Abyssal Ocean. Along it, objects weigh more or less than they should. Objects can store kinetic energy and stay suspended when they ought to fall. Loose objects occasionally shoot off on their own.
+The Force leyline comes from the Dragon's Spine mainland, crosses open sea, and runs through the northeastern islands before it dissipates into the Abyssal Ocean. Along it, objects weigh more or less than they should. Objects can store kinetic energy and stay suspended when they ought to fall. Loose objects occasionally shoot off on their own.
 
 The Water leyline runs roughly north to south through the central islands. Water near it can flow against both wind and tide, freeze in patches in a warm sea, or boil in a cold one. Water magic is stronger here. Oboros rides the leyline to travel quickly through his territory.
 
-The Earth and Fire leylines enter from the south and grow stronger as they near their intersection in Elebria's territory. They feed the volcanoes, thermal vents, and occasional lava flows there. They also create obsite, a glass-like volcanic stone that holds heat indefinitely.
+The Earth leyline comes down through the central islands and the Fire leyline comes in from the southwest. Both grow stronger as they near their intersection in Elebria's territory. They feed the volcanoes, thermal vents, and occasional lava flows there. They also create obsite, a glass-like volcanic stone that holds heat indefinitely.
 
 Where leylines cross or run close together, their effects combine in ways nobody can predict. The central Pindolins have at least three major convergence zones, and sensible navigators treat all of them as impassable.
 
@@ -106,7 +106,7 @@ Beyond the Fog Wall lie the Empty Islands. Some are large enough to support ecos
 
 ### History
 
-About 600 years ago the kingdom of Vael, which controlled passes through the Dragon's Spine, tried to set up trading posts in the western Pindolins. Most failed within a decade. The survivors fled when the dragon Kanzekill began her rampage on the mainland.
+About 600 years ago the kingdom of Vael, which controlled passes through the Dragon's Spine, tried to set up trading posts in the western Pindolins. Most failed within a decade. A few posts lasted nearly two centuries. The descendants of the first traders abandoned them when Kanzekill attacked Vael on the mainland.
 
 The three dragons arrived between about 500 and 300 years ago. Elebria was first and claimed the volcanic south. Oboros took the central waters perhaps a century later. Findra came last, driven to these shores by whatever blinded her.
 
@@ -115,5 +115,22 @@ No surface nation claims the islands today. The tritons of Vetral hold sovereign
 <!-- author-notes -->
 - This page used to say that no nation claims the Pindolins. `creature-oboros-the-cunning` and `oboros-the-cunning` both describe the Vetralian Treaty, which gives Vetral theoretical sovereignty and Oboros actual control, so the History section now says so.
 - Korvo's surname, the wooden platform, and the three visitors who never stood up come from `dragon-s-spine-coast`.
-- Open: this page has Oboros arriving perhaps a century after Elebria (about 400 years ago). Both Oboros pages give him five centuries in the Pindolins, and Elebria's pages have her arriving first, about five centuries ago.
-- Open: no page says what the Fog Wall is or what happened to the builders on the Nazish islands.
+- Oboros arrived about 400 years ago, a century after Elebria. Both Oboros pages now agree.
+- Size remeasured on the painted map: about 1,100 miles north to south (Findra's island to Elebria's) and 800 east to west. It was given as 800 by 500.
+- Leyline courses follow the map: Water and Earth run north to south, Fire runs southwest to northeast through Elebria's island, and Force crosses only the northern islands.
+
+Possible answers: What is the Fog Wall?
+
+It is a single fog-stalker colony hundreds of miles long. It has grown so large that it no longer hunts single ships. It waits until it has several inside, then closes its denser vapor around all of them. A crew that sails in alone and makes no noise can cross.
+
+Vetral's tritons raised it by working the leylines from the seabed, to keep surface crews off the Abyssal Shelf where the kraken-matriarchs breed. The treaty with Oboros has a clause about it, and he knows the hour each month when the tritons let it thin.
+
+It is steam. The Fire leyline runs on northeast past Elebria's island and surfaces along the edge of the Abyssal Shelf, where it heats the deep water. If the Furnace is cooling because the Fire leyline is weakening, the Fog Wall will thin within a few years.
+
+Possible answers: What happened to the builders on the Empty Islands?
+
+They still live there. They are descendants of the Vaelish traders whose posts failed 600 years ago, and they hide in sea-caves whenever a sail appears, because they believe every ship is looking for the people who fled Kanzekill. The fire pits are warm because the fires were put out an hour earlier.
+
+Silt-singers drew them into the sea. The sound carries through stone, and one mating season it was strong enough that whole villages walked into the water after voices they knew. The next strong season would do the same to an expedition camped there.
+
+Findra took them. She wanted living heartbeats for the Pen and emptied the islands a village at a time over her first century, when she was still building her eyes. A few of their tools hang in her Resonance Chamber.

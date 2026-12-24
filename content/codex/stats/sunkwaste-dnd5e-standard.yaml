@@ -29,6 +29,8 @@ traits:
     text: "The sunkwaste can hold itself motionless beneath the dunes for years, sensing the surface only by tremorsense. A creature on the ground within its tremorsense range that has not detected it is surprised when it first surfaces, and the sunkwaste has advantage on the first attack it makes against that creature."
   - name: "Siege Monster"
     text: "The sunkwaste deals double damage to objects and structures, including cisterns, well-shafts, and the timber-and-rope rigging of a caravan."
+  - name: "Caravan Breach"
+    text: "The sunkwaste's first strike at an unsuspecting caravan is a travel hazard, resolved before anyone rolls initiative. It surfaces under the heaviest 20-foot-square stretch of the column. Animals, wagons and cargo there are swallowed. Each character there must make a DC 19 Dexterity saving throw. On a failure the character is swallowed (see Swallow). On a success the character is thrown clear, landing prone 20 feet away and taking 14 (4d6) bludgeoning damage. The sunkwaste then sinks 40 feet. If it swallowed a character, roll initiative for it and the swallowed characters now, even if no one on the surface attacks. Otherwise it leaves unless attacked. Once combat begins it can hold only one creature in its jaws at a time."
 actions:
   - name: "Multiattack"
     text: "The sunkwaste makes two attacks: one with its bite and one with its tail barb."
@@ -56,6 +58,6 @@ lair:
     text: "Sand fountains up in a 30-foot-radius sphere within 120 feet, heavily obscuring the area until the next lair action. A creature that ends its turn there must succeed on a DC 19 Constitution saving throw or be blinded until the end of its next turn."
 regionalEffects:
   - name: "Dead Ground"
-    text: "Within 6 miles of the sunkwaste's resting place, beasts of burden refuse the route and grow skittish, and caravan-masters who know the signs route days out of their way around the silent stretch of dune."
+    text: "Within 6 miles of the sunkwaste's resting place, beasts of burden refuse the route and grow skittish, and most caravans detour a week to reach the next line of sweet wells."
   - name: "Drinking Wells Fail"
-    text: "Wells and seep-cisterns within 1 mile of the sunkwaste run dry or turn brackish as it draws the buried water down to itself. Should the sunkwaste die or move on, these regional effects fade over the course of 1d10 days."
+    text: "Wells and seep-cisterns within 1 mile of the sunkwaste run dry or turn brackish as it draws the buried water down to itself. If the sunkwaste dies or moves on, animals lose their fear of the ground within 1d10 days, and the wells recover over a season."

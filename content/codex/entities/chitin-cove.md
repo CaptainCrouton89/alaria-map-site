@@ -55,7 +55,7 @@ Visiting crews can be as dangerous as the Krell. Some captains decide it is easi
 
 Most visitors come by sea. The cove is well charted and visible from offshore, so finding it is easy. The main danger is the Sea of Fools, whose poisoned waters lie not far to the east.
 
-The overland routes run through active Krell territory or the Raptor Hills, and few people attempt either. Expeditions returning from the interior sometimes come out at the cove, where they have arranged for a ship to pick them up.
+The overland routes run through active Krell territory, and few people attempt them. Expeditions returning from the interior sometimes come out at the cove, where they have arranged for a ship to pick them up.
 
 The astral currents do not reach this far east, but smaller flying vessels occasionally make the journey. The coast-dwellers are wary of anyone who arrives by air. A visitor rich enough to fly probably wants something from them, and they may not be able to refuse.
 
@@ -64,3 +64,4 @@ The astral currents do not reach this far east, but smaller flying vessels occas
 - Width was "roughly two miles across." The map draws the cove about ten miles wide at 8 miles per pin unit.
 - The page said both that the Krell do not come to the coast here and that their patrols occasionally reach it. It now says they rarely come.
 - Unsettled: this page puts the major hives far from the cove, while the Krell Lands page (id 211) gives the approaches to the cove to a coastal hive, the Pale Tide.
+- The Raptor Hills were removed as a route to the cove, because they are about 225 miles south of it.

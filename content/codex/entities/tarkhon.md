@@ -23,7 +23,7 @@ review:
 
 The Tarkhon Empire holds land on two continents, Clueanda to the north and Rimihuica to the south, and the strait that runs between them. That strait is the only sea passage from the Middle Sea to the open western ocean. Every ship that uses it pays Tarkhon, which has made the empire one of the most powerful states in the region and one of the most resented.
 
-The Middle Sea opens into the strait at Kazül, a desert kingdom of glassmakers. Kazül feels the toll more directly than any other state on the inner-sea coast. Some captains sell cargo there before Tarkhon can tax it. On the trade route from the Middle Sea to the Shattered Sea, the imperial toll is the first of three. Across the Sea of Merchants, Sheîr charges for pilots and charts and for passage through the eastern islands. Farther north, Tollgate collects the third toll at the mouth of Phyndarr Sound. Tarkhon resents both powers in the Western Isles for taxing trade it would rather tax alone.
+The Middle Sea opens into the strait at Kazül, a desert kingdom of glassmakers. Kazül feels the toll more directly than any other state on the inner-sea coast. Some captains sell cargo there before Tarkhon can tax it. On the trade route from the Middle Sea through the Shattered Sea and Phyndarr Sound to the Iron Sea, the imperial toll is the first of three. Across the Sea of Merchants, Sheîr charges for pilots and charts and for passage through the eastern islands. Farther north, Tollgate collects the third toll at the mouth of Phyndarr Sound. Tarkhon resents both powers in the Western Isles for taxing trade it would rather tax alone.
 
 #### The northern holdings on Clueanda
 
@@ -57,7 +57,7 @@ The throne then passed to human rulers, in the change of dynasty called the Seve
 
 ### The Evertorch
 
-The Evertorch is a flame in Tarkhetan's great cathedral. The Neferati founders lit it when they established the city, using sacred fire they had carried north from Yaif, and it has never gone out. It is Tarkhon's most sacred symbol. The human dynasty presents it as proof that the empire has continued unbroken, even though the throne has changed hands.
+The Evertorch is a flame in the imperial cathedral beyond Kisne, about thirty miles northeast of Tarkhetan. The Neferati founders lit it when they established the city, using sacred fire they had carried north from Yaif, and it has never gone out. It is Tarkhon's most sacred symbol. The human dynasty presents it as proof that the empire has continued unbroken, even though the throne has changed hands.
 
 The flame burns without fuel or tending. Generations of study have left the question of what sustains it unsettled. The empire's geologists hold that a leyline feeds it. A rival explanation is that the flame is a divine gift. There is a third account, which the cathedral avoids discussing: something was sacrificed to light the flame, and that sacrifice keeps it burning.
 
@@ -96,6 +96,7 @@ Ulyas has gone along with the empire for five centuries because it was convenien
 Vogenfeld's dwarves have held the northern passes for centuries in return for tribute. Tarkhon has let the payments shrink to a fraction of what it promised, and the dwarves' resentment is growing. They could withdraw. They could also go further and let the orcs through their secret tunnels. The six orc states have fought one another for generations, but if they ever united, nothing except the dwarves would stand between them and Tarkhon.
 
 <!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
 - Prose pass, facts changed to match member pages. (1) Vogenfeld's tribute is now "a fraction of what it promised"; the page used to say Tarkhon had "forgotten to pay" (vogenfeld.md, event-vogenfeld-pact.md and middle-sea.md all have it still paid, late and short). (2) The six orc states include Hedroscobb; one line had all six coming "from Hedroscobb". (3) Dropped "Kerwin's strategic position": kerwin.md calls Kerwin strategically unimportant. (4) The drier land toward Kerwin and the Fireknife is northeast, not north, per the map coordinates. (5) Astrelle moved from the Clueanda holdings to the Rimihuica holdings, matching astrelle.md and its pin.
 - The painted map and the borders in kabir.md and yaif.md put Kabir in the northwest and Yaif farthest east. The old summary had them reversed. On the route west, shei-r.md and city-tollgate.md put the third toll on the passage north through Phyndarr Sound. Enymu is loyal in enymu.md, with no ranking among the subjects. Vogenfeld receives tribute, so the trade terms here describe the usual bargain. The example of time magic comes from besnoumeru-2561.md.
 - The three accounts of the Evertorch are from the original. The attribution to imperial geologists follows magic-fire.md. The clergy dispute the geological account in person-vaznik.md, but faction-firemage-corps.md calls the flame a gift from Yaif, so the divine explanation is left unattributed. The Labyrinth's effect on the flame is on artifact-the-labyrinth.md and is left off this page.

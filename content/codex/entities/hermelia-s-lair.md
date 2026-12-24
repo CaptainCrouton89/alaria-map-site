@@ -2,14 +2,14 @@
 id: "1041"
 name: "Hermelia's Lair"
 entityType: ruins
-blurb: "Near the center of the Hellion Hills, built into the side of a collapsed volcanic cone, lies the ruin known as Hermelia's Lair."
+blurb: "At the eastern edge of the Hellion Hills, built into the side of a collapsed volcanic cone, lies the ruin known as Hermelia's Lair."
 coordinates: [194.44, 113.36]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3951"]
 relations:
   - { rel: spatial, kind: within, target: "1040" }
 ---
-Near the center of the Hellion Hills, built into the side of a collapsed volcanic cone, lies the ruin known as Hermelia's Lair. This is where the infamous fire-and-air mage met her end, and the site still bears the marks of her power.
+At the eastern edge of the Hellion Hills, built into the side of a collapsed volcanic cone, lies the ruin known as Hermelia's Lair. This is where the infamous fire-and-air mage met her end, and the site still bears the marks of her power.
 
 ##### The Mage
 

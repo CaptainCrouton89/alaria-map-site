@@ -17,7 +17,7 @@ The Wurn Mountains are the eastern alpine stretch of the Wurmspine and form Enym
 
 The mountains rise sharply from Enymu's northern farmlands, and the peaks are high enough to keep snow all year. The range runs roughly east to west, between the settled lands of Tarkhon and the territories beyond.
 
-Several valleys cut through the range. Traders use them, and occasionally so do invaders. The Stone Men control these passes, collect tolls from travelers, and turn back anyone they don't like.
+Several valleys cut through the range. Traders use them, and occasionally so do raiding parties, but they are too narrow and too poor in food for an army. An army has to go west through Vogenfeld. The Stone Men control these passes, collect tolls from travelers, and turn back anyone they don't like.
 
 ### Climate
 
@@ -67,3 +67,20 @@ The Stone Men also speak of "strange mountain animals" that lowlanders rarely se
 - Skin origin: this page used to credit generations of elemental exposure. It now follows `race-human-stone-men`, which gives a single Earth-leyline surge and calls the gradual version a mistaken lowland saying.
 - Vogenfeld: this page used to list it among the lands beyond (north of) the range. It now lies to the west, matching `vogenfeld`, which names the Wurn Mountains as its eastern border, and the map pins.
 - Hedroscobb is one of the six orc states, as listed in Wildwood and counted in Tarkhon. The old wording put it alongside the six.
+- The valleys admit raiding parties only (was invaders). The army route is Vogenfeld's passes.
+
+Possible answers: what came down from beyond the mountains
+
+Orc raiders in a hungry winter. The Stone Men still keep the spears they took.
+
+Everything living north of the range, all at once. The sun's trail had moved before the Solar Accord fixed it, and people and animals alike were fleeing the cold.
+
+Grafted beasts that got loose from lost-age workings under the Wurmspine.
+
+Possible answers: what the strange mountain animals are
+
+Beasts hardened by the same Earth surge that made the Stone Men. Their hide is gray and turns a blade.
+
+Creatures known elsewhere in the Wurmspine, such as the mosscony and the skelter, under local names.
+
+Descendants of the grafted beasts, if those are what came down.

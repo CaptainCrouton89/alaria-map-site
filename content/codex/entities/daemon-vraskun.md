@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Golden Age of Man (~165,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when the God War so flooded the Astral threshold with unconsecrated dead that his judicial framework broke under volume — he died of administrative impossibility months before the cold reached his last priests.
 
-**Worshipped by:** The funerary priesthoods of the Golden Age across cultures — the institutional class that prepared the dead for the verdict, that maintained the rolls of the lately-passed, and that argued the doctrinal cases of difficult deaths in tribunal-shaped sanctuaries built specifically for the work. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The funerary priesthoods of the Golden Age across cultures — the institutional class that prepared the dead for the verdict, that maintained the rolls of the lately-passed, and that argued the doctrinal cases of difficult deaths in tribunal-shaped sanctuaries built specifically for the work. No living culture maintains his worship.
 
 ### Overview
 

@@ -11,7 +11,7 @@ statblocks:
   - { id: scionbane-dnd5e-standard, system: dnd5e, label: "Standard", cr: 10 }
 relations:
   - { rel: origin,  kind: createdBy,      target: "daemon-borraath", note: "made by the patrimony-god as a weapon turned against rival lineages — built to end a house by killing its heir" }
-  - { rel: history, kind: participatedIn, target: "era-god-war-and-long-winter", note: "loosed in the God War's campaign to break rival daemons' hereditary anchor-vessel orders faster than they could be replaced" }
+  - { rel: history, kind: participatedIn, target: "era-god-war-and-long-winter", note: "loosed in the God War's campaign to break rival daemons' hereditary daemon-vessel orders faster than they could be replaced" }
 review:
   aiWritten: false
   action: keep
@@ -22,7 +22,7 @@ The daemon Borráath made the scionbanes some seventy-five thousand years ago, d
 
 ### What it was for
 
-The first campaign of the God War was fought against priests. Anchor-vessel priests bound each daemon's presence to a prepared vessel on the Material Plane so the god could attend its rites there. Killing the priests weakened a rival god. The priests took thirty to forty years to train and could not be replaced in the middle of a war. To end one of these orders for good, an attacker had to kill everyone who could inherit the rite from its masters, including trained successors, half-trained students and children who had only been marked for training.
+The first campaign of the God War was fought against priests. Daemon-vessel priests bound each daemon's presence to a prepared vessel on the Material Plane, so that the god could attend its rites there from Celestia. Killing the priests weakened a rival god. The priests took thirty to forty years to train and could not be replaced in the middle of a war. To end one of these orders for good, an attacker had to kill everyone who could inherit the rite from its masters, including trained successors, half-trained students and children who had only been marked for training.
 
 Borráath built the scionbane for that work. It could read a hereditary order the way he read a family register, finding the next name in the succession and then the one after it. It kept killing until no one was left who could seat the order's god.
 
@@ -36,7 +36,7 @@ Once a scionbane has an heir's trail, it does not lose it. Water and crowds do n
 
 It lowers its head and gores its way through the household guard, the barred door and anything else the family has put in the way. After the kill it casts about for the next heir, who may be a cousin, a hidden child, or someone whose claim the family thought was secret.
 
-The beast follows the succession itself, so a family's only defense apart from killing it is to stop having one. The members have to scatter and hide, give up the seat, and stop keeping the register.
+The beast follows the succession itself, so a family's only defense apart from killing it is to stop having one. An heir who gives up the name and the seat is no longer hunted, even if the beast is already on their trail, and it turns to the next heir. To end the hunt for good, every heir has to give up both and the family has to destroy its register, so that there is nothing left to inherit. It has to be done in earnest. If one of them keeps a page of the register or a claim in secret, the beast will find the trail again.
 
 Scionbanes do not breed, so each one killed leaves fewer in the world. They are flesh, and magic that turns the undead has no effect on them. A scionbane has no spirit, so a spirit-speaker can learn nothing from a living one or a dead one.
 
@@ -52,14 +52,20 @@ Whoever butchers a scionbane will soon hear from several of these parties, and w
 
 ### Hooks
 
-*The last of the name.* A desperate minor noble house has hired help in secret. Something has killed the head of the family, then the uncle, then a cousin two valleys over who had no public connection to them. The family has finally understood that a scionbane is working down their line, and the last heir is the youngest in the family, still a child. To save the child, the party must either kill a Golden-Age war-beast or persuade a noble family to give up its name and seat and scatter.
+*The last of the name.* A desperate minor noble house has hired help in secret. Something has killed the head of the family, then the uncle, then a cousin two valleys over who had no public connection to them. The family has finally understood that a scionbane is working down their line, and the last heir is the youngest in the family, still a child. To save the child, the party must either kill a Golden-Age war-beast or persuade a noble family to give up its name and seat for good and burn its register.
 
 *The stone-buyers.* A rockslide has trapped an injured scionbane in a high ravine, and two parties are racing to reach it. A genealogists' guild wants to read the house-stone. A daemon-revival cult believes the stone can bring back a god who died in the Long Winter. Both need the beast killed and cut open, and neither trusts the other to hold the knife. The beast is also less trapped than it looks.
 
 *The heir who does not know.* A scionbane has come out of the ruins into a working town, and it is not attacking anyone. It is following one tradesman. He is the last of a line that someone erased an age ago, and he has no idea. The beast can smell the succession on him and will reach him eventually. The party can fight it, but they will still need to learn who wanted his family dead, and why.
 
 <!-- author-notes -->
-The priesthood bound the presence of a daemon into a prepared vessel for rites on the Material Plane (faction-anchor-vessel-priesthood). This account does not say whether the same rite could preserve a living traveler’s soul and shadow.
+The priesthood bound the presence of a daemon into a prepared vessel for rites on the Material Plane (faction-anchor-vessel-priesthood). That vessel is called a daemon-vessel. It is a separate craft from the anchor-vessel, which kept a living traveler’s soul and shadow.
+
+Changed: an heir who truly gives up the inheritance breaks a trail the beast is already following, and the hunt ends when every heir has done so and the register is destroyed (the family need not scatter); the priests' vessels are now called daemon-vessels.
+
+Possible answers: who wanted the tradesman's family dead, and why
+- Borráath himself. The family were daemon-vessel priests, and he loosed the beast on them in the God War to cut a rival god off from the world. One marked child was hidden and never trained. The beast had the child's trail when the Long Winter froze it into a glacier. The ice let it go last year, and it has taken up the trail where it left off. The family still teaches its eldest an odd way of setting the hands before starting work, and it is a piece of the half of the rite that no text records. A daemon-revival cult would do anything to have him.
+- Their own cousins. A younger branch wanted the seat at the head of the house, so they paid Borráath's priests for the use of a scionbane and struck the elder line from the register. The last of the elder line gave up the name and the seat in earnest, so the beast turned on the cousins, who now held both. It swallows a token of every house it finishes, so they used the elder line's signet ring as bait, led it into the mine beneath the family seat and brought the roof down on it. This spring miners broke into the old workings and let it out. One of them sold the ring to the tradesman, who wears it and has taken up the inheritance again without knowing it. The noble house in the first hook descends from the cousins, so the beast is hunting both families, and they are the only people who can prove what happened.
 
 GM answers:
 
@@ -67,11 +73,11 @@ SLOT — daemon war-beast: CR 10, role BRUTE, MAJOR weight, multi-section depth,
 
 DAEMON-AS-MAKER (createdBy daemon-borraath), NOT lineage — and the lineage-defer gate is actively respected. Borráath is a DEAD Golden-Age daemon of fatherhood/lineage/inheritance (daemon-borraath.md), died in the God War & Long Winter when "sons did not outlive fathers." I weaponize his DOMAIN (inheritance) without touching the deferred daemon-lineage MECHANIC: the scionbane targets the inheritance of OTHERS (it hunts heirs / ends houses) — a behavior, not a reproduction rule — and the beast itself explicitly DOES NOT BREED (war-stock only, none made since the maker died; "Made for the War" trait). No daemon parent→child teaching/loyalty economics; no daemon reproduction. A dead daemon as MAKER via createdBy is in-scope (murrain-hound/Ozravak precedent).
 
-CANON INTEGRATION (load-bearing, not floated) — ties directly to the God War's documented FIRST campaign (era-god-war-and-long-winter.md): factions hunted the anchor-vessel orders, who "took thirty to forty years to train and could not be replaced in the middle of a war," and Krathokh (daemon of the binding rite) thinned and died as the orders broke. The scionbane is built for exactly that campaign — kill not the masters but everyone who could INHERIT the rite, so the order can never reseat its god. This makes the participatedIn → era-god-war-and-long-winter edge load-bearing, not decorative. Borráath's own Winter-death (sons not outliving fathers) is used as the tragic frame: the lineage-ender was itself unfathered.
+CANON INTEGRATION (load-bearing, not floated) — ties directly to the God War's documented FIRST campaign (era-god-war-and-long-winter.md): factions hunted the daemon-vessel orders, who "took thirty to forty years to train and could not be replaced in the middle of a war," and Krathokh (daemon of the binding rite) thinned and died as the orders broke. The scionbane is built for exactly that campaign — kill not the masters but everyone who could INHERIT the rite, so the order can never reseat its god. This makes the participatedIn → era-god-war-and-long-winter edge load-bearing, not decorative. Borráath's own Winter-death (sons not outliving fathers) is used as the tragic frame: the lineage-ender was itself unfathered.
 
 RESIDUE-BY-EARN (the single residue of the five) — the house-stone: the fused inheritance-tokens of every house the beast ended, a concretion behind its breastbone, recovered by butchering a kill. It is a live GM lever and a faction magnet (genealogist guilds, daemon-revival cults, a house wanting proof of its erased founding line). CANON GUARDRAIL on the cult's belief: I assert the swallowed names are TRULY, PERMANENTLY GONE (their spirit-strands ended when the last holder died — world-systems-invariants three-strand model: the spirit lasts only while the name is remembered; a finished forgetting is irreversible). The cults believe a name can be spoken back into Celestia along the token and a dead line/god called home; the body states flatly that they are WRONG ("expensively"). This keeps the deferred daemon-RETURN/lineage mechanics untouched (no daemon is actually revived; the belief is a hook, the cosmology stays locked) while giving the residue its danger. Logged as the one place where in-text belief is deliberately false, answered here.
 
-RESOLUTION BEAT — NOT any of the four banned/tracked beats: it does not self-renew from the dead (i — also wave-banned), does not disgorge its catch on death (ii — the house-stone is a relic, not held living victims), is not a rescue-clock that recovers a taken victim (iii), and does not seed the next of its kind (iv — it explicitly does not breed). The "defense" (a line must scatter and stop being a line) is a fiction beat, not a banned resolution close.
+RESOLUTION BEAT — NOT any of the four banned/tracked beats: it does not self-renew from the dead (i — also wave-banned), does not disgorge its catch on death (ii — the house-stone is a relic, not held living victims), is not a rescue-clock that recovers a taken victim (iii), and does not seed the next of its kind (iv — it explicitly does not breed). The "defense" (every heir renounces and the register is destroyed) is a fiction beat, not a banned resolution close.
 
 DEDUP — no existing scion/heir/line beast; "-bane" is not a reserved naming head and "Scionbane" avoids the "[Name] the [Adjective]" dragon-epithet and daemon-title patterns. Distinct from creature-stillhaul (also a daemon-domain instrument, but Tromaran's, a CR 6 water controller funded by a LIVING cult's reserve) — the scionbane is a one-off forged war-beast of a DEAD maker, self-perpetuating only as surviving stock, a CR 10 brute. Distinct from the murrain-hound (a disease-vector lineage that breeds true) — the scionbane does NOT breed.
 

@@ -19,9 +19,9 @@ traits:
   - name: "Quill Battery"
     text: "A Rustquill carries a clutch of barbed, brood-laden quills regrown in its carapace. It never runs dry in an encounter; spent quills are replaced from the body over days, not rounds."
   - name: "Wind-Braced"
-    text: "The Rustquill reads warmth and ground-tremor to find a host, and braces against the wastes wind to flick true. It has advantage on Dexterity (Stealth) checks made while motionless against the hardpan, where it reads as one more pebble."
+    text: "The Rustquill reads warmth and ground-tremor to find a host, and braces against the desert wind to flick true. It has advantage on Dexterity (Stealth) checks made while motionless against the hardpan, where it reads as one more pebble."
   - name: "Rust-Blight"
-    text: "A creature that fails a save against a Rustquill's quill develops a spreading scaly crust. At the end of each long rest while blighted, its hit point maximum is reduced by 1d4 until the crust is removed, and it sheds infectious flakes: another creature that shares close quarters, a trough, or an open wound with it for an hour must succeed on a DC 11 Constitution saving throw or contract the rust as well. *Lesser restoration*, *remove curse* applied as a disease, or thoroughly burning out the sores ends it; the reduced maximum recovers over long rests once cured."
+    text: "A creature that fails a save against a Rustquill's quill develops a spreading scaly crust. At the end of each long rest while blighted, its hit point maximum is reduced by 1d4 until the crust is removed, and it sheds infectious flakes: another creature that gets the flakes in an open wound or spends an hour sharing close quarters or a trough with the infected creature must succeed on a DC 11 Constitution saving throw or contract the rust as well. *Lesser restoration*, *remove curse* applied as a disease, or thoroughly burning out the sores ends it; the reduced maximum recovers over long rests once cured."
 actions:
   - name: "Flick Quill"
     text: "*Ranged Weapon Attack:* +4 to hit, range 30/60 ft., one creature. *Hit:* 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or contract the wasting rust (see Rust-Blight)."

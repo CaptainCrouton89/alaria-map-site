@@ -2,22 +2,22 @@
 id: "1899"
 name: "Chull Lands"
 entityType: wilderness
-blurb: "A wet basin in the western Dalizi Highlands, walled by mountains on three sides and infested with chulls, aggressive crustaceans the size of large dogs."
+blurb: "A wet basin at the southwestern foot of the Titan Stairs, open to the lowlands on the west and infested with chulls, aggressive crustaceans the size of large dogs."
 coordinates: [345, 497]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L4357"]
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-The Chull Lands occupy a relatively low basin in the western Dalizi Highlands, a pocket of broken terrain surrounded by mountain walls on three sides. The region is named for the chulls, the large and aggressive crustaceans that infest its wetlands and caves. Crossing it is very dangerous, but it can be done, and that makes it the most accessible ground in the highland interior.
+The Chull Lands occupy a relatively low basin in the western Dalizi Highlands, a pocket of broken terrain with high ground on three sides and an open western end. The region is named for the chulls, the large and aggressive crustaceans that infest its wetlands and caves. Crossing it is very dangerous, but it can be done, and it gives travelers a way onto the Titan Stairs that avoids the lowest cliff.
 
 ### Geography
 
-The Chull Lands form an irregular basin roughly thirty miles east to west and twenty miles north to south, wedged between the Titan Stairs to the west, the Thundering Mountains to the north, and the Jackal Mountains to the east. The southern boundary is less defined. There the basin runs into the Hills of False Rubies to the southeast and the northern approaches to the Cerulean Crests.
+The Chull Lands form an irregular basin roughly thirty miles east to west and twenty miles north to south, at the southwestern foot of the Titan Stairs. The Stairs rise along its northern and eastern sides, and the Toothlar Mountains wall it off to the south. The western end is open and slopes down toward the lowlands around Kagarobya.
 
 Elevations range from 3,000 feet on the basin floor to 5,000 feet where the terrain rises toward the surrounding mountains. The landscape is a mix of marshland, rocky outcrops, cave-riddled limestone, and scattered patches of stunted forest. Numerous springs, seeps, and small streams keep much of the basin wet all year.
 
-The Rivoleta River drains the eastern portion of the basin, flowing south toward the Cerulean Crests. Several smaller streams join it from the mountains, and chulls live along all of them.
+The Mpika River rises here and drains the basin, flowing out of its western end and on past Kagarobya. Several smaller streams join it from the surrounding slopes, and chulls live along all of them inside the basin. A smaller population of chulls lives well to the east, in the marshes at the head of the Rivoleta River.
 
 ### The chulls
 
@@ -39,9 +39,9 @@ Chulls reproduce in the cave systems, laying eggs in protected pools. The young 
 
 ### Navigation
 
-Crossing the Chull Lands is the most practical route between the Titan Stairs and the central Dalizi Highlands. The alternatives are a hard climb into the Thundering Mountains or a detour around the Jackal Mountains, which have no passes.
+The Chull Lands are a side route onto the Titan Stairs. The main road climbs the Stairs from the First Step, farther north. A party that starts from Kagarobya, about sixty miles west of the basin, can come this way instead and skip the lowest escarpment. Some choose it because they are already in the south, and others because fewer people will see them pass.
 
-The standard route runs east from the Titan Stairs' Third Step, skirting the wettest areas along slightly higher ground, before descending toward the Rivoleta River and continuing into the hills beyond. The journey takes three to four days for a careful party.
+The standard route follows the Mpika up into the basin, leaves it for the Dry Ridge to stay clear of the wettest areas, and climbs gentle slopes from the eastern end of the ridge to the Second Step. Crossing the basin takes a careful party three to four days, on top of the journey from Kagarobya.
 
 Careful parties travel by day, when chulls are less active, though not entirely dormant. They stay away from streams and pools, and where they have to cross one they do it quickly. They also watch the ground for chull burrows, which look like muddy holes, because stepping near one invites attack. At night they sleep on rocky outcrops above the waterline, since chulls don't climb well. Every extra day in the basin is another chance of being attacked, so they keep moving.
 
@@ -63,11 +63,13 @@ The Bone Marsh is a stretch of wetland in the southern Chull Lands where chulls 
 
 #### The Dry Ridge
 
-This limestone ridge runs east to west through the central Chull Lands, high enough above the waterline that chulls rarely venture onto it. It is the safest route through the region and has the only regular camping spots. Competition for space on the ridge can be fierce during busy travel seasons.
+This limestone ridge runs east to west through the central Chull Lands, high enough above the waterline that chulls rarely venture onto it. It is the safest route through the region and has the only regular camping spots. Competition for space on the ridge can be fierce in the hunting season.
 
 ### Surrounding country
 
-The Titan Stairs, to the west, are the primary approach from the lowlands. Fool's Pass lies to the northeast and is visible from the basin's northern edges. The Jackal Mountains to the east are the central spine of the highlands, and the Hills of False Rubies are the transitional ground below them. The Rivoleta flows south out of the basin to the Cerulean Crests.
+The Titan Stairs, to the north and east, are the main western route into the highlands. A party that reaches the Second Step from the basin follows them up to the Fourth Step, where the way divides between Fool's Pass and the central highlands. The Toothlar Mountains to the south have no usable passes. Supushi, to the west, is the last town before the basin, and the city of Kagarobya is beyond it.
 
 <!-- author-notes -->
-- The old list of alternatives suggested pushing through the Jackal Mountains. The range has no passes, and jackal-mountains.md sends travelers around it.
+- Position, from the map: the basin is at the southwestern foot of the Titan Stairs, directly north of the Toothlar Mountains and open to the west. The page had it east of the Stairs, beside the Jackal Mountains.
+- It drains west past Kagarobya by the Mpika, the name painted on that river. The Rivoleta rises below Fool's Pass and does not touch the basin. A smaller chull population lives in the marshes at its head.
+- The basin is a side route from Kagarobya to the Second Step. It is not on the way from the Stairs to the central highlands.

@@ -18,9 +18,9 @@ traits:
   - name: "Pack Tactics"
     text: "The reekbask has advantage on an attack roll against a creature if at least one of the reekbask's allies is within 5 feet of the creature and the ally isn't incapacitated."
   - name: "Reads the Band"
-    text: "The reekbask can only work in a narrow seam of survivable heat, and it follows that seam by feel. Its blindsight tracks the moving edge between the killing heat of the open waste and the radiation-cold of the salt-flats, and it can always tell which way that edge is shifting. A guide who can read where the reekbask travels knows where the day's crossing window has gone."
+    text: "The reekbask can only work in a narrow seam of survivable heat, and it follows that seam by feel. Its blindsight tracks the moving edge between the killing heat of the open desert and the night cold of the Salt Flats, and it can always tell which way that edge is shifting. A guide who can read where the reekbask travels knows where the day's crossing window has gone."
   - name: "Carrion Vector"
-    text: "A reekbask that has fed in the Wastes carries the rot and salt-blight of that ground in its mouth. A creature bitten by it must succeed on a DC 11 Constitution saving throw or the wound festers: it can't regain hit points from that wound until a day of rest or a *lesser restoration*, and the creature is poisoned while the festering lasts."
+    text: "A reekbask that has fed on the Salt Flats carries rot and salt in its mouth. A creature bitten by it must succeed on a DC 11 Constitution saving throw or the wound festers: it can't regain hit points from that wound until a day of rest or a *lesser restoration*, and the creature is poisoned while the festering lasts."
 actions:
   - name: "Bite"
     text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) piercing damage, and the target is subject to the reekbask's Carrion Vector."

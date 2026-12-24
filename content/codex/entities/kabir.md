@@ -60,7 +60,7 @@ The four kingdoms act together as a political bloc, and Kabir contributes the mo
 
 Kabir is closer to Tarkhon than any other Kingdom of Fire. It trades through ports that Tarkhon controls, its merchants do business in the imperial capital of Tarkhetan, and its ships pay Tarkhon's tariffs. A conflict would devastate that trade, so Rashaan is reluctant to antagonize the empire.
 
-He shares the Neferati grievance all the same. Neferati founded Tarkhon and lit the Evertorch, the sacred fire in Tarkhetan, and they lost the throne to a human line at the Severance three centuries ago. Rashaan still resents the loss of the throne and believes the Evertorch belongs to the Kingdoms of Fire. He will not wreck his kingdom's economy to prove it.
+He shares the Neferati grievance all the same. Neferati founded Tarkhon and lit the Evertorch, the sacred fire beyond Kisne, and they lost the throne to a human line at the Severance three centuries ago. Rashaan still resents the loss of the throne and believes the Evertorch belongs to the Kingdoms of Fire. He will not wreck his kingdom's economy to prove it.
 
 ### Relationship with other kingdoms
 
@@ -71,5 +71,6 @@ Gissemari is a friend. Kabir funds many Gissemari artists, and its merchant hous
 Relations with Wadiyah are tense. Queen Khalira calls Rashaan a traitor to Neferati values, and Council meetings between the two can get heated.
 
 <!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
 - Directions corrected against the map: Kabir is the northwestern corner of the peninsula, with Yaif to the east (as in this page's `borders` edges and in yaif.md) and the Sea of Merchants to the north and west. The page previously called Kabir northeastern, with Yaif to the west and the sea to the north and east.
 - Rashaan is fifty-two and the Severance was three centuries ago. His opposition to it is a political conviction, as in person-rashaan.md, not a personal memory.

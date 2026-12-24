@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Chilala as dominant Dalizi state seeking Paramount leadership is a good political hook. Capital is Gikoganze; Kisro belongs to Mpaso (corrected to match the map). Mwenekazi's political campaign adds immediate conflict."
 ---
-Chilala is the largest state in the Dalizi Confederation by territory, population, and economic output. More people live in it than in the next three states combined. It runs from a stretch of the northern shore of Lake Tonactlet Chipe up into the highlands to the northeast, taking in good fishing grounds and productive farmland, and it controls the trade routes to the Elder Wilds. Its capital, Gikoganze, lies inland, two days' ride from the lake that the state's fortunes depend on.
+Chilala is the largest state in the Dalizi Confederation by territory, population, and economic output. More people live in it than in the next three states combined. It runs from the farmland north of Lake Tonactlet Chipe up into the highlands to the northeast, and it controls the copper routes on the upper River of Petals. Its fortunes depend on the lake, but it has no shore. The border stops eight to twenty miles short of the water, and Samani and Mpaso hold the land between. The capital, Gikoganze, is two days' ride from the lake.
 
 Chilala dominates the politics of the Lakeshore Circle, and its ruler, Regent-Queen Mwenekazi, is working to become the next Paramount of the whole Confederation. The Confederation is a loose alliance, set up so that no one state could control the rest. Its other members expect that to end if she wins. Chilala's neighbors fear it, and even the allies who rely on its protection resent how much say it has over them.
 
@@ -47,13 +47,13 @@ This gives the priesthood the power to hold up the government. The faith's holie
 
 #### The fishing villages
 
-Thousands of fishing villages line the lake shore, and their families have worked the same waters for generations. The fisherfolk make up most of Chilala's common people. They are hardworking and superstitious, and they are more loyal to the lake and its priests than to nobles who live far away.
+Fishing villages line the Fenabenzidi, the river that runs south through the state past Gikoganze. Their families work the river for part of the year. For the rest they go down to the lake and launch from the landings at Boranaba, in Samani. Samani charges them for each boat, and it can close the landings whenever it likes. The fisherfolk are hardworking and superstitious, and they are more loyal to the lake and its priests than to any noble.
 
-Mwenekazi has won them over. She cut back the nobles' fishing monopolies, paid for temple schools in the coastal villages, and visited even the smallest communities in person. The fisherfolk adore her, and they will fight for her if she asks.
+Mwenekazi has won them over. She cut back the nobles' fishing monopolies, paid for temple schools in the river villages, and visited even the smallest communities in person. The fisherfolk adore her, and they will fight for her if she asks.
 
 #### The conquered highlands
 
-Chilala conquered the highlands northeast of the lake two generations ago. The people there keep their own highland culture and follow the Ancestors' Way. They pay their taxes and obey the law, and they quietly resent being ruled from Gikoganze.
+Chilala conquered the settled highlands along the upper River of Petals two generations ago. The people there keep their own highland culture and follow the Ancestors' Way. They pay their taxes and obey the law, and they quietly resent being ruled from Gikoganze.
 
 Mwenekazi has tried to win them over with development projects and religious tolerance, with mixed results. The highlands are still the least stable part of the state, and they could revolt if Chilala faced a serious crisis.
 
@@ -83,9 +83,9 @@ Of the votes she still needs, Mwenekazi has the best chance of winning Kafula's.
 
 ### Military
 
-Chilala can field more soldiers than any other member state, though they are less professional than Shunde's. The core of the army is 8,000 professional soldiers, well equipped, adequately trained, and loyal to the Regent-Queen. Chilala can also call up at least 20,000 militia from the fishing villages and farms. These recruits are enthusiastic but poorly trained.
+Chilala can field more soldiers than any other member state, though they are less professional than Shunde's. The core of the army is 8,000 professional soldiers, well equipped, adequately trained, and loyal to the Regent-Queen. Chilala can also call up at least 20,000 militia from the farms and fishing villages. These recruits are enthusiastic but poorly trained.
 
-The state also keeps the only fleet in the Confederation. It is a small force of armed fishing boats, good enough to patrol the lake and keep pirates down. By treaty the boats shelter in Mpaso's harbor at Kisro, and they depend on Mpaso's lighthouses to get in after dark.
+The state also keeps the only fleet in the Confederation. It is a small force of armed fishing boats, good enough to patrol the lake and keep pirates down. Chilala has no harbor of its own, so by treaty the boats shelter in Mpaso's at Kisro, and they depend on Mpaso's lighthouses to get in after dark.
 
 Mwenekazi has been quietly making the army more professional, so that it will be ready if civil war comes. She has hired Shunde veterans to train it and is spending money on equipment.
 
@@ -93,7 +93,7 @@ Mwenekazi has been quietly making the army more professional, so that it will be
 
 #### Gikoganze
 
-The capital and seat of the royal court is in the state's northwest, below the Toothlar Mountains. One road runs south from it through Muholenzi and Paila toward the lake, and every report from the fishing villages comes up that road. Gikoganze is smaller than Kisro, across the border, and Mwenekazi's court is sensitive about the comparison.
+The capital and seat of the royal court is in the state's northwest, below the Toothlar Mountains. One road runs south from it beside the river, through Muholenzi, Paila, and Gaturnundo, and reaches the lake at Boranaba, in Samani. Every report from the fishing villages comes up that road. Gikoganze is smaller than Kisro, across the border, and Mwenekazi's court is sensitive about the comparison.
 
 #### The Temple of Waters
 
@@ -101,7 +101,7 @@ The temple in Kisro is a complex of pools, channels, and meditation chambers whe
 
 #### The River of Petals
 
-This river flows south out of the Cerulean Crests and enters Lake Tonactlet Chipe at Kisro. It is named for the flowering trees along its banks. It also marks the boundary between the older part of Chilala and the conquered highlands, and to travelers who cross it, the far bank feels like a different state.
+This river flows south out of the Cerulean Crests and enters Lake Tonactlet Chipe at Kisro. It is named for the petals that cover it each spring, which fall from the mountain flowers of the Crests and the trees along its banks. Above the Mpaso border it also marks the boundary between the older part of Chilala and the conquered highlands, and to travelers who cross it, the far bank feels like a different state.
 
 ### Player hooks
 
@@ -132,3 +132,15 @@ An Ancestors' Way temple in the highlands has discovered something that could em
 <!-- author-notes -->
 Kafula: earlier text listed Kafula both as an obstacle (centuries-old genealogical grudges) and as Mwenekazi's one probable vote. The page now says she counts the vote as probable because she expects to talk Kafula out of the grudges.
 The Temple of Waters stands in Mpaso, but Chilala remains the spiritual center of the faith. kisro.md puts most of the faithful in Chilala and explains how far the High Priest will go to give the reading Mwenekazi wants.
+Chilala has no lake shore. The painted border closes it off eight to twenty miles north of the water. Samani holds the shore at Yumge, Boranaba, and Mataba, and Mpaso holds it from Beyhar eastward. The page had given Chilala part of the northern shore and thousands of fishing villages on it.
+The landings at Boranaba and Samani's fee are new. They explain how a state without a shore has fisherfolk who work the lake.
+The River of Petals is named for its spring blossom, as on the-river-of-petals.md and kisro.md.
+
+Possible answers: who is assassinating Mwenekazi's campaign agents, and why?
+
+Shundari. The killers are among the Shunde veterans Mwenekazi hired to train her army. They escort her agents on the road, so they know every route. The general wants the Electors to see that she cannot protect her own people, and he wants her too short of agents to reach Kafula before he does.
+
+Rukandiro of Mpaso. He wants a letter with Mwenekazi's seal on it that he can show the other Electors, and he sent men to rob her couriers of one. The first agent fought back and died, and the robberies have ended in killing ever since. Every body has been found without its dispatch case. He has not yet found a letter that says enough.
+
+Prince Mukwano. He reads the campaign dispatches in his mother's rooms, where nobody minds because his tutors have told everyone he is slow. He passes the agents' routes to a Legitimist noble, since he expects never to rule if she becomes Paramount. He thought the agents were only being turned back at the border. He has just learned that they are dead, and he cannot tell anyone without giving himself away.
+The conquered highlands are the settled upper Petals valley, above Mpaso. The hills farther east are unclaimed. Chilala's trade routes to the Elder Wilds are gone, since hundreds of miles of empty mountains lie between.

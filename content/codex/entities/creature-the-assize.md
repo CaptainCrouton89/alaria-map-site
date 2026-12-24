@@ -7,7 +7,7 @@ tags: ["creature", "ruins", "bound-haunt", "undead", "leader"]
 weight: legendary
 atmosphere: cursed
 relations:
-  - { rel: culture, kind: originatedIn, target: "732", note: "the last Lord Justice of Elderran, the seat of Old Tolaria; its mandate to govern the city was never lifted when the city emptied, so the spirit holds office over the ruin" }
+  - { rel: culture, kind: originatedIn, target: "2881", note: "the last Lord Justice of Elderran, the seat of Old Tolaria; its mandate to govern the city was never lifted when the city emptied, so the spirit holds office over the ruin" }
 role: leader
 statblocks:
   - { id: the-assize-dnd5e, system: dnd5e, label: "Standard", cr: 14 }
@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Assize is the ghost of the last Lord Justice of Elderran, the capital that ruled Old Tolaria, and it still holds court in the ruins. In life it was a magistrate, sworn to keep order in the city. The Apparatus of Severance destroyed Elderran centuries ago, and nobody with the standing to lift that oath ever came back to do it. The judge never resigned. Its spirit could not pass on with a sworn duty unfinished, so it went on governing, and the people it governs now are whoever walks in.
+The Assize is the ghost of the last Lord Justice of Elderran, the capital that ruled Old Tolaria, and it still holds court in an outer district of the ruins, about three miles from the center, where time runs slow but has not yet begun to crawl. In life it was a magistrate, sworn to keep order in the city. The Apparatus of Severance destroyed Elderran centuries ago, and nobody with the standing to lift that oath ever came back to do it. The judge never resigned. Its spirit could not pass on with a sworn duty unfinished, so it went on governing, and the people it governs now are whoever walks in.
 
 ### The standing docket
 
@@ -39,7 +39,7 @@ The haunting ends only when the office of Lord Justice is revoked. Someone must 
 
 ### Hooks
 
-*The summons.* A salvage crew went into Elderran to strip its archive, and one survivor has come out. She cannot stop reciting an ordinance, and she walks straight back toward the city whenever she is not physically restrained. The Assize conscripted her, then released her to deliver a summons. The rest of her crew must appear in court and answer for the theft. The court is expecting whoever follows her in. If nobody does, she will keep trying to go back.
+*The summons.* A salvage crew went into Elderran to strip its archive, and one survivor has come out. She cannot stop reciting an ordinance, and she walks straight back toward the city whenever she is not physically restrained. The Assize conscripted her, then released her to deliver a summons. The compulsion comes from the summons she carries. Creatures the Assize conscripts in its court are free again within a minute. The rest of her crew must appear in court and answer for the theft. The court is expecting whoever follows her in. If nobody does, she will keep trying to go back.
 
 *The writ that would end it.* An archivist has turned up a docket reference to a writ of dissolution for the seat of Elderran. It was drafted but never served when the region was abandoned, and a copy was filed in the court's own archive, where the Assize now guards it as evidence. Anyone who wants to take it off the shelf will be arraigned on the way there.
 
@@ -58,7 +58,7 @@ DEDUP / WHAT IT IS NOT (explicit in-body §"Not a haunt of names", placed EARLY 
 
 RESOLUTION BEAT. NONE of the four banned beats and explicitly NOT beat (i): striking the judge is futile-adjacent but does NOT buy a season or summon a worse occupant — it is an IMMEDIATE complication (the dead administration turns, the records seal) with no time-reset. The only real end is REVOKING the office with a document of competent authority (writ of dissolution / sovereign pardon / charter of surrender) — a knowable, gameable cure (the "laying to rest"), surfaced in body §"When the bench is broken" and seeded in hooks 2 and 3 (both non-reset levers tied to legal dissolution). No death-residue section (a legendary, but residue is not its lever; capped batch residue lives on the Pallrook only).
 
-EDGE. culture/originatedIn -> 732 (Old Tolaria / seat of Elderran). Target verified present in compiled.json. One direction; reverse computes. Chose originatedIn over a daemon edge deliberately: the brief offered worships daemon-mernath, but mernath = mourning/ancestral-remembrance/legacy, which pulls toward the litanarch's remembrance turf I am steering AWAY from — so no daemon edge; the place edge (its jurisdiction) is the truest single tie. Elderran named in prose for auto-link/readability; not a separate entity edge.
+EDGE. culture/originatedIn -> 2881 (Elderran; it pointed to the region, 732, before). Target verified present in compiled.json. One direction; reverse computes. Chose originatedIn over a daemon edge deliberately: the brief offered worships daemon-mernath, but mernath = mourning/ancestral-remembrance/legacy, which pulls toward the litanarch's remembrance turf I am steering AWAY from — so no daemon edge; the place edge (its jurisdiction) is the truest single tie. Elderran named in prose for auto-link/readability; not a separate entity edge.
 
 FOOD-WEB / BATCH. Different ruin from the other four batch members (Old Tolaria vs Implosion Mines / Skywatch / Cherruzil / Nyavminthk), so no forced same-site web; the shared thread across the batch is the dead-works niche. The dead administrative staff (clerks/criers/sentries) are the kept lawful dead of Elderran, consistent with a haunted capital; I assert nothing new about Old Tolaria's history beyond "the seat emptied and its mandate was never revoked" (the cause and date follow elderran.md, see the prose pass note below).
 
@@ -66,3 +66,5 @@ VOICE/STRUCTURE. Definitional opener that does NOT use "is the X that" and dedup
 
 PROSE PASS. Two facts corrected to match elderran.md (2881), old-tolaria.md (732) and the mage-king pages: the body used to leave the city's emptying unsettled (plague, war, or slow departure) and to say the polity had not existed for thousands of years. Elderran fell to the Apparatus of Severance, centuries ago. The stopped clocks in the body come from the statblock's regional effect "The Frozen Hour". The in-body contrasts with the litanarch and grudgefast described under DEDUP are no longer in the public prose; that reasoning lives only in these notes.
 The surviving chancery has the right to revoke the office but has not done so, as in the third hook. The original summons hook released the woman before she left the court. In the-assize-dnd5e, Pronounce Sentence can be resisted, prevents a conscript from leaving willingly and lasts at most a minute. The Frozen Hour and the other regional effects fade over days after revocation.
+
+The court stands about three miles from the center of Elderran, outside the last mile, where time crawls (elderran). A minute of conscription and a messenger's walk therefore work as written.

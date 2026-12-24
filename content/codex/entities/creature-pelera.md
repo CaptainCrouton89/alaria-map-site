@@ -10,7 +10,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A dark emerald dragon who claims The Glog forest and surrounding territory as her domain. Unlike Kanzekill to the south, who barely acknowledges the surface kingdoms in her obsessive hunt for Mountainveil, Pelera actively cultivates her reputation. She rules through fear and mystery, making the forest itself feel like her without ever needing to destroy a settlement. Every shadow might contain her. Every silence might be her approach. She is the Glog's apex predator, and she ensures no one forgets it.
+A dark emerald dragon who claims The Glog forest and surrounding territory as her domain. Unlike Kanzekill, more than 1,200 miles to the west, who barely acknowledges the surface kingdoms in her obsessive hunt for Mountainveil, Pelera actively cultivates her reputation. She rules through fear and mystery, making the forest itself feel like her without ever needing to destroy a settlement. Every shadow might contain her. Every silence might be her approach. She is the Glog's apex predator, and she ensures no one forgets it.
 
 ### The Shadow in the Forest
 Pelera is Dark-attuned, and her magic reflects this: concealment, misdirection, and the cold terror of unseen threats. She can move through The Glog's shadows without disturbing them, emerge from darkness that shouldn't contain anything her size, and vanish before witnesses can be certain what they saw. The forest's reputation for making travelers feel watched is no superstition. That is Pelera.
@@ -67,3 +67,6 @@ Some scholars theorize that Pelera's Dark attunement creates conditions the merm
 **The Shimmer Vision**: A merchant claims the lake showed him something, a vision of an object buried in the deep forest, something valuable enough to be worth any risk. He's assembling an expedition and needs people willing to enter Pelera's territory. The dragon's response to uninvited treasure hunters is well established. The merchant believes his vision makes him special. He's probably wrong.
 
 **Pelera's Question**: A survivor of a Pelera encounter reports that the dragon asked her something: "Where is the door that wasn't there?" The question makes no sense, but Pelera seemed genuinely interested in an answer. Scholars want to know what the question means. Finding out might require asking the dragon directly.
+
+<!-- author-notes -->
+- Kanzekill's lair is about 1,270 miles west of Shimmer Lake. This page used to put her to the south.

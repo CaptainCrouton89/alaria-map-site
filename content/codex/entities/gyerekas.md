@@ -63,7 +63,7 @@ The old, weathered reef shifts constantly, grain by grain. Hollow chambers can g
 
 Fine sand fills the gaps between the coral heads. When the temperature shifts it can behave like quicksand, and it is most unstable at dawn and dusk. Experienced travelers test their footing at those hours.
 
-The reef runs roughly forty miles from east to west. Its formations look alike, the moving sand changes the landmarks, and few routes run straight for long. Travelers without a guide can wander for days within a few miles of safety.
+The reef runs roughly eighty miles from east to west. Its formations look alike, the moving sand changes the landmarks, and few routes run straight for long. Travelers without a guide can wander for days within a few miles of safety.
 
 ### Trade and truce
 
@@ -72,3 +72,22 @@ Caravans heading south toward the jungles or north into the deep desert often st
 The camps sell fossil salt, coral stone and memory dust. They also hire out guides, who are expensive but essential for crossing the reef. The riders tell travelers what conditions are like in Husakas itself, and which caves and formations to stay out of.
 
 The whole reef is neutral territory. Clans at feud put the quarrel aside while they are inside it, and anyone who attacks a trader or traveler is punished severely. For outsiders, it is the safest place in the region to meet the scorpion riders.
+
+<!-- author-notes -->
+- The reef was forty miles long. The painted hills run about eighty.
+
+Possible answers: what animal is the Leviathan's Rest?
+
+It is a sea dragon from the Reign of Dragons, between ten and two and a half million years ago, when this country was still under water. It died in a fight, and a broken tooth from a second dragon is lodged in its spine under the dune. The Husakas do not know what it was. Their offerings began because riders who camped beside it could not get their scorpions to come near. Dragon scholars would pay more for the skull than for everything else in the reef.
+
+It is a sea animal whose kind still lives in the deep ocean, where no one has seen a whole one. Sailors in Regina and Port Echo have pulled up curved teeth the size of swords and sold them as curiosities. A tooth from the skeleton matches them exactly. The Husakas have a story that the animal's young will come back for it when the sea does, and the offerings are meant to show that the riders treated the body well.
+
+It is a giant scavenging fish that died while feeding on a dead titan, and it turned to stone on top of the titan's remains. Long before the Husakas, someone dug down to the titan and ground its bone there with special tools, and the spilled blood and bone powder are still in the sand. The desert blooms that give the Husakas their red dust grow around the dune where the spine disappears, and they open there in years when they fail elsewhere. The clans keep this secret. The offerings give them a reason to visit, and the rule against camping in sight of the skeleton keeps outsiders from seeing the harvest.
+
+Possible answers: what are the Dwellers Below?
+
+They are descended from Husakas harvesters who were trapped by a collapse many generations ago. The rock around them held ground-down titan blood, and it changed them as the red dust changed the founding generation of the Husakas. They need the dust more than the riders do, and they come to the surface when their own supply runs short. They still use a few Husakas words. The clans who block the entrances know whose children are inside.
+
+They are the last animals of the vanished sea. They were always pale and eyeless, and they lived in flooded caves under the reef while the sea still covered it. When the water retreated, the caves were cut off with the animals inside. They are not people, though they are clever enough to work together. They back away from torchlight because the heat hurts their wet skin. They come up only when the pools in the deepest warrens drop, and they take waterskins before they take anything else.
+
+They are people from the Underrealms, the tunnels that run through the crust far below. The deep warrens are the top of a route they have used for centuries. The ones seen near the surface are scouts, who are forbidden to be seen and are frightened of the open sky. People who go too deep are taken below for questioning, and some are still alive there. The Dwellers want salt, and would trade for it if anyone managed to talk to them.

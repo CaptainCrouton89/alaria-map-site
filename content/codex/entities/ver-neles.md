@@ -42,10 +42,13 @@ But Ver Neles is different. The river connects Kro Shiik to the sea—the sacred
 
 Young hunters have begun watching the settlements. Not attacking—the Rakiten gift-giving culture makes unprovoked violence shameful—but observing. Counting. Learning the halflings' routines. When the tribes finally decide to act, they'll know exactly where every colonist sleeps.
 
-The Roule colonists, for their part, believe the land was empty when they arrived. They don't know the Rakiten exist. They don't know they're drinking contested water. They don't know that the occasional missing goat or unexplained fire isn't bad luck.
+Roule's leaders know about the Rakiten, and have sent the land-factor Wendel Corvos to the autumn convocation with an offer of rent for the water. The colonists who traveled with him have watched the talks. Most settlers have met no Rakiten and still believe the land was empty when they arrived. They don't know they're drinking contested water, and they put the occasional missing goat or unexplained fire down to bad luck.
 
 #### Significance
 
 Ver Neles represents everything wrong with Roule's expansion: the casual assumption that unclaimed land is empty land, the failure to notice the people already using it, the incremental encroachment that feels like natural growth to the encroachers and deliberate theft to the displaced.
 
-The river will eventually force a confrontation. Either the Rakiten will act, or the colonists will push far enough inland to discover Kro Shiik itself. Neither outcome ends well for anyone.
+The river will eventually force a confrontation. Either the Rakiten will act, or the colonists will push their farms inland as far as Kro Shiik itself. Neither outcome ends well for anyone.
+
+<!-- author-notes -->
+- Roule's leaders know the Rakiten exist and are negotiating (person-wendel-corvos, faction-kro-shiik-convocation). Most settlers do not.

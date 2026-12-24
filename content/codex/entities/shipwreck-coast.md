@@ -14,7 +14,7 @@ The Shipwreck Coast stretches nearly three hundred miles along the eastern margi
 
 ### Geography
 
-Along most of the northern and central stretches, sheer cliffs rise two hundred to four hundred feet directly from the water. The waves have cut them into overhangs, sea caves and undercuts. The Banesnap Hills overlook the central stretch. In the south, the Elder Mountains end in the cliffs sailors call the Elder Teeth. Near those cliffs, slopes of loose scree run down to narrow beaches of dark volcanic sand. At the northern end, the Misty Valley gives travelers a way to the cliff tops. The Strangle River falls from the cliff face straight into the sea there, with no beach below.
+Along most of the northern and central stretches, sheer cliffs rise two hundred to four hundred feet directly from the water. The waves have cut them into overhangs, sea caves and undercuts. The Banesnap Hills overlook the central stretch. In the south, the Elder Mountains end in the cliffs sailors call the Elder Teeth. Just south of those cliffs, slopes of loose scree run down to narrow beaches of dark volcanic sand. At the northern end, the Misty Valley gives travelers a way to the cliff tops. The Strangle River falls from the cliff face straight into the sea there, with no beach below.
 
 The continental shelf drops away sharply within a mile of shore, so deep-water swells run straight onto shallow rock. They meet unpredictable currents sweeping down from the northern Wanderlands waters, and the resulting waves can swamp a ship with an experienced crew. The water stays cold all year because some of those currents come from the cursed Donclik Sound to the north.
 
@@ -38,7 +38,7 @@ Salvage is possible but rarely profitable. The cliffs make it nearly impossible 
 
 The Dalizi Confederation's eastern frontier ends at the Cerulean Crests and the Jackal Mountains. No state claims the highlands beyond them or the coast below. The confederation leaves both alone deliberately, after hard experience.
 
-There is little here to pay for a settlement. The land behind the cliffs cannot be farmed, and the salt spray kills any timber worth cutting. Most of the shore lacks fresh water. The Misty Valley has it, but the valley floor floods several times a year. There is no safe anchorage anywhere along the coast. Moon Goblins, ogres and worse hold the highlands above, so settlers would have to fight off raids from inland while every supply came in by sea, through the same waters that wreck ships. About once a generation, a merchant proposes building a lighthouse or a rescue station. The proposal dies when the cost becomes clear.
+There is little here to pay for a settlement. The land behind the cliffs cannot be farmed, and the salt spray kills any timber worth cutting. Most of the shore lacks fresh water. The Misty Valley has it, but the valley floor floods several times a year. There is no safe anchorage anywhere along the coast. Moon Goblins and worse hold the highlands above, so settlers would have to fight off raids from inland while every supply came in by sea, through the same waters that wreck ships. About once a generation, a merchant proposes building a lighthouse or a rescue station. The proposal dies when the cost becomes clear.
 
 > The sea takes what comes, and the mountains take what stays.
 > — a Dalizi saying
@@ -50,4 +50,5 @@ Sailors with business in eastern Aboyinzu waters stay at least twenty miles offs
 There are no reliable charts of the rocks, wrecks and sudden changes in depth. Some of the ships on the seafloor sank while trying to chart it.
 
 <!-- author-notes -->
-- The northern approach reaches the cliff tops. misty-valley.md describes fresh water and repeated floods there, and strangle-river.md ends the river in a waterfall with no beach. The southern beaches are near the Elder Teeth, where elder-mountains.md says the range itself ends in cliffs.
+- The northern approach reaches the cliff tops. misty-valley.md describes fresh water and repeated floods there, and strangle-river.md ends the river in a waterfall with no beach. The southern beaches begin just south of the Elder Teeth, and elder-mountains.md says the same.
+- Ogres no longer threaten the coast. Their hills are on the southwestern side of the Troyans, more than two hundred miles away.

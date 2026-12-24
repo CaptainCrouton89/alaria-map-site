@@ -4,7 +4,7 @@ name: "Bledreon"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "Dual-lidded desert people of Sheîr who prize water above all else and see clearly through the fiercest sandstorms."
+blurb: "Island sailors of Sheîr with a second, clear eyelid that keeps out salt spray, who never waste a drop of fresh water."
 relations:
   - { rel: culture, kind: subraceOf, target: "race-human" }
   - { rel: culture, kind: worships, target: "daemon-velarion" }
@@ -15,10 +15,14 @@ review:
   aiWritten: false
   action: keep
 ---
-The Bledreon are a human people of the arid lands of Sheîr, hardened to the harsh sun and the blowing sands. They are instantly recognizable by their dual-lidded eyes: a second clear membrane that draws across the eye to keep the blowing sand out. Every human carries the vestige of it, but in those who grow up under Sheîr's storms it thickens and toughens over the years until it works as a true lid, letting them see through weather that blinds anyone else. A Bledreon child raised away from the desert never develops it; an outsider who settles in the deep sand long enough will. Their skin darkens the same way, burned deep by a life under the open sun. They are known for their endurance and their stoicism. The Bledreon are a people of the human, their identity forged by desert life in Sheîr, not a separate biological lineage.
+The Bledreon are a human people of Sheîr. For centuries their sailors have worked the reefs and channels of the Shattered Sea. A second, clear eyelid lets them keep watch through blinding salt spray. Every human has a trace of this lid. Years on the water thicken it until it can close over the eye. A Bledreon child growing up inland has only the thin fold, while a newcomer who spends enough years at sea develops the full lid. The same years in the sun darken the sailors’ skin.
 
-Bledreon culture values preservation and water above all else. They are masters of desert survival, able to find sustenance where others would see only death. Their cities are marvels of cooling architecture, designed to catch the wind and hide from the sun. A Bledreon never wastes water, not a single drop, and they view those who do with barely concealed contempt.
+Many of Sheîr's islands are bare rock with no spring, so Bledreon culture values fresh water above almost everything else. Island families store rain in covered cisterns, and children learn early which islands have water and which only look as if they should. A Bledreon never wastes fresh water, not a single drop, and views those who do with barely concealed contempt. Their houses are built to catch the sea wind and keep out the sun. They are known for endurance and for saying little about hardship.
 
 #### Aspects
-- The desert provides, if you know how to ask
+- The sea provides, if you know how to ask
 - Clear sight in blinding storms
+
+<!-- author-notes -->
+- The Bledreon are islanders, as in `shei-r`, and the second eyelid keeps out salt spray. This page used to make them a desert people.
+- Their care with fresh water stays, because many of the islands are bare rock.

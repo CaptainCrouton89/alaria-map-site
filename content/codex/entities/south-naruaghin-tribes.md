@@ -40,7 +40,7 @@ Senwyn the Agonizer treats the South Naruaghin as prey and entertainment. The dr
 
 #### The Demonwatch Problem
 
-The South Naruaghin don't approach Demonwatch, but they can't ignore it either. The demons confined within the darkstone palace are immortal and powerful—contained but not defeated. Tribal lore holds that the demons occasionally escape briefly during moonless nights, and anyone caught near the palace is taken.
+The South Naruaghin don't approach Demonwatch, but they can't ignore it either. The demons confined within the darkstone palace are immortal and powerful—contained but not defeated. Tribal lore holds that the demons occasionally escape briefly during moonless nights, and anyone caught near the palace is taken. No one can say they have seen a demon outside its walls.
 
 The cursed reputation of Demortik Bay actually benefits the tribes somewhat—it keeps foreign ships away from their coast.
 

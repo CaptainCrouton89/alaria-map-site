@@ -18,7 +18,7 @@ The Hills of the Moon Goblins form a saddle in the southern Foggy Mountains. The
 
 ### Geography
 
-The hills are a distinct subrange of roughly thirty square miles, lying between the main peaks of the Foggy Mountains and the approaches to the Elder Mountains. They stand between 3,000 and 5,000 feet, lower than the mountains around them but still high enough to sit inside the fog that blankets the range.
+The hills are a distinct subrange about forty miles long and fifteen wide, lying between the main peaks of the Foggy Mountains and the approaches to the Elder Mountains. They stand between 3,000 and 5,000 feet, lower than the mountains around them but still high enough to sit inside the fog that blankets the range.
 
 The ground is broken into narrow valleys, box canyons, and ravines that end in rock. Rocky outcrops and caves throughout the hills give the goblins shelter and places to hide. Fog settles in the low pockets and never fully clears, so visibility is poor even by the standards of the Foggy Mountains.
 
@@ -64,7 +64,8 @@ Dream-crystals would be immensely valuable to certain magical practitioners, whi
 
 ### Surrounding country
 
-The Foggy Mountains surround the hills. The Elder Mountains rise to the southwest. Farther west, the Marrow Valley leads into the western highlands.
+The Foggy Mountains surround the hills. The Elder Mountains rise to the southwest. Farther west, the Marrow Valley leads toward the central highlands.
 
 <!-- author-notes -->
 - The painted map and elder-mountains.md put the Marrow Valley west of the Elder Mountains, not between the range and these hills. The record of violent encounters applies here; misty-valley.md describes scouts who rarely attack in that valley.
+- Size, from the map: about forty miles by fifteen, replacing thirty square miles.

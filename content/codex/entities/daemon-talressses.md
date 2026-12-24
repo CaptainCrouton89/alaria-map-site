@@ -17,7 +17,7 @@ review:
 
 **Era of ascension:** Dark Ages (~100 SD). **Cohort: current.** Talressses emerged from a period of post-World-Fire confusion when small communities were desperate for guidance; he found early purchase among those who would mistake performance for wisdom.
 
-**Worshipped by:** The Shailin halflings of Sestros, who believe him to be an oracle. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Shailin halflings of Sestros, who believe him to be an oracle.
 
 ### Personality
 Prideful, ambitious, shameless, bitter, likes to show off.

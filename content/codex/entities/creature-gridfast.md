@@ -2,13 +2,13 @@
 id: "creature-gridfast"
 name: "the Gridfast"
 entityType: creature
-blurb: "A shadow-spirit fastened to one sacrificial brazier of Zylogmus, lurking in its shadow to strike the hands that light it."
+blurb: "A thing made of the shadows of people burned at one brazier in Zylogmus. It grabs whoever is pushing the next person in, and pulls."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-gridfast/banner.webp
-tags: ["creature", "zylogmus", "spirit", "lurker"]
+tags: ["creature", "zylogmus", "lurker"]
 weight: standard
 atmosphere: cursed
 relations:
-  - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "accreted at one of the labyrinth's eternally burning sacrificial braziers from the shadows of those burned there" }
+  - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "forms at sacrificial braziers from the shadows of the people burned there" }
 role: lurker
 statblocks:
   - { id: creature-gridfast-dnd5e, system: dnd5e, label: "Standard", cr: 5 }
@@ -16,43 +16,45 @@ review:
   aiWritten: false
   action: keep
 ---
-A Gridfast is the accreted shadow of everyone ever burned at one brazier, fastened to that brazier and unable to leave it. The sacrificial braziers of Zylogmus burn eternally, scattered through the labyrinth, and into each one a steady traffic of the weak is given over — burned alive to buy a grid-square out of its monthly death. Most of those shadows sink to Malstaris and are gone. At a few braziers, the ones that have taken sacrifices longest and most often, the shadows do not all sink. Something of them catches on the brazier instead, layer on layer, decade on decade, until the stone has a shadow of its own that does not match the fire, and that shadow wants the thing braziers are fed.
+Two guards were pushing a man into a brazier in Zylogmus Eternus when something took hold of the nearer guard by the wrist. It looked like his own shadow on the floor, except that it had too many hands. It pulled, and he went into the fire. The man they had brought was still standing at the edge.
 
-### Bound to the brazier
+The creature is called a Gridfast. It is made of the shadows of people who were burned at that brazier. A person's shadow normally leaves the world at death and goes down to Malstaris, the plane below. At a brazier that has been used very often, over many years, some of the shadows stay behind and run together into one.
 
-A Gridfast cannot leave its brazier, and this is the first thing to understand about fighting one, because it is also the way to never fight one at all. The creature is fastened to its stone the way heat is fastened to a coal; drag it off and it snaps back, weakening the farther it is pulled, useless past about thirty feet. So a Gridfast holds exactly one room. Walk wide of the brazier and it cannot touch you. The trouble is that braziers are not optional in Zylogmus. The grid-squares they buy out are squares full of people who will otherwise die in their sleep, and so the brazier must be lit and fed on schedule, and feeding it means coming within reach of the thing that lives in its shadow and hates the hand on the wood.
+### What it does
 
-Unlike the labyrinth's roaming night-shadows, it never sank and never wandered; it caught on this one brazier and carries no single dead person's strand. It is a sediment of many shadows, a thing the brazier grew the way a long-used threshold grows a stain, and it remembers only what was done at this stone, over and over, to make it.
+A shadow has no thoughts or feelings of its own. The Gridfast repeats the last thing that the people in it did. Most of them grabbed at whoever was pushing them, and tried to pull that person in too.
 
-### How it strikes
+So it does the same, every time somebody is burned there. It lies flat on the floor among the ordinary shadows that the fire throws, and nobody can pick it out. When someone at the brazier begins to force another person toward the fire, it comes up from the floor and grabs the one who is pushing. It is very strong. It ignores the person being pushed, and it ignores people who only walk past. It will fight anyone who attacks it.
 
-A Gridfast lurks. It lies flat in the brazier's own shadow, indistinguishable from it, in the pooled dark the flames throw against the floor and the walls, and it does not move while it is watched. It waits for the one moment its prey must look away: the moment of lighting, when the tinder takes and the eyes go to the flame, or the moment of feeding, when the sacrifice is lifted and everyone's attention is on the work. Then it comes up out of the floor-shadow into the hand on the wood. A Gridfast's reach is the reach of the firelight; anywhere the brazier throws a shadow, the Gridfast can be, and it strikes from whichever shadow is behind you. It drags toward the coals. What it wants, in the dim and instinctive way the sediment of a thousand burnings can want anything, is to put the hand that feeds the brazier into the brazier, and it is strong enough at the moment of the grab to nearly manage it before the rest of the party can haul their fellow back.
+The braziers of Zylogmus spare a grid square from its monthly death when someone is burned alive in them, and they don't care who. If the Gridfast pulls a guard in alive, the square is spared that month.
 
-A brazier gone cold is a Gridfast gone quiet. Let the fire die and keep it dead, and the shadow on the stone has nothing to throw itself from and nothing to want; it thins over the following days and lets go. The catch is the one Zylogmus always sets. A brazier left cold is a grid-square left unbought, and the people in that square begin to die in their sleep, one a month, until someone lights the stone again and wakes the thing that lives in its shadow.
+### Living with one
+
+It can't go more than about 30 feet from its brazier of its own accord, so the rest of the settlement is safe. The people who carry out the burnings are not. Some wardens have them use long poles, which works until the Gridfast takes hold of the pole. Anyone who doesn't let go is pulled along with it. Others tell a condemned person that they can go free if they push somebody else in.
+
+### Getting rid of it
+
+A Gridfast can be destroyed, with magic or with ordinary weapons and patience. It comes back. Once a few more people have been burned at the same brazier, their shadows run together and there is a new one.
+
+The only lasting cure is to destroy it and never burn anybody there again. If the square has no other brazier, that means one of its people will die in their sleep every month. Some settlements have decided that they would rather lose a guard now and then.
+
+On rare occasions a brazier goes out. Nobody can be burned in it until it is lit again, which is very hard to do. Until then the Gridfast lies still unless someone attacks it.
 
 ### Hooks
 
-*The brazier that takes the lighters.* A grid-government has lost three brazier-tenders in a season to a stone they say is cursed, and they are right without knowing why; a Gridfast has grown thick enough at that brazier to take the hand that feeds it. They want the curse lifted so the brazier can be fed safely, not understanding that the only safe brazier is a cold one, and that a cold one means their square starts dying. Whoever takes the job has to decide which death the town gets.
+*Nobody will push.* Three guards have died at one brazier since spring, and the rest refuse to go near it. The burning is in four days. The wardens will pay the party to destroy whatever is there, and they won't say what they plan to do with the brazier afterward. The woman they mean to burn is locked in a room next to the party's.
 
-*The cold square.* A reformist faction in a labyrinth-city has begun letting certain braziers go cold on principle, refusing to burn the weak, and the squares those braziers bought are now losing one sleeper a month to the grid. At the oldest of the dead braziers a Gridfast is thinning toward nothing — and the families of the new grid-dead want it relit, want the sacrifices resumed, and want the reformers stopped. The fight over a single cold stone is the whole moral economy of Zylogmus in miniature.
+*Half the bargain.* Benvar Velluti was condemned to burn. The wardens told him he could go free if he pushed someone else in, and he agreed. He has just found out what happened to the last four people who accepted. He has two days, and he wants either a way out or a way to do it and live.
 
-*What the sediment remembers.* A scholar of the labyrinth believes a Gridfast can be read — that the layered shadow of a brazier holds, dimly, the shape of every sacrifice ever burned there, and that a long-fed brazier is therefore a record of who a city has been quietly feeding to the grid for centuries. Getting at that record means holding a Gridfast without destroying it and without being dragged into its coals, and it means a city's worth of powerful people would rather the names of who they burned stayed in the fire.
+*The magistrate's turn.* The people of one square have learned what lives at their brazier. They have invited the magistrate who signs the burning orders to carry out the next one himself, in front of everyone, as an honor. He has accepted. His daughter suspects something and has come to the party for help.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+A shadow alone feels nothing, so the Gridfast has no hatred, wishes or memories. It repeats an action.
 
-WHAT IT IS / CANON. The Gridfast is a place-bound shadow-spirit of Zylogmus's sacrificial braziers — a lurker fastened to a single Material-side object. Canon consumed verbatim (region-zylogmus-eternus.md): the eternally burning sacrificial braziers, scattered through the labyrinth, into which the weak are "burned alive" to spare a grid-square its monthly death; the invisible death-grid; "shadows of the dead come out at night and kill those still wandering." The Gridfast is NOT those night-shadows — it is a sediment accreted at one brazier from the shadows of those burned there, bound to the stone. Its strike is firelight-shadow ambush (a true lurker), and its grab drags the lighter toward the coals (the ironic predator-of-the-sacrificers).
+The braziers rarely go out, so nobody has to light one for a burning. One that does go out is very hard to relight, and nobody can be burned there until it is lit (region-zylogmus-eternus). It is undecided whether the Gridfast is one of the shadows of the dead that come out at night. Do not say either way.
 
-DEDUP / "WHAT IT IS NOT": stated briefly in §1–2. Distinct from creature-shades.md (free shadow-husks that SANK to Malstaris holding the dead's secrets; the Gridfast did not sink — it caught on the brazier, stays on the Material side, holds no single dead person's strand). Distinct from the region's generic night death-shadows (those roam the halls and sank toward Malstaris; the Gridfast never sank, caught on one brazier, and holds one room). The contrast is place/origin only — no undead/turning language.
+*Nobody will push:* the wardens mean to go on using the brazier, and there will be another Gridfast within a year.
 
-ROLE = lurker (lies flat in the brazier's shadow, motionless while watched, strikes when attention goes to the flame; statblock = Shadow Ambush + Shadow Stealth + the drag-to-coals grab). CR 5, short-to-mid per brief, weight standard, 3 sections (deliberately shorter silhouette than the legendary/major siblings). Beat: NONE — its resolution is spatial/avoidance (it can't leave the brazier; walk wide, or let the brazier go cold to unbind it). This avoidance/cold-quench answer is deliberately NOT one of the four banned beats (no self-renewal, no disgorge, no rescue-clock, no corpse-becomes-next). NO residue section.
+*Half the bargain:* the Gridfast acts when one person forces another. If the other person steps in willingly, or if nobody is pushed, it stays where it is. The wardens have never let anyone go.
 
-THE COST / COMPLICATION (lore-complication move, §2–3 and hooks): the cure (cold brazier) IS the catch — a cold brazier is an unbought grid-square, so quenching the Gridfast restarts the monthly sleep-deaths. The rule (feed the brazier to spare the square) and its inversion (the brazier you must feed is the one that kills you, and the cure kills others) are both true at once — the moral economy of Zylogmus, left unresolved.
-
-CANON SAFETY. No claim the Gridfast causes grid-deaths (the grid does). No daemon, no lineage — defer flags untouched. The "scholar of the labyrinth" (hook 3) is an unnamed quest-giver, NOT a roster scholar attribution. Type chosen aberration (sediment-shadow).
-
-EDGE (one, one direction; reverse computes): culture/originatedIn → region-zylogmus-eternus. Target verified in compiled.json (entityType region). region file NOT edited.
-
-FOOD-WEB LINK (batch cross-reference): the Gridfast and the Graywrit are two organs of the same Zylogmus death-grid — the brazier a Gridfast haunts BUYS a square out of the monthly death; the Graywrit collects from the squares the braziers DON'T buy. A city's choice to feed or not feed a brazier divides its dead between the two. Named in both files.
-
-NAME. "the Gridfast" — grid (the labyrinth's death-grid) + fast (fastened, held fast, bound). A compound head -fast, grep-clean across content/codex/entities/, not a reserved head. VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of-three, no scholar hedges; hook quest-givers unnamed.
+*The magistrate's turn:* his daughter is right. If he is alive when he goes into the fire, the square is spared for the month, and the people who arranged it are counting on that.

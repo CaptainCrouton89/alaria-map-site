@@ -24,6 +24,13 @@ These elves reside north of Gorath, having returned from their cosmic journeys w
 
 The Vyko were built to leave. The planar envelope around Alaria holds the void out and the living in, and someone wanted elves who could cross it and come back whole. A maker worked void-stuff into a stock of elves, a binding that lets the body hold together where nothing else can, and the working left its mark in the skin: the deep indigo of the gap between planes, flecked white with the lights that hang in it. It bred true. Every Vyko is born void-marked and envelope-proof, fit for a crossing whether or not one is ever asked of them. What the maker meant them to bring back went unrecorded, and the errand, if there was one, was abandoned. The patience that other races find so trying is the residue of that: a people built for a journey, kept waiting, and long past expecting the order to go.
 
+### The forgotten craft
+
+Vyko smiths once made stars in the Celestial Forges, on the undersides of the astral islands, and then abandoned them. The Vyko who live today have forgotten how it was done. None of them can work a star-forge or speak the commands its constructs obey, and the constructs give a Vyko no authority by birth.
+
 #### Aspects
 - Cosmic wanderer
 - Time moves differently for me
+
+<!-- author-notes -->
+- The Vyko built the star-forges and have since lost the craft and the forge-cant. This matches creature-fornace, creature-slagward and plane-celestial-forges, which need the smiths' authority to be lost.

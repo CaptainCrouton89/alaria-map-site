@@ -81,4 +81,18 @@ Facts changed in the prose pass:
 - The page put the Deep Warren under the eastern slopes. The map draws Mez at the northeastern end, with the Suki Jungle to the east and Chimea on both sides of the range. It puts Bumbaldry in the foothills and Boggabilla on the coast, so the settlements are no longer all described as deep in the range or on the jungle border.
 - The timing of the loss of light follows race-dwarf-aureum.md, which puts most of the works in darkness by the time of the conquest.
 
-Open: the emissary's actual price, and who is organizing the uprising. Existing lore points to Candelum's light for the first (race-gnome-bloodlings.md) and to the Last Lamp's fighting wing, acting without Orenna, for the second (faction-last-lamp.md). Neither is confirmed.
+Possible answers: What does the Bloodling emissary want?
+
+The light in Candelum. The oldest families need measured burns of liquid sunlight to treat the wasting in their blood. The emissary will offer the Empire an end to the raids if the Second Legion helps them take the hall and hands over any glass-tenders it captures.
+
+The deep mines, in writing. The Lyzine are digging southwest from the Deep Warren and have already broken into two Bloodling galleries. The families cannot fight on two fronts, so they want a treaty that fixes a depth below which no imperial crew may dig.
+
+Outside blood. One of the proudest families has decided to break its own law and marry out, because the wasting has reached its last heir. The emissary serves that family alone. The peace offer covers a search for a healthy match at the Chimean court, and the other families would kill the emissary if they knew.
+
+Possible answers: Who is organizing the uprising?
+
+The fighting wing of the Last Lamp, acting without Orenna. They mean to seize Candelum's reserve on the first night and spend all of it on one attack.
+
+Dern. It still counts the War of Bone as unfinished. Dernish agents are bringing the weapons down through the range and want Chimea tied up in the south. They do not intend to send soldiers once the fighting starts, and the cells do not know that.
+
+A Bloodling family, working through captured tunnel-runners who carry its orders to the cells as if they came from the Last Lamp. It wants the legion and the rebels to destroy each other, which would leave Candelum with few defenders.

@@ -2,121 +2,113 @@
 id: "2228"
 name: "Elebria"
 entityType: poi
-blurb: "A lava dragon who claims the southwestern Pindolin Islands, where the Earth and Fire leylines converge into volcanic fury."
+blurb: "The lava dragon of the southwestern Pindolin Islands, who destroys any ship that enters her waters."
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-elebria/banner.webp
 coordinates: [545, 552]
 zoomLevel: 5
-tags: ["dragon", "earth", "fire", "pindolin-islands"]
-sources: ["all_sections_formatted/Aboyinzu.md#L6886"]
+tags: ["dragon", "earth", "fire", "pindolin-islands", "lava"]
+sources:
+  - "bestiary/dragons/Elebria.md"
+  - "all_sections_formatted/Aboyinzu.md#L6886"
 relations:
   - { rel: spatial, kind: within, target: "2306" }
 review:
-  aiWritten: true
-  archetype: ai-ok
+  aiWritten: false
   action: keep
-  notes: "Coherent lava-dragon NPC. Geo accurate: SW volcanic Pindolins (545,552). Earth-Fire convergence matches region body. Cross-refs Oboros/Findra consistent. Keep."
 ---
-A lava dragon who claims the southwestern Pindolin Islands, where the Earth and Fire leylines converge into volcanic fury. Elebria is the most territorial of the archipelago's three dragons and the least interested in conversation. She doesn't negotiate. She doesn't bargain. She burns.
+Elebria is a lava dragon who claims the volcanic southwestern Pindolin Islands. She was the first of the archipelago's three dragons to settle there, and she is the least interested in dealing with anyone. She refuses to negotiate, take tribute or allow visitors. She has been called the Furnace-Dweller and the Burning Silence, but no epithet has stuck, because she has killed everyone who tried to give her one.
 
-#### Appearance
+### The isolation
 
-Elebria's scales shift between states depending on her temperature. When cool, a relative term for a creature whose resting temperature would melt iron, she appears almost statuesque: black volcanic stone, rough-textured, with veins of dull orange tracing where magma flows beneath the surface. Her eyes are the only constant brightness, twin points of molten gold that never dim.
+Most dragons want something from the world, whether that is gold, worship, territory, recognition, or revenge. Elebria wants to be left alone.
 
-When she heats, in anger or combat or the simple pleasure of basking on a lava flow, the black scales crack and separate, revealing the churning orange beneath. At full fury, she becomes difficult to look at directly. The heat haze around her body distorts vision. The air itself burns.
+She destroys any ship that enters her waters, without warning and without giving the crew a chance to explain. Sometimes she surfaces beneath the ship and burns through the hull. Sometimes she breathes on it from a distance, or heats the water around it until it boils.
 
-She's smaller than Oboros, larger than Findra, and substantially denser than either. Her body retains heat from the leyline convergence the way a forge retains heat from its coals. She doesn't fly often, since the energy expenditure costs heat she'd rather conserve, but when she does, she leaves scorched air in her wake.
+She takes no particular pleasure in killing. She wants to be sure nobody comes back. Even a survivor who stayed away might tell others about the place and give them the idea that she would negotiate over her territory.
 
-#### The Territory
+Early on, some lords on the mainland sent tribute in the hope that she would leave their ships alone. She burned the tribute and the ships that carried it, and the lords stopped sending any. She sometimes ignores a ship that stays at the boundary of her waters and comes no closer, and most of what is known about her was seen from such ships.
 
-Elebria's domain encompasses the volcanic southern Pindolins: a cluster of islands created and continuously reshaped by the Earth-Fire leyline convergence. The geology is violent: thermal vents, lava tubes, calderas that periodically overflow, beaches of black sand that steam when waves touch them.
+### The leyline convergence
 
-Nothing lives here that can't survive extreme heat.
+Elebria lairs where the Earth and Fire leylines intersect, at one of the most powerful convergence points in the Pindolin archipelago. The combined energies create effects found nowhere else.
 
-The heart of her territory is an active volcano the locals call the Furnace, though "locals" is generous, since no one actually lives within fifty miles of it. The volcano erupts constantly in small ways, producing flows that reshape the coastline annually. Elebria has excavated chambers within the cone itself, creating a lair of liquid stone and superheated air.
+The most sought-after is obsite, a glass-like volcanic stone that holds heat indefinitely. An object made from obsite never cools below the temperature it was forged at, and an obsite weapon quenched in magma stays hot enough to cut steel without effort. The only reliable source is Elebria's territory, so most people who go to harvest it die there. A few captains who have learned her habits collect it from the beaches at the edge of her territory and get away before she arrives.
 
-**The Throat**: The main chamber, a partially flooded magma lake where Elebria spends most of her time submerged in liquid rock. She finds it comfortable. Visitors who approach the chamber's edge typically combust before reaching it.
+The ground is unstable. Stone moves, islands sink and rise, and volcanic vents open without warning. Elebria reads these shifts by instinct, and visitors can't. Fire elementals occasionally form near the strongest convergence points, usually as wisps of flame or serpents of magma. Once something larger began to form, and Elebria killed it before it was complete. Earth elementals are rarer and more dangerous, because their stone bodies hold volcanic heat.
 
-**The Vents**: Tunnel networks that connect to thermal vents throughout the southern islands. Elebria can travel through these, swimming through solid stone softened by leyline heat, emerging wherever volcanic activity surfaces.
+The convergence also strengthens Elebria herself. Near its heart she is effectively unstoppable. Dragon-hunters have tried to kill her there, and their remains are now part of the volcano.
 
-**The Cooling Pools**: Shallower chambers where lava cools to a merely lethal temperature. This is where Elebria stores things she wants to preserve rather than destroy. Not much survives long-term, but some materials actually improve with heat treatment.
+### Appearance
 
-#### Temperament
+Elebria's scales change with her temperature. When she is cool, which for her still means hot enough to melt iron, she looks like a statue in rough black volcanic stone, with veins of dull orange where magma flows beneath the surface. Her eyes are twin points of molten gold that never dim.
 
-Elebria is not complicated.
+As she heats, the black scales crack and separate, and the churning orange beneath shows through. At full fury the air around her burns, and the heat haze makes her difficult to look at directly.
 
-She wants to be left alone. She wants her territory respected. She wants heat, stone, fire, and the absence of things that aren't those. Other dragons tolerate visitors, make deals, engage in politics. Elebria considers such behavior exhausting and pointless.
+She's smaller than Oboros, larger than Findra, and substantially denser than either. Her body retains leyline heat the way a forge retains coals. Flying costs her heat she'd rather conserve, so she doesn't do it often. When she does, she leaves scorched air in her wake.
 
-Her response to intrusion is immediate and violent. Ships that enter her waters without invitation, and invitations are never given, are destroyed before they can be warned, threatened, or given any chance to explain. She surfaces beneath them and melts through their hulls, or she breathes fire from a distance, or she simply heats the water around them until it boils. The method varies; the outcome doesn't.
+### The lair
 
-This isn't cruelty. Elebria doesn't enjoy killing particularly. It's efficiency. Dead intruders don't come back. Survivors might. Survivors might tell others. Others might think the territory is open to negotiation.
+The Furnace is an active volcano in the southwestern Pindolins. It erupts constantly in small ways and reshapes the nearby coastlines every year. Nobody lives within fifty miles of it. Elebria has excavated chambers within the cone itself.
 
-The territory is not open to negotiation.
+She spends most of her time in the Throat, a partially flooded magma lake, submerged in liquid rock. She finds it comfortable. From the Furnace she can reach thermal vents throughout the southern islands by way of the Vents, a network of tunnels where leyline heat has softened the stone enough for her to swim through it.
 
-#### The Leyline Convergence
+The Cooling Pools are shallower chambers where the lava cools to temperatures that are still lethal. She stores things there that she wants preserved.
 
-The Earth and Fire leylines intersect directly beneath Elebria's lair, one of the most powerful convergence points in the entire Pindolin archipelago. The combined energies create effects found nowhere else:
+### Combat
 
-**Obsite Formation**: A glass-like volcanic stone that retains heat indefinitely. Objects made from obsite never cool below their forging temperature. A blade quenched in magma stays hot enough to cut through steel without effort.
+Elebria's breath is superheated magma, expelled at pressure. The spray fans across hundreds of feet and clings to whatever it touches. On a ship caught in the spray, the planks burn through and the iron fittings melt.
 
-**Geological Instability**: The convergence destabilizes reality in the immediate area. Stone moves. Islands sink and rise. New volcanic vents open without warning. Elebria has learned to read these shifts instinctively; visitors have no such advantage.
+At combat temperature her body is dangerous to approach. Unprotected flesh blisters at fifty feet, and metal weapons become too hot to hold. Her scales are volcanic stone animated by her will, and conventional weapons don't penetrate them. Water magic is the obvious counter, but at this temperature it evaporates before it reaches her.
 
-**Elemental Bleed**: Fire elementals occasionally manifest near the strongest convergence points: wisps of living flame, serpents of magma, once something larger that Elebria killed before it could fully form. Earth elementals are rarer but more dangerous, their stone bodies incorporating volcanic heat.
+She also fights with the ground. Through the Earth leyline she can crack cliffs, collapse tunnels, and open vents beneath an enemy's feet. She can sink into lava or stone, disappear completely, and erupt somewhere else, so in her own territory she can strike from any surface.
 
-**Amplification**: Elebria's power increases dramatically near the convergence. At the Furnace's heart, she is effectively unstoppable by conventional means. Dragon-hunters have tried. The Furnace has absorbed their remains.
+### History
 
-#### History
+Elebria arrived roughly five centuries ago, the first of the Pindolin dragons to claim territory. She killed everything that resisted her, which took about two weeks. The plants burned. Only animals that could already tolerate the heat survived. She has kept everyone out by force ever since.
 
-Elebria came to the Pindolins roughly five centuries ago, the first of the current three dragons to claim territory here.
+About 400 years ago Oboros settled in the archipelago and offered her a ritual exchange of gifts. She accepted to avoid a fight, without realizing the exchange meant that neither dragon would attack the other. They have not fought since. Findra came about a century later and settled at the northern tip of the archipelago. Elebria ignored her, and they have never met.
 
-She doesn't discuss where she came from or why she left. The few scholars who've researched the question found fragmentary references to a "burning terror" that devastated several Dragon's Spine settlements around that time, but whether that was Elebria arriving or something else is unclear.
+She doesn't discuss where she came from. Fragmentary records mention a "burning terror" that devastated Dragon's Spine settlements around the time she arrived. They don't establish whether it was Elebria.
 
-What's known:
+### What drives her
 
-**The Claiming** (~500 years ago): Elebria arrived at the volcanic southern islands and killed everything that resisted her claim. This took approximately two weeks. The local fauna adapted; the local flora burned.
+Elebria has never explained why she wants to be alone. There are four possible reasons, and more than one of them may be true.
 
-**The Oboros Arrangement** (~400 years ago): When Oboros established himself in the central islands, he approached Elebria with a gift exchange ritual. She accepted because the gifts were acceptable and fighting seemed like more effort than not fighting. She's never entirely sure what she agreed to, but Oboros hasn't violated whatever terms exist, so it doesn't matter.
+She may be hiding. Something happened before she came to the Pindolins that she doesn't want to face, or something is looking for her, and she chose volcanic territory because it is easy to defend as well as comfortable.
 
-**The Findra Non-Event** (~300 years ago): When Findra arrived in the northeast, Elebria noticed and didn't care. The Force dragon was nowhere near her territory and showed no interest in approaching. They've never interacted directly.
+She may be healing. Dragons can carry wounds that take centuries to recover from, and she could be using the leyline to regenerate damage that would have killed anything else.
 
-#### Combat
+The convergence may have changed her. Long exposure to Earth and Fire together could be making her more like the elements she embodies, with the patience of stone and the violence of an eruption.
 
-Elebria doesn't fight. She annihilates.
+Or she has always been like this. Some creatures are simply antisocial, and she may have found a place that suited her and been content to burn anyone who disturbs it.
 
-**Breath Weapon**: Superheated magma rather than true fire, expelled at pressure. The spray fans across hundreds of feet, clinging to whatever it touches and continuing to burn. Ships struck by her breath don't just catch fire; they melt.
+### Hooks
 
-**Heat Aura**: At combat temperature, approaching Elebria causes thermal damage. Unprotected flesh blisters at fifty feet. Metal weapons become too hot to hold. Armor becomes an oven.
+#### The obsite run
 
-**Stone Manipulation**: Through the Earth leyline, Elebria can shift stone: cracking cliffs to bury enemies, opening volcanic vents beneath their feet, collapsing tunnels they're fleeing through.
+A patron wants obsite badly enough to fund an expedition. Few survive the trip, but those who bring back obsite can sell it for an extraordinary profit.
 
-**Submersion**: She can sink into lava and stone, disappearing completely, then erupting from unexpected directions. Fighting her in her territory means fighting an enemy who can strike from any surface at any time.
+#### The cooling
 
-**Durability**: Her scales are volcanic stone animated by draconic will. Conventional weapons don't penetrate. Magic has more success, but water magic, the obvious counter, evaporates before reaching her at combat temperature. Cold magic might work theoretically; no one has survived long enough to test it properly.
+Volcanic activity at the Furnace is decreasing. The Fire leyline may be weakening, Elebria may be dying, or something else may be drawing off the heat. Any of these changes the balance of power in the Pindolins.
 
-#### Dealing With Elebria
+#### What she's hiding from
 
-You don't.
+Someone has information about Elebria's past, including what she fled and why she hides. It could be used as leverage against her. It could also get everyone who knows it killed.
 
-Elebria doesn't bargain. She doesn't trade. She doesn't allow visitors, researchers, or ambassadors. Every attempt at diplomatic contact has ended in violence. Every attempt at negotiation has ended in burning ships.
+#### The awakening
 
-The closest anyone has come to productive interaction:
+One of the fire elementals near the convergence has grown too large for Elebria to dismiss easily. She might, just this once, tolerate outside help. Her price would be steep and the odds of survival poor.
 
-**The Harvest Ships**: Some captains have learned to collect obsite from beaches at the edge of her territory, close enough to find the material, far enough to flee before she arrives. Success requires speed, luck, and intimate knowledge of her patrol patterns. The profit margins make the risk worthwhile for desperate people.
+<!-- author-notes -->
+- This page used to call Elebria the oldest of the three Pindolin dragons. `creature-oboros-the-cunning`, `oboros-the-cunning` and `2306` (Pindolin Islands) all give that to Oboros, so the opening now says she was the first to settle, which matches the History section here and on `2306`.
+- Elebria had two pages, this one and `creature-elebria`. They are now one page, kept here because the map prints her name at this pin.
+- Of the animals living on the islands when Elebria arrived, only those already able to withstand the heat survived.
 
-**The Tribute Attempts**: Early in her occupation, some mainland lords tried offering tribute in exchange for safety. She burned the tribute and the ships carrying it. The lords stopped trying.
+Possible answers: Why does Elebria isolate herself?
 
-**The Watching**: Elebria seems to tolerate being observed from a distance. Ships that remain at the territorial boundary, clearly not approaching, are sometimes ignored. This has allowed limited study of the volcanic activity and occasional sightings of Elebria herself. The moment those ships cross into her waters, tolerance ends.
+She was the "burning terror". She lost control of her own heat in the Dragon's Spine and burned settlements she had not meant to touch, along with the only other dragon she had ever let live near her. She stays where nothing around her can burn, and she kills visitors quickly because she fears being near them for long.
 
-#### What Drives Her
+She is wounded. A titan-bone spearhead is lodged under her breastbone, and only the heat of the convergence keeps the wound closed. If the Furnace goes on cooling she will begin to die, and she will then have to accept help from someone who can reach the spearhead.
 
-Why Elebria is so violently isolationist is an open question. Most dragons are territorial, but most dragons also enjoy displays of power, accumulation of wealth, interaction with lesser beings. Elebria wants none of these things.
-
-The leading theories:
-
-**She's hiding**: Something happened before she came to the Pindolins. Something she doesn't want to face or be found by. The volcanic territory is defensible, not just comfortable. The isolation is necessity, not preference.
-
-**She's healing**: Dragons live long enough to accumulate wounds that take centuries to recover from. Elebria might be injured in ways that aren't visible, using the leyline convergence to slowly regenerate from damage that would have killed anything else.
-
-**She's changed**: Long exposure to the Earth-Fire convergence might have altered her psychology. She's becoming more like the elements she embodies: patient as stone, violent as eruption, incapable of the social complexity that comes naturally to other dragons.
-
-**She's always been like this**: Some creatures are simply antisocial. Elebria might be a dragon who never wanted company, found a place that suited her, and has been content to burn anyone who disturbs that contentment.
-
-The truth might be all of these, or none. Elebria isn't answering questions.
+She is guarding something. The larger elemental she killed before it was complete keeps trying to form again, and each attempt is stronger. She drives ships off because living creatures close to the convergence feed it. The "burning terror" was the first one, which she chased to the islands and killed there.

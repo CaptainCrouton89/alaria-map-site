@@ -24,15 +24,15 @@ Soldiers rotate in from Gorath, but the command has become hereditary in all but
 
 Gorath needs captured escapees and the names of underground railroad contacts. Slavewatch reports enough of both to look vigilant and justify its existence. It never catches all the escapees, because that would end the problem and end the posting.
 
-The northern villages need the patrols to look away. A village can pay a "navigation fee," and Kassander's patrols will be elsewhere when escaped slaves move through. The fortress takes these bribes in coin, goods, and information.
+The northern villages need the patrols to look away from their smuggling. A village can pay a "navigation fee," and Kassander's patrols will be elsewhere when its contraband moves through. The fortress takes these bribes in coin, goods, and information.
 
 The slavers need news of the ports. Slavewatch tells them which coastal towns are accepting new cargo and which are temporarily "full." Captains who donate generously to the garrison's "comfort fund" also receive favorable docking assignments and advance warning of inspection schedules.
 
-For the escapees, the result is arbitrary and cruel. Some make it through the passes because Slavewatch was bribed, and others are captured because someone paid more. Kassander finds the system beautifully profitable.
+Escaped slaves use the same gaps, and the garrison does not know it. A group that reaches a pass on a night when a village has paid gets through, and a group that comes a night later may be caught. Only Kishuntar, the Tamadrezan harbor-reeve who forwards the fees, and a handful of people who work with him know that the fee shelters runaways as well as contraband. Kassander finds the system beautifully profitable.
 
 ### The fortress
 
-Slavewatch occupies a spur of the Gesichi Mountains where three major passes converge. The original structure was a Drasnian watchtower from before the Gorathi arrival, and two centuries of expansion have turned it into a substantial fortification. Its walls are local stone and blend into the mountainside. The main keep commands views of all three passes and the coastal lowlands beyond.
+Slavewatch occupies a spur of the Apuindi Mountains where three major passes converge. The original structure was a Drasnian watchtower from before the Gorathi arrival, and two centuries of expansion have turned it into a substantial fortification. Its walls are local stone and blend into the mountainside. The main keep commands views of all three passes and the coastal lowlands beyond.
 
 The garrison numbers approximately two hundred soldiers, though this fluctuates. Most are Gorathi regulars on an extended "frontier posting." It is meant to be a punishment detail, but the bribes are good enough that veterans request it. Kassander only accepts soldiers he can trust to keep their mouths shut.
 
@@ -82,3 +82,11 @@ The commander has kept records of every bribe, every favor, and every Gorathi of
 Fact changed in the prose pass: "Purpose" used to say the passes connect "north and south Tamadrez." Tamadrez is only the northern side of Pesalolo; the passes cross from it to the Slaver's Coast (pesalolo.md, person-kassander-volso.md).
 
 Slavewatch stands in the Freedom Mountains between the two coasts, not deep inside Tamadrez (the-freedom-mountains, tamadrez). The emperor's suspicion predates the proof Velisca brought him (person-veramus, person-velisca). The spy hook takes place on her mission, before she reports back.
+
+The navigation fee buys cover for contraband. The garrison does not know that escaped slaves use the same gaps (person-kishuntar, tamadrez).
+
+Possible answers: what is moving in the sealed Drasnian tunnels
+
+- Fugitives. Renzo found an old Drasnian way under the ridge and is bringing them through it on nights when no village has paid. An investigation would expose him.
+- Torven Vorekan's people. They are storing Trømgar gold and weapons there for a rising on the Slaver's Coast, directly under the garrison.
+- A barrowgrind (creature-barrowgrind). It broke in from below, drawn by the hollow floors of a Drasnian burial vault, and it is undermining the keep.

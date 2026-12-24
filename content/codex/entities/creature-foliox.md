@@ -2,7 +2,7 @@
 id: "creature-foliox"
 name: "Foliox"
 entityType: creature
-blurb: "A slow, near-blind herd-grazer the corridors breed as living mops to crop the stacks' mold — it closes into a horned phalanx when the predators come."
+blurb: "A slow, near-blind herd-grazer that the corridors of Zylogmus breed to crop mold off the stacks. A threatened herd closes into a ring of horns."
 tags: ["creature", "zylogmus", "prey", "soldier", "livestock"]
 weight: standard
 atmosphere: nature
@@ -15,21 +15,29 @@ review:
   aiWritten: false
   action: keep
 ---
-A foliox is a big, slow, near-blind grazer — pale as something raised in the dark, broad through the shoulder, with a rasping tongue it drags along the lower stacks to crop black mildew and dried ink-bloom off the bottom shelves. It is a placid animal and a herd animal, the cattle of Zylogmus Eternus, and it does the corridors a service no one else will do by eating the growth the vermin breed in. Where a foliox herd grazes, the blotcreel has less to feed on and the deep galleries stay a little further from blight. So the corridors keep them. They breed the hardiest beasts, feed them better than some clerks, and that is the whole of a foliox's peace until something comes to eat it.
+A foliox is a big, slow, near-blind grazer that lives among the archive stacks of Zylogmus Eternus. It is broad through the shoulder and pale as something raised in the dark, and it drags a rasping tongue along the bottom shelves to crop off the black mildew and dried ink-bloom. Foliox are placid herd animals, and the people of the labyrinth's corridors keep them the way people elsewhere keep cattle.
 
-### the herd
+They keep them because of what the animals eat. The ink-drinking vermin called blotcreel breed in that growth, so where a herd grazes the swarms have less to feed on, and the deep galleries stay a little safer from blight. No one else will do the job. The corridors breed from the hardiest beasts and feed them better than they feed some clerks.
 
-A lone foliox is meat on legs. It cannot see much past its own nose and will not start a fight. It crops mildew with its head down while the corridor watches for predators on its behalf. The herd is where the animal becomes dangerous. Threatened, the adults wheel together and close into a horned ring around the calves, horns out, and they hold — they do not scatter and they do not charge off after the thing that frightened them. A pryscribe will pick at the edges of that ring all night and pull nothing loose, which is why it takes the strays and the sick instead. The gallowstride does better, working from the underside where the horns cannot reach, dropping onto a beast from a direction the phalanx was never built to face. The ring exists because of these two. Strip the predators out of the stacks and the foliox would still close up out of instinct, horns to a threat that no longer comes.
+### The herd
 
-### living mops
+A foliox on its own is easy meat. It cannot see much past its own nose and will not start a fight. It crops mildew with its head down and relies on the people of the corridor to watch for predators.
 
-To a poor corridor a foliox herd is not livestock, it is wealth — sometimes the only wealth there is. The keepers who run them know exactly what the beasts are worth: crop the mold, and the swarm base thins. A corridor with thinner swarms can hold the blight further off, and people will pay to live there. The herd is the engine of that whole economy. Which is also how it gets tangled in the grimmer one. Zylogmus runs on the death-grid, and a herd is collateral against a square's monthly debt; in a lean month the beasts are eaten down to nothing, and in a worse one it is the herders themselves who go to the brazier to spare the square, leaving the foliox to wander a corridor with no one left to keep them. A herd grazing untended in the deep stacks is rarely good news. It usually means the people who owned it are already on the fire.
+A herd is dangerous. When something threatens it, the adults wheel together and close into a ring around the calves with their horns facing out. They hold their ground, and they do not scatter or chase what frightened them. The behavior is instinct, and a herd will do it even in a gallery where nothing hunts foliox anymore.
+
+Two predators made the ring necessary. The pryscribe, a silverfish the size of a hunting dog, can pick at the edges of it all night without pulling a beast loose, so it mostly takes strays and the sick. The gallowstride does better. It hunts from the ceiling and hooks a beast from above, where the horns cannot reach.
+
+### Living mops
+
+In a poor corridor, a foliox herd may be the only wealth anyone has. The keepers know what the beasts are worth. A herd that crops the mold thins the vermin swarms, and a corridor with fewer swarms can keep the blight further off. People will pay to live in a corridor like that, and the whole local economy depends on the herd.
+
+The herd is also tied up in the labyrinth's sacrifices. An invisible grid divides Zylogmus, and every month one random person in each square dies in their sleep unless someone has been burned alive in a brazier to spare that square. Some corridors buy people to burn in another's place. A herder can borrow the price of a victim by pledging the herd. In a lean month the people eat the beasts down to nothing. In a worse one the herders go to the brazier themselves to spare the square, and the foliox are left to wander the corridor with no one to keep them. When a herd turns up grazing untended in the deep stacks, its owners have usually been burned.
 
 ### Hooks
 
-*The untended herd.* The party finds a foliox herd cropping mildew in a gallery with no keepers anywhere — well-fed, calm, and abandoned. Someone was paying that square's death-debt with these animals, or with themselves. Finding out which decides whether the herd is salvage or evidence.
+*The untended herd.* The party finds a foliox herd cropping mildew in a gallery with no keepers anywhere. The animals are calm and well fed. Either the keepers were trading animals for people to burn, and fled when that failed, or they went to the brazier themselves. The party has to find out which before they know whether the herd is salvage they can claim or evidence of what happened to its keepers.
 
-*Buy the mops.* A failing corridor will sell its herd to clear a debt, and a rival corridor wants them. Driving a phalanx-forming, near-blind herd through galleries that hold pryscribe and gallowstride is the job — and the seller has not mentioned that the herd is the only thing keeping its own bloom in check.
+*Buy the mops.* A failing corridor will sell its herd to clear a debt, and a rival corridor wants to buy. The party is hired to drive the animals there, through galleries that hold pryscribe and gallowstride. The herd is nearly blind, and it will stop and form its ring whenever something threatens it. The seller has not mentioned that these animals are the only thing keeping the mold in its own corridor under control.
 
 <!-- author-notes -->
 GM answers / build log:
@@ -51,3 +59,5 @@ EDGE — culture/originatedIn → region-zylogmus-eternus (verified id; mandated
 NAME — "Foliox": folio (the leaf/page of the stacks it grazes) + ox (the beast it is). Folk-name head (-ox), per the locked spread. Ledger-appended in both naming-head ledgers (Batch 4 block). Slug + name grep-clean.
 
 STATBLOCK (foliox-dnd5e, CR 4, PB +2): Large beast, AC 14, HP 93 (11d10+33), Multiattack (Gore 2d8+4 + Stamping Hooves 1d12+4), Phalanx + Placid Grazer + Charge traits. Statlint target: clean.
+
+Only a person burned alive spares a square, so the herd can't pay the debt itself. The gallowstride hooks its prey from the ceiling and does not drop onto it.

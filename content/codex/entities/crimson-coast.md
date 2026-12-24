@@ -18,11 +18,11 @@ review:
   action: keep
   notes: "12k for Crimson Coast with Klevnaf/Istora/Tangiern three-state civil war context. Good internal conflict structure. History of elven civil war and river-based haunting lore is well integrated."
 ---
-The Crimson Coast is named for centuries of bloodshed. It lies south of the Dragon's Spine mountains, on the southwestern tip of Aboyinzu, and three states share it. Klevnaf and Istora are the two halves of a Winter Elf kingdom that split when its king was murdered, and they are still at war over his throne. Tangiern, the human kingdom to the west, stays out of it. The dead of the elven war have tainted several of the region's rivers and lakes. The taint in Murder Creek is spreading.
+The Crimson Coast is named for centuries of bloodshed. It lies south of the Dragon's Spine mountains, on the southwestern tip of Aboyinzu, and three states share it. Klevnaf and Istora are the two halves of a Winter Elf kingdom that split when its king was murdered, and they are still at war over his throne. Tangiern, the human kingdom to the west, stays out of it. Soldiers from the first years of the war still walk along the River of Wights. In Klevnaf the visions that once came to people who drank from Murder Creek have begun to reach the nearby wells.
 
 ### Geography
 
-The Dragon's Spine closes off the north. Its southern slopes drop into the Hag Hills and feed the region's rivers, and few people cross it, so the larger powers of the continent have never stepped in to stop the fighting. To the east the land runs into the Dragon's Spine Coast, with Thraken Lake on the boundary. The south is all shoreline on the Void, the purple-dark ocean that borders the whole of southern Aboyinzu. That shoreline curves around the western end of Tangiern, past the Pools of Tragedy.
+The Dragon's Spine closes off the north. Its southern slopes feed the region's rivers, and the Hag Hills lie beyond it to the northeast. Few people cross the range, so the larger powers of the continent have never stepped in to stop the fighting. To the east the land runs into the Dragon's Spine Coast, with Thraken Lake on the boundary. The south is all shoreline on the Void, the purple-dark ocean that borders the whole of southern Aboyinzu. That shoreline curves around the western end of Tangiern, past the Pools of Tragedy.
 
 Conifer forest covers most of the country, broken by river valleys and coastal hills. In the west, the Fragenstor Mielthøn fills most of Tangiern with dark pine and spruce. The older Hilda's Forest stands in the northwestern corner, near the Hulry Hills. The Suftos Hills run north to south through the middle of the region. Both elven kingdoms claim the hills and fight over them. The Winter Elves once ruled the entire coast, and each of their two kingdoms still holds a sacred forest: Whitewood in Klevnaf and Winterwood in Istora.
 
@@ -48,7 +48,7 @@ Tangiern does keep a garrison on the Suftos frontier to stop raiders. King Halva
 
 ### The haunting spreads beyond Murder Creek
 
-Murder Creek was haunted long before the war. Anyone who drinks from it sees a king being murdered. Now wells near the creek are turning dark, and people who live nearby are having visions too. They call it a curse. Those who die violently leave a residue in the water, and the fighting adds to it faster than the creek can carry it away.
+Murder Creek was haunted long before the war. Anyone who drinks from it sees a king being murdered. Now wells near the creek are turning dark, and people who live nearby are having visions too. They call it a curse. A killing leaves an echo where it happened. Every year the fighting adds more echoes along the creek, and every year people farther downstream see the killings.
 
 ### Trouble in the mountains
 
@@ -94,14 +94,24 @@ The trees of Klevnaf's sacred forest have silver bark, pale as bone, and the elv
 
 <!-- author-notes -->
 Facts changed in the prose pass, each to match another page:
-- Murder Creek: the old text said "something is using the old curse for new purposes." That contradicts the locked cause in murder-creek.md and aboyinzu.md (shadow-residue of the violently dead, accumulating from the war, with no agent behind it). The page now gives the war as the cause.
+- Murder Creek: the visions are echoes of killings at the creek, dating back to Ghy's murder. The war keeps adding to them, which is why the visions spread. No dead rise here.
 - Dragon's Spine: "impassable" became "few people cross it." The Tangier crossed it (tangiern.md) and the Hulry Hills herders watch its passes (hulry-hills.md).
 - River of Wights: "flows from haunted sources" became "haunted along its upper reaches." The Hulry Hills streams that feed it are clean (hulry-hills.md).
 - Thraken Lake: "technically in the Dragon's Spine Coast region" became "on the boundary," following thraken-lake.md, which is within Istora.
 - Hildaneir: the line in the Hilda's Forest section saying its nature "remains debated" was cut, because this page and hildaneir.md both say it is a binding.
 
-Open: what has become active in the Dragon's Spine is not settled anywhere. Kanzekill has ruled and raged in the western mountains for four centuries (dragon-s-spine-coast.md), so the page now says only that the Crimson Coast has had no trouble from the mountains.
+Kanzekill has ruled and raged in the western mountains for four centuries (dragon-s-spine-coast.md), so the page says only that the Crimson Coast has had no trouble from the mountains.
 
 Istor XXVI's killer stays open in public prose. The answer is in the author notes of person-istor-xxvi.md.
 
 The historical split along Murder Creek is kept as in Istor XXVI. The present border on the painted map runs east of both the creek and the Suftos Hills label. Avuul is occupied again (Avuul, village). Murder Creek distinguishes the ancient haunting from its current spread, and Hildaneir names Hilda as the keeper in public.
+
+Changed: the Hag Hills are to the northeast, on the far side of the range, as painted. The page put them on the southern slopes.
+
+Possible answers: What is stirring in the Dragon's Spine?
+
+Kanzekill is searching farther from her lair than she ever has, because the vessel that holds her true name has left Mountainveil. A Vaelish deserter carried it out and is traveling with the refugees, most of whom do not know. Outside the fortress nothing hides it from her, so she is following it. She will turn south when the vessel does, and whoever holds it may be able to command her (see creature-kanzekill).
+
+The Nydor of Emblydium have opened a new door on the southern slopes. The refugees come from frontier villages that the slave raiders emptied. They heard digging under their houses before people began to disappear, and they never saw who came. When the raiders come farther south, people will vanish from villages on both sides of the elven border, and each kingdom will blame the other.
+
+Frostwalkers from the Pale Peaks are moving west along the range. Azanfrain guards the passes north of the peaks and sends crews to break the ice on the Shrapnel Strait. These groups crossed the ice farther west than the crews had reached, and met nobody. They put out every fire they find and freeze the houses from the inside, so the refugees describe cold and darkness and cannot name an enemy. Frostwalkers go toward heat. Once the mountain villages are dead, the nearest large fires will be the towns of Istora.

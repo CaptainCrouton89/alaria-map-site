@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Kryviel and the Ikriel co-emerged after the Frost Fall, in the long cold that followed; the worship and the predator-form arrived together, and the priests do not distinguish which produced which.
 
-**Worshipped by:** The Ikriel, in the scattered predator-groups of the frozen reaches. There is no central temple. Each band carries its own shrine — a small, cold object — and the worship is conducted at every feed. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Ikriel, in the scattered predator-groups of the frozen reaches. There is no central temple. Each band carries its own shrine — a small, cold object — and the worship is conducted at every feed.
 
 She is the cold that takes. The Ikriel doctrine — and the patron's, on the band-elders' account — is that every relationship is finally transactional, a question of when rather than if, and the feed is the moment the relationship resolves into the form it always had. The Ikriel do not feed on blood. They feed on the warmth a body produces by feeling something — affection, fear, grief, hope — and the feed leaves the source emptied of that particular feeling, sometimes for hours, sometimes permanently. A band that has worked a small village for a season leaves it functional but flattened: the villagers continue their work, do not weep at their losses, do not smile at their reunions, and do not understand why the children seem distant.
 

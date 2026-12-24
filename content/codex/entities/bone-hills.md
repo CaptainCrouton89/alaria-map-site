@@ -8,7 +8,7 @@ zoomLevel: 5
 tags: ["hills", "geography"]
 sources: ["all_sections_formatted/Upoceax.md#L2926"]
 relations:
-  - { rel: spatial, kind: within, target: "3275" }
+  - { rel: spatial, kind: within, target: "3700" }
 ---
 The Bone Hills rise from the southern edge of the Salt Flats—a low range of weathered ridges that mark the transition from salt pan to true desert. The name predates Kuzagt settlement, though the elves have certainly contributed to its appropriateness.
 
@@ -39,3 +39,6 @@ The Hills are not safe. Sinkholes open without warning where underground chamber
 Certain excavations have uncovered remains that resist extraction—bones that move when unobserved, that appear in different positions from one day to the next, that occasionally disappear entirely only to resurface miles away. The Kuzagt have learned which sites to avoid. They do not share this knowledge with outsiders.
 
 ---
+
+<!-- author-notes -->
+- The page now sits within the Salt Flats (3700).

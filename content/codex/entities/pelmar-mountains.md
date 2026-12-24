@@ -24,6 +24,10 @@ The primary pass through the Pelmar Mountains is known simply as the Wind Gap—
 
 #### Strategic Position
 
-The Pelmars mark the boundary between the civilized reaches of the Celedrim Plains and the lawless frozen north. No nation claims them, though several have tried. The mountains are too harsh to hold, too remote to garrison, and anyone foolish enough to build a fortress there would find themselves fighting the weather more than any enemy.
+The Pelmars mark the boundary between the civilized reaches of the Celedrim Plains and the lawless frozen north. Hephake claims the range on paper and has never enforced the claim. The mountains are too harsh to hold, too remote to garrison, and anyone foolish enough to build a fortress there would find themselves fighting the weather more than any enemy.
 
-This makes the Pelmars a natural refuge for those who don't want to be found—exiles, criminals, hermits, and those fleeing wars or debts in the south. Small communities of outcasts eke out a living in the caves, trading with the Zwaeron when they pass through and otherwise keeping to themselves.
+This makes the Pelmars a natural refuge for those who don't want to be found—exiles, criminals, hermits, and those fleeing wars or debts in the south. Small communities of outcasts eke out a living in the caves, trading with the Zwaeron when they pass through and otherwise keeping to themselves. The one large settlement is the Watchtower, a walled town of several thousand at the western edge of the range.
+
+<!-- author-notes -->
+- Hephake claims the range on paper and has never enforced it (was claimed by no nation), matching `the-watchtower`.
+- Added the Watchtower as the one large settlement.

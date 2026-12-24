@@ -57,7 +57,7 @@ On the Council of Four Flames she argues for caution. When Queen Khalira of Wadi
 
 ### The question of the Evertorch
 
-The Evertorch in Tarkhetan was lit from the Flame of First Fire six centuries ago. Neferati priests who visit the city can see that the two fires burn with the same light. Yaif feels the loss of the Evertorch more than any other kingdom does, and the Neferati claim to Tarkhon itself rests on where that fire came from.
+The Evertorch was lit from the Flame of First Fire six centuries ago. Neferati priests who visit the cathedral beyond Kisne can see that the two fires burn with the same light. Yaif feels the loss of the Evertorch more than any other kingdom does, and the Neferati claim to Tarkhon itself rests on where that fire came from.
 
 Yaif's priests say the fire was lent, and they have the record to prove it. The Neferati call the loan the Carried Fire. Its terms are kept in the Archive of Ashes: who carried the flame north, who witnessed the founders' oath, and what the founders promised the city would pay for the loan. Tarkhon has not honored those terms since the Severance, three centuries ago, when the throne passed to human rulers who had sworn nothing. They turned the priests of Origins out of the cathedral where the Evertorch burns.
 
@@ -84,6 +84,7 @@ Wadiyah is the difficult neighbor within the bloc. Queen Khalira's radicalism al
 Yaif is cold toward Tarkhon. It takes part in the empire because its rulers think the alternative is worse, and it has never forgiven the Severance.
 
 <!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
 - Position corrected from the map. The page called Yaif the westernmost kingdom, in the western part of the peninsula, with ocean to the north and east. The painted map puts Kabir on the west coast and Yaif east of it, with Yaif's only coast on Liar's Bay to the north and land to the east. The page's own border list already had Kabir to the west.
 - The old opening named a "Temple of Origins". No other page uses that name, and the flame's temple is the Temple of First Fire everywhere else, so the name was dropped. The Hall of Origins inside the temple keeps its name.
 - The page used to call the Evertorch "stolen" in one paragraph and lent in the next. `event-the-carried-fire` settles it as a loan.

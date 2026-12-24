@@ -12,7 +12,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Seawatch Mountains, the N-S spine of New Chimea per the region body; coord [303,264] central to the nation. Coherent and on-theme."
+  notes: "Seawatch Mountains, the northwest to southeast spine of New Chimea per the region body; coord [303,264] central to the nation. Coherent and on-theme."
 ---
 A substantial mountain range running through the heart of New Chimea, the Seawatch Mountains rise 4,000-6,000 feet above the coastal plain. The range earned its name from the watchtowers and signal stations built along its peaks, allowing rapid communication between the coast and interior.
 

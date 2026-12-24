@@ -51,7 +51,7 @@ The Peonie River flows past the city-state of Wisgarrd toward the coast, clear w
 
 The Maun River runs through the city-state of Maun and shares its name. Nobody there can say whether the city or the river had the name first. The river is shallow enough to ford in places and deep enough elsewhere for small boats, which makes the city a natural crossroads. Bridges connect the two banks, and their architecture grows more ambitious from the outskirts toward the School of Music and Theater.
 
-The Mneri River lies southwest of Maun and reaches the sea at the harbor town of Threshold. It is smaller and wilder than its neighbors, and rapids make the upper reaches difficult for boats. Its name is old and its meaning is forgotten. It may come from a language older than the peoples who live there now.
+The Mneri River rises just west of Maun and runs west along the southern edge of Tyberoskos to the coast, which it reaches at the harbor town of Threshold. It is smaller and wilder than its neighbors, and rapids make the upper reaches difficult for boats. Its name is old and its meaning is forgotten. It may come from a language older than the peoples who live there now.
 
 #### Eastern river
 
@@ -66,3 +66,4 @@ The Neka guard their territory and trade with foreign ships only at Tyunigogo. T
 <!-- author-notes -->
 - River courses follow the painted map of Urok. The southeast journey on the Freolian is upriver from the direction of Deadwater Bay, and the Myestrones drain separately to Anemone Sound. The Vyandrik runs from the heights around Xi Chin through Wister Valley and meets the Prelapon at the coast north of Shenchen Forest. The Expation runs north, west of Deadwater Bay. Phiona Bay receives the Thyogres from the east and the Suverain from the south. The previous descriptions in urok, tethryn-mountains, pearly-mountains and phiona-bay would put boats on the wrong rivers.
 - The Siddaneas runs through eastern Pyrgion. Its upper reaches are in Xoth (xoth, `Rivers of Xoth`), so it remains a rough landmark. Tyunigogo handles visiting ships (tyunigogo); Yanayazi also trades with the interior (yanayazi).
+- The Mneri rises just west of Maun and reaches the west coast at Threshold, as on the map.

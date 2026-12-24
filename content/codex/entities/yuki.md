@@ -62,10 +62,10 @@ The current First Speaker is Matron Vesara Koh, a human woman whose family has h
 
 ### The unspoken fear
 
-Yuki has twelve thousand people. The nearest Krell hive has over two hundred thousand. If a queen ever decides to swarm west, Yuki's defenses might hold for days or even weeks before they fail. Everyone in the city knows this.
+Yuki has twelve thousand people. The nearest major Krell hive is the Burrower's, at the near end of the Hardshell Mountains. Nobody knows how many Krell it holds, and the largest hive in the same mountains has more than two hundred thousand. If a queen ever decides to swarm west, Yuki's defenses might hold for days or even weeks before they fail. Everyone in the city knows this.
 
 The city prepares for that day, though people don't discuss it openly. Evacuation routes are maintained, and supplies are cached along the road to Chimea. Children are taught the escape protocols as soon as they can walk. So far the Krell have never made a serious attempt to take the city.
 
 <!-- author-notes -->
 - Aether source: the page used to say the aether-tappers' secretions fuel magical devices. The Lanthornia page places raw Aether in the air. The Aether and Aether-tapper pages describe how goblins draw it out and fix it with water.
-- Unsettled: this page gives the nearest hive over two hundred thousand Krell. That figure matches the Mother of Shells in the central Hardshells, but the Krell Lands page puts the Burrower's tunnels closest to Yuki and gives her hive no population.
+- The nearest hive is now the Burrower's, with no known population. The figure of two hundred thousand belongs to the Mother of Shells in the central Hardshells.

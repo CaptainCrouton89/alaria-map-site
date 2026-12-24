@@ -19,6 +19,8 @@ The Astral Plane exists as a massive ocean above the Material Plane, and like an
 
 The currents extend downward into the transitional zone where the Astral Sea meets the Material Plane's atmosphere. Ships cannot reach the true Astral Sea, which would require ascending thousands of miles into increasingly dense astral solution, but they can ride these currents where they dip closest to the ground: a few thousand feet above the surface.
 
+Most astral islands ride far above the height where a sky-ship crew can still breathe, and no sky ship has reached them. The people who live up there sail the Astral Sea in boats built on the islands. A few have undersides that dip into the transitional zone, low enough for a ship to moor against the rock. The abandoned star-forges of the Vyko that salvagers visit are on these few islands.
+
 Souls, rising toward Aurus after death, move independently of these currents. The currents are physical (or astral-physical) phenomena; the soul's journey is metaphysical.
 
 ### The Five Great Currents
@@ -28,7 +30,7 @@ Five major circular currents sweep across Alaria, each completing its circuit ov
 The central and most-traveled current. It sweeps over Gorath, the Emerald Coast, and Kyagos in a broad oval, passing conveniently close to the continent's wealthiest trade centers. Ships on this route can reach the major markets of the Shacklands and Inner Rim without ever touching the dangerous northern routes. Most sky captains spend their entire careers on this circuit.
 
 #### The Ophrenian Loop
-The northwestern current passes over Clueanda, including the Western Isles, the North Sea, the Northern Plains, and Ophrenia. This current overlaps with the Emerald Circuit near the Middle Sea, making it the primary connector between the central trade routes and the Ophrenian powers. Adron and Tornia, both with major sky shipyards, sit near this convergence point.
+The northwestern current passes over Clueanda, the North Sea, the Northern Plains, and Ophrenia, and stays clear of the Western Isles. This current overlaps with the Emerald Circuit near the Middle Sea, making it the primary connector between the central trade routes and the Ophrenian powers. Adron and Tornia, both with major sky shipyards, sit near this convergence point.
 
 #### The Elder Current
 A smaller loop over the Elder Wilds and the Alaric Ocean. Less commercially important, but provides access to remote regions that would otherwise require months of overland travel.
@@ -191,3 +193,6 @@ The peoples of Alaria view the sky trade variously:
 **The Western Isles** view the sky trade with suspicion or dismissal, an eastern obsession that does not reach their waters, and therefore does not matter. Some western mariners consider sky sailing a form of cheating that avoids the honest challenges of the sea.
 
 **Landlocked interior regions** without docking towers see sky ships rarely, and usually only in military contexts. For many farmers and villagers, the sight of a vessel hanging from a floating stone is ominous rather than exciting. Nothing good has ever dropped from the sky onto their fields.
+
+<!-- author-notes -->
+Changed: the Ophrenian Loop no longer crosses the Western Isles, which the rest of the page leaves out of the sky trade; added the few islands that dip into the transitional zone, the same rule as plane-celestial-forges, so salvagers can reach the star-forges without entering the true Astral Sea. The crews out in that sea sail boats built on the islands (creature-the-sounding).

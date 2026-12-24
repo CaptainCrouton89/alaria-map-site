@@ -13,16 +13,16 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Geographic island writeup; matches map—volcanic archipelago in Gindrik Sea between Salt Flats and Free Isles. Identifies itself as Ethadia's land. Consistent with placement."
+  notes: "Geographic island writeup; matches map—volcanic archipelago in Gindrik Sea, north of the Salt Flats. Identifies itself as Ethadia's land. Consistent with placement."
 ---
-The Strymün Isles rise from the Gindrik Sea like green jewels set in blue-gray water—a cluster of volcanic islands whose peaks remain visible for miles in clear weather. The main island, simply called Strymün, is the largest landmass between the Salt Flats and the distant Free Isles, making it a natural waypoint for maritime traffic.
+The Strymün Isles rise from the Gindrik Sea like green jewels set in blue-gray water—a cluster of volcanic islands whose peaks remain visible for miles in clear weather. The main island, simply called Strymün, lies just north of the Salt Flats and is a natural waypoint for ships crossing the Gindrik Sea.
 
 #### Geography
 
 The archipelago consists of one major island and several smaller satellites:
 
 - **Strymün** (the main island): Approximately eighty miles long and forty wide at its broadest point, dominated by twin volcanic peaks and heavily forested lower slopes
-- **The Strymün Isles** (smaller satellites): A dozen inhabited islets plus countless rocks and shoals, scattered in a rough arc northeast of the main island
+- **The Strymün Isles** (smaller satellites): A dozen inhabited islets plus countless rocks and shoals, scattered to the west of the main island
 
 The main island's terrain divides naturally into three zones:
 
@@ -47,3 +47,6 @@ The Strymün Isles lack the mineral wealth of continental territories. Their val
 **Harbor Access**: The main island offers multiple natural harbors suitable for deep-water vessels—rare in this region of the Gindrik. This geography made Ethadia's commercial success possible.
 
 ---
+
+<!-- author-notes -->
+- The island is north of the Salt Flats, and its smaller islands are to the west, as painted. The Free Isles are south of the Flats.

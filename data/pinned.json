@@ -6200,15 +6200,6 @@
     "type": "water",
     "pinnedAt": "2026-05-03T02:33:07.037Z"
   },
-  "1592": {
-    "coordinates": [
-      274,
-      435
-    ],
-    "zoomLevel": 5,
-    "type": "water",
-    "pinnedAt": "2026-05-03T02:33:17.381Z"
-  },
   "1594": {
     "coordinates": [
       290,
@@ -6319,8 +6310,8 @@
   },
   "1617": {
     "coordinates": [
-      266,
-      443
+      262,
+      452.5
     ],
     "zoomLevel": 3,
     "type": "wilderness",
@@ -8677,8 +8668,8 @@
   },
   "2467": {
     "coordinates": [
-      129,
-      208
+      129.3,
+      207.97
     ],
     "zoomLevel": 5,
     "type": "fortress",
@@ -8929,8 +8920,8 @@
   },
   "2565": {
     "coordinates": [
-      130,
-      208
+      129.5,
+      207.86
     ],
     "zoomLevel": 5,
     "type": "water",
@@ -8965,8 +8956,8 @@
   },
   "2574": {
     "coordinates": [
-      129,
-      207
+      129.53,
+      206.94
     ],
     "zoomLevel": 3,
     "type": "city",
@@ -9667,8 +9658,8 @@
   },
   "2797": {
     "coordinates": [
-      91,
-      258
+      91.44,
+      257.5
     ],
     "zoomLevel": 5,
     "type": "town",

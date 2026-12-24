@@ -13,7 +13,7 @@ review:
 ---
 A specter is what a soul or shadow becomes when necromancy strands it in the overlay it should have crossed. How that stranding happens, the cutting of a thread mid-transit so the remnant can neither finish rising nor sink back, belongs to the entry on the specter as a process. The concern here is the thing left behind.
 
-What is left is never the whole of a person. The spirit, the seat of will and self, rides its own strand up to Celestia at death and ends there. It does not stay. So a specter is a soul or a shadow with nothing standing behind it that wants anything. It has substance enough to act and no will of its own to spend that substance on. The thread-binder who made the cut holds the remnant afterward, and a thing with nothing left in it to refuse is the most obedient servant a necromancer can own.
+What is left is never the whole of a person. The spirit, the seat of will and self, crosses to Celestia at death and lasts there for as long as a living mind remembers its true name. It has no hold on the parts it left behind. So a specter is a soul or a shadow with nothing standing behind it that wants anything. It has substance enough to act and no will of its own to spend that substance on. The thread-binder who made the cut holds the remnant afterward, and a thing with nothing left in it to refuse is the most obedient servant a necromancer can own.
 
 Specters come in two kinds, and the kinds differ in feel, not in nature. Which one is in front of you depends only on which overlay the death was crossing when the thread was cut.
 
@@ -39,7 +39,7 @@ Stranding a specter on purpose is the precise end of necromancy, and most necrom
 The name most attached to deliberate specter-work is Vazreth Sythrox, a thread-binder who served the lich-king Xynoth Azkonor at Chaal Nazzerox and refined the stranding into something close to a method. He is also the cautionary tale of the craft. Sent up the River of Wights to bind the masterless wight-lord Mylanor, he did not come back, and the manner of his not coming back is told on his own page.
 
 <!-- author-notes -->
-Taxonomy locked against plane-life-and-death.md and plane-specter.md: a specter holds a SOUL or a SHADOW stranded mid-transit, NEVER spirit. The spirit (seat of will/self) rides the astral strand to Celestia and ENDS at death; that absence of will is exactly what makes the remnant bindable. Stated explicitly so no reader infers the person persists.
+Taxonomy locked against plane-life-and-death.md and plane-specter.md: a specter holds a SOUL or a SHADOW stranded mid-transit, NEVER spirit. The spirit (seat of will/self) crosses to Celestia at death and lasts there until no living mind remembers its true name; that absence of will is exactly what makes the remnant bindable. Stated explicitly so no reader infers the person persists in the specter.
 
 Cosmological distinction CITED, not restated (per sub-plan §2.2): the soul/Ethereal-luminous and shadow/Nethereal-cold framing draws on plane-ethereal-and-nethereal-planes.md:32 (soul-healing luminous/clarifying) and :38,:41 (Nethereal cold/invasive; secrets imprint stronger). The stranding MECHANISM lives in plane-specter.md (forward-refs this creature entry at :18) — I reference it ("the entry on the specter as a process") rather than duplicating it.
 
@@ -53,3 +53,4 @@ NO edges authored on this file (per sub-plan §2.2 and task brief):
 Soul-specter "clarifying-adjacent residue" and shadow-specter "secret-laden" are the behavior/appearance distinction the explore doc wanted, delivered as two prose sections in ONE file (split decision §2.2) — soul-specters and shadow-specters differ in feel, not in kind.
 
 Inset speaker left unnamed deliberately (a confession at the edge of the necromancer-state); no onomastics commitment needed, no entity implied.
+- The spirit does not end at death. It lasts in Celestia as long as a living mind remembers its true name.

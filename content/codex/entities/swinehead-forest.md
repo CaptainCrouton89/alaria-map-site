@@ -2,7 +2,7 @@
 id: "978"
 name: "Swinehead Forest"
 entityType: wilderness
-blurb: "At the southern edge of the Sorgül, where the mountains descend toward the Breidleheis basin, lies Swinehead Forest—a dense, ancient woodland named for the enormous…"
+blurb: "At the southern edge of the Sorgül, where the mountains descend toward the Breidlheiss Basin, lies Swinehead Forest—a dense, ancient woodland named for the enormous…"
 coordinates: [321, 149]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L3468"]
@@ -14,7 +14,7 @@ review:
   action: keep
   notes: "Sacred boar-hunting woodland at southern basin/Sorgül foothills, matches pin (321,149) and 934 'southern basin' callout. Coherent."
 ---
-At the southern edge of the Sorgül, where the mountains descend toward the Breidleheis basin, lies **Swinehead Forest**—a dense, ancient woodland named for the enormous boars that roam beneath its canopy.
+At the southern edge of the Sorgül, where the mountains descend toward the Breidlheiss Basin, lies **Swinehead Forest**—a dense, ancient woodland named for the enormous boars that roam beneath its canopy.
 
 The boars of Swinehead are massive—the smallest are pony-sized, the largest rival oxen. They are aggressive, territorial, and extraordinarily dangerous. For the Güli giants, they are sacred prey.
 

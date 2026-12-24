@@ -42,12 +42,13 @@ RESOLUTION BEAT = NONE. No residue (a scavenger's leavings are just a picked car
 
 DEDUP / "WHAT IT IS NOT". Whole "Not the field's undertaker" section distinguishes it HARD from creature-cairncur, the near-neighbor: cairncur is a daemon-MADE undertaker of the BATTLE-dead, quiet/deliberate, drawn only to slaughter; gauntpall is a plain unmade NOISY beast that comes to ANY natural death (winter-kill, accident, predator-leavings, a man dead of cold) and contests the LIVING predator. Different origin (none vs daemon-made), different cue (any carcass vs the slain), different register (loud vs silent).
 
-FOOD-WEB (named links). Strips/contests the kills that sibling creature-crestdrove (#3) and sibling creature-grimtor (#5) leave on the ridgelines — both named in the opener. Eats winter-killed creature-kimril (named). The mob-the-killer behavior ties it to the live predators rather than just to corpses, which is the point of a soldier-scavenger. Geographic anchor Steadfast Mtns (350); ranges the western alpine spine.
+FOOD-WEB (named links). Strips/contests the kills that sibling creature-crestdrove (#3) and sibling creature-grimtor (#5) leave on the ridgelines — both named in the opener. Eats winter-killed creature-imalayka (not named in the text). The mob-the-killer behavior ties it to the live predators rather than just to corpses, which is the point of a soldier-scavenger. Geographic anchor Steadfast Mtns (350); ranges the western alpine spine.
 
-EDGE (one, outward, verified, reverse computes): culture/originatedIn → 350 (Steadfast Mountains; region, confirmed in compiled.json). Reverse not authored. Prose names cairncur / crestdrove / grimtor / kimril for auto-link.
+EDGE (one, outward, verified, reverse computes): culture/originatedIn → 350 (Steadfast Mountains; region, confirmed in compiled.json). Reverse not authored. Prose names cairncur / crestdrove / grimtor for auto-link.
 
 NAMING. "Gauntpall" — gaunt (the starved, hunched look of the bird) + pall (a pall over the dead; the funereal grey column over a kill). Head -pall is corpus-2 with W10-1 Gravepall and legal under the ≤2 cap; it is single-use within this batch. All 5 batch heads distinct (-nip/-pall/-drove/-levin/-tor); none retired (-hound/-burr/-jack) or at-2. Ledger-appended.
 
 STAT MATH (CR 4, PB +2): str16(+3) dex14(+2) con14(+2) wis13(+1) int4(-3) cha7(-2). HP 72 = 11d8+22, flat 22 = 2·11 ✓, avg 49.5+22=71.5≈72 ✓. con save +4 = con2+PB2. perception +3 = wis1+PB2, athletics +5 = str3+PB2, pp 13 = 10+3 ✓. Beak +5 = str3+PB2, 8 (1d10+3). Talons +5, 7 (1d8+3), grapple escape DC 13 = 8+PB2+str3 ✓. statlint --strict: clean (verified ok:true warnings:0).
 
 VOICE. No boldface; straight quotes; definitional/scene opener; burstiness; no rule-of-three triads; no AI-vocab; no scholar attribution; quest-givers unnamed. "Not undead" disclaimer not invoked (a plain beast; cairncur dedup carries the only origin contrast and is not framed as undead-hygiene).
+- Notes corrected: the kimril are a people, so they are not listed as carrion.

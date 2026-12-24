@@ -21,7 +21,7 @@ Now their great cities lie in ruins, their libraries burned — repositories of 
 
 The reconstruction's reach was also its undoing. At the height of their fluency, a collective of Vyanoweir cartographers known as the seam-scribes turned the recovered grammar on the leylines themselves, in the working that became the Torn Hour. It killed them, and the body of knowledge they carried died with them, fifteen thousand years before the libraries that held the rest of it burned.
 
-Among the scattered remnants are the Jae-Kai, nomadic spirit wranglers who have adapted their ancestral magic to herd spirits across those same plains. They make yearly pilgrimages to Estornum Agnostus, the ruined installation where the seam-scribes cut their inscription, to pay homage to the desolate ruins of their lost civilization.
+Among the scattered remnants are the Jae-Kai, nomadic spirit wranglers who have adapted their ancestral magic to herd spirits across the [[1141|Steppe of Aziirn]]. They make yearly pilgrimages to Estornum Agnostus, the ruined installation where the seam-scribes cut their inscription, to pay homage to the desolate ruins of their lost civilization.
 
 #### Aspects
 - The last echo of a great civilization

@@ -24,7 +24,7 @@ The camps push deeper into the forest each decade, following the best timber, an
 
 ### Eddiwood
 
-Eddiwood, the largest of the logging settlements, stands on the Beak of Mueras, on the western edge of a forest called Deadwood. Its mills cut logs from the Taflex camps into ship lumber for the coast. The town is practical and takes no interest in merchant-king politics. Its people sell to whoever pays, hold no house allegiance, and keep their opinions to themselves.
+Eddiwood, the largest of the logging settlements, stands on the Beak of Mueras, on the western edge of a forest called Deadwood. Logs from the Taflex camps are hauled about 100 miles overland to its mills, which cut them into ship lumber for the coast. The town is practical and takes no interest in merchant-king politics. Its people sell to whoever pays, hold no house allegiance, and keep their opinions to themselves.
 
 Population hovers around 2,500, swelling during cutting season and shrinking in winter. The town runs as a rough democracy. Decisions are made by whoever shows up to the town meeting, and enforced by whoever volunteers. This works better than it should, largely because everyone in Eddiwood depends on the same industry and wants the same things from it.
 
@@ -34,13 +34,13 @@ Beyond the logging edge, hunters and trappers work the middle forest for furs, h
 
 #### Hickton
 
-Hickton is a hunting town farther east in Deadwood, smaller than Eddiwood but more established. Its families have been here for generations and know the forest intimately. They get along better with the Yngli than most Mueran settlements do, partly because they have to and partly out of a respect built up over decades of living side by side.
+Hickton is a hunting town farther east in Deadwood, smaller than Eddiwood but more established. Its families have been here for generations and know the forest intimately. Yngli families from the deep Taflex keep seasonal camps in Deadwood and control the best hunting grounds there. The people of Hickton get along better with them than most Mueran settlements do, partly because they have to and partly out of a respect built up over decades of living side by side.
 
 The Hickton hunters don't push into Yngli territory, and the Yngli occasionally trade with them, bringing forest products, rare herbs, and fungi with alchemical properties. The exchange is conducted in silence, through an elaborate system of gestures both communities have developed. Outsiders find it eerie; locals find it natural.
 
-#### Sherly and Lieler
+#### Sherly and Liefer
 
-Barely more than camps, these two small settlements are waypoints for people heading deeper into the forest, whether to the Yngli communities, to Grimreach, or beyond. Sherly caters to traders. Lieler caters to people who would rather not discuss their business. The people of both settlements leave their visitors to their business and expect the same courtesy in return.
+Barely more than camps, these two small settlements are waypoints for people heading deeper into the forest, whether to the Yngli communities, to Grimreach, or beyond. Sherly caters to traders. Liefer caters to people who would rather not discuss their business. The people of both settlements leave their visitors to their business and expect the same courtesy in return.
 
 ### The deep Taflex
 
@@ -76,5 +76,13 @@ So far they've chosen caution. Each year there is less good timber left at the e
 
 <!-- author-notes -->
 - `race-yngli` establishes that rare telepaths exist among the Yngli. It does not identify the elders as telepaths, so the original uncertainty about their gift remains.
-- The map puts Eddiwood and Hickton in Deadwood, on the Beak of Mueras south of Brunas Inlet, not in the Taflex. Their trades and the links with the Yngli are unchanged. The map calls Lieler "Liefer"; the name here follows `sherly-lieler.md`.
-- Open: no recorded answer for why the Yngli revere the old growth, or what watches the loggers there.
+- The map puts Eddiwood and Hickton in Deadwood, on the Beak of Mueras south of Brunas Inlet, not in the Taflex. Their trades and the links with the Yngli are unchanged. Liefer was spelled Lieler. The painted map reads Liefer.
+- Hickton's Yngli neighbors are families from the deep Taflex with seasonal camps in Deadwood, because the map puts Hickton about 100 miles from the Taflex.
+
+Possible answers: why do the Yngli revere the old growth, and what watches the loggers there?
+
+One Anchor Tree stands at the center of each old grove, miles from the next, with ordinary great trees around it. Nobody outside the Yngli knows that any grow beyond the Elder Wilds. Druids planted each one over a dead titan and bound the body to the roots. The trees share one mind with those in the Elder Wilds, and it is what watches the loggers. Echoes of the titan's Deoric speech run in the sap. A Deoric curse took the Yngli's voices, and their elders sit with the trees and write down the echoes, hoping to find the words that would undo it. They keep silent about this because anyone who wanted titan bone would dig up the groves.
+
+The Yngli bury their dead there. A sapling is planted over each grave, and the oldest trees stand over the first people who escaped from the coast. The elders keep watch from the canopy, and the few who are telepaths send a thought to any logger who comes close, such as "You are cutting the tree over my mother's grave." The logger does not know where the thought came from, and the guilt is the logger's own. The thoughts stop about a hundred yards from the last grave. The Yngli do not explain, because they expect that a house willing to cut the trees would also dig for grave goods.
+
+A pool of Faesong lies at the center of the oldest grove, and the trees have grown huge on it. The fae who live there judge each visitor by what the visitor has come to take. The Yngli cannot speak, but at the pool they can sing without a voice and be heard by each other, and it is the only place where they can. Loggers feel the fae's opinion of them as if it were their own. Cutting the grove would sour the pool, and the fae would follow the timber to whatever ship was built from it.

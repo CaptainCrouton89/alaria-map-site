@@ -29,42 +29,44 @@ conditionImmunities:
   - "restrained"
   - "unconscious"
 senses: { truesight: 120, passivePerception: 20 }
-languages: ["Deoric, Void-speech, and every true name ever prayed within its reach"]
+languages: ["Deoric, and the languages of everyone whose mind it has entered"]
 cr: 14
 traits:
   - name: "Legendary Resistance (3/Day)"
-    text: "If The Unsaying fails a saving throw, it can choose to succeed instead."
+    text: "If the Unsaying fails a saving throw, it can choose to succeed instead."
   - name: "Prayers Do Not Carry"
-    text: "Within 120 feet of The Unsaying, the prayer-thread that sustains the persisting dead is choked. Spells and effects that call on, sustain, locate, or restore a creature by its true name (a *sending*, a true-name command, a raising keyed to who the dead were) are made at disadvantage and fail outright on a roll of 5 or lower on the d20; ongoing such effects are suppressed while their target is in the area. A creature that prays, casts, or speaks a name aloud here feels it land on nothing."
-  - name: "Void-Attuned"
-    text: "The Unsaying's unmaking is the Nilus principle of negation. Its Unsay a Name can end a Celestia spirit as completely as an Ezz-forged weapon would — by erasing the name that holds it rather than severing it — and an absence it lays over a name cannot be dispelled, only outpaced before it finishes (see Unsay a Name)."
+    text: "Within 120 feet of the Unsaying, prayers don't reach the daemons they are meant for, and a spell that needs a daemon's help fails. While it is taking a name, both are true within 6 miles. When a creature within 120 feet of it casts a spell that finds, contacts, or commands somebody by name, it must roll a d20, and the spell fails on a 5 or lower. Ongoing effects of that kind are suppressed while their target is in the area."
+  - name: "Takes True Names"
+    text: "Taking a dead person's true name out of a living mind takes the Unsaying about a week, working each night while that person sleeps for at least 1 hour without waking. It can't do this in a fight. When no living creature knows the name any longer, the dead person's spirit ends if it is in Celestia, and nothing can bring it back."
+  - name: "Returns to Celestia"
+    text: "If the Unsaying drops to 0 hit points or is destroyed outright anywhere but in Celestia, it isn't killed. It loses its hold on any name it was taking and returns to Celestia, and it can't leave again for 1d4 + 1 months. In Celestia it can be killed only with an Ezz-forged weapon. Any other damage that would reduce it to 0 hit points there leaves it with 1. The same is true of the spirits of the dead in Celestia, so the Unsaying's own attacks can't kill one."
 actions:
   - name: "Multiattack"
     text: "The Unsaying makes two Erasing Word attacks, or it makes one Erasing Word attack and uses Unsay a Name, if available."
   - name: "Erasing Word"
-    text: "*Ranged Spell Attack:* +11 to hit, range 120 ft., one creature. *Hit:* 33 (6d10) necrotic damage plus 13 (3d8) psychic damage, and the target must succeed on a DC 19 Charisma saving throw or gain a mark of unsaying. A mark of unsaying lasts for 1 minute. While a creature has one or more marks of unsaying, others have disadvantage on checks to name, recall, or scry it, and it has disadvantage on Charisma saving throws; the marks are otherwise cumulative, and a creature that begins its turn with three or more of them must succeed on a DC 19 Charisma saving throw or be subjected to Unsay a Name. A creature loses all marks of unsaying if another creature reminds it of its own name and it then finishes a short or long rest."
+    text: "*Ranged Spell Attack:* +11 to hit, range 120 ft., one creature. *Hit:* 33 (6d10) necrotic damage plus 13 (3d8) psychic damage, and the target must succeed on a DC 19 Charisma saving throw or gain a mark of unsaying. A mark of unsaying lasts for 1 minute. While a creature has one or more marks of unsaying, others have disadvantage on checks to name, recall, or scry it, and it has disadvantage on Charisma saving throws; the marks are otherwise cumulative, and a creature that begins its turn with three or more of them must succeed on a DC 19 Charisma saving throw or be subjected to Unsay a Name. A creature loses all its marks of unsaying if another creature that can speak to it uses an action to tell it its ordinary name."
   - name: "Unsay a Name (Recharge 5–6)"
-    text: "The Unsaying lays a measured un-being over one true name it can reach. Against a *persisting spirit, ancestor-spirit, or remembered dead* (including a spirit on the cusp of daemonhood), the name is blanked in the living memory that held it and the spirit ends permanently — there is no saving throw and no recovery; the self that was kept simply stops being. Against a *living creature* it can see within 60 feet, the target must succeed on a DC 19 Charisma saving throw or take 55 (10d10) psychic damage and become *Unnamed*: while Unnamed, others have disadvantage on checks to name, recall, describe, or scry the target, the target can't be the willing or unwilling subject of any effect that requires its name, and a creature reduced to 0 hit points while Unnamed has its true name finished out of the world's memory — it can't be restored to life by any means while The Unsaying lives. The Unnamed condition ends if the target is reminded of its own name by another creature and finishes a long rest."
+    text: "One living creature the Unsaying can see within 60 feet must succeed on a DC 19 Charisma saving throw or take 55 (10d10) psychic damage and become *Unnamed*. While Unnamed, others have disadvantage on checks to name, recall, describe, or scry the target, and the target can't be the willing or unwilling subject of any effect that requires its name. The condition ends if another creature reminds the target of its ordinary name and the target then finishes a long rest. A creature that dies while Unnamed is forgotten by everyone, and it can't be restored to life by any means."
 legendaryCount: 3
 legendary:
   - name: "Detect"
     text: "The Unsaying makes a Wisdom (Perception) check."
   - name: "Drift"
     text: "The Unsaying flies up to half its speed without provoking opportunity attacks."
-  - name: "Speak a Syllable (Costs 2 Actions)"
-    text: "The Unsaying chips one syllable off a true name. One creature it can see within 60 feet must succeed on a DC 19 Charisma saving throw or take 14 (4d6) psychic damage and gain one mark of unsaying (see Erasing Word); the marks accumulate toward erasure."
-lairIntro: "On initiative count 20 (losing initiative ties), The Unsaying takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+  - name: "Wear Away (Costs 2 Actions)"
+    text: "One creature the Unsaying can see within 60 feet must succeed on a DC 19 Charisma saving throw or take 14 (4d6) psychic damage and gain one mark of unsaying (see Erasing Word)."
+lairIntro: "On initiative count 20 (losing initiative ties), the Unsaying takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
 lair:
   - name: "Where No Prayer Carries"
     text: "The silence deepens. Until initiative count 20 on the next round, no creature within the lair can speak a name aloud to any effect — names die in the throat — and any creature relying on hearing a name, command, or call automatically fails to do so."
   - name: "Flicker Toward Ending"
-    text: "Every persisting spirit, summoned ally, and creature currently Unnamed within 60 feet of The Unsaying flickers toward its own absence; each such creature must succeed on a DC 18 Charisma saving throw or take 18 (4d8) necrotic damage and gain one mark of unsaying (see Erasing Word)."
+    text: "Every persisting spirit, summoned ally, and creature currently Unnamed within 60 feet of the Unsaying flickers toward its own absence; each such creature must succeed on a DC 18 Charisma saving throw or take 18 (4d8) necrotic damage and gain one mark of unsaying (see Erasing Word)."
   - name: "Void-Pocket"
-    text: "A pocket of true absence opens in a 20-foot-radius sphere centered on a point The Unsaying can see within 120 feet. Until initiative count 20 on the next round, the area is heavily obscured, fire is snuffed, sound does not travel, and any spell of 5th level or lower cast within or into it has a 50 percent chance to simply come apart unmade."
+    text: "A pocket of true absence opens in a 20-foot-radius sphere centered on a point the Unsaying can see within 120 feet. Until initiative count 20 on the next round, the area is heavily obscured, fire is snuffed, sound does not travel, and any spell of 5th level or lower cast within or into it has a 50 percent chance to simply come apart unmade."
 regionalEffects:
   - name: "The Carrying Fails"
-    text: "For 6 miles around The Unsaying's reach — and across the mirrored stretch of the Material Plane it overlooks — prayer and worship will not carry to the persisting dead; names spoken to honor, sustain, or call the dead reach nothing, and the spirits sustained from that region begin to thin."
+    text: "Within 6 miles of the place where the Unsaying is at work, prayers don't reach the daemons they are meant for, and spells that need a daemon's help fail."
   - name: "Names Will Not Hold"
     text: "Within 6 miles, written and spoken names slip: signatures blur, rolls go wrong, and a creature trying to recall a specific name does so at disadvantage."
   - name: "Early Forgetting"
-    text: "Within 6 miles, the recently dead are forgotten early — their names lift from living memory faster than grief should allow, and a spirit that still persists on a single thread risks ending before its time. Should The Unsaying be driven off or destroyed, these regional effects fade over the course of 1d10 days, though the names already unsaid never return."
+    text: "Within 6 miles, people find it hard to bring the dead to mind, even those who died in the past few weeks. When the Unsaying is driven off or destroyed, these regional effects fade over the course of 1d10 days, but a name it has finished taking does not come back."

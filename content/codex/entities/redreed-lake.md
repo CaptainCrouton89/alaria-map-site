@@ -20,9 +20,9 @@ The signature red reeds grow in dense bands around the shore, reaching heights o
 
 #### Proximity to the Stones
 
-Redreed Lake lies roughly 15 miles north of the Agony Stones—close enough that the sympathy effect can sometimes be felt at the lakeside on bad days.
+Redreed Lake lies about fifty miles south of the nearest Agony Stones. On bad days the sympathy pain reaches even this far.
 
-The orcs report that the sensation is worse during certain seasons, possibly connected to whatever passes for the Dying One's biological rhythms. On these days, camping at the lake becomes unpleasant: headaches, joint pain, and disturbed sleep. The orcs simply move their camps further north and wait for the effect to pass.
+The orcs report that the sensation is worse during certain seasons, possibly connected to whatever passes for the Dying One's biological rhythms. On these days, camping at the lake becomes unpleasant: headaches, joint pain, and disturbed sleep. The orcs simply move their camps farther south and wait for the effect to pass.
 
 This proximity may explain why the lake remains a camping ground rather than developing into anything permanent. Even addicted to the Ichor, the Tytheri don't want to live this close to the source.
 

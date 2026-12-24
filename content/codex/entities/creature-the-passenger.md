@@ -20,11 +20,11 @@ The Passenger is a predator with no body of its own, so it takes other people's.
 
 ### Taking a host
 
-The Passenger cannot take a defended mind. Anyone who is alert, willing, and holding to a purpose of their own is safe from it, and it will drift past them to look for someone easier. It wants a sleeper, a drunk, or a man knocked senseless. Best of all is a mind that has been emptied of its will and left running idle.
+A defended mind can throw the Passenger off. Anyone who is alert and holding to a purpose of their own has the best chance of resisting it, so it usually drifts past them to look for someone easier. It wants a sleeper, a drunk, or a man knocked senseless. Best of all is a mind that has been emptied of its will and left running idle.
 
 From the outside almost nothing shows. The body sits up, stretches, and says good morning in the right voice. It knows the names of everyone at the table and the history between them, because the Passenger has all of the host's memories.
 
-It has no concern for the host's health. It goes too long without sleep and ignores hunger, and the host wears down a little more with each day it is ridden, until the body stops working. The Passenger then lets go and drifts off to find another. A Passenger has never been a person or a ghost. When the Passenger itself dies, no part of it passes to any plane of the dead.
+Most of the time it has no concern for the host's health. It goes too long without sleep and ignores hunger, and the host wears down a little more with each day it is ridden, until the body stops working, usually within a week. The Passenger then lets go and drifts off to find another. A patient one can ride sparingly instead. It lets the host eat and sleep, and a body kept that way lasts for months. A Passenger has never been a person or a ghost. When the Passenger itself dies, no part of it passes to any plane of the dead.
 
 ### Where it waits
 
@@ -51,7 +51,7 @@ The hard part is working out who has been taken. The Passenger has the host's fa
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS / CANON. The CLUSTER ANCHOR (#1, CR10 mind-psychic leader). It is the literal canon line "predators hunt the currents for undefended minds to enter and ride" (magic-psy-magic.md / plane-psywinds.md), built out as a body-hopper. It does NOT kill the host's body — it evicts the resident self (which is pinned, present, recoverable) and drives the body until used up (daily exhaustion → death at level 6, then it abandons the corpse and finds another). Asserts nothing new about Psywinds mechanics; rides what the docs already say minds shed/touch through.
+WHAT IT IS / CANON. The CLUSTER ANCHOR (#1, CR10 mind-psychic leader). It is the literal canon line "predators hunt the currents for undefended minds to enter and ride" (magic-psy-magic.md / plane-psywinds.md), built out as a body-hopper. It does NOT kill the host's body — it evicts the resident self (which is pinned, present, recoverable) and drives the body until used up (daily exhaustion → death at level 6, or one level every 50 days when it rides sparingly, then it abandons the corpse and finds another). Asserts nothing new about Psywinds mechanics; rides what the docs already say minds shed/touch through.
 
 CANON SAFETY (three-strand death, world-systems-invariants.md). The Passenger is explicitly NOT a strand-creature: it was never a person, leaves no road to Astral/Malstaris/Celestia, and lets go of a spent body and drifts. No undeath, no necromancy, no daemon lineage, no createdBy, no worship edge — the deferred daemon-lineage gate and the substrate gate are untouched. Typed Medium aberration (no fixed form).
 
@@ -76,3 +76,5 @@ VOICE: no boldface, straight quotes, definitional opening (takes yours), burstin
 ROLE/STAT: leader (it unseats a self and commands from inside a body of standing — a captain, an heir, a magistrate — steering a crew/house through the host's authority; Tenant's Voice). CR 10. Numbers computed by hand: PB+4; Possession DC 17 = 8+4+cha5(20); Mind Lash +9 = 4+5; HP 135 = 18×4.5+54, flat 54 = con3×18; saves int+8/wis+7/cha+9; skills all +mod+4; passive 17 = 10+per7. Statlint --strict clean, 0 warnings.
 
 Syvlius is still smoking after the revolution (syvlius), so its ruins are no longer called old. The first hook describes an attempted change of hosts because the nearest rescuer may resist. The lore-keepers give no description in the original; it does not say they are unable to give one.
+- An alert mind can resist the Passenger and has advantage on the save. The page used to say it could not be taken at all.
+- A sparing ride costs the host one level of exhaustion every 50 days, which is two of the calendar's 25-day quarters. The host in the third hook, ridden for half a year, has two levels.

@@ -29,11 +29,11 @@ Zor's existence is predicated on an agreement with Ezra Olkanis, the ancient dra
 
 **The terms:**
 
-Zor must not disturb the interior. The dragon's primary demand. Certain ruins are forbidden. Certain lakes, particularly in the Wer Azenzi region, must never be approached. Certain paths must not be walked. The boundaries shift over decades; the dragon occasionally sends word through means the council does not discuss publicly. Zor obeys without question.
+Zor must not disturb the interior. The dragon's primary demand. Certain ruins are forbidden. Certain lakes, most of them in the Wer Azenzi region, must never be approached. Zor's people may visit the other lakes there by one route, which guides from the Foresters' Guild know, and may stay no more than three days at a time, counted from arrival. Certain paths must not be walked. The boundaries shift over decades; the dragon occasionally sends word through means the council does not discuss publicly. Zor obeys without question.
 
 Zor must report what it observes. Changes in the forest. Unusual activity. Strangers asking questions about the interior. The dragon wants to know what happens at her borders. Zor's Watchers maintain constant observation and send reports through channels established centuries ago.
 
-Zor may take from the forest's edge. The coastal fringe, roughly twenty miles deep, is open for extraction. Timber, herbs, game, freshwater: all permitted. Beyond that invisible boundary, permission ends.
+Zor may take from the forest's edge. The coastal fringe, roughly twenty miles deep, is open for extraction. Timber, herbs, game, freshwater: all permitted. Farther inland the only exception is drinking water for travelers on the permitted route to Wer Azenzi and at the lakes they may visit.
 
 The dragon may demand service. Rarely invoked, but part of the pact: when the dragon requires something, Zor provides it. This has meant guides, supplies, specific artifacts, and occasionally people with particular skills. Those summoned to the interior usually return. Usually.
 
@@ -59,7 +59,7 @@ The Telling serves a practical purpose: survival education disguised as civic ri
 
 Zor maintains an Archive of Riin materials: documents, artifacts, and records recovered over centuries from the coastal fringe. The collection exists partly from scholarly interest, partly from practical necessity: understanding the Riin might help Zor survive them.
 
-The Archive is housed in a fortified building near the council hall, maintained by a small order of scholars. They've pieced together fragments over generations: a rough vocabulary, some grammatical structures, guesses at historical events. But the full meaning of most documents remains opaque. The Riin language died with the Riin, and what remains are puzzles without solutions.
+The Archive is housed in a fortified building near the council hall, maintained by a small order of scholars. They've pieced together fragments over generations: a rough vocabulary, some grammatical structures, guesses at historical events. But the full meaning of most documents remains opaque. Nobody in Zor has ever spoken Riin fluently, and the scholars have no one to check their guesses against.
 
 Some materials are restricted. The reason isn't fear of dangerous knowledge; it's that certain artifacts have demonstrated... effects. Documents that induce headaches when read too long. Objects that feel warm in ways that have nothing to do with temperature. The Archive learned caution through experience.
 
@@ -127,3 +127,7 @@ The commercial district along the waterfront, where trade happens and foreigners
 **Resource Pressure**: Zor's population has grown, but the extraction zones haven't. Demand for timber and herbs is outpacing what the coastal fringe can sustainably provide. Eventually, someone will cross a boundary, deliberately or not. What happens then is unclear.
 
 **The Archive's Secrets**: The restricted sections of the Archive may contain knowledge that shouldn't be recovered: Riin techniques, reasons for their choice, possibly even methods to reverse the merger or communicate with what they became. Some in the Archive argue this knowledge should be destroyed. Others hold it's why the dragon wants it preserved.
+
+<!-- author-notes -->
+- Some lakes at Wer Azenzi are forbidden, and the rest may be visited for up to three days, counted from arrival, as on wer-azenzi.
+- Ekri, the last independent Riin, speaks the language. Nobody in Zor does.

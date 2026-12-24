@@ -2,12 +2,12 @@
 id: "creature-bonegorge"
 name: "Bonegorge"
 entityType: creature
-blurb: "A carrion-pack of the Wastes that kills nothing and follows everything — where the bonegorges gather and quarrel, something large died within the day."
-tags: ["creature", "the-wastes", "scavenger", "carrion"]
+blurb: "A carrion-pack of Al G'hesh that kills almost nothing and follows everything. Where bonegorges gather and quarrel, something large died within the day."
+tags: ["creature", "desert", "scavenger", "carrion"]
 weight: minor
 atmosphere: dangerous
 relations:
-  - { rel: culture, kind: originatedIn, target: "region-the-wastes", note: "trails the Wastes' predators and megafauna across the gray flats, holding station on their kills" }
+  - { rel: culture, kind: originatedIn, target: "manual-mpkmfw20-zmzyd", note: "trails the predators and megafauna of the peninsula across the salt flats, holding station on their kills" }
 role: soldier
 statblocks:
   - { id: creature-bonegorge-dnd5e, system: dnd5e, label: "Standard", cr: 2 }
@@ -15,11 +15,11 @@ review:
   aiWritten: false
   action: keep
 ---
-Where the bonegorges gather and start to quarrel, something large has died within the day. They are a carrion-pack of the gray Wastes, lean and slope-shouldered and plated along the spine with a hide that has gone the same dust-color as the ground, and they kill almost nothing themselves. What they do is follow. A pack shadows the Saltharriers to their kills and the Barrowtusks to wherever a Barrowtusk will eventually fall, hangs back at a patient distance, and moves in the moment the ground is wet. Their jaws are built for the part the killers leave: thick, blunt, strong enough to crack a thigh-bone for the marrow and to grind the splinters down after. A bonegorge takes the carcass apart in an order — meat, then organ, then bone — and brooks no one cutting in line.
+Where the bonegorges gather and start to quarrel, something large has died within the day. They are a carrion-pack of the Wastes of Al G'hesh, lean and slope-shouldered and plated along the spine with a hide that has gone the same dust-color as the ground, and they kill almost nothing themselves. What they do is follow. A pack shadows the Saltharriers to their kills and the Barrowtusks to wherever a Barrowtusk will eventually fall, hangs back at a patient distance, and moves in the moment the ground is wet. Their jaws are built for the part the killers leave: thick, blunt, strong enough to crack a thigh-bone for the marrow and to grind the splinters down after. A bonegorge takes the carcass apart in an order — meat, then organ, then bone — and brooks no one cutting in line.
 
 ### Reading the muster
 
-A muster of bonegorges is the most reliable death-sign in the Wastes, and the desert peoples read it the way a sailor reads gulls. The birds of most countries circle and give the kill away from a mile off; the Wastes have few birds, and a bonegorge pack works low and quiet on the flats, so you do not see the death — you see the gathering. One pack on a carcass means a fresh kill. Two packs facing off across one means the kill was big enough to be worth a fight, which in the Wastes means a Barrowtusk or one of the chimeric grazers, which means a great deal of meat and, very likely, the thing that brought it down still somewhere near. Caravan scouts who know the country steer toward a single muster to scavenge what the gorges will yield to a thrown stone, and steer hard away from two, because two packs quarreling is the Wastes telling you that you have walked into the middle of a kill that something larger than you considers its own.
+A muster of bonegorges is the most reliable death-sign in Al G'hesh, and the desert peoples read it the way a sailor reads gulls. The birds of most countries circle and give the kill away from a mile off; Al G'hesh has few birds, and a bonegorge pack works low and quiet on the flats, so you do not see the death — you see the gathering. One pack on a carcass means a fresh kill. Two packs facing off across one means the kill was big enough to be worth a fight, which in Al G'hesh means a Barrowtusk or one of the chimeric grazers, which means a great deal of meat and, very likely, the thing that brought it down still somewhere near. Caravan scouts who know the country steer toward a single muster to scavenge what the gorges will yield to a thrown stone, and steer hard away from two, because two packs quarreling means you have walked into the middle of a kill that something larger than you considers its own.
 
 ### Holding the kill
 
@@ -36,9 +36,9 @@ A bonegorge is a poor hunter and a stubborn holder of ground, and that is the wh
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS / NICHE. Minor-weight scavenger/carrion soldier (role: soldier, CR2) — the corpus-deficit scavenger niche, and one of the three deficit roles (minion/soldier/skirmisher) the wave feeds. A ground carrion-pack of the gray Wastes that kills almost nothing, follows the predators and megafauna, cracks bone for marrow, and holds a kill as a shoulder-to-shoulder line against rivals. The live GM lever is the death-signal: a muster = a fresh large kill within the day; a double muster = a Barrowtusk-scale kill with the killer likely still near. Pure ecology, no cosmology.
+WHAT IT IS / NICHE. Minor-weight scavenger/carrion soldier (role: soldier, CR2) — the corpus-deficit scavenger niche, and one of the three deficit roles (minion/soldier/skirmisher) the wave feeds. A ground carrion-pack of Al G'hesh that kills almost nothing, follows the predators and megafauna, cracks bone for marrow, and holds a kill as a shoulder-to-shoulder line against rivals. The live GM lever is the death-signal: a muster = a fresh large kill within the day; a double muster = a Barrowtusk-scale kill with the killer likely still near. Pure ecology, no cosmology.
 
-REASON IT EXISTS HERE. originatedIn region-the-wastes (verified) — the endless gray landscape with "chimeric beasts" (canon prey) and few birds, so the carrion-signal niche that gulls/vultures fill elsewhere is open and falls to a ground pack. The bird-scarcity is what makes the muster, not a circling flock, the readable death-sign — a specific reason this scavenger reads the way it does HERE.
+REASON IT EXISTS HERE. It lives in the Wastes of Al G'hesh, on the surface, which has few birds. The carrion signal that vultures give elsewhere falls to a ground pack here, so the muster is the readable death-sign.
 
 FOOD-WEB LINKS (required, §8.5): trails the Saltharrier (#3) to its kills and the Barrowtusk (#5) to its eventual death; fights the Duskseethe (#1) tide over the same meat (scavenger vs vermin-base, named); supplies bone-carvers via cracked Barrowtusk bone (ties to Al G'hesh necropolis economy). Soldier "holds the line" over the carcass — the role mapped from ecology (line-holder, not swarm, not lurker). Does NOT duplicate the Wracklimb (construct) or Scaldwhirl (dust-devil).
 
@@ -46,6 +46,9 @@ RESOLUTION / BEAT. Beat NONE. No death-residue (minor weight; honestly leaves an
 
 DEDUP. Not undead, not a haunt, not a construct — a living animal pack; I do not even raise turning/necromancy because nothing about it invites the confusion (rotated per §5: the "not undead" disclaimer is omitted where no neighbor prompts it). Head -gorge is fresh (0 prior corpus head use; "gorge" substrings in the corpus are ravine-geography, not creature names). Grep-clean.
 
-EDGE. culture/originatedIn → region-the-wastes (verified). One direction; reverse computes. No second edge — a mundane scavenger needs no attune.
+EDGE. culture/originatedIn → manual-mpkmfw20-zmzyd (the Wastes of Al G'hesh). One direction; the reverse computes.
 
 STATBLOCK. creature-bonegorge-dnd5e, CR2, PB+2. SRD pack-predator chassis (giant hyena / gnoll register) reflavored to carrion-soldier. Pack Tactics; Hold the Line (the soldier signature — a reaction punishing a creature that tries to slip past it to the carcass behind); Carrion Sense (knows where large creatures recently died — the muster lever as a trait); Multiattack bite + rake; bone-cracking Bite. All mods/saves/skills/HP/passive computed by hand; statlint --strict clean. Hook NPCs unnamed.
+
+CHANGED FACTS.
+- Home is Al G'hesh. The page used to put it in the Wastes under the world (region-the-wastes), which Silas ruled is a different place.

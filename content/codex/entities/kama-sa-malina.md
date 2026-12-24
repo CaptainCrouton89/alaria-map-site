@@ -20,7 +20,7 @@ Kama Sa'malina occupies the southeastern corner of Wycendeula's habitable zone, 
 
 The ground is unreliable. What looks solid may be floating vegetation over deep water. What looks shallow may drop suddenly into cold darkness. The lakes themselves are glacial remnants, carved by ice sheets that retreated tens of thousands of years ago, but the terrain has continued shifting: new lakes appear, old ones drain, and the maps that exist are never quite accurate.
 
-The southern edge blurs into the Pale Death's frozen wastes. In winter, the distinction vanishes entirely. In summer, things come north from the glaciers.
+The southern edge fades into frozen ground at the foot of East Whitewall, and the Pale Death begins at the top of the cliffs. In summer, things come north from the glaciers.
 
 #### Why It's Dangerous
 
@@ -90,3 +90,6 @@ Scholars have mounted expeditions to study the deep lakes, the Pallid, the ecosy
 - **The deep lakes are changing.** Travelers report that one of the lifeless southern lakes now has things in it, shapes moving under the surface, too deep to identify. If the deep lakes are becoming habitable, the question is: habitable for what?
 
 - **Someone survived.** A prisoner sentenced to death was given the traditional alternative: walk into Kama Sa'malina. She was expected to die. Instead, she emerged three months later from the southern edge, having crossed the entire region. She won't say how. She won't say what she saw. But she's carrying something wrapped in oilcloth that she won't let anyone touch.
+
+<!-- author-notes -->
+- The cliffs of East Whitewall stand between the lakes and the Pale Death, as painted. The page used to have the two run together.

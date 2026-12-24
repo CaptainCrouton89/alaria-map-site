@@ -30,9 +30,9 @@ languages: ["—"]
 cr: 9
 traits:
   - name: "Colony Mind"
-    text: "This statblock is the moot-core, the dense fruiting mass where the colony's decisions are made. The pale fruiting bodies scattered through the surrounding galleries are expendable extensions, not creatures; destroying them does not harm the moot-core, which regrows them over a season. The colony is defeated only when the moot-core is reduced to 0 hit points — and because fire is the one thing its wet mass cannot regenerate through, only fire damage to the moot-core is permanent (see Slow Regrowth)."
+    text: "This statblock is the moot-core, the dense fruiting mass where the colony's decisions are made. The pale fruiting bodies scattered through the surrounding galleries are expendable extensions, not creatures; destroying them does not harm the moot-core, which regrows them over a season. The colony dies only when the moot-core does, and only fire can kill the moot-core (see Slow Regrowth)."
   - name: "Slow Regrowth"
-    text: "At the start of each of its turns, the moot-core regains 10 hit points if it has at least 1 hit point. If it took fire damage since its last turn, this trait doesn't function this turn. The moot-core dies only if it starts its turn with 0 hit points and does not regrow."
+    text: "The moot-core regains 10 hit points at the start of each of its turns, even if it has 0 hit points. If it took fire damage since its last turn, this trait doesn't function on that turn. The moot-core dies only if it starts its turn with 0 hit points and does not regrow. At 0 hit points it can't act, but any damage other than fire only stops it until it regrows."
   - name: "Sightless"
     text: "The moot-core is blind beyond its blindsight, sensing the cave through the chemistry it reads on the air. It is immune to blindness and ignores effects that rely on sight, but it is helpless to read anything beyond 60 feet or in an area where scent cannot carry."
   - name: "Reek of Husbandry"

@@ -8,11 +8,11 @@ zoomLevel: 5
 tags: ["town", "settlement", "port"]
 sources: ["all_sections_formatted/Ve.md#L2219"]
 relations:
-  - { rel: spatial, kind: within, target: "322" }
+  - { rel: spatial, kind: within, target: "1" }
 ---
 The most corrupt town in Ve, and proud of it.
 
-Orangeport squats at the mouth of the Golden River where it empties into Droughd Sound, a chaotic sprawl of docks, warehouses, taverns, and establishments catering to sailors with money to spend. Every dose of Orange Flake that leaves the Dunes of Evioli passes through here. That fact has shaped everything about the town: its wealth, its politics, its complete moral flexibility.
+Orangeport squats at the mouth of the Golden River where it empties into Droughd Sound, a chaotic sprawl of docks, warehouses, taverns, and establishments catering to sailors with money to spend. Virtually every dose of Orange Flake that leaves the Dunes of Evioli passes through here. That fact has shaped everything about the town: its wealth, its politics, its complete moral flexibility.
 
 ### The Free Port
 
@@ -26,11 +26,11 @@ The Harbormaster's actual power is limited. Real authority in Orangeport belongs
 
 Everyone wants Orangeport. No one can take it without the others objecting. The result is a perpetual cold war fought with bribes, blackmail, and occasional violence.
 
-**Gnotobi's Harvest Council**: The Council would dearly love to control Orangeport directly. Every shipment of Orange Flake passes through here; controlling the port would eliminate tariffs, secure their supply line, and cut out the middlemen. But the Council has never united long enough to conquer the town, and doing so would provoke Shyona and Sestros into action. Instead, they maintain extensive bribery networks, "suggest" policies to the Harbormaster, and ensure that Orange Flake shipments receive priority treatment.
+**Gnotobi's Harvest Council**: The Council would dearly love to control Orangeport directly. Nearly every shipment of Orange Flake passes through here; controlling the port would eliminate tariffs, secure their supply line, and cut out the middlemen. But the Council has never united long enough to conquer the town, and doing so would provoke Shyona and Sestros into action. Instead, they maintain extensive bribery networks, "suggest" policies to the Harbormaster, and ensure that Orange Flake shipments receive priority treatment.
 
 **Shyona**: The great state to the east officially disapproves of the drug trade while profiting enormously from taxing it. Shyona maintains a permanent trade delegation in Orangeport that exists primarily to ensure their cut of every transaction. They would object strenuously to Gnotobi or Sestros taking direct control.
 
-**Sestros**: The western state has less direct interest in Orange Flake but resents being cut out of the region's most profitable trade. Sestros sponsors smuggling operations that bypass Orangeport entirely, carrying product overland to alternate markets. They maintain agents in town to monitor the competition and occasionally sabotage rivals.
+**Sestros**: The western state has less direct interest in Orange Flake but resents being cut out of the region's most profitable trade. Sestros sponsors smuggling operations that bypass Orangeport entirely, carrying product overland to alternate markets. In the rainy season, smugglers can also take it down the Cydoris River, which reaches Droughd Sound about 35 miles west of town. Sestros keeps agents in town to monitor the competition and occasionally sabotage rivals.
 
 **Criminal Syndicates**: Where there's money, there's organized crime. Multiple syndicates operate in Orangeport, some local, some with foreign backing. They handle the services the official economy won't acknowledge: smuggling, theft, murder-for-hire, and the town's extensive prostitution trade. The syndicates have an understanding with the Harbormaster—they keep violence off the main streets, and he doesn't look too closely at their operations.
 
@@ -38,7 +38,7 @@ Everyone wants Orangeport. No one can take it without the others objecting. The 
 
 ### The Droughd Sound Tariff
 
-Ships entering or leaving Droughd Sound pay a "navigation fee" that funds Orangeport's government (and lines various pockets). The rate varies depending on cargo, flag, and how well the captain knows the right people.
+Commercial vessels entering or leaving Droughd Sound owe a "navigation fee" that funds Orangeport's government (and lines various pockets). The rate varies depending on cargo, flag, and how well the captain knows the right people.
 
 Who actually collects this tariff is a source of constant negotiation. Officially, it's the Harbormaster's office. In practice, Gnotobi's agents often waive fees for their own shipments, Shyona's delegation demands their percentage, and everyone else pays according to their leverage.
 
@@ -73,3 +73,7 @@ The slave trade is officially prohibited. Unofficially, "indentured labor contra
 **Shyona**: The elephant in the room. Shyona could crush Orangeport militarily but tolerates its independence because controlling the town would mean taking responsibility for the drug trade. Easier to condemn from a distance while collecting taxes.
 
 **Sestros**: Competitors and occasional partners. Sestros-backed smugglers use Orangeport as a base while working against Gnotobi's interests. The contradictions don't seem to bother anyone.
+
+<!-- author-notes -->
+- A little Orange Flake avoids the port, overland or down the Cydoris in the wet season (cydoris-river).
+- The parent changed from Sestros to Ve, because the town is independent and lies east of the Hills of Dolor, Sestros's eastern border.

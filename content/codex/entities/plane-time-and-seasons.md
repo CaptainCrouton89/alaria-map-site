@@ -23,7 +23,7 @@ Stars are viewports for the gods. Daemons can look down through them upon their 
 
 The civil year has 200 days, split into eight 25-day quarters. It was set by the Solar Accord, a treaty in which the major prayer-coalitions divided Bryn's annual path into a standard cycle. Before the Accord, a season lasted as long as the prevailing coalition could hold the sun on a given trail. That was sometimes ninety days and sometimes forty, depending on the strength of the singers and whether their monasteries survived the season. The Accord also chose the date of the new year. The sky offered no natural date to use, because a world with no axial tilt has no solstices.
 
-A full civil date names the weekday, the day of the quarter, and the year: Marketday, the 14th of Highsun, 3376 SD. The week follows the moon Auris and the quarter follows the sun, so the same weekday falls two or three times within one quarter, and the day number shows which one is meant. The Time Puzzle is dated to Fireday, the 9th of Lowlight, 312 SD. The war that closed the Dark Ages is recorded as ending on Patrons' Day, the 2nd of Stillturn, 231 SD. Campaigns conventionally begin at the turn into Greenreach, 3376 SD.
+A full civil date names the weekday, the day of the quarter, and the year: Marketday, the 14th of Highsun, 3376 SD. The week follows the moon Auris and the quarter follows the sun, so the same weekday falls two or three times within one quarter, and the day number shows which one is meant. The Time Puzzle is dated to Lazyday, the 9th of Lowlight, 312 SD. The war that closed the Dark Ages is recorded as ending on Gather, the 2nd of Stillturn, 231 SD. Campaigns conventionally begin at the turn into Greenreach, 3376 SD.
 
 ### The eight quarters
 
@@ -38,7 +38,7 @@ The year has four warm quarters followed by four cool ones.
 7. Deepcold is the coldest quarter.
 8. Stillturn is when the cold breaks and the sun starts back toward Kindling.
 
-These names describe the season the coalitions agreed to. If a coalition defects, Highsun can be cold, or Goldreap can stay warm a quarter past its turn.
+The names describe the year as the north has it, and the south uses the same names while its own warm and cool quarters run the other way. They also describe only the season the coalitions agreed to. If a coalition defects, Highsun can be cold, or Goldreap can stay warm a quarter past its turn.
 
 ### Seasons and the Accord
 
@@ -60,7 +60,7 @@ Auris has an 11-day cycle that marks the week. Nyxara has a 23-day cycle. Becaus
 
 #### Solar holidays
 
-Four solar holidays mark the turning points of the year:
+Four solar holidays mark the turning points of the year as the north has it:
 
 - Newlight is the first day of Kindling and of the civil year. It celebrates the return of the warmth.
 - The Crown is midsummer, in the middle of Highsun, when the warmth is strongest.
@@ -91,9 +91,9 @@ All of history is dated in SD and BSD. "Seventh Dawn" marks the current age, and
 
 Aurus, the White Sun above the Astral Plane, and Nydus, the Black Sun above Malstaris, drift slowly toward and away from the boundary of the Material Plane. One full round of this drift is the Great Cycle, which takes 25,300 years (~14,000 Earth years). Lunar alignments mark its key positions.
 
-Observatories track the Great Cycle on a dial that reads from 0 to 25,300 and back down again. They write F beside a reading in the ascending half and B beside one in the descending half. A reading gives the present position in the cycle and cannot date an event, because two eras separated by 25,300 years would have the same reading.
+Observatories track the Great Cycle on a dial that reads from 0 to 25,300 and back down again. They write F beside a reading in the ascending half and B beside one in the descending half. The number is a position on the dial and does not count years elapsed, so the reading climbs to 25,300 and returns to 0 within one cycle of 25,300 years. It cannot date an event, because two eras separated by 25,300 years would have the same reading.
 
-A new age begins when a lunar alignment coincides with the calendar's new year. At position 0, Hollownight falls on new year's day. At position 25,300, Brightnight does. Smaller ages turn every 11, 23, and 253 years, when lunar alignments fall on significant dates.
+A new age begins when a lunar alignment coincides with the calendar's new year. Hollownight falls on new year's day at both ends of the dial, at position 0 and at position 25,300. Smaller ages turn every 11, 23, and 253 years, when lunar alignments fall on significant dates.
 
 <!-- author-notes -->
 Sun elves and the Vykus: cosmology-decisions §3 flags both as potentially having a role in the Solar Accord or the coalition structure. That thread is explicitly open — do not specify until resolved.
@@ -105,3 +105,7 @@ Prose pass, facts aligned with other pages:
 - The solar holidays, the Great Cycle and the SD/BSD reckoning were each described twice. Each is now described once.
 
 - A coalition can change the length of a season, not the 25 days of a civil quarter (Solar Accord and the calendar). The singing is Faesong, as on the Bryn page.
+- The three example dates now fit one unbroken 11-day week. Day count = year x 200 + (quarter - 1) x 25 + (day - 1). Marketday, 14 Highsun 3376 SD is the fixed point, because the calendar reference uses it too; the Time Puzzle's weekday changed from Fireday to Lazyday and the end of the Dark Ages war from Patrons' Day to Gather.
+- The two ends of the Great Cycle are 12,650 years apart, which is 2,530,000 days or exactly 10,000 cycles of 253 days, so the same alignment falls at both. The page used to give Brightnight to the second.
+- The quarter names follow the north's seasons.
+- The holiday list describes the northern year. The south's warm and cool quarters run the other way.

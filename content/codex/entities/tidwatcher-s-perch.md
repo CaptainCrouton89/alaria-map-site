@@ -1,6 +1,6 @@
 ---
 id: "manual-mph5mc6n-wgq95"
-name: "Tidwatcher's Perch"
+name: "Tidewatcher's Perch"
 entityType: poi
 blurb: ""
 coordinates: [566.55, 423.31]

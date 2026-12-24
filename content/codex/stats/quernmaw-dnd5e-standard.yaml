@@ -26,7 +26,7 @@ traits:
   - name: "Siege Monster"
     text: "The quernmaw deals double damage to objects and structures. A drystone wall, a switchback's cut bank, a gate barring a pass — none of it survives its shoulder."
   - name: "Unstoppable Plod"
-    text: "Difficult terrain made of rock, scree, or rubble costs the quernmaw no extra movement, and its speed can't be reduced below 25 feet by any effect. Once it has chosen a line of march it is very hard to turn."
+    text: "Difficult terrain made of rock, scree, or rubble costs the quernmaw no extra movement, and its speed can't be reduced below 25 feet by any effect. Once it has chosen a line of march it is very hard to turn. A grazing quernmaw ambles at about 10 feet a turn. It uses its full speed only when it charges, is attacked or is defending a calf."
 actions:
   - name: "Multiattack"
     text: "The quernmaw makes two Gore attacks and one Stamp attack."

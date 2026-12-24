@@ -90,7 +90,7 @@ Anyone willing to fight Gorath can find allies here. The Ix'Vasyla will spend su
 
 The Arcane Consortium in Vosx hires people with an interest in toxicology, planar phenomena or unusual uses of magic. It pays well for information and specimens and asks few questions about how they were obtained.
 
-The deep marsh holds ruins older than the Ix'Vasyla, left by civilizations that rose and died in the poison country. Almost no one has reached them and returned, so nobody in the river towns can say what is inside.
+The deep marsh holds ruins older than the Ix'Vasyla, left by civilizations that rose and died in the poison country. Almost no one has reached them and returned, and the people of the river towns say they do not know what is inside.
 
 Nashua could offer a refuge to slaves fleeing Gorath. Getting them across the border alive and under Nashuan protection is nearly impossible.
 
@@ -103,5 +103,10 @@ Prose pass: facts changed from the previous version, with the evidence.
 - The old text said the Ix'Vasyla worship an entity connected to serpents. Their patron is Ix'Vashlu (`daemon-ixvashlu`), whose domains are poison and oysters. The shared trait is now venom, which both race pages support.
 - The river-human town names were described as Slavic-influenced. That is still the naming family for them; the body now gives examples.
 - The reason the Strømgodden refuse peace comes from `daemon-tromgodd`.
-- Open: what is inside the ruins in the deep marsh has not been decided.
 - The map and the within relation place Nashua on the Emerald Coast side of the mountains, not in the Innerrim basin. The added claim that escaped slaves have made it to Nashua was removed because the original gives only the possibility of refuge.
+
+Possible answers: what is inside the ruins in the deep marsh
+
+- A temple city of the serpent-folk Sylthik. The Sylthik priests in Vosx know about it and have told nobody. It would give them a claim to the country older than the Ix'Vasyla's, and they expect the Ix'Vasyla to kill them and destroy the city if that claim is ever made.
+- A city poisoned in the Blight of Arcanus (12,000 BSD). Magic drawn from Ezz is still lethal inside it, so expeditions that rely on spells die there.
+- The workshop of Ixveltuk, the name-cutter who made the Ix'Vasyla (race-lizardfolk-ixvasyla). His records explain how he did it, and Gorath would spend a legion to get them.

@@ -1,6 +1,6 @@
 ---
 id: "manual-mpih7ofj-ep17i"
-name: "Coysinn"
+name: "Choysinn"
 entityType: town
 blurb: ""
 coordinates: [139.99, 469.58]

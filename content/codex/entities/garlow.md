@@ -55,7 +55,15 @@ The current Assembly Speaker is Forgemaster Daven Korr, an aging human smith who
 
 The two cities resent each other a little over how the work is divided. Some of Yuki's watchers think Garlow is soft, a city of civilians who don't understand what the border is like. Some of Garlow's craftspeople call Yuki parasitic, because its warriors consume supplies and produce nothing.
 
-These tensions never go beyond grumbling, because both cities know what a split would cost them. Yuki would run out of weapons within a year without Garlow. Garlow would be overrun within a month without Yuki.
+These tensions have rarely gone beyond grumbling, because both cities know what a split would cost them. Yuki would run out of weapons within a year without Garlow. Garlow would be overrun within a month without Yuki.
+
+### The legion's order
+
+Chimea's Second Legion wants to buy traps. Its soldiers are losing mine crews to the Bloodlings in the shafts of the Blood Mountains, and a purchasing officer has come to Garlow with an offer for eight hundred of them, half paid in advance. Garlow has always sold steel and alchemicals abroad, but the Trapwright's Hall has never sold a trap to anyone except Yuki.
+
+The Hall wants the contract. It has promised two hundred new places in its workshops to people from the Refugee Quarter, and families there have started signing up. Yuki's members of the Twin Cities Council want the sale forbidden. Filling the order would take most of a year, and Yuki loses traps along its approaches every week. They also point out that Chimea is expanding toward the Suki Hills, and that an army that has taken these traps apart will know how to walk through them.
+
+Forgemaster Korr sides with Yuki. The Foundry makes the metal parts for every trap, and he has refused to cast any for the legion. The Hall is looking for another smith who will. The council votes at the end of the month, and until then both sides are paying for information about the officer and what he has been asking.
 
 ### The Refugee Quarter
 
@@ -65,3 +73,5 @@ Many families in the Quarter descend from people who fled the kingdoms the Krell
 
 <!-- author-notes -->
 - The Aether and Aether-tapper pages say that the goblins draw raw Aether from the air and fix it with water. The refineries still operate jointly with the tappers and make the same products.
+- The legion's order was added because the page had no current dispute.
+- What the officer wants: the Second Legion does need the traps, but the Quiet Office added a condition of its own. The contract includes a full set of the Hall's drawings. The Hall's senior master agreed to that alone and has told neither the other masters nor the council. He needs the advance, because the new workshops cannot open without it, and he has persuaded himself that the drawings are little use to anyone who does not know where Yuki has set its traps. The Quiet Office wants them so that Chimea can take Yuki if the city ever loses its use as a shield against the Krell.

@@ -16,7 +16,7 @@ review:
 
 **Era of ascension:** Seventh Dawn (~1800 SD). **Cohort: rising.** Ascended within living memory, forced into divinity by the silver-elf government rather than earned through faith.
 
-**Worshipped by:** Silver elves. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** Silver elves.
 
 ### Overview
 

@@ -15,7 +15,7 @@ review:
   action: keep
 bannerPosition: "50% 68.0%"
 ---
-Beastmen are Gaea's minor animal-children. She shaped them in the likeness of one animal or another, gave each a person's hands and a person's mind, and turned them loose across Alaria. There are dozens of kinds, and they share almost nothing except where they came from. A bull-headed minotaur of the war-camps and a frog-small bogy of the southern marsh would not take each other for kin, but kin they are. Both were made in the same brief season of Gaea's work, and both hold the same rank in her order, well beneath the sacred three who were her true sons. The beastmen are the lesser making, and there are very many of them.
+Beastmen are Gaea's minor animal-children. She shaped them in the likeness of one animal or another, gave each a person's hands and a person's mind, and turned them loose across Alaria. There are dozens of kinds, and they share almost nothing except where they came from. A bull-headed minotaur of the war-camps and a frog-small bogy of the southern marsh would not take each other for kin, but kin they are. Both were made in the same brief season of Gaea's work, and both hold the same rank in her order, well beneath the sacred three who were her true children. The beastmen are the lesser making, and there are very many of them.
 
 ### The making
 
@@ -27,7 +27,7 @@ Each kind of beastman is its own making, not a branch off some first beastman st
 
 Beastmen are flesh. Gaea drew them out of her own substance through Kethic, the same way she made humans, giants, and trolls, and those four lines can interbreed because their bodies recognize one another at the level of what they are made from. A human and a beastman can have children together. The druid-crafted elves, shaped from wood and stone and river-mud rather than flesh, cannot cross with any of them.
 
-The sacred three stand apart from all of this. Ulvma, Shara Bolasi, and Nagatayora were Gaea's sons, made with her full intent, and the Ulvsjael, Sharabha, and Naga who descend from them rose from a different cause entirely. A beastman is not of that line. When the histories speak of Gaea's animal-children in the small, scattered, ordinary sense, they mean the beastmen.
+The sacred three stand apart from all of this. Ulvma, Shara Bolasi, and Nagatayora were Gaea's daughter and two sons, made with her full intent, and the Ulvsjael, Sharabha, and Naga who descend from them rose from a different cause entirely. A beastman is not of that line. When the histories speak of Gaea's animal-children in the small, scattered, ordinary sense, they mean the beastmen.
 
 ### Surviving the Shattering
 
@@ -49,3 +49,4 @@ ANCHOR ENTITY (Stage S2). This file establishes the shared origin scaffold that 
 DEFERRED (do not resolve here): beastman×beastman (cross-kind) interbreeding is unaddressed canon — leave open. Per-kind story-patterns + "why this shape" are assigned in S4/S5, not here.
 EDGES: createdBy → person-gaea is the single authored direction (Gaea has no sourceOf→race-beastman, so no both-ends-directed conflict). No subraceOf edges wired in or out — the beastfolk bases (minotaur, satyr, koren, centaur, lizardfolk, kendor) and standalone animal-folk do NOT yet declare subraceOf race-beastman; wiring that tree is a later stage's job, not this one.
 sources path "races/Beastman.md" is nominal (matches template convention); no such source file exists — this is newly authored, not surfaced.
+- Ulvma is Gaea's daughter, as in locked canon. The page used to call the sacred three her sons.

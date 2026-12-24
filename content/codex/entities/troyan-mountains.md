@@ -18,7 +18,7 @@ The Troyan Mountains are the southern wall of the Dalizi Highlands, a range of b
 
 ### Geography
 
-The range runs roughly sixty miles, from the Chalaari River in the west to the approaches to the ancient Elder Mountains in the east, and is twenty to thirty miles wide. Most of its peaks stand between 8,000 and 10,000 feet, lower than those of the Jackal Mountains to the north, which form the central spine of the highlands. From the western peaks, travelers can see the Cerulean Crests farther west.
+The range runs roughly one hundred and fifty miles, from the Chalaari River in the west to the coastal lowlands in the east, and is thirty to forty miles wide. Most of its peaks stand between 8,000 and 10,000 feet, lower than those of the Jackal Mountains to the north, which form the central spine of the highlands. From the western peaks, travelers can see the Cerulean Crests farther west.
 
 Several parallel ridges run through the Troyans, with deep valleys between them and side canyons that often end in a wall of rock. It is easy to get lost. Travelers who enter without a guide rarely come out by the route they planned.
 
@@ -26,7 +26,7 @@ The southern slopes descend gradually toward the Dalizi lowlands and become easi
 
 ### Travel and settlement
 
-Dalizi settlement stops at the southern slopes. Shepherds graze flocks in the lower valleys in summer, and hunters follow game as high as they dare, but nobody lives in the mountains year-round except the ogres.
+Dalizi settlement stops at the southern slopes. Shepherds graze flocks in the lower valleys in summer, and hunters follow game as high as they dare, but as far as the Dalizi know, nobody lives in the mountains year-round except the ogres.
 
 The usual way through is the Chalaari River valley at the western end, which leads into the central highlands. Even that route is quiet. Perhaps a dozen parties use it in a month of good weather.
 
@@ -61,6 +61,14 @@ The GM can choose why the shrines are empty. The Vetharak may have stripped them
 The chambers still work. Anyone who sleeps in one may share the dreams of the titan, a being older than humanity, and glimpse fragments of its memories. The dreams can overwhelm a sleeper, drive them mad, or leave them craving another night in the chamber. Some dreamers never wake up.
 
 <!-- author-notes -->
-- Cut the claim that this range "covers more area" than the Jackal Mountains. The figures on the two pages contradict it: about 60 by 20-30 miles here, about 100 by 30 miles on `jackal-mountains`.
-- The painted map puts the Cerulean Crests west of the Troyans and the Ogre Hills on their southwestern slopes. The description of the hills as eastern in ogre-hills.md conflicts with the map. The ogres live there year-round, so the seasonal limit on settlement applies to the Dalizi.
-- Still open: what keeps the ogres out of the higher Troyans. No page names it.
+- Cut the claim that this range "covers more area" than the Jackal Mountains. The two ranges are about the same size: 150 by 30-40 miles here, 150 by 40 miles on `jackal-mountains`.
+- The painted map puts the Cerulean Crests west of the Troyans and the Ogre Hills on their southwestern slopes. The ogres live there year-round, so the seasonal limit on settlement applies to the Dalizi.
+- Size, from the map: about 150 miles by 30 to 40, replacing 60 by 20 to 30. The eastern end is at the coastal lowlands.
+
+Possible answers: what keeps the ogres out of the higher peaks?
+
+Giants. A few families descended from the survivors of Troyan's war came back and live around the peak where he died. They kill ogres on sight and hide from the Dalizi, because they remember what an army did to them. The fresher bones that surface in the range are their dead.
+
+The temples. Hunting parties used to shelter in the empty temples overnight. An ogre who sleeps in one dreams the titan's dreams, and most who did either never woke or came down mad. The clans have lost enough hunting parties this way to forbid the high ground, though none of them connects the deaths with the buildings.
+
+An old servitude. The giants once kept ogres as laborers and killed the ones who ran. The clans still teach their young that the high Troyans belong to the giants, and nobody has gone up to learn that the giants are gone. An ogre chief who found out could claim the peaks and use the news to unite the clans.

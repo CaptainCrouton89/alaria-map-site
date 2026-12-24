@@ -6,7 +6,7 @@ blurb: "The folded-time structure beneath the Evertorch cathedral, where the Izz
 weight: minor
 tags: ["artifact", "cosmology"]
 relations:
-  - { rel: spatial, kind: within, target: "2574" }
+  - { rel: spatial, kind: within, target: "2555" }
   - { rel: cosmology, kind: attunedTo, target: "magic-time" }
 review:
   aiWritten: false
@@ -21,6 +21,8 @@ The flame above is the part of the Labyrinth that reaches daylight. The Evertorc
 The Izzus thread surfaces elsewhere, and stranger. In Besnoumeru, the second city of Nektuna, the Oracle Merchants turn a reliable profit closing deals a breath ahead of every rival on the floor; in Kerwin, a halfling king has outlived every emperor who ever taxed him; and beneath the ruined Tolarian capital of Elderran, where a mage-kings' machine tore the seam open outright, time has run wrong across a whole region for centuries. Whether these are the same thread of Izzus or separate fissures of it is not settled, and the Labyrinth is the only place anyone has tried to walk it on purpose.
 
 <!-- author-notes -->
+- The Labyrinth lies under the cathedral beyond Kisne, so its `within` relation points to Nektuna. It used to point to Tarkhetan.
+
 Open threads deliberately deferred (do not author as settled):
 - Who or what made the Labyrinth, and whether the Neferati founders knew of it when they sited the cathedral over it. Left unstated.
 - Whether King Ulyas of Kerwin has walked it, and whether his longevity is the same Izzus mechanism or a separate one (his file already withholds the source of his longevity). Cross-referenced, not resolved.

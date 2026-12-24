@@ -16,7 +16,6 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-human-tikhaya" }
   - { rel: culture, kind: inhabitedBy, target: "race-wytrolape" }
   - { rel: culture, kind: inhabitedBy, target: "race-orc-enti" }
-  - { rel: culture, kind: inhabitedBy, target: "race-alekroin" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-spindral" }
 review:
   aiWritten: true
@@ -34,13 +33,13 @@ The Frostmarch Peninsula is a long landmass that juts eastward from the Celedrim
 - **West**: Connects to the Celedrim Plains; the two regions are layered, with the plains slanting down and the peninsula extending beneath and eastward
 - **East**: Reaches across toward the Northern Isles, forming the "underneath" section of the archipelago
 - **North**: The Ocean of Azeros and the scattered islands of the Northern Isles
-- **South**: Faces the open waters of the Azeros
+- **South**: Faces the Denrik Sea on the Kyorda coast and the open Ocean of Azeros farther east
 
 The peninsula and Celedrim Plains create a stepped geography—the plains occupying the upper layer, with Frostmarch extending as a lower shelf beneath them, reaching eastward into the island chains.
 
 #### Nearby Features
 
-- **Plutochranes Forest**: Lies to the west of the peninsula, north of the Kharvorn sub-range Myorna
+- **Plutachranes Forest**: Lies to the west of the peninsula, north of the Kharvorn sub-range Myorna
 - **Northern Isles**: The peninsula transitions into this archipelago as the land fragments into islands
 
 #### Notable Subregions
@@ -51,7 +50,7 @@ The Frostmarch Peninsula contains a remarkable diversity of terrain given its no
 
 The western half of the peninsula is dominated by massive forests that provide some shelter from the arctic winds:
 
-- **Plutachranes**: The largest forest on the peninsula, covering much of the northwest. Ancient conifers and hardy deciduous trees, crossed by the Mirethion River. Home to scattered Tikhaya settlements and Wytrolape communities.
+- **Plutachranes**: The largest forest on the approach to the peninsula, at the southeastern edge of the Celedrim Plains. Ancient conifers and hardy deciduous trees, crossed by the Mirethion River. Home to scattered Tikhaya settlements and Wytrolape communities.
 - **Buleeri T'han**: A dense forest south of Plutachranes, known for its unusual blue-tinged bark on the dominant tree species.
 - **Gysheyani**: Eastern forest region, transitioning toward the more open terrain of central Frostmarch.
 
@@ -62,7 +61,7 @@ The western half of the peninsula is dominated by massive forests that provide s
 
 ##### Eastern Regions
 
-- **Danak**: The northwestern reaches, home to scattered Danaki minotaur villages. A region of rolling highlands and sparse forest, perpetually at war with Atyeska to the east.
+- **Danak**: The northeastern highlands west of Atyeska, home to scattered Danaki minotaur villages. A region of rolling highlands and sparse forest, perpetually at war with Atyeska to the east.
 - **Atyeska**: The northeastern tip, dominated by Enti orc tribes. Dozens of villages along Wolfhawk Bay and the Geshwin Passage.
 - **Sunglint**: Northern coastal forest overlooking Startip Bay and the approaches to the Northern Isles.
 
@@ -93,13 +92,12 @@ The Frostmarch is not a unified political entity but rather a collection of inde
 
 - **Kyorda**: The most organized state, home to Tikhaya humans and Wytrolape giant apes, centered on the capital Xandur.
 - **Atyeska**: Enti orc tribal confederation along the eastern coast.
-- **Danak**: Danaki minotaur territories in the northwest, perpetually at war with Atyeska.
-- **Shykasas**: The anomalous Alekroin kingdom in the south, a jungle somehow thriving in arctic conditions.
+- **Danak**: Danaki minotaur territories in the northeast, perpetually at war with Atyeska.
 - **Spindral Warrens**: The underground realm of the quill elves beneath the Twilight Forest, not a surface nation but a power nonetheless.
 
 ### What Makes It Interesting
 
-The Frostmarch is a land of contrasts and ancient conflicts. The Enti-Danaki war has raged for generations with no end in sight. The Twilight Forest's supernatural darkness hides both the secretive Spindral and the terrifying dragon Ural. The Wytrolape's moon-curse creates periodic chaos during Hollownight. And in the south, the Alekroin maintain a jungle kingdom that defies all natural law.
+The Frostmarch is a land of contrasts and ancient conflicts. The Enti-Danaki war has raged for generations with no end in sight. The Twilight Forest's supernatural darkness hides both the secretive Spindral and the terrifying dragon Ural. The Wytrolape's moon-curse creates periodic chaos during Hollownight.
 
 ### What Will Go Wrong
 
@@ -107,7 +105,6 @@ The Frostmarch is a land of contrasts and ancient conflicts. The Enti-Danaki war
 - Ural of the Third Moon stirs from its long quiescence
 - The Wytrolape suffer a particularly bad Hollownight, with casualties among their Tikhaya neighbors
 - Something emerges from the Darkstone Caves beneath the Denrik Sea
-- The Shykasas jungle anomaly begins expanding—or collapsing
 
 ### Ural of the Third Moon
 
@@ -127,10 +124,14 @@ Little is confirmed about Ural's true form. The darkness of the Twilight Forest 
 - Eyes that glow with a cold, moonlike luminescence
 - An ability to move through the darkness as if it were water
 
-The epithet "of the Third Moon" remains unexplained. Some scholars theorize it refers to an ancient calendar, a cosmic alignment, or perhaps something the dragon consumed or destroyed long ago.
+Ural was born during the last Killing Moon, when looking at the night sky could kill. That is how he came to be called Ural of the Third Moon.
 
 #### Current Status
 
 Ural's exact lair and current activities are unknown. The dragon has not been seen in force for decades, though the Spindral report periodic signs of its presence—strange darkness even by Twilight Forest standards, the distant sound of massive wings, prey animals found drained of something more than blood.
 
 Whether Ural sleeps, schemes, or simply waits is a question that keeps the Spindral ever-watchful.
+
+<!-- author-notes -->
+- The forest is spelled Plutachranes, as on the map. The page used to have Plutochranes.
+- Shykasas, the Alekroin kingdom, is in the Shacklands (shykasas), and the map paints nothing of that name here. The page used to put it on the peninsula, as a jungle in the arctic south.

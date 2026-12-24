@@ -15,9 +15,9 @@ A city-state of approximately twelve thousand occupying a defensible shelf betwe
 
 #### Location
 
-Sweivyon sits at roughly 6,500 feet elevation, accessible only through a handful of mountain passes that ice over completely during winter months. The Sunbeam River originates in glaciers above the city and flows south toward the Shrapnel Strait, carrying mineral runoff that the city captures through an elaborate catchment system.
+Sweivyon sits at roughly 6,500 feet elevation, accessible only through a handful of mountain passes that ice over completely during winter months. The Sunbeam River rises about eighty miles southeast of the city and flows west-southwest to the Shrapnel Strait, carrying mineral runoff that the city captures through an elaborate catchment system.
 
-The city's de facto port is Glintwater, a smaller settlement at the Sunbeam's mouth where the river becomes navigable. A portage road connects the two.
+The city's de facto port is Glintwater, a smaller settlement at the Sunbeam's mouth. Boats can go about fifteen miles upriver. A portage road connects that stretch to Sweivyon.
 
 #### Character
 

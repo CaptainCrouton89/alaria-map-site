@@ -40,7 +40,7 @@ The Frogsong River flows through Kidwood, farther east in the Elder Wilds. Its f
 
 ### States and territories
 
-Chaal Nazzerox, the massive state in the north, is also counted as part of Terrenia. Grustos and Qintas are eastern states near the Crystal Mountains. Kadroka holds territory in the south, where a paralyzed dragon named Melekas rules it. In southeastern Central Aboyinzu, Chechol extends west and south of the Deadloop and lies northwest of Dalizi. The forest of Korgül in the west is home to satyr.
+Chaal Nazzerox, the massive state in the north, is also counted as part of Terrenia. Grustos and Qintas lie to the north near the northeastern end of the Crystal Mountains. Kadroka holds territory in the south, where a paralyzed dragon named Melekas rules it. In southeastern Central Aboyinzu, Chechol extends west and south of the Deadloop and lies northwest of Dalizi. The forest of Korgül in the west is home to satyr.
 
 ### Cowardly Mountains
 
@@ -128,8 +128,15 @@ In the ancient Mikisapi Forest on the island at the center of the Deadloop, shif
 <!-- author-notes -->
 - "Political Climate," "What Makes It Interesting," and "What Will Go Wrong" were empty TODO sections and were removed. They still need to be written.
 - Spellings matched to the map and the states' own pages: Chaal Nazzerox (was Nazaerox) and Qintas (was Quintas). Elder Wilds (was Elderwilds) matches the rest of the codex.
-- The Listeners have no recorded explanation. Decide what they are before a party meets them.
 
 - The painted map and the Mumbling Forest page place that forest on the southwestern coast of Tythikerys. The Frogsong River label and pin are in Kidwood. Chechol extends both west and south of Deadloop.
 - Xynoth is the lich king of Chaal Nazzerox, as on that page. Melekas can still move one foreleg, as described here and in Ponoigari. The encounter describes how quickly the petrification spread without specifying how long the dragon had been in contact with the stone (see Agony Stones).
 - The full descriptions of the island, the city and the palace are in Mikisapi Forest, Tenches and Ponoigari respectively.
+
+Possible answers: What are the Listeners?
+
+The people of Luendrokrül. Some of them packed their belongings and left while they still could, and the forest had already changed them. They have lived in the mountains ever since, listening for it to come after them. The Old Terrenians put out food for them because the Listeners move to higher ground before anything comes out of the trees, and that is the only warning the valleys get.
+
+A small fae court, formed from Faesong that has pooled at the offering stones. The offerings keep the pool clean, and the Listeners are harmless as long as it stays that way. A pool can sour, as the one in the Mumbling Forest did. If this one did, it would start at a stone that had been robbed or fouled.
+
+Xynoth's watchers. They are undead, made from people and animals together, and they report to Chaal Nazzerox. The first refugees bargained for their lives. They could stay if they never left the valleys, and the offerings at the stones are their own dead, because he needs bodies. The Old Terrenians will not discuss it with outsiders, and most of the young ones have not been told.

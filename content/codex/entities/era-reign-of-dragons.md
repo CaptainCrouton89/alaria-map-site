@@ -28,4 +28,4 @@ The elves were skilled at everything they did, and quickly covered Alaria. They 
 
 One dragon, Eyachria, was Nagatayora's favorite — the most noble, honorable, and trustworthy of the dragons, holding the respect of all of Alaria. Yet as she grew in eminence, she grew secretly jealous of Gaea's position as caretaker of the world. Over thousands of years she grew and grew, her wingspan nearly stretching the planes. Cities grew upon her back.
 
-When she finally challenged Gaea as caretaker of Alaria, Nagatayora saw what she had done. Just as he had given life to all other dragons, he could take it away, and with crushing despair he ended Eyachria's life. She crashed to the ground, deceased. Her spine is still visible today as the collossal mountain range in the south of Aboyuinzu.
+When she finally challenged Gaea as caretaker of Alaria, Nagatayora saw what she had done. Just as he had given life to all other dragons, he could take it away, and with crushing despair he ended Eyachria's life. She crashed to the ground, deceased. Her spine is still visible today as the collossal mountain range in the south of Aboyinzu.

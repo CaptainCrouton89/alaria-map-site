@@ -22,8 +22,8 @@ traits:
     text: "While the Charnjamb is wedged in a crack, seam, or other space that limits attackers to its front, its AC becomes 18 and it has advantage on saving throws against being moved, knocked prone, or pried from its position."
   - name: "Iron Gut"
     text: "The Charnjamb can eat charred, rotten, tainted, or poisoned flesh with no ill effect, and pinpoints a fresh carcass by scent within 1 mile. It is the cleaner of carrion that would sicken the things it drives off."
-  - name: "Wrong-Way Footing"
-    text: "Inverted gravity does not trouble it. The Charnjamb clings and fights as well on the underside of the slab as on level ground, and is never considered to be climbing for the purpose of its movement."
+  - name: "Sure Footing"
+    text: "The Charnjamb clings and fights as well on walls and overhangs as on level ground, and is never considered to be climbing for the purpose of its movement."
 actions:
   - name: "Multiattack"
     text: "The Charnjamb makes two Mandible attacks."

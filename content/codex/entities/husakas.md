@@ -2,7 +2,7 @@
 id: "2701"
 name: "Husakas"
 entityType: wilderness
-blurb: "Scorpion riders live in this part of the southwestern Dunes of Kunagi. A drink from a stream erases every personal memory."
+blurb: "Scorpion riders live in this part of the southeastern Dunes of Kunagi. A drink from a stream erases every personal memory."
 coordinates: [180, 278]
 zoomLevel: 4
 tags: ["desert", "geography", "culture"]
@@ -14,9 +14,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Husakas: scorpion-rider culture, cursed memory-stealing streams, Twice-Born. Geographically grounded in SW Dunes of Kunagi (coord 180,278). Specific and coherent."
+  notes: "Husakas: scorpion-rider culture, cursed memory-stealing streams, Twice-Born. Geographically grounded in SE Dunes of Kunagi (coord 180,278). Specific and coherent."
 ---
-Husakas is the southwestern part of the Dunes of Kunagi, where the sand runs up against the fossil hills of Gyerekas and thins out toward the Spotted Forest. One drink from a stream here erases every memory of a traveler's past. The people who live here are also called the Husakas. They are clans of scorpion riders, and they have held this territory for longer than any of them can remember.
+Husakas is the southeastern part of the Dunes of Kunagi, where the sand runs up against the fossil hills of Gyerekas and thins out toward the Spotted Forest. One drink from a stream here erases every memory of a traveler's past. The people who live here are also called the Husakas. They are clans of scorpion riders, and they have held this territory for longer than any of them can remember.
 
 ### The cursed streams
 
@@ -30,13 +30,19 @@ The scorpion riders say the curse came from the Prince who lives in the House of
 
 ### The scorpion riders
 
-Husakas culture is built around two things: the giant scorpions the riders bond with, and the memories they protect even more carefully than their water.
+Husakas culture is built around three things: the giant scorpions the riders bond with, the red dust they cannot live without, and the memories they protect even more carefully than their water.
 
 #### The scorpion bond
 
 The giant scorpions of Husakas grow to the size of horses, and their chitin ranges from rust-red to deep black. A rider bonds with one in a ritual of mutual venom exchange that changes both of them permanently. From then on the rider can sense the scorpion's mood, location and needs. The scorpion becomes more than an animal, though the riders find it hard to say exactly what it gains.
 
 The riders depend on their scorpions for much more than transport. Carefully extracted venom paralyzes prey, so a rider can drink the animal's blood in place of water. A scorpion's body gives shade and puts out surprisingly little heat. Scorpions can also find water underground, but they cannot tell cursed water from clean. In an emergency, a rider can drink the hemolymph, the scorpion's blood, from a dying mount. Doing so breaks the bond, which is painful, and the riders consider it a terrible sacrifice.
+
+#### The red dust
+
+Every Husakas takes a small amount of red dust each day from childhood on. It is a crimson powder gathered from rare desert blooms, which grow only where the sand holds the ground-down blood and bone of titans. The dust wakes a talent for handmagic. It is also an addiction the Husakas are born with. One founding generation, trapped by a failed migration, lived on nothing else through a long dry season, and every child since has been born needing it. Anyone who goes without it for too long suffers a withdrawal that can end in madness.
+
+The blooms are seasonal and open in different parts of the desert, so the clans migrate to follow them. A clan that misses a harvest has to buy or beg dust from another before its own supply runs out.
 
 #### Guarding memory
 
@@ -56,13 +62,13 @@ Some people drink on purpose, because they carry grief, guilt or memories they c
 
 ### Geography
 
-Husakas stretches across approximately 200 miles of the southwestern Kunagi. The deeper Dunes lie to the north, including the approaches to Benshu's Promise. To the east is the Spotted Forest, where the desert begins to give way toward the Innerrim jungles. The fossil hills of Gyerekas mark the southern edge, with the Ishnit Jungles beyond them. To the west are the main Kunagi Hills, with the ruin of Sandskull at their southern end.
+Husakas takes up the southeastern Kunagi. It runs about 300 miles from the Kunagi Hills to the Spotted Forest, and about 150 miles from north to south. The deeper Dunes lie to the north, including the approaches to Benshu's Promise. To the northeast is the Spotted Forest, where the desert gives way to savanna. The fossil hills of Gyerekas mark the southern edge, with the Ishnit Jungles beyond them. To the west are the main Kunagi Hills, with the ruin of Sandskull at their southern end.
 
 Most of the country is sand. The dunes range from gentle swells to towering crescents, broken by rocky outcrops and by old channels that carry water only in season. Cursed water is found throughout. There are a few clean sources, usually deep wells that draw on water from beyond the region's borders, but there is no reliable way to tell clean water from cursed.
 
 #### The Gathering Stones
 
-The Gathering Stones are a circle of wind-carved pillars in central Husakas, where the clans meet during the cool season. The circle is neutral ground. No clan may pursue a feud there, and blood may be spilled only in a formal duel. The Memory Keepers maintain an archive at the site, carving their most critical knowledge onto stone tablets in case the people who carry it are lost.
+The Gathering Stones are a circle of wind-carved pillars in central Husakas, where the clans meet during the cool season. The circle is neutral ground. No clan may pursue a feud there, and blood may be spilled only in a formal duel. The Memory Keepers maintain an archive at the site, carving their most critical knowledge onto stone tablets in case the people who carry it are lost. The tablets do not list the dead. Each camp's corpse-reader keeps that count.
 
 #### The Weeping Wells
 
@@ -92,3 +98,5 @@ The next pilgrimage is due in 47 years. Some clans have already begun choosing t
 
 <!-- author-notes -->
 - The Weeping Wells supply clean water. The curse erases all personal memories at once, while language, skills and general knowledge survive, as the original account specifies. The Memory Pool at the House takes only the memory a pilgrim offers (`house-of-the-scorpion.md`).
+- Husakas was described as about 200 miles of the southwestern Dunes. On the painted map it is in the southeast, about 300 miles by 150, measured by its landmarks because no border is painted.
+- The red dust comes from `race-human-husakas.md`. The corpse-reader's count comes from `daemon-skuznek.md`.

@@ -7,8 +7,6 @@ coordinates: [199.56, 380.13]
 zoomLevel: 5
 tags: ["poi", "fortress", "ruins"]
 sources: ["all_sections_formatted/Upoceax.md#L2960"]
-relations:
-  - { rel: spatial, kind: within, target: "3317" }
 ---
 Castle Alexandr stands on a promontory overlooking the channel between Bonnetaz and the Strymün Isles. It is a fortress of dark stone, in a region where its Kuzagt neighbors build with salt-brick and bone. The castle is older than the Kuzagt settlement here by centuries, and possibly by millennia.
 
@@ -42,3 +40,12 @@ Something lives in the depths. It may be asleep, or it may be waiting. The Kuzag
 
 <!-- author-notes -->
 - The map shows the castle overlooking the channel to the Strymün Isles, with other shipping routes reaching Bonnetaz from the south. A blockade from the castle could stop trade through the channel.
+- The castle stood within Ethadia in the page relations. Ethadia is only the Strymün Isles, and the painted map puts the castle on the mainland promontory, so the relation is removed.
+
+Possible answers: who built the castle, what lies under it, what drove out the garrison, and why nothing in it decays?
+
+Humans of the Golden Age built it between 200,000 and 75,000 years ago, when the Vyanoweir were recovering Deoric. They set charged Deoric script on titan bone inside the walls, ordering everything in the castle to stay as it is. The order also works on people. In the garrison, wounds stayed open without healing, and soldiers who had lived there longest collapsed when they tried to walk out of the gate. The few people who never leave are the ones who tried to break the script out of the walls. The stone closed over them, and they are still alive inside it. The cellars were dug to reach the seawater chamber, where the largest piece of titan bone is set. A huge sea animal was in the chamber when the order was spoken. It cannot die or leave, and the sleepers dream what it dreams.
+
+A titan lies asleep under the seabed, and the castle was built as the lid over it by human servants whose people are gone. A Deoric order in the foundations keeps the titan from waking by keeping everything near it from changing, which is why food and stone last. The dreams are the titan's own. Some of the garrison began walking down to the seawater chamber in their sleep, and the rest left after the ones who reached it did not come back. The Kuzagt seals keep sleepers out of the cellars. They would do nothing to stop the titan.
+
+A human kingdom raised the castle and ruled this coast before the Kuzagt came. The council knows, because its expedition found the royal tombs in the cellars, and it hides them because the Kuzagt claim that humans are the invaders here. The last king had himself and his court drowned in the deepest chamber as the price of a Deoric working that would keep his house unchanged until his heirs returned. The drowned court is what waits under the castle. It came up the cellar stairs to question the garrison about the heirs, and it still questions everyone who sleeps there.

@@ -28,7 +28,7 @@ Its spores do not drift for show. They coat the face and tongue. A host can feel
 
 A pale-congregation is built from dead bodies raised as walking masks from corpse-spawned flesh. A spore-fester takes live minds and bends them into a narrow route. That keeps control clean, visible, and quickly gone.
 
-Wendmold throws prey direction into all-at-once disorientation through oozed air. Spore-Fester gives prey one narrow instruction, like an invisible leash. You still know the direction you are moving, even if you cannot trust the reason.
+A Wendmold's spores bend a person's path a few degrees at a step, so slowly that the victim never notices the drift. Spore-Fester gives prey one narrow instruction, like an invisible leash. You still know the direction you are moving, even if you cannot trust the reason.
 
 ### Who pays for this wrongness
 
@@ -49,7 +49,7 @@ GM answers: the control effect is precise and local. It works as a living puppet
 
 CANON PROOF: 916 is the unique dark seam where blind and pressure-sensitive predation is already a core feature, and a fungal controller has a clear niche under the same signature conditions. The edge is to 916, not to any daemon or cursed plane.
 
-DEDUP / WHAT IT IS NOT: pale-congregation (`creature-pale-congregation`) is excluded because it is a dead-body command ecology. Its feeding is corpse reuse. Spore-Fester is a live-host command ecology and feeds by decision capture. Wendmold (`creature-wendmold`) is excluded because its effect is disorientation through widespread fungal clouding. Spore-Fester gives command hooks to specific targets by directed spore injection and does not operate as directional-spill.
+DEDUP / WHAT IT IS NOT: pale-congregation (`creature-pale-congregation`) is excluded because it is a dead-body command ecology. Its feeding is corpse reuse. Spore-Fester is a live-host command ecology and feeds by decision capture. Wendmold (`creature-wendmold`) is excluded because its effect is a slow, unnoticed drift off course in anyone who breathes its spores. Spore-Fester gives command hooks to specific targets by directed spore injection and does not operate as directional-spill.
 
 FEEDING / FOOD-WEB: Spore-Fester is prey to no major cave predator because it has no heavy body, but it is a key pressure node for existing fauna. Its puppet chains target cave packs, then those packs get hunted by blind-fang (`creature-blind-fang`) and silt-mire (`creature-silt-mire`) more often than by random predators.
 
@@ -58,3 +58,4 @@ EDGE: one outward edge only, culture/originatedIn -> 916. Reverse relation not a
 NAME / ID / FILES: id creature-spore-fester and stat id spore-fester-dnd5e-standard are new. Head `-fester` is used once for this batch.
 
 BEAT: none; no futile-clearing, no corpse-seed, no rescue-clock, no corpse-to-next-thing closure.
+- The Wendmold's effect is a slow drift (creature-wendmold), where this page used to call it sudden disorientation.

@@ -9,7 +9,7 @@ zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L6279"]
 relations:
   - { rel: spatial, kind: within, target: "3206" }
-  - { rel: culture, kind: inhabitedBy, target: "race-sylthik" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human-sylthik" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwarf-drasnian" }
 review:
   aiWritten: true
@@ -32,3 +32,6 @@ Some in Vassum see opportunity. If they could establish their own connection to 
 Others argue for intervention. Retake Syvlius, crush the rebellion, restore order. But Vassum's military was never strong, and the prospect of fighting through Dead Moon warriors and desperate Drasnians terrifies a population that hasn't seen real warfare in generations.
 
 For now, Vassum waits, negotiates, and tries to maintain what trade it can through increasingly dangerous waters.
+
+<!-- author-notes -->
+- The Sylthik of Kyagos are the human ruling caste (race-human-sylthik), not the serpent-folk (race-sylthik).

@@ -9,7 +9,7 @@ tags: ["citystate", "nation", "neutral"]
 sources: ["all_sections_formatted/Aboyinzu.md#L2840"]
 relations:
   - { rel: spatial, kind: within, target: "1475" }
-  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human states; named human governance (Regent-Queen Mwenekazi, capital cities, confederation councils, old families described)" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human" }
 ---
 Tenches is a city-state at the center of Mikisapi Forest, on the island in the middle of the Deadloop. It is built around an ancient grove, in a clearing that the forest has never reclaimed. Tenches controls the only safe sea route between Central Aboyinzu and the South Sea. That position has made it wealthy and influential, and it protects both by staying neutral.
 
@@ -31,7 +31,7 @@ Appointed officials handle day-to-day administration and serve at the council's 
 
 ### Economy
 
-Every ship passing through the Deadloop pays a transit tariff at one of the island's harbors. The rates are high enough to profit the city and low enough that no alternative route is worth the danger. Captains grumble, but they pay.
+Ships passing through the Deadloop pay a transit tariff, collected with the pilot's fee at the island's three maintained harbors. A local master who knows the channels and never puts in pays nothing, but most crews need a pilot or supplies before Donclik Sound. The rates are high enough to profit the city and low enough that no alternative route is worth the danger. Captains grumble, but they pay.
 
 Mikisapi wood is valuable, and Tenches controls all cutting rights. The Grove Council's strict quotas keep the timber scarce and the price high. Anyone who tries to harvest it without permission is exiled, loses their goods, and is blacklisted from all trade with Tenches.
 
@@ -63,3 +63,15 @@ Expeditions leave the city for the depths of Mikisapi, looking for ruins, spirit
 
 <!-- author-notes -->
 Deadloop describes the safe anchorage and the passage north to Donclik Sound. Donclik Sound describes the precautions crews take to reach the South Sea. The claims of the council and the differing views about them come from The Heartwood Grove.
+
+Changed: the note on the relation to race-human described the ruler of Chilala and was removed.
+
+Possible answers: Do the Heartwood trees speak to the council?
+
+They do, but only in moods. An elder who has been through the isolation can feel when the trees are content, afraid or angry, sometimes weeks before the cause is known. The elders then work out what the feeling means and announce it as the will of the Heartwood. They often disagree about it in private, and a party that heard them argue would learn how much of the council's certainty is guesswork.
+
+They do not. The council knows so much because it hosts every secret meeting in the region and listens to all of them. New councillors learn this during their isolation, and a candidate who would not keep it quiet does not become clear. If it came out, every power that has negotiated in Tenches would know it had been overheard, and nobody would meet there again.
+
+They repeat what they hear. Anything said near a Mikisapi tree reaches the Heartwood through the roots, and an elder who sleeps in the grove hears it in dreams. The trees have no will of their own. The elders believe they are being advised, and someone who understood how it works could feed them lies by talking in the right part of the forest.
+
+Changed: the tariff is collected with the pilot's fee in harbor. The page had every passing ship pay, on a sea with room to pass far offshore.

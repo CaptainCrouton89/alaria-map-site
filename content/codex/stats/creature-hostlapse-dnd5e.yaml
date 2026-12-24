@@ -32,7 +32,7 @@ traits:
   - name: "Aggregate Mind"
     text: "The hostlapse is not one mind but a congealed multitude. Any spell or effect that targets, senses, reads, or controls a single mind — such as *detect thoughts*, *hold monster*, or *dominate* — reaches only one of the countless longings within it and has no effect on the whole. The hostlapse can't be surprised."
   - name: "Made of Failure"
-    text: "The hostlapse has no true name, no spirit-strand, and no reserve of worship. It is not undead, not a daemon, and not a spirit; magic that turns, rebukes, lays to rest, raises, or unsays finds nothing to act on, and it cannot be bargained with, for it has no self — only a pull. When it drops to 0 hit points, its coherence scatters into loose prayer-current and disperses. Where the failures that formed it continue, it sets again over 1d4 months, no smaller for having been broken."
+    text: "The hostlapse has no true name, no spirit-strand, and no reserve of worship. It is not undead, not a daemon, and not a spirit; magic that turns, rebukes, lays to rest, raises, or unsays finds nothing to act on, and it cannot be bargained with, for it has no self — only a pull. When it drops to 0 hit points, its coherence scatters into loose prayer-current and disperses. Where the failures that formed it continue, it sets again within a season or two, no smaller for having been broken."
   - name: "Innate Spellcasting"
     text: |
       The hostlapse's innate spellcasting ability is Wisdom (spell save DC 16, +8 to hit with spell attacks). It can innately cast the following spells, requiring no components, each surfacing as the pull felt from inside:

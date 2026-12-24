@@ -21,13 +21,13 @@ The Bynü Islands are a sprawling archipelago in the western Shattered Sea where
 
 ### Position and borders
 
-The islands lie at the western edge of the Shattered Sea. To the northwest, open water leads toward the Siren Islands and the Cliffs of Syquindonos. The central Shattered Sea is to the east, where the lights of Knova show in the distance. The sea deepens to the south, with the Drifting Isles to the southeast. To the west is the Stratlan Sea, the edge of the known world.
+The islands lie at the western edge of the Shattered Sea. To the northwest, open water leads toward the Siren Islands and the Cliffs of Syquindonos. To the east lie the Pelican Isles, with Knova farther on across the Shattered Sea. The sea deepens to the south, with the Drifting Isles to the southeast. To the west is the Stratlan Sea, the edge of the known world.
 
 No chart marks where Bynü waters begin. The Xicrein know the line exactly. A foreign crew finds out it is close when the daylight starts to dim.
 
 ### The twilight zone
 
-A ship sailing in passes from daylight to dusk over roughly an hour. The sun fades and the shadows lengthen, and by the time the ship is among the outer islands the light has settled into a dusk that stays the same at every hour. Deep in Bynü territory the sun is a dim glow that never climbs above the horizon. The stars are visible but faint, so a navigator cannot rely on them.
+A ship sailing in passes from daylight to dusk over roughly an hour. The sun fades and the shadows lengthen, and by the time the ship is among the outer islands the light has settled into a dusk that stays the same at every hour. Deep among the islands, no one can see the sun itself. A dim glow hangs along the horizon at every hour. The stars are visible but faint, so a navigator cannot rely on them.
 
 The twilight appears to be magical, and no outsider knows its source. Sailors who work the Shattered Sea offer four explanations: an ancient elven enchantment, a leak from a plane where it is always dusk, something beneath the islands that absorbs light, or a curse whose origin has been forgotten.
 
@@ -99,5 +99,21 @@ Most do not return, and the few who do rarely try again.
 
 <!-- author-notes -->
 - Qorgath was called a dragon here. Changed to a sea monster to match `creature-qorgath`, `dragon-s-teeth` and `western-isles`.
-- The source of the twilight has no settled answer anywhere in the codex. The four explanations in the body are sailors' guesses, and the real cause still needs to be decided.
 - Directions follow the painted map. The Siren Islands and the Cliffs of Syquindonos are northwest of Bynü, the Dragon's Teeth north, and the Drifting Isles southeast.
+- All the tribes are Xicrein, as `daemon-xikraen` now says.
+
+Possible answers: what causes the twilight?
+
+The Dark leyline causes it. The painted map runs a black line through the middle of the archipelago, the same line color that crosses Shadowkeep, where a dark-shaper tore the seam and left a shadow the noon sun does not lift. Something tore the seam here too, and dark from Vulus has been seeping into the air and the sea since. That dims the day. The light at night comes from the black palms, whose leaves store what daylight reaches them and shine faintly on their upper side after sunset. The cliffs and the canopy hide them from the water, so a crew sees only the glow along the horizon. A strong enough dark-shaper might close the tear, and the Xicrein would kill to prevent it.
+
+The Xicrein made it. The first Nightsingers sang the dusk into place to hide the tribes from an enemy, and their descendants renew it every night. Ships that hear the singing have come too close to the work. If the Nightsinger tribe were lost to a feud, the islands would have daylight within a month.
+
+Something under the Deeproot Forests drinks light. By day it takes most of the sun. At night it gives a little back through a shaft that opens above the treetops, enough to keep the islands in dusk. It lies in a flooded cave below the central island and grows a little each century, and the edge of the twilight moves outward as it does. The Stonetongue keep the measurements and have told the other tribes that the Drachma trading camp will be inside the dusk within a generation.
+
+Possible answers: do the Xicrein have an arrangement with Qorgath?
+
+They have none. The two leave each other alone because the Xicrein know exactly how far north they can sail, and a hunting party that crosses the line is not avenged.
+
+The Xicrein feed her. Captured ships are towed to the edge of the Dragon's Teeth and left for the Erzqin. In return the Erzqin do not follow prey south. A season with too few intruders worries the northern tribe, the Cliffdwellers.
+
+They depend on her. The single oyster bed that supplies the Xicrein blades lies at the edge of her water, and her presence keeps thieves off it. The priests who watch the bed leave part of every catch for the Erzqin, and they would defend Qorgath from a monster hunter.

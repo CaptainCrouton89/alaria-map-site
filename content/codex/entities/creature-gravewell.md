@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The gravewell is the ambush predator of the Slumber Deep, the thing in the lightless trench that you never see until it has already closed. It belongs to the pressure. Where the Force leyline runs strong through the deep water off Phirexes, the gravewell hangs in the black with its own weight set to nothing, motionless against any current, and waits for warmth to come down the slope. Then it falls on it. Not swims. Falls, in whatever direction it chooses, because direction is only a matter of where it lets its weight pull.
+The gravewell is the ambush predator of the Slumber Deep, the thing in the lightless trench that you never see until it has already closed. It belongs to the pressure. Where the Force leyline runs strong through the deep water of the Slumbering Abyss, the gravewell hangs in the black with its own weight set to nothing, motionless against any current, and waits for warmth to come down the slope. Then it falls on it. Not swims. Falls, in whatever direction it chooses, because direction is only a matter of where it lets its weight pull.
 
 ### Born of the pressure
 
@@ -53,11 +53,12 @@ THE RESIDUE (the prompt's required move — "what does the Force-pressure do to 
 
 CANON COHERENCE WITH SLUMBER DEEP (3126) — fully respected, and used:
 - Honors the dead-still STASIS CORE (quarter-mile sphere where nothing moves): the gravewell NEVER enters it (it would freeze like the suspended ships/dead); it keeps to the Drowse/Crushing Approaches where Force runs without Water's counterbalance and movement is possible. This turns the established phenomenon into the creature's habitat boundary.
-- Honors the Crushing Approaches (raw Force pressure beyond the Drowse), the Suspended Graveyard (salvage target), the leyline intersection (Dynus/Force + Pelus/Water), and the "off eastern Phirexes / unsurveyable charts" framing.
+- Honors the Crushing Approaches (raw Force pressure beyond the Drowse), the Suspended Graveyard (salvage target), the leyline intersection (Dynus/Force + Pelus/Water), and the "unsurveyable" charts.
 - Does NOT touch the lich Mirsalyenar or the fortress Aphoryis (creature-aphoryis, inhabitedBy Slumber Deep) — off my lane; the gravewell keeps to the open pressure-reaches, away from the still heart where the fortress sits. No conflict.
 - "New Chimea" referenced as a leyline-scholar source is consistent with magic-force.md (Dynus intersecting Golus beneath New Chimea's coast, id 3030).
 
 ROLE/CR — lurker, CR 9: invisible-in-dark ambush (Light Bends Away) + surprise alpha (Ambusher +6d6) + an immovable line (Governed Weight) + a Force AoE (Pressure Collapse, force damage, thematically on-element). All stat arithmetic hand-checked; statlint --strict clean.
 
 EDGE (one, one direction; reverse computes):
-- cosmology/attunedTo → magic-force. The only navigable Force link; prose names Dynus/Force/Slumber Deep/Phirexes/New Chimea for readability. Reverse NOT authored on magic-force. NO edge authored to Slumber Deep (3126) — it is a place and already owns its inhabitedBy edge to creature-aphoryis; per convention the place-side authors any place↔creature link, and I must not edit existing files. The trench is named in prose only. No scholar attribution (approval-gated); assertions direct.
+- cosmology/attunedTo → magic-force. The only navigable Force link; prose names Dynus/Force/Slumber Deep/New Chimea for readability. Reverse NOT authored on magic-force. NO edge authored to Slumber Deep (3126) — it is a place and already owns its inhabitedBy edge to creature-aphoryis; per convention the place-side authors any place↔creature link, and I must not edit existing files. The trench is named in prose only. No scholar attribution (approval-gated); assertions direct.
+- Slumber Deep lies under the Slumbering Abyss, the open ocean between eastern Aboyinzu and the Pindolin Islands, more than three hundred miles from the nearest land. The page used to put it off Phirexes.

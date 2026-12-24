@@ -25,21 +25,21 @@ This alliance is existential, not a matter of convenience. The Neferati founded 
 The Kingdoms of Fire remember. They consider themselves founders in exile, not tributaries. The Evertorch burns with Neferati fire. Tarkhon was built on Neferati foundations. The humans may have forgotten this, but the Neferati have not.
 
 ### The Four Eternal Flames
-Each kingdom is built around an Eternal Flame, a fire that has burned since the world's creation, sustained by magic older than civilization. These flames are the heart of Neferati spirituality, the source of their fire magic, and the model for the Evertorch that burns in Tarkhetan.
+Each kingdom is built around an Eternal Flame, a fire that has burned since the world's creation, sustained by magic older than civilization. The Eternal Flames are sacred to the Neferati. Even a child born far from all four can draw fire through an inborn channel to Yolus.
 
 - **The Flame of Yaif**: The oldest and largest, burning in the Temple of First Fire. Said to be the flame from which all others were kindled.
 - **The Flame of Kabir**: Burns in a lighthouse that has guided ships since before human memory. Its light never wavers.
 - **The Flame of Gissemari**: Burns in a great forge where master craftsmen create works of legendary beauty.
 - **The Flame of Wadiyah**: Burns in a pit so deep that none have seen its bottom. The oldest priests say it connects to the world's molten heart.
 
-The Evertorch in Tarkhetan was kindled from the Flame of Yaif, carried north when the empire was founded. The flame was lent to the new city, not surrendered to it, and the bloc's claim on the Evertorch rests on that loan rather than on sentiment. See The Carried Fire.
+The Evertorch, in the imperial cathedral beyond Kisne, was kindled from the Flame of Yaif, carried north when the empire was founded. The flame was lent to the new city, not surrendered to it, and the bloc's claim on the Evertorch rests on that loan rather than on sentiment. See The Carried Fire.
 
 ### The Neferati People
-The Neferati are children of fire, born when primordial flame danced with divine essence. Their distinctive red skin seems to flicker with inner fire in certain lights. Curling ram horns crown their heads, their eyes are dark as coals, and their hair is black as charcoal.
+The first Neferati were born where the flood of Ezz stirred the elemental fire. Their distinctive red skin seems to flicker with inner fire in certain lights. Curling ram horns crown their heads, their eyes are dark as coals, and their hair is black as charcoal.
 
 To the Neferati, fire is more than an element. It is life itself. They gather regularly for sacred fire ceremonies, basking in heat that would kill other races. Fire dancing blurs the boundary between dancer and flame. They approach everything with burning intensity: loving fiercely, experimenting boldly.
 
-The Neferati don't sleep as other races do. Instead, they must spend four hours each night near fire, at least a campfire's worth. This requirement shapes their architecture, their culture, and their sense of community. Every Neferati home has a hearth. Every Neferati gathering has flames.
+The Neferati don't sleep as other races do. They rest for four hours beside a fire at least as large as a small campfire. A Neferati who is actively producing the fire cannot rest by it. This requirement shapes their architecture, their culture, and their sense of community. Every Neferati home has a hearth. Every Neferati gathering has flames.
 
 ### The Council of Four Flames
 The four monarchs meet regularly at the Council of Four Flames, rotating between kingdoms. Here they coordinate policy, resolve disputes, and decide how to present their collective interests to Tarkhon.
@@ -55,7 +55,7 @@ Current monarchs:
 ### The Founding Legacy
 Six centuries ago Neferati from Yaif founded Tarkhon on the strait and carried fire north to light the Evertorch. For nearly three centuries fire-blooded emperors held the throne, and much of what still governs the empire was written in Neferati hands. That founding is told in the Neferati Founding and the loan of the flame in The Carried Fire; what matters to the bloc is that the fire was lent on recorded terms and never returned.
 
-Then the bloodline thinned. Generations of marriage to local humans faded the fire from the imperial line until the emperors were Neferati in little more than name. At the Severance the throne passed to a fully human heir, the Neferati who resisted were outmaneuvered, and the pure-blooded withdrew south to the Kingdoms of Fire. The Evertorch stayed in Tarkhetan. The Kingdoms have called themselves founders in exile ever since.
+Then the bloodline thinned. Generations of marriage to local humans faded the fire from the imperial line until the emperors were Neferati in little more than name. At the Severance the throne passed to a fully human heir, the Neferati who resisted were outmaneuvered, and the pure-blooded withdrew south to the Kingdoms of Fire. Tarkhetan kept the Evertorch. The Kingdoms have called themselves founders in exile ever since.
 
 ### Why They Stay
 The Kingdoms of Fire could leave Tarkhon. They have the military strength to resist reconquest. Four kingdoms of firemages in defensible terrain would be nearly impossible to subdue. So why do they remain?
@@ -82,14 +82,14 @@ Several scenarios could push the Kingdoms of Fire out of Tarkhon:
 ### Relations with Tarkhon
 The relationship is stable but not warm. The Kingdoms of Fire pay their tribute, maintain trade agreements, and participate in imperial councils. In return, they receive preferential trade terms and effective autonomy.
 
-But there's always an edge. The Neferati ambassadors in Tarkhetan are too numerous, too well-informed, too interested in the Evertorch's flame. High Priestess Salenne has noticed them studying the torch, measuring its light, taking notes.
+But there's always an edge. The Neferati ambassadors in Tarkhetan are too numerous, too well-informed, too interested in the Evertorch's flame. High Priestess Salenne has noticed them at the cathedral beyond Kisne, studying the torch, measuring its light, taking notes.
 
 King Selron II knows the Kingdoms of Fire are dangerous. He treats them carefully, grants them respect, and never pushes too hard. His greatest fear is that they'll remember their claim, and act on it.
 
 ### The Individual Kingdoms
-**Yaif** — The westernmost and most traditional. Home to the Flame of First Fire and the oldest Neferati temples. Queen Seraphel rules with ancient wisdom.
+**Yaif** — The easternmost and most traditional. Home to the Flame of First Fire and the oldest Neferati temples. Queen Seraphel rules with ancient wisdom.
 
-**Kabir** — Northeastern, facing the Sea of Merchants. The wealthiest kingdom, built on trade. King Rashaan balances profit and pride.
+**Kabir** — Northwestern, facing the Sea of Merchants. The wealthiest kingdom, built on trade. King Rashaan balances profit and pride.
 
 **Gissemari** — South of Kabir. The artistic heart of Neferati culture. Prince-Consort Vhelan rules as regent for his young daughter, Queen Ishari.
 
@@ -98,7 +98,7 @@ King Selron II knows the Kingdoms of Fire are dangerous. He treats them carefull
 ### What Will Happen
 The Kingdoms of Fire are waiting. They've been waiting for three centuries. But the current generation of rulers is more divided than any before:
 
-- Seraphel councils patience.
+- Seraphel counsels patience.
 - Rashaan wants to maintain profitable stability.
 - Vhelan doesn't care about politics; he wants to make beautiful things.
 - Khalira wants to burn Tarkhetan and take back what's theirs.
@@ -108,3 +108,7 @@ The consensus that has held the bloc together is fraying. If the four monarchs c
 And if one kingdom breaks from the bloc, either toward accommodation or toward confrontation, the careful balance that has kept the Kingdoms of Fire stable for three centuries will shatter.
 
 Something is going to change. The only questions are when, and how much fire will be involved.
+
+<!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
+- Yaif and Kabir had their directions swapped. On the painted map Yaif is easternmost and Kabir northwestern, facing the Sea of Merchants.

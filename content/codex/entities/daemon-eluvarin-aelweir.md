@@ -17,7 +17,7 @@ relations:
 
 **Era of ascension:** Hykravones, the Shattering. **Cohort: current.** Eluvarin Aelweir is one of the daemons who survived the Shattering by going elsewhere and coming back wearing a different form, in his case the form of a grove he had not previously been. The lineage the Druids preserve is that he was himself a Druid once, ascended in deep antiquity, broken in the Shattering, and reconstituted as the patron whose body is the first grove the elves walked under.
 
-**Worshipped by:** The Druidic faction as their founding ancestor; the Amverela, Caerene, Nemo, Eloweir, Istori, Rakiten, Ythari, Teflin, Spindral, and Starborn elves as their ancestor-pantheon source; and effectively every elf who keeps the rite of returning the dead to a named tree. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Druidic faction as their founding ancestor; the Amverela, Caerene, Nemo, Eloweir, Istori, Rakiten, Ythari, Teflin, Spindral, and Starborn elves as their ancestor-pantheon source; and effectively every elf who keeps the rite of returning the dead to a named tree.
 
 He is the First Grove: the actual standing trees that the Walk of Elves passed through two and a half million years ago, on the migration that took the elven peoples across half a continent before any human language existed. The grove still stands in a place the Druids will not name in writing. Pilgrim trails reach within a day's walk and stop; the last day must be walked alone, and most pilgrims who try the last day return after a few hours, having become unsure of the path. Those who arrive are usually elves who have died once already in a sense the patron acknowledges.
 

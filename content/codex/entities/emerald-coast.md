@@ -26,7 +26,7 @@ The Emerald Coast occupies the eastern seaboard of Rimihuica, a verdant strip of
 
 - **North**: Begins south of Ofrenia (the island in the Middle Sea), with Micah Inlet marking the northern coast and Swampdeep beyond
 - **West**: The Myjornis Mountains and western highlands separate the coast from the United Free Nations of the interior
-- **South**: Extends to Phirexes (a misty swamp), with the Cloud Mountains forming the southern boundary; beyond them the Sea of Seven Snakes opens toward the island of Kyagos
+- **South**: Extends to Phirexes (a misty swamp), with the Cloud Mountains forming the southern boundary; beyond them the Sea of Seven Snakes opens toward the peninsula of Kyagos
 - **East**: Faces the Gulf of Tears and the open ocean beyond; the permanent storm Oblivion churns offshore to the northeast
 
 #### Major Mountain Ranges
@@ -38,7 +38,6 @@ The Emerald Coast occupies the eastern seaboard of Rimihuica, a verdant strip of
 #### Major Rivers
 
 - **Vortek River**: Flows east to the sea at Garum. The main route connecting the interior to the eastern coast.
-- **Cascades of Ygg**: Dramatic waterfall feature on the western edge of the coastal strip, marking the transition toward the interior.
 
 #### Coastal Waters
 
@@ -64,13 +63,10 @@ Submarine cave systems beneath the coastal waters of New Chimea, located at the 
 
 See Crystal Caverns for full details.
 
-#### Slumber Deep
-
-An abyssal trench forty miles off the coast of Phirexes, where Force and Water leylines intersect to create a zone of absolute stasis. Ships and creatures that drift into the Deep hang frozen forever, preserved but conscious. At its heart lies Aphoryis, the fortress of the octopus-lich Mirsalyenar the Cruel.
-
-See Slumber Deep for full details.
-
 #### The Drift
 
 A treacherous region of unstable terrain in Eoga. See Eoga for details.
 
+<!-- author-notes -->
+- The Slumber Deep section was removed. The map puts the trench under the Slumbering Abyss, east of Aboyinzu, about 1,870 miles from this coast.
+- Kyagos is a peninsula on the map, not an island.

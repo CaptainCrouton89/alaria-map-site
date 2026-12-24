@@ -20,7 +20,7 @@ Slakeskin is the skin on the wet rock, a clear film of ooze no thicker than spit
 
 ### Hooks
 
-*Three skins in.* A spring-town that has always watered its flocks at the Deception Creek sinkhole has lost a goatherd and two head this month, all of them last seen going over the lip, and the elders want someone to climb down and learn what is taking them at the one reliable water in a dry season — without becoming the fourth thing stuck to the shaft.
+*Three skins in.* Shepherds keep their flocks out of the sinkhole country around Deception Creek. This dry season two goats strayed down from the Banesnap Hills toward the smell of water, and the goatherd who went after them was last seen going over the lip of the sinkhole. His family wants someone to climb down and learn what took all three, without becoming the fourth thing stuck to the shaft.
 
 *The dry route.* A smuggler's road depends on the sinkhole as its only midway water, and the ooze has quietly sheathed the descent thick enough that the route is failing; whoever can scour or burn the shaft clear buys the road back, and learns who else has been paying to keep the only water on the route a death.
 
@@ -35,6 +35,8 @@ ROLE = lurker (motionless ambush; grapple-and-hold on contact). Statblock slakes
 
 WHY HERE / EDGE. culture/originatedIn → 1982 (Deception Creek, the palette's sinkhole/underground spring; verified water entity). originatedIn is the correct kind for a place-endemic (not inhabits, which targets a plane). One edge, one direction; reverse computes.
 
-CANON / VOICE. No cosmology claim (a plain ooze, no strand/death/daemon involvement) — appropriate to footnote weight and the "ecological logic alone carries a footnote beast" allowance (method §3). Straight quotes, no boldface, no rule-of-three, definitional opening. Hook quest-givers unnamed (elders, smuggler) per the attribution gate.
+CANON / VOICE. No cosmology claim (a plain ooze, no strand/death/daemon involvement) — appropriate to footnote weight and the "ecological logic alone carries a footnote beast" allowance (method §3). Straight quotes, no boldface, no rule-of-three, definitional opening. Hook quest-givers unnamed (the goatherd's family, smuggler) per the attribution gate.
 
 NAMING. "Slakeskin" — slake (to quench thirst, the thing it denies) + skin (the film on the rock). Head -skin grep-clean as a name-ending (0 prior; the many corpus "skin" hits are body-text, not name-heads). Full name grep-clean. Ledger-appended (W4-6).
+
+FIRST HOOK. It no longer has a town watering its flocks at the sinkhole, because deception-creek.md says shepherds avoid the area.

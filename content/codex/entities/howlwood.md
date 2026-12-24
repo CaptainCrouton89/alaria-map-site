@@ -16,7 +16,7 @@ review:
   action: keep
   notes: "Howlwood: coherent dense-forest entry in NE Edari near Coquray Sound coast, consistent with map placement (forest depicted in NE corner). On-theme with Korel savannah lore."
 ---
-A dense forest sprawling across northeastern Edari, where the golden savannah gives way to thick woodland near the coast of Coquray Sound. The forest earned its name from the eerie howling that echoes through the trees at night—a sound that carries for miles across the surrounding grassland.
+A dense forest sprawling across northeastern Edari, where the golden savannah gives way to thick woodland near the coast of Coquray Sound. The forest earned its name from the eerie howling that echoes through the trees at night—a sound that carries for miles across the surrounding grassland. A [[606|forest in Iylovia]], about 2,400 miles away, has the same name and no connection with this one.
 
 ### Character
 

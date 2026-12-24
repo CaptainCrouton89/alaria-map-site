@@ -2,7 +2,7 @@
 id: "2912"
 name: "Myjornis Mountains"
 entityType: wilderness
-blurb: "A mountain range in the western Innerrim, forming the boundary between the Innerrim basin and the Jungles of Godahi to the north."
+blurb: "A mountain range on the southwestern edge of the Innerrim's jungle basin, with the Jungles of Godahi to the north and Gorath to the south."
 coordinates: [270, 287]
 zoomLevel: 4
 tags: ["mountains", "geography"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Rimihuica.md#L3967"]
 relations:
   - { rel: spatial, kind: within, target: "2857" }
 ---
-A mountain range in the western Innerrim, forming the boundary between the Innerrim basin and the Jungles of Godahi to the north. The Myjornis Mountains run roughly east-west, connecting to the Cloud Mountains in the east.
+A mountain range on the southwestern edge of the Innerrim's jungle basin, with the Jungles of Godahi to the north and Gorath to the south. The Myjornis Mountains run roughly east-west, connecting to the Cloud Mountains in the east.
 
 ##### Yegnoth
 

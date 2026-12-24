@@ -12,7 +12,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Faesong is the music of Melera, still leaking into the world from her prison. When Azus chained her, a single ripple of her song escaped — the music that cracked the Alarian stack and flooded the world with Ezz at the Rift, some twelve million years ago. The crack never sealed. Her melody goes on seeping through it, faint but never absent: one of the four sources of magic in Alaria, and the counterpart to the Psywinds.
+Faesong is the music of Melera, still leaking into the world from her prison. Azus chained her about 1.3 billion years ago. Some twelve million years ago a single ripple of her song escaped the prison, cracked the Alarian stack, and flooded the world with Ezz. That event is called the Ezz Rift. The crack never sealed. Her melody goes on seeping through it, faint but never absent: one of the four sources of magic in Alaria, and the counterpart to the Psywinds.
 
 ### Nature
 The Psywinds carry the thought of living beings, the ideas and memories and intentions that move through Ezz. Faesong carries emotion and harmony instead. It is not made by mortal minds. It flows from Melera herself, one melody running under everything.
@@ -49,3 +49,6 @@ A pool of Faesong can be poisoned. Corruption upstream travels the current the w
 
 ### Melera's influence
 Melera is imprisoned, but her presence reaches wherever Faesong runs strong. Places of great natural beauty hold a stronger resonance, and music or art can briefly raise the song in a single room or grove. The druids site their groves where the song pools and gathers, and the oldest of their teaching holds that Melera watches Alaria through the Faesong, waiting for the age when one rises to break her chains. It is a prayer, not a forecast — and what waits in the deepest reservoirs is not certain it shares the wish.
+
+<!-- author-notes -->
+- The ripple was dated to the moment Azus chained her. The imprisonment was about 1.3 billion years ago and the Rift 12 million years ago.

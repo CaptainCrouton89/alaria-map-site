@@ -2,7 +2,7 @@
 id: "creature-searbrood"
 name: "Searbrood"
 entityType: creature
-blurb: "A colony vermin of the radiation seams that boils off the rock in a defending sheet, mobbing anything that breaches the warmth they hold."
+blurb: "Finger-long colony vermin that live in the warm radiation seams of the Wastes and swarm anything that disturbs their heat."
 tags: ["creature", "slab-underside", "wastes", "fire", "swarm", "vermin", "minor"]
 weight: minor
 atmosphere: dangerous
@@ -15,31 +15,35 @@ review:
   aiWritten: false
   action: keep
 ---
-A searbrood is a seam-bound colony vermin that boils off the warm rock in a defending sheet to pin anything that breaches its heat. The finger-long vermin pack their whole life into the cracks where the seam-heat leaks, and they treat any crossing body as a thing to be driven back off that warmth. The brood does not hunt you. It evicts you.
+Searbrood are finger-long vermin that live in colonies in the Wastes, on the underside of the world, packed into the cracks where heat leaks out of the rock. When anything disturbs a colony's crack, its soldiers pour out in a sheet and swarm the intruder. They want it driven away from the heat, and they have no interest in hunting it.
 
 ### What the warmth is worth
-The radiation seams are the only steady heat on a stretch of underside otherwise lit and cooked only by the burning rivers running their courses far overhead. A seam that vents reliable warmth is a fortune to small life, and the searbrood is what holds one. A colony seals itself into the crack, grazes the same mineral crust the crustgnaw rasps, and breeds a soldier caste — larger, harder vermin whose only work is to boil out and mob whatever opens the seam to the cold. They are not only defending young. They are defending a temperature, and they will spend the colony to keep it.
+The cracks are called radiation seams, and they give the only steady heat that small animals can use. The burning rivers give off far more, but nothing can live close to them. A seam that vents reliably can keep a great deal of small life alive, so a searbrood colony that finds one seals itself inside and defends it.
+
+The colony feeds on the same mineral crust that the crustgnaw rasps off the rock. It also breeds a caste of soldiers, which are larger and harder than the rest. Their only work is to boil out and mob whatever opens the seam to the cold. They are protecting the heat as much as the young, and the colony will sacrifice itself to keep the seam warm.
 
 ### How the mobbing goes
-A searbrood does not bite to kill. It bites to hold. The brood swarms up a leg in a clinging, gnawing mat that grows heavier by the second, weighing the limb down until a creature that meant to step over a seam finds it cannot lift its foot to step away — and a thing pinned at a seam-mouth in the dark is a thing other, larger residents have time to reach. That is the soldier's whole trade: it does not finish the kill, it fixes you in place at the worst possible address on the underside.
+Searbrood bite to hold on. The soldiers swarm up a leg in a gnawing mat that gets heavier by the second. A traveler struggling to get clear can barely manage half their usual pace. The larger animals that live around the seam then have time to reach them in the dark.
 
-### Where it sits in the web
-The searbrood grazes the crust alongside the crustgnaw and competes with it for the warm rind near a seam. It is prey, in turn, for the things that work those seams: a thrallcyst will bore into a brood-vermin as readily as anything else and steer the whole infested curl toward a hotter crack, and a vaulthulk's slow reach sweeps a held fissure clean when its grazing passes over it. Its defense is built for the underside's small predators, not for a party — which is exactly why a party that treats a colony as a monster to be cleared, rather than a wall to be skirted, bleeds for the mistake.
+### Neighbors and predators
+Searbrood compete with crustgnaws for the warm crust near a seam. The parasite called the thrallcyst will bore into a searbrood as readily as any other host, then steer the infested animal toward a hotter crack. The vaulthulk, a hill-sized grazer that creeps along the ground, sweeps whole colonies out of their cracks as it feeds.
+
+Mobbing works well against the small predators of the Wastes, and a party of adventurers is a much bigger intruder than it is suited to stop. The colony will still fight them for the seam. A party that tries to clear it out will take injuries it could have avoided by going around.
 
 ### Hooks
 
-*The seam that won't reopen.* A salvage line runs through a warm seam-crossing that has gone shut — a searbrood colony has sealed it, and every convoy now bleeds an hour and a few people peeling the brood off boots and faces before it can cross. The factory of it is the problem: burn the brood out and the seam cools, and a cold seam is a seam the next colony does not bother to hold, so the crossing stays open but stops being warm, and the small life the route quietly depended on goes with it.
+*The seam that won't reopen.* A salvage route runs through a warm seam-crossing that a searbrood colony has sealed. Every convoy now loses an hour and a few people peeling the vermin off boots and faces before it can cross. Burning out the colony would destroy the seal it built across the crack. With the heat escaping into the wind, the rock would cool and the crustgnaws would leave. The convoys depend on those animals for food.
 
-*The blastspore in the brood's seam.* A crew reports a warm seam held by an unusually fat, untroubled searbrood — and a blastspore fungus rooted into the same crack, fruiting hard. The two are not at war. The brood grazes the fungus's base and the fungus's spores drive off the larger things the brood cannot, and a party that walks in expecting only vermin walks into a choking spore-cloud with the brood already on their legs.
+*The blastspore in the brood's seam.* A crew reports a warm seam held by an unusually fat, untroubled searbrood colony. A blastspore, a fungus that fires pods of choking spores, has rooted in the same crack and is fruiting hard. The searbrood graze around its base, and its spores drive off the larger animals they can't handle themselves. A party that comes expecting only vermin will walk into a spore cloud with the searbrood already on their legs.
 
-*The warmth that moved.* A seam a caravan had used as a safe warm halt for years has suddenly gone hostile, the brood swarming travelers who never troubled it before. The seam did not change. A vaulthulk a mile off let go and fell, the warm pocket it sheltered went cold, and every searbrood colony for a stretch has crowded onto the few seams left — this one now defended by three broods' worth of soldiers instead of one.
+*The warmth that moved.* A caravan has used one seam as a safe, warm halt for years. Now the searbrood there swarm travelers they never troubled before, although nothing about the seam itself has changed. A vaulthulk a mile off has died, and the warm pocket it sheltered went cold. Every searbrood colony for some distance has crowded onto the few seams left, and three broods' worth of soldiers now defend this one.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
 WHAT IT IS — the swarm-vermin SOLDIER of batch W10-3's slab-underside food web: CR 2, role soldier, niche swarm-vermin (both deficit-priority per the wave steering). A colony vermin of the radiation seams whose soldier caste boils out and MOBS intruders to hold the seam-warmth. The design lever is the soldier fantasy expressed as a swarm: it does not kill, it FIXES prey in place (speed-halving, clinging weight) at a seam-mouth where worse residents arrive — a creature that holds ground and turns a crossing into a chokepoint. Live GM lever: it closes a warm seam-crossing, and the only ways to reopen it cost the warmth that made the route worth using.
 
-CANON COHERENCE (planar-stack.md:9-11; world-systems-invariants.md:25; region-the-wastes.md; creature-scoryn.md): underside cling against the inverted pull; burning rivers overhead as the "lava-sky"; radiation seams as a real underside feature (the seam register is already established corpus-wide — hushknap/nullrasp/heatvent/coldwane all work seams). The "radiation seam vents steady warmth" is a small, consistent extension. attunedTo magic-fire = the seam-heat / burning-river register (magic-fire is the verified Wastes/lava-sky attunement per scout §4). No daemon, no lineage.
+CANON COHERENCE (plane-material-plane.md; region-the-wastes.md): weight on the underside pulls toward Emphathum, so the seams are cracks in the ground of the Wastes, and the burning rivers run across the same ground. Radiation seams are a real feature there (the seam register is already established corpus-wide — hushknap/nullrasp/heatvent/coldwane all work seams). The "radiation seam vents steady warmth" is a small, consistent extension. attunedTo magic-fire = the seam-heat / burning-river register. No daemon, no lineage.
 
 DEDUP / WHAT IT IS NOT (stated in-prose, "Not the grippet" — the required contrast): the near-neighbor is creature-grippet (Tiny clinging swarm, slab underside). Distinguished: grippet = MINION scavenger, takes the falling debris, holds no ground, a passive mat that flees bigger things; searbrood = SOLDIER, holds its warm seam and attacks outward to defend it. Different role, different behavior, opposite disposition (flee vs hold). The crustgnaw appears only as an ecological competitor for the crust, NOT as the dedup beat (that is grippet's job). Also not creature-cinderspark (darting fire-MOTES, skirmisher) — searbrood is a sessile colony of jointed vermin, not free fire-motes.
 
@@ -50,3 +54,5 @@ RESOLUTION-BEAT: none (no death-residue, no banned beat). The "seam cools if you
 NAME: "searbrood" = sear (the searing seam-heat / radiation) + brood (the colony and its soldier caste). Head -brood, fresh single-use (corpus 0, grep-confirmed). Slug + name grep-clean. Appended to repo Wave 10 ledger.
 
 VOICE: definitional open (not cosmology — keeps the batch's one cosmology-opener for the vaulthulk), straight quotes, no boldface, burstiness, no rule-of-three, no scholar hedge, no "not undead" line. Section order distinct from the other four (open → worth → mechanism → dedup → web → hooks).
+
+FACTS CHANGED. The burning rivers run across the ground of the Wastes, not overhead. A dead vaulthulk is carried off by the tornadoes and does not fall.

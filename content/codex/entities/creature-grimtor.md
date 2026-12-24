@@ -21,7 +21,7 @@ A party usually meets one without knowing it. They climb a known trail in the Ma
 
 ### Flesh under stone
 
-The stone is only a crust. It has built up over the grimtor's hide the way a tortoise grows a shell, and nobody knows how long that takes. Underneath is a vast, slow, warm-blooded beast that breathes, bleeds, and can starve like any animal.
+The stone is only a crust. It has built up over the grimtor's hide the way a tortoise grows a shell, and nobody knows how long that takes. Underneath is a vast, slow, warm-blooded beast that breathes and bleeds. It can go for years without food, and it starves only after that.
 
 Travellers who mistake it for living stone bring the wrong magic, and the mistake kills them. Wards against animate rock are meant for a scarpfall, a slope of stone that wakes and slides. They do nothing to a grimtor. Its flesh under the crust resists petrification completely. Spells that bind, banish or command earth elementals have no effect either. A grimtor has to be wounded and killed like a beast.
 
@@ -31,7 +31,7 @@ A grimtor settles over the single point a valley funnels through, such as a notc
 
 The best-known grimtor in the Majesty Mountains sits over the entrance to an abandoned red-gold adit and has made the whole massif its territory. The Majesties are infamous for their red gold, so people keep trying to reach the old workings, and all of them have to pass under the grimtor first.
 
-It eats whatever comes within reach. It swallows ledgenips off the surrounding faces a colony at a time and takes kimril that drift too near from the high meadows. It will take a lone climber or a whole pack-string. It never finishes a large kill, so flocks of gauntpall have learned to look for leavings wherever a grimtor has settled.
+It eats whatever comes within reach. It swallows ledgenips off the surrounding faces a colony at a time and takes imalayka that drift too near from the high meadows. It will take a lone climber or a whole pack-string. It never finishes a large kill, so flocks of gauntpall have learned to look for leavings wherever a grimtor has settled.
 
 It can also hold living prey in its maw for hours, pinned against the rock. Someone taken by a grimtor may still be alive in there if the rest of the party is willing to go in after them.
 
@@ -68,17 +68,20 @@ RESOLUTION BEAT / RESIDUE = THE ONE. This is the batch's single residue section 
 
 DEDUP / "WHAT IT IS NOT" (in "What it actually is"). Distinguished HARD from creature-scarpfall (genuine animate ROCK that wakes/slides/is spent and is fought AS stone; grimtor is living FLESH under a stone crust — petrification & earth-elemental binding/banishing do NOT apply, wards against animate rock fail fatally) and from creature-screeveil (a roaming/gliding lurker; grimtor is the opposite — sedentary, anchored, walked-into). Both named.
 
-FOOD-WEB (named links, the cluster apex). Eats sibling creature-ledgenip (#1, a colony at a swallow — named) and creature-kimril (named). Leaves kills for sibling creature-gauntpall flocks (#2, named — ties #2↔#5). Sibling creature-crestdrove (#3) avoids its massif (named in #3's file, predator-spacing). Geographic anchor Majesty Mountains (679): uses real canon — copious RED GOLD, the abandoned dwarf workings/adits (former stone-dwarf homeland flamed out by Adron dragonriders, now goblin-infested tunnels). Grimtor sits over an abandoned red-gold adit = "owns a mine," the seed's major-tier lever.
+FOOD-WEB (named links, the cluster apex). Eats sibling creature-ledgenip (#1, a colony at a swallow — named) and creature-imalayka (named). Leaves kills for sibling creature-gauntpall flocks (#2, named — ties #2↔#5). Sibling creature-crestdrove (#3) avoids its massif (named in #3's file, predator-spacing). Geographic anchor Majesty Mountains (679): uses real canon — copious RED GOLD, the abandoned dwarf workings/adits (former stone-dwarf homeland flamed out by Adron dragonriders, now goblin-infested tunnels). Grimtor sits over an abandoned red-gold adit = "owns a mine," the seed's major-tier lever.
 
-EDGE (one, outward, verified, reverse computes): culture/originatedIn → 679 (Majesty Mountains; wilderness, confirmed in compiled.json). Reverse not authored. Prose names ledgenip / kimril / gauntpall / scarpfall / screeveil for auto-link.
+EDGE (one, outward, verified, reverse computes): culture/originatedIn → 679 (Majesty Mountains; wilderness, confirmed in compiled.json). Reverse not authored. Prose names ledgenip / imalayka / gauntpall / scarpfall / screeveil for auto-link.
 
 CANON. Living-flesh-under-stone megafauna is consistent with invariants (a plain very-large beast, not undead, not elemental, not daemon-made — explicitly the opposite of an animate-rock construct). Majesty Mtns red-gold + abandoned adits used per the anchor lore; no contradiction.
 
 NAMING. "Grimtor" — grim (its lethality/patience) + tor (a rocky peak/crag; it IS a tor until it moves). Head -tor fresh corpus-wide (grep-clean). All 5 batch heads distinct; none retired/at-2. Ledger-appended.
 
-STAT MATH (CR 16, PB +5): str26(+8) dex9(-1) con24(+7) wis16(+3) int4(-3) cha10(0). HP 270 = 20d12+140, flat 140 = 7·20 ✓, avg 130+140=270 ✓. saves str +13 = str8+PB5, con +12 = con7+PB5, wis +8 = wis3+PB5. skills perception +8 = wis3+PB5, stealth +4 = dex(-1)+PB5, pp 18 = 10+8 ✓. Maw +13 = str8+PB5, 30 (4d10+8), grapple/pin escape DC 21 = 8+PB5+str8 ✓. Seizing Limb +13, 21 (3d8+8), escape DC 21. Rockfall DC 20 = 8+PB5+con7 ✓, 33 (6d10). Resist nonmagical b/p/s (canonical phrase verbatim). tremorsense 60 + blindsight 30. statlint --strict: clean.
+STAT MATH (CR 16, PB +5): str26(+8) dex9(-1) con24(+7) wis16(+3) int4(-3) cha10(0). Gargantuan. HP 262 = 15d20+105, flat 105 = 7·15 ✓, avg 157.5+105=262.5 ✓. saves str +13 = str8+PB5, con +12 = con7+PB5, wis +8 = wis3+PB5. skills perception +8 = wis3+PB5, stealth +4 = dex(-1)+PB5, pp 18 = 10+8 ✓. Maw +13 = str8+PB5, 30 (4d10+8), grapple/pin escape DC 21 = 8+PB5+str8 ✓. Seizing Limb +13, 21 (3d8+8), escape DC 21. Rockfall DC 20 = 8+PB5+con7 ✓, 33 (6d10). Resist nonmagical b/p/s (canonical phrase verbatim). tremorsense 60 + blindsight 30. statlint --strict: clean.
 
 VOICE. No boldface; straight quotes; reveal-style definitional opener; burstiness; no rule-of-three triads; no AI-vocab; no scholar attribution; quest-givers unnamed (a backer with a claim). "Not undead" disclaimer not invoked; the "not animate rock / not elemental" contrast carries the canon-hygiene and is framed as a survival fact, not a turning-magic aside.
 
 PROSE PASS. Section names in SHAPE and RESIDUE above are the old ones. "What it actually is" is now "Flesh under stone", "The threshold it keeps" is "Where it waits", "Whether it can be put down" is "Killing one", and "What its dying opens" is "After it dies", which now follows "Killing one".
 - RULES AND HOOKS. The old text guaranteed the first blow. Mountain's Patience gives advantage on the first attack against a creature that has not acted yet, not automatic initiative. The scarpfall statblock lists immunity to petrification, so only the example of wards against animate rock applies to it here. In "The new buttress," walking underneath is no longer called the only way to tell because of the clues above.
+- Gargantuan in the statblock (was Huge), 262 hit points (was 270), to match a beast mistaken for a cliff.
+- It starves only after years without food (was like any animal), matching Mountain's Patience.
+- It eats imalayka (was kimril, who are a people).

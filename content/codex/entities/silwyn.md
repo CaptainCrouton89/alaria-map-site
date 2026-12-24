@@ -32,13 +32,13 @@ Silwyn is a prison shaped like paradise.
 
 **North — Eros**: The haunted forest. Home to the Nemo, the spectral remnants of elves who sought to become one with the trees and succeeded too well. The Silzar do not go north. They do not speak of what lies north. When children ask about the dark treeline on the horizon, parents change the subject.
 
-**East — Iylovia**: The war front. Dense forest where the Gyv retreated after losing the plains. The treeline marks the limit of Silzar expansion: mammoths cannot fight among the trees, and the forest itself seems to resist invasion. Raids strike the forest edge constantly. No one goes deeper.
+**East — Iylovia**: The war front. Dense forest where the Gyv retreated after losing the plains. The treeline marks the limit of the land the Silzar hold: mammoths cannot fight among the trees, and the forest itself seems to resist invasion. Raids strike the forest edge constantly. Some raiders leave their mammoths at the treeline and go deeper on foot, and few of those who push in too far return. They stripped the fortress of Cheykiov after it fell to betrayal.
 
 **South — The Desert**: Beyond the Silwyn River's headwaters, the land dries to sand and stone. Mammoths cannot survive there. The Silzar cannot follow. Traders come up from the desert routes bringing metal; they leave quickly.
 
 **West — The Desert**: More of the same. The plains simply end where the water ends.
 
-The Silzar dominate everything within these borders. They can reach nothing beyond them.
+The Silzar dominate everything within these borders. Beyond them they can raid, but they cannot hold ground.
 
 #### The Thundering Way
 
@@ -71,3 +71,6 @@ The Silzar have no cities, but they have places where the herds converge, and wh
 **The South Springs**: Near the river's source, used in winter when the northern plains grow too cold. Smaller gatherings, more intimate. This is where disputes between herds are settled, or where they escalate.
 
 **The Grandmother Circuit**: A three-day journey around Grandmother's Rest, undertaken during autumn as a sort of pilgrimage. Not all Silzar participate every year, but most try to make it at least once in their lives.
+
+<!-- author-notes -->
+- The page said no Silzar goes deep into the forest. `iylovia.md` and `cheykiov.md` both have raiders far inside it.

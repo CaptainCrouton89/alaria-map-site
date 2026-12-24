@@ -51,5 +51,3 @@ The trees aren't talking. They operate on timescales that make even ancient civi
 In the Runeglades, markings appear on certain trees and stones that may be Shemazari in origin. During the annual floods, some of these marked surfaces glow faintly beneath the water. The glowing suggests ongoing magical function—something the Shemazari built that still operates, even now.
 
 What it does, no one has determined.
-
-See: Elder Wilds - The Shemazari Ruins | Bygos Shemazari

@@ -1,6 +1,6 @@
 ---
 id: "manual-mpihkqv4-677kr"
-name: "Kigre Kevi"
+name: "Kilgre Kevi"
 entityType: water
 blurb: ""
 coordinates: [37, 417]

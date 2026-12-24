@@ -41,7 +41,7 @@ Fighting cannot kill a Brimsump. A party can fight off the corpses it throws up 
 
 The only thing that has ever worked is to leave. A Brimsump cannot follow anyone past the edge of its basin onto dry ground. People who get out stay out of the deep fen in the high-water season, when its reach is longest.
 
-The Glivornaxi make no attempt to kill the one in Plenjorn. They map where it has the strongest hold on the water and keep their people on higher ground. They have also learned not to float their dead through any channel where the water has lately been calling names.
+The Glivornaxi make no attempt to kill the one in Plenjorn. They map where it has the strongest hold on the water and keep their people on higher ground. They have also learned not to leave their dead in any channel where the water has lately been calling names.
 
 ### Hooks
 
@@ -49,7 +49,7 @@ The Glivornaxi make no attempt to kill the one in Plenjorn. They map where it ha
 
 *The voice that calls the right name.* A Glivornaxi elder keeps walking out toward the deep water at night, following the voice of a daughter the river took a decade ago. Twice now her kin have caught her waist-deep in the mire and dragged her back. The Brimsump has her daughter's name and last word, and it will go on using them for as long as the elder can hear. It cannot be bargained with or killed, so the way to save her is to get her out of the basin. She does not want to go, because leaving means never hearing her daughter again.
 
-*Where the dead actually went.* The Glivornaxi float their war-dead down the river to the burning-grounds. A scholar of the marshes has worked out that for years some of the bodies have never arrived. They settle into the deep on the way, and the Brimsump keeps them and knows their names. He wants proof, which means going down among the bodies it keeps and coming back. Depending on who hears it first, that proof could break the Glivornaxi's faith in the river that heals them, or make it easier for the Brimsump to lure their families into the deep.
+*Where the dead actually went.* The Glivornaxi leave their war-dead in the river, which keeps a body whole for months, and families pole out to the shallows to sit with them. A scholar of the marshes has worked out that for years some of the bodies have been leaving those shallows and settling into the deep, where the Brimsump keeps them and knows their names. He wants proof, which means going down among the bodies it keeps and coming back. Depending on who hears it first, that proof could break the Glivornaxi's faith in the river that heals them, or make it easier for the Brimsump to lure their families into the deep.
 
 <!-- author-notes -->
 GM answers:
@@ -79,3 +79,5 @@ NAME: "Brimsump" — brim (to flood to overflowing; it brims the basin) + sump (
 PROSE PASS (facts changed): the page used to say the lullmire and straybog feed the Plenjorn basin and that the almsroot lives "a basin over." Their own pages place all three in Phirexes (3087) and its Ogzwad fen, far across the map from Plenjorn (993). The body now says lullmire and straybog kills settle into a Brimsump only where a fen has both, and the almsroot comparison is cut from the body (kept in DEDUP above). The DEDUP and food-web lines above describe the earlier text.
 
 Prose pass: the original leaves the length of the awakening and the fate of individual drowned bodies uncertain. The body no longer assumes a span longer than any lifetime or a division between corpses eaten and those kept. The Risen Drowned accounts for bodies moving to seize intruders. A lullmire consumes some victims entirely (`creature-lullmire.md`), so only bodies it loses can reach a Brimsump. The reflection follows `creature-straybog.md`. The original gives the Brimsump, not an unnamed enemy, the advantage if news of the bodies spreads.
+
+Changed fact: the Glivornaxi leave their war-dead in the river and do not float them to burning-grounds. Only bodies that carry the grey wilt are burned (`creature-greywither.md`).

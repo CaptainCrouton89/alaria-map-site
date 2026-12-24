@@ -28,7 +28,7 @@ Gentle hills in central Lier, the agricultural heartland. Grain, olives, and vin
 
 #### Devil's Crest
 
-A dramatic mountain formation in western Lier, marking the transition toward Mkinti territory. The peaks here are jagged, volcanic in origin, and largely uninhabited. Local legend claims something lives in Devil's Crest—something old, something that the gnomes know about and won't discuss.
+A line of peaks in northern Lier, where the island narrows toward Azuros. The peaks here are jagged, volcanic in origin, and largely uninhabited. Local legend claims something lives in Devil's Crest—something old, something that the gnomes know about and won't discuss.
 
 Whether the legends are true or just stories to keep children away from dangerous cliffs, most travelers avoid Devil's Crest. The passes around it add days to any journey, but days are cheaper than whatever might be waiting in those peaks.
 

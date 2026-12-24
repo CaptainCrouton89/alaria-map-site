@@ -22,12 +22,12 @@ senses: { tremorsense: 60, darkvision: 60, passivePerception: 15 }
 languages: ["—"]
 cr: 10
 traits:
-  - name: "Slab-Gripped"
-    text: "The vaulthulk clings to the slab's underside with mineral holdfasts and ignores the inverted pull. It cannot be moved against its will, knocked prone, or made to lose its grip, and it makes Strength checks and saving throws to resist being moved with advantage. A vaulthulk that chooses to release its grip falls away from the slab into the long fall, as any creature would."
+  - name: "Rock-Gripped"
+    text: "The vaulthulk grips the ground of the Wastes with a ring of mineral holdfasts. While clamped, it cannot be moved against its will, by the tornadoes or by anything else. While unclamped, it has advantage on Strength checks and saving throws to resist being moved."
   - name: "Mineral Holdfasts"
-    text: "Over years a vaulthulk's holdfasts fuse to the rock. While clamped, its speed is effectively 0 — it must spend a full round unclamping before it can use its climb speed — but it cannot be dislodged by any force short of breaking the stone it grips."
+    text: "Over years a vaulthulk's holdfasts fuse to the rock. While clamped, its speed is effectively 0 — it must spend a full round unclamping before it can move — but it cannot be dislodged by any force short of breaking the stone it grips."
   - name: "Living Refuge"
-    text: "The still, warm pocket beneath a clamped vaulthulk is a haven from the underside's heat-glare and tornadoes. Creatures of Small size or smaller sheltering directly beneath it have advantage on saving throws against exhaustion and extreme heat. The vaulthulk takes no notice of them."
+    text: "The still, warm pocket beneath a clamped vaulthulk is a haven from the heat, glare and tornadoes of the Wastes. Creatures of Small size or smaller sheltering directly beneath it have advantage on saving throws against exhaustion and extreme heat. The vaulthulk takes no notice of them."
 actions:
   - name: "Multiattack"
     text: "The vaulthulk makes two attacks: one with its Slam and one with its Rasp-Maw."
@@ -36,4 +36,4 @@ actions:
   - name: "Rasp-Maw"
     text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 6) slashing damage as the grinding crust-plate scrapes the target the way it scrapes the rock."
   - name: "Deadweight Drop (Recharge 5–6)"
-    text: "The vaulthulk releases part of its grip and lets a mass of its bulk swing down onto everything below it before re-clamping. Each creature in a 15-foot-radius area beneath it makes a DC 18 Dexterity saving throw, taking 33 (6d10) bludgeoning damage on a failure or half as much on a success. A creature that fails is also knocked from its footing (pushed 10 feet toward the open drop and knocked prone)."
+    text: "The vaulthulk strains part of its bulk upward against its holdfasts and drops it on whatever is under or beside it. Each creature beneath it or within 15 feet of it makes a DC 18 Dexterity saving throw, taking 33 (6d10) bludgeoning damage on a failure or half as much on a success. A creature that fails is also pushed 10 feet away from the vaulthulk and knocked prone."

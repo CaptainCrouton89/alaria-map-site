@@ -29,14 +29,14 @@ traits:
   - name: "Aura of Total Recall"
     text: "Each creature that starts its turn within 30 feet of the Indelible must succeed on a DC 20 Wisdom saving throw or have every memory it has ever formed surface at once. On a failure, it takes 13 (3d8) psychic damage and cannot take reactions until the start of its next turn. A creature that succeeds is immune to this aura until the start of its next turn."
   - name: "The Record Outlasts the Body"
-    text: "The Indelible is not truly its body but the graven names it has fixed throughout its lair. If it drops to 0 hit points while any record it has pinned remains intact within its lair, it does not die; it disperses and reforms over 1d10 days, drawn back together by the names it will not release, and resumes its work. It can be ended for good only by erasing the records it has fixed (see lore)."
+    text: "The Indelible is not truly its body but the graven names it has fixed throughout its lair. If it drops to 0 hit points while any record it has pinned remains intact within its lair, it does not die; it disperses and reforms over 1d10 days, drawn back together by the names it will not release, and resumes its work. It can be ended for good only by erasing every record it has fixed in its lair before it reforms."
 actions:
   - name: "Multiattack"
     text: "The Indelible makes two Graven Touch attacks, or one Graven Touch attack and one use of Fix in Recall."
   - name: "Graven Touch"
     text: "*Melee Spell Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 18 (4d8) psychic damage plus 13 (3d8) force damage as the weight of an unforgettable record settles over the target."
   - name: "Fix in Recall (Recharge 5–6)"
-    text: "The Indelible drives one creature's name and self so deep into the world's memory that it cannot fade. One creature within 60 feet must make a DC 20 Wisdom saving throw, taking 27 (6d8) psychic damage on a failure, or half as much on a success. On a failure the target is also Fixed for 1 minute (save ends at the end of each of its turns). While Fixed, a creature cannot benefit from any effect that would render it unconscious or grant it respite, has disadvantage on saves against Aura of Total Recall, and takes 9 (2d8) psychic damage at the start of each of its turns as every memory it owns is held open."
+    text: "The Indelible forces a creature to relive its own memories. One creature within 60 feet must make a DC 20 Wisdom saving throw, taking 27 (6d8) psychic damage on a failure, or half as much on a success. On a failure the target is also Fixed for 1 minute (save ends at the end of each of its turns). While Fixed, a creature cannot benefit from any effect that would render it unconscious or grant it respite, has disadvantage on saves against Aura of Total Recall, and takes 9 (2d8) psychic damage at the start of each of its turns as every memory it owns is held open."
 legendaryCount: 3
 legendary:
   - name: "Detect"
@@ -57,6 +57,6 @@ regionalEffects:
   - name: "Nothing Fades"
     text: "Within 1 mile of the lair, no living creature can forget anything. The waking go sleepless and crowded with total recall, every slight and grief held forever bright, and many are driven slowly mad by the weight of a memory that will not dim."
   - name: "The Over-Remembered Dead"
-    text: "Spirits of the dead within 1 mile cannot fade to their rest, held in persistence against their will. They accumulate, sleepless and unreleased, thickening the air with the dread of a permanence none of them chose."
+    text: "Each living person within 1 mile of the lair learns and must remember the true name and identity of every dead person whose record the Indelible keeps there. This continues while the Indelible has no body. Erasing a record ends that compulsion for that name at once. The spirit remains in Celestia until the last living person who knows its true name forgets it or dies. Learning the name afterward cannot bring the spirit back."
   - name: "Indelible Ground"
-    text: "No inscription, mark, or written name within 6 miles of the lair can be erased, worn away, or struck out by any ordinary means while the Indelible endures. Should the Indelible be ended for good, these regional effects fade over the course of 1d10 days."
+    text: "No inscription, mark, or written name within 6 miles of the lair can be erased, worn away, or struck out by any ordinary means while the Indelible has a body. Once its body is destroyed, and until it reforms, inscriptions there can be struck out as usual. If the last record is erased, the Indelible dies and Nothing Fades wears off over 1d10 days. A person still under Nothing Fades remembers even names erased from the stone."

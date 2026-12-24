@@ -7,7 +7,7 @@ blurb: "The time-witches of the Stillness: mortals bred to a Time affinity by ge
 tags: ["playable"]
 relations:
   - { rel: cosmology, kind: attunedTo,    target: "magic-time", note: "an Izzus affinity deepened over generations of dwelling in the Stillness breach; overlay, not fusion" }
-  - { rel: culture,   kind: originatedIn, target: "1806",        note: "arose in the Forest of Statues, in and around the permanent Izzus breach called the Stillness" }
+  - { rel: culture,   kind: originatedIn, target: "manual-mphbzhol-zkrha", note: "arose in the Forest of Statues, in and around the permanent Izzus breach called the Stillness" }
 review:
   aiWritten: false
   action: keep
@@ -19,9 +19,9 @@ Izzus answers a particular cast of feeling: patience, foreboding, regret, the ki
 > The forest does not kill the hurried out of malice. It kills them because they will not feel where their foot is going. Stand still long enough and the slow places announce themselves. Everyone who dies in here died in a hurry.
 > — a Sevra guide, to a party bound for the deep zone
 
-The oldest Sevrai are old in a way that needs explaining, because it is not what it looks like. Ciri, the most storied of them, has been alive by the outside world's calendar for close to four centuries, though by her own body's reckoning she has lived only a fraction of that. She is not deathless, and she has worked no magic to lengthen herself. She has spent those centuries in the slow heart of the Stillness, the deep zone where a year outside passes in a handful of days within, and her body has run through a long but mortal span of its own slow time while the world raced ahead of her. This is the same thing the Salt Tomb does to a block of salt, worked on a living woman instead of a wall. Carry a Sevra elder out of the breach and from then on they keep the world's rate like anyone. The slowness was never in them. It was in the ground they stood on.
+The oldest Sevrai are old in a way that needs explaining, because it is not what it looks like. Ciri, the most storied of them, has been in the forest by the outside world's calendar for close to four centuries, though by her own body's reckoning she has lived there for only about 1,600 days. She is not deathless, and she has worked no magic to lengthen herself. She came in as an older woman and has spent those centuries in the slow heart of the Stillness, the deep zone where a year outside passes in about four days within, and her body has kept that slow time while the world raced ahead of her. This is the same thing the Salt Tomb does to a block of salt, worked on a living woman instead of a wall. Carry a Sevra elder out of the breach and from then on they keep the world's rate like anyone. The slowness was never in them. It was in the ground they stood on.
 
-> Ciri keeps a water-clock in the deep zone, a thing of brass bowls she carried in centuries ago. It has not finished draining the first bowl. She watches it the way other people watch a fire. By the clock she is four days into the year she arrived. By every calendar outside the Forest the kingdom that sent her has fallen and been forgotten, and she has outlived the language its envoys spoke.
+> Ciri keeps a water-clock in a pocket slower than the one she lives in, a thing of brass bowls she carried in centuries ago. It has not finished draining the first bowl. She watches it the way other people watch a fire. By the clock she arrived four days ago. By every calendar outside the Forest the kingdom that sent her has fallen and been forgotten, and she has outlived the language its envoys spoke.
 
 When a Sevra dies, they die as mortals die. Each of the three strands returns to its road, the soul rising to the Astral, the shadow settling into Malstaris, the spirit lasting in Celestia only as long as the name is spoken, and the time-affinity simply ends, the way warmth leaves a body. Nothing lingers. No remnant walks a road at dusk; no figure stands in a doorway out of its proper hour. This is the line that separates the Sevrai from the Hourbound, and it runs deeper than the family resemblance lets on. An Hourbound has Izzus fused into its threads, worked into the very strands that meter a life, so that when it dies the roads run at the wrong rate and strand a remnant out of its own moment. A Sevra's affinity is laid over the threads, not into them. It is borrowed, not bound. The slowness they live by belongs to the breach and stays in the breach. What dies is a mortal who happened to live somewhere strange, and a mortal's death runs the same in the Forest of Statues as it runs anywhere.
 
@@ -53,8 +53,8 @@ ENDONYM — PROVISIONAL coinage. "Sevrai" (collective; one Sevra) is a free coin
 sheet for this people (none exists for the Stillness / Forest of Statues). Gloss intent: "those who keep
 the slow hour." Phonology chosen soft and drawn-out (s/v, long e/a) to read against the hard-stop Korrun
 register, fitting a patience/Izzus people. No collision found in content/codex/entities (grep). Outsider
-label "time-witches" is the EXISTING canon term (elder-wilds.md) and is kept prominent; Sevrai is the
-endonym. Flag for the lead: if a Stillness/Aboyinzu onomastics sheet is later authored, retune.
+label "time-witches" is the EXISTING canon term (forest-of-statues.md) and is kept prominent; Sevrai is the
+endonym. Flag for the lead: if a Stillness onomastics sheet is later authored, retune.
 
 §8 PLACEMENT (death-by-degree, affinity-overlay cell — fills Time's last empty §8 cell per wave5 plan):
 - Affinity-overlay, same class as Neferati (race-neferati) / Korrun (race-korrun): standard strand set
@@ -74,18 +74,17 @@ endonym. Flag for the lead: if a Stillness/Aboyinzu onomastics sheet is later au
 
 LONGEVITY = LOCAL RATE, not life-extension (honors the Izzus locked limit, magic-time / design §3.2/§8).
 Ciri and the eldest dwell in the deep-slow zone of the Stillness where the local rate runs slow; by the
-OUTSIDE calendar they are centuries old, but their bodies have run a normal mortal span of their own slow
-time. Same mechanism as the Salt Tomb (id 3816) imprinted on a living person instead of a wall. Explicitly
+OUTSIDE calendar they are centuries old, but their bodies have kept their own slow time. Ciri entered as an
+older woman and has lived about 1,600 days since, four to each outside year. Her water-clock stands in a slower
+pocket, where four days have passed in the same four centuries. Same mechanism as the Salt Tomb (id 3816) imprinted on a living person instead of a wall. Explicitly
 NOT cosmic, NOT deathless, NOT history-reaching: carried out of the breach, a Sevra keeps the world's rate
-like anyone. This REFRAMES the legacy elder-wilds.md Ciri text (which had her experiencing centuries while
-decades passed outside — incoherent for longevity and not local-rate-clean); the coherent reading is the
-inverse and is the one authored here and in the elder-wilds rewrite.
+like anyone. The same reading is on forest-of-statues.md.
 
 §5 COST = EMOTIONAL TOLL (fixes the legacy "a piece of their soul" price). Teaching/working the breach
 costs the Kethic emotional toll (design §5): the practitioner is emptied of the Izzus register they pour
 out, numb for days; sustained overreach is affective burnout (the "permanently turned toward a then"
 elders). NO literal soul extraction. The race-side prose states this directly ("not a piece of the soul...
-spent in their hearts"); elder-wilds.md carries the reciprocal fix on the Stillness/Ciri section.
+spent in their hearts"); forest-of-statues.md says the same in its Ciri section.
 
 CIRI — folded in as a named historical Sevra (longevity via local-rate, teaching-toll via §5). She is
 named in prose; no person-entity authored (matches the unnamed/named-speaker latitude). If a person-Ciri
@@ -93,10 +92,9 @@ entity later exists, the lead should reconcile.
 
 EDGES (one direction, authored on this more-specific entity; reverse computes):
 - cosmology/attunedTo → magic-time (the navigable Time link; note marks overlay-not-fusion).
-- culture/originatedIn → "1806" (Elder Wilds; the Stillness sits in its Forest of Statues). Mirrors the
-  Korrun originatedIn→"927" pattern (region id, not a sub-zone — Forest of Statues is not its own entity).
+- culture/originatedIn → manual-mphbzhol-zkrha (Forest of Statues, in Adron). It pointed to the Elder Wilds (1806)
+  before the forest was placed where the map paints it.
 - NO subraceOf (own race entity, like Korrun; "witches and hags" is an outsider label, not a lineage).
-- NO reverse edge on elder-wilds.md or magic-time (one-direction discipline). elder-wilds reciprocates in
-  PROSE only.
+- NO reverse edge on magic-time (one-direction discipline).
 
 No scholar attribution used (approval-gated); all assertions stated directly.

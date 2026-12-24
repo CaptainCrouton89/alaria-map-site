@@ -8,7 +8,7 @@ zoomLevel: 3
 tags: ["state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L541"]
 relations:
-  - { rel: spatial, kind: borders, target: "864", note: "fortified frontier; Ubrik silvertongue refugees flee into eastern Camaran" }
+  - { rel: spatial, kind: borders, target: "864", note: "fortified frontier; refugees from Ubrik flee the silvertongues into southwestern Camaran" }
   - { rel: spatial, kind: borders, target: "710" }
   - { rel: spatial, kind: borders, target: "479", note: "giant-inhabited basin on the eastern frontier" }
   - { rel: spatial, kind: within, target: "9000" }

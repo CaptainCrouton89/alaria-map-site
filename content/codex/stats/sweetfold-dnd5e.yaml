@@ -8,7 +8,7 @@ defense:
   acSource: "natural armor"
   hp: 76
   hitDice: "9d10 + 27"
-  speed: { walk: 10 }
+  speed: { walk: 0 }
 abilities: { str: 18, dex: 8, con: 16, int: 4, wis: 12, cha: 6 }
 saves: { con: 5 }
 skills: { stealth: 3, perception: 3 }
@@ -28,6 +28,6 @@ actions:
   - name: "Multiattack"
     text: "The sweetfold makes two Frond attacks."
   - name: "Frond"
-    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage. If the target is a Large or smaller creature, it must succeed on a DC 14 Strength saving throw or be grappled (escape DC 14)."
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage. If the target is a Large or smaller creature, it must succeed on a DC 14 Strength saving throw or be grappled (escape DC 14) and pulled into the sweetfold's space."
   - name: "Smother"
     text: "One creature grappled by the sweetfold takes 14 (3d6 + 4) bludgeoning damage and, if it has no remaining breath, begins to suffocate as the mat seals over its face."

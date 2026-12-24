@@ -23,13 +23,13 @@ languages: ["—"]
 cr: 7
 traits:
   - name: "Purge Seal"
-    text: "Creatures marked by Debtpurge cannot teleport while marked. At the start of its turn, Debtpurge can shift one marked creature 10 ft. toward the nearest dead-end corridor of its choice and make it unable to take reactions until end of turn."
+    text: "A debtor is a creature marked in the ledger of the shrine that sent the Debtpurge. None of the Debtpurge's attacks makes a creature a debtor, and neither does the scent of a blood debt. A debtor cannot teleport while the Debtpurge is hunting it. At the start of its turn, Debtpurge can shift one debtor it can see 10 ft. toward the nearest dead-end corridor of its choice and make it unable to take reactions until end of turn."
   - name: "Contract Lock"
     text: "When Debtpurge hits two different creatures with the same turn, it automatically gains resistance to one source of damage of its choice until the end of its next turn."
 actions:
   - name: "Multiattack"
     text: "Debtpurge makes two Chain Clamp attacks."
   - name: "Chain Clamp"
-    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) necrotic damage, and the target is pinned by a debt line. While pinned, the creature's speed is 0 until the end of its next turn."
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) necrotic damage, and the target is pinned by the chain, whether or not it is a debtor. While pinned, the creature's speed is 0 until the end of its next turn."
   - name: "Debt Pulse"
-    text: "*Ranged Spell Attack:* +5 to hit, range 30 ft., one marked creature. *Hit:* 12 (3d6 + 2) psychic damage, and the creature loses 2d6 hit points of temporary hit points if it has any."
+    text: "*Ranged Spell Attack:* +5 to hit, range 30 ft., one debtor. *Hit:* 12 (3d6 + 2) psychic damage, and the creature loses 2d6 hit points of temporary hit points if it has any."

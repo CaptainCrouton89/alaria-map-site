@@ -3,7 +3,7 @@ id: "race-dwarf-carillon"
 name: "Carillon"
 entityType: race
 entityCategory: culture
-blurb: "Artisan-academic dwarves of Urok's southwestern coast whose twin city-states devoted themselves to music, theater, jewelry, and magical enchantment."
+blurb: "Dwarves of southwestern Urok whose two city-states are devoted to music, theater, jewelry, and magical enchantment."
 tags: ["playable"]
 relations:
   - { rel: culture, kind: subraceOf, target: "race-dwarf" }
@@ -15,14 +15,19 @@ review:
   aiWritten: false
   action: keep
 ---
-The Carillon are a people of the dwarf, not a separate lineage — a community shaped by tradition and craft, not biological divergence. Where most dwarves measure wealth in ore and depth, the Carillon measure it in mastery. Their civilization occupies two city-states along the southwestern coast of Urok, sheltered by the Pearly Mountains and watered by the Maun and Peonie rivers — a stretch of coast mild enough for flowering trees and self-serious enough for opera. They arrived at their current preoccupations through a logic that is entirely dwarven: if a thing is worth doing, it is worth doing with the rigor of a military campaign and the precision of metallurgical assay.
+The Carillon are of the same stock as other dwarves. Their traditions and their craft set them apart. Most dwarves measure wealth in ore and the depth of their mines. The Carillon measure it in how well a person has mastered an art. They live in two city-states in southwestern Urok, Maun and Wisgarrd, which stand in the hills above Beauty Bay. The Pearly Mountains shelter this stretch of coast, and the Maun and Peonie rivers water it. The climate is mild enough for flowering trees, and the people take themselves seriously enough to stage opera. They came to the arts by dwarven reasoning: anything worth doing should be done with the rigor of a military campaign and the precision of a metal assay.
 
-Maun is as much heard as seen. Students from the School of Music and Theater practice at all hours from every window and courtyard, and the city's ambient sound on any given morning is somewhere between festival and catastrophe — a hundred instruments working through a hundred exercises, occasionally colliding into something accidentally beautiful. Visitors tend to have strong feelings about this within the first day. Maun's master composers regard the noise as productive ferment; the city's permanent residents have developed selective hearing refined over generations.
+A visitor hears Maun as much as sees it. Students from the School of Music and Theater practice at all hours, in every courtyard and at every window. On any given morning a hundred instruments are working through a hundred different exercises. The result is usually somewhere between a festival and a catastrophe, though now and then a few of the players fall into something beautiful by accident. Visitors tend to have strong feelings about the noise by the end of their first day. Maun's master composers think it helps their students produce new work. The permanent residents come from families that have lived with it for generations, and they have learned not to hear it.
 
-Wisgarrd, perched where the Peonie meets the bay, houses the School of Jewelry and its companion tradition of gem-enchantment. The Book of Gems — a catalog of every known stone's magical properties, kept in seven copies across the city's workshops — is the closest thing Carillon culture has to a sacred text. The peonie bloom appears everywhere in Wisgarrd's craft motifs: in the faceting angles of cut stones, in the decorative elements of enchanted settings, in the borders of workshop guild marks. The Carillon maintain mandatory military service traditions that their neighbors find surprising given the aesthetic reputation; the Carillon themselves find the surprise surprising.
+Wisgarrd stands on the Peonie River in the foothills, about twenty miles north of the bay. It is home to the School of Jewelry, which also teaches the enchantment of gems. The closest thing the Carillon have to a sacred text is the Book of Gems, which catalogs the magical properties of every known stone. Seven copies are kept in workshops across the city. Wisgarrd's jewelers work the peonie bloom into nearly everything they make. It sets the angles at which they facet stones, decorates their enchanted settings, and borders the marks of the workshop guilds.
 
-The rivalry between Maun and Wisgarrd is complicated in the way that all long-standing sibling rivalries are complicated — real affection underneath a genuine competitive structure, each city maintaining that the other's art is easier. They are both wrong, and both know it, and neither will say so.
+Military service is mandatory among the Carillon. Their neighbors, who know them for music and jewelry, are often surprised to learn this, and the Carillon cannot see why.
+
+Maun and Wisgarrd compete in earnest, and they are also fond of each other. Each city insists that the other's art is the easier one. Both are wrong and both know it, but neither will admit it.
 
 #### Aspects
 - Excellence is a technical problem
 - The rivalry sharpens both edges
+
+<!-- author-notes -->
+- The painted map puts Wisgarrd inland on the upper Peonie, about twenty miles north of Beauty Bay, and Maun inland on the upper Maun River. The earlier text placed Wisgarrd where the Peonie meets the bay and both cities along the coast. Wisgarrd's own page (4485) also has it inland, in the foothills.

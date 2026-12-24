@@ -27,21 +27,21 @@ On a clear day the titan's face is visible in the center of the cliff from miles
 
 ### Velkoreth the Watchful
 
-Titans were colossal beings that walked Alaria before the God War. Nabuhe oral histories describe the last days of this one. Velkoreth fled south at the height of the God War, chased by forces that no longer exist, and was killed in battle here. Magical cold froze the body where it fell against the volcanic rock, and that cold still radiates from the bones. The skull and upper torso fused with the basalt, and both look as though they have turned to stone.
+Titans were colossal beings that ruled Alaria until the Ezz Rift, 12 million years ago, drove most of them to kill themselves or flee. Velkoreth was one of the rare survivors, and lived until the God War, about 75,000 years ago. Nabuhe oral histories describe its last days. Velkoreth fled south at the height of the God War, chased by forces that no longer exist, and was killed in battle here. Magical cold froze the body where it fell against the volcanic rock, and that cold still radiates from the bones. Rock has since grown over the skull and upper torso, so both look as though they have turned to stone. The bone underneath has not decayed.
 
-Velkoreth's heart is still decaying, very slowly, deep inside the mountain. Its life force seeps out and crystallizes as Frostfire, the fuel the Nabuhe harvest and the only dependable heat in Venalthier. The supply is finite. When it runs out, Velkoreth will be fully dead. Until then the titan is frozen partway between life and death.
+Velkoreth's heart is still decaying, very slowly, deep inside the mountain. Its life force seeps out and crystallizes as Frostfire, the fuel the Nabuhe harvest and the only dependable heat in Venalthier. The supply is finite. The cold has kept parts of the body alive since Velkoreth died in battle. When the last of the heart decays, no more Frostfire will form.
 
-The Nabuhe have the Frostfire by a pact their ancestors made. In return they watch the body and make sure nothing disturbs it. They keep the titan secret because other things remember the God War, and if one of them learned that Velkoreth was not quite dead, it might come to finish the killing.
+The Nabuhe have the Frostfire by a pact their ancestors made. In return they watch the body and make sure nothing disturbs it. They keep the titan secret because other things remember the God War, and if one of them learned that part of Velkoreth's heart still lived, it might come to destroy it.
 
 ### The Eye
 
 The eye socket is a hollow about 100 feet across, and the titan's eye is still in it, partly liquid. Visitors find a warm pool. The vitreous fluid inside the eye has mixed there with meltwater and with tears that still seep from ducts in the surrounding bone. The warmth comes from the same slow decay that makes Frostfire, and the eye itself is still alive.
 
-Anyone who drinks from the Eye receives fragments of Velkoreth's memories. The titan was called the Watchful because it observed everything, and it had been gathering knowledge for thousands of years before the God War. A drinker might see an ancient battle, the rise and fall of a civilization, or the faces of beings that no longer exist. Many are overwhelmed. Some come away speaking languages no one recognizes, or describing places that are gone.
+Anyone who drinks from the Eye receives fragments of Velkoreth's memories. The titan was called the Watchful because it observed everything, and it had been gathering knowledge for millions of years before the God War. A drinker might see an ancient battle, the rise and fall of a civilization, or the faces of beings that no longer exist. Many are overwhelmed. Some come away speaking languages no one recognizes, or describing places that are gone.
 
 Adults who survive the experience gain real knowledge, such as historical facts, forgotten techniques and the locations of buried things. They also carry the titan's memories alongside their own from then on, which enriches some of them and drives others mad. The Nabuhe forbid their children to go near the Eye because a child's mind cannot hold what Velkoreth saw.
 
-Reaching the Eye means climbing about 400 feet straight up, over fractured bone that looks like basalt. The Nabuhe maintain a hidden route for their own use. Outsiders have to find their own way.
+Reaching the Eye means climbing about 400 feet straight up, over fractured basalt with the bone showing through in places. The Nabuhe maintain a hidden route for their own use. Outsiders have to find their own way.
 
 ### Getting there
 
@@ -61,3 +61,4 @@ Only the birds live on the cliff. Insects cannot survive here, and mammals never
 
 <!-- author-notes -->
 - The skull looks like stone where it has fused with the basalt. The earlier text said it had petrified, but titan bone does not decay or weather (magic-titan-blood-bones, `Titan bones`).
+- Velkoreth is a rare titan that survived the Ezz Rift and died in the God War. The titans as a people ended at the Rift (era-age-of-titans, magic-titan-blood-bones). Its years of watching are now millions, which lets it have witnessed the binding of Keth-Vorun (akratian-plateau).

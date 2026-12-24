@@ -52,7 +52,7 @@ Reaching Nyavminthk Castle requires crossing miles of Terrogone hunting ground, 
 
 Known approaches:
 
-- **Overland from the west**: Follow the Tasqh Evikkris river as far south as possible, then cut east across open savanna. Estimated three days of travel through active Terrogone territory.
+- **Overland from the west**: Follow the Tasah Evikktus river as far south as possible, then cut east across open savanna. Estimated three days of travel through active Terrogone territory.
 - **Through the Forest of Avarice**: Enter the forest from the Deadloop coast and navigate west, emerging onto the plains closer to the castle. Trades Terrogone danger for whatever hunts in the forest.
 - **Aerial approach**: Theoretically possible for those with flight magic or tamed flying mounts. The Terrogones can't pursue into the sky, but landing near the castle puts you in the middle of their territory with no easy retreat.
 

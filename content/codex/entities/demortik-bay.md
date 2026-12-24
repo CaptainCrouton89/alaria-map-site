@@ -2,7 +2,7 @@
 id: "4389"
 name: "Demortik Bay"
 entityType: water
-blurb: "The western arm of the Gulf of Norag curves around a jungle cape topped by Demonwatch—a darkstone palace visible from miles out to sea."
+blurb: "An inlet of the Gulf of Norag on the Ishnit coast northeast of Demonwatch, where even sharks turn away at the mouth."
 coordinates: [136, 327]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L249"]
@@ -14,8 +14,13 @@ review:
 relations:
   - { rel: spatial, kind: within, target: "2825" }
 ---
-The western arm of the Gulf of Norag curves around a jungle cape topped by Demonwatch—a darkstone palace visible from miles out to sea. Sailors call this inlet Demortik Bay, a corruption of "demon-tide bay," and avoid it religiously.
+Northeast of the cape where Demonwatch stands, the Gulf of Norag cuts into the jungle coast. Sailors call this inlet Demortik Bay, a corruption of "demon-tide bay," and avoid it religiously.
 
 The waters here are unnaturally still. Fish avoid the bay. Even sharks turn away at its mouth. Local Naruaghin believe the demons confined to Demonwatch have poisoned the water with their presence, tainting it spiritually if not literally. Whether true or superstition, vessels that anchor in Demortik Bay report crew nightmares, equipment failures, and occasionally crew members who walk into the water and don't return.
 
 The bay would make an excellent harbor if anyone were foolish enough to use it.
+
+<!-- author-notes -->
+Possible answers: what sickens the bay (`demonwatch` gives these in full.)
+The seven demons in Demonwatch reach sleeping crews through the Psywinds.
+A black silt washes out of the palace drains and along the shore, and settles in the still water of the inlet.

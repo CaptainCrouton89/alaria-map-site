@@ -67,3 +67,6 @@ FOOD-WEB (highland cluster): takes what lies down — the brennox calves and tra
 STATBLOCK: sweetfold-dnd5e.yaml, CR4. mods/saves(con5)/skills(stealth3 expertise, perc3)/HP(76≈9d10+27)/passive(13)/Lure DC13(=8+2+3 CON)/grapple DC14(=8+2+4 STR), fire vulnerability, computed by hand; statlint --strict clean.
 
 PROSE PASS. The tableland road hook keeps the original descendants among the survivors. triuci.md dates the fall to a few years ago but says the cities had stood for centuries, and xeltri-plateau.md (3888) says the giants scattered the surviving population. The sentence on the ogres keeping sweetfold in check is this page's own blurb and originatedIn note, moved into the body.
+
+CHANGED FACTS.
+- The statblock's speed is now 0, because a patch creeps only a few feet a season.

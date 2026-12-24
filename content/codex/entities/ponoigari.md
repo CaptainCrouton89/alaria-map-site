@@ -17,7 +17,7 @@ Ponoigari is the capital of Kadroka, built around, upon, and into the petrified 
 
 ### Layout
 
-The city spreads outward from the dragon in roughly concentric rings. At the center is the Dragon District, which is the dragon's body itself and the palace complex built into it. The government offices, the treasury, and the quarters of the dragon's closest servants are here. Access is restricted, and an elite guard called the Stillwatch controls the entrances.
+The city spreads outward from the dragon in roughly concentric rings. At the center is the Dragon District, which is the dragon's body itself and the palace complex built into it. The government offices, the treasury, and the quarters of the dragon's closest servants are here. Access is restricted, and an elite guard called the Stoneguard controls the entrances.
 
 Around it lies the Inner City, a wealthy residential area where the naga advisors and prominent human families have their homes near the major temples. Streets are well maintained, patrols are frequent, and the dragon looms over everything.
 
@@ -49,15 +49,15 @@ All authority in Ponoigari comes from Melekas, who stays out of day-to-day admin
 
 A council of advisors handles the practical work. Most are naga, though prominent humans sit on it too. The council interprets the dragon's will, manages taxation, oversees the military, and generally keeps the city running. Any advisor who loses the dragon's favor is quickly replaced.
 
-### The Stillwatch
+### The Stoneguard
 
-The Stillwatch is the city's elite guard and serves the dragon directly. Its members are extensively vetted before they are chosen, they are fanatically loyal, and those who betray the dragon are punished with inventive cruelty. They guard the Dragon District, protect the approaches to the palace, and act for Melekas throughout the city.
+The Stoneguard is the city's elite guard and serves the dragon directly. Its members are extensively vetted before they are chosen, they are fanatically loyal, and those who betray the dragon are punished with inventive cruelty. They guard the Dragon District, protect the approaches to the palace, and act for Melekas throughout the city.
 
-In combat, the Stillwatch trains to coordinate with the dragon's fire. They know exactly how far Melekas can reach, how to herd enemies into that range, and where to shelter while flame washes over their own positions. Anyone attacking Ponoigari has to fight the guards and the dragon at the same time, and the dragon cannot be flanked and does not miss.
+In combat, the Stoneguard trains to coordinate with the dragon's fire. They know exactly how far Melekas can reach, how to herd enemies into that range, and where to shelter while flame washes over their own positions. Anyone attacking Ponoigari has to fight the guards and the dragon at the same time, and the dragon cannot be flanked and does not miss.
 
 ### Economy
 
-The city sits where the route from the Dalizi Confederation, east over the mountains, meets the route from the forest territories to the north. The Tytheri blockade closes the sea to Kadroka, so its trade moves overland, and goods keep flowing through the capital.
+The city sits where the trade route from the Dalizi Confederation, east over the mountains, meets a local road from the forest territories to the north. The Tytheri blockade closes the sea to Kadroka, so its long-distance trade comes over the eastern passes. The northern road carries only what Kadroka and its nearest neighbors sell each other. Goods from both keep flowing through the capital.
 
 Government salaries, military pay, and the dragon's household expenses put a great deal of money into the local economy. The city's artisans are known for Kadrokan leatherwork and metalwork, which they sell both at home and for export.
 
@@ -73,7 +73,11 @@ In return they get genuine security. The Tytheri raids that devastate frontier s
 
 Everyone in Ponoigari knows the dragon is dying. The petrification that trapped Melekas eight hundred years ago is still spreading, at a rate of inches per decade, and the line where living scale meets dead stone is visibly higher each generation. The dragon's neck moves a little less freely than it did a century ago, and the foreleg responds a little more slowly.
 
-Melekas has perhaps four or five centuries before the head goes still. The dragon knows this, and so do its advisors. The council, the Stillwatch, and the city's defense all depend on Melekas, and people across the city wonder what will happen to Kadroka when the dragon can no longer speak.
+Melekas has perhaps four or five centuries before the head goes still. The dragon knows this, and so do its advisors. The council, the Stoneguard, and the city's defense all depend on Melekas, and people across the city wonder what will happen to Kadroka when the dragon can no longer speak.
 
 <!-- author-notes -->
 Central Aboyinzu gives the size of each eye more precisely and identifies the Agony Stones as the cause of the petrification. The comparison with mobile dragons concerns paid access to Melekas.
+
+Changed: the northern route is local. Long-distance trade uses the eastern passes, as in Ramakemizi Mountains.
+
+Changed: the elite guard was called the Stillwatch, which is also the name of a creature (creature-stillwatch). It is now the Stoneguard.

@@ -38,7 +38,7 @@ Not everything in the jungle is Naruaghin. The Elnir live here as well, never in
 
 ### The southern cape
 
-The worst corner of the Ishnit is older than either dragon. Demonwatch stands on the southern cape, a darkstone palace holding seven deathless demons that three centuries of confinement have held but never broken, and the water curled around it, Demortik Bay, has gone foul enough that fish abandon it and anchored crews do not all wake. The South Naruaghin work that shore quickly and never after dark. Both the palace and the bay keep their own entries; for the jungle as a whole, the cape is simply the one direction even the Naruaghin refuse to press.
+The worst corner of the Ishnit is older than either dragon. Demonwatch stands on the southern cape, a darkstone palace holding seven deathless demons that three centuries of confinement have held but never broken, and the water in Demortik Bay farther northeast along the same coast has gone foul enough that fish abandon it and anchored crews do not all wake. The South Naruaghin work that shore quickly and never after dark. Both the palace and the bay keep their own entries; for the jungle as a whole, the cape is simply the one direction even the Naruaghin refuse to press.
 
 ### Edges
 

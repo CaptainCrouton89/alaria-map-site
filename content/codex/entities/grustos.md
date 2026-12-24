@@ -71,3 +71,19 @@ Adventurers keep going in to find out what it is. Nearby Belén lives on the mon
 
 <!-- author-notes -->
 The painted map places Sopona Fia beside San Isidrio, well east of Enuau Kemjallb, rather than at the foot of its towers. The Light leyline crosses the city and continues east into Qintas. The distinction between visiting herders and other giants matters because Gorgers also use the pass. The descriptions of the grafts and the eagle bond follow Aciabro and Enuau Kemjallb respectively.
+
+Possible answers: What destroyed Skyloft Castle, and is still in it?
+
+One of Xynoth's thread-binders. He was sent to take the castle for the giants buried in its crypt, so that Chaal Nazzerox could raise them. The garrison brought the keep down on him and on themselves. He is undead and still trapped in the lower levels, along with the corpses he had already raised, and some of them are giants. An expedition that cleared the right passage would let them all out near Belén.
+
+A demon. The builders raised the keep over an older circle of titan-bone. The Ederhi had bound a demon there before the Blight of Arcanus. A careless repair cut the part of the inscription that gave the demon orders, and it broke the castle apart. The collapse buried it in the lower levels. Cutting the anchor clause would send it home (see magic-demon-binding). Treasure hunters are already prying titan-bone out of the circle to sell in Belén, and they do not know which pieces matter.
+
+The river. The Tasah Evikktus wore away the rock under the keep, and the castle fell in one night on everyone inside. The water still runs through the lower levels and still brings down masonry. The magical effects come from the belongings of the castle's mages, which the current keeps uncovering. What people see moving is guides from Belén, who keep the stories going because the town lives on visitors.
+
+Possible answers: What watches travelers in the Sobrevire?
+
+Soldiers. Grustos and Qintas each keep a hidden post in the middle of the forest, and each denies it, because admitting to one would restart the argument over who owns the land. Their patrols follow anyone who leaves the road. Travelers who come too close are put to sleep with a drugged dart and carried back to the road, which accounts for the missing hours.
+
+A fae court. The middle of the forest has never been cut, and Faesong has pooled there long enough to form one. People who come near it lose the will to go anywhere and sit for hours without noticing. If either state sent woodcutters into the middle, the court would start killing them.
+
+Nothing does. The forest is dense, the paths are bad, and people who are lost lose track of time. The woodcutters and the vintners both spread the stories, because both of them work farther into the middle than their own states know.

@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Ikvanel cohered as the Ianovko pixies developed the prank-as-status-economy and the Luma grove-libraries added their own register of layered deceptions to the practice, and the two traditions discovered they were two sides of the same patron.
 
-**Worshipped by:** The Ianovko in their dispersed diaspora and the Luma at their grove-libraries. Pixie street-tricksters across half a dozen cities keep him without naming him in writing, on the theory that to write a trickster's name is to give the rival pranksters a target. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Ianovko in their dispersed diaspora and the Luma at their grove-libraries. Pixie street-tricksters across half a dozen cities keep him without naming him in writing, on the theory that to write a trickster's name is to give the rival pranksters a target.
 
 Status, on the Ianovko account, is not the wit of a lie but its *audacity*. A clever lie that fools one mark is a small thing. A lie that should not fool anyone but does, and that gets larger every time it is repeated, and that ends with a city council formally appropriating funds for a building that does not exist, is a great thing — and Ikvanel is the patron of the great-thing's calibration: how large a prank can be made before it collapses under its own weight, and how to time the collapse so the prankster is somewhere else when it happens. The Luma grove-libraries study the question academically. The Ianovko study it by trying.
 

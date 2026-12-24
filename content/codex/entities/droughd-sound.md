@@ -16,7 +16,7 @@ Droughd Sound is the central arm of Turquish Bay, a sheltered inlet on Ve's nort
 
 ### Geography
 
-Droughd Sound extends roughly fifteen miles inland from Turquish Bay proper, narrowing gradually from its wide mouth to the river delta at its head. The water is shallow—rarely exceeding forty feet—with sandy bottom and minimal tidal variation. Ships approaching Orangeport follow a dredged channel to avoid the sandbars that shift with seasonal floods from the Golden River.
+Droughd Sound runs roughly fifty miles from the narrows to Orangeport. The narrows, where it opens off Turquish Bay, are about eighteen miles across, and the water widens again inside them before it reaches the river mouth. The water is shallow—rarely exceeding forty feet—with sandy bottom and minimal tidal variation. Ships approaching Orangeport follow a dredged channel to avoid the sandbars that shift with seasonal floods from the Golden River.
 
 The sound's western shore is low-lying marshland, uninhabited and prone to flooding. The eastern shore rises more steeply, with the Bluffs district of Orangeport occupying the higher ground. The southern shore, where the Golden River enters, hosts Orangeport's main docks and commercial district.
 
@@ -37,3 +37,6 @@ Ships flying certain flags pay reduced rates. Ships carrying Orange Flake for Ha
 The town of **Orangeport** dominates Droughd Sound's southern shore, existing entirely because of the sound's position as the Golden River's outlet.
 
 See Orangeport for full details.
+
+<!-- author-notes -->
+- Measured on the map: about 48 miles from the narrows to the mouth of the Golden River (it was fifteen), and about 18 miles across the narrows.

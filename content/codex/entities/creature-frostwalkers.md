@@ -27,7 +27,7 @@ Most frostwalkers appear to have been human or dwarven in life, though specimens
 The cold radiates from them. Standing within ten feet of a frostwalker drops the ambient temperature noticeably. Standing within arm's reach risks frostbite from proximity alone.
 
 ### Behavior
-Frostwalkers are drawn to heat. They emerge from the Pale Peaks during the coldest months, when the Shrapnel Strait freezes and provides crossing. They move north in groups of three to twelve, following the warmest paths they can detect, which usually means heading toward settlements.
+Frostwalkers are drawn to heat. They emerge from the Pale Peaks during the coldest months. Some come through the mountain passes that Azanfrain guards. When the Shrapnel Strait freezes, others cross the ice to the west and avoid the fortress. They move north in groups of three to twelve, following the warmest paths they can detect, which usually means heading toward settlements.
 
 When a frostwalker reaches a heat source, it attempts to extinguish it. Fires are smothered. Warm-blooded creatures are killed. Buildings are frozen from the inside out. The frostwalker doesn't eat, doesn't rest, doesn't speak. It simply eliminates heat until there's nothing warm left, then moves on to the next source.
 
@@ -78,7 +78,7 @@ Frostwalker incursions follow predictable patterns tied to the winter freeze:
 
 **Early winter** brings isolated scouts, individual frostwalkers or pairs that test the ice and probe north. The Frostwatch eliminates these before they can identify settlement locations.
 
-**Deep winter**, when the strait freezes solid, brings larger groups. Three to twelve frostwalkers crossing together is typical; larger formations are rare but documented. The Frostwatch maintains constant patrols during this period.
+**Deep winter** brings larger groups, through the passes or over the strait if it freezes solid. Three to twelve frostwalkers crossing together is typical; larger formations are rare but documented. The Frostwatch maintains constant patrols during this period, and the crews it sent west before winter break up the ice on the strait.
 
 **Late winter** occasionally brings mass incursions, dozens of frostwalkers crossing in coordinated waves. These events are rare (roughly once per generation) but catastrophic when they occur. The Frostwatch responds with general mobilization and fire-line defense.
 
@@ -90,3 +90,6 @@ The Fengruk have never determined what triggers mass incursions. They don't corr
 **The Recognition**: A Fengruk veteran recognizes a frostwalker's face, a friend who died on an expedition twenty years ago. The friend is wearing the same gear, carrying the same weapons. What happened to the expedition, and what does this frostwalker remember?
 
 **The Early Crossing**: Frostwalkers have appeared before the strait froze. They walked across the water, and it froze beneath their feet as they moved. This has never happened before. Something has changed in the Pale Peaks.
+
+<!-- author-notes -->
+- Frostwalkers can come north by land through the passes at Azanfrain as well as over the frozen strait (pale-peaks). The page used to give only the strait.

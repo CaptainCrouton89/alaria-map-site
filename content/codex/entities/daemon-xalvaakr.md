@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Seventh Dawn (~1,705 SD). **Cohort: rising.** Acclaimed by Sivakr cells in the first years of the underground retreat, when the surface was still raw in memory and the elves who refused to forget needed a daemon who would carry the wound un-erased.
 
-**Worshipped by:** A minority of Sivakr — the older, underground-faith tradition, pre-dating Tiira by close to a century. The Sivakr state apparatus brands the cult heretical; the cult brands the apparatus a desecration. Both groups continue to live in the same caverns. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** A minority of Sivakr — the older, underground-faith tradition, pre-dating Tiira by close to a century. The Sivakr state apparatus brands the cult heretical; the cult brands the apparatus a desecration. Both groups continue to live in the same caverns.
 
 Xalvaakr was acclaimed nearly a hundred years before Tiira was installed. This is not contested even by the Sivakr ministries that suppress the cult; the dates are in the duel-archives. What is contested is which of the two is the true silver-elf faith. The state position is that Tiira is the proper goddess of Sivakr memory and that Xalvaakr's cult is a pre-statehood superstition the polity has outgrown. Xalvaakr's worshippers reply that they acclaimed their daemon at the moment of greatest grief and that what came later was not a goddess but a manufactured replacement for one.
 

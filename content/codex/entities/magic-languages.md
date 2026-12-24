@@ -22,11 +22,11 @@ Northern Commonfolk is the most widely spoken language in Alaria. It is native t
 
 ### The other trade tongues
 
-Islander runs with the island shipping lanes. It is spoken across Urok, the West Isles, and Mueras, and carries north into Roule and the northwestern reaches of Upoceax. Ylindian holds much of Upoceax, the Free Isles, and western Aboyuinzu. Gorathi began as the speech of Gorath alone; as Gorath has grown its language has traveled with its merchants and its garrisons, and it is now heard well past the old borders.
+Islander runs with the island shipping lanes. It is spoken across Urok, the West Isles, and Mueras, and carries north into Roule and the northwestern reaches of Upoceax. Ylindian holds much of Upoceax, the Free Isles, and western Aboyinzu. Gorathi began as the speech of Gorath alone; as Gorath has grown its language has traveled with its merchants and its garrisons, and it is now heard well past the old borders.
 
 ### Orcish and the bounded tongues
 
-Some peoples never traded their language away. The orcs of northwestern Clueanda keep Orcish, ringed by Commonfolk speakers and unbothered by it. Across the countries of Aboyuinzu the pattern repeats at smaller scale: many speak a tongue that goes no further than their own borders, and a journey of a few days can cross three of them. The tribal states are the same. A language there often belongs to one region and one people, learned by outsiders only when they have a reason to stay.
+Some peoples never traded their language away. The orcs of northwestern Clueanda keep Orcish, ringed by Commonfolk speakers and unbothered by it. Across the countries of Aboyinzu the pattern repeats at smaller scale: many speak a tongue that goes no further than their own borders, and a journey of a few days can cross three of them. The tribal states are the same. A language there often belongs to one region and one people, learned by outsiders only when they have a reason to stay.
 
 ### The old race-languages
 

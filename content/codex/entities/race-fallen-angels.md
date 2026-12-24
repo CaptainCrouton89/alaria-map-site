@@ -11,7 +11,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Fallen Angels are exiles from the star realm, cast down to the material world with their wings clipped so they can never climb back to the lights they came from. Those lights are the titan-glass stars, the great orbs that hang above the Skies, and the angels are the host that dwells within and among them, the same Starborn the Syngers sail beneath but never reach. High above the world, the light-born Sarakiel keep their tower-cities in the bright stars while the shadow-born Xaphkiel war against them, smashing the cores of the orbs and seizing the dead stars they leave behind. The Fallen are the ones that war threw down.
+The Fallen Angels are exiles from the star realm, cast down to the material world with their wings clipped so they can never climb back to the lights they came from. Those lights are the titan-glass stars, the great orbs that hang above the Skies, and the angels are the host that dwells among them, beyond the reach of any Synger's ship. They are a separate people from the Starborn, the elves who tend the stars from inside, and much older. High above the world, the light-born Sarakiel keep their tower-cities in the bright stars while the shadow-born Xaphkiel war against them, smashing the cores of the orbs and seizing the dead stars they leave behind. The Fallen are the ones that war threw down.
 
 The war is older than mortal memory and older than mortal kind, and it was never really about ground. The stars are titan-glass, as old as the titans themselves, and the two hosts took their sides from the two directions the great titan-gods Aurus and Nydus dissolved into as they shed their selves: Aurus toward the soul and its keeping, Nydus toward the shadow and its undoing. The Sarakiel lean to the soul-pole and the Xaphkiel to the shadow-pole, and between those two pulls there has never been a stable middle to stand on. Their quarrel is the same tension the whole cosmos is strung across, only fought out among the stars by beings who refuse to let it rest.
 
@@ -46,3 +46,6 @@ You have a basic attunement to light as a racial feature. Your attacks can be in
 ### Xaphkiel (Shadow-Fallen) — Shadow Born
 **Passive ability.**
 You have a basic attunement to darkness as a racial feature. When in dim light or darkness, you regenerate 2 hit points at the start of each round. Once per combat, you can wrap yourself in shadows, gaining obscurement for one round (attacks against you have disadvantage, and you have advantage on stealth checks). However, bright light causes you discomfort—you have disadvantage on perception checks in bright light.
+
+<!-- author-notes -->
+- The angels and the Starborn are two peoples. The page used to call the angels "the same Starborn", but the Starborn are elves and far younger than the angels' war.

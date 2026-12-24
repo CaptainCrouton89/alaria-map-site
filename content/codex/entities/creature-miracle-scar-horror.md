@@ -16,22 +16,20 @@ review:
   aiWritten: false
   action: keep
 ---
-A miracle-scar horror is what happens when a rite is made with the wrong hunger under a weak seam: the scar itself, given a body and a feeding ring.
+A miracle-scar horror grows from the residue of a failed miracle. A priest cuts a victim at the altar and begins a working in Deoric, asking Sainu to finish it. Sometimes the stone splits under the altar. The power left in the crack takes on a body.
 
-Where Sainu is fed and paid by violence, the miracle-ritual that should still the grid and spare a square can fail. In that second of failure, a rent opens in the underside, and the scar-horror grows out of it. It is made from the residue of the miss, a body-shaped pressure around a dead seam, and it keeps feeding on the same waste until the scar is drained of what it was already too late to save.
+The burning that spares the square is a separate matter. Even if the miracle fails, the guards can still save the square by getting the victim to the brazier and burning them alive. The horror waits along the way.
 
-The miracle-scar horror reaches into a corridor with distance and command. It does not need to bite first. It makes people fail the next two turns of a sacrifice cycle, then draws them to the dead seam where it can feed on what is already too late to retrieve.
-
-It lives in a ring around one broken miracle, three body lengths from the first altar marker and five from the first casualty marker. That ring is why survivors hear warnings before they see the thing: every creature in the ring grows heavy with certainty, then does the wrong thing once, then another time, and never again can name the first wrong thing clearly.
+It can sense the next use of any sacrificial route that passes within 120 feet of it. From sixty feet away it can drag a guard twenty feet toward the crack, terrified and struggling to keep his footing. A guard dragged through fresh blood can die of it. If the horror sees him touch the blood, it can mark him, slowing his steps and making it harder for him to resist the next pull.
 
 ### What it does to a district
-A miracle-scar horror can make an already dangerous altar season collapse. Every failed rite near its ring feeds it, and a guard unit that clears one rite and moves on too quickly keeps the ring hot. The cure is to find the scar and kill the horror at its anchor point. The scar remains after the creature dies and leaks residue for months before it closes, so the district stays dangerous in the short term, but the horror itself is a one-time aberration and does not re-form.
+The horror feeds on the residue each failed miracle leaves behind. Within 120 feet of the crack it is hard to drive off, and it takes only half the usual harm from an ordinary club. Killing it ends the attacks for good. The crack continues to leak for months before it seals.
 
-*The district that refuses an interrupted rite.* A district starts losing the same three offerings in a week, all from the same wall-side altar. The victims are alive on arrival and dead in transit, and the survivors carry no ritual wound except a quiet, repeating fear. The source is a miracle-scar horror around an old failed rite with no sign of current prayer theft, only the silent ring of the dead seam.
+*Three deaths on the way.* In a week three victims have died between the same altar and the brazier. Each time the bearers felt themselves dragged back toward a crack in the stone. Their boots left long scuffs in the blood, all pointing back toward the altar.
 
-*The miracle witness.* A surviving witness says the altar did not fail; the fire burned right through the offering, and everyone left alive. Three hundred paces later, blood coagulates in the air on its own, and a second ring appears. The party that tracks that ring in the stone finds the horror anchored under the first breach, and the only cure is to burn the old ritual mark at both ends and reseat the altar drains before the next watch.
+*The miracle witness.* A witness insists that the last burning worked. The victim was alive when the fire took him. Three hundred paces away a ring of clotted blood has appeared around a second drain. Both drains lead to the crack under the first altar. Blocking them will keep the blood out while the guards hunt the horror.
 
-*The bargain at the brink.* A noble household brings a replacement novice and a fresh witness in one day and tells every guard this is the only way to save the district. Every fresh witness feeds the next cycle. To keep the horror out of the next altar cycle, the rite itself must be re-rooted to a clean seam and every spill sealed before the blood reaches the scar.
+*The bargain at the brink.* A noble household has offered another novice for the fire, on condition that a member of the family witness the cut. The guards know the horror hunts along the route from this altar. The nearest safe altar is outside the family's district, and the guards need someone to persuade its priests to let them use it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -40,12 +38,12 @@ WHAT IT IS / NICHE. CR10 controller for the miracle-scar residue layer. The crea
 
 CANON BASIS. `region-zylogmus-eternus.md` supports the labyrinth-altar framework and the miracle-corridor economy. `daemon-sainu.md` provides the violence/pain pressure that can push residue into unstable scar behavior. `plane-phlethageros.md` explains the under-slab setting where this can occur. No daemon-lineage dependency beyond a maker edge.
 
-DEDUP / "WHAT IT IS NOT". Distinct from `creature-the-clamor.md`, `creature-ashcenser.md`, and `creature-scarhalo.md` by feeding source and mode: Clamor is a prayer-storm on a winded thread, Scarhalo drains spent blessing glow at altitude, this horror eats the physical residue of a failed miracle scar at the altar edge. Distinct from every other Wave 11 batch entry: the horror is locus-bound and long-range controlling, where bloodglut is a swarm, ventbloat is a spitter, goreflense is a skimmer, and altargorge is a carrion-reader.
+DEDUP / "WHAT IT IS NOT". Distinct from `creature-the-clamor.md`, `creature-ashcenser.md`, and `creature-scarhalo.md` by feeding source and mode: Clamor is a prayer-storm on a winded thread, Scarhalo drains spent blessing glow from a nest a hundred feet or less above the site of a miracle, this horror eats the physical residue of a failed miracle scar at the altar edge. Distinct from every other Wave 11 batch entry: the horror is locus-bound and long-range controlling, where bloodglut is a swarm, ventbloat is a spitter, goreflense is a skimmer, and altargorge is a carrion-reader.
 
 EDGE CHOICE. `origin/createdBy → daemon-sainu` as a canonical scar-maker relation for this slot. The creature is not itself a daemon. It is a residual made-being of a miracle event tied to Sainu's domain pressure. `cosmology/inhabits → plane-phlethageros` is true at terrain-level, but this entity's defining truth is scar genesis and residual making, so createdBy is the tighter fit.
 
 REASON IT EXISTS HERE. It exists where a massive altar miracle hit a seam and failed at the same instant: too much pain in too short a route, too much intent in a place that cannot hold the result. The horror is the fixed remnant of that overload.
 
-RESOLUTION BEAT = NONE. The horror is a one-time spawn of a specific miracle failure and can be killed for good at its scar site. The scar itself persists after the creature dies and closes slowly over months, but the horror does not re-form — this is a direct combat kill with a terrain consequence, distinct from the goreflense's cadence-change, the ventbloat's bait-and-relocate, the altargorge's investigation lever, and the bloodglut's simple extermination. The party that kills it inherits a scar that leaks residue until it seals, which is an ongoing hazard but not a second creature.
+RESOLUTION BEAT = NONE. The horror is a one-time spawn of a specific miracle failure and can be killed for good wherever the party catches it. The scar itself persists after the creature dies and closes slowly over months, but the horror does not re-form — this is a direct combat kill with a terrain consequence, distinct from the goreflense's cadence-change, the ventbloat's bait-and-relocate, the altargorge's investigation lever, and the bloodglut's simple extermination. The party that kills it inherits a scar that leaks residue until it seals, which is an ongoing hazard but not a second creature.
 
 NAME. `Miracle-scar Horror` is descriptive with no compound head. Head prohibition from Wave 11 is respected; this is the reserved non-compound slot.

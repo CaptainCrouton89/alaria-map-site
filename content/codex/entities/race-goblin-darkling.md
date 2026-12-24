@@ -16,9 +16,9 @@ review:
   aiWritten: false
   action: keep
 ---
-The Darklings are pitch-black goblins who dwell in the shadowy realm of Lethos, their skin so dark it seems to absorb light itself. These unsettling creatures belong to perpetual darkness, subsisting on a diet of rodents and bats, and they wield an unnatural mastery over shadow itself.
+The Darklings are pitch-black goblins who live in small villages in the jungle of Lethos. The largest is Ohoka, where daylight never reaches the ground. They live mainly on rodents and bats. Every Darkling is born able to call up a darkness that only Darklings can see through. How they live, hunt, and tend the Binding is on [[creature-darklings|their page in the bestiary]].
 
-Unlike other goblins, Darklings are genuinely frightening, their darkness attunement creating impenetrable shadows that only they can see through. They move like living nightmares through their underground lairs, and those who encounter them in the dark rarely live to tell the tale.
+Most peoples find other goblins a nuisance. They are afraid of Darklings. Outsiders who threaten Lethos are seldom seen again. Those who do no harm are watched from the shadows until they leave, and many never learn that anyone was there.
 
 ### The making
 
@@ -27,3 +27,7 @@ Lethos is dark the way deep water is wet, completely and without edges, and the 
 #### Aspects
 - Child of eternal darkness
 - Predator in the shadows
+
+<!-- author-notes -->
+- This page had the Darklings in underground lairs. They live in villages in the jungle, as `creature-darklings` and `lethos` say.
+- It also said few people survive meeting them. `creature-darklings` has them trade at Altimarloch and leave harmless travelers alone, so only those who threaten Lethos disappear.

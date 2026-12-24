@@ -24,7 +24,7 @@ Elves cannot have children with humans, beastmen, giants, or trolls. Gaea grew t
 
 ### Vitals
 - **Size:** Medium
-- **Height:** 5-6.5 feet
+- **Height:** 5-6.5 feet (Rakiten 7-8 feet)
 - **Weight:** 100-180 pounds
 
 ### Heritages
@@ -193,3 +193,4 @@ Like your bat mount, you can navigate by sound. By making small clicking sounds,
 - The Starborn summary used to call them mountain observatory elves. race-elf-starborn.md has them living inside the stars and only visiting the observatories, so the summary now follows that page.
 - Spelling corrected from "Aboyuinzu" to "Aboyinzu", following aboyinzu.md, whose author notes call the other form a typo.
 - The Dark Elves' civilization fell, but the inherited marks and the pull toward the totems persist per race-elf-dark-elves.md. The saltwater limit and the exceptions to the strength of ice-glass follow Sea Blood and Ice-Glass Transmutation below the mechanics marker. The shared seed follows race-elf-ythari.md.
+- The Rakiten are the exception to the height range, at seven to eight feet (race-elf-rakiten).

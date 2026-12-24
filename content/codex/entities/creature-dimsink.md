@@ -21,7 +21,7 @@ A living body sheds warmth onto stone, and a boot leaves scent. Creatures underg
 
 ### What it drinks
 
-A dimsink is attuned to the element of dark, and it gathers shadow around itself the way a dark-shaper does. Near a dimsink, a lantern's flame gutters and the circle of light a party steers by shrinks to nothing. The ooze feeds on that light. It drinks the glow off a torch as readily as the heat off a corpse, and the place where it has fed is left darker and colder, with fewer signs of who passed through.
+A dimsink is attuned to the element of dark, and it gathers shadow around itself the way a dark-shaper does. Near a dimsink, a lantern's flame burns low and gives only a dim glow, and the wider circle of light a party steers by disappears. The ooze feeds on that light. It drinks the glow off a torch as readily as the heat off a corpse, and the place where it has fed is left darker and colder, with fewer signs of who passed through.
 
 It digests flesh when it gets the chance, but it lives mainly on these traces. A cave full of moving, warm-blooded animals keeps it well fed.
 
@@ -35,7 +35,7 @@ Experienced parties pay out a knotted line behind them or keep a tally of the ro
 
 ### The blinded stone
 
-Where a dimsink has fed long and hard, the rock stays blind for a season, even if the ooze is killed. Blinded stone does not hold a trace. A torch set down there throws a smaller ring of light than it should, and a warm hand laid flat leaves no warmth for the next person to feel. Chalk marks and scuffs fade much too fast.
+Where a dimsink has fed long and hard, the rock stays blind for a season, even if the ooze is killed. Rock it has only crept across recovers within a day. Blinded stone does not hold a trace. A torch set down there throws a smaller ring of light than it should, and a warm hand laid flat leaves no warmth for the next person to feel. Chalk marks and scuffs fade much too fast.
 
 Caving crews who work those reaches learn where the blinded patches are and mark their edges on the sound rock around them. Anyone who strays onto one can lose their bearings just as the dimsink's prey did, with no dimsink there to blame. The stone recovers slowly, over months.
 
@@ -45,7 +45,7 @@ Caving crews who work those reaches learn where the blinded patches are and mark
 
 *The blinded shrine.* Pilgrims have found their way through one length of tunnel by feel for generations, following worn handholds and remembered turns. Now they are straying and dying on a path their grandmothers walked blind. A dimsink fed there, and the stone has gone blind behind it. Whoever is hired must find out whether the ooze is still in the tunnel or long gone. Killing it will not restore the stone, and the pilgrims will keep coming in the meantime.
 
-*The dark that follows the lamp.* A merchant is carrying a worked piece of darkstone up from the Denrik coast. He reports that something has been pacing his party in the deep passages, drinking the light from his lanterns one by one, and his guards are down to a single guttering flame. Darkstone gives off its own aura of darkness, which could either attract a dimsink or protect against one. No one in the party knows which, and they will find out before they reach the surface.
+*The dark that follows the lamp.* A merchant is carrying a worked piece of darkstone up from the Denrik coast. He reports that something has been pacing his party in the deep passages and drinking the light from his lanterns, and his guards are walking by a glow that barely shows them their own feet. Darkstone gives off its own aura of darkness, which could either attract a dimsink or protect against one. No one in the party knows which, and they will find out before they reach the surface.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -65,3 +65,15 @@ CANON SAFETY. Pure elemental-attuned biology; no daemon, no lineage, no death-st
 NAME. "Dimsink" — dim (it dims the light) + sink (where light, warmth, and trace go to be lost). Folk/caver register. Head -sink; grep-clean (0 hits; no creature uses -sink as a head — gravewell/welldredge are -well, creature-murkling is -murkling). Deliberately avoided gloam-/murk- prefixes (creature-gloam, creature-murkling already exist) and the -well/-grub/-tick heads (gravewell, brinegrub, stagtick). Slug creature-dimsink and stat id dimsink-dnd5e collision-checked free.
 
 STATBLOCK (dimsink-dnd5e, CR7, PB+3) — hand-computed: STR18(+4) DEX6(-2) CON18(+4) INT3(-4) WIS8(-1) CHA1(-5). HP 152 = 16d10+64 (16×5.5=88, +64; flat=conMod4×16=64 ✓). No proficient saves (ooze). Stealth +1 (dex-2+PB3). passivePerception 9 = 10 + wisMod(-1), no perception skill ✓. Blindsight 60, blind beyond. Pseudopod +7 (str4+PB3), reach 10 (Large). Engulf/escape DC 15 = 8+PB3+str4. Acid immunity (it IS acid); cold resistance (eats heat); standard ooze condition-immunity set. CR7→PB+3, XP 2900. SRD chassis: Black Pudding scaled up + bespoke Light-Drinking/Trail-Eater. Lints clean to 0.
+
+CHANGED FACTS.
+- A lantern near a dimsink keeps a dim flame and loses its outer light, as in the statblock. The page used to say its light shrank to nothing.
+- Stone the ooze has only crossed recovers within a day, and stone it has fed on for a week or more stays blind for a season. The page and statblock now agree.
+
+Possible answers: what the darkstone does in "The dark that follows the lamp"
+
+It attracts the ooze. The dimsink is following the stone's aura and drinks the lanterns only because they are close to it. If the merchant leaves the stone behind, the dimsink settles on it and lets the party go. He will not want to, and whoever comes back for the stone must take it from under the ooze.
+
+It protects the party. The dimsink is following the lanterns and the guards' body heat, and it cannot pick out either one inside the stone's aura. Anyone within a few feet of the unwrapped stone is safe if the lamps are out. The guards keep the stone wrapped at the rear because it frightens them, which leaves most of the party exposed.
+
+It does neither, and there is no dimsink. The stone's aura is dimming the lanterns, and the thing pacing the party is a rival's crew who want the stone. They have noticed the merchant's fear and are staying out of sight until his guards desert him. The party's chalk marks stay on the rock behind them, and a dimsink would have eaten them.

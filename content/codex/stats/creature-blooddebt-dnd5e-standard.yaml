@@ -39,7 +39,7 @@ actions:
   - name: "Multiattack"
     text: "Blooddebt makes two Debt Harrow attacks."
   - name: "Debt Harrow"
-    text: "*Melee Weapon Attack:* +11 to hit, reach 15 ft., one target. *Hit:* 17 (2d10 + 6) slashing damage, and the target gains a debt mark for 1 minute."
+    text: "*Melee Weapon Attack:* +11 to hit, reach 15 ft., one target. *Hit:* 17 (2d10 + 6) slashing damage, and the target is marked with the scent of a blood debt for 1 minute. The scent is not a debt, and a Debtpurge ignores it."
   - name: "Breach of Debt"
     text: "*Melee Weapon Attack:* +11 to hit, one target. *Hit:* 28 (4d10 + 6) necrotic damage, and the target must make a DC 19 Constitution saving throw or be pushed 15 ft. and marked for 1 minute."
   - name: "Apex Contract (Recharge 5–6)"

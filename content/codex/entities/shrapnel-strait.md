@@ -5,16 +5,16 @@ entityType: water
 blurb: "A rock-strewn strait between the central Dragon's Spine and the Pale Peaks. In the coldest winters, creatures from the peaks cross the ice northward."
 coordinates: [375, 572]
 zoomLevel: 4
-tags: ["strait", "geography", "force-leyline"]
+tags: ["strait", "geography"]
 sources: ["all_sections_formatted/Aboyinzu.md#L7974"]
 ---
-The Shrapnel Strait separates the central Dragon's Spine from the Pale Peaks to the south. It is named for the thousands of rock fragments that litter the water. Some are the size of houses, and others are large enough to support small fishing villages. The Fengruk dwarves say the rocks are debris from an explosion that broke the mountains here.
+The Shrapnel Strait runs between the central Dragon's Spine and the Pale Peaks to the south, and the two are joined by land beyond its eastern end. It is named for the thousands of rock fragments that litter the water. Some are the size of houses, and others are large enough to support small fishing villages. The Fengruk dwarves say the rocks are debris from an explosion that broke the mountains here.
 
 ### The Sundering
 
 The Fengruk of Gondurak keep records dating to the Second Eon, when titans still walked the mountains. According to their stonescribes, there was no strait here until the titan Vorukar died. Vorukar was a Force-attuned colossus who had helped build the World Forge, and he fell in battle against something that came from the Pale Peaks. When the killing blow fell, Vorukar released all the Force he held at once. The blast shattered the mountain range and opened a gap through the Dragon's Spine. The sea rushed in to fill it.
 
-The coastline is so jagged that the land looks as though it broke apart all at once. The rocks throughout the strait show the stress fractures an explosion would leave. A Force leyline runs directly beneath the deepest point of the strait, close enough to suggest a connection to the Sundering.
+The coastline is so jagged that the land looks as though it broke apart all at once. The rocks throughout the strait show the stress fractures an explosion would leave. The Fengruk take those fractures as evidence that Vorukar broke the mountains when he died.
 
 ### Navigation
 
@@ -22,7 +22,7 @@ Sailors call the strait "the Splinter Sea" and are careful in it. The rocks divi
 
 Three rivers run down from the mountains to these channels. The Slickrun reaches the western end of the strait, and the Sunbeam River enters near the eastern end. Fisherfolk and traders at the river mouths guide vessels through the local channels for a fee. The easternmost river, the River of Blades, empties into the channel north of the Shargon Hills. There the pilots work out of a seasonal camp of obsidian traders.
 
-When the strait begins to freeze in deep winter, the Fengruk garrison at Azanfrain watches the ice and breaks it up with alchemical fire. Most years they can keep a stretch of water open. In the coldest winters the ice forms a temporary bridge to the Pale Peaks, and frostwalkers and the occasional ice wyrm cross it to the north.
+Before winter, the Fengruk garrison at Azanfrain sends crews to the strait. The fortress stands about 145 miles east of the water, above the mountain passes that creatures from the Pale Peaks have to use while the strait is open. When ice begins to form, the crews break it up with alchemical fire so that nothing can cross it and avoid the passes. They report to the fortress by a line of signal fires through the mountains. Most years they can keep a stretch of water open. In the coldest winters the strait freezes from shore to shore, and frostwalkers and the occasional ice wyrm cross it to the north.
 
 ### The splinter villages
 
@@ -38,3 +38,12 @@ The Fengruk believe Vorukar's remains lie at the bottom. They have chosen to lea
 
 <!-- author-notes -->
 - The killing blow and the release of Force coincide. The surviving Fengruk account in creature-the-cold-that-hungers says Vorukar released all his Force himself. The winter crossing and the garrison's efforts to prevent it follow pale-peaks, `The Ice Bridge`. On the painted map, the Slickrun and Sunbeam reach opposite ends of the main strait. The River of Blades reaches a separate channel north of the Shargon Hills. The three mouths support different trades (slickrun, sunbeam-river, river-of-blades); Blackmouth is seasonal.
+- Azanfrain guards the land route east of the strait and sends crews west to break the ice, as painted. The page used to have the fortress watching the ice itself.
+
+Possible answers: What makes the pulses in the Sundering Hole?
+
+Vorukar's bones make them. Titan bone does not decay, and his skeleton still holds some of the Force he released. It discharges every few minutes, the same resonance that makes Vorukar's Tooth ring when struck. Anyone who moves the bones sets off a small Sundering.
+
+A piece of the Cold That Hungers is trapped there. The blast that opened the strait buried it under the seabed, and the pulse is the creature drawing in heat. The water around it is colder than it should be, and the pulses grow stronger in the winters when the strait freezes.
+
+The tide makes them. It surges through flooded caves that run south under the Pale Peaks, and the caves breathe with it. Ice wyrms use the same caves to reach the northern shore in years when there is no ice bridge, which would explain sightings the garrison at Azanfrain has been unable to account for.

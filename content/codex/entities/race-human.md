@@ -43,7 +43,7 @@ Beastmen, giants, and trolls are also Gaea's flesh, so humans can have children 
 - **Temptari** — Mountain-dwelling spiritual humans who read the currents of time and weather; their timemasters advise rulers across Alaria. See [[race-human-temptari]].
 - **Kuru** — Southern humans who fuse with beast spirits through skull rituals, gaining primal power at the cost of human speech. See [[race-human-kuru]].
 - **Shapers** — Humans who can change their bodies to match any humanoid they have seen. Their silver eyes never change. See [[race-human-shapers]].
-- **Bledreon** — Dual-lidded desert people of Sheîr who prize water above all else and see clearly through the fiercest sandstorms. See [[race-human-bledreon]].
+- **Bledreon** — Island sailors of Sheîr with a second, clear eyelid that keeps out salt spray. They know their own reefs and currents by heart and keep their charts vague so that outsiders cannot follow them. See [[race-human-bledreon]].
 - **Gezzerin** — Guerrilla fighters of the Hills of Gezzeri. They build into cliff faces to stay out of the giants' reach and scar their skin in patterns that make them harder to see against the rocks. See [[race-human-gezzerin]].
 - **Inavolin** — Bronze-skinned sky knights of Breia who form sacred bonds with griffins from childhood and live in mountain citadels. See [[race-human-inavolin]].
 - **Qindo** — Charming, blue-skinned sailors with sapphire eyes who are notoriously late. In their ports it can be hard to tell a merchant from a pirate. See [[race-human-qindo]].
@@ -53,8 +53,9 @@ Beastmen, giants, and trolls are also Gaea's flesh, so humans can have children 
 - **Drevaya** — A small, austere community born in the mountain villages around Shogi Monastery in northern Erpeus. The foreign students they teach there outnumber them. See [[race-human-drevaya]].
 - **Sylthik** — The rulers of Kyagos's four city-states wear scars on their cheeks to show their rank. Slaves in the mines made them rich. Since Syvlius, the largest city, burned, the rulers of the other three fear the same fate. See [[race-human-sylthik]].
 - **Tidewalkers** — Islanders who work the exposed seabed of the Aikon shallows twice a day at low tide. The Tide-Counters tell them when it is safe to go down and when they must come back. See [[race-human-tidewalkers]].
-- **Vaelish** — About eight hundred descendants of refugees from the Kingdom of Vael. For four centuries the community has hidden in the fortress of Mountainveil, guarding the true name of the dragon who burned their kingdom and still hunts them. See [[race-human-vaelish]].
+- **Vaelish** — About eight hundred descendants of refugees from the Kingdom of Vael. For a little over four centuries the community has hidden in the fortress of Mountainveil, guarding the true name of the dragon who burned their kingdom and still hunts them. See [[race-human-vaelish]].
 - **Pyrisi** — Stocky, stubborn islanders of Pyris whose human and dwarven ancestors intermarried before records began. They are farmers, fishers, and dry-stone masons who want only to be left alone. See [[race-human-pyrisi]].
+- **Velthari** — A small people of one cold valley in the Nysanna foothills who chart the stars and sell the records. Their founding compact forbids them to worship what they chart. See [[race-velthari]].
 
 <!-- mechanics -->
 
@@ -132,7 +133,7 @@ As an action, you may press the skull of a beast to your forehead, fusing with i
 - You cannot speak or cast spells with verbal components
 - You gain the beast's natural weapons, movement modes, and senses
 - You can understand speech but cannot respond verbally
-- The transformation lasts until you take a long rest or spend an action to end it
+- The transformation lasts until you spend an action to end it
 
 Unlike the Beastform talent, you may stay in this form indefinitely, but each long rest while transformed requires a might save (CN 10) or gain one level of mental vulnerability as the beast's instincts grow stronger.
 
@@ -144,11 +145,11 @@ The transformation takes one minute and lasts until you choose to change again o
 
 ### Bledreon — Dual-Lid Vision
 **Passive ability.**
-Your second set of translucent eyelids protects your eyes from sand, dust, and intense light. You can see perfectly in sandstorms, blizzards, and similar conditions, and you are immune to being blinded by bright light or particulates. You have A2 on perception checks in harsh weather.
+Years on the water have given you a second, clear set of eyelids, as they would anyone who settled among the islands for long enough. They protect your eyes from salt spray, windblown sand, and intense light. You can see perfectly in sea storms, sandstorms, blizzards, and similar conditions, and you are immune to being blinded by bright light or particulates. You have A2 on perception checks in harsh weather.
 
-### Bledreon — Heat Endurance
+### Bledreon — Sea Endurance
 **Passive ability.**
-You are adapted to extreme heat and dehydration. You require half as much water as other humans and suffer no penalties from environments of extreme heat. You have A2 on survival checks in desert environments.
+You are used to long days in open boats and to islands with no fresh water. You require half as much water as other humans and suffer no penalties from wind, spray, or rough seas. You have A2 on survival checks at sea and on coasts and islands.
 
 ### Gezzerin — Giant-Dodger
 **Passive ability.**
@@ -193,3 +194,7 @@ When mounted on a flying creature and you descend at least 30 feet before attack
 <!-- author-notes -->
 - The Qord'ik heritage line used to say they are "believed to" carry giant blood. It now states it as fact, matching race-human-qordik, race-giant, and the origin section above.
 - The Guiltless and Shaper limits follow Blessed Curse and Perfect Mimicry. The Shontobi account of the nobles' mounts and Eagle Companion distinguish the griffon from the hunting bird. The descriptions of the Gezzerin scars, Drevaya villages, three remaining Sylthik cities, Vaelish descendants and Pyrisi masonry follow their heritage pages.
+- The Bledreon are islanders whose second eyelid keeps out salt spray (shei-r). Heat Endurance, written for a desert people, became Sea Endurance.
+- Vael fell a little over four centuries ago.
+- A Kuru stays in beast form until they spend an action to end it, and still saves at each long rest.
+- Velthari added to the heritages, from race-velthari. It has no racial ability yet.

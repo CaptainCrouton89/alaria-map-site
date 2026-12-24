@@ -2,7 +2,7 @@
 id: "creature-debtpurge"
 name: "Debtpurge"
 entityType: creature
-blurb: "A corridor enforcer that locks debt-marked prey in place and enforces payment through forceful extraction."
+blurb: "A corridor enforcer that hunts the debtors marked in a shrine's ledger, chains them and drags them away."
 tags: ["creature", "phlethageros", "zylogmus", "enforcer", "soldier", "construct"]
 weight: standard
 atmosphere: cursed
@@ -17,20 +17,14 @@ review:
   aiWritten: false
   action: keep
 ---
-### Deployment signal
-A sealed shrine call summons a Debtpurge whenever a seamline goes hot. The construct arrives through the same fault, takes one route, and pulls marked offenders toward dead-end deadfalls.
+### How it catches a debtor
 
-A marked rider cannot stall the correction. Debtpurge holds the current line for one full cycle and keeps the route from settling.
+A sealed signal from a shrine summons a Debtpurge into the passages of Zylogmus Eternus. The construct hunts a person whose unpaid debt is marked in the shrine's ledger. It catches the debtor in a chain and pulls them toward a dead end, where a trap waits. While the mark holds, the debtor cannot escape by teleporting.
 
-### Enforcement loop
-Debtpurge behaves like a moving correction detail, not a free predator. It pins marked riders, then moves them through designated dead-ends before releasing control.
-
-A hushbloom web makes silence by spread and shadow drift, and its shape stays close to shadowed mats while Debtpurge enforces marked debt and corridor pressure. A tithewarden field steals devotion from processions, while this one targets a ledger mark and leaves shrine-prayer routes untouched.
+A tithewarden drives condemned people to a brazier. The Debtpurge follows only the mark in the ledger, regardless of who has been condemned. It ignores the scent that a seamleech's bite or a Bloodpact's lash leaves on a traveler, because the scent is not a debt.
 
 ### Counterplay
-A short relay can be broken by cutting a marker string and restoring a neutral checkpoint. The marked route resets for that passage when one marked creature is released before the next tide marker.
-
-A sealed shrine signal can summon a Debtpurge without ceremony. Interference at that signal buys time to move marked people into a fresh route and end the extraction sweep without a full slaughter run.
+Cutting the string that carries the shrine's signal buys time to move a debtor down a different passage. To stop the pursuit, free a captive and restore the checkpoint before the Debtpurge reaches the next marker.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -39,8 +33,10 @@ WHAT IT IS. creature-debtpurge is the CR7 enforcement soldier and construct-lean
 
 CANON SAFETY. Made-by edge uses `daemon-kuzvarakt` only, preserving the daemon-lineage defer rule. Habitat is `plane-phlethageros` plus `region-zylogmus-eternus`.
 
-DEDUP CHECK. Public text distinguishes Debtpurge from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall by behavior (enforcement-only corridor correction) and from tithereave/tithewarden/falsethurible by target domain (debt marks vs devotion flow).
+DEDUP CHECK. Public text distinguishes Debtpurge from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall by behavior (enforcement-only corridor correction) and from tithereave/falsethurible by target domain (debt marks vs devotion flow).
 
 EDGE DECISION. Three canonical outward edges encode creation and habitat.
 
 HEAD ACCOUNTING. Ledger delta consumed: -purge. ROLE/STAT. frontmatter role soldier with `creature-debtpurge-dnd5e-standard` CR7.
+
+FACT CHANGED. There are two kinds of mark. A bite or a lash leaves the scent of a blood debt, which fades and draws hunters. The mark in a shrine's ledger names a debtor, and it is the only one a Debtpurge follows. No bite puts anyone in debt. The statblock used to need a mark that none of its actions made.

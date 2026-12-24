@@ -69,7 +69,7 @@ The **Golden River** flows through Gnotobi's lake and continues north to Droughd
 
 Gnotobi maintains a fleet of shallow-draft cargo boats that shuttle Orange Flake downstream to Orangeport. The **Goldwatch**, mercenaries from Keshwindi under the Goldwatch Compact, escort every shipment. River pirates are a persistent problem, despite (or because of) the enormous value of the cargo.
 
-The river was called something else once, before Orange Flake made Gnotobi rich. No one remembers the old name.
+The river was called something else once, before Orange Flake made Gnotobi rich. Few people remember the old name. It was the Evioli, like the dunes, and it survives mainly in academic texts.
 
 ### Architecture and Layout
 
@@ -100,3 +100,6 @@ The Council maintains extensive security operations:
 **Shyona**: The largest market for Orange Flake, and the most complicated relationship. Shyona's noble houses publicly condemn the drug trade while privately consuming enormous quantities. This hypocrisy suits everyone: Shyona maintains moral authority, Gnotobi maintains profits, and no one examines the arrangement too closely.
 
 **Sestros**: Minimal direct trade. Sestros lacks the wealth to afford Orange Flake in quantity, and Gnotobi has little interest in Sestros's goods. Some smuggling passes through Sestros territory to avoid Shyona's nominal tariffs.
+
+<!-- author-notes -->
+The river's old name is the Evioli, as on golden-river.

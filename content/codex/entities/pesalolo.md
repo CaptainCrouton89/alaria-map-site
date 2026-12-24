@@ -34,7 +34,7 @@ The operation that fills those ships is described under the Slaver's Coast. In s
 
 The same spine that splits the island into slaver south and free-ish north is what makes escape possible at all. A fugitive on the Slaver's Coast has two ways off it, and both run through things deadlier to Gorath than to the people fleeing.
 
-The first is overland. Rivers draining from the central peaks cut the only passable routes through the highland jungle, and they funnel toward a handful of mountain passes, the chief ones watched by Slavewatch. Clear the passes and the country opens onto Tamadrez, and beyond it the Moon Wilds, where the Vexlings make the jungle lethal to any force large enough to give chase. Gorathi legions will not follow there. That refusal is exactly why the Drasnian escape network, the Moon Road, runs its people along that route: the deadliest ground on the island is the one the empire has given up trying to hold.
+The first starts overland. Rivers draining from the central peaks cut the only passable routes through the highland jungle, and they funnel toward a handful of mountain passes, the chief ones watched by Slavewatch. Clear the passes and the country opens onto Tamadrez. From its northern harbors a smuggler's boat can cross the Sea of Selagos to the mainland and the Moon Wilds, where the Vexlings make the jungle lethal to any force large enough to give chase. Gorathi legions will not follow there. That refusal is exactly why the Drasnian escape network, the Moon Road, runs its people along that route: the deadliest ground on the continent is the one the empire has given up trying to hold.
 
 The second is by sea, and it belongs to a dragon. Small boats slipping off the northwestern coast can reach the islands north of Tamadrez through waters no imperial captain will enter, because Agtakkeri sinks Gorathi ships on sight in the channels around Shinori. The dragon does not spare the enslaved; it drowns cargo and crew alike and ignores only those who jump and swim. But its grudge has sealed the northern sea against the slavers, and a freed dwarf in a fishing skiff can cross water that would kill the captain who shipped him. The slavers curse the dragon. The freed bless it. It is indifferent to both.
 
@@ -53,3 +53,6 @@ The strait between Pesalolo and Agorf Island to the south. Slave ships use this 
 The major maritime corridor separating Pesalolo from Gorath's mainland. All slave traffic ultimately flows through Divinity Passage on its way to Azantir. The passage is heavily traveled, well-patrolled by Gorathi naval vessels, and, for the enslaved, the last sight of home they will ever see.
 
 See Divinity Passage for full details.
+
+<!-- author-notes -->
+- The Moon Wilds are on the mainland, across the Sea of Selagos from Tamadrez. The page put them on the island.

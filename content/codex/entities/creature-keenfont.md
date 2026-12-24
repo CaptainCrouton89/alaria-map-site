@@ -2,76 +2,68 @@
 id: "creature-keenfont"
 name: "Keenfont"
 entityType: creature
-blurb: "A song of mourning that sustains itself at the Celestia seam. It keeps thousands of forgotten spirits from ending, and killing it ends them all."
-tags: ["creature", "celestia", "spirit", "true-name", "leader"]
+blurb: "A mass of voices at the edge of the world, repeating what mourners said when they were alone. A lost true name can sometimes be learned from it."
+tags: ["creature", "celestia", "true-name", "leader"]
 weight: major
 atmosphere: sacred
 role: leader
 statblocks:
   - { id: keenfont-dnd5e-standard, system: dnd5e, label: "Standard", cr: 10 }
 relations:
-  - { rel: cosmology, kind: inhabits, target: "plane-celestia", note: "it condenses and stands at the Celestia seam where orphan devotion collects with nowhere to ride; not a daemon, not prayed-to, holds no reserve" }
+  - { rel: cosmology, kind: inhabits, target: "plane-celestia", note: "it hangs at the world's edge, where Celestia begins, and grief that nobody received collects there" }
 review:
   aiWritten: false
   action: keep
 ---
-A keenfont is a song of mourning that has grown strong enough to go on without a singer. It sounds as a low, unbroken drone at the Celestia seam, the edge where the living world meets the plane that holds the spirits of the dead.
+High in the passes at the edge of the world, travelers hear people crying and find nobody there. The sound comes from a patch of shivering air about as wide as a cart, hanging a little above the ground. Thousands of voices are speaking in it at once. Each one repeats something a mourner once said aloud about a person who had died, usually when nobody else was there to hear. This is a keenfont, and some of its voices are hundreds of years old.
 
-The song is made of devotion that had nowhere to go. Prayer in Alaria is a tithe of life. The Psywinds carry a little of the worshipper's life to the daemon named in the prayer. The daemon saves it to spend on miracles. Grief keened for the dead is addressed to no daemon at all, and some prayers still rise to daemons that ended long ago. Both drift up the same current until it thins against the seam, and there they pool. Once enough has gathered, a single note sounds and never quite ends. Each new lament sustains it. Nobody prays to the song itself, so it has no reserve of life. It knows no Deoric and can grant no miracles.
+### Where the voices come from
 
-### The names in the song
+Prayers travel to the daemons on the Psywinds, the currents that carry thought across Alaria. Words of grief travel on the same currents, but they are meant for a dead person and no daemon collects them. Prayers to daemons that no longer exist go uncollected too. A lot of this drifts to the seam, which is the local name for the world's edge, where Celestia begins. When enough of it gathers in one place it becomes a keenfont. New grief keeps arriving, and that keeps the voices going.
 
-Most of what gathers in a keenfont is keening, and people in Alaria keen by saying who the dead person was, over and over. The font fills with the true names of the mourned, thousands of them, and repeats them for as long as they stay in the drone.
+A keenfont has no mind. It doesn't choose what it repeats, and it can't answer a question.
 
-A spirit in Celestia ends for good when its true name is forgotten. A name sung by the keenfont counts as remembered, so the spirit it belongs to goes on existing even when nobody alive could say who it was. The font cannot keep every name, and it cannot keep any of them forever.
+### Learning a name from it
 
-The font preserves these spirits by accident. It has no idea it is keeping anyone alive and no say in whose names it sings. A litanarch chooses the names it hoards and rules the haunts it keeps by reciting them. The spirits in the song owe the keenfont no obedience.
+Mourners say names. Nearly all the names in a keenfont are the ordinary ones that families and neighbors used. A few are true names, and those matter a great deal.
 
-### What it does to people
+Everyone has a true name, though very few people ever learn their own. After death a person's spirit lives on in Celestia for as long as somebody living knows that name. When the last one who knows it dies or forgets it, the spirit ends. People who have been trusted with a true name are careful with it, because it can be used to control its owner. But a widow alone in her kitchen may say her husband's true name aloud, and after that the keenfont repeats it in her voice.
 
-Pilgrims who linger near the drone come away grieving for strangers and humming names they never knew. Some are charmed by the song and cannot leave. If the font is attacked, it wails through its attackers. The song itself was never alive, so a necromancer cannot read it and turning undead has no effect on it. Anyone who hires a party to deal with one will call it a monster, and the party will see plenty of evidence for that.
+So when the last person who knows a true name is dying, or can no longer speak, someone else can go to the font and learn it. They have to hear it and remember it while that last person is still alive. The font repeating the name is no help to the dead by itself. A living person has to know it.
 
-### Why killing it is a disaster
+The font does nothing to mark a true name as different from the rest. The listener has to recognize the mourner's voice, and has to know enough about how that person mourned to tell which word is the true name. It usually takes a day or more of sitting close and listening.
 
-When a keenfont dies, the drone stops. Every spirit whose true name survived only in the song ends in that instant. That is thousands of the dead, and nothing can bring any of them back.
+### Staying too long
 
-The grief is left over. With no song to hold it, it collapses inward and rises again as the Requiem, the most dangerous creature on this part of the seam and far hungrier than the font it came from.
+That is dangerous. Anyone who sits near a keenfont begins to grieve for the people in it. Some pilgrims stop eating, and some never get up again. Those who come home may cry for weeks over strangers. If the font is attacked, all the voices rise together, and the attackers find themselves walking toward it.
 
-A party does better to leave the font droning, to feed it with fresh mourning, or to defend it. A GM should let them feel the pull to kill it anyway, and give them a chance to learn what that would do before they try.
+### If it is killed
 
-### What lives around the song
+A keenfont can be killed, and people who have lost relatives to it often want that done. No spirit ends when it dies. But the true names in it can't be learned there any more, so anyone who was relying on it is too late.
 
-Tiny parasites called gallhymn cling to the edges of the font and drink the song. Every name a gallhymn drains belongs to a spirit the font can no longer keep. The bierdescant, a predator that rides the air currents above the font, eats the gallhymn and keeps their numbers down. It protects the font without meaning to, and it hunts in the same air the pilgrims walk through.
+The grief is still there as well, with nothing holding it in place. Within a minute it pulls together into something enormous that attacks everyone nearby. That is [[creature-the-requiem|the Requiem]], and it is much worse than the font was.
 
-When the song overflows, the excess condenses into drifting motes called wanmatins. A party can read the font's health from these creatures. If the wanmatins are crowding the air, the gallhymn are spreading and the bierdescant have fled, the font is failing, and the Requiem will follow.
+### What lives around it
+
+Small parasites called [[creature-gallhymn|gallhymn]] cling to the underside of the font and drink the voices out of it. [[creature-bierdescant|Bierdescants]], which are hunting birds, eat the gallhymn, and without them the font would soon be drunk dry. Pale flecks called [[creature-wanmatins|wanmatins]] drift off the font like spray. When the air turns gray with them, the font is about to fail.
 
 ### Hooks
 
-*The pilgrimage that won't come home.* A border shrine has lost a season of pilgrims to a droning in the high passes. Most who walk up never walk back down, and the few who do return can't stop humming a dead stranger's name. A patron will pay to have the source destroyed. The party has to find out what destroying it would do before they earn that pay, and then deal with a patron who will not believe them.
+*The pilgrims who didn't come home.* Eleven people from a village near the seam walked up to a keenfont this season, and only two came back. The village has raised money to have it destroyed. Some of the missing are still alive, sitting around the font, too weak to stand. They can be carried out. The village still wants the thing killed, and somebody will have to explain what would come next.
 
-*The name in the drone.* Someone's grandmother is thought to have died unmourned years ago, and her spirit should have ended by now. A traveler swears he heard her name in the keening at the seam. She is one of the thousands the font is keeping by accident. The party would have to go into the song, which wears down everyone who enters it, and pick her name out of all the others. Then they must decide whether to try to learn her true name well enough to remember it when the font fails.
+*His own voice.* Ormelo Vantin is the only living person who knows his late wife's true name. He has had a stroke. He can't speak or write, and when his family show him letters he nods at every one. For years after his wife died he talked to her at night, and his daughter could hear him through the wall. He always ended with one quiet word that she couldn't make out. He told her once that it was the name her mother had trusted him with. They live in the valley below a keenfont, and the grief of that valley ends up there. She wants to climb to it and listen for him. She can't make the journey alone, and his doctor gives him less than a month.
 
-*The cult that feeds it.* A small order has worked out what the font is and what its death would do. Its members tithe their own grief into the song to keep it going, and they will use violence against anyone sent to kill the "monster." They are right about the danger. The effort of keeping themselves in mourning is wearing them down. They are recruiting.
+*The people who feed it.* A small order lives below a keenfont and goes up every day to mourn aloud, because so little new grief reaches this one that it would fail without them. They know what killing it would cause, and they will fight anyone sent to do it. They are right about the danger. They are also wearing themselves out, and they have started telling grieving visitors that it would be selfish to go home.
 
 <!-- author-notes -->
-Only the spirits whose names the keenfont alone remembered end when it dies. The grandmother hook depends on someone learning her name before that happens.
+The font does not keep any spirit going. Only a living person's knowledge of the true name does that. A song knows nothing. If a listener learns a name after the last person who knew it has died, it is too late, because the spirit has already ended.
 
-GM answers / mysteries:
-- The font's "incidental name-keeping" is the real answer to why a reservoir of grief matters cosmologically: keening carries the dead's true names, so the undifferentiated drone is thick with names, and a true name held in any living-or-singing mind delays a Celestia spirit's permanent forgetting (world-systems-invariants: spirit persists only while the true name is remembered; forgotten = permanent end). The font holds thousands aloft by accident. It cannot save all of them and is besieged (gallhymn drain it, the seam is finite).
-- Why killing it births the apex: the pooled orphan-grief, suddenly vessel-less, collapses and re-stands as The Requiem (creature-the-requiem, CR15). This is the cluster's central lever.
+The true names in it come from people who had been told them and said them aloud. Ordinary mourning gives ordinary names.
 
-Canon-coherence proof:
-- Prayer = life-tithe riding the Psywinds (magic-psy-magic) up the current to a daemon's reserve R. EXTENSION FLAG (coherent, asserts nothing new about R mechanics): prayer/devotion whose addressee never existed or has ended does NOT vanish — it pools as orphan devotion at the Celestia seam. This is the one new claim in the cluster; it sits beside the locked prayer-economics rather than altering them. No miracle is granted, no reserve is banked, no Deoric grammar is invoked.
-- NOT a daemon: no Deoric grammar, not prayed-to, holds no reserve R, grants no miracle — substrate/knowledge/worship gates untouched. NOT undead (stated once in the body, as "turning undead has no effect on it" — this is the cluster's single "not undead" disclaimer per the anti-convergence rule). NO daemon-lineage downstream (the deferred mechanic is not touched).
-- Spirit-persistence rule respected exactly: the font incidentally keeps names "said," delaying forgetting; it cannot save all and is besieged. It does not resurrect, does not violate permanence — when it fails, the held spirits do end for good.
+The idea that grief and unanswered prayer collect at the edge of the world was invented for this group of creatures. It changes nothing about how prayer reaches a living daemon. The font is not a daemon and grants nothing.
 
-Dedup (the body keeps one short comparison with the litanarch; the rest lives here):
-- litanarch (CR14 leader): deliberate CURATOR, hoards/recites specific names, RULES a court of named haunts. Keenfont = undifferentiated POOL, curates nothing, rules no court.
-- not a daemon: no Deoric grammar, not prayed-to, banks no reserve, grants no miracle. not undead: no corpse, no necromancer reads it, turning does nothing.
-- (The other cluster dedups — tithereave, graveskein, the-unsaying, cantrote, wispshrike/skirlwing — are carried by the sibling entities per the locked plan; A1 owns the litanarch + daemon + undead distinctions.)
+*The pilgrims who didn't come home:* four of the nine are alive. Carrying them more than three hundred feet away and keeping them there for an hour is enough to break its hold. They get their strength back over a week.
 
-Edge decision: ONE outward edge, one direction — cosmology/inhabits → plane-celestia (verified present in compiled.json, 158 refs). The font condenses and stands AT the Celestia seam; inhabits a plane is the truthful type. Reverse not authored. Prose names plane-celestia, magic-psy-magic, the gallhymn/bierdescant/wanmatins/litanarch/Requiem for readability and auto-link.
+*His own voice:* the name is still there, once. The gallhymn are thick on that side of the font and have drunk all the other times he said it. The one that is left comes at the end of a long complaint about the roof, which his daughter remembers him making. If she waits for a second hearing it may be gone.
 
-5-way cross-link (all in prose): gallhymn cling and drink it; bierdescant patrols and protects it; wanmatins are its overflow/omen; the litanarch is the curator-contrast; its death births The Requiem. Quest-givers unnamed; no scholar attribution.
-
-PROSE PASS. The grandmother hook said she "died unmourned"; it now says she "is thought to have died unmourned," because the font holds only names that someone keened. Somebody did mourn her, and who that was is open for the GM to use.
+*The people who feed it:* the font needs about a dozen mourners a day. The nearest towns could supply them in turn if anyone organized it, but the head of the order doesn't trust outsiders to keep coming.

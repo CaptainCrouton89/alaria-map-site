@@ -2,7 +2,7 @@
 id: "wilderness-hills-of-tharoz"
 name: "Hills of Tharoz"
 entityType: wilderness
-blurb: "The Hills of Tharoz mark the northeastern approach to the Foggy Mountains, a rumpled expanse of wind-scoured ridges and shallow valleys that separates the Dragonsong…"
+blurb: "The Hills of Tharoz mark the northwestern approach to the Foggy Mountains, a rumpled expanse of wind-scoured ridges and shallow valleys that separates the Dragonsong…"
 coordinates: [386, 484]
 zoomLevel: 4
 sources:
@@ -13,7 +13,7 @@ review:
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-The **Hills of Tharoz** mark the northeastern approach to the Foggy Mountains, a rumpled expanse of wind-scoured ridges and shallow valleys that separates the Dragonsong forests of the Wanderlands from the higher peaks to the south. The hills take their name from Tharoz the Unbowed, a Dalizi war-chief who led a doomed expedition into the Wanderlands three centuries ago and was last seen alive crossing these heights.
+The **Hills of Tharoz** mark the northwestern approach to the Foggy Mountains, a rumpled expanse of wind-scoured ridges and shallow valleys that separates the Dragonsong forests of the Wanderlands from the higher peaks to the south. The hills take their name from Tharoz the Unbowed, a Dalizi war-chief who led a doomed expedition into the Wanderlands three centuries ago and was last seen alive crossing these heights.
 
 The Hills of Tharoz occupy roughly forty miles of transitional terrain between the forested lowlands of the Wanderlands and the perpetually fog-shrouded slopes of the Foggy Mountains. The hills themselves are granite-cored, with thin soil supporting sparse grass and hardy shrubs. Exposed rock is common, weathered into strange shapes by the constant winds that funnel between the Dragonsong and the mountain wall.
 
@@ -29,10 +29,13 @@ They crossed the hills that now bear Tharoz's name in early summer. A runner ret
 
 The Dalizi made no further attempts to expand north. The hills became a boundary marker—the point beyond which sensible people do not go.
 
-The Hills of Tharoz remain unclaimed by any Dalizi state. Shepherds from Kagoro and neighboring states occasionally graze flocks in the southern reaches during summer months, but none stay overnight. The northern hills, closest to the Wanderlands, are avoided entirely.
+The Hills of Tharoz remain unclaimed by any Dalizi state. Shepherds from Kagoro and neighboring states occasionally bring flocks up for the summer and graze them in the southern reaches by day, but they camp south of the hills and none stay in them overnight. The northern hills, closest to the Wanderlands, are avoided entirely.
 
 The hills serve primarily as a landmark—visible from much of the eastern Dalizi Highlands, they mark the edge of known territory. Travelers heading east toward the Misty Valley or Banesnap Hills use them for navigation, though none approach closely.
 
-- Misty Valley — East, where the hills descend toward the coast
-- Foggy Mountains — South, the perpetually shrouded range
-- Dragonsong — Northwest, the dragon-haunted forest
+- Misty Valley: northeast, toward the coast
+- Foggy Mountains: southeast, the perpetually shrouded range
+- Dragonsong: northwest, the dragon-haunted forest
+
+<!-- author-notes -->
+- Position, from the map: northwest of the Foggy Mountains and southwest of the Misty Valley. The page called the hills the northeastern approach.

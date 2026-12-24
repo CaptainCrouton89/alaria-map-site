@@ -8,23 +8,30 @@ aliases: ["Lost Ones"]
 tags: ["playable"]
 relations:
   - { rel: culture, kind: subraceOf, target: "race-elf" }
-  - { rel: culture, kind: worships, target: "daemon-vaerivra", note: "ghost-share; Caerene patron prayed to as spirits" }
+  - { rel: culture, kind: worships, target: "daemon-vaerivra", note: "the Caerene patron, still prayed to by the spirits in the trees" }
 sources:
   - "races/Elf.md"
 review:
   aiWritten: false
   action: keep
 ---
-The Nemo are the ghostly descendants of Caerene elves who sought to achieve immortality and perfect oneness with the forest. Instead of transcendence, they eternally bound their souls to the Eros forests, becoming trapped spirits who can never truly die while the forest lives, but can never truly live again either.
+The Nemo are the ghostly descendants of Caerene elves who sought to achieve immortality and perfect oneness with the forest. Instead of transcendence, they eternally bound their spirits to the Eros forests, becoming trapped spirits who can never truly die while the forest lives, but can never truly live again either.
 
 These spectral elves are cold, bitter, and wise, having spent millennia isolated in their forest prison. Their failed pursuit of perfection serves as a warning about the dangers of reaching too far beyond mortal limitations.
 
-The Nemo pray still to Vaerivra, the daemon of the trackless forest, immediate justice, and balance-as-physical-practice, the same patron the Caerene invoke under the living canopy. Where the Caerene come to Vaerivra as practitioners of an embodied ethics, the Nemo come as ghosts. They made their bid for forest-oneness in Vaerivra's name; Vaerivra gave them what they asked for, with the same absence of second chances the Caerene themselves teach. The forest took them. They remain.
+The Nemo pray still to Vaerivra, the daemon of the trackless forest, immediate justice, and balance-as-physical-practice, the same patron the Caerene invoke under the living canopy. The Caerene follow her by living in the forest and taking nothing that cannot be replaced. The Nemo are spirits, and they can only call on her. Their prayers give her nothing, because a prayer is paid for with a little of the worshipper's life and they have none left. They made their bid for forest-oneness in Vaerivra's name; Vaerivra gave them what they asked for, with the same absence of second chances the Caerene themselves teach. The forest took them. They remain.
 
 ### The making
 
-The Nemo did not set out to become ghosts. The Caerene who attempted forest-oneness meant to dissolve wholly into the canopy, name and self surrendered into something larger than any of them. The working half-failed, and the half that failed is the part that matters. When their bodies died, soul and shadow made the ordinary departures, soul up to the Astral, shadow down to Malstaris, the two crossings every dying thing makes. The third strand did not. The spirit, which by nature passes to Celestia and lasts only while a name is spoken, was bound instead into the heartwood of the Eros forests, and there it holds, because the forest keeps the names. A Nemo is therefore a spirit with no soul to warm it and no shadow to weight it, lodged in the trees, unable to finish the crossing and unable to draw the other two strands back. That is the cold in them. They asked to become the forest, and kept only the part of themselves the forest could hold.
+The Caerene who tried this did not mean to be trapped. They meant to dissolve into the forest until no separate person was left. Only half of it worked. Their bodies died, and the soul and the shadow, the two forces that keep a body alive, left them as they do at any ordinary death. The spirit is the part of a person that thinks and remembers. Theirs should have gone on to Celestia, the plane where the dead live. The heartwood of the trees caught them instead, and it still holds them.
+
+A Nemo remembers how sunlight felt on its skin, and it has no skin. That is the cold in them. They asked to stop being separate people, and thousands of years later they are still the same people.
+
+Cutting down one tree frees nobody, because the whole forest holds them. If the forest died, they would all be free at once. Each spirit would then go on to Celestia if someone living knew its true name, a secret name that very few people ever learn, even their own. If nobody knew it, the spirit would end. The Nemo have been in the trees for so long that almost nobody knows any of their names.
 
 #### Aspects
 - Trapped between life and death
 - Millennia of bitter wisdom
+
+<!-- author-notes -->
+Changed: the Nemo bound their spirits, not their souls; the forest holds each spirit in the living world, so it does not depend on anyone remembering its name.

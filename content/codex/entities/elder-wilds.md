@@ -16,7 +16,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Rich geographic and lore content for the eastern rainforest peninsula. L'Coth D'hari Gamori elves well developed. Shemazari ruins mystery well crafted. The Stillness temporal breach section is unusual but interesting."
+  notes: "Rich geographic and lore content for the eastern rainforest peninsula. L'Coth D'hari Gamori elves well developed. Shemazari ruins mystery well crafted."
 ---
 ### Geography
 
@@ -29,7 +29,7 @@ The region earns its name from the Anchor Trees, colossal individuals scattered 
 - **North**: The South Sea and the waters separating Aboyinzu from the Shacklands
 - **East**: Eastern coastline facing the Slumbering Abyss
 - **South**: The Dalizi Highlands rise to the south
-- **West**: The Wanderlands peninsula and the South Sea
+- **West**: The Wanderlands and the South Sea
 
 #### Terrain
 
@@ -42,7 +42,7 @@ The Elder Wilds are dominated by massive rainforest, with dense canopy, tangled 
 
 #### Why It's Empty
 
-Three points of interest across 340,000 square miles. The Elder Wilds are wilderness that refuses habitation, not frontier waiting for settlement.
+Even along the rivers, travelers can go for days without seeing a house.
 
 The beasts here are simply not worth the cost. Forty-foot apes roam the Apelands, territorial and violent. Pterodactyls hunt from the Archfalls. Water hags lurk in the river systems. Brain-eating amoebae infest the pools. Shadow hounds stalk the blue ruins of Everlong. The flooded Aphenlein forests can't support permanent structures: the moats shift seasonally, and anything built sinks.
 
@@ -104,44 +104,6 @@ Everlong predates the Shemazari. Its builders are unknown. Its original purpose 
 
 The ruins are inhabited by shadow hounds, creatures of Malstaric origin that have somehow established a permanent presence in the material plane. They hunt at night, invisible in darkness, and their bites drain not blood but shadow, leaving victims diminished, faded, less substantial with each wound.
 
-#### Forest of Statues
-
-An ancient, eerily silent stretch of the Elder Wilds where time runs unevenly. The forest is the site of the Stillness, a permanent Izzus breach that has stood open since the Lost Ages, and it is among the most dangerous places in Alaria for a reason most travelers never live long enough to understand.
-
-##### The Stillness
-
-Time does not keep one rate inside the forest. An Izzus seam runs beneath it the way time leylines run beneath places like Besnoumeru, but here it does not lie quiet underfoot. It surfaces raw. The breach opened the time-layer onto the material world in the deep past and never closed, so the seam presses through unbounded, and the local rate runs fast in some pockets, slow in others, and in the deep zones nearly stalled. Each pocket holds its own pace, and the boundaries between them give no warning.
-
-The boundary is the danger, and the danger is to the hurried. A traveler who walks into a slowing pocket without feeling it slows along with it. Their steps lengthen, their thoughts stretch, and from outside they seem to freeze in place while from inside a single moment swells to fill what the world counts as years. The statues that name the forest are those people: travelers caught in the deep slow, held so far out of the world's pace that the rain wears them toward stone faster than they can lift a hand. Some have stood for centuries. Others arrived last season. None of it is cosmic. The Great Cycle runs on past the Forest of Statues exactly as it runs on past everything, the way it runs on past the Salt Tomb and every other place an Izzus seam has bent. What the breach bends is only the local rate, pocket by pocket. A statue is not frozen outside of time. It is a living person running so slow that the world has walked away and left it standing.
-
-Concentrated Izzus also settles into stone here. Time stones are turned up in the slow zones, dense little knots of the seam's own substance, and a worker who carries one can lean on it to bend the local rate in a small space, the way a shaper standing on a strong leyline reaches further than open ground allows. They are rare, the time-witches hold nearly all of them, and they are no shortcut past the element's limits. A time stone amplifies; it does not unlock history. The rate is all it touches.
-
-##### The time-witches
-
-A people lives in the Stillness, and the world outside calls them time-witches. They call themselves the Sevrai. Generations of dwelling in the breach have bred into them a wide channel to Izzus and an instinct for which way the rate runs underfoot, so they cross the Forest of Statues at an easy walk while a stranger turns to stone a hundred yards in. They guard the breach and its time stones jealously and rarely teach an outsider anything. For all the strangeness of where they live, they are mortals and nothing stranger, fully alive and dying as mortals die. What they are and how their dying differs from the haunting kind of time-touched is the matter of their own account.
-
-##### Ciri
-
-Ciri is the oldest and most storied of the Sevrai. By the outside world's calendar she has been alive for close to four centuries, yet she is not deathless and has worked no magic to lengthen herself. She has spent that time in the slow heart of the Stillness, where a year outside passes in a few days within, and her body has run through a long but mortal span of its own slow time while the world aged on ahead of her. Carried out of the breach, she would keep the world's rate like anyone. The age is the ground's doing, not hers.
-
-She still takes students, the determined and the capable, and teaches them to feel the breach and to hold the slow. The price the traveler's tales make so much of is not what they say. It is not a fragment of the soul. It is the toll the element takes from anyone who works it past their depth. A student learns to summon the Izzus register, the patience and the regret and the long anticipation, and to pour it into the breach, and the pouring leaves them emptied of exactly those feelings, numb and flat for days until the feeling seeps back. Train long enough and hard enough under Ciri and it stops coming back all the way. Such students return unhurried, unsurprised, and never quite present, turned toward a then they can no longer step out of. They are not diminished in their souls. They are emptied in their hearts, and that emptiness is the whole of what the teaching costs.
-
-### Apelands
-
-TODO
-
-### Bloodwood
-
-TODO
-
-### Bygos Shemazari
-
-TODO
-
-### Kidwood
-
-TODO
-
 ### L'Coth D'Hari
 
 The northern peninsula of the Elder Wilds, a multi-lobed landmass of dense jungle surrounded by the South Sea. Territory of the Gamori, an elven people obsessed with death, transformation, and the sacred hunt.
@@ -154,67 +116,17 @@ L'Coth D'hari functions as a loose republic with multiple communities and electe
 - **Thorne** — Domain of an ancient druid who predates the Gamori
 - **Breathless Bay** — Western inlet, fog-shrouded and still
 - **Paradise Inlet** — Central waterway dividing the main lobes
-- **Farthing Inlet** — Southern boundary with the Apelands
-
-See: Elder Wilds - L'Coth D'hari
-
-### Lemru Nymor
-
-TODO
+- **Farthing Inlet** — South of the Apelands, across the water from Bloodwood
 
 ### Minori Ezag
 
 The territory of an ancient, powerful, and thoroughly insane druid in the northeastern Elder Wilds. Three Anchor Trees stand in unusual proximity here, the only place in the region where multiple Anchor Trees grow so close together.
 
-See: Elder Wilds - Minori Ezag | Minori Ezag (NPC)
-
 ### Runeglades
 
 Floods every year. Dolphins swim up from the ocean.
 
-### Seyiy
-
-TODO
-
 <!-- author-notes -->
 
-STILLNESS — §9 CAUSE (withheld answer; GM-facing, strips from public build). The Stillness is a permanent
-deep-past Izzus seam-breach: in the Lost Ages the Izzus seam beneath the Forest of Statues ruptured open
-and never re-closed, so the time-layer presses through raw and unbounded across the whole forest. This is
-DISTINCT from the two other named Izzus features and the contrast is deliberate:
-- Salt Tomb (id 3816) = a localized Izzus STALL — one structure locked toward zero rate and set there.
-- Caves of Nykthos = self-nullification (a separate mechanism, not a breach).
-- The Stillness = a permanent open BREACH — not stalled and not stopped, but the seam surfacing wide and
-  unregulated, throwing pockets of fast/slow/near-stalled rate across a whole region with no clean edge.
-Player prose keeps the ORIGIN under-determined on purpose (the exact triggering event is left undated and
-unnamed). The definite GM answer: a deep-past seam rupture that failed to re-close — NOT a paragon
-over-channel (§9 cause #1, spent by the World Fire / Yolus) and NOT a Deoric leyline-cartography attempt
-(§9 cause #2, RESERVED for the later cartography-heresy event). Closest §9 menu fit is deep-structure /
-geological seam stress that tore the Izzus seam open; the specifics stay GM-choosable.
-
-LOCAL RATE ONLY honored throughout (magic-time / design §3.2/§8). The Stillness bends only the local rate,
-pocket by pocket — never history, never the Great Cycle. Stated outright in body ("None of it is cosmic.
-The Great Cycle runs on past the Forest of Statues"). The statues are living people running slow, not
-people removed from time; Ciri's age is local-rate (slow-zone residence), not life-extension magic.
-
-§5 COST FIX (was a CANON CONTRADICTION). The legacy text priced Ciri's teaching at "a piece of their soul
-— a literal fragment of their essence." That contradicts the §5 Kethic cost model (emotional toll, no
-literal soul extraction). Rewritten: the price is the Izzus emotional toll — the student is emptied of the
-register they channel, numb for days; sustained overreach is affective burnout (the elders "turned toward
-a then they can no longer step out of"). No soul is taken. Reciprocal fix lives on race-sevrai.md.
-
-CIRI LONGEVITY REFRAME. Legacy text had her experiencing centuries of subjective time while decades passed
-outside — incoherent for longevity and not local-rate-clean. Corrected to the inverse and the only coherent
-reading: outside reckons centuries, she lives a normal mortal span at a slow local rate (same as the Salt
-Tomb's slowed interior, worked on a person). Matches race-sevrai.md.
-
-SEVRAI / TIME-WITCHES. The time-witches are now the Sevrai, a Time affinity-overlay people authored at
-race-sevrai.md (slug id, non-pinnable). Per the Wikipedia container/member model this region gives them a
-short summary and DEFERS the people-detail (their §8 death, the Hourbound contrast) to the race entity. The
-outsider label "time-witches" is kept prominent here because it is how the region's neighbors refer to them.
-
-EDGES. No edge authored on this entity for the Sevrai or for magic-time. One-direction discipline: the
-typed edges (attunedTo→magic-time, originatedIn→1806) live on race-sevrai.md (the more-specific entity);
-this region reciprocates in PROSE only. The existing elder-wilds relations block is left untouched.
-
-No scholar attribution used (approval-gated); all assertions stated directly.
+- The Forest of Statues, the Stillness, the Sevrai and Ciri are in Adron, in Clueanda, where the map paints the forest. Their text and notes moved to forest-of-statues.
+- The Wanderlands are the painted country north of the Thundering Mountains, no longer called a peninsula (aboyinzu).

@@ -16,9 +16,9 @@ relations:
 ### Stars
 The titans built the first stars to light the darkness of the world. The sun did not exist yet, so there was no night or day, only the stars burning without a break. Each one is a glowing orb containing celestial glass, an incredibly rare material that gives off a great deal of light. Elves called the Starborn live inside the stars and tend their magical cores.
 
-The most famous of the Starborn is Koras, who tends the sun. Koras lives in its blazing core, immune to the extreme heat, and maintains the celestial glass so that the light burns steady. Koras has done this since before the sun was conscious. The sun now has an awakened spirit, Bryn, and Bryn chooses where it travels.
+The most famous of the Starborn is Koras, who tends the sun. Koras lives in its blazing core, immune to the extreme heat, and maintains the celestial glass so that the light burns steady. The sun has an awakened spirit, Bryn, which had been awake for millions of years when Koras came to it. Bryn chooses where the sun travels.
 
-A Xaphkiel, one of the shadow-born angels, once reached the sun's core and corrupted it. The world below went dark, and Koras spent five hundred years drawing the corruption out of the glass and rekindling the light. That fight is called the Sunless Vigil. The seam the Xaphkiel left in the core never fully closed, so the sun is the one great core that has never been left untended.
+A Xaphkiel, one of the shadow-born angels, once reached the sun's core and corrupted it. The world below went dark, and Koras spent five hundred years drawing the corruption out of the glass and rekindling the light. That fight is called the Sunless Vigil. The seam the Xaphkiel left in the core never fully closed, and Koras has not left the core untended since.
 
 Above the stars live the Sarakiel, the light-born angels, in huge towers filled with their people. There is usually no more than one tower to a star. Some stars have gone out because Xaphkiel smashed their cores and took them over. The densest sky-stones float high enough to drift among the stars.
 
@@ -135,3 +135,13 @@ Prose pass, facts aligned with other pages:
 - The titans made the first stars, before the sun existed. The Vyko also made stars (plane-celestial-forges), but the Walk of Elves came long after the sun woke.
 - The fifteen thousand years formerly given for the reign of Craggus treated 30,000 BSD as 30,000 years ago. The calendar, event-world-timeline, era-age-of-craggus and era-lost-ages put its end at the start of the Laughing Plague, about 33,400 years ago.
 - The public account gives the third moon's stabilizing role as a theory again. The three proposed sites are not an exhaustive list: selengreyb-plateau describes what the Nabuhe know locally.
+- Koras came to the sun after the elves were made, when Bryn had long been awake (see person-koras).
+- Fragments of the lost moon lie in a fourth field, the Selengreyb Plateau.
+
+Possible answers: why only the sun woke
+
+Its size. The sun is by far the largest of the stars, and only a core that large held enough Ezz to make a spirit. A smaller star would need a second flood to wake.
+
+Its position. The sun hung lowest of all the stars and took the flood first and hardest. By the time the Ezz reached the others it had thinned.
+
+It was not the only one. Other stars woke faintly and cannot make themselves heard. The wayward stars that the Starborn guide back every night are stars that want to move, and some tenders have begun to suspect it.

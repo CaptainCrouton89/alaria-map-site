@@ -2,7 +2,7 @@ id: tellchart-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Tellchart"
-subtitle: "Medium aberration (record-spirit), lawful neutral"
+subtitle: "Medium construct, unaligned"
 defense:
   ac: 16
   acSource: "slate carapace"
@@ -13,19 +13,19 @@ abilities: { str: 14, dex: 12, con: 16, int: 16, wis: 16, cha: 12 }
 saves: { int: 6, wis: 6 }
 skills: { insight: 6, investigation: 6, perception: 6 }
 senses: { truesight: 30, darkvision: 120, passivePerception: 16 }
-languages: ["Deoric", "Common"]
+languages: ["understands Deoric and Common but can't speak"]
 cr: 5
 traits:
-  - name: "Reads the True Name"
-    text: "The tellchart automatically knows the true name of any creature it can see within 60 feet, drawn off the being itself, not from any record. This is reading only. It does not keep the name (it is no hoarder, unlike the graywrit) and it does not unmake it (it is no eraser, unlike the unsaying); the name passes through it into the count and is let go."
-  - name: "Marks the Uncounted"
-    text: "A creature within 60 feet whose true name the tellchart cannot read — warded, hidden, devoured, or never possessed — registers as Uncounted. The tellchart treats an Uncounted creature as an error to be struck from the corridor and pursues and attacks it ahead of any named target until it is destroyed or has left the circuit."
+  - name: "Knows the Register"
+    text: "The tellchart knows on sight whether a creature is enrolled in Vellum's register, and whether it carries a visitor's token. If Vellum is destroyed, the tellchart stops where it stands and never acts again."
+  - name: "Corrects the Count"
+    text: "A living person that the tellchart can see within 60 feet, and that is neither enrolled nor carrying a visitor's token less than ten days old, is Uncounted. The tellchart pursues and attacks an Uncounted creature ahead of any other target until that creature is enrolled, carries a valid visitor's token, dies, or leaves the circuit. It ignores everyone else unless they attack it or block its way."
   - name: "Posted"
-    text: "The tellchart has advantage on saving throws against being charmed, frightened, or moved against its will, and it cannot be compelled to abandon the stretch of corridor assigned to its count."
+    text: "The tellchart has advantage on saving throws against being charmed, frightened, or moved against its will, and it can't be compelled to leave its circuit."
 actions:
   - name: "Multiattack"
-    text: "The tellchart makes two Tally-Staff attacks, or one Tally-Staff attack and uses Speak the Uncount if it is available."
+    text: "The tellchart makes two Tally-Staff attacks, or one Tally-Staff attack and uses Strike the Extra if it is available."
   - name: "Tally-Staff"
-    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 9 (2d6 + 2) bludgeoning damage plus 7 (2d6) force damage as the strike scores the target out of the count."
-  - name: "Speak the Uncount (Recharge 5–6)"
-    text: "The tellchart pronounces an Uncounted creature it can see within 60 feet struck from the record. The target must make a DC 14 Constitution saving throw, taking 18 (4d8) force damage and unable to regain hit points until the end of its next turn on a failure, or half as much damage and no other effect on a success. This is not a working on the target's true name — it has none the tellchart could read — but a flat enforcement of the count against a thing the count has no room for."
+    text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one target. *Hit:* 9 (2d6 + 2) bludgeoning damage plus 7 (2d6) force damage."
+  - name: "Strike the Extra (Recharge 5–6)"
+    text: "The tellchart scores a line across the slate of its chest, and one Uncounted creature it can see within 60 feet feels the cut. The target must make a DC 14 Constitution saving throw. On a failure it takes 18 (4d8) force damage and can't regain hit points until the end of its next turn. On a success it takes half as much damage."

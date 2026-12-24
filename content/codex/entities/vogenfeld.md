@@ -12,8 +12,7 @@ relations:
   - { rel: spatial, kind: borders, target: "2555", note: "S" }
   - { rel: spatial, kind: within, target: "2455" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwarf-uline" }
-  - { rel: polity, kind: tributaryOf, target: "2455", note: "unpaid dwarven passes — northern-collapse tension" }
-  - { rel: polity, kind: protects, target: "2455", note: "the northern shield of Tarkhon; holds the Wurmspine passes that are the only army-route to the imperial heartland" }
+  - { rel: polity, kind: protects, target: "2455", note: "the northern shield of Tarkhon; holds the Wurmspine passes that are the only army-route to the imperial heartland. Tarkhon pays yearly tribute for this, late and short, and the dwarves may stop" }
 review:
   aiWritten: true
   archetype: ai-ok
@@ -30,7 +29,7 @@ Vogenfeld occupies a stretch of mountains at Tarkhon's northern frontier:
 - **East**: The Wurn Mountains and Stone Men territory
 - **West**: More mountains, eventually leading to Murth
 
-The passes through these mountains are the only practical route for armies moving between Hedroscobb and Tarkhon.
+The passes through these mountains are the only practical route for armies moving between Hedroscobb and Tarkhon. The valleys of the Wurn Mountains to the east are too narrow for one. Raiding parties and traders use them, and the Stone Men turn back anyone they don't like.
 
 #### Terrain and Climate
 
@@ -54,7 +53,7 @@ Along the pass run the monuments: walls of carved names, one for every dwarf kil
 
 #### Relationship with Tarkhon
 
-Vogenfeld still receives tribute from Tarkhetan, but the payments are a fraction of what they once were, delivered with contempt rather than gratitude. Young officials in Tarkhetan openly question why the empire pays "those mountain dwarves" at all.
+Vogenfeld still receives tribute from Tarkhetan, but the payments arrive late and are a fraction of what they once were, delivered with contempt rather than gratitude. Young officials in Tarkhetan openly question why the empire pays "those mountain dwarves" at all.
 
 Daily patrols into the Wildwood's edge watch for signs of orcish coordination among the six great tribal states to the north. These patrols are costly; dwarves die each year, and their names join the monuments. Tarkhon doesn't ask about the patrols. The question of how long Vogenfeld continues to honor an increasingly one-sided pact grows louder every year.
 
@@ -63,3 +62,7 @@ The wager runs wider than Tarkhon knows. The passes Vogenfeld holds are the nort
 #### Keeping the north divided
 
 The patrols do more than count orc banners. Watch the six tribal states long enough and a pattern shows itself: twice in living memory the orcs drew close to a general peace, and twice it came apart over a grievance that arrived at exactly the wrong moment. This is not luck. The dwarves of Kaisa, whose tunnels open in secret onto the Wildwood, have learned that a war is easiest to keep lit from the outside. A raiding party's route reaches the clan it meant to surprise a day early. A Hedroscobbi blade surfaces in Glivornaxi mud where the spear-guardians are certain to find it. The War of the Marshes grinds on over the Yugurbas Dyos algae. The Water War never settles the Contested Shore. And the Shazuihni come down on the Gray Orc each dry season, boars and all, for reasons that have nothing to do with any dwarf and everything to do with a feud Kaisa has taken quiet care never to let cool. The Council of Thanes states the logic without softening it. Six orc states at each other's throats cannot take the passes; six at peace would be over the Wurmspine in a single season. So the scouts go out, and come home fewer, and the Council cuts the new names into the wall and sends the next patrol north. They have long since stopped expecting Tarkhon to understand why.
+
+<!-- author-notes -->
+- The tribute is paid late and short, never stopped (the relation note said unpaid). Tarkhon pays Vogenfeld, so the relation that made Vogenfeld a tributary of Tarkhon is gone.
+- The Wurn valleys let raiding parties through, never an army, matching `wurn-mountains`.

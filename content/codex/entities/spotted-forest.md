@@ -25,7 +25,7 @@ Underground water flows northwest from the Plains of Chule toward the desert. He
 
 The smallest oases are tiny pools with a few palms, hard to see until you stumble into them. The largest are small lakes under a full forest canopy, with several hundred trees and undergrowth thick enough to hide in. Some lie within shouting distance of each other, and others are separated by miles of scrub and stunted grass. The spacing looks random, but it follows the rock below, which determines where water can rise.
 
-Except at the Painter's Pools, the springs are safe to drink from. The streams of Husakas, to the west, take the memory of anyone who drinks from them, but this water comes from outside that country and does not carry the curse.
+Except at the Painter's Pools, the springs are safe to drink from. The streams of Husakas, to the southwest, take the memory of anyone who drinks from them, but this water comes from outside that country and does not carry the curse.
 
 #### Merkatta
 
@@ -55,11 +55,13 @@ The Husakas and the Chule have met in the forest for generations to trade and ne
 
 They raise small herds of savanna cattle adapted to oasis life. They also keep a few scorpions for hunting and guard duty, of smaller species than the giant mounts the Husakas ride. They speak the languages of both parent peoples, along with a creole of the two that infuriates purists on either side. Like the Husakas, they observe the Telling, a gathering where people share their memories aloud so that others can hold them too. They have never needed the more extreme measures that the desert clans take to protect their memories.
 
+Spotted Ones of Husakas descent are born needing the red dust, as the riders are, and must take a little every day. The blooms it comes from do not grow at the oases, so they buy it from the clans. Missing it for too long can drive a person mad.
+
 Both parent peoples find them useful as intermediaries, and neither fully accepts them. The Husakas think they are soft, with too much water and too little discipline. The Chule think the cursed desert has contaminated them. The Spotted Ones have learned not to care.
 
 ### Trade
 
-The oases are the only place where the desert clans meet the savanna herders. Fossil salt and coral stone come out of the desert from Gyerekas, along with textiles, leatherwork, and scorpion venom, which is used in both medicine and poison. Desert traders also bring word of conditions in the sands and which routes are safe.
+The oases are the only place where the desert clans meet the savanna herders. Fossil salt and coral stone come out of the desert from Gyerekas, along with red dust, textiles, leatherwork, and scorpion venom, which is used in both medicine and poison. Desert traders also bring word of conditions in the sands and which routes are safe.
 
 The savanna sends grain, preserved food, metal goods from southern smiths, and news from the jungles and the coast. It also sends livestock. Cattle cannot survive the deep desert, so caravans heading that way eat them at the start of the journey.
 
@@ -69,7 +71,7 @@ The Spotted Ones welcome travelers who pay fairly and stay out of local disputes
 
 ### Rival claims
 
-The Husakas consider the forest the eastern edge of their territory, and they were watering here before the Spotted Ones existed. Some clans demand tribute from the oases. Others find the Spotted Ones useful enough to leave alone.
+The Husakas consider the forest the northeastern edge of their territory, and they were watering here before the Spotted Ones existed. Some clans demand tribute from the oases, and they can hold back red dust from families that refuse. Others find the Spotted Ones useful enough to leave alone.
 
 The Chule answer that the water is theirs, since the springs are fed from under their plains. They have grazed cattle at the forest's edge for generations. Some of their chiefs have tried to take permanent control, and none has kept it for long.
 
@@ -78,3 +80,7 @@ The Spotted Ones pay lip service to whichever side is demanding it and play the 
 Every few decades someone tries to settle the question by force. A Husakas clan pushes too hard for tribute, or a Chule chief brings warriors instead of cattle. The fighting is always short, because the oases are too scattered to hold and too small to be worth dying for. It still disrupts trade, and the grudges last for generations.
 
 Tensions are high now. A new Chule chief named Ombaka has begun talking about "reclaiming" the forest, and two Husakas clans have responded by increasing their presence at the western oases. The Spotted Ones are staying friendly with everyone, hiding their valuables and preparing to flee.
+
+<!-- author-notes -->
+- Husakas is southwest of the forest on the painted map. It was described as west.
+- The need for red dust follows from `race-human-husakas.md`, where every person of the line is born with it.

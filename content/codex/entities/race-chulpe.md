@@ -24,7 +24,7 @@ They were made. Somewhere in the deep past, a power that wanted a flawless hunte
 
 ### Heritages
 - **Skree** (The Pack Runners) — Vicious pack hunters who use speed and coordination to overwhelm prey much larger than themselves. See [[race-chulpe-skree]].
-- **Terrogones** (The Bone Crushers) — Massive apex predators of Echem Yiakraxis with jaws that crush armor; sophisticated hunters and undisputed masters of their domain. See [[race-chulpe-terrogones]].
+- **Terrogones** (The Bone Crushers) — Massive apex predators of Echem Yiakraxes with jaws that crush armor; sophisticated hunters and undisputed masters of their domain. See [[race-chulpe-terrogones]].
 
 <!-- mechanics -->
 

@@ -73,3 +73,9 @@ The concentrated Faesong in the woods can be harvested by someone with the right
 <!-- author-notes -->
 - The page used to say Faesong pools thicker here than anywhere in Alaria. Enera Savaci (3515) is the deepest pool in the world, so the claim now covers Old Tolaria only. Fae still form faster here than anywhere else.
 - Some villagers were absorbed into the trees (sakatia and innerrim), so death and flight do not account for everyone. The growth in the hook stays inside Old Tolaria because the border of the dead zone holds (old-tolaria, The leak and the cordon).
+
+Possible answers: why the Faewoods are growing. In each, the growth stays inside the border of Old Tolaria.
+
+- The Apparatus is nearing the end of its work. As it finishes it lets go of the Faesong it still holds compressed, in surges, and each surge grows a new ring of forest. The surges are getting closer together.
+- The song under one edge of the wood has soured, as it did under the Soothfell (creature-soothfell). The mage-kings buried a storage vessel there, and the Faesong sealed inside it went bad over the centuries. The vessel has cracked. The leak feeds new growth as any Faesong does here, but the new trees do not hum, and people under them are sure of things that are not true. Sealing or removing the vessel stops it.
+- The essence harvesters are causing it. They spill song into the ground at each camp, and the new growth follows their routes from village to village. Stopping the buyer stops the growth.

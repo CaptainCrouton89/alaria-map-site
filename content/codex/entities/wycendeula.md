@@ -31,13 +31,13 @@ Wycendeula encompasses the entire southern portion of Upoceax—a vast region st
 - **North**: The Sand Reach Mountains and Giant Lands
 - **East**: The Sea of Daggers and Frozen Sea; God's Bathtub separates Upoceax from Aboyinzu
 - **South**: The Eceraen Mountains and Venalthier beyond
-- **West**: The Farlands and Kelder Mountains
+- **West**: The Bay of Wolves, with the Farlands and Kelder Mountains to the northwest
 
 ##### Eyendra
 
-The vast boreal forest of southeastern Wycendeula, stretching from the Eceraen Mountains northward to the Neurian Hills. Unlike Filvrae Sylvrym's wild vitality, Eyendra is haunted—the remnant of an ancient civilization called the Riin who merged with the land two thousand years ago. The forest remembers, and what it remembers makes it dangerous.
+The vast boreal forest of southeastern Wycendeula, stretching from the open ground north of East Whitewall to the Neurian Hills in the northwest. Unlike Filvrae Sylvrym's wild vitality, Eyendra is haunted—the remnant of an ancient civilization called the Riin who merged with the land two thousand years ago. The forest remembers, and what it remembers makes it dangerous.
 
-The only settlement in Eyendra is Zor, a city-state on Moornik Bay that survives through a pact with the ancient dragon Ezra Olkanis. The forest's interior, particularly the lake district called Kama Sa'malina, is forbidden territory.
+The only settlement in Eyendra is Zor, a city-state on Moornik Bay that survives through a pact with the ancient dragon Ezra Olkanis. The deep interior is forbidden territory. Zor's people may spend up to three days at a time among the lakes of Wer Azenzi, where the Riin are most present, but the dragon forbids them to approach some of those lakes.
 
 ##### The White Wastes
 
@@ -54,7 +54,7 @@ An east-west mountain range forming the southern boundary, separating Wycendeula
 #### Other Features
 
 - **Kilbyurn and Srendar Mountains**: Frame portions of the vast plains
-- **Lakes**: Tormluk, Trauma Lake, Mirror Lakes scattered throughout the plains; Kama Sa'malina (the "dreaming waters") in Eyendra's interior
+- **Lakes**: Tormluk, Trauma Lake, Mirror Lakes scattered throughout the plains; Wer Azenzi in northern Eyendra, where the Riin are most present; Kama Sa'malina, a lake country full of predators, in the far south
 - **Dragon Territories**: Ezra Olkanis claims the Eyendra forest; other dragons may hold territory in the western mountains
 
 #### Surrounding Seas
@@ -68,8 +68,14 @@ A rugged peninsula on Wycendeula's southeastern shore where the Plains meet God'
 
 ### Kilbyurn Mountains
 
-The massive range forming Wycendeula's western boundary, separating the plains from the Farlands beyond. See the Kilbyurn Mountains entry for terrain, river headwaters, and crossing routes.
+The massive range that runs north to south through Wycendeula, separating the forest of Fylvrae Sylvrym on the west from the plains on the east. See the Kilbyurn Mountains entry for terrain, river headwaters, and crossing routes.
 
 ### Rivers of Wycendeula
 
-Wycendeula's river systems drain the Kilbyurn Mountains and the Fylvrae Sylvrym forests eastward toward God's Bathtub and the Bay of Wolves. The Twilight River is the largest in the west, flowing through ulvsjael-patrolled Fylvrae Sylvrym to the bay; the Buzagi Wempu and Mydruli drain the northern and central Kilbyurns respectively; the Lilsau and its tributary the Voules drain the Carcass Hills southward toward the Eceraen foothills.
+The Mydruli and the Lygrone cross the plains to God's Bathtub. In the west, the largest is the Twilight River, which flows west through ulvsjael-patrolled Fylvrae Sylvrym to the Bay of Wolves. The Buzagi Wempu and Mydruli drain the northern and central Kilbyurns respectively; the Lilsau and its tributary the Voules drain the Carcass Hills southward toward the Eceraen foothills.
+
+<!-- author-notes -->
+- The Kilbyurn Mountains stand inside Wycendeula, with Fylvrae Sylvrym on their western side and the plains on their eastern side, as painted.
+- The Twilight River flows west to the Bay of Wolves, as painted.
+- The Riin lakes are Wer Azenzi. Kama Sa'malina is a separate district in the south with no link to the Riin (wer-azenzi, kama-sa-malina).
+- Eyendra's southern edge is north of East Whitewall, as painted. The Eceraen Mountains are far to the west of it.

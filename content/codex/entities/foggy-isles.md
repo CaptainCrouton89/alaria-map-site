@@ -10,9 +10,8 @@ relations:
   - { rel: spatial, kind: borders, target: "manual-mpifuckp-hzigt", note: "NW" }
   - { rel: spatial, kind: borders, target: "4208", note: "SW" }
   - { rel: spatial, kind: borders, target: "manual-mpiftlzz-35uhf", note: "S" }
-  - { rel: spatial, kind: borders, target: "4294", note: "NE; Veilkeeper mist drifts into the Sound's eastern edge" }
 ---
-The fog over the Foggy Isles never lifts, and it is not weather. It is a made thing, a standing working held in place by the Veilkeepers, the order that holds the islands and sells the one service the fog is good for. The isles themselves are unremarkable: a scatter of low, wooded islands in the northern Shattered Sea, close enough to Phyndarr Sound that the mist drifts into the channel's eastern edge and unnerves the crews passing through. What matters is that no one outside the order can find a way through the veil, and the order intends to keep it that way.
+The fog over the Foggy Isles never lifts, and it is not weather. It is a made thing, a standing working held in place by the Veilkeepers, the order that holds the islands and sells the one service the fog is good for. The isles themselves are unremarkable: a scatter of low, wooded islands in the northern Shattered Sea, about fifty miles off the mainland coast. Ships on the long run between the Western Isles and Phyndarr Sound, about 370 miles away, see the fog bank from a distance and steer around it. What matters is that no one outside the order can find a way through the veil, and the order intends to keep it that way.
 
 ### Sanctuary
 
@@ -28,3 +27,6 @@ Inside the veil there are no guards in the ordinary sense, because the Veilkeepe
 > — a keeper's greeting at the edge of the veil
 
 Tarkhon names the isles a problem it means to solve, the way it names Tollgate at the mouth of the Sound a problem. It has solved neither. A fortified island can at least be seen to be besieged. The fog cannot be fought, and the secrets the keepers hold over half the courts of the region, Tarkhon's own included, make the isles safer the louder the empire grumbles.
+
+<!-- author-notes -->
+- Phyndarr Sound is 367 miles away on the map, so the border with it and the mist drifting into the channel are gone. The isles are about 50 miles off the mainland.

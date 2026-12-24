@@ -51,7 +51,7 @@ The plateau takes its name from the constant wind that lifts fine dust off the g
 
 ### The haunted zone
 
-Kasper's death-curse fell heaviest on the stretch of coast running west from Kaspion toward Port Perith. The port itself lies just outside the haunted zone. Trade still passes through, because there is too much money in it to stop. Crews approach with caution and leave as soon as their business is done.
+Kasper's death-curse fell heaviest on the stretch of coast running west from Kaspion toward Port Perish. The port itself lies just outside the haunted zone. Trade still passes through, because there is too much money in it to stop. Crews approach with caution and leave as soon as their business is done.
 
 ### The Beak of Mueras
 
@@ -65,13 +65,21 @@ The deeper Taflex is Yngli territory. The communities here are descended from pe
 
 #### Eddiwood
 
-Eddiwood processes timber from the Taflex. The town stands on the western edge of Deadwood, just inland from Port Echo on the Beak. From here the lumber is floated down seasonal streams toward Port Echo or hauled overland to Bazz. Eddiwood is a rough, practical town with no interest in merchant-king politics, and it sells to whoever pays.
+Eddiwood processes timber from the Taflex. The town stands on the western edge of Deadwood, about ten miles inland from Port Echo on the Beak. No river joins it to the Taflex, so the logs are hauled about 100 miles overland to its mills. From here the lumber is floated down seasonal streams toward Port Echo or hauled overland to Bazz. Eddiwood is a rough, practical town with no interest in merchant-king politics, and it sells to whoever pays.
 
 <!-- author-notes -->
 - The page used to say "the Hammer family" held the Hammer Coast. It now says House Hammren, the name used on the pages for the Hammer Points, Labyrinth Sound, the Tarns, Sal'emri Bay and the Dustwind Plateau.
 - The voices on the plateau were left as a dispute between locals and unnamed scholars. The page now matches `dustwind-plateau`: many are wind, and some are the dead of Kaspion.
 - The Highlands were called "the one part of Mueras no merchant-king has bothered to claim," but this page says the Beak is unclaimed too. "The one part" is cut here.
-- Open: no recorded answer for where the walkers in the Walker Depths are going.
 - The map marks Cursius as a ruin on an islet, in agreement with `cursius.md`. The port's history and its use as a stop by ships avoiding Labyrinth Sound remain. The mainland coast turns south well to the east of the ruins.
-- North Agreben is the stretch of sea east of the Beak on the map and in `north-agreben.md` and `agreben-sea.md`, not an island to the southwest. The map also puts Port Perith west of Kaspion; `port-perith.md` places the port just outside the haunted zone.
+- North Agreben is the stretch of sea east of the Beak on the map and in `north-agreben.md` and `agreben-sea.md`, not an island to the southwest. The map also puts Port Perish west of Kaspion; `port-perith.md` places the port just outside the haunted zone.
 - The map puts Eddiwood in Deadwood on the Beak, not on the edge of the Taflex. Its role in the Taflex timber trade is unchanged. The plateau wind is constant in `dustwind-plateau.md`.
+- Port Perish was spelled Port Perith. The painted map reads Port Perish.
+
+Possible answers: where are the walkers in the Walker Depths going?
+
+They are going to Kaspion. When Kasper cast his death-curse 118 years ago, it caught the spirits of everyone who died in the city, including his own, and it has held them there since. The people of Mueras call them ghosts. The curse also holds the shadows of sailors who drown nearby, so their bodies get up, and Kasper steers them. The walkers cross the seabed toward the old capital, and the ones the currents catch wash ashore in Corpse Bay. The lights below the water are carried by drowned lantern-men of Kasper's fleet. Kasper means to have an army. The walkers avoid the Tide-Singers' shrines because the songs drown out his call.
+
+They are going home. These are sailors who refused to let go when they drowned, so each still has its spirit and knows where it is going. Each walker heads for the place it left, and the cliffs and currents of the coast turn it back, so the same bodies cross the same stretch of seabed for years. They climb anchor chains because a ship is the only way home they remember. The lights are the ship's lamps some of them still carry. When a Tide-Singer sings a walker's true name, it stops, lies down and does not get up again. A family that knows the name and brings something the dead person owned can end the walk.
+
+They are going west, to the edge of the world. The First Dark, the current that takes the shadows of the dead down to Malstaris, runs slow in the Walker Depths, so the drowned rise there with nobody raising them. They have no spirit and no purpose. The same current drags the shadows inside them slowly west, and the bodies go along. Few last the whole way, but the ones that do go over the edge into Celestia. They climb an anchor chain when it lies across their path, and then walk off the other side of the ship. The lights are the eyes of fish that feed on them. A party could follow the procession to find a crossing into Celestia.

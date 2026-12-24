@@ -7,7 +7,7 @@ tags: ["creature", "elemental", "earth", "highland", "jotunhills"]
 weight: major
 atmosphere: dangerous
 relations:
-  - { rel: culture, kind: originatedIn, target: "1265", note: "endemic to the high scarps of the Jotunhills; wakes out of the loose rock the frost-giant range is built of" }
+  - { rel: culture, kind: originatedIn, target: "1265", note: "found wherever high country sheds loose rock, most often in the high scarps of the Jotunhills; wakes out of the loose rock the frost-giant range is built of" }
 role: brute
 statblocks:
   - { id: scarpfall-dnd5e-standard, system: dnd5e, label: "Standard", cr: 12 }
@@ -15,17 +15,17 @@ review:
   aiWritten: false
   action: keep
 ---
-A scarpfall is a wild elemental that spends most of its long life as a slope of loose rock. High in the Jotunhills it looks like any other gray fan of loose stone, or scree, at the foot of a cliff. A charge slowly builds in the rock. No one has watched closely enough to say exactly when the slope is ready to wake. When it wakes, the whole face of the slope stands up, gathers into a single moving mass, and pours down the mountain onto whatever is below.
+A scarpfall is a wild elemental that spends most of its long life as a slope of loose rock. Scarpfalls are found wherever high country sheds loose rock, most often in the Jotunhills. A sleeping one looks like any other gray fan of loose stone, or scree, at the foot of a cliff. A charge slowly builds in the rock. No one has watched closely enough to say exactly when the slope is ready to wake. When it wakes, the whole face of the slope stands up, gathers into a single moving mass, and pours down the mountain onto whatever is below.
 
 ### What wakes in the rock
 
-Scarpfalls exist because of the way the Jotunhills break apart. The range is rolling highland, cracked by frost, and it sheds loose stone constantly. The stone piles into scarps and fans that never quite settle. Where a slope has lain in the same cold for ages, freezing and cracking season after season, it can wake. This is rare, and a given scarp may stand for a man's whole lifetime without stirring. The Jotun, the frost giants who hold the range, know the look of a slope that is close to waking, and they do not camp beneath it.
+The Jotunhills have more scarpfalls than anywhere else because of the way the range breaks apart. It is rolling highland, cracked by frost, and it sheds loose stone constantly. The stone piles into scarps and fans that never quite settle. Where a slope has lain in the same cold for ages, freezing and cracking season after season, it can wake. This is rare, and a given scarp may stand for a man's whole lifetime without stirring. The Jotun, the frost giants who hold the range, know the look of a slope that is close to waking, and they do not camp beneath it.
 
 A waking scarpfall keeps the proportions of the slope it was. A small one is a narrow slide of rock as high as a cottage. A great one is a moving cliff of grinding stone. It has a blunt front and no eyes. It senses movement through the ground. It wants to fall, and it heads downhill toward warm bodies gathered on a road or defending a pass. It can come down on a herd or bury a clan's larder cut into the cold rock.
 
 ### How it comes down
 
-A scarpfall is not especially fast. It is dangerous because its victims are usually standing on it or directly below it. When one wakes above a party crossing a high pass, it lets go and slides its whole mass down the cut. The stone fills the pass from wall to wall and buries the road and everyone on it, too deep for anyone to be dug out alive.
+A scarpfall is not especially fast. It is dangerous because its victims are usually standing on it or directly below it. When one wakes above a party crossing a high pass, it lets go and slides its whole mass down the cut. The stone fills the pass from wall to wall and buries the road and everyone on it. Someone caught near the edge has about a minute to claw free before the rock settles. After that they are too deep for anyone to dig out alive.
 
 A scarpfall can bring down a switchback wall or a garrison gate under its weight as easily as it crushes a mule. It can also move through the slope beneath a road and make the road collapse without ever showing on the surface. The giants have lost the fortifications at the mouth of more than one pass this way. The wall was standing one morning and gone by the next, with a new gray fan of scree where the gate had been.
 
@@ -41,7 +41,7 @@ Whole stretches of Jotun territory have changed hands after a scarpfall died in 
 
 A scarpfall can be killed for good. Break the moving mass apart, or wear it down until it can no longer hold its shape, and the charge that animated the slope is spent. That slope will not wake again.
 
-Anyone fighting a scarpfall has to keep their footing on a moving mountainside. The only sure way to survive one is to get off the slope and let it pour itself out on empty rock, and a party pinned in a pass cannot do that. The giants advise travelers to avoid the ground below a slope that is close to waking and to keep quiet near it.
+Anyone fighting a scarpfall has to keep their footing on a moving mountainside. The only sure way to survive one is to get off the slope and let it pour itself out on empty rock, and a party pinned in a pass cannot do that. Jotun hunters teach their young to keep clear of a slope that is close to waking and to pass it in silence.
 
 ### Hooks
 
@@ -77,3 +77,5 @@ VOICE: no boldface, straight quotes, definitional opener, hard burstiness, no ru
 PROSE PASS. The residue section formerly headed "What the slope keeps" is now "What it leaves behind", and "Whether it can be put down" is now "Killing one". The one-clause contrast with the elemental knight, and the contrast with the northern haunts that worsen when broken, were cut from the body; no fact about the scarpfall changed.
 
 Prose pass: the Jotun keep captives for food and living captives have been rescued after months of freezing (`jotunhills.md`, Relations with Neighbors). The same page identifies the Shamayok Hills as the home of the raiding clan. The cause of waking remains private.
+
+Changed facts: scarpfalls also live outside the Jotunhills, since other highland pages mention them. A person buried by one has about a minute to get free, which reconciles the page with the escape roll in the statblock.

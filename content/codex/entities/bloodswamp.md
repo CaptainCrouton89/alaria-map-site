@@ -14,7 +14,7 @@ The Bloodswamp is a large wetland in southwestern Kadroka where the region's maj
 
 ### Geography
 
-The swamp forms where the Royko River's tributaries (the Sikuri, the Noara, and smaller streams) merge into a single drainage. The terrain is a maze of channels, pools, reed beds, and sodden ground. At its largest, in the wet season, it measures roughly 15-20 miles north to south and 30-40 miles east to west. In the dry season it shrinks to a core of permanent wetland that is still large.
+The swamp spreads across the confluence of the Sikuri and the streams that feed the Royko. From here the Royko flows southwest into Tythikerys. The terrain is a maze of channels, pools, reed beds, and sodden ground. At its largest, in the wet season, it measures roughly 15-20 miles north to south and 30-40 miles east to west. In the dry season it shrinks to a core of permanent wetland that is still large.
 
 ### The name
 
@@ -66,3 +66,9 @@ The scavengers also tell of older things beneath the battlefield debris. The swa
 
 <!-- author-notes -->
 Dranabaru is on the north bank east of the confluence on the painted map, not due north of the Bloodswamp. Arigaska lies farther east.
+
+Possible answers: Who fought here before Kadroka and the Tytheri?
+
+Another people who drank the Dying One's ichor. It bleached them and made them raiders, as it has done to the Tytheri, and they came north through the same wetland. Their last army was cut off from the Agony Stones in the swamp and died of withdrawal. In the lowest layer of mud, the scavengers find their bones, weapons and stoppered flasks. A Tythmaster would recognize the dried ichor inside the flasks, and some of the Tytheri might start to ask whether their own people will end the same way.
+
+The nations of the Dragon Purge, who trapped the last Dark Elf riders here as they fled north and killed their dragons over the swamp. The dragons' bones are still in the mud. Melekas is old enough to remember the battle and did not come to help. Its informants buy any dragon bone the scavengers bring in, so that nobody asks about it.

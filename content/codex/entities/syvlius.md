@@ -8,7 +8,7 @@ zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L6257"]
 relations:
   - { rel: spatial, kind: within, target: "3206" }
-  - { rel: culture, kind: inhabitedBy, target: "race-sylthik" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human-sylthik" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwarf-drasnian" }
 review:
   aiWritten: true
@@ -31,3 +31,6 @@ Syvlius is controlled by Drasnians and gangs, not by anything that resembles a g
 The heroes who led the revolution—Xe, Alice, Bryce, Woof, Bordrick, and Snuffles—have moved on. They lit the fire and left others to deal with the aftermath. Some Drasnians curse them for it; others consider them liberators regardless of what came next.
 
 The Dead Moon Tribe maintains a presence, but they haven't occupied the city. Their warriors come and go, meeting with various Drasnian leaders, but they've retreated to Moonwood rather than trying to hold urban terrain. What they want from the alliance remains unclear.
+
+<!-- author-notes -->
+- The Sylthik of Kyagos are the human ruling caste (race-human-sylthik), not the serpent-folk (race-sylthik).

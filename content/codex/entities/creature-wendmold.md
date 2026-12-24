@@ -3,7 +3,7 @@ id: "creature-wendmold"
 name: "Wendmold"
 entityType: creature
 blurb: "A fungal mat in the Caves of Nykthos whose spores ruin the sense of direction, so people wander into dead-end galleries and die there."
-tags: ["creature", "slab-underside", "fungal", "plant"]
+tags: ["creature", "cave", "fungal", "plant"]
 weight: standard
 atmosphere: cursed
 relations:
@@ -48,7 +48,7 @@ WHAT IT IS / concept. CR7 controller fungal (B6 #4), Caves of Nykthos (eastern A
 
 RESOLUTION (NON-banned beat). The answer is the "walking it roped" sensory-avoidance: a fixed EXTERNAL reference (a paid-out rope, a called/trusted heading) beats the internal-bearing scramble, so a roped crew walks straight through. This is the dominant resolution (like Nullrasp/Mutewelt avoidance answers), NOT a banned beat. The note about burning the sheet for a season before the mycelium regrows is secondary to the rope in "Walking it roped" — it is deliberately NOT framed as a futility/clearing-buys-a-season resolution, to keep the batch at exactly ONE banned-beat creature (B6 #5's rescue-clock). NO death-residue section.
 
-WHY HERE (load-bearing). originatedIn 916 (Caves of Nykthos — leyline-dead, void-seam cave; scout findings §4B). The dead leylines are the whole reason it can win here: nothing leyline-fed grows to contest it, and it needs no magic, only cold stone + still air + a trickle of the lost. Canon consumed: Nykthos leyline-dead/void-seam (home of the Unmade, Nullgrike, Lockseam, Boltstope). No daemon, no strand, no resurrection. Tagged slab-underside per seed (NOT astral/forge = W8; NOT zylogmus = W9).
+WHY HERE (load-bearing). originatedIn 916 (Caves of Nykthos — leyline-dead, void-seam cave; scout findings §4B). The dead leylines are the whole reason it can win here: nothing leyline-fed grows to contest it, and it needs no magic, only cold stone + still air + a trickle of the lost. Canon consumed: Nykthos leyline-dead/void-seam (home of the Unmade, Nullgrike, Lockseam, Boltstope). No daemon, no strand, no resurrection.
 
 DEDUP / WHAT IT IS NOT (the comparisons are recorded here, not in the body):
 - NOT creature-pale-congregation (fungal controller, swamp): the Congregation PUPPETS drowned corpses and CHARM-LURES recruits to join it; Wendmold animates nothing, persuades no one, has no use for a whole body — only a wrongness in your stride.
@@ -64,4 +64,16 @@ NAME. "Wendmold" — wend (archaic: to make one's way / to wander; unpacked in-w
 
 STATBLOCK: wendmold-dnd5e-standard, CR7, role controller. Large plant; the statblock is the reachable fruiting sheet. Disorienting Spores aura (DC 15 Con or lose directional control on first move; fixed-external-reference / not-breathing auto-succeed — the built-in answer), Thickest at the Dead-End (the herding strategy), Body Is the Mat (the sheet is killable; mycelium regrows — flavor, not the resolution), Rooted; Mycelial Tendrils (grapple + pull toward the dead-end), Spore Gust recharge cone. All numbers by hand; statlint-clean target. (Spore DC 15 = 8 + PB3 + Con +4.)
 
-PROSE PASS. The body used to say the Nykthos leylines were "burned out and void-bitten." It now says a void working erased the leyline, to match the Caves of Nykthos page (916), where the seam was canceled outright by a shaper of Nilus. The same page and the painted map place the caves in the eastern Aqueandrekons. The old slab-underside tag came from the seed, not the location. Light can be carried in (creature-wickbloom.md), and a called heading can replace a rope as described in "Walking it roped".
+PROSE PASS. The body used to say the Nykthos leylines were "burned out and void-bitten." It now says a void working erased the leyline, to match the Caves of Nykthos page (916), where the seam was canceled outright by a shaper of Nilus. The same page and the painted map place the caves in the eastern Aqueandrekons. Light can be carried in (creature-wickbloom.md), and a called heading can replace a rope as described in "Walking it roped".
+
+CHANGED FACTS.
+- The slab-underside tag is gone, because the caves are in the eastern Aqueandrekons.
+- The statblock now moves victims at random only in a fight. Otherwise they drift slowly without noticing, as the page says.
+
+Possible answers: who cut the rope in "The spiral of bones"
+
+A hollowstalk pack. It came up hungry from the lower galleries and dropped on the scout from the ceiling, and a hooked claw parted the rope in the struggle. The rope is torn more than cut, and there are fresh scratches on the wall above head height. The pack still hunts the approach and will try the last person on the party's line.
+
+A lockseam. The rope ran across a doorway two galleries back, and the sentinel set into that doorway took the moving line for something crossing and brought its maul down. The ends of the rope are crushed flat. The scout never knew until his line came back slack. Any rope laid through that doorway will be cut the same way, so the party has to find another way to run one.
+
+One of the crew. The scout had found something valuable and called back that he was bringing it out, and the man paying out his rope cut it with a knife, meaning to return for the find alone. The cut is clean and lies close to where the crew was standing. He is still with them, and he volunteers to go in with the party.

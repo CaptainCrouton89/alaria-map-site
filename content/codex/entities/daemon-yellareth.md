@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Golden Age of Man (~180,000 years ago) — among the earliest of the Golden Age daemons. **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when Long-Winter infant mortality became universal and the household rite she required — the safe-birth thanks — had no occasions left to perform.
 
-**Worshipped by:** The birth-attendants of the Golden Age, the matrilineal traditions across cultures, and the household fertility cults practiced at the threshold of the women's chambers rather than at any public shrine. No living culture maintains her worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The birth-attendants of the Golden Age, the matrilineal traditions across cultures, and the household fertility cults practiced at the threshold of the women's chambers rather than at any public shrine. No living culture maintains her worship.
 
 Yelláreth's cult predates urbanism. She is older than the Golden Age cities, older than written record, older than any of the warrior-gods whose theologies the God War later wrecked. Her worship was domestic and concrete: a small offering in the birth-chamber, a name spoken at the cutting of the cord, a thanks given when the mother stood up well and the child cried. The rite was the *thanks*, not the asking — her doctrine held that a safe birth was a gift recognized after the fact, not a favour begged in advance.
 

@@ -2,7 +2,7 @@
 id: "nation-urzula"
 name: "Urzula"
 entityType: region
-blurb: "A city-state built beneath massive waterfalls in the Seyiy region of the Elder Wilds—the only significant settlement in the region outside L'Coth D'hari."
+blurb: "A city-state built beneath massive waterfalls in the Seyiy region of the Elder Wilds."
 coordinates: [395, 435]
 zoomLevel: 3
 tags: ["state", "city_state", "elder_wilds"]
@@ -15,7 +15,7 @@ relations:
   - { rel: spatial, kind: within, target: "1806" }
   - { rel: culture, kind: inhabitedBy, target: "race-human" }
 ---
-A city-state built beneath massive waterfalls in the Seyiy region of the Elder Wilds—the only significant settlement in the region outside L'Coth D'hari.
+A city-state built beneath massive waterfalls in the Seyiy region of the Elder Wilds.
 
 ### Overview
 Urzula clings to cliff faces and occupies caves behind curtains of falling water. The city exists in perpetual mist, the roar of waterfalls a constant backdrop to daily life. Climbers hang from ropes along the cliffside, harvesting the rare plants that grow only in this unique microclimate—medicinal mosses, exotic herbs, bioluminescent fungi.
@@ -62,3 +62,6 @@ The depths below the city harbor unknown threats from the titan ruins. Occasiona
 The jungle surrounding Urzula contains the standard dangers of the Elder Wilds—though the apes rarely venture this far south into Seyiy.
 
 See: Elder Wilds - Urzula
+
+<!-- author-notes -->
+Changed: removed the claim that Urzula is the only significant settlement in the region outside L'Coth D'hari. There are others.

@@ -21,10 +21,14 @@ No practice marks them more than the keeping of names. A Laeren learns the true 
 > Say your mother's mother's name, and hers, and do not stop until I tell you to stop. A child who tires of the list has not yet understood what the list is for.
 > — a Laeren name-keeper's instruction, common across the three kingdoms
 
-The Laeren live small inside a large country. Whole forests belong to the fae: Iyaklomori Grera in the south, the living heart of Amholia Greras in the center. The elves keep to the edges, the coast roads and the river-margins, and cross the deep interior only by the two waterways the fae allow. They wrote this deference into law after older lessons taught it. King Kilren raised a fortress in the forbidden wood three thousand years ago and lost ten thousand soldiers in a single night, and came home unable to speak. The Laeren did not avenge him. They marked the place, left it standing, and the lesson held.
+The Laeren live small inside a large country. Whole forests belong to the fae: Iyaklomori Grera in the south, the living heart of Amholia Greras in the center. The elves keep to the edges, the coast roads and the river-margins. In Iyaklomori Grera they may cross only by the Kilgre Venora road or the diagonal trail. They wrote this deference into law after older lessons taught it. King Kilren raised a fortress in the forbidden wood three thousand years ago and lost ten thousand soldiers in a single night, and came home unable to speak. The Laeren did not avenge him. They marked the place, left it standing, and the lesson held.
 
-Their politics run on patience. Each kingdom sends four voices to Laeroth Esori, two men and two women, and each kingdom carries one vote regardless of how many it speaks for. Lenora feeds the confederation and holds most of its people, and is outvoted at every turn by Illron and Deo Esari, who prefer the old arrangements. The titan bone Deo Esari draws from the Kelder peaks, most of the world's supply, is confederation property under the same treaty. So a Lenora landholder grows rich on grain while the rarest material in Alaria passes through hands he is forbidden to touch. The resentment is old and quiet. It has not yet been enough to break four thousand years of habit.
+Their politics run on patience. Each kingdom sends four voices to Laeroth Esori, two men and two women, and each kingdom carries one vote regardless of how many it speaks for. Lenora feeds the confederation and holds most of its people, and is outvoted at every turn by Illron and Deo Esari, who prefer the old arrangements. The titan bone Deo Esari draws from the Kelder peaks, most of the world's supply, is confederation property under the same treaty. So a Lenora landholder grows rich on grain while the rarest material in Alaria passes through hands he is forbidden to touch. The resentment is old, and it is no longer quiet. The Landsmeet now demands new terms at Laeroth Esori, and the head of its largest house has drafted a plan for Lenora to leave.
 
 #### Aspects
 - Keeper of the unbroken name
 - Small inside a large country
+
+<!-- author-notes -->
+- The fae allow two routes, a river-road and a trail (iyaklomori-grera). The text had two waterways.
+- Lenora's resentment is now open, per lenora.

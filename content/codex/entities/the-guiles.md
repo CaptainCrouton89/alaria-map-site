@@ -16,7 +16,7 @@ The cause has never been confirmed. It may be residual magic from the nearby ley
 
 ### The forest
 
-The Guiles covers perhaps fifteen miles east to west and twenty north to south, though the figures vary wildly depending on who measures it and when. Most of the trees are old-growth oak, ash, and maple. The undergrowth is thick enough to block sightlines and muffle sound.
+The Guiles is a band of forest about a hundred miles long from southwest to northeast and fifty miles wide. Those figures come from walking around the outside. Measurements taken inside vary wildly depending on who makes them and when. Most of the trees are old-growth oak, ash, and maple. The undergrowth is thick enough to block sightlines and muffle sound.
 
 The ground looks level and uniform, but gentle slopes steepen without warning and streams seem to flow uphill. A clearing that looks a hundred yards away turns out to be a few steps off, while a tree that looks close can take hours to reach. The sun is visible through the canopy and is no help, because it seems to rise in a different direction depending on where you stand.
 
@@ -28,9 +28,9 @@ Every tree, stream, and clearing looks perfectly ordinary. There is no obvious i
 
 #### Distance and direction
 
-The distance to a landmark says nothing about how long the walk will take. It might be minutes or hours. Travelers who walk in a straight line come out somewhere other than where the line pointed.
+The distance to a landmark says nothing about how long the walk will take. It might be minutes or hours. Travelers who are sure they have walked in a straight line come out somewhere other than where they were heading.
 
-Compasses give a reading, but it doesn't correspond to the geography outside. A party that marches east by the compass or the sunrise may leave the forest on another side entirely.
+A compass doesn't help, because travelers can't trust what they see on its face. A party that believes it is marching east by the compass or the sunrise may leave the forest on another side entirely.
 
 #### Memory
 
@@ -38,7 +38,7 @@ People who spend a long time in the Guiles have trouble remembering why they ent
 
 #### Sound
 
-Voices seem to come from the wrong direction, and an echo can arrive before the sound that made it. At times the whole forest goes silent at once, and the noise returns just as suddenly.
+Voices seem to come from the wrong direction, and an echo sometimes seems to come before the shout that made it. At times everyone in a party hears the whole forest go silent at once, and the noise returns just as suddenly.
 
 ### Surviving the Guiles
 
@@ -46,7 +46,7 @@ Physical marks on trees stay reliable. A party that blazes a trail can follow it
 
 Groups sometimes rope themselves together. A companion you can touch is where you think they are, whatever your eyes and ears tell you.
 
-Some travelers cross at night and report that the distortion weakens after dark. Travelers may make fewer mistakes because they see less, or whatever causes the distortion may be less active at night. The drawback is having to find a way through dense forest without light.
+Some travelers walk only at night and report that the distortion weakens after dark. The forest is too wide to cross in one night, so they camp through each day without moving. Travelers may make fewer mistakes because they see less, or whatever causes the distortion may be less active at night. The drawback is having to find a way through dense forest without light.
 
 The most reliable option is a local guide. Both the Cogheads and the Twaan know paths through the Guiles that stay relatively stable. Neither group enjoys spending time in the forest, so their guides are reluctant and expensive.
 
@@ -76,5 +76,23 @@ To the east, the forest opens onto the plains that run toward the Desert of One 
 
 <!-- author-notes -->
 - Borders corrected against the painted map in the prose pass. Kobuk was "South/Southeast"; the map and the `borders` note on `kobuk` (1066) put it southwest. The east side was "the broader Wurmspine foothills"; the map shows open plains and then the Desert of One Million Shards (486). The north side "gradually merge[d]" with the Twaan Forests; the map shows open country between them, and `wilderness-twaan-forests` has scrubland on its southern edge.
-- Unsettled: the page gives the forest as about fifteen by twenty miles. At 8 miles per pin unit, the painted forest is roughly 75 miles across each way.
-- Unsettled: the cause of the distortion, and what the Wardens are, have no recorded answer. A ley line crosses the forest on the map.
+- Size from the painted map: about 100 by 50 miles (was 15 by 20). It takes several nights to cross. The Air leyline runs through the middle of it and crosses the Fire leyline at Hermelia's Lair, just west of the forest.
+
+Whichever cause is used, it works on sight and hearing. A compass still points true, and travelers misread the needle. Exhaustion and days without a reliable landmark wear away their sense of purpose. The sudden silence is local to each group, and people assume the whole forest went quiet.
+
+Possible answers: what causes the distortion
+
+Glass dust from the Desert of One Million Shards. It bends light and sound wherever bark and leaf litter hold it. It is thickest on the eastern edge, does less when there is no sunlight to bend, and doesn't collect on the bare hot ground to the west. Washing the dust out of a camp makes the camp safe.
+
+The displacers. Each one picks a party, follows it, and has to fool only that party. They hunt most along the eastern edge, where travelers and game come in off the plains. They den at night, and they won't go onto the hot ground of the Hellion Hills.
+
+The Air leyline through the middle of the forest. It stacks layers of air that bend light and carry sound the wrong way. They settle at night. The hot ground to the west breaks them up, so they are deepest along the eastern edge.
+
+Possible answers: what the Wardens are
+
+The oldest displacers, clever enough to herd people as well as hunt them.
+
+Misled who are no longer fooled. They know the forest perfectly, want it left alone, and lay false trails ahead of visitors. They leave a party's own cuts alone, so following your own blazes back still works.
+
+Nobody. Guides tell the story to keep their prices up.
+- Straight lines, compass readings and the sudden silence are now described as what a party perceives, to fit the paragraph that begins "Whichever cause is used".

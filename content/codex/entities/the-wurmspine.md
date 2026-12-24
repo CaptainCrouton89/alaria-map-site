@@ -8,7 +8,7 @@ coordinates: [173, 172]
 zoomLevel: 2
 sources: ["all_sections_formatted/Rimihuica.md#L51"]
 relations:
-  - { rel: spatial, kind: within, target: "2455" }
+  - { rel: spatial, kind: borders, target: "2455", note: "S" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwarf-uline" }
   - { rel: culture, kind: inhabitedBy, target: "race-goblin-coghead" }
   - { rel: culture, kind: inhabitedBy, target: "race-rhea" }
