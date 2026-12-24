@@ -14,6 +14,6 @@ review:
   action: keep
   notes: "Southernmost Trømgar settlement / staging base into Nashua; matches map [321,304] southern edge. On-theme."
 ---
-The southernmost major settlement, positioned where the mountains give way to foothills. Kavnendal serves as Trømgar's forward operating base for offensive operations into Nashua territory—the staging point for raids that have been conducted, with ritualistic regularity, for generations.
+Kavnendal is the southernmost major settlement in Trømgar, built where the mountains give way to foothills. The Strømgodden use it as their forward base against Nashua. Raiding parties have set out from here for generations, and they go as regularly as a religious rite, because the Strømgodden fight the war as an offering to their gods.
 
-Unlike the other fortress-cities, Kavnendal has significant surface construction—barracks, training grounds, and the facilities needed to support expeditionary forces. It's the most "normal" Strømgodden city, and also the most frequently attacked.
+Most of Trømgar's fortress-cities are cut into the mountainsides. Kavnendal has far more building above ground than the others, with barracks, training grounds and everything else an expedition needs before it marches. A visitor from outside Trømgar would find it the most ordinary-looking of the Strømgodden cities. It is also the one attacked most often, since the Ix'Vasyla lizardfolk of Nashua raid Trømgar in return.
