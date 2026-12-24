@@ -26,7 +26,7 @@ Whatever is happening at Melera Skeyad, it's getting worse. The corruption sprea
 
 But the wrongness carries further than the poison. All Faesong is one current, and a soured pool does not stay a local matter: anything old enough or deep enough in the song feels the discord at a distance, the way a held chord feels a single string pulled flat. None of them can yet say what they are hearing. They know only that one of the song's deep reservoirs has begun to lie—and a reservoir that lies is worse than one cut silent, because a silenced grove is merely dead, while Melera Skeyad still sings, and the song is wrong.
 
-<!-- author-notes
+<!-- author-notes -->
 GM-true (settled fae/faesong canon): the souring here is the corruption thread, and its origin is
 the Surrey Mahaila sickness, NOT the Queen of the Forest. The Dwelyn belief that Melera Skeyad is
 the epicenter is only half-right—it is the densest Faesong reservoir within reach, so the place the
@@ -36,4 +36,3 @@ off because all Faesong is one current—she does not and cannot cause it; never
 causally. The ultimate first cause of the Surrey Mahaila sickness is a deliberate open campaign hook
 (see creature-surrey-mahaila, which keeps it unresolved). Canon weighting: a soured reservoir is
 worse than a cut one—a silenced grove is merely dead, but a soured pool still sings, and the song lies.
--->
