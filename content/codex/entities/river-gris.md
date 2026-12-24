@@ -10,6 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-The River Gris starts in the streams of [[manual-mphrc14b-bm0l5|Shiver Valley]], on the north side of the Kharvorn Mountains, and runs west through the [[1301|Winterwood]]. It then turns north across the [[1248|Celedrim Plains]] to the lake in the crater of [[1289|Predatak]], more than six hundred miles away.
-
-On the plains it passes between the mountains and the [[1264|Hills of the Lost]], where travelers easily lose their way. In winter the [[race-dwarf-zwaeron|Zwaeron]] guide sledges along the frozen river instead of crossing the hills. The ice is weakest where a stream comes in from the mountains, so they haul the sledges up the east bank before each one and go around.
+The River Gris starts in the streams of [[manual-mphrc14b-bm0l5|Shiver Valley]], on the north side of the Kharvorn Mountains, runs west through the [[1301|Winterwood]], and then turns north across the [[1248|Celedrim Plains]] to the lake in the crater of [[1289|Predatak]]. In winter the [[race-dwarf-zwaeron|Zwaeron]] guide sledges along the frozen river, because travelers easily lose their way in the [[1264|Hills of the Lost]] beside it. The ice is weakest where a stream comes in from the mountains, so they haul the sledges up the east bank before each one and go around.

@@ -13,4 +13,4 @@ review:
 The dragon Malydia lairs on a peak in the northern part of [[1278|Shargon]], close to the edge of [[1270|Konai Mora]]. [[race-human-neth|Neth]] bands camp in these mountains while they fish the basin's lakes. None of the stone circles that mark their safe camps is within sight of the peak.
 
 <!-- author-notes -->
-The map paints this pin with the same purple dragon's head as Zosuun, so Malydia is a dragon. There is no creature page, and the dragon's sex, kind and color are not decided.
+The map paints this pin with a dragon's head of the same shape as Zosuun's, in a darker purple, so Malydia is a dragon. There is no creature page, and the dragon's sex, kind and color are not decided.

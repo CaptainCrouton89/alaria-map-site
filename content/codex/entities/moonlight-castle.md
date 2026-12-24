@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Moonlight Castle is a ruin of white stone in the northern [[1252|Dreamplains]]. It was built in one of the short periods when singers brought [[person-bryn|the sun]] this far north, and abandoned when the cold returned. By day its walls are hard to make out against the snow, but the stone shines in moonlight, so [[race-human-neth|Neth]] travelers who want its shelter look for it at night.
+Moonlight Castle is a ruin of white stone in the northern [[1252|Dreamplains]]. It was built at a time when singers had brought [[person-bryn|the sun]] this far north, and abandoned when the cold returned. By day its walls are hard to make out against the snow, but the stone shines in moonlight, so [[race-human-neth|Neth]] travelers who want its shelter look for it at night.

@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-The Silver Hills are a low part of the [[2462|Wurmspine]], just south of the border of [[692|Morgnor's Cradle]]. Many minerals turn up in them, but every vein is thin, and the silver runs out soonest. Most of the diggings are pits no deeper than a man is tall, and prospectors camp in the old ones to get out of the wind.
+The Silver Hills are a low part of the [[2462|Wurmspine]], just south of the border of [[692|Morgnor's Cradle]]. Many minerals turn up in them, but every vein is thin, and the silver runs out soonest. Most of the diggings are pits no deeper than a man is tall.
