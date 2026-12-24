@@ -13,7 +13,7 @@ statblocks:
 review:
   aiWritten: true
 ---
-A silvertongue is the body of a person who has swallowed slick silver. The person is dead, and the soul has crossed over as it does in any other death. The body goes on breathing and walking, and it is always hungry. Its tongue and teeth are coated in bright liquid metal, its veins show silver through the skin and its eyes are like small mirrors. Nearly all of them were Uline miners and their families. They still wear what they died in, so a pack comes down a road in aprons and work boots.
+A silvertongue is the body of a person who has swallowed slick silver. The person is dead, and the spirit has left for [[plane-celestia|Celestia]] as it does in any other death. The body goes on breathing and walking, and it is always hungry. Its tongue and teeth are coated in bright liquid metal, its veins show silver through the skin and its eyes are like small mirrors. Nearly all of them were Uline miners and their families. They still wear what they died in, so a pack comes down a road in aprons and work boots.
 
 ### How the plague spreads
 
