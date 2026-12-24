@@ -23,7 +23,7 @@ If they missed all three, [[person-nerina|Nerina]] sits down at their table. She
 The truth, for you only:
 
 - The bank holds three records that matter. They are described in full below.
-- Don Aurelio Torvachi, the patrón of Yibiye, owns the bank and has read all three. He wants the debt fraud exposed by somebody other than himself. He would rather that the other two stayed where they are.
+- Don Aurelio Torvachi, the patrón of Yibiye, owns the bank and has read all three. He wants the debt fraud exposed by somebody other than himself. He does not offer the other two, because one of them would close his own port. He does not stop anyone who takes them.
 - The players get at least the receipts, whatever they do. Everything beyond that depends on them.
 
 ## Who wants what
@@ -34,7 +34,7 @@ The truth, for you only:
 - **Ortensia Serra,** 63, a varnish maker with a shop by the timber quay, wants to be left alone with her pots.
 - **[[person-caterina-marrovini|Caterina]]** is at the harbor inn and sails in the morning on her own ship. She does not come to the bank.
 
-[[person-tommasa-lanti|Tommasa]] left for Awobiso by the first boat, because the yard cannot spare her. [[person-red-the-screaming-blade|Red]] has shut herself in her cabin on the Valdrossi ship.
+[[person-tommasa-lanti|Tommasa]] and Corrado left for Awobiso by the first boat, because both of them are needed there. [[person-red-the-screaming-blade|Red]] has shut herself in her cabin on the Valdrossi ship.
 
 ## The three records
 
@@ -48,7 +48,7 @@ A bundle of true copies, tied with red thread. For every passage debt, [[person-
 |---|---|---|
 | Rosalba Ferrani | Paid in full on 1 Greenreach 3346, 330 marks. Paid in full again on 1 Greenreach 3351, 785 marks | Owes 3,060 marks |
 | [[person-livio|Livio]] | Paid in full on 9 Stillturn 3375, 92 marks in three payments | Nothing paid |
-| Ciro, Nerina's brother | Paid in full in 3374, and 20 marks every quarter since then | Owes 52 marks |
+| Ciro, Nerina's brother | Paid in full in 3374, and 20 marks every quarter since then | Owes 52 marks. About half of the payments have been entered, long after they were made |
 | [[person-tarzik|Tarz'ik]] | Paid in full on 4 Goldreap 3375, 250 marks | Nothing paid. Her paper was then sold to Caterina's agent for 380 marks |
 | [[person-nello|Nello]] | 22 marks paid | Nothing paid. His paper was sold to Caterina's agent for 192 marks |
 | Gualberto Pini | Paid in full on 3 Kindling 3371, 392 marks | Owes 772 marks |
@@ -90,7 +90,7 @@ The lines above and below it show what coffins usually cost. "Boards, 2 marks. V
 
 Three sheets, pinned together. They come from a locked cage and not from the open shelves.
 
-> 14 Kindling 3364. For work at the palazzo in Awobiso: 200 marks paid, and 400 to be paid when the chair there is empty. This bank guarantees the second sum, at the request of the man who is to do the work. Sealed: E. Valdrossi.
+> 14 Kindling 3364. For work at the palazzo in Awobiso: 200 marks paid, and 400 to be paid when the chair there is empty. This bank guarantees the second sum, at the request of the man who undertakes the work. Sealed: E. Valdrossi.
 
 > 3 Lowlight 3366. For work at the palazzo in Awobiso: 200 marks paid, and 600 to be paid when the chair there is empty. Guaranteed as before. Sealed: E. Valdrossi.
 
@@ -98,7 +98,7 @@ Three sheets, pinned together. They come from a locked cage and not from the ope
 
 Across the last one somebody has written: "Closed, 1 Kindling 3370. The chair is not empty. No more work is wanted. It costs too much. E.V."
 
-The man who did the work did not trust Don Emilio to pay him, and so he asked for a guarantee. That is the only reason why any of this was written down.
+The man who hired the others did not trust Don Emilio to pay him, and so he asked for a guarantee. That is the only reason why any of this was written down.
 
 **What it proves:** Don Emilio paid for the men with knives in 3364 and 3366 and for the sawn stair in 3369. Corrado can say from memory what happened in each of those years, and the dates fit. It is a breach of the pact. If it is proved in front of witnesses, the other three cities have to close their ports to Kokotintin until he pays.
 
@@ -128,7 +128,7 @@ He is Isacco, and he will be their clerk. The rules are painted on a board, and 
 - Copies are made by the bank and cost one mark for each page. A copy with the bank's seal is accepted in all four cities.
 - Everything else is private.
 
-There is one more rule, and it is not on the board. A debtor may send somebody else, with a letter that bears the print of the debtor's palm. If the players show him Rosalba's letter, he goes pink and says that it is quite in order, and that nobody has ever brought him one before.
+There is one more rule, and it is not on the board. A debtor may send somebody else, with a letter that bears the print of the debtor's palm. If the players show him Rosalba's letter, he goes pink and says that it is quite in order, and that nobody has ever brought him one before. Nerina has not heard of the rule either. Her brother is a day's sail away, so a letter from him could not arrive before the players leave.
 
 "Everything else" is the burial fund, the contracts and Ciro. Isacco adds that Don Aurelio would be pleased to give them tea at any time today. He says it as if it were one more rule.
 
@@ -137,7 +137,7 @@ There is one more rule, and it is not on the board. A debtor may send somebody e
 | Way | What it gives for certain | What it can give |
 |---|---|---|
 | Bargain with Don Aurelio | One record for each secret | All three |
-| Look at the files | The players' own receipts, and Rosalba's if they have her letter | Where the other two records are kept |
+| Look at the files | The players' own file, and Rosalba's if they have her letter | Where the other two records are kept |
 | Break in at night | Whatever they have time to find | All three, and one thing that they did not come for |
 
 **If they do nothing,** go to "If they come away with nothing" near the end.
@@ -151,7 +151,7 @@ There is one more rule, and it is not on the board. A debtor may send somebody e
 The room is small, with one window and a very tidy table. A thin man in gray gets up when you come in. He pours tea for each of you, and he gives each of you the thing you like in it without asking. "I watched your play," he says. "I made some notes. I hope you do not mind. Please tell me what you would like to have."
 ```
 
-His price is always the same: **for each record, one true thing that he does not already know.** He explains it as if he were giving the price of rope. He will say at once whether he knew a thing, and he does not cheat. If he knew it, it does not count, and they may try another.
+His price is always the same: **for each record, one true thing that he does not already know.** He does not bargain over it. He will say at once whether he knew a thing, and he does not cheat. If he knew it, it does not count, and they may try another.
 
 **He gives exactly what they ask for.** If they ask for "proof against Emilio", he asks proof of what. If they ask what the burial fund paid for this year, he gives them a page with six lines, and one of them is the payment to Serra. If they ask for the receipts of the fighters, he asks which fighters, and writes the names down. He does not mislead them. He tells them once, "I answer the question. People are often disappointed that I did not answer the other one."
 
@@ -161,11 +161,11 @@ His price is always the same: **for each record, one true thing that he does not
 
 | The secret | What he does with it | What it costs the players |
 |---|---|---|
-| The dragon under Mpehi demands a soul (evening 4 or 5) | He puts down his cup. He pays for it at once | Donna Serephina knows by the Crown who told him. She will make them no offer, and any favor that she owed them is gone |
+| The dragon under [[3761|Mpehi]] demands a soul (evening 4 or 5) | He puts down his cup. He pays for it at once | Nobody else knew it, so Donna Serephina knows by the Crown who told him. She will make them no offer, and any favor that she owed them is gone |
 | The noise under Mpehi was an animal (evening 5) | He is amused, and relieved | Nothing. She will be annoyed for a day |
-| The fighters are talking about a strike (evening 4) | He writes nothing down, which is unusual. He tells nobody | Nerina hears that they told him. Sorelin knows before evening 9, and she is an enemy |
+| The fighters are talking about a strike (evening 4) | He writes nothing down, which is unusual. He tells nobody | Nerina reads it in their faces and tells Sorelin, who is an enemy from then on |
 | Red's voices are running out (evening 6) | He asks how many are left, and they do not know | The Torvachi bets on the last bout change. Red sees the odds and knows who talked. She will not tell the players anything more until they apologize |
-| Caterina suspects her own supporters (evening 6) | He nods slowly. It answers something for him | He keeps it to himself. If they confess it to her, she will not trust them with anything else |
+| Caterina suspects her own supporters (evening 6) | He nods slowly, and keeps it to himself | Nothing, unless they tell her that he knows. She then trusts them with nothing else |
 | Something true about themselves that no one else knows | He listens properly. He accepts one from the whole party, and it has to cost something to say | He knows it now |
 
 The last row means that any party can afford one record. Tell them so when they begin to feel stuck. Give the player who speaks as long as they need.
@@ -178,14 +178,14 @@ Other things they may ask him over tea:
 - **Who poisoned Don Jacopo?** "I do not know. I have a line in a book that made me wonder. You would have to ask for it by name."
 - **What about the pact and empty seats?** He asks why they want to know. If they press him, he says that there is an old draft and that he would rather not discuss it. This is the only time today that he looks away.
 
-If they have been good company, or if they have nothing left to tell him, he says at the door that the lower grating on the harbor side is loose. It is going to be repaired tomorrow. He says it to the window.
+If they have been good company, or if they have nothing left to tell him, he says at the door that the lower grating on the harbor side is loose. It is going to be repaired tomorrow. He looks out of the window while he says it.
 
 ## The players' own file
 <!-- scene id=the-bank-of-memories-file type=location place=3786 tag=core must-reach=false -->
 <!-- lead to=the-bank-of-memories-channels type=clue via="the index shows the shelf and the cage where the other records are kept" -->
 <!-- lead to=the-bank-of-memories-varnish type=trail via="Isacco will read out one line of an account for a price" -->
 
-Isacco takes them to a table with a candle on it. He lights the candle, brings a wooden box and goes back to his own desk, eight paces away, where he can see their hands. The box holds twenty files, because the bank does not bring files out one at a time.
+Isacco takes them to a table with a candle on it. He lights the candle, brings a wooden box and goes back to his own desk, eight paces away, where he can see their hands. The box holds twenty files. He says that the bank does not bring them out one at a time. He does not say that Don Aurelio chose these twenty himself this morning.
 
 ```read-aloud
 Your own file is thin and new. Your names are on it in a beautiful hand that you have seen before. The files on both sides of it are thicker, and some are tied with red thread. There is a lot of red thread. Next to the box, facing the wrong way, the clerk has left the big index open at the place where he found you.
@@ -214,7 +214,7 @@ Nerina has swum in through the channels four times, out of curiosity. She has ne
 
 She tells them what she knows:
 
-- The tide is low two hours after midnight. They have until it comes back, which is about as long as a long supper.
+- The tide is low two hours after midnight. They have about two hours before it comes back.
 - One guard walks through the building every hour. He has a bad knee, and they will hear him on the stairs.
 - No fire except a covered lamp. The whole building is paper.
 - "I will not lie about this if he asks me. So please don't let me see anything that you would mind him knowing."
@@ -252,7 +252,7 @@ Something happens after the second thing and after the fourth:
 1. The guard comes through with a lantern. His name is Onorio, and he talks to the shelves as he goes, reading out the names of people he likes. They can hide, or put the lamp out and stand still. A sound makes him say, "Is that you, sir?" and wait for an answer.
 2. A lamp is already burning on the gallery above. Don Aurelio is sitting beside it in a dressing gown with a book. He has been there the whole time. He looks at them, turns a page and goes on reading. If anyone speaks to him, he puts a finger to his lips and points to the stairs, where Onorio is coming back.
 
-He will not stop them. He will not help them either. If they put something back after they have seen him, he looks a little disappointed.
+He will not stop them. He will not help them either.
 
 ### If it goes wrong
 
@@ -262,7 +262,7 @@ Nobody dies in the channel. A character who runs out of breath is pulled out by 
 
 ## The varnish maker
 <!-- scene id=the-bank-of-memories-varnish type=person place=3786 tag=optional must-reach=false -->
-<!-- lead to=the-tide-yard type=clue via="Ortensia says that the varnish goes on wood that is held in the hand, and must not be burned" reveals=person-tommasa-lanti -->
+<!-- lead to=the-tide-yard type=clue via="Ortensia says that the varnish gets in through the hand, and must not be burned" reveals=person-tommasa-lanti -->
 
 Use this if the players know the name Ortensia Serra. They can visit her on the 5th at any hour of the day. If they only learned the name in the night, she is an early riser, and her shop is on the way to the ship.
 
@@ -288,9 +288,9 @@ She will not come with them, and she will not say any of this in front of a witn
 
 She is at the harbor inn, folding shirts. If the players show her the line from the burial fund, she reads it, and then reads it again with her finger under Tommasa's name. She does not ask what it means.
 
-> "She taught me to splice. She has never worn gloves in her life." She folds the page along the old crease. "What are you going to do with this?"
+> "She taught me to splice." She folds the page along the old crease. "What are you going to do with this?"
 
-She does not ask them to hide it. She tells them that one of her uncle's food tasters, a girl named Pia, is in a cell at home for this and will be tried on the 8th. She asks them to give her until then. If they agree, she promises that no innocent person will die for this, and she means it. If they refuse, she says that they are right to. In either case she has now been told, and she knows that they know it. She will not warn Tommasa.
+She does not ask them to hide it. She tells them that one of her uncle's food tasters, a girl named Pia, is in a cell at home for this and will be tried on the 8th. She asks them to give her until the trial is over, or until the end of the 9th, whichever is first. If they agree, she promises that no innocent person will die for this, and she means it. If they refuse, she says that they are right to. In either case she has now been told, and she knows that they know it. She will not warn Tommasa.
 
 If they show her the contracts, she sits down on the bed. She was seventeen when it began. "Twelve years," she says. "Corrado has had me in that notebook for twelve years." She asks for a copy and will pay whatever they like for it. She also asks them not to read it out before the harbor has a patrón, because the closed ports would starve people in Kokotintin who have done nothing.
 
@@ -300,7 +300,7 @@ The players may have refused every way in, been caught with empty hands or decid
 
 > These belong to the people named in them. I would be obliged if you did not say where you got them. A.T.
 
-He wants the debt fraud exposed, and he wants somebody else to do it. He sends nothing about the burial fund or the contracts.
+He wants the debt fraud exposed, and he wants somebody else to do it. He does not mention the burial fund or the contracts, because nobody has asked him for them.
 
 **If they refuse the packet as well,** Nerina picks it up. She gives them the fighters' receipts on the ship.
 
@@ -314,7 +314,7 @@ He wants the debt fraud exposed, and he wants somebody else to do it. He sends n
 
 **If they paid with a secret,** he keeps his side exactly. The copies are sealed, and nobody else learns from him who told him.
 
-**Nothing is added to the debt,** and nobody pays them. The ship leaves on the morning of the 6th and reaches Awobiso at dawn on the 7th. The other fighters follow on other ships. [Evening 8](/adventures/the-empty-seat/the-tide) begins on the quay.
+**Nothing is added to the debt,** and nobody pays them. The ship leaves on the morning of the 6th and reaches Awobiso at dawn on the 7th. Nerina is on the same ship, and the other fighters follow later. [Evening 8](/adventures/the-empty-seat/the-tide) begins on the quay.
 
 ## What to carry forward
 

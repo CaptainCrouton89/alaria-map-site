@@ -23,7 +23,7 @@ The players reach Yibiye on the morning of the 2nd. They have two days of rehear
 The truth, for you only:
 
 - [[faction-valdrossi|Don Emilio]] wants the Marrovini to have no claimant at all. His agent in Yibiye hires a man to change a stage knife for a sharp one, so that Caterina is killed in front of everybody and it looks like an accident.
-- The agent has misread the playbill, which promises "Caterina Marrovini at the council table". It means an actor wearing her face. The agent thinks that she will sit there herself.
+- The agent has misread the painted sheet that advertises the play, which promises "Caterina Marrovini at the council table". It means an actor wearing her face. The agent thinks that she will sit there herself.
 - Neither Caterina nor Corrado cheats. The people behind them do.
 
 ## Who wants what
@@ -34,7 +34,7 @@ The truth, for you only:
 - **[[person-tommasa-lanti|Tommasa Lanti]],** 55, boss of the launching yard in Awobiso, came with Caterina and is hauling ropes backstage. She wants Caterina to win and will pay for it.
 - **[[person-nerina|Nerina]],** 34, a Nyolci net fighter, is in Caterina's company. She sells news to the ruling family and tells everyone so. She wants her brother's debt paid.
 - **Gualberto Pini,** 51, looks after the stage weapons. Ten years ago he signed a passage paper for 48 marks. It says 772 now, and he is promised that it will be torn up.
-- **Don Aurelio Torvachi,** patrón of Yibiye, wants a verdict that nobody can question. He sits in a side box and takes notes.
+- **Don Aurelio Torvachi,** patrón of Yibiye, provides the judges under the [[event-blood-pact|Blood Pact]], and he wants a verdict that nobody can question. He sits in a side box and takes notes.
 - **[[person-red-the-screaming-blade|Red]]** is fighting on the same bill. She wants to talk to the people who noticed her light go out.
 
 ## The theater
@@ -75,7 +75,7 @@ The company sleeps in the lofts above the stage. Both sides eat at one table, an
 An old woman in a sea captain's coat is standing on a table, shouting at a carpenter. She turns around, and you see that her eyes are silver all the way across. "Late," she says. By the time she has climbed down she is a fat man with a beard. "Which of you can fall down? I don't mean fight. Everyone can fight. Which of you can fall down so that a woman in the last row feels it?"
 ```
 
-Let one of the players show him. He finds something wrong with it, and he is right. Then he uses it in the play.
+Let one of the players show him. He finds something wrong with it, and he is right. He shows them how he would do it, and he uses both falls in the play.
 
 ### The story of the play
 
@@ -166,7 +166,7 @@ If the players tell Caterina, she goes quiet and asks who brought it. When she h
 
 If the players tell Corrado, he goes red. He asks for the 30 marks, walks to the wine shop, puts them on the table in front of the man and walks out. He thanks the players afterward, stiffly.
 
-In that case show them the lead tag another way. Tommasa pays the lamp boys out of the same canvas bag, and it is lying on her coat backstage.
+If the players are on Caterina's side, show them the lead tag another way. Tommasa pays the lamp boys out of the same canvas bag, and it is lying on her coat backstage.
 
 **The players may take the money and still try to win.** Tommasa will not ask for hers back. The stranger does not come with his second 30.
 
@@ -238,7 +238,7 @@ A player who has forgotten something in the Labyrinth of Hik gets it back in the
 - **The gangplank** is a plank a foot wide, and there are sacks of wool under it. The sea chest is empty. A player who opens it in front of the audience can say what is inside.
 - **The harbor bell** can be reached by climbing a gallery, standing on a comrade or throwing something. Nobody has said that it must be rung by hand.
 - **The council door** is about talking. Everyone who comes says who they are and why they should be let in. If the reason is good, the audience boos a Porter who keeps them out.
-- **The two Nicolettas** can be settled by anything the double could not know. Marzio has the face and the voice, and he has learned the lines. He does not have the player's memories, and his eyes are silver. He keeps his back to the lamps. If a player turns him toward them, three thousand people shout "Eyes!" If he and the players are on the same side, he tries to fool the audience on their behalf.
+- **The two Nicolettas** can be settled by anything the double could not know. Marzio has the face and the voice, and he has learned the lines. He does not have the player's memories, and his eyes are silver. He stays at the back of the stage, out of the light. If a player brings a lamp up to his face, three thousand people shout "Eyes!" If he is on the players' side, he fights the other company's Nicoletta, and the players help him by hiding his eyes and by swearing that he is the real one.
 - **The lamps** leave the stage darker with each one that goes out. The Ghost is very useful here.
 - **The chair** is light. It can be carried off. The musicians stop when they feel like it, and they can be charmed.
 
@@ -246,7 +246,7 @@ A player who has forgotten something in the Labyrinth of Hik gets it back in the
 
 This scene is always played, between the second and the third act. It is not one of the real fights. It takes three minutes and it has been rehearsed eleven times.
 
-Marzio sits at the table with Caterina's own face, because the playbill promised it. The audience loves it. Caterina is standing at the side of the stage with her arms folded. Betta comes in with a cup on a tray. She puts the cup down, takes a knife from her sleeve and stabs the woman at the table under the ribs. The blade slides back into the handle. A bladder of pig's blood bursts, and the double dies, changing from one face to another.
+Marzio sits at the table with Caterina's own face, because the painted sheet promised it. The audience loves it. Caterina is standing at the side of the stage with her arms folded. Betta comes in with a cup on a tray. She puts the cup down, takes a knife from her sleeve and stabs the woman at the table under the ribs. The blade slides back into the handle. A bladder of pig's blood bursts, and the double dies, changing from one face to another.
 
 Tonight the blade does not slide. Pini changed it an hour ago.
 
@@ -254,7 +254,7 @@ Give the players a chance to see it. Any **one** of these is enough, and you sho
 
 - Pini is standing at the side of the stage, where he never stands. He is looking at Caterina, who is beside a player and not at the table, and his face has gone white. He says, "But that's not her."
 - The stage knife is lying in Pini's rack, in its usual place. A player who is putting a sword back sees it there.
-- Betta says as she goes past that the knife is heavy tonight.
+- Betta says as she goes past that the knife is heavy tonight. If a player is the cup-bearer, tell that player that it is heavier than it was in rehearsal.
 - A player who handled the knife in rehearsal sees that it catches the light. The stage knife is painted tin.
 
 ```read-aloud
@@ -277,14 +277,14 @@ Pini does not run. He is sitting behind the weapon rack with his hands between h
 
 - A man in a good coat bought him wine on the evening of the 2nd. He knew what Pini's paper said, to the mark.
 - The man said that if the girl had a sharp knife in her sleeve on the night, the paper would be torn up. He said that it was meant for the woman from Awobiso.
-- Pini thought that Caterina herself would be at the table, since that is what the bill said. He has worked with Marzio for ten years.
+- Pini thought that Caterina herself would be at the table, since that is what the painted sheet said. He has worked with Marzio for ten years.
 - He does not know who the man works for. "Who tears up a Valdrossi paper?" he says. "I didn't ask."
 
 The man in the good coat left by the evening boat before the curtain went up.
 
 **What the players do with Pini is up to them.** If they hand him over, Don Aurelio's guards take him, and he is made to work off the wound or the fright in the theater's cellars. If they let him go, Marzio finds out within a day, says nothing, and hires him back. If they ask him to say it in front of the witnesses, he does. Don Aurelio hears it and writes it down. He says that one debtor's word against a patrón is not proof, and that he would need something on paper.
 
-> "He did not think of this last week," says Don Aurelio. "Men who do such things have usually done them before. And they usually want a receipt."
+> "Whoever paid for this has probably paid for such things before," says Don Aurelio. "And the people he hires sometimes ask for a promise in writing."
 
 ### The verdict
 
@@ -314,7 +314,7 @@ She answers what she is asked, in few words. She has not talked about this befor
 - **Can it be stopped?** "I don't know. Nobody has asked me that."
 - **Does Don Emilio know?** "He knows I win."
 
-She does not know a way out, and neither does anyone else yet. Do not hint at one. If the players promise to look for it, she nods, as people do when somebody promises to write.
+She does not know a way out, and neither does anyone else yet. Do not hint at one. If the players promise to look for it, she nods. She does not expect them to.
 
 **If the players do not go to her,** she waits for a while and then goes back to her ship. They can still talk to her in evening 9.
 
@@ -322,7 +322,7 @@ She does not know a way out, and neither does anyone else yet. Do not hint at on
 
 **If the players' side wins,** they are paid 40 marks. If they won for Caterina, she may claim the seat under her own name. She finds each of them and thanks them, and then goes to stand by herself on the quay for a while. If they won for Corrado, a Marrovini may claim the seat only if the full council names one. He is satisfied, and then he says, "Now I have to get twenty-seven of them into one room."
 
-**If the players' side loses,** they are paid 20 marks and the question goes the other way. If Caterina has lost, she comes to them within the hour. She does not blame them. She says that there is still one honest way to the seat, which is the whole council, and asks whether they would help her get it. This leads to evening 9. If Corrado has lost, he shakes hands with everyone on the stage, including the apprentice, and starts a new page in his notebook.
+**If the players' side loses,** they are paid 20 marks and the question goes the other way. If Caterina has lost, she comes to them within the hour, or sends for them if she is hurt. She does not blame them. She says that there is still one honest way to the seat, which is the whole council, and asks whether they would help her get it. This leads to evening 9. If Corrado has lost, he shakes hands with everyone on the stage, including the apprentice, and starts a new page in his notebook.
 
 **If they lost on purpose,** the cheap seats could tell. Nobody accuses them of anything. The applause at the bow is polite, and tomorrow the painted sheet has their name in smaller letters.
 
