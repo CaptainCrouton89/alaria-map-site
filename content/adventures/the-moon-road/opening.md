@@ -62,6 +62,8 @@ There is a coast where people are counted every evening and shipped in the morni
 
 It runs for twelve evenings of three to four hours, or for eight with the cuts listed at the end of this chapter. It uses no particular rules. Where a chapter says something is difficult, use whatever your game uses for a difficult task.
 
+Ask your players not to read the codex pages for the Moon Road, Slavewatch, Kishuntar, Renzo, Nuvia or anywhere in the Moon Wilds until the campaign is over.
+
 ## Agree limits first
 
 Talk about this before anyone makes a character. The campaign contains slavery, families who have been separated, a child in danger, sickness, a creature whose gaze takes away a person's will, and long journeys in the dark and over deep water. Ask each player what should stay out of the game altogether, and what may happen but should not be described. Take the answers without asking for reasons.

@@ -48,26 +48,34 @@ Have the objections from [evening 6](/adventures/the-moon-road/tovekum) in front
 
 | | The hunt was stopped | The queen was wounded | The queen is dead |
 |---|---|---|---|
-| **The last few days** | Quiet | The brood has come up to the white stones every night and has not crossed | The brood has crossed every night since day 119. Everyone sleeps in canoes moored in the middle of the creek, tied side by side, without a light |
+| **The last few days** | Quiet | The brood has come up to the white stones every night and has not crossed | The brood has crossed every night since the queen died. Everyone sleeps in canoes moored in the middle of the creek, tied side by side, without a light |
 | **Who is missing** | Those who landed later. They are a day away | Those who landed later. They are at Cold Landing and cannot start before day 124 | Those who landed later are cut off at Cold Landing. Bettrum Reddekan and another charcoal-burner were taken on the first night, so there is no charcoal and the food is eaten cold |
 | **When the assembly meets** | After dark on day 124 | After dark on day 124, the first night without the brood | At noon on day 124. It is the first ever held by daylight |
 | **What interrupts the evening** | The rest of the column walks in during the assembly | Somebody has to be fetched during the naming, on the night of day 123 | The tide |
 
-If the attack failed without hurting the queen, use the first column.
+If the attack failed without hurting the queen, use the first column. If she was wounded after day 119, the brood keeps coming for five nights from that day. Bettrum's rescue still happens on day 123, and the assembly meets with a guard at the stones.
 
 ### Who has how many votes
 
-Take the table from evening 6 and change it by what has happened since. The newcomers were twenty-five votes then. Now they are up to a hundred, the largest group in the shed, and most of them walked with the party. Point this out to the players. The village has become partly theirs, and the people who were here first have noticed.
+| Question | Yes | No |
+|---|---|---|
+| Do these people stay? | 180 | 120 |
+| Does Mireth go on alone? | 60 | 240 |
+| If not, does she stay with somebody beside her? | 175 | 125 |
+| May anyone leave who wants to? | 120 | 180 |
+| Does the village take up arms? | 65 | 235 |
+| Do we leave this place? (queen alive) | 50 | 250 |
+| If we stay, do we stay hidden? | 155 | 145 |
 
-If the assembly voted on evening 6 to take nobody, the third group has been living beside the charcoal pits, outside the stones. If the queen was wounded or killed, Korvath went out on the night of day 119 and fetched them in himself, without asking anybody. If it voted for thirty, the last column has been fed for three days and is not on the roll. Either way the first question tonight is theirs, and they have no vote on it.
+These are the three hundred people who lived here before, and all of them vote tonight. If evening 6 let Marrun go, swap the two numbers on leaving. If it voted to take nobody, the canoe crews still say no, and the first question stands at 130 to 170. Add the newcomers, and ask the players where theirs stand. If the first question passes, the people it was about vote on all the others. Anyone may go and fight under his or her own name if evening 6 allowed volunteers.
+
+The newcomers were twenty-five votes then. Now they are up to a hundred, the largest group in the shed, and most of them walked with the party. Point this out to the players. The village has become partly theirs, and the people who were here first have noticed.
+
+If the assembly voted on evening 6 to take nobody, the third group has been living beside the charcoal pits, outside the stones. If the queen was wounded or killed, Korvath went out on the first night the brood came and fetched them in himself, without asking anybody. If it voted for thirty, the last column has been fed for three days and is not on the roll. Either way the first question tonight is theirs, and they have no vote on it.
 
 ### Characters who went to the hunters
 
 They need four days to walk in, and they arrive on day 123, in time for the naming. If the queen died, they walked by day and sat back to back at night with their eyes covered, and one of them is hurt. Anyone who was left on Halfway Island or at Cold Landing can arrive in Salu's boat.
-
-### If the players do nothing
-
-The village stays, hidden, with Korvath as speaker, and sends Mireth away with a request not to promise anything again. If the queen is dead, Sunna and Dannum lead the evacuation. It loses more people than it needed to.
 
 ## Scene 1: Whatever you like
 <!-- scene id=what-the-village-decides-names type=event place=tovekum tag=core must-reach=false -->
@@ -77,7 +85,7 @@ This is the scene of ordinary life, and it takes the whole of day 123. If the qu
 
 ### The things they made
 
-Go round the players' cards. On evening 6 each escapee made something and said who would use it. Today they see it in use. Describe one of these yourself, and let the players describe the rest. The paddle has a new notch in it. The stew is being made by someone else, who has improved it. The song has a verse that nobody here wrote. If an escapee has died or gone away, the thing is still being used, and the person using it says who made it.
+Go round the players' cards. On evening 6 each escapee made something and said who would use it. Today they see it in use.
 
 ### The roll
 
@@ -103,12 +111,12 @@ If the names were said on evening 6, Dorrum listens from the bench by the fire, 
 <!-- lead to=what-the-village-decides-assembly type=temporal via="she has come to answer to the assembly" -->
 
 ```read-aloud
-At first light a canoe comes up the creek with two passengers. One is a girl of seventeen, soaked to the skin and very pleased with herself. The other is an old woman with a stick and a small bag. She is older than the picture people have of her. Hardly anyone here has a picture of her at all. A child brings her a bowl and asks what name she wants written, because that is what you say to people. She laughs, and then she has to sit down. "I've never been asked," she says. "I brought the first ones as far as the creek. Then I turned round and went back for some more."
+In the middle of the morning, when there is water in the creek, a canoe comes up it with two passengers. One is a girl of seventeen, soaked to the skin and very pleased with herself. The other is an old woman with a stick and a small bag. She is older than the picture people have of her. Hardly anyone here has a picture of her at all. A child brings her a bowl and asks what name she wants written, because that is what you say to people. She laughs, and then she has to sit down. "I've never been asked," she says. "I brought the first ones as far as the creek. Then I turned round and went back for some more."
 ```
 
 If the assembly sent for her on evening 6, she has come to answer. If the party never carried the message, she has come because the last group is out of Gorath and it was time. Salu has left the boat inside the reef with [[person-achtomo|Achtomo]], who is not pleased with anybody.
 
-If the people of the later landing had no second guide, or if the queen is dead, they are in the boats as well, twelve to a boat. Mireth has told them to wait until the village has been asked.
+If the people of the later landing had no second guide, or if the queen is dead, they are in the boats as well, twelve to a boat. Mireth has told them to wait until the village has been asked. If more are waiting at Cold Landing, they choose who sails. The rest stay in the hollow with the food there, and somebody has to go back for them. If the queen is dead, the next time a boat can pass the reef is day 147.
 
 Before the assembly she wants to see two things: Tovek's grave, and the party. She asks them what she should say. She means it, and she has not been able to ask anybody that for twenty-two years. She will answer any question they still have, including where the silver comes from. If she signed the page for [[person-nuvia|Nuvia]] on evening 7, she tells them that she means to read it out.
 
@@ -118,8 +126,8 @@ Korvath brings her water. They have not met for six years. "You look terrible," 
 What she has to admit:
 
 - She told Trømgar that these people live in small camps. She let [[person-sigvar-dnyhak|Sigvar]] believe that they would fight when they were called.
-- About half the silver came from a shipowner in Gorath, who also supplied the hunters.
-- She never asked anyone here about either.
+- About half the silver came from a shipowner in Gorath. If the party has told her about the mark on the crates, she adds that the same ships fed the hunters. If not, somebody in the party can say so now.
+- She never asked anyone here about any of it.
 
 She doesn't make excuses. If somebody asks what she would have done if they had said no, she says that she would have gone on without telling them. That is why it is a good thing that they are asking now.
 ```
@@ -255,16 +263,6 @@ Wherever they are, on the bank of the creek or on a strange beach, she reads the
 **[[person-korvath-orrekan|Korvath]]** goes to the storehouse. If the village is staying, he makes the first cut in the new column, and then holds the knife out to somebody else, handle first. He has been looking for the next speaker, and he would like it to be someone who disagrees with him. If a player's escapee has argued with him all evening, it is that person. If the village is leaving, he takes the door off its hinges and carries it to the boats himself, and nobody tells him that there isn't room.
 
 Then go to [Endings](/adventures/the-moon-road/endings).
-
-## How it can turn out
-
-| Result | What it means |
-|---|---|
-| **Tovekum stays hidden** | It is larger, and the food is the same or better. The reef and the stones still stand. The next time someone asks to leave, they will have to be answered |
-| **It stays and stops hiding** | People go to [[manual-mphdwfwf-2xx6w|Wasoo]] and Yava under their own names. It will be found one day, and everyone who voted for this knows it |
-| **It takes up arms** | Those who chose to, by name. Sigvar gets fewer soldiers than he hoped, and they have an assembly |
-| **It moves** | The roll, the storehouse door and Tovek's pegs go to the other shore, or as many of the pegs as people could pull out in an afternoon. The village keeps its name. The Dwelyn have to be asked, and somebody should do it soon |
-| **It is split** | Some are on the headland, some on the rock island and some still beside the creek. The book is in one of those places. Decide which |
 
 ## Changes to the Road sheet
 

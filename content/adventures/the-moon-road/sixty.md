@@ -30,12 +30,11 @@ visits:
   - person-dorrum-varnekan
   - person-norrun-tessekan
   - person-korvath-orrekan
-  - person-sigvar-dnyhak
 ---
 
 ## Opening
 
-The party left [[manual-mphdwfwf-2xx6w|Wasoo]] on day 96 and walked south faster than it ever has. It is now the afternoon of day 100.
+The party left [[manual-mphdwfwf-2xx6w|Wasoo]] on day 96 and walked south faster than it ever has. It is now the afternoon of day 100. If the party came with the rising, it has been here since day 98. Begin with "After a rising" instead.
 
 ```read-aloud
 You know every bend of this river. There is the reed platform, and the place where nine people could not decide who should eat first. Then the trees stop and there is Paktala, looking smaller than it did. The cane is high. The board is on the wall. Out past the mouth of the river, a long way off and very white in the low sun, there is a sail. It was supposed to come tomorrow.
@@ -45,7 +44,7 @@ You know every bend of this river. There is the reed platform, and the place whe
 
 ### What is true
 
-The pen at [[manual-mphdxfo1-jx9ha|Paktala]] holds sixty people and [[person-torven-vorekan|Torven]]. [[person-vasco|Vasco]]'s ship is here to take the sixty. He is due on day 101. He has made good time, and he can be alongside at midnight if the harbor lights are burning. If they are dark, he will stand off until full daylight, because both of the ships he lost went down in the half-dark before sunrise.
+The pen at [[manual-mphdxfo1-jx9ha|Paktala]] holds sixty people and [[person-torven-vorekan|Torven]]. If Torven was named on evening 3, he is in the cane outside the fence. Idra has carried his list in, and he meets the sixty on the river path. [[person-vasco|Vasco]]'s ship is here to take the sixty. He is due on day 101. He has made good time, and he can be alongside at midnight if the harbor lights are burning. If they are dark, he will stand off until full daylight, because both of the ships he lost went down in the half-dark before sunrise.
 
 [[person-corin|Corin]] takes the count at dusk himself. Nobody can leave before it, or he will know. So the sixty have to go between dusk and midnight, or between dusk and morning if somebody puts out the lights.
 
@@ -77,18 +76,13 @@ Write down every name.
 | 110 | **First landing, at night** | Those who did not fit in the first boats wait in Wasoo |
 | 114 | | **Second landing, at night** |
 
+On the north side they walk by day. The forest hides them, and nobody patrols it. That makes three days from the summit to the canoes and not four nights, and it is as fast as these sixty can go. The tunnel takes the same time. They reach the quarry on the third night, walk through before dawn, and go on by day.
+
 The moon is new on days 101 and 112. The nights at the pen and on the beach are dark, and the nights on the mountain are bright.
 
 ### Who the players speak for
 
-Most of the people from the earlier groups are across the sea by now. Lay out the cards of Idra and Emmek from [the escapees](/adventures/the-moon-road/the-escapees), and these four:
-
-| Name | Skill | Wants | Will not |
-|---|---|---|---|
-| Hedda Correkan, 70, laundress | Knows everybody's business, and remembers it kindly | To be useful to the last | Be carried while somebody younger is limping |
-| Tollum Fennekan, 38, cane-cutter | Can keep walking after everyone else has stopped | To find out what he likes | Hurry a child |
-| Belda Ostrekan, 26, cook's help | Lies beautifully to people in uniform | To run a kitchen with a door she can close | Apologize |
-| Stennum Kellekan, 51, cooper | Strong, patient, good with a lever | To see his two sons, who went out with the third group | Speak about his wife |
+Most of the people from the earlier groups are across the sea by now. Lay out the cards of Idra, Emmek, Hedda, Tollum, Belda and Stennum from [the escapees](/adventures/the-moon-road/the-escapees).
 
 A player whose first escapee is still working on the south side, in Kuloo or in Wasoo can meet that person on the way, and may speak for both.
 
@@ -120,29 +114,33 @@ Now the party has until midnight.
 **After a rising.** The pen was broken open on the night of day 98. Corin and his guards have shut themselves in the stone offices. The dwarves hold the dock, and they have lit the harbor lamps to show that they do. Many have already gone into the forest. Sixty people want to take the Road, and Torven has their names. Others want to stay and hold the port, and they are not fools. The garrison of Slavewatch marches on day 103.
 
 The party cannot decide who goes. It can say honestly what is coming. Let the people of the port argue, with the players speaking for theirs, and keep it short. The sixty leave tonight. If those who stay are told the truth about the garrison, most of them take the fishing boats out before it arrives.
+
+Vasco sees spears under the lamps and stands out to sea. If the party came with the rising, begin on the dock at sunset with his sail in sight. Ask each person who rose, by name: do you stay, take a fishing boat, or walk with the sixty? Xaluna stays with the lamps until the last boat has gone. Hallum stays as well, unless somebody he trusts asks him to carry someone. Ruvek, if he rose, goes along the shore with Torven to find Tavia at Penlang. Norrun, if he is here, is cooking for everyone.
+
+The garrison is on the southern road by the night of day 104, so a damaged pass costs nothing on the nights of days 104 and 105.
 ```
 
 ### The lights
 
 If someone puts out the two harbor lamps, Vasco turns his ship away and waits for daylight. That gives the sixty six more hours, and nobody finds the pen empty before the middle of the morning. A guard sits under each lamp. Bento, the fisherman from [evening 1](/adventures/the-moon-road/the-nine), rows past them every night, and if the party was decent to him he will do it without being asked twice. "I was never here," he says. "I'm at home. Look at the board."
 
-If the lamps burn, Vasco ties up at midnight, and at half past he sends for his cargo. Anyone who is still inside has to hide or run. Those who have left are chased, and they have to spend the first day standing in the river.
+If the lamps burn and there was no rising, Vasco ties up at midnight, and at half past he sends for his cargo. Anyone who is still inside has to hide or run. Those who have left are chased, and they have to spend the first day standing in the river.
 
 ### The people at the fence
 
-**Emmek** wants his answer, and he will have it before he takes a step. Torven asked him twice to be ready, and twice sent someone else. Torven tells him now. The first place went to a boy of eleven, because his grandmother would not go without him. The second went to Dagna Tarrekan, who was pregnant and whose name was already on a ship's list. "I thought you'd say yes, if I asked you," Torven says. "So I didn't ask. That was wrong." Whoever speaks for Emmek decides what he does with that.
+**Emmek** wants his answer, and he will have it before he takes a step. Torven asked him twice to be ready, and twice sent someone else. Torven tells him now. The first place went to a boy of eleven, because his grandmother would not go without him. The second went to Dagna Tarrekan, who was pregnant and whose name was already on a ship's list. "I thought you'd say yes, if I asked you," Torven says. "So I didn't ask. That was wrong." Whoever speaks for Emmek decides what he does with that. If the third group was handed over on evening 8 and not brought back, he hears in the same minute what happened to Dagna.
 
 **Idra** counts people through and comes up one short. She is always one short. She means her friend Osk, who was shipped two years ago. She will try to go back in. Somebody has to say something to her that is not an order.
 
 **Norrun,** if he was sent away on evening 2, is here. He went back to his kitchen and to Corin, and he still believes that Sibba will be freed. He sees the party before anyone else does. If nobody speaks to him, he goes to the office. If someone tells him what Vorra wrote in the manifest, he does not believe it, and then he asks which line it was on. After that he walks to Corin's door with a tray of supper and asks him about it. He keeps him there for an hour. He can come with them if someone waits for him.
 
-**Stennum** finds his sons here if Tarrum and Ennum came back to Paktala after evening 9, with the party or with the rising. They are on the outside of the fence and he is on the inside. Let whoever speaks for him say the first word.
+**Stennum** finds his sons here if Tarrum and Ennum came back to Paktala after evening 9, with the party or with the rising. They are on the outside of the fence and he is on the inside. Let whoever speaks for him say the first word. If his sons were handed over on evening 8 and not brought back, he asks for them at the fence. Someone in the party has to tell him before he takes a step. He may refuse to walk with them.
 
 **Torven** does not come. He closes the gate for the last time from the outside, which he has never done before, and stands looking at it. Then he sets off along the shore. There are two hundred people in the pen at Penlang. After a rising, that pen is being broken open on this same night, and he is going to meet whoever comes out.
 
 ### Under the floor
 
-Vorra has asked for one thing. Whenever Corin burned a page of his manifests, she wrote it out again from memory and hid it under the floor of the clerks' room. The pages are still there, beside the office where he is eating his supper. It takes one quiet person ten minutes. Nothing on the Road depends on it, so tell the players that. If somebody brings the pages out, they go to the village, and people there will find out which ship took whom.
+Vorra has asked for one thing. Whenever Corin burned a page of his manifests, she wrote it out again from memory and hid it under the floor of the clerks' room. The pages are still there, beside the office where he is eating his supper. Fetching them takes one quiet person ten minutes. If Vorra is lost, Hedda knows about the floor. Nothing on the Road depends on the pages, so tell the players that. If somebody brings the pages out, they go to the village, and people there will find out which ship took whom.
 
 ### The board
 
@@ -166,6 +164,8 @@ It is an hour before dawn, and the last barn on the northern path is full. It wa
 This lane goes to bed early and keeps its shutters closed. For years that has been the town's way of not knowing. Tonight it has to know. Doors open one after another. "Three." "Two, if they don't mind the dog." Tolani, who is twenty and has waited a long time for someone to ask her, is running from house to house with a list.
 
 Whoever the party left in charge here is the one directing them: Pasik if he was brought out, or else the contact chosen on [evening 8](/adventures/the-moon-road/one-link). If no one was chosen, it is his sister Chimalu. She is against it, and she has already put water on.
+
+If the barn was burned, read "the farrier's yard" for "the last barn on the northern path". The boots are in Chimalu's forge.
 
 - **Open:** this is all that happens. The town hides sixty people for a day, and in the evening nobody mentions it.
 - **Damaged:** two soldiers are quartered in the town. They will be at the end of the lane in ten minutes. The town pays them, the first half leaves again at once without rest, or someone lets himself be seen running the other way.
@@ -199,16 +199,17 @@ Play this for the half that has more of the players in it. Use the row that fits
 
 | State | What happens |
 |---|---|
-| **Open** | The fee is paid, or [[person-kassander-volso|Volso]] has reasons of his own to look away. At the last ford there is nobody. The ashes of the fire from evening 1 have grass in them |
-| **Damaged** | A patrol walks the ridge every two hours. They pay it, or they wait two days among the rocks for cloud, or somebody leads it away and is caught |
+| **Open** | The fee is paid, or [[person-kassander-volso|Volso]] has reasons of his own to look away. No patrol is at the last ford. The ashes of the fire from evening 1 have grass in them |
+| **Damaged** | A patrol walks the ridge every two hours. They pay it, or they wait two days among the rocks for cloud, or somebody leads it away and is caught. After a rising there is no patrol on these two nights |
 | **Closed, with the tunnel cleared** | They take the fortress road for two nights and a dry stream bed for a third, to the old quarry. Sixty people walk through the mountain [[3306|Slavewatch]] is built on, and past the names of its builders. They come out above the trail to Shlek |
 | **Closed, with the tunnel blocked** | They go in by the quarry all the same, because there is nowhere else. Ten people could clear the rockfall in a night. Thirty people do it in about three hours, in a line, passing stones from hand to hand toward the hall. Stennum stands at the front. The Road has a tunnel now |
+| **Promised to Volso on evening 8** | Forty soldiers are at the last ford on both nights. The sixty can take the fortress road and the quarry instead, in the same number of nights. If the first half goes to the ford without being told, all thirty are taken to Slavewatch, and Renzo's lamp or Nelitza warns the second half. They are held for ten days before they go to the ships |
 
-Volso may have been promised a large group on evening 8, in exchange for Pasik. If so, this is the group, and he has forty soldiers at the last ford. The sixty have a right to know that before they start up the path. Someone in the party has to tell them.
+If Volso was promised a group in exchange for Pasik, this is the group. The sixty have a right to know that before they start up the path. Someone in the party has to tell them.
 
 ### Who is waiting
 
-**Sergeant Couto** is at the last ford, if he is alive and the pass is not closed. What he does depends on how he was treated. If he was told the truth about his fields, he has resigned. He is on his way to [[manual-mphdxtwk-r7c9d|Kuloo]] to ask about work with mules, and he tells them when the patrol passes. If he was bribed, he puts out his hand, sees how many they are, and takes it back again. If he was tricked or beaten, he is sitting there with his men and wants to know which of them did it. He will settle for an apology in front of the others, or for twenty marks.
+**Sergeant Couto** is at the last ford, if he is alive and the pass is not closed. If the pass is open and Volso was not promised this group, he is there alone. What he does depends on how he was treated. If he was told the truth about his fields, he has resigned. He is on his way to [[manual-mphdxtwk-r7c9d|Kuloo]] to ask about work with mules, and he tells them when the patrol passes. If he was bribed, he puts out his hand, sees how many they are, and takes it back again. If he was tricked or beaten, he is sitting there with his men and wants to know which of them did it. He will settle for an apology in front of the others, or for twenty marks.
 
 **[[person-renzo|Renzo]]** is on the ridge if he is still at the fortress. The lamp is covered and uncovered three times. This time he comes down with it. He has never met anyone he has helped. He stands beside the path in his uniform while thirty people walk past him, and most of them are afraid of him, and one stops. Ask the table who. If he fled, he is in Wasoo. If he is dead, the ridge is dark, and then a lamp is covered and uncovered three times in the wrong place, much too low. It is a girl with goats.
 
@@ -229,9 +230,8 @@ What this means depends on [evening 9](/adventures/the-moon-road/the-emperor-is-
 
 - **If they rose:** the garrisons are whole, and no other pen will open. The port will be taken back. These sixty are out because of the people who stayed there. Give the escapees a moment, and let somebody say the names of those they know.
 - **If they waited:** they were right by the width of a hand. Hallum, or whoever wanted to fight, has to hear it. He doesn't thank anyone.
-- **If the camps refused:** Torven's answer to [[person-sigvar-dnyhak|Sigvar]] was that they would choose their own day. This was not it.
 
-Tell the players that this is a good place to ask each escapee: *You thought he was dead for fifteen days. What had you started to plan?*
+Tell the players that this is a good place to ask each escapee who had heard the news: *You thought he was dead for fifteen days. What had you started to plan?*
 
 ## Leg 4: Wasoo
 
@@ -242,15 +242,13 @@ The first half arrives on the morning of day 108 and the second on day 109.
 
 - **Open:** the benches in the net-shed are full by breakfast. Nobody asks anybody who they are. Sixty people are given sixty needles. The nets have never been in better order.
 - **Damaged:** somebody is coming to count. If the levy was never settled, the reeve's men want two more people tomorrow. If the village refused the levy, soldiers from the fortress look in every few days. [[person-matanu|Matanu]] says so at the door, before anyone sits down. Twenty marks will buy a delay. Or the second half stays in the hills for two days. Or somebody goes in place of a person from the village, and she will not ask for that. Someone may offer.
-- **Closed:** there are soldiers in the village, or the village will not have the party back. [[person-ixchanil|Ixchanil]]'s people meet the canoes two miles upstream and lead everyone into the hills. The boats come round to a beach west of the point after dark on day 109, and there is time to load only twelve. The others wait four days, eat cold food, and go down to the same beach on the night of day 113.
+- **Closed:** there are soldiers in the village, or the village will not have the party back. [[person-ixchanil|Ixchanil]]'s people meet the canoes two miles upstream and lead everyone into the hills. The boats come round to a beach west of the point after dark on day 109, and there is time to load only twelve, however many boats there are. Twelve more go from the same beach on day 113, and twelve on every fourth night after that. The others wait in the hills and eat cold food.
 
 If Norrun has been living here and sending his false reports, he has cooked for sixty. He asks each of them about a tall girl who hums, and he fills the bowl before they answer.
 
 **If the group has the names.** When [[person-dorrum-varnekan|Dorrum]] went back to Paktala on evening 1, he spent his last month teaching. Each of the sixty was given five or six names. They haven't told anyone. Here in the shed, with nothing to do but mend, one of them begins to say hers under her breath, and the man beside her goes on with his. It goes all the way down the bench. If some of the sixty have been lost on the way, there are gaps, and everyone keeps silent for as long as each gap would take. Write down how many names are missing.
 
 The twenty-second name is Mattum Orrekan. Whoever has it says it like all the others. His brother [[person-korvath-orrekan|Korvath]] is the speaker at the village, and he does not know that anyone remembers.
-
-**If Dorrum is alive** at the village, or if he died after others had learned some of the names, Hedda asks what became of the smith. Tell her.
 
 ## Leg 5: The boats
 
@@ -261,8 +259,8 @@ Two more cutters have been out since day 100, guarding the hunters' supply ships
 
 ### Who goes first, and who steers
 
-- **With three boats,** 36 people can go tonight, and the party can work on deck. That is the first half and six from the second. If the second half has been delayed, thirty go.
-- **With one boat,** twelve go. The rest follow on every fourth night.
+- **With three boats,** if Wasoo is not closed, 36 people can go tonight, and the party can work on deck. That is the first half and six from the second. If the second half has been delayed, thirty go.
+- **With one boat, or with Wasoo closed,** twelve go. The rest follow on every fourth night.
 
 The sixty choose, and they do it quickly, with needles drawn from a net-maker's cushion. Anyone may give a place away. Several do.
 
@@ -273,13 +271,13 @@ Three boats need three people at the tiller. [[person-achtomo|Achtomo]] takes on
 They reach [[halfway-island]] before light on day 110. Someone has to stay there on the high ground when the boats go on, with a covered lamp, looking for sails. The signal is the one from the ridge: covered and uncovered three times if the way is clear. Whoever does it will be alone on the island until the boats come back, and will miss tonight's landing.
 
 - **If someone stays,** the leg counts as open. Two hours after dark the boats are lying in the cove, waiting. There is a sail to the east, and it goes behind the point. Ask that player to say when it is safe. Everybody waits for the answer. Then let the player do it with a real lamp or a hand: once, twice, three times.
-- **If the party asks Tixamo,** the fisherman, he does it. He is frightened, and he brings his own oil.
+- **If the party asks Tixamo,** the fisherman, he does it.
 - **If nobody stays,** one of the new cutters comes round the point at midnight. With three boats, one of them turns back to draw it away, and its passengers land on day 114. With one boat, they throw twenty marks' worth of nets and gear overboard to outrun it, or one person goes over the side with a lantern on a plank. Ask who.
 
 ## The landing
 
 <!-- scene id=sixty-the-landing type=location place=cold-landing tag=core must-reach=false -->
-<!-- lead to=the-queen-the-signs type=geography via="six days on foot to Olivar's ground" reveals=manual-mphcqwrl-01eaj -->
+<!-- lead to=the-queen-the-signs type=geography via="six days on foot, into Olivar's ground" reveals=manual-mphcqwrl-01eaj -->
 
 ```read-aloud
 There is no moon to speak of. Achtomo has his arm in the water. You hear the shore before you see it, a small sound, like someone turning over in bed. "There," he says. "Cold." People climb over the side holding their boots above their heads. Nobody told them to. Somebody is standing in the stream, counting shoulders. Behind you the boats are already turning round. A voice on the beach whispers, "Is that all of us?" and nobody answers, because it isn't.
@@ -287,9 +285,9 @@ There is no moon to speak of. Achtomo has his arm in the water. You hear the sho
 
 The party lands with the first boats.
 
-**Who meets them.** If [[person-ilva-merrekan|Ilva]] or another second guide led the third group in by about day 104, that guide has walked back alone and is here, and [[person-haldir-sennig|Haldir]] has come too, slowly, on a stick. The guide takes this column, and Haldir takes the people who land on day 114. If the second guide is still on the way to the village, or if nobody was trained, Haldir is here alone. He leads this column, and those who land later have to wait in the hollow.
+**Who meets them.** If [[person-ilva-merrekan|Ilva]] or another second guide led the third group in by about day 104, that guide has walked back alone and is here, and [[person-haldir-sennig|Haldir]] is here as well, on a stick. He has been in the hollow since the third group left. The guide takes this column, and Haldir takes the people who land on day 114. If the second guide is still on the way to the village, or if nobody was trained, Haldir is here alone. He leads this column, and those who land later have to wait in the hollow.
 
-**The third group.** If nobody was trained, those thirty-one are here too. They have been in the hollow since they landed, and they have eaten most of the stored food. They join this column. Stennum's sons are among them, or they are waiting at the end of the walk, unless they met him at the fence on day 100. If he is on this beach and they are too, do not say anything clever. Let the player have it.
+**The third group.** If nobody was trained, those thirty-one are here too. They have been in the hollow since they landed, and they have eaten most of the stored food. They join this column. Stennum's sons are among them, or they are waiting at the end of the walk, unless they met him at the fence on day 100 or were lost. If he is on this beach and they are too, do not say anything clever. Let the player have it.
 
 They start inland on the morning of day 111.
 
@@ -305,12 +303,16 @@ Take this table to [evening 11](/adventures/the-moon-road/the-queen). Subtract a
 | **Three boats, the second half delayed by two or four days** | 30 | 60 | | | |
 | **Three boats, one turned back for the cutter** | 24 | 60 | | | |
 | **The same, with the second half delayed as well** | 20 | 56 | 60 | | |
-| **Three boats, Wasoo closed** | 12 | 48 | 60 | | |
-| **One boat** | 12 | 24 | 36 | 48 | 60 |
+| **Wasoo closed, with three boats** | 12 | 24 | 36 | 48 | 60 |
+| **One boat, wherever it loads** | 12 | 24 | 36 | 48 | 48 |
 
 If the first half lost two days on the mountain, it missed the boats of day 109. The second half takes its places, and the numbers stay the same as in the second row.
 
-- **In the column on evening 11:** everyone who landed on day 110, the party, the guide, and the third group if it was waiting. They leave on day 111 and come to the edge of Olivar's ground on day 116.
+With one boat, the last twelve are still in Wasoo or the hills during evening 12, because the boat has gone north with Mireth.
+
+The table counts only the sixty. Anyone from an earlier group works on deck beside the party, two to a boat, or gives up a turn and crosses on day 114.
+
+- **In the column on evening 11:** everyone who landed on day 110, the party, the guide, and the third group if it was waiting. They leave on day 111. On day 116 they are two days inside Olivar's ground and a day's walk from the man himself.
 - **Four days behind:** those who landed on day 114, if there is a second guide to lead them.
 - **At Cold Landing:** everyone else who has landed. They hide in the hollow.
 - **In Wasoo or the hills:** those who have not crossed yet, and [[person-mireth-aurevan|Mireth]], who comes over with a later landing. The village has asked her to answer for something in person.

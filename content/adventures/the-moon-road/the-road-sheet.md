@@ -159,7 +159,7 @@ Day 1 is the first day of Greenreach, 3376 SD. Each quarter has 25 days, so High
 | 108 and 109 | The sixty reach Wasoo | 10 |
 | 110 | First landing of the sixty. The hunters leave their camp | 10 |
 | 114 | Second landing | 10 |
-| 116 | The first of the column enter Olivar's ground | 11 |
+| 116 | The first of the column are two days inside Olivar's ground | 11 |
 | 119 | The hunters reach the queen | 11 |
 | 120 | The first of the column can reach Tovekum | 11 |
 | 123 to 127 | The village decides | 12 |

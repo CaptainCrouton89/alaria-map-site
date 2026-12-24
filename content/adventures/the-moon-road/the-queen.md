@@ -19,7 +19,7 @@ visits:
 
 ## Opening
 
-The first of the last group landed on the night of day 110. They have walked for six days under the rules, and on day 116 they come to the edge of [[person-olivar|Olivar]]'s ground.
+The first of the last group landed on the night of day 110. They have walked for six days under the rules, and on day 116 they are two days inside [[person-olivar|Olivar]]'s ground and a day's walk from the man himself.
 
 ```read-aloud
 On the last trip Olivar's Vexlings walked beside you here. You remember the pale eyes keeping level with you through the branches. They are here today, high up, and they are not walking. Not one of them is looking at you. They all face the same way, northeast, and when the column stops underneath them they do not turn their heads. Farther in there are others, which do not belong to this ground. They are crossing overhead, all of them going northeast, and it takes a long time for them to pass.
@@ -53,16 +53,16 @@ Write down seven things.
 | | From | If you did not play it |
 |---|---|---|
 | How many people are in this column | Evening 10. Those who landed on day 110, and the third group if it was waiting at Cold Landing | Twelve |
-| Who is guiding it | [[person-ilva-merrekan|Ilva]] or another trained guide. Otherwise Haldir, on a stick, in the middle of the line | Haldir |
-| Who leads the hunters | Evening 7. If [[person-idalina-cabral|Idalina]] has had her brother's belt, Teobal leads. If not, she does | Idalina |
-| How many bolt-throwers they have | Three, less one if the cords or a sledge were spoiled and less one if their supply ships were stopped, but never fewer than one. Teobal has one | Three |
+| Who is guiding it | [[person-ilva-merrekan|Ilva]] or another trained guide. Otherwise Haldir, on a stick. He walks in the middle of the line unless somebody helps him along at the front | Haldir |
+| Who leads the hunters | Evening 7. If [[person-idalina-cabral|Idalina]] has had her brother's belt, Teobal leads. If not, she does | Idalina, or Teobal if she stayed with her brother on evening 5 |
+| How many bolt-throwers they have | Three, less one if the cords or a sledge were spoiled and less one if their supply ships were stopped, but never fewer than one when they leave camp. Teobal has one | Three, or one if Teobal leads |
 | The last day they can attack | Day 122, because after that the moon is too old to aim by. Day 120 if their supply ships were stopped, because the food runs out | Day 122 |
 | How many Vexlings Olivar has | Nineteen, less one for each Vexling wounded on evening 5 and two for each one killed | Nineteen |
 | Who knows Bastiao | Any character who has sat with him on two earlier evenings, and his sister | Nobody |
 
 Idalina marches with 100 people, half of them porters and boatmen. Teobal marches with forty. If he was dismissed at [[rabaceira]], he has hired strangers on the quay. If he is dead, the foreman Damiro leads the same forty.
 
-## The edge of the ground
+## Where the column stops
 
 <!-- scene id=the-queen-the-signs type=location place=manual-mphcqwrl-01eaj tag=core must-reach=false -->
 <!-- lead to=the-queen-olivar type=geography via="Olivar is a day further along the path" reveals=person-olivar -->
@@ -73,13 +73,13 @@ The column stops at noon on day 116 and goes no farther that day. The Road's cam
 
 While the guide is looking at the leaves, a boy walks out of the trees with his hands up. He is Tomaz Ferrao, sixteen, a porter. He slipped out of the hunters' camp under the full moon of day 106, after the orders for the march had been read out, and followed an old line of pegs to where his brother had gone. He found four pairs of boots. Since then he has been walking toward the sea. If he was sent home on evening 7, the person who walks out is a porter called Zelia, who is forty and has had enough. Either one can say how many bolt-throwers there are, who is in command, and that the camp on the night of day 118 will be by a dead tree with a split trunk. Either one can also explain that people in hoods follow white pegs at ankle height, and that the scouts have walked that line for the last time.
 
-If the party skipped evening 7, this is where they hear the rest. The commander is Idalina Cabral. Everyone in her camp knows that the Vexlings took her brother, that she expects him to wake when the queen dies, and that the buckle she wears is half of a pair. The belt that the party saw on Bastiao on evening 5 has the name Cabral on it. Tomaz also grew up with his grandmother's story of the sixty-one graves at Rabaceira, which is told in full in [evening 7](/adventures/the-moon-road/the-hunters), and he can repeat it.
+If the party skipped evening 7, this is where they hear the rest. The commander is Idalina Cabral. The Vexlings took her brother, and she expects him to wake when the queen dies. The buckle she wears is half of a pair, and the belt that the party saw on Bastiao on evening 5 has the name Cabral on it. Tomaz can also repeat his grandmother's story of the sixty-one graves at Rabaceira, from [evening 7](/adventures/the-moon-road/the-hunters).
 
 ### Three things to do
 
 Lay this out plainly for the players. They should choose knowing what each choice costs.
 
-1. **Keep the column moving.** It has 46 miles to go and will reach the boundary stones of [[tovekum]] on day 120. It needs people at the front and at the back.
+1. **Keep the column moving.** It has four more days to walk and will reach the boundary stones of [[tovekum]] on day 120. It needs people at the front and at the back.
 2. **Stop the hunters.** Their last camp is about fifty miles away. A few people who leave at once and carry nothing can be there on the night of day 118.
 3. **Reach Olivar.** The other broods will cross his ground tomorrow night. He has nineteen Vexlings left. If they stand in the way, most of them will die, and they are what stands between this column and the rest of the hive.
 
@@ -116,10 +116,7 @@ The people in it decide how to walk. Put the question to them, with the players 
 - **By day, as usual.** They arrive on day 120. If the hunters succeed, they are in the open on the night of day 119.
 - **By night as well,** while the moon is full. They are inside the stones by dark on day 119. Two people are hurt, by falls and in the dark, and have to be helped the rest of the way. Ask who.
 
-One trouble on the way is enough. Choose the one that suits who is there:
-
-- A person near the back sits down and says to go on without them. It is somebody who has been carried before and hated it. The party cannot order it either way.
-- The path the guide knows is full of Vexlings, hundreds of them, going the other way. They pass on both sides of the column for an hour. Everyone stands still. A child is about to sneeze.
+One trouble on the way is enough. A person near the back sits down and says to go on without them. It is somebody who has been carried before and hated it. The party cannot order it either way.
 
 Keep track of who is walking at the front and who is at the back.
 
@@ -155,7 +152,7 @@ If he goes along, he walks as far as the boundary stones and then goes back. If 
 
 ### Bastiao
 
-If Idalina already has her belt back, she is here. She has built a lean-to, and she has a list of what makes her brother laugh. He is awake for four hours a day. She has seen which way they are all facing. Unless Teobal had to hire strangers, most of the forty men out there were hers, and hers is the one voice that nearly all of them would obey. It is also the voice that keeps him awake. She asks the party what they would do, and she listens, and then she decides:
+If Idalina already has her belt back, she is here, unless she is still waiting at Rabaceira for a guide. She has built a lean-to, and she has a list of what makes her brother laugh. He is awake for four hours a day. She has seen which way they are all facing. Unless Teobal had to hire strangers, most of the forty men out there were hers, and hers is the one voice that nearly all of them would obey. It is also the voice that keeps him awake. She asks the party what they would do, and she listens, and then she decides:
 
 - She goes with them if someone who knows Bastiao stays and keeps talking to him, or if a player gives her a reason she cannot answer.
 - Otherwise she stays, and she gives them a note in her own hand and her half of the buckle.
@@ -199,7 +196,7 @@ He will talk. He is good company. He knows exactly what will happen at the river
 ### Without asking anyone
 
 - **Moving the pegs** costs the hunters a day. The scouts have made their last check, so nobody will find the change. It has to lead somewhere. A line that goes in a wide circle and comes back to the split tree harms nobody. A line into the marsh, or up to a brood, takes the porters there as well as the soldiers.
-- **Cutting the cord** of one bolt-thrower stops that machine. There is one spare left for the whole expedition. The machines are under guard, and the guards have hoods on.
+- **Cutting the cord** of one bolt-thrower puts that machine out of use until the cord is replaced, and there is one spare. The first cord cut is replaced from it. Each one after that stops a machine. The machines are under guard, and the guards have hoods on.
 - **Fighting** makes noise on the one night when the whole hive is within hearing. If a fight goes on for more than a few moments, everyone stops because of what the trees are doing. No one there is safe until it has been quiet again for an hour.
 
 Each day lost moves their arrival by a day. If they have not reached the queen by the last day in your notes, they turn round.
@@ -222,6 +219,7 @@ The callers have stopped talking. The first sledge is being turned. Anyone here 
 |---|---|
 | Two or three | The queen dies |
 | One | She is hit and lives |
+| None | The hunters cannot attack, and turn round |
 
 Do not roll for it. If the party could not or did not come, say what they notice wherever they are. In the middle of the afternoon, every insect in the jungle stops. The sign means stop, and wait until they start again. If she is wounded, they start again after an hour. If she is dead, they do not.
 
@@ -238,7 +236,7 @@ The nearest broods come out for five nights and then draw back. If she was hit o
 It begins at dark on the day she died. If the column is already inside the stones, nobody is lost on the way. The brood outside the village crosses the stones that same night, and evening 12 takes it from there. If it is still in the trees, four things protect it:
 
 - Olivar is walking with it.
-- Someone at the front can read the signs.
+- Someone at the front can read the signs. Haldir counts if somebody helps him walk at the front.
 - A party member or a second guide is at the back.
 - Everyone holds one rope, with their eyes covered, and one person calls the way. They can have learned this from the hood they found on evening 7, from Tomaz or Zelia, or by thinking of it.
 
@@ -262,13 +260,15 @@ If a second column is in the trees, the guide turns it back toward Cold Landing 
 
 Evening 12 begins from one of these three results. If Teobal's men are the ones who reach the queen, use the same columns. A hunt that was delayed and then succeeded counts as "Queen dead", and the only difference is that the column was already home.
 
-| | The hunt is stopped | The queen is wounded, or the attack fails | The queen is dead |
+| | The queen is not hurt | The queen is wounded | The queen is dead |
 |---|---|---|---|
 | **The jungle leg** | As it was before | Damaged. The nearest broods hunt on the nights of days 119 to 123 | Closed for at least a season |
 | **This column** | Arrives on day 120 with nobody lost | Arrives on day 120 with one person hurt | Arrives on day 120 with the losses above |
 | **People who landed later** | Reach the village from about day 124, with a guide | Wait at Cold Landing until day 124, then walk | Are cut off at Cold Landing. Only a boat can fetch them |
 | **The village on day 123** | Quiet | The brood outside comes up to the stones every night and does not cross | The brood has crossed the stones every night since the queen died. The gap in the reef can be used on days 124 to 126 |
 | **Rabaceira and the river forts** | As they were | Attacked for a few nights | Attacked all season. The forts are ready if Idalina warned them on evening 7 |
+
+The first column covers a hunt that turned back and an attack that failed before anybody fired.
 
 A column that walked by night is inside the stones by dark on day 119 with two people hurt. It loses nobody else, whatever happens to the queen.
 
@@ -287,7 +287,7 @@ End the evening at the stones. Forty-one of them, painted white, stand in a half
 ## Changes to the Road sheet
 
 - **The jungle leg:** open, damaged or closed, as in the table.
-- **The village leg:** no change if the hunt was stopped. Damaged if the queen was wounded. If she is dead, it is damaged each night until the village is defended or empty.
+- **The village leg:** no change if the queen is not hurt. Damaged if the queen was wounded. If she is dead, it is damaged each night until the village is defended or empty.
 - **People moved:** write down the names of everyone in this column who reached the village, and who was lost and where.
 - **Olivar's Vexlings:** how many are left.
 - **Later landings:** write down who is at Cold Landing and who is still in [[manual-mphdwfwf-2xx6w|Wasoo]].

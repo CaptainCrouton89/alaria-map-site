@@ -14,7 +14,7 @@ By every rule of the place he should be dead, or worse, led off silver-eyed into
 
 What he is now is hard to fix. He is not the hive's prisoner and not its master. He is some third thing the Vexlings have no other example of and Gorath has no word for. He remembers his name and the litany he used to recite and very little else he can put in order. Pressed on what happened to him, he says only that he stopped being afraid, and that the fear has not come back, and that this is not the comfort it sounds like.
 
-His ground lies about sixty miles inland from the southwestern shore. Columns on the Moon Road come to the edge of it on their fourth day of walking and to Olivar himself a day or two later. The Vexlings pace them on both sides through the branches, all the way in and all the way out. He is not the only taken man there. At least one other sits near him, and the guides do not know who he is.
+His ground lies about sixty miles inland from the southwestern shore. Columns on the Moon Road come to the edge of it on their fourth day of walking and to Olivar himself a day or two later. The Vexlings pace them on both sides through the branches, all the way in and all the way out.
 
 > I was sent to teach men that the Wilds were a thing to be conquered. I learned the Wilds first. There is no contradiction in me, traveler. There is only what I know now that I did not know then.
 > — attributed to Olivar, as carried out by a Moon Road conductor

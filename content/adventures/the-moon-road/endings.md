@@ -51,11 +51,11 @@ If the players ask whether they won, read them the names of the people who got o
 
 | Look at | Result |
 |---|---|
-| Ilva or another second guide is trained, and no leg is closed | It survives, and for the first time it does not depend on one man. [[person-haldir-sennig|Haldir]] teaches the signs to anyone who will sit still. He has started to see things that he used to only know |
+| Ilva or another second guide is trained, and no leg except the pen is closed | It survives, and for the first time it does not depend on one man. [[person-haldir-sennig|Haldir]] teaches the signs to anyone who will sit still. He has started to see things that he used to only know |
 | The pass is closed and the tunnel is clear | It has moved. People walk under [[3306|Slavewatch]], past the names of its builders. Somebody has begun to cut new names below the old ones |
 | The jungle is closed because the queen is dead | It is shut until another queen has taken her place, for a season at least. People wait in Wasoo and in barns in [[manual-mphdxtwk-r7c9d|Kuloo]], and nobody can tell them how long |
 | The jungle is closed and the village has moved to the headland | There may be a new line by sea. Salu thinks so. Her father is thinking about it |
-| Nobody can guide, or three legs or more are closed | It is broken. Some of the people who ran it are alive and know one another now, which was never allowed before. It could be built again by somebody with their patience |
+| Nobody can guide, or three legs besides the pen are closed | It is broken. Some of the people who ran it are alive and know one another now, which was never allowed before. It could be built again by somebody with their patience |
 
 ### 2. What became of the rising?
 
@@ -73,7 +73,7 @@ If the players ask whether they won, read them the names of the people who got o
 | [[person-kassander-volso|Volso]] was left alone, or paid | He is still there, and he is a little richer. The price will go up |
 | The party has a hold over him, such as Helmo's second ledger | He does as he is told and is charming about it. He is looking for a way out, every day |
 | He was exposed | An honest officer has his room. He pays the garrison on time, he can't be bought, and [[eykoo-pass]] is shut |
-| He handed over a large group | He has been praised in a letter from Azantir. Those people have names. Read them here |
+| He handed over a large group, and nobody brought it back | He has been praised in a letter from Azantir. Those people have names. Read them here |
 
 Add a sentence for [[person-renzo|Renzo]] and one for [[person-helmo|Helmo]]. If Renzo is alive and still there, he covers and uncovers his lamp on certain nights when nobody is coming. He says it is to stay in practice.
 

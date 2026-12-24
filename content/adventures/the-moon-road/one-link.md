@@ -21,7 +21,6 @@ visits:
   - person-sigvar-dnyhak
   - person-corin
   - person-torven-vorekan
-  - person-ilva-merrekan
   - person-vorra-haldekan
   - daemon-gromnuul
 ---
@@ -36,17 +35,19 @@ There is a mule standing outside the last barn. It has walked home, the way they
 
 Under the strap there is a folded paper, in a round, friendly hand. *I have your driver. Nobody has hurt him. Do come up and talk. K. V.*
 
+If Pasik was named to Volso on [evening 3](/adventures/the-moon-road/the-price-of-weather), he has been living in the hills above Kuloo, and he was caught on his way down to the barn. Leave the flour out of what you read, and in place of her last words let Chimalu say, "He was coming down to see to them."
+
 Ask each player what Pasik last said to his or her character.
 
 ## GM secrets
 
 ### What is true
 
-[[person-helmo|Helmo]] has laid the dates of the navigation fee beside the dates on which [[person-corin|Corin]]'s count was short. They match. On most of those nights one driver from Kuloo was away from home. Pasik was arrested this morning at the last bridge on the fortress road.
+[[person-helmo|Helmo]] has laid the dates of the navigation fee beside the dates on which [[person-corin|Corin]]'s count was short. They match. On most of those nights one driver from Kuloo was away from home. Pasik was arrested this morning at the last bridge on the fortress road, unless he was already in hiding. He was taking a load of flour up as usual, because a driver who stays at home is asked why.
 
 **The barn has been looked at.** Two soldiers from the landing opened the door this afternoon and saw hay. [[person-kassander-volso|Volso]] will not have a driver's house pulled apart until he is sure, because he remembers what happened the last time he offended Kuloo. When Pasik talks, he will be sure.
 
-**The paid night is now a trap.** [[person-kishuntar|Kishuntar]] has paid for the night of day 84 on [[eykoo-pass]], and Volso now knows what a paid night is for. He believes that the reeve is too greedy to have noticed what he was carrying money for. He has nine prisoners at [[3306|Slavewatch]] and must send forty to the port by day 90. There are thirty-one people in the barn. Nobody at the fortress knows that number.
+**The paid night is now a trap.** [[person-kishuntar|Kishuntar]] has paid for the night of day 84 on [[eykoo-pass]], and Volso now knows what a paid night is for. He believes that the reeve is too greedy to have noticed what he was carrying money for. He has nine prisoners at [[3306|Slavewatch]] and must send forty to the port by day 90. There are thirty-one people in the barn. They came in on the night of day 76, and nobody has told them anything since. Nobody at the fortress knows that number. If Kishuntar was named on evening 3, the party carried this fee to Helmo itself, and Volso does not need Pasik to tell him whose night it is.
 
 **Pasik knows** the barn, the lamp signal, the girl with the goats, the small gate at the back of the pen, and the faces of the party. He doesn't know who holds the lamp. No one has struck him. They don't let him sleep. By the evening of day 81 he will no longer know whom he is talking to.
 
@@ -54,12 +55,6 @@ Ask each player what Pasik last said to his or her character.
 
 ### Who is here
 
-- **The thirty-one.** They came in on the night of day 76. Pasik took a load of flour up on day 77, because a driver who stays at home is asked why. Nobody has told them anything since.
-- **Chimalu, 46,** the farrier. She wants her brother back. She has said for years that this would happen, and she takes no pleasure in it.
-- **Oxlani, 68,** a driver who carries salt over the pass, and **Tolani, 20,** a driver who guessed long ago.
-- **Volso, 53.** He wants this to be over, and to be able to like himself afterward.
-- **Helmo, 67.** For the first time in his life he knows something that his employer has not asked him about.
-- **Renzo, 38.** He wants the thirty-one to get through. He has stopped expecting to see it.
 - **Captain Leonel Queiros, 35.** He came from [[3189|Azantir]] on day 75, ahead of the inspector, with a sealed commission to take command if he finds proof against Volso. He is honest and brave. He eats only what he has cooked himself. He would close all three passes and hang Renzo, and he would be fair about it.
 - **Ensign Ilidio, 22,** Volso's son.
 - **Nine prisoners.** Use the names on the Road sheet: those left from evening 3, anyone captured since, and enough strangers to make nine.
@@ -90,12 +85,7 @@ On day 81 Pasik talks. Soldiers reach the barn on the night of day 82 and take e
 Behind the hay it is hot, and there is one lantern. There are thirty-one people in a room that was built for twelve. They have worked out where everything goes: feet along this wall, water there, the bucket behind a blanket. Everyone has heard the mule. An old man near the door says, "He's been taken, hasn't he," and somebody tells him to be quiet, and then nobody else says anything, because they would all like to know.
 ```
 
-Lay out the cards for the third group: Berrum and Dagna from [the escapees](/adventures/the-moon-road/the-escapees), and these two brothers. Any player whose first escapee isn't here takes one.
-
-| Name | Skill | Wants | Will not |
-|---|---|---|---|
-| Tarrum Kellekan, 24, porter | Strong, and calm in a crowd | To hear that his father, Stennum, is getting out too | Let his brother go in front |
-| Ennum Kellekan, 20, porter | Fast, and a good climber | To go in front | Talk about their mother |
+Lay out the cards for the third group: Berrum, Dagna and the brothers Tarrum and Ennum, from [the escapees](/adventures/the-moon-road/the-escapees). Any player whose first escapee isn't here takes one.
 
 Berrum Vellekan was foreman over some of these people for eleven years. Nobody has spoken to him since the pen.
 
@@ -107,7 +97,7 @@ They fit only if they all lie on the same side. When one turns over, everybody h
 
 Ask each player who their escapee is lying next to, and what is wrong with that person. One has cold feet. One explains his dreams. Ennum turns early on purpose. Party members who want to rest have to be fitted in too, and a tall one spoils the whole row.
 
-There is a gap on each side of Berrum. It is the only free space in the room, and nobody will mention it. Dagna is six months pregnant and is tired of being offered the best place. She may lie down in it, if her player likes. "You snore," she tells him later. It is the first thing that anybody has said to him in two weeks. He thanks her.
+There is a gap on each side of Berrum. It is the only free space in the room, and nobody will mention it. Dagna is nearly eight months pregnant and is tired of being offered the best place. She may lie down in it, if her player likes. "You snore," she tells him later. It is the first thing that anybody has said to him in two weeks. He thanks her.
 
 ### The council
 
@@ -124,15 +114,15 @@ Tell them the truth, or let them work it out. Then they decide what they will do
 | **The tunnel** | Two nights along the fortress road and a third up a dry stream bed to the old quarry. If the rockfall has been cleared, they walk through. If not, thirty people can shift it in three hours. Use "The hall of names" |
 | **The western pass, by [[manual-mphdztd7-abkpk|Jaska]]** | Nobody is watching it. It takes six days more. They reach Wasoo on day 97 and land from day 98. The party has to go ahead of them, and they are not there for evening 9 |
 
-The party may not know about the tunnel. Oxlani has heard of a quarry where the old dwarves cut their stone, and Renzo knows the rest.
+The party may not know about the tunnel. Oxlani, who is sixty-eight and carries salt over the pass, has heard of a quarry where the old dwarves cut their stone, and Renzo knows the rest.
 
-**Who tells the others?** The girl at the summit has to be warned that Pasik knows about her. So does [[person-torven-vorekan|Torven]] at [[manual-mphdxfo1-jx9ha|Paktala]], who has to stop using the small gate. Oxlani will go to the one and Tolani to the other, if someone asks them. If nobody thinks of Paktala before the evening of day 81, the pen is damaged. If nobody thinks of Nelitza, two soldiers are sitting on her rock when she next goes up. She talks her way past them with a cheese, and she has to keep off the summit until about day 100. She can still go about in [[manual-mphe05mn-qgp4i|Shlek]].
+**Who tells the others?** The girl at the summit has to be warned that Pasik knows about her. So does [[person-torven-vorekan|Torven]] at [[manual-mphdxfo1-jx9ha|Paktala]], who has to stop using the small gate. If Torven is living in the cane, the warning goes to Idra. Oxlani will go to the summit, and Tolani, a driver of twenty who guessed long ago, will go to Paktala, if someone asks them. If nobody thinks of Paktala before the evening of day 81, the pen is damaged. If nobody thinks of Nelitza, two soldiers are sitting on her rock when she next goes up. She talks her way past them with a cheese, and she has to keep off the summit until about day 100. She can still go about in [[manual-mphe05mn-qgp4i|Shlek]].
 
 ### Someone for the barn
 
 Whatever happens to Pasik, the fortress knows his face. Kuloo needs somebody else. The party does not appoint anyone. Three people are standing in the yard, arguing in whispers over the mule.
 
-- **Chimalu** has two children, and lists every reason against it. She has already moved the bedding to her own loft.
+- **Chimalu,** the farrier, has two children, and lists every reason against it. She has already moved the bedding to her own loft.
 - **Oxlani** says he is too old to be frightened and too old to run.
 - **Tolani** says, "I've known since I was fourteen. I've been waiting for one of you to ask me."
 
@@ -186,10 +176,10 @@ The thirty-one can be told, and asked. They will not agree to it, and nobody in 
 
 He keeps his word completely. He thanks them, and he can't look at them. Pasik is put on a mule. Do these four things at the table.
 
-1. **On the road** Pasik asks what it cost. If they tell him, he gets down. He walks the rest of the way behind the mule. He never works with them again, and neither does Kuloo.
+1. **On the road** Pasik asks what it cost. If they tell him, he gets down. He walks the rest of the way behind the mule. He never works with them again, and neither does Kuloo, unless the forty are brought back.
 2. **At the ford** the thirty-one come up the path on the night they were told to. The players speak for them. Forty soldiers stand up, and nobody runs, because there is nowhere to go. Berrum says to the officer, in the voice he used for eleven years, "There's a woman here who's expecting. You'll walk at her pace." Ask each player what his or her escapee does with the last free minute. Then stop.
-3. **On day 88** forty people go down to the port. This is the one chance to undo it. They rest at the last bridge on the fortress road, with twenty soldiers and ten Kuloo mules. The drivers will help if the party tells them what it did. The old quarry is one night from that bridge. If nobody comes, the forty are gone.
-4. **Read every name** from the Road sheet, the nine and the thirty-one, before anyone does anything else.
+3. **On day 88** forty people go down to the port. This is the one chance to undo it. They rest at the last bridge on the fortress road, with twenty soldiers and ten Kuloo mules. The drivers will help if the party tells them what it did. The old quarry is one night from that bridge. If nobody comes, the forty are gone. If the rescue works, they go through the quarry, clearing the rockfall if it is still there, and reach Wasoo on the morning of day 94. The party can go ahead and be there for day 92. The pass is damaged, Volso has nobody to send, and Kuloo will speak to the party again. The people they sold decide whether they will. On evening 9 start Xaluna with forty.
+4. If they are gone, **read every name** from the Road sheet, the nine and the thirty-one, before anyone does anything else.
 
 The price of a clear night is forty marks again, and the pass is open. If they promised the next group instead, forty soldiers will be waiting at the last ford on [evening 10](/adventures/the-moon-road/sixty). They can break that promise by using the tunnel, or by telling the sixty the truth.
 
@@ -197,7 +187,7 @@ The price of a clear night is forty marks again, and the pass is open. If they p
 
 He nods. "I thought you would," he says. "I hoped you would, a bit. It makes no sense, does it?" Then he tells them what will happen, because he thinks that is only fair. He'll have every man he owns on Eykoo until day 90. He will find some of the forty, and they will be whoever is unlucky. Pasik stays where he is.
 
-He has them walked to the gate. He won't look behind him to see whether they have gone.
+Before they are walked to the gate, play "Renzo's account". Then he has them walked out, and he won't look behind him to see whether they have gone.
 
 ### The man in the next room
 
@@ -221,7 +211,7 @@ He takes only what they know. "Nine, and twenty," is an answer. "By sea," is an 
 
 | They | What follows |
 |---|---|
-| **Give it to Volso** | He reads it twice, and then he kisses it. He owns the inspector, so he doesn't need forty people. He doesn't need nine. Pasik goes home, and Helmo writes down nine cases of mountain fever. The party can take the prisoners out by the drains. The pass is open at sixty marks a night, and Volso is safer than he has ever been |
+| **Give it to Volso** | He reads it twice, and then he kisses it. He owns the inspector, so he doesn't need forty people. He doesn't need nine. Pasik goes home, and Helmo writes down nine cases of mountain fever. The party can take the prisoners out by the drains. The pass is open at sixty marks a night, or forty if he agreed to that on evening 3, and Volso is safer than he has ever been |
 | **Keep it, and tell him so** | Volso is charming about it, and does what they say. Pasik and the nine go free, and the pass is open and costs nothing. The page has to be somewhere he can't find it. Vorra can make a copy that would deceive its author. He will look for it every day |
 | **Give it to Captain Queiros** | It has Volso's seal on it, and it is enough. The captain breaks open his commission and arrests Volso at his own table. Volso asks if he may turn the stove off. The captain releases Pasik, since there is no charge written down. Renzo has an hour to get away, if someone tells him. The captain keeps the nine, pays the drivers all that they are owed, and closes the passes. After that no money will open them |
 
@@ -232,9 +222,9 @@ If Volso dies by violence, the captain takes command, with the same results.
 <!-- scene id=one-link-renzo type=event place=3306 tag=core must-reach=false -->
 <!-- lead to=one-link-hall type=geography via="the drains lead to his hiding place" reveals=person-renzo -->
 
-Volso means to settle this tonight, and he sees no reason to send the party out first. If they are not in the counting-room, they hear it through the wall, or from the drain.
+Volso means to settle this today, and he does it before the party leaves, whatever they have answered. If they are not in the counting-room, they hear it through the wall, or from the drain.
 
-If Renzo was named on evening 3, he is brought up from the cells. If he was warned about the dots and has left, Volso reads the page aloud to an empty chair, and sends Quirino and Brites to look for him in the drains, where he always is.
+If Renzo was named on evening 3, two soldiers bring him up from the cells. Leave out the mud and the drains, and begin at "He sees the ledger". If he was warned about the dots and has left, Volso reads the page aloud to an empty chair, and sends Quirino and Brites to look for him in the drains, where he always is.
 
 ```read-aloud
 The lieutenant comes in with mud on his boots. He sees the ledger, open, and the small black dots. He looks at the window, and then he seems to decide something, and he stands up straight. "Twenty-three," says the Tribune. "Helmo's worked it out. Twenty-three nights at forty marks. You gave away nine hundred and twenty marks of my weather, Renzo, and you never even asked for a share. I don't understand it. I really would like to." Ilidio is standing by the door. He has gone very white. "How many people was it?" he asks. Nobody had told him to speak.
@@ -281,17 +271,15 @@ The Drasnians built the first watchtower on this mountain, long before there was
 - **The last row** ends in the middle of a word. A chisel lies on the floor below it. Ask the escapees what they want to do. Someone may finish the name, or begin another one: a parent, a friend from the pen, Dorrum. It takes an hour to cut a short name and it can be heard in the fortress. The garrison is used to noises.
 - **The hearth.** There is dry wood stacked beside it. The chimney joins the one from the watchtower, and the soldiers upstairs will smell smoke all night and stay away from the cellars.
 
-If the party is here without any escapees, they will want to know whom to tell. The people of Shlek who have come to dig take off their hats. They aren't dwarves, and none of them has to be told what it is. If they dig from their own side of the mountain, they come to the hall last.
-
 ### The rockfall
 
 The passage leaves by the north end. After two miles there is a slope of broken stone, up to the roof, with cold air coming through it. Ten people can clear it in one night, and thirty in three hours, standing in a line and passing the stones back.
 
-There are two difficulties. The first is one slab the size of a door, which is holding up the rest. Somebody has to say so before it is moved: a mason, Garrum, Fennum, or anybody who stops to look. If nobody does, a person is hurt. The second is the noise. It has to stop when the bells ring in the fortress for the change of guard, because then the drains are quiet. Everyone sits in the dark for a while with a stone in their lap.
+One slab the size of a door is holding up the rest. Somebody has to say so before it is moved: a mason, Garrum, Fennum, or anybody who stops to look. If nobody does, a person is hurt.
 
 Then somebody's hand goes through into nothing. On the other side something warm breathes on it, and licks it. It is a goat.
 
-Write on the Road sheet that the tunnel is clear. From here to the head of the Hokong it is four nights, the same as from the summit.
+Write on the Road sheet that the tunnel is clear. From here to the head of the Hokong it is four nights, or three days for people who dare to walk in daylight, the same as from the summit.
 
 ## Over the mountains
 
@@ -322,12 +310,7 @@ The party has not met Volso, seen the hiding place or read the letter. Make thes
 
 ## How it can turn out
 
-| Result | What it means |
-|---|---|
-| **Good** | Pasik is out before the evening of day 81. The thirty-one are over the mountains. Renzo is alive |
-| **Mixed** | Pasik is out, and it cost the town, or one or two of the thirty-one. Or he has talked, and everybody he knew had been warned |
-| **Bad** | Pasik was left there. He talks on day 81. The barn is burned on day 82. After day 90 he is sent down to the ships, and Chimalu asks the party for the rope with the cut end |
-| **Terrible** | They took the trade |
+**If Pasik was left there,** he talks on day 81, and the barn is burned on day 82. After day 90 he is sent down to the ships, and Chimalu asks the party for the rope with the cut end.
 
 If day 90 comes and Volso doesn't have forty, he sends what he has and a very well-written letter. Nobody replaces him before the campaign ends. By then Azantir has something else to think about.
 
@@ -337,9 +320,9 @@ If day 90 comes and Volso doesn't have forty, he sends what he has and a very we
 
 | What happened | State |
 |---|---|
-| The thirty-one were handed over | Open, at forty marks |
+| The thirty-one were handed over | Open, at forty marks. Damaged if they were brought back on day 88 |
 | The next group was promised | Open, with forty soldiers at the last ford on evening 10 |
-| Volso was given the page | Open, at sixty marks |
+| Volso was given the page | Open, at the price he was already asking |
 | The party kept the page | Open, and free |
 | They refused, and did nothing else to him | Damaged |
 | A soldier was killed | Damaged |
@@ -348,7 +331,7 @@ If day 90 comes and Volso doesn't have forty, he sends what he has and a very we
 **The rest**
 
 - **The tunnel** is clear or blocked. Write down which.
-- **The trail** is open if there is a new contact at Kuloo. It is damaged if the drivers stopped the flour, or if nobody was chosen. It is closed if soldiers found people in the barn, or if the party traded them.
+- **The trail** is open if there is a new contact at Kuloo. It is damaged if the drivers stopped the flour, or if nobody was chosen. It is closed if soldiers found people in the barn, or if the party traded them. If the party then brought them back, it is damaged.
 - **The pen** is damaged if no one warned Paktala.
 - **People moved:** write in how many of the Third group reached Wasoo, with any prisoners who came too, and count those among the people the village has to feed. Write the name of everyone who did not.
 - **[[person-renzo|Renzo]]** is on the ridge under Volso's thumb, or fled to Wasoo, or dead.
