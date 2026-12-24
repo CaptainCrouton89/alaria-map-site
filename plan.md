@@ -1,0 +1,23 @@
+# Plan for westwilds
+- rapisk-river (85 words): two streams from the Everwood; passes the Seyiki pillars to Jüt; the lakes under the pillars are salt, so cargo flights water here
+- yonoroka-river (45): beetle tracks show real water from the trap plants of the Piktiniti
+- unudone-river (40): fills only when the Everwood's roots slow down in autumn
+- kindoku-river, painted Kindoko (65): carries fallen Everwood branches, which Melodia burns instead of pipe-willow
+- tololoken-river (45): last desert scrub on one side, first good grazing on the other
+- shinifar-river (70): takes the Tololoken and the Polokar; travelers cross above the meeting of the rivers
+- polokar-river (45): the only landmark in the Walking Forest that stays where it is
+- shalverin-river (55): between the three Twaan Forests; no burrows near its banks, so clans come up to cross
+- ivory-keep (65): pale stone on black basalt, seen by day without a light; orders by hand sign
+- iron-sea (120): bounds, name from Knova's iron, shoals, fishing coast
+- statue-of-feithon (60): on the mainland at the mouth of the Fyrst; a captain who stayed ashore too long
+- clifwreck-bay (45): soft cliffs fall on anchored ships
+- wurm-maw-bay (45): named for its shape
+- ivy-forest (45): ivy is green first after the locusts, and feeds the animals of Kronoikolos
+- kerstikill (45): Tollgate's vegetable gardens are at its edge, because the island is bare rock
+- koshasya (90): wood round the trading settlement; neutral ground
+- quiet-mountain (65): no sound on the upper slopes; climbers signal by rope
+- teru (45): herds hide under its trees from the rocs of the Kharvorn
+- fyrst-river (45): somebody who has forgotten the way out of the Plains of Oblivion can follow it to the sea
+- melrin-river (50): Murth's watchers of the plains camp on it
+- syvern-river (45): its fish once fed Istori Agnostus
+- disinia-river (45): orc hunters of Hedroscobb stop at it
