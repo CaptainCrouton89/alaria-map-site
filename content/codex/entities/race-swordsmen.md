@@ -4,7 +4,7 @@ name: "Swordsmen"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "A tribal people of the Drifting Isles, expert with the sword, who travel by canoe with swordfish as their scouts. Those who leave the tribes often turn pirate."
+blurb: "Expert swordsmen of the Drifting Isles who travel by canoe with swordfish as scouts. Some leave their tribes to become pirates."
 relations:
   - { rel: culture, kind: worships, target: "daemon-marolan", note: "the pirates who have left the tribes" }
 sources:
@@ -19,7 +19,7 @@ The tribes follow the islands as they drift, and they travel by canoe. Many of t
 
 ### The sword
 
-Swordsmen learn the blade as children, on wet rock and in rolling canoes, and few fighters anywhere are better with one. They treat sword fighting as a brutal necessity and have no patience for the rules of a formal duel. They will fake a wound or insult a man's dead brother to make him careless, and they aim for the straps and joints of his armor. On board a ship they use the rigging, the railings and the roll of the deck as well.
+Swordsmen learn the blade as children, on wet rock and in rolling canoes, and few fighters anywhere are better with one. They treat sword fighting as a brutal necessity and have no patience for the rules of a formal duel. They will fake a wound or insult a man's dead brother to make him careless, and they aim for the straps and joints of his armor. On board ship they catch hold of the rigging and strike as the deck rolls under their opponent.
 
 Children also play long games of alliance and betrayal, and the winner is usually the one who works out first what the others want. Adults use the same skill on strangers. A pilot likes to watch a captain for a while before he names his price.
 

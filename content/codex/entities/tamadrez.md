@@ -53,7 +53,7 @@ EDGE AUTHORED: tamadrez (3337) → polity/tributaryOf → 3178 (gorath, existing
 
 §4 BACKLINK ADDED (this file): named Sigvar — the Trømgar agent moving the Warcouncil of Levke's gold — in §The resistance that waits. Originating reference is W6b's person-sigvar-dnyhak. grep "\bSigvar\b" = zero hits at author time (W6b lands it).
 
-Coined Tamadrezan names referenced/created: Kishuntar, Tamboxal, Ixchanil, Achtomo — all PROVISIONAL, all zero-hit grep-clean. Existing towns referenced by name (not coined, not edited): Nadang (manual-mphem9k4-osaxc), Embok (manual-mphe45uj-12xw4), Pelaka (manual-mphdwy3e-jc5a0) — all within 3337.
+Coined Tamadrezan names referenced/created: Kishuntar, Tamboxal, Ixchanil, Achtomo — all PROVISIONAL, all zero-hit grep-clean.
 
 Canon matched: pesalolo.md (north/south split, Freedom Mountains spine, Drasnian dwarves = the enslaved southern population), slavewatch.md:33 (navigation-fee mechanism, Helmo/Volso), creature-agtakkeri.md (northern sea death-zone). The Tamadrezan body-levy is authored as a SMALLER, self-inflicted stream distinct from the mass Drasnian extraction in the south — does not contradict "Drasnian dwarves are the enslaved population".
 

@@ -110,7 +110,7 @@ Don't mention Echea or ask about the genocides, and don't suggest that the Coghe
 <!-- author-notes -->
 - Borders corrected against the painted map in the prose pass. The page had "more Wurmspine territory" to the east and "the Westwilds and Twaan Forest territory" to the west. The map shows the Desert of One Million Shards (486) to the east, the Steppe of Aziirn to the west, and the Twaan forest of Ziverth Korn to the north, beyond the Guiles (1164). The Wurmspine continues south from Kobuk, toward Tarkhon's frontier.
 - Size from the painted map: about 120 miles north to south and 70 across (was 30 miles long). The Warrens take up only the middle.
-- Silas's notes have the Cogheads living in a hollowed-out machine in Kobuk. The natural caves and old mining tunnels are the way into it. What the machine was for is left open.
+- Silas's notes have the Cogheads living in a hollowed-out machine in Kobuk. The natural caves and old mining tunnels are the way into it. The machine once worked metal with heat from the vents, and the Cogheads now use those vents for their own forges. That purpose is made up here.
 
 Possible answers: what the Perpetual Engine does
 

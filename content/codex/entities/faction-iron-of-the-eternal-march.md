@@ -24,7 +24,7 @@ The Gorathi took the hammer and left everything else on the anvil. They render t
 > The hammer does not ask the iron's leave. It falls, and where it falls a shape is born that the iron could never have found alone. So with peoples. So with Gorath. We are the hand that wields the world's own hammer.
 > — from the catechism of the March, recited at the consecration of a legion
 
-The irony sits at the center of the faith and the faith cannot see it. Gorath's slave provinces are worked by Drasnian dwarves, taken off the Slaver's Coast of Tamadrez in their thousands, and the Drasnian are Krondeum's people. The empire enslaves the very folk whose daemon it made its war-patron, and it sets those slaves to the forge under chaplains who pray to a Hammerlord the slaves would not recognize. Master and slave bend to the same daemon across the same anvil and call him two different gods.
+The irony sits at the center of the faith and the faith cannot see it. Drasnian dwarves work Gorath's slave provinces. Thousands come from the Slaver's Coast each year, and some arrive in the seasonal levy from northern Tamadrez. The Drasnian are Krondeum's people. The empire enslaves the very folk whose daemon it made its war-patron, and it sets those slaves to the forge under chaplains who pray to a Hammerlord the slaves would not recognize. Master and slave bend to the same daemon across the same anvil and call him two different gods.
 
 ### The hardliners
 

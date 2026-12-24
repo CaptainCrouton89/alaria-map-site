@@ -54,7 +54,7 @@ The Emerald Coast occupies the eastern seaboard of Rimihuica, a verdant strip of
 
 ### Political Climate
 
-The coastal strip has no overarching authority—just a scatter of small harbor settlements, river-mouth landings, and waypoints, each surviving on its own niche of mountain passes, river mouths, or specialized exports. The dominant maritime power on these waters lies just up the coast: neighboring New Chimea, an Innerrim nation whose deepwater anchorages command the bulk of ocean trade along this stretch. New Chimea is a colony of the empire of Chimea, whose army is fighting Vystrilik on the coast north of Garum. The colony takes no part in that war and still trades with Vystrilik. Phirexes at the southeastern edge is a law entirely unto itself, its gorgon queen having bound the local Dengar population to the swamp through fog-addiction rather than force.
+The coastal strip has no overarching authority—just a scatter of small harbor settlements, river-mouth landings, and waypoints, each surviving on its own niche of mountain passes, river mouths, or specialized exports. The dominant maritime power on these waters lies just up the coast: neighboring New Chimea, an Innerrim nation whose deepwater anchorages command the bulk of ocean trade along this stretch. New Chimea is a colony of the empire of Chimea, whose army is fighting Vystrilik on the coast north of Garum. The colony has withdrawn its own troops and still trades with Vystrilik. It also feeds the imperial army and lets reinforcements land at New Chimus. Phirexes at the southeastern edge is a law entirely unto itself, its gorgon queen having bound the local Dengar population to the swamp through fog-addiction rather than force.
 
 ### What Will Go Wrong
 

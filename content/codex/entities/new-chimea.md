@@ -23,7 +23,7 @@ New Chimea is a colony of the empire of Chimea in the northeastern corner of the
 
 The empire is at war with Vystrilik, and New Chimea was its base for the fighting. The colony has given up on that war. It has moved its own troops, most of them poorly trained conscripts, to the western border and is trying to take land from the Ix'Tyrann of Da Trang. An imperial army still fights Vystrilik on the coast south of Cayor.
 
-The people who govern the colony feel slighted by the empire and want to run the country themselves. They have an understanding with Vystrilik: neither attacks the other, and the crystal trade goes on. The trade pays for the war against Da Trang. It also buys food for the imperial army, so the court in Chimus has forbidden it without ever forcing it to stop.
+The people who govern the colony feel slighted by the empire and want to run the country themselves. They have an understanding with Vystrilik: neither attacks the other, and the crystal trade goes on. The trade pays for the war against Da Trang. The court in Chimus has forbidden the trade. It has never enforced the ban, because the proceeds also buy food for the imperial army.
 
 #### Geography
 

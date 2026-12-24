@@ -17,7 +17,7 @@ The wealth does not belong to the road. It belongs to the two ends of it. Chimey
 
 Garum's trade is separate. The crystals New Chimea lands at its leased dock there go out by sea to foreign buyers and never touch this road.
 
-The road stays open in spite of a war. The empire of Chimea is fighting Vystrilik, but on the coast, more than a hundred miles to the east. Its colony, New Chimea, has given up that fight and lives partly on this trade. The colony's own troops are west of the corridor, at war with Da Trang. Haulers are waved across the Vystrilik border as long as no soldiers travel with them.
+The road stays open in spite of a war. The empire of Chimea is fighting Vystrilik, but on the coast, more than a hundred miles to the east. Its colony, New Chimea, has given up that fight and lives partly on this trade. The colony has sent its own troops to the border with Da Trang. Many are stationed near Bumla, about ninety miles north of here. Haulers are waved across the Vystrilik border as long as no soldiers travel with them.
 
 > The Carry will make you rich. Three things stand between you and that. The jungle wants to eat you, the rock you're hauling wants to go off in your hands, and the Kendor want the rock to never arrive. Decide which one you're least afraid of. It won't be the one that gets you.
 > — advice given to first-season haulers at Oswald
