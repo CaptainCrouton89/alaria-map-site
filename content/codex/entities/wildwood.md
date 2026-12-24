@@ -58,7 +58,7 @@ The six states have warred among themselves for as long as anyone remembers. The
 
 **Uhionai vs. Tarn:** Occasional border conflicts where the Ryunimir Forest meets Tarni territory. Neither side truly wants this war. The Uhionai need their sacred groves, and Tarn's focus is on the river. But young warriors prove themselves, and sometimes it escalates.
 
-**Grieb vs. Nobody:** The Griebi's lake territory is valuable, but fighting aquatic orcs is a nightmare: needle teeth, underwater ambushes, enemies who vanish into the depths and wait for days. The casualties aren't worth it. Everyone learned that lesson generations ago.
+**Grieb vs. Nobody:** The Griebi's lakes feed the Griebi and hold nothing their neighbors want. Fighting for them would be a nightmare anyway: needle teeth, underwater ambushes, enemies who vanish into the depths and wait for days. The casualties aren't worth it. Everyone learned that lesson generations ago.
 
 #### The Orc Moot
 
