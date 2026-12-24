@@ -12,13 +12,7 @@ Greenreach 22 to 24, 3376 SD. The place is [[3761|Mpehi]], and the bout is in th
 
 The first question is settled. Either Valdrossi guards are getting ready to stand on Awobiso's wharves, or Caterina's people are keeping them. Everybody in Mpehi knows the result, and they know the name the crowd gave the players in Kokotintin.
 
-On the 23rd, while the players are at sea, the debt grows. The table shows each paper if the players have paid nothing. If they refused to fight in evening 3, add 40 marks. Caterina and the Gattorini take off whatever they have been paid. The Valdrossi office gives a receipt and takes nothing off, so its paper says 280 marks even if the players handed over every purse.
-
-| Who holds the paper | What it stood at at the start | What it says on the 24th, if nothing has been paid |
-|---|---|---|
-| Valdrossi | 240 marks | 280 marks |
-| Caterina | 240 marks | 240 marks |
-| Gattorini | 200 marks | 280 marks |
+On the 23rd, while the players are at sea, the debt grows. If they have paid nothing, the paper now says 280 marks if the Valdrossi or the Gattorini hold it, and 240 if Caterina does. If they refused to fight in evening 3, add 40 marks. Caterina and the Gattorini take off whatever they have been paid. The Valdrossi office gives a receipt and takes nothing off, so its paper says 280 marks even if the players handed over every purse.
 
 A party that won all three bouts has earned 70 marks. The Valdrossi paper has grown by 40 in the same time, and the Gattorini paper by 80. If nobody at the table has done this sum yet, Tarz'ik does it aloud on the ship, and then asks how many more bouts they think they have in them.
 
@@ -28,7 +22,7 @@ The holder of the paper chooses the players' side:
 - Caterina: they fight for the Marrovini.
 - Gattorini: they fight for the Gattorini.
 
-If the players spent the days since evening 3 in Hik, they were back in Kokotintin on the 19th. If they asked Donna Seraveth what they would face here, and practiced for it on the ship, each of them wins the first exchange in the bout. Nothing else in this chapter depends on that journey.
+If the players went to Hik, asked Donna Seraveth what they would face here, and practiced for it on the ship, each of them wins the first exchange in the bout.
 
 ## Who wants what
 
@@ -90,8 +84,10 @@ Tally sits at the edge of the walk with a knotted cord running through its four 
 
 It asks two of the characters, one at a time and out of each other's hearing, how many blows were struck in their bout. It accepts a number only if both give the same one, and it does not tell them so. Have the two players write their numbers down apart from each other. If both of them counted through the bout as you played it, treat the numbers as the same even when they differ by a few, because the characters were there. If nobody kept a count, the true number is 47.
 
+They can also find it out. Taddeo, a gambler on the other side of the rope, bet on the number of blows that day and lost by two. The betting house wrote the true number on his slip, and he shows it to anyone who will listen to how nearly he won. It is your own count if you kept one, and 47 if you did not. Tally has not asked him, because he was not there.
+
 - **If they work it out honestly**, Tally ties a knot and becomes a friend. It feels no affection for them. It has a use for them now, and it will go out of its way to keep them available. In return it answers one question about any bout in its count. If they ask about [[person-lucilla-galli|Lucilla Galli]], it says that most of her wins are about a third short of blows, and that a bout runs short when somebody has been paid to lose it.
-- **If they guess and the guesses differ**, it says so and stays neutral. They can try again after the bout on the 24th with an accurate number for one of the pairs it could not see.
+- **If they guess and the guesses differ**, it says so and stays neutral. They can try once more, before or after the bout, with the number on Taddeo's slip.
 - **If they agree on a lie beforehand**, it accepts the number. Somebody else who was there will tell it the true one some day, and then it becomes an enemy. Note the lie on the record sheet.
 
 Talking to Tally is useful in another way. It will tell them, accurately and without tact, how each fighter in the yard usually loses.
@@ -150,7 +146,7 @@ What she will say if asked:
 One of these two people approaches the players in the last hour before the bell.
 
 - **If they fight for the Marrovini**, Fosco Bardi offers 40 marks to lose. He puts it without embarrassment. The Donna would rather have the yards than the money, and two pairs falling the right way would be enough.
-- **If they fight for the Gattorini**, Caterina offers 40 marks to lose. She dislikes doing it and says so. She writes the terms out twice, pays 20 now and will pay 20 afterwards.
+- **If they fight for the Gattorini**, Caterina offers 40 marks to lose. She dislikes doing it and says so. In Kokotintin she would not have done it, but now she has heard how much her family owes. She writes the terms out twice, pays 20 now and will pay 20 afterwards.
 
 The players can take the money, refuse it, or tell their own side about it. Fosco is not angry if he is refused. He asks whether 40 was too little, and makes a note of the answer. Caterina is relieved.
 
@@ -199,12 +195,13 @@ The pit is round and not very wide, and the walls are high enough that you have 
 
 ### Running a pair
 
-Put a coin or a token between the player and you, on the middle of three marks. The next mark on each side means that somebody is in trouble, and the one after that is the black line. Go around the table and give each pair one exchange at a time. The player says what the character does or says. If it is better than what the opponent is doing, the token moves one mark toward the character's line. If it is worse, it moves the other way. Use your game's own rules when you cannot tell.
+Put a coin or a token between the player and you, on the middle of five marks. The next mark on each side means that somebody is in trouble, and the one after that is the black line. Go around the table and give each pair one exchange at a time. The player says what the character does or says. If it is better than what the opponent is doing, the token moves one mark toward the character's line. If it is worse, it moves the other way. Use your game's own rules when you cannot tell.
 
-Two rules make it more than a contest of strength:
+Three rules make it more than a contest of strength:
 
 - **The same thing never works twice.** The opponent has felt it once.
 - **Talking counts as an exchange.** A good offer can move the token as far as a good pull.
+- **Magic counts as an exchange too.** It moves the token one mark at most, and the same spell does not work twice.
 
 Things that work on this sand: scraping down to firm ground, slackening the chain and then snatching it, going to one knee and letting the opponent slide past, looping the chain around another pair's chain so that two opponents pull against each other, throwing gold dust in someone's eyes, or running with the pull and passing the opponent. Running with the pull is risky near the opponent's line, because the character may be the one who crosses it.
 
@@ -310,7 +307,9 @@ She has told nobody else, not even her daughter. The players can keep it to them
 
 ### If they bored her
 
-The players lost, and nothing they did stayed in her mind. A Golden Hand still comes for them after dark and points up the hill. She does not offer gold. "You owe me an afternoon," she says, and gives them the work in [evening 5](/adventures/the-empty-seat/under-the-golden-seat) as the way to pay for it. If you are leaving out evening 5, she sends them away without seeing them, and Fosco Bardi gives them their half purse at the gate.
+The players lost, and nothing they did stayed in her mind. A Golden Hand still comes for them after dark and points up the hill. She does not offer gold. "You owe me an afternoon," she says, and gives them the work in [evening 5](/adventures/the-empty-seat/under-the-golden-seat) as the way to pay for it. Then she asks the question about Sorelin, as above.
+
+If you are leaving out evening 5, she offers no gold, asks the question about Sorelin, and tells them about the dragon in the words given above. "You owe me an afternoon," she says. "You can spend it keeping quiet."
 
 ## What follows
 
@@ -322,13 +321,13 @@ The party gets 40 marks. If they fought for the Marrovini, the debts pass to the
 
 The party gets 20 marks, and the question goes the other way. If they lost for Caterina, she says that they were not the ones who borrowed the money. If they lost for Donna Serephina, Fosco tells them the figure it cost her, which is accurate and of no use to them.
 
-If they were paid to lose, they get the 40 marks as well as the 20. Clelia, Taddeo and Orsola know when a pair has been thrown. They have all done it, and they do not think less of anyone for it. Nello and Tarz'ik do, if it was their side.
+If they were paid to lose, they get the 40 marks as well as the 20. Clelia, Taddeo and Orsola know when a pair has been thrown. They have all done it, and they do not think less of anyone for it. Nello and Tarz'ik do, if it was their side, and their words move one step toward enemy.
 
 ### If the players refuse to fight
 
-The holder adds 40 marks to the paper. Two fighters from the yard take their places and lose. The question goes against the side the players were meant to fight for. The Donna has them brought up all the same. Nobody has refused her in years, and it did not bore her. She asks them the question about Sorelin only if they stood at the rail and could have seen it.
+The holder adds 40 marks to the paper. Two fighters from the yard take their places and lose. The question goes against the side the players were meant to fight for. The Donna has them brought up all the same. Nobody has refused her in years, and it did not bore her. She offers them no gold. She asks them the question about Sorelin only if they stood at the rail and could have seen it.
 
-Refusing in the pit is different. If a character lays a palm down at the bell, and others follow, the Donna refuses each of them once. By the third she has stopped looking at the fighters and is looking at Sorelin. Then she accepts all of them, and the players have shown the whole yard the answer to the question. Sorelin becomes a friend. She is watched closely from now on.
+Refusing in the pit is different. If a character lays a palm down at the bell, and others follow, the Donna refuses each of them once. By the third she has stopped looking at the fighters and is looking at Sorelin. Then she accepts all of them, and the players have shown the whole yard the answer to the question. Sorelin becomes a friend. She is watched closely from now on. The players' side loses the question. The party gets its 20 marks, and nothing is added to the paper, because they came when they were called.
 
 ## What to carry forward
 

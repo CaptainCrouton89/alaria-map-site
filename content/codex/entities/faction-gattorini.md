@@ -27,17 +27,17 @@ The lenders write to every borrower once a quarter. When a payment is late, they
 
 ### What the Marrovini owe
 
-The Marrovini of Awobiso are the family's largest borrowers. Don Jacopo Marrovini owes 60,000 marks, most of it borrowed in 3368 SD to enlarge his shipyards, and the shipyards are the pledge. He pays the interest on time, a fifth of the sum each year, and has never paid back any of the rest.
-
-The contract is in his own name, and it does not say what happens to the debt when he dies. Donna Serephina's clerks believe that the whole sum would fall due that day and that the shipyards would be hers if the family could not pay it. Don Jacopo believes that the next patrón would go on paying as he has. Each side has noticed the gap, and neither has mentioned it to the other.
+The Marrovini of Awobiso are the family's largest borrowers. What they owe is known only to Don Jacopo Marrovini and to Donna Serephina's clerks.
 
 ### What Isotta has found
 
 Donna Serephina's daughter Isotta is 26 and keeps the loan books. She was eleven when her mother put the gauntlets on. For the past year she has been finding payments she cannot account for, to scholars who study the planes and to dealers in old texts. She has concluded that her mother has begun to feel gold in her own body, as Don Raniero did, and is looking for a cure. She wants somebody from outside the family to visit the scholars and ask, because a question from a Gattorini would be reported to her mother within a day.
 
-She is wrong about the illness. Bathemiel has begun to demand a soul that chooses to take its place in the chains, and the payments are for research into breaking the family's bargain with the dragon. Donna Serephina has told nobody in the family. If Isotta learns the truth, she will have to decide whether to tell the others, and some of them would start looking for a volunteer.
-
 <!-- author-notes -->
+Don Jacopo owes 60,000 marks, most of it borrowed in 3368 SD to enlarge his shipyards, and the shipyards are the pledge. He pays the interest on time, a fifth of the sum each year, and has never paid back any of the rest. The contract is in his own name, and it does not say what happens to the debt when he dies. Donna Serephina's clerks believe that the whole sum would fall due that day and that the shipyards would be hers if the family could not pay it. Don Jacopo believes that the next patrón would go on paying as he has. Each side has noticed the gap, and neither has mentioned it to the other. The public text leaves the sum out because evening 4 of the campaign The Empty Seat reveals it.
+
+Isotta is wrong about the illness. Bathemiel has begun to demand a soul that chooses to take its place in the chains, and the payments are for research into breaking the family's bargain with the dragon. Donna Serephina has told nobody in the family. If Isotta learns the truth, she will have to decide whether to tell the others, and some of them would start looking for a volunteer.
+
 The full account of the dragon's demand and of Don Vittore, who offered himself and was taken for nothing, is in mpehi and creature-bathemiel. No mortal can carry the dragon's penance, so any volunteer is lost and the dragon stays. Nobody has gone down to the dragon since Don Vittore.
 
 A low grinding has begun in the sealed descents under the palace. Donna Serephina fears that it is the dragon. It is a Barrowgrind (creature-barrowgrind), and nobody in Mpehi knows that. The public text leaves the noise out because the campaign The Empty Seat asks the players to work out what it is.

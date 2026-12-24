@@ -39,9 +39,11 @@ He will not call the council that could choose his heir, because it would shut h
 
 His niece, Caterina Marrovini, runs the docks and the smuggling for him and wants the seat after him. He depends on her work and will not say whether he trusts her. She has asked him to rule on her claim three years running, and each time he has told her that she will have an answer when he knows who is trying to kill him.
 
-He has also kept something from the family. He owes the Gattorini of Mpehi 60,000 marks, borrowed in his own name against the shipyards, and the contract does not say what happens to the debt when he dies.
+He has also borrowed from the Gattorini of Mpehi, and he has not told the family how much.
 
 <!-- author-notes -->
+He owes the Gattorini 60,000 marks, borrowed in his own name against the shipyards, and the contract does not say what happens to the debt when he dies. The campaign The Empty Seat reveals the sum in evening 4.
+
 There have been two sets of attempts, which is why he has never found one person behind them. Neither set knows about the other.
 - Don Emilio Valdrossi paid for the first: men with knives in 3364 and 3366 SD, and the sawn stair in 3369. He stopped about 3370, when it had cost too much.
 - The second is the work of the wharf bosses who want Caterina as patrón, led by Tommasa Lanti, the boss of the launching yard. They poisoned his wine in 3371, which made a taster ill for a month, and in 3374 they started the fire in the sealed room with lamp oil run in under the floorboards. Caterina did not order either.

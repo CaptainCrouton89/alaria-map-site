@@ -159,7 +159,7 @@ Then a black plate the size of a barn door slides past under the hole, and anoth
 <!-- lead to=under-the-golden-seat-task type=temporal via="high water is two hours after midnight" -->
 <!-- lead to=the-bank-of-memories-aurelio type=clue via="Don Aurelio pays for a secret that he does not already know" -->
 
-They are given beds in a guest room with gilded shutters. The floor is warm. All of them have the same dream.
+They are given beds in a guest room with gilded shutters. The floor is warm. Everyone who went down the stair has the same dream.
 
 ```read-aloud
 You cannot move your arms. It is dark, and something very large is breathing close beside you, slowly, and every breath is warm. There are chains everywhere, gray ones, more than you could count. One of them is lying open on the ground in front of you. It is exactly the size of your wrist. A voice says, "Bring me a soul that chooses the chain."
@@ -179,7 +179,7 @@ One of these is reason enough: the line of letters, the footsteps, the droppings
 
 ### Don Vittore's papers
 
-Then she looks at them properly. "You slept here," she says.
+Then she looks at them properly. "You went down the stair," she says. "And then you slept."
 
 She gets up and walks down the room, and she sits at the table with them. If they know her at all, they know that she never does this. There is a flat box on the table. She cannot turn a page with the gauntlets on, and without them each page would turn to gold, so she asks one of the players to do it. "I read it with a pair of tongs," she says. "It took me a long time."
 
@@ -230,7 +230,7 @@ They have to answer her. They can tell her the truth, a part of it, or a lie. If
 
 **The sea gate.** The drain from the gallery comes out in the foot of the tower where the harbor's chain boom is wound. An iron gate closes it. At high water the harbor stands higher than the gallery floor, so whoever opens the gate lets the sea in. It takes two people to turn the wheel. High water tonight is two hours after midnight.
 
-One of the men who works in the tower is Zeno. He is jumpy, and dislikes being looked at. If the players are helping Sorelin, this is the man she wants asked a question, and [[person-sorelin|her page]] says what he knows. He will help with the wheel if a Golden Hand is standing behind him.
+One of the men who works in the tower is Zeno. He is jumpy, and dislikes being looked at. If the players are helping Sorelin, this is the man she wants asked a question, and [[person-sorelin|her page]] says what he knows. If they bring her the name of the other ship, she becomes a friend. He will help with the wheel if a Golden Hand is standing behind him.
 
 **Lodovico Morra.** A cart of salt going up to the palazzo is worth writing down. He falls in beside it, admires the horse, and offers 20 marks to know what the salt is for. Any believable story satisfies him. If they refuse to say anything at all, he follows them until dark, and he will be in the street when things begin to shake. If they tell him about the animal, he pays, and is a little disappointed.
 
@@ -245,12 +245,9 @@ Read the task to the players before they go down:
 
 > Get the animal to dig east, away from the palazzo and the street, before the floor of the gallery falls.
 
-Then make sure that they know what their characters know:
+Then make sure that they know what is in the table above, and two more things:
 
-- Killing it is beyond them.
-- Noise brings it. Standing still makes it lose them.
-- Salt and broken tile will keep it wherever they are.
-- Water drives it down and away. If the water comes too early, it goes down toward the dragon, and the soaked ground falls in.
+- If the water comes too early, the animal goes down toward the dragon, and the soaked ground falls in.
 - If the sea comes in after the animal has gone into the cave, it fills the tunnels behind it, and the animal will not come back.
 
 Let them plan for as long as they like. They have to answer four questions. Who carries the salt past the hole to the cave? Who makes the noise, and from where? Who stands by with the wedges? Who is at the gate, and how will they know when to open it? The gate is a long way from the gallery. A lamp in a palazzo window can be seen from the tower, and a shout down the drain can just be heard.
@@ -328,7 +325,7 @@ Donna Serephina says publicly that an old quarry gave way. The other three famil
 
 ### If the players refuse
 
-She asks once. If they say no, she lets them go, and sends the man with the dented mask down alone. He does not come back. The street falls in on the 1st of Highsun, while the players are at sea, and they hear about it in Yibiye. If they never slept in the palazzo, they do not dream, and they do not learn what the dragon asks for.
+She asks once. If they say no, she lets them go, and sends the man with the dented mask down alone. He does not come back. The street falls in on the 1st of Highsun, while the players are at sea, and they hear about it in Yibiye. Four people are dead. If the players never went down the stair, they do not dream, and they do not learn what the dragon asks for.
 
 ### If they warned the street against her wishes
 

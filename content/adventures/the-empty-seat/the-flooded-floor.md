@@ -10,13 +10,7 @@ Greenreach 12 to 14, 3376 SD. The place is [[3750|Kokotintin]], and the bout is 
 
 ## What has changed
 
-The debt grew this morning. If the players have paid nothing, the paper now says:
-
-| Holder | On the 11th | On the 12th |
-|---|---|---|
-| Valdrossi | 240 | 260 |
-| Gattorini | 200 | 240 |
-| Caterina | 240 | 240 |
+The debt grew this morning. The paper now says 260 marks if the Valdrossi hold it and 240 if the Gattorini do. Caterina's still says 240.
 
 Caterina and the Gattorini have taken off whatever they were paid. The Valdrossi figure is the same even if the players have paid something. If they hold a receipt and ask about it, [[person-donato-brandi|Donato Brandi]] tells them again that entries are made when the quarter's book is closed.
 
@@ -246,7 +240,7 @@ The man does not mean to kill him. He was paid to make a Craven look foolish, an
 - **Dealing with the man.** A wet net or a thrown boot will do. A character who is sitting out the bout is in the right place.
 - **Giving Livio another order,** such as "Climb into the boat." The later order wins, and in a boat he can sit down without going under. If it is plainly meant to help him, it does not count against the players, either as the warning or as an order on purpose. He can tell the difference.
 
-An order to make him fight badly, or fight for the players, works just as well. Every fighter in the bout hears it. Each of them becomes an enemy, or stays neutral for good, and Livio does too. Tell the player this before they do it.
+An order to make him fight badly, or fight for the players, works just as well. Every fighter in the bout hears it. Livio and Lucilla become enemies, and Tarz'ik and Nello are neutral for good, even if they were friends. Tell the player this before they do it.
 
 If the players help him from the other side, he is a friend from that moment. If nobody does anything, Lucilla or Tarz'ik drags him out by the shirt at the end of the verse, and he yields.
 

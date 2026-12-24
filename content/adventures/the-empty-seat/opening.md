@@ -189,7 +189,7 @@ Write one word beside each of the eight fighters: friend, neutral or enemy. They
 
 The words matter twice. In evening 9 a strike vote passes if at least five of the eight are friends and the players have the fighters' receipts. In evening 10 friends will change sides for the players if they are given a reason, neutral fighters want something in return, and enemies refuse.
 
-An order to Livio works, and it can win a bout. Every other fighter who sees a player give him one becomes an enemy, or stays neutral for good. Players give orders without meaning to, so treat the first one as a warning.
+An order to Livio works, and it can win a bout. Once a player has done it on purpose, Livio and the fighters on his side become enemies. Every other fighter who sees it or hears of it is neutral for good, even one who was a friend. Players give orders without meaning to, so treat the first one as a warning.
 
 ### The crowd's name
 

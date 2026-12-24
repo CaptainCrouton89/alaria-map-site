@@ -74,7 +74,7 @@ Now Nello explains it to them in a low voice. Livio is a Craven. He has to obey 
 After the warning there are two cases:
 
 - **A slip of the tongue** costs the players his good opinion until that player puts it right. Asking "Would you forgive me?" is enough.
-- **An order given on purpose** works. Every fighter who sees it or hears of it becomes an enemy, or stays neutral for good.
+- **An order given on purpose** works. Livio and the fighters on his side become enemies. Every other fighter who sees it or hears of it is neutral for good, even one who was a friend.
 
 He becomes a friend slowly. If nobody has given him an order on purpose by the end of evening 3, write "friend" beside his name.
 
@@ -153,7 +153,7 @@ If they take the money, they can still change their minds on the sand. She will 
 
 The players now know something about Lucilla that she does not. If they tell her in private, on any day from now on and before she hears it from somebody else, she becomes a friend.
 
-She laughs first. Then she asks for proof. An orange twist with silver in it is enough, because she has seen those twists in other people's hands. She sits down on the steps of the gallery and asks, "Which ones were real?"
+She laughs first. Then she asks for proof. An orange twist with silver in it is enough, because she has seen those twists in other people's hands. If they gave the silver back, Ottone will tell her himself about the seventh. She sits down on the steps of the gallery and asks, "Which ones were real?"
 
 It was the first, the fourth and the ninth. Allegra bought the other eight. Rosalba has watched all eleven, and if the players ask her, she names those three without having to think. She has not told Lucilla, because she could not prove it.
 
@@ -211,7 +211,7 @@ Explain the rest:
 
 - The weapons are wood, and the tips have been dipped in red chalk. A touch is a red mark on the chest, back or belly.
 - After each touch that is called, everyone goes back to their own end and starts again.
-- A fighter who has been touched stays in. A fighter who yields goes out, and the side goes on without them.
+- A fighter who has been touched stays in. A fighter who yields goes out, and the side goes on without them. A side with nobody left has lost.
 - Nobody may strike the judge.
 
 ```read-aloud
@@ -261,7 +261,7 @@ Keep the score close. Whichever side is behind gets the next good opening. If it
 
 If the players took the silver, each of them decides alone what to do, and they do not have to agree. Someone has to be touched three times in a way that looks honest. If they are clumsy about it, the crowd whistles, and Allegra keeps the second half of the money.
 
-If Lucilla has been told the truth, she notices. She stops with her sword a hand's width from a player's chest, says "No," quietly, and steps back without taking the touch. She goes on doing this until they fight. If they never do, she lays a palm on the sand and walks out. The crowd whistles, the longshoremen have to finish the bout without her, and Allegra pays nobody.
+If Lucilla has been told the truth, she notices. She stops with her sword a hand's width from a player's chest, says "No," quietly, and steps back without taking the touch. She goes on doing this until they fight. If they never do, she lays a palm on the sand and walks out. The crowd whistles, the longshoremen have to finish the bout without her, and Allegra pays nobody. If Lucilla was a friend, she is neutral again.
 
 ## The 8th, after dark
 <!-- scene id=the-three-touches-terms type=event place=3750 tag=core must-reach=false -->

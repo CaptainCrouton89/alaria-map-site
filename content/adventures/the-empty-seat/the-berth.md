@@ -318,7 +318,7 @@ For you only: the choice decides which side they fight on in evenings 3, 4 and 6
 
 **If neither side holds both posts at the bell,** each side gets five marks, and both families lose the berth to a dealer in salt cod. Zuane and Ghita walk out of the coliseum together, talking. It is the first thing they have agreed on.
 
-**If the players refuse to fight,** they earn nothing, and nothing is added to their debt. Rosalba sends others in their place, and they lose. The players can watch from the tunnel. Nello is caught and whistled at, and there is something they can do about that, such as fetching him some water. The crowd has no name for the party yet. Nives gives them one after the next bout they fight, and the three offers come after evening 2.
+**If the players refuse to fight,** they earn nothing, and nothing is added to their debt. Rosalba sends others in their place, and they lose, so the other family gets the berth. If the players had not chosen a family, the others fight for Zuane, and Ghita keeps it. The players can watch from the tunnel. Nello is caught and whistled at, and there is something they can do about that, such as fetching him some water. If they do, he becomes a friend. The crowd has no name for the party yet. Nives gives them one after the next bout they fight, and the three offers come after evening 2.
 
 **If they want to pay something at once,** the Valdrossi office takes it and gives a receipt. If they ask, Donato says that entries are made when the quarter's book is closed. Write down the receipt. The payment will never be entered, and the players may begin to suspect it in the next evening. Falier and Sardi enter payments honestly.
 

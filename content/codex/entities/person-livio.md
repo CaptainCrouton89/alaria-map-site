@@ -43,4 +43,4 @@ The wax: a gambler named Vanni Assante has bet heavily against Livio's next bout
 
 How a Craven becomes Unchained: the binding breaks if a Craven refuses an order and goes on refusing while the body tries to carry it out. It hurts, it can take most of an hour, and nobody can order it or do it for them. Most give in, because no one has told them that it ends. One of the eleven stories Livio has heard is true, and he has not picked it out from the others.
 
-In the campaign The Empty Seat he fights for the Valdrossi. He becomes a friend to people who never give him an order. Any fighter who sees a player's character command him turns against the party for good.
+In the campaign The Empty Seat he fights for the Valdrossi. He becomes a friend to people who never give him an order. If a player's character commands him on purpose, he and the fighters on his side become enemies, and no other fighter who sees it will be the party's friend again.
