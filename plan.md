@@ -1,0 +1,20 @@
+# Plan: kendrel-kingdoms (3 cities and 13 towns under the Agreben Sea)
+
+| Town | Region on the painted map | Why it is there | Kind | Particular fact | Problem |
+|---|---|---|---|---|---|
+| Saphinia (capital) | Pelaria | volcanic cone on the Fire leyline, where the lane from Blackport meets the lane south | city, problem | streets are ranked by heat; fighting is lawful only when both sides consent | a Bfaspeen brood mother has offered a lawful single combat for the southern vents. Accepting admits that Bfaspeen can consent, which makes every past raid on their lairs a crime |
+| Delphran (capital) | Glador | seat of the Abyssal Throne, center of the shelf | city, problem | five depth-layers; violence may not be mentioned at court | Cendoriln who kill Bfaspeen in the trenches want their dead read out at court like other families' dead. The court would have to admit that it lives by violence; they will leave the trenches if refused |
+| Azulora (capital) | Flurin | coral towers on a drowned cone, between Watalina and the Glador border | city, problem | the tallest tower has been grown until it broke the surface | grow it into an island port, or cut it back: exposed coral dies and may bring the tower down, and Watalina would lose its trade |
+| Levirus | Pelaria | school for steam-shapers, away from the leyline so that mistakes stay small | problem | fire-shaper and water-shaper work as a pair, one from anger, one from grief | the best pupil's fire comes from anger at the mother who left him. She has come to apologize, he wants to see her, and the school and the Guard do not want him to forgive her |
+| Neptusia | Glador | Cendoriln village in deep water around one warm vent | problem | - | the vent is failing. Move up to Delphran under the court's eye, or accept Pelarian shapers whose price is that the village teaches them the trenches |
+| Caecadis | Pelaria (painted name; was Caccadis) | lane crosses the border; court for quarrels between Glador and Pelaria | lasting | the accused chooses whether the case is argued or fought, so each side hires teachers from the other | none |
+| Coralona | Pelaria | last settlement on the lane south; early warning | lasting | gilded lead plates on long lines: a Bfaspeen cannot help grabbing one, and the pull is felt in town | none: the Guard says the town is feeding them |
+| Telune | Glador | Oracle Pools, lakes of heavy brine on the seabed | lasting | the voice is a keeper lying in the brine, within reach of Kendor thought-speech. The whole court knows; it wants advice nobody can be blamed for | none |
+| Thautias | Glador | memory-coral growers | lasting | the coral keeps growing and has to be trimmed, so families must choose which memories to cut | none |
+| Watalina | Flurin | port for surface ships | lasting | hulls are repaired from below while afloat; captains cannot see the work and think every plank is reported rotten | none |
+| Brilina | Pelaria | coolest place in Pelaria, at the north end of a long reef | short | southerners, whose sea cooks their fish for them, come here to eat raw food for the first time | none |
+| Osirey | Pelaria | richest mineral vents, on the Fire leyline | short | the vents build stone chimneys that grow back, so the town mines by felling them like trees, ore and all; one is left standing as a landmark | none |
+| Naurey | Pelaria | outpost on the Fire leyline facing open sea, off the lane | short | vents roar day and night; people who leave cannot sleep in the quiet | none |
+| Purine | Pelaria | deepest, hottest vents; mostly Cendoriln | short | no lamps: people light the streets with their own skin, and someone who passes dark wants to be left alone | none |
+| Ashenia | Flurin | reef fishers between Watalina and Azulora | short (a creature) | eats glimmerfry at every meal so that the shoals never bloom and strip the reef | none |
+| Voltunis | Flurin | Passage Gardens on the Glador border | short | gardeners of the two kingdoms insult each other by how they prune | none |
