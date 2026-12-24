@@ -30,11 +30,11 @@ Before Chimea, the Blood Mountains belonged to the Aureum. These dwarves broke a
 
 The Aureum kingdom here lasted more than a thousand years. It was wealthy and well defended, and other dwarven peoples told stories about its mirror-cities. Most of the old light-works are dark now, because the sun's path moved away from the vaults that fed them.
 
-### The conquest (about 3190 to 3270 SD)
+### The conquest
 
-The War of Bone between Chimea and Dern ended around 3190 SD with both sides exhausted. It left behind the Boneswamps, where the undead still separate the two countries, and Chimea could no longer expand northward. The Empire turned on the Aureum instead.
+The War of Bone between Chimea and Dern ended about two centuries ago with both sides exhausted. It left behind the Boneswamps, where the undead still separate the two countries, and Chimea could no longer expand northward. The Empire turned on the Aureum instead.
 
-The conquest took eighty years. Chimea controlled the trade routes and used them to squeeze the kingdom's economy. Its diplomats turned the Aureum's allies against them, and from time to time its soldiers attacked. The kingdom fell around 3270 SD, and by then exhaustion had done as much damage as the fighting. Three generations have passed since then, and the Aureum still count the years.
+The conquest took eighty years. Chimea controlled the trade routes and used them to squeeze the kingdom's economy. Its diplomats turned the Aureum's allies against them, and from time to time its soldiers attacked. The kingdom fell about a century ago, and by then exhaustion had done as much damage as the fighting. Three generations have passed since then, and the Aureum still count the years.
 
 ### Life under occupation
 
@@ -76,7 +76,7 @@ The Aureum are planning a coordinated uprising. Weapons are being smuggled into 
 
 <!-- author-notes -->
 Facts changed in the prose pass:
-- Conquest dates were 3,070-3,150 SD. With the present at 3376 SD that put the War of Bone 306 years ago and the fall of the kingdom 226 years ago. boneswamps.md gives the war as roughly 200 years ago, and chimea.md, ve.md, race-dwarf-aureum.md, ruins-candelum.md and faction-last-lamp.md all give the conquest as about a century ago. Both dates were moved 120 years later, which keeps the eighty-year conquest and fits "three generations."
+- The page dated the conquest 3,070-3,150 SD, which put the fall of the kingdom 226 years ago. chimea.md, ve.md, race-dwarf-aureum.md, ruins-candelum.md and faction-last-lamp.md all give about a century ago, and boneswamps.md puts the War of Bone roughly 200 years ago. The page now follows them and gives no exact years. The conquest still takes eighty years.
 - The page said the rebellion had no single leader. faction-last-lamp.md and person-orenna.md give it one, so the cells now belong to the Last Lamp under Orenna.
 - The page put the Deep Warren under the eastern slopes. The map draws Mez at the northeastern end, with the Suki Jungle to the east.
 

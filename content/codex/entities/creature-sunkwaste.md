@@ -43,17 +43,11 @@ Careful hunters work from two other signs. Bonegorge and the dusk-vermin of the 
 
 ### Hooks
 
-#### The week the route would save
+*The week the route would save.* A trade-house has added up what the Al G'hesh detour cost it over a decade and is hiring a hunt so the track can be straightened. The contract pays if the party kills the sunkwaste or proves it is already dead. The house has not thought through the risk: a survey party walking that ground is the bait, and if the sunkwaste is alive, the survey may be what wakes it.
 
-A trade-house has added up what the Al G'hesh detour cost it over a decade and is hiring a hunt so the track can be straightened. The contract pays if the party kills the sunkwaste or proves it is already dead. The house has not thought through the risk: a survey party walking that ground is the bait, and if the sunkwaste is alive, the survey may be what wakes it.
+*The wells that came back.* Part of the dead ground has gone green. Wells that were brackish a year ago run sweet again, and a desperate, drought-stricken town wants to resettle the land. The wells recovered because the sunkwaste moved, and it moved only a few miles. Someone has to convince the town that the good water means the sunkwaste is alive and sleeping nearby, before the weight of the settlers arriving wakes it.
 
-#### The wells that came back
-
-Part of the dead ground has gone green. Wells that were brackish a year ago run sweet again, and a desperate, drought-stricken town wants to resettle the land. The wells recovered because the sunkwaste moved, and it moved only a few miles. Someone has to convince the town that the good water means the sunkwaste is alive and sleeping nearby, before the weight of the settlers arriving wakes it.
-
-#### The margin guild
-
-The caravaneer guild that works the edge of the dead ground has done so for three generations, and it guards its methods like a secret rite. It will guide a party across the Wastes faster and more safely than anyone else, on the absolute condition that the party keeps to the line and never bunches up. A rival wants the guild's route and does not understand why it works. If the rival's caravan crowds the margin, or one of the party breaks the rule, the sunkwaste may wake underneath all of them.
+*The margin guild.* The caravaneer guild that works the edge of the dead ground has done so for three generations, and it guards its methods like a secret rite. It will guide a party across the Wastes faster and more safely than anyone else, on the absolute condition that the party keeps to the line and never bunches up. A rival wants the guild's route and does not understand why it works. If the rival's caravan crowds the margin, or one of the party breaks the rule, the sunkwaste may wake underneath all of them.
 
 <!-- author-notes -->
 GM answers / mysteries: (1) the "dead ground / curse" the tomb-watchers believe in is resolved for the GM in-text and in author-notes as a MECHANICAL effect (the leviathan draws buried water down, wells fail, beasts smell it) — no actual curse, no undeath, consistent with it being a beast. (2) The drifting dead ground is the leviathan slowly relocating; the failed-well map is how guides track it. (3) It CAN be killed (stated) — the difficulty is locating it without waking it; the cure to the route problem is a real, gameable hunt.
