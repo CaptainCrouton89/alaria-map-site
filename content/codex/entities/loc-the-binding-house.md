@@ -33,8 +33,8 @@ One stroke is already gone. The strokes that remain are all that stand between t
 <!-- author-notes -->
 COORDINATE — [211, 184], zoomLevel 5. Validated with `map dist` (read live, no build):
 - Rough target was [211,183], but that cell collides EXACTLY with the Jahazai Desert pin (657 = [211,183]). Nudged one row south to the nearest free cell that still reads as "directly beside/below the Cut."
-- From [211,184]: Cut [210,183] = 6.3 mi NW (beside/just below it); Jahazai Desert pin [211,183] = 4.4 mi N; dry well [209,182] = 12.6 mi NW; Towers of Ederhi (658) = 16 mi NE; Bhutag (659) = 17.8 mi W. Cleanly centered between the two canon anchors (16 vs 17.8 mi), firmly in the southern Jahazai desert (y=184 = Bhutag's latitude band), well south of the Zintacas canyon belt, on the Kazül side. `map shot --id 658 --zoom 5 --radius 8` confirmed the terrain is open dune here, not water/canyon.
-- Scale ~4.44 mi/pin-unit.
+- From [211,184]: Cut [210,183] = 11.3 mi NW (beside/just below it); Jahazai Desert pin [211,183] = 8.0 mi N; dry well [209,182] = 22.6 mi NW; Towers of Ederhi (658) = 25.7 mi NE; Bhutag (659) = 34.5 mi W. Between the two canon anchors (25.7 vs 34.5 mi), firmly in the southern Jahazai desert (y=184 = Bhutag's latitude band), well south of the Zintacas canyon belt, on the Kazül side. `map shot --id 658 --zoom 5 --radius 8` confirmed the terrain is open dune here, not water/canyon.
+- Scale 8 mi/pin-unit.
 
 EDGES:
 - `spatial/within → 652` (Kazül) + `origin/ruinsOf → event-the-glassing` — mirrors the Towers (658) exactly, per the locked id-registry.

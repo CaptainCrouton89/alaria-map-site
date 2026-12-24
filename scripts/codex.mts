@@ -20,15 +20,15 @@ const STATS = path.join(REPO, 'content/codex/stats');
 const TILES = 'https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/tiles';
 const TILE = 256;
 const CACHE = '/tmp/alaria-tiles';
-// Map scale (fixed): coordinates are pin units on the zoom-0 pixel grid. The on-map hex grid measures
-// 1.125 pin units across (zoom 4: 18px/16; zoom 5: 36px/32) and the legend cartouche reads "1 Hex = 5
-// Miles", so 1.125 units = 1 hex = 5 miles => ~4.44 miles per pin unit. (Previously mis-set to 20
-// units/hex => 0.25 mi/unit, ~18x too small, which made cross-continental gaps read as tens of miles.)
+// Map scale (fixed): coordinates are pin units, 32 px of the 20,480 px painting to a unit. The painted
+// scale bar is 2,000 px for 500 miles, and neighboring hexes ("1 Hex = 5 Miles") are 20 px center to
+// center. Both give 4 px to the mile, so 8 miles per pin unit and a world 5,120 miles wide. (Hex columns
+// are offset: hexes at the same height are 36 px apart, two columns, which is not the hex pitch.)
 // Distances live entirely in this grid, so they are zoom-INDEPENDENT — tile zoom only changes render
 // resolution, never the coordinate spacing. Never adjust a measured distance for zoom.
-const PIXELS_PER_HEX = 1.125; // measured hex-grid pitch in pin units (zoom 4: 18px/16, zoom 5: 36px/32)
+const UNITS_PER_HEX = 20 / 32;  // hex pitch in pin units: 20 px of the painting, 32 px to a unit
 const MILES_PER_HEX = 5;       // map legend cartouche: "1 Hex = 5 Miles"
-const MILES_PER_PIXEL = MILES_PER_HEX / PIXELS_PER_HEX; // ~4.44 mi per pin unit
+const MILES_PER_UNIT = MILES_PER_HEX / UNITS_PER_HEX; // 8 mi per pin unit
 const ARCHETYPES = ['stub', 'ai-ok', 'geo-wrong', 'inflated'];
 const ACTIONS = ['keep', 'trim', 'rewrite', 'stub', 'fix-geo'];
 
@@ -73,7 +73,7 @@ const bearingDir = (from: [number, number], to: [number, number]): string => {
   const deg = (Math.atan2(to[0] - from[0], -(to[1] - from[1])) * 180) / Math.PI;
   return COMPASS[Math.round(((deg + 360) % 360) / 45) % 8];
 };
-const milesBetween = (a: [number, number], b: [number, number]): number => +(Math.hypot(a[0] - b[0], a[1] - b[1]) * MILES_PER_PIXEL).toFixed(1);
+const milesBetween = (a: [number, number], b: [number, number]): number => +(Math.hypot(a[0] - b[0], a[1] - b[1]) * MILES_PER_UNIT).toFixed(1);
 
 // ===================================================================== HELP TEXT
 const ROOT_HELP = `
@@ -95,7 +95,7 @@ Branches
 `;
 const MAP_HELP = `
 codex map — read-only spatial queries over pin coordinates. No mutation.
-Scale: ~4.44 miles per pin unit (map legend: 1 hex = 5 miles; the hex grid is 1.125 pin units across). Distances are reported in MILES and are zoom-independent — never
+Scale: 8 miles per pin unit (the painted scale bar and the legend's 1 hex = 5 miles agree). Distances are reported in MILES and are zoom-independent — never
 adjust for tile zoom.
 
 Leaves
@@ -374,7 +374,7 @@ Effects
 function mapNear() {
   if (wantHelp) help(`
 codex map near — nearest pins to an entity, by coordinate distance. Read-only.
-Image space: +x=east, +y=south; north is -y. Distances are in MILES (~4.44 mi per pin unit; 1 hex = 5 miles) and are
+Image space: +x=east, +y=south; north is -y. Distances are in MILES (8 mi per pin unit; 1 hex = 5 miles) and are
 zoom-independent.
 
 Input
@@ -407,7 +407,7 @@ codex map dist — straight-line distance between two places, in MILES. Read-onl
 
 Distance is computed on the canonical zoom-0 pixel grid the coordinates live on, so it is
 zoom-INDEPENDENT — tile zoom changes only render resolution, never the spacing. Never adjust for zoom.
-Map scale is fixed at ~4.44 miles per pin unit (1 hex = 5 miles; the hex grid is 1.125 pin units across). The result is a flat straight-line gap that ignores
+Map scale is fixed at 8 miles per pin unit (1 hex = 5 miles; the hex grid is 0.625 pin units center to center). The result is a flat straight-line gap that ignores
 terrain, water, and roads — treat it as a lower bound on real travel distance, not a road/sail distance.
 
 Input
