@@ -1,0 +1,14 @@
+- arypo (45 words): Gorathi port on the east shore of the Qlyp Augo bay; the Rootborn dry fish on its quay
+- itoptes (45): Fourth Legion fort; bricks stamped with a four, which Eptos takes for net weights
+- ndorno (40): Gorathi settlers' town on a cove; their lime trees run wild and still bear
+- tkono (50): flooded quarry and quay that supplied the stone for Qlyp Augo; marked blocks still stacked there
+- sherivreen-jungle (60): neck of land between Lethos and Kyagos; daylight returns east of Ndatis, where the hunters of Lethos turn back
+- sea-of-sighs (110): ships round the tip of Lethos and keep to the south side, away from the Lethos shore
+- sea-of-seven-snakes (110): seven kinds of sea snake, one of them harmless; Gorath's port, pirates, no regular shipping lane
+- pfustias (60): rock with dry caves where the dragon lives; the stream that rises under it leads there from the south coast
+- atvar (65): from Shaz past Eleza and Vassum, through the Deathmarsh to the Sea of Seven Snakes; crews carry water because it is unsafe below the marsh
+- chassya (50): from Skyreach through Moonwood to the Sea of Seven Snakes; the Dead Moon Tribe's way up to the passes
+- kudiceres (45): two streams meet above Juniper Swamp; last dry ground before it, a Dead Moon camp
+- kiriiwood, painted Kiiriwood (40): wild pigs, descended from those of Tuthik Prison
+- lara-s-palace (50): unfinished house of a Syvlius mine owner; its cistern is used by ships' crews
+- tuthik-prison (50): Vassum's old prison for pirates, closed about a century ago when it could not pay for the supply ships
