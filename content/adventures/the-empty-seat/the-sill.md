@@ -163,11 +163,11 @@ If a player asks what is beyond the door, do not say. Those who went through sen
 The stair ends at a shelf of the same pale stone, no wider than a bed. On the far side of it there is a door frame with no door. You find that you are looking at Red instead of at the frame. She is about as tall as you are.
 ```
 
-- **Treasure.** She opens the chests and pours the silver out over the edge of the last step. It never lands. Three of the four chests are enough. If half was held back, she looks down at what is left to her, and puts her other sword, her armor and her name in the arenas on the step. She has to say aloud that she gives up the name. That is enough too. If she has no silver at all, the players can pay for her, on the same terms: each of them gives up something it would ruin them to lose. Agree with each player on what it is.
+- **Treasure.** She opens the chests and pours the silver out over the edge of the last step. It never lands. Three of the four chests are enough. If half was held back, she looks down at what is left to her, and puts her other sword, her armor and her name in the arenas on the step. She has to say aloud that she gives up the name. That is enough too. If she has no silver at all, the players can give her what she needs: each of them gives up something it would ruin them to lose. Agree with each player on what it is. It is hers from then on, and she pays it with her own hand.
 - **Blood.** She cuts her palm, as the patróns do. What comes out is dark. There is no light in it any more. It takes a great deal, and she has to sit down. A player may cut a palm beside her and share it. It is allowed. The player is weak for a month.
 - **The name.** She says it. The players see her mouth move and hear nothing, except the one who already knows it.
 
-Then she can step onto the sill.
+Then she can step onto the sill. Her payment and her name admit her alone. A player who wants to step onto it has to make a ruinous sacrifice of their own and know their own true name.
 
 ### Putting it down
 
@@ -183,8 +183,8 @@ The sound comes back all at once: wind, the sea a long way down, someone breathi
 
 - **The last voice went on the way.** She stops walking in the middle of a sentence. The light goes out, and she starts toward the Spire faster than anyone can follow. She needs no silver, no blood and no name. When the players get to the top, the sword is on the sill, empty and silent, and she is gone. If they were with her on the last day, she says something to each of them before she goes.
 - **She says the wrong name.** Nothing opens. She can try again, but every attempt costs a voice.
-- **A player takes the sword from her** and tries to put it down for her. The door does not let go of her, because it was not her hand. The player is standing on the sill and may step back at once. If they do not, they are lost.
-- **A player steps through the door.** That character has left the world. Say so before the player decides, and let them take it back.
+- **A player takes the sword from her** and tries to put it down for her. It does not work. Red's payment does not admit the player to the sill, and the door does not let go of her unless she puts the sword down with her own hand. The player can give the sword back to her. Until they do, it works on them as it does on anyone who keeps it (see below).
+- **A player wants to go through the door.** They can do it only if they have made their own sacrifice and know their own true name. If they step through, that character has left the world. Say so before the player decides, and let them take it back.
 - **A player keeps the sword.** Any player on the last step can pick it up afterward by reaching over. The voices are in it, and it starts at once: they are stronger, larger, and cannot put it down. This is one of [the endings](/adventures/the-empty-seat/endings). Red begs them not to.
 
 ## What follows
