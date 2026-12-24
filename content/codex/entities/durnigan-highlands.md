@@ -15,6 +15,9 @@ review:
   action: keep
   notes: "Rewrote from 38-char TODO stub: highland plateau ecology, dry-season cattle grazing, cooperative herding culture grounded in parent Taulo Magi context"
 ---
-The Durnigan Highlands form the elevated center of Taulo Magi, a broad upland of grassland and rocky outcrops rising above the surrounding tropical lowlands. At altitude, the humidity of the lowland forests gives way to cooler, drier air, and the seasonal rains arrive in shorter, heavier bursts than along the River Gorn below.
+The Durnigan Highlands are a broad upland of grassland and rocky outcrops in the interior of Taulo Magi, south of Bayu. They rise above tropical lowlands. The air on the plateau is cooler and drier than in the humid forests below, and the seasonal rains fall in shorter, heavier bursts than they do along the River Gorn to the east.
 
-The highlands are largely uncultivated — thin highland soil does not favor the crops grown in the lowland margins — but they support extensive cattle grazing. Herders from Taulo Magi drive stock up onto the Durnigan plateau during the dry season when lowland grass is scarce. The open plateau makes it easy to lose animals to predators, and the communities who work it have developed cooperative herding arrangements across family lines over generations.
+The soil is too thin for most of the crops grown at the lowland margins, so little of the plateau is farmed. It is cattle country instead. When the lowland grass runs short in the dry season, herders from Taulo Magi drive their stock up to graze. Predators take animals easily on such open ground, and over generations families have learned to herd together and share the work of guarding the cattle.
+
+<!-- author-notes -->
+Position checked on the painted map: the highlands lie about 40 miles south of Bayu, and the River Gorn runs to their east. The page used to call them the "elevated center" of Taulo Magi. No southern border is drawn, so the text now says "interior", as the Taulo Magi page does.
