@@ -30,7 +30,7 @@ The Stones exhibit properties that should be impossible for rock:
 
 The fluid that weeps from the Stones is the blood of the Dying One, and it has properties that make it priceless to those who understand it.
 
-When processed and consumed, the Ichor grants resistance to pain, heightened aggression, and a reddish tinge to the eyes. Extended use bleaches the skin pale white. The Tytheri blood orcs have built their entire culture around harvesting and consuming it.
+When processed and consumed, the Ichor grants resistance to pain, heightened aggression, and a reddish tinge to the eyes. Extended use bleaches the skin pale white, although the Tytheri blood orcs are pale from birth. They have built their entire culture around harvesting and consuming it.
 
 But the Ichor is addictive. Long-term users find their emotions deadening: everything becomes muted except the sensation of violence. They need to inflict pain to feel anything at all. Withdrawal is worse: the Dying One's suffering hits directly, phantom agony with no physical source, lasting until the user consumes more Ichor or dies.
 
@@ -91,3 +91,5 @@ There is no safe approach. There is only "less immediately fatal."
 
 <!-- author-notes -->
 - Petrification takes days at the outer formations and moments on the largest, where Melekas landed (central-aboyinzu). The page used to give days everywhere.
+
+- Changed: the ichor still bleaches other drinkers, but Tytheri are born pale (race-orc-tytheri).

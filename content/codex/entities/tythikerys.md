@@ -40,9 +40,9 @@ Tytheri camps cluster near the river, moving seasonally to follow water and prey
 
 The Tytheri are a raiding culture sustained by addiction, not a nation in any conventional sense.
 
-Generations ago, the orcs discovered the Agony Ichor, the weeping fluid of the Dying One that lies at the heart of the Agony Stones. They learned to harvest it, process it, and consume it in rituals that grant strength, pain resistance, and the bleached-white skin that marks their kind.
+Generations ago, the orcs discovered the Agony Ichor, the weeping fluid of the Dying One that lies at the heart of the Agony Stones. They learned to harvest it, process it, and consume it in rituals that grant strength and pain resistance. It soaked so deeply into the first clan that their descendants are born with the bleached-white skin that marks their kind.
 
-But the Ichor exacts a price. Long-term consumption deadens emotion until violence is the only sensation that registers. The orcs raid Kadroka for resources, but also because they need to inflict suffering to feel alive. Withdrawal brings the Dying One's agony crashing down on the user: phantom pain with no physical source, lasting until more Ichor is consumed or death provides release.
+But the Ichor exacts a price. Long-term consumption deadens emotion until violence is the only sensation that registers. The orcs raid Kadroka for resources, but also because they need to inflict suffering to feel alive. Their elders teach against it and shun those who do it, since Tytheraxi accepts only pain that is taken on willingly, but most warriors raid all the same. Withdrawal brings the Dying One's agony crashing down on the user: phantom pain with no physical source, lasting until more Ichor is consumed or death provides release.
 
 #### Social Structure
 
@@ -103,3 +103,8 @@ Outsiders who enter Tytheri territory face three threats:
 3. **The Stones**: Anyone approaching the Agony Stones faces the same dangers as the orcs (sympathy pain, petrification risk, dream invasion) without the traditional knowledge that makes survival possible.
 
 The safest approach (using that term loosely) is from the sea via Bluesong Bay. The Tytheri have no navy and rarely patrol the coast. But landing safely is only the beginning of the problem.
+
+<!-- author-notes -->
+Changed: Tytheri are born pale (race-orc-tytheri). The page had each drinker bleached by the ichor.
+
+Changed: the elders teach against striking others, and the raiders break that teaching (daemon-tytheraxi).

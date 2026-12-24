@@ -26,7 +26,7 @@ The danger comes from missing the exit channels. Ships that drift past the south
 
 The curse that haunts Donclik Sound does not extend into Deadloop. The mixing of freshwater from the mainland rivers dilutes whatever essence the kraken-matriarch left behind—or perhaps the curse simply cannot survive outside the sound's boundaries. Either way, Deadloop is safe. Ships can anchor here, crews can fish these waters, and travelers can take their time.
 
-Ships can anchor, fish and take on supplies at Mikisapi before they cross Donclik Sound. The shores of the sound offer little shelter, and crews have to cross quickly to avoid the curse. Tenches controls the harbors on the island and the trade that passes through them between Central Aboyinzu and the South Sea.
+Ships can anchor, fish and take on supplies at Mikisapi before they cross Donclik Sound. The shores of the sound offer little shelter, and crews have to cross quickly to avoid the curse. Tenches controls the harbors on the island and the trade that passes through them between Central Aboyinzu and the South Sea. Pilots are hired there, and the city collects its transit tariff with the pilot's fee. A local master who knows the channels can pass without putting in and pays nothing.
 
 #### What It Looks Like
 
@@ -50,3 +50,5 @@ Changed: sizes and sailing times are measured on the painted map. The page gave 
 Changed: Chechol is west and south of the sea. What shows above the canopy at Tenches is the Heartwood trees, because the city has no towers.
 
 Changed: the current is counterclockwise, which is the route the page describes (in from the north, down the western shore, back up the eastern one). The page said clockwise.
+
+Changed: ships pay the tariff at the island's harbors with the pilot's fee, as in Tenches.

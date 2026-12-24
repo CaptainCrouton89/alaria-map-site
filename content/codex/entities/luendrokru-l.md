@@ -45,7 +45,7 @@ Two rivers drain Luendrokrül, and a third rises in the mountains beside it:
 
 #### Why the Passage Exists
 
-The Safeway Passage through the Cowardly Mountains exists because going through Luendrokrül is worse than going around. Caravans that need to move between the western territories and the eastern grasslands take the mountain route despite its difficulty, despite the tariffs at Horan's Hut, despite everything. The forest route is shorter. No one takes it.
+The Safeway Passage through the Cowardly Mountains exists because going through Luendrokrül is worse than going around. Caravans that need to move between the western territories and the eastern grasslands take the mountain route despite its difficulty, despite the tariffs at Horan's Hut, despite everything. The road from Horan's Hut skirts the forest's southern edge through the foothills before it turns east, and a route across the western forest would make the whole journey to the grassland markets shorter. No one takes it.
 
 Expeditions have tried. Military surveyors, merchant scouts, scholars convinced the dangers are exaggerated. Most turn back within a few days, spooked by things they can't articulate. The ones who push through either emerge on the other side weeks later than the journey should have taken, or they don't emerge at all.
 
@@ -59,3 +59,5 @@ The forest's heart, if it has one. A broad, still lake in the middle of the fore
 Changed: the forest's size and its rivers follow the painted map. The page gave four hundred miles, put the Minas along the forest's western edge, sent the Moshavril north to M'Svyla, and called the Eagerli the Egetli.
 
 Changed: the pin is on the painted name. It was on M'Svyla's pin, about 80 miles to the north.
+
+Changed: what is shorter is the whole journey to the grassland markets, as in Safeway Passage.

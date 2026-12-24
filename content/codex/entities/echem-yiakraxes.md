@@ -16,15 +16,15 @@ A vast killing ground in northern Central Aboyinzu, Echem Yiakraxes is Terrogone
 
 #### The Claimed Land
 
-The Terrogones have hunted here for centuries, and the land shows it. Prey animals have been culled to near-extinction; what remains are creatures too fast, too poisonous, or too clever to catch. The grass grows sparse and brittle. Watering holes are killing grounds, ringed with the gnawed remains of the desperate and the foolish.
+The Terrogones have hunted here for centuries, and the land shows it. Resident prey animals have been culled to near-extinction; what remains are creatures too fast, too poisonous, or too clever to catch. The Terrogones live on the grazing herds that come in with the rains and follow the same trails to water every year. The grass grows sparse and brittle. Watering holes are killing grounds, ringed with the gnawed remains of the desperate and the foolish.
 
-Terrogone family groups claim territories of dozens of square miles, marked at the borders by bone totems, vertical stakes of fused skulls and femurs, treated with some substance that preserves them against rot. The message is clear. Travelers who ignore it rarely get a second warning.
+Terrogone family groups claim territories of dozens of square miles, marked at the borders by bone totems, vertical stakes of fused skulls and femurs, treated with some substance that preserves them against rot. The message is clear. Travelers who ignore it rarely get a second warning. Neighboring families fight each other over the herd trails.
 
-The scattered mountain formations in the northern reaches serve as Terrogone strongholds. Caves and overhangs provide shelter, elevation for spotting prey, and defensible positions during the rare inter-family conflicts. These aren't settlements in any civilized sense, more like predator dens scaled up for creatures that stand six feet tall on all fours.
+The scattered mountain formations in the northern reaches serve as Terrogone strongholds. Caves and overhangs provide shelter, elevation for spotting prey, and defensible positions during inter-family conflicts. These aren't settlements in any civilized sense, more like predator dens scaled up for creatures that stand six feet tall on all fours.
 
 #### What the Terrogones Protect
 
-The Chulpe race file mentions that Terrogones serve as "protector of the region's most dangerous secrets." This isn't metaphor. Something lies at the heart of Echem Yiakraxes that the Terrogones guard with unusual deliberation. They don't simply hunt intruders; they keep them away from specific locations.
+Something lies at the heart of Echem Yiakraxes that the Terrogones guard with unusual deliberation. They don't simply hunt intruders; they keep them away from specific locations.
 
 Nyavminthk Castle is the obvious candidate. The Terrogones don't occupy the ruin, but they patrol its approaches. Scholars who've studied Terrogone behavior from safe distances note that family groups that normally war over territory cooperate when it comes to the castle's perimeter. Whatever's inside, they want it to stay there.
 
@@ -59,3 +59,7 @@ Echem Yiakraxes offers:
 
 <!-- author-notes -->
 Changed: the region is in the north of Central Aboyinzu, as painted. The page said northwest.
+
+Changed: the Terrogones live on grazing herds that arrive with the rains, and fights between families over the trails are common. The page left them almost nothing to eat and called the fights rare.
+
+Changed: removed a quotation that is not on the page it was credited to.

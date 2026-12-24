@@ -36,7 +36,7 @@ The fortress takes its name from its founder, a Terrenian officer named Horan wh
 
 #### Why Not the Forest?
 
-Every few years, someone proposes cutting a route through Luendrokrül instead. The forest crossing would be shorter, lower, and avoid the passage tariffs entirely. The proposals always fail.
+Every few years, someone proposes cutting a route through Luendrokrül instead. The road from Horan's Hut skirts the forest's southern edge through the foothills before it turns east. A route across the western forest would make the whole journey to the grassland markets shorter, keep to lower ground, and avoid the passage tariffs entirely. The proposals always fail.
 
 Survey expeditions don't return, or return without useful information. Workers sent to clear paths abandon the project within weeks. One attempt to establish a waystation in the forest's western edge ended when the entire work crew walked off the job simultaneously, unable to explain why but unanimous in their refusal to continue.
 
@@ -50,3 +50,5 @@ The arrangement is stable but not permanent. Rising powers eye the passage as a 
 
 <!-- author-notes -->
 Changed: the Minas River is on the western side, and the passage is about forty miles long, as painted. The page put the river at the eastern foothills and gave twelve miles.
+
+Changed: the forest route is shorter over the whole journey to the grassland markets. The page compared it with the forty-mile pass alone. No road is painted east of Horan's Hut.

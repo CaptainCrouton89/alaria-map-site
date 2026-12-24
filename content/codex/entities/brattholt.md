@@ -3,7 +3,7 @@ id: "brattholt"
 name: "Brattholt"
 entityType: town
 blurb: "A forest-edge holding up the Rabbit's headwaters whose ruling family buries its dead in the Fragenstor on purpose, against the faith of the ebb."
-coordinates: [323, 560]
+coordinates: [320.2, 554.85]
 zoomLevel: 5
 tags: ["town", "tangiern", "crimson-coast", "human"]
 relations:
@@ -19,23 +19,17 @@ Their reasoning is not the funeral fleet's. The Vøllund hold that the Forest of
 
 <!-- author-notes -->
 NEW pinned holding per the Fork C lore-complication mandate (locked-decisions §Fork C). entityType: town
-(small forest-edge holding), zoomLevel 5, coordinates [323,560] inland of Aspenthar [320,558] up the
-Rabbit's headwaters, plausibly cut off from the coast in winter. Owned by this writer.
+(small forest-edge holding), zoomLevel 5, coordinates [320.2,554.85] in the trees on the
+painted river above Nøsen, on the upper Rabbit, plausibly cut off from the coast in winter. Owned by this writer.
 
 INVERSION: Tangiern's load-bearing rule is sea-burial (never the ground, never still water). Brattholt
 is the grounded, named exception that buries in the forest BY CONVICTION, not by winter accident. The
 unease is left unresolved in public prose (quieter, or worse?).
 
-GM-knowable answer (mysteries rule; recorded fully in tangiern.md author-notes, summarized here): the
-Vøllund really do get fragmentary responses, but the cause is the Fragenstor's ambient cognition-bleed
-(locked-decisions Fork B: the Forest of a Thousand Thoughts effect is the loose Hildaneir entity's
-cognition-bleed) wearing the dead's remembered shapes, not the dead truly speaking. Brattholt's inland
-bodies DO accumulate local shadow-residue slowly, but it has not bloomed into a haunting because the
-deaths there are overwhelmingly peaceful and peaceful dead leak far less shadow than the violently
-killed. Horror seed: one violent death at Brattholt could begin what Murder Creek already is. Fork B is
-in progress under the deep-lore writer; only the cognition-bleed concept is referenced, no Hildaneir
-lore authored here.
+The voices: the Vøllund hear fragments of answers in the voices of their dead. The being at Hildaneir makes them hear their own memories in the Fragenstor. The buried dead have no part in the answers. A murder at Brattholt would leave an echo where it happened, just as it would anywhere else. This is the same account as in tangiern.
 
 NAMES: Brattholt and Vøllund coined, Norse-coded to match the map-baked Tangier register; grep -rliE
 collision check clean for both stems before commit. Two-way link: tangiern.md prose names Brattholt and
 the Vøllund; this file carries within → 2443. No edge into out-of-cluster entities.
+
+Changed: the pin was on dry ground at [323,560], about 29 miles east of Tirenthar. It is now on the wooded river about 8 miles above Nøsen.

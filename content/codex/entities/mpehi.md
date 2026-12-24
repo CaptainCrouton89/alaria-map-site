@@ -50,11 +50,11 @@ The city is also known for its goldsmiths, its jewelers, and other artisans who 
 
 ### The dragon's price
 
-For centuries the Gattorini have paid for Bathemiel's gift by tending the caverns and keeping its chains sound. Now the dragon is asking for a life as well, and someone will soon have to answer it. Donna Serephina dreams that her own hands, now gold, reach up out of the earth and pull her down into the caverns. The dreams are coming more often. The dragon's messages used to be cryptic, and now they are demands: *bring me the blood of a willing sacrifice. Bring me a soul that chooses the chain.*
+For centuries the Gattorini have paid for Bathemiel's gift by keeping the caverns sealed and watching both entrances for cracks. The dragon shows the ruling patrón the state of its chains in dreams. Now the dragon is asking for a life as well, and someone will soon have to answer it. Donna Serephina dreams that her own hands, now gold, reach up out of the earth and pull her down into the caverns. The dreams are coming more often. The dragon's messages used to be cryptic, and now they are demands: *bring me the blood of a willing sacrifice. Bring me a soul that chooses the chain.*
 
 The oldest of the family papers explain what this means, and the Donna has read them. Bathemiel chained itself, as penance for something it did, and it does not want to be freed. It wants to finish paying its debt and die. According to the papers, it can do that only if a living soul freely chooses to take its place in the chains.
 
-The family has tried this once. Don Vittore Gattorini, a patrón of the early centuries, understood what the dragon was asking for and went down alone, without gauntlets, to offer himself. The chains closed on him and he never came back up, but the dragon did not die. A willing substitute also has to be able to bear the dragon's whole penance, and no mortal soul can, so a second mortal volunteer would fail the same way. The record of Vittore's offer and disappearance is kept with the family papers outside the sealed vault, and Serephina is the first patrón in generations to have read it through. It is the reason she wears gauntlets and the reason she has not gone down herself.
+The family has tried this once. Don Vittore Gattorini, a patrón of the early centuries, understood what the dragon was asking for and went down alone, without gauntlets, to offer himself. The chains closed on him and he never came back up, but the dragon did not die. The family has not opened the way down since. A willing substitute also has to be able to bear the dragon's whole penance, and no mortal soul can, so a second mortal volunteer would fail the same way. The record of Vittore's offer and disappearance is kept with the family papers outside the sealed vault, and Serephina is the first patrón in generations to have read it through. It is the reason she wears gauntlets and the reason she has not gone down herself.
 
 She is looking for a way to break the bargain instead, and has been quietly searching ancient texts and consulting planar scholars. So far she has found nothing. If she succeeds, the Gattorini will be free of Bathemiel, but the dragon will stay chained forever, with its debt unpaid and its patience gone. She knows this and keeps looking.
 
@@ -64,10 +64,12 @@ She has told no one in her family about the dreams or the demand, and she is hid
 - The gift works on objects only. The blurb used to say the family's touch "turns flesh to metal", which contradicted creature-bathemiel ("non-living matter"). The patróns' sense of gold spreading through their own bodies is the madness that comes with the gift.
 - The bargain's terms used to be "forgotten" here. creature-bathemiel and the Chained Caverns page (3763) both say they are sealed in a vault no later patrón has opened. The family papers are separate from the vault and can be read.
 - Don Vittore is still chained below; creature-bathemiel holds the full account, and the reason given here for his failure comes from it. Keep the two pages consistent.
-- That Bathemiel chained itself as penance, and that the Gattorini pay for the gift by tending the caverns and chains, come from creature-bathemiel. The emergency council outside the Blood Pact comes from free-isles.
+- That Bathemiel chained itself as penance, and that the Gattorini pay for the gift by guarding the caverns, come from creature-bathemiel. The emergency council outside the Blood Pact comes from free-isles.
 - The gift works on anything that is not alive when touched, so a wooden wheel and a painted canvas both turn to gold (creature-bathemiel).
 - Changed: the Gattorini have ruled longest, and the Torvachi are the older bloodline. The page called the Gattorini the oldest family.
 
 - The original treats the contents of the family crypt as a report. The possible value of a champion's choice is an inference, not a guarantee from the Donna.
 
 - Added: the painted Bathemiel mark, 33 miles north of the city, is a second entrance to the caverns.
+
+- Changed: the family keeps the seals and has not gone down since Don Vittore. The page said it tended the caverns and kept the chains sound.

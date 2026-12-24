@@ -14,7 +14,7 @@ The Fury Hills are a range of rugged highlands in southeastern Kadroka, forming 
 
 #### Geography
 
-The hills rise from the savanna in the north and extend southward toward the Deadjack Forest and the approaches to the Agony Stones. The terrain is rocky and broken, with deep ravines, isolated mesas, and sparse vegetation that offers little cover or sustenance.
+The hills rise from the savanna in the north and extend southward along the western edge of the Deadjack Forest. The Agony Stones lie about seventy miles to the west, across open scrub. The terrain is rocky and broken, with deep ravines, isolated mesas, and sparse vegetation that offers little cover or sustenance.
 
 The highest points reach perhaps 2,000 feet above the surrounding plain, well short of mountains but high enough to channel weather and create defensible positions.
 
@@ -36,7 +36,7 @@ Skirmishes in the Fury Hills are common. Neither side commits major forces, beca
 
 #### The Deadjack Approach
 
-The southern Fury Hills transition into the Deadjack Forest, which in turn borders the approaches to the Agony Stones. This makes the hills one of the few overland routes for anyone attempting to reach the Stones from Kadrokan territory, a dangerous path through contested ground, storm-wracked heights, and haunted forest.
+The eastern slopes of the Fury Hills run down into the Deadjack Forest, and the western slopes face the scrub that leads to the Agony Stones. This makes the hills one of the few overland routes for anyone attempting to reach the Stones from Kadrokan territory, a dangerous path through contested ground, storm-wracked heights, and haunted forest.
 
 Few attempt it. Fewer succeed.
 
@@ -45,3 +45,6 @@ Few attempt it. Fewer succeed.
 The hills support hardy fauna adapted to the harsh conditions: mountain goats, predatory cats, and various reptiles. The sudden storms have selected for creatures that can find shelter quickly or withstand exposure.
 
 More unusual sightings are occasionally reported from the deeper ravines—things that might be magical beasts, things that might be something else entirely. The hills are not well-explored, and their secrets remain largely unknown.
+
+<!-- author-notes -->
+Changed: the forest is east of the hills and the Agony Stones are about seventy miles west, as painted. The page put both to the south.
