@@ -2,7 +2,7 @@
 id: "3756"
 name: "Morglewood"
 entityType: wilderness
-blurb: "The northern forest of Xabraedia, standing as a buffer between the city of Hik and the island's northern coast."
+blurb: "The northern forest of Xabraedia, between the city of Hik and the north coast, where Velathi crews burn back the spreading Veluminante."
 coordinates: [223, 416]
 zoomLevel: 5
 tags: ["forest", "geography", "free-isles", "xabraedia"]
@@ -16,38 +16,40 @@ review:
   action: keep
   notes: "Morglewood, normal forest N buffer vs Starfall. Coherent on-theme. DUPLICATE pin: 3747 'Morglwood' shares coords [223,416] and content."
 ---
-The northern forest of Xabraedia, standing as a buffer between the city of Hik and the island's northern coast. Unlike the purple-tinged Veluminante to the south, Morglewood is a relatively normal forest—dense, dark, and unmutated. Its existence is a mystery and possibly a miracle.
+Morglewood is the northern forest of Xabraedia, between the city of Hik and the island's northern coast. It is dense, dark, and ordinary, which is surprising on this island. The Veluminante, the purple forest that Starfall has changed, begins at Morglewood's southern edge and is trying to grow into it. The Velathi of Hik send crews to that edge every season to burn back the trees that have turned.
 
-#### Nature
+### The forest
 
-Morglewood is a temperate forest of ordinary composition: oak-analogues, evergreens, ferns, and underbrush that would seem unremarkable anywhere else in Alaria. The trees grow tall and close, creating a permanent twilight beneath the canopy. Wildlife behaves normally. Plants follow expected patterns. The soil is ordinary soil.
+The trees are much like oaks and evergreens elsewhere in Alaria, with ferns and underbrush beneath them. They grow tall and close together, so it is always twilight under the canopy. The soil is ordinary, and the plants and animals behave as they would in any temperate forest.
 
-This normalcy is deeply strange given Morglewood's proximity to Starfall and the Veluminante. The purple forest ends at a sharp boundary running east-west across Xabraedia's interior, and Morglewood begins immediately north of that line. There's no gradual transition, no partially affected zone—just the Veluminante's spiraling, glowing trees, then a clear demarcation, then ordinary forest.
+The boundary with the Veluminante runs east to west across Xabraedia's interior. On the south side the trees grow in spirals and glow. On the north side they are normal, and there is no mixed ground between the two.
 
-The Velathi maintain that Morglwood is proof not everything about Xabraedia is changed. Outsiders suspect the forest's normality is deliberate—that something was done, long ago, to keep Starfall's influence from spreading north.
+The Velathi point to Morglewood as proof that Starfall has not changed everything on Xabraedia. Outsiders suspect that something was done deliberately, long ago, to stop Starfall's influence from spreading north.
 
-#### The Barrier Theory
+### Who planted it
 
-According to local legend, Morglewood was planted deliberately by the first Velathi settlers—or by someone even older—to contain Starfall's spread. The roots were woven with protective bindings, the soil treated with neutralizing agents, the trees selected specifically for their resistance to extraplanar contamination. The forest itself is a living wall against the purple tide.
+A local legend says Morglewood was planted to contain Starfall, either by the first Velathi settlers or by someone older. In the legend, the planters wove protective bindings into the roots and treated the soil with neutralizing agents. They chose trees that could resist contamination from another plane.
 
-Evidence for this theory includes:
-- The unnaturally sharp boundary between Morglewood and the Veluminante
-- Unusual patterns in the oldest trees' growth rings, suggesting synchronized planting
-- Buried structures at the forest's southern edge that might be foundation stones for old wards
-- The forest's stubborn resistance to the Veluminante's expansion despite centuries of proximity
+There is some evidence for this. The growth rings of the oldest trees show unusual patterns, which suggest they were all planted at the same time. Structures buried at the southern edge might be the foundation stones of old wards. The boundary itself is unnaturally sharp, and Morglewood has resisted the Veluminante through centuries of standing beside it.
 
-The Velathi neither confirm nor deny the barrier theory. They simply ensure Morglewood is maintained—harvesting selectively, replanting where trees fall, and quietly removing anything that shows signs of purple influence.
+Asked about the legend, the Velathi will neither confirm nor deny it. They do look after the forest. They harvest selectively, replant where trees fall, and quietly remove anything that shows signs of purple influence.
 
-What the theory leaves out is the urgency. Morglewood is not a monument to an old victory. It is a dam, and it is being pushed against, constantly, by the thing the Velathi call Issoroth—the something reassembling itself out of the Veluminante to the south. The sharp boundary is sharp because it is the front line, held by labor that never stops. The crews who replant and cull are not tending a forest. They are bailing. Every season they walk the southern edge and burn back what has turned, and every season there is a little more of it to burn, and the line they hold is not quite the line they held before.
+### Holding the southern edge
 
-#### Resources
+Whoever planted Morglewood, it now depends on constant work. The Veluminante is the growing body of Issoroth, the Velathi name for what is left of the sky-worm that titans destroyed above Starfall. Issoroth is slowly rebuilding itself, and its forest spreads as it does. The boundary with Morglewood is sharp because crews cut and burn everything that turns purple along it.
 
-Hik depends on Morglewood for ordinary timber, game, and foraged goods—the practical materials that the Veluminante cannot provide. The forest supports hunting lodges, lumber camps, and harvesting operations run by Velathi family members or trusted associates. Outsiders can obtain permits to enter Morglewood, unlike the Veluminante, though they're expected to report any unusual observations.
+They are losing ground. Each season the crews find a little more to burn than the season before, and the line they hold afterward is a little farther north.
 
-The contrast between the two forests makes Morglewood valuable in ways beyond resources. Visitors to Hik sometimes arrange forest walks specifically to remind themselves that normal exists. Scholars studying Starfall's influence use Morglewood as a control sample. And the Velathi themselves retreat to the northern forest when the purple light becomes too intense, using it as a place to remember what unaffected reality feels like.
+### Timber, game, and permits
 
-#### The Northern Coast
+Hik depends on Morglewood for timber, game, and foraged goods, because the Veluminante cannot supply ordinary materials. Members of the Velathi family and their trusted associates run the hunting lodges, lumber camps, and harvesting operations. Outsiders can get a permit to enter Morglewood, which they cannot do for the Veluminante. Permit holders are expected to report anything unusual they see.
 
-Beyond Morglewood, Xabraedia's northern coast faces the Bay of Merchants—ordinary water, ordinary shores, theoretically accessible to anyone. In practice, the Velathi control access through Hik's harbor and discourage independent landings. They claim it's for visitors' protection; the forest can be confusing, and the route to Hik requires guidance. The real reason is less clear.
+Scholars who study Starfall's influence compare their samples from the Veluminante with samples from Morglewood. Visitors to Hik sometimes arrange a walk here when they want to be among normal trees again. The Velathi come for the same reason when the purple light becomes too intense for them.
 
-The northern coast shows no signs of Starfall's influence. This is not because the barrier won. It is because Issoroth is not pushing north; the dam at Morglewood holds precisely because the thing it dams chose, long ago, to grow west and south toward the open water instead, where nothing stands in the way. The Velathi watch the coast anyway. They are not watching for an arrival from the sea. They are watching the treeline behind them, to see how much closer it is than last year, and they don't explain that to anyone who asks.
+### The northern coast
+
+North of the forest, Xabraedia faces the Bay of Merchants. The shore and the water show no signs of Starfall's influence, and in theory anyone could land there. In practice the Velathi discourage it and send ships to Hik's harbor, where they control who comes ashore. They say this is for visitors' protection, since the forest is confusing and the route to Hik requires a guide.
+
+The coast is clean mainly because Issoroth is putting its growth elsewhere. Long ago it turned west and south toward the open water, where nothing stands in its way, and the crews at Morglewood have only had to deal with the slower creep north. They could not hold the line against its full growth.
+
+The Velathi keep watch on the northern coast all the same. The watchers face inland, toward the treeline, and check how much closer it has come since last year. If an outsider asks what they are looking at, they do not explain.
