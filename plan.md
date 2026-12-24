@@ -1,0 +1,7 @@
+- elorshin-grera: ~110 words. Extent of the forest; towns keep to the two rivers and their branches; before felling, loggers must ask which trees are named for the dead (law from khobelle).
+- kigre-kevi: ~80 words. Two branches meet at Wlelenora; logs come down to the mills of Galaena Ancalen and leave as planks; ferry at Galfneas.
+- kilgre-apnuk: ~140 words. Lenora's main barge river, grain down in autumn, oxen tow barges back along the road; channel moves below Thilvathaes and is sounded each spring.
+- kilgre-thovrys: ~100 words. Farm towns as far as Inethlenor, then forest without a town; boats tie up on the north bank because the south is Amholia Greras.
+- starluck-hills: ~60 words. One trail crosses; Lenora's envoys to Laeroth Esori use it; glowing fungi in autumn.
+- ver-pyup: ~60 words. Clear at its spring, gray through the upper towns, clear again by Anyena Ancalen.
+- ver-rhon: ~65 words. Trail to Rakite follows the upper river; below Selfedell there is no trail, so buffalo hides go on by boat to Wlelenora.
