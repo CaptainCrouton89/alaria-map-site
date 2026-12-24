@@ -2,13 +2,17 @@
 id: "1871"
 name: "Kroikylo's Tomb"
 entityType: ruins
-blurb: "Located at the exact intersection of the force and void leylines on Terwin Lake, Kroikylo's Tomb is one of the most dangerous dungeons in Alaria."
+blurb: "The trapped burial place of Kroikylo, a mage of force and void, built where the force and void leylines cross east of Terwin Lake."
 coordinates: [401.27, 530.22]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L4059"]
 relations:
   - { rel: spatial, kind: within, target: "1913" }
 ---
-Located at the exact intersection of the force and void leylines on Terwin Lake, Kroikylo's Tomb is one of the most dangerous dungeons in Alaria. The burial place of Kroikylo, an ancient mage who mastered both force and void magic, the tomb is filled with lethal traps that combine both disciplines—crushing force fields that appear from nowhere, spatial rifts that tear flesh from bone, and void zones that simply erase matter.
+Kroikylo's Tomb stands in the forest about 30 miles east of Terwin Lake, at the exact point where the force and void leylines cross. Kroikylo was an ancient mage who mastered both force and void magic, and the traps that guard the burial place use the two together. Crushing force fields appear without warning. Spatial rifts tear flesh from bone, and any matter that enters one of the void zones is erased. The tomb is one of the most dangerous dungeons in Alaria.
 
-Despite the extreme danger, the tomb draws adventurers seeking the legendary void stones said to be buried with Kroikylo—crystallized fragments of pure void that grant mastery over space and nothingness to those who can wield them without being consumed.
+Adventurers still come for the void stones buried with Kroikylo. These are crystallized fragments of pure void. Wielding one gives a person mastery over space and nothingness, but the stone can consume its wielder.
+
+<!-- author-notes -->
+- Location: the page used to put the tomb and the leyline crossing on Terwin Lake. The painted map draws the lake about 30 miles west of the crossing, and the tomb's pin and painted label are at the crossing, on land. The text and blurb now follow the map.
+- Unsettled: the Cynker's Den page also claims the force and void crossing. The map draws only one of the two lines there, beside Terwin Lake, and the crossing here.
