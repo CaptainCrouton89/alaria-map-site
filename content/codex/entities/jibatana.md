@@ -2,12 +2,14 @@
 id: "jibatana"
 name: "Jibatana"
 entityType: town
-blurb: ""
+blurb: "A river landing where anyone who comes in off the dry road has a bucket of water thrown over them as a welcome."
 coordinates: [292.52, 493.15]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "1864" }
+  - { rel: spatial, kind: liesOn, target: "jiba-river" }
+  - { rel: polity, kind: ruledBy, target: "1942" }
+review:
+  aiWritten: true
 ---
-
-<!-- author-notes -->
-- Placed within Dalizi (1864), following the painted border.
+Jibatana is a landing on the [[jiba-river|Jiba River]] where the road to [[kayongugu|Kayongugu]] leaves the bank. A steward sent by the king of [[1942|Rurabanza]] runs it, and it lives by moving goods between boats and carts. Travelers who come in from the dry country to the southeast are met with a bucket of river water, thrown over them by whoever is nearest. It is meant as a welcome. Regular visitors hold their packs above their heads and say thank you.
