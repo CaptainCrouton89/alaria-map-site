@@ -11,7 +11,7 @@ relations:
   - { rel: spatial, kind: borders, target: "895", note: "NE" }
   - { rel: spatial, kind: within, target: "9000" }
   - { rel: polity, kind: ruledBy, target: "person-salomor" }
-  - { rel: polity, kind: rivalOf, target: "2455", note: "the Tarkhon strait toll; Kazül is the last Middle Sea harbor before the narrows and skims trade around the empire's count" }
+  - { rel: polity, kind: rivalOf, target: "2455", note: "the Tarkhon strait toll; Kazül is the last large Middle Sea harbor on the way to the narrows, about 570 miles short of them, and skims trade around the empire's count" }
   - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human kingdoms; royal governance (King Salomor, Prince Izeran) and named human political structures described" }
 review:
   aiWritten: false
@@ -27,7 +27,7 @@ Kazül is the second civilization to hold this coast. The first was the Ederhi, 
 
 #### The strait toll
 
-Kazül is the last Middle Sea harbor a ship clears before the water pinches into the Tarkhon Strait, and that position is worth nearly as much to the throne as the glass. Many westbound ships put in here to refit or sell cargo before the Tarkhon officers count it at the narrows. The kingdom resents the toll the way the whole coast resents it, and unlike the rest of the coast it sits close enough to the strait to make the resentment pay. Salomor's customs officers undercut the empire's where they can, and the smuggling that moves around the edge of the Tarkhon count is, without anyone saying so plainly, one of Kazül's steadier trades.
+Kazül is the last large Middle Sea harbor a ship clears on the run west to the Tarkhon Strait, some 570 miles away, and that position is worth nearly as much to the throne as the glass. Many westbound ships put in here to refit or sell cargo before the Tarkhon officers count it at the narrows. The kingdom resents the toll the way the whole coast resents it, and unlike the rest of the coast it sees enough of the westbound traffic to make the resentment pay. Salomor's customs officers undercut the empire's where they can, and the smuggling that moves around the edge of the Tarkhon count is, without anyone saying so plainly, one of Kazül's steadier trades.
 
 #### Dygalva & Seneka
 
