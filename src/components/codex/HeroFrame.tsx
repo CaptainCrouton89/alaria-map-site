@@ -33,10 +33,16 @@ interface HeroFrameProps {
 
 type SaveStatus = 'idle' | 'saving' | 'saved' | 'error';
 
-function parseY(pos: string): number {
-  const parts = pos.trim().split(/\s+/);
-  const n = parseFloat(parts[1] ?? parts[0] ?? '50');
-  return Number.isFinite(n) ? n : 50;
+function parsePosition(pos: string): { x: number; y: number } {
+  const [x, y] = pos.trim().split(/\s+/).map(parseFloat);
+  return { x: Number.isFinite(x) ? x : 50, y: Number.isFinite(y) ? y : 50 };
+}
+
+/** How many pixels of the cover-fitted image are cropped away on each axis. */
+function hiddenPixels(img: HTMLImageElement): { x: number; y: number } {
+  const { clientWidth: w, clientHeight: h, naturalWidth, naturalHeight } = img;
+  const scale = Math.max(w / naturalWidth, h / naturalHeight);
+  return { x: naturalWidth * scale - w, y: naturalHeight * scale - h };
 }
 
 const clamp = (n: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, n));
@@ -72,8 +78,10 @@ export function HeroFrame({
   const liveRef = useRef({ position: initialPosition, height: initialHeight });
   const dragRef = useRef<{
     mode: 'move' | 'resize';
+    startClientX: number;
     startClientY: number;
-    startY: number;
+    start: { x: number; y: number };
+    hidden: { x: number; y: number };
     startHeight: number;
   } | null>(null);
 
@@ -114,13 +122,17 @@ export function HeroFrame({
 
   const beginDrag = (mode: 'move' | 'resize') => (e: React.PointerEvent) => {
     if (!editing) return;
+    const img = headerRef.current?.querySelector('img');
+    if (!img?.naturalWidth) return;
     e.preventDefault();
     e.stopPropagation();
     (e.currentTarget as Element).setPointerCapture(e.pointerId);
     dragRef.current = {
       mode,
+      startClientX: e.clientX,
       startClientY: e.clientY,
-      startY: parseY(liveRef.current.position),
+      start: parsePosition(liveRef.current.position),
+      hidden: hiddenPixels(img),
       startHeight: liveRef.current.height,
     };
   };
@@ -130,10 +142,12 @@ export function HeroFrame({
     if (!d) return;
     const delta = e.clientY - d.startClientY;
     if (d.mode === 'move') {
-      const boxH = headerRef.current?.offsetHeight || liveRef.current.height;
-      // Drag down → reveal the top of the image → object-position Y decreases.
-      const y = clamp(d.startY - (delta / boxH) * 100, 0, 100);
-      const next = `50% ${y.toFixed(1)}%`;
+      // object-position is a share of the hidden pixels, so dividing by them keeps the image under the pointer.
+      const along = (start: number, moved: number, hidden: number) =>
+        hidden < 1 ? start : clamp(start - (moved / hidden) * 100, 0, 100);
+      const x = along(d.start.x, e.clientX - d.startClientX, d.hidden.x);
+      const y = along(d.start.y, delta, d.hidden.y);
+      const next = `${x.toFixed(1)}% ${y.toFixed(1)}%`;
       liveRef.current.position = next;
       setPosition(next);
     } else {
@@ -232,7 +246,7 @@ export function HeroFrame({
               <dl className="mt-2 flex justify-between text-xs tabular-nums">
                 <div>
                   <dt className="text-[10px] uppercase tracking-wide text-[#9a8f7a]">Vertical</dt>
-                  <dd>{parseY(position).toFixed(0)}%</dd>
+                  <dd>{parsePosition(position).y.toFixed(0)}%</dd>
                 </div>
                 {!fullHeight && (
                   <div className="text-right">
