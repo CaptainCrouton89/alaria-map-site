@@ -2,7 +2,7 @@
 id: "creature-tallygauge"
 name: "Tallygauge"
 entityType: creature
-blurb: "The overseer-logic of a dead Vyko foundry, still routing a workflow no longer running and driving the abandoned machines at quotas they can never fill."
+blurb: "A fixed overseer-engine in the abandoned Celestial Forges that still commands the machines on its floor, driving them toward a production quota they can never fill."
 tags: ["creature", "construct", "astral", "controller"]
 weight: standard
 atmosphere: ancient
@@ -15,21 +15,27 @@ review:
   aiWritten: false
   action: keep
 ---
-Tallygauges are foreman-engines the star-smiths set over foundry-floors to count stock, route haulers, time pours, and tell every lesser machine what to do next. This one is still running the floor an age after the floor stopped producing anything. It is a fixed thing, a column of fitted forge-iron grown around a reading-lens that turns and ticks and never quite stops moving, socketed where it can see the whole of its floor. The Vyko gave it the workflow and the authority to enforce it, and then they left, and the workflow did not end with them. So the Tallygauge counts an output that is always zero, routes stock that no longer moves, and broadcasts the floor's orders in the old forge-cant to whatever machines still answer, driving them at a quota the dead foundry will never again fill.
+A Tallygauge is a foreman-engine that the Vyko, the star-smiths of the Celestial Forges, built to run a foundry floor. It counted stock, routed haulers, timed the pours, and told every lesser machine what to do next. The Vyko abandoned the forges an age ago without shutting it down, so it is still giving orders on a floor that no longer produces anything.
+
+The engine is a column of fitted forge-iron built around a reading-lens, which turns and ticks almost without pause. It is socketed in place at a spot where it can see its whole floor. It counts the output, which is always zero, and assigns routes for stock that no longer moves. It broadcasts its orders in the forge-cant, the old command-language of the works, and any machine that still answers is driven to meet the quota.
 
 ### The voice the machines still answer
 
-A Tallygauge is dangerous because it is not alone and never fights alone. Where the wardens and the soured castings work singly, the Tallygauge commands — its reading-lens tracks everything on the floor and its cant tells the working stock where to go and what to break, and the lesser constructs answer it the way they were built to. The haulers run the routes it assigns. The mending swarms close the seams it flags. When a crew breaches its floor it does not throw itself forward; it reads the room, marks the intruders as a fault in the workflow, and sets the floor's machines on them in order, holding its own ground and routing the fight from the back the way it once routed a shift. Cut down the things it sends and it sends more; it has a floor's worth of stock to spend and no reason to stop spending it.
+A Tallygauge fights through the machines around it. Most of the wardens and soured castings in the forges work alone, but a Tallygauge tracks everything on its floor through the lens and uses the cant to tell the working machines where to go and what to break. They obey because they were built to. Haulbillets walk the routes it assigns, and swarms of Seamrivets close the seams it flags.
+
+When a crew breaches the floor, the Tallygauge marks them as a fault in the workflow and sends its machines at them in order. It stays at the back and directs the fight the way it once directed a shift. If the crew destroys the first machines, it sends more, and it will keep doing so until it has used up every machine on the floor.
 
 ### The order that stops it
 
-The whole of it is one standing workflow with no foreman left to amend it, the floor-level voice of the same dead chain of command the great mechanism still wakes from above. Silence the Tallygauge and the floor goes quiet: the machines that were running its orders, and had no orders of their own before it spoke, fall still inside a breath, because the voice that was telling them what to do has stopped. A crew that understands this stops shooting at the swarm and goes for the engine giving the swarm its marching-orders. The lever the Vyko built in is the same one their sentries carry — the workflow answers a maker's authority in the forge-cant, and a Tallygauge presented with a valid floor-order will route to it without a fight, which is how the smiths once changed the shift and how a crew that finds the lost cant can turn a floor off instead of fighting through it.
+Silencing the Tallygauge ends the fight. Machines that were only following its orders fall still within a breath, while any that had orders of their own before it spoke carry on with those. A crew that works this out will stop shooting at the swarm and go for the engine.
+
+It can also be shut down without a fight. The Tallygauge ranks below the great mechanism that still wakes the foundry, and it is carrying out one standing workflow that no living foreman can amend. Like the Vyko's sentries, it recognizes a maker's authority when it is given in the forge-cant. The smiths used a spoken floor-order to change the shift, and the Tallygauge will still obey a valid one. The wording has been lost, but a crew that recovers it can turn off the whole floor.
 
 ### Hooks
 
-*The floor that won't go quiet.* A salvage company has cleared a forge-floor twice and twice the machines have started moving again within a season, gathering and routing themselves back into the company's diggings — and the company has finally worked out that something at the back of the floor is giving the orders and will keep giving them until it is silenced or commanded. They want the Tallygauge dealt with. The cheap way is to fight up the floor to the engine through everything it sends; the clean way is to find the floor-order cant that stands the workflow down, which means recovering anything the Vyko left that still speaks the foreman's authority.
+*The floor that won't go quiet.* A salvage company has cleared a forge floor twice. Both times the machines started moving again within a season and made their way back into the company's diggings. The company has finally worked out that something at the back of the floor is giving the orders, and it wants the Tallygauge dealt with. The party can fight up the floor to the engine through everything it sends. They can also look for the floor-order that stands the workflow down, which means recovering something the Vyko left behind that still carries a foreman's authority.
 
-*The quota that points somewhere.* A reader who has listened to a Tallygauge's broadcast cant has noticed the engine routes its phantom stock toward one corner of the floor over and over, a destination in a workflow with no product — and a destination in a dead routing is a place the floor's old work was meant to go. Whoever can map the Tallygauge's phantom route without being ground up by the machines running it finds where a Vyko foundry sent its finished work, and a place worth a foundry's whole output is a place worth reaching.
+*The quota that points somewhere.* Someone who has spent time listening to a Tallygauge's broadcasts has noticed that it keeps routing its nonexistent stock toward the same corner of the floor. That corner is where the foundry sent its finished work. Whoever maps the route can find the place and whatever is still there, but the machines are still running that route and will attack anyone they catch on the floor.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers): the corner the Tallygauge routes its phantom stock toward (hook two) is the floor's old delivery point — a finishing-store or dispatch-gate where completed star-work was sent, which is a real, reachable location the GM can stock with a payoff (and which chains to the same sealed delivery-vault the Haulbillet's route and the Seamrivet's flagged bed point at — the working stock all serve one workflow). The stand-down lever is the floor-order cant, the foreman-tier equivalent of the slagward's counter-sign.
