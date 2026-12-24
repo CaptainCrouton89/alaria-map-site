@@ -41,17 +41,17 @@ Eventually the elves negotiated. The treaty gave them the coast, the eastern mar
 
 Elven law does not punish anyone who breaks the treaty. The fae handle enforcement themselves.
 
-Travelers on the legal routes report being watched constantly. They catch movement at the edge of their vision and hear laughter at night. Nothing attacks them, and nothing makes them feel welcome.
+Travelers on the legal routes feel watched from every direction all the time. They catch movement at the edge of their vision and hear laughter at night. The fae leave them unharmed, though few feel welcome.
 
-Most of those who stray from the paths, take something, or linger too long are never seen again. The few who return are silent and hollow. They live out their remaining years and never speak of what happened. The Illronese don't ask them. They stay on the paths and keep moving.
+Most of those who stray from the paths, take something, or linger too long are never seen again. The few who return are silent and hollow. They live out their remaining years and never speak of what happened. The Illronese know better than to ask what happened. When they cross the forest, they stay on the paths and keep moving.
 
-The one famous breach is remembered at Kilren's Palace, whose ruins still stand on the Ver Ta'Eres. King Kilren built a fortress in the forbidden deep and pushed on toward the heart of the forest. His soldiers were never found, and the king himself came back hollow.
+The one famous breach is remembered at Kilren's Palace, whose ruins still stand on the Ver Ta'Eres. King Kilren built a fortress deep in the forbidden forest and pressed on toward its center. His soldiers were never found. Kilren returned unable to speak, with no desire for anything.
 
 ### The Ythari
 
 The Ythari are solitary elves, each bound to a single tree. They build nothing and take nothing, and each dies in the season their tree dies. The Illronese know they are there and do not discuss it.
 
-The Ythari have no quarrel with the treaty. They would die before they let one of their trees be cut, so they keep the fae's law more strictly than the fae enforce it. That may be why the fae permit them, or the Ythari may simply have been here first. The Illronese have not asked. Their records begin only at the treaty, too late to say when the Ythari came, and in all the time since then the fae have never expelled them.
+The fae tolerate the Ythari because they would die before they let one of their trees be cut. They keep the forest's law more strictly than the fae enforce it. The Illronese have never asked why the fae let them stay, and wonder whether the Ythari were simply here first. Their records begin only at the treaty, too late to say when the Ythari came, and in all the time since then the fae have never expelled them.
 
 A Ythari keeps within sight of their one tree, and the forest has more trees than any traveler could hope to count. Those who stray from the legal paths and live to speak of it describe the same things: a figure the exact colors of the canopy that does not move when looked at, and a tree that seems to be paying attention. The Ythari neither approach nor flee. A traveler who comes too close to the tree will find that its Ythari cannot be made to give ground.
 
@@ -60,3 +60,6 @@ A Ythari keeps within sight of their one tree, and the forest has more trees tha
 Before the treaty, the forest was a temple. The Caerene, a people of wood elves, ranged its canopy, and their daemon Vaerivra arose among them there. Her rite is to leave the forest free and unmarked, with no sovereign, no boundary, and no permission asked of anyone. The queen's terms say which two routes may be walked and what may never be taken. A Caerene who accepted them would be breaking the rite.
 
 So the Caerene refused to live under the treaty. They withdrew to the Green Wilds, and Vaerivra went with them. The Caerene now regard Iyaklomori as a temple where the rite is no longer kept. The Ythari who live there under the treaty never knew Vaerivra's name.
+
+<!-- author-notes -->
+- The reason the fae tolerate the Ythari follows race-elf-ythari.md. The alternative explanation belongs to the Illronese, whose records begin at the treaty. Kilren's loss of speech and desire follows kilren-s-palace.md.

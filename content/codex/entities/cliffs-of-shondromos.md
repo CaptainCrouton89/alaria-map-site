@@ -44,7 +44,7 @@ Explorers occasionally go into the deeper caves and don't return. The caves are 
 
 ### Kettle Bay
 
-The cliffs partly enclose Kettle Bay, which is calm, sheltered from storms, and good for anchoring. It would be an excellent harbor if the honeycomb didn't open onto it. There are cave mouths all along the waterline, and any of them might hold smugglers, cultists, or worse, so ships at anchor post guards around the clock.
+The cliffs partly enclose Kettle Bay on its eastern side. The water is calm and sheltered from storms, with good anchorage. It would be an excellent harbor if the honeycomb didn't open onto it. There are cave mouths all along the waterline, and any of them might hold smugglers, cultists, or worse, so ships at anchor post guards around the clock.
 
 The bay is busy anyway. Ships come in to wait out storms, traders meet contacts who prefer discretion, and explorers use it to prepare for expeditions into the caves.
 
@@ -56,7 +56,7 @@ Two things from the stories have never been found. One is the Heart of Shondromo
 
 ### Getting in
 
-The easiest approach is through Kettle Bay, where several guide services operate. A party needs a boat small enough for the cave passages and a hired guide, and the guides charge steep fees. They know the outer caves well and avoid the deeper ones.
+The easiest approach is through Kettle Bay, where several guide services operate. A party needs a boat small enough for the cave passages and someone who knows the way. Local guides charge steep fees. They know the outer caves well and avoid the deeper ones.
 
 Smugglers and worshippers make up some of the traffic. Scholars come to study the caves, the ruins, or the creatures, and explorers come to learn what is in the depths. Other people come to disappear, when the Foggy Isles would not hide them thoroughly enough.
 

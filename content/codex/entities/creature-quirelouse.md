@@ -33,21 +33,21 @@ The blight also eats the flesh of anyone who handles an infected document. The t
 
 The quirelouse sits at the top of a food web that runs on ink and mold, and its blight can empty a gallery of everything below it. Blotcreel and marginscroll die where they live. Foliox catch the blight from the mold they graze on. The pryscribe, which hunts the vermin, flees a blighted gallery.
 
-Life comes back quickly. Once the blight has eaten everything down to slime, fresh mold grows thick on the ruin. Blotcreel breed in the mold, and the other animals follow them in. Somewhere in that new growth another booklouse may start on its own century of feeding.
+Once the blight has eaten everything down to slime, fresh mold grows thick on the ruin. Blotcreel breed in the mold, and the other animals follow them in. Somewhere in that new growth another booklouse may start on its own century of feeding.
 
 ### When a gallery goes dark
 
-When a quirelouse claims a gallery, the rolls rot and the clerks sicken and die. Soon no one will enter, and the corridor around it empties. Once the blight is established, only fire will cleanse it. The whole gallery has to burn with the beast inside, and everything written there is lost.
+When a quirelouse claims a gallery, the rolls rot and the clerks sicken and die. Soon no one will enter, and the corridor around it empties. Once the blight is established in a gallery, only fire will cleanse the place. The whole gallery has to burn with the beast inside, and everything written there is lost.
 
-Burning it has a second cost. An invisible grid divides Zylogmus, and every month one random person in each square dies in their sleep unless someone has been burned alive in a sacrificial brazier to spare that square. A fire big enough to cleanse a gallery also puts its brazier out of use and scatters the people who tended it. The monthly deaths then resume in every square the fire passed through. Most corridors would rather wall the blight off than bring the deaths back, so a quirelouse gallery can sit behind seals for years.
+Burning it has a second cost. An invisible grid divides Zylogmus, and every month one random person in each square dies in their sleep unless someone has been burned alive in a sacrificial brazier to spare that square. A fire big enough to cleanse a gallery also puts its brazier out of use and scatters the people who tended it. The monthly deaths then resume in the squares that depended on that brazier along the path of the fire. Most corridors would rather wall the blight off than bring the deaths back, so a quirelouse gallery can sit behind seals for years.
 
-One registry-faction in the deep stacks wants the blight to continue. It farms quirelice and keeps them alive long enough to harvest the slurry as a weapon. A clot planted in a rival's archive rots a century of records to slime, and a clot among the rival's handlers kills them too. It works slowly, but the faction needs no army to use it, and the lice breed more of themselves.
+One registry-faction in the deep stacks wants the blight to continue. It farms quirelice and keeps them alive long enough to harvest the slurry as a weapon. A clot planted in a rival's archive rots a century of records to slime, and a clot among the rival's handlers kills them too. The blight works slowly, and the lice keep breeding.
 
 ### Hooks
 
-*The walled gallery.* A corridor has kept a quirelouse sealed behind brick for six years, and has paid to keep it sealed. The brazier two doors down spares forty squares from the grid, and a fire hot enough to kill the louse would put that brazier out. The party is hired to retrieve something from inside the seal. They are told before they go in that they cannot burn the gallery on the way out.
+*The walled gallery.* A corridor has kept a quirelouse sealed behind brick for six years, and has paid to keep it sealed. Sacrifices at the brazier two doors down spare forty squares each month, and a fire hot enough to kill the louse would put that brazier out. The party is hired to retrieve something from inside the seal. They are told before they go in that they cannot burn the gallery on the way out.
 
-*Harvested.* Records are rotting in archives that have no louse: a rival corridor's, a sealed vault, a courier's locked case. Someone is farming the blight and posting it. The party has to find the registry-faction that breeds the lice before the next clot lands somewhere that matters. Killing the lice will not make anyone forget how the weapon is made, so they also have to decide what to do about the people who know.
+*Harvested.* Records are rotting in a rival corridor, in a sealed vault and in a courier's locked case. There are no quirelice in any of those places. Someone is farming the blight and sending it by courier. The party has to find the registry-faction that breeds the lice before the next clot lands somewhere that matters. Killing the lice will not make anyone forget how the weapon is made, so they also have to decide what to do about the people who know.
 
 *Cure or condemn.* A blighted gallery can finally be burned, and the party has the means and the writ to do it. The herders who feed its brazier are still down there. Burning the gallery also brings the monthly deaths back along the whole corridor the fire clears, so people will die even if the herders get out. If the party leaves the gallery alone, the blight goes on killing.
 

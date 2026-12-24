@@ -11,36 +11,36 @@ relations:
   - { rel: cosmology, kind: requires, target: "magic-titan-blood-bones", note: "the circle is laid in titan-bone or titan-blood; only titan material holds a Deoric charge that does not let go" }
   - { rel: cosmology, kind: attunedTo, target: "plane-malstaris", note: "the art is keyed to shadow-natives of Malstaris; the binding holds one on Material ground past its hour" }
 ---
-Demon-binding is the Deoric art of reaching into Malstaris, the bottom plane, taking hold of a demon there, and keeping it on Material ground inside a circle of titan-bone or titan-blood. The demon stays, and does the work the binder sets it, for as long as the inscription stands. Most of the art is lost. Calling up a minor elemental and dismissing it again is already hard, and a summoner who can do that is still a long way from being able to bind a demon. The binder pays in life and risks their own soul, and gets one demon for it.
+Demon-binding is the Deoric art of reaching into Malstaris, the bottom plane, taking hold of a demon there, and keeping it on Material ground inside a circle of titan-bone or titan-blood. The demon stays, and does the work the binder sets it, for as long as the inscription stands. This is the rarest and least forgiving use of Deoric, the titans' command-tongue. Most of the art is lost. Even a summoner skilled enough to call up a minor elemental and dismiss it again is a long way from binding a demon. The binder pays for a single demon in blood and risks their own soul.
 
 ### What it binds
 The demons of Malstaris are made of shadow and native to the plane. They were never alive on the Material Plane and were never any living person's shadow. Two other kinds of shadow share Malstaris with them. Shades are the husks that dead people leave behind when their shadows sink there, and umbral agents herd the shades for the lords of the plane. The demons are wild, and the lords leave them alone. Each one has a will of its own.
 
 A demon can be called, bound, and killed. It cannot become a god. The gods of Alaria are daemons, the spirits of mortals who died carrying Ezz, and they reach back into the world from Celestia because they are worshipped and remembered. A demon never lived a mortal life and has no such spirit, so worship does nothing for it, however old or clever it grows.
 
-People confuse the two words, and the mistake can kill them. The Unbinding, a cult in the Jahazai Desert, prays to a buried demon as a stolen god. Its members are dispossessed laborers, and their grievance against the kingdom that dispossessed them is real. They believe that freeing the demon will give back what the kingdom took. If they free it, it will kill them first, because they will be standing nearest the circle.
+People confuse the two words, and the mistake can kill them. The Unbinding, a cult in the Jahazai Desert, prays to a buried demon as a stolen god. Kazül's caste laws keep the cult's laborers in the same jobs their families have held for generations. They believe freeing the demon will end the caste system and make the desert green again. If they free it, it will kill them first, because they will be standing nearest the circle.
 
-A bound demon is strong, but its intelligence makes it more dangerous. It can study the statement that holds it, find the flaws, and wait an age for someone to make one worse. The easiest way out of a circle is a careless or frightened person damaging it, so a patient demon learns to steer events toward that person.
+A bound demon is strong, but its intelligence makes it more dangerous. It can study the statement that holds it, find the flaws, and wait an age for someone to make one worse. A patient demon will try to get a careless or frightened person to damage the circle for it.
 
 ### Calling a demon across
 Malstaris and the living world are normally closed to each other, and a demon cannot make the crossing unaided. The exception is a Shadowrift, when the Black Sun sinks low, the wall between the two thins, and natives of Malstaris come up to hunt until the rift closes. At any other time, a demon on Material ground is there because someone fetched it.
 
-The binder begins by touching the demon's mind across the boundary. This is communion, the slow mental contact that the School of Summoning teaches and that every summoner uses, and the binder has to hold it long enough to act. It is the easier half of the work. Calling the demon across and holding it down are both done in Deoric, and Deoric is paid for in life.
+The binder begins with communion, the slow mental contact through the Psywinds that the School of Summoning teaches. Like any summoner, the binder must touch the other mind across the boundary and hold the contact long enough to act. That is the easier half of the work. The binder then uses Deoric to call the demon across and hold it here. The calling requires a blood sacrifice.
 
 ### The circle and the sentence
 The binder writes a statement in absolute Deoric inside a closed circle of titan-bone or titan-blood. It says what the demon is and what it must do. A creature can refuse a demand, but it cannot refuse a true account of its own nature written in the language reality was built from, so the statement holds a demon that would break through a wall.
 
-The statement has two clauses. The first is the anchor, which names what the demon is: a shadow-native, held on the wrong side of the boundary past its hour. The anchor keeps the demon on Material ground. If it is removed, the demon returns to Malstaris.
+The statement has two clauses. The first is the anchor, which names what the demon is: a being of shadow native to Malstaris, held in the living world beyond the time it should have returned. The anchor keeps the demon on Material ground. If it is removed, the demon returns to Malstaris.
 
 The second clause is the yoke, which names the demon's work and its master. It might order the demon to haul, turn, or carry. The yoke is the reason the binder called the demon up in the first place.
 
 Damage to a circle is worse than a failed spell. A spell that fails does nothing. A wrong stroke in the circle makes the statement untrue, and it lets go of whatever it was holding. Binders are taught that one bad stroke is more dangerous than a working that never takes effect.
 
 ### The three cuts
-Anyone who reaches a finished circle can do one of three things to it. The result depends on which clause they change.
+There are three ways to cut a finished binding. The result depends on which clause is changed.
 
 #### Free the demon by breaking the yoke
-Once the yoke is broken, the demon no longer has to work. The anchor still holds, so it stays on Material ground, furious and loose, and it will do nothing but harm. This is the easiest cut and has the worst result. The yoke is the clause nearest to a careless hand, so a panicked strike, a collapse, or a botched attempt at either of the other two cuts also frees the demon.
+Once the yoke is broken, the demon no longer has to work. The anchor still holds, so it stays on Material ground, furious and loose, and it will do nothing but harm. This is the easiest cut and has the worst result. The yoke is the easiest part of the inscription to reach, so a panicked strike or a collapse breaks it first. A botched attempt at either of the other cuts also frees the demon.
 
 #### Re-key it by rewriting the yoke
 A binder can leave the anchor alone and replace the yoke with one that names a new master. The work needs generative Deoric, which means composing new statements instead of reciting fixed ones. It also needs titan-blood paste and the original statement to copy from. Even a binder who has all three will barely manage it. Done cleanly, it gives the new master a weapon. If a stroke is smudged, the yoke goes false and the demon is free.
@@ -54,9 +54,9 @@ Very few people can bind a demon. Mortals hold only a fragmentary reconstruction
 Demons also have to be fetched one at a time. A binder who can call one cannot call ten, and a bound demon cannot bring others across after it. Nobody has ever raised an army this way, even when the art was at its height.
 
 ### The Ederhi master-bindings
-The greatest binders were the Ederhi, who held the southern coast when the Jahazai was still green. They bound demons at a scale no living binder can approach, and their bindings were permanent. Titan-bone does not decay, and it holds a Deoric charge without tending. A binding completed on it in absolute Deoric before the Blight of Arcanus needs no upkeep and costs no one any life to maintain. The Ederhi finished their master-bindings in time. Then the Blight made casting lethal, and in the fall called the Glassing it killed the makers. The craft of completing a permanent binding died with them.
+The greatest binders were the Ederhi, who held the southern coast when the Jahazai was still green. They bound demons at a scale no living binder can approach, and their bindings were permanent. Titan-bone does not decay, and it holds a Deoric charge without tending. A binding completed on it in absolute Deoric before the Blight of Arcanus needs no upkeep and costs no one any life to maintain. The Ederhi had finished their master-bindings by the time the Blight struck. Deoric still worked, but the communion that had to come first now killed the summoner. The makers died in the fall of the empire, known as the Glassing, without ever teaching anyone else how to finish a permanent binding.
 
-Two of the master-bindings still hold, both in Kazül. The larger is the Prime Engine, a great demon bound to labor in a colossus of dark glass, which now lies buried under the desert. The smaller is the summoning ring worn by King Salomor. The ring is a finger-sized fragment of the same work, a key cut from the same lock, and it holds a separate, lesser demon that the Ederhi bound into a human-scaled shell. No one alive can make a third.
+Two of the master-bindings still hold, both in Kazül. The larger is the Prime Engine, a great demon bound to labor in a colossus of dark glass, which now lies buried under the desert. The smaller is the summoning ring worn by King Salomor. The ring is a finger-sized key cut from the binding that holds the Prime Engine. It summons a separate, lesser demon that the Ederhi bound into a shell the size of a human. No one alive can make a third.
 
 ### What is still taught
 The School of Summoning teaches a smaller form of the art. Its students call and bind minor creatures over titan-blood circles, with a master standing by. Every one of these bindings is temporary and has to be kept up for as long as it lasts.
@@ -96,5 +96,5 @@ EDGES: channels→magic-deoric and requires→magic-titan-blood-bones mirror the
 
 PROSE PASS, FACTS CHANGED:
 - Crossing: the page said a demon can never cross unaided and that nothing in Malstaris wants the living world. event-shadowrift.md has Malstaris natives (umbral agents, Devourers, Mind Fiends, Voids) come up on their own while a rift is open, and creature-hollower.md has one that craves the living. The body now names the Shadowrift as the exception and drops the claim about wanting.
-- Blight: "turned all casting lethal" is now "made casting lethal". era-lost-ages.md has Kethic, Faesong and Psywinds turn lethal while Deoric was spared the worst.
+- Blight: the lethal step is communion. magic-the-school-of-summoning.md says the first contact is through the Psywinds, that calling and binding are Deoric, and that the Ederhi never taught the permanent craft. era-lost-ages.md makes Psywinds work lethal and spares Deoric the worst. The makers die in the Glassing, not from a claim that Deoric itself became lethal. The cult's aims and caste grievance come from faction-the-unbinding.md. The ring is cut from the binding, as in The Engine in Chains, The Towers of Ederhi.
 - Prime Engine: the page said the empire buried it. creature-the-prime-engine.md and loc-the-binding-house.md have the sand cover the hall after the Glassing, so the body says it lies buried under the desert.

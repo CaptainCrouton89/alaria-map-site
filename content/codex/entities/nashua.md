@@ -20,11 +20,11 @@ review:
 ---
 Nashua is a country of toxic marsh and tangled jungle, two hundred miles across, ruled by the black-scaled lizardfolk called the Ix'Vasyla. They have held it for generations against the Gorathi legions on one side and the Strømgodden dwarves of Trømgar on the other. They do it with poison and ambush, and by letting an invading army sicken until it has to turn back.
 
-The land does much of the work for them. Toxic fumes rise from the stagnant pools, venomous animals live throughout the marsh, and the water has to be treated before anyone can drink it. Gorathi soldiers call Nashua "the Poison Country." They tell of whole patrols that went into the marsh and left nothing behind but empty boots. Others call the place a patient death, because so many of the people it kills die days after the wound.
+The land does much of the work for them. Toxic fumes rise from the stagnant pools, venomous animals live throughout the marsh, and the water has to be treated before anyone can drink it. Gorathi soldiers call Nashua "the Poison Country." They tell of whole patrols that went into the marsh and left nothing behind but empty boots. Even soldiers who make it back can die of their wounds days later.
 
 ### The land
 
-Nashua lies in the eastern Inner Rim and is roughly triangular, about 200 miles by 300. That makes it far smaller than Gorath. The Dreske Gemalis range closes off the west, where its peaks mark the border with the Cloud Mountains. To the northeast are the Thunderdark Peaks and Trømgar. The Deserted Hills lie to the southwest, in borderland that Gorath contests, and the east is a long coast on the open sea.
+Nashua lies on the Emerald Coast, beyond the eastern mountains of the Innerrim. It is roughly triangular, about 200 miles by 300. That makes it far smaller than Gorath. The Dreske Gemalis range closes off the west, where its peaks mark the border with the Cloud Mountains. To the northeast are the Thunderdark Peaks and Trømgar. The Deserted Hills lie to the southwest, in borderland that Gorath contests, and the east is a long coast on the open sea.
 
 The toxic marshes fill central and western Nashua. This is the ancestral territory of the Ix'Vasyla, a lowland of flooded ground and mangrove forest. The river corridor begins where the marshes give way to cleaner water, and most of the population lives there. Toward the southern coast the ground dries out into scrubland, which is where Gorath has the best chance of breaking in.
 
@@ -42,7 +42,7 @@ Landing an army from the sea is no easier. The shore is rocky, the currents are 
 
 ### The river towns
 
-The river corridor is the safest part of Nashua for an outsider, though it is still dangerous. Its towns are placed to control river traffic and block an invasion, and smaller fortified posts watch the approaches between them. Foreign merchants may trade in designated areas of certain towns, under close watch. Those who wander past the permitted areas are usually not seen again.
+The river corridor is the safest part of Nashua for an outsider, though it is still dangerous. Its towns control river traffic and block an invasion. Smaller fortified posts watch the approaches. No sizable civilian towns have grown up in the contested interior. Foreign merchants may trade in designated areas of certain towns, under close watch. Those who wander past the permitted areas are usually not seen again.
 
 Tirexonos is the capital, built where the Jiji splits into several channels. Hyobinii, Sipokno, Dolno Jelovce, Nikolici, Poyux and Lukshax follow it downriver to Vosx, the second city. Vosx handles most of the foreign trade and is home to the Arcane Consortium, whose scholars study toxins. Kisava and Svintiste stand on Torin Creek. Svintiste is the westernmost outpost, at the edge of the deep marsh, and it is the last place to rest and resupply before going in.
 
@@ -58,7 +58,7 @@ They live in clans, each with its own territory in the marshes. An Ix'Vasyla owe
 
 #### Sylthik
 
-A minority of Sylthik, the serpent-folk, live in Vosx and in scattered settlements near the coast. They and the Ix'Vasyla are both scaled and venomous, and both think of the warm-blooded races as fundamentally unlike themselves. Most Sylthik here are priests or scholars. The Ix'Vasyla want them for certain rituals because of their bond with serpents, and their tradition of literacy has helped build institutions like the Arcane Consortium.
+The Sylthik, a minority in Nashua, are serpent-folk who live mainly in Vosx and in scattered settlements near the coast. They and the Ix'Vasyla are both scaled and venomous, and both think of the warm-blooded races as fundamentally unlike themselves. Most Sylthik here are priests or scholars. The Ix'Vasyla want them for certain rituals because of their bond with serpents, and their tradition of literacy has helped build institutions like the Arcane Consortium.
 
 The two peoples cooperate, but there is tension underneath. Sylthik religion teaches that everyone who is not Sylthik is inferior vermin, and that includes their hosts. The Ix'Vasyla care more about results than doctrine, and will respect even an enemy if the enemy is cunning. They tolerate the Sylthik and make good use of them, and they will never let them rule.
 
@@ -84,7 +84,7 @@ Neither side can win. The dwarves are too well fortified in their mountains, and
 
 ### For adventurers
 
-The Ix'Vasyla do not trust outsiders, because centuries of war have taught them that trust gets people killed. They will still use an outsider who is useful to them. A party working in Nashua is safe for as long as that lasts.
+The Ix'Vasyla do not trust outsiders, because centuries of war have taught them that trust gets people killed. They will work with a party that can help them, but they may turn on it once the work is done.
 
 Anyone willing to fight Gorath can find allies here. The Ix'Vasyla will spend such allies freely for their own ends, and a party should settle early what it wants in return.
 
@@ -92,15 +92,16 @@ The Arcane Consortium in Vosx hires people with an interest in toxicology, plana
 
 The deep marsh holds ruins older than the Ix'Vasyla, left by civilizations that rose and died in the poison country. Almost no one has reached them and returned, so nobody in the river towns can say what is inside.
 
-Escaped slaves from Gorath sometimes try to reach Nashua, since Gorath's enemies have no reason to send them back. Almost none survive the crossing. A few do, and anyone who could guide more of them through would be saving lives.
+Nashua could offer a refuge to slaves fleeing Gorath. Getting them across the border alive and under Nashuan protection is nearly impossible.
 
 <!-- author-notes -->
 Prose pass: facts changed from the previous version, with the evidence.
 
-- Towns. The old text said Tirexonos, Vosx and Svintiste were the only confirmed settlements and that no other civilian towns existed. The map draws Hyobinii, Sipokno, Dolno Jelovce, Nikolici, Poyux, Lukshax and Kisava as well, and all but Hyobinii have their own pages within Nashua. The `review` note above that calls them invented is out of date.
+- Towns. The old text named only Tirexonos, Vosx and Svintiste as confirmed settlements along the Jiji corridor. It ruled out sizable civilian towns only in the contested interior. The map draws Hyobinii, Sipokno, Dolno Jelovce, Nikolici, Poyux, Lukshax and Kisava as well, and all but Hyobinii have their own pages within Nashua. The `review` note above that calls them invented is out of date.
 - Svintiste and Kisava are on Torin Creek on the map, so Svintiste is no longer described as a Jiji town.
 - The river corridor was placed in eastern Nashua. The map draws the Jiji and its towns down the middle of the country, well inland of the coast, so the text now places it where the marshes give way to cleaner water.
 - The old text said the Ix'Vasyla worship an entity connected to serpents. Their patron is Ix'Vashlu (`daemon-ixvashlu`), whose domains are poison and oysters. The shared trait is now venom, which both race pages support.
 - The river-human town names were described as Slavic-influenced. That is still the naming family for them; the body now gives examples.
 - The reason the Strømgodden refuse peace comes from `daemon-tromgodd`.
 - Open: what is inside the ruins in the deep marsh has not been decided.
+- The map and the within relation place Nashua on the Emerald Coast side of the mountains, not in the Innerrim basin. The added claim that escaped slaves have made it to Nashua was removed because the original gives only the possibility of refuge.

@@ -21,7 +21,7 @@ Istokos is an island nation in the southern Western Isles and the home of the Ch
 
 ### Position and borders
 
-Istokos lies south of the most dangerous part of the Shattered Sea, in water that is calmer but still treacherous. The Sea of Merchants and the southern reaches of Sheîr are to the north. To the west, open water runs toward the Sea of Sharks, which also lies to the south along with the Islands of Gold. The coast of Rimihuica is to the east, and Mueras is a distant sight to the southeast.
+Istokos lies south of the most dangerous part of the Shattered Sea, in water that is calmer but still treacherous. Sheîr lies to the north and the Sea of Merchants to the northeast. The Sea of Sharks stretches west and south of Istokos, with the Islands of Gold to the southwest. The coast of Rimihuica is to the east, and Mueras is a distant sight to the southeast.
 
 Reefs and shoals make the islands hard for outsiders to navigate, so foreign ships rely on Chargon pilots. All of the pilots are commoners, because commoners can risk getting wet.
 
@@ -67,13 +67,13 @@ A foreign ship must stop at a designated anchorage and request a pilot. The comm
 
 The Chargon deliberately leave their waters unmapped, and the available charts show only the approved approach routes. A captain who tries another way in risks the reefs and the currents. There is also a rumor that House Spark has altered some sea creatures to attack intruders.
 
-Trading vessels anchor at the Welcome Reef, where they can hire a pilot. At the Dry Dock, ships are inspected before any noble will come near them. Wet decks are dried and standing water is removed. The main port is Kargak Harbor, at the capital, but nobles never set foot on its docks.
+The Welcome Reef is the official anchorage for trading vessels. Commoner pilots are available for hire there. At the Dry Dock, ships are inspected before any noble will come near them. Wet decks are dried and standing water is removed. The main port is Kargak Harbor, at the capital, but nobles never set foot on its docks.
 
 ### Trade across the Sea of Sharks
 
-Istokos sits at the northern edge of the Sea of Sharks, which even experienced sailors avoid. The Chargon are unusually willing to trade across it. They already take every precaution against touching the sea, and they treat the sharks as a danger only to people who fall in.
+Istokos sits at the northern edge of the Sea of Sharks. Most captains sail around it, but the Chargon are unusually willing to trade across it. The noble houses already go to great lengths to keep out of the water and reckon that as long as they stay aboard they are safe. The Drachma who captain the long voyages face sharks large enough to chew through a wooden hull.
 
-The sharks may be the reason the Chargon first fled to these islands, since nobody would want to follow them into the water. They still keep pursuers away.
+The Chargon may have fled to these islands in the first place because the sharks would discourage pursuit. The sharks still deter anyone tempted to follow them into the water.
 
 ### What brings people here
 
@@ -85,3 +85,4 @@ Scholars and mages come to learn why a sea people rejected water. Collectors pay
 - The original placed Mueras to the east. The map shows it to the southeast, with other parts of the Rimihuica coast due east, so the position section now says that.
 - Still open: what happens to the divers who do not return from the abandoned reefs. The style guide requires a GM answer here.
 - Still open: "pre-Ascension" is not defined on any page. It probably refers to the Chargon leaving the water.
+- The Sea of Merchants lies northeast and the Islands of Gold southwest on the map. Most traffic goes around the Sea of Sharks (sea-of-sharks.md). The confidence about staying dry belongs to the nobles, who negotiate from covered platforms in kargak.md, while Drachma captain the long voyages. Sharks can break through wood, as described in teku.md.

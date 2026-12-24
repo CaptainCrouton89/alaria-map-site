@@ -34,7 +34,7 @@ The war-leaders of the eastern tribes meet regularly to plan strategy together. 
 
 #### Fortified settlements
 
-Eastern villages are ringed with earthworks and sharpened stakes, and lookouts keep watch from towers. The tribes began building this way after learning that the Dwelyn fight as an army, which Naruaghin raiders never did.
+Eastern villages are ringed with earthworks and sharpened stakes, and lookouts keep watch from towers. The tribes began building these defenses when they learned how much more organized a Dwelyn army was than a Naruaghin warband.
 
 #### Trophy beads
 
@@ -52,13 +52,13 @@ The tribes know the advantage may not last. If the Dwelyn cure their dragon, the
 
 East Naruaghin land is a narrow corridor between the territories of two other dragons, Pythalomos and Senwyn. Neither hunts here regularly, because both prefer the deeper jungle, where prey has less chance of escape. Losing fewer people to dragons is one reason the eastern tribes have grown strong enough to resist the Dwelyn.
 
-The tribes still hold a wary respect for Surrey Mahaila, even though she fights for their enemies. The emerald dragon is ancient, and Naruaghin oral tradition speaks of her living here long before the Dwelyn arrived. Some eastern shamans say privately that her sickness is a punishment, but they cannot agree on what she is being punished for.
+The tribes still hold a wary respect for Surrey Mahaila, despite the long war with the Dwelyn. The emerald dragon is ancient, and Naruaghin oral tradition speaks of her living here long before the Dwelyn arrived. Some eastern shamans say privately that her sickness is a punishment, but they cannot agree on what she is being punished for.
 
 ### Relations with other tribes
 
-The South Naruaghin raid the eastern tribes for resources and warriors. The North Naruaghin consider them corrupted by foreign contact. Even so, both will answer a call for help from their eastern kin against a major threat such as a dragon attack or a demon incursion.
+The South Naruaghin raid the eastern tribes for resources and warriors. The North Naruaghin consider them corrupted by foreign contact. The East can still call on both for help against a major threat such as a dragon attack or a demon incursion.
 
-The East Naruaghin increasingly believe that all Naruaghin will have to become as organized and disciplined as they are. They pity their cousins, who spend their strength fighting dragons and demons while the eastern tribes build something they expect to last.
+The East Naruaghin increasingly believe that all Naruaghin will have to become as organized and disciplined as they are to defend themselves. They pity their cousins, who spend their strength fighting dragons and demons. The eastern tribes hope they can keep working together long after the war is over.
 
 ### Notable locations
 

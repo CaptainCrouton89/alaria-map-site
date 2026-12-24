@@ -36,11 +36,11 @@ Krell scouts patrol the marsh's edges, and occasionally a small party attempts a
 
 ### The marsh-dwellers
 
-A few hundred people live scattered across Snakemarsh. Their ancestors fled here when their homes fell in the Consumption, the Krell conquest of this country, and the marsh-dwellers have never known anywhere else. They live on elevated platforms built into the largest trees, fishing the channels and hunting the snakes that would otherwise hunt them.
+Perhaps a few hundred people live in scattered groups across Snakemarsh. Some fled here when their homes fell to the Krell during the Consumption. Their descendants have never known anywhere else. They live on elevated platforms built into the largest trees, fishing the channels and hunting the snakes that would otherwise hunt them.
 
-They are organized into extended family groups that rarely interact. They speak a creole of the old languages and worship gods whose followers elsewhere have abandoned them. They trust outsiders only slightly more than they trust the Krell.
+They are organized into extended family groups that rarely interact. They speak a creole of the old languages and worship gods their own ancestors abandoned elsewhere. They trust outsiders only slightly more than they trust the Krell.
 
-The marsh-dwellers have watched the Krell for generations. They have noted patterns that the watchers in Yuki's border towers haven't observed, and they know approaches into the Krell Lands that don't appear on any chart. A trader who earns their trust can come away with information worth a fortune to the right buyer.
+The marsh-dwellers have watched the Krell for generations. They have noted patterns that the watchers in Yuki's border towers haven't observed, and they have mapped approaches into the Krell Lands that don't appear on any other chart. A trader who earns their trust can come away with information worth a fortune to the right buyer.
 
 ### Navigating Snakemarsh
 
@@ -55,4 +55,4 @@ Snakemarsh offers a route between the Suki Hills and the central Krell Lands tha
 Expeditions seeking the Tomb of Theoron or other sites in the southern Krell Lands use this route. So do smugglers, spies, and others who want to cross Krell territory unobserved or have reasons to avoid Yuki's documentation requirements.
 
 <!-- author-notes -->
-- The page used to count refugees from the Consumption among the living marsh-dwellers. The Krell Lands page dates the Consumption to around 3100 SD and the present is 3376 SD, so they are now given only as descendants, which matches that page.
+- The Consumption began around 3100 SD, 276 years before the present. The Krell Lands included elvish enclaves, and elves live five times as long as humans (race-elf.md). The dates therefore do not rule out the original account of living refugees and their descendants.

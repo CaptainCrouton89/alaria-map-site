@@ -12,13 +12,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A rust-orange Force dragon who has hunted the same quarry for over four centuries. Kanzekill lairs in the southern Dragon's Spine mountains, near the village that bears a corruption of her name. She is searching for Mountainveil, a hidden fortress built by survivors of a kingdom she destroyed. Kanzekill is old enough to have come out of the Return of Dragons, the long re-emergence that scattered her kind back across Alaria after the Shattering.
+Kanzekill is a rust-orange Force dragon who lairs in the western Dragon's Spine mountains, near the village that bears a corruption of her name. For over four centuries she has hunted for Mountainveil, a hidden fortress built by survivors of a kingdom she destroyed. Kanzekill is old enough to have come out of the Return of Dragons, the long re-emergence that scattered her kind back across Alaria after the Shattering.
 
 ### The hunt for Mountainveil
 
-Kanzekill doesn't rule her territory. She doesn't demand tribute or terrorize villages for sport, and she barely notices the surface kingdoms anymore. All her time goes into finding Mountainveil.
+Kanzekill spends all her time searching for Mountainveil and barely notices the surface kingdoms anymore. She leaves them to govern themselves without paying tribute to her. Even terrorizing villages for sport holds no interest for her.
 
-She knows the fortress exists because she can feel it, a massive concentration of Force magic somewhere in the mountains and close by. Every time she draws near, something turns her aside. The trail goes cold and she begins to doubt what she felt. She circles back over ground she has already searched and follows paths that lead nowhere.
+She knows the fortress exists because she can feel a vast concentration of Force magic nearby in the mountains. Every time she draws near, something turns her aside. The trail goes cold and she begins to doubt what she felt. She circles back over ground she has already searched and follows paths that lead nowhere.
 
 The locals have learned her patterns. When Kanzekill is hunting she is predictable, sweeping the peaks in order and checking each cave and valley, so travelers know which routes to avoid. When the trail goes cold she retreats to her lair in a rage that shakes the mountains. She doesn't come out to hunt easier prey. She broods there, plans a new search, and begins again. She has been doing this for four hundred years.
 
@@ -28,9 +28,9 @@ Mountainveil supposedly contains "enumerable riches," but Kanzekill hasn't added
 
 When she destroyed the Kingdom of Vael, a human realm that once controlled the western Dragon's Spine passes, the survivors fled with their treasure and with her name. They had extracted it through rituals she still doesn't fully understand and bound it into an object she has never seen.
 
-Kanzekill remains one of the most dangerous creatures in the Dragon's Spine, but losing the name has weakened her. Her mastery of Force magic should be absolute. Instead there is a limit she cannot get past, and she can feel power flowing through the leyline beneath her that she is unable to use. Recovering the name would remove that limit.
+Kanzekill remains one of the most dangerous creatures in the Dragon's Spine. With her true name she could master Force magic completely. As it is, she can feel the leyline's power flowing beneath her and through her, but she can draw on only part of it.
 
-The name is also a threat to her. Whoever holds it could theoretically command her, and as long as Mountainveil stays hidden she cannot be sure that nobody will try.
+As long as Mountainveil stays hidden, her name is in other hands. Whoever holds it might be able to command her.
 
 ### The Kingdom of Vael
 
@@ -46,11 +46,11 @@ She didn't notice the theft immediately. Dragons guard their true names and don'
 
 Kanzekill is intelligent, methodical, and very patient, though she turns violent without warning when something gets in her way.
 
-She doesn't negotiate. The only thing anyone can offer her is the location of Mountainveil, and anyone who claims to know it had better be telling the truth. She can tell when someone is hiding something, and she has torn apart liars before. Almost no one she questions knows anything to hide.
+The only thing Kanzekill would bargain for is the location of Mountainveil. Anyone who claims to know it had better be telling the truth. She can tell when someone is hiding something, and she has torn apart liars before. Almost no one she questions knows anything to hide.
 
 Her rages are terrifying but brief. Concussive force tears through the mountains, setting off avalanches, shattering peaks, and flattening forests. Then the noise stops and she goes back to the hunt. The surface kingdoms have learned that the rages aren't directed at them. They mean that she has lost the trail again.
 
-She speaks rarely. Each word arrives on a burst of compressed air and lands like a physical blow. She has no interest in conversation and no mercy for people who waste her time.
+She speaks rarely. Each word arrives on a burst of compressed air and lands like a physical blow. She has little use for conversation and quickly loses patience with people who waste her time. She shows no mercy to anyone who gets in her way.
 
 ### Force magic
 
@@ -78,7 +78,7 @@ No one discusses Mountainveil openly. Some people know it exists, and most have 
 
 Locals predict Kanzekill's movements by watching the weather, listening for tremors, and noting when birds flee certain valleys. Entire communities have become expert in this "dragon-reading," and they share what they learn freely across political boundaries.
 
-Most villages in the western Dragon's Spine also have reinforced shelters designed to survive her rages. When the mountains shake, people go inside and wait until it passes.
+Most villages in the western Dragon's Spine also have reinforced shelters designed to survive her rages. When the mountains shake, people take shelter until the shaking stops.
 
 ### The Nydor of Emblydium
 
@@ -88,7 +88,7 @@ The Nydor consider Kanzekill a convenient surface hazard. Her presence discourag
 
 ### Lady
 
-Kanzekill is dimly aware that another dragon, Lady, lairs far to the east at an intersection of Force and Void leylines. She has no desire to meet her. Lady's lair represents a mastery of Force magic that Kanzekill cannot achieve, and thinking about it reminds her of what was taken from her.
+Kanzekill is dimly aware that another dragon, Lady, lairs far to the northwest at an intersection of Force and Void leylines. She has no desire to meet her. Lady's lair represents a mastery of Force magic that Kanzekill cannot achieve, and thinking about it reminds her of what was taken from her.
 
 ### Hooks
 
@@ -107,3 +107,6 @@ After four centuries, something has changed. The Force leyline has shifted, or M
 #### The last Vaelish
 
 A descendant of the Kingdom of Vael surfaces, someone who knows family secrets and might know where Mountainveil is. They might be willing to trade that information for the right price. Kanzekill would pay anything for it, and others would kill to keep her from finding out.
+
+<!-- author-notes -->
+- The lair (2267) is in Emblydium in the western mountains, as in dragon-s-spine-coast and emblydium. Mountainveil is 64.3 miles east of the lair. Lady is to the northwest, not east: creature-lady places her near Tyvern, and the map puts that site 2,717.7 miles northwest of Kanzekill. Both `The last Vaelish` and `Kanzekill's Ultimatum` in mountainveil show she would bargain for the location.

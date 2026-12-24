@@ -40,19 +40,19 @@ Experienced harvesters read a crystal before they cut it. Striations inside it s
 
 New Chimea controls the main approaches to the caverns and has built an industry on them. Its crystal divers are mostly Kendor citizens, or humans with magical water-breathing. They train from youth and spend years learning to read formations before they are permitted to harvest.
 
-A diver separates the crystal from the cavern wall with a specialized chisel, striking at precise angles and in a set rhythm so that the stored energy is not triggered. The work depends on a feel for the crystal's internal structure. The failure rate among harvesters is about one in fifty, and the caverns add new bodies regularly.
+A diver separates the crystal from the cavern wall with a specialized chisel, striking at precise angles and in a set rhythm so that the stored energy is not triggered. The work depends on a feel for the crystal's internal structure. The failure rate among harvesters is about one in fifty. Divers regularly die in the caverns.
 
 Intact crystals go up to the surface for mages and artificers. They power siege weapons that strike with impossible momentum, and barriers that repel physical attacks. Shipwrights build them into astral ships to provide emergency acceleration when the Aether engines fail. A single large crystal can be worth more than a merchant vessel.
 
 ### The failing balance
 
-For centuries before systematic harvesting began, the caverns kept the crossing stable. New crystals grew to absorb new pressure, and old ones were compressed into the deepest stone. Every crystal cut out now is one that no longer absorbs anything, and New Chimea's crews remove them faster than they can regrow.
+For centuries before systematic harvesting began, the caverns kept the crossing stable. New crystals grew to absorb new pressure, and old ones were compressed into the deepest stone. Each crystal cut from the wall leaves the crossing less able to absorb pressure. New Chimea's crews remove them faster than they can regrow.
 
-Minor earthquakes on the Emerald Coast have increased by 40% over the past century, and sections of the coastline have measurably subsided. The caverns are more dangerous too. Divers are being crushed by pressure differences that crews once passed through safely, and chambers that had always been stable have collapsed without warning.
+The damage is still hard to see, but it is accelerating. Minor earthquakes on the Emerald Coast have increased by 40% over the past century, and sections of the coastline have measurably subsided. The caverns are more dangerous too. Divers are being crushed by pressure differences that crews once passed through safely, and chambers that had always been stable have collapsed without warning.
 
-A few scholars have connected the harvest to the earthquakes, and their warnings have been ignored. The nations of the Jungles of Godahi make too much from the crystal trade to give it up.
+The states along the Emerald Coast still do not understand the danger. They ignored the warnings of the few scholars who traced the increase in earthquakes to the harvest. The nations of the Jungles of Godahi depend too heavily on the profits of the crystal trade to give it up.
 
-If harvesting continues at its present rate, the crossing will fail within two to three centuries. If the pace increases, it could fail within decades. All the remaining crystals will shatter at the same moment and release centuries of stored force. The shockwave will travel both leylines, causing earthquakes along the entire Golus network and discharges of force along Dynus.
+At the present rate of harvesting, the crossing is expected to fail within two to three centuries. If the pace increases, it could fail within decades. All the remaining crystals will shatter at the same moment and release centuries of stored force. The shockwave will travel both leylines, causing earthquakes along the entire Golus network and discharges of force along Dynus.
 
 ### The deepest chambers
 
@@ -72,11 +72,12 @@ Kendor communities hold traditional claims to certain sections of the caverns. N
 
 ### The Cendoriln sabotage
 
-The saboteurs are Cendoriln, deep-cave Kendor whose claims here predate New Chimea by centuries. They hold the chambers nearest the crossing, in galleries no surface diver has returned from, and they can read the balance of the crystals the way a geomancer reads a failing fault.
+The saboteurs are Cendoriln, deep-cave Kendor whose claims here predate New Chimea by centuries. They hold the chambers nearest the crossing. No surface diver has ever come back from those galleries. The Cendoriln can tell how well the crystals are absorbing the pressure at the crossing.
 
 For generations they resisted passively. They kept to their own sections, refused to trade in cut crystal, and let the harvesters believe the deep galleries were impassable. The earthquakes ended their patience. They now foul safe routes and mark sound crystals as unstable. Sometimes they steer an overconfident crew into a chamber that closes behind it, and because those divers never surface, the next crew gets no reliable account of what happened.
 
-The Cendoriln send no one ashore. Any warning that reaches land is carried by the Pelaendor, wandering Kendor who tell the coastal courts that the harvest is destroying the caverns it depends on. New Chimea assumes the Kendor are fighting over profit. The Kendor are fighting to stop the collapse.
+The Cendoriln keep no envoys on land. Wandering Kendor called the Pelaendor carry their warnings to the coastal courts. They explain that the Kendor are trying to stop the collapse of the caverns. New Chimea still thinks the fight is over profits.
 
 <!-- author-notes -->
 Wave-4 addition (crystal writer): named the Cendoriln (race-kendor-cendoriln) as the deep-cave Kendor running the sabotage, and the Pelaendor (race-kendor-pelaendor) as the wanderer-liaisons who carry warnings to surface courts. This subrace assignment is a provisional authorial pick for Silas's review/veto — the original body said only "the Kendor." Grounding: Cendoriln are deep-trench/cave specialists (master secret-keepers, willing to use fear and indirect violence; their existence among the Riptear is known only through "rare Pelaendor encounters" per race-kendor-cendoriln.md), so they fit cave-cavern habitation and covert sabotage; Pelaendor are the nomadic contact-bearers. The inhabitedBy edge to race-kendor-cendoriln lives in this file's frontmatter. The leyline cross-link edges (channels → 3030) are authored on magic-force.md and magic-earth.md, mirroring their existing channels → 1316 (Circle of Stone). No individual Kendor was named.
+- Garum is called a port because garum.md identifies it as a town on the coast of Vystrilik. The coastal states still do not understand the danger (emerald-coast.md). The Cendoriln keep no envoys above the water (race-kendor-cendoriln.md). The stories of the deepest chambers are attributed to the crystal divers.

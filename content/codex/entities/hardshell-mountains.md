@@ -2,7 +2,7 @@
 id: "172"
 name: "Hardshell Mountains"
 entityType: wilderness
-blurb: "A mountain range in the northern Krell Lands, rich in metalite and home to more Krell than anywhere else on Ve."
+blurb: "A mountain range in the northern Krell Lands, rich in metalite and more densely populated by Krell than any other territory on Ve."
 coordinates: [552, 259]
 zoomLevel: 4
 tags: ["mountains", "geography", "ve", "krell"]
@@ -10,11 +10,11 @@ sources: ["all_sections_formatted/Ve.md#L1509"]
 relations:
   - { rel: spatial, kind: within, target: "211" }
 ---
-The Hardshell Mountains run diagonally through the northern Krell Lands, and more Krell live here than anywhere else on Ve. Several queens have carved hives into the peaks, with tunnels that extend for miles underground. The rock also holds metalite, a mineral valuable enough that expeditions keep coming in after it. Most of them don't return.
+The Hardshell Mountains run diagonally through the northern Krell Lands, and nowhere else on Ve do so many Krell live so close together. Several queens have carved hives into the peaks, with tunnels that extend for miles underground. The rock also holds metalite, a mineral valuable enough that expeditions keep coming in after it. Most of them don't return.
 
 ### Geography
 
-The Hardshells run roughly northeast to southwest for about eighty miles, rising from the jungle floor to peaks of more than six thousand feet. Dense metalite deposits give the rock a shell-like iridescence in sunlight, which is how the range got its name. The stone is also unusually slow to erode.
+The Hardshells run roughly northwest to southeast for about eighty miles, rising from the jungle floor to peaks of more than six thousand feet. Dense metalite deposits give the rock a shell-like iridescence in sunlight, which is how the range got its name. The stone is also unusually slow to erode.
 
 Cliffs, gorges, and knife-edged ridges would make travel on the surface difficult even without the Krell. Streams run down from the heights to Snakemarsh in the south and Meadow Sound in the north.
 
@@ -68,3 +68,4 @@ The eastern approaches are rarely used. The terrain is worse there and the hives
 - Streams: the page used to say they feed Snakemarsh to the south "and eventually" reach Meadow Sound. The map puts Meadow Sound north of the range and Snakemarsh south of it, so the page now has streams running to each.
 - The wars between the hives were called "ancient." The Krell Lands page dates the Krell's arrival to around 3100 SD, under three centuries ago, so they are now "old."
 - No answer is recorded yet for what is behind Irongate's closed gates, or whether the Krell take in metalite on purpose.
+- The original gave the range a northeast to southwest axis. The map shows the peaks running northwest to southeast through the Hardshell Mountains pin (552, 259).

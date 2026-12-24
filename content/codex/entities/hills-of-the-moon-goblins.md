@@ -14,13 +14,13 @@ review:
   action: keep
   notes: "Saddle in southern Foggy Mountains; [397,489] E matches."
 ---
-The Hills of the Moon Goblins form a saddle in the southern Foggy Mountains. They are the only part of the range that is fairly easy to reach, so this is where outsiders usually run into the Moon Goblins, a reclusive goblin subrace that claims the hills as its own. Every meeting so far has been violent.
+The Hills of the Moon Goblins form a saddle in the southern Foggy Mountains. They are the only part of the range that is fairly easy to reach, so this is where outsiders usually run into the Moon Goblins, a reclusive goblin subrace that claims the hills as its own. So far, every encounter in the hills has ended in violence.
 
 ### Geography
 
 The hills are a distinct subrange of roughly thirty square miles, lying between the main peaks of the Foggy Mountains and the approaches to the Elder Mountains. They stand between 3,000 and 5,000 feet, lower than the mountains around them but still high enough to sit inside the fog that blankets the range.
 
-The ground is broken into narrow valleys, box canyons, and ravines that end in rock. Caves run all through the hills and give the goblins shelter and places to hide. Fog settles in the low pockets and never fully clears, so visibility is poor even by the standards of the Foggy Mountains.
+The ground is broken into narrow valleys, box canyons, and ravines that end in rock. Rocky outcrops and caves throughout the hills give the goblins shelter and places to hide. Fog settles in the low pockets and never fully clears, so visibility is poor even by the standards of the Foggy Mountains.
 
 Deception Creek rises from springs in the eastern hills and runs toward the coast, disappearing underground several times along the way.
 
@@ -42,7 +42,7 @@ Survivors describe groups of a dozen or fewer that hide in the fog and strike fr
 
 The caves are trapped and guarded, and the approaches are covered with alarms. Bones and shells hang on cords where a traveler will brush against them. Some triggers release rockfalls, and hollows in the ground amplify footsteps. As far as anyone knows, nobody has crossed the hills undetected.
 
-The few expeditions that pushed in anyway met only death, and the Dalizi still do not know whether the goblins are guarding something or simply hate intruders.
+No one survived the few expeditions that pushed into the hills. The Dalizi still do not know whether the goblins are guarding something or simply hate intruders.
 
 ### What the goblins are guarding (GM information)
 
@@ -52,7 +52,7 @@ The goblins eat small amounts of these dream-crystals, which let them share cons
 
 #### Where they came from
 
-The Moon Goblins are descended from a goblin tribe that the Vetharak enslaved. The Vetharak harvested and processed dream-energy at facilities high in the foggy mountains, and they used the goblins as laborers in places too dangerous or uncomfortable for their own people.
+The Moon Goblins are descended from a goblin tribe that the Vetharak enslaved. The Vetharak harvested and processed dream-energy at facilities high in the Foggy Mountains, and they used the goblins as laborers in places too dangerous or uncomfortable for their own people.
 
 Generations of exposure to concentrated dream-energy changed the goblins. Their eyes grew larger in the constant twilight, and their skin paled over decades spent underground. They came to communicate through the dream they shared, and their spoken language withered. By the time the Vetharak civilization collapsed, they could no longer live in normal conditions.
 
@@ -60,8 +60,11 @@ When their masters vanished, the goblins claimed the hills and kept some of the 
 
 #### Bargaining for dream-crystals
 
-Dream-crystals would be immensely valuable to certain magical practitioners, which gives a party or its patron a reason to come here. The goblins can potentially be negotiated with by someone who works out that they communicate through shared dreaming and finds a way to join in. They will defend the harvest station to the death.
+Dream-crystals would be immensely valuable to certain magical practitioners, which gives a party or its patron a reason to come here. A party that discovers how the goblins communicate and finds a way to share their dream might be able to bargain with them. They will defend the harvest station to the death.
 
 ### Surrounding country
 
-The Foggy Mountains surround the hills. The Marrow Valley lies to the southwest and is the route to the western highlands. The Elder Mountains are to the south, on the far side of that valley.
+The Foggy Mountains surround the hills. The Elder Mountains rise to the southwest. Farther west, the Marrow Valley leads into the western highlands.
+
+<!-- author-notes -->
+- The painted map and elder-mountains.md put the Marrow Valley west of the Elder Mountains, not between the range and these hills. The record of violent encounters applies here; misty-valley.md describes scouts who rarely attack in that valley.

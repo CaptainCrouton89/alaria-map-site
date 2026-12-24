@@ -23,7 +23,7 @@ Elk, wolves, and bears live in The Glog, and cold-water fish spawn in its countl
 
 ### The dragon's shadow
 
-The Glog lies within the territory of Pelera, a green dragon who lairs at Shimmer Lake on the forest's eastern edge. She holds no formal rule over the forest. She lives there, and everyone else works around her.
+The Glog lies within the territory of Pelera, a dragon with deep emerald green scales and an attunement to Dark. Her lair is at Shimmer Lake on the forest's eastern edge. She claims no formal authority here, but everyone who works in the forest has to take her into account.
 
 Pelera tolerates logging along the western fringe but reacts violently to crews that push deeper into the forest. The boundary is unmarked, though experienced loggers know where it falls. Camps that cross it tend to disappear.
 
@@ -35,9 +35,9 @@ Animals in The Glog fall quiet when Pelera moves through. Experienced woodsmen l
 
 Birintine Lake lies in the forest's western reaches, fed by the Birintine River that flows down from the Pinnacles of Rosensaw. The lake is fairly shallow, and geothermal activity keeps it warm by local standards. The same activity produces the sulfurous smell found across much of The Glog. Small fishing communities work the lake during summer.
 
-Lake Morgan sits in the northwestern corner of the forest and is drained by the Erginya River, which flows north to the sea. It is colder and deeper than Birintine Lake, and the forest around it is particularly dense. Local legend holds that something lives in its depths that is large enough to capsize boats when they go too far from shore.
+Lake Morgan sits in the northwestern corner of the forest and is drained by the Erginya River, which flows north to the sea. It is colder and deeper than Birintine Lake, and the forest around it is particularly dense. Local legend holds that something besides fish lives in the depths, something big enough to capsize a boat that strays too far from shore.
 
-The Lonely Lakes form a chain across the northern forest and may once have been a single larger body of water. They are called lonely because nothing seems to live in or around them. They hold no fish, waterfowl do not land on them, and animals do not come to drink. The water is clear, cold, and perfectly still. Most travelers avoid the lakes.
+The Lonely Lakes form a chain across the northern forest and may once have been a single larger body of water. They are called lonely because nothing seems to live in or around them. The lakes are empty of fish. Even the waterfowl pass them by, and animals go elsewhere to drink. The water is clear, cold, and perfectly still. Most travelers avoid the lakes.
 
 ### Settlement
 
@@ -65,12 +65,15 @@ Most travelers take the Glog Road and hope Pelera isn't hunting that week.
 
 #### The silent camp
 
-A logging operation has gone quiet. No workers have returned, no signals have been sent, and no bodies have been found. Someone is paying well for a party to investigate. Most people assume Pelera is responsible, but the pattern doesn't match her usual behavior.
+A logging camp has stopped sending signals. None of the crew has returned, and nobody has found a body. Someone is paying well for a party to investigate. Most people assume Pelera is responsible, but the pattern doesn't match her usual behavior.
 
 #### Lake Morgan's secret
 
-A scholar suspects that something in Lake Morgan dates from before the Sundering, possibly a submerged structure, possibly something stranger. They are assembling an expedition and need people who can handle both deep water and The Glog's other dangers.
+A scholar suspects a link between something in Lake Morgan and the history of this coast before the Sundering. It could be a submerged structure or something stranger. They are assembling an expedition and need people who can handle both deep water and The Glog's other dangers.
 
 #### The Lonely Lakes
 
 Animals have been found dead near the Lonely Lakes, frozen solid although the air was well above freezing. Someone wants to know why. Other parties have taken an interest too, and some of them may want to put whatever is freezing the animals to use.
+
+<!-- author-notes -->
+- Pelera is Dark-attuned with dark emerald green scales (creature-pelera, `The Shadow in the Forest` and `Appearance`). Calling her a green dragon suggests poison breath (creature-dragons, `The forms a dragon takes`). The loggers leave part of their harvest rather than their catch, and the offerings disappear without anyone seeing Pelera collect them, as in creature-pelera.

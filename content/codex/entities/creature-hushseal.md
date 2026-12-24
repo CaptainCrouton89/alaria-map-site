@@ -26,23 +26,23 @@ Its bite leaves a film of wax in the victim's throat. Until the wax cracks loose
 
 ### What it farms
 
-The hushseal came to the archives for the [[creature-gnawroll|Gnawroll]], the swarms of paper-lice that breed in unsealed rolls. It hunts them through the stacks and devours the swarms that are already half spent. Where it can't catch them, it seals the rolls so they have nothing left to eat.
+The hushseal came to the archives for the [[creature-gnawroll|Gnawroll]], the swarms of paper-lice that breed in unsealed rolls. It hunts them through the stacks and devours swarms that have already lost half their strength. Where it can't catch them, it seals the rolls so they have nothing left to eat.
 
-Many of these rolls belong to [[creature-vellum|Vellum]], the walking registry that keeps the labyrinth's accounts. The hushseal is a parasite on Vellum's hoard and has no interest in the register itself, for or against. It lives in the warm, crowded archive and eats the vermin that Vellum's loose paper draws, and more of the count becomes unreadable as it feeds. Only the [[creature-dregtally|Dregtally]] steals from it, trailing behind to pick over the vermin-husks and sealed scraps it leaves.
+Many of these rolls belong to [[creature-vellum|Vellum]], the walking registry that keeps the labyrinth's accounts. The hushseal has no interest in the register except as a place to feed. It lives in the warm, crowded archive and eats the vermin that Vellum's loose paper draws, and more of the count becomes unreadable as it feeds. Only the [[creature-dregtally|Dregtally]] steals from it, trailing behind to pick over the vermin-husks and sealed scraps it leaves.
 
 ### The stranded
 
-People in the labyrinth stay alive by their paperwork. Every month the death-grid kills a random person in each grid-square, unless someone has been burned in a brazier to spare that square, and the credit for the sacrifice has to show in the records. A hushseal may seal the grid-protection proof that says which square a family is credited to, or the only record that an oath was ever sworn. The people who depend on that document usually find out too late that it is now a blank shell of wax.
+Every month one person chosen at random in each grid-square dies in their sleep. Burning someone alive in a brazier can spare the square, but only if the sacrifice is on record. A hushseal may cover the only proof that a family belongs to the protected square, or the only record that an oath was ever sworn. The people who depend on that document usually find out too late that it is now a blank shell of wax.
 
 Killing the hushseal does not open anything it has already sealed. The wax has set, and it stays set after the creature is dead. The surest remedy is to go to Vellum, the registrar, and have the entry issued again. Failing that, the wax can be chipped loose by force. A party that catches the hushseal still at work can also interrupt it before it covers the line they came for. All of this takes time, and the monthly deaths come on schedule regardless.
 
-The hushseal works only on physical things: writing, doors and throats. It has no hold on anyone's spirit or true name. When the name of someone the grid killed has gone missing, the culprit is the [[creature-graywrit|Graywrit]], which files away the true names of the grid-dead.
+The hushseal works only on physical things: writing, doors and throats. It has no hold on anyone's spirit or true name. The [[creature-graywrit|Graywrit]] can take a person's true name at the moment the grid kills them and keep their spirit on file.
 
 ### Hooks
 
-*The proof under the wax.* A family is about to be culled by the grid-death because the brazier-warden cannot find their protection-credit. The credit exists. It is in the archive under a hushseal's wax, and has been unreadable since the night the creature came through. The party has until the monthly culling to chip the original loose intact or get Vellum to re-issue the entry, and the hushseal is still nesting somewhere in the stacks between them and the rolls.
+*The proof under the wax.* A brazier-warden cannot find the credit that protects a family from the next monthly death. Unless the warden sees the record in time, the grid could take one of them. The credit exists. It is in the archive under a hushseal's wax, and has been unreadable since the night the creature came through. The party has until the monthly culling to chip the original loose intact or get Vellum to re-issue the entry, and the hushseal is still nesting somewhere in the stacks between them and the rolls.
 
-*Sealed in.* A delving crew shelters in a record-vault, and a hushseal seals the only door behind them. It starts walling the room into pieces and filming throats so no one can call out. The crew can break the seals or kill the creature. The longer the fight runs, the more of the archive is sealed shut around them.
+*Sealed in.* A delving crew shelters in a record-vault, and a hushseal seals the only door behind them. It starts dividing the room with walls of wax and biting the crew to stop them calling for help. The crew has to decide whether to break the seal on the door while the hushseal attacks or kill it first. The longer the fight runs, the more of the archive is sealed shut around them.
 
 *The censor's patron.* A magistrate has worked out that a hushseal can be steered toward particular shelves with the right bait. He has been quietly setting it on the records of his rivals, and every inconvenient deed and debt ends up sealed blank, untraceable, "lost to vermin." Proving it means catching the hushseal in the act over a specific entry. The magistrate would much rather the party's own paperwork got sealed first.
 
@@ -68,3 +68,5 @@ NAME. "Hushseal" — head -seal (locked in both naming-head ledgers under Wave 9
 ROLE/STATBLOCK: controller. hushseal-dnd5e CR6 (PB+3), computed by hand, statlint-clean target. Wax Gland (the persistent-seal mechanic, ties to §"The stranded") + Archive Parasite. Sealing Bite (silences — controller) + Spit Wax (restrain/seal exits — controller) + Cull the Roll bonus (devours a bloodied Gnawroll swarm, heals — ties to §"What it farms"). DCs 15 = 8+PB3+wis4.
 
 PROSE PASS. The in-body contrast paragraph with creature-graywrit was cut to a short pointer at the end of §"The stranded"; the full dedup reasoning is the DEDUP note above.
+
+PROSE PASS. The grid may kill one member of the family in the first hook, not the whole family (region-zylogmus-eternus). The Graywrit files a spirit when the grid kills someone; their family can still remember their name (creature-graywrit). Killing a hushseal leaves the door sealed, as in The stranded.

@@ -17,7 +17,7 @@ review:
 ---
 A pallrook is a carrion-bird the size of a war-horse that feeds on what hill giants leave behind. When the giants of Triuci came down on the Xeltri Plateau and broke the ogre city-state of Cherruzil to rubble, they left the dead pinned under the stone they had thrown and walked away. It was the largest single feeding-ground on the plateau. The pallrooks moved in to work the ruin and have stayed ever since.
 
-They are huge, patient corvids, sooty black except for the pale ruff at the throat that gives them their name. Their eyes look dull, but they are clever birds. A pallrook learns its ruin well enough to find whatever is buried there.
+They are huge, patient corvids, sooty black except for the pale ruff at the throat that gives them their name. Their eyes look dull, but they are clever birds. A pallrook learns where the dead and the buried metal lie.
 
 ### How it works the ruin
 
@@ -25,13 +25,13 @@ A pallrook hunts by smell more than sight. It can scent a corpse or a seam of bu
 
 It avoids long fights. It comes in fast and low on broad, silent wings, snatches what it wants, and is gone before anything on the ground can close with it. A flock will drive a larger scavenger off a fresh find the same way, darting in and out together.
 
-Hill giants are the top predators here, and a pallrook gives a living one a wide berth. But giants kill far more than they eat, and the pallrooks clean up the rest, which returns it to the plateau's soil. In lean seasons they follow a giant raiding-band at a height and wait for the killing to be done.
+The hill giants that raid the plateau are its top predators. A pallrook gives a living giant a wide berth, but giants kill far more than they eat. By scavenging the carcasses, pallrooks return the remains to the plateau's soil. In lean seasons the birds follow raiding bands from high overhead and wait for the killing to be done.
 
 ### What it keeps
 
-A pallrook hoards part of what it finds. Each bird keeps several middens, which are clefts and old cellar-vaults around the ruin packed with things it has pulled from the rubble. Some of it is bones picked clean. The rest is metal, which the bird cannot eat but is drawn to because it is bright and heavy: rings, blade-fittings, seals, coin.
+A pallrook hoards part of what it finds. Each bird keeps several middens, which are clefts and old cellar-vaults around the ruin packed with things it has pulled from the rubble. The birds keep bones picked clean and the bright, heavy metal they prize even though they cannot eat it: rings, blade-fittings, seals and coins.
 
-In the few years since the city fell, the middens have become the only reliable record of what is buried in Cherruzil, both what the city held and what the giants have pressed into the ground since. The city's histories burned and its survivors scattered. Anyone looking for its wealth or its dead does best to start with the birds.
+In the few years since the city fell, the middens have become the only reliable record of what is buried in Cherruzil, both what the city held and what the giants have pressed into the ground since. The city's histories burned and its survivors scattered. Each bird collects by scent from the part of the ruin it searches. A seal or a bone in its hoard can tell a searcher where to dig.
 
 Robbing a midden is the surest way to learn what is down there. It is also the surest way to bring the whole rookery down on you at once. A pallrook knows its caches to the stone and does not forgive a thief.
 
@@ -60,4 +60,4 @@ VOICE/STRUCTURE. Standard ecological shape (definitional opener -> how it works 
 
 NAME. "Pallrook" — pall (a funeral cloth / the pall over the dead) + rook (a real carrion-corvid). The pale throat-ruff justifies the "pall" reading in-fiction. Head -rook, distinct from the batch's other heads (-ssize/-burden/-nomer/-weevil) and grep-clean across the corpus; not a reserved pattern, not one of the banned -hound/-burr/-jack/-back.
 
-PROSE PASS, FACTS CHANGED. The body used to say the middens built up "over generations" and called the attackers "the hill giants of the Xeltri Plateau". xeltri-plateau.md and triuci.md both date the raid to "a few years ago" and say the giants came from Triuci and went home without occupying the plateau, so the body now says the few years since the city fell and names Triuci. "Ogre city-state" comes from xeltri-plateau.md. The giant-band in hook 2 is a band that has come back to use the ruin. OPEN: the relation note still calls the bird "endemic to the ruins", which is hard to square with a ruin only a few years old; the body says only that the birds moved in.
+PROSE PASS, FACTS CHANGED. The body used to say the middens built up "over generations" and called the attackers "the hill giants of the Xeltri Plateau". xeltri-plateau.md and triuci.md both date the raid to "a few years ago" and say the giants came from Triuci and went home without occupying the plateau, so the body now says the few years since the city fell and names Triuci. "Ogre city-state" comes from xeltri-plateau.md. The giant-band in hook 2 uses the ruin without settling there. triuci.md describes continued raids on neighboring lands and xeltri-plateau.md names giant looters at Zremmad Khag. Neither identifies the band in Cherruzil. The limits on scenting buried objects follow Carrion Sense. OPEN: the relation note still calls the bird "endemic to the ruins", which is hard to square with a ruin only a few years old; the body says only that the birds moved in.

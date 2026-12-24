@@ -25,7 +25,7 @@ Eight major villages share it, each ruled by a tribal king. The kings live for c
 
 The canopy blocks most of the sunlight, so the forest floor sits in green twilight all day. Undergrowth hides sudden ravines, and the rivers flood without warning. Utahraptors hunt here in packs, and they are not the only large animals that will eat a traveler.
 
-Maps of the interior go out of date quickly. Rivers change course with the seasons, trails become impassable within weeks, and the canopy hides the sky from anyone trying to navigate by it. The Mudzwiti find their way by raptor-scent, landmark trees, and routes remembered from one generation to the next. Outsiders who enter without a guide rarely return, and the Mudzwiti do not offer guides.
+Maps of the interior go out of date quickly. Rivers change course with the seasons, trails become impassable within weeks, and the canopy hides the sky from anyone trying to navigate by it. The Mudzwiti find their way by the scent of raptors, familiar trees, and routes remembered from one generation to the next. Even a willing guide would find it hard to teach someone else the way. Outsiders who enter without a guide rarely return, and the Mudzwiti do not offer guides.
 
 Several ruins stand in the deep jungle. They were built thousands of years before the Mudzwiti came, though nobody knows how many thousands. Their builders were not goblins and may not have been humanoid. The Mudzwiti use some of the ruins as foundations for tombs, though they do not know what the buildings were for. Farther in, past the range of the hunting parties, live things that the Mudzwiti will admit exist but will not discuss with outsiders.
 
@@ -43,17 +43,17 @@ Chikowe is the northernmost village and the closest to the mainland Shacklands. 
 
 Gondowe is built around an ancient stone structure that was there before the Mudzwiti arrived. The villagers use it as a communal tomb for their kings, and each generation adds chambers and decorations. Nobody enters the oldest sections anymore.
 
-Chriunda is known for its raptor breeders, whose utahraptors are the most aggressive and intelligent on the peninsula. Warriors come from all the other villages to get a Chriunda-bred mount.
+Chriunda is known for its raptor breeders, whose utahraptors are the most aggressive and intelligent on the peninsula. Warriors come from across Lyoki Ingi Ingi to get a Chriunda-bred mount.
 
-Mpakati, near the center of the peninsula, controls access to one of the groves where the life-extending plants grow. Its king is rumored to be over 400 years old. He sets strict rules about who may harvest the grove and how much they may take.
+Mpakati, near the center of the peninsula, controls access to one of the groves where the life-extending plants grow. The king of Mpakati may be over 400 years old. He sets strict rules about who may harvest the grove and how much they may take.
 
 Kadivivire stands on high ground above the flood line and has never been submerged in the seasonal floods. Its people take this as a sign of divine favor. Their religious practice is unusually elaborate for the Mudzwiti and centers on height and ascension.
 
 Nanda is a village of bone-workers. They make the piercings, skull helmets, and ornaments that Mudzwiti wear across the peninsula, and their work trades at a high price in every village.
 
-Baswi is the easternmost village, where the jungle meets the coast. Its people do some fishing, which is unusual among the Mudzwiti, and they build shells and coral into their tombs along with the traditional bone.
+Baswi is the easternmost village, in the jungle a short way inland from the coast. Its people do some fishing, which is unusual among the Mudzwiti, and they build shells and coral into their tombs along with the traditional bone.
 
-Matsikiti lies at the southern tip and keeps to itself even more than the other villages do. It has the oldest unbroken line of kings on the peninsula, with oral histories going back over a thousand years. Its people consider the other villages upstarts.
+Matsikiti is the southernmost village. It lies inland and keeps to itself even more than the other villages do. It has the oldest unbroken line of kings on the peninsula, with oral histories going back over a thousand years. Its people consider the other villages upstarts.
 
 ### Relations with outsiders
 
@@ -62,3 +62,6 @@ The Alekroin of Shykasas hold the swamps to the west, and the two lands meet nea
 The Mudzwiti have little contact with the rest of the Shacklands. They take no part in the slave trade and have no interest in the region's politics. Escaped slaves occasionally flee into the jungle, and most die on the way. Survivors who prove useful are sometimes adopted into a village.
 
 Other visitors are deeply unwelcome, because the Mudzwiti want nothing from the outside world. Explorers, treasure hunters, and would-be colonizers still enter the jungle from time to time. The jungle usually kills them before the Mudzwiti have to act. When it does not, the rival tribes set their competition aside and cooperate against the intruders with unusual efficiency.
+
+<!-- author-notes -->
+The map shows forest between Baswi and the east coast. Matsikiti is the southernmost of the eight villages but stands inland, not at the tip of the peninsula.

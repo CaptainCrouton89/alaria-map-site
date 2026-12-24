@@ -34,7 +34,7 @@ Someone who creeps in low and quiet is taken for stock that has wandered loose. 
 
 ### The rites of Kaerath
 
-The Vyko kept their smithies in the name of Kaerath, the god of forge-fire, and the hearth the Forgestoker tends once burned with his flame. Kaerath died with the others in the Long Winter. The Forgestoker still keeps his observances at the hearth, and at every hour it expects the fire to catch and the makers to come back. Salvage crews who have been near one describe a grief about the place that they cannot explain.
+The Vyko dedicated this smithy to Kaerath, the god of forge-fire. The hearth the Forgestoker tends once burned with his flame. Kaerath died with the others in the Long Winter. The Forgestoker still keeps his observances at the hearth, and at every hour it expects the fire to catch and the makers to come back. Salvage crews who have been near one describe a grief about the place that they cannot explain.
 
 Some crews take a Forgestoker for a haunted machine, or for one that has run down and needs a lever pulled. Both mistakes get people killed. It is a construct with no soul in it, so a rite that lays the dead to rest does nothing. It is also awake, and has been working without a break since long before the first human climbed down to interrupt it.
 
@@ -50,7 +50,7 @@ The houses that fly the deep underside routes know which shelves are closed. The
 
 *The anchorage under the foreman.* Storm-season is closing the open currents, and a merchant fleet will lose the season unless it can use the deep shelf under a Forgestoker's smithy. The fleet wants the thing moved, stopped or satisfied. Stopping it means fighting the forge-engine and a floor full of the lesser things it commands. Satisfying it is stranger and cheaper. It is waiting to relight its forge, and a party that brought it true forge-fire, or convinced it the fire had come, might open the shelf without a blow struck. No one in the fleet has asked what a Forgestoker does once its fire is lit, with stock on hand and a crew it takes for smiths.
 
-*The faith with no fire.* A scholar of the dead gods has worked out that a Forgestoker keeps Kaerath's observances exactly, hour by hour. It is the complete liturgy of a forge-cult lost everywhere else in the world, and the scholar means to record it before the construct is salvaged for its iron. Copying it down means standing inside the smithy and being taken for a smith the whole time, so the scholar needs people who can hold that part. There is a second risk. If the transcription is read out, the foreman may hear it as its makers telling it the rite is finished, and the scholar does not know what it will do then.
+*The faith with no fire.* A scholar of the dead gods has worked out that a Forgestoker keeps Kaerath's observances exactly, hour by hour. It is the complete liturgy of a forge-cult lost everywhere else in the world, and the scholar means to record it before the construct is salvaged for its iron. The scholar needs people who can pass for smiths inside the workshop for as long as it takes to copy the rite. The foreman might mistake the transcription for an order from its makers telling it the rite is finished. The scholar has no idea what it would do then.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -61,12 +61,12 @@ WHAT IT IS / CANON. The CR15 keystone of the slab-underside (astral-island under
 
 CANON SAFETY. The Vyko (astral elves) are the MAKERS (consistent with slagward/slagmote, which both tie their forge-constructs to the Vyko). I assert nothing new about how the Vyko forged the stars beyond "they cast it and set it to the fire." "Seventy thousand years dead" for Kaerath is computed per method §4: the Golden-Age gods died in the God War / Long Winter ~75,000 ya (now = 3376 SD), so "seventy thousand" is the correct figure (NOT a guessed "twenty thousand"). daemon-kaerath.md: "forge fire, metalcraft; dead cohort (Golden Age)" — confirmed dead-cohort forge-fire daemon, so the Forgestoker keeping his cold hearth is canon-true. NOT undead (rotated disclaimer, stated mid-body, varied wording, turned into pathos — awake-and-at-work the whole time, not the opener). No death-strand claim (a construct has none, stated). No daemon-lineage downstream; Kaerath used as the forge-fire the makers consecrated their smithy to, not as a maker (Vyko made it). The God War / Long Winter framing matches invariants (Golden Age gods died in the long cold).
 
-INVENTION FLAGGED: that the Vyko kept their star-forges in Kaerath's observance (forge-fire daemon) is an invention that fits — forge-smiths keeping the forge-fire god's rite. It does not contradict any invariant and is not a broad claim about Vyko theology, only that THIS smithy's running liturgy is Kaerath's. Logged here per discipline.
+INVENTION FLAGGED: that the Vyko kept this star-forge in Kaerath's observance (forge-fire daemon) is an invention that fits — forge-smiths keeping the forge-fire god's rite. It does not contradict any invariant and is not a broad claim about Vyko theology, only that THIS smithy's running liturgy is Kaerath's. Logged here per discipline.
 
 NO RESIDUE SECTION (deliberate). slagward (same biome/forges) already owns the forge "cooling core" death-residue; echoing it would be the single biggest convergence risk in this corner of the corpus. The Forgestoker's resolution is non-combat (pass as smiths / bring fire / find the countersign), not a death-leaving. Resolution beat = none. This keeps residue sections in my batch of 5 to exactly ONE (hangslick), well under the cap.
 
-DEDUP / WHAT IT IS NOT (stated in-prose, "What it is for" + "Not a god kept waiting"):
-- creature-slagward.md (CR8 construct, soldier): holds a DOORWAY, will not leave its post, stands down for a maker's countersign. The Forgestoker is a FOREMAN that runs a shop, ranges its floor, commands lesser constructs, and SORTS visitors as smiths-or-stock — a different function (shop vs threshold), a different role (leader vs soldier), a different scale (CR15 vs 8). Contrast drawn explicitly ("It does not hold a line. It runs a shop.").
+DEDUP / WHAT IT IS NOT (author notes):
+- creature-slagward.md (CR8 construct, soldier): holds a DOORWAY, will not leave its post, stands down for a maker's countersign. The Forgestoker is a FOREMAN that runs a shop, ranges its floor, commands lesser constructs, and SORTS visitors as smiths-or-stock — a different function (shop vs threshold), a different role (leader vs soldier), a different scale (CR15 vs 8).
 - creature-slagmote.md (CR1 skirmisher grazer): the Forgestoker COMMANDS the slag-sweepers/grazers as a foreman directs apprentices — a food-web/command link, not a collision.
 - The Ghet-foil that slagward uses is NOT reused; the older-grief beat here is Kaerath (faith with no fire), a different cosmological tie.
 
@@ -81,3 +81,5 @@ NAME: "Forgestoker" — forge + stoker (the one who tends the fire); it stokes a
 ROLE/STAT: role leader (commands lesser forge-constructs via Foreman's Charge; sorts the battlefield; a Pour cone). CR15, PB+5, Huge construct. SRD analog: iron golem (CR16) scaled to CR15 and reflavored from poison/fire-absorb to forge-foreman + the Mistaken Reading social mechanic. Statlint --strict computed by hand, target ok:true / 0 warnings.
 
 PROSE PASS: the old body said the Forgestoker had been at work "since before there were humans." Humans date to 500,000 years ago and Kaerath, whose fire it was set to, ascended ~165,000 years ago, so the body now says it has worked since long before the first human climbed down to it. The Kaerath and "not undead" material sits under "The rites of Kaerath"; the in-prose contrast with the slagward was cut.
+
+Only this smithy is known here to keep the rites, as specified under INVENTION FLAGGED. The third hook again leaves open how the foreman might take the transcription for an order. The original never required it to be read aloud.

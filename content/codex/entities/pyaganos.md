@@ -23,9 +23,9 @@ Pyaganos is slightly smaller than his sister. His wingspan is about one hundred 
 
 His scales are a bright green, almost emerald, without the dark mottling that hides Draphilir in the shadows. They show best at dawn and dusk, when the hills turn golden and he seems to glow against them. He grooms himself carefully and pulls out damaged scales so that his hide always gleams.
 
-A ridge of ivory-white spines runs from his skull to the tip of his tail, each one sharp enough to pierce armor. He has no practical use for them. He keeps them up because he likes how they look.
+A ridge of ivory-white spines runs from his skull to the tip of his tail, each one sharp enough to pierce armor. Pyaganos likes to show them off. No one knows of any other use he makes of them.
 
-His eyes are amber. He watches his territory closely and patiently, and very little happens there without his noticing.
+His amber eyes are bright and intelligent. He watches his territory closely and patiently, and very little happens there without his noticing.
 
 ### Character
 
@@ -83,7 +83,11 @@ Pyaganos holds other dragons in casual contempt. He sorts them into rivals to de
 
 Pyaganos and Draphilir hatched together roughly eight hundred fifty years ago and competed from the start for food, attention, and dominance. Pyaganos was faster, more aggressive, and more willing to fight. He assumed he would always win.
 
+#### The Claiming
+
 Around 2,530 SD the siblings traveled south together to find territories in the Beastlands, where game was abundant. Pyaganos chose Phriorys because its open hills would let everyone see him rule. His sister took the jungle, and he dismissed the choice as weakness.
+
+#### The wars
 
 They have fought six wars in the eight centuries since. Pyaganos won the early engagements. He pushed into Blyss, burned swaths of jungle, and hunted Draphilir through her own territory, but he could never finish her. She retreated deeper, struck back from directions he did not expect, and held out until his fury was spent.
 
@@ -97,7 +101,7 @@ Pyaganos enjoys visitors and grants audiences readily, especially to those who f
 
 He likes tribute, but he cares more about how it is presented than what it is worth. A modest gift offered with eloquent praise pleases him more than a fortune dumped at his feet, and he rewards good showmanship.
 
-He talks a great deal, mostly about his own magnificence, his victories, and his domain. He has little interest in what visitors think and treats them as an audience. Flattery works on him. Criticism does not.
+He talks a great deal, mostly about his own magnificence, his victories, and his domain. He has little interest in what visitors think and treats them as an audience. Visitors can sway him with flattery and get nowhere with criticism.
 
 He keeps his word, because openly breaking an agreement would damage his reputation. He also reads agreements narrowly, and what he means by "assistance" or "protection" may not be what the other side expected. Anyone making a deal with him should have every term spelled out.
 
@@ -118,3 +122,6 @@ Both dragons are preparing to fight. Pyaganos wants to know Draphilir's current 
 #### The Gathering Stones
 
 The standing stones in eastern Phriorys have drawn researchers who want to study them. The Ix'Meglyakuk treat the site as neutral ground, but Pyaganos has never formally acknowledged that status, so the researchers need his explicit permission. He has not said what he wants in exchange. It may be enough for him that they come and ask.
+
+<!-- author-notes -->
+- The Ix'Meglyakuk hold councils on neutral ground at the Gathering Stones (the-gathering-stones.md). The Three Repulsions records three Chimean assaults before the one now being planned.

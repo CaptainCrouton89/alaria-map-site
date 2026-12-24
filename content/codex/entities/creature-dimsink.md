@@ -2,7 +2,7 @@
 id: "creature-dimsink"
 name: "Dimsink"
 entityType: creature
-blurb: "A black cave-ooze that drinks the light and warmth a body leaves on stone, so prey it doesn't dissolve can never find the way out."
+blurb: "A black cave-ooze that dissolves its prey in acid and consumes the light, warmth and scent that would guide survivors out."
 tags: ["creature", "ooze", "cave", "dark", "lurker"]
 weight: standard
 atmosphere: cursed
@@ -21,7 +21,7 @@ A living body sheds warmth onto stone, and a boot leaves scent. Creatures underg
 
 ### What it drinks
 
-A dimsink is attuned to the element of dark, and it gathers shadow around itself the way a dark-shaper does. A lantern carried near one gutters and shrinks, and the circle of light a party steers by closes to nothing. The ooze feeds on that light. It drinks the glow off a torch as readily as the heat off a corpse, and the place where it has fed is left darker and colder, with fewer signs of who passed through.
+A dimsink is attuned to the element of dark, and it gathers shadow around itself the way a dark-shaper does. Near a dimsink, a lantern's flame gutters and the circle of light a party steers by shrinks to nothing. The ooze feeds on that light. It drinks the glow off a torch as readily as the heat off a corpse, and the place where it has fed is left darker and colder, with fewer signs of who passed through.
 
 It digests flesh when it gets the chance, but it lives mainly on these traces. A cave full of moving, warm-blooded animals keeps it well fed.
 
@@ -31,7 +31,7 @@ A dimsink does not need to chase anything. It lies across a gallery that a herd 
 
 Lost parties often make things worse by hunting for the creature. They search cracks and hollows in the walls, while the dimsink lies in the open, flat on the floor or draped down a rock face. The longer they search, the more of their remaining trail they lose, and they stay exposed and disoriented where it can reach them.
 
-The way to survive a dimsink is to keep directions somewhere it cannot eat them. Experienced parties pay out a knotted line behind them, or keep a tally of the route on something they carry instead of marking the stone.
+Experienced parties pay out a knotted line behind them or keep a tally of the route on something they carry. Either way, they can still retrace their steps once the ooze has eaten the marks on the stone.
 
 ### The blinded stone
 
@@ -54,11 +54,11 @@ WHAT IT IS / NICHE. CR7 ooze, role LURKER — batch-W3-1 cave slot #2. Fills the
 
 WHY HERE / EDGE. cosmology/attunedTo → "magic-dark" (verified). Justification grounded in magic-dark.md: dark is an ELEMENT, shadow as SUBSTANCE — a dark-shaper can "swallow a lantern's glow, blind a room," "pool [shadow] where there was none." The dimsink is a creature attuned to that element: it eats light as substance and pools darkness around itself exactly as the entry describes a dark-working. magic-dark.md is also explicit that dark is NOT void (absence) and NOT necromancy — the dimsink is consistent with that: it drinks/relocates light and warmth (presence-eating-presence at the elemental level), not Nilus negation and not a death-strand operation. Prose names the Denrik coast/darkstone (darkstone-caves.md: sole darkstone source, dark+earth leylines, perpetual undispellable shadow, "strange creatures adapted to a realm of eternal shadow") to anchor it in the cave biome without a second edge. Reverse NOT authored.
 
-DEDUP. Per the read-five convergence fix, the standalone "Not a seamslake" contrast section was removed (only the-underfold keeps a standalone contrast in this batch). The tactical point it carried — a dimsink is OUT IN THE OPEN, works by making you LOST not by ambushing from rock, and searching the stone for it only burns your remaining trail — was folded into "The lost" as a counter-tactic paragraph, with no "people confuse them" opener and no contrast header. The seamslake is no longer named.
+DEDUP. Per the read-five convergence fix, the standalone "Not a seamslake" contrast section was removed (the-underfold also keeps its comparison in the author notes). The tactical point it carried — a dimsink is OUT IN THE OPEN, works by making you LOST not by ambushing from rock, and searching the stone for it only burns your remaining trail — was folded into "The lost" as a counter-tactic paragraph, with no "people confuse them" opener and no contrast header. The seamslake is no longer named.
 
 RESIDUE — YES, one of the batch's ≤2 residue sections, and it is genuinely findable + mechanically distinct + a live lever: "the blinded stone." Where a dimsink fed long, the rock won't hold a trace for a season (smaller light-rings, no warmth-trace, marks fade) — so cavers get lost there even after the ooze is dead, and crews must mark the blinded patches. NOT a death-cosmology residue (an ooze has no strand-binding); it is an ECOLOGICAL after-effect of the feeding. Resolution otherwise = none (it is an ordinary killable ooze; the residue is the twist, not a self-renewal). This is standard weight, so residue is permitted (never on footnote/minor). Did NOT use the bound-family litany.
 
-FOOD-WEB CROSS-REFS: overlaps creature-the-underfold (batch #1) — its trail-eating makes the Underfold's scent-herding easier (a beast that can't backtrack is a beast more easily folded); kept implicit. Named contrast to seamslake (existing cave fauna).
+FOOD-WEB CROSS-REFS: overlaps creature-the-underfold (batch #1) — its trail-eating makes the Underfold's scent-herding easier (a beast that can't backtrack is a beast more easily folded); kept implicit. The seamslake comparison is private, as noted above. The blurb allows survivors to find their way out with the line or tally described in "The lost".
 
 CANON SAFETY. Pure elemental-attuned biology; no daemon, no lineage, no death-strand claim. NOT void and NOT necromancy (explicitly kept on the magic-dark side of the canon line). Quest-givers (mining company, pilgrims, merchant) UNNAMED; no scholar attribution. No boldface, straight quotes, symptom-first definitional opener (varied from #1), burstiness, no rule-of-three.
 

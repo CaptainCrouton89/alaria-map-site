@@ -13,7 +13,7 @@ The Hills of Meus are rolling country between the Cerulean Crests and the centra
 
 ### Geography
 
-The hills cover roughly forty square miles between the northern Cerulean Crests and the southern slopes of the Jackal Mountains. The terrain is gentler than anywhere else in the highlands: grassland with scattered rock outcrops, at elevations between 4,000 and 6,000 feet, on slopes a traveler can walk without climbing.
+The hills cover roughly forty square miles between the eastern slopes of the Cerulean Crests and the western end of the Jackal Mountains. The terrain is gentler than anywhere else in the highlands: grassland with scattered rock outcrops, at elevations between 4,000 and 6,000 feet, on slopes a traveler can walk without climbing.
 
 The Rivoleta River cuts through the western hills. It provides reliable water, and most of the traffic through the region follows it. The eastern hills are drier, with water only at scattered springs.
 
@@ -51,8 +51,9 @@ Several Dalizi states have discussed building a waystation here, a protected sto
 
 ### Surrounding country
 
-The Jackal Mountains rise to the north, and the Hills of False Rubies, known for their worthless red crystals, lie to the northeast. The copper-rich Cerulean Crests are to the south, and travelers can cross the hills to reach the River of Petals there. To the east, the Chalaari River offers another route down to the lowlands.
+The Jackal Mountains rise to the east, and the Hills of False Rubies, known for their worthless red crystals, lie to the northeast. Travelers heading west across the hills reach the copper-rich Cerulean Crests and the River of Petals. To the east, the Chalaari River offers another route down to the lowlands.
 
 <!-- author-notes -->
 - The Rivoleta River was moved from the eastern hills to the western hills, and the dry side from west to east. The painted map draws the Rivoleta west of the hills and the Chalaari River east of them.
 - The titan beneath the Thundering Mountains and the city of Vetharak are described in jackal-mountains.md.
+- The painted map puts the Cerulean Crests and the River of Petals west of the hills, not south, and the main Jackal range east of them, not north.

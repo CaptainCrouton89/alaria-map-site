@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Aboyinzu.md#L7896"]
 relations:
   - { rel: spatial, kind: within, target: "2201" }
 ---
-The Shasalassere Mountains are a sprawling range south of The Screech and the Gaplands. They form the backbone of this section of the Dragon's Spine before the land breaks apart into the Shrapnel Strait. The range is high, cold, and almost always wrapped in mist, but the worst danger is underground. The rock is riddled with subterranean lakes, and mermaids live in them.
+The Shasalassere Mountains are a sprawling range south of The Screech and the Gaplands. They form the backbone of this stretch of the Dragon's Spine, on the south coast far east of the Shrapnel Strait. The range is high, cold, and almost always wrapped in mist, but the worst danger is underground. The rock is riddled with subterranean lakes, and mermaids live in them.
 
 ### The Shasalassere mermaids
 
@@ -36,7 +36,7 @@ Travelers through the Shasalassere have worked out rules for survival. The first
 
 The second is never to wade or swim, because the mermaids are faster in water than anything with legs. Travelers cross rivers by bridge, by boat, or by very careful rock-hopping. The third is never to drink directly from the source. Mermaids lurk in the shallows, waiting for animals or people to lower their heads. Travelers fill containers from a distance and drink away from the water's edge.
 
-There are two warning signs. A mermaid moving underwater leaves a V-shaped wake that doesn't match the current or the wind, and experienced travelers avoid any water that shows one. The mermaids also find their way by making a distinctive clicking sound, which carries through water and sometimes through air. Anyone who hears clicking near water should move away immediately.
+There are two warning signs. A mermaid moving underwater leaves a V-shaped wake that doesn't match the current or the wind, and experienced travelers avoid any water that shows one. The mermaids also find their way by listening to the echoes of their clicks. The sound carries through water and sometimes through air. Anyone who hears clicking near water should move away immediately.
 
 People who follow all of these rules are still sometimes taken. The mermaids are numerous, and they will wait a long time for a meal.
 
@@ -44,11 +44,11 @@ People who follow all of these rules are still sometimes taken. The mermaids are
 
 People travel through the Shasalassere despite the danger because the mountains contain the most direct route between the Gaplands and the Shrapnel Strait region. Going around adds weeks to any journey.
 
-The established path is called the Shasalassere Way. It is maintained by guides who have spent lifetimes learning which water sources are safe, or at least less dangerous, and which routes stay farthest from the mermaids. The journey takes roughly eight days on foot. Guides charge substantial fees and refuse to guarantee anything.
+The established path is called the Shasalassere Way. It is maintained by guides who have spent lifetimes learning which water sources are safe, or at least less dangerous, and which routes stay farthest from the mermaids. Crossing the mountains on the Way takes roughly eight days on foot. Guides charge substantial fees and refuse to guarantee anything.
 
 The route enters the mountains from the north at Rosensaw Pass, which is too high and dry for the mermaids and so relatively safe. Halfway through is Whisper Lake, a surface lake that the guides claim has no underground connections. Travelers camp there, though no one sleeps easily.
 
-The Blind Mile is a stretch where the route has to follow a river valley. Guides insist on crossing it only in daylight and in groups, with someone watching the water at all times. The last stage is the Southern Descent, where the route drops toward the Shrapnel Strait approaches. These lower elevations are safer, because the water flows too fast for the mermaids to ambush anyone effectively.
+The Blind Mile is a stretch where the route has to follow a river valley. Guides insist on crossing it only in daylight and in groups, with someone watching the water at all times. The last stage is the Southern Descent, which takes travelers down toward the routes leading west to the Shrapnel Strait. These lower elevations are safer, because the water flows too fast for the mermaids to ambush anyone effectively.
 
 ### Other wildlife
 
@@ -56,7 +56,7 @@ Mountain goats graze the higher slopes and have learned to avoid water that the 
 
 The blind cave fish of the underground lakes are the mermaids' main food. They have never been properly catalogued, because no one wants to study the lakes closely enough to do it.
 
-Travelers pass on rumors of other things in the deeper caves, which the mermaids themselves avoid. The guides don't go that deep, and they won't discuss it.
+Travelers tell stories of things that live in the deeper caves, things even the mermaids avoid. The guides don't go that deep, and they won't discuss it.
 
 ### Hooks
 
@@ -77,6 +77,7 @@ A woman in the Gaplands claims she can communicate with the Shasalassere mermaid
 During the coldest months some of the underground lakes freeze, which may trap or kill the mermaids. A merchant consortium wants to know if winter travel through the Shasalassere is safer, and they're willing to pay someone to find out firsthand.
 
 <!-- author-notes -->
+- The eight days on foot are the mountain crossing. `gaplands` describes Rosensaw Pass as leading to the Shasalassere and eventually to routes to Shrapnel Strait. The strait is far west of this stretch of coast (568.2 miles between pins 2326 and 2332), not where the range meets the sea.
 - The Birintine River used to be listed here among the rivers draining this range. `the-birintine-river` has it rising in the central Pinnacles and avoiding mermaid-colonized systems, and the map draws it that way, so this page now agrees.
 - The opening used to call the mermaids something that should not exist "this far from the sea". The map puts the range on the south coast, so the phrase was cut.
 - The mermaids' pallor, blindness, teeth and claws used to be explained as change over generations in the dark. Locked canon says species do not biologically drift, so the traits stay and the explanation was cut. What made them differ from sea merfolk is undecided.

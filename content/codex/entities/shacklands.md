@@ -2,7 +2,7 @@
 id: "3151"
 name: "Shacklands"
 entityType: region
-blurb: "The slave-trading lands of southern Rimihuica, from the jungle empire of Gorath to the islands of Pesalolo and Kyagos."
+blurb: "The slave-trading lands of southern Rimihuica include Gorath on the mainland, the island of Pesalolo and the mountainous peninsula of Kyagos."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3151/banner.webp
 coordinates: [282, 339]
 zoomLevel: 1
@@ -23,31 +23,31 @@ Most of the enslaved are Drasnian dwarves taken from the island of Pesalolo, tho
 
 ### Geography
 
-Massive jungles cover much of the region, and its fortress-cities are built on ground that is hard to reach and harder to attack. The waters between the territories are dangerous, but the trade depends on them. The Sea of Selegos separates the mainland from Pesalolo, and slave ships cross it regularly. The Divinity Passage is the main shipping route between Gorath and the outside world. The Deaddorf Strait also lies within the region, and the Cindrak Sea lies to the south.
+Massive jungles cover much of the region, and its fortress-cities are built on ground that is hard to reach and harder to attack. The waters between the territories are dangerous, but the trade depends on them. The Sea of Selagos separates the mainland from Pesalolo, and slave ships cross it regularly. The Divinity Passage is the main shipping route between Gorath and the outside world. The Deaddorf Strait also lies within the region, and the Gindrik Sea lies to the south.
 
 #### Gorath
 
 Gorath is the dominant power of the Shacklands and the largest territorial state on Alaria. It covers six hundred miles of jungle and three great rivers, and more than a million people live there. It has spent three centuries conquering its neighbors and is still trying to expand.
 
-The empire occupies the southeastern mainland. The Myjornis Mountains stand to the north, with the Inner Rim beyond them. To the east are borderlands that Gorath contests with Nashua, and to the south are the Divinity Passage and the Sea of Selegos. The western frontier is the Moon Wilds, a jungle that has defeated every attempt to conquer it. Most settlement is in the Jungles of Titania, between the Lucenia and Droaz rivers. The capital, Azantir, is the largest city in the Shacklands.
+The empire occupies the southeastern mainland. The Myjornis Mountains stand to the north, with the Innerrim beyond them. To the east are borderlands that Gorath contests with Nashua, and to the south are the Divinity Passage and the Sea of Selagos. The western frontier is the Moon Wilds, a haunted jungle that has defeated every attempt to conquer it. Most settlement is in the Jungles of Titania, between the Lucenia and Droaz rivers. The capital, Azantir, is the largest city in the Shacklands.
 
 Gorath is a military republic that elects its emperors from among its successful generals. Gorathi are taught to value glory, conquest, discipline and the assimilation of the peoples they defeat. Conquered armies are absorbed into the legions, so each victory leaves Gorath with more soldiers for the next war.
 
 #### Tamadrez and Pesalolo
 
-Pesalolo is a large island in the far south, across the Sea of Selegos from the mainland. Gorath runs the Slaver's Coast along its southern shore and takes Drasnian dwarves from there. Three centuries as the main commodity of the Shacklands have shaped every part of Drasnian society on the island.
+Pesalolo is a large island in the far south, across the Sea of Selagos from the mainland. Gorath runs the Slaver's Coast along its southern shore and takes Drasnian dwarves from there. Three centuries as the main commodity of the Shacklands have shaped every part of Drasnian society on the island.
 
 Tamadrez, the northern half, is independent in name. It stays that way by cooperating: it hands over a levy of its own people each season and provisions the slave ships. The threat of Gorath's army keeps it obedient. The arrangement will last for as long as Gorath finds it more profitable than conquering the north outright.
 
 #### Kyagos
 
-Kyagos is a mountainous island in the far southeast, south of Phirexes across the Sea of Seven Snakes. Mist hangs over its peaks all year, and jungle covers part of the lower ground. It is divided among four city-states: Tekos, Syvlius, Sy and Vassum. Syvlius, the richest of them, has just burned in a slave revolt.
+Kyagos is a mountainous peninsula in the far southeast, south of Phirexes across the Sea of Seven Snakes. Mist hangs over its peaks all year, and jungle covers part of the lower ground. Syvlius, the richest of its four city-states, has just burned in a slave revolt. Tekos, Sy and Vassum still stand.
 
 ### Who controls the trade
 
 The Shacklands have no common government. Gorath is the biggest buyer and has the strongest army, and it is willing to use its money and its soldiers to get its way. That gives it effective control of the slave trade and a great deal of influence over its neighbors.
 
-Smaller states work as suppliers, brokers and transporters, or run secondary markets. They profit from the trade and are too weak to challenge Gorath over how it is run. Every participant stands to lose by being the first to quit, so none of them has.
+Smaller states work as suppliers, brokers and transporters, or run secondary markets. They profit from the trade and are too weak to challenge Gorath over how it is run. The first state to pull out would give up its profits while its rivals kept theirs.
 
 ### The coin of the trade
 
@@ -65,9 +65,9 @@ The Moon Road has freed hundreds of people, which is too few to weaken Gorath. B
 
 ### One daemon, two faiths
 
-Gorath's war-church is called the Iron of the Eternal March. It wants to erase what remains of Drasnian culture on Pesalolo, and it supplies the legions with chaplains who bless the lash. The Iron claims the forge daemon Krondeum as its patron and preaches him as a patron of conquest. The enslaved Drasnians worship Krondeum too, often at the same anvils, and to them he is a patron of craft.
+Gorath's war-church is called the Iron of the Eternal March. It wants to erase what remains of Drasnian culture on Pesalolo, and it supplies the legions with chaplains who bless the lash. The Iron worships Krondeum, the forge daemon, as a patron of conquest. The enslaved Drasnians worship Krondeum too, often at the same anvils, and to them he is a patron of craft.
 
-The church is splitting over this. One faction sees the shared worship as a bridge to the Drasnians, and the other sees it as a corruption of the faith. Neither side dares to charge the other with heresy, because an open accusation could widen the split beyond anyone's control.
+The church is splitting over this. One faction thinks the shared worship will help them win Drasnian converts. The other believes it corrupts the faith. Neither side dares to charge the other with heresy, because an open accusation could widen the split beyond anyone's control.
 
 ### What will go wrong
 
@@ -88,6 +88,7 @@ The war-financing tie (Belmonte lends to Gorath by the chestful) is carried in p
 
 Facts changed in the prose pass, to agree with the member pages:
 
-- Kyagos was "a mountainous, cloud-shrouded peninsula ... almost island-like" with "numerous" city-states. kyagos.md, which was checked against the map, makes it an island with four city-states, and says Syvlius has burned.
+- The map shows land running from Lethos through the Sherivreen Jungle and Jungula Serpentine into Kyagos, as the original description of a peninsula implied. The four city-states and the destruction of Syvlius follow kyagos.md and syvlius.md.
+- The painted map and the sea entries name the waters around Pesalolo the Sea of Selagos and the Gindrik Sea, previously written here as Selegos and Cindrak.
 - Tamadrez was said to cover all of Pesalolo and to be the source of the dwarves. tamadrez.md and pesalolo.md make it the northern half only. The Drasnian extraction is Gorath's, on the southern Slaver's Coast.
 - Nashua was listed as north of Gorath as well as east. gorath.md and nashua.md put it to the east.

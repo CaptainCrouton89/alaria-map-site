@@ -12,15 +12,15 @@ relations:
 ---
 The Dustwind Plateau is a high, dry tableland in the middle of Mueras, swept by a wind that never stops. It separates the wealthy coastal cities from the eastern reaches. Few settlements survive here, and fewer prosper. Caravans cross it to avoid the longer sea route around the Beak, but the journey is harsh, and travelers who come unprepared often die on the way.
 
-The plateau rises gradually from the coast, reaching its full height some forty miles inland. From there, it stretches east to the edge of the Taflex Forest, north to the Mueras Highlands, and south toward the approaches to Grimreach. The height keeps it dry. Moisture from the sea rarely reaches this far, and the constant wind strips what little water remains.
+The plateau rises gradually from the coast, reaching its full height some forty miles inland. From there it stretches east to the edge of the Taflex Forest and northwest to the Mueras Highlands. The southern route across the plateau leads east toward Grimreach. The height keeps it dry. Moisture from the sea rarely reaches this far, and the constant wind strips what little water remains.
 
 ### The wind
 
 The wind blows from the northeast, funneled between the Mueras Highlands and the distant Eronia Range. It carries a fine reddish dust off the plateau surface that gets into clothes, food, lungs, and eyes. Veteran plateau travelers wrap their faces and accept the grit as part of the journey.
 
-Even when the coast is calm, the plateau wind keeps blowing. During storms, it can strip flesh from exposed skin, sandblast wood, and overturn laden carts. The storms are rare but deadly, and experienced guides watch the horizon constantly for the red clouds that come before one.
+Even when the coast is calm, the plateau wind keeps blowing. During storms, it can strip flesh from bone, sandblast wood, and overturn laden carts. The storms are rare but deadly, and experienced guides watch the horizon constantly for the red clouds that come before one.
 
-The wind also carries voices. Many of them are only air moving through eroded rock formations. Locals say the rest are the dead of Kaspion, the old capital on the coast, where King Kasper's death-curse killed everyone in the city and bound them there. They are right about some of what they hear, and a traveler has no easy way to tell which sound is which.
+Travelers sometimes hear whispers in the dust. Locals say the wind carries the voices of the dead from Kaspion, the old capital on the coast. King Kasper's death-curse killed everyone in the city and bound their ghosts there. Many of the sounds come from wind blowing through eroded rock. Some really are the voices of the dead, and travelers have trouble telling them apart.
 
 ### Crossing the plateau
 
@@ -42,13 +42,13 @@ The Southern Passage runs from the Beak of Mueras toward Grimreach and the Darke
 
 Way stations provide the only shelter between settlements. Most are simple: stone walls, a roof, a cistern to catch what rain falls, and pens for pack animals. Some are maintained by merchant-king houses as part of their caravan operations. Others are independent and charge travelers for water, fodder, and protection from the elements.
 
-The people who run them are tough and independent, and they put up with the isolation for the freedom it gives them. They answer to no merchant-king directly, though they maintain working relationships with whoever controls their route. A way station keeper who makes enemies of a major house won't stay in business long.
+The way stations have customs of their own, distinct from those of the coast and the forest. Their keepers are tough and independent, and they put up with the isolation for the freedom it gives them. They answer to no merchant-king directly, though they maintain working relationships with whoever controls their route. A way station keeper who makes enemies of a major house won't stay in business long.
 
 ### The Highland commons
 
-Where the plateau meets the Mueras Highlands, the terrain rises into rocky hills with thin soil and sparse vegetation. This is "the commons," the one part of Mueras no merchant-king has claimed. Yngli herding communities maintain small flocks of hardy goats here, and a few mining operations extract iron and copper from shallow deposits.
+Where the plateau meets the Mueras Highlands, the terrain rises into rocky hills with thin soil and sparse vegetation. The hills are part of what Muerans call "the commons." No merchant-king has claimed the Highlands. Yngli herding communities maintain small flocks of hardy goats here, and a few mining operations extract iron and copper from shallow deposits.
 
-The commons folk are poor by coastal standards, but they owe no harbor fees, swear no pilot oaths, and answer to no house. When the merchant-kings need raiders to harass rival caravans, or soldiers for operations too dirty for house troops, they recruit from the commons. The pay is good, and many of the recruits do not survive to spend it.
+The commons folk are poor by coastal standards, but they owe no harbor fees, swear no pilot oaths, and answer to no house. When the merchant-kings need raiders to harass rival caravans, or soldiers for operations too dirty for house troops, they recruit from the commons. The work pays well. Many recruits never come home.
 
 ### Plateau wildlife
 
@@ -68,8 +68,11 @@ Many guides blame King Kasper. They think the harm done by his death-curse drift
 
 The reddish dust has alchemical properties. Used properly, it strengthens fire magic, and it is a component in various preparations. House Velani maintains dust-collection operations at several points on the plateau and ships the dust to markets across Alaria.
 
-The collectors are an odd bunch, even by plateau standards. They work alone, tending collection screens and storage vessels, and rarely see another person for weeks at a time. The isolation drives some mad. Others find peace in it.
+House Velani pays the collectors to tend the screens that catch the dust and the vessels that store it. They work alone for weeks at a time. Even by plateau standards they are an odd lot. The isolation drives some mad. Others find peace in it.
 
 <!-- author-notes -->
 - The two explanations of the dead wind zones (Kasper's curse, or something centuries older) were credited to unnamed scholars. They are now credited to the plateau's guides. Which one is true is not settled.
 - What the dustwalker is has not been settled either.
+- The name "the commons" applies to the Mueras Highlands as a whole, including the hills at the edge of the plateau. The Highlands are unclaimed, but `mueras.md` also lists the Beak as unclaimed.
+- The map puts the Highlands northwest of the plateau and Grimreach east of it. The Southern Passage still leads toward Grimreach from the Beak.
+- The two explanations for the voices both had merit in the original. This page and `mueras.md` distinguish the sound of wind in eroded rock from the whispers of the dead of Kaspion.

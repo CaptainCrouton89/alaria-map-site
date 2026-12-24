@@ -31,7 +31,7 @@ Beyond the walls are the Approaches, where roads lead out to the surrounding sav
 
 Melekas measures several hundred feet from snout to tail, and the petrified part of that body is the foundation of the palace. Builders have worked the immobile limbs and torso into the architecture over eight centuries of continuous renovation. Audience chambers are carved between the frozen legs, administrative offices stand on the great stone back, and gardens grow in the shadow of the petrified wings.
 
-The head, neck, and living foreleg occupy the central courtyard. The throne room is simply the space before Melekas's face. Petitioners approach across stone scales, watched by an eye the size of a wagon wheel, and speak their business while the dragon's breath warms the air.
+The head, neck, and living foreleg occupy the central courtyard. The throne room is simply the space before Melekas's face. Petitioners approach across stone scales, watched by an eye larger than a wagon wheel, and speak their business while the dragon's breath warms the air.
 
 Heat from the living parts of the dragon is channeled through the palace to warm it in cooler weather. Drainage systems redirect the occasional gout of flame, since Melekas still sneezes sometimes.
 
@@ -61,7 +61,7 @@ The city sits where the route from the Dalizi Confederation, east over the mount
 
 Government salaries, military pay, and the dragon's household expenses put a great deal of money into the local economy. The city's artisans are known for Kadrokan leatherwork and metalwork, which they sell both at home and for export.
 
-A smaller trade comes from travelers who want to see the Stillbound. Melekas is one of the only paralyzed dragons in the known world, and visitors can come close to it for a fee, which no one would try with a dragon that can fly.
+A smaller trade comes from travelers who want to see the Stillbound. Melekas is one of the few paralyzed dragons in the known world. For a fee visitors can get closer than they ever could to a dragon that can move about freely.
 
 ### Daily life
 
@@ -74,3 +74,6 @@ In return they get genuine security. The Tytheri raids that devastate frontier s
 Everyone in Ponoigari knows the dragon is dying. The petrification that trapped Melekas eight hundred years ago is still spreading, at a rate of inches per decade, and the line where living scale meets dead stone is visibly higher each generation. The dragon's neck moves a little less freely than it did a century ago, and the foreleg responds a little more slowly.
 
 Melekas has perhaps four or five centuries before the head goes still. The dragon knows this, and so do its advisors. The council, the Stillwatch, and the city's defense all depend on Melekas, and people across the city wonder what will happen to Kadroka when the dragon can no longer speak.
+
+<!-- author-notes -->
+Central Aboyinzu gives the size of each eye more precisely and identifies the Agony Stones as the cause of the petrification. The comparison with mobile dragons concerns paid access to Melekas.

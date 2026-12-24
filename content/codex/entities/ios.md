@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Coherent stone-doll-decline lore; geography matches map (Todakres in NW foothills, Methons SW coast on Phylos Bay, valley settlements W). Keep."
 ---
-Ios is the southwestern state on Petrona Septia Island, between the Screech Peaks and the sea. For generations its heavy labor was done by stone dolls, animated servants that farmed the fields, built the towns and carried freight. The dolls are now breaking down, and nobody alive knows how to make new ones. Ios was prosperous while they worked. It has been declining slowly since they began to fail, because its economy was built around their labor.
+Ios is the southwestern state on Petrona Septia Island, between the Screech Peaks and the sea. For generations its heavy labor was done by stone dolls, servants animated by magic to farm the fields, build the towns and carry freight. The dolls are now breaking down, and nobody alive knows how to make new ones. Ios was prosperous while they worked. It has been declining slowly since they began to fail, because its economy was built around their labor.
 
 The capital, Todakres, stands in the mountain foothills. Most of the other settlements are in the river valleys to the west, and the Koilos forest covers the south. The Dipindre and Nioplenese rivers supply water and carry small boats. Access to the sea is limited, since the harbor at Methons is too shallow for merchant ships.
 
@@ -25,7 +25,7 @@ The capital, Todakres, stands in the mountain foothills. Most of the other settl
 
 #### Dipindre River
 
-The Dipindre is the main river of Ios. It flows southwest from the Screech Peaks and reaches the coast at Methons, passing Capsa and Tolosa on the way, with smaller villages and farms along its banks. Most of the population lives in its valley, where the land is fertile and gentler than the hills around it, and the water is reliable. Small boats can travel the river, but it carries far less trade than the rivers of Moigos to the north.
+The Dipindre is the main river of Ios. It flows southwest from the Screech Peaks to the coast at Methons. Capsa and Tolosa stand on its middle reaches, with smaller villages and farms all along its banks. Most of the population lives in its valley, where the land is fertile and gentler than the hills around it, and the water is reliable. Small boats can travel the river, but it carries far less trade than the rivers of Moigos to the north.
 
 #### Nioplenese River
 
@@ -43,7 +43,7 @@ The ruling families still keep their estates in Todakres and hold to customs tha
 
 #### Methons
 
-Methons stands on Phylos Bay at the mouth of the Dipindre. Its harbor is shallow and silted, so fishing boats can use it and merchant vessels cannot. The little sea trade Ios has comes through here, on small craft that take cargo off the larger ships and bring it in through the shallows.
+The city of Methons stands on Phylos Bay at the mouth of the Dipindre. Its harbor is shallow and silted, so fishing boats can use it and merchant vessels cannot. The little sea trade Ios has comes through here, on small craft that take cargo off the larger ships and bring it in through the shallows.
 
 Methons has always mattered less than Todakres. While the dolls could carry anything overland, Ios had little reason to trade by sea or to worry about the harbor. Now it struggles to import what it needs and to export what it produces.
 
@@ -51,7 +51,7 @@ Methons has always mattered less than Todakres. While the dolls could carry anyt
 
 #### Petras
 
-Petras is a hill town on a smaller river north of the Dipindre. Its quarries once supplied the stone for the dolls, and they still produce building stone. The town's craftspeople say the special stone that went into the dolls ran out generations ago. There may be deposits that nobody has found.
+Petras is a hill town on a smaller river north of the Dipindre. Petras once supplied the stone for the dolls, and its quarries still produce building stone. The town's craftspeople say the special stone that went into the dolls ran out generations ago. There may be deposits that nobody has found.
 
 #### Rhodanos
 

@@ -2,19 +2,19 @@
 id: "3168"
 name: "Divinity Passage"
 entityType: water
-blurb: "The main maritime highway connecting Gorath to the outside world, and the primary route for the Tamadrez slave trade."
+blurb: "Gorath's main shipping route to the outside world. Slave ships cross it from the Slaver's Coast of Pesalolo to Azantir."
 coordinates: [260, 336]
 zoomLevel: 4
 tags: ["strait", "waterway", "trade route"]
 sources: ["all_sections_formatted/Rimihuica.md#L5781"]
 ---
-The Divinity Passage is the main maritime highway connecting Gorath to the outside world, and the primary route for the Tamadrez slave trade. It cuts between the Gorathi mainland and the scattered islands to the south. Merchant vessels, slave ships, and naval patrols use its sheltered waters, and most of the empire's economy depends on them.
+The Divinity Passage is Gorath's main shipping route to the outside world. It is also the main route for slave ships from the Slaver's Coast of southern Pesalolo. It cuts between the Gorathi mainland and the scattered islands to the south. Merchant vessels, slave ships, and naval patrols use its sheltered waters, and most of the empire's economy depends on them.
 
-The name is older than Gorath. Local legend claims the passage was carved by a god fleeing some primordial catastrophe, though which god and what catastrophe varies by telling. The Gorathi kept the name and dropped the story. When they connect the passage with divine favor at all, they mean the endless supply of slave labor it brings them.
+The name is older than Gorath. Local legend claims the passage was carved by a god fleeing some primordial catastrophe, though the stories differ about the god and the catastrophe. The Gorathi kept the name and dropped the story. When they connect the passage with divine favor at all, they mean the endless supply of slave labor it brings them.
 
 ### Geography
 
-The Divinity Passage runs roughly east-west, connecting the Sea of Selegos in the south to the open waters leading toward the Western Isles. At its narrowest point, the passage spans approximately fifteen miles; at its widest, nearly forty. The waters are generally calm compared to the open ocean, protected by the mainland to the north and island chains to the south.
+The Divinity Passage runs roughly east-west. At its western end, ships enter the Sea of Selagos on the way to the Western Isles. At its narrowest point, the passage spans approximately fifteen miles; at its widest, nearly forty. The waters are generally calm compared to the open ocean, protected by the mainland to the north and island chains to the south.
 
 #### The Narrows
 
@@ -44,9 +44,9 @@ The passage also carries ordinary trade. Merchants from the Western Isles, the M
 
 ### The war-economy
 
-The legions that hold Gorath's frontiers are paid in coin, fed on grain, and armed with iron, and nearly all of it crosses the Divinity Passage before it reaches a soldier. The financiers who control that flow keep counting-houses in Azantir, within sight of the Pillar of Conquest. Between them they decide what the war costs and who grows rich on it.
+The Divinity Passage carries nearly all the grain and iron for Gorath's frontier legions, along with nearly all the silver for their pay. The financiers who control that flow keep counting-houses in Azantir, within sight of the Pillar of Conquest. Between them they decide what the war costs and who grows rich on it.
 
-Four of them matter most. Belmonte's bank lends the crown the money to keep the armies in the field, against the plunder and slave-tribute the next campaign is expected to bring home. Idaro's cartel holds the contracts that feed and arm those same armies. It holds back stock so that prices keep climbing, and the endless fighting on the Nashua front guarantees the demand. Lazaro speculated on the price of slaves and grew enormously rich, until the uprising and fires on Kyagos closed the trade's largest market and prices fell. Nuvia has profited from all of it, and has quietly begun betting that the empire will fall. So far as any of the four answer to anyone, they answer to Esmeraz, the Praetor whose treasury at Azantir now rivals the throne's.
+Belmonte's bank lends the crown the money to keep the armies in the field. The crown promises to repay the loans with plunder and slave tribute from the next campaign. Idaro's cartel holds the contracts that feed and arm those same armies. It holds back stock so that prices keep climbing, and the endless fighting on the Nashua front guarantees the demand. Lazaro made a fortune betting that slave prices would rise. Prices fell when the slave revolt burned Syvlius on Kyagos and closed the largest market for Drasnian slaves. Nuvia has profited from all of it, and has quietly begun betting that the empire will fall. So far as any of the four answer to anyone, they answer to Esmeraz, the Praetor whose treasury at Azantir now rivals the throne's.
 
 Outsiders assume a long war drains a treasury. Gorath pays for each campaign with what it expects to take in the next one, so peace would ruin the financiers. It would ruin Emperor Veramus too. He could not stop campaigning even if his marshals allowed it, because Belmonte's loans and Idaro's contracts are secured against ground not yet taken, and against slave revenue that assumes the supply never runs short. If the campaigns stopped, those debts would come due with no conquests to pay them.
 
@@ -57,7 +57,7 @@ That has already begun to happen in the Moon Wilds. Three legions went west unde
 
 ### The Passage Patrol
 
-Gorath maintains a permanent naval squadron in the Divinity Passage, headquartered at Fort Selegos, an island fortress commanding the Narrows. The Passage Patrol inspects vessels for contraband, which mostly means unauthorized slaves, since Gorath tolerates no competition in its core industry. It hunts escaping slaves ruthlessly, chasing down boats that flee north from Tamadrez. It also suppresses piracy, though some pirates operate with tacit Gorathi approval and prey on rival nations' shipping. Its last duty is to defend against naval incursions, and no enemy fleet has forced the Narrows in living memory.
+Gorath maintains a permanent naval squadron in the Divinity Passage, headquartered at Fort Selegos, an island fortress commanding the Narrows. The Passage Patrol inspects vessels for contraband, which mostly means unauthorized slaves, since Gorath tolerates no competition in its core industry. Within the passage it hunts down boats carrying escaped slaves north from Tamadrez. It also suppresses piracy, though some pirates operate with tacit Gorathi approval and prey on rival nations' shipping. Its last duty is to defend against naval incursions, and no enemy fleet has forced the Narrows in living memory.
 
 Patrol captains wield significant authority within the passage. A captain who decides a ship is suspicious can impound it, interrogate its crew, and confiscate cargo without appeal. Bribes to overlook questionable cargo are a regular cost of doing business, but the patrol remains effective enough to maintain Gorath's control over the strait.
 
@@ -73,3 +73,5 @@ Abolitionists see the passage as the place where the slave trade could be stoppe
 
 <!-- author-notes -->
 Moon Wilds: this page used to say nothing came back of the three legions but Drauso. Changed to "came back broken" to match person-drauso, moon-wilds and gorath, where the survivors return.
+
+The main slave route starts on the Slaver's Coast in southern Pesalolo. Tamadrez, the northern half of the island, pays a seasonal levy and is also a route of escape (pesalolo, slaver-s-coast, tamadrez). The map puts the Sea of Selagos west of the passage, not south, and spells it Selagos rather than Selegos. Gorath pays its legions in weighed silver marks (shacklands). The revolt that closed the market was at Syvlius (kyagos, person-lazaro).

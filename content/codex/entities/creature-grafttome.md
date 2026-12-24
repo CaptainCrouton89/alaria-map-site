@@ -16,11 +16,11 @@ review:
   aiWritten: false
   action: keep
 ---
-A grafttome is a parasite that writes a false past into its host's memory and feeds on the trouble that follows. It is small, a flat ridged thing like a folded quire of grey skin, and it lodges against the base of the skull or rides the spine of whoever it has taken. The [[creature-driftglyph|driftglyphs]] that drift through the same halls eat memories. A grafttome edits them.
+A grafttome is a parasite that gives its host false memories and feeds on the confusion when the facts contradict them. It is small, a flat ridged thing like a folded quire of grey skin, and it lodges against the base of the skull or rides the spine of whoever it has taken. It comes from the archive of [[region-zylogmus-eternus|Zylogmus Eternus]], the infinite labyrinth, where hazes of [[creature-driftglyph|driftglyphs]] feed on memories.
 
 ### The false record
 
-Grafttomes come from the archive of [[region-zylogmus-eternus|Zylogmus Eternus]], the infinite labyrinth. The archive rests on a comfortable lie, that nothing is ever lost and every name and deed is kept somewhere safe from forgetting. The grafttome makes the same false promise to its host, who trusts that whatever they remember must have happened.
+The clerks of the labyrinth tell people that nothing is ever lost, that every name and deed is kept safe somewhere in the archive. That promise is a lie. The grafttome gives its host the same false confidence in their own memory, so they trust that whatever they remember must have happened.
 
 Once lodged, it composes events that never took place and lays them over the ones that did, in the host's own inner voice. The host may remember repaying a debt that is still owed, or growing up with a brother who never existed, or witnessing a crime from a room they never entered. They notice no join between the real memories and the false ones. If anything the false ones seem more solid, because the grafttome makes them more vivid than real memories are.
 
@@ -28,13 +28,13 @@ It feeds when a false memory runs into a fact that contradicts it. The host suff
 
 ### How it controls a host
 
-Give a grafttome a season in someone and it can walk them anywhere. It has no need to seize the body, because it can change what the host remembers wanting. A host who now "recalls" that the bridge was always meant to be cut will cut it gladly, believing the decision was their own, and will defend the choice for years after.
+After a season a grafttome can persuade its host to go anywhere simply by changing what they remember wanting. A host who now "recalls" that the bridge was always meant to be cut will cut it gladly, believing the decision was their own, and will defend the choice for years after.
 
 This makes a host very hard to spot. They have no glassy stare and no puppet's walk for a watching friend to point to. They are lucid and willful, and they still behave like themselves, while acting on memories that may have been written into them the week before last.
 
 ### Removing it
 
-A grafttome is a living thing, and nothing died to make it, so death-rites and a priest's turning have no effect. It has to be cut out, burned off the spine, or driven loose with the right working.
+A grafttome is a living thing, and nothing died to make it, so death-rites and a priest's turning have no effect. It has to be cut out, burned off the spine, or dislodged by magic.
 
 Removing or killing the parasite does not remove the false memories. They are part of the host's own memory by then, and the host cannot tell them from anything they truly lived. A freed victim still knows their imaginary brother and still believes the old debt was repaid. They will defend each false memory the moment it is questioned, because the grafttome made them certain of it.
 
@@ -42,9 +42,9 @@ The only cure is slow. Someone has to gather outside proof, such as a ledger the
 
 ### Hooks
 
-*The widow's testimony.* A respected magistrate in a labyrinth-settlement has begun ruling by memories no one else shares, such as a contract she "witnessed" or a confession she "heard," and her judgments are sending innocent people to the braziers to be burned. She is not corrupt. A grafttome has been writing testimony into her for a season, and she believes every word of it. Proving the forgery means producing evidence she cannot refute while she still holds the power to rule that evidence forged. The parties who profit from her false verdicts would much prefer the parasite stay exactly where it is.
+*The widow's testimony.* A respected magistrate in a labyrinth-settlement has begun ruling by memories no one else shares, such as a contract she "witnessed" or a confession she "heard," and her judgments are sending innocent people to be burned alive in the sacrificial braziers. She is not corrupt. A grafttome has been writing testimony into her for a season, and she believes every word of it. Proving the forgery means producing evidence she cannot refute while she still holds the power to rule that evidence forged. The parties who profit from her false verdicts would much prefer the parasite stay exactly where it is.
 
-*The brother who never was.* A man hires the party to find his younger brother, taken by slavers years ago. He has the boy's name, his face, and a dozen sharp memories. There was never a brother. A grafttome riding the man has written the entire sibling into him, and it is steering him deeper into the maze's worst quarters on the "search," feeding on his grief each time the world fails to confirm the story. Telling him the truth is cruel, and he may not believe it. If he is left to go on searching, he will keep walking into worse danger until the parasite has used him up.
+*The brother who never was.* A man hires the party to find his younger brother, taken by slavers years ago. He remembers the boy's name and face and can recall a dozen moments with him in vivid detail. The boy never existed. A grafttome planted every memory of him and is steering the search deeper into the worst quarters of the maze. Each time the grieving man finds evidence that contradicts his memories, the parasite feeds on his confusion. Telling him the truth is cruel, and he may not believe it. If he is left to go on searching, he will keep walking into worse danger until the parasite has used him up.
 
 *The confession that spread.* A grafttome has been changing hosts inside a single counting-house, and now three clerks "remember" the same embezzlement, each certain of a slightly different version of it. It never happened. The house is tearing itself apart over a theft with no thief and no missing coin. The parasite is still somewhere in the building, moving from spine to spine, and every host it leaves keeps the false memory and becomes one more witness to the crime.
 
@@ -66,3 +66,5 @@ EDGES (two, one direction; reverses compute): culture/originatedIn → region-zy
 NAME. "Grafttome" — graft (to insert foreign tissue/text; a surgical/parasitic implant = the false record it grafts on) + -tome (the book/record it writes you into). Head `-tome` locked in both ledgers under W9 Batch 5; grep-0 prior; no sibling Wave-9 clash; not retired/at-2. Slug + stat id grep-clean.
 
 STATBLOCK. grafttome-dnd5e, CR 6 (PB +3). INT 17 → +3: Graft/Call save DC = 8+3+3 = 14; spell-attack/Proboscis +5 (DEX 2 + PB 3). hp 104 = 16d8+32 (avg 104; flat 32 = conMod2·16). passivePerception 15 = 10 + perception 5 (WIS2+PB3). saves int +6 (3+3), wis +5 (2+3). skills deception 6 (CHA3+3), history 6 (INT3+3), insight 5 (WIS2+3), perception 5 (WIS2+3). Statlint clean.
+
+PROSE PASS. The old blurb and opening said the parasite fed on certainty. The feeding passage and Feeds on Dissonance (grafttome-dnd5e) specify the strain when facts contradict a false memory. The debt in the first example remains unpaid, though the host remembers repaying it. The later reference to a debt never owed contradicted that example.

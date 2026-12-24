@@ -61,11 +61,11 @@ The sounds are moments from the titan's dreams that can be heard in the waking w
 
 #### The shape on the peaks
 
-The large thing is a piece of the titan's sleeping awareness, given a temporary body by the concentrated dream-energy. It is not truly alive, but it can touch and move things in the physical world. The GM can decide whether it is hostile, curious, or simply confused.
+The large thing is a piece of the titan's sleeping awareness, given a temporary body by the concentrated dream-energy. This body has no life of its own. It can still touch and move things in the physical world. The GM can decide whether it is hostile, curious, or simply confused.
 
 ### Hills of the Moon Goblins
 
-A separate range of hills rises within the southern Foggy Mountains and forms a saddle between the main peaks and the approaches to the Elder Mountains. It is named for the Moon Goblins, a distinct goblin subrace that lives there. They are pale, nearly colorless, and their oversized eyes are adapted to the constant dimness of the fog. They hunt by sound and smell, and they move easily through fog that leaves a human effectively blind.
+A separate range of hills rises within the southern Foggy Mountains and forms a saddle between the main peaks and the approaches to the Elder Mountains. It is named for the Moon Goblins, a distinct goblin subrace that lives there. They are pale, nearly colorless, and their oversized eyes are adapted to the constant dimness of the fog. They hunt by sound and smell. In fog thick enough to blind a human, they move so easily that they seem to see perfectly well.
 
 The goblins claim the hills and the foggy slopes around them. In certain seasons they raid downhill into the valleys for livestock and supplies, and occasionally they take people. The Dalizi presume that captives are put to work, eaten, or worse. Relations range from a tense standoff to open warfare, depending on the year and on how bold particular goblin bands have become.
 
@@ -75,9 +75,10 @@ Deception Creek rises in these hills and flows southeast toward the coast. It va
 
 ### Surrounding country
 
-The Misty Valley lies to the northeast, where the fog drains toward the sea. The Banesnap Hills are to the east, above the Shipwreck Coast. The Hills of Tharoz, on the northwestern side, are the transitional ground toward the Wanderlands. To the southwest, the Marrow Valley is the passage to the western highlands, and it also connects the range to the Elder Mountains in the south.
+The Misty Valley lies to the northeast, where the fog drains toward the sea. The Banesnap Hills are to the east, above the Shipwreck Coast. The Hills of Tharoz lie to the northwest, toward the Wanderlands. To the southwest, the Marrow Valley leads along the western slopes of the Elder Mountains and gives travelers a way into the western highlands.
 
 <!-- author-notes -->
 - The page placed the Hills of Tharoz to the northeast in one passage and to the north in another. The painted map draws them northwest of the range, so they are now northwest.
 - The Geography section gave the fog a natural cause and the GM section said it was not natural. The public text now says only that it looks like ordinary weather.
 - The titan beneath the Thundering Mountains is described in thundering-mountains.md, and the Vetharak in jackal-mountains.md. The dream-harvest station in the Hills of the Moon Goblins is described in hills-of-the-moon-goblins.md.
+- The Marrow Valley route follows the west side of the Elder Mountains as drawn on the map and described in elder-mountains.md.

@@ -39,7 +39,7 @@ An enrolled animal looks the same as it did before, but it walks the same line e
 
 *The thinned herd.* The fallowchronicles along one trade road have grown scarce and skittish. The herders blame wolves, but the kills are too clean and too few for a pack. Something is taking one beast from each muster, the way a person culls. The party has to find out what has learned the drill, and whether hunger is its only reason.
 
-*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the return leg the count is wrong. The heads tally, but there are names on the count that nobody gave, and the beasts those names belong to will not be driven away from the hall's road. To get them clear, the party must have them discharged from the hall's rolls, which have no clause for letting anything leave.
+*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the return leg the drover counts the right number of beasts, but the roll gives some of them names nobody chose. Those animals refuse to leave the road to the hall. To get them clear, the party must have them discharged from the hall's rolls, which have no clause for letting anything leave.
 
 <!-- author-notes -->
 GM answers / authoring record:

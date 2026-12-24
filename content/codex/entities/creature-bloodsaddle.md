@@ -2,7 +2,7 @@
 id: "creature-bloodsaddle"
 name: "Bloodsaddle"
 entityType: creature
-blurb: "A parasite the size of a war-saddle that anchors to a great beast's spine and drugs it docile, then drinks its blood until the host dies at the end of a season."
+blurb: "A war-saddle-sized parasite attaches beside a great beast's spine and sedates it. Over a season it drains the host of blood and kills it."
 tags: ["creature", "wastes", "parasite", "threat"]
 weight: standard
 atmosphere: cursed
@@ -23,27 +23,27 @@ The lunge out of the ground is the only fast thing a Bloodsaddle does. Few peopl
 
 ### The docile host
 
-Through its anchor-mouths the Bloodsaddle floods the host with a heavy narcotic that keeps it calm and slow while the parasite drinks its blood. The drug also dulls the wound, so the host feels none of the draining. A ridden beast stops charging and lets itself be led. It grazes where it is pointed and carries the parasite for leagues without complaint, growing thinner and weaker all the while. A herder who does not know the cause may take the change for a miracle.
+Through its anchor-mouths the Bloodsaddle floods the host with a heavy narcotic that keeps it calm and slow while the parasite drinks its blood. The beast loses interest in its surroundings. The drug also numbs the wound, so the host feels no pain as it loses blood. A ridden beast stops charging and lets itself be led. It grazes where it is pointed and carries the parasite for leagues without complaint, growing thinner and weaker all the while. A herder who does not know the cause may take the change for a miracle.
 
 The wastes raiders of the deep flats know the cause and make use of it. A raider bold enough to approach a chimera with a Bloodsaddle on its back can lead it out of country that should have killed him, and then ride it to war. He has the use of it until the season ends and the blood loss kills it.
 
-When the host drops, the Bloodsaddle comes off the carcass ravenous and looks for the next warm body big enough to take. If no megafauna are near, that can be a mount, a draft-team, or the largest person in reach.
+When the host drops, the Bloodsaddle comes off the carcass ravenous and looks for the next warm body big enough to take. If no megafauna are near, it may take a mount or one of the animals in a draft-team. It can even take the largest person in reach.
 
 ### Cutting it out
 
-The parasite can be cut free while the host still lives. Pry or burn it off the spine early enough, and over the following weeks the beast recovers its strength and its temper. A war-beast saved this way is worth a fortune. If the drain has gone too far, the host will not recover even with the parasite gone, and the rescuers have to put it down and kill a well-fed parasite as well.
+The parasite can be cut free while the host still lives. Pry or burn it off the spine early enough, and over the following weeks the beast regains its strength. By then it is wild and furious again. A war-beast saved this way is worth a fortune. If the drain has gone too far, the host will not recover even with the parasite gone, and the rescuers have to put it down and kill a well-fed parasite as well.
 
 The Bloodsaddle defends its place with a ring of goring barb-limbs and lashes at anyone who comes near the anchor-mouths. The host is too heavily drugged to react, and stands placidly while the parasite is carved off its back.
 
-At least one clan of the deep wastes has stopped killing the parasite. They bleed it, feed it, and crop its drain by hand so that it never drinks its host dry, and a war-beast kept this way stays docile for years. The animal is still being fed on, and now it serves the clan as well. Whether that makes its rider a master or a second parasite is a question the clan does not ask aloud.
+At least one clan of the deep wastes has stopped killing the parasite. They bleed the Bloodsaddle, feed it and limit by hand how much blood it takes from its host. They can keep a war-beast alive and docile for years this way. The clan never discusses whether its riders exploit the animal as much as the parasite does.
 
 ### Hooks
 
 *The gentled bull.* A rogue chimera bull used to wreck the fences of a frontier holding. Now it has gone strangely tame and grazes the commons like an ox, and the people there are delighted. None of them will hear that it is dying, or that the saddle-sized thing on its spine is killing it. When the bull drops, the Bloodsaddle will be loose at the edge of a settlement with no large beast left to take. Someone has perhaps a fortnight to convince the holding, or to act over its objection.
 
-*The raiders' mount.* A deep-wastes raiding band has come out of country no caravan survives, riding a war-chimera with a Bloodsaddle on its back. They are using the docile season to strike and then retreat where no one can follow. They know the chimera is dying and want another host lined up before it drops, so they have started eyeing the draft-giants of the caravans they raid. They cannot control when the chimera will die, and the parasite will be loose among them when it does.
+*The raiders' mount.* A deep-wastes raiding band has come out of country no caravan survives, riding a war-chimera with a Bloodsaddle on its back. While the chimera is tame, they can raid and retreat into country where no one can follow them. They know the chimera is dying and want another host lined up before it drops, so they have started eyeing the draft-giants of the caravans they raid. They cannot control when the chimera will die, and the parasite will be loose among them when it does.
 
-*The clan that crops it.* Word comes of a wastes clan whose elders ride the same war-beasts for years without the beasts ever failing. A beast-buyer wants the secret, and does not understand that it is a Bloodsaddle kept alive by hand on a living mount. The clan will not sell the method, which is half butchery and half husbandry, and is forbidden everywhere it is understood. Learning it means living among the clan while they tend the parasites. Anyone who does must then decide whether to carry the craft out of the wastes or let it die with them.
+*The clan that crops it.* Word comes of a wastes clan whose elders ride the same war-beasts for years without the beasts ever failing. A beast-buyer wants the secret, and does not understand that it is a Bloodsaddle kept alive by hand on a living mount. The method takes the skills of both a butcher and a herder. The clan will not sell it, and the practice is forbidden everywhere people know how to do it. Learning it means living among the clan while they tend the parasites. Anyone who does must then decide whether to carry the craft out of the wastes or let it die with them.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -56,9 +56,9 @@ LORE-COMPLICATION (load-bearing, §lore-complication). Rule: it sedates and ride
 
 WHY HERE. originatedIn region-the-wastes — buried in the hardpan; rides the wastes' chimeric megafauna and crossing draft-beasts. Canon consumed: region-the-wastes ("horrible chimeric beasts," open killing flats; scout §4A). No daemon, no strand, no planar/resurrection claim. The narcotic-sedation and blood-drain are mundane biology.
 
-DEDUP / WHAT IT IS NOT (the batch's two parasites must read as different beasts; full "Not the lesser borers" section in body):
-- NOT my own B6 #1 (Rustquill): that is a TINY, RANGED brood/blight VECTOR that infests many small hosts and spreads a contagion (a host is just a nursery). Bloodsaddle is LARGE, an ambush blood-DRINKER, takes ONE huge host, spreads nothing, drinks for a season. Opposite scale, method, and lever — the brief's required "tiny ranged blight-spitter vs large ambush blood-drinker" split, stated explicitly in prose.
-- NOT the smaller wastes BORERS (W10-2 Blightauger, CR7 lurker parasite, by role): those drill in and stay small and hidden; Bloodsaddle rides openly on the spine of a megafauna and sedates it. Different scale (CR12 vs 7) and method.
+DEDUP / WHAT IT IS NOT (the batch's two parasites must read as different beasts; comparison recorded here because the body has no "Not the lesser borers" section):
+- NOT my own B6 #1 (Rustquill): that is a TINY, RANGED brood/blight VECTOR that infests many small hosts and spreads a contagion (a host is just a nursery). Bloodsaddle is LARGE, an ambush blood-DRINKER, takes ONE huge host, spreads nothing, drinks for a season. Opposite scale, method, and lever — the brief's required "tiny ranged blight-spitter vs large ambush blood-drinker" split, recorded here.
+- NOT the wastes BORERS (W10-2 Blightauger, CR7 lurker parasite, by role): creature-blightauger.md describes an exposed body trailing down the flank, with only the boring-head and anchor-plates embedded; Bloodsaddle rides openly on the spine of a megafauna and sedates it. Different danger (CR12 vs 7) and method.
 
 FOOD-WEB CROSS-REFERENCE. Prime hosts are the wastes megafauna keystone (W10-2 Barrowtusk, CR8, named as "a barrow-tusked grazer") and rogue chimera bulls. A ridden, wasting apex is exactly what B6 #3 (Glarepace) packs trail and what B6 #1 (Rustquill) infests (the foundering-host hook is shared three ways). Scavengers (W10-2 Bonegorge by role) gather when the drained host finally drops.
 

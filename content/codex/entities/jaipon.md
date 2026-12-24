@@ -17,9 +17,9 @@ The ruined fortress-city of Jaipon stands at the edge of Blisterswamp, its tower
 
 The Jaipon Confederacy was a political alliance of seven city-states that controlled the western Krell Lands for nearly four centuries before the Consumption. Jaipon was its administrative capital, where the Council of Seven met and the alliance kept its collective treasury.
 
-The confederacy's founders chose the site for its defenses. Blisterswamp protected the western approaches, and dense jungle made it hard to bring an army from any other direction. Behind those stood the city's own walls and towers. For generations this was enough to keep human enemies out.
+The confederacy's founders chose the site for its defenses. Blisterswamp protected the western approaches, and dense jungle made it hard to bring an army from any other direction. The city also had walls and towers. For generations these defenses kept conventional armies out.
 
-The Krell came from the north, a direction the confederacy's defenses weren't designed to handle. The other six cities fell first, and their refugees fled to Jaipon. The fortress-city held for three years, its walls protecting a swelling population of survivors, before the insects found a way through. No one is known to have escaped, so there is no account of the final days.
+The Krell came from the north, a direction the confederacy's defenses weren't designed to handle. The other six cities fell first, and their refugees fled to Jaipon. The fortress-city held for three years, its walls protecting a swelling population of survivors, before the insects found a way through. No one escaped to tell what happened in the final days.
 
 ### The ruins
 
@@ -66,5 +66,5 @@ Yuki's records list the expedition as "presumed lost to interior hazards." The r
 <!-- author-notes -->
 - The three explanations for the Krell patrols were unattributed speculation. They now belong to the border-watchers at Yuki, who are named in the Krell Lands page.
 - "Radio contact (via Aether communication devices)" is now contact through Aether communication devices, because Alaria has no radio.
-- Unsettled: this page says no expedition has returned with confirmed entry. The Krell Lands page says no one has entered and returned "in over a century," which implies that someone once did.
+- The Chimean expedition entered but never returned. This fits both the absence of a returning expedition with proof of entry and the statement in the Krell Lands page that no one has entered and returned "in over a century." Neither account records a successful return.
 - No answer is recorded yet for how the Krell got into Jaipon, what happened in its final days, why they patrol the walls and stay outside, or what killed the Chimean expedition.

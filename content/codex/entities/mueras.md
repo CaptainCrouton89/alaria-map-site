@@ -17,11 +17,11 @@ review:
   action: keep
   notes: "Mueras: merchant-king oligarchy on fragmented western coast; Labyrinth Sound, Corpse Bay, Kaspion death-curse, Council of Seven. Rich and specific. Region-type sub-state of Westrim; warrants own deep-drill worker for its members."
 ---
-Mueras is the westernmost state of Rimihuica. Its coastline is broken into cliff-walled islands, treacherous channels, and hidden harbors, and a captain who does not know the waters needs a pilot to get through them. The families who control the pilots control the trade, and that made them rulers. They are called merchant-kings, and the seven greatest houses govern together through a council in the city of Bazz.
+Mueras is the westernmost state of Rimihuica. Its coastline is broken into cliff-walled islands, treacherous channels, and hidden harbors, and a captain who does not know the waters needs a pilot to get through them. The families who run the pilot guilds collect fees from ships passing through their waters. Control of the sea trade made these families the merchant-kings of Mueras. The seven greatest houses govern together through a council in the city of Bazz.
 
-The coast runs roughly 400 miles north to south, from the Mueras Highlands and the Hammer Coast to the peninsula called the Beak of Mueras. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the eastern reaches: the Taflex Forest, Grimreach, and the Darkened Coast, where the light never reaches full strength. The Agreben Sea lies to the south and west, and Mueran influence ends at North Agreben island.
+The coast runs roughly 400 miles north to south, from the Mueras Highlands and the Hammer Coast to the peninsula called the Beak of Mueras. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the eastern reaches: the Taflex Forest, Grimreach, and the Darkened Coast, where the light never reaches full strength. The Agreben Sea lies to the south and west. Mueran influence ends in the northern waters of that sea, called North Agreben.
 
-Visitors remember the cities carved into the cliff faces, the difficult sailing, and how much money moves through the ports in spite of it. They also remember the dead. When rebels overthrew the tyrant King Kasper, he killed everyone in Kaspion, his capital, with a death-curse that bound their ghosts to the city. The curse did harm well beyond Kaspion. The drowned already washed ashore in nearby Corpse Bay, and since Kasper's fall the bay has grown worse.
+Visitors remember the cities carved into the cliff faces, the difficult sailing, and how much money moves through the ports in spite of it. In Kaspion, the old capital, the dead still walk the streets. When rebels overthrew the tyrant King Kasper, he cast a death-curse that killed everyone in the city and bound their ghosts there. The drowned had long washed ashore in nearby Corpse Bay, but the curse made the bay more dangerous. The major ports keep their crematoriums burning day and night to dispose of the bodies before they rise again.
 
 ### Walker Depths
 
@@ -31,11 +31,11 @@ Nobody has learned where they are going, and few sailors care to find out. Ships
 
 ### The Hammer Coast
 
-The Hammer Coast is the northern shore of Mueras, running from Cursius in the northwest to the Tarns in the northeast. It takes its name from the twin fortress-ports of North Hammer Point and South Hammer Point, which control the sea approaches from the north. House Hammren has held this coast for six generations. It is the easiest part of Mueras to defend, and Kasper's curse has touched it least.
+The Hammer Coast runs along the northern shore of Mueras to the Tarns in the northeast. At the northwestern corner of Mueras the coast turns south toward Labyrinth Sound. The Hammer Coast takes its name from the twin fortress-ports of North Hammer Point and South Hammer Point, which control the sea approaches from the north. House Hammren has held this coast for six generations. It is the easiest part of Mueras to defend, and Kasper's curse has touched it least.
 
 #### Cursius
 
-Cursius is a small port town at the northwestern corner of Mueras, where the coast turns south toward Labyrinth Sound. It was a significant trading post until Kasper centralized power at Kaspion. Now most of the ships that stop here are sailing around the north to avoid the Sound entirely.
+The ruins of the small port of Cursius lie off the northwestern coast of Mueras, in the Islands of Gold. It was a significant trading post until Kasper centralized power at Kaspion. Now most of the ships that stop here are sailing around the north to avoid the Sound entirely.
 
 ### Mueras Highlands
 
@@ -47,15 +47,15 @@ The Highlands are sometimes called "the commons" because no merchant-king has bo
 
 The Dustwind Plateau is the arid interior of Mueras, a high tableland between the wealthy coast and the eastern reaches. Few settlements survive on it. Caravans cross it to avoid the sea route around the Beak, but water is scarce and the dust storms can strip flesh from bone.
 
-The plateau is named for its wind, which rarely stops and carries fine dust off the surface. Locals say the dust also carries whispers from the dead of Kaspion. Many of the sounds are only wind passing through rock formations, but some of them are the dead, and a traveler has no easy way to tell which is which.
+The plateau takes its name from the constant wind that lifts fine dust off the ground. Locals say the dust also carries whispers from the dead of Kaspion. Many of the sounds are only wind passing through rock formations, but some of them are the dead, and a traveler has no easy way to tell which is which.
 
 ### The haunted zone
 
-Kasper's death-curse fell heaviest on the stretch of coast from Kaspion south to Port Perith. Trade still passes through, because there is too much money in it to stop. Crews approach with caution and leave as soon as their business is done.
+Kasper's death-curse fell heaviest on the stretch of coast running west from Kaspion toward Port Perith. The port itself lies just outside the haunted zone. Trade still passes through, because there is too much money in it to stop. Crews approach with caution and leave as soon as their business is done.
 
 ### The Beak of Mueras
 
-The Beak is the southern peninsula, curving southwest toward North Agreben island. It is the poorest region of Mueras. People live by fishing, by running ferries to the southern islands, and by farming the rare patches of arable soil. No merchant-king family has claimed the Beak, because there is too little profit in it to support the way they live.
+The Beak is the peninsula at the southern end of Mueras, with North Agreben to the east. It is the poorest region of Mueras. People live by fishing, by running ferries to the southern islands, and by farming the rare patches of arable soil. No merchant-king family has claimed the Beak, because there is too little profit in it to support the way they live.
 
 ### Taflex Forest
 
@@ -65,10 +65,13 @@ The deeper Taflex is Yngli territory. The communities here are descended from pe
 
 #### Eddiwood
 
-Eddiwood is a lumber town at the forest's western edge, where the Taflex meets the plateau. Logs are processed here, then floated down seasonal streams toward Port Echo or hauled overland to Bazz. It is a rough, practical town with no interest in merchant-king politics, and it sells to whoever pays.
+Eddiwood processes timber from the Taflex. The town stands on the western edge of Deadwood, just inland from Port Echo on the Beak. From here the lumber is floated down seasonal streams toward Port Echo or hauled overland to Bazz. Eddiwood is a rough, practical town with no interest in merchant-king politics, and it sells to whoever pays.
 
 <!-- author-notes -->
 - The page used to say "the Hammer family" held the Hammer Coast. It now says House Hammren, the name used on the pages for the Hammer Points, Labyrinth Sound, the Tarns, Sal'emri Bay and the Dustwind Plateau.
 - The voices on the plateau were left as a dispute between locals and unnamed scholars. The page now matches `dustwind-plateau`: many are wind, and some are the dead of Kaspion.
 - The Highlands were called "the one part of Mueras no merchant-king has bothered to claim," but this page says the Beak is unclaimed too. "The one part" is cut here.
 - Open: no recorded answer for where the walkers in the Walker Depths are going.
+- The map marks Cursius as a ruin on an islet, in agreement with `cursius.md`. The port's history and its use as a stop by ships avoiding Labyrinth Sound remain. The mainland coast turns south well to the east of the ruins.
+- North Agreben is the stretch of sea east of the Beak on the map and in `north-agreben.md` and `agreben-sea.md`, not an island to the southwest. The map also puts Port Perith west of Kaspion; `port-perith.md` places the port just outside the haunted zone.
+- The map puts Eddiwood in Deadwood on the Beak, not on the edge of the Taflex. Its role in the Taflex timber trade is unchanged. The plateau wind is constant in `dustwind-plateau.md`.

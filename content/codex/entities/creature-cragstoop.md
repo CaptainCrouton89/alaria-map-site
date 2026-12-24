@@ -2,7 +2,7 @@
 id: "creature-cragstoop"
 name: "Cragstoop"
 entityType: creature
-blurb: "A high-soaring raptor of the Bellowing peaks that ballasts itself on swallowed sky-stone and drops the shards on whatever it hunts far below."
+blurb: "A raptor of the Bellowing Mountains that stays aloft by swallowing sky-stones and hunts by dropping them on its prey."
 tags: ["creature", "mountain", "flyer", "sky-stone", "artillery"]
 weight: standard
 atmosphere: dangerous
@@ -19,13 +19,13 @@ A cragstoop is a bird of prey the size of a fishing boat that hunts by dropping 
 
 ### How it stays up
 
-The cragstoop is held up by the sky-stones in its crop. Sky-stones break off the underside of the Astral Plane in its great quakes and fall into the world, then float back up, because their weight runs backward. The small, light ones never rise far. They drift in a low band a few hundred feet over the peaks, and the cragstoop swallows them there.
+The cragstoop is held up by the sky-stones in its crop. Great quakes break sky-stones off the underside of the Astral Plane. The stones fall into the Material Plane, where they are buoyant enough to float back up. The small, light ones never rise far. They drift in a low band a few hundred feet over the peaks, and the cragstoop swallows them there.
 
-It trims this load of stone against its own weight, the way a sky-ship hangs beneath its lift-stone, so even a creature this large can loaf on a thermal for half a day without a wingbeat. Once it has dropped its stones it must climb on muscle until it can gulp more. It feeds only from the low band. The dense stones that reach as high as the stars belong to the Xaphriel, and a cragstoop never flies that high.
+The bird swallows enough stone to support its own weight, much as a sky-ship hangs beneath its lift-stone. It can ride a thermal for half a day without a wingbeat. Once it has dropped its stones, it has to beat its wings to climb back to the low band for more. The densest stones rise as high as the stars and are often home to Xaphriel. A cragstoop stays on the Material Plane and never flies that high.
 
 ### The drop
 
-To hunt, a cragstoop climbs above its quarry, perhaps a mountain sheep or a mule strung on a switchback, and voids a stone. A single shard let go from a few hundred feet hits like a sling-bolt and does not stop at the first thing it strikes. The bird uses its talons only once the prey is down.
+To hunt, a cragstoop climbs above its quarry, perhaps a mountain sheep or a mule picking its way up a switchback, and drops a stone from its crop. A single shard let go from a few hundred feet hits like a sling-bolt and does not stop at the first thing it strikes. The bird waits until its prey is down before it dives to seize it in its talons.
 
 A cornered or frightened cragstoop empties its whole crop at once, and the falling stones flatten what is under them. The shards bury themselves, then work loose and float back up out of the holes they punched.
 
@@ -35,19 +35,19 @@ The moment of danger comes before anything falls, when the bird's shadow crosses
 
 The Bellowing Mountains are volcanic, and the titans riddled them with hollow forge-galleries. The Fengruk dwarves hammer in those galleries day and night, and the rumble of that work gives the mountains their name. Cragstoops hunt the dwarves' flocks and drop stones on their open forge-yards.
 
-The dwarves hunt them back, partly for what they carry. Lift is the costliest thing in the sky-trade, dearer than the steel the Fengruk are famous for, and a crop full of low-band sky-stone is lift that nobody had to mine or buy. A hunter has to cut the stones out of the carcass before they work loose and float away. One downed cragstoop pays for the dozen mules it killed during the hunt.
+The dwarves hunt the birds in turn. Sky-stone keeps sky-ships aloft and costs more than anything else in the sky-trade, even the steel the Fengruk are famous for. A hunter can recover whole sky-stones from a cragstoop without having to mine or buy them. One downed bird pays for the dozen mules it killed during the hunt.
 
-A cragstoop hit hard enough to die voids its load on the way down, so a crew bringing one in over a worked slope has to stay out from under it. The noise is a second danger. A full drop crashing onto a still slope can rouse a skelter, and more than one cragstoop has lost its kill under a slide of roused scree before it could land on the carcass.
+Hunters on the slopes where the dwarves work have to keep clear of a falling cragstoop because it drops stones as it dies. Once the bird hits the ground, the hunters have to cut open its crop and recover the remaining stones before they work loose and float away. A full drop can be loud enough to wake a skelter, a slope of loose stone that slides toward the sound. More than one cragstoop has lost its kill under a slide before it could land on the carcass.
 
-Sky-traders sometimes confuse the cragstoop with the sunkite, a grazer of the high astral currents that rasps stone for food and carries milled grit in its gut, which smiths buy as filings. A sunkite endangers a ship by grazing on its lift-stone. A cragstoop never leaves the Material side and eats meat, so it ignores a ship's lift-stone and hunts the people.
+A cragstoop approaching a sky-ship ignores the lift-stone and hunts the crew for meat. Sky-traders sometimes mistake the bird for a sunkite, a grazer of the high astral currents that cannot tell a ship's lift-stone from any other rock. A sunkite will rasp the stone down to grit for food. Smiths buy the grit from its gut as filings.
 
 ### Hooks
 
-*The shadow over the World Forge.* A cragstoop has taken to working the open yards of Sildraz, and the Fengruk want it dead. It has learned the reach of their bolt-throwers and drops from just past it. The bounty is large, but the dwarves also want the crop recovered before the freed stones float off the carcass, and they want the bird brought down where its dying salvo will miss the smelters.
+*The shadow over the World Forge.* A cragstoop hunts in the open yards of Sildraz. It has learned how high the Fengruk bolt-throwers can shoot and drops stones from just out of range. The dwarves offer a large bounty to kill it. The hunters have to bring the bird down far enough from the smelters that the stones it drops as it dies will miss them. They also have to recover its crop before the remaining stones float away.
 
-*The lift-stone shortcut.* Cheap low-band sky-stone has started turning up in a port that should have none, and the lift-merchants are losing their shirts to it. Someone has found a cragstoop eyrie, on a ledge that should be impossible to climb, and is robbing the crops there, selling the most expensive thing in the sky for the cost of the climb. One merchant house wants to find the source. Another wants to find the climber.
+*The lift-stone shortcut.* Cheap low-band sky-stone has started turning up in a port that should have none, and the lift-merchants are losing money. Someone has found a cragstoop eyrie on a ledge that should be impossible to climb. The climber steals stones from the birds' crops and can afford to sell them cheaply because the climb is the only cost. One merchant house wants to find the source. Another wants to find the climber.
 
-*The bird that learned the road.* A cragstoop drops on every crossing of a Fengruk ore-road. The dwarves cannot reroute, because it is the only road off that shoulder of the mountain. They cannot afford guards either, with their purses gone to forge-debt and the range's endless quarrels over who owes whom heat. They will pay in work instead of coin: a season of the World Forge for a crew that ends the bird.
+*The bird that learned the road.* A cragstoop drops stones on travelers every time they use a Fengruk ore-road. It is the only road off that shoulder of the mountain. The dwarves have spent their money on debts at the forges and on disputes over who must supply heat to whom. They have nothing left for guards. For the crew that kills the bird, the dwarves will do a season's work at the World Forge.
 
 <!-- author-notes -->
 GM answers:
@@ -65,3 +65,4 @@ ROLE/STAT: CR10 PB+4: HP 147 = 14d12+56 (con +4 → F=56 ✓); saves dex 7/con 8
 EDGE (one, outward, verified): cosmology/attunedTo → magic-sky-stone (confirmed). Truest edge — its flight and its weapon both ARE sky-stone. Reverse not authored; prose names Bellowing Mtns / Fengruk / Sildraz / Xaphriel / sunkite / skelter for auto-link.
 
 VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of-three triads, no AI-vocab; hooks *italic titles*, quest-givers unnamed.
+- PROSE PASS. A dying bird drops stones on the way down. The old wording implied it always emptied the crop, leaving nothing for hunters to cut out. The World Forge hook, the salvage account and Sky-Stone Ballast allow stones to work loose after death, so the amount dropped is unspecified. In "The lift-stone shortcut," the stones come from the birds' crops. The original put them in "the crops of its kills," though it is the cragstoop that swallows sky-stone. The hunting restriction applies to diving to seize prey, not to all Talon attacks. The sky-stone page says the high stones are often inhabited by Xaphriel, not that all belong to them.

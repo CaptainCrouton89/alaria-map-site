@@ -27,7 +27,7 @@ Shallow-draft vessels can navigate the entire length. Deeper ships can travel th
 
 ### The name
 
-Before Orange Flake made Gnotobi rich, the river was called the Evioli, the same word that gives the surrounding dunes their name. Usage shifted within a generation of the drug trade's emergence. Now everyone calls it the Golden River, and the old name survives only in academic texts.
+The only record of the river's old name survives in academic texts. They call it the Evioli, the same name the surrounding dunes still bear. Within a generation of the start of the Orange Flake trade, everyone was calling it the Golden River.
 
 The new name comes from the money. Each cargo of Orange Flake is worth a fortune by the time it reaches foreign markets. The water also takes on an orange tinge at times near Gnotobi, stained by runoff from the algae-rich lake.
 
@@ -53,10 +53,13 @@ The Harvest Council has standing bounties on known river pirates. The Goldwatch 
 
 Small settlements cluster along the lower Golden River where it approaches Turquish Bay. Their people farm the irrigated land along the banks, fish, and provide services to passing traffic.
 
-None of these villages are large. They pay nominal taxes, but to no one in particular, and they stay carefully neutral between Gnotobi and the powers that covet it. They prosper quietly from the drug trade and pretend not to notice it.
+None of these villages are large. They pay very little tax and have no regular collector. They stay carefully neutral between Gnotobi and the powers that covet it. They prosper quietly from the drug trade and pretend not to notice it.
 
 ### The River Road
 
-A track called the River Road follows the Golden River from Orangeport to Gnotobi. No one in particular maintains it, and constant use is mainly what keeps it passable.
+A track called the River Road follows the Golden River from Orangeport to Gnotobi. No one is responsible for its upkeep. The track stays passable mostly because so many people use it.
 
 Walking the River Road takes roughly a week. Riding cuts that to three or four days, about the same as a cargo boat heading downstream. People take the road when they want to avoid the water, can't afford passage, or need to move faster than a slow stretch of river traffic allows.
+
+<!-- author-notes -->
+- The page gave three to five days downstream by boat and three to four on horseback, so riding can match or beat a slow boat. Gnotobi and Orangeport are the only major settlements on the river, which also serves smaller villages. Evioli is the name in academic texts, consistent with the loss of local memory described in gnotobi.md.

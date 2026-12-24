@@ -2,7 +2,7 @@
 id: "3716"
 name: "Castle Alexandr"
 entityType: ruins
-blurb: "An empty fortress of dark stone above the shipping channel to Bonnetaz. Nothing inside it decays, and no one who tries to hold it lasts more than a few weeks."
+blurb: "Empty fortress of dark stone above the shipping channel to Bonnetaz. Food never spoils here, and recent occupants have all gone within weeks."
 coordinates: [199.56, 380.13]
 zoomLevel: 5
 tags: ["poi", "fortress", "ruins"]
@@ -26,11 +26,11 @@ The castle is empty but undamaged. Salt air should have corroded the gates and c
 
 Visitors report that the interior is spotlessly clean, without dust, debris, or any sign of animals. The furniture is still in place, as if the occupants had stepped out moments ago. Food left in the kitchens does not rot, and the water in the cisterns stays fresh.
 
-People who try to sleep within the walls dream of drowning, of darkness, and of something vast waiting patiently beneath the sea. Some leave at once, and most are gone by morning. A few are never seen again.
+People who try to sleep within the walls dream of drowning, of darkness, and of something vast waiting patiently beneath the sea. Some leave at once, and most are gone by morning. A few never leave the castle.
 
 ### Control of the channel
 
-The promontory commands the main shipping channel between the Gindrik Sea and the approach to Bonnetaz. Any power that held the castle could blockade Kuzagt trade, so the Kuzagt make sure that nobody holds it. They patrol the waters nearby, discourage explorers, and spread stories about the castle's dangers. The stories are true.
+The promontory commands the main shipping channel between the Gindrik Sea and the approach to Bonnetaz. Anyone who held the castle could blockade Kuzagt trade through the channel. The Kuzagt make sure the castle stays empty. They patrol the waters nearby, discourage explorers, and spread true stories about the dangers inside the castle.
 
 From time to time an ambitious captain or a group of desperate refugees claims the castle as a base. The Kuzagt do not interfere with them, because they have learned that they only need to wait. The new occupants are gone within weeks, and sometimes within days.
 
@@ -38,4 +38,7 @@ From time to time an ambitious captain or a group of desperate refugees claims t
 
 The cellars run deeper than the rock of the promontory should allow. Explorers who have gone down report passages with no end that they could find, opening into larger and larger chambers. The deepest chamber anyone has reached was found by a Kuzagt expedition. It lies hundreds of feet below sea level and has seawater in it. The survivors of that expedition refused to discuss what else they found.
 
-Something lives in the depths, though it may be asleep. The Kuzagt have sealed the cellar entrance with salt, bone, and old magic. They check the seals regularly, and so far the seals are intact.
+Something lives in the depths. It may be asleep, or it may be waiting. The Kuzagt have sealed the cellar entrance with salt, bone, and old magic. They check the seals regularly, and so far the seals are intact. As long as the castle stands and the seals hold, the Kuzagt see no reason to do more.
+
+<!-- author-notes -->
+- The map shows the castle overlooking the channel to the Strymün Isles, with other shipping routes reaching Bonnetaz from the south. A blockade from the castle could stop trade through the channel.

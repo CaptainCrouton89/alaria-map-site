@@ -20,11 +20,11 @@ review:
   action: keep
   notes: "Large western forest of Wycendeula, ulvsjael territory; coords [83,507] match W-center. Coherent. NOTE duplicate of 3905 Filvrae Sylvrym (same concept, typo variant)."
 ---
-Fylvrae Sylvrym covers the western half of Wycendeula and is one of the largest continuous forests in Alaria. It runs roughly 700 miles north to south, and 600 miles from the Bay of Wolves to the Kilbyurn Mountains. There are no roads or settlements in it, and no route through it is safe. The ulvsjael hold all of it, and they hunt the people who come in.
+Fylvrae Sylvrym covers the western half of Wycendeula and is one of the largest continuous forests in Alaria. It runs roughly 700 miles north to south, and 600 miles from the Bay of Wolves to the Kilbyurn Mountains. There are no roads or settlements in it, and no route through it is safe. The ulvsjael control the forest and hunt people who enter it.
 
 ### Under the canopy
 
-The whole forest is old growth. Most of the trees are thousands of years old, and some of the heartwood oaks were standing before the God War. The canopy is so thick that the ground stays in twilight all day, except along the rivers and in the occasional clearing where something massive has fallen.
+The whole forest is old growth. Many trees are thousands of years old, and some of the heartwood oaks were standing before the God War. The canopy is so thick that the ground stays in twilight all day, except along the rivers and in the occasional clearing where something massive has fallen.
 
 Centuries of shade have kept the undergrowth low, so most of the forest is easy enough to walk through. Fungi, moss, and ferns cover the ground. The air smells of wet earth and rot. A sharp green smell of crushed fern means something large has passed by recently.
 
@@ -32,19 +32,19 @@ Deer, boar, and smaller game are plentiful, but they are wary and hard to approa
 
 ### The ulvsjael
 
-Nearly a dozen nomadic packs roam Fylvrae Sylvrym, more ulvsjael than live together anywhere else in the world. They are born as they are. Their ancestors drank the blood of Ulvma, Gaea's wolf-daughter, when she fell fighting the titan Hykravones about 13,500 years ago, and the change has passed from parent to child ever since. The werewolves of northern Alaria are a different thing: they were transformed by a curse and are stuck between two forms.
+Nearly a dozen nomadic packs roam Fylvrae Sylvrym, more ulvsjael than live together anywhere else in the world. They inherit the ability to take wolf form. Their ancestors drank the blood of Ulvma, Gaea's wolf-daughter, when she fell fighting the titan Hykravones about 13,500 years ago, and the change has passed from parent to child ever since. The werewolves of northern Alaria are a different thing: they were transformed by a curse and are stuck between two forms.
 
 The ulvsjael of this forest spend most of their lives as massive wolves, and they hunt together in silence. They take human form only when an emergency forces the packs to hold a council. Human shape feels wrong to them, like wearing a costume, so they keep these councils short.
 
-A pack has between thirty and a little over a hundred members. Some are content with the hunting grounds they have, while others take land from their neighbors whenever they see a chance. Borders shift constantly through skirmishes and bargaining, and within a generation the strongest pack is usually a different one.
+A pack has between thirty and a little over a hundred members. Some are content with the hunting grounds they have, while others take land from their neighbors whenever they see a chance. Skirmishes and bargaining constantly shift the borders. The balance of power changes with each generation.
 
-There is a rumor that some packs have been breeding with the cursed werewolves of the north. The packs are supposed to want more power from it, and perhaps children who could pass unnoticed among humans. Nobody who went looking for proof has come back.
+There is a rumor that some packs have been breeding with the cursed werewolves of the north. The aim would be to give their children the magic of the curse as well as the power they already inherit. Perhaps the packs hope those children could pass unnoticed among humans. No one has lived to bring back proof.
 
 ### Buried skystones
 
 Hundreds of skystones lie under the forest floor. They are fragments of the Astral Plane that came down in an ancient cataclysm, and thousands of years of fallen leaves and roots have buried them. One stone can sell for enough gold to buy a merchant ship.
 
-The ulvsjael have no use for skystones and do not trade them. They leave them in the ground, and they kill people who come to dig because those people are in their territory. Now and then a treasure hunter gets out with a stone. Far more of them vanish. A traveler who is only lost is in the same danger, because the packs hunt every intruder.
+The ulvsjael have no use for skystones and do not trade them. They leave them in the ground, and they kill people who come to dig because those people are in their territory. Now and then a treasure hunter gets out with a stone. Far more of them vanish. The packs will hunt a lost traveler as readily as a thief.
 
 ### Rivers
 
@@ -64,11 +64,11 @@ Travelers crossing Wycendeula go around. They can follow the coast along the Bay
 
 Heavy snow falls in deep winter, muffling sound and covering trails. The cold does not trouble the packs, but it slows their prey, so they hunt more. Fighting between packs is also at its worst then, because each one pushes into its rivals' land while the rivals are away hunting.
 
-Faesummer is the long warm phase when Aurus, the White Sun, drifts close to the world and its light grows stronger. In Fylvrae Sylvrym the canopy seems to thin, although the trees have lost no leaves, and shafts of intense light reach the ground. The ulvsjael retreat to the deepest shade and hunt only at dawn and dusk. The light is also why they avoid the eastern plains, where there is no cover from it.
+Faesummer is the long warm phase when Aurus, the White Sun, drifts close to the world. Light magic grows stronger across Alaria. In Fylvrae Sylvrym the canopy seems to thin, although the trees have lost no leaves, and shafts of intense light reach the ground. The ulvsjael retreat to the deepest shade and hunt only at dawn and dusk. Their sensitivity to the light may also explain why they avoid the eastern plains, where there is no cover from it.
 
 ### Crossing the forest
 
-Go around if there is any way to do it. A party that has to cross should stay close to water but off the banks, and travel light and fast, because supplies attract attention. The best times to move are dawn and dusk, when the packs are least active. During Faesummer those are the hours when they hunt.
+Go around if there is any way to do it. A party that has to cross should stay close to water but off the banks, and travel light and fast, because supplies attract attention. Except during Faesummer, the safest times to move are dawn and dusk, when the packs are least active. During Faesummer those are their hunting hours.
 
 A hunting pack makes no sound until its prey is trapped. Anyone who hears wolves close by is already surrounded, and can only hope the pack is not hungry.
 
@@ -77,3 +77,4 @@ Leave the skystones alone. A pack may let a small party go if it looks harmless 
 <!-- author-notes -->
 - Ulvsjael origin corrected. This page used to call Ulvma Gaea's wolf son and give the line "millions of years." The locked races canon makes Ulvma the wolf-mother and the one daughter of the sacred three, and `race-ulvsjael` and `era-hykravones` start the people at the Last Line (10,210-10,209 BSD, roughly 13,500 years ago).
 - Faesummer is described as in `event-faesummer`: a phase of Aurus's drift, not a season of the calendar year.
+- The packs control the forest but avoid Deadman's Lake and the Citadel (deadman-s-lake-3942.md and carcass-hills.md). The changing balance of power allows for the long growth of Bjorkin's pack in bjorkin-s-den.md. The light on the plains remains a possible explanation. Faesummer is the exception to the advice on travel because it limits hunting to dawn and dusk. A thief may escape undetected; a pack that sees the theft will not grant passage.

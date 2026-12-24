@@ -23,11 +23,11 @@ The Face runs roughly 80 miles along the boundary between the glaciers to the so
 
 The cliffs rise 600-800 feet above the glacier and are nearly vertical in most places. Deep horizontal cracks make the rock look like stacked layers. Vertical fissures cut across them, widened by thousands of years of freezing and thawing.
 
-The titan's face is at the center, seen in profile and visible from miles away on a clear day. It has a jutting brow, a hollow eye socket, a straight nose, thin lips and a strong chin. The features are too precise to be chance and too weathered to look carved. They point north, toward the tundra.
+On a clear day the titan's face is visible in the center of the cliff from miles away. It looks like a human face in profile. It has a jutting brow, a hollow eye socket, a straight nose, thin lips and a strong chin. The features are too precise to be chance and too weathered to look carved. They point north, toward the tundra.
 
 ### Velkoreth the Watchful
 
-Titans were colossal beings that walked Alaria before the God War. Nabuhe oral histories describe the last days of this one. Velkoreth fled south at the height of the God War, chased by forces that no longer exist, and was killed in battle here. Magical cold froze the body where it fell against the volcanic rock, and that cold still radiates from the bones. The skull and upper torso have since petrified and fused with the cliff.
+Titans were colossal beings that walked Alaria before the God War. Nabuhe oral histories describe the last days of this one. Velkoreth fled south at the height of the God War, chased by forces that no longer exist, and was killed in battle here. Magical cold froze the body where it fell against the volcanic rock, and that cold still radiates from the bones. The skull and upper torso fused with the basalt, and both look as though they have turned to stone.
 
 Velkoreth's heart is still decaying, very slowly, deep inside the mountain. Its life force seeps out and crystallizes as Frostfire, the fuel the Nabuhe harvest and the only dependable heat in Venalthier. The supply is finite. When it runs out, Velkoreth will be fully dead. Until then the titan is frozen partway between life and death.
 
@@ -35,7 +35,7 @@ The Nabuhe have the Frostfire by a pact their ancestors made. In return they wat
 
 ### The Eye
 
-The eye socket is a hollow about 100 feet across, and the titan's eye is still in it, partly liquid. Visitors find a warm pool. The fluid of the eye has mixed there with meltwater and with tears that still seep from ducts in the surrounding bone. The warmth comes from the same slow decay that makes Frostfire, and the eye itself is still alive.
+The eye socket is a hollow about 100 feet across, and the titan's eye is still in it, partly liquid. Visitors find a warm pool. The vitreous fluid inside the eye has mixed there with meltwater and with tears that still seep from ducts in the surrounding bone. The warmth comes from the same slow decay that makes Frostfire, and the eye itself is still alive.
 
 Anyone who drinks from the Eye receives fragments of Velkoreth's memories. The titan was called the Watchful because it observed everything, and it had been gathering knowledge for thousands of years before the God War. A drinker might see an ancient battle, the rise and fall of a civilization, or the faces of beings that no longer exist. Many are overwhelmed. Some come away speaking languages no one recognizes, or describing places that are gone.
 
@@ -57,4 +57,7 @@ Those who make the journey are mostly scholars, mystics and the very curious. Ap
 
 The largest seabird colonies in Venalthier nest on The Face. Thousands of birds fill the horizontal cracks in the breeding season, because the rock is slightly warmer than the ice around it. Their guano streaks the basalt white, and some visitors think the streaks look like writing in an unknown script.
 
-Nothing else lives here. There are no mammals denning in the cliffs, no insects, and no fish in the Eye despite its warmth. The birds sometimes react to things people cannot perceive. If they go silent, it is time to leave.
+Only the birds live on the cliff. Insects cannot survive here, and mammals never den among the rocks. Even the warm pool in the Eye has no fish. At times the birds seem to react to something people cannot sense. Travelers should leave if the birds fall silent.
+
+<!-- author-notes -->
+- The skull looks like stone where it has fused with the basalt. The earlier text said it had petrified, but titan bone does not decay or weather (magic-titan-blood-bones, `Titan bones`).

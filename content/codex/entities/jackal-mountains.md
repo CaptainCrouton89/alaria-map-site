@@ -60,7 +60,7 @@ The city is hard to find twice because it lies partly within the titan's dream-s
 
 ### What happened to the builders
 
-The GM can choose one of these answers or combine them.
+When the Vetharak civilization collapsed, the people of the city may have died, fled, or survived in another form. The GM can use any of the following explanations or combine them.
 
 #### The Hollow Ones
 
@@ -76,7 +76,8 @@ The inhabitants learned that a catastrophe was coming, perhaps from a prophecy, 
 
 ### Surrounding country
 
-The Thundering Mountains rise to the north and continue the highland wall, with the Rattlespit Hills as the transitional ground on that side. The Troyan Mountains are to the south, across the valley of the Chalaari River. To the east, the Marrow Valley leads to the Foggy Mountains. The Chull Lands are the low ground to the west, and the Titan Stairs, the western approach to the highlands, lie to the northwest.
+The Rattlespit Hills lie between the Jackal peaks and the Thundering Mountains to the north. To the south, deep valleys separate the Jackals from the Troyan Mountains. The Chalaari River flows south past the western end of the Troyans. To the east, the Marrow Valley leads to the Foggy Mountains. The Chull Lands are the low ground to the west, and the Titan Stairs, the western approach to the highlands, lie to the northwest.
 
 <!-- author-notes -->
 - This page used to call the Jackal Mountains the largest single range in the highlands. The claim was cut because thundering-mountains.md gives that range over one hundred and fifty miles of length and thirty to forty miles of width, against one hundred by thirty here.
+- The Chalaari was named as the valley separating the Jackals and Troyans. The painted river flows south from near the Hills of False Rubies, west of the Troyans. The valleys between them are unnamed in troyan-mountains.md.

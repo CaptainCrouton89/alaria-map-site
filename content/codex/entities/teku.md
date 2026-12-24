@@ -21,11 +21,11 @@ Teku is a city-state of about 8,000 people on Survivor's Island, in the middle o
 
 ### Position
 
-Survivor's Island is about equally far from every useful port, and there is no safe way to reach it. The central Shattered Sea lies to the north, past the shark waters. The Islands of Gold are to the southwest. Mueras and the Rimihuica coast are a long way east, and to the west more shark water stretches toward the Ember Isles. Most ships avoid the Sea of Sharks entirely, because it is some of the most dangerous ocean in Alaria. Leaving Teku means crossing it again.
+Survivor's Island is a long way from any useful port, and every approach takes an ordinary ship through some of the most dangerous waters in Alaria. The central Shattered Sea lies to the north, beyond the sharks. The Islands of Gold are to the southwest. The Rimihuica coast is far to the east, with Mueras stretching away to the southeast. To the west the shark waters deepen, and the Ember Isles lie to the northwest. Most ships avoid the Sea of Sharks entirely. A ship that puts in at Teku has to brave the sharks again on the way out.
 
 ### The Sea of Sharks
 
-The sharks get larger and more aggressive toward the center of the sea, where Teku is. Even the smallest are dangerous. The largest chew through wooden hulls to reach the crew inside, and anyone who falls overboard is dead within moments. The impenetrable ships of the Gruynmar can sail here safely, but even they do not linger.
+The sharks get larger and more aggressive toward the center of the sea, where Teku is. Even the smallest are dangerous. The largest chew through wooden hulls to reach the crew inside, and anyone who falls overboard is dead within moments. The Gruynmar sail here safely because the sharks cannot bite through the iron hulls of their clan-ships. Even the Gruynmar avoid lingering.
 
 Nobody has found out why the sharks are so large, so numerous or so aggressive. Magical contamination is one possible cause. The sharks may also have bred in isolation for millennia, or something in the deep may be driving them to feed constantly.
 
@@ -59,7 +59,9 @@ They carry harpoons and spears designed to pierce shark hide, and some tip their
 
 ### The crossing trade
 
-Teku is the only stable settlement in the Sea of Sharks, and most of its wealth comes from ships carrying goods between the Shattered Sea and the southern regions. Captains hire Teku pilots, who know which routes are safest at which times, and armed escort ships that can drive off an attack. They buy news of where the sharks are massing and which routes are clear. In port they take on food, fresh water and shark repellent, and have their hulls repaired and reinforced.
+Most ships carrying goods between the Shattered Sea and the southern regions spend the extra days it takes to go around the Sea of Sharks. Captains who need to cross can put in at Teku, the only permanent settlement in these waters. The fees they pay account for most of the city's wealth.
+
+Captains hire Teku pilots, who know which routes are safest at which times, and armed escort ships that can drive off an attack. They buy news of where the sharks are massing and which routes are clear. In port they take on food, fresh water and shark repellent, and have their hulls repaired and reinforced.
 
 The fees are enormous. Captains pay them because a ship that crosses without help is likely to be lost.
 
@@ -72,3 +74,4 @@ Other visitors come to salvage cargo from wrecks. A few come to disappear, since
 <!-- author-notes -->
 - The original put the Islands of Gold due south. They are southwest on the map, and the Islands of Gold page places Teku to its northeast, so the position section now says southwest.
 - Still open: why the sharks are so large, numerous and aggressive. The style guide requires a GM answer, and it should match the Sea of Sharks page.
+- The map puts ports at different distances, Mueras southeast of Teku and the Ember Isles northwest. The exception to the unsafe approach is the Gruynmar iron clan-ship (race-dwarf-gruynmar.md). The trade paragraph distinguishes the usual detour from the ships that put in at Teku, as in sea-of-sharks.md and survivor-s-island.md.

@@ -34,13 +34,13 @@ The ancient druid Minori Ezag dwells in the northeast, where three Anchor Trees 
 
 ### Behavior
 
-The trees are not hostile. They are waiting for something, and they have been patient for millions of years. No one knows what they are waiting for.
+The trees show no hostility. They wait with more patience than any mortal can understand, and no one knows what they are waiting for.
 
 People who sleep beneath an Anchor Tree sometimes dream of vast, empty spaces and of voices speaking languages older than any mortal tongue. The dreams are disturbing but rarely harmful. Staying longer may have other effects, but none have been documented because no one stays long enough.
 
 ### Distribution
 
-Anchor Trees appear throughout the Elder Wilds, from the Apelands in the north to the edges of the Dalizi Highlands in the south. They are particularly numerous in and around the Apelands. Either many titans died there, or the trees have some connection to the great apes.
+Anchor Trees appear throughout the Elder Wilds, from the Apelands in the north to the edges of the Dalizi Highlands in the south. They are particularly numerous in and around the Apelands. Many titans may have died there. The concentration of trees may also have something to do with the presence of the great apes.
 
 The only place where Anchor Trees stand close together is near Minori Ezag's territory, where the three grow within a few hundred yards of each other.
 
@@ -48,4 +48,7 @@ Anchor Trees are rare in Lemru Nymor and absent from the Dalizi region, which su
 
 ### The Shemazari connection
 
-The oldest Anchor Trees often stand near Shemazari ruins. The Shemazari may have worshipped the trees, tended them, or been destroyed by them, and nothing found in the ruins settles which. The Gamori claim the Shemazari "went into the trees," and they do not explain what they mean.
+The oldest Anchor Trees often stand near Shemazari ruins. No one knows whether the Shemazari worshipped the trees, tended them, or were destroyed by them. The Gamori claim the Shemazari "went into the trees" but never explain what they mean.
+
+<!-- author-notes -->
+The age of the trees dates their origin, not the beginning of their wait. The link to the great apes is conjecture, and the Shemazari account leaves what happened at the trees unknown.

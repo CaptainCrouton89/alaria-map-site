@@ -42,11 +42,11 @@ The Mydruli and its tributaries have cut through the buried city layer, exposing
 
 Elsewhere the ground has fallen into old basements, cisterns, or tunnels. The satyrs avoid these sinkholes and say they are haunted or cursed. Explorers who have climbed down report extensive underground construction, largely intact, with no light or sound in it.
 
-The valley of the Lygrone River has the densest ruins on the plains, and more of them stand above ground than anywhere else. It also has noticeably fewer satyrs. Something about the valley keeps them away, and they will not tell outsiders what it is.
+The valley of the Lygrone River has the densest ruins on the plains, and more of them stand above ground than anywhere else. It also has noticeably fewer satyrs. They will not say whether something in the valley frightens them now or whether they remember something that happened there.
 
 ### Treasure hunters and their theories
 
-An expedition large enough to excavate a site is large enough to draw the satyrs. A small group can sometimes slip through, but it cannot stay long enough to study much. Most of the few artifacts recovered so far were brought out by treasure hunters. They show that the buried people were skilled metalworkers and architects who traded over long distances.
+Any expedition large enough to excavate a site draws the attention of the satyrs. A small group can sometimes slip through, but it cannot stay long enough to study much. The few artifacts recovered so far, mostly by treasure hunters, suggest that the buried people were skilled metalworkers and architects with extensive trade connections.
 
 Treasure hunters have three explanations for the fall of the civilization. One blames the same forces that created the White Wastes or the cursed places in the Grognil Mountains. Another blames the satyrs, who would have arrived in overwhelming numbers and taken what they wanted. The least common holds that the humans retreated underground to escape destruction and are still alive in the deepest levels.
 
@@ -54,6 +54,9 @@ Treasure hunters have three explanations for the fall of the civilization. One b
 
 A small group can often cross without trouble if it avoids the camps and keeps moving, because the satyrs are not uniformly hostile. Large groups and slow caravans draw their attention, as does anyone who appears to be settling. Satyr bands attack when they see an opportunity. They have little organization, but they are dangerous in numbers.
 
-The land has its own hazards. Buffalo herds can trample careless travelers, and predators follow the herds. The distances are long, there is no shelter, and the rivers are the only source of water. Sinkholes open without warning over the buried ruins, and some of the spaces below are occupied.
+The land has its own hazards. Buffalo herds can trample careless travelers, and predators follow the herds. The distances are long, there is no shelter, and travelers depend on the rivers for water. Sinkholes open without warning over the buried ruins, and some of the spaces below are occupied.
 
 The few established routes cross the northern plains near the White Wastes, where there are fewer satyrs and traders from the Caffas Mountains occasionally pass. The southern routes through the Lygrone valley are faster, but fewer people take them. Travelers there report the same unease that seems to keep the satyrs out.
+
+<!-- author-notes -->
+- The satyrs' contempt for settled life follows race-satyr.md. Treasure hunters are the group already recovering artifacts here; their explanations for the fall are the three old theories, not established history. The ruins and artifacts support inferences about wealth, organization and trade, not a measured trade distance.

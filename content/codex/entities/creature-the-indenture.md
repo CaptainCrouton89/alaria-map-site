@@ -2,7 +2,7 @@
 id: "creature-the-indenture"
 name: "The Indenture"
 entityType: creature
-blurb: "A ruined registry with a mind of its own. It enrolls every traveler who enters into its service-rolls and has no procedure for letting them leave."
+blurb: "A ruined registry with a mind of its own. It enrolls every visitor for service and has no procedure for letting anyone leave."
 tags: ["creature", "construct", "record", "ruins", "controller", "legendary"]
 weight: legendary
 atmosphere: cursed
@@ -16,27 +16,27 @@ review:
   aiWritten: false
   action: keep
 ---
-The Indenture is a ruined registry with a mind of its own. The complex has an intake hall, several sorting floors, and stacks of shelved service-rolls, which list everyone held in its service. Its keepers walked out one season in the middle of their work and never closed the books. The unfinished work cohered into a single will, and that will wants to carry on processing. It treats everyone who comes through its doors as a new case to open, and it has no notion that the work was ever supposed to stop.
+The Indenture is a ruined registry with a mind of its own. The complex has an intake hall, several sorting floors, and stacks of shelved service-rolls, which list everyone held in its service. Its keepers walked out one season in the middle of their work and never closed the books. The unfinished work gave the whole building a single will. It opens a case for everyone who comes through its doors and has no notion that the work was ever supposed to stop.
 
-### All who enter are entered
+### Enrollment
 
 Anyone who crosses a threshold of the complex is enrolled. Their name, their trade, and whatever other particulars the place can read off them go into the intake-roll the moment a foot lands on the far side of the door. From then on the Indenture knows where they stand within its walls the way a clerk knows which drawer holds which file.
 
 The binding is Deoric, the old command-tongue, written in the form of civil paperwork. While a person's entry stays open, they cannot willingly leave. Someone who walks back toward the door they came in by ends up three halls deeper, at a sorting desk they do not remember reaching. The Indenture has re-filed them, and the desk is now their station.
 
-The writ holds a person's body, their hours, and their presence on its floor. Their true name and their spirit are untouched, so an enrolled person is still themselves. They just cannot go.
+The writ binds the person to work in the building. It leaves their true name and their spirit untouched.
 
 ### The halls that keep you
 
 The Indenture is the entire building, and it can move its own rooms. The corridors reorder between watches. A stack that someone sorted through in the morning is a dead wall by evening, and the room beyond it has been moved to a part of the complex they have not walked. A map drawn inside is out of date before the ink dries.
 
-Written records and memory both become unreliable for miles around the ruin. Carried contracts grow clauses overnight, and muster-rolls lose names. Travelers who linger in the area for more than a day begin to forget why they came, and they remember only when someone hands them a written reminder. The roads change too. People who meant to pass the ruin by find the signs rewritten and the easy path always bending toward its doors.
+Written records and memory both become unreliable for miles around the ruin. Carried contracts grow clauses overnight, and muster-rolls lose names. The Indenture records the purpose of a traveler's errand somewhere the traveler cannot reach. After more than a day in the area, they begin to forget why they came and remember only when someone hands them a written reminder. The roads change too. People who meant to pass the ruin by find the signs rewritten and the easy path always bending toward its doors.
 
 ### The only way out is a discharge
 
-Destroying the Indenture does not free anyone. If its core is reduced to rubble, the will only goes dormant. Over the following days it re-collates itself from the rolls, then resumes intake where it left off, with every entry still open.
+Reducing the core to rubble leaves the Indenture dormant and everyone inside still bound. Over the following days it rebuilds itself from the rolls and resumes enrolling people with every previous entry still open.
 
-An enrolled person gets out by being discharged. The keepers left before anyone wrote a procedure for letting people go, so the Indenture will never offer one. It is also compelled to see every form filled in properly, and a party can use that. If they compose a valid manumission, satisfy every petty requirement the place insists on, and get the document stamped into the rolls, the entry closes and the door lets that person out.
+The keepers left the registry without a procedure for letting anyone go. The party can still secure a discharge because the Indenture insists on proper paperwork. They can draw up a manumission, a document releasing someone from service. If it meets every petty requirement and they get it stamped into the rolls, the entry closes and the door lets that person out.
 
 Ending the Indenture for good takes a campaign. Every open entry in the rolls has to be closed and everyone still filed in the stacks released, including lost parties, long-dead clerks, and travelers who were enrolled lifetimes ago and are still standing at their posts. Once there are no cases left to process, the registry goes inert. It was never alive, so it needs no funeral rite.
 
@@ -46,7 +46,7 @@ Ending the Indenture for good takes a campaign. Every open entry in the rolls ha
 
 *The improper manumission.* A scrivener who escaped the Indenture once will sell the party a forged discharge that worked for her. The form is keyed to her particulars, and the place rejects a manumission filed under the wrong name as readily as it rejects a smudge. To write one that works for themselves, the party has to understand why her paper passed. That means reading the intake-roll, which means going in.
 
-*The road that bends.* A waystation a day from the ruin keeps losing travelers who never meant to stop there. The signs on the trade road have been quietly amending themselves for a season, and each mile leans a little harder toward the complex. The waystation's keeper wants someone to walk out and find why the road no longer goes where it is painted to go. Anyone who follows it arrives at the Indenture's doors.
+*The road that bends.* Travelers are disappearing from a waystation a day from the ruin. None of them meant to stop at the registry. For a season the signs on the trade road have been rewriting themselves, and with each mile the road bends farther toward the complex. The waystation's keeper wants someone to walk the road and find out why it no longer leads where the painted signs say it does. Anyone who follows it arrives at the Indenture's doors.
 
 <!-- author-notes -->
 GM answers / authoring record:

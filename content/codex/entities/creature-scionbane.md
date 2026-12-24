@@ -22,7 +22,7 @@ The daemon Borráath made the scionbanes some seventy-five thousand years ago, d
 
 ### What it was for
 
-The first campaign of the God War was fought against priests. Anchor-vessel priests seated each daemon's presence on the material world, so a rival god could be reached by killing the people who held it there. They took thirty to forty years to train and could not be replaced in the middle of a war. To end one of these orders for good, an attacker had to kill everyone who could inherit the rite from its masters, including half-trained students and children who had only been marked for training.
+The first campaign of the God War was fought against priests. Anchor-vessel priests bound each daemon's presence to a prepared vessel on the Material Plane so the god could attend its rites there. Killing the priests weakened a rival god. The priests took thirty to forty years to train and could not be replaced in the middle of a war. To end one of these orders for good, an attacker had to kill everyone who could inherit the rite from its masters, including trained successors, half-trained students and children who had only been marked for training.
 
 Borráath built the scionbane for that work. It could read a hereditary order the way he read a family register, finding the next name in the succession and then the one after it. It kept killing until no one was left who could seat the order's god.
 
@@ -34,7 +34,7 @@ They still hunt. A scionbane will fix on any unbroken line of inheritance it can
 
 Once a scionbane has an heir's trail, it does not lose it. Water and crowds do not throw it off, and neither does a trail ten years cold. It will pass a hundred other people to reach the one it wants.
 
-It does nothing subtle when it arrives. It lowers its head and charges through the household guard, the barred door and anything else the family has put in the way. After the kill it casts about for the next heir, who may be a cousin, a hidden child, or someone whose claim the family thought was secret.
+It lowers its head and gores its way through the household guard, the barred door and anything else the family has put in the way. After the kill it casts about for the next heir, who may be a cousin, a hidden child, or someone whose claim the family thought was secret.
 
 The beast follows the succession itself, so a family's only defense apart from killing it is to stop having one. The members have to scatter and hide, give up the seat, and stop keeping the register.
 
@@ -44,21 +44,23 @@ Scionbanes do not breed, so each one killed leaves fewer in the world. They are 
 
 Borráath wanted proof that each line had ended, so he made the scionbane swallow a token of inheritance from every house it finishes. It might be a signet ring that sealed a thousand contracts, a child's name-bead, or a leaf torn from the family register. Over the ages these tokens fuse behind the breastbone into a fist-sized lump of hard, resin-dark matter, with the objects still visible inside it. Salvagers call it the house-stone, and they get it by cutting open a dead scionbane.
 
-A house-stone is the only surviving record of dozens of Golden-Age families whose every other trace was destroyed in the God War. Genealogists want to read it. A house that lost its founding line to a scionbane will pay even more, because the stone is the one object that proves who its founders were.
+A house-stone is the only surviving record of dozens of Golden-Age families whose every other trace was destroyed in the God War. Genealogists and daemon-revival cults study the tokens as the last surviving evidence of those names. Some of them believe that a name held in a house-stone can be spoken back into Celestia, and that a dead line or a dead Golden-Age god can be called partway home by it. They are wrong. A spirit in Celestia ends when its true name is forgotten. These spirits ended when the last people who remembered them died. No token can bring them back.
 
-Daemon-revival cults want it too, and they will kill for it. Some of them believe that a name held in a house-stone can be spoken back into Celestia, and that a dead line or a dead Golden-Age god can be called partway home by it. They are wrong. A spirit lasts in Celestia only while someone living remembers its name, and these spirits ended when the last person who remembered them died. No token can bring them back.
+The cults will kill for the stone. A house that lost its founding line to a scionbane will pay even more than the cults for the one object that proves who its founders were.
 
 Whoever butchers a scionbane will soon hear from several of these parties, and will have to decide who gets the stone.
 
 ### Hooks
 
-*The last of the name.* A minor noble house is quietly and desperately hiring. Something has killed the head of the family, then the uncle, then a cousin two valleys over who had no public connection to them. The family has finally understood that a scionbane is working down their line, and the last heir left is a child. To save the child, the party must either kill a Golden-Age war-beast or persuade a noble family to give up its name and seat and scatter.
+*The last of the name.* A desperate minor noble house has hired help in secret. Something has killed the head of the family, then the uncle, then a cousin two valleys over who had no public connection to them. The family has finally understood that a scionbane is working down their line, and the last heir is the youngest in the family, still a child. To save the child, the party must either kill a Golden-Age war-beast or persuade a noble family to give up its name and seat and scatter.
 
 *The stone-buyers.* A rockslide has trapped an injured scionbane in a high ravine, and two parties are racing to reach it. A genealogists' guild wants to read the house-stone. A daemon-revival cult believes the stone can bring back a god who died in the Long Winter. Both need the beast killed and cut open, and neither trusts the other to hold the knife. The beast is also less trapped than it looks.
 
 *The heir who does not know.* A scionbane has come out of the ruins into a working town, and it is not attacking anyone. It is following one tradesman. He is the last of a line that someone erased an age ago, and he has no idea. The beast can smell the succession on him and will reach him eventually. The party can fight it, but they will still need to learn who wanted his family dead, and why.
 
 <!-- author-notes -->
+The priesthood bound the presence of a daemon into a prepared vessel for rites on the Material Plane (faction-anchor-vessel-priesthood). This account does not say whether the same rite could preserve a living traveler’s soul and shadow.
+
 GM answers:
 
 SLOT — daemon war-beast: CR 10, role BRUTE, MAJOR weight, multi-section depth, EMPTY daemon-spawned niche. Made by a Golden-Age daemon for the God War (~75,000 ya — computed, not guessed: era-god-war-and-long-winter.md dates the God War to ~75,000 ya; now = 3376 SD; "some seventy-five thousand years ago" matches welldredge's correct usage and avoids the murrain-hound's stale-figure error). Carries the batch's ONE death-residue, which it EARNS per the wave steer ("a daemon-made beast that leaves something a cult wants is the one case it earns"): the house-stone.

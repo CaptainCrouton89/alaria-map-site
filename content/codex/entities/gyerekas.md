@@ -27,13 +27,13 @@ Between the coral heads the old seabed lies bare, made of shell, bone and sedime
 
 ### What people come for
 
-Fossil salt is the reef's steadiest trade. The ancient shells hold pure crystallized salt left by the vanished sea, and it sells at premium prices across the desert, both for its purity and for its reputation as a better preservative than ordinary salt. The Husakas know which formations hold the best deposits and extract it carefully.
+The ancient shells hold deposits of pure crystallized salt from the vanished sea. This fossil salt has a reputation for being purer than salt from any modern source and for keeping food longer. It sells at premium prices across the desert. The Husakas know which formations hold the best deposits and extract it carefully.
 
-They also sell memory dust, a powder ground from certain fossils. Desperate people pay fortunes for it because they believe it restores lost memories. It does nothing. The streams of Husakas strip the memory from anyone who drinks from them, and the Husakas have tested the dust extensively on the Twice-Born, their name for people who lost their pasts that way. They find the trade distasteful, but it pays well, and they never correct the buyers.
+They also sell memory dust, a powder ground from certain fossils. Desperate people pay fortunes for it because they believe it restores lost memories. The Husakas have tested the dust extensively on the Twice-Born, their name for people who have lost their pasts by drinking from the cursed streams. The dust has never restored a memory. The riders find the trade distasteful, but it pays well, and they never correct the buyers.
 
 Coral stone is strong and takes a fine polish, so wealthy patrons in distant cities want it for decorative work. Cutting it out is difficult and dangerous. A single wagonload can fund a caravan for years.
 
-Scholars and collectors pay extraordinary sums for well-preserved fossils, such as a complete ammonite or an articulated skeleton. People have picked the reef over for generations, but the wind keeps stripping sand away and uncovering more.
+Scholars and collectors pay extraordinary sums for well-preserved fossils, including whole ammonites and skeletons with the bones still in place. Unusual formations also fetch high prices. People have picked the reef over for generations, but the wind keeps stripping sand away and uncovering more.
 
 ### The Bone Gardens
 
@@ -55,11 +55,11 @@ Hermits live in the smaller caves, some of them for decades. They include outcas
 
 Below the surface caves, tunnels follow old water channels down through the reef rock. Most are tight squeezes, though some open into larger chambers. No one has explored the deepest of them, because the way is hard to find and because something lives there.
 
-These are the Dwellers Below. They are pallid and eyeless, adapted to complete darkness, and the Husakas have only had glimpses of them: pale shapes backing away from torchlight. They have also heard scratching from inside sealed tunnels. A few occasionally come up from below. They have never emerged in force, but people who go too deep do not always return. The Husakas know which passages to avoid, and they block the entrances they know of with stone when they can.
+The creatures in the deep warrens are known as the Dwellers Below. They are pale, eyeless and adapted to complete darkness. The riders have caught glimpses of them backing away from torchlight and heard them scratching behind sealed entrances. A few emerge from the warrens from time to time, though never in force. People who go too deep do not always return. The Husakas know which passages to avoid and block the entrances with stone when they can.
 
 ### Dangers on the surface
 
-The coral is old and weathered, and hollow chambers give way without warning. A collapse can drop a climber into the rubble or seal a cave with people inside. Formations that have stood for millennia can fall in an instant.
+The old, weathered reef shifts constantly, grain by grain. Hollow chambers can give way without warning. A collapse can drop a climber into the rubble or seal a cave with people inside. Formations that have stood for millennia can fall in an instant.
 
 Fine sand fills the gaps between the coral heads. When the temperature shifts it can behave like quicksand, and it is most unstable at dawn and dusk. Experienced travelers test their footing at those hours.
 

@@ -16,11 +16,11 @@ Yugurbas Dyos is a marsh on the border between Hedroscobb and Glivornax, where t
 
 The marsh covers roughly fifty miles of borderland. Streams from the higher ground spread out here into bogs and meadows that flood with the seasons, and thick beds of blue-green algae grow wherever the water is still.
 
-The algae beds are what the war is about. They lie in shallow pools and slow streams, and the species that grows in them, properly treated and combined with iron, makes the corrosive armor the Hedroscobbi are known for. It grows elsewhere in the Tolkarsus watershed, but nowhere as abundantly as here.
+In the shallow pools and slow streams of the Algae Beds, the Hedroscobbi harvest one species of blue-green algae. Their smiths treat it and mix it with iron to make their corrosive armor. The same algae grows elsewhere in the Tolkarsus watershed, but nowhere as abundantly as here.
 
-Between the beds lie the wet meadows, grassland that can be crossed in some seasons and is waist-deep in water in others. Armies have bogged down in them, and raiding parties have vanished without a trace.
+Between the beds lie the Wet Meadows. Travelers can cross this grassland in some seasons and find it waist-deep in water in others. Armies have bogged down here, and raiding parties have vanished without a trace.
 
-Dead trees stand all through the region, gray and bare, killed long ago when the water rose. This drowned forest gives travelers cover, landmarks and firewood. It is also a maze, and people get lost in it easily.
+Dead trees stand all through the region, gray and bare, killed long ago when the water rose. Travelers take cover in the Drowned Forest and gather firewood there. They use the trees as landmarks, though the forest is a maze and people get lost in it easily.
 
 ### Why the two states fight
 
@@ -32,19 +32,19 @@ Other powers are content to see the war go on, because it keeps both states too 
 
 ### The fighting year
 
-The fighting follows the algae. In summer the water recedes and exposes the beds, and Hedroscobb sends in armed harvesting parties called Gatherers, who cut as much as they can before the Glivornaxi respond. Glivornaxi patrols hunt them through the marsh, and people die on both sides. Every year the Hedroscobbi carry some of the algae home, and every year the Glivornaxi stop them from taking the rest.
+The fighting follows the annual algae bloom. In summer the water recedes and exposes the beds, and Hedroscobb sends in armed harvesting parties called Gatherers, who cut as much as they can before the Glivornaxi respond. Glivornaxi patrols hunt them through the marsh, and people die on both sides. Every year the Hedroscobbi carry some of the algae home, and every year the Glivornaxi stop them from taking the rest.
 
-In spring and fall both sides keep patrols in the marsh. Small parties clash, retreat and clash again, but the ground is too dangerous for either state to commit a large force. In winter the floods make the marsh impassable. The fighting stops, and both sides prepare for the next harvest.
+In spring and fall both sides keep patrols in the marsh. Skirmishes are frequent, but the ground is too dangerous for either state to commit a large force. In winter the floods make the marsh impassable. The fighting stops, and both sides prepare for the next harvest.
 
 ### Crossing the marsh
 
-The water level changes constantly, and the solid paths are hard to see. Travelers steer by the drowned trees, most of which look alike. Anyone without a guide should expect to end up wet, cold and lost.
+The water level changes constantly, and the solid paths are hard to see. Travelers steer by the drowned trees, most of which look alike. Even travelers who know the paths should expect to get wet and cold. It is easy to lose the way.
 
 The Glivornaxi have mapped the paths and memorized how the water moves, and they train to fight in waist-deep muck. On this ground they are nearly unbeatable. The Gatherers make up for it with speed. They wear lighter armor than other Hedroscobbi troops, strike at specific beds, and try to be gone before a patrol arrives.
 
 ### Landmarks
 
-Ancient boundary stones stand in the marsh, worn and covered in moss. They are older than the war, and no one remembers who placed them. Each side claims they mark the true border in its favor.
+The Stone Markers are ancient boundary stones, worn and covered in moss. They are older than the war, and no one remembers who placed them. Each side claims they mark the true border in its favor.
 
 The Bleeding Pool is a large algae bed that turns red in certain seasons. The Glivornaxi hold it sacred and say the water remembers those who died defending it. The Hedroscobbi say the red is a different species of algae, useless for smithing.
 

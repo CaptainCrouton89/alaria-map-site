@@ -47,11 +47,11 @@ The heat at the edge of the caldera is intense enough that the stone glows dull 
 
 The center of Pyrathes lies in the lava lake, mostly below the surface. The grand temple is there, along with the conduits that carried the volcano's power and the chambers where the Neferati ran their most dangerous experiments.
 
-Nobody who has gone into the sunken city has come back. The heat alone will kill most intruders, and there are more fire elementals here than anywhere else in the ruin. Treasure hunters who have worked the upper ruins also warn of something worse than the elementals: servants the Neferati bound before the Fall, still carrying out their last orders.
+Nobody who has gone into the sunken city has come back. The heat alone will kill most intruders, and there are more fire elementals here than anywhere else in the ruin. Treasure hunters in the upper ruins tell stories of something worse than the elementals below. They believe servants bound by the Neferati are still carrying out their last orders in the sunken city.
 
 ### Fire elementals
 
-Dozens of fire elementals live in Firefell, from minor sparks to beings of terrifying power. They came after the Fall, drawn by the fire energy concentrated in the caldera. No leader directs them. Each has settled into its own habits over the centuries, and most patrol a territory or guard one particular spot. Some repeat actions that look like ritual and may only be instinct.
+Dozens of fire elementals live in Firefell, from minor sparks to beings of terrifying power. The first appeared during the Fall or afterward. The concentrated fire energy in the caldera drew elementals here, and the Fall itself may have created some of them. Dying Neferati mages may also have summoned some in their last moments. No leader directs them. Each has settled into its own habits over the centuries, and most patrol a territory or guard one particular spot. Some repeat actions that look like ritual and may only be instinct.
 
 They attack living intruders and ignore each other.
 
@@ -63,9 +63,9 @@ Treasure hunters also tell of one fire elemental in the sunken city that is imme
 
 In public, the Kingdoms of Fire condemn what Pyrathes did. Every Neferati child there is taught the story of the Fall as a warning about reaching too far.
 
-In private, their rulers are frightened of what is still down there. The mages of Pyrathes had techniques the Kingdoms have never been able to repeat, including the power conduits, the binding chambers, and the method for drawing energy from a volcano's core. That knowledge was lost in the Fall, but the sunken city may still hold written records, artifacts, or even working machinery. Whoever recovered them would have an enormous advantage over every rival.
+In private, their rulers are frightened of what is still down there. The mages of Pyrathes had techniques the Kingdoms have never been able to repeat, including the power conduits, the binding chambers, and the method for drawing energy from a volcano's core. That knowledge was lost in the Fall, but the sunken city may still hold written records, artifacts, or even intact conduits and binding chambers. Whoever recovered them would have an enormous advantage over every rival.
 
-The Kingdoms send an expedition from time to time, and most do not return. The ones that do bring back partial records and damaged artifacts, never enough to reconstruct a technique. Queen Khalira of Wadiyah has funded these expeditions more aggressively than anyone else, and her rivals wonder what she is looking for.
+The Kingdoms send an expedition from time to time, and most do not return. The ones that do bring back partial records and damaged artifacts. It may never be possible to piece together all the lost techniques from these finds. Queen Khalira of Wadiyah has been particularly eager to fund the expeditions, and her rivals wonder what she is looking for.
 
 ### Reaching Firefell
 
@@ -75,9 +75,9 @@ The colony's port was destroyed in the Fall, and a safe harbor on the island is 
 
 ### What brings people here
 
-Most visitors come for treasure. Neferati artifacts sell for enormous prices, and any fire-magic item that survived the Fall is likely to be exceptionally powerful. Scholars and mages come for the lost techniques of volcanic magic, and for records that would show what the colony's mages were attempting in its last hours. Agents of the Kingdoms of Fire come on their rulers' orders.
+Treasure hunters come for Neferati artifacts, which sell for enormous prices. The most powerful fire-magic items may have survived the Fall. Scholars and mages come for the lost techniques of volcanic magic, and for records that would show what the colony's mages were attempting in its last hours. Agents of the Kingdoms of Fire come on their rulers' orders.
 
-The bound servants draw people too. They still follow ancient commands, so someone who learned those commands might control them, and someone who got them wrong would probably be killed.
+The rumors of bound servants draw people too. If fire elementals or other beings still obey the old commands, someone might be able to take control of them. The attempt could be fatal.
 
 A few visitors have other reasons. The Neferati made enemies, and some of those grudges have lasted long enough to bring people here for revenge. Others need something so badly that they will risk the sunken city to get it.
 
@@ -85,5 +85,5 @@ A few visitors have other reasons. The Neferati made enemies, and some of those 
 - Date: the page used to put the colony "before the Tarkhon Empire" and also five centuries ago. Tarkhon was founded around 2776 SD, six centuries ago (`event-neferati-founding`), so both cannot be true. "Five centuries ago" stays because `ember-isles` repeats it. That puts Pyrathes about a century after the founding and two centuries before the Severance (about 3076 SD).
 - The warning was called a "founding principle" of the Kingdoms of Fire. The kingdoms are older than Tarkhon, and so older than Pyrathes, so it is now a guiding principle.
 - The page used to say all the eternal flames are controlled. `wadiyah` says the flame in the Pit of First Fire cannot be.
-- Elementals: the page used to offer three origins (created by the Fall, summoned by dying Neferati, or drawn by the energy). It now uses the third, which its own elementals section already stated.
+- The fire energy draws elementals here, as in the original Fire Elementals section. The original account of the rim leaves open whether the Fall created some or dying mages summoned them. The bound servants are a rumor, with no date for their binding. The original mentions intact magical systems, not machinery, and does not rank Khalira against other sponsors.
 - Still open, for the owner: whether the Ember Lord is real and what it wants, and what Khalira is looking for.

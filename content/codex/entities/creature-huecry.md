@@ -2,7 +2,7 @@
 id: "creature-huecry"
 name: "Huecry"
 entityType: creature
-blurb: "A spirit that hunts oath-breakers by the true name they swore under. Once it has the name, it always knows where the runner is."
+blurb: "A spirit that tracks an oath-breaker by the true name they swore under until they die or the oath is discharged."
 tags: ["creature", "zylogmus", "true-name", "oath", "skirmisher"]
 weight: standard
 atmosphere: dangerous
@@ -21,13 +21,13 @@ A huecry is a lean, tireless spirit that hunts people who break their oaths. Whe
 
 ### How it follows
 
-A huecry does not need to see its quarry, smell them, or know their face. It needs the name they swore under. It might overhear that name at the swearing, lift it from the filed oath, or be given it by someone who wants the runner caught. From then on it knows the exact direction and distance to the runner. Stone does not block that sense, and neither do the gravity-flips of the maze. If the runner crosses to another plane, the huecry still knows where they are.
+A huecry tracks its quarry by the name they swore under. It can follow someone it has never seen or smelled, using the name only to locate them. It leaves the name intact and free for others to use. It might overhear that name at the swearing, lift it from the filed oath, or be given it by someone who wants the runner caught. With the name and a broken oath, it knows the exact direction and distance to the runner. Stone does not block that sense, and neither do the gravity-flips of the maze. If the runner crosses to another plane, the huecry still knows where they are.
 
 Changing your face does not help, and neither does taking a new name, because the huecry follows the one the oath was sworn on. It runs the corridors fast and low and does not tire. The trail ends only when the oath is discharged or the swearer is dead.
 
 ### Setting one on a runner
 
-A huecry takes one quarry at a time, and nobody can call it off, including the person who gave it the name. This makes it the most reliable hunter in the labyrinth and a dangerous one to use. It does not ask why the swearer fled or whether the law would forgive them. If a liar hands it a name, it will run an innocent person to death as patiently as it would a guilty one.
+A huecry takes one quarry at a time, and nobody can call it off, including the person who gave it the name. This makes it the most reliable hunter in the labyrinth and a dangerous one to use. It does not ask why the swearer fled or whether the law would forgive them. If a liar gives it the name and the broken pledge, it will run an innocent person to death as patiently as it would a guilty one.
 
 ### Stopping the hunt
 
@@ -37,11 +37,11 @@ Killing the huecry also ends the hunt, but the oath is still broken. No second h
 
 ### Hooks
 
-*The name in the wrong mouth.* A huecry has been chasing a woman through the lower stacks for days, and the party can save her by reaching a clerk and discharging the oath she fled. Then they learn what she swore. It was a vow of fealty to a house that has since begun selling its own people to the braziers, and she ran rather than be sold. The oath is lawful, and closing it means making the house release her. The house wants her back, and would sooner let the huecry finish than let her go.
+*The name in the wrong mouth.* A huecry has been chasing a woman through the lower stacks for days, and the party can save her by reaching a clerk and discharging the oath she fled. Then they learn what she swore. It was a vow of fealty to a house that has since begun selling its own people to be burned alive in the sacrificial braziers, and she ran rather than be sold. The oath is lawful, and closing it means making the house release her. The house wants her back, and would sooner let the huecry finish than let her go.
 
 *Who gave it the name.* A huecry has run down and killed a merchant over an oath he discharged years ago. There are documents to prove it: the bond was closed and the seal struck. Someone fed the huecry the old name and suppressed the record of the discharge to keep the trail open. The huecry cannot be questioned, so the party will have to trace the killing back to the clerk who buried the paper that would have stopped it.
 
-*Point it yourself.* A fugitive has fled deep into a rival faction's stretch of the maze, where the grid-government that wants them cannot extradite them. A huecry does not recognize borders, and the government has the name the fugitive swore under. It will pay the party to give a huecry that name and see the hunt through. The fugitive is guilty. The huecry will kill them, though, where the law might only have arrested them, and once it has the name the party cannot call it back.
+*Point it yourself.* A fugitive has fled deep into a rival faction's stretch of the maze, where the grid-government that wants them cannot extradite them. A huecry does not recognize borders, and the government has the name the fugitive swore under. It will pay the party to give a huecry that name and see the hunt through. The fugitive is guilty. The huecry will kill them instead of making an arrest. Once the party gives it the name, they cannot call it back.
 
 <!-- author-notes -->
 GM answers (mysteries): the huecry that killed a discharged debtor (hook 2) was fed a stale name with the discharge-record suppressed — the bond reads closed in the archive but a copy was buried so the trail stayed open; the lever is the buried paper and the clerk who buried it. The huecry never judges; it follows whatever name+breach it is handed, which is exactly why pointing it is a moral act and recalling it is impossible.

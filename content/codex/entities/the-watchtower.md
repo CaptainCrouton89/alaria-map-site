@@ -14,7 +14,7 @@ A grim settlement in a sheltered valley at the western edge of the Pelmar Mounta
 
 ### Origins
 
-Centuries ago, the lowland kingdoms had criminals who were too dangerous to imprison and too politically inconvenient to execute. Some of them were also too useful to kill. The kingdoms settled on the Pelmar Sentence, which was exile for life to the frozen edge of the world. Anyone who tried to escape died of exposure.
+Centuries ago, the lowland kingdoms had criminals who were too dangerous to imprison, too politically inconvenient to execute, and too useful to kill. The kingdoms settled on the Pelmar Sentence, which was exile for life to the frozen edge of the world. Anyone who tried to escape died of exposure.
 
 The first prisoners arrived in chains and were left at the foot of the mountains with minimal supplies and a single instruction: *Watch the caves. Report anything that moves.*
 
@@ -30,7 +30,7 @@ The Condemned do not consider themselves criminals. They believe that centuries 
 
 The deep caves beneath the Watchtower are sealed, and opening them is the only crime still punishable by death. The condemned person is put out in the wastes to die of exposure.
 
-The elders have four fragments of lore about what is down there. The Condemned cannot confirm any of them, and they do not know whether their vigil serves a purpose. Nothing has moved in the caves for a very long time.
+The elders have four fragments of lore about what is down there. The Condemned cannot confirm any of them, and they do not know whether their vigil serves a purpose. Something deep in the caves has not moved for a very long time.
 
 #### The Breach
 
@@ -56,7 +56,7 @@ The Condemned trade with Zwaeron caravans for what they cannot produce, chiefly 
 
 ### The bells
 
-Seven great bells hang in the central tower, each with a different tone. The number rung tells the settlement what is happening. Most of the signals have not been used in living memory, but the Condemned still know them all:
+Seven great bells hang in the central tower, each with its own tone and meaning. The number rung tells the settlement what is happening. Most of the bells have not rung in living memory, but the Condemned still know all the signals:
 
 - One bell: Caravan approaching
 - Two bells: Storm warning

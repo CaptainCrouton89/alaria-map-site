@@ -16,7 +16,7 @@ The terrain rises from the coastal settlements to perhaps a thousand feet above 
 
 ### The commons
 
-The Highlands are sometimes called "the commons" because they are the one part of Mueras no merchant-king has claimed. The soil won't support farming, there are no harbors, and the mineral deposits are too scattered to monopolize profitably. That leaves grazing land for those hardy enough to work it and mines for those desperate enough to dig.
+The Highlands are sometimes called "the commons" because no merchant-king has claimed them. The soil won't support farming, there are no harbors, and the mineral deposits are too scattered to monopolize profitably. That leaves grazing land for those hardy enough to work it and mines for those desperate enough to dig.
 
 The commons folk owe allegiance to no house. They pay no harbor fees, swear no pilot oaths, and answer to no council. They are poor by coastal standards, because they have no access to the trade networks that create Mueran wealth, but they have freedoms the city-dwellers lack. A commons herder owns his flock and decides for himself how to spend his days.
 
@@ -38,7 +38,7 @@ Miners and Yngli herders compete for water in dry seasons and occasionally clash
 
 ### Highland mercenaries
 
-When the merchant-kings need fighters they can afford to lose, they recruit from the Highlands. Commons folk know the terrain, can survive on minimal supplies, and have few qualms about violence after the lives they have led. The pay is good by Highland standards, and many recruits do not survive to spend it.
+When the merchant-kings need fighters they can afford to lose, they recruit from the Highlands. Commons folk know the terrain, can survive on minimal supplies, and have few qualms about violence after the lives they have led. The houses pay well by Highland standards, and many recruits die on the job.
 
 Highland mercenaries serve as caravan raiders, scouts, irregular soldiers, and occasionally assassins. The house that hires them sends them against its rivals. A mercenary who attacks his own employer's caravans won't find work again, and everyone involved understands this, so most of them keep to their contracts.
 
@@ -54,7 +54,7 @@ The Yngli also refuse to discuss what lives in the deeper caves. Human miners wh
 
 ### Relations with the coast
 
-The merchant-kings ignore the Highlands as a place to rule, but their operations depend on what comes out of them. The little timber that grows here supplements the supply from the Taflex Forest. Highland ore provides metal for tools and ships, Highland goat products feed workers too poor for anything better, and Highland mercenaries fight the houses' proxy wars.
+The merchant-kings depend on Highland labor and supplies even though they leave the herders and miners to govern themselves. The little timber that grows here supplements the supply from the Taflex Forest. Highland ore provides metal for tools and ships, Highland goat products feed workers too poor for anything better, and Highland mercenaries fight the houses' proxy wars.
 
 The coast sets the terms. The merchant-kings take what they need and pay as little as possible. In return they leave the Highlands unclaimed, the herders untaxed, and the mines unregulated. For the commons folk, this is enough. They have seen what happens to places the merchant-kings take an interest in, and they prefer to be neglected.
 
@@ -62,3 +62,4 @@ That neglect may not last. As Taflex timber grows scarcer and the shadow-trade b
 
 <!-- author-notes -->
 - What lives in the deeper caves, who worked the passages, and what causes the accidents that befall miners who leave a breach open have not been settled.
+- The Highlands are unclaimed, but they are not the only unclaimed part of Mueras. `mueras.md` says no merchant-king has claimed the Beak either.

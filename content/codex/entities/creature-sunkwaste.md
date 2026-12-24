@@ -2,7 +2,7 @@
 id: "creature-sunkwaste"
 name: "Sunkwaste"
 entityType: creature
-blurb: "A buried leviathan beneath the Wastes of Al G'hesh that swallows caravans whole. The only track across the peninsula bends for days to avoid the ground where it sleeps."
+blurb: "For generations, caravans crossing the Wastes of Al G'hesh have taken a detour of several days around a single buried leviathan."
 tags: ["creature", "the-wastes", "megafauna", "leviathan"]
 weight: legendary
 atmosphere: cursed
@@ -15,9 +15,9 @@ review:
   aiWritten: false
   action: keep
 ---
-The sunkwaste is a single leviathan buried beneath the necropolis of Al G'hesh. It is long enough to swallow a wagon, and every map of the Wastes leaves an empty stretch of dune where it lies. It rarely feeds more than once a year. Between meals it sinks through the hardpan into the deep, cool sand below the tombs and can lie motionless for years at a stretch, sensing the surface only by the tremor of weight crossing above it.
+The sunkwaste is a single leviathan buried beneath the necropolis of Al G'hesh. It is long enough to swallow a wagon, and every map of the Wastes leaves an empty stretch of dune where it lies. It spends most of a human lifetime asleep and can wait a year for a meal. Between meals it sinks through the hardpan into the deep, cool sand below the tombs. It can lie motionless there for years at a stretch, sensing the surface only by the tremor of weight crossing above it.
 
-Most caravan-masters never see it. They know it by the dead ground, a wide and silent reach of dune where the wells are brackish and the draft-beasts balk. No one who knows the Wastes will take a line across it.
+Most caravan-masters never see it. They know it by the dead ground, a wide and silent reach of dune where the wells are brackish and the draft-beasts balk. No one who knows the Wastes will lead a caravan across it.
 
 ### What crosses its ground
 
@@ -29,7 +29,7 @@ Only one viable caravan track crosses the dead-city peninsula, and it bends in a
 
 ### What it does to the ground
 
-A buried sunkwaste draws groundwater down to itself across a wide reach. The wells above its resting place run dry or turn brackish, and beasts of burden smell the change and refuse the line long before their drivers notice anything. When the leviathan moves, the wells it left behind recover over a season and others begin to fail.
+A buried sunkwaste draws groundwater down to itself across a wide reach. The wells above its resting place run dry or turn brackish, and beasts of burden smell the change and refuse to go on long before their drivers notice anything. When the leviathan moves, the wells it left behind recover over a season and others begin to fail.
 
 The oldest guides track it this way, by keeping a map of which wells have failed. The dead ground drifts slowly as the sunkwaste relocates, so the route has to be surveyed again every few decades. The tomb-watchers of Al G'hesh call the silent reach cursed. The guides who cross for a living know there is an animal asleep under it and plan around its appetite.
 
@@ -58,7 +58,7 @@ LORE-COMPLICATION (set a rule, then invert it, leave unresolved): the rule is "n
 
 DEDUP vs existing desert/wastes fauna (critical — two route-closers and two big diggers already exist): distinct from creature-sunscour (a walking SANDSTORM of heat/dust, a mobile wild-elemental that sits on the Kunagi crossing — sunkwaste is a buried PHYSICAL megafauna at Al G'hesh, a different biome and a different kind of thing; route-closure by territory-denial, not by being a storm in the way); from creature-barrowtusk (the Wastes' digger-GRAZER keystone CR8 whose furrowing turns crust to dust — sunkwaste is a far larger APEX PREDATOR that swallows caravans, not a grazer, and the dedup is stated by the contrast in feeding, not a "what it is not" section); from creature-blightauger (a buried BORE-PARASITE that rides hosts — sunkwaste hosts nothing); from creature-wellwidow (a CR8 oasis ambusher at one well — sunkwaste is the CR15 leviathan whose scale closes a whole route). The saltharrier displacement at the killing-ground margin is, after review, kept UNNAMED in the body ("no pack-hunters, no raiders, no lesser burrower") with the saltharrier name held here only. Distinct from my own B4 (breachdune): breachdune is a CR10 Kunagi sand-swimmer that erupts under single prey and does NOT swallow; sunkwaste is the CR15 Al G'hesh route-closer that swallows whole and is mostly a buried PRESENCE — kept deliberately apart in scale, place, and signature.
 
-FOOD WEB (prose, by name): apex — takes whole caravans and heavy prey; its breach-leavings draw bonegorge and the necropolis dusk-vermin (creature-duskseethe), which become the sign-readers' map; its hunting-ground excludes saltharrier packs and lesser burrowers (named in the margin-guild section). Cross-links to existing wastes fauna and to my own batch.
+FOOD WEB (prose, by name): apex — takes the heaviest part of a caravan and scatters the rest, as described in the breach scene; its breach-leavings draw bonegorge and the necropolis dusk-vermin (creature-duskseethe), which become the sign-readers' map; its hunting-ground excludes saltharrier packs and lesser burrowers (the Saltharriers are called pack-hunters in the margin-guild section, as noted above). Cross-links to existing wastes fauna and to my own batch.
 
 EDGE (one, outward): culture/originatedIn → manual-mpkmfw20-zmzyd (The Wastes of Al G'hesh). Verified exists; originatedIn targets a PLACE (satisfied). One direction; reverse not authored. Chose originatedIn (it rose there and has always been there) over inhabits.
 
@@ -68,4 +68,4 @@ STATBLOCK: role lurker (buried-ambush apex, Buried Stillness surprise engine); C
 
 VOICE: definitional opener leading with the route-economics lever (not the size), no boldface, straight quotes, hard burstiness, no rule-of-three, no AI-vocab, no "not X but Y", the "not a haunt" disclaimer rotated off the opener and stated once. NO "what it leaves behind when it dies" section (the regional effects fading on death is in the statblock, not a prose residue beat). Resolution beat is route-economics / locate-without-waking, distinct from the rest of the batch. Quest-giver NPCs left unnamed; no scholar attribution.
 
-PROSE PASS: the original said it feeds "once a year", lies still "for years at a stretch", and is done "for another season" after a meal. These are reconciled as: rarely more than once a year, sometimes years between meals.
+PROSE PASS: the original said it feeds "once a year", lies still "for years at a stretch", and is done "for another season" after a meal. The body keeps the year as a measure of how long it can wait for a meal, since it can also lie still for years. Neither version of the breach scene has it swallow a whole caravan, so the blurb now describes the detour.

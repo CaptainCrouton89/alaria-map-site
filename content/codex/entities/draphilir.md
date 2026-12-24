@@ -16,7 +16,7 @@ Draphilir is a green dragon who has claimed Blyss, the eastern part of the Dygon
 
 Draphilir is large even by dragon standards. Her wingspan exceeds two hundred feet, and her body is nearly as long from snout to tail-tip. Her scales are the deep green of jungle canopy, darker along the spine and fading to yellowish-green on the underbelly. After centuries in the lightless depths of Blyss they have taken on a mottled pattern that breaks up her outline against the foliage.
 
-Patches of fungus grow directly on her scales and pulse with faint light in the darkness. They are the same bioluminescent species that colonize her territory. The fungi feed on dead tissue from her molts, and in return they camouflage her and protect her from infection. The Thykkalu, the tribe that serves her, believe she can also sense through them.
+The spore-growth on her scales pulses with faint light in the darkness. These patches of fungus belong to the same bioluminescent species that colonize her territory. They feed on dead tissue from her molts, camouflage her and protect her from bacterial infection. The Thykkalu, the tribe that serves her, believe she can also sense through them.
 
 Her eyes are pale yellow, almost luminescent, and they track movement in near-total darkness. People who have survived an encounter describe seeing those eyes appear in the shadows and realizing they had been watched the entire time.
 
@@ -66,19 +66,25 @@ Draphilir is more interested in the outside world than Pyaganos is, and she hide
 
 Draphilir and Pyaganos hatched from the same clutch roughly eight hundred and fifty years ago, somewhere in the mountains north of the Beastlands. They competed from the beginning for food, for territory, and for their mother's attention. When they were old enough to seek their own domains, they traveled south together, drawn by the Beastlands' abundant prey.
 
-Around 2,550 SD they claimed adjacent territories, Pyaganos in the hills and Draphilir in the deep jungle. For a century they kept an uneasy peace, each hunting its own grounds. Then a dispute over hunting rights in the buffer zone between them became the first war, which lasted eighteen years (2,661-2,679 SD) and killed thousands of Ix'Meglyakuk caught between the dragons. It ended inconclusively when both siblings withdrew to the centers of their territories.
+#### The First Division
+
+Around 2,550 SD they claimed adjacent territories, Pyaganos in the hills and Draphilir in the deep jungle. For a century they kept an uneasy peace, each hunting its own grounds.
+
+#### The wars
+
+A dispute over hunting rights in the buffer zone between them led to the first war, which lasted eighteen years (2,661-2,679 SD) and killed thousands of Ix'Meglyakuk caught between the dragons. It ended inconclusively when both siblings withdrew to the centers of their territories.
 
 Five more wars followed. Each lasted years or decades and ended in a bloody stalemate. In the most recent (3,201-3,219 SD), Pyaganos pushed deep into Blyss before Draphilir counterattacked and drove him back into Phriorys. He burned a valley there to cover his retreat, and it is still called the Burned Valley.
 
-The current truce dates from 3,336 SD, after the last war had exhausted both dragons' patience for immediate conflict. Draphilir has spent the forty years since then expanding her rot pockets, tightening her grip on the Thykkalu, and gathering intelligence. She believes the truce will end within a decade.
+By the end of the last war neither dragon wanted to fight again soon. The current truce dates from 3,336 SD. Draphilir has spent the forty years since then expanding her rot pockets, tightening her grip on the Thykkalu, and gathering intelligence. She believes the truce will end within a decade.
 
 ### Interactions
 
 Draphilir rarely meets outsiders. Anyone seeking an audience must first negotiate with the Thykkalu, who evaluate the request and, if they judge it worthy, arrange passage to the edge of the lair. The dragon then decides whether to appear. She treats anyone who enters Blyss without permission as hostile.
 
-She expects tribute from anyone who wants her attention. She has seen enough gold that a large pile of it doesn't impress her. Unusual items, rare specimens, and useful information are more likely to interest her.
+She expects tribute from anyone who wants her attention. She cares more about the quality of a gift than what kind it is. She has seen enough gold that a large pile of it doesn't impress her. Unusual items, rare specimens, and useful information are more likely to interest her.
 
-If Draphilir agrees to speak, she asks questions. She wants to know about politics and magic in the outside world, and she always asks about Pyaganos. She offers little in return and promises less. Making a deal with her is possible but dangerous, because she keeps to the letter of an agreement and interprets it creatively to suit herself.
+If Draphilir agrees to speak, she asks questions. She wants to know about politics and magic in the outside world, and she always asks about Pyaganos. She offers little in return and is even less willing to make promises. Making a deal with her is possible but dangerous, because she keeps to the letter of an agreement and interprets it creatively to suit herself.
 
 ### Hooks
 
@@ -98,6 +104,6 @@ The flooded caverns beneath Draphilir's lair connect to something else. She has 
 - Cut the claim that the current truce is the siblings' longest peace. This page gives them a century of peace before the first war, and the Dygon Beastlands page says earlier truces lasted up to a century.
 - Pyaganos burned the Burned Valley, per his page and the valley's own page. The earlier wording here could be read as Draphilir doing it.
 - The belief that Draphilir senses through her fungus was credited to "some". It is now credited to the Thykkalu.
-- Unsettled: she claimed the jungle around 2,550 SD, over eight centuries ago, but this page and Blyss give her domain about five centuries.
+- The claim around 2,550 SD was over eight centuries ago. This page and draphilir-s-domain.md say "over five centuries," which sets a lower bound. The five centuries here date the tribute in her hoard, and the five hundred years in blyss.md date the record of her hunts. Neither dates her arrival.
 - Unsettled: the last war ended in 3,219 SD and the truce dates from 3,336 SD. Nothing covers the 117 years between.
 - Unsettled: the cause of the rot's spread and the thing in the caves have no recorded answer.

@@ -40,7 +40,7 @@ The Dalizi disagree about where they come from. Some blame the Moon Goblins, who
 
 ### The Shepherd
 
-This section is for the GM. The bones are the leavings of the Shepherd, a massive creature that lairs in the high Elder Mountains and has survived there since the Second Eon. It looks like a gaunt humanoid with elongated limbs, perhaps forty feet tall. Its skin resembles weatherite stone, and its eyes reflect no light.
+This section is for the GM. The bones come from the Shepherd, a survivor of the Second Eon that now lives high in the Elder Mountains. It looks like a gaunt humanoid with elongated limbs, perhaps forty feet tall. Its skin resembles weatherite stone, and its eyes reflect no light.
 
 The Shepherd is patient and not aggressive by nature. It scavenges, and it hunts without giving chase. It waits, sometimes for years, until an animal or a person wanders close enough to catch, then drags the body back to its lair, eats what it wants, and throws the rest into the headwaters of Marrow Creek. The human bones belong to explorers, lost shepherds, and the occasional fugitive who climbed too high looking for refuge. The Shepherd does not seek out people in particular.
 
@@ -48,11 +48,11 @@ It moves mainly at night or during storms, when visibility is poor, and it can h
 
 The Shepherd may be related to the titan sleeping beneath the Thundering Mountains, and a connection to that titan's dreams may be what has kept it alive so long.
 
-A party that ventures into the high Elder Mountains could run into the Shepherd as a threat. One that approaches it carefully could learn about the Second Eon from it. It may also be standing watch over something in the mountains that must not be disturbed.
+The Shepherd may attack a party that comes too close in the high Elder Mountains. Travelers who approach it carefully could learn about the Second Eon from it. It may also be standing watch over something in the mountains that must not be disturbed.
 
 ### Travel through the valley
 
-The Marrow Valley is the most practical route between the eastern and western sections of the Dalizi Highlands, though it is still a difficult one. Determined travelers can get through on foot, and pack animals can manage with care. Rockfall is a risk throughout.
+The Marrow Valley is the most practical route between the eastern and western sections of the Dalizi Highlands, though it is still a difficult one. Determined travelers can get through on foot, and pack animals can manage with care. Rockfall is a risk throughout. Roughly twice a year, Moon Goblins raid the valley for several weeks at a time, taking livestock, pack animals, supplies, and occasionally people.
 
 There is no permanent trail. The seasonal floods rearrange the boulder fields, so a path that was clear one year may be blocked the next. The journey typically takes two to three days, and travelers camp on high ground away from the creek.
 
@@ -60,9 +60,10 @@ Traffic is light. Merchants occasionally use the valley as a shortcut between Da
 
 ### Surrounding country
 
-The Elder Mountains rise to the east and feed the creek. The Foggy Mountains stand to the northeast and form the valley's left wall. The Jackal Mountains are to the southwest, where the valley opens onto the central highlands.
+The Elder Mountains rise to the east and feed the creek. The Foggy Mountains stand to the northeast and form one wall of the valley. The way into the central highlands leads southwest toward the Jackal Mountains.
 
 <!-- author-notes -->
 - The valley's course was changed from northeast-southwest to north-south with a southeast bend, the Elder Mountains from northeast to east, and the Foggy Mountains from north to northeast. The painted map draws the valley and its neighbors this way. The length of thirty miles is unchanged.
 - The painted map draws the creek rising north of the valley and reaching the sea to the southeast. The text here and on the Elder Mountains page puts its headwaters in the Elder Mountains, and that is unchanged.
 - The Elder Mountains page describes ruins on its southern plateau where the Shepherd may have been left as a guardian.
+- The southwest direction refers to travel toward the Jackal Mountains, not the course of the creek. The timing of the raids and what the goblins take come from hills-of-the-moon-goblins.md.

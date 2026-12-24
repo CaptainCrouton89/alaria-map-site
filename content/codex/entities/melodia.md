@@ -18,11 +18,11 @@ Most of the trees in Melodia are pipe-willows, a species found nowhere else in A
 
 On calm days the forest is silent. In a gentle breeze it produces melodies that seem almost intentional, with chords that resolve. In a storm it becomes a discordant roar audible for miles, loud enough to disorient travelers and even cause physical pain.
 
-The trees aren't conscious, and they don't compose. The shape of the trunks and the spacing between them create patterns that the ear hears as music.
+The pipe-willows have no awareness of the music. What sounds like a composed melody comes from the shape and spacing of the trunks and the way the openings have evolved.
 
 ### Origins
 
-The Postronamas, whose empire once ruled the Piktiniti, engineered the pipe-willows. The forest grows along the paths of their irrigation channels, which are now dry and buried. Those channels carried water enriched with twyl, the crystal found throughout the desert's soil, and the trees still hold trace deposits of it in their wood. The Postronamas built their power on a network of resonating twyl crystals, and they meant Melodia as its counterpart, a forest that made music through natural resonance. The crystal network eventually drove its makers mad. The forest has no such effect.
+The Postronamas, whose empire once ruled the Piktiniti, engineered the pipe-willows. The forest grows along the paths of their irrigation channels, which are now dry and buried. Those channels carried water enriched with twyl, the crystal found throughout the desert's soil, and the trees still hold trace deposits of it in their wood. The Postronamas built their power on a network of resonating twyl crystals. They may have designed the forest to produce music by natural resonance as a counterpart to that network. The music could also have arisen by accident when twyl from the water got into the trees. The crystal network eventually drove its makers mad. The forest has no such effect.
 
 ### The Melodians
 
@@ -32,7 +32,7 @@ Singing is sacred to them, and their religious ceremonies are entirely vocal. Th
 
 ### Visiting the forest
 
-Visitors find Melodia disorienting. Whenever the wind blows, the music is constant and makes conversation difficult. It also affects mood: people grow melancholy when the forest sounds in a minor key and elated when the harmonics line up into major progressions. Some travelers report vivid dreams or recovered memories after spending time there.
+Visitors find Melodia disorienting. Whenever the wind blows, the music is constant and makes conversation difficult. It can also affect mood. A minor key can make visitors melancholy, and a progression of major chords can leave them elated. Some travelers report vivid dreams or recovered memories after spending time there.
 
 The Melodians say the forest responds to the people inside it, and travelers often feel that the music matches their own emotional state.
 
@@ -43,4 +43,4 @@ Pipe-willow wood resonates better than any other, and instrument makers pay well
 Herbs and fungi that grow nowhere else are found here too, possibly because of the twyl in the soil. Alchemists pay well for them.
 
 <!-- author-notes -->
-Prose pass: the page used to leave open whether the Postronamas made the singing forest on purpose or by accident (twyl contamination), attributed to unnamed scholars. nation-postronamas-empire calls the trees "Postronamas-engineered," so the page now states that they were made deliberately and the accident theory is gone.
+The empire page calls the trees "Postronamas-engineered," so their origin is explicit here. Whether the Postronamas intended the music or it arose by accident through twyl contamination remains open. The original attributed both views to unnamed scholars.

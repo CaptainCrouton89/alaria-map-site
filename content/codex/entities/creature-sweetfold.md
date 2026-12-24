@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Sweetfold is a carnivorous plant that looks like a patch of alpine meadow and closes over anything that lies down on it. It grows on the Xeltri Plateau, where its flowers, sedge, and soft turf look like the most comfortable ground in a hard country, and an exhausted traveler is easily tempted to rest there. Once a body is lying still, the mat draws up around it and seals. The plant does this slowly and gently, because sleeping prey is not going anywhere.
+Sweetfold is a carnivorous plant that looks like a patch of alpine meadow and closes over anything that lies down on it. It grows on the Xeltri Plateau, where its flowers, sedge, and soft turf look like the most comfortable ground in a hard country, and an exhausted traveler is easily tempted to rest there. Once the traveler lies still, the mat slowly and gently draws up around the body and seals.
 
 The ogres who once held the plateau kept sweetfold in check. Since their civilization fell, it has spread across the tableland with nobody to cut it back.
 
@@ -27,7 +27,7 @@ The people who still cross the plateau learn the signs. A sweetfold patch is sli
 
 ### The scent
 
-Sweetfold gives off a heavy, restful scent that gets into the blood of any creature close by and makes it want to stop walking, lie down, and sleep. A creature already worn down by altitude and cold finds the urge nearly irresistible. For that reason sweetfold does best at the top of the long climbs onto the tableland, where travelers arrive most exhausted.
+Sweetfold gives off a heavy, restful scent. The chemicals that carry it enter the blood of any creature close by and make it want to stop walking, lie down and sleep. A creature already worn down by altitude and cold finds the urge nearly irresistible. For that reason sweetfold does best at the top of the long climbs onto the tableland, where travelers arrive most exhausted.
 
 Prey that lies down feels the mat closing as warmth. By the time the fold has sealed and begun its slow crush, the scent has taken full effect, and often the victim does not struggle at all.
 
@@ -39,7 +39,7 @@ It cannot chase. A patch creeps only a few feet a season toward better ground, s
 
 ### Hooks
 
-*The tableland road.* Ogres who survived the fall of the plateau want to reopen a trade route that runs straight across it, and their surveyors keep losing people. A scout lay down to rest at the end of the day, and a porter wandered off the line. The route can be made safe by burning it clear one patch at a time, but the work is slow and someone is in a hurry. The surveyors have started to argue about whether the meadow is killing their people or whether they are killing each other.
+*The tableland road.* Among the survivors are descendants of the ogres who built the plateau cities. They want to reopen a trade route that runs straight across the Xeltri Plateau, and their surveyors keep losing people. A scout lay down to rest at the end of the day, and a porter wandered off the line. The route can be made safe by burning it clear one patch at a time, but the work is slow and someone is in a hurry. The surveyors have started to argue about whether the meadow is killing their people or whether they are killing each other.
 
 *What the ogres knew.* The ogre ruins on the plateau include terraced fields where sweetfold was plainly grown in rows, fenced and tended. The ogres were farming it for something. A scholar who studies the plateau's fallen cities wants to know what made a carnivorous meadow worth keeping, and will need someone to go in and find out. The answer is in the ruins, and the old crop now grows wild all around them.
 
@@ -66,4 +66,4 @@ FOOD-WEB (highland cluster): takes what lies down — the brennox calves and tra
 
 STATBLOCK: sweetfold-dnd5e.yaml, CR4. mods/saves(con5)/skills(stealth3 expertise, perc3)/HP(76≈9d10+27)/passive(13)/Lure DC13(=8+2+3 CON)/grapple DC14(=8+2+4 STR), fire vulnerability, computed by hand; statlint --strict clean.
 
-PROSE PASS. "The ogres' descendants" in the tableland road hook became ogres who survived the fall, because xeltri-plateau.md (3888) and triuci.md both date the hill giants' destruction of the ogre cities to a few years ago. The sentence on the ogres keeping sweetfold in check is this page's own blurb and originatedIn note, moved into the body.
+PROSE PASS. The tableland road hook keeps the original descendants among the survivors. triuci.md dates the fall to a few years ago but says the cities had stood for centuries, and xeltri-plateau.md (3888) says the giants scattered the surviving population. The sentence on the ogres keeping sweetfold in check is this page's own blurb and originatedIn note, moved into the body.

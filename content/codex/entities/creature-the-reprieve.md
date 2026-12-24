@@ -2,7 +2,7 @@
 id: "creature-the-reprieve"
 name: "The Reprieve"
 entityType: creature
-blurb: "A creature deep under Zylogmus that hoards the deaths grid-squares escaped by burning someone in a brazier. If it is killed, all of those deaths happen at once."
+blurb: "Deep in Zylogmus, the Reprieve stores up the deaths that brazier sacrifices postpone. Kill it and all those deaths happen at once."
 tags: ["creature", "zylogmus", "scavenger", "death-grid", "lurker"]
 weight: major
 atmosphere: cursed
@@ -16,25 +16,25 @@ review:
   aiWritten: false
   action: keep
 ---
-The Reprieve is a creature that hoards deaths in a vault deep in Zylogmus. Once a month the labyrinth's death-grid kills one sleeper in every square, painlessly and apparently at random. A square can escape that month's death by burning someone alive in a brazier, and many of the labyrinth's governments keep sacrificial pools of people for this purpose. The officials who run the pools believe each burning cancels a death. In the squares that feed a Reprieve it only postpones one. The postponed death goes to the Reprieve's vault, far below any room the sacrifice-clerks have seen, and the creature keeps it there.
+The Reprieve is a creature that hoards deaths in a vault deep in Zylogmus. Once a month the labyrinth's death-grid kills one sleeper in every square, painlessly and at random. A square can escape that month's death by burning someone alive in a brazier, and many of the labyrinth's governments keep sacrificial pools of people for this purpose. The officials who run the pools believe each burning cancels a death. In the squares that feed a Reprieve it only postpones one. The postponed death goes to the Reprieve's vault, far below any room the sacrifice-clerks have seen, and the creature keeps it there.
 
 ### The vault
 
-When it is still, the Reprieve looks like a low heap of death-tablets and filing-slate the color of old ash, banked against the far wall of the vault. Most intruders take it for part of the room until it shifts. It seldom moves, because its food comes to it. Whenever a square in its territory lights a brazier to buy its way out of a month, another postponed death travels down the filing-runs to the hoard. The Reprieve feeds on the hoard slowly, the way an animal lives off a winter store.
+When it is still, the Reprieve looks like a low heap of death-tablets and filing-slate the color of old ash, banked against the far wall of the vault. Most intruders take it for part of the room until it shifts. It seldom moves, because its food comes to it. Whenever someone burns alive in a brazier to spare a square in its territory, the death that would have taken a sleeper there travels down the filing-runs to the vault. The Reprieve feeds on the hoard slowly, the way an animal lives off a winter store.
 
 A Reprieve that has held its vault for a century has a century of these deaths stored up. Each one belonged to a sleeper who lived because somebody else was burned. The vault stinks of death, but there are no corpses in the hoard and the Reprieve does not raise any. A turning that would scatter the risen has no effect on it.
 
 ### When it is killed
 
-The stored deaths stay in the vault only while the Reprieve is alive. The sleepers who were spared still carry them without knowing it. If the Reprieve is killed, all of the deaths happen at once, up in the squares that paid to avoid them. A month's deaths, a decade's or a century's fall in a single night on every square that ever fed that vault. A city that has burned its weakest people for three generations would suffer three generations' worth of postponed deaths before morning. The party that killed the Reprieve will not know what it has done until the death-counts come in from the squares above.
+The stored deaths stay in the vault only while the Reprieve is alive. The sleepers who were spared still carry them without knowing it. If the Reprieve is killed, all the deaths happen at once in the squares that paid to avoid them. Whether the vault holds a month, a decade or a century of deaths, they all come in a single night. A city that has burned its weakest people for three generations would suffer three generations' worth of postponed deaths before morning. The party that killed the Reprieve will not know what it has done until the death-counts come in from the squares above.
 
-The safe way to destroy a Reprieve is to empty its hoard first. Someone has to find the vault, read the filing to learn which deaths belong to which squares, and spend months releasing them a few at a time. Each release kills someone in a square that has been safe for years, and its people will not be grateful. The alternative is to leave the Reprieve alone and keep feeding it. Anyone in power who learns what is in the vault has good reason to protect it.
+To destroy a Reprieve without killing all those people in one night, the party must empty its hoard first. Someone has to find the vault, read the filing to learn which deaths belong to which squares, and spend months releasing them a few at a time. Each release kills someone in a square that has been safe for years, and its people will not be grateful. The alternative is to leave the Reprieve alone and keep feeding it. Anyone in power who learns what is in the vault has good reason to protect it.
 
 ### Hooks
 
-*The vault that must not be opened.* A reformist faction has found a Reprieve and means to kill it on principle and free what it holds. They do not understand that this would drop a century of bought-back deaths on the squares in one night. The local grid-government does understand, and will use any means to stop them. One side hires the party, and neither side tells them the whole truth. If the party works it out in time, they can decide whether the city lives.
+*The vault that must not be opened.* A reformist faction has found a Reprieve and means to kill it on principle and free what it holds. They do not understand that all the deaths postponed over the past century would happen in one night in the squares that made the sacrifices. The local grid-government does understand, and will use any means to stop them. One side hires the party, and neither side tells them the whole truth. If the party works it out in time, they can decide whether the city lives.
 
-*Paying it down.* A clerk who has worked out what the Reprieve is wants to empty the hoard safely, releasing a handful of deaths per square per month until the creature can be killed over an empty vault. The work takes a year. The party has to reach the vault again and again, past everything that guards it, and each grid-square has to accept deaths it thought it had escaped. Some squares would rather pay to keep the secret than take their dead.
+*Paying it down.* A clerk who has worked out what the Reprieve is wants to empty the hoard safely, releasing a handful of deaths per square per month until the creature can be killed over an empty vault. The work takes a year. The party has to reach the vault again and again, past everything that guards it, and each grid-square has to accept deaths it thought it had escaped. Some squares would rather pay to keep the secret than let the clerk start releasing deaths.
 
 *The borrowed generation.* One grid-city's entire sacrificial pool has been feeding a single Reprieve for three generations, and a rival power has found out. The rival plans to kill the Reprieve as an act of war and let the stored deaths fall on the city in the night. The party can be hired to carry out the strike or to defend the vault. They might instead be sent to warn the city's rulers, who have every reason not to believe them.
 

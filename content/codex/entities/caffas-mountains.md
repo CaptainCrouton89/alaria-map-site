@@ -16,13 +16,13 @@ review:
   action: keep
   notes: "Caffas Mtns: southern sub-range, fire/force leyline tribes (Flame Kindred, Ironbound). Coherent, geography matches placement S of range near Grognil."
 ---
-The Caffas Mountains are a southern range of the Sandreach Mountains, with the Grognil Mountains to the west and the coastal lowlands to the east. A fire leyline and a force leyline both run through them. The Flame Kindred hold the east and shape fire, the Ironbound hold the west and shape force, and the two peoples have fought each other on and off for centuries.
+The Caffas Mountains are a southern range of the Sandreach Mountains, with the Grognil Mountains to the west and the coastal lowlands to the east. The Flame Kindred hold the east, where they draw their power from a fire leyline. The Ironbound hold the west and draw theirs from a force leyline. The two peoples have fought on and off for centuries.
 
 ### The Flame Kindred
 
-The Flame Kindred are a confederacy of the Wendi, a strawberry-blonde human culture known across the world for its drake-riding warriors. They have lived in the eastern Caffas, where the fire leyline runs strongest, for as long as anyone remembers. They build their settlements around thermal vents and hot springs, and they breed lesser drakes for flying in the mountains. Their warriors train in fire magic from childhood.
+The Flame Kindred are a confederacy of the Wendi, a human people known across the world for their strawberry-blonde hair and their drake-riding warriors. They have lived in the eastern Caffas, where the fire leyline runs strongest, for as long as anyone remembers. They build their settlements around thermal vents and hot springs, and they breed lesser drakes for flying in the mountains. Their warriors train in fire magic from childhood.
 
-The Kindred believe the whole range belongs to fire, and they keep trying to expand. They also have to defend the high passes, against the Ironbound on one side and against giants who come down from the highland ridges.
+The Kindred believe that only those who shape fire have a right to the mountains. They keep trying to take more ground even as they defend the high passes against the Ironbound and the giants who come down from the highland ridges.
 
 They claim the Firefrost Hills as their southern boundary but do not patrol them. The weather there is bad and raiders come up from the White Wastes, but the main reason is the leyline. It is unstable under the hills, and fire magic worked there can fail or run out of the shaper's control.
 
@@ -32,17 +32,17 @@ The Ironbound draw on the force leyline in the western Caffas. Their magic makes
 
 ### The war
 
-Neither side can drive the other out. Wendi fire does little against defenses hardened by force magic, and the Ironbound lack the offensive reach to push into Kindred territory. Most of the fighting is raids and skirmishes, with an occasional pitched battle. A few neutral trading posts operate in the buffer zones between them.
+Neither side can drive the other out. Wendi fire does little against defenses hardened by force magic, and the Ironbound cannot carry an attack far enough into Kindred territory to take ground. Most of the fighting is raids and skirmishes, with an occasional pitched battle. A few neutral trading posts operate in the buffer zones between them.
 
 ### Flame Kindred settlements
 
 Eptriak, in the central Caffas, is the administrative center of the Flame Kindred. Fire-speakers train at Freynthiak, in the central east. Tüth, farther east, stands near the place where the fire leyline breaks the surface.
 
-Pellosyir, in the northeast, is well placed to trade with the coastal communities, and Dvornuth is an eastern town facing the coast. Shaffiak overlooks the White Wastes from the southeast. Benüd, in the north, is the Kindred settlement closest to neutral territory.
+Pellosyir, in the northeast, is well placed to trade with the coastal communities, and Dvornuth is an eastern town facing the coast. Shaffiak overlooks the White Wastes from the southeast. Benüd lies north of Eptriak and south of Freynthiak. It is the Kindred settlement closest to neutral territory.
 
 ### Ironbound settlements
 
-Pertheniak, in the west, is the largest and most heavily fortified Ironbound settlement. Bryzal lies to the northwest, near the Grognil Mountains, and Ilmin is in the central west. Choysinn is the southern settlement, near the Firefrost Hills.
+Pertheniak, in the west, is the largest and most heavily fortified Ironbound settlement. Bryzal lies in the northwest of the range, near the Grognil Mountains. Ilmin is in the west-central Caffas, southeast of Eptriak. Choysinn is the southern settlement, near the Firefrost Hills.
 
 ### The leyline crossing
 
@@ -51,3 +51,5 @@ The fire and force leylines cross somewhere in the central Caffas. The crossing 
 <!-- author-notes -->
 - The Kindred's administrative center was spelled "Eptriaki" here. The painted map and the town's own page both have "Eptriak", so this page now matches them. The map prints "Choysinn"; the town's own page (`coysinn`) has "Coysinn".
 - Unsettled: the painted map draws the fire and force leylines crossing at Nabledron, on the coast to the southeast, and the Nabledron page agrees. The map shows no crossing in the Caffas.
+
+- The painted map puts Benüd north of Eptriak and south of Freynthiak; Ilmin is southeast of Eptriak but west of the Caffas pin. The text uses those towns for bearings. The nearest neutral territory is not identified here. `ptequin-lakes.md` names one neutral meeting place, nearer Eptriak than Benüd in a straight line.

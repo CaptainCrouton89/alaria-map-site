@@ -36,7 +36,7 @@ Hedroscobb lies northeast of the Plains of Oblivion. Grieb holds the Grieb Lakes
 
 #### Shazuihn
 
-Shazuihn is the easternmost of the six, a heavily forested state with dangerous ground on its northern border. Beyond the Shazuihn Forest the land opens into plains. Void and fire leylines cross there at a place called Dragon Spout, and flames burst out of the ground without warning.
+Shazuihn is the easternmost of the six, a heavily forested state with dangerous ground on its northern border. North of the Shazuihn Forest the land opens into plains. Void and fire leylines cross there at a place called Dragon Spout, and flames burst out of the ground without warning.
 
 #### The Scorches
 
@@ -46,11 +46,11 @@ At the center is a huge boiling whirlpool. The water churns so violently that it
 
 ### Koshasya
 
-Koshasya is a small trading settlement in the clearing between Pystinwood and Milrar Forest. Some maps spell it "Koshasyn." Orc traders, steppe nomads, and people from the scattered communities of the northern Westwilds all come here to meet each other. It is larger than a camp and smaller than a town, and it has lasted that way for generations.
+Koshasya is a small trading settlement in the clearing between Pystinwood and Milrar Forest. Some maps spell it "Koshasyn." It is the main meeting place for orc traders, steppe nomads, and people from the scattered communities of the northern Westwilds. It is larger than a camp and smaller than a town, and it has lasted that way for generations.
 
 The clearing is roughly three miles across. Pystinwood borders it on the north and Milrar Forest on the south, and to the east it opens onto the grassland of the Steppe of Aziirn. The ground is rockier and less fertile than the land around it, which is why the forest never closed over it.
 
-Traders set up their stalls on the market ground at the center, among a few plain buildings kept by the permanent residents. The northern camp is a semi-permanent encampment for people selling pystin sap, a mild narcotic tapped from the trees of Pystinwood. Dozens of sap-tappers gather there in the harvest season. Visiting nomads camp at the Steppe Gate on the eastern edge, where a few carved posts mark the traditional boundary.
+Traders set up temporary stalls on the Market Ground at the center of the clearing, among a few plain buildings kept by the permanent residents. Traders from the north sell pystin sap, a mild narcotic tapped from the trees of Pystinwood, at the semi-permanent Northern Camp. Dozens of sap-tappers gather there in the harvest season. Visiting nomads camp at the Steppe Gate on the eastern edge, where a few carved posts mark the traditional boundary.
 
 #### Neutral ground
 
@@ -60,7 +60,7 @@ Pystin sap goes east from Koshasya and steppe horses go west, while orcish metal
 
 #### Residents and visitors
 
-Perhaps two hundred people live in Koshasya all year. They are a mix of outcasts, entrepreneurs, and people who would rather not belong to any of the neighboring powers. They run the few permanent businesses, maintain the market ground, and enforce the settlement's rules.
+Perhaps two hundred people live in Koshasya all year. They are a mix of outcasts, entrepreneurs, and people who would rather not belong to any of the neighboring powers. They run the few permanent businesses, maintain the Market Ground, and enforce the settlement's rules.
 
 In spring and autumn the population can pass a thousand. The visitors are mostly traders and herders, along with diplomats and some who are only curious. Some families have come every year for generations.
 
@@ -74,31 +74,7 @@ The Seyiki are a nation of dragonfly-riding gnomes, spread among the Chakatann p
 
 ### Twaan Forests
 
-The Twaan Forests cover the northeastern Westwilds, with the Kharvorn Mountains to the east and arid scrubland to the west and south. There are three of them: Turxis Golathi in the north, Sorix Melar in the west, and Zlyverth Korn in the center. The Twaan and their neighbors treat all three as one territory.
-
-The Twaan are relatives of the skaag, larger and far less friendly, and they do not welcome outsiders. They live in extended families in burrow-settlements under the trees, and a single warren can stretch for miles. A traveler on the surface sees only wild forest without a trail.
-
-#### Why they came here
-
-The Twaan once lived elsewhere, among other peoples, and were driven out. Every clan tells of this as a betrayal, but the clans disagree about who was to blame. Some clans say humans broke their treaties. Others accuse the elves, the orcs, or "the world." They retreated to these forests generations ago because nobody else wanted them.
-
-Dense forest should not be able to grow in country this dry. An Earth leyline runs through it and enriches the soil, and the Twaan have defended the woodland it feeds ever since they arrived.
-
-They still expect to be betrayed again. They rarely speak to outsiders, trade with them reluctantly, and trust nobody who isn't Twaan. Anyone who wanders into their territory is watched. The lucky ones are guided out, and the others are never seen again.
-
-#### Relations with neighbors
-
-Goblins hold the Gymlstik mountains to the east, and their raiders probe Twaan territory regularly. Hunting parties of Cirthikin, the large burrowing mantis-folk who share those mountains, sometimes enter the edges of the forest. The Twaan and the goblins have skirmished for generations without either side gaining a decisive advantage. The Twaan are helped by the Burning Corridor, a strip of living fire-trees in Zlyverth Korn, because goblins cope badly with fire.
-
-The orc states to the south and west regard the Twaan with frustration and some grudging respect. The Twaan sell the timber of the fire-trees, called fire-wood, and several orc states have tried to take over that trade. All of them failed. Now the Twaan don't expand, the orcs don't invade, and each side acts as if the other weren't there.
-
-The Twaan make little distinction between humans, elves, dwarves, and anyone else. In their view every outsider has betrayed them or would if given the chance. They trade briefly at the forest's edge and keep their weapons in view.
-
-#### Advice for travelers
-
-Don't enter the forest without permission, because the Twaan will know you are there. Don't cut any wood, including dead trees and single branches. Watch for burrow entrances, which are almost impossible to see until you are standing on one and a dozen angry Twaan have come out to tell you so. If the Twaan offer to escort you out, go with them. They may not let you leave otherwise.
-
-Fire-wood is sold at the western edge of Sorix Melar to buyers with enough gold. The Twaan will make you wait for it, to test your patience.
+An Earth leyline sustains the three Twaan Forests in the dry northeast, where the Twaan drive off intruders and sell small quantities of fireproof timber at the western edge of Sorix Melar.
 
 <!-- author-notes -->
 - Prose pass, facts changed to match the map and member pages. (1) The trading settlement is now spelled Koshasya, as on the map, its own pin, milrar-forest.md and pystinwood.md. This page used to call it "Koshasyn" and give "Koshasya" as the older spelling. (2) "Miphori" is now the Mountains of Miphoris, as on the map and its own page. (3) Tarkhon is to the southeast, matching this page's own borders edge and the map; the prose said east. (4) The six orc states are in the Wildwood in the eastern Westwilds, per wildwood.md and their pins; the prose said the southern and western Westwilds.

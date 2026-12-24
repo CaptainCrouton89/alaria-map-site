@@ -11,11 +11,13 @@ relations:
   - { rel: spatial, kind: within, target: "1475" }
   - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human states; named human governance (Regent-Queen Mwenekazi, capital cities, confederation councils, old families described)" }
 ---
-Tenches is a city-state at the center of Mikisapi Forest, on the island in the middle of the Deadloop. It is built around an ancient grove, in a clearing that the forest has never reclaimed. Tenches controls the only safe maritime route between Central Aboyinzu and the South Sea. That position has made it wealthy and influential, and it protects both by staying neutral.
+Tenches is a city-state at the center of Mikisapi Forest, on the island in the middle of the Deadloop. It is built around an ancient grove, in a clearing that the forest has never reclaimed. Tenches controls the only safe sea route between Central Aboyinzu and the South Sea. That position has made it wealthy and influential, and it protects both by staying neutral.
+
+Ships can anchor safely in the Deadloop and their crews can fish there. To reach the South Sea they must cross Donclik Sound to the north, where prolonged contact with the water gives sailors the urge to drown themselves. Crews cross quickly, with sealed supplies of drinking water and preserved food from elsewhere.
 
 ### The city
 
-The clearing is a perfect circle roughly two miles across, with the Heartwood Grove at its exact center. It has existed longer than anyone can remember. The trees simply stop at its edge, as if held back by an invisible line.
+The natural clearing is a perfect circle roughly two miles across, with the Heartwood Grove at its exact center. It has existed longer than anyone can remember. The trees simply stop at its edge, as if held back by an invisible line.
 
 The city is built in concentric rings around the Heartwood. The innermost ring holds the Grove Council's halls, the temples, and the homes of the old families. Merchants, craftsmen, and the prosperous middle class live in the middle rings. Workers and newcomers live in the outer rings, where three road-gates open onto the roads to the island's harbors.
 
@@ -31,7 +33,7 @@ Appointed officials handle day-to-day administration and serve at the council's 
 
 Every ship passing through the Deadloop pays a transit tariff at one of the island's harbors. The rates are high enough to profit the city and low enough that no alternative route is worth the danger. Captains grumble, but they pay.
 
-Mikisapi wood is valuable, and Tenches controls all cutting rights. The Grove Council sets strict quotas to keep the timber scarce and the price high. Anyone who tries to harvest it without permission is exiled, loses their goods, and is blacklisted from all trade with Tenches.
+Mikisapi wood is valuable, and Tenches controls all cutting rights. The Grove Council's strict quotas keep the timber scarce and the price high. Anyone who tries to harvest it without permission is exiled, loses their goods, and is blacklisted from all trade with Tenches.
 
 The city also sells its neutrality. Enemies can meet here and negotiate without fear of ambush, and the council charges handsomely for hosting sensitive meetings.
 
@@ -41,7 +43,7 @@ Tenches refuses to take sides in regional conflicts. The Grove Council hosts neg
 
 Violence within the city limits is judged immediately. The sentence is exile, imprisonment, or death, depending on severity, and the guilty party's faction is held collectively responsible. If a Chechol soldier starts a fight, Chechol pays reparations. No one has successfully violated the city's neutrality in living memory, and Tenches is one of the safest cities in Aboyinzu.
 
-The same rule covers information. What is said in Tenches stays in Tenches. The council knows more secrets than any spy network, and it keeps them all.
+The Grove Council keeps everything said in Tenches confidential. It knows more secrets than any spy network and has never given one away.
 
 ### What it looks like
 
@@ -55,6 +57,9 @@ The harbors are busier than the city itself. Ships load and unload, merchants ha
 
 A party crossing the Deadloop will find a safe harbor here in a dangerous region, along with traders who have connections to every major power around it. Tenches is also the place to arrange a meeting that could not happen anywhere else.
 
-Political intrigue surrounds the Grove Council, because nobody outside it knows how it reaches its decisions. Locals believe absolutely that the Heartwood speaks to the elders. Outsiders suspect the council of running a con that has lasted for centuries, and a party could be the ones to find out.
+Political intrigue surrounds the Grove Council, because nobody outside it knows how it reaches its decisions. Locals believe absolutely that the Heartwood speaks to the elders. Outsiders disagree over whether the trees can speak. A party could find out whether the elders really hear the trees or have deceived the city for centuries.
 
 Expeditions leave the city for the depths of Mikisapi, looking for ruins, spirits, or things older than either.
+
+<!-- author-notes -->
+Deadloop describes the safe anchorage and the passage north to Donclik Sound. Donclik Sound describes the precautions crews take to reach the South Sea. The claims of the council and the differing views about them come from The Heartwood Grove.

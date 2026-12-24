@@ -36,13 +36,13 @@ The first Dalizi expedition to find the pass lost half its members making the cr
 
 Roughly 20 to 30 people now attempt the pass each summer, though nobody keeps an official count. Of the half who fail, some turn back and the others die. Very few of those who reach the Wanderlands ever return this way.
 
-Many who try it are fugitives from justice, debts, or enemies, or exiles expelled from Dalizi territory with nowhere else to go. Treasure hunters come because they believe the Wanderlands hold something worth dying for. A few researchers cross to study the Dragonsong forest or Dragon's Gate, the humming stone arch that stands in it. Others will not discuss their reasons.
+Many who try it are fugitives from justice, debts, or enemies, or exiles expelled from Dalizi territory with nowhere else to go. Treasure hunters and adventurers looking for glory believe the Wanderlands hold something worth dying for. A few researchers cross to study the Dragonsong forest, the humming stone arch called Dragon's Gate, or other mysteries of the Wanderlands. Others make the climb out of desperation and will not say why.
 
 Merchants stay away, because nothing in the Wanderlands would repay the cost and risk of the trip. The Dalizi Confederation keeps no guards at the pass and stops no one from using it. The bodies of those who die there are left where they fell.
 
 ### The far side
 
-The northern end of the pass comes out in the southern Wanderlands, at the approaches to the Dragonsong. This forest is the domain of the dragon Ziru, who tolerates no intrusion near Dragon's Gate, in the hills to the northeast. The country beyond the forest is no refuge either. It has no settlements and nowhere to resupply, and parts of it are cursed. Travelers need a plan for what to do next before they start the climb, along with enough food to carry it out.
+The northern end of the pass comes out in the southern Wanderlands, at the approaches to the Dragonsong. This forest is the domain of the dragon Ziru, who tolerates no intrusion near Dragon's Gate, in the hills to the northeast. The country beyond the forest is no refuge either. The Wanderlands have no permanent settlements where travelers can find help or supplies, and the north is cursed. Travelers need a plan for what to do next before they start the climb, along with enough food to carry it out.
 
 ### The ruined guard posts
 
@@ -50,10 +50,13 @@ Several ruined stone buildings stand at the highland approach to the pass. They 
 
 #### Who built them (GM information)
 
-The ruins were the main border fortification of the Vetharak civilization, which left ruins throughout the Dalizi Highlands. The Vetharak knew the Wanderlands were dangerous and kept a permanent garrison here. The garrison recorded who left by the pass, but its job was to stop anything from coming in. The defenses face up the pass, toward the north, because the Vetharak feared an intrusion from that side more than anything in their own territory.
+These buildings were the main border fortification of the Vetharak, the people who built the other ruins throughout the Dalizi Highlands. The Vetharak knew the Wanderlands were dangerous and kept a permanent garrison here. The garrison recorded who left by the pass, but its job was to stop anything from coming in. The defenses face up the pass, toward the north, because the Vetharak feared an intrusion from that side more than anything in their own territory.
 
 The GM can decide what they feared. It may have been a dragon that held the north before Ziru, or it may have been something worse, which Dragon's Gate was built to contain. Ziru guards the Gate now. The Vetharak may have guarded it before her, with these ruins as the southern end of their defenses.
 
 ### Surrounding country
 
 The Titan Stairs, to the west, are the way up from the Dalizi lowlands, and their highest step merges with the approaches to the pass. The Chull Lands lie to the south, in the interior of the highlands.
+
+<!-- author-notes -->
+- The whole country beyond the forest used to be described as cursed and empty. wanderlands.md places the curse in the north and describes the Wispen wandering Grendenheim without permanent settlements.

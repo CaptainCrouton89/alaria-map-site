@@ -20,7 +20,7 @@ The swamp forms where the Royko River's tributaries (the Sikuri, the Noara, and 
 
 Kadroka and the Tytheri have fought over this wetland for as long as they have been in conflict. Orc raiding parties push north through the swamp and Kadrokan forces try to stop them. The dead sink into the muck, and their blood mixes with the water. The locals say the reeds grow taller here because of what feeds them.
 
-When the water drops in the dry season, bones surface. Some are human, some are orc, and some come from older things. The locals collect them, burn some, and sell others. What the fighting leaves behind is the swamp's main trade.
+When the water drops in the dry season, bones surface. Some are human, some are orc, and some come from older things. The locals collect them, burn some, and sell others. Most local trade is in bones and equipment salvaged from the battlefields.
 
 ### Strategic importance
 
@@ -48,13 +48,13 @@ The water also carries disease. Parasites, infections, and swamp fevers afflict 
 
 There are no permanent settlements within the swamp proper, because flooding makes permanent construction impractical. Temporary camps, outposts, and watch stations dot its margins.
 
-The nearest large populations are in two Kadrokan cities. Dranabaru, to the north, overlooks the swamp's northern edge and houses most of the garrison forces. Arigaska, to the east, is a frontier city that faces threats from both the swamp and the savanna.
+The two nearest cities are both in Kadroka. Dranabaru lies just east of the confluence, overlooking the swamp's northern edge, and houses most of the garrison. Farther east, the frontier city of Arigaska faces threats from both the swamp and the savanna.
 
 ### Crossing the swamp
 
 Travelers coming from Kadroka in the north can get directions to known paths from Kadrokan patrols, who charge a fee and ask questions about their business. Going south means going toward the orcs, and that attracts attention.
 
-Travelers coming from Tythikerys in the south have only the paths that orc raiders made. Anyone on them who is not an orc should expect to be found by orcs, and a Tytheri war party is far more dangerous than anything that lives in the swamp.
+Every path into the swamp from Tythikerys in the south was made by orc raiders. They will find any non-orc who uses one. A Tytheri war party is far more dangerous than anything that lives in the swamp.
 
 A few individuals, among them humans, naga, and members of other peoples, know the swamp well enough to guide others through it safely. They are expensive and not always available, and most won't take anyone into Tytheri territory.
 
@@ -63,3 +63,6 @@ A few individuals, among them humans, naga, and members of other peoples, know t
 Weapons, armor, and other war material have been sinking into the muck for centuries. Scavengers retrieve what they can reach, but the deeper layers are untouched, and they hold remains from every conflict fought here. Anyone who wants to dig for them has to do it among the swamp's predators and fevers, with patrols from both sides crossing the same ground.
 
 The scavengers also tell of older things beneath the battlefield debris. The swamp existed before Kadroka and before the Tytheri. Nobody knows who fought here in earlier ages or what they left behind.
+
+<!-- author-notes -->
+Dranabaru is on the north bank east of the confluence on the painted map, not due north of the Bloodswamp. Arigaska lies farther east.

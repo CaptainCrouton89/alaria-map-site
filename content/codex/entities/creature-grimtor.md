@@ -17,13 +17,13 @@ review:
 ---
 A grimtor is a mountain-sized predator of living flesh, crusted over in lichened stone, and it looks exactly like a cliff until it moves. It picks a place that everything in the area has to pass through, settles there, and waits for prey to walk in. The wait can last a human lifetime.
 
-A party usually meets one without knowing it. They climb a known trail in the Majesty Mountains, under a grey buttress that has stood over the path as long as anyone has used it. Then a seam in the rock opens and is a mouth. A shelf of stone swings across the trail behind them and is a limb. The grimtor does not chase anyone, because by the time it moves its prey is already within reach.
+A party usually meets one without knowing it. They climb a known trail in the Majesty Mountains, under a grey buttress that has stood over the path as long as anyone has used it. Then the grimtor opens its mouth along a seam in the rock. What looked like a shelf of stone is one of its limbs, and it swings across the trail behind them. The grimtor does not chase anyone, because by the time it moves its prey is already within reach.
 
 ### Flesh under stone
 
 The stone is only a crust. It has built up over the grimtor's hide the way a tortoise grows a shell, and nobody knows how long that takes. Underneath is a vast, slow, warm-blooded beast that breathes, bleeds, and can starve like any animal.
 
-Travellers who mistake it for living stone bring the wrong magic, and the mistake kills them. Wards against animate rock do nothing. Petrification has no effect on it, and spells that bind, banish or command earth elementals find no elemental to work on. Those spells suit a scarpfall, which is a slope of real stone that wakes and slides. A grimtor has to be wounded and killed like a beast.
+Travellers who mistake it for living stone bring the wrong magic, and the mistake kills them. Wards against animate rock are meant for a scarpfall, a slope of stone that wakes and slides. They do nothing to a grimtor. Its flesh under the crust resists petrification completely. Spells that bind, banish or command earth elementals have no effect either. A grimtor has to be wounded and killed like a beast.
 
 ### Where it waits
 
@@ -37,21 +37,21 @@ It can also hold living prey in its maw for hours, pinned against the rock. Some
 
 ### Killing one
 
-Walking up to a grimtor almost never works, because it has had years to choose the ground. It strikes first against anyone who has not realized the cliff is alive. It can bring down the worked stone of an adit or a bridge on a party at will, and it can wrench the cliff loose in a rockfall on anyone who has taken cover.
+Walking up to a grimtor almost never works, because it has had years to choose the ground. If the grimtor attacks before its prey can react, its first blow is more likely to land. It can bring down the worked stone of an adit or a bridge on a party at will, and it can wrench the cliff loose in a rockfall on anyone who has taken cover.
 
-The people who do kill one knew it was there, came for it deliberately, and fought it on ground they had chosen themselves. Parties that stumble into one mostly die. Most of them are never reported missing, since the trail they were on looks the same as it did before.
+The people who do kill one knew it was there, came for it deliberately, and fought it on ground they had chosen themselves. Most parties that stumble into one are never reported missing, since the trail they were on looks the same as it did before.
 
 ### After it dies
 
 A dead grimtor no longer blocks its chokepoint, and the country behind it can be reached for the first time in generations. If the one over the adit were killed, the old workings would be open and rival parties would be racing for the red gold. A party that kills a grimtor should expect competition soon afterward for whatever it was sitting in front of.
 
-The carcass is a small mountain of meat under a shell of real stone. The flesh takes a whole season to rot. It feeds the gauntpalls, fouls the water below, and draws every scavenger in the range. The crust stays for good as a new buttress on the trail. People mark the kill on their maps, and the notch where a grimtor died keeps its name long after everyone who saw it move is dead.
+The carcass is a small mountain of meat under a shell of real stone. The flesh takes a whole season to rot. It feeds the gauntpalls, fouls the water below, and draws every scavenger in the range. The crust becomes a new buttress on the trail and outlasts everyone who saw the beast move. People mark the kill on their maps and name the notch after the grimtor. The name lasts for generations.
 
 ### Hooks
 
-*The locked adit.* A red-gold working in the Majesty Mountains has been unreachable for three generations because a grimtor holds its mouth. A backer with a claim to the old workings wants it killed. The climb is the easy part. The grimtor has been watching that trail since before the claimant's grandfather was born.
+*The locked adit.* A red-gold working in the Majesty Mountains has been unreachable for three generations because a grimtor holds its mouth. A backer with a claim to the old workings wants it killed. The grimtor has been watching that trail since before the claimant's grandfather was born.
 
-*Still alive inside.* A grimtor took someone an hour ago and has not finished the kill. The victim is pinned alive in its maw and may stay that way until nightfall, so the rescuers have only that long to reach them. The grimtor is the size of a cliff, and it gets the first blow on any rescuer who has not understood what they are looking at.
+*Still alive inside.* A grimtor took someone an hour ago and has not finished the kill. The victim is pinned alive in its maw and may stay that way until nightfall, so the rescuers have only that long to reach them. The grimtor is the size of a cliff, and it can catch rescuers by surprise if they mistake it for rock.
 
 *The new buttress.* A trail that was safe last season now has a fresh grey outcrop over a narrow stretch, lichened and still, exactly where the path pinches. It may be a rockfall, or it may be a grimtor that has just settled there. The surest way to find out is to walk under it.
 
@@ -81,3 +81,4 @@ STAT MATH (CR 16, PB +5): str26(+8) dex9(-1) con24(+7) wis16(+3) int4(-3) cha10(
 VOICE. No boldface; straight quotes; reveal-style definitional opener; burstiness; no rule-of-three triads; no AI-vocab; no scholar attribution; quest-givers unnamed (a backer with a claim). "Not undead" disclaimer not invoked; the "not animate rock / not elemental" contrast carries the canon-hygiene and is framed as a survival fact, not a turning-magic aside.
 
 PROSE PASS. Section names in SHAPE and RESIDUE above are the old ones. "What it actually is" is now "Flesh under stone", "The threshold it keeps" is "Where it waits", "Whether it can be put down" is "Killing one", and "What its dying opens" is "After it dies", which now follows "Killing one".
+- RULES AND HOOKS. The old text guaranteed the first blow. Mountain's Patience gives advantage on the first attack against a creature that has not acted yet, not automatic initiative. The scarpfall statblock lists immunity to petrification, so only the example of wards against animate rock applies to it here. In "The new buttress," walking underneath is no longer called the only way to tell because of the clues above.

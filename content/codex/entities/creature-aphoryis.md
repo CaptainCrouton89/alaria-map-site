@@ -2,7 +2,7 @@
 id: "creature-aphoryis"
 name: "Aphoryis"
 entityType: creature
-blurb: "Aphoryis is the sunken fortress of Mirsalyenar the Cruel, an octopus-bodied lich who can move inside the stasis of Slumber Deep and keeps his enemies hanging there, frozen and awake."
+blurb: "The sunken fortress of Mirsalyenar the Cruel, an octopus-bodied lich who keeps his enemies frozen and awake in the waters of Slumber Deep."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-aphoryis/banner.webp
 tags: ["fortress", "dungeon", "undead", "lich", "underwater"]
 sources:
@@ -11,7 +11,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Aphoryis is the sunken fortress of Mirsalyenar the Cruel, a lich who has mastered movement in a place where nothing should be able to move. It stands at the heart of Slumber Deep, the abyssal trench where Force and Water leylines cross and create a zone of absolute stasis. He built it from the preserved bodies of ships and leviathans caught in the Deep.
+Aphoryis is the sunken fortress of Mirsalyenar the Cruel, a lich who has mastered movement in a place where nothing should be able to move. It stands at the heart of Slumber Deep, the abyssal trench where Force and Water leylines cross and create a zone of absolute stasis. He built it from the hulls of ships and the preserved bodies of leviathans caught in the Deep.
 
 Mirsalyenar has the head of a middle-aged human man, with features that suggest Chimeyan ancestry, on the body of a massive octopus. Eight tentacles extend from where his neck should be. Each is thirty feet long and covered in suckers that gleam with bioluminescent patterns. His eyes are human but dead, filmed over with the milky corruption of undeath. He rarely speaks. When he does, his voice resonates through the water around him.
 
@@ -20,7 +20,7 @@ He was once a human wizard of considerable power, a specialist in force magic wh
 He chose the octopus body deliberately. He needed a form that could withstand the crushing pressure of Slumber Deep and sense the currents of force magic, with limbs fine enough to construct a phylactery where human hands would fail. He caught a kraken at the edge of the Drowse, the outer region where the stasis begins, and grafted himself to it, binding his soul to its flesh even as he killed it. He has been refining the design ever since. The current form is his seventh.
 
 ### Personality and demeanor
-Mirsalyenar earned his epithet by preserving his enemies conscious. When someone threatens Aphoryis or interferes with his work, he drags them to the edge of the stasis zone and releases them into it. They hang there awake, unable to move or scream, and watch the fortress go about its work just out of reach. He positions them so they can see each other. Each new victim can see that others have been hanging in the dark water for centuries.
+Mirsalyenar is called the Cruel because he keeps his enemies alive and conscious in the stasis. When someone threatens Aphoryis or interferes with his work, he drags them to the edge of the stasis zone and releases them into it. Unable to move or scream, they watch the work in the fortress just out of reach. He positions them so they can see each other. Each new victim can see that others have been hanging in the dark water for centuries.
 
 He is otherwise patient, methodical, and focused on his research. He does not enjoy conversation, explain himself, or negotiate. He takes intruders for experimentation if they look useful and puts the rest into the stasis. He has not spoken to a surface-dweller by choice in over a thousand years.
 
@@ -42,13 +42,13 @@ The result is asymmetrical, multi-leveled, and deeply confusing to navigate. Cor
 
 ### Key locations
 #### The Throne of Tentacles
-Mirsalyenar's primary chamber is a vast space at the center of the fortress, where he spends most of his time drifting in thought. The walls are lined with preserved creatures, sailors, and objects that caught his interest. He has arranged them in patterns, and only he knows what the patterns mean.
+Mirsalyenar's primary chamber is a vast space at the center of the fortress, where he spends most of his time drifting in thought. The walls are lined with preserved creatures, sailors, and objects that caught his interest. He has arranged them in patterns that seem to mean something to him.
 
 #### The Harvest Halls
 Captured subjects are vivisected and studied here, then either converted to servants or preserved for later use. Drowned sailors raised as mindless labor staff the halls.
 
 #### The Phylactery Chamber
-Mirsalyenar's phylactery is rumored to lie in a chamber at the fortress's deepest point. No living being knows exactly where, because the lich has killed every servant who helped construct it. The entrance also changes regularly, and no intruder has survived long enough to learn how.
+Mirsalyenar may keep his phylactery in a chamber at the deepest point of the fortress. No living being knows exactly where, because the lich has killed every servant who helped construct it. The entrance also changes regularly, and no intruder has survived long enough to learn how.
 
 #### The Gallery of the Frozen
 This corridor leads to the edge of the bubble and looks out on the ships and bodies suspended beyond it. Mirsalyenar sometimes brings captives here before releasing them into the stasis, so that they can see where they are going.
@@ -64,7 +64,7 @@ Mirsalyenar captures living Kendor from nearby waters, breaks their minds, and b
 Some creatures caught in the stasis zone have minds that interest Mirsalyenar, and he keeps these inside the bubble. Their bodies stay frozen while their consciousness is maintained, in a state between life and undeath. He uses them as advisors, entertainment, or experimental subjects, as the whim takes him.
 
 #### Deep Aberrations
-These creatures evolved in the darkness and crushing pressure of the ocean's deepest trenches. Mirsalyenar has befriended or bound them by unknown means. They patrol the waters around Aphoryis and intercept intruders before they can reach the fortress.
+These creatures are native to the darkness and crushing pressure of the ocean's deepest trenches. Mirsalyenar has befriended or bound them by unknown means. They patrol the waters around Aphoryis and intercept intruders before they can reach the fortress.
 
 ### Reaching the fortress
 An expedition has to get through four hazards, in this order.
@@ -78,3 +78,6 @@ An expedition has to get through four hazards, in this order.
 4. The Frozen Gauntlet is the final approach, through the suspended graveyard of ships and bodies. The stasis is absolute here, except in a few narrow channels that Mirsalyenar keeps open for his own use. Finding them without guidance is virtually impossible.
 
 There are no verified accounts of anyone escaping Aphoryis.
+
+<!-- author-notes -->
+The Deep Aberrations are native to the trenches. The original said they evolved there, but Alarian species are fixed by their true names (Races).

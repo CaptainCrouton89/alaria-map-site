@@ -24,11 +24,11 @@ Every Darkling is born with a magical attunement to shadow. Nobody has to teach 
 
 Ordinary light fails against this darkness. Torches, lanterns, and even daylight filtered through the canopy grow dim and go no further. Magical light can get through, but it is weakened. Darklings see perfectly inside their own darkness, and outsiders see nothing.
 
-When the druids performed the Binding three centuries ago, the ritual that holds the Gorathi dead in the jungle of Lethos, the Darklings supplied the darkness it needed. That darkness still helps contain the dead, and it is part of the reason Lethos is gloomy even at noon.
+Three centuries ago, the druids performed the Binding, a ritual that holds the Gorathi dead in the jungle of Lethos. The Darklings supplied the darkness the ritual needed. That darkness still helps contain the dead, and it is part of the reason Lethos is gloomy even at noon.
 
-Two different powers are at work in the Binding, and people confuse them because both are called dark. The Darklings command Vulus, the element of darkness, which they work as a substance. The power that holds the Gorathi dead is the shade-energy of Malstaris, the death-plane.
+Two different powers are at work in the Binding, and people confuse them because both are called dark. The Darklings draw darkness through Vulus, a layer of the Elemental Planes. They shape that darkness as a substance. The power that holds the Gorathi dead is the shade-energy of Malstaris, the death-plane.
 
-A Darkling who is killed dies as any other mortal does. The soul goes up to the Astral and the shadow goes down to Malstaris, while the spirit goes to Celestia and lasts there for as long as the name is still spoken. The Vulus affinity ends with the body and leaves nothing behind in the dark.
+A Darkling who is killed dies as any other mortal does. The soul goes up to the Astral and the shadow goes down to Malstaris, while the spirit goes to Celestia and lasts there as long as anyone remembers the Darkling's true name. The Vulus affinity ends with the body and leaves nothing behind in the dark.
 
 ### Culture
 Darklings live in small villages throughout Lethos. The largest concentration is in [[manual-mphqpe6f-25e2g|Ohoka]], deep in the jungle where the canopy is so thick that daylight never reaches the forest floor. They are mostly nocturnal, though they can function during the day if necessary.
@@ -76,3 +76,4 @@ A party member with darkness-related magic finds that their abilities work diffe
 <!-- author-notes -->
 - The druids were "the forefathers of elves according to some accounts." The page now says they made the elves, following faction-druids.md and race-elf.md.
 - The page gave "three native peoples" without naming the other two. They are named here as the Faeja and the druids, from the list of inhabitants in lethos.md, where the fourth group, the Rootborn, descends from Gorathi.
+- Vulus is the layer through which Darklings draw elemental darkness (magic-dark). A spirit lasts in Celestia while the true name is remembered, even if it is not spoken (First Death).

@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Requiem is a gargantuan mass of grief that forms when a keenfont is killed. A keenfont is a song that sustains itself at the Celestia seam, made of mourning and prayer that had no daemon to receive them. It holds thousands of these laments in balance, taking in new grief, shedding old, and singing the names of forgotten dead whose spirits last only as long as those names are sung. When the font dies, its grief has nowhere else to go. All of it collapses onto the spot where the font stood, then rises again at once as the Requiem.
+The Requiem is a gargantuan mass of grief that forms when a keenfont is killed. A keenfont is a song that sustains itself where the living world meets Celestia, the plane of the spirits of the dead. Mourning and prayers that no daemon receives gather at this seam and feed the song. It holds thousands of these laments in balance, taking in new grief, shedding old, and singing the names of forgotten dead whose spirits last only as long as those names are sung. When the font dies, its grief has nowhere else to go. All of it collapses onto the spot where the font stood, then rises again at once as the Requiem.
 
 ### What it does
 
@@ -23,13 +23,13 @@ Any creature that comes near the Requiem begins to grieve for strangers it never
 
 The creatures that lived around the font are scattered by the time the Requiem stands. The gallhymn, small parasites that drank from the font, have nothing left to feed on. The bierdescant that hunted them flee the scar, the silent patch of the seam where the font used to be. The grey wanmatins, motes of song that thickened in the air as a warning before the font failed, are driven off or swallowed.
 
-The thousands of spirits whose names the font was singing ended for good in the instant it died, and nothing can bring them back. Only the mourning for them survives, and the Requiem is made of it.
+The thousands of spirits whose names survived only in the song ended for good the instant the font died. Nothing can bring them back. Only the mourning for them survives, and the Requiem is made of it.
 
 ### Whether it can be ended
 
 Enough damage makes the Requiem come apart. It collapses back into the scar, and the pressure of its grief lifts from the area. Within days it forms again, because the grief that made it still has nowhere to go. This happens every time it is beaten in a fight.
 
-To end it for good, someone has to raise a new keening-font over the scar. That means gathering mourning there and singing the names of the dead until the song can sustain itself again. The Requiem's grief then drains into the new font, and it does not return. The work is slow and difficult, and it has to be done within the Requiem's reach. Most parties will try to kill it first, so a GM should give them a way to learn why it keeps coming back.
+To end it for good, someone has to raise a new keening-font over the scar. That means gathering mourning there and singing the names of the dead until the song can sustain itself again. The Requiem's grief then drains into the new font, and it does not return. The work is slow and difficult. Anyone singing over the scar is within the Requiem's reach unless the party has scattered it and can finish before it forms again. Most parties will try to kill it first, so a GM should give them a way to learn why it keeps coming back.
 
 ### Hooks
 
@@ -41,6 +41,8 @@ To end it for good, someone has to raise a new keening-font over the scar. That 
 The Requiem is a legendary creature with a lair at the silent scar where its keenfont died. Its lair actions and the six-mile reach of its regional effects — song dying in the throat, prayer returning unanswered, grief that cannot be set down — are in the statblock sidecar. Note the load-bearing rule for any GM running it: reducing it to 0 hit points does not kill it. It collapses and reforms in 1d10 days unless a keening-font or song is raised over the scar before then; only that ends it, and only then do the regional effects fade over 1d10 days. A party that wins the fight has bought a week, nothing more.
 
 <!-- author-notes -->
+The font-raiser plans to work within reach of the Requiem. Other parties can use the interval after a fight, as the Reforms trait and the mechanics here specify. A spirit lost with the font is one whose name it alone kept, as in the keenfont’s grandmother hook.
+
 GM answers / mysteries:
 - The Requiem is the cluster's apex and its central cautionary payoff: it is born when a keenfont (creature-keenfont) is killed, which is why killing the font is the worst possible move. The thousands of forgotten dead the font held end permanently in the same instant — the catastrophe.
 - Resolution beat: "restore the font/song; damage only scatters-and-reforms." Distinct from all four other creatures' beats. The "residue" is its regional-effects fade (mechanics), NOT a lore "what it leaves behind" section — none is authored, per the anti-convergence rule.

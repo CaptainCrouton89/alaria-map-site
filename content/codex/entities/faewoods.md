@@ -2,7 +2,7 @@
 id: "2890"
 name: "Faewoods"
 entityType: wilderness
-blurb: "A forest in Old Tolaria that grew in minutes when the Apparatus of Severance failed to cage the Faesong, and that still makes fae faster than anywhere else in Alaria."
+blurb: "The Apparatus of Severance failed to cage the Faesong. This forest grew in minutes and still produces fae faster than anywhere else in Alaria."
 coordinates: [245, 260]
 zoomLevel: 4
 tags: ["forest", "magical", "faesong", "old-tolaria"]
@@ -36,7 +36,7 @@ The land changes overnight as well. A clearing may form out of the song in the e
 
 #### The fae
 
-Fae are Faesong that has pooled thickly enough to take on a body. The blast soaked this soil with more of the song than any other ground in Old Tolaria. Fae form here more quickly than anywhere else in Alaria, and they are never quite finished. There are more of them here than in any other part of Old Tolaria. Because the song never runs thin in these woods, they are also more solid and more active than fae elsewhere, and more willing to bargain with mortals. Those bargains can go well or badly for the mortal.
+Where enough Faesong gathers, it takes on a body and becomes a fae. This still happens in the soil of the Faewoods. The woods have no portal to another world. The blast soaked this soil with more of the song than any other ground in Old Tolaria. Fae form here more quickly than anywhere else in Alaria, and they are never quite finished. There are more of them here than in any other part of Old Tolaria. Because the song never runs thin in these woods, they are also more solid and more active than fae elsewhere, and more willing to bargain with mortals. Those bargains can go well or badly for the mortal.
 
 #### The refugees' descendants
 
@@ -48,7 +48,7 @@ Other people come looking for a fae bargain, for magical power, or for a way to 
 
 ### Sakatia
 
-The ruined village of Sakatia lies somewhere in the Faewoods. It was a settlement of Old Tolaria, and the forest swallowed it when it erupted. Its people died or fled. The buildings are still there, and the growth is slowly consuming them.
+The ruined village of Sakatia lies somewhere in the Faewoods. The forest swallowed this settlement of Old Tolaria in the first minutes of its growth. Some villagers died or fled. The trees absorbed others, whose faces are still visible in the bark. The buildings are still there, and the growth is slowly consuming them.
 
 See: Sakatia
 
@@ -60,7 +60,7 @@ Someone made a deal in the Faewoods and now regrets it. A fae contract can be br
 
 #### The growing
 
-The Faewoods have begun to expand for the first time in centuries. Villages on the forest's edge are being swallowed, and the new growth feels wrong even to people who know the old wood. The Apparatus may be losing its grip on what it still holds, or the Faesong here may have begun to sour, as it has in some of the old reservoirs elsewhere.
+The Faewoods have begun to expand for the first time in centuries. Within Old Tolaria, the forest is swallowing villages along its edge. The new growth feels wrong even to people who know the old wood. The Apparatus may be losing its grip on what it still holds, or the Faesong here may have begun to sour, as it has in some of the old reservoirs elsewhere.
 
 #### Lost Tolarian knowledge
 
@@ -72,3 +72,4 @@ The concentrated Faesong in the woods can be harvested by someone with the right
 
 <!-- author-notes -->
 - The page used to say Faesong pools thicker here than anywhere in Alaria. Enera Savaci (3515) is the deepest pool in the world, so the claim now covers Old Tolaria only. Fae still form faster here than anywhere else.
+- Some villagers were absorbed into the trees (sakatia and innerrim), so death and flight do not account for everyone. The growth in the hook stays inside Old Tolaria because the border of the dead zone holds (old-tolaria, The leak and the cordon).

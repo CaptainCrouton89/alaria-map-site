@@ -20,11 +20,11 @@ The Krell Lands are the jungle of southeastern Ve, overrun by the insectoid Krel
 
 ### The Consumption
 
-The Krell first swarmed out of the deep jungle around 3100 SD. No one learned where they had been before that. They overwhelmed settlements faster than messengers could carry warnings, and within two generations every civilization east of the Suki Hills had fallen. That conquest is called the Consumption.
+No one knows where the Krell lived before they came to this jungle. Around 3100 SD the first swarms emerged from deep in the forest. They overwhelmed settlements faster than messengers could carry warnings, and within two generations every civilization east of the Suki Hills had fallen. That conquest is called the Consumption.
 
-Each attack followed the same pattern. Scouts came first, then workers who prepared the ground, and then the swarm, which stripped a settlement of everything organic. It left the buildings standing, the fields bare to the soil, and no sign of the people.
+Each attack followed the same pattern. Scouts came first, then workers who prepared the ground, and then the swarm. The Krell clicked and chittered as they stripped a settlement of everything organic. They left the buildings standing, the fields bare to the soil, and no sign of the people.
 
-Theoron, Valifax, and the Jaipon Confederacy were among the kingdoms lost. They are remembered in written histories and by the families of refugees. Roots and fungus are slowly breaking down their ruins, and a few desperate people still go in to search them.
+The fallen realms included Theoron, Valifax, and the Jaipon Confederacy. Written histories and the memories of refugees preserve their stories. Roots and fungus are slowly breaking down their ruins, and a few desperate people still go in to search them.
 
 ### Geography
 
@@ -50,11 +50,11 @@ This is the largest known hive, with an estimated population of more than 200,00
 
 #### The Burrower
 
-The Burrower's hive is in the southern Hardshells, but her tunnels run far beyond the land she holds on the surface. They may already reach beneath the Suki Hills. Yuki's Burner teams spend most of their time collapsing her exploratory tunnels before they can come up inside the city's perimeter.
+The Burrower's hive is in the southern Hardshells, but her tunnels run far beyond the land she holds on the surface. They may already reach beneath the Suki Hills. Yuki's burner teams spend most of their time collapsing her exploratory tunnels before they can come up inside the city's perimeter.
 
 #### The Clutch Sisters
 
-Three smaller queens share the southern Hardshells and cooperate, an unusual arrangement among the Krell. Observers cannot tell whether they are true allies or are each too weak to defeat the other two. Together they control perhaps 25,000 Krell.
+Three smaller queens share the southern Hardshells and cooperate, an unusual arrangement among the Krell. They may be allies, or each may be too weak to defeat the other two. Their cooperation may have some other cause the watchers have yet to discover. Together they control perhaps 25,000 Krell.
 
 #### Ironjaw
 
@@ -62,7 +62,7 @@ Ironjaw is a northern queen with about 80,000 Krell. Her soldiers grow enlarged 
 
 #### The Hollow Queen
 
-This hive holds lowland jungle in the east. Its warriors make a hollow clicking that carries for miles. They are lighter and faster than other Krell soldiers, better at running down prey than at besieging a town, and their raids reach deeper into the surviving human settlements than those of any other hive.
+This hive holds lowland jungle in the east. Its warriors make a hollow clicking that carries for miles. They are lighter and faster than other Krell soldiers, better at running down prey than at besieging a town. The raids attributed to this hive reach deeper into the surviving human settlements than those of any other hive.
 
 #### The Weaver
 
@@ -92,13 +92,13 @@ Dozens of smaller hives survive in the gaps between the major ones. Some have on
 
 The queens fight over territory constantly. A single battle can kill thousands of soldiers on both sides and devastate the jungle between two hives. Everyone outside the Krell Lands benefits, because a hive at war with its neighbor has little to spare for expanding west.
 
-The border-watchers have noticed that the larger hives are getting larger. The Mother of Shells has absorbed at least two minor hives in the past decade. If one queen came to dominate the others, the hives could swarm together.
+The border-watchers have noticed that the larger hives are getting larger. The Mother of Shells has absorbed at least two minor hives in the past decade. If one queen came to dominate the others, the hives would swarm together.
 
 ### What survives
 
 Some creatures were too dangerous, too fast, or too unpalatable for the Krell to eat. Raptors still hunt in the Raptor Hills, and Snakemarsh is full of serpents. Deep in the jungle, a few creatures have learned to live alongside the Krell or to hide from them.
 
-People survive here too. A few hundred descendants of refugees live on platforms in the trees of Snakemarsh. There are rumors of other communities further in: villages that have avoided detection, refugees who never made it out, and even people who have come to some arrangement with a hive. Checking any of these stories means entering Krell territory, and few people try.
+People survive here too. A few hundred refugees and their descendants live on platforms in the trees of Snakemarsh. There are rumors of other communities further in: villages that have avoided detection, refugees who never made it out, and even people who have come to some arrangement with a hive. Checking any of these stories means entering Krell territory, and few people try.
 
 ### The ruins
 
@@ -120,7 +120,7 @@ Chitin Cove is the only safe landing on the coast of the Krell Lands. It is name
 
 <!-- author-notes -->
 - Width corrected from "roughly three hundred miles" to "about two hundred." At 8 miles per pin unit the map puts the Suki Hills pin about 210 miles from the east coast at the same latitude. The north-south figure is unchanged.
-- Survivors: the page used to treat all survivors inside the Krell Lands as unverifiable rumor. The Snakemarsh page states that a few hundred marsh-dwellers live there, so they are now given as fact and the rumors cover other communities.
+- Survivors: the page used to treat all survivors inside the Krell Lands as unverifiable rumor. Snakemarsh counts a few hundred refugees and their descendants there. The old realms included elvish enclaves, and elves live five times as long as humans (race-elf.md), so the dates do not rule out living refugees. The rumors cover other communities.
 - "The swamps shelter their own ecosystems" now names only Snakemarsh, because the Blisterswamp page says almost nothing lives there.
 - The Clutch Sisters' "southern mountains" are the southern Hardshells, per the Hardshell Mountains page.
 - The page used to say no expedition had survived long enough to check the stone that burns. The Winger Mountains page says several have returned, so this page now says none has brought back proof.

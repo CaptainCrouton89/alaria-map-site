@@ -31,7 +31,7 @@ Selengreyb is the coldest part of Venalthier. Temperatures average -40°C to -50
 
 Nowhere in Venalthier is further from help. An emergency on the plateau is almost certainly fatal, because no rescue will come.
 
-The surface has no resources worth the trip, no trade route crosses it, and no settlement could survive on it. The plateau effectively divides Venalthier into western and eastern sectors. Going around takes a long time, and going across is nearly impossible.
+The plateau separates eastern Venalthier from the west. No settlement could survive on the surface, which offers nothing worth the journey. The detour around it takes a long time. Crossing is nearly impossible, and no trade route runs over the plateau.
 
 ### Winds and glaciers
 
@@ -43,7 +43,7 @@ Near the plateau's center is a shallow depression perhaps 20 miles across. Compa
 
 Alaria had three moons until the Ezz Rift, 12 million years ago. When the Rift flooded the world with Ezz, the third moon shattered. Most of the pieces burned up or fell into the oceans. One major fragment, perhaps a mile across, struck Selengreyb while it was still temperate land and buried itself deep in the bedrock. The glaciers formed over it later, and it now lies under hundreds of feet of ice.
 
-The moon was made of something different from ordinary stone. Its material holds concentrated planar resonance, a crystallized connection to the astral and elemental planes, and it is still active. It is magnetic, which is what disturbs the compasses. It also gives off low-level planar radiation, which causes the headaches and nausea. The dreams are the fragment's own memories of the moon's last moments as it fell.
+The moon was made of something other than ordinary stone. The fragment still holds crystallized connections to the Astral Plane and the Elemental Planes, a property called concentrated planar resonance. It is magnetic, which is what disturbs the compasses. It also gives off low-level planar radiation, which causes the headaches and nausea. The dreams are the fragment's own memories of the moon's last moments as it fell.
 
 People who stay too long stop wanting to leave. They become convinced that the moon is about to tell them something important if they listen a little longer.
 
@@ -51,7 +51,7 @@ People who stay too long stop wanting to leave. They become convinced that the m
 
 The Nabuhe know what is buried here, because their ancestors watched Riin scholars try to dig it up two thousand years ago. The expedition went mad. Survivors described seeing through the ice into the Astral Plane, living through time in random order, and hearing the moon speak to them. The Riin abandoned the project and began their merger with Eyendra shortly afterward, possibly because of what they had learned from the fragment.
 
-The material would be immensely valuable to anyone who could extract it. It would revolutionize magical research and make new forms of planar travel possible. It might also restore connections to planes that have grown distant since the Rift. Nobody has ever brought any out. The ice is too deep and the conditions too harsh, and the fragment's effect on the mind is too severe.
+With a piece of the moon to study, magicians could develop new ways to travel between planes. They might even restore connections to planes that have grown distant since the Rift. That makes the fragment immensely valuable, but nobody has managed to extract any of it. Anyone trying to dig through hundreds of feet of ice in this cold risks staying long enough to lose the will to leave.
 
 <!-- author-notes -->
 - Ezz Rift: the earlier text said the Rift created the planar stack. Locked canon has Azus closing the stack about 23.5 million years ago and the Rift flooding it with Ezz 12 million years ago, so the page now says the Rift flooded the world.

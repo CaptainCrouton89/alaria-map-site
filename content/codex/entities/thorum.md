@@ -2,7 +2,7 @@
 id: "359"
 name: "Thorum"
 entityType: region
-blurb: "The northernmost of the Widebarrow mountain states, a dwarven highland kingdom whose eastern towns were settled by migrants from Shyona."
+blurb: "The northernmost of the Widebarrow mountain states, an isolated dwarven highland kingdom whose eastern towns were named by descendants of migrants from Shyona."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/359/banner.webp
 coordinates: [557, 229]
 zoomLevel: 2
@@ -33,7 +33,7 @@ East of the mountains the land opens into the plains of Greumtuk, the flattest g
 
 ### Settlements
 
-Town names show which community settled where. Dorley and Pichor are older settlements, with the rougher western names common across the Widebarrow states. Kamikawa and Oyachi in the east, and Tochiya near the northern frontier, were settled later and have names from the Shyonan migration. The river Myuta has one too. Generations of getting through the same winters have mattered more to these towns than where their founders came from.
+Dorley and Pichor are older settlements, with the rougher western names common across the Widebarrow states. Kamikawa and Oyachi in the east, and Tochiya near the northern frontier, were settled later and have names from the Shyonan migration. The river Myuta has one too. Generations of getting through the same winters have mattered more to these towns than where their founders came from.
 
 Dorley is the capital, but no single city runs Thorum. The work of government is divided among the highland towns. Tochiya handles most of the trade with Shyona and any business concerning the border.
 

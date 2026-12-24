@@ -16,7 +16,7 @@ Yuki is a fortified city-state in the Suki Hills, and the first line of defense 
 
 ### The aether-tapper population
 
-Roughly a third of the city's twelve thousand residents are aether-tappers, the goblins who can draw Aether out of the air and fix it into the liquid that fuels magical devices throughout Alaria. Their ancestors fled the Krell Lands during the Consumption, the Krell conquest of the country east of the hills.
+Roughly a third of the city's twelve thousand residents are aether-tappers, goblins who draw Aether from the air and bind it with water to make liquid fuel for magical devices throughout Alaria. Their ancestors fled the Krell Lands during the Consumption, the Krell conquest of the country east of the hills.
 
 The aether-tappers keep the city's defenses running. Their Aether powers the alarm systems, the communication network, and the trap arrays that ring the hills. A Krell scout cannot approach within two miles of Yuki without triggering enchanted sensors that alert the entire garrison.
 
@@ -24,11 +24,11 @@ In return, Yuki treats them as citizens. Most of Ve views goblins as vermin or a
 
 ### Defenses
 
-Yuki cannot match the Krell in numbers, so it tries to make each incursion cost them more than it gains. Two centuries of skirmishes have taught the city to rely on three things.
+The Krell far outnumber the defenders of Yuki. In two centuries of skirmishes the city has built its defenses around a single aim: to inflict enough losses to make the Krell break off an attack.
 
 #### The kill zones
 
-The approaches to Yuki are laced with pitfalls, spike arrays, poison gas vents, and alchemical fire triggers. The trappers know exactly which paths are safe, and anyone who comes without one is gambling. They maintain the traps constantly and move them often, so that Krell scouts can't map them.
+The approaches to Yuki are laced with pitfalls, spike arrays, poison gas vents, and alchemical fire triggers. Only the trappers know exactly which paths are safe. They maintain the traps constantly and move them often, so that Krell scouts can't map them.
 
 #### The watchtowers
 
@@ -52,7 +52,7 @@ Yuki knows more about the Krell Lands than any other settlement does. It sells m
 
 #### Expedition support
 
-Most people mad enough to enter the Krell Lands set out from Yuki. The city sells them guides and supplies, both expensive. It also sells extraction guarantees, a promise to go in and bring the expedition out, which cost far more and cover only limited circumstances. Most expeditions fail, and Yuki is paid either way.
+Most people mad enough to enter the Krell Lands set out from Yuki. The city sells them guides and supplies, both expensive. For a much higher price, the city offers an extraction guarantee. It promises to bring the expedition out, but only under limited circumstances. Most expeditions fail, and Yuki still makes a profit.
 
 ### Governance
 
@@ -62,10 +62,10 @@ The current First Speaker is Matron Vesara Koh, a human woman whose family has h
 
 ### The unspoken fear
 
-Yuki has twelve thousand people. The nearest Krell hive has over two hundred thousand. If a queen ever decides to swarm west, Yuki's defenses will hold for days or perhaps weeks, and then they will fail. Everyone in the city knows this.
+Yuki has twelve thousand people. The nearest Krell hive has over two hundred thousand. If a queen ever decides to swarm west, Yuki's defenses might hold for days or even weeks before they fail. Everyone in the city knows this.
 
 The city prepares for that day, though people don't discuss it openly. Evacuation routes are maintained, and supplies are cached along the road to Chimea. Children are taught the escape protocols as soon as they can walk. So far the Krell have never made a serious attempt to take the city.
 
 <!-- author-notes -->
-- Aether source: the page used to say the aether-tappers' secretions fuel magical devices. The Aether page (`magic-aether.md`), the Aether-tapper page and the Lanthornia page all say they draw raw Aether from the air and fix it with water, so this page now says the same.
+- Aether source: the page used to say the aether-tappers' secretions fuel magical devices. The Lanthornia page places raw Aether in the air. The Aether and Aether-tapper pages describe how goblins draw it out and fix it with water.
 - Unsettled: this page gives the nearest hive over two hundred thousand Krell. That figure matches the Mother of Shells in the central Hardshells, but the Krell Lands page puts the Burrower's tunnels closest to Yuki and gives her hive no population.

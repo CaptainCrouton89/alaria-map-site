@@ -28,7 +28,7 @@ Warm and cold currents meet here, so the water is full of sea life, which helps 
 
 A Seafloor Giant is a predator made of living stone. The smallest stand about 60 feet tall and the largest over 200. Giants cannot swim, so they walk along the bottom, and the spires on their backs break the surface. Barnacles and coral cover the rest of the body. From the deck of a ship, a Giant looks exactly like a reef or a small island.
 
-A hunting Giant stands in a shipping lane and waits for a vessel to come close. When the ship runs aground on its back, the Giant rises and tilts the hull, then drags it under to feed. The crew has a few seconds to cut free. Giants walk at perhaps a mile per hour, which is enough for a hunter whose prey comes to it.
+A hunting Giant waits in a shipping lane until a vessel comes close, then moves into its path. If the ship runs aground on the spires, the Giant lifts the hull and tilts it. The crew has only a few seconds to cut free before the Giant dives and drags the ship under to feed. Giants walk at perhaps a mile an hour, so they depend on ambush.
 
 The spires take decades to grow. Giants choose their positions well, but sailors who have watched them disagree about whether they think.
 
@@ -36,7 +36,7 @@ The spires take decades to grow. Giants choose their positions well, but sailors
 
 Each Giant holds a territory, usually near a shipping lane or the approach to one of the real islands. Together the territories form a maze. Some routes through it are safe for a time, until the Giants move and the pattern changes.
 
-Three of the hunting grounds have names. The Graveyard is the most crowded, with at least a dozen Giants, and its wrecks can be seen in the shallow water. Golden Approach is the most direct route to the richest islands and the most heavily hunted. The Shallows draw Giants that prefer smaller prey. A ship sometimes comes through the Shallows intact, but its crew rarely survives.
+At least a dozen Giants patrol the Graveyard, more than anywhere else. It takes its name from the wrecks visible in the shallows. Golden Approach is the most direct route to the richest islands and the most heavily hunted. The Shallows draw Giants that prefer smaller prey. A ship sometimes comes through the Shallows intact, but its crew rarely survives.
 
 ### The gold
 
@@ -46,7 +46,7 @@ Veins of gold run through every sizable island and the seabed around it, and gol
 
 Expeditions set out regularly from Teku, from Mueras, and from any other port where someone can assemble a ship and crew. The danger keeps the competition down, which is part of the appeal. Most expeditions fail. One that succeeds brings back enough gold to pay for ten more attempts, so there is always another crew preparing to leave.
 
-Crews have several ways of getting past the Giants, and each of them works some of the time. A fast ship can sprint through a territory before the Giant reacts. Some captains coat the hull with substances that make it "taste" like stone to a Giant. Others sail in a group and accept that some of the ships will be lost. A few hunters leave their ship behind and swim or dive to the islands. There are also specialists for hire who claim they can predict where the Giants will move.
+Crews have several ways of getting past the Giants, and each of them works some of the time. A fast ship can sprint through a territory before the Giant reacts. Some captains coat the hull with substances that make it "taste" like stone to a Giant. Others take sacrificial escorts, sailing in a group with the understanding that some ships will be lost. A few hunters leave their ship behind and swim or dive to the islands. Hunters can also pay for Giant-reading. The specialists who offer it claim they can predict where the Giants will move.
 
 The few who have returned agree on some practical advice. Giants sense vibration, so a quiet ship lasts longer. They ignore things that do not move, and playing dead sometimes works. They hunt more actively at certain times, possibly because of the tides or their feeding cycles. They do not come ashore, so anyone who reaches an island is safe from them until it is time to leave.
 
@@ -58,7 +58,7 @@ The real islands are volcanic rock, and most have only sparse vegetation. Gold l
 
 The largest island has enough soil for jungle, and ruins stand among the trees: carved stone buildings, broken statues, and inscriptions in a language no one can identify. A civilization older than humanity built them. Its people lived here before the Giants arrived, and possibly before the gold formed.
 
-The buildings were not made for human bodies. The doorways are too tall and the stairs are the wrong proportions, which suggests a race of giants unrelated to the stone creatures offshore. The carvings show animals that match nothing alive. No one has learned what happened to the builders. They may have created the Seafloor Giants, or been destroyed by them.
+The doorways are far too tall for humans, and the steps are the wrong size for a human stride. The builders may have been a race of giants distinct from the Seafloor Giants. The carvings show creatures that match nothing alive. No one has learned what happened to the builders. They may have created the Seafloor Giants, or been destroyed by them.
 
 ### Who comes here
 

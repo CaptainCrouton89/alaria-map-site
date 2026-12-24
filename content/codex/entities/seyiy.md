@@ -17,7 +17,7 @@ Rolling hills give way to sudden drops. Rivers that flow placidly through the lo
 
 ### River systems
 
-Water drains from Seyiy in three directions. Three major rivers flow north through Bloodwood and empty into Farthing Inlet. To the west, numerous rivers descend through North Aphenlein and Aphenlein to Thrumbling Bay. The Saploeth River and its tributaries run east through Bygos Shemazari to the coast.
+Water drains from Seyiy in three directions. Three major rivers flow north through Bloodwood and empty into Farthing Inlet. To the west, numerous rivers descend through North Aphenlein and Aphenlein to Thrumbling Bay. The Snaptooth River and its tributaries run east through Bygos Shemazari to the coast.
 
 Overland travel through the jungle is nearly impossible, so these rivers are the only practical highways through the Elder Wilds. They are difficult and dangerous, but a boat can get through.
 
@@ -29,6 +29,7 @@ Pterodactyls perch on the arches, and water hags hunt among the falls. The water
 
 ### Urzula
 
-The city of Urzula is built beneath massive waterfalls north of the Archfalls. It is the only significant settlement in the Elder Wilds outside L'Coth D'hari. Its buildings cling to the cliff faces and fill the caves behind the falling water. Climbers hang from ropes to harvest the plants that grow in the mist: rare herbs, medicinal mosses, and bioluminescent fungi. The only ways in are dangerous climbing routes and the treacherous rivers.
+Urzula, the only significant settlement in the Elder Wilds outside L'Coth D'hari, stands beneath the great waterfalls north of the Archfalls, over the ruins of an ancient titan city.
 
-The ruins of an ancient titan city lie beneath the modern one. Urzula's people know the ruins are there, because they occasionally find artifacts, strange inscriptions, and chambers whose purpose they cannot work out. They have never fully explored what lies below. The depths are dangerous, and staying alive in Seyiy takes up most of their attention.
+<!-- author-notes -->
+The map and the river entry give Snaptooth River for the eastward course through Bygos Shemazari. The older text called it Saploeth. The full account of the climbers, the harvest and the titan ruins is in Urzula.

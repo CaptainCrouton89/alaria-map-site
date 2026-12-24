@@ -9,7 +9,7 @@ sources: ["all_sections_formatted/Aboyinzu.md#L5987"]
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-The Rivoleta River drains the eastern Chull Lands, flowing south through the Hills of Meus before joining the River of Petals in the northern Cerulean Crests. The name means "little violent one" in an old Dalizi dialect. The river is unpredictable, and in places it is dangerous.
+The Rivoleta River drains the eastern Chull Lands, flowing south through the Hills of Meus before joining the River of Petals upstream of Kisro. The name means "little violent one" in an old Dalizi dialect. The river is unpredictable, and in places it is dangerous.
 
 ### Course
 
@@ -17,11 +17,11 @@ The Rivoleta rises from numerous springs and seeps in the eastern Chull Lands, g
 
 As the river enters the Hills of Meus, the gradient increases and the water picks up speed. This middle section is the most treacherous. The riverbed is rocky and irregular, with sudden drops and unexpected rapids, and logjams redirect the flow without warning. The "violent" in the river's name refers primarily to this stretch.
 
-The lower Rivoleta calms as it approaches the Cerulean Crests and keeps to a single channel until it joins the River of Petals. The two rivers meet in a small valley that marks one of the easier passes through the northern Crests.
+The lower Rivoleta calms as it approaches the Cerulean Crests. A small valley here marks one of the easier passes through the northern Crests. The river keeps to a single channel the rest of the way to the River of Petals.
 
 ### Size and water
 
-The Rivoleta is perhaps sixty feet wide at its broadest and twenty feet in the narrow stretches. It runs fast for its size, because the Chull Lands feed it abundant water and it drops significantly over its twenty-five mile course.
+The Rivoleta is perhaps sixty feet wide at its broadest and twenty feet in the narrow stretches. It runs fast for its size, because the Chull Lands feed it abundant water and it drops significantly over its twenty-five-mile course.
 
 Sediment from the Chull Lands turns the water a murky brown for most of its length. The lower river also picks up copper from the Cerulean Crests watershed, which gradually gives it a greenish tint. The water is drinkable but has a mineral taste.
 
@@ -40,3 +40,7 @@ During the spring melt the water rises several feet and the current becomes much
 Stone Ford cannot be crossed while it lasts. Travelers must either wait for the water to recede, which typically takes several weeks, or detour far downstream to the confluence with the River of Petals. The detour adds days to any journey.
 
 The flood leaves debris all along the river, including the occasional valuable item swept from upstream. After the water recedes, locals pick through the deposits looking for anything worthwhile. They find tools and weapons, and sometimes the remains of travelers who died in the Chull Lands.
+
+<!-- author-notes -->
+- The painted map shows the Rivoleta meeting the River of Petals south of the Crests, above Kisro. The River of Petals flows south from the central Crests in the-river-of-petals.md, and kisro.md has it carrying the Rivoleta by the time it reaches the city. The small valley and pass remain in the northern Crests, but the confluence is no longer there.
+- The lower river picks up copper as it passes the Crests. Sediment from the upstream Chull Lands cannot already contain copper from the Crests downstream.

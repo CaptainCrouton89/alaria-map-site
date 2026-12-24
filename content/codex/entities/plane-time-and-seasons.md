@@ -13,7 +13,7 @@ review:
 ---
 The sun passes around the center strip of the sky every day, all year. Its path is chosen by Bryn, the awakened spirit of the sun, and the land beneath that path is warm. Alaria has no axial tilt. The poles are cold because Bryn's band of warmth stays near the equatorial belt, and the congregations singing today cannot draw it far enough away to reach them.
 
-Seasons come and go when followers convince Bryn to traverse a different trail across Alaria. When the northern monasteries sing loudest, summer comes to the north; when the southern congregations raise their voices, warmth travels south. Congregations that sing together to steer the sun are called prayer-coalitions.
+Seasons change when congregations sing Faesong to draw Bryn onto a different path across Alaria. When the northern monasteries sing loudest, summer comes to the north; when the southern congregations raise their voices, warmth travels south. Congregations that sing together to steer the sun are called prayer-coalitions.
 
 Two moons, Auris and Nyxara, pass over at various times throughout their cycles. A third moon once existed but was lost. People remember it in the name "Killing Moon," which they give to the catastrophic periods, every several thousand years, when the sky destabilizes and its light can kill.
 
@@ -42,7 +42,7 @@ These names describe the season the coalitions agreed to. If a coalition defects
 
 ### Seasons and the Accord
 
-The Accord is an agreement about where Bryn should be led, and Bryn still follows the singing. A quarter runs long or ends early, without warning, whenever a coalition defects from the rotation, collapses, or loses a sun-war.
+The Accord is an agreement about where Bryn should be led, and Bryn still follows the singing. A season can run long or end early without warning if a coalition defects from the rotation, collapses, or loses a sun-war.
 
 Sun-wars are fought over who holds the right to steer Bryn, at which latitudes, and for how long. The solar theocracy grew out of these wars, along with the law of light, which decides who may sing to the sun, and the sun-tax, which is charged to the communities it warms. The pages on Bryn and the Solar Accord cover the politics and the churches behind them.
 
@@ -56,7 +56,7 @@ Most cultures observe both sets of holidays, though the emphasis varies. Moon el
 
 #### Lunar holidays
 
-Auris has an 11-day cycle that marks the week. Nyxara has a 23-day cycle. Because 11 and 23 share no common factor, the two moons are full together only once every 253 days, a little longer than a civil year. That night is Brightnight. They are also new together once every 253 days, on Hollownight, which falls about half a cycle after Brightnight. Both are important holidays. Lunar cultures also keep the monthly rhythms of Nyxara and the weekly tide of Auris.
+Auris has an 11-day cycle that marks the week. Nyxara has a 23-day cycle. Because 11 and 23 have no common factor greater than one, the two moons are full together only once every 253 days, a little longer than a civil year. That night is Brightnight. They are also new together once every 253 days, on Hollownight, which falls about half a cycle after Brightnight. Both are important holidays. Lunar cultures also keep the monthly rhythms of Nyxara and the weekly tide of Auris.
 
 #### Solar holidays
 
@@ -65,7 +65,7 @@ Four solar holidays mark the turning points of the year:
 - Newlight is the first day of Kindling and of the civil year. It celebrates the return of the warmth.
 - The Crown is midsummer, in the middle of Highsun, when the warmth is strongest.
 - The Last Sheaf falls in the final week of Goldreap, when the harvest is in.
-- The Hearthhold is midwinter, in the middle of Deepcold. It is kept hardest of the four. Households put lamps in every window and make what cheer they can against the cold and dark, while the singers strain to turn Bryn back.
+- The Hearthhold is midwinter, in the middle of Deepcold. People put more effort into celebrating the Hearthhold than any of the other three holidays. Households put lamps in every window and make what cheer they can against the cold and dark, while the singers strain to turn Bryn back.
 
 ### The 11-day week
 
@@ -103,3 +103,5 @@ The present is "3376 SD" — the locked figure per cosmology-decisions §5.
 Prose pass, facts aligned with other pages:
 - The poles: this page used to say no coalition had ever held the sun that far from the equator for long, and also that warmth reached the deep north for generations. It now says today's coalitions cannot reach the poles, matching person-bryn.
 - The solar holidays, the Great Cycle and the SD/BSD reckoning were each described twice. Each is now described once.
+
+- A coalition can change the length of a season, not the 25 days of a civil quarter (Solar Accord and the calendar). The singing is Faesong, as on the Bryn page.

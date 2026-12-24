@@ -11,7 +11,7 @@ sources: ["all_sections_formatted/Clueanda.md#L4849"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-The Steppe of Aziirn is a vast expanse of dry grassland stretching east from the three eastern forests (Pystinwood, Milrar, and Telwood) toward the distant Kharvorn Mountains and the territories beyond. It is named for Aziirn, a legendary figure who walked these plains in ages past with footsteps so heavy they flattened the land. Depending on who tells the story, he was a giant, a hero, or a god.
+The Steppe of Aziirn is a vast expanse of dry grassland stretching east from the three eastern forests (Pystinwood, Milrar, and Telwood) toward the distant Kharvorn Mountains and the territories beyond. The steppe takes its name from the legend of Aziirn, who walked these plains in ages past with footsteps so heavy they flattened the land. Depending on who tells the story, he was a giant, a hero, or a god.
 
 ### Geography
 
@@ -45,4 +45,8 @@ Small settled communities survive where the steppe meets other terrain: along ri
 
 The steppe lies between the Westwilds and the Kharvorn region, and between the orc states and the territories to the east. Crossing it is possible but difficult, and going around is usually easier. Trade routes detour, invasions bog down in the grass, and the peoples on either side have had little contact. This has shaped the politics of the region for centuries.
 
-The Grand Tolkarsus valley is the only practical route across the southern steppe. The orc state of Tarn controls the river, which gives it influence far beyond its own borders.
+The Grand Tolkarsus valley is the only practical route across the southern steppe. The orc state of Tarn controls a stretch of the middle river, which gives it influence far beyond its own borders.
+
+<!-- author-notes -->
+- Tarn controls a stretch of the middle Grand Tolkarsus, not the whole river. The Tarn page puts it at roughly 60 miles, and the Grand Tolkarsus page identifies the stretch in Plenjorn Swamp.
+- The restriction on trees away from watercourses now excludes the eastern rise, where this page describes scattered trees. The claim that the steppe offers no shelter now allows for the caves and year-round spring described in Lev's Salvation.

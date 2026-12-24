@@ -14,7 +14,7 @@ Slavewatch is a Gorathi fortress carved into the central Freedom Mountains, over
 
 ### Purpose
 
-Slavewatch's official orders are to monitor the passes between Tamadrez and the Slaver's Coast, and to intercept escaped slaves trying to flee through the highlands. It reports escape network activity to the Gorathi authorities. It also gives Gorath a military presence deep in Tamadrezan territory.
+Slavewatch's official orders are to monitor the passes between Tamadrez and the Slaver's Coast, and to intercept escaped slaves trying to flee through the highlands. It reports escape network activity to the Gorathi authorities. The garrison gives Gorath a permanent military presence in the mountains on the border of Tamadrez.
 
 The garrison does carry out these orders, but inconsistently, and it can be paid to ignore them.
 
@@ -40,11 +40,13 @@ Beneath the fortress, the Drasnian tunnels remain partially intact and extend de
 
 ### Commander Volso and his network
 
-Volso's family has held the post for three generations. The navigation fee was occasional graft until he turned it into a standing tariff with a schedule. His own entry covers his character and his dealings in full. He relies on several other people to keep the money moving.
+Volso's family has held the post for three generations. The navigation fee was occasional graft until he turned it into a standing tariff with a schedule. He relies on several other people to keep the money moving.
 
-Helmo, his broker, keeps the ledger that decides which passes are watched and which are left open. He also keeps a second ledger, naming the imperial officials who have taken bribes, which protects the Tribune from being replaced. Among the slaver captains who pay into the comfort fund is Vasco, who has had two ships sunk by the dragon Agtakkeri and is superstitious about every dawn at sea. The port-bosses who run the extraction ports pay in too. One of them, Corin, runs his stretch of the Slaver's Coast the way a clerk runs a warehouse. In the north, the Tamadrezan reeves gather the villages' coin. All of these payments are entered in Helmo's book, and the garrison keeps a cut of each.
+Helmo, his broker, keeps the ledger that decides which passes are watched and which are left open. He also keeps a second ledger, naming the imperial officials who have taken bribes, which protects the Tribune from being replaced.
 
-Emperor Veramus suspects that Volso is corrupt but cannot prove how the scheme works. Replacing him would mean finding an officer both able to hold the passes and unwilling to be bought, and such officers tend to die of "mountain fever" inside their first year. So the emperor watches and does not move.
+Vasco is one of the slaver captains who pay into the comfort fund. The dragon Agtakkeri has sunk two of his ships, and he is superstitious about every dawn at sea. The port-bosses who run the extraction ports pay in too. One of them, Corin, runs his stretch of the Slaver's Coast the way a clerk runs a warehouse. In the north, the Tamadrezan reeves gather the villages' coin. Helmo enters all these payments in the first ledger, and the garrison keeps a cut of each.
+
+Emperor Veramus suspected Volso of corruption. His spymaster has since brought him proof that Volso takes money from both sides. Replacing him would mean finding an officer both able to hold the passes and unwilling to be bought, and such officers tend to die of "mountain fever" inside their first year. For now Veramus has left Volso in command and keeps watch over him.
 
 At least one honest officer has survived. Renzo, a lieutenant of the garrison, signs the same manifests and draws on the same fund as everyone else. He uses his place inside the fortress to route soldiers away from fugitive crossings, then forges the record to match. In an honest garrison he would be conspicuous. At Slavewatch his missing patrols look exactly like all the others, and Volso has not yet noticed.
 
@@ -70,7 +72,7 @@ The party needs to move escaped slaves through the mountains. Kassander will dea
 
 #### The emperor's spy
 
-Veramus has finally sent someone to investigate Slavewatch properly. The spy's cover is convincing. The party might be hired to protect them, or to expose them before they report back.
+Set this adventure during the investigation that exposed Volso to the emperor. Veramus has sent a spy to Slavewatch under a convincing cover. The party might be hired to protect the spy or to expose her before she reports back.
 
 #### Kassander's insurance
 
@@ -78,3 +80,5 @@ The commander has kept records of every bribe, every favor, and every Gorathi of
 
 <!-- author-notes -->
 Fact changed in the prose pass: "Purpose" used to say the passes connect "north and south Tamadrez." Tamadrez is only the northern side of Pesalolo; the passes cross from it to the Slaver's Coast (pesalolo.md, person-kassander-volso.md).
+
+Slavewatch stands in the Freedom Mountains between the two coasts, not deep inside Tamadrez (the-freedom-mountains, tamadrez). The emperor's suspicion predates the proof Velisca brought him (person-veramus, person-velisca). The spy hook takes place on her mission, before she reports back.

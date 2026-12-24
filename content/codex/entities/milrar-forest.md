@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L4553"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-The central forest of the eastern woodland belt, Milrar sits between Pystinwood to the north and Telwood to the south. It is older and denser than either of them, and people who go in far enough lose track of where they are and how long they have been there. The ruins of Milreun Palace stand deep in its old growth.
+Milrar is the middle of the three eastern forests of the Westwilds. Pystinwood to the north is known for its narcotic sap. Telwood to the south was the site of the first talks between the orc states and the human settlements of the northern Westwilds. Milrar is older and denser than either neighbor, and people who go in far enough lose track of where they are and how long they have been there. The ruins of Milreun Palace stand deep in its old growth.
 
 ### Geography
 
@@ -24,7 +24,7 @@ A river called Ezra's Temptation flows through the eastern part of the forest an
 
 ### Getting lost
 
-The danger in Milrar is disorientation. The forest has no monsters and no curse on it, but it is so dense and looks so much the same in every direction that travelers lose their bearings within hours of entering. They wander in circles, or walk west believing they are heading east. Some come out weeks later, miles from where they meant to be. Others never come out.
+Milrar is free of monsters and curses. The trees grow so thick and look so much alike in every direction that travelers lose their bearings within hours of entering. They wander in circles, or walk west believing they are heading east. Some come out weeks later, miles from where they meant to be. Others never come out.
 
 The forest is also unnaturally quiet. Sound doesn't carry far through the dense growth, and birdsong, animal calls, and even the wind in the leaves are muted, as if the trees absorbed them. Travelers report feeling watched, though they never see what is watching them.
 
@@ -42,7 +42,7 @@ Passage-seekers are the occasional travelers who try to cross Milrar rather than
 
 What remains of Milreun Palace stands where the trees grow thickest and the forest is completely silent. The palace predates recorded history, and no chronicle names its builders or explains its purpose. The forest has grown over half of it. Ancient vines wrap its towers, and some of its halls are open to the sky where the roofs have collapsed.
 
-The palace seems to have been built for giants, or for other beings much larger than humans. Its doorways stand twenty feet tall, and its staircases are too steep to climb comfortably. The architecture follows no known tradition. Its proportions look wrong to human visitors, who also find the abstract decoration unsettling.
+The builders may have intended the palace for giants. At the very least they gave little thought to human proportions. Its doorways stand twenty feet tall, and its staircases are too steep to climb comfortably. The architecture follows no known tradition. Its proportions look wrong to human visitors, who also find the abstract decoration unsettling.
 
 #### Time in the palace
 
@@ -60,4 +60,4 @@ People who spend too long in the halls attract the attention of shadowy figures 
 
 Traffic between the northern Westwilds and the orc states to the south goes around Milrar. The detour adds days to the journey, and travelers accept it because those who go through may never arrive. Fear of the forest keeps the eastern forest belt largely depopulated, even though several settlements lie close by.
 
-The palace is the cause of the forest's strangeness, and there are two explanations of how. In one, a power that once resided in the palace infected the land around it. In the other, the palace was built to contain something that still lurks in the depths of the forest.
+Both explanations for what happens in Milrar hold that the forest is unnatural and that Milreun Palace is the reason. In one, a power that once resided in the palace infected the land around it. In the other, the palace was built to contain something that still lurks in the depths of the forest.

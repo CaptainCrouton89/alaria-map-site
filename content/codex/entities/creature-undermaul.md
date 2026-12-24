@@ -2,7 +2,7 @@
 id: "creature-undermaul"
 name: "Undermaul"
 entityType: creature
-blurb: "A titan of the slab's underside that bores through Zylogmus Eternus, closing old corridors and opening new ones, so that no two maps of the labyrinth agree."
+blurb: "A titan that bores through Zylogmus Eternus, closing old corridors and opening new ones. No two maps of the labyrinth agree."
 tags: ["creature", "zylogmus", "titan", "apex", "brute", "legendary"]
 weight: legendary
 atmosphere: dangerous
@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Undermaul is a titan of the slab's underside, a mountain of gripping muscle that hauls itself through Zylogmus Eternus and leaves the labyrinth rearranged behind it. The factions who live there say the maze keeps changing because they and the people before them have been building over each other's work for eons. Much of that is true, but Undermauls did a great deal of the remaking. Each one bores slowly through the rock on a journey that lasts years. Corridors collapse behind it, and galleries open where there was no passage before, so any map of the sector it crossed is wrong afterward. Only a handful of them live in all the thousands of miles of the labyrinth.
+The Undermaul is a titan that lives on the underside of the Material Plane. A mountain of gripping muscle, it hauls itself through Zylogmus Eternus and rearranges the labyrinth as it goes. The factions who live there say the maze keeps changing because they and the people before them have been building over each other's work for eons. Much of that is true, but Undermauls did a great deal of the remaking. Each one bores slowly through the rock on a journey that lasts years. Corridors collapse behind it, and galleries open where there was no passage before, so any map of the sector it crossed is wrong afterward. Only a handful of them live in all the thousands of miles of the labyrinth.
 
 ### How it moves
 Gravity on the underside of the slab pulls away from the rock, toward the long fall to Malstaris, and everything that lives there has to hold on. The Undermaul grips the rock too, but it is so large that the pull hardly affects it, and it crawls along floor, wall, and ceiling alike. It drags itself forward hand over enormous hand.
@@ -25,23 +25,23 @@ Where a corridor is too small, it bores through the solid stone at a pace a walk
 A hauling Undermaul sends a deep tremor through the rock for miles, long before it arrives. Some factions have learned to read the tremor, and when they feel it they know their charts are about to be wrong.
 
 ### The country on its back
-Much of the underside's food web rides on an Undermaul. Grippets crust its hide in their millions, feeding on what it sheds and on the carrion mashed into its grip. Gallowstrides work its flanks to eat the grippets. They pitch the small things off into the dark, and now and then they do the same to a harvester who has climbed up after hide-grease. Even tithewardens have been seen pacing a deep gallery alongside a hauling Undermaul, waiting for its passage to shake loose something they can drive to the braziers. The titan pays no attention to any of them.
+Much of the underside's food web rides on an Undermaul. Grippets crust its hide in their millions, feeding on what it sheds and on the carrion mashed into its grip. Gallowstrides hunt grippets on its flanks. They pitch the grippets off into the dark, and now and then they do the same to a harvester who has climbed up after hide-grease. Even tithewardens have been seen pacing a deep gallery alongside a hauling Undermaul, waiting for its passage to shake loose something they can drive to the braziers. The titan pays no attention to any of them.
 
 Killing an Undermaul makes the vermin worse at first. Its parasites lose their home and pour into the corridors all at once, and the sector has to live with them until they disperse.
 
 ### What it does to the people of the maze
-The factions of Zylogmus have no weapon that meaningfully threatens a thing this size. An alliance has tried to kill one a few times, and each time the war-party was lost along with the stretch of corridor it died in. So the factions track it. They read the tremor, mark its heading, guess where it will surface next, and abandon those galleries before it gets there. Afterward they redraw their maps.
+The factions of Zylogmus have no weapon that meaningfully threatens a thing this size. On the few occasions when factions have joined forces to kill one, they have lost the war-party along with the stretch of corridor it died in. So the factions track it. They read the tremor, mark its heading, guess where it will surface next, and abandon those galleries before it gets there. Afterward they redraw their maps.
 
 A sector in an Undermaul's path has about a season to move. Anyone who stays is still inside when the walls start grinding shut. The factions fight almost constantly over territory, and an Undermaul can erase the ground they are fighting for. When it reroutes the only corridor between two factions, the boundary they swore to each other means nothing. No treaty has yet found a way to allow for this.
 
-An Undermaul has no natural predator, but one does eventually die, of old age or of something in the abyss below. The body is too big to rot away or be cleared. The parasites strip what they can, and the rest sets into the maze as a new district, an obstacle the size of a mountain that the corridors have to route around. Within a generation no one remembers it was ever alive.
+An Undermaul has no natural predator. Old age or something in the abyss below may kill it. The body is too big to rot away or be cleared. The parasites strip what they can, and the rest sets into the maze as a new district, an obstacle the size of a mountain that the corridors have to route around. Within a generation no one remembers it was ever alive.
 
 ### Hooks
 *The map that is a year old.* A fortune sits sealed in a vault three sweeps deep into the labyrinth, and a crew has the only chart that shows the way in. The chart is a year old. An Undermaul has hauled through that stretch since it was drawn, so half the corridors on it now end in raw bored rock or open onto galleries that were not there before. A way in still exists, but the crew will have to find it by tracking where the titan went and exploring the passages it left.
 
 *The tremor under the holding.* A faction's deep stronghold has begun to shake on a slow rhythm. The oldest people there have heard it before, and they know it means an Undermaul is hauling toward them through the rock. They have a season, maybe less, before their walls start grinding shut. They want someone to find the titan, read its heading, and turn it aside by whatever means will work, if anything will.
 
-*The harvesters' guide.* A small trade depends on crews who climb a hauling Undermaul to cut hide-grease and press the grippet-mats for oil, both of which are worth a great deal topside. Few harvesters live long. The crews need a guide who can tell where the titan is and where it is going, and their last one has gone silent somewhere on its back. Whoever takes the contract will work on a moving animal above the long fall to Malstaris, hunted by the gallowstrides that feed on the same hide.
+*The harvesters' guide.* A small trade depends on crews who climb a hauling Undermaul to cut hide-grease and press the grippet-mats for oil, both of which are worth a great deal topside. Few harvesters live long. The crews need a guide who can tell where the titan is and where it is going, and their last one has gone silent somewhere on its back. Whoever takes the contract will work on a moving animal above the long fall to Malstaris, hunted by the same gallowstrides that come for the grippets.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

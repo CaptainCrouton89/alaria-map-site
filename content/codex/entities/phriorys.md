@@ -70,11 +70,11 @@ They also meet more outsiders than any other tribes in the Beastlands. Chimean t
 
 #### A place among the favored
 
-Pyaganos has grown bored with his three favored tribes. He is considering a change, and he may replace one of them or add a fourth to see how the others react. Favored tribes are looking for outsiders who can help them keep their place. Unfavored tribes want help taking one.
+Pyaganos has grown bored with his three favored tribes. He is considering replacing one tribe or adding a fourth to see how the others react. Outsiders may find work with tribes trying to win or keep his favor, or with unfavored tribes hoping to take advantage of the confusion.
 
 #### The fourth march
 
-Chimea has marched on these hills three times in the last century. Each time Pyaganos made a season's entertainment of the assault, then sent survivors home so that the empire would try again. The ground on the northern slopes where the first column died is still burned. See the Three Repulsions.
+Chimea has marched on these hills three times in the last century. Pyaganos hunted the soldiers for sport each time, spending most of a season on the third hunt alone. He always let survivors go home so that the empire would try again. The ground on the northern slopes is still scorched where he burned the work parties of the first column. See the Three Repulsions.
 
 A fourth march is being argued in Chimus now. Chimea's generals have studied Phriorys for decades, and they believe they can map the dragon's territory, predict his hunts, and eventually assault his lair. They are almost certainly wrong. They may hire outsiders to scout for them before they find that out.
 
@@ -85,3 +85,6 @@ The Gathering Stones are a formation of standing stones on a hilltop in eastern 
 #### The truce with Draphilir
 
 Pyaganos and Draphilir have not fought in forty years, but both are now ranging closer to their borders and demanding more tribute. A war would devastate Phriorys and Blyss alike. It would also keep both dragons busy, and anyone who wants something from either territory would have a better chance of taking it.
+
+<!-- author-notes -->
+- The Three Repulsions describes the burning of the work parties, the escape of a few men from the first column and the length of the third hunt. The description of the stones comes from the-gathering-stones.md. The two descriptions of Thyrak-Vor on this page put treasure in the deep chambers and the hoard in an air pocket past the rivers. The account in pyaganos.md puts the hoard in flooded chambers.

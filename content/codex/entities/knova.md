@@ -21,7 +21,7 @@ Knova is an archipelago in the northern Western Isles, south of the Iron Sea. It
 
 ### Position and borders
 
-Knova is a cluster of rocky islands in the northeastern Shattered Sea. The Iron Sea lies to the north, with Clueanda's Westwilds beyond it. To the south is the Shattered Sea proper, toward the Drifting Isles. Open water to the east leads to Sheîr and the Tarkhon coast, and to the west are the Foggy Isles and the deeper Shattered Sea.
+Knova is a cluster of rocky islands in the northeastern Shattered Sea. The Iron Sea lies to the north, with Clueanda's Westwilds beyond it. To the south is the Shattered Sea proper, toward the Drifting Isles. Open water leads east toward the Tarkhon coast and southeast toward Sheîr. The Foggy Isles lie to the northwest, and the Shattered Sea deepens to the west.
 
 Ships traveling between the Iron Sea and the Sea of Merchants often pass within sight of Knova's fortresses. The traffic makes the islands valuable for trade, and it means an enemy fleet using the same route has to pass those fortresses too.
 
@@ -35,11 +35,11 @@ The climate is temperate and maritime, with frequent storms and fog that rolls i
 
 The largest island rises sharply from the sea to a central peak, where the Iron Academy fortress stands. Its harbor is a narrow channel between two spurs of rock, heavily defended and easy to block. Behind the fortress, the mountainside is terraced with training grounds, dormitories, and forges.
 
-Most of the people who live on land in Knova are Drachma, black-haired seafaring humans. They fill the Academy's dormitories as recruits and work its forges as smiths.
+Those slopes belong to the Drachma, black-haired seafaring humans who make up most of Knova's population on land. They fill the Academy's dormitories as recruits and work its forges as smiths.
 
 The fortress is built of local stone reinforced with iron, which gives the walls a metallic sheen in sunlight. The main gate faces the harbor. Smaller gates open onto the training grounds and onto the mine tunnels that run all through the mountain.
 
-A massive sea-serpent skull, the Serpent Skull, is displayed in the central courtyard. Commandant Vesk killed the animal, and the story is famous. The Commandant's seat is the Iron Throne, forged from the weapons of defeated challengers. Below, in the Deep Forges, smiths work metal over natural heat vents inside the mountain. Students fight each other for advancement on the terraces outside, which are called the Proving Grounds.
+The Serpent Skull hangs in the central courtyard. It came from the enormous sea serpent Commandant Vesk killed in single combat. The Commandant's seat is the Iron Throne, forged from the weapons of defeated challengers. Below, in the Deep Forges, smiths work metal over natural heat vents inside the mountain. Students fight each other for advancement on the terraces outside, which are called the Proving Grounds.
 
 ### The lesser islands
 
@@ -58,3 +58,6 @@ They keep underwater camps in the deeper water between the islands. Their living
 Visitors need permission and a guide. They request permission from Sheîr or arrange an escort through official channels. The triton then meet the ship at an agreed point and lead it in through the safe passages.
 
 A ship that comes without permission or a guide will almost certainly be lost. The currents shift unpredictably, and many of the rocks between the islands are missing from standard charts. If the ship stays off the rocks, triton warriors rise from the depths to investigate it, and they attack intruders without warning.
+
+<!-- author-notes -->
+- The painted map places Sheîr southeast of Knova and the Foggy Isles northwest. The account of Vesk's fight and of the agreement with the triton follows iron-academy.md.

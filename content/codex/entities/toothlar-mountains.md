@@ -21,7 +21,7 @@ The slopes are steep and unstable. Rockfall is common, and debris from past coll
 
 ### Why nobody gets across
 
-Every attempt to find a route through the Toothlars has failed. From a distance the notches between the peaks look like passes, but the climbers who reach them find vertical walls or unstable ice at the far end. There are no gradual slopes to use instead, and the rock breaks away too easily to be climbed safely.
+Every attempt to find a route through the Toothlars has failed. From a distance the notches between the peaks look like passes, but the climbers who reach them find vertical walls, unstable glaciers or icefalls at the far end. There are no gradual slopes to use instead, and the rock breaks away too easily to be climbed safely.
 
 The weather adds to the danger. Sudden storms blow up out of clear skies, and climbers caught on an exposed face have no shelter.
 
@@ -29,7 +29,7 @@ Survivors of failed crossings also report things they cannot explain. Their comp
 
 ### Going around
 
-Travelers from the lowlands to the highland interior have two ways around the range. The northern route goes through the Titan Stairs and the Chull Lands. The southern route goes through the Cerulean Crests and the valley of the Chalaari River, which lies east of the Crests. Either detour adds days to the journey and raises the cost of everything carried along it. Several Dalizi states have paid for improvements to these routes.
+Travelers from the lowlands to the highland interior have two ways around the range. The main route around the Toothlars goes north through the Titan Stairs and the Chull Lands. The Stairs lie northeast of the range. The southern route goes through the Cerulean Crests and the valley of the Chalaari River, which lies east of the Crests. Either detour adds days to the journey and raises the cost of everything carried along it. Several Dalizi states have paid for improvements to these routes.
 
 The lowland states also benefit from the barrier. An army could not cross the Toothlars any more than a single climber could, so a threat from the highland interior would have to come by one of the known routes.
 
@@ -50,6 +50,6 @@ They also account for what the survivors report. The harpies collect metal objec
 If harpies feel too ordinary for your campaign, make the Tooth-Dwellers gargoyles. In this version they are stone creatures created or awakened by the Vetharak civilization, the pre-human builders whose ruins stand throughout the highlands, to guard this approach. Their makers are gone, but the gargoyles still mindlessly attack anything that tries to cross. Nobody has seen them clearly because they look like rock formations until they move.
 
 <!-- author-notes -->
-- An earlier version listed the Titan Stairs as northwest of the range and the Chalaari River as northeast. The map draws the Titan Stairs to the northeast and the river to the east, beyond the Cerulean Crests. The body gives the river as east and does not give a bearing for the Titan Stairs.
+- An earlier version listed the Titan Stairs as northwest of the range and the Chalaari River as northeast. The text follows the painted map, which puts the Titan Stairs to the northeast and the river to the east, beyond the Cerulean Crests.
 - An earlier version said the other ranges of the Dalizi Highlands are all passable. That was cut because jackal-mountains.md says the Jackal Mountains have no passes.
 - The description of the Vetharak civilization is taken from jackal-mountains.md.

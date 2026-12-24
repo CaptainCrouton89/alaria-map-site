@@ -24,9 +24,9 @@ An unattached auger spends nearly all of its life coiled in the hardpan, a foot 
 
 Once the auger's head and anchor-plates are in, nothing the host does will shake it off. It lies flush against the flank and feeds slowly. An auger that killed its host in an afternoon would need another by nightfall, and on the flats an animal big enough to carry it might pass once a week.
 
-Each day it draws off blood and marrow-fluid, and the host loses strength that does not come back while the auger feeds. A Barrowtusk can carry one for the better part of a month and keep eating until the last few days, when it begins to stagger at noon and lie down in places it should not.
+Each day it draws off blood and marrow-fluid, and the host loses strength that does not come back while the auger feeds. A Barrowtusk can carry one for the better part of a month. It stays on its feet until the last few days, when it begins to stagger at noon and lie down in the middle of a march.
 
-When the host finally dies, the scavengers of the Wastes take the carcass. A Bonegorge pack musters over it within the day, and the Duskseethe rises to it at dusk. The bone they pick clean may be piled up by the next tornado and stand up as a Wracklimb. The auger competes with none of them, because it has already fed on the living animal and leaves the dead one alone.
+When the host finally dies, the scavengers of the Wastes take the carcass. Bonegorge packs gather within the day, and the Duskseethe swarms over the carcass at dusk. The next tornado may pile the clean bones and other debris into a hollow. Sometimes the heap gets up and walks as a Wracklimb. The auger competes with none of them, because it has already fed on the living animal and leaves the dead one alone.
 
 ### Cutting one loose
 
@@ -42,13 +42,13 @@ A buried auger is almost blind and hunts by tremor. It can feel weight crossing 
 
 Saltharrier packs help it without meaning to. They run their prey onto the open crust and off its feet, and a big animal stumbling there is an easy host for any auger underneath. People crossing on foot are mostly too light to wake one. A laden pack-beast is heavy enough, and a man who stops to dig in the wrong place can wake one too.
 
-The auger outlives its host. It works its head free of the cooling carcass, drags itself a little way off, and seals itself into the crust again. It can lie there for years until the next big animal passes over. Many augers are buried across the deep hardpan, and no one has a reliable way to tell which stretches have one underneath.
+The auger outlives its host. Heavy from feeding, it works its head free of the cooling carcass and drags itself a little way off. There it seals itself into the crust again. It can lie there for years until the next big animal passes over. Many augers are buried across the deep hardpan, and no one has a reliable way to tell which stretches have one underneath.
 
 ### Hooks
 
 *The third-day clock.* An auger brought down a caravan's lead ox two days out, and the farrier cut the body off before anyone understood that the head was still in the animal. The ox is up and pulling and looks saved, but the flesh around the stub is already turning grey and it has three days at the outside. The only person within reach who can gouge the anchor-plates out whole is back at the waystation the caravan just left. The caravan can turn sixty people around for one ox, push on and lose it, or let the party open the wound on the trail with whatever tools they are carrying.
 
-*What rode the herd-bull.* A clan has tracked one Barrowtusk for a season, and now it has started lying down at noon and staggering off its line. The clan thinks the bull is finally going old and means to take it while it is weak. A hunter who has seen this before knows that an auger is riding it and draining it. The carcass is going to drop somewhere along a migration route that the clan and a salt-caravan both depend on, and every Bonegorge pack in the country is already drifting in to hold the kill.
+*What rode the herd-bull.* A clan has tracked one Barrowtusk for a season, and now it has started lying down at noon and staggering off its line. The clan puts the stumbling down to old age and means to kill the bull while it is weak. A hunter who has seen this before knows that an auger is riding it and draining it. The carcass is going to drop somewhere along a migration route that the clan and a salt-caravan both depend on, and every Bonegorge pack in the country is already drifting in to hold the kill.
 
 *The salted flat.* A surveyor wants a straight new road cut across a stretch of deep hardpan that the local drovers will not take their beasts over, and he has hired the party to guard the work. The drovers say the flat is "full of augers" and has swallowed pack-trains for as long as anyone remembers. The surveyor thinks this is superstition dressed up to charge a toll. The drovers are right, and the road-crew's draft animals are heavy enough to wake what is buried there.
 
@@ -68,3 +68,5 @@ DEDUP. Head -auger is fresh: grep across content/codex/entities/ returns no crea
 EDGE. culture/originatedIn → region-the-wastes (verified). One direction only; the reverse (inhabitedBy/contains) computes at the central build. No second edge — a mundane parasite needs no attunement or maker.
 
 STATBLOCK. creature-blightauger-dnd5e, CR7, PB+3. Chassis: a burrowing ambush-grappler reflavored to the parasite (low walk 10 / burrow 20, blindsight+tremorsense ground-reading, natural-armor brute body). Signature traits: Buried Ambusher (the lurker signature — Hide while buried in the hardpan, advantage on the first attack against a surprised creature). Signature actions: Boring-Head (the grapple-and-anchor opener — on a hit, a Huge-or-smaller target is grappled, escape DC 15, and the auger anchors to it) and Drain (the slow kill — vs an anchored creature, no attack roll, 22 (5d8) necrotic AND an equal reduction to the target's hit point maximum that lasts until removed; death when max hits 0). Multiattack lets it open with two Boring-Head strikes or, once anchored, Boring-Head + Drain — the "ride and empty" loop expressed mechanically. All mods/saves/skills/HP-vs-hitDice/passivePerception/attack/escape-DC computed by hand; statlint --strict clean (ok:true, warnings:0). Hook NPCs (farrier, surveyor, clan hunter, drovers) left unnamed — no scholar attribution.
+
+The original account describes a bull staying on its feet until the last days of the infestation, not how long it keeps eating. The walking heap of bones and debris comes from creature-wracklimb.md.

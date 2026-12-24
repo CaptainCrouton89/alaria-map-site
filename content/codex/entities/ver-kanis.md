@@ -16,11 +16,11 @@ review:
 ---
 The Ver Kanis is the northern river of Rakite. It rises high in Vokas Enrisikna, flows east past the Palace of Flickering Lights, and turns northeast across Tyror Miig to the Bejeweled Sea. "Kanis" means "cold" in Rakiten. The river is fed by snowmelt and stays icy all year.
 
-It also marks where the open plains end and the Ektolmni Grif hills begin. The northern tribes spend the summer along its banks, and tribes that rarely see each other meet to trade at the Ver Kanis Ford.
+It also marks where the open plains end and the Ektolmni Grif hills begin. The northern tribes gather mainly along its banks in summer. The Ver Kanis Ford is their traditional meeting place for trade, even for tribes that rarely see one another.
 
 ### The Listening Pools
 
-The river begins in a cluster of spring-fed pools, where cold, clear water comes up through the rock. The Rakiten call them the Listening Pools and believe the water remembers everything said near it. They have no spoken language themselves, but hunters who visit the headwaters still take care to make no sound. Some hunters claim the pools repeat words spoken centuries ago. None of them will admit to having heard any particular words.
+The river begins in a cluster of spring-fed pools, where cold, clear water comes up through the rock. The Rakiten call them the Listening Pools and believe the rock remembers everything said near it. They have no spoken language themselves, but hunters who visit the headwaters still take care to make no sound. Rakiten hunters tell of the water repeating words spoken centuries ago, though no one will say which words they heard.
 
 The Light leyline runs directly through the pools. On clear nights the water glows, so faintly that most visitors would miss it unless they knew to look. The Rakiten stay away from the headwaters after dark.
 
@@ -36,7 +36,7 @@ No tribe claims the water. The river is neutral ground, and enemies who meet whi
 
 The river passes directly beneath the Palace of Flickering Lights, where the Light and Void leylines cross. The water slows down near the Palace walls. Shadows there fall in the wrong direction, sometimes pointing upstream and sometimes lying at right angles to the sun. Fish avoid this stretch entirely.
 
-The fallen Sarakiel who live in the Palace draw their water from the river but never bathe in it. They believe that both leylines have entered the water. Drinking too much of it, they say, shows a person truths that were better left hidden, and going under the surface can wipe away memories entirely. They will not say whether they have seen either thing happen.
+The fallen Sarakiel who live in the Palace draw their water from the river but never bathe in it. They believe the water carries the powers of both Light and Void. Drinking too much of it, they say, shows a person truths that were better left hidden, and going under the surface can wipe away memories entirely. They will not say whether they have seen either thing happen.
 
 ### The lower river and the coast
 
@@ -51,3 +51,4 @@ The Light leyline affects the whole length of the river. Colors look sharper nea
 <!-- author-notes -->
 - Course corrected in the prose pass. The page had the river turning southeast toward Kro Shiik in its opening and blurb, but ending in coastal marsh north of Tyror Miig in its last section. The map draws it running east past the Palace, then northeast through Tyror Miig to the Bejeweled Sea. Kro Shiik lies on a separate river, the Ver Pes.
 - The page had hunters at the Listening Pools "speak softly or not at all." The Rakiten have no spoken language (race-elf-rakiten.md), so they now keep silent.
+- The rock remembers and the water repeats words in the original account of the Listening Pools. The Sarakiel believe the water carries the effects of the crossing, not the leylines themselves.

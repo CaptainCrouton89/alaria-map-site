@@ -2,7 +2,7 @@
 id: "1563"
 name: "Forest of Avarice"
 entityType: wilderness
-blurb: "A dense, ancient woodland on the eastern boundary of Echem Yiakraxes, where treasure lies on the forest floor as bait. Even the Terrogones refuse to hunt there."
+blurb: "An ancient forest on the eastern edge of Echem Yiakraxes, where prospectors follow trails of treasure and even the Terrogones refuse to hunt."
 coordinates: [306, 442]
 zoomLevel: 4
 tags: ["forest", "geography", "dangerous", "fae"]
@@ -10,13 +10,13 @@ sources: ["all_sections_formatted/Aboyinzu.md#L1494"]
 relations:
   - { rel: spatial, kind: within, target: "1475" }
 ---
-The Forest of Avarice is a dense, ancient woodland on the eastern boundary of Echem Yiakraxes. It is named for the prospectors and treasure-hunters who go in after a fortune. Many never come out, and those who do come out empty-handed and changed. The Terrogones, the huge Chulpe predators that dominate the plains, refuse to hunt beneath its canopy. The Aboyinzan peoples who live nearby treat that as the strongest warning they could be given, and they stay out too.
+The Forest of Avarice is a dense, ancient woodland on the eastern boundary of Echem Yiakraxes. It is named for the prospectors and treasure-hunters who go in after a fortune. Many never come out, and those who do come out empty-handed and changed. The Terrogones, the huge Chulpe predators that dominate the plains, refuse to hunt beneath its canopy. The Aboyinzan peoples who live nearby take the predators' refusal to enter as the strongest possible warning.
 
 ### The boundary
 
 The savanna turns to forest within a few steps. Sparse grass and open sky give way to towering hardwoods, with a canopy so thick that noon looks like dusk. The tree line runs roughly north to south, between the Terrogone hunting grounds and the coast where the Deadloop meets Donclik Sound. It is too abrupt to be natural, and it looks as if something laid it out on purpose.
 
-The Terrogones do not try to expand past it. Family groups that hold territory near the trees are noticeably less aggressive than those farther inland. When prey flees into the forest they let it go, and it rarely comes back out. Something inside keeps them away.
+The Terrogones expand their territory in every direction except east into the forest. Family groups that hold territory near the trees are noticeably less aggressive than those farther inland. When prey flees into the forest they let it go, and it rarely comes back out. Something inside keeps them away.
 
 ### What lives within
 
@@ -28,25 +28,25 @@ The forest gets stranger toward its center. Trees grow in spirals, and clearings
 
 ### The treasure
 
-Early explorers gave the forest its name after finding coins, jewelry, and weapons of exceptional make lying in plain sight on the ground. Anyone who picked up a piece found more of it farther in. The explorers who kept following the trail did not come back.
+Early explorers reported finding coins, jewelry, and weapons of exceptional make lying in plain sight on the ground. Anyone who picked up a piece found more of it farther in. The explorers who kept following the trail did not come back.
 
-Something in the forest is setting the treasure out as bait. It could be a predator's way of hunting or a fae game, or it could have some larger purpose. Nobody knows which.
+The treasure may be bait. A predator could be using it to hunt, the fae might be playing a game, or something else might have left it there for another purpose.
 
-The few people who saw the treasure and turned back describe a strong, almost physical pull toward the center of the forest. They were drawn by treasures they imagined there, more than by anything they could see. Some of them develop lasting compulsions. They dream of the forest for years and become convinced that the thing they most want is waiting inside it.
+The few people who saw the treasure and turned back describe a strong, almost physical pull toward the center of the forest. What drew them on was the thought of finding the very thing they wanted most. Some of them develop lasting compulsions. They dream of the forest for years and become convinced that the thing they most want is waiting inside it.
 
 ### The forest and the plains
 
 The Terrogones hold the open ground, whatever lives in the forest holds the trees, and neither moves against the other. The Aboyinzan peoples have several explanations. One is that the forest is older than the Terrogones' presence here, and that they settled in Echem Yiakraxes because it gave them a border they could defend. Another is that the forest stops the Terrogones from spreading east toward more populated country, and so protects the Deadloop settlements by accident.
 
-A few people connect the forest to Nyavminthk Castle, the sealed ruin that the Terrogones guard out on the plains. They think that whatever guards the castle and whatever lives in the forest serve the same master, or at least the same purpose.
+A few of the Aboyinzans suspect a connection with Nyavminthk Castle, a sealed ruin on the plains. They think the Terrogones guarding the castle and the creatures in the forest serve the same master, or at least the same purpose.
 
 ### For adventurers
 
 A party that needs to get into Terrogone territory can use the forest as a back door, trading the danger of the open plains for the danger under the trees. On the way they will find treasure on the ground, and they have to decide whether any of it is safe to pick up.
 
-Other parties may come for the forest itself. The shifting clearings and lost days suit a group that prefers a fae mystery to a fight, and sooner or later someone will want to know who is calling from deeper in. The Terrogones fear nothing else in the natural world, so a party may also be sent to learn what keeps them out.
+Other parties may come for the forest itself. A party could investigate whether the fae are behind the shifting clearings and the lost days. It could also try to identify the voices the echomoss cannot account for. The Terrogones fear nothing else in the natural world, so a party may also be sent to learn what keeps them out.
 
 <!-- author-notes -->
 - Location corrected to the map. The page used to say the forest separates the plains from "the Deadloop's eastern shores." The map draws it on a headland at the eastern edge of Echem Yiakraxes, with Donclik Sound to the north and east and the Deadloop's northern channel to the south.
 - The echomoss is the source of many of the voices, not all of them (see `creature-echomoss`).
-- Still undecided: what sets out the treasure, what keeps the Terrogones out, and whether either is connected to Nyavminthk Castle.
+- Still undecided: whether the treasure is bait, who or what leaves it, what keeps the Terrogones out, and whether either mystery is connected to Nyavminthk Castle. The original adventure hook leaves the purpose of the treasure open. Local warnings do not keep everyone out (see the guide in Echomoss).

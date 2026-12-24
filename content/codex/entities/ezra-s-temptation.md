@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L3747"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-Ezra's Temptation is a winding river that flows through the eastern part of Milrar Forest and out onto the Steppe of Aziirn. It is named for a legendary explorer who followed it upstream and never came back. People nearby tell his story both as a warning and as a joke.
+Ezra's Temptation is a winding river in the Westwilds that flows through the eastern part of Milrar Forest and out onto the Steppe of Aziirn. It is named for a legendary explorer who followed it upstream and never came back. People nearby tell his story both as a warning and as a joke.
 
 ### The legend
 
@@ -18,7 +18,7 @@ Ezra was a cartographer and explorer who became obsessed with mapping the interi
 
 It led him deep into Milrar, past the old growth and beyond anything that had been mapped. He kept going because he was convinced that something important lay at the source: the heart of the forest, ancient ruins, or perhaps a hidden civilization. He was never seen again.
 
-Local people call the river his temptation because its promise of a discovery drew him to his death. They tell the ending in two ways. In one, Ezra is still in the depths of Milrar, walking upstream without end. In the other, the river has no source and spirals inward forever, and Ezra realized it too late.
+Local people call the river his temptation because the false promise of a discovery kept him walking upstream until he was lost. They tell the ending in two ways. In one, Ezra is still in the depths of Milrar, walking upstream without end. In the other, the river has no source and spirals inward forever, and Ezra realized it too late.
 
 ### Course
 
@@ -36,4 +36,4 @@ The river provides reliable water along the border between forest and steppe, so
 
 People who have to enter Milrar use the river to find their way, following it in and then following it back out. This works as long as they don't go too far upstream, but nobody can say exactly how far is too far.
 
-Local guides tell Ezra's story to overconfident travelers. "Don't follow it past the third fork," they say, or "Turn back at the black rock." It is unclear whether either landmark exists or whether the guides made them up so the warning would be remembered.
+Local guides tell Ezra's story to overconfident travelers. "Don't follow it past the third fork," they say, or "turn back at the black rock." It is unclear whether either landmark exists or whether the guides made them up so the warning would be remembered.

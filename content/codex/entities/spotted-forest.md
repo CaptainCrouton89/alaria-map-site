@@ -2,7 +2,7 @@
 id: "2830"
 name: "Spotted Forest"
 entityType: wilderness
-blurb: "Scattered oases between the Dunes of Kunagi and the savanna, where a people of mixed Husakas and Chule descent run the trade between desert and grassland."
+blurb: "Scattered oases between the Dunes of Kunagi and the savanna. The Spotted Ones, of mixed Husakas and Chule descent, arrange trade here."
 coordinates: [203, 260]
 zoomLevel: 4
 tags: ["forest", "geography"]
@@ -21,7 +21,7 @@ It has the last water before the desert and the first shade after the savanna, s
 
 ### The oases
 
-Underground water flows northwest from the Plains of Chule toward the desert. Here it meets a layer of ancient rock that it cannot pass through, and it rises to the surface in springs. Trees grow around each spring, their shade slows evaporation, and their fallen leaves enrich the soil.
+Underground water flows northwest from the Plains of Chule toward the desert. Here it meets a layer of ancient rock that it cannot pass through, and it rises to the surface in springs. Trees grow around each spring. Their shade slows evaporation and their fallen leaves enrich the soil.
 
 The smallest oases are tiny pools with a few palms, hard to see until you stumble into them. The largest are small lakes under a full forest canopy, with several hundred trees and undergrowth thick enough to hide in. Some lie within shouting distance of each other, and others are separated by miles of scrub and stunted grass. The spacing looks random, but it follows the rock below, which determines where water can rise.
 
@@ -47,7 +47,7 @@ Antelope, wild dogs and small cats move between the oases on regular circuits. T
 
 Other animals never leave the oasis where they were born, among them frogs, certain birds, and insects that depend on particular plants. Each oasis has its own small populations, slightly different from those of its neighbors, and naturalists have identified dozens of subspecies found nowhere else.
 
-Hard conditions elsewhere bring in more animals. Desert foxes appear during droughts, and savanna elephants wander in during the dry season. Travelers can meet desert and savanna animals at the same pool that would never cross paths in their normal ranges.
+Hard conditions elsewhere bring in more animals. Desert foxes appear during droughts, and savanna elephants wander in during the dry season. Animals that would never cross paths in their usual ranges can turn up at the same pool.
 
 ### The Spotted Ones
 
@@ -59,11 +59,11 @@ Both parent peoples find them useful as intermediaries, and neither fully accept
 
 ### Trade
 
-Without the forest, the desert and the savanna would have no contact with each other. Fossil salt and coral stone come out of the desert from Gyerekas, along with textiles, leatherwork, and scorpion venom, which is used in both medicine and poison. Desert traders also bring word of conditions in the sands and which routes are safe.
+The oases are the only place where the desert clans meet the savanna herders. Fossil salt and coral stone come out of the desert from Gyerekas, along with textiles, leatherwork, and scorpion venom, which is used in both medicine and poison. Desert traders also bring word of conditions in the sands and which routes are safe.
 
 The savanna sends grain, preserved food, metal goods from southern smiths, and news from the jungles and the coast. It also sends livestock. Cattle cannot survive the deep desert, so caravans heading that way eat them at the start of the journey.
 
-Travelers can rest and resupply at Merkatta. They can hire guides who know both the desert and savanna routes, or translators for dealing with the Husakas or the Chule. Either people will negotiate here on neutral ground.
+Travelers can rest and resupply at Merkatta. They can hire guides who know both the desert and savanna routes, or translators for dealing with the Husakas or the Chule. Both the Husakas and the Chule accept the oases as neutral ground for negotiations.
 
 The Spotted Ones welcome travelers who pay fairly and stay out of local disputes. They are suspicious of anyone who takes too much interest in their politics, because they do not want outsiders stirring up trouble with either of their powerful neighbors.
 

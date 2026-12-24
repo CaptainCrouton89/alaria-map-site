@@ -3,7 +3,7 @@ id: "plane-stars-suns-and-moons"
 name: "Stars, Suns, and Moons"
 entityType: plane
 banner: "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/plane-stars-suns-and-moons/banner.webp"
-blurb: "Built by the titans to illuminate the darkness of the world."
+blurb: "The titans made the first stars to light Alaria before it had a sun."
 tags: ["cosmology", "celestial"]
 sources:
   - "cosmology_and_religion/alarian_planar_stack/Stars_Suns_Moons.md"
@@ -14,13 +14,13 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-elf-starborn" }
 ---
 ### Stars
-The titans built the stars to light the darkness of the world. The sun did not exist yet, so there was no night or day, only the stars burning without a break. Each one is a glowing orb containing celestial glass, an incredibly rare material that gives off a great deal of light. Elves called the Starborn live inside the stars and tend their magical cores.
+The titans built the first stars to light the darkness of the world. The sun did not exist yet, so there was no night or day, only the stars burning without a break. Each one is a glowing orb containing celestial glass, an incredibly rare material that gives off a great deal of light. Elves called the Starborn live inside the stars and tend their magical cores.
 
 The most famous of the Starborn is Koras, who tends the sun. Koras lives in its blazing core, immune to the extreme heat, and maintains the celestial glass so that the light burns steady. Koras has done this since before the sun was conscious. The sun now has an awakened spirit, Bryn, and Bryn chooses where it travels.
 
 A Xaphkiel, one of the shadow-born angels, once reached the sun's core and corrupted it. The world below went dark, and Koras spent five hundred years drawing the corruption out of the glass and rekindling the light. That fight is called the Sunless Vigil. The seam the Xaphkiel left in the core never fully closed, so the sun is the one great core that has never been left untended.
 
-Above the stars live the Sarakiel, the light-born angels, in huge towers filled with their people. There is usually no more than one tower to a star. Some stars have gone out because Xaphkiel smashed their cores and took them over. Sky-stones, which are extremely dense, also float among the stars, incredibly high up.
+Above the stars live the Sarakiel, the light-born angels, in huge towers filled with their people. There is usually no more than one tower to a star. Some stars have gone out because Xaphkiel smashed their cores and took them over. The densest sky-stones float high enough to drift among the stars.
 
 ### Suns
 Alaria has three suns, each over a different layer of the planar stack.
@@ -37,28 +37,28 @@ Bryn does not live on worship the way a daemon does. The sun travels because Bry
 The sun is the only celestial body known to have awakened this way. Its size may be the reason, or its closeness to the Material Plane, but nobody has established why the other stars stayed asleep.
 
 #### Aurus, the White Sun
-Aurus is a titan-god who, with his brother Nydus, was among the first beings created within Alaria. A titan-god cannot truly be killed. Over the Age of Titans, Aurus dissolved until nothing was left of him but his brilliant white spirit, which is now the White Sun above the Astral Plane. He is still alive, but he no longer has a self that can choose or speak.
+Aurus is a titan-god who, with his brother Nydus, was among the first beings created within Alaria. A titan-god cannot truly be killed. Over the Age of Titans, Aurus dissolved into the brilliant white light of the White Sun above the Astral Plane. He is still alive as the force that makes souls persist, but he no longer has a self that can choose or speak.
 
 Aurus never rises or sets. His light is constant, and it illuminates every soul on the Astral Plane. His position drifts slowly over millennia, and when he comes closer to the boundary of the Material Plane, temperatures there grow warmer.
 
-Souls are made of his essence. New souls emerge from his light, and worn-out souls eventually return to it. His flip-side, Astraeva, is where his presence can be experienced directly. Souls exist there before they are bound to mortal spirits, and again after that time is over.
+Souls are made of his essence. New souls emerge from his light, and worn-out souls eventually return to it. Astraeva is the light of Aurus experienced directly, without the Astral Sea or its islands to filter it. Souls exist there before they are bound to mortal spirits, and again after that time is over.
 
 #### Nydus, the Black Sun
-Nydus, the brother of Aurus, dissolved in the same way during the same age. All that remains of him is his brilliant, dark spirit, which is now the Black Sun above Malstaris. Like Aurus, he is alive without a self.
+Nydus, the brother of Aurus, dissolved in the same way during the same age. He became the darkness of the Black Sun above Malstaris. Like Aurus, he is alive without a self, the force that dissolves shadows.
 
 Nydus never sets either. He casts a dark illumination that barely reveals a person's own shadow, and many things lie hidden in the murk. When his slow drift brings him near the Material Plane, temperatures there drop sharply.
 
-Shadows are made of his essence. New shadows emerge from his darkness, and worn-out shadows eventually return to it. The umbral agents, who herd the shadows of the dead for the rulers of Malstaris, are native to his plane. His flip-side, Eindumor, is where his presence can be experienced directly, and where shadows exist before and after their time bound to mortal spirits.
+Shadows are made of his essence. New shadows emerge from his darkness, and worn-out shadows eventually return to it. The umbral agents, who herd the shadows of the dead for the rulers of Malstaris, are native to his plane. Eindumor is the darkness of Nydus experienced directly, without the caverns and lakes of Malstaris to give it shape. Shadows exist there before and after their time bound to mortal spirits.
 
 ### Moons
-Two moons orbit Alaria. Both are visible from the Material Plane, but they exist partly within the spirit-substrate that threads through all the planes. The sun travels through physical space. The moons ride the Ethereal and Nethereal overlays, the same currents that carry souls and shadows between planes.
+Two moons orbit Alaria. Both are visible from the Material Plane, and each lies partly in the same substance that forms spirits and runs through all the planes. The sun travels through physical space. The moons ride the Ethereal and Nethereal overlays, the same currents that carry souls and shadows between planes.
 
 #### Auris, the Bright Moon
 Auris completes its cycle every 11 days, which is the length of the week. It rides the Ethereal overlay. When it is full, it has risen closest to the boundary between the Ethereal and the Material, and it is bright and strong in soul-energy. When it is new, it has descended deep into the overlay, where mortals can barely see it.
 
 The week begins at new moon, on the day called Cautious, and builds to the full moon celebration of Merrynight at its middle. A subtle tide of soul-energy rises and falls across Alaria with the moon. Seers and spirit-speakers find their work easiest at full moon. Necromancers and others who traffic with the dead prefer the darker nights at the beginning and end of the week.
 
-Aurus does not command Auris. The moon is celestial glass infused with primordial soul-stuff, the same essence Aurus is made of, so it responds to him the way a tuning fork hums when its own note is played nearby. When Aurus drifts closer to the Material Plane during a Faesummer, Auris burns brighter and its tide runs stronger.
+Aurus does not command Auris. The moon is celestial glass infused with primordial soul-stuff, the same essence Aurus is made of, so it responds to him the way a tuning fork hums when its own note is played nearby. When Aurus drifts closer to the Material Plane during a Faesummer, Auris burns brighter and its cycle seems to quicken.
 
 #### Nyxara, the Dark Moon
 Nyxara has a longer cycle of 23 days and rides the Nethereal overlay. When it is full, it has risen closest to the boundary between the Nethereal and the Material, and it appears as a deep purple-silver disc. When it is new, it has descended into the depths of the Nethereal. It cannot be seen then, but it still holds hidden power.
@@ -68,7 +68,7 @@ Shadow magic and the creatures of Malstaris grow stronger as Nyxara fills and we
 Nyxara responds to Nydus as Auris does to Aurus, and he does not command it. When Nydus drifts closer during a Shadowrift, Nyxara's influence intensifies. It can look larger than usual, and its purple can deepen to near-black.
 
 #### The double moons
-Because 11 and 23 share no common factor, the two moons align only every 253 days, which is 53 days longer than Alaria's 200-day year.
+Because 11 and 23 have no common factor greater than one, the moons are full together every 253 days and new together every 253 days. Each interval is 53 days longer than Alaria's 200-day year.
 
 Brightnight is the double full moon, when the sky is lit silver-white and purple-silver at once. The Ethereal and Nethereal overlays both press close to the Material Plane, and magic of every kind surges. Rituals performed on Brightnight carry extra power and extra risk. Many cultures hold festivals, and others bar their doors.
 
@@ -83,13 +83,13 @@ The slow drift of Aurus and Nydus sometimes reaches a point where their resonanc
 
 Planar boundaries thin across Alaria, and creatures from Malstaris and the Astral Plane cross freely into the Material Plane. Magic becomes unpredictable and sometimes kills its casters. Whole populations suffer psychological effects at once, and people die in ways that seem random or divine.
 
-A period lasts from years to centuries, depending on how quickly the drift corrects itself. Strong divine intervention can suppress or delay it. Craggus kept the instability dormant for the fifteen thousand years of his reign.
+A period lasts from years to centuries, depending on how quickly the drift corrects itself. Strong divine intervention can suppress or delay it. Craggus kept the instability dormant throughout his reign, from about 45,000 to 33,400 years ago.
 
 ##### The lost third moon
 
-During the Age of Titans, three moons orbited Alaria: Auris, Nyxara, and a third whose true name has been lost. It rode between the other two and kept their resonance stable. Without it, Auris and Nyxara eventually drift into the destructive resonance that brings on the Killing Moon.
+During the Age of Titans, a third moon orbited Alaria between Auris and Nyxara. Its true name has been lost. The leading explanation for the Killing Moon is that the third moon kept the other two in balance. Without it, the theory goes, their resonances can clash.
 
-The third moon was lost when the Ezz Rift flooded Alaria 12 million years ago. It may have shattered or fallen, or it may have been pulled into interdimensional space when the surviving titans fled. There are three proposed sites for its remains: the Desert of One Million Shards, the strange crater lake of Morgnor's Cradle, and the void-locked darkness where the dragon Ural lairs.
+The third moon disappeared when the Ezz Rift flooded Alaria 12 million years ago. Astronomers who accept that it existed disagree about what became of it. They have suggested that it shattered, that it fell, or that it was pulled into the space between dimensions when the surviving titans fled. Proposed sites for its remains include the Desert of One Million Shards, the strange crater lake of Morgnor's Cradle, and the void-locked darkness where the dragon Ural lairs.
 
 Astronomers who deny there was a third moon say people invented it to explain the deadly periods.
 
@@ -107,9 +107,9 @@ The Titansworn, the cult that tried to wake the titan Hykravones, held that the 
 
 ##### "Born under the third moon"
 
-Taken literally, the expression means a person born during a destabilization period. Such people are rare, since most of these periods brought massive population collapse, and they are often considered touched or marked.
+Taken literally, the expression means a person born during a destabilization period. Such people are rare, since most of these periods brought massive population collapse, and they are often considered touched, marked, or strange.
 
-More often it describes someone who is chronically unlucky or seems doomed. As an insult, it means the person is cursed and brings disaster to others. Moonwatchers use it as praise, for someone blessed by the returning moon and destined for greatness when it rises again.
+More often it describes someone who has lived through a catastrophe, is chronically unlucky, or seems doomed. As an insult it means "cursed," "brings disaster," or "bad omen walking." Among Moonwatchers it means "chosen," "blessed by the returning moon," or "destined for greatness when the Third Moon rises again."
 
 The dragon Ural, called "of the Third Moon," was literally born during the last destabilization period. His void-touched nature, his habit of living in darkness, and his eyes like dead moons are all attributed to that birth.
 
@@ -129,5 +129,9 @@ The moon's true name is genuinely lost (Age-of-Titans antiquity); do not coin on
 Prose pass, facts aligned with other pages:
 - Aurus and Nydus dissolved over the Age of Titans and kept no self (era-age-of-titans, plane-celestia, cosmology-decisions §10). This page had said the Ezz Rift dissolved them.
 - Umbral agents serve the Lord of the Dead and the Parliament of Shadows (plane-malstaris, creature-umbral-agents). This page had said Nydus controls them, which a Nydus without a self cannot do.
-- Auris is celestial glass; Aurus is spirit. This page had said both were celestial glass.
+- Auris is celestial glass. Aurus and Nydus became impersonal forces before the Rift brought spirits into Alaria (plane-celestia, plane-life-and-death). The old text treated both Auris and Aurus as glass and called the two titan-gods spirits. Astraeva and Eindumor are the unfiltered presences of Aurus and Nydus, as defined on their own pages.
 - The Titansworn are in the past tense because they were broken in 231 SD (era-dark-ages).
+
+- The titans made the first stars, before the sun existed. The Vyko also made stars (plane-celestial-forges), but the Walk of Elves came long after the sun woke.
+- The fifteen thousand years formerly given for the reign of Craggus treated 30,000 BSD as 30,000 years ago. The calendar, event-world-timeline, era-age-of-craggus and era-lost-ages put its end at the start of the Laughing Plague, about 33,400 years ago.
+- The public account gives the third moon's stabilizing role as a theory again. The three proposed sites are not an exhaustive list: selengreyb-plateau describes what the Nabuhe know locally.

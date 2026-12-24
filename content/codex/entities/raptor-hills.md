@@ -30,9 +30,9 @@ Other dinosaurs live here too: herbivorous browsers, smaller predators, and the 
 
 ### Krell presence
 
-The Krell have tried to colonize the Raptor Hills repeatedly. Small hives settle where the jungle meets the hills, begin expanding, and then collapse. Some are destroyed by raptor packs. Others starve because the prey is too dangerous to hunt, and some fail from both causes at once.
+The Krell have tried to colonize the Raptor Hills repeatedly. Small hives settle where the jungle meets the hills, begin expanding, and then collapse. Some are destroyed by raptor packs. Others starve because the prey is too dangerous to hunt. Still others fail because the Krell are poorly adapted to life in the open hills.
 
-No hive has survived more than a few years in the hills. On open ground the Krell lose the advantage of their numbers, and without dense vegetation they have trouble communicating. The raptors also single out Krell scouts, as if they've learned that scouts mean a hive will follow.
+No hive has survived more than a few years in the hills. On open ground the Krell lose the advantage of their numbers, and without dense vegetation they have trouble communicating. The raptors also single out Krell scouts, as if they've learned to recognize the insects as a threat.
 
 The hills therefore separate the main Krell Lands from the Dygon Beastlands and keep the insects from expanding southward. This is one of the few boundaries the Krell haven't crossed. It may not hold forever, because the Krell do adapt, slowly, and they haven't stopped trying.
 

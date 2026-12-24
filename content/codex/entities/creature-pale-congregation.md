@@ -2,7 +2,7 @@
 id: "creature-pale-congregation"
 name: "Pale Congregation"
 entityType: creature
-blurb: "A fungus under Plenjorn's drowned wood that sends the corpses preserved by the healing river out walking. Each one destroyed seeds another in the nearest body."
+blurb: "One fungus beneath Plenjorn's drowned wood makes corpses walk. Destroy a body and its spores can spread to every corpse nearby."
 tags: ["creature", "fungal", "swamp", "plant"]
 weight: standard
 atmosphere: cursed
@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Pale Congregation is a single fungus that fills acres of the drowned wood in Plenjorn Swamp and thinks with one mind. It moves about by sending up walking corpses, which the river-folk and the orcs of Tarn call communicants. Each communicant is a drowned body that the fungus has hollowed out, rebuilt and stood back on its feet. Mycelium threads the flesh, and soft pale fruiting bodies grow where the eyes and the open mouth used to be. A communicant shambles along with its hands out, groping for whatever is near. The mind that steers it is in the ground under the grove, and it steers every other communicant there at the same time.
+The Pale Congregation is a single fungus that fills acres of the drowned wood in Plenjorn Swamp and thinks with one mind. It moves about by sending up walking corpses, which the river-folk and the orcs of Tarn call communicants. The fungus hollows out each drowned body and rebuilds it with a web of threads called mycelium. Soft pale fruiting bodies sprout where the eyes and open mouth used to be. A communicant shambles along with its hands out, groping for whatever is near. The mind that steers it is in the ground under the grove, and it steers every other communicant there at the same time.
 
 ### One mind, many bodies
 
@@ -25,9 +25,9 @@ Dig into the floor of the grove and you find the organism itself, a mat of pale 
 
 The fungus needs dead bodies that stay whole. In most country a corpse in warm standing water rots to slime within a week and is no good as a host. Plenjorn is different because the Grand Tolkarsus runs through it, carrying the healing power that the orcs of Tarn guard so jealously. That power works on dead flesh as well as living, and it keeps a drowned body whole and supple for months.
 
-The Glivornaxi, the orcs who guard Plenjorn, lose warriors by the dozen each killing-season in the War of the Marshes. The river takes those bodies and preserves them, and the Congregation grows its communicants from them. A Glivornaxi whose wounds were healed in the river may later see his drowned cousins walk out of the reeds with pale growths like flowers on their faces.
+The Glivornaxi, the orcs who guard Plenjorn, lose dozens of warriors each summer in the War of the Marshes. The river takes those bodies and preserves them, and the Congregation grows its communicants from them. A Glivornaxi whose wounds were healed in the river may later see his drowned cousins walk out of the reeds with pale growths like flowers on their faces.
 
-Nothing of the dead person is left in a communicant. No necromancer made it or commands it, and turning undead has no effect on it.
+The corpse is all that remains of the person in a communicant. The fungus alone moves it, so turning the undead has no effect. No necromancer made it or commands it.
 
 ### The communion
 
@@ -43,11 +43,11 @@ There are two ways to end a Congregation. The first is to burn out the mat, whic
 
 ### Hooks
 
-*The reasonable dead.* A Glivornaxi war-party went into the drowned wood to recover its honoured dead from the last killing-season and has not come back. The scouts sent after them report the missing warriors already walking the grove, crowned in pale flowers, moving toward anyone who calls their names. The orcs cannot bring themselves to burn kin who still wear their faces. They will pay an outsider to do it, before another of them walks in to try talking the dead home.
+*The reasonable dead.* A Glivornaxi war-party went into the drowned wood to recover its honoured dead from last summer's fighting and has not come back. The scouts sent after them report the missing warriors already walking the grove, crowned in pale flowers, moving toward anyone who calls their names. The orcs cannot bring themselves to burn kin who still wear their faces. They will pay an outsider to do it, before another of them walks in to try talking the dead home.
 
-*The larder.* A naturalist working the edge of Plenjorn has worked out that the Congregation spreads because the river preserves the dead. To prove it, the naturalist means to deny the fungus a fresh corpse and watch a grove starve. The experiment needs a body the river would otherwise have kept, and the orcs would reclaim any such body for the water. The only way to get one is to steal a Glivornaxi war-dead, and Plenjorn's guardians answer that kind of theft with spears.
+*The larder.* A naturalist working the edge of Plenjorn has worked out that the Congregation spreads because the river preserves the dead. To prove it, the naturalist means to deny the fungus a fresh corpse and watch a grove starve. The experiment needs a body the river would otherwise have kept, and the orcs would reclaim any such body for the water. The only way to get one is to steal the body of a fallen Glivornaxi warrior, and Plenjorn's guardians answer that kind of theft with spears.
 
-*The spores went upriver.* A communicant has been found a long way above the drowned wood, in clean water near a Tarni shrine. The mat does not reach that far, so either a body carried spores up the river or someone moved one there on purpose. If a Congregation can be seeded in the upper Tolkarsus, the river that heals the living could spread communicants through the heart of Tarn.
+*The spores went upriver.* A communicant has been found a long way above the drowned wood, in clean water near a Tarni shrine. The mat does not reach that far, so a body carrying spores may have drifted upriver, or someone may have taken it there deliberately. If a Congregation can be seeded in the upper Tolkarsus, the river that heals the living could spread communicants through the heart of Tarn.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -66,3 +66,5 @@ EDGE (one only, one direction; reverse computes):
 - culture/originatedIn → 993 (Plenjorn Swamp). Verified target resolves to plenjorn-swamp.md. Reverse NOT authored on Plenjorn. Prose names Glivornaxi / Tarni / Grand Tolkarsus for readability; no second edge. NOTE: plenjorn-swamp.md frontmatter edges inhabitedBy → race-orc-glivornaxi (used as the swamp's guardians); the body's "Tarni orcs" line and the Tarni-upper-Tolkarsus framing are both honoured (Glivornaxi guard the swamp; Tarni hold the headwater shrines).
 
 NAMING — "Pale Congregation" (the one distributed mind = one congregation; spore-lure = communion) and "communicant" (a single body taking the communion) are free coinages, grep-collision-checked clean; not a -bound. NO scholar hedges; no boldface; straight quotes; no rule-of-three triads; assertions direct. Statblock validated at 0 statlint warnings (pale-communicant-dnd5e-standard).
+
+Prose pass: the blurb now allows spores to spread to any nearby corpse, as in Fruiting Death. The killing-season is the summer harvest described in `yugurbas-dyos.md`. The cloud's poison follows Communion Spores in `pale-communicant-dnd5e-standard.yaml`.

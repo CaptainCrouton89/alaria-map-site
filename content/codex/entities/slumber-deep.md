@@ -11,11 +11,11 @@ sources: ["all_sections_formatted/Rimihuica.md#L5482"]
 relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-aphoryis" }
 ---
-Slumber Deep is an abyssal trench approximately forty miles off the eastern coast of Phirexes. It plunges over three miles below sea level, far deeper than the surrounding ocean floor. A Force leyline and a Water leyline cross inside it, and at the crossing nothing can move. Ships, animals and sailors that sink into the still water hang there for good, and the sailors stay awake.
+Slumber Deep is an abyssal trench approximately forty miles off the eastern coast of Phirexes. It plunges over three miles below sea level, far deeper than the surrounding ocean floor. A Force leyline and a Water leyline cross inside it. Where they meet, ships, animals and sailors hang motionless in the water. The sailors stay awake.
 
 ### The stasis effect
 
-Objects that drift into the stasis zone stop instantly. Currents end at its boundary. Fish that swim too deep hang suspended with their gills half open. Ships that sink toward the trench floor never reach it. They hang in the black water at whatever depth the stasis caught them, perfectly preserved, with their crews still at their posts.
+Objects that drift into the stasis zone stop instantly. Currents end at its boundary. Fish that swim too deep hang suspended with their gills half open. Ships that sink into the stasis never reach the trench floor. They hang in the black water at whatever depth the stasis caught them, perfectly preserved, with their crews still at their posts.
 
 Creatures caught in the stasis stay alive. They do not age or decay, and they need no food or air. They also cannot move, speak, or close their eyes. Some of the sailors trapped in the Deep have been conscious for centuries, watching the dark and waiting for a rescue that cannot reach them.
 
@@ -29,7 +29,7 @@ Ships have been collecting in Slumber Deep for millennia, and they hang one abov
 
 Sailors and passengers float between and below the ships. Some are still reaching toward the surface and some are curled in on themselves. Others look merely confused, because the stasis took them before they had time to be afraid. There are sea creatures too: whales stopped mid-dive, schools of fish still in formation, and a kraken that ventured too deep and now hangs with its tentacles splayed like a star.
 
-The deepest things are the oldest. Near the trench floor hang creatures of species that went extinct before humans walked Alaria, caught at the moment of their death and preserved ever since.
+The oldest remains hang near the trench floor. They belong to species that went extinct before humans walked Alaria. The stasis caught these creatures at the moment of death and has preserved them ever since.
 
 ### The Crushing Approaches
 
@@ -39,12 +39,15 @@ The pressure also shifts, because the Force leyline pulses. An area that was mer
 
 ### Mirsalyenar and Aphoryis
 
-The fortress of Aphoryis stands at the heart of the stasis. Its master is Mirsalyenar the Cruel, a lich who has found a way to move where nothing else can. He does not seek contact with the surface, raid shipping, or threaten coastal settlements, and it suits him that so few people know the trench for what it is.
+The fortress of Aphoryis stands at the heart of the stasis. Its master, the lich Mirsalyenar the Cruel, keeps narrow channels open through the stasis and maintains a bubble around the fortress where people can move almost normally. He does not seek contact with the surface, raid shipping, or threaten coastal settlements, and it suits him that so few people know the trench for what it is.
 
-He is studying the leyline crossing and how two opposing forces can produce perfect stillness. What he wants the knowledge for is unknown on the surface. He may be trying to expand the stasis zone until it preserves something larger, or perhaps everything. He may also simply be waiting, since nothing in the stasis ages and he has no reason to hurry.
+No one on the surface knows the purpose of his research. He may be studying how the opposing forces at the crossing produce perfect stillness. He may be trying to expand the stasis zone until it preserves something larger, or perhaps everything. He may also simply be waiting, since nothing in the stasis ages and he has no reason to hurry.
 
 ### Who knows about Slumber Deep
 
-Fishermen from Phirexes know to avoid the deep water east of the swamp. Kendor records list the Drowse as a forbidden zone, and even their underwater cities keep no permanent presence nearby. Scholars of leyline theory have worked out that Force and Water should cross somewhere in the Sea of Seven Snakes, but most of them place the crossing much farther from shore.
+Fishermen from Phirexes know to avoid the deep water east of the swamp. Kendor records list the Drowse as a forbidden zone, and even their underwater cities keep no permanent presence nearby. Leyline theory predicts a crossing of Force and Water in the Sea of Seven Snakes. Most estimates put it much farther from shore.
 
 The Chimeyan navy knows more than it admits. It lost a squadron to Slumber Deep during the War of Jade Crowns and has classified all information about the trench. Its admiralty charts mark the area "unsurveyable—extreme currents" and recommend a wide detour. They do not mention the stasis, the fortress, or the lich.
+
+<!-- author-notes -->
+The stasis catches wrecks at the crossing, not throughout the trench (creature-hollowbrine). The passages through it and the bubble around the fortress are described in creature-aphoryis. The lich's present research into the cause of stasis remains a theory, as in the original.

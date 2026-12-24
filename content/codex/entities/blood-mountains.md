@@ -16,11 +16,11 @@ review:
   action: keep
   notes: "Blood Mountains, S reach of Widebarrow range between Suki Jungle and Avalon; coords [501,268] match W-central. Rich Aureum/iron-ore lore, coherent."
 ---
-The Blood Mountains are the southernmost reach of the Widebarrow Mountains, named for the deep crimson veins of iron ore that streak the rock and for the people killed digging it out. Chimea conquered them for their rubies, iron, and copper. The mines should be the richest holding in the Empire, but keeping them costs more soldiers and money every year.
+The Blood Mountains are the southernmost reach of the Widebarrow Mountains, named for the deep crimson veins of iron ore that streak the rock and for the people killed digging it out. Chimea conquered them for their rubies, iron, and copper. The mines should be the richest holding in the Empire. Instead, the occupation costs Chimea soldiers and money year after year.
 
 ### Geography
 
-The peaks rise sharply from the jungle floor and are dusted all year with snow that iron particles have tinged red. The range runs roughly northeast to southwest, with the Suki Jungle on one side and the plains approaching Avalon on the other. The western slopes descend gradually and the eastern slopes drop steeply. Chimea holds the ground on both sides.
+The peaks rise sharply from the jungle floor. Snow dusts them all year, tinged red by iron particles that have accumulated over millennia. The range runs roughly northeast to southwest, with the Suki Jungle on one side and the plains approaching Avalon on the other. The western slopes descend gradually and the eastern slopes drop steeply. Chimea holds the ground on both sides.
 
 Below the surface the rock is riddled with natural caverns, ancient mines, and tunnels dug long before Chimea's legions arrived. At the northeastern end these run into the Deep Warren, the territory of the Lyzine spider-folk of Mez, whose own tunnels extend beneath the entire Widebarrow range.
 
@@ -28,7 +28,7 @@ Below the surface the rock is riddled with natural caverns, ancient mines, and t
 
 Before Chimea, the Blood Mountains belonged to the Aureum. These dwarves broke away from their underground kin after an incursion of shadereavers nearly wiped out their population, and they came to depend on sunlight as a defense against the deep. They lit their underground settlements with systems of mirrors and crystal lenses. In time they learned to draw off sunlight as a liquid and store it, and that liquid became central to their religion and their magic.
 
-The Aureum kingdom here lasted more than a thousand years. It was wealthy and well defended, and other dwarven peoples told stories about its mirror-cities. Most of the old light-works are dark now, because the sun's path moved away from the vaults that fed them.
+The Aureum kingdom here lasted more than a thousand years. It was wealthy and well defended, and other dwarven peoples told stories about its mirror-cities. The sun's path moved away from the vaults that fed the light-works. By the time Chimea took the mountains, most of those works had already gone dark.
 
 ### The conquest
 
@@ -38,9 +38,9 @@ The conquest took eighty years. Chimea controlled the trade routes and used them
 
 ### Life under occupation
 
-The conquered dwarves are subjects of the Empire without the rights of citizens. They pay higher taxes, and they may not own a weapon larger than a utility knife. They are also barred from military service, which insults their honor and keeps them from learning to fight. Chimea dismantled their mirror-cities, calling it a safety measure, and confiscated the crystal lenses for imperial use.
+The conquered dwarves are subjects of the Empire without the rights of citizens. They pay higher taxes, and they may not own a weapon larger than a utility knife. They are also barred from military service, which insults their honor and keeps them from learning to fight. Chimea dismantled their mirror-cities "for safety" and confiscated the crystal lenses for imperial use.
 
-The Aureum resistance is called the Last Lamp. Its members sabotage equipment and collapse tunnels, and imperial officials disappear. Its leader, Orenna, holds Candelum, a hidden hall deep in the range that still has liquid sunlight in storage. The resistance works in independent cells, which pass messages by methods the Empire's Quiet Office has not worked out. Chimea answers with brutal reprisals, and each one brings the resistance more recruits than it removes.
+The Aureum resistance is called the Last Lamp. Its members sabotage equipment and collapse tunnels, and imperial officials disappear. Its leader, Orenna, holds Candelum, a hidden hall deep in the range that still has liquid sunlight in storage. The resistance works in independent cells, which pass messages by methods the Empire's Quiet Office has not worked out. Chimea's reprisals are so brutal that the Empire makes martyrs of the rebels faster than it can put down the resistance.
 
 ### The Bloodlings
 
@@ -52,7 +52,7 @@ Bloodling society is an aristocracy ranked by purity of blood. Families keep ela
 
 ### The Second Legion
 
-Chimea is trying to do three things here at once. It has to work mines that the Bloodlings treat as a larder, put down the Aureum resistance, and garrison the whole range with troops it needs elsewhere. The Second Legion, roughly five thousand soldiers, is permanently stationed in the mountains for this, and replacements arrive constantly.
+Chimea has to keep miners at work in shafts where the Bloodlings hunt them, put down the Aureum resistance, and garrison the whole range with troops it needs elsewhere. The Second Legion, roughly five thousand soldiers, is permanently stationed in the mountains for this, and replacements arrive constantly.
 
 Its commander is Toben Ashling. The Bloodlings have been taking his officers and Orenna's tunnel-runners alike, so the two of them secretly trade warnings about the deep. Ashling has not told the capital, Chimus, and Orenna has not told her own fighters.
 
@@ -62,7 +62,7 @@ Gilla is the main administrative center. Ore is processed there, and the Second 
 
 Jenolan Caves is a mining community built into the eastern cavern systems, close to Bloodling territory. The Bloodlings raid it often, and between deaths and departures few people stay long.
 
-Jindivick, Gorokan, Hell Creek, and Bumbaldry are extraction settlements deep in the range. Bloodling attacks are routine in all four, and people there also have to reckon with Aureum sabotage on any given night.
+Jindivick, Gorokan, Hell Creek, and Bumbaldry are mining settlements in the range and its foothills. Bloodling attacks are routine in all four, and people there also have to reckon with Aureum sabotage on any given night.
 
 Courangra, Narara, and Boggabilla are smaller mining villages on the lower ground around the mountains. The Second Legion patrols them thinly, and predators from the jungle are an added danger.
 
@@ -78,6 +78,7 @@ The Aureum are planning a coordinated uprising. Weapons are being smuggled into 
 Facts changed in the prose pass:
 - The page dated the conquest 3,070-3,150 SD, which put the fall of the kingdom 226 years ago. chimea.md, ve.md, race-dwarf-aureum.md, ruins-candelum.md and faction-last-lamp.md all give about a century ago, and boneswamps.md puts the War of Bone roughly 200 years ago. The page now follows them and gives no exact years. The conquest still takes eighty years.
 - The page said the rebellion had no single leader. faction-last-lamp.md and person-orenna.md give it one, so the cells now belong to the Last Lamp under Orenna.
-- The page put the Deep Warren under the eastern slopes. The map draws Mez at the northeastern end, with the Suki Jungle to the east.
+- The page put the Deep Warren under the eastern slopes. The map draws Mez at the northeastern end, with the Suki Jungle to the east and Chimea on both sides of the range. It puts Bumbaldry in the foothills and Boggabilla on the coast, so the settlements are no longer all described as deep in the range or on the jungle border.
+- The timing of the loss of light follows race-dwarf-aureum.md, which puts most of the works in darkness by the time of the conquest.
 
 Open: the emissary's actual price, and who is organizing the uprising. Existing lore points to Candelum's light for the first (race-gnome-bloodlings.md) and to the Last Lamp's fighting wing, acting without Orenna, for the second (faction-last-lamp.md). Neither is confirmed.

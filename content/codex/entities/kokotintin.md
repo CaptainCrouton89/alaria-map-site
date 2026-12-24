@@ -2,7 +2,7 @@
 id: "3750"
 name: "Kokotintin"
 entityType: city
-blurb: "The wealthiest city in southern Alaria, a canal port in the Free Isles whose harbor and arena both belong to the Valdrossi family."
+blurb: "The wealthiest city in southern Alaria, a Free Isles port where the Valdrossi control the harbor master's office and own the Grand Coliseum."
 coordinates: [209.53, 421.56]
 zoomLevel: 5
 tags: ["city", "state", "nation", "free-isles"]
@@ -24,19 +24,19 @@ Kokotintin occupies the largest island in the central cluster of the Free Isles.
 
 The buildings are made to show off money. They have marble façades and bronze fixtures, and their murals depict trade victories and arena champions. The display matters because people here judge a business by how rich it looks. A merchant with a shabby palazzo loses contracts, and a family with cheap gondolas loses respect.
 
-Canals serve as the streets. They are crowded with gondolas and cargo barges, poled by indentured oarsmen who know every shortcut and which family controls each stretch of water. The poor live in houseboats or in cramped rooms just above the waterline, in buildings that lean dangerously over the canals. The lower levels flood when it rains, and the people with the money to fix this ignore it.
+Canals serve as the streets. They are crowded with gondolas and cargo barges, poled by indentured oarsmen who know every shortcut and which family controls each stretch of water. The poor live in houseboats or in cramped rooms just above the waterline, in buildings that lean dangerously over the canals. When it rains, the lower levels flood. The wealthy never notice.
 
 ### The Grand Coliseum
 
 The *Arena Valdrossi*, which everyone calls the Grand Coliseum, is the largest gladiatorial arena in the Free Isles and may be the largest in all of Upoceax. It seats forty thousand and is rarely less than half full. There are games almost every day. Amateurs and criminals fight in the morning, and professional gladiators in the afternoon. The evening is for spectacles such as exotic beasts, mass battles, and high-profile duels.
 
-The arena floor can be flooded for naval battles, fitted with obstacles for staged hunts, or left bare for formal combat. Beneath it are the cells, training rooms, and beast pens where fighters and animals wait their turn. Tunnels connect these rooms to the canals, and boats use them to bring in new fighters and take away the dead.
+The arena floor can be flooded for reenactments of naval battles, fitted with obstacles for staged hunts, or left bare for formal combat. Beneath it are the cells, training rooms, and beast pens where fighters and animals wait their turn. Tunnels connect these rooms to the canals, and boats use them to bring in new fighters and take away the dead.
 
 Red, the Screaming Blade, the reigning champion of the Free Isles, fights here more than anywhere else, though she appears at other arenas for special events. Her matches always sell out. The betting on them moves more silver than some merchant fleets do.
 
 ### The Valdrossi family
 
-The Valdrossi have ruled Kokotintin for four generations and intend to rule it for four more. They control the harbor master's office, so every ship pays them a tariff. They own the Grand Coliseum, so they get a percentage of every bet. They also run a network of informants, and they charge heavily for the secrets it collects.
+The Valdrossi have ruled Kokotintin for four generations and intend to rule it for four more. They control the harbor master's office, so every ship pays them a tariff. They own the Grand Coliseum, so they get a percentage of every bet. With informants all over the city, the Valdrossi make it expensive to keep a secret.
 
 The current patrón, or head of the family, is Don Emilio Valdrossi, a heavyset man in his sixties. He behaves like a jovial grandfather while running the most ruthless organization in the Free Isles. He rarely raises his voice, because everyone around him knows what he can do. People who disappoint him disappear into the canals, and people who please him can become very rich.
 
@@ -46,11 +46,11 @@ The family keeps up relations with every major trading power in the region, incl
 
 Goods from every direction pass through Kokotintin. Silks come from Ve, metals from the Shacklands, spices from the Greenwater Isles, and manufactured goods from Tarkhon. Mercenaries come from everywhere, looking for work. The city takes a cut of every transaction through tariffs, docking fees, warehouse rentals, and protection payments.
 
-Payment is made in silver by weight. The unit is the mark, a standard weight of fine silver used across the southern trade, with cut silver for anything smaller. The Valdrossi cast marks and stamp them with the family's own stamp, but nobody accepts a mark on the strength of its stamp. A moneychanger bites it, weighs it, and tests the metal before any deal is settled. A Gattorini mark off a galley from Mpehi is checked in exactly the same way as a Valdrossi one. Traders from all over the south come to Kokotintin to learn what their silver is worth, and this has made the city the assay center of the Isles. Prices are set against the exchange rate published by the banks of distant Adron.
+Payment is made in silver by weight. The unit is the mark, a standard weight of fine silver used across the southern trade, with cut silver for anything smaller. The Valdrossi cast their own marks and stamp each one with the family seal. Even a mark with that seal has to be checked. A moneychanger bites it, weighs it, and tests the metal before any deal is settled. A Gattorini mark off a galley from Mpehi is checked in exactly the same way as a Valdrossi one. Traders from all over the south come to Kokotintin to learn what their silver is worth, and this has made the city the assay center of the Isles. Traders set prices using the silver-to-iron exchange rate that the Royal Adrak Bank publishes in Adron.
 
-The legal economy is vast, and the illegal one is larger. Smuggled goods, stolen cargo, and shipments that have been "redirected" from their owners all move through channels that the Valdrossi pretend not to control. Fences sell whatever has gone missing from the ships. Moneylenders offer rates that look reasonable until the borrower misses a payment. Brothels, gambling houses, and drug dens operate openly and pay the family for their licenses.
+The official markets handle vast sums, but even more money changes hands outside them. The Valdrossi pretend to have no control over the trade in smuggled goods, black-market wares, stolen cargo and shipments "redirected" from their owners. Fences sell whatever has gone missing from the ships. Moneylenders offer rates that look reasonable until the borrower misses a payment. Brothels, gambling houses, and drug dens operate openly and pay the family for their licenses.
 
-The city's guilds, which include the Merchant Consortium, the Longshoremen's Brotherhood, and the Gondoliers' Union, are all fronts for the family. Their members' dues go to the Valdrossi, and their contracts favor Valdrossi partners. Anyone who crosses a guild has crossed the family.
+The city's guilds, which include the Merchant Consortium, the Longshoremen's Brotherhood, and the Gondoliers' Union, are all fronts for the family. Their members' dues go to the Valdrossi, and their contracts favor Valdrossi partners. Anyone who challenges a guild can expect the Valdrossi to take its side.
 
 ### Districts
 
@@ -83,8 +83,10 @@ Locals think it odd to miss the evening bout at the Coliseum.
 Debts are enforced here, and nobody should borrow more than they can repay. Help offered to refugees is a kind of debt too. The city says that refugees are welcome, but it expects them to work for what they are given, so they should ask about the terms before accepting anything.
 
 <!-- author-notes -->
-Valdrossi is the city's own family and mint; Gattorini appears only as a mention (their page is carried inside mpehi.md). Do not author standalone pages for either.
+The Valdrossi rule the city and stamp their own silver; Gattorini appears only as a mention (their page is carried inside mpehi.md). Do not author standalone pages for either.
 
 Reframe done: the Economy section now denominates in the weighed-silver mark (canon source: currency.md §The southern reckoning), and the one literal "gold" currency line in the Coliseum section was changed to silver. Colloquial wealth phrasing elsewhere ("fortunes change hands") left untouched.
 
-The page used to refer to "the Valdrossi mint". It now says the family casts and stamps its own marks, to match free-isles ("The Free Isles do not mint. They weigh."). It also used to place the Canals district "below the waterline", while the city section puts the homes of the poor just above it; the district is now "down at the waterline".
+The page used to refer to "the Valdrossi mint". It now says the family casts and stamps its own marks, as in the section on the mark in Free Isles. It also used to place the Canals district "below the waterline", while the city section puts the homes of the poor just above it; the district is now "down at the waterline".
+
+The Royal Adrak Bank alone publishes the cross-rate, as in Free Isles and the currency guide. The Valdrossi control the harbor master's office; the text establishes ownership only of the Grand Coliseum. The original gray economy includes licensed businesses as well as outright theft.

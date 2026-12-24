@@ -2,7 +2,7 @@
 id: "creature-foundrhusk"
 name: "the Foundrhusk"
 entityType: creature
-blurb: "A furnace-sized forge-construct that fell through the slab ages ago. It now commands the masterless constructs in a stretch of Zylogmus-Eternus and recasts its losses from scrap."
+blurb: "A fallen forge-construct that commands the masterless machines in a stretch of Zylogmus Eternus. It melts down broken machines to make replacements."
 tags: ["creature", "construct", "slab-underside", "leader", "threat", "forges"]
 weight: legendary
 atmosphere: cursed
@@ -15,13 +15,15 @@ review:
   aiWritten: false
   action: keep
 ---
-The Foundrhusk is a furnace-sized construct that commands every masterless machine in its stretch of Zylogmus-Eternus and rebuilds them from scrap when they are destroyed. It began as a casting-frame in the celestial forges, built to pour, cool, and stamp star-iron to order. The forges died and it went on working. Ages ago, when the slab cracked, it fell through into the bowels of Phlethageros and kept falling until the maze caught it. It landed intact, in corridors full of cast-off constructs that had nobody left to obey, and it began giving them orders.
+The Foundrhusk is a furnace-sized construct that commands every masterless machine in its stretch of Zylogmus Eternus. When a machine is destroyed, the Foundrhusk rebuilds it from scrap. It began as a casting-frame in the celestial forges, built to pour, cool, and stamp star-iron to order. When the forges died, it realized it was alone and decided to keep working.
 
-It looks like a furnace turned on its side, a slag-scabbed shell of pour-channels and cooling racks that still glows in the seams. When one of its court is broken past use, the Foundrhusk drags the wreck into its body, melts it down in the heat it has kept banked since the forges, and casts a fresh frame from the scrap. Kill ten of its lesser constructs and the same metal is walking again by the next watch, cruder than before and just as obedient. It will melt down anything with metal in it: drones, scrap-drones, dormant repair-frames, and eventually the gear on a dead adventurer.
+Ages ago the stone slab of the Material Plane cracked. The Foundrhusk fell through into Phlethageros, the lower half of the plane, and kept falling until it reached the labyrinth. It landed intact, in corridors full of cast-off constructs that had nobody left to obey, and it began giving them orders.
+
+It looks like a furnace turned on its side, a slag-scabbed shell of pour-channels and cooling racks that still glows in the seams. The machines it commands make up its court. When one breaks beyond repair, the Foundrhusk drags the wreck into its body, melts it down in the heat it has kept banked since the forges, and casts a fresh frame from the scrap. Kill ten of its lesser constructs and the same metal is walking again by the next watch, cruder than before and just as obedient. It will melt down anything with metal in it: drones, scrap-drones, dormant repair-frames, and eventually the gear on a dead adventurer.
 
 ### How it rules
 
-The Foundrhusk fights by giving orders. It gives them in relief-cant, the old command-language of the forges, which the underside's salvage crews half-remember as a tool-tone. Every masterless construct in its zone obeys. It sends one frame ahead where intruders will see it and hides another behind them. It shifts the corridors so that the shortest path is also the most exposed. It spends its cheaper constructs freely because it can always pour more, and it sees a party as an interruption to its work, to be cleared away and then milled for metal.
+The Foundrhusk gives orders in relief-cant, the old command-language of the forges. Salvage crews on the underside dimly remember the sound as a signal once used to direct tools. Every masterless construct in its zone obeys. It sends one frame ahead where intruders will see it and hides another behind them. It shifts the corridors so that the shortest path is also the most exposed. It sacrifices its cheaper constructs freely because it can always cast more. When a party interrupts its work, it tries to kill the intruders and melt down their gear.
 
 Gravity is inverted on the underside. Water pools on the ceiling there, and travelers cross by handhold. The Foundrhusk ignores this and moves over wall, floor, and ceiling as if all three were level ground. It positions its court the same way, so a party in one of its corridors is attacked from every side at once.
 
@@ -35,9 +37,9 @@ The phrase survives only on inscribed plates deep in the maze, and the Foundrhus
 
 *The salvage order.* A salvage cooperative has mapped the same dead side-shaft three times, and each map has turned out wrong by exactly one corridor. The Foundrhusk is changing the route around the crew every hour and herding them toward a pour-room. They can get out by finding the relief-cant plate that the maze keeps moving, or by leaving one of their own behind for it to take.
 
-*The recast face.* A relief camp keeps losing crews. Some went in as a pair and one came back. Others returned wearing salvage-marks that belonged to the missing. The last team to return walked wrong, answered to a tool-tone instead of their own names, and bled cold metal when cut. The Foundrhusk has begun pouring frames around the bodies it scavenges, and someone the party knows is among those it has taken.
+*The recast face.* A relief camp keeps losing crews. Crews go into the maze in pairs. Sometimes only one person returns. Others come back wearing salvage-marks that belonged to the missing. The last crew came back with an unfamiliar gait. They answered to a signal in relief-cant instead of their own names and bled cold metal when cut. The Foundrhusk has begun pouring frames around the bodies it scavenges, and someone the party knows is among those it has taken.
 
-*The minute of silence.* A guild will pay to have the core sector reopened, but the Foundrhusk pours faster than any war-band can break its court. A captured cant-reader will sell the party its one weakness. If the core is held absolutely silent for a full minute, the court loses its timing. The lesser frames freeze in the middle of their orders, and the Foundrhusk has to choose a new command before it can pour again. That pause is the only opening to reach the dismissal plate, and the maze answers every footfall with a forge-din.
+*The minute of silence.* A guild will pay to have the core sector reopened, but the Foundrhusk pours faster than any war-band can break its court. A captured cant-reader will sell the party one way to interrupt the casting. If the core is held absolutely silent for a full minute, the court loses its timing. The lesser frames freeze in the middle of their orders, and the Foundrhusk has to choose a new command before it can pour again. That pause is the only opening to reach the dismissal plate. In the maze a single footstep makes as much noise as a forge at work.
 
 <!-- mechanics -->
 

@@ -18,7 +18,7 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-elebria" }
   - { rel: culture, kind: inhabitedBy, target: "creature-findra-the-glassy-eyed" }
 ---
-The Pindolin Islands are a cold, foggy archipelago off the Dragon's Spine Coast, where the mountain range breaks apart into the sea. They stretch roughly 800 miles from east to west and 500 miles from north to south before giving way to the Abyssal Ocean. Three dragons have divided the islands among themselves, and almost nobody else lives there.
+The Pindolin Islands are a cold, foggy archipelago off the Dragon's Spine Coast, where the mountain range breaks apart into the sea. They stretch roughly 800 miles from east to west and 500 miles from north to south before giving way to the Abyssal Ocean. Three dragons claim separate territories here, and almost nobody else lives on the islands.
 
 ### Geography
 
@@ -48,7 +48,7 @@ The three keep an informal truce because they have nothing to fight over. Their 
 
 ### The leylines
 
-The Force leyline comes in from the Dragon's Spine mainland and runs through the northeastern islands before it dissipates into the Abyssal Ocean. Along it, objects weigh more or less than they should. Things that ought to fall stay suspended, and loose objects occasionally shoot off on their own.
+The Force leyline comes in from the Dragon's Spine mainland and runs through the northeastern islands before it dissipates into the Abyssal Ocean. Along it, objects weigh more or less than they should. Objects can store kinetic energy and stay suspended when they ought to fall. Loose objects occasionally shoot off on their own.
 
 The Water leyline runs roughly north to south through the central islands. Water near it can flow against both wind and tide, freeze in patches in a warm sea, or boil in a cold one. Water magic is stronger here. Oboros rides the leyline to travel quickly through his territory.
 
@@ -80,7 +80,7 @@ Silt-singers live on the bottom of the deeper channels and make low-frequency so
 
 ### Why people come here
 
-Some people come to hide. The islands have no law and are nearly impossible to search, so pirates, fugitives, and people running from something worse than dragons set up temporary camps. Most of them die before long, though a few manage to stay. Others never meant to come at all and arrive through bad navigation.
+Some people come to hide. The islands are nearly impossible to search, and the law means little here. Pirates and fugitives set up temporary camps, sometimes to escape something worse than dragons. Most of them die before long, though a few manage to stay. Others never meant to come at all and arrive through bad navigation.
 
 Dragon-hunters come for the enormous bounties on Findra, Oboros, and Elebria. Their expeditions are usually paid for by mainland lords with more money than sense, and almost all of them fail.
 
@@ -94,7 +94,7 @@ No reliable chart of the Pindolins exists. Fog can hide every landmark for days,
 
 The best help is a guide who has survived the islands long enough to learn their patterns, but such guides are rare and expensive. Water mages can read the currents, Force mages can sense their leyline, and anyone whose senses can penetrate fog has an advantage. Even a well-prepared crew depends mostly on luck.
 
-The safest approach is to stay at the edges. A cautious crew can survive the western islands. The deep channels are far harder to get back out of, and Nazish kills most crews who enter it without a specific purpose and the means to survive.
+The safest approach is to stay at the edges. A cautious crew can survive the western islands. Farther in, crews can have trouble finding their way back out. Only crews with a specific reason to enter Nazish and the means to survive there should try it.
 
 ### Nazish
 
@@ -102,7 +102,7 @@ Nazish is the most dangerous part of the archipelago, and few who explore it in 
 
 A permanent bank of fog, the Fog Wall, marks the approximate boundary. It may be an enormous fog-stalker colony or an effect of the leylines, and no one has managed to study it. Some of the ships that enter never come out.
 
-There are islands beyond it, some large enough to support ecosystems of their own. Expeditions that land on them find fire pits, cleared paths, and structures, but have never seen an inhabitant. The builders clearly left in a hurry, and nobody knows where they went.
+Beyond the Fog Wall lie the Empty Islands. Some are large enough to support ecosystems of their own. Expeditions that land on them find fire pits, cleared paths, and structures, but have never seen an inhabitant. The builders clearly left in a hurry, and nobody knows where they went.
 
 ### History
 

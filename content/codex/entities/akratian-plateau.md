@@ -34,11 +34,11 @@ Several expeditions have tried to cross it, and all have failed. The one that we
 
 ### The singing ice
 
-Every expedition to the plateau hears the same thing. Tones rise and fall inside the ice, and harmonics shift and layer over one another. It resembles music, but it follows no pattern anyone recognizes. The sound comes from deep in the glacier, far to the south. It is loudest in the coldest periods and stops entirely in warmer spells.
+Expeditions describe a sound that comes from inside the ice. Tones rise and fall, and the harmonics shift and overlap. It resembles music, but it follows no pattern anyone recognizes. The sound comes from deep in the glacier, far to the south. It is loudest in the coldest periods and stops entirely in warmer spells.
 
-The singing is the voice of Keth-Vorun, an entity imprisoned at the southern pole before the current age began. Keth-Vorun is older than the God War and the titans, and possibly older than the primordials. The few fragmentary records that mention it describe a consciousness left over from an earlier attempt at creation that went wrong, before the planes were arranged as they are now. The beings who became the primordials could not destroy it, so they bound it at the pole and froze it there. The prison has held for epochs.
+The singing is the voice of Keth-Vorun, a primordial entity imprisoned at the southern pole before the current age began. Keth-Vorun is older than the God War and the titans, and possibly older than the primordials. The few fragmentary records that mention it describe a consciousness left over from an earlier attempt at creation that went wrong, before the planes were arranged as they are now. The beings who became the primordials could not destroy it, so they bound it at the pole and froze it there. The prison has held for epochs.
 
-The prison leaks. The far south is cold because Bryn's warmth never reaches it, and Keth-Vorun gives off a deeper cold of its own that spreads through the ice cap and across Venalthier. That added cold is what makes the continent's polar climate uninhabitable.
+Bryn's warmth never reaches the pole. Keth-Vorun makes the ice cap colder still. The cold it gives off leaks out of its prison and spreads across Venalthier, making much of the region uninhabitable.
 
 Keth-Vorun has been trying to communicate for millions of years, and the singing is its language. The ideas in it are so alien that mortals hear only abstract sound. A person who listens for too long begins to understand the words. Understanding them means thinking in patterns a sane mind cannot hold, and the listener starts to go mad.
 
@@ -52,4 +52,4 @@ They do not share this with outsiders, because the knowledge itself is dangerous
 
 <!-- author-notes -->
 - The binding was previously powered by "the planet's rotation" at "the axis of the world". Removed: Alaria is a slab under a moving sun (planar-stack and seasons canon), so there is no rotation to use. What powers the binding is currently unstated.
-- The ice cap was previously said to exist only because of Keth-Vorun. Locked seasons canon makes the poles cold because Bryn's band never reaches them, so Keth-Vorun's leak now adds to that cold.
+- The ice cap was previously said to exist only because of Keth-Vorun. Locked seasons canon makes the poles cold because Bryn's band never reaches them, so the cold escaping from Keth-Vorun adds to it. This describes the pole and much of Venalthier, not the entire continent: region-sun-forsaken-south records earlier periods of warmth and venalthier describes permanent residents.

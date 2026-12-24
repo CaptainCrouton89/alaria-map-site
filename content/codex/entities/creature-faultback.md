@@ -17,29 +17,29 @@ review:
 ---
 A faultback is an ocean titan whose passage breaks the floor of the sea. It is slow, ridge-backed, and as long as a convoy of war galleys, and it travels by driving its body along the seabed, which cracks wherever the rock is thin. Each break changes the water above. A shoal rises where the charts show none, or the bottom drops away under a ship that took a sounding there yesterday.
 
-One faultback has worked the same archipelago for an age, and the Shattered Sea is the result. Its islands, atolls, and shallows have wrecked countless ships. Almost nobody who sails there has seen the animal responsible.
+For an age, one faultback has broken up the seabed around the same archipelago. Its quakes gave the Shattered Sea its name. Its islands, atolls, and shallows have wrecked countless ships. Almost nobody who sails there has seen the animal responsible.
 
 ### Why the sea is shattered
 
-The heart of the Western Isles is hundreds of islands packed into treacherous water, and no chart of it stays accurate for long because the faultback keeps moving the bottom. It can feel through its own body where the seabed is stressed and thin, and it puts its weight there. Sometimes the rock lifts into a new bank. Sometimes a channel drops into a sink.
+The heart of the Western Isles is hundreds of islands packed into treacherous water, and no chart of it stays accurate for long because the faultback keeps moving the bottom. It can feel through its own body where the seabed is stressed and thin, and it puts its weight there. Sometimes the rock lifts into a new bank. Elsewhere the bottom of a channel falls away into a deep pit.
 
 It does not hunt at the surface, and it takes no notice of the ships above it. Most of its victims die long after it has moved on, when a crew runs aground on a shoal that was deep water last season. The survivors usually have no idea that an animal put it there.
 
 ### The passage
 
-When a faultback crosses shallow water, the danger is immediate. The seabed shears and lifts, and a pressure-shock runs through the water, strong enough to burst a swimmer's ears and stun a crew at their posts. The swell founders the nearest boats. New shoals come up under hulls that were in open water a minute before. A faultback takes only a few minutes to cross a strait, and whole small fleets have been lost in that time.
+When a faultback crosses shallow water, the danger is immediate. The seabed shears and lifts, and a pressure-shock runs through the water, strong enough to burst a swimmer's ears and stun a crew at their posts. The nearest boats take on water in the swell and can sink. New shoals come up under hulls that were in open water a minute before. A faultback takes only a few minutes to cross a strait, and whole small fleets have been lost in that time.
 
 Most sailors of the Western Isles cannot name a beast that does this. They know only that some stretches of water drown fleets without warning. A few old pilots have felt the deep tremble just before the shoals rose, and they have learned to run for deep water when they feel it again. They cannot tell which way the faultback is heading, so they may be running toward it.
 
 ### Its court
 
-A faultback's quakes kill whole schools of fish, drown ships' crews, and throw broken bottom-life up into the water. Scavengers eat what is left, and the great hunters of the deep follow the titan the way gulls follow a plough. Together these animals are called its court.
+A faultback's quakes kill whole schools of fish and drown ships' crews. They also hurl the mangled remains of animals that live on the seabed up into the water. Scavengers eat what is left, and the great hunters of the deep follow the titan the way gulls follow a plough. Together these animals are called its court.
 
-Gravewells, the ambush predators of the Slumber Deep trench, drift up the leyline toward the kills. Siltgleaners, small scavengers that can make themselves nearly weightless, strip the carcasses that fall whole. Bottom-scavengers gather thickest in the broken ground behind the titan. A navigator who knows the signs treats a gathering of carrion-eaters as the surest warning that a faultback is near and coming closer.
+When a faultback passes near the Slumber Deep trench, the gravewells that hunt there drift up the Force leyline toward the kills. These ambush predators share the trench with siltgleaners, small scavengers that can make themselves nearly weightless. The siltgleaners strip the carcasses that fall whole into the trench. Bottom-scavengers gather thickest in the broken ground behind the titan. A navigator who knows the signs treats a gathering of carrion-eaters as the surest warning that a faultback is near and coming closer.
 
-### What its dying does to a strait
+### When a faultback dies in a strait
 
-A faultback can be killed. It is slow, its hide is only flesh, and enough ships with enough harpoons will eventually bring one down. The danger is in where it dies. In its death-throes it drives itself against the seabed and causes the largest quake of its life, and then its enormous carcass settles on the spot.
+A fleet with enough harpoons can kill a faultback. The animal moves slowly, and the harpoons can pierce the flesh beneath the reef growth on its hide. Where it dies matters to every ship that uses those waters. In its death throes the faultback drives itself against the seabed and causes the largest quake of its life. Then the largest body in the sea settles on the spot.
 
 In deep open water this does little harm, and the carcass feeds the court for a decade. In a strait, the quake collapses the narrows and the carcass becomes a new bank across the channel. A passage that was open on the morning of the hunt is a shifting reef of wrecks and risen rock by the end of it, and it stays closed for a generation. Hunters who kill a faultback to reopen a shipping lane therefore close that lane for longer than the living animal would have. The scavengers arrive in great numbers and stay for years.
 
@@ -49,10 +49,12 @@ In deep open water this does little harm, and the carcass feeds the court for a 
 
 *Do not kill it here.* A coastal league has finally cornered the faultback that has tormented its waters. It is in a narrow sound, the one place it can be brought to bay, and the sound is also the league's only deepwater passage to the open sea. The league has the ships to kill it. A faction of pilots is fighting the plan in council, because they know what a faultback's death-quake does to a strait, and they want the titan driven into open water to die. The hunt is already provisioned, tempers are short, and the faultback will not stay in the sound forever.
 
-*The court without its titan.* The deep's scavengers have gathered off a stretch of the Shattered Sea in numbers no single ordinary kill could feed. They have stayed there, which means a faultback is dead or dying nearby. Salvors expect the richest wreck-field in a generation, with every fleet the titan ever drowned lying together under the feeding court. The larger hunters of the deep have come to feed as well, and they will not leave while the food lasts.
+*The court without its titan.* The deep's scavengers have gathered off a stretch of the Shattered Sea in numbers no single ordinary kill could feed. They have stayed there, which means a faultback is dead or dying nearby. Salvors believe every fleet the titan ever sank lies beneath the scavengers. If they are right, this is the richest field of wrecks in a generation. The larger hunters of the deep have come to feed as well, and they will not leave while the food lasts.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
+
+Sightings are rare rather than impossible because a coastal league has cornered a faultback in the second hook. The gravewells and siltgleaners feed on kills near Slumber Deep, as in creature-gravewell.md and creature-siltgleaner.md. The reef growth and the risk of swamping follow the statblock's armor and Sounding Dive.
 
 WHAT IT IS — the batch's apex: a sea-quake leviathan (the briefed slot 5), CR 16, role brute, legendary weight, with a full legendary statblock (legendaryCount 3 + lair actions + regional effects, as required for a legendary lair monster). SRD chassis: a kraken/titan reflavored DOWN to CR 16 and AWAY from a tentacled surface-raider into a seabed-breaker — big single-target maw/fluke, a Recharge "Heave the Floor" pressure-shock AoE, Siege Monster for sinking ships, tremorsense, and a lair/region built on quaking bathymetry. Statblock validated 0 statlint warnings. This is the corpus's first CR-14+ apex (the hard-gate CR ≥8 entry for the batch, and the whole-effort 14+ deficit).
 

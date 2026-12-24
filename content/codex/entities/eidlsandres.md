@@ -38,7 +38,7 @@ The leyline is the reason the gnomes chose this location. It is a major one, and
 
 Air magic has a natural affinity with illusion, misdirection and subtle influence, and the gnomes have spent centuries learning to draw on the leyline for their defenses. Their illusions bend light around obstacles and redirect sound. They can even mask a smell or fabricate one.
 
-The places where the leyline surfaces are sacred to the gnomes, and they are the most heavily guarded sites in Eidlsandres. Damage to them would undo centuries of work on the illusions.
+The gnomes consider the places where the leyline surfaces the most sacred sites in Eidlsandres, and they guard them more heavily than any others. Damage to them would undo centuries of work on the illusions.
 
 ### The agricultural valleys
 
@@ -56,6 +56,6 @@ The gnomes monitor their borders through scrying and subtle magic. When someone 
 
 ### Why they hide
 
-The gnomes know their ancestors fled something, but they have been hiding so long that they no longer know whether it was persecution, war or a magical threat. They still believe that the outside world is dangerous and that they are safe only while it has forgotten them.
+After so many generations in hiding, the story of the flight to the hills has almost passed into myth. The gnomes know their ancestors fled, but no one remembers whether they were escaping persecution, war or a magical threat. They still believe that the outside world is dangerous and that they are safe only while it has forgotten them.
 
 Some younger gnomes wonder if the threat has passed and whether the city still needs to hide. The elders give the answer they've given for generations: the outside world hasn't earned trust, and Eidlsandres has everything it needs. Why take chances?

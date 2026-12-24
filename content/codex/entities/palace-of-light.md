@@ -32,7 +32,7 @@ Light leylines are less dangerous than fire or void, but an uncontrolled surge c
 
 ### The Vault of Illumination
 
-Deep beneath the Palace, in a vault carved into the mountain below lake level, the Order keeps artifacts that are too dangerous to expose to natural light. They include mirrors that show the past and crystals that store years of continuous vision. The vault is also rumored to hold a single lantern containing the last light of the Third Moon, captured at the moment the moon was destroyed in the Ezz Rift. The Order denies that the lantern exists.
+Deep beneath the Palace, in a vault carved into the mountain below lake level, the Order keeps artifacts that are too dangerous to expose to natural light. They include mirrors that show the past and crystals that store years of continuous vision. One story about the vault says that the Ezz Rift destroyed the Third Moon and that a single lantern caught its last light at that instant. The lantern is supposed to be in the vault. The Order denies that the lantern exists.
 
 ### Tensions
 
@@ -45,4 +45,6 @@ Both states would love to control the Palace, and neither will let the other sei
 Older Luminars, the ones going blind, have begun reporting disturbing visions. They claim to see something vast approaching from the east, which casts no shadow because it consumes all light reaching it. The Order's leadership dismisses this as leyline madness, but younger members are worried.
 
 <!-- author-notes -->
-The answer to the Luminars' visions is on `creature-the-effulgence`: they are seeing the Effulgence as it drifts through the Astral, and they are wrong about the direction.
+The answer to the Luminars' visions is on `creature-the-effulgence`: they are seeing the Effulgence as it drifts through the Astral, and they are wrong about the direction. They also mistake the light of the Effulgence itself for something that consumes light.
+
+The story of the lantern gives one account of the loss of the Third Moon. Its destruction is confirmed only in the author notes of plane-stars-suns-and-moons.md, which do not confirm the lantern. The Palace’s western shore location follows lake-splendor.md, and the cost of the Luminars’ magical sight follows creature-the-effulgence.md.

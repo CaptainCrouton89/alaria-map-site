@@ -26,7 +26,7 @@ Their ancestors were given a choice. As roots burst through the floors of Qlyp A
 
 The Rootborn have never said what their ancestors gave up. It may have been their whole connection to the spiritual world, because the Rootborn have no magic at all. They lack the Darklings' attunement to darkness and the Faeja's harmony with nature, and they cannot hear the druids' songs or feel the Binding's weave.
 
-They have not said what their ancestors accepted, either. They are not undead, cursed or possessed, but they differ from humans in more than looks. They do not age as other races do, and the oldest Rootborn are indistinguishable from the youngest adults. They do not dream or cry. They also remember things they never lived through: fragments of the occupation, details of the Night of Roots, and the names of ancestors they never met.
+They have not said what their ancestors accepted, either. The Rootborn are alive and free of curses and possession. They age so differently from other peoples that the oldest Rootborn are indistinguishable from the youngest adults. They do not dream or cry. They also remember things they never lived through: fragments of the occupation, details of the Night of Roots, and the names of ancestors they never met.
 
 ### Society
 The Rootborn number perhaps three hundred, living exclusively in the ruins of Qlyp Augo. They have no formal government. Decisions seem to emerge from consensus, communicated through methods the other peoples of Lethos don't understand. Outsiders have never witnessed a Rootborn argument, celebration or funeral, and cannot tell whether they have any of these things.
@@ -40,7 +40,7 @@ The Rootborn guard Qlyp Augo and will not tell the other villages why.
 
 The towers are dangerous even by the standards of Lethos. The Binding is strongest here. Roots grow from every surface, some bearing the unmistakable shapes of hands and faces. The water between the buildings is deeper than it should be, and things other than fish move in it. The Rootborn know which paths are safe, and they do not share this knowledge.
 
-Occasionally they emerge from the ruins with a warning: do not approach the eastern towers this season, something has awakened in the old governor's palace, stay away from the water during Hollownight. The other villages have learned to heed these warnings without asking questions.
+Occasionally they emerge from the ruins to warn the other villages. They might tell people to avoid the eastern towers for a season, report that something has awakened in the old governor's palace, or warn everyone to stay out of the water during Hollownight. The other villages have learned to heed these warnings without asking questions.
 
 Two explanations for the guard circulate in Lethos. One is that the Gorathi found something beneath Qlyp Augo during the occupation, and that this discovery is why the druids chose the city for the Binding. The other is that the three thousand souls consumed during the Night of Roots never spread across Lethos. In this account they are concentrated in Qlyp Augo, bound into something, and the Rootborn exist to make sure it stays bound. The Rootborn have not confirmed or denied either one.
 
@@ -52,14 +52,14 @@ The village of Eptos exists because of the Rootborn. It was established a centur
 Outsiders who come to Lethos sometimes seek out the Rootborn, believing they hold secrets about the Binding, the Night of Roots, or whatever lies beneath the ruins. The Rootborn receive these seekers with cold courtesy, provide nothing useful, and wait for them to leave. Those who persist tend to enter the ruins and not emerge.
 
 ### Player encounters
-#### Cold Welcome
-The Rootborn are not hostile to the party, but they offer no help and no hospitality. They answer questions with silence or single words. If pressed, they simply walk away, moving through the ruins with unsettling speed.
+#### Cold welcome
+The Rootborn treat the party with cold courtesy. They offer neither help nor hospitality. They answer questions with silence or single words. If pressed, they simply walk away, moving through the ruins with unsettling speed.
 
-#### The Watcher
+#### The watcher
 A Rootborn has begun following the party at a distance, appearing at the edge of firelight and watching from ruined windows. They make no hostile moves, but they are clearly tracking something about the party. If confronted, they say only: "You carry something. It has been noticed."
 
-#### Unwanted Knowledge
+#### Unwanted knowledge
 A Rootborn is dying, the first anyone has seen in this state. They offer the party a fragment of memory passed down from the Night of Roots itself, something outsiders shouldn't know. The memory is valuable, horrifying, and dangerous to possess.
 
-#### The Invitation
+#### The invitation
 The Rootborn have asked for outsiders, specifically, to carry out a task within the deep ruins. They will not say what it is or why they need it done. They have never asked for help before, and the other villages are divided on whether this is an opportunity or a trap.

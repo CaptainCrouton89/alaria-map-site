@@ -2,7 +2,7 @@
 id: "2701"
 name: "Husakas"
 entityType: wilderness
-blurb: "Desert in the southwestern Dunes of Kunagi where the water erases the memory of anyone who drinks it. Clans of scorpion riders live here."
+blurb: "Scorpion riders live in this part of the southwestern Dunes of Kunagi. A drink from a stream erases every personal memory."
 coordinates: [180, 278]
 zoomLevel: 4
 tags: ["desert", "geography", "culture"]
@@ -16,15 +16,15 @@ review:
   action: keep
   notes: "Husakas: scorpion-rider culture, cursed memory-stealing streams, Twice-Born. Geographically grounded in SW Dunes of Kunagi (coord 180,278). Specific and coherent."
 ---
-Husakas is the southwestern part of the Dunes of Kunagi, where the sand runs up against the fossil hills of Gyerekas and thins out toward the Spotted Forest. Its water destroys the memory of anyone who drinks it. The people who live here are also called the Husakas. They are clans of scorpion riders, and they have held this territory for longer than any of them can remember.
+Husakas is the southwestern part of the Dunes of Kunagi, where the sand runs up against the fossil hills of Gyerekas and thins out toward the Spotted Forest. One drink from a stream here erases every memory of a traveler's past. The people who live here are also called the Husakas. They are clans of scorpion riders, and they have held this territory for longer than any of them can remember.
 
 ### The cursed streams
 
 Husakas has more water than most of the deep desert. When the rare rains come, streams and creeks run for a season and collect in rocky pools and underground cisterns. Travelers dying of thirst find them, thank their luck and drink.
 
-Anyone who drinks loses their long-term memory, completely and permanently. It happens all at once. Victims forget their name, their family and everything that has ever happened to them, but they can still speak, use the skills they learned and recall general knowledge.
+One drink erases every personal memory at once, and the loss is permanent. Victims forget their own names and their families. They can still speak and use the skills they learned, and they retain their general knowledge.
 
-The curse belongs to the region. Water carried across the border becomes ordinary and safe to drink. Inside Husakas, rain is cursed as soon as it touches the ground, and so is the water in every stream and pool. Even the morning dew can take a few memories from someone careless.
+The curse belongs to the region. Cursed water becomes safe to drink as soon as someone carries it out of Husakas. Inside Husakas, rain is cursed as soon as it touches the ground, and so is the water in every stream and pool. Even the morning dew can take a few memories from someone careless.
 
 The scorpion riders say the curse came from the Prince who lives in the House of the Scorpion, and that he meant it as both a gift and a punishment. None of them remember enough to confirm it.
 
@@ -40,13 +40,13 @@ The riders depend on their scorpions for much more than transport. Carefully ext
 
 #### Guarding memory
 
-One careless sip can erase a person's past, so the Husakas value memories above any other possession. They treat a person's memories as their wealth and their soul.
+One careless sip can erase a person's past, so the Husakas value memories above any other possession. They count their memories as their wealth, their identity and their soul.
 
 Memory Keepers spend their lives memorizing what the clans cannot afford to lose. They know every family's lineage, the laws and customs, where the safe water is, and the history of each feud and alliance. A Keeper never travels alone and never approaches water without three witnesses, and the whole community protects them. The Husakas consider killing a Memory Keeper worse than any other murder, because thousands of memories die with the victim.
 
 Every night the riders gather for the Telling, where they share memories aloud so that several people hold each one. They include ordinary things, such as what they ate, what they saw and who they spoke to. If one of them forgets, the others can remember for them.
 
-Each rider also has a name chain, made up of their own name, their parents' names, their grandparents' names and so on back through seven generations. They recite it every day. A rider who cannot finish the chain knows that something has been taken.
+Every Husakas recites a chain of names each day, starting with their own, then their parents' and grandparents' names, and so on back seven generations. If someone cannot recite the whole chain, the clan knows something is wrong.
 
 ### The Twice-Born
 
@@ -89,3 +89,6 @@ Every two hundred years, representatives of all the Husakas clans travel to the 
 In exchange, he maintains the scorpions throughout the desert. Without him, the great scorpions would dwindle and die within a generation.
 
 The next pilgrimage is due in 47 years. Some clans have already begun choosing their offerings, looking for memories precious enough that losing them will be a real sacrifice.
+
+<!-- author-notes -->
+- The Weeping Wells supply clean water. The curse erases all personal memories at once, while language, skills and general knowledge survive, as the original account specifies. The Memory Pool at the House takes only the memory a pilgrim offers (`house-of-the-scorpion.md`).

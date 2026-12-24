@@ -19,7 +19,7 @@ Imyena Edhil, the City of the Grieving, is a walled port in southern Lenora wher
 
 ### The Grieving
 
-A dead elf's spirit lives on in Celestia for as long as someone remembers their true name. When the last person who knows the name forgets it, the spirit ends. No resurrection can bring it back, and no rite can speak with it again.
+The elves teach that after death a person's spirit lives on in Celestia for as long as someone remembers their true name. When the last person who knows the name forgets it, the spirit ends. No resurrection can bring it back, and no rite can speak with it again.
 
 Elven law treats causing such a loss as unforgivable, whether it came about through malice, negligence, or a simple failure of memory. The person responsible is called Grieving. Elves believe that the Grieving are spiritually contaminated, and that anyone who spends long enough near one may begin to forget names too. The Grieving are therefore sent to Imyena Edhil and may never leave. Their children inherit the stain and are confined with them.
 
@@ -29,13 +29,13 @@ The walls were built to keep the Grieving in. The gates open to admit new exiles
 
 Inside, the Grieving have had millennia to build a working city. Thousands of elves live here now, and many were born here. They fish, trade on the river within the limits they are allowed, and practice crafts and art. They raise families, run schools, worship in their own temples, and hold festivals.
 
-The city is beautiful, and its architecture is unlike that of other elven cities. The Grieving have a tradition of building elaborate memorials to honor names that might otherwise be lost. Visitors find the place melancholy, though not miserable. Everyone in it knows why they are there and that they will never leave.
+The city is beautiful, and its architecture is unlike that of other elven cities. The Grieving have a tradition of building elaborate memorials to honor names that might otherwise be lost. Visitors find the place melancholy, though not miserable. The residents know why they are confined and that the sentence lasts for life.
 
 ### Escape and pursuit
 
-Anyone who flees Imyena Edhil is hunted down and brought back alive, because no other elven city wants the Grieving among its people. Most who run are caught before they get far. The hunters do not give up on the rest, and have tracked some of them across continents.
+Hunters pursue anyone who flees Imyena Edhil and bring those they catch back alive. No other elven city wants the Grieving among its people. Most who run are caught before they get far. The hunters do not give up on the rest, and have tracked some of them across continents.
 
-The Lenorans consider this a necessary spiritual quarantine and see no cruelty in it. Most of the Grieving accept their confinement, having been raised to believe in the reason for it. Escapes are attempted only occasionally.
+Lenorans who support the law consider this a necessary spiritual quarantine and see no cruelty in it. Most of the Grieving accept their confinement, having been raised to believe in the reason for it. Escapes are attempted only occasionally.
 
 ### Trade and visitors
 
@@ -49,7 +49,7 @@ Visitors are allowed to dock, enter the walls, do business, and leave again. The
 
 Some younger Lenorans, living far from the city, doubt that the contamination is real. They ask whether the exile is just, and whether children should be punished for what their ancestors did. Elves who have met the Grieving and found them no different from anyone else ask the same things.
 
-These questions are dangerous to voice, because the exile has stood for millennia and rests on what elves believe about names, spirits, and death. The doubters mostly speak in whispers, or pass around academic texts in private.
+Questioning the exile is dangerous. The law has stood for millennia and rests on what elves believe about names, spirits, and death. Many doubters still speak in whispers or pass academic texts around in private. But young Lenorans who have visited Imyena Edhil are organizing a formal challenge to the law. The Landsmeet delegation will bring it before the three kingdoms at their next meeting at Laeroth Esori.
 
 ### Hooks
 
@@ -57,3 +57,6 @@ These questions are dangerous to voice, because the exile has stood for millenni
 - A Grieving elder holds information the party desperately needs.
 - An escaped Grieving hires the party for protection from the hunters.
 - The party is hired to pursue an escaped Grieving, and must decide whether to bring them back.
+
+<!-- author-notes -->
+- The formal challenge by young Lenorans who visited the city and its place at the next confederation meeting follow lenora.md, illron.md and laeroth-esori.md. Others still discuss their doubts in private. The hunters seek to return escapees alive; the outcome of a pursuit is open.

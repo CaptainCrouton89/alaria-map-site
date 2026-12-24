@@ -45,7 +45,7 @@ He has good reason to be careful. For all of those twelve years someone has been
 
 Awobiso's coliseum is the *Pozzo della Vendetta*, the Pit of Vengeance. It is the smallest and grimmest arena in the Free Isles. The Marrovini use it as their court of last resort, for disputes that mediation, money, and threats have failed to settle. Debts and grudges are fought out here, and sentences are carried out.
 
-Two people enter the Pit and one leaves. Fights are to the death by default, and the Marrovini consider mercy a weakness. They put on none of the show that draws crowds to the other cities' arenas.
+A bout is a duel, usually to the death. The family considers mercy a weakness. They put on none of the show that draws crowds to the other cities' arenas.
 
 ### Economy
 
@@ -65,13 +65,13 @@ The tariffs bring in a steady income, but the Marrovini make more from what they
 
 ### The succession
 
-The Marrovini choose a patrón the way they make every binding decision, in full council. Every member of the bloodline must be present in one room, and no one may send a proxy. The rule is old, and because of it the family has never been split by a forged will or a deathbed claim. To follow it now, Don Jacopo would have to gather everyone in the family who might want him dead into one chamber on one night. He refuses to call the council, so he has no heir.
+The Marrovini choose a patrón the way they make every binding decision, in full council. Every member of the bloodline must be present in one room, and no one may send a proxy. The rule is old, and because of it the family has never been split by a forged will or a deathbed claim. To follow it now, Don Jacopo would have to gather everyone in the family who might want him dead into one chamber on one night. He refuses to call the council, so the family has yet to approve a successor.
 
 If he dies before the council has approved a successor, no one will have the right to take over the western approach. The Valdrossi of Kokotintin and the Gattorini of Mpehi would try to seize it within the season, and so would whoever was left standing among the Marrovini. The Blood Pact, the agreement that keeps peace among the four families, settles a dispute with an arena bout between the two sides. It has no procedure for a family seat that nobody holds.
 
-Jacopo's niece, Caterina Marrovini, has run the smuggling network in his name for six years. She argues openly that the rule requiring a full council is a relic that will get them all killed. In her view, the people who hold the docks can make a patrón themselves, without waiting for a council that can never safely meet. She has begun signing manifests with an authority no one granted her, and the wharf bosses have begun to honor them.
+Jacopo's niece, Caterina Marrovini, has run the smuggling network in his name for six years. She argues openly that the old rule requiring the full council to agree unanimously will get them all killed. In her view, the people who hold the docks can make a patrón themselves, without waiting for a council that can never safely meet. She has begun signing manifests with an authority no one granted her, and the wharf bosses have begun to honor them.
 
-Half the bloodline calls her the family's only realistic future. The other half suspects her. They point out that an assassin inside the family would also need the council skipped, and that the attempts on Jacopo began the year before she came of age and have never once been aimed at her. Neither side can prove whether she is involved. Jacopo trusts no one, and he will not rule on her claim.
+Half the bloodline calls her the family's only realistic future. The other half suspects her. They point out that anyone plotting to put Caterina in power by killing Jacopo would need a way around the council. The attempts on his life began the year before she came of age, and nobody has targeted her in all that time. Neither side can prove whether she is involved. Jacopo trusts no one, and he will not rule on her claim.
 
 <!-- author-notes -->
 GM-true answer to who has been trying to kill Don Jacopo (per the lore-style-guide "mysteries must have answers" rule): there is no single assassin, which is exactly why he has never identified one. The twelve years are two overlapping campaigns. The first (roughly years 1–6) was external — a rival house probing whether the western chokepoint could be taken if its gatekeeper fell; it stopped once the cost outran the prize. The second (years 6 to now) is internal — the faction behind Caterina, which wants the full-council rule broken and has concluded a living Jacopo will never permit it. Caterina has not personally ordered a death; the faction acts in her interest without her hand on it, which is why neither Jacopo nor Caterina herself can settle whether she is the family's salvation or its knife. The lore-complication (set-a-rule-then-invert: the unanimity rule vs. Caterina the patrón-in-fact) is left unresolved in-text by design. A party that investigates can uncover the two-campaign structure and the internal faction; that is the payoff.
@@ -79,3 +79,5 @@ GM-true answer to who has been trying to kill Don Jacopo (per the lore-style-gui
 Caterina Marrovini and Don Jacopo are MENTIONS carried here only — do not author standalone person pages for either (same pattern as the other patrón mentions, per Free Isles cluster canon).
 
 Prose pass: the page used to say in places that every ship entering the Free Isles stops at Awobiso. It now says every ship entering from the west, which matches the western-approach section here and free-isles.md. The position of the Hills of the Damned (southwest, visible from the highest terraces) and the strictness of the family's order about them come from the-hills-of-the-damned.md.
+
+The original succession dispute calls for unanimity as well as a full council. The lack of an heir means no one has been ratified, as in Free Isles. The suspicion about Caterina rests on the timing of the attempts and her interest in bypassing the council.

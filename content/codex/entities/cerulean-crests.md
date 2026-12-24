@@ -9,7 +9,7 @@ sources: ["all_sections_formatted/Aboyinzu.md#L4130"]
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-The Cerulean Crests are the southernmost major range of the Dalizi Highlands, standing between the highland interior and the lowland Dalizi Confederation. They are named for their stone, a pale blue-gray colored by the copper in it. The same copper has drawn miners here for centuries, and it poisons the ones who stay too long.
+The Cerulean Crests lie along the southern edge of the western Dalizi Highlands, between the highland interior and the lowland Dalizi Confederation. They are named for their stone, a pale blue-gray colored by the copper in it. The same copper has drawn miners here for centuries, and it poisons the ones who stay too long.
 
 ### Geography
 
@@ -19,9 +19,9 @@ The blue comes from copper in the rock, which changes color as it oxidizes. It s
 
 ### Hills of Meus
 
-The northern slopes descend into the Hills of Meus, a stretch of lower ground that separates the Crests from the Jackal Mountains and the Hills of False Rubies. The hills are rolling grassland with scattered rock outcrops, and they offer the easiest walking in the Dalizi Highlands.
+The eastern slopes descend into the Hills of Meus, a stretch of lower ground that separates the Crests from the Jackal Mountains and the Hills of False Rubies. The hills are rolling grassland with scattered rock outcrops, and they offer the easiest walking in the Dalizi Highlands.
 
-They are named for Meus, a legendary Dalizi prospector who is supposed to have found copper here before he vanished into the mountains. Treasure hunters still come looking. They disagree about whether his find was real, whether he died in the Crests, and whether there is anything left to dig up.
+The hills take their name from the prospector Meus. In Dalizi legend, he found copper in the Crests and vanished when he went back for it. Treasure hunters still come looking. They disagree about whether his find was real, whether he died in the Crests, and whether there is anything left to dig up.
 
 ### Mining history
 
@@ -35,8 +35,12 @@ People who spend too long around the copper of the Crests develop the Blue Sickn
 
 Most of the sick are miners and others who stay in the range for long periods. Travelers passing through rarely stay long enough to show symptoms. The Dalizi mining companies rotate their workers regularly to limit exposure, but miners still expect some degree of the sickness as a hazard of the job.
 
-Someone who leaves the mountains early in the illness will recover. Someone who stays can be crippled by it or die.
+Someone who leaves the mountains early in the illness can recover. Continued exposure can cause lasting disability or death.
 
 ### Surrounding country
 
-The River of Petals is the main waterway through the range. The Rivoleta River comes down from the Chull Lands to the north. To the east, the Chalaari River offers another route through the highlands, and the Troyan Mountains to the northeast are ogre territory. The Toothlar Mountains close off the west and cannot be crossed. North of the range, beyond the Hills of Meus, are the Hills of False Rubies, known for red crystals that disappoint everyone who digs them up.
+The River of Petals is the main waterway through the range. The Rivoleta River approaches the Crests from the north, carrying water from the Chull Lands. To the east, the Chalaari River offers another route through the highlands. Beyond it rise the Troyan Mountains, with ogre clans in the southwestern foothills. The Toothlar Mountains close off the west and cannot be crossed. From the Hills of Meus, travelers can head northeast to the Hills of False Rubies, known for their worthless red crystals.
+
+<!-- author-notes -->
+- The painted map shows the Troyans east of the Chalaari and farther south than the Crests, so the Crests are no longer called the southernmost major range. The Ogre Hills are on the southwestern side of the Troyans.
+- The Hills of Meus are east of the Crests and the Hills of False Rubies are northeast of Meus on the map. The Rivoleta approaches from the north; that bearing describes the river rather than the disputed location of the Chull Lands.

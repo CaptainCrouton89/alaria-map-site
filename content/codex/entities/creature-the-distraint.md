@@ -2,7 +2,7 @@
 id: "creature-the-distraint"
 name: "The Distraint"
 entityType: creature
-blurb: "A huge figure of ledgers, wax and bone that the labyrinth's register sends to seize whoever defied it. If destroyed, it re-forms within days as long as the account stays open."
+blurb: "A towering figure of ledgers, wax and bone sent to seize a debtor. If destroyed, it returns within days unless the account is closed."
 tags: ["creature", "zylogmus", "true-name", "spirit", "brute"]
 weight: legendary
 atmosphere: cursed
@@ -16,11 +16,13 @@ review:
   aiWritten: false
   action: keep
 ---
-The Distraint collects debts for the register of Zylogmus Eternus, the labyrinth's record of who lives in each grid-square and what they owe. When someone defies an account in that register, by leaving a brazier-tithe unpaid or forging an entry in a hand that was never enrolled, a Huge figure rises out of the records to take what the books say is owed. Its body is woven from bound ledgers and hardened wax seals, with tally-cord drawn taut for sinew. The finger-bones of every defaulter it has already collected are set into it like rivets. It is sent after one named person, and it will cross the whole length of the maze to reach them.
+The Distraint collects debts for the register of Zylogmus Eternus, the labyrinth's record of who lives in each grid-square and what they owe. It rises out of the records to seize the person the books say owes a life. Its Huge body is woven from bound ledgers and hardened wax seals stamped with sigils, with tally-cord drawn taut for sinew. The finger-bones of every defaulter it has already collected are set into it like rivets. It is sent after one named person, and it will cross the whole length of the maze to reach them.
 
 ### What summons it
 
-An account goes into default when a square misses the tithe it owes, when someone forges an enrollment, or when someone strikes a name from [[creature-vellum|Vellum]]'s books without the registrar's leave. While the default stands open it acts as a writ, a court's order to seize a debtor. The writ names one defaulter, and The Distraint is served on that person the way a bailiff would be sent to a debtor's door.
+An account falls into default if a square fails to pay its brazier-tithe or if someone forges an enrollment, for instance in the handwriting of someone who was never enrolled. Striking a name from [[creature-vellum|Vellum]]'s books without the registrar's leave also puts the account in default.
+
+As long as the account is in default, the entry serves as a writ, an order to seize the debtor. The Distraint goes after the one person the writ names as the defaulter.
 
 It has no interest in anyone else. It walks past bystanders who keep clear, and it goes through anyone who stands in the corridor between it and the defaulter.
 
@@ -28,7 +30,7 @@ It has no interest in anyone else. It walks past bystanders who keep clear, and 
 
 The Distraint always knows where its defaulter is. Walls, crowds, concealment and glamours do not hide them from it, and it follows at a steady, patient pace. Gravity in the labyrinth inverts from hall to hall and can turn a corridor into a shaft without warning, but The Distraint walks on walls and ceilings as easily as on the floor. A defaulter cannot lose it by crossing a shaft or climbing out of reach.
 
-When it catches the defaulter, it grabs them and drags them toward the nearest sacrificial brazier or grid-edge, breaking bones as it goes. The register is owed a life, and the braziers are where the labyrinth's people pay with lives. As it drags them it reads their account aloud, every credit and every arrears, and hearing the record hurts like a blow.
+When it catches the defaulter, it grabs them and drags them toward the nearest sacrificial brazier or grid-edge, breaking bones as it goes. The register is owed a life, and the braziers are where the labyrinth's people pay with lives. As it drags them it reads their account aloud, every credit and every unpaid debt, and hearing the record hurts like a blow.
 
 The Distraint would accept payment in place of the body, if the defaulter had any left to give. It harms only the body. The soul, shadow and spirit of a person it kills go where those of any other dead person go.
 
@@ -40,15 +42,15 @@ The debt is not stored in any single object that a party could find and break. I
 
 The first is to settle the account by paying the full arrears recorded in the entry. The writ closes, and the next time the body is scattered it does not come back.
 
-The second is to have Vellum strike the defaulter's entry from the register. This is faster, and it leaves no account for a writ to be served against. It also costs the defaulter the register's protection. Every month the labyrinth kills one random person in each grid-square, unless that square burns a sacrifice in a brazier to prevent it. No sacrifice can be credited to spare someone the books no longer list. A struck defaulter is free of a pursuer they could at least run from, and exposed to a monthly death that nobody can buy off for them. For some defaulters that is still the better choice.
+The second is to have Vellum strike the defaulter's entry from the register. This is faster, and it leaves no account for a writ to be served against. It also costs the defaulter the register's protection. Each month one person chosen at random in each grid-square dies in their sleep unless someone is burned alive in a brazier to spare that square. No sacrifice can be credited to spare someone the books no longer list. A struck defaulter is free of a pursuer they could at least run from, and exposed to a monthly death that nobody can buy off for them. For some defaulters that is still the better choice.
 
 ### Hooks
 
-*The tithe nobody paid.* A grid-square's brazier-pool came up short one month because a sacrifice was botched and a body that should have burned did not. The square's account is now in default against one person, who never knew they owed anything, and the survivors cannot see why that name was chosen. The Distraint is already crossing the maze. The party has days to make the tithe good through the registrar or get the entry struck. The square's wardens know exactly whose name it was and why, and they are not eager to say.
+*The tithe nobody paid.* A grid-square's brazier-pool came up short one month because a sacrifice was botched and a body that should have burned did not. The writ names a person who never knew they owed anything. The survivors cannot see why that name was chosen. The Distraint is already crossing the maze. The party has days to make the tithe good through the registrar or get the entry struck. The square's wardens know exactly whose name it was and why, and they are not eager to say.
 
 *Served on the client.* The party is hired to retrieve a forger from the deep maze, and learns only on reaching them why they ran. The forger faked an enrollment, the forgery was caught, and The Distraint is closing in. The party now has to escort the forger out with a pursuer behind them that walks on ceilings and cannot be shaken off. Ending the pursuit for good means going back to Vellum and deciding what happens to the forger's entry.
 
-*The collector turned.* A magistrate has learned to put a rival's account into default by forging an act of defiance into their entry. The Distraint then does the killing, and it looks like the register's own justice. To stop it, the party must prove the entry was forged and get it struck before The Distraint reaches the falsely named defaulter. Meanwhile the magistrate is working to forge a second writ against whoever is asking questions.
+*The collector turned.* A magistrate falsifies a rival's entry to make it look as though the rival has defaulted. When The Distraint kills the rival, the magistrate can deny any part in the death. To stop it, the party must prove the entry was forged and get it struck before The Distraint reaches the falsely named defaulter. Meanwhile the magistrate is working to forge a second writ against whoever is asking questions.
 
 <!-- mechanics -->
 Encounter levers — The Distraint is a legendary brute (CR 16) built around one truth: the fight on the floor is not the win condition. Killing the body resets nothing while the writ stands (trait Re-Served). Run it as a pursuit-and-puzzle, not a slugfest.

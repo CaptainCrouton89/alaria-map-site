@@ -37,7 +37,7 @@ The city has a reputation for accepting anyone. Criminals fleeing justice elsewh
 
 ### The cliffs
 
-Jüt stands on the western shore of Kettle Bay, built into the base of the Cliffs of Shondromos. The cliffs are a wall of pale limestone rising from the sea. They shelter the city from storms and block attackers coming overland. The harbor is a natural inlet where the cliffs recede.
+Jüt stands on the western shore of Kettle Bay, built into the base of pale limestone cliffs that rise from the sea. The Cliffs of Shondromos lie on the eastern side of the bay. The cliffs behind Jüt shelter the city from storms and block attackers coming overland. The harbor is a natural inlet where the cliffs recede.
 
 The cliff face is riddled with caves at the waterline. Officially, these belong to the city. In practice smugglers have used them for generations, and they know the cave systems better than any guard. The militia keeps hunting them anyway.
 
@@ -61,3 +61,4 @@ Apart from militia service, citizenship depends on owning property or belonging 
 
 <!-- author-notes -->
 - Prose pass: the page said the cliffs rise "from the sea to the east." The drawn map puts Jüt on the western shore of Kettle Bay, with the water to its east and cliffs along both sides of the bay, so the page now gives the city's position that way.
+- The city was said to stand at the base of the Cliffs of Shondromos. The map, the Shondromos page and the Stratlan Sea page all put those cliffs east of Kettle Bay. Jüt still stands beneath the limestone cliffs on its own shore.

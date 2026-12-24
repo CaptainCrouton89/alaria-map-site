@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Coherent, on-theme island region. Geography (large island off SE Dragon's Spine Coast, ~5mi strait, low hills, bird colonies) matches map placement. References Rosensaw Compact + Shasalassere consistent with region. Standard hook format; no geo contradictions."
 ---
-Frostwing Island is a large island off the southeastern Dragon's Spine Coast, separated from the mainland by roughly five miles of dangerous water. It is named for the white-winged seabirds that nest there and look like blowing frost when thousands of them take off at once. No dragon claims the island and no mermaids live in its waters. Few places on this coast can say the same, so people keep finding uses for it despite its isolation.
+Frostwing Island is a large island off the southeastern Dragon's Spine Coast, separated from the mainland by roughly five miles of dangerous water. It is named for the white-winged seabirds that nest there and look like blowing frost when thousands of them take off at once. Frostwing is one of the few places on this coast free of dragon influence, and nobody has seen a mermaid in the surrounding waters. That makes the island valuable despite its isolation.
 
 ### Geography
 
@@ -53,7 +53,7 @@ People here can walk up to the water's edge safely. Fishing or swimming near the
 
 ### The Old Tower
 
-A tower stands on the island's northeastern point. It is too weathered to date precisely, it matches no known style of building, and it may be older than any human presence on the island. Birds nest in the upper levels. It is empty, with no furnishings or artifacts to show what it was for.
+A tower stands on the island's northeastern point. It is too weathered to date precisely, it matches no known style of building, and it may be older than any human presence on the island. Birds nest in the upper levels. No furnishings or artifacts remain to show what the tower was for.
 
 ### Hooks
 
@@ -63,7 +63,7 @@ The island's caretaker has missed his scheduled signal for two weeks. The Compan
 
 #### The Old Tower
 
-A scholar believes the tower dates from before the Sundering, the disaster that opened the Shrapnel Strait when titans still walked these mountains. She thinks it may have been a watchtower from that time, or possibly something stranger. She wants to excavate, and she needs protection from the elements and from whatever made the builders abandon the place.
+A scholar suspects the Old Tower has some connection to the time before the Sundering opened the Shrapnel Strait. It might have been a watchtower from the age of the titans, or something stranger. She wants to excavate, and she needs protection from the elements and from whatever made the builders abandon the place.
 
 #### Breeding Season Disruption
 

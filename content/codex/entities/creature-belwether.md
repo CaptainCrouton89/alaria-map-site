@@ -15,35 +15,35 @@ review:
   aiWritten: false
   action: keep
 ---
-A belwether is a warped ram whose call makes animals and people follow it, often off a cliff. It begins as an ordinary bell-wether, the castrated ram a herder hangs a bell on so the flock will follow the sound. In the heights of the Gwyndolsong Mountains, where Gwndolmere the Great discovered an infamous Gaeic melody, one such ram caught a single phrase broken off from a melody of the same kind. The phrase lodged in him and changed his body, and the sound of the bell now comes from his throat. A belwether has usually walked its own flock off the heights already, and it goes looking for others.
+A belwether is a warped ram whose call makes animals and people follow it, often off a cliff. It began as an ordinary bell-wether, a castrated ram that wears a bell so the flock will follow the sound. High in the Gwyndolsong Mountains, where Gwndolmere the Great discovered an infamous Gaeic melody, one such ram caught a phrase from a melody of his own. The phrase lodged in him and changed his body. The bell now sounds in his throat. He has already led his own flock off the heights and goes looking for others.
 
 ### The phrase it carries
 
 Gaea sang the flesh-races into being, and faint harmonics of that creation-song still sound in every creature descended from her work. A bard who performs a Gaeic Melody has caught a little of this echo by ear, imperfectly, and lets it go when the song ends. The belwether caught one phrase whole and has never let it go. Holding it has made the animal larger than a ram should be. Its skull is swollen, its jaw has been rebuilt around the noise it makes, and its eyes are set wrong.
 
-The phrase is the part of the song that called creatures of Gaea's flesh-lineage together and moved them as one. Gaea used it to gather a species into being. When the belwether sounds it, whatever can hear gathers into a flock and walks behind the ram. The belwether does not understand the music.
+When Gaea made a species, she used this phrase to call its members together and move them as one. The belwether sounds it without understanding what it does.
 
-Sheep, goats, highland cows, herdsmen and travelers all carry the same resonance, so all of them can be caught. They turn toward the belwether and fall in behind it, as placidly as a flock following a bell. They keep following when the ground runs out.
+Sheep, goats, highland cows, herdsmen and travelers all carry that same echo of Gaea's song. Any of them who hear the phrase can fall under its spell. They turn toward the belwether and fall in behind it, as placidly as a flock following a bell. They keep following when the ground runs out.
 
 ### How it works a flock
 
 A belwether walks into the range of a grazing flock and sounds its phrase. The animals stop grazing and gather to it, then follow when it turns and walks away. It may lead them to its own range or to water it favors. Often it leads them straight off a scarp, and the whole flock goes over the edge as calmly as it would walk into a fold. Highland herders dread this most. Nobody notices the loss until the count comes up short, and a herder who goes looking for the missing animals hears the bell and starts walking toward it himself.
 
-On the Durnigan plateau, families have grazed their stock together for generations. Whole cooperative herds there have lost a season's stock, and two or three of their own people, to a single belwether working a quiet valley. The survivors cannot always say why they followed. They remember that it felt like the most ordinary thing in the world until someone deaf to the sound knocked them down.
+On the Durnigan plateau, families have grazed their stock together for generations. In a quiet valley a single belwether has cost a herding cooperative a whole season's stock and two or three of its people. The survivors cannot always say why they followed. They remember that it felt like the most ordinary thing in the world until someone deaf to the sound knocked them down.
 
 ### Fighting one
 
 The belwether does little harm with its own body. When cornered it rams hard enough to break a man or send him off an edge, but the greater danger is the flock around it. It keeps the gathered animals and people between itself and anyone who means it harm. When its note swells, every charmed creature in earshot lunges the way the belwether wants. Hunters who cut through the herders' dogs and stock to reach it are killing the animals they came to save.
 
-It is still an animal, and it can be seen, cornered and killed. The surest way is to get deaf hunters close enough to put the ram down. Hunters weaken a coronach, another highland song that takes its listeners, by silencing the people it has forced to sing. That method does not work here, because the belwether's followers do not sing. The only voice to silence is the ram's.
+A coronach is a living song in a column of warped air. It forces people to sing themselves to death and feeds on their voices, so hunters weaken it by silencing the singers. A belwether never forces its followers to sing. The surest way to stop it is for deaf hunters to track the ram by sight, corner it and kill it.
 
 ### Hooks
 
-*The short count.* A Durnigan herding cooperative has come down off the dry-season plateau three families' worth of cattle short. A boy who went up after strays is missing too. The families are blaming each other along old lines that the shared grazing was supposed to have healed, but none of them did it. A belwether is working the upper valley, and the boy is probably still walking behind it. He will live until it leads him to an edge, so anyone who means to rescue him has to reach him first.
+*The short count.* A Durnigan herding cooperative has come down off the dry-season plateau three families' worth of cattle short. A boy who went up after strays is missing too. The families had hoped that sharing the grazing would end their old rivalries. Now they blame each other for the losses, though none of them is responsible. A belwether is working the upper valley, and the boy is probably still walking behind it. Rescuers have until the ram reaches the next cliff to get him away from the flock.
 
 *The bell in the fog.* A traveler crossing a Gwyndolsong pass followed sheep-bells through the mist toward what he was sure was a shepherd's camp. He came to himself at the lip of a drop, with no memory of the last mile and no camp anywhere. Someone who knows the heights wants the thing found and stopped before the season's pilgrim traffic comes through. The only safe hunters are the ones who cannot hear.
 
-*The bard who wants the phrase.* A bard has worked out that a belwether carries one whole phrase of a Gaeic melody, which no living singer has ever held entire. The bard means to take the ram alive and learn the phrase from it before it dies. The bard has not thought through what the herding-call of the creation-song would do in a mortal throat. The people of the heights have, and they want the ram and its phrase to go into the ground together. They will move against anyone who tries to carry that music down to where the crowds are.
+*The bard who wants the phrase.* A bard has worked out that the belwether carries a complete phrase from a Gaeic melody. No living singer has ever managed to hold that much of the song. The bard means to take the ram alive and learn the phrase from it before it dies. The bard has given little thought to what might happen if a person sang the herding call to a crowd. The highlanders want the ram killed and the phrase buried with it. They will try to stop anyone who takes the song down from the heights.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -66,4 +66,4 @@ STAT MATH (CR7, PB+3): cha18(+4) wis15(+2) con16(+3) str16(+3); HP 110 = 13d10+3
 
 VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of-three triads, no AI-vocab; ### sentence-case; hooks *italic titles*; quest-givers unnamed. Section order deliberately differs from Scarpfall's (phrase → working → dedup-as-closer-before-hooks; no residue section, no resolution section).
 
-PROSE PASS. Cut "out of the living rock" from the Gwndolmere clause: the Gwyndolsong heights are titanwurm vertebrae (1324), and Gaeic residue sounds in living things (magic-gaeic-melodies). "Broken phrase" means one phrase broken off from a longer melody; the phrase itself is complete, which is what the bard in hook 3 wants. The coronach comparison is reduced to the one point a hunter needs; the full comparison is under DEDUP above.
+PROSE PASS. Cut "out of the living rock" from the Gwndolmere clause: the Gwyndolsong heights are titanwurm vertebrae (1324), and Gaeic residue sounds in living things (magic-gaeic-melodies). "Broken phrase" means one phrase broken off from a longer melody; the phrase itself is complete, which is what the bard in hook 3 wants. The coronach comparison explains why silencing the singers works on the coronach but not the belwether. The original comparison is also recorded under DEDUP above. The way the coronach feeds is described in `creature-coronach.md`.

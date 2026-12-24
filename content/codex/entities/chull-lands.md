@@ -39,7 +39,7 @@ Chulls reproduce in the cave systems, laying eggs in protected pools. The young 
 
 ### Navigation
 
-Crossing the Chull Lands is the most practical route between the Titan Stairs and the central Dalizi Highlands. The alternatives are climbing the Thundering Mountains or pushing through the Jackal range, and both are worse.
+Crossing the Chull Lands is the most practical route between the Titan Stairs and the central Dalizi Highlands. The alternatives are a hard climb into the Thundering Mountains or a detour around the Jackal Mountains, which have no passes.
 
 The standard route runs east from the Titan Stairs' Third Step, skirting the wettest areas along slightly higher ground, before descending toward the Rivoleta River and continuing into the hills beyond. The journey takes three to four days for a careful party.
 
@@ -47,7 +47,7 @@ Careful parties travel by day, when chulls are less active, though not entirely 
 
 ### Harvesting
 
-Despite the danger, the Chull Lands attract occasional hunting parties. Chull shell makes excellent armor components because it is light, strong, and resistant to piercing. The claws are valued as trophies. The meat is edible, though few people will risk death for a meal.
+Despite the danger, the Chull Lands attract occasional hunting parties. Chull shell makes excellent armor components because it is light, strong, and resistant to piercing. The claws are valued as trophies. Few people will risk death to find out whether the meat really is edible.
 
 Harvesting chulls is specialized work. Professional hunters know the territory, how chulls behave, and how to kill a creature that can survive most wounds. Amateur expeditions occasionally enter the Chull Lands seeking quick profit, and only some of them return.
 
@@ -68,3 +68,6 @@ This limestone ridge runs east to west through the central Chull Lands, high eno
 ### Surrounding country
 
 The Titan Stairs, to the west, are the primary approach from the lowlands. Fool's Pass lies to the northeast and is visible from the basin's northern edges. The Jackal Mountains to the east are the central spine of the highlands, and the Hills of False Rubies are the transitional ground below them. The Rivoleta flows south out of the basin to the Cerulean Crests.
+
+<!-- author-notes -->
+- The old list of alternatives suggested pushing through the Jackal Mountains. The range has no passes, and jackal-mountains.md sends travelers around it.

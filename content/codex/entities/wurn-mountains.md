@@ -27,7 +27,7 @@ Above the tree line, winters are harsh, summers are brief, and the weather is un
 
 The Stone Men have lived in the Wurn Mountains for countless generations. Their skin is gray and rough, with a texture like weathered stone. A surge from the Earth leyline under the range hardened the skin of a founding community in a single day, and their descendants have inherited it ever since. Many are stocky and powerfully built. Their eyes are usually pale gray or blue, and occasionally colorless.
 
-They are serious, blunt, and pragmatic. They say what they mean, and lowland politeness baffles them because it wastes words. They value self-sufficiency, physical endurance, and keeping their word. Hospitality is sacred to them, and a Stone Man will die to protect a guest under his roof. A stranger has to prove worth the effort before being invited in.
+They are serious, blunt, and pragmatic. They say what they mean, and lowland politeness baffles them because it wastes words. They value self-sufficiency, physical endurance, and keeping their word. Hospitality is sacred to them, and a Stone Man will die to protect a guest under his roof. Strangers must prove they are worth the effort before a Stone Man invites them in.
 
 Most of them are herders. Their sheep and goats graze the alpine meadows and provide wool, milk, and meat, while small valley farms grow hardy grains and vegetables. Metals, tools, and luxuries come from trade with lowland Enymu.
 
@@ -43,7 +43,7 @@ The Old Stones are a ring of massive standing stones in the central mountains, o
 
 Lowland Enymese are not welcome. The Stone Men turn trespassers back, by force if necessary, and no outsider knows what happens at the ceremonies.
 
-The ring is made of the same deep stone as the titan crystals that grow among the roots of the Stone Forest, on Enymu's western border. It comes to the surface in both places. The Stone Men know this. They do not explain it to outsiders, and they do not deny it if asked.
+The ring is made of the same deep stone as the titan crystals that grow among the roots of the Stone Forest, on Enymu's western border. It comes to the surface in both places. The Stone Men know the connection and refuse to explain it to outsiders, though they never deny it when asked.
 
 ### Relations with Enymu
 
@@ -66,3 +66,4 @@ The Stone Men also speak of "strange mountain animals" that lowlanders rarely se
 <!-- author-notes -->
 - Skin origin: this page used to credit generations of elemental exposure. It now follows `race-human-stone-men`, which gives a single Earth-leyline surge and calls the gradual version a mistaken lowland saying.
 - Vogenfeld: this page used to list it among the lands beyond (north of) the range. It now lies to the west, matching `vogenfeld`, which names the Wurn Mountains as its eastern border, and the map pins.
+- Hedroscobb is one of the six orc states, as listed in Wildwood and counted in Tarkhon. The old wording put it alongside the six.

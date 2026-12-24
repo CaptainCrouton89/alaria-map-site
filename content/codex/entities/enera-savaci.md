@@ -25,9 +25,9 @@ The fae were in these forests long before the elves. When the Walk of Elves firs
 
 ### The queen of the forest
 
-She has no name the elves are permitted to use, and she has never met an elf. She rules the fae of both Amholia Greras and Iyaklomori Grera, and she can feel the Faesong wherever it runs deep beyond those forests. No other being holds as much of the song. She carries more of its whole shape, as remembered emotion, than anything else alive, so she is the closest thing the world has to a memory of Melera's music before it was imprisoned.
+She has no name the elves are permitted to use, and she has never met an elf. She rules the fae of both Amholia Greras and Iyaklomori Grera, and she can feel the Faesong wherever it runs deep beyond those forests. More of Melera's song has gathered in her than in any other being. No one alive has a clearer memory of how the music felt before Melera was imprisoned.
 
-She wants the song to stay exactly as it is, still leaking and never freed or silenced. The fae can exist only while that lasts, and so can she. The elves and the druids have both guessed at what she wants, and both have guessed wrong.
+She wants the song to stay exactly as it is, still leaking and never freed or silenced. The survival of her people depends on it. The elves and the druids have both guessed at what she wants, and both have guessed wrong.
 
 ### What would destroy her
 
@@ -47,17 +47,17 @@ The elves can tell that the queen is waiting. They take it to mean that their ar
 
 ### The discord
 
-The song has begun to sicken. Far from her forests, around the ruined city of Melera Skeyad, the Faesong has been turning sour since the Surrey Mahaila sickness, and the voices heard there now sound hungry. The queen did not know this could happen. She understands what it means when a grove is cut, because its music stops. At Melera Skeyad the music goes on and is wrong, and she has no answer for it.
+The song has begun to sicken. Far from her forests, around the ruined city of Melera Skeyad, the Faesong has been turning sour since the Surrey Mahaila sickness, and the voices heard there now sound hungry. The queen did not know this could happen. She understands what it means when a grove is cut, because its music stops. At Melera Skeyad the music continues, but it misleads those who listen to it. She has no answer for that.
 
 All Faesong is one current, so she feels the change even at that distance, but she cannot tell what it is. It is the first thing that has ever frightened her. The elves who watch her for signs have not learned to recognize this one.
 
 ### Trying to reach the center
 
-The queen keeps no army and has never needed one. The fae give off an influence that drains the desire out of anyone near them, and most intruders turn back before they understand why they no longer want to go on. Those who press on are never found. The deep forest unmakes them and leaves no bodies.
+The queen keeps no army and has never needed one. The fae give off an influence that drains the desire out of anyone near them, and most intruders turn back before they understand why they no longer want to go on. Those who press on are never found. The forest destroys them so completely that no bodies remain.
 
-The one famous exception is King Kilren, whose story is told at Kilren's Palace. He pushed toward the heart of Iyaklomori Grera, the queen's southern forest, and he alone was sent back, mute and hollow. The queen is made of emotion, and desire is what she takes from those who defy her. Kilren had set out determined to defy her, and he came home wanting nothing at all.
+The one famous exception is King Kilren, whose story is told at Kilren's Palace. He pushed toward the heart of Iyaklomori Grera, the queen's southern forest, and he alone was sent back, mute and hollow. The queen is made of emotion. She punished Kilren by taking away his capacity to want anything.
 
-A party that sets out for Enera Savaci should expect the forest to resist every step. No treasure is waiting at the center. Anyone who gets there will be facing the oldest of the fae, entirely at the mercy of her court, and the court is not known to show any.
+A party that sets out for Enera Savaci should expect the forest to resist every step. No treasure is waiting at the center. Anyone who gets there faces the oldest of the fae and has no protection against her court. Intruders can expect no mercy.
 
 <!-- author-notes -->
 GM-true (keep her UNNAMED in all public text):

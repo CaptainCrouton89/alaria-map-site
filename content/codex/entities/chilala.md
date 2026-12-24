@@ -41,9 +41,9 @@ Mwenekazi keeps the last three from uniting against her by letting each believe 
 
 #### The Lake's Children
 
-Most of the Lake's Children live in Chilala. They worship the lake as a living god, hold its depths sacred, and read its moods as prophecy. Every major decision in the state, from a royal marriage to a military campaign, must first be blessed by lake-sign. The sign may be a particular pattern of waves, the way a shoal of fish arranges itself, or a dream revealed to a priest.
+Chilala is the spiritual center of the Lake's Children faith and home to most of its followers. They worship the lake as a living god, hold its depths sacred, and read its moods as prophecy. Every major decision in the state, from a royal marriage to a military campaign, must first be blessed by lake-sign. The sign may be a particular pattern of waves, the way a shoal of fish arranges itself, or a dream revealed to a priest.
 
-This gives the priesthood the power to hold up the government. The faith's holiest site, the Temple of Waters, stands across the border in Kisro, the capital of Mpaso, but its rulings are obeyed in Chilala too. When the High Priest declares that the lake "speaks against" a royal edict, the edict waits. Mwenekazi has spent years cultivating the temple's support, and the current High Priest owes his office to her. She still has to handle him carefully.
+This gives the priesthood the power to hold up the government. The faith's holiest site, the Temple of Waters, stands across the border in Kisro, the capital of Mpaso, but its rulings are obeyed in Chilala too. When the High Priest declares that the lake "speaks against" a royal edict, the edict waits. Mwenekazi has spent years cultivating the temple's support. The current High Priest owes his office to her and will give the reading she asks for, provided the signs allow it. She still has to handle him carefully.
 
 #### The fishing villages
 
@@ -55,7 +55,7 @@ Mwenekazi has won them over. She cut back the nobles' fishing monopolies, paid f
 
 Chilala conquered the highlands northeast of the lake two generations ago. The people there keep their own highland culture and follow the Ancestors' Way. They pay their taxes and obey the law, and they quietly resent being ruled from Gikoganze.
 
-Mwenekazi has tried to win them over with development projects and religious tolerance, with mixed results. The highlands are still the least stable part of the state, and they could revolt if Chilala faced a serious crisis elsewhere.
+Mwenekazi has tried to win them over with development projects and religious tolerance, with mixed results. The highlands are still the least stable part of the state, and they could revolt if Chilala faced a serious crisis.
 
 ### The campaign for Paramount
 
@@ -79,11 +79,11 @@ Shunde will never support her. Its general, Shundari, sees her as a threat and h
 
 Mpaso holds an Elector's vote, and its king, Rukandiro, will not say how he means to cast it. Mwenekazi wants to force his hand by having the priests announce the lake's blessing on her at the temple in his own capital.
 
-Kafula is the vote she has the best chance of gaining. It has held genealogical grudges against her bloodline for centuries, and she is betting that it can be persuaded to set them aside.
+Of the votes she still needs, Mwenekazi has the best chance of winning Kafula's. Kafula has held grudges against her family for centuries. She is betting she can persuade the state to set them aside.
 
 ### Military
 
-Chilala can field more soldiers than any other member state, though they are less professional than Shunde's. The core of the army is 8,000 professional soldiers, well equipped, adequately trained, and loyal to the Regent-Queen. Beyond them, Chilala can call up more than 20,000 militia from the fishing villages and farms, who are enthusiastic but poorly trained.
+Chilala can field more soldiers than any other member state, though they are less professional than Shunde's. The core of the army is 8,000 professional soldiers, well equipped, adequately trained, and loyal to the Regent-Queen. Chilala can also call up at least 20,000 militia from the fishing villages and farms. These recruits are enthusiastic but poorly trained.
 
 The state also keeps the only fleet in the Confederation. It is a small force of armed fishing boats, good enough to patrol the lake and keep pirates down. By treaty the boats shelter in Mpaso's harbor at Kisro, and they depend on Mpaso's lighthouses to get in after dark.
 
@@ -131,3 +131,4 @@ An Ancestors' Way temple in the highlands has discovered something that could em
 
 <!-- author-notes -->
 Kafula: earlier text listed Kafula both as an obstacle (centuries-old genealogical grudges) and as Mwenekazi's one probable vote. The page now says she counts the vote as probable because she expects to talk Kafula out of the grudges.
+The Temple of Waters stands in Mpaso, but Chilala remains the spiritual center of the faith. kisro.md puts most of the faithful in Chilala and explains how far the High Priest will go to give the reading Mwenekazi wants.

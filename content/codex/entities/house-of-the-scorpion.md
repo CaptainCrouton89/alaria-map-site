@@ -17,7 +17,7 @@ review:
 ---
 The House of the Scorpion is a palace of black chitin and sun-bleached stone, half-buried in the sand of northern Husakas. The dunes pile higher here than anywhere else in the region, as if held back by an invisible barrier. From a distance the palace looks like the shell of an enormous scorpion, with towers that curve like raised tails and gates shaped like open claws.
 
-The Prince of Scorpions lives here. He is half man and half scorpion, and he has kept the desert's scorpions alive since before human memory. The Husakas believe that every scorpion in the world first came from this place. Once every two hundred years their scorpion riders make a pilgrimage to the House and give the Prince their memories, and in return he keeps their bonded mounts alive.
+The Prince of Scorpions lives here. He is half man and half scorpion, and he has kept the desert's scorpions alive since before human memory. The Husakas believe that every scorpion in the world first came from this place. Once every two hundred years their scorpion riders make a pilgrimage to the House. Each pilgrim gives the Prince one memory. In return he keeps the riders' bonded mounts alive.
 
 The Prince means visitors no harm, but he can easily hurt one by mistake.
 
@@ -45,7 +45,7 @@ This corridor is lined with thousands of mounted scorpion shells, collected over
 
 #### The Memory Pool
 
-The circular chamber at the center of the House holds a shallow pool that glows faintly amber. Pilgrims drink from it after they have told the Prince a memory, and the water takes that memory from them. It comes from the same source as the cursed streams of Husakas and has the same effect. The Prince created the curse and the gift together, long ago.
+The circular chamber at the center of the House holds a shallow pool that glows faintly amber. The pool and the cursed streams of Husakas draw on the same source. A drink from a stream erases a person's entire past. When a pilgrim drinks here after telling the Prince a memory, the water takes just that memory. The Prince chose the gift and the punishment at the same time, long ago.
 
 #### The Throne Chamber
 
@@ -89,7 +89,7 @@ Outsiders who hear about the House sometimes decide to kill the Prince and free 
 
 The Husakas cannot survive the desert without their giant mounts. Those who did not die would have to abandon their homeland, and their culture, which is built on the scorpion bond, would end.
 
-The scorpion riders know this. They do not worship the Prince, but they guard the House because their lives depend on it, and they treat a threat to him as an attack on their whole people.
+The scorpion riders guard the House because their lives depend on it. They treat a threat to the Prince as an attack on their whole people, even though they do not worship him.
 
 ### Visiting the House
 
@@ -99,17 +99,17 @@ A party needs exceptional desert survival skills or a Husakas guide, who will be
 
 The guardian scorpion judges everyone who comes to the gate, and it seems to sense intent. It turns away people who mean to harm the Prince. It may admit people who come for other reasons, but it sometimes refuses them too, and no one fully understands why.
 
-Guests are not prisoners, but they are strongly encouraged not to wander. The deeper chambers are dangerous, and the Prince dislikes uninvited exploration, so the safest course is to stay in the Receiving Hall until summoned. He can provide shelter, food and safe water brought from outside Husakas. Guests should not drink from any pool or fountain until someone has confirmed that it is safe.
+Guests should wait in the Receiving Hall until summoned. The deeper chambers are dangerous, and the Prince dislikes uninvited exploration. Visitors should accept his hospitality if he offers it. He can provide food and shelter, and he has safe water brought from outside Husakas. Guests should not drink from any pool or fountain until someone has confirmed that it is safe.
 
 Talking with the Prince takes patience. It helps to ask clarifying questions, and to assume that a remark that sounds like a threat was probably meant as something else. He has been alone a very long time and wants company more than anything else.
 
-Anyone may leave at any time. Some people who have been inside find that the desert seems different afterward, or that they do, and the Prince may go on paying attention to them after they are gone.
+Anyone may leave at any time. The Prince may still be paying attention to visitors long after they leave. To some, the desert seems different afterward. Others feel they themselves have changed.
 
 ### Adventure hooks
 
 #### The early pilgrimage
 
-The scorpions are sickening and dying, and the healthy ones refuse to bond. The clans need the Prince's help immediately, but the next pilgrimage is decades away. They must decide whether to approach him early, without knowing what he will demand for renewing the pact ahead of time.
+Some scorpions are falling ill and dying. Others refuse to bond. The clans need the Prince's help immediately, but the next pilgrimage is decades away. They must decide whether to approach him early, without knowing what he will demand for renewing the pact ahead of time.
 
 #### The translation
 
@@ -126,3 +126,4 @@ A dying woman begs the party to kill the Prince out of mercy. She is one of the 
 <!-- author-notes -->
 - The pilgrimage happens every two hundred years. An earlier version of this page also said "twice a century" in one place; that was an error, corrected to match the rest of the page, `husakas.md` and `westrim.md`.
 - The Gathering Stones named here are the circle in central Husakas described in `husakas.md`. They are not the entity "The Gathering Stones" (`282`), which is in Phriorys on Ve, so the name is deliberately left unlinked.
+- The Memory Pool and the streams share a source. The pilgrimage here and in `husakas.md` specifies that pilgrims lose the memory they just offered, while the streams erase a whole personal history. The old phrase "same effect" obscured that difference. The Prince chose the gift and punishment; the riders attribute the curse to him, but his role in creating it is uncertain.

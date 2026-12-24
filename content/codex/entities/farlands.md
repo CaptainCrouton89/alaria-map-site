@@ -30,15 +30,15 @@ The Ocean of Elorinia lies to the west. In the north, the Troikan Strait separat
 
 The Sunset Mountains run down the western coast of the northern Farlands. They are a young range, with sharp peaks and unstable volcanic slopes. Nobody farms there, ships find no harbor along the shore, and no pass is good enough to be worth holding. To the east, the Butterfly Forest covers the lowlands, and nobody lives there permanently either.
 
-Older people did build in these mountains. The interior holds ruins from before the elves, including square foundations, carved channels, and a roofless complex. No expedition that set out to explore the complex has come back.
+The people who lived in these mountains before the elves left square foundations, carved channels, and a roofless complex in the interior. No expedition that set out to explore the complex has come back.
 
-The one city in the north is Jeh Bli, a city-state of Xi'ivrach orcs on the shore of Lake Kro Nymos, hundreds of miles from its nearest neighbors. The orcs fish the lake and make offerings to it. They hunt in the foothills of the Sunset Mountains but avoid the high peaks, which they call *keth-vorai*, "stone that remembers." The elves to the south do not know why the orcs settled so far from anyone else or how they feed themselves, and have never tried to find out.
+The one city in the north is Jeh Bli, a city-state of Xi'ivrach orcs on the shore of Lake Kro Nymos, hundreds of miles from the elven kingdoms to the south. The orcs fish the lake and make offerings to it. They hunt in the foothills of the Sunset Mountains but avoid the high peaks, which they call *keth-vorai*, "stone that remembers." The elves have never bothered to find out what brought the orcs here or how they feed themselves. Jeh Bli is too far away to concern the confederation.
 
 The Troikan Strait carries almost no trade. The island of Ios is on the far side, with the other Seacleft states beyond it, but the strait is not on the way to anywhere merchants want to go.
 
 ### The three elven kingdoms
 
-The settled country begins south of the Vokas Pendi mountains. Lenora, Illron, and Deo Esari share it, and they have been bound together by the Three Kingdoms Treaty since they signed it at Laeroth Esori about 4,000 years ago.
+The settled elven kingdoms begin south of the Vokas Pendi mountains. Lenora, Illron, and Deo Esari share it, and they have been bound together by the Three Kingdoms Treaty since they signed it at Laeroth Esori about 4,000 years ago.
 
 #### Lenora
 
@@ -46,7 +46,7 @@ Lenora occupies the fertile lowlands and coastal forests, and its farms feed the
 
 Three rivers water it. The Kilgre Kevi, in the north, rises in the Vokas Pendi and runs to the coast through Elorshianod, a coastal forest with river towns and a working timber trade. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital, Jien Asari. The Kilgre Thovrys, in the south, runs to the port of Imyena Edhil.
 
-Imyena Edhil is called the City of the Grieving. Elves who let a true name be forgotten are exiled there, and the city is walled to keep them from leaving. No road reaches it, so visitors come by river or by sea.
+Elves who let a dead person's true name be forgotten are exiled to Imyena Edhil, the City of the Grieving, in southern Lenora. Its walls keep them in. Visitors arrive by river or sea, since no road reaches the city.
 
 #### Illron
 
@@ -66,7 +66,7 @@ Deo Esari abandoned its southern harvesting grounds 200 years ago, when contamin
 
 The three kingdoms govern themselves and meet at Laeroth Esori to settle matters that affect them all. Each sends four representatives, two men and two women, and each kingdom has one voice regardless of its size. The rule favors Illron, which has the fewest people, and frustrates Lenora, which has the most. Deo Esari usually sides with Illron on matters of tradition.
 
-Lenora's patience is running out. The Landsmeet wants to renegotiate the grain, timber, and labor it owes the confederation, which have not changed since the treaty was signed. The head of its largest landholding house, Myrelin Aelvanor, has privately drafted a plan for Lenora to leave.
+The Landsmeet wants to renegotiate how much grain, timber, and labor Lenora owes the confederation. The terms have been the same since the treaty was signed. Myrelin Aelvanor, head of Lenora's largest landholding house, has privately drafted a plan for Lenora to leave.
 
 ### Amholia Greras
 
@@ -80,15 +80,15 @@ Rakite is the plains country northwest of the Kelder Mountains. The Rakiten who 
 
 #### The rivers
 
-Three rivers cross the plains from the western mountains, the Vokas Enrisikna, toward the Bejeweled Sea in the east. They are the closest thing Rakite has to roads. By Rakiten custom anyone may drink from a river or cross it, but fouling one is the gravest crime a Rakiten can commit. Colonists from Roule, who have built villages in the east, break that law every day with their dams and the runoff from their farms.
+The Ver Kanis flows east from the Vokas Enrisikna mountains to the Bejeweled Sea. Farther south, the Ver Pes rises where the Vokas Enrisikna meet the Vokas Pendi and feeds Kro Shiik. The Ver Neles drains the lake toward the eastern coast. These rivers are the closest thing Rakite has to roads. By Rakiten custom anyone may drink from a river or cross it, but fouling one is the gravest crime a Rakiten can commit. Colonists from Roule, who have built villages in the east, break that law every day with their dams and the runoff from their farms.
 
 #### Kro Shiik
 
-Kro Shiik is a long, shallow lake in the center of Rakite. Its name means "gathering water" in Rakiten. The Ver Pes river feeds it, and it drains toward the eastern coast. Every Rakiten tribe meets here once a year, at the autumn equinox, for a five-day convocation where they arrange marriages, negotiate, and settle disputes by consensus.
+Kro Shiik is a long, shallow lake in the center of Rakite. Its name means "gathering water" in Rakiten. Every Rakiten tribe meets here once a year, at the autumn equinox, for a five-day convocation where they arrange marriages, negotiate, and settle disputes by consensus.
 
 The marshy southeastern bank is called the Bone Shore. Buffalo have died there in winter crossings for generations, and the Rakiten hold the place sacred because they believe the animals' spirits stay.
 
-At each convocation the tribes can see smoke from the Roule villages on the eastern horizon, and they argue about what to do. Some want to move away from the colonists and some want to fight them. They have not reached a decision.
+At each convocation the tribes can see smoke from the Roule villages on the eastern horizon, and they argue about what to do. The tribes have yet to agree on a response. They have debated explaining the river law to the colonists. Some want to move the herds farther away, and others want to ride east and fight. The largest group wants to put off the decision for another year.
 
 <!-- author-notes -->
 Changes made in the prose pass:
@@ -101,3 +101,4 @@ Changes made in the prose pass:
 - The Drakwald is in the southwestern corner of Rakite, per drakwald-forest.md and rakite.md. The page had said "western."
 - Lenora's demand to renegotiate and the secession draft are summarized from lenora.md.
 - The makers of the Sunset Mountains ruins are identified in the author notes of drakwald-forest.md and jeh-bli.md.
+- Jeh Bli is hundreds of miles from the elven kingdoms, not from all its neighbors: map dist from 3547 to 3596 and 4442 gives 88.9 and 138.2 miles. The river courses follow ver-kanis.md, ver-pes.md and ver-neles.md; the Ver Neles begins at the lake. The largest group at the convocation follows faction-kro-shiik-convocation.md.

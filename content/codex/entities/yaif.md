@@ -51,7 +51,7 @@ The current High Priest is Ashvareth, an ancient Neferati who claims that he per
 
 Queen Seraphel has ruled Yaif for sixty-three years, longer than any other Neferati monarch now on a throne. She is nearly eighty, which is old for a Neferati. Her red skin has faded to a deep rust and her horns have grown long and curved. She is withered but dignified, and she moves slowly and deliberately. Her mind is still sharp, and she is famous for her patience.
 
-In her reign she has watched kings come and go in Tarkhetan and empires rise and fall overseas, while the Kingdoms of Fire argued about their future. She believes the Neferati founded Tarkhon and will rule it again, and that they can get there without a war or an ultimatum. Humans die young, so she means to wait them out.
+In her reign she has watched kings come and go in Tarkhetan and empires rise and fall overseas, while the Kingdoms of Fire argued about their future. The Neferati founded Tarkhon, and Seraphel believes they will rule it again without a war or an ultimatum. Humans die young, she argues, and the Kingdoms of Fire can afford to wait out the human dynasty.
 
 On the Council of Four Flames she argues for caution. When Queen Khalira of Wadiyah demands action, Seraphel answers that acting too soon is worse than not acting at all. When King Rashaan of Kabir recommends accommodating the empire, she warns him that accommodation taken too far becomes surrender.
 
@@ -59,7 +59,7 @@ On the Council of Four Flames she argues for caution. When Queen Khalira of Wadi
 
 The Evertorch in Tarkhetan was lit from the Flame of First Fire six centuries ago. Neferati priests who visit the city can see that the two fires burn with the same light. Yaif feels the loss of the Evertorch more than any other kingdom does, and the Neferati claim to Tarkhon itself rests on where that fire came from.
 
-Yaif's priests say the fire was lent, and they have the record to prove it. The Neferati call the loan the Carried Fire. Its terms are kept in the Archive of Ashes: who carried the flame north, who heard the founders swear for it, and what the new city bound itself to pay. Tarkhon has not honored those terms since the Severance, three centuries ago, when the throne passed to human rulers who had sworn nothing. They turned the priests of Origins out of the cathedral where the Evertorch burns.
+Yaif's priests say the fire was lent, and they have the record to prove it. The Neferati call the loan the Carried Fire. Its terms are kept in the Archive of Ashes: who carried the flame north, who witnessed the founders' oath, and what the founders promised the city would pay for the loan. Tarkhon has not honored those terms since the Severance, three centuries ago, when the throne passed to human rulers who had sworn nothing. They turned the priests of Origins out of the cathedral where the Evertorch burns.
 
 Queen Seraphel has never publicly demanded the Evertorch's return. Yaif still intends to collect on the loan someday.
 

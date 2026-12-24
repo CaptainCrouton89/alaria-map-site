@@ -15,13 +15,15 @@ review:
   aiWritten: false
   action: keep
 ---
-A Fordreeve is the warden of a river crossing in Malstaris, formed out of the names of everyone who has ever crossed there. The Malstaric Rivers run gray through the shadow-realm, and they can take a shade off its feet and sweep it out into the deep current, where it disperses and is gone for good. The dead therefore cross only at the fords, shallow places where a toll is taken and a passage is granted. Every shade that pays leaves its name on the water. When enough names have collected at one ford over a long enough time, the ledger they make up begins to think, and it starts collecting the tolls itself.
+A Fordreeve is the warden of a river crossing in Malstaris, formed out of the names of everyone who has ever crossed there. A shade is the shadow a dead person leaves behind. The ford records a name that identifies the shade. The person's true name belongs to the spirit in Celestia.
+
+The Malstaric Rivers run gray through the shadow-realm, and they can take a shade off its feet and sweep it out into the deep current, where it disperses and is gone for good. The dead therefore cross only at the fords, shallow places where a toll is taken and a passage is granted. Every shade that pays leaves its name on the water. When enough names have collected at one ford over a long enough time, the ledger they make up begins to think, and it starts collecting the tolls itself.
 
 ### The toll
 
 A shade that can pay crosses without trouble. The Fordreeve logs its name and grows a fraction heavier, as it has with every passage it ever granted. A shade that cannot pay is held at the bank with its name entered as in arrears. It waits there until someone settles for it, or until the warden tires of holding it and lets the river have it. The Fordreeve feels no cruelty in this. All it wants is to be paid, and it works through a queue of ten thousand shades with the same patience it gives to one.
 
-The living are harder for it to handle. A living person who climbs down into Malstaris, or falls through a Shadowrift onto the wrong bank, casts a shadow, which nothing dead does, and shadows are what the river takes. The Fordreeve treats such a trespasser as someone who owes a toll and has never paid one. It sweeps the shadow off the body and into the current, holds it downstream, and names a price for its return.
+The living cast shadows, which the dead do not. A traveler can climb down into Malstaris or fall onto the wrong bank during a Shadowrift, when the barrier between Malstaris and the living world thins. The Fordreeve treats such a trespasser as someone who owes a toll and has never paid one. It sweeps the shadow off the body and into the current, holds it downstream, and names a price for its return.
 
 A person whose shadow has been swept does not die. They are stranded in Malstaris, unable to leave, while their shadow turns in the deep channel and drifts a little farther downstream every hour.
 
@@ -29,7 +31,7 @@ A person whose shadow has been swept does not die. They are stranded in Malstari
 
 A Fordreeve cannot leave its ford, so travelers always know where to find it and can never lure it away. Near the crossing, every shadow leans downstream toward the deep channel, whatever direction the light comes from. A careful traveler learns to watch for that lean and stops well short of the water.
 
-Anyone who wades in unpaid has to deal with the river as well as the warden. The Fordreeve can thicken the fog until the far bank seems to recede, and it can raise the water against a wader's legs. Then a voice made of all the logged names calls the wader by name from somewhere down the current, and the wader's own feet begin to carry them toward the place where the water runs fastest.
+Anyone who wades in unpaid has to deal with the river as well as the warden. The Fordreeve can thicken the fog until the far bank recedes out of reach, and it can raise the water against a wader's legs. Then a voice made of all the logged names calls the wader by name from somewhere down the current, and the wader's own feet begin to carry them toward the place where the water runs fastest.
 
 ### Settling the account
 
@@ -37,19 +39,21 @@ Paying the ransom is the usual way to get a swept shadow back. If the price is m
 
 Killing the Fordreeve does not end it. Its ledger is written on the water, and as long as any name there is unsettled, a destroyed Fordreeve re-forms over the crossing inside a day. There are two ways to be rid of one permanently.
 
-The first is to settle every name it holds in arrears while it logs no new ones. Someone has to find out what each held shade's passage was worth and pay it. That can take years, and the Parliament of Shadows has no reason to fund it.
+The first is to pay every outstanding toll without letting any new debts go on the ledger. Someone has to find out what each held shade's passage was worth and pay it. That can take years, and the Parliament of Shadows has no reason to fund it.
 
 The second is to destroy the ford by diverting the river, damming the channel or collapsing the banks. The powers of Malstaris rely on the crossings to move the dead, and they retaliate against anyone who wrecks one.
 
 ### Hooks
 
-*The ransomed shadow.* A living expedition has come up out of Malstaris into a Shadowrift town, one member short. The woman they left behind is alive. A Fordreeve swept her shadow, and she is stranded on its bank, unable to sleep or get warm, while it waits to be paid. It has named its price in the only coin a crossing accepts: the name of someone who has not yet crossed, logged in advance, so that the passage is sold before it is needed. Whoever pays is promising the river a shadow that is not yet theirs to give.
+*The ransomed shadow.* A living expedition has come up out of Malstaris into a town affected by a Shadowrift, one member short. The woman they left behind is alive. A Fordreeve swept her shadow, and she is stranded on its bank, unable to sleep or get warm, while it waits to be paid. The ford accepts only one ransom for a living shadow. Someone must give it the name of a person who has not yet crossed, so the warden can record the passage in advance. Whoever pays is promising the river a shadow that is not yet theirs to give.
 
-*The dammed ford.* A Shadow Lord wants a particular Fordreeve gone. Its crossing is the only quiet way to move shades into his rival's region, and he is tired of paying the toll. He will outfit a party to collapse the banks. He will not mention that the warden is holding a few hundred shades in arrears, all of which disperse the instant the ford does, or that some of them belong to families among the Children of Anubis who have been saving to settle their tolls.
+*The dammed ford.* A Shadow Lord wants a particular Fordreeve gone. Its crossing is the only quiet way to move shades into his rival's region, and he is tired of paying the toll. He will outfit a party to collapse the banks. He will not mention that the warden is holding a few hundred shades in arrears, all of which disperse the instant the ford is destroyed. Some are owed to families among the Children of Anubis who have been saving to settle their tolls.
 
 *The name sold twice.* A broker on the living side has sold the same future passage to two different buyers. The same name was promised to one Fordreeve and then to another a river over, and both wardens have entered it as paid in advance and expect the shade when it comes. The person whose name it is has just begun to feel the pull of both crossings. Their shadow leans in ways they cannot account for, every river they pass seems to want them to wade in, and they will pay anything to learn why.
 
 <!-- author-notes -->
+A shade has a name of record, distinct from the spirit’s true name (Toll-Ledger; creature-the-attainder). Nydus’s descent thins the boundary during a Shadowrift (event-shadowrift; creature-hollower); the crossing need not be a permanent opening. The far bank is out of reach when the warden closes the crossing (The Crossing Closes). A future name is the ransom for a living shadow, as the first hook and LORE-COMPLICATION specify.
+
 GM answers (mysteries-must-have-answers):
 
 WHAT IT IS / SEED. The CR16 malstaris keystone, true-name-spirit, leader (batch-W3-4 slot 1, concept spark #1). An OFFICE rather than a being — the toll-warden / ferry-warden of a Malstaric River crossing, accreted from every name ever logged at that ford; it sweeps a living intruder's shadow downstream and holds it for ransom. Built exactly to the spark.

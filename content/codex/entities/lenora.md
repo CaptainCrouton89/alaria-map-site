@@ -43,11 +43,11 @@ Imyena Edhil, the City of the Grieving, is an isolated port that can be reached 
 
 ### The grievance
 
-Lenora owes the confederation a contribution of grain, timber, and labor. The amount was fixed when the Three Kingdoms Treaty was signed at Laeroth Esori four thousand years ago, and it has never been renegotiated. The Landsmeet considers it badly unfair. Illron receives Lenoran grain and produces almost nothing material in return. Deo Esari controls nearly all of the world's titan bone, eats food grown on Lenoran farms, and sends the confederation less labor than Lenora does.
+Lenora owes the confederation a contribution of grain, timber, and labor. The amount was fixed when the Three Kingdoms Treaty was signed at Laeroth Esori four thousand years ago, and it has never been renegotiated. The Landsmeet argues that Lenora pays far more than its share. Illron receives Lenoran grain and produces almost nothing material in return. Deo Esari controls nearly all of the world's titan bone, eats food grown on Lenoran farms, and sends the confederation less labor than Lenora does.
 
-Lenora cannot win a vote on the matter. Each kingdom has one voice regardless of its size, so when Illron and Deo Esari agree on a question of tradition, Lenora loses two to one. They agree most of the time.
+Each kingdom has one voice regardless of its size, so when Illron and Deo Esari agree on a question of tradition, Lenora loses two to one. They agree most of the time.
 
-Lenorans have resented this for a long time, and they used to keep it to themselves. Now the Landsmeet is demanding that the contribution be reopened at Laeroth Esori. The memory stones there preserve every word spoken, so nobody could later misstate the new terms.
+Lenorans have resented this for a long time, and they used to keep it to themselves. Now the Landsmeet is demanding that the three kingdoms renegotiate the contribution at Laeroth Esori. The memory stones there preserve every word spoken, so nobody could later misstate the new terms.
 
 ### The secession draft
 
@@ -57,13 +57,13 @@ Illron and Deo Esari are frightened of the plan because it would work. Lenora is
 
 ### The challenge to the exile law
 
-Some young Lenorans have visited Imyena Edhil and met the Grieving. Elven doctrine says that forgetting a name contaminates a person and that the contamination can spread to others. The visitors came home unconvinced, and they have begun organizing a formal challenge to the exile law on the ground that the doctrine is a myth.
+Some young Lenorans have visited Imyena Edhil and met the Grieving. Elven doctrine holds that whoever lets a dead person's true name be lost may cause others to forget names too, if they spend long enough together. The visitors came home unconvinced, and they have begun organizing a formal challenge to the exile law on the ground that the doctrine is a myth.
 
 In Lenora this is an argument about justice. Illron sees a threat to its survival. The Illronese can live beside Iyaklomori Grera only because of their treaty with the fae, and that treaty holds only as long as elves honor ancient agreements. If Lenora can throw out a four-thousand-year-old law because people have stopped believing in it, Illron fears that elves may one day treat the fae treaty the same way.
 
 ### The next session at Laeroth Esori
 
-All three matters will come up when the confederation next meets at Laeroth Esori. Lying is physically uncomfortable there, and the stones will hold each kingdom to whatever it promises. They cannot restore anyone's belief in the exile doctrine or the old treaty. Illron and Deo Esari need Lenora to keep that belief, and some younger Lenorans have already lost it.
+The Landsmeet delegation will raise all three matters when the confederation next meets at Laeroth Esori. Deliberate lies cause physical discomfort there, and the stones record every promise. Illron and Deo Esari need Lenora to believe that the old agreements still bind all three kingdoms. Some younger Lenorans have already lost that belief.
 
 <!-- author-notes -->
 Changes made in the prose pass:
@@ -73,3 +73,4 @@ Changes made in the prose pass:
 - The page called the coming meeting a "Landsmeet session at Laeroth Esori." The Landsmeet is Lenora's own council. The meeting is a confederation session that a Landsmeet delegation will attend, per laeroth-esori.md.
 - The page said the other kingdoms have only trails. It now says "mostly," because farlands.md gives Illron a coastal road.
 - The coastal forest is "Elorshianod" here, in farlands.md, and in iyaklomori-grera.md, but "Elorshin Grera" on the map and in elorshin-grera.md. Not settled.
+- Per laeroth-esori.md, the stones preserve a record of promises. The enchantment does not enforce compliance. The usual split on tradition does not settle the outcome of the next session.

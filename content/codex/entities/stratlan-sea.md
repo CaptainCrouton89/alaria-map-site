@@ -32,7 +32,7 @@ That leaves dead reckoning, which means estimating position from speed, heading,
 
 ### The Last Light
 
-The sailors who have gone furthest and returned describe a point they call the Last Light. A lookout there who turns to look back sees the sun seem to dim. Ahead, the sky is dark even at midday. Nobody who has sailed on into that darkness has returned.
+The sailors who have gone furthest and returned describe a point they call the Last Light. When they look back from there, the sun seems to dim. Ahead, the sky is dark even at midday. They can't tell whether the dimming is a trick of the light, a magical effect or a sign that they're near the edge of the world. Nobody who has sailed on into that darkness has returned.
 
 ### What sailors think is out there
 
@@ -48,7 +48,7 @@ In the Loop, the sea wraps around the world. A ship that sails far enough west e
 
 Most sailors avoid the Stratlan entirely. Fishing boats work its eastern edge, where they catch species that don't live in the Shattered Sea, and they don't go deep.
 
-Some ships arrive by accident. The twilight islands of the Xicrein elves extend toward the Stratlan, and a crew fleeing the Bynü sometimes ends up in its waters. Others come on purpose because they are being chased and have run out of better choices. Their pursuers don't follow them in.
+Some ships arrive by accident. The twilight islands of the Xicrein elves extend toward the Stratlan, and a crew fleeing the Bynü Islands sometimes ends up in its waters. Others come on purpose because they are being chased and have run out of better choices. Their pursuers don't follow them in.
 
 Every so often, someone funds an expedition to find out what lies beyond. None that pushed past the known distance has returned.
 

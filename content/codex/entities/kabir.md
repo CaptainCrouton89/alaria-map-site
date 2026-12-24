@@ -46,7 +46,7 @@ On the Council of Four Flames, where the four Neferati monarchs settle common po
 
 ### Culture
 
-Kabiri inventiveness goes into commerce. Its people devise new financial instruments, open new trade routes, and find new ways to move goods and money. Neferati are a passionate people, and in Kabir the passion goes into deal-making: closing a great trade is a transcendent experience. Fire ceremonies are shorter than in the other kingdoms because everyone has business to get back to.
+Kabiri merchants devise new financial instruments and find new ways to move money. They also open trade routes for their goods. Neferati are a passionate people, and in Kabir the passion goes into deal-making: closing a great trade is a transcendent experience. Fire ceremonies are shorter than in the other kingdoms because everyone has business to get back to.
 
 ### Military
 
@@ -60,7 +60,7 @@ The four kingdoms act together as a political bloc, and Kabir contributes the mo
 
 Kabir is closer to Tarkhon than any other Kingdom of Fire. It trades through ports that Tarkhon controls, its merchants do business in the imperial capital of Tarkhetan, and its ships pay Tarkhon's tariffs. A conflict would devastate that trade, so Rashaan is reluctant to antagonize the empire.
 
-He shares the Neferati grievance all the same. Neferati founded Tarkhon and lit the Evertorch, the sacred fire in Tarkhetan, and they lost the throne to a human line at the Severance three centuries ago. Rashaan remembers the Severance and believes the Evertorch belongs to the Kingdoms of Fire. He will not wreck his kingdom's economy to prove it.
+He shares the Neferati grievance all the same. Neferati founded Tarkhon and lit the Evertorch, the sacred fire in Tarkhetan, and they lost the throne to a human line at the Severance three centuries ago. Rashaan still resents the loss of the throne and believes the Evertorch belongs to the Kingdoms of Fire. He will not wreck his kingdom's economy to prove it.
 
 ### Relationship with other kingdoms
 
@@ -72,3 +72,4 @@ Relations with Wadiyah are tense. Queen Khalira calls Rashaan a traitor to Nefer
 
 <!-- author-notes -->
 - Directions corrected against the map: Kabir is the northwestern corner of the peninsula, with Yaif to the east (as in this page's `borders` edges and in yaif.md) and the Sea of Merchants to the north and west. The page previously called Kabir northeastern, with Yaif to the west and the sea to the north and east.
+- Rashaan is fifty-two and the Severance was three centuries ago. His opposition to it is a political conviction, as in person-rashaan.md, not a personal memory.

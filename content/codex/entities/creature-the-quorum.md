@@ -18,13 +18,13 @@ review:
 ---
 The Quorum preys on people in Zylogmus who have escaped the census. It makes them feel safe and counted again, and they walk back to the braziers on their own.
 
-Once a month, one person in each square of the labyrinth's grid dies in their sleep, unless someone has been burned alive in a brazier to spare the square. The governments of the grid keep rolls of who lives in each square and draw their sacrifices from pools of registered people. Anyone who flees a pool, or was never registered, or runs from the square that had them on its rolls, is called uncounted. The uncounted cannot be drafted to a brazier. In exchange they live in the margins of the maze without friends or protection, and no one will burn a stranger to spare them from the monthly death.
+Once a month, one person chosen at random in each square of the labyrinth's grid dies in their sleep, unless someone has been burned alive in a brazier to spare the square. The governments of the grid keep rolls of who lives in each square and draw their sacrifices from pools of registered people. Anyone who flees a pool, or was never registered, or runs from the square that had them on its rolls, is called uncounted. The uncounted cannot be drafted to a brazier. They live in the margins of the maze without friends or protection. The grid can still choose them, and no one will burn anyone in their place.
 
-A Quorum never has to chase these people. When one comes within its range, a warm feeling rises in them that they were never really uncounted. They belong somewhere, they are safe, and the easy thing to do is go back to where the registered people gather. So they go.
+A Quorum never has to chase these people. When one comes within its range, a warm feeling rises in them that they were never really uncounted. They feel safe, sure that they belong somewhere, and head back to where the registered people gather.
 
 ### The false count
 
-Every creature has a sense of whether it is in its right place, and the Quorum forges that sense. A world in balance gives off a harmony, called Faesong, that a few creatures can feel as rightness. The Quorum has learned to make a false fragment of it, much as a bard can reproduce a strain of a song he did not write. The false harmony works on feeling, below the level of language, and the Quorum does not need to know its victim's true name.
+A few creatures can hear Faesong, the music of Melera. When the world is in balance, they feel it as a sense that everything is in its right place. The Quorum can imitate a fragment of that harmony much as a bard can reproduce a strain of a song he did not write. It makes its victims feel they belong without using words or reading their true names.
 
 What the victim feels is relief, like a hunted person who has finally come home. They do not notice that it came from outside them. They will defend the feeling and make up reasons for it, and they walk toward the braziers and the registered squares believing every step is their own idea.
 
@@ -46,15 +46,15 @@ A Quorum can be killed like any other living thing. When it dies, everyone it ha
 
 Either way, the rescuers are racing the flock. The bound keep walking toward a brazier, or toward a registered square and its next monthly cull, and killing the Quorum does nothing for anyone who has already burned.
 
-The danger is easy to miss. One Quorum worked a sector for a whole season because nobody could see why the margins kept emptying back into the pools.
+For a whole season a Quorum preyed on one sector before anyone understood why the runaways kept coming back to the sacrifice pools.
 
 ### Hooks
 
 *The pilgrimage of the unrolled.* A grid-government notices its sacrifice pools filling with people who were never on its rolls. Outcasts and runaways are drifting in from the margins, calm and glad, asking to be numbered, and none of them can say why. The priests are happy to burn them until someone asks where a season's worth of volunteers came from. A Quorum holds a stretch of corridor between the margins and the pools. The party has a week at most to reach the people still walking before they are registered and burned.
 
-*The one who went back.* A delver hires the party to recover a sibling who slipped the census years ago and lived safely hidden in the deep margins. This season the sibling walked back toward the registered squares and has not been seen since. They are alive and bound in a Quorum's flock, and they can be freed. But nothing true has ever made them feel they belonged as the flock does, and they may not stay freed. The party has to decide what to do with someone who would rather be lied to than be no one.
+*The one who went back.* A delver hires the party to recover a sibling who slipped the census years ago and lived safely hidden in the deep margins. This season the sibling walked back toward the registered squares and has not been seen since. They are alive and bound in a Quorum's flock, and they can be freed. The sibling has never felt so welcome anywhere else. Even knowing the flock is a lie, they may choose to go back. The party has to decide what to do if the sibling refuses to leave.
 
-*The proof that breaks it.* A scholar of the margins has worked out that the Quorum's hold is a feeling and that proof of being uncounted will break it. The scholar has built a device to deliver that proof to a whole flock at once: a true reckoning, read aloud, that shows each bound person their own absence from every roll. It has never been tested, and it has to be read within the Quorum's range to reach the flock. The scholar also cannot say what it will do to people to learn, all at once, that no roll ever held them. It may free them, or it may leave them hollowed.
+*The proof that breaks it.* A scholar of the margins has worked out that the Quorum's hold is a feeling and that proof of being uncounted will break it. The scholar has built a device to deliver that proof to a whole flock at once: a true reckoning, read aloud, that shows each bound person their own absence from every roll. It has never been tested, and it has to be read within the Quorum's range to reach the flock. The scholar cannot say how the people in the flock will take the news that nobody counts them. The truth may set them free, or they may find it unbearable.
 
 <!-- author-notes -->
 WHAT IT IS / ROLE. Batch-2 #5, the census-binder (CR 11, role controller, niche mind-psychic). A controller that binds the UNCOUNTED — those who slipped the census — into a shared false belief that they are still numbered/safe, herding them back toward the braziers. Major weight, multi-section (definitional opener → mechanism → lore-complication → dedup → rescue-clock → hooks). It works on BELIEF/PERCEPTION (feeling), explicitly NOT true names.
@@ -78,3 +78,5 @@ NAME. "The Quorum" — a definite-article folk name (per brief: #5 takes "The X"
 STATLINT (by hand) — CR 11, PB +4. cha 20 (+5), wis 18 (+4), con 18 (+4). All save-DCs = 17 = 8 + PB4 + CHA5 (cha-keyed; False Quorum, Numbering Word, Recount). Reaching Tally melee +6 = dex2 + PB4. saves int +7 (3+4) / wis +8 (4+4) / cha +9 (5+4). skills deception/persuasion +9 (cha5+4), insight/perception +8 (wis4+4) → passivePerception 18 = 10 + 8. HP 17d10+68 = 161.5 → 161 (flat 68 = conMod 4 · 17 ✓). conditionImmunities charmed/frightened (a mind that forges feeling is immune to forged feeling). NO legendary (a non-legendary CR 11 controller, like the corpus's mid-tier leaders) → no legendaryCount needed. VOICE: definitional opener, no boldface, straight quotes, no rule-of-three, hard burstiness, hook quest-givers unnamed.
 
 PROSE PASS. The page used to call being uncounted freedom from "the cull". region-zylogmus-eternus says the monthly death takes a random person from within the square, with no mention of the rolls, so the page now says the uncounted escape the sacrifice pools and are still exposed to the monthly death. The summary of the monthly death and the braziers in the opening comes from that region page.
+
+PROSE PASS. Faesong comes from Melera; a creature feels it as rightness when the world is in balance (magic-faesong, Nature). The proof in the last hook concerns the current rolls, since some of the uncounted fled squares that once listed them.

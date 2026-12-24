@@ -2,7 +2,7 @@
 id: "3250"
 name: "Lethos"
 entityType: region
-blurb: "A small state on a flooded jungle peninsula in the Sea of Sighs, where druids bound the souls of three thousand Gorathi occupiers into the land."
+blurb: "On this flooded jungle peninsula in the Sea of Sighs, druids bound the souls of three thousand Gorathi occupiers to the land."
 coordinates: [308, 349]
 zoomLevel: 3
 tags: ["state", "nation", "jungle", "shacklands"]
@@ -29,7 +29,7 @@ Gorath's Fourth Legion crossed the border in the dry season of 412 PR and met li
 
 The occupation lasted forty years. Reports to Azantir, the imperial capital, described the province as stable and mentioned only minor incidents. Soldiers wandered off patrol and were not found. There were strange sounds at night, and the men felt they were being watched.
 
-The Faeja and Darklings were too few, too scattered, and too poorly armed to win a war. The druids who lived among them proposed a ritual instead. It would bind the soul of every Gorathi who died in Lethos to the land, so that the dead became part of the jungle along with their hatred and fear. The Faeja elders agreed, and the Darklings supplied the darkness the ritual needed. This was the Binding. It took forty years to complete because it needed a great many dead soldiers, and they died slowly.
+The Faeja and Darklings were too few, too scattered, and too poorly armed to win a war. The druids who lived among them proposed a ritual instead. It would bind the soul of every Gorathi who died in Lethos to the land, so that the dead became part of the jungle along with their hatred and fear. The Faeja elders agreed, and the Darklings supplied the darkness the ritual needed. This was the Binding. Forty years passed before enough Gorathi soldiers had died for the ritual to work.
 
 The jungle changed as the dead accumulated. Patrols found trees in different positions than the day before, and familiar paths led to places they did not know. Soldiers woke screaming from dreams of drowning, of being pulled into the earth, or of faces they recognized pressed against the inside of tree bark. The Darklings' darkness grew deeper, and things that were not Darklings began to move in it.
 
@@ -37,7 +37,7 @@ The provincial records end on the 15th of Third Quarter, 452 PR. That night is n
 
 A few hundred people survived. They came out of the swamps days later, no longer fully human, because the jungle had changed them and accepted them as its own. They became the Rootborn, and their descendants still live in the ruins.
 
-Gorath sealed the provincial records, then lost them, and finally destroyed on purpose whatever was left. One standing order survives in the military archives at Azantir: "Lethos is forbidden."
+Gorath sealed the provincial records. Some were lost, and the empire deliberately destroyed the rest. One standing order survives in the military archives at Azantir: "Lethos is forbidden."
 
 ### The Vigil
 
@@ -65,7 +65,7 @@ Mangaone is a Faeja village deep in the flooded interior, and the only way in is
 
 #### Erua
 
-Erua stands on one of the few patches of solid high ground in eastern Lethos. It is the druids' village, and its people include the druids who performed the Binding three centuries ago. The ritual needs living people to anchor it, so those druids have been dying ever since and cannot finish dying. Much of the village is given over to nursing them, and the rest is a shrine. The other villages bring them food and comfort, and the druids maintain the deepest layer of the Binding's magic.
+Erua stands on one of the few patches of solid high ground in northern Lethos, northwest of Xyrionn. It is the druids' village. The druids who performed the Binding three centuries ago are still dying. The ritual needs them alive to anchor it and will not let them die. Part of Erua serves as a hospice for them, and part is a shrine. The other villages bring them food and comfort, and the druids maintain the deepest layer of the Binding's magic.
 
 #### Ohoka
 
@@ -105,7 +105,7 @@ The druids of Erua report that the Binding has been weakening for decades. The r
 
 #### Rootborn secrets
 
-A Rootborn has contacted outsiders for the first time in living memory. They claim to know about something buried beneath Qlyp Augo, which the Gorathi found during the occupation. It may be the reason the druids chose that place for the Binding.
+For the first time in living memory, a Rootborn has sought out people from beyond Lethos. They claim to know about something buried beneath Qlyp Augo, which the Gorathi found during the occupation. It may be the reason the druids chose that place for the Binding.
 
 #### Veleth's heir
 
@@ -124,3 +124,5 @@ Facts changed in the prose pass, to agree with the map:
 
 - The village was spelled "Tanekala". The map label and the pin (tanekaha.md) both read Tanekaha.
 - Tanekaha was called the southernmost village. On the map Mangaone lies well south of it. The page now says only that Tanekaha is near the Sea of Sighs.
+- Erua was placed in the east. The map shows it in the north, northwest of Xyrionn in the central hills.
+- In “Rootborn secrets” the Rootborn initiates contact beyond Lethos. The Rootborn already receive visitors to the ruins, trade with Eptos and vote at Xyrionn (creature-gillykin and qlyp-augo).

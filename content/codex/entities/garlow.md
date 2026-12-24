@@ -37,7 +37,7 @@ The deadliest of the Twin Cities' traps are designed and assembled here. The gui
 
 #### The Aether Refineries
 
-Garlow operates the refineries jointly with Yuki's aether-tappers, the goblins who produce raw Aether. The refineries process it into usable forms, including lamp fuel and enchantment catalysts.
+Garlow operates the refineries jointly with Yuki's aether-tappers. These goblins draw raw Aether from the air and bind it with water. The refineries process Aether into several forms, including lamp fuel and enchantment catalysts.
 
 ### Other goods
 
@@ -59,6 +59,9 @@ These tensions never go beyond grumbling, because both cities know what a split 
 
 ### The Refugee Quarter
 
-Garlow takes in most of the Twin Cities' human refugees. They are farmers and villagers from the Krell frontier, where settlements have been overrun or abandoned as the Krell made the borderlands uninhabitable, and they have trickled in over many years. Most settle in the Refugee Quarter, a crowded district on the city's southern edge, where newcomers learn trades and find work in the workshops.
+Garlow takes in most of the Twin Cities' refugees. Human farmers and villagers have been trickling in for years from the Krell frontier. As the insects made the borderlands uninhabitable, some settlements fell to them and others were abandoned. Most settle in the Refugee Quarter, a crowded district on the city's southern edge, where newcomers learn trades and find work in the workshops.
 
 Many families in the Quarter descend from people who fled the kingdoms the Krell destroyed, among them Theoron, Valifax, and the Jaipon Confederacy. They still cook the food of those kingdoms, and at home some speak languages that haven't been heard outside these streets for a century. Over the generations their customs have mixed, and the Quarter now has a culture of its own.
+
+<!-- author-notes -->
+- The Aether and Aether-tapper pages say that the goblins draw raw Aether from the air and fix it with water. The refineries still operate jointly with the tappers and make the same products.

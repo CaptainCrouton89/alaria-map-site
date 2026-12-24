@@ -14,11 +14,11 @@ review:
   action: keep
   notes: "Southern wall of Dalizi Highlands; [375,507] S matches map."
 ---
-The Troyan Mountains are the southern wall of the Dalizi Highlands, a range of broken peaks and deep valleys between the highland interior and the lowlands of the Dalizi Confederation. They are named for Troyan, an ancient Dalizi hero who is said in legend to have died fighting giants here. Lowlanders today know the range mostly for the ogre clans of the Ogre Hills, at its eastern end.
+The Troyan Mountains are the southern wall of the Dalizi Highlands, a range of broken peaks and deep valleys between the highland interior and the lowlands of the Dalizi Confederation. The range is named for the ancient hero Troyan, who died fighting giants here according to Dalizi legend. Lowlanders today know it mostly for the ogre clans of the Ogre Hills, on its southwestern slopes.
 
 ### Geography
 
-The range runs roughly sixty miles, from the Chalaari River in the west to the approaches to the ancient Elder Mountains in the east, and is twenty to thirty miles wide. Most of its peaks stand between 8,000 and 10,000 feet, lower than those of the Jackal Mountains to the north, which form the central spine of the highlands. The Cerulean Crests are visible to the southwest from the western peaks.
+The range runs roughly sixty miles, from the Chalaari River in the west to the approaches to the ancient Elder Mountains in the east, and is twenty to thirty miles wide. Most of its peaks stand between 8,000 and 10,000 feet, lower than those of the Jackal Mountains to the north, which form the central spine of the highlands. From the western peaks, travelers can see the Cerulean Crests farther west.
 
 Several parallel ridges run through the Troyans, with deep valleys between them and side canyons that often end in a wall of rock. It is easy to get lost. Travelers who enter without a guide rarely come out by the route they planned.
 
@@ -36,7 +36,7 @@ In Dalizi legend, Troyan was a warrior-chief in the early days of the Confederat
 
 The campaign lasted three years and cost thousands of lives. By the end the giants' strongholds were destroyed, and the few survivors had been driven out of the southern ranges and scattered. Troyan died in the final battle, fighting a giant chieftain on a peak that still has no name. His body was never recovered. The Dalizi named the whole range after him, and have since lost track of which mountain he died on.
 
-Giants did live here, and their bones still surface in the mountains from time to time. Nothing found so far shows that they were organized enough to raid the lowlands, or that a single campaign defeated them.
+Giants did live here, and their bones still surface in the mountains from time to time. It is less certain whether they were organized enough to raid the lowlands or whether a single campaign broke their power.
 
 #### Giant's Fall
 
@@ -44,7 +44,7 @@ Giant's Fall is a cliff in the central Troyans that drops nearly a thousand feet
 
 ### The Ogre Hills
 
-The eastern Troyans drop into a separate stretch of lower, broken hills, home to perhaps a thousand ogres in several competing clans. These ogres are smaller and weaker than the giants of the legend, and much less organized. They raid the lowlands occasionally, when they see an easy chance. The Dalizi live with the threat by fortifying their villages, sending out armed patrols, and now and then marching into the hills to punish the clans.
+The southwestern slopes of the Troyans drop into a separate stretch of lower, broken hills, home to perhaps a thousand ogres in several competing clans. These ogres are smaller and weaker than the giants of the legend, and much less organized. They raid the lowlands occasionally, when they see an easy chance. The Dalizi live with the threat by fortifying their villages, sending out armed patrols, and now and then marching into the hills to punish the clans.
 
 The ogres prefer the hills because they know the ground and can use their strength there. They stay out of the higher Troyans, possibly because something else already claims those peaks.
 
@@ -56,10 +56,11 @@ Several stone buildings stand in the high Troyans, with pillared entrances and i
 
 The temples are dream-shrines built by the Vetharak civilization, the pre-human people who also left the other ruins in the Dalizi Highlands. A titan sleeps beneath the Thundering Mountains, and Vetharak priests came to these shrines to enter its dreams and try to guide its sleeping thoughts. Each shrine sits above a node in the leyline network that carries the titan's dream-energy, and its inner chambers were designed to put people into a trance.
 
-There are two possible reasons the shrines are empty, and a GM can choose between them. The Vetharak may have stripped them before fleeing the highlands. Or the Vetharak never fled, and the connection to the dream kept the buildings standing while everything else they left there decayed.
+The GM can choose why the shrines are empty. The Vetharak may have stripped them before fleeing the highlands. Another possibility is that the connection to the dream preserved the buildings while everything inside them decayed.
 
-The chambers still work. Anyone who sleeps in one may dream the titan's dreams and see fragments of the memory of a mind older than humanity. The dreams can overwhelm a sleeper, drive them mad, or leave them craving another night in the chamber. Some dreamers never wake up.
+The chambers still work. Anyone who sleeps in one may share the dreams of the titan, a being older than humanity, and glimpse fragments of its memories. The dreams can overwhelm a sleeper, drive them mad, or leave them craving another night in the chamber. Some dreamers never wake up.
 
 <!-- author-notes -->
-- Cut the claim that this range "covers more area" than the Jackal Mountains. The figures on the two pages contradict it: about 60 by 20-30 miles here, about 100 by 30 miles on `jackal-mountains`, which also calls the Jackals the largest single range in the highlands.
+- Cut the claim that this range "covers more area" than the Jackal Mountains. The figures on the two pages contradict it: about 60 by 20-30 miles here, about 100 by 30 miles on `jackal-mountains`.
+- The painted map puts the Cerulean Crests west of the Troyans and the Ogre Hills on their southwestern slopes. The description of the hills as eastern in ogre-hills.md conflicts with the map. The ogres live there year-round, so the seasonal limit on settlement applies to the Dalizi.
 - Still open: what keeps the ogres out of the higher Troyans. No page names it.

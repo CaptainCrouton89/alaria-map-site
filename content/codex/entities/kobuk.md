@@ -25,11 +25,11 @@ The mountains are steep, easy to defend, and full of natural caves and old minin
 
 ### The Cogheads
 
-The Cogheads were once partners of the Echi, the gnomes of Echea. For generations the two peoples worked the Iri Mountains together. The gnomes supplied elemental magic and the goblins supplied their grafting craft, and together they made things that neither people can make alone.
+The Cogheads were once partners of the Echi, the gnomes of Echea. For generations the two peoples worked the Iri Mountains together. The gnomes supplied elemental magic and the goblins supplied their grafting craft, and together they made things that neither group can make again.
 
 The partnership ended two centuries ago, when the Echi massacred the Cogheads and drove the survivors out of Echea. They scattered across the continent, and some found refuge in Kobuk.
 
-Fifty years ago Echea set out to finish the job, and its people hunted down and killed every Coghead within reach. The Echi don't talk about it. Sealed chambers and abandoned Coghead workshops can still be found in the Iri Mountains.
+Fifty years ago the Echi tried to wipe out the survivors. They hunted down and killed every Coghead within reach. The Echi don't talk about it. Sealed chambers and abandoned Coghead workshops can still be found in the Iri Mountains.
 
 The Cogheads in Kobuk are the ones who are left. There are perhaps three thousand of them, maybe fewer, and they don't share the figure with outsiders. They have spent the fifty years since digging in and preparing for Echea to try again.
 

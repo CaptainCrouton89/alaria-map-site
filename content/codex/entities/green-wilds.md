@@ -14,19 +14,19 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-elnir" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-caerene" }
 ---
-The Green Wilds begin where the Ishnit Jungles thin enough to walk through. They are still dangerous, but a careful party can cross ground here that would be impassable in the deep jungle. The Dwelyn of Enapay claim the whole territory. In practice they control only the Ishtar River corridor, where their capital, Lise, sits, and nobody holds the rest.
+The Green Wilds begin where the Ishnit Jungles thin enough to walk through. They are still dangerous, but a careful party can cross ground here that would be impassable in the deep jungle. The Dwelyn of Enapay claim the whole territory. Their capital, Lise, stands on the Ishtar River. Their control extends only as far as their settlements and patrol routes.
 
 ### Character
 
 The trees tower two hundred feet, as they do in the Ishnit, but they stand far enough apart for a person to pass between them. The undergrowth is thick and tangled and can be cut with effort. Rivers run clearer than in the Ishnit, and some game trails stay open long enough to follow.
 
-Away from the Ishtar there are no villages and no roads. The only patrols are occasional Dwelyn hunting parties, and some of those do not come back. The region is a buffer between Enapay's heartland and the Naruaghin territories to the east, and neither side truly holds it.
+In the deep forest there are no permanent villages. The Caerene camp high in the canopy, where even Dwelyn hunters can pass beneath them without seeing a hammock. Nobody builds roads here. The Dwelyn follow game trails that boughgrazers keep open as they feed. The only patrols this far in are occasional Dwelyn hunting parties, and some of them never return.
 
-To the north the forest thins into scrubland called the Royon, where the jungle gives way to the Dunes of Kunagi. To the south the canopy thickens until it becomes true Ishnit. Naruaghin territory lies east. A traveler who keeps going west eventually reaches the Ishtar and the Dwelyn settlements.
+To the north the forest thins into scrubland called the Royon, where the jungle gives way to the Dunes of Kunagi. To the east it reaches the sea. To the west are the Dwelyn settlements along the Ishtar. Farther west and to the southwest, the canopy thickens into the Ishnit Jungles. The forest between the settlements and the East Naruaghin hunting grounds serves as a buffer that neither side controls.
 
 ### The rivers
 
-Three rivers drain the Green Wilds into the Gulf of Norag, and none of them are safe. The Byzkus runs through the center, the Pino through the southwest, and the Morsuye marks the southern edge. What little trade Enapay sees travels on the Ishtar, past Lise. The other three run through country that no one has mapped and few have survived.
+Three rivers drain the Green Wilds into the Sea of Selagos, and none of them are safe. The Byzkus runs through the center, the Pino through the southwest, and the Morsuye marks the southern edge. What little trade Enapay sees travels on the Ishtar, past Lise. The other three run through country that no one has mapped and few have survived.
 
 ### Dangers
 
@@ -38,7 +38,7 @@ Blood Monkeys drop from the canopy onto exposed necks. Monkin set traps along th
 
 #### Flora
 
-Singing Trees lure victims to sleep and implant their seeds in them. Certain vines strangle anything that brushes against them. Some flowers poison by scent alone, and they kill before the victim realizes the air was dangerous. The Dwelyn know which plants to avoid. Outsiders learn by getting hurt, and some die first.
+Singing Trees lure victims to sleep and implant their seeds in them. Certain vines strangle anything that brushes against them. Some flowers poison by scent alone, and they kill before the victim realizes the air was dangerous. The Dwelyn know which plants to avoid. Outsiders usually learn which plants are dangerous by getting hurt. A first encounter can be fatal.
 
 #### The sickness
 
@@ -48,12 +48,17 @@ Faesong, the music of Melera that runs through the region, has been poisoned, an
 
 #### The corrupted ruins
 
-Whatever poisoned Melera Skeyad, a ruined city on the Byzkus, is also killing Surrey Mahaila, the emerald dragon bonded to Enapay's queens. All of Enapay is threatened with her. Queen Teyara would give almost anything for answers, and she has the authority to grant land, titles, and dragon-favors to whoever brings them.
+The poisoned Faesong is killing Surrey Mahaila, the emerald dragon bonded to Enapay's queens. The sickness has spread to Melera Skeyad, a ruined city on the Byzkus, and threatens all of Enapay. Nobody knows what poisoned the song. Queen Teyara would give almost anything for answers, and she has the authority to grant land, titles, and dragon-favors to whoever brings them.
 
 #### River mysteries
 
-The Byzkus shows signs of corruption. Its waters glow, game moves the wrong way in the current, and something watches from beneath the surface. Following the river to its source might reveal what is happening to the Faesong. It might also lead the party to something that doesn't want to be found.
+The Byzkus shows signs of corruption. Hunters report that its waters glow strange colors at night and game moves against the current. They feel as if something is watching them from just beneath the surface. Following the river to its source might reveal what is happening to the Faesong. It might also lead the party to something that doesn't want to be found.
 
 #### The old ruins
 
 The Royon is scattered with stone foundations older than the Dwelyn, and they occasionally yield artifacts. Most are worthless and some are dangerous. A few might be valuable enough to retire on, if the finder survives getting them out.
+
+<!-- author-notes -->
+- The painted map places the East Naruaghin on the Ishnit fringe west of Lise and the sea east of the Wilds. The Byzkus, Pino and Morsuye empty into the Sea of Selagos. The Ishtar, on the other side of the peninsula, reaches the Gulf of Norag.
+- Control follows the settlements and patrol routes in enapay.md and westrim.md. The deep forest has temporary camps (race-elf-caerene.md) and game trails used as roads (creature-boughgrazer.md).
+- The sickness reached Melera Skeyad after it afflicted Surrey Mahaila (artifact-the-cage.md, magic-faesong.md). Its first cause is unknown (creature-surrey-mahaila.md). The watcher is a sensation reported by hunters (byzkus-river.md).

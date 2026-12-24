@@ -24,7 +24,7 @@ Wildlife is abundant but difficult to track. Animals appear and vanish suddenly,
 
 ### How it misleads travelers
 
-Nothing in the Guiles looks wrong. Each tree, stream, and clearing is real, but it is not where it appears to be.
+Every tree, stream, and clearing looks perfectly ordinary. There is no obvious illusion to warn travelers that a landmark may be far from where it appears to be.
 
 #### Distance and direction
 
@@ -46,9 +46,9 @@ Physical marks on trees stay reliable. A party that blazes a trail can follow it
 
 Groups sometimes rope themselves together. A companion you can touch is where you think they are, whatever your eyes and ears tell you.
 
-Some travelers cross at night and report that the distortion weakens after dark. Darkness may leave less for the eye to be misled by, or the cause itself may be less active then. The drawback is having to find a way through dense forest without light.
+Some travelers cross at night and report that the distortion weakens after dark. Travelers may make fewer mistakes because they see less, or whatever causes the distortion may be less active at night. The drawback is having to find a way through dense forest without light.
 
-The most reliable option is a local guide. Both the Cogheads and the Twaan know paths through the Guiles that stay relatively stable. Neither people enjoys spending time in the forest, so their guides are reluctant and expensive.
+The most reliable option is a local guide. Both the Cogheads and the Twaan know paths through the Guiles that stay relatively stable. Neither group enjoys spending time in the forest, so their guides are reluctant and expensive.
 
 ### Inhabitants
 
@@ -70,9 +70,9 @@ To the north, the trees thin out before the southern reaches of the Twaan Forest
 
 To the west, the distortion ends abruptly at the treeline, where the hot, sulfurous volcanic ground of the Hellion Hills begins.
 
-To the southwest is Kobuk. The Cogheads have lost too many people to the forest to trust it, so they have cleared the trees along their border and keep watch-posts there.
+To the southwest is Kobuk. The Cogheads have lost too many people to the forest to trust it, so they have fortified their border by clearing trees and maintaining watch-posts.
 
-To the east, the forest opens onto the plains that run toward the Desert of One Million Shards. The distortion is deepest along this edge, and travelers heading this way take the longest to get out.
+To the east, the forest opens onto the plains that run toward the Desert of One Million Shards. The distortion is strongest along this edge.
 
 <!-- author-notes -->
 - Borders corrected against the painted map in the prose pass. Kobuk was "South/Southeast"; the map and the `borders` note on `kobuk` (1066) put it southwest. The east side was "the broader Wurmspine foothills"; the map shows open plains and then the Desert of One Million Shards (486). The north side "gradually merge[d]" with the Twaan Forests; the map shows open country between them, and `wilderness-twaan-forests` has scrubland on its southern edge.

@@ -2,7 +2,7 @@
 id: "creature-fellsludge"
 name: "Fellsludge"
 entityType: creature
-blurb: "A huge, many-limbed aberration that lies in the healing channels of Plenjorn, drowns whatever comes within reach, and cannot die until it is dragged onto dry land."
+blurb: "This many-limbed aberration has grown for centuries in Plenjorn's healing water. Hunters must haul it onto dry land to kill it."
 tags: ["creature", "aberration", "swamp", "brute", "apex"]
 weight: major
 atmosphere: cursed
@@ -17,7 +17,7 @@ review:
 ---
 A fellsludge is a low, wallowing mass the size of a fen-island, with far too many limbs growing out of it in no sensible order. It lies in the slow channels of Plenjorn, hauls itself along by those limbs when it moves at all, and takes whatever crosses its water.
 
-It began as an ordinary animal that was mortally hurt in one of the swamp's deep dead-end channels and sank. The water there comes from the Grand Tolkarsus, which heals wounds, and it healed this one. The animal stayed in the water and kept being hurt, and each time the water grew new flesh over the injury. After centuries of this it is still alive and still growing.
+The likeliest explanation is that an ordinary animal suffered a mortal wound in one of the swamp's deep dead-end channels and sank. The water there comes from the Grand Tolkarsus, which heals wounds, and it healed this one. The animal stayed in the water and kept being hurt, and each time the water grew new flesh over the injury. After centuries of this it is still alive and still growing.
 
 ### Why nothing kills it in the water
 
@@ -27,11 +27,11 @@ It has to be dragged out onto dry land. Once the whole body is clear of the wate
 
 ### How it hunts
 
-A fellsludge carries no poison and spreads no disease. It is dangerous because it is huge and has a long reach. It is too slow to chase anything, so it picks a deep, slow channel, usually at a crossing or a confluence, and lies there under the surface. A limb can seize a traveler from twenty feet away across water that looked empty.
+A fellsludge kills by sheer size and reach. It uses no poison and spreads no disease. It is too slow to chase anything, so it picks a deep, slow channel, usually at a crossing or a confluence, and lies there under the surface. A limb can seize a traveler from twenty feet away across water that looked empty.
 
 It then holds its catch under until it drowns. The healing water is no help to the victim, because it mends torn flesh and does nothing for lungs full of swamp. Anything that stays out of reach, the fellsludge ignores.
 
-It shares the swamp with another giant, the greywither, but the two keep to different water. The greywither wades the still backwaters where the river's healing is weakest, and its sickness fouls them. The fellsludge needs the channels where the healing water pools deepest and never drains.
+It shares the swamp with another giant, the greywither, but the two keep to different water. The greywither wades the still backwaters where the river's healing is weakest. It spreads the grey wilt into the water, killing animals that drink there. The fellsludge needs the channels where the healing water pools deepest and never drains.
 
 ### The crossing it closes
 
@@ -41,7 +41,7 @@ The detour still costs them every season. Sooner or later a flood takes the long
 
 ### Hooks
 
-*The long way is flooded.* For two generations the Glivornaxi have used a detour to get around a settled fellsludge. A season of high water has put that road under, and the only passable route now runs straight through the confluence the creature holds. The orcs need the crossing open before the flood-season trade rots on the docks. That means hauling a fellsludge onto dry land with chains and oxen before the goods spoil.
+*The long way is flooded.* For two generations the Glivornaxi have used a detour to get around a settled fellsludge. A season of high water has put that road under, and the only passable route now runs straight through the confluence the creature holds. To save the goods rotting on the docks, the orcs need to reopen the crossing. They have to haul a fellsludge onto dry land with chains and oxen while the water is high.
 
 *Healed past sense.* A Tarni healer has bathed too long and too often in the deep healing channels. The healer no longer scars or tires, and lately hardly sleeps. The elders know what those channels did to the fellsludge, and they are afraid the same thing is happening to a person. They want to know whether it can, and whether there is still time to stop it.
 
@@ -70,3 +70,5 @@ EDGE: culture/originatedIn → 993 (Plenjorn Swamp; verified id plenjorn-swamp.m
 ROLE/STAT: brute (Str 22, reach 20 grappler, Drowned Mending regeneration-in-water, Immutable Bulk). Statblock creature-fellsludge-dnd5e, CR 8, PB +3. Grapple escape DC 17 = 8 + PB(3) + Str(6); Crush save DC 17 = 8 + PB(3) + Str(6), matching the stat file exactly (earlier draft note's DC 16 was wrong — corrected per review). HP 136 = 13d12+52 (flat 52 = ConMod 4 × 13). Drowned Mending is the §9-compliant resolution lever, surfaced in body + here.
 
 NAME: "Fellsludge" — fell (deadly, fearsome) + sludge. Head -sludge, palette E, 0-count, grep-clean (creature-fellsludge free). Locked in the ledger.
+
+Prose pass: the first injury is again presented as a reconstruction, as in the original. The danger to animals drinking water fouled by the grey wilt follows `creature-greywither.md`.

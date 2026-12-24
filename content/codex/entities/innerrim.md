@@ -28,19 +28,19 @@ The Innerrim is the jungle basin that fills the interior of Rimihuica. It is a l
 
 #### Boundaries and position
 
-To the north the Innerrim meets the Middle Sea region and Ofrenia, with the saltwater swamp and bayou of Swampdeep to the northeast. On the east, the Green Mountains, the Seawatch Mountains, and the Tambrielle Mountains separate it from the Emerald Coast.
+The Innerrim reaches the Middle Sea in the north. Swampdeep, a saltwater swamp and bayou northwest of the Godahi basin, separates the mainland from Ofrenia. The Green Mountains run along the north of the basin. To the east, the Seawatch Mountains and the Tambrielle Mountains separate the jungle from the Emerald Coast.
 
-The Cloud Mountains close off the south. They run from southeast to northwest and divide the basin from the Shacklands, Gorath in particular. To the west the Innerrim gives way to Westrim, with the Ishnit Jungles on the western edge and the Thunder Plains on the southwestern one.
+The Cloud Mountains close off the south. They run from southeast to northwest and divide the basin from the Shacklands, Gorath in particular. The Thunder Plains lie on the southwestern edge of the Innerrim. Farther west, in Westrim, are the Ishnit Jungles.
 
 #### The Thunder Plains
 
-The Thunder Plains are the open gap between the Ishnit Jungles to the west and the main mass of the Innerrim jungle. South of them is the Sea of Selegos, which separates mainland Rimihuica from the island of Pesalolo. Tamadrez is the northern half of that island.
+The Thunder Plains are open country between the Ishnit Jungles to the west and the main forest of the Godahi basin to the east. To the south, Raric Bay opens onto the Sea of Selagos, which separates mainland Rimihuica from the island of Pesalolo. Tamadrez is the northern half of that island.
 
 #### States of the Innerrim
 
-Qet Yemani holds the west of the basin. It is home to the Ulvsjael, a wolf-people who have adapted to life deep in the jungle. Da Trang, in the north, is the territory of the Ix'Tyrann, lizard-people known as ferocious and deadly killers.
+Qet Yemani holds the west of the basin. It is home to the Ulvsjael, a wolf-people who have adapted to life deep in the jungle. Da Trang, in the north, is the territory of the Ix'Tyrann, lizard-people known as ferocious killers.
 
-New Chimea, in the east, is a colonial state of the old empire of Chimea. Its territory crosses the eastern mountains, so it holds land both in the Innerrim jungle and on the Emerald Coast. Vystrilik, in the southeast, also has land on both sides of the mountains. Eoga is the southernmost of the five and borders the Cloud Mountains.
+New Chimea, in the northeast, is a colony of the empire of Chimea. It holds land on both sides of the Seawatch Mountains, in the jungle and on the Emerald Coast. Vystrilik lies south of New Chimea on the eastern side of the basin and extends across the Tambrielle Mountains to the coast. Eoga is the southernmost of the five and borders the Cloud Mountains.
 
 ### Koilos Mountains and Mighty Mountains
 
@@ -54,13 +54,13 @@ Old Tolaria was one of the most magically advanced civilizations in Alaria. It f
 
 The mage-kings pursued magical knowledge without restraint. They believed that magic was too entangled, because elemental, arcane, divine, and fae energies all bled into each other and none could be isolated or perfected. In their capital, Elderran, they built a machine called the Apparatus of Severance to separate these traditions into pure forms they could control.
 
-Switching it on ended Old Tolaria as a nation. The backlash grew the Faewoods in minutes and tore holes in reality across the region. It also broke the flow of time in Elderran, where the disaster is still going on today. The population fled or died, and within a generation nothing was left of Old Tolaria except memories and ruins.
+When the mage-kings switched on the Apparatus, the backlash tore holes in reality across the region and disrupted the flow of time in Elderran. Many people died or fled, and within a generation the empire lay in ruins. Some of the people caught in the disaster are still dying. Others survived so changed that they are barely recognizable.
 
-Many of the mage-kings were caught at the center of the city, where time runs slowest. They may still be alive there, frozen at the moment of their greatest triumph and their worst failure. At least one got out. Vesimar the Unsevered had helped design the Apparatus, and he fled before it could catch him. He is still at large, long after the rest of his line went silent.
+Many of the mage-kings were caught at the center of the city, where time runs slowest. Those caught at the controls of the Apparatus are still conscious, frozen in the act of trying to stop the disaster. Vesimar the Unsevered helped design the machine but fled before the others switched it on. He is still at large, long after the rest of his line went silent.
 
 #### Elderran
 
-Elderran is the ruined former capital. The Apparatus shattered time there, and inside the distorted zone the city's destruction has never finished happening. A young dragon named Velorax hangs frozen above the central spire, caught as the machine began to pull her apart. The Apparatus is still running, and it is slowly completing the work the mage-kings began.
+Parts of Elderran are still collapsing centuries after the disaster began. The Apparatus keeps running, slowly completing the work the mage-kings began. A young dragon named Velorax hangs frozen above the central spire, caught as the machine began to pull her apart.
 
 See: Elderran
 
@@ -82,7 +82,7 @@ These orchards once supplied fruit to the Tolarian elite, and the trees still fl
 
 #### Faewoods
 
-The Faewoods are the most dramatic result of the disaster. The mage-kings used the Apparatus to try to cage the Faesong, the music that fae are made from. It exploded outward and condensed into a forest within minutes. The forest is beautiful, deadly, and wholly unnatural. The song is still so thick here that new fae keep forming out of it on this ground.
+The mage-kings tried to cage the Faesong, the music that fae are made from. The song burst out of the Apparatus and condensed into a forest within minutes. The forest is beautiful, deadly, and wholly unnatural. The song is still so thick here that new fae keep forming out of it on this ground.
 
 See: Faewoods
 
@@ -105,3 +105,6 @@ Ekadriel is a fortified monastery built into a cliff on the eastern slope of Mou
 - The page used to equate Pesalolo with Tamadrez. Tamadrez (3337) is only the northern half of the island.
 - Vesimar's escape is stated as fact to match person-vesimar.
 - The Faewoods grew in minutes, to match 2890. The page used to say both "in an instant" and "in minutes".
+- The map puts Swampdeep northwest of the Godahi basin. The Green Mountains run along its north, not east (green-mountains-3038, da-trang). The Ishnit lies farther west in Westrim. South of the Thunder Plains, Raric Bay opens onto the Sea of Selagos, formerly spelled Selegos here.
+- The map and jungles-of-godahi put New Chimea in the northeast and Vystrilik to its south on the east side of the basin. Chimea still holds the colony (chimea and rimihuica).
+- Not everyone died or fled. Some are still dying or were remade (elderran and old-tolaria), and the operators caught at the controls remain conscious (artifact-apparatus-of-severance).

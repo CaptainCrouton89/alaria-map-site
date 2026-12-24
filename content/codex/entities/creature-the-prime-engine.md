@@ -10,7 +10,7 @@ relations:
   - { rel: cosmology, kind: inhabits, target: "plane-malstaris", note: "a Malstaris shadow-native; the Ederhi binding holds it on the Material plane, past its hour" }
   - { rel: cosmology, kind: attunedTo, target: "magic-demon-binding", note: "held by an Ederhi master-binding; the circle's two clauses are an instance of the art" }
 ---
-Under the dunes between Bhutag and the Towers of Ederhi, in a binding-house the Glassing sealed and a dig has lately reopened, a colossus of dark Ederhi glass kneels at the center of a ring of titan-bone. It was the prime mover of the lost empire. It hauled the stone that raised the towers, and it turned the great channel-screws that moved water across the coast when the coast was still green. There are no gears inside it. The colossus moves because the Ederhi called up a Malstaris demon and bound it into the glass to labor for them. One stroke of that binding has now been cut, and one more could let the demon walk free.
+Under the dunes between Bhutag and the Towers of Ederhi, in a binding-house the Glassing sealed and a dig has lately reopened, a colossus of dark Ederhi glass kneels at the center of a ring of titan-bone. The colossus was the Ederhi empire's prime mover. It hauled stone, raised the towers and turned the great channel-screws that moved water across the coast when it was still green. There are no gears inside it. The colossus moves because the Ederhi called up a Malstaris demon and bound it into the glass to labor for them. One stroke of that binding has now been cut, and one more could let the demon walk free.
 
 ### The shell
 
@@ -20,45 +20,43 @@ The Ederhi gave the demon a body of grown glass, the same dark, aetherial castin
 
 The demon is made of shadow and native to Malstaris, the bottom plane, where the shadows of the dead sink and stay. It is old, strong, and clever enough to read the flaws in its own binding and wait for someone to make them worse. A creature like this can be called across the boundary by hand and held. It can also be killed.
 
-The Unbinding, a cult among the dig's laborers, believes it is a chained god and that freeing it will bring back the green the desert lost. The cult is wrong on both counts. The gods of Alaria are the spirits of mortals who died carrying Ezz, and a demon of Malstaris has no such spirit, so no amount of worship can make it one. It was a slave that turned the screws, and it has no power to make the land green again. If the cult frees it, it will start killing people.
+The Unbinding, a cult among the dig's laborers, believes the demon is a chained god and that freeing it will make the desert fertile again. The cult is wrong on both counts. The gods of Alaria are the spirits of mortals who died carrying Ezz, and a demon of Malstaris has no such spirit, so no amount of worship can make it one. It was a slave that turned the screws, and it has no power to make the land green again. If the cult frees it, it will start killing people.
 
 ### The circle
 
 Around the kneeling shell the Ederhi laid a circle of titan-bone and wrote a statement into it in absolute Deoric, the titans' command-tongue and the language reality was built from. A creature can refuse a demand made in that tongue, but it cannot refuse a true account of its own nature, so the statement holds the demon where a wall or a fetter would fail. The craft is called demon-binding. The School of Summoning still teaches it over circles of titan-blood, though no living binder can match the scale or permanence of this one.
 
-The statement has two clauses. The first is the anchor, which names what the demon is: a shadow-native, held on the wrong side of the boundary past its hour. The anchor keeps a thing of Malstaris standing on Material ground at all. The second is the yoke, which names what the demon must do: haul the stone and turn the screws, for the Ederhi. What happens when someone alters the circle depends on which clause they touch.
+The statement has two clauses. The first clause, the anchor, describes the demon as a being of shadow native to Malstaris and held here past the time it should have returned. This clause keeps it in the living world. The second is the yoke, which names what the demon must do: haul the stone and turn the screws, for the Ederhi. What happens when someone alters the circle depends on which clause they touch.
 
-The Ederhi finished the circle before the Blight made casting lethal, and that is why it still works. Titan-bone holds a Deoric charge without decaying, and a binding completed in absolute Deoric before the Blight costs no one any life to maintain. The circle has held untended since the Glassing closed the hall, for as long as the desert has lain over it.
+The Ederhi finished the circle in absolute Deoric before the Blight made the first step of summoning lethal. That step, called communion, uses the Psywinds to reach the demon. The finished circle needs no further contact. Titan-bone holds a Deoric charge without decaying, so no one spends any more life to maintain the binding. The circle has held untended since the Glassing closed the hall, for as long as the desert has lain over it.
 
-The danger is damage to the inscription. An ordinary spell that fails does nothing, while a damaged statement stops being true and lets go of whatever it held. The cut stroke has left the account of the demon's nature incomplete. The remaining strokes are holding for now, and they will not hold much longer.
+An ordinary spell that fails does nothing. Damage to this inscription can release the demon from an order it has obeyed since the empire stood. The pick cut through one stroke of the yoke. The remaining strokes still hold, though the light beside the cut is fading. One more wrong cut will free the demon.
 
 ### The three cuts
 
-Anyone who reaches the circle can do one of three things to it.
-
 #### Free it by breaking the yoke
 
-Cutting the clause that says what the demon must do ends its labor. The anchor still holds, so the demon stays on Material ground, furious and loose in a body of glass. This is the easiest cut to make and has the worst result. The yoke is the clause nearest to a careless hand, so a panicked strike, a collapse, or a botched attempt at either of the other two cuts also frees the demon.
+A strike through the damaged yoke releases the demon from its work. The anchor still holds it here, furious and loose in its glass body. This is the easiest cut and the most dangerous. The yoke is the part of the inscription easiest to reach, so a panicked strike or a collapse breaks it first. A mistake in either of the other cuts also frees the demon.
 
 #### Re-key it by rewriting the yoke
 
-A binder can leave the anchor alone and replace the clause of service with one that names a new master. The work needs generative Deoric, titan-blood paste, and the original statement to copy from, and it is barely possible even for a binder who has all three. Done cleanly, it gives the named master a weapon greater than the king's ring. If the binder smudges a stroke, the yoke goes false and the demon is free.
+A binder can leave the anchor intact and rewrite the yoke to name a new master. This takes titan-blood paste, the original statement to copy from and a rare skill called generative Deoric, the ability to compose new commands in the titans' language. Even a binder with all three can barely manage it. A clean stroke gives the new master a weapon greater than the king's ring. A smudge frees the demon.
 
 #### Send it home by severing the anchor
 
-With the anchor unmade, nothing holds the demon on Material ground, and it sinks back to Malstaris. The yoke is still written in the circle, but it only ever compelled labor and cannot keep the demon here. This is the one cut that removes the demon from the living world, and it undoes the sacrilege the Ederhi committed by calling it up. It is also the hardest and most exact of the three. The anchor is harder to find than the yoke, and a mistake while cutting it is more likely to kill. Whoever makes the cut must either read Deoric or have been taught which strokes belong to which clause.
+Severing the anchor is the only cut that sends the demon back to Malstaris and undoes the sacrilege the Ederhi committed by calling it up. The yoke remains on the floor, but an order to work cannot hold the demon in the living world. This cut takes the most precision. The anchor is harder to find than the yoke, and mistaking one for the other can kill the cutter. It takes someone who can read Deoric or who has learned exactly which strokes belong to the anchor.
 
 ### If it gets loose
 
 Once freed, the demon keeps the glass shell it labored in and uses it to kill. It goes for any living person within reach, without pausing and without offering a bargain.
 
-The disaster would be regional. The Ederhi hauled this demon across the boundary by hand at ruinous cost, and it cannot easily cross back or call others after it. The Jahazai and the country around it would face one demon.
+The disaster would be regional. The Ederhi hauled this demon across the boundary by hand at ruinous cost, and it cannot easily cross back. It has no way to call other demons after it. The Jahazai and the country around it would face one demon.
 
 The kingdom's only standing answer is King Salomor's ring, which summons a lesser demon of its own. That demon is a separate shadow-native, which the Ederhi called up and bound by the same lost craft into a human-scaled shell of the same dark glass. It is much the smaller of the two.
 
 ### The king's ring
 
-Salomor's ring is a finger-sized fragment of the same Ederhi work as the circle, a key cut from this lock. It was also finished before the Blight, and its binding has lasted exactly as long as the one that holds the colossus. The throne of Kazül rests on that ring, and the dig has now uncovered the work it came from.
+Salomor's ring is a finger-sized key cut from the binding that holds the colossus. The two bindings are the same age. The Ederhi finished both before the Blight, and neither has failed. Salomor rules Kazül because the ring answers him alone. The dig has now uncovered the work the ring came from.
 
 ### The wounded stroke
 
@@ -89,4 +87,6 @@ EDGES:
 
 STAGING FENCES honored: no god or daemon appears; magic-the-school-of-summoning and event-the-glassing are cited, never staged; the Engine is never worshipped on the page; the king does not appear. Stat seam left EMPTY by design.
 
-RING DATING: this page used to say the ring "has answered the throne of Kazül for exactly as long as the circle has held the colossus." person-salomor.md says the ring was dug out of the Jahazai two generations before Salomor's birth and never answered his father, so the page now says only that the ring's BINDING is as old as the circle's.
+RING DATING: this page used to say the ring "has answered the throne of Kazül for exactly as long as the circle has held the colossus." person-salomor.md dates the find to two generations before Salomor's birth and calls the ring's failure to answer his father a court story, so the page now says only that the ring's BINDING is as old as the circle's. The ring answering Salomor alone is public on his page.
+
+The Engine in Chains, The Drowned Hall, places the scratched stroke in the yoke. The anchor still holds. The outcomes for leaving the circle untouched or burying it again let it hold until the next disturbance; the damage does not impose a separate deadline. The first lethal step of summoning in the Blight is communion through the Psywinds (magic-the-school-of-summoning.md, era-lost-ages.md), not Deoric itself.

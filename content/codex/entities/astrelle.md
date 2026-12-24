@@ -24,9 +24,9 @@ Astrelle is a vassal state of Nektuna on the southern shore of the Tarkhon Passa
 
 ### Position and borders
 
-Astrelle is a strip of land along the northern coast of the Rimihuica continent, and it matters to the empire because of what lies across from it. The Tarkhon Passage runs along its northern side, with Nektuna on the far shore. To the east the passage widens toward the Middle Sea. The foothills of the Eronia Range mark the southern edge, and the territories to the west lead toward the Kingdoms of Fire.
+Astrelle occupies a narrow strip of Rimihuica's northern coast. The Tarkhon Passage runs along its northern side, with Nektuna on the far shore. To the east the passage widens toward the Middle Sea. The foothills of the Eronia Range mark the southern edge, and the territories to the west lead toward the Kingdoms of Fire.
 
-The climate is the same warm Mediterranean one that Nektuna has. The coastline is rocky, and olive groves and vineyards cover the hillsides behind it. Toward the Eronia Range the land climbs, and the country gets rougher and emptier the higher it goes.
+Like Nektuna, Astrelle has mild winters and hot, dry summers. The coastline is rocky, and olive groves and vineyards cover the hillsides behind it. Toward the Eronia Range the land climbs, and the country gets rougher and emptier the higher it goes.
 
 ### Vassalage
 
@@ -38,7 +38,7 @@ Under those terms Astrelle governs its own internal affairs and follows Tarkheta
 
 Torsnerhun stands at the Needle, the narrowest point of the strait, facing Tarkhetan. Firemages on both shores can burn any ship that tries to run the passage without permission. Sharvatunis, on the eastern coast, watches for fleets coming from the Middle Sea.
 
-Tarkhon cannot keep control of the strait without Astrelle's cooperation, which gives the duchess something to bargain with. The price is that imperial troops are always in the country, and their officers report to Tarkhetan instead of to her. Astrelle's right to govern itself stops at the fortress gates. If the state ever made a serious attempt at independence, the garrisons would quickly be turned against it.
+Tarkhon cannot keep control of the strait without Astrelle's cooperation, which gives the duchess something to bargain with. The fortresses are effectively imperial territory. Tarkhon keeps troops there permanently, and their officers take orders directly from Tarkhetan. If the state ever made a serious attempt at independence, the garrisons would quickly be turned against it.
 
 ### Duchess Ysmera
 

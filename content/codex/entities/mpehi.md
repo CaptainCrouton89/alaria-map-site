@@ -28,7 +28,7 @@ Bathemiel sleeps in caverns that are older than any human settlement here. Peopl
 
 ### The Gattorini family
 
-The Gattorini are the oldest of the four ruling families of the Free Isles, and the strangest. They believe gold purifies and protects whatever it covers, and that it makes a thing holy. A newborn has gold leaf pressed to the forehead. At coming-of-age, golden jewelry is bonded to the flesh, and before burial a golden death mask is sealed over the face. The family crypt holds centuries of these gilded dead.
+The Gattorini are the oldest of the four ruling families of the Free Isles, and the strangest. They believe gold purifies and protects whatever it covers, and that it makes a thing holy. A newborn has gold leaf pressed to the forehead. At coming-of-age, golden jewelry is bonded to the flesh, and before burial a golden death mask is sealed over the face. The family crypt may hold centuries' worth of gilded bodies.
 
 Outsiders take the gilding for vanity, but the family does it out of fear. Every patrón who has used Bathemiel's gift has come to feel gold creeping through their own body, with the blood thickening toward metal and the heart slowly setting. The Gattorini gild themselves in the hope that gold they have chosen to wear will not take them by force. The rites have never stopped the fear. Most patróns spend their last years certain that the change has reached them, and several have died clawing at their skin.
 
@@ -40,7 +40,7 @@ Her enforcers are the *Mani d'Oro*, the Golden Hands. They wear gilded masks and
 
 Mpehi's coliseum is the *Fossa d'Oro*, the Golden Pit. It is smaller than Kokotintin's and more brutal. Fewer gladiators survive their bouts here, and the crowds prefer a fight that ends decisively. Before each match the sand is sprinkled with gold dust, which makes it glitter and leaves it slick underfoot.
 
-Gladiators who please the Donna receive gilded weapons and armor, which are useless in a fight and highly prized as status symbols. She sometimes offers a champion a choice between a fortune in gold and one touch of her bare hand on an object the champion names. Most take the fortune. The smarter ones choose the touch, because they can name an object that will be worth more in gold than the prize.
+Gladiators who please the Donna receive gilded weapons and armor, which are useless in a fight and highly prized as status symbols. She sometimes offers a champion a choice between a fortune in gold and one touch of her bare hand on an object the champion names. Most take the fortune, but a champion who chooses the right object could get more gold from a single touch.
 
 ### Economy
 
@@ -50,7 +50,7 @@ The city is also known for its goldsmiths, its jewelers, and other artisans who 
 
 ### The dragon's price
 
-For centuries the Gattorini have paid for Bathemiel's gift by tending the caverns and keeping its chains sound. Now the dragon is asking for a life as well, and someone will soon have to answer it. Donna Serephina dreams of golden hands, which are her own, reaching up out of the earth and pulling her down into the caverns. The dreams are coming more often. The dragon's messages used to be cryptic, and now they are demands: "Bring me the blood of a willing sacrifice. Bring me a soul that chooses the chain."
+For centuries the Gattorini have paid for Bathemiel's gift by tending the caverns and keeping its chains sound. Now the dragon is asking for a life as well, and someone will soon have to answer it. Donna Serephina dreams that her own hands, now gold, reach up out of the earth and pull her down into the caverns. The dreams are coming more often. The dragon's messages used to be cryptic, and now they are demands: *bring me the blood of a willing sacrifice. Bring me a soul that chooses the chain.*
 
 The oldest of the family papers explain what this means, and the Donna has read them. Bathemiel chained itself, as penance for something it did, and it does not want to be freed. It wants to finish paying its debt and die. According to the papers, it can do that only if a living soul freely chooses to take its place in the chains.
 
@@ -66,3 +66,5 @@ She has told no one in her family about the dreams or the demand, and she is hid
 - Don Vittore is still chained below; creature-bathemiel holds the full account, and the reason given here for his failure comes from it. Keep the two pages consistent.
 - That Bathemiel chained itself as penance, and that the Gattorini pay for the gift by tending the caverns and chains, come from creature-bathemiel. The emergency council outside the Blood Pact comes from free-isles.
 - Open: creature-bathemiel says the gift works on "matter that has never lived", but the ship's wheel and the portrait here would be wood and canvas.
+
+- The original treats the contents of the family crypt as a report. The possible value of a champion's choice is an inference, not a guarantee from the Donna.

@@ -49,7 +49,7 @@ The Tide-Counters are a specialized class of Aikon who track the lunar cycles, p
 
 ### What the tides reveal
 
-The Aikon tend tidal gardens on the seabed, with beds of shellfish, seaweed, and fast-growing vegetables. Stone paths called the Old Roads cross the sand. Aikon ancestors laid them, and the present islanders maintain and extend them.
+The Aikon tend the Tidal Gardens on the seabed, with beds of shellfish, seaweed, and fast-growing vegetables. Stone paths called the Old Roads cross the sand. Aikon ancestors laid them, and the present islanders maintain and extend them.
 
 In the Shipwreck Fields, vessels lost to centuries of navigation errors are slowly sinking into the sand. The Drowned Ruins are older than the Aikon settlement of the islands, and nobody knows who built them or why they are now underwater.
 
@@ -63,10 +63,10 @@ Outsiders have tried to excavate the city during these tides. None have come bac
 
 ### Navigation
 
-A ship needs exact knowledge of the tides to pass through the Aikon Islands. Channels that are navigable at high tide become impassable shallows at low tide. Captains have entered water that seemed deep enough and run aground because the tide was falling.
+Captains need to know exactly when the tide will turn. At low tide the shipping channels are too shallow to use, and at high tide the footpaths between islands are underwater. Captains have entered water that seemed deep enough and run aground because the tide was falling.
 
 Aikon pilots know which routes are safe at which hours, and they guide ships through for a reasonable fee. Captains who refuse a pilot risk losing the ship.
 
 ### What brings people here
 
-Most visitors are captains who need a pilot or buyers who want what the Aikon gather from the seabed: shells, plants, and sea-deposited minerals found nowhere else. Treasure hunters come for the Drowned City, convinced they can explore it during an extreme low tide. Scholars come to study the city too, along with the unusual ecology and the way the Aikon have adapted to the tides.
+Captains come to hire pilots, and buyers come for shells, plants, and minerals that the sea leaves on the flats. Some of these finds are unique to the islands. Treasure hunters come for the Drowned City, convinced they can explore it during an extreme low tide. Scholars come to study the city too, along with the unusual ecology and the way the Aikon have adapted to the tides.

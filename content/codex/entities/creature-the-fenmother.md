@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Fenmother is a single vast animal that lies in the deepest channel of the Elder Wilds and breeds nearly everything that hunts in the bog around her. She is the size of a flooded hall, a low mountain of grey hide and bog-weed covered in drinking mouths, and she lies half-sunk in water where no one has found the floor. She has been there longer than anyone has kept count. She never leaves the channel, because her young fill the fen and food comes to her.
+The Fenmother is a single vast animal that lies in the deepest channel of the Elder Wilds and breeds nearly everything that hunts in the bog around her. She is the size of a flooded hall, a low mountain of grey hide and bog-weed covered in drinking mouths, and she lies half-sunk in water where no one has found the floor. There has been a Fenmother in this channel for as long as the reed-folk can remember. She never leaves the channel, because her young fill the fen and food comes to her.
 
 ### The brood
 
@@ -25,9 +25,9 @@ The reed-folk who live at the edge of the deep wilds know that the swarms all co
 
 ### What killing her buys
 
-A war-band that reaches the deep channel and manages to kill the Fenmother wins one clear season. The spawning stops, and the clutches already in the water stop hatching. Over a few months the worst of the swarms disappear from the deep wilds.
+A war-band that reaches the deep channel and manages to kill the Fenmother wins one clear season. The spawning stops, and the clutches already in the water stop hatching. Within a few months the swarms thin enough for people to travel through the deep wilds.
 
-Then the fen fills again, because the bog always produces another Fenmother. Sometimes a surviving clutch grows monstrous where the old one lay. Sometimes the ground grows a new one with no parent at all, because the deep bog is saturated with the creation-echo, the lingering song Gaea used to make living things. It runs stronger there than anywhere else in the Elder Wilds.
+Then another Fenmother takes her place and the fen fills again. One of the old Fenmother's surviving young may grow to her size in the same channel. The bog itself may also grow a new Fenmother. Here the creation-echo, the lingering song Gaea used to make living things, is stronger than anywhere else in the Elder Wilds.
 
 The reed-folk know this, and they hunt her anyway, about once in a generation, when the swarms grow unbearable. For one season they can bear children, cut a field, and walk the roads in safety. Then they pull back to the edge of the wilds and wait for the fen to fill, and they tell their grandchildren when the next hunt will have to come.
 
@@ -35,13 +35,13 @@ The reed-folk know this, and they hunt her anyway, about once in a generation, w
 
 The bog around the Fenmother works in her favor. The water rises and falls with her breathing. When blood touches it, her spawn boil up out of the channels she has seeded. Ground that looks firm may be only a skin over her wallow, and the deepest pools have no bottom because they open into the dark water where she beds. The water hides her bulk until she surfaces under the hunters' punts.
 
-She is too large and too deeply sunk to follow anyone out. Hunters who get back to the edge of the deep channel are safe from her, though they have to cross water full of her young to reach it.
+The Fenmother is too large and too deeply sunk to follow hunters onto firm ground beyond her wallow. To get there they have to cross water full of her young.
 
 ### Hooks
 
-*The generation's hunt.* The swarms out of the deep wilds have grown past what the reed-folk's edge-villages can survive, and the elders have called the hunt, which their people have done perhaps three times in a long memory. The hunters must reach the deep channel and kill the Fenmother to buy the season. The elders want outsiders who have not learned to fear the deep water, and they are honest that the killing will not last. They ask anyone who volunteers whether a single clear season is worth the lives it will cost, and then they read aloud the names of those who went on the last hunt.
+*The generation's hunt.* The swarms threaten to wipe out the villages of the reed-folk at the edge of the wilds. The elders have called for hunters to reach the deep channel and kill the Fenmother. Even the oldest villagers can remember perhaps three such hunts. The elders want outsiders who have not learned to fear the deep water, and they are honest that the killing will not last. They ask anyone who volunteers whether a single clear season is worth the lives it will cost, and then they read aloud the names of those who went on the last hunt.
 
-*What grows where she lay.* The last Fenmother was killed eleven years ago. The clear season came as promised, but now the swarms are back, which means a new Fenmother is growing in the deep channel, and no one has seen her yet. A naturalist wants to find her before she is full-grown and learn whether she came from a surviving clutch or grew out of the saturated ground. The answer would show whether the Fenmothers can be ended for good or only killed again each generation. Getting there means crossing a fen that is already filling with her brood.
+*What grows where she lay.* The last Fenmother was killed eleven years ago. The clear season came as promised, but now the swarms are back, which means a new Fenmother is growing in the deep channel, and no one has seen her yet. A naturalist wants to find her before she is full-grown and learn whether she came from a surviving clutch or grew out of the saturated ground. The naturalist hopes to learn whether the reed-folk could prevent another Fenmother from ever growing. Getting there means crossing a fen that is already filling with her brood.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -58,8 +58,10 @@ FOOD WEB — she is the source-node of the deep-wilds swarm ecology: the biting 
 
 EDGE — culture/inhabits → "1806" (Elder Wilds). Verified green-list pin. inhabits (she dwells there now, permanently) over originatedIn. One edge. Reverse not authored. Prose names Elder Wilds / reed-folk for auto-link; reed-folk left as an unnamed culture (no roster attribution).
 
-STATBLOCK — legendary solo: Gargantuan brute. Legendary Resistance 3/day, legendaryCount 3 (Detect / Slam / Brood-Surge cost 2). Lair actions (lairIntro present) + regional effects (with the "fade over 1d10 days" closer folded into the last entry — here, the clear season). Brood-Call frightful/swarm uses CON-based DC (brute, low CHA): DC 8 + PB 5 + CON 7 = 20. CR 15 → PB +5, XP 13000. HP 315 = 18d20+126 (d20 avg 10.5 → 189 + 126); flat 126 = conMod 7 × 18. All mods/saves/skills/passive-perception computed by hand.
+STATBLOCK — legendary solo: Gargantuan brute. Legendary Resistance 3/day, legendaryCount 3 (Detect, Slam and Brood-Call, which costs 2 actions). Lair actions (lairIntro present) + regional effects (The Clear Season: the swarms thin over 1d10 weeks and the deep wilds grow passable for one season). Brood-Call drags targets on a failed DC 20 Strength save. Brood-Surge (Recharge 5–6) calls for a Constitution save: DC 8 + PB 5 + CON 7 = 20. CR 15 → PB +5, XP 13000. HP 315 = 18d20+126 (d20 avg 10.5 → 189 + 126); flat 126 = conMod 7 × 18. All mods/saves/skills/passive-perception computed by hand.
 
 VOICE — definitional opening; no boldface; straight quotes; no "not X but Y"; no triads; burstiness; italic hooks; quest-givers unnamed. Section order distinct from the other four (brood / why-killing-fails / lair-answer / hooks). NAME "The Fenmother" — definite-article folk name, NO compound head (per spec); grep-clean, slug creature-the-fenmother matches the The-Mirethrone precedent.
 
 PROSE PASS: the older text said no one living had seen the deep wilds empty. That line was cut because it contradicts a hunt once in a generation and the second hook, where the last killing was eleven years ago. "Everything" in the deep wilds being her young became "nearly everything", because the sallowfen (condensed from the ground) and the loamheave also live in the Elder Wilds and are not her brood.
+
+The public account leaves the two possible origins open for the naturalist to investigate. Successive Fenmothers occupy the channel. The escape route, the thinning of the swarms and the action names follow Amphibious Bulk, The Clear Season and the actions in the-fenmother-dnd5e.

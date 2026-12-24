@@ -22,17 +22,17 @@ Chimea is an expansionist empire in southwestern Ve, ruled by the Fieri, halflin
 
 ### Blood Mountains
 
-The Blood Mountains are Chimea's northwestern range, conquered from the Aureum roughly a century ago. Their rubies, iron, and copper are essential to the imperial economy, and holding them is a constant drain on the army.
+The Blood Mountains lie in western Chimea. The empire conquered them from the Aureum roughly a century ago. Their rubies, iron, and copper are essential to the imperial economy, and holding them is a constant drain on the army.
 
-Three powers are now deadlocked there, though the court in Chimus will not admit it. The Second Legion holds the surface and the worked levels, and is run from the town of Gilla. The Aureum who refuse Chimean rule have a resistance called the Last Lamp. It holds the deep tunnels around Candelum, a hidden hall where the Aureum stored sunlight, which has the only Aureum light still working in the range. The Last Lamp fights a slow insurgency to keep the way to Candelum open.
+Three powers are now deadlocked there, though the court in Chimus will not admit it. The Second Legion holds the surface and the worked levels of the mines. The Last Lamp, the Aureum resistance, holds the deep tunnels around a hidden hall called Candelum. The sunlight stored there feeds the last working Aureum light in the range. The Last Lamp fights a slow insurgency to keep the way to it open.
 
 The third power is the Bloodlings, vampiric gnomes who control the deepest mines and come up at night to prey on the workers. For most of the occupation the Legion treated them as a hazard of the work. Lately they have been taking Chimean mine officers and Aureum runners alike, and nobody on the surface has any hold over them. They want the light in Candelum for themselves.
 
-The Legion's commander, Toben Ashling, has secretly opened a line to Orenna, who leads the Last Lamp. Neither of them can fight the Bloodlings alone. They have not made peace, and Chimus would call the contact treason if it found out.
+The Legion's commander, Toben Ashling, has begun exchanging information in secret with Orenna, who leads the Last Lamp. Neither of them can fight the Bloodlings alone. They have not made peace, and Chimus would call the contact treason if it found out.
 
 #### Mountain settlements
 
-Gilla is the administrative center of the occupation, and the Second Legion is coordinated from there. Jenolan Caves is a mining community built into a cavern system. Jindivick, Gorokan, Hell Creek, and Bumbaldry are extraction settlements deep in the range. Courangra, Narara, and Boggabilla are smaller mining villages along the border between the mountains and the jungle.
+Gilla is the administrative center of the occupation, and the Second Legion is coordinated from there. Jenolan Caves is a mining community built into a cavern system. Jindivick, Gorokan, Hell Creek, and Bumbaldry are mining settlements in the range and its foothills. Courangra, Narara, and Boggabilla are smaller mining villages on the lower ground around the mountains.
 
 ### The Phriorys border
 
@@ -46,4 +46,7 @@ Chimus, the imperial capital, stands in the southern plains and has about 40,000
 
 Old Tyabb, a city of about 15,000, is the staging ground for expeditions to New Chimea, the empire's colony in Rimihuica. Soldiers, supplies, convicts, and settlers known as "redemption colonists" pass through it on their way to the ships at Port Vincent. Port Vincent is a town on Traitor Bay and the empire's main western port.
 
-Miltalie, Kargunyah, and Nugent are the main towns of the jungle interior. Aldaville and Frowat are river towns on the Tonyfall.
+Miltalie, Kergunyah, and Nugent are the main towns of the jungle interior. Aldavilla and Frowat are river towns on the Tonyfall.
+
+<!-- author-notes -->
+- The map and the town entries give Aldavilla and Kergunyah for the former Aldaville and Kargunyah. The Blood Mountains run along the west of Chimea to the southwest coast. Bumbaldry is in the foothills, Boggabilla on the coast, and Courangra north of the peaks. The Fieri of Hell Creek are identified in chimus.md, and the exchange of information with Orenna is described in person-toben-ashling.md.

@@ -21,7 +21,7 @@ The Bynü Islands are a sprawling archipelago in the western Shattered Sea where
 
 ### Position and borders
 
-The islands lie at the western edge of the Shattered Sea. Open water to the north leads toward the Siren Islands and the Cliffs of Syquindonos. The central Shattered Sea is to the east, where the lights of Knova show in the distance. The Drifting Isles and the deeper Shattered Sea lie to the south, and to the west is the Stratlan Sea, the edge of the known world.
+The islands lie at the western edge of the Shattered Sea. To the northwest, open water leads toward the Siren Islands and the Cliffs of Syquindonos. The central Shattered Sea is to the east, where the lights of Knova show in the distance. The sea deepens to the south, with the Drifting Isles to the southeast. To the west is the Stratlan Sea, the edge of the known world.
 
 No chart marks where Bynü waters begin. The Xicrein know the line exactly. A foreign crew finds out it is close when the daylight starts to dim.
 
@@ -29,7 +29,7 @@ No chart marks where Bynü waters begin. The Xicrein know the line exactly. A fo
 
 A ship sailing in passes from daylight to dusk over roughly an hour. The sun fades and the shadows lengthen, and by the time the ship is among the outer islands the light has settled into a dusk that stays the same at every hour. Deep in Bynü territory the sun is a dim glow that never climbs above the horizon. The stars are visible but faint, so a navigator cannot rely on them.
 
-The twilight appears to be magical, and no outsider knows its source. Sailors who work the Shattered Sea offer four explanations: an ancient elven enchantment, a leak from a plane where it is always dusk, a creature beneath the islands that drinks light, or a curse whose origin has been forgotten.
+The twilight appears to be magical, and no outsider knows its source. Sailors who work the Shattered Sea offer four explanations: an ancient elven enchantment, a leak from a plane where it is always dusk, something beneath the islands that absorbs light, or a curse whose origin has been forgotten.
 
 ### Terrain
 
@@ -41,11 +41,11 @@ The Xicrein build in the shelter of the rock. They live in cave complexes and ha
 
 #### The dark forests
 
-The plants of the island interiors have adapted to the twilight. Palm trees grow black leaves, and flowers bloom gray and deep purple. The forests are dense and silent, and anyone walking through them is being watched.
+The forest plants of the interior have adapted to the twilight. Even the way they turn light into food is different here. Palm trees grow black leaves, and flowers bloom gray and deep purple. The forests are dense and silent, and anyone walking through them is being watched.
 
 #### The waters
 
-The sea around the islands absorbs light, and its surface is as dark as ink. The water is clean, with no sediment to explain the color, which is probably magical like the twilight. Nobody on deck can see below the surface. Xicrein warriors use this to swim beneath a hull unseen until they attack.
+The sea around the islands absorbs light, and its surface is as dark as ink. The darkness is probably magical, since neither pollution nor sediment accounts for it. Nobody on deck can see below the surface. Xicrein warriors use this to swim beneath a hull unseen until they attack.
 
 ### Climate
 
@@ -75,7 +75,7 @@ The Deeproot Forests cover the center. Little of the dusk gets through the canop
 
 In the Tidewater Shallows to the south, the Tidewatcher tribe lives partly in the water. Its people have adapted to the darkness below the surface and can hold their breath for an unsettling length of time.
 
-The Stonetongue Archives are rumored to lie in the east, where the Stonetongue tribe is said to maintain the oral histories of the Xicrein. No outsider has confirmed that they exist.
+Survivors place the Stonetongue Archives in the east and describe them as the place where the Stonetongue tribe keeps the oral histories of the Xicrein. No outsider has confirmed the existence of the Archives.
 
 The Nightsinger Reaches in the west belong to the tribe with the most developed sonic magic. Ships near these islands have reported hearing singing before their crews went mad.
 
@@ -100,3 +100,4 @@ Most do not return, and the few who do rarely try again.
 <!-- author-notes -->
 - Qorgath was called a dragon here. Changed to a sea monster to match `creature-qorgath`, `dragon-s-teeth` and `western-isles`.
 - The source of the twilight has no settled answer anywhere in the codex. The four explanations in the body are sailors' guesses, and the real cause still needs to be decided.
+- Directions follow the painted map. The Siren Islands and the Cliffs of Syquindonos are northwest of Bynü, the Dragon's Teeth north, and the Drifting Isles southeast.

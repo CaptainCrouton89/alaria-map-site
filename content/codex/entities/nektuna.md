@@ -17,15 +17,15 @@ review:
   action: keep
   notes: "Corrected: Position/Borders North changed from 'Enymu' to 'Vogenfeld' (2582); East changed from 'Tarkhon Passage' to 'Enymu and Stone Forest' (Enymu is E dist ~30 from Nektuna). Relationships section 'to the north' changed to 'to the east'. Content otherwise sound; Tarkhetan capital, Evertorch, Needle all confirmed."
 ---
-Nektuna is the imperial heartland of the Tarkhon Empire and the site of its capital, Tarkhetan. It controls both shores of the Needle, the narrowest point of the strait. Tarkhetan stands on the north shore, and Torsnerhun fortress faces it from the south shore, in the vassal state of Astrelle. Ships cannot pass between them without the empire's permission, and the empire's power rests on that.
+Nektuna is the imperial heartland of the Tarkhon Empire and the site of its capital, Tarkhetan. At the Needle, where the Tarkhon Strait is narrowest, Nektuna holds the north shore and its vassal Astrelle holds the south. Tarkhetan faces Torsnerhun fortress across the water. Firemages on either shore can burn a ship that tries to pass without the empire's permission. That is how Tarkhon enforces its toll.
 
 ### Position and borders
 
-Nektuna lies at the center of Tarkhon's territory. The strait runs along its southern edge, with Astrelle on the opposite shore. To the north is Vogenfeld, a tributary region. To the east are the Stone Forest and Enymu, the farming state that pays tribute to the empire. Pyris Island, off to the west, is Nektunan territory.
+Nektuna lies at the center of Tarkhon's territory. The strait runs along its southern edge, with Astrelle on the opposite shore. To the north is Vogenfeld, whose dwarves receive tribute from Tarkhon for guarding the passes. To the east are the Stone Forest and Enymu, the farming state that pays tribute to the empire. Pyris Island, off to the west, is Nektunan territory.
 
 ### Terrain and climate
 
-The climate is warm and Mediterranean, with mild winters and hot, dry summers. The coast alternates between rocky cliffs and sheltered harbors. Tarkhetan has the best natural harbor on the strait, which is why it became the capital. Behind the harbor the land rises in a series of hills, each topped with a fortification or a noble estate, and olive groves and vineyards cover the slopes outside the city walls.
+Winters are mild and summers hot and dry. The coast alternates between rocky cliffs and sheltered harbors. Tarkhetan has the best natural harbor on the strait, which is why it became the capital. Behind the harbor the land rises in a series of hills, each topped with a fortification or a noble estate, and olive groves and vineyards cover the slopes outside the city walls.
 
 ### Tarkhetan
 
@@ -85,3 +85,4 @@ The four kingdoms are nominally tributaries, but they negotiate as a bloc. They 
 
 <!-- author-notes -->
 - Prose pass. The page used to say the Evertorch is "sustained by Neferati traditions". evertorch.md says the flame needs no maintenance, so the page now says only that the traditions kept around it are Neferati.
+- Astrelle holds the southern shore as Nektuna's vassal (astrelle.md, torsnerhun-fortress.md). Tarkhon pays Vogenfeld to guard the passes, as recorded in event-vogenfeld-pact.md and vogenfeld.md; the old description called Vogenfeld a tributary.

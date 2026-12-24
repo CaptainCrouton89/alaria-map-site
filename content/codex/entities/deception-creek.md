@@ -23,7 +23,7 @@ Travelers who try to follow the creek toward the coast always lose it, and those
 
 The Dalizi named the creek after several expeditions tried to use it as a route to the coast. Each party followed the water until it vanished, then tried to pick it up again on the far side of the underground section. Every time, they ended up somewhere they had not expected to be, sometimes miles from where the creek should have resurfaced.
 
-The caves have several outlets, and the creek does not always come out of the same one. Rain, the change of seasons, or a rockfall underground can redirect it, so a traveler cannot rely on directions from someone who followed it before.
+The caves may have several outlets. Rain, a change of season, or a rockfall underground could send the creek out through a different one. Travelers cannot rely on directions from anyone who followed it before.
 
 The Dalizi have a proverb about it: *"Trust the creek to find the sea, trust yourself to find the creek."* It means something like "everyone reaches the same destination eventually, but the path will deceive you."
 
@@ -35,8 +35,11 @@ Shepherds avoid the area entirely. The handful of explorers who have gone into t
 
 ### What lives in the caves (GM information)
 
-The claw marks come from cave crawlers, eyeless amphibious predators that evolved in these flooded caves. A cave crawler is roughly the size of a dog, with pale, smooth skin and powerful limbs that end in hooked claws. Its jaws are full of needle-like teeth. It hunts by vibration and scent, so darkness and floodwater do not hinder it.
+The claw marks come from cave crawlers, eyeless amphibious predators that live in these flooded caves. A cave crawler is roughly the size of a dog, with pale, smooth skin and powerful limbs that end in hooked claws. Its jaws are full of needle-like teeth. It hunts by vibration and scent, so darkness and floodwater do not hinder it.
 
 Cave crawlers are territorial and aggressive, but they rarely go far from water. They are the main reason the caves are thought to be impassable. Outside the floods a person can physically get through, but the crawlers attack anything that enters. Expeditions that tried to push on lost members to attacks from the water, the walls, and overhead. There are too many crawlers, too well suited to the caves, for anyone to wipe them out.
 
 The crawlers are ordinary animals that colonized the caves and thrived. They have no connection to the titan asleep beneath the highlands or to the Vetharak, the vanished civilization that harvested its dreams. They may, however, be why the Moon Goblins have not expanded in this direction although they live so close. The titan's dream-energy has changed those goblins, and even they do not want to fight cave crawlers in flooded tunnels.
+
+<!-- author-notes -->
+- The crawlers colonized the caves, as the original GM account says. The claim that they evolved there was removed because Alaria's species do not change through biological drift.

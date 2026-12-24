@@ -24,7 +24,7 @@ A Barrowtusk's track is a trench. The animal plows in long, slow lines, rooting 
 
 The water-merchant caravans that cross the flats curse the animal for this. No laden beast can cross a freshly worked range, because the ground is all soft, churned trenches, and the haze over it blinds a column for a day's march. The dust also travels. Some of it ends up in the heated grit that a Scaldwhirl spins up off the burning rivers.
 
-Many Barrowtusks carry a Blightauger or two, half-sunk in the thick hide behind the foreleg, where the plates gap and the animal cannot reach to scrape. These parasites drink from the host for weeks. A Barrowtusk is big enough to keep eating through most of that time, but a feeding auger will kill it in the end.
+Many Barrowtusks carry a Blightauger or two, half-sunk in the thick hide behind the foreleg, where the plates gap and the animal cannot reach to scrape. These parasites drink from the host for weeks. A Barrowtusk can stay on its feet until the last few days, but a feeding auger will kill it in the end.
 
 No Saltharrier pack will go near a grown Barrowtusk. The calves are another matter. A pack will work for hours to cut one off from the herd and run it onto the thin salt crust, where it breaks through and sticks.
 
@@ -36,17 +36,17 @@ The cause is in the crust. The killing radiation of the Wastes bleeds up through
 
 When the herds are culled out of a range, nothing turns the crust anymore. The radiation comes up and stays at the surface, the blight-scrub the Barrowtusks ate spreads unchecked, and the waste creeps outward faster than any herd ever pushed it. The councils are paying to speed up the disaster they want to prevent. A few caravan-masters have worked this out, and they keep quiet, because the guilds hate the animal and would not thank anyone for telling them they need it.
 
-The other animals of the Wastes need it too. The Duskseethe, the Bonegorge packs, the Saltharrier and the Blightauger all depend in the end on the meat and carcasses the herds supply. If the Barrowtusks go, the rest of the food web goes with them.
+The other animals of the Wastes need the herds too. The Blightauger feeds on living Barrowtusks and the Saltharrier hunts the calves. The carcasses feed the Duskseethe and the Bonegorge packs. If the Barrowtusks go, the rest of the food web goes with them.
 
 ### When one falls
 
-Barrowtusks die hard, and rarely. Age takes some, and others fall badly into their own diggings. Now and then one is killed by something large enough to bring it down. The carcass is the biggest meal the Wastes' scavengers ever get. The Duskseethe finds it first and boils up over it at dusk. Bonegorge packs gather within the day, two or three of them quarreling over a kill big enough to feed them all, and the seethe finishes whatever the gorges crack open.
+Barrowtusks die hard, and rarely. Age takes some, and others fall badly into their own diggings. Now and then one is killed by something large enough to bring it down. The carcass is the biggest meal the Wastes' scavengers ever get. The Duskseethe finds it first and swarms over it at dusk. Two or three Bonegorge packs gather within the day and quarrel over a kill big enough to feed them all. They crack the bones for marrow, and the Duskseethe finishes what they leave.
 
-Only bone is left. The great plated ribs and the tusks are the heaviest pieces the Wastes' tornadoes pile into a hollow, and the heaviest scrap a Wracklimb builds itself from.
+Only bone is left. The great plated ribs and tusks are the heaviest pieces the tornadoes pile into hollows. Sometimes one of those heaps of bone and broken scrap gets up and walks. It is called a Wracklimb.
 
 ### Hooks
 
-*The bounty.* An ossuary-town council is paying handsomely per tusk and wants a known nuisance herd cleared off the road its caravans use. The work is as straightforward as killing the largest thing on the flats can be. But a caravan-master who has crossed this country for thirty years will, if asked the right way, tell the party that the last range they cleared is now the worst dust on the route. By then they have half-fulfilled the contract, and they have to decide what to do with the rest of it.
+*The bounty.* An ossuary-town council is paying handsomely per tusk and wants a known nuisance herd cleared off the road its caravans use. To collect the bounty, the party has to kill the largest animals on the flats. A caravan-master who has crossed this country for thirty years will, if asked the right way, tell the party that the last range they cleared is now the worst dust on the route. By then they have half-fulfilled the contract, and they have to decide what to do with the rest of it.
 
 *The calf in the trench.* A Saltharrier pack has run a Barrowtusk calf onto the crust and down into one of its parent's abandoned furrows, where it is stuck and screaming. The herd is circling close, ready to plow anything that approaches into the ground. Someone wants the calf alive, either a frontier menagerie or a guild that has finally grasped what the herds are worth. Getting it out means working between a panicked half-ton calf, a pack that has not given up, and an adult Barrowtusk that cannot tell a rescuer from a threat.
 
@@ -74,3 +74,5 @@ EDGE. culture/originatedIn → region-the-wastes (verified). One direction; reve
 STATBLOCK. creature-barrowtusk-dnd5e, CR8, PB+3, Huge beast unaligned. Mammoth/megafauna chassis reflavored to a blighted plow-grazer. STR23/CON21 brute line; AC15 natural armor; hp 150 (13d12+65, avg 149.5≈150, flat 65 = conMod5×13 dice); speed walk 40 / burrow 20; tremorsense 60 + darkvision 60; saves str+9 (PB3+6) con+8 (PB3+5); perception +3 (PB3+wis0), passivePerception 13. Signatures: Trampling Charge (charge→Gore→prone→bonus Stomp), Furrowing Wake (ground it crosses becomes difficult terrain + dust lightly obscures it — the "makes the waste" mechanic), Siege Monster, and Dust Plume (Recharge 5–6, the area "makes the waste" signature, DC16 CON = 8+PB3+CON5). Gore +9 / 22 (3d10+6); Stomp +9 / 19 (3d8+6). All mods/saves/skills/HP/passive computed by hand; statlint --strict clean. Hook NPCs unnamed (no scholar attribution).
 
 PROSE PASS. The earlier text said a Blightauger's host is "too big to care" and that adults "have nothing to fear on the flats." creature-blightauger.md has the auger kill a Barrowtusk in the better part of a month, so the body now says the auger kills its host in the end.
+
+The sign of a fatal infestation in the original Blightauger account is the bull going off its feet, with no change of appetite specified. The packs can still feed after the flesh is gone: creature-duskseethe.md describes the packs gathering over stripped bone, and creature-bonegorge.md has them crack it for marrow. The walking heaps are described in creature-wracklimb.md.

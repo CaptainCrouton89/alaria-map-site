@@ -13,7 +13,7 @@ The Chalaari River drains the western Troyan Mountains and empties into Lake Ton
 
 ### Course
 
-The Chalaari rises from snowmelt and springs in the western Troyan Mountains and gathers a dozen tributary streams before flowing southwest toward the Dalizi lowlands. It is perhaps forty feet wide at its largest. In summer it is shallow enough to ford in most places, but it floods dangerously during the spring melt.
+The Chalaari rises near the Hills of False Rubies and runs south before turning southwest toward the Dalizi lowlands. It gathers a dozen tributary streams along the way. Springs and melting snow in the western Troyan Mountains supply some of that water. It is perhaps forty feet wide at its largest. In summer it is shallow enough to ford in most places, but it floods dangerously during the spring melt.
 
 The upper valley is narrow and steep-sided where it cuts through the gap between the Troyan Mountains and the Hills of Meus. This is the most difficult stretch of the route. The river often fills the valley floor, and travelers have to pick their way along narrow ledges above the water. Farther down, the valley widens and the ground becomes gentler.
 
@@ -21,7 +21,7 @@ In the lowlands the river waters farmland before it reaches the lake beside Kisr
 
 ### The valley route
 
-The Chalaari Valley is the most practical route through the western Dalizi Highlands. Travelers heading from the lowland states into the central highlands almost all use it, whether they are bound for the Chull Lands, the Titan Stairs, or somewhere beyond. The Marrow Valley to the east is longer and leads through Moon Goblin territory, and crossing the Troyan Mountains directly is effectively impossible.
+The Chalaari Valley is the most practical route through the western Dalizi Highlands. Travelers heading from the lowland states into the central highlands almost all use it, whether they are bound for the Chull Lands, the Titan Stairs, or somewhere beyond. The route through the Marrow Valley to the east is longer, and Moon Goblins raid the valley. A direct crossing of the Troyan Mountains is effectively impossible.
 
 The route is still hard going. The upper valley requires careful navigation, and the path switches banks, so the river must be crossed several times. The valley also lies between the ogres of the Ogre Hills and the dire jackals of the Jackal Mountains, and a party may meet either.
 
@@ -47,8 +47,10 @@ The Dalizi states along the lower Chalaari have considered taking formal control
 
 ### Surrounding country
 
-The Troyan Mountains rise to the east of the upper valley, and the Hills of Meus border it on the west. The Ogre Hills are visible to the east. The Cerulean Crests lie to the northwest and can be reached from the valley. The route itself leads on to the Chull Lands, also to the northwest.
+The Troyan Mountains rise to the east of the upper valley, and the Hills of Meus border it on the west. The Ogre Hills are visible from the upper valley, east of the river. Travelers can reach the Cerulean Crests by heading northwest from the lower valley or west from the upper river. The valley route leads on toward the Chull Lands to the northwest.
 
 <!-- author-notes -->
 - The river's mouth was changed from "a larger river system in the Dalizi Confederation proper" to Lake Tonactlet Chipe beside Kisro. The painted map draws it there, and kisro.md already follows the map.
 - Directions in "Surrounding country" follow the painted map. The Troyan Mountains and the Hills of Meus were both listed as north, and the Chull Lands as north. hills-of-meus.md and troyan-mountains.md agree with the map.
+- The painted channel begins near the Hills of False Rubies. The Troyans still supply spring water and snowmelt farther down, consistent with kisro.md. The Crests lie west of the upper river and northwest of the lower river.
+- The Marrow Valley is raided from the Hills of the Moon Goblins, not the site of those hills, as shown on the map and described in hills-of-the-moon-goblins.md.

@@ -2,7 +2,7 @@
 id: "3786"
 name: "Yibiye"
 entityType: city
-blurb: "A fortified Free Isles city whose harbor is guarded by two stone giants that wake when it is threatened. The Torvachi rule it."
+blurb: "A fortified Free Isles city whose harbor is guarded by two colossal stone statues that wake when it is threatened. The Torvachi rule it."
 coordinates: [206.51, 413.21]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation", "free-isles"]
@@ -38,7 +38,7 @@ The Torvachi maintain the Gates through rituals handed down within the family. T
 
 The Torvachi are the oldest bloodline in the Free Isles, and they remind people of it often. Their family records go back further than anyone else's and list every alliance, betrayal, debt, and offense in detail. The grandchildren of someone who crossed a Torvachi may still be paying for it.
 
-Don Aurelio Torvachi is the current patrón, the family's ruling head. He is a thin, precise man who speaks softly and forgets nothing. He keeps a file on every significant person in the Free Isles, covering their secrets, their weaknesses, and their families. He rarely uses what he knows right away. He lets people go on owing him until the moment when calling in the debt will get him the most.
+Don Aurelio Torvachi is the current patrón, the family's ruling head. He is a thin, precise man who speaks softly and forgets nothing. He keeps a file on every significant person in the Free Isles, covering their secrets, their weaknesses, and their families. He rarely uses what he knows directly. He lets interest build on a debt and calls it in when it will give him the most influence.
 
 The other ruling families come to the Torvachi for mediation, because the Torvachi do not take sides and their reputation for fairness is deserved. They do keep notes on everything they hear. When the Blood Pact, the agreement that sends the families' disputes to the arena, has to be enforced, the Torvachi provide the witnesses. A contract guaranteed with a Torvachi seal is accepted throughout the Isles. The other families need this service, but they resent how many of their secrets the Torvachi have learned by providing it, and that makes the Torvachi a target.
 
@@ -61,3 +61,6 @@ The city also profits from ships passing through the Bay of Merchants. Many of t
 - The Massacre Hills are not a place to go sightseeing. Locals become very quiet when outsiders ask about them.
 - The Theater of Blood is safer than the other arenas, but people do still die there.
 - Anyone who banks at the Banca delle Memorie is telling the Torvachi their business. The Torvachi probably know it already, and the bank does pay interest.
+
+<!-- author-notes -->
+The Gates are statues, as described in the harbor section. The original says Don Aurelio rarely uses his information directly and lets interest accumulate on debts.

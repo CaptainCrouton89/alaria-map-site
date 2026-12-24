@@ -11,7 +11,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Elebria is a lava dragon who claims the volcanic southwestern Pindolin Islands. She was the first of the archipelago's three dragons to settle there, and she is the least interested in dealing with anyone. She doesn't negotiate, collect tribute, or permit visitors. She has been called the Furnace-Dweller and the Burning Silence, but no epithet has stuck, because she has killed everyone who tried to give her one.
+Elebria is a lava dragon who claims the volcanic southwestern Pindolin Islands. She was the first of the archipelago's three dragons to settle there, and she is the least interested in dealing with anyone. She refuses to negotiate, take tribute or allow visitors. She has been called the Furnace-Dweller and the Burning Silence, but no epithet has stuck, because she has killed everyone who tried to give her one.
 
 ### The isolation
 
@@ -19,7 +19,7 @@ Most dragons want something from the world, whether that is gold, worship, terri
 
 She destroys any ship that enters her waters, without warning and without giving the crew a chance to explain. Sometimes she surfaces beneath the ship and melts through its hull. Sometimes she breathes on it from a distance, or heats the water around it until it boils.
 
-She takes no particular pleasure in the killing. Dead intruders don't come back. Survivors might, or they might tell others about the place, and those others might think her territory is open to discussion.
+She takes no particular pleasure in killing. She wants to be sure nobody comes back. Even a survivor who stayed away might tell others about the place and give them the idea that she would negotiate over her territory.
 
 ### The leyline convergence
 
@@ -77,7 +77,7 @@ Or she has always been like this. Some creatures are simply antisocial, and she 
 
 #### The Obsite Run
 
-A patron wants obsite badly enough to fund an expedition. The margins are extraordinary for anyone who survives. Most don't.
+A patron wants obsite badly enough to fund an expedition. Few survive the trip, but those who bring back obsite can sell it for an extraordinary profit.
 
 #### The Cooling
 

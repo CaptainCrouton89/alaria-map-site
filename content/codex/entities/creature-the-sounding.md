@@ -20,13 +20,13 @@ The Sounding is the largest living thing in the soul-sea, the deep water of the 
 
 ### The deep it haunts
 
-Far down in the soul-sea the light grows dense and bright, the islands thin out and stop, and the husks ride lower and slower. Below that lies Astraeva, the unfiltered presence of Aurus, where worn souls dissolve and new ones are drawn out. Nothing that goes into Astraeva comes back unchanged. The Sounding lives in the water just above it, under a pressure and a brightness that almost no other creature can stand for long.
+Far down in the soul-sea the light grows dense and bright, the islands thin out and stop, and the husks ride lower and slower. Below that lies Astraeva, the unfiltered presence of Aurus, where worn souls dissolve and new ones are drawn out. Nothing that goes into Astraeva comes back unchanged. The Sounding lives in the water just above it, under a pressure and a brightness that almost no other creature can stand for long. The water close to the animal is darker than the rest of the deep.
 
-It stays there for the food. Husks sink toward Astraeva at the end of their time in the Astral, and by this depth they are slow and crowded together. Most of them are close to dissolving when the Sounding eats them.
+Husks sink toward Astraeva at the end of their time in the Astral. By this depth they are slow and crowded together, most of them close to dissolving. Nowhere in the Alarian stack offers more food, and the Sounding makes this the most dangerous water in it.
 
 ### How it hunts
 
-A Sounding ambushes its prey by holding still. Mournstrand companies feeding along a bank of husks take the dark patch for empty water, and so do wendlanes, and so does the pilot of a ship that has wandered onto the deep routes. When they steer into it, the mouth opens.
+A Sounding ambushes its prey by holding still. Groups of mournstrands straining husks from the water and the faster wendlanes skimming the same bank take the dark patch for empty water. So does the pilot of a ship that has wandered onto the deep routes. When they steer into it, the mouth opens.
 
 Then the Sounding dives, and the dive is what it is named for. It drops all at once with its catch held fast, to a depth where nothing else in the sea will follow, and finishes feeding there. A crew that loses a tethered sailor this way sees the dark patch take him and sink out of sight. Other people lost overboard may drift loose and be picked up a current away. Someone taken by a Sounding is carried straight down, and there is nowhere to search.
 
@@ -34,7 +34,7 @@ It eats everything smaller than itself. One mouthful can hold husks, mournstrand
 
 ### What it costs the living
 
-People who have never crossed the deep think of the Sounding as a kind of grave robber. The husks it eats are spent soul-light. The people they came from are already gone, so there is nobody inside a husk to rescue, no necromancer can read one, and funeral rites do nothing for it. Killing a Sounding to free the husks in its belly only sets them drifting again.
+People who have never crossed the deep think of the Sounding as a kind of grave robber. The husks it eats are spent soul-light. The spirit, which carries the dead person's identity, has already passed to Celestia. There is nobody inside a husk to rescue. No necromancer can read one, and funeral rites do nothing for it. Killing a Sounding to free the husks in its belly only sets them drifting again.
 
 The harm falls on people who have not been born yet. A husk that reaches Astraeva dissolves, and in time its light is drawn out again as a new soul with no memory of the old life. Every new life in the world is supplied this way. A husk the Sounding digests never reaches Astraeva, and its light is lost to the cycle for good. One Sounding working one deep route for a century removes whole banks of husks from the supply of future souls. Nobody is keeping count, and nobody knows how to.
 
@@ -53,6 +53,8 @@ Every scavenger in the deep can see a bloom from a long way off. Mournstrand com
 *The thing that learned the keel.* One Sounding has stopped eating husks altogether. It has learned that a living crew outshines the dead, and it now shadows the convoys on one deep route, rising slowly from below to take a single hull at a time, always the brightest ship in the line. Nobody has found a way to hide the light of a living crew. The only pilots who still run the leg do it dark and silent, and on a crossing that long the darkness and silence wear a crew down until it starts losing people anyway.
 
 <!-- author-notes -->
+Aurus lights the deep, but The Cold Patch confirms that the water close to the Sounding is darker. A husk contains no person; the spirit goes to Celestia (plane-astral-plane).
+
 GM answers (mysteries-must-have-answers):
 
 WHAT IT IS / SLOT. Batch D, D4 — lurker, CR 14, apex flyer, LEGENDARY. The apex of the deep-Astral soul-drift food web: a vast dark leviathan (whale/ray) that lurks as a still hole in the luminous drift (ambush lurker), takes its catch, and "sounds" — dives into the dense deep above the Astraeva sink where nothing follows, so the taken are unrecoverable. Eats everything below it: husks, mournstrand companies, wendlanes, wanlumen-ridden husks, and living ships. Legendary with lair (a deep stretch near a sink toward Astraeva) + regional effects. CR 14 (PB +5); LEGENDARY → legendaryCount SET (3).

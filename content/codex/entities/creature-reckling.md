@@ -2,7 +2,7 @@
 id: "creature-reckling"
 name: "Reckling"
 entityType: creature
-blurb: "A ceiling-perched parasite that spits burning tally-marks across a room. Each mark drains its victim's life and feeds it to the reckling until someone cuts the mark away."
+blurb: "A parasite that spits burning tally-marks from walls and ceilings. The marks keep draining life even after the reckling dies."
 tags: ["creature", "zylogmus", "parasite", "life-tithe", "artillery"]
 weight: standard
 atmosphere: dangerous
@@ -16,13 +16,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A reckling is a parasite that hunts the corridors of [[region-zylogmus-eternus|Zylogmus Eternus]] and feeds from across the room. Most victims are marked before they have seen it. A row of short, hard strokes appears on an arm, the back, or the face, set under the skin without breaking it and glowing like a cooling brand. From that moment the victim's life drains out through the marks and across the dark to the reckling. This is the life-tithe, the same life the labyrinth takes when someone is burned in a brazier or dies in their sleep to the monthly toll on each grid square. The reckling takes it a little at a time.
+A reckling is a parasite that hunts the corridors of [[region-zylogmus-eternus|Zylogmus Eternus]] and feeds from across the room without approaching or biting its prey. Most victims are marked before they have seen it. A row of short, hard strokes appears on an arm, the back, or the face, set under the skin without breaking it and glowing like a cooling brand. From that moment the victim's life drains out through the marks and across the dark to the reckling. Each month the labyrinth takes one life from each grid square. A person chosen at random dies in their sleep unless someone is burned alive in a brazier to spare that square. A reckling takes the same life-tithe a little at a time.
 
 ### How it feeds
 
 A reckling perches high in the lightless galleries, flattened to a wall or ceiling on a dozen hooked legs, and spits. What it spits is a barbed, glowing tally that latches on and sinks in. Once set, the tally pulls life out of the victim slowly and constantly, along a line too thin to see.
 
-One mark is a nuisance, a fever and a weakness that come on over an hour. The danger is that the reckling keeps spitting. Each new tally adds its own pull to the rest, and a creature carrying a dozen of them is drained faster than it can stand.
+One mark is a nuisance, a fever and a weakness that come on over an hour. The danger is that the reckling keeps spitting. Each tally drains the victim separately. A dozen at once can kill.
 
 Recklings feed on the labyrinth's travelers and on its livestock. They brand the [[creature-tallowclerk|tallowclerk]] herds where they graze and take the slow ones down over days. They also favor the places where rolls and registers are kept and the [[creature-mothcensus|mothcensus]] swarms thick. The vermin crawl over a fresh mark and carry its glow to other creatures, which spreads the marks farther than the reckling could spit them.
 
@@ -38,7 +38,7 @@ They have to be scoured, cut, or burned out of the flesh one at a time, and each
 
 *The brander for hire.* Someone in the sector has learned to keep a reckling penned and starved, then loose it on a chosen corridor. They are selling the service to a faction that wants a rival's caravan to arrive a week late, weak, and short-handed, with no wound on anyone to point to a culprit. Proving who set the parasite means tracing an animal that kills from across a room and leaves only marks. The broker would rather the players ended up wearing tallies of their own than finished the trace.
 
-*The mark that spread.* A reckling's tally has turned up on a clerk who was never in the same gallery as the creature. Mothcensus crawled over a marked register, then over the clerk, and carried the mark with them. If the marks can travel through the rolls this way, anyone who handles a register can be drained by a reckling that never came near them. Whoever works out how far it has spread has to decide whether the infested registers can be saved or have to burn.
+*The mark that spread.* A reckling's tally has turned up on a clerk who was never in the same gallery as the creature. Mothcensus crawled over a marked register, then over the clerk, and carried the mark with them. Anyone who handles an infested register can be drained by a reckling that never came near them. Whoever works out how far it has spread has to decide whether the infested registers can be saved or have to burn.
 
 <!-- author-notes -->
 WHAT IT IS / ROLE. Batch-2 #4, the tally-spitter (CR 6, role artillery, niche parasite). A ranged creature that fires marks/tallies; each brand drains a measure of the victim's life-tithe at range, and marks stack. Standard weight. Section order leads with WHAT IT DOES TO YOU (the marks appear) before the creature's biology — deliberately different from the taker's definitional-creature opener and the binder's mechanism-first build, so the read-five does not converge on one shape. NO dedup section (no near-neighbor requires "what it is NOT" — the brief only mandates it for the binder and the taker; the reckling's niche, ranged parasitic life-drain, collides with none of the 13). NO residue section (the "marks do not lift" section is a BEHAVIORAL/feeding note, not a death-residue/carcass section).

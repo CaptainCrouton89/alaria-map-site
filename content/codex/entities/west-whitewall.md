@@ -25,7 +25,9 @@ The wall is the edge of a glacier that flows slowly from the interior ice cap to
 
 East Whitewall belongs to the same glacial system, but there the ice covers a rock cliff and is fairly stable. The Nabuhe dwarves have carved homes into it, and their Frostfire mines control the region's supply of heat. Reaching them is difficult, but the routes are established.
 
-West Whitewall has no Frostfire and no settlement. Anything built on the ice would eventually fall into the sea with it, and the few rock outcrops that break the surface are too small and exposed to live on. Birds do not nest on the face and seals do not haul out below it, because the ice may collapse under them at any moment. Few places on the surface of Alaria have less life. Travelers come to see the wall, to use it as a landmark for the end of habitable land, or to get past it.
+Anything built on West Whitewall would eventually fall into the sea with the ice. The few rock outcrops are too small and exposed for a settlement. The wall has no Frostfire or other useful resources and no strategic value. Travelers come to see it or to get past it, and use it as a landmark for the end of habitable land.
+
+The ice can give way at any moment, so birds avoid nesting on the face and seals stay off the ice below it. Few places on the surface of Alaria have less life. Between crashes of falling ice, the only sounds are the groan of the glacier and the wind.
 
 ### The ice shelf
 

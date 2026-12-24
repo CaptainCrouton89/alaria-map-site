@@ -19,7 +19,7 @@ review:
   action: keep
   notes: "Rich, specific content for Husakas (scorpion riders, memory curse), Mueras (merchant-king oligarchy, Corpse Bay), Atriik (city-state confederation). Has TODO placeholders for Political Climate and thematic sections but substantial real lore. Distinctive details earned."
 ---
-Westrim is the northwestern quadrant of Rimihuica. Most of its interior is a desert, the Dunes of Kunagi, with the Eronia Range along its northern edge and the Ishnit Jungles along its southern one. Scorpion riders live in the southwest of the desert. The region's three main states lie around the sand: Mueras on the western coast, Atriik in the southwest, and Enapay at the edge of the jungle.
+Westrim is the northwestern quadrant of Rimihuica. Most of its interior is a desert, the Dunes of Kunagi, with the Eronia Range along its northern edge and the Ishnit Jungles along its southern one. Scorpion riders live in the southwest of the desert. Mueras lies on the western coast and Atriik in the southwest. Enapay is at the edge of the jungle.
 
 ### Geography
 
@@ -27,23 +27,23 @@ The Eronia Range separates Westrim from the Tarkhon Empire to the north. To the 
 
 #### Eronia Range
 
-The Eronia is made up of several smaller ranges, and dwarven city-states are built among the peaks. Moist air from the north drops its rain on the mountains. Little is left for the land to the south, which is part of the reason the Dunes of Kunagi are a desert.
+The Eronia is made up of several smaller ranges, with the fortresses of dwarven city-states among the peaks. Moist air from the north drops its rain on the mountains. Little is left for the land to the south, which is part of the reason the Dunes of Kunagi are a desert.
 
 #### Dunes of Kunagi
 
-The Dunes are a vast, kidney-shaped desert of golden sand, and giant sand wurms hunt in them. The only reliable water for hundreds of miles is an oasis called Benshu's Promise. A deadly sphinx guards it, and nobody may drink before answering its riddles.
+The Dunes are a vast, kidney-shaped desert of golden sand, and giant sand wurms hunt in them. In the interior, the only reliable water for hundreds of miles is an oasis called Benshu's Promise. A deadly sphinx guards it. Travelers must answer at least one of its riddles correctly before they may drink.
 
 #### Ishnit Jungles
 
-The Ishnit Jungles cover the whole southern side of the Dunes and are among the most dangerous wilderness in Alaria. The Naruaghin people live here alongside countless monsters. One of the worst is the dragon Senwyn the Agonizer, who hunts the west and south of the jungle.
+The Ishnit Jungles cover the whole southern side of the Dunes and are among the most dangerous places in Alaria. The Naruaghin people live here alongside countless monsters. One of the worst is the dragon Senwyn the Agonizer, who hunts the west and south of the jungle.
 
-Two places in the Ishnit are feared more than the rest. Ekomorn is a rift that goes down to the center of the material plane. Demonwatch is a darkstone palace on the southern cape, overrun by immortal demons that cannot leave it.
+Everyone in the Ishnit fears Ekomorn, a rift that goes down to the center of the Material Plane. Demonwatch is a darkstone palace on the southern cape, overrun by immortal demons that cannot leave it.
 
 ### The southern desert and its margins
 
 #### Husakas
 
-Husakas is the southwestern part of the Dunes of Kunagi. Its water is cursed, and anyone who drinks it loses their long-term memory completely. The clans who live here, also called the Husakas, ride giant scorpions and have built their customs around protecting what they remember. They call people who have lost their memories to the water the Twice-Born.
+Husakas is the southwestern part of the Dunes of Kunagi. Anyone who drinks from its cursed streams permanently loses every memory of their own life. The clans who live here, also called the Husakas, ride giant scorpions and have built their customs around protecting what they remember. They call people who have lost their memories to the water the Twice-Born.
 
 #### House of the Scorpion
 
@@ -59,7 +59,7 @@ The Spotted Forest is a scatter of oases where the Dunes give way to savanna, ea
 
 ### Mueras
 
-Mueras is the westernmost state of Rimihuica. Its coast is broken into cliff-walled islands, treacherous channels, and hidden harbors, so ships depend on people who know the water. The families who control that knowledge control the trade, and they rule Mueras as merchant-kings.
+Mueras is the westernmost state of Rimihuica. Its coast is broken into cliff-walled islands, treacherous channels, and hidden harbors, so captains need local pilots. The families who control the pilot guilds rule Mueras as merchant-kings.
 
 The coast runs roughly 400 miles north to south, from the Mueras Highlands and the Hammer Coast to a peninsula called the Beak of Mueras. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the Taflex Forest, Grimreach, and the Darkened Coast in the east. The Darkened Coast is a stretch of shoreline that is always in shadow, and the sea creatures there are attuned to darkness.
 
@@ -96,3 +96,4 @@ Facts changed in the prose pass, to agree with the member pages:
 - Emyrron the Vile was listed as a dragon of Westrim. emyrron-the-vile.md puts it in the Mighty Mountains, within Old Tolaria, and innerrim.md lists it too, so the entry was removed here.
 
 Empty headings removed, still to be written: Political Climate, What Makes It Interesting, What Will Go Wrong, Juda's Perch, Mount Kthaki. Neither place has a page under that name. jun-a-s-perch.md (Juña's Perch, in the Innerrim) may be the same place as Juda's Perch.
+- `dunes-of-kunagi.md` limits the claim about water to the interior, and `benshu-s-promise.md` requires just one correct answer. In `husakas.md` the streams take personal memories, not skills or general knowledge, and the Weeping Wells supply safe water.

@@ -14,7 +14,7 @@ relations:
 ---
 Bonnetaz stands on the Salt Flats, a city of towers built from white salt-brick and bone and carved with geometric patterns that catch the light. From a distance it is beautiful. Up close, visitors notice that much of the bone ornamentation is human.
 
-The Kuzagt have ruled here for over a thousand years, since before humans arrived in significant numbers on this continent. The city is older than the slave camps around it, but the camps are what made it rich.
+The Kuzagt, also known as Bone Elves, have ruled here for over a thousand years, since before humans arrived in significant numbers on this continent. The city is older than the slave camps around it, but the camps are what made it rich.
 
 ### The city
 
@@ -36,13 +36,13 @@ The human population within the city is difficult to count. Perhaps three thousa
 
 Outside the city, the slave camps stretch across the Flats in a network of underground warrens connected by tunnels. Conservative estimates place the enslaved population at forty thousand, though the Kuzagt don't share precise figures.
 
-Most of the slaves work in salt extraction, the primary industry. They excavate the deposits, process the salt into various grades, and package it for export. Shifts on the surface follow the seasons, at night during summer and in daytime during winter.
+Salt extraction is the main industry in the camps. Slaves excavate the deposits, process the salt into various grades, and package it for export. Shifts on the surface follow the seasons, at night during summer and in daytime during winter.
 
 Others expand and repair the tunnels, which need constant work. Cave-ins are common. A worker who survives one is considered lucky, whatever his injuries.
 
 Some camps specialize in a particular grade of salt, in bone processing, or in goods made from human materials. Kuzagt leather workers are known for their craftsmanship. They do not advertise that their main material is human skin.
 
-Escape is possible, but it is close to suicide. The Flats offer no shelter, no water, and no landmarks to steer by, and those who flee typically die within days. The Kuzagt recover the bodies and put the bones to use.
+Escape is possible, but it is close to suicide. The open salt offers no shelter or landmarks to steer by. Guards watch the few permanent springs. Most fugitives die within days. The Kuzagt recover the bodies and put the bones to use.
 
 ### Trade and the Ivory Hand
 
@@ -64,7 +64,7 @@ The council's membership has been stable for nearly a century, which is unusual 
 
 Ethadia is the nearest significant power. Its merchants carry salt and bone goods from Bonnetaz to markets across the Gindrik Sea, a trade that profits both sides, and its diplomats stay carefully neutral to protect it. The Ethadians know what happens in the camps and do not discuss it.
 
-The Kuzagt view Gorath's slave trade with contempt, as clumsy, brutal, and wasteful, and call their own treatment of slaves more "efficient." Gorath considers Bonnetaz too distant and too entrenched to conquer profitably. The two powers ignore each other.
+The Kuzagt consider Gorath's slave trade clumsy, brutal, and wasteful. They regard their own practices as more refined and their treatment of slaves as more "efficient." Gorath considers Bonnetaz too distant and too entrenched to conquer profitably. The two powers ignore each other.
 
 The Free Isles trade with Bonnetaz occasionally. Many people there are escaped slaves, so Bonnetaz merchants visiting the Isles do not discuss their city's economy.
 
@@ -74,6 +74,9 @@ Visitors to Bonnetaz are rare and carefully managed. Those with legitimate trade
 
 The Kuzagt treat their guests with formal courtesy and honor contracts precisely. They reserve violence for those who break the rules.
 
-Most visitors leave with valuable goods and a sense of unease. The city is very clean, very quiet, and very orderly, and their thin-lipped, dark-eyed hosts smile while judging what each guest would be worth.
+Most visitors leave with valuable goods and a sense of unease they cannot explain. The city seems too clean, too quiet, and too orderly. Their thin-lipped, dark-eyed hosts smile as they judge what each guest would be worth.
 
 Some visitors never leave at all. The Kuzagt do not discuss these disappearances.
+
+<!-- author-notes -->
+- Escaped workers have no ready supply of water on the open salt. The few permanent springs are guarded, as described in `salt-flats.md`.

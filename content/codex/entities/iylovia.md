@@ -30,11 +30,11 @@ Iylovia is also losing a war. The Silzar, the plains ogres of Silwyn, are pushin
 
 The war front is in the west, where Gwyrdyr Forest runs along the border with Silwyn. Silzar raiders and Gyv ambushers clash there every few days, and a traveler following the border passes another burned village every few miles.
 
-To the north is Eros, the haunted forest of the Nemo. The Gyv avoid it as thoroughly as the Silzar do. The Nemo cannot be manipulated, and that frightens the Gyv more than any physical threat. A few desperate Gyv talk in private about asking the Nemo to help against the Silzar. Most who hear the idea call it insane, but some of them are considering it anyway.
+To the north is Eros, a forest haunted by the Nemo, the spirits of elves bound to the trees. The Gyv avoid it as thoroughly as the Silzar do. The Nemo cannot be manipulated, and that frightens the Gyv more than any physical threat. A few desperate Gyv talk in private about asking the Nemo to help against the Silzar. Most who hear the idea call it insane, but some of them are considering it anyway.
 
 The east is open coast, with the Gray Isles lying offshore. Trade ships keep Iylovia supplied, and more and more Gyv are using them to leave.
 
-In the south, the forests thin out past Howlwood and into the Graymist region before giving way to other territories. The war has not reached this part of the country. Its settlements are scattered and little developed, and some of what lives in the old woods is best left undisturbed.
+In the south, the forests thin out past Howlwood and into the Graymist region before giving way to other territories. The south sees less fighting than the west. Its settlements are scattered and little developed, and some of what lives in the old woods is best left undisturbed.
 
 ### The rivers
 
@@ -80,7 +80,7 @@ Krania is a fortress-city in the north and the anchor of the Gwyrdyr defense. It
 
 #### Balastafika
 
-Balastafika is a central city on the edge of Astrella Forest. It is an administrative center and a market town, and it has become the main refuge for Gyv fleeing the war in the west. The city is crowded and tense, and many of the newcomers have lost everything. Crime is high, and people trust each other even less than Gyv usually do.
+Balastafika is a central city on the edge of Astrella Forest. It is an administrative center and a market town, and it has become a refuge for Gyv fleeing the war in the west. The city is crowded and tense, and many of the newcomers have lost everything. Crime is high, and people trust each other even less than Gyv usually do.
 
 #### Malesi
 
@@ -94,6 +94,6 @@ Bandits are rare in the forests, since the Gyv have other ways of taking from tr
 - Assume every deal has hidden terms.
 - Never accept hospitality without understanding what you are agreeing to in return.
 - Expect a helpful stranger to want something, and an unfriendly one too.
-- Be most careful of a Gyv who seems trustworthy, because that one is good at this.
+- A Gyv who seems trustworthy may be especially good at deceiving you.
 
 The eastern trade routes are the easiest for outsiders. Merchants come and go, because the Gyv need their goods too much to drive them off. In the western war zone, both sides suspect outsiders of spying, and sometimes they are right. The central forests see the fewest concessions to visitors. The Gyv there deal by their own customs, and they will use an outsider in their schemes against each other if they can.

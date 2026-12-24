@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Riin-ruins/Ekri lore is distinctive and on-theme; placement matches coords between Morelous and Selengreyb. Long but substantive."
 ---
-The Ekri Towers are two spires of black stone on the ice plain between Morelous and the Selengreyb Plateau, the only structures in Venalthier's interior. The Riin built them about 2,500 years ago as a way station. Their last keeper, a woman named Ekri, sealed herself inside the western tower five centuries later, and she is still alive in there. The eastern tower is open, and travelers caught on the ice use it for shelter.
+The Ekri Towers are two spires of black stone on the ice plain between Morelous and the Selengreyb Plateau, the only permanent structures in Venalthier's interior. The Riin built them about 2,500 years ago as a way station. Their last keeper, a woman named Ekri, sealed herself inside the western tower five centuries later, and she is still alive in there. The eastern tower is open, and travelers caught on the ice use it for shelter.
 
 ### The site
 
@@ -23,7 +23,7 @@ The towers stand roughly 150 miles south of The Face and 80 miles north of the e
 
 The stone is black basalt, much like the volcanic rock of The Face. It was cut into precise blocks and fitted without mortar, and each tower tapers slightly to a pointed tip. The surfaces are weathered, but the structure is sound.
 
-Channels are carved into the paving of the platform in geometric patterns. They were made on purpose and may once have held water or metal, but no visitor has worked out what they were for. They are cold even by the standards of Venalthier, and touching one leaves the hand numb for hours.
+Channels are carved into the paving of the platform in geometric patterns. They may once have held water or metal. The pattern looks functional, though no visitor has worked out what the channels did. They are cold even by the standards of Venalthier, and touching one leaves the hand numb for hours.
 
 ### The Riin way station
 
@@ -35,7 +35,7 @@ Five centuries later the Riin merged with the Eyendra forest, giving up their se
 
 Ekri refused to join the merger. She preferred to die as herself, so she climbed into the western tower, sealed the entrance behind her in a way that cannot be undone from outside, and waited for death.
 
-It never came. The magic that keeps the cold out of Eyendra also preserved Ekri, holding her in a state between life and death. She has been conscious in the tower for two thousand years, unable to die or to leave.
+The magic that keeps the cold out of Eyendra preserved Ekri too. For two thousand years she has been conscious in the tower, held between life and death. She cannot die or leave, and even if she wanted to join the other Riin now, she could not.
 
 From outside, the western tower is a smooth shaft with no door or window, about 10 feet shorter than its twin. Every attempt to breach it has failed, and the stone resists magical investigation as well as tools. The merged Riin in Eyendra can sense Ekri, the one member of their people who is still a separate person. They have called to her and she does not answer. They have also tried to break the seal, but she made it specifically to keep out the kind of mind they were becoming.
 
@@ -57,11 +57,11 @@ The magic preserving Ekri also distorts time around her. A party may explore the
 
 #### Dreams
 
-Anyone who sleeps near the towers has vivid, unsettling dreams. Dreamers often drown or fall through ice, or talk with beings whose language they do not know and somehow understand. The dreams come from Ekri, who is desperately lonely after two thousand years. She shares pieces of Riin history, and sometimes she sends something a traveler can use, such as a weather warning, directions to supplies or a fragment of a map. She never asks to be rescued, because she knows it cannot be done. She wants someone to know that she is still there.
+Anyone who sleeps near the towers has vivid, unsettling dreams. Dreamers often drown or fall through ice, or talk with beings in a language the dreamer has never learned but can understand while asleep. The dreams come from Ekri, who is desperately lonely after two thousand years. She shares pieces of Riin history, and sometimes she sends something a traveler can use, such as a weather warning, directions to supplies or a fragment of a map. She never asks to be rescued, because she knows it cannot be done. She wants someone to know that she is still there.
 
 #### Working compasses
 
-Compasses read true at the towers, although magnetic disturbances throw them off elsewhere in Venalthier.
+Magnetic disturbances throw compasses off elsewhere in Venalthier. At the towers they read true, as though someone had deliberately shielded the site.
 
 ### What the Nabuhe know
 
@@ -72,6 +72,7 @@ The Nabuhe dwarves know who is in the western tower. Three centuries ago Ekri sp
 The towers are the only shelter between Morelous and Selengreyb, so travelers stop here despite the hum and the dreams. The eastern tower keeps out the wind and is warmer than the open ice. One night is the sensible limit, because of what a longer stay can do to time. Travelers should keep away from the western tower and off the channels in the platform, and they should remember what they dream.
 
 <!-- author-notes -->
+- The towers are the only permanent structures in the interior. The Nabuhe also maintain semi-permanent shelters in Morelous (morelous, `The Teeth`).
 - Age: the earlier text also said geological analysis put the towers at 10,000 years old or more. That contradicted this page's own account of the Riin building them about 2,500 years ago, five centuries before the merger, which Eyendra and its neighbors date to two thousand years ago. The 10,000-year figure was cut.
 - Eastern chamber: the earlier text called it empty in one section and described Ekri's texts in it in another. It holds the texts.
 - Builder: the earlier text said once that Ekri built the western tower. The Riin built it five centuries before her; she only sealed it.
