@@ -16,9 +16,13 @@ He has learned the dragon the way other men learn a reef. Agtakkeri takes ships,
 
 None of it is guaranteed. Agtakkeri is ancient, cunning, and not in any sense his ally, and a single bad reading of her temper would leave Achtomo's hull on the rocks of Shinori with the rest of the wrecks. He carries no illusions about being protected. He is simply a man who has measured a monster precisely enough to live in the gap she leaves, and who ferries other people through that gap for as long as his luck and his arithmetic hold.
 
+His busier route starts at Wasoo, more than 300 miles farther east, and there is no dragon on it. At Wasoo he is a fisherman. His boat is called the *Little Debt*, his berth is real, his fee is paid, and his paper carries Kishuntar's stamp. Twelve people can lie under the nets. One Gorathi cutter patrols the water between Wasoo and the Moon Wilds. It sails from Rabaceira, and its round takes four nights, with the last one spent in harbor. Achtomo leaves Wasoo on the third night, lies up by day at an island halfway across, and lands his passengers on the fourth. His daughter Salu is seventeen and is usually his whole crew. She reads the weather better than he does, and she knows it.
+
 <!-- author-notes -->
 Coined Tamadrezan name "Achtomo" is PROVISIONAL (coined-exotic register; no onomastics sheet). `grep -rliE "\bAchtomo\b"` = zero hits. Silas may rename.
 
 Embodies inversion §3.12: the slaver's sea (Agtakkeri's Skinning Grounds) carries the freed — matched to creature-agtakkeri.md canon verbatim in intent (dragon takes ships not swimmers, hunts imperial colors / slave-holds, ignores non-Gorathi; small Tamadrezan hull is beneath her notice). creature-agtakkeri referenced by name only, NOT edited.
 
 DEFERRED EDGE (target not on disk): person-achtomo → polity/memberOf → faction-the-moon-road (W6a). §4 backlink owed by W6a (name Achtomo as the Road's ferryman).
+
+- The Wasoo crossing is the Moon Road's main line. The dragon's waters are his other, older route, far to the west.
