@@ -1,0 +1,18 @@
+# Plan: malo-kon-greikh (12 giant city-states)
+
+Three have a problem now, nine do not. The painted road follows the Xcraya from Kregkard, Vrommol and Zord Oshbag down through Zeror Gokh, Bragkur, Vog Dridril and Xhodon to Egzahd, where it leaves the river for Khurgril and Ulbrizil.
+
+| City | Why it is there | What holds it together | Kind | Particular fact | Quarrel or problem |
+|---|---|---|---|---|---|
+| Morgrad | on the northern tributary, largest, claims precedence | the chief feeds anyone who comes to his table | problem | eating at the table counts as admitting that Morgrad comes first, so envoys bring their own food | the harvest was bad and the stores are low. Xhodon will send cattle if the chief says in public that the claim is false; Bragkur is being asked to help take them instead |
+| Zeror Gokh | where the Kebuz Bakh road meets the river road; neutral ground | it has no wall and no warriors, and every other city has sworn to punish whoever attacks it | problem | negotiators sit on the ground, and whoever stands up first has given way | after Triuci destroyed the ogre cities, it is building a wall. Other cities say that a walled city is not neutral |
+| Vrommol | last city on the Gezzeri before Breia | the same families trade and raid, by season | problem | anyone who trades in the meadow is safe from raids the next winter | raiders brought back the interpreter on whom the whole trade depends. The traders want her returned, the raiders want ransom, and she will not go without the other captives |
+| Zord Oshbag | end of the road below the plateau; ogre loot | everything found goes into one yard and is shared out | lasting | ogre vaults are too small for giants, so they hire smaller people; ogre survivors come to buy back their own things | Morgrad also claims the nearest ruin, because its river rises there |
+| Kregkard | ore in the eastern mountains | the forges, all fed from one furnace | short | sells weapons to both sides of every war at one price, read aloud to both | hates Zord Oshbag's cheap ogre steel |
+| Bragkur | orchards on the river bend | trees that take four generations to bear | lasting | a few hundred giants with axes could kill the trees in a week, so it cannot do without an ally | its young warriors die in Morgrad's quarrels |
+| Kebuz Bakh | below a mountain track too narrow for giants, to the lowlands | trade carried by half-giant families | lasting | a councillor must be able to touch the lintel of the council door, which no half-giant can | a carrier's tall grandson has touched the lintel and been seated; some councillors want it raised |
+| Vog Dridril | barges down the Xcraya to the sea, for salt | everybody, the chief included, takes a turn on the tow rope | lasting | twenty-six giants pull each barge home; trades grain and hides with elves from Hassera for sea salt | Xhodon's cattle graze on the towpath |
+| Xhodon | widest pastures in the valley | one herd, owned by the whole city | short | the wall is there to keep the cattle in; sells its big cattle only gelded | every other city would like a bull |
+| Egzahd | where the roads fork | nobody else will have its people | lasting | takes in defeated chiefs and their followers, who each keep a household ready to go home | the other cities want particular exiles handed over |
+| Khurgril | scrub below the Mathavia Mountains | the great hunts | short | has a chief only while a hunt is on, so envoys have to come along | the farming cities look down on it |
+| Ulbrizil | last city down the river, a few miles from the Prisoner Hills | the ransom ledger | lasting | a captive somebody has asked after may not be eaten for a year; a woman in Eyrar sends inquiries for strangers | camp owners from other cities resent the rule |
