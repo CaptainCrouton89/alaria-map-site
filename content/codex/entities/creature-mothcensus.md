@@ -2,7 +2,7 @@
 id: "creature-mothcensus"
 name: "Mothcensus"
 entityType: creature
-blurb: "Pale paper-vermin that breed wherever a tally is kept — count them and the number climbs, because the counting itself is what feeds them."
+blurb: "Pale paper-moths that breed on lamplight and fresh ink in the record rooms of Zylogmus. The longer a clerk spends counting them, the more there are."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-mothcensus/banner.webp
 tags: ["creature", "zylogmus", "swarm", "vermin", "minion"]
 weight: footnote
@@ -11,26 +11,16 @@ role: minion
 statblocks:
   - { id: mothcensus-dnd5e-standard, system: dnd5e, label: "Standard", cr: 0.25 }
 relations:
-  - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "endemic to the labyrinth's grid-rolls; breeds on the act of keeping the count" }
+  - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "breeds in the record rooms where the labyrinth's governments list their dead" }
 review:
   aiWritten: false
   action: keep
 ---
-A mothcensus is a swarm of pale, soft-winged vermin that lives in the rolls where Zylogmus keeps its count, and it breeds on the act of counting itself. They gather wherever a tally is kept — the grid-rolls that record each square's monthly dead, a quartermaster's manifest, a sacrifice-pool register — and a clerk who sits to number them finds the figure climbing as he works, because the lamp he counts by and the marks he sets down are the two things a mothcensus feeds on. Singly they are nothing, a flutter of grey wings and a dust of shed scale; in their thousands they choke a lamp to a coal, foul a page past reading, and pour down a counting-house gallery in a dry rustling sheet that gets into the mouth and the eyes. They are the floor of the labyrinth's record-ecology: a [[creature-reckling|reckling]] sets its brand-marks where the swarm runs thick and lets the vermin carry them, and the thing the uncounted call [[creature-the-quorum|the Quorum]] draws clouds of them to its lamps so that a handful of people feels like a crowd. You do not exterminate a mothcensus; you would have to stop keeping the roll, and no government of the grid has ever once dared leave its dead uncounted.
+A clerk in Zylogmus Eternus sits down by a lamp to count the month's dead, and by the time he reaches the bottom of the page there are moths on it. They are pale and soft, no bigger than a thumbnail. They live on lamplight and wet ink, so they breed wherever somebody is writing a list. The longer he works, the more of them there are, until they darken the lamp and cover the page so thickly that he loses his place and has to begin again. A large swarm gets into the mouth and eyes and bites.
+
+Other creatures make use of them. A [[creature-reckling|reckling]] feeds through glowing marks that it spits onto its victims, and the moths carry the glow from one person to another. [[creature-the-quorum|The Quorum]] hides among them. The slate-plated tellcharts that walk the corridors for [[creature-vellum|Vellum]] walk straight through a swarm, since they count only people.
+
+Clearing a room of mothcensus is easy. Put out the lamps and stop writing for a few days, and they starve. No government in the labyrinth has been willing to stop for that long.
 
 <!-- author-notes -->
-WHAT IT IS / ROLE. Batch-2 #1, the footnote swarm-vermin minion at the bottom of the census food web (CR 1/4, role minion). Per the brief: footnote weight, 2-4 tight sentences, NO headers, NO residue section, NO Hooks header — the GM lever is folded into the closing clause (the swarm cannot be cleared without abandoning the count, which the grid-governments will never do). Kept deliberately short so the batch's read-five rhythm opens on a tight entry before the longer ones.
-
-THE HOOK / "COUNT THEM AND THEY MULTIPLY." The wrongness is that counting feeds them: the swarm breeds on tally-light and fresh marks, so the very labor of keeping the death-grid's rolls current is what sustains the infestation. This is folk-real (the bookkeepers' experience: the number rises as you count) and ecologically literal in-world (they eat the lamp-light clerks count by and the wet ink of new entries). No name-death claim — these are ordinary paper-vermin, NOT a true-name/spirit mechanic (that cluster is owned by graywrit/lacuna/unsaying; a mothcensus touches marks and lamplight, never the spirit-strand).
-
-CROSS-LINKS (required web). counted-swarm ← infests → census-rolls (the grid-rolls): stated. "the tally-spitter and binder both depend on it" (brief): the reckling (#4) seeds its brand-marks in swarm-thick rolls and the swarm spreads them; the Quorum (#5) pads its phantom count with mothcensus clouds. Both are my own batch-mates; prose [[ ]] links resolve at build.
-
-CANON. region-zylogmus-eternus consumed as backdrop (the invisible monthly death-grid; grid-squares; sacrifice-pool registers; the braziers' bookkeeping). No daemon, no lineage, no new region cosmology asserted — the grid-rolls are the ordinary bureaucratic record the region already implies, not a new metaphysical organ.
-
-EDGE (one, one direction; reverse computes): culture/originatedIn → region-zylogmus-eternus (verified id, entityType region). Brief: "Prey/swarm → region alone fine." Reverse NOT authored.
-
-NAME. "Mothcensus" = moth (the soft-winged paper-vermin form; drawn to the lamp/census-light like a moth to flame) + -census (assigned head, scout-fresh; first creature use, corpus-0, no sibling-batch clash). grep-clean across entities/stats. Not a reserved/retired/at-2 head.
-
-STATLINT (by hand) — CR 1/4, PB +2. Swarm of Tiny beasts. dex 14 (+2) → Bites +4 (2+2); HP 3d8 = 13.5 → 13 (con 0, no flat). passivePerception 9 = 10 + wisMod(-1), no Perception skill. Standard swarm condition-immunity set + b/p/s resistance. No saves/skills to drift. RESOLUTION BEAT: none (footnote vermin; the "can't clear it" clause is ecological fact, deliberately NOT framed as the banned beat-i self-renews-from-the-dead closer). VOICE: definitional opener, no boldface, straight quotes, no rule-of-three, burstiness across the five sentences.
-
-FACT CHANGED. The Quorum keeps no rolls. Its walkers carry lit lamps, and the swarm gathers around the flames (creature-the-quorum).
+These are ordinary vermin. They eat ink and light and have no power over names or spirits.

@@ -16,10 +16,10 @@ senses: { darkvision: 60, passivePerception: 14 }
 languages: ["—"]
 cr: 2
 traits:
-  - name: "Carrion of the Condemned"
-    text: "The lastvigil has advantage on Wisdom (Perception) checks to locate a site of permanent death, or a soul or shadow anchor-vessel, within 1 mile. It is drawn toward such a thing and will travel far to reach it."
+  - name: "Smells the Anchor"
+    text: "The lastvigil has advantage on Wisdom (Perception) checks to locate an object that holds a soul or a shadow, such as an anchor or a souljack, within 1 mile. It is drawn toward such a thing and will travel far to reach it."
   - name: "Anchor-Eater"
-    text: "Given one minute undisturbed, the lastvigil can devour a soul or shadow anchor-vessel. Once an anchor is eaten the tether it held is gone: the spirit it would have let return can never return, and divination that depends on the anchor fails."
+    text: "Given one minute undisturbed, the lastvigil can eat an unattended anchor. The soul and shadow it held leave the world as they do at an ordinary death, and the person who left them there can't return by means of that anchor. Their spirit in Celestia is unharmed."
   - name: "Ambusher"
     text: "The lastvigil has advantage on attack rolls against any creature that has not yet taken a turn in combat. When it hits such a creature, the attack deals an extra 7 (2d6) damage."
 actions:

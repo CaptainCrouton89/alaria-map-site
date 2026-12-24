@@ -1,0 +1,66 @@
+id: ural-of-the-third-moon-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ural of the Third Moon"
+subtitle: "Huge dragon, chaotic evil"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 207
+  hitDice: "18d12 + 90"
+  speed: { walk: 40, fly: 80, climb: 40 }
+abilities: { str: 23, dex: 14, con: 21, int: 14, wis: 15, cha: 18 }
+saves: { dex: 7, con: 10, wis: 7, cha: 9 }
+skills: { perception: 7, stealth: 12, survival: 7 }
+damageResistances:
+  - "cold"
+damageImmunities:
+  - "necrotic"
+conditionImmunities:
+  - "blinded"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 17 }
+languages: ["Common", "Draconic", "Elvish"]
+cr: 15
+traits:
+  - name: "Stones of Darkness"
+    text: "The elemental stones of darkness set in Ural's forehead let him see normally in darkness, magical or nonmagical, to a distance of 120 feet. One stone of the set is missing, and the gap is a blind spot: a creature standing in bright light sheds no shadow Ural can read, and he has disadvantage on attack rolls against any creature that is in bright light."
+  - name: "Moon-Born Hunter"
+    text: "While Ural is in dim light or darkness, he can take the Hide action as a bonus action, and he has advantage on Wisdom (Perception) checks that rely on smell against elves and beasts of the Twilight Forest."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Ural fails a saving throw, he can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "Ural can use his Frightful Presence. He then makes three attacks: one with his bite and two with his claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 6) piercing damage plus 7 (2d6) necrotic damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 5 ft., one target. *Hit:* 13 (2d6 + 6) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 15 ft., one target. *Hit:* 15 (2d8 + 6) bludgeoning damage."
+  - name: "Frightful Presence"
+    text: "Each creature of Ural's choice that is within 120 feet of him and aware of him must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to Ural's Frightful Presence for the next 24 hours."
+  - name: "Void Breath (Recharge 5–6)"
+    text: "Ural exhales the cold nothing of the void stones in a 60-foot cone. Each creature in that area must make a DC 18 Constitution saving throw, taking 58 (13d8) necrotic damage on a failed save, or half as much damage on a successful one. Nonmagical light sources in the cone go out, and a creature that fails the save can't regain hit points until the end of its next turn."
+  - name: "Snuff the Light"
+    text: "Ural casts *darkness* centered on a point he can see within 60 feet, requiring no components (concentration, up to 10 minutes). His spellcasting ability for it is Charisma (spell save DC 17)."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Ural makes a Wisdom (Perception) check."
+  - name: "Tail Attack"
+    text: "Ural makes a tail attack."
+  - name: "Slip Through the Dark (Costs 2 Actions)"
+    text: "Ural teleports up to 60 feet to an unoccupied space he can see that is in dim light or darkness, then can make one bite attack."
+lairIntro: "On initiative count 20 (losing initiative ties), Ural takes a lair action to cause one of the following effects; he can't use the same effect two rounds in a row:"
+lair:
+  - name: "Void Lock"
+    text: "The void stones pull at a 20-foot-radius sphere centered on a point Ural can see within 120 feet. Until initiative count 20 on the next round, no creature can teleport into or out of the sphere, and each creature inside must succeed on a DC 15 Strength saving throw or be pulled 10 feet toward its center."
+  - name: "Lightless Hush"
+    text: "All light in the lair, magical or nonmagical, dims one step (bright to dim, dim to darkness) until initiative count 20 on the next round. A magical light source of 4th level or higher is unaffected."
+  - name: "Stone Teeth"
+    text: "Rock spurs grind out of the cave walls. Each creature of Ural's choice within 10 feet of a wall he can see must succeed on a DC 15 Dexterity saving throw or take 10 (3d6) piercing damage."
+regionalEffects:
+  - name: "Deeper Night"
+    text: "Within 1 mile of the lair, the Twilight Forest's dusk thickens. Nonmagical light, which reaches a quarter of its normal radius elsewhere in the forest, reaches only an eighth of it here."
+  - name: "Quiet Forest"
+    text: "Beasts within 3 miles of the lair go silent and flee from any light, and elves within that range have disadvantage on Wisdom (Survival) checks to track or find their way. Should Ural die, these regional effects fade over the course of 1d10 days."

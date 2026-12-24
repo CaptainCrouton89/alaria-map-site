@@ -26,10 +26,10 @@ senses: { truesight: 30, darkvision: 120, passivePerception: 16 }
 languages: ["Common", "Celestial", "understands every tongue it has heard misspoken"]
 cr: 6
 traits:
-  - name: "Knows the True Name"
-    text: "The Misnomer perceives the true name of every object, body, and star catalogued in the hall of Skywatch, and of any creature that has spoken its own name aloud in the hall. It always knows when a name is spoken wrong within 120 feet of it."
+  - name: "Knows the Right Name"
+    text: "The Misnomer knows the true name of every object, star, and other heavenly body catalogued in the hall of Skywatch. It also keeps any name a creature gives for itself aloud in the hall, which is nearly always an ordinary one. It always knows when a name it holds is spoken wrong within 120 feet of it."
   - name: "Answers to the Title"
-    text: "The Misnomer responds to the carved title of Skywatch's chief astronomer. A creature that speaks the title correctly as an action can stay the spirit's hand: the Misnomer takes no hostile action against that creature until the start of the speaker's next turn. Speak the title wrong and the attempt fails, and the Misnomer may immediately use Turn the Misspoken Name against the speaker if it is available."
+    text: "The Misnomer responds to the carved title of Skywatch's chief astronomer. A creature that speaks the title correctly as an action can stay the spirit's hand: the Misnomer takes no hostile action against that creature until the start of the speaker's next turn, or until the speaker gets another name wrong. Speak the title wrong and the attempt fails, and the Misnomer may immediately use Turn the Misspoken Name against the speaker if it is available."
   - name: "Aether Form"
     text: "The Misnomer can move through other creatures and objects as difficult terrain, and is never wholly solid; it takes 5 (1d10) force damage if it ends its turn inside an object."
 actions:
@@ -38,4 +38,4 @@ actions:
   - name: "Correction"
     text: "*Ranged Spell Attack:* +7 to hit, range 120 ft., one target. *Hit:* 17 (3d8 + 4) force damage as the spirit fires the right name through the wrong one."
   - name: "Turn the Misspoken Name (Recharge 5–6)"
-    text: "The Misnomer seizes an error in the air — a name a creature within 120 feet has spoken wrong this turn, or, failing that, a creature it forces to stammer. The target must succeed on a DC 15 Wisdom saving throw or take 22 (5d8) psychic damage and be misnamed until the start of the Misnomer's next turn: while misnamed, the creature has disadvantage on attack rolls and cannot be the target of a spell or ability cast by an ally, who can no longer quite say who it is."
+    text: "The Misnomer seizes an error in the air — a name a creature within 120 feet has spoken wrong this turn, or, failing that, a creature it forces to stammer. The target must succeed on a DC 15 Wisdom saving throw or take 22 (5d8) psychic damage and be misnamed until the start of the Misnomer's next turn: while misnamed, the creature has disadvantage on attack rolls and cannot be the target of a spell or ability cast by an ally, who can no longer quite say who it is. A misnamed creature that speaks its own name wrong stays misnamed until the Misnomer, addressed by the chief astronomer's title, says the name the creature gave in the hall."

@@ -1,0 +1,43 @@
+id: denvil-iron-claw-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Denvil Iron Claw"
+subtitle: "Large humanoid (sharabha, shapechanger), chaotic neutral"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 136
+  hitDice: "16d10 + 48"
+  speed: { walk: 40 }
+abilities: { str: 20, dex: 14, con: 16, int: 12, wis: 14, cha: 17 }
+saves: { str: 8, con: 6, wis: 5 }
+skills: { athletics: 8, intimidation: 6, perception: 5 }
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["Common"]
+cr: 8
+traits:
+  - name: "Shapechanger"
+    text: "Denvil can use his action to take a fuller lion form or return to his usual shape. In lion form his speed is 50 feet and he can use Bite and Pounce, but the iron claw hangs loose and he can't use Iron Claw. His other statistics are the same in each form."
+  - name: "Pack Leader"
+    text: "Each ally within 30 feet of Denvil that can see or hear him adds 1d4 to its attack rolls and saving throws, provided Denvil isn't incapacitated."
+  - name: "Scarred Veteran"
+    text: "Denvil has advantage on saving throws against being frightened."
+actions:
+  - name: "Multiattack"
+    text: "Denvil makes two Iron Claw attacks and one Claw attack. In lion form, he instead makes one Bite attack and two Claw attacks."
+  - name: "Iron Claw"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 14 (2d8 + 5) slashing damage. If the target is a creature, it can't regain hit points until the start of Denvil's next turn as the Nydor-forged edges tear the wound open."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 8 (1d6 + 5) slashing damage."
+  - name: "Bite (Lion Form Only)"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 10 (1d10 + 5) piercing damage."
+  - name: "Defiant Roar (Recharge 5–6)"
+    text: "Each hostile creature within 30 feet of Denvil that can hear him must succeed on a DC 14 Wisdom saving throw or be frightened of him until the end of its next turn. A creature that fails by 5 or more is also knocked prone."
+bonusActions:
+  - name: "Pounce (Lion Form Only)"
+    text: "If Denvil moved at least 20 feet straight toward a creature this turn, it must succeed on a DC 16 Strength saving throw or be knocked prone."
+  - name: "Command the Pride"
+    text: "Denvil chooses one ally within 30 feet that can hear him. That ally can use its reaction to move up to half its speed or make one weapon attack."
+reactions:
+  - name: "Iron Parry"
+    text: "Denvil adds 3 to his AC against one melee attack that would hit him. He must see the attacker and not be in lion form."

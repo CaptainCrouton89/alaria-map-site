@@ -1,0 +1,63 @@
+id: eyatora-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Eyatora"
+subtitle: "Gargantuan dragon, lawful neutral"
+defense:
+  ac: 22
+  acSource: "natural armor"
+  hp: 455
+  hitDice: "26d20 + 182"
+  speed: { walk: 40, fly: 80, swim: 40 }
+abilities: { str: 27, dex: 14, con: 25, int: 18, wis: 21, cha: 24 }
+saves: { dex: 9, con: 14, wis: 12, cha: 14 }
+skills: { history: 11, insight: 12, perception: 19 }
+damageImmunities:
+  - "fire"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 29 }
+languages: ["Common", "Draconic", "Naga"]
+cr: 21
+traits:
+  - name: "Judge of the Bond"
+    text: "Eyatora knows whether a creature she can see within 120 feet carries the blood of Nagatayora. She will not use Frightful Presence or Hatch-Fire Breath against such a creature unless it has harmed one of her clutch."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the dragon fails a saving throw, it can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +15 to hit, reach 15 ft., one target. *Hit:* 19 (2d10 + 8) piercing damage plus 7 (2d6) fire damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +15 to hit, reach 10 ft., one target. *Hit:* 15 (2d6 + 8) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +15 to hit, reach 20 ft., one target. *Hit:* 17 (2d8 + 8) bludgeoning damage."
+  - name: "Frightful Presence"
+    text: "Each creature of the dragon's choice within 120 feet that is aware of it must succeed on a DC 22 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. On a success or when the effect ends, the creature is immune to the dragon's Frightful Presence for the next 24 hours."
+  - name: "Hatch-Fire Breath (Recharge 5–6)"
+    text: "The dragon exhales the island's fire in a 90-foot cone. Each creature in that area must make a DC 22 Dexterity saving throw, taking 77 (22d6) fire damage on a failed save, or half as much on a success."
+bonusActions:
+  - name: "Rouse the Clutch"
+    text: "One dragon of Eyatora's brood she can see within 120 feet can use its reaction to move up to half its speed and make one melee attack."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The dragon makes a Wisdom (Perception) check."
+  - name: "Tail Attack"
+    text: "The dragon makes a tail attack."
+  - name: "Weigh the Rider (Costs 2 Actions)"
+    text: "Eyatora fixes one creature she can see within 60 feet with her full attention. It must succeed on a DC 20 Wisdom saving throw or be incapacitated until the end of its next turn as she reads it to the soul. A creature of Nagatayora's blood that fails can choose to speak one true sentence about why it came; if she believes it, the effect ends."
+  - name: "Wing Attack (Costs 2 Actions)"
+    text: "The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a DC 23 Dexterity saving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed."
+lairIntro: "On initiative count 20 (losing initiative ties), Eyatora takes a lair action on the hatch-ground of Nagayeshi to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "The Cone Stirs"
+    text: "Magma breaks through the ground at a point the dragon can see within 120 feet. Each creature within 10 feet of that point must succeed on a DC 15 Dexterity saving throw or take 21 (6d6) fire damage. The area stays difficult terrain until initiative count 20 on the next round."
+  - name: "Clutch Wakes"
+    text: "A clutch of eggs splits in the warm ash. Two hatchlings (use pseudodragon statistics, except a target hit by a hatchling's Sting takes an extra 3 (1d6) fire damage instead of making the Constitution saving throw against poison) emerge within 30 feet of Eyatora and act on her initiative count until they leave or die."
+  - name: "Ash Pall"
+    text: "Ash rolls off the cone in a 20-foot-radius sphere centered on a point the dragon can see within 120 feet. The area is heavily obscured until initiative count 20 on the next round, and a creature that starts its turn there must succeed on a DC 15 Constitution saving throw or be unable to speak until the start of its next turn."
+regionalEffects:
+  - name: "Warm Ground"
+    text: "Within 6 miles of the hatch-ground, the soil is warm to the touch in any season, and snow does not lie."
+  - name: "Watched Shores"
+    text: "Eyatora knows when any ship lands on Nagayeshi, and whether anyone aboard carries Nagatayora's blood. Should she die, these regional effects fade over the course of 1d10 days."

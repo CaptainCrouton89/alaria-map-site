@@ -4,7 +4,7 @@ name: "Qovryx"
 entityType: template
 entityCategory: template
 tags: ["playable"]
-blurb: "A gnome in whom the unfinished Deoric command every gnome inherits has surfaced. Its stray power kills kin by accident; some survivors bind themselves into lichdom."
+blurb: "A gnome in whom the unfinished Deoric command every gnome inherits is awake. It sees the future, and careless words near it can kill."
 aliases: ["Prophet Gnome", "Whiteling"]
 relations:
   - { rel: culture, kind: worships, target: "daemon-qhytheryx", note: "fate-sight oracles share via deep-knowledge/hidden-voice aspect" }
@@ -14,31 +14,57 @@ review:
   aiWritten: false
   action: keep
 ---
-Every gnome is born carrying an unfinished command in Deoric, the titans' language. An inscriber wrote its first lines on living flesh and died before they could write the binding that would have ended it, and it has copied itself into every generation since. In most gnomes it stays under the skin and shows only as a knack for magic. The commands of handmagic are separate. A handmagician chooses each one, grinds the titan-bone paste, and inks the rune onto the back of the hand, where it can be read, worked with a gesture, and cut away if it ever needs to be.
+A trapper stands at the edge of a lake with a pale gnome girl beside him, and tells her the ice will hold. It should not hold, so late in the spring, and it does. He walks across and back. When he turns round, his dog is lying dead at the girl's feet.
 
-A Qovryx is the rare gnome in whom the old command comes to the surface before birth. It grows up through the living tissue until it can be read on the body. No needle put it there and no knife can take it out, and no one living knows the lines that would finish it.
+The girl is a Qovryx. She did nothing, and she didn't want the dog to die. She was born with a piece of Deoric inside her. Deoric is the language of commands that the world obeys, and it is always paid for in life. When someone near a Qovryx says a thing and is certain of it, now and then the power in her catches the words and makes them true. Whatever living thing is nearest to her pays for it.
 
-Qovryx are not bred. None is born to another Qovryx, and no two share a bloodline. One appears perhaps once in a generation, in some ordinary family that never had one before and never will again. No one has been able to say why the command surfaces in that one child and never in the parents or siblings, who carry it too. A Qovryx is always a gnome, because only gnomes carry the command.
+### The command in the flesh
 
-An unfinished command does not sit still. It reaches for the conditions that would complete it, the verb hunting across time for its missing noun. Once it has surfaced, that reaching becomes perception. The child sees the futures in which its sentence finally meets the thing that satisfies it. Fate-sight, in plain terms, is the rune reading ahead for its own trigger, and it is the one thing about a Qovryx the wider world covets rather than fears.
+Every gnome is born with the same unfinished Deoric command in the flesh, passed down from the first gnomes. It is like a sentence with a word missing. In most gnomes it stays quiet, and all anyone notices is that they are good at magic. In a Qovryx it is awake. It shows on the skin, where it can be read, and no knife can cut it out. Nobody living knows how it was meant to end.
 
-The alabaster skin, the parchment frames, the eyes drained of color: these are thrift, not the gift showing through. The body is the cheap part, run up quickly around something that was never meant to wear one, and it shows in every brittle bone.
+Qovryx have alabaster skin stretched over gaunt frames, colorless eyes, and bones that break easily. One is born perhaps once in a generation, and nobody knows why it happens to that child.
 
-Flesh cannot hold a Deoric charge cleanly. Only titan blood and titan bone keep an absolute intact; living tissue leaks, and the command leaks with it, always, at every seam. Near a Qovryx, an absolute said aloud in ordinary certainty can catch that leaking charge and bind true. A mother says the fevered girl will not wake. A trapper says the ice will hold. A father says he would give anything for the crying to stop. Deoric costs life, and the cost comes out of the nearest living thing in the room. None of it is deliberate, and none of it is reliable. One household buries three to coincidence in a single winter; another Qovryx lives a long life and kills no one at all. Infants are the worst of it, because an infant cannot choose what it completes.
+A Qovryx also sees the future. The unfinished command is always searching ahead for the moment that would complete it, and the child sees what it finds. A girl of six may know which bridge will fall and in which month, and not know how to make anyone listen.
 
-> The midwife Qethwen took the newborn to the end of the dock before the mother had stopped bleeding, and held it under until it was still. She had buried a brother to a child like this one forty years earlier, the winter her own father wished out loud for quiet and got it. Nobody on that dock had said a wrong thing. That was the reason. A Qovryx does not need you to mean harm. It only needs you to mean it.
+### Growing up
 
-Most households that recognize the signs do what Qethwen did. The colorless eyes, the way a sure word lands too heavily in the room, are enough warning for anyone who has heard the stories, and the child is smothered in its first hours. They do it because the alternative is watching the family die by accident, one offhand sentence at a time, in its own kitchen. Most Qovryx die this way, unnamed and unrecorded.
+The command grows as the child does. When a newborn Qovryx dies, nothing happens. When a grown one dies, the whole command goes off at once and kills everyone near. So the family has to decide early what to do, and in most villages somebody has already told them what is usually done.
 
-The ones who live grow into a single discipline: keeping the sentence from finishing. Completion means discharge, the whole of it at once, and no one nearby survives that. Death is the worst trigger of all, because a dying body fails and lets the command go off whole. So the strong ones refuse to die. A Qovryx who has learned enough of its own grammar can speak the absolute of its own continuance, spend its death as the sacrifice that powers the working, and bind the command from ever closing. It rises as a lich. These are among the finest Deoric workers alive outside the daemons, for a reason no academy can reproduce: a Qovryx learns Deoric by reading the unfinished command on its own skin. The cost is the obvious one. The thing now refusing to die is still carrying the sentence that was always going to kill the room, only now it has the patience and the grammar to choose when.
+> The midwife Qethwen took the newborn to the end of the dock before the mother had stopped bleeding, and held it under until it was still. She had buried a brother to a child like this one forty years earlier, the winter her own father shouted that the house would be quiet by morning, and it was.
 
-Every polity that understands them keeps a policy ready. Most settle on death in the cradle. A few keep a living Qovryx behind a sealed door and a use, and pay wardens to keep the keeping quiet. A free adult is hunted from one coast to the other, and the hunters are seldom wrong to bother.
+Most families who recognize the signs do as Qethwen did, or let someone do it for them. They have heard about households that buried three people in one winter. Other Qovryx have lived for eighty years and never killed anyone, but nobody can tell beforehand which kind a child will be.
 
-The few who survive into adulthood without turning lich sometimes seek the rite of Qhytheryx, the daemon of the called voice. Where the Qipi call into the sinkhole and read what comes back, a Qovryx calls into the gap between what it has seen and what it has not, listening for the shape of its own missing word. The daemon answers. Whether the answer is the word itself or only an echo of the asking, the Qovryx can rarely tell until it has already come true. The rite settles nothing about what they are. It is a way to live beside the sentence, not a way to end it.
+A family who can't bear to do it can send for the Tuk-tuk. These are a few elderly Qovryx who take such children in and raise them, somewhere far from other people. A child there learns to notice when a careless sentence is about to catch, and the grown-ups around it never state as certain a thing that has not happened yet. The old ones sleep in huts a long way from the children. Most of them foresee their own deaths, and when the day is close they walk out alone, so that nobody is near. The Tuk-tuk are hard to find and there are never many of them. The road to them is long, and the child must be kept calm the whole way, among strangers who talk.
+
+### What the world wants from them
+
+Some cultures worship Qovryx as living oracles, building temples around a single one and interpreting everything it says. Others keep them in gilded cages to foretell wars and market prices, with guards who are paid well to be silent. A free one is hunted from coast to coast, by people who want its visions and by people who are afraid of it. Killing it is dangerous, because of what its death does. A sensible hunter uses a bow and stands a long way off.
+
+Most Qovryx learn to speak in riddles and half-truths, not from duplicity but from self-preservation, for a prophecy too clearly spoken is a prophecy that invites intervention.
+
+### Those who refuse to die
+
+A Qovryx learns Deoric by reading the unfinished command on its own skin, in a way no student ever can, and a few use it to become liches. A lich cuts off a piece of its spirit and hides it in an object. When its body is destroyed, it can come back. That saves the Qovryx. It does not save the people around it.
+
+The command is still in its body. Each time somebody destroys that body, the command goes off and kills whoever is standing there. Then a new body forms beside the object, and it lies helpless until someone about as strong as the lich dies close by and it can take their soul and shadow. Adventurers who find the object first have still only solved half of the problem.
+
+### The rite of Qhytheryx
+
+Some grown Qovryx seek out Qhytheryx, the daemon who answers when people call into the dark. The Qipi gnomes call into their sinkholes and listen to what comes back. A Qovryx calls and listens for the word that is missing from its own command. Something always answers. It may be the missing word, or only the Qovryx's own voice coming back, and the Qovryx can't tell which. Nobody knows what the command would do if it were ever finished, so they keep the word to themselves. Many still go, and say that asking makes the waiting easier to live with.
 
 #### Aspects
 - I am a sentence no hand will ever finish
 - Say it like you mean it near me, and you will find you meant it
 
 <!-- author-notes -->
-- A Qovryx carries the unfinished command every gnome inherits (race-gnome). The page had each Qovryx's body writing a new command before birth.
+Every gnome carries the same unfinished command (race-gnome). In a Qovryx it comes to the surface.
+
+The command grows with age. A newborn's death is harmless and a grown Qovryx's death kills everyone near. How far "near" reaches and the age at which a death becomes dangerous are not fixed.
+
+From Silas's notes on this heritage: alabaster skin over gaunt frames, frail bodies, sight of possible futures, extreme rarity, the Tuk-tuk who raise the children, worship as oracles, gilded cages, and riddles spoken from self-preservation. The unfinished Deoric command and everything that follows from it were added to the codex later.
+
+His notes have Qovryx mate about once in a century and have rare children of their own. An earlier version of this entry said they are only ever born to ordinary gnome families. That is not settled, and the entry does not say who their parents are.
+
+The Tuk-tuk here are elderly Qovryx. How they keep their own deaths away from the children is ours. The Tuktuk of Tyvern are turtle-folk with nothing to do with them.
+
+A Qovryx lich follows the ordinary rules for liches: an object that holds a piece of its spirit, and a new living victim's soul and shadow at each return.

@@ -28,19 +28,19 @@ Below the surface the rock is riddled with natural caverns, ancient mines, and t
 
 Before Chimea, the Blood Mountains belonged to the Aureum. These dwarves broke away from their underground kin after an incursion of shadereavers nearly wiped out their population, and they came to depend on sunlight as a defense against the deep. They lit their underground settlements with systems of mirrors and crystal lenses. In time they learned to draw off sunlight as a liquid and store it, and that liquid became central to their religion and their magic.
 
-The Aureum kingdom here lasted more than a thousand years. It was wealthy and well defended, and other dwarven peoples told stories about its mirror-cities. The sun's path moved away from the vaults that fed the light-works. By the time Chimea took the mountains, most of those works had already gone dark.
+The Aureum kingdom here lasted more than a thousand years. It was wealthy and well defended, and other dwarven peoples told stories about its mirror-cities. It ended when Chimea took the mountains.
 
 ### The conquest
 
-The War of Bone between Chimea and Dern ended about two centuries ago with both sides exhausted. It left behind the Boneswamps, where the undead still separate the two countries, and Chimea could no longer expand northward. The Empire turned on the Aureum instead.
+The War of Bone between Chimea and Dern ended around 3,070 SD with both sides exhausted. It filled the Boneswamps with the dead that still separate the two countries, and Chimea could no longer expand northward. The Empire turned on the Aureum instead.
 
-The conquest took eighty years. Chimea controlled the trade routes and used them to squeeze the kingdom's economy. Its diplomats turned the Aureum's allies against them, and from time to time its soldiers attacked. The kingdom fell about a century ago, and by then exhaustion had done as much damage as the fighting. Three generations have passed since then, and the Aureum still count the years.
+The conquest took two centuries. For the first, Chimea was still recovering from the war and did little more than buy up the trade routes. In the second it used those routes to squeeze the kingdom's economy. Its diplomats turned the Aureum's allies against them, and from time to time its soldiers attacked. Then the sun's path drifted off the high crossings where the Aureum caught their light, and most of the mirror-cities went dark. The kingdom fell around 3,276 SD, about a century ago, and by then exhaustion had done as much damage as the fighting. Three generations have passed since then, and the Aureum still count the years.
 
 ### Life under occupation
 
 The conquered dwarves are subjects of the Empire without the rights of citizens. They pay higher taxes, and they may not own a weapon larger than a utility knife. They are also barred from military service, which insults their honor and keeps them from learning to fight. Chimea dismantled their mirror-cities "for safety" and confiscated the crystal lenses for imperial use.
 
-The Aureum resistance is called the Last Lamp. Its members sabotage equipment and collapse tunnels, and imperial officials disappear. Its leader, Orenna, holds Candelum, a hidden hall deep in the range that still has liquid sunlight in storage. The resistance works in independent cells, which pass messages by methods the Empire's Quiet Office has not worked out. Chimea's reprisals are so brutal that the Empire makes martyrs of the rebels faster than it can put down the resistance.
+The Aureum resistance is called the Last Lamp. Its members sabotage equipment and collapse tunnels, and imperial officials disappear. Its leader, Orenna, holds Candelum, a hidden hall deep in the range that still has liquid sunlight in storage, and the rest of the rebellion depends on what she rations out. The resistance works in independent cells, which pass messages by methods the Empire's Quiet Office has not worked out. Chimea's reprisals are so brutal that the Empire makes martyrs of the rebels faster than it can put down the resistance.
 
 ### The Bloodlings
 
@@ -68,7 +68,7 @@ Courangra, Narara, and Boggabilla are smaller mining villages on the lower groun
 
 ### Recent developments
 
-The Empire is in a weaker position than it was. Its colonies in New Chimea are draining money and troops, and Emperor Morrigan's health is failing.
+The Empire is in a weaker position than it was. Its colony of New Chimea is draining money and troops, and Emperor Morrigan's health is failing.
 
 A Bloodling emissary has approached the Imperial Court, the first formal contact in centuries. The emissary offers peace but has not yet said what the Bloodlings want for it. Their oldest families do want the sunlight stored in Candelum, because small, controlled burns from it treat a wasting disease in their blood.
 
@@ -76,10 +76,10 @@ The Aureum are planning a coordinated uprising. Weapons are being smuggled into 
 
 <!-- author-notes -->
 Facts changed in the prose pass:
-- The page dated the conquest 3,070-3,150 SD, which put the fall of the kingdom 226 years ago. chimea.md, ve.md, race-dwarf-aureum.md, ruins-candelum.md and faction-last-lamp.md all give about a century ago, and boneswamps.md puts the War of Bone roughly 200 years ago. The page now follows them and gives no exact years. The conquest still takes eighty years.
+- The conquest is dated 3,070-3,276 SD (was 3,070-3,150). chimea.md, ve.md, race-dwarf-aureum.md, ruins-candelum.md and faction-last-lamp.md all put the fall about a century ago, and boneswamps.md puts the War of Bone roughly 300 years ago. What Chimea did in the first century is made up here.
 - The page said the rebellion had no single leader. faction-last-lamp.md and person-orenna.md give it one, so the cells now belong to the Last Lamp under Orenna.
 - The page put the Deep Warren under the eastern slopes. The map draws Mez at the northeastern end, with the Suki Jungle to the east and Chimea on both sides of the range. It puts Bumbaldry in the foothills and Boggabilla on the coast, so the settlements are no longer all described as deep in the range or on the jungle border.
-- The timing of the loss of light follows race-dwarf-aureum.md, which puts most of the works in darkness by the time of the conquest.
+- The timing of the loss of light follows race-dwarf-aureum.md, which puts most of the works in darkness by the time Chimea took the range.
 
 Possible answers: What does the Bloodling emissary want?
 

@@ -1,0 +1,64 @@
+id: bathemiel-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Bathemiel"
+subtitle: "Gargantuan dragon, lawful neutral"
+defense:
+  ac: 22
+  acSource: "natural armor"
+  hp: 420
+  hitDice: "24d20 + 168"
+  speed: { walk: 0 }
+abilities: { str: 27, dex: 10, con: 25, int: 18, wis: 17, cha: 26 }
+saves: { dex: 6, con: 13, wis: 9, cha: 14 }
+skills: { insight: 9, perception: 15, persuasion: 14 }
+damageImmunities:
+  - "fire"
+conditionImmunities:
+  - "grappled"
+  - "prone"
+  - "restrained"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 25 }
+languages: ["Common", "Draconic", "telepathy 1 mile (sleeping creatures only)"]
+cr: 20
+traits:
+  - name: "Self-Bound"
+    text: "Bathemiel's speed is 0 and can't be increased, and no effect can move it, teleport it, or send it to another plane. The gray chains have AC 25 and can't be damaged, unbound, or dispelled by any force except Bathemiel's own will, which has not bent in an age. If the dragon is reduced to 0 hit points while chained, it doesn't die; it falls unconscious and regains all its hit points at the next dawn."
+  - name: "Dream-Speech"
+    text: "Bathemiel can speak telepathically only to a sleeping creature within 1 mile. The words arrive as requirements, and the creature remembers them exactly on waking."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the dragon fails a saving throw, it can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 19 (2d10 + 8) piercing damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 10 ft., one target. *Hit:* 15 (2d6 + 8) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 20 ft., one target. *Hit:* 17 (2d8 + 8) bludgeoning damage."
+  - name: "Frightful Presence"
+    text: "Each creature of the dragon's choice within 120 feet that is aware of it must succeed on a DC 22 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. On a success or when the effect ends, the creature is immune to the dragon's Frightful Presence for the next 24 hours."
+  - name: "Gilding Breath (Recharge 5–6)"
+    text: "The dragon exhales a burning wind of gold in a 90-foot cone. Each creature in that area must make a DC 21 Constitution saving throw, taking 71 (13d10) fire damage on a failed save, or half as much on a success. Nonmagical objects in the area that aren't being worn or carried turn permanently to gold. A creature that fails the save by 5 or more also has one nonmagical weapon or piece of armor it carries turn to gold (the GM's choice); gold armor drops its wearer's AC by 2 and a gold weapon deals only 1 damage on a hit."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "The dragon makes a Wisdom (Perception) check."
+  - name: "Tail Attack"
+    text: "The dragon makes a tail attack."
+  - name: "Chain Sweep (Costs 2 Actions)"
+    text: "The dragon heaves against its own chains, and the slack lengths scythe across the floor. Each creature within 20 feet of the dragon must succeed on a DC 22 Dexterity saving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked prone."
+lairIntro: "On initiative count 20 (losing initiative ties), Bathemiel takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Golden Floor"
+    text: "The cavern floor in a 20-foot-radius area the dragon can see within 120 feet turns to slick, new gold. The area is difficult terrain, and each creature standing there when it changes must succeed on a DC 15 Dexterity saving throw or fall prone."
+  - name: "The Other Prisoner"
+    text: "Don Vittore Gattorini's voice rises from somewhere in the chains, asking each listener by name to take his place. Each creature within 60 feet of the dragon must succeed on a DC 15 Wisdom saving throw or use its next movement to walk toward the dragon by the most direct safe route."
+  - name: "Warm Stone"
+    text: "Heat climbs through the rock. Each creature in contact with the cavern floor must succeed on a DC 15 Constitution saving throw or take 10 (3d6) fire damage, and anything metal it wears or carries is too hot to hold comfortably until the end of its next turn."
+regionalEffects:
+  - name: "Demands in Sleep"
+    text: "A creature that sleeps in the caverns dreams of a vast amber eye and must succeed on a DC 15 Wisdom saving throw or wake having gained no benefit from the rest. In the city above, only the ruling patrón has the dreams."
+  - name: "The Gilded Itch"
+    text: "In the caverns, a creature that holds gold for an hour feels its own skin stiffening, as every patrón who has used the dragon's gift does. Should Bathemiel die, these regional effects fade over the course of 1d10 days."

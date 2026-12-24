@@ -26,15 +26,15 @@ languages: ["—"]
 cr: 6
 traits:
   - name: "False Shade"
-    text: "A cold dark pools out of the hushbloom to fill a 20-foot radius, which is heavily obscured to every creature except the hushbloom and the things bound to it (wanspits, gloamharrows, gravepalls). The pooled shade is difficult terrain, and nonmagical light brought into it dims to a guttering ring within a few feet."
+    text: "A cold dark pools out of the hushbloom to fill a 20-foot radius, which is heavily obscured to every creature except the hushbloom, wanspits, mirkspecks, gloamharrows and gravepalls. The pooled shade is difficult terrain, and nonmagical light brought into it dims to a guttering ring within a few feet."
   - name: "Shadow-Thinning"
-    text: "A creature other than a malstaric one that starts its turn inside the False Shade must succeed on a DC 14 Constitution saving throw or have its hit point maximum reduced by 5 (1d10) as its own living shadow-strand is drawn down toward the bloom. The reduction lasts until the creature finishes a long rest in full light. A creature whose hit point maximum is reduced to 0 this way dies, its shadow already sunk to Malstaris. This is not undeath and no necromancer reads it; it is the bloom feeding on the strand a body casts."
-  - name: "Rooted in the Thin"
-    text: "While the hushbloom stands on shadow-thinned ground — a Malstaris-bleed, a fresh mass death, a worn place in the strand — it regains 10 hit points at the start of each of its turns. It dies only if it starts its turn with 0 hit points and has taken fire or radiant damage since its last turn. Lift it off the thin ground and the regeneration stops."
+    text: "A living creature that has a shadow of its own and starts its turn inside the False Shade must succeed on a DC 14 Constitution saving throw or have its hit point maximum reduced by 5 (1d10) as the bloom draws out its shadow. A creature that is only resting or passing through, while nobody is attacking the bloom, makes this save once an hour instead. The reduction lasts until the creature finishes a long rest in a well-lit place outside the shade. A long rest in Malstaris counts, although nobody sleeps there. A creature whose hit point maximum is reduced to 0 this way dies, and its body does not rise as an undead. The bloom holds its shadow until the bloom is destroyed, and then the shadow goes on to Malstaris."
+  - name: "Rooted in Thin Ground"
+    text: "While the hushbloom stands in Malstaris, or on ground where Malstaris lies close under the surface, it regains 10 hit points at the start of each of its turns. While it is there it dies only if it starts its turn with 0 hit points and has taken fire or radiant damage since its last turn. Anywhere else it doesn't regenerate and dies at 0 hit points. Ordinary daylight fades out in the False Shade and does no harm. If sunlight is turned onto the stem with a mirror or made there by a spell, the hushbloom takes 10 radiant damage at the start of each of its turns and doesn't regain hit points that turn."
   - name: "Mindless"
-    text: "The hushbloom is a substrate, not a will. It cannot be reasoned with, frightened, charmed, or commanded, and it has no agenda beyond growing toward the next death."
+    text: "The hushbloom has no thoughts or wishes. It can't be reasoned with or commanded."
 actions:
   - name: "Fruiting Lash"
     text: "*Melee Weapon Attack:* +4 to hit, reach 10 ft., one target. *Hit:* 8 (2d6 + 1) cold damage, and the bloom may drag the target 5 feet toward itself if the target is Large or smaller."
   - name: "Spore Burst (Recharge 5–6)"
-    text: "The hushbloom voids a cloud of secret-shade spores in a 15-foot radius. Each creature there must make a DC 14 Constitution saving throw, taking 14 (4d6) cold damage and being blinded until the end of its next turn on a failure, or half damage and no blindness on a success."
+    text: "The hushbloom voids a cloud of freezing spores in a 15-foot radius. Each creature there must make a DC 14 Constitution saving throw, taking 14 (4d6) cold damage and being blinded until the end of its next turn on a failure, or half damage and no blindness on a success."

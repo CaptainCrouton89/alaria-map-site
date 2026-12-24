@@ -1,0 +1,70 @@
+id: issoroth-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Forest around Starfall Pool"
+subtitle: "Gargantuan plant (animated terrain), unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 297
+  hitDice: "18d20 + 108"
+  speed: { walk: 0 }
+abilities: { str: 20, dex: 8, con: 22, int: 20, wis: 24, cha: 18 }
+saves: { int: 10, wis: 12, cha: 9 }
+skills: { perception: 17, insight: 12 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "psychic"
+conditionImmunities:
+  - "blinded"
+  - "charmed"
+  - "deafened"
+  - "frightened"
+  - "prone"
+senses: { blindsight: 120, truesight: 120, passivePerception: 27 }
+languages: ["telepathy 1 mile (speaks only through the minds it routes)"]
+cr: 15
+traits:
+  - name: "Living Terrain"
+    text: "These statistics apply only to the spiral trees and ultraviolet fungus within 120 feet of Starfall pool. Measure ranges from the pool unless stated otherwise. Damage and effects on the forest never harm or kill Issoroth. Each spiral root it attacks with rises from any point within 120 feet of the pool."
+  - name: "Reassembly"
+    text: "The forest regains 20 hit points at the start of its turn if it has at least 1 hit point. If it takes fire damage, this trait doesn't function at the start of its next turn."
+  - name: "Not a Death"
+    text: "At 0 hit points the forest withers, releasing all grappled and charmed creatures. Its actions and lair actions cease for 1d10 years, after which it regrows at full hit points. Issoroth survives."
+  - name: "Foreknowledge"
+    text: "The forest can't be surprised, and attack rolls against it can't have advantage. It already stands in the next few minutes."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the forest fails a saving throw, it can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "The forest makes two Spiral Root attacks and uses Psychic Static or Route if available."
+  - name: "Spiral Root"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 20 ft. from a point within 120 feet of the pool, one target. *Hit:* 18 (3d8 + 5) bludgeoning damage, and the target is grappled (escape DC 18). Until the grapple ends, the target is restrained."
+  - name: "Psychic Static"
+    text: "Each creature of Issoroth's choice within 60 feet of a spiral root must make a DC 20 Intelligence saving throw, taking 33 (6d10) psychic damage on a failed save, or half as much on a success. A creature that fails can't maintain concentration on a spell until the end of its next turn."
+  - name: "Route (Recharge 5–6)"
+    text: "One creature Issoroth can sense within 120 feet must succeed on a DC 20 Wisdom saving throw or be charmed for 1 minute. While charmed, the creature is a place Issoroth thinks: on its turn it moves and attacks as Issoroth directs, and it answers questions a moment before they are asked. The creature repeats the save at the end of each of its turns, and it has advantage on the save if it took fire damage since its last turn. Each time a creature fails this save, it gains one level of the Velathi adaptation the GM tracks between sessions."
+legendaryCount: 3
+legendary:
+  - name: "Root"
+    text: "The forest makes one Spiral Root attack."
+  - name: "Early Answer"
+    text: "One creature within 120 feet must succeed on a DC 20 Wisdom saving throw or lose its reaction until the start of its next turn, as its shadow moves before it does."
+  - name: "Static (Costs 2 Actions)"
+    text: "The forest uses Psychic Static."
+lairIntro: "On initiative count 20 (losing initiative ties), the forest takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Spiral Growth"
+    text: "Spiral trees heave up through a 20-foot-radius area within 120 feet. The area becomes difficult terrain, and each creature in it must succeed on a DC 15 Strength saving throw or be restrained until initiative count 20 on the next round."
+  - name: "Wrong Light"
+    text: "The fungus floods a 30-foot cube within 120 feet with ultraviolet glare. Each creature in it must succeed on a DC 15 Constitution saving throw or be blinded until the end of its next turn. Velathi and creatures currently charmed by Issoroth are unaffected."
+  - name: "The Shadow Goes First"
+    text: "The shadow of one creature within 120 feet moves before it does. The creature must succeed on a DC 15 Wisdom saving throw or move up to half its speed in a direction the GM chooses."
+regionalEffects:
+  - name: "The Spreading Edge"
+    text: "The whole Veluminante is Issoroth's tissue. Deer move without sound, insects pulse like an upside-down sky, and spiral growth spreads a little farther west and south each decade."
+  - name: "Adaptation"
+    text: "A creature that finishes a long rest within 1 mile of the pool must succeed on a DC 15 Wisdom saving throw or gain one level of Velathi adaptation: darkvision 30 feet at first, then flashes of foreknowledge, then a shadow that moves on its own. The levels do not reset between sessions."
+  - name: "Dull Spellbooks"
+    text: "Within 1 mile of the pool, a creature that prepares spells after a long rest must succeed on a DC 15 Intelligence saving throw or prepare one fewer spell than normal. If the forest withers, these effects recede over 1d10 days and return as it regrows."

@@ -2,13 +2,13 @@
 id: "creature-strayrune"
 name: "Strayrune"
 entityType: creature
-blurb: "A corridor-hunter of Zylogmus that erases its prey's memory of the route, walking victims in circles through halls they cannot remember until it takes them."
+blurb: "A corridor-hunter of Zylogmus that makes its prey forget the route, so that they walk in circles through halls they can't remember until it takes them."
 tags: ["creature", "zylogmus", "mind-psychic", "skirmisher", "predator"]
 weight: standard
 atmosphere: cursed
 relations:
   - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "endemic to the long blind galleries of the labyrinth, where one passage looks exactly like the last and a lost traveller is already most of the way to dead" }
-  - { rel: cosmology, kind: attunedTo, target: "magic-psy-magic", note: "it presses on the thought-current to suppress a victim's memory of where they are; it works the Psywinds, not true names" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-psy-magic", note: "it presses on the current of thought to hold down a victim's memory of the route" }
 role: skirmisher
 statblocks:
   - { id: strayrune-dnd5e, system: dnd5e, label: "Standard", cr: 2 }
@@ -16,40 +16,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A strayrune is a corridor-hunter that misplaces its prey. It haunts the long blind galleries of Zylogmus Eternus, the stretches where the gravity tips from hall to hall and every passage looks like the last, and it kills by a single trick: it eats your memory of the way you came. A thing that can do that does not need to be faster than you. It only needs you to stop being able to leave.
+A party in the long galleries of Zylogmus Eternus is attacked by something that cuts one of them and runs. They decide to go back, and find that none of them can remember which way they came in. The thing that cut them is a strayrune. It makes its prey forget the route, and then it follows them while they wander.
 
 ### Running the halls
 
-It is a lean, long-limbed thing built for the walls and the ceiling as much as the floor, and in a labyrinth where down is a local opinion it runs every surface at a sprint. It does not stand and trade blows. It rushes out of a dark seam, rakes once, and is gone round the bend before your weight has shifted — and what it leaves behind is worse than the cut. Each strike pares away your recollection of the route: the turns taken, the door you entered by, the count of halls at your back. A party struck a few times can no longer retrace a single step. They press on, certain the way out lies ahead, and the strayrune walks them — herding from the dark, closing one passage and opening another in their minds — until the same junction comes round a third time and someone starts to scream. Then it takes them from behind, one at a time, in corridors they have already walked and cannot remember walking.
+It is lean and long-limbed, and it runs on walls and ceilings as easily as on floors. The direction of gravity changes from hall to hall in the labyrinth, and that never slows it down. It rushes out of the dark, rakes someone once, and is around the corner before they can hit back.
 
-### What comes back
+Then it presses on their minds from a short way off, one person at a time. Each of them loses the last hour of the route: the turns they took, and the door they came in by. They still know who they are and why they came. They walk on, and because they can't tell that they have been in a corridor before, they go around in circles. The strayrune keeps close and waits for them to tire or split up. It takes the one at the back first.
 
-The mercy, such as it is, runs on the creature's own appetite. A strayrune holds the route suppressed only while it is working you, pressing on the memory the way a thumb presses a bruise. Kill it, or break far enough from its hunting-reach, and the way back surfaces again over the next hour — the turns return, the door, the tally of halls — and a survivor walks out on memory that an hour before was simply gone. That is the whole of the cure, and it is a hard one to reach, because the thing has arranged that you cannot find the door, and the fight happens in the dark, on every surface at once, against a hunter that is never where it just was. Against it, a marked line that can be followed by hand matters more than memory, because memory is the thing it can reach.
+### Getting the memory back
 
+The memory isn't destroyed. The strayrune holds it down, and it has to stay near its victims to do that. If it is killed, the route comes back to them over the next hour. The same thing happens over the first hour after they get away from it, but that is hard to do when they don't know the way out.
+
+Experienced crews tie a cord at the entrance and pay it out behind them, so that they can follow it back whatever they have forgotten. A strayrune that has met such crews before will bite through the cord. The person at the back keeps a hand on it and shouts if it goes slack.
 
 ### Hooks
 
-*The chalk that lies.* A delving company marks its route in chalk against exactly this danger, and the marks have started leading them wrong — arrows doubled back on themselves, tallies that do not match the halls. A strayrune has worked out that the party trusts the wall over its own heads, and it has been smudging and redrawing the chalk between sightings, so that even the memory-proof trail now circles. They need someone who can hold the true way without writing it down, before the thing picks them off inside their own map.
+*The chalk that lies.* A delving company marks its route in chalk against exactly this danger, and the marks have started leading them wrong. Some arrows point back the way they came. A strayrune has noticed that they look at the wall before each turn, and it has been smudging the chalk and scratching marks of its own. Seven people are still inside. Someone has to go in and find them without relying on the chalk.
 
-*The guide who forgot the trade.* A corridor-settlement's best wayfinder hires out to lead crews through a bad stretch, and lately he comes back without the crews — and without any memory of having lost them. He is no traitor. A strayrune has been grazing his route-sense on every passage, and each time he believes, sincerely, that the party simply fell behind. The settlement wants to know why their guide has turned deadly before they have to stop sending him out, and the answer waits in the dark stretch he can no longer remember walking.
+*The guide who forgot the trade.* A corridor-settlement's best wayfinder hires out to lead crews through a bad stretch, and lately he comes back without the crews. He says each time that they fell behind, and he believes it. A strayrune takes his memory of the way, and he loses sight of the crew while he wanders. It lets him go, because he always comes back with more people. By the time he remembers the route he is alone outside. He owes money and has no other trade, so he goes on taking the work. The families of the last crew think he is selling them to somebody, and they want him burned.
 
-*The hall that eats patrols.* A faction holding a quarter of the maze keeps losing watch-patrols in one disused gallery, always the same one, the few survivors babbling that they walked it for hours though it runs fifty paces end to end. The faction assumes a hidden shaft or a dropped floor and sends more. There is no shaft. There is a strayrune that has claimed the gallery, and a growing heap of the patrols it has walked in circles and taken, and the next squad sent in blind will simply add to it.
+*The hall that eats patrols.* A faction holding a quarter of the maze keeps losing watch-patrols in one disused gallery, always the same one, the few survivors babbling that they walked it for hours though it runs fifty paces end to end. The faction assumes a hidden shaft or a dropped floor and sends more. There is no shaft. A strayrune lives there, and the bodies are in a side passage. An hour after they got out, the survivors all remembered passing it, but none of them had looked inside. The next patrol goes in tomorrow.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+The strayrune affects memory of a route and nothing else. It does not touch names or identity, and nothing is lost for good.
 
-WHAT IT IS / ROLE. B5-2 of Wave 9 Batch 5, CR 2 skirmisher, standard weight, rung 2 of the batch's losing-memory → trapped-in-memory spectrum. A fast hit-and-fade corridor predator that hunts by erasing the prey's memory of the ROUTE, so victims circle and are picked off. Skirmisher kit: Runs Every Surface + Fade (Dash/Disengage bonus action) for mobility; Sever the Trail (Recharge) is the signature route-erasure; Erased Wake makes the navigation-loss mechanical.
+*The chalk that lies:* the seven are together and unhurt, in a storeroom forty paces from the entrance.
 
-CANON. Works the Psywinds (magic-psy-magic): it suppresses the thought-current's hold on a memory of place. Explicitly NOT a true-name worker — that is the dedup axis with namequench and keeps me clear of the collision-13's owned mechanics. NOT undead (not raised as a disclaimer — strayrune is plainly a beast/aberration; the "not undead" note is rotated onto grafttome where a reader might reach for a necromancer). No daemon, no new strand, no claim on the death-grid.
+*The guide who forgot the trade:* the strayrune does not plan this the way a person would. It has learned that people come when he does.
 
-RESOLUTION BEAT = NONE of the four banned beats. The route-memory is SUPPRESSED while the strayrune lives and SURFACES on its own once the creature dies or the victim leaves its reach (over ~1 hour) — a cure, but not a rescue-CLOCK (no "recover the victim in time or it's permanent"; nothing is permanently taken), not disgorge-on-death, not self-renew-from-the-dead, not corpse-seeds-next. Deliberately distinct from driftglyph's PERMANENT single-memory loss (scale + permanence contrast woven into §"What comes back").
-
-DEDUP / "WHAT IT IS NOT" (required, in-body §"Not the namequench"): vs creature-namequench (CR13 leader true-name court). Axis: namequench loops via IDENTITY/true-names (holds who-you-are, social/navigational chains); the strayrune loops via simple AMNESIA of PLACE (where-you-are), holds no names, seizes no identity. "Eats your sense of where, never your sense of who." States the practical consequence (against namequench keep names unshared; against the strayrune that does nothing — keep a hand-followed line). This is the brief's required Strayrune-NOT-namequench paragraph.
-
-CROSS-LINK (spectrum rung 2): references driftglyph DOWN the scale (permanent single-memory vs suppressed whole-route). Grafttome (rung 3) references the strayrune UP from its side (erase vs overwrite).
-
-EDGES (two, one direction; reverses compute): culture/originatedIn → region-zylogmus-eternus (verified) + cosmology/attunedTo → magic-psy-magic (verified). Both load-bearing (endemic home / the thought-current it presses on). Neither reverse authored.
-
-NAME. "Strayrune" — stray (to wander off the path; to be led astray) + -rune (an inscribed/fixed mark = the route it unmarks from your memory). Head `-rune` locked in both ledgers under W9 Batch 5; grep-0 prior; no sibling Wave-9 clash; not retired/at-2. Slug + stat id grep-clean.
-
-VOICE/STRUCTURE. Definitional opener (NOT "A creature that…"). Section order: hunt → cure → dedup → hooks (varied from driftglyph's header-less footnote and from grafttome's hunt → dedup → cure order, so the five do not march in lockstep). Straight quotes, no bold, burstiness, no rule-of-three (checked the route-loss lists — broke parallel triples with varied connectors), hooks as italic titles, quest-givers unnamed. STATBLOCK computed by hand; statlint clean.
+*The hall that eats patrols:* the faction's captain has read the survivors' reports and knows that something is alive in there. She has told her superiors that it is a shaft, because she was the one who ordered the first three patrols in.

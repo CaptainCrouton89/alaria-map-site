@@ -2,7 +2,7 @@
 id: "3025"
 name: "Crocodile Coast"
 entityType: water
-blurb: "The eastern shore of Phirexes, where the Whispering Mangroves give way to open water and the mists finally thin enough to see the horizon."
+blurb: "The eastern shore of Phirexes, where the swamps give way to open water and the mists finally thin enough to see the horizon."
 coordinates: [361, 292]
 zoomLevel: 3
 tags: ["coast", "geography", "emerald coast"]
@@ -10,9 +10,9 @@ sources: ["all_sections_formatted/Rimihuica.md#L4824"]
 relations:
   - { rel: spatial, kind: within, target: "3087" }
 ---
-The eastern shore of Phirexes, where the Whispering Mangroves give way to open water and the mists finally thin enough to see the horizon. The name is not metaphorical—the waters here teem with saltwater crocodiles of monstrous size, some fog-touched into something worse than mere predators, all of them hungry.
+The eastern shore of Phirexes, where the swamps give way to open water and the mists finally thin enough to see the horizon. The name is not metaphorical—the waters here teem with saltwater crocodiles of monstrous size, some fog-touched into something worse than mere predators, all of them hungry.
 
-The Crocodile Coast is technically unclaimed territory. Queen Phendexelas considers it part of her domain but has never bothered to enforce control over waters that kill anyone who enters them. The jungle nations to the north avoid it. Even the pirates of the Sea of Seven Snakes give this coastline a wide berth. It is a no-man's-land of fog and scales and bones.
+The Crocodile Coast is technically unclaimed territory. Queen Phendexelas considers it part of her domain but has never bothered to enforce control over waters that kill anyone who enters them. The jungle nations to the west avoid it. Even the pirates of the Sea of Seven Snakes give this coastline a wide berth. It is a no-man's-land of fog and scales and bones.
 
 #### The Waters
 
@@ -28,9 +28,9 @@ Salvage operations are theoretically possible. The wrecks contain trade goods, w
 
 #### The Smuggler's Routes
 
-Despite the danger—or because of it—the Crocodile Coast is the only reliable way to move goods in and out of Phirexes without the queen's knowledge. A network of smugglers, mostly operating from Vystrilik and the Greenwater Isles, have mapped passages through the waters that are merely suicidal rather than certain death.
+Despite the danger—or because of it—the Crocodile Coast is one of two ways to move goods in and out of Phirexes without the queen's knowledge. The other is through the Whispering Mangroves, at the far western end of the southern shore. A network of smugglers, mostly operating from Vystrilik and the Greenwater Isles, have mapped passages through the waters that are merely suicidal rather than certain death.
 
-These smugglers supply the Dengar refugees hiding in Old One's Wood with medicine, food, and news of the outside world. They also extract the occasional escapee who's made it through the Whispering Mangroves—usually sick with fog-binding withdrawal, always traumatized, but alive. The smugglers charge exorbitant fees, but they're the only game in town.
+These smugglers supply the Dengar refugees hiding in Old One's Wood with food and news of the outside world. They also extract the occasional escapee who's made it across the eastern swamps—usually sick with fog-binding withdrawal, always traumatized, but alive. The smugglers charge exorbitant fees, and few of the refugees have another choice.
 
 The routes change constantly. What was safe passage last month might be a crocodile breeding ground this month. The smugglers maintain their knowledge through a combination of magical scrying, bribed spirits, and sheer bloody-minded experience. They lose ships regularly. They keep coming back because the profits are worth it, and because some of them have personal reasons to hate Queen Phendexelas.
 
@@ -40,4 +40,4 @@ Along certain stretches of the coast, the tides wash up the remains of the croco
 
 The Dengar consider the bone beaches sacred in a grim sort of way. Before the queen came, they would make pilgrimages here to honor those taken by the sea. Now, the beaches are where refugees sometimes hold funerals for those who didn't survive the escape attempt—burning effigies when they have no bodies to bury.
 
-Some say the bones whisper at night, adding their voices to the Whispering Mangroves' chorus. Others say that's just the wind through empty skulls. The distinction may not matter.
+Smugglers say the bones whisper at night, as the trees do in the Whispering Mangroves. It might be the wind through empty skulls. The distinction may not matter.

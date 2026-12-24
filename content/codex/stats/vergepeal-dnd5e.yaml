@@ -28,9 +28,9 @@ traits:
   - name: "Swarm"
     text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny aberration. The swarm can't regain hit points or gain temporary hit points."
   - name: "Peal of Summons"
-    text: "A creature branded or Unsanctified within 30 feet of the swarm can't hide or benefit from being unseen, and the custodians know its location. If the swarm is deafened or in a silenced area, this trait fails."
+    text: "A creature branded or Unsanctified within 30 feet of the swarm can't hide or benefit from being unseen, and the sanctuary's keepers know its location. If the swarm is deafened or in a silenced area, this trait fails."
   - name: "Drawn to the Marked"
-    text: "The swarm knows the direction to the nearest branded or Unsanctified creature within 300 feet and moves toward it by the shortest open route."
+    text: "The swarm knows the direction to the nearest branded or Unsanctified creature within 300 feet and moves toward it by the shortest open route. If the swarm is deafened or in a silenced area, this trait fails."
 actions:
   - name: "Tolling Bites"
     text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 7 (2d6) piercing damage, or 3 (1d6) if the swarm has half its hit points or fewer."

@@ -1,0 +1,43 @@
+id: star-hag-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Star Hag"
+subtitle: "Medium fey, neutral evil"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 84
+  hitDice: "13d8 + 26"
+  speed: { walk: 30 }
+abilities: { str: 14, dex: 12, con: 14, int: 15, wis: 18, cha: 16 }
+saves: { wis: 7, cha: 6 }
+skills: { arcana: 5, insight: 7, perception: 7, stealth: 4 }
+damageResistances:
+  - "psychic, radiant"
+senses: { darkvision: 120, passivePerception: 17 }
+languages: ["Common"]
+cr: 5
+traits:
+  - name: "Read the Heavens"
+    text: "While under an open night sky, the hag can't be surprised and has advantage on initiative rolls. Under a roof or by day she loses this trait."
+  - name: "Starlight in the Blood"
+    text: "The hag's eyes shed dim light in a 10-foot radius. Her eyes, claws, and spirit are prized as magical components, and anyone who tries to take them while she lives provokes her full fury."
+  - name: "Innate Spellcasting"
+    text: |
+      The hag's innate spellcasting ability is Wisdom (spell save DC 15, +7 to hit with spell attacks). She can innately cast the following spells, requiring no material components:
+
+      - At will: *dancing lights*, *minor illusion*
+      - 2/day each: *augury*, *faerie fire*
+      - 1/day each: *divination*, *hypnotic pattern*
+actions:
+  - name: "Multiattack"
+    text: "The hag makes two attacks, using Claws or Starlit Gaze in any combination."
+  - name: "Claws"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) slashing damage."
+  - name: "Starlit Gaze"
+    text: "*Ranged Spell Attack:* +7 to hit, range 120 ft., one target. *Hit:* 13 (3d8) radiant damage."
+  - name: "Soul Pierce (Recharge 5–6)"
+    text: "The hag fixes her gaze on one creature she can see within 30 feet. The target must make a DC 15 Charisma saving throw, taking 21 (6d6) psychic damage on a failed save, or half as much on a successful one. Hit points lost to this damage can be regained only through magical healing or after a full week of rest."
+reactions:
+  - name: "Foreseen"
+    text: "When a creature the hag can see targets her with an attack, she imposes disadvantage on that attack roll. She can't use this reaction again until she finishes a short or long rest."

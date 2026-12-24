@@ -1,0 +1,35 @@
+id: shin-keth-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Shin-keth"
+subtitle: "Large monstrosity (gnoll), chaotic evil"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 119
+  hitDice: "14d10 + 42"
+  speed: { walk: 40 }
+abilities: { str: 20, dex: 16, con: 16, int: 7, wis: 12, cha: 8 }
+skills: { perception: 4, stealth: 9 }
+senses: { darkvision: 120, passivePerception: 14 }
+languages: ["—"]
+cr: 5
+traits:
+  - name: "Shadow-Born"
+    text: "Magical darkness doesn't impede the Shin-keth's darkvision."
+  - name: "Rampage"
+    text: "When the Shin-keth reduces a creature to 0 hit points with a melee attack on its turn, it can take a bonus action to move up to half its speed and make a bite attack."
+  - name: "Out of the Dark"
+    text: "If the Shin-keth used Pour Into Shadow this turn, its first hit this turn deals an extra 7 (2d6) damage of the attack's type."
+actions:
+  - name: "Multiattack"
+    text: "The Shin-keth makes two attacks: one with its bite and one with its claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 14 (2d8 + 5) piercing damage."
+  - name: "Claws"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 9 (1d8 + 5) slashing damage."
+  - name: "Thicken the Shadow (Recharge 5–6)"
+    text: "The Shin-keth pulls Vulus darkness close around itself. For 1 minute, bright light within 20 feet of it becomes dim light and dim light becomes darkness; the area moves with the Shin-keth. Magical light from a spell of 3rd level or higher is unaffected."
+bonusActions:
+  - name: "Pour Into Shadow"
+    text: "While standing in dim light or darkness, the Shin-keth steps into the darkness layer and reappears in an unoccupied space of dim light or darkness it can see within 30 feet. It can't use this if it is in bright light or if every space it could reach is brightly lit, so a party that keeps the field lit pins it to plain running."

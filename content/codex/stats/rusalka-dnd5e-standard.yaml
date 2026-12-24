@@ -1,0 +1,31 @@
+id: rusalka-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Rusalka"
+subtitle: "Medium fey (shapechanger), neutral evil"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 38
+  hitDice: "7d8 + 7"
+  speed: { walk: 30, swim: 15 }
+abilities: { str: 12, dex: 15, con: 12, int: 12, wis: 14, cha: 16 }
+skills: { deception: 7, insight: 4, stealth: 4 }
+senses: { darkvision: 60, passivePerception: 12 }
+languages: ["Common", "Sylvan"]
+cr: 1
+traits:
+  - name: "Amphibious"
+    text: "The rusalka can breathe air and water, and suffers no penalty to attack rolls or ability checks underwater."
+  - name: "Flesh-Starved"
+    text: "A rusalka can't eat ordinary food. If she hasn't eaten humanoid flesh in the past week, she has vulnerability to bludgeoning, piercing, and slashing damage."
+actions:
+  - name: "Multiattack"
+    text: "The rusalka makes two claw attacks."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) slashing damage. If the target is a Medium or smaller creature in water, it is grappled (escape DC 12) and dragged under; a grappled target can't breathe unless it can breathe water."
+  - name: "Heart's Mirror"
+    text: "The rusalka looks into one humanoid she can see within 30 feet and becomes the shape it most desires. The target must succeed on a DC 13 Wisdom saving throw or be charmed for 1 minute. While charmed, it moves toward the rusalka by the most direct route each turn, even into deep water, and doesn't avoid danger on the way. It repeats the saving throw whenever it takes damage and at the end of each of its turns, ending the effect on a success. Only one creature can be charmed this way at a time."
+bonusActions:
+  - name: "Change Shape"
+    text: "The rusalka takes on the appearance of any female humanoid, or returns to her true form. Her statistics don't change."

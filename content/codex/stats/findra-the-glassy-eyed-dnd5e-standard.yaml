@@ -1,0 +1,71 @@
+id: findra-the-glassy-eyed-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Findra, the Glassy Eyed"
+subtitle: "Huge dragon (Force), neutral evil"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 207
+  hitDice: "18d12 + 90"
+  speed: { walk: 40, fly: 80, swim: 40 }
+abilities: { str: 23, dex: 16, con: 21, int: 16, wis: 15, cha: 17 }
+saves: { dex: 8, con: 10, wis: 7, cha: 8 }
+skills: { perception: 12, stealth: 13, insight: 7 }
+damageImmunities:
+  - "force"
+conditionImmunities:
+  - "blinded"
+senses: { blindsight: 120, tremorsense: 300, passivePerception: 22 }
+languages: ["Common", "Draconic"]
+cr: 15
+traits:
+  - name: "Resonance Spheres"
+    text: "Findra has no sight. She perceives through blindsight and tremorsense only, and illusions that have no physical substance do not affect her. She can't read and can't tell colors apart. Through the leyline she also senses footfalls and heartbeats out to 2 miles, enough to know that something is coming and where it moves, but not who it is, and not enough to target it."
+  - name: "Overloaded Glass"
+    text: "If Findra takes 20 or more thunder damage in a single turn, the spheres ring out of tune: her blindsight and tremorsense drop to 30 feet until the end of her next turn, and she is effectively blind beyond that range."
+  - name: "Stone Stillness"
+    text: "While Findra remains motionless, she stills her own breath and heartbeat and is indistinguishable from a ridge of volcanic rock. A creature that hasn't seen her move must succeed on a DC 21 Intelligence (Investigation) check to tell her apart from stone. If she attacks from this stillness, she has advantage on attack rolls until the end of her turn."
+  - name: "Amphibious"
+    text: "Findra can breathe air and water; the mouth of her lair floods at high tide."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Findra fails a saving throw, she can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "Findra can use her Frightful Presence. She then makes three attacks: one with her bite and two with her claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one target. *Hit:* 17 (2d10 + 6) piercing damage plus 4 (1d8) force damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 5 ft., one target. *Hit:* 13 (2d6 + 6) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 15 ft., one target. *Hit:* 15 (2d8 + 6) bludgeoning damage."
+  - name: "Frightful Presence"
+    text: "Each creature of Findra's choice within 120 feet of her and aware of her must succeed on a DC 16 Wisdom saving throw or become frightened for 1 minute, the glass in her sockets humming at the pitch of the creature's own pulse. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to Findra's Frightful Presence for the next 24 hours."
+  - name: "Kinetic Lance (Recharge 5–6)"
+    text: "Findra compresses the air before her jaws and releases it as a 90-foot line that is 5 feet wide. Each creature in that line must make a DC 18 Dexterity saving throw, taking 55 (10d10) force damage on a failed save, or half as much on a successful one. A creature that fails is also pushed 15 feet away from Findra."
+reactions:
+  - name: "Felt It Coming"
+    text: "When a creature Findra can perceive makes an attack roll against her, she reads the shift of its weight and breath and adds 4 to her AC against that attack. She can't use this reaction while Overloaded Glass is in effect."
+legendaryCount: 3
+legendary:
+  - name: "Listen"
+    text: "Findra makes a Wisdom (Perception) check."
+  - name: "Tail Attack"
+    text: "Findra makes a tail attack."
+  - name: "Thrown Debris (Costs 2 Actions)"
+    text: "Findra flicks a loose stone or shard of salvage to lethal speed at one creature she can perceive. *Ranged Weapon Attack:* +11 to hit, range 120 ft., one target. *Hit:* 22 (4d10) force damage."
+  - name: "Gravity Knot (Costs 3 Actions)"
+    text: "Findra folds the leyline around a point she can perceive within 90 feet. Each creature within 15 feet of that point must succeed on a DC 19 Strength saving throw or be pulled to the nearest unoccupied space beside the point and knocked prone. The area is difficult terrain until the start of Findra's next turn."
+lairIntro: "On initiative count 20 (losing initiative ties), Findra takes a lair action to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Chime Storm"
+    text: "Every hanging crystal and taut cable in the Resonance Chamber rings at once. Each creature other than Findra within the lair must succeed on a DC 15 Constitution saving throw or be deafened until initiative count 20 on the next round. A creature that fails can't maintain concentration on a spell until that time."
+  - name: "Pendulum Swing"
+    text: "Findra sets a salvaged ship's pendulum or a slab of obsidian swinging. One creature she can perceive within 60 feet must succeed on a DC 15 Dexterity saving throw or take 10 (3d6) bludgeoning damage and be knocked prone."
+  - name: "Tide Through the Tubes"
+    text: "Seawater surges up the volcanic tubes. A 20-foot-radius area centered on a point Findra can perceive becomes difficult terrain until initiative count 20 on the next round, and each creature in it that is not swimming must succeed on a DC 15 Strength saving throw or be pushed 10 feet in a direction Findra chooses."
+regionalEffects:
+  - name: "Every Footfall Counted"
+    text: "Findra knows when any creature larger than a cat lands on Glassback or moves within 2 miles of her lair, though not who it is. Stealth checks made to avoid her notice in this region automatically fail."
+  - name: "Restless Ground"
+    text: "Loose stones, tools and rigging within 1 mile of the lair never quite settle. Pendulums swing without a push, and the Force leyline makes Strength checks to hold anything steady on the island's eastern shore difficult (disadvantage). Should Findra die, these regional effects fade over the course of 1d10 days."

@@ -1,0 +1,44 @@
+id: ven-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ven"
+subtitle: "Medium aberration (bound spirit), neutral"
+defense:
+  ac: 12
+  hp: 22
+  hitDice: "5d8"
+  speed: { walk: 0, fly: 30, hover: true }
+abilities: { str: 1, dex: 14, con: 10, int: 14, wis: 16, cha: 15 }
+skills: { deception: 6, history: 4, insight: 7 }
+damageResistances:
+  - "acid, cold, fire, lightning, thunder"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "necrotic, poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["the languages it knew in life"]
+cr: 1
+traits:
+  - name: "Bound to the Jar"
+    text: "The Ven can't move more than 30 feet from its jar, and returns into it when its owner commands. The jar is a Tiny object with AC 13 and 5 hit points; the Ven has no physical form and can't damage it. If the jar is broken, the Ven is released and leaves within 1 round, owing nothing to anyone."
+  - name: "Incorporeal Movement"
+    text: "The Ven can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+  - name: "Retreat to the Jar"
+    text: "If the Ven drops to 0 hit points while its jar is intact, it reforms inside the jar after 1 hour with all its hit points."
+  - name: "Advisor"
+    text: "The Ven remembers everything it knew in life and everything said near its jar since. Its owner can use an action to ask it one question; the Ven must answer truthfully unless the answer could lead someone to break the jar, in which case it may shade the truth."
+  - name: "Not Undead"
+    text: "The Ven is a dead person's spirit held in the living world, and not an undead. Effects that turn, rebuke or control undead don't affect it."
+actions:
+  - name: "Chill Touch"
+    text: "*Melee Spell Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 9 (2d6 + 2) cold damage."
+  - name: "Coax (1/Day)"
+    text: "The Ven speaks to one creature it can see within 30 feet, which must succeed on a DC 13 Wisdom saving throw or be charmed by the Ven until the end of its next turn. While charmed, the creature believes the jar is cracked, cursed, or about to be stolen, and uses its action to pick the jar up and throw it down. The Ven's owner has advantage on the save. Owners who know about this lock the jar away before they talk to the Ven."

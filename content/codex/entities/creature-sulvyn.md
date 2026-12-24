@@ -11,6 +11,9 @@ relations:
 review:
   aiWritten: false
   action: keep
+role: skirmisher
+statblocks:
+  - { id: sulvyn-dnd5e-standard, system: dnd5e, label: "Standard", cr: 1 }
 ---
 A sulvyn is less a creature than a thing the open sky does now and then. High above any ground a person could stand on, where the air layer presses closest to the world, the ambient field of Sulus sometimes gathers itself into a coherent shape and moves as though it meant to. For a few breaths it is a being. Then it is only wind again.
 
@@ -27,7 +30,7 @@ There is no killing a sulvyn, because nothing in it was ever alive to kill. Disr
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHY SO RARE / WHY NO RECORDS — three reasons stack, and the answer is concrete, not "none know." (1) Air is seam-less by canon: no Air leyline is named anywhere, and the air layer almost never thickens into a surface seam (magic-air:22). So there is no rich source to condense a sulvyn out of and no ground-level place a person would even be standing to witness one form. (2) They form only high in the open atmosphere, where the thin ambient field runs least thin — i.e. exactly where almost nobody is. The only routine witnesses are sky-trade navigators riding the high lanes (magic-air:24), which is why what little testimony exists is theirs. (3) They last moments and leave nothing behind — no body, no scorch, no haunt — so even a sighting produces no artifact and no corpse to study. A phenomenon that happens unwatched and erases its own evidence does not accumulate a record. The high-lane navigators have a word for them and little else.
+WHY SO RARE / WHY NO RECORDS — three reasons stack, and the answer is concrete, not "none know." (1) Air is seam-less by canon: the one known exception is the Air leyline that surfaces in the Bygone Hills, under Eidlsandres, and otherwise the air layer almost never thickens into a surface seam (magic-air:22). So there is no rich source to condense a sulvyn out of and no ground-level place a person would even be standing to witness one form. (2) They form only high in the open atmosphere, where the thin ambient field runs least thin — i.e. exactly where almost nobody is. The only routine witnesses are sky-trade navigators riding the high lanes (magic-air:24), which is why what little testimony exists is theirs. (3) They last moments and leave nothing behind — no body, no scorch, no haunt — so even a sighting produces no artifact and no corpse to study. A phenomenon that happens unwatched and erases its own evidence does not accumulate a record. The high-lane navigators have a word for them and little else.
 
 §8 PROOF (death-by-degree axis — element-NATIVE, made explicit in the closing paragraph): a sulvyn IS the element with no ordinary strand-set, so it DISSOLVES back into Sulus on disruption — no soul/shadow to cycle, no Ezz-name to forget, no death-road at all. This mirrors the Elemental Knight's native death-proof ("goes home / no remnant / no haunt") but in an Air key: the dissolution is near-INSTANT because the sulvyn barely held form to begin with, where the Knight persisted for centuries. The deliberate contrast across the framework: native dissolves (Knight slow, Sulvyn instant); affinity-overlay dies normally (Neferati); element-bound dies ambiguously and leaves remnants (Cinderbound haunts a fixed site, the galebound scatters).
 

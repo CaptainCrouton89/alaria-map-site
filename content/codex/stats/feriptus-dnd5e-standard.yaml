@@ -1,0 +1,74 @@
+id: feriptus-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Feriptus"
+subtitle: "Medium undead (lich), lawful evil"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 135
+  hitDice: "18d8 + 54"
+  speed: { walk: 30 }
+abilities: { str: 11, dex: 16, con: 16, int: 20, wis: 14, cha: 16 }
+saves: { con: 10, int: 12, wis: 9 }
+skills: { arcana: 19, history: 12, insight: 9, perception: 9 }
+damageResistances:
+  - "cold, lightning, necrotic"
+damageImmunities:
+  - "poison"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities: ["charmed", "exhaustion", "frightened", "paralyzed", "poisoned"]
+senses: { truesight: 120, passivePerception: 19 }
+languages: ["Common", "telepathy 120 ft."]
+cr: 21
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Feriptus fails a saving throw, he can choose to succeed instead."
+  - name: "Rejuvenation"
+    text: "If Feriptus has a spirit-vessel, a destroyed Feriptus gains a new body in 1d10 days with all his hit points. The new body appears within 5 feet of the vessel, which he keeps somewhere inside Ipt. It is incapacitated and can't move, speak or issue commands, even telepathically, until it takes a new soul and shadow, which happens when a living creature of challenge rating or level 15 or higher that has both a soul and a shadow dies in the same building or within 60 feet of it; he keeps one such prisoner in Ipt for this purpose. Each return fragments his spirit further: the new body's Wisdom and Charisma scores are each 1 lower than before."
+  - name: "Turn Resistance"
+    text: "Feriptus has advantage on saving throws against any effect that turns undead."
+  - name: "Master of the Made"
+    text: "Creatures Feriptus has made or bound, except failures such as kyth, can't be charmed or frightened by anyone but him while within 120 feet of him, and he can issue them commands telepathically at no cost in his action economy."
+  - name: "Spellcasting"
+    text: |
+      Feriptus is an 18th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 20, +12 to hit with spell attacks). He has the following wizard spells prepared:
+
+      - Cantrips (at will): *mage hand*, *prestidigitation*, *ray of frost*
+      - 1st level (4 slots): *detect magic*, *magic missile*, *shield*, *thunderwave*
+      - 2nd level (3 slots): *detect thoughts*, *hold person*, *suggestion*
+      - 3rd level (3 slots): *counterspell*, *dispel magic*, *slow*
+      - 4th level (3 slots): *banishment*, *confusion*, *ice storm*
+      - 5th level (3 slots): *dominate person*, *geas*, *modify memory*
+      - 6th level (1 slot): *mass suggestion*, *globe of invulnerability*
+      - 7th level (1 slot): *forcecage*, *plane shift*
+      - 8th level (1 slot): *feeblemind*, *dominate monster*
+      - 9th level (1 slot): *power word kill*
+actions:
+  - name: "Paralyzing Touch"
+    text: "*Melee Spell Attack:* +12 to hit, reach 5 ft., one creature. *Hit:* 10 (3d6) cold damage. The target must succeed on a DC 18 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+  - name: "Word of Accord (Recharge 5–6)"
+    text: "Feriptus speaks a single instruction to up to three creatures he can see within 60 feet. Each must succeed on a DC 20 Wisdom saving throw or, on its next turn, use its action to do what he said (as long as the instruction doesn't directly harm itself) and take 21 (6d6) psychic damage if it tries to do anything else. A creature that succeeds is immune to this action for 24 hours."
+legendaryCount: 3
+legendary:
+  - name: "Cantrip"
+    text: "Feriptus casts a cantrip."
+  - name: "Paralyzing Touch (Costs 2 Actions)"
+    text: "Feriptus uses his Paralyzing Touch."
+  - name: "Silence Dissent (Costs 2 Actions)"
+    text: "One creature Feriptus can see within 60 feet must succeed on a DC 20 Charisma saving throw or be unable to speak, cast spells with verbal components, or use telepathy until the end of its next turn."
+  - name: "Disrupt Life (Costs 3 Actions)"
+    text: "Each non-undead creature within 20 feet of Feriptus must make a DC 18 Constitution saving throw against this magic, taking 21 (6d6) necrotic damage on a failed save, or half as much damage on a successful one."
+lairIntro: "On initiative count 20 (losing initiative ties), Feriptus takes a lair action in the fortress of Ipt to cause one of the following effects; he can't use the same effect two rounds in a row:"
+lair:
+  - name: "Vats Opened"
+    text: "A sealed door or floor-grate within 120 feet of Feriptus opens, and one failed experiment of CR 2 or lower spills out. It acts on initiative count 10 and attacks the nearest creature that isn't Feriptus, which may include his own servants."
+  - name: "One Voice"
+    text: "The halls of Ipt carry only Feriptus's voice. Until initiative count 20 on the next round, each creature other than Feriptus within the lair that tries to cast a spell with a verbal component must first succeed on a DC 15 Constitution saving throw, or the spell fails and the slot is wasted."
+  - name: "Northern Cold"
+    text: "Frost runs through the stone. Each creature of Feriptus's choice in a 20-foot-radius sphere centered on a point he can see within 120 feet must succeed on a DC 15 Constitution saving throw or have its speed halved until initiative count 20 on the next round."
+regionalEffects:
+  - name: "Quiet Roads"
+    text: "Within 6 miles of Ipt, creatures with an Intelligence of 3 or higher have disadvantage on Charisma (Persuasion) checks made to argue against someone else; travelers report that people agree with one another more easily than they should."
+  - name: "Escaped Things"
+    text: "The passes of the Krenglelan Range within 10 miles of Ipt hold discarded experiments that have escaped from the fortress and attack travelers. Should Feriptus be destroyed with his vessel, these regional effects fade over the course of 1d10 days."

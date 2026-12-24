@@ -1,0 +1,32 @@
+id: gillykin-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Rootborn Watcher"
+subtitle: "Medium humanoid (Rootborn), neutral"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 39
+  hitDice: "6d8 + 12"
+  speed: { walk: 30, swim: 40 }
+abilities: { str: 15, dex: 14, con: 14, int: 10, wis: 14, cha: 7 }
+skills: { athletics: 4, perception: 6, stealth: 4 }
+conditionImmunities:
+  - "charmed"
+senses: { darkvision: 60, passivePerception: 16 }
+languages: ["Common"]
+cr: 1
+traits:
+  - name: "Long Breath"
+    text: "The Rootborn can hold its breath for 1 hour."
+  - name: "Nothing to Reach"
+    text: "The Rootborn has no magic, and magic can't reach its mind. It can't be magically put to sleep, it doesn't dream, and spells that would read its thoughts, sense its emotions or contact its mind detect nothing, as though the space were empty. Spells and magic items it tries to use simply fail."
+  - name: "Knows the Safe Paths"
+    text: "Inside the ruins of Qlyp Augo, the Rootborn ignores difficult terrain caused by roots, rubble and flooded streets, and it knows which waters and towers to avoid. A creature following its exact path avoids those dangers too."
+actions:
+  - name: "Multiattack"
+    text: "The Rootborn makes two Webbed Claw attacks, or one Webbed Claw attack and uses Drag Under."
+  - name: "Webbed Claw"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) slashing damage."
+  - name: "Drag Under"
+    text: "The Rootborn grabs one Medium or smaller creature within 5 feet. The target must succeed on a DC 12 Strength saving throw or be grappled (escape DC 12). While both are in water at least 5 feet deep, the Rootborn pulls the grappled target under: the target can't breathe, and the Rootborn swims it up to half its swimming speed toward deeper water on each of its turns."

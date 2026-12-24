@@ -16,7 +16,7 @@ languages: ["—"]
 cr: 0.5
 traits:
   - name: "Stands to the Count"
-    text: "Bred for generations to be numbered without bolting, a tallowclerk freezes and holds still when approached slowly and deliberately. It will not attack a creature that has not harmed it or its herd, and a handler moving at a walk has advantage on Wisdom (Animal Handling) checks to drive or pen it."
+    text: "A tallowclerk raised by people has been handled every day since birth. It freezes and holds still when approached slowly and deliberately. It will not attack a creature that has not harmed it or its herd, and a handler moving at a walk has advantage on Wisdom (Animal Handling) checks to drive or pen it. A wild tallowclerk doesn't have this trait."
   - name: "Renders Hot"
     text: "Its fat burns long and fierce. A tallowclerk killed and set in a sacrificial brazier keeps the fire fed through a full night, which is why the grid-governments breed it. It is fuel only. It does not count as a sacrifice and spares no square its monthly death."
 actions:

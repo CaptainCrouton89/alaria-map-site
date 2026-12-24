@@ -2,7 +2,7 @@
 id: "creature-shades"
 name: "Shades"
 entityType: creature
-blurb: "A freed shadow in the Malstaric kingdoms of the dead: a husk of borrowed dark that holds the dead's secrets, not the person who died."
+blurb: "A shadow without a body, kept in the Malstaric kingdoms of the dead because it still holds the dead person's secrets."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-shades/banner.webp
 tags: ["monster"]
 sources:
@@ -12,40 +12,45 @@ relations:
 review:
   aiWritten: false
   action: keep
+role: minion
+statblocks:
+  - { id: shades-dnd5e-standard, system: dnd5e, label: "Standard", cr: 0.5 }
 ---
-A shade is a shadow that outlived its body. When the malstaric thread of a dying creature breaks, the shadow it carried sinks to Malstaris and stays there, on the underside of the world where the shadow-dead gather. What remains is a husk of borrowed dark, the same shadow that was drawn out of Eindumor when the creature was conceived and threaded up to clothe its spirit. It is not the person who died. The person was the spirit, and the spirit has already faded toward Celestia. The shadow was only ever on loan, a scrap of Nydus's substance worn for one lifetime, now returned to the place all shadows return to.
+Shades are nothing more than shadows without bodies. When the shadow leaves to Malstaris, it becomes a husk of energy. Millions of shades mill about in the Malstaric kingdoms of the dead.
 
-Here is the part that misleads people. A shade keeps no spirit, so it keeps no will, no errand, no grudge it might carry back toward the living. A shadow is not empty the way a freed soul is empty, though. A shadow holds secrets. Every lie the dead person told, every thing they buried, every depth they kept turned away from the light, all of it stays folded into the husk after the person is gone. The shade does nothing with what it holds. It cannot. But it holds, and that holding is the whole reason Malstaris is the sort of place that has to be governed.
+A shade is not the person who died. The person was the spirit, and at an ordinary death the spirit goes to Celestia, the plane where the dead live on. The shadow is one of the forces that kept the body alive. It has no will and holds no grudge, and it never goes looking for the living.
+
+It does hold secrets. A dead minister's shade knows where he hid the treaty and whom he paid to forge it. It will not tell anyone unless magic makes it, though if the shade is destroyed, one secret slips out as a whisper. That is why people go down to Malstaris to look for one particular shade among millions, and why the powers that rule the place don't want them to find it.
 
 ### The Malstaric kingdoms of the dead
 
-Every shade ends in the same place, because every shadow does. Malstaris lies beneath the Wastes, the underside of the material slab, a country of gray caverns and grayer plains under Nydus, the Black Sun. The shadow-dead come there in their millions and move through it in crowds that never thin. There is no hunger in Malstaris and no thirst, no weather and no sleep, and the passion is drawn out of everything that enters until a shade wants nothing and feels less. These are the Malstaric kingdoms of the dead. They are the shadow-counterpart of the Astral kingdoms where the freed souls drift, the dead of the two suns kept on the two undersides of the world.
+Malstaris is the underworld. It lies below the Wastes, beyond the underside of the world, and it is a country of caverns and gray plains under Nydus, the Black Sun. At an ordinary death, a current called the First Dark carries the shadow there. Nobody in Malstaris gets hungry or thirsty, and nobody sleeps. Feeling drains out of anyone who stays too long.
 
-> A holding-cavern below the gray plains, lit by nothing, the walls sweating a cold that has no source. The shades stand in their thousands, flat against the rock and flatter against each other, faces angled at no particular point. They do not push and they do not speak. Now and then one drifts a few feet and settles again, the way silt shifts in still water. Every one of them is carrying something it will never say.
+> A holding-cavern below the gray plains, with no light and walls that sweat with cold. The shades stand in their thousands, flat against the rock. They do not push and they do not speak. Now and then one drifts a few feet and settles again, the way silt shifts in still water. Every one of them is carrying something it will never say.
 
-### Why they are ruled
+### Who keeps them
 
-The word kingdoms means more here than it does above. In the Astral, the soul-dead answer to no one, because a will-less soul cannot be commanded and a crowd that only drifts is not a realm. Malstaris is the other case. A shade holds secrets, and a thing that holds secrets can be hidden, hoarded, traded, set to a use it has no say in, and lost track of if no one keeps the count. So there is something here to keep, and there are powers that keep it.
+A shade obeys only someone who has bound it with magic, and nobody has paid to bind millions of them. So the shades of Malstaris are herded. The herders are umbral agents, creatures of shadow that were never part of a living person. They push the crowds along the plains and turn back any shade that drifts out of its region.
 
-The Lord of the Dead holds a sprawling palace at the center of the order, and the shadows are looked after within it. The Parliament of Shadows governs the largest region of the plane, its seats filled by the lords of the smaller regions it gathers under itself. And the shadows are made to arrive and made to stay. Anubis sees to the arriving: he ensures the shadow of each death reaches Malstaris, weighs the soul it came with, and sorts where it belongs, the Gardens of Glyss inside the palace or the Black Wastes that are everything beyond. The staying is left to the umbral agents, shadow that was never alive and never anyone's, who herd the shade-crowds for the Lord of the Dead and the Parliament and turn back any husk that drifts out of the region set for it. None of this is mercy and none of it is punishment. It is administration, the keeping of an enormous archive that happens to be made of the dead.
+The agents work for the rulers of Malstaris. The greatest of these is Demegolas, the Lord of the Dead, who keeps shades in a huge, sprawling palace. The Parliament of Shadows governs the largest region, and its seats belong to the lords of the smaller regions within it.
 
-> Outside the Black Citadel, on the cliffs of the Breakneck Canyons, the line of the dead runs back for miles. The shades wait their turn without restlessness, because restlessness is a thing the living do. They came here to be admitted, one at a time, to whatever the vampire lord of the tower wants with them. The front of the line moves. The back of the line cannot see the tower at all. None of them will leave the way they came.
+Anubis, a servant of Demegolas, is responsible for bringing the shadows in. He weighs each one that arrives and decides where it goes. Some are let into the Gardens of Glyss, inside the palace. The rest are sent out to the Black Wastes, which is the name for everything beyond it. People on the surface call him the Weigher of Souls, but it is shadows that he weighs.
 
-### The long holding
+> Outside the Black Citadel, the tower of a vampire lord on the cliffs of the Breakneck Canyons, the line of the dead runs back for miles. The shades wait their turn without restlessness, because restlessness is a thing the living do. The front of the line moves. The back of the line cannot see the tower at all.
 
-A shade is no more permanent than a ghost. How long it lasts turns on how much it still hides. A shadow heavy with unspilled secrets can persist for centuries, sometimes for thousands of years, because the dark in it stays thick and defined. A shadow worn thin, its secrets all spent or spilled or simply emptied by time, drifts at last past the failing edges of Malstaris into Eindumor, the raw presence of Nydus that lies beneath the plane. There it loses the last of its shape and dissolves into the undifferentiated dark. In time that dark is drawn forth again as a new shadow for a new life, carrying nothing it carried before. Shadows cycle, the way souls do. A shade is a long holding and not a final one.
+### What becomes of them
 
-A few never dissolve on schedule, or at all. The oldest and most secret-laden hang on far past their reckoning, and the very first shadow ever to sink to Malstaris, the shadow of Lyzaria, never thinned at all. It rules a region of the plane that no other power dares enter. Whatever it is now, it is no longer a shade in any ordinary sense. Shades that drift into its region do not drift back out.
+How long a shade lasts depends mostly on its secrets. One that is heavy with them can last for thousands of years. One whose secrets have been told or found out grows thin sooner. In the end a shade drifts into Eindumor, the darkness of Nydus himself, and dissolves. Later that darkness is drawn out again as a new shadow for a new life, and it carries none of the old secrets.
+
+The oldest shadow in Malstaris has never thinned. It belonged to Lyzaria, the first titan to die, and it is not like the others. It is vast and aware, closer to a titan than to a shade, and it rules a region of its own. It is called the First Dark, and the current that carries shadows down is named after it. Umbral agents don't follow a shade that drifts into that region. Shades that go in don't come back, or come back changed.
 
 <!-- author-notes -->
-Mirror entry to creature-ghosts.md (Astral husk). Taxonomy cross-checked against plane-life-and-death.md and the undead sub-plan: a shade holds SHADOW (Nydus-substance), never spirit. The person was the spirit; the spirit faded to Celestia and ENDED. Shadow/soul CYCLE (Eindumor/Astraeva → recycle), spirit ENDS. A shade is never the person — it is a husk of borrowed essence. Never imply otherwise.
+The first paragraph is Silas's, word for word.
 
-THE ASYMMETRY (Constraint 6 — the ghosts-vs-shades differentiator): Malstaric kingdoms ARE governed (the Lord of the Dead in his palace, the Parliament of Shadows over the largest region, Anubis ensuring shadows arrive and stay), UNLIKE the ungoverned Astral drift the ghosts inhabit. The mechanism that makes governance possible/necessary: shadows hold secrets, so they are NOT inert the way will-less souls are — there is something to keep, hoard, sort, lose. creature-ghosts.md:27-29 states the Astral side of this same contrast generically; this file states the Malstaric side. Two-way by design.
+A shade holds a shadow, never a spirit. A freed soul keeps almost nothing of the person, though a ghoul can learn a secret from one. A shadow keeps the person's secrets. Whether magic can get a true name out of a shade is not decided, so do not use one that way. A shade does not count as someone remembering a name.
 
-NAMING COLLISION (Constraint 3 — pre-existing, NOT resolved here): plane-malstaris.md:18 names "Demegolas, the Lord of the Dead"; race-children-of-anubis.md:12 names "Kahz, Lord of Malstaris." Both rule Malstaris, neither has a file. I reference "the Lord of the Dead" and "his palace" GENERICALLY throughout, never picking Demegolas vs Kahz, and created no ruler entity. Lead must adjudicate the name. [RESOLVED cycle 022: Demegolas is canon per user sign-off; race-children-of-anubis repointed Kahz→Demegolas. This page may stay generic or name Demegolas.]
+Shades are herded because nobody has bound them. Having no will does not make a thing obey.
 
-Grounding cited (not restated): plane-malstaris.md:16 (milling crowds, gray wastes, no emotion), :18 (Lord of the Dead, palace, shadows looked after), :40-41 (Black Citadel queue, vampire lord, dead line up for miles), :43-44 (Parliament of Shadows, largest region, lords of comprising regions); race-children-of-anubis.md:12 (Anubis ensures shadows reach/stay, weighs souls, Gardens of Glyss / Black Wastes); plane-eindumor.md:26-27 (secret-laden shadows persist centuries–millennia, worn shadows dissolve through Eindumor and recycle with no memory). The First Dark / Lyzaria's shadow (plane-malstaris.md:27,31-33) referenced GENERICALLY as the oldest non-dissolving shade — no entity created, no edge to it.
+Who the vampire lord of the Black Citadel is, and what the dead are queuing for, is not decided. The inset shows only the line, so do not add a reason to it.
 
-All thread-work mentioned (the malstaric thread breaking at death) is the natural death-mechanism, not a magical exception; closed four-source roster honored, no fifth source, no "shadow magic" invented.
-
-RECIPROCITY: edge cosmology/inhabits → plane-malstaris authored on THIS file's frontmatter (one direction; build computes the reverse). The plane-malstaris.md prose back-ref (naming its milling shadows as shades) is DEFERRED to Wave 3's serialized hub step per the sub-plan — plane-malstaris.md NOT edited this wave. Eindumor referenced in prose only, no edge (cosmology cycle already covers it). No edge to the Lord-of-the-Dead ruler (nonexistent / name-contested).
+The edge to plane-malstaris is authored here.

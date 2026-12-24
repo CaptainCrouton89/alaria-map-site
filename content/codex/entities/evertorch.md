@@ -15,6 +15,8 @@ The Evertorch burns in the imperial cathedral beyond Kisne, about thirty miles n
 
 The flame burns without visible fuel. It requires no maintenance and responds to no weather. Scholars have studied it for generations without reaching agreement on its source.
 
+![The Evertorch in the imperial cathedral beyond Kisne: the fuelless flame the Neferati founders carried north from Yaif's sacred fire, burning above an empty stone basin while Neferati priests stand nearest it and the human court's functionaries keep their distance.](https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/manual-mpha3di4-etrb5/illo-evertorch-nave.webp)
+
 > *"The Fire leyline runs directly beneath Tarkhetan and on beneath the cathedral—the flame is a surface expression of the same power that produces the Firemage Corps. There is no mystery here, only geology."*
 > — Vaznik of Tarkhetan, *On the Seam Beneath the Old City*, c. 3290 SD
 

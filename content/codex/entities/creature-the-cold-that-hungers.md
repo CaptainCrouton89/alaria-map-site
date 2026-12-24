@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: controller
+statblocks:
+  - { id: the-cold-that-hungers-dnd5e-standard, system: dnd5e, label: "Standard", cr: 22 }
 ---
 The Cold That Hungers is the name the Fengruk give to whatever killed the titan Vorukar during the Second Eon. The stonescripts do not describe it directly. They describe only its effects: winter that moved with purpose, cold that consumed rather than preserved, and a presence so vast that Vorukar's death merely wounded it. The entity has not been seen since the Sundering, but the Fengruk believe it still exists, dormant somewhere beneath the Pale Peaks or the polar waste beyond.
 
@@ -26,17 +29,17 @@ The stonescripts don't claim Vorukar won. They claim he bought time.
 ### Nature
 If the Cold That Hungers exists, it is not a creature in any conventional sense. The stonescripts describe it as a living absence, cold itself become aware and hungry rather than anything that merely produces cold. It does not attack; it consumes. Heat, life, motion, will, anything that carries energy or vitality feeds it.
 
-Set against the other cold-things of the Pale Peaks, it sits at the far end of a single spectrum. A frostwalker is one body whose strand-set has been compromised and overwritten by cold, a single corpse wearing the element like a borrowed skin. The Cold That Hungers is that same binding carried past any body at all: element given will, with no ordinary strand-set left beneath it to compromise. A frostwalker is cold that has taken a shape. The Cold is cold that needs no shape, and that is what makes it the extreme the others only approach.
+Set against the other cold-things of the Pale Peaks, it sits at the far end of a single spectrum. A frostwalker is one person's body, moved by the cold that poured into it as they died. The Cold That Hungers, as the stonescripts describe it, has no body at all. It is cold with a will of its own. A frostwalker is cold that has taken a shape. The Cold is cold that needs no shape, and that is what makes it the extreme the others only approach.
 
 What the records will not settle is which cold. They describe a hunger that drinks warmth the way the deep ice of Pelus locks a sea, and in the same passage an absence that consumes it the way Nilus, the Void, consumes whatever strays too near. The stonescripts never choose between the two readings, and the Fengruk have never forced the choice. What it is admits several accounts, none of them provable:
 
-**Elemental manifestation**: A concentration of ice-aligned elemental force that achieved something like consciousness. The trouble with this reading is that elemental force does not normally possess hunger or purpose. It simply exists.
+Elemental manifestation: A concentration of ice-aligned elemental force that achieved something like consciousness. The trouble with this reading is that elemental force does not normally possess hunger or purpose. It simply exists.
 
-**Planar intrusion**: Something from beyond the known planes, perhaps from the space between them. The Cold might be what exists in the absence of everything else, the natural state of reality where nothing warm enough to matter intrudes.
+Planar intrusion: Something from beyond the known planes, perhaps from the space between them. The Cold might be what exists in the absence of everything else, the natural state of reality where nothing warm enough to matter intrudes.
 
-**Primordial fragment**: A piece of the universe from before creation, when nothing existed to generate heat or light. Azus imposed order; Melera imposed harmony. Perhaps something remains that predates both, entropy given form, the world's long tendency toward cold death become an active will.
+Primordial fragment: A piece of the universe from before creation, when nothing existed to generate heat or light. Azus imposed order; Melera imposed harmony. Perhaps something remains that predates both, entropy given form, the world's long tendency toward cold death become an active will.
 
-**The Void's shadow**: A connection to Nilus, the Void plane, filtered through ice and absence rather than the usual manifestations of nothingness. The Cold might be what the Void looks like when it touches a material world.
+The Void's shadow: A connection to Nilus, the Void plane, filtered through ice and absence rather than the usual manifestations of nothingness. The Cold might be what the Void looks like when it touches a material world.
 
 None of these accounts can be verified. The Cold That Hungers, if it exists, has not manifested in any form that can be studied.
 
@@ -71,15 +74,15 @@ The Fengruk do not investigate. Their official position is that some knowledge i
 ### Signs of Awakening
 The Fengruk maintain a list of phenomena that would indicate the Cold That Hungers is becoming active again:
 
-**Temperature inversions**: Cold that flows uphill, against normal air patterns. Cold that persists in sheltered areas that should be warmer.
+Temperature inversions: Cold that flows uphill, against normal air patterns. Cold that persists in sheltered areas that should be warmer.
 
-**Light consumption**: Darkness that spreads despite adequate illumination. Fires that burn cold. Light sources that dim without apparent cause.
+Light consumption: Darkness that spreads despite adequate illumination. Fires that burn cold. Light sources that dim without apparent cause.
 
-**Mass frostwalker emergence**: Normal incursions involve dozens of frostwalkers per winter. Hundreds would suggest something is actively producing them rather than merely animating whatever corpses the waste provides.
+Mass frostwalker emergence: Normal incursions involve dozens of frostwalkers per winter. Hundreds would suggest something is actively producing them, rather than the glaciers uncovering the ones already there.
 
-**Ice wyrm coordination**: The creatures are solitary predators. If they begin acting in concert, herding prey or coordinating attacks, something is directing them.
+Ice wyrm coordination: The creatures are solitary predators. If they begin acting in concert, herding prey or coordinating attacks, something is directing them.
 
-**The sound**: Fengruk legends describe the Cold That Hungers as silent in its presence but preceded by a sound like wind through empty spaces. If the priests of Azanfrain hear that sound, they have standing orders to begin immediate evacuation of all populations south of the Bellowing Mountains.
+The sound: Fengruk legends describe the Cold That Hungers as silent in its presence but preceded by a sound like wind through empty spaces. If the priests of Azanfrain hear that sound, they have standing orders to begin immediate evacuation of all populations south of the Bellowing Mountains.
 
 None of these signs have been observed at concerning levels. The Fengruk continue to watch.
 
@@ -91,12 +94,15 @@ Their contingency plans focus on delay and evacuation: hold the passes as long a
 This is the fear that underlies every aspect of Fengruk culture: that someday, their vigilance won't be enough, and the cold that took everything from them once will return to finish the job.
 
 ### Hooks
-**The Warm Corpse**: A frostwalker has been captured that generates heat instead of cold, a body that should be frozen but burns with inner fire. The Frostwatch believes this is unprecedented. Someone in Morgrundar believes it's a sign that the Cold is learning to hide.
+The Warm Corpse: A frostwalker has been captured that generates heat instead of cold, a body that should be frozen but burns with inner fire. The Frostwatch believes this is unprecedented. Someone in Morgrundar believes it's a sign that the Cold is learning to hide.
 
-**The Speaking Ice**: A trader claims to have heard words in the wind on the Shrapnel Strait, whispers in a language no one recognizes, coming from the direction of the Pale Peaks. The Fengruk officially dismiss this as imagination. Unofficially, scholars are reviewing the stonescripts for any mention of the Cold communicating.
+The Speaking Ice: A trader claims to have heard words in the wind on the Shrapnel Strait, whispers in a language no one recognizes, coming from the direction of the Pale Peaks. The Fengruk officially dismiss this as imagination. Unofficially, scholars are reviewing the stonescripts for any mention of the Cold communicating.
 
-**The Retreat**: For the first time in recorded history, frostwalkers have been observed moving south, returning to the Pale Peaks rather than pressing north. The Frostwatch doesn't know what this means. The optimistic interpretation is that something is calling them back. The pessimistic interpretation is that something is gathering them.
+The Retreat: For the first time in recorded history, frostwalkers have been observed moving south, returning to the Pale Peaks rather than pressing north. The Frostwatch doesn't know what this means. The optimistic interpretation is that something is calling them back. The pessimistic interpretation is that something is gathering them.
 
-**The Dream**: Multiple Fengruk have reported the same nightmare: standing on ice under a black sky, watching something vast rise from the horizon. The dreams started three months ago and are becoming more frequent. The priests want to know if this is supernatural communication or coincidental anxiety. Either answer is troubling.
+The Dream: Multiple Fengruk have reported the same nightmare: standing on ice under a black sky, watching something vast rise from the horizon. The dreams started three months ago and are becoming more frequent. The priests want to know if this is supernatural communication or coincidental anxiety. Either answer is troubling.
 
-**Vorukar's Bones**: A scholar claims to have found evidence that something of Vorukar survived the Sundering, that the titan's remains lie beneath the strait, and that the Force energy he released in his final moments is still contained there. If this reservoir could be accessed, it might provide a weapon against the Cold. Or it might release something that should stay contained.
+Vorukar's Bones: A scholar claims to have found evidence that something of Vorukar survived the Sundering, that the titan's remains lie beneath the strait, and that the Force energy he released in his final moments is still contained there. If this reservoir could be accessed, it might provide a weapon against the Cold. Or it might release something that should stay contained.
+
+<!-- author-notes -->
+"The Warm Corpse" is the same captured frostwalker as "The Warm One" in creature-frostwalkers.md. The possible answer is there.

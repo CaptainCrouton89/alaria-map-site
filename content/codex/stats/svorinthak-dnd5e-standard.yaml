@@ -1,0 +1,60 @@
+id: svorinthak-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Svorinthak"
+subtitle: "Gargantuan dragon, neutral evil"
+defense:
+  ac: 21
+  acSource: "natural armor"
+  hp: 330
+  hitDice: "20d20 + 120"
+  speed: { walk: 40, climb: 40, fly: 80 }
+abilities: { str: 27, dex: 12, con: 23, int: 18, wis: 17, cha: 16 }
+saves: { dex: 7, con: 12, wis: 9, cha: 9 }
+skills: { perception: 15, stealth: 13, survival: 9 }
+damageImmunities:
+  - "fire"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 25 }
+languages: ["Common", "Draconic"]
+cr: 18
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Svorinthak fails a saving throw, she can choose to succeed instead."
+  - name: "Bone-Pale Hide"
+    text: "She has advantage on Dexterity (Stealth) checks made among pale rock. In dim light at dusk or dawn, a creature that hasn't seen her this encounter can't perceive her beyond 60 feet without a successful DC 23 Wisdom (Perception) check."
+  - name: "Dusk Ambusher"
+    text: "In the first round of combat, she has advantage on attack rolls against any creature that hasn't taken a turn yet."
+actions:
+  - name: "Multiattack"
+    text: "Svorinthak can use her Frightful Presence. She then makes three attacks: one with her bite and two with her claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 19 (2d10 + 8) piercing damage plus 7 (2d6) fire damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 10 ft., one target. *Hit:* 15 (2d6 + 8) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 20 ft., one target. *Hit:* 17 (2d8 + 8) bludgeoning damage."
+  - name: "Frightful Presence"
+    text: "Each creature of her choice within 120 feet of her and aware of her must succeed on a DC 17 Wisdom saving throw or be frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. A creature that succeeds or whose effect ends is immune to her Frightful Presence for the next 24 hours."
+  - name: "Scouring Wind (Recharge 5–6)"
+    text: "She exhales a searing wind in a 90-foot cone. Each creature in that area must make a DC 20 Constitution saving throw, taking 63 (18d6) fire damage on a failed save, or half as much on a successful one. Dry brush and unattended flammable objects in the cone, and along a line extending 300 feet beyond it, catch fire."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Svorinthak makes a Wisdom (Perception) check."
+  - name: "Tail Attack"
+    text: "She makes a tail attack."
+  - name: "Fade Into Stone (Costs 2 Actions)"
+    text: "She flies or climbs up to half her speed without provoking opportunity attacks and makes a Dexterity (Stealth) check to hide, which she can attempt even while only lightly obscured among pale rock."
+lairIntro: "On initiative count 20 (losing initiative ties), while she is in one of her Lyagnadarr cave networks, Svorinthak takes a lair action to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Call the Get"
+    text: "She gives a low call. 1d4 Lyndwyrmspren arrive at a cave mouth within 120 feet of her and act on initiative count 20 from the next round. Use the wyvern statistics for each; they are allied with Svorinthak and fight her enemies, and they withdraw if she flees or dies. She can't use this effect again until she finishes a short or long rest."
+  - name: "Scree Slide"
+    text: "Loose bone-white rock pours down in a 20-foot square she can see within 120 feet. Each creature there must succeed on a DC 18 Dexterity saving throw or take 10 (3d6) bludgeoning damage and be knocked prone. The area becomes difficult terrain."
+  - name: "Kiln Draft"
+    text: "Hot wind howls through the tunnels in a 60-foot line, 10 feet wide. Each creature in it must succeed on a DC 18 Strength saving throw or be pushed 15 feet in a direction she chooses and have its open flames extinguished."
+regionalEffects:
+  - name: "The Get Patrols"
+    text: "Lyndwyrmspren packs of four to twelve range within 10 miles of whichever cave network she is using that season. Intruders are spotted within a day, and she learns of them by the next dusk."
+  - name: "Bleached Silence"
+    text: "Within 6 miles of her current lair, game is scarce and wary, and Wisdom (Survival) checks to forage have disadvantage. Should she die, these regional effects fade over 1d10 days, though her get remain."

@@ -2,7 +2,7 @@ id: stillwatch-dnd5e
 system: dnd5e
 variant: standard
 label: "Stillwatch"
-subtitle: "Medium aberration (bound shade), lawful neutral"
+subtitle: "Medium undead (bound shadow), unaligned"
 defense:
   ac: 16
   acSource: "natural armor"
@@ -22,19 +22,19 @@ conditionImmunities:
   - "frightened"
   - "exhaustion"
 senses: { darkvision: 60, passivePerception: 16 }
-languages: ["understands Deoric but does not speak"]
+languages: ["understands Deoric but speaks only half of one sentence"]
 cr: 7
 traits:
   - name: "Bound to the Judgment-Ground"
-    text: "The Stillwatch cannot willingly move more than 60 feet from the spot where its weighing was abandoned, and it cannot be forced beyond that line by any effect short of its laying to rest. Within that ground it always knows the location of any creature it can see or that has crossed the line."
+    text: "The Stillwatch cannot willingly move more than 60 feet from the spot where its weighing was abandoned, and it cannot be forced beyond that line. It answers no questions, even through *speak with dead*. This trait and The Watch It Keeps end when the judge who bound it releases it from the order or when someone else binds it, and it then does what its binder says. If it is reduced to 0 hit points in Malstaris, it re-forms on the same spot within 24 hours. On the Material Plane, it is freed from its order and carried down to Malstaris with its secrets. Within that ground it always knows the location of any creature it can see or that has crossed the line."
   - name: "The Watch It Keeps"
-    text: "The Stillwatch attacks any creature that crosses into its judgment-ground, taking each for a trespasser on the scales or for the weigher come at last. While defending its ground it has advantage on melee attack rolls against any creature within 5 feet of it."
+    text: "The Stillwatch attacks any creature that crosses into its judgment-ground, except the judge who bound it. While defending its ground it has advantage on melee attack rolls against any creature within 5 feet of it."
   - name: "Sunlight Frailty"
-    text: "While in the light of Aurus, sunlight, or comparable light, the Stillwatch has disadvantage on attack rolls and ability checks. Its radiant vulnerability reflects a shadow that the White Sun's light unbinds."
+    text: "While in sunlight, the Stillwatch has disadvantage on attack rolls and ability checks."
 actions:
   - name: "Multiattack"
     text: "The Stillwatch makes two Shadow Glaive attacks."
   - name: "Shadow Glaive"
     text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage plus 4 (1d8) necrotic damage."
   - name: "Half-Sentence"
-    text: "The Stillwatch pronounces a fragment of the judgment that was never finished over it. One creature it can see within 30 feet must succeed on a DC 14 Wisdom saving throw or be restrained until the end of its next turn, held under a verdict that cannot complete."
+    text: "The Stillwatch pronounces a fragment of the judgment that was never finished over it. One creature it can see within 30 feet must succeed on a DC 14 Wisdom saving throw or be restrained until the end of its next turn, held in place by the unfinished verdict."

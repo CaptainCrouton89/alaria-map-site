@@ -1,0 +1,64 @@
+id: kanzekill-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Kanzekill"
+subtitle: "Huge dragon (Force), lawful evil"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 256
+  hitDice: "19d12 + 133"
+  speed: { walk: 40, fly: 80 }
+abilities: { str: 27, dex: 10, con: 25, int: 16, wis: 13, cha: 19 }
+saves: { dex: 6, con: 13, wis: 7, cha: 10 }
+skills: { perception: 13, insight: 7, survival: 7 }
+damageImmunities:
+  - "force"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 23 }
+languages: ["Common", "Draconic"]
+cr: 17
+traits:
+  - name: "Force Propulsion"
+    text: "Kanzekill flies by pushing against the air with Force magic. She doesn't provoke opportunity attacks while flying, and she can stop or reverse direction without spending extra movement."
+  - name: "The Stolen Name"
+    text: "Vaelish mages bound Kanzekill's true name into a vessel she has never seen. A creature holding that vessel within 60 feet of her that speaks the name as an action is unaffected by her Concussive Breath until the end of its next turn, even when inside the cone, and Kanzekill has disadvantage on saving throws against its spells and can't use Legendary Resistance against them."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Kanzekill fails a saving throw, she can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "Kanzekill can use her Frightful Presence. She then makes three attacks: one with her bite and two with her claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 10 ft., one target. *Hit:* 19 (2d10 + 8) piercing damage plus 7 (2d6) force damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 5 ft., one target. *Hit:* 15 (2d6 + 8) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 17 (2d8 + 8) bludgeoning damage."
+  - name: "Frightful Presence"
+    text: "Each creature of Kanzekill's choice within 120 feet of her and aware of her must succeed on a DC 18 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to Kanzekill's Frightful Presence for the next 24 hours."
+  - name: "Concussive Breath (Recharge 5–6)"
+    text: "Kanzekill exhales a wave of pure kinetic force in a 60-foot cone. Each creature in that area must make a DC 21 Constitution saving throw, taking 63 (18d6) force damage on a failed save, or half as much on a successful one. A creature that fails is pushed 20 feet away and knocked prone, and nonmagical armor it wears takes a permanent −1 penalty to the AC it offers. A creature within 15 feet of her reduced to 0 hit points by this breath is torn apart."
+legendaryCount: 3
+legendary:
+  - name: "Search"
+    text: "Kanzekill makes a Wisdom (Perception) or Wisdom (Insight) check."
+  - name: "Tail Attack"
+    text: "Kanzekill makes a tail attack."
+  - name: "Spoken Word (Costs 2 Actions)"
+    text: "Kanzekill speaks, and the words land like hammers. Each creature in a 30-foot cone must succeed on a DC 21 Constitution saving throw or take 14 (4d6) force damage and be pushed 10 feet away."
+  - name: "Shove of the Air (Costs 2 Actions)"
+    text: "Kanzekill hurls herself up to her flying speed in a straight line. Each creature within 10 feet of the line's end must succeed on a DC 22 Strength saving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked prone."
+lairIntro: "On initiative count 20 (losing initiative ties), Kanzekill takes a lair action to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Tremor"
+    text: "The mountain shakes. Each creature on the ground within 120 feet of Kanzekill must succeed on a DC 15 Dexterity saving throw or be knocked prone."
+  - name: "Rockfall"
+    text: "Force cracks loose stone from the walls above a point Kanzekill can see within 120 feet. Each creature in a 10-foot-radius area there must make a DC 15 Dexterity saving throw, taking 10 (3d6) bludgeoning damage on a failed save, or half as much on a successful one. The area becomes difficult terrain."
+  - name: "Dead Air"
+    text: "Force currents swallow sound in a 20-foot-radius sphere centered on a point Kanzekill can see. Until initiative count 20 on the next round, no sound can be created within or pass through it, and spells with verbal components can't be cast from inside it."
+regionalEffects:
+  - name: "Constant Tremors"
+    text: "The ground within 6 miles of the lair trembles faintly. Loose objects rattle off shelves, and creatures attempting to sleep must succeed on a DC 10 Constitution saving throw or gain no benefit from a short or long rest spent sleeping there."
+  - name: "Strange Acoustics"
+    text: "Sound within 3 miles of the lair carries wrongly, sometimes thrown a mile and sometimes dead at ten paces. Wisdom (Perception) checks that rely on hearing have disadvantage."
+  - name: "Dragon-Reading"
+    text: "Birds abandon valleys a day before Kanzekill sweeps them. A creature who succeeds on a DC 13 Wisdom (Survival) check in the region can tell which valleys she will search next. Should Kanzekill die, the tremors and acoustics fade over the course of 1d10 days."

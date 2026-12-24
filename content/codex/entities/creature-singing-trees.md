@@ -6,6 +6,9 @@ blurb: "like syrens."
 tags: ["forest"]
 sources:
   - "bestiary/Singing Trees.md"
+role: controller
+statblocks:
+  - { id: singing-trees-dnd5e-standard, system: dnd5e, label: "Standard", cr: 3 }
 review:
   aiWritten: false
   action: keep

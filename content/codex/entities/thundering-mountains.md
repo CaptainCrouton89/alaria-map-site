@@ -14,7 +14,7 @@ review:
   action: keep
   notes: "Northern wall of Dalizi Highlands; matches map placement [370,488] N of region. Coherent, on-theme."
 ---
-The Thundering Mountains form the great northern wall of the Dalizi Highlands, a massive range that separates the highland interior from the Wanderlands to the north. The mountains earn their name from the constant rumble of avalanches, rockfalls, and sounds that some say have no natural explanation. This is the highest and most formidable range in the Dalizi Highlands, and it has only one known crossing.
+The Thundering Mountains form the great northern wall of the Dalizi Highlands, a massive range that separates the highland interior from the Wanderlands to the north. The mountains earn their name from the constant rumble of avalanches, rockfalls, and other sounds that no one has traced to a natural source. This is the highest and most formidable range in the Dalizi Highlands, and it has only one known crossing.
 
 #### Geography
 
@@ -32,7 +32,7 @@ Theories about the sound's source include seismic activity, wind resonance, or m
 
 ##### The Truth (GM Information)
 
-The Thundering Mountains sit atop an ancient titan's corpse, one of the beings that shaped the world in the Second Eon, killed during the conflicts that preceded human dominance. The titan is not truly dead; it exists in a state between life and death, its heartbeat slowed to once per century, its breathing measured in decades.
+The Thundering Mountains sit on top of an ancient titan, one of the beings that shaped the world in the Second Eon, struck down during the conflicts that preceded human dominance. The titan is not dead. Its heartbeat has slowed to once per century, and its breathing is measured in decades.
 
 The thundering is the titan stirring in its sleep.
 

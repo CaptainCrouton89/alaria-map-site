@@ -40,7 +40,7 @@ Most Linas harvesters consider the Tide-Singers harmless eccentrics, tolerated b
 
 The deep channel between the Starfish Isles and the coast of Mueras to the east contains the Walker Depths—waters where the drowned dead walk the seafloor in endless, silent procession. Fishermen avoid these waters not from physical danger (the walkers rarely surface) but from unease. On still nights, lights can be seen moving below the surface, and weighted lines sometimes come up tangled in ways that suggest grasping hands.
 
-The Tide-Singers believe these are the restless dead of shipwrecks past, trapped by improper burial. Scholars in Linas theorize it's some form of necromantic current or planar bleed. Whatever the truth, wise captains chart their courses around the Depths rather than through them.
+The Tide-Singers believe these are the restless dead of shipwrecks past, trapped by improper burial. Wise captains chart their courses around the Depths rather than through them.
 
 #### Navigation and Hazards
 

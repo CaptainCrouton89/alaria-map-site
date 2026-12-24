@@ -11,6 +11,9 @@ relations:
 review:
   aiWritten: false
   action: keep
+role: skirmisher
+statblocks:
+  - { id: umbryn-dnd5e-standard, system: dnd5e, label: "Standard", cr: 3 }
 ---
 The umbryn are large panther-like cats, ordinary beasts in every respect but one: shadow answers them. In darkness an umbryn cannot be seen and very nearly cannot be heard, and it can step into one shadow and out of another some distance away, crossing the gap through the dark itself.
 

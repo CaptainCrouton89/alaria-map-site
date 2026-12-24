@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: brute
+statblocks:
+  - { id: bode-dnd5e-standard, system: dnd5e, label: "Standard", cr: 2 }
 ---
 
 

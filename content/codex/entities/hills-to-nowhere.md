@@ -24,33 +24,27 @@ The climate is harsh—hot in summer, bitterly cold in winter, windy year-round.
 
 The name reflects both geography and reputation.
 
-**No Passes**: Unlike other sections of the Wurmspine, the Hills to Nowhere contain no meaningful routes through the mountains. Anyone wanting to cross the range goes around them—through Kobuk and the Hellion Hills to the north, or through Tarkhon-controlled territory far to the south. The hills themselves lead only to more hills, and eventually to Morgnor's mountains.
+No Passes: Unlike other sections of the Wurmspine, the Hills to Nowhere contain no meaningful routes through the mountains. Anyone wanting to cross the range goes around them—through Kobuk and the Hellion Hills to the north, or through Tarkhon-controlled territory far to the south. The hills themselves lead only to more hills, and eventually to Morgnor's mountains.
 
-**No Resources**: The hills are mineral-poor, agriculturally useless, and strategically irrelevant. No nation claims them because no nation wants them. Occasional prospectors search for ore deposits; they don't find much.
+No Resources: The hills are mineral-poor, agriculturally useless, and strategically irrelevant. No nation claims them because no nation wants them. Occasional prospectors search for ore deposits; they don't find much.
 
-**No Population**: Almost no one lives here permanently. The few inhabitants are outcasts, hermits, and fugitives—people who specifically want to be in a place no one cares about. They don't form communities. They avoid each other.
+No Population: Almost no one lives here permanently. The few inhabitants are outcasts, hermits, and fugitives—people who specifically want to be in a place no one cares about. They don't form communities. They avoid each other.
 
 #### Who Goes There
 
-**Fugitives**: The hills' emptiness and irrelevance make them attractive to people fleeing justice, debts, or enemies. The lack of any organized authority means no one is looking for you. The tradeoff is surviving alone in harsh terrain with limited resources.
+Fugitives: The hills' emptiness and irrelevance make them attractive to people fleeing justice, debts, or enemies. The lack of any organized authority means no one is looking for you. The tradeoff is surviving alone in harsh terrain with limited resources.
 
-**Exile Communities**: Occasionally, groups too large to simply disappear but too troublesome to keep find themselves "encouraged" to relocate to the Hills to Nowhere. These communities rarely last. The lucky ones eventually migrate elsewhere; the unlucky ones don't.
+Exile Communities: Occasionally, groups too large to simply disappear but too troublesome to keep find themselves "encouraged" to relocate to the Hills to Nowhere. These communities rarely last. The lucky ones eventually migrate elsewhere; the unlucky ones don't.
 
-**Smugglers**: The hills provide alternative routes around the Tarkhon-controlled passes to the south, if you're willing to accept longer travel times and worse conditions. Some smuggling operations maintain way-stations in the hills, though these change location frequently to avoid being found.
+Smugglers: The hills provide alternative routes around the Tarkhon-controlled passes to the south, if you're willing to accept longer travel times and worse conditions. Some smuggling operations maintain way-stations in the hills, though these change location frequently to avoid being found.
 
-**The Lost**: Some travelers end up in the Hills to Nowhere by accident—taking wrong turns, fleeing danger, or being abandoned. Many of these wander until they find their way out or die. A few stay.
+The Lost: Some travelers end up in the Hills to Nowhere by accident—taking wrong turns, fleeing danger, or being abandoned. Many of these wander until they find their way out or die. A few stay.
 
 #### The Cairn Fields
 
-Scattered throughout the central hills are fields of stone cairns—thousands of stacked rock piles, some ancient, some recent. No one knows who started building them or why. The oldest are weathered nearly flat; the newest look freshly made.
+Scattered throughout the central hills are fields of stone cairns—thousands of stacked rock piles, some ancient, some recent. No record says who started building them. The oldest are weathered nearly flat; the newest look freshly made.
 
-Different theories circulate:
-
-- **Grave markers**: Some believe each cairn marks a burial, making the fields an enormous cemetery for the unknown dead. Excavations have occasionally found bones beneath the older cairns.
-
-- **Navigation aids**: Others think the cairns were meant to help travelers navigate, though if so, whatever system they used has been lost. The cairns don't correspond to modern trails.
-
-- **Ritual purpose**: A few scholars suggest the cairns served some religious or magical function, perhaps related to the nearby ley lines. No evidence supports this beyond the fields' inexplicable existence.
+The older cairns are grave markers. Excavations have found bones beneath them, and the fields are an enormous cemetery for dead no record names. The cairns don't correspond to modern trails.
 
 Travelers who pass through sometimes add their own cairns, continuing a tradition whose origin no one remembers. It's considered bad luck to knock down a standing cairn.
 

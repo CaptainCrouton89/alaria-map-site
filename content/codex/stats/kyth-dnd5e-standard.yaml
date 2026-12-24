@@ -1,0 +1,39 @@
+id: kyth-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Kyth"
+subtitle: "Medium aberration, neutral evil"
+defense:
+  ac: 13
+  hp: 49
+  hitDice: "9d8 + 9"
+  speed: { walk: 0, fly: 40, hover: true }
+abilities: { str: 6, dex: 16, con: 12, int: 8, wis: 12, cha: 14 }
+skills: { perception: 3, stealth: 5 }
+damageResistances:
+  - "acid, cold, fire, lightning, thunder"
+damageImmunities:
+  - "necrotic, poison"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks that aren't silvered"
+conditionImmunities: ["charmed", "exhaustion", "grappled", "paralyzed", "petrified", "poisoned", "prone", "restrained"]
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["telepathy 60 ft. (images only)"]
+cr: 2
+traits:
+  - name: "Not Undead"
+    text: "The kyth is a dead person's spirit held in the living world, and not an undead. Effects that turn, rebuke or control undead don't affect it."
+  - name: "Incorporeal Movement"
+    text: "The kyth can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+  - name: "Unkillable Without Silver"
+    text: "If the kyth drops to 0 hit points or would die from anything other than a silvered weapon, it scatters into mountain mist and re-forms 1d4 hours later within 1 mile, at full hit points."
+  - name: "Night Haunt"
+    text: "If the kyth is in sunlight at the start of its turn, it scatters into mountain mist and re-forms within 1 mile at dusk, with the hit points it had."
+  - name: "Kept Off by Statues"
+    text: "The kyth can't willingly move within 30 feet of one of the old statues of the Nirvanis Mountains, and it can't target a creature that is within 30 feet of one."
+actions:
+  - name: "Multiattack"
+    text: "The kyth makes two Soul Claw attacks."
+  - name: "Soul Claw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 8 (2d4 + 3) necrotic damage, and if the target has a soul, its hit point maximum is reduced by the same amount until it finishes a long rest. The target dies if this reduces its hit point maximum to 0."
+  - name: "False Avalanche (Recharge 5–6)"
+    text: "The kyth sends a telepathic image to each creature of its choice within 60 feet, such as a mountain face collapsing across a path or a bridge giving way. The kyth chooses one 20-foot cube within 60 feet for the image to fill. Each target must succeed on a DC 12 Wisdom saving throw or be frightened for 1 minute and treat the cube as impassable; a target can repeat the save at the end of each of its turns, ending the effect on itself on a success. A creature that touches the cube's area learns it is false and ends the effect on itself."

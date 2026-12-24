@@ -7,7 +7,7 @@ tags: ["creature", "fungal", "swamp", "plant"]
 weight: standard
 atmosphere: cursed
 relations:
-  - { rel: culture, kind: originatedIn, target: "993", note: "endemic to Plenjorn Swamp; fruits from the drowned the Grand Tolkarsus preserves" }
+  - { rel: culture, kind: originatedIn, target: "993", note: "endemic to Plenjorn Swamp; fruits from the dead the Grand Tolkarsus preserves" }
 role: controller
 statblocks:
   - { id: pale-communicant-dnd5e-standard, system: dnd5e, label: "Pale Communicant", cr: 5 }
@@ -15,31 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-The Pale Congregation is a single fungus that fills acres of the drowned wood in Plenjorn Swamp and thinks with one mind. It moves about by sending up walking corpses, which the river-folk and the orcs of Tarn call communicants. The fungus hollows out each drowned body and rebuilds it with a web of threads called mycelium. Soft pale fruiting bodies sprout where the eyes and open mouth used to be. A communicant shambles along with its hands out, groping for whatever is near. The mind that steers it is in the ground under the grove, and it steers every other communicant there at the same time.
+The Pale Congregation is a single fungus that fills acres of the drowned wood in Plenjorn Swamp and thinks with one mind. It moves about by sending up walking corpses, which the river-folk and the orcs of Tarn call communicants. The fungus hollows out each body and rebuilds it with a web of threads called mycelium. Soft pale fruiting bodies sprout where the eyes and open mouth used to be. A communicant shambles along with its hands out, groping for whatever is near. The mind that steers it is in the ground under the grove, and it steers every other communicant there at the same time. A communicant turns toward anyone who calls to it, because the Congregation has learned that people who call out will often come closer.
+
+> A drowned man comes up out of the reeds with pale flowers of fungus where his eyes and mouth were. He walks slowly, feeling ahead of him with both hands. Somebody who knew him calls his name, and he turns toward the sound.
 
 ### One mind, many bodies
 
-Dig into the floor of the grove and you find the organism itself, a mat of pale threads running through the peat, the tree roots and the bones. There are miles of thread in it, all connected. The communicants are how it moves and touches things, and it can afford to lose them. When one is cut down, the mat grows another. A party can destroy every communicant in a grove and leave the Congregation almost unharmed, because the mat is still alive under their boots.
+Dig into the floor of the grove and you find the organism itself, a mat of pale threads running through the peat, the tree roots and the bones. There are miles of thread in it, all connected. The communicants are how it moves and touches things, and it can afford to lose them. When one is cut down, the mat grows another from the next body it finds, or from the same one if it is still whole enough. A party can destroy every communicant in a grove and leave the Congregation almost unharmed, because the mat is still alive under their boots. A month later there will be just as many.
 
 ### Why the drowned wood
 
 The fungus needs dead bodies that stay whole. In most country a corpse in warm standing water rots to slime within a week and is no good as a host. Plenjorn is different because the Grand Tolkarsus runs through it, carrying the healing power that Tarn and Glivornax fight over. That power works on dead flesh as well as living, and it keeps a drowned body whole and supple for months.
 
-The Glivornaxi, the orcs who guard Plenjorn, lose dozens of warriors each summer in the War of the Marshes. Their kin carry the dead home from Yugurbas Dyos and lay them in the river at Plenjorn. The water preserves the bodies, and the Congregation grows its communicants from them. A Glivornaxi whose wounds were healed in the river may later see his drowned cousins walk out of the reeds with pale growths like flowers on their faces.
+The Glivornaxi, the orcs who guard Plenjorn, lose dozens of warriors each summer in the War of the Marshes. Their kin carry the dead home from Yugurbas Dyos and lay them in the river at Plenjorn. The water preserves the bodies, and the Congregation grows its communicants from them. A Glivornaxi whose wounds were healed in the river may later see his fallen cousins walk out of the reeds with pale growths like flowers on their faces.
 
 The corpse is all that remains of the person in a communicant. The fungus alone moves it, so turning the undead has no effect. No necromancer made it or commands it.
 
 ### The communion
 
-The Congregation also takes the living. A communicant breathes out a slow pale cloud of spores, which get into the blood of anything close by. A creature that breathes in too much stops being afraid and begins to walk, quite calmly, toward the fungus. People who were pulled out in time call it the most reasonable feeling they have ever had. They were certain that the right thing to do was lie down in the soft pale ground and rest. Those who are not pulled out do lie down, and they drown. A body that settles on the mat comes up as a communicant within days. Elsewhere in the grove it can take a season or two for the threads to reach it.
+The Congregation also takes the living. A communicant breathes out a slow pale cloud of spores, which get into the blood of anything close by. A creature that breathes in too much stops being afraid and begins to walk, quite calmly, toward the fungus. People who were pulled out in time call it the most reasonable feeling they have ever had. They were certain that the right thing to do was lie down in the soft pale ground and rest. Those who are not pulled out do lie down, and they drown in a few inches of water. A body that settles on the mat comes up as a communicant within days. A body elsewhere in the grove that no spores have reached can lie for a season or two before the threads grow out to it.
 
 In a fight, the Congregation uses the cloud to hold ground. It fills the space a party has to cross, and anyone who breathes it may be poisoned as well as lured. The fungus is in no hurry to kill them, since a victim who walks in and drowns gives it a whole body to use.
 
 ### What killing it costs
 
-A communicant bursts when it is finally destroyed. The spores settle into any corpses nearby, which often include the people who just died fighting it, and over the next few days the grove grows new communicants from them. A party that loses someone in the drowned wood has to get the body out, or it may come back as a communicant.
+A communicant bursts when it is finally destroyed. The spores take root in any corpse nearby that is still whole enough to walk. That often includes the people who just died fighting it, and it can include the communicant itself if enough is left. A new mat starts in each of these bodies, even far from the grove, and the body gets up within a few days. A party that loses someone in the drowned wood has to carry the body out to dry ground or burn it the same night, or it may come back as a communicant.
 
-There are two ways to end a Congregation. The first is to burn out the mat, which takes enough fire to dry and char acres of standing peat and is nearly impossible in a swamp. The second is to cut off its supply of bodies. The Glivornaxi would have to burn their own drowned instead of letting the river keep them, and their custom makes that very hard to ask. Even when one grove is cleared, its spores have usually reached the next one already.
+There are two ways to end a Congregation. The first is to burn out the mat, which takes enough fire to dry and char acres of standing peat and is nearly impossible in a swamp. The second is to cut off its supply of bodies. The Glivornaxi would have to burn their own war-dead instead of letting the river keep them, and their custom makes that very hard to ask. Even when one grove is cleared, its spores have usually reached the next one already.
 
 ### Hooks
 
@@ -47,7 +49,7 @@ There are two ways to end a Congregation. The first is to burn out the mat, whic
 
 *The larder.* A naturalist working the edge of Plenjorn has worked out that the Congregation spreads because the river preserves the dead. A narrow strip of threads connects a patch of fungus at the edge of the grove to the rest of the mat. A single fallen Glivornaxi warrior lies in that patch. The naturalist wants to cut the threads and see how long the patch survives without the body. Someone will have to steal the warrior and hide him from his kin, who would put him straight back in the water. Plenjorn's guardians answer that kind of theft with spears.
 
-*The spores went upriver.* A communicant has been found a long way above the drowned wood, in clean water near a Tarni shrine. The mat does not reach that far, and a body does not drift against the current. Someone carried the fungus upriver. If it takes root at the shrine, the current could carry spores past every Tarni landing between here and Plenjorn.
+*The spores went upriver.* A communicant has been found a long way above the drowned wood, in clean water near a Tarni shrine. The mat does not reach that far, and a body does not drift against the current. Someone carried the fungus upriver. If it spreads from that first body into the shrine grounds, the current could carry spores past every Tarni landing between here and Plenjorn.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -58,7 +60,7 @@ REASON IT EXISTS HERE (load-bearing canon integration) — Plenjorn Swamp (id 99
 
 CANON / COSMOLOGY SAFETY (the load-bearing guardrail) — a communicant is explicitly NOT undead. The three-strand death model (world-systems-invariants: soul→Astral, shadow→Malstaris, spirit→Celestia-while-named) is consumed verbatim and used to make the point: all three strands left and never returned; the fungus animates vacated meat like a fallen log, the same "not undead / no necromancer reads it / turn-undead does nothing" register the -bound exemplars use. This deliberately AVOIDS any necromancy/undeath claim AND is explicitly distinguished in-text from the Tarni's thin-death-boundary horror (culture seed line 916-917: the Hollow Hound / name-eater at the Spirit Gates that feeds the spirit-strand). I assert NOTHING about the spirit-strand or the Spirit Gates here — the Congregation is purely biological. No daemon, no lineage, so the 28 daemon-gate defer flags are untouched.
 
-RESIDUE ("what it leaves behind") — Fruiting Death: destroying a communicant plants the next in nearby corpses (often the party's own dead). "Laying to rest" = deny it the floor (burn the peat mat — nearly impossible in a swamp) or deny it bodies (Glivornaxi burning their own drowned instead of letting the river keep them — a hard cultural ask). Both are gameable and both are deliberately costly, keeping it a campaign not an encounter.
+RESIDUE ("what it leaves behind") — Fruiting Death: destroying a communicant plants the next in nearby corpses (often the party's own dead). "Laying to rest" = deny it the floor (burn the peat mat — nearly impossible in a swamp) or deny it bodies (Glivornaxi burning their own war-dead instead of letting the river keep them — a hard cultural ask). Both are gameable and both are deliberately costly, keeping it a campaign not an encounter.
 
 VRAXUNI GUARDRAIL — person-vraxuni canonically owns Plenjorn creature ecology ("shadow-adjacent species taxonomy by behavior"). Per instruction I did NOT attribute anything to him and did NOT use the shadow-taxonomy framing (kept the fungus biological, not shadow-adjacent). The hook naturalist is an explicitly UNNAMED quest-giver. If a named voice is later wanted, Vraxuni is the fit, but that is approval-gated — propose, do not author.
 
@@ -71,10 +73,14 @@ Prose pass: the blurb now allows spores to spread to any nearby corpse, as in Fr
 
 Changed facts: both Tarn and Glivornax claim the healing water, and the fungus in hook 3 was carried upriver, either in a communicant or before one formed. The statblock now has a communicant at 0 hit points burst only once it is destroyed.
 
+In "The larder" the naturalist is right that a patch with no bodies dies. It takes longer than the naturalist expects.
+
 Possible answers: How did the communicant in "The spores went upriver" get there?
 
-A Glivornaxi war-band brought it by boat and left it by the shrine at night, to ruin the water Tarn holds.
+A Glivornaxi war-band brought it by boat with a piece of living mat, and left both by the shrine at night, to ruin the water Tarn holds.
 
 The naturalist from "The larder" stole a warrior's body and hid it upriver, where the orcs would not search. It fruited there.
 
 A Tarni scout carried spores home in the lining of his wet coat. When his boat capsized by the shrine, he drowned. The spores took hold in his body, and the first pale growths still cling to the seams of the coat.
+
+Shazuihni raiders moved a body there on purpose, with a slab of living mat under it. They raid both the Tarni and the Glivornaxi, and drink from neither people's water.

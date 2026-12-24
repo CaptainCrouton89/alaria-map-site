@@ -16,4 +16,4 @@ review:
 ---
 Swampland where the forest meets standing water. Difficult terrain, unpleasant conditions, and fiercely independent communities who've chosen isolation over involvement in Gyv politics.
 
-The Bittermarsh Gyv are considered strange by their own people—more direct, less concerned with elaborate manipulation. Some say the swamp breeds honesty because there's no one worth manipulating. Others say they're playing a longer game than anyone realizes.
+The Bittermarsh Gyv are considered strange by their own people—more direct, less concerned with elaborate manipulation. Other Gyv joke that the swamp breeds honesty because there's no one out here worth manipulating. The more suspicious ones think the Bittermarsh Gyv are playing a longer game than anyone realizes.

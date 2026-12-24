@@ -22,7 +22,7 @@ Then the new moon comes.
 
 When Nyxara goes dark, the weretigers lose themselves. The transformation is involuntary and total, physical and mental. They become apex predators driven by instinct, hunting anything that moves with terrible efficiency. Even their own families are not safe; weretiger camps scatter before the new moon, individuals isolating themselves to minimize the carnage.
 
-The change lasts three nights. When Nyxara's first sliver returns, the weretigers wake—often miles from where they started, sometimes covered in blood they pray isn't human. They've learned to live with this curse, but they've never learned to cure it. Some say it came from a Zelidian blood-ritual gone wrong, others that it's punishment from a tiger-god for some ancient transgression. The weretigers themselves don't speak of origins. They simply endure.
+The change lasts three nights. When Nyxara's first sliver returns, the weretigers wake—often miles from where they started, sometimes covered in blood they pray isn't human. They've learned to live with this curse, but they've never learned to cure it. Outsiders' stories blame a Zelidian blood-ritual gone wrong, or punishment from a tiger-god for some ancient transgression. The weretigers themselves don't speak of origins. They simply endure.
 
 #### The Qipi
 

@@ -33,7 +33,7 @@ WHAT IT IS. creature-seamstalker is the CR5 predator in the requested chain, wit
 
 CANON SAFETY. Canon targets are `plane-phlethageros` and `region-zylogmus-eternus` only. No doctrine about new transport planes is introduced.
 
-DEDUP CHECK. Distinctions in public text are ecological and behavioral: hushbloom-line forms live in shadow-thin environments and scale to fungal spread, while seamstalker hunts marked movement inside active seams. Prayer parasites reroute devotion flows, while this creature closes route geometry.
+DEDUP CHECK. Distinctions in public text are ecological and behavioral: hushbloom-line forms live in shadow-thin environments and scale to fungal spread, while seamstalker hunts marked movement inside active seams. Not said in the public text: prayer parasites reroute devotion flows, while this creature closes route geometry.
 
 EDGE DECISION. Two outward edges to canonical targets encode predator habitat and origin.
 

@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: controller
+statblocks:
+  - { id: bathemiel-dnd5e-standard, system: dnd5e, label: "Standard", cr: 20 }
 ---
 The chained dragon beneath Mpehi, bound in the depths since before humans reached the Free Isles. Bathemiel grants the ruling patrón of Mpehi the power to turn non-living matter to gold, and that gift has made the Gattorini rich past counting and, one patrón after another, mad. The dragon did not come to the islands to give gifts. It came to be held.
 

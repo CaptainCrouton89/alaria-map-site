@@ -6,6 +6,9 @@ blurb: "Svorinthak is an ancient dragon who claims the Lyagnadarr Mountains as h
 tags: ["dragon"]
 sources:
   - "bestiary/dragons/Svorinthak.md"
+role: lurker
+statblocks:
+  - { id: svorinthak-dnd5e-standard, system: dnd5e, label: "Standard", cr: 18 }
 review:
   aiWritten: false
   action: keep
@@ -17,7 +20,7 @@ Unlike dragons who build elaborate lairs filled with treasure, Svorinthak is a h
 Svorinthak's scales are the color of sun-bleached bone, allowing her to blend against the pale rock of the Lyagnadarr peaks. She prefers to hunt at dusk and dawn when the light is uncertain. Her breath is a searing wind that strips flesh from bone and can ignite dry vegetation at considerable distance.
 
 ### Disposition
-Svorinthak is territorial but not aggressive beyond her borders. She has made no moves against the Bazaar of Scales at the edge of her territory, nor does she raid the centaur tribes of Siquestrya (though they fear her regardless). Some scholars believe she views these lesser creatures as beneath her attention; others suggest she values having a buffer of activity that warns her of approaching threats.
+Svorinthak is territorial but not aggressive beyond her borders. She has made no moves against the Bazaar of Scales at the edge of her territory, nor does she raid the centaur tribes of Siquestrya (though they fear her regardless). No one outside the mountains knows why. She may view these lesser creatures as beneath her attention, or she may value having a buffer of activity that warns her of approaching threats.
 
 Those who enter the Lyagnadarr Mountains without permission rarely return. Svorinthak does not negotiate, does not accept tribute, and does not keep prisoners. She is, however, rumored to occasionally speak with those who interest her—though what might interest a dragon of her age is difficult to predict.
 

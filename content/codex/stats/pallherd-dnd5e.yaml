@@ -2,7 +2,7 @@ id: pallherd-dnd5e
 system: dnd5e
 variant: standard
 label: "Pallherd"
-subtitle: "Medium aberration, neutral evil"
+subtitle: "Medium fiend (Malstaris native), lawful neutral"
 defense:
   ac: 15
   acSource: "natural armor"
@@ -23,13 +23,17 @@ languages: ["telepathy 60 ft."]
 cr: 5
 traits:
   - name: "Drover of the Dead"
-    text: "The Pallherd moves the milling shade-crowds of Malstaris by will alone. While at least ten shades are within 60 feet of it, the Pallherd has three-quarters cover from the press of them and its Apathy Barrage gains 30 feet of range. Scatter the crowd or kill the Pallherd and the herd disperses back into aimless drift."
+    text: "Shades drift away from the Pallherd, and it uses this to drive crowds of them. It cannot give them orders. While at least ten shades are within 60 feet of it, the Pallherd has three-quarters cover from the press of them and its Apathy Barrage gains 30 feet of range. Bright light shone into the crowd scatters it. If the crowd is scattered or the Pallherd dies, the shades go back to drifting."
+  - name: "Sunlight Weakness"
+    text: "While in sunlight, the Pallherd has disadvantage on attack rolls, ability checks, and saving throws."
+  - name: "Bound to the Rift"
+    text: "As the Shadowrift that let it across closes, the Pallherd is usually drawn back to Malstaris along with the dark. A few are left behind. Banishment returns it there as well."
 actions:
   - name: "Multiattack"
     text: "The Pallherd makes one Drowning Reach attack and uses Apathy Barrage if it is available."
   - name: "Drowning Reach"
     text: "*Melee Spell Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) psychic damage."
   - name: "Apathy Barrage"
-    text: "The Pallherd looses the gathered flatness of the dead at one creature it can see within 60 feet (90 feet with a crowd at hand). The target must make a DC 15 Wisdom saving throw, taking 18 (4d8) psychic damage and being unable to take reactions until the start of its next turn on a failure, or half as much damage on a success."
+    text: "If any shades are within 60 feet of it, the Pallherd drives a stream of them through one creature it can see within 60 feet (90 feet with at least ten shades). The target must make a DC 15 Wisdom saving throw, taking 18 (4d8) psychic damage and being unable to take reactions until the start of its next turn on a failure, or half as much damage on a success."
   - name: "Drown in the Gray (Recharge 5–6)"
-    text: "The Pallherd drives the shade-crowd over a 15-foot-radius point it can see within 90 feet. Each creature in that area must make a DC 15 Wisdom saving throw, taking 22 (5d8) psychic damage and being restrained by the press of bodies until the end of its next turn on a failure, or half as much damage on a success."
+    text: "If at least ten shades are within 60 feet of it, the Pallherd drives the crowd over a 15-foot-radius point it can see within 90 feet. Each creature in that area must make a DC 15 Wisdom saving throw, taking 22 (5d8) psychic damage and being restrained by the press of shades until the end of its next turn on a failure, or half as much damage on a success."

@@ -19,7 +19,7 @@ Cursed meadowy hills on the southern islands of the Free Isles, where the sun bu
 
 #### Nature
 
-The meadows occupy a chain of islands south of Kokotintin, connected by sandbars at low tide and isolated during high water. The terrain is rolling grassland broken by rocky outcrops, wildflower patches, and the occasional twisted tree. It looks pleasant from a distance, pastoral, even inviting. This is a trap.
+The meadows cover the southern part of Kokotintin's own island and the smaller islands to its south and east. Sandbars connect the islands at low tide, and high water isolates them. The terrain is rolling grassland broken by rocky outcrops, wildflower patches, and the occasional twisted tree. It looks pleasant from a distance, pastoral, even inviting. This is a trap.
 
 The sun here is wrong. Light falls heavier, sharper, more intense than in surrounding areas. Shadows are crisp-edged and seem to resist movement. The animals have adapted: many species have developed bioluminescent organs, reflective scales, or eye structures that can focus and redirect sunlight. Encounter the wrong creature at the wrong angle, and you're blinded, temporarily or permanently.
 
@@ -27,7 +27,7 @@ Local guides wear smoked glass over their eyes and recommend visitors do the sam
 
 #### Kokotintin's Interest
 
-The Valdrossi of Kokotintin control access to the meadows, funding expeditions and taking a substantial cut of any recovered treasures. They maintain supply posts on the northern islands and employ guides who know the safer routes. The family's interest is purely financial. The dungeons below are lucrative, and controlling access means controlling the wealth that emerges.
+The Valdrossi of Kokotintin control access to the meadows, funding expeditions and taking a substantial cut of any recovered treasures. They maintain supply posts in the northern meadows and employ guides who know the safer routes. The family's interest is purely financial. The dungeons below are lucrative, and controlling access means controlling the wealth that emerges.
 
 Adventurer companies operating in Sunshine Meadows pay licensing fees, deposit bonds against expected returns, and submit to "inspection" of recovered goods before leaving the area. The Valdrossi take their percentage, provide healing services at marked-up rates, and maintain just enough infrastructure to keep the treasure flowing. They have no interest in exploring the dungeons themselves. That's what expendable adventurers are for.
 
@@ -51,7 +51,7 @@ Brilliant, corrupted light fills the dungeon. It illuminates without warming, an
 
 The burial place of a lich king who mastered flesh-shaping magic before his transformation to undeath. Bturi was said to reshape his own body at will, growing extra limbs, altering his features, becoming whatever form suited his purposes. His tomb is filled with the results of his experiments: preserved bodies in various states of modification, failed attempts at perfect forms, and treasure accumulated across centuries of magical research.
 
-The tomb is heavily trapped and still defended by constructs of shaped flesh, things that were once human, or several humans, or pieces of many humans assembled into something functional. The lich himself may or may not still exist somewhere in the lower levels; explorers who venture too deep don't return to report.
+The tomb is heavily trapped and still defended by constructs of shaped flesh, things that were once human, or several humans, or pieces of many humans assembled into something functional. The lich himself is dead, and his constructs still follow the last orders he gave them; explorers who venture too deep don't return to report.
 
 The treasure is substantial. Bturi accumulated wealth the way other mages accumulate knowledge, seeing gold and gems as materials for transformation rather than currency. His hoard includes items transformed partially into flesh, coins that beat like hearts, and jewelry that whispers in dead languages.
 

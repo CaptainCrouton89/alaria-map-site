@@ -2,35 +2,35 @@ id: the-quorum-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "The Quorum"
-subtitle: "Large aberration, lawful evil"
+subtitle: "Large aberration, unaligned"
 defense:
   ac: 16
   acSource: "natural armor"
   hp: 161
   hitDice: "17d10 + 68"
   speed: { walk: 30, fly: 40, hover: true }
-abilities: { str: 10, dex: 14, con: 18, int: 17, wis: 18, cha: 20 }
-saves: { int: 7, wis: 8, cha: 9 }
-skills: { deception: 9, insight: 8, perception: 8, persuasion: 9 }
+abilities: { str: 10, dex: 14, con: 18, int: 6, wis: 18, cha: 20 }
+saves: { wis: 8, cha: 9 }
+skills: { insight: 8, perception: 8 }
 conditionImmunities:
   - "charmed"
   - "frightened"
 senses: { blindsight: 30, darkvision: 120, passivePerception: 18 }
-languages: ["Common", "telepathy 120 ft."]
+languages: ["—"]
 cr: 11
 traits:
-  - name: "Reads the Uncounted"
-    text: "The Quorum knows the direction and rough distance to every uncounted person within 1 mile, meaning anyone absent from the current rolls of the community the flock is heading for. A creature it has Bound cannot lose it by hiding."
+  - name: "Feels Loneliness"
+    text: "The Quorum knows the direction and distance to every creature within 1 mile that is alone. For the Quorum's abilities, a creature is alone if it can't see anyone it trusts. A creature that the Quorum has Bound does not count as someone to trust. A creature that stays alone within 1 mile of the Quorum for a day must succeed on a DC 17 Wisdom saving throw or feel that it is expected where the Quorum is. It goes there by a safe route and believes the idea was its own. It repeats the save when a creature it trusts talks to it, ending the effect on a success. The effect also ends if the Quorum dies."
   - name: "Counterfeit Harmony"
-    text: "The Quorum's binding is a forged fragment of false belonging, a manufactured sense that all is in its right place, not a command spoken on a true name. A creature that cannot be charmed is immune to False Quorum and to the Bound condition the Quorum imposes."
+    text: "The Quorum works on feelings and gives no commands. A creature that can't be charmed never feels that it is expected (see Feels Loneliness), and it is immune to False Quorum and to being Bound."
   - name: "False Quorum"
-    text: "An uncounted person who can hear or feel the harmony must succeed on a DC 17 Wisdom saving throw or become Bound. A person makes this save when first within 60 feet of the Quorum and, in combat, at the start of each of the Quorum's turns while in range and not already Bound. A Bound person trusts the Quorum and its flock, will not flee and walks toward the nearest lit brazier by the most direct route available. In combat the person uses their movement for this at the start of their turn. They repeat the save at the end of each of their turns in combat and whenever they take damage, ending the effect on a success. The effect ends immediately if the Quorum dies or the person is shown plain proof that they are uncounted. While the proof holds, the person is immune to the Bound condition from this Quorum."
+    text: "At the start of each of the Quorum's turns, each creature within 60 feet of it that is alone must succeed on a DC 17 Wisdom saving throw or become Bound. A Bound creature is charmed by the Quorum and believes it is among old friends. On its turn it moves toward the Quorum by a safe route and tries to stay within 10 feet of it. It repeats the save at the end of each of its turns and whenever it takes damage. It also repeats the save when a creature it trusts uses an action to speak to it. The effect ends on a success, or if the Quorum dies."
 actions:
   - name: "Multiattack"
-    text: "The Quorum uses Numbering Word twice."
-  - name: "Numbering Word"
-    text: "The Quorum speaks one creature's place in the count. One creature it can see within 120 feet must make a DC 17 Wisdom saving throw, taking 27 (6d8) psychic damage on a failure or half as much on a success. An uncounted creature that fails is also Bound (see False Quorum)."
-  - name: "Recount (Recharge 5–6)"
-    text: "The Quorum makes the flock hear a clerk reading their names from an imaginary roll. Each uncounted or Bound creature within 30 feet must make a DC 17 Wisdom saving throw. On a failure, a creature takes 22 (4d8 + 4) psychic damage, becomes Bound, and is pulled 15 feet toward the nearest lit brazier; on a success it takes half damage and is not moved or Bound."
-  - name: "Reaching Tally"
+    text: "The Quorum uses Welcome twice."
+  - name: "Welcome"
+    text: "One creature the Quorum can see within 120 feet feels a rush of belonging and then has it torn away. The target must make a DC 17 Wisdom saving throw, taking 27 (6d8) psychic damage on a failure or half as much on a success. A creature that fails while it is alone is also Bound (see False Quorum)."
+  - name: "Gather In (Recharge 5–6)"
+    text: "Each creature within 30 feet that is alone or Bound must make a DC 17 Wisdom saving throw. On a failure, a creature takes 22 (4d8 + 4) psychic damage, becomes Bound, and moves up to 15 feet toward the Quorum. On a success it takes half as much damage and is neither moved nor Bound."
+  - name: "Touch"
     text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 12 (3d6 + 2) psychic damage."

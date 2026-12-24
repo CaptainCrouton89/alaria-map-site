@@ -10,6 +10,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: brute
+statblocks:
+  - { id: great-apes-of-the-apelands-dnd5e-standard, system: dnd5e, label: "Standard", cr: 10 }
 ---
 The dominant predators of the Apelands region in the Elder Wilds: massive primates standing forty feet tall, possessed of terrifying strength and violent territorial instincts.
 

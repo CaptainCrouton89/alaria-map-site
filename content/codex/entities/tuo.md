@@ -14,6 +14,6 @@ review:
   action: keep
   notes: "Ruined fortress on Ovuluria River; river 1451 sits S nearby - geo consistent. On-theme."
 ---
-A ruined fortress on the Ovuluria River, strategically positioned between Tadinu and the eastern territories. The fortress dates to an earlier age—some say pre-Scalawag, built by whatever people held this land before the goblins came.
+A ruined fortress on the Ovuluria River, strategically positioned between Tadinu and the eastern territories. The fortress dates to an earlier age, before the Scalawags, built by whatever people held this land before the goblins came.
 
-Both sides want Tuo. Its walls still stand, its position commands river traffic, and whoever holds it controls the Ovuluria's middle reaches. Skirmishes have been fought in its shadow. So far, neither army has committed to a full siege. The ruins are said to be haunted, which gives even battle-hardened Scalawags pause.
+Both sides want Tuo. Its walls still stand, its position commands river traffic, and whoever holds it controls the Ovuluria's middle reaches. Skirmishes have been fought in its shadow. So far, neither army has committed to a full siege. Soldiers on both sides call the ruins haunted, which gives even battle-hardened Scalawags pause.

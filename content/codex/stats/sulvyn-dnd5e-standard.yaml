@@ -1,0 +1,43 @@
+id: sulvyn-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Sulvyn"
+subtitle: "Medium elemental, unaligned"
+defense:
+  ac: 14
+  hp: 18
+  hitDice: "4d8"
+  speed: { walk: 0, fly: 60, hover: true }
+abilities: { str: 8, dex: 18, con: 10, int: 4, wis: 12, cha: 6 }
+damageResistances:
+  - "lightning, thunder"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { darkvision: 60, passivePerception: 11 }
+languages: ["—"]
+cr: 1
+traits:
+  - name: "Air Form"
+    text: "The sulvyn can enter a hostile creature's space and stop there, and it can move through a space as narrow as 1 inch wide without squeezing."
+  - name: "Fleeting Coherence"
+    text: "The sulvyn holds its shape for 1d4 + 2 rounds, then comes undone at the end of its turn. It also comes undone when it drops to 0 hit points. Either way it leaves nothing behind but whatever grit or feathers it was carrying."
+  - name: "Restless"
+    text: "If the sulvyn starts its turn with no moving creature or object within 30 feet of it, it must use its movement to fly toward the nearest one it can see, or away if it sees none."
+actions:
+  - name: "Buffet"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 8 (1d8 + 4) bludgeoning damage, and if the target is Large or smaller, it is pushed 10 feet away from the sulvyn."
+  - name: "Gust (Recharge 5–6)"
+    text: "The sulvyn unravels a little to throw a 30-foot line of wind. Each creature in the line must succeed on a DC 14 Strength saving throw or be pushed 15 feet along the line. A creature flying by its own wings or clinging to rigging that fails also falls 10 feet."
+reactions:
+  - name: "Drawn Along"
+    text: "When a creature or object the sulvyn can see moves away from it, the sulvyn flies up to half its speed after it."

@@ -1,0 +1,32 @@
+id: darklings-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Darkling Hunter"
+subtitle: "Small humanoid (goblinoid), neutral"
+defense:
+  ac: 14
+  acSource: "leather armor"
+  hp: 17
+  hitDice: "5d6"
+  speed: { walk: 30 }
+abilities: { str: 8, dex: 16, con: 10, int: 10, wis: 13, cha: 8 }
+skills: { perception: 3, stealth: 7, survival: 3 }
+senses: { darkvision: 120, passivePerception: 13 }
+languages: ["Common"]
+cr: 1
+traits:
+  - name: "Sight in Its Own Dark"
+    text: "Magical and nonmagical darkness doesn't impede the darkling's darkvision. Inside darkness a darkling has called, even its eyes stop gleaming, and a creature has disadvantage on Wisdom (Perception) checks to find it."
+  - name: "Stilled Breath"
+    text: "The darkling makes no sound when it breathes and can hold its breath for 10 minutes. While it is in dim light or darkness, it can take the Hide action as a bonus action."
+  - name: "Strike From the Dark"
+    text: "Once per turn, the darkling deals an extra 7 (2d6) damage when it hits a creature that can't see it."
+  - name: "Flame-Shy"
+    text: "While the darkling is within 10 feet of an open flame or in bright light, it has disadvantage on attack rolls. The darkling can still fight in daylight; it simply dislikes it."
+actions:
+  - name: "Shortsword"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage."
+  - name: "Shortbow"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 80/320 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage."
+  - name: "Call the Dark (1/Day)"
+    text: "The darkling thickens the shadow into Vulus darkness filling a 15-foot-radius sphere centered on a point it can see within 60 feet. The darkness lasts for 10 minutes or until the darkling is incapacitated or loses concentration (as if concentrating on a spell). Nonmagical light, including torches, lanterns and filtered daylight, can't illuminate it. Magical light can, but a magical light source sheds only dim light inside the area. Several darklings often call overlapping spheres to blanket a whole stretch of trail."

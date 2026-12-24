@@ -20,4 +20,4 @@ Cheykiov was supposed to hold. Thick walls, strong garrison, excellent position.
 
 Now it's ruins. The Silzar stripped what they wanted and moved on. The Gyv haven't rebuilt because no one can agree who should control it, and no one trusts anyone else's garrison.
 
-Some say treasure lies buried in the collapse. Others say something worse than treasure was sealed away when the fortress fell. The ruins are avoided, but not forgotten.
+Local stories put treasure in the collapse, or something worse than treasure sealed away when the fortress fell. The ruins are avoided, but not forgotten.

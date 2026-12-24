@@ -28,7 +28,7 @@ Not hostile: travelers who enter with benign intentions report no direct threats
 
 Paths through the woods shift, though never dramatically and never while you're watching: a trail that led east yesterday may curve south today. Landmarks relocate. Travelers find themselves guided: toward the coast if they're heading that direction, away from certain clearings, toward or away from the forest's heart depending on something no outsider has identified.
 
-Some say the forest is testing visitors. Others say it's protecting something. A few claim Systoril herself, or what she became, is the intelligence behind the watchfulness.
+Locals give different reasons: the forest is testing visitors, or protecting something, or Systoril herself, or what she became, is the intelligence behind the watchfulness.
 
 #### What's Inside
 

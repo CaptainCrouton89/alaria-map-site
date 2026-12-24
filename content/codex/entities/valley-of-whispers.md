@@ -18,6 +18,6 @@ A high mountain valley deep in the Aktarvkus, marked on maps but rarely visited.
 
 The Sylthik consider the place cursed. The Dead Moon Tribe considers it sacred. Neither group spends much time there, but for different reasons.
 
-Some scholars theorize the effect is purely natural—a quirk of the valley's shape and the persistent winds. Others note that the valley sits at the intersection of several minor leylines, suggesting the acoustic distortion might be a symptom of deeper planar interference. A few claim the whispers sometimes carry words that no one present actually spoke.
+The valley's shape and persistent winds explain much of the effect, but the valley also sits at the intersection of several minor leylines, and the acoustic distortion may be a symptom of deeper planar interference. Travelers report that the whispers sometimes carry words that no one present actually spoke.
 
 During the recent revolution, escaped slaves used the valley as a staging ground. The acoustic properties that unnerved their Sylthik pursuers became a tactical advantage—the rebels could coordinate across the valley floor while their enemies stumbled around unable to communicate effectively.

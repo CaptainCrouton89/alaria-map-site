@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: skirmisher
+statblocks:
+  - { id: senwyn-the-agonizer-dnd5e-standard, system: dnd5e, label: "Standard", cr: 11 }
 ---
 Dragon of venomous snakes. A false dragon—self-declared god of venomous snakes—whose very name makes the South Naruaghin spit and curse. She has haunted the western Ishnit Jungles for roughly four centuries, and every year of that occupation has been marked by suffering.
 

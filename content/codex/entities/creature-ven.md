@@ -6,6 +6,9 @@ blurb: "Spirit slaves, usually kept in jars and other small containers."
 tags: ["monster"]
 sources:
   - "bestiary/Ven.md"
+role: minion
+statblocks:
+  - { id: ven-dnd5e-standard, system: dnd5e, label: "Standard", cr: 1 }
 review:
   aiWritten: false
   action: keep

@@ -1,0 +1,33 @@
+id: great-apes-of-the-apelands-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Great Ape of the Apelands"
+subtitle: "Gargantuan beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 231
+  hitDice: "14d20 + 84"
+  speed: { walk: 50, climb: 40 }
+abilities: { str: 26, dex: 12, con: 22, int: 6, wis: 13, cha: 9 }
+saves: { str: 12, con: 10 }
+skills: { athletics: 12, perception: 5 }
+senses: { passivePerception: 15 }
+languages: ["—"]
+cr: 10
+traits:
+  - name: "Siege Monster"
+    text: "The ape deals double damage to objects and structures. A jungle tree it shoves or climbs through may come down: after the ape moves at least 20 feet through forest on its turn, the ground it crossed becomes difficult terrain of smashed trunks and torn vegetation."
+  - name: "Long Reach"
+    text: "The ape's arms are proportionally longer than a smaller ape's. Its fist and seize attacks reach 15 feet, and creatures that rely on cover from foliage gain no benefit from half cover against it."
+actions:
+  - name: "Multiattack"
+    text: "The ape makes two fist attacks, or one fist attack and one seize attack. If it is grappling a creature, it can replace one fist attack with Hurl."
+  - name: "Fist"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 24 (3d10 + 8) bludgeoning damage."
+  - name: "Seize"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one Large or smaller creature. *Hit:* 17 (2d8 + 8) bludgeoning damage, and the target is grappled (escape DC 20). Until the grapple ends, the target is restrained, and the ape can't seize another creature. The hand wraps the whole body; a grappled creature can't make attacks with two-handed weapons."
+  - name: "Hurl"
+    text: "The ape throws a creature it is grappling, or a boulder or felled trunk within reach, at a point it can see within 60 feet. A thrown creature lands prone and takes 28 (8d6) bludgeoning damage, and any creature where it lands must succeed on a DC 20 Dexterity saving throw or take the same damage and be knocked prone."
+  - name: "Territorial Call (Recharge 5–6)"
+    text: "The ape loosens the bass rumble that carries for miles through the jungle. Each creature of the ape's choice within 60 feet that can hear it must make a DC 18 Constitution saving throw, taking 22 (4d10) thunder damage and becoming frightened until the end of its next turn on a failed save, or half as much damage and not frightened on a successful one. Every other great ape within several miles hears the call. If a member of the ape's band is nearby and not already in the fight, one such ape arrives at the edge of the fight 1d4 rounds later; a band can bring in no more apes this way in one fight than it has members, and an ape that arrived this way can't summon more. A rival band arrives 1d6 hours later. Count every ape that can arrive this way when judging encounter difficulty."

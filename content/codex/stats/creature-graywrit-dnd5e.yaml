@@ -23,8 +23,10 @@ senses: { truesight: 30, darkvision: 120, passivePerception: 18 }
 languages: ["Common", "Deep Speech", "telepathy 60 ft."]
 cr: 9
 traits:
-  - name: "The Filed Names"
-    text: "The Graywrit holds the true names of every creature it has filed. A creature whose name is filed cannot be restored to life, contacted by *speak with dead* or similar magic, or located by *scrying* or *divination*, and its name fails when spoken aloud for any magical purpose. When the Graywrit drops to 0 hit points, every filed name is released at once: each affected creature still remembered by name completes its passage and may thereafter be raised normally; the rest end quietly. A *wish* or a *true resurrection* targeting one specific filed name can force that single name's release while the Graywrit lives."
+  - name: "Tearing Out a Sheet"
+    text: "A creature within 5 feet of the Graywrit can use its action to pull one sheet from the robe with a successful DC 17 Dexterity (Sleight of Hand) or Strength (Athletics) check. Finding a particular person's sheet first takes an action and a successful DC 17 Wisdom (Perception) check, which is made with advantage by someone who knew their voice. Tearing a sheet takes no action and frees the spirit in it. A sheet that has been pulled out stays whole until someone tears it, even if the Graywrit is destroyed."
+  - name: "Robe of the Dead"
+    text: "Each sheet in the Graywrit's robe holds the spirit of a dead person. While a spirit is held, it can't leave, it doesn't end, and the dead person can't be restored to life. When a creature that has a spirit dies within 30 feet of the Graywrit, the Graywrit can catch its spirit (no action required) unless it is incapacitated. When the Graywrit drops to 0 hit points or is killed outright, every sheet still in the robe tears. Each spirit goes on to Celestia if someone living knows its true name, and ends if nobody does."
   - name: "Incorporeal Movement"
     text: "The Graywrit can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
   - name: "Innate Spellcasting"
@@ -36,11 +38,11 @@ traits:
       - 1/day each: *compulsion*, *dominate person*
 actions:
   - name: "Multiattack"
-    text: "The Graywrit makes two Cold Rake attacks, or one Cold Rake and one use of Speak the Filed Name if that action is available."
+    text: "The Graywrit makes two Cold Rake attacks, or one Cold Rake and one use of Voice from the Robe if that action is available."
   - name: "Cold Rake"
     text: "*Melee Spell Attack:* +9 to hit, reach 5 ft., one target. *Hit:* 16 (3d8 + 3) necrotic damage, and the target's hit point maximum is reduced by an amount equal to the necrotic damage taken until it finishes a long rest."
-  - name: "Speak the Filed Name (Recharge 5–6)"
-    text: "The Graywrit speaks a name out of its file. One creature it can see within 60 feet must succeed on a DC 17 Charisma saving throw or be *paralyzed* until the end of its next turn as it hears, unbidden, the unsayable name of someone it has lost. A creature whose own name the Graywrit has filed makes this save with disadvantage."
+  - name: "Voice from the Robe (Recharge 5–6)"
+    text: "The Graywrit opens a fold of its robe. One creature it can see within 60 feet must succeed on a DC 17 Charisma saving throw or be *paralyzed* until the end of its next turn as it hears the voice of someone it has lost. A creature that knew one of the people held in the robe makes this save with disadvantage."
 reactions:
   - name: "Withhold"
-    text: "When a creature within 30 feet casts a spell that would restore hit points to, raise, or contact a dead creature, the Graywrit can attempt to file the target name: the caster must succeed on a DC 17 Charisma saving throw or the spell fails and is wasted."
+    text: "When a creature within 30 feet casts a spell that would restore a dead creature to life, the Graywrit snatches at the spirit. The caster must succeed on a DC 17 Charisma saving throw or the spell fails and is wasted."

@@ -1,0 +1,57 @@
+id: the-fallen-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Fallen"
+subtitle: "Medium humanoid (any race), any alignment"
+defense:
+  ac: 20
+  acSource: "plate, shield"
+  hp: 212
+  hitDice: "25d8 + 100"
+  speed: { walk: 30 }
+abilities: { str: 20, dex: 14, con: 18, int: 14, wis: 14, cha: 18 }
+saves: { str: 9, con: 8, wis: 6 }
+skills: { athletics: 9, history: 6, intimidation: 8, perception: 6 }
+senses: { darkvision: 60, passivePerception: 16 }
+languages: ["Common", "any two languages"]
+cr: 12
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Fallen fails a saving throw, it can choose to succeed instead, drawing on one of the order's warding trinkets."
+  - name: "The Order's Hoard"
+    text: "The Fallen carries a handful of the magic items gathered in the Tower of Gwyndar, and its weapon attacks are magical. Its Hoard Blade is a +1 weapon (included in the attack). A party that defeats it inherits nothing automatically: the orb chooses the next champion."
+  - name: "Nightmare Rider"
+    text: "The Fallen usually rides its immortal nightmare (use the *nightmare* statblock). While mounted, the Fallen has advantage on melee attack rolls against unmounted creatures smaller than its mount, and an attack that targets the mount can be redirected to the Fallen."
+actions:
+  - name: "Multiattack"
+    text: "The Fallen makes three Hoard Blade attacks. It can replace one of them with Champion's Command."
+  - name: "Hoard Blade"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 5 ft., one target. *Hit:* 10 (1d8 + 6) slashing damage plus 7 (2d6) necrotic damage."
+  - name: "Champion's Command"
+    text: "Up to three allies within 60 feet that can hear the Fallen can each use a reaction to move up to half their speed or make one weapon attack."
+  - name: "Orb-Sent Nightmare (Recharge 5–6)"
+    text: "The Fallen lifts the dark orb and shows its visions to every creature of its choice within 30 feet. Each must make a DC 16 Wisdom saving throw, taking 22 (4d10) psychic damage and becoming frightened of the Fallen until the end of its next turn on a failed save, or half as much damage on a successful one."
+reactions:
+  - name: "Parry"
+    text: "The Fallen adds 4 to its AC against one melee attack that would hit it. To do so, it must see the attacker and be wielding a melee weapon."
+legendaryCount: 3
+legendary:
+  - name: "Strike"
+    text: "The Fallen makes one Hoard Blade attack."
+  - name: "Spur the Nightmare"
+    text: "The Fallen's mount moves up to its speed without provoking opportunity attacks."
+  - name: "Draw From the Hoard (Costs 2 Actions)"
+    text: "The Fallen pulls a stored item and uses it: either it regains 20 hit points, or one creature it can see within 60 feet must succeed on a DC 16 Dexterity saving throw or take 18 (4d8) force damage and be knocked prone."
+lairIntro: "Inside the Tower of Gwyndar, on initiative count 20 (losing initiative ties), the Fallen takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Armory Wakes"
+    text: "A weapon from the tower's racks flies at one creature the Fallen can see within 60 feet: *Ranged Spell Attack:* +8 to hit, *Hit:* 11 (2d10) force damage."
+  - name: "The Hidden Stair"
+    text: "The tower folds its corridors. One creature the Fallen can see must succeed on a DC 16 Wisdom saving throw or be moved to an unoccupied space on another floor of the tower within 60 feet of its current position."
+  - name: "Past Champions"
+    text: "The orb shows the deaths of earlier Fallen. Each creature of the Fallen's choice within 30 feet of it must succeed on a DC 16 Wisdom saving throw or have disadvantage on its next attack roll."
+regionalEffects:
+  - name: "Destiny Dreams"
+    text: "Creatures who sleep within 6 miles of the tower dream of a dark orb and a hidden door. A creature the orb has marked as a possible successor can follow these dreams to the tower without a map."
+  - name: "Hidden Ways"
+    text: "Paths within 1 mile of the tower bend away from it; a creature not guided by the orb must succeed on a DC 15 Wisdom (Survival) check each hour or end up walking away from the tower. If the Fallen dies, these effects fade over 1d10 days, until the orb chooses a new champion."

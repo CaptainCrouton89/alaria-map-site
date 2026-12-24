@@ -1,0 +1,50 @@
+id: elemental-knight-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Fire Knight"
+subtitle: "Large construct, chaotic neutral"
+defense:
+  ac: 19
+  acSource: "sealed war-plate"
+  hp: 133
+  hitDice: "14d10 + 56"
+  speed: { walk: 30 }
+abilities: { str: 20, dex: 10, con: 18, int: 6, wis: 12, cha: 6 }
+saves: { str: 8, con: 7 }
+damageImmunities:
+  - "fire, poison, psychic"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 11 }
+languages: ["understands the war-tongue of its makers but can't speak"]
+cr: 8
+traits:
+  - name: "Bound Element"
+    text: "This block is the fire knight. For a knight of another plane, swap every fire damage type and fire immunity for the element's own type (cold for a water knight, radiant for a light knight, bludgeoning for a stone knight, and so on)."
+  - name: "Burning Plate"
+    text: "A creature that touches the knight or hits it with a melee attack while within 5 feet of it takes 5 (1d10) fire damage. Snow and rain within 10 feet of it turn to steam, lightly obscuring that area."
+  - name: "Channeler-Hatred"
+    text: "The knight has advantage on attack rolls against any creature it has seen cast a spell or shape an element within the last minute, and it moves toward the nearest such creature in preference to any other target."
+  - name: "Last Order"
+    text: "The knight keeps its standing order. It ignores creatures that keep to the ground or road its order covers until one of them attacks it or a channeler comes into view."
+  - name: "Closing Word"
+    text: "A creature that has reconstructed this knight's closing-word from the sigils on its armor can use an action to speak it within 30 feet of the knight. The knight drops to 0 hit points, and its element returns to its plane."
+  - name: "Unbound"
+    text: "When the knight drops to 0 hit points, the seal fails and the fire gutters back toward Yolus. Nothing remains but empty, cooling plate."
+actions:
+  - name: "Multiattack"
+    text: "The knight makes two Greatsword attacks."
+  - name: "Greatsword"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 12 (2d6 + 5) slashing damage plus 7 (2d6) fire damage. A flammable object hit by the blade ignites."
+  - name: "Seam Flare (Recharge 5–6)"
+    text: "Fire roars out of the knight's joints and breathing-slots. Each creature in a 15-foot cone must make a DC 15 Dexterity saving throw, taking 28 (8d6) fire damage on a failed save, or half as much on a success."
+reactions:
+  - name: "Hold the Line"
+    text: "When a creature within 10 feet of the knight moves away from it, the knight makes one Greatsword attack against that creature."

@@ -14,7 +14,7 @@ The Mumbling Forest dominates the southwestern coast of Tythikerys, a dense wood
 
 #### Geography
 
-The forest covers approximately 60 miles of coastline and extends 20-30 miles inland. The trees are ancient, tall, and densely packed, their canopy blocking most sunlight from the forest floor. The terrain is uneven, with ravines, hidden streams, and sudden clearings that appear without pattern.
+The forest covers the southern shore of Bluesong Bay and about 260 miles of the open coast beyond it, and extends 40-75 miles inland. The Royko River crosses it to reach the sea. The trees are ancient, tall, and densely packed, their canopy blocking most sunlight from the forest floor. The terrain is uneven, with ravines, hidden streams, and sudden clearings that appear without pattern.
 
 The coast where the forest meets Bluesong Bay is rocky and difficult to navigate, with few natural landing spots for ships.
 
@@ -24,13 +24,14 @@ The "mumbling" that gives the forest its name is audible from the forest's edge 
 
 Some who have spent time in the forest report that the mumbling occasionally seems to form words: phrases in their native tongue, names, warnings. Whether this is a property of the sound or a product of minds trying to find meaning in noise is unknown.
 
-The sound does not cease at night. Some say it grows louder.
+The sound does not cease at night. Tytheri who camp near the tree-line swear it grows louder.
 
 #### Inhabitants
 
 Whatever lives in the Mumbling Forest has never been clearly documented by anyone who came back able to document it.
 
-**What is known:**
+##### What is known
+
 - The Tytheri avoid the forest despite its proximity to their territory
 - Animals from the surrounding area do not enter
 - Travelers who venture in often become lost despite simple routes
@@ -61,6 +62,8 @@ Those who wish to enter the Mumbling Forest should understand that:
 The wisest approach is not to enter at all.
 
 <!-- author-notes -->
+Size and the course of the Royko measured on the painted map. The page used to give 60 miles of coast and a depth of 20-30 miles.
+
 GM-true (public text stays mysterious to outsiders, but the cause is fixed canon): the Mumbling Forest is an old uncut Faesong reservoir—one of the deep pools where the emotion-and-harmony current condenses into fae. The fae ARE condensed Faesong, made of the local ground; there is no separate fae plane and nothing is "bleeding through." A fae court condensed here long ago, of this forest's own song.
 
 The pool has since soured—the same kind of discordance the world's reservoirs have begun to suffer (cf. the souring of Melera Skeyad and the broader "the voices sound hungry" third threat). This is an *independent, local* instance, NOT the Surrey Mahaila corruption spreading here and NOT caused by the Queen of the Forest; the current is one current, so the phenomenon is the same, but the cause is local. Do not author any Queen→Mumbling causal link.

@@ -2,12 +2,12 @@
 id: "creature-bidestone"
 name: "Bidestone"
 entityType: creature
-blurb: "A guardian-spirit bound in its own grave-marker that stands so long as its name is read true, and takes a mispronouncing tongue for a defiler's."
+blurb: "The spirit of a Tarni warrior, bound into a grave-marker to guard the dead. It lets you pass if you read the name on the stone correctly."
 tags: ["creature", "spirit", "true-name", "grave-marker", "soldier"]
 weight: minor
 atmosphere: sacred
 relations:
-  - { rel: culture, kind: originatedIn, target: "1150", note: "set in the Tarni cairn-fields above the Spirit Gates of Tarn, where a dead warrior's true name is carved into the marker so the spirit can be kept and called" }
+  - { rel: culture, kind: originatedIn, target: "1150", note: "the Tarni bind a dying warrior's spirit into the grave-marker, and set the markers in the cairn-fields above the Spirit Gates" }
 role: soldier
 statblocks:
   - { id: bidestone-dnd5e, system: dnd5e, label: "Standard", cr: 2 }
@@ -15,37 +15,39 @@ review:
   aiWritten: false
   action: keep
 ---
-A bidestone is a guardian-spirit the Tarni keep on purpose, bound into the grave-marker that carries its name. Where the lacuna and the skeinwane prey on the names of the dying, the Tarni do the opposite with their honoured dead. Above the Spirit Gates they carve a fallen warrior's true name deep into a cairn-stone, and the spirit, held by the carved name, bides there as a watchman over the field of the dead. So long as the name stands cut into the rock and is spoken true, the bidestone stands with it.
+When a Tarni warrior who has agreed to it is dying of wounds, the family brings the grave-marker to the bedside. It is already carved. A spirit-seer kneels between the warrior and the stone, and at the moment of death she speaks a command in Deoric, the language of magic, which costs her some of her own life. The spirit goes into the stone instead of leaving the world. The stone is set up over the grave, and from then on the dead warrior stands guard there. The spirit and its stone together are called a bidestone.
 
-Read the carved name aloud and correctly and you are known for kin; the bidestone will not strike, and it may answer one thing asked of it, the way a posted sentry passes word. Get the name wrong, or set a chisel to the stone, and it takes you for a defiler come to unmake one of its dead, and it strikes with a will. It is no risen corpse, and turning the undead does nothing to it — the body crossed long ago, and only the name was ever held back. The danger runs both ways, though. A name read wrong too many times, or worn off the face of the marker, begins to fail the spirit it was holding, and a bidestone whose stone goes blank weakens toward nothing as the un-naming wears at it.
+The Tarni are orcs of the river Tolkarsus, and most bidestones stand in the cairn-fields above the Spirit Gates, the stone pillars where Tarni go to speak with their dead. They guard against grave-robbers, and against things that come to the Gates to feed on the dying.
 
-This is the seam the other haunts of the Gates can work open. A name a skeinwane peels off a Tarni cairn leaves the bidestone there unable to be satisfied, set to keep a marker that no longer answers to anyone living. And a bidestone whose name is finally lost does not cleanly end. It sinks into a cantrote, the last unfinished syllable of itself looping in the dark.
+### Getting past one
+
+After dark, anyone who comes within a few steps of the marker sees a gray figure in armor standing beside it. It waits for them to read out the name on the stone. If they try to walk past without reading, it steps in front of them and points at the letters.
+
+Tarni names are hard for outsiders to say, and Tarni children are taught to read the ones in their own field. Someone who reads the name correctly is taken for family. The guardian lets them pass, and will answer one question if it can. Someone who gets the name wrong, damages the stone or pushes past without reading is taken for a robber, and it attacks.
+
+It can be fooled. A [[creature-skeinwane|skeinwane]], which steals names and voices from the dying, can read the marker in the voice of a dead relative, and the guardian steps aside for it.
+
+### What happens to the stone
+
+The stone holds the spirit, so striking down the figure only drives it back inside until the next night.
+
+If the letters wear away, nobody can read the name, and the guardian lets nobody pass, not even its own grandchildren. It warns them back, and it attacks if they come closer. Families recut the letters every few years for this reason.
+
+If the stone is broken, the spirit is free to go. It lasts in Celestia, where the dead go, if somebody living knows its true name. That is a different name from the one on the stone. A true name can be used to control its owner, so a family that knows it keeps it secret and tells it to one or two people in each generation. If nobody living knows it, the spirit ends when the stone breaks.
 
 ### Hooks
 
-*The chiselled name.* A road crosses a Tarni cairn-field that can only be passed safely at night by naming each marker true as you go. Someone has gone ahead and deliberately cut one stone's carved name wrong, so that anyone reading the markers in good faith will misname that one and rouse its guardian. Whoever set the trap wanted the field's watchmen woken, and wanted it to look like the travelers' own mistake.
+*The altered stone.* A road runs through a cairn-field, and travelers cross it at night by reading each marker as they pass. Last week a guardian killed two traders who had made the crossing for years. Someone has filled in one stroke of a letter with gray clay, so that everyone who reads it carefully gets it wrong. It was done by a person who can read Tarni, and the traders were carrying a letter to the Spirit Council, which rules Tarn.
 
-*The last who knew it.* A Tarni line needs a forebear's true name spoken at his cairn, and the last person who carried it died before he could pass it on. The bidestone there is thinning as the name goes unsaid, and the family has turned up a stranger who, by some old record, may yet be able to recover and speak it. They have a season at most before the guardian fades past saving.
+*The last who knew it.* Frost has cracked the marker of a warrior named Vrigun, and it won't last the winter. The old aunt who kept his true name died suddenly in the spring and hadn't told anyone. Vrigun knows it himself, but he will tell only his own blood. The one descendant left is Thrakri, who quarreled with the family and went to live among the Glivornaxi, the Tarni's enemies in the Water War. Someone has to bring her home across that border, and she has to want to come.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+The guardian is the warrior's own spirit, caught at the moment of death. The carved name doesn't hold it there. The stone does. The carved name is the warrior's ordinary full name.
 
-WHAT IT IS — a guardian-spirit DELIBERATELY KEPT by the Tarni in its own grave-marker, role soldier, CR 2, minor weight. The inverse of the batch's predators: the Tarni hold a dead warrior's true name in carved stone ON PURPOSE so the spirit bides as a watchman. Read the name true = known for kin, may answer one thing; misname or deface = taken for a defiler, struck; name effaced / read wrong enough = the un-naming weakens it toward nothing.
+The rite, the family's secret, the figure returning the next night and the guardian being fooled by a skeinwane were invented for this entry. The skeinwane entry has to match the last one.
 
-LENGTH — minor: definitional opener + two tight paragraphs + a short cross-link beat + Hooks (2). NO residue/death-leaving section (forbidden at this weight). NOT UNDEAD rotated to one short clause mid-paragraph ("no risen corpse, and turning the undead does nothing to it"), NOT the opener.
+A cantrote is sometimes found near a broken bidestone. It is left by a reading that was cut short partway through the name, and it is not the guardian.
 
-DEDUP / WHAT IT IS NOT:
-- vs creature-namespeakers: namespeakers LEARN true names to CONTROL the living; a bidestone GUARDS one carved name and is bound to its marker. Different relation to the name (guard one vs wield many).
-- vs the batch's predators (lacuna/skeinwane): stated in the opener — they prey on names of the dying; the Tarni keep theirs on purpose. The bidestone is the kept-name counterpart.
+*The altered stone:* a clerk of the Spirit Council did it. The letter shows that he has been selling passage on the river to the Shazuihni raiders. The clay washes out with water, and if somebody then reads the name as it was first cut, the guardian will tell them who covered the letter.
 
-CANON. Tarn (id 1150) and the Spirit Gates of the Grand Tolkarsus consumed as the setting: the Tarni cairn-fields above the Gates, a dead warrior's true name carved into the marker so the spirit can be kept and called. I assert nothing new about Tarni rites beyond the carved-name custom. Spirit (aberration) per the batch, kept in the world by the held name, not undead.
-
-CROSS-LINKS (food-web): part of the Spirit Gates trio (skeinwane wears / lacuna eats / bidestone guards). RECIPROCAL with skeinwane — a name a skeinwane peels off a Tarni cairn leaves that grave's bidestone unable to be satisfied (authored on both files to match). DEGRADATION link to cantrote (#5) — a bidestone whose carved name is finally lost sinks into a cantrote (the last syllable looping), authored on both files.
-
-RESOLUTION BEAT = NONE. No residue, no rescue-clock, no self-renewal.
-
-EDGE (one only, one direction; reverse computes): culture/originatedIn → 1150 (Tarn). Target verified. Reverse not authored; lacuna / skeinwane / cantrote / Spirit Gates named in prose only.
-
-NAME. "Bidestone" — coined: bide (to abide, to wait, to keep post) + stone (the carved grave-marker it is bound in). The -stone head is distinct from the batch's other heads and not retired/saturated. grep -ri clean before commit.
-
-STATBLOCK: CR 2, PB +2; soldier chassis (holds a post). Bound to the Marker (30-ft tether, +2 AC / advantage on saves at the post — trait simplified per the spec's correction, base AC 15 left as the away-from-post value), Read True/Read False (the name-true vs name-false behavior and the un-naming weakening), Hold the Post reaction, Name a Defiler. No scholar attribution; hook quest-givers unnamed.
+*The last who knew it:* Thrakri will come if she is allowed to bring her Glivornaxi husband. The family will object. Vrigun won't.

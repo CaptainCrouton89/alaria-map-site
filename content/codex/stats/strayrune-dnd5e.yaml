@@ -19,14 +19,14 @@ traits:
   - name: "Runs Every Surface"
     text: "In the tipping gravity of the labyrinth the strayrune treats wall, floor, and ceiling alike. It ignores difficult terrain made of rubble or tight passage, and opportunity attacks against it are made with disadvantage while it moves."
   - name: "Erased Wake"
-    text: "While a creature is under the effect of the strayrune's Sever the Trail and the strayrune is alive, it cannot recall the route it traveled to reach its current location and has disadvantage on any check or effect that would let it retrace or navigate that path."
+    text: "While a creature is under the effect of the strayrune's Sever the Trail and the strayrune is alive, it cannot recall the route it traveled in the hour before the effect began, and has disadvantage on any check or effect that would let it retrace or navigate that path."
 actions:
   - name: "Multiattack"
     text: "The strayrune makes two Rake attacks."
   - name: "Rake"
     text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) slashing damage."
   - name: "Sever the Trail (Recharge 5–6)"
-    text: "The strayrune presses on one creature's sense of where it is. The target must be within 30 feet and able to be sensed by the strayrune, and must succeed on a DC 12 Wisdom saving throw or lose all memory of the route it has traveled in the past hour (see Erased Wake). The effect ends if the strayrune dies or the creature spends an hour beyond the strayrune's reach, after which the suppressed route surfaces again over the following hour."
+    text: "The strayrune presses on one creature's sense of where it is. The target must be within 30 feet and able to be sensed by the strayrune, and must succeed on a DC 12 Wisdom saving throw or lose all memory of the route it has traveled in the past hour (see Erased Wake). The effect ends if the strayrune dies or the creature gets more than 300 feet from it. The memory of the route then returns over the next hour, as long as the creature stays that far away."
 bonusActions:
   - name: "Fade"
     text: "The strayrune takes the Dash or Disengage action."

@@ -65,7 +65,7 @@ lair:
     text: "The corridors move. The Distraint and the debtor are each moved up to 30 feet to a position The Distraint chooses, and the debtor must succeed on a DC 18 Strength saving throw or be knocked prone on arrival."
 regionalEffects:
   - name: "The Books Will Not Close"
-    text: "These regional effects apply only while the Distraint is near Vellum's records hall. Vellum can locate anyone enrolled on the same plane, even outside this area. Vellum learns at once if someone forges or strikes out an entry within that mile while the effect is active."
+    text: "These regional effects apply only while the Distraint is near Vellum's records hall. Vellum can locate anyone enrolled on the same plane, even outside this area. Vellum learns at once if someone forges or strikes out an entry within 1 mile of the Distraint while the effect is active."
   - name: "Bright Braziers"
     text: "Lit braziers within 1 mile of The Distraint flare up as it passes, and their light can be seen from twice as far away."
   - name: "Moving Corridors"

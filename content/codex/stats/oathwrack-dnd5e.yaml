@@ -22,7 +22,7 @@ traits:
   - name: "Bound to the Oath"
     text: "The Oathwrack can deal damage only to the oathbreaker whose broken shield-oath called it forth, and to any creature that knowingly shields or aids that oathbreaker. Its attacks against all others automatically miss and its effects do not touch them. It strikes past anyone standing between it and its target."
   - name: "Knows the Name"
-    text: "The Oathwrack holds the true name spoken in the broken oath. It always knows the oathbreaker's location on any plane and cannot be hidden from or deceived as to their identity. Its attacks against the oathbreaker ignore cover and the protection of armor and shields, passing through the violated bond."
+    text: "The Oathwrack holds the broken oath and the name it was sworn under. It always knows the oathbreaker's location on any plane and cannot be hidden from or deceived as to their identity. Its attacks against the oathbreaker ignore cover and the protection of armor and shields, passing through the violated bond."
   - name: "Manifest on the Breaking"
     text: "The Oathwrack exists only while the oath remains broken and unanswered. It unravels at once if the oathbreaker dies, atones by the warband's terms and is taken back, or is released aloud from the oath by the brother who was betrayed."
 actions:

@@ -29,7 +29,7 @@ Seamleeches feed on the blood of the mark and leave its scent on travelers they 
 Bloodpact is the pact ignition that starts the mark and keeps witness pressure in motion. Blooddebt is the later stage: it only appears when containment stacks and marked flow overflows the corridor.
 Hushbloom chains feed from secret-shade pockets and shadow-thin bloom surfaces. Bloodpact tracks unresolved obligations in corridor faults and keeps the prey list moving until a crossing route becomes unstable.
 
-Tithe creatures move devotion through prayer streams. Bloodpact follows sealed blood obligations and leaves worship untouched.
+Tithereaves and falsethuribles prey on prayers. Bloodpact follows sealed blood obligations and leaves worship untouched.
 
 ### Resolution edge
 A bloodpact knot resists brute-force erasure. A counter-witness slate can split the creature's tally at a contested ritual station, and the creature retreats into a nearby seam for a short interval when the active witness ring is disrupted. Sealing that ring and then reopening it on a clean mark is how crews keep the crossing open.
@@ -48,7 +48,8 @@ CANON SAFETY. It anchors to canonical anchors only: `plane-phlethageros` for set
 
 DEDUP CHECK. The creature is adjacent to blood-debt ecology, so the public comparison now includes the nearest neighbor: Bloodpact is the pact ignition and first tally; Blooddebt is the consequence giant and corridor-collapse stage. It is also contrasted with hushbloom/wanspit/gloamharrow/mirkspeck/gravepall by behavior and habitat. Hushbloom neighbors stay in secret-shade pockets with fungal spread. Bloodpact stays in corridor faults and tracks unpaid marks. It is also contrasted with tithereave/tithewarden/falsethurible by route:
 - hushbloom/wanspit/gloamharrow/mirkspeck/gravepall move through shadow systems
-- tithereave/tithewarden/falsethurible read devotion currents.
+- tithereave/falsethurible read devotion currents.
+- tithewardens drive condemned people to the braziers.
 
 
 HEAD ACCOUNTING. Ledger delta consumed: -pact. ROLE/STAT. frontmatter role leader with `creature-bloodpact-dnd5e-standard` CR8.

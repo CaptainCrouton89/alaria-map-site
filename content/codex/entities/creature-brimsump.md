@@ -7,7 +7,7 @@ tags: ["creature", "aberration", "swamp", "water", "leader", "legendary"]
 weight: legendary
 atmosphere: cursed
 relations:
-  - { rel: culture, kind: originatedIn, target: "993", note: "the Plenjorn basin's standing water risen to a single will; the apex the whole fen ultimately feeds, gathering the drowned in its deep" }
+  - { rel: culture, kind: originatedIn, target: "993", note: "the standing water of one closed basin in the swamp, a few miles across" }
 role: leader
 statblocks:
   - { id: creature-brimsump-dnd5e, system: dnd5e, label: "Standard", cr: 16 }
@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A Brimsump is a marsh basin whose standing water has woken up as a single creature. Every pool and slow channel in the basin is part of it, and they share one mind. It has no separate body to find, and it reaches as far as the wet ground does. It raises the flood when it wants to reach further and lowers it to leave sucking mud behind, and it hoards the bodies of people who drown in its water. The one in Plenjorn Swamp takes the war-dead of the Glivornaxi orcs who guard the place.
+A Brimsump is a marsh basin whose standing water has woken up as a single creature. Every pool and slow channel in the basin is part of it, and they share one mind. It has no separate body to find, and it reaches as far as the wet ground of its basin does. It raises the flood when it wants to reach further and lowers it to leave sucking mud behind, and it hoards the bodies of people who drown in its water. The one in Plenjorn Swamp fills a single closed basin a few miles across, and it takes the war-dead of the Glivornaxi orcs who guard the place.
 
 ### The will in the water
 
@@ -27,7 +27,7 @@ People who live on the basin learn to judge its mood from the water, much as the
 
 ### What it gathers
 
-The marsh villages lower their voices when they talk about the drowned. The Brimsump may feed on the bodies, but it also collects them. In the deepest part of the basin the water never moves or warms, and a body lasts there for years. The Brimsump draws its drowned down to that place and arranges them. It knows each one's everyday name, the one their family used, and the last word they said as they went under, because the water heard it. It never learns a true name, and it has no hold on the dead themselves. Their souls and shadows left at death, and nothing the Brimsump does reaches Celestia.
+The marsh villages lower their voices when they talk about the drowned. The Brimsump may feed on the bodies, but it also collects them. In the deepest part of the basin the water never moves or warms, and a body lasts there for years. The Brimsump draws its drowned down to that place and arranges them. It remembers the voices and last words of the people who drowned in its own water, and it knows the everyday names their families used. Of the war-dead the river brings it, it knows only the names it hears their families call in the shallows. It never learns a true name, and it has no hold on the dead themselves. Their souls and shadows left at death, and nothing the Brimsump does reaches Celestia.
 
 Most things that drown in the basin end up in its keeping, whatever killed them. The river brings it the war-dead, and the channels bring it small animals that no other predator claimed. In a fen with lullmires or straybogs it also collects the bodies those creatures leave behind. A lullmire drags travelers under a mat of roots that looks safe to walk on. A straybog uses reflections to make deep water look like solid ground.
 
@@ -35,21 +35,25 @@ In Plenjorn it has a rival for the bodies. The Pale Congregation is a fungus tha
 
 The Brimsump also uses the voices of the people it has drowned. A hoargall, the cold gel found in the southern fens, repeats the voices of its dead without meaning to. The Brimsump picks a voice and a listener who knew it, and calls that person toward the deep water.
 
+> The water in the channel drops a foot while the boat is crossing it. The hull settles into mud. Then, from the deep pool ahead, a voice calls the boatman by the name his mother used, and it is his mother's voice. She drowned here nine years ago, calling out to him.
+
 ### Why you cannot drain it
 
 Fighting cannot kill a Brimsump. A party can fight off the corpses it throws up and keep their footing when a wave hits or the mud gives way. Even if they drive the Brimsump out of the water around them, it sinks through the mud and rises again at dusk. It would die only if the whole basin were drained dry, and no army has ever drained a swamp. The rains come back and the river keeps feeding it, so the Brimsump rises again from whatever water is left.
 
-The only thing that has ever worked is to leave. A Brimsump cannot follow anyone past the edge of its basin onto dry ground. People who get out stay out of the deep fen in the high-water season, when its reach is longest.
+The only thing that has ever worked is to leave. A Brimsump cannot follow anyone past the edge of its basin onto dry ground, and it has no power over anyone standing where its water does not reach. People who get out stay out of the deep fen in the high-water season, when its reach is longest.
 
 The Glivornaxi make no attempt to kill the one in Plenjorn. They map where it has the strongest hold on the water and keep their people on higher ground. They have also learned not to leave their dead in any channel where the water has lately been calling names.
 
 ### Hooks
 
-*The flood that won't recede.* A trading basin floods every monsoon and drains every dry season. This year the water is still high months past its time. The villages on its edge are being pushed off their ground, and the deep is filling with whatever the high water drags down. A Brimsump has woken under the basin and is holding the flood in place. The villagers cannot fight it and cannot stay. They need someone to find safe ground on their side of the basin's edge and work out how many seasons they have to move everyone there.
+*The flood that won't recede.* Far from Plenjorn, monsoon floods cover a trading basin every year. The water usually drains away in the dry season, except from one deep pool where the drowned have collected for generations. This year a Brimsump has woken in that pool and is holding the flood in place, months past its time. The villages on the basin's edge are being pushed off their ground, and the pool is filling with whatever the high water drags down. The villagers cannot fight it and cannot stay. They need someone to find safe ground on their side of the basin's edge and work out how many seasons they have to move everyone there.
 
-*The voice that calls the right name.* A Glivornaxi elder keeps walking out toward the deep water at night, following the voice of a daughter the river took a decade ago. Twice now her kin have caught her waist-deep in the mire and dragged her back. The Brimsump has her daughter's name and last word, and it will go on using them for as long as the elder can hear. It cannot be bargained with or killed, so the way to save her is to get her out of the basin. She does not want to go, because leaving means never hearing her daughter again.
+*The road that came up.* An old stone causeway has come up out of the water in one night, dry from end to end. It runs straight across the basin and would save traders a day. A Glivornaxi map-keeper has found the same thing in her grandmother's notes: the road came up, people used it for a week, and the water returned when it was crowded. The first caravans are already on it, and they think she wants to keep it for her own people.
 
-*Where the dead actually went.* The Glivornaxi leave their war-dead in the river, which keeps a body whole for months, and families pole out to the shallows to sit with them. A scholar of the marshes has worked out that for years some of the bodies have been leaving those shallows and settling into the deep, where the Brimsump keeps them and knows their names. He wants proof, which means going down among the bodies it keeps and coming back. Depending on who hears it first, that proof could break the Glivornaxi's faith in the river that heals them, or make it easier for the Brimsump to lure their families into the deep.
+*The voice that calls the right name.* A Glivornaxi elder keeps walking out toward the deep water at night, following the voice of a daughter who drowned in the basin a decade ago. Twice now her kin have caught her waist-deep in the mire and dragged her back. The Brimsump has her daughter's name and last word, and it will go on using them for as long as the elder can hear. It cannot be bargained with or killed, so the way to save her is to get her out of the basin. She does not want to go, because leaving means never hearing her daughter again.
+
+*Where the dead actually went.* The Glivornaxi leave their war-dead in the river, which keeps a body whole for months, and families pole out to the shallows to sit with them. A scholar of the marshes has worked out that for years some of the bodies have been leaving those shallows and settling into the deep, where the Brimsump keeps them. He wants proof, which means going down among the bodies it keeps and coming back. Depending on who hears it first, that proof could break the Glivornaxi's faith in the river that heals them, or send their families out onto the water to call to the missing. The Brimsump would learn those names and use them to draw the families into the deep.
 
 <!-- author-notes -->
 GM answers:
@@ -80,4 +84,10 @@ PROSE PASS (facts changed): the page used to say the lullmire and straybog feed 
 
 Prose pass: the original leaves the length of the awakening and the fate of individual drowned bodies uncertain. The body no longer assumes a span longer than any lifetime or a division between corpses eaten and those kept. The Risen Drowned accounts for bodies moving to seize intruders. A lullmire consumes some victims entirely (`creature-lullmire.md`), so only bodies it loses can reach a Brimsump. The reflection follows `creature-straybog.md`. The original gives the Brimsump, not an unnamed enemy, the advantage if news of the bodies spreads.
 
+The map-keeper in "The road that came up" is right. The Brimsump has bared the causeway and will flood it once it is crowded.
+
+The Brimsump in Plenjorn fills one basin there, not the whole swamp. The page used to give it the whole swamp.
+
 Changed fact: the Glivornaxi leave their war-dead in the river and do not float them to burning-grounds. Only bodies that carry the grey wilt are burned (`creature-greywither.md`).
+
+Changed fact: the Brimsump knows the voices and last words only of people who drowned in its own water. The war-dead died elsewhere, so it has to learn their names from the living.

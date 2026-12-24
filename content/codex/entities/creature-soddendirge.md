@@ -2,71 +2,71 @@
 id: "creature-soddendirge"
 name: "Soddendirge"
 entityType: creature
-blurb: "A bog-wraith that commands lesser haunts along a mile of fen where a Gaeic song lures people to drown. Clerics cannot turn it."
+aliases: ["Mirelament"]
+blurb: "A singing column of water that rises where many people drowned, calls mourners in a loved one's voice, and returns until the bodies are burned."
 tags: ["creature", "swamp", "haunt", "leader"]
 weight: major
 atmosphere: cursed
 relations:
-  - { rel: culture, kind: originatedIn, target: "993", note: "the mile of Plenjorn where a bellcanticle drew people in to drown, until the grief of their kin and the song took shape together over the water" }
-  - { rel: cosmology, kind: attunedTo, target: "creature-echomoss", note: "like the Echomoss, it hears in a mourner's grief the name they used for the person they lost, and calls to them with it" }
+  - { rel: culture, kind: originatedIn, target: "993", note: "most soddendirges rise in Plenjorn, on stretches of water where a bellcanticle's song has drowned people for many seasons" }
+  - { rel: culture, kind: originatedIn, target: "343", note: "the Mirelament rose in one night, when a funeral party drowned in the flood channels of Snakemarsh" }
+  - { rel: cosmology, kind: attunedTo, target: "creature-echomoss", note: "both find the grief a listener carries and answer it in the voice of the person who was lost" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-water", note: "the funeral party drowned where the water leyline runs close, and the Mirelament can move the water there" }
 role: leader
 statblocks:
   - { id: soddendirge-dnd5e-standard, system: dnd5e, label: "Standard", cr: 9 }
+  - { id: mirelament-dnd5e-standard, system: dnd5e, label: "The Mirelament", cr: 9 }
 review:
   aiWritten: false
   action: keep
 ---
-A soddendirge forms from the grief of people whose kin have drowned in the same stretch of water. Most often the trouble starts with a bellcanticle, a ring of reeds that sings a distorted phrase from one of the Gaeic Melodies. These melodies are echoes of the song Gaea used to create living things. The reeds draw people into the water to drown, season after season.
+A woman poling home through the fen at dusk hears her son singing. He drowned here in the spring. The song comes from a tall column of dark water standing out in the channel, hunched over like someone at a graveside, and there are smaller shapes in the water around it. If she goes closer, she will drown too.
 
-In time the grief of those who lost someone there and the song that killed their kin take shape together. A tall column of dark water rises over that stretch of fen, hunched like a mourner, and sings the same phrase.
+The column is a soddendirge. One forms where many people have drowned in the same stretch of water and the grief for them has gathered there. Most rise in Plenjorn Swamp, where the song of a bellcanticle, a ring of cursed reeds, draws people into the water season after season. The soddendirge sings the song that drowned them.
 
-### Where it rose
+### The echoes in the water
 
-The stretch of water where the victims drowned is about a mile long. A soddendirge forms from the water and grief of that reach and cannot leave it. Beyond the edge the wraith thins back into the water. Any attempt to lure it onto better ground or cut it off from the fen fails.
+The shapes around a soddendirge are echoes of the people who drowned there. They have the outlines of the dead and repeat a few of their movements, such as hauling a net or reaching for a boat. The people themselves are gone, and nobody can get an answer out of an echo.
 
-Destroying the wraith does not end it. The column falls back into the water and rises over the same reach at the next nightfall. It keeps coming back until every body in the silt has been carried out of the reach and burned.
+Each echo comes from the body of one drowned person in the silt. A soddendirge over forty bodies has forty echoes and will never have more unless somebody else drowns. Alone, an echo drifts about and frightens people. When the soddendirge sings, all of them turn together and attack whoever it is facing.
 
-The Tarni who live nearest treat such a reach as closed water. They leave it unmarked and take other routes. If a soddendirge has held its mile for a generation, a generation of drowned bodies is still down in the silt beneath it.
+An echo that is cut down is back at the next nightfall, and so is the soddendirge. To silence an echo for good, someone has to bring up its body, carry it clear of that stretch of water and burn it. Moving the body without burning it does nothing. The soddendirge goes with the last echo.
 
-### What it musters
+### How it kills
 
-The lesser haunts are echoes of the people who drowned here. Each body in the silt has one. Some look like bog-lights, others like reed-cutters repeating the last few strokes of a sickle. They answer the keening and move where it sends them.
+Its touch fills a person's lungs with cold water. The victim coughs and chokes on dry ground, and the body afterward shows no wound. When the soddendirge sings to one person, it calls in the voice of someone they have lost, using whatever name that person called them at home. The listener walks toward it. When it raises the song to a wail, everyone close by is afraid to go any nearer.
 
-Alone, a haunt of this fen is a fright and little more. Within hearing of the dirge it grows steadier and bolder, and the soddendirge can aim it at a target, so the haunts of a reach fight together as one company. The wraith can afford to lose haunts in a fight. A destroyed echo returns at the next nightfall unless its body has been carried out and burned. Each body burned ends one echo.
+A soddendirge cannot leave the stretch of water where its dead lie, which is about a mile long, and neither can its echoes. Beyond the edge they thin back into the water, so nobody can lure them onto better ground. The Tarni who live nearest leave that mile alone and take other routes. They put up no markers, because a marker would only make strangers curious.
 
-### What it does to the living
+### The funeral party in Snakemarsh
 
-A soddendirge kills by drowning. At its touch a victim's lungs seem to fill with cold water, which takes the breath and then the strength to draw another. A creature it holds long enough goes down and dies without a mark on it.
+One soddendirge formed in a single night. One of the large families that live in Snakemarsh was taking its dead to a burial island by boat when a flood came down the channels, and everyone in the party drowned. The marsh-dwellers call what rose there the Mirelament. It still sings the road-song the mourners were singing, which names each turn of the channel on the way to the island.
 
-The keening terrifies listeners and breaks their will. Through it they hear familiar voices calling to them. The soddendirge can hear in a mourner's grief what they used to call the person they lost. It sings that name back to them. The Echomoss of the upland forests works on grief in the same way when it calls a mourner off the trail in a loved one's voice.
+The water leyline runs close under that part of the marsh, and the Mirelament can move the water. It draws a channel down to show firm footing, then lets the water back when people are halfway across. It raises a wall of water over a ford they have already used. At night it brings the level up around a sleeping camp without a sound.
 
-No necromancer raised the soddendirge. It is the grief of a place, so a cleric's power to turn the undead has no effect on it and no priest can lay it to rest.
+It sings to mourners most of all. They see a procession of boats with lanterns, and an empty place in the last one beside the person they miss. Pull them back before they reach deep water and the vision breaks. Those who drown add another echo to the procession.
 
 ### Hooks
 
-*The closed mile.* For three generations the Tarni have avoided a mile of water in the eastern end of Plenjorn. The old path between two villages went around it. A widening bellcanticle ring upstream has just cut that path off, and the only dry route left runs through the closed mile. The villages need it opened, which means ending the soddendirge that holds it. The Tarni will tell any outsider plainly that killing the thing on the water will not do it. The way to end it is to recover every body still in the silt, carry them all out of its reach, and burn them. Tarni custom is against burning kin, which makes this a harder thing to ask of them than any fight.
+*The closed mile.* For three generations the Tarni have kept away from a mile of water at the eastern end of Plenjorn that belongs to a soddendirge. The old path between two villages went around it. A spreading bellcanticle has now cut that path, and the only dry ground left runs along the bank of the closed mile, within reach of the song. The villagers can say exactly how to end it: bring up every body, carry them all away from that water and burn them. Tarni custom is against burning kin, so getting the families to agree will be harder than the fight.
 
-*The name it sang back.* A grieving woman heard her drowned son's voice across the closed mile. He was repeating the pet name only she had ever used for him. She walked in after him and has not come out. The soddendirge took that name from her grief and sang it back in his voice to draw her in. She is still alive, sinking slowly at the edge of the reach. The wraith used to wait for the grieving to come to it, and now it has begun calling them. Whoever goes after her will be hunting something that already knows the names of everyone who loved its drowned.
+*The name it sang back.* A woman followed her drowned son's voice toward the closed mile last night, and she is still alive. Her coat caught on a sunken tree about ten feet short of it, and she is standing there chest-deep. The column and its echoes cannot come out to her, but she can hear him. Each time he calls she pulls toward him, and the coat is tearing. Her family will pay anyone who can reach her. They add that all of them loved the boy, so none of them can go.
+
+*The funeral upriver.* A family is taking its dead through Snakemarsh by boat. At dusk a second funeral song answered theirs from the dark, in the voice of the grandmother laid out in front of them. One of the sons stepped over the side to meet her. The rest will not turn back and leave their dead unburied, so someone has to go ahead of them and deal with what is singing.
+
+*The road in the song.* The flood that made the Mirelament drowned everyone who knew the safe way to the old burial island. The way is in the song. A marsh-dweller who sings at funerals believes she could learn it by hearing it through once from start to finish. That takes about a quarter of an hour, close enough to make out the words, while the Mirelament raises the water.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+WHAT IT IS: grief gathered in a place, not an undead and not a spirit. The drowned have had an ordinary death. Turning does nothing to it, and nobody bound it. Keep those reasons out of the body; the statblock says what a player needs.
 
-WHAT IT IS — the bog-wraith of the Wave 15 cluster (Batch A): role leader, CR 9, weight major, swamp, an elemental of fen water and grief (NOT undead). It rose where the cluster's gaeic song (the Bellcanticle) drowned the living season after season; it holds a one-mile reach it cannot leave and commands the lesser haunts that share it. Beat = none (only Bellcanticle carries beat (i)). The hooks resolve on a recovery/denial lever (recover and burn the drowned the dirge musters) and a rescue clock (the living woman not yet drowned) — deliberately NOT a futility beat (that is the Bellcanticle's) even though both touch the same fen; the soddendirge's bodies-in-the-silt lever is mechanically distinct from "cutting buys a season."
+HOW IT ENDS: carry every drowned body out of the mile and burn it. Killing the soddendirge buys one night. The number of echoes equals the number of people who drowned there, so there is never an endless supply. The dead whom the funeral party was carrying had not drowned and have no echo.
 
-CANON / DEATH HYGIENE (world-systems-invariants.md, Death row): three-strand death (soul→Astral, shadow→Malstaris, spirit→Celestia while the true name is remembered). The soddendirge is explicitly NOT undead and NOT a necromancer's work — it is an elemental made of a place's water and the grief of the living, and turning/rebuke does nothing (stated ONCE, briefly, woven into "What it does to the living," NOT as the opener, varied wording — previously worded "you cannot rebuke water for being deep"). The people who drowned have crossed like anyone else. Neither the wraith nor its echoes hold any of the three strands. This keeps the daemon substrate/knowledge/worship gates and the strand-roads untouched. The Echomoss link is canon-true: Echomoss "reads the name you grieve from the resonance you carry and calls you off the trail in a loved one's voice" (creature-echomoss.md) and is gaeic-attuned; the soddendirge works the same grief-resonance register on its drowned's names — this is the song-death↔memory link the cluster was told to make.
+THE MIRELAMENT was a separate entry and is now the Snakemarsh example. It has its own statblock because it moves water. Snakemarsh is in Ve, far from Tarn, so its people are marsh-dwellers and never Tarni.
 
-DEDUP — distinct from the Pale Congregation (a fungal mind that PUPPETS drowned bodies as fingers; biological, mobile across acres). The soddendirge animates nothing physical — its haunts are echoes of the drowned, one per body in the silt, and it is BOUND to one mile, a leader that musters, not a colony that walks. Distinct from Lacuna (eats the spirit-strand/true-name; a void predator) — the soddendirge USES held names as a grief-lure, it does not consume the name-strand. Distinct from Hoargall (a cold MEMORY-gel that digests the drowned, Pelus/water-attuned, CR9 brute) — the soddendirge digests nothing and fights through its echoes, and shares Plenjorn with it without overlap. No "what it is not" content in the body.
+BURIAL CUSTOMS: the Glivornaxi lay their war-dead in the river at Plenjorn and burn only bodies that carry the grey wilt (creature-greywither). Tarni custom is against burning kin too. Bringing up the bodies and burning them to end a soddendirge is an exceptional request.
 
-CLUSTER CROSS-LINKS (prose): names the Bellcanticle as the song whose drowning made it (formerly "a bellcanticle's curdled note, most often") — it haunts where the singer's song died, the cluster's "haunts where the song died" node. Shares the fen-folk/cutters with Siphonverse and Bellcanticle. The residue it and the singer leave is what Battenstipe fruits on (covered in A5).
+THE CLOSED MILE is in eastern Plenjorn because Tarn holds the eastern river-mouth. The path runs along the bank, so the soddendirge can reach travelers with its song without leaving the water.
 
-RESIDUE SECTION — skipped as a header (correctly): a "destroyed" soddendirge reforms from its reach (it is bound to the ground), so its death leaves no findable distinct residue — the residue is the DROWNED IN THE SILT, which is the live denial-lever and is in-body as the way to actually end it, not a death-drop.
+NEIGHBORS: the Pale Congregation moves drowned bodies, and a soddendirge moves none. A hoargall digests the drowned, and a soddendirge does not. Battenstipe grows on the rot that a soddendirge and a bellcanticle leave.
 
-EDGES (two, one-direction, reverse computes; targets verified on disk): culture/originatedIn → "993" (Plenjorn Swamp — the song-death SITE it is bound to; the place pin is load-bearing because the wraith IS its reach); cosmology/attunedTo → creature-echomoss (the grief-resonance/memory-echo register, the green-list-sanctioned "attunedTo peer" creature edge; covers the cluster's W13 memory-echo anchor). Reverse authored on neither.
-
-STATBLOCK — soddendirge-dnd5e-standard, CR 9, PB +4, validated 0 statlint warnings. Typed "Medium elemental (haunt)", so Turn/Rebuke Undead has no target — mechanically honors the lore hygiene. SRD analog: wraith/ghost incorporeal chassis scaled to CR 9 leader. Knotted to the Reach (1-mile bind + the turning-does-nothing clause) + Incorporeal Movement + Dirge-Bound (the leader buff to the echoes of its own reach) carry the bound-leader identity; Drowning Touch (cold + max-HP reduction = the no-mark drowning death) and Keening Command (area fear + heal-the-echoes, DC 16 = 8+4+4 cha) are the two halves of what it does. No legendary/lair (it is a bound haunt, run as a reach not a solo boss).
-
-VOICE — no boldface, straight quotes, definitional opening, burstiness, no rule-of-three, the not-undead disclaimer rotated off the opener and reworded, no "not X but Y," no scholar hedges, hook quest-givers unnamed.
-
-Prose pass: the explanation of the reeds and the song uses the public descriptions in `creature-bellcanticle.md` and `magic-gaeic-melodies.md`. The original dates the closure of the mile to three generations ago and gives no age for the path. The pet name belongs to the son, as in the original.
-
-Changed facts: the soddendirge is an elemental. The page used to call it a spirit. The wraith and its echoes form again at the next nightfall. Burning a recovered body ends its echo and burning the last ends the wraith. The closed mile is in eastern Plenjorn because Tarn holds the eastern river-mouth.
+EDGES: 993 and 343 are where the two kinds rose. Echomoss shares the lure by a loved one's voice. Magic-water is for the Mirelament only.

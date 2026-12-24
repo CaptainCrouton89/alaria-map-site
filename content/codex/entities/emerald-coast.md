@@ -24,26 +24,33 @@ The Emerald Coast occupies the eastern seaboard of Rimihuica, a verdant strip of
 
 #### Boundaries and Position
 
-- **North**: Begins south of Ofrenia (the island in the Middle Sea), with Micah Inlet marking the northern coast and Swampdeep beyond
-- **West**: The Myjornis Mountains and western highlands separate the coast from the United Free Nations of the interior
-- **South**: Extends to Phirexes (a misty swamp), with the Cloud Mountains forming the southern boundary; beyond them the Sea of Seven Snakes opens toward the peninsula of Kyagos
-- **East**: Faces the Gulf of Tears and the open ocean beyond; the permanent storm Oblivion churns offshore to the northeast
+*North.* Begins south of Ofrenia (the island in the Middle Sea), with Micah Inlet marking the northern coast and Swampdeep beyond.
+
+*West.* The Myjornis Mountains and western highlands separate the coast from the United Free Nations of the interior.
+
+*South.* Extends to Phirexes (a misty swamp), with the Cloud Mountains forming the southern boundary; beyond them the Sea of Seven Snakes opens toward the peninsula of Kyagos.
+
+*East.* Faces the Gulf of Tears and the open ocean beyond; the permanent storm Oblivion churns offshore to the northeast.
 
 #### Major Mountain Ranges
 
-- **Green Mountains**: Northern range at the Micah Inlet coast; filled with trolls and wyverns
-- **Cloud Mountains**: Southern boundary separating the coast from Phirexes and the routes to Kyagos
-- **Myjornis Mountains**: Southwestern range marking the edge of the Emerald Coast region
+*Green Mountains.* Northern range at the Micah Inlet coast; filled with trolls and wyverns.
+
+*Cloud Mountains.* Southern boundary separating the coast from Phirexes and the routes to Kyagos.
+
+*Myjornis Mountains.* Southwestern range marking the edge of the Emerald Coast region.
 
 #### Major Rivers
 
-- **Vortek River**: Flows east to the sea at Garum. The main route connecting the interior to the eastern coast.
+*Vortek River.* Flows east to the sea at Garum. The main route connecting the interior to the eastern coast.
 
 #### Coastal Waters
 
-- **Micah Inlet**: A large inlet on the northern coast, bounded by the Green Mountains to the south. The ports of Gherdikhisar, Kalemeydani, and Donokasi sit along its shores.
-- **Sea of Seven Snakes**: The body of water between Phirexes and Kyagos/Gorath to the south
-- **Oblivion**: A permanent supernatural storm northeast of the coast, between the Middle Sea and open ocean. Anyone who enters forgets everything they know and sails out in confusion.
+*Micah Inlet.* A large inlet on the northern coast, bounded by the Green Mountains to the south. The ports of Gherdikhisar, Kalemeydani, and Donokasi sit along its shores.
+
+*Sea of Seven Snakes.* The body of water between Phirexes and Kyagos/Gorath to the south.
+
+*Oblivion.* A permanent supernatural storm northeast of the coast, between the Middle Sea and open ocean. Anyone who enters forgets everything they know and sails out in confusion.
 
 ### Political Climate
 

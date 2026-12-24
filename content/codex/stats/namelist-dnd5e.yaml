@@ -17,19 +17,19 @@ damageResistances:
   - "bludgeoning, piercing, and slashing from nonmagical attacks"
 conditionImmunities: ["charmed", "frightened", "grappled", "prone", "restrained"]
 senses: { darkvision: 60, passivePerception: 15 }
-languages: ["Common", "and the tongues of the dead it carries"]
+languages: ["Common", "the languages of the people who taught it names"]
 cr: 4
 traits:
   - name: "Witness Compulsion"
-    text: "The Namelist cannot make attacks against a creature unless, as a bonus action on the same turn, it has Named a true death — speaking aloud the full name of a real person who has died and the manner of their death. Each death can be Named only once, after which it is struck from the list and cannot be Named again. While the Namelist still carries unspoken names, it must Name before it strikes; the recitation is its tell."
+    text: "As a bonus action, the Namelist can Name a death: it says aloud the name of a real person who has died, the year, and how it happened. Each death can be Named only once. The Namelist can attack a creature only if it Named a death on its previous turn, the creature heard it, and the creature is still within 60 feet of it. Each death it Names allows one attack or one use of Recited Death, including any made as a reaction. A creature can use its action to tell the Namelist about a real death it doesn't know, which adds that death to its list. It knows if the creature is lying."
   - name: "Starved of Names"
-    text: "If the Namelist has no unspoken names left, the compulsion inverts. It may attack any living creature without Naming first, and it does so to generate a true death it can then add to its list and recite. A name-starved Namelist will kill methodically, one life for one name, until it is supplied with names or laid to rest."
+    text: "If the Namelist starts its turn with no names left, and it didn't Name a death on its previous turn, it can make one attack that turn without Naming a death first. If it kills a creature while it has no names left, that death is added to its list, and the Namelist Names it as soon as it can, whether or not it means to attack. That allows one attack as usual, and a death caused by that attack isn't added. The Namelist then can't attack until the next nightfall, unless it is told about another death. A creature it kills while it still has names isn't added to its list."
   - name: "Grief Given Shape"
-    text: "The Namelist is not undead and has no body. It is immune to effects that turn or rebuke undead, and to any effect that targets a living creature's physiology. Putting it to rest requires completing the recitation it carries, not destroying a corpse."
+    text: "The Namelist has no body and is immune to any effect that targets a living creature's body. If a creature recites to it, in one sitting, every death that was on its list when the creature began, the Namelist is destroyed. A death that was on the list at the start must be recited even if the Namelist Names it in the meantime. This has no effect if the list was empty at the start."
   - name: "Incorporeal Passage"
     text: "The Namelist can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
 actions:
   - name: "Mourning Touch"
-    text: "*Melee Spell Attack:* +5 to hit, reach 5 ft., one creature (the Namelist must have Named a death this turn, or be name-starved). *Hit:* 13 (3d8) psychic damage."
+    text: "*Melee Spell Attack:* +5 to hit, reach 5 ft., one creature (see Witness Compulsion). *Hit:* 13 (3d8) psychic damage."
   - name: "Recited Death (Recharge 5–6)"
-    text: "The Namelist replays a death it has just Named onto one creature it can see within 30 feet. The target must make a DC 13 Wisdom saving throw, taking 22 (4d10) psychic damage and being frightened of the Namelist until the end of its next turn on a failed save, or half as much damage and no fear on a success."
+    text: "The Namelist replays the death it Named on its previous turn onto one creature within 30 feet that it can see and that heard it. The target must make a DC 13 Wisdom saving throw, taking 22 (4d10) psychic damage and being frightened of the Namelist until the end of its next turn on a failed save, or half as much damage and no fear on a success."

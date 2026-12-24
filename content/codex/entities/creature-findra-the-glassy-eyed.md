@@ -7,6 +7,9 @@ banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-find
 tags: ["dragon", "force", "pindolin-islands", "leyline"]
 sources:
   - "bestiary/dragons/Findra, the Glassy Eyed.md"
+role: lurker
+statblocks:
+  - { id: findra-the-glassy-eyed-dnd5e-standard, system: dnd5e, label: "Standard", cr: 15 }
 review:
   aiWritten: false
   action: keep
@@ -20,7 +23,7 @@ She cannot be surprised. She cannot be hidden from. Illusions have no weight, no
 ### The Blinding
 Findra doesn't discuss what happened. Those who've asked received silence, then death when they pressed.
 
-What scholars have pieced together: she fought something in the deep water between the Pindolins and the Abyssal shelf. Something that targeted her eyes specifically. She won, probably, but crawled onto her current island blind, bleeding, and furious.
+She appears to have fought something in the deep water between the Pindolins and the Abyssal shelf. Something that targeted her eyes specifically. She won, probably, but crawled onto her current island blind, bleeding, and furious.
 
 She should have died. Dragons don't recover well from sensory loss. A blind dragon is a dead dragon.
 
@@ -31,9 +34,9 @@ She spent decades experimenting. The Force leyline gave her raw material: volcan
 
 The eyes she eventually created aren't eyes at all. They're resonance spheres, fist-sized orbs of Force-crystallized glass that vibrate in response to motion. She doesn't see. She feels the world move.
 
-**More than sight**: Hidden creatures register by their heartbeats. Invisible beings displace air. In absolute darkness, in fog thick as clay, in blinding noon, her perception remains unchanged.
+More than sight: Hidden creatures register by their heartbeats. Invisible beings displace air. In absolute darkness, in fog thick as clay, in blinding noon, her perception remains unchanged.
 
-**Less than sight**: No color. No fine detail. No reading. Beautiful things and ugly things feel the same. She hasn't seen a sunset in three hundred years.
+Less than sight: No color. No fine detail. No reading. Beautiful things and ugly things feel the same. She hasn't seen a sunset in three hundred years.
 
 The tradeoff has made her strange. Other dragons hoard gold for gleam; Findra hoards movement. Her lair contains clockwork salvaged from ships, pendulums that never stop swinging, waterfalls diverted through caverns for constant vibration. She keeps prisoners sometimes, not for torture but because living things move in ways dead things don't, and she finds heartbeat rhythms soothing.
 
@@ -56,37 +59,37 @@ Findra's island is called Glassback by sailors for the obsidian formations ridgi
 
 The lair is a complex of sea-caves and volcanic tubes, entrance underwater at high tide. Inside:
 
-**The Resonance Chamber**: A natural cavern enhanced with hanging crystals, taut cables, and water channels. Everything vibrates, hums, or chimes. She spends most time here, surrounded by motion.
+The Resonance Chamber: A natural cavern enhanced with hanging crystals, taut cables, and water channels. Everything vibrates, hums, or chimes. She spends most time here, surrounded by motion.
 
-**The Collection**: Hundreds of crystalline samples from across Alaria, organized by resonance properties. Some pulse with leyline energy. Some are just rocks she can't discard.
+The Collection: Hundreds of crystalline samples from across Alaria, organized by resonance properties. Some pulse with leyline energy. Some are just rocks she can't discard.
 
-**The Pen**: Where she keeps living things. Currently empty. Previously held sailors, a scholar who came voluntarily, and something from the Abyssal deep she eventually killed because its irregular heartbeat annoyed her.
+The Pen: Where she keeps living things. Currently empty. Previously held sailors, a scholar who came voluntarily, and something from the Abyssal deep she eventually killed because its irregular heartbeat annoyed her.
 
 ### Dealing With Findra
 Findra can be bargained with, but the terms are narrow.
 
-**She wants**: Crystalline samples with unusual resonance properties. Information about perception technology. Living prey delivered to her island. News from the surface world in small doses.
+She wants: Crystalline samples with unusual resonance properties. Information about perception technology. Living prey delivered to her island. News from the surface world in small doses.
 
-**She won't trade**: Her eyes, obviously. Information about what blinded her. Lair access for research.
+She won't trade: Her eyes, obviously. Information about what blinded her. Lair access for research.
 
-**Approach carefully**: She knows you're coming before you know you're there. Stealth is pointless and insults her intelligence. Overwhelming force is suicide. Your best approach is visible, respectful, and bearing gifts.
+Approach carefully: She knows you're coming before you know you're there. Stealth is pointless and insults her intelligence. Overwhelming force is suicide. Your best approach is visible, respectful, and bearing gifts.
 
-**The vulnerability**: If someone destroyed or stole her resonance spheres, she'd be blind again. Truly blind. She knows this. She's killed fourteen people she believed were thinking about it too seriously.
+The vulnerability: If someone destroyed or stole her resonance spheres, she'd be blind again. Truly blind. She knows this. She's killed fourteen people she believed were thinking about it too seriously.
 
 ### Combat
-**Stillness hunting**: She goes motionless, perception extending outward, then strikes explosively from unexpected positions.
+Stillness hunting: She goes motionless, perception extending outward, then strikes explosively from unexpected positions.
 
-**Force manipulation**: She can compress air into concussive blasts, accelerate objects to lethal velocities, and create localized gravity anomalies.
+Force manipulation: She can compress air into concussive blasts, accelerate objects to lethal velocities, and create localized gravity anomalies.
 
-**Vibration reading**: Combat opponents telegraph every move through their heartbeat, their breathing, the vibration of their footsteps. She knows what you'll do before you do it.
+Vibration reading: Combat opponents telegraph every move through their heartbeat, their breathing, the vibration of their footsteps. She knows what you'll do before you do it.
 
-**The leyline**: Near Force convergences, her power amplifies. In her territory, the leyline responds to her will.
+The leyline: Near Force convergences, her power amplifies. In her territory, the leyline responds to her will.
 
 ### Hooks
-- **The Crystal Trade**: Findra will pay handsomely for the right samples. Finding them requires traveling to dangerous places. Delivering them requires surviving her scrutiny.
+- The Crystal Trade: Findra will pay handsomely for the right samples. Finding them requires traveling to dangerous places. Delivering them requires surviving her scrutiny.
 
-- **The Blinding**: Someone claims to know what attacked Findra in the deep water. This information has value: to scholars, to Findra's enemies, possibly to Findra herself if she could be convinced to listen.
+- The Blinding: Someone claims to know what attacked Findra in the deep water. This information has value: to scholars, to Findra's enemies, possibly to Findra herself if she could be convinced to listen.
 
-- **The Better Eyes**: Rumors surface of a crystalline formation that would give Findra perfect perception: through stone, across miles, perhaps across planes. She would do almost anything to acquire it. So would others who want to control or destroy her.
+- The Better Eyes: Rumors surface of a crystalline formation that would give Findra perfect perception: through stone, across miles, perhaps across planes. She would do almost anything to acquire it. So would others who want to control or destroy her.
 
-- **The Pen**: Findra is collecting again. Ships have gone missing near her territory. Someone wants to know why, or wants their crew back, or wants to stop whatever she's planning.
+- The Pen: Findra is collecting again. Ships have gone missing near her territory. Someone wants to know why, or wants their crew back, or wants to stop whatever she's planning.

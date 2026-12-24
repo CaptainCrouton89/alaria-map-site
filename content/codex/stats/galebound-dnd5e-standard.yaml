@@ -33,7 +33,7 @@ traits:
   - name: "Air Form"
     text: "The galebound is never wholly in one place — it is the draft in the sealed room and the breath felt on a bare ridge with no weather to explain it. While it takes no action and does not attack, it has advantage on Dexterity (Stealth) checks made to hide in the open air, and creatures have disadvantage on Wisdom (Perception) checks to pinpoint it by sight alone."
   - name: "Unquiet Remnant"
-    text: "The galebound reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that would restore it to life or lay it to rest simply fail; the strand the wind displaced cannot be called back once it scatters."
+    text: "The galebound reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that would restore it to life or lay it to rest simply fail; the part of the person or animal that the wind still holds can't be gathered up once it scatters."
 actions:
   - name: "Scouring Wind"
     text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) slashing damage as a sheet of grit-laden air flays the target."

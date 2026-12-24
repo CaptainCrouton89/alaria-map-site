@@ -2,7 +2,7 @@
 id: "4474"
 name: "Dunes of Tithonius"
 entityType: wilderness
-blurb: "Northeast of Kumi Wood, where the forest gives way to scrubland and then to sand, lie the Dunes of Tithonius—a desert that shouldn't exist."
+blurb: "Southeast of Kumi Wood, where the forest gives way to scrubland and then to sand, lie the Dunes of Tithonius—a desert that shouldn't exist."
 coordinates: [102, 354]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L1011"]
@@ -12,11 +12,11 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Arid dunes NE of Kumi Wood; map-consistent ([102,354], E Xoth). Theros lore coherent. References Deadwater Bay to N. No geo conflict."
+  notes: "Arid dunes SE of Kumi Wood; map-consistent ([102,354], E Xoth). Theros lore coherent. References Deadwater Bay to N. No geo conflict."
 ---
-Northeast of Kumi Wood, where the forest gives way to scrubland and then to sand, lie the Dunes of Tithonius—a desert that shouldn't exist.
+Southeast of Kumi Wood, where the forest gives way to scrubland and then to sand, lie the Dunes of Tithonius—a desert that shouldn't exist.
 
-The rest of Urok is tropical or temperate. The Dunes are arid, harsh, and strange. Scholars have proposed various explanations: ancient magical catastrophe, a curse from a forgotten god, residual effects from whatever created Deadwater Bay to the north. None are confirmed. The Xothic explanation is simpler: Theros claimed this land, burning away everything soft, leaving only truth.
+The rest of Urok is tropical or temperate. The Dunes are arid, harsh, and strange. The Xothic explanation is simple: Theros claimed this land, burning away everything soft, leaving only truth.
 
 The dunes are named for Tithonius, a figure from the time before the covenant. The stories disagree on who he was—a prophet, a king, a demon, a god. What's consistent is that he's *gone*, his works buried beneath the sand, his name surviving only as a geographic label.
 

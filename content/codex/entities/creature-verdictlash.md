@@ -2,48 +2,52 @@
 id: "creature-verdictlash"
 name: "Verdictlash"
 entityType: creature
-blurb: "An oath-light scourge that brands the defiled from range, starting the last minutes before custodians arrive."
+aliases: ["Vergepeal"]
+blurb: "A hovering scourge of light that brands people as defiled, whether they are or not. Sanctuaries refuse the branded, and keepers come for them."
 tags: ["creature", "celestia", "light", "sanctity", "artillery"]
 weight: standard
 atmosphere: sacred
 role: artillery
 statblocks:
   - { id: verdictlash-dnd5e, system: dnd5e, label: "Standard", cr: 6 }
+  - { id: vergepeal-dnd5e, system: dnd5e, label: "Swarm of vergepeals", cr: 0.25 }
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-light", note: "over-expresses Kunus light into a scouring oath-radiance that reveals and brands the defiled" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-light", note: "made of light strong enough to scour, which it uses to brand people as defiled" }
 review:
   aiWritten: false
   action: keep
 ---
-A verdictlash is oath-light at range: a hovering scourge that burns a stigma of defilement into a target before any custodian has crossed the room. It is not the sentence and not the arrest. It is the visible finding that makes both inevitable. Where a sanctdoom holds the line and a fetterbrand fixes the body, the verdictlash makes the marked person impossible to shelter, impossible to hide, and easy to explain away afterward.
+A whip of white light cracks across a crowded chapel and strikes a man at the back. He isn't cut. A mark now shines on his chest, bright enough to show through his coat, and everyone near him has moved away. The thing that struck him hangs in the air above the altar and has already begun to look at somebody else.
 
-### What the stigma does
+It is called a verdictlash. Strict sanctuaries use them to pick out people who are defiled, meaning unfit to stand on holy ground. They are found in Celestia, the plane where the dead live on, around the reflections of such sanctuaries, and in the living world where the two lie close together.
 
-The lash is bright enough to feel like certainty. It strikes in a clean band of white radiance with a psychic afterburn, and the afterburn is the real verdict: for a few heartbeats the marked creature feels the whole sanctuary agree that it is wrong to be there. Then the feeling becomes a sign. Wards that should have softened close around someone else. Hiding spells go thin. Custodians that have not yet seen the target turn their heads as if someone spoke the name.
+### What the brand does
 
-Light-Kethic reveals by adding brightness, and past its limit it scours. The verdictlash lives in that over-expression. It takes the Kunus register that wants to be seen and forces it into accusation, so the stigma is not a shadow or a stain. It is surplus light with a moral opinion attached. That is why a cleansing rite works where ordinary concealment fails: the mark has to be answered as a false sanctity claim, not painted over.
+For a few heartbeats, the person who is struck feels certain that they deserve it. That passes, but the mark does not. Wards that protect everyone else in the building stop protecting them. They cannot hide behind anything thinner than a wall, because the mark shines through cloth and through illusions. The sanctuary's keepers know that somebody has been branded and come to find them. Among the keepers may be a sanctdoom, which throws the defiled out, or, in the living world, a fetterbrand, which holds them still.
 
-The clock begins when the brand lands. Custodians move toward it. Sanctuary closes against it. If the stigma is false, the party has minutes to cleanse it, prove the wrongness, or move the marked person somewhere the lictor-swarms cannot hear before the collection reaches them. Killing the verdictlash after the brand has burned does not solve the brand. It only stops the next one.
+The verdictlash does not know whether anyone is guilty. Its keepers show it whom to strike by turning a mirror so that a patch of light falls on that person. If nobody shows it, it looks for people within sixty feet who haven't been branded, and strikes the one standing farthest from the altar. It strikes whoever is in the light, so the wrong person can be branded by accident or on purpose. A strong-willed person can sometimes throw the brand off as it lands.
+
+The brand itself does no injury. If somebody who has already been branded stays or fights, the lash burns, and it can kill.
+
+Killing the verdictlash does not remove a brand. A cleansing rite does. It takes a few minutes and a flask of consecrated oil. Magic that lifts curses works too, and faster. Covering the mark does not work. A party with a falsely branded friend usually has a few minutes to cleanse him, or get him out, before the keepers arrive.
+
+### The bells
+
+Vergepeals come after the brand. They are flying things the size of a thimble, shaped like bells, and they travel in swarms. A swarm drifts toward the nearest brand and rings over it. If a branded woman ducks behind a pillar, the ringing gathers around the pillar, and the keepers walk toward the sound.
+
+They are easy to defeat for anyone who thinks of it. The swarm follows its own echoes, so it is lost if it cannot hear. Magical silence stops it, and so does a noise loud enough to deafen it, such as a real church bell rung close by. Until its hearing comes back, a branded person has only the light of the mark to worry about, and a thick wall will hide that.
 
 ### Hooks
 
-*The clean light lied.* A verdictlash has branded an Aureum glass-tender during a public oath service, and every sanctuary ward in the precinct now refuses him. The custodians are coming because the mark says they should. The truth is that the light struck the mirror he was repairing and rebounded through a smear of Nydor oil meant for someone else. Cleanse the stigma before collection, or the wrong person vanishes into lawful custody.
+*The mirror slipped.* A verdictlash has branded a glass-tender in the middle of a public service, at a sanctuary where one of the last Aureum families still tends a mirror. A keeper had turned the mirror on the woman beside him. Somebody had loosened its frame, and it swung a hand's width to the left. He has until the keepers cross the courtyard. The woman knows what happened, and she is leaving by the side door.
 
-*The ward that got scoured.* A refugee chapel survives because one thin sanctuary-effect hides it from a sanctdoom's patrol. A verdictlash has learned to strip that ward once per day. The chapel can move, but only if someone holds off the scourge long enough for the marked families to break their own trail of light and leave nothing the lictor-swarms can ring toward.
+*The refugees' chapel.* A chapel shelters forty branded people behind a single old ward. No ward will protect the branded themselves, but this one bars the door to the keepers who are hunting them. Once a day a verdictlash comes and strips the ward away, and each time it takes the priest longer to put it back. Until he does, the families hold the door shut with the pews. Yesterday that took an hour, and there were nine keepers outside. Today there are twenty, and they have brought a ram. He used the last of his consecrated oil weeks ago, and nobody will sell him more. The families are ready to move, but the vergepeals on the roof will ring all the way down the road.
 
-*The stigma as bait.* A spirit-speaker wants a verdictlash captured, not killed, because the thing can reveal who in a crowd carries a real remembered name and who has already been un-said by another power. The plan requires letting it brand someone falsely and then cleansing the mark before custodians arrive. The volunteer has not been told how short the interval is.
+*A public demonstration.* A priest's order teaches that the mirror only shows a verdictlash where to look, and that its light passes over the innocent. She wants to prove to all of them that it strikes whoever it is pointed at. She plans to turn a mirror on the head of the order during the spring service, let it brand him, and cleanse him before the keepers arrive. She needs people to capture one alive and to stand between him and the door. She has not told him. If he throws the brand off, everybody watching will take it as proof that he was right.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+In "The mirror slipped", the woman loosened the frame herself the night before. She knew that the keeper meant to have her branded. She didn't know who would be standing beside her.
 
-WHAT IT IS. E3 of Batch E, the ranged oath-light artillery and the batch's locked rescue-clock beat. Verdictlash brands a target with a stigma of defilement, causing sanctuary denial and calling the custodial ecology toward the target. The mystery in "The clean light lied" is answered: Nydor oil on the mirror caused a false rebound; the target is innocent, and cleansing the stigma before custodians arrive is the live clock.
+A verdictlash cannot see true names, or tell who is remembered. It sees brands.
 
-CANON-COHERENCE PROOF. Celestia guardrails honored. magic-light says Light is Kethic radiance through Kunus, reveals by adding brightness, and over-expression scours; Verdictlash is that over-expression bent into accusation. No new magic source. Deoric is dead in Celestia; the creature's light-working is not Celestian Deoric. Daemons act only through belief-reflection and worshippers; Verdictlash is not claimed as daemon-fabricated. Spirits in Celestia have no bodies and only Ezz-forged weapons directly kill them; Verdictlash marks, reveals, and scours sanctuary-wards, but does not kill spirits. Permanent death remains forget / un-say / Ezz-blade.
-
-DEDUP / WHAT IT IS NOT. vs creature-lacuna: no name-eating, no unremembering, no void-strand predation. vs creature-the-unsaying: no erasure of a living mind's memory and no final death; the stigma is removable by rite. vs creature-the-assize: no legal court or dead office; it is accusation-light used by sanctity police. vs Stillgavel: not a custody enforcer and not bound to a writ; it marks before custody. vs Hollowdecree: both are artillery, but Hollowdecree pronounces a docketed verdict along the prayer-current while Verdictlash fires light-Kethic stigma in line of sight. vs Oathseal: no true-name sentence; it brands social/sanctuary status, not identity.
-
-BANNED-BEAT / RESOLUTION. This is the batch's one (iii) rescue-clock: cleanse the stigma before custodians arrive. I did not add any second rescue-clock elsewhere. Killing the creature after branding does not recover or disgorge anything; the solution is cleansing / proof / flight before collection. No death-residue section.
-
-EDGE DECISION. One outward edge only: cosmology/attunedTo -> magic-light. Target verified present in compiled.json. This is the truest edge because the concept is Light over-expression as a sanctity weapon. I did not add plane-celestia or an Aurigeum edge.
-
-STATBLOCK. verdictlash-dnd5e, CR 6 artillery. Numbers transcribed from the locked roadmap: AC 14, HP 90 = 12d8 + 36, PB +3, spell DC 15, spell attack +7, passive Perception 17.
+Vergepeals were a separate entry. They have their own statblock here, and the Fetterbrand entry still mentions them by name.

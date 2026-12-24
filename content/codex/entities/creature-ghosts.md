@@ -2,7 +2,7 @@
 id: "creature-ghosts"
 name: "Ghosts"
 entityType: creature
-blurb: "A freed soul stranded in the Astral kingdoms of the dead: a will-less husk of light, and not the person who died."
+blurb: "A soul without a body, drifting with millions of others in the astral kingdoms of the dead. It is not the person who died."
 tags: ["monster"]
 sources:
   - "bestiary/Ghosts.md"
@@ -11,34 +11,43 @@ relations:
 review:
   aiWritten: false
   action: keep
+role: controller
+statblocks:
+  - { id: ghosts-dnd5e-standard, system: dnd5e, label: "Standard", cr: 1 }
 ---
-A ghost is a soul that outlived its body. When the astral and malstaric threads of a dying creature break, its freed soul floats up to the Astral Plane and stays there, the way Life and Death describes every soul rising at death. What remains is the bare strand of Aurus-light that once helped power a living thing, now unhoused and energy without a vessel. It is not the person who died. The person was the spirit, and the spirit has already faded toward Celestia. The soul was only ever borrowed essence, the same light that will one day be drawn forth to power some other life.
+Ghosts are nothing more than souls without bodies. When the soul leaves to the Astral Plane, it becomes a husk of energy. Millions of ghosts mill about in the astral kingdoms of the dead.
 
-This is the part most people get backward. A ghost does not haunt. It holds no spirit, so it has no will and no remembered grievance, nothing to drag it back toward the room where it died. The thing that lingers in a house with a purpose and a grudge is not a ghost at all but a revenant, a being that refused to let its spirit go. A true ghost wants nothing. It only drifts.
+Every year a few grieving people make the long, hard journey up to the Astral Plane, above the world, to look for someone they have lost. They pay a guide in one of the island cities to lead them through the crowds. Now and then a guide has seen that face in one particular street, and they find the right ghost. It has the face they remember. It doesn't turn when they call it, and if they stand in its way it drifts around them.
+
+The person they are looking for isn't there. A person is a spirit, and the spirit goes to Celestia, a different plane. The soul is only one of the forces that kept the body alive. It keeps almost nothing of the life it was part of, and it has no will. The guides know this. The honest ones say so before they take the money.
+
+A ghost never haunts a house, because it never comes back to the world. If something in a house slams the doors and hates the new owners, it still has its spirit. It may be a revenant, which is a dead person who refused to leave their own body. It may be a spirit that was caught at the moment of death and is held there by an object, a curse or the place itself.
 
 ### The astral kingdoms of the dead
 
-Every ghost ends up in the same place, because every soul does. The Astral Plane is a sea of floating islands lit from above by Aurus, the White Sun, and the dead gather there in their millions. On the larger islands stand cities, and the soul-husks mill through them in crowds that never thin and never break up. These are the astral kingdoms of the dead. The name overstates them.
+The Astral Plane is a sea of floating islands lit from above by Aurus, the White Sun. At an ordinary death, the soul rises there. The larger islands have cities on them, and ghosts fill the streets.
 
-> A street in one of the high astral cities. The buildings are real, raised by living hands that crossed over to build them, but no one keeps the streets and no one walks them with anywhere to go. The dead move through in slow currents, faintly luminous, faces turned nowhere in particular. A crowd that never disperses and never quite settles. None of them will remember being here.
+> A street in one of the high astral cities. The buildings are real, raised by living hands that crossed over to build them, but no one keeps the streets. The dead move through in slow currents, faintly luminous, all facing different ways. A living man with a handcart waits at the corner for a gap in the crowd.
 
-A ghost stays in the Astral for the reasons set out in Life and Death. The planar forces of the stack push souls up and hold them; no thread binds a ghost down to a body, so nothing draws it back; and even if a road home opened, a soul has no will with which to choose to take it.
+The shadows of the dead are called shades, and they go to Malstaris, the underworld.
 
-### Why no one rules them
+Ghosts and shades don't leave the Astral and Malstaric planes because of the high, planar forces pushing souls up and shadows down. Without thread binding them together, they do not cancel out. They also lack the free will to desire to return to the material plane.
 
-The word "kingdoms" invites a comparison the Astral does not earn. Down in Malstaris, the shadow-dead are governed. There is a lord in a palace, and a standing order that keeps the shadows where they belong. The Astral kingdoms have nothing of the kind, and not because no ruler has claimed them. There is simply nothing to rule. Souls give no obedience and answer no command. They need neither feeding nor keeping. The cities take shape and shift on their own, currents in a crowd rather than realms with a throne. No one rules the dead of the Astral because the dead of the Astral cannot be ruled.
+Shades have one exception. In a Shadowrift, the dark of Malstaris rises into the living world for a while, and it can carry some shades up with it. They sink again when it ends, unless somebody has bound them.
 
-### The long pause
+No one rules the ghosts. Gihatti, a god who lives in the grandest of the cities, is called the king of the Astral Plane, but the ghosts in his streets don't obey him. A soul obeys only someone who has bound it with magic, and binding costs life. There are millions of ghosts, and nobody could pay for them all. In Malstaris, the shades are herded and guarded, because a shadow keeps the dead person's secrets. Nobody guards the ghosts.
 
-A ghost is not permanent. A soul persists in the Astral for a stretch that can run to centuries or longer, and then it drifts down through Astraeva, the bare presence of Aurus beneath the Astral Sea, where it dissolves back into raw light. In time that light is drawn forth again as a new soul for a new life. Souls cycle. Set against that, a ghost is a long pause in the turning and not a stop.
+A crowd of ghosts is still dangerous to get caught in. They don't attack, but there may be thousands of them moving the same way, and they don't stop for anyone. People have been carried off the edges of islands.
 
-What it pauses in is older than any of them. The Astral Sea is made of the essence of Lyzaria, the first titan to die, and every ghost adrift in it moves through traces of her memory without the will to notice them.
+### What becomes of them
+
+A ghost lasts for centuries, sometimes for thousands of years. In the end it drifts into Astraeva, the light of Aurus himself, and dissolves. Later that light is drawn out again as a new soul for a new life, and whoever it belongs to next remembers nothing of the old one.
 
 <!-- author-notes -->
-Held-soul vs spirit distinction cross-checked against plane-life-and-death.md:14-15,50,69-78 — a ghost holds SOUL (positive Aurus energy), never spirit; the spirit faded to Celestia and the person is gone. Soul/shadow cycle; spirit ends. Ghosts never imply the person persists.
+The first paragraph and the paragraph on why ghosts and shades stay are Silas's, word for word. The exception for shades in a Shadowrift is ours.
 
-The "astral kingdoms of the dead" are emergent drift-patterns in the soul-crowds, NOT governed polities. This is the deliberate answer to the "who rules the Astral kingdoms" slot: no one, because will-less souls cannot be ruled. This is the canonical asymmetry vs Malstaris (governed by the Lord of the Dead / Parliament of Shadows — named generically here since plane-malstaris and creature-shades are owned by other writers this wave). No Astral ruler entity exists and none should be created for the Astral. (Subplan §2.3, Constraint 6.)
+A ghost holds a soul, never a spirit. Silas's notes call Gihatti the king of the Astral Plane. The ghosts still don't obey him, because nobody has bound them.
 
-Reciprocity: edge `cosmology/inhabits → plane-astral-plane` authored on THIS file (one direction). The plane-astral-plane prose back-ref (naming the milling soul-husks as ghosts) is DEFERRED to Wave 3 / B8 — do NOT edit plane-astral-plane.md this wave. Astraeva (plane-astraeva) and the Dreaming of Lyzaria are named in prose only; no edge (cosmological background per subplan).
+People who pay guides to find their dead, and people carried off the edges of islands, are our inventions. Silas's notes say that the way up is difficult and that sky ships cannot reach the true Astral Sea, so the entry does not say how people get there.
 
-Revenant contrast (the "haunting thing is a revenant, not a ghost") draws on creature-undead.md:27 — no edit owed there.
+The edge to plane-astral-plane is authored here.

@@ -2,7 +2,7 @@
 id: "creature-hostlapse"
 name: "Hostlapse"
 entityType: creature
-blurb: "The undelivered prayers of a thousand dead pilgrims act together as one mind, drawing travelers off the road to their deaths and absorbing their devotion."
+blurb: "The half-said prayers of a thousand dead pilgrims act together with a single purpose, drawing travelers off the road to their deaths and absorbing their devotion."
 tags: ["creature", "psy-magic", "aggregate", "leader", "threat"]
 weight: major
 atmosphere: cursed
@@ -10,30 +10,30 @@ role: leader
 statblocks:
   - { id: creature-hostlapse-dnd5e, system: dnd5e, label: "Standard", cr: 11 }
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-psy-magic", note: "it is congealed prayer-current — devotion that rode the Psywinds toward a daemon, stranded when its pilgrims failed, pooled and set into one longing; it is carried and fed by the same current that carries all prayer" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-psy-magic", note: "it is congealed prayer-current — the last intentions of dead pilgrims, which went out on the Psywinds with nobody left to carry them through, pooled and set into one longing; it is carried and fed by the same current that carries all prayer" }
 review:
   aiWritten: false
   action: keep
 ---
-A hostlapse forms when the undelivered prayers of pilgrims who died on the way to a shrine begin to act together as one mind. It takes about a thousand failed ascents in the same place, so the road must have been killing pilgrims for a long time. One place might be a pass that kills pilgrims every cold season. Another is the foot of a shrine whose daemon has died, where offerings still arrive and nobody receives them. A third is a burn-ground from the long sunless years, when bodies piled up faster than anyone could carry them to the top.
+A hostlapse forms when the last intentions of pilgrims who died on the way to a shrine settle together and begin to act with a single purpose. It takes about a thousand failed ascents in the same place, so the road must have been killing pilgrims for a long time. One place might be a pass that kills pilgrims every cold season. Another is the foot of a shrine whose daemon died while pilgrims kept coming. A third is a burn-ground from the long sunless years, when bodies piled up faster than anyone could carry them to the top.
 
-The pilgrims themselves are gone. Soul, shadow and spirit each went where they go after any death. What stayed behind is what those people were carrying when they died: half-said prayers, tithes that were never delivered, and the wish to reach the top.
+The pilgrims themselves are gone. Soul, shadow and spirit each went where they go after any death. What stayed behind is what those people were carrying when they died: half-said prayers, an unfinished journey, and the wish to reach the top.
 
 ### What it is made of
 
-Prayer travels to the daemons on the Psywinds, the currents that carry thought across Alaria. A prayer that reaches no daemon is left stranded. Where enough pilgrims die in one place, their prayers collect the way silt collects in slack water. Each carries the same wish to reach the top. The hostlapse cannot complete the climb itself.
+Thoughts travel across Alaria on the Psywinds, the same currents that carry prayers to the daemons. A pilgrim who freezes a mile below the shrine dies still meaning to reach it, and that last intention goes out on the current with nobody left to carry it through. Where enough pilgrims have died, their intentions collect the way silt collects in slack water. Each is the same wish to reach the top, and once enough of them have collected they act as one. The hostlapse cannot complete the climb itself.
 
-A priest who mistakes a hostlapse for a ghost will find that rites to turn the dead do nothing. The hostlapse itself never died. It also lacks the powers and weaknesses of a daemon, a mortal who mastered Deoric in life and now lives on stored worship in Celestia. A hostlapse knows no Deoric, has no true name to use against it, and keeps no reserve of worship to starve. It has no self, so nobody can bargain with it.
+A priest who mistakes a hostlapse for a ghost will find that rites to turn the dead do nothing. The hostlapse itself never died. It also lacks the powers and weaknesses of a daemon, a mortal who mastered Deoric in life and now lives on stored worship in Celestia. A hostlapse knows no Deoric and has no true name to use against it. It does not live on worship, so a shrine can stop its services and still have a hostlapse on the road. It has no self, so nobody can bargain with it.
 
 ### The pull
 
 Anyone who comes near a hostlapse feels its longing as their own. They are suddenly certain that the way up is here, and that they should go to it and join the climb. Travelers in its reach describe homesickness for a place they have never been, strong enough to drown out hunger, cold and good sense. They walk toward it, dropping their packs as they go.
 
-Travelers who reach the hostlapse die. The hostlapse grows by feeding on their devotion alone. It holds the prayers of far more pilgrims than any one disaster on the road could have killed.
+Travelers who reach the hostlapse die. What feeds it is the wish to finish the climb that each of them dies with. It holds the prayers of far more pilgrims than any one disaster on the road could have killed.
 
 ### Why it cannot be cleared
 
-Enough force will break a hostlapse. The prayers scatter, and the place is quiet for a while. But pilgrims go on dying on the road, their prayers go on collecting in the same spot, and within a season or two the hostlapse has set again, as large and as strong as before.
+Enough force will break a hostlapse. The prayers scatter along the road, and the place is quiet for a while. But they are not destroyed. If pilgrims go on dying there, their last wishes draw the scattered prayers together again, and within a season or two the hostlapse is as large and as strong as before.
 
 The only lasting cure is to stop the deaths that feed it. One way is to close the road. The other, much harder, is to get every pilgrim to the top alive to fulfill their vow. On the road to the Palace of Light, that means carrying their oath-light to the seam where a branch of the light leyline surfaces and releasing it there. No one has ever managed to get every pilgrim through alive. Bryn's warmth-band has drifted off the high passes, which leaves them colder than they used to be, and the faithful will not stop climbing them.
 
@@ -58,7 +58,7 @@ GM answers (mysteries-must-have-answers):
 
 WHAT IT IS / SLOT. Batch C (failed ascent) C4: CR 11 LEADER (mind-psychic), the HIGH CONSEQUENCE and aggregate of the fallen. Live GM lever: a thing that closes an entire pilgrim-road by folding its travelers into itself, that cannot be cleared for good without ending the road's whole pattern of failure — and whose third hook splits a faction over whether it is a monster or a holy site.
 
-CANON — and the load-bearing safety. It is made of DEVOTION/prayer-intent, not of the dead. The three-strand model is honored exactly: at death the soul→Astral, shadow→Malstaris, self→Celestia, and "none of them is here" — the hostlapse is not a ghost-aggregate, not soul-husks (cf. creature-ghosts), not spirits. Prayer rides the Psywinds (magic-psy-magic, the Ezz thought-aspect) toward daemons; the scout's split is kept clean — the DEAD do not ride the currents, but DEVOTION does, and undelivered devotion strands and pools. It is emphatically NOT A DAEMON, and the body argues why against the locked gates (world-systems-invariants.md): no Deoric grammar held in life (knowledge gate), not an Ezz-spirit mortal substrate (substrate gate — it is congealed intent, not a dead mortal carrying Ezz), no reserve R to starve (worship gate). It is sub-daemonic: the sediment of ascension, the part that could not cross. This deliberately does NOT touch the deferred daemon-lineage mechanic — there is no parent/child daemon teaching here, no ascension that succeeded. The dead-daemon shrine and "the long sunless years" are prose backdrop (the Sunless Vigil era that also made the W7 Glarebound), not edges, and resurrect nothing.
+CANON — and the load-bearing safety. It is made of DEVOTION/prayer-intent, not of the dead. The three-strand model is honored exactly: at death the soul→Astral, shadow→Malstaris, self→Celestia, and "none of them is here" — the hostlapse is not a ghost-aggregate, not soul-husks (cf. creature-ghosts), not spirits. Prayer rides the Psywinds (magic-psy-magic, the Ezz thought-aspect) toward daemons; the scout's split is kept clean — the DEAD do not ride the currents, but DEVOTION does, and a last intention with nobody left to carry it through strands and pools. It is emphatically NOT A DAEMON, and the body argues why against the locked gates (world-systems-invariants.md): no Deoric grammar held in life (knowledge gate), not an Ezz-spirit mortal substrate (substrate gate — it is congealed intent, not a dead mortal carrying Ezz), no reserve R to starve (worship gate). It is sub-daemonic: the sediment of ascension, the part that could not cross. This deliberately does NOT touch the deferred daemon-lineage mechanic — there is no parent/child daemon teaching here, no ascension that succeeded. The dead-daemon shrine and "the long sunless years" are prose backdrop (the Sunless Vigil era that also made the W7 Glarebound), not edges, and resurrect nothing.
 
 DEDUP / what it is NOT. Distinct from creature-pale-congregation (a fungal hive-mind fruiting corpse-puppets — biological, body-based, swamp) — the hostlapse has no bodies and no fungus; it is pooled psychic intent on cold mountain roads. Distinct from creature-the-unsaying / the name-strand predators (those act ON true-names; the hostlapse has none and acts by compulsion-pull). Distinct from creature-tithereave (in-transit tithe-skimmer) — the hostlapse is the STRANDED, pooled, set aggregate at a failure-site, the consequence tithereave's niche never builds to. Within-batch it is the apex/center the whole web orbits: it marshals Searpenance (C3) and Wanshrift (C1) as its court and empties fields of Pipfallow (C5).
 
@@ -74,4 +74,5 @@ STATBLOCK (creature-hostlapse-dnd5e, CR 11, PB +4): a psychic controller/leader 
 
 The prayers act as one, but a spell that reaches a single mind touches only one longing (Aggregate Mind, creature-hostlapse-dnd5e). The original makes the hostlapse unable to complete the ascent and says it kills pilgrims and takes their devotion. The first hook follows the two ways to stop deaths set out above. On the Palace road the seam is where a branch of the light leyline surfaces (palace-of-light, creature-wanshrift, creature-searpenance), and the Luminars lose ordinary sight gradually (palace-of-light).
 - The Palace of Light already stood during the Sunless Vigil, as creature-glarebound says. The Vigil is undated, and the Palace dates from the late Second Eon, before the Lost Ages.
-- A broken hostlapse sets again in a season or two, in the text and the statblock.
+- It has a purpose and no mind, because it has no spirit. It is made of last intentions and half-said prayers, so the road it forms on needs no living daemon at the top.
+- A broken hostlapse sets again in a season or two, in the text and the statblock. The scattered prayers stay on the road, so it does not need another thousand deaths.

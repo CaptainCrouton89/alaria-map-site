@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: soldier
+statblocks:
+  - { id: twaan-dnd5e-standard, system: dnd5e, label: "Standard", cr: 2 }
 ---
 Relatives of the skaag, though larger, more ferocious, and far less friendly toward other races. The Twaan stand between five and six feet tall, with the same burrowing claws and earth-toned fur as their smaller cousins, but their builds are heavier, their temperaments darker, and their trust nonexistent.
 
@@ -33,14 +36,14 @@ Every Twaan knows the story, though no two tell it the same way. Long ago, befor
 
 They found the forests where the Earth ley line made impossible woodland grow in the arid Westwilds. They dug in. They survived. And they swore never to trust outsiders again.
 
-Some scholars believe the betrayal was real—perhaps connected to one of the great wars that reshaped Clueanda centuries ago. Others think it's a founding myth, a story the Twaan tell to justify their isolation. The Twaan don't care what outsiders believe. They remember.
+Outsiders who have studied the Twaan can't settle it. The betrayal may have been real, perhaps connected to one of the great wars that reshaped Clueanda centuries ago, or it may be a founding myth the Twaan tell to justify their isolation. The Twaan don't care what outsiders believe. They remember.
 
 ### Relations
-**With Skaag**: Complex. The Twaan acknowledge kinship but consider their smaller cousins naive and too trusting. Trade happens occasionally; friendship rarely.
+With Skaag: Complex. The Twaan acknowledge kinship but consider their smaller cousins naive and too trusting. Trade happens occasionally; friendship rarely.
 
-**With Goblins**: Hostile. The Gymlstik goblins raid Twaan territory regularly, and the Twaan kill them when they can. Neither side has gained advantage in generations of skirmishing.
+With Goblins: Hostile. The Gymlstik goblins raid Twaan territory regularly, and the Twaan kill them when they can. Neither side has gained advantage in generations of skirmishing.
 
-**With Everyone Else**: Suspicion at best. The Twaan trade at the forest's edge, briefly, with weapons visible. They don't invite guests. They don't accept invitations. They watch, they wait, and they remember.
+With Everyone Else: Suspicion at best. The Twaan trade at the forest's edge, briefly, with weapons visible. They don't invite guests. They don't accept invitations. They watch, they wait, and they remember.
 
 ### Homeland
 The Twaan Forests—comprising Turxis Golathi, Sorix Melar, and Zlyverth Korn—occupy the northeastern Westwilds. See the Twaan Forests atlas entry for details on the region.

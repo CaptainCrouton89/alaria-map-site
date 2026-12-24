@@ -22,17 +22,23 @@ Tythikerys is a vast stretch of arid scrubland in southwestern Central Aboyinzu,
 
 The terrain transitions from the savanna of Kadroka into increasingly dry, rocky scrubland. Sparse vegetation, seasonal watercourses, and exposed stone characterize most of the region. The land is not truly desert. Rain falls, grass grows. But it is harsh and unforgiving.
 
-**Key Features:**
-- **Agony Stones**: The cursed region in the south-central area, source of the Ichor that defines Tytheri culture
-- **Bluesong Bay**: Western coastline, controlled by the Tytheri but barely used
-- **Mumbling Forest**: Southwestern coastal forest, avoided by most orcs
-- **Bloodswamp**: Northern border region where multiple rivers converge before entering Tytheri territory
-- **Fury Hills**: Southeastern hills bordering Kadroka
-- **Redreed Lake**: Terminal lake in the south, fed by the Dutunimako River
+##### Key features
+
+*Agony Stones.* The cursed region in the south-central area, source of the Ichor that defines Tytheri culture.
+
+*Bluesong Bay.* Western coastline, controlled by the Tytheri but barely used.
+
+*Mumbling Forest.* Southwestern coastal forest, avoided by most orcs.
+
+*Bloodswamp.* Northern border region where multiple rivers converge before entering Tytheri territory.
+
+*Fury Hills.* Eastern hills on the border with Kadroka.
+
+*Redreed Lake.* Brackish lake in the south, fed by the Dutunimako River.
 
 #### The Royko River
 
-The Royko River is the region's main water artery, flowing southwest from the Bloodswamp through Tytheri territory to Bluesong Bay. The river and its tributaries (Sikuri, Dutunimako) provide the only reliable year-round water in the region.
+The Royko River is the region's main water artery, flowing southwest from the Bloodswamp, where the Sikuri joins it, through Tytheri territory and the Mumbling Forest to the sea. The Royko, and the Dutunimako farther south, provide most of the reliable year-round water in the region.
 
 Tytheri camps cluster near the river, moving seasonally to follow water and prey. The orcs have no permanent settlements on the Royko, or anywhere else, but certain traditional camping grounds are used generation after generation.
 
@@ -46,23 +52,23 @@ But the Ichor exacts a price. Long-term consumption deadens emotion until violen
 
 #### Social Structure
 
-**Tythmasters**: Orcs fed the richest concentrations of Ichor grow to enormous size, ten feet or taller, and lead through raw physical dominance. Each warband follows a Tythmaster, and the Tythmasters loosely coordinate through tradition and mutual self-interest rather than formal hierarchy.
+Tythmasters: Orcs fed the richest concentrations of Ichor grow to enormous size, ten feet or taller, and lead through raw physical dominance. Each warband follows a Tythmaster, and the Tythmasters loosely coordinate through tradition and mutual self-interest rather than formal hierarchy.
 
-**Harvesters**: Specialized orcs who approach the Agony Stones to collect Ichor. This is dangerous work. The sympathy pain of the Dying One affects even the hardened Tytheri. But it is also prestigious. Harvesters know the safe paths and timing that minimize exposure.
+Harvesters: Specialized orcs who approach the Agony Stones to collect Ichor. This is dangerous work. The sympathy pain of the Dying One affects even the hardened Tytheri. But it is also prestigious. Harvesters know the safe paths and timing that minimize exposure.
 
-**Raiders**: The majority of Tytheri warriors. They strike Kadrokan settlements, take what they need (cattle, slaves, supplies), and retreat before organized response can arrive.
+Raiders: The majority of Tytheri warriors. They strike Kadrokan settlements, take what they need (cattle, slaves, supplies), and retreat before organized response can arrive.
 
-**Thralls**: Captured slaves from Kadroka and elsewhere. Thrall life is brutal and short. Many are worked to death; some are consumed in Ichor rituals; a few are traded to other peoples for goods the Tytheri cannot make themselves.
+Thralls: Captured slaves from Kadroka and elsewhere. Thrall life is brutal and short. Many are worked to death; some are consumed in Ichor rituals; a few are traded to other peoples for goods the Tytheri cannot make themselves.
 
 #### Raiding Patterns
 
 Tytheri raids follow seasonal patterns:
 
-**Dry Season**: Peak raiding activity. The orcs range far into Kadrokan territory, striking isolated settlements and herding camps. Kadrokan border patrols are spread thin trying to cover all possible approach routes.
+Dry Season: Peak raiding activity. The orcs range far into Kadrokan territory, striking isolated settlements and herding camps. Kadrokan border patrols are spread thin trying to cover all possible approach routes.
 
-**Wet Season**: Reduced activity. Flooding along the Royko and its tributaries makes movement difficult, and the orcs focus on internal matters: Ichor processing, thrall management, resolving disputes between warbands.
+Wet Season: Reduced activity. Flooding along the Royko and its tributaries makes movement difficult, and the orcs focus on internal matters: Ichor processing, thrall management, resolving disputes between warbands.
 
-**Harvest Periods**: Several times per year, warbands send harvesting parties to the Agony Stones. These are solemn occasions (even addicted orcs fear the Stones), and raiding typically pauses while the harvest is conducted.
+Harvest Periods: Several times per year, warbands send harvesting parties to the Agony Stones. These are solemn occasions (even addicted orcs fear the Stones), and raiding typically pauses while the harvest is conducted.
 
 #### Why They Hold Empty Land
 
@@ -88,19 +94,19 @@ Whatever lives in the Mumbling Forest, it does not bother the orcs and the orcs 
 
 #### Redreed Lake
 
-In the southern reaches of Tythikerys, the Dutunimako River feeds into Redreed Lake—a terminal lake with no outlet. The water is brackish and the reeds that ring it grow with a distinctive reddish tinge (possibly from mineral content, possibly from something else).
+In the southern reaches of Tythikerys, the Dutunimako River feeds into Redreed Lake. A smaller river leaves the southern end of the lake and reaches the sea through the Mumbling Forest. The water is mildly brackish, and the reeds that ring it grow with a distinctive reddish tinge (possibly from mineral content, possibly from something else).
 
-The lake is one of the few permanent water sources in southern Tythikerys, and orc camps gather there during the driest months. It is also uncomfortably close to the Agony Stones, close enough that the sympathy effect can sometimes be felt at the lake's edge on bad days.
+The lake is one of the few permanent water sources in southern Tythikerys, and orc camps gather there during the driest months. The Agony Stones lie about fifty miles to the north, well beyond the ten miles or so at which their pain is felt.
 
 #### Entering Tythikerys
 
 Outsiders who enter Tytheri territory face three threats:
 
-1. **The Orcs**: Obviously. Small parties will be hunted. Larger parties will be watched and harassed until they leave or die.
+*The Orcs.* Obviously. Small parties will be hunted. Larger parties will be watched and harassed until they leave or die.
 
-2. **The Land**: Harsh terrain with limited water. Navigation is difficult. The orcs know every water source; outsiders do not.
+*The Land.* Harsh terrain with limited water. Navigation is difficult. The orcs know every water source; outsiders do not.
 
-3. **The Stones**: Anyone approaching the Agony Stones faces the same dangers as the orcs (sympathy pain, petrification risk, dream invasion) without the traditional knowledge that makes survival possible.
+*The Stones.* Anyone approaching the Agony Stones faces the same dangers as the orcs (sympathy pain, petrification risk, dream invasion) without the traditional knowledge that makes survival possible.
 
 The safest approach (using that term loosely) is from the sea via Bluesong Bay. The Tytheri have no navy and rarely patrol the coast. But landing safely is only the beginning of the problem.
 
@@ -108,3 +114,5 @@ The safest approach (using that term loosely) is from the sea via Bluesong Bay. 
 Changed: Tytheri are born pale (race-orc-tytheri). The page had each drinker bleached by the ichor.
 
 Changed: the elders teach against striking others, and the raiders break that teaching (daemon-tytheraxi).
+
+From the painted map: the Royko reaches the open sea through the Mumbling Forest, not Bluesong Bay; the Dutunimako is not its tributary but runs into Redreed Lake; and the lake's outlet, its distance from the Agony Stones and the place of the Fury Hills.

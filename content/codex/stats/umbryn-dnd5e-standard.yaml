@@ -1,0 +1,31 @@
+id: umbryn-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Umbryn"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 60
+  hitDice: "8d10 + 16"
+  speed: { walk: 50, climb: 30 }
+abilities: { str: 18, dex: 17, con: 14, int: 3, wis: 14, cha: 7 }
+skills: { perception: 4, stealth: 7 }
+senses: { darkvision: 120, passivePerception: 14 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Shadow Cloak"
+    text: "While the umbryn is in darkness, it is invisible and its movement makes no sound. In dim light it has advantage on Dexterity (Stealth) checks. In bright light it is an ordinary large cat; it loses both benefits and can't use Shadow Step."
+  - name: "Mortal Beast"
+    text: "The umbryn ages, breeds, and dies as any predator does. Its shadow-working is an affinity, not an undeath; effects that turn or destroy undead have no special effect on it."
+actions:
+  - name: "Multiattack"
+    text: "The umbryn makes two attacks: one with its bite and one with its claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (1d12 + 4) piercing damage."
+  - name: "Claws"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 8 (1d8 + 4) slashing damage."
+bonusActions:
+  - name: "Shadow Step"
+    text: "While in dim light or darkness, the umbryn steps into the shadow and out of another, teleporting up to 40 feet to an unoccupied space of dim light or darkness it can see. If it ends this move within 5 feet of a creature and attacks that creature before the end of the turn, the target must succeed on a DC 14 Strength saving throw or be knocked prone."

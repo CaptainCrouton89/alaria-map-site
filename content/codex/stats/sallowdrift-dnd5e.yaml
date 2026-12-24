@@ -23,7 +23,7 @@ languages: ["—"]
 cr: 9
 traits:
   - name: "Affect Sink"
-    text: "At the start of each of its turns, every creature within 30 feet of the Sallowdrift that can feel must succeed on a DC 16 Wisdom saving throw or take 1 level of flattening. A flattened creature has disadvantage on attack rolls and ability checks; at 3 levels it can take no actions but the Dodge action and feels no fear, anger, or urgency; at 5 levels it is incapacitated, indifferent to its own death. The Sallowdrift gains 10 temporary hit points each time a creature fails this save. Flattening fades by 1 level for each hour a creature spends more than 30 feet from any Sallowdrift; a creature that reaches 5 levels does not recover and is left permanently affectless."
+    text: "At the start of each of its turns, every creature within 30 feet of the Sallowdrift that can feel must succeed on a DC 16 Wisdom saving throw or take 1 level of flattening. A flattened creature has disadvantage on attack rolls and ability checks; at 3 levels it can take no actions but the Dodge action and feels no fear, anger, or urgency; at 5 levels it is incapacitated, indifferent to its own death. The Sallowdrift gains 10 temporary hit points each time a creature fails this save. A sallowdrift that has not been disturbed feeds far more slowly: creatures near it make this save once an hour instead. Creatures with no feelings, such as shades, are immune to flattening from any source. Flattening fades by 1 level for each hour a creature spends more than 30 feet from any Sallowdrift; a creature that reaches 5 levels does not recover, and only a *wish* restores it."
   - name: "Gray Camouflage"
     text: "The Sallowdrift has advantage on Dexterity (Stealth) checks made to hide in the gray wastes of Malstaris or in any dim light or darkness, where its outline reads as more empty distance."
 actions:
@@ -32,4 +32,4 @@ actions:
   - name: "Numbing Touch"
     text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 14 (4d6) necrotic damage, and the target must succeed on a DC 16 Wisdom saving throw or take 1 level of flattening."
   - name: "Pall of Apathy (Recharge 5–6)"
-    text: "The Sallowdrift exhales the flatness it has banked in a 30-foot cone. Each creature in that area must make a DC 16 Wisdom saving throw, taking 36 (8d8) psychic damage and 2 levels of flattening on a failed save, or half as much damage and 1 level of flattening on a success."
+    text: "The Sallowdrift lets out its numbing calm in a 30-foot cone. Each creature in that area must make a DC 16 Wisdom saving throw, taking 36 (8d8) psychic damage and 2 levels of flattening on a failed save, or half as much damage and 1 level of flattening on a success."

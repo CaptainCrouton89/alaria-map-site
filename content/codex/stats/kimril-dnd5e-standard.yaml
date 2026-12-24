@@ -1,0 +1,35 @@
+id: kimril-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Kimril"
+subtitle: "Small humanoid (kimril), chaotic neutral"
+defense:
+  ac: 14
+  acSource: "stone-dusted hide"
+  hp: 22
+  hitDice: "4d6 + 8"
+  speed: { walk: 35, climb: 30 }
+abilities: { str: 12, dex: 16, con: 14, int: 10, wis: 14, cha: 12 }
+skills: { acrobatics: 5, perception: 4, stealth: 5 }
+senses: { darkvision: 60, tremorsense: 30, passivePerception: 14 }
+languages: ["Terran"]
+cr: 1
+traits:
+  - name: "Boulder-Field Hider"
+    text: "The kimril has advantage on Dexterity (Stealth) checks made to hide among rocks and boulders, and it can attempt to hide while only lightly obscured by stone."
+  - name: "Sure-Footed"
+    text: "Rubble and steep or broken rock are not difficult terrain for the kimril."
+  - name: "Distrustful"
+    text: "The kimril has advantage on saving throws against being charmed and on Wisdom (Insight) checks to tell whether a stranger means it harm."
+actions:
+  - name: "Multiattack"
+    text: "The kimril makes two attacks with its hooves or its sling."
+  - name: "Hooves"
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one target. *Hit:* 4 (1d6 + 1) bludgeoning damage."
+  - name: "Sling"
+    text: "*Ranged Weapon Attack:* +5 to hit, range 30/120 ft., one target. *Hit:* 5 (1d4 + 3) bludgeoning damage."
+  - name: "Stone Drum (Recharge 5–6)"
+    text: "The kimril beats its stone drum and the ground answers. Each creature standing on earth or stone within 15 feet of the kimril, other than kimril, must succeed on a DC 12 Dexterity saving throw or take 7 (2d6) bludgeoning damage and be knocked prone. Every kimril within 1 mile hears the rhythm and knows where it came from."
+reactions:
+  - name: "Last Stone"
+    text: "When the kimril takes damage that leaves it with 5 or fewer hit points but doesn't kill it, it can turn itself to stone, dying permanently. Stone spikes burst from the ground as it changes. Each creature within 10 feet of it must succeed on a DC 12 Strength saving throw or be restrained by stone until it or another creature uses an action to succeed on a DC 12 Strength check to free it."

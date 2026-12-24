@@ -6,6 +6,9 @@ blurb: "A vigilante gone rogue Sharabha."
 tags: ["npc", "sharabha"]
 sources:
   - "bestiary/Denvil Iron Claw.md"
+role: leader
+statblocks:
+  - { id: denvil-iron-claw-dnd5e-standard, system: dnd5e, label: "Standard", cr: 8 }
 review:
   aiWritten: false
   action: keep

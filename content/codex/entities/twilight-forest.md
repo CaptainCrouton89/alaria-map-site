@@ -28,16 +28,19 @@ The trees themselves are ancient—gnarled pines and twisted oaks that have adap
 
 The entire forest is enchanted with an oppressive darkness that defies natural law:
 
-- **Light Suppression**: Regular light sources produce only one-quarter their normal illumination. A torch that should light a 40-foot radius barely reaches 10 feet.
-- **Void-Deep Dark**: The darkness is too profound for darkvision to penetrate—creatures relying on it see nothing but impenetrable black.
-- **Starless Sky**: No stars are visible above the forest, even on the clearest nights. The sky appears as a featureless void.
-- **Perpetual Dusk**: At its brightest—high noon on a cloudless day—the forest reaches only dim-light conditions.
+*Light Suppression.* Regular light sources produce only one-quarter their normal illumination. A torch that should light a 40-foot radius barely reaches 10 feet.
 
-The source of this curse is unknown, though some scholars believe it may be connected to Ural of the Third Moon's presence, while others claim the dragon was drawn here *because* of the existing darkness.
+*Void-Deep Dark.* The darkness is too profound for darkvision to penetrate—creatures relying on it see nothing but impenetrable black.
+
+*Starless Sky.* No stars are visible above the forest, even on the clearest nights. The sky appears as a featureless void.
+
+*Perpetual Dusk.* At its brightest—high noon on a cloudless day—the forest reaches only dim-light conditions.
+
+The source of this curse is Ural of the Third Moon. The dragon is a creature of darkness and shadow, and its presence deepens the shadow around it. The longer Ural has laired here, the deeper the forest's dark has grown, and the Spindral read the patches of darkness strange even by Twilight Forest standards as signs of where the dragon has been.
 
 #### The Spindral
 
-The Twilight Forest is home to the Spindral—the Quill Elves who fled underground generations ago to escape the dragon Ural of the Third Moon. Their ancestors sought refuge in the deep cavern systems beneath the forest floor, and over time they became creatures of shadow themselves.
+The Twilight Forest is home to the Spindral—the Quill Elves who fled underground generations ago to escape the dragon Ural of the Third Moon. Their ancestors sought refuge in the deep cavern systems beneath the forest floor. There one of them, a druid, worked the magic that made the whole people creatures of shadow, so that the dragon could not find them.
 
 The Spindral have fully adapted to life in perpetual darkness. Their midnight-black quills absorb what little light exists, and they have developed echolocation and Void-touched senses that function where eyes cannot. They venture to the surface only to hunt the forest's monstrous denizens and to maintain watch for signs of their ancient draconic enemy.
 

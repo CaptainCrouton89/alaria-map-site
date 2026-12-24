@@ -2,7 +2,7 @@
 id: "3126"
 name: "Slumber Deep"
 entityType: water
-blurb: "Slumber Deep is an abyssal trench approximately forty miles off the eastern coast of Phirexes, where the seafloor drops sharply into darkness."
+blurb: "Slumber Deep is an abyssal trench under the open ocean between eastern Aboyinzu and the Pindolin Islands, where the seafloor drops sharply into darkness."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3126/banner.webp
 coordinates: [485, 471]
 zoomLevel: 0
@@ -11,7 +11,7 @@ sources: ["all_sections_formatted/Rimihuica.md#L5482"]
 relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-aphoryis" }
 ---
-Slumber Deep is an abyssal trench approximately forty miles off the eastern coast of Phirexes. It plunges over three miles below sea level, far deeper than the surrounding ocean floor. A Force leyline and a Water leyline cross inside it. Where they meet, ships, animals and sailors hang motionless in the water. The sailors stay awake.
+Slumber Deep is an abyssal trench under the Slumbering Abyss, the stretch of open ocean between eastern Aboyinzu and the Pindolin Islands. It runs for hundreds of miles and plunges over three miles below sea level, far deeper than the surrounding ocean floor. A Force leyline and a Water leyline cross near its eastern end, more than three hundred miles from the nearest land. Where they meet, ships, animals and sailors hang motionless in the water. The sailors stay awake.
 
 ### The stasis effect
 
@@ -25,7 +25,7 @@ Full stasis fills a sphere roughly a quarter-mile across at the center of the cr
 
 ### The Suspended Graveyard
 
-Ships have been collecting in Slumber Deep for millennia, and they hang one above another at every depth. A Chimeyan war galley lists forty degrees to port, its ballista still aimed at an enemy that is long gone. A Kendor exploration vessel rests perfectly level, its bioluminescent running lights still glowing after three thousand years. Dozens of smaller craft, mostly fishing boats and smuggler skiffs that drifted too far, cluster near the outer boundary where the Drowse begins.
+Ships have been collecting in Slumber Deep for millennia, and they hang one above another at every depth. A Chimeyan war galley lists forty degrees to port, its ballista still aimed at an enemy that is long gone. A Kendor exploration vessel rests perfectly level, its bioluminescent running lights still glowing after three thousand years. Dozens of smaller craft, mostly fishing boats and smuggler skiffs blown out from the coast of Aboyinzu, cluster near the outer boundary where the Drowse begins.
 
 Sailors and passengers float between and below the ships. Some are still reaching toward the surface and some are curled in on themselves. Others look merely confused, because the stasis took them before they had time to be afraid. There are sea creatures too: whales stopped mid-dive, schools of fish still in formation, and a kraken that ventured too deep and now hangs with its tentacles splayed like a star.
 
@@ -39,15 +39,19 @@ The pressure also shifts, because the Force leyline pulses. An area that was mer
 
 ### Mirsalyenar and Aphoryis
 
-The fortress of Aphoryis stands at the heart of the stasis. Its master, the lich Mirsalyenar the Cruel, keeps narrow channels open through the stasis and maintains a bubble around the fortress where people can move almost normally. He does not seek contact with the surface, raid shipping, or threaten coastal settlements, and it suits him that so few people know the trench for what it is.
+The fortress of Aphoryis stands at the heart of the stasis. Its master, the lich Mirsalyenar the Cruel, keeps narrow channels open through the stasis and maintains a bubble in the middle of the fortress where people can move almost normally. He hardly ever seeks contact with the surface. He does not raid shipping or threaten coastal settlements, and it suits him that so few people know the trench for what it is.
 
-No one on the surface knows the purpose of his research. He may be studying how the opposing forces at the crossing produce perfect stillness. He may be trying to expand the stasis zone until it preserves something larger, or perhaps everything. He may also simply be waiting, since nothing in the stasis ages and he has no reason to hurry.
+He is studying how the opposing forces at the crossing produce perfect stillness, and he needs to understand it because he is trapped. The bubble lasts only while he holds it open, and he cannot take it with him. He has spent two thousand years trying to make a way out that stays open when he lets go of it. There is another way out, but for that he needs living people on the surface to help him, and until this year he had never found any who might.
 
 ### Who knows about Slumber Deep
 
-Fishermen from Phirexes know to avoid the deep water east of the swamp. Kendor records list the Drowse as a forbidden zone, and even their underwater cities keep no permanent presence nearby. Leyline theory predicts a crossing of Force and Water in the Sea of Seven Snakes. Most estimates put it much farther from shore.
+Sailors on the Dragon's Spine Coast know to keep out of the Slumbering Abyss. Kendor records list the Drowse as a forbidden zone, and even their underwater cities keep no permanent presence nearby. Leyline theory predicts a crossing of Force and Water somewhere under the Slumbering Abyss. Most estimates put it much closer to the Pindolins.
 
-The Chimeyan navy knows more than it admits. It lost a squadron to Slumber Deep during the War of Jade Crowns and has classified all information about the trench. Its admiralty charts mark the area "unsurveyable—extreme currents" and recommend a wide detour. They do not mention the stasis, the fortress, or the lich.
+The Chimeyan navy knows more than it admits. It lost a squadron to Slumber Deep during the War of Jade Crowns, when the ships took a long way round through the southern ocean to avoid enemy patrols. An enemy fleet caught them above the trench, and their mages took the ships under water to hide. The navy has classified all information about the trench. Its admiralty charts mark the area "unsurveyable—extreme currents" and recommend a wide detour. They do not mention the stasis, the fortress, or the lich.
 
 <!-- author-notes -->
-The stasis catches wrecks at the crossing, not throughout the trench (creature-hollowbrine). The passages through it and the bubble around the fortress are described in creature-aphoryis. The lich's present research into the cause of stasis remains a theory, as in the original.
+The painted map decides where the trench is: under the Slumbering Abyss, with the Force and Water leylines crossing at the Aphoryis pin. Earlier text put it forty miles off Phirexes, which is about 1,870 miles away.
+
+The stasis catches wrecks at the crossing, not throughout the trench (creature-hollowbrine). The passages through it and the bubble are described in aphoryis. What Mirsalyenar wants, and the other way out, are in creature-aphoryis.
+
+Ours: the trench running for hundreds of miles, the reason the lost squadron was there and how it went down, and the small boats being blown out from Aboyinzu.

@@ -10,6 +10,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: minion
+statblocks:
+  - { id: ratlins-dnd5e-standard, system: dnd5e, label: "Standard", cr: 0.125 }
 ---
 A disgusting cross between goblins and rats, these creatures multiply tremendously fast, aren't super bright, and plague cities. They are difficult to get rid of, can wriggle in and out of anywhere. 
 

@@ -26,11 +26,15 @@ languages: ["Common"]
 cr: 9
 traits:
   - name: "Aura of the Unconcealed"
-    text: "The glarebound radiates an aura of honest light out to 30 feet. While in it, no creature can be invisible or benefit from the Hidden condition, no creature gains concealment from darkness (magical or not, magical darkness is suppressed), and nonmagical and 1st-level illusions fail. A creature that starts its turn in the aura must succeed on a DC 16 Wisdom saving throw or be unable to speak a deliberate lie until it leaves the aura."
+    text: "The glarebound radiates an aura of honest light out to 30 feet. While in it, no creature can be invisible or benefit from the Hidden condition, no creature gains concealment from darkness (magical or not, magical darkness is suppressed), and nonmagical and 1st-level illusions fail. A creature that starts its turn in the aura must succeed on a DC 16 Wisdom saving throw or be unable to speak a deliberate lie until it leaves the aura. The glarebound itself can't tell a lie."
   - name: "Shadowless"
-    text: "The glarebound casts no shadow and cannot be hidden by any means. A creature's own cast shadow is scoured flat within the aura, and the glarebound itself has disadvantage on nothing for lack of one — it simply has no dark on it to use against it."
-  - name: "Unquiet Remnant"
-    text: "The glarebound reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that would restore it to life or lay it to rest simply fail — the strand-set the light fixed mid-departure cannot be called back."
+    text: "The glarebound casts no shadow and can't be hidden by any means. Nothing in its aura casts a shadow either."
+  - name: "Drawn to the Hidden"
+    text: "The glarebound knows the location of any creature within 300 feet that is hiding from it, and it moves toward the nearest one if it can. A glarebound that has lost its spirit lacks this trait and can't speak. It stands still where it died and sheds its light, and it takes no actions, bonus actions or reactions."
+  - name: "Choir"
+    text: "While two or more glarebound that still have their spirits are within 30 feet of each other, a creature that fails its save against Aura of the Unconcealed also begins to say aloud whatever it is tired of hiding. It never reveals a true name or anything it still wants to protect. It won't willingly leave, eat or sleep, and it gains one level of exhaustion for every 12 hours it stays. A creature that is taken out of the light recovers its will after 1 minute. Other glarebound are immune to Choir."
+  - name: "Filled with Light"
+    text: "The glarebound is neither living nor undead. Effects that detect, turn, rebuke or control undead don't affect it. When it drops to 0 hit points, its light goes out and frees whatever it was holding, and no shadow ever falls again on the ground within 10 feet of it. No creature or object on that ground can be invisible or hidden. The ground doesn't stop anyone from lying."
 actions:
   - name: "Multiattack"
     text: "The glarebound makes two Bleaching Touch attacks."

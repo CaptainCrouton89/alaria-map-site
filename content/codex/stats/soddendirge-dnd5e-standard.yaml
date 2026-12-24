@@ -26,11 +26,11 @@ conditionImmunities:
   - "prone"
   - "restrained"
 senses: { darkvision: 60, passivePerception: 17 }
-languages: ["the languages of the drowned"]
+languages: ["understands Common and Orc but only sings"]
 cr: 9
 traits:
   - name: "Knotted to the Reach"
-    text: "The soddendirge cannot leave the mile of water where its victims drowned. If it or an echo of its reach is destroyed, it returns there at the next nightfall with all its hit points unless the bodies it came from have been carried out of the reach and burned. Each body burned ends one echo, and the soddendirge ends with the last. An echo uses the statistics of a specter from the core rules, except that it is an elemental and its touch deals cold damage. No necromancer raised it and none commands it; a cleric's Channel Divinity to turn or rebuke undead washes over it without effect, for it is a place's grief holding a shape over the water, bound to the reach that made it."
+    text: "The soddendirge cannot leave the mile of water where its victims drowned. The echoes cannot leave that mile either. It is not undead, and effects that turn, rebuke or command undead do nothing to it. If it or an echo of its reach is destroyed, it returns there at the next nightfall with all its hit points, unless the bodies it came from have been carried out of the reach and burned. It has one echo for each person who drowned there. Each body carried out of the reach and burned ends one echo, and the soddendirge ends with the last. An echo uses the statistics of a specter from the core rules, except that it is an elemental and its touch deals cold damage."
   - name: "Incorporeal Movement"
     text: "The soddendirge can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
   - name: "Dirge-Bound"
@@ -40,5 +40,7 @@ actions:
     text: "The soddendirge makes two Drowning Touch attacks."
   - name: "Drowning Touch"
     text: "*Melee Spell Attack:* +8 to hit, reach 5 ft., one creature. *Hit:* 18 (4d6 + 4) cold damage, and the target's hit point maximum is reduced by an amount equal to the damage taken as cold water seems to fill its lungs. This reduction lasts until the target finishes a long rest. The target dies if this reduces its maximum to 0."
+  - name: "Beloved Voice"
+    text: "The soddendirge sings to one creature within 120 feet that can hear it, in the voice of someone the creature has lost. The target must succeed on a DC 16 Wisdom saving throw or be charmed until the end of its next turn. While charmed, it must use its movement to go toward the soddendirge or the nearest deep water. A creature that takes damage or is held back by someone else is no longer charmed."
   - name: "Keening Command (Recharge 5–6)"
-    text: "The soddendirge raises the drowned dirge to a wail. Each enemy within 30 feet that can hear it must make a DC 16 Wisdom saving throw, taking 21 (6d6) psychic damage and becoming frightened of the soddendirge until the end of its next turn on a failure, or half damage and no fear on a success. Each echo of its reach within 30 feet regains 10 hit points."
+    text: "The soddendirge raises its song to a wail. Each enemy within 30 feet that can hear it must make a DC 16 Wisdom saving throw, taking 21 (6d6) psychic damage and becoming frightened of the soddendirge until the end of its next turn on a failure, or half damage and no fear on a success. Each echo of its reach within 30 feet regains 10 hit points."

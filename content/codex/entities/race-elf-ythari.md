@@ -24,7 +24,7 @@ The other elves were shaped from matter that had stopped growing: cut wood, quar
 
 A Ythari's skin and hair carry the color of their tree's canopy, and turn as it turns: green through the growing months, rust and ocher when the leaves go, bare grey in winter. One bonded to an evergreen stays dark the year round. One whose tree has taken a blight greys early and in patches, in the same places the tree is failing. The health of the tree can be read on the elf by anyone who knows what they are looking at, long before the tree itself is found.
 
-The bond is not sentiment. A Ythari's spirit, the strand that in every other living thing departs for Celestia at death and lasts as long as its name is remembered, does not sit in the body. It is lodged in the heartwood. The body is on loan from the tree and returns to it. When the tree dies of age, the elf dies in the same season, and the spirit makes the ordinary crossing, carried by the named-tree rites the elves have kept since the Walk. When the tree is felled, or burned, or split to the root by lightning, there is no crossing. The strand is severed with the trunk and ends where it stood. A Ythari killed that way is not grieved into Celestia. They are gone, the way a song is gone when the last person who learned it dies.
+The bond is not sentiment. A Ythari's spirit, the strand that in other living things ordinarily departs for Celestia at death and lasts there while somebody living knows its true name, does not sit in the body. It is lodged in the heartwood. The body is on loan from the tree and returns to it. When the tree dies of age, the elf dies in the same season, and the spirit makes the ordinary crossing, carried by the named-tree rites the elves have kept since the Walk. When the tree is felled, or burned, or split to the root by lightning, there is no crossing. The strand is severed with the trunk and ends where it stood. A Ythari killed that way is not grieved into Celestia. They are gone, the way a song is gone when the last person who learned it dies.
 
 This is why there are no Ythari towns and never have been. A Ythari cannot go far from their tree. Within sight of it they are well; a day's walk out they sicken, like a cutting kept too long from soil; a season away kills them as surely as an axe. Two Ythari can be neighbors only if their trees are, and the old trees that suit the bond do not grow in convenient rows. So the Ythari are spread the way old trees are spread, each keeping one patch of ground, meeting others seldom and briefly, knowing them mostly through the Long-Song that passes between them across the distance.
 
@@ -35,3 +35,6 @@ Most of the surviving Ythari are found in Iyaklomori Grera, the trackless forest
 #### Aspects
 - One tree, one life, one death
 - Solitary; builds nothing, takes nothing
+
+<!-- author-notes -->
+Decided by Silas: a Ythari's spirit ends for good when its tree is cut down, even if somebody living knows its true name. The Ythari are an exception to the rule that a spirit lasts while its true name is remembered, so do not change this entry to match the rule.

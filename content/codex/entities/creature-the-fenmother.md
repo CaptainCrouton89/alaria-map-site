@@ -52,7 +52,7 @@ THE TWO MYSTERIES, ANSWERED — (1) Is a new Fenmother a survived clutch or the 
 
 REASON IT EXISTS HERE / CANON — Elder Wilds (id 1806), canonically the oldest, most saturated land where Gaea's creation-echo runs strongest (elder-wilds.md / dossier). I use that ONE established fact — saturated, creation-echo-thick ground — as the reason this place, uniquely, grows a brood-engine. No daemon (a daemon-as-maker would be fine via createdBy, but she is better as a thing the LAND makes — keeps her off the deferred daemon-lineage mechanic entirely and is more canon-true to the Elder Wilds' described nature). No Faesong/Bryn. No death-strand claim (she is a living monstrosity, not a haunt).
 
-FOOD WEB — she is the source-node of the deep-wilds swarm ecology: the biting clouds, channel-lurkers, drowned crawlers are her get. Large enough to take a blacktarn (D3) that wanders into the deep channel. Carries leechwithe (D1) in her hide-folds like the blacktarn does. Her drownings and the mirelament's (D4) share the deep standing water. This is the batch's apex tying the other four into one wetland.
+FOOD WEB — she is the source-node of the deep-wilds swarm ecology: the biting clouds, channel-lurkers, drowned crawlers are her get. Large enough to take a blacktarn (D3) that wanders into the deep channel. Carries leechwithe (D1) in her hide-folds like the blacktarn does. The mirelament (D4, now part of Soddendirge) lives in Snakemarsh, far from here, and shares no water with her.
 
 "WHAT IT LEAVES BEHIND" — the residue is the CLEAR SEASON itself (the fen emptying of swarms for months), which is the beat-(i) payload and is handled in the "What killing her buys" section, not a tacked-on death-residue header. No carcass-residue section.
 

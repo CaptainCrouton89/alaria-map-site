@@ -1,0 +1,38 @@
+id: niquous-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Niquous"
+subtitle: "Large dragon (chromatic), chaotic evil"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 133
+  hitDice: "14d10 + 56"
+  speed: { walk: 40, burrow: 20, fly: 80, swim: 40 }
+abilities: { str: 18, dex: 10, con: 18, int: 6, wis: 11, cha: 12 }
+saves: { dex: 3, con: 7, wis: 3, cha: 4 }
+skills: { perception: 6, stealth: 6 }
+damageImmunities:
+  - "cold"
+senses: { blindsight: 30, darkvision: 120, passivePerception: 16 }
+languages: ["Common", "Draconic"]
+cr: 6
+traits:
+  - name: "Ice Walk"
+    text: "Niquous can move across and climb icy surfaces without needing to make an ability check. Difficult terrain composed of ice or snow doesn't cost him extra movement."
+  - name: "Glacier Shimmer"
+    text: "His blue-white scales vanish against glacial ice. While Niquous is motionless on ice or snow, he is indistinguishable from it, and he can take the Hide action there even while in plain sight. Wydling hunters who know the signs (a sudden silence, a wrong glint on far ice) make the Wisdom (Perception) check to spot him with advantage."
+  - name: "Savor the Chase"
+    text: "Niquous has advantage on attack rolls against a creature that is frightened or that moved away from him on its last turn."
+actions:
+  - name: "Multiattack"
+    text: "Niquous makes three attacks: one with his bite and two with his claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage plus 4 (1d8) cold damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage."
+  - name: "Cold Breath (Recharge 5–6)"
+    text: "Niquous exhales an icy blast in a 30-foot cone. Each creature in that area must make a DC 15 Constitution saving throw, taking 45 (10d8) cold damage on a failed save, or half as much damage on a successful one."
+bonusActions:
+  - name: "Terrorize"
+    text: "Niquous lets one creature he can see within 30 feet glimpse him and then vanish. The target must succeed on a DC 12 Wisdom saving throw or be frightened of him until the end of its next turn."

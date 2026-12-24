@@ -48,7 +48,7 @@ Encounter levers: the relief-cant **dismissal plate** (reaching and reading it e
 <!-- author-notes -->
 GM answers:
 - WHAT IT IS / ROLE: `the Foundrhusk` is the CR17 legendary leader, Batch F-5 wave apex. Signature identity is the foundry that recasts its own court from scrap — its army does not deplete, so the encounter is a workshop, not a single monster.
-- NAME: coined name on the reserved `-foundry` head per seed F5 (Foundrhusk), matching the cluster's coined-name convention (Emberwick/Drossanvil/Voidtemper/Draftframe/Namequench).
+- NAME: coined name on the reserved `-foundry` head per seed F5 (Foundrhusk), matching the cluster's coined-name convention (Emberwick/Drossanvil/Voidtemper/Draftframe).
 - WHAT IT DOES: commands masterless constructs via relief-cant, reshapes corridors, and recasts broken frames from melted scrap. Damage is secondary to court-control and attrition.
 - CANON CHECKS: anchored to `region-zylogmus-eternus` (the maze in Phlethageros); fell through the slab from the dead celestial forges. No new forge-crafting economy asserted (the forges remain dead; the Foundrhusk only recasts salvage). Inverted-underside gravity handled correctly (it ignores it; matches the `Shifting Footing` stat trait). No daemon `createdBy` edge.
 - DEDUP CHECKS: not Forgestoker (CR15 crew-sorter in the live forges), not Undermaul (collision/hull-breach titan), not Draftframe (C5 route-hauler). All three named in body.

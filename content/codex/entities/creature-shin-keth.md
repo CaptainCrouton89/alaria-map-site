@@ -11,6 +11,9 @@ relations:
 review:
   aiWritten: false
   action: keep
+role: skirmisher
+statblocks:
+  - { id: shin-keth-dnd5e-standard, system: dnd5e, label: "Shin-keth", cr: 5 }
 ---
 The Shin-keth are gnolls born into shadow. They run far larger than common gnolls and far stronger, and a grown one can step into a patch of darkness and simply not be there anymore. The trait breeds true. It is a lineage, not a working laid on a single animal, and a Shin-keth whelp comes into the world already half in the dark its parents hunt from.
 

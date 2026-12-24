@@ -8,6 +8,9 @@ sources:
   - "bestiary/dragons/Kanzekill.md"
 relations:
   - { rel: history, kind: participatedIn, target: "event-return-of-dragons" }
+role: brute
+statblocks:
+  - { id: kanzekill-dnd5e-standard, system: dnd5e, label: "Standard", cr: 17 }
 review:
   aiWritten: false
   action: keep

@@ -27,7 +27,7 @@ traits:
   - name: "Water Breathing"
     text: "The swarm can breathe only underwater."
   - name: "Blood in the Silt"
-    text: "The swarm has advantage on Wisdom (Perception) checks that rely on smell to detect a bleeding creature in water or wet silt."
+    text: "The swarm has advantage on Wisdom (Perception) checks that rely on smell to detect a bleeding creature in water or wet silt. It ignores living creatures until there is blood in the water."
   - name: "Swarm"
     text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny shellfish. The swarm can't regain hit points or gain temporary hit points."
 actions:

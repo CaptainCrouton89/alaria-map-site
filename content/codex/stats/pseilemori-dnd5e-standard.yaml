@@ -1,0 +1,31 @@
+id: pseilemori-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Pseilemori"
+subtitle: "Tiny fey, unaligned"
+defense:
+  ac: 14
+  hp: 14
+  hitDice: "4d4 + 4"
+  speed: { walk: 10, fly: 40 }
+abilities: { str: 3, dex: 18, con: 12, int: 8, wis: 14, cha: 14 }
+skills: { insight: 6, perception: 4 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["understands the languages of creatures it has lived beside but can't speak"]
+cr: 1
+traits:
+  - name: "Mirrored Heart"
+    text: "At the start of each of its turns, the pseilemori takes on the attitude of the closest creature it can see. If that creature is friendly toward it, the pseilemori is friendly and won't attack. If that creature is hostile toward it or frightened of it, the pseilemori is hostile toward every creature it can see, including that one."
+  - name: "Read Fear"
+    text: "The pseilemori knows whether any creature within 60 feet of it is frightened, or fears it, and has advantage on attack rolls against such a creature."
+actions:
+  - name: "Killing Touch"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one creature. *Hit:* 9 (2d8) necrotic damage. If the target is frightened, it must also succeed on a DC 12 Constitution saving throw or take an extra 13 (3d8) necrotic damage."
+  - name: "Gentle Touch"
+    text: "While friendly, the pseilemori touches one creature, which gains 5 (1d6 + 2) temporary hit points and has advantage on its next saving throw against being frightened."
+reactions:
+  - name: "Flit"
+    text: "When a creature the pseilemori can see moves within 5 feet of it, the pseilemori flies up to half its flying speed without provoking opportunity attacks."

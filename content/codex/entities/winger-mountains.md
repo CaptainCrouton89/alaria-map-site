@@ -57,8 +57,8 @@ Rock charged by a small fire leyline that surfaces under the range. The heat scr
 A ward cut into the shrines of the old Kingdom of Theoron. Each shrine holds a red stone that grows hot when Krell come near. Several have been pried out by treasure hunters, and the Krell already come a little farther up those slopes.
 
 Possible answers: Why do Krell workers circle the Tomb of Theoron?
-The Crown of Binding is still working. Theoron III lies in the vault as an undead king and orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
-The Krell are keeping something in. A queen lost a whole column of workers in the tomb during the Consumption, and they came back out dead and walking. The patrols kill whatever emerges, and they have stopped it from reaching a hive.
+The Crown of Binding is still working. The piece of Theoron III's spirit inside it orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
+The Krell are keeping something in. During the Consumption a column of workers broke into a builders' passage below the tomb. The First Dark runs slowly under that passage, so the workers killed by the traps got up and walked out again. Their queen has kept patrols there ever since, to tear apart anything that comes up the passage before it can reach a hive.
 The stone that repels them runs through the tomb's northern wall. A queen has ordered the workers to find a gap in it, and they walk the edge of the painful ground every day to test whether it has moved.
 
 Possible answers: What causes the lights on the peaks and the sounds underground?

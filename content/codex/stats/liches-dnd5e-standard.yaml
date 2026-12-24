@@ -1,0 +1,54 @@
+id: liches-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Lich"
+subtitle: "Medium undead, any evil alignment"
+defense:
+  ac: 16
+  acSource: "natural armor"
+  hp: 97
+  hitDice: "15d8 + 30"
+  speed: { walk: 30 }
+abilities: { str: 10, dex: 14, con: 14, int: 19, wis: 14, cha: 14 }
+saves: { con: 7, int: 9, wis: 7 }
+skills: { arcana: 9, history: 9, perception: 7 }
+damageResistances:
+  - "cold, necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities: ["charmed", "exhaustion", "frightened", "paralyzed", "poisoned"]
+senses: { truesight: 60, passivePerception: 17 }
+languages: ["Common", "plus up to three other languages"]
+cr: 14
+traits:
+  - name: "Legendary Resistance (2/Day)"
+    text: "If the lich fails a saving throw, it can choose to succeed instead."
+  - name: "Split Spirit"
+    text: "While any object holding a piece of its spirit exists, a destroyed lich transfers to one of those pieces and gains a new body in 1d10 days within 5 feet of that object. Each return costs it: the new body's Charisma and Wisdom scores are each 1 lower than before, and it arrives with neither a soul nor a shadow. Until it takes them, it is incapacitated and can't move or speak. It takes them when a living creature that has both a soul and a shadow, and whose challenge rating or level is 10 or higher, dies in the same building as the new body or within 60 feet of it, and it becomes active again. The victim's corpse can't be raised as an undead. A shadow gained from Take the Shadow doesn't count."
+  - name: "Borrowed Soul and Shadow"
+    text: "The lich's soul and shadow belong to someone else. A creature that touches the lich while casting *speak with dead*, *dispel evil and good*, or *remove curse* on it learns whose they are. *Speak with dead* can target the lich despite its normal corpse requirement, and *dispel evil and good* can be used this way by ending the spell with a melee touch against the lich instead of using its normal options; this also forces the lich to succeed on a DC 17 Charisma saving throw or be stunned until the end of its next turn."
+  - name: "Turn Resistance"
+    text: "The lich has advantage on saving throws against any effect that turns undead."
+  - name: "Spellcasting"
+    text: |
+      The lich is a 12th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It has the following wizard spells prepared:
+
+      - Cantrips (at will): *chill touch*, *mage hand*, *ray of frost*
+      - 1st level (4 slots): *detect magic*, *shield*
+      - 2nd level (3 slots): *blindness/deafness*, *invisibility*
+      - 3rd level (3 slots): *bestow curse*, *counterspell*, *vampiric touch*
+      - 4th level (3 slots): *blight*, *dimension door*
+      - 5th level (2 slots): *cloudkill*, *hold monster*
+      - 6th level (1 slot): *circle of death*
+actions:
+  - name: "Hollowing Touch"
+    text: "*Melee Spell Attack:* +9 to hit, reach 5 ft., one creature. *Hit:* 14 (4d6) necrotic damage, and the target must succeed on a DC 17 Constitution saving throw or have its hit point maximum reduced by an amount equal to the damage taken. The reduction lasts until the target finishes a long rest. The target dies if this reduces its hit point maximum to 0."
+legendaryCount: 3
+legendary:
+  - name: "Cantrip"
+    text: "The lich casts a cantrip."
+  - name: "Hollowing Touch (Costs 2 Actions)"
+    text: "The lich uses its Hollowing Touch."
+  - name: "Take the Shadow (Costs 3 Actions)"
+    text: "One creature the lich can see within 30 feet that still has a shadow, and that has 0 hit points or is below half its hit point maximum, must succeed on a DC 17 Charisma saving throw or lose its shadow until the lich is destroyed or the creature receives *remove curse*. While shadowless, the creature has disadvantage on death saving throws, and the lich gains 15 temporary hit points."

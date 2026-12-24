@@ -1,0 +1,64 @@
+id: pelera-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Pelera"
+subtitle: "Huge dragon (dark), neutral evil"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 168
+  hitDice: "16d12 + 64"
+  speed: { walk: 40, climb: 40, fly: 40, swim: 40 }
+abilities: { str: 21, dex: 16, con: 19, int: 16, wis: 15, cha: 18 }
+saves: { dex: 8, con: 9, wis: 7, cha: 9 }
+skills: { perception: 12, stealth: 13, intimidation: 9 }
+damageResistances:
+  - "cold, necrotic"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 22 }
+languages: ["Common", "Draconic"]
+cr: 13
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Pelera fails a saving throw, she can choose to succeed instead."
+  - name: "Leaking Dark"
+    text: "Light within 30 feet of Pelera is one step dimmer: bright light becomes dim light, and dim light becomes darkness. The air in that area turns cold."
+  - name: "Forest Shadow"
+    text: "Pelera can take the Hide action as a bonus action while she is in dim light or darkness, and she can move through underbrush and between trees without it costing extra movement."
+  - name: "Glider"
+    text: "Pelera can't gain altitude while flying unless she starts her turn on a cliff, treetop, or other high point. She lands at the end of her turn if she hasn't."
+  - name: "Sun-Shy"
+    text: "While in direct sunlight, Pelera has disadvantage on Dexterity (Stealth) checks and can't use Forest Shadow. A party that keeps to sunlit clearings forces her into the open."
+actions:
+  - name: "Multiattack"
+    text: "Pelera can use her Frightful Presence. She then makes three attacks: one with her bite and two with her claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 16 (2d10 + 5) piercing damage plus 9 (2d8) necrotic damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 5 ft., one target. *Hit:* 12 (2d6 + 5) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +10 to hit, reach 15 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage."
+  - name: "Frightful Presence"
+    text: "Each creature of Pelera's choice within 120 feet of her and aware of her must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to her Frightful Presence for the next 24 hours."
+  - name: "Shadow Breath (Recharge 5–6)"
+    text: "Pelera exhales cold darkness in a 60-foot cone. Each creature in that area must make a DC 17 Constitution saving throw, taking 58 (13d8) necrotic damage and being blinded until the end of its next turn on a failed save, or half as much damage on a successful one."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Pelera makes a Wisdom (Perception) check."
+  - name: "Rustle"
+    text: "Something moves in the trees. One creature that can hear Pelera within 120 feet must succeed on a DC 17 Wisdom saving throw or become frightened of her until the end of its next turn. Pelera doesn't need to be visible."
+  - name: "Shadow Step (Costs 2 Actions)"
+    text: "Pelera teleports up to 60 feet from one area of dim light or darkness to another she can see, then can make a tail attack."
+lairIntro: "On initiative count 20 (losing initiative ties), Pelera takes a lair action to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "The Shimmer"
+    text: "The surface of Shimmer Lake flares. Each creature that can see the lake must succeed on a DC 15 Wisdom saving throw or be incapacitated until initiative count 20 on the next round, staring at an image of something it wants. Creatures with their eyes covered are unaffected."
+  - name: "Nightfall"
+    text: "Magical darkness fills a 20-foot-radius sphere centered on a point Pelera can see within 120 feet until initiative count 20 on the next round. Darkvision can't see through it."
+  - name: "Drowned Glimpse"
+    text: "The submerged structure in the lake shows for a moment, and the water near it pulls. Each creature swimming within 60 feet of Pelera must succeed on a DC 15 Strength saving throw or be pulled 20 feet down toward it."
+regionalEffects:
+  - name: "Watched"
+    text: "Creatures who leave the Glog Road within 6 miles of Shimmer Lake feel observed at all times. They can't benefit from a short rest unless one of them keeps watch, and that watcher has disadvantage on Wisdom (Perception) checks against anything except Pelera."
+  - name: "Deep Shade"
+    text: "Within 1 mile of the lake, the forest is lightly obscured by shadow even at midday, and fires there burn small and give off half their normal light. Should Pelera die, these regional effects fade over the course of 1d10 days."

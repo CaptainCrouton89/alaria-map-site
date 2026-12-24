@@ -1,0 +1,71 @@
+id: lady-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Lady"
+subtitle: "Gargantuan dragon (Force, Void), neutral"
+defense:
+  ac: 21
+  acSource: "natural armor"
+  hp: 367
+  hitDice: "21d20 + 147"
+  speed: { walk: 40, fly: 80, swim: 60 }
+abilities: { str: 27, dex: 12, con: 25, int: 20, wis: 17, cha: 21 }
+saves: { dex: 7, con: 13, wis: 9, cha: 11 }
+skills: { arcana: 17, insight: 9, perception: 15 }
+damageImmunities:
+  - "force"
+damageResistances:
+  - "necrotic"
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 25 }
+languages: ["Common", "Draconic"]
+cr: 20
+traits:
+  - name: "Amphibious"
+    text: "Lady can breathe air and water."
+  - name: "Unreliable Distance"
+    text: "Void energy around Lady warps proportion. Ranged attack rolls against her from more than 30 feet away have disadvantage."
+  - name: "Indifference"
+    text: "Lady doesn't attack a creature that hasn't damaged her, cast a spell on her, or entered her inner chamber uninvited, and she ends combat as soon as nothing still threatens her. A creature that offers her a problem she hasn't met before can make a DC 19 Charisma (Persuasion) check as an action; on a success she stops fighting and listens until the end of its next turn."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Lady fails a saving throw, she can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "Lady can use her Stilling Presence. She then makes three attacks: one with her bite and two with her claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 19 (2d10 + 8) piercing damage plus 10 (3d6) force damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 10 ft., one target. *Hit:* 15 (2d6 + 8) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 20 ft., one target. *Hit:* 17 (2d8 + 8) bludgeoning damage."
+  - name: "Stilling Presence"
+    text: "Each creature of Lady's choice within 120 feet of her and aware of her must succeed on a DC 19 Wisdom saving throw or lose the will to act for 1 minute: its speed is 0 and it can't take reactions. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to Lady's Stilling Presence for the next 24 hours."
+  - name: "Stopping Breath (Recharge 5–6)"
+    text: "Lady exhales the crossing of Force and Void in a 90-foot cone. Each creature in that area must make a DC 21 Constitution saving throw. On a failed save, a creature takes 88 (16d10) force damage and is affected as if by the *slow* spell for 1 minute (it can repeat the saving throw at the end of each of its turns, ending the slow on itself on a success). On a successful save, it takes half as much damage and isn't slowed."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Lady makes a Wisdom (Perception) check."
+  - name: "Tail Attack"
+    text: "Lady makes a tail attack."
+  - name: "Hollow Gaze (Costs 2 Actions)"
+    text: "Lady meets the eyes of one creature she can see within 60 feet. It must succeed on a DC 19 Wisdom saving throw or lose concentration on any spell and be unable to take actions on its next turn, its purpose gone out of it."
+  - name: "Unmade Space (Costs 3 Actions)"
+    text: "Lady opens a 10-foot cube of Void at a point she can see within 60 feet, lasting until the start of her next turn. A creature that starts its turn in or enters the cube must succeed on a DC 21 Constitution saving throw or take 27 (6d8) force damage. A nonmagical object wholly within the cube when it closes is gone."
+lairIntro: "On initiative count 20 (losing initiative ties), Lady takes a lair action to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Air Like Mud"
+    text: "Motion thickens in a 30-foot-radius sphere centered on a point Lady can see within 120 feet. Until initiative count 20 on the next round, every foot of movement in it costs 3 feet, and creatures in it can't take reactions."
+  - name: "Silence Pocket"
+    text: "Light and sound die in a 20-foot-radius sphere centered on a point Lady can see within 120 feet. Until initiative count 20 on the next round, the area is magical darkness, no sound passes through it, and spells with verbal components can't be cast from inside it."
+  - name: "The Stop"
+    text: "One creature Lady can see within 120 feet must succeed on a DC 15 Constitution saving throw or be paralyzed until initiative count 20 on the next round."
+regionalEffects:
+  - name: "The Wading Zones"
+    text: "Within 3 miles of the lair, air and water resist motion, worse the closer one comes. Travel takes twice as long, and each day spent in the zones a creature must succeed on a DC 15 Constitution saving throw or gain one level of exhaustion."
+  - name: "Pockets of Nothing"
+    text: "Small Void pockets drift through the approach. A creature that blunders into one (DC 15 Wisdom (Perception) check to notice) must succeed on a DC 15 Dexterity saving throw or lose one carried nonmagical object of the GM's choice to it."
+  - name: "Why Did You Come"
+    text: "A creature that spends a long rest within 1 mile of the lair must succeed on a DC 15 Wisdom saving throw or forget for 24 hours the reason it set out, though it remembers that it had one. Should Lady die, these regional effects fade over the course of 1d10 days."

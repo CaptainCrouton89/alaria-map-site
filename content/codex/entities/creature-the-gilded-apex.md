@@ -43,7 +43,7 @@ WHAT IT IS — a CR16 brute and apex megafauna for this batch, role: brute, with
 
 Range: the Jotunhills and the Gilded Plains have separate populations. No herd track connects the two continents. The beast feels the Gaeic echo through the ground.
 
-DISTINCTNESS — Quernmaw and The Indelible are the non-local megas to avoid conflation with. Quernmaw is a beast that shoulders walls aside. The Indelible is mnemonic and memory-binding. A lornsward traps prey in its grass, a belwether leads flocks by song and a Quarrelhorn spits salt. Only the Quarrelhorn shares the Jotunhills in these accounts. The Gilded Apex is a living megabeast with a migration-lane strategy, physical lair shaping, and a body-first threat profile.
+DISTINCTNESS — Quernmaw is the non-local mega to avoid conflation with. It is a beast that shoulders walls aside. A lornsward traps prey in its grass, a belwether leads flocks by song and a Quarrelhorn spits salt. Only the Quarrelhorn shares the Jotunhills in these accounts. The Gilded Apex is a living megabeast with a migration-lane strategy, physical lair shaping, and a body-first threat profile.
 
 ECOSYSTEM ROLE — this creature closes and opens lanes for smaller fauna. Rivestone and Ironsage both face its lane effects, while dawnlopes and Gilded Burrowers shift migration edges to avoid the new pressure. It is not the top of a static food chain; it is the thing that changes where other chains begin.
 

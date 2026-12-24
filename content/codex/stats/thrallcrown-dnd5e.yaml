@@ -17,15 +17,17 @@ conditionImmunities:
   - "frightened"
   - "poisoned"
 senses: { blindsight: 30, darkvision: 60, passivePerception: 15 }
-languages: ["understands the languages its host knew in life but can't speak"]
+languages: ["the languages its host knows, but it only repeats things the host has said before"]
 cr: 5
 traits:
   - name: "Ridden Host"
-    text: "The statted creature is a living person the cordyceps drives — threaded through but not yet dead, and reading as alive to every sense and working. No shadow-trace shows on it, no road runs down beneath it, and an effect that turns or rebukes the undead does nothing. Every wound dealt here is dealt to the person still inside, who in the early days is sometimes still in there enough to flinch from it."
+    text: "The host is a living person whom the fungus is steering. It is not undead, and effects that detect, turn or rebuke undead do nothing to it. The person inside is awake and feels every wound. These statistics are for a late host, who can no longer be cured."
+  - name: "The Infection"
+    text: "An exposed creature falls ill with a low fever after 1d4 days. During the first 3 days of fever, a purge of fire-root and a forced sweat cures it. The patient makes a DC 14 Constitution saving throw at the end, dropping to 0 hit points but stable on a failure. For the next 4 days the same treatment works only half the time, and the GM rolls in secret. After that, ridges form under the scalp, no treatment works, and the creature becomes a late host under the GM's control."
   - name: "Driven Toward the Sky"
     text: "The fungus steers its host toward high, exposed ground — a ridgeline, a watchtower stair, the crown of a tall tree — before it fruits, so the spores carry on the wind. A thrallcrown left to itself climbs."
   - name: "Fruiting Death"
-    text: "When the host drops to 0 hit points, a crown of pale fruiting bodies splits the skull and bursts. Each creature within 10 feet must succeed on a DC 14 Constitution saving throw or be exposed to the infection. Over the following days the fallen spores take root in the ground and in any fresh corpse left nearby, and a new host rises from whatever the crown reached."
+    text: "When the host drops to 0 hit points, a crown of pale fruiting bodies splits the skull and bursts. Each creature within 10 feet must succeed on a DC 14 Constitution saving throw or be exposed to the infection. Unless they are burned, the host's corpse and any other corpse in the area grow crowns of their own over the next season. A living creature that then sleeps within 10 feet of one must make the same saving throw or be exposed. The corpses never rise."
 actions:
   - name: "Multiattack"
     text: "The thrallcrown makes two Infested Slam attacks, or one Infested Slam and uses Spore Burst if it is available."

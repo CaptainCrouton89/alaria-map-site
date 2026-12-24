@@ -1,0 +1,31 @@
+id: bode-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Bode"
+subtitle: "Medium monstrosity, neutral evil"
+defense:
+  ac: 11
+  acSource: "natural armor"
+  hp: 51
+  hitDice: "6d8 + 24"
+  speed: { walk: 30 }
+abilities: { str: 16, dex: 8, con: 18, int: 3, wis: 12, cha: 5 }
+skills: { perception: 3 }
+damageResistances:
+  - "necrotic"
+conditionImmunities:
+  - "frightened"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Reek of Despair"
+    text: "A creature that starts its turn within 30 feet of a bode must make a DC 14 Wisdom saving throw. It has disadvantage on the save if it is within 10 feet of a bode, and it takes a −1 penalty to the save for each bode beyond the first within 30 feet of it. On a failure it is frightened of bodes until the start of its next turn. A creature makes only one save per turn no matter how many bodes surround it. On a success by 5 or more, it is immune to Reek of Despair for 24 hours."
+  - name: "Drawn to Death"
+    text: "A bode can smell death from a mile away. Bodes in a herd move toward any place where a creature has died in the last day."
+actions:
+  - name: "Maw"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 12 (2d8 + 3) piercing damage. A frightened target takes an extra 4 (1d8) necrotic damage."
+reactions:
+  - name: "Feed on the Spirit"
+    text: "When a creature dies within 30 feet of the bode, the bode feeds on the passing spirit and regains 9 (2d8) hit points. The spirit continues to Celestia. Only one bode can feed on a given death."

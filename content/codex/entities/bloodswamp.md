@@ -18,7 +18,7 @@ The swamp spreads across the confluence of the Sikuri and the streams that feed 
 
 ### The name
 
-Kadroka and the Tytheri have fought over this wetland for as long as they have been in conflict. Orc raiding parties push north through the swamp and Kadrokan forces try to stop them. The dead sink into the muck, and their blood mixes with the water. The locals say the reeds grow taller here because of what feeds them.
+Kadroka and the Tytheri have fought over this wetland for as long as they have been in conflict. Orc raiding parties push north through the swamp and Kadrokan forces try to stop them. The dead sink into the muck, and their blood mixes with the water. Kadrokan soldiers say the reeds grow taller here because of what feeds them.
 
 When the water drops in the dry season, bones surface. Some are human, some are orc, and some come from older things. The locals collect them, burn some, and sell others. Most local trade is in bones and equipment salvaged from the battlefields.
 

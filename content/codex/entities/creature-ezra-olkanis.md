@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: lurker
+statblocks:
+  - { id: ezra-olkanis-dnd5e-standard, system: dnd5e, label: "Standard", cr: 20 }
 ---
 The dragon called Ezra Olkanis has dwelt in the Eyendra forest for longer than any human civilization on Upoceax has existed. The name itself is Riin and translates roughly to "the one who remained." The Riin gave up their separate selves to the forest about two thousand years ago, and only one of them, Ekri, still lives as an individual. Whether the dragon chose this name or the Riin gave it to her is a question only she can answer.
 
@@ -71,15 +74,15 @@ What is known: the lair is not a cave or a ruin but a section of forest so old a
 Treasure, if it exists, is not gold or gems. Ezra Olkanis collects Riin artifacts: objects, documents, things the forest hasn't absorbed. Whether she hoards them possessively or preserves them deliberately, the effect is the same: if you want to study what she has kept, you would need to reach her lair. No one is known to have done it.
 
 ### Hooks
-- **The boundary moved.** Zor's foresters report that the safe extraction zone has shrunk—trees they've harvested for generations are now responding badly to approach. The dragon has sent no word explaining the change. Is she tightening control, or is something else happening in the interior that requires a larger buffer?
+- The boundary moved. Zor's foresters report that the safe extraction zone has shrunk—trees they've harvested for generations are now responding badly to approach. The dragon has sent no word explaining the change. Is she tightening control, or is something else happening in the interior that requires a larger buffer?
 
-- **The dragon spoke.** Ezra Olkanis sent word to Zor's ruling council. A single sentence: "Something is moving in Wer Azenzi." No one knows what this means. A hunter returning from a permitted lake told the Watchers he had seen trees moving on the shore of a forbidden one. The council wants outsiders to go there.
+- The dragon spoke. Ezra Olkanis sent word to Zor's ruling council. A single sentence: "Something is moving in Wer Azenzi." No one knows what this means. A hunter returning from a permitted lake told the Watchers he had seen trees moving on the shore of a forbidden one. The council wants outsiders to go there.
 
-- **A Riin artifact surfaced.** A trader arrived in Zor with an object clearly of Riin make—a small stone that hums when touched and shows images of faces no one recognizes. He claims he found it on the coast, washed up after a storm. If true, the interior is reaching outward. If false, someone has been where they shouldn't.
+- A Riin artifact surfaced. A trader arrived in Zor with an object clearly of Riin make—a small stone that hums when touched and shows images of faces no one recognizes. He claims he found it on the coast, washed up after a storm. If true, the interior is reaching outward. If false, someone has been where they shouldn't.
 
-- **The dragon wants to talk.** Word reaches the party that Ezra Olkanis has requested a meeting—specifically with outsiders, specifically those with no connection to Zor. She has never done this before. What she wants, and why now, is unknown. Getting to her lair alive is the first challenge.
+- The dragon wants to talk. Word reaches the party that Ezra Olkanis has requested a meeting—specifically with outsiders, specifically those with no connection to Zor. She has never done this before. What she wants, and why now, is unknown. Getting to her lair alive is the first challenge.
 
-- **Zor is pushing boundaries.** The Rationalists among Zor's merchants believe the dragon is dead, gone, or exaggerated. They've begun planning expeditions into the interior to test the pact's enforcement. The traditionalist faction is horrified and seeking help—either to stop the expeditions or to warn the dragon before she demonstrates exactly how present she still is.
+- Zor is pushing boundaries. The Rationalists among Zor's merchants believe the dragon is dead, gone, or exaggerated. They've begun planning expeditions into the interior to test the pact's enforcement. The traditionalist faction is horrified and seeking help—either to stop the expeditions or to warn the dragon before she demonstrates exactly how present she still is.
 
 <!-- author-notes -->
 One Riin, Ekri, still lives as an individual. Zor's people may visit Wer Azenzi for up to three days, but not the forbidden lake.

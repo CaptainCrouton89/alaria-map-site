@@ -6,6 +6,9 @@ blurb: "The Dwelyn queen's ancient, emerald dragon—protector of Enapay since b
 tags: ["dragon"]
 sources:
   - "bestiary/dragons/Surrey Mahaila.md"
+role: controller
+statblocks:
+  - { id: surrey-mahaila-dnd5e-standard, system: dnd5e, label: "Standard", cr: 16 }
 review:
   aiWritten: false
   action: keep

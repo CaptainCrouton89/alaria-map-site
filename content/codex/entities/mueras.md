@@ -19,15 +19,17 @@ review:
 ---
 Mueras is the westernmost state of Rimihuica. Its coastline is broken into cliff-walled islands, treacherous channels, and hidden harbors, and a captain who does not know the waters needs a pilot to get through them. The families who run the pilot guilds collect fees from ships passing through their waters. Control of the sea trade made these families the merchant-kings of Mueras. The seven greatest houses govern together through a council in the city of Bazz.
 
-The coast runs roughly 400 miles north to south, from the Mueras Highlands and the Hammer Coast to the peninsula called the Beak of Mueras. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the eastern reaches: the Taflex Forest, Grimreach, and the Darkened Coast, where the light never reaches full strength. The Agreben Sea lies to the south and west. Mueran influence ends in the northern waters of that sea, called North Agreben.
+From North Hammer Point in the north to Blof Point, at the tip of the peninsula called the Beak of Mueras, is about 250 miles in a straight line. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the eastern reaches: the Taflex Forest, Grimreach, and the Darkened Coast, where the light never reaches full strength. The Agreben Sea lies to the south and west. Mueran influence ends in the northern waters of that sea, called North Agreben.
 
-Visitors remember the cities carved into the cliff faces, the difficult sailing, and how much money moves through the ports in spite of it. In Kaspion, the old capital, the dead still walk the streets. When rebels overthrew the tyrant King Kasper, he cast a death-curse that killed everyone in the city and bound their ghosts there. The drowned had long washed ashore in nearby Corpse Bay, but the curse made the bay more dangerous. The major ports keep their crematoriums burning day and night to dispose of the bodies before they rise again.
+Visitors remember the cities carved into the cliff faces, the difficult sailing, and how much money moves through the ports in spite of it. In Kaspion, the old capital, the dead still walk the streets. When rebels overthrew the tyrant King Kasper, he cast a death-curse that killed everyone in the city and bound their spirits there. The drowned had long washed ashore in nearby Corpse Bay, but the curse made the bay more dangerous. Muerans burn their dead and never bury them, and the ports on the bay keep their crematoriums burning day and night to dispose of the bodies before they rise again.
 
 ### Walker Depths
 
 The Walker Depths are the deep waters west of Labyrinth Sound, between Mueras and the Starfish Isles. They are named for the walkers, drowned people whose bodies walk along the seabed when they should float. On clear days, sailors in shallow-drafted vessels occasionally see them through the water, human shapes trudging slowly across the sandy bottom as if they had somewhere to be.
 
-Nobody has learned where they are going, and few sailors care to find out. Ships avoid anchoring here because walkers have been known to climb the anchor chains.
+They are going to Corpse Bay, though few sailors have worked it out. The First Dark, the current that carries the shadows of the dead down to the underworld, runs slowly from here through Labyrinth Sound, and slowest of all under Corpse Bay. Where it is slow, a drowned body keeps its shadow and can get up and walk. The walkers do not choose a direction. The sea currents of the region converge on the bay, and they push the walkers along the bottom until they come ashore there. Any that stray out to sea reach water where the First Dark runs at its usual speed, and they fall down. This was happening long before Kasper.
+
+Ships avoid anchoring here because walkers have been known to climb the anchor chains.
 
 ### The Hammer Coast
 
@@ -65,7 +67,7 @@ The deeper Taflex is Yngli territory. The communities here are descended from pe
 
 #### Eddiwood
 
-Eddiwood processes timber from the Taflex. The town stands on the western edge of Deadwood, about ten miles inland from Port Echo on the Beak. No river joins it to the Taflex, so the logs are hauled about 100 miles overland to its mills. From here the lumber is floated down seasonal streams toward Port Echo or hauled overland to Bazz. Eddiwood is a rough, practical town with no interest in merchant-king politics, and it sells to whoever pays.
+Eddiwood processes timber from the Taflex. The town stands on the western edge of Deadwood, about twenty miles east of Port Echo on the Beak. No river joins it to the Taflex, so the logs are hauled about 100 miles overland to its mills. From here the lumber is floated down seasonal streams toward Port Echo or hauled overland to Bazz. Eddiwood is a rough, practical town with no interest in merchant-king politics, and it sells to whoever pays.
 
 <!-- author-notes -->
 - The page used to say "the Hammer family" held the Hammer Coast. It now says House Hammren, the name used on the pages for the Hammer Points, Labyrinth Sound, the Tarns, Sal'emri Bay and the Dustwind Plateau.
@@ -75,11 +77,5 @@ Eddiwood processes timber from the Taflex. The town stands on the western edge o
 - North Agreben is the stretch of sea east of the Beak on the map and in `north-agreben.md` and `agreben-sea.md`, not an island to the southwest. The map also puts Port Perish west of Kaspion; `port-perith.md` places the port just outside the haunted zone.
 - The map puts Eddiwood in Deadwood on the Beak, not on the edge of the Taflex. Its role in the Taflex timber trade is unchanged. The plateau wind is constant in `dustwind-plateau.md`.
 - Port Perish was spelled Port Perith. The painted map reads Port Perish.
-
-Possible answers: where are the walkers in the Walker Depths going?
-
-They are going to Kaspion. When Kasper cast his death-curse 118 years ago, it caught the spirits of everyone who died in the city, including his own, and it has held them there since. The people of Mueras call them ghosts. The curse also holds the shadows of sailors who drown nearby, so their bodies get up, and Kasper steers them. The walkers cross the seabed toward the old capital, and the ones the currents catch wash ashore in Corpse Bay. The lights below the water are carried by drowned lantern-men of Kasper's fleet. Kasper means to have an army. The walkers avoid the Tide-Singers' shrines because the songs drown out his call.
-
-They are going home. These are sailors who refused to let go when they drowned, so each still has its spirit and knows where it is going. Each walker heads for the place it left, and the cliffs and currents of the coast turn it back, so the same bodies cross the same stretch of seabed for years. They climb anchor chains because a ship is the only way home they remember. The lights are the ship's lamps some of them still carry. When a Tide-Singer sings a walker's true name, it stops, lies down and does not get up again. A family that knows the name and brings something the dead person owned can end the walk.
-
-They are going west, to the edge of the world. The First Dark, the current that takes the shadows of the dead down to Malstaris, runs slow in the Walker Depths, so the drowned rise there with nobody raising them. They have no spirit and no purpose. The same current drags the shadows inside them slowly west, and the bodies go along. Few last the whole way, but the ones that do go over the edge into Celestia. They climb an anchor chain when it lies across their path, and then walk off the other side of the ship. The lights are the eyes of fish that feed on them. A party could follow the procession to find a crossing into Celestia.
+- The walkers in the Walker Depths go to Corpse Bay, pushed by the sea currents, as on `corpse-bay`. The First Dark is a different current and only explains why they get up.
+- Measured between the painted marks: North Hammer Point to Blof Point is about 253 miles, South Hammer Point to Blof Point about 220, and Port Echo to Eddiwood about 21. The two Hammer Points share one pin, which sits beside South Hammer Point.

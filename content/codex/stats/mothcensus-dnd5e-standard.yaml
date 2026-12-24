@@ -30,4 +30,4 @@ traits:
     text: "The swarm feeds on lamplight and on fresh tally-marks. While within 30 feet of a lit lamp or a record actively being written or counted, it has advantage on attack rolls; deprived of both for a full minute, it scatters and disperses."
 actions:
   - name: "Bites"
-    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 5 (2d4) piercing damage, or 2 (1d4) if the swarm has half its hit points or fewer. A creature that ends its turn in the swarm's space and is counting, reading, or writing must succeed on a DC 10 Constitution saving throw or lose its place — its next such action that turn is wasted as the vermin foul the page and the light."
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 5 (2d4) piercing damage, or 2 (1d4) if the swarm has half its hit points or fewer. A creature that ends its turn in the swarm's space and is counting, reading, or writing must succeed on a DC 10 Constitution saving throw or lose its place — the next such action it takes before the end of its next turn is wasted as the vermin foul the page and the light."

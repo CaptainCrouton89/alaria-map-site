@@ -1,0 +1,30 @@
+id: pixies-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Pixie"
+subtitle: "Tiny fey, neutral"
+defense:
+  ac: 15
+  hp: 5
+  hitDice: "2d4"
+  speed: { walk: 10, fly: 30 }
+abilities: { str: 2, dex: 20, con: 10, int: 10, wis: 14, cha: 15 }
+skills: { perception: 4, stealth: 7, insight: 6 }
+senses: { passivePerception: 14 }
+languages: ["Sylvan"]
+cr: 0.25
+traits:
+  - name: "Made of Feeling"
+    text: "The pixie knows the emotional state of every creature within 60 feet of it and can't be surprised by a creature that feels hostile toward it. It is aware of Faesong as other creatures are aware of sound."
+  - name: "Resonance"
+    text: "When a creature within 30 feet of the pixie is charmed or frightened, the pixie has advantage on attack rolls and saving throws until the start of its next turn. A creature that stays calm gives it nothing to work with; a creature under *calm emotions* is immune to Emotion Surge."
+  - name: "Bodiless Hands"
+    text: "The pixie can't wield weapons or carry anything heavier than a few ounces."
+actions:
+  - name: "Emotion Surge"
+    text: "The pixie answers the strongest feeling in a creature within 60 feet that it can see, and the feeling floods back louder. The target must succeed on a DC 12 Wisdom saving throw or take 5 (2d4) psychic damage and become charmed or frightened (the pixie's choice, matching what the target already feels) until the end of its next turn."
+  - name: "Sting of Song"
+    text: "*Ranged Spell Attack:* +4 to hit, range 60 ft., one target. *Hit:* 5 (2d4) psychic damage."
+bonusActions:
+  - name: "Fade"
+    text: "The pixie takes the Hide action. It can hide in any space with foliage, even when lightly obscured."

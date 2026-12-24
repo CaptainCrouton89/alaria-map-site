@@ -2,12 +2,12 @@
 id: "creature-mutewelt"
 name: "Mutewelt"
 entityType: creature
-blurb: "A seam-anchored ambusher where sensation peels away from a person in slow layers, and rescue is a race before the final layer is gone."
+blurb: "An ambusher under the world that takes a person's hearing, then sight, then touch. Anyone not pulled away in time vanishes."
 tags: ["creature", "void", "slab-underside", "aberration", "standard"]
 atmosphere: cursed
 weight: standard
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-void", note: "a point of active Nilus that removes sensation rather than unmaking the body outright" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-void", note: "a knot of void that removes a person's senses one at a time, and then the person" }
 role: lurker
 statblocks:
   - { id: mutewelt-dnd5e-standard, system: dnd5e, label: "Standard", cr: 7 }
@@ -15,45 +15,43 @@ review:
   aiWritten: false
   action: keep
 ---
-A Mutewelt is an ambush node where the underside goes hollow around one body at a time, and sensation is the first thing it takes. In the first breath, hearing slides away. In the second, touch and balance fail together. On the third, a person still stands and still breathes and is already missing from the room.
+Five people are roped together, crossing the underside of the world, the bare rock beneath all the land. The third one stops. She has gone deaf, and she turns to tell the man behind her. Then her lamp seems to go out. She reaches for the rope to give the signal, and she can't feel whether it is in her hand.
 
-### What it takes
-A Mutewelt does not feed on blood. It feeds on contact with what is present. A touch from it first takes warmth from reaction, then removes the nervous lock that lets a person notice themselves being taken. The victim becomes an outline to everyone else, as if the room has kept them and forgotten what to call them. In that state, Mutewelt has a minute to close the seam around the prey and finish the removal.
+The others have about half a minute to drag her clear.
 
-### Rescue clock
-The removal is not instant. A void-shaper can pull a victim out before the final layer lands, and that is the creature's one practical mercy: this is a rescue-clock with rounds, not a permanent curse. At first impact, the victim is dazed and takes no more than 6 rounds of active drag. If they are hauled out beyond 30 feet of the node before the fifth strike lands, they can be rebuilt by memory and care and survive. If no one gets them out, the seam takes the whole shape. What leaves is an absence with no corpse to identify.
+### What it does
 
-### Who it serves
-A Mutewelt is most dangerous when tied to a Hushknap seam-knot and one Nullrasp corridor. The knot gives the warning, the Nullrasp moves the crowd, and this point takes one, then another, in the same breath. It is why local salvage crews stop with one torch in one hand and three hands full of rope: in this cluster, rope can outwork blades.
+A mutewelt is a knot of void, the element of absence. It looks like a hole in the lamplight, roughly the size and shape of a person, and it keeps perfectly still beside a crack in the rock until somebody comes close. Then it reaches out. Sometimes it first smothers every sound around it for about a minute, so that nobody can call a warning.
+
+Its first touch takes away hearing, the next one sight, and the third the sense of touch. A victim who has lost all three can still walk and shout, but has no way to tell which direction is safe. If they are still near the mutewelt about half a minute after it first touched them, they vanish. There is no body to bring home.
+
+### Getting someone out
+
+A victim who is dragged more than thirty feet away before the time runs out does not vanish. They have to stay that far away until they have had a night's rest, which brings their senses back. Killing the mutewelt also saves them.
+
+This is why crews on the underside rope themselves together and keep one person at the back who does nothing except count. The rope has to be tied on. Somebody who can't feel their hands can't hold it.
+
+### Reading the signs
+
+Mutewelts are found near seams, the cracks on the underside where void leaks through the rock. Two smaller creatures live around the same cracks. A hushknap is a drifting pocket of silence no bigger than a hand, and a crew that meets one knows that a seam is open nearby. A nullrasp is a long thread that dims light and muffles sound, and people tend to drift along the dark lane it makes. Often a mutewelt is waiting at the end of it.
 
 ### Hooks
 
-*The silent hour.* A descent watch counted sixty minutes and found no change in ambient sound for a full minute, then suddenly the entire line forgot where one worker had been standing. The worker was never found after that watch, and the seam-map for the day points to one known Mutewelt with a Hushknap on its mouth.
+*The silent minute.* A crew came back from the underside one short. All of them remember a minute with no sound in it, and none of them can say when the man at the end of the rope was lost. The rope was untied, not cut. The guild wants the seam found and marked before the next crew goes down. His wife wants to know who untied him.
 
-*Count the rounds.* A void-shaper escort says they can pull one body through the seam if pulled to the mouth within five rounds of first contact. No one has done it with full panic because panic is the first thing a Mutewelt steals. The party must carry the map, the time, and one person who can watch a clock while everyone else loses confidence.
+*Count the rounds.* A crew's surgeon is trapped on a ledge with a broken leg, and there is a mutewelt between her and the only way out. The crew has a plan. One person will let it touch them, on a long rope, while the others carry her past. They need somebody to go on the rope, and somebody they trust to count.
 
-*The seam and the ledger.* A mine guild has six missing names over two seasons and two body bags. Neither is from combat. Both were from silent drills where no one reported danger in the order the way they thought they did. They want the seam-seals tied and the old Nullrasp lines blocked, or a full season of wages to families who now have no one to sign for the missing.
+*Six names.* A mining guild has lost six people in two seasons and has recovered no bodies. Its rules say that wages stop and no pension is paid until there is a body. The foreman knows that a mutewelt sits beside the main route. He has not reported it, because the guild would close the route. The families have put their money together to hire someone who will go down and prove it.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+WHAT IT IS: a small creature of void on the underside of the world. It is not undead.
 
-WHAT IT IS / concept:
-- CR7 seeded lurker standard. Mutewelt is a point-ambush void aberration that deletes sensory presence in layers and creates a rescue clock for players who can act fast.
+ONE COUNT, the same as in the statblock: each round it hits, it takes one sense, in the order hearing, sight, touch. A victim who has lost all three and is within 30 feet at the end of the fifth round after the first touch vanishes.
 
-CANON COHERENCE:
-- Anchored to the W6 seam-lore: seam pressure on the underside of the slab can produce active absence nodes, and Nilus works as an absence principle that un-makes without the full void-native finality. Mutewelt is a local node of that process, not a separate cosmology claim.
-- Outward edge is `cosmology/attunedTo` -> `magic-void`.
+THE VANISHED ARE DEAD, in the ordinary way. The soul, shadow and spirit leave as they do at any death. Only the body is gone.
 
-DEDUP / WHAT IT IS NOT:
-- Not `creature-lacuna` (the spirit-strand predator). A Mutewelt steals present sensation and presence, then collapses if a victim stays.
-- Not `creature-sallowdrift` (slow field flattening, affects feeling at region scale). Mutewelt is immediate, local, and point-based.
+ANSWERS: in the first hook the man untied himself. He was deaf and blind but could still feel. The rope went tight as the others moved on, he took it for the thing that had hold of him, and he untied it. The rest of the crew saw the loose end and have said nothing, because they are ashamed that nobody was counting.
 
-FOOD-WEB / CLUSTER LINKS:
-- `creature-hushknap` often appears ahead of its seam.
-- `creature-nullrasp` funnels groups into mutewelt lanes.
-- The node lies within the same Void-court range as `creature-voidtemper`, which can ignore normal patrol order.
+DIFFERENCES: a lacuna takes a person's name from other people's memories. The Effacer and its sallowdrifts (creature-effacer) take feeling. A mutewelt takes the senses, and then the body.
 
-BEAT DISCIPLINE:
-- B3 is explicitly the one banned-beat user in this batch. Resolution is beat (iii) rescue-clock: a void-shaper can save a victim before the final layer lands.
-- No other banned beat appears in this creature.
-- No death-residue section used; mutewelt leaves nothing beyond immediate losses and route effects.
+EDGE: its substance is void.

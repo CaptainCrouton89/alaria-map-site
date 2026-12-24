@@ -1,0 +1,62 @@
+id: straker-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Straker"
+subtitle: "Huge dragon, neutral"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 225
+  hitDice: "18d12 + 108"
+  speed: { walk: 40, fly: 80, swim: 80 }
+abilities: { str: 25, dex: 12, con: 23, int: 18, wis: 20, cha: 18 }
+saves: { dex: 6, con: 11, wis: 10, cha: 9 }
+skills: { athletics: 12, insight: 15, perception: 10 }
+damageResistances:
+  - "cold, lightning"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 20 }
+languages: ["Common", "Draconic"]
+cr: 15
+traits:
+  - name: "Amphibious"
+    text: "Straker can breathe air and water."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Straker fails a saving throw, he can choose to succeed instead."
+  - name: "Unreadable"
+    text: "Wisdom (Insight) checks made to read Straker automatically fail, and magic that would read his thoughts or emotions learns only the sound of surf."
+  - name: "Stones of Water and Air"
+    text: "Straker carries a few elemental stones of water and air. While he holds them, he can't be knocked prone or moved against his will by wind or water, and his lair actions work anywhere along a coastline, not only in his lair."
+actions:
+  - name: "Multiattack"
+    text: "Straker makes three attacks: one with his bite and two with his claws. He can replace one claw with a Lesson."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 18 (2d10 + 7) piercing damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 5 ft., one target. *Hit:* 14 (2d6 + 7) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 16 (2d8 + 7) bludgeoning damage, and a Large or smaller target must succeed on a DC 20 Strength saving throw or be knocked prone."
+  - name: "Lesson"
+    text: "Straker names a flaw in one creature's fighting that he can see within 60 feet. If that creature makes a weapon attack against him before the end of its next turn, it has advantage on the attack and deals an extra 7 (2d6) damage on a hit. If it ends that turn without attacking him, it has disadvantage on attack rolls against creatures other than Straker until it makes an attack against him."
+  - name: "Tidal Breath (Recharge 5–6)"
+    text: "Straker exhales a wall of seawater in a 60-foot cone. Each creature there must make a DC 19 Strength saving throw. On a failure it takes 58 (13d8) bludgeoning damage, is pushed 30 feet away from him, and is knocked prone. On a success it takes half as much damage and isn't pushed or knocked prone."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Straker makes a Wisdom (Perception) check."
+  - name: "Tail Attack"
+    text: "Straker makes a tail attack."
+  - name: "Measure the Worthy (Costs 2 Actions)"
+    text: "Straker chooses one creature he can see that is below half its hit point maximum. It gains 20 temporary hit points, and he won't attack it until the start of his next turn. He uses this on a fighter who has impressed him, never as a sign the fight is over."
+lairIntro: "Straker's lair is a stretch of beach and tidepools. On initiative count 20 (losing initiative ties), he takes a lair action to cause one of the following effects; he can't use the same effect two rounds in a row:"
+lair:
+  - name: "Undertow"
+    text: "Water in a 20-foot radius Straker can see within 120 feet drags at the legs. Each creature there must succeed on a DC 15 Strength saving throw or be pulled 15 feet toward the sea and restrained until the end of its next turn."
+  - name: "Sea Gale"
+    text: "A wind off the water blows in a 60-foot line 10 feet wide. Each creature in it must succeed on a DC 15 Strength saving throw or be pushed 20 feet and knocked prone. Ranged weapon attacks through the line have disadvantage until initiative count 20 on the next round."
+  - name: "Tide Turns"
+    text: "The tide floods the tidepools. Until initiative count 20 on the next round, the ground within 60 feet of the waterline is difficult terrain for every creature except Straker."
+regionalEffects:
+  - name: "Straker's Blessing"
+    text: "Within 10 miles of the shore near his lair, a sailor who asks for Straker's Blessing before setting out has advantage on checks to handle a ship in rough weather. Straker decides whether a crew deserves it, and nobody can tell which way he decided until the storm comes."
+  - name: "Kind Tides"
+    text: "Rip currents within 1 mile of the lair release swimmers instead of pulling them out, if Straker is watching. If Straker dies, these effects fade over 1d10 days."

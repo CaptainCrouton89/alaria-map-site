@@ -1,0 +1,41 @@
+id: umbral-agents-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Umbral Agent"
+subtitle: "Medium fiend (Malstaris native), lawful neutral"
+defense:
+  ac: 15
+  acSource: "shadow-substance"
+  hp: 55
+  hitDice: "10d8 + 10"
+  speed: { walk: 40, climb: 40 }
+abilities: { str: 8, dex: 18, con: 13, int: 10, wis: 14, cha: 8 }
+skills: { perception: 4, stealth: 8 }
+damageVulnerabilities:
+  - "radiant"
+damageResistances:
+  - "acid, cold, fire, lightning, thunder"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "necrotic, poison"
+conditionImmunities: ["exhaustion", "grappled", "poisoned", "prone", "restrained"]
+senses: { darkvision: 120, passivePerception: 14 }
+languages: ["understands the languages of the dead but can't speak"]
+cr: 3
+traits:
+  - name: "Amorphous"
+    text: "The umbral agent can move through a space as narrow as 1 inch wide without squeezing."
+  - name: "Sunlight Weakness"
+    text: "While in sunlight, the umbral agent has disadvantage on attack rolls, ability checks, and saving throws."
+  - name: "Strays Unmade"
+    text: "The umbral agent's attacks deal an extra 7 (2d6) necrotic damage to a creature that is out of place: a shade or other shadow outside its Malstaric region, or any creature of the Material Plane while a Shadowrift is open. Shades and other shadows have no resistance or immunity to the agent's necrotic damage."
+  - name: "Bound to the Rift"
+    text: "As the Shadowrift that let it across closes, the umbral agent is usually drawn back to Malstaris along with the dark. A few are left behind. Banishment returns it there as well."
+actions:
+  - name: "Multiattack"
+    text: "The umbral agent makes two Unmaking Touch attacks."
+  - name: "Unmaking Touch"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 9 (2d4 + 4) necrotic damage. If both touches hit the same creature in one turn, it must succeed on a DC 14 Strength saving throw or be pushed 15 feet away from the agent and knocked prone."
+bonusActions:
+  - name: "Shadow Glide"
+    text: "While in dim light or darkness, the umbral agent takes the Hide action, or teleports up to 30 feet to an unoccupied space in dim light or darkness that it can see."

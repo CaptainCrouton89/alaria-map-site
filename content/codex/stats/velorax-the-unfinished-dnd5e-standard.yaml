@@ -1,0 +1,53 @@
+id: velorax-the-unfinished-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Velorax the Unfinished"
+subtitle: "Large dragon, chaotic neutral"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 152
+  hitDice: "16d10 + 64"
+  speed: { walk: 40, fly: 80 }
+abilities: { str: 21, dex: 10, con: 19, int: 16, wis: 13, cha: 19 }
+saves: { dex: 4, con: 8, wis: 5, cha: 8 }
+skills: { arcana: 11, insight: 5, perception: 9 }
+damageResistances:
+  - "fire, force, necrotic, radiant"
+conditionImmunities:
+  - "frightened"
+senses: { blindsight: 30, darkvision: 120, passivePerception: 19 }
+languages: ["Common", "Draconic", "telepathy 1 mile"]
+cr: 9
+traits:
+  - name: "Unbound from the Apparatus"
+    text: "This block describes Velorax after the Apparatus of Severance loses its grip and she survives the release, whole or changed. While the Apparatus still holds her, she can't move or act except to use her telepathy."
+  - name: "Temporal Afterimages"
+    text: "Dozens of Veloraxes overlap a fraction of a second apart. Attack rolls against her have disadvantage unless the attacker has truesight. When an attack hits her anyway, the afterimages collapse until the start of her next turn."
+  - name: "Fractured Mind"
+    text: "At the start of each of Velorax's turns, roll a d6. On a 1 or 2 she is lucid: she can't attack that turn, and a creature that speaks to her can make a DC 16 Charisma (Persuasion) check as an action, ending her hostility toward it and its allies for 1 minute on a success. On a 6 she is lost in her own dissolution and must use Unraveled Breath if it is available."
+actions:
+  - name: "Multiattack"
+    text: "Velorax makes three attacks: one with her bite and two with her claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 16 (2d10 + 5) piercing damage plus 3 (1d6) fire damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 5 ft., one target. *Hit:* 12 (2d6 + 5) slashing damage."
+  - name: "Unraveled Breath (Recharge 5–6)"
+    text: "Velorax exhales whichever band of her magic is loosest in a 30-foot cone. Roll a d4: 1, fire; 2, force (the drifting sigils); 3, radiant (the old blood); 4, necrotic (the dark power). Each creature in the cone must make a DC 16 Dexterity saving throw, taking 49 (14d6) damage of that type on a failed save, or half as much damage on a successful one."
+reactions:
+  - name: "Stretched Moment"
+    text: "When a creature Velorax can see within 60 feet of her starts to move, she drags the moment out. The creature must succeed on a DC 16 Wisdom saving throw or its speed is halved and it can't take reactions until the end of its turn."
+lairIntro: "On initiative count 20 (losing initiative ties), Velorax takes a lair action to cause one of the following effects among the ruins of Elderran; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Slipped Second"
+    text: "One creature Velorax can see within 120 feet must succeed on a DC 16 Wisdom saving throw or lose its next turn's movement as time stalls around it."
+  - name: "Frozen Ribbon"
+    text: "A looping ribbon of fire hangs in a 20-foot line Velorax chooses. Until initiative count 20 on the next round, a creature that enters the line or starts its turn there takes 10 (3d6) fire damage."
+  - name: "Her Voice"
+    text: "Velorax speaks into every mind within 120 feet. Each creature that can hear her must succeed on a DC 16 Wisdom saving throw or be unable to cast spells with verbal components until initiative count 20 on the next round."
+regionalEffects:
+  - name: "Time-Dilation Zone"
+    text: "Within 1 mile of Elderran's central spire, a creature that finishes a short rest discovers that an hour or more passed outside the zone for every minute it spent inside, at the GM's discretion."
+  - name: "Fragments"
+    text: "Creatures that sleep within the zone hear Velorax's pleas, threats and musings in their minds and gain no benefit from a long rest unless they succeed on a DC 13 Wisdom saving throw. If Velorax is freed or destroyed, these regional effects end with her, or change with whatever she becomes."
