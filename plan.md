@@ -1,0 +1,25 @@
+# Plan: gorath-1 (15 towns: the Myublin headwaters, the edge of the Moon Wilds and the Poison Hills)
+
+Names of people: single Portuguese or Spanish given names (Leonor, Gaspar, Iolanda), like the painted town names and the existing Gorathi (Renzo, Drauso, Olivar). No surnames. An epithet only when it is earned.
+
+No national border is painted near these towns, and all of them stand under the lettering of the Moon Wilds, the Poison Hills or Titania, so all stay within Gorath (3178). No roads are painted here, so the pages use only rivers and forest trails.
+
+| Town | Why it is there | Kind | Particular fact | Problem |
+|---|---|---|---|---|
+| Obras | large; where the grassland river enters the forest, north of the Moon Wilds | problem | a mile of open ground is burned bare around the town every dry season, because Vexlings attack from the canopy | herding families, whose cattle keep the belt short, have built houses on it. Their leader Iolanda will not move. The commander must burn before the rains, and the farmers want the herds without the houses |
+| Recarci | large; pay office for the soldiers lost in the Moon Wilds | problem | a missing soldier is not dead, so his family draws half pay, and must collect it here | the treasury has ordered 1,900 missing men written down as dead on one day. Casilda wants that, to remarry; Quiteria would lose her living; the legate would have to put his name to the size of the defeat |
+| Blek Run | landing beside a river fort at the edge of Eel Marsh | problem | eel fishers who take their boats out by night | bounty hunters with an imperial warrant want boats to go and kill the Argent Mother. The foresters say it will bring the hive over the river; the fort's captain agrees with them and has orders to help the hunters |
+| Penina | eastern foot of the Poison Hills, where spore pickers set out in pairs | problem | a picker never goes into a poisoned hollow after his partner | Tadeu lies hurt on a ledge out of reach of a rope and can be heard whistling. His sister wants to climb down now, the older pickers want to wait for rain and will not lend the ropes; his partner Gaspar knows where they are |
+| Louriceira | laurel groves on a hillside | lasting | soldiers believe lightning never strikes laurel, so chaplains buy its sprigs for the legions; the growers know it does, and leave the grove in a storm while their buyers run into it | some growers want to tell the buyers, the rest say a frightened soldier is better off with the sprig |
+| Palames | creek in the Poison Hills | lasting | everyone eats small amounts of poison from childhood, and the food would kill a stranger | people who marry in eat at a separate table for years |
+| Fresta | large; the gap in the southern Poison Hills, where the hills' poisons are sold to buyers from the capital | lasting | no poison may leave town without its remedy in the same box | the poisons with no known remedy are worth the most and cannot be sold, so pickers and buyers want the law changed; the healers who make the remedies do not. Buyers throw the remedies away at the gate |
+| Isenta | creek near the southern coast grassland | lasting | anyone born inside its boundary stones is exempt from the army for life, by an old emperor's charter; women come from all over the south to give birth | recruiters dispute births on the road or in doorways, and midwives swear to the side of the stones |
+| Sulo | downwind of the Poison Hills | lasting (hard season) | for three weeks a year the pollen makes people see things, and nothing agreed in that time is binding | people disagree about which day it starts |
+| Telhaes | forest town west of the hills with no river | short | every street is roofed with loose clay tiles, because Vexlings drop from the trees without a sound and the tiles rattle under them; falling fruit and monkeys set them off all night | none |
+| Quartaxles | last place wagons from the grassland can reach | short | loads go on by porter; the waiting wagons make a second town | none |
+| Vinhal | on the upper Myublin; wine for the garrisons | short | the grapes ripen ninety feet up in the forest trees, so visitors ask where the vineyard is | none |
+| Contumil | upstream of the forts; trains their soldiers to fight without looking at the enemy | short | nobody in town looks anyone in the eye, and strangers take them for liars | none |
+| Maciereinhas | head of the Blek Run; pickers of the western hills live here | short | walled by poison apple trees whose dripping blisters skin, so nobody can enter or leave in the rain | none |
+| Junqueira | landing on Torrent Creek, where boxes from Fresta go onto boats | short | reeds close the boat channel so fast that a household cuts it open every morning; boats blow a horn to be let in | none |
+
+Map names: Maciercinhas is painted Maciereinhas. "Blek Run" (page: Blick Run) is painted in blue as the name of a stream; next to the pin is an unlabeled fort marker, so the page is written as the landing under that fort.
