@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Glassmakers gave the Glasswood its name. They set up their furnaces among the trees between [[manual-mphc0p2p-qt6n3|Riverak]] and [[nyazbatir|Nyazbatir]], and moved on whenever they had burned all the wood nearby. The last of them left generations ago, and lumps of green glass still turn up in the old clearings. Woodcutters now supply pit props to [[chartak|Chartak]] and to Shier Mines, above Nyazbatir.
+The Glasswood is named for the glassmakers who once set up their furnaces among the trees between [[manual-mphc0p2p-qt6n3|Riverak]] and [[nyazbatir|Nyazbatir]], and moved on whenever they had burned all the wood nearby. The last of them left generations ago, and lumps of green glass still turn up in the old clearings. Woodcutters now supply pit props to [[chartak|Chartak]] and to Shier Mines, above Nyazbatir.

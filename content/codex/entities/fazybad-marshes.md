@@ -11,7 +11,7 @@ relations:
 review:
   aiWritten: true
 ---
-The Fazyabad Marshes lie along the [[413|Tanari]] from [[414|Shipmarsh]] nearly to [[quva|Quva]], mostly on the south bank. They are a stretch of reeds, pools and wet woodland. The shipyards sink their oak logs in the pools for several years, since wood that dries too quickly splits. Each log has its owner's mark cut into the end, and the yards pay marsh families to keep count of them.
+The Fazyabad Marshes lie along the [[413|Tanari]] from [[414|Shipmarsh]] nearly to [[quva|Quva]] in a stretch of reeds, pools and wet woodland, mostly on the south bank. The shipyards sink their oak logs in the pools for several years, since wood that dries too quickly splits. Marsh families are paid to watch over them.
 
 <!-- author-notes -->
 - The map letters the name Fazyabad. The page used to be called Fazybad Marshes.
