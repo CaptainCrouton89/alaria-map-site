@@ -11,6 +11,8 @@ sources: ["all_sections_formatted/Aboyinzu.md#L4237"]
 relations:
   - { rel: spatial, kind: within, target: "1864" }
   - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human states; named human governance (Regent-Queen Mwenekazi, capital cities, confederation councils, old families described)" }
+  - { rel: polity, kind: ruledBy, target: "person-mwenekazi", note: "regent for her son, Prince Mukwano" }
+  - { rel: polity, kind: memberOf, target: "faction-the-seven-electors", note: "vote held by Regent-Queen Mwenekazi" }
 review:
   aiWritten: true
   archetype: ai-ok
@@ -47,9 +49,9 @@ This gives the priesthood the power to hold up the government. The faith's holie
 
 #### The fishing villages
 
-Fishing villages line the Fenabenzidi, the river that runs south through the state past Gikoganze. Their families work the river for part of the year. For the rest they go down to the lake and launch from the landings at Boranaba, in Samani. Samani charges them for each boat, and it can close the landings whenever it likes. The fisherfolk are hardworking and superstitious, and they are more loyal to the lake and its priests than to any noble.
+Chilala's fishing people live in two places. About thirty of their villages stand on Mpaso's western shore, where a treaty of 3342 SD lets them live all year. They pay Mpaso's king a tenth of the dried catch, and they are still Chilala's subjects. The other villages line the Fenabenzidi, the river that runs south through Chilala past Gikoganze. Their families work the river for part of the year. For the rest they go down to the lake and launch from the landings at Boranaba, in Samani. Samani charges them for each boat, and it can close the landings whenever it likes. The fisherfolk are hardworking and superstitious, and they are more loyal to the lake and its priests than to any noble.
 
-Mwenekazi has won them over. She cut back the nobles' fishing monopolies, paid for temple schools in the river villages, and visited even the smallest communities in person. The fisherfolk adore her, and they will fight for her if she asks.
+Mwenekazi has won them over. She cut back the nobles' fishing monopolies, paid for temple schools in the villages, and visited even the smallest communities in person. The fisherfolk adore her, and they will fight for her if she asks.
 
 #### The conquered highlands
 
@@ -75,7 +77,7 @@ As Paramount, Mwenekazi would use Chilala's resources to give the office real po
 
 #### Who stands in her way
 
-Shunde will never support her. Its general, Shundari, sees her as a threat and has ambitions of his own. Lanwadanzi fears that a strong Paramount would end its independence in trade, and the smaller states are afraid of being absorbed.
+Shunde will never support her. Its general, Shundari, sees her as a threat and has ambitions of his own. Lanwadanzi fears that a strong Paramount would end its independence in trade, and its ruler, Tumaini, is a candidate himself. The smaller states are afraid of being absorbed.
 
 Mpaso holds an Elector's vote, and its king, Rukandiro, will not say how he means to cast it. Mwenekazi wants to force his hand by having the priests announce the lake's blessing on her at the temple in his own capital.
 
@@ -133,7 +135,7 @@ An Ancestors' Way temple in the highlands has discovered something that could em
 Kafula: earlier text listed Kafula both as an obstacle (centuries-old genealogical grudges) and as Mwenekazi's one probable vote. The page now says she counts the vote as probable because she expects to talk Kafula out of the grudges.
 The Temple of Waters stands in Mpaso, but Chilala remains the spiritual center of the faith. kisro.md puts most of the faithful in Chilala and explains how far the High Priest will go to give the reading Mwenekazi wants.
 Chilala has no lake shore. The painted border closes it off eight to twenty miles north of the water. Samani holds the shore at Yumge, Boranaba, and Mataba, and Mpaso holds it from Beyhar eastward. The page had given Chilala part of the northern shore and thousands of fishing villages on it.
-The landings at Boranaba and Samani's fee are new. They explain how a state without a shore has fisherfolk who work the lake.
+Chilala's fishing people live in two places: about thirty villages on Mpaso's western shore, under the treaty of 3342 SD (see mpaso.md), and the villages on the Fenabenzidi, whose boats launch from Boranaba in Samani for a fee. Together they explain how a state without a shore has fisherfolk who work the lake.
 The River of Petals is named for its spring blossom, as on the-river-of-petals.md and kisro.md.
 
 Possible answers: who is assassinating Mwenekazi's campaign agents, and why?

@@ -22,15 +22,9 @@ The Titan Stairs cover about eighty miles from west to east at the western edge 
 
 The escarpments between steps range from 500 to 1,000 feet of near-vertical cliff. Ancient paths wind up through gaps and switchbacks, but the climbs are never easy.
 
-#### Origin Theories
+#### The formation
 
-The Titan Stairs are geologically unusual. Nothing else in the Dalizi Highlands shows this stepped pattern. Scholars have proposed several explanations:
-
-**Faulting.** The steps represent ancient fault lines where massive blocks of stone shifted upward relative to their neighbors over millennia. This is the most conventional explanation, though it doesn't fully account for the regularity of the formation.
-
-**Erosion.** Differential erosion of layered rock created the terraces, with harder stone forming the plateaus and softer material eroding away to create the escarpments. This theory struggles to explain why the erosion occurred so uniformly.
-
-**Construction.** The stairs were built, shaped by beings with the power to move mountains. Proponents point to the formation's name, arguing that the ancient Dalizi recognized the artificial nature of the terrain. Critics note that no evidence of tool marks or construction techniques has been found.
+The Titan Stairs are geologically unusual. Nothing else in the Dalizi Highlands shows this stepped pattern. The steps are layered rock, harder stone on the plateaus and softer stone in the cliffs, and the escarpments are more regular than faulting or erosion usually leaves them. Apart from the Counting Stones, no tool marks have been found on the formation.
 
 The Dalizi themselves offer no traditional explanation. The stairs have always been there; the stairs will always be there; the stairs are what they are.
 
@@ -40,7 +34,7 @@ Traveling up the Titan Stairs is the primary route into the western Dalizi Highl
 
 The way divides on the Fourth Step. Fool's Pass is about sixty miles to the east along the foot of the Thundering Mountains. Travelers bound for the central highlands go east and southeast instead, about ninety miles, and cross the Rivoleta River at Stone Ford before they reach the Hills of Meus. The ford is closed during the spring melt.
 
-The paths are not maintained in any formal sense, but they're well-worn from centuries of use. The most dangerous sections have rope handholds installed by unknown hands, some ancient, some relatively recent. Falls are possible but rare for those who pay attention.
+The paths are not maintained in any formal sense, but they're well-worn from centuries of use. The most dangerous sections have rope handholds installed by unknown hands. Some of the ropes are old and worn, and some are relatively recent. Falls are possible but rare for those who pay attention.
 
 Descending is faster but requires more care. The temptation to hurry has killed climbers who rushed switchbacks or trusted their footing on loose stone.
 
@@ -50,7 +44,7 @@ The Chull Lands lie at the southwestern foot of the Stairs, and relatively gentl
 
 ##### Giant's Rest
 
-A flat area on the Third Step where a massive stone slab, roughly fifty feet long and twenty feet wide, lies at an angle that resembles a reclining figure. Legend claims this is where a titan stopped to rest during the stairs' construction and was turned to stone. The stone shows no tool marks or carved features; it's just a slab that happens to look somewhat humanoid from certain angles.
+A flat area on the Third Step where a massive stone slab, roughly fifty feet long and twenty feet wide, lies at an angle that resembles a reclining figure. Legend claims this is a titan who stopped to rest on the climb and was turned to stone. The stone shows no tool marks or carved features; it's just a slab that happens to look somewhat humanoid from certain angles.
 
 ##### The Watchtowers
 
@@ -79,3 +73,5 @@ A series of carved marks on the escarpment between the First and Second Steps, a
 - The Stairs are the main western route. From the Fourth Step the way runs east to Fool's Pass or southeast to Stone Ford and the Hills of Meus.
 - The watchtowers overlook the lower steps and the way to Fool's Pass, since the Chull Lands are out of their view.
 - What the Vetharak watched for is left to fool-s-pass.md, which lists possible answers. This page had named the dragon.
+- Three theories about how the Stairs formed were credited to unnamed scholars. The page now gives only what the rock shows.
+- Some of the rope handholds were called ancient, and rope does not last that long.

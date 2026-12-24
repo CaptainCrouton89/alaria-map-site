@@ -6,5 +6,5 @@ blurb: ""
 coordinates: [362.41, 516.51]
 zoomLevel: 5
 relations:
-  - { rel: spatial, kind: within, target: "1979" }
+  - { rel: spatial, kind: within, target: "1978" }
 ---

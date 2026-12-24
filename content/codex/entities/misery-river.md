@@ -43,13 +43,12 @@ The Misery is the most direct water route from the interior to Belanorn Bay, and
 
 The first Shyonan parties to chart this country named the river for what it cost them. Their journals describe the change coming on once they entered the watershed: companions who had been laughing went silent, plans made in good cheer collapsed into bitter argument. By the time they reached Locquine, three of their number had walked off into the jungle and never come back. The survivors called the river the Misery and turned for home.
 
-<!-- author-notes
+<!-- author-notes -->
 Canonical cause of the Misery River grief (deliberately withheld from the public prose above; do NOT enumerate as rival theories in-body):
 
 The grief in the water is Melera's Faesong leaking into the world and pooling at this watershed. At the unreachable source lies a broken-off fragment of Melera herself, her sorrow given form, sheared away in the course of her imprisonment by Azus. Per world-systems-invariants.md (Azus/Melera spine): Melera is the primordial creator-force of chaos, emotion, beauty, and harmony, paired with Azus (order/thought/structure); she is imprisoned, and her Faesong now only echoes into the world. She is NOT a "daemon" and not a "goddess of harmony" in the pantheon sense. The "single consciousness mourning something lost so long ago that time itself has forgotten it" IS that sheared-off fragment. The Locquine pixies' reported "deeper harmonics predating Melera's imprisonment" are the Faesong itself, heard by minds the grief-water has rewired.
 
-Consistent with the three-strand death / Celestia lever (world-systems-invariants.md, Death + Celestia rows): a spirit-thread faded toward being forgotten, near ending but not yet ended; the grief is the residue of that near-erasure stretched across cosmic time.
+The fragment is a part of Melera and not the spirit of somebody who died, so the rules for the dead in Celestia do not apply to it.
 
 The Marmoroy's milder, wistful grief is dilution-by-distance, not a second source.
--->
 

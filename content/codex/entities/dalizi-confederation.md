@@ -2,7 +2,7 @@
 id: "1864"
 name: "Dalizi (Confederation)"
 entityType: region
-blurb: "A massive confederation of states occupying the territory mostly northwest, and also west/southwest of Lake Tonactlet Chipe."
+blurb: "A league of forty-four states around Lake Tonactlet Chipe, with a dying Paramount and three rivals for her office."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1864/banner.webp
 coordinates: [319, 506]
 zoomLevel: 2
@@ -14,32 +14,69 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Rewrote stub paragraph into full confederation entry: Mwali governance structure, rotating capital, Dalizi Highlands and Wildlands sub-regions, highland/lowland political fault line."
 ---
-The Dalizi Confederation spans the territory northwest and west of Lake Tonactlet Chipe, encompassing forty-four member states from the Dalizi Highlands in the northeast to the plains and river-states of the south and west. It is one of the largest political bodies in Aboyinzu, a coalition bound by shared treaty and mutual interest rather than an empire.
+The Dalizi Confederation is a league of forty-four states around Lake Tonactlet Chipe. Member states lie on every side of the lake, from the mountains to its north and northeast to the savanna in the west and the foothills of the Dragon's Spine in the south. They share a treaty and a way of counting money. Five more city-states lie inside the Confederation's borders and never signed the treaty. They use its money and its roads, send no delegate to its assembly and cannot call on its army. Each keeps its own ruler, its own soldiers and usually its own quarrel with the state next door.
 
-### Governance
+The Confederation's elected head, Paramount Makisani III, is dying. She has held office for thirty-two years and is not expected to live another two. Three candidates want her place, and none of them has the votes to take it.
 
-The confederation operates through the Mwali, an assembly of state delegates that convenes annually at a rotating host city. Each member state sends one delegate regardless of size, and binding decisions require a two-thirds majority. In practice, the largest and oldest members—including the highlands bloc and the prominent southern states—carry disproportionate influence through debt, alliance, and the weight of long tradition.
+### The assembly and the Electors
 
-There is no permanent capital. The Mwali's rotating seat means that political prestige follows the host cycle, and states compete for the honor. Smaller states sometimes trade their hosting rights to larger ones in exchange for economic concessions, a practice called kusafirisha kiti, "passing the seat."
+Two bodies make the Confederation's decisions, and they do different work.
+
+The Mwali is the yearly assembly. Every member state sends one delegate, whatever its size, and a decision binds the members when two-thirds of the delegates vote for it. The Mwali also fixes the year's money rates.
+
+When two states quarrel, they take the case to the Paramount. She judges it herself or names another ruler to judge in her place. The losing state can appeal to the Mwali, which can overturn the judgment by a two-thirds vote. While there is no Paramount, new cases wait. The Mwali still hears appeals from judgments already given.
+
+The only punishment the Mwali can give is expulsion, which no large state has ever faced. Three states keep armies larger than the treaty allows, and thirty delegates have never agreed to act against them. The Mwali can also change the treaty itself by a two-thirds vote. That is how Dhabisa lost its Elector's seat in the peace that ended the War of Broken Oaths.
+
+The Seven Electors choose the Paramount and do nothing else. Chilala, Mpaso, Samani, Misanda Mulu, Kafula and Nikpato each have a permanent seat. When a Paramount dies, the small states draw lots for the seventh. The winning state's delegate to the Mwali casts its vote until a candidate wins four.
+
+The Confederation has no permanent capital. The Mwali meets in a different city each year, and the Electors meet in that same city if a Paramount dies during its term. A state can sell its turn as host, a trade called kusafirisha kiti, "passing the seat." The turn for 3377 SD belongs to Sarmamayo, the capital of Misanda Mulu. Samani has offered to buy it and been refused. If Makisani dies next year, the vote takes place in Sarmamayo, under the guard of a state that Samani is trying to bully.
+
+### Who wants Makisani's place
+
+Mwenekazi, the regent of Chilala, governs the largest state for her thirteen-year-old son and wants the Confederation run from Chilala. Her family's right to marry kings rests on a false genealogy, told in The Gasoro Record.
+
+Tumaini, the merchant-prince of Lanwadanzi, holds cattle loans over Samani, Mpaso and Nikpato. He wants peace, because raids and war would stop his debtors paying.
+
+General Shundari of Shunde wants a stronger Paramount and a rebuilt Confederate Army under that Paramount's command. He made his name fighting cattle raiders. Families whose kin were taken into Emblydium want to know why his soldiers stop at the passes.
+
+Makisani's designated heir is her nephew Tobwani. The Electors are not bound to choose him, and few people think him fit to rule.
+
+The vote all three are chasing hardest belongs to Mpaso, which rings the northern end of the lake. Its king, Rukandiro, lives on road tolls that Mwenekazi has promised to cut, owes cattle to Tumaini, and shelters Chilala's patrol boats in the harbor of his own capital, Kisro. He has refused to say how he will vote.
+
+### What an interregnum costs
+
+If no candidate reaches four votes, there is no Paramount until one does. The Confederate Army needs a Paramount to command it, so a state that is invaded during the gap has only its own soldiers and whatever help its neighbors choose to send.
+
+The last interregnum ran from 3337 to 3344 SD and killed 40,000 people. On the lake, raiders burned shore towns until Chilala's armed fishing boats drove them off, and those boats have sheltered in Mpaso's harbor at Kisro ever since. Nikpato was invaded in 3341 and paid tribute for five years. States that had lost their herds borrowed new ones from Tumaini's mother, and Tumaini has inherited those loans. Mpaso's reliance on Chilala's boats, Tumaini's hold over his debtors and Nikpato's fear of being left alone all come from that period.
+
+> My grandmother buried her good iron hoes in 3337 and dug them up in 3344. She said the worst year was the third, because by then people had stopped asking who the Paramount would be.
+> — Mbabazi, a farmer near Masadizi
 
 ### Money
 
-The confederation keeps no coin. It mints no metal, and the iron-reckoned standard of the Middle Sea and the weighed silver of the southern sea both stop at its border. Dalizi reckons its wealth in cattle. A head of cattle, ng'ombe, is the unit every debt is named in, and like a banker's iron piece it is mostly notional — the cattle named in a contract rarely walk anywhere. Settlement happens in bars of lake salt and stamped lengths of cloth, issued by the member states and valued against the cattle reckoning.
+The Confederation mints no coin. Every debt is named in ng'ombe, head of cattle, though the animals named in a contract rarely walk anywhere. People settle in bars of lake salt and stamped lengths of cloth, which the member states issue and value against cattle.
 
-What makes the arrangement live is who sets the rate. Each year the Mwali fixes the salt-to-cattle and cloth-to-cattle rates at whatever city holds the rotating seat, which hands the confederation's money to whoever is hosting, and the host shades the rate toward its own salt and its own cloth every time. The shading is as old as kusafirisha kiti and about as provable as a herd count. Because the whole reckoning rests on cattle, a hard season of raiding moves the money all at once: a bloc that loses its herds watches its salt and cloth inflate against a unit it can no longer field, while the raiders who took the cattle find their own goods worth more. The seat-cycle and the money-cycle are the same cycle, and the two grievances feed each other.
+The Mwali sets the salt-to-cattle and cloth-to-cattle rates each year, and the host city uses its position to favor its own goods. This matters to anyone in debt. Samani owes Tumaini cattle and pays him in salt, at eight bars to the head this year. If Sarmamayo sets the rate at ten next year, Samani will need a quarter more salt to make the same payment. That is one reason Samani wants to buy the seat.
 
-The cattle reckoning barely crosses the confederation's edge. A trader carrying goods down to the lake ports converts there into southern silver marks, at a rate that runs, in the end, back to the Adron banks across the sea.
+A hard season of raiding also moves the rates. When cattle are scarce, each head costs more salt and more cloth. A state that has lost its herds then finds its debts harder to pay, while the raiders own animals that have risen in value.
 
-### Key Sub-Regions
+The cattle reckoning stops at the border. At the lake ports, traders bound for foreign markets exchange their goods for weighed silver in southern marks, at a rate that depends on the Adron banks across the sea.
 
-The Dalizi Highlands occupy the elevated terrain north and northeast of the lake: a zone of peaks, passes, and deep valleys bounded on the north by the Thundering Mountains, beyond which lies the Wanderlands. Within the Highlands sits the Dalizi Wildlands, an ancient forest of concentrated leylines and deep magical heritage. The Pool to Infinity and the forest of Nykotheryx Amberylika, where bone-and-silver totems hold the lingering spirits of ancient dark-elf leaders, are its most significant features.
+### The highlands and the lowlands
 
-The western and southern states occupy the savanna and lowland plains. These states—among them Dhabisa, Nikpato, Misanda Mulu, and Taulo Magi—form the agricultural and trade backbone of the confederation. The southern frontier runs against Emblydium and the foothills of the Dragon's Spine.
+The Dalizi Highlands rise north and northeast of the lake, with the Thundering Mountains and the Wanderlands beyond them. The Dalizi Wildlands lie to the southeast of the lake. They include the Pool to Infinity and the forest of Nykotheryx Amberylika, where totems of bone and silver hold the spirits of dark-elf leaders.
 
-### Political Tensions
+Nikpato and the other western states occupy savanna and lowland plain. Southern Dhabisa rises into wooded foothills. Kafula, Shunde and Taulo Magi lie farther south, toward the Dragon's Spine. Dhabisa and Shunde share a frontier there with Emblydium.
 
-The confederation's primary fault line runs between the highland states and the lowland majority. Highland delegates argue their terrain provides a defensive buffer for the whole confederation and demand greater resource-sharing in return; lowland states counter that the highlands produce little tradeable surplus.
+Highland delegates say their mountains shield the whole Confederation and that the lowlands should pay for the watch kept there. Lowland delegates answer that the highlands sell little and ask for much. The argument returns at every Mwali, and a candidate who promises the highlands a larger share risks losing friends on the plains.
 
-The Mwali has no enforcement mechanism beyond expulsion—a sanction no large state has ever faced. Three member states maintain standing armies exceeding confederation treaty limits, which smaller members view with suspicion but lack the votes to formally censure.
+### Where to begin
+
+The Seven Electors sets out what each courted Elector wants and what would change their mind. For a campaign that starts with a single errand, use Sarmamayo for the threat to the host city, Lanwadar for the loans, Kisro for the lighthouse that keeps going dark, or Metato for the prince whose mother wants to default. For the mountain passes, start in Kyobale with the families of the missing, in Afgoonod with the guides, or in Masadizi with a prince looking for homes for his people.
+
+<!-- author-notes -->
+The host city for the current year, 3376, is not established. The Confederation page says only that the Electors meet wherever the Mwali sits. Name a host only if play needs the Paramount to die this year.
+The map has thirty-seven city-states and twelve larger states. The five that never signed are not named yet. Choose them from the city-states whose pages are still empty; Sumda, Kanguka and Miruyogoro are members.
+Mbabazi is a voice for the quotation and has no other role.
