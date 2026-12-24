@@ -26,7 +26,7 @@ Casualties ran past a third of every deployment, and worse than the dead were th
 
 ### The road that runs the wrong way
 
-The thing the empire understands least about the Moon Wilds is that other people use them on purpose. The Vexlings do not chase runaways. A refugee who stumbles through their territory is not prey the way a legion is, and a brood that would tear a cohort apart will let a frightened family pass. Gorath, for its part, will not follow anyone in. So the deadliest ground on the continent doubles as the safest, and the Drasnian escape network called the Moon Road runs its people straight through it. They arrive by boat from Pesalolo and land on the southwestern shore. The route trades the certainty of recapture for the chance of the jungle, and enough have come out the far side to make the chance worth taking. Its guides know which stretches to cross and which broods to avoid, and they know about the one brood, Olivar's, that does more than tolerate the lost.
+The thing the empire understands least about the Moon Wilds is that other people use them on purpose. The Vexlings do not chase runaways. A refugee who stumbles through their territory is not prey the way a legion is, and a brood that would tear a cohort apart will let a frightened family pass. Gorath, for its part, will not follow anyone in. So the deadliest ground on the continent doubles as the safest, and the Drasnian escape network called the Moon Road runs its people straight through it. They arrive by boat from Pesalolo and land on the southwestern shore. Runaways from Gorath's own mainland come in on foot from the east. The route trades the certainty of recapture for the chance of the jungle, and enough have come out the far side to make the chance worth taking. Some of them now live on the empty west coast. Its guides know which stretches to cross and which broods to avoid, and they know about the one brood, Olivar's, that does more than tolerate the lost.
 
 > Gorath has decided what you are. The Wilds haven't yet. Walk toward the thing that still might let you live.
 > — a saying carried on the Moon Road
@@ -53,3 +53,4 @@ Mysteries-must-have-answers — GM-facing answers (PROVISIONAL; flag for Silas; 
 Edges: spatial/within → 3178 (Gorath) preserved from stub. inhabitedBy → creature-vexlings authored via `codex.mts edge add` (one direction; reverse computed on creature-vexlings).
 
 - The Moon Road's people arrive by boat on the southwestern shore (faction-the-moon-road).
+- Runaways from the mainland enter from the east, and some of the freed live on the west coast. Do not name the village or give its position on this page (tovekum).

@@ -14,7 +14,7 @@ That moment has a shape. Gorath elects its emperors from its generals, and an em
 > Every season the young ones come to me and say now, now, the garrison is thin, the tribute came up short. And I tell them what I tell them. Not yet. We rise once. We had better rise when it cannot be put down.
 > — Ixchanil
 
-The patience has a cost, and the cost is Ixchanil's standing. To the impatient, the careful man looks like the frightened one, and there are northerners who think Ixchanil has been bought as thoroughly as Kishuntar the reeve. The danger is not that the rising never comes. It is that someone younger and louder forces it early, on a rumor of an opening that turns out to be false, and spends three centuries of held breath in a single bad week.
+The patience has a cost, and the cost is Ixchanil's standing. To the impatient, the careful one looks like the frightened one, and there are northerners who think Ixchanil has been bought as thoroughly as Kishuntar the reeve. The danger is not that the rising never comes. It is that someone younger and louder forces it early, on a rumor of an opening that turns out to be false, and spends three centuries of held breath in a single bad week.
 
 <!-- author-notes -->
 Coined Tamadrezan name "Ixchanil" is PROVISIONAL (coined-exotic register; no onomastics sheet). `grep -rliE "\bIxchanil\b"` = zero hits. Silas may rename.

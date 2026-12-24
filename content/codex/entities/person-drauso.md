@@ -19,6 +19,8 @@ What he has left is the bounty. When the legions found the creature the Vexlings
 
 The foresters who live along the western edge will tell anyone who asks that it does not work that way. The Wilds have always had a mother, they say, and always will; killing her is not a victory but a way of making the hive worse. Drauso does not listen to foresters. He cannot afford to. The bounty is the only road he has back, and a man on his last road does not weigh the rumor that the road goes nowhere.
 
+This year, for the first time, the bounty has drawn someone with a real chance of earning it. An expedition of 140 people has sailed for the river port of Rabaceira under Idalina Cabral, who was one of his centurions in the Wilds. Drauso gave her his maps and his blessing. She asked him whether there was anything else she should know, and he did not mention what the foresters say.
+
 <!-- author-notes -->
 PROVISIONAL coined name (Gorathi Iberian/Latinate register, plan §6): Drauso, epithet "the Wilds-Broken". Grep-collision-clean (zero hits, 2026-06-02). Silas may rename.
 
@@ -27,5 +29,7 @@ DEFERRED EDGE (target person-veramus absent — W2a; orchestrator authors centra
 §4 prose two-way: the Argent-Mother bounty Drauso champions — W1 owns the backlink in creature-vexlings ("the bounty Drauso champions"). I reference the Argent Mother / Moon Wilds by name only; do NOT restate Vexling phenomenology beyond rimihuica.md:58 verbatim cues (hypnotic gaze, corrosive silver blood, "something like a plan").
 
 DRAMATIC IRONY per plan §0/§3.3: the bounty does NOT solve the threat — a new Argent Mother is born and the hive worsens. Drauso does not grasp this; seeded via the foresters' warning he dismisses. Mechanism left unexplained (W1's creature-vexlings carries the truth). Do not resolve here.
+
+The Moon Road campaign (adv-the-moon-road): the expedition is Idalina Cabral's (person-idalina-cabral), which lands at Rabaceira on campaign day 1. The page stays at the moment before the campaign begins and never says how the hunt ends.
 
 Canon: rimihuica.md:58 (Eternal March / conquest republic; Vexlings don't chase runaways but unmade the invasion); plan §3.1 (three legions). Three-legion figure is plan-fixed.

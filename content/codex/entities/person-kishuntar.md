@@ -11,6 +11,8 @@ Kishuntar holds the office of Harbor-Reeve at Pelaka, the largest of the norther
 
 His central work is the navigation fee. A northern village that wants the Slavewatch patrols to be somewhere else on a given week pays into a fund, and Kishuntar carries that money down through the passes to the fortress, where it lands in Helmo's ledger and Tribune Volso's so-called comfort fund. The fee began as a smuggler's convenience, a way to move untaxed fish and contraband past the garrison. Kishuntar set the rates, took his cut, and kept the books so clean that Slavewatch came to treat him as the one reliable thing on a coast it otherwise despised. Gorath believes it owns him. The money is steady, he never raises a complaint, and he wears the manner of a man who would sell his own grandmother for a clear profit margin.
 
+The villages at the eastern end of Tamadrez are too far away to bring their money to him, so he goes to them. Twice a season he sails the coast with a clerk and a strongbox as far as Wasoo and Henjung, more than 230 miles from Pelaka. At Wasoo he complains about the food, takes the fee in front of everybody and argues over the last half mark. The children there do a very good impression of him. He hires porters in the village and goes up the Hokong with them, and so over the mountains to Slavewatch.
+
 That manner is the most careful thing about him. Years ago Kishuntar understood a fact that has not occurred to anyone at Slavewatch: a fee paid is a fee paid, and the garrison does not check whose feet are in the gap it sold. The same patrol-blind window a village buys to run contraband will just as well pass a column of escaped Drasnians. So he routes them through it, in the slavers' own paperwork, on the slavers' own schedule, charged at the going rate so the books stay ordinary. The Moon Road's most valuable asset is the channel Kishuntar runs for the people the Road exists to defeat.
 
 > A fee paid is a fee paid. Slavewatch never asks whose feet are in the gap they sold me.
@@ -28,3 +30,4 @@ DEFERRED EDGE (target not on disk; orchestrator to author centrally): person-kis
 Prose two-way: the Moon Road (covert), Helmo + Tribune Volso (Slavewatch). Seat = Pelaka (existing town, id manual-mphdwy3e-jc5a0, within Tamadrez 3337).
 
 - Kishuntar is reeve at Pelaka, on the northern coast. The page used to seat him at Nadang, which is painted inland on a river south of the mountains.
+- He visits Wasoo in person, 233 miles east of Pelaka, for the fee. The clerk who travels with him is called Ochela and does not know what he does for the Moon Road (adv-the-moon-road, evenings 2, 3 and 9).
