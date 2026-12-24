@@ -1,0 +1,20 @@
+- dawn-s-passage: 50w; strait between Kyagos and the northern tip of L'Coth D'hari; ships keep to the Kyagos side because the Gamori attack crews that land
+- paradise-inlet: 45w; Gamori gather the shells here that they set in their skin
+- breathless-bay: 50w; no wind reaches it, so a ship needs oars to get out
+- south-sea: 130w; bounds, the kraken-matriarchs' deep, no supplies on the east and southwest shores
+- tidwatcher-s-perch: 70w; Korvo Maelish knows every tide; ask in calm water, do not sit down
+- farthing-inlet: 60w; the way in by sea to Urzula; boats keep to the middle because of the apes
+- pondu-naragon: 40w; fallen bloodwood does not rot and blocks the riverbed
+- pondu-felrin: 40w; shallow in the dry season, its bed is the path on foot
+- pondu-miridia: 45w; Climbers' Guild keeps ropes beside the falls
+- sowonduka: 40w; sandbar across the mouth on the open sea
+- north-aphenlein: 50w; floods only in the wet season, ferns grow on the silt
+- oanikis: 35w; tea-brown water with little silt
+- nyirlikis: 40w; tide runs up it, water is salty for ten miles
+- tophentilis: 40w; tree-climbing fish caught by hand
+- gondrilikis: 45w; north of it a party can walk, south of it needs a canoe
+- vaelthyr-hollows: 90w; caves under the sea floor where Nilus seeps in; entered from a bare rock
+- tronguloka: 45w; dry islands to camp on, few in the wet season
+- marthanderel: 70w; keeps its channel, so it is the canoe route into Seyiy
+- purinas: 40w; dolphins come up it into the Runeglades
+- feucreek: 40w; Wispen walking the coast cross it on the sand at the mouth
