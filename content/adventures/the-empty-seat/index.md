@@ -32,6 +32,23 @@ visits:
   - person-don-jacopo-marrovini
   - person-caterina-marrovini
   - person-red-the-screaming-blade
+  - loc-scoglio-del-patto
+  - creature-bathemiel
+  - creature-barrowgrind
+  - faction-ferrani-school
+  - person-rosalba-ferrani
+  - person-allegra-stanco
+  - person-donato-brandi
+  - person-nello
+  - person-tarzik
+  - person-lucilla-galli
+  - person-livio
+  - person-tally
+  - person-sorelin
+  - person-marzio
+  - person-nerina
+  - person-tommasa-lanti
+  - person-corrado-marrovini
 themes: ["arena", "succession", "debt", "divided-family", "changing-sides"]
 tags: ["campaign", "arena", "intrigue", "seafaring", "free-isles"]
 atmosphere: water
