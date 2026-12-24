@@ -2,7 +2,7 @@
 id: "3816"
 name: "Salt Tomb"
 entityType: ruins
-blurb: "On the western shore of Deadman's Lake stands the Salt Tomb, a burial structure made entirely of salt blocks, gleaming white against the dark water."
+blurb: "On the northeastern shore of Deadman's Lake stands the Salt Tomb, a burial structure made entirely of salt blocks, gleaming white against the dark water."
 coordinates: [121.74, 476.87]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L3770"]
@@ -10,7 +10,7 @@ relations:
   - { rel: spatial, kind: within, target: "3833" }
   - { rel: cosmology, kind: attunedTo, target: "magic-time", note: "a localized Izzus stall locked the structure out of its proper rate" }
 ---
-On the western shore of Deadman's Lake stands the Salt Tomb, a burial structure raised from blocks of white salt. It predates any local memory. No one recorded who built it, and no one knows who or what lies sealed inside. By every rule the structure should be gone. Salt left out in the weather dissolves; a building of it on a cold lakeshore should have slumped to a white smear in a few wet winters. The Salt Tomb has stood for centuries and lost nothing. The blocks are as square and as bright as the day they were cut, because inside the tomb the dissolving has barely started. Time runs slow there. Not stopped, slow, slow enough that a thing which should take a season takes an age.
+On the northeastern shore of Deadman's Lake stands the Salt Tomb, a burial structure raised from blocks of white salt. It predates any local memory. No one recorded who built it, and no one knows who or what lies sealed inside. By every rule the structure should be gone. Salt left out in the weather dissolves; a building of it on a cold lakeshore should have slumped to a white smear in a few wet winters. The Salt Tomb has stood for centuries and lost nothing. The blocks are as square and as bright as the day they were cut, because inside the tomb the dissolving has barely started. Time runs slow there. Not stopped, slow, slow enough that a thing which should take a season takes an age.
 
 The cause is a localized Izzus stall. A minor time leyline surfaces beneath Deadman's Lake, and where it touches the tomb it did not rupture or run wild. It stalled. The local rate inside the structure fell toward zero and set there, locking the whole burial out of the pace the rest of the world keeps. This is the same flaw that makes an Hourbound, an Izzus stall worked so deep into a thing that its clock comes loose from the world's, except that here the stall took a building instead of a person. Nothing cosmic happened. The Great Cycle ran on past the Salt Tomb the way it runs on past everything. What changed was only the rate inside one set of walls, the way a stone set in a stream slows the water turning behind it without slowing the river. The river never noticed. The water behind the stone has been sitting nearly still for centuries.
 
