@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Streams from the southwestern side of the [[1339|Senaveer Mountains]] join to form the End River, which flows south across the open tundra and then turns west toward the coast. The land around it is flat and has no trees, so people who cross it pitch their tents below the riverbanks, out of the wind.
+Streams from the southwestern side of the [[1339|Senaveer Mountains]] join to form the End River, which flows south across the open tundra and then turns west. The land around it is flat and has no trees, so people who cross it pitch their tents below the riverbanks, out of the wind.

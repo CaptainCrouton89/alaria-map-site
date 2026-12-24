@@ -11,7 +11,7 @@ relations:
 review:
   aiWritten: true
 ---
-The Bollinger Mining Company keeps a small fort at Mingring Kusi, at the eastern end of a lake in the northern [[1340|Anderegnons]]. Ash from the nearest mines is locked up here until there is enough to fill a line of sledges to [[manual-mpgc2etv-ce1go|Prandionya]], about a hundred miles south. The fort has twelve guards, too few to spare any for the caravan road.
+The Bollinger Mining Company keeps a small fort at Mingring Kusi, at the eastern end of Lake Izeweit in the northern [[1340|Anderegnons]]. Ash from the nearest mines is locked up here until there is enough to fill a line of sledges to [[manual-mpgc2etv-ce1go|Prandionya]], about a hundred miles south. The fort has twelve guards, too few to spare any for the caravan road.
 
 <!-- author-notes -->
 - The painted map marks it with a fort symbol, so this page describes a fort. The entity type is still wilderness.

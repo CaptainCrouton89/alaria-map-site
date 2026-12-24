@@ -10,6 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Ivory Keep is a fort on a stack near the middle of the [[manual-mphcu2e4-q94ei|Siren Islands]]. It is the station of the deaf pilots who take ships past the sirens. Its walls are pale limestone brought by ship from the cliffs at [[1058|Jüt]] and stand out against the black basalt, so a ship already among the stacks can steer by them in daylight.
-
-The garrison is deaf as well, and passes orders by hand signs and flags. Its pilot boats wait off the outermost stacks. A captain who wants a pilot raises a flag and stops there, with the crew's ears already covered.
+Ivory Keep, on a stack near the middle of the [[manual-mphcu2e4-q94ei|Siren Islands]], is the station of the deaf pilots who take ships past the sirens. Its walls are pale limestone from the cliffs at [[1058|Jüt]], and ships among the black stacks steer by them in daylight. The pilots' boats wait off the outermost stacks, where a captain who wants one raises a flag and stops, with the crew's ears already covered.
