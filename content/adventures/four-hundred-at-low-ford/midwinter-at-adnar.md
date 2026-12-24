@@ -152,7 +152,7 @@ The leaders meet at noon in Hall Nine. Each household still travelling has one v
 | **[[person-sigrak-nornak|Sigrak]]** (Nornak) | Yes | The town has no guards at all and would like some |
 | **[[person-gruda-kolvar|Gruda]]** (Kolvar) | Yes | Nobody here cares who can feel stone. There is already a school in Hall Two |
 
-What the players did counts as well. Orrik votes no if the camp left Hovi hungry. If the Cut's deed was sold, Vekka's card is no longer here.
+What the players did counts as well. Orrik votes no if the camp left Hovi hungry. If Vekka's household moved to Gruvhak, her card is no longer here.
 
 **If the vote fails,** any household that voted yes may still accept for itself. The others stay in the hall as guests until the ice clears.
 

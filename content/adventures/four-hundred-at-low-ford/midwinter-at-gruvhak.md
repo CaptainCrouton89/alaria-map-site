@@ -30,7 +30,7 @@ The pack that took [[manual-mph6lkdy-1aurb|Bustorp]] has left the town. It is ab
 | **If the nail test is law here** | A nail hangs on a string at the gate. Everyone who comes in is tested, and the guards take it first |
 | **If it is not** | Hodrak still looks into every mouth. The camp will not agree to live here until this is settled. See the bargain |
 | **If the Table sits again** | Vekka is met at the gate as warden of the Cut. The bargain can be written down as law |
-| **If Vekka sold the deed** | Her household has lived here since Lowlight. They have aired the houses |
+| **If Vekka's household moved here in evening 6** | They have lived here since Lowlight, and have aired the houses |
 | **If Hodrak was tested in the yard in evening 6** | Everyone knows about his filling. Leave out the mirror. He still takes the low gate alone, because he thinks that nobody should have to stand next to him, and he says so if he is asked. On midwinter night the guards still step away from him, because a test in Lowlight says nothing about tonight. He asks for the nail again |
 | **If the players visited Rusala** | They may have copied the drawing of the Long Drift. Vendmar's grandfather boarded the drift up, and few people remember it. Vendmar has not seen the drawing, and it has not occurred to him that the drift is a way in |
 
