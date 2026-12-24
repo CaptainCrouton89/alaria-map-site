@@ -60,6 +60,8 @@ Then ask each player two questions. What would a crowd notice about your charact
 | Red is running out of voices | Red | Seen in evening 3, told in evening 6 or 9 |
 | The fighters are planning a strike | Sorelin and the people who carry her messages | A first sign in evening 4, the vote in evening 9 |
 
+Caterina trusts the players if they fought for her, saved somebody at the council table in evening 6, told her about a bribe or kept a bargain with her. She stops trusting them if they lose on purpose against her, or if she hears that they told Don Aurelio what she suspects.
+
 There are three ways to find out about Tommasa, and any one of them is enough:
 
 - **The money, in evening 7.** The bank has a record of a payment to a poison seller out of the wharf bosses' burial fund, signed by Tommasa.

@@ -20,8 +20,6 @@ Put these results from evening 8 in front of you:
 - **Who knows that [[person-tommasa-lanti|Tommasa Lanti]] did it?** Nobody, the players only, or everyone. If everyone knows, she is in the cell under the pit.
 - **Has there been a fire?** If not, it can happen tonight. See "Accuse Tommasa".
 
-The table under "What follows" shows which Marrovini can claim the seat after this evening, and what the council changes.
-
 ## Who wants what
 
 - **[[person-don-jacopo-marrovini|Don Jacopo]]** wants the name of whoever killed him, and he wants the family whole after him. He would step down for a successor who had no part in it.
@@ -46,7 +44,7 @@ Four people want the players on the morning of the 9th. Bring them in one after 
 
 1. **Cecco,** the yard boy, takes his left hand out of his pocket. Two fingers are white. "She said it was a rope," he says. "It wasn't a rope. I picked up the mallet." If Tommasa is already in the cell, he asks whether they can get her out.
 2. **Corrado** says that a full council could still name an heir, if there were a room that nobody owned and a door kept by somebody who is not in the family. He thinks he knows the room.
-3. **Sorelin** brings back a bucket that nobody lent her. "I need you for one evening," she says. "It's about the question."
+3. **Sorelin** brings back a bucket that nobody lent her. "I need you for one evening," she says. "It's about the question." If Sorelin is an enemy, Tarz'ik comes instead. She says that Sorelin does not want them there, and that they had better come and say to everyone what they did.
 4. **Nobody comes from Red.** Carmela, their landlady, mentions that the champion has been standing at the end of the breakwater since yesterday, and that the fishermen have started going out by the other side.
 
 ### How the time works
@@ -134,7 +132,7 @@ She has to choose between Tommasa and the seat, and she asks the players what th
 
 **What it can change:** the Marrovini name an heir. If one other patrón accepts that heir, the last evening is a single challenge and not a fight between three claimants.
 
-The heir does not take over at once. Don Jacopo sealed the terms of the fourth question with the others, so the seat is decided on the 13th even if he steps down. Under those terms, an heir named by a full council takes the seat without a bout if one other patrón accepts them and nobody challenges.
+The heir does not take over at once. Don Jacopo sealed the terms of the fourth question with the others, so the seat is decided on the 13th even if he steps down. Under those terms, an heir named by a full council takes the seat without a bout if one other patrón accepts them and nobody challenges. If somebody does challenge, there is one bout, between the heir and the first patrón to challenge. That will be Don Emilio.
 
 The place is [[loc-scoglio-del-patto|Scoglio del Patto]], a rock north of [[3786|Yibiye]] that no family may own. It is about 22 hours away. They sail at dusk on the 10th, arrive in the afternoon of the 11th, start home at midnight, and are back about an hour before midnight on the 12th. The hall has no roof, so nobody can lock the family in and start a fire above them.
 
@@ -160,7 +158,7 @@ If one of the three is missing, the council is not valid. Corrado will say so an
 The hall is four walls and the sky. The floor has been swept, and there is salt in the cracks. Eleven families of fishers have come out of their houses to watch, and they stand a long way off. The Marrovini are waiting in a line on the wet rock, in order of age, from a woman of ninety-one to a baby asleep in a fish basket. None of them has stood this close to all the others for nineteen years.
 ```
 
-Corrado cannot search people and be a voice in the council as well, so the players do the searching. He tells them the order: sleeves, collar, boots, hair. They find five things, and decide what to do about each. Whatever is taken goes into the two stone troughs beside the door.
+Corrado has always done the searching himself. This time each half of the family would say that he searched the other half less carefully, so he asks the players to do it. He tells them the order: sleeves, collar, boots, hair. They find five things, and decide what to do about each. Whatever is taken goes into the two stone troughs beside the door.
 
 - **A fishing knife** on a boy of eleven. He goes red.
 - **A vial** in a cousin's sleeve. It is heart medicine, and he needs a drop every hour. He is afraid to say so in front of the others.
@@ -185,7 +183,7 @@ This depends on whether Caterina has given Tommasa up. She can still do it here,
 - **She gives Tommasa up.** She says the name, and says that she will not protect her. Olimpia is the first to say "Caterina", and it goes down the line. Corrado is the last. He says it clearly, and gives her the chest of manifests. **Caterina is the heir.**
 - **She does not.** She says that she will not buy the seat with somebody who did it for her, and that the family should choose a person nobody needs to ask about. She proposes Corrado. He says no. Everyone else says yes, one after the other, and Don Jacopo tells him that it is an order. He accepts, and he is not pleased. **Corrado is the heir.** Caterina does not claim the seat after this, whatever the third question decided.
 
-If the players did badly, because Settimio kept his paper or the captain listened, the council still decides, but Don Emilio knows all of it. He then knows Tommasa's part, and on the morning of the 13th he offers the heir his silence as described under "Keeping it, or selling it".
+If the players did badly, because Settimio kept his paper or the captain listened, the council still decides, but Don Emilio knows all of it. He then knows Tommasa's part, and if Caterina is the heir, he offers her his silence on the morning of the 13th, as described under "Keeping it, or selling it".
 
 Don Jacopo thanks the players on the rock. "I should have done this in the first year," he says. "I didn't know anyone who'd stand at the door."
 
@@ -194,7 +192,7 @@ Don Jacopo thanks the players on the rock. "I should have done this in the first
 An heir who has been named still needs one other patrón to accept them. Don Emilio will challenge in any case. The players can ask late on the 12th, when the ships are back, or on the morning of the 13th.
 
 - **Don Aurelio** accepts if the council was full and he is told of Tommasa's part. He keeps it to himself.
-- **[[faction-gattorini|Donna Serephina]]** accepts an heir who promises in writing to go on paying a fifth of the 60,000 marks every year. Caterina signs at once, and Corrado after he has read it three times. If the players turned the animal away in evening 5, she owes them one favor, and they can use it for this, unless they told Don Aurelio about the dragon. She then sends no company to the last bout. Don Emilio can still challenge, and the 60,000 marks are still owed. If they threaten her with the dragon's demand, she agrees and becomes an enemy.
+- **[[faction-gattorini|Donna Serephina]]** accepts an heir who promises in writing to go on paying a fifth of the 60,000 marks every year. Caterina signs at once, and Corrado after he has read it three times. This holds even if the Gattorini won question 2. She would rather be paid every year than own a shipyard in a city that hates her. If the players turned the animal away in evening 5, she owes them one favor, and they can use it for this, unless they have used it already, or have told or sold the dragon's demand to anyone. She then sends no company to the last bout. Don Emilio can still challenge, and the 60,000 marks are still owed. If they threaten her with the dragon's demand, she agrees and becomes an enemy.
 - **Don Emilio** does not accept anyone.
 
 If the party spent an optional evening in Hik, they may hold Donna Seraveth's sealed letter. It proposes that the four families inspect ships together, with a Velathi at each inspection and a tenth of the tariff for Hik. Any patrón who reads it keeps it for the 13th.
@@ -219,13 +217,13 @@ It smells of new wood and tallow. There are no lamps, because light would show t
 
 About sixty school fighters are here for the holiday bouts. They will follow the eight who go into the pit. So the vote turns on the eight, and each of them has a question. Sorelin has asked the players to answer, because they belong to nobody's yard.
 
-Read each question aloud and let a player answer it in character. **A good answer makes a neutral fighter a friend.** A poor one leaves them as they were. Nothing said tonight changes an enemy.
+Read each question aloud and let a player answer it in character. **A good answer makes a neutral fighter a friend.** A poor one leaves them as they were. Apart from Sorelin, nothing said tonight changes an enemy, or a fighter who is neutral for good because the players gave Livio an order.
 
 | Who asks | The question | A good answer |
 |---|---|---|
 | [[person-nello|Nello]] | "I always put my palm down first. They whistle. If I do it on the day, will it count, or will it just be me again?" | That he will be the one who shows the others how. Or that a player will go down next to him |
 | [[person-tarzik|Tarz'ik]] | "There are five people who think their debt is paid. If they sell me for this, who tells them?" | That her paper and theirs go into the terms. Or that a player will stand with her when she tells them herself |
-| [[person-lucilla-galli|Lucilla]] | "I don't owe anybody anything. I've won eleven. Why would I lie down?" | The truth about her wins, told kindly. Or that she is the only one here whose palm will be a free choice |
+| [[person-lucilla-galli|Lucilla]] | "I don't owe anybody anything. I keep winning. Why would I lie down?" | That she is the only one here whose palm will be a free choice. If she does not know about her wins yet, a player can also take her up on deck and tell her there. Told in front of everyone, she becomes an enemy |
 | [[person-livio|Livio]] | "Is this an order?" | "No." He then asks what happens if he says no, and the answer to that is "Nothing" |
 | [[person-tally|Tally]] | "How many blows will be struck?" | "None." It is silent for some time. A bout with no blows is the one its count ends on. It has never told anybody, because nobody asked |
 | Sorelin | "What do we do to the ones who vote against?" | "Nothing, and nobody will say who they were." She wants the room to hear it from someone else |
@@ -245,6 +243,8 @@ If the players hold the bank's receipts, this is when they show them. Somebody l
 **If it fails,** it fails quietly. Four people knock, and then a few more, and then it stops. Sorelin thanks everyone for coming. Nobody is betrayed. It can be put to them once more in the cells on the 13th.
 
 **If any of the eight is an enemy,** that fighter goes up the ladder before the vote. The players hear it. One of them can go after them, and talk them into waiting until the bout is over by offering something real, such as money, a place in the terms or an apology. If nobody does, a patrón hears within the hour that the fighters met. He does not hear what they decided. He puts a guard on the lofts until the 13th. Nobody can talk to the fighters again until the cells, and the vote stands.
+
+If Sorelin is the enemy, she stays, because it is her vote. She does not count toward the five. If a player tells the whole hold what they did, she is neutral again.
 
 Red is not here. Sorelin did not know how to ask her. The players may tell her, and nobody else will.
 
@@ -355,7 +355,7 @@ If the players do neither, Pia is brought out at dawn to the timber beam in the 
 
 A named heir whom another patrón has accepted faces only Don Emilio's company. A named heir whom nobody has accepted is one of three claimants.
 
-**If a task failed,** treat it as though they had left it alone, except that the people involved remember that they tried. Neutral fighters stay neutral, and Corrado will still talk to them.
+**If a task failed,** treat it as though they had left it alone, except that the people involved remember that they tried.
 
 **If they refused all four,** nobody blames them. Tommasa comes on the night of the 12th, Don Jacopo sends for them, and the last bout goes ahead. Every claimant still wants to hire them.
 
@@ -363,10 +363,10 @@ A named heir whom another patrón has accepted faces only Don Emilio's company. 
 
 - **The debt,** with 20 marks added by the Valdrossi or 40 by the Gattorini on the 9th.
 - **The claimant,** from the table above, and which patrón has accepted a named heir.
-- **Tommasa:** drowned, in the cell, or free. Who knows: the players, Caterina, Don Emilio, Don Aurelio, or the whole city. Caterina knows in every version.
+- **Tommasa:** drowned, in the cell or free, and who knows what she did.
 - **Pia:** free, taken away by boat, or due to hang at dawn in the launching yard.
 - **The strike vote:** passed or failed, and the line that the players added to the terms.
 - **The word for each of the eight fighters.**
 - **Red's voices:** 4. Whether she has asked a player to end it, and whether she and the players have found the answer.
-- **The proof against Don Emilio,** if the players hold it. It has not been used yet.
+- **The proof against Don Emilio,** if the players hold it.
 - **Don Jacopo's pennant,** if they earned it.

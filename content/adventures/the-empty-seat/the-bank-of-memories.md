@@ -64,7 +64,7 @@ On top of the bundle lies a list in the bank's own hand. It is headed "Paid in f
 
 - In evening 9, the fighters' vote for a strike needs these receipts. Nobody will risk a whipping for a rumor.
 - In evening 10 or afterward, it can be read out in front of a crowd. Everybody on the list who is there will hear it.
-- They can show people their own pages. **Nerina** has to sit down when she sees Ciro's, and she is a friend from then on. **Livio** reads his twice, when they meet him in Awobiso, and asks whether he may keep it. **Tarz'ik** says a word that sailors use. **Caterina** would like to see Tarz'ik's too, because she paid 380 marks for a debt that had already been settled. **Pini** nearly had somebody killed for a paper that he had paid off five years ago.
+- They can show people their own pages. **Nerina** has to sit down when she sees Ciro's, and she is a friend from then on, unless she took them in by the channels and they left his file for last. **Livio** reads his twice, when they meet him in Awobiso, and asks whether he may keep it. **Tarz'ik** says a word that sailors use. **Caterina** would like to see Tarz'ik's too, because she paid 380 marks for a debt that had already been settled. **Pini** nearly had somebody killed for a paper that he had paid off five years ago.
 - A party that has paid the Valdrossi in full can prove it here. Any holder who claims the debt afterward can be shown the bank's copy.
 - They can sell it back to Don Emilio. He would cancel the players' own debt for it, and nobody else's.
 
@@ -82,9 +82,7 @@ The lines above and below it show what coffins usually cost. "Boards, 2 marks. V
 
 **What the players can do with it:**
 
-- In evening 8, it clears the woman who is accused, because she could not have made this payment. It also names Tommasa.
 - They can take it to Caterina now or later. If they do it today, go to "If they tell Caterina" below.
-- They can ask Tommasa about it. She does not lie to people who are holding evidence.
 
 ### The contracts
 
@@ -140,7 +138,7 @@ There is one more rule, and it is not on the board. A debtor may send somebody e
 | Look at the files | The players' own file, and Rosalba's if they have her letter | Where the other two records are kept |
 | Break in at night | Whatever they have time to find | All three, and one thing that they did not come for |
 
-**If they do nothing,** go to "If they come away with nothing" near the end.
+**If they do nothing,** go to "If they come away without the receipts" near the end.
 
 ## Tea with Don Aurelio
 <!-- scene id=the-bank-of-memories-aurelio type=person place=3786 tag=core must-reach=false -->
@@ -294,19 +292,17 @@ She does not ask them to hide it. She tells them that one of her uncle's food ta
 
 If they show her the contracts, she sits down on the bed. She was seventeen when it began. "Twelve years," she says. "Corrado has had me in that notebook for twelve years." She asks for a copy and will pay whatever they like for it. She also asks them not to read it out before the harbor has a patrón, because the closed ports would starve people in Kokotintin who have done nothing.
 
-## If they come away with nothing
+## If they come away without the receipts
 
-The players may have refused every way in, been caught with empty hands or decided that it was not worth it. When they come to the quay at sunrise, Isacco is waiting with a packet. It holds the receipts, the list of 312 names and a note in a small, clear hand:
+The players may have refused every way in, been caught with empty hands, or brought out something else and not the receipts. When they come to the quay at sunrise, Isacco is waiting with a packet. It holds the receipts, the list of 312 names and a note in a small, clear hand:
 
 > These belong to the people named in them. I would be obliged if you did not say where you got them. A.T.
 
-He wants the debt fraud exposed, and he wants somebody else to do it. He does not mention the burial fund or the contracts, because nobody has asked him for them.
+He wants the debt fraud exposed, and he wants somebody else to do it. If they do not have the burial fund's record or the contracts, he does not mention them, because nobody has asked him for them.
 
 **If they refuse the packet as well,** Nerina picks it up. She gives them the fighters' receipts on the ship.
 
 ## What follows
-
-**If they got one record,** it is enough to change something. Each of the three opens one thing later on, and none of them is needed.
 
 **If they got two or three,** ask them who carries what, and where. Awobiso's guards search everybody. The players can hide the papers, send them with Nerina or tell Corrado openly that they have papers from the bank. He will not read a sealed packet.
 
@@ -322,8 +318,7 @@ He wants the debt fraud exposed, and he wants somebody else to do it. He does no
 - **The jar of varnish,** if they bought one.
 - **Which secrets they told Don Aurelio,** and what each will cost.
 - **Whether Caterina has seen** the payment or the contracts, and what they promised her. If she has seen the payment, she already knows about Tommasa in evening 8 and has not spoken to her.
-- **Nerina** is a friend if they brought her Ciro's file.
-- **The fighters' word:** Livio and Tarz'ik think better of whoever showed them their own receipts. It does not make a friend by itself, but it is a good reason to listen.
+- **Nerina** is a friend if the players have shown her Ciro's receipts, however they got them, unless they broke the promise they made her in the boat.
 - **The crossed-out rule,** if they read it. It explains the bout in evening 10.
 - **The debt:** unchanged.
 - **Red's voices:** 6.

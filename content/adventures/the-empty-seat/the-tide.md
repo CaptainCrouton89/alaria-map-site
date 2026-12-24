@@ -10,7 +10,7 @@ Highsun 7 and 8, in [[3733|Awobiso]]. The players land at dawn on the 7th and ha
 
 ## What has changed
 
-[[person-don-jacopo-marrovini|Don Jacopo]] has sent for the players. They landed in the Isles on the 1st of Greenreach, so they cannot have had a part in the older attempts on his life. Whoever holds their debt lets them go early, because every fighter has to be in Awobiso by the 13th anyway. They left Yibiye on the 6th, one day's sail away. Caterina, Corrado and Tommasa were there for the play and came home a day ahead of them.
+[[person-don-jacopo-marrovini|Don Jacopo]] has sent for the players. They landed in the Isles on the 1st of Greenreach, so they cannot have had a part in the older attempts on his life. Whoever holds their debt lets them go early, because every fighter has to be in Awobiso by the 13th anyway. They left Yibiye on the 6th, one day's sail away. Corrado and Tommasa were there for the play too, and came home a day ahead of them. Caterina's ship left on the same morning as theirs and is already tied up.
 
 Three earlier results can be seen from the ship:
 
@@ -175,7 +175,7 @@ She is in the customs shed, or in the sail loft above it if the Valdrossi inspec
 
 She can give them a permit to go anywhere in the harbor at any hour, a lamp, and dry clothes. She does this whether they are friends or not. She thinks that Pia is innocent, and she says so.
 
-If she has reason to trust them, because they fought for her, saved a life in Yibiye or kept a bargain with her, she answers a harder question. Play it slowly:
+If she trusts them, she answers a harder question. Play it slowly:
 
 > "Have you asked Tommasa?"
 > "No."
@@ -194,7 +194,7 @@ Before the bell on the 8th, any one of these is enough to end it:
 
 - **The old mallet,** with or without Elarwen's test.
 - **The copy on the peg, together with the numb hand,** either Don Jacopo's or Cecco's.
-- **The bank's record** from evening 7: "2 Greenreach 3376. From the burial fund of the nine wharves of Awobiso, 35 marks, to Ortensia Serra, varnish maker, of Yibiye. For varnish, for coffins. Drawn in person: Tommasa Lanti." It is enough because Pia could not have paid it, and the varnish for one coffin costs less than a mark. It has to be the paper with the bank's seal. If the players have only the words, Corrado cannot use them, but Don Jacopo sends the players to the yard to look.
+- **The bank's record** from evening 7. It is enough because Pia could not have paid it, and because the varnish for one coffin costs less than a mark. It has to be the paper with the bank's seal. If the players have only the words, Corrado cannot use them, but Don Jacopo sends the players to the yard to look.
 - **Telling the crowd that Don Jacopo fasts.** It frees Pia, and it costs the players his trust.
 
 They can take it to Don Jacopo or to Corrado. Pia is let out within the hour. Don Jacopo asks where they found it, once. They can tell him, or say that they would rather not.
@@ -236,7 +236,7 @@ The guards drew lots for this. There is one of them for each player. Use the fir
 | Guard | How they fight | What makes them say that Pia is innocent |
 |---|---|---|
 | Ennio, 22 | Badly. He has brought her every meal since she was locked up | Any fact at all, or one word from Pia |
-| Fabrizio, 35 | From behind his shield, giving ground | The breakfast. He carried the plates down, and the tasters were laughing with their mouths full |
+| Fabrizio, 35 | From behind his shield, giving ground | That all three tasters ate that breakfast and none of them was ill. He carried the plates down himself |
 | Ersilia, 48 | Clean and patient. A strong swimmer, and better the deeper it gets | Elarwen's account: the arm failed before the stomach did |
 | Mori, 30 | Hard, and in silence. He had a brother in the sealed room in 3374 | Seeing a player save someone from drowning, on either side |
 | Captain Sarra, 51, always last | Better than any single player, and he does not tire | Only the mallet. He searched the slip, the scaffolding and the crowd that morning, and he never looked at the mallet |
@@ -255,9 +255,11 @@ One player and one guard are in the pit. In each round, each of them does one th
 | 4 | Chest | Anyone in mail is in danger. A dropped weapon is gone |
 | 5 and after | Neck | They are swimming. Anyone who stays in for more than one round at this depth has to change places, be pulled out or go under |
 
-A fighter is beaten when they are held under, pinned against the wall or too cold to go on. Then the other one asks the question. A guard who is asked "Do you admit it?" and has heard a fact that touches them says that Pia is innocent. A guard who has heard nothing asks to be let go, and climbs out. Either way that guard is finished.
+A fighter is beaten when they are held under, pinned against the wall or too cold to go on. Then the other one asks the question. A guard who is asked "Do you admit it?" and has heard a fact that touches them says that Pia is innocent. A guard who has heard nothing says the words anyway, to live. Either way that guard is finished.
 
 **Talking wins as surely as fighting.** Nobody in the crowd makes a sound, so everything said in the pit is heard on every bench. When a player says aloud the thing that matters to the guard in front of them, that guard lowers their weapon and says, "She didn't do it." It takes them out of the bout. If the players come close to the right fact, let the guard help them: Ersilia says, "What did the physician say?"
+
+If a player says in the pit that Don Jacopo did not eat, the crowd has heard it. See "Stopping the trial" for what that costs. Warn them once.
 
 Things that can happen, one each round:
 

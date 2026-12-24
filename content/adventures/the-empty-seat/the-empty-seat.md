@@ -15,6 +15,7 @@ Highsun 13, the holiday called the Crown, in [[3733|Awobiso]]. The bout is at no
 All four patróns sealed the terms for today before he died:
 
 - Every claimant sends a company into the pit. The last claimant with anyone standing takes the seat.
+- An heir named by a full council and accepted by one other patrón takes the seat without a bout, unless somebody challenges. Then there is one bout, against the first challenger only.
 - A fighter may change sides by saying so aloud.
 - Every yield is accepted. The bout is not to the death.
 - For this one bout, nobody who holds a fighter's debt may tell that fighter which side to take.
@@ -33,7 +34,7 @@ The first two questions have also taken effect:
 | No council, and Caterina's side won question 3 | Valdrossi, Gattorini, Caterina |
 | No council, and Caterina's side lost question 3 | Valdrossi, Gattorini |
 
-The players can still ask a patrón to accept an heir this morning. If the council named Corrado, Caterina does not claim the seat.
+If the council named Corrado, Caterina does not claim the seat.
 
 | Claimant | Fighters |
 |---|---|
@@ -134,13 +135,13 @@ Each claimant sends for the players. Run the two or three meetings they accept. 
 
 **Emilio** has noticed that Red is tired. If the players tell him that she is dying, he is quiet, and then he asks whether she will last the afternoon.
 
-**Serephina** asks one question, once: "Which of the others' fighters will leave them?" She pays 40 marks for a true answer. If the players told anyone about her dreams, she says so and makes no offer.
+**Serephina** asks one question, once: "Which of the others' fighters will leave them?" She pays 40 marks for a true answer. If the players told anyone about her dreams, she says so and makes no offer. If they know about them and have told nobody, she thanks them. It is one sentence, and nobody in the gallery has heard her say it before.
 
 **Caterina** can free only the debtors whose papers she holds. If the players ask, she adds a line that Awobiso will never again buy a fighter's debt.
 
 **Aurelio** has no company and makes no offer. He answers one question about the terms truthfully, and in return he asks what the players intend to do.
 
-**Accepting an heir.** Aurelio accepts one if the council was full and he is told of Tommasa's part, which he keeps to himself. Serephina accepts one who promises in writing to go on paying a fifth of the 60,000 marks every year. She also accepts in return for the favor she has owed the players since evening 5, or if they threaten to reveal the dragon's demand. The threat makes her their enemy. The favor is gone if they told Don Aurelio about the dragon.
+**Accepting an heir.** The players can still ask for this. See "Another patrón's agreement" in [evening 9](/adventures/the-empty-seat/the-last-days) for what each patrón wants.
 
 If the players visit nobody, a boy brings them all the offers on one sheet.
 
@@ -158,7 +159,7 @@ The players have time for three talks before the bell, or for one speech to the 
 |---|---|---|
 | [[person-nello|Nello]] | Yield at once and drag the fallen clear | A player promises to stand in front of him until he can yield |
 | [[person-tarzik|Tarz'ik]] | Change sides for a player who asks her to her face | Somebody who can keep the promise offers her a ship, in front of a witness |
-| [[person-lucilla-galli|Lucilla]] | Fight Red, or stop fighting | She learns that her wins were bought. She then turns on the Valdrossi |
+| [[person-lucilla-galli|Lucilla]] | Fight Red, or stop fighting | Somebody tells her quietly that her wins were bought. She then turns on the Valdrossi |
 | [[person-livio|Livio]] | Take out his wax to listen to the players | Somebody he trusts promises that nobody will command him |
 | [[person-tally|Tally]] | Move to the smaller side, because "it lengthens the count" | A player gives it a number it does not have, such as Red's seven blows in Yibiye |
 | [[person-sorelin|Sorelin]] | Change sides and bring one neutral fighter with her | The players' claimant promises the debtors something in writing |
@@ -211,7 +212,7 @@ The bout lasts up to five rounds. In each one:
 3. **Another fighter does something.** Choose from the list below.
 4. **Someone yields.** At least one fighter who is not a player lays a palm down: whoever has been hit hardest, or has the least reason to be here.
 
-If two claimants still have people standing after the fifth round, give each player one last act and decide the bout on those.
+If two claimants still have people standing after the fifth round, give each player one last act and decide the bout on those. If that still leaves two claimants with people standing, the witnesses count them, and the larger number wins. If the numbers are equal, the next fighter to yield decides it.
 
 | Voices at the start of the round | Red |
 |---|---|
@@ -240,7 +241,7 @@ Each player may change sides alone. Nobody believes a fighter who has already ch
 
 An order binds Livio if he understands it and knows that it is meant for him. Wax keeps out a spoken order, but not one that is signed with a hand. "Yield" and "Stand with us" both work, and a later order replaces an earlier one.
 
-There is no warning left to give today. If a player commands him, every fighter sees it. Friends do nothing more for the players, and nobody else can be won over. If one of Emilio's people commands him, any Valdrossi fighter except Red will leave if asked. An order that only undoes somebody else's order does not count as commanding him.
+There is no warning left to give today. If a player commands him, every fighter sees it. Livio and the fighters on his side become enemies. All the others are neutral for good, including friends, and nobody can be won over for the rest of the bout. If one of Emilio's people commands him, any Valdrossi fighter except Red will leave if asked. An order that only undoes somebody else's order does not count as commanding him.
 
 Ordering him to kill someone kills Livio. If a player comes close to saying it, tell them so before he moves.
 
@@ -280,7 +281,7 @@ Nobody moves. Then Sorelin kneels and lays her palm flat on the sand. Tarz'ik go
 
 **Any player who stays standing wins.** The seat would go to the claimant that player names, and all eight fighters would become enemies. Give the table a moment to notice this. Then Emilio leans over the rail and says the name of a player, kindly, and after it his own.
 
-- **An enemy among the eight stays standing** and would win the seat for the company they came in with. The players can offer that fighter something real, or put them down and then kneel. If they do neither, that claimant has the seat, and the ending is "The strike fails".
+- **An enemy among the eight stays standing** and would win the seat for the company they came in with. The players can offer that fighter something real, or put them down and then kneel. If they do neither, that claimant has the seat, and the ending is "The strike fails". Sorelin kneels whatever she thinks of the players.
 - **Livio** is kneeling when Emilio signs to him to stand up, and he stands. Any player can release him with a later order. Nobody holds it against them.
 - **Red** kneels if a player has talked with her today or on the breakwater. If not, she waits while Emilio calls to her, and then she sits down and puts her hand flat beside her. She keeps all her voices.
 - **Tally** says a number when the last palm is down, and then says that the count is finished. If a blow was struck, it goes on counting.
@@ -333,7 +334,9 @@ Give each player a moment to say one thing in front of everyone. They can read o
 
 **If the players' claimant wins,** they are paid tonight as promised. The claimant keeps every promise made to the fighters in public.
 
-**If the players' claimant loses,** they walk out alive, because every yield was accepted. Whoever holds their paper still holds it. If Caterina is a friend, she pays it off. Otherwise the winner offers to buy it. A party that owes nothing is offered work.
+**If the players gave Caterina the offer for the hull,** she answers it tonight, whoever has the seat. She signs both of Tarz'ik's sheets. If the shipyards are about to go to somebody else, she dates them yesterday.
+
+**If the players' claimant loses,** they walk out alive, because every yield was accepted. Whoever holds their paper still holds it. If Caterina trusts them, she pays it off. Otherwise the winner offers to buy it. A party that owes nothing is offered work.
 
 **If Don Emilio or Donna Serephina wins,** the wharf bosses ask Caterina and Corrado whether to open the harbor to a stranger. Both say yes, because a verdict is final. If the players talk them into refusing, the ending is "War".
 

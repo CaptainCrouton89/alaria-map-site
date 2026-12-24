@@ -50,7 +50,7 @@ Other ways to get it:
 - **[[person-donato-brandi|Donato Brandi]]** can be asked for the strongroom's list. He keeps it, and he is exact about everything except receipts. He copies it out for anyone who admires his handwriting.
 - **Break in** on the night of the 15th, before anybody has heard that she is back. The purses from the Grand Coliseum come by boat to the family's private dock, and a stair inside the hill leads from there up to the strongroom. Two guards sit on the inside, playing cards. They have both bet on Red all their lives, and if she is with the players, they look at the ceiling.
 
-The winnings fill four small chests, each a load for two people. [[person-tarzik|Tarz'ik]] can carry one on her own, if she is a friend and somebody asks her. A handcart works on the sandbars and not in the hills.
+The winnings fill four small chests, each as much as one strong person can carry. [[person-tarzik|Tarz'ik]] can carry two, if she is a friend and somebody asks her. A party of three has to make a second trip for the last chest or leave it behind. Three chests are enough for the Spire. A handcart works on the sandbars and not in the hills.
 
 If the players do nothing, or cannot get the silver, Red leaves anyway at low tide on the evening of the 16th. She thinks the Spire might take something else. See "The price".
 
@@ -102,7 +102,7 @@ She said her true name once, at the top of the Spire, and has not said it since.
 
 A true name can be learned in only a few ways. One of them is to be told by somebody who heard it. The players can work out who did. When Red said it, the sword was lying on the sill in front of her. At least one of the voices that are left was in it then, and heard her.
 
-Someone has to ask them. Whoever unwraps the sword and holds it hears every voice that is left, at once and close. It is frightening, and it does no harm. They are people who climbed to the door and were taken, and nobody has spoken to them as people since. Let a player do it, and let the voices answer to what the player says:
+Someone has to ask them. Whoever unwraps the sword and holds it hears every voice that is left, at once and close. It is frightening, and it does no harm. Most of them are people who climbed to the door and were taken, and nobody has spoken to them as people since. Let a player do it, and let the voices answer to what the player says:
 
 - **Told what is happening,** they grow quieter, and one of them says a name.
 - **Asked who they were,** each gives the ordinary name it used in life. Remember these. Red will.
@@ -116,7 +116,7 @@ Do not say the name at the table. Say that a voice speaks a name and that the pl
 If only one voice is left, it is the one that knows.
 ```
 
-If nobody thinks of the sword, Red does, on the last evening. She is afraid to ask it alone.
+If nobody thinks of the sword, Red does, on the last evening. She asks whether somebody would hold it with her.
 
 ## The last post
 <!-- scene id=the-sill-post type=location place=3767 tag=core must-reach=false -->
@@ -163,7 +163,7 @@ If a player asks what is beyond the door, do not say. Those who went through sen
 The stair ends at a shelf of the same pale stone, no wider than a bed. On the far side of it there is a door frame with no door. You find that you are looking at Red instead of at the frame. She is about as tall as you are.
 ```
 
-- **Treasure.** She opens the chests and pours the silver out over the edge of the last step. It never lands. If she has all her winnings, that is enough. If half was held back, she looks down at what is left to her, and puts her other sword, her armor and her name in the arenas on the step. She has to say aloud that she gives up the name. That is enough too. If she has no silver at all, the players can pay for her, on the same terms: each of them gives up something it would ruin them to lose. Agree with each player on what it is.
+- **Treasure.** She opens the chests and pours the silver out over the edge of the last step. It never lands. Three of the four chests are enough. If half was held back, she looks down at what is left to her, and puts her other sword, her armor and her name in the arenas on the step. She has to say aloud that she gives up the name. That is enough too. If she has no silver at all, the players can pay for her, on the same terms: each of them gives up something it would ruin them to lose. Agree with each player on what it is.
 - **Blood.** She cuts her palm, as the patróns do. What comes out is dark. There is no light in it any more. It takes a great deal, and she has to sit down. A player may cut a palm beside her and share it. It is allowed. The player is weak for a month.
 - **The name.** She says it. The players see her mouth move and hear nothing, except the one who already knows it.
 

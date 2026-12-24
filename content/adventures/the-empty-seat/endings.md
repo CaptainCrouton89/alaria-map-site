@@ -89,11 +89,13 @@ If the receipts were read as well, use both.
 
 They paid it, won it or had it torn up. They are free and nobody else is. The debt office opens at the usual hour the next morning. There is a line, because a ship came in overnight. Donato Brandi writes each name in his beautiful hand. If the players walk past, he wishes them good day.
 
+If they still owe the money, the holder writes to them on the first of Goldreap with the new total. Rosalba has kept their beds.
+
 ### The strike fails
 
 *The fighters knelt, but one of them stayed standing and won the seat for a claimant.*
 
-Everybody on the ledge saw who knelt first. The Gattorini sell Sorelin's paper to the Valdrossi. She is put on a boat to Kokotintin with her wrists tied, and she spends the crossing explaining to the crew how a city that votes is run. The next time there is trouble in the arenas, it starts in Kokotintin.
+Everybody on the ledge saw who knelt first. The Gattorini sell Sorelin's paper to the Valdrossi. She is put on a boat to Kokotintin with her wrists tied, and she spends the crossing explaining to the crew how a city that votes is run. The next time there is trouble in the arenas, it starts in Kokotintin. If she was already free, she is ordered out of Mpehi and goes to Kokotintin by herself.
 
 If the vote was lost in evening 9 and the fighters never knelt, nobody was betrayed. Sorelin goes back to the yard in [[3761|Mpehi]] and starts asking again. Use the ending for the players' own freedom, if they have it.
 
@@ -127,8 +129,8 @@ If nobody picked it up and it was left in the pit with voices in it, Livio finds
 
 Use the ones the players ask about.
 
-- **[[person-nello|Nello]]** never fights again if he was a friend. He poles the gondola that brings new arrivals to the Ferrani school, and he gives them bread on the way.
-- **[[person-tarzik|Tarz'ik]]** has a ship if anyone promised it. She has named it after whoever stood up for her. If nobody did, she is still at the school and still carrying people out.
+- **[[person-nello|Nello]]** never fights again if he was a friend. Caterina lets him go, and Osvalda takes him on at the bakery across the canal from the school. He brings bread to the new arrivals before their first bout.
+- **[[person-tarzik|Tarz'ik]]** has a ship if anyone promised it, or if her offer reached Caterina. She has named it after whoever stood up for her. If nobody did, she is still at the school and still carrying people out.
 - **[[person-lucilla-galli|Lucilla]]** is champion, and has asked [[person-allegra-stanco|Allegra Stanco]] to stop buying her wins. She has lost twice. The crowd likes her better.
 - **[[person-livio|Livio]]** has learned to sleep without wax in his ears in a room with a friend outside the door. If he was commanded in the pit, he has left the Isles and told nobody.
 - **[[person-tally|Tally]]** is still counting, and has made a separate mark for the blows that the players told it about. If the strike held and no blow was struck, the count is finished. It has cut the last number into the wall of the Pit of Vengeance and is asking people what they do in the evenings.

@@ -61,6 +61,23 @@ Write friend, neutral or enemy. In the last column, note what the players did, a
 
 In evening 9, the strike vote needs at least five friends, and the players need the fighters' receipts.
 
+## What later evenings ask about
+
+| From evening | What to write down | |
+|---|---|---|
+| 3, 4 and 6 | Who won questions 1, 2 and 3 | |
+| 4 | Who carries Tarz'ik's offer, and whether Caterina has it | |
+| 5 | Does Donna Serephina owe a favor? Who knows about the dragon? | |
+| 6 | Does Caterina trust the players? Is Marzio wounded? | |
+| 7 | The records they hold, and which have the bank's seal | |
+| 7 | The secrets they told Don Aurelio | |
+| 8 | Is Pia free? Who knows about Tommasa? Does Don Jacopo trust the players? | |
+| 8 or 9 | Has the fire happened? | |
+| 9 | The heir, and which patrón accepts them. Has Caterina given Tommasa up? | |
+| 9 | Did the strike vote pass? The line the players added | |
+| 9 | Have the players and Red found the answer? Did anyone promise to kill her? | |
+| Any | Donna Seraveth's letter, Don Jacopo's pennant | |
+
 ## Red's voices
 
 Only the game master knows this number. The people [[person-red-the-screaming-blade|Red]] kills are already counted in it. If something in play changes it, write the new number in the last column and count down from there.

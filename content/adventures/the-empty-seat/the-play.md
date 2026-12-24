@@ -24,7 +24,6 @@ The truth, for you only:
 
 - [[faction-valdrossi|Don Emilio]] wants the Marrovini to have no claimant at all. His agent in Yibiye hires a man to change a stage knife for a sharp one, so that Caterina is killed in front of everybody and it looks like an accident.
 - The agent has misread the painted sheet that advertises the play, which promises "Caterina Marrovini at the council table". It means an actor wearing her face. The agent thinks that she will sit there herself.
-- Neither Caterina nor Corrado cheats. The people behind them do.
 
 ## Who wants what
 
@@ -160,7 +159,7 @@ After supper on the 3rd, somebody finds one of the players alone.
 
 She says that Caterina does not know, and asks them not to tell her. The bag is tied with a cord and a lead tag, stamped with a coffin and nine short lines. If they ask what it is, she looks at it as if she had forgotten it was there. "That's the burial fund's bag," she says. "It was the only one I had." The fund belongs to Awobiso's nine wharves, and it is kept at the bank here.
 
-If the players tell Caterina, she goes quiet and asks who brought it. When she hears, she says that she will pay it back. If they have earned her trust, she adds something she has not said to anyone: "People keep doing things for me. I have stopped asking what." She means more than the bag.
+If the players tell Caterina, she goes quiet and asks who brought it. When she hears, she says that she will pay it back. Then she adds something she has not said to anyone: "People keep doing things for me. I have stopped asking what." She means more than the bag.
 
 **If they are on Caterina's side, it is a stranger** in a good coat, with a Kokotintin accent, who says that he represents people who like a quiet harbor. He offers 60 marks, 30 now and 30 after the play. He knows how much they owe and to whom. He will not say who sent him. If a player follows him, he goes to a wine shop by the theater, where he sits down with Gualberto Pini. They stop talking when anyone comes near.
 
@@ -169,8 +168,6 @@ If the players tell Corrado, he goes red. He asks for the 30 marks, walks to the
 If the players are on Caterina's side, show them the lead tag another way. Tommasa pays the lamp boys out of the same canvas bag, and it is lying on her coat backstage.
 
 **The players may take the money and still try to win.** Tommasa will not ask for hers back. The stranger does not come with his second 30.
-
-**A party that owes nothing and has chosen its own side** gets the same offer from the other side.
 
 **If the players do nothing with any of this,** go on to the performance.
 
@@ -186,7 +183,7 @@ Read the rule to the players:
 
 > **There is one real fight in each act, the audience claps for each side when it is over, and the side that wins the applause in two of the three acts wins the question.**
 
-Then tell them the rest. A palm on the sand is always accepted. Weapons are blunt. A side that hurts someone badly loses that act, whatever else it did. This bout is not to the death.
+Then tell them the rest. A palm on the sand is always accepted. Weapons are blunt. A side that hurts someone badly loses that act, whatever else it did. So does a side that is caught using magic on the audience. This bout is not to the death.
 
 ### Red goes first
 
@@ -277,7 +274,7 @@ Pini does not run. He is sitting behind the weapon rack with his hands between h
 
 - A man in a good coat bought him wine on the evening of the 2nd. He knew what Pini's paper said, to the mark.
 - The man said that if the girl had a sharp knife in her sleeve on the night, the paper would be torn up. He said that it was meant for the woman from Awobiso.
-- Pini thought that Caterina herself would be at the table, since that is what the painted sheet said. He has worked with Marzio for ten years.
+- He had seen Marzio rehearse the part. The man told him that Caterina had agreed to sit there herself on the night, as the painted sheet promised, and that Marzio was keeping it as a surprise for the company. Pini believed him, because it is what Marzio would do. He has worked with Marzio for ten years.
 - He does not know who the man works for. "Who tears up a Valdrossi paper?" he says. "I didn't ask."
 
 The man in the good coat left by the evening boat before the curtain went up.
@@ -334,7 +331,7 @@ She does not know a way out, and neither does anyone else yet. Do not hint at on
 
 If they ask what the answer was, she says, "That whoever it is likes me." She will not say more tonight.
 
-**If you are leaving out evening 7,** the players sail on the 6th for [[3733|Awobiso]]. Nerina is on the same ship. On the second watch of the night she gives them the fighters' receipts, which she has stolen from the bank. [Evening 8](/adventures/the-empty-seat/the-tide) begins with that. They have no proof against Don Emilio and none against Tommasa, and they do not need either.
+**If you are leaving out evening 7,** leave out the clerk on the quay as well. The bank is closed on the 5th and 6th while its clerks copy the verdict for the four cities. The players sail on the 6th for [[3733|Awobiso]]. Nerina is on the same ship. On the second watch of the night she gives them the fighters' receipts, which she has stolen from the bank. [Evening 8](/adventures/the-empty-seat/the-tide) begins with that. They have no proof against Don Emilio and none against Tommasa, and they do not need either.
 
 In that version, Don Aurelio also asks them to tea on the 5th. He pays 100 marks for a true thing that he does not know, and the only one that he will pay for is the dragon's demand under Mpehi. If they sell it, Donna Serephina knows by the Crown who told him, and she makes them no offer in evening 10. If they ask for papers instead of silver, he says that he is not selling papers this week.
 
@@ -343,7 +340,7 @@ In that version, Don Aurelio also asks them to tea on the 5th. He pays 100 marks
 ## What to carry forward
 
 - **Question 3:** may Caterina enter the last bout under her own name, or does a Marrovini need the council?
-- **The debt:** 40 marks off for a win or 20 for a loss, and any money they took.
+- **The debt:** what the paper says, what they were paid, and what they have paid in.
 - **The fighters' word:** Marzio is a friend if they praised him honestly, saved him or brought him forward at the bow. Nerina is still neutral, unless they have done something for her.
 - **Whether Marzio is wounded.** If he is, he misses evening 10.
 - **Who was saved** at the council table.
