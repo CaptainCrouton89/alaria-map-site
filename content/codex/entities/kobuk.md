@@ -2,7 +2,7 @@
 id: "1066"
 name: "Kobuk"
 entityType: region
-blurb: "Kobuk is a rugged mountain territory in the central Wurmspine range, bounded by the Hellion Hills to the north and the Hills to Nowhere to…"
+blurb: "A mountain territory in the central Wurmspine where the surviving Coghead goblins live underground and prepare for a third attack by Echea."
 coordinates: [194, 129]
 zoomLevel: 3
 tags: ["mountains", "wurmspine", "goblins", "cogheads", "geography"]
@@ -19,76 +19,96 @@ review:
   action: keep
   notes: "Coherent, on-theme goblin/Coghead mountain territory. Map confirms placement in central Wurmspine; prose borders match map: Hellion Hills to N, Hills to Nowhere to S. Capital 'Griznak's Heart' is underground/no pin. Heavy AI #### structure but consistent and geo-accurate. Keep."
 ---
-Kobuk is a rugged mountain territory in the central Wurmspine range, bounded by the Hellion Hills to the north and the Hills to Nowhere to the south. It is home to the surviving Coghead goblins—refugees from two genocides who have built something remarkable in their exile.
+Kobuk is a mountain territory in the central Wurmspine, between the Hellion Hills to the north and the Hills to Nowhere to the south. The surviving Coghead goblins live here. They are refugees from two genocides carried out by the gnomes of Echea, and they expect a third attempt.
 
-The mountains here are steep and defensible, riddled with natural caves and old mining tunnels. The Cogheads have expanded these into a vast underground complex, combining the inherited craft they carry, an aether-fed fleshcraft handed down from a lost age, with desperate necessity. Kobuk is fortress, forge, and hidden city all at once.
+The mountains are steep, easy to defend, and full of natural caves and old mining tunnels. The Cogheads have expanded these into a vast underground complex where they live, run their forges, and practice the craft they inherited from a lost age. That craft is a kind of fleshcraft: they cut augmentations into living bodies and power them with Aether.
 
-#### The Cogheads
+### The Cogheads
 
-The Coghead goblins were once partners with the Echi gnomes of Echea, working the Iri Mountains together in a collaboration that lasted generations. Gnomes provided elemental magic; goblins provided the aether-fed graft-craft carried down their line. Together they made works neither people can raise again.
+The Cogheads were once partners of the Echi, the gnomes of Echea. For generations the two peoples worked the Iri Mountains together. The gnomes supplied elemental magic and the goblins supplied their grafting craft, and together they made things that neither people can make alone.
 
-Then came the first massacre, two centuries ago. The partnership ended in blood. The Cogheads were driven from Echea, scattered across the continent. Some found refuge in Kobuk.
+The partnership ended two centuries ago, when the Echi massacred the Cogheads and drove the survivors out of Echea. They scattered across the continent, and some found refuge in Kobuk.
 
-Fifty years ago came the second genocide. Echea decided to finish what they'd started. Every Coghead within reach was hunted down and killed. The Echi don't talk about it. The sealed chambers and abandoned workshops in the Iri Mountains tell the story they'd prefer to forget.
+Fifty years ago Echea set out to finish the job, and its people hunted down and killed every Coghead within reach. The Echi don't talk about it. Sealed chambers and abandoned Coghead workshops can still be found in the Iri Mountains.
 
-The survivors in Kobuk are what remains. Perhaps three thousand goblins, maybe fewer—they don't share population figures with outsiders. They've had fifty years to dig in, build up, and prepare for the day Echea decides to try again.
+The Cogheads in Kobuk are the ones who are left. There are perhaps three thousand of them, maybe fewer, and they don't share the figure with outsiders. They have spent the fifty years since digging in and preparing for Echea to try again.
 
-#### Geography
+### Geography
 
-Kobuk occupies a stretch of the Wurmspine roughly thirty miles north to south, characterized by steep-sided valleys, narrow passes, and peaks that reach above the treeline. The surface appears inhospitable—bare rock, thin soil, little vegetation—but this is by design. The Cogheads have made the surface deliberately uninviting, concentrating their civilization underground.
+Kobuk covers a stretch of the Wurmspine roughly thirty miles from north to south. Its valleys are steep-sided, its passes are narrow, and its peaks rise above the treeline. The surface is bare rock and thin soil with little growing on it. The Cogheads have deliberately made it look even less inviting, and they keep nearly everything they have underground.
 
-The northern border with the Hellion Hills is marked by increasing volcanic activity and rising temperatures. The Cogheads maintain watch-posts there, monitoring both the natural hazards and any approach from the north.
+Toward the Hellion Hills in the north, the ground grows hotter and more volcanic. The Cogheads keep watch-posts along that border to monitor the volcanic hazards and anyone approaching. To the northeast is the Guiles, a forest that misleads the senses of anyone who enters it.
 
-To the east lies more Wurmspine territory, eventually leading to Tarkhon-aligned lands. To the west, the mountains give way to the Westwilds and Twaan Forest territory. The southern border descends into the Hills to Nowhere—remote highlands that provide buffer space but little else.
+East of the mountains is the Desert of One Million Shards, and to the west is the dry grassland of the Steppe of Aziirn. In the south, Kobuk descends into the Hills to Nowhere, remote highlands that are useful to the Cogheads only as a buffer. The Wurmspine continues beyond them and eventually reaches Tarkhon-aligned lands.
 
-#### The Warrens
+### The Warrens
 
-Beneath Kobuk's surface lies the Coghead civilization: a network of tunnels, chambers, and underground halls collectively called the Warrens. This is where the goblins live, work, and build.
+The Cogheads call their network of tunnels and underground halls the Warrens. It has four kinds of district.
 
-The Warrens are divided into functional districts:
+#### The forges
 
-The forges are where the surviving craft is kept alive: Aether drawn from the air and fixed, grafts cut and fitted into flesh, star-metal worked, and the relics of the lost age kept in repair. They run constantly, powered by geothermal vents tapped from the Wurmspine's volcanic roots. The heat from the Hellion Hills to the north provides additional energy.
+In the forges, the Cogheads draw Aether from the air and fix it for use, cut grafts and fit them into flesh, work star-metal, and repair the relics they have kept from the lost age. The forges never shut down. They run on geothermal vents tapped from the volcanic roots of the Wurmspine, with additional heat from the Hellion Hills.
 
-**The Sanctums**: Living quarters, organized by extended family groups. Space is tight but efficiently used—the Cogheads have had generations to optimize underground living.
+#### The Sanctums
 
-**The Vaults**: Storage for food, water, materials, and the graft-work and salvaged relics the Cogheads consider too dangerous or valuable to keep in active use. Access is tightly controlled.
+The Sanctums are the living quarters, where each extended family has its own section. Space is tight, but the Cogheads have had generations to learn how to use it well.
 
-**The Deeps**: Tunnels that extend far below the main Warrens, into rock that predates the Wurmspine. The Cogheads mine here, extracting metals and minerals for their forges. They've found other things in the Deeps as well—old ruins, strange crystals, sealed chambers they've chosen not to open.
+#### The Vaults
 
-#### Griznak's Heart
+The Vaults hold food, water, and materials. They also hold graft-work and salvaged relics that the Cogheads consider too dangerous or too valuable to keep in use. Few people are allowed in.
 
-At the center of the Warrens lies Griznak's Heart—the Cogheads' capital and their most heavily defended position. Named for the chieftain who led the first refugees to Kobuk, the Heart is a vast natural cavern expanded over generations into a functioning city.
+#### The Deeps
 
-##### The Reliquary
+The Deeps are mining tunnels that run far below the rest of the Warrens, into rock older than the Wurmspine itself. The metals and minerals for the forges come from here. The miners have also found old ruins, strange crystals, and sealed chambers that the Cogheads have chosen not to open.
 
-Unlike the dispersed forges throughout the Warrens, Griznak's Heart holds what the Cogheads keep closest: the largest relics carried out of the lost age, graftings too dangerous to attempt near living quarters, and the archive of the surviving craft itself, the patterns and workings rescued from the genocides. It is the whole inherited art in one place, held by a line small enough that its loss would end the craft.
+### Griznak's Heart
 
-The centerpiece is the Perpetual Engine, a relic out of the lost age that the Cogheads have kept running since their arrival and that none of them can fully read. Some say it drives the Warrens' ventilation. Others claim it is a weapon, primed and waiting. The Cogheads do not explain, and outsiders never get close enough to examine it.
+Griznak's Heart is the Cogheads' capital, at the center of the Warrens. It is named for the chieftain who led the first refugees to Kobuk. The city fills a vast natural cavern that the Cogheads have been enlarging for generations, and it is the most heavily defended place they have.
 
-##### Governance
+#### The Reliquary
 
-The Heart serves as the seat of Kobuk's Keepers of the Craft, the master-grafters who make decisions for the community. Meetings are contentious, technical, and conducted in a dialect of Goblin so thick with the cant of grafting and aether-work that even fluent speakers struggle to follow.
+The Reliquary holds the largest relics the Cogheads carried out of the lost age, and it is where they attempt grafts too dangerous to try near living quarters. It also holds the archive of their craft, with all the patterns and workings they saved from the genocides. So few Cogheads know the craft that losing them and the archive would end it.
 
-The Keepers do not rule so much as coordinate. Coghead society runs on skill and reputation; their authority extends only as far as their collective competence justifies. Bad decisions get overturned. A master of the craft gets listened to. It is messy, but it has kept them alive.
+The centerpiece of the Reliquary is the Perpetual Engine, a relic from the lost age that has been running since the Cogheads arrived. They keep it going, though none of them fully understands it. Outsiders have two guesses about what it does: that it drives the ventilation for the Warrens, or that it is a weapon ready to be fired. The Cogheads won't say, and they never let outsiders close enough to examine it.
 
-##### Defenses
+#### Governance
 
-If Kobuk ever falls, Griznak's Heart will be the last holdout. The approaches are trapped, fortified, and designed to collapse on command. The Cogheads have spent fifty years preparing for a siege they expect will eventually come. Every tunnel can become a chokepoint. Every working can become a weapon. The Heart will not fall easily, and taking it will cost more than it's worth.
+The Keepers of the Craft, a council of master-grafters, make decisions for Kobuk and meet in the Heart. Their meetings are technical and full of argument. They speak a dialect of Goblin with so many terms from grafting and Aether-work that even fluent speakers of Goblin struggle to follow.
 
-#### Relations
+The Keepers mostly coordinate. Cogheads respect skill and reputation, so a master of the craft is listened to, and the Keepers have authority only while they show good judgment. When they make a bad decision, the community overturns it. The system is messy, but it has kept the Cogheads alive.
 
-**With Echea**: Pure, cold hatred. The Cogheads remember both genocides in detail, preserved in their archives and taught to every child. They expect a third attempt and have spent fifty years preparing for it.
+#### Defenses
 
-**With Tarkhon**: Cautious trade. The empire values Coghead star-metal work; the Cogheads value imperial gold and the buffer of Tarkhon-aligned territories between themselves and Echea. Neither side trusts the other, but both benefit.
+The Cogheads plan to make their last stand in the Heart if the rest of Kobuk falls. The approaches are fortified and trapped, and they can be collapsed on command. Every tunnel can be held as a chokepoint, and the Cogheads are ready to use anything they have made as a weapon. After fifty years of preparing for a siege, they mean to make the Heart cost more to take than it is worth.
 
-**With the Twaan**: Practical cooperation. The Twaan Forests border Kobuk to the west, and both peoples share a suspicion of outsiders. They trade occasionally—fire-wood for star-metal tools—and respect each other's boundaries.
+### Relations
 
-**With the Hellion Hills**: The Cogheads monitor the hills carefully. They hire out as guides when the price is right, but they don't claim the territory. The fire ley line makes it too unstable, and Hermelia's Lair still radiates danger. Better to watch from a distance.
+#### Echea
 
-#### What Travelers Should Know
+The Cogheads hate Echea. Their archives record both genocides in detail, and every child is taught what happened.
 
-- The surface of Kobuk is unwelcoming by design. The Cogheads want visitors to feel uncomfortable.
-- Entry to the Warrens requires permission from the watch-posts. Attempting to find your own way in is treated as hostile action.
-- Trade happens at designated surface markets, not in the Warrens themselves. The Cogheads bring goods up; buyers don't go down.
-- Don't mention Echea. Don't ask about the genocides. Don't suggest the Cogheads should "move on" or "forgive." The wounds are fresh, and the Cogheads have long memories.
-- Star-metal goods are available but expensive. The Cogheads set prices; negotiation is limited. Take it or leave it.
+#### Tarkhon
+
+Kobuk and the Tarkhon Empire trade cautiously. The empire wants Coghead star-metal work. The Cogheads want imperial gold, and they like having Tarkhon-aligned territory between themselves and Echea. Neither side trusts the other.
+
+#### The Twaan
+
+The Twaan Forests lie to the north, beyond the Guiles. The Twaan are as suspicious of outsiders as the Cogheads are, and the two peoples respect each other's boundaries. Occasionally they trade, exchanging Twaan fire-wood, a timber that doesn't burn, for star-metal tools.
+
+#### The Hellion Hills
+
+The Cogheads hire out as guides through the Hellion Hills when the price is right. They don't claim the hills as territory, because the fire ley line makes the ground too unstable and Hermelia's Lair, the ruined home of a fire mage, is still dangerous. They watch the hills carefully from their own side of the border.
+
+### What travelers should know
+
+Nobody enters the Warrens without permission from the watch-posts. The Cogheads treat anyone looking for their own way in as an attacker.
+
+Trade happens at designated markets on the surface. The Cogheads bring the goods up, and buyers don't go down. Star-metal goods are available but expensive. The Cogheads set the prices and leave little room to negotiate.
+
+Don't mention Echea or ask about the genocides, and don't suggest that the Cogheads should "move on" or "forgive." The Cogheads have long memories, and the last genocide was only fifty years ago.
+
+<!-- author-notes -->
+- Borders corrected against the painted map in the prose pass. The page had "more Wurmspine territory" to the east and "the Westwilds and Twaan Forest territory" to the west. The map shows the Desert of One Million Shards (486) to the east, the Steppe of Aziirn to the west, and the Twaan forest of Zlyverth Korn to the north, beyond the Guiles (1164). The Wurmspine continues south from Kobuk, toward Tarkhon's frontier.
+- Unsettled: the page gives Kobuk as roughly thirty miles north to south. At 8 miles per pin unit, the Hellion Hills pin is about 107 miles north of the Kobuk pin and the Hills to Nowhere pin about 72 miles south.
+- Unsettled: `race-goblin-coghead` says the Cogheads moved into a vast hollowed-out work left from the older age. This page says they expanded natural caves and old mining tunnels.
+- Unsettled: what the Perpetual Engine does, and what is in the sealed chambers of the Deeps, have no recorded answer.
