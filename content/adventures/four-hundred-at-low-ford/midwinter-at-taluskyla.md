@@ -17,7 +17,7 @@ The houses are empty because it has happened here before. In the spring of 3375 
 Four people matter here:
 
 - **Captain [[person-lucerin-santori|Lucerin Santori]]** commands the garrison. She wants to take her soldiers home. She carries out written orders, even ones she knows are unlawful, until somebody hands her another paper. "I have an order. Do you have anything I can put on top of it?" "I know all their names. I would like to go on knowing all their names."
-- **Dagrun Hølmar** is forewoman of the chain-works, sixty and loud. She wants three cold furnaces lit. She keeps the key to every empty house, each with its owner's name on a tag. "You can sleep in it. You can't have it. That's Marn's house, and you'll wipe your feet."
+- **Dagrun Hølmar** is forewoman of the chain-works, sixty and loud. She wants three cold furnaces lit. She keeps the key to every empty house, each with its owner's name on a tag. "You can sleep in it. You can't have it. That's Hrold's house, and you'll wipe your feet."
 - **[[person-renaro-tovellin|Renaro Tovellin]]** is the young magistrate who brings the terms from [[478|Rathscar]]. He wants a text that is fair and says what it means. "Show me the word you object to. Not the sentence, the word."
 - **Pavrin Dellori** is a soldier of nineteen who writes a clear hand, so he has to write the list. He hates it. "I only write what they say. Please spell it for me."
 
@@ -191,7 +191,7 @@ Ask the players for a plan, and let the households carry it out. Any two of thes
 - **A line that holds.** Nornak and the soldiers stand together at the gate. Sigrak asks to be the last one through it, and to be the one who decides when it shuts.
 - **Boats.** The old, the sick and the youngest go out into the bay and wait there with blankets.
 
-Play it as three moments: the last people coming up the hill, the pack reaching the chain, and the gate. At each, show one thing going wrong and ask what the players do about it. If a plan fails, the pack gets into the lower street and people fall back one row of houses. Buildings can be lost. No one dies whom the players have been told nothing about.
+Play it as three moments: the last people coming up the hill, the pack reaching the chain, and the gate. At each, show one thing going wrong and ask what the players do about it. If a plan fails, the pack gets into the lower street and people fall back one row of houses. Buildings can be lost. If a named person is about to be caught, say so and give the players a chance to act before anything happens to them.
 
 #### The warden's chain
 
