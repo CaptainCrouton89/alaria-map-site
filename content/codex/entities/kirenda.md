@@ -11,7 +11,7 @@ relations:
 review:
   aiWritten: true
 ---
-The hunters of Kirenda, a town on the forest road beside the Nutenze River, share every elephant by one rule. The tusk that touches the ground first belongs to the town, and the other belongs to the hunter who killed the animal. The town's tusks pay for clearing fallen trees off the road.
+The hunters of Kirenda, a town on the forest road beside the [[manual-mphbpa2x-cdeg3|Nutenze]] River, share every elephant by one rule. The tusk that touches the ground first belongs to the town, and the other belongs to the hunter who killed the animal. The town's tusks pay for clearing fallen trees off the road.
 
 Yesterday an old bull with a spear in it ran into the river and died in midstream. Tumwine, whose spear it was, says that neither tusk has touched the ground and both are his. He has two helpers to pay and has to replace a canoe that the bull smashed. Bazira, the headwoman, says that the riverbed is ground. The lower tusk is resting on it, and she wants that one.
 

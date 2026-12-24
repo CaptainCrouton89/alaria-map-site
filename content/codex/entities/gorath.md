@@ -50,9 +50,9 @@ The wars leave few soldiers for anything else. Gorath is fighting Nashua in the 
 
 Gorath's civilization follows its rivers. The jungle is too dense and too quick to reclaim cleared land for overland travel at scale; everything moves by water.
 
-The Lucenia is Gorath's spine, flowing south from the Myjornis Mountains through the heart of the Jungles of Titania before emptying into the Divinity Passage at the coast. This is the empire's primary artery: the route connecting the northern frontier to the coastal ports, the highway for troops moving to the Nashua front, and the conduit for most of Gorath's internal trade. The river is navigable for most of its length, though rapids in the upper reaches require portage during the dry season.
+The Lucenia is Gorath's spine, flowing south from the Myjornis Mountains through the heart of the Jungles of Titania before emptying into the Divinity Passage at the coast. This is the empire's primary artery: the route connecting the northern frontier to the coastal ports, the highway for troops moving to the Nashua front, and the conduit for most of Gorath's internal trade. The river is navigable for most of its length, though in the Dry the upper reaches are so shallow that oxen have to drag loaded boats over the bars.
 
-The Droaz runs roughly parallel, further east, draining the Purlin Hills and central Jungles of Titania. The Droaz valley is Gorath's logging heartland; the great bloodwood and ironwood groves that supply the empire's construction and export industries cluster along its banks. Log rafts float downstream to coastal mills and export docks.
+The Droaz runs roughly parallel, further east, coming down from the [[2870|Cloud Mountains]] along the eastern side of the Jungles of Titania. The Droaz valley is Gorath's logging heartland; the great bloodwood and ironwood groves that supply the empire's construction and export industries cluster along its banks. Log rafts float downstream to coastal mills and export docks.
 
 The Torga drains the southeastern jungle between the Bata Nujo and Deserted Hills, and reaches the sea at Ageito, on the southern coast. Its lowest stretch, below Aviz, is called the Sharma River. The youngest of Gorath's river corridors, the Torga valley has been actively settled over the past three generations as the empire pushes toward Nashua. It carries heavy military traffic alongside colonial barges and commerce.
 
@@ -84,3 +84,5 @@ The jungle sustains Gorath: its timber, its exotic resources, its very identity 
 - The map letters the lowest stretch of the Torga as the Sharma River and brings it to the sea at Ageito. The page used to end it near the eastern coast.
 
 - The treaty with northern Tamadrez, and the wars that keep Gorath from invading it, come from Silas's own notes (`Tamadrez` and `Gorath`).
+- The Droaz used to drain the Purlin Hills. The map paints no stream from those hills and brings the river from the Cloud Mountains.
+- The upper Lucenia used to have rapids with a portage. The map letters none there, and `grada` and `lucenia-river` have shallows.
