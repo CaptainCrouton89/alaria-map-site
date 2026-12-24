@@ -1,0 +1,11 @@
+- mazbrik-river (110 words): from the mountains above Charrud through Hedroscobb and Shazuihn to the Grand Tolkarsus just above Tryx Lake; ford at Brod Chokri, deep water at Irrakh; no trade goes its whole length because the two states are at war
+- skelrog-river (105): two streams meet at Kulzubag; bridge at Mugnagkon, boats up to Qummog, foreigners row to Gor Rogril; ends in Phyndarr Sound
+- mindivrard (100): from Daplock to the Mazbrik at Irrakh; the way between the Wurn Mountains and Shazuihn, for raiders and for herders
+- shackle-river (55): nomads shackle their horses' forelegs when they camp on it, because horses bolt at the smell of boar
+- shaluw-river (50): hot springs in the Fireknife keep its upper part from freezing; meets the Shackles at the forest edge
+- phringindorg-river (45): banks below Lishniard are boar wallows, clean water and firm ground are above the town
+- suet-creek (45): clear, while the Mazbrik is cloudy with clay from Charrud; Ozakh carts its drinking water from it
+- nazaruhdum-river (60): boats on the upper part, carts below Hebbythus, where it is shallow
+- wurm-tooth-mountain (50): soft black rock that crumbles in frost; its stream carries the grit north to become the black mud of Relgrazil
+- suet-mountain (45): snow lies in its gullies into summer, white streaks in dark rock like fat in meat
+- suet-mtn (20): second pin of the same mountain, points to suet-mountain
