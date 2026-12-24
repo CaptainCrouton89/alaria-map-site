@@ -35,9 +35,9 @@ Gorath is a military republic that elects its emperors from among its successful
 
 #### Tamadrez and Pesalolo
 
-Pesalolo is a large island in the far south, across the Sea of Selagos from the mainland. Gorath runs the Slaver's Coast along its southern shore and takes Drasnian dwarves from there. Three centuries as the main commodity of the Shacklands have shaped every part of Drasnian society on the island.
+Pesalolo is a large island in the far south, across the Sea of Selagos from the mainland. The country of Tamadrez covers all of it, and the Freedom Mountains divide its north from its south. Gorath runs the Slaver's Coast along its southern shore and takes Drasnian dwarves from there. Three centuries as the main commodity of the Shacklands have shaped every part of Drasnian society on the island.
 
-Tamadrez, the northern half, is independent in name. It stays that way by cooperating: it hands over a levy of its own people each season and sends supplies for the slave ships over the mountains, because the dragon Agtakkeri keeps the fleet out of northern waters. The threat of Gorath's army keeps it obedient. The arrangement will last for as long as Gorath finds it more profitable than conquering the north outright.
+Northern Tamadrez is independent in name. It stays that way by cooperating: it hands over a levy of its own people each season and sends supplies for the slave ships over the mountains, because the dragon Agtakkeri keeps the fleet out of northern waters. The threat of Gorath's army keeps it obedient. The arrangement will last for as long as Gorath finds it more profitable than conquering the north outright.
 
 #### Kyagos
 
@@ -90,9 +90,9 @@ Facts changed in the prose pass, to agree with the member pages:
 
 - The map shows land running from Lethos through the Sherivreen Jungle and Jungula Serpentine into Kyagos, as the original description of a peninsula implied. The four city-states and the destruction of Syvlius follow kyagos.md and syvlius.md.
 - The painted map and the sea entries name the waters around Pesalolo the Sea of Selagos and the Gindrik Sea, previously written here as Selegos and Cindrak.
-- Tamadrez was said to cover all of Pesalolo and to be the source of the dwarves. tamadrez.md and pesalolo.md make it the northern half only. The Drasnian extraction is Gorath's, on the southern Slaver's Coast.
+- Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. Do not cut it back to the northern half. The Drasnian extraction is Gorath's, on the southern Slaver's Coast. The seasonal levy comes from the north.
 - Nashua was listed as north of Gorath as well as east. gorath.md and nashua.md put it to the east.
 
 - Shykasas and Lyoki Ingi Ingi lie inside the region but take no part in the slave trade, as their own pages say.
 - The Jungles of Titania used to lie between the Lucenia and the Droaz. The map letters them on both sides of the Lucenia, so settlement is now along the two rivers.
-- Tamadrez's supplies go overland, as on `tamadrez`.
+- The north's supplies go overland, as on `tamadrez`.

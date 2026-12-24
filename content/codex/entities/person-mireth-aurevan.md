@@ -12,7 +12,7 @@ relations:
 ---
 Mireth Aurevan escaped Gorath the way the empire swears no one survives: west, on foot, alone, through the Moon Wilds. She was not the first slave to try the jungle. She was the first to come out the far side, on the empty west coast, mark the way she had gone, and then walk back to the edge of it to wait for the next runaway. The network that grew from that one decision is the Moon Road, and she runs it. The first people she brought through stayed on that coast.
 
-She built it on a hard rule: no one is allowed to know enough to give it all away. A conductor knows the leg they work and the two people they hand to, and nothing past that. Mireth herself is the only one who holds the whole shape of it, and she keeps moving, between the camps of Pesalolo and the quays of Tamadrez and the last clearing before the Wilds, so that there is never a single room you can raid to end her. Most of the dwarves the Road has freed have never seen her face. That was always the point.
+She built it on a hard rule: no one is allowed to know enough to give it all away. A conductor knows the leg they work and the two people they hand to, and nothing past that. Mireth herself is the only one who holds the whole shape of it, and she keeps moving, between the camps behind the Slaver's Coast and the quays of northern Tamadrez and the last clearing before the Wilds, so that there is never a single room you can raid to end her. Most of the dwarves the Road has freed have never seen her face. That was always the point.
 
 > They ask whether I was not afraid of the Vexlings. I tell them the Vexlings never owned me. You learn fast out there which things want you dead and which things only want you gone. Gorath wanted me dead. The Wilds only ever wanted me to leave them be.
 > — Mireth Aurevan
@@ -24,3 +24,4 @@ What is unsettling her now is not Gorath. It is the gold. The Road outgrew what 
 - Coined name follows onomastics-dwarf.md Latin-smoothed branch (Aurevan: Aur-/Aureum + -an clan terminal). Collision grep clean. Provisional per plan §6.
 - Edge authored via CLI: memberOf → faction-the-moon-road (one direction; reverse computed). No within, no originatedIn (person rule, plan §2). No deferred edges.
 - She came out on the west coast of the Wilds, and the first people she brought out settled there. Do not name the village or give its position on this page (tovekum).
+- Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. Do not cut it back to the northern half.

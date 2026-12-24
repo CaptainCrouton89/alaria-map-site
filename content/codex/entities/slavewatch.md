@@ -15,7 +15,7 @@ Slavewatch is a Gorathi fortress carved into the central Freedom Mountains, over
 
 ### Purpose
 
-Slavewatch's official orders are to monitor the passes between Tamadrez and the Slaver's Coast, and to intercept escaped slaves trying to flee through the highlands. It reports escape network activity to the Gorathi authorities. The garrison gives Gorath a permanent military presence in the mountains on the border of Tamadrez.
+Slavewatch's official orders are to monitor the passes between northern Tamadrez and the Slaver's Coast, and to intercept escaped slaves trying to flee through the highlands. It reports escape network activity to the Gorathi authorities. The garrison gives Gorath a permanent military presence in the mountains that divide Tamadrez.
 
 The garrison does carry out these orders, but inconsistently, and it can be paid to ignore them.
 
@@ -80,9 +80,9 @@ Set this adventure during the investigation that exposed Volso to the emperor. V
 The commander has kept records of every bribe, every favor, and every Gorathi official who took money to ignore what Slavewatch really does. If he dies, those records go public. Someone wants to find and destroy them before that happens.
 
 <!-- author-notes -->
-Fact changed in the prose pass: "Purpose" used to say the passes connect "north and south Tamadrez." Tamadrez is only the northern side of Pesalolo; the passes cross from it to the Slaver's Coast (pesalolo.md, person-kassander-volso.md).
+Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. The passes cross from its north to the Slaver's Coast. Do not cut it back to the northern half.
 
-Slavewatch stands in the Freedom Mountains between the two coasts, not deep inside Tamadrez (the-freedom-mountains, tamadrez). The emperor's suspicion predates the proof Velisca brought him (person-veramus, person-velisca). The spy hook takes place on her mission, before she reports back.
+Slavewatch stands in the Freedom Mountains between the two coasts of Tamadrez (the-freedom-mountains, tamadrez). The emperor's suspicion predates the proof Velisca brought him (person-veramus, person-velisca). The spy hook takes place on her mission, before she reports back.
 
 The navigation fee buys cover for contraband. The garrison does not know that escaped slaves use the same gaps (person-kishuntar, tamadrez).
 

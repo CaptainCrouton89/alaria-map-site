@@ -24,7 +24,7 @@ The Gorathi took the hammer and left everything else on the anvil. They render t
 > The hammer does not ask the iron's leave. It falls, and where it falls a shape is born that the iron could never have found alone. So with peoples. So with Gorath. We are the hand that wields the world's own hammer.
 > — from the catechism of the March, recited at the consecration of a legion
 
-The irony sits at the center of the faith and the faith cannot see it. Gorath's slave provinces are worked by Drasnian dwarves, taken out of Tamadrez and off the Pesalolo coast in their thousands, and the Drasnian are Krondeum's people. The empire enslaves the very folk whose daemon it made its war-patron, and it sets those slaves to the forge under chaplains who pray to a Hammerlord the slaves would not recognize. Master and slave bend to the same daemon across the same anvil and call him two different gods.
+The irony sits at the center of the faith and the faith cannot see it. Gorath's slave provinces are worked by Drasnian dwarves, taken off the Slaver's Coast of Tamadrez in their thousands, and the Drasnian are Krondeum's people. The empire enslaves the very folk whose daemon it made its war-patron, and it sets those slaves to the forge under chaplains who pray to a Hammerlord the slaves would not recognize. Master and slave bend to the same daemon across the same anvil and call him two different gods.
 
 ### The hardliners
 
@@ -46,3 +46,5 @@ Canon leaned on: daemon-krondeum.md (pan-dwarf forge patron; rite = presentation
 §4 backlink added: Olivar named in the final paragraph as "the chaplain lost to the Moon Wilds" (originating ref in W1's person-olivar; memberOf edge authored on Olivar's file, not here).
 
 Edges authored FROM this file: worships → daemon-krondeum (note: imperial-martial reinterpretation of the dwarven forge/hammer daemon). The four priests' memberOf edges are authored on THEIR files (reverse computed); Serel→allyOf→Brunna authored on Serel.
+
+- Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. Do not cut it back to the northern half.
