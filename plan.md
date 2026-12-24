@@ -1,0 +1,17 @@
+# Plan for wanderlands
+- tratlin-river (60 words): two headstreams meet at the edge of Korgül; the north one leads to Melway Pass, the south one to the Valley of the Witches
+- penor-syalki (50): Kadrokan herders burn the old grass each dry season; outer trees on the south edge are a thick-barked kind that survives it
+- ulya-lake (45): headwater of the Tuitheen; Dead Claw hunters catch trout by hand at the outflow
+- shyondori (50): river with a small lake in Luendrokrül; stone landing with mooring posts left by the forest's vanished people
+- shavrin-river (45): brings driftwood out to the settlements on the lower Eagerli, who do not go into Luendrokrül for firewood
+- sallow-hills (45): pale yellow soil; ships going south down the western channel of Deadloop keep them to starboard as far as Pyadrov
+- eshire-moors (90): scavengers cross them to the Troughs; the rain-fed bog pools are the only safe water, since Donclik Sound is cursed
+- krinea-mikea (45): marsh and wet woodland; Wispen cut willow rods for the hoops of their wagon covers
+- argum-hills (45): stone sheepfolds of the abandoned fishing villages, still the best shelter from the wind
+- snakefoot-hills (45): named for a lizard with legs so small that it looks like a snake
+- karik-hills (50): expeditions on foot leave mules and spare food here, because the three safe days on the peninsula are counted from their north end
+- shondy-river (75): course; wagon fords; the tide brings cursed inlet water up the last few miles
+- kelfretes-lake (45): Wispen caravans wash the silk wrappings of their wagons in it
+- bluiron-lake (50): blue iron earth in the shore mud, white until it meets the air; Grendel dwarves paint wagons with it
+- ptaurus (55): the river that people coming over Fool's Pass follow north to stay out of the dragon's forest
+- kelfretes (100): longest river of the Wanderlands, course; Wispen go no higher than the edge of Bysal Emmus
