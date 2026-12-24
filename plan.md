@@ -1,0 +1,16 @@
+# Plan: kyagos (10 towns)
+
+| Town | Why it is there | Kind | Particular fact | Problem |
+|---|---|---|---|---|
+| Eleza | ore mill on the Atvar river, 20 miles above Vassum on the mountain road | problem | Sylthik refugees from burned Syvlius sleep in the ore sheds and outnumber the townspeople | the refugees saw what their own slaves did and want the mill's Drasnian slaves chained or sold away; the mill owner cannot run the mill without them; the slaves' foreman offers to stay, work for wages and help guard the town if they are freed |
+| Kilum | fort town on a mountain stream, end of the footpath from Tekos; bears the Kuru raids | problem | commoners here have fought more than Tekos's army and have no rank scars to show for it | Tekos orders the militia to guard its own walls, promises each fighter a scar of rank, and offers soldiers who have never fought Kuru in exchange. The captain refuses, the young fighters want the scar, the headman fears being called a traitor |
+| Chikowe | northernmost Mudzwiti goblin village; painted in Lyoki Ingi Ingi, not Kyagos | problem | outsiders are met in a clearing and never enter the village | forty escaped Drasnian miners may settle if they dig the king's tomb and never leave; they will dig but insist on being free to go; the king makes no exceptions and his chief rider wants them driven out |
+| Shaz | stop on the road from Vassum to Syvlius, with a walled caravan yard | lasting | since the guards left, whichever party arrives first each day holds the gate key until the next morning, whoever they are | none: Vassum's agents, Dead Moon patrols and freed slaves race one another to it |
+| Tissen | Vassum's naval outpost at a river mouth; a punishment posting | lasting | a sailor's sentence ends when he captures a pirate or smuggler, so the commander credits every capture to her worst sailors and keeps the good ones | none: everybody knows, and the good sailors have stopped trying hard |
+| Sygosa | Sy's seaport at the mouth of the Sygum | lasting | visitors' silver is weighed when they land, and they may not leave with more, because Sy needs it for weapons against the werewolves | none: captains have to spend their earnings on cargo before sailing, and the warehouses charge accordingly |
+| Eko | fishing village on the river 43 miles above Tissen, whose flat-bottomed boats work the pirate coast | lasting | boats escape pirates by crossing sandbars and sleep on top of them at low tide | none: Vassum wants a chart of the shoals, and Eko refuses because tax collectors would follow |
+| Eiv | lake shore 15 miles west of ruined Syvlius | short | the nobles' gilded pleasure boats were moored here, and the people who stayed fish from them | none |
+| Lus | where the river road ends in the jungle; trades with everybody | short | all silver is locked away on arrival, so the wolves that raid other river towns leave this one alone | none |
+| Istriv | independent village at the mouth of the river below Viper Rapids | short | water serpents drive fish into the shallows, and the villagers net the other side of the shoal | none |
+
+Region: Chikowe changes from Kyagos (3206) to Lyoki Ingi Ingi (3260). The painted map and the Lyoki Ingi Ingi page both put it there.
