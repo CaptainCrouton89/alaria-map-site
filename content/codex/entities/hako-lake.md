@@ -2,7 +2,7 @@
 id: "4427"
 name: "Hakö Lake"
 entityType: water
-blurb: "A clear, cold lake in the northeastern interior, Hakö is Roule's largest freshwater body and the source of the Hanli River."
+blurb: "A clear, cold and very deep lake in Roule's northeastern interior, sacred to the people who lived there before the halflings."
 coordinates: [101, 383]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L677"]
@@ -14,6 +14,11 @@ review:
   action: keep
   notes: "Hako Lake: NE interior largest freshwater, source of Hanli River. Coord [101,383] matches N interior. Consistent."
 ---
-A clear, cold lake in the northeastern interior, Hakö is Roule's largest freshwater body and the source of the Hanli River. Fishing villages dot its shores, and wealthy halflings maintain summer estates on the southern bank where the views are best. The lake is deep—deeper than anyone has successfully measured—and local folklore holds that something lives at the bottom.
+Hakö is a clear, cold lake in Roule's northeastern interior. Fishing villages dot its shores, and wealthy halflings keep summer estates on the southern bank, where the views are best. Every attempt to measure the lake's depth has failed to find the bottom. Local folklore holds that something lives down there.
 
-The previous inhabitants considered Hakö sacred. Roulean developers have found carved stones on the lakebed during construction projects, which are quietly disposed of. A ruined temple complex on the eastern shore has been converted into a fashionable resort, its original purpose carefully unmentioned.
+The humans who lived in Roule before the halflings arrived held Hakö sacred. Roulean developers have found carved stones on the lakebed during construction projects, and they quietly dispose of them. On the eastern shore, a ruined temple complex has been converted into a fashionable resort. The resort does not mention what the buildings were originally for.
+
+<!-- author-notes -->
+Map corrections: this page used to call Hakö the source of the Hanli River and Roule's largest freshwater body. The painted map draws no river touching Hakö. It draws the Hanli running from the edge of the Murderwood at Tezina northwest past Gevenlik to the inlet by Kabilcuz. It also draws Hakö smaller than Ezcelmez Lake. Both claims were removed. Hakö is still the deeper of the two lakes, as the Ezcelmez page says.
+
+Open: no page records what lives at the bottom of the lake.
