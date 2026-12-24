@@ -2,7 +2,7 @@
 title: "Introduction: What the game master needs to know"
 position: 0
 summary: "What the campaign is about, how the evenings fit together, and what is really going on."
-visits: []
+visits: ["864", "529", loc-low-ford, creature-silvertongue, manual-mph6lkdy-1aurb, person-vekka-gromgar, "457", goza, person-aldina-corveri, manual-mphr471a-m34fc, "884", person-zadrik-gradmar, manual-mph6lst7-r196z, person-vendmar, manual-mph6m4h9-gkhng, "477"]
 ---
 
 This chapter and the next two are for the game master. They give away every secret in the campaign. Players should stop at the summary on the campaign's front page.

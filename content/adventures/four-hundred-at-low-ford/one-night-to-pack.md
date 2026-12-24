@@ -3,7 +3,7 @@ title: "Evening 1: One night to pack"
 position: 10
 summary: "A relief cart reaches the camp at dusk, and by morning the whole camp has to be across the river."
 playtime: "One evening of 3–4 hours"
-visits: []
+visits: [loc-low-ford, manual-mph6lkdy-1aurb, "529", person-stigga-rundgar, person-grenna-strundak, person-orrik-torgak, person-brannek-skardak, person-embrik-uldrak, person-vekka-gromgar, person-gruda-kolvar, person-sigrak-nornak, creature-silvertongue, loc-the-cleared-mile]
 ---
 
 The players bring a cart of flour to a refugee camp and expect to go home in the morning. A few hours later the town up the road has fallen, and about four hundred people have one night to pack and cross a river.

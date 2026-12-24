@@ -2,7 +2,7 @@
 title: "The eight households"
 position: 4
 summary: "One card for each household: its leader, what it wants and how it can help."
-visits: []
+visits: [race-dwarf-uline, person-stigga-rundgar, person-vekka-gromgar, person-orrik-torgak, person-brannek-skardak, person-grenna-strundak, person-embrik-uldrak, person-gruda-kolvar, person-sigrak-nornak]
 ---
 
 Copy the eight cards in this chapter for the players. Each has a part in quotation bars, which is the card itself, and a note for you underneath. Seven cards go on the table when the characters reach the ford. The Nornak card goes down when the people of Bustorp arrive.

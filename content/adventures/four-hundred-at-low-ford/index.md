@@ -9,8 +9,8 @@ playtime: "10 evenings of 3–4 hours"
 partyBand:
   size: "3–5 players"
   capability: seasoned
-anchors: [loc-low-ford, goza, manual-mph6lst7-r196z]
-visits: [loc-low-ford, goza, manual-mph6lst7-r196z, "864"]
+anchors: [loc-low-ford, goza, manual-mph6lst7-r196z, loc-gruvhak, manual-mph6l3k1-799a4, manual-mph6m4h9-gkhng, manual-mphr471a-m34fc]
+visits: [loc-low-ford, goza, manual-mph6lst7-r196z, loc-gruvhak, manual-mph6l3k1-799a4, manual-mph6m4h9-gkhng, manual-mphr471a-m34fc, "864"]
 themes: ["refugees", "journey", "negotiation", "community"]
 tags: ["campaign", "ubrik"]
 status: playtest

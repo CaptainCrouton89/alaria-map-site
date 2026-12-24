@@ -2,7 +2,7 @@
 title: "Running the camp"
 position: 2
 summary: "The three tracks, the jobs and the ten-minute turn that ends each evening."
-visits: []
+visits: [loc-low-ford]
 ---
 
 You need eight cards, three counters and [the camp sheet](/adventures/four-hundred-at-low-ford/camp-sheet). Leave all of it where the players can reach it. The camp is theirs to look after, so let them move the cards and counters themselves.
