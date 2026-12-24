@@ -14,6 +14,6 @@ review:
   action: keep
   notes: "On-theme; coords 268,241 sit at Azawahasi center, consistent with 'central region' hills + seasonal-camp meeting ground. Keep."
 ---
-The hills in the middle of Azawahasi have no name of their own. They are low and rolling, with flat grassland all around them. The Sharabha tribes who follow the herds use them for shelter when storms cross the plains, and hunters climb them to spot game. Their springs keep running through the hot season.
+The hills in the middle of Azawahasi have no name of their own. They are low and rolling, and they break up an otherwise flat grassland. The Sharabha tribes who follow the herds use them for shelter when storms cross the plains, and hunters climb them to spot game. Their springs keep running through the hot season.
 
-Several of the tribes' important seasonal camps are close together here, so tribes that spend most of the year apart meet in the hills at certain times. They trade news and arrange marriages. Disputes between tribes are settled here too.
+Several of the tribes' important seasonal camps are close together here, so different tribes meet in the hills at certain times of year. They trade news and arrange marriages. Disputes between tribes are settled here too.
