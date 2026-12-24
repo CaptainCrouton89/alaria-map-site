@@ -153,6 +153,7 @@ You know fragments of the language of truth. As an action, you may spend 5 HP to
 You gain the Beast Companion talent as a racial ability (it does not count towards the number of talents you have). Your companion is a dire wolf with the statistics of a warhorse but with a bite attack (1d8 damage) instead of hooves. If your wolf dies, you may spend a month in the tundra to bond with a new one. You have A2 on all checks related to wolves, canines, and tracking in snow. You are immune to the effects of extreme cold and suffer no penalties from snow, ice, or blizzard conditions.
 
 <!-- author-notes -->
+- Proposed in dylania: the Trakkozur hold the town at the southern edge of Eoga. The Eogans are Caerene elves. The binding beneath the Cascades of Ygg is settled independently.
 - The Aureum heritage line used to describe a living underground civilization. It now matches race-dwarf-aureum, where the sun-works are ruins and only scattered communities remain.
 - The Cendelle heritage line used to credit "millennia of planar exposure" for their traits. It now matches race-dwarf-cendelle, where a single tearing of a Celesté threshold made them.
 - The detail that the plague spreads through its laughter comes from era-lost-ages.

@@ -15,7 +15,7 @@ review:
 ---
 The Trakkozur look like a people the world left behind. They keep to the wet caverns under Eoga's southern reaches, dress in undyed leather and bone, and raise none of the glittering halls other dwarves are known for. Travelers who pass them on the Dylania toll-roads take them for a poor digging-clan, meaner than the meanest surface dwarf. The truth runs the other way. When the dwarven peoples were young the Trakkozur were the strongest of them all, and in the one thing that has ever mattered they still are. Their masterwork is just invisible. It is a prison, and it lies far below the Cascades of Ygg.
 
-On the surface the Trakkozur hold [[3051|Dylania]], a toll town at the southern edge of [[3046|Eoga]]. Travelers take them for the people of Eoga. The Eogans are Caerene elves who live hidden in the jungle to the north, and they are glad of the mistake, because it keeps anyone from looking for them. The Trakkozur do not correct it. They have also never told the elves that Hykravones, who destroyed the elves' old nation, is bound under the Cascades of Ygg, 18 miles from the nearest Eogan village.
+On the surface the Trakkozur hold [[3051|Dylania]], a toll town at the southern edge of [[3046|Eoga]]. Travelers take them for the people of Eoga. The Eogans are Caerene elves who live hidden in the jungle to the north, and they are glad of the mistake, because it keeps anyone from looking for them. The Trakkozur do not correct it. They have also never told the elves that Hykravones, who defeated the elves at the Last Line, is bound under the Cascades of Ygg, 18 miles from the nearest Eogan village.
 
 ### The making
 
