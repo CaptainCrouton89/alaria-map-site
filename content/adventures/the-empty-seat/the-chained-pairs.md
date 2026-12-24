@@ -12,15 +12,15 @@ Greenreach 22 to 24, 3376 SD. The place is [[3761|Mpehi]], and the bout is in th
 
 The first question is settled. Either Valdrossi guards are getting ready to stand on Awobiso's wharves, or Caterina's people are keeping them. Everybody in Mpehi knows the result, and they know the name the crowd gave the players in Kokotintin.
 
-On the 23rd, while the players are at sea, the debt grows. Take the three purses off before you read the total to them.
+On the 23rd, while the players are at sea, the debt grows. The table shows each paper if the players have paid nothing. Caterina and the Gattorini take off whatever they have been paid. The Valdrossi office gives a receipt and takes nothing off, so its paper says 280 marks even if the players handed over every purse.
 
-| Who holds the paper | What it stood at on the 1st | What it stands at on the 24th, before purses |
+| Who holds the paper | What it stood at at the start | What it says on the 24th, if nothing has been paid |
 |---|---|---|
 | Valdrossi | 240 marks | 280 marks |
 | Caterina | 240 marks | 240 marks |
 | Gattorini | 200 marks | 280 marks |
 
-A party that won all three bouts has earned 70 marks. The Valdrossi paper has grown by 40 in the same time. If nobody at the table has done this sum yet, Tarz'ik does it aloud on the ship, and then asks how many more bouts they think they have in them.
+A party that won all three bouts has earned 70 marks. The Valdrossi paper has grown by 40 in the same time, and the Gattorini paper by 80. If nobody at the table has done this sum yet, Tarz'ik does it aloud on the ship, and then asks how many more bouts they think they have in them.
 
 The holder of the paper chooses the players' side:
 
@@ -331,7 +331,7 @@ Refusing in the pit is different. If a character lays a palm down at the bell, a
 ## What to carry forward
 
 - **Question 2:** do the Marrovini debts fall due on the day Don Jacopo dies, or pass to the next patrón?
-- **The debt:** what the party still owes and to whom, after the 23rd, the purse and any payment. If they paid a Valdrossi paper, note that they have a receipt and the book does not show it.
+- **The debt:** what the paper says after the 23rd, who holds it, and what the party has paid. If they paid a Valdrossi paper, note that they have a receipt and the book does not show it.
 - **The fighters' word:** Sorelin (kept her secret or told it), Tally (the number), Nello (the refused yield) and Tarz'ik (carrying someone, or speaking for her). Any of them can still be neutral.
 - **Caterina** has met the players and knows about the 60,000 marks.
 - **Red's voices:** 9, unchanged. She was not in Mpehi.
