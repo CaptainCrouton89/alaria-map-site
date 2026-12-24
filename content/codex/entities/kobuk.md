@@ -2,7 +2,7 @@
 id: "1066"
 name: "Kobuk"
 entityType: region
-blurb: "A mountain territory in the central Wurmspine where the surviving Coghead goblins live underground and prepare for a third attack by Echea."
+blurb: "A mountain territory in the central Wurmspine where the surviving Coghead goblins live inside a hollowed-out machine and prepare for a third attack by Echea."
 coordinates: [194, 129]
 zoomLevel: 3
 tags: ["mountains", "wurmspine", "goblins", "cogheads", "geography"]
@@ -21,7 +21,7 @@ review:
 ---
 Kobuk is a mountain territory in the central Wurmspine, between the Hellion Hills to the north and the Hills to Nowhere to the south. The surviving Coghead goblins live here. They are refugees from two genocides carried out by the gnomes of Echea, and they expect a third attempt.
 
-The mountains are steep, easy to defend, and full of natural caves and old mining tunnels. The Cogheads have expanded these into a vast underground complex where they live, run their forges, and practice the craft they inherited from a lost age. That craft is a kind of fleshcraft: they cut augmentations into living bodies and power them with Aether.
+The mountains are steep, easy to defend, and full of natural caves and old mining tunnels. These lead down to a vast hollowed-out machine, which was left there by a lost age. The Cogheads did not build it and don't fully understand it. They live inside it, run their forges there, and practice the craft they inherited from the same age. That craft is a kind of fleshcraft: they cut augmentations into living bodies and power them with Aether.
 
 ### The Cogheads
 
@@ -43,7 +43,7 @@ East of the mountains is the Desert of One Million Shards, and to the west is th
 
 ### The Warrens
 
-The Cogheads call their network of tunnels and underground halls the Warrens. It lies under the middle of Kobuk and has four kinds of district.
+The Cogheads call their home the Warrens. The name covers the halls inside the machine and the caves and tunnels around it. The Warrens lie under the middle of Kobuk and have four kinds of district.
 
 #### The forges
 
@@ -63,7 +63,7 @@ The Deeps are mining tunnels that run far below the rest of the Warrens, into ro
 
 ### Griznak's Heart
 
-Griznak's Heart is the Cogheads' capital, at the center of the Warrens. It is named for the chieftain who led the first refugees to Kobuk. The city fills a vast natural cavern that the Cogheads have been enlarging for generations, and it is the most heavily defended place they have.
+Griznak's Heart is the Cogheads' capital, at the center of the Warrens. It is named for the chieftain who led the first refugees to Kobuk. The city fills the largest space inside the machine, which the Cogheads have been enlarging for generations, and it is the most heavily defended place they have.
 
 #### The Reliquary
 
@@ -110,7 +110,7 @@ Don't mention Echea or ask about the genocides, and don't suggest that the Coghe
 <!-- author-notes -->
 - Borders corrected against the painted map in the prose pass. The page had "more Wurmspine territory" to the east and "the Westwilds and Twaan Forest territory" to the west. The map shows the Desert of One Million Shards (486) to the east, the Steppe of Aziirn to the west, and the Twaan forest of Ziverth Korn to the north, beyond the Guiles (1164). The Wurmspine continues south from Kobuk, toward Tarkhon's frontier.
 - Size from the painted map: about 120 miles north to south and 70 across (was 30 miles long). The Warrens take up only the middle.
-- Unsettled: `race-goblin-coghead` says the Cogheads moved into a vast hollowed-out work left from the older age. This page says they expanded natural caves and old mining tunnels.
+- Silas's notes have the Cogheads living in a hollowed-out machine in Kobuk. The natural caves and old mining tunnels are the way into it. What the machine was for is left open.
 
 Possible answers: what the Perpetual Engine does
 
@@ -125,11 +125,3 @@ Possible answers: what is in the sealed chambers of the Deeps
 Workshops of the lost age, with grafted workers inside who are still alive and waiting for orders.
 
 A refuge sealed from the inside against the Blight of Arcanus. They raised a ward that cut the Ezz inside off from the rest of the world, but the Blight had already reached it. Everyone in the refuge is dead, and the Ezz behind the ward is still poisoned. It kills anyone who works Kethic, Faesong or Psywind magic there until the ward is broken.
-
-Possible answers: what Estrellus is (a city painted about 40 miles southeast of the Kobuk pin; its own page is empty)
-
-The surface market where outsiders come to buy star-metal.
-
-A lost-age city standing above the Deeps. The Cogheads mine it for relics and keep outsiders away.
-
-A town of traders from Tarkhon. The Cogheads tolerate it as a buffer and watch it closely.
