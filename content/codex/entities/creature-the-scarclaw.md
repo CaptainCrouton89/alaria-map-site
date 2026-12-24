@@ -24,9 +24,9 @@ A Scarclaw's appetite is narrow. It does not spend much time in open ground, and
 
 That is the creature's hinge. Tanglefens carry the signal of a change in the moss-film, and the Scarclaw answers it, which is why the two rise and fall together over the same old channels. The Sporeglass can foul that channel by forcing a gas burst at the wrong moment, and Scarclaws on that side of the ridge either feed on the panic it makes or go hungry because every pass holds one less prey trail.
 
-### What it is not
+### How it fights
 
-A Scarclaw is easy to confuse with the highland heavyweights, so the Tethryn hunters keep the distinction sharp. It is not a Quarrelhorn, the Golus-seam mineral organism that grows into the rock and stays; the Scarclaw only borrows the seam as a launch point and leaves. It is not a Belwether either, which rams and spits its lead-bitter defence at things larger than itself. The Scarclaw is a light ambush predator that wins by arriving from the wrong angle and is in trouble the moment a fight becomes a standing one.
+The Scarclaw is a light ambush predator. It wins by arriving from the wrong angle, and it is in trouble the moment a fight becomes a standing one.
 
 ### Hooks
 
@@ -41,7 +41,7 @@ GM answers (mysteries-must-have-answers): Scarclaw is the CR2 highland skirmishe
 
 WHAT IT IS / NICHE. CR 2, role SKIRMISHER, highland hunter with a burst-ambush pattern. A solo seam ambusher that works the edge of broken rock and loses on flat, sustained ground.
 
-DEDUP. vs Quarrelhorn (Golus-seam mineral organism, sessile, grows into rock) and vs Belwether (highland ram/lead-spitter): explicit "what it is not" section. The Scarclaw is a light, mobile ambush predator with no mineral body and no ranged defence.
+DEDUP. vs Quarrelhorn (a mobile Jotunhills grazer that spits salt shards) and vs Belwether (a ram that drives flocks by song). The Scarclaw is a light, mobile ambush predator with no mineral body and no ranged defence.
 
 EDGE (outward). cosmology/attunedTo -> magic-gaeic-melodies (Golus-seam rhythm in Tethryn). culture/originatedIn -> 4466.
 
@@ -49,8 +49,10 @@ FOOD-WEB LINKS (named siblings). Follows Tanglefen movement; rerouted by The Spo
 
 NAME. "The Scarclaw" — definite-article descriptive, no capped/retired head. Grep-clean.
 
-STRUCTURE. Two body beats (predator-of-seams + what-it-is-not) and 3 hooks, distinct from the tight Tanglefen shape and the four-hook artillery entry.
+STRUCTURE. Two body beats (predator-of-seams + how-it-fights) and 3 hooks, distinct from the tight Tanglefen shape and the four-hook artillery entry.
 
 STAT BLOCK (the-scarclaw-dnd5e-standard, CR 2, PB +2). Medium beast. AC 15, hp 33 = 6d8 + 6, Str 16, Dex 14. Burst Claw reworded to trigger on moving >= 20 ft this turn.
 
 VOICE: definitional opener, no boldface, no banned antithesis, 3 hooks varied in framing.
+
+Changed fact: the comparison with the Quarrelhorn and the Belwether is cut from the body, because it described both creatures wrongly.

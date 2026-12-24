@@ -60,7 +60,7 @@ legendary:
 lairIntro: "On initiative count 20 (losing initiative ties), the Long Noon takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
 lair:
   - name: "Held Noon"
-    text: "The sun lurches back to the top of the sky. Until the next initiative count 20 the lair is brightly lit, every shadow in it shrinks to nothing, and a creature relying on darkness, dim light, or shade to hide or to soften the heat loses that benefit."
+    text: "The Long Noon pulls the light and heat of midday back down over the lair. The sun itself does not move. Until the next initiative count 20 the lair is brightly lit, every shadow in it shrinks to nothing, and a creature relying on darkness, dim light, or shade to hide or to soften the heat loses that benefit."
   - name: "Failing Well"
     text: "A water source the Long Noon can sense within the lair dries in an instant, and the ground for 20 feet around it splits into scorching, cracked hardpan that counts as difficult terrain. A creature in that area when it forms takes 11 (2d10) fire damage."
   - name: "Mirage Court"

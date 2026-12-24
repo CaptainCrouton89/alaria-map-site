@@ -26,11 +26,11 @@ conditionImmunities:
   - "prone"
   - "restrained"
 senses: { darkvision: 60, passivePerception: 17 }
-languages: ["the languages it knew in life"]
+languages: ["the languages of the drowned"]
 cr: 9
 traits:
   - name: "Knotted to the Reach"
-    text: "The soddendirge cannot move more than 1 mile from the stretch of water where its song drowned. No necromancer raised it and none commands it; a cleric's Channel Divinity to turn or rebuke undead washes over it without effect, for it is a place's grief holding a shape over the water, bound to the reach that made it."
+    text: "The soddendirge cannot leave the mile of water where its victims drowned. If it is reduced to 0 hit points, it forms again there after 1d10 days unless the bodies in the silt have been carried out of the reach and burned. No necromancer raised it and none commands it; a cleric's Channel Divinity to turn or rebuke undead washes over it without effect, for it is a place's grief holding a shape over the water, bound to the reach that made it."
   - name: "Incorporeal Movement"
     text: "The soddendirge can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
   - name: "Dirge-Bound"

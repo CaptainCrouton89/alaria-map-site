@@ -34,7 +34,7 @@ Caravans that have crossed a stretch of Sandreach for generations find the wells
 
 The desert peoples treat the cost of crossing as a toll. Everyone pays, whether in lost trade, long detours or the need to keep herds away from water. Occasionally they sacrifice a caravan so the others can travel along the edge for a season.
 
-The dying draw more scavengers here than anywhere else. Reekbasks come from the Wastes to feed on the dried corpses wherever the heat is still bearable. Where the air is driest, pallshimmers gather in silent ranks of walking heat-haze. A drownsand, a living sink beneath the deep dunes, grows faster in the drought. When threatened, the Long Noon sends the lesser creatures of its court against its attackers.
+The dying draw more scavengers here than anywhere else. Reekbasks come over from the Bone Hills to feed on the dried corpses wherever the heat is still bearable. Where the air is driest, pallshimmers gather in silent ranks of walking heat-haze. A drownsand, a living sink beneath the deep dunes, grows faster in the drought. When threatened, the Long Noon sends the lesser creatures of its court against its attackers.
 
 ### How it is fought
 
@@ -79,3 +79,5 @@ ROLE/STATBLOCK. role leader; creature-the-long-noon-dnd5e.yaml CR17, PB+6. SRD a
 PROSE PASS. The blurb now says the dominion covers part of the Sandreach. It used to read as the whole desert, which contradicted the body, the inhabits edge, and the 6-mile regional effects.
 
 Prose pass: `person-bryn.md` explains the effect of Faesong and why stopping the sun would affect the whole world. The Long Noon holds local light and heat overhead, as in the original explanation of the seam. `temple-of-bryn.md` and `belu-jenari.md` identify the fire surge that drove the crossing past its limit; `magic-light.md` describes the resulting light surge. The descriptions of the gathered creatures follow `creature-reekbask.md`, `creature-pallshimmer.md` and `creature-drownsand.md`. Direct sunlight and the limits on shade follow Sunfed and The Sun Does Not Set Here.
+
+Changed facts: reekbasks come from the Bone Hills, where `creature-reekbask.md` puts them. The page used to say "the Wastes", a name that two places share. In the statblock, Held Noon now pulls midday light and heat back down over the lair, because the sun itself does not move.

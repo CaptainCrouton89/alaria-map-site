@@ -8,7 +8,7 @@ defense:
   acSource: "natural armor"
   hp: 136
   hitDice: "13d12 + 52"
-  speed: { walk: 20, swim: 30 }
+  speed: { walk: 10, swim: 10 }
 abilities: { str: 22, dex: 8, con: 18, int: 3, wis: 10, cha: 5 }
 saves: { str: 9, con: 7 }
 skills: { perception: 3 }
@@ -20,7 +20,7 @@ traits:
   - name: "Drowned Mending"
     text: "While at least part of the fellsludge lies in the mending water of the Grand Tolkarsus (or a comparable source of magical healing), it regains 20 hit points at the start of each of its turns. If damage reduces it to 0 hit points while it is in such water, it drops to 1 hit point instead. The fellsludge dies only if it is reduced to 0 hit points while wholly out of the mending water and kept out for at least 1 minute."
   - name: "Immutable Bulk"
-    text: "The fellsludge has advantage on saving throws against being grappled, restrained, or knocked prone, and it can't be pushed, pulled, or moved against its will by any nonmagical effect."
+    text: "The fellsludge has advantage on saving throws against being grappled, restrained, or knocked prone, and it can't be pushed, pulled, or moved against its will by any nonmagical effect, with one exception. If chains are fixed to its body and hauled by at least a dozen oxen or an equal pull, it is dragged 5 feet toward the haulers at the end of each round."
 actions:
   - name: "Multiattack"
     text: "The fellsludge makes two Grasping Limb attacks. It can use Crush in place of one of them against a creature it is grappling."

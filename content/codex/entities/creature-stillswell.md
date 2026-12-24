@@ -69,3 +69,11 @@ RESIDUE / BEAT. This is the ONE residue in the batch (≤2 allowed; only on #5, 
 NAME. "Stillswell" = still (its motionless lurk) + swell (the wave it pushes through the grass, the food-web tell). Naming-head -swell: grep-clean, 0 prior slug uses, distinct within batch (whirr/fret/skulk/cap), not retired/at-2; appended to the repo ledger Wave 10 block.
 
 STATBLOCK. stillswell-dnd5e-standard, CR15, PB+5. SRD analog: Purple Worm, reflavored as a grass-leviathan and given Wis 14 (a sense-hunter, raised from the worm's 8). Drum-Reader (tremorsense, reads herd-drum + gorsewhirr flush) + One With the Grass (the lurker concealment + surprise-breach 6d6) + Swell Through the Grass (hidden slow movement, the swell tell) + Siege Monster. Multiattack (Bite + Body Slam); Bite grapples then Swallows (escape DC 19); Body Slam DC 22 Str prone; Swallowed = restrained/blinded, 6d6 crush+acid, 30-dmg regurgitate at DC 21 Con. No legendary actions (a CR15 ambush apex, not a legendary solo). HP 247 = 15d20+90 (con+6·15); saves con 11 (6+PB5) / wis 7 (2+PB5); skills perception 7 (wis2+PB5), stealth 3 (dex-2+PB5); blindsight 30, tremorsense 60; passive 17 (10+7); all hand-computed. Action save/escape DCs are advisory-only to lint (not checked). Statlint --strict clean.
+
+Possible answers: What killed the stillswell in "The windfall"?
+
+Poison. The merchant house from "The closing road" drove a herd of dosed bulls into its range, and the bulls in its gullet still carry the house's brand. The meat is poisonous, and the first gristleskulks to feed are dying.
+
+Another stillswell. The wounds are bites as wide as a barn door. The winner lies still under the grass beside the carcass and takes the scavengers that come to feed, so the packs are smaller every night.
+
+The Gilded Apex walked over it. The body is crushed along one side and the track runs on past it. The Apex will come back along the same lane, across the range the settlement wants to reclaim.

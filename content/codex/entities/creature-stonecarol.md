@@ -10,7 +10,7 @@ role: soldier
 statblocks:
   - { id: stonecarol-dnd5e-standard, system: dnd5e, label: "Standard", cr: 2 }
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "it works the creation-echo the way a bard works it, but downward into mineral — the part of the old song that bound matter into shape, sung now into bare stone to make new singing rock" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "it carries part of the creation-echo in its own body and sings it down into mineral, which no bard can do — the part of the old song that worked the ground while Gaea made her creatures, sung now into bare stone to make new singing rock" }
   - { rel: culture, kind: originatedIn, target: "350", note: "first recorded on the fresh scree of the Steadfast quarry-faces, where broken rock and the close-running deep song meet and the carol takes hold" }
 review:
   aiWritten: false
@@ -39,10 +39,12 @@ Food web (within batch + existing fauna): grows up out of creature-heathbrae mat
 
 Beat check: NO resolution beat i (that is reserved for lodechord in this batch). Its weakness (brittle, shatters to a hard ringing blow / thunder / the right note) is a combat detail, not a "killing-is-futile, clearing-buys-a-season" beat — a killed stonecarol stays dead. The thunder vulnerability in the statblock realizes "the right note struck back at it."
 
-Canon coherence: attunedTo magic-gaeic-melodies per magic-gaeic-melodies.md — the creation-echo is the residue of Gaea's making that "bound matter into shape"; the stonecarol working it "downward into mineral" is an extension consistent with the echo being present in the living world, framed as a craft of the plant rather than a channeling of Gaea. NOT Faesong, NOT Bryn, no death-strand or daemon claim. The Steadfast grey-veined quarry-stone and quarry-towns are taken straight from steadfast-mountains.md (350).
+Canon coherence: attunedTo magic-gaeic-melodies per magic-gaeic-melodies.md — the creation-echo is the residue of Gaea's making, whose lowest part worked the ground that was already there; the stonecarol working it "downward into mineral" is an extension consistent with the echo being present in the living world, framed as a craft of the plant rather than a channeling of Gaea. NOT Faesong, NOT Bryn, no death-strand or daemon claim. The Steadfast grey-veined quarry-stone and quarry-towns are taken straight from steadfast-mountains.md (350).
 
 Edges: attunedTo magic-gaeic-melodies (verified) + originatedIn "350" (verified pin; varied from heathbrae's inhabits to spread edge-kinds across the batch). Both on this file, no reverse, target ids confirmed.
 
 Dedup: -carol head grep-clean. Distinct from creature-needlereed (swamp reed-soldier that surges and strikes from mud; the stonecarol is highland, stone-crusted, and holds rather than strikes) and from creature-stonecarol's near-neighbor heathbrae (which is grazed, not a holder). Name: stone + carol (a song) — a singing stone-sapling. Slug clean.
 
 Stat: CR 2 soldier (stonecarol-dnd5e-standard). SRD plant chassis reflavored: sticky front-liner (Stonebinding restrain), brittle (thunder vulnerability = the ringing-blow weakness), Carol trait for the propagation flavor. Numbers computed by hand; passive Perception 10 = 10 + wisMod 0. No scholar attribution; hook quest-givers unnamed.
+
+Changed fact: Gaea's song worked ground that was already there and did not bind matter into shape. Singing into stone is the stonecarol's own power, which no bard has.

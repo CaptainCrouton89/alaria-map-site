@@ -25,7 +25,7 @@ Every line the Apex takes becomes a temporary line for others. Open grazing turn
 An Apex arrives without warning, but never alone in effect. It has a range where the grass bends inward around its feet, where drains open and close, where gullies fill, and where every rider can count the sound as a distance marker before they are already in it. In the distance this seems like weather. In the distance, people name it for the weather and forget it is still a living thing.
 
 ### Neighbor checks
-Quernmaw answers stone force directly, breaking land by elemental pressure. The Gilded Apex breaks land through a living feeding clock and a territory cycle. The Indelible stores stories in its memory and makes a city of forgetting and recall; the Apex remembers route and ground the way a living beast remembers hunger and wind. Lornsward spreads as a field-mouth, Belwether compels herd motion by sound, and Quarrelhorn projects salt force from distance. The Apex carries none of those verbs. It is the lane-maker whose weight makes every nearby creature choose a worse road.
+The Gilded Apex breaks land through a living feeding clock and a territory cycle. The Indelible stores stories in its memory and makes a city of forgetting and recall; the Apex remembers route and ground the way a living beast remembers hunger and wind. Lornsward spreads as a field-mouth, Belwether compels herd motion by sound, and Quarrelhorn projects salt force from distance. The Apex carries none of those verbs. It is the lane-maker whose weight makes every nearby creature choose a worse road.
 
 ### Pressure events
 The pass that is never a pass begins when a Jotunhills crossing used for three generations becomes a corridor of broken sod in late dusk. The same pass is still open on the map, but every crossing becomes a test of timing because the Apex has walked the same lane twice before dusk and the second lane holds nothing of the old soil.
@@ -42,10 +42,12 @@ WHAT IT IS — a CR16 brute and apex megafauna for this batch, role: brute, with
 
 CANON + EDGE — `magic-gaeic-melodies` links it into the grassland/highland Gaeic ecology without granting it a caster role. `spatial/within 1265` and `originatedIn 1265` are verified place edges to Jotunhills and keep it in a highland corridor that also feeds into the Gilded Plains routes.
 
-DISTINCTNESS — Quernmaw and The Indelible are the non-local megas to avoid conflation with. Quernmaw is an elemental force-body. The Indelible is mnemonic and memory-binding. Lornsward, Belwether, and Quarrelhorn are the local Gaeic megafauna neighbors to separate from: field-mouth, herd-compeller, and salt artillery respectively. The Gilded Apex is a living megabeast with a migration-lane strategy, physical lair shaping, and a body-first threat profile.
+DISTINCTNESS — Quernmaw and The Indelible are the non-local megas to avoid conflation with. Quernmaw is a beast that shoulders walls aside. The Indelible is mnemonic and memory-binding. Lornsward, Belwether, and Quarrelhorn are the local Gaeic megafauna neighbors to separate from: field-mouth, herd-compeller, and salt artillery respectively. The Gilded Apex is a living megabeast with a migration-lane strategy, physical lair shaping, and a body-first threat profile.
 
 ECOSYSTEM ROLE — this creature closes and opens lanes for smaller fauna. Rivestone and Ironsage both face its lane effects, while dawnlopes and Gilded Burrowers shift migration edges to avoid the new pressure. It is not the top of a static food chain; it is the thing that changes where other chains begin.
 
 AUTHOR-NOTES LAYOUT — the full mechanical package is in the companion statblock. Outward edges are one attunement, spatial containment, and one place provenance edge, one-direction only. Reverse edges and derived links are left to graph computation.
 
 VOICE — complete prose block, no banned phrase template, no boldface, no AI cadence. final author-notes is the last block.
+
+Changed fact: the comparison with the Quernmaw is cut from the body, because it called the Quernmaw an elemental and `creature-quernmaw.md` makes it a beast.

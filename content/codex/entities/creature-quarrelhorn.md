@@ -7,7 +7,7 @@ tags: ["creature", "aberration", "highland", "jotunhills", "gaeic-melodies", "ar
 weight: minor
 atmosphere: nature
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "the residue saturating the old Jotunhills rock rewired the beast that grazes it; it hums a fragment of the earth-song through horn and jaw to loosen mineral salt the way the Gaeic Melodies work stone" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "the residue saturating the old Jotunhills rock rewired the beast that grazes it; it hums a fragment of the earth-song through horn and jaw to loosen mineral salt, which no bard can do" }
   - { rel: culture, kind: originatedIn, target: "1265", note: "endemic to the Jotunhills; the herds keep to the high salt-bearing scarps where the residue-rich rock gives up its minerals to their humming" }
 role: artillery
 statblocks:
@@ -20,7 +20,7 @@ A Quarrelhorn is a grazer that shoots. It is a heavy-shouldered highland beast o
 
 ### The hum and the salt
 
-The Jotunhills rock is old, and the creation-echo soaked deep into it long ago, and a beast that has grazed that rock for enough generations grazes it differently now. A Quarrelhorn hums, low and constant, a single bar of the earth-song worked through bone the way the Gaeic Melodies work stone, and the rock answers by giving up its salt. The face of a scarp a herd has worked stands honeycombed and weeping mineral, crumbling to the touch, which is a gift and a curse to the people who follow the herds: the loosened salt is easy mining, and the loosened rock is treacherous footing that has dropped more than one miner down a scarp the Quarrelhorns hollowed out from behind.
+The Jotunhills rock is old, and the creation-echo soaked deep into it long ago, and a beast that has grazed that rock for enough generations grazes it differently now. A Quarrelhorn hums, low and constant, a single bar of the earth-song worked through bone, and the rock answers by giving up its salt. No bard can do that with a Gaeic Melody. The face of a scarp a herd has worked stands honeycombed and weeping mineral, crumbling to the touch, which is a gift and a curse to the people who follow the herds: the loosened salt is easy mining, and the loosened rock is treacherous footing that has dropped more than one miner down a scarp the Quarrelhorns hollowed out from behind.
 
 The shards it does not eat are the danger. Mineral salt crystallizes hard and sharp in the pouches of a Quarrelhorn's jaw, and the beast can fire them in a flat, fast spit that carries a long bowshot and buries the shards in whatever it hits. They are barbed by their own crystal growth, and they stay in the wound, so that a glancing hit a person ignores becomes a real injury the next time the flesh around it is torn. A herd that feels crowded does not charge. It turns broadside and looses a salvo, a hissing volley of salt-darts from a dozen humming throats at once, and then trots clear while the thing that crowded it picks crystal out of its hide.
 
@@ -56,3 +56,5 @@ EDGES (two, one direction; reverses compute): cosmology/attunedTo → magic-gaei
 VOICE. No boldface, straight quotes, definitional opening ("A Quarrelhorn is a grazer that shoots"), burstiness, no rule-of-three, no scholar hedges (camp boss/surveyor/guard unnamed). Section order: definitional → mechanism (hum/salt) → danger (the shards) → ecology (herds/predators/economy) → hooks. Ecology-forward, no dedup section, distinct from the other four shapes.
 
 ROLE/STATBLOCK. role artillery (ranged salt-dart primary + line salvo). quarrelhorn-dnd5e CR6. Large aberration. Mineral Quarrel +5 ranged (DEX2+PB3), 80/240; Salvo DEX DC 13 (8+PB3+DEX2); Gore +6 (STR3+PB3); HP 85 (10d10+30, flat 30 = CON3×10). statlint --strict 0 warnings confirmed.
+
+Changed fact: only creatures that carry part of the creation-echo in their own bodies can work stone with it. A bard's Gaeic Melody moves mood and perception, as `magic-gaeic-melodies.md` says.

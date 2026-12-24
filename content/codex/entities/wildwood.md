@@ -25,7 +25,7 @@ The Wildwood covers roughly 400 miles north to south and 300 miles east to west,
 
 **Southern Wildwood:** Dense temperate forest with ironwood groves. This is Hedroscobb proper, the largest and most aggressive of the orc states. The terrain is rugged, with steep ravines and hidden valleys where the Hedroscobbi forge their terrible armor.
 
-**Central Wildwood:** The forest transitions to wetter ground as the Tolkarsus spreads into marshes and flood plains. Tarn controls the river and the Plenjorn Swamp, the source of the healing waters that every power in the region covets. Glivornax, to the west, fights Tarn for access. The Yugurbas Dyos, a contested swamp-meadow transitional zone, lies between Hedroscobb and Glivornax to the south, and blood has been spilled over it for generations.
+**Central Wildwood:** The forest transitions to wetter ground as the Tolkarsus spreads into marshes and flood plains. The Plenjorn Swamp here is the source of the healing waters that every power in the region covets. Glivornax, to the west, holds the body of the swamp and its southern marshes. Tarn holds the eastern river-mouth, and the Contested Shore between them changes hands. The Yugurbas Dyos, a contested swamp-meadow transitional zone, lies between Hedroscobb and Glivornax to the south, and the two states have fought over it for longer than anyone remembers.
 
 **Northern Wildwood:** The Ryunimir Forest in the northwest is the domain of the Uhionai, older, stranger, with trees that were once orcs and orcs that will become trees. To the northeast, the lake-dotted hills of Grieb territory stretch toward Cykravikus Lake, where the aquatic Griebi fish their cold waters and answer to their hag queen.
 
@@ -38,8 +38,8 @@ The Wildwood is divided among six major orc nations:
 | State | Territory | Character |
 |-------|-----------|-----------|
 | **Hedroscobb** | Southern Wildwood | Largest, most aggressive; master smiths who forge corrosive algae-iron armor |
-| **Glivornax** | Northwestern Wildwood | Most diplomatically sophisticated; fights for healing water access |
-| **Tarn** | North-central, on the Tolkarsus | Spirit warriors; controls Plenjorn Swamp and the healing waters |
+| **Glivornax** | Northwestern Wildwood and most of Plenjorn Swamp | Most diplomatically sophisticated; guards the healing waters |
+| **Tarn** | North-central, on the Tolkarsus | Spirit warriors; holds the eastern river-mouth of Plenjorn Swamp |
 | **Uhionai** | Far northwest, Ryunimir Forest | Tree-bonded orcs who become trees when they die and can be reborn |
 | **Grieb** | Northeastern lakes | Aquatic orcs ruled by a hag queen; universally avoided |
 | **Shazuihn** | Eastern forest edge | Boar-riding raiders who attack everything that moves |
@@ -54,7 +54,7 @@ The six states have warred among themselves for as long as anyone remembers. The
 
 **Shazuihn vs. Tarn:** The boar riders also raid Tarn's river territory. The Tarni spirit warriors are hard to kill quickly, which makes raids costly, but the Shazuihni keep coming.
 
-**Glivornax vs. Tarn:** The Water War. Tarn controls Plenjorn Swamp and its miraculous healing waters; Glivornax fights for access. The Tarni attack with spirit weapons that damage the soul itself; the Glivornaxi use terrain knowledge and defensive formations. Neither can defeat the other outright.
+**Glivornax vs. Tarn:** The Water War. Glivornax holds the body of Plenjorn Swamp and Tarn holds its eastern river-mouth. They fight over the Contested Shore between them and the healing waters that run through it. The Tarni attack with spirit weapons that damage the soul itself; the Glivornaxi use terrain knowledge and defensive formations. Neither can defeat the other outright.
 
 **Uhionai vs. Tarn:** Occasional border conflicts where the Ryunimir Forest meets Tarni territory. Neither side truly wants this war. The Uhionai need their sacred groves, and Tarn's focus is on the river. But young warriors prove themselves, and sometimes it escalates.
 
@@ -76,3 +76,7 @@ The Wildwood is a powder keg. The constant orc warfare has protected Tarkhon for
 - The dragon Symonair has claimed his lake for millennia. His relationship with the orcs is unclear, but he's watching.
 
 For now, the Wildwood remains a land of perpetual war, brutal, isolated, and dangerous to outsiders. But the balance could shift at any time.
+
+<!-- author-notes -->
+
+Changed facts: control of Plenjorn Swamp is divided as `glivornax.md` describes it, and no longer belongs to Tarn alone. The fighting over Yugurbas Dyos is older than anyone remembers.

@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A belwether is a warped ram whose call makes animals and people follow it, often off a cliff. It began as an ordinary bell-wether, a castrated ram that wears a bell so the flock will follow the sound. High in the Gwyndolsong Mountains, where Gwndolmere the Great discovered an infamous Gaeic melody, one such ram caught a phrase from a melody of his own. The phrase lodged in him and changed his body. The bell now sounds in his throat. He has already led his own flock off the heights and goes looking for others.
+A belwether is a warped ram whose call makes animals and people follow it, often off a cliff. It began as an ordinary bell-wether, a castrated ram that wears a bell so the flock will follow the sound. The first one known came from high in the Gwyndolsong Mountains, where Gwndolmere the Great discovered an infamous Gaeic melody. That ram caught a phrase from a melody of his own, and it lodged in him and changed his body until the bell sounded in his throat. He led his own flock off the heights and went looking for others. The same thing has since happened to rams in other highlands, and herders on the distant Durnigan plateau have lost stock to at least one.
 
 ### The phrase it carries
 
@@ -67,3 +67,5 @@ STAT MATH (CR7, PB+3): cha18(+4) wis15(+2) con16(+3) str16(+3); HP 110 = 13d10+3
 VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of-three triads, no AI-vocab; ### sentence-case; hooks *italic titles*; quest-givers unnamed. Section order deliberately differs from Scarpfall's (phrase → working → dedup-as-closer-before-hooks; no residue section, no resolution section).
 
 PROSE PASS. Cut "out of the living rock" from the Gwndolmere clause: the Gwyndolsong heights are titanwurm vertebrae (1324), and Gaeic residue sounds in living things (magic-gaeic-melodies). "Broken phrase" means one phrase broken off from a longer melody; the phrase itself is complete, which is what the bard in hook 3 wants. The coronach comparison explains why silencing the singers works on the coronach but not the belwether. The original comparison is also recorded under DEDUP above. The way the coronach feeds is described in `creature-coronach.md`.
+
+Changed fact: there are several belwethers. The first known one came from the Gwyndolsong Mountains, and the one on the Durnigan plateau is a different ram, since the two ranges are far apart on the map.

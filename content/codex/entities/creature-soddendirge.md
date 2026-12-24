@@ -24,6 +24,8 @@ In time the grief of those who lost someone there and the song that killed their
 
 The stretch of water where the victims drowned is about a mile long. A soddendirge forms from the water and grief of that reach and cannot leave it. Beyond the edge the wraith thins back into the water. Any attempt to lure it onto better ground or cut it off from the fen fails.
 
+Destroying the wraith does not end it. The column falls back into the water and rises over the same reach about ten days later. It keeps coming back until every body in the silt has been carried out of the reach and burned.
+
 The Tarni who live nearest treat such a reach as closed water. They leave it unmarked and take other routes. If a soddendirge has held its mile for a generation, a generation of drowned bodies is still down in the silt beneath it.
 
 ### What it musters
@@ -42,7 +44,7 @@ No necromancer raised the soddendirge. It is the grief of a place, so a cleric's
 
 ### Hooks
 
-*The closed mile.* For three generations the Tarni have avoided a mile of water in Plenjorn. The old path between two villages went around it. A widening bellcanticle ring upstream has just cut that path off, and the only dry route left runs through the closed mile. The villages need it opened, which means ending the soddendirge that holds it. The Tarni will tell any outsider plainly that killing the thing on the water will not do it. The way to end it is to recover every body still in the silt, carry them all out of its reach, and burn them. Tarni custom is against burning kin, which makes this a harder thing to ask of them than any fight.
+*The closed mile.* For three generations the Tarni have avoided a mile of water in the eastern end of Plenjorn. The old path between two villages went around it. A widening bellcanticle ring upstream has just cut that path off, and the only dry route left runs through the closed mile. The villages need it opened, which means ending the soddendirge that holds it. The Tarni will tell any outsider plainly that killing the thing on the water will not do it. The way to end it is to recover every body still in the silt, carry them all out of its reach, and burn them. Tarni custom is against burning kin, which makes this a harder thing to ask of them than any fight.
 
 *The name it sang back.* A grieving woman heard her drowned son's voice across the closed mile. He was repeating the pet name only she had ever used for him. She walked in after him and has not come out. The soddendirge took that name from her grief and sang it back in his voice to draw her in. She is still alive, sinking slowly at the edge of the reach. The wraith used to wait for the grieving to come to it, and now it has begun calling them. Whoever goes after her will be hunting something that already knows the names of everyone who loved its drowned.
 
@@ -66,3 +68,5 @@ STATBLOCK — soddendirge-dnd5e-standard, CR 9, PB +4, validated 0 statlint warn
 VOICE — no boldface, straight quotes, definitional opening, burstiness, no rule-of-three, the not-undead disclaimer rotated off the opener and reworded, no "not X but Y," no scholar hedges, hook quest-givers unnamed.
 
 Prose pass: the explanation of the reeds and the song uses the public descriptions in `creature-bellcanticle.md` and `magic-gaeic-melodies.md`. The original dates the closure of the mile to three generations ago and gives no age for the path. The pet name belongs to the son, as in the original.
+
+Changed facts: the page now says outright that a destroyed soddendirge forms again after about ten days unless the bodies are removed and burned. The ten-day figure is new. The closed mile is in eastern Plenjorn because Tarn holds the eastern river-mouth.

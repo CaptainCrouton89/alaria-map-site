@@ -32,7 +32,7 @@ Orcs know how they were made. Their tradition places the start of the Long Winte
 - **Size:** Medium
 - **Height:** 5.5-7 feet
 - **Weight:** 160-280 pounds
-- **Age:** 50-70 years
+- **Age:** 50-70 years, except the Uihonaii, who live for centuries
 
 ### Heritages
 - **Hedroscobbi** (Black Orc) — Master smiths who forge algae-iron alloys into abrasive heavy armor; nearly impervious to conventional weapons. See [[race-orc-hedroscobbi]].
@@ -102,3 +102,9 @@ You have advantage on intimidation checks against creatures smaller than you. Wh
 ### Xi'ivrach (Stone Bearers) — Stone Bearer's Strength
 **Passive ability.**
 Your body has adapted to bearing tremendous weight as an act of worship. You treat your might die as one size larger for determining encumbrance, and armor penalties to movement are reduced by 5 feet (minimum 0). When wearing stone ornaments or jewelry worth at least 100 ducats, you gain +1 to all presence checks when dealing with religious matters. If you have ritual scarification covering at least half your body, you may use your might die instead of your presence die when making religious or intimidation checks, as your devotion is written in your flesh.
+
+<!-- author-notes -->
+
+Changed fact: the Uihonaii are the exception to the usual orc lifespan, as their own page says.
+
+The first orcs were made at Mount Kajiit on Pii, 1,316.5 miles from Yugurbas Dyos, as the Griebi, Uihonaii and Hedroscobbi pages also say. Yugurbas Dyos is where orcish tradition puts the start of the Long Winter.

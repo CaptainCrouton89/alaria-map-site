@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L5406"]
 relations:
   - { rel: spatial, kind: within, target: "1022" }
 ---
-Yugurbas Dyos is a marsh on the border between Hedroscobb and Glivornax, where the southern Wildwood gives way to the Tolkarsus watershed. The Hedroscobbi call it the Algae Fields. The Glivornaxi call it Sacred Waters. Both claim it, and they have been killing each other over it for more than a century in what is called the War of the Marshes.
+Yugurbas Dyos is a marsh on the border between Hedroscobb and Glivornax, where the southern Wildwood gives way to the Tolkarsus watershed. The Hedroscobbi call it the Algae Fields. The Glivornaxi call it Sacred Waters. Both claim it, and they have been killing each other over it for longer than anyone remembers, in what is called the War of the Marshes.
 
 ### Geography
 
@@ -54,7 +54,7 @@ The Watcher Trees are several massive drowned oaks used as observation posts. Wh
 
 ### What a party can find here
 
-Algae samples are worth a fortune to the right buyer, and Hedroscobb itself will pay for them. Decades of fighting have left weapons, armor and supplies in the mud. The boundary stones could show who drew the first border here, if someone worked out who placed them.
+Algae samples are worth a fortune to the right buyer, and Hedroscobb itself will pay for them. Generations of fighting have left weapons, armor and supplies in the mud. The boundary stones could show who drew the first border here, if someone worked out who placed them.
 
 The marsh is also a way between Hedroscobb and Glivornax territory for anyone willing to risk it. In theory it could be neutral ground for negotiations.
 
@@ -69,3 +69,21 @@ The marsh is also a way between Hedroscobb and Glivornax territory for anyone wi
 
 <!-- author-notes -->
 - The page used to say both that the algae grows nowhere as abundantly as here and that these are the richest beds "outside Glivornax proper." The second phrase was cut, because `wildwood.md` also puts the richest beds in Yugurbas Dyos.
+
+Changed fact: the War of the Marshes is older than anyone remembers, as `glivornax.md` and `wildwood.md` say.
+
+Possible answers: Who placed the boundary stones?
+
+The two states did, together. An early Orc Moot divided the marsh so each could harvest its own half. Below the mud every stone carries both states' clan marks side by side. A party that digs one out can show both sides that their ancestors shared the marsh, which is the best argument for a truce anyone has had.
+
+The people of the Ghost Village did. The stones follow the edge of the marsh before the water rose and killed the trees, and cuts on their buried faces record each year's flood. They never marked a border. The record would let either state predict which summers expose the beds.
+
+Orc pilgrims did, before there was a Hedroscobb or a Glivornax. The stones ring the ground they took for the place where the Long Winter began. Both states descend from them, and digging inside the ring would outrage both.
+
+Possible answers: Why is the algae declining?
+
+Vogenfeld's Kaisa scouts, who also break the truces (see the notes on `glivornax.md`), are salting the richest beds at night, because a shortage makes each harvest bloodier. Empty salt sacks lie in a tunnel mouth at the edge of the Drowned Forest.
+
+The beds are cut too hard. The Gatherers expect to be driven off, so they strip everything they reach down to the mud and the algae cannot reseed. Leaving some beds alone would bring it back, but neither side will believe that until it sees an uncut bed recover.
+
+A greywither has settled in a backwater that drains into the marsh, and the water it fouls is killing the algae. Gatherers who cut the grey beds are starting to sicken.

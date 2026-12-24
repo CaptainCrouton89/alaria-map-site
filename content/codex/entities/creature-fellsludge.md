@@ -21,7 +21,7 @@ The likeliest explanation is that an ordinary animal suffered a mortal wound in 
 
 ### Why nothing kills it in the water
 
-Wounding a fellsludge does not kill it while any part of it is in the healing water, and parties die because they learn this too late. The Grand Tolkarsus is the most blessed water in Tarn and cures hurts that should be mortal. A severed limb buds back. A gash in the bulk seals as fast as it was cut. A party can fight the thing in its own channel until they are exhausted and leave it no worse off than they found it.
+Wounding a fellsludge does not kill it while any part of it is in the healing water, and parties die because they learn this too late. The Grand Tolkarsus is the most blessed water in the Wildwood and cures hurts that should be mortal. A severed limb buds back. A gash in the bulk seals as fast as it was cut. A party can fight the thing in its own channel until they are exhausted and leave it no worse off than they found it.
 
 It has to be dragged out onto dry land. Once the whole body is clear of the water it stops healing, and ordinary weapons can finish it. The difficulty is that it is enormous and it fights the hauling. The Glivornaxi who have managed it used chains, a great many oxen, and a stretch of dry season, and they are not eager to do it again.
 
@@ -35,7 +35,7 @@ It shares the swamp with another giant, the greywither, but the two keep to diff
 
 ### The crossing it closes
 
-A fellsludge does not roam, so the harm it does to the country around it depends on where it settles. If it takes a confluence that the marsh-roads run through, that crossing is closed for as long as it stays, which can be a human lifetime. The marsh-villages send their trade and their funeral barges the long way around. The Glivornaxi mark the channel, teach the detour, and wait, because in most years going around is cheaper than the chains and the oxen.
+A fellsludge does not roam, so the harm it does to the country around it depends on where it settles. If it takes a confluence that the marsh-roads run through, that crossing is closed for as long as it stays, which can be a human lifetime. The marsh-villages send their trade, and the boats that carry their dead to the river, the long way around. The Glivornaxi mark the channel, teach the detour, and wait, because in most years going around is cheaper than the chains and the oxen.
 
 The detour still costs them every season. Sooner or later a flood takes the long road, or a war makes the short one worth the price, and someone has to decide whether to spend a war-band and a dry summer hauling the fellsludge out. Nothing of value comes back from the effort except the crossing itself. The carcass rots into the fen within a season, like that of any other large animal.
 
@@ -45,7 +45,7 @@ The detour still costs them every season. Sooner or later a flood takes the long
 
 *Healed past sense.* A Tarni healer has bathed too long and too often in the deep healing channels. The healer no longer scars or tires, and lately hardly sleeps. The elders know what those channels did to the fellsludge, and they are afraid the same thing is happening to a person. They want to know whether it can, and whether there is still time to stop it.
 
-*The thing in the funeral channel.* The Glivornaxi float their war-dead down one particular channel to the burning-grounds, and a fellsludge has settled in the confluence along the way. It has been pulling the bodies under as they pass. The orcs cannot shift it, and they will pay an outsider to do one of two things: open the channel, or recover the dead it has already taken before the families learn where their warriors went.
+*The thing in the funeral channel.* The Glivornaxi lay their war-dead in one particular channel, where the river keeps them whole for their families to visit. A fellsludge has settled there and has been pulling the bodies under. The orcs cannot shift it, and they will pay an outsider to do one of two things: open the channel, or recover the dead it has already taken before the families learn where their warriors went.
 
 <!-- author-notes -->
 GM answers:
@@ -72,3 +72,5 @@ ROLE/STAT: brute (Str 22, reach 20 grappler, Drowned Mending regeneration-in-wat
 NAME: "Fellsludge" — fell (deadly, fearsome) + sludge. Head -sludge, palette E, 0-count, grep-clean (creature-fellsludge free). Locked in the ledger.
 
 Prose pass: the first injury is again presented as a reconstruction, as in the original. The danger to animals drinking water fouled by the grey wilt follows `creature-greywither.md`.
+
+Changed facts: the Glivornaxi lay their war-dead in the river and do not float them to burning-grounds. The river belongs to the whole Wildwood and not to Tarn alone. The statblock now has speed 10 feet, since the page says the creature is too slow to chase anything, and chains hauled by a dozen oxen can move it, since the page says that is how it is killed.

@@ -7,7 +7,7 @@ tags: ["creature", "plant", "forest", "elder-wilds", "keystone"]
 weight: major
 atmosphere: nature
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "it works the old earth-songs through its root-mat, heaving soil and turning groundwater the way the Gaeic Melodies move root and stone" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "it works part of the old earth-song through its root-mat to heave soil and turn groundwater, which no bard can do" }
 role: leader
 statblocks:
   - { id: heartwode-dnd5e, system: dnd5e, label: "Standard", cr: 9 }
@@ -23,7 +23,7 @@ Cut into the soil of a Heartwode's grove and you find the truth of it: a mat of 
 
 ### The water it keeps
 
-A Heartwode rules by thirst and by roads, and the thirst comes first. It works the Gaeic Melodies, the old earth-songs that turn root and stone, down through its mat, and with them it owns the water-table under its whole reach. It pulls the groundwater into itself and holds it, so that every rival sapling, every spring, every traveler's dug seep within the grove runs only as much as the Heartwode allows. A party that beds down in its acres without leave wakes thirsty no matter how full the canteens were, the moisture drawn quietly out of the ground beneath them through the night. Outside the grove the streams run fine. Inside, water is a thing the tree dispenses, and a tree that can withhold water can decide how long you last.
+A Heartwode rules by thirst and by roads, and the thirst comes first. It sings part of the old earth-song down through its mat, and the song moves root, soil and water, which no bard can do with a Gaeic Melody. With it the Heartwode owns the water-table under its whole reach. It pulls the groundwater into itself and holds it, so that every rival sapling, every spring, every traveler's dug seep within the grove runs only as much as the Heartwode allows. A party that beds down in its acres without leave wakes thirsty no matter how full the canteens were, the moisture drawn quietly out of the ground beneath them through the night. Outside the grove the streams run fine. Inside, water is a thing the tree dispenses, and a tree that can withhold water can decide how long you last.
 
 The roads are the other half. The Heartwode heaves its soil and grows its deadfall to shape where walking is easy and where it is not, and it changes the shape while you are inside it. The trail you came in by closes behind you with a season's growth crammed into a night. A new gap opens toward water, or away from it. The grove is not a maze that sits still to be solved. It is a maze that is paying attention, and it lets you out the side it chooses.
 
@@ -50,7 +50,7 @@ WHAT IT IS / NICHE. A CR9 plant keystone, role: leader, filling the THIN plant n
 
 REASON IT EXISTS HERE. Elder Wilds (id 1806, verified — "one of the oldest, least-tamed ancient rainforests, eastern peninsula of Aboyinzu"). An ancient uncut rainforest is exactly where a centuries-old clonal keystone could persist. anchor-trees.md canonically live in the Elder Wilds; I explicitly distinguish the Heartwode FROM anchor trees in-body (anchor trees = benign titan-tombs that dream slow; Heartwode = awake, local, judging). Food-web cluster with creature-latchspur (this batch, also Elder Wilds): the Heartwode's water-rationing concentrates large game onto the paths it opens, which is where latchspur parasites wait to board — named in latchspur's notes.
 
-MECHANISM / CANON. Edge cosmology/attunedTo → magic-gaeic-melodies (verified; "the old earth-songs that move root and stone"). The Heartwode's water-table control and soil-heave ARE the Gaeic Melodies worked through its root-mat — the truest single edge (the song is the engine). NO daemon, NO death-strand, NO lineage mechanic — purely a Gaeic-ecology plant, so the 28 daemon-gate defers and the deferred daemon-lineage mechanic are untouched. The "feeds bodies into the mat" detail is ordinary plant nutrition (a corpse decomposes into the root-mat), NOT animation/undeath — no body walks, distinguishing it hard from the Pale Congregation.
+MECHANISM / CANON. Edge cosmology/attunedTo → magic-gaeic-melodies (verified). The Heartwode's water-table control and soil-heave come from the part of the creation-echo it carries in its root-mat — the truest single edge (the song is the engine). NO daemon, NO death-strand, NO lineage mechanic — purely a Gaeic-ecology plant, so the 28 daemon-gate defers and the deferred daemon-lineage mechanic are untouched. The "feeds bodies into the mat" detail is ordinary plant nutrition (a corpse decomposes into the root-mat), NOT animation/undeath — no body walks, distinguishing it hard from the Pale Congregation.
 
 DEDUP ("what it is NOT" in-body, required — three near-neighbors): (1) Pale Congregation (creature-pale-congregation.md) — also a distributed root/mat mind, BUT fungal and a corpse-puppeteer that walks hollowed dead; the Heartwode grows no bodies, sends nothing walking, its trunks are its own living wood. (2) Soothfell (creature-soothfell.md) — also a single keystone tree-leader, BUT works by soured-Faesong illusion/false-certainty; the Heartwode deceives nothing, everything it does is physical (thirst, deadfall, root). (3) Anchor Trees (creature-anchor-trees.md) — benign Elder Wilds titan-tombs; the Heartwode is awake and harmful. All three stated in the "Not the drowned wood's puppeteer" section.
 
@@ -59,3 +59,5 @@ RESIDUE / BEAT. Beat = NONE (deliberately not one of the four banned beats). The
 VOICE. No boldface, straight quotes, definitional opening, burstiness, no rule-of-three, no scholar attribution (the elders / old woman / engineer are unnamed quest-givers). Section order is open → nature → mechanism → dedup → behavior → resolution → hooks, deliberately differing from the other four batch entries' skeletons.
 
 ROLE/STATBLOCK. role leader (it rules a grove and judges who passes); statblock heartwode-dnd5e.yaml CR9. SRD analog: treant (CR9 plant) reflavored from tree-shepherd to rooted terrain/water-control leader. Huge plant, walk 0 (rooted), tremorsense (no eyes), Gaeic-driven save DC 16 (8+PB4+WIS4). HP 150 vs 13d12+65 (149.5). Slam +10 (STR6+PB4). Strangling Roots 4d10 / DC 16. statlint target 0w.
+
+Changed fact: moving root, soil and water with the earth-song is the Heartwode's own power. A bard's Gaeic Melody moves mood and perception, as `magic-gaeic-melodies.md` says.

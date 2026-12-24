@@ -23,7 +23,7 @@ Dig into the floor of the grove and you find the organism itself, a mat of pale 
 
 ### Why the drowned wood
 
-The fungus needs dead bodies that stay whole. In most country a corpse in warm standing water rots to slime within a week and is no good as a host. Plenjorn is different because the Grand Tolkarsus runs through it, carrying the healing power that the orcs of Tarn guard so jealously. That power works on dead flesh as well as living, and it keeps a drowned body whole and supple for months.
+The fungus needs dead bodies that stay whole. In most country a corpse in warm standing water rots to slime within a week and is no good as a host. Plenjorn is different because the Grand Tolkarsus runs through it, carrying the healing power that Tarn and Glivornax fight over. That power works on dead flesh as well as living, and it keeps a drowned body whole and supple for months.
 
 The Glivornaxi, the orcs who guard Plenjorn, lose dozens of warriors each summer in the War of the Marshes. The river takes those bodies and preserves them, and the Congregation grows its communicants from them. A Glivornaxi whose wounds were healed in the river may later see his drowned cousins walk out of the reeds with pale growths like flowers on their faces.
 
@@ -47,7 +47,7 @@ There are two ways to end a Congregation. The first is to burn out the mat, whic
 
 *The larder.* A naturalist working the edge of Plenjorn has worked out that the Congregation spreads because the river preserves the dead. To prove it, the naturalist means to deny the fungus a fresh corpse and watch a grove starve. The experiment needs a body the river would otherwise have kept, and the orcs would reclaim any such body for the water. The only way to get one is to steal the body of a fallen Glivornaxi warrior, and Plenjorn's guardians answer that kind of theft with spears.
 
-*The spores went upriver.* A communicant has been found a long way above the drowned wood, in clean water near a Tarni shrine. The mat does not reach that far, so a body carrying spores may have drifted upriver, or someone may have taken it there deliberately. If a Congregation can be seeded in the upper Tolkarsus, the river that heals the living could spread communicants through the heart of Tarn.
+*The spores went upriver.* A communicant has been found a long way above the drowned wood, in clean water near a Tarni shrine. The mat does not reach that far, and a body does not drift against the current, so someone or something brought it there. If a Congregation can be seeded in the upper Tolkarsus, the river that heals the living could spread communicants through the heart of Tarn.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -63,8 +63,18 @@ RESIDUE ("what it leaves behind") — Fruiting Death: destroying a communicant p
 VRAXUNI GUARDRAIL — person-vraxuni canonically owns Plenjorn creature ecology ("shadow-adjacent species taxonomy by behavior"). Per instruction I did NOT attribute anything to him and did NOT use the shadow-taxonomy framing (kept the fungus biological, not shadow-adjacent). The hook naturalist is an explicitly UNNAMED quest-giver. If a named voice is later wanted, Vraxuni is the fit, but that is approval-gated — propose, do not author.
 
 EDGE (one only, one direction; reverse computes):
-- culture/originatedIn → 993 (Plenjorn Swamp). Verified target resolves to plenjorn-swamp.md. Reverse NOT authored on Plenjorn. Prose names Glivornaxi / Tarni / Grand Tolkarsus for readability; no second edge. NOTE: plenjorn-swamp.md frontmatter edges inhabitedBy → race-orc-glivornaxi (used as the swamp's guardians); the body's "Tarni orcs" line and the Tarni-upper-Tolkarsus framing are both honoured (Glivornaxi guard the swamp; Tarni hold the headwater shrines).
+- culture/originatedIn → 993 (Plenjorn Swamp). Verified target resolves to plenjorn-swamp.md. Reverse NOT authored on Plenjorn. Prose names Glivornaxi / Tarni / Grand Tolkarsus for readability; no second edge. NOTE: plenjorn-swamp.md frontmatter edges inhabitedBy → race-orc-glivornaxi (used as the swamp's guardians); the body's "Tarni orcs" line and the Tarni-upper-Tolkarsus framing are both honoured (Glivornax holds the body of the swamp; Tarn holds the eastern river-mouth and the shrines above it).
 
 NAMING — "Pale Congregation" (the one distributed mind = one congregation; spore-lure = communion) and "communicant" (a single body taking the communion) are free coinages, grep-collision-checked clean; not a -bound. NO scholar hedges; no boldface; straight quotes; no rule-of-three triads; assertions direct. Statblock validated at 0 statlint warnings (pale-communicant-dnd5e-standard).
 
 Prose pass: the blurb now allows spores to spread to any nearby corpse, as in Fruiting Death. The killing-season is the summer harvest described in `yugurbas-dyos.md`. The cloud's poison follows Communion Spores in `pale-communicant-dnd5e-standard.yaml`.
+
+Changed facts: both Tarn and Glivornax claim the healing water, and the communicant in hook 3 was brought upriver, since a body cannot drift there. The statblock now has a communicant at 0 hit points burst only once it is destroyed.
+
+Possible answers: How did the communicant in "The spores went upriver" get there?
+
+A Glivornaxi war-band brought it by boat and left it by the shrine at night, to ruin the water Tarn holds.
+
+The naturalist from "The larder" stole a warrior's body and hid it upriver, where the orcs would not search. It fruited there.
+
+It walked there as a living person. A Tarni scout breathed the spores, was pulled out in time and went home. Weeks later he lay down in the water by the shrine and drowned, and the fungus grew from his body. Anyone else who was pulled out of the cloud could do the same.

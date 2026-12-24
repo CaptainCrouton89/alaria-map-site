@@ -23,4 +23,8 @@ The name is the tell. "Gaeic" names Gaea, not Melera. Mortal bards who traced th
 
 ### Nature and limits
 
-Gaeic Melodies are not a magic source in their own right. They are the accessible surface of Kethic-residue, ambient and passive, present in living things but not directed by any will. A bard cannot drain this residue or be drained by it; it is more like a frequency than a fuel. The effects that Gaeic Melodies produce operate on the emotional and perceptual register: moving hearers, altering mood, drawing on the same deep resonance that runs through all of Gaea's living creations. The practice is broad in tradition and narrow in mechanism: one echo, many songs.
+Gaeic Melodies are not a magic source in their own right. They are the accessible surface of Kethic-residue, ambient and passive, present in living things but not directed by any will. A bard cannot drain this residue or be drained by it; it is more like a frequency than a fuel. The effects that Gaeic Melodies produce operate on the emotional and perceptual register: moving hearers, altering mood, drawing on the same deep resonance that runs through all of Gaea's living creations. A few creatures that carry part of the echo in their own bodies can move stone, soil or water with it. No bard can. The practice is broad in tradition and narrow in mechanism: one echo, many songs.
+
+<!-- author-notes -->
+
+Changed fact: the page now says which creatures can move stone with the echo and that bards cannot. Examples are the Cairnlull, Quarrelhorn, Heartwode, Stonecarol and Bedrockstave.
