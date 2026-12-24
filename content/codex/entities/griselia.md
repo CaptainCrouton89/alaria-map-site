@@ -2,7 +2,7 @@
 id: "591"
 name: "Griselia"
 entityType: region
-blurb: "A confederation of eight Scalawag goblin city-states occupying the Crags of Geth—a shallow bowl-shaped mountain range west of Erasnus, east of Ta Minn, and south…"
+blurb: "A confederation of eight Scalawag goblin city-states in the Crags of Geth, forever threatening to invade Erasnus and trading with it all the while."
 coordinates: [259, 142]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -19,36 +19,49 @@ review:
   action: keep
   notes: "Goblin city-state confederation in Crags of Geth; placement consistent."
 ---
-A confederation of eight Scalawag goblin city-states occupying the Crags of Geth—a shallow bowl-shaped mountain range west of Erasnus, east of Ta Minn, and south of Anarak. Chaotic but functional, Griselia runs on brood loyalty, dramatic flair, and an endless appetite for theatrical conflict.
+Griselia is a confederation of eight Scalawag goblin city-states in the Crags of Geth, a mountain range shaped like a shallow bowl. Erasnus lies to the east, Ta Minn to the west, and Anarak to the north. The goblins are loyal to their own broods first, and they love a dramatic quarrel. The confederation is chaotic, but it works.
 
-The goblins perpetually threaten to invade Erasnus. They never will. Everyone knows this. Trade continues regardless.
+The goblins constantly threaten to invade Erasnus. They will never do it, and everyone knows that, so trade carries on regardless.
 
 #### The Crags of Geth
 
-A bowl-shaped mountain range forming natural walls around a sheltered interior. The rim provides defense; the valleys within provide livable space for goblin settlements. Eight major valleys house eight city-states, each ruled by a brood-father lineage.
+The range curves in a shallow bowl whose open side faces north, toward Anarak. The peaks defend the goblins, and the valleys between them are sheltered enough to settle. There are eight major valleys. Each holds one city-state, ruled by its own line of brood-fathers.
 
-North of the Crags lies Anarak. South are the Browthiel Hills and the plains approaching Ta Minn.
+South of the Crags are the Browtheil Hills and the plains that run toward Ta Minn.
+
+#### Pholiki
+
+Pholiki is the easternmost city-state and the closest to Erasnus, so most of the trade and the theatrical diplomacy between the two passes through it.
 
 #### Dygon
 
-Central of the three eastern city-states. Known for its philosophers—Scalawag goblins who devote years to elaborate metaphysical arguments that outsiders find incomprehensible but goblins consider profound.
+Dygon is the middle one of the three eastern city-states, between Pholiki and Aster. It is known for its philosophers, Scalawag goblins who spend years on elaborate metaphysical arguments. Other goblins consider these arguments profound. Outsiders can't follow them.
 
 #### Aster
 
-Westernmost of the three eastern city-states. More militant reputation than its neighbors, though "militant" for Griselia still means more posturing than actual fighting.
-
-#### Codunp
-
-Interior city-state with a reputation for craftsmanship—when the goblins can focus long enough to finish projects. Codunp goods are either brilliant or baffling, with little middle ground.
-
-#### Gor
-
-Interior city-state. Less is known about Gor than the others; they keep to themselves more than typical Griselian goblins. Some suspect Gor harbors ambitions beyond theater.
-
-#### Grisel
-
-The largest city-state, occupying the deepest valley in the bowl. Grisel's brood-father claims ceremonial precedence over the others, which the other seven city-states politely ignore.
+Aster is the westernmost of the three eastern city-states. It has a more militant reputation than its neighbors, but by Griselian standards that still means more posturing than fighting.
 
 #### Bu
 
-The smallest city-state, tucked into a narrow valley near the northern rim. Bu trades more with Anarak than with Erasnus, and its goblins are quieter than their southern cousins. This is considered suspicious.
+Bu is the smallest city-state, in a narrow valley near the northern rim. It trades more with Anarak than with Erasnus. Its goblins are quieter than other Griselians, which makes the rest of the confederation suspicious of them.
+
+#### Grisel
+
+Grisel is the largest city-state and occupies the deepest valley in the bowl. Its brood-father claims ceremonial precedence over the others. The other seven city-states politely ignore the claim.
+
+#### Gor
+
+Gor is an interior city-state whose goblins keep to themselves more than most Griselians do, so less is known about it than about the others. The other brood-fathers suspect that Gor's ambitions are real and go beyond theater.
+
+#### Codunp
+
+Codunp is an interior city-state with a reputation for craftsmanship, at least when its goblins can focus long enough to finish a project. Most Codunp goods turn out either brilliant or baffling.
+
+#### Shinishini
+
+Shinishini, at the western end of the range, is known for its performers. Its theater troupes sometimes tour Erasnus and the countries beyond.
+
+<!-- author-notes -->
+- Map corrections: the painted range is a shallow curve open to the north, so the text no longer says it walls in an interior on all sides. Bu is no longer contrasted with "southern cousins," because the map puts it level with Grisel and south of the other six. "Browthiel Hills" is now "Browtheil Hills," matching the map label and that place's own page.
+- Pholiki and Shinishini were missing from the list of eight. Their entries here come from their own pages, and Shinishini's position comes from the map.
+- Unsettled: this page and Bu's put Bu near the northern rim. The map draws it in the middle of the range's width, about level with Grisel.
