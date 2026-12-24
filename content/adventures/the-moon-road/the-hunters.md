@@ -29,6 +29,10 @@ The party leaves [[tovekum]] on the morning of day 56. On the way in, the column
 Haldir draws the coast in the mud with his stick, then a river, then a long straight line between them. "Eight days," he says. "Same three rules. You walk where the one ahead walked, you don't speak in there, and when it goes quiet you stop." He looks at the line for a while. "There's a harbor where the river comes out. Twelve nights from now there's no moon, and Achtomo will be lying off it without a lamp. If you come to your senses before that, he'll be at Cold Landing two nights earlier." Somebody's grandmother gives you a parcel of dried fish and tells you to bring back the cloth.
 ```
 
+If the boat was damaged on evening 4, the assembly met later and the party leaves on day 58. Move the boots to day 59, Olivar to day 62, and the arrival at the camp and the hood race to day 66. The new porters are still at the landing, waiting to be signed on. Everything from day 67 keeps its date. In that case Haldir says ten nights instead of twelve, and his second meeting place is Cold Landing on the night of day 70, two nights later than the harbor.
+
+If the assembly has summoned Mireth to answer for her lie, the party is carrying the message.
+
 The party goes alone unless a player wants an escapee to come and that person has a reason. [[person-ilva-merrekan|Ilva]] has a good one if she is training as a guide. Nobody with a brand should walk into the camp, and the escapees will say so themselves.
 
 ## GM secrets
@@ -231,6 +235,8 @@ If they are being hunted for something they did at the camp or the warehouses, t
 
 They reach [[manual-mphdwfwf-2xx6w|Wasoo]] on day 70. Mireth gives them another forty marks for the Road's expenses. She wants to know the date of the march, and what the hunters are like.
 
+If the party brings the assembly's summons, she hears it through and does not defend herself. She says that she will come when the sixty are across.
+
 If someone tells her that the mark on her silver chest is on every crate in the hunters' camp, she does not speak for some time. She did not know. The chest comes from [[person-nuvia|Nuvia]], a shipowner in Gorath who has paid for perhaps half of everything the Road has done. Nuvia is also supplying the people whose success would close it. She sells to both and sees nothing strange in that.
 
 Mireth can ask her to stop. The silver is handed over on one of Nuvia's salvage hulks, a day's sail from Wasoo, and its master can answer for her. Nuvia's ships will turn out to need repairs. In return she wants a page signed by Mireth that says how much Nuvia has paid the Road, and when. It is to stay sealed until the empire falls, and then it will prove which side she was on.
@@ -255,7 +261,7 @@ Even if they part badly, she wishes them a safe road, and she keeps the names of
 
 ### If the party will not go near the hunters
 
-They can turn south after finding the boots and be at [[cold-landing]] on the night of day 66. Achtomo has them in Wasoo on day 68. They have the written order, the pay slip and the hood, and they do not have the date. Mireth can still recognize the mark if anyone describes the crate from Halfway Island.
+They can turn south after finding the boots and be at [[cold-landing]] on the night of day 66. Achtomo has them in Wasoo on day 68. A party that left the village on day 58 meets him there on day 70 and is in Wasoo on day 72. They have the written order, the pay slip and the hood, and they do not have the date. Mireth can still recognize the mark if anyone describes the crate from Halfway Island.
 
 ### If you skip this evening
 
