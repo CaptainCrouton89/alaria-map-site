@@ -54,6 +54,9 @@ const NEG =
 // scattered in the body — upright (3:4) for figures, landscape (4:3) for scenes.
 const SPEC = {
   banner:    { w: 1600, h: 900,  aspect: '16:9', imageSize: '2K' },
+  // Banners for the two page layouts that show them larger (frontmatter `layout:`).
+  'banner:full-height': { w: 2560, h: 1440, aspect: '16:9', imageSize: '4K' },
+  'banner:portrait':    { w: 1200, h: 1600, aspect: '3:4',  imageSize: '2K' },
   upright:   { w: 900,  h: 1200, aspect: '3:4',  imageSize: '2K' },
   landscape: { w: 1200, h: 900,  aspect: '4:3',  imageSize: '2K' },
 } as const;
@@ -62,11 +65,12 @@ interface Job {
   id: string;            // immutable codex id (frontmatter id)
   slot: string;          // R2 filename stem: 'banner' or e.g. 'illo-harbor'
   orientation: 'upright' | 'landscape';
+  layout?: 'full-height' | 'portrait'; // the entry's page layout, when it has one (banner only)
   prompt: string;        // the hand-written SUBJECT (no style, no negatives)
 }
 
 function specFor(job: Job) {
-  return job.slot === 'banner' ? SPEC.banner : SPEC[job.orientation];
+  return job.slot === 'banner' ? SPEC[job.layout ? `banner:${job.layout}` as const : 'banner'] : SPEC[job.orientation];
 }
 function fullPrompt(job: Job): string {
   return `${STYLE} ${job.prompt.trim()} ${NEG}`;
@@ -95,10 +99,12 @@ Single image:
   --slot <name>        R2 filename stem. 'banner' (default) → the page header + card preview;
                        anything else → a body illustration (e.g. 'illo-harbor', 'illo-rite').
   --orientation up|land  Illustration shape: 'upright' (3:4, figures) or 'landscape' (4:3, scenes).
-                       Ignored for the banner (always 16:9). Default: landscape.
+                       Ignored for the banner. Default: landscape.
+  --layout full-height|portrait  The page layout the entry uses, for its banner: 2560x1440, or upright 1200x1600.
+                       Default: the standard 1600x900 banner.
 
 Batch:
-  --jobs <file.json>   A JSON array of { id, slot?, orientation?, prompt }. Overrides the flags above.
+  --jobs <file.json>   A JSON array of { id, slot?, orientation?, layout?, prompt }. Overrides the flags above.
 
 Behavior:
   --model NAME         Gemini image model (default: gemini-3.1-flash-image — Nano Banana 2).
@@ -131,6 +137,12 @@ function normOrientation(s: string | null | undefined): 'upright' | 'landscape' 
   return 'landscape';
 }
 
+function normLayout(s: string | null | undefined): Job['layout'] {
+  if (s == null || s === 'full-height' || s === 'portrait') return s ?? undefined;
+  console.error(`Unknown layout "${s}". Use full-height or portrait.`);
+  process.exit(1);
+}
+
 // ── resolve jobs ──────────────────────────────────────────────────────────────
 let jobs: Job[] = [];
 const jobsFile = val('--jobs');
@@ -143,6 +155,7 @@ if (jobsFile) {
       id: String(j.id),
       slot: String(j.slot ?? 'banner'),
       orientation: normOrientation(j.orientation),
+      layout: normLayout(j.layout),
       prompt: String(j.prompt),
     };
   });
@@ -153,7 +166,7 @@ if (jobsFile) {
     console.error('Provide --id and --prompt (single image) or --jobs <file>. See --help.');
     process.exit(1);
   }
-  jobs = [{ id, slot: val('--slot') ?? 'banner', orientation: normOrientation(val('--orientation')), prompt }];
+  jobs = [{ id, slot: val('--slot') ?? 'banner', orientation: normOrientation(val('--orientation')), layout: normLayout(val('--layout')), prompt }];
 }
 
 // ── one generation ──────────────────────────────────────────────────────────

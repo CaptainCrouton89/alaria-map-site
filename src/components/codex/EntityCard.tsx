@@ -46,7 +46,9 @@ export function EntityCard({ entry, className = '' }: EntityCardProps) {
           src={entry.banner}
           // A client component: pass only the fields it reads, so the record's article text stays out of the page payload.
           entry={{ id: entry.id, entityType: entry.entityType, tags: entry.tags, name: entry.name }}
-          visual={visual} aspect="3 / 1" />
+          visual={visual} aspect="3 / 1"
+          // A wide strip of an upright portrait has to sit near the top to show the face.
+          objectPosition={entry.layout === 'portrait' ? '50% 12%' : undefined} />
       </div>
 
       {/* body */}

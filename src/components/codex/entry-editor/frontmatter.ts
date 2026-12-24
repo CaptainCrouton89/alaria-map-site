@@ -1,4 +1,4 @@
-import { MONSTER_ROLES } from '@/types/codex';
+import { MONSTER_ROLES, PAGE_LAYOUTS } from '@/types/codex';
 
 /** What the codex compiler (src/lib/codex-compile/compile.ts) accepts in entity frontmatter. */
 
@@ -48,7 +48,9 @@ export const FIELDS: FieldDoc[] = [
   { key: 'entityCategory', summary: 'Taxonomy axis for race/creature pages.', values: ENTITY_CATEGORIES },
   { key: 'banner', summary: 'Hero image URL. Left out, the first image in the body is used on cards.' },
   { key: 'bannerPosition', summary: 'CSS object-position for the banner crop, e.g. "50% 25%".' },
+  { key: 'bannerPositionPhone', summary: 'Banner crop on phones for the full-height layout, e.g. "17% 30%". Left out, it follows bannerPosition.' },
   { key: 'bannerHeight', summary: 'Banner minimum height in pixels (a number).' },
+  { key: 'layout', summary: 'Page style; needs a banner. portrait: an upright banner beside the text. full-height: a wide banner filling the first screen. Left out, the standard banner page.', values: [...PAGE_LAYOUTS] },
   { key: 'role', summary: 'Combat role on monster pages.', values: [...MONSTER_ROLES] },
   { key: 'statblocks', summary: 'List of statblock references: { id, system: dnd5e, label, cr }. The ids must exist as statblock files.' },
   { key: 'review', summary: 'Editorial review marker; not shown on the page.' },
@@ -104,6 +106,8 @@ export function validate(text: string, originalId: string | undefined): { issues
   enumCheck('weight', WEIGHTS);
   enumCheck('atmosphere', ATMOSPHERES);
   enumCheck('entityCategory', ENTITY_CATEGORIES);
+  enumCheck('layout', [...PAGE_LAYOUTS]);
+  if (get('layout') && !get('banner')) issues.push({ level: 'warn', key: 'layout', message: 'The layout needs a banner; without one the page uses the standard style.' });
   enumCheck('role', [...MONSTER_ROLES]);
   if (et && unquote(et.value) === 'overview') {
     const c = get('category');

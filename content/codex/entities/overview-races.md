@@ -7,6 +7,8 @@ atmosphere: civilization
 blurb: "The peoples who share the world, where their lineages came from, and the substance-deep lines that keep them apart."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/overview-races/banner.webp
 bannerPosition: "50% 22.8%"
+bannerPositionPhone: "17% 30%"
+layout: full-height
 ---
 
 Ask two Alarians from different peoples whether they are kin and you will get an argument that goes back to the making of the world. A human farmer and a dwarf trader can marry, raise flesh-and-blood children, and be buried in the same ground. A human and an elf cannot. The elf could outlive the human's great-grandchildren and still be reckoned a stranger to the family in a way that has nothing to do with custom. The line between them is older than custom. It runs down to what each was made from, and in Alaria what a people is made from settles almost everything about who it can join.
