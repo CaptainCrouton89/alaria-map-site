@@ -19,51 +19,49 @@ review:
   action: keep
   notes: "Uline dwarf nation, silvertongue outbreak; between Camaran and Bestacia; coord matches."
 ---
-A Uline dwarf nation in the mountains of the Middle Sea coast, between Camaran and Bestacia. Once a prosperous mining state, now a nightmare. The silvertongue outbreak has turned half the population into mercury-mouthed cannibals, and the infection is spreading.
+Ubrik is a Uline dwarf nation in the mountains of the Middle Sea coast, between Camaran and Bestacia. It was a prosperous mining state until its miners dug up slick silver, a mineral that turns anyone who swallows it into a cannibal with a mouth coated in liquid metal. These cannibals are called silvertongues. Half the population has become them, no cure exists, and the infection is still spreading.
 
-Member of the Aldriktch Trade Alliance, though the alliance is buckling under the crisis. Refugees flood neighboring states. Silvertongues raid across borders. No cure exists.
+Ubrik belongs to the Aldriktch Trade Alliance, which is buckling under the crisis. Refugees are flooding into the neighboring states, and silvertongues raid across the same borders.
 
-Ubrik never had a crown. Authority belonged to the Wardens' Table, the senior mine-wardens of the great northern and southern fields, who settled disputes among themselves and apportioned the deep work between their fields. The Table came apart as the northern wardens died in their own shafts. What remains of it sits in the south and speaks for no one above the refugee line.
+Ubrik never had a crown. It was governed by the Wardens' Table, made up of the senior mine-wardens of the great northern and southern fields, who settled disputes among themselves and divided the deep work between their fields. The Table fell apart as the northern wardens died in their own shafts. Its surviving members sit in the south and have no authority over the abandoned north.
 
-#### The Northern Mines
+### The northern mines
 
-Where the outbreak began. Dozens of mining settlements, now silent or overrun. This is where Slick Silver was first discovered—a shimmering, mercury-like mineral in the deepest tunnels. The mines are considered lost. Anyone who enters doesn't come back.
+The outbreak began here in 3358 SD, when miners in the Dnyrrak Cut, the deepest shaft in the northern field, broke into the first known vein of slick silver. The field held dozens of mining settlements, and all of them are now silent or overrun. The rest of Ubrik considers the mines lost, because nobody who goes in comes back.
 
-The silvertongues nest here in growing numbers, emerging to raid the surface when hungry.
+Silvertongues nest in the tunnels in growing numbers and come up to raid the surface when they are hungry.
 
-#### The Southern Mines
+### The southern mines
 
-Still operational, barely. Refugees and remaining miners have fortified these settlements, hoping the infection hasn't spread this far. Paranoia is extreme—anyone showing signs of silver in their mouth is killed immediately. Some innocent dwarves have been murdered over dental fillings.
+The southern mines are still working, though barely. Refugees and the remaining miners have fortified the settlements around them and hope the infection has not already arrived. They are so afraid of it that anyone seen with silver in their mouth is killed on the spot. Some of the dwarves killed this way were healthy and had dental fillings.
 
-#### Slick Silver
+### Slick silver
 
-A corrupted mineral, liquid-metallic and shimmering. Those who see it feel compelled to touch it. Those who touch it feel compelled to taste it. Those who taste it transform.
+Slick silver is a corrupted mineral that shimmers and flows like mercury. Anyone who sees it feels compelled to touch it, and anyone who touches it feels compelled to taste it. Tasting it is what causes the transformation.
 
-The silver coats the mouth first—teeth and tongue gleaming metallic. Then it spreads through the blood. Veins turn silver beneath the skin. The eyes go mirror-bright. Reason dissolves into hunger.
+The silver coats the teeth and tongue first, then spreads through the blood until the veins show silver beneath the skin. The eyes turn as bright as mirrors. By the end the victim cannot be reasoned with and is driven by hunger.
 
-Silvertongues are cunning hunters. They ambush, overwhelm, and force Slick Silver down their victims' throats to spread the infection. They retain enough intelligence to use tools and set traps.
+Silvertongues are cunning hunters that keep enough intelligence to use tools and set traps. They travel in packs, ambush their victims, and overwhelm them by numbers. Then they force slick silver down their victims' throats to spread the infection. Fire works against them, but they are fast enough that using it is difficult.
 
-No cure is known. The infected cannot be reasoned with. Fire works, but silvertongues are fast and travel in packs.
+### The refugee camps
 
-#### The Refugee Camps
+Thousands of dwarves who have lost everything are camped along Ubrik's western and eastern borders, waiting to be let into Bestacia or Camaran. Some have been stuck there for months. Conditions are terrible, and ordinary diseases spread easily through the camps.
 
-Along Ubrik's southern and western borders, desperate camps have formed. Thousands of dwarves with nothing, waiting to be allowed into Bestacia or Camaran. Conditions are terrible. Disease (normal disease, not silvertongue) spreads easily. Some refugees have been stuck in camps for months.
+The host countries are hostile to them. Rumors that any Ubrik dwarf might be secretly infected have led to violence and discrimination.
 
-Host countries are hostile. Rumors that any Ubrik dwarf might be secretly infected have led to violence and discrimination.
+### The border crisis
 
-#### The Border Crisis
+Silvertongue raiding parties have struck into Bestacia and southwestern Camaran. Both countries are fortifying their borders and demanding that Ubrik contain the problem, although Ubrik barely has a government left to do it. The members of the Alliance are divided over who is responsible and who should commit troops.
 
-Silvertongues don't respect borders. Raiding parties have struck into Bestacia and eastern Camaran. Both countries are fortifying their borders and demanding Ubrik "contain" the problem—but Ubrik's government barely exists anymore. The alliance is fracturing over who bears responsibility and who should commit troops.
+### The mine-rights
 
-#### The mine-rights
+Every shaft and gallery in Ubrik was held under a warden's title, and those titles stayed valid when the northern wardens fled. The wardens carried the deeds south in their baggage. A deed to a mine full of silvertongues buys nothing in a refugee camp, so when a buyer came from Watar, many of them were ready to sell.
 
-The vein that killed the north did not settle who owns it. Every shaft and gallery in Ubrik was held under a warden's title, and those titles did not die with the wardens who fled. They went south in the refugees' baggage: deeds to plague-filled ground, worth nothing in a camp. Watar found its opening there.
+The buyer is the Strugmar trading house. It has spent the last several years acquiring northern mine-rights from fleeing Uline wardens for the price of passage and a winter's bread. Drazvik Strugmar's factors work the border camps with chests of Watari coin and contracts ready to sign, and a warden with starving children signs. The house knows that the northern fields will stay deadly for years and that it cannot dig there now. Strugmar is betting that the vein will run out or be sealed within a generation. Whoever holds the deeds when the last silvertongue is burned would then own the next age of Clueandan silver outright.
 
-The Strugmar trading house of Watar has spent the last several years buying northern mine-rights off fleeing Uline wardens for the price of passage and a winter's bread. Drazvik Strugmar's factors work the border camps with chests of Watari coin and clean paper, and a warden with starving children signs. The house is not buying silver it can dig; the northern fields are death and will stay death for years. It is buying title. Strugmar is betting that the vein runs out or gets sealed within a generation, and that whoever holds the deeds when the last silvertongue is burned will own the next age of Clueandan silver outright.
+The southern remnant of the Wardens' Table is bitter that the buyers arrived before any help did. Ubrik signed the Aldriktch pact and has relied on it for nearly two centuries. The Alliance spent years debating who owed troops and grain to a dying member, and it sent neither. While the camps waited for that relief, the deeds went west into a Strugmar strongbox. The wardens who signed knew exactly what they were giving up.
 
-What galls the southern remnant of the Wardens' Table is the order in which help arrived. The Aldriktch Trade Alliance, the pact Ubrik signed and has leaned on for two centuries, spent years debating who owed troops and grain to a dying member and sent neither. Watar sent buyers. The deeds went north into a Strugmar strongbox while the camps waited on relief that never came, and the wardens who signed knew exactly what they were signing away.
-
-Not all of it sells. Vendmar, the senior surviving warden of the southern field, has refused every offer the Strugmar factors have brought him, and has forbidden the wardens still under him to sell so much as a worked-out gallery. He keeps the Gruvhak field running on the old terms, un-mortgaged and undermanned, one deep cut at a time, with the killings at the shaft-head that the paranoia of the south demands. It costs him. Coin he will not take is bread his people do not eat, and the field yields a fraction of what it did before the strike. He holds it anyway. A warden who sells his field, he argues, has already become what the silver makes of a dwarf. For the scattered south he has become the nearest thing the Table still has to a voice.
+Vendmar, the senior surviving warden of the southern field, has refused every offer from the Strugmar factors. He has forbidden the wardens still under him to sell even a worked-out gallery. He keeps the Gruvhak field running on the old terms, with no mortgage and too few miners, opening one deep cut at a time. He also allows the killings at the shaft-head, because the frightened south demands them. The field yields a fraction of what it did before the outbreak, and the coin he turns down would have bought bread for his people. Vendmar argues that a warden who sells his field has already become what the silver makes of a dwarf. The scattered southerners now treat him as the nearest thing the Table has to a voice.
 
 > A deed is a promise to dig. I made mine to the Table and to the dead in the Dnyrrak, not to a clerk from Watar with a chest of coin. Tell Strugmar the Gruvhak field is not for sale. Tell him slowly, so it has time to sink in.
 > — Vendmar, warden of the southern field
@@ -79,3 +77,5 @@ Coined names (onomastics-dwarf.md, Norse deep-clan branch; Uline are deep-delve/
 - Vendmar (warden, personal name): V- labial onset (cf. worked example Vorekum) + -nd- nasal cluster (recurring) + -mar height/clan suffix (cf. event warden Grømgar's -gar). Distinct onset from the event's Grømgar to avoid reader confusion.
 - Gruvhak (the southern field he holds): Gru- prefix (growth/weight, cf. Gruynmar) + -hak hard-stop place terminal (cf. worked example Grømnhak); reads minelike (echoes Norwegian "gruve"). Sits alongside existing Dnyrrak Cut (-rrak) in the north.
 Vendmar is prose-only (no person entity created; matches W3 scope = ubrik.md only).
+
+Prose rewrite, map corrections (checked with map shot): the page put refugee camps on Ubrik's "southern and western borders", but the south is open coast on Nodery Bay. Bestacia is west and Camaran is north and east, so the camps are now on the western and eastern borders. Raids into "eastern Camaran" became southwestern Camaran, the part that touches Ubrik. The Strugmar deeds went "north" to Watar; Watar lies to the west (watar.md also puts Ubrik east of Watar), so they now go west. The date 3358 SD and the Dnyrrak Cut's description come from event-the-slick-silver.md, added so that Vendmar's quotation makes sense. "Two centuries" in the Alliance became "nearly two centuries" to match the founding around 3200 SD.
