@@ -2,7 +2,7 @@
 id: "748"
 name: "Eir"
 entityType: region
-blurb: "A small rocky island north of Pii, uninhabited except for seabirds and the occasional hermit."
+blurb: "A small rocky island northeast of Pii, uninhabited except for seabirds and the occasional hermit."
 coordinates: [288, 203]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2132"]
@@ -14,8 +14,11 @@ review:
   action: keep
   notes: "Coherent, on-theme uninhabited-island vignette. Geography consistent with map: small isolated island NE of the Phii/Phiora cluster, open water all around. Basalt/Kajiit-eruption legend ties it plausibly to Phii. No member pins; no contradictions with coordinates."
 ---
-A small rocky island north of Pii, uninhabited except for seabirds and the occasional hermit. Eir has no fresh water, no harbor, and no value except as a navigation landmark.
+Eir is a small rocky island northeast of Pii. Nobody lives there except seabirds and the occasional hermit. It has no harbor and no fresh water, and its only use is as a landmark for passing ships.
 
-Local legend claims Eir was once part of Pii, blown off during the ancient Kajiit eruption. Whether true or not, the island's basalt composition matches the volcano's output. The Verucan consider Eir ill-omened—a reminder of what the mountain can do—and avoid it.
+The Verucan dwarves of Pii tell a legend that Eir was once part of their own island, blown off in the ancient eruption of Mount Kajiit. The rock fits the story, since Eir is made of the same basalt the volcano produces. The Verucan consider the island ill-omened because it reminds them what the mountain can do, and they stay away from it.
 
-Shipwrecked sailors occasionally wash up on Eir's shores. Most don't survive long enough for rescue. The few who do report hearing strange sounds from the rocks at night, though this is usually attributed to wind, waves, and dehydration.
+Shipwrecked sailors occasionally wash up on Eir's shores, and most die before anyone rescues them. The few survivors report strange sounds coming from the rocks at night. People who hear these accounts usually blame the wind, the waves, and dehydration.
+
+<!-- author-notes -->
+Direction corrected from "north of Pii" to "northeast of Pii" in the blurb and body. The painted map shows Eir off Pii's northeast coast, and phiora.md also places it to the northeast.
