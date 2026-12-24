@@ -2,7 +2,7 @@ import L from 'leaflet';
 import type { MapConfig } from '@/types/location';
 
 // 100 tiles, about 1.6 MB, cover the whole world at this level.
-const BACKDROP_ZOOM = 2;
+export const BACKDROP_ZOOM = 2;
 
 /**
  * A blurry copy of the whole world that sits behind the sharp tiles, so a place whose sharp
@@ -18,6 +18,7 @@ export function createBackdropTiles(tilesPath: string, config: MapConfig, world:
     noWrap: true,
     tileSize: config.tileSize,
     zIndex: 0,
+    className: 'backdrop-tiles',
     bounds: world,
   });
   // Leaflet loads only the tiles in view. Covering the world here loads them all once and keeps them.
