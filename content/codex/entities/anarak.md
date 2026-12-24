@@ -21,7 +21,7 @@ review:
   action: keep
   notes: "Verified geography vs map+near. Argysis (918) at y=115 is N of Anarak (y=130); Griselia/Crags of Geth (591) at y=142 is S — both border directions in body and Borders section correct. Black Hills described as northern basin matches label (top-left). No bogus E/W borders remain. Body geographically correct; no prose changes."
 ---
-A basin nation ruled by the black dragon Tepheranos, squeezed between the Crags of Geth to the south and Argysis in the Kharvorn Mountains to the north. The population has been brainwashed over two centuries to see their dragon overlord as a savior rather than a tyrant.
+A basin nation ruled by the black dragon Tepheranos, squeezed between the Crags of Geth to the south and Argysis in the Kharvorn Mountains to the north. Tepheranos has ruled for two centuries. Over the last hundred years he has taught his subjects to see him as their savior rather than their tyrant.
 
 Anarak is militaristic, isolated, and hungry for expansion—but locked in a standoff with Argysis, where Tepheranos's treacherous brother Rothogomos rules.
 
@@ -42,4 +42,4 @@ The feud never resolved into a war. Neither dragon can move on a third target wh
 
 <!-- author-notes -->
 - Added the trade with Griselia, most of it through Bu, to match `bu` and `griselia`. The page used to mention only raids.
-- Tepheranos has ruled for about two centuries, since the Dragon Betrayal of about 3176 SD. The page used to say one.
+- Tepheranos has ruled for about two centuries, since the Dragon Betrayal of about 3176 SD.
