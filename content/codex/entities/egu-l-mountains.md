@@ -2,7 +2,7 @@
 id: "939"
 name: "Egül Mountains"
 entityType: wilderness
-blurb: "The eastern arm of the Gül Mountains, separating the Breidleheis basin from the broader Kharvorn range."
+blurb: "The eastern arm of the Gül Mountains, separating the Breidlheiss Basin from the broader Kharvorn range."
 coordinates: [328, 141]
 zoomLevel: 4
 tags: ["mountains", "giants"]
@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Eastern arm of Gül Mtns, geo matches pin (328,141 E of basin). Detailed Stonetop Mines section. Coherent, on-theme."
 ---
-The eastern arm of the Gül Mountains, separating the Breidleheis basin from the broader Kharvorn range. The Egül peaks are the tallest and most rugged of the Gül ranges, forming an imposing wall that has long protected the giants from eastern incursions.
+The eastern arm of the Gül Mountains, separating the Breidlheiss Basin from the broader Kharvorn range. The Egül peaks are the tallest and most rugged of the Gül ranges, forming an imposing wall that has long protected the giants from eastern incursions.
 
 #### Geography
 

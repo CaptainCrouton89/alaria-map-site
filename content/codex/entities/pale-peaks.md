@@ -31,7 +31,7 @@ No one has returned from attempting to cross the polar waste beyond. Expeditions
 
 Azanfrain exists because the Pale Peaks occasionally disgorge creatures that don't belong in the warmer north. The Fengruk classify these threats into two broad categories:
 
-**Frostwalkers** are humanoid figures of animated ice and frozen flesh, not undead in the traditional sense but not alive either. They appear during deep winter, crossing the frozen strait in groups of three to twelve, and seem drawn toward heat sources. A frostwalker that reaches a settlement will attempt to extinguish every fire, kill every warm-blooded creature, and freeze every building before moving on to the next target. They don't communicate, don't negotiate, and don't retreat.
+**Frostwalkers** are humanoid figures of animated ice and frozen flesh, not undead in the traditional sense but not alive either. They come north in deep winter in groups of three to twelve, through the passes below Azanfrain or across the strait when it freezes, and seem drawn toward heat sources. A frostwalker that reaches a settlement will attempt to extinguish every fire, kill every warm-blooded creature, and freeze every building before moving on to the next target. They don't communicate, don't negotiate, and don't retreat.
 
 The Fengruk believe frostwalkers are corpses animated by the polar cold itself, the bodies of explorers and animals that died in the southern waste, somehow preserved and mobilized by whatever force rules there. This theory is unproven but widely accepted.
 
@@ -47,9 +47,9 @@ Whether this entity still exists, whether it's connected to the ongoing threats 
 
 #### The Ice Bridge
 
-During the coldest winters, the Shrapnel Strait freezes solid enough to walk on. This creates a temporary land bridge between the Pale Peaks and the rest of the Dragon's Spine, a bridge that frostwalkers and occasionally ice wyrms use to migrate north.
+During the coldest winters, the Shrapnel Strait freezes solid enough to walk on. At other times the only way north on foot is over the mountain passes below Azanfrain. The ice gives frostwalkers and occasionally ice wyrms a second way, far to the west of the fortress.
 
-Azanfrain's garrison doubles during freeze periods, and the fortress maintains stocks of alchemical fire specifically for breaking ice bridges before they fully form. The goal is to maintain enough open water that creatures from the peaks can't simply walk north. This works most years. Some years, the cold comes too fast.
+Azanfrain's garrison doubles during freeze periods. Before winter it sends crews about 145 miles west to the strait with stocks of alchemical fire, to break up the ice before it can bear weight. If the water begins to close, they warn the fortress by signal fire. The goal is to maintain enough open water that creatures from the peaks can't go around the guarded passes. This works most years. Some years, the cold comes too fast.
 
 #### The Bleached Ruins
 
@@ -58,3 +58,6 @@ Walls, foundations, and the broken stumps of towers stand on the northern slopes
 The ice that holds the ruins is not the seasonal freeze of the modern peaks. It is the same deep cold that bleached the whole range white, ancient and unrelenting, and no summer thaw has ever loosened its grip on these stones. The Fengruk take it for the mark the Cold left when it passed, the place where its old winter pooled and stayed. Whether the builders served that cold, walled themselves against it, or studied it until it took them, nothing in the ruins answers.
 
 The Fengruk do not know who built them, and they do not investigate. Some doors, they say, are better left frozen shut.
+
+<!-- author-notes -->
+- The Pale Peaks join the Bellowing Mountains by land, as painted, and Azanfrain guards the passes there. The page used to make the frozen strait the only way north.

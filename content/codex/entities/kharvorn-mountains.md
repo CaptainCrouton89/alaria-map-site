@@ -122,7 +122,7 @@ A state in the Kharvorn Mountains.
 
 ### Ngül Mountains
 
-The northern arm of the Gül Mountains, forming the upper boundary of the Breidleheis basin. The Ngül range is the most heavily settled of the three Gül ranges, with the majority of Güli giant clans claiming traditional territories among its peaks and valleys.
+The northern arm of the Gül Mountains, forming the upper boundary of the Breidlheiss Basin. The Ngül range is the most heavily settled of the three Gül ranges, with the majority of Güli giant clans claiming traditional territories among its peaks and valleys.
 
 #### Geography
 

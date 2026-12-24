@@ -1,6 +1,7 @@
 ---
 id: "479"
 name: "Breidlheiss Basin"
+aliases: ["Breidleheis"]
 entityType: region
 blurb: "The high mountain basin where the Güli giants graze their herds, walled by the Ngül Mountains to the north, the Egül to the east and the Sorgül to the southeast."
 coordinates: [319, 145]
@@ -9,7 +10,7 @@ tags: ["region", "giants"]
 sources: ["all_sections_formatted/Clueanda.md#L3159", "all_sections_formatted/Clueanda.md#L555"]
 relations:
   - { rel: spatial, kind: borders, target: "477", note: "W" }
-  - { rel: spatial, kind: borders, target: "411", note: "S (Breidleheis basin lies north of Adron, between Camaran and Adron)" }
+  - { rel: spatial, kind: borders, target: "411", note: "S (Breidlheiss Basin lies north of Adron, between Camaran and Adron)" }
   - { rel: spatial, kind: within, target: "9000" }
   - { rel: polity, kind: ruledBy, target: "person-filgerran-ii", note: "king from Gülheim; authority ceremonial, more arbiter than sovereign" }
   - { rel: culture, kind: inhabitedBy, target: "race-giant-guli" }
@@ -65,3 +66,4 @@ Lost Lake lies high in the Sorgül Mountains. The giants forbid anyone to enter 
 - Stonetop Mines: this page used to call it a working human-giant mine in the Egül Mountains. The printed map marks it with the purple ruin symbol in the foothills west of the basin, southwest of Gülheim, and stonetop-mines.md describes it as abandoned, so this page now treats it as a ruin on the Camaran frontier.
 - The western frontier has hills and peaks between Gülheim and Stonetop on the painted map. The joint operation follows stonetop-mines.md, the danger to the Camaran towns follows person-filgerran-ii.md, and the exception to the giants' silence follows lost-lake.md.
 - Added Crosswend, which explains why traders need a giant escort. The name itself and the GM answers are in `creature-crosswend`.
+- The painted label reads Breidleheis. That spelling is an alias here, and every page uses Breidlheiss Basin.

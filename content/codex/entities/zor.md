@@ -29,7 +29,7 @@ Zor's existence is predicated on an agreement with Ezra Olkanis, the ancient dra
 
 **The terms:**
 
-Zor must not disturb the interior. The dragon's primary demand. Certain ruins are forbidden. Certain lakes, most of them in the Wer Azenzi region, must never be approached, and people may visit the rest of that region for no more than three days at a time. Certain paths must not be walked. The boundaries shift over decades; the dragon occasionally sends word through means the council does not discuss publicly. Zor obeys without question.
+Zor must not disturb the interior. The dragon's primary demand. Certain ruins are forbidden. Certain lakes, most of them in the Wer Azenzi region, must never be approached. Zor's people may visit the other lakes there by one route, which guides from the Foresters' Guild know, and may stay no more than three days at a time, counted from arrival. Certain paths must not be walked. The boundaries shift over decades; the dragon occasionally sends word through means the council does not discuss publicly. Zor obeys without question.
 
 Zor must report what it observes. Changes in the forest. Unusual activity. Strangers asking questions about the interior. The dragon wants to know what happens at her borders. Zor's Watchers maintain constant observation and send reports through channels established centuries ago.
 
@@ -129,5 +129,5 @@ The commercial district along the waterfront, where trade happens and foreigners
 **The Archive's Secrets**: The restricted sections of the Archive may contain knowledge that shouldn't be recovered: Riin techniques, reasons for their choice, possibly even methods to reverse the merger or communicate with what they became. Some in the Archive argue this knowledge should be destroyed. Others hold it's why the dragon wants it preserved.
 
 <!-- author-notes -->
-- Some lakes at Wer Azenzi are forbidden, and the rest may be visited for up to three days, as on wer-azenzi.
+- Some lakes at Wer Azenzi are forbidden, and the rest may be visited for up to three days, counted from arrival, as on wer-azenzi.
 - Ekri, the last independent Riin, speaks the language. Nobody in Zor does.

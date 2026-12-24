@@ -50,9 +50,11 @@ Ezra Olkanis includes Wer Azenzi in her territorial prohibitions, but the rules 
 
 - No approach at all to the lakes the dragon has forbidden
 - No contact with the water beyond necessity
-- No more than three days in the lake region at a time
+- No more than three days in the lake region at a time, counted from arrival
 - Immediate departure if symptoms of absorption appear
 - No attempts to communicate with whatever the lakes contain
+
+The walk from Zor takes about ten days each way and does not count toward the three. Guides from the Foresters' Guild lead parties along the one route the pact allows, which keeps well to the south of the part of the forest where the dragon lives.
 
 These rules are enforced through the same mechanisms as other pact terms: violators tend to vanish, and the dragon's involvement is assumed but never proven.
 
@@ -66,6 +68,6 @@ These rules are enforced through the same mechanisms as other pact terms: violat
 
 <!-- author-notes -->
 - The merged Riin are dimly aware. The page said they were not conscious, but ekri-towers has them calling to Ekri.
-- Some lakes are forbidden outright, as on zor. The three-day rule covers the others.
+- Some lakes are forbidden outright, as on zor. The three-day rule covers the others and starts on arrival, because the nearest are about 120 miles from the city.
 - Ekri speaks Riin, so the page no longer calls it a dead language.
 - Anyone who walks into a lake under the pull joins the Riin in the forest, as in upoceax.

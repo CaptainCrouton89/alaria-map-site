@@ -27,7 +27,7 @@ The Bellowing Mountains are geologically distinct from the surrounding Dragon's 
 
 Three major peaks anchor the range: Sildraz's Crown in the center (where the World Forge burns), Durkarn's Fang to the northwest, and Morgrun's Pillar to the northeast. Between them spread lesser peaks, glacier-filled valleys, and the entrances to the dwarven cities that honeycomb the stone.
 
-The southern slopes descend toward the Shrapnel Strait, cut by numerous streams that eventually feed into the eastern channels. The northern slopes give way to the Hills of Sarrow, a gradual transition from frozen peaks to windswept grassland. The eastern reaches extend toward the Shirik River headwaters before giving way to territories beyond Fengruk control.
+The southwestern slopes descend toward the Shrapnel Strait, cut by numerous streams that eventually feed into the eastern channels. To the south the mountains run on without a break into the Pale Peaks. The northern slopes give way to the Hills of Sarrow, a gradual transition from frozen peaks to windswept grassland. The eastern reaches extend toward the Shirik River headwaters before giving way to territories beyond Fengruk control.
 
 #### Climate
 
@@ -53,7 +53,7 @@ No maintained route leads south toward the Pale Peaks. The Fengruk have delibera
 
 #### Azanfrain
 
-The fortress of Azanfrain sits at the southern edge of Fengruk territory, built into a spur of rock overlooking the northern Shrapnel Strait. From here, watchers monitor the ice conditions, track creature movements on the Pale Peaks slopes, and coordinate responses when frostwalkers or ice wyrms attempt to migrate north.
+The fortress of Azanfrain sits at the southern edge of Fengruk territory, built into a spur of rock above the passes that lead north from the Pale Peaks. From here, watchers track creature movements on the Pale Peaks slopes and coordinate responses when frostwalkers or ice wyrms attempt to migrate north. Before winter the garrison also sends crews about 145 miles west to the Shrapnel Strait. They break up the ice so that nothing can cross it and go around the passes, and they report to the fortress by signal fire.
 
 Azanfrain is not a comfortable posting. The garrison rotates every six months. Longer deployments tend to produce psychological effects the Fengruk euphemistically call "ice-sight." But the work is necessary. Without Azanfrain, threats from the peaks would reach the forge cities unchallenged.
 
@@ -62,3 +62,6 @@ Azanfrain is not a comfortable posting. The garrison rotates every six months. L
 The titan-era tunnel systems extend far deeper than the Fengruk currently occupy. The forges themselves are relatively shallow—built for titan convenience rather than dwarven preference, but shafts descend into darkness that no one has fully explored. The Fengruk have sealed most of these lower passages, not from fear of what might be down there, but from respect for whatever the titans were keeping separate from the working levels.
 
 Occasionally, sounds rise from the sealed depths, and they are not the sounds of forges. The Fengruk don't discuss this publicly. The mountains bellow, they say. That's all.
+
+<!-- author-notes -->
+- Azanfrain is above the overland passes, about 145 miles from the head of the Shrapnel Strait, as painted. It used to overlook the strait.
