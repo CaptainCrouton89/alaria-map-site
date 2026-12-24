@@ -108,7 +108,7 @@ vec4 brokenMoon(vec2 px) {
     float lit = 0.26 + 0.74 * smoothstep(-0.15, 0.95, dot(n, normalize(vec3(-0.65, -0.45, 0.55))));
     float seas = smoothstep(0.38, 0.66, fbm(q * 1.9 + 40.0));
     vec3 face = mix(vec3(0.70, 0.75, 0.74), vec3(0.36, 0.43, 0.47), seas * 0.7) * lit * (0.72 + 0.5 * fbm(q * 7.0 + 12.0));
-    face += vec3(0.30, 0.38, 0.38) * smoothstep(0.09, 0.0, inner) * lit; // the broken faces are paler
+    face += vec3(0.30, 0.38, 0.38) * (1.0 - smoothstep(0.0, 0.09, inner)) * lit; // the broken faces are paler
     c = vec4(face, 1.0) * cover;
   }
   // Dust and grit along the trail
@@ -123,9 +123,9 @@ vec4 brokenMoon(vec2 px) {
     vec2 f = fract(at) - 0.25 - 0.5 * vec2(hash(cell + 2.0), hash(cell + 5.0));
     f *= vec2(1.0, 0.6 + 0.9 * hash(cell + 6.0));
     float size = 0.03 + 0.12 * pow(hash(cell + 8.0), 3.0);
-    grit += step(hash(cell), 0.42 * trail) * smoothstep(size + soft * scale, size, length(f)) * (0.25 + 0.4 * hash(cell + 4.0));
+    grit += step(hash(cell), 0.42 * trail) * (1.0 - smoothstep(size, size + soft * scale, length(f))) * (0.25 + 0.4 * hash(cell + 4.0));
   }
-  vec4 dust = vec4(vec3(0.60, 0.68, 0.68), 1.0) * (grit + 0.05 * trail * fbm(p * 3.0));
+  vec4 dust = vec4(vec3(0.60, 0.68, 0.68), 1.0) * min(grit + 0.05 * trail * fbm(p * 3.0), 1.0);
   c += dust * (1.0 - c.a);
   return c * mix(0.62, 1.0, lost.w);
 }
@@ -319,9 +319,9 @@ void main() {
     float across = dot(g, vec2(-outward.y, outward.x));
     float near = length(g);
     // Where the Ezz Rift broke it the wall is uneven and stands a little open.
-    float broken = smoothstep(58.0, 20.0, near);
+    float broken = 1.0 - smoothstep(20.0, 58.0, near);
     float jag = broken * 7.0 * (noise(vec2(across * 0.10, 2.0)) - 0.5);
-    float gap = broken * 2.6 * smoothstep(34.0, 0.0, abs(across));
+    float gap = broken * 2.6 * (1.0 - smoothstep(0.0, 34.0, abs(across)));
     float side = pastWall + jag;
     float outside = smoothstep(-0.8, 0.8, side + gap);
     vec3 ezz = outside > 0.0 || near < 200.0 ? openEzz(s) : vec3(0);
@@ -342,8 +342,9 @@ void main() {
         float lean = i == 0 ? 0.10 : i == 1 ? 0.85 : -0.70;
         float path = 15.0 * (noise(vec2(depth * 0.055, 7.0)) - noise(vec2(0.0, 7.0))) + 5.0 * (noise(vec2(depth * 0.21, 3.0)) - 0.5);
         path += lean * max(depth - from, 0.0) + (i == 0 ? 0.0 : 6.0 * (noise(vec2(depth * 0.16, id * 9.0)) - noise(vec2(from * 0.16, id * 9.0))));
-        float fade = smoothstep(reach, from, depth) * step(from, depth);
-        crack = max(crack, fade * (0.75 * exp(-pow((across - path) / 0.8, 2.0)) + 0.13 * exp(-abs(across - path) / 5.0)) * (i == 0 ? 1.0 : 0.65));
+        float fade = (1.0 - smoothstep(from, reach, depth)) * step(from, depth);
+        float offset = (across - path) / 0.8;
+        crack = max(crack, fade * (0.75 * exp(-offset * offset) + 0.13 * exp(-abs(across - path) / 5.0)) * (i == 0 ? 1.0 : 0.65));
       }
       vec3 leak = vec3(0.93, 0.74, 0.64);
       c += leak * crack * 0.50 * hot;
@@ -391,15 +392,16 @@ void main() {
     float song = 0.0;
     for (int i = 0; i < 3; i++) {
       float age = fract(time * 0.16 + float(i) / 3.0);
-      song += exp(-pow((r - age * 0.92) * 34.0, 2.0)) * smoothstep(0.0, 0.12, age) * (1.0 - age) * 0.75;
+      float offset = (r - age * 0.92) * 34.0;
+      song += exp(-offset * offset) * smoothstep(0.0, 0.12, age) * (1.0 - age) * 0.75;
     }
     float flame = exp(-r * r * 260.0) + 0.42 * exp(-r * r * 26.0);
-    vec3 c = (vec3(1.0, 0.78, 0.40) * song + vec3(1.0, 0.86, 0.56) * flame) * choir * smoothstep(1.0, 0.85, r);
+    vec3 c = (vec3(1.0, 0.78, 0.40) * song + vec3(1.0, 0.86, 0.56) * flame) * choir * (1.0 - smoothstep(0.85, 1.0, r));
     color = vec4(min(c, 1.0), min(max(c.r, max(c.g, c.b)), 1.0));
     return;
   }
   if (kind < 0.0) {
-    float dot = 0.5 * smoothstep(1.0, 0.45, r);
+    float dot = 0.5 * (1.0 - smoothstep(0.45, 1.0, r));
     color = vec4((kind > -1.5 ? vec3(0.91, 0.83, 0.63) : vec3(0.69, 0.60, 0.89)) * dot, dot);
     return;
   }
@@ -408,6 +410,6 @@ void main() {
   float rays = 0.55 * (exp(-p.y * 48.0) * exp(-p.x * 5.0) + exp(-p.x * 48.0) * exp(-p.y * 5.0));
   vec3 tint = kind < 2.0 ? vec3(1.0, 0.80, 0.42) : kind < 3.0 ? vec3(0.62, 0.78, 1.0) : vec3(1.0, 0.42, 0.14);
   vec3 c = mix(tint, vec3(1.0, 0.96, 0.90), 0.8) * core + tint * (halo + rays);
-  c *= glow * smoothstep(1.0, 0.75, r);
+  c *= glow * (1.0 - smoothstep(0.75, 1.0, r));
   color = vec4(c, min(max(c.r, max(c.g, c.b)), 1.0));
 }`;
