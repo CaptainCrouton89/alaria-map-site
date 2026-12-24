@@ -80,7 +80,7 @@ Krania is a fortress-city and port on the northern coast, at the mouth of the Ri
 
 #### Balastaiika
 
-Balastaiika is a central city on the edge of Astrella Forest. It is an administrative center and a market town, and it has become a refuge for Gyv fleeing the war in the west. The city is crowded and tense, and many of the newcomers have lost everything. Crime is high, and people trust each other even less than Gyv usually do.
+Balastaiika is a central city on the edge of Aestrella Forest. It is an administrative center and a market town, and it has become a refuge for Gyv fleeing the war in the west. The city is crowded and tense, and many of the newcomers have lost everything. Crime is high, and people trust each other even less than Gyv usually do.
 
 #### Malesi
 

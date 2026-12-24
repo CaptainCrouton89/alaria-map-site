@@ -22,7 +22,7 @@ Sheîr is an island kingdom on the eastern edge of the Western Isles, between th
 
 ### Position and borders
 
-The Sea of Merchants lies to the southeast, and the coast of Kabir is about 155 miles away across it. To the north are the Aikon Tidal Islands. The Aikon also hold the large islands to the east around Peîndolyn. The Shattered Sea and the Dolphin Islands lie to the west, and the Drifting Isles to the southwest. Phyndarr Sound is about 335 miles to the north. To the south, open water runs toward Istokos.
+The Sea of Merchants lies to the southeast, and the coast of Kabir is about 155 miles away across it. To the north are the Alkron Tidal Islands. The Alkron also hold the large islands to the east around Peîndolyn. The Shattered Sea and the Dolphin Islands lie to the west, and the Drifting Isles to the southwest. Phyndarr Sound is about 335 miles to the north. To the south, open water runs toward Istokos.
 
 The kingdom's western limit is hard to place. Islanders on that side call themselves subjects of Sheîr when it is convenient and ignore the border the rest of the time.
 
@@ -85,7 +85,7 @@ Visitors come through the Seat to trade between Tarkhon and the Western Isles, o
 <!-- author-notes -->
 - On the painted map the Dolphin Islands are west of Sheîr, not south, and the Drifting Isles southwest. From the Seat the Merchant's Run passes Knova before it reaches Phyndarr Sound. Sheîr charges once per voyage, at the islands or at the Watchfires, so the route has three tolls. The receipts are new. Tollgate collects separately at the northern entrance to the Sound.
 - Sheîr is painted as islands only. The mainland strip is gone, the Seat stands on an island, and the farmland is on the larger eastern islands.
-- Peîndolyn and the large islands around it belong to the Aikon Tidal Islands. The Seat remains Sheîr's capital.
+- Peîndolyn and the large islands around it belong to the Alkron Tidal Islands. The Seat remains Sheîr's capital.
 - Phyndarr Sound is about 335 miles north in a straight line. The route via Knova is longer. Sheîr holds only the Watchfires there.
 
 Possible answers: what did the Ghost Treaty settle?

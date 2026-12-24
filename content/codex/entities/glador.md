@@ -22,7 +22,7 @@ The heart of the Kendrel Kingdoms—oldest, largest, and most stubbornly traditi
 
 ### Geography
 
-Glador sprawls across roughly 200 miles of the Agreben's eastern waters, from the Flurin border in the north to Pelaria's volcanic reaches in the south. The continental shelf here is broad and shallow, perfect for cultivated reef architecture.
+Glador sprawls across roughly 80 miles of the Agreben's eastern waters, from the Flurin border in the north to Pelaria's volcanic reaches in the south. The continental shelf here is broad and shallow, perfect for cultivated reef architecture.
 
 **The Reef Cities**: Underwater forests of giant kelp alternate with open plains of cultivated coral. The reef-cities are vertical complexes, with different depth-layers serving different social functions.
 
@@ -48,3 +48,4 @@ See Glador (State) for governance, culture, and political details.
 <!-- author-notes -->
 - Caecadis is painted on Pelaria's side of the border, so it is on that page's list.
 - Licuivia is the painted spelling.
+- The painted borders with Flurin and Pelaria are about 80 miles apart at most, from north to south. The page used to say 200.

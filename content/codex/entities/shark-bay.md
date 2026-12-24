@@ -20,7 +20,7 @@ The water is warm, clear, and productive. Fishing villages dot the eastern shore
 
 #### Watalina
 
-The Kendor settlement of Watalina occupies a cluster of partially-submerged structures and floating platforms in the bay's southern reaches. The Kendor are a sea-dwelling people, not fully aquatic but more comfortable in water than on land. Watalina serves as their trading interface with the land-based nations of Atriik.
+Watalina is a Kendor town of Flurin, in the open sea about 195 miles south of the bay. Its people also keep a cluster of partially-submerged structures and floating platforms in the bay's southern reaches. The Kendor are a sea-dwelling people, not fully aquatic but more comfortable in water than on land. This outpost serves as their trading interface with the land-based nations of Atriik.
 
 Watalina controls:
 - **Pilotage**: No ship enters or leaves the bay without a Kendor pilot, by longstanding agreement
@@ -39,3 +39,6 @@ The Kendor remain neutral in Atriik's internal politics. They trade with all fou
 **Shark Shoals**: Shallow areas where shark populations congregate. Kendor hunters harvest sharks for meat, cartilage, and the teeth that feature in traditional jewelry. Outsiders are advised to stay clear.
 
 **The Headlands**: Rocky promontories that shelter the bay from southwestern storms. The seaward sides are battered and dangerous; the landward slopes support scrubby forest and goat herds.
+
+<!-- author-notes -->
+- The map paints Watalina in Flurin, about 195 miles south of the bay. The page used to put the town itself in the bay; the platforms are now its outpost.

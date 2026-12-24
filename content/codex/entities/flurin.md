@@ -21,11 +21,11 @@ The northernmost of the three Kendrel Kingdoms, occupying a chain of barrier isl
 
 ### Geography
 
-Flurin stretches roughly 120 miles north to south, a scattered constellation of coral atolls, volcanic islets, and deeper reef-fortresses. The continental shelf here is relatively shallow, allowing the cultivated reef architecture that defines Kendrel civilization. Surface settlements serve as interface points for air-breathing traders; the true cities sprawl beneath the waves in lattices of coral and bioluminescent gardens.
+The towns of Flurin lie within about 50 miles from north to south, in a scattered constellation of coral atolls, volcanic islets, and deeper reef-fortresses. The continental shelf here is relatively shallow, allowing the cultivated reef architecture that defines Kendrel civilization. Surface settlements serve as interface points for air-breathing traders; the true cities sprawl beneath the waves in lattices of coral and bioluminescent gardens.
 
 **Northern Waters**: Cool currents from North Agreben create comfortable temperatures for standard Kendrel. The border with Mueras's Darkened Coast brings occasional strange phenomena—darker-than-normal waters and unusual creatures drifting south.
 
-**Eastern Edge**: Just thirty miles from Atriik's coast, making Flurin the natural gateway between Kendrel civilization and surface trade.
+**Eastern Edge**: About 85 miles of open water separate Flurin from Atriik's coast. Its closeness to Atriik makes it the natural gateway between Kendrel civilization and surface trade.
 
 **Southern Border**: The Passage Gardens mark the transition to Glador—coral sculptures maintained by both kingdoms as a symbol of unity.
 
@@ -45,3 +45,4 @@ See Flurin (State) for governance, culture, and political details.
 <!-- author-notes -->
 - Watalina is painted north of Ashenia. The page used to make Ashenia the northern village.
 - Ashenia is no longer called near the Darkened Coast, which is about 260 miles away by pin.
+- Sizes measured on the painted map: Watalina to Voltunis is about 48 miles, and Atriik's coast is about 85 miles east of Watalina. The page used to say 120 and 30.

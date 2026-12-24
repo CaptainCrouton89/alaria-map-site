@@ -12,7 +12,7 @@ relations:
   - { rel: spatial, kind: within, target: "9000" }
   - { rel: polity, kind: ruledBy, target: "person-salomor" }
   - { rel: polity, kind: rivalOf, target: "2455", note: "the Tarkhon strait toll; Kazül is the last Middle Sea harbor before the narrows and skims trade around the empire's count" }
-  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human kingdoms; royal governance (King Salomor, Prince Izeran, Queen Alisandra) and named human political structures described" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human kingdoms; royal governance (King Salomor, Prince Izeran) and named human political structures described" }
 review:
   aiWritten: false
   archetype: ai-ok
