@@ -2,7 +2,7 @@
 id: "creature-reekmuck"
 name: "Reekmuck"
 entityType: creature
-blurb: "A marsh-flyer of the poison country that hawks the Nashua fens and lances a gout of caustic muck down onto whatever it picks out below."
+blurb: "A long-billed flyer of the poison marshes of Nashua that dives on its prey and spits a wad of caustic muck into its eyes."
 tags: ["creature", "swamp", "flyer", "monstrosity", "artillery"]
 weight: standard
 atmosphere: dangerous
@@ -15,25 +15,31 @@ review:
   aiWritten: false
   action: keep
 ---
-Over the poison marshes of Nashua, where the fume-laden air grounds nearly everything with wings, one long-billed flyer still owns the sky — the reekmuck, which kills from above by lancing a gout of caustic muck down onto whatever it picks out below. Nashua's toxic marshes breathe a low ground-haze of fumes that fouls the lungs of anything that walks them, and the heavy poison air sits in the channels and the mangrove shade like a second water. The reekmuck rides above it. It is built for the one trade the poison country leaves open — height — and it hunts the way a thing with the whole sky to itself can afford to: patient, circling, picking one target out of the marsh below, then folding into a stoop to lance it before it climbs away clean.
+The reekmuck is a long-billed flyer that hunts over the poison marshes of Nashua. It circles high above the channels until it picks out one target, then dives, spits a wad of caustic muck at it, and climbs away again.
+
+Fumes lie over these marshes in a low haze, thickest in the channels and under the mangroves, and they foul the lungs of anything that walks through them. They ground or poison nearly everything with wings as well. The reekmuck is immune, so it has the sky here almost to itself and can take its time choosing what to attack.
 
 ### Hunting the poison air
 
-The reekmuck does not mind the fumes. It is born in them, and the toxins that drop a Gorathi patrol to coughing slick the bird's blood without harm — it can perch in a fume-pocket that would kill a man in an hour and groom itself unbothered. This is the whole of why it owns the air here. Other large flyers cannot work the low marsh; the haze grounds them or poisons them off it, and so the reekmuck has no rivals overhead and no shortage below, because the same fumes that protect its monopoly also fill the channels with the slow and the sickened and everything else the poison has stopped from climbing back out. It takes the Ix'Vasyla's wounded enemies as readily as it takes frogs and waterfowl. The lizardfolk who hold Nashua have learned to read a circling reekmuck the way a sailor reads a gull: it is marking something on the ground that has stopped moving well.
+Reekmucks are born in the fumes. The toxins that leave a Gorathi patrol coughing pass through the bird's blood without harming it, and it can perch and groom itself in a pocket of fumes that would kill a man in an hour. No other large flyer can work the low marsh, so nothing competes with it from the air.
+
+The fumes also keep it fed. Animals and people who breathe too much of them slow down, sicken, and get stuck in the channels, where they are easy to spot from above. The reekmuck eats frogs and waterfowl, and it is just as ready to take a wounded soldier. Many of those soldiers are enemies of the Ix'Vasyla, the lizardfolk who rule Nashua. The Ix'Vasyla have learned to watch for a circling reekmuck the way a sailor watches gulls, because it usually means that something on the ground below has nearly stopped moving.
 
 ### The sling
 
-The reekmuck's weapon is not a cloud and it is not a sickness — it is a thrown thing, fast and aimed. A gizzard low in its body packs swallowed marsh-muck into a dense caustic wad, soured by the same fen-poisons it lives on, and at the bottom of a stoop the bird voids that wad in a hard lance of grit and acid, a single spitting gout flung down at the one creature it has chosen. It hits like a slung stone and then it burns, and the worst of it goes for the eyes: the spray cakes them shut and a blinded thing in a Nashua channel is a thing that has very few minutes left. Then the reekmuck is already climbing, out of reach before a retort can be aimed, to circle and pack the gizzard again. It is artillery with a roof over it. A party caught in the open marsh under a working reekmuck is being shot at from a height it cannot answer, by a thing that will spend all day taking one careful shot at a time.
+The reekmuck swallows marsh muck and packs it into a dense wad in a gizzard low in its body. The same poisons it lives among turn the muck caustic. At the bottom of a dive the bird spits the whole wad at one creature in a hard, narrow jet of grit and acid. It hits like a slung stone, and then it burns.
 
-It must be said plainly, because the poison country invites the mistake: the reekmuck does not spread a gas and it carries no plague. The chokedamps of the southern marshes hunt inside a rolling choking cloud, and half of Nashua's horrors kill by infection and patience. The reekmuck is neither. It is a clean, brutal, ranged predator that happens to use the marsh's poison as ammunition rather than atmosphere. Treat it as a disease and you waste your precautions; treat it as a sniper and you start looking up.
+The eyes suffer worst. The spray cakes them shut, and anyone left blind and alone in a Nashua channel is likely to be dead within minutes. By then the reekmuck is already climbing, out of reach before anyone can aim a shot back. It circles while it packs the gizzard again, and it will keep this up all day against a party caught on open marsh.
+
+About half of the dangerous creatures in Nashua kill by infection, and the chokedamps of the southern marshes hunt inside a cloud of choking gas. Precautions against either are wasted on a reekmuck, which gives off no gas and carries no disease. The useful precaution is to keep a watch on the sky.
 
 ### Hooks
 
-*The gull that marks the dying.* An Ix'Vasyla war-band fighting a Gorathi incursion has begun using reekmucks as spotters — not taming them, simply reading the circles to find where the enemy's sick and stragglers have gone down, then finishing what the birds started. A party crossing Nashua to treat with the lizardfolk, or to slip past them, will be marked from above the moment one of them falters, and the circle overhead is a message the whole marsh can read.
+*The gull that marks the dying.* An Ix'Vasyla war-band fighting a Gorathi incursion has begun using wild reekmucks as spotters. The warriors watch where the birds circle, go there to find the enemy's sick and stragglers, and kill whoever is still alive. A party crossing Nashua, whether to treat with the lizardfolk or to slip past them, will draw a circling bird as soon as one of its members falters. Everyone in the marsh who can see the bird will know where the party is.
 
-*The roost over the only ford.* A reekmuck has nested above the single reliable crossing of the Jiji corridor, and now no caravan can ford in daylight without losing an outrider to a stoop. The merchants want the roost cleared; the Ix'Vasyla who control the ford find the arrangement convenient and have no interest in seeing it gone. Clearing the bird means taking a height the lizardfolk would rather you did not hold, in air that grounds anyone who tries to meet it on its own terms.
+*The roost over the only ford.* A reekmuck has nested above the one reliable crossing in the Jiji corridor, and no caravan can ford in daylight without losing an outrider to it. The merchants want the roost cleared. The Ix'Vasyla who control the ford like things as they are. To reach the nest, a party has to climb to high ground that the lizardfolk do not want outsiders holding. Flying up to fight the bird is no easier, because the fumes ground other flyers.
 
-*Soured stock.* A Dengar alchemist will pay well for a reekmuck's intact gizzard-wad, claiming the bird concentrates Nashua's fen-poisons into something far past what the raw marsh yields — a slow caustic worth more than its weight if it can be had fresh. Getting one means killing a reekmuck without rupturing the gizzard in the fall, which means killing it on the wing and recovering it from a marsh that eats whatever drops into it.
+*Soured stock.* A Dengar alchemist will pay well for a reekmuck's gizzard-wad, intact and fresh. The alchemist claims that the bird concentrates Nashua's poisons into a slow caustic far stronger than anything the raw marsh yields, and worth more than its weight. The gizzard must not rupture when the bird falls. The party will have to kill it on the wing and then recover the body before it sinks into the marsh.
 
 <!-- author-notes -->
 GM answers:
@@ -56,3 +62,5 @@ EDGE: culture/originatedIn → 2921 (Nashua; verified id nashua.md). One directi
 ROLE/STAT: artillery (Caustic Sling ranged + blind, Flyby kiting, immune to poison). Statblock creature-reekmuck-dnd5e, CR 3, built fresh on a flyer chassis. Sling DC 12 = 8 + PB(2) + CON(2).
 
 NAME: "Reekmuck" — reek (the poison fume-stench of Nashua) + muck (the caustic wad it slings). Head -muck, palette E, 0-count, grep-clean (creature-reekmuck free). The substance-y register matches corpus neighbors (Chokedamp, Cankerwade). Locked in the ledger.
+
+PROSE PASS: no facts changed. The in-body contrast with chokedamp and the disease-carriers is now one short paragraph about which precautions work; the full dedup reasoning is above. The Ix'Vasyla still do not tame the birds; the body says "wild reekmucks."
