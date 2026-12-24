@@ -83,14 +83,14 @@ If [[person-dorrum-varnekan|Dorrum]], Haldra or Jorrun waited in Kuloo, they com
 <!-- scene id=small-boat-mountains type=event place=manual-mphdxtwk-r7c9d tag=core must-reach=false -->
 <!-- lead to=small-boat-who-goes-first type=geography via="the river down to Wasoo" -->
 
-[[person-torven-vorekan|Torven]] chose this group for speed. They left [[manual-mphdxfo1-jx9ha|Paktala]] on the night of day 28, and the party meets them in Pasik's barn on day 30. Pasik lends them six mules from Kuloo to the last ford, where the mules are turned round and walk home by themselves. The group reaches Wasoo on day 36, two nights faster than usual.
+[[person-torven-vorekan|Torven]] chose this group for speed. They left [[manual-mphdxfo1-jx9ha|Paktala]] on the night of day 28. The party walks with them from there, or joins them in Pasik's barn on day 30 if it is coming from Penlang. On the trail nobody dared to talk, so the barn is the first place where anyone can ask a question. Pasik lends them six mules from Kuloo to the last ford, where the mules are turned round and walk home by themselves. The group reaches Wasoo on day 36, two nights faster than usual.
 
 Do not play the whole march again. Say how strange it is to pass the same places with less fear, and point out one spot the party will remember. Then play one short scene that comes from what they did before. Choose whichever is truest.
 
 - **They killed soldiers at the ford.** There is a cairn now, and a notice nailed to a post with a price on it. Somebody in the group asks who did it. The pass leg is damaged, so the party pays its cost here.
-- **They paid Sergeant Couto.** He is at the ford again, alone. He has worked out that people who pay once can pay twice. He asks for ten marks and is ashamed enough to look at the water while he asks.
+- **They paid Sergeant Couto,** and nobody told Helmo about him on evening 3. He is at the ford again, alone. He has worked out that people who pay once can pay twice. He asks for ten marks and is ashamed enough to look at the water while he asks.
 - **They slipped past or tricked him.** The ford is empty. At the last bend they meet Oxlani, an old driver from Kuloo, bringing cheese down at night without a lamp. He looks at twenty people, lifts his hat, and tells his mule in a loud voice that he has seen nobody.
-- **They left someone at [[3306|Slavewatch]].** If the party got that person out on evening 3, he or she is standing in the barn with the others, wrapped in an army blanket that belongs to [[person-renzo|Renzo]]. If not, one of the twenty has a message from the cells: a name, and "still here".
+- **They left someone at [[3306|Slavewatch]].** If the party got that person out on evening 3, [[person-renzo|Renzo]] has brought him or her up to the summit, wrapped in an army blanket. He counts the group, nods, and goes back along the ridge. If not, one of the twenty has a message from the cells: a name, and "still here".
 
 At the summit of [[eykoo-pass]] the goatherd Nelitza is waiting, wide awake, with oat cake for twenty in a sack she can hardly lift. If she has had to stay away since evening 2, the party finds the way down without her. At the head of the Hokong, Tuxaro's canoes take them on to Wasoo. If Wasoo is damaged, settle its cost now. If it is closed, the group waits in the hills and comes down only on the evening of day 37, straight into the boats.
 
