@@ -44,13 +44,13 @@ The other ruling families come to the Torvachi for mediation, because the Torvac
 
 ### The arena
 
-Yibiye's coliseum is the *Teatro del Sangue*, the Theater of Blood. It is smaller than Kokotintin's and less deadly than Mpehi's, and its crowds come for the show. Fights are partly choreographed. The fighters wear elaborate costumes, musicians accompany them, and the audience gets to take part. Deaths are rare, and the crowd takes them seriously when they happen.
+Yibiye's coliseum is the *Teatro del Sangue*, the Theater of Blood. It is smaller than Kokotintin's and less deadly than Mpehi's, and its crowds come for the show. Fights are partly choreographed. The fighters wear elaborate costumes, musicians accompany them, and the audience gets to take part. Deaths are rare, and the crowd takes them seriously when they happen. The audience decides the winner of a bout by applause.
 
 The Torvachi use the arena to keep order in the city. They sponsor bouts between people with a grudge, so that it does not fester, and they steer disputes that might turn violent into formal duels. The family takes a cut of every bet, concession, and sponsorship. It values the control more than the money, because it believes that people who are busy following the games will not plan a rebellion.
 
 ### Economy
 
-Yibiye makes its money from information, mediation, and long-term debts. It is home to the only formal banking consortium in the Free Isles, the *Banca delle Memorie*, or Bank of Memories. The bank holds debts and guarantees contracts. It also keeps the records that the families would not trust to any one of their number. In fact the Torvachi own the bank, and the other families pretend not to know.
+Yibiye makes its money from information, mediation, and long-term debts. It is home to the only formal banking consortium in the Free Isles, the *Banca delle Memorie*, or Bank of Memories. The bank holds debts and guarantees contracts. It also keeps the records that the families would not trust to any one of their number. It guarantees the passage debts that refugees owe in Kokotintin and holds a copy of every receipt, and any debtor may ask to see their own file. In fact the Torvachi own the bank, and the other families pretend not to know.
 
 The city also profits from ships passing through the Bay of Merchants. Many of them stop for provisions and repairs, or because Yibiye is neutral ground where a deal can be made without interference from the families. The harbor fees are reasonable. The Torvachi can afford to keep them that way, because what they learn from visitors is worth far more to them.
 

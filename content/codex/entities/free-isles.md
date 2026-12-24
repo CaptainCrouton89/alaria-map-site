@@ -59,6 +59,8 @@ The third threat concerns the Spire of Ascension in the southern islands. A door
 
 Arena combat has the force of law in the Free Isles. People bring their grievances to the coliseum and pay their debts there in blood, in front of a crowd that has come for the spectacle. The current champion is Red, the Screaming Blade, a massive Chargon woman who fights with twin curved swords and has never lost a bout. The Valdrossi sponsor her, but she takes orders from no one.
 
+A fighter yields by laying a palm flat on the sand. Kokotintin and Yibiye always accept this. In Mpehi the patrón may refuse it, and in Awobiso most bouts are to the death. Whoever kills a debtor in a bout owes that debtor's whole debt to the person who held it, and the killer's sponsor has to pay. For that reason most bouts end with a fighter yielding.
+
 #### Freedom's price
 
 The Free Isles are officially abolitionist. They seize slave ships in their waters and give refuge to people who have escaped slavery in Kyagos and the Shacklands. Many of those refugees then find themselves indentured to the families, working off "protection fees" and "passage debts" that never shrink. Some end up fighting in the arenas. The families see no contradiction in this.
@@ -80,8 +82,6 @@ The Hills of the Damned, near Awobiso, have been cursed since a Marrovini patró
 Sunshine Meadows is a stretch of cursed hills in the southern islands, full of creatures that can blind a traveler with focused sunlight. The Spire of Ascension stands there too. The door at its top leads out of the planar stack entirely.
 
 <!-- author-notes -->
-Valdrossi and Gattorini are mentions only here; their pages are carried inside kokotintin.md and mpehi.md respectively. Do not author standalone pages for them.
-
 The silver-to-iron cross-rate dependency on the Royal Adrak Bank is carried in prose only (Mark section). No economy kind fits a monetary peg, and quoting Adron rates does not establish a goods trade with Adron.
 
 Location: this page used to call the Isles a "western Upoceax archipelago". The pins put them east of the mainland (Isles at x 204, Sequestria at 184, the northeastern Sunshine Coast at 167), and sandreach.md and sequestria-siquestrya.md agree. "Western approach" is still right for Awobiso, which faces the mainland.
