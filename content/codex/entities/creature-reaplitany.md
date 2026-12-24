@@ -2,7 +2,7 @@
 id: "creature-reaplitany"
 name: "Reaplitany"
 entityType: creature
-blurb: "It eavesdrops on a praying crowd and turns their pooled intent where it pleases — pilgrims walk out aimed at a target they never chose."
+blurb: "It listens to a praying crowd and redirects the intent they share, so that pilgrims leave their prayers set on a target they never chose."
 tags: ["creature", "psywinds", "mind", "controller"]
 weight: standard
 atmosphere: cursed
@@ -15,21 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-A Reaplitany feeds on where a prayer is pointed. When a crowd prays together — a caravan's dawn-rite, a pilgrim-throng at a well-shrine, a congregation bent on one shared petition — their intent pools on the current into a single bright aim, and that aim is the thing the Reaplitany has learned to take hold of and turn. The spoken words go up exactly as said and arrive whole; what it twists is the want underneath them — the direction the massed devotion is reaching, which a crowd leaves open because no one in it knows it can be touched.
+A Reaplitany feeds on the shared intent of people praying together, and it can change what that intent is directed at. Prayers travel to the daemons on the Psywinds, the currents that carry thought across Alaria. When a crowd prays for the same thing, whether at a caravan's dawn rite or among the pilgrims at a well-shrine, everyone's intent pools on the current into a single aim. The Reaplitany takes hold of that aim and turns it toward something else. The spoken words still arrive exactly as they were said. What changes is what the crowd wants, and nobody in the crowd guards against this because nobody knows it can be done.
 
 ### Reading the throng
 
-It drifts close to wherever petitions run thick and listens. A Reaplitany hears the surface of every mind near it that has prayed or worked the current lately, and from that it knows a throng's mood before the throng does — who is afraid, who is wavering, where the crowd's weight is about to fall. That much is only eavesdropping, and a careful syncopath might do as much. The harvest is the next step. Having read the aim, it presses its own bend into the pool, and the crowd's shared intent swings to follow without a single person feeling moved. A congregation that gathered to pray for a safe crossing turns, between one breath and the next, into a mob that surrounds its own escort, or marches off the route, or fixes its whole massed want on a person the Reaplitany has chosen to ruin. To the people inside it the new aim feels like theirs. They will defend it.
+The creature drifts close to any place where people pray in numbers, and it listens. It hears the surface thoughts of every nearby mind that has recently prayed or worked magic through the current. From these it learns who is afraid, who is wavering, and what the crowd is about to do, often before the crowd knows. A careful syncopath, born attuned to the Psywinds, might manage as much.
+
+Then it feeds. It presses its own intent into the pool, and the crowd's intent shifts to match without a single person feeling moved. A congregation that gathered to pray for a safe crossing may surround its own escort as a mob a moment later. It may march off the route, or turn all its desire on one person the Reaplitany has chosen to ruin. The people inside the crowd take the new aim for their own, and they will defend it.
 
 ### Breaking its hold
 
-The grip is real but it is shallow, and it lives on the crowd staying a crowd. A single mind that holds one purpose of its own denies the Reaplitany any purchase — it reads such a mind freely and steers it nowhere, because the bend needs the slack pooled want of many who have stopped minding their own. Break the throng and you break the tool: scatter the congregation, pull the wavering few out of the press, or simply silence the prayer the creature is fishing in, and the bent aim snaps back to where it was. The trouble is doing any of that from inside a devout crowd that believes its turned want is its own and resents the one telling it otherwise. Kill the Reaplitany and the crowd comes to itself within minutes, blinking, unsure why it was marching, certain only a moment ago that it had meant to.
+The Reaplitany can only steer a crowd whose members have let their wants run together. It can read a person who holds firmly to a purpose of their own, but it cannot steer them. Its hold on everyone else ends when the crowd breaks up or the prayer stops. A party can scatter the congregation, pull the few who are wavering out of the press, or silence the prayer, and the crowd's intent returns to what it was before.
+
+The difficulty is doing this in the middle of a devout crowd. The worshippers believe they chose their new aim, and they resent anyone who tells them otherwise. If the Reaplitany is killed, they come to themselves within minutes. They remember that they meant to march, and they cannot say why.
 
 ### Hooks
 
-*The pilgrimage that turned.* A well-attended pilgrimage across the dunes arrived at its shrine and, instead of praying, fell on the shrine's own keepers — devout people to a soul, none able afterward to say why it had felt so plainly right. A Reaplitany has taken up over the shrine and has learned it can aim a throng like a thrown stone, and the next pilgrimage is a week out and larger.
+*The pilgrimage that turned.* A large pilgrimage crossed the dunes to its shrine and attacked the shrine's keepers instead of praying. The pilgrims were all devout, and none of them can explain why it felt so plainly right. A Reaplitany has settled over the shrine and has learned that it can use a crowd as a weapon. The next pilgrimage is larger, and it arrives in a week.
 
-*The vote on the current.* A caravan-confederation decides its season's route by a massed prayer-rite, every house's intent pooled and read for the daemon's favor — and for three seasons the pooled want has chosen a road that serves one house suspiciously well. That house has not bribed anyone. It has found a Reaplitany, and learned to let it sit on the rite, and learned which way it bends.
+*The vote on the current.* A confederation of caravans chooses its route each season by a massed prayer-rite. Every house prays together, and their pooled intent is read as a sign of the daemon's favor. For three seasons the rite has chosen a road that suits one house suspiciously well. That house has bribed no one. It found a Reaplitany, learned which way the creature bends a crowd, and now lets it attend the rite.
 
 <!-- author-notes -->
 GM answer / what it is: D3 of the petition-pipeline. A CR 4 controller (mind-psychic) — the prayer-listener that eavesdrops on a praying crowd and redirects its pooled intent. Its function is REDIRECTION OF AIM, deliberately distinct from tithe-theft. Hooks resolve to: (1) the turned pilgrimage = a Reaplitany aiming a throng at the shrine-keepers; (2) the rigged route-rite = a caravan house exploiting a Reaplitany's bend. Both are live political levers.
