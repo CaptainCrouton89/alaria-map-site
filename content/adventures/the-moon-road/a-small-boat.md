@@ -220,7 +220,7 @@ For each thing on the list that the party did not put right, he notices one, and
 - Make him late. A cut anchor cable or an empty cask costs him the tide, and he will leave without searching or questioning anyone.
 - Fight. There are thirty sailors, and there are eight people in the wood. If the *Constancia* does not come home, warships come from the capital to look for her, and the boat leg closes.
 
-**If the players do nothing at all,** the paper is good, the fish are few, and Pinhel remarks on it. He leaves at dawn. He has written down the name of the boat.
+**If the players do nothing at all,** Pinhel remarks on the ash, the fish and the date on the paper. He sends his six sailors along the southern and eastern shores, and they come back with wet feet. The eight, in the northern wood, hear them turn round. He leaves at dawn. He has written down the name of the boat.
 
 ### The ships, day 40
 
@@ -230,7 +230,7 @@ About midday two broad cargo ships pass to the east, low in the water, heading f
 <!-- scene id=small-boat-cold-landing type=location place=cold-landing tag=core must-reach=false -->
 <!-- lead to=in-the-green-landing type=geography via="the stream that leads inland from the beach" -->
 
-Play whichever landing has more of the players in it, and sum up the other. There are two: the night of day 38 and the night of day 42. The first has half a moon, and the second has a late one, nearly full.
+Play whichever landing has more of the players in it, and sum up the other. There are two: the night of day 38 and the night of day 42. The moon is a little more than half full on the first. On the second it is nearly full, and it rises late.
 
 ```read-aloud
 Achtomo has taken down the sail. He is leaning over the side with his whole arm in the sea, like a man feeling for something he dropped. The boat creeps along the shore. Nobody breathes much. Then he lifts his hand out and shakes it. "There," he says. "That's cold." And past the bow, where there was only a black line of land, somebody has stood up.

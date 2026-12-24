@@ -133,7 +133,7 @@ If a player speaks for Perrum, ask that player beforehand, in private, whether t
 - Marrun hums. It is against the rule, it is very quiet, and it works.
 - Somebody shows him their own empty hands and waits.
 
-If somebody grabs him from behind or tries to take the knife, he strikes out, and either that person or the Vexling is wounded. If he is given time, he turns the knife round and holds it out, handle first, to the person he trusts. That evening he sits by himself. If someone sits down with him, he says that he would like it back when they arrive. He made it, and it is a good knife.
+If somebody grabs him from behind or tries to take the knife, he strikes out, and either that person or the Vexling is wounded. If he is given time, he puts the knife away himself, inside his shirt, and the leaves begin to move again. That evening he sits alone. If someone sits down with him, he shows them the knife. He made it, and it is good work. He asks them to walk behind him tomorrow, so that he knows who is there.
 
 **If a Vexling is wounded,** the blood is silver-white and burns whatever it touches. Whoever struck in close is hurt, and so is anyone beside them. The other thirty go up into the trees all at once and are not seen again that day. The column is not attacked. For the rest of the evening the Vexlings keep twice as far off, and Olivar knows. See "Changes to the Road sheet".
 
@@ -169,7 +169,7 @@ The four are scouts sent by [[person-idalina-cabral|Idalina Cabral]], who leads 
 
 At the waterfall he has the peg in his hand and turns it over and over. Until now he has thought that the empire had given up.
 
-> Somebody has put a price on the big one. The mother, the Silver One, whatever they call her. They think if she's dead it's finished. I had this from an old bark-cutter, and he had it from his aunt, who dug the graves. There's always another. It takes until the next season. And until then every one of them comes out, from everywhere, and they don't see any difference between a soldier and you.
+> Somebody has put a price on the big one. The mother, the Silver One, whatever they call her. They think if she's dead it's finished. I had this from a bark-cutter on the river, and he had it from his aunt, who dug the graves. There's always another. It takes until the next season. And until then every one of them comes out, from everywhere, and they don't see any difference between a soldier and you.
 > — Haldir Sennig
 
 Answer what the players ask him, as far as he knows. He has never seen the queen. He does not know how another takes her place, and he does not know anyone who does. He does not know how many hunters there are. The crate on Halfway Island makes sense now, if somebody brings it up.
@@ -233,7 +233,7 @@ If someone wounded a Vexling on day 46, one lies closer to Olivar than the rest,
 
 ## Scene 5: Eleven signs
 <!-- scene id=in-the-green-eleven type=activity place=manual-mphcqwrl-01eaj tag=core must-reach=false -->
-<!-- lead to=in-the-green-fire type=geography via="two more days' walking to the coast" -->
+<!-- lead to=in-the-green-fire type=geography via="three more days' walking to the coast" -->
 
 This is the scene of ordinary life, and the most hopeful one in the campaign. It takes place at camp on day 49, a day's walk from Olivar. There is a waterfall, and everyone may talk. There is also a quarrel. Sessa says that Garrum snores, and that one night he will bring every Vexling in the forest down on them. Garrum says that he has never snored in his life. The whole camp has heard him, and has taken sides anyway.
 
