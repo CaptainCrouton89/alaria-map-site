@@ -40,6 +40,6 @@ Whoever finds proof has to decide who sees it. Bahizi could use it to force the 
 There is also a remedy that needs no proof. The head of the Gasoro may take an outsider into the clan. If Bahizi adopted Mukwano, the boy would become what the record always said he was. Bahizi will not do it while Mwenekazi claims that no adoption is needed, and Chilala's old families could still argue that it came thirteen years too late.
 
 <!-- author-notes -->
-The proof is real. The record-keeper entered the forty cattle in the Temple's own accounts for 3112 SD. That roll is now in the Temple of Names' house in Masadizi, Nikpato, 159 miles northwest of Kazisezi. The keepers have it listed as an ordinary receipt roll and do not know what it shows. The entry names the Muyanzi as payers and gives no lawful fee that would explain the sum.
+The proof is real. The record-keeper entered the forty cattle in the Temple's own accounts for 3112 SD. That roll is now in the Temple of Names' house in Masadizi, Nikpato, 159 miles northwest of Kyengazi. The keepers have it listed as an ordinary receipt roll and do not know what it shows. The entry names the Muyanzi as payers and gives no lawful fee that would explain the sum.
 The number is a useful clue. The Gasoro recital says the Muyanzi paid, and does not know how much. If somebody from the Muyanzi side says "forty" before the roll is found, that person knows the family secret.
 Prince Ndaba does not know the roll is in his capital. If he learned of it, he would have something to trade with every candidate.

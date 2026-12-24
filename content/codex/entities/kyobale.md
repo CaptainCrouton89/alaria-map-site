@@ -9,7 +9,7 @@ relations:
   - { rel: spatial, kind: within, target: "1951" }
   - { rel: polity, kind: capitalOf, target: "1951" }
 ---
-Kyobale is the capital of Shunde, a city of about twenty-five thousand on the river that comes down from Kojen. The southern woods end here and the grassland begins. Roads lead to Bisaro, 31 miles north, and to Kazisezi in Kafula, 37 miles east, so messages between three states pass through its gates every day. The city is obliged to feed the people who carry them. This season a large number of those people are families whose relatives were taken by the Nydor, and General Shundari does not have an answer that would let him send them home.
+Kyobale is the capital of Shunde, a city of about twenty-five thousand on the river that comes down from Kojen. The southern woods end here and the grassland begins. Roads lead to Bisaro, 31 miles north, and to Kyengazi in Kafula, 37 miles east, so messages between three states pass through its gates every day. The city is obliged to feed the people who carry them. This season a large number of those people are families whose relatives were taken by the Nydor, and General Shundari does not have an answer that would let him send them home.
 
 ### Twenty-seven kitchens
 
