@@ -19,6 +19,6 @@ The central mountain range bisecting Pesalolo, running the full length of the is
 The range comprises several named sections:
 - **Apuindi Mountains**: The central section, where Slavewatch fortress commands the major passes
 - **Gesichi Mountains**: The eastern section, rising from the coast near Divinity Passage
-- **Tishkung Mountains** — The southwestern section, descending toward the Ryujilin Hills
+- **Tishkung Mountains** — The southwestern section, descending toward the Ryujiin Hills
 
 The mountains are high enough to catch clouds, keeping the slopes perpetually damp and the passes frequently fogged. Gorathi military expeditions have repeatedly failed to establish permanent control of the highland routes—the terrain favors those who know it, and the Drasnian dwarves have known it for millennia.

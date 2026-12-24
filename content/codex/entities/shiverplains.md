@@ -22,7 +22,7 @@ review:
   action: keep
   notes: "Coherent on-theme Scalawag-goblin grassland lore. Geography matches map: Bygone Hills NE (470), Jinxz Plains S/SE (624), Azawahasi/Plains of Eregnar E (752), Eloweir NW (no entity pin). Sachi Plains = northern section (Sarih Plains 755 pin). No member settlement pins (semi-permanent camps, none placed)."
 ---
-The Shiverplains are a vast grassland in the central interior, with Glidwyn Forest to the north, the Glass Forest to the southwest, and the Elephant Groves to the south. The name comes from the tall grass, which ripples in the wind as if the ground were shivering. Dozens of Scalawag goblin broods live here. They fight each other over land and food, and they raid the peoples on their borders.
+The Shiverplains are a vast grassland in the central interior, with Glediwyn Forest to the north, the Glass Forest to the southwest, and the Elephant Groves to the south. The name comes from the tall grass, which ripples in the wind as if the ground were shivering. Dozens of Scalawag goblin broods live here. They fight each other over land and food, and they raid the peoples on their borders.
 
 ### The Scalawag broods
 

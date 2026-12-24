@@ -19,6 +19,6 @@ Hakö is a clear, cold lake in Roule's northeastern interior. Fishing villages d
 The humans who lived in Roule before the halflings arrived held Hakö sacred. Roulean developers have found carved stones on the lakebed during construction projects, and they quietly dispose of them. On the eastern shore, a ruined temple complex has been converted into a fashionable resort. The resort does not mention what the buildings were originally for.
 
 <!-- author-notes -->
-Map corrections: this page used to call Hakö the source of the Hanli River and Roule's largest freshwater body. The painted map draws no river touching Hakö. It draws the Hanli running from the edge of the Murderwood at Tezina northwest past Gevenlik to the inlet by Kabilcuz. It also draws Hakö smaller than Ezcelmez Lake. Both claims were removed. Hakö is still the deeper of the two lakes, as the Ezcelmez page says.
+Map corrections: this page used to call Hakö the source of the Hanli River and Roule's largest freshwater body. The painted map draws no river touching Hakö. It draws the Hanli running from the edge of the Murderwood at Tezina northwest past Gevenlik to the inlet by Kabilcuz. It also draws Hakö smaller than Eselemez Lake. Both claims were removed. Hakö is still the deeper of the two lakes, as the Eselemez page says.
 
 Open: no page records what lives at the bottom of the lake.

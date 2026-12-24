@@ -75,7 +75,7 @@ Deception Creek rises in these hills and flows southeast toward the coast. It va
 
 ### Surrounding country
 
-The Misty Valley lies to the northeast, where the fog drains toward the sea. The Banesnap Hills are to the east, above the Shipwreck Coast. The Hills of Tharoz lie to the northwest, toward the Wanderlands. To the southwest, the Marrow Valley leads along the western slopes of the Elder Mountains and gives travelers a way around the Jackal Mountains into the central highlands.
+The Misty Valley lies to the northeast, where the fog drains toward the sea. The Bonesnap Hills are to the east, above the Shipwreck Coast. The Hills of Tharoz lie to the northwest, toward the Wanderlands. To the southwest, the Marrow Valley leads along the western slopes of the Elder Mountains and gives travelers a way around the Jackal Mountains into the central highlands.
 
 <!-- author-notes -->
 - The page placed the Hills of Tharoz to the northeast in one passage and to the north in another. The painted map draws them northwest of the range, so they are now northwest.

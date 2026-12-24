@@ -30,4 +30,4 @@ Little is known about Cendelle society. They don't trade, don't negotiate, and k
 
 The settlements of Breia consider the Dnykuul a buffer zone, dangerous to cross but useful for keeping threats from the south at bay. The Cendelle occasionally raid Dalir and other southern Breian towns, but the raids are more annoying than devastating. An understanding of sorts exists: Breia doesn't attempt to settle the Dnykuul, and the Cendelle don't push north in force.
 
-The giants of Malo Kon Greikh to the west generally avoid the Dnykuul. The Cendelle are too small to be worth hunting and too vicious to be easily enslaved, and the hill country offers nothing the giants want.
+The giants of Malo Kon-Greikh to the west generally avoid the Dnykuul. The Cendelle are too small to be worth hunting and too vicious to be easily enslaved, and the hill country offers nothing the giants want.

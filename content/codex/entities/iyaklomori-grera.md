@@ -18,13 +18,13 @@ Iyaklomori Grera is the great forest at the heart of Illron. The elves have sett
 
 Iyaklomori Grera fills most of Illron's nominal territory with old-growth forest. It runs about 220 miles from north to south and is as much as 160 miles across. Three rivers run through it: Kilgre Venora in the north, Ver Ta'Eres in the center, and Ver Suterela in the south. The land along any of them could support thriving settlements, but the treaty forbids building there.
 
-The forest is bounded by the Ocean of Elorinia to the west and by the mouth of the Xcraya River to the south, about 40 miles beyond Hassera. To the northeast, past Ishla'Anore, open grassland surrounds the small wood of Porcuni Greranu and leads on to Amholia Greras.
+The forest is bounded by the Ocean of Elorinia to the west and by the mouth of the Xcraya River to the south, about 40 miles beyond Hassera. To the northeast, past Ishl Anore, open grassland surrounds the small wood of Porcuni Greranu and leads on to Amholia Greras.
 
 ### The fae treaty
 
 The fae are made of Faesong, the music that leaks from Melera's prison. It pools in old forest that has never been cut, and where it pools thickly enough it becomes living beings. The queen claims that music and wants it left undisturbed, so she treats the elves as tenants and the treaty as their license to live beside it. Its terms are simple:
 
-1. Elves may travel on two designated routes: the river-road along Kilgre Venora, which connects Ishla'Anore to A'valenor, and the diagonal trail from Hassera to E'lethelas.
+1. Elves may travel on two designated routes: the river-road along Kilgre Venora, which connects Ishl Anore to A'valenor, and the diagonal trail from Hassera to E'lethelas.
 2. Elves may not settle, build, or clear any part of the forest.
 3. Elves may not hunt, harvest, or take anything that grows within the bounds.
 4. In exchange, the fae leave the coastal settlements and the eastern edge alone.
@@ -63,5 +63,5 @@ So the Caerene refused to live under the treaty. They withdrew to the Green Wild
 
 <!-- author-notes -->
 - The reason the fae tolerate the Ythari follows race-elf-ythari.md. The alternative explanation belongs to the Illronese, whose records begin at the treaty. Kilren's loss of speech and desire follows kilren-s-palace.md.
-- Size and edges follow the painted map. The text had hundreds of square miles, a southern edge at Hassera, and grasslands called Poscuni Gretanu to the east. The map paints Porcuni Greranu as a wood north of Ishla'Anore.
+- Size and edges follow the painted map. The text had hundreds of square miles, a southern edge at Hassera, and grasslands called Poscuni Gretanu to the east. The map paints Porcuni Greranu as a wood north of Ishl Anore.
 - The coastal forest in Lenora is Elorshin Grera. It was "Elorshianod" here.

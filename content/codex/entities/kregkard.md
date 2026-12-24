@@ -14,7 +14,7 @@ relations:
 review:
   aiWritten: true
 ---
-You can hear Kregkard before you see it. Eight hammers, each as heavy as an ox, strike in turn from dawn until dark. The city is at the eastern end of the river road, against the mountains that supply its ore, and it makes the plows, axes, kettles and spearheads that giants use everywhere in [[3859|Malo Kon Greikh]].
+You can hear Kregkard before you see it. Eight hammers, each as heavy as an ox, strike in turn from dawn until dark. The city is at the eastern end of the river road, against the mountains that supply its ore, and it makes the plows, axes, kettles and spearheads that giants use everywhere in [[3859|Malo Kon-Greikh]].
 
 All its iron comes from one furnace, which is taller than any house. No single family could pay for it, so the forge masters own it together, and between them they are the city's council. The hills are bare for a day's walk around, because the furnace burns so much charcoal. Tool handles are made of old fruitwood from [[3851|Bragkur]], the only wood that does not split in a giant's grip.
 

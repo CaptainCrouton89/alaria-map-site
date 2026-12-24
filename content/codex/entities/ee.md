@@ -11,7 +11,7 @@ relations:
 review:
   aiWritten: true
 ---
-From the beach at Ee on a clear morning, the peak of Shinori shows on the horizon, more than fifty miles away. The dragon Agtakkeri lives there. She sinks Gorathi ships and ignores small Tamadrezan ones, so the people of Ee fish her waters in safety.
+From the beach at Ee on a clear morning, the peak of Shanori shows on the horizon, more than fifty miles away. The dragon Agtakkeri lives there. She sinks Gorathi ships and ignores small Tamadrezan ones, so the people of Ee fish her waters in safety.
 
 Fadrique, a Gorathi nobleman's son who wants the emperor's bounty, has worked out that he can use this. He has come over the mountains with nine hunters and is bolting a ballista under the nets of a fishing boat. He will sail at the first calm dawn. The boat's owner, Tunaqo, knows exactly what it is for. The price will pay his brother's debts and keep that brother out of the levy.
 

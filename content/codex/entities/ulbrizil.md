@@ -27,4 +27,4 @@ Families in [[3799|Breia]] learned of the law slowly. A woman named Dolcina, who
 
 Grethka, who keeps the ledger, writes down every name. The camp owners say that this is not a real inquiry, since Dolcina has never met most of these people and cannot pay. Grethka answers that the law says somebody must ask, and does not say who. The chief lets her answer stand. Captives who live longer are sometimes ransomed, and he gets his tenth. The owners have to go on feeding people they expected to be rid of, and buying the grain from him.
 
-Strangers may read the ledger for a small fee, and Grethka will find the page. People come from as far away as Breia to look for a name, and must cross the whole of [[3859|Malo Kon Greikh]] to do it.
+Strangers may read the ledger for a small fee, and Grethka will find the page. People come from as far away as Breia to look for a name, and must cross the whole of [[3859|Malo Kon-Greikh]] to do it.

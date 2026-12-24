@@ -25,7 +25,7 @@ No one lives in the Kilbyurn Mountains. Hermits and bandits stay away, and the s
 
 The Kilbyurn range is the source of several major rivers:
 
-- **Buzagi Wempu**: A fast, cold river originating in the northern Kilbyurns, flowing southeast from Deadman's Lake to join the Shizander.
+- **Buzagi Wempu**: A fast, cold river originating in the northern Kilbyurns, flowing southeast from Deadman's Lake to join the Shkizander.
 - **Tyerferniin**: A southern river draining toward the Eceraen foothills.
 - **Mydruli River**: The largest river system in eastern Wycendeula, originating in the central Kilbyurns, fed by glacial melt.
 

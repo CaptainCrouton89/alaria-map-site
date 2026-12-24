@@ -2,7 +2,7 @@
 id: "3888"
 name: "Xeltri Plateau"
 entityType: wilderness
-blurb: "A broad, elevated tableland in the northern Giant Lands, positioned between the Hills of Gezzeri to the north and Malo Kon Greikh to the south."
+blurb: "A broad, elevated tableland in the northern Giant Lands, positioned between the Hills of Gezzeri to the north and Malo Kon-Greikh to the south."
 coordinates: [89, 444]
 zoomLevel: 4
 tags: ["plateau", "giants", "ogres", "geography"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L4207"]
 relations:
   - { rel: spatial, kind: within, target: "3844" }
 ---
-A broad, elevated tableland in the northern Giant Lands, positioned between the Hills of Gezzeri to the north and Malo Kon Greikh to the south. The plateau was once home to a sophisticated ogre civilization—fortress cities built from the plateau's abundant stone, connected by paved roads and defended by disciplined ogre legions.
+A broad, elevated tableland in the northern Giant Lands, positioned between the Hills of Gezzeri to the north and Malo Kon-Greikh to the south. The plateau was once home to a sophisticated ogre civilization—fortress cities built from the plateau's abundant stone, connected by paved roads and defended by disciplined ogre legions.
 
 That civilization is gone. A few years ago, a massive warband of hill giants from Triuci swept across the plateau, demolishing everything in their path. The ogre city-states fell one by one, their inhabitants killed or scattered. The giants didn't stay to occupy—they simply destroyed and moved on, leaving the plateau a graveyard of shattered fortifications.
 
@@ -40,7 +40,7 @@ A ruined city-state in the central-southern plateau, known for its temple comple
 
 ##### Zremmad Khag
 
-The southernmost of the major ruins, positioned on the plateau's edge overlooking Malo Kon Greikh. The giants of Malo Kon Greikh have been known to send parties to loot Zremmad Khag, considering it within their sphere of influence.
+The southernmost of the major ruins, positioned on the plateau's edge overlooking Malo Kon-Greikh. The giants of Malo Kon-Greikh have been known to send parties to loot Zremmad Khag, considering it within their sphere of influence.
 
 #### Mina's House
 

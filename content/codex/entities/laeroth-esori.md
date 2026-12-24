@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L1876"]
 relations:
   - { rel: spatial, kind: within, target: "3484" }
 ---
-The meeting ground of the elven confederation. Laeroth Esori sits within Amholia Greras, at a site where lines drawn from the centers of all three kingdoms would intersect. Trails from Jien Asari, Ishla'Anore, and Thillesari converge here, roughly equidistant from each capital, though Thillesari's mountain location makes its trail somewhat shorter.
+The meeting ground of the elven confederation. Laeroth Esori sits within Amholia Greras, at a site where lines drawn from the centers of all three kingdoms would intersect. Trails from Jien Asari, Ishl Anore, and Thillesari converge here, roughly equidistant from each capital, though Thillesari's mountain location makes its trail somewhat shorter.
 
 #### The Site
 
