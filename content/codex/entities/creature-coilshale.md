@@ -2,7 +2,7 @@
 id: "creature-coilshale"
 name: "Coilshale"
 entityType: creature
-blurb: "A blind, plate-armored tunnel scavenger the Lyzine post as living gates: it eats the warren's leavings and curls into a passage to seal it shut."
+blurb: "A blind, plate-armored scavenger that eats a Lyzine warren's refuse. The spider-queens use it as a gate, because it curls up and blocks any tunnel a stranger enters."
 tags: ["creature", "subterranean", "commensal", "soldier"]
 weight: minor
 atmosphere: dangerous
@@ -15,19 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-A coilshale is a blind, plated thing the length of a man that eats what a Lyzine warren throws away and seals a tunnel shut with its own body when the spider-queens want it sealed. It has no eyes and no need of them. It reads the dark by tremor and scent, grinds through middens and carrion and the husks the warren leaves behind, and when something it does not know by smell comes down the wrong passage, it curls into the gap and becomes a wall.
+A coilshale is a blind, armored scavenger about the length of a man. It lives in the warrens of Mez, beneath the Widebarrow Mountains, where it eats what the Lyzine spider-folk throw away. It finds its way by scent and by the tremors it feels through the rock. When something with an unfamiliar smell comes down its tunnel, the coilshale curls up in the passage and locks its plates together, and the tunnel is blocked. The Lyzine queens use it as a gate.
 
 ### Why the spider-queens keep them
 
-The Lyzine do not feed the coilshale and do not have to. It lives on the leavings of a society that runs on slaves and discards a great deal — the dead, the spoiled stores, the vermin that breed in the warren's deep middens, the ratlins that come for the same scraps. The coilshale eats all of it, and in exchange for nothing the queens get two things they value: a clean warren, and a gate that walks. Drive one into a side-tunnel and it sets, plates locking, an armored plug nothing short of a determined breaching gets past, and the queens move them between passages the way a surface hold moves doors. It is a commensal arrangement, not a tamed one. The coilshale would do the same in a wild cave; the Lyzine have only learned to put it where they want it.
+The Lyzine keep large numbers of slaves and throw away a great deal, including their dead and their spoiled stores. The coilshale grinds through all of it, along with old husks, the vermin that breed in the deep middens, and the ratlins that come to scavenge the same scraps. The queens never have to feed it, and it keeps their warrens clean.
 
-What makes the arrangement a lever is the mark. A coilshale will not touch a creature carrying the pheromone-sign of the warren it keeps — that is the whole point, so the queens and their slaves can pass the gate it makes. It reacts to the Lyzine web-codes the way a good watchdog reacts to the household, which means it is exactly as reliable as the secret of the mark. Anyone who has stolen, bought, or counterfeited a warren's scent-sign walks past a coilshale untouched, and the spider-queens know it, and the question of who holds a current mark is the quiet currency that the security of a whole Mez warren turns on.
+They also use it to close tunnels. The Lyzine drive a coilshale into a side passage, where it curls up and wedges itself in place. Intruders then have to break through its plates, which takes time and determined effort. When a queen wants a different passage closed, they move the animal there. Wild coilshales block cave tunnels in the same way. The Lyzine have never tamed them and have only learned where to put them.
+
+### The warren's mark
+
+Each warren has its own pheromone mark, a scent worn by the queen's people and her slaves. A coilshale will not attack anyone who carries the mark of the warren it keeps, and it lets them pass. It also recognizes the web-codes the Lyzine use, much as a watchdog knows its own household.
+
+The animal cannot tell a rightful wearer from a thief. Anyone who steals, buys, or counterfeits a current mark can walk past it unharmed. The queens know this, so they change a mark as soon as they notice a theft, and they try to keep track of everyone who holds the current one. A queen who loses track cannot rely on any of her gates.
 
 ### Hooks
 
-*The bought mark.* A prisoner being held deep in a Glik warren can be reached, a would-be rescuer is told, because someone is selling a vial of the warren's current pheromone-mark that walks the bearer straight past the coilshale gates unseen. The mark is real. The seller is also selling the rescuers' descriptions to the queen, and a mark gets changed the moment its theft is noticed — so the run has to happen before the scent the rescuers are wearing turns from a key into a death sentence in the dark.
+*The bought mark.* A prisoner is being held deep in a warren in Glik, the domain of the most powerful queen in Mez. Someone offers the would-be rescuers a vial of the warren's current mark, which will get them past the coilshale gates. The mark is real, but the seller is also selling the rescuers' descriptions to the queen. Once she learns of the theft she will change the mark, and the coilshales will treat anyone wearing the old one as an intruder. The rescuers have to get in and out before that happens.
 
-*The gate that would not hold.* A Lyzine queen's warren was breached through a coilshale passage that should have been sealed, and the creature did not stop the intruders, which by everything the queens know should be impossible. Either someone is trading her warren's mark, or something has learned to fool a coilshale's nose, and she will pay an outsider she can later discard to find out which — because if her own gates can be walked through, every rival queen in Mez is about to learn it too.
+*The gate that would not hold.* Intruders got into a Lyzine queen's warren through a passage that a coilshale should have sealed. The animal let them through, which the queen believed was impossible. Either someone is trading her mark or something has learned to fool a coilshale's sense of smell. She will pay an outsider to find out which, because an outsider is easy to get rid of afterward. She wants the answer before every rival queen in Mez learns that her gates can be passed.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
