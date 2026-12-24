@@ -27,17 +27,17 @@ Prince Edric, the youngest of the three siblings, governs from Padena. The armie
 
 He has also spent years trying to prevent the war, which the rest of the island does not know. He has sent offer after offer north to settle the border and share the Gulf tolls. Every one has failed, and he has never learned why. The offers pass through Sylke on their way to Catalina, Alisandra's capital, and their brother Prince Renato, who rules Sylke, has them altered there. By the time Alisandra reads them, they look like bad faith. Edric does not suspect Renato, and neither does anyone else.
 
-The kingdom's settlements are scattered across the interior and the coast. Oysterton on the west coast and Elissmar in the south handle the western and southern trade. Croysten is a river town a short way south of Padena, and Treeton lies in the northern interior. In the east, Bankstad and Pastureton are inland towns beside the Gnomestone Mountains, while Clifton and Partsmouth are ports. The smaller communities of Brown, Hart, Shadowfalls, and Erin's Grave are spread across the hills, linked to Padena by road.
+The kingdom's settlements are scattered across the interior and the coast. Oysterton on the west coast and Ellissmar in the south handle the western and southern trade. Croysten is a river town a short way south of Padena, and Treeton lies in the northern interior. In the east, Bankstad and Pastureton are inland towns beside the Gnomestone Mountains, while Clifton and Portsmouth are ports. The smaller communities of Brown, Hart, Shadowfalls, and Erin's Grave are spread across the hills, linked to Padena by road.
 
 #### The Gulf of Joswik
 
-The Gulf of Joswik lies off the kingdom's southeastern coast and opens into the Middle Sea. Joswik's fishing fleets and coastal traders shelter there. The best harbor for ships working the gulf is at Partsmouth, farther north on the east coast.
+The Gulf of Joswik lies off the kingdom's southeastern coast and opens into the Middle Sea. Joswik's fishing fleets and coastal traders shelter there. The best harbor for ships working the gulf is at Portsmouth, farther north on the east coast.
 
 <!-- author-notes -->
 Corrected against the painted map during the plain-prose rewrite:
 - Sylke spans the middle of the island from coast to coast (was "center-west").
 - The Gnomestone Mountains are in Joswik's southeast (was "south").
 - Bankstad is an inland eastern town (was listed with the western and southern trade). Clifton is an east-coast port (was listed with the interior valleys). Croysten is an inland river town just south of Padena (was listed with the eastern ports).
-- Partsmouth, painted as "Portsmouth", is on the northeast coast facing the Ofrenia Passage, north of the Gulf of Joswik (was "commanding the best harbor on its shore").
+- Portsmouth is on the northeast coast facing the Ofrenia Passage, north of the Gulf of Joswik (was "commanding the best harbor on its shore").
 
 Unsettled: the painted map gives Joswik a land border with Sylke only. Tornia and Joswik do not touch, although this page, ofrenia-tornia.md, ofrenia.md and person-edric.md all describe a contested border between them.

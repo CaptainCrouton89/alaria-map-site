@@ -27,6 +27,10 @@ Fairn Passage is the sea lane off Roule's northeastern coast, and it connects Ro
 
 The passage is named for Admiral Fairn, who sank a Xothian fleet here two centuries ago and established Roule's naval supremacy. Relations with Xoth have never recovered. Roulean and Xothian ships keep a careful distance when they pass each other, but naval incidents still happen often enough to keep both sides on edge.
 
+### Nylos
+
+Nylos is the large island across the Inside Passage to the southwest. Roule holds it with a garrison at Mahmu, its main port, and governs it from Samandoken on the main island. Everything the Nylosi sell passes through Mahmu, where Roulean officials take a third as tax. The divers of Kembus bring up coral and those of Cileim bring up pearls, and Samandoken fixes the price of both. Peyler, on the south coast, sends food and water out to the Sunbeam Prison.
+
 <!-- author-notes -->
 - Map corrections in the prose pass. The page called Roule "a broad peninsula and island chain." The painted map shows a large island with sea on every side, Nylos to the southwest, and a few islets, which agrees with "island state" on greenwater-isles.md. The page and blurb now say so.
 - The page put the forest "at the center of it all." The map shows the Murderwood running from the middle of the main island toward its southern end.

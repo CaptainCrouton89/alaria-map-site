@@ -27,7 +27,7 @@ review:
   action: keep
   notes: "Halfling trade nation central Middle Sea; bordered by Camaran/Ubrik/Myorna. Coherent."
 ---
-A Belenstrope halfling nation in the central Middle Sea region, defined by trade, diplomacy, and a complete inability to fight. Erasnus sits where everyone's roads meet. It borders Camaran to the east, Ubrik to the southeast, Myorna to the northeast, the Hephake mountains and Anarak to the north, the Griselian goblin city-states to the west, and Bestacia to the south. The halflings have grown rich selling to all of them and raising a hand against none.
+A Belenstrope halfling nation in the central Middle Sea region, defined by trade, diplomacy, and a complete inability to fight. Erasnus sits where everyone's roads meet. It borders Camaran to the east, Ubrik to the southeast, Myorna to the northeast, the Hephake mountains and Anarak to the north, the Griselian goblin city-states to the west, Watar to the southwest, and Bestacia to the south. The halflings have grown rich selling to all of them and raising a hand against none.
 
 That position is the whole of their strategy. Erasnus fields nothing worth calling an army and never has. What it has instead is every other nation's need to move goods, and the roads to move them on. A cargo travelling between any two members of the Aldriktch Trade Alliance very often crosses Erasnus to get there, and the halflings take their cut at every warehouse, toll-house, and exchange along the way. No member profits more from the pact, and none has more to lose if it comes apart.
 

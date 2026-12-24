@@ -48,7 +48,7 @@ The stations are part of the cordon, the line of watch-forts and trackers that t
 
 The interior is dangerous and disorienting, and nobody crosses it without a strong reason. Paths shift and landmarks move. The fae might help a lost traveler, or lead them deeper into the wilderness for their own amusement.
 
-The people who go in anyway are mostly herbalists, treasure hunters bound for Old Tolaria's ruins, and scholars after magical knowledge. They hire guides from Krakersport, in Eloesi, who know the safer routes and the signs of danger. People with a guide survive more often than people who go alone, but many still die.
+The people who go in anyway are mostly herbalists, treasure hunters bound for Old Tolaria's ruins, and scholars after magical knowledge. They hire guides in Eloesi who know the safer routes and the signs of danger. People with a guide survive more often than people who go alone, but many still die.
 
 ### What comes out
 
@@ -58,7 +58,7 @@ The Eloweir are practical about all of it. They let harmless things go and destr
 
 ### The smugglers' road
 
-Smugglers use the Glass Forest for the same reason the monsters do: it is the only route out of Old Tolaria they can count on. Treasure hunters carry Tolarian relics out through it, and some of the Krakersport guides make more from what they bring back than from the herbalists they escort in. The goods might be a focus-stone or a sealed Tolarian text. Now and then it is a live rift-beast in a cage, for a buyer who wants one.
+Smugglers use the Glass Forest for the same reason the monsters do: it is the only route out of Old Tolaria they can count on. Treasure hunters carry Tolarian relics out through it, and some of the Eloesi guides make more from what they bring back than from the herbalists they escort in. The goods might be a focus-stone or a sealed Tolarian text. Now and then it is a live rift-beast in a cage, for a buyer who wants one.
 
 The Eloweir know about the trade and catch what they can of it. Their stations were built to stop monsters wandering into Eloesi, though, and the watchers are poorly placed to notice a man walking out with his pockets full.
 

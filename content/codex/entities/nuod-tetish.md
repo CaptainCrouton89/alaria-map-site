@@ -1,6 +1,7 @@
 ---
 id: "nuod-tetish"
-name: "Nuod Tetish"
+name: "Nuod Terish"
+aliases: ["Nuod Tetish"]
 entityType: water
 blurb: ""
 coordinates: [240.68, 224.68]

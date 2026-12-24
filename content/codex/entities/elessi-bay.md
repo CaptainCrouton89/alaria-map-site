@@ -1,6 +1,7 @@
 ---
 id: "517"
-name: "Elessi Bay"
+name: "Eloesi Bay"
+aliases: ["Elessi Bay"]
 entityType: water
 blurb: "The main bay on Eloesi's western coast, sheltering Kair and several smaller settlements."
 coordinates: [228, 226]

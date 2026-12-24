@@ -1,6 +1,7 @@
 ---
 id: "521"
-name: "Issasmir"
+name: "Kashulush"
+aliases: ["Issasmir"]
 entityType: poi
 blurb: "A northern port town, smaller than Kair but prosperous."
 coordinates: [229, 224]
