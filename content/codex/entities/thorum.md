@@ -2,7 +2,7 @@
 id: "359"
 name: "Thorum"
 entityType: region
-blurb: "Northernmost of the Widebarrow mountain states—a dwarven highland kingdom caught between Shyona's cultural gravity and the isolation of altitude."
+blurb: "The northernmost of the Widebarrow mountain states, a dwarven highland kingdom whose eastern towns were settled by migrants from Shyona."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/359/banner.webp
 coordinates: [557, 229]
 zoomLevel: 2
@@ -19,22 +19,23 @@ review:
   action: keep
   notes: "Corrected: Dappled Forest direction changed from 'eastern face' to 'western face' of Steadfast range (Dappled Forest [541,229] is west of Steadfast [554,229]). Graph fix applied: south border changed from 224 (Locquine) to 92 (Dern)."
 ---
-Thorum is the northernmost of the Widebarrow mountain states, the uppermost tier of a range whose middle layer belongs to Dern and whose lowest, most contested depths give way to Mez. Where Dern endures a grinding, generational siege from below, Thorum endures altitude, isolation, and a frontier with Shyona that is more often cold than contested.
+Thorum is the northernmost of the Widebarrow mountain states. Dern holds the middle of the range to its south, and Mez lies in the depths below, the most fought-over part of the mountains. Dern has spent generations under siege from there. Thorum's difficulties are its altitude, its isolation, and a long northern frontier with Shyona, which is usually quiet.
 
-Like its southern neighbor, Thorum is dwarven in foundation—highland clans whose strongholds predate the current state structure by centuries. Over time, the northern frontier with Shyona drew a secondary population of migrants from across the border, whose descendants gave Thorum's eastern towns their distinctive naming patterns. The two communities have grown into a common highland identity, but the older dwarven clans still hold the Steadfast passes and the deeper mines.
-
-The state's western half is defined by the Steadfast Mountains—more dramatic and less forgiving than Dern's central peaks—and the Dappled Forest that runs along their western face. The terrain opens eastward into the Greumtuk plains, the flattest and most workable ground in Thorum, where most of the population concentrates.
+Dwarves founded Thorum, as they did Dern. Their highland clans were living in strongholds here centuries before the present state existed, and those older clans still hold the passes through the Steadfast Mountains and the deeper mines. Migrants from Shyona later settled on the Thorum side of the border, and their descendants gave the eastern towns their Shyonan-sounding names. The two communities now think of themselves as one highland people.
 
 ### Geography
 
-**Steadfast Mountains** — The state's defining range: steep-faced, perennially snowbound in the high passes, and older in character than the Widebarrow's central spine. The peaks discourage approach from the west and give Thorum its backbone.
+The Steadfast Mountains fill the western half of the state. They are steeper and harsher than Dern's central peaks, and the high passes hold snow all year, so few travelers approach Thorum from the west.
 
-**Dappled Forest** — A mid-elevation woodland along the western face of the Steadfast range, named for the fractured canopy light that breaks through in summer. Lighter and more open than the great northern forests of Shyona; timber and game for the highland towns.
+The Dappled Forest runs along the western face of the Steadfast range at middling elevation. It is named for the broken light that comes through its canopy in summer. The trees stand farther apart than in the great forests of Shyona to the north, and the highland towns come here for timber and game.
 
-**Greumtuk** — The eastern plains, where the mountains finally relent. Most of Thorum's farmland sits here, and the majority of its settlements cluster at the highland-plain boundary where access to both stone and soil makes life sustainable.
+East of the mountains the land opens into the plains of Greumtuk, the flattest ground in Thorum and the easiest to work. Most of the state's farmland is here, and so are most of its people. The majority of the settlements sit where the highlands meet the plain, close to both building stone and good soil.
 
 ### Settlements
 
-The towns of Thorum carry two distinct naming traditions. Older settlements—Dorley, Pichor—bear the rougher western names common across the Widebarrow states. A later cluster further east—Kamikawa, Tochiya, Myuta, Oyachi—reflects a different cultural current, likely tied to migration across the Shyona border in an earlier era. The two communities have long since grown into a common highland identity, bound more by shared winters than by origin.
+Town names show which community settled where. Dorley and Pichor are older settlements, with the rougher western names common across the Widebarrow states. Kamikawa and Oyachi in the east, and Tochiya near the northern frontier, were settled later and have names from the Shyonan migration. The river Myuta has one too. Generations of getting through the same winters have mattered more to these towns than where their founders came from.
 
-No single city dominates Thorum's administration. The state distributes governance across its highland towns; Tochiya, near the northern frontier, serves as the primary point of contact for Shyona commerce and border matters.
+Dorley is the capital, but no single city runs Thorum. The work of government is divided among the highland towns. Tochiya handles most of the trade with Shyona and any business concerning the border.
+
+<!-- author-notes -->
+Prose pass: Myuta was listed as a town; its own entry and the map make it a river. Dorley is named as the capital because its entry carries the capitalOf edge. Tochiya was grouped with the eastern towns; its pin is northwest of Dorley.

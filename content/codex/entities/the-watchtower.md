@@ -10,44 +10,53 @@ sources: ["all_sections_formatted/Clueanda.md#L6017"]
 relations:
   - { rel: spatial, kind: within, target: "905" }
 ---
-A grim settlement clinging to a sheltered valley at the western edge of the Pelmar Mountains, visible from the approaches to Wind Gap. The Watchtower is not a place people choose to live—it is where the unwanted are sent to serve a sentence that never ends.
+A grim settlement in a sheltered valley at the western edge of the Pelmar Mountains, visible from the approaches to Wind Gap. The Watchtower was founded as a penal colony, and its people are the descendants of the prisoners. They still keep the watch their ancestors were sentenced to, over a set of sealed caves beneath the settlement.
 
-#### Origins
+### Origins
 
-Centuries ago, the lowland kingdoms faced a problem: criminals too dangerous to imprison, too politically inconvenient to execute, and too useful to simply kill. The solution was the Pelmar Sentence—exile to the frozen edge of the world, where escape meant death by exposure and survival meant a lifetime of suffering.
+Centuries ago, the lowland kingdoms had criminals who were too dangerous to imprison and too politically inconvenient to execute. Some of them were also too useful to kill. The kingdoms settled on the Pelmar Sentence, which was exile for life to the frozen edge of the world. Anyone who tried to escape died of exposure.
 
-The first prisoners arrived in chains, dumped at the foot of the mountains with minimal supplies and a single instruction: *Watch the caves. Report anything that moves.*
+The first prisoners arrived in chains and were left at the foot of the mountains with minimal supplies and a single instruction: *Watch the caves. Report anything that moves.*
 
-No one told them what they were watching for. The wardens who knew died without passing on their knowledge. But the prisoners watched anyway, because watching was all they had.
+No one told them what they were watching for. The wardens knew, but they died without passing it on. The prisoners kept watching anyway, because it was the only work they had been given.
 
-#### The Condemned
+### The Condemned
 
-Over generations, the prisoners had children. The children had children. Now the Watchtower holds several thousand souls—the descendants of murderers, traitors, heretics, and political enemies—who have never known anywhere else. They call themselves the **Condemned**, and they have transformed their prison into something between a monastery and a fortress.
+The prisoners had children, and those children had children of their own. The Watchtower now holds several thousand people descended from murderers, traitors, heretics, and political enemies, and they have never known anywhere else. They call themselves the Condemned. Over the generations they have turned the prison into a fortress run much like a monastery.
 
-The Condemned do not consider themselves criminals. They are **Watchers**. Their ancestors' sins have been washed away by centuries of vigil. They are the guardians of something they do not understand, performing rituals they cannot explain, maintaining seals they cannot read.
+The Condemned do not consider themselves criminals. They believe that centuries of vigil have washed away their ancestors' sins, and they think of themselves as Watchers. They maintain the seals on the caves without being able to read them, and they perform rituals whose purpose has been forgotten.
 
-#### What They Guard
+### What they guard
 
-The deep caves beneath the Watchtower are sealed. Opening them is the one absolute law—the only crime still punishable by death (exposure in the wastes, technically, but the result is the same).
+The deep caves beneath the Watchtower are sealed, and opening them is the only crime still punishable by death. The condemned person is put out in the wastes to die of exposure.
 
-The elders speak of fragments:
+The elders have four fragments of lore about what is down there. The Condemned cannot confirm any of them, and they do not know whether their vigil serves a purpose. Nothing has moved in the caves for a very long time.
 
-- **The Breach**: Something opened here, long ago. Not a door exactly—more like a wound in the world. The first wardens sealed it, but seals weaken.
-- **The Sleeper**: Something came through before the seal closed. It did not die. It is not alive. It waits.
-- **The Anchor**: The Watchtower sits on a point where the barrier between planes grows thin—a secondary stress point related to the weakness at Top of the World. If the Watchtower falls, the membrane tears further.
-- **The Sky Going Wrong**: The oldest texts speak of a night when the aurora descended to the ground and *walked*. The Condemned still watch the sky during strong auroras, ready to sound the bells.
+#### The Breach
 
-Whether any of this is true, whether the vigil serves any purpose, whether the Condemned are heroes or fools—no one knows. The caves remain sealed. The Watchers remain at their posts. And something in the deep has not moved for a very long time.
+Long ago, something tore a hole in the world here. The first wardens sealed it, but the seals weaken with time.
 
-#### Daily Life
+#### The Sleeper
 
-Life in the Watchtower is brutal, austere, and rigidly structured. Every adult takes shifts on the watch—four hours staring into the dark of the sealed cave entrances, four hours on the walls scanning the wastes, four hours of labor, four hours of rest. Children are raised communally and assigned to roles based on aptitude: Watchers, Keepers (who maintain the settlement), Seekers (who venture out for supplies), and Speakers (who preserve the fragmentary lore).
+Something came through the Breach before it was sealed. It is neither dead nor alive, and it is waiting.
 
-The Condemned trade with Zwaeron caravans for necessities they cannot produce—metal tools, certain medicines, news of the outside world. The Zwaeron find them unsettling but reliable. Payment is always exact. Promises are always kept. The Condemned have nothing else.
+#### The Anchor
 
-#### The Bells
+The Watchtower sits where the barrier between planes grows thin. It is a secondary weak point, related to the one at Top of the World. If the Watchtower falls, the barrier will tear further.
 
-Seven great bells hang in the central tower, each with a different tone and meaning. Most have not been rung in living memory. The Condemned still know the codes:
+#### The sky going wrong
+
+The oldest texts describe a night when the aurora came down to the ground and *walked*. The Condemned still watch the sky during strong auroras, ready to sound the bells.
+
+### Daily life
+
+Life in the Watchtower is harsh and tightly scheduled. Every adult works a rotation: four hours watching the dark of the sealed cave entrances, four hours on the walls scanning the wastes, four hours of labor, and four hours of rest. Children are raised communally and assigned to roles based on aptitude. Watchers stand guard, Keepers maintain the settlement, Seekers venture out for supplies, and Speakers preserve what is left of the lore.
+
+The Condemned trade with Zwaeron caravans for what they cannot produce, chiefly metal tools, certain medicines, and news of the outside world. The Zwaeron find them unsettling but reliable, because the Condemned always pay the exact price and keep their promises.
+
+### The bells
+
+Seven great bells hang in the central tower, each with a different tone. The number rung tells the settlement what is happening. Most of the signals have not been used in living memory, but the Condemned still know them all:
 
 - One bell: Caravan approaching
 - Two bells: Storm warning
@@ -57,18 +66,18 @@ Seven great bells hang in the central tower, each with a different tone and mean
 - Six bells: The sky is wrong
 - Seven bells: *Run*
 
-No one knows what would warrant seven bells. The elders say that if seven bells ring, there is nowhere to run to.
+No one knows what would warrant seven bells. The elders say that if all seven ring, there will be nowhere to run to.
 
-#### Relations
+### Relations
 
-The lowland kingdoms have largely forgotten the Watchtower exists. The original crime records were lost centuries ago. Occasionally a scholar or treasure-hunter arrives seeking entrance to the caves; they are turned away, forcibly if necessary.
+The lowland kingdoms have largely forgotten that the Watchtower exists, and the original crime records were lost centuries ago. Occasionally a scholar or treasure-hunter arrives and asks to enter the caves. The Condemned turn them away, by force if necessary.
 
-The Zwaeron treat the Condemned with wary respect. They know the Watchtower guards something, even if they don't know what. Their oral histories include warnings about the place that predate the penal colony.
+The Zwaeron treat the Condemned with wary respect. They know the Watchtower guards something, though they do not know what. Their oral histories include warnings about the place that are older than the penal colony.
 
-Hephake officially claims sovereignty over the region but has never attempted to enforce it. The dwarves are content to let the Condemned continue their vigil—better them than us.
+Hephake officially claims sovereignty over the region but has never attempted to enforce it. Its dwarves are content to let the Condemned keep the vigil, since otherwise they might have to do it themselves.
 
-#### For Adventurers
+### For adventurers
 
-The Watchtower offers grim hospitality to travelers crossing Wind Gap—shelter, food, and guidance through the pass in exchange for labor or trade goods. The Condemned ask few questions about visitors' pasts. They understand the value of not asking.
+Travelers crossing Wind Gap can get shelter, food, and guidance through the pass at the Watchtower in exchange for labor or trade goods. The Condemned ask few questions about a visitor's past, given their own.
 
-But they will not open the caves. For any price. For any reason. And they watch very carefully to ensure visitors don't try.
+They will not open the caves for any price or any reason, and they watch visitors closely to make sure no one tries.

@@ -2,7 +2,7 @@
 id: "2611"
 name: "Yaif"
 entityType: region
-blurb: "The westernmost of the Kingdoms of Fire, and the oldest."
+blurb: "The easternmost of the Kingdoms of Fire, and the oldest."
 coordinates: [106, 226]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -23,96 +23,67 @@ review:
   action: keep
   notes: "Map-verified; body Position/Borders fully correct, no changes. Confirmed against edges and coords: Kabir [97,223] W (x<106), Gissemari [98,229] SW, Kura [118,235] SE; Sea of Merchants/Arabel ocean lies N and along E coast (Keshet Bay NE) per map. Body bullets (W Kabir, SW Gissemari, SE Kura, N+E ocean) all match. Prior direction fix held."
 ---
-The westernmost of the Kingdoms of Fire, and the oldest. Home to the Flame of First Fire, the Temple of Origins, and the ancient traditions that define Neferati identity. If the other kingdoms are the children of fire, Yaif is the mother.
+Yaif is the easternmost of the four Kingdoms of Fire, and the oldest. It holds the Flame of First Fire, which the Neferati believe is the fire that every other Eternal Flame was lit from, and many of their oldest traditions began here. Six centuries ago Yaif's priests lent some of that fire to the founders of Tarkhon. The empire still burns it in the Evertorch, and Yaif wants the debt paid.
 
-#### Position and Borders
+### Position and borders
 
-Yaif occupies the western portion of the Neferati peninsula:
-- **West**: Kabir
-- **SW**: Gissemari
-- **SE**: Kura
-- **North and East**: The Sea of Merchants and open ocean
+Yaif occupies the eastern part of the Neferati peninsula. Kabir lies to the west and Gissemari to the southwest, and mountains separate Yaif from Kura in the southeast. To the east the land runs on toward Astrelle.
 
-The coastline is dramatic—volcanic cliffs dropping into deep water, with natural harbors carved by ancient lava flows. The interior rises toward a central volcanic plateau where the Temple of First Fire stands.
+The northern coast faces Liar's Bay, which opens onto the Sea of Merchants. Volcanic cliffs drop straight into deep water there, and old lava flows have carved natural harbors between them. Inland the ground rises to a central volcanic plateau, where the Temple of First Fire stands.
 
-#### The Flame of First Fire
+### Terrain and climate
 
-At Yaif's heart burns the oldest of the Eternal Flames—the **Flame of First Fire**. According to Neferati tradition, this is the original flame from which all others were kindled, burning since before the world had names.
+Yaif is hot and arid, even by Neferati standards. The volcanic soil is rich, but water is scarce, and farmers irrigate their fields from the few rivers that flow out of the central highlands. Most of the country is dark volcanic rock, including ancient lava flows that have weathered into strange shapes. Heat rises from the ground at all hours. The Neferati find this comfortable, and visitors from cooler climates can hardly bear it.
 
-The flame burns in the **Temple of First Fire**, a massive structure carved from volcanic rock on the central plateau. The temple complex includes:
-- The Flame Chamber itself (accessible only to priests and monarchs)
-- The Hall of Origins (where the founding of Tarkhon is commemorated)
-- The Archive of Ashes (containing records written in fire on treated stone)
-- Living quarters for the priests who tend the flame
+### The Flame of First Fire
 
-The Evertorch in Tarkhetan was lit from this flame six centuries ago. This is the core of Yaif's claim—and the Neferati's claim—to Tarkhon itself.
+The Flame of First Fire is the oldest of the Eternal Flames. Neferati tradition holds that it was already burning before anything in the world had a name.
 
-#### Terrain and Climate
+It burns in the Temple of First Fire, a massive building carved from the volcanic rock of the plateau. Only priests and monarchs may enter the Flame Chamber itself. The Hall of Origins commemorates the founding of Tarkhon, and the Archive of Ashes keeps records written in fire on treated stone. The priests who tend the flame live in the temple complex.
 
-Hot and arid, even by Neferati standards. The volcanic soil is rich but water is scarce. Agriculture depends on careful irrigation from the few rivers that flow from the central highlands.
+### The priesthood of First Fire
 
-The landscape is dominated by dark volcanic rock, ancient lava flows now weathered into strange formations, and the ever-present heat that rises from the ground. Visitors from cooler climates find Yaif nearly unbearable. The Neferati find it comfortable.
+The priests who tend the flame are the most powerful institution in Yaif, ahead of the throne. They decide who may approach the flame, they interpret the sacred traditions, and they advise on spiritual matters. No major decision is made in Yaif without their blessing. Their leader, the High Priest of Origins, holds a position nearly equal to the queen's.
 
-#### Queen Seraphel
+The current High Priest is Ashvareth, an ancient Neferati who claims that he personally witnessed the founding of Tarkhon. People in Yaif disagree about whether to believe him, but nobody challenges his authority.
 
-The ruler of Yaif is **Queen Seraphel**, who has sat the throne for sixty-three years—longer than any other current Neferati monarch.
+### Queen Seraphel
 
-Seraphel is old by Neferati standards—nearly eighty—but her mind remains sharp and her patience is legendary. She has seen kings rise and fall in Tarkhetan, watched empires rise and fall beyond the sea, and waited while the Kingdoms of Fire debated their future.
+Queen Seraphel has ruled Yaif for sixty-three years, longer than any other Neferati monarch now on a throne. She is nearly eighty, which is old for a Neferati. Her red skin has faded to a deep rust and her horns have grown long and curved. She is withered but dignified, and she moves slowly and deliberately. Her mind is still sharp, and she is famous for her patience.
 
-**Appearance**: Withered but dignified. Her red skin has faded to a deep rust, her horns have grown long and curved, and her eyes hold the weight of decades. She moves slowly but deliberately.
+In her reign she has watched kings come and go in Tarkhetan and empires rise and fall overseas, while the Kingdoms of Fire argued about their future. She believes the Neferati founded Tarkhon and will rule it again, and that they can get there without a war or an ultimatum. Humans die young, so she means to wait them out.
 
-**Philosophy**: Seraphel believes in patience. The Neferati founded Tarkhon. The Neferati will reclaim it. But not through war or ultimatums—through time. Humans burn fast and die young. The Neferati can wait them out.
+On the Council of Four Flames she argues for caution. When Queen Khalira of Wadiyah demands action, Seraphel answers that acting too soon is worse than not acting at all. When King Rashaan of Kabir recommends accommodating the empire, she warns him that accommodation taken too far becomes surrender.
 
-**Role in the Council**: The voice of caution. When Queen Khalira demands action, Seraphel reminds her that action taken too soon is worse than no action at all. When King Rashaan counsels accommodation, Seraphel warns that accommodation becomes surrender if it goes too far.
+### The question of the Evertorch
 
-#### The Priesthood of First Fire
+The Evertorch in Tarkhetan was lit from the Flame of First Fire six centuries ago. Neferati priests who visit the city can see that the two fires burn with the same light. Yaif feels the loss of the Evertorch more than any other kingdom does, and the Neferati claim to Tarkhon itself rests on where that fire came from.
 
-Yaif's most powerful institution isn't the throne—it's the priesthood that tends the Flame of First Fire.
+Yaif's priests say the fire was lent, and they have the record to prove it. The Neferati call the loan the Carried Fire. Its terms are kept in the Archive of Ashes: who carried the flame north, who heard the founders swear for it, and what the new city bound itself to pay. Tarkhon has not honored those terms since the Severance, three centuries ago, when the throne passed to human rulers who had sworn nothing. They turned the priests of Origins out of the cathedral where the Evertorch burns.
 
-The **High Priest of Origins** holds a position nearly equal to the queen's. The priesthood controls access to the flame, interprets sacred traditions, and advises on matters of spiritual significance. No major decision in Yaif is made without their blessing.
+Queen Seraphel has never publicly demanded the Evertorch's return. Yaif still intends to collect on the loan someday.
 
-Current High Priest: **Ashvareth**, an ancient Neferati who claims to have personally witnessed the founding of Tarkhon. Whether this is true or exaggeration is debated. Either way, his authority is unquestioned.
+### Culture
 
-#### Culture
+Yaif is the traditional kingdom among more inventive neighbors. Its people value continuity with the past and the proper observance of ritual. They think in the long term, and they expect a person to put sacred duty ahead of personal desire.
 
-Yaif is traditional where other Neferati kingdoms are innovative. The people here value:
-- Continuity with the past
-- Proper observance of ritual
-- Patience and long-term thinking
-- Sacred duty over personal desire
+They are as passionate as other Neferati, and they spend that passion on preserving and perfecting the traditions they already have. Fire dancers follow ancient forms, and the fire ceremonies are conducted exactly as they were a thousand years ago. New work is welcome if it honors what came before it.
 
-This doesn't mean Yaif is stagnant—Neferati passion still burns here. But it's directed toward preserving and perfecting traditions rather than creating new ones.
+### Military
 
-Fire dancing in Yaif follows ancient forms. The fire ceremonies are conducted exactly as they were a thousand years ago. Innovation is welcome, but only if it honors what came before.
+Yaif keeps a medium-sized army of high quality. Its duties are ceremonial and defensive, and it is organized to protect the sacred sites rather than to campaign abroad. An elite force called the Temple Guard protects the Flame of First Fire, and its members would die before they let a threat come near it.
 
-#### Military
+Yaif would be the last of the four kingdoms to fall in a war. The terrain favors a defender, and the population would fight hard to keep the First Fire from being lost.
 
-**Size**: Medium
+### Relations with its neighbors
 
-**Quality**: High
+Yaif and Kabir respect each other from a distance. Yaif finds Kabir's devotion to commerce vulgar, and Kabir finds Yaif's traditions stifling. Relations with Gissemari are friendly. Gissemari's artists often ask for Yaif's blessing on their works, and Yaif admires beautiful things that honor tradition.
 
-**Character**: Ceremonial and defensive
+Wadiyah is the difficult neighbor within the bloc. Queen Khalira's radicalism alarms Yaif's conservative establishment, and Seraphel has spent considerable effort restraining her.
 
-Yaif maintains a significant military force, but it's oriented toward defending the sacred sites rather than projecting power. The **Temple Guard** is an elite force dedicated to protecting the Flame of First Fire—they would fight to the death before allowing any threat near it.
+Yaif is cold toward Tarkhon. It takes part in the empire because its rulers think the alternative is worse, and it has never forgiven the Severance.
 
-In any conflict, Yaif would be the last kingdom to fall. The terrain favors defense, the population is dedicated, and the prospect of losing the First Fire is unthinkable.
-
-#### The Question of the Evertorch
-
-More than any other kingdom, Yaif feels the loss of the Evertorch.
-
-The flame in Tarkhetan was kindled from Yaif's fire. When Neferati priests visit Tarkhetan, they can tell—the Evertorch burns with the same light as the Flame of First Fire. It's a piece of Yaif, stolen and never returned.
-
-Queen Seraphel has never publicly demanded the Evertorch's return. But the priesthood of Yaif keeps the lending-record of the Carried Fire, written in fire on treated stone in the Archive of Ashes: who carried the flame north, in whose hearing the founders swore for it, and what the new city bound itself to pay for the loan. The fire was lent, never given. The terms have gone unhonored since the Severance, when rulers who had sworn nothing turned the priests of Origins out of the cathedral.
-
-Someday, Yaif intends to collect.
-
-#### Relationship with Other Kingdoms
-
-**With Kabir**: Respectful but distant. Yaif finds Kabir's commercial focus vulgar; Kabir finds Yaif's traditionalism stifling.
-
-**With Gissemari**: Friendly. The artists of Gissemari often seek Yaif's blessing for their works, and Yaif appreciates beauty that honors tradition.
-
-**With Wadiyah**: Tense. Queen Khalira's radicalism alarms Yaif's conservative establishment. Seraphel has spent considerable effort restraining Wadiyah's impulses.
-
-**With Tarkhon**: Cold. Yaif remembers everything. They participate in the empire because the alternative is worse, but they've never forgiven the Severance and never will.
+<!-- author-notes -->
+- Position corrected from the map. The page called Yaif the westernmost kingdom, in the western part of the peninsula, with ocean to the north and east. The painted map puts Kabir on the west coast and Yaif east of it, with Yaif's only coast on Liar's Bay to the north and land to the east. The page's own border list already had Kabir to the west.
+- The old opening named a "Temple of Origins". No other page uses that name, and the flame's temple is the Temple of First Fire everywhere else, so the name was dropped. The Hall of Origins inside the temple keeps its name.
+- The page used to call the Evertorch "stolen" in one paragraph and lent in the next. `event-the-carried-fire` settles it as a loan.
