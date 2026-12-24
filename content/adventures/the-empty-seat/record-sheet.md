@@ -59,7 +59,7 @@ Write friend, neutral or enemy. In the last column, note what the players did, a
 | [[person-marzio|Marzio]] | neutral | |
 | [[person-nerina|Nerina]] | neutral | |
 
-In evening 9, the strike vote needs at least five friends.
+In evening 9, the strike vote needs at least five friends, and the players need the fighters' receipts.
 
 ## Red's voices
 

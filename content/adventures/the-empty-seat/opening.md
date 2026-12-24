@@ -136,7 +136,7 @@ The same eight fighters keep coming back as opponents, partners and friends. Wha
 
 ## How a bout works
 
-Every bout has one rule that says how it is won. The chapter gives it in a sentence. Read that sentence to the players before the bell, and before they choose weapons or partners. Only the last bout is won by being the side that is still standing, so in the others tell the players what counts.
+Every bout has one rule that says how it is won. The chapter gives it in a sentence. Read that sentence to the players before the bell, and before they choose weapons or partners. Most bouts are not won by beating everyone on the other side, so make sure that the players know what counts.
 
 The chapters describe difficulty in words. Use the rules of your own game for what the characters try.
 
@@ -182,7 +182,7 @@ Write one word beside each of the eight fighters: friend, neutral or enemy. They
 
 The words matter twice. In evening 9 a strike vote passes if at least five of the eight are friends and the players have the fighters' receipts. In evening 10 friends will change sides for the players if they are given a reason, neutral fighters want something in return, and enemies refuse.
 
-An order to Livio works, and it can win a bout. Every other fighter who sees a player give him one becomes an enemy, or stays neutral for good.
+An order to Livio works, and it can win a bout. Every other fighter who sees a player give him one becomes an enemy, or stays neutral for good. Players give orders without meaning to, so treat the first one as a warning.
 
 ### The crowd's name
 
@@ -197,8 +197,8 @@ Only you know this number. It is 12 at the start, 9 after evening 3, 6 after eve
 | Evening | Day | Place | The bout, or the main task |
 |---|---|---|---|
 | [1. The berth](/adventures/the-empty-seat/the-berth) | Greenreach 1 to 3 | Kokotintin | Tie your side's rope to both mooring posts. It settles which of two fishing families owns a berth |
-| [2. The three touches](/adventures/the-empty-seat/the-three-touches) | Greenreach 8 | Kokotintin | Be the first side to score three touches. It settles whether a guild pays a widow |
-| [3. The flooded floor](/adventures/the-empty-seat/the-flooded-floor) | Greenreach 14 | Kokotintin | Two galleys: fly your flag from two of three towers. Question 1 |
+| [2. The three touches](/adventures/the-empty-seat/the-three-touches) | Greenreach 4 to 11 | Kokotintin | Be the first side to score three touches. It settles whether a guild pays a widow |
+| [3. The flooded floor](/adventures/the-empty-seat/the-flooded-floor) | Greenreach 12 to 14 | Kokotintin | Two galleys: fly your flag from two of three towers. Question 1 |
 | [Optional: The Labyrinth of Shadows](/adventures/the-empty-seat/the-labyrinth) | Greenreach 15 to 19 | Hik | Reach the middle of a maze that moves, against your own shadow. A private bargain |
 | [4. The chained pairs](/adventures/the-empty-seat/the-chained-pairs) | Greenreach 22 to 24 | Mpehi | Drag the opponent you are chained to over your line. Question 2 |
 | [5. Under the Golden Seat](/adventures/the-empty-seat/under-the-golden-seat) | Greenreach 24 to 25 | Mpehi | No bout. Find out what is making the noise and turn it away |
