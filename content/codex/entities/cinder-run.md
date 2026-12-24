@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Pumice from the volcanic [[2227|Devil Peaks]] washes into the Cinder Run and floats down it to the southwestern coast, where it collects on the beach beside the mouth. [[2443|Tangier]] crews who land there for fresh water fill a sack with it as well, and use it to scour their decks.
+Pumice from the volcanic [[2227|Devil Peaks]] washes into the Cinder Run and floats down it to the southwestern coast, where it collects on the beach beside the mouth. [[2443|Tangier]] crews land there to fill sacks with it, and use it to scour their decks.

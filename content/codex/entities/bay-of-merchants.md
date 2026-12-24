@@ -10,7 +10,7 @@ review:
 ---
 The Bay of Merchants is the broad water between the northern [[3725|Free Isles]] and the desert coast of [[3341|Upoceax]]. Most of the archipelago's trade crosses it. Ships from the north and from [[3703|Bonnetaz]] steer for [[3786|Yibiye]], which sells them provisions and repairs, and go on from there to the other islands. A separate route from Bonnetaz runs down the western side to [[3733|Awobiso]], and another branches off east to [[3742|Hik]].
 
-Bonnetaz sometimes sends salt, which the islands need for their fish and meat. The city is worked by slaves, and the Free Isles seize any slave ship they find in their waters, so its captains cross the bay with hired crews and leave their own slaves at home. Some captains have lost a cargo because one rower could not prove that he was paid.
+Bonnetaz sometimes sends salt, which the islands need for their fish and meat. The city is worked by slaves, and the Free Isles seize any slave ship they find in their waters, so its captains cross the bay with hired crews and leave their own slaves at home.
 
 <!-- author-notes -->
 - The routes are painted as dotted lines on the map.
