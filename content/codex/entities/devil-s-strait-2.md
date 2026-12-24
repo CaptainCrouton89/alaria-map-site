@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Devil's Strait separates the two largest of the [[2780|Watchkeep Isles]], off the southwest coast of [[2758|Mueras]]. It is the short way from [[3404|Linas]] to [[2779|Port Echo]]. The channel bends sharply near its western end, so a ship that comes in with a good wind may lose it at the turn, and the pilots of [[manual-mpii8hko-mb2q4|Indus]] keep rowing boats ready to tow it around.
+Devil's Strait separates the two largest of the [[2780|Watchkeep Isles]], off the southwest coast of [[2758|Mueras]]. It is the short way from [[3404|Linas]] to [[2779|Port Echo]]. The channel bends sharply near its western end, so a ship rarely has a good wind for all of it, and many stop at [[manual-mpii8hko-mb2q4|Indus]] for a night until the wind changes.

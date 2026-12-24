@@ -10,7 +10,7 @@ relations:
 review:
   aiWritten: true
 ---
-Zetras was a priest of the [[manual-mpha3di4-etrb5|Evertorch]], the sacred flame of Tarkhon, who came to live near the dead [[race-elf-nemo|Nemo]] of [[539|Eros]] three centuries ago. The Nemo kill anyone who lights a fire among the trees, so he built his temple on bare rock, on the northern side of the central peaks. The flame he tended went out when he died. The stone room still has most of its roof, and travelers light their cooking fires on his altar.
+Three centuries ago Zetras, a priest of the [[manual-mpha3di4-etrb5|Evertorch]], the sacred flame of Tarkhon, came to live near the dead [[race-elf-nemo|Nemo]] of [[539|Eros]]. The Nemo kill anyone who lights a fire among the trees, so he built his temple on bare rock, on the northern side of the central peaks. His own flame went out when he died, but the stone room still has most of its roof, and travelers light their cooking fires on his altar.
 
 <!-- author-notes -->
 - New here: Zetras, his faith and his date. eros.md had left the builder undecided. His flame was an ordinary fire. Nothing else depends on him.

@@ -12,4 +12,4 @@ relations:
 review:
   aiWritten: true
 ---
-Tafleur Wood is the smaller of the two forests on [[3284|Phenol]], on the western shore beside the [[4443|Sea of Spiders]]. Wild bees nest in its hollow old trees. Crews from [[3278|Yava]] smoke them out with damp leaves, then sell the honey in the town and keep the wax to waterproof their sailcloth.
+Tafleur Wood is the smaller of the two forests on [[3284|Phenol]], on the western shore beside the [[4443|Sea of Spiders]]. Wild bees nest in its hollow old trees. Crews from [[3278|Yava]] smoke them out with damp leaves, sell the honey at home and keep the wax to waterproof their sailcloth.

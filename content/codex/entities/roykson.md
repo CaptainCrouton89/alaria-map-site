@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-The Roykson runs north out of the [[2494|Eronia Range]] and joins the Felthon River about five miles before they reach the sea. No town stands on either of them. The Roykson flows over stone and is clear, and the Felthon is brown with mud, so anyone filling water casks goes up the western branch.
+No town stands on the Roykson, which runs north out of the [[2494|Eronia Range]], or on the Felthon River, which it joins about five miles before they reach the sea. The Roykson flows over stone and is clear, and the Felthon is brown with mud, so anyone filling water casks goes up the western branch.

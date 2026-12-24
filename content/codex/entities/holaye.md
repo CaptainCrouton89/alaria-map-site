@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-The Holaye runs southeast out of the jungle into the [[manual-mphcs1u5-mge8p|Sea of Selagos]], southwest of the [[2681|Morsuye]]. It crosses open grass before it reaches the coast, and this is the best place on the river to camp. Blood Monkeys drop on people from the trees, and they do not follow anyone out onto the grass.
+[[creature-blood-monkeys|Blood Monkeys]] drop on people from the trees along the Holaye, which runs southeast out of the jungle into the [[manual-mphcs1u5-mge8p|Sea of Selagos]], southwest of the [[2681|Morsuye]]. They do not follow anyone onto the open grass that the river crosses before it reaches the coast, so that is the best place on it to camp.

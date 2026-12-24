@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-The Skraigos runs west through the wet woods of southern [[3405|Moigos]], from above [[manual-mpii41fi-kwcyp|Hepetas]] to the sea just past [[manual-mpii3r77-xn5l8|Ragusa]]. It is narrower and faster than the [[manual-mpii3nul-lebdm|Quiyintes]]. At Ragusa the timber posts standing in the mud take up so much of the river that boats go through one at a time, and those coming down have the right of way.
+Narrower and faster than the [[manual-mpii3nul-lebdm|Quiyintes]], the Skraigos runs west through the wet woods of southern [[3405|Moigos]], from above [[manual-mpii41fi-kwcyp|Hepetas]] to the sea just past [[manual-mpii3r77-xn5l8|Ragusa]]. At Ragusa the timber posts standing in the mud take up so much of the river that boats go through one at a time, and those coming down have the right of way.

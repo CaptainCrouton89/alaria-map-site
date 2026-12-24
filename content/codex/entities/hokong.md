@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-The Hokong runs north through forest from the foot of [[3276|the Freedom Mountains]] to the sea at [[manual-mphdwfwf-2xx6w|Wasoo]]. [[person-kishuntar|Kishuntar]], the Harbor-Reeve who collects the northern villages' payments to [[3306|Slavewatch]], goes up it by canoe twice a season with porters from Wasoo. Above the last of the forest the river is too shallow for canoes, and travelers walk from there to [[eykoo-pass|Eykoo Pass]].
+[[person-kishuntar|Kishuntar]], the Harbor-Reeve who collects the northern villages' payments to [[3306|Slavewatch]], goes up the Hokong by canoe twice a season with porters from [[manual-mphdwfwf-2xx6w|Wasoo]], the village at its mouth. The river runs north to the sea through forest from the foot of [[3276|the Freedom Mountains]]. Above the last of the trees it is too shallow for canoes, and travelers walk from there to [[eykoo-pass|Eykoo Pass]].

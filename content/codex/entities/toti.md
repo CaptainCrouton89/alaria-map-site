@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-The Toti comes down from [[3176|the Gesichi Mountains]] and enters the bay at [[manual-mpheq4nd-zjggk|Henjung]]. Breadfruit trees line its lower banks, and each one belongs to a family in the town. The fruit is baked, pounded and stored in leaf-lined pits, to be eaten in the two months when jellyfish keep the boats ashore.
+Breadfruit trees line the lower banks of the Toti, which comes down from [[3176|the Gesichi Mountains]] and enters the bay at [[manual-mpheq4nd-zjggk|Henjung]]. Each tree belongs to a family in the town. The fruit is baked, pounded and stored in leaf-lined pits, to be eaten in the two months when jellyfish keep the boats ashore.
