@@ -55,9 +55,10 @@ They keep underwater camps in the deeper water between the islands. Their living
 
 ### Navigation
 
-Visitors need permission and a guide. They request permission from Sheîr or arrange an escort through official channels. The triton then meet the ship at an agreed point and lead it in through the safe passages.
+Visitors need permission and a guide. They apply to the Iron Academy, which governs the islands and decides who may land. If the Academy agrees, the triton meet the ship at an agreed point and lead it in through the safe passages.
 
 A ship that comes without permission or a guide will almost certainly be lost. The currents shift unpredictably, and many of the rocks between the islands are missing from standard charts. If the ship stays off the rocks, triton warriors rise from the depths to investigate it, and they attack intruders without warning.
 
 <!-- author-notes -->
 - The painted map places Sheîr southeast of Knova and the Foggy Isles northwest. The account of Vesk's fight and of the agreement with the triton follows iron-academy.md.
+- Permission to visit comes from the Iron Academy, which rules Knova. This page used to send visitors to Sheîr.

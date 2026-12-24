@@ -73,5 +73,21 @@ Other visitors come to salvage cargo from wrecks. A few come to disappear, since
 
 <!-- author-notes -->
 - The original put the Islands of Gold due south. They are southwest on the map, and the Islands of Gold page places Teku to its northeast, so the position section now says southwest.
-- Still open: why the sharks are so large, numerous and aggressive. The style guide requires a GM answer, and it should match the Sea of Sharks page.
 - The map puts ports at different distances, Mueras southeast of Teku and the Ember Isles northwest. The exception to the unsafe approach is the Gruynmar iron clan-ship (race-dwarf-gruynmar.md). The trade paragraph distinguishes the usual detour from the ships that put in at Teku, as in sea-of-sharks.md and survivor-s-island.md.
+- The breeding theory in the body is a wrong guess, because species do not drift in Alaria.
+
+Possible answers: why are the sharks so large, numerous and aggressive? (`sea-of-sharks` gives these in full.)
+
+A half-dead titan under the center of the sea leaks raw Deoric charge into the water, and the sharks that feed there grow huge and ravenous.
+
+The Seafloor Giants take the prey around the Islands of Gold and drive the sharks north, crowding them into one sea with too little to eat.
+
+The sharks are the brood of one ancient mother inside the Circle. The Shark Council knows and keeps the hunters away from her.
+
+Possible answers: what is in dispute in Teku now?
+
+The shark-hunters want a seat on the Shark Council, which only the founding families may hold. They have stopped clearing the channel at night until they get an answer. Admiral Ironhull came up through the hunt, and each side expects her to take its part.
+
+The underwater grates of the Barrier Harbor are failing. Replacing them would take most of a year's fees. The High Town families want the ships' captains to pay through higher charges, and the salvagers say the captains will stop coming.
+
+Gruynmar clan-ships have begun carrying other people's cargo across the sea in iron hulls, for less than a Tekuan pilot and escort cost. Some of the Council want the clans barred from the harbor, though the city buys its hull metal from them.

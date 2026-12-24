@@ -17,6 +17,8 @@ Masters of stealth and misdirection, the Chargon can slip through shadows and sq
 
 Chargon communities are often built in coastal caves or riverside settlements where they can easily access both land and water. They serve as intermediaries between different cultures, their natural talent for reading emotional undercurrents making them exceptional mediators and counselors.
 
+The noble houses of Istokos are the exception. They gave up the sea in exchange for bloodline magic, and they now dread water and keep themselves dry at great expense. The Chargon commoners of the same islands still swim, fish, and dive for a living.
+
 ### The making
 
 An eel feels the water move before anything in it is seen, and that sense is the whole of what Gaea set into the Chargon when she named them among her animal-children at the Birth of Man (see [[race-beastman]]). In them it turned inward, becoming a feel for the currents under a conversation, the small pressures of mood and intent. The warmth they are known for runs the same way the eel runs through water, by reading the flow rather than fighting it.
@@ -39,3 +41,6 @@ You can compress your body to fit through any opening large enough for a creatur
 ### Emotional Currents
 **Major ability. Instant.**
 You can sense the emotional undercurrents around you with supernatural clarity. For the next minute, you know the current emotional state of all creatures within 30 feet and can detect lies automatically. Additionally, you can choose one creature in range—they must make a presence saving throw against your cunning challenge number or have their attitude toward you improved by one step (hostile to unfriendly, unfriendly to neutral, etc.).
+
+<!-- author-notes -->
+- Added the noble houses of Istokos as the exception who dread water, matching `istokos` and `kargak`.

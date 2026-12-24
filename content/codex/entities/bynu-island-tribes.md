@@ -99,5 +99,21 @@ Most do not return, and the few who do rarely try again.
 
 <!-- author-notes -->
 - Qorgath was called a dragon here. Changed to a sea monster to match `creature-qorgath`, `dragon-s-teeth` and `western-isles`.
-- The source of the twilight has no settled answer anywhere in the codex. The four explanations in the body are sailors' guesses, and the real cause still needs to be decided.
 - Directions follow the painted map. The Siren Islands and the Cliffs of Syquindonos are northwest of Bynü, the Dragon's Teeth north, and the Drifting Isles southeast.
+- All the tribes are Xicrein, as `daemon-xikraen` now says.
+
+Possible answers: what causes the twilight?
+
+The Dark leyline causes it. The painted map runs a black line through the middle of the archipelago, the same line color that crosses Shadowkeep, where a dark-shaper tore the seam and left a shadow the noon sun does not lift. Something tore the seam here too, and dark from Vulus has been seeping into the air and the sea since. A strong enough dark-shaper might close the tear, and the Xicrein would kill to prevent it.
+
+The Xicrein made it. The first Nightsingers sang the dusk into place to hide the tribes from an enemy, and their descendants renew it every night. Ships that hear the singing have come too close to the work. If the Nightsinger tribe were lost to a feud, the islands would have daylight within a month.
+
+Something under the Deeproot Forests drinks light. It lies in a flooded cave below the central island and grows a little each century, and the edge of the twilight moves outward as it does. The Stonetongue keep the measurements and have told the other tribes that the Drachma trading camp will be inside the dusk within a generation.
+
+Possible answers: do the Xicrein have an arrangement with Qorgath?
+
+They have none. The two leave each other alone because the Xicrein know exactly how far north they can sail, and a hunting party that crosses the line is not avenged.
+
+The Xicrein feed her. Captured ships are towed to the edge of the Dragon's Teeth and left for the Erzqin. In return the Erzqin do not follow prey south. A season with too few intruders worries the northern tribe, the Cliffdwellers.
+
+They depend on her. The single oyster bed that supplies the Xicrein blades lies at the edge of her water, and her presence keeps thieves off it. The priests who watch the bed leave part of every catch for the Erzqin, and they would defend Qorgath from a monster hunter.

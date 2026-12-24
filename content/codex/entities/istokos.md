@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Istokos is richly built: Chargon eel-people, bloodline houses, sea-phobia inversion. House island breakdown is creative and consistent. The abandoned aquatic reefs add depth. Commoner/noble tension well-developed."
 ---
-Istokos is an island nation in the southern Western Isles and the home of the Chargon, an eel people who once lived underwater. They gave up the sea to live on land and practice bloodline magic, and their nobles now dread the touch of water. Nobles keep their buildings sealed against rain and leave any work that might get them wet to commoners. That includes piloting, fishing, and unloading ships.
+Istokos is an island nation in the southern Western Isles and home to a nation of Chargon, an eel people whose ancestors here lived underwater. They gave up the sea to live on land and practice bloodline magic, and their nobles now dread the touch of water. Nobles keep their buildings sealed against rain and leave any work that might get them wet to commoners. That includes piloting, fishing, and unloading ships.
 
 ### Position and borders
 
@@ -27,7 +27,7 @@ Reefs and shoals make the islands hard for outsiders to navigate, so foreign shi
 
 ### Terrain and climate
 
-The nation has one large central island and perhaps thirty smaller ones. All of them are volcanic, with steep rocky shores and jungle in the interior. Streams and springs supply plenty of fresh water, though the nobility avoids touching even that when possible.
+The nation is an archipelago of small islands, the largest about fifteen miles long. All of them are volcanic, with steep rocky shores and jungle in the interior. Streams and springs supply plenty of fresh water, though the nobility avoids touching even that when possible.
 
 The climate is tropical and warm all year. A monsoon season tests the elaborate systems the Chargon have built to keep the rain off. Visitors find the constant humidity oppressive, but it does not seem to bother the Chargon.
 
@@ -35,7 +35,7 @@ The sea around the islands is warm and clear. Coral reefs ring the larger island
 
 ### The house islands
 
-Several of the smaller islands around the main one belong to noble houses. Each house has its own bloodline magic.
+The capital, Kargak, stands on a small island at the northeastern edge of the archipelago. Several of the islands around it belong to noble houses. Each house has its own bloodline magic.
 
 House Murk is the ruling bloodline, and its home estate is on Murk Isle. The mist that always covers the island comes from the family's magic, which is called Sight Beyond. Visitors see only what the Murk want them to see.
 
@@ -71,18 +71,35 @@ The Welcome Reef is the official anchorage for trading vessels. Commoner pilots 
 
 ### Trade across the Sea of Sharks
 
-Istokos sits at the northern edge of the Sea of Sharks. Most captains sail around it, but the Chargon are unusually willing to trade across it. The noble houses already go to great lengths to keep out of the water and reckon that as long as they stay aboard they are safe. The Drachma who captain the long voyages face sharks large enough to chew through a wooden hull.
+Istokos sits at the northeastern edge of the Sea of Sharks. Most ships sail around it, including most of those from Istokos. The noble houses still send a few cargoes a year straight across, when the goods are worth enough to pay for the risk. The Drachma who captain these voyages hire pilots from Teku and face sharks large enough to chew through a wooden hull. The nobles stay at home and reckon the odds on paper.
 
 The Chargon may have fled to these islands in the first place because the sharks would discourage pursuit. The sharks still deter anyone tempted to follow them into the water.
 
 ### What brings people here
 
-Many visitors come to hire someone with bloodline magic. House Murk seers, House Coil assassins, and House Spark warriors are all available at premium rates. Merchants come because Istokos handles the goods that move between the Shattered Sea and the Sea of Sharks.
+Many visitors come to hire someone with bloodline magic. House Murk seers, House Coil assassins, and House Spark warriors are all available at premium rates. Merchants come because Istokos handles goods moving between the Shattered Sea and the ports to the south.
 
 Scholars and mages come to learn why a sea people rejected water. Collectors pay well for pre-Ascension Chargon relics from the abandoned reefs. People who need to disappear go to the commoner islands, where few questions are asked and there are excellent places to hide.
 
 <!-- author-notes -->
 - The original placed Mueras to the east. The map shows it to the southeast, with other parts of the Rimihuica coast due east, so the position section now says that.
-- Still open: what happens to the divers who do not return from the abandoned reefs. The style guide requires a GM answer here.
-- Still open: "pre-Ascension" is not defined on any page. It probably refers to the Chargon leaving the water.
 - The Sea of Merchants lies northeast and the Islands of Gold southwest on the map. Most traffic goes around the Sea of Sharks (sea-of-sharks.md). The confidence about staying dry belongs to the nobles, who negotiate from covered platforms in kargak.md, while Drachma captain the long voyages. Sharks can break through wood, as described in teku.md.
+- The painted map shows scattered small islands and no large main island. Kargak is on a small island in the northeast.
+- Istokos is on the northeastern edge of the Sea of Sharks. Most ships go around; a few cross with Tekuan pilots when the cargo pays for it.
+- Only the noble houses dread water. `race-chargon` names them as the exception among Chargon.
+
+Possible answers: what happens to the divers who never return from the abandoned reefs?
+
+They stay. Some of the deepest halls still hold air, and Chargon families who refused to move onto land live there. They offer each diver who finds them a place, on the condition that the diver never goes back up. A diver who was asked to choose between the halls and a child in Wetside may be ready to break that promise.
+
+House Spark kills them. The electrical creatures around Spark Reef have been trained to patrol the ruins as well. Carvings in the old halls show who the first nobles were before they had magic, and the houses do not want commoners to read them.
+
+Sharks take them. At high tide the largest animals come in from the Sea of Sharks through a gap in the outer reef and hunt in the ruins. The commoner pilots know the hours. They have said nothing, because admitting it would end the diving that many Wetside families live on.
+
+Possible answers: what does "pre-Ascension" mean?
+
+The Ascension is the move from the reefs onto land. A pre-Ascension relic was made underwater and is carved coral or shaped stone, never metal.
+
+The Ascension is the night the first noble house gained its bloodline magic, some years before anyone left the water. Relics from before it show nobles and commoners eating at the same table, which is why the houses buy them up and destroy them.
+
+It is a dealer's word with no history behind it. Traders in Wetside invented it to raise prices, and many of the relics sold under it are carved there and aged on the reef.

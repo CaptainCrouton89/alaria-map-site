@@ -2,7 +2,7 @@
 id: "4302"
 name: "Sea of Sharks"
 entityType: water
-blurb: "A cursed expanse of water in the southern Western Isles, infested with sharks so numerous, so aggressive, and so large that they make normal navigation…"
+blurb: "A cursed expanse of water in the southern Western Isles, infested with sharks so numerous, aggressive and large that most ships go around it."
 coordinates: [56, 234]
 zoomLevel: 3
 tags: ["sea", "geography"]
@@ -15,17 +15,17 @@ review:
 relations:
   - { rel: spatial, kind: within, target: "4165" }
 ---
-A cursed expanse of water in the southern Western Isles, infested with sharks so numerous, so aggressive, and so large that they make normal navigation nearly impossible. Ships avoid these waters entirely—unless they're desperate, foolish, or bound for Teku.
+A cursed expanse of water in the southern Western Isles, infested with sharks so numerous, so aggressive, and so large that they make normal navigation nearly impossible. Most ships go around it. The few that cross are desperate, bound for Teku, or carrying cargo valuable enough to pay for a Tekuan pilot and escort.
 
 ### Geography
 
 The Sea of Sharks occupies the southern central Western Isles:
-- **North**: The Shattered Sea and Istokos
+- **North**: The Shattered Sea, with Istokos to the northeast
 - **East**: Distant Mueras and the Rimihuica coast
 - **South**: The Islands of Gold
 - **West**: The Ember Isles
 
-The sea is roughly 200 miles across at its widest point, dotted with uninhabited islands that no one has successfully colonized.
+The sea is roughly 200 miles across at its widest point, dotted with small islands. Only Survivor's Island, where Teku stands, has been settled successfully.
 
 ### The Sharks
 
@@ -59,13 +59,13 @@ Most sailors have one rule for the Sea of Sharks: don't enter it.
 
 **The Desperate**: Some captains risk the crossing anyway—smugglers, those fleeing pursuit, or ships already too damaged to reach safer ports. Many become shark food.
 
-**The Teku Route**: Ships bound for Teku or the Islands of Gold must cross. They travel in convoys, post lookouts, and prepare for attacks. Casualties are expected.
+**The Teku Route**: Ships bound for Teku or the Islands of Gold must cross. They travel in convoys, post lookouts, and prepare for attacks. A few captains also use Teku as a stop on the way straight across, among them the Drachma who sail for the noble houses of Istokos. They hire Tekuan pilots who know when and where the sharks feed, and they cross only with cargo that pays for the risk. Casualties are expected.
 
 ### The Islands
 
-Scattered through the Sea of Sharks are numerous small islands—volcanic rocks, sandy spits, and the occasional substantial landmass. All are uninhabited.
+Scattered through the Sea of Sharks are numerous small islands—volcanic rocks, sandy spits, and the occasional substantial landmass. All are uninhabited except Survivor's Island, the home of Teku.
 
-Previous colonization attempts have failed. Ships carrying supplies and settlers were attacked; survivors who reached the islands couldn't be resupplied. The islands remain empty except for seabirds and the occasional castaway who doesn't last long.
+Attempts to colonize the others have failed. Ships carrying supplies and settlers were attacked; survivors who reached the islands couldn't be resupplied. Those islands remain empty except for seabirds and the occasional castaway who doesn't last long.
 
 **Notable Features:**
 
@@ -82,3 +82,17 @@ Almost nothing justifies entering the Sea of Sharks. Those who do have reasons:
 - **Smuggling**: Pursuit stops at the sea's edge; some criminals risk the sharks rather than face capture
 - **Research**: Extremely brave (or foolish) scholars studying shark behavior, the sea's magical properties, or whatever lies beneath
 - **Desperation**: Ships with no other options
+
+<!-- author-notes -->
+- Most ships go around. A few captains cross with Tekuan pilots when the cargo pays for the risk, matching `istokos`, `teku` and `survivor-s-island`.
+- Survivor's Island is the one settled island. The page used to call all the islands uninhabited.
+- Istokos is northeast on the painted map.
+- Species do not drift in Alaria, so the "breeding isolation" theory in the body is a wrong guess.
+
+Possible answers: why are the sharks so large, numerous and aggressive? (`teku` gives the same three.)
+
+A titan lies half dead under the center of the sea, and its blood has never dried. Raw Deoric charge leaks from it into the water, as it does from the breached titan in `event-titan-contamination`. Sharks that feed near the center grow huge and cannot stop feeding. The change does not fade, and people who live long enough on fish from the center begin to sicken too.
+
+The Seafloor Giants cause it. They take the large prey around the Islands of Gold and drive the sharks north, where too many of them crowd into one sea with too little to eat. The oldest and largest hold the deep center and push the rest out toward the shipping lanes. If someone found a way to kill Giants, the sharks would spread south again.
+
+The sharks are the brood of one ancient mother, larger than any ship, who lies under the calm water inside the Circle. She calls them back when she is hungry, and they attack ships to feed her. The Shark Council of Teku knows, and it has forbidden hunters to go near the Circle without telling them why.

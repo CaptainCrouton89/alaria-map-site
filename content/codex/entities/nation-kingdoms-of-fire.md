@@ -87,9 +87,9 @@ But there's always an edge. The Neferati ambassadors in Tarkhetan are too numero
 King Selron II knows the Kingdoms of Fire are dangerous. He treats them carefully, grants them respect, and never pushes too hard. His greatest fear is that they'll remember their claim, and act on it.
 
 ### The Individual Kingdoms
-**Yaif** — The westernmost and most traditional. Home to the Flame of First Fire and the oldest Neferati temples. Queen Seraphel rules with ancient wisdom.
+**Yaif** — The easternmost and most traditional. Home to the Flame of First Fire and the oldest Neferati temples. Queen Seraphel rules with ancient wisdom.
 
-**Kabir** — Northeastern, facing the Sea of Merchants. The wealthiest kingdom, built on trade. King Rashaan balances profit and pride.
+**Kabir** — Northwestern, facing the Sea of Merchants. The wealthiest kingdom, built on trade. King Rashaan balances profit and pride.
 
 **Gissemari** — South of Kabir. The artistic heart of Neferati culture. Prince-Consort Vhelan rules as regent for his young daughter, Queen Ishari.
 
@@ -108,3 +108,6 @@ The consensus that has held the bloc together is fraying. If the four monarchs c
 And if one kingdom breaks from the bloc, either toward accommodation or toward confrontation, the careful balance that has kept the Kingdoms of Fire stable for three centuries will shatter.
 
 Something is going to change. The only questions are when, and how much fire will be involved.
+
+<!-- author-notes -->
+- Yaif and Kabir had their directions swapped. On the painted map Yaif is easternmost and Kabir northwestern, facing the Sea of Merchants.

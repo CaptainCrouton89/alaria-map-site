@@ -23,7 +23,7 @@ The Aikon Tidal Islands are a chain of low-lying islands north of Sheîr. At hig
 
 ### Position
 
-Sheîr and its scattered islands lie to the south, and the Xibli Islands to the east. To the north is open water toward Phyndarr Sound, and to the west is the main body of the Shattered Sea.
+Sheîr and its scattered islands lie to the south, and the Xibli Islands to the east. The larger islands to the southeast, around Peîndolyn, also belong to the Aikon. To the north is open water toward Phyndarr Sound, and to the west is the main body of the Shattered Sea.
 
 The islands sit on an unusually shallow shelf. High tide covers it, and low tide drains it almost completely.
 
@@ -70,3 +70,30 @@ Aikon pilots know which routes are safe at which hours, and they guide ships thr
 ### What brings people here
 
 Captains come to hire pilots, and buyers come for shells, plants, and minerals that the sea leaves on the flats. Some of these finds are unique to the islands. Treasure hunters come for the Drowned City, convinced they can explore it during an extreme low tide. Scholars come to study the city too, along with the unusual ecology and the way the Aikon have adapted to the tides.
+
+<!-- author-notes -->
+- Peîndolyn and the large islands around it belong to the Aikon, matching `shei-r`.
+
+Possible answers: who built the Drowned City and the Drowned Ruins, and are they the same place?
+
+The Vyanoweir built both. The city was one of theirs, long empty by the time the land under it sank in Hykravones, the Shattering, about 13,500 years ago. The Drowned Ruins are its outlying farms and shrines. The city walls carry Deoric inscriptions, and a Vyanoweir descendant who touches them can read a few words.
+
+They are separate places. The Vyanoweir built the city, and the ruins are far older, with doorways too tall for humans like those on the Islands of Gold. The Old Roads run to the ruins and avoid the city, because the first Aikon found the roads' foundations already laid.
+
+The Aikon's own ancestors built both, before the sea rose over the shelf. The Tide-Counters know this from their oldest tables, which record hours for streets that no longer exist. They keep it quiet because the families of the old city would have a claim to the best peaks.
+
+Possible answers: why do excavators not come back from the Drowned City?
+
+The city stands in the lowest part of the shelf, and the water returns there first, from behind. By the time a digger sees the sea on the horizon, the streets between the city and the nearest peak are already deep. The Aikon warn people, and treasure hunters take it for superstition.
+
+The dead of the city are still there. Their spirits were caught at the moment they drowned and have been held in the walls ever since. They crowd around anyone who stays past the turn of the tide and ask for their names. Someone who answers with a true name can free that spirit.
+
+The Tide-Counters give excavators the wrong hour. They began doing it after an expedition broke open a tomb, and only the senior Counters know. A junior Counter who has worked out the difference between the two tables is frightened and wants to tell someone.
+
+Possible answers: what is in dispute in the islands now?
+
+The Tide-Counters' tables have been wrong by a few minutes for three extreme tides in a row. The senior Counters have hidden this and are quietly moving the safe hours earlier. A family that lost a son on the flats has started keeping its own count.
+
+The merchants of Peîndolyn want to set the pilots' fees and take a share. The pilots on the peaks refuse, and some have stopped guiding ships bound for Peîndolyn.
+
+Sheîr claims the cargo of any ship wrecked in the Shipwreck Fields that had paid its toll. The Aikon have always kept what the tide leaves. A Sheîr captain has landed armed salvagers at low tide, and he has not asked the Counters when to leave.

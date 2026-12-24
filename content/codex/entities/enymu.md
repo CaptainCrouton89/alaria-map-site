@@ -44,7 +44,7 @@ The terrain rises gradually toward the Wurn Mountains in the north, with rolling
 
 #### The Wurn Mountains
 
-The northern border of Enymu is defined by the Wurn Mountains—a range of peaks inhabited by the **Stone Men**, a human subculture with gray, rock-hard skin from generations of elemental exposure.
+The northern border of Enymu is defined by the Wurn Mountains—a range of peaks inhabited by the **Stone Men**, a human people with gray skin as hard as rock. A surge from the Earth leyline under the range hardened a founding community in a single day, and their descendants have inherited the skin ever since.
 
 The Stone Men are serious, blunt, and pragmatic. They keep to themselves in their high valleys, herding sheep and goats, trading occasionally with lowland Enymu. Relations are generally peaceful but not warm—the Stone Men find lowlanders soft, and lowlanders find Stone Men unsettling.
 
@@ -77,6 +77,10 @@ For now, Enymu remains loyal. But younger Enymese are asking questions. And some
 
 **The Grain Exchange**: A large warehouse complex in Aldrichold where Enymu's harvest is collected, graded, and sold to Nektuna's merchants. The prices set here determine whether Enymese farmers prosper or merely survive.
 
-**The Old Stones**: A ring of standing stones in the northern hills, predating human settlement. The Stone Men consider it sacred. Local Enymese avoid it.
+**The Old Stones**: A ring of standing stones in the central Wurn Mountains, north of Enymu's border and older than any human settlement. The Stone Men consider it sacred and turn back lowlanders who approach it.
 
 **The Warden's Tower**: High Warden Gellert's headquarters, overlooking the Stone Forest from a safe distance. Contains generations of records about the forest—and the one ancient text that explains why entry is forbidden.
+
+<!-- author-notes -->
+- Stone Men's skin: one Earth-leyline surge in a day, as in `race-human-stone-men`. This page used to credit generations of exposure.
+- The Old Stones stand in the central Wurn Mountains, as in `wurn-mountains`. This page used to put them in Enymu's northern hills.

@@ -2,7 +2,7 @@
 id: "4318"
 name: "The Dolphin Islands"
 entityType: region
-blurb: "Southwest of Sheîr proper, the Dolphin Islands are sacred to the triton."
+blurb: "West of Sheîr proper, the Dolphin Islands are sacred to the triton."
 coordinates: [64, 204]
 zoomLevel: 5
 sources: ["all_sections_formatted/Western_Isles.md#L1575"]
@@ -17,8 +17,11 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent, on-theme (triton dolphin-breeding sanctuary, surface-vessel ban). Geography consistent: 'SW of Sheîr proper' matches map (Sheîr is E at [78,207]; Dolphin Islands [64,204]). Open-water archipelago with no land members - correct."
+  notes: "Coherent, on-theme (triton dolphin-breeding sanctuary, surface-vessel ban). Geography consistent: 'West of Sheîr proper' matches map (Sheîr is E at [78,207]; Dolphin Islands [64,204]). Open-water archipelago with no land members - correct."
 ---
-Southwest of Sheîr proper, the Dolphin Islands are sacred to the triton. Thousands of dolphins breed in these warm, protected waters. Triton warriors come to bond with the dolphins they'll ride into battle.
+West of Sheîr proper, the Dolphin Islands are sacred to the triton. Thousands of dolphins breed in these warm, protected waters. Triton warriors come to bond with the dolphins they'll ride into battle.
 
 The islands are strictly forbidden to surface vessels. Ships that enter without permission face the wrath of the entire triton nation. Sheîr enforces this prohibition—partly out of respect, partly because they can't afford to antagonize the triton.
+
+<!-- author-notes -->
+- Direction from Sheîr corrected from southwest to west, about 115 miles on the map.

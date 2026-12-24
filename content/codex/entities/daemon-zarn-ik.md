@@ -2,7 +2,7 @@
 id: "daemon-zarn-ik"
 name: "Zarn'ik"
 entityType: daemon
-blurb: "Domains: desert survival, sand-spirit watch, the eye behind the eyelid; current cohort; Bledreon patron of the second sight that filters dust."
+blurb: "Domains: the watch at sea, clear sight through spray, the eye behind the eyelid; current cohort; Bledreon patron whom desert caravans also worship."
 weight: standard
 tags: ["daemon"]
 aliases: []
@@ -11,14 +11,25 @@ review:
   aiWritten: false
   action: keep
 ---
-**Domains:** Desert survival, dual-vision through dust and sun, the watch the sand keeps over its walkers.
+**Domains:** The watch at sea, clear sight through spray and glare, the eye behind the eyelid.
 
-**Era of ascension:** Great Expansion (~5,500 BSD). **Cohort: current.** Zarn'ik rose as Bledreon's herding-lines pushed deeper into the inner waste and found that the prayers they had brought from the green-edge no longer answered through the dust.
+**Era of ascension:** Great Expansion (~5,500 BSD). **Cohort: current.** Zarn'ik rose as Bledreon boats pushed deeper into the Shattered Sea and their crews found that the prayers they had brought from calmer water went unanswered in the spray.
 
-**Worshipped by:** Bledreon caravan-eyes — the children chosen at puberty for sun-sharp vision and trained to read horizon-haze for caravan and herd — along with the salt-cutters of the deep flats, the dune-criers who navigate by the angle of wind-cut shadow, and the widow-keepers who watch the home camp while the men are out. Nuun trade-caravans worship him in a reframed inflection: their prayer is not for the second eyelid but for the road through the sand to *open*, which Bledreon doctrine treats as the foreign use of a Bledreon god. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Bledreon islanders of Sheîr. His most devoted followers are the watch-children, chosen at puberty for sharp sight and trained to read the horizon for reefs and sails. The reef-criers who call the channel from the bow pray to him, and so do the widow-keepers, who watch the harbor while the boats are out. The Nuun trade-caravans and other caravan peoples of the deserts worship him in a second form, as the watcher over the road through the sand. (The worships edge is authored downstream on the worshipper, not here.)
 
-Zarn'ik is bodily, not abstract. Where Azak is the god of omens that any traveller in any land may read, Zarn'ik is the god of the membrane — the literal second eyelid Bledreon children develop between three and seven years old, a thin nictitating fold that closes when dust kicks. Bledreon doctrine holds that the eyelid is the daemon's mark left in the flesh; that a child who develops it cleanly will see what the sand sees, and a child who does not is not Bledreon at the level the desert recognizes. The membrane is real; whether its development rate is daemon-given or simply a herding-line adaptation is a question Bledreon priests refuse to answer.
+Zarn'ik is the god of a part of the body. Azak is the god of omens that any traveler in any land may read, while Zarn'ik belongs to the second eyelid, the thin clear fold that Bledreon children develop between three and seven years old and that closes against salt spray. Bledreon doctrine holds that the eyelid is the daemon's mark left in the flesh. A child who develops it cleanly will see what the sea sees, and a child who does not is not Bledreon at the level the sea recognizes. The eyelid is real. Whether the daemon gives it, or it is simply what a life on the water does to a growing child, is a question Bledreon priests refuse to answer.
 
-His shrines are not buildings. A shrine to Zarn'ik is a circle of seven flat stones laid at a watch-point — a ridge, a well-rim, the lee of a single tree — with the eighth stone reserved for the priest's foot. Watch-prayers are spoken at dawn and at the hour the sun first cuts a shadow short enough that a man's foot covers it. The Nuun trade-caravans, who keep his rites along the deep desert routes, lay only five stones and step on none; Bledreon priests note this with the careful neutrality of people whose god has been borrowed without permission and who have chosen not to make a fight of it.
+His shrines have no buildings. A shrine to Zarn'ik is a circle of seven flat stones laid at a watch-point, such as a headland or a harbor wall, with an eighth stone reserved for the priest's foot. Watch-prayers are spoken there at dawn, and again at the hour when a man's shadow is short enough for his own foot to cover it.
 
-The desert sees its walkers back, in Bledreon teaching. A walker who has done well by the sand — who has not taken more water than they returned, who has not killed a beast they could not eat, who has not lied in the watch-circle — will find the wind shifts in their favor and the dust closes behind them as they go. A walker who has done badly will find the dust shows their path to whatever else is hungry. The lore-handle Bledreon caravan-songs preserve is: *the eye behind the eyelid is the desert's, and what the desert keeps it keeps even of you*.
+### The desert form
+
+The Nuun learned of Zarn'ik through trade and took him inland. They have no second eyelid, and they pray for the road through the sand to open. Along the deep desert routes they lay only five stones and step on none. Salt-cutters on the desert flats keep the same rite, as do the dune-criers who navigate by the angle of wind-cut shadow. Bledreon doctrine treats all of this as the foreign use of a Bledreon god. Their priests have chosen not to make a fight of it.
+
+The caravans teach that the desert sees its walkers back. A walker who has taken no more water than they returned, killed no beast they could not eat, and told no lie in the watch-circle will find the wind shift in their favor and the dust close behind them as they go. A walker who has done badly will find that the dust shows their path to whatever else is hungry. Bledreon crews hold the sea to the same bargain, and they say it of the wake behind a boat.
+
+> The eye behind the eyelid belongs to the sea, and what the sea keeps, it keeps even of you.
+> — a Bledreon watch-song
+
+<!-- author-notes -->
+- The Bledreon are islanders, so Zarn'ik is now the god of the watch at sea and of the eyelid that keeps out salt spray. This page used to make him a desert god of Bledreon herders.
+- The desert worship stays with the Nuun and other caravan peoples, including "the desert sees its walkers back", which `creature-galecreed`, `creature-sunscour` and `creature-the-psalter` rely on.
