@@ -2,7 +2,7 @@
 id: "2985"
 name: "The Croaking Briars"
 entityType: wilderness
-blurb: "The living thorn-barrier separating Trømgar from Phirexes deserves special mention."
+blurb: "A barrier of living thorns between Trømgar and Phirexes that grows toward warmth and blood and closes overnight wherever it is cut."
 coordinates: [323, 289]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L4498"]
@@ -14,8 +14,8 @@ review:
   action: keep
   notes: "Western thorn-barrier separating Trømgar from Phirexes; matches map placement [323,289] on W edge and the border edge authored to Trømgar."
 ---
-The living thorn-barrier separating Trømgar from Phirexes deserves special mention. This is not natural vegetation—the briars are responsive, aggressive, and seemingly intelligent. They grow toward warmth and blood, their hooked thorns designed to catch and hold.
+The Croaking Briars are a barrier of living thorns that separates Trømgar from Phirexes. They are unnatural plants. They react to anyone who comes near, they attack, and they behave as though they can think. The briars grow toward warmth and blood, and their hooked thorns catch hold of whatever they touch.
 
-The Strømgodden have attacked the briars many times, seeking passage to whatever lies beyond. Each assault fails. The briars regenerate overnight, growing thicker and more tangled where blood has been spilled. Older dwarves speak of a time before the briars existed, when traffic between the regions was possible, but that time is generations past.
+The Strømgodden dwarves of Trømgar have attacked the briars many times, trying to force a way through to the land beyond, and every assault has failed. Whatever they cut grows back overnight, and it comes back thicker and more tangled where blood was spilled. Older dwarves speak of a time before the briars existed, when people could travel between the two regions, but that was generations ago.
 
-Safe passages through the briars exist, but they shift weekly and are known only to those with local knowledge—traders, smugglers, and people who have made accommodations the Strømgodden consider dishonorable.
+There are safe passages through the briars, but they shift every week. Only people with local knowledge can find them: traders, smugglers, and those who have made accommodations that the Strømgodden consider dishonorable.
