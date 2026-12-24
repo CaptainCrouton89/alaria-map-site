@@ -13,7 +13,7 @@ She and her younger brother Bastiao grew up at a ferry on the Lucenia and took t
 
 The legion entered its missing as dead, because the dead are cheaper. Eleven of them were from her century. The clerks needed her signature, and she would not give it. She had seen something they had not: three times on that march a Vexling was killed while it held a man in its gaze, and each time the man woke up and asked where he was. She left the army that winter.
 
-Her reasoning since then has been simple. The Vexlings move as if they had one will, and that will is the queen's. If she dies, everyone the hive has taken should wake. The bounty Drauso offers is the largest in the empire's history, and she has promised all of it to the people who go with her.
+Her reasoning since then has been simple. The Vexlings move as if they had one will, and that will is the queen's. If she dies, everyone the hive has taken should wake. The bounty Drauso won from the throne is the largest in the empire's history, and she has promised all of it to the people who go with her.
 
 > She asked if there was anyone she should write to. I said I was only the cook. She said yes, and who should she write to?
 > — a cook with the expedition

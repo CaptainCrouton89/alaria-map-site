@@ -83,7 +83,7 @@ Add a sentence for [[person-renzo|Renzo]] and one for [[person-helmo|Helmo]]. If
 |---|---|
 | [[person-idalina-cabral|Idalina]] turned back | She paid them off. The bounty is still posted, and the next person to try for it will be worse than she was. Bastiao asks fewer questions now. He sometimes knows the answers |
 | They were stopped without her | Those who got out by the river say that the Wilds can't be hunted. The forts are glad to believe it |
-| The queen was wounded | They lost a third of their people and their machines. Drauso has offered more money |
+| The queen was wounded | They lost a third of their people and their machines. Drauso has persuaded the throne to raise the bounty |
 | The queen is dead | The Vexlings are at the river forts every night, and will be all season. At [[rabaceira]] every house with a lamp has nailed its shutters shut. Benvinda Ferrao is digging again. Nobody the hive took has come home |
 
 ### 5. What became of Tovekum?

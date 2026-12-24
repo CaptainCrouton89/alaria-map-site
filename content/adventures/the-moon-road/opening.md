@@ -107,7 +107,7 @@ Everything in this section is for you.
 
 ### What is really going on
 
-**The hunters.** The disgraced general [[person-drauso|Drauso]] has offered an enormous bounty for the Vexling queen, whom Gorath calls the Argent Mother. [[person-idalina-cabral|Idalina Cabral]], who once served under him, is leading 140 soldiers, porters and hired hunters to collect it. They land at [[rabaceira]] on day 1 and build a camp up the river by day 30. The main force leaves that camp on day 110 and reaches the queen on day 119. Idalina does not care about the money. The Vexlings took her brother Bastiao nine years ago, and she believes that the people they have taken will wake if the queen dies.
+**The hunters.** The disgraced general [[person-drauso|Drauso]] has persuaded the throne to post an enormous bounty on the Vexling queen, whom Gorath calls the Argent Mother. [[person-idalina-cabral|Idalina Cabral]], who once served under him, is leading 140 soldiers, porters and hired hunters to collect it. They land at [[rabaceira]] on day 1 and build a camp up the river by day 30. The main force leaves that camp on day 110 and reaches the queen on day 119. Idalina does not care about the money. The Vexlings took her brother Bastiao nine years ago, and she believes that the people they have taken will wake if the queen dies.
 
 **Killing the queen makes things worse.** The queen is a position. Another Vexling always takes it within a season. Until then the whole hive leaves its ground and attacks everyone, and the Road through the jungle closes. If players ask how a new queen is made or where Vexlings come from, nobody knows, and you should not invent an answer.
 
