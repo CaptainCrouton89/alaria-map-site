@@ -22,7 +22,7 @@ The landscape is rolling savanna punctuated by river-cut valleys. The valleys th
 
 #### The Three Rivers
 
-Three river systems define Chechol's geography, each carving a valley from higher ground in the west and south down to the Deadloop. The Chechik, in the north, flows past Sevich and reaches the sea at Pyadrov. The Stulov, in the middle, runs past Stulovka to the coast at Naralsk. The Riki, nearest the Dalizi border, runs through Prozny and comes out at Usonzogorsk.
+Three river systems define Chechol's geography, each carving a valley from higher ground in the west and south down to the Deadloop. The Chechik, in the north, flows past Sevich and reaches the sea at Pyadrov. The Stulov, in the middle, runs past Stulovka to the coast at Naralsk. The Riki, nearest the Dalizi border, runs through Prozny and reaches the sea at Usoznogorsk.
 
 #### Lake Ntsa
 
@@ -52,7 +52,7 @@ The Pyramid is tended by the Keepers of the Fifth Face, an order of Rentar monks
 
 ##### The School of Summoning
 
-On a ridge overlooking Lake Ntsa, technically on the border with Turbuni. The School has operated for over two thousand years, training summoners and communion practitioners who serve across Aboyinzu. Its campus includes the Spire of Calling, the Communion Halls, the Binding Grounds, and the Archives.
+The School stands on the border with Turbuni. It has operated for over two thousand years, training summoners and communion practitioners who serve across Aboyinzu. Its campus includes the Spire of Calling, the Communion Halls, the Binding Grounds, and the Archives.
 
 See [[magic-the-school-of-summoning]] for details.
 
@@ -66,7 +66,7 @@ The monasteries here are older and larger than those elsewhere in Chechol. Some 
 
 ##### The Valley Road
 
-A well-maintained road connecting Sevich to Prozny via Stulovka, running roughly north-south through the river valleys. This is Chechol's main artery. Merchants, pilgrims, and officials travel it constantly.
+A well-maintained road that runs south from Sevich to Stulovka, then turns east across the highlands to Prozny. This is Chechol's main artery. Merchants, pilgrims, and officials travel it constantly.
 
 ##### The Pyramid Road
 
@@ -74,7 +74,7 @@ A secondary route from Pyadrov to the Pyramid of Five Sides, then continuing sou
 
 ##### Highland tracks
 
-Unmarked paths connecting the monasteries across the highlands. Outsiders need guides; the Rentar navigate by sound, smell, and landmarks invisible to others.
+Unmarked tracks run from monastery to monastery across the highlands.
 
 #### What Visitors Notice
 
@@ -83,3 +83,12 @@ First-timers to Chechol often describe feeling watched, observed rather than thr
 The humans are friendly but reserved. They answer questions but rarely volunteer information. They smile but rarely laugh. Longtime visitors say the population has grown quieter over the decades, more deferential, less argumentative, slower to make decisions without consultation.
 
 The land itself is beautiful. Golden savannas, green river valleys, ancient monuments. It would be peaceful if not for the feeling that everyone is waiting for something.
+
+<!-- author-notes -->
+The Pyramid: most pilgrims who receive a vision never leave their bodies. The few who actually cross leave their souls and shadows here, and without an anchor they cannot return to their own bodies (plane-celestia).
+
+Gynor cannot reach anyone through the Pyramid. He gives his orders through the communion taught at the School of Summoning, and the monks already practice with the spear every morning (race-minotaur-rentar).
+
+Possible reason the human population has grown quieter: so many of the monks take their guidance from the School that they now give the same answer in every village, and the townspeople have taken to asking them before they act. Gynor needs no power over the humans for this.
+
+The painted roads in Chechol follow the three rivers. The Valley Road and the Pyramid Road are not painted.

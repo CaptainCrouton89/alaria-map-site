@@ -39,7 +39,7 @@ That second case does a lot of harm. When a person dies in their sleep after a b
 
 A person who has vanished from their bed may still be alive overhead. The sinktap can be cut open along the fold, or killed, and whoever is inside will drop out. The fall can kill someone that weak, so there should be somebody underneath to catch them. Someone freed in the first two days needs a week of rest. After that they never get all their strength back, unless powerful magic restores it.
 
-A sinktap that is attacked tries to leave with its catch. It is quick on a ceiling and it can squeeze through a gap a foot high, so it is best to block the ways out before anyone wakes it.
+A sinktap that is attacked tries to leave with its catch. It is quick on a ceiling, and it can slip through a gap a foot high with somebody still in its fold, so it is best to block the ways out before anyone wakes it.
 
 ### Hooks
 
@@ -60,4 +60,4 @@ The grid kills one sleeper a month in each square, not one a night. The sinktap 
 
 *Two in the barracks:* one soldier was killed by the grid and the other by the sinktap. The missing man is in the fold, above the bunks.
 
-*A rival for the patrol:* the tithewardens have twice sensed somebody dying in the building and searched it, and none of them looked up. Once they are shown the sinktap, they will attack it. When the captive falls out, they will take him to the brazier, because he is the weakest person there. The party has to get to him first.
+*A rival for the patrol:* the patrol has twice sensed a condemned man in the lodging house. They searched it both times and took the damp patch on the ceiling for a leak. He is in the fold. Once they are shown the sinktap, they will attack it. When he falls out, they will take him to the brazier, because he was sentenced to burn. The party has to get to him first.

@@ -68,7 +68,7 @@ Courangra, Narara, and Boggabilla are smaller mining villages on the lower groun
 
 ### Recent developments
 
-The Empire is in a weaker position than it was. Its colonies in New Chimea are draining money and troops, and Emperor Morrigan's health is failing.
+The Empire is in a weaker position than it was. Its colony of New Chimea is draining money and troops, and Emperor Morrigan's health is failing.
 
 A Bloodling emissary has approached the Imperial Court, the first formal contact in centuries. The emissary offers peace but has not yet said what the Bloodlings want for it. Their oldest families do want the sunlight stored in Candelum, because small, controlled burns from it treat a wasting disease in their blood.
 

@@ -11,7 +11,7 @@ relations:
   - { rel: culture, kind: originatedIn, target: "993", note: "most soddendirges rise in Plenjorn, on stretches of water where a bellcanticle's song has drowned people for many seasons" }
   - { rel: culture, kind: originatedIn, target: "343", note: "the Mirelament rose in one night, when a funeral party drowned in the flood channels of Snakemarsh" }
   - { rel: cosmology, kind: attunedTo, target: "creature-echomoss", note: "both find the grief a listener carries and answer it in the voice of the person who was lost" }
-  - { rel: cosmology, kind: attunedTo, target: "magic-water", note: "the Mirelament drowned where the water leyline runs close, and it can move the water of its marsh" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-water", note: "the funeral party drowned where the water leyline runs close, and the Mirelament can move the water there" }
 role: leader
 statblocks:
   - { id: soddendirge-dnd5e-standard, system: dnd5e, label: "Standard", cr: 9 }
@@ -28,15 +28,15 @@ The column is a soddendirge. One forms where many people have drowned in the sam
 
 The shapes around a soddendirge are echoes of the people who drowned there. They have the outlines of the dead and repeat a few of their movements, such as hauling a net or reaching for a boat. The people themselves are gone, and nobody can get an answer out of an echo.
 
-Each echo comes from one body in the silt. A soddendirge over forty bodies has forty echoes and will never have more unless somebody else drowns. Alone, an echo drifts about and frightens people. When the soddendirge sings, all of them turn together and attack whoever it is facing.
+Each echo comes from the body of one drowned person in the silt. A soddendirge over forty bodies has forty echoes and will never have more unless somebody else drowns. Alone, an echo drifts about and frightens people. When the soddendirge sings, all of them turn together and attack whoever it is facing.
 
-An echo that is cut down is back at the next nightfall, and so is the soddendirge. This goes on for as long as the bodies lie in the water. To end it, someone has to bring up the bodies and burn them. Each one burned removes an echo, and the soddendirge goes with the last.
+An echo that is cut down is back at the next nightfall, and so is the soddendirge. To silence an echo for good, someone has to bring up its body, carry it clear of that stretch of water and burn it. Moving the body without burning it does nothing. The soddendirge goes with the last echo.
 
 ### How it kills
 
-Its touch fills a person's lungs with cold water. The victim coughs and chokes on dry ground, and the body afterward shows no wound. The song frightens people who hear it, and under the fright each of them hears someone they have lost, calling them by whatever name that person used at home.
+Its touch fills a person's lungs with cold water. The victim coughs and chokes on dry ground, and the body afterward shows no wound. When the soddendirge sings to one person, it calls in the voice of someone they have lost, using whatever name that person called them at home. The listener walks toward it. When it raises the song to a wail, everyone close by is afraid to go any nearer.
 
-A soddendirge cannot leave the stretch of water where its dead lie, which is about a mile long. Beyond the edge it thins back into the water, so nobody can lure it onto better ground. The Tarni who live nearest leave that mile alone and take other routes. They put up no markers, because a marker would only make strangers curious.
+A soddendirge cannot leave the stretch of water where its dead lie, which is about a mile long, and neither can its echoes. Beyond the edge they thin back into the water, so nobody can lure them onto better ground. The Tarni who live nearest leave that mile alone and take other routes. They put up no markers, because a marker would only make strangers curious.
 
 ### The funeral party in Snakemarsh
 
@@ -50,7 +50,7 @@ It sings to mourners most of all. They see a procession of boats with lanterns, 
 
 *The closed mile.* For three generations the Tarni have kept away from a mile of water at the eastern end of Plenjorn that belongs to a soddendirge. The old path between two villages went around it. A spreading bellcanticle has now cut that path, and the only dry ground left runs along the bank of the closed mile, within reach of the song. The villagers can say exactly how to end it: bring up every body, carry them all away from that water and burn them. Tarni custom is against burning kin, so getting the families to agree will be harder than the fight.
 
-*The name it sang back.* A woman followed her drowned son's voice into the closed water last night, and she is still alive. Her coat has caught on a drowned tree, and she is standing chest-deep at the edge of the channel, just out of the echoes' reach. Each time he calls she pulls toward him, and the coat is tearing. Her family will pay anyone who can reach her. They add that all of them loved the boy, so none of them can go.
+*The name it sang back.* A woman followed her drowned son's voice toward the closed mile last night, and she is still alive. Her coat caught on a sunken tree about ten feet short of it, and she is standing there chest-deep. The column and its echoes cannot come out to her, but she can hear him. Each time he calls she pulls toward him, and the coat is tearing. Her family will pay anyone who can reach her. They add that all of them loved the boy, so none of them can go.
 
 *The funeral upriver.* A family is taking its dead through Snakemarsh by boat. At dusk a second funeral song answered theirs from the dark, in the voice of the grandmother laid out in front of them. One of the sons stepped over the side to meet her. The rest will not turn back and leave their dead unburied, so someone has to go ahead of them and deal with what is singing.
 
@@ -59,7 +59,7 @@ It sings to mourners most of all. They see a procession of boats with lanterns, 
 <!-- author-notes -->
 WHAT IT IS: grief gathered in a place, not an undead and not a spirit. The drowned have had an ordinary death. Turning does nothing to it, and nobody bound it. Keep those reasons out of the body; the statblock says what a player needs.
 
-HOW IT ENDS: burn every body in the silt. Killing it buys one night. The number of echoes equals the number of bodies, so there is never an endless supply.
+HOW IT ENDS: carry every drowned body out of the mile and burn it. Killing the soddendirge buys one night. The number of echoes equals the number of people who drowned there, so there is never an endless supply. The dead whom the funeral party was carrying had not drowned and have no echo.
 
 THE MIRELAMENT was a separate entry and is now the Snakemarsh example. It has its own statblock because it moves water. Snakemarsh is in Ve, far from Tarn, so its people are marsh-dwellers and never Tarni.
 

@@ -85,8 +85,6 @@ Two places inside the empire's claimed territory have never fallen. One is the G
 
 ### The rivers
 
-The empire's highways.
-
 Melkron River: The longest river. It comes down from the eastern mountains past Eyovlix, turns northwest through the Mournful Wood to Deadman's Lake, and runs on past Gorvul Mkayin to the capital. Whoever holds it controls access between the capital and the southern territories. Heavily patrolled by barges of the dead with living steersmen.
 
 Yephrenzi River: Northwestern river flowing out of the Whitewood, on Aal Salma's border, to join the Melkron near Gorvul Mkayin. One of the few routes refugees use to escape north, dangerous but faster than overland.
@@ -105,7 +103,7 @@ Berrisund River: Southern river running from the Prowling Hills past Myrth to th
 
 Palacine River: Southwestern river flowing north past Kaffyak and Kuyakav to join the Caarline near Moartos. Used primarily by the hags and those foolish enough to trade with them.
 
-Housan River: Southern river running out of the Prowling Hills past Iagyax. The small villages along it are unremarkable except for their survival. The living here keep their heads down and meet their quotas. That's all anyone can do.
+Housan River: Southern river running out of the Prowling Hills past Iagyax. The small villages along it are unremarkable except for their survival. The living here keep their heads down and meet their quotas.
 
 Toffertine River: A small southwestern river that empties into Lutuya Sound. The people at its mouth are caught between the empire's shipbuilding ambitions and the hags who sabotage them. They have learned to be useful to both sides, a precarious balance.
 
@@ -117,7 +115,7 @@ The empire's smaller settlements, what remains of them. Most were thriving commu
 
 Zornos: A town south of Sklevyurn, serving as a collection point for tribute from surrounding villages. The living elite here are tax collectors backed by undead enforcers.
 
-Myavis Kaalthox: A southeastern town near the Frowning Forest, known before the empire for its woodworkers. Now produces coffins and siege equipment. The irony is not lost on the remaining craftsmen.
+Myavis Kaalthox: A southeastern town near the Frowning Forest, known before the empire for its woodworkers. Now they make siege equipment, and coffins stout enough to hold a corpse until the thread-binders come.
 
 Sharyakax: A town on the Segos River, at the edge of the Frowning Forest, uncomfortably close to the Melthrayn holdout. A forward observation post, watching for activity from the city-state. The garrison here is more alert than most.
 

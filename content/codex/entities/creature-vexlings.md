@@ -55,9 +55,9 @@ General Drauso, the man the Wilds campaign unmade, has argued the throne into po
 
 ### The mercy-brood
 
-Set every rule of the Vexlings down and there is one brood in the western Wilds that breaks all of them. It does not kill on sight. Other broods will let a frightened family pass. This one shelters the people who wander into its range, and refugees who have come through that stretch of jungle describe being watched, escorted, and let go.
+Most Vexling broods let a frightened family pass. One brood in the western Wilds does more. It takes in the refugees who wander into its range and escorts them through the jungle, and those who have come out describe being watched the whole way and then let go.
 
-At the brood's center is a tranced man the Vexlings took years ago and never consumed, a Gorathi war-chaplain named Olivar. Around him the brood's behavior bent out of true. Whatever a hostage like him is to the hive, his brood protects the lost and the fleeing, and that has kept a thin road open through the deadliest ground on the continent.
+At the brood's center is Olivar, a Gorathi war-chaplain the Vexlings took years ago and never consumed. Refugees say he speaks slowly and seems half in a trance, even when none of the creatures is looking at him. Around him the brood's behavior bent out of true. Whatever a hostage like him is to the hive, his brood protects the lost and the fleeing, and that has kept a thin road open through the deadliest ground on the continent.
 
 It costs them. The hive treats the mercy-brood as a thing gone wrong, and other broods hunt it. The aberration is real, it is rare, and it is dying by degrees. It is also the only evidence anyone has that a Vexling can choose to be something other than the worst thing in the dark.
 

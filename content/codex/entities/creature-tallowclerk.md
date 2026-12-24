@@ -21,7 +21,7 @@ Many people hope otherwise. In poor squares, where nobody is going to pay for a 
 
 ### The herds
 
-A tallowclerk is about as heavy as a pig, with hooked feet that let it graze on walls and ceilings where the labyrinth's gravity turns over. It eats the pale lichen and the grippet-mats that grow on the stone. It breeds fast, and its fat burns all night.
+A tallowclerk is about as heavy as a pig, with hooked feet that let it graze on walls and ceilings where the labyrinth's gravity turns over. It eats the pale lichen and the grippet-mats that grow on the stone, and it breeds fast.
 
 Each one is numbered at birth and written into a book, then crossed out on the day it burns. That is where the name comes from. The drovers say it has a clerk's life.
 
@@ -29,7 +29,7 @@ The drovers handle each one every day from the hour it is born, and by the time 
 
 ### What hunts them
 
-Strays don't last long. A [[creature-gallowstride|gallowstride]] waits in the open galleries for one to panic and lose its footing, and then it falls down the nearest shaft like anything else. A [[creature-sinktap|sinktap]] will feed on one as readily as on a person. A [[creature-reckling|reckling]] marks the slow ones from the ceiling and drains them over several days.
+Strays don't last long. A [[creature-gallowstride|gallowstride]] drives one to the edge of a shaft, hooks its feet out from under it and lets it fall. A [[creature-sinktap|sinktap]] will feed on one as readily as on a person. A [[creature-reckling|reckling]] marks the slow ones from the ceiling and drains them over several days.
 
 ### Hooks
 

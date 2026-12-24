@@ -40,9 +40,9 @@ Most of them date from the Sunless Vigil, an age before there were calendars, wh
 
 A glarebound that still has its spirit can't bear to have anything hidden near it. It will leave whatever it is doing to reach somebody who is crouching behind a wall. It brings them out into the open and keeps them close, where its light falls on them.
 
-When two or more glarebound that still have their spirits come together, with the people they have collected, the group is called a choir, because of the noise. Everyone in the light says aloud whatever they are tired of hiding, all at the same time, for as long as they have breath. They confess debts, affairs and thefts. The light doesn't draw out a thing that somebody still wants to protect, so nobody in a choir has ever given away a true name, the secret name that can be used to control a person. People who have been pulled out of a choir describe it as a relief. Some of them have to be tied up so that they won't go back.
+When two or more glarebound that still have their spirits come together, with the people they have collected, the group is called a choir, because of the noise. Those who cannot resist the light say aloud whatever they are tired of hiding, all at the same time, for as long as they have breath. They confess debts, affairs and thefts. The light doesn't draw out a thing that somebody still wants to protect, so nobody in a choir has ever given away a true name, the secret name that can be used to control a person. People who have been pulled out of a choir describe it as a relief. Some of them have to be tied up so that they won't go back.
 
-People in a choir stop eating and sleeping, and after a few days they die on their feet. Usually that is the end of it. If the leyline surges while they are dying, they become glarebound too.
+The living people in a choir stop eating and sleeping, and after a few days they die on their feet. Usually that is the end of it. If the leyline surges while they are dying, they become glarebound too.
 
 ### Putting one out
 
@@ -52,7 +52,7 @@ A glarebound can't lie. If it can still talk, it is possible to ask it whether i
 
 No shadow ever falls again on the place where it stood. A pole set up there at noon casts none, and nothing can be hidden there, by a cloak or by magic. The Order of the Aureate Eye, the monks who hold the Palace, judge disputes between Dern and Thorum, the countries on either side of it, and they would like to hold their hearings on ground like that, where nobody could bring in a hidden weapon or a listener under a spell. Neither country wants the other to get any.
 
-There are fewer glarebound every century. If the Order could keep the leyline quiet, and keep dying people away from it, the last of them might be gone in a generation. So far it has never managed both.
+There are fewer glarebound every century. Keeping the leyline quiet, or keeping dying people away from it, would stop any more from being made. So far the Order has not managed either. It would still have to find the ones left from the Vigil and put them out.
 
 ### The dark kind
 

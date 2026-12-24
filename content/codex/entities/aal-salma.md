@@ -18,7 +18,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Trimmed: removed GM-filler bullet sections 'What Makes Aal Salma Interesting' and 'What Will Go Wrong'; kept core 3 paragraphs, Whisper River, and Bonecrunch Hills sub-sections intact."
+  notes: "Trimmed: removed GM-filler bullet sections 'What Makes Aal Salma Interesting' and 'What Will Go Wrong'; kept core 3 paragraphs and the river and Bonecrunch Hills sub-sections intact."
 ---
 An old and careful nation on Terrenia's northwestern coast, Aal Salma has survived centuries by trading with everyone and trusting no one. Its people are merchants, sailors, and cartographers—pragmatists who measure wealth in ships and alliances in contracts. Where the Scalawags of Poum Titch throw festivals, the Salmani sign agreements.
 
@@ -38,11 +38,11 @@ War seems inevitable, but neither side has struck. Xynoth takes ground one monum
 
 The capital's School of Charts sends a clerk to question every refugee. The clerk asks where they last saw someone die and stay dead, and where they first saw someone get up. The school marks the answers on a map, which now shows roughly where some of the monuments must be. Anyone who hoped to destroy them would want that map. The families cannot agree whether to share it or sell it, so they have told nobody outside the city that it exists.
 
-##### Whisper River
+##### The river through Hiska Wissa
 
-The primary waterway connecting Zamrat Aqabah to Hillat Abu Hizam, flowing south through the Hiska Wissa forest. Named for the way sound carries over its glassy surface—conversations on the water travel farther than they should, a feature that makes the river's boatmen famously tight-lipped.
+Aal Salma's main river rises in the Hiska Wissa forest and flows south past Mawara and Damad to Prison Bay at Hillat Abu Hizam. Sound carries over its glassy surface, and conversations on the water travel farther than they should, which makes the river's boatmen famously tight-lipped.
 
-Villages cluster along the Whisper's banks, farming the fertile floodplains and fishing its waters. The river is Aal Salma's internal highway, carrying goods, people, and information between its two cities. Control the Whisper, and you control the nation's circulation.
+Villages cluster along its banks, farming the fertile floodplains and fishing its waters. The road beside it goes on north through Rass to Zamrat Aqabah. River and road together are Aal Salma's internal highway, carrying goods, people, and information between its two cities. Control the river, and you control the nation's circulation.
 
 ##### Bonecrunch Hills
 
@@ -60,3 +60,5 @@ From Silas's notes: refugees cross the border constantly, and "War seems inevita
 Ours: the guards who sit up with the dead at the border post; the old families divided between hiring soldiers and leaving by ship; the School of Charts questioning refugees and its secret map. The map shows rough areas only. Do not give it a count or a list of sites.
 
 The guards' test only works for someone who dies at the post, because what matters is whether a monument was in reach of the place where the person died. A body brought in from somewhere else says nothing certain about the post.
+
+The river through Hiska Wissa has no painted name. It rises in the forest and reaches the sea at Hillat Abu Hizam. The stream at Zamrat Aqabah is a separate one, and only the road joins the two cities. The painted Whisper River is elsewhere: it runs east past Bayes into Poum Titch.

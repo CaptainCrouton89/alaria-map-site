@@ -41,5 +41,7 @@ actions:
 traits:
   - name: "Feels Sleepers"
     text: "The sinktap knows the location of every sleeping or unconscious creature within 120 feet of it. It can move across ceilings without making an ability check, and while it is motionless on stone it is indistinguishable from a damp patch of rock."
+  - name: "Flat Body"
+    text: "The sinktap can move through a gap as little as 1 foot high without squeezing, even while it holds a creature in its fold."
   - name: "Fold"
     text: "The sinktap can hold one Medium or smaller creature in a fold of its skin. The held creature is paralyzed and has total cover against attacks and other effects from outside. Outside a fight the sinktap drains it slowly. Unless it is freed, it dies at the end of the fourth day, or of the fifth if its Constitution score is 16 or higher. If it is freed in the first two days, it recovers after a week of rest. If it is freed later, its Strength and Constitution scores are each reduced by 2 until *greater restoration* or similar magic restores them. If the sinktap takes 25 or more slashing damage in one turn, or if it dies, the held creature falls from wherever the sinktap is and lands prone. It is no longer paralyzed."

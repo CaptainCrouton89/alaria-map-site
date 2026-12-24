@@ -31,7 +31,7 @@ traits:
   - name: "Basin Sense"
     text: "The Brimsump knows the exact location of anything in contact with the standing water, mud, or fog of its basin, out to a range of several miles. It can't be surprised by anything touching its water and ignores total cover and obscurement against such creatures."
   - name: "Names of the Drowned"
-    text: "The Brimsump knows the plain name and last words of every creature its water has ever drowned. Once on each of its turns (no action) it may speak in the recalled voice of one such drowned. A creature within 120 feet that knew that person and hears the voice must succeed on a DC 18 Wisdom saving throw or have disadvantage on its next attack roll, ability check, and saving throw."
+    text: "The Brimsump knows the plain name, voice and last words of every creature its water has ever drowned. It knows the name of any other dead person only if it has heard someone call it, and it can't use that person's voice. Once on each of its turns (no action) it may speak in the recalled voice of one creature it drowned. A creature within 120 feet that knew that person and hears the voice must succeed on a DC 18 Wisdom saving throw or have disadvantage on its next attack roll, ability check, and saving throw."
 actions:
   - name: "Multiattack"
     text: "The Brimsump makes two Drowning Surge attacks, or one Drowning Surge and then uses Undertow if available."
@@ -64,6 +64,6 @@ regionalEffects:
   - name: "Standing Water Rises"
     text: "Water throughout the basin swells and refuses to drain in its season. Fords, causeways and dry roads go under without rain, and the wet ground spreads year by year toward the basin's edge. It never passes that edge."
   - name: "Drowned Voices"
-    text: "After dark the basin murmurs in the voices of those it has taken, and a grieving creature within earshot may hear someone they have lost calling them from the deep water."
+    text: "After dark the basin murmurs in the voices of those it has drowned, and a grieving creature within earshot may hear someone they have lost calling them from the deep water."
   - name: "Sucking Ground"
     text: "The ground throughout the basin gives treacherously underfoot, counting as difficult terrain off the marked paths, with hidden sink-holes where the deep runs close. Should the Brimsump ever be driven to disperse from the basin, these effects fade over 1d10 days, or return at once if it re-forms."

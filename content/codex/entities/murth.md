@@ -43,7 +43,7 @@ The heart of Murth, an underground lake lying beneath both mountains, fed by gla
 
 Lake Stillwater is why Murth exists. A thousand years ago, both communities dug for water and found the same lake. Rather than fight, they negotiated the Stillwater Compact: shared access, shared responsibility, connecting tunnels.
 
-The lake's shores, such as they are in the underground darkness, host the Chamber of the Compact, where the original agreement is carved in stone. Representatives from both cities meet here for matters requiring joint decision.
+The lake's shores, such as they are in the underground darkness, host the Chamber of the Compact, where the original agreement is carved in stone. The shore is neutral ground, and representatives from both cities meet there for matters requiring joint decision.
 
 The lake has properties beyond simple water. Rhea scholar-monks study it; human merchants would love to bottle it. Neither has succeeded in understanding, or exploiting, whatever makes Stillwater special.
 
@@ -51,19 +51,7 @@ The lake has properties beyond simple water. Rhea scholar-monks study it; human 
 
 Miles of passages connect Eynmore and Vastilin through the mountains, with Lake Stillwater at the center. The tunnels are Murth's circulatory system: trade, communication, and transport all flow through them.
 
-##### Key locations
-
-*The Stillwater Shore.* Underground lake access, neutral ground.
-
-*The Chamber of the Compact.* Meeting hall carved from stone, where the original treaty is inscribed.
-
-*The Waystation.* Midpoint rest stop, perpetually staffed.
-
-*The Iron Gate.* Vastilin's tunnel entrance, heavily guarded.
-
-*The Breath Gate.* Eynmore's tunnel entrance, where thin air meets thick.
-
-The tunnels are governed by tunnel-wardens, officials from both communities who maintain neutrality and ensure neither city can cut off the other. The current Chief Warden is Sera Coldwell, a human woman trusted by both sides (which means neither side fully trusts her).
+The tunnels are governed by tunnel-wardens, officials from both communities who maintain neutrality and ensure neither city can cut off the other. They keep the Waystation, a rest stop halfway between the cities, staffed day and night. Vastilin's tunnel entrance, the Iron Gate, is heavily guarded. The current Chief Warden is Sera Coldwell, a human woman trusted by both sides (which means neither side fully trusts her).
 
 #### The Plains of Oblivion
 
@@ -71,7 +59,7 @@ Northwest of Murth, beyond the mountains' protection, lie cursed grasslands wher
 
 The plains creep closer to Murth some years, retreat others. No pattern has been found. The people of Murth do not know the cause. The curse comes from the Torn Hour, about ninety thousand years ago, when Vyanoweir spellcasters tore a seam of time and never closed it.
 
-Satyrn Gray, the palace of Queen Eranes, stands somewhere in those plains. Eranes is a half-titan of immense power who deliberately forgot her own heartbreak. Her spells cover only her palace; the plains were cursed long before she came. She's not hostile to Murth, but she's not friendly either. She barely remembers Murth exists.
+Satyrn Gray, the palace of Queen Eranes, stands somewhere in those plains. Eranes is a half-titan of immense power. She cast a spell to forget her dead husband, King Tovolachs. She still mourns him but no longer knows whom she mourns. Her spells cover only her palace; the plains were cursed long before she came. She's not hostile to Murth, but she's not friendly either. She barely remembers Murth exists.
 
 Murth maintains watchers to track the plains' boundaries and warn if they expand. Sometimes the watchers forget to come home.
 
@@ -79,18 +67,23 @@ Murth maintains watchers to track the plains' boundaries and warn if they expand
 
 Murth lies outside the Tarkhon Empire's border and pays tribute to Tarkhetan. The relationship is distant.
 
-Murth has nothing Tarkhon urgently wants—no strategic position, no vital resources, no threat worth addressing. The tribute payments are modest. The imperial presence is minimal. Tarkhon has bigger concerns.
-
-This suits Eynmore perfectly. The Rhea want to be forgotten by empires.
-
-This frustrates Vastilin somewhat. The merchants would welcome deeper integration—more trade, more markets, more opportunity. But not enough to push for it unilaterally.
+Murth has nothing Tarkhon urgently wants, so the tribute is modest and the empire keeps few officials there. The Rhea prefer it that way. Vastilin's merchants would like better access to imperial markets, but they won't bargain with Tarkhon without Eynmore.
 
 #### Points of Interest
 
-The Breath Gate: Where Eynmore's thin air meets the tunnel's thicker atmosphere. Human visitors pause here to acclimatize before ascending. Rhea visitors pause to enjoy the last comfortable air before descending.
+The Breath Gate: At Eynmore's tunnel entrance, the thin mountain air meets the thicker air of the tunnels. Human visitors pause here to acclimatize before ascending. Rhea visitors pause to enjoy the last comfortable air before descending.
 
 The Market of Whispers: A trading post in the tunnel system where Rhea and human merchants meet to negotiate. Named for the Rhea habit of speaking softly, and for the secrets that change hands here.
 
-The Monastery of the Empty Hand: Where Master Stonefist trains martial monks in combat techniques refined over sixty years. Occasionally accepts outside students—for a price, and a commitment.
+The Monastery of the Empty Hand: Where Master Stonefist trains martial monks in combat techniques refined over sixty years. He sometimes takes outside students who can pay and agree to stay for the full training.
 
 The Archive of Fallen Pages: Texts too dangerous for the main library, sealed in a chamber that only the High Contemplative can open. Rumors claim it contains knowledge that could end kingdoms. The Rhea neither confirm nor deny.
+
+<!-- author-notes -->
+Possible answer: Why is Lake Stillwater so still, clear and cold?
+
+Glacial melt seeps through hundreds of feet of rock before it reaches the lake. The rock filters out the silt, and the water enters so slowly that it scarcely stirs the surface. Bottled water warms like any other.
+
+Possible answer: What does the Archive of Fallen Pages hold?
+
+A survey of the dwarves' secret tunnels in Vogenfeld, through which an army could pass under their defenses into Tarkhon.

@@ -30,18 +30,19 @@ The Mechanism: The curse is carried in the water itself. The kraken-matriarch's 
 #### What the Curse Means
 
 - Short visits are safe. Treasure hunters and explorers can work the peninsula if they're disciplined about timing. Three days is the rule of thumb. Five days if you're lucky. A week is pushing it.
-- Permanent settlement is impossible. Every attempt has ended the same way: a thriving community that slowly, inexorably walks into the sea. The ruins of fishing villages dot the coastline—structures perfectly intact, no signs of violence, just empty.
+- Serisa's Palace is too far to reach on foot in that time. It is more than two hundred miles from the Karik Hills, so crews bound for it approach by ship from the open South Sea and dive straight into the flooded vaults.
+- Permanent settlement is impossible. The settlers have usually walked into the sea before they finish building.
 - The curse can be resisted with enough willpower, but it never stops. The few people who've lived on the peninsula for extended periods describe it as a constant pressure—like being thirsty and standing next to a well you can't drink from.
 
 #### Breaking the Curse
 
-The original contract between Serisa and the kraken-matriarch still exists, somewhere in the flooded lower levels of Serisa's Palace at the northwestern tip of the peninsula. The bargain can be fulfilled, renegotiated, or formally nullified, but doing any of those requires reaching the palace, dealing with whatever still lives there, and reading a language no living person understands.
+The original contract between Serisa and the kraken-matriarch still exists, somewhere in the flooded lower levels of Serisa's Palace at the northwestern tip of the peninsula. It is a stone tablet that sets out Serisa's promise to throw one in ten of every captured crew into the sea alive. Her fleet is gone, but the matriarch's spawn still wait for payment. The bargain can be fulfilled, renegotiated, or formally nullified, but first someone has to reach the palace, deal with the spawn, and read a language no living person understands.
 
 #### What It Looks Like
 
 Empty moorland under gray skies. The grass is coarse and salt-resistant, bending constantly in the wind off Donclik Sound. Rocky outcrops break the monotony, worn smooth by centuries of weather. The coastline is all cliffs and jagged rocks—no beaches, no gentle approaches, just stone meeting water in a constant collision of spray.
 
-The abandoned villages are the worst part. Houses still standing, doors still on hinges, possessions still inside. Meals left half-eaten on tables. Children's toys in yards. Everything waiting for people who walked into the sea and never came back.
+The abandoned settlements are the worst part. Most of the old fishing villages are down to their foundations. A camp that emptied a few days ago still has food on the plates and a child's toy beside the door.
 
 The air tastes like salt. Always. Even miles inland, you can taste the sea.
 
@@ -54,3 +55,12 @@ Donclik Peninsula offers:
 - The Troughs, across the sound to the southwest, where tidal gorges offer treasure and danger
 - Serisa's Palace at the northwestern tip of the peninsula, if you're brave or foolish enough
 - A curse to break, if you can find the contract and figure out how to use it
+
+<!-- author-notes -->
+Possible answer: How long does the mark last?
+
+It fades after three days clear of the peninsula and the sound.
+
+Possible answer: How can the curse be broken?
+
+The oldest of the matriarch's spawn can read the tablet and speaks for the brood. Whoever holds Mariselle's crown can answer for Serisa's fleet. The crown is still on Mariselle's body in the flooded lower levels of the palace. The last clause of the contract releases both parties if the holder gives up the crown and the right to command the brood, and the oldest spawn will accept that.

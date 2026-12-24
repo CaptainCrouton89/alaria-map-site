@@ -27,11 +27,11 @@ It has no use for living people unless they disturb it, and it never makes a cor
 
 ### The lesser rots
 
-Smaller fungus creatures live in the same bog. Bogsmuts soften the small dead, dampfelts creep in after them, and each ring of sallowstools holds its own hummock. All of them grow from ground that the cryptlichen's threads run through, and it can wake them. When something attacks the tower, spores burst from the mud for a quarter of a mile around, and the lesser rots all turn toward the intruders.
+Smaller fungus creatures live in the same bog. Bogsmuts soften the small dead, dampfelts creep in after them, and each ring of sallowstools holds its own hummock. All of them grow from ground that the cryptlichen's threads run through, and it can wake them. The first time the tower is hurt, spores burst from the mud for a quarter of a mile around. The dampfelts come after the attackers. The bogsmuts and sallowstools cannot move, and strike at anyone who comes within reach.
 
 ### Sharing the dead
 
-The Pale Congregation, the fungus that makes drowned bodies walk, lies under the same swamp. It can use only bodies that the healing water of the Grand Tolkarsus has kept whole. The cryptlichen takes the ones that have rotted, including walking corpses that finally wear out.
+The Pale Congregation, the fungus that makes corpses walk, lies under the same swamp. It needs a body that is still whole enough to walk, and the healing water of the Grand Tolkarsus keeps the war-dead in that state for months. The cryptlichen takes the ones that have rotted, including walking corpses that finally wear out.
 
 The Glivornaxi, the orcs who guard Plenjorn, have learned to read this. They lay their war-dead in the river, which keeps most of them whole for months. If a grey crust spreads over a body, they know that warrior is too far gone to come walking back.
 
@@ -39,7 +39,7 @@ The Glivornaxi, the orcs who guard Plenjorn, have learned to read this. They lay
 
 Bringing down the tower wakes the whole web. Over the next season it sends threads into every corpse left where the fight took place, the bog there crusts over with grey, and a new tower grows out of it. A party that wins and leaves its dead behind has fed the next one.
 
-Carrying off the bodies and burning them slows it down, and a tower with nothing to feed on may take years to come back. Killing the web would mean burning acres of flooded peat.
+Carrying off the bodies and burning them slows it down, and a tower with nothing to feed on may take years to come back. The web itself dies only if acres of flooded peat are burned, or if the whole bog is kept clear of bodies until the threads starve.
 
 ### Hooks
 

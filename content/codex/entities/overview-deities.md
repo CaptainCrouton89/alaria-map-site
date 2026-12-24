@@ -27,11 +27,11 @@ Curing a disease or winning a battle costs a god about as much life as it receiv
 
 When Craggus drove back the ice of the Long Winter, he spent the equivalent of half a million prayers. Nearly a hundred thousand survivors had prayed to him for days. No god has done anything on that scale since.
 
-A single human life given in blood supplies as much as 400 to 500 prayers, two to two and a half years of daily worship. A murder on an altar is a lump-sum deposit. This is why desperate cults kill instead of waiting, and why a god running low on prayer will sometimes find priests who have decided the math justifies the knife. The system does not forbid it. The system only counts.
+A single human life given in blood supplies as much as 400 to 500 prayers, two to two and a half years of daily worship. A murder on an altar is a lump-sum deposit. This is why desperate cults kill instead of waiting, and why a god running low on prayer will sometimes find priests who have decided the math justifies the knife.
 
 ### How a mortal becomes a god
 
-Most mortals who die do not become daemons, and most who could never get the chance. Three things have to be true at once, and they are independent. None of them buys you past the others.
+Most mortals who die do not become daemons. Three conditions have to be met, and meeting one of them does not make up for missing another.
 
 First, the mortal must die with a spirit made of Ezz, the stuff of thought and emotion. Most mortals have one, but dragons and the creatures of Malstaris do not. The second is knowledge. A daemon-to-be must have mastered the titans' command-language, Deoric, in life, deeply enough to compose with it rather than merely recite it. This is rare almost past counting. The reconstruction of that language is the long, scholarly work of the Vyanoweir tradition, and only its deepest students have ever crossed the threshold. The third is worship. Living people must pray to the spirit by its true name and give it enough of their lives to build up a reserve. Without their prayers it can still last in Celestia as an ordinary spirit, for as long as someone living remembers that name, but it never becomes a daemon.
 
@@ -58,7 +58,7 @@ The gods of the Golden Age spent much of their strength fighting the God War. A 
 
 The Laughing Plague later emptied the temples of Craggus and the other gods of his age. When Hykravones returned about 13,500 years ago, he destroyed so many of the peoples who prayed to the gods that almost every daemon died.
 
-Some cultures pray to gods that are gone. The rites continue. The names are still spoken at the year-turning, the temples still stand, the priests still teach. But nothing receives those prayers, and no miracle answers them; the life-tithe is paid and simply dissipates, lost to the substrate of the world. A dead god's cult is a cult with an empty seat at the head of the table, and the people who keep it usually know. They keep it because the calendar is what they have, and because remembering is the last thing a god ever asks of you before it stops being able to ask anything at all.
+Some cultures pray to gods that are gone. The rites continue. The names are still spoken at the year-turning, the temples still stand, the priests still teach. But nothing receives those prayers, and no miracle answers them; the life-tithe is paid and simply dissipates, lost to the substrate of the world. Many of the priests know the god is gone. They keep the rites because their people still reckon the year by them.
 
 Cosmology and the Planes describes what happens after death. At an ordinary death, the soul passes to the Astral, the shadow to Malstaris and the spirit to Celestia. Of the three, only the spirit can become a daemon.
 

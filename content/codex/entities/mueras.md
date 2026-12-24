@@ -19,7 +19,7 @@ review:
 ---
 Mueras is the westernmost state of Rimihuica. Its coastline is broken into cliff-walled islands, treacherous channels, and hidden harbors, and a captain who does not know the waters needs a pilot to get through them. The families who run the pilot guilds collect fees from ships passing through their waters. Control of the sea trade made these families the merchant-kings of Mueras. The seven greatest houses govern together through a council in the city of Bazz.
 
-The coast runs roughly 400 miles north to south, from the Mueras Highlands and the Hammer Coast to the peninsula called the Beak of Mueras. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the eastern reaches: the Taflex Forest, Grimreach, and the Darkened Coast, where the light never reaches full strength. The Agreben Sea lies to the south and west. Mueran influence ends in the northern waters of that sea, called North Agreben.
+From North Hammer Point in the north to Blof Point, at the tip of the peninsula called the Beak of Mueras, is about 250 miles in a straight line. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the eastern reaches: the Taflex Forest, Grimreach, and the Darkened Coast, where the light never reaches full strength. The Agreben Sea lies to the south and west. Mueran influence ends in the northern waters of that sea, called North Agreben.
 
 Visitors remember the cities carved into the cliff faces, the difficult sailing, and how much money moves through the ports in spite of it. In Kaspion, the old capital, the dead still walk the streets. When rebels overthrew the tyrant King Kasper, he cast a death-curse that killed everyone in the city and bound their spirits there. The drowned had long washed ashore in nearby Corpse Bay, but the curse made the bay more dangerous. Muerans burn their dead and never bury them, and the ports on the bay keep their crematoriums burning day and night to dispose of the bodies before they rise again.
 
@@ -67,7 +67,7 @@ The deeper Taflex is Yngli territory. The communities here are descended from pe
 
 #### Eddiwood
 
-Eddiwood processes timber from the Taflex. The town stands on the western edge of Deadwood, about ten miles inland from Port Echo on the Beak. No river joins it to the Taflex, so the logs are hauled about 100 miles overland to its mills. From here the lumber is floated down seasonal streams toward Port Echo or hauled overland to Bazz. Eddiwood is a rough, practical town with no interest in merchant-king politics, and it sells to whoever pays.
+Eddiwood processes timber from the Taflex. The town stands on the western edge of Deadwood, about twenty miles east of Port Echo on the Beak. No river joins it to the Taflex, so the logs are hauled about 100 miles overland to its mills. From here the lumber is floated down seasonal streams toward Port Echo or hauled overland to Bazz. Eddiwood is a rough, practical town with no interest in merchant-king politics, and it sells to whoever pays.
 
 <!-- author-notes -->
 - The page used to say "the Hammer family" held the Hammer Coast. It now says House Hammren, the name used on the pages for the Hammer Points, Labyrinth Sound, the Tarns, Sal'emri Bay and the Dustwind Plateau.
@@ -78,3 +78,4 @@ Eddiwood processes timber from the Taflex. The town stands on the western edge o
 - The map puts Eddiwood in Deadwood on the Beak, not on the edge of the Taflex. Its role in the Taflex timber trade is unchanged. The plateau wind is constant in `dustwind-plateau.md`.
 - Port Perish was spelled Port Perith. The painted map reads Port Perish.
 - The walkers in the Walker Depths go to Corpse Bay, pushed by the sea currents, as on `corpse-bay`. The First Dark is a different current and only explains why they get up.
+- Measured between the painted marks: North Hammer Point to Blof Point is about 253 miles, South Hammer Point to Blof Point about 220, and Port Echo to Eddiwood about 21. The two Hammer Points share one pin, which sits beside South Hammer Point.

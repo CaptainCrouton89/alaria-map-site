@@ -29,7 +29,7 @@ Ordinary light fails against this darkness. Torches, lanterns, and even daylight
 
 Three centuries ago, the druids performed the Binding, a ritual that holds the Gorathi dead in the jungle of Lethos. The Darklings supplied the darkness the ritual needed. That darkness still helps contain the dead, and it is part of the reason Lethos is gloomy even at noon.
 
-The Darklings draw darkness through Vulus, a layer of the Elemental Planes, and shape it as a substance. It is not the darkness of Malstaris, the plane where the shadows of the dead go. People confuse the two because both are called dark. What holds the Gorathi dead is the druids' Binding itself, worked into the roots and water of the jungle. The Darklings' darkness helps to keep them in.
+The Darklings draw darkness through Vulus, a layer of the Elemental Planes, and shape it as a substance. It is not the darkness of Malstaris, the plane where the shadows of the dead go. People confuse the two because both are called dark. What holds the Gorathi dead is the druids' Binding itself, worked into the roots and water of the jungle.
 
 A Darkling who is killed dies as any other mortal does. The soul goes up to the Astral and the shadow goes down to Malstaris, while the spirit goes to Celestia and lasts there as long as somebody living knows the Darkling's true name. The Vulus affinity ends with the body and leaves nothing behind in the dark.
 

@@ -103,3 +103,6 @@ The Retreat: For the first time in recorded history, frostwalkers have been obse
 The Dream: Multiple Fengruk have reported the same nightmare: standing on ice under a black sky, watching something vast rise from the horizon. The dreams started three months ago and are becoming more frequent. The priests want to know if this is supernatural communication or coincidental anxiety. Either answer is troubling.
 
 Vorukar's Bones: A scholar claims to have found evidence that something of Vorukar survived the Sundering, that the titan's remains lie beneath the strait, and that the Force energy he released in his final moments is still contained there. If this reservoir could be accessed, it might provide a weapon against the Cold. Or it might release something that should stay contained.
+
+<!-- author-notes -->
+"The Warm Corpse" is the same captured frostwalker as "The Warm One" in creature-frostwalkers.md. The possible answer is there.

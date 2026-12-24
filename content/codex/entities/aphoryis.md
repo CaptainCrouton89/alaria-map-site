@@ -2,7 +2,7 @@
 id: "3129"
 name: "Aphoryis"
 entityType: fortress
-blurb: "At the heart of Slumber Deep, where the stasis is absolute and nothing should be able to move, a fortress stands."
+blurb: "Near the eastern end of Slumber Deep, where the stasis is absolute and nothing should be able to move, a fortress stands."
 coordinates: [515, 475]
 zoomLevel: 5
 tags: ["fortress", "dungeon", "undead", "lich", "underwater"]
@@ -11,9 +11,9 @@ relations:
   - { rel: spatial, kind: within, target: "3126" }
   - { rel: culture, kind: inhabitedBy, target: "creature-aphoryis" }
 ---
-At the heart of Slumber Deep, where the stasis is absolute and nothing should be able to move, a fortress stands.
+Near the eastern end of Slumber Deep, where the stasis is absolute and nothing should be able to move, a fortress stands.
 
-Aphoryis was assembled rather than built. Its walls are ships, stacked and fused into impossible configurations. Its towers are the masts of a hundred vessels, reinforced with bone and coral and materials that resist identification. Its foundations rest on the preserved bodies of leviathans, their flesh hardened by centuries of pressure into something stronger than stone.
+Aphoryis was assembled rather than built. Its walls are ships, stacked and fused into impossible configurations. Its towers are the masts of a hundred vessels, reinforced with bone and coral and materials that resist identification. Its foundations rest on the preserved bodies of leviathans, held so firmly by the stasis that the weight of the fortress has not dented their flesh.
 
 The fortress exists because its master found a way to move within the stasis. Mirsalyenar the Cruel, a lich who was once a human wizard, came here about two thousand years ago and has never left. The stasis was already old by then. Ships had been hanging in it for a thousand years, and he built his walls from them.
 
@@ -36,7 +36,7 @@ Mirsalyenar's primary chamber is a vast space at the center of the fortress, whe
 Captured subjects are vivisected and studied here, then either converted to servants or preserved for later use. Drowned sailors raised as mindless labor staff the halls.
 
 #### The Phylactery Chamber
-Mirsalyenar keeps his phylactery, the object that holds a piece of his spirit, at the deepest point of the fortress. The chamber ends at the edge of the bubble. The phylactery hangs just past the edge, in sight and out of reach, and nothing can be destroyed in the absolute stasis zone. No living being knows exactly where the chamber is, because the lich has killed every servant who helped construct it. The entrance also changes regularly, and no intruder has survived long enough to learn how.
+Mirsalyenar keeps his phylactery, the object that holds a piece of his spirit, at the deepest point of the fortress. The chamber ends at the edge of the bubble. The phylactery hangs twenty feet past the edge, in sight and out of reach, and nothing can be destroyed in the absolute stasis zone. No living being knows exactly where the chamber is, because the lich has killed every servant who helped construct it. The entrance also changes regularly, and no intruder has survived long enough to learn how.
 
 #### The Gallery of the Frozen
 This corridor leads to the edge of the bubble and looks out on the ships and bodies suspended beyond it. Mirsalyenar sometimes brings captives here before releasing them into the stasis, so that they can see where they are going.
@@ -46,7 +46,7 @@ This corridor leads to the edge of the bubble and looks out on the ships and bod
 These are sailors pulled from preserved ships and raised as mindless undead. They handle manual labor, basic defense, and any task too tedious for the lich's attention. Approximately two hundred currently serve. All of them were alive and awake in the stasis, and they drowned when he pulled them into the flooded halls. Raising one corpse costs more than one life, so for every servant he raises he kills others from the same crew.
 
 #### Bound Kendor
-Mirsalyenar captures living Kendor from nearby waters, breaks their minds, and binds their wills to his by magical compulsion. He has to keep the compulsion up himself, and it would end if he died. They serve as skilled laborers and occasionally as intermediaries, when he needs something from the surface.
+Mirsalyenar captures living Kendor from nearby waters, breaks their minds, and binds their wills to his by magical compulsion. He gives them charms against the cold and the pressure, which would otherwise kill them. He has to keep the compulsion up himself. It fails if they go more than a day's swim from the fortress, and it would end if he died. They serve as skilled laborers and occasionally as intermediaries, when he needs something from the surface.
 
 #### The Preserved Intelligent
 Some creatures caught in the stasis zone have minds that interest Mirsalyenar, and he keeps these at the edge of the bubble. They are still alive. Their bodies stay frozen while their consciousness is maintained, and he uses them as advisors, entertainment, or experimental subjects, as the whim takes him. When he wants one, he opens a channel to it, and he closes the channel when he has finished.
@@ -68,8 +68,14 @@ An expedition has to get through four hazards, in this order.
 There are no verified accounts of anyone escaping Aphoryis.
 
 <!-- author-notes -->
-The structure, key locations, inhabitants and approaches are Silas's text, moved here from creature-aphoryis.md, which is now the entry for Mirsalyenar himself. Ours: the bubble covering only the middle of the fortress, the way a ship is added to the walls, the sailors being drowned and paid for with others from their crew, the channel he opens to each of the Preserved Intelligent, and the compulsion on the Kendor ending if he dies.
+The structure, key locations, inhabitants and approaches are Silas's text, moved here from creature-aphoryis.md, which is now the entry for Mirsalyenar himself. Ours: the bubble covering only the middle of the fortress, the way a ship is added to the walls, the sailors being drowned and paid for with others from their crew, the channel he opens to each of the Preserved Intelligent, the compulsion on the Kendor ending if he dies or if they go more than a day's swim away, and the charms that keep them alive.
 
 Mirsalyenar came about two thousand years ago and found the stasis already there. He did not cause the crossing.
 
 The Deep Aberrations are native to the trenches. The original said they evolved there, but Alarian species are fixed by their true names (Races).
+
+Possible answers: How does the entrance to the Phylactery Chamber change?
+Several passages end at the chamber. Mirsalyenar lets the still water close over all but one of them, and he changes which one he holds open.
+
+Possible answers: How does he control the Deep Aberrations?
+With the same compulsion he uses on the Kendor. They would stop obeying him if he died, or if they were lured more than a day's swim from the fortress.

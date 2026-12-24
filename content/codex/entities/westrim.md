@@ -61,7 +61,7 @@ The Spotted Forest is a scatter of oases where the Dunes give way to savanna, ea
 
 Mueras is the westernmost state of Rimihuica. Its coast is broken into cliff-walled islands, treacherous channels, and hidden harbors, so captains need local pilots. The families who control the pilot guilds rule Mueras as merchant-kings.
 
-The coast runs roughly 400 miles north to south, from the Mueras Highlands and the Hammer Coast to a peninsula called the Beak of Mueras. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the Taflex Forest, Grimreach, and the Darkened Coast in the east. The Darkened Coast is a stretch of shoreline that is always in shadow, and the sea creatures there are attuned to darkness.
+From North Hammer Point in the north to Blof Point, at the tip of a peninsula called the Beak of Mueras, is about 250 miles in a straight line. Inland, the arid Dustwind Plateau separates the wealthy coastal cities from the Taflex Forest, Grimreach, and the Darkened Coast in the east. The Darkened Coast is a stretch of shoreline that is always in shadow, and the sea creatures there are attuned to darkness.
 
 The old capital, Kaspion, has been a haunted ruin since King Kasper fell 118 years ago and a death-curse struck the city. The Council of Seven, made up of the merchant-king houses, now meets in Bazz, which is the capital in practice.
 

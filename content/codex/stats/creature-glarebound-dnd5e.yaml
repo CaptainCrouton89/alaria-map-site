@@ -30,9 +30,9 @@ traits:
   - name: "Shadowless"
     text: "The glarebound casts no shadow and can't be hidden by any means. Nothing in its aura casts a shadow either."
   - name: "Drawn to the Hidden"
-    text: "The glarebound knows the location of any creature within 300 feet that is hiding from it, and it moves toward the nearest one if it can. A glarebound that has lost its spirit lacks this trait and Marshal the Choir, can't speak, and never leaves the place where it died."
+    text: "The glarebound knows the location of any creature within 300 feet that is hiding from it, and it moves toward the nearest one if it can. A glarebound that has lost its spirit lacks this trait and can't speak. It stands still where it died and sheds its light, and it takes no actions, bonus actions or reactions."
   - name: "Choir"
-    text: "While two or more glarebound that still have their spirits are within 30 feet of each other, a creature that fails its save against Aura of the Unconcealed also begins to say aloud whatever it is tired of hiding. It never reveals a true name or anything it still wants to protect. It won't willingly leave, eat or sleep, and it gains one level of exhaustion for every 12 hours it stays. A creature that is taken out of the light recovers its will after 1 minute."
+    text: "While two or more glarebound that still have their spirits are within 30 feet of each other, a creature that fails its save against Aura of the Unconcealed also begins to say aloud whatever it is tired of hiding. It never reveals a true name or anything it still wants to protect. It won't willingly leave, eat or sleep, and it gains one level of exhaustion for every 12 hours it stays. A creature that is taken out of the light recovers its will after 1 minute. Other glarebound are immune to Choir."
   - name: "Filled with Light"
     text: "The glarebound is neither living nor undead. Effects that detect, turn, rebuke or control undead don't affect it. When it drops to 0 hit points, its light goes out and frees whatever it was holding, and no shadow ever falls again on the ground within 10 feet of it. No creature or object on that ground can be invisible or hidden. The ground doesn't stop anyone from lying."
 actions:

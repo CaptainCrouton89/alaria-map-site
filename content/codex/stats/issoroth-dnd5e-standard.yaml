@@ -50,7 +50,7 @@ legendary:
   - name: "Root"
     text: "The forest makes one Spiral Root attack."
   - name: "Early Answer"
-    text: "One creature within 120 feet must succeed on a DC 20 Wisdom saving throw or lose its reaction until the start of its next turn, its shadow already keeping the appointment."
+    text: "One creature within 120 feet must succeed on a DC 20 Wisdom saving throw or lose its reaction until the start of its next turn, as its shadow moves before it does."
   - name: "Static (Costs 2 Actions)"
     text: "The forest uses Psychic Static."
 lairIntro: "On initiative count 20 (losing initiative ties), the forest takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"

@@ -39,7 +39,7 @@ The pressure also shifts, because the Force leyline pulses. An area that was mer
 
 ### Mirsalyenar and Aphoryis
 
-The fortress of Aphoryis stands at the heart of the stasis. Its master, the lich Mirsalyenar the Cruel, keeps narrow channels open through the stasis and maintains a bubble in the middle of the fortress where people can move almost normally. He does not seek contact with the surface, raid shipping, or threaten coastal settlements, and it suits him that so few people know the trench for what it is.
+The fortress of Aphoryis stands at the heart of the stasis. Its master, the lich Mirsalyenar the Cruel, keeps narrow channels open through the stasis and maintains a bubble in the middle of the fortress where people can move almost normally. He hardly ever seeks contact with the surface. He does not raid shipping or threaten coastal settlements, and it suits him that so few people know the trench for what it is.
 
 He is studying how the opposing forces at the crossing produce perfect stillness, and he needs to understand it because he is trapped. The bubble lasts only while he holds it open, and he cannot take it with him. He has spent two thousand years trying to make a way out that stays open when he lets go of it. There is another way out, but for that he needs living people on the surface to help him, and until this year he had never found any who might.
 

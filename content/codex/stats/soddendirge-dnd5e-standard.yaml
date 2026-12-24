@@ -30,7 +30,7 @@ languages: ["understands Common and Orc but only sings"]
 cr: 9
 traits:
   - name: "Knotted to the Reach"
-    text: "The soddendirge cannot leave the mile of water where its victims drowned. It is not undead, and effects that turn, rebuke or command undead do nothing to it. If it or an echo of its reach is destroyed, it returns there at the next nightfall with all its hit points, unless the bodies it came from have been carried out of the reach and burned. Each body burned ends one echo, and the soddendirge ends with the last. An echo uses the statistics of a specter from the core rules, except that it is an elemental and its touch deals cold damage."
+    text: "The soddendirge cannot leave the mile of water where its victims drowned. The echoes cannot leave that mile either. It is not undead, and effects that turn, rebuke or command undead do nothing to it. If it or an echo of its reach is destroyed, it returns there at the next nightfall with all its hit points, unless the bodies it came from have been carried out of the reach and burned. It has one echo for each person who drowned there. Each body carried out of the reach and burned ends one echo, and the soddendirge ends with the last. An echo uses the statistics of a specter from the core rules, except that it is an elemental and its touch deals cold damage."
   - name: "Incorporeal Movement"
     text: "The soddendirge can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
   - name: "Dirge-Bound"

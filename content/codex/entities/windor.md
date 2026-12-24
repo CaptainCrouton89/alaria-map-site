@@ -16,7 +16,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Trimmed: removed Climate, Roads/Travel (incl. travel-time table), Clawsnatch Lake, and Hazards sections; fixed river name Tyarah→Tyura throughout; removed unpinned villages Lavischois and Paperode from Lowland Villages list; kept Geography and Villages sections."
+  notes: "Trimmed: removed Climate, Roads/Travel (incl. travel-time table), Clawsnatch Lake, and Hazards sections; kept Geography and Villages sections."
 ---
 Windor occupies the northern coast of Terrenia, a wedge of fertile lowland backed by the rocky bulk of the Green Mountains. The land slopes from mountain foothills in the south down to a rocky coastline in the north, cut by rivers draining snowmelt toward the sea. It's a country of orchards and pastures, stone-walled villages, and distant peaks that always seem closer than they are.
 
@@ -32,17 +32,17 @@ The Mountain Fringe marks where farmland gives way to rocky slopes. Villages her
 
 ##### Villages
 
-The remaining settlements are villages, ranging from a few dozen families to a few hundred. They cluster in three rough groups:
+Apart from Nylen, the capital, and Roye, the market town for the eastern villages, Windor's settlements are villages of a few dozen to a few hundred families. They fall into three groups:
 
-Coastal Villages (Hanssevelde, Gorstraat, Mazits, Hanset): Fishing communities, most of them along the northern shore. Hanset is on the west coast. Gorstraat handles most trade with Aal Salma. Hanssevelde is the largest fishing harbor. Mazits sits on a small peninsula, isolated but picturesque.
+Coastal Villages (Hanssevelde, Gorstraat, Mazits, Hanset, Lavischois, Paperode): Fishing communities. The first three are on the northern shore, and the others are on the west coast. Gorstraat handles most trade with Aal Salma. Hanssevelde is the largest fishing harbor. Mazits sits on a small peninsula, isolated but picturesque.
 
 Lowland Villages (Biesestraat, Egelplas, Naast, Panottes, Gentbosch, Zalfen, Utsenstraat, Bergwijk): Agricultural communities scattered across the farming country. Most are unremarkable in the best way—quiet, prosperous, boring. Biesestraat, where the farm country meets the sea, is the largest, serving as a local market center for surrounding farmsteads.
 
 Mountain-Fringe Villages (Vaken, Comines, Aulnois, Schonburg): Settlements along the narrow strip where the mountains come down almost to the sea. These are the frontline communities, the ones that see troll raids firsthand. They're more fortified than their lowland cousins—palisades, watch towers, gates that close at dusk. Vaken hosts a permanent Warden garrison. Schonburg has old walls from a previous era, when things were worse.
 
-##### The Tyarah River
+##### The river at Nylen
 
-The Tyarah is a short river. It rises in the Green Mountains and flows northwest past Aulnois to Nylen, where it meets the sea. Small boats can use the lower part, but rapids near the mountain foothills limit upstream travel. The much longer Tyura, on the other side of the mountains, runs southeast into Poum Titch.
+A short river rises in the Green Mountains and flows northwest past Aulnois to Nylen, where it meets the sea. Small boats can use the lower part, but rapids near the mountain foothills limit upstream travel. The much longer Tyurah, on the other side of the mountains, runs southeast into Poum Titch.
 
 #### The sealed border
 
@@ -66,3 +66,5 @@ Ours: the two corpses brought home; Windor having no army; the Bureau of Fortune
 These two corpses got up near a monument and nobody had bound them, so they fell down once the ship was out of its reach. A bound soldier would still be standing in Nylen.
 
 Name only the Gray Citadel as a place the smugglers supply. Why Melthrayn still stands is a secret, kept in Melthrayn's author notes.
+
+The river at Nylen has no painted name. Lavischois and Paperode are painted on the west coast, so they are listed with the fishing villages. Nothing else is written about them.

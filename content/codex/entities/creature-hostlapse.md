@@ -23,17 +23,17 @@ The pilgrims themselves are gone. Soul, shadow and spirit each went where they g
 
 Thoughts travel across Alaria on the Psywinds, the same currents that carry prayers to the daemons. A pilgrim who freezes a mile below the shrine dies still meaning to reach it, and that last intention goes out on the current with nobody left to carry it through. Where enough pilgrims have died, their intentions collect the way silt collects in slack water. Each is the same wish to reach the top, and once enough of them have collected they act as one. The hostlapse cannot complete the climb itself.
 
-A priest who mistakes a hostlapse for a ghost will find that rites to turn the dead do nothing. The hostlapse itself never died. It also lacks the powers and weaknesses of a daemon, a mortal who mastered Deoric in life and now lives on stored worship in Celestia. A hostlapse knows no Deoric and has no true name to use against it. It lives on no one's worship, so stopping the prayers won't starve it. It has no self, so nobody can bargain with it.
+A priest who mistakes a hostlapse for a ghost will find that rites to turn the dead do nothing. The hostlapse itself never died. It also lacks the powers and weaknesses of a daemon, a mortal who mastered Deoric in life and now lives on stored worship in Celestia. A hostlapse knows no Deoric and has no true name to use against it. It does not live on worship, so a shrine can stop its services and still have a hostlapse on the road. It has no self, so nobody can bargain with it.
 
 ### The pull
 
 Anyone who comes near a hostlapse feels its longing as their own. They are suddenly certain that the way up is here, and that they should go to it and join the climb. Travelers in its reach describe homesickness for a place they have never been, strong enough to drown out hunger, cold and good sense. They walk toward it, dropping their packs as they go.
 
-Travelers who reach the hostlapse die. The hostlapse grows by feeding on their devotion alone. It holds the prayers of far more pilgrims than any one disaster on the road could have killed.
+Travelers who reach the hostlapse die. What feeds it is the wish to finish the climb that each of them dies with. It holds the prayers of far more pilgrims than any one disaster on the road could have killed.
 
 ### Why it cannot be cleared
 
-Enough force will break a hostlapse. The prayers scatter, and the place is quiet for a while. But pilgrims go on dying on the road, their prayers go on collecting in the same spot, and within a season or two the hostlapse has set again, as large and as strong as before.
+Enough force will break a hostlapse. The prayers scatter along the road, and the place is quiet for a while. But they are not destroyed. If pilgrims go on dying there, their last wishes draw the scattered prayers together again, and within a season or two the hostlapse is as large and as strong as before.
 
 The only lasting cure is to stop the deaths that feed it. One way is to close the road. The other, much harder, is to get every pilgrim to the top alive to fulfill their vow. On the road to the Palace of Light, that means carrying their oath-light to the seam where a branch of the light leyline surfaces and releasing it there. No one has ever managed to get every pilgrim through alive. Bryn's warmth-band has drifted off the high passes, which leaves them colder than they used to be, and the faithful will not stop climbing them.
 
@@ -75,4 +75,4 @@ STATBLOCK (creature-hostlapse-dnd5e, CR 11, PB +4): a psychic controller/leader 
 The prayers act as one, but a spell that reaches a single mind touches only one longing (Aggregate Mind, creature-hostlapse-dnd5e). The original makes the hostlapse unable to complete the ascent and says it kills pilgrims and takes their devotion. The first hook follows the two ways to stop deaths set out above. On the Palace road the seam is where a branch of the light leyline surfaces (palace-of-light, creature-wanshrift, creature-searpenance), and the Luminars lose ordinary sight gradually (palace-of-light).
 - The Palace of Light already stood during the Sunless Vigil, as creature-glarebound says. The Vigil is undated, and the Palace dates from the late Second Eon, before the Lost Ages.
 - It has a purpose and no mind, because it has no spirit. It is made of last intentions and half-said prayers, so the road it forms on needs no living daemon at the top.
-- A broken hostlapse sets again in a season or two, in the text and the statblock.
+- A broken hostlapse sets again in a season or two, in the text and the statblock. The scattered prayers stay on the road, so it does not need another thousand deaths.

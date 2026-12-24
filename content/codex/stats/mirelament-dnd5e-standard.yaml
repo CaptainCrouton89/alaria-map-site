@@ -31,7 +31,7 @@ languages: ["understands Common but only sings"]
 cr: 9
 traits:
   - name: "Knotted to the Channels"
-    text: "The Mirelament cannot leave the mile of flood channels where its procession drowned. It is not undead, and effects that detect, turn, rebuke or command undead do nothing to it. If it or one of its echoes is destroyed, it returns at the next nightfall with all its hit points. It has one echo for each body of the procession in the water, and gains another for each person who drowns under Grief's Pull. Each body taken out of the water and burned ends one echo, and the Mirelament ends with the last. An echo uses the statistics of a specter from the core rules, except that it is an elemental and its touch deals cold damage."
+    text: "The Mirelament cannot leave the mile of flood channels where its procession drowned. The echoes cannot leave that mile either. It is not undead, and effects that detect, turn, rebuke or command undead do nothing to it. If it or one of its echoes is destroyed, it returns at the next nightfall with all its hit points. It has one echo for each mourner who drowned in the flood, and gains another for every person who drowns in that mile. Each body carried out of the mile and burned ends one echo, and the Mirelament ends with the last. An echo uses the statistics of a specter from the core rules, except that it is an elemental and its touch deals cold damage."
   - name: "Drowned in Its Element"
     text: "The Mirelament can move through water at full speed and is invisible while fully submerged in standing water. It has advantage on saving throws against effects that would force it from a body of water."
   - name: "Innate Spellcasting"

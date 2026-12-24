@@ -21,7 +21,7 @@ review:
 ---
 Grustos is a mountainous state in Central Aboyinzu that four peoples share uneasily. The Kryaaji, isolationist sun elves, keep to their city of Enuau Kemjallb in the west. The Aciabro, goblins who graft machinery into their bodies and run it on their own blood, live in the high peaks. Five clans of hill giants walk their flocks along the Giants' Corridor twice a year. Most of the humans live around Cañas and in the towns northeast of it, where they profit from their neighbors when they can and otherwise stay out of their way.
 
-Grustos is poor by Aboyinzu standards. The mountains leave little room for farming, the Kryaaji do not share their wealth, and the Aciabro offer nothing for trade except blood-soaked machinery that almost nobody wants. The state's best income comes from the giants' winter fair below Belén. The wool and hides sold there travel by wagon through half the towns in the state. The fair closes when the clans walk north at Newlight, and the towns are quiet again once the last wool has been sold.
+Grustos is poor by Aboyinzu standards. The mountains leave little room for farming, the Kryaaji do not share their wealth, and the Aciabro offer nothing for trade except blood-soaked machinery that almost nobody wants. The state's best income comes from the giants' winter fair below Belén. The wool and hides sold there travel by wagon through half the towns in the state. The fair closes at Newlight. Once the last wool has been sold, the wagon trade falls off until the next fair.
 
 Grustos also profits from its position. It lies between the undead empire of Chaal Nazzerox to the west and the more settled states to the east, and serves them as a buffer. If the undead break out, Grustos will be the first of these states to fall, and Qintas is next in line.
 
@@ -33,7 +33,7 @@ Cañas is the capital, built on the lowland roads in the center of the state. Hu
 
 The ruling council spends most of its effort on keeping everyone calm. Human merchants hold most of the chairs. Each of the five giant clans has one too, and its speaker walks to Cañas to fill it while the clan's flock is on the winter ground. One chair is reserved for the Kryaaji, who have never sent a delegate, so it is always empty. The Aciabro have no seat and have never asked for one.
 
-The council records a decision as unanimous if no chair objects. The sun elves are therefore held to have agreed to everything, and the giants to whatever is decided after they leave. The merchants are now using this rule to move the herders' road and winter ground, and the council votes on it on the last Marketday of Greenreach. One giant, Mairn Longwait, still has a seat and could stop it, and the merchants have offered her a house to keep quiet. A trader named Odalia Cardeni has begun telling the elves what they are supposed to have agreed to.
+The council records a decision as unanimous if no chair objects. The sun elves are therefore held to have agreed to everything, and the giants to whatever is decided after they leave. The merchants are now using this rule to move the herders' road and winter ground, and the council votes on it on the last Marketday of Greenreach. One clan, the Hindmost, is still on the winter ground this year, so its speaker, Mairn Longwait, still has a seat and could stop it. Fermin Astolo, who keeps the council's record, has offered her clan lawful title to the house it has built on the road, and two years' feed for its sheep, if she says nothing. A trader named Odalia Cardeni has begun telling the elves what they are supposed to have agreed to.
 
 ### Sunwing Peaks
 
@@ -47,7 +47,7 @@ The Aciabro live in the same range, in workshops carved into the rock a long way
 
 The Giants' Corridor is a long valley that ancient glaciers cut between the Sunwing Peaks and the hills around Cañas. Five clans of hill giants herd enormous sheep along it, north for the summer and south for the winter. They pass peacefully between the human farms. Under a treaty called the Charter of the Way, nobody may build on their road or lay hands on a flock that is moving.
 
-The clans winter on open ground below Belén. At the fair there they trade wool, hides, cheese and smoked meat for grain, iron pots and other goods they cannot make on the move, and it lasts until they leave at Newlight. This year one clan, the Hindmost, has stayed behind, built a house, and asked for pasture all year round.
+The clans winter on open ground below Belén. At the fair there they trade wool, hides, cheese and smoked meat for grain, iron pots and other goods they cannot make on the move, and it lasts until they leave at Newlight. This year one clan, the Hindmost, has stayed behind. It has built a house on the road, where building is forbidden, and asked for pasture all year round. Under the charter a flock is moving as long as it never sleeps two nights running on the same ground, so every evening the Hindmost walk their sheep to another field on the winter ground. While they keep that up, nobody may touch the flock, and the clan keeps its chair in Cañas.
 
 ### Sopona Fia
 
@@ -74,7 +74,7 @@ The painted map places Sopona Fia beside San Isidrio, well east of Enuau Kemjall
 
 Possible answers: What destroyed Skyloft Castle, and is still in it?
 
-One of Xynoth's thread-binders. He was sent to take the castle for the giants buried in its crypt, so that Chaal Nazzerox could raise them. The garrison brought the keep down on him and on themselves. He is undead and still trapped in the lower levels, along with the corpses he had already raised, and some of them are giants. An expedition that cleared the right passage would let them all out near Belén.
+One of Xynoth's thread-binders, and the dead he left behind. He came to take the giants in the garrison alive, march them back to a monument and kill them there, so that they would get up and serve Chaal Nazzerox. When the fighting went against him, he spent the lives of several captives to raise two of the giants as they died, and ordered them to hold the lower gate. The garrison brought the keep down on him. He died, but the two giants are still guarding the gate, because that was the last order they were given.
 
 A demon. The builders raised the keep over an older circle of titan-bone. The Ederhi had bound a demon there before the Blight of Arcanus. A careless repair cut the part of the inscription that gave the demon orders, and it broke the castle apart. The collapse buried it in the lower levels. Cutting the anchor clause would send it home (see magic-demon-binding). Treasure hunters are already prying titan-bone out of the circle to sell in Belén, and they do not know which pieces matter.
 

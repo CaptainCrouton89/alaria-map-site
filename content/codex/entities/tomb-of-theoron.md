@@ -46,7 +46,7 @@ The grimoire attracts the most scholarly interest. Pre-Consumption Theoron was k
 
 The Krell ignore most of the ruins in their territory, but they pay attention to the Tomb of Theoron.
 
-Worker patrols circle the complex's perimeter in regular, organized circuits that continue day and night, unlike the random scouting typical elsewhere. They don't approach the entrance. They don't attempt to excavate. They simply... watch.
+Worker patrols circle the complex's perimeter in regular, organized circuits that continue day and night, unlike the random scouting typical elsewhere. They neither approach the entrance nor dig.
 
 This behavior has continued for as long as observers have monitored the site. The only other ruin known to draw such interest is Jaipon, about eighty miles to the northwest, where Krell circle the old city walls, examine the stones, and stay outside.
 
@@ -80,9 +80,7 @@ Refugees who escaped the Kingdom of Theoron carried warnings about the tomb. The
 
 What these warnings mean is unclear. The families in Garlow refuse to elaborate, insisting that some knowledge is better lost. Whether this reflects genuine magical danger or simply cultural trauma from the Consumption, no one can say.
 
-What is known: every expedition that has confirmed entry to the tomb has disappeared. No bodies recovered. No equipment found. No explanation offered.
-
-The tomb keeps its secrets.
+No one seen going into the tomb has come back, and nobody has recovered their bodies or their equipment.
 
 <!-- author-notes -->
 The tomb is within the Winger Mountains (376), at the southwestern end of the range, where the map paints it.
@@ -93,7 +91,7 @@ Not decided, so do not state it as fact: what happens to the person who puts the
 
 Possible answers: Why do Krell workers circle the Tomb of Theoron?
 The Crown of Binding is still working. The piece of Theoron III's spirit inside it orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
-The Krell are keeping something in. A queen lost a whole column of workers in the tomb during the Consumption, and they came back out dead and walking. The patrols kill whatever emerges, and they have stopped it from reaching a hive.
+The Krell are keeping something in. During the Consumption a column of workers broke into a builders' passage below the tomb. The First Dark runs slowly under that passage, so the workers killed by the traps got up and walked out again. Their queen has kept patrols there ever since, to tear apart anything that comes up the passage before it can reach a hive.
 The stone that repels them runs through the tomb's northern wall. A queen has ordered the workers to find a gap in it, and they walk the edge of the painful ground every day to test whether it has moved.
 - The Krell also patrol the walls of Jaipon (jaipon, krell-lands), so the tomb is one of two such ruins.
 

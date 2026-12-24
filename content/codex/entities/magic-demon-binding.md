@@ -23,7 +23,7 @@ People confuse the two words, and the mistake can kill them. The Unbinding, a cu
 A bound demon is strong, but its intelligence makes it more dangerous. It can study the statement that holds it, find the flaws, and wait an age for someone to make one worse. A patient demon will try to get a careless or frightened person to damage the circle for it.
 
 ### Calling a demon across
-Malstaris and the living world are normally closed to each other, and a demon cannot make the crossing unaided. There are two exceptions. One is a Shadowrift, when the Black Sun sinks low, the wall between the two thins, and natives of Malstaris come up to hunt until the rift closes. The other is the few places where Malstaris lies close under the surface, such as the Wastes of Al G'hesh. Anywhere else, a demon on Material ground is there because someone fetched it.
+Malstaris and the living world are normally closed to each other, and a demon cannot make the crossing unaided. There are two exceptions. One is a Shadowrift, when the Black Sun sinks low, the wall between the two thins, and natives of Malstaris come up to hunt. Most go back before the rift closes, but a few stay behind. The other is the few places where Malstaris lies close under the surface, such as the Wastes of Al G'hesh. Outside these two exceptions, a demon needs someone on this side to call it across.
 
 The binder begins with communion, the slow mental contact through the Psywinds that the School of Summoning teaches. Like any summoner, the binder must touch the other mind across the boundary and hold the contact long enough to act. That is the easier half of the work. The binder then uses Deoric to call the demon across and hold it here. The calling requires a blood sacrifice.
 
@@ -81,10 +81,10 @@ A bound demon can spend years studying the circle for flaws without following th
 SOURCING — built on the ratified demon-binding cosmology (the adventure's single source of truth) and the locked corpus; nothing re-derived:
 - Monster, never a god / substrate gate / demon ≠ daemon: world-systems-invariants Daemon-substrate-gate row ("all Malstaris demons NOT daemon-eligible regardless of Deoric command") + cosmology §1. HARD FENCE — do not soften.
 - Native shadow vs shades vs umbral agents: plane-malstaris.md ("The shadow-dead and their keepers"; umbral agents are native shadow that was never anyone's; Devourers/Voids/Mind Fiends are the wild natives). The demon is the wild-native class; lore deferred to plane-malstaris.
-- Don't self-transit / must be called / communion-then-Deoric: cosmology §2–§3 + magic-the-school-of-summoning.md (communion = Psywinds, calling+binding = Deoric) + magic-deoric.md (ritual binding application). Mechanism deferred to Deoric, not restated.
+- Outside the two kinds of crossing in the text, summoners use communion through the Psywinds, then call and bind in Deoric (magic-the-school-of-summoning.md, magic-deoric.md). Mechanism deferred to Deoric, not restated.
 - Two-clause statement (anchor/yoke), three cuts, botch defaults to free, damaged true-statement worse than a failed spell: cosmology §4 R-v + §5 + creature-the-prime-engine.md.
 - Why not overrun (rarest magic + rarest material + soul-risk + one-at-a-time, never an army): cosmology §3 + world-systems-invariants (Deoric reconstruction fragmentary; titan bone/blood supply-stranglehold).
-- Ederhi summit permanent because completed pre-Blight on titan-bone, art dead, Glassing qualitative: cosmology §3–§4 R-i. Glassing kept qualitative ("an age ago," "still green") — canon dates it ~12,000 BSD; the "13,500 years" figure in the design docs is NOT asserted here.
+- The Ederhi knew how to finish a permanent binding on titan-bone. They died without passing on the craft. Glassing kept qualitative ("an age ago," "still green") — canon dates it ~12,000 BSD; the "13,500 years" figure in the design docs is NOT asserted here.
 
 CORRECTED RING MODEL (the canon fix): the ring summons its OWN separate lesser Malstaris demon, bound into a human-scaled glass shell by the same craft — NOT a copy/duplicate of the buried Engine's demon. The only "copy/miniature" relationship is artifact↔artifact: the ring is a finger-sized fragment / key cut from the great binding-work (chip of the thing buried in the sand). See person-salomor.md, creature-the-prime-engine.md.
 

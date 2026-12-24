@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Aboyinzu.md#L973"]
 relations:
   - { rel: spatial, kind: within, target: "1475" }
 ---
-Bluesong Bay is a large inlet on the western coast of Central Aboyinzu, notable primarily for who doesn't use it. Despite being the natural maritime gateway for the Kadroka region, the bay's coastline is controlled entirely by the Tytheri blood orcs, who have no interest in sea trade and actively prevent anyone else from establishing ports.
+Bluesong Bay is a large inlet on the western coast of Central Aboyinzu, notable primarily for who doesn't use it. It is the natural maritime gateway for the Kadroka region, but the Tytheri blood orcs hold the country between Kadroka and the bay. They have no navy. Their patrols can still cut off any port the Kadrokans try to supply overland.
 
 #### Geography
 
@@ -39,7 +39,7 @@ Bluesong Bay should be one of the most valuable maritime assets in southwestern 
 - River access into the interior via the Lazarai and the Penor
 - Proximity to the productive Kadrokan savanna
 
-Instead, it sits empty. The Tytheri have no naval tradition and no interest in developing one. They control the coast purely to deny it to Kadroka, a strategy that has worked for centuries.
+Instead, it sits empty. The Tytheri have no naval tradition and no interest in developing one. They hold the approaches to deny the bay to Kadroka, a strategy that has worked for centuries. Their patrols do not cover the southern shore, because the orcs themselves refuse to enter the Mumbling Forest.
 
 #### Kadrokan Frustration
 
@@ -74,3 +74,7 @@ The Mumbling Forest shore is technically safer from orcs but presents its own un
 
 <!-- author-notes -->
 Measured on the painted map: the width at the mouth, the place of the island, and the rivers. The Royko does not reach this bay. It is painted crossing the Mumbling Forest to the open sea, about ninety miles east-southeast of the bay's southern cape.
+
+Possible answer: What causes the singing, the shapes, the lights and the buildings on the island?
+
+The swell forces air through cracks in the hollow rock beneath the island, and the note changes with the tide. The dark shapes are shoals of fish. At night their passage stirs luminous plankton in the shallows off the forest. The buildings are a mirage of the island's own cliffs, visible when warm air lies over cold water.
