@@ -2,7 +2,7 @@
 id: "creature-gravesimoom"
 name: "Gravesimoom"
 entityType: creature
-blurb: "The sovereign sandstorm of the Sandreach, walking an immense seasonal circuit that uncovers and reburies the desert's dead cities and sheds lesser storms in its wake."
+blurb: "A sandstorm that crosses the Sandreach and back each storm season, uncovering some of the desert's buried cities, burying others again, and shedding lesser storms behind it."
 tags: ["creature", "desert", "wild-elemental", "sandstorm", "legendary"]
 weight: major
 atmosphere: dangerous
@@ -16,23 +16,29 @@ review:
   aiWritten: false
   action: keep
 ---
-Gravesimoom is what the whole Sandreach becomes once a year when its banked heat draws up into a single walking storm too vast to be called weather. It is a simoom, the killing dry wind of the deep desert, given one body and one slow circuit. It walks. Each storm season it sets out on the same immense track across the Sandreach and back, a churning sand-mountain that takes weeks to cross the desert, and the lesser storms of the year are shed from it like sparks off a wheel — the dust-fronts that roll the open reaches, the siroccos that flay the crossings, all of them spun off the sovereign's passage and trailing in its wake. Where it has gone, the desert is rearranged for a year. Where it is going, the nomads are already moving out of its road.
+Gravesimoom is a living sandstorm that crosses the Sandreach once a year. A simoom is the killing dry wind of the deep desert, and this one forms each storm season when the heat stored across the whole Sandreach draws together into a single body. It looks like a churning mountain of sand. It follows the same track across the desert and back every year, and the crossing takes weeks.
 
-### The walk and what it bares
+The year's lesser storms break off from it and trail behind. They include the dust-fronts that roll over the open reaches and the siroccos that flay travelers on the crossings. Gravesimoom also moves the dunes as it goes, so the ground it has crossed keeps a new shape until it comes through again the next year. Nomads who live along the track pack up and leave before it arrives.
 
-The dread of Gravesimoom is the uncovering. The Sandreach is a desert built over its own dead — the sand-drowned god-courts and tomb-cities of a dynasty gone so long even the dune-cults have only its silhouette, and the storm's slow circuit drags the dunes off them and sets the dunes down again somewhere else. A reach that has been blank sand for a generation lies open behind the storm: black doorways, a court of broken columns, the dry intact dead in their niches, all of it bared to the sky for a season until the next year's walk pulls the sand back over and opens somewhere new. The dune-cults read the circuit as the desert breathing its own history in and out. The grave-robbers read it as a calendar. A tomb-city that Gravesimoom will open this year is a tomb-city a careful man can be standing in the week the storm uncovers it, if he has read the walk right and is willing to work in the lee of the thing that opened it.
+### The buried cities
 
-### The calendar of the walk
+The Sandreach covers the god-courts and tomb-cities of a dynasty that died out so long ago that even the dune-cults know only its rough outline. Gravesimoom drags the dunes off some of these ruins and drops the sand somewhere else. A stretch of desert that has been blank for a generation may lie open once the storm has passed, with black doorways, a court of broken columns, and the dry, intact dead still in their niches. It stays open until the next year's storm covers it again and uncovers another place.
 
-Everything a person does with Gravesimoom is timing. It is too much of the Sandreach's heat in one body for force to do more than scatter it into a falling curtain and a dead calm, after which the desert draws the heat up again and the simoom resumes its track the next storm season, as it has for longer than the dynasty it buries has been dead. So the desert lives by its clock instead. A guide knows the weeks the storm will be on a given reach and keeps his train elsewhere. A robber knows the weeks it will have passed and a buried court will lie open, and works them. The dune-cults hold the whole circuit as scripture and have kept its calendar for generations, treating the desert's danger and the desert's plunder as the same clock. The storm holds the Sandreach the way a season holds a country, by owning the year.
+The dune-cults believe the desert is breathing its own history in and out. Grave-robbers use the storm as a schedule. A robber who has worked out its track correctly can be at a tomb-city the week it is uncovered, if he is willing to work in the sheltered ground close behind the storm.
+
+### Living by the storm's calendar
+
+Gravesimoom cannot be killed for good. Enough force can scatter it, and then the sand falls in a curtain and the air goes dead calm. The desert's heat gathers again, and the storm is back on its track the next storm season. It has been doing this since before the buried dynasty died out.
+
+People in the Sandreach plan around it instead. A guide learns which weeks the storm will be on a given reach and keeps his caravan elsewhere. A robber learns which weeks a buried court will lie open after it has passed. Both need the same calendar, and the dune-cults have kept it for generations. They hold the storm's whole circuit as scripture, and they sell its timings to travelers.
 
 ### Hooks
 
-*The opened court.* Gravesimoom's circuit will bare a particular sand-drowned god-court this season for the first time in a generation, and three parties already know it — a dune-city's antiquaries, a grave-robber crew, and the dune-cult that holds the storm's calendar sacred and the bared dead inviolate. All three will be at the court the week it opens. So, roughly, will the storm, and the lee where a person can work is narrow and closes when the simoom swings back.
+*The opened court.* This season Gravesimoom will uncover a god-court that has been under the sand for a generation. Three parties already know: a dune-city's antiquaries, a crew of grave-robbers, and the dune-cult that holds the storm's calendar sacred and forbids anyone to disturb the dead it uncovers. All three will reach the court the week it opens, while the storm is still close by. The sheltered ground where people can work is narrow, and it disappears when the storm turns back along its track.
 
-*The lost calendar.* A caravan confederation that crosses the Sandreach has always bought safe-passage timings from a single dune-cult that reads Gravesimoom's walk, and the cult has just cut them off over a blood-grievance, leaving a season's trains with no way to know when the sovereign storm will be on their reach. The confederation needs the calendar — by treaty with the cult, by stealing the reading, or by finding someone else alive who can read a simoom's track, of whom there are very few.
+*The lost calendar.* A confederation of caravans that crosses the Sandreach has always bought its safe-passage timings from a single dune-cult. The cult has just cut it off over a blood-grievance, and a season's caravans now have no way to know when the storm will be on their reach. The confederation needs the calendar. It could make a treaty with the cult, steal the reading, or find one of the very few other people alive who can work out a simoom's track.
 
-*The early walk.* The storm has set out weeks before its season, off its known calendar for the first time in living memory, and every timing the dune-cults sell is suddenly wrong. Trains are crossing reaches they believe are clear. The cult that keeps the calendar is in quiet panic, because a Gravesimoom that has changed its walk is a thing their scripture cannot read, and the question of why the desert's oldest clock has slipped is one no one can yet answer.
+*The early walk.* Gravesimoom has set out weeks before its season, for the first time in living memory, and every timing the dune-cults have sold is wrong. Caravans are crossing reaches they believe are clear. The cult that keeps the calendar is quietly panicking, because nothing in its scripture explains the change. Someone has to warn the caravans already on the sand, and someone has to find out why the storm moved early.
 
 <!-- author-notes -->
 GM answers / canon-coherence:
