@@ -8,7 +8,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Salomor rules Kazül from its coast, and the thing that makes him king is on his hand. The ring is Ederhi work, pulled out of the deep Jahazai two generations before his birth and bought by his family for most of what they owned. It summons. What it summons answers Salomor and answers no one else alive, and that single fact is the whole architecture of Kazül's throne. The caste laws, the glass tariffs, the trapped laborers and the comfortable nobility all rest on the plain understanding that the king can call something the kingdom cannot.
+Salomor rules Kazül from its coast, and the thing that makes him king is on his hand. The ring is Ederhi work, pulled out of the deep Jahazai two generations before his birth and bought up the line of his house at the cost of most of what the house owned. It summons. What it summons answers Salomor and answers no one else alive, and that single fact is the whole architecture of Kazül's throne. The caste laws, the glass tariffs, the trapped laborers and the comfortable nobility all rest on the plain understanding that the king can call something the kingdom cannot.
 
 He did not inherit the ring so much as the ring accepted him. The story the court tells is that Salomor's father held it for thirty years and it never once answered him, and that it woke the first time his son touched it. Whether that is true or throne-flattery, the king has never said. He wears it constantly. He summons rarely, and in public almost never, which the canny read as economy and the fearful read as restraint.
 
