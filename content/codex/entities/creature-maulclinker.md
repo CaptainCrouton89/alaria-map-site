@@ -2,7 +2,7 @@
 id: "creature-maulclinker"
 name: "Maulclinker"
 entityType: creature
-blurb: "A failed casting cooled into its forge floor, tearing its own slag-bulk loose to strike."
+blurb: "A failed star-forge casting that lies fused to the forge floor like cold slag, then tears itself loose to attack whoever disturbs it."
 tags: ["creature", "aberration", "astral", "fire", "brute"]
 weight: standard
 atmosphere: ominous
@@ -15,17 +15,23 @@ review:
   aiWritten: false
   action: keep
 ---
-A Maulclinker is a pour that came out wrong and never stopped being wrong — star-stock that ran malformed in the mould, fused to the floor it cooled on, and kept enough of the forge-fire in it to move. It is a hunched mass of slag and half-shaped iron the size of an ox, grown lopsided around whatever the casting was meant to be, with one over-heavy arm and seams that still glow where the heat of its making never bled out. Most of the time it is part of the floor. It cools half-sunk into the casting-bed it failed in, looking like spilled slag let harden, until something disturbs it and it tears its own bulk free of the iron it has fused to, leaving a crater of itself behind, and turns the over-heavy arm on whatever woke it.
+A Maulclinker is a failed casting that kept enough of the forge's fire to move. It comes from the Celestial Forges, the abandoned works where the Vyko made the stars. The star-stock ran malformed in its mould and fused to the floor where it cooled. What came out is a hunched mass of slag and half-shaped iron the size of an ox, lopsided around whatever the casting was meant to be. One arm is far too heavy for the rest of it, and its seams still glow with the heat of the pour.
+
+Most of the time a Maulclinker lies half-sunk in the casting-bed where it failed, and it looks like spilled slag that was left to harden. When something disturbs it, it tears itself free of the iron it has fused to, leaving a crater in the bed, and swings the heavy arm at whatever woke it.
 
 ### The casting that soured
 
-The Vyko forges threw off failures the way any foundry does, and most failures are just scrap. A Maulclinker is the failure that kept the fire. When a pour went bad with the Yolus current still running hot through the casting, the heat did not drain into a cold dead lump; it stayed, banked in a mass too malformed to be anything and too charged to go cold, and over an age that trapped fire worked the slag into something with a crude will to move and a single crude drive to strike what comes near. It is kin to the worse corruption deeper in the works — the slag-horror that eats the foundry's machinery and seeds the next of its kind from its own run-off. The Maulclinker is the local soured casting: one malformed pour, bed-bound and finite, with enough resemblance to the deeper rot that a crew that has seen one will mistake the other. The mistake is dangerous in both directions.
+The Vyko forges turned out failures the way any foundry does, and most of them are scrap. A Maulclinker forms when a pour went bad while the Yolus current, the leyline fire that heated the forges, was still running through the casting. The heat never drained out. It stayed trapped in the malformed mass, and over an age it gave the slag a crude will to move and an urge to strike anything that comes near.
 
-Its drive is simple: live heat locked in malformed mass, fused to one spot and lashing out from it. The lever a crew can pull is in the fusing itself. A Maulclinker caught still has to tear free before it can fight, and the tearing costs it — a thing that knows where one lies, and strikes before it rips loose, buys a stretch of advantage it will not get once the Maulclinker is up and swinging. Find them before they find you, and a Maulclinker is a problem you start with the upper hand. Walk into one blind, in the dark, reading it as cold slag underfoot, and the floor comes up swinging.
+Deeper in the works is a worse kind of failed casting, the Drossbloom, a slag-horror that eats the foundry's machinery and grows the next of its kind from its own cooled corpse. The two look enough alike that a crew that has seen one will mistake the other. A Maulclinker is a single bad pour that stays in its bed, and once it is destroyed it is gone. A crew that takes a Drossbloom for a Maulclinker will leave the corpse where it fell, and in a forge that still holds heat another can rise from it. A crew that makes the opposite mistake will go digging through the slag for a seed that does not exist, and may wake a second Maulclinker doing it.
+
+### Fighting one
+
+A Maulclinker has to tear itself free before it can fight properly, and doing so costs it time and injures it. A crew that knows where one is lying can strike first and get in several blows while it is still stuck. That chance is gone once it is up and swinging. The glow and heat in its seams give it away to anyone who checks the slag before walking on it. A crew that crosses the bed in the dark, taking every lump for cold slag, is likely to be standing within reach when one wakes.
 
 ### Hooks
 
-*The floor that moves.* A salvage crew cutting up a failed casting-bed for its star-iron has lost two cutters to slag they swore was cold, and the foreman now refuses to let anyone work the bed until someone tells him which lumps are spoil and which are Maulclinkers waiting to tear free. The lever is reconnaissance: a way to read the live heat in the seams before a pick wakes it, and the knowledge that a struck-before-it-rises Maulclinker is half the fight of one already up. Whoever can tell cold slag from banked fire turns the bed from a graveyard into a payday.
+*The floor that moves.* A salvage crew has been cutting up a failed casting-bed for its star-iron, and it has lost two cutters to slag they swore was cold. The foreman now refuses to let anyone work the bed until someone tells him which lumps are spoil and which are Maulclinkers. The party needs a way to read the live heat in the seams before a pick wakes one. It also helps to know that a Maulclinker struck before it rises is half the fight of one already up. Once the lumps are sorted, the crew can clear the bed and get paid for the star-iron.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers): the Maulclinkers in the bed are tellable from cold spoil by the live heat banked in their seams (a glow, warmth, a faint shimmer) — the GM lever the foreman needs is exactly that recon, plus the Fused to the Floor rule (strike before it tears free for a free advantageous stretch). They are not spreading; this bed is a finite, clearable count, unlike the rot they resemble.
@@ -39,3 +45,5 @@ EDGE: cosmology/attunedTo → magic-fire (verified). One direction — this is m
 NAMING-HEAD: head -clinker (locked, B3; clinker = fused, vitrified furnace residue — exactly its substance). Grep-clean: 0 prior creature NAMES end in -clinker (clinkerswab uses it as a prefix, head -swab; substring hits elsewhere are body text).
 
 STATBLOCK: maulclinker-dnd5e-standard, CR 8, PB +3. Brute kit: Slag-Fist (+8 = str 5 + PB 3; 2d10+5 = 16 + 2d6 fire = 7), Molten Slough cone (DC 15 = 8 + PB 3 + con 4; 8d6 = 28, leaves clinging slag), Searing Body aura, Fused to the Floor (the recon lever made mechanical — speed 0 until it spends an action to tear free, taking 2d10). HP 13d10+52 = 123 (avg 123.5 → 123 within ~1; flat 52 = conMod 4 × 13). Saves str +8 (5+3), con +7 (4+3). Athletics +8 (str 5 + PB 3). Fire/poison immune (banked forge-fire). Passive 10 = 10 + wisMod 0. Statlint --strict: clean for this id.
+
+REWRITE NOTE: the body used to say the slag-horror seeds the next of its kind "from its own run-off." The Drossbloom's own page (creature-drossbloom) says a new one rises from the cooled corpse, so this page now says that and names the Drossbloom. Mentions of run-off seeding in the DEDUP note above predate the correction.
