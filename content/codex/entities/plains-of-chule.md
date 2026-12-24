@@ -12,6 +12,6 @@ relations:
 review:
   aiWritten: true
 ---
-The Plains of Chule are dry grassland between the [[2830|Spotted Forest]] in the west and the [[manual-mphaqsge-lym25|Twindle]] in the east, about a hundred miles across. The people who live here are the Chule, who herd cattle and follow several chiefs. Rain sinks quickly into the thin soil, and the few streams are small.
+The Plains of Chule are dry grassland about a hundred miles across, between the [[2830|Spotted Forest]] in the west and the [[manual-mphaqsge-lym25|Twindle]] in the east. The Chule herd cattle here. In the wet months the herds spread out over the whole plain. When the grass dries, the eastern herds move to the banks of the Twindle, and the western herds go to the springs at the edge of the Spotted Forest.
 
-In the wet months the herds spread out over the whole plain. When the grass dries, the eastern herds move to the banks of the Twindle, and the western herds go to the springs at the edge of the Spotted Forest. Those springs are fed by water from under the plains, so the Chule claim them, and the Husakas of the desert claim them too. The herders keep their cattle well away from [[2862|Aglip Scha]], where a plague emptied the village three hundred years ago.
+Those springs are fed by water from under the plains, so the Chule claim them, and the Husakas of the desert claim them too. The herders keep their cattle well away from [[2862|Aglip Scha]], where a plague emptied the village three hundred years ago.
