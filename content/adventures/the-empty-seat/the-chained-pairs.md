@@ -12,7 +12,7 @@ Greenreach 22 to 24, 3376 SD. The place is [[3761|Mpehi]], and the bout is in th
 
 The first question is settled. Either Valdrossi guards are getting ready to stand on Awobiso's wharves, or Caterina's people are keeping them. Everybody in Mpehi knows the result, and they know the name the crowd gave the players in Kokotintin.
 
-On the 23rd, while the players are at sea, the debt grows. The table shows each paper if the players have paid nothing. Caterina and the Gattorini take off whatever they have been paid. The Valdrossi office gives a receipt and takes nothing off, so its paper says 280 marks even if the players handed over every purse.
+On the 23rd, while the players are at sea, the debt grows. The table shows each paper if the players have paid nothing. If they refused to fight in evening 3, add 40 marks. Caterina and the Gattorini take off whatever they have been paid. The Valdrossi office gives a receipt and takes nothing off, so its paper says 280 marks even if the players handed over every purse.
 
 | Who holds the paper | What it stood at at the start | What it says on the 24th, if nothing has been paid |
 |---|---|---|
@@ -28,7 +28,7 @@ The holder of the paper chooses the players' side:
 - Caterina: they fight for the Marrovini.
 - Gattorini: they fight for the Gattorini.
 
-If the players spent the days since evening 3 in Hik, they were back in Kokotintin on the 19th. Nothing in this chapter depends on that journey.
+If the players spent the days since evening 3 in Hik, they were back in Kokotintin on the 19th. If they asked Donna Seraveth what they would face here, and practiced for it on the ship, each of them wins the first exchange in the bout. Nothing else in this chapter depends on that journey.
 
 ## Who wants what
 
@@ -53,7 +53,9 @@ Fighters for both sides leave Kokotintin on the same ship at dawn on the 22nd. I
 - "She only does it to people who bore her. Lying down early bores her. So does begging."
 - "She has never refused the same fighter twice in one bout. If it happens to you, stand up, do one thing she hasn't seen, and lie down again."
 
-Nello hears this and is quiet for most of the voyage. Tarz'ik hauls ropes with the crew because she cannot sit still on a ship. She will answer any question about sailing at length and any question about herself in one sentence. If they ask what she wants, she takes a folded paper out of her boot and lets them read it. It is an offer to Caterina Marrovini for an unfinished hull, and nobody has delivered it.
+If they refused her letter to the bank in evening 3, she offers it once more before they go on board.
+
+Nello hears what she says about yielding and is quiet for most of the voyage. Tarz'ik hauls ropes with the crew because she cannot sit still on a ship. She will answer any question about sailing at length and any question about herself in one sentence. If they ask what she wants, she takes a folded paper out of her boot and lets them read it. It is an offer to Caterina Marrovini for an unfinished hull, and nobody has delivered it.
 
 ```read-aloud
 It is raining when you come in. The harbor is small, and a chain as thick as a man's leg hangs across half of its mouth. The city behind it is black stone, and every dome and doorframe is covered in gold. Four people in gold masks are standing on the quay. They do not call out. One of them points at you, one after another, and then points up the street.
@@ -86,7 +88,7 @@ A smith fits each fighter with an iron cuff and shows them the chain. It is abou
 
 Tally sits at the edge of the walk with a knotted cord running through its four hands. This is how it keeps its count of every blow struck in the four arenas since the Blood Pact. It was in Mpehi on the 14th, when the players fought on the flooded floor, and so the number for that day is missing. It has already asked Tarz'ik, who said "Enough," and Nello, who had his eyes shut.
 
-It asks two of the characters, one at a time and out of each other's hearing, how many blows were struck in their bout. It accepts a number only if both give the same one, and it does not tell them so. Have the two players write their numbers down apart from each other. If both of them counted through the bout as you played it, treat the numbers as the same even when they differ by a few, because the characters were there.
+It asks two of the characters, one at a time and out of each other's hearing, how many blows were struck in their bout. It accepts a number only if both give the same one, and it does not tell them so. Have the two players write their numbers down apart from each other. If both of them counted through the bout as you played it, treat the numbers as the same even when they differ by a few, because the characters were there. If nobody kept a count, the true number is 47.
 
 - **If they work it out honestly**, Tally ties a knot and becomes a friend. It feels no affection for them. It has a use for them now, and it will go out of its way to keep them available. In return it answers one question about any bout in its count. If they ask about [[person-lucilla-galli|Lucilla Galli]], it says that most of her wins are about a third short of blows, and that a bout runs short when somebody has been paid to lose it.
 - **If they guess and the guesses differ**, it says so and stays neutral. They can try again after the bout on the 24th with an accurate number for one of the pairs it could not see.
@@ -132,7 +134,7 @@ Fosco reads on to the end. Most of the money was lent in 3368 SD. Don Jacopo pay
 
 She stands under the arch until the crowd has gone in, reading over what she wrote. She will talk to the players whichever side they are on. If they have met her already, or she holds their paper, she knows their names and how they fought.
 
-She wants to know what sort of people are about to decide this. She asks one question: "If you win this for me, what will you say it was about?" Any honest answer is good enough. She dislikes being told what she would like to hear.
+She wants to know what sort of people are about to decide this. She asks one question: "If you win this for me, what will you say it was about?" Any honest answer is good enough. She dislikes being told what she would like to hear. If they fought for her on the 14th and lost on purpose, Falier has told her. She is polite, and she does not ask them to promise anything.
 
 What she will say if asked:
 
