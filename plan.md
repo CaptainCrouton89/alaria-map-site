@@ -1,0 +1,14 @@
+# Plan for aknimchuk
+- passage-of-hacul (Passage of Hagül), 45w: ships keep to the Aknimchuk side, because the Valkyries kill people who land on the Forbidden Coast
+- peyolean-peninsula, 45w: walruses on its bay-side beaches, beside the water that Smokey Bay keeps open
+- scheyolonae, 40w: ash from the volcanoes greys the snow in the south; clean snow for drinking lies farther north
+- talcanaeniak, 50w: hills on the one part of the Northern Isles joined to the mainland by land, over a neck beside Soya Grei
+- iceburn-lakes, 55w: alchemists' collectors fill flasks at the southern lakes, away from Salamander Cave
+- smokey-bay, 50w: the smoke is steam; crews beach ships on the warm black sand and scrape the hulls
+- iron-strait, 45w: the wind fails at the end that meets the Whispering Sea, so crews row
+- moon-dog, 45w: named for the bright spots beside the moon, made by ice crystals in still air
+- ocean-of-azuros, 90w: which coasts it touches; ice north of Aknimchuk never opens, so ships go by the Passage of Hagül
+- potalaptuk, 100w: Bzulakar's island; empty shore, permission, visitors tire and heal slowly
+- friursus, 45w: flat snow beside frozen sea; a ridge of ice broken by the tide marks the shore
+- soki, 45w: no wind, so tracks in the snow stay for months
+- mgryllis, 55w: whalers' station of stone huts, left after the ice stayed shut two summers
