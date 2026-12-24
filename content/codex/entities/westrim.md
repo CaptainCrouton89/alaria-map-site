@@ -19,7 +19,7 @@ review:
   action: keep
   notes: "Rich, specific content for Husakas (scorpion riders, memory curse), Mueras (merchant-king oligarchy, Corpse Bay), Atriik (city-state confederation). Has TODO placeholders for Political Climate and thematic sections but substantial real lore. Distinctive details earned."
 ---
-Westrim is the northwestern quadrant of Rimihuica. Most of its interior is a desert, the Dunes of Kunagi, with the Eronia Range along its northern edge and the Ishnit Jungles along its southern one. Scorpion riders live in the southwest of the desert. Mueras lies on the western coast and Atriik in the southwest. Enapay is at the edge of the jungle.
+Westrim is the northwestern quadrant of Rimihuica. Most of its interior is a desert, the Dunes of Kunagi, with the Eronia Range along its northern edge and the Ishnit Jungles along its southern one. Scorpion riders live in the southeast of the desert. Mueras lies on the western coast and Atriik in the southwest. Enapay is at the edge of the jungle.
 
 ### Geography
 
@@ -43,7 +43,7 @@ Everyone in the Ishnit fears Ekomorn, a rift that goes down to the center of the
 
 #### Husakas
 
-Husakas is the southwestern part of the Dunes of Kunagi. Anyone who drinks from its cursed streams permanently loses every memory of their own life. The clans who live here, also called the Husakas, ride giant scorpions and have built their customs around protecting what they remember. They call people who have lost their memories to the water the Twice-Born.
+Husakas is the southeastern part of the Dunes of Kunagi. Anyone who drinks from its cursed streams permanently loses every memory of their own life. The clans who live here, also called the Husakas, ride giant scorpions and have built their customs around protecting what they remember. They call people who have lost their memories to the water the Twice-Born.
 
 #### House of the Scorpion
 
@@ -55,7 +55,7 @@ Gyerekas is a range of fossil reef hills on the southern boundary of Husakas, ma
 
 #### Spotted Forest
 
-The Spotted Forest is a scatter of oases where the Dunes give way to savanna, each one a patch of trees fed by an underground spring. Its people, the Spotted Ones, are of mixed Husakas and Chule descent. They act as go-betweens for the desert clans and the Chule herders of the grassland. Both of those peoples claim the oases, and tension over them is rising.
+The Spotted Forest is a scatter of oases where the Dunes give way to savanna, each one a patch of trees fed by an underground spring. Its people, the Spotted Ones, are of mixed Husakas and Chule descent. They act as go-betweens for the desert clans and the Chule herders of the grassland. Both of those peoples claim the oases. A new Chule chief named Ombaka has begun to talk about reclaiming them, and two Husakas clans have moved more riders to the western oases in response.
 
 ### Mueras
 
@@ -83,17 +83,20 @@ Enapay is the monarchy of the Dwelyn, who have lived in the Green Wilds at the e
 
 Enapay claims all of the Green Wilds but controls only the land around its settlements and patrol routes. Its heartland lies along the Ishtar River. The capital, Lise, stands at the river's delta, and Surrey Mahaila's lair, the Dragon's Roost, is built into a colossal tree there.
 
-The eastern territories, called the Green Marches, are contested with the East Naruaghin, and the frontier settlements there are vulnerable. The two sides also fight over the border crossing at Ishtar Ford.
+The East Naruaghin live to the west, and the two sides fight hardest over the border crossing at Ishtar Ford. Naruaghin raiders also reach Enapay's eastern territories, called the Green Marches, where the frontier settlements are vulnerable.
 
-Enapay has no coastline. The Gulf of Norag is thirty miles south of Lise, but Naruaghin tribes and cursed waters block the way to it. All trade moves overland or upriver.
+Enapay has very little use of the sea. The Ishtar reaches the Gulf of Norag at Inteus, about fifty miles southwest of Lise, but Naruaghin raiders and cursed waters keep ships away. Almost all trade moves overland or along the river above Lise.
 
 <!-- author-notes -->
 Facts changed in the prose pass, to agree with the member pages:
 
 - Sal'emri Bay was described as "Tarkhon trading enclaves". sal-emri-bay.md and al-khamilah.md make the settlements Kuran.
-- Milreun Palace was described as "time-warped". milreun-palace.md says this Milreun shows no time distortion, and milras-forest.md says time flows normally in the forest. atriik.md still calls the palace time-distorting.
+- Milreun Palace was described as "time-warped". milreun-palace.md says this Milreun shows no time distortion, and milras-forest.md says time flows normally in the forest.
 - The Dragon's Roost was "near Lise". lise.md and creature-surrey-mahaila.md put it in the city.
 - Emyrron the Vile was listed as a dragon of Westrim. emyrron-the-vile.md puts it in the Mighty Mountains, within Old Tolaria, and innerrim.md lists it too, so the entry was removed here.
 
 Empty headings removed, still to be written: Political Climate, What Makes It Interesting, What Will Go Wrong, Juda's Perch, Mount Kthaki. Neither place has a page under that name. jun-a-s-perch.md (Juña's Perch, in the Innerrim) may be the same place as Juda's Perch.
 - `dunes-of-kunagi.md` limits the claim about water to the interior, and `benshu-s-promise.md` requires just one correct answer. In `husakas.md` the streams take personal memories, not skills or general knowledge, and the Weeping Wells supply safe water.
+- Husakas is in the southeast of the Dunes on the painted map. It was described as southwestern.
+- The East Naruaghin are west of Lise on the painted map, and Inteus stands on the Gulf of Norag about 50 miles southwest of the city. Enapay was described as having no coastline, with the Gulf 30 miles south.
+- The present dispute over the Spotted Forest is the one in `spotted-forest.md`.

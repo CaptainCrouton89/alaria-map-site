@@ -71,8 +71,23 @@ The reddish dust has alchemical properties. Used properly, it strengthens fire m
 House Velani pays the collectors to tend the screens that catch the dust and the vessels that store it. They work alone for weeks at a time. Even by plateau standards they are an odd lot. The isolation drives some mad. Others find peace in it.
 
 <!-- author-notes -->
-- The two explanations of the dead wind zones (Kasper's curse, or something centuries older) were credited to unnamed scholars. They are now credited to the plateau's guides. Which one is true is not settled.
-- What the dustwalker is has not been settled either.
+- The two explanations of the dead wind zones (Kasper's curse, or something centuries older) were credited to unnamed scholars. They are now credited to the plateau's guides.
 - The name "the commons" applies to the Mueras Highlands as a whole, including the hills at the edge of the plateau. The Highlands are unclaimed, but `mueras.md` also lists the Beak as unclaimed.
 - The map puts the Highlands northwest of the plateau and Grimreach east of it. The Southern Passage still leads toward Grimreach from the Beak.
 - The two explanations for the voices both had merit in the original. This page and `mueras.md` distinguish the sound of wind in eroded rock from the whispers of the dead of Kaspion.
+
+Possible answers: what is the dustwalker?
+
+It is a great cat, of a kind that once hunted across the whole plateau and is now down to a few animals. It hunts under cover of blowing dust, so nobody gets a clear look at it, and the dust that cakes its coat changes its color from one sighting to the next. It takes the offerings because they are meat. If the offerings stop, it starts on the pack animals at the way stations.
+
+It is a Sharabha, one of the lion people of Byonowidi, living here in exile. Some witnesses saw a lion's head and others saw a person, and both were right. The exile crawls up to the offerings to stay out of sight, and the clawed handprints look like the tracks of a large cat. A careful tracker will find the marks of human heels behind them. The exile lives on the offerings and will not come near a caravan that might carry word home. A party that leaves a message with the food may get an answer. The exile knows every spring at the plateau's edges.
+
+The tracks are made by dust collectors of House Velani who went mad during their weeks alone. They wear cat hides, tie carved paws to their feet, and take the offerings to eat. There are five or six of them, which is why the descriptions differ. House Velani knows, and says nothing because the legend keeps thieves away from its dust screens.
+
+Possible answers: what haunts the dead wind zones?
+
+Kasper's death-curse drifted inland and settled in the valleys, as many guides believe. It is weaker here than in Kaspion, but it still kills some of the people who sleep in it, by stopping their hearts. It catches their spirits as they die and carries them to Kaspion, where it holds them with the rest of the dead that people call ghosts. Someone looking for a lost caravan could find its crew there and ask them what happened.
+
+A people older than any record of the plateau died in these valleys, sheltering from a dust storm that lasted for weeks, and they were never buried. Their bones lie under a few feet of dust. The nightmares are their last days, and the sounds are the calls they made to each other in the dark. Sleepers who do not wake have died of thirst with water beside them. Burying the bones of one valley ends the haunting in that valley.
+
+The First Dark is the current that draws the shadows of the dead down into Malstaris, and it runs slow in these valleys. Shadows of people and animals that die here stay for months instead of leaving. They are too thin to be seen, but a sleeper feels them watching. If enough of them gather, they pull at a sleeper's own shadow so hard that the threads holding both soul and shadow snap, and the sleeper dies without a mark. A new death makes a zone more dangerous, so a massacre in one of the valleys could make the shadows stand up and walk.

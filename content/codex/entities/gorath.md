@@ -31,7 +31,7 @@ This is not wilderness in the classical sense. Much of Gorath is claimed, mapped
 Gorath occupies the southeastern portion of Rimihuica's mainland, bounded by:
 - **North**: The Myjornis Mountains and the highland frontier
 - **West**: The Moon Wilds and the open water leading to the Western Isles
-- **South**: The Divinity Passage and the Sea of Selegos, beyond which lies Pesalolo
+- **South**: The Divinity Passage and the Sea of Selagos, beyond which lies Pesalolo
 - **East**: The Deserted Hills and contested borderlands with Nashua
 
 The terrain divides roughly into three zones: the river corridors (settled, economically productive), the hill country (partially tamed, resource-rich), and the deep jungle (wild, dangerous, and largely unexplored).
@@ -73,3 +73,6 @@ Jungles of Titania fill the heart of Gorath between the Lucenia and Droaz, the e
 Between the river corridors and fortress-cities stretches the jungle. Hundreds of miles of it, never cleared, home to creatures that have never seen a human and pathways that exist only in the memories of those who've walked them. Travel through the deep jungle is measured in weeks, not days. Trails exist but require constant maintenance against the vegetation's relentless advance; most Gorathi never venture more than a day's walk from the rivers.
 
 The jungle sustains Gorath: its timber, its exotic resources, its very identity as a people who conquered the unconquerable. But the jungle also defines Gorath's limits. The empire can claim six hundred miles of canopy. Actually controlling it remains another matter entirely.
+
+<!-- author-notes -->
+- Sea of Selagos was misspelled Selegos.

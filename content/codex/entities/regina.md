@@ -24,7 +24,7 @@ Regina grew organically around its harbor rather than following any planned desi
 
 Wealthier neighborhoods climb the slopes behind the waterfront, arranged roughly by age and status. The twelve Family compounds form a loose ring around the palace—each a walled estate containing the main residence, offices, and quarters for household staff and guards. Beyond them, prosperous merchant homes give way to artisan quarters and eventually to workers' housing on the city's outskirts.
 
-The city has no walls. Like Bonnetaz, Regina relies on water for defense—though here the calculation is maritime rather than environmental. Enemy fleets would need to enter the harbor to threaten the city, and Ethadian defenses focus on the harbor approaches.
+The city has no walls. Bonnetaz, across the channel, is protected by open salt flats that kill an army before it arrives. Regina is protected by the sea. Enemy fleets would need to enter the harbor to threaten the city, and Ethadian defenses focus on the harbor approaches.
 
 #### Architecture
 
@@ -59,3 +59,6 @@ This internal competition has external implications. Each major foreign power ha
 Queen Morvena has maintained balance for three decades. When she dies, that balance will be tested.
 
 ---
+
+<!-- author-notes -->
+- Bonnetaz was said to rely on water for defense. `bonnetaz.md` says it relies on the open salt around it.

@@ -12,7 +12,7 @@ relations:
   - { rel: spatial, kind: within, target: "manual-mpjrcf71-enapy" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwelyn" }
 ---
-The capital of Enapay and seat of the Dragonbound Queen. Lise sprawls where the Ishtar River delta meets the Green Wilds, a city built to accommodate both its Dwelyn inhabitants and their ancient dragon protector.
+The capital of Enapay and seat of the Dragonbound Queen. Lise sprawls at the head of the Ishtar River delta, where the river leaves the denser jungle of the Green Wilds, a city built to accommodate both its Dwelyn inhabitants and their ancient dragon protector.
 
 #### Character
 
@@ -30,7 +30,7 @@ Above it all, visible from anywhere in the city, rises the Dragon's Roost, a col
 
 **The Stilts**: Ground-level Lise, where common Dwelyn live in raised houses connected by boardwalks. The area floods regularly, and residents have adapted. Everything of value stays above high-water mark. Warriors train here, children play in the shallows, and the business of daily life continues despite the mud.
 
-**The Warrior's Rest**: A semi-permanent encampment on Lise's eastern edge, where warriors gather before departing for the front. Not technically part of the city, but always present. The camp grows and shrinks with the war's intensity.
+**The Warrior's Rest**: A semi-permanent encampment on Lise's western edge, where warriors gather before departing for the front against the East Naruaghin. Not technically part of the city, but always present. The camp grows and shrinks with the war's intensity.
 
 #### The Dragon's Roost
 
@@ -62,8 +62,13 @@ Some residents have begun experiencing symptoms: troubled sleep, inexplicable sa
 
 #### Getting There
 
-**By River**: The Ishtar flows from the jungle interior to the Gulf of Norag. Most traders approach from upstream, following established routes from other Westrim settlements. The journey downstream from Lise leads to Naruaghin territory and the cursed coast. Not recommended.
+**By River**: The Ishtar flows from the jungle interior to the Gulf of Norag. Most traders approach from upstream, following established routes from other Westrim settlements. Downstream from Lise, the river passes a string of smaller towns and reaches the gulf at Inteus, about fifty miles to the southwest. Naruaghin raiders watch that stretch and the coastal waters are cursed, so few ships ever put in there. Not recommended.
 
-**By Land**: Jungle trails connect Lise to other Dwelyn settlements in the Green Wilds. These paths are maintained and relatively safe, but outsiders require guides. The trails leading east, toward Naruaghin territory, are watched by both sides and should be avoided.
+**By Land**: Jungle trails connect Lise to other Dwelyn settlements in the Green Wilds. These paths are maintained and relatively safe, but outsiders require guides. The trails leading west, toward Naruaghin territory, are watched by both sides and should be avoided. East of the city, raiders also reach the Green Marches.
 
 **By Air**: Surrey Mahaila once welcomed visitors who arrived by flying mount or spell. Now she responds to aerial approach with territorial aggression. The sickness has made her paranoid. Approach by air at your own risk.
+
+<!-- author-notes -->
+- The front and the Warrior's Rest are west of the city, because the painted map puts the East Naruaghin homeland west of Lise.
+- Inteus, at the mouth of the river about 50 miles southwest, is painted on the map. That it is a Dwelyn town is inferred from its place at the end of the line of Dwelyn towns.
+- The painted map labels the river past Lise "Mote". The pages call it the Ishtar.

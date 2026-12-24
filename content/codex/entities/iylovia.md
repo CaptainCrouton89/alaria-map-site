@@ -38,7 +38,7 @@ In the south, the forests thin out past Howlwood and into the Graymist region be
 
 ### The rivers
 
-The River Sorrow flows through the northwestern war zone, and its name comes from the number of people who have died in the settlements along its banks. The Gwyrdyr River is the main waterway of the west and becomes navigable at Malesi. Trade and troops both move along it when the Silzar are not raiding it.
+The River Sorrow flows through both Eros and the northwestern war zone, and its name comes from the number of people who have died in the settlements along its banks. The Gwyrdyr River is the main waterway of the west and becomes navigable at Malesi. Trade and troops both move along it when the Silzar are not raiding it.
 
 The Skleidyon River cuts through the middle of Iylovia and passes the capital, Theochori. It is the safest trade route in the country, and most of what is left of Gyv civilization depends on it.
 
@@ -97,3 +97,12 @@ Bandits are rare in the forests, since the Gyv have other ways of taking from tr
 - A Gyv who seems trustworthy may be especially good at deceiving you.
 
 The eastern trade routes are the easiest for outsiders. Merchants come and go, because the Gyv need their goods too much to drive them off. In the western war zone, both sides suspect outsiders of spying, and sometimes they are right. The central forests see the fewest concessions to visitors. The Gyv there deal by their own customs, and they will use an outsider in their schemes against each other if they can.
+
+<!-- author-notes -->
+- The River Sorrow runs through Eros as well as the war zone.
+
+Possible answers: what howls in Howlwood, and what is the arrangement?
+
+The howling comes from Ulvsjael exiles. The Ulvskyn drive out people who refuse to grow, and over the years a few dozen of them have settled in the southern woods. The local Gyv let them stay in return for guarding the forest's borders. In wolf form the exiles howl to each other at night to mark where strangers are. The Gyv say that there are no wolves in Howlwood because the Ulvsjael asked them to, and they avoid the next question because the honest answer would bring hunters. The exiles are hard to manipulate while they are wolves, so the Gyv have had to keep their side of the bargain.
+
+The howling comes from Gyv. In some families the gift for planting thoughts breaks, usually after years of heavy use, and the person can say only one thing. They repeat a single warning, "they are coming for you," drawn out so long that from a distance it sounds like a howl. The gift still works through the words. Anyone who listens for a minute and fails to resist the suggestion begins to believe that they are being hunted. Their relatives bring them to Howlwood, build them shelters, and leave food at the same stones each week. The arrangement is that the howlers stay in the woods and the villages never say who they are. The families hide it because every Gyv who uses the gift would learn that it can happen to them.
