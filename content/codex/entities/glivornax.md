@@ -41,7 +41,7 @@ Hedroscobb forges a metal the rest of the Wildwood cannot, and the forging depen
 
 #### The Water War
 
-To the east the quarrel turns on the healing water rather than the algae. Tarn's spirit-warriors hold the river-mouth and call Plenjorn's shallows sacred. The Glivornaxi guard those same shallows and call the Tarni trespassers on water that was theirs to keep before Tarn was a name. The fighting gathers on the Contested Shore, the stretch of swamp both states claim outright; Tarn's side of it, and the spirit-warriors who hold it, are set down in Tarn's own entry. It is a slower war than the one to the south. The Tarni are hard to kill one at a time, the Glivornaxi know the water better, and so the Contested Shore changes hands by the reed-bed and never by the mile.
+To the east the quarrel turns on the healing water rather than the algae. Tarn's spirit-warriors hold the river-mouth and call Plenjorn's shallows sacred. The Glivornaxi guard those same shallows and call the Tarni trespassers on water that was theirs to keep before Tarn was a name. The fighting gathers on the Contested Shore, the stretch of swamp between Glivornaxi Lymajeln and Tarni Jurjak that both states claim outright; Tarn's side of it, and the spirit-warriors who hold it, are set down in Tarn's own entry. It is a slower war than the one to the south. The Tarni are hard to kill one at a time, the Glivornaxi know the water better, and so the Contested Shore changes hands by the reed-bed and never by the mile.
 
 #### Why neither war ends
 
@@ -58,5 +58,5 @@ The "run of bad luck" is engineered. Vogenfeld's dwarves — specifically the Ka
 
 Coined names (collision-checked clean against content/codex/entities/): Vrukmorn (seat of Glivornax, orc consonant-mass place name) and Khravuni (Glivornaxi spear-elder, personal -ni terminal).
 
-Changed fact: Vrukmorn stands where the Tolkarsus leaves the swamp, in the west. On the painted map the river enters from the east, and Tarn holds that end.
+Changed facts: Vrukmorn stands where the Tolkarsus leaves the swamp, in the west. On the painted map the river enters from the east, and Tarn holds that end. Lymajeln, Ketriskarl and Fysak are in Glivornax. Their pages used to put them in Tarn.
 <!-- /author-notes -->

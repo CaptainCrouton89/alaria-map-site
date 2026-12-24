@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L5253"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-The West Tolkarsus is a major tributary of the Grand Tolkarsus. It rises at the eastern foot of the Desendrum range, curves around the Homdrum Hills and crosses the open grassland north of Pystinwood to join the larger river, which eventually reaches the Grieb Lakes and Plenjorn Swamp.
+The West Tolkarsus is a major tributary of the Grand Tolkarsus. It rises at the eastern foot of the Desendrum range, curves around the Homdrum Hills and crosses the open grassland north of Pystinwood to join the larger river, which eventually reaches Plenjorn Swamp and Cykravikus Lake.
 
 #### Course
 
@@ -47,3 +47,4 @@ The West Tolkarsus connects the northern Westwilds to the orc states in the sout
 <!-- author-notes -->
 - The course follows the painted map. The page used to start the river north of the Grelli Hills and run it southeast through the Homdrum Hills.
 - Pystinwood is painted 50 to 80 miles south of the river, with no stream between them. The page used to have streams from the forest that sweetened the water and flavored the fish.
+- The Grand Tolkarsus goes on to Plenjorn Swamp and Cykravikus Lake, as painted. The page used to say it reached the Grieb Lakes.

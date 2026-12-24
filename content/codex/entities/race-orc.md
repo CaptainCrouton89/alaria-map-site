@@ -67,7 +67,7 @@ Rather than dying when you reach hitpoints equal to your negative maximum, you i
 
 ### Uihonaii (Wooden Men) — Tree-Soul Bond
 **Major ability.**
-You may spend 1 hour to transform into a tree. While in tree form, you are immobile but gain +10 defense, and gain tremorsense out to 100 feet. You may use this ability again to spend an hour transforming back. If you die, you may choose to become a tree permanently, allowing for potential future rebirth.
+You may spend 1 hour to transform into a tree. While in tree form, you are immobile but gain +10 defense, and gain tremorsense out to 100 feet. You may use this ability again to spend an hour transforming back. You can do this on any ground. If you die, your body takes root and becomes a tree only if it is buried in the sacred soil of your homeland. This ability cannot turn that tree back, but you may one day be reborn from it.
 
 ### Shazuihni (Boar Rider) — Boar Bond
 **Passive ability.**
@@ -105,6 +105,6 @@ Your body has adapted to bearing tremendous weight as an act of worship. You tre
 
 <!-- author-notes -->
 
-Changed fact: the Uihonaii are the exception to the usual orc lifespan, as their own page says.
+Changed facts: the Uihonaii are the exception to the usual orc lifespan, as their own page says. They can take tree form anywhere, but their dead take root only in the sacred soil of their homeland.
 
 The first orcs were made at Mount Kajiit on Pii, 1,316.5 miles from Yugurbas Dyos, as the Griebi, Uihonaii and Hedroscobbi pages also say. Yugurbas Dyos is where orcish tradition puts the start of the Long Winter.

@@ -31,7 +31,7 @@ Tarn occupies river valley territory along the middle Tolkarsus—roughly 60 mil
 
 **The Spirit Gates:** Stone pillars along the river where ancestors are said to enter the mortal world. Major ritual sites where the spirit-seers commune with the dead.
 
-**The Contested Shore:** The stretch of Plenjorn Swamp that Tarn and Glivornax both claim. Fighting happens here regularly, and it changes hands a reed-bed at a time.
+**The Contested Shore:** The stretch of Plenjorn Swamp that Tarn and Glivornax both claim, between the Tarni town of Jurjak and the Glivornaxi town of Lymajeln. Fighting happens here regularly, and it changes hands a reed-bed at a time.
 
 #### Borders
 
@@ -51,3 +51,4 @@ Tarn controls the river above Plenjorn Swamp and the eastern way into it. River 
 
 <!-- author-notes -->
 - Tarn holds the eastern river-mouth of Plenjorn Swamp and Glivornax holds the rest, matching `plenjorn-swamp` and `glivornax` (the page used to give Tarn the healing waters).
+- Of the four towns painted at the swamp, only Jurjak is in Tarn. Lymajeln, Ketriskarl and Fysak are in Glivornax.

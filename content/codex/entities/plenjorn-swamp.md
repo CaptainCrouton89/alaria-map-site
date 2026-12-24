@@ -17,10 +17,10 @@ review:
 ---
 A marshy region of the Wildwood, fed by the Grand Tolkarsus—a massive river that stretches from the Nirvanis Mountains (part of the Kharvorn range) in the northeast, flowing southwest through orcish territory, west of the Wurmspine Mountains and the Deadwalk desert, eventually reaching Cykravikus Lake. This colossal lake connects to Symonair Lake, which empties into Phyndarr Sound at the northeastern edge of the Shattered Sea.
 
-Glivornax holds the body of the swamp and its southern marshes. Tarn holds the eastern river-mouth, where the Tolkarsus comes in. The Contested Shore between them changes hands.
+Glivornax holds the body of the swamp and its southern marshes, with the towns of Lymajeln, Ketriskarl and Fysak. Tarn holds the eastern river-mouth, where the Tolkarsus comes in past the town of Jurjak. The Contested Shore lies between Jurjak and Lymajeln, which are 28 miles apart, and changes hands.
 
 Within Plenjorn Swamp, the river's waters are said to possess miraculous healing properties. Bathing in the Grand Tolkarsus can cure even the most brutal wounds and life-threatening injuries. Few people outside the Wildwood know of this power. The Glivornaxi orcs guard the swamp fiercely against outsiders, and against the Tarni, who call its shallows sacred too.
 
 <!-- author-notes -->
 
-Changed facts: control of the swamp is divided as `glivornax.md` describes it. The page used to place the whole swamp within Tarn and make the Tarni its guardians. Its parent is now the Wildwood.
+Changed facts: control of the swamp is divided as `glivornax.md` describes it. The page used to place the whole swamp within Tarn and make the Tarni its guardians. Its parent is now the Wildwood. Lymajeln, Ketriskarl and Fysak are in Glivornax and Jurjak is in Tarn.
