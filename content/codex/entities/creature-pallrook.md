@@ -7,7 +7,7 @@ tags: ["creature", "ruins", "scavenger", "flyer"]
 weight: standard
 atmosphere: nature
 relations:
-  - { rel: culture, kind: originatedIn, target: "3852", note: "endemic to the ruins of Cherruzil on the Xeltri Plateau; the city the hill giants smashed became the rookery's larder and the source of everything in its middens" }
+  - { rel: culture, kind: originatedIn, target: "3852", note: "moved into the ruins of Cherruzil on the Xeltri Plateau after hill giants broke the city a few years ago; the ruin is the rookery's larder and the source of everything in its middens" }
 role: skirmisher
 statblocks:
   - { id: pallrook-dnd5e, system: dnd5e, label: "Standard", cr: 5 }
@@ -60,4 +60,4 @@ VOICE/STRUCTURE. Standard ecological shape (definitional opener -> how it works 
 
 NAME. "Pallrook" — pall (a funeral cloth / the pall over the dead) + rook (a real carrion-corvid). The pale throat-ruff justifies the "pall" reading in-fiction. Head -rook, distinct from the batch's other heads (-ssize/-burden/-nomer/-weevil) and grep-clean across the corpus; not a reserved pattern, not one of the banned -hound/-burr/-jack/-back.
 
-PROSE PASS, FACTS CHANGED. The body used to say the middens built up "over generations" and called the attackers "the hill giants of the Xeltri Plateau". xeltri-plateau.md and triuci.md both date the raid to "a few years ago" and say the giants came from Triuci and went home without occupying the plateau, so the body now says the few years since the city fell and names Triuci. "Ogre city-state" comes from xeltri-plateau.md. The giant-band in hook 2 uses the ruin without settling there. triuci.md describes continued raids on neighboring lands and xeltri-plateau.md names giant looters at Zremmad Khag. Neither identifies the band in Cherruzil. The limits on scenting buried objects follow Carrion Sense. OPEN: the relation note still calls the bird "endemic to the ruins", which is hard to square with a ruin only a few years old; the body says only that the birds moved in.
+PROSE PASS, FACTS CHANGED. The body used to say the middens built up "over generations" and called the attackers "the hill giants of the Xeltri Plateau". xeltri-plateau.md and triuci.md both date the raid to "a few years ago" and say the giants came from Triuci and went home without occupying the plateau, so the body now says the few years since the city fell and names Triuci. "Ogre city-state" comes from xeltri-plateau.md. The giant-band in hook 2 uses the ruin without settling there. triuci.md describes continued raids on neighboring lands and xeltri-plateau.md names giant looters at Zremmad Khag. Neither identifies the band in Cherruzil. The limits on scenting buried objects follow Carrion Sense. The relation note now says the birds moved in after the city fell, as the body does.

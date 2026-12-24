@@ -32,7 +32,7 @@ traits:
   - name: "False Appearance"
     text: "While the dimsink remains motionless, it is indistinguishable from a slick of black water or a pool of deep shadow on the cave floor."
   - name: "Trail-Eater"
-    text: "The dimsink feeds on the warmth, scent, and light a passing creature leaves on stone. Any square the dimsink has occupied since the end of its last turn is wiped of such traces: until the dimsink takes a long rest or leaves the cave, creatures attempting to retrace a route through those squares (by tracking, by memory, or by Survival to navigate) do so with disadvantage, and effects that detect creatures by heat or by recent passage fail in that area."
+    text: "The dimsink feeds on the warmth, scent, and light a passing creature leaves on stone. Any square the dimsink has occupied since the end of its last turn is wiped of such traces. Creatures attempting to retrace a route through those squares (by tracking, by memory, or by Survival to navigate) do so with disadvantage, and effects that detect creatures by heat or by recent passage fail there. Stone the dimsink has only crossed recovers after 24 hours. Stone it has fed on for a week or more stays blind for a season, even if the dimsink is killed."
 actions:
   - name: "Pseudopod"
     text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 11 (2d6 + 4) bludgeoning damage plus 10 (3d6) acid damage, and the target's warmth and scent are drained as Trail-Eater (its own trail for the next minute can't be tracked or detected by heat)."

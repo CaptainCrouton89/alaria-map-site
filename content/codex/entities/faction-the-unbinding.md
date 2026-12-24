@@ -10,7 +10,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Unbinding works the same shafts that pay it. Its people haul spoil and carry water up the Jahazai Cut [[loc-the-jahazai-cut]] by day, and by night a portion of them kneel at a dry well out in the dunes and pray toward the thing their own picks are uncovering. The goal is plain and close: reach the circle in the buried hall, and cut the chained thing loose. They are certain that when it stands the green the desert lost will rise with it, and the order that bought their grandparents into the digging caste will go down into the sand it came from.
+The Unbinding works the same shafts that pay it. Its people haul spoil and carry water up the Jahazai Cut [[loc-the-jahazai-cut]], and those who can slip away walk out to a dry well in the dunes and pray at noon toward the thing their own picks are uncovering. The goal is plain and close: reach the circle in the buried hall, and cut the chained thing loose. They are certain that when it stands the green the desert lost will rise with it, and the order that bought their grandparents into the digging caste will go down into the sand it came from.
 
 They are right about the order. They are wrong about the thing.
 
@@ -41,3 +41,5 @@ The cult will reach the circle by its own road. The dry well bottoms into a cave
 - §6b: moral weight kept on the caste grievance (TRUE), not the theology. The villain is the misreading + Sahja's certainty. Lore-complication inversion (named, grounded): rule = the Unbinding is a death-cult that will doom Kazül; inversion = the grievance is just and the rank-and-file (Tesha) are dispossessed, not fanatics; recursive = Sahja is sincere, not cynical. Left unresolved (the lever): both are true at once.
 - Wikipedia model: Sahja and Tesha summarized in a clause each, interiority deferred to their own files. The half-glassed-laborer DOCTRINE (cult-level public spin + the route) lives here; Sahja's private not-looking lives in person-sahja.md.
 - Muse Qhytheryx (thematic dread, "the call answered by what was called") deliberately NOT cited by name — it is a Qipi gnome sinkhole daemon and would not belong in a Jahazai cult's mouth; the dread is carried implicitly by the "something at the bottom now" beat. Asha is the sole cited rite.
+
+CHANGED FACT: the cult prays at noon, as in the rest of this page, loc-the-dry-well.md and person-sahja.md. The opening used to say by night.

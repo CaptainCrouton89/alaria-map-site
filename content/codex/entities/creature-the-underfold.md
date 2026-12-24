@@ -2,7 +2,7 @@
 id: "creature-the-underfold"
 name: "The Underfold"
 entityType: creature
-blurb: "A lightless fungal colony with a single mind. It herds cave-beasts through the Caves of Nykthos by scent, the way a farmer herds stock."
+blurb: "A fungal colony with a single mind that herds cave-beasts by scent, the way a farmer herds stock. It grows thickest at Nykthos."
 tags: ["creature", "fungal", "cave", "plant", "leader"]
 weight: major
 atmosphere: cursed
@@ -10,12 +10,12 @@ role: leader
 statblocks:
   - { id: the-underfold-dnd5e, system: dnd5e, label: "Standard", cr: 9 }
 relations:
-  - { rel: culture, kind: originatedIn, target: "916", note: "endemic to the upper and middle galleries of the Caves of Nykthos, where the cancelled leyline starves out every rival that runs on Kethic and leaves an ecology that runs on chemistry alone" }
+  - { rel: culture, kind: originatedIn, target: "916", note: "thickest in the upper and middle galleries of the Caves of Nykthos, where the canceled leyline starves out every rival that runs on Kethic; smaller colonies live in deep caves across the continent" }
 review:
   aiWritten: false
   action: keep
 ---
-The Underfold is a single fungus that fills the galleries of a cave cut off from the leylines and farms the animals living in them. It looks like a pale web threaded through the rubble and bone-litter of a whole cave system, with no head anywhere in it. Chemical signals pass along the web, and together they make up a mind. The colony decides which animals in its reach will live and breed and which it will eat, much as a farmer decides how to thin a flock. It controls them with smell, which a blind cave-beast depends on for nearly everything it does.
+The Underfold is a fungus that fills the galleries of a deep cave and farms the animals living in them. Colonies live in caves across the continent, each with a mind of its own, and they grow thickest in the Caves of Nykthos. A colony looks like a pale web threaded through the rubble and bone-litter of a whole cave system, with no head anywhere in it. Chemical signals pass along the web, and together they make up a mind. The colony decides which animals in its reach will live and breed and which it will eat, much as a farmer decides how to thin a flock. It controls them with smell, which a blind cave-beast depends on for nearly everything it does.
 
 ### The herd it keeps
 
@@ -31,9 +31,9 @@ Pull up a stretch of the cave floor and the organism is easy to see. A mat of th
 
 The Underfold also learns. It remembers which gallery flooded last season and routes the herd around it. If a party comes in, kills its fruiting bodies and gets out alive, it remembers how they smelled, and it lays its terror-scents differently the next time that smell returns.
 
-It grows best in the Caves of Nykthos, where a void working cut the caves off from the leylines generations ago. The deep passages lack even the faint current that flows through most rock. Ordinary Kethic spells that draw on that current fail there, and flame-elementals gutter out. Creatures that feed on ambient magic cannot live there, so nothing magical competes with a fungus that runs on chemistry alone.
+It grows best in the Caves of Nykthos, where a void working cut the caves off from the leylines generations ago. The deep passages lack even the faint current that flows through most rock. Ordinary Kethic spells that draw on that current fail there, and flame-elementals gutter out. Creatures that feed on ambient magic cannot live there, so nothing magical competes with a fungus that runs on chemistry alone. In other caves a colony has to share the galleries with such creatures, and it stays smaller.
 
-The colony fills the upper and middle galleries and goes no deeper. The lowest reach belongs to the Unmade, and near it even smells stop carrying. The Underfold thinks and herds by smell, so it could do neither down there.
+At Nykthos the colony fills the upper and middle galleries and goes no deeper. The lowest reach belongs to the Unmade, and near it even smells stop carrying. The Underfold thinks and herds by smell, so it could do neither down there.
 
 ### Killing the moot
 
@@ -70,4 +70,8 @@ NAME. "The Underfold" — a fold is both a pen for herded stock AND a geological
 
 STATBLOCK (the-underfold-dnd5e, CR9, PB+4) — hand-computed: STR18(+4) DEX8(-1) CON18(+4) INT14(+2) WIS18(+4) CHA16(+3). HP 171 = 18d10+72 (18×5.5=99, +72; flat=conMod4×18=72 ✓). Saves con +8 (4+PB4), wis +8 (4+PB4). Perception +8 (wis4+PB4); passivePerception 18 (10+8). Blindsight 60, sightless beyond. Tendril attack +8 (str4+PB4). Beckoning Reek / command DC 16 = 8+PB4+wis4. CR9→PB+4, XP 5000. SRD chassis: a bespoke plant built to CR9 norms; leader features (Drive the Herd, Beckoning Reek). Lints clean to 0 (verified via report statlint --strict).
 
-The description of failed magic is limited to ordinary Kethic in the deep passages. Caves of Nykthos (916) says the ambient field is absent there but void workers experience the reverse. The fire requirement follows the original description and Colony Mind.
+The description of failed magic is limited to ordinary Kethic in the deep passages. Caves of Nykthos (916) says the ambient field is absent there but void workers experience the reverse. The fire requirement follows the original description, and the statblock now enforces it.
+
+CHANGED FACTS.
+- Colonies live in caves across the continent and grow thickest at Nykthos. The blurb and relation used to limit it to Nykthos.
+- In the statblock the moot now regrows from 0 hit points unless it has just been burned, so only fire kills it.

@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A crustgnaw is a grazer the length of a thumb, and the whole of its life is the mineral crust. It rasps that crust — the dull skin the burning rivers sweat down onto the rock, cooled and laid in layers nothing else bothers with — to powder, swallows it, and grinds a track of bare stone behind it that no grazer will touch until the crust grows back. It is the quiet bottom of the underside's food web, and it is not the grippet, which swarms the same country eating the endless fall of debris: the grippet takes what drops, the crustgnaw takes what sticks, and between the two of them the underside is kept scraped and swept. It lives upside down like everything down here, clinging to the rock against the pull that wants to drop it into the long fall, and it does nothing to defend itself. Almost everything larger eats it — searbrood graze them off the crust by the hundred, a thrallcyst will ride one toward the warm seams to die, a vaulthulk hauls them in by the thousand without noticing they were there. A crustgnaw rasps, it clings, and when its grip finally fails it falls up into the dark with no more fuss than a flake of the crust it spent its life eating.
+A crustgnaw is a grazer the length of a thumb, and the whole of its life is the mineral crust. It rasps that crust — the dull skin the burning rivers sweat down onto the rock, cooled and laid in layers nothing else bothers with — to powder, swallows it, and grinds a track of bare stone behind it that no grazer will touch until the crust grows back the next season. It is the quiet bottom of the underside's food web, and it is not the grippet, which swarms the same country eating the endless fall of debris: the grippet takes what drops, the crustgnaw takes what sticks, and between the two of them the underside is kept scraped and swept. It lives upside down like everything down here, clinging to the rock against the pull that wants to drop it into the long fall, and it does nothing to defend itself. Almost everything larger eats it — searbrood graze them off the crust by the hundred, a thrallcyst will ride one toward the warm seams to die, a vaulthulk hauls them in by the thousand without noticing they were there. A crustgnaw rasps, it clings, and when its grip finally fails it falls up into the dark with no more fuss than a flake of the crust it spent its life eating.
 
 <!-- author-notes -->
 GM answers (no in-text mystery to resolve — this is a deliberately inert footnote prey beast):
@@ -33,3 +33,6 @@ EDGE (one only, one direction; reverse computes): cosmology/inhabits -> plane-ph
 NAME: "crustgnaw" = crust (the mineral skin it eats) + gnaw (its rasping). Head -gnaw, fresh single-use (corpus 0 prior, confirmed by grep). Slug + name grep-clean. Not a reserved/retired/at-2 head. Appended to repo naming-head-ledger Wave 10.
 
 VOICE: no boldface, straight quotes, definitional opening, deliberate burstiness, no rule-of-three, no scholar hedge, no death-residue (footnote-forbidden), no "not undead" disclaimer.
+
+CHANGED FACTS.
+- Grazed rock grows a new crust by the next season. creature-vaulthulk.md depends on the same rate.

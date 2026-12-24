@@ -18,7 +18,7 @@ review:
 The vaulthulk is a hill of plated flesh that clamps itself to the underside of the slab and hangs there for years at a stretch, sometimes for decades. Gravity on the underside pulls away from the rock, toward the long fall to Malstaris, and most of what lives there spends its strength holding on. A vaulthulk hardly has to try. When it finds a rich field of mineral crust, it sets the ring of mineral holdfasts that fringes its body, clamps them to the stone, and stays.
 
 ### The hang
-A vaulthulk eats the same mineral crust the crustgnaw does and can strip a field bare in a season. The burning rivers deposit fresh layers on the bare rock, so the crust grows back. It grazes through a slow, creeping foot the size of a barge, working whatever crust lies within reach. Once in a great while it unclamps, hauls itself a hundred yards to fresh ground, and clamps down again.
+A vaulthulk eats the same mineral crust the crustgnaw does, and it strips everything within its reach in a season. In that time the burning rivers lay a fresh layer on the rock it cleared first, so it starts over on the same ground. It grazes through a slow, creeping foot the size of a barge. Once in a great while it unclamps, hauls itself a hundred yards to fresh ground, and clamps down again.
 
 Over the years its holdfasts fuse to the stone, until prying one loose brings the rock away with it. Nothing on the underside is heavy enough to shove a clamped vaulthulk off its spot, and nothing has the patience to wait for it to leave.
 
@@ -59,4 +59,4 @@ NAME: "vaulthulk" = vault (the slab vault it hangs from) + hulk (its hulking, de
 
 VOICE: opens on the COSMOLOGY (the inverted pull) — the batch's single permitted cosmology-opener, assigned here. No boldface, straight quotes, burstiness, no rule-of-three, no scholar hedge, no "not undead" line. Section order distinct from the other four (cosmology → the-hang → the-shadow → dedup → residue → hooks), and the heaviest silhouette in the batch.
 
-The crust grows back in layers deposited by the burning rivers (creature-crustgnaw.md). No rate is given. The harvesters collect pods to make seam-dust, as described in creature-blastspore.md.
+Cleared rock grows a new crust within a season, in layers deposited by the burning rivers (creature-crustgnaw.md), which is how a vaulthulk can stay clamped for decades. The harvesters collect pods to make seam-dust, as described in creature-blastspore.md.

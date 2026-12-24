@@ -46,7 +46,7 @@ Once the yoke is broken, the demon no longer has to work. The anchor still holds
 A binder can leave the anchor alone and replace the yoke with one that names a new master. The work needs generative Deoric, which means composing new statements instead of reciting fixed ones. It also needs titan-blood paste and the original statement to copy from. Even a binder who has all three will barely manage it. Done cleanly, it gives the new master a weapon. If a stroke is smudged, the yoke goes false and the demon is free.
 
 #### Send it home by severing the anchor
-Without the anchor, nothing holds the demon on Material ground, and it sinks back to Malstaris. The yoke is still written in the circle, but it only ever compelled labor and cannot keep the demon here. This is the hardest and most exact of the three cuts. The anchor is harder to find than the yoke, and a mistake while cutting it is more likely to kill. Whoever makes the cut must either read Deoric or have been taught which strokes belong to which clause.
+Without the anchor, nothing holds the demon on Material ground, and it sinks back to Malstaris. The yoke is still written in the circle, but it only ever compelled labor and cannot keep the demon here. This is the hardest and most exact of the three cuts. The anchor is harder to find than the yoke, and a mistake while cutting it is more likely to kill. Whoever makes the cut must know which strokes belong to which clause before they reach the circle, because a finished Deoric text turns to ash once anyone but its author has read it. They learn the strokes from an uncharged copy or from someone who knows them, and then recognize them on the floor.
 
 ### Why demons are rare
 Very few people can bind a demon. Mortals hold only a fragmentary reconstruction of Deoric, and in any age only a few binders can compose a true two-clause statement. The circle has to be big enough to ring the demon, and titan-bone and titan-blood are the scarcest materials in the mortal economy. The binder also spends life on the working, and holding it frays the threads that keep their own soul, spirit, and shadow together.
@@ -67,13 +67,13 @@ The word "demon" is also used for the flying demons and devils of the Stalactite
 ### Running a binding
 The cost is the ordinary Deoric price, and it is steep: blood sacrifice to power the calling-across, and thread-strain on the binder for as long as they hold the circle live. A long binding or a powerful demon can fray the threads that hold soul, spirit, and shadow together, which is the danger that wards and dismissal contingencies exist to manage. Numbers for ritual sacrifice and thread-strain are the command-tongue's; this art adds no new ledger, only the worst things to spend it on.
 
-A permanent, upkeep-free binding cannot be made by any living hand. It requires completion in absolute Deoric on titan-bone before the Blight, a window that closed an age ago. Every binding a present-day caster can attempt is live, tended, and on a clock.
+A permanent, upkeep-free binding cannot be made by any living hand. The Ederhi who knew how to finish one on titan-bone died in the Glassing and never taught it. Every binding a present-day caster can attempt is live, tended, and on a clock.
 
 The three cuts as a table the GM works against one circle:
 
 - Free (break the yoke) — a single stroke, the easiest act in any binding-hall and the catastrophe. Any panicked, hurried, or violent cut, and any botch of the other two, resolves here by default. Result: the demon is loose on Material ground, still anchored, with nothing to do but kill.
 - Re-key (rewrite the yoke) — slow, fragile, generative work needing titan-blood paste and the original statement to crib. Success names a new master; a smudge resolves as Free.
-- Banish (sever the anchor) — slower and more precise than freeing, the only clean end. Needs a Deoric-literate hand or the preserved knowledge of which strokes are the anchor. Success sinks the unmoored shadow home to Malstaris.
+- Banish (sever the anchor) — slower and more precise than freeing, the only clean end. Needs someone who already knows which strokes are the anchor and can recognize them without reading the charged text. Success sinks the unmoored shadow home to Malstaris.
 
 A bound demon is intelligent and patient; play it reading the circle for the flaw and steering events, by inches, toward the careless hand that frees it.
 
@@ -98,3 +98,7 @@ PROSE PASS, FACTS CHANGED:
 - Crossing: the page said a demon can never cross unaided and that nothing in Malstaris wants the living world. event-shadowrift.md has Malstaris natives (umbral agents, Devourers, Mind Fiends, Voids) come up on their own while a rift is open, and creature-hollower.md has one that craves the living. The body now names the Shadowrift as the exception and drops the claim about wanting.
 - Blight: the lethal step is communion. magic-the-school-of-summoning.md says the first contact is through the Psywinds, that calling and binding are Deoric, and that the Ederhi never taught the permanent craft. era-lost-ages.md makes Psywinds work lethal and spares Deoric the worst. The makers die in the Glassing, not from a claim that Deoric itself became lethal. The cult's aims and caste grievance come from faction-the-unbinding.md. The ring is cut from the binding, as in The Engine in Chains, The Towers of Ederhi.
 - Prime Engine: the page said the empire buried it. creature-the-prime-engine.md and loc-the-binding-house.md have the sand cover the hall after the Glassing, so the body says it lies buried under the desert.
+
+CHANGED FACTS:
+- Permanent bindings ended because their makers died without teaching the craft. The mechanics used to say the Blight closed the window.
+- The anchor strokes have to be learned before anyone reaches the circle, because reading a finished circle burns it (magic-deoric.md).

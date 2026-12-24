@@ -19,7 +19,7 @@ A Charnjamb is a low, plated carrion-eater that holds one snag-crack in the unde
 
 ### Why the underside feeds it
 
-On the surface a scavenger walks a circuit, because carrion is scattered and falls where it falls. The underside does not work that way. Carrion is scarce unless something catches it before the fall takes it, so the animal that survives is the one already braced in a catchpoint. A Charnjamb that has claimed a rich seam below a hunting-shelf will never want for food; whatever the slab's big killers tear loose may slam into the crack, hang from an anchor-scar, or wedge under a lip before it drops away, charred half-cured by the lava-sky heat, and the Charnjamb shears it down and packs the seam clean. It is the underside's answer to the wastes carrion-mobs that squabble over a surface kill — a fixed tenant in the crack, holding the larder before any crowd can form.
+On the surface a scavenger walks a circuit, because carrion is scattered and falls where it falls. The underside does not work that way. Carrion is scarce unless something catches it before the fall takes it, so the animal that survives is the one already braced in a catchpoint. A Charnjamb that has claimed a rich seam below a hunting-shelf will never want for food; whatever the slab's big killers tear loose may slam into the crack, hang from an anchor-scar, or wedge under a lip before it drops away, charred half-cured by the lava-sky heat, and the Charnjamb shears it down and packs the seam clean. The carrion-packs of the surface deserts squabble over a kill in the open. The Charnjamb is a fixed tenant in the crack, holding the larder before any crowd can form.
 
 ### Holding the line
 
@@ -43,11 +43,11 @@ WHY HERE (load-bearing slab integration). inhabits plane-phlethageros. Canon con
 TAGGING. Tagged ["creature","slab-underside","scavenger"] per the W10-6 seed (slab members tagged slab-underside, NOT astral/celestial-forges — that is W8's lane; NOT region-zylogmus-eternus — that is W9's lane). Matches the nullgird/nullrasp underside-family convention (scout findings §4B tagging flag).
 
 DEDUP / WHAT IT IS NOT.
-- NOT a surface Wastes scavenger (e.g. W10-2 Bonegorge by role): it does not roam a circuit; it is adapted to cling and fight in inverted gravity and tolerate lava-sky heat, and it holds ONE fixed seam.
+- NOT a surface scavenger such as the Bonegorge of Al G'hesh: it does not roam a circuit; it is adapted to cling and fight in inverted gravity and tolerate lava-sky heat, and it holds ONE fixed seam.
 - NOT a brute: stated in body — it is a soldier (holds a line, never pursues past its crack), not a rampager. Distinct from the slab megafauna brute it scavenges after.
 - NOT creature-wracksexton (a roaming, pack-gathering Iron-Gut carrion beast): the Charnjamb is solitary and territorial, a single tenant, not a crowd that gathers on a kill (contrast stated in prose: "not a crowd that gathers, but a single tenant").
 
-FOOD-WEB CROSS-REFERENCE. Cleans what the slab apex leaves — "whatever the slab's big killers leave" references the B3/W10-3 slab megafauna brute by ROLE (Vaulthulk/Slaghulk, CR10) and the under-shelf hunters. Drives off slab vermin-swarms (W10-3 Searbrood by role) and the soft-bodied fruiting things (cf. my B6 #4 Wendmold's herded dead also feed underside cleaners).
+FOOD-WEB CROSS-REFERENCE. Cleans what the slab apex leaves — "whatever the slab's big killers leave" references the B3/W10-3 slab megafauna brute by ROLE (Vaulthulk/Slaghulk, CR10) and the under-shelf hunters. Drives off slab vermin-swarms (W10-3 Searbrood by role) and the soft-bodied fruiting things.
 
 EDGE (one, one direction; reverse computes): cosmology/inhabits -> plane-phlethageros. Verified plane (scout findings §4B). Reverse NOT authored.
 

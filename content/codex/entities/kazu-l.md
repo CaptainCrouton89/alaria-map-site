@@ -23,7 +23,7 @@ A desert kingdom on the southern Middle Sea coast, ruled by King Salomor and his
 
 South of Glorin, southwest of Zintacas. The interior is the Jahazai Desert, harsh and ancient and full of buried ruins.
 
-Kazül is the second civilization to hold this coast. The first was the Ederhi, a people who built in living glass and watered the country by magic until the Glassing brought them down and the desert took back the ground they had held. Modern Kazül still works glass and works it better than anywhere in Alaria, but the art that grew the Towers of Ederhi died with them, and the trade-glass on which the kingdom's wealth rests is a mundane craft by comparison. The best of that glass still travels east to Camaran, whose anti-magic statutes bar its workshops from growing their own; the republic pays in the precision instruments no Kazüli crafter has matched, and neither side pretends the trade is warm. The one Ederhi thing that still works is on the king's hand: Salomor's summoning ring was pulled from the deep Jahazai two generations back and bought up his line at ruinous cost. It answers him alone, and Kazül's whole order of caste and tariff and throne rests on that.
+Kazül is the second civilization to hold this coast. The first was the Ederhi, a people who built in living glass and watered the country by magic until the Glassing brought them down and the desert took back the ground they had held. Modern Kazül still works glass and works it better than anywhere in Alaria, but the art that grew the Towers of Ederhi died with them, and the trade-glass on which the kingdom's wealth rests is a mundane craft by comparison. The best of that glass still travels east to Camaran, whose anti-magic statutes bar its workshops from growing their own; the republic pays in the precision instruments no Kazüli crafter has matched, and neither side pretends the trade is warm. The one Ederhi binding in royal hands is on the king's finger: Salomor's summoning ring was pulled from the deep Jahazai two generations before his birth and bought up his line at ruinous cost. It answers him alone, and Kazül's whole order of caste and tariff and throne rests on that.
 
 #### The strait toll
 
@@ -40,3 +40,8 @@ An archipelago offshore to the south, in the waters between Kazül and Okesha's 
 #### Porizzon Island
 
 An island offshore to the southwest.
+
+<!-- author-notes -->
+CHANGED FACTS:
+- The ring is the one Ederhi binding in royal hands. A second still holds, in the buried binding-house (magic-demon-binding.md).
+- The ring was found two generations before Salomor was born, as on person-salomor.md.
