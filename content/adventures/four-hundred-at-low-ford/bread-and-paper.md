@@ -13,7 +13,7 @@ The camp reaches the sea and finds 2,000 other refugees already there. A polite 
 | **Date** | 4 to 7 Lowlight, 3376 SD |
 | **Place** | [[manual-mph6lst7-r196z|Hovi]], the western harbor of [[864|Ubrik]] |
 | **Present** | The whole camp, [[person-zadrik-gradmar|Zadrik Gradmar]], his twelve guards, and the people of Hovi listed below |
-| **If the players remember the relief cart** | Its sacks carried the mark of [[manual-mphr471a-m34fc|Adnar]]: a black sheaf over three waves. If nobody remembers, [[person-stigga-rundgar|Stigga]] has kept the cart's waybill, and the same mark is stamped on it |
+| **If the players remember the relief cart** | Its sacks carried the mark of [[manual-mphr471a-m34fc|Adnar]]: a black sheaf over three waves. If nobody remembers, the camp still has some of the empty sacks, with the mark on the outside |
 | **If Vekka has told them about the deed** | They know why Zadrik wants "the Grømgar paper". If not, she tells them this evening |
 | **If Food is 0 or 1** | Orrik is close to selling. See his scene |
 | **If the killings are public** | People here have heard that dwarves' names were read out at Petra, and who arranged it. They are readier to listen to the players |
@@ -46,7 +46,7 @@ The gate is open, and a guard with a lantern counts you in. Behind the wall ther
 
 Hovi has a stone wall on its landward side, with one gate that is shut at dusk. All 2,600 people here sleep inside it, and since Bustorp fell nobody argues about that. Ragna Skelgar meets the camp at the edge of the quay with a lantern and a ring of keys. She has no food to give. She does have an empty ore shed with a sound roof, and she gives them that. "It's dusty. It's red dust, it won't hurt you. You'll look a bit cooked for a week."
 
-**Stigga reads the roll** in the doorway of the shed. When she has finished, an old man from under one of the boats asks whether she would mind writing down his family as well. By dark there is a line. Nobody has counted these people before.
+**[[person-stigga-rundgar|Stigga]] reads the roll** in the doorway of the shed. When she has finished, an old man from under one of the boats asks whether she would mind writing down his family as well. By dark there is a line. Nobody has counted these people before.
 
 Later that night Stigga writes to every harbor she can think of. She says that four hundred people need a home before midwinter, and she asks for an answer at Hovi. Two of these letters are answered in evening 8.
 
