@@ -162,7 +162,7 @@ There are four things, and the [record sheet](/adventures/the-empty-seat/record-
 
 ### The debt
 
-The players start with one paper for 240 marks, owed by all of them together. In evening 1 Caterina's agent, Menico Falier, and a Gattorini lender, Elvira Sardi, each offer to buy it. The holder decides where the players work, when they may travel and which side they take.
+The players start with one paper for 240 marks, owed by all of them together. In evening 1 Caterina's agent, Menico Falier, and a Gattorini lender, Elvira Sardi, each offer to buy it. If the players refuse the first bout, these offers come after evening 2. The holder decides where the players work, when they may travel and which side they take.
 
 | Holder | At the start | What is added |
 |---|---|---|

@@ -15,7 +15,7 @@ If the players are unhappy with an ending, let them say what their characters do
 
 *[[person-caterina-marrovini|Caterina]] has the seat, and [[person-tommasa-lanti|Tommasa's]] part in the poisoning is known.*
 
-If Don Jacopo had Tommasa drowned, Caterina has the name painted on the wall of the launching yard among the shipwrights who died at work, and nobody in the family asks her to take it down. If Tommasa is alive, Caterina judges her in front of the whole family. She does not sentence her to the pit. Tommasa is sent to the farthest of the guard towers on the western approach, for life, and she can see every ship that comes in. Caterina goes out there once a year in a small boat. Nobody knows what they say to each other.
+If Tommasa was drowned before Don Jacopo died, Caterina has the name painted on the wall of the launching yard among the shipwrights who died at work, and nobody in the family asks her to take it down. If Tommasa is alive, Caterina judges her in front of the whole family. She does not sentence her to the pit. Tommasa is sent to the farthest of the guard towers on the western approach, for life, and she can see every ship that comes in. Caterina goes out there once a year in a small boat. Nobody knows what they say to each other.
 
 Tommasa never named the two wharf bosses who helped her, Nunzia Carda and Ottavio Pesce. If the players did not catch them, both are still at work on the quay. Caterina has the list of nine names, and she has begun to ask each of them where they were on the night of the fire in 3374.
 

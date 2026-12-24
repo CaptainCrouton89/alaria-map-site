@@ -91,7 +91,7 @@ If the players do nothing, [[person-tommasa-lanti|Tommasa]] steps forward when t
 
 Use this if Caterina claims the seat. What happens depends on who knows:
 
-- **If Don Emilio knows,** because the players sold it to him or because he heard the council, he offers Caterina his silence if she stays out of the pit. She refuses. If nobody has said it in public by noon, he does.
+- **If Don Emilio knows,** because the players sold it to him or because he heard the council, he offers Caterina his silence if she stays out of the pit. She refuses, unless the players advise her to accept. If she refuses and nobody has said it in public by noon, he does. If she accepts, there is no Marrovini claimant in the bout.
 - **If he does not know, and there was no council,** some of the cousins who oppose Caterina accuse her, in front of the families, of having had her uncle killed. They have no proof.
 - **If he does not know, and the council named her,** the family knows already and says nothing before the bout.
 

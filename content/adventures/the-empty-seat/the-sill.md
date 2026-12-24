@@ -123,7 +123,7 @@ If nobody thinks of the sword, Red does, on the last evening. She is afraid to a
 <!-- lead to=the-sill-threshold type=geography via="the path beyond the post goes to the foot of the Spire" -->
 
 ```read-aloud
-The Spire has been in sight since yesterday. It is pale and perfectly smooth, and the light that hurts everywhere else does not shine off it at all. Between you and it there is a palisade that was made for ten people. There are thirty in it now, all wearing smoked glass, and all of them are looking at you.
+The Spire has been in sight since yesterday. It is pale and perfectly smooth, and the light that hurts everywhere else does not shine off it at all. Between you and it there is a small palisade with far too many people in it. There must be thirty, all wearing smoked glass, and all of them are looking at you.
 ```
 
 Captain Bice is a broad, sunburned woman who has been here for eleven months. Her orders are to let nobody pass without a license from the palazzo, and to stop anyone at all from bringing anything *down*. Nothing in them is about taking something up.
