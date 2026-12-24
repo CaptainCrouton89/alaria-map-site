@@ -2,7 +2,7 @@
 id: "creature-undermaul"
 name: "Undermaul"
 entityType: creature
-blurb: "A titan that bores through Zylogmus Eternus, closing old corridors and opening new ones. No two maps of the labyrinth agree."
+blurb: "An immense beast that bores through Zylogmus Eternus, closing old corridors and opening new ones. No two maps of the labyrinth agree."
 tags: ["creature", "zylogmus", "titan", "apex", "brute", "legendary"]
 weight: legendary
 atmosphere: dangerous
@@ -15,12 +15,12 @@ review:
   aiWritten: false
   action: keep
 ---
-The Undermaul is a titan that lives on the underside of the Material Plane. A mountain of gripping muscle, it hauls itself through Zylogmus Eternus and rearranges the labyrinth as it goes. The factions who live there say the maze keeps changing because they and the people before them have been building over each other's work for eons. Much of that is true, but Undermauls did a great deal of the remaking. Each one bores slowly through the rock on a journey that lasts years. Corridors collapse behind it, and galleries open where there was no passage before, so any map of the sector it crossed is wrong afterward. Only a handful of them live in all the thousands of miles of the labyrinth.
+The Undermaul lives on the underside of the Material Plane. The maze folk call it a titan for its size. Its blood and bones are worthless to a Deoric mage. A mountain of gripping muscle, it hauls itself through Zylogmus Eternus and rearranges the labyrinth as it goes. The factions who live there say the maze keeps changing because they and the people before them have been building over each other's work for eons. Much of that is true, but Undermauls did a great deal of the remaking. Each one bores slowly through the rock on a journey that lasts years. Corridors collapse behind it, and galleries open where there was no passage before, so any map of the sector it crossed is wrong afterward. Only a handful of them live in all the thousands of miles of the labyrinth.
 
 ### How it moves
 Weight in the labyrinth pulls unevenly, and its direction changes from hall to hall, so everything that lives there has to be ready to hold on. The Undermaul is so large that the changes hardly affect it, and it crawls along floor, wall, and ceiling alike. It drags itself forward hand over enormous hand.
 
-Where a corridor is too small, it bores through the solid stone at a pace a walking creature can almost keep up with. The tunnel it leaves is twenty feet wide. By the time anyone finds that tunnel it looks like any other corridor in the maze, and there is no record of who cut it.
+Where a corridor is too small, the Undermaul bores through solid rock, leaving a tunnel twenty feet wide. It can keep pace with a walking person for a short stretch, then spend days in one place grinding the rock away. By the time anyone finds the new tunnel it looks like any other corridor in the maze.
 
 A hauling Undermaul sends a deep tremor through the rock for miles, long before it arrives. Some factions have learned to read the tremor, and when they feel it they know their charts are about to be wrong.
 

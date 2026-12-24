@@ -12,12 +12,12 @@ statblocks:
   - { id: quirelouse-dnd5e, system: dnd5e, label: "Standard", cr: 10 }
 relations:
   - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "endemic deep-stack apex of the ink food web" }
-  - { rel: cosmology, kind: attunedTo, target: "magic-deoric", note: "its blight is degraded Deoric charge ingested from true-name records; it is no caster, only a vector" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-deoric", note: "it carries the remains of a Deoric command in the ink it swallowed" }
 review:
   aiWritten: false
   action: keep
 ---
-A quirelouse is a booklouse that has grown to the size of a hog. Ordinary booklice are the size of a fingernail and live in every roll in Zylogmus Eternus. This one found its way into the deep stacks and fed there for a century on ink, including the Deoric-charged ink of the true-name records. It now drags a translucent abdomen swollen tight with black slurry, and that slurry is the deadliest thing in the archive. Nobody summoned or cursed it into being. The clerks' grim joke is that the thing killing them is only the bookworm, finally too big.
+A quirelouse is a booklouse that has grown to the size of a hog. Ordinary booklice are the size of a fingernail and live in every roll in Zylogmus Eternus. This one found its way into the deep stacks and fed there for a century on ink, including the titan-blood ink on a scrap of a Deoric ritual. It now drags a translucent abdomen swollen tight with black slurry, and that slurry is the deadliest thing in the archive. Nobody summoned or cursed it into being. The clerks' grim joke is that the thing killing them is only the bookworm, finally too big.
 
 ### The ferment
 
@@ -27,7 +27,7 @@ Most of the animal is gut. Its legs have thinned to struts that barely carry the
 
 The quirelouse attacks by spitting a clot of slurry. The clot carries the record-blight, a rot that keeps spreading on its own after it lands. Parchment and ink turn to slime, and tanned leather slumps into wet ruin.
 
-The blight also eats the flesh of anyone who handles an infected document. The true-name records the louse fed on were written in Deoric, a magic that costs life to use. Their charge has gone bad inside the gut, and it still takes that price from whoever touches the rot. A clerk who picks up a blighted roll begins to rot as the roll does, and he passes the blight to whatever he touches next. One clot can spread through a gallery this way while the louse stays where it is. Restoration magic clears the blight from a living person if a healer reaches them in time. It does nothing for a document, and a blighted roll has to be burned.
+The blight also eats the flesh of anyone who handles an infected document. The command on the scrap cost life to write. What remains of it in the gut still takes life from whoever touches the rot. A clerk who picks up a blighted roll begins to rot as the roll does, and he passes the blight to whatever he touches next. One clot can spread through a gallery this way while the louse stays where it is. Restoration magic clears the blight from a living person if a healer reaches them in time. It does nothing for a document, and a blighted roll has to be burned.
 
 ### The apex of the stacks
 
@@ -39,17 +39,17 @@ Once the blight has eaten everything down to slime, fresh mold grows thick on th
 
 When a quirelouse claims a gallery, the rolls rot and the clerks sicken and die. Soon no one will enter, and the corridor around it empties. Once the blight is established in a gallery, only fire will cleanse the place. The whole gallery has to burn with the beast inside, and everything written there is lost.
 
-Burning it has a second cost. An invisible grid divides Zylogmus, and every month one random person in each square dies in their sleep unless someone has been burned alive in a sacrificial brazier to spare that square. A fire big enough to cleanse a gallery also puts its brazier out of use and scatters the people who tended it. The monthly deaths then resume in the squares that depended on that brazier along the path of the fire. Most corridors would rather wall the blight off than bring the deaths back, so a quirelouse gallery can sit behind seals for years.
+Burning the gallery can put the local brazier out of use and scatter the people who tend it. Every month one person in each square of the labyrinth's invisible grid dies in their sleep unless someone has been burned alive in a brazier in that square. If the only brazier goes cold, the wardens lose the power to choose who dies. Most would rather wall up the gallery. Some have been sealed for years.
 
-One registry-faction in the deep stacks wants the blight to continue. It farms quirelice and keeps them alive long enough to harvest the slurry as a weapon. A clot planted in a rival's archive rots a century of records to slime, and a clot among the rival's handlers kills them too. The blight works slowly, and the lice keep breeding.
+One registry-faction in the deep stacks wants the blight to continue. It farms quirelice and keeps them alive long enough to harvest the slurry as a weapon. A clot planted in a rival's archive rots a century of records to slime, and a clot among the rival's handlers kills them too. A roll can take hours to rot through. A clerk can die in seconds.
 
 ### Hooks
 
-*The walled gallery.* A corridor has kept a quirelouse sealed behind brick for six years, and has paid to keep it sealed. Sacrifices at the brazier two doors down spare forty squares each month, and a fire hot enough to kill the louse would put that brazier out. The party is hired to retrieve something from inside the seal. They are told before they go in that they cannot burn the gallery on the way out.
+*The walled gallery.* A corridor has kept a quirelouse sealed behind brick for six years. Forty people live near the brazier two doors down. The wardens reckon it is the only one in their square, and a fire hot enough to kill the louse would put it out. They hire the party to retrieve something from behind the seal and forbid them to burn the gallery on the way out.
 
 *Harvested.* Records are rotting in a rival corridor, in a sealed vault and in a courier's locked case. There are no quirelice in any of those places. Someone is farming the blight and sending it by courier. The party has to find the registry-faction that breeds the lice before the next clot lands somewhere that matters. Killing the lice will not make anyone forget how the weapon is made, so they also have to decide what to do about the people who know.
 
-*Cure or condemn.* A blighted gallery can finally be burned, and the party has the means and the writ to do it. The herders who feed its brazier are still down there. Burning the gallery also brings the monthly deaths back along the whole corridor the fire clears, so people will die even if the herders get out. If the party leaves the gallery alone, the blight goes on killing.
+*Cure or condemn.* A blighted gallery can finally be burned, and the party has the means and the writ to do it. The herders who feed its brazier are still down there. Even if the herders get out, the fire will leave the square without a working brazier. Next month any one of them could die in their sleep. If the party leaves the gallery alone, the blight goes on killing.
 
 *The hog in the dark.* Something the size of a hog is dragging itself through the deep galleries below an inhabited corridor. It has not spat yet. The party has a short time to deal with it before the first clot lands and the gallery starts to die. After that, the only answer left is fire.
 
@@ -60,7 +60,7 @@ WHAT IT IS — Batch 4 creature #5, the MAJOR-weight apex of the five-creature Z
 
 ROLE = artillery (spits the blight at range; slow, fragile-legged, melee is the weak fallback). Mechanically: Spit Blight (Recharge 4–6, 60 ft, 10-ft sphere, 6d8 necrotic + contagion + blighted ground); Record-Blight contagion trait; Blight-Gut (sprays contagion when it takes piercing/slashing — punishes melee, reinforces "shoot it from range / burn it" intent). Speed 20/20. Artillery, distinct from the four melee creatures of the batch.
 
-CLOSER (`### when a gallery goes dark`, NOT a banned beat) — established blight cleansed ONLY by fire (burn the whole gallery). But the death-grid: a gallery's squares are spared only while their brazier is fed; burning the gallery cooks the brazier cold and resumes the monthly deaths along the fire's path. Kill the blight and you condemn the square. This is a moral lever, not a resolution beat.
+CLOSER (`### when a gallery goes dark`, NOT a banned beat) — established blight cleansed ONLY by fire (burn the whole gallery). But the death-grid: one burning spares the square where the brazier stands. If the only brazier there goes out, the grid chooses who dies instead of the wardens. This is a moral lever, not a resolution beat.
 
 LORE-COMPLICATION (set a rule, invert it, leave unresolved) — RULE: burn the blight. INVERSION: a registry-faction farms quirelice to harvest the blight as an archive-poison / siege-weapon instead of burning them. Grounded, named (a deep-stacks registry-faction), unresolved (both true).
 
@@ -72,7 +72,7 @@ CROSS-BATCH FLAG (for reviewer / orchestrator) — concurrent Batch 6 has "The F
 
 EDGES (two — a major apex earns connectivity):
 - culture/originatedIn → region-zylogmus-eternus (verified id; endemic deep-stack apex). Reverse not authored.
-- cosmology/attunedTo → magic-deoric (VERIFIED id; magic-deoric.md exists). Justified like lacuna→magic-void: the blight IS degraded Deoric charge — ingested from the deep stacks' true-name records, leaking its life-cost through the rot, which is WHY the blight consumes living flesh. NOT a Deoric caster, does not understand names; a dumb vermin carrying degraded charge. Reverse not authored.
+- cosmology/attunedTo → magic-deoric (VERIFIED id; magic-deoric.md exists). Justified like lacuna→magic-void: the blight IS degraded Deoric charge — swallowed with the titan-blood ink of a ritual, leaking its life-cost through the rot, which is WHY the blight consumes living flesh. NOT a Deoric caster, does not understand names; a dumb vermin carrying degraded charge. Reverse not authored.
 
 NAME — "Quirelouse": quire (a gathering of leaves / the unit of the stacks) + louse (the vermin it is). Folk-name head (-louse), per the locked spread. Ledger-appended in both naming-head ledgers (Batch 4 block). Slug + name grep-clean.
 

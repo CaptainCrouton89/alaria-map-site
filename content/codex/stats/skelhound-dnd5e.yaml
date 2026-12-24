@@ -12,7 +12,7 @@ defense:
 abilities: { str: 16, dex: 18, con: 15, int: 6, wis: 14, cha: 8 }
 saves: { dex: 7, wis: 5 }
 skills: { perception: 5, stealth: 7, athletics: 6 }
-senses: { blindsight: 60, darkvision: 60, passivePerception: 15 }
+senses: { blindsight: 60, passivePerception: 15 }
 languages: ["—"]
 cr: 6
 traits:
@@ -21,7 +21,7 @@ traits:
   - name: "Wallrunner"
     text: "The pull of weight in the labyrinth is uneven and shifts from hall to hall, and the skelhound is built for it. It can climb difficult surfaces, including straight up walls and across ceilings, without an ability check, and moving along a wall or ceiling doesn't provoke opportunity attacks from creatures bound to the floor."
   - name: "Echo-Hunter"
-    text: "The skelhound is blind beyond the range of its blindsight. In the lightless corridors it runs prey by the echo of breath and footfall off the stone, and silence is no cover from it — a held breath only narrows the place it listens."
+    text: "The skelhound is blind beyond the range of its blindsight. In the lightless corridors it tracks prey by the echo of breath and footfall off the stone. It can't use its blindsight while deafened."
 actions:
   - name: "Multiattack"
     text: "The skelhound makes one Bite attack and one Raking Forelimbs attack."

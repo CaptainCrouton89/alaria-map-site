@@ -23,7 +23,7 @@ The cracks are called radiation seams, and they give the only steady heat that s
 The colony feeds on the same mineral crust that the crustgnaw rasps off the rock. It also breeds a caste of soldiers, which are larger and harder than the rest. Their only work is to boil out and mob whatever opens the seam to the cold. They are protecting the heat as much as the young, and the colony will sacrifice itself to keep the seam warm.
 
 ### How the mobbing goes
-Searbrood bite to hold on. The soldiers swarm up a leg in a gnawing mat that gets heavier by the second, until a creature that meant to step over the seam can't lift its foot to step away. The larger animals that live around the seam then have time to reach it in the dark. Most of the danger comes from being stuck there when they arrive.
+Searbrood bite to hold on. The soldiers swarm up a leg in a gnawing mat that gets heavier by the second. A traveler struggling to get clear can barely manage half their usual pace. The larger animals that live around the seam then have time to reach them in the dark.
 
 ### Neighbors and predators
 Searbrood compete with crustgnaws for the warm crust near a seam. The parasite called the thrallcyst will bore into a searbrood as readily as any other host, then steer the infested animal toward a hotter crack. The vaulthulk, a hill-sized grazer that creeps along the ground, sweeps whole colonies out of their cracks as it feeds.
@@ -32,7 +32,7 @@ Mobbing works well against the small predators of the Wastes, and a party of adv
 
 ### Hooks
 
-*The seam that won't reopen.* A salvage route runs through a warm seam-crossing that a searbrood colony has sealed. Every convoy now loses an hour and a few people peeling the vermin off boots and faces before it can cross. Burning the colony out would open the crossing, but the seam would cool, and no new colony will bother to hold a cold seam. The small life that lived on its warmth would go too, and the route has quietly depended on it.
+*The seam that won't reopen.* A salvage route runs through a warm seam-crossing that a searbrood colony has sealed. Every convoy now loses an hour and a few people peeling the vermin off boots and faces before it can cross. Burning out the colony would destroy the seal it built across the crack. With the heat escaping into the wind, the rock would cool and the crustgnaws would leave. The convoys depend on those animals for food.
 
 *The blastspore in the brood's seam.* A crew reports a warm seam held by an unusually fat, untroubled searbrood colony. A blastspore, a fungus that fires pods of choking spores, has rooted in the same crack and is fruiting hard. The searbrood graze around its base, and its spores drive off the larger animals they can't handle themselves. A party that comes expecting only vermin will walk into a spore cloud with the searbrood already on their legs.
 

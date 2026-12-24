@@ -2,7 +2,7 @@ id: undermaul-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Undermaul"
-subtitle: "Gargantuan monstrosity (titan), unaligned"
+subtitle: "Gargantuan monstrosity, unaligned"
 defense:
   ac: 18
   acSource: "natural armor"
@@ -29,7 +29,7 @@ traits:
   - name: "Rock-Gripped"
     text: "The Undermaul grips the rock and treats every surface — floor, wall, or ceiling — as solid ground. It ignores the uneven, shifting pull of the labyrinth, can't be knocked prone, and can't be moved against its will."
   - name: "Parasite-Crusted"
-    text: "Grippets, gallowstrides, and lesser scavengers ride the Undermaul's hide in their thousands, feeding on what it sheds and on what it kills. A creature that hits the Undermaul with a melee attack while within 5 feet of it is bitten by dislodged grippets, taking 3 (1d6) piercing damage."
+    text: "Millions of grippets feed on the carrion and dead skin caught in the folds of the Undermaul's hide. Gallowstrides climb aboard to hunt them. A creature that hits the Undermaul with a melee attack while within 5 feet of it is bitten by dislodged grippets, taking 3 (1d6) piercing damage."
 actions:
   - name: "Multiattack"
     text: "The Undermaul makes two attacks: one with its bite and one with its slam."

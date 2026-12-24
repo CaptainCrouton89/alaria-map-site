@@ -12,10 +12,8 @@ defense:
 abilities: { str: 21, dex: 8, con: 20, int: 3, wis: 11, cha: 5 }
 saves: { str: 8, con: 8 }
 skills: { athletics: 8, perception: 3 }
-damageImmunities:
-  - "fire"
 damageResistances:
-  - "necrotic, poison"
+  - "fire, necrotic, poison"
 conditionImmunities:
   - "frightened"
   - "exhaustion"

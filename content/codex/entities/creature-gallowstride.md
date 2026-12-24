@@ -18,7 +18,7 @@ review:
 A gallowstride is a solitary hunter that climbs the walls and ceilings of Zylogmus Eternus and kills its prey by dropping it. The labyrinth is full of open shafts and broken floors. Some end on the stone of a lower hall, far enough down to kill. Others drop straight into the abyss, the deeper dungeon under the labyrinth, and few people come back from there. The gallowstride seldom chases anything. It waits on the ceiling near a drop, hooks its prey, and throws it over the edge.
 
 ### What it looks like
-Gallowstrides are lean and long-limbed, and a hundred generations in lightless corridors have left them pale. Their hooked claws can hold to bare stone or tear another creature loose from it. The eyes are vestigial, and in some animals skin has grown over them completely. A gallowstride hunts by sound. It can hear a held breath, or the scuffle of a foot that has begun to slip.
+Gallowstrides are pale, lean and long-limbed. Their hooked claws can hold to bare stone or tear another creature loose from it. The eyes are tiny, sometimes covered by skin. A gallowstride hunts by sound. It can hear a whispered word or a boot beginning to slip.
 
 On level floor it moves in an awkward, rolling crouch. On a wall or ceiling it is graceful, and it climbs head-down or sideways with equal ease. The shifting pull of the labyrinth never shakes it loose.
 

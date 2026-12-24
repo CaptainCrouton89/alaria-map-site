@@ -26,7 +26,6 @@ conditionImmunities:
   - "frightened"
 senses:
   blindsight: 120
-  darkvision: 60
   passivePerception: 15
 cr: 6
 actions:

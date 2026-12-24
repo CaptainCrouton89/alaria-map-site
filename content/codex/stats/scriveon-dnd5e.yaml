@@ -19,7 +19,7 @@ languages: ["Common", "Deoric (administrative cant)", "any language written in t
 cr: 9
 traits:
   - name: "Body of Record"
-    text: "The scriveon's true self is its index-leaf — a single page hidden among the records it inhabits. The form encountered here is an extrusion of crawling text: when reduced to 0 hit points it collapses into loose script at no cost to the scriveon, which re-extrudes a new body within 1 day from the index-leaf. Only destroying the index-leaf ends the scriveon. The leaf is the one entry in the archive that rewrites itself when untouched; it is found by collating the records against an older true copy the scriveon never reached. The scriveon is not undead and was never alive — it cannot be turned, exorcised, or laid to rest."
+    text: "The scriveon's true self is its index-leaf — a single page hidden among the records it inhabits. The form encountered here is an extrusion of crawling text: when reduced to 0 hit points it collapses into loose script at no cost to the scriveon, which re-extrudes a new body within 1 day from the index-leaf. Only destroying the index-leaf ends the scriveon. The entry on that leaf alone keeps changing from one reading to the next; it is found by collating the records against an older true copy the scriveon never reached. The scriveon is not undead and was never alive — it cannot be turned, exorcised, or laid to rest."
   - name: "Forgery"
     text: "The scriveon can rewrite any record it has reached into. The change reads as original and lawful, as old as the ink around it, with no erasure to find and no forgery to detect by ordinary means. A debt it enters is collected by the town's own apparatus; a deed it amends transfers in good order."
   - name: "Lawful by Proxy"

@@ -46,7 +46,7 @@ Vellum strikes out an entry when a warden brings it a signed order. It can also 
 
 Their neighbors may pay for it. If a square has forty names and loses one, the wardens stop burning for it, and the next month somebody there dies in their sleep.
 
-Destroying Vellum ends every entry at once. The tellcharts stop where they stand, because they work from those entries. The wardens still know some people by sight, but they no longer have a list they can rely on, and they have to choose between burning people by guesswork and not burning anyone. There are always people who would rather have the register captured than destroyed, because it shows where everyone in that part of the labyrinth lives and what they owe.
+Destroying Vellum ends every entry and every debt in its register at once. The Distraint vanishes and the tellcharts stop where they stand. The wardens still know some people by sight, but they no longer have a list they can rely on, and they have to choose between burning people by guesswork and not burning anyone. There are always people who would rather have the register captured than destroyed, because it shows where everyone in that part of the labyrinth lives and what they owe.
 
 ### Tellcharts
 
@@ -60,7 +60,7 @@ A tellchart can tell at a glance whether a person is enrolled. Travelers buy a s
 
 ### Hooks
 
-*Thirty-nine.* A family bribed a warden to sign an order striking their son off the register, so he wouldn't be burned. They buy him a visitor's token every ten days from the same warden, who isn't allowed to sell them. It worked. It also took their square from forty names to thirty-nine, the wardens stopped burning for it, and last month a neighbor died in her sleep. The neighbors have worked out why. They want the boy enrolled again before the end of the month, and the family wants someone to find another way.
+*Thirty-nine.* A family bribed a warden to sign an order striking their son off the register, so he wouldn't be burned. They buy him a visitor's token every ten days from the same warden, who isn't allowed to sell them. It worked. It also took their square from forty names to thirty-nine, the wardens stopped burning for it, and last month a neighbor died in her sleep. The neighbors want the boy back on the register before the end of the month. If the woman who died was enrolled too, they will still be one name short. The family wants someone to find another way.
 
 *The man under the floor.* Corin Dellari has never been enrolled. He lives beneath a dye-works and moves only between a tellchart's rounds. Now the tellchart has begun stopping above him. He needs a visitor's token, a way out of the settlement, or the tellchart broken, and if it is broken Vellum will come to see why.
 
@@ -83,4 +83,4 @@ This entry takes in Tellchart, which used to be separate. Its statblock is the s
 
 *The buyer for the books:* the second group is made up of wardens from a neighboring settlement, who want the people here to come to them for protection.
 
-The Distraint goes after the person who forged or scraped off an entry, never the person whose name was struck. A signed order, even a bribed one, does not call it up.
+The Distraint goes after the person who forged or scraped off an entry only if that person is still enrolled. It cannot hunt someone whose entry is gone. A signed order, even a bribed one, does not call it up.

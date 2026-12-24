@@ -22,7 +22,7 @@ The Indenture is a ruined registry with a mind of its own. The complex has an in
 
 Anyone who steps onto the grounds is enrolled, indoors or out. The grounds take in the main building, its yards and outbuildings, and the last stretch of road inside the old boundary wall. Animals that wander in to graze are enrolled as well. A visitor's name, their trade, and whatever other particulars the place can read off them go into the intake-roll the moment they cross the boundary. From then on the Indenture knows where they stand on its grounds the way a clerk knows which drawer holds which file.
 
-The binding is Deoric, the old command-tongue, written in the form of civil paperwork. While a person's entry stays open, they cannot willingly leave. Someone who walks back toward the door they came in by ends up three halls deeper, at a sorting desk they do not remember reaching. The Indenture has re-filed them, and the desk is now their station.
+The command that binds the workers is written in Deoric on the founding roll, in ink made from titan blood. Each new entry draws a little life from the person or animal enrolled. The names on the intake-roll are in ordinary ink. A person who tries to walk out finds themselves three halls deeper, at a sorting desk they do not remember reaching. Even someone carried out by force is back inside the wall within an hour.
 
 The writ binds the person to work in the building. It leaves their true name and their spirit untouched.
 
@@ -38,11 +38,11 @@ Reducing the core to rubble leaves the Indenture dormant and everyone inside sti
 
 The keepers left the registry without a procedure for letting anyone go. The party can still secure a discharge because the Indenture insists on proper paperwork. They can draw up a manumission, a document releasing someone from service. If it meets every petty requirement and they get it stamped into the rolls, the entry closes and the door lets that person out.
 
-Ending the Indenture for good takes a campaign. Every open entry in the rolls has to be closed and everyone still filed in the stacks released, including lost parties, long-dead clerks, and travelers who were enrolled lifetimes ago and are still standing at their posts. Once there are no cases left to process, the registry goes inert. It was never alive, so it needs no funeral rite.
+Ending the Indenture for good takes a campaign. Every open entry in the rolls has to be closed and everyone still filed in the stacks released, including the animals that wandered in to graze. The dried bodies of clerks and travelers who died lifetimes ago still stand at their posts. Their entries have to be closed too. Once there are no cases left to process, the registry goes inert. It was never alive, so it needs no funeral rite.
 
 ### Hooks
 
-*The closed case.* A surveyor's company sent four people to map a ruin three weeks ago and has had no word since. The party can find them inside, alive, unhurt, and entirely unwilling to leave. They are standing at sorting desks, certain they have a shift to finish and mildly puzzled that anyone would ask. Walking them to a door does nothing, because they are three halls deep again within the hour. Getting them out means getting their entries discharged, and the only one who knows the proper form is the Indenture itself.
+*The closed case.* A surveyor's company sent four people to map a ruin three weeks ago and has had no word since. The party can find them inside, alive, unhurt, and entirely unwilling to leave. They are standing at sorting desks, certain they have a shift to finish and mildly puzzled that anyone would ask. Walking them to a door does nothing, because they are three halls deep again within the hour. Getting them out means getting their entries discharged, and nobody in the company knows what the Indenture will accept.
 
 *The improper manumission.* A scrivener who escaped the Indenture once will sell the party a forged discharge that worked for her. The form is keyed to her particulars, and the place rejects a manumission filed under the wrong name as readily as it rejects a smudge. To write one that works for themselves, the party has to understand why her paper passed. That means reading the intake-roll, which means going in.
 

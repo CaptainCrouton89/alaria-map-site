@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The fallowchronicle is a heavy, fallow-coated grazer with the shoulders of an ox, the face of a deer, and a brand burned into one haunch. When something startles a herd, the animals form ranks instead of scattering. Each one wheels to a fixed place beside its neighbors, turns its horns outward, and stands there in the order it was bred to keep.
+The fallowchronicle is a heavy, fallow-coated grazer with the shoulders of an ox, the face of a deer, and a rack of horns. Animals that once belonged to the outpost still carry a brand on one haunch. When something startles a herd, the animals form ranks instead of scattering. Each one wheels to a fixed place beside its neighbors, turns its horns outward, and stands there in the order it was bred to keep.
 
 The breed was never wild. It comes from a registry outpost run in the style of Zylogmus Eternus, the great labyrinth on the underside of the world. The keepers entered the line in their stockbook as the Fallow Chronicle. "Fallow" meant both the coat and the standing stock, and the "chronicle" was the running roll they amended at every count. They bred the animals to be easy to tally: docile under the branding iron, easily driven into numbered pens, and quick to take their assigned positions when a warden called the count. Then the outpost was abandoned and its books were lost. The herds walked out through the broken fences into the ruin-country and onto the trade roads, where they are still called fallowchronicles and still line up as if for a count.
 
@@ -39,7 +39,7 @@ An enrolled animal looks the same as it did before, but it walks the same line e
 
 *The thinned herd.* The fallowchronicles along one trade road have grown scarce and skittish. The herders blame wolves, but the kills are too clean and too few for a pack. Something is taking one beast from each muster, the way a person culls. The party has to find out what has learned the drill, and whether hunger is its only reason.
 
-*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the way out, a few of the animals stray onto the hall's grounds and stay behind. On the return leg they rejoin the herd and the count comes right, but the drover's roll now gives them names nobody chose. Every time they are driven away from the hall, they are back inside its old boundary wall within the hour. To get them clear, the party must have them discharged from the hall's rolls, which have no clause for letting anything leave. Anyone who follows the animals past the wall is enrolled too.
+*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the way out, a few of the animals stray onto the hall's grounds and stay behind. On the return leg they rejoin the herd and the count comes right, but the drover's roll now gives them names nobody chose. Every time they are driven away from the hall, they are back inside its old boundary wall within the hour. To get them clear, the party has to copy the particulars of each animal from the intake-roll onto a release and get the hall to stamp it. Anyone who follows the animals past the wall is enrolled too.
 
 <!-- author-notes -->
 GM answers / authoring record:

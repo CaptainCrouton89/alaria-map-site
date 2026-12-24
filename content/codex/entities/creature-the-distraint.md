@@ -18,13 +18,13 @@ review:
 ---
 A woman in Zylogmus Eternus was called to burn in a brazier, and she ran. Four days later something came down the corridor toward her on the ceiling. It was as big as a house, made of ledgers and hard red wax and pulled together with cord, and it was reading her name aloud.
 
-This is the Distraint. [[creature-vellum|Vellum]], the walking registry that records everyone enrolled in its part of the labyrinth, calls it up to collect a debt. It is sent after one person at a time. It carries that person to the nearest brazier and burns them.
+This is the Distraint. [[creature-vellum|Vellum]], the walking registry that records everyone enrolled in its part of the labyrinth, calls it up to collect a debt. It is sent after one person at a time. It carries that person to the nearest lit brazier and burns them.
 
 ### Who it comes for
 
 The debt is always a life, and there are three ways to owe one. Someone is called to the fire and doesn't come. Someone forges an entry in the register and Vellum finds out. Or someone scrapes an entry off Vellum's casing without a warden's signed order.
 
-It can only be sent after a person who is enrolled. Travelers from outside the labyrinth are not on the register, so the Distraint has no claim on them.
+It can only be sent after a person who is enrolled. It has no claim on an unenrolled traveler. Vellum can enroll a traveler by force.
 
 ### Being hunted
 
@@ -36,7 +36,7 @@ It doesn't try to kill the person it has come for. It grabs them and drags them,
 
 The Distraint can be broken apart, but it forms again somewhere else in the labyrinth within a few days and sets out after the same person. It goes on doing this for as long as the debt is written in the register.
 
-The debt is cleared if a life is paid. It does not have to be the debtor's own, and wealthy debtors have bought other people to burn in their place. A warden has to have that death entered in the register against the debt, or it doesn't count.
+The debtor's own death clears the debt at once. Wealthy debtors have bought other people to burn in their place. A substitute's death counts only when a warden has it entered in the register against the debt.
 
 It also ends if the debtor's entry is struck out. A warden can sign an order for that, and seldom will. Anyone who can reach Vellum with a knife can scrape the entry off, but if the person holding the knife is enrolled, the Distraint comes for them next. That is why people in the labyrinth hire outsiders to do it. Destroying Vellum ends every debt in its register, and the Distraint does not form again.
 
@@ -56,8 +56,8 @@ Run the Distraint as a chase. Breaking its body gives the party 1d4 days.
 - It ends for good when the debtor dies, when another life is paid and entered against the debt, or when the debtor's entry is struck from [[creature-vellum|Vellum]]'s register. Destroying Vellum also ends it.
 - Hiding from it does not work. Distance, barriers and people in the way do.
 - Dropping it down a shaft does not work, because it treats every surface as floor.
-- Mark the nearest brazier on the map. Seize the Owed drags its target toward it.
-- Use the lair and regional effects only near Vellum's records hall. Elsewhere, run it on its legendary actions alone.
+- Mark the nearest lit brazier on the map. Seize the Owed drags its target toward it.
+- Use the lair and regional effects only near Vellum's records hall. Elsewhere it keeps its ordinary and legendary actions.
 
 <!-- author-notes -->
 The Distraint harms bodies. It does nothing to a person's spirit after death. A person it burns dies like anyone else who is burned.

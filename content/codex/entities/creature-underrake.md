@@ -18,19 +18,21 @@ review:
 An underrake attacks from overhead. In the Wastes, travelers get out of the tornado by walking the gullies it has cut and sheltering under the overhangs, and the underrake waits on the rock above them, where their boots and hands do not reach.
 
 ### Clawing from the overhang
-The creature is a blind, multi-limbed aberration with broad shoulders and long grasping fingers. It moves along the undersides of overhangs and the roofs of gullies, hangs where the tornadoes have cut channels in the rock, then tracks vibration through those channels like a cartographer with no eyes. You hear nothing new when it drops; what you hear is the vibration disappearing from where it already was. It catches what was moving and leaves what it cannot chew on the gully floor. The ground gives the traveler's sound away, and the rock overhead gives no warning of the underrake.
+An underrake is blind, with broad shoulders, many limbs and long grasping fingers. It clings to the underside of a rock shelf and feels the vibrations of footsteps through the stone. It reaches down, hooks a traveler and pulls them up the rock face. It leaves whatever it cannot chew on the floor of the gully.
 
 ### Who it eats
-A creature with a single loud step is its first target; a line that runs together is its second. The underrake knows a caravan by the synchronized rhythm of boots and harness links and drags the rhythm apart. It does not hunt in open circles. It eats what is exposed and what is in motion, then leaves the wall clean and quiet. If the same route goes back after one encounter, the silence tells you the wall is still occupied.
+
+A single heavy footfall draws it first. A line of people walking in step draws it next. It can follow a caravan by the beat of boots on stone long before the first guard passes under its perch.
 
 ### A useful counter
-People who fear it stand still and are heard by everyone else as dead weight. People who fear it move in silence and lose; that kills the vibration net before it can be used for counter-tracking. If you are hunting an underrake, you need a separate pair of eyes, one anchored at ground truth and one anchored in motion discipline, so the thing has to choose between the real route and your false one.
 
-*The blind convoy.* A convoy that trusts one front watcher for the pass enters a dead run and never reaches the first turn. The front line is safe, so they assume safety in the same path; the underrake does not care. It is already on the overhang ahead and only begins its pull when the third person tries to hold pace.
+One hunter watches the overhang while another taps on the stone well away from the party. The watcher can see the underrake shift toward the tapping. Even a quiet step can give the others away if they move too soon.
 
-*The miner's false beat.* A mine crew sets one drum to keep timing over a long shift, then lets one man keep time for half the tunnel while everyone else rests. The understitching tremor becomes a metronome the wrong team can read. The underrake does not break rhythm. It hunts it.
+*The blind convoy.* Two guards crossed a gully safely. The moment the third traveler hurried to catch up, an underrake pulled him off the path. The guards are on the far side, the convoy on the near side, and neither can see the rock directly overhead.
 
-*The tethered guide.* A guide tied a team to a single line so no one could slip. He is now tied to one line all the same, and every line the same as long as he keeps tugging. The underrake pulls from overhead, the guide holds while the rest keep moving, and the party learns that a still line can be worse than a moving one.
+*The miner's false beat.* A drum sets the pace of work in a tunnel. While the miners rest, one man keeps the beat for the next shift. From the far end of the tunnel the miners see an underrake crawling along the roof toward the drummer.
+
+*The tethered guide.* A guide roped his party together to cross a ledge. An underrake has lifted him off it, and each pull drags the next traveler closer to the edge. Cutting the rope will save the others and leave the guide hanging in its claws.
 
 <!-- author-notes -->
 GM answers:

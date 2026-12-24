@@ -17,15 +17,15 @@ review:
 ---
 A flueling is an ooze, a thin sheet of heat-soaked mineral film that coats the walls and ceilings of flues in the Wastes. A flue is a narrow shaft or tunnel where hot air once vented through the rock, and crews use them to get out of the tornado. The flueling waits there for a body to press toward it. A traveler who puts a hand out to steady themselves, without looking at the wall first, has already touched it.
 
-It moves when something touches the rock near it. A miner leaning hard on a rail, a runner bracing in a torch-lit shaft, and a scavenger trying to sleep while clipped to a wire all give the flueling what it wants, which is contact. The ooze gathers into a smooth glob in the cracks overhead, then drops a heavy strand of itself onto flesh and straps and pulls. If a crew crosses the same wall three minutes apart, the flueling can mark each run by changing its contact points and catch the last one first.
+The ooze waits for someone to lean on the wall or grip a rail fixed to the rock. It gathers in a crack overhead and drops a heavy strand onto the traveler. If it catches hold, it pulls them up the wall. Between crossings it creeps along the ceiling, so a handhold that was safe three minutes ago can be dangerous on the way back.
 
-That does not make it a cave oozing like a Seamslake. A Seamslake lives in a hairline seam where water and pressure keep it thin and low and still; the flueling lives in dry flues where the rock face itself is the hunting line. It is not a Slakeskin either, because a Slakeskin only exists long enough to drag a climber into a drop, while the flueling turns the wall itself into an ambush and does not leave anything but a slick patch where it fed.
+A Seamslake lives inside the stone and feeds on things wedged in cracks. A Slakeskin covers wet handholds and glues climbers to them. A flueling hunts from above in a dry flue.
 
-*The wrong wall.* A survey party marks every anchor and seam in a Wastes pass, then loses a man by the same wall at exactly the moment a relay team arrives with a new line. The missing man is found at the wall he was leaning on when the line snapped, and the flueling has turned his route into a ladder for the next body.
+*The wrong wall.* A surveyor is hanging above the end of a broken line. His replacement saw him hauled up the wall the moment he reached for an anchor. To reach him the rescuers have to climb past that anchor.
 
-*The rail keeper.* A relic caravan keeps its crew close to the stone because the wind above the wastes is rough, but that makes them perfect flueling targets. The party that wins a wager by crossing quickly comes back on the same rail and loses two guards to one drop because the ooze has already moved.
+*The rail keeper.* A caravan sheltered in a flue during a tornado. Two guards who crossed safely on the way in were taken on the return trip. The keeper wants someone to find the ooze before he lets the next crew use the rail.
 
-*The last handhold.* A smuggler asks whether the route is safe for a heavy cart of cold iron. One cart is lighter with a new rope line, one is old with one more rider, and one is full of fresh scar tissue. The flueling takes one of the two identical-looking nights.
+*The last handhold.* A smuggler has a cart of cold iron to take through a flue. The last crew got an empty cart through without touching the walls. To keep a loaded cart from running away on the slope, someone has to brace against the rail. There is a slick patch of soot just above it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

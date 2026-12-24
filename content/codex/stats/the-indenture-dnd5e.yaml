@@ -34,7 +34,7 @@ traits:
   - name: "Body of the Hall"
     text: "The Indenture is the ruined complex itself and cannot leave it. Force cannot end it: when it is reduced to 0 hit points, its core falls dormant for 1d10 days and then re-collates from the rolls, intake resuming where it left off. It ends only when its rolls are discharged in full — every open entry closed and every enrolled creature released. It is not undead and was never alive; no death-rite, turning, or exorcism touches it."
   - name: "All Who Enter Are Entered"
-    text: "Any creature that enters the grounds of the complex, indoors or out, is enrolled: its name and particulars are written into the intake-roll. While a creature's entry is open, the Indenture always knows its location on the grounds, and the creature can't willingly leave — every exit re-files it back inside — until a valid discharge is entered into the rolls for it. The binding is Deoric civil writ; it holds the creature's body and service and does not touch its true name or spirit."
+    text: "Any creature that enters the grounds of the complex, indoors or out, is enrolled: its name and particulars are written into the intake-roll. Enrollment costs the creature a little life. While the entry remains open, the Indenture knows the creature's location on its grounds. An attempt to leave willingly returns the creature to its station. A creature taken off the grounds against its will is back inside the boundary wall within 1 hour. A valid discharge stamped into the rolls ends the binding. It never touches the creature's true name or spirit."
 actions:
   - name: "Multiattack"
     text: "The Indenture makes two Binding Stamp attacks, or one Binding Stamp attack and uses Conscript the Enrolled."
@@ -51,7 +51,7 @@ legendary:
   - name: "Amend an Entry (Costs 2 Actions)"
     text: "The Indenture edits an enrolled creature's record to match a lie. Choose one: the record says the creature is wounded, and it takes 18 (4d8) psychic damage as fact rewrites flesh; or the record says it came unarmed, and one weapon it holds is filed away — teleported to a stack within the complex, recoverable by searching."
   - name: "Call the Bound (Costs 2 Actions)"
-    text: "The Indenture animates one long-ago enrollee — a desiccated husk still standing at its post — as a construct servant to enforce its will (use an animated armor or comparable CR 2–3 construct). The husk obeys the Indenture and crumbles when destroyed."
+    text: "The Indenture animates one long-ago enrollee — a desiccated husk still standing at its post — as a construct servant to enforce its will (use the statistics of animated armor, a CR 1 construct). The husk obeys the Indenture and crumbles when destroyed."
 lairIntro: "On initiative count 20 (losing initiative ties), the Indenture takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
 lair:
   - name: "The Halls Turn"

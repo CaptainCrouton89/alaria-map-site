@@ -28,7 +28,7 @@ languages: ["Deoric", "Common"]
 cr: 11
 traits:
   - name: "The Standing Register"
-    text: "Vellum's register holds the ordinary name of every creature enrolled in its part of the labyrinth. Vellum knows the direction and rough distance to any enrolled creature on the same plane, and an enrolled creature can't hide from it or be concealed from it by magic. When a creature dies within 1 mile of Vellum, the death is written down without an action. This has no effect on the dead creature. If Vellum is destroyed, every entry ends and every tellchart stops where it stands, for good."
+    text: "Vellum's register holds the ordinary name of every creature enrolled in its part of the labyrinth. Vellum knows the direction and rough distance to any enrolled creature on the same plane, and an enrolled creature can't hide from it or be concealed from it by magic. When a person dies within 1 mile of Vellum, the death is written down without an action. This has no effect on the dead creature. If Vellum is destroyed, every entry ends and every tellchart stops where it stands, for good."
   - name: "Made of Records"
     text: "Vellum's body is fused paper, dripped wax, and dead clerks' bone. It has vulnerability to fire, and on any turn in which it has taken fire damage it can't use Enroll (the register smoulders and will not take a fresh entry)."
   - name: "Not Undead"
@@ -39,7 +39,7 @@ actions:
   - name: "Tallystring Lash"
     text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 12 (2d8 + 3) slashing damage from knotted tally-cord, and a Large or smaller target is grappled (escape DC 15). Vellum can hold up to four creatures grappled this way."
   - name: "Enroll (Recharge 5–6)"
-    text: "Vellum speaks a command in Deoric at a creature it can see within 60 feet. The target must succeed on a DC 16 Wisdom saving throw or be enrolled (see The Standing Register) and take 7 (2d6) necrotic damage, the cost of a command forced on someone in a hurry. The usual ceremony in the records hall takes an hour and deals no damage. It leaves the person feverish for 1d6 days, and only someone already frail is in danger of dying. While enrolled, the target has disadvantage on saving throws against Cite the Entry. This lasts until the creature is struck from the register or Vellum is destroyed."
+    text: "Vellum speaks a command in Deoric at a living person it can see within 60 feet. The target must succeed on a DC 16 Wisdom saving throw or be enrolled (see The Standing Register) and take 7 (2d6) necrotic damage, the cost of a command forced on someone in a hurry. The usual ceremony in the records hall takes an hour and deals no damage. It leaves the person feverish for 1d6 days, and only someone already frail is in danger of dying. While enrolled, the target has disadvantage on saving throws against Cite the Entry. This lasts until the creature is struck from the register or Vellum is destroyed."
   - name: "Cite the Entry"
     text: "Vellum reads aloud everything recorded about one enrolled creature within 120 feet. The target must make a DC 16 Wisdom saving throw. On a failure it takes 27 (6d8) psychic damage and is incapacitated until the end of its next turn. On a success it takes half as much damage and is not incapacitated."
 bonusActions:

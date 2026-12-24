@@ -28,7 +28,7 @@ traits:
   - name: "Misknit"
     text: "A ranged weapon attack made from within 20 feet of the skarn, or that passes through that space, is made with disadvantage as the projectile warps in flight."
   - name: "Radiant Saturation"
-    text: "The seams of the skarn leak a faint, steady sick-light that never dims, even in death. When the skarn is destroyed, the collapsing warp-field crushes inward over about a minute and sets into a single fist-sized press-stone — a glassy lump that holds a frozen knot of warped space and continues to shed that light."
+    text: "The seams of the skarn leak a faint, steady sick-light that never dims, even in death. When a skarn dies in the open, the warp collapses over about a minute into a glowing, fist-sized press-stone. In an enclosed space the warp can instead set permanently into the walls, leaving no stone to collect."
 actions:
   - name: "Multiattack"
     text: "The skarn makes two Warp-Slam attacks."

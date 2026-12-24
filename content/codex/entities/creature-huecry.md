@@ -17,7 +17,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A huecry is a lean, tireless spirit that hunts people who break their oaths. When someone in Zylogmus swears a vow under their true name, then breaks it and runs, the name is still bound to the oath. That leaves a trail, and a huecry can follow it to the person who swore. The creature takes its name from the hue and cry of the old labyrinth-towns, the shout that once sent a whole quarter running after a fugitive.
+A huecry is a lean, tireless spirit that hunts people who break their oaths. Few people in Zylogmus know their own true name. Fewer still will swear by it, because anyone who hears it can control them with a little Deoric magic. When someone does swear by it, then breaks the vow and runs, the name is still bound to the oath. That leaves a trail, and a huecry can follow it to the person who swore. The creature takes its name from the hue and cry of the old labyrinth-towns, the shout that once sent a whole quarter running after a fugitive.
 
 ### How it follows
 
@@ -27,7 +27,7 @@ Changing your face does not help, and neither does taking a new name, because th
 
 ### Setting one on a runner
 
-A huecry takes one quarry at a time, and nobody can call it off, including the person who gave it the name. This makes it the most reliable hunter in the labyrinth and a dangerous one to use. It does not ask why the swearer fled or whether the law would forgive them. If a liar gives it the name and the broken pledge, it will run an innocent person to death as patiently as it would a guilty one.
+A huecry takes one quarry at a time, and nobody can call it off, including the person who gave it the name. This makes it the most reliable hunter in the labyrinth and a dangerous one to use. It does not ask why the swearer fled or whether the law would forgive them. It will run down someone tricked into breaking a pledge as readily as someone who meant to break it. A false accusation alone leaves no trail.
 
 ### Stopping the hunt
 
@@ -39,7 +39,7 @@ Killing the huecry also ends the hunt, but the oath is still broken. No second h
 
 *The name in the wrong mouth.* A huecry has been chasing a woman through the lower stacks for days, and the party can save her by reaching a clerk and discharging the oath she fled. Then they learn what she swore. It was a vow of fealty to a house that has since begun selling its own people to be burned alive in the sacrificial braziers, and she ran rather than be sold. The oath is lawful, and closing it means making the house release her. The house wants her back, and would sooner let the huecry finish than let her go.
 
-*Who gave it the name.* A huecry has run down and killed a merchant over an oath that his papers say was discharged years ago. The bond is marked closed and the seal is struck, but the discharge is a forgery. The merchant paid a clerk to settle the oath and the clerk kept the money. The oath stayed open, and the trail was still there when someone gave a huecry his name. The huecry cannot be questioned, so the party will have to trace the killing back through the forged paper. Other people bought discharges from the same clerk, and a huecry could follow any of them.
+*Who gave it the name.* A huecry has run down and killed a merchant over an oath that his papers say was discharged years ago. The bond is marked closed and the seal is struck, but the discharge is a forgery. The merchant paid a clerk to settle the oath and the clerk kept the money. The oath stayed open, and the trail was still there when someone gave a huecry his name. The huecry cannot be questioned, so the party will have to trace the killing back through the forged paper. Other people bought discharges from the same clerk. Anyone among them who swore by a true name and has since broken the oath is in danger.
 
 *Point it yourself.* A fugitive has fled deep into a rival faction's stretch of the maze, where the grid-government that wants them cannot extradite them. A huecry does not recognize borders, and the government has the name the fugitive swore under. It will pay the party to give a huecry that name and see the hunt through. The fugitive is guilty. The huecry will kill them instead of making an arrest. Once the party gives it the name, they cannot call it back.
 
@@ -61,4 +61,4 @@ CROSS-LINK (batch): huecry → runs down the breakers of the vows the vowslate (
 NAME: "Huecry" — the hue and cry (the medieval communal pursuit of a fleeing fugitive) made flesh; a species name (multiple huecries), no compound naming-head (hue/cry are not heads), grep-clean corpus-wide. Single-word/folk register per brief, varied from The Reprieve's article-form. VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of-three, no AI-vocab, no scholar hedges; hook quest-givers unnamed.
 
 FACTS CHANGED. The merchant's discharge was genuine; it is now a forgery, because a real discharge ends the trail.
-The K'rovaxi relation used to limit the huecry to debts sworn in his name. Any oath sworn under a true name draws it.
+The K'rovaxi relation used to limit the huecry to debts sworn in his name. It can hunt over any broken oath sworn under a true name, once it learns that name.
