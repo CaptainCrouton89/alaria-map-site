@@ -19,7 +19,7 @@ review:
 ---
 The Shacklands are the slave-trading lands of southern Rimihuica. They run from the jungles of the mainland out to distant island chains, and many of them share no border. What puts a state in the Shacklands is its part in the trade, so the region grows or shrinks as states join the trade or leave it. Two lands inside the region take no part. The Alekroin of Shykasas have no interest in the trade, and the Mudzwiti goblins of Lyoki Ingi Ingi want nothing from outsiders. The name comes from the shackles worn by enslaved dwarves.
 
-Most of the enslaved are Drasnian dwarves taken from the island of Pesalolo, though other peoples are caught in the trade too. Gorath, the military empire on the mainland, buys the most slaves and supplies the soldiers and ports that keep the trade running.
+Most of the enslaved are Drasnian dwarves from the island of Pesalolo, and most of those were sold by other Drasnians. Other peoples are caught in the trade too. Gorath, the military empire on the mainland, buys the most slaves and supplies the soldiers and ports that keep the trade running.
 
 ### Geography
 
@@ -35,9 +35,9 @@ Gorath is a military republic that elects its emperors from among its successful
 
 #### Tamadrez and Pesalolo
 
-Pesalolo is a large island in the far south, across the Sea of Selagos from the mainland. The country of Tamadrez covers all of it, and the Freedom Mountains divide its north from its south. Gorath runs the Slaver's Coast along its southern shore and takes Drasnian dwarves from there. Three centuries as the main commodity of the Shacklands have shaped every part of Drasnian society on the island.
+Pesalolo is a large island in the far south, across the Sea of Selagos from the mainland. The country of Tamadrez covers all of it, and the Freedom Mountains divide its north from its south. Gorath runs the Slaver's Coast along its southern shore, where its port-bosses buy Drasnian dwarves from elders, creditors and dealers of their own people. Three centuries as the main commodity of the Shacklands have shaped every part of Drasnian society on the island.
 
-Northern Tamadrez is independent in name. It stays that way by cooperating: it hands over a levy of its own people each season and sends supplies for the slave ships over the mountains, because the dragon Agtakkeri keeps the fleet out of northern waters. The threat of Gorath's army keeps it obedient. The arrangement will last for as long as Gorath finds it more profitable than conquering the north outright.
+Northern Tamadrez is independent under a treaty. Gorath does not invade, and the northern towns do not accept slaves who escape from the south. Several years ago one town was found to be sheltering hundreds of them, and a Gorathi warship firebombed it to ash. The north also hands over a levy of its own people each season and sends supplies for the slave ships over the mountains, because the dragon Agtakkeri keeps the fleet out of northern waters. Gorath has not conquered the north because wars on its eastern and northwestern borders tie down its armies, and because Tamadrez is profitable to it only while the country stays divided.
 
 #### Kyagos
 
@@ -96,3 +96,5 @@ Facts changed in the prose pass, to agree with the member pages:
 - Shykasas and Lyoki Ingi Ingi lie inside the region but take no part in the slave trade, as their own pages say.
 - The Jungles of Titania used to lie between the Lucenia and the Droaz. The map letters them on both sides of the Lucenia, so settlement is now along the two rivers.
 - The north's supplies go overland, as on `tamadrez`.
+
+- The treaty, the sale of the Drasnians by their own people and the burned town come from Silas's own notes (`Tamadrez`). Do not change them back.

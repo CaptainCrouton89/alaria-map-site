@@ -155,7 +155,7 @@ Put the second and the last to every table. Put the first if the village had set
 **What each side is afraid of.** Give the players a real opponent on every question.
 
 - *Stay hidden:* Dannum. "It has worked for twenty-two years." Somebody answers that they have buried a good many people in those years for want of a physician.
-- *Stop hiding:* Rissa. She would send people to trade at Wasoo under their own names. Somebody asks her what happens on the day a cutter follows them home.
+- *Stop hiding:* Rissa. She would send people to trade at Wasoo under their own names. Somebody asks her what happens on the day a cutter follows them home. Somebody else asks what Gorath would do to Wasoo, which is forbidden by treaty to take them in.
 - *Go:* Sunna. She has built thirteen pairs of canoes, and she did it because she thinks that the reef will not keep people out for ever.
 - *Fight:* Orlum. If his father was taken, he does not say much. He asks who was guarding the pits.
 

@@ -916,6 +916,8 @@ Output (JSON)
     '1606|race-naga',                        // Kadroka — mixed human-naga administration, unspecified
     '1661|race-naga',                        // Ponoigari — minority naga presence, unspecified
     'nation-postronamas-empire|race-gnome',  // Postronamas — fallen empire; survivors became other subraces
+    'manual-mpjrcf71-vystr|race-elf',        // Vystrilik: elves in Silas's notes, which elven heritage is not decided
+    '3137|race-elf',                         // Vystril: capital of Vystrilik, same population
   ]);
   const parentRaceIdsLint = new Set<string>();
   const subraceCountOf = new Map<string, number>();

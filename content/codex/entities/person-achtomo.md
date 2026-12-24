@@ -2,14 +2,14 @@
 id: "person-achtomo"
 name: "Achtomo"
 entityType: person
-blurb: "A Tamadrezan smuggler-captain who carries escaped slaves north through the one stretch of sea no Gorathi ship will enter: Agtakkeri's waters."
+blurb: "A Tamadrezan smuggler-captain who carries escaped slaves north through the one stretch of sea Gorathi patrols will not enter: Agtakkeri's waters."
 tags: ["npc", "tamadrez", "shacklands"]
 relations:
   - { rel: polity, kind: memberOf, target: "faction-the-moon-road", note: "smuggler-captain who ferries the freed past Agtakkeri's waters" }
 ---
-Achtomo runs a small, fast, ugly boat out of the northern harbors and uses it to do the thing no imperial captain will do: he sails the Skinning Grounds on purpose. The waters between Shanori, Pukot, and the Tamadrezan coast belong to Agtakkeri, the dark green dragon that has made the northern approaches to Pesalolo a graveyard for anything flying Gorathi colors. The empire marks those waters on its charts with a skull and routes around them. Achtomo routes through them, because the same dragon that strangles Gorath's shipping has no interest at all in a battered Tamadrezan fishing hull carrying people who are not Gorathi and not for sale.
+Achtomo runs a small, fast, ugly boat out of the northern harbors and uses it to do the thing no imperial captain will do without the emperor's orders: he sails the Skinning Grounds on purpose. The waters between Shanori, Pukot, and the Tamadrezan coast belong to Agtakkeri, the dark green dragon that has made the northern approaches to Pesalolo a graveyard for anything flying Gorathi colors. The empire marks those waters on its charts with a skull and routes around them. Achtomo routes through them, because the same dragon that strangles Gorath's shipping has no interest at all in a battered Tamadrezan fishing hull carrying people who are not Gorathi and not for sale.
 
-He has learned the dragon the way other men learn a reef. Agtakkeri takes ships, not swimmers, and hunts by imperial colors and the smell of a slave hold, so Achtomo flies nothing, carries no cargo worth the name, and times his crossings to the dragon's own rhythms of feeding and patrol. To his passengers, freed Drasnians who have just been told the next leg runs straight into the most feared water on the coast, it looks like madness. It is the safest part of their whole journey. Gorath cannot follow him there.
+He has learned the dragon the way other men learn a reef. Agtakkeri takes ships, not swimmers, and hunts by imperial colors and the smell of a slave hold, so Achtomo flies nothing, carries no cargo worth the name, and times his crossings to the dragon's own rhythms of feeding and patrol. To his passengers, freed Drasnians who have just been told the next leg runs straight into the most feared water on the coast, it looks like madness. It is the safest part of their whole journey. No Gorathi patrol will follow him there.
 
 > The slavers curse her and the freed bless her, and she does not care for either. She wants the ships. I make sure I am never worth being a ship.
 > — Achtomo

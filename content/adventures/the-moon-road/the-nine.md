@@ -139,7 +139,7 @@ There is a reed platform on the river with a very small person asleep on it. He 
 
 The small person is Mikuli, one of the [[race-gillykin]] who live along the river. He wants company. He will not repeat what he sees, because it would never occur to him that anyone might want to know.
 
-Nobody moves because every meal these people have eaten was handed to them in a measured portion. Nobody knows how much of this is theirs, whether to wait, or whom they would ask for more. Say that much, and then be quiet and let the players work it out as their escapees. Somebody will go first. Ask who, and how much they take. Ask who is watching.
+Nobody moves because every meal in the pen was handed to them in a measured portion. Nobody knows how much of this is theirs, whether to wait, or whom they would ask for more. Say that much, and then be quiet and let the players work it out as their escapees. Somebody will go first. Ask who, and how much they take. Ask who is watching.
 
 If it needs help: Jorrun asks whether he can have the head. Marrun says that somebody had better start, because the fish is looking at her. Norrun serves the others and says that he ate while he was cooking. He did not.
 
@@ -264,7 +264,7 @@ The hired characters cannot accept this. If they start to discuss it, turn to th
 ### How it goes
 
 - **They get past unseen, or Couto lets them go.** Renzo sees them on the path above the fire, and within the hour the ridge shows a light. It is covered and uncovered three times.
-- **They wait.** At dawn Couto takes his men down toward Kuloo to look for the group. The way is clear, and they reach the summit on the night of day 7. That night was not paid for. A patrol of six comes along the ridge at midnight and stays for an hour. The group lies in the wet grass until it has gone, and then the lamp shows. Ask who has which blanket.
+- **They wait.** At dawn Couto takes his men down toward Kuloo to look for the group. The way is clear. They stay under the trees until dark, and reach the summit on the night of day 7. That night was not paid for. A patrol of six comes along the ridge at midnight and stays for an hour. The group lies in the wet grass until it has gone, and then the lamp shows. Ask who has which blanket.
 - **They fight.** The soldiers run when two of them are down, and the lamp shows once they have gone. If any soldier dies, the pass is damaged, because Slavewatch will want to know who did it.
 - **It goes badly.** The soldiers catch the slowest one or two and are satisfied with that. Ask who was at the back, and why. Those people go to Slavewatch alive. The lamp shows for the others.
 
@@ -284,7 +284,7 @@ Let them have a minute at the top. There is bread, and a blanket, so there are s
 
 Then ask two questions, and end the evening on the answers.
 
-1. To each **escapee:** you have never been this far from the sea. What is the first thing you do?
+1. To each **escapee:** you can see the sea a long way below you, and nobody is counting. What is the first thing you do?
 2. To each **hired character:** the job is finished and you have not been paid for the rest of it. Why do you pick up your pack and go on down?
 
 If a player says that the character would turn back, ask what the escapee says to that person before they go.

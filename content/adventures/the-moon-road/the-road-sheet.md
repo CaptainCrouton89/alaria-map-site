@@ -28,6 +28,7 @@ visits:
   - person-olivar
   - person-renzo
   - person-ruvek-sollekan
+  - person-sigvar-dnyhak
   - person-torven-vorekan
   - person-vasco
   - person-vorra-haldekan
@@ -175,10 +176,20 @@ Day 1 is the first day of Greenreach, 3376 SD. Each quarter has 25 days, so High
 | 1. The pen | [[person-corin|Corin]] finds out how people got out | False papers, or Norrun's false reports | The pen at Penlang |
 | 2. The trail | Pasik is taken, or Kuloo is searched | A new contact at Kuloo, chosen by the people who live there | From Penlang by way of [[manual-mphdztd7-abkpk|Jaska]] |
 | 3. The pass | The fee is unpaid, a patrol is killed, or [[person-kassander-volso|Volso]] is replaced by an honest officer, which closes it | Sixty marks paid through [[person-kishuntar|Kishuntar]], or a hold over Volso | The tunnel under [[3306|Slavewatch]], once it is cleared |
-| 4. Wasoo | The levy is unsettled, or Matanu is betrayed. If the village is searched, it closes | The levy settled for good, or [[person-ixchanil|Ixchanil]]'s people keep watch | A beach west of the point, where one boat can load twelve people in a night. Everyone else waits in the hills for four days |
+| 4. Wasoo | The levy is unsettled, or Matanu is betrayed. If the village is searched, it closes. If runaways are found there, see below | The levy settled for good, or [[person-ixchanil|Ixchanil]]'s people keep watch | A beach west of the point, where one boat can load twelve people in a night. Everyone else waits in the hills for four days |
 | 5. The boat | The cutter boards the boat, or the hull is damaged. If the cutter is sunk or taken, the leg is closed until day 60 | Ruvek and three days for the hull. For the paper, a new stamp from Kishuntar, or from his clerk Ochela if he has gone | A Wasoo fisherman as far as Halfway Island |
 | 6. The jungle | Blood is shed on [[person-olivar|Olivar]]'s ground, or the queen is wounded. If she dies, it closes for at least a season | Four days without a column, and the dead Vexling left where it fell | The gap in the reef, on its three days |
 | 7. The village | The assembly refuses newcomers, the food runs out, or someone who knows the place is taken alive | Food. A captured person brought back before he or she talks | The hidden camp at Cold Landing, for as long as the food there lasts |
+
+### If soldiers find runaways in Wasoo
+
+The treaty is broken, and Gorath sends a warship to burn the village, as it burned another northern town several years ago. The soldiers march the people they have found to [[3306|Slavewatch]]. [[person-kassander-volso|Volso]] has to report it, because too many of his men have seen them.
+
+The ship comes fifteen days after the search. The report takes three days to reach Slavewatch and five more to reach Azantir. The emperor gives the order on the day it arrives, the ship sails two days later, and the voyage takes five. The emperor gives this order himself, and he is in bed from day 84 to day 95. If the runaways are found between day 76 and day 87, the ship comes on day 103.
+
+[[person-matanu|Matanu]] knows what happened to the other town, and she does not wait to hear what Gorath has decided. Within two days everyone in Wasoo is in the hills, with the nets, the food and [[person-sigvar-dnyhak|Sigvar]]'s crates, and the boats are on the beach west of the point. The ship burns an empty village. It puts nobody ashore, so nobody learns from it that the emperor is alive.
+
+Leg 4 is closed from the day of the search until the end of the campaign, and nothing in the later chapters mends it. Groups wait in the hills and leave from the beach, twelve people at a time. Play any later scene that is set in the village up there instead, or on the beach. The big net hangs between two trees, and anyone who sits down to mend it is still fed and asked nothing. A hut with one small window does for the salt house.
 
 ### Prisoners
 

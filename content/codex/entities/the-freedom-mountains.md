@@ -14,7 +14,7 @@ review:
   action: keep
   notes: "Freedom Mountains: central range bisecting Pesalolo, full island length. Map-consistent (spine matches drawn highlands). Names sub-sections Apuindi(3160)/Gesichi/Tishkung & Slavewatch fortress; on-theme Gorath-vs-Drasnian-dwarf framing. Keep."
 ---
-The central mountain range bisecting Pesalolo, running the full length of the island. The island is one country, Tamadrez, and the mountains divide its free north from the southern coast that Gorath controls. The name is bitterly ironic or desperately hopeful depending on who uses it—the mountains are both the barrier that prevents Gorath from simply conquering the north, and the escape route for slaves fleeing the southern coast.
+The central mountain range bisecting Pesalolo, running the full length of the island. The island is one country, Tamadrez, and the mountains divide its free north from the southern coast that Gorath controls. The name is bitterly ironic or desperately hopeful depending on who uses it. The mountains make the north hard to invade, and they are the escape route for slaves fleeing the southern coast. Crossing them does not make a runaway safe. A treaty forbids the northern towns to take runaways in, and in exchange Gorath does not invade them.
 
 The range comprises several named sections:
 - **Apuindi Mountains**: The central section, where Slavewatch fortress commands the major passes
@@ -25,3 +25,5 @@ The mountains are high enough to catch clouds, keeping the slopes perpetually da
 
 <!-- author-notes -->
 - Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. The mountains are inside the country and are not its border. Do not cut it back to the northern half.
+
+- The treaty comes from Silas's own notes (`Tamadrez`). The main reason why Gorath has not invaded is that its armies are busy elsewhere, and the mountains are only a help.

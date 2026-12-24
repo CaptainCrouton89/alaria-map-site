@@ -4,7 +4,7 @@ name: "Ix'Tyrann"
 entityType: race
 entityCategory: race
 tags: ["playable"]
-blurb: "Numerically dominant Lizardfolk of Da Trang's swamps, ruled by chieftain strength and brutality; battle scars are prized, weakness cast out."
+blurb: "Lizardfolk of Da Trang, about 4,000 in scattered villages. A chief rules by having killed the last one; battle scars are prized, weakness cast out."
 relations:
   - { rel: culture, kind: subraceOf, target: "race-lizardfolk" }
   - { rel: culture, kind: worships, target: "daemon-ixvranok" }
@@ -14,7 +14,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Ix'Tyrann are the most numerous and widespread of the Lizardfolk, dwelling in the swampy regions of Da Trang. Their society is built on strength and brutality, with villages ruled by the strongest chieftains who maintain power through displays of savage might. They are viewed by most civilized races as the embodiment of lizardfolk savagery, a reputation they have earned through centuries of fierce territorial conflicts.
+The Ix'Tyrann are the Lizardfolk of [[3037|Da Trang]]. There are about 4,000 of them, living in small villages scattered through its wet jungle. Their society is built on strength and brutality. A chieftain takes a village by killing the one before, and gives the orders until somebody kills him in turn. No one rules over the chieftains. Strangers who wander into a village are usually cut to pieces. The Ix'Tyrann are viewed by most civilized races as the embodiment of lizardfolk savagery, a reputation they have earned through centuries of fierce territorial conflicts.
 
 Ix'Tyrann culture values survival above all else. Weakness is not tolerated, and those who cannot contribute to the tribe's strength are cast out or consumed. This harsh philosophy has produced a people who are incredibly resilient but struggle to form alliances with other races. They find it nearly as hard to unite among themselves. New Chimea is now trying to take land on Da Trang's eastern border, and the chieftains have not yet agreed to fight it together. Even those Ix'Tyrann who become adventurers and fight for noble causes are rarely seen as heroes. Their methods are simply too brutal for polite society to accept.
 
@@ -34,3 +34,4 @@ Da Trang holds the bones of a titan somewhere beneath its black water, and long 
 
 <!-- author-notes -->
 - Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead.
+- Settled from Silas's old notes: Da Trang is scattered tribes, about 4,000 people in small villages, each under a chief who killed the last one. It has no government, court, tolls, trade or garrisons. Do not give it any. The page used to call the Ix'Tyrann the most numerous Lizardfolk. The Ix'Meglyakuk number at least 20,000 (dygon-beastlands).

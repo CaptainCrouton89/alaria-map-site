@@ -9,8 +9,7 @@ relations:
   - { rel: culture, kind: subraceOf, target: "race-halfling" }
   - { rel: culture, kind: worships, target: "daemon-nellwen", note: "pan-halfling hearth" }
   - { rel: culture, kind: worships, target: "daemon-glutheim", note: "primary, molten-stone" }
-  - { rel: culture, kind: worships, target: "daemon-ash-bearer", note: "syncretic-share" }
-  - { rel: culture, kind: worships, target: "daemon-ash-bearer", note: "syncretic-share, secondary — war-witness rising daemon of Chimean invasion survivors" }
+  - { rel: culture, kind: worships, target: "daemon-ash-bearer", note: "syncretic-share, secondary; a small number at Hell Creek whose relatives died in the war against Vystrilik" }
 sources:
   - "races/Halfling.md"
 review:

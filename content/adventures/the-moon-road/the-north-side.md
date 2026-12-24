@@ -42,7 +42,7 @@ Ask the players who goes first down the path. Then ask one escapee what he or sh
 
 The contact at the summit was Nelitza, a goatherd of fourteen from [[manual-mphe05mn-qgp4i|Shlek]]. She saw soldiers' fire at the ford, thought it was all over, and ran. She has the rest of the party's pay in her pocket and thinks that she has got nine people killed. She is hiding three miles below the summit.
 
-She was to take the group to the head of the Hokong river, where a vine-cutter called Tuxaro keeps canoes. The river runs down to [[manual-mphdwfwf-2xx6w|Wasoo]], on the northern coast of [[3337|Tamadrez]]. In Wasoo anyone who sits down in the net-shed and mends is fed, and may not be asked who they are.
+She was to take the group to the head of the Hokong river, where a vine-cutter called Tuxaro keeps canoes. The river runs down to [[manual-mphdwfwf-2xx6w|Wasoo]], on the northern coast of [[3337|Tamadrez]]. In Wasoo anyone who sits down in the net-shed and mends is fed, and may not be asked who they are. A treaty with Gorath forbids the northern towns to take in runaways, and one that hid hundreds of them was burned to ash several years ago. The rule lets the village say that it did not know.
 
 Wasoo owes Gorath four people this season. The headwoman, [[person-matanu|Matanu]], has chosen two. The harbor-reeve [[person-kishuntar|Kishuntar]] comes for all four on day 12.
 
@@ -222,6 +222,7 @@ She means it. She is also telling them what she will do if there is nothing else
 
 - Those chosen go with Kishuntar to Pelaka, and there they are handed over. Nobody has come back.
 - If a village falls short, soldiers come and choose for themselves. It happened at Henjung in her mother's time. They took eleven.
+- Hiding the nine is worse than falling short. It breaks the treaty, and a town on this coast was burned to ash for it. She let them sit down all the same.
 - She will not write down a child or anybody's only parent. She has been through every house in the village in her head. "I've got my own name," she says. "I'd have done it, but then somebody else has to do this."
 
 ### Ways to settle it
@@ -232,7 +233,7 @@ Let the players find these. Matanu, Vorra, Marrun or the old net-mender can each
 |---|---|---|
 | **Pay in silver** | Gorath takes twenty-five marks in place of a person. No village on this coast has ever admitted to having the money. Thirty-one finished nets hang in the shed, at two marks each, and Kishuntar will take them if the party can make up the rest | Fifty marks for two places, a hundred for all four. Each household has to agree to give up its share. Next season the number will be higher, because now Gorath knows |
 | **Send two dead people** | Huarimo and his grown son Tecalo drowned in the spring. Nobody has told Gorath. Vorra can put them on the list in Matanu's own writing. If Vorra is not here, Matanu writes the names herself. Kishuntar must be brought to sign for two people he cannot see | Mizela, who was wife to one and mother to the other, has to agree. The two net-weights that hang from the beam in their memory must come down, since Ochela can count. Kishuntar wants eight marks for each |
-| **Refuse, all of them** | Sixty people sit in the shed and mend. When the reeve asks for the four, nobody gets up. Matanu will not propose this. She will do it if the shed tells her to | The village has to be persuaded tonight, and it is the escapees they will listen to. Slavewatch hears of it in time, and soldiers will come before the year is out |
+| **Refuse, all of them** | Sixty people sit in the shed and mend. When the reeve asks for the four, nobody gets up. Matanu will not propose this. She will do it if the shed tells her to | The village has to be persuaded tonight, and it is the escapees they will listen to. Slavewatch hears of it in time, and soldiers will come before the year is out. If they find runaways here as well, the treaty is broken, and Gorath can burn the village |
 | **Let her take two** | See below | Two people |
 
 **Yolutan and Perizu.** In all of this, two people are still going. Matanu will not mention it. Nobody will, unless the party or an escapee does. If someone goes across to the salt house, Yolutan is polite. He wants his daughter to have the boat, and he has nearly finished the net. Perizu says that her brother-in-law had locked her sister in that smokehouse overnight, and that yes, she did check that it was empty, and she is sorry about the ham. Neither has asked for anything.

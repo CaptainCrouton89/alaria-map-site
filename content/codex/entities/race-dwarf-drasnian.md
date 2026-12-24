@@ -23,7 +23,7 @@ As a whole, they value education, money, and preserving their cultural and relig
 
 ### In bondage
 
-The single largest body of enslaved Drasnians anywhere on Alaria sits in the Shacklands, the southern foot of Rimihuica, where the military republic of Gorath has held them as its chief commodity for three hundred years. They have never accepted it. Resistance among the Shackland Drasnians runs from the small and daily, work slowed and tools mislaid, up to the Moon Road, the network that smuggles runaways out through the Moon Wilds on Gorath's western edge. Their Trømgar kin across the sea have never accepted it either, and they watch the empire for the first crack. The Drasnian habit noted wherever the people are found, the long patience and the keeping of reckonings, is the same habit that has kept a captive population a people through three centuries built to grind that out of them.
+The single largest body of enslaved Drasnians anywhere on Alaria sits in the Shacklands, the southern foot of Rimihuica, where the military republic of Gorath has held them as its chief commodity for three hundred years. Most of them were sold to Gorath's ports by other Drasnians. Some sellers are town elders who give up a few people so that slave raiders will leave the rest alone, some are creditors, and a few are dealers who want the money. Other towns sell nobody and hide from the raiders. The enslaved have never accepted their bondage. Resistance among the Shackland Drasnians runs from the small and daily, work slowed and tools mislaid, up to the Moon Road, the network that smuggles runaways out through the Moon Wilds on Gorath's western edge. Their Trømgar kin across the sea have never accepted it either, and they watch the empire for the first crack. The Drasnian habit noted wherever the people are found, the long patience and the keeping of reckonings, is the same habit that has kept a captive population a people through three centuries built to grind that out of them.
 
 ### The forge and the hammer
 
@@ -32,3 +32,6 @@ Drasnians keep the worship of Krondeum, the dwarven forge-daemon, whose rite was
 #### Aspects
 - Good with money and numbers
 - I will do my duty
+
+<!-- author-notes -->
+- The sale of the southern Drasnians by their own people comes from Silas's own notes (`Tamadrez`). Who sells and why is made up, and is explained on `slaver-s-coast`.

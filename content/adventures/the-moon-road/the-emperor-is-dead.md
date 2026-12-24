@@ -89,7 +89,7 @@ Xaluna's forty leave with the iron on the night of day 94, and Hallum goes with 
 | 94 | Nelitza comes down the river at noon. The council in the evening. Anyone who is going to fight leaves tonight |
 | 96 | The party leaves for [[manual-mphdxfo1-jx9ha|Paktala]] |
 
-If Wasoo was closed to the party earlier, the shed lets them in for these three days. Nobody has time to be angry with them.
+If Wasoo was closed to the party earlier, the shed lets them in for these three days. Nobody has time to be angry with them. If soldiers found runaways there, the village is empty, and this evening takes place in the hills.
 
 ## The news
 
@@ -262,6 +262,8 @@ Take it in this order: Xaluna, the clues, the letter and the message, each freed
 - **Twenty or more left standing** means that they go tonight. With fewer, they don't.
 
 Mireth says that a rising that fails will close every way out. If anyone from Tovekum is here, somebody asks who gave her the right to say so. She thinks about that. "Nobody," she says. "It's still true." She sits down. It doesn't change the numbers.
+
+Matanu says what a rising means for everyone who stays in Wasoo. It ends the treaty, and the last town that broke the treaty was burned to ash. Nobody sits down because of it, and nobody gets up.
 
 Ixchanil speaks last. If three clues have been shown, she says "not yet", and it costs her something to say it. If not, she says that she doesn't know, and that she won't stop anybody. This doesn't change the numbers either. People have made up their minds by then.
 

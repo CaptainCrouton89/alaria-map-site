@@ -19,6 +19,10 @@ review:
 ---
 Eoga controls the southern reaches of the Jungles of Godahi, a territory defined by its wetlands and its position at the edge of the mountain barriers. Of the five jungle nations, Eoga is the most isolated—hemmed in by the Cloud Mountains to the south and surrounded by the territories of larger, more powerful neighbors. This isolation has bred a fiercely independent culture and a reputation for treachery.
 
+#### Origin
+
+Eoga and [[manual-mpjrcf71-vystr|Vystrilik]] were one nation of elves before Hykravones destroyed the world in the Shattering. Its elves fought him at the Last Line and lost. Some of those who lived were ashamed that they had not died as well, with the humans and the other races. They broke away from Vystrilik, and Eoga is the nation they founded.
+
 #### Geography
 
 Eoga's territory extends roughly 160 miles east to west. It runs about 165 miles from north to south, including a narrow strip along the Ellis Gozwa that reaches almost to the Cascades of Ygg. Much of this area is marginal land—swamps, marshes, and jungle too wet for easy settlement:
@@ -45,6 +49,7 @@ Eogans have a reputation across the Jungles for duplicity. Surrounded by more po
 This reputation is partly deserved and partly cultivated—Eogan leaders find it useful when others expect treachery. A nation everyone distrusts is a nation no one bothers to conquer.
 
 <!-- author-notes -->
+- Settled from Silas's old notes: Eoga and Vystrilik were one elven nation before Hykravones destroyed the world, and the Eoga broke away in shame at having survived. The same notes call today's Eogans Caerene elves, well hidden and peaceful, with an elected council. This page has Trakkozur dwarves, tolls and a name for treachery instead, and that difference is not decided.
 - The map draws Eoga landlocked, so its Crystal Caverns divers use coves in Vystrilik (crystal-caverns).
 - The map spells the river Ellis Gozwa, not Ellis Cozwa.
 - The size follows the painted borders. The page had 80 by 70 miles.
