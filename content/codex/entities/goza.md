@@ -10,7 +10,7 @@ relations:
 review:
   aiWritten: true
 ---
-Goza is the last town in Bestacia on the river road to Ubrik. It cuts timber, dries it in long open-sided sheds beside the river, and floats it down to [[458|Petra]] in rafts. The town has a gate across the road and a second one, a floating boom, across the water. Since refugees began to gather on the far side of the border, both have been closed to Ubrik dwarves by order of the capital. Anyone else with papers walks through.
+Goza is the last town in Bestacia on the river road to Ubrik. It cuts timber, dries it in long open-sided sheds beside the river, and floats it down to [[458|Petra]] in rafts. The town has a gate across the road and a floating boom of chained logs across the water. Since refugees began to gather on the far side of the border, an order from the capital has kept the gate shut to Ubrik dwarves, and the militia have kept the boom shut with it. Anyone else with papers walks through.
 
 The gate is kept by [[person-nekwen-tavoryx|Nekwen Tavoryx]] and forty militia, most of whom saw planks for a living. Dwarves come up to it nearly every week. Nekwen turns them back and writes down how many there were, and he has begun to ask lawyers passing through whether the order says what the capital thinks it says.
 
