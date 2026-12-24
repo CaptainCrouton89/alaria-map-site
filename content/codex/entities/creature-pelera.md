@@ -69,4 +69,4 @@ Some scholars theorize that Pelera's Dark attunement creates conditions the merm
 **Pelera's Question**: A survivor of a Pelera encounter reports that the dragon asked her something: "Where is the door that wasn't there?" The question makes no sense, but Pelera seemed genuinely interested in an answer. Scholars want to know what the question means. Finding out might require asking the dragon directly.
 
 <!-- author-notes -->
-- Kanzekill's lair is 1,231 miles west of Shimmer Lake. This page used to put her to the south.
+- Kanzekill's lair is about 1,270 miles west of Shimmer Lake. This page used to put her to the south.

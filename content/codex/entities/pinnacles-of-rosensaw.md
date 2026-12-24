@@ -14,7 +14,7 @@ A distinctive mountain range between the Gaplands and the Shasalassere Mountains
 
 #### Geography
 
-The Pinnacles run roughly east-west for about forty miles, forming a natural barrier between the relatively hospitable Gaplands to the north and the mermaid-haunted Shasalassere range to the south. The range is notable for its distinctive dual geology: rounded, weathered base mountains topped by sharp granite spires that can reach several hundred feet tall.
+The Pinnacles run roughly east to west for over a hundred miles, forming a natural barrier between the relatively hospitable Gaplands to the north and the mermaid-haunted Shasalassere range to the south. The range is notable for its distinctive dual geology: rounded, weathered base mountains topped by sharp granite spires that can reach several hundred feet tall.
 
 Geologists attribute this formation to differential erosion, harder granite cores remaining after softer surrounding stone wore away. Whatever the cause, the visual effect is dramatic. The Pinnacles look artificial from a distance, like fortifications built by giants. Early explorers reportedly spent weeks searching for passages between what they assumed were constructed walls.
 

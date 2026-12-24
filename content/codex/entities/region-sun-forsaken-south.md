@@ -15,7 +15,7 @@ The Sun-Forsaken South is the counterpart to the north: the latitude Bryn's band
 
 ### The southern question
 
-The south's frozen state is structurally identical to the north's. No coalition in the current era has held Bryn on a southward path deep enough to reach these latitudes for more than a few weeks, and the Solar Accord's standardized rotation does not extend Bryn's path this far in either direction. The permanent cold is a consequence of which coalitions hold power, not of the world's geometry.
+The south's frozen state is structurally identical to the north's. The rotation set by the Solar Accord keeps Bryn's warmth well short of both poles. The permanent cold is a consequence of which coalitions hold power, not of the world's geometry.
 
 Historically, the south was reached. The evidence is there for anyone willing to travel to find it: the same sudden ruins, the same intact records under ice, the same relict creatures in thermal pockets. The southern warmth-windows appear to have overlapped sometimes with northern ones and sometimes not, depending on which coalitions commanded Bryn in a given century.
 

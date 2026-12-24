@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Trimmed For Travelers boilerplate; kept Geography, Character, Ice Shelf, Approaches, What Lies Beyond, and Comparison table."
 ---
-West Whitewall is the western end of the great Whitewall, the line of cliffs where Venalthier's ice stops and Tundra Oblivio begins. It is a wall of glacier ice standing on dry land, and the nearest sea is about 160 miles to the west. To the northeast is flat permafrost. Behind the top of the wall, the ice plain of Morelous runs southwest toward the Crystal Coast.
+West Whitewall is the western end of the great Whitewall, the line of cliffs where Venalthier's ice stops and Tundra Oblivio begins. It is a wall of glacier ice standing on dry land, and the nearest sea is about 160 miles to the west. To the northeast is flat permafrost. Behind the wall, the ice plain of Morelous stretches west toward the passes that lead to the Crystal Coast.
 
 ### The cliff
 
@@ -33,7 +33,7 @@ At its southeastern end West Whitewall breaks off, and the cliffs that lead on t
 
 The slope is cut by crevasses. New snow bridges them every winter, and a bridge that held a loaded sled last year may not hold a person this year. A careful party with ropes and probing poles needs two days to reach the top.
 
-The gap matters because of who does not control it. The Nabuhe charge for Frostfire and take tolls at Scepter Gap on the road to the coast. A party that comes up here from Tundra Oblivio can cross Morelous without paying them. The outcasts of Morya use the gap when they have something to sell on the coast, or when they have stolen Frostfire and want to be rid of it. The Nabuhe have a second reason to dislike this traffic. Anyone at the top of the slope can walk east along the cliffs to The Face, where the Nabuhe do not want visitors. They sometimes post a pair of watchers above the slope in good weather, and the watchers offer to guide strangers somewhere else.
+The gap matters because of who does not control it. The Nabuhe charge for Frostfire and take tolls at Scepter Gap on the road to the coast. To avoid the toll, a party coming up from Tundra Oblivio has to cross Morelous and then climb over the southern peaks, where the mountains meet the ice. The outcasts of Morya use the gap when they have something to sell on the coast, or when they have stolen Frostfire and want to be rid of it. The Nabuhe have a second reason to dislike this traffic. Anyone at the top of the slope can walk east along the cliffs to The Face, where the Nabuhe do not want visitors. They sometimes post a pair of watchers above the slope in good weather, and the watchers offer to guide strangers somewhere else.
 
 ### Approaches
 

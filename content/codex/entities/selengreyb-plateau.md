@@ -19,7 +19,7 @@ The Selengreyb Plateau is a vast expanse of ice in central-southern Venalthier, 
 
 ### The ice
 
-The plateau stretches roughly 250 miles east to west and 150 miles north to south. Most of the surface is bare glacial ice, compressed over the ages into a solid mass hundreds of feet thick. Snow falls here, but the constant wind carries it off to lower ground.
+The high plateau stretches roughly 500 miles east to west and 150 miles north to south. Most of the surface is bare glacial ice, compressed over the ages into a solid mass hundreds of feet thick. Snow falls here, but the constant wind carries it off to lower ground.
 
 The ground rolls in broad rises and shallow depressions, climbing or dropping 100-300 feet over several miles. Travelers cannot see this, because the uniform white makes everything look flat. They tire from constant climbing and descending without realizing they are doing it.
 

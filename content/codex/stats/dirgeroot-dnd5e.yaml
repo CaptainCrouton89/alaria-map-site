@@ -25,7 +25,7 @@ traits:
   - name: "Regeneration"
     text: "The dirgeroot regains 10 hit points at the start of its turn if it has at least 1 hit point and has taken no fire damage since its last turn."
   - name: "Soured Water"
-    text: "The spring the dirgeroot roots in sings wrong, and the wrongness rides the water. A creature that drinks or bathes in water the spring feeds, or that starts its turn within 30 feet of the dirgeroot, must succeed on a DC 16 Wisdom saving throw or be gripped by a formless dread for 1 hour — disadvantage on Charisma checks and on saving throws against being frightened. Drinking the water again renews the effect. This is an emotional working of soured Faesong, not poison or disease: *remove curse* or a day clear of the water ends it, and antitoxin does nothing."
+    text: "The spring the dirgeroot roots in sings wrong, and the wrongness rides the water. A creature that drinks or bathes in water the spring feeds, or that starts its turn within 30 feet of the dirgeroot, must succeed on a DC 16 Wisdom saving throw or be gripped by a formless dread for 1 hour — disadvantage on Charisma checks and on saving throws against being frightened. Failing the save again restarts the hour. The dread comes from soured Faesong. It counts as neither poison nor disease. The *remove curse* spell ends it early. Antitoxin has no effect."
   - name: "Conduct the Soured"
     text: "While the dirgeroot is conscious, allied creatures attuned to its soured spring that it can perceive have advantage on attack rolls against any frightened target."
 actions:

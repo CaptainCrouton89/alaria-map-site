@@ -52,7 +52,7 @@ The Gaplands function as the commercial hub of the Dragon's Spine Coast, not bec
 
 **Timber** from The Glog moves west through the Gaplands to markets along the coast.
 
-**Fish** from the eastern coastal villages crosses The Screech and The Glog to reach the Gaplands markets.
+**Fish** from the eastern coastal villages travels west packed in salt. It takes at least fifteen days on foot to cross The Screech and The Glog on the way to market.
 
 **Furs and pelts** from trappers throughout the region are bought, sorted, and shipped from Gaptown.
 

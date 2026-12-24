@@ -22,7 +22,7 @@ A dirgeroot is a reed-tree that grows in a sacred mountain spring where Melera's
 
 Melera's song is called Faesong. It moves like water, and where it gathers thickly it soaks into old springs and deep green folds of the land. To the few people who can sense the song, a clean pool feels as though everything is in its proper place. A soured pool keeps singing, but the music makes them uneasy. A dirgeroot can grow in such a spring and spread that unease downstream.
 
-Faesong carries emotion, so a dirgeroot can only change how people feel. It cannot show them illusions or alter their thoughts. The people of the basin drink the water, wash in it, and breathe the damp that comes off it, and little by little they become fearful and short-tempered. To them it seems that the year has gone bad. They have no reason to suspect a tree at a spring a hard day's climb above the highest pasture.
+Faesong carries emotion, so a dirgeroot can only change how people feel. It cannot show them illusions or alter their thoughts. Each time the people of the basin drink the water or bathe in it, the dread can take hold again. Over time they grow fearful and short-tempered. To them it seems that the year has gone bad. They have no reason to suspect a tree at a spring a hard day's climb above the highest pasture.
 
 ### The soured court
 
@@ -32,13 +32,13 @@ The pixies guard the tree. They drive off any druid who comes to listen and mob 
 
 ### Killing the tree
 
-A dirgeroot heals faster than a blade can cut it, but fire will kill it. In a dry season a hot enough blaze burns the tree down to a black stump that stays dead. The spring begins to run clean again, but the fire does nothing to the water already downstream. The dread lifts one stream at a time as that water flushes through the valley. This takes a season and sometimes longer. Eventually people notice, a little dizzily, that they have stopped snapping at each other.
+A dirgeroot heals between blows. Fire interrupts the healing and burns through the tree quickly. In a dry season a hot enough blaze burns the tree down to a black stump that stays dead. The spring begins to run clean again, but the fire does nothing to the water already downstream. The dread lifts one stream at a time as that water flushes through the valley. This takes a season and sometimes longer. Eventually people notice, a little dizzily, that they have stopped snapping at each other.
 
 The burned tree does not grow back, and the spring stays clean. The sourness usually came from somewhere else, though, carried down the current from a worse sickness in the song upstream. If no one traces it to its source, it may settle in a different pool and sour that one too.
 
 ### Hooks
 
-*The bad year.* A high mountain town has had a season of broken marriages, ruined deals, and one killing that the killer cannot explain. The elders have decided the place is cursed and mean to abandon ground their people have held for centuries. The cause is a dirgeroot at the spring that feeds their wells, a climb above the last pasture. The elders will not believe that until the town's mood recovers, so someone has to burn the tree first. That means getting past a court of soured pixies that will warn it the moment a stranger starts up the valley.
+*The bad year.* A high mountain town has had a season of broken marriages, ruined deals, and one killing that the killer cannot explain. The elders have decided the place is cursed and mean to abandon ground their people have held for centuries. The cause is a dirgeroot at the spring that feeds their wells, a climb above the last pasture. The elders will not believe that until the town's mood recovers, so someone has to kill the tree first. That means getting past a court of soured pixies that will warn it the moment a stranger starts up the valley.
 
 *The druid who can hear the spring.* One of the last druids who still walks the Tethryn heights has been tracking a sour chord up the meltwater for a year. She has found the spring it is singing in, and she is certain the trouble did not start there. It reached this valley from somewhere far off, carried down the current. She wants an escort to go up and find where it began. Of the druids left in the Tethryn Mountains, only she can tell a clean pool from a soured one by ear. If she dies before she can teach anyone, nobody here will be able to trace the song back to its source.
 

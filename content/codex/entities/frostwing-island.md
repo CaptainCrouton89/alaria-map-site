@@ -67,7 +67,7 @@ A scholar suspects the Old Tower has some connection to the time before the Sund
 
 #### Breeding Season Disruption
 
-Something has disturbed the bird colonies, and the birds are not returning to their usual nesting grounds. If this continues there will be no guano harvest this year, which would be a catastrophe for the Company and everyone who depends on its trade. The Company offers a substantial reward to anyone who finds the cause and gets rid of it.
+Something has disturbed the bird colonies, and the birds are not returning to their usual nesting grounds. There is enough guano in the Rookery for this summer, but the crews refuse to make the forty-mile trip inland until they know what drove the birds off. The Company will pay anyone who can find the cause and make the route safe for the harvest.
 
 <!-- author-notes -->
 - Size and distance follow the painted map: about 160 by 120 miles, about 25 miles offshore. The page used to give 15 by 8 miles and five miles.
@@ -90,11 +90,11 @@ Servants built it for a dragon. It has no stairs, because its owner flew to the 
 
 Possible answers: Why is the caretaker silent?
 
-He found titan bone in the guano and is hiding it. He has stopped signaling so that no one comes before he can arrange a private buyer.
+He found titan bone in the guano and is hiding it. He went back to the Rookery to dig out the rest before the Company sent its crews. His family has gone to look for him, and the workers dare not signal for help while they still hope to sell the bone themselves.
 
 The mermaids have reached Shelter Bay. Two of the workers were taken from the jetty, and the family has barricaded itself in the guano store, which is the building farthest from the shore, and the signal equipment is on the jetty.
 
-Frostwalkers came ashore on drifting ice. The family worked out that they are drawn to heat, so it keeps every fire out, the signal fire included, and is running short of food.
+Thieves came ashore at night and took the stored guano. They smashed the signal equipment on the jetty to keep the Company from sending a ship in pursuit. The caretaker and his family are alive and trying to rebuild it.
 
 Possible answers: What has disturbed the birds?
 

@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Solid theocratic state detail — settlement hierarchy, river descriptions, plains settlements named specifically. Cross-references Umlas, Kumi Wood, Dunes of Tithonius, Pyrgion Forest (all map-confirmed). No geo conflicts detected."
 ---
-The theocratic nation of Xoth dominates southeastern Urok—a multi-racial covenant-state bound by shared worship of the Seven Patrons rather than blood or ancestry. See the full state entry for details on its religion, government, and the daemon-aided military that makes its neighbors nervous.
+The theocratic nation of Xoth dominates southeastern Urok—a multi-racial covenant-state bound by shared worship of the Seven Patrons rather than blood or ancestry. The Hierophancy governs from Umlas, and the aid its armies receive from daemons worries its neighbors.
 
 Xoth's territory spans diverse terrain: sacred forests, fertile plains, harsh desert, and a long coastline. The landscape shapes the faith as much as the faith shapes the landscape; every region has its patron, every feature its religious significance.
 

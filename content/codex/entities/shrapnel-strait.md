@@ -5,7 +5,7 @@ entityType: water
 blurb: "A rock-strewn strait between the central Dragon's Spine and the Pale Peaks. In the coldest winters, creatures from the peaks cross the ice northward."
 coordinates: [375, 572]
 zoomLevel: 4
-tags: ["strait", "geography", "force-leyline"]
+tags: ["strait", "geography"]
 sources: ["all_sections_formatted/Aboyinzu.md#L7974"]
 ---
 The Shrapnel Strait separates the central Dragon's Spine from the Pale Peaks to the south. It is named for the thousands of rock fragments that litter the water. Some are the size of houses, and others are large enough to support small fishing villages. The Fengruk dwarves say the rocks are debris from an explosion that broke the mountains here.
@@ -14,7 +14,7 @@ The Shrapnel Strait separates the central Dragon's Spine from the Pale Peaks to 
 
 The Fengruk of Gondurak keep records dating to the Second Eon, when titans still walked the mountains. According to their stonescribes, there was no strait here until the titan Vorukar died. Vorukar was a Force-attuned colossus who had helped build the World Forge, and he fell in battle against something that came from the Pale Peaks. When the killing blow fell, Vorukar released all the Force he held at once. The blast shattered the mountain range and opened a gap through the Dragon's Spine. The sea rushed in to fill it.
 
-The coastline is so jagged that the land looks as though it broke apart all at once. The rocks throughout the strait show the stress fractures an explosion would leave. A Force leyline runs directly beneath the deepest point of the strait, close enough to suggest a connection to the Sundering.
+The coastline is so jagged that the land looks as though it broke apart all at once. The rocks throughout the strait show the stress fractures an explosion would leave. The Fengruk take those fractures as evidence that Vorukar broke the mountains when he died.
 
 ### Navigation
 

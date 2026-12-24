@@ -29,9 +29,9 @@ On a clear day the titan's face is visible in the center of the cliff from miles
 
 Titans were colossal beings that ruled Alaria until the Ezz Rift, 12 million years ago, drove most of them to kill themselves or flee. Velkoreth was one of the rare survivors, and lived until the God War, about 75,000 years ago. Nabuhe oral histories describe its last days. Velkoreth fled south at the height of the God War, chased by forces that no longer exist, and was killed in battle here. Magical cold froze the body where it fell against the volcanic rock, and that cold still radiates from the bones. Rock has since grown over the skull and upper torso, so both look as though they have turned to stone. The bone underneath has not decayed.
 
-Velkoreth's heart is still decaying, very slowly, deep inside the mountain. Its life force seeps out and crystallizes as Frostfire, the fuel the Nabuhe harvest and the only dependable heat in Venalthier. The supply is finite. When it runs out, Velkoreth will be fully dead. Until then the titan is frozen partway between life and death.
+Velkoreth's heart is still decaying, very slowly, deep inside the mountain. Its life force seeps out and crystallizes as Frostfire, the fuel the Nabuhe harvest and the only dependable heat in Venalthier. The supply is finite. The cold has kept parts of the body alive since Velkoreth died in battle. When the last of the heart decays, no more Frostfire will form.
 
-The Nabuhe have the Frostfire by a pact their ancestors made. In return they watch the body and make sure nothing disturbs it. They keep the titan secret because other things remember the God War, and if one of them learned that Velkoreth was not quite dead, it might come to finish the killing.
+The Nabuhe have the Frostfire by a pact their ancestors made. In return they watch the body and make sure nothing disturbs it. They keep the titan secret because other things remember the God War, and if one of them learned that part of Velkoreth's heart still lived, it might come to destroy it.
 
 ### The Eye
 

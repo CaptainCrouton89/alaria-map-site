@@ -102,12 +102,12 @@ A scholar believes they can reconstruct the ritual Vael's mages used to steal Ka
 
 #### Mountainveil opens
 
-After four centuries, something has changed. The Force leyline has shifted, or Mountainveil's defenses have weakened, or the fortress's inhabitants have decided to reveal themselves. Kanzekill can feel it, and she is close to finding them.
+After four centuries, something has changed. Perhaps the Force beneath Mountainveil has weakened. The mages may have lost control of the veil, or the people inside may have decided to reveal themselves. Kanzekill can feel it, and she is close to finding them.
 
-#### The last Vaelish
+#### A Vaelish informant
 
 A descendant of the Kingdom of Vael surfaces, someone who knows family secrets and might know where Mountainveil is. They might be willing to trade that information for the right price. Kanzekill would pay anything for it, and others would kill to keep her from finding out.
 
 <!-- author-notes -->
-- The lair (2267) is in Emblydium in the western mountains, as in dragon-s-spine-coast and emblydium. Mountainveil is 64.3 miles east of the lair. Lady is to the northwest, not east: creature-lady places her near Tyvern, and the map puts that site 2,717.7 miles northwest of Kanzekill. Both `The last Vaelish` and `Kanzekill's Ultimatum` in mountainveil show she would bargain for the location.
+- The lair (2267) is in Emblydium in the western mountains, as in dragon-s-spine-coast and emblydium. Mountainveil is 64.3 miles east of the lair. Lady is to the northwest, not east: creature-lady places her near Tyvern, and the map puts that site 2,717.7 miles northwest of Kanzekill. Both `A Vaelish informant` and `Kanzekill's Ultimatum` in mountainveil show she would bargain for the location.
 - The village named after her is in the eastern Miramar foothills, about 550 miles from the lair, so the opening no longer calls it near.

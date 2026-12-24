@@ -59,7 +59,7 @@ The Glog Road cuts directly through the forest along higher ground, which is dam
 
 The Southern Edge skirts the forest along the foothills of The Screech and the Shasalassere Mountains. It is drier than the road but longer, and the mountain approaches have their own hazards.
 
-Most travelers take the Glog Road and hope Pelera isn't hunting that week.
+Most travelers take the Glog Road and hope Pelera is hunting elsewhere when they pass Shimmer Lake.
 
 ### Hooks
 
@@ -97,8 +97,6 @@ A crippled dragon hiding from Pelera. It cannot fly and it cannot leave. The fis
 
 Possible answers: What freezes the animals at the Lonely Lakes?
 
-A frostwalker lies on the bottom of the largest lake. It came ashore on ice long ago and sank. It draws the heat out of any warm creature that stands at the water's edge, and has emptied the lakes the same way.
-
 The water does it. Cold-Kethic seeps up through the lakebed and stays liquid until something living drinks it, then freezes the drinker from the inside. It keeps this property in a sealed bottle, and that is what the other parties want.
 
-An inscription does it. A Deoric working beneath the lakes holds a chamber shut by freezing whatever comes near it, and it spends the life of each animal it kills to keep working. The wildlife is gone, so its hold is weakening, and one of the other parties plans to feed it people.
+An inscription does it. A Deoric command written in titan-bone paste seals a chamber beneath the lakes. It freezes anything that comes near the water, and it spends the life of each animal it kills to keep working. The wildlife is gone, so its hold is weakening, and one of the other parties plans to feed it people.

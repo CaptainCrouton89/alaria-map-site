@@ -30,7 +30,7 @@ The largest of these lakes, Mirror Tarn, sits in a natural amphitheater at about
 
 Two viable passes cut through the Miramar range. The Slickrun Gap follows the river valley down to the strait coast, requiring no climbing but considerable care on the polished stone. The High Shoulder crosses the ridge at about six thousand feet, offering a faster route but demanding real mountaineering skill.
 
-Neither route is safe during Kanzekill's active hunting periods. The dragon uses the Miramar thermals for altitude, and she's been known to snatch travelers from exposed positions. Locals time their crossings around her patterns, watching for the warning signals from the towers that still function.
+Neither route is safe during Kanzekill's active hunting periods. The dragon uses the Miramar thermals for altitude, and she's been known to snatch travelers from exposed positions. Locals time their crossings around her patterns, watching for the warning fire on the tower at the village of Kanzekill.
 
 <!-- author-notes -->
-- The towers have stood empty for a little over four centuries, since the fall of Vael.
+- The Vaelish signal chain fell out of use a little over four centuries ago when Vael fell. The village of Kanzekill still lights one tower.

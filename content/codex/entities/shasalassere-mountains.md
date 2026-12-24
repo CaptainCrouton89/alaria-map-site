@@ -18,7 +18,7 @@ Centuries ago at least, and possibly millennia ago, mermaids traveled up the riv
 
 They look little like the merfolk of the sea. Their skin and hair are white, and their milky eyes do not work. They find prey by sound and by vibrations in the water, precisely enough that they have no need of sight. They have sharper teeth than sea merfolk, webbed and clawed fingers, and none of the social life merfolk normally have.
 
-Travelers cannot negotiate with them. The mermaids don't speak or make tools, and they don't seem to communicate beyond simple coordination while hunting. They burst out of the water, drag their prey under, and tear it apart. Groups that lose members to them rarely recover the bodies.
+Travelers cannot negotiate with them. Nobody has seen them make tools. Guides hear them click to one another when they hunt, but no guide has recognized words in the sounds. They burst out of the water, drag their prey under, and tear it apart. Groups that lose members to them rarely recover the bodies.
 
 Their range has grown over time. They have colonized every connected lake system in the Shasalassere, and their underground waterways extend north into the foothills of The Screech and west toward the Pinnacles of Rosensaw. Any body of water with an underground connection might contain them, and so might any river that flows out of these mountains.
 
@@ -85,8 +85,6 @@ During the coldest months some of the underground lakes freeze, which may trap o
 
 Possible answers: What made the Shasalassere mermaids different from sea merfolk?
 
-An inscription changed them. The deepest lake has a slab of titan bone on its floor, carved in Deoric with a definition of a creature that hunts in the dark. Merfolk who lived beside it became what it describes, and so does anyone who stays too long. Deoric costs life, and the slab spends the lives of the people the mermaids drag under. This is the starting point the scholar in The Source is looking for, and breaking the slab would stop new ones from being made.
+An inscription changed them. On the floor of the deepest lake lies a slab of titan bone. A command written on it in titan blood defines a creature that hunts in the dark. Merfolk who lived beside it became what it describes, and so does anyone who stays too long. Deoric costs life, and the slab spends the lives of the people the mermaids drag under. This is the starting point the scholar in The Source is looking for, and breaking the slab would stop new ones from being made.
 
 They were always a separate people. Gaea named them for dark water, and they are related to sea merfolk only in shape. Their clicks are a language that no traveler has recognized as one. The woman in The Mermaid Speaker has learned about forty words of it, and the mermaids take people because they consider the lakes and everything beside them to be theirs.
-
-They are drowned merfolk, overwritten by cold in the way frostwalkers are. The first group was trapped when a lake froze over them. They are strongest in the coldest months, so the merchants in The Winter Crossing are about to send people through at the worst time of year.

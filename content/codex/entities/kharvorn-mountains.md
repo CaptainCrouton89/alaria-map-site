@@ -54,23 +54,13 @@ The Kharvorn's high passes and interior valleys host Ikriel — the frost-transf
 
 The northern sub-ranges have changed hands within living memory. Two centuries ago the brother-dragons Rothogomos and Tepheranos came down on the dwarven kingdom of Argysis and broke it, and the southern basin of Anarak fell to dragon rule in the same generation. That fall pushed a wave of dwarven refugees east into Hephake and left the upper Kharvorn split between two dragons who have not moved against each other since.
 
-TODO
-
-### What Makes It Interesting
-
-TODO
-
-### What Will Go Wrong
-
-TODO
-
-#### Egül Mountains
+### Egül Mountains
 
 A sub-range of the Kharvorn Mountains, positioned east of the giant-infested basin that lies between Camaran (to the west) and Adron (to the south). This region is remote and treacherous, avoided by most travelers.
 
 ##### Nedgar's Castle
 
-Deep within the Egül Mountains stands the ruins of Nedgar's Castle, a collapsed fortress of impossible architecture. Nedgar was a reclusive hermit mage, famous throughout the realm for his paragon attunement to stone. He built a castle that defied the laws of physics and geology, with towers that twisted in impossible angles and walls that seemed to float without support.
+The ruins of Nedgar's Castle stand on the western slopes of the Egül Mountains, just above the basin floor. Nedgar was a reclusive hermit mage, famous throughout the realm for his paragon attunement to stone. He built a castle that defied the laws of physics and geology, with towers that twisted in impossible angles and walls that seemed to float without support.
 
 When Nedgar died, the castle collapsed, as if his will alone had held the structure together. Now the ruins are inhabited by animated stone beings: golems, statues, and fragments of architecture that aimlessly walk the halls, endlessly performing tasks for a master who no longer exists.
 
@@ -129,8 +119,6 @@ The Mnurvlyon exploit this dynamic with quiet skill. They trade with both sides,
 ### Myorna
 
 A state in the Kharvorn Mountains.
-
-TODO
 
 ### Ngül Mountains
 

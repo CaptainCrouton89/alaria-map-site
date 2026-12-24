@@ -67,4 +67,4 @@ There are islands. They are the tops of a drowned range, and the ruined enclosur
 
 There is no land. The sightings are the seaward side of Keth-Vorun's prison, a ring of ice cliffs around the pole high enough to show above the fog. Crews who sail close enough to be sure begin to understand the singing, which is why no confirmed report has come back.
 
-The crews saw Celestia. Ships that go far enough south cross the edge of the Material Plane, where Celestia can be glimpsed as a coast that no chart shows. A ship that lands there cannot bring its crew home unless each of them left a soul or shadow anchor behind.
+The crews saw the coast of Celestia through a break in the fog at the edge of the Material Plane. They turned back before they crossed. Anyone who crosses without leaving an anchor on the material side loses the way back to their own body.
