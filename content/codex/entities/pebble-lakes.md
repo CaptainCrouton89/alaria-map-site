@@ -6,7 +6,7 @@ blurb: "Shallow lakes with stony beds in the hills north of Tarn, without fish."
 coordinates: [148.08, 141.4]
 zoomLevel: 5
 relations:
-  - { rel: spatial, kind: within, target: "1195" }
+  - { rel: spatial, kind: within, target: "981" }
 review:
   aiWritten: true
 ---
