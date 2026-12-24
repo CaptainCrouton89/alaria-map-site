@@ -2,7 +2,7 @@
 id: "3742"
 name: "Hik"
 entityType: city
-blurb: "The city at the edge of the impossible, where exiles built a kingdom in the shadow of alien light."
+blurb: "A teflin city-state on the west coast of Xabraedia, founded by exiles and lit at night by the purple glow of Starfall."
 coordinates: [219.39, 416.87]
 zoomLevel: 4
 tags: ["citystate", "free-isles", "teflin"]
@@ -17,61 +17,82 @@ review:
   action: keep
   notes: "Velathi/teflin city-state on Xabraedia's W coast. Coherent, on-theme, matches map placement (W shore, near Starfall). Capital of island; only city pin."
 ---
-The city at the edge of the impossible, where exiles built a kingdom in the shadow of alien light. Hik sits on the western shore of Xabraedia, separated from the main Free Isles by The Spout and from normal reality by proximity to Starfall. The Velathi family, teflin outcasts who found refuge here generations ago, have adapted to the purple influence in ways that unsettle the other families. Their blood runs colors that aren't quite right, and their eyes see things they shouldn't.
+Hik is the only city on Xabraedia, a harbor on the island's west coast with the channel called The Spout between it and the Free Isles. It is ruled by the Velathi, a family of teflin outcasts who took refuge here generations ago. The city lies close enough to Starfall, a pool of energy from outside Alaria, that the pool has changed the people who live there. Velathi blood is the wrong color, and Velathi eyes see things other people's do not. The four ruling families of the Free Isles trade with them and are uneasy about it.
 
-#### The City
+### The city
 
-Hik occupies a crescent harbor on Xabraedia's western coast, positioned to trade with the main Free Isles while keeping Starfall at their backs. The city is smaller than the other Free Isles capitals but denser, buildings pressed close together in a maze of narrow streets and covered passages. The architecture shows teflin influences: geometric patterns, angular rooflines, windows placed for light at odd hours.
+Hik is built around a crescent harbor that faces the Free Isles, with Starfall inland behind it. It is smaller than the capitals of the Free Isles and more crowded. The buildings are pressed close together along a maze of narrow streets and covered passages. Teflin builders favor geometric patterns and angular rooflines, and they place their windows to catch the light at odd hours.
 
-The most striking feature is the illumination. At night, Hik glows faintly purple, the residual light of Starfall filtering through the Veluminante Forest and reflecting off polished surfaces throughout the city. Locals have adapted; visitors find it unsettling. The light is stronger closer to the forest edge, and the oldest parts of the city, nearest the interior, are visibly affected. Plants grow in wrong shapes. Shadows move without sources. Some walls seem to breathe.
+At night the whole city glows faintly purple. The light comes from Starfall, filters through the Veluminante Forest and reflects off polished surfaces all over Hik. Locals are used to it, and visitors find it unsettling. It grows stronger toward the forest. In the oldest districts, on the inland side, plants grow in the wrong shapes, shadows move with nothing to cast them, and some of the walls seem to breathe.
 
-The harbor is well-defended but welcoming to trade. Ships from across the Free Isles dock here regularly, though sailors rarely venture beyond the harbor district. The Velathi encourage this boundary; the inner city, they say, takes time to understand.
+The harbor is well defended and welcomes trade. Ships from all over the Free Isles dock here regularly, but their crews rarely leave the harbor district. The Velathi encourage them to stay there. If asked why, they say the inner city takes time to understand.
 
-#### The Velathi Family
+### The Velathi family
 
-The Velathi are teflin, the horned peoples whose daemon ancestry makes them outcasts in most of Alaria. Centuries ago, a teflin community fleeing persecution found Xabraedia and its strange purple pool. Rather than avoid Starfall, they embraced proximity to it. The energy changed them, slowly, over generations. Now the Velathi are something more than teflin, or something less, depending on who you ask.
+The Velathi are teflin, reddish-skinned elves who live under an ancient Deoric curse and are outcasts in most of Alaria. Centuries ago a teflin community fleeing persecution found Xabraedia and its purple pool, and chose to settle near it. Over the generations its energy changed them. People who deal with the Velathi disagree about whether they are now more than teflin or less.
 
-Donna Seraveth Velathi, the current patrón, has skin that shimmers with undertones of purple and eyes that occasionally reflect things that aren't there. She speaks rarely, communicates through trusted intermediaries, and has been known to answer questions before they're asked. The other families find her deeply unnerving. This is intentional, and it is also convenient, because a patrón who unsettles people is a patrón no one looks at closely enough to notice how tired she is, or how much of her day she spends deciding not to decide something.
+The current patrón is Donna Seraveth Velathi. Her skin shimmers with purple undertones, and her eyes occasionally reflect things that are not in the room. She speaks rarely and sends most of her messages through trusted intermediaries. She has been known to answer questions before they are asked. The other families find her deeply unnerving, which is what she intends. It also keeps them from looking at her closely enough to see how tired she is.
 
-The Velathi operate differently from the other families. Hierarchy is less rigid, decisions more collective, enforcement more... subtle. People who cross the Velathi don't die publicly. They change their minds, forget their plans, wake up somewhere they didn't mean to be. The family's connection to Starfall has given them access to abilities the other families can't counter or understand. And the Velathi alone among the region's powers stand outside the Blood Pact—so when the four-family order across The Spout strains to the breaking point its own fault lines promise, it is the Velathi, bound by none of the rules that route a Free Isles dispute into an arena, who stand to broker the pieces.
+The family is less rigid in its hierarchy than the families of the Free Isles, and it makes more of its decisions together. It also punishes people quietly. Someone who crosses the Velathi is not killed in public. They change their mind, or forget what they were planning, or wake up somewhere they never meant to go. The other families do not understand how this is done and have no way to counter it.
 
-#### Starfall's Influence
+The four families of the Free Isles have sworn the Blood Pact, which sends their disputes to the arena. The Velathi are not bound by it and follow it only when it suits them. The pact is under strain, and if it fails, the Velathi will be free to broker a settlement between the four families on terms the pact would not allow.
 
-The Velathi's power comes from their relationship with Starfall, the pool of extraplanar energy left by the disintegrated sky worm from Glyssen. They don't worship it, exactly, but they've learned to live with it in ways no one else has managed.
+### Starfall's influence
 
-Those born in Hik, especially those with Velathi blood, develop minor adaptations: enhanced night vision, sensitivity to psychic impressions, the occasional precognitive flash. The deeper you go into the city, the stronger these effects become. The Velathi leadership, who spend time in the Veluminante Forest itself, develop abilities that approach the supernatural. Some can taste lies. Some can see through walls. Some can make people forget they were ever there.
+Starfall is what remains of a sky worm from Glyssen that was disintegrated by titans. The Velathi do not quite worship the pool, but they have learned to live beside it as no one else has, and their power comes from it.
 
-The cost is visible. Velathi blood isn't quite red; it has a purple-brown tint that disturbs doctors from other cities. Their shadows sometimes move independently. Their oldest members sometimes speak in languages no one recognizes. The other families have noticed. They're not sure what to do about it.
+People born in Hik often develop small changes, especially if they have Velathi blood. They see well in the dark, pick up psychic impressions, and now and then glimpse something before it happens. These effects are stronger deeper in the city. The Velathi leaders spend time in the Veluminante itself, and their abilities go further. Some can taste lies, some can see through walls, and some can make people forget they were ever there.
 
-The Velathi describe all of this as adaptation, as the price of living beside Starfall, and that framing is the kindest available reading. The less kind one is that the something beneath the Veluminante—the thing they call Issoroth when they must call it anything—is rebuilding a mind out of theirs, and the gifts are the symptoms. The night-sight, the sensitivity to what others are about to feel, Seraveth answering before the question: these are not powers the family wields so much as evidence of how far they have already been extended into something that does not experience its own hours in order. The shadows keep separate appointments because part of the person is keeping them. Donna Seraveth governs a city whose ruling family is, slowly, becoming the nervous system of the forest it lives beside, and her precognition is the clearest proof that some of her is already standing in next week. She manages this. She does not direct it. The reassurance the Velathi offer the other families—that the spread is slowing, that Hik is fine—is the same reassurance she has stopped quite believing herself.
+The changes also show on the body. Velathi blood has a purple-brown tint that disturbs doctors from other cities. Their shadows sometimes move independently of them, and their oldest members sometimes speak in languages no one recognizes. The other families have noticed all this and have not decided what to do about it.
 
-#### The Arena
+#### What the changes mean
 
-Hik doesn't have a traditional coliseum. Instead, it has the Labirinto delle Ombre, the Labyrinth of Shadows, a sprawling maze-arena built into the edge of the Veluminante Forest, where the purple light is strongest and reality is most flexible.
+The Velathi call these changes adaptation, the price of living beside Starfall. In truth something beneath the Veluminante is rebuilding its mind out of theirs. When they have to name it, they call it Issoroth. It does not experience time in order, and neither does anyone it has begun to use. When Seraveth answers a question early, it is because part of her mind is already in the future, as much as a week ahead. A Velathi's shadow moves on its own because part of that person is somewhere else in time. The ruling family is slowly becoming the forest's nervous system.
 
-Fights in the Labyrinth are strange. The maze reconfigures between bouts. Shadows interfere unpredictably. Some combatants report fighting opponents who weren't there, or seeing things in the corners that watched without participating. Deaths are rare (the Labyrinth doesn't seem to want them), but the experience changes people. Champions from other cities who compete in Hik often refuse to return.
+Seraveth can manage what is happening to her family, but she does not control it. The Velathi tell the other families that the forest's spread is slowing and that Hik is fine. She has nearly stopped believing it.
 
-The crowds watch from elevated platforms around the maze's perimeter, betting not just on who will win but on what will happen. "Three shadow interventions in the first round" pays twelve to one. "Victor emerges speaking backwards" pays forty to one. It happened once.
+#### The question Seraveth avoids
 
-#### Economy
+Seraveth spends much of each day putting off one decision. Her relative Myrela Velathi has been entangled with Issoroth longer and more deeply than anyone alive, yet she still seems to be herself, and she appears to be sabotaging it from inside its mind. Seraveth knows that Issoroth could have invented this to keep the family from seeing how much it has already lost. If she trusts Myrela wrongly, or turns on her wrongly, the family is finished.
 
-Hik's economy runs on exotic goods, strange services, and carefully managed fear. The city trades in substances and materials found nowhere else: luminescent fungi from the Veluminante, minerals affected by Starfall's energy, preserved specimens of creatures that shouldn't exist. Alchemists, occultists, and desperate scholars pay premium prices.
+### The arena
 
-The Velathi also offer services the other families can't: information extraction through psychic means, memory modification, the removal of inconvenient recollections. These services are expensive, discreet, and absolutely never discussed publicly. Clients arrive by appointment, leave by arrangement, and rarely remember the details clearly.
+Hik has no ordinary coliseum. Its fights are held in the *Labirinto delle Ombre*, the Labyrinth of Shadows, a sprawling maze built into the edge of the Veluminante. The purple light is stronger there than in the city, and reality is less stable.
 
-Trade with the main Free Isles is steady but wary. Ships dock, load cargo, and leave quickly. The Velathi don't take offense. They prefer visitors who know their limits.
+The maze rearranges itself between bouts, and shadows interfere in the fighting without warning. Some combatants report opponents who were not there, or figures in the corners that watched and took no part. Deaths are rare, and the Labyrinth itself seems to prevent them. The experience still changes people, and champions from other cities often refuse to come back.
 
-#### The Veluminante
+Crowds watch from raised platforms around the edge of the maze. They bet on who will win and on what strange things will happen along the way. "Three shadow interventions in the first round" pays twelve to one. "Victor emerges speaking backwards" pays forty to one, and the bookmakers have had to pay it once.
 
-South of Hik, stretching toward Starfall, the Veluminante Forest glows with alien light. Trees twist in impossible spirals, bioluminescent fungi carpet the forest floor, and the wildlife has adapted in unsettling ways. The Velathi enter the forest regularly; outsiders are strongly discouraged.
+### Economy
 
-Those who enter without Velathi guidance often don't return. Those who do return aren't always unchanged. The forest seems to respond to intention: hostile visitors encounter hostile phenomena, while those the Velathi vouch for find the path clearer. Some theorize the forest is semi-sentient, a colony organism affected by Starfall's energy. The Velathi say it's just the forest. They smile when they say it.
+Hik sells things that are found nowhere else. Its merchants deal in luminescent fungi from the Veluminante, minerals altered by Starfall's energy, and preserved specimens of creatures that should not exist. Alchemists, occultists and desperate scholars pay premium prices for them.
 
-#### What Travelers Should Know
+The Velathi also sell services that the other families cannot offer. They can draw information out of a person's mind, alter memories, or remove the ones a client would rather not keep. The work is expensive and is never discussed in public. Clients come by appointment, their departure is arranged for them, and they rarely remember the details clearly.
 
-- Stay in the harbor district unless you have Velathi permission to go further.
-- The purple light is not harmful in small doses. Probably.
-- Don't stare at Velathi shadows. They notice.
-- Trading for Starfall-affected goods is legal but complicated. Bring documentation.
-- The Labyrinth of Shadows is not for tourists. Spectating is fine. Participating is ill-advised.
-- If a Velathi gives you advice, follow it. They rarely warn people twice.
+Trade with the Free Isles is steady but wary. Ships dock, load their cargo and leave quickly. The Velathi take no offense, because they prefer visitors who know their limits.
+
+### The Veluminante
+
+The Veluminante begins south of Hik and fills the interior of the island around Starfall, which lies southeast of the city. Its trees grow in impossible spirals, glowing fungi carpet the ground, and the wildlife has changed in unsettling ways. The Velathi go in regularly and strongly discourage anyone else from doing so.
+
+People who enter without a Velathi guide often do not return, and some of those who do come back changed. The forest responds to intention. Hostile visitors meet hostile phenomena, and visitors the Velathi vouch for find the path clearer.
+
+Some of the alchemists and occultists who buy specimens in Hik suspect that the forest is a single, half-aware colony organism. They are close to the truth, since the forest is the body Issoroth is growing for itself. The Velathi tell them it is just a forest, and smile as they say it.
+
+### What travelers should know
+
+- Stay in the harbor district unless the Velathi have given you permission to go farther.
+- The purple light is probably harmless in small doses.
+- Do not stare at a Velathi's shadow. It will notice.
+- Trade in goods affected by Starfall is legal but complicated, so bring documentation.
+- Visitors may watch the fights at the Labyrinth of Shadows. Entering as a combatant is a bad idea.
+- If a Velathi gives you advice, follow it. They rarely warn anyone twice.
+
+<!-- author-notes -->
+Teflin: this page used to call them "the horned peoples whose daemon ancestry makes them outcasts". race-elf-teflin.md and race-elf.md make them reddish-skinned elves under a Deoric curse, and this page's own inhabitedBy edge points there, so the text now follows the race page. They are still outcasts.
+
+Open conflict: race-elf-teflin.md puts the cursed titan-bone inscription somewhere in Hik, which suggests the Teflin line was cursed there. This page has people who were already teflin arriving centuries ago as refugees. The text does not say where or when the curse took hold.
+
+Starfall's direction (southeast of Hik) comes from the painted map. Hik is on Xabraedia and is not one of the Free Isles capitals, so it is compared with them and not counted among them.
+
+Myrela Velathi is brought over from the public text of creature-issoroth.md, because the decision Seraveth avoids made no sense without her. Whether she is real or something Issoroth made is deliberately unresolved. Do not settle it here.
