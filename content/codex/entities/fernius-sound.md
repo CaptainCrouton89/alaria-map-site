@@ -2,30 +2,34 @@
 id: "3363"
 name: "Fernius Sound"
 entityType: water
-blurb: "The body of water east of Petrona Septia Island, separating the island from the scattered archipelagos and open waters beyond."
+blurb: "A deep, calm inlet on the east coast of Petrona Septia Island that opens into the Chykos Strait and gives Rilyn its access to the sea."
 coordinates: [45, 340]
 zoomLevel: 4
 tags: ["sea", "geography"]
 sources: ["all_sections_formatted/Upoceax.md#L185"]
 ---
-The body of water east of Petrona Septia Island, separating the island from the scattered archipelagos and open waters beyond. Fernius Sound is broad, deep, and relatively calm — better sailing than the hazardous waters around the Tyvern Isles to the north or the shallow approaches to Phylos Bay in the west.
+Fernius Sound is a broad, deep inlet on the east coast of Petrona Septia Island, opening eastward into the Chykos Strait. The forested Surkelm Coast forms its northern shore and Puma Wood its southern one, and the Urun Mountains of Moigos rise to the west. The water is relatively calm. Sailors have an easier time here than among the hazards around the Tyvern Isles to the north, or in the shallows of Phylos Bay on the island's west coast.
 
-The sound sees moderate traffic: fishing boats from the Petrona Septia settlements, occasional merchant vessels heading to or from Rilyn, and the rare ship making for the more remote eastern destinations. It's not a major trade route — Petrona Septia's states don't generate enough commerce for that — but it's navigable and relatively safe.
+Traffic is moderate. Most of the boats are fishing craft from Petrona Septia's own settlements. Merchant vessels call occasionally on their way to or from Rilyn, and once in a while a ship sets out from here for the remote lands to the east. The island's states produce too little for export to make the sound a major trade route.
 
-#### Character
+#### Sailing the sound
 
-Fernius Sound lacks the dramatic dangers of other regional waters. No hidden reefs tear at hulls. No supernatural darkness bleeds from nearby shores. No volcanic ridges lurk below the surface. The sound is simply a stretch of sea that ships cross without incident.
+The sound has no hidden reefs or volcanic ridges, and it lies well away from the unnatural darkness around the Isle of the Night. Ships usually cross it without incident.
 
-This very ordinariness makes Fernius Sound valuable. Ships that want to avoid the complications of Scatter Sound or the Kappa-controlled approaches to Moigos can circle around through Fernius Sound instead. The route is longer but simpler — useful for captains who prefer predictable sailing over faster passages with complications.
+Captains use it to avoid two worse approaches to the island: the reefs and shifting channels of Scatter Sound to the northwest, and the waters off Moigos that the Kappa control. They sail around to the east coast and land in Fernius Sound instead. The trip is longer, but a captain can predict how it will go. Cargo bound for Moigos still has to cross the Urun Mountains by the Fernius Gap, a narrow pass where the Kappa hold both ends and charge a toll.
 
-#### Rilyn's Access
+#### Rilyn's harbors
 
-Rilyn, the Splinkreen city-state on Petrona Septia's eastern shore, has its primary sea access through Fernius Sound. The Splinkreen aren't major seafarers — their culture is oriented toward forests rather than water — but they maintain small harbors for the fishing and limited trade that their economy requires.
+Rilyn, the Splinkreen city-state in Puma Wood, reaches the sea mainly through Fernius Sound. The Splinkreen are a forest people and few of them are sailors, but they keep small harbors for fishing and for the limited trade their economy needs.
 
-Ships visiting Rilyn typically approach through Fernius Sound, avoiding the more complicated routes around the island's other coasts. The Splinkreen welcome visitors, in their slow and deliberate way, though the city-state doesn't generate enough trade to attract many merchant vessels.
+Ships visiting Rilyn usually come in through the sound because the routes around the island's other coasts are more complicated. The Splinkreen welcome visitors, though they are slow and deliberate about it, and a merchant should expect business to take time. Few merchants come, since the city has little trade to offer them.
 
-#### The Eastern Waters
+#### The eastern waters
 
-Beyond Fernius Sound lies the open sea — the Agreben Sea to the south and east, eventually reaching the distant coasts of other lands. Few ships from Petrona Septia venture that far. The island's states are oriented inward, toward each other and the nearby coasts, not toward distant maritime connections.
+East of the sound, the Chykos Strait separates Petrona Septia from the island of Urok. The strait leads northeast to the Agreben Sea and south to the Bejeweled Sea. Few ships from Petrona Septia go that far, because the island's states deal mostly with each other and with the nearby coasts.
 
-Occasionally, ships from far lands appear in Fernius Sound, having crossed the open water for reasons of their own. These visitors are rare enough to be memorable. What they're looking for on Petrona Septia — trade, information, something else entirely — varies with each arrival.
+Ships from distant lands do occasionally cross the open water and appear in Fernius Sound. They are rare enough that people remember each one. Some come to trade and others come for information, and a few want something else on Petrona Septia entirely.
+
+<!-- author-notes -->
+- Geography corrected to the painted map. This page used to describe the sound as open water east of Petrona Septia, separating the island from scattered archipelagos, with the Agreben Sea to the south and east. The map draws the sound as an inlet in the island's east coast, opening into the Chykos Strait, with the Surkelm on its north shore and Puma Wood on its south. The Agreben Sea is to the northeast, the Bejeweled Sea is to the south, and Urok lies across the strait.
+- Because the sound is an inlet, ships cannot pass through it to get around the island. The detour that avoids Scatter Sound and the Moigos approaches now ends in the sound. The Fernius Gap comes from the Urun Mountains page.
