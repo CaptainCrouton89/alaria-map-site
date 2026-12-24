@@ -1,20 +1,21 @@
 ---
 id: "1723"
-name: "Tasqh Evikkris"
+name: "Tasah Evikktus"
+aliases: ["Tasah Evikktis", "Tasqh Evikkris", "Tasah Evikktus River"]
 entityType: water
-blurb: "A broad, slow-moving river marking the western boundary of Echem Yiakraxes, the Tasqh Evikkris is the only safe passage through the region—and \"safe\" is relative."
+blurb: "A broad, slow-moving river marking the western boundary of Echem Yiakraxes, the Tasah Evikktus is the only safe passage through the region—and \"safe\" is relative."
 coordinates: [281, 441]
 zoomLevel: 4
 tags: ["river", "geography", "trade route"]
-sources: ["all_sections_formatted/Aboyinzu.md#L2784"]
+sources: ["all_sections_formatted/Aboyinzu.md#L2784", "all_sections_formatted/Aboyinzu.md#L1706"]
 relations:
   - { rel: spatial, kind: within, target: "1549" }
 ---
-A broad, slow-moving river marking the western boundary of Echem Yiakraxes, the Tasqh Evikkris is the only safe passage through the region—and "safe" is relative. The name comes from an indigenous Aboyinzan language, roughly translating to "the watching water" or "water that sees." Locals claim the river has a spirit, and that spirit dislikes the Terrogones.
+A broad, slow-moving river marking the western boundary of Echem Yiakraxes, the Tasah Evikktus is the only safe passage through the region—and "safe" is relative. The name comes from an indigenous Aboyinzan language, roughly translating to "the watching water" or "water that sees." Locals claim the river has a spirit, and that spirit dislikes the Terrogones.
 
 #### The Lifeline
 
-For caravans, pilgrims, and anyone else who needs to transit the northwestern Deadloop region without crossing Terrogone territory, the Tasqh Evikkris is the only option. The river runs roughly north-south, fed by highland tributaries in the Anna P'Sue region and eventually emptying into the Deadloop's western reaches.
+For caravans, pilgrims, and anyone else who needs to transit the northwestern Deadloop region without crossing Terrogone territory, the Tasah Evikktus is the only option. The river rises in the mountains of [[1579|Grustos]] and runs south past the ruins of [[1715|Skyloft Castle]]. It then turns southeast, takes in streams from the Bolsaña P'Suelos forest, and flows south along the western edge of Echem Yiakraxes to the sea at the Deadloop. By its bends, that is about 230 miles from the castle to the sea. The river already had its name while Skyloft Castle stood, and the castle may have been built there because of it.
 
 Traffic stays close to the water. Flat-bottomed barges carry goods and passengers, poled along by crews who know the river's moods intimately. Portage points at rapids and shallows see small communities, not quite towns, more like permanent camps, where travelers can resupply, hire guards, or wait for safer conditions.
 
@@ -22,16 +23,16 @@ The crossing from the river's western bank to anywhere east of Echem Yiakraxes r
 
 #### Why the Terrogones Avoid It
 
-The Terrogones don't hunt the riverbanks. They'll pursue prey to within a hundred yards of the water, then break off. They don't drink from the Tasqh Evikkris when other water sources are available. Family groups whose territories border the river treat it as a hard boundary, not contested ground.
+The Terrogones don't hunt the riverbanks. They'll pursue prey to within a hundred yards of the water, then break off. They don't drink from the Tasah Evikktus when other water sources are available. Family groups whose territories border the river treat it as a hard boundary, not contested ground.
 
 **Theories:**
 
-- **The current.** The Tasqh Evikkris runs deceptively fast beneath its calm surface. Terrogones are powerful but not buoyant; several have drowned attempting to cross.
+- **The current.** The Tasah Evikktus runs deceptively fast beneath its calm surface. Terrogones are powerful but not buoyant; several have drowned attempting to cross.
 - **The spirit.** Indigenous peoples have maintained shrines along the river for generations. Some believe an elemental or nature spirit inhabits the water, one with ancient grudges against the Chulpe.
 - **Learned behavior.** Something in the river—crocodilian predators, aggressive fish, waterborne parasites—made the Terrogones' ancestors avoid it, and the prohibition passed down.
 - **Agreement.** The most unsettling theory: that whatever controls Nyavminthk Castle established the river as a boundary, and the Terrogones obey.
 
-Whatever the reason, the effect is consistent. The Tasqh Evikkris flows through Terrogone territory without being part of it.
+Whatever the reason, the effect is consistent. The Tasah Evikktus flows through Terrogone territory without being part of it.
 
 #### The River Itself
 
@@ -54,10 +55,14 @@ These communities are polyglot, transient, and deeply practical. They don't wast
 
 #### For Adventurers
 
-The Tasqh Evikkris offers:
+The Tasah Evikktus offers:
 
 - **Safe transit** through otherwise impassable territory, with all the encounters that implies
 - **River communities** as sources of information, supplies, and local guides
 - **The mystery** of why the Terrogones avoid it—and whether that protection can be extended or exploited
 - **The spirit** that locals believe inhabits the water, which may or may not be real, and may or may not be friendly
 - **A staging point** for expeditions into Echem Yiakraxes, including attempts on Nyavminthk Castle
+
+<!-- author-notes -->
+- The river had two pages under two spellings, this one and 1592. The map prints Tasah Evikktus by Skyloft Castle and Tasah Evikktis lower down.
+- The tributaries came from "the Anna P'Sue region", a name found nowhere else. The map has the river rise in Grustos and take in streams from the Bolsaña P'Suelos.

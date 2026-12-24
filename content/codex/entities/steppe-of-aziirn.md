@@ -37,6 +37,8 @@ Summer heat can kill, and winter cold can kill faster. Across most of the steppe
 
 Most of the people who live on the steppe are nomadic herders. They follow their horses, cattle, and sheep across the grasslands from one seasonal pasture to the next. The groups speak different languages and keep different customs, but they all know how to survive here.
 
+The Jae-Kai are nomads who herd spirits. They descend from the scattered [[race-human-vyanoweir|Vyanoweir]], and their route runs about 450 miles northeast across the steppe, from Tryx Lake in the orc state of Tarn to Lev's Salvation. They are close to the Tarni, whose warriors bind their souls to their bodies, which makes them hard to kill. When the Jae-Kai attend a warrior's death, one of them spends a little of their own life on a Deoric command that holds the spirit with them. At Lev's Salvation they release it to cross to Celestia.
+
 The central steppe is called the Empty Quarter, and it is uninhabited for much of the year. Even the nomads avoid its deepest interior during the harsh seasons. Anyone encountered there is either lost, desperate, or extremely dangerous.
 
 Small settled communities survive where the steppe meets other terrain: along rivers, at forest edges, and in the foothills. The nomads come to them to trade with the wider world.
@@ -52,3 +54,4 @@ The Grand Tolkarsus valley is the only practical route across the southern stepp
 - The restriction on trees away from watercourses now excludes the eastern rise, where this page describes scattered trees. The claim that the steppe offers no shelter now allows for the caves and year-round spring described in Lev's Salvation.
 - Names Ezra's Temptation as a wood on the steppe, matching its own page.
 - Ezra's Temptation stands on open grass with no stream, so it is the exception to the rule about watercourses.
+- The Jae-Kai come from a second page about the steppe, `creature-steppe-of-aziirn`, now removed. It said only that they herd spirits from Tryx Lake to Lev's Salvation and take the Tarni's spirits to their freedom. That they hold the spirit with a Deoric command of their own is made up here, from their Vyanoweir descent. The warrior's own soul-binding does not keep the spirit from crossing to Celestia.

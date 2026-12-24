@@ -1,6 +1,7 @@
 ---
 id: "2270"
 name: "Lake Morgan and the Erginya River"
+aliases: ["Lake Morgan", "Erginya River"]
 entityType: water
 blurb: "Lake Morgan sits in the northwestern corner of The Glog, a cold, deep body of water approximately two miles across at its widest point."
 coordinates: [428, 554]

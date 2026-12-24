@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L4513"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-A forest on the southern edge of the Piktiniti Desert, spilling down toward the coast where the land becomes less arid. Melodia is named for the sound its trees make in the wind, which is close enough to music that visitors call it singing.
+A forest on the southern edge of the Piktiniti Desert, spilling down toward the coast where the land becomes less arid. Melodia is named for the sound its trees make in the wind, which is close enough to music that visitors call it singing. A [[manual-mpghmiq2-zazu5|small wood in Eros]], about 1,000 miles away, has the same name and none of the music.
 
 ### The music
 

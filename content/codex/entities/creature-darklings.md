@@ -20,7 +20,7 @@ Darklings stand three to four feet tall, slight and wiry, with skin so deeply bl
 Inside the darkness they make, Darklings are effectively invisible. Even the gleam of their eyes disappears, though a person standing nearby may still feel watched.
 
 ### The darkness
-Every Darkling is born with a magical attunement to shadow. Nobody has to teach it to them. A Darkling can call darkness, thicken it, and shape it, and the shadows nearby shift to hide them.
+Every Darkling is born with a magical attunement to shadow. Nobody has to teach it to them. How the first of them came by it is told on [[race-goblin-darkling|the page about them as a people]]. A Darkling can call darkness, thicken it, and shape it, and the shadows nearby shift to hide them.
 
 Ordinary light fails against this darkness. Torches, lanterns, and even daylight filtered through the canopy grow dim and go no further. Magical light can get through, but it is weakened. Darklings see perfectly inside their own darkness, and outsiders see nothing.
 

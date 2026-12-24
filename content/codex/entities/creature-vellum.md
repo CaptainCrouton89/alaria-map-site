@@ -1,6 +1,7 @@
 ---
 id: "creature-vellum"
 name: "Vellum"
+aliases: ["Tellchart"]
 entityType: creature
 blurb: "A walking registry of ledgers, wax and dead clerks' finger-bones. Wardens in Zylogmus use its register to decide who will be burned."
 tags: ["creature", "zylogmus", "record-construct", "leader"]

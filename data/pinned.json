@@ -6200,15 +6200,6 @@
     "type": "water",
     "pinnedAt": "2026-05-03T02:33:07.037Z"
   },
-  "1592": {
-    "coordinates": [
-      274,
-      435
-    ],
-    "zoomLevel": 5,
-    "type": "water",
-    "pinnedAt": "2026-05-03T02:33:17.381Z"
-  },
   "1594": {
     "coordinates": [
       290,
@@ -9667,8 +9658,8 @@
   },
   "2797": {
     "coordinates": [
-      91,
-      258
+      91.44,
+      257.5
     ],
     "zoomLevel": 5,
     "type": "town",

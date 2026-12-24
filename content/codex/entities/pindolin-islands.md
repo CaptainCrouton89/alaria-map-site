@@ -15,7 +15,7 @@ review:
   notes: "Region body coherent and on-theme: archipelago of drowned Dragon's Spine peaks, three-dragon truce, three leylines. Matches NE-SW island chain on map and the 3 dragon member pins. Long but rich worldbuilding, not generic filler."
 relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-oboros-the-cunning" }
-  - { rel: culture, kind: inhabitedBy, target: "creature-elebria" }
+  - { rel: culture, kind: inhabitedBy, target: "2228" }
   - { rel: culture, kind: inhabitedBy, target: "creature-findra-the-glassy-eyed" }
 ---
 The Pindolin Islands are a cold, foggy archipelago off the Dragon's Spine Coast, where the mountain range breaks apart into the sea. They form a long arc that leaves the mainland heading northeast and then bends north, roughly 800 miles from east to west and 1,100 miles from north to south, with the Abyssal Ocean beyond. Three dragons claim separate territories here, and almost nobody else lives on the islands.
@@ -44,7 +44,7 @@ Oboros, the Cunning, is a blue-scaled Water dragon who lairs in the central isla
 
 Elebria, a lava dragon, claims the volcanic southwestern islands where the Earth and Fire leylines intersect. Lava occasionally reaches the surface there. Her scales shift between black stone and molten orange as her temperature changes. She is the most territorial of the three, and entering her waters is effectively suicide.
 
-The three keep an informal truce because they have nothing to fight over. Their territories and hunting grounds barely touch, and none of them wants what the others have. A new dragon could end that, and so could a leyline that moved. An outside threat might force them to work together or set them against each other.
+The three keep an informal truce because they have nothing to fight over. Their territories and hunting grounds barely touch, and none of them wants what the others have. A new dragon could end the truce. So could a failure of the magic that sustains one of the lairs. An outside threat might force them to work together or set them against each other.
 
 ### The leylines
 
@@ -106,7 +106,7 @@ Beyond the Fog Wall lie the Empty Islands. Some are large enough to support ecos
 
 ### History
 
-About 600 years ago the kingdom of Vael, which controlled passes through the Dragon's Spine, tried to set up trading posts in the western Pindolins. Most failed within a decade. The survivors fled when the dragon Kanzekill began her rampage on the mainland.
+About 600 years ago the kingdom of Vael, which controlled passes through the Dragon's Spine, tried to set up trading posts in the western Pindolins. Most failed within a decade. A few posts lasted nearly two centuries. The descendants of the first traders abandoned them when Kanzekill attacked Vael on the mainland.
 
 The three dragons arrived between about 500 and 300 years ago. Elebria was first and claimed the volcanic south. Oboros took the central waters perhaps a century later. Findra came last, driven to these shores by whatever blinded her.
 
@@ -125,7 +125,7 @@ It is a single fog-stalker colony hundreds of miles long. It has grown so large 
 
 Vetral's tritons raised it by working the leylines from the seabed, to keep surface crews off the Abyssal Shelf where the kraken-matriarchs breed. The treaty with Oboros has a clause about it, and he knows the hour each month when the tritons let it thin.
 
-It is steam. The Fire leyline runs on northeast past Elebria's island and surfaces along the edge of the Abyssal Shelf, where it heats the deep water. If the Furnace is cooling because the leyline is moving, the Fog Wall will spread or fail within a few years.
+It is steam. The Fire leyline runs on northeast past Elebria's island and surfaces along the edge of the Abyssal Shelf, where it heats the deep water. If the Furnace is cooling because the Fire leyline is weakening, the Fog Wall will thin within a few years.
 
 Possible answers: What happened to the builders on the Empty Islands?
 

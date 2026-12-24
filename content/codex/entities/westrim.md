@@ -95,7 +95,7 @@ Facts changed in the prose pass, to agree with the member pages:
 - The Dragon's Roost was "near Lise". lise.md and creature-surrey-mahaila.md put it in the city.
 - Emyrron the Vile was listed as a dragon of Westrim. emyrron-the-vile.md puts it in the Mighty Mountains, within Old Tolaria, and innerrim.md lists it too, so the entry was removed here.
 
-Empty headings removed, still to be written: Political Climate, What Makes It Interesting, What Will Go Wrong, Juda's Perch, Mount Kthaki. Neither place has a page under that name. jun-a-s-perch.md (Juña's Perch, in the Innerrim) may be the same place as Juda's Perch.
+Empty headings removed, still to be written: Political Climate, What Makes It Interesting, What Will Go Wrong, Juda's Perch, Mount Kthaki. Both are misspellings of places on the map that have their own pages outside this region: Juña's Perch (jun-a-s-perch) in the Innerrim, and Mt. Kthakli (mt-kthakli) just north of Melaia in the Eronia Range.
 - `dunes-of-kunagi.md` limits the claim about water to the interior, and `benshu-s-promise.md` requires just one correct answer. In `husakas.md` the streams take personal memories, not skills or general knowledge, and the Weeping Wells supply safe water.
 - Husakas is in the southeast of the Dunes on the painted map. It was described as southwestern.
 - The East Naruaghin are west of Lise on the painted map, and Inteus stands on the Gulf of Norag about 50 miles southwest of the city. Enapay was described as having no coastline, with the Gulf 30 miles south.

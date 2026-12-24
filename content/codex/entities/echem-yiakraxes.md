@@ -39,7 +39,7 @@ Nobody crosses Echem Yiakraxes by choice. Those who must, usually pursuing bount
 - Never approach water. Terrogones stake out every watering hole. Bring everything you need or die thirsty.
 - If you see a bone totem, you're already being watched. Turn back. Running triggers pursuit.
 
-The Tasqh Evikkris river along the western edge offers the only reliable transit. River traffic stays close to the water; the Terrogones rarely hunt the banks. Why they avoid the river is unclear. Possibly the current is too strong for their bulk, possibly something in the water they've learned to respect.
+The Tasah Evikktus river along the western edge offers the only reliable transit. River traffic stays close to the water; the Terrogones rarely hunt the banks. Why they avoid the river is unclear. Possibly the current is too strong for their bulk, possibly something in the water they've learned to respect.
 
 #### What It Looks Like
 

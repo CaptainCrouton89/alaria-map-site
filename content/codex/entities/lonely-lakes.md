@@ -2,11 +2,11 @@
 id: "1914"
 name: "Lonely Lakes"
 entityType: water
-blurb: "Lakes in the Dalizi Wildlands."
+blurb: "A few small lakes in thick forest in the Dalizi Wildlands, about 80 miles south of Sarmamayo."
 coordinates: [360, 535]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L4449"]
 relations:
   - { rel: spatial, kind: within, target: "1978" }
 ---
-Lakes in the Dalizi Wildlands.
+These Lonely Lakes are a few small lakes in thick forest in the Dalizi Wildlands, about 80 miles south of [[manual-mph5qnsd-i1l38|Sarmamayo]]. They have nothing to do with the [[manual-mph5n21d-uvyoa|Lonely Lakes of The Glog]], a chain of lifeless lakes near the northeastern coast, almost 800 miles away.

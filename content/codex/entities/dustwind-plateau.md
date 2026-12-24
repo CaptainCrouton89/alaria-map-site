@@ -66,15 +66,16 @@ Many guides blame King Kasper. They think the harm done by his death-curse drift
 
 ### The dust trade
 
-The reddish dust has alchemical properties. Used properly, it strengthens fire magic, and it is a component in various preparations. House Velani maintains dust-collection operations at several points on the plateau and ships the dust to markets across Alaria.
+The reddish dust has alchemical properties. Used properly, it strengthens fire magic, and it is a component in various preparations. House Marolin maintains dust-collection operations at several points on the plateau and ships the dust to markets across Alaria.
 
-House Velani pays the collectors to tend the screens that catch the dust and the vessels that store it. They work alone for weeks at a time. Even by plateau standards they are an odd lot. The isolation drives some mad. Others find peace in it.
+House Marolin pays the collectors to tend the screens that catch the dust and the vessels that store it. They work alone for weeks at a time. Even by plateau standards they are an odd lot. The isolation drives some mad. Others find peace in it.
 
 <!-- author-notes -->
 - The two explanations of the dead wind zones (Kasper's curse, or something centuries older) were credited to unnamed scholars. They are now credited to the plateau's guides.
 - The name "the commons" applies to the Mueras Highlands as a whole, including the hills at the edge of the plateau. The Highlands are unclaimed, but `mueras.md` also lists the Beak as unclaimed.
 - The map puts the Highlands northwest of the plateau and Grimreach east of it. The Southern Passage still leads toward Grimreach from the Beak.
 - The two explanations for the voices both had merit in the original. This page and `mueras.md` distinguish the sound of wind in eroded rock from the whispers of the dead of Kaspion.
+- The house that collects the dust was called House Velani. The Velani are the forest people of Kyullyuk, so the house is now Marolin.
 
 Possible answers: what is the dustwalker?
 
@@ -82,7 +83,7 @@ It is a great cat, of a kind that once hunted across the whole plateau and is no
 
 It is a Sharabha, one of the lion people of Byonowidi, living here in exile. Some witnesses saw a lion's head and others saw a person, and both were right. The exile crawls up to the offerings to stay out of sight, and the clawed handprints look like the tracks of a large cat. A careful tracker will find the marks of human heels behind them. The exile lives on the offerings and will not come near a caravan that might carry word home. A party that leaves a message with the food may get an answer. The exile knows every spring at the plateau's edges.
 
-The tracks are made by dust collectors of House Velani who went mad during their weeks alone. They wear cat hides, tie carved paws to their feet, and take the offerings to eat. There are five or six of them, which is why the descriptions differ. House Velani knows, and says nothing because the legend keeps thieves away from its dust screens.
+The tracks are made by dust collectors of House Marolin who went mad during their weeks alone. They wear cat hides, tie carved paws to their feet, and take the offerings to eat. There are five or six of them, which is why the descriptions differ. House Marolin knows, and says nothing because the legend keeps thieves away from its dust screens.
 
 Possible answers: what haunts the dead wind zones?
 

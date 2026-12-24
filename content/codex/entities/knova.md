@@ -39,13 +39,13 @@ Those slopes belong to the Drachma, black-haired seafaring humans who make up mo
 
 The fortress is built of local stone reinforced with iron, which gives the walls a metallic sheen in sunlight. The main gate faces the harbor. Smaller gates open onto the training grounds and onto the mine tunnels that run all through the mountain.
 
-The Serpent Skull hangs in the central courtyard. It came from the enormous sea serpent Commandant Vesk killed in single combat. The Commandant's seat is the Iron Throne, forged from the weapons of defeated challengers. Below, in the Deep Forges, smiths work metal over natural heat vents inside the mountain. Students fight each other for advancement on the terraces outside, which are called the Proving Grounds.
+The Serpent Skull hangs in the central courtyard. It came from the enormous sea serpent Commandant Vesk killed in single combat. The Commandant's seat is the Iron Throne, forged from the weapons of defeated challengers. Below, in the Deep Forges, smiths work metal over natural heat vents inside the mountain. Students fight each other for advancement on the terraces outside.
 
 ### The lesser islands
 
 Dozens of smaller islands surround the main one, and the Academy uses many of them. Students are sent to the Training Rocks, a group of bare outcroppings, for survival exercises and as punishment. The Iron Veins are mining islands, pocked with tunnels and worked by crews. Small fortified positions called the Garrison Points watch the approach routes.
 
-Final examinations take place on an island called the Proving Ground, which is separate from the terraces of nearly the same name at the fortress. Students are dropped there with minimal equipment. To pass, they must survive, fight, or reach an extraction point.
+Final examinations take place on an island called the Proving Ground. Students are dropped there with minimal equipment. To pass, they must survive, fight, or reach an extraction point.
 
 ### The triton waters
 
