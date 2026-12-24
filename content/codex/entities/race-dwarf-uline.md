@@ -23,6 +23,8 @@ Living underground had several effects the Uline did not expect, and they have s
 
 Underground life also came with hardships. Apart from the monsters of the deep, fish, fungi, and insects are nearly the only things alive down there. The deep tunnels are hot and have little airflow, so the Uline have to bring in air from above. They built networks of vents leading to the surface and work them with long chains, which is how they got the nickname "chain dwarves."
 
+Mining marks the body as well. Rock dust gets into a miner's cuts and heals under the skin, leaving small blue lines that never fade. Most Uline who have worked a rock face have them on their hands and forearms, and can say which accident each one came from.
+
 The shadereavers and other monsters from the dark were even harder to deal with. The Aureum dwarves built passageways lined with huge mirrors to carry sunlight deep into the caves and protect themselves from these creatures. The Uline relied on iron. To this day, their children are taught from a young age to wield the heavy iron blades and hammers used to fight the monsters.
 
 Living underground has made the Uline rough, tough, and pragmatic, but they are usually good-natured, and sometimes downright jolly. Even so, it is unwise to get into an argument with one. The Uline have done things the same way for thousands of years, and many of them do not welcome change. When a disagreement does arise, it usually goes to higher-ranking members of the community, who have the final say.
@@ -30,3 +32,6 @@ Living underground has made the Uline rough, tough, and pragmatic, but they are 
 #### Aspects
 - Stubborn to a fault
 - I respect true authority
+
+<!-- author-notes -->
+The blue marks were added for the campaign Four Hundred at Low Ford and are provisional.

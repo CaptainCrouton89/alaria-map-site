@@ -38,7 +38,7 @@ That is why Erasnus has spent the last decade as the Alliance's most anxious mem
 
 #### Adnar
 
-The country's grain port, in the south, positioned for trade with Ubrik and the southeastern routes. The silvertongue crisis has made it the first stop for the refugees pushed out of the dwarf country, and its warehouses now hold more people than grain. Feeding them has turned every grain contract Adnar signs into something the council watches closely, which is how one failed delivery became the case that may decide whether the Alliance holds.
+The country's grain port, in the west, at the head of a long inlet of the Middle Sea. Ships from Ubrik reach it through the Telphineas Strait. The silvertongue crisis has made it the first stop for the refugees pushed out of the dwarf country, and its warehouses now hold more people than grain. Feeding them has turned every grain contract Adnar signs into something the council watches closely, which is how one failed delivery became the case that may decide whether the Alliance holds.
 
 #### The bond before the court
 
