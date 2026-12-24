@@ -11,79 +11,58 @@ relations:
   - { rel: spatial, kind: within, target: "2484" }
   - { rel: culture, kind: inhabitedBy, target: "race-human-stone-men" }
 ---
-Part of the greater Wurmspine range, the Wurn Mountains form Enymu's northern border. Home to the Stone Men—a human subculture whose gray, rock-hard skin marks generations of elemental exposure. Switzerland vibes: alpine meadows, dramatic peaks, isolated valleys, and a people who want to be left alone.
+The Wurn Mountains are the eastern alpine stretch of the Wurmspine and form Enymu's northern border. They are home to the Stone Men, a human people with gray skin as hard as rock, who live in isolated valleys below the peaks and want to be left alone. They also hold the passes, so anyone crossing the range has to deal with them.
 
-#### Geography
+### Geography
 
-The Wurn Mountains rise sharply from Enymu's northern farmlands, their peaks reaching high enough for permanent snow. The range extends roughly east-west, creating a natural barrier between the settled lands of Tarkhon and the territories beyond.
+The mountains rise sharply from Enymu's northern farmlands, and the peaks are high enough to keep snow all year. The range runs roughly east to west, between the settled lands of Tarkhon and the territories beyond.
 
-The mountains are dramatic but not impassable. Several valleys cut through the range, providing routes for trade and (occasionally) invasion. The Stone Men control these passes, collecting tolls from travelers and turning back those they don't like.
+Several valleys cut through the range. Traders use them, and occasionally so do invaders. The Stone Men control these passes, collect tolls from travelers, and turn back anyone they don't like.
 
-#### Climate
+### Climate
 
-Alpine conditions prevail above the tree line: harsh winters, brief summers, unpredictable weather. Snow can fall any month of the year in the highest reaches.
+Above the tree line, winters are harsh, summers are brief, and the weather is unpredictable. Snow can fall in any month on the highest ground. The lower valleys are more temperate. Their winters are still cold, but the land supports grazing and a little farming, and most Stone Men settlements are there.
 
-The lower valleys are more temperate—cold in winter but capable of supporting grazing and limited agriculture. This is where most Stone Men settlements are located.
+### The Stone Men
 
-#### The Stone Men
+The Stone Men have lived in the Wurn Mountains for countless generations. Their skin is gray and rough, with a texture like weathered stone. A surge from the Earth leyline under the range hardened the skin of a founding community in a single day, and their descendants have inherited it ever since. Many are stocky and powerfully built. Their eyes are usually pale gray or blue, and occasionally colorless.
 
-The Stone Men are a human subculture who have lived in the Wurn Mountains for countless generations. Their most distinctive feature is their skin: gray, rough, and hard as rock—a result of prolonged elemental exposure that has become hereditary.
+They are serious, blunt, and pragmatic. They say what they mean, and lowland politeness baffles them because it wastes words. They value self-sufficiency, physical endurance, and keeping their word. Hospitality is sacred to them, and a Stone Man will die to protect a guest under his roof. A stranger has to prove worth the effort before being invited in.
 
-**Appearance**: Gray skin with a texture like weathered stone. Otherwise human in form, though often stocky and powerfully built. Their eyes are usually pale—gray, blue, or occasionally colorless.
+Most of them are herders. Their sheep and goats graze the alpine meadows and provide wool, milk, and meat, while small valley farms grow hardy grains and vegetables. Metals, tools, and luxuries come from trade with lowland Enymu.
 
-**Culture**: The Stone Men are serious, blunt, and pragmatic. They say what they mean, mean what they say, and find lowlander habits of politeness and indirection baffling. Why waste words?
+### Settlements
 
-They value self-sufficiency, physical endurance, and keeping their word. Hospitality is sacred—once you're under a Stone Man's roof, they'll die to protect you. But earning that hospitality requires proving you're worth the effort.
+Stone Men communities are scattered through the valleys. Most are a cluster of stone houses around a central meeting hall, and a village of a few hundred people counts as large.
 
-**Lifestyle**: Primarily pastoral—sheep and goats graze the alpine meadows, providing wool, milk, and meat. Limited farming in the valleys produces hardy grains and vegetables. Trade with lowland Enymu provides metals, tools, and luxuries.
+Grayhaven is the largest, with perhaps 800 residents. It controls the main pass between Enymu and the territories beyond. High Watch is a fortress-village overlooking the northern approaches, and its people consider themselves guardians against whatever lies past the mountains.
 
-#### Settlements
+### The Old Stones
 
-Stone Men communities are scattered through the mountain valleys, typically consisting of stone houses clustered around a central meeting hall. Populations are small—a few hundred people is a large village.
+The Old Stones are a ring of massive standing stones in the central mountains, older than any known civilization. The Stone Men hold the site sacred. They gather there for important ceremonies, to settle disputes, and to elect their informal leaders.
 
-Notable communities include:
+Lowland Enymese are not welcome. The Stone Men turn trespassers back, by force if necessary, and no outsider knows what happens at the ceremonies.
 
-- **Grayhaven**: The largest Stone Men settlement, positioned to control the main pass between Enymu and the territories beyond. Perhaps 800 residents.
-- **High Watch**: A fortress-village overlooking the northern approaches. The Stone Men here consider themselves guardians against whatever lies beyond the mountains.
-- **The Old Stones**: A ring of standing stones predating human settlement, considered sacred by the Stone Men. They gather here for important ceremonies and disputes.
+The ring is made of the same deep stone as the titan crystals that grow among the roots of the Stone Forest, on Enymu's western border. It comes to the surface in both places. The Stone Men know this. They do not explain it to outsiders, and they do not deny it if asked.
 
-#### Relations with Enymu
+### Relations with Enymu
 
-The relationship between the Stone Men and lowland Enymu is... complicated.
+Trade with the lowlands is regular but unfriendly. The Stone Men bring wool, cheese, and mountain herbs to lowland markets and buy metal tools, grain, and the occasional luxury. Both sides profit, and neither pretends to like the other. Lowlanders are unsettled by the Stone Men's gray skin, blunt speech, and unfamiliar customs. The Stone Men think lowlanders are soft, dishonest, and too concerned with appearances.
 
-**Trade**: Regular, though not warm. Stone Men bring wool, cheese, and mountain herbs to lowland markets. They buy metal tools, grain, and the occasional luxury. Both sides benefit, but neither pretends to like each other.
+Occasionally a band of Stone Men raids lowland farms. Most raiders are young warriors proving themselves, though some bands are organized and come for wealth. Enymu's army responds, there is fighting, and eventually the two sides negotiate. This has been going on for centuries. Neither side wants a full war, because the Stone Men can't conquer the lowlands and Enymu can't pacify the mountains.
 
-**Trouble**: Occasionally, Stone Men bands raid lowland farms—usually young warriors proving themselves, sometimes organized groups seeking wealth. Enymu's army responds, there's fighting, eventually negotiation. This cycle has repeated for centuries.
+### Beyond the mountains
 
-**Mutual Suspicion**: Lowlanders find Stone Men unsettling—their gray skin, their bluntness, their alien customs. Stone Men find lowlanders soft, dishonest, and overly concerned with appearances. Neither opinion is entirely unfair.
+The range is the northern limit of Tarkhon's influence. The land immediately beyond it is claimed by no major power, and farther on lie Hedroscobb and the other orcish tribal states, six in all. To the west, the range meets the mountains of Vogenfeld, whose dwarves also watch the northern frontier.
 
-**Stability**: Despite the friction, neither side wants war. The Stone Men can't conquer the lowlands; Enymu can't pacify the mountains. They've settled into an uneasy coexistence punctuated by occasional violence.
+The Stone Men consider themselves the first line of defense against anything that comes from the north. They remember times when things came down from beyond the mountains, which is partly why a people of herders keeps its warrior traditions.
 
-#### The Old Stones
+### Wildlife
 
-A ring of massive standing stones in the central mountains, predating any known civilization. The Stone Men consider this site sacred, gathering here for important ceremonies, dispute resolution, and the election of their informal leaders.
+Wild sheep and goats share the high meadows with the domestic herds. Eagles and other raptors hunt there, as do mountain lions and wolves, and bears live in the lower forests.
 
-Lowland Enymese are not welcome at the Old Stones. Those who have trespassed have been turned back—forcefully if necessary. What exactly happens at Stone Men ceremonies is unknown to outsiders.
+The Stone Men also speak of "strange mountain animals" that lowlanders rarely see. They have their own names for these creatures, none of which appears in any lowland bestiary, and outsiders cannot tell which are real and which are legend.
 
-The Old Stones are of a piece with the titan crystals in the Stone Forest, the same deep stone surfacing in two places. The Stone Men know this and neither explain it to outsiders nor deny it.
-
-#### What Lies Beyond
-
-The Wurn Mountains form the northern boundary of Tarkhon's sphere of influence. Beyond them lie:
-
-- Territories not claimed by any major power
-- Eventually, the lands leading toward Hedroscobb and the six orcish tribal states
-- Vogenfeld's dwarven defenders, watching the northern frontier
-
-The Stone Men consider themselves the first line of defense against whatever might come from the north. This is partly why they maintain warrior traditions despite their pastoral lifestyle. They remember times when things came down from beyond the mountains.
-
-#### Wildlife
-
-The Wurn Mountains support diverse alpine wildlife:
-- Mountain sheep and goats (both wild and domesticated)
-- Eagles and other raptors
-- Mountain lions and wolves
-- Bears in the lower forests
-- Various "strange mountain animals" that the Stone Men speak of but lowlanders rarely see
-
-The Stone Men have their own names for creatures that appear in no lowland bestiary. Whether these are real or legendary is unclear to outsiders.
+<!-- author-notes -->
+- Skin origin: this page used to credit generations of elemental exposure. It now follows `race-human-stone-men`, which gives a single Earth-leyline surge and calls the gradual version a mistaken lowland saying.
+- Vogenfeld: this page used to list it among the lands beyond (north of) the range. It now lies to the west, matching `vogenfeld`, which names the Wurn Mountains as its eastern border, and the map pins.

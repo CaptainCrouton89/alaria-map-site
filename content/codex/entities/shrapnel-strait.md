@@ -2,36 +2,36 @@
 id: "2332"
 name: "Shrapnel Strait"
 entityType: water
-blurb: "A violent gash of water separating the central Dragon's Spine from the Pale Peaks to the south."
+blurb: "A rock-strewn strait separating the central Dragon's Spine from the Pale Peaks to the south. In deep winter it freezes, and creatures from the peaks can walk north."
 coordinates: [375, 572]
 zoomLevel: 4
 tags: ["strait", "geography", "force-leyline"]
 sources: ["all_sections_formatted/Aboyinzu.md#L7974"]
 ---
-A violent gash of water separating the central Dragon's Spine from the Pale Peaks to the south. The strait earned its name from the thousands of rock fragments—some the size of houses, others large enough to support small fishing villages—that litter the waterway like debris from an explosion. Which, according to the Fengruk, is exactly what they are.
+The Shrapnel Strait separates the central Dragon's Spine from the Pale Peaks to the south. It is named for the thousands of rock fragments that litter the water. Some are the size of houses, and others are large enough to support small fishing villages. The Fengruk dwarves say the rocks are debris from an explosion that broke the mountains here.
 
-#### The Sundering
+### The Sundering
 
-The Fengruk of Gondurak maintain records dating to the Second Eon, when titans still walked the mountains. According to their stonescribes, the Shrapnel Strait didn't exist until the titan Vorukar—a Force-attuned colossus who helped build the World Forge—fell in battle against something that came from the Pale Peaks. The killing blow triggered a catastrophic release of Force energy that shattered the mountain range, punching a wound through the Dragon's Spine that the sea rushed in to fill.
+The Fengruk of Gondurak keep records dating to the Second Eon, when titans still walked the mountains. According to their stonescribes, there was no strait here until the titan Vorukar died. Vorukar was a Force-attuned colossus who had helped build the World Forge, and he fell in battle against something that came from the Pale Peaks. All the Force energy he held was released at his death. It shattered the mountain range and opened a gap through the Dragon's Spine, and the sea rushed in to fill it.
 
-Whether this account is literally true or Fengruk mythology dressed as history, the physical evidence supports a violent origin. The coastline is impossibly jagged, as if the land was broken rather than eroded. The rock fragments throughout the strait show stress fractures consistent with explosive force. And the Force leyline that runs through this region passes directly beneath the deepest point of the strait—a coincidence that seems too precise to be accidental.
+The physical evidence also points to a violent origin. The coastline is jagged, broken rather than worn down by erosion, and the rocks throughout the strait show the stress fractures an explosion would leave. A Force leyline runs through the region and passes directly beneath the strait's deepest point.
 
-#### Navigation
+### Navigation
 
-Sailors call the Shrapnel Strait "the Splinter Sea" and approach it with justified caution. The scattered rock formations create a maze of channels, some navigable, many not, and the configuration shifts with storms and tides. Experienced pilots can thread the main passages, but taking a wrong turn can leave a ship trapped in a dead-end cove or gutted on submerged stone teeth.
+Sailors call the strait "the Splinter Sea" and are careful in it. The rocks divide the water into a maze of channels, many of them impassable, and the layout shifts with storms and tides. Experienced pilots can thread the main passages. A ship that takes a wrong turn can end up trapped in a dead-end cove or gutted on submerged rock.
 
-Three rivers empty into the strait from the north: the Slickrun in the west, the Sunbeam River in the center, and the River of Blades in the east. Each river mouth has developed its own small harbor culture—fisherfolk and traders who know the local channels and guide vessels through for a fee.
+Three rivers empty into the strait from the north: the Slickrun in the west, the Sunbeam River in the center, and the River of Blades in the east. Each river mouth has its own small harbor community of fisherfolk and traders who know the local channels and will guide a vessel through for a fee.
 
-The strait freezes in deep winter, creating a temporary land bridge to the Pale Peaks. The Fengruk of Azanfrain watch these freeze-periods carefully. Things cross when the ice is thick enough.
+In deep winter the strait freezes, and the ice forms a temporary bridge to the Pale Peaks. When it is thick enough, frostwalkers and the occasional ice wyrm cross it to the north. The Fengruk garrison at Azanfrain watches the strait closely during every freeze.
 
-#### The Splinter Villages
+### The splinter villages
 
-Dozens of inhabited rock formations dot the strait, ranging from single-family fishing platforms to settlements of several hundred. These "splinter villages" are technically independent, owing allegiance to no state, though Sweivyon in the Silver Slopes claims loose authority over the northern clusters. The villagers are insular, superstitious, and excellent swimmers—they raise children who can navigate the underwater maze of submerged rock as easily as surface channels.
+Dozens of the rocks are inhabited. The smallest hold a single family's fishing platform, and the largest hold settlements of several hundred people. These "splinter villages" owe allegiance to no state, though Sweivyon in the Silver Slopes claims loose authority over the northern clusters. The villagers are insular and superstitious. They are also excellent swimmers, and their children learn to find their way through the submerged rocks as easily as through the surface channels.
 
-The largest splinter village, Vorukar's Tooth, sits on a pillar of stone that rises nearly two hundred feet above the waterline. Local tradition holds that this was once the titan's actual tooth, expelled during the Sundering. The stone is unusually dense and resonates faintly when struck—properties the villagers have learned to exploit, using the tooth as a fog-bell that can be heard for miles.
+The largest village, Vorukar's Tooth, sits on a pillar of stone that rises nearly two hundred feet above the waterline. The villagers hold that the pillar is one of the titan's teeth, thrown clear during the Sundering. The stone is unusually dense and resonates when struck, so they use it as a fog-bell that can be heard for miles.
 
-#### What Lies Below
+### The Sundering Hole
 
-The deepest point of the strait—called the Sundering Hole by pilots, the Wound by the Fengruk—drops over a thousand feet straight down. No one has successfully mapped it. Divers who descend past three hundred feet report hearing sounds: rhythmic pulses that might be water currents or might be something breathing. The Force leyline passes directly through this depth.
+At its deepest point the strait drops straight down for more than a thousand feet. Pilots call this place the Sundering Hole, and the Fengruk call it the Wound. No one has successfully mapped it. Divers who go below three hundred feet report hearing rhythmic pulses, which could be water currents or could be something breathing.
 
-The Fengruk believe Vorukar's remains lie at the bottom. They don't mount expeditions to find out. Some things, they say, are better left buried.
+The Fengruk believe Vorukar's remains lie at the bottom. They have chosen to leave them undisturbed and send no expeditions to look.
