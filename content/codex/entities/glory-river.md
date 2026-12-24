@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Ve.md#L1277"]
 relations:
   - { rel: spatial, kind: within, target: "322" }
 ---
-The Glory River is the sacred waterway of Sestros. It flows from the foothills of the Shepherds' Stones through the kingdom's heartland. The Shailin believe that water touching the chosen land of their daemon, Talressses, carries his blessing. Talressses has chosen all of Sestros, so they consider the Glory River especially holy.
+The Glory River is the sacred waterway of Sestros. It flows from the foothills of the Shepherds' Stones through the kingdom's heartland. The Shailin believe that water touching the chosen land of their daemon, Talresses, carries his blessing. Talresses has chosen all of Sestros, so they consider the Glory River especially holy.
 
 ### Course
 
@@ -26,9 +26,9 @@ The main road from Mu to the eastern borders roughly parallels the river, connec
 
 ### Religious significance
 
-Pilgrims travel to the Glory River to bathe in it, believing that this purifies the spirit and brings them closer to Talressses. Shailin children are named beside its banks. The dying ask to be carried to the river so that they can draw their last breath near blessed water.
+Pilgrims travel to the Glory River to bathe in it, believing that this purifies the spirit and brings them closer to Talresses. Shailin children are named beside its banks. The dying ask to be carried to the river so that they can draw their last breath near blessed water.
 
-None of these customs depends on Talressses doing anything to the water. He encourages the belief because it binds the Shailin to their land and to him. Nobody can verify whether the water carries a genuine blessing, and the Shailin do not ask.
+None of these customs depends on Talresses doing anything to the water. He encourages the belief because it binds the Shailin to their land and to him. Nobody can verify whether the water carries a genuine blessing, and the Shailin do not ask.
 
 ### Practical value
 
@@ -39,4 +39,3 @@ The best grazing lies within a day's walk of the river. Farther away the land dr
 <!-- author-notes -->
 - Course corrected to the painted map. The page used to say the river flowed south and then east and drained toward Shyona and the eastern coast. The map draws it south from the Shepherds' Stones, then west through Bel, Jhun Tar, Karborai and Lolani to the sea at Mu.
 - Length corrected from "roughly 150 miles". Straight lines from the eastern headwater through the river towns to Mu add up to about 415 miles at 8 miles per pin unit, before counting bends.
-- Daemon's name corrected from "Talresses" to "Talressses", the spelling on his own page.

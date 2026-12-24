@@ -49,7 +49,7 @@
   {"id":"daemon-shrazvi","daemon":"Shrazvi","place":"Bygos Shemazari","x":413,"y":451},
   {"id":"daemon-skuznek","daemon":"Skuznek","place":"Husakas","x":180,"y":278},
   {"id":"daemon-stravko","daemon":"Stravko","place":"Emblydium","x":298,"y":528},
-  {"id":"daemon-talressses","daemon":"Talressses","place":"Sestros","x":495,"y":226},
+  {"id":"daemon-talressses","daemon":"Talresses","place":"Sestros","x":495,"y":226},
   {"id":"daemon-tareki","daemon":"Tareki","place":"Tykos","x":242,"y":202},
   {"id":"daemon-the-bell-witness","daemon":"The Bell-Witness","place":"Cherry Blossom River Valley","x":251,"y":271},
   {"id":"daemon-the-hide-lender","daemon":"The Hide-Lender","place":"Killing Hills","x":375,"y":371},

@@ -18,4 +18,4 @@ The biggest of them is weaving mourning cloth. The palace has ordered enough gra
 Hadwen, the priest, wants the looms stopped. The king's death is for the god to announce, she says, and the god has announced nothing. Wislin, who owns the looms, bought the wool with borrowed money and needs the order. One of his weavers, Crispen, thinks that a man should know when his own funeral is being prepared. He has written the king a letter. Palace clerks open the king's mail, so he means to leave for [[323|Mu]] with the next wagon and deliver it himself, unless Ferrin or Wislin can talk him out of it.
 
 <!-- author-notes -->
-- The order came from the palace steward and rests only on the king's age. Halwen is not ill, no prophecy is behind it, and Talressses has given no warning of his death.
+- The order came from the palace steward and rests only on the king's age. Halwen is not ill, no prophecy is behind it, and Talresses has given no warning of his death.

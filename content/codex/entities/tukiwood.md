@@ -18,7 +18,7 @@ Most of the trees are oaks, maples, and similar hardwoods, with scattered evergr
 
 ### Timber and game
 
-The Shailin work the northern edge for timber, charcoal, and game. The logging is modest. Their god Talressses teaches contentment, and they have enough grassland that they never need to clear trees for pasture.
+The Shailin work the northern edge for timber, charcoal, and game. The logging is modest. Their god Talresses teaches contentment, and they have enough grassland that they never need to clear trees for pasture.
 
 Tukiwood lumber goes into Sestran homes and ships. It also goes into the looms of Mu, and the textile workshops there depend on it for their equipment.
 
@@ -26,7 +26,7 @@ Hunting parties go deeper than the loggers, after deer and wild boar to vary a d
 
 ### The deep forest
 
-The deep forest is largely unexplored. Everything the Shailin need is in the grasslands, and Talressses discourages unnecessary curiosity. The hunters report ordinary animals: deer, boar, wolves, and the occasional bear. They turn back before they reach the southern woods, so nobody in Sestros knows what lives there. The Shailin don't worry about it, and they don't worry about much else.
+The deep forest is largely unexplored. Everything the Shailin need is in the grasslands, and Talresses discourages unnecessary curiosity. The hunters report ordinary animals: deer, boar, wolves, and the occasional bear. They turn back before they reach the southern woods, so nobody in Sestros knows what lives there. The Shailin don't worry about it, and they don't worry about much else.
 
 ### The southern border
 
@@ -35,5 +35,4 @@ Tukiwood covers the western part of the border between Sestros and Avalon. An ar
 <!-- author-notes -->
 - Position and size follow the painted map. The Sestros-Avalon border runs through the middle of the forest, and the land south of it drops to Munari Inlet. The nearest Widebarrow peaks are about 200 miles southeast, across Avalon, so earlier text that put the mountain foothills at the forest's southern edge was wrong. The earlier area of "perhaps 200 square miles" was also wrong: the painted trees span about 75 by 50 miles at 4 pixels to the mile.
 - The map shows open ground east and west of the forest, so an army could go around it. Earlier text said it would have to cross.
-- The god's name is spelled Talressses, as on his own page.
 - Open: nothing in the corpus says what, if anything, lives in the southern woods.
