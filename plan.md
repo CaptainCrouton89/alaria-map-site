@@ -1,0 +1,24 @@
+# Plan: adron-1 (16 towns: the western lakes, the Inachke Timberlands, the Tenori from Ravan down to Riverak)
+
+Names. The naming sheet for the Naga covers this country, but it is short, so I follow the towns of Ámas Kiori that already have text. Naga: soft names of three or four open syllables ending in -i, -eni, -ali, -ela, -aren (Nalishi, Irenali, Mekaren). Humans: the Romance family (Gerolin). I use Salimeri, Lorenai, Ovareni, Ishelen and Kesharen for Naga, and Danilo, Rosina and Tadeo for humans. Already taken in Adron: Mariseni, Kareshi, Maleren, Serileni, Nalishi, Gerolin, Irenali, Kimela, Mekaren, Oshela, Taren, Ganireni.
+
+Region. There is no painted border between Adron and Ámas Kiori, which is itself inside Adron. Ravan is on the western river, 18 miles from Adrak. The Ámas Kiori page names it on the western road, and the Sakari page ends the sacred ground where that river joins the Tenori, below Ravan and just above Uadzarik. So Ravan goes in Ámas Kiori (417). Mullabulak, Uadzarik, Blazayr, Kyzelchek and Sruindvarik go in Adron (411).
+
+| Town | Why it is there | Kind | Particular fact | Problem |
+|---|---|---|---|---|
+| Lago Valak | largest lake town; three roads meet on the shore | lasting | some thirty tritons have moved into the drowned ruins; the town sends tax bills down in a weighted jar, and gets back bills for the use of the water | none |
+| Elado Ik | end of the road round the lake, on the far shore | short | warm springs in the lake keep frost off its lemon groves, sold to ships | none |
+| Mullabulak | end of the cart road, start of the hill trail to Hoan | short | shepherds grow their hair all summer in the Erelia Hills and sell it by weight to the barbers here, for wigs in Adrak | none |
+| Sungrasp | lake road crosses the Time leyline | lasting | time-shapers slow a room around a dying person until a relative who is on the way arrives | none: families also ask for it to get wills signed, and are refused |
+| Dondgaresh | junction on a lake, second lake town | problem | - | divers opened an old gate in the triton ruins and the lake is draining into Espemik's. They want it open until the ruins are dry; the fishermen and Espemik want it shut; the tritons of Lago Valak will shut it if everything taken from the ruins is given back |
+| Espemik | end of the road, salt lake near the sea; boils salt | short | the lake is undrinkable, so guests bring water as a gift; this year the brine is weak | see Dondgaresh |
+| Yyrik | road junction on a lake | lasting | mortgaged as a whole to the Royal Adrak Bank, which mends its walls and road because it counts them as its property | none: some want to pay the loan off, others think the debt protects them |
+| Rustamov | hills on the Dark leyline, end of the road; white asparagus and chicory grown in sheds that shapers keep dark | lasting | Nagashi with a gift for darkness live here and sign a warden's book every evening | none: the young want the book burned |
+| Sruindvarik | forest river town, upriver of the sacred ground | lasting | families who could not settle a quarrel at Enbeir come here to fight duels | none: the town sets the rules and argues about taking the money |
+| Ravan | the river turns away from the Adrak road, so wool from Hoan changes from boats to carts | short | loose wool drifts through the streets like snow in the shearing season | none |
+| Uadzarik | first town outside the sacred ground, where two rivers join | lasting | old women hire themselves out to walk beside people with enemies; whoever strikes one has a feud with the whole town | none: they disagree about asking what a client has done |
+| Blazayr | road and river to Kroun, edge of the forest | problem | - | every lease lasts as long as one Naga landlady lives. She is 158, ill, and ready to die; the tenants want her carried to Sungrasp; her grandson wants the land for ship oak |
+| Kyzelchek | stream from the ruined Waterrun Mines joins the Tenori | short (used to matter more) | ore wharves are now gardens, and storks nest on the mooring posts | none |
+| Ak-Tumshuk | white bluff on the Tenori | lasting | a dragon and rider cut in the chalk; several great houses each pay for its upkeep, believing the rider is their ancestor | none |
+| Riverak | river town with a theater; Chartak's stream joins the Tenori | problem | - | a play opening in four days accuses the whole Waterdark order and its founder of causing the Severing; author, lead actor, council and a visitor from the order want different things |
+| Chartak | end of the road below Chartak Mines (tin) | problem | a dead miner's share passes to the household | after a roof fall the bereaved hold 65 of 120 shares and have shut the rich lower gallery; the miners want to timber it and go back; a buyer from Adrak has 30 shares and would open it untimbered |
