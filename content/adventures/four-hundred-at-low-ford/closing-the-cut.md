@@ -10,18 +10,18 @@ This evening is optional. The mine where the plague began was never closed, and 
 
 | | |
 |---|---|
-| **Date** | 14 to 25 Lowlight, 3376 SD. The group reaches the mine on the 20th |
+| **Date** | 14 to 25 Lowlight, 3376 SD. The group reaches the mine on the 20th, or on the 19th if it goes out by sea |
 | **Place** | The road north, [[865|Kisko]], [[manual-mph6lcf1-vm67v|Apola]], and the Dnyrrak Cut at [[manual-mph6l3k1-799a4|Lohva]] |
 | **Present** | The players, Dorga Skardak, and [[person-vekka-gromgar|Vekka]] if she is willing. No children |
 | **If Vekka is still with the camp** | She comes. She knows the shaft, and she decides which stone falls |
 | **If she has left the camp, or sold the deed** | She still has the pin, which the contract for the deed does not mention. If the deed was sold she is at Gruvhak. If her household left for another reason it is at Urola. She lends the pin, and comes if she is asked well |
 | **If the Wardens' Table sits again** | Vekka goes as warden of the Cut. Kisko's officers stand up when she comes in |
 | **If the killings at Gruvhak go on** | Nobody there helps. The group buys its own rope and oil |
-| **If Aldina serves the camp** | She offers to come. Her fire is worth ten people on the way out |
+| **If [[person-aldina-corveri|Aldina]] serves the camp** | She offers to come. Her fire is worth ten people on the way out |
 
 ## What is going on
 
-The pack that took Bustorp is still there, and its flasks are nearly empty. It has sent fourteen [[creature-silvertongue|silvertongues]] to the Cut to fill them. If the vein is closed first, or closed behind them, that pack and every other pack can make new silvertongues only until their flasks run out.
+The pack that took Bustorp is still there, and its flasks are nearly empty. It has sent fourteen [[creature-silvertongue|silvertongues]] to the Cut to fill them. If [[event-the-slick-silver|the vein]] is closed first, or closed behind them, that pack and every other pack can make new silvertongues only until their flasks run out.
 
 **The shaft.** The Cut goes straight down, with nine galleries opening off it. The vein is at the far end of the ninth. Three drop-stones hang in slots in the shaft, above the third, sixth and ninth galleries. Each is a slab of granite as thick as a dwarf is tall. A stone that has fallen can be raised only by the great winch, with the pin.
 
@@ -56,7 +56,9 @@ Begin on the last night at [[loc-gruvhak|Gruvhak]] or the first night back at Ho
 She unwraps a piece of oilcloth and puts an iron bar on the table. It is three-sided, about as long as her forearm, with a ring at one end. The iron is black everywhere except the ring, which is worn bright. "My father showed me how it goes in," she says. "I was sixteen. He said I'd never need to know."
 ```
 
-Vekka explains the two stones as the table above does. She says once that she means to go whether or not anyone comes with her. Then she asks what they would need to bring.
+If Vekka has left the camp, play this when the players reach her.
+
+Vekka explains the two stones as the table above does. If she still lives with the camp, she says once that she means to go whether or not anyone comes with her. Then she asks what they would need to bring. If they start from Hovi, Stigga writes beside each traveler's name where they are going, and leaves room on the line.
 
 **The two ways.** Going out by one and back by the other shows the players more. Let them pick the order.
 
@@ -65,19 +67,23 @@ Vekka explains the two stones as the table above does. She says once that she me
 | **By land from Gruvhak** | About 85 miles through the mountains | Six days | Urola, then the survey hall at Rusala, then Apola |
 | **By sea from Hovi** | 150 miles by boat to [[manual-mph6lzq6-113jg|Leuna]], then 61 on foot | Five days | Kisko, then Apola |
 
-A group that starts from Hovi and goes out by sea leaves on the 15th and reaches the mine on the same date.
+The dates in this chapter are for a group that goes out by land. One that goes out by sea leaves Hovi on the 14th and is a day earlier at every stop. If it then comes home by land, it rides down from Gruvhak on an ore cart and reaches Hovi on 1 Deepcold, just as the letters arrive.
 
 **On the road through Urola.** [[manual-mph6ln4b-o1jjv|Urola]] gives travelers one meal and one bed for one shift, and the bed is still warm. The whole town lives behind gates, and the keeper of the north one asks when they expect to be back. He writes down whatever they say, and it is a good moment to ask each player for the answer. If Vekka's household left the camp because Trust ran out, it is here, sleeping in shifts and hating it. She has been standing at the north gate every evening. She lends the pin at once. She comes too if a player asks her what the ladders are like.
+
+**On the road through Leuna.** This is where Tykk's letter goes, if somebody wrote it for him on the first evening. His sister smokes eels in a shed by the water. She reads the letter standing up. Then she asks one question, which is whether he was by himself, and the players can answer it. She gives them a string of eels for the camp and will not be thanked. If nobody wrote the letter, she asks every dwarf who comes off a boat for news of Bustorp.
 
 ## The survey hall
 <!-- scene id=cut-the-survey-hall type=location place=manual-mph6leog-0m8mw tag=optional must-reach=false -->
 <!-- lead to=cut-the-chain-house type=clue via="the drawing shows an air shaft that comes out behind the chain-house" -->
 
-A short stop. [[manual-mph6leog-0m8mw|Rusala]] keeps the drawings of every shaft in Ubrik. Six clerks are left out of a town full of them. The eldest, **Ansgrid**, opens the hall every morning to anyone who wants to look at a drawing or copy one, so the players need nobody's word to get in. "Wash your hands. After that you may look at whatever you like."
+A short stop. [[manual-mph6leog-0m8mw|Rusala]] keeps the drawings of every shaft in Ubrik. Six clerks are left out of a town full of them. The eldest, **Ansgrid**, opens the hall every morning to anyone who wants to look at a drawing or copy one, so the players need nobody's word to get in. "Wash your hands. After that you may look at whatever you like." All six want to know whether [[person-stigga-rundgar|Stigga]], who worked here for forty years, still corrects people.
 
-She has a decision to make and will talk about it while they copy. The Strugmar house has offered wagons to carry the whole town out of Ubrik, in exchange for the northern drawings, and its agent is leaving with the first snow. Vendmar wants the drawings kept, because they show which old tunnels lead south. He has no wagons. "One of them wants the paper and one of them wants us to stay with it. Nobody has asked what the six of us would like."
+Ansgrid has a decision to make, and talks about it while they copy. The Strugmar house has offered wagons to carry the whole town to Watar, with passes to cross Bestacia, in exchange for the northern drawings. Vendmar wants them kept in Ubrik, because he needs the whole set to find every old tunnel that leads south. He has no wagons. "One of them wants the paper and one of them wants us to stay with it. Nobody has asked what the six of us would like."
 
-Hear what the players think, and leave her undecided. If they mention [[person-stigga-rundgar|Stigga]], who worked here for forty years, all six want to know whether she still corrects people.
+Let the players say what they think. If they talk her into taking the wagons, the town leaves the next day, and Strugmar has drawings that show where the shafts run and give no right to work them. Otherwise his agent goes without them.
+
+**The agent** is in the yard, harnessing the wagons, because the snow has settled and he will not wait any longer. He could have had the drawings copied at any time. He wants his house to be the only one that has them. If he sees the players copying the Cut, he objects: "We are in the middle of a negotiation about that sheet." Ansgrid says that the hall is open to anyone, and passes the players a better pen. He can do nothing about it. If they come this way only on the journey home, he has gone.
 
 **What the drawing shows.** An air shaft, wide enough for one person, runs from the hillside behind the chain-house to the second gallery. The players can go in or out that way without crossing the yard. Vekka knows the air shaft too, if she is there.
 
@@ -111,7 +117,7 @@ Whatever they do, the group leaves with a night's rest and one jar of lamp oil. 
 <!-- scene id=cut-the-lamps-at-apola type=location place=manual-mph6lcf1-vm67v tag=core must-reach=false -->
 <!-- lead to=cut-the-chain-house type=trail via="fourteen silvertongues with empty flasks go up the track to Lohva" reveals=creature-silvertongue -->
 
-This is the evening's supper and its quiet part. The group arrives in the late afternoon of 19 Lowlight.
+This is the evening's supper and its quiet part. The town stands at the head of [[cricket-valley|Cricket Valley]], and beyond it there is only the track to Lohva. The group arrives in the late afternoon of 19 Lowlight.
 
 ```read-aloud
 Every house in the town is dark. But a line of small lights is coming on along the road to the east, one after another, and you can see the person who is lighting them. She has a ladder over her shoulder. At each post she climbs up, and climbs down, and walks on.
@@ -121,15 +127,19 @@ Eleven people live here. They have not had a visitor since the last cart, and th
 
 **Join in.** Hadda hands each player a taper and gives them a stretch of road. Ask who their character would like to see coming down it. When they have answered, let them light the lamp.
 
-**What the lamps do.** Svennik, 24, walks back with whoever seems the most sensible. He tells them what his grandmother has told only him: silvertongues go toward light. The lamps run away from the town, and the houses are kept dark, so whatever comes down from Lohva follows the lights out of the valley. "She'll tell you they're for people. They are for people. They're for both."
+**If Vekka is here,** she has been on this road before. She came down it by these lamps when she was sixteen, with the part of her household that would come. Hadda holds up the taper and looks at her for a while. "You had no boots on," she says.
+
+**What the lamps do.** Svennik, 24, walks back with whoever seems the most sensible. He tells them what his grandmother has told only him: silvertongues go toward light. The lamps run away from the town, and the houses are kept dark, so whatever comes down from Lohva follows the lights to the last one, finds nobody there, and goes back into the hills. "She'll tell you they're for people. They are for people. They're for both."
 
 **The carriers.** Late that night, from an upstairs window, the players see fourteen figures come up the valley. They walk past the end of the lamps without turning, which Hadda has never seen before. Each has a miner's flask on a strap, and the flasks clink because they are empty. They take the track to Lohva. If Vekka is here she looks at every one of them for a warden's chain. Her father's body is not among them. It stayed with the pack.
 
+Hadda says that they will stop when it gets light, and stand beside the stream until dusk. They usually do.
+
 If you are giving this chapter two evenings, end the first one here. The players can now choose their time:
 
-- **Go ahead of them** by the ridge. It is a hard climb in the dark, and they reach the mine at dawn, an hour before the carriers.
-- **Follow them.** This is easy. Once the fourteen have gone down the shaft, a falling stone will shut them in with everything else.
-- **Ask for help.** If the players tell Hadda the day and the hour, her people will carry lamps to the hillside opposite the mine and light them on a signal. That will draw most of what comes out.
+- **Go ahead of them** by day, along the ridge. It is a hard climb, and it brings the players to the mine at dusk on the 20th, an hour before the carriers.
+- **Follow them.** This is easy, and the players arrive late that evening. Once the fourteen have gone down the shaft, a falling stone will shut them in with everything else.
+- **Ask for help,** whichever way they go. If the players tell Hadda the hour, her people will carry lamps to the hillside opposite the mine and light them on a signal. That will draw most of what comes out.
 
 ## The chain-house
 <!-- scene id=cut-the-chain-house type=location place=manual-mph6l3k1-799a4 tag=core must-reach=false -->
@@ -152,7 +162,7 @@ Stop here and let the players argue it out. If Vekka is present, she listens to 
 
 ### Dropping the third stone
 
-The winch has not turned for eighteen years. It takes four people on the bars and one to set the pin. It is a hard job and a very loud one.
+The winch has not turned for eighteen years. It takes four people on the bars and one to set the pin. If the group is too small, Svennik has come up from Apola with it. It is a hard job and a very loud one.
 
 **What makes it easier:**
 
@@ -180,25 +190,31 @@ If someone slips, a few of them stir. Let the players throw a stone into an empt
 
 **The lock** is an iron box in the wall beside the ladder, just above the ninth stone. The person who turns the pin stands on the upper side, so nobody has to be left below.
 
-**The bare vein.** From the lock, the gallery runs forty paces to the face, and the floor there is under silver. A thin stream of it has crept along the gallery as far as the foot of the ladder, within arm's reach of anyone who works at the lock.
+**The carriers.** If the players came by the ridge, the fourteen come down the ladders behind them, and the flasks can be heard clinking overhead. The eighth gallery is empty. If everyone steps into it and shuts the lamp, they go by. Whoever came first, the carriers end up at the face, forty paces along the ninth gallery, kneeling and filling their flasks. They do not look round until the stone moves.
+
+**The bare silver.** Below the stone, the floor of the ninth gallery is under silver. A thread of it has crept up the wet rock beside the ladder, and it ends a hand's breadth from the lock.
 
 ```read-aloud
-The air is warm here, for the first time in weeks. Something on the floor is catching the lamplight and giving it back softer than it was. It moves a little, like an animal settling down. You have not been warm since Hovi.
+The air is warm here. It has not been warm anywhere for weeks. Something on the rock beside the ladder is catching the lamplight and giving it back softer than it was. It moves a little, like an animal settling down.
 ```
 
 Use the three steps under "Bare silver at the table" in the [introduction](/adventures/four-hundred-at-low-ford/introduction): seeing, then touching, then tasting, with a chance to resist at each. Ask the whole table what they do between steps. A hand on the arm stops it. So does covering the silver.
 
-**The easy way** is to shut the lamp. Nobody can want what they cannot see, and the lock can be worked by touch. Vekka learned it blindfolded. If nobody thinks of this, let the person nearest the lamp notice that the pull weakens when somebody's shadow falls across the silver.
+**The easy way** is to shut the lamp and put on gloves. Nobody can want what they cannot see, and the lock can be worked by touch. Vekka learned it blindfolded. If nobody thinks of this, let the person nearest the lamp notice that the pull weakens when somebody's shadow falls across the silver.
 
-If the carriers came down ahead of the players, they are at the face now, kneeling and filling their flasks. They do not look round until the stone moves.
+When the pin is drawn, the stone drops and cuts the thread off. What is left on the rock would not fill a spoon, and somebody should cover it with mud. The warm air stops.
 
-When the pin turns, the stone drops into its slot. The warm air stops.
+**Then the nest wakes.** Silvertongues go toward a noise, and hundreds of them start down the ladders to where the stone fell. Nobody can climb up past them. Tell the players that they have a minute, and ask what they do.
+
+- **Hide in the eighth gallery,** behind the ore carts, with the lamp out. The whole nest climbs down past them in the dark, and it takes a long time. When it is quiet, the ladders above are empty.
+- **Give the nest something to look at.** A lit lamp dropped onto the stone keeps it down there longer. This makes hiding easy.
+- **Use the Grømgar card's help.** Vekka knows the pump drain, a stair as narrow as a cupboard. It runs from the eighth gallery to the chain-house, and on to the stream below the yard. Its boards will bear one party, once, so the players can use it to go down or to come up.
 
 ## The way out
 <!-- scene id=cut-the-way-out type=event place=manual-mph6l3k1-799a4 tag=core must-reach=false -->
 <!-- lead to=where-to type=temporal via="the group is back at Hovi by the 25th, and Zephryx's ship comes in on the 1st" -->
 
-Everything still above the stone is now awake. After the third stone that is about forty, from the yard and the upper galleries. After the ninth it is several hundred, and the players have a long ladder to climb with a head start.
+Everything still above the stone is now awake. After the third stone that is about forty, from the yard and the upper galleries, and the carriers as well if they were not below. After the ninth it is several hundred. They are on their way back up the ladders, and the players reach the chain-house about half an hour ahead of them.
 
 The aim is to leave. Nobody can clear this mine. Any two of the following get everyone away safely, and any one gets them away with a cost:
 
@@ -206,22 +222,22 @@ The aim is to leave. Nobody can clear this mine. Any two of the following get ev
 - **The air shaft.** It is narrow enough that one person can block it behind the group with a timber.
 - **The ore sledge.** It stands at the top of the track with its brake rusted on. Dorga frees the brake. It is a mile to the bottom, and steering is a matter of opinion.
 - **Fire.** The chain-house is dry timber inside. Burning it holds the yard, and it also destroys the winch, so a stone that has fallen can never be raised. Ask Vekka first.
-- **Vekka's way**, if the players use the Grømgar card's help. She takes them out through a drain that comes up in the bunkhouse cellar.
+- **The pump drain,** if the players use the Grømgar card's help now. Vekka takes them down through the floor of the chain-house, and they come out by the stream below the yard.
 
-**The cost**, if they need one: the group's packs, a wound that Embrik will have to see to, or the pin. If the pin is dropped, say where it fell and give one player the choice of going back for it. A stone that has fallen stays down as long as the pin or the winch is missing. If both are left there, the silvertongues will have the stone up again within a few years. Write it on the camp sheet, because the endings mention it.
+**The cost**, if they need one: the group's packs, a wound that Embrik will have to see to, or the pin. If the pin is dropped, say where it fell and give one player the choice of going back for it. The stone cannot be raised without both the pin and the winch. If both are left behind, the silvertongues might work it out one day, so Vekka means to come back in the spring and break the winch. Write on the camp sheet where the pin is.
 
 **If they fail** to drop a stone, they are still alive and on the road, and the Cut is still open. The track below Lohva is full by morning, and they cannot try again this winter.
 
 ## Coming home
 
-**Always happens:** Apola's people come out. When the group comes back down the track, all eleven are standing in the road with a ladder. Hadda says that nobody has ever come down from Lohva while she was watching, not in eighteen years, and she would like a moment. Then she asks for their names and writes them on the lamp-post.
+**Always happens:** Apola's people come out. When the group comes back down the track, the whole town is standing in the road with a ladder. If they took lamps to the hill, they got home first by the ridge. Hadda says that nobody has come down that track in seventeen years, and she would like a moment. Then she asks for their names and writes them on the lamp-post.
 
 Afterward the players and the eleven settle what happens to Apola:
 
 - **They come along.** All eleven walk out with the group. They fill the last lamp to the brim and leave it burning. They live with any household the players choose.
-- **They stay, and are supplied.** Somebody promises oil: Kisko, if the argument about air was settled, or the harbor at Leuna, or the restored Table. Hadda accepts and makes no secret of her relief. Svennik stays too, and is annoyed to find that he wanted to.
+- **They stay, and are supplied.** Somebody promises oil. It can come from Kisko, once the argument about air is settled there, from the harbor at Leuna, or by order of the restored Table. Hadda accepts and makes no secret of her relief. Svennik stays too, and is annoyed to find that he wanted to.
 
-The return takes until the 25th. If they came by land they go home through Kisko and Leuna, and if they came by sea they may go back the same way.
+The group is home on the 25th if it goes back through Kisko and Leuna.
 
 ### Closing the evening
 
@@ -238,13 +254,13 @@ Play the camp turn with the camp at Hovi. The travelers walk in while it is goin
 | **The deed had been sold** | The mine that Strugmar bought is shut. Zadrik hears of it within the week, and writes it down |
 | **They have Voska's stamped page** | It proves at Taluskylä whose town it is |
 
-In every case the pack that comes at midwinter is about ninety strong.
+In every case the pack that comes at midwinter is about ninety strong. Others wander in from the empty hills and make up what it loses.
 
 ## Handout: the last page of the strike log
 
-> **DNYRRAK CUT. Strike-log. Third quarter, 3358.**
+> **DNYRRAK CUT. Strike-log. Highsun, 3358 SD.**
 >
-> Ninth gallery, day shift. Eleven at the face. Air good. Two ladders want rungs, sixth and eighth. Told Halvek. Told Halvek again.
+> Ninth gallery, day shift. Ten at the face. Air good. Two ladders want rungs, sixth and eighth. Told Halvek. Told Halvek again.
 >
 > Ninth gallery, night shift. Nine at the face. Seam still running down and to the left. Warm.
 >
@@ -259,4 +275,4 @@ In every case the pack that comes at midwinter is about ninety strong.
 The rest of the page is blank.
 
 <!-- author-notes -->
-Provisional: Dorga Skardak, Halvek, the parted chain to the ninth stone, the air doors in the fourth gallery, the fallen roof at the sixth, the fourteen carriers, the use of the lamps, Taluskylä's purse and Voska's stamped page. The last entry in the log is quoted from event-the-slick-silver and must stay as it is.
+Provisional: Tykk's sister smoking eels at Leuna, Dorga Skardak, Halvek, the parted chain to the ninth stone, the air doors in the fourth gallery, the fallen roof at the sixth, the fourteen carriers, that silvertongues usually stand still by day, the pump drain, the thread of silver beside the lock, Vekka coming down by the lamps at sixteen, the use of the lamps, the agent leaving Rusala when the snow settles, Taluskylä's purse and Voska's stamped page. The last entry in the log is quoted from event-the-slick-silver and must stay as it is.
