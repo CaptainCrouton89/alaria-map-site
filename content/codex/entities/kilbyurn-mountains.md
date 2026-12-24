@@ -26,7 +26,7 @@ No one lives in the Kilbyurn Mountains. Hermits and bandits stay away, and the s
 The Kilbyurn range is the source of several major rivers:
 
 - **Buzagi Wempu**: A fast, cold river originating in the northern Kilbyurns, flowing southeast from Deadman's Lake to join the Shkizander.
-- **Tyerferniin**: A southern river draining toward the Eceraen foothills.
+- **Tyferniin**: A southern river flowing east across the plains to join the Mydruli.
 - **Mydruli River**: The largest river system in eastern Wycendeula, originating in the central Kilbyurns, fed by glacial melt.
 
 #### Crossing the Kilbyurns
@@ -43,3 +43,4 @@ Balduahr's historical records describe giants in the mountains west of their ter
 
 <!-- author-notes -->
 - The Kilbyurn Mountains stand inside Wycendeula, with Fylvrae Sylvrym on their western side and the plains on their eastern side, as painted.
+- The map spells the river Tyferniin and has it join the Mydruli. The page used to have Tyerferniin, draining toward the Eceraen foothills.

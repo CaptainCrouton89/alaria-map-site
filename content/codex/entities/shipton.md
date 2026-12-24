@@ -25,4 +25,4 @@ The prison complex sprawls along the northern edge of town. It is a group of con
 <!-- author-notes -->
 - The harbor was described as being on the western coast. The painted map puts Shipton on the island's northern coast, on the Ofrenia Passage, so the text now says northern. The older wording survives in the `review.notes` frontmatter.
 - "The prisoners don't try" to escape became "few prisoners try", because the Myastor and Singing Trees pages both describe prisoners who escaped into the interior.
-- The relation note about who lives here named Attla elders and Jaipon refugees. Those belong to Phyr Island and the Twin Cities.
+- The relation note about who lives here named Attlu elders and Jaipon refugees. Those belong to Phyr Island and the Twin Cities.

@@ -40,10 +40,13 @@ Caravans pause at the hills' eastern foot to rest, resupply, and nerve themselve
 
 #### Notable Features
 
-**Sandskull**: At the hills' southern extent, where the ridges flatten into desert plain, stands the ruin of Sandskull, a skull-shaped rock formation housing ancient structures of unknown origin. See Atriik for details.
+**Sandskull**: On the eastern edge of the southern hills, where the ridges flatten into desert plain, stands the ruin of Sandskull, a skull-shaped rock formation housing ancient structures of unknown origin. See Atriik for details.
 
 **The Shinii Watchtowers**: A chain of signal towers running along the hills' spine, allowing Shinii to track caravan movements and respond to desert threats. The towers are manned in rotation by Shinii militia.
 
 **The Last Water**: A cluster of springs at the hills' eastern base, the final reliable water source before the desert crossing. Control of these springs gives Shinii leverage over the caravan trade.
 
 **Blitzling Territory**: The Kunagi Hills meet the Shyalaviin range northeast of Shinii. The Blitzlings live there. Shinii's northern patrols avoid this area.
+
+<!-- author-notes -->
+- Sandskull is painted on the eastern edge of the southern hills. The page used to put it at the hills' southern extent.

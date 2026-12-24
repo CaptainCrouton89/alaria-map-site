@@ -2,7 +2,7 @@
 id: "294"
 name: "Queen Haegstra's Tower"
 entityType: ruins
-blurb: "A ruined fortress in the northwestern interior of Phyr Island, deep within the Jungle of Spines."
+blurb: "A ruined fortress in the western interior of Phyr Island, deep within the Jungle of Spines."
 coordinates: [585.68, 303.74]
 zoomLevel: 5
 sources: ["all_sections_formatted/Ve.md#L2548"]
@@ -14,7 +14,7 @@ review:
   action: keep
   notes: "Queen Haegstra's Tower: rich NW-interior ruins lore (Petros Shard, dispersed-Haegstra). Coords [586,304] match NW placement. Keep."
 ---
-A ruined fortress in the northwestern interior of Phyr Island, deep within the Jungle of Spines. The tower was Haegstra's seat of power during her forty-three-year reign, and the site from which she worked the curse that transformed the island.
+A ruined fortress in the western interior of Phyr Island, deep within the Jungle of Spines. The tower was Haegstra's seat of power during her forty-three-year reign, and the site from which she worked the curse that transformed the island.
 
 The tower still stands, though barely. The upper floors have collapsed. The walls are cracked and overgrown with crystalline vines. The main gate hangs open, has hung open for three centuries, as if inviting visitors.
 
@@ -38,10 +38,14 @@ The shard is why the curse persists. It's the engine that powers everything: the
 
 Her consciousness fused with the curse itself. She didn't die. She became the crystalline spines, the petrified reefs, the stone soldiers, the warped creatures. The curse IS Haegstra. Every spine that breaks skin carries a fragment of her awareness. Every statue contains a sliver of her attention. The island is her body now.
 
-For three centuries, she's been fragmented, present everywhere but coherent nowhere, her mind shattered across thousands of cursed objects. But she's slowly reassembling. The shared dreams that occasionally sweep through Attla are Haegstra becoming focused enough to reach out intentionally. The lights in the tower are her attention gathering at the shard, the center of her distributed self.
+For three centuries, she's been fragmented, present everywhere but coherent nowhere, her mind shattered across thousands of cursed objects. But she's slowly reassembling. The shared dreams that occasionally sweep through Attlu are Haegstra becoming focused enough to reach out intentionally. The lights in the tower are her attention gathering at the shard, the center of her distributed self.
 
-The Attla elders understand this. They've tracked the dreams for generations, noting their increasing frequency and clarity. Thirty years ago, the dreams came once a decade. Now they come several times a year. Haegstra is waking up.
+The Attlu elders understand this. They've tracked the dreams for generations, noting their increasing frequency and clarity. Thirty years ago, the dreams came once a decade. Now they come several times a year. Haegstra is waking up.
 
 She won't have a body. But within another generation, she'll likely be coherent enough to direct the curse precisely: extend spines toward specific targets, control the creatures as extensions of her will, perhaps animate the stone soldiers as puppets. The island will stop being passively dangerous and become actively hostile.
 
-The elders don't share this knowledge with outsiders. They don't want treasure hunters getting ideas about "killing the curse" by destroying the shard. An uncontrolled release could petrify everything within miles, including Attla.
+The elders don't share this knowledge with outsiders. They don't want treasure hunters getting ideas about "killing the curse" by destroying the shard. An uncontrolled release could petrify everything within miles, including Attlu.
+
+<!-- author-notes -->
+- The tower is in the western interior, as painted. The page used to say northwestern.
+- The village is Attlu, as painted. The page used to spell it Attla.

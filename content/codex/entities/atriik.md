@@ -21,7 +21,7 @@ review:
 ---
 A confederation of four city-states in southwestern Westrim, wedged between the Milras Forest to the north, the Dunes of Kunagi to the east, the Bloodlands and Ishnit Jungles to the south, and Shark Bay to the west. Atriik is not a unified nation but a loose alliance of Kor and Sharabha monarchies bound by shared culture, mutual defense, and elaborate courtesy that masks constant low-grade political maneuvering.
 
-The land here transitions from the deep forests of the north through savanna and scrubland into the contested Bloodlands bordering Naruaghin territory. Four major rivers—the Sha Puniki, Sha Ulokoni, Sha Kariki, and Sha Sonisst—drain from the forests toward the desert's edge, providing the water that makes settlement possible.
+The land here transitions from the deep forests of the north through savanna and scrubland into the contested Bloodlands bordering Naruaghin territory. Four major rivers—the Sha Puniki, Sha Ulukoni, Sha Kariki, and Sha Sonissi—drain from the forests toward the desert's edge, providing the water that makes settlement possible.
 
 #### Geography
 
@@ -43,7 +43,7 @@ The northwestern city-state, built where the Sha Puniki emerges from the Milras 
 
 ##### Byonowidi
 
-The western city-state and Atriik's only Sharabha monarchy. Located on the Sha Ulokoni near the edge of Sprenwood, Byonowidi is the confederation's fur-trading heart. Sharabha cavalry from Byonowidi are renowned across Westrim.
+The western city-state and Atriik's only Sharabha monarchy. Located on the Sha Ulukoni near the edge of Sprenwood, Byonowidi is the confederation's fur-trading heart. Sharabha cavalry from Byonowidi are renowned across Westrim.
 
 **Population**: ~20,000
 
@@ -57,7 +57,7 @@ The eastern city-state, positioned on the Kunagi Hills' western edge as the gate
 
 ##### Wykakas
 
-The southernmost city-state, built on the Sha Sonisst as Atriik's first line of defense against Naruaghin incursions from the Bloodlands. Wykakas is more militarized than its sister cities—less courtly polish, more practical vigilance.
+The southernmost city-state, built on the Sha Sonissi as Atriik's first line of defense against Naruaghin incursions from the Bloodlands. Wykakas is more militarized than its sister cities—less courtly polish, more practical vigilance.
 
 **Population**: ~12,000
 
@@ -66,9 +66,9 @@ The southernmost city-state, built on the Sha Sonisst as Atriik's first line of 
 Atriik's four rivers all bear the prefix "Sha" (meaning "river" or "waters" in the local tongue):
 
 - **Sha Puniki**: Flows from Milras Forest past Lupuno toward the eastern scrublands
-- **Sha Ulokoni**: Flows through Sprenwood past Byonowidi
+- **Sha Ulukoni**: Flows through Sprenwood past Byonowidi
 - **Sha Kariki**: Central river through Fatiik Forest
-- **Sha Sonisst**: Southern river through Wykakas, reaching the Bloodlands
+- **Sha Sonissi**: Southern river through Wykakas, reaching the Bloodlands
 
 #### Sandskull
 
@@ -86,3 +86,4 @@ Outsiders find this exhausting. Atriik nobles consider directness barbaric.
 
 <!-- author-notes -->
 - Milreun Palace was called time-distorting. `milreun-palace.md` says it shows no time distortion.
+- The map spells the rivers Sha Sonissi and Sha Ulukoni. The page used to have Sonisst and Ulokoni.

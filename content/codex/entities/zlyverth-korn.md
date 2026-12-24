@@ -1,15 +1,16 @@
 ---
 id: "1174"
-name: "Zlyverth Korn"
+name: "Ziverth Korn"
+aliases: ["Zlyverth Korn"]
 entityType: wilderness
-blurb: "The central forest is where the fire ley line enters Twaan territory, running north-south along the eastern edge of the woodland before converging with the…"
+blurb: "The southern of the three Twaan Forests, where the fire ley line has turned a strip of trees into living fire."
 coordinates: [206, 100]
 zoomLevel: 3
 sources: ["all_sections_formatted/Clueanda.md#L5128"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-The central forest is where the fire ley line enters Twaan territory, running north-south along the eastern edge of the woodland before converging with the Earth ley line at the Magma Pits. This convergence has created something extraordinary: the Burning Corridor.
+The southern forest is where the fire ley line enters Twaan territory, running northeast through the woodland before converging with the Earth ley line at the Magma Pits. This convergence has created something extraordinary: the Burning Corridor.
 
 ##### The Burning Corridor
 
@@ -30,3 +31,8 @@ The Burning Corridor is both the Twaan's greatest asset and their greatest vulne
 But the corridor also draws attention. Merchants, thieves, armies—everyone wants fire-wood. The Twaan have repelled dozens of attempts to take the corridor by force, and they've grown expert at making the forest itself into a weapon. The Burning Corridor is impassable to anyone who doesn't know the safe paths, and the Twaan aren't sharing.
 
 Their underground warrens extend beneath the corridor, insulated by stone and earth from the heat above. Some clans have learned to tend the fire-trees from below, feeding their roots with alchemically-treated water that somehow doesn't extinguish them. The relationship between the Twaan and the Burning Corridor has become almost symbiotic—they protect the trees, and the trees protect them.
+
+<!-- author-notes -->
+- The map spells the name Ziverth Korn. The old spelling is an alias.
+- It is the southern of the three Twaan Forests, as painted. The page used to call it the central one.
+- The painted fire ley line runs northeast through the forest to the Magma Pits. The page used to have it run north-south along the eastern edge.

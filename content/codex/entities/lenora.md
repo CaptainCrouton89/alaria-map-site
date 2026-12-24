@@ -37,7 +37,7 @@ Three rivers cross the kingdom. The Kilgre Kevi, in the north, rises in the Voka
 
 ### Major settlements
 
-The capital, Jien Asari, stands inland on the Kilgre Apnuk. The main port is Ellren Thalas, on the southwestern coast. Imsegroth, Ufa Caelora, and Galaena Ancalen are coastal settlements along the Kilgre Kevi.
+The capital, Jien Asari, stands inland on the Kilgre Apnuk. The main port is Ellren Thalas, on the southwestern coast. Imsegroth stands on the coast at the mouth of the Kilgre Kevi. Upriver are Ufa Caelora, about 20 miles inland, and Galaena Ancalen, about 32 miles inland.
 
 Imyena Edhil, the City of the Grieving, is an isolated port that can be reached only by river or by sea. An elf who lets a dead person's true name be forgotten is exiled there for life, and the exile extends to their children. The city is walled to keep them in.
 
@@ -75,3 +75,4 @@ Changes made in the prose pass:
 - The coastal forest is Elorshin Grera, as on the map and in elorshin-grera.md. It was "Elorshianod" here.
 - Per laeroth-esori.md, the stones preserve a record of promises. The enchantment does not enforce compliance. The usual split on tradition does not settle the outcome of the next session.
 - Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.
+- Only Imsegroth is on the coast, as painted. The page used to call Ufa Caelora and Galaena Ancalen coastal too.

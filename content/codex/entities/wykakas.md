@@ -2,7 +2,7 @@
 id: "2853"
 name: "Wykakas"
 entityType: city
-blurb: "The southernmost Kor city-state in Atriik, built on the Sha Sonisst as the first line of defense against Naruaghin incursions from the Bloodlands."
+blurb: "The southernmost Kor city-state in Atriik, built on the Sha Sonissi as the first line of defense against Naruaghin incursions from the Bloodlands."
 coordinates: [137.5, 281.98]
 zoomLevel: 4
 tags: ["citystate", "city", "state"]
@@ -15,6 +15,9 @@ review:
   action: keep
   notes: "Wykakas: intentional pointer-stub redirecting to Atriik#wykakas. City-state confirmed inside Atriik by coords. Keep as redirect."
 ---
-The southernmost Kor city-state in Atriik, built on the Sha Sonisst as the first line of defense against Naruaghin incursions from the Bloodlands.
+The southernmost Kor city-state in Atriik, built on the Sha Sonissi as the first line of defense against Naruaghin incursions from the Bloodlands.
 
 See Atriik for full details.
+
+<!-- author-notes -->
+- The map spells the river Sha Sonissi. The page used to have Sonisst.

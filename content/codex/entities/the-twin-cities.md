@@ -15,4 +15,4 @@ Yuki and its sister city Garlow exist in unusual symbiosis. Founded by refugees 
 Today, Yuki handles defense and diplomacy; Garlow handles production and supply. The cities are connected by a fortified road and share a common council, though each maintains its own internal governance. In practice, they function as a single entity with two geographic centers.
 
 <!-- author-notes -->
-- The relation note about who lives here also named Attla elders and Alisandra's governors. Those belong to Phyr Island and Shipton.
+- The relation note about who lives here also named Attlu elders and Alisandra's governors. Those belong to Phyr Island and Shipton.
