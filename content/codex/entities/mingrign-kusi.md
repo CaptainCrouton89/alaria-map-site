@@ -2,7 +2,7 @@
 id: "manual-mpgbtk1t-r07lj"
 name: "Mingring Kusi"
 aliases: ["Mingrign Kusi"]
-entityType: wilderness
+entityType: fortress
 blurb: "A mining company fort where malstaric ash is stored before it goes south to Prandionya."
 coordinates: [13, 4]
 zoomLevel: 5

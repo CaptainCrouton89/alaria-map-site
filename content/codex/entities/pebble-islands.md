@@ -1,7 +1,7 @@
 ---
 id: "2567"
 name: "Pebble Islands"
-entityType: water
+entityType: wilderness
 blurb: "A dozen or so small stony islands south of Besnoumeru, useful to ships that need ballast."
 coordinates: [119, 207]
 zoomLevel: 5

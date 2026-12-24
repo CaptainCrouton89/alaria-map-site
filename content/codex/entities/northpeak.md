@@ -1,7 +1,7 @@
 ---
 id: "manual-mpgco5t8-o5b6s"
 name: "Northpeak"
-entityType: wilderness
+entityType: ruins
 blurb: "A ruined skyship station on a mountain near the North Sea."
 coordinates: [56.74, 10.27]
 zoomLevel: 5
