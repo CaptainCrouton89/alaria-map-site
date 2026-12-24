@@ -56,26 +56,17 @@ Let the party answer. It is the first time anyone has asked them for a promise a
 
 ## Who is here
 
-**The second group.** The first group is at Cold Landing or working in Wasoo, so tonight the players speak for people from the second. Lay out these cards with those of Lorrum and Tavia from [the escapees](/adventures/the-moon-road/the-escapees). The players go back to their first cards when the groups meet, or keep the new ones if they prefer them.
-
-| Name | Skill | Wants | Will not |
-|---|---|---|---|
-| Nerra Bellekan, 52, salt-raker | Swims, which hardly anyone from the pens can do | To go first at something, once | Let go of anyone in the water |
-| Garrum Pellekan, 47, stone-cutter | Makes people laugh when it matters | To see where he is going | Lie in the dark under a deck again |
-| Sessa Ovrekan, 29, loader | Can pack anything into any space | To learn to write her name | Be hurried |
-| Perrum Vennekan, 19, cooper's hand | Can make or mend anything small out of wood | Never to be taken back | Give up the knife he made |
-| Lorrum Hessekan, 22 | On his card | On his card | On his card |
-| Tavia Sollekan, 41, if the party fetched her | On her card | On her card | On her card |
+**The second group.** The first group is at Cold Landing or working in Wasoo, so tonight the players speak for people from the second. Lay out the cards of Nerra, Garrum, Sessa, Perrum and Lorrum from [the escapees](/adventures/the-moon-road/the-escapees), and Tavia's if the party fetched her. The players go back to their first cards when the groups meet, or keep the new ones if they prefer them.
 
 If the party went to [[manual-mphdxasg-s6po8|Penlang]], eight of the twenty are Tavia and her people. They joined at [[manual-mphdxtwk-r7c9d|Kuloo]] on day 30, and they stand together and check each other's bundles without being told.
 
-If [[person-dorrum-varnekan|Dorrum]], Haldra or Jorrun waited in Kuloo, they come too. They are extra to the twenty, like anyone freed from Slavewatch on evening 3. They travel with the eight and land on the second night. If that makes more than twelve, Sessa can find room for one more.
+If [[person-dorrum-varnekan|Dorrum]], Haldra or Jorrun waited in Kuloo, they come too. They are extra to the twenty, like anyone freed from Slavewatch on evening 3, and like Ruvek if he goes on. They travel with the eight. Tixamo can take thirteen to the island once his plank is mended. The *Little Debt* hides twelve people on each of her two landings, or thirteen if Sessa packs them and one of them is small. Anybody still left over travels on deck as a hired hand. The paper allows six, counting the party.
 
 **Achtomo** wants the same crossing he has always had. He has never carried twenty, and he says the number to himself while he works.
 
 **Salu,** his daughter, is seventeen. She is right about the weather before he is and she has stopped pretending otherwise. She wants to be asked.
 
-**Tixamo** is the fisherman, sixty, with a broad old boat called the *Aunt*. He owes Achtomo for a mast. He will take eight people to the island and he wants to be home by breakfast. He is frightened, and he says so once and then does the work.
+**Tixamo** is the fisherman, sixty, with a broad old boat called the *Aunt*. He owes Achtomo for a mast. He will take the others to the island and he wants to be home by breakfast. He is frightened, and he says so once and then does the work.
 
 **Duarte Pinhel,** 46, commands the *Constancia*. He has sailed the same circle for three years. He is a tidy man who wants to be in harbor on time with nothing to write down. He is not cruel and he will do his duty if it is put in front of him.
 
@@ -90,9 +81,11 @@ Do not play the whole march again. Say how strange it is to pass the same places
 - **They killed soldiers at the ford.** There is a cairn now, and a notice nailed to a post with a price on it. Somebody in the group asks who did it. The pass leg is damaged, so the party pays its cost here.
 - **They paid Sergeant Couto,** and nobody told Helmo about him on evening 3. He is at the ford again, alone. He has worked out that people who pay once can pay twice. He asks for ten marks and is ashamed enough to look at the water while he asks.
 - **They slipped past or tricked him.** The ford is empty. At the last bend they meet Oxlani, an old driver from Kuloo, bringing cheese down at night without a lamp. He looks at twenty people, lifts his hat, and tells his mule in a loud voice that he has seen nobody.
-- **They left someone at [[3306|Slavewatch]].** If the party got that person out on evening 3, [[person-renzo|Renzo]] has brought him or her up to the summit, wrapped in an army blanket. He counts the group, nods, and goes back along the ridge. If not, one of the twenty has a message from the cells: a name, and "still here".
+- **They left someone at [[3306|Slavewatch]].** If the party got that person out on evening 3, [[person-renzo|Renzo]] has brought him or her up to the summit, wrapped in an army blanket. He counts the group, nods, and goes back along the ridge. If Renzo is in a cell, that person is already in Pasik's barn. If not, one of the twenty has a message from the cells: a name, and "still here".
 
-At the summit of [[eykoo-pass]] the goatherd Nelitza is waiting, wide awake, with oat cake for twenty in a sack she can hardly lift. If she has had to stay away since evening 2, the party finds the way down without her. At the head of the Hokong, Tuxaro's canoes take them on to Wasoo. If Wasoo is damaged, settle its cost now. If it is closed, the group waits in the hills and comes down only on the evening of day 37, straight into the boats.
+At the summit of [[eykoo-pass]] the goatherd Nelitza is waiting, wide awake, with oat cake for twenty in a sack she can hardly lift. If she has had to stay away since evening 2, the party finds the way down without her. At the head of the Hokong, Tuxaro's canoes take them on to Wasoo. If Wasoo is damaged, settle its cost now. If it is closed, there is no shed and no supper. The group waits in the hills, Ruvek comes up to them, and they decide there who goes first. After dark on day 37 Achtomo loads twelve from the beach west of the point. The others stay in the hills until the night of day 41 and land on day 42. Achtomo still fishes at the island on day 39, because Pinhel expects to find a crew there. The party has to clear away the traces of twelve people instead of hiding eight.
+
+If the group has lost two days on the way, it misses the boats of day 37. Move everything at sea four days later. Both boats sail on day 41, the landings are on days 42 and 46, the cutter comes to the island on day 43, and the column reaches the village on day 56.
 
 ## Scene 2: Who goes first
 <!-- scene id=small-boat-who-goes-first type=location place=manual-mphdwfwf-2xx6w tag=core must-reach=false -->
@@ -125,7 +118,7 @@ If they cannot agree, Nerra suggests drawing shells from a bucket, and they do. 
 
 The party also divides, for one night. Somebody should be with the eight on the island while the others work the boat to Cold Landing and back. After that the whole party can be on the island until day 42.
 
-[[person-vorra-haldekan|Vorra]] is here too, reading Achtomo's paper upside down across the table. She points out that it is stamped for the fishing season that ended on day 25. [[person-kishuntar|Kishuntar]]'s clerk never changed the date. She can make a neat correction with an hour and good light. If nobody follows this up, it is one more thing for Pinhel to notice.
+[[person-vorra-haldekan|Vorra]] is here too, reading Achtomo's paper upside down across the table. She points out that it is stamped for the fishing season that ended on day 25. [[person-kishuntar|Kishuntar]]'s clerk never changed the date. She can make a neat correction with an hour and good light. If nobody follows this up, it is one more thing for Pinhel to notice. If Vorra is not in Wasoo, a party member who asks to read the paper can see it.
 
 ## Scene 3: Steering
 <!-- scene id=small-boat-steering type=activity place=manual-mphcs1u5-mge8p tag=core must-reach=false -->
@@ -150,7 +143,7 @@ Garrum, if he is aboard, announces every passenger who takes over as if he or sh
 
 If the party asks Salu about the weather, she says there will be mist at the island on the morning of day 39 and that it will burn off by noon. Her father says it will not. She is right. In the mist everyone on the island can fish and drag nets in the open cove without being seen from the sea, so a party that listened to her gets twice as much done before the cutter comes.
 
-The *Aunt* follows with the other eight. At some point Tixamo's lamp blinks. He is only asking if they are still there.
+The *Aunt* follows with the other eight.
 
 ## Scene 4: The island
 <!-- scene id=small-boat-island type=location place=halfway-island tag=core must-reach=false -->
@@ -210,7 +203,7 @@ For each thing on the list that the party did not put right, he notices one, and
 
 **If they give him the crate,** he is relieved. He has been ordered to collect army stores that wash up and has found nothing for a month. He signs a receipt, stops looking at anything else and has the crate carried aboard. The party loses the evidence, unless someone kept a board with the mark on it. He also says more than he should: "They're screaming for these upriver. A hundred and forty people, to shoot one animal."
 
-**If they share the fire,** a young sailor sings, and someone teaches the party a card game with rules that change. One of the eight can hear it all through the trees. It is a pleasant evening. If a player says that this makes it worse, let that stand.
+**If they share the fire,** a young sailor sings. One of the eight can hear it through the trees.
 
 **If the torches get close to the eight,** go to the players who speak for them. Ask each one what he or she does. Someone can lead the sailors off by making a noise elsewhere and be caught alone. Someone can slip into the water and hold on to the rocks. Nerra will take two others with her and does not let go. They can stay still and hope. Whatever they choose, they are the ones who choose it.
 
@@ -218,7 +211,7 @@ For each thing on the list that the party did not put right, he notices one, and
 
 - Offer him a report with nothing in it. For forty marks and a promise that this boat will never be here again on a first night, he has seen some fishermen.
 - Make him late. A cut anchor cable or an empty cask costs him the tide, and he will leave without searching or questioning anyone.
-- Fight. There are thirty sailors, and there are eight people in the wood. If the *Constancia* does not come home, warships come from the capital to look for her, and the boat leg closes.
+- Fight. There are thirty sailors, and there are eight people in the wood. If the *Constancia* does not come home, leave her out of the rest of this chapter. The eight can still land on day 42, the night she is missed. After that warships come from the capital to look for her, and the boat leg is closed until day 60. Then another cutter takes over the same round.
 
 **If the players do nothing at all,** Pinhel remarks on the ash, the fish and the date on the paper. He sends his six sailors along the southern and eastern shores, and they come back with wet feet. The eight, in the northern wood, hear them turn round. He leaves at dawn. He has written down the name of the boat.
 
@@ -238,7 +231,7 @@ Achtomo has taken down the sail. He is leaning over the side with his whole arm 
 
 It is [[person-haldir-sennig|Haldir Sennig]], a lean, gray dwarf up to his thighs in the stream. He holds out a forearm to each person who climbs over the side, and turns them so that they walk in the stream and not on the sand. He asks everyone's name and says it back. When someone steps away from his arm, he nods and lets that one wade alone.
 
-The hollow under the fig trees is a mile up. The first group has been here since day 14. After four weeks they have opinions about everything: where to sleep, which water to drink, who snores. [[person-ilva-merrekan|Ilva]] has built a rack for wet clothes and does not let anyone hang things on it wrongly. Marrun has a cough and a new song. If Jorrun is here, he has seen no Vexlings and holds the party responsible.
+The hollow under the fig trees is a mile up. The first group has been here since day 14. After more than twenty days they have opinions about everything: where to sleep, which water to drink, who snores. [[person-ilva-merrekan|Ilva]] has built a rack for wet clothes and does not let anyone hang things on it wrongly. Marrun has a cough and a new song. If Jorrun is here, he has seen no Vexlings and holds the party responsible.
 
 Those who land on day 38 wait four days for the rest. On the night of day 40 they lie in the grass and watch the cutter go by, close enough to hear someone laughing on her deck. If the party did well at the fire on the island, it is the young sailor, and he is singing.
 
@@ -250,7 +243,7 @@ On day 42 the last of them wade ashore. When they are all out, Achtomo hands Hal
 ## How it can turn out
 
 - **Good.** All twenty are at Cold Landing by the night of day 42. Pinhel had nothing to write. The party knows about the bolts and the mark.
-- **Mixed.** Everyone lands, but Pinhel has the name of the boat, or has been paid. Or the *Little Debt* touched a rock with someone in a hurry at the tiller, and the second landing has to wait for the next harbor night, day 46. Everything on evening 5 then happens four days later, and the column arrives on day 56.
+- **Mixed.** Everyone lands, but Pinhel has the name of the boat, or has been paid. Or the *Little Debt* touched a rock with someone in a hurry at the tiller, and the second landing has to wait for the next harbor night, day 46, while Salu patches the hull. Everything on evening 5 then happens four days later, and the column arrives on day 56.
 - **Bad.** One to three people have been taken to Rabaceira, and will be at Slavewatch by about day 50. They stay there until day 90, so the party can reach them on evening 8. Write their names in the last column of the sheet.
 
 Not everyone has to go on. If someone says at the beach that he or she would rather go back and work in Wasoo with Ruvek, Achtomo has an empty boat.
@@ -260,10 +253,11 @@ Not everyone has to go on. If someone says at the beach that he or she would rat
 | Leg | Change |
 |---|---|
 | 3. The pass | No change. If it was already damaged, the party has paid the cost in the first scene |
-| 5. The boat | Damaged if the cutter found anyone, if Achtomo lost his paper, or if the hull was hurt. Ruvek and three days mend the hull. A new paper has to come from Kishuntar |
+| 5. The boat | Damaged if the cutter found anyone, if Achtomo lost his paper, or if the hull was hurt. Ruvek and three days mend the hull. A new paper has to come from Kishuntar, or from his clerk Ochela if he has run away |
 | 5. The boat | If Pinhel was paid, it stays open, and he expects another forty marks if he ever finds the boat at the island again |
 
 - **People moved:** write in how many of the second group set out, reached Wasoo and landed.
+- **The players' copy:** add the full name of leg 5, and a sixth leg that says only "Cold Landing into the jungle".
 - **Ruvek** can build two boats on days 70 to 77 if Tavia is free, both of them are in Wasoo, and Matanu agrees.
 - **Keep a note** of who has seen the house mark, and whether they still have a piece of the crate. It matters on evening 7.
 - **Keep a note** of who can now steer. On evening 10 somebody may have to.

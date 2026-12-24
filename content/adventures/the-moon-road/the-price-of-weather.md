@@ -60,7 +60,7 @@ His broker [[person-helmo|Helmo]] has known for two years that Lieutenant [[pers
 
 ### If the players do nothing
 
-They sleep in the stable for three nights, are paid, and leave. The night for the second group is bought and paid for. Volso still asks them to dinner.
+They sleep in the stable for four nights, are paid, and leave. The night for the second group is bought and paid for. Volso still asks them to dinner.
 
 ### The timetable
 
@@ -113,7 +113,7 @@ Helmo is called away for as long as it takes to boil an egg. The door stays open
 **The letter.** It has the seal of the capital on it.
 
 ```read-aloud
-"To the Tribune of the Passes. The Emperor observes that Slavewatch has reported the capture of runaways in every quarter for thirty years, and has delivered eleven of them. He congratulates you on your vigilance. He now wishes to see it. You will send forty, living, with the name of the person who commands this so-called Moon Road, to be at the port by the fifteenth of Greysky. An inspector has been chosen in case you should find this difficult. He is in good health and does not drink."
+"To the Tribune of the Passes. The Emperor observes that Slavewatch has reported the capture of runaways in every quarter for thirty years, and has delivered eleven of them. He congratulates you on your vigilance. He now wishes to see it. You will send forty, living, with the name of the person who commands this so-called Moon Road. They will leave your gate on the fifteenth of Greysky. An inspector has been chosen in case you should find this difficult. He is in good health and does not drink."
 ```
 
 The fifteenth of Greysky is day 90. If nobody looks, Volso will tell them much of this himself at dinner.
@@ -141,11 +141,11 @@ Let the players bet. Ask what they put down. Ask which of these soldiers they fi
 
 The ships are slave ships. No one on the wall mentions it. If a party member does, the talk stops for a moment, and then somebody says, "Well, yes," and holds out the slate.
 
-**The lamp.** It gets dark. A tired officer comes along the wall to check the lanterns. He stops at the one nearest the party. He puts his hand over the glass and takes it away, three times, as if he were testing the flame. "Mine's the small one, right over there," he says, and nods toward the sea. "I always bet on the small one. Come and tell me in the morning if she's still afloat. I inspect the drains at the fourth bell."
+**The lamp.** It gets dark. A tired officer comes along the wall to check the lanterns. He stops at the one nearest the party. He puts his hand over the glass and takes it away, three times, as if he were testing the flame. "Mine's the small one, right over there," he says, and nods toward the sea. "I always bet on the small one. Come and tell me tomorrow night if she's still afloat. I inspect the drains at the fourth bell."
 
 This is Renzo.
 
-**Couto and his bribe.** If the party promised him money at the ford, he catches them on the stairs. He wants 36 marks, and he is embarrassed. If they cannot pay, he says that he will have to think about what he saw. He would take half. He would also take a true answer to the question of why nobody wants his fields.
+**Couto and his bribe.** If the party promised him money at the ford, he catches them on the stairs. He wants what they promised, and he is embarrassed. If they cannot pay it, he says that he will have to think about what he saw. He would take eighteen marks. He would also take a true answer to the question of why nobody wants his fields.
 
 ## Dinner
 
@@ -158,7 +158,7 @@ Ensign Ilidio brings the invitation on day 21. It is for the porters. Kishuntar 
 You were expecting a hall. It is a kitchen, a small one, at the very top of the keep, with a table for eight and all its windows open. A heavy man in shirtsleeves has his back to you and is tasting something from a spoon. "Sit, sit," he says. "It wants two minutes. Which of you is allergic to clams? Nobody? Good, because I'd have had to give you eggs, and I'm no good with eggs." He turns round. He has a kind, creased face, and an apron with a burn on it. "I'm Kassander. I'm the man you've been carrying all that silver up a mountain for. I thought that I ought at least to feed you."
 ```
 
-The stew is excellent. It is his wife's. She was called Oyanca and she came from Henjung. She died the night that Ilidio was born, before Volso had ever thought of asking her how it was made. He went to her mother and asked. It took the old woman four years to agree to tell him. He makes it on the twenty-first of every quarter, and he likes to have people there who come from outside.
+The stew is excellent. It is his wife Oyanca's, and she came from Henjung. She died the night that Ilidio was born, and it took her mother four years to agree to tell him how it was made. He makes it on the twenty-first of every quarter, and he likes to have people there who come from outside.
 
 ### How to play him
 
@@ -250,7 +250,9 @@ The party tells them the number. It does not choose. Give the players a minute t
 
 If one of the nine is in the cell, the others may well say that he or she has friends waiting. That person can refuse.
 
-The two who leave stay in the hidden room. Renzo brings them up to the summit himself in time to join the second group on evening 4. Those who remain ask for something: chalk, a needle, or for somebody to know their names. Write them down.
+If Norrun is in the cell and nobody knows yet what he did, he tells the party now, through the bars. Use "What Norrun did" from [evening 2](/adventures/the-moon-road/the-north-side). He asks them to take somebody else out. If Vorra is in the cell, she can tell him or the party what she wrote about Sibba.
+
+The two who leave stay in the hidden room. Renzo brings them up to the summit himself in time to join the second group on evening 4. If Renzo has been arrested by then, they leave by the old quarry, as he told them to, and walk down to Kuloo in three nights. Pasik or his sister hides them until the second group comes. Those who remain ask for something: chalk, a needle, or for somebody to know their names. Write them down.
 
 ## An answer for the Tribune
 
@@ -258,7 +260,7 @@ The two who leave stay in the hidden room. Renzo brings them up to the summit hi
 
 Volso is on the wall on the evening of day 23, looking at the ships. He has brought a bag of nuts. He asks how they slept.
 
-Three sorts of answer are possible, and he takes all of them politely.
+Three sorts of answer are possible. He takes any answer politely.
 
 **No promise.** They say no, or that they need time, or that they don't know the name. He nods. He says that the price is sixty, then, and that he is sorry, and that the offer stays open. "I'll find my forty somewhere," he says. "I do wish you'd help me see that it isn't yours." He means this kindly, and it is also a warning. A party that asks for something small in return for thinking it over can have it. Extra blankets for the cells cost him nothing.
 
@@ -268,14 +270,15 @@ Three sorts of answer are possible, and he takes all of them politely.
 
 | They name | What happens by day 30 |
 |---|---|
-| **[[person-mireth-aurevan|Mireth]]** | Her description is on every quay from Pelaka to Henjung. Someone in Wasoo recognizes it. She gets away in the bottom of a canoe and lives in the hills. [[person-matanu|Matanu]]'s village is searched. Wasoo is closed for ten days, and is damaged after that |
+| **[[person-mireth-aurevan|Mireth]]** | Her description is on every quay from Pelaka to Henjung. Someone in Wasoo recognizes it. She gets away in the bottom of a canoe and lives in the hills. [[person-matanu|Matanu]]'s village is searched. Wasoo is closed from day 30 to day 39 and damaged after that |
 | **Kishuntar** | He hears of it on the way down, from Ochela, who read the order upside down. He goes on complaining for the rest of that day. In the night he takes a small boat. Nobody carries the fee any longer, so the pass is damaged, and the party must bring the silver to Helmo itself |
-| **[[person-torven-vorekan|Torven]]** | Corin locks him in the stone offices. He says nothing at all. The dock-hands get him out in four days, and he lives in the cane from then on. The pen is damaged |
-| **[[person-achtomo|Achtomo]] or Pasik** | He is warned with an hour to spare. The boat leg or the trail is damaged until day 52 |
+| **[[person-torven-vorekan|Torven]]** | Corin locks him in the stone offices on day 27. He says nothing at all. The twenty he has chosen still get out on day 28, because his dock-hands open the gate. They get him out two days later, and he lives in the cane from then on. The pen is damaged |
+| **[[person-achtomo|Achtomo]]** | Soldiers come to Wasoo for him, and he has an hour's warning. After that he cannot be seen on deck. On evening 4 Salu takes the tiller and answers the cutter's captain. Her father lies under the nets, takes up one of the twelve places and gives advice. The boat leg is damaged until the soldiers leave on day 52 |
+| **Pasik** | He has an hour's warning, and lives in the hills above Kuloo. Chimalu lends the second group its mules. The trail is damaged until the people of Kuloo choose somebody else to run it. On evening 8 he is caught on his way down to the barn |
 | **Renzo** | He is arrested at the fourth bell. He asks to be allowed to finish the drains. He is held at Slavewatch, because Volso cannot decide what to do with him, and evening 8 begins with him in a cell |
 
 ```gm
-**Nobody dies of this off stage.** The person who was named hears who did it. Bring them face to face with the party before the end of evening 4. They have been in this work for a long time and they don't shout. Mireth asks what the party got for it.
+**Nobody dies of this off stage.** The person who was named hears who did it. Bring them face to face with the party before the end of evening 4. Someone who is in a cell or in hiding sends a question instead, by whoever has taken over the work. They have been in this work for a long time and they don't shout. Mireth asks what the party got for it.
 
 If the players named someone because they were frightened or tricked, and are horrified, let them try to get there first. Volso's messenger leaves on the morning of day 24. The party knows a girl in Shlek who knows every path.
 ```
@@ -290,12 +293,7 @@ A mile down the road, when the walls are out of sight, Kishuntar puts his own pa
 
 ## How it can turn out
 
-| Result | What it means |
-|---|---|
-| **Good** | They know about the forty and the letter, and have promised nothing. Renzo has been warned. Two people are out of the cells |
-| **Mixed** | A false name. The next two nights cost forty marks. Volso will remember it |
-| **Bad** | A real name. The person has to run, and that leg is damaged |
-| **They were caught** in the cells or at the desk | Volso is hurt that they didn't ask. He keeps one of them as his guest until day 27, in a comfortable room, and lets the person go for sixty marks or for a true answer to one question |
+**If they were caught** in the cells or at the desk, Volso is hurt that they didn't ask. He keeps one of them as his guest until day 27, in a comfortable room, and lets the person go for sixty marks or for a true answer to one question.
 
 Whatever happens, Volso now knows that runaways use the gaps he sells. He goes on selling them. He has until day 90, and he would like to have some choice about which forty.
 
@@ -304,7 +302,8 @@ Whatever happens, Volso now knows that runaways use the gaps he sells. He goes o
 - **The pass** is open for the second group, because the night is paid for. It keeps any damage from evening 1 unless somebody settled it here. Thirty marks more, or a true account of what happened at the ford, will satisfy Helmo.
 - **Any leg** named in the table above is damaged or closed as it says.
 - **People moved:** cross out the names of any of the nine who were brought out of the cells. Write down the names of those who are still there. By evening 8 there will be nine prisoners in all.
-- **Debts:** the thirty marks to Helmo, if they were paid or struck out. Couto's 36 marks.
+- **Debts:** the thirty marks to Helmo, if they were paid or struck out. Whatever they promised Couto.
+- **Silver:** if Volso lowered the price, Helmo gives back twenty of the sixty marks today, for the Road's expenses. Mireth adds twenty more for each later night that costs forty.
 - **Free time:** days 24 to 27. The party can go to [[manual-mphdxasg-s6po8|Penlang]] for Ruvek's wife Tavia and seven others, or clear the rockfall with ten people from Shlek. To clear it, use "The hall of names" from [evening 8](/adventures/the-moon-road/one-link) as they pass through. On day 28 it has to be on the [[3305|Slaver's Coast]] for the second group.
 - **Keep a note of these:** what they told Volso, whether they saw the dots and told Renzo, whether anybody read him the writing on the wall, how they treated Ilidio, and which soldier they liked.
 

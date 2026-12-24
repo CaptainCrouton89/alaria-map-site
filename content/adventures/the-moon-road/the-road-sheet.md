@@ -36,7 +36,8 @@ visits:
 Keep this sheet yourself, because it names the village and says what is coming. Make the players a copy, and add to it as they learn more.
 
 - **After evening 1:** legs 1 to 3, and the first group in the count of people moved.
-- **After evening 2:** legs 4 and 5, and a sixth leg that says only "Cold Landing into the jungle".
+- **After evening 2:** leg 4, and leg 5 as "Wasoo, across the sea".
+- **After evening 4:** the full name of leg 5, and a sixth leg that says only "Cold Landing into the jungle".
 - **After evening 5:** the full name of the sixth leg, and the seventh. Until then, head the last count "Through the jungle" and not "Reached the village".
 
 Read out each job when the party is able to do it.
@@ -163,9 +164,9 @@ Day 1 is the first day of Greenreach, 3376 SD. Each quarter has 25 days, so High
 | 120 | The first of the column can reach Tovekum | 11 |
 | 123 to 127 | The village decides | 12 |
 
-**Dark and bright nights.** The moon is new on days 2, 13, 24, 35, 46, 57, 68, 79, 90, 101, 112 and 123. It is full on days 7, 18, 29, 40, 51, 62, 73, 84, 95, 106, 117 and 128. On the paid night at the pass it is almost full, so the group can see the path and can also be seen.
+**Dark and bright nights.** The moon is new on days 2, 13, 24, 35, 46, 57, 68, 79, 90, 101, 112 and 123. It is full on days 7, 18, 29, 40, 51, 62, 73, 84, 95, 106, 117 and 128. On the paid night at the pass it is almost full, so the group can see the path and can also be seen. These dates are for Auris, the bright moon that marks the week, and a chapter that says there is no moon means Auris. The second moon, Nyxara, has a cycle of 23 days and gives light too. On a night that a chapter calls dark, she has set or is behind cloud.
 
-**The gap in the reef.** A mile south of Tovekum's creek there is a gap that boats can use for three days around the lowest tides. The middle days are 10, 33, 56, 79, 102 and 125. Ruvek or Salu can find it if someone asks. It allows one evacuation in an emergency.
+**The gap in the reef.** A mile south of Tovekum's creek there is a gap that boats can use for three days around the lowest tides, which follow Nyxara. The middle days are 10, 33, 56, 79, 102 and 125. Ruvek or Salu can find it if someone asks. It allows one evacuation in an emergency.
 
 ### What damages each leg and what mends it
 

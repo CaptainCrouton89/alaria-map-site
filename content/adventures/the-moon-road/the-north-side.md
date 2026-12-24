@@ -74,7 +74,7 @@ The group finds the river without help on day 11 and drifts into Wasoo hungry. O
 | 11 | Wasoo, in the net-shed. Supper | Matanu tells the party about the levy |
 | 12 | Kishuntar's boat comes in at noon | Mireth says who she is |
 
-If they start a day late, they arrive on day 12 and play the supper and the levy in one long day. The time to find an answer is shorter, and nobody has slept.
+If they start a day late, they arrive before dawn on day 12. Matanu wakes them for breakfast at the nets instead of supper, and talks to the party straight after it. Kishuntar comes at noon, so they have a few hours to find an answer, and nobody has slept.
 
 ## The girl with the silent goats
 
@@ -84,7 +84,7 @@ If they start a day late, they arrive on day 12 and play the supper and the levy
 Three miles down, the path goes round a boulder the size of a house. A goat is standing on it, and then there are six goats. Each of them wears a wooden bell, and not one bell makes a sound.
 
 ```read-aloud
-The goats look at you. One of them walks up to Jorrun and starts to eat his sleeve. Its bell swings, and there is only a sort of rustle, because somebody has stuffed it with grass. Then you hear breathing. Under the boulder there is a gap, and in the gap there is a girl with mud to her elbows and a small knife held in both hands. She looks at the nine of you, one after another, and her lips move. She is counting. She gets to the end and starts again.
+The goats look at you. One of them walks up to Jorrun and starts to eat his sleeve. Its bell swings, and there is only a sort of rustle, because somebody has stuffed it with grass. Then you hear breathing. Under the boulder there is a gap, and in the gap there is a girl with mud to her elbows and a small knife held in both hands. She looks at you, one after another, and her lips move. She is counting. She gets to the end and starts again.
 ```
 
 If Jorrun is not here, the goat picks whoever would mind most.
@@ -106,7 +106,7 @@ While they walk, Nelitza talks, in whispers, about everything. Let her say these
 
 ### The blankets
 
-It is colder here than it was beside the river. The group made an arrangement about the blankets on evening 1. Remind the players what it was, tell them that there is now one more blanket, and ask whether the arrangement still holds. Two sentences each is enough.
+It is colder here than it was beside the river. Remind the players of the arrangement they made about the blankets on evening 1, tell them that there is now one more, and ask whether it still holds.
 
 ## What Norrun did
 
@@ -154,9 +154,9 @@ Norrun speaks last. He will accept what they decide.
 
 | They decide | What follows |
 |---|---|
-| **He stays, and Corin goes on hearing from him** | Norrun suggests this himself. A letter left for the salt drivers reaches Corin in five days. He writes that seven of the nine died on the mountain, and that he is waiting in a northern village for word of others. The pen is repaired if it was damaged, and on [evening 10](/adventures/the-moon-road/sixty) Corin will believe one false report from him. He stays in Wasoo |
+| **He stays, and Corin goes on hearing from him** | Norrun suggests this himself. A letter left for the salt drivers reaches Corin in five days. He writes that the others died on the mountain, leaving out anyone Corin knows to be at Slavewatch, and that he is waiting in a northern village for word of others. The pen is repaired if it was damaged, and on [evening 10](/adventures/the-moon-road/sixty) Corin will believe one false report from him. He stays in Wasoo |
 | **He stays, and that is all** | He sails with the others. He cooks. Nobody has to forgive him, and some never do |
-| **They send him away** | He goes back over the pass, to Corin, still hoping. He reports what he has seen, which is Nelitza, Tuxaro and the river. He does not know the name of the village. Nelitza has to keep away from the summit for some weeks |
+| **They send him away** | He goes back over the pass to Corin, and he says so before he leaves. If he has heard about the ship, he wants to see the manifest and learn the captain's name. If he has not, he still hopes. Either way he has to give Corin something, and he gives him Nelitza, Tuxaro and the river. He does not know the name of the village. Nelitza has to keep away from the summit for some weeks |
 | **They want him dead** | Ask who will do it. Let whoever answers say it to him |
 
 ## Down the river
@@ -215,7 +215,7 @@ If an escapee asks what that is, the whole bench begins to talk about the weathe
 When the lamps are out Matanu asks the party to walk along the beach with her. If an escapee wants to come as well, she says that they have more right to hear it than anyone.
 
 ```read-aloud
-"I'll say this once, and then you can hit me," she says. She is carrying the two empty bowls. "Every season Gorath tells me a number, and I write down that many names. This season it's four. I have two. The reeve comes tomorrow at noon. And there are nine people in my shed that nobody in the world would ever ask me about." She stops walking. "I have done this for nineteen years. I've never done that. I'm telling you because tonight at supper I counted them. So I would like somebody to help me, quickly, to think of something else."
+"I'll say this once, and then you can hit me," she says. She is carrying the two empty bowls. "Every season Gorath tells me a number, and I write down that many names. This season it's four. I have two. The reeve comes tomorrow at noon. And there are people in my shed that nobody in the world would ever ask me about." She stops walking. "I have done this for nineteen years. I've never done that. I'm telling you because I sat down to eat with them, and I counted them. So I would like somebody to help me, quickly, to think of something else."
 ```
 
 She means it. She is also telling them what she will do if there is nothing else, because she thinks that a warning is fairer than an apology. She answers any question:
@@ -231,7 +231,7 @@ Let the players find these. Matanu, Vorra, Marrun or the old net-mender can each
 | Way | How it is done | What it costs |
 |---|---|---|
 | **Pay in silver** | Gorath takes twenty-five marks in place of a person. No village on this coast has ever admitted to having the money. Thirty-one finished nets hang in the shed, at two marks each, and Kishuntar will take them if the party can make up the rest | Fifty marks for two places, a hundred for all four. Each household has to agree to give up its share. Next season the number will be higher, because now Gorath knows |
-| **Send two dead people** | Huarimo and his grown son Tecalo drowned in the spring. Nobody has told Gorath. Vorra can put them on the list in Matanu's own writing. Kishuntar must be brought to sign for two people he cannot see | Mizela, who was wife to one and mother to the other, has to agree. The two net-weights that hang from the beam in their memory must come down, since Ochela can count. Kishuntar wants eight marks for each |
+| **Send two dead people** | Huarimo and his grown son Tecalo drowned in the spring. Nobody has told Gorath. Vorra can put them on the list in Matanu's own writing. If Vorra is not here, Matanu writes the names herself. Kishuntar must be brought to sign for two people he cannot see | Mizela, who was wife to one and mother to the other, has to agree. The two net-weights that hang from the beam in their memory must come down, since Ochela can count. Kishuntar wants eight marks for each |
 | **Refuse, all of them** | Sixty people sit in the shed and mend. When the reeve asks for the four, nobody gets up. Matanu will not propose this. She will do it if the shed tells her to | The village has to be persuaded tonight, and it is the escapees they will listen to. Slavewatch hears of it in time, and soldiers will come before the year is out |
 | **Let her take two** | See below | Two people |
 
@@ -274,13 +274,13 @@ If dusk comes and there is no answer, Matanu goes into the shed with four fisher
 
 Stop there and turn to the escapees, by name. They can step forward, or refuse, or run. The party can fight. Four fishermen who hate what they are doing will not stand long against armed people. But Wasoo is closed to the Road after that, and Kishuntar, who has seen it all, has to report it.
 
-If two are taken, Kishuntar writes them down as recaptured runaways and not as Wasoo's levy. He complains that this means more work. The two soldiers from the river are sent for, and they walk the prisoners up to the fortress the next day. It means that these two are kept at Slavewatch and not put on a ship, and that they can be reached on [evening 3](/adventures/the-moon-road/the-price-of-weather).
+If two are taken, Kishuntar writes them down as recaptured runaways and lets them count for the two people Wasoo is short. He complains that this means more work. The two soldiers from the river walk them up to the fortress the next day. If the soldiers are dead or gone, four fishermen have to do it. It means that these two are kept at Slavewatch and not put on a ship, and that they can be reached on [evening 3](/adventures/the-moon-road/the-price-of-weather).
 
 ## The net-mender
 
 <!-- scene id=the-north-side-mireth type=event place=manual-mphdwfwf-2xx6w tag=core must-reach=false -->
 
-That night the old woman asks the party to help her carry something. It is a chest, in the loft over the cord store. It is heavier than it looks.
+That night the old woman asks the party to help her carry something. It is a chest, in the loft over the cord store. It is heavier than it looks. If there was a fight and the village has shut the party out, she comes to them in the hills instead, with the chest on a handcart.
 
 ```read-aloud
 She sits down on the lid and gets her breath. "I've got up from the bench," she says, "so you can ask me now." She waits. When she does smile it is quick, and it doesn't stay. "Mireth. I expect Pasik told you that somebody ran this. He's never met me. He thinks I'm a man." She looks at each of you. "I hired you to walk nine people up a hill. You've walked them to the sea. I'd like to know why. And then I'd like to ask you to do it again."
@@ -288,7 +288,7 @@ She sits down on the lid and gets her breath. "I've got up from the bench," she 
 
 She listens to the answers. If two of the nine were taken, or if somebody was left behind, she asks for their names before anything else. She does not say that it was worth it.
 
-**The chest.** When she opens it, let the players see the inside of the lid. A mark is burned into the wood: a boat's hull, upside down, with a hook beneath it. It is about half full of silver. She counts out forty marks for expenses. If someone asks about the mark, she says that it came with the chest. That is true. If someone asks whose silver it is, she says, "People who'd be ashamed of each other." She will say more when they have been at this longer. If they ask why she sat beside them for two days with a chest of silver over her head and let the village sweat, she says that she was going to pay on the last evening if nobody had an idea. A levy paid in silver goes up every year. She has seen a village paid for until there was nothing left to pay with.
+**The chest.** When she opens it, let the players see the inside of the lid. A mark is burned into the wood: a boat's hull, upside down, with a hook beneath it. It is about half full of silver. She counts out forty marks for expenses. If someone asks about the mark, she says that it came with the chest. That is true. If someone asks whose silver it is, she says, "People who'd be ashamed of each other." She will say more when they have been at this longer. If they ask why she sat beside them for two days with a chest of silver over her head and let the village sweat, she says that she had meant to pay at the last moment if nobody had an idea. A levy paid in silver goes up every year, and she has seen a village paid for until there was nothing left to pay with. If two people were taken, the last moment came and she did not pay. She says that she sat there adding up what Gorath would ask for next season, and then it was over. She does not excuse it.
 
 **What she tells them.**
 
@@ -304,7 +304,7 @@ In the eight-evening version, she says nothing about porters. She asks the party
 
 ### Goodbyes
 
-The nine have a day to get ready, and the party has a day to say goodbye. Ask each escapee: **are you getting into that boat?**
+The nine have a day to get ready, and the party has a day to say goodbye. If Wasoo is closed, they wait in the hills and get into the boat at the beach west of the point. Ask each escapee: **are you getting into that boat?**
 
 - **Ruvek** is not. He won't go farther from [[manual-mphdxasg-s6po8|Penlang]] than this. There is work for a boatwright here.
 - **Vorra** stays too. Mireth has asked her whether she could write a loading order in the hand of a clerk at Azantir. Vorra asked which clerk.
@@ -331,11 +331,12 @@ End there.
 ## Changes to the Road sheet
 
 - **People moved:** write in how many of the first group reached Wasoo. On day 14 add those who landed. Ruvek, Vorra and perhaps Norrun go in the last column, with "stayed in Wasoo".
+- **The players' copy:** add leg 4, and leg 5 as "Wasoo, across the sea".
 - **The pen** is open again if Norrun is sending false reports. If he was sent back to Corin, it is damaged.
 - **The pass** is damaged if the two soldiers on the river were killed, or if Norrun was sent back and told Corin about Nelitza.
 - **Wasoo** as in the table above.
 - **Silver:** the second half of the pay, and forty marks for the Road's expenses.
-- **Free time:** days 13 to 19. The party can forge papers with Vorra, or settle the levy if it is still open. It leaves Wasoo with Kishuntar on day 17, so either job has to be fitted into the days before that, and Vorra can finish hers alone.
+- **Free time:** days 13 to 19. The party can forge papers with Vorra, or make things right with Wasoo if Matanu took two people or there was a fight. It leaves Wasoo with Kishuntar on day 17, so either job has to be fitted into the days before that, and Vorra can finish hers alone.
 - **Keep a note of these:** how Nelitza was treated, what Vorra said to Norrun, who saw the mark inside the lid, and what each party member told Mireth when she asked why.
 
-**Where people are.** Nelitza is in Shlek, and goes on meeting groups at the summit. If Norrun was sent back she stays away until about day 60. Matanu is in Wasoo. Sigvar is in his warehouse on the quay, with Hallum on his mind. Hallum is on the way to [the hidden camp across the sea](/adventures/the-moon-road/a-small-boat). Renzo is safe, and nobody at the fortress has looked at him twice.
+**Where people are.** Nelitza goes on meeting groups at the summit. If Norrun was sent back, she stays away until about day 60.

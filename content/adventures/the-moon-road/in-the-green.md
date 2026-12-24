@@ -34,11 +34,11 @@ The last camp before the trees is beside a stream, so that you can talk. Haldir 
 
 ## Who is here
 
-**The column** is the second group and those of the first who landed on day 14, some twenty-five people. The players take up their first cards again, or keep the ones from evening 4. If [[person-dorrum-varnekan|Dorrum]] is here, four people carry him in a sling, and the carriers change every hour.
+**The column** is everyone who landed and has not gone back, some twenty-five people, including anyone brought out of the cells. The players take up their first cards again, or keep the ones from evening 4. A player whose first escapee stayed in Wasoo needs a card for somebody who is walking, because that person votes on evening 6. If [[person-dorrum-varnekan|Dorrum]] is here, four people carry him in a sling, and the carriers change every hour.
 
 **Haldir** wants to bring everyone through and to avoid being asked how. When the knee goes, he is more frightened than he admits. He knows exactly what the Road loses if he cannot walk. He has a small bag of salt that came with the last boat, and he goes on carrying it himself after the knee is hurt. If anyone offers to take it, he says that it is only salt. There are also two letters in it. He does not mention them, and they are for [evening 6](/adventures/the-moon-road/tovekum).
 
-**Ilva** wants to choose her own work. By day 49 she knows what it is.
+**Ilva** wants to choose her own work. By day 49 she knows what it is. If Ilva is not with the column, her part goes to whoever walks beside Haldir and watches him, and a player's escapee is best. That person notices that Haldir looks before he stops, and on day 49 the whole camp works out the gestures together. On evening 6 Haldir can offer that person the training. If nobody takes it, there is no second guide.
 
 **Perrum Vennekan,** nineteen, carries a knife he ground from a barrel hoop. He has promised himself that nobody will take hold of him again. He has told only one person about it. Choose the escapee he trusts most.
 
@@ -53,7 +53,7 @@ Agree on this before the column enters the trees. Tell the players it is part of
 1. **While the column walks, the players do not talk.** They may point, gesture, pull faces and pass notes. You talk normally, because somebody has to describe the jungle.
 2. **Each player gets three slips of paper a day,** with room for five words on each. A slip is something the character scratches on bark or mouths to the next person. Say whom it goes to. Everyone else sees that a message passed and not what it said.
 3. **At camp everyone may talk.** Haldir always camps beside falling water, which covers low voices. People may also talk beside Olivar. Turn over a card, or light a candle, when the silence begins and when it ends.
-4. **If a player speaks while walking, so did the character.** Do not punish it. Say that the insects stop. Everyone has to stand still until they start again, which costs the column some of the day's light. The third time in one day, it camps short, and the walk takes a day longer.
+4. **If a player speaks while walking, so did the character.** Do not punish it. Say that the insects stop. Everyone has to stand still until they start again, which costs the column some of the day's light. The third time in one day, it camps short, and the walk takes a day longer. The column loses no more than one day this way, however often it happens.
 5. **Say what is seen, and not what it means.** "The leaves on your left turn over. There is no wind." Then wait. The players have to decide what to do and tell each other without words. This is most of the evening's play.
 
 Ask them what they do in this order: the person in front, someone in the middle, the last in line. Keep each silent stretch to ten or fifteen minutes. There are four of them, on days 43, 45, 46 and 50. For a player who cannot play this way, or does not want to, drop the limit on slips or let that player whisper to you.
@@ -62,7 +62,7 @@ Haldir gives his reason for the rule if he is asked: people who are talking do n
 
 ## The signs
 
-This is the only list of the signs. Everything about them on later evenings comes from here. At first, use only the second column. The players learn the third by watching, and the fourth when Ilva makes it.
+At first, use only the second column. The players learn the third by watching, and the fourth when Ilva makes it.
 
 | | What is seen | What it means | Ilva's hand sign |
 |---|---|---|---|
@@ -124,7 +124,7 @@ Go to the players one at a time and ask what each character does with his or her
 
 Everything around him stops: the leaves, the insects, and the jaws of the Vexling.
 
-If a player speaks for Perrum, ask that player beforehand, in private, whether this may happen. If it may, what he does next is the player's to decide. If not, the knife belongs to someone you play.
+If a player speaks for Perrum, ask that player beforehand, in private, whether this may happen. If it may, what he does next is the player's to decide. If not, or if Perrum is not in the column, the knife belongs to someone you play.
 
 **What helps:**
 
@@ -154,7 +154,7 @@ It is lying on its side in a hollow, with its legs drawn in. Dead, it is very sm
 
 - **What killed it.** The wounds are pairs of punctures from jaws the same size as its own, and there is not a cut on it. Another brood did this about two days ago.
 - **The silver sand** is what the blood turns into after an hour or so. It is harmless. At one edge a patch as wide as a hand has been scraped away down to the soil, and the mark of a round jar is pressed into the mud beside it.
-- **The boots.** Past the hollow the ground is soft. Four people walked there in single file, in legion boots with a square of nails in the heel. They set their feet very evenly, and a line in the moss beside them shows that a rope hung between them. They were going northwest.
+- **The boots.** Past the hollow, whichever way the column went round it, the ground is soft. Four people walked there in single file, in legion boots with a square of nails in the heel. They set their feet very evenly, and a line in the moss beside them shows that a rope hung between them. They were going northwest.
 - **The peg.** Beside the last print, a peg as long as a hand is pushed into the ground. It stands no higher than an ankle, and it is painted white. A tall person walking with his head up would miss it. Someone looking only at his feet would not. There is only the one. Somebody means to find this place again.
 
 If the party wants to move or bury the dead Vexling, the two beside it rise to the height of their legs and go no further. Leaving it alone is what Haldir would do. It is also what keeps the jungle leg open.
@@ -167,7 +167,7 @@ The four are scouts sent by [[person-idalina-cabral|Idalina Cabral]], who leads 
 
 ### What Haldir says that night
 
-At the waterfall he has the peg in his hand and turns it over and over. Until now he has thought that the empire had given up.
+At the waterfall he turns the peg over and over, if somebody pulled it up. If nobody did, he draws it in the mud. Until now he has thought that the empire had given up.
 
 > Somebody has put a price on the big one. The mother, the Silver One, whatever they call her. They think if she's dead it's finished. I had this from a bark-cutter on the river, and he had it from his aunt, who dug the graves. There's always another. It takes until the next season. And until then every one of them comes out, from everywhere, and they don't see any difference between a soldier and you.
 > — Haldir Sennig
@@ -229,13 +229,13 @@ As the light goes, Olivar lies down on his side with his hands under his head. A
 
 Say only that. If somebody tests it, it holds: when he stands they stand, and when he walks they walk. Haldir has seen it so often that he has never mentioned it.
 
-If someone wounded a Vexling on day 46, one lies closer to Olivar than the rest, and he keeps his hand on it all night. He asks who did it. He only wants to know the name.
+If someone wounded a Vexling on day 46, one lies closer to Olivar than the rest, and he keeps his hand on it all night. He asks who did it. He only wants to know the name. If one was killed, there are thirty from now on.
 
 ## Scene 5: Eleven signs
 <!-- scene id=in-the-green-eleven type=activity place=manual-mphcqwrl-01eaj tag=core must-reach=false -->
 <!-- lead to=in-the-green-fire type=geography via="three more days' walking to the coast" -->
 
-This is the scene of ordinary life, and the most hopeful one in the campaign. It takes place at camp on day 49, a day's walk from Olivar. There is a waterfall, and everyone may talk. There is also a quarrel. Sessa says that Garrum snores, and that one night he will bring every Vexling in the forest down on them. Garrum says that he has never snored in his life. The whole camp has heard him, and has taken sides anyway.
+This is the scene of ordinary life. It takes place at camp on day 49, a day's walk from Olivar. There is a waterfall, and everyone may talk. There is also a quarrel. Sessa says that Garrum snores, and that one night he will bring every Vexling in the forest down on them. Garrum says that he has never snored in his life. The whole camp has heard him, and has taken sides anyway.
 
 Ilva does not follow the quarrel. She has smoothed a patch of mud and is drawing in it. She draws an eye, then a leaf, then the leaf turned over. She goes and gets Haldir by the sleeve.
 
@@ -266,8 +266,6 @@ When the insects start again (11), let the players speak, and ask how it felt.
 
 On day 51 there is salt in the air. On the afternoon of day 52 Haldir makes everyone sit down and wait for dark, and will not say why. Then they walk again, holding on to each other. Something pale stands beside the path, as high as a knee: a stone painted white, and another one farther along. Haldir touches the first as he passes. He speaks in his ordinary voice for the first time under the trees. "You can stop being quiet now," he says. Nobody can.
 
-Read this slowly.
-
 ```read-aloud
 You smell it first. Not smoke. Yams. Then there is black water beside you, with narrow boats drawn up along it, and houses on short legs under the trees, a great many of them, and not one light in any window. Ahead is a long roof with a single small fire under it.
 
@@ -284,20 +282,18 @@ This is the first time anyone in the column has heard the name of [[tovekum]]. I
 
 ## How it can turn out
 
-- **Good.** Everyone arrives on day 52. No blood was shed on Olivar's ground. The column can use the signs, and someone has sat with Bastiao.
-- **Mixed.** The column arrives a day or two late, hungry, with someone hurt. Or a Vexling was wounded, and Haldir does not know whether he will be let through next time.
-- **Bad.** A Vexling was killed, or someone met the eyes with nobody near enough to touch them and walked away into the trees. If that happens, the column can follow for one hour. The person walks slowly, and a hand on the shoulder is enough. After that they are gone. Write down the name. Nobody in the campaign can bring that person back.
+**If someone met the eyes** with nobody near enough to touch them, that person walks away into the trees. The column can follow for one hour. The person walks slowly, and a hand on the shoulder is enough. After that they are gone. Write down the name. Nobody in the campaign can bring that person back.
 
 If the party left the column at the beach, Ilva and Haldir bring it through with one person hurt, and the players speak as the escapees for the whole evening.
 
-**In the eight-evening version,** the prints on day 47 belong to Idalina Cabral herself and three scouts. The party meets them on the morning of day 49, an hour's walk beyond the clearing. They are resting in a row on the ground with their hoods down, each with a hand on the rope. She hears the column, gets up and pushes back her hood to look. She has three tired people with her and no wish to fight, and she asks whether anyone is hurt. Her belt is the pair of Bastiao's, and the rest of the engraved line is on it. The players have to decide, without a word, whether to tell her. [Evening 7](/adventures/the-moon-road/the-hunters) says how she answers and what follows. If she is taken to her brother, she stays with him, and Teobal leads the hunt. If they tell her nothing, she wishes them luck and keeps to her dates.
+**In the eight-evening version,** the prints on day 47 belong to Idalina Cabral herself and three scouts. The party meets them on the morning of day 49, an hour's walk beyond the clearing. They are resting in a row on the ground with their hoods down, each with a hand on the rope. She hears the column, gets up and pushes back her hood to look. She has three tired people with her and no wish to fight, and she asks whether anyone is hurt. Her belt is the pair of Bastiao's, and the rest of the engraved line is on it. The players have to decide, without a word, whether to tell her. [Evening 7](/adventures/the-moon-road/the-hunters) says how she answers and what follows. If she is taken to her brother, she stays with him, and Teobal leads the hunt with forty men and one bolt-thrower. If they tell her nothing, she wishes them luck and keeps to her dates.
 
 ## Changes to the Road sheet
 
 | Leg | Change |
 |---|---|
 | 5. The boat | No change. [[person-achtomo|Achtomo]] is back in Wasoo |
-| 6. The jungle | Damaged if a Vexling was wounded or killed on Olivar's ground. Four days without a column mend it, if the dead one on day 47 was left where it fell |
+| 6. The jungle | Damaged if a Vexling was wounded or killed on Olivar's ground, or if the dead one was moved. Four days without a column mend it, and a body that was moved has to be put back first |
 | 7. The village | Show the players this leg now, and write in its name. It is open |
 
 - **People moved:** write how many of the first and second groups reached the village, and the day.

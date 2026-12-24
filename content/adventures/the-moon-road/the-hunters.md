@@ -23,13 +23,15 @@ visits:
 
 ## Opening
 
-The party leaves [[tovekum]] on the morning of day 56. On the way in, the column found a [[creature-vexlings|Vexling]] killed by its own kind. Beside it were a white peg and the prints of four people in nailed boots, tied to one rope. [[person-haldir-sennig|Haldir]] wants to know who they were, how many more there are, and what day they mean to move. His knee will not carry him. He settled two meeting places with [[person-achtomo|Achtomo]] on the beach, because the supply ships had been worrying them both.
+The party leaves [[tovekum]] on the morning of day 56. On the way in, the column passed a [[creature-vexlings|Vexling]] killed by its own kind. Beside it were a white peg and the prints of four people in nailed boots, tied to one rope. [[person-haldir-sennig|Haldir]] wants to know who they were, how many more there are, and what day they mean to move. His knee will not carry him. He settled two meeting places with [[person-achtomo|Achtomo]] on the beach, because the supply ships had been worrying them both.
 
 ```read-aloud
-Haldir draws the coast in the mud with his stick, then a river, then a long straight line between them. "Eight days," he says. "Same three rules. You walk where the one ahead walked, you don't speak in there, and when it goes quiet you stop." He looks at the line for a while. "There's a harbor where the river comes out. Twelve nights from now there's no moon, and Achtomo will be lying off it without a lamp. If you come to your senses before that, he'll be at Cold Landing two nights earlier." Somebody's grandmother gives you a parcel of dried fish and tells you to bring back the cloth.
+Haldir draws the coast in the mud with his stick, then a river, then a long straight line between them. "Eight days," he says. "Same three rules. You walk where the one ahead walked, you don't speak in there, and when it goes quiet you stop." He looks at the line for a while. "There's a harbor where the river comes out. Twelve nights from now Auris is dark, and Achtomo will be lying off it without a lamp. If you come to your senses before that, he'll be at Cold Landing two nights earlier." Somebody's grandmother gives you a parcel of dried fish and tells you to bring back the cloth.
 ```
 
 If the boat was damaged on evening 4, the assembly met later and the party leaves on day 58. Move the boots to day 59, Olivar to day 62, and the arrival at the camp and the hood race to day 66. The new porters are still at the landing, waiting to be signed on. Everything from day 67 keeps its date. In that case Haldir says ten nights instead of twelve, and his second meeting place is Cold Landing on the night of day 70, two nights later than the harbor.
+
+If the assembly met a day late and the party leaves on day 57, move the boots, Olivar and the arrival at the camp one day later. Haldir says eleven nights instead of twelve, and his second meeting place is Cold Landing on the night of day 70, two nights after the harbor.
 
 If the assembly has summoned Mireth to answer for her lie, the party is carrying the message.
 
@@ -59,7 +61,7 @@ On day 64 there are 44 soldiers, 16 hired hunters, and 60 porters, boatmen and c
 
 ### If the players do nothing
 
-The hunters keep to their dates. Watching the camp for one night is enough to learn the day of the march, and the walk is worth making for that alone.
+The hunters keep to their dates. The day of the march is chalked on the store tent, and the walk is worth making for that alone.
 
 ## Four pairs of boots
 
@@ -93,9 +95,9 @@ People in hoods can see nothing but their feet, so they walk from peg to peg. Th
 Both reach the camp on day 64.
 
 - **Straight to the river,** 100 miles, along the pegs. It passes thirty miles south of the queen. On two of the nights Vexlings go by overhead, all in one direction, and pay the party no attention.
-- **By Olivar's ground,** 112 miles, reaching him on day 60. The party knows the way, and his brood walks beside them again.
+- **By Olivar's ground,** about 120 miles in all, reaching him on day 60. From his clearing to the camp is four hard days. The party knows the way, and his brood walks beside them again.
 
-If the party goes to Olivar, someone can sit with Bastiao. He wakes at dusk for about an hour, polite and puzzled, and asks, "Is it my turn to row?" On evening 5 he would not take off his belt, because someone had hold of it. Now he unbuckles it himself for anyone who says that it is for Idalina, or for his sister. He laughs and says that she never let him steer. He wants a piece of rope to wear instead, and for the rest of the hour he keeps feeling for the buckle. If nobody here sat with him on evening 5, he does not give it up until the next dusk, and the party reaches the camp on day 65.
+If the party goes to Olivar, someone can sit with Bastiao. He wakes at dusk for about an hour, polite and puzzled, and asks, "Is it my turn to row?" On evening 5 he would not take off his belt, because someone had hold of it. Now he unbuckles it himself for anyone who says that it is for Idalina, or for his sister. He laughs and says that she never let him steer. He wants a piece of rope to wear instead, and for the rest of the hour he keeps feeling for the buckle. If nobody here sat with him on evening 5, he does not give it up until the next dusk, and the party reaches the camp a day later. If that makes it day 67, they arrive while the barge is being loaded, and you play Idalina's letters on the barge that night.
 
 Write down who sat with him. A person who has done it on two evenings is somebody he knows, and that will count on [evening 11](/adventures/the-moon-road/the-queen).
 
@@ -166,11 +168,11 @@ If the party argues, these are her answers:
 
 She has paid for four belts that were not his, so she is careful. She asks what he looked like and which hand he used. If the party says that he asked whether it was his turn to row, she stops writing. If they tell her that he once refused to take his belt off, because someone had hold of it, she gets up and goes outside for a few minutes.
 
-**If they have the belt,** she lays the two plates edge to edge on the table. After that she does not need to be persuaded of anything. She asks how to get to him, whether he eats, and what she should bring.
+**If they have the belt,** she lays the two plates edge to edge on the table. After that she does not need to be persuaded of anything. She asks how to get to him, whether he eats, and what she should bring. If they give her the belt and will not say where he is, she stops the preparations and waits at Rabaceira for somebody to take her to him.
 
 **If they do not have it,** she believes that they believe it. She will not turn a hundred people round on a story. She asks where he is.
 
-That is the hard question of the evening. The answer tells a former officer of Gorath that people walk through the Wilds, and roughly where. It also points a woman with three siege weapons at the one brood that lets the Road through. Make sure the players see both, and let them choose. They can ask for her word first. She promises not to repeat the route and not to take a weapon onto Olivar's ground, and she keeps both promises.
+That is the hard question of the evening. The answer tells a former officer of Gorath that people walk through the Wilds, and roughly where. It also points a woman with three siege weapons at the one brood that lets the Road through. Make sure the players see both, and let them choose. They can ask for her word first. She promises not to repeat the route and not to take a weapon onto Olivar's ground, and she keeps both promises. If she has no belt to go by, she asks to tell one other person, Quiteria, whom Bastiao would know.
 
 She works out quickly who must be using such a path. "I used to count them in," she says. "At Penlang. Every evening. I never asked what the number was for."
 
@@ -225,9 +227,9 @@ Idalina keeps her date, because she has no other plan. Let the players see that 
 
 ### The boat
 
-After dark Achtomo lies off the mouth of the inlet. There is no moon, and the cutter is away at the reef. The party needs a rowing boat for the last mile. Benvinda has one, and she wants it left on the sandbar where she can find it.
+After dark Achtomo lies off the mouth of the inlet. Auris is new, and the cutter is away at the reef. The party needs a rowing boat for the last mile. Benvinda has one, and she wants it left on the sandbar where she can find it.
 
-If they are being hunted for something they did at the camp or the warehouses, this is where it catches up with them. Give them a wet, noisy half-hour. Achtomo waits until first light and no longer.
+If they did damage at the camp or the warehouses, Damiro and six of his hunters are searching the shore with lamps. Achtomo waits until first light and no longer.
 
 ## Back in Wasoo
 
@@ -237,7 +239,7 @@ They reach [[manual-mphdwfwf-2xx6w|Wasoo]] on day 70. Mireth gives them another 
 
 If the party brings the assembly's summons, she hears it through and does not defend herself. She says that she will come when the next group is across.
 
-If someone tells her that the mark on her silver chest is on every crate in the hunters' camp, she does not speak for some time. She did not know. The chest comes from [[person-nuvia|Nuvia]], a shipowner in Gorath who has paid for perhaps half of everything the Road has done. Nuvia is also supplying the people whose success would close it. She sells to both and sees nothing strange in that.
+If someone tells her that the mark on her silver chest is on every crate in the hunters' camp, she does not speak for some time. She did not know. The chest comes from [[person-nuvia|Nuvia]], a shipowner in Gorath who has paid for perhaps half of everything the Road has done. Nuvia is also supplying the people whose success would close it. She sells to both and sees nothing strange in that. Mireth also tells them about Nuvia now if anyone simply asks where the silver comes from.
 
 Mireth can ask her to stop. The silver is handed over on one of Nuvia's salvage hulks, a day's sail from Wasoo, and its master can answer for her. Nuvia's ships will turn out to need repairs. In return she wants a page signed by Mireth that says how much Nuvia has paid the Road, and when. It is to stay sealed until the empire falls, and then it will prove which side she was on.
 
@@ -247,9 +249,10 @@ Mireth does not want to sign. The page would hang them both if it were found. It
 
 | What the party did | What happens |
 |---|---|
-| Gave Idalina the belt | She pays off the porters and goes to her brother with Quiteria. She is with him from about day 80. Teobal takes over what is left, forty men and one bolt-thrower, and keeps to her dates, because the bounty is still posted |
-| Told her where Bastiao is, without the belt | She goes on preparing and sends Quiteria to look. He knows Quiteria at once, because he owes her money. She is back with the belt by day 80, and the rest follows as above, about ten days later |
-| Said that he is alive and would not say where | She keeps her date, and does not hold it against them |
+| Gave Idalina the belt and told her where he is | She pays off the porters and goes to her brother with Quiteria. She is with him from about day 80. Teobal takes over what is left, forty men and one bolt-thrower, and keeps to her dates, because the bounty is still posted |
+| Gave her the belt and would not say where he is | She waits at Rabaceira for a guide. Teobal takes over as above |
+| Told her where Bastiao is, without the belt, and let her send Quiteria | She goes on preparing and sends Quiteria to look. He knows Quiteria at once, because he owes her money. She is back with the belt by day 80, and the rest follows as above, about ten days later |
+| Said that he is alive and would not say where, or would not let her send Quiteria | She keeps her date, and does not hold it against them |
 | Showed her the boards and nothing else | She warns the forts and keeps her date |
 | Told her nothing, or never met her | She keeps her date |
 | Spoiled the cords or a sledge | One bolt-thrower fewer on evening 11 |
@@ -257,15 +260,13 @@ Mireth does not want to sign. The page would hang them both if it were found. It
 | Showed her Teobal's note | He is dismissed. Any men he leads on evening 11 are strangers hired on the quay, and they run at the first loss |
 | Told her Tomaz's age | He is sent home to his grandmother and is not on the march |
 
-Even if they part badly, she wishes them a safe road, and she keeps the names of the people they said she should write to.
-
 ### If the party will not go near the hunters
 
-They can turn south after finding the boots and be at [[cold-landing]] on the night of day 66. Achtomo has them in Wasoo on day 68. A party that left the village on day 58 meets him there on day 70 and is in Wasoo on day 72. They have the written order, the pay slip and the hood, and they do not have the date. Mireth can still recognize the mark if anyone describes the crate from Halfway Island.
+They can turn south after finding the boots and be at [[cold-landing]] on the night of day 66. Achtomo has them in Wasoo on day 68. A party that left the village after day 56 meets him there on day 70 and is in Wasoo on day 72. They have the written order, the pay slip and the hood, and they do not have the date. Mireth can still recognize the mark if anyone describes the crate from Halfway Island.
 
 ### If you skip this evening
 
-Idalina keeps her date and has all three bolt-throwers. Evening 11 needs nothing from this one.
+If Idalina stayed with her brother on evening 5, Teobal leads forty men with one bolt-thrower. Otherwise she keeps her date and has all three. Evening 11 needs nothing else from this one.
 
 ## Changes to the Road sheet
 
