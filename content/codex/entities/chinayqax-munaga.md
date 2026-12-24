@@ -1,14 +1,20 @@
 ---
 id: "1226"
-name: "Chinayqax Munaga"
+name: "Chinayaqax Munaga"
+aliases: ["Chinayqax Munaga"]
 entityType: wilderness
-blurb: "A forest in the Frostmarch Peninsula."
+blurb: "A haunted forest between two warring peoples, where the murdered envoys of a failed peace attack everyone."
 coordinates: [416, 127]
 zoomLevel: 3
 sources: ["all_sections_formatted/Clueanda.md#L5589"]
 relations:
   - { rel: spatial, kind: within, target: "1214" }
+  - { rel: culture, kind: inhabitedBy, target: "creature-lusterwar" }
+review:
+  aiWritten: true
 ---
-A forest in the Frostmarch Peninsula.
+Between [[1227|Danak]] and [[1224|Atyeska]] lies the haunted forest of Chinayaqax Munaga. The Danaki and the Enti once sent envoys into it to make peace, but the talks failed and the envoys were murdered. Their dead have gone mad, and they attack orcs, minotaurs and strangers alike. [[creature-lusterwar|Lusterwar]] walk here too, warriors who came back because they love to fight, and only silvered weapons can kill them. People who have to cross the forest follow [[manual-mpigid0a-0t3dw|Snow Creek]], on its gravel in summer and on its ice in winter, and keep out of the trees.
 
-TODO
+<!-- author-notes -->
+- The name is spelled Chinayaqax Munaga, as painted. The page used to say Chinayqax Munaga.
+- From Silas's note: the failed talks, the murdered Enti and Danaki, the mad revenants and the Lusterwar. The note does not say who murdered the envoys, and that is open.

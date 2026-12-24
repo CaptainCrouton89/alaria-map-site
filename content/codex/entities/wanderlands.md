@@ -56,7 +56,7 @@ The Wanderlands encompass several distinct zones:
 - **Mylowach**: Dense forest in northern Dragonsong
 - **Plyrthasnyach**: Highland forest in northeastern Dragonsong
 - **Bysal Emmus**: Southern forest, home of the dragon Ziru
-- **Sonagrev**: Hills containing Dragon's Gate
+- **Sonagrevi**: Hills containing Dragon's Gate
 - **Dragon's Gate**: A humming stone arch that Ziru guards, possibly a sealed portal
 
 #### Why the Wanderlands Are Empty
@@ -94,7 +94,7 @@ There is no political structure in the Wanderlands. No nation claims this territ
 
 ### Dragon's Gate
 
-A massive natural stone arch rising from the Sonagrev hills in eastern Dragonsong. The arch spans nearly two hundred feet at its apex and hums with a low, subsonic resonance audible from miles away, the same tone that gives the Dragonsong region its name.
+A massive natural stone arch rising from the Sonagrevi hills in eastern Dragonsong. The arch spans nearly two hundred feet at its apex and hums with a low, subsonic resonance audible from miles away, the same tone that gives the Dragonsong region its name.
 
 #### The Sealed Passage
 
@@ -104,7 +104,7 @@ Whatever passage it once offered is closed. But it still hums. Still waits.
 
 #### Ziru's Vigil
 
-The dragon Ziru considers Dragon's Gate sacred and destroys anyone who approaches without her explicit permission. The Sonagrev hills surrounding the arch are littered with the bones of the curious, hence the name, which translates loosely to "song-graves" in Old Aboyinzan.
+The dragon Ziru considers Dragon's Gate sacred and destroys anyone who approaches without her explicit permission. The Sonagrevi hills surrounding the arch are littered with the bones of the curious, hence the name, which translates loosely to "song-graves" in Old Aboyinzan.
 
 But Ziru doesn't guard the arch to protect it. She guards it to keep anything from coming through.
 

@@ -2,7 +2,7 @@
 id: "poi-dragons-gate"
 name: "Dragon's Gate"
 entityType: poi
-blurb: "A massive natural stone arch rising from the Sonagrev hills in eastern Dragonsong."
+blurb: "A massive natural stone arch rising from the Sonagrevi hills in eastern Dragonsong."
 coordinates: [374, 469]
 zoomLevel: 4
 tags: ["poi", "landmark", "dragon", "portal"]
@@ -14,7 +14,7 @@ review:
 relations:
   - { rel: spatial, kind: within, target: "1776" }
 ---
-A massive natural stone arch rising from the Sonagrev hills in eastern Dragonsong. The arch spans nearly two hundred feet at its apex and hums with a low, subsonic resonance audible from miles away—the same tone that gives the Dragonsong region its name.
+A massive natural stone arch rising from the Sonagrevi hills in eastern Dragonsong. The arch spans nearly two hundred feet at its apex and hums with a low, subsonic resonance audible from miles away—the same tone that gives the Dragonsong region its name.
 
 ### The Sealed Passage
 Local legends claim the first dragon arrived through Dragon's Gate, stepping from somewhere else entirely. The stone itself vibrates at a frequency that sets teeth on edge and makes campfires gutter. Those who've studied it from safe distances take the arch for a dormant portal, a doorway to somewhere that has been sealed for millennia.
@@ -22,7 +22,7 @@ Local legends claim the first dragon arrived through Dragon's Gate, stepping fro
 Whatever passage it once offered is closed. But it still hums. Still waits.
 
 ### Ziru's Vigil
-The dragon Ziru considers Dragon's Gate sacred and destroys anyone who approaches without her explicit permission. The Sonagrev hills surrounding the arch are littered with the bones of the curious—hence the name, which translates loosely to "song-graves" in Old Aboyinzan.
+The dragon Ziru considers Dragon's Gate sacred and destroys anyone who approaches without her explicit permission. The Sonagrevi hills surrounding the arch are littered with the bones of the curious—hence the name, which translates loosely to "song-graves" in Old Aboyinzan.
 
 But Ziru doesn't guard the arch to protect it. She guards it to prevent anything from coming through.
 
