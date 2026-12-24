@@ -2,7 +2,7 @@
 id: "creature-gristleskulk"
 name: "Gristleskulk"
 entityType: creature
-blurb: "A small, fast, many-strong scavenger pack of the Gilded Plains that never makes its own kill — it shadows the killers and steals from their carcasses."
+blurb: "A small, fast pack scavenger of the Gilded Plains that trails the large predators and steals meat from their kills."
 tags: ["creature", "beast", "grass", "scavenger", "pack"]
 weight: standard
 atmosphere: dangerous
@@ -15,18 +15,21 @@ review:
   aiWritten: false
   action: keep
 ---
-A gristleskulk never makes the kill it eats. It is built wrong for it — a lean, leggy, jackal-sized thing, quick as a thrown stone over short ground and tireless at a trot, but with a jaw that can worry meat off a carcass and not much that can bring one down. So it doesn't try. The gristleskulk lives by other animals' violence, and it has made an art of being wherever the violence just was.
+A gristleskulk is a lean, long-legged scavenger about the size of a jackal, and it lives on what the larger predators of the Gilded Plains kill. It is very quick over short ground and can trot all day without tiring. Its jaw is strong enough to tear meat off a carcass but too weak to bring down a healthy animal, so it follows the hunters and steals from them.
 
-### Reading the kill before the killers do
+### How a pack finds its food
 
-A skulk runs in loose packs of eight or ten, spread wide across the grass, noses up. They wind a fresh kill or an open wound from miles off, and they read the plain's own signs better than any tracker: a tower of hidefret standing over the grass, the long smear of a coursing-kill, the sudden silence after a herd's panic. When the stillswell takes a herd-bull and lies up gorged, the skulks are already drifting in, hanging at the edge of its reach, darting to the carcass in ones and twos to tear a mouthful and bolt before the great thing can shift. They fight each other over the scraps as readily as they share, and a straggler that the hidefret has bled ragged — too weak to fend off a quick pack but too alive for the carrion birds — is the one thing a skulk pack will finish itself, swarming it and worrying it down by numbers because nothing else has claimed it yet. They cannot run anything healthy to ground. They wait for the killers, and the killers are never long.
+Gristleskulks run in loose packs of eight or ten, spread wide across the grass with their noses up. They can smell a fresh kill or an open wound from miles off, and they read the signs of the plain better than any tracker. A tower of hidefret, the biting flies that gather over blood, tells them where something is bleeding or dead. So does the long smear left where a predator ran its prey down, or the sudden quiet after a herd has panicked.
 
+The richest kills belong to the stillswell, the huge predator that swims beneath the grass. When one has taken a herd-bull and lies gorged, the pack drifts in and waits just at the edge of its reach. Then the skulks dart to the carcass in ones and twos, tear off a mouthful each, and bolt before the stillswell can shift its bulk. They fight each other over the scraps as often as they share them.
+
+A pack will finish off one kind of living prey, which is a straggler that the hidefret have already bled ragged. An animal in that state is too weak to fend off a quick pack, and the carrion birds leave it alone because it is still alive. If no other predator has claimed it, the skulks swarm it and drag it down by numbers.
 
 ### Hooks
 
-*The pack that came early.* A column finds a gristleskulk pack already circling a stretch of grass where nothing has died yet, agitated, refusing to leave — which means the skulks know something the column does not: a kill is coming here, soon, and the only thing on the eastern plain that kills on the scale a whole pack will wait for is the one the herds refuse to cross.
+*The pack that came early.* A column finds a gristleskulk pack circling a stretch of grass where nothing has died yet. The animals are agitated and refuse to leave, because they can tell that a kill is coming here soon. Only one predator on the eastern plain makes kills big enough for a whole pack to wait on, and that is the stillswell, whose territory the herds refuse to cross.
 
-*The stolen evidence.* A caravan guard was killed in the night and his body is gone, and the trail of drag-marks and scattered hidefret leads to the skulk pack that reached the corpse before anyone else and carried it off in pieces — and what the party needs to know about how the man actually died is now spread across a mile of grass in the bellies of a fleeing pack.
+*The stolen evidence.* A caravan guard was killed in the night and his body is gone. Drag marks and scattered hidefret lead to a skulk pack that reached the corpse before anyone else and carried it off in pieces. The party needs the body to learn how the man really died, and the pack is now fleeing with the remains in its bellies, spread across a mile of grass.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
