@@ -12,7 +12,7 @@ relations:
 review:
   aiWritten: true
 ---
-Ashk is a harbor city on the north shore of Ayashk Island, in the Deaddorf Strait. It has about four thousand people, a stone quay, and the hall where the assembly of the Free Colonies meets. The island grows very little, so Ashk eats flour from Windor. Its cisterns run low in dry months, and then boats bring water from Vania.
+Ashk is a harbor city on the north shore of Ayashk Island, in the Deaddorf Strait. Only a few hundred people live there. The assembly of the Free Colonies meets in a hall by the stone quay. The island grows very little, so Ashk eats flour from Windor. Its cisterns run low in dry months, and then boats bring water from Vania.
 
 ### The toll
 
@@ -35,4 +35,5 @@ Orsino Varro, who speaks for the five captains, wants her board taken away and a
 Varro's captives have been in the hold since he arrived, and his food is running out. He means to sail within days, with or without an escort. Velkara is asking along the quay for people who can fight, and so is he.
 
 <!-- author-notes -->
+The few hundred people are from Silas's notes. The page used to say four thousand.
 The city is on the coast because the painted map draws it there.

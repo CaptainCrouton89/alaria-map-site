@@ -31,10 +31,11 @@ Anyone who crosses the line by day without protection risks severe burns. Fire's
 
 ### Life along the line
 
-Two monarchs, a Nuun king and a Yngli ruler, hold court together in the capital, Bani Bari. Kura has two rulers in part because its territory lies on both sides of the ley line. People need fire attunement to thrive near the line and water attunement to survive away from it, so holding the whole country takes both.
+Two Nuun kings hold court together in the capital, Bani Bari. Each is a paragon of his element. The blue-eyed king's crown lets him make drinking water. The golden-born king's crown lets him moderate the heat for a hundred miles around him. Kura has two rulers in part because its territory lies on both sides of the ley line. People need fire attunement to thrive near the line and water attunement to survive away from it, so holding the whole country takes both.
 
 Glass sustains Kura's economy, and the glassmakers rely on the intense, steady heat the ley line provides. In the south, the academy at Tul Azreitnok teaches midnight fire, a dangerous magic whose flames burn dark and give no light. It was built there to draw on the ley line's power, and far enough from Bani Bari that accidents cannot harm the capital.
 
 <!-- author-notes -->
 Fact changed in the prose pass, to agree with the painted map: the page put Kura "west of the Wyrm Teeth hills". The map draws those hills southeast of the Kura label and Bani Bari. Only the southern end of Kura, around Tul Azreitnok, is due west of them. No eastern border is drawn.
 - The reasons for the academy's site now match `tul-azreitnok`. The page used to say it was built to study the ley line's effects.
+- Both kings are Nuun, with their crowns, as in Silas's notes. The page used to give one throne to a Yngli.

@@ -16,7 +16,7 @@ review:
 ---
 The ruins of **Nedgar's Castle** stand on the western slopes of the Egül Mountains above the Breidlheiss Basin. Nedgar was a hermit mage attuned to stone. The architecture defies normal construction—walls that curve inward, stairs that spiral through solid rock, chambers with no apparent entrance.
 
-Nedgar is long dead, but his creations remain. Animated stone guardians patrol the halls. They crush anyone who tries to enter without an attunement to stone. Those who have it can enter, though the guardians sometimes lead them onward and sometimes block a passage.
+Nedgar is long dead, but his creations remain. Animated stone guardians wander the halls. They crush anyone who tries to enter without an attunement to stone. Those who have it can enter, though the guardians sometimes lead them onward and sometimes block a passage.
 
 The castle contains **earth-stones**, crystals of concentrated earth magic that are worth a great deal to anyone who practices stone magic. Reaching them requires navigating both the animated guardians and the structure's disorienting geometry. Few succeed.
 

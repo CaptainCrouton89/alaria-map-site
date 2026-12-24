@@ -56,7 +56,7 @@ So anyone who corners the Graywrit has a choice to make. They can kill it and en
 <!-- author-notes -->
 There is one Graywrit. It takes in the material worth keeping from an entry that has been removed: the dead who have been kept too long and want to end, the choice made person by person, and the king two governments both claim.
 
-A held spirit lasts while something holds it, whether or not anyone remembers it. When it is let go it reaches Celestia only if someone living knows its true name. The Graywrit does not know its victims' true names and has no use for them.
+A held spirit lasts while something holds it, whether or not anyone remembers it. When it is let go it crosses to Celestia, and it lasts there only while someone living knows its true name. The Graywrit does not know its victims' true names and has no use for them.
 
 It collects people because it has no life of its own to remember, and it wants theirs. It can be bargained with, and a story it has never heard is worth a good deal to it.
 

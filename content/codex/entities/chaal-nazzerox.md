@@ -220,4 +220,4 @@ Not decided, so do not state it: who built the black tower and whether it works 
 
 Why Melthrayn still stands is decided, and it is a secret. It is in Melthrayn's author notes. Do not state it in public text.
 
-Place names here follow the lettering drawn on Silas's map. Three pins are spelled differently: Emmet Nazzerath, Sklvyurn, Gharyakax. His notes spell two names differently: Kuyakov, Pabacine.
+Place names here follow the lettering drawn on Silas's map. His notes spell two names differently: Kuyakov, Pabacine.

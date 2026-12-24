@@ -21,7 +21,7 @@ Gloomterror Forest covers the Isle of the Night, and an unnatural darkness fills
 
 Blackpoint is an island within the forest where no source of light works. Torches gutter out, magical light fails, and sunlight never reaches the ground.
 
-Treasure hunters keep coming because of a rumor that an immense treasure is buried there. They have to search for it blind, and the island is guarded. Its guardians are the umbral citadels, living shadows that have taken the shape of fortresses. They attack anyone who comes ashore.
+Treasure hunters keep coming because of a rumor that an immense treasure is buried there. The darkness makes a search impossible, and the island is guarded. Its guardians are the umbral citadels, living shadows that have taken the shape of fortresses. They attack anyone who comes ashore.
 
 Nobody controls Blackpoint itself, but the Kappa decide who gets to try for it. These toad-folk crime lords run the state of Moigos, and every expedition to the island must pass through their territory. They take a cut on the way out and another on the way back. They have also funded expeditions themselves, made money from ones that failed, and collected on the debts of hunters who died.
 

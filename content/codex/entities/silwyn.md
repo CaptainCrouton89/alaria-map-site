@@ -31,7 +31,7 @@ Silwyn is a prison shaped like paradise.
 
 **Northwest — Eros**: The haunted forest. Home to the Nemo, the spectral remnants of elves who sought to become one with the trees and succeeded too well. The Silzar do not go there. They do not speak of what lies among the trees. When children ask about the dark treeline on the horizon, parents change the subject.
 
-**East — Iylovia**: The war front. Dense forest where the Gyv retreated after losing the plains. The treeline marks the limit of the land the Silzar hold: mammoths cannot fight among the trees, and the forest itself seems to resist invasion. Raids strike the forest edge constantly. Some raiders leave their mammoths at the treeline and go deeper on foot, and few of those who push in too far return. They stripped the fortress of Cheykiov after it fell to betrayal.
+**East — Iylovia**: The war front. Dense forest where the Gyv retreated after losing the plains. The treeline marks the limit of the land the Silzar hold: mammoths cannot fight among the trees, and the forest itself seems to resist invasion. Raids strike the forest edge constantly. Some raiders push farther in, and few of those who go too far return. They stripped the fortress of Cheykiov after it fell to betrayal.
 
 **South — The Desert**: Beyond the headwaters of the [[2819|Gwyrdyr River]], which the Silzar call the Silwyn, the land dries to sand and stone. Mammoths cannot survive there. The Silzar cannot follow. Traders come up from the desert routes bringing metal; they leave quickly.
 

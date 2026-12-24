@@ -29,7 +29,7 @@ The North Passage crosses the Kharvorn from north to south. Travelers using it m
 
 #### The Surry Dwarves
 
-When the goblins and Cirthikin conquered Gymlstik, the dwarven inhabitants were driven deeper underground rather than slaughtered outright. One clan fled through the old workings until it reached the underside of the world, and sealed itself into a gallery there. One night the floor gave way, and the dark beneath it washed over the whole clan. It bleached their skin and gave them sight in absolute darkness. Their descendants, the Surry, call that night the Sinking. They cannot bear daylight. They live in an underground kingdom on fungi, giant insects and any flesh they can catch, and generations of isolation have driven many of them mad. Some still come up through the deepest tunnels of Gymlstik.
+When the goblins and Cirthikin conquered Gymlstik, the dwarven inhabitants were driven deeper underground rather than slaughtered outright. The refugees fled as one clan through the old workings until they reached the underside of the world and sealed themselves into a gallery there. One night the floor gave way, and the dark beneath it washed over the whole clan. It bleached their skin and gave them sight in absolute darkness. Their descendants, the Surry, call that night the Sinking. They cannot bear daylight. They live in an underground kingdom on fungi, giant insects and any flesh they can catch, and generations of isolation have driven many of them mad. Some still come up through the deepest tunnels of Gymlstik.
 
 The goblins of the upper tunnels disagree about what to do with the Surry. Some goblin tribes hunt them for sport; others trade with them for resources only the deep places provide.
 

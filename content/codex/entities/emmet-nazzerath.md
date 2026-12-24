@@ -1,7 +1,7 @@
 ---
 id: "manual-mphq11se-bds9x"
-name: "Emmet Nazzerath"
-aliases: ["Emnatt Nazzerath"]
+name: "Emnatt Nazzerath"
+aliases: ["Emmet Nazzerath"]
 entityType: city
 blurb: "The rotting capital of Chaal Nazzerox, where dead soldiers fill the streets and the lich king Xynoth Azkonor rules from a tower of black stone."
 coordinates: [261.89, 408.59]
@@ -49,7 +49,7 @@ Only Xynoth can finish a monument, so when one is nearly ready he has to go to i
 While he is away the officers settle their quarrels. At any other time, an officer who has been wronged can walk to the tower and complain to the king in person. Now he has to wait several days. Prisoners disappear from one compound and turn up in another, and rivals are murdered. It is done indoors, away from the dead, because Xynoth can still look through a soldier's eyes from anywhere. It all has to be over before the king's barge comes back. For those few days the officers watch each other much more closely than they watch the tower.
 
 <!-- author-notes -->
-The body spells the city as it is lettered on the map, Emnatt Nazzerath, which is also the spelling in Silas's notes. The pin says Emmet Nazzerath.
+The city is spelled as it is lettered on the map, which is also the spelling in Silas's notes. The page used to be named Emmet Nazzerath.
 
 Decided by Silas: the first piece of Xynoth's spirit is in the black tower, and the campaign ends here. The piece is destroyed while he is away finishing a monument, and there is a last fight when he comes home.
 
