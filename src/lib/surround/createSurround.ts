@@ -109,7 +109,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([0, 0, 0, 255]));
     return {
       gl, sky, star, corners, starBuffer: gl.createBuffer(),
-      skyAt: at(sky, ['view', 'ratio', 'world', 'time', 'bryn', 'brynPath', 'light', 'reflection', 'border', 'orbits', 'moons', 'lost', 'shards', 'widths', 'rift', 'rim']),
+      skyAt: at(sky, ['view', 'ratio', 'world', 'time', 'bryn', 'brynPath', 'light', 'reflection', 'border', 'orbits', 'moons', 'lost', 'shards', 'widths', 'rift', 'closer', 'rim']),
       starAt: at(star, ['view', 'ratio', 'time', 'lit', 'choir']),
     };
   };
@@ -290,6 +290,14 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   };
   const onScreen = (rect: WorldRect, p: Point): Point => ({ x: rect.x + p.x * rect.size, y: rect.y + p.y * rect.size });
 
+  /** Bryn's disc, which shows only beside the map. The path repeats, so this is the crossing nearest the window's middle. */
+  const brynOn = (rect: WorldRect) => {
+    const middle = (size.x / 2 - rect.x) / rect.size;
+    const x = brynX(seconds(), sunPath);
+    const at = onScreen(rect, { x: x + Math.round((middle - x) / sunPath) * sunPath, y: 0.5 });
+    return { ...at, r: 0.031 * rect.size, shown: !within(rect, at, frameWidth(rect.size)) };
+  };
+
   const forgeOn = (rect: WorldRect) => FORGE.map(([x, y]) => onScreen(rect, { x: forge.x + (x - 0.5) * forge.size, y: forge.y + (y - 0.5) * forge.size }));
 
   // --- Drawing ---
@@ -327,6 +335,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     gl.uniform2fv(at.widths, shards.flatMap(({ wide, thin }) => [wide * rect.size, thin * rect.size]));
     const root = onScreen(rect, rift);
     gl.uniform4f(at.rift, root.x, root.y, rift.length * rect.size, riftShown(rect));
+    gl.uniform1f(at.closer, rect.size / (worldUnits * 2 ** fit));
     gl.uniform1f(at.rim, rim * rim * (3 - 2 * rim));
     gl.drawArrays(gl.TRIANGLES, 0, 3);
 
@@ -467,11 +476,13 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     lastDraw = performance.now();
   };
 
-  // An open card travels with its moon.
-  const followMoon = () => {
-    if (namedMoon < 0) return;
-    const moon = moonsOn(worldRect())[namedMoon];
-    card.setLatLng(map.containerPointToLatLng([moon.x, moon.y]));
+  // An open card travels with its moon or with Bryn.
+  const followCard = () => {
+    if (namedMoon < 0 && !namedSun) return;
+    const bryn = brynOn(worldRect());
+    if (namedSun && !bryn.shown) { leave(); return; }
+    const at = namedSun ? bryn : moonsOn(worldRect())[namedMoon];
+    card.setLatLng(map.containerPointToLatLng([at.x, at.y]));
   };
 
   let lastTick = 0;
@@ -489,7 +500,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     else if (spreading) draw(false);
     else if (!still.matches && shown && performance.now() - lastDraw >= IDLE_FRAME_MS) {
       draw(false);
-      followMoon();
+      followCard();
     }
   };
 
@@ -525,6 +536,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   };
   let named = '';
   let namedMoon = -1;
+  let namedSun = false;
   // What was named when the press began. A mouse names a star before it clicks; a finger's first tap
   // only names it, and the second opens it.
   let pressed = '';
@@ -568,10 +580,12 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     let where: Point | null = null;
     let gap = 14;
     let moon = -1;
+    let sun = false;
     let found: Lit = '';
     if (!inside && shown) {
       const reach = click && finger ? HOVER_PX * 1.7 : HOVER_PX;
       const moons = scene ? moonsOn(rect) : [];
+      const bryn = scene && brynOn(rect);
       moon = moons.findIndex((m) => Math.hypot(m.x - p.x, m.y - p.y) < m.r + 4);
       if (moon >= 0) {
         const { day, face } = moonDay(moon ? NYXARA_DAYS : AURIS_DAYS);
@@ -581,6 +595,12 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
         html = moon
           ? cardHtml('Nyxara', 'The Dark Moon', `${face}, day ${day} of ${NYXARA_DAYS}.`)
           : cardHtml('Auris', 'The Bright Moon', `${face}, day ${day} of ${AURIS_DAYS}. Today is ${weekday()}.`);
+      } else if (bryn && bryn.shown && Math.hypot(bryn.x - p.x, bryn.y - p.y) < bryn.r + 5) {
+        sun = true;
+        where = bryn;
+        gap = bryn.r + 8;
+        html = cardHtml('Bryn', 'The Sun’s Spirit', 'The sun woke when the Ezz Rift opened. It crosses the sky because Bryn chooses to, and it listens to those who sing.');
+        path = '/codex/person-bryn';
       } else if (scene) {
         let best = reach;
         stars.forEach((s, i) => {
@@ -613,6 +633,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     if (html === named && !click) return;
     named = html;
     namedMoon = moon;
+    namedSun = sun;
     container.style.cursor = html ? 'pointer' : '';
     // On short phones the name card would cover the three northern graves.
     if (found === 'lost' && where && where.y < rect.y && where.y + gap + 155 > rect.y + 0.18 * rect.size) {
@@ -629,6 +650,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   const leave = () => {
     named = '';
     namedMoon = -1;
+    namedSun = false;
     container.style.cursor = '';
     card.close();
     if (hovered >= 0 || lit) { hovered = -1; lit = ''; draw(); }

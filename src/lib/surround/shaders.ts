@@ -32,6 +32,7 @@ uniform vec4 lost;        // the broken moon: x, y, radius in CSS pixels, and 1 
 uniform vec4 shards[${SHARDS}];  // the crack, in straight pieces: both ends in CSS pixels
 uniform vec2 widths[${SHARDS}];  // half the crack's width at those ends
 uniform vec4 rift;        // where the crack meets the edge of the fitted window, its length, and how clearly it shows
+uniform float closer;     // how much larger the map is than when it is fitted
 uniform float rim;        // how far the glow has spread from the crack around the window's edge, 0 to 1
 out vec4 color;
 
@@ -135,12 +136,14 @@ vec4 brokenMoon(vec2 px) {
 
 // The crack in the glass: a torn opening with the clouds of the open Ezz behind it, hairlines that
 // catch the light in places, and a faint sheen where the glass beside them leans.
-vec3 crack(vec2 px, vec2 s, vec3 c) {
+vec3 crack(vec2 px, vec3 c) {
   vec2 inward = px - rift.xy;
   float near = length(inward) / rift.z;
   if (rift.w <= 0.0 || near > 6.5) return c;
+  // Everything in the crack is measured from its root, so its light and torn edges travel with it.
+  vec2 s = inward / closer;
   // Broken glass is never quite straight.
-  vec2 q = px + 2.4 * (vec2(noise(px * 0.11), noise(px * 0.11 + 50.0)) - 0.5) + 1.0 * (vec2(noise(px * 0.42 + 9.0), noise(px * 0.42 + 70.0)) - 0.5);
+  vec2 q = px + closer * (2.4 * (vec2(noise(s * 0.11 + 200.0), noise(s * 0.11 + 250.0)) - 0.5) + 1.0 * (vec2(noise(s * 0.42 + 209.0), noise(s * 0.42 + 270.0)) - 0.5));
   float inside = -99.0, hair = 0.0, sheen = 0.0, bloom = 0.0;
   for (int i = 0; i < ${SHARDS}; i++) {
     vec2 a = shards[i].xy, ab = shards[i].zw - a;
@@ -156,12 +159,12 @@ vec3 crack(vec2 px, vec2 s, vec3 c) {
     bloom = max(bloom, exp(-max(r - w, 0.0) / (3.0 + w * 2.2)) * min(w / 2.5, 1.0));
   }
   float breath = 0.94 + 0.06 * sin(time * 0.5) + 0.65 * rim;
-  vec2 bend = vec2(fbm(s * 0.018 + time * 0.03), fbm(s * 0.018 + 17.0 - time * 0.025));
+  vec2 bend = vec2(fbm(s * 0.018 + 60.0 + time * 0.03), fbm(s * 0.018 + 77.0 - time * 0.025));
   float a = fbm(s * 0.03 + bend * 2.4), b = fbm(s * 0.03 - bend * 2.0 + 9.0);
   vec3 ezz = vec3(0.075, 0.085, 0.120) + vec3(0.20, 0.42, 0.46) * smoothstep(0.32, 0.72, a) + vec3(0.62, 0.33, 0.32) * smoothstep(0.36, 0.74, b);
   hair *= 1.0 - smoothstep(0.6, 1.4, inside); // no lines across the opening itself
   ezz *= mix(1.0, 0.62, smoothstep(5.0, 16.0, inside)); // calmer where it is wide
-  float glimmer = smoothstep(0.30, 0.72, noise(px * 0.045 + 3.0));
+  float glimmer = smoothstep(0.30, 0.72, noise(s * 0.045 + 103.0));
   float open = clamp(inside * ratio + 0.5, 0.0, 1.0) * rift.w;
   vec3 lit = c + rift.w * vec3(0.55, 0.62, 0.72) * sheen * 0.05;
   lit += rift.w * breath * (ezz * bloom * 0.30 + ezz * 0.20 * exp(-near * near * 9.0));
@@ -351,7 +354,7 @@ void main() {
     c = (c + halo) * (1.0 - m.a) + m.rgb;
   }
 
-  c = crack(px, s, c);
+  c = crack(px, c);
   c *= 1.0 - 0.60 * exp(-max(beyond, 0.0) / 7.0); // the sheet's shadow
   c = mix(c, paper.rgb, paper.a) + edge;
   c += (hash(gl_FragCoord.xy) - 0.5) / 160.0; // hides banding in the dark gradients
