@@ -32,7 +32,7 @@ The danger is ninety [[creature-silvertongue|silvertongues]]. They left Bustorp 
 | **Present** | Santori, Dagrun, Tovellin, Fiorin, the households that came, and Zephryx if she sailed with them |
 | **If the Table is restored** | Vekka and Vendmar are Ubrik's lawful government and can invite the camp to settle here. This is the strongest answer to the list |
 | **If the players have been to Kisko** | They may carry the tax rolls, which show that Taluskylä pays its tax to Ubrik |
-| **If they have neither** | Zephryx's charter, the boundary stone and Tovellin's wording all work, and all can be found tonight |
+| **If they have neither** | Zephryx's charter and Tovellin's own wording both work tonight. The boundary stone can be reached in the days before the vote |
 | **If Kolvar did not come** | Ketta is not here. Use an attuned adult from any household, such as one of Brannek's shaft builders |
 
 ### Opening
@@ -89,7 +89,7 @@ Tovellin comes over on the evening ferry with the terms in a flat leather case. 
 2. The garrison will protect them as it protects the town.
 3. Every resident who is attuned to earth, or to any other element, will be listed and removed, "in accordance with the statutes of the Republic, on whose soil this town stands."
 
-Stigga puts her hand up. She was a clerk for forty years, and she asks him to read the last ten words again. Then she asks who told him that. He says that it is on the map in his office. Somebody at the back laughs.
+Stigga puts her hand up. She was a clerk for forty years, and she asks him to read the end of that again. Then she asks who told him that. He says that it is on the map in his office. Somebody at the back laughs.
 
 Tovellin can change the text on his own authority if he is given a reason he could defend. He cannot lift the ban on magic, and nobody here can. **Any one of these is enough to strike the third term:**
 
@@ -99,7 +99,7 @@ Tovellin can change the text on his own authority if he is given a reason he cou
 
 **If the players offer something else,** let him weigh it. He accepts any text that he could read aloud in front of the people it concerns. He refuses bribes with embarrassment, and he will not write anything he believes to be false.
 
-**If nothing persuades him,** the third term stays in. The camp will vote on it tomorrow with everyone knowing what it says. The ship that would take the listed people does not sail until the 14th, and a great deal changes before then.
+**If nothing persuades him,** the third term stays in. The players have until the vote on the 13th to bring him something better, and the camp will vote knowing what the text says. The ship that would take the listed people does not sail until the 14th, and a great deal changes before then.
 
 ```gm
 Tovellin has a petition of his own lying unanswered in Rathscar. He may mention it if someone asks why he cares: "It is being considered." Leave it there. Nothing in this campaign says what becomes of it.
@@ -146,7 +146,7 @@ The leaders meet in the hall at noon. Stigga reads the terms as they now stand. 
 | **Stigga** (Rundgar) | Yes, if everyone can stay | No, if fifty people have to leave: "I will not cross out names to get a roof" |
 | **Vekka** (Grømgar) | Yes | It is Ubrik, and it is on the road home |
 | **Orrik** (Torgak) | Yes | Wages, paid every ten days, and a real forge |
-| **Brannek** (Skardak) | Yes | Three furnaces to rebuild. Laboring work alone would lose him |
+| **Brannek** (Skardak) | Yes | Two more furnaces to rebuild. Laboring work alone would lose him |
 | **Grenna** (Strundak) | No | The houses belong to other people and there is no land. The dry tunnels under the cold furnaces would hold her beds, if somebody shows her |
 | **Embrik** (Uldrak) | Yes, if the nail test is used here | Santori will agree to it at once if asked. She has soldiers with fillings |
 | **Sigrak** (Nornak) | Yes, if his people keep their weapons | Santori wants them locked up. She will accept a joint watch |
@@ -154,7 +154,7 @@ The leaders meet in the hall at noon. Stigga reads the terms as they now stand. 
 
 What the players did counts as well. Orrik votes no if the camp left Hovi hungry. If the Cut's deed was sold, Vekka's card is no longer here.
 
-If the third term is still there, Gruda stands up and says that the children will be going with whoever is sent away, all thirty-one of them, and she would like to know how large the ferry is.
+If the third term is still there, Gruda stands up and says that the children will be going with whoever is sent away, all thirty-one of them, and she would like to know how large the ship is.
 
 **If the vote fails,** any household that voted yes may still accept for itself. No ship leaves before the 14th, so everyone is here tonight.
 
@@ -265,7 +265,7 @@ Zephryx brings this in [evening 8](/adventures/four-hundred-at-low-ford/where-to
 >
 > You will be under the protection of my company, and under the statutes of Camaran for as long as we are here. The statutes do not allow magic. All who are attuned to earth, of whatever age, will be written on a list and sent elsewhere. I do not know where. I have asked.
 >
-> I was told to say that the list is a formality. It is not. I made the last one, and that is why the houses are empty.
+> I was told to say that the list is a formality. It is not. I made the last one, and that is why the houses are empty. The neighbors still sweep the doorsteps.
 >
 > If you still wish to come, come before midwinter. The forewoman asks me to add that you should bring your own bedding, and that everyone must wipe their feet.
 >

@@ -31,7 +31,7 @@ The hidden danger is already on the ship. At [[manual-mph6lst7-r196z|Hovi]], one
 | **Place** | Adnar, at the head of a long inlet |
 | **Present** | Mirwen, Corra, Hestan, the households that came, and Zephryx if she sailed with them. Merrin Wendling arrives on the 9th |
 | **If they still have their waybill** | The Erasnus council hired the players to take one cart to Low Ford. The clerk knows the seal and rows them ashore at once |
-| **If the theft is proved** | The players bring Zadrik's receiving book, a marked sack, or witnesses from Hovi. Play the reckoning tonight |
+| **If the theft is proved** | The players bring Zadrik's receiving book, a marked sack, or witnesses from Hovi. Use the first way to settle the bargain |
 | **If it is not proved** | A witness is in Adnar. See the pilot, below |
 | **If they promised Strugmar silence** | They can still speak, and it breaks their word. Merrin will ask whether they are sure |
 | **If the Cut's deed is sold** | They have no deed to offer. The other three ways to settle the bargain still work |
