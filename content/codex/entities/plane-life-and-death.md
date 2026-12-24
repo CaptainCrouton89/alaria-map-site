@@ -35,14 +35,14 @@ Lyzaria, one of the first titans, was the architect of mortality. Like every tit
 The second event was the Ezz Rift, about 12 million years ago. Melera's music cracked the planar stack, and Ezz poured in and filled the seed Celest had left, which became Celestia. For the first time living creatures had spirits, and when they died their spirits went there.
 
 ### Astral & Malstaric Thread
-Binding the soul and shadow to the spirit are a creature's astral and malstaric threads. These threads are not metaphors—they are literal strands of binding energy that run through the Ethereal and Nethereal planes respectively.
+Binding the soul and shadow to the spirit is a creature's astral and malstaric thread. These threads are not metaphors—they are literal strands of binding energy that run through the Ethereal and Nethereal planes respectively.
 
 - Astral threads pass through the Ethereal Plane, connecting the spirit to the soul, and run on toward Aurus, the White Sun.
 - Malstaric threads pass through the Nethereal Plane, connecting the spirit to the shadow, and run on toward Nydus, the Black Sun.
 
 If these threads are broken, the creature dies, and their newly freed soul and shadow float up and sink down to the Astral Plane and Malstaris respectively, while their spirit fades to Celestia. Necromancers can stop one of them from leaving, and so can a few places in the world.
 
-If a thread is not broken but still damaged, it can nevertheless have serious effects on the life of that being. It can make them weaker to effects that would dominate their spirit, and having one of the threads break completely could cause their soul or shadow to leave, sapping them of most of their life and energy.
+If the thread is not broken but still damaged, it can nevertheless have serious effects on the life of that being. It can make one weaker to effects that would dominate one's spirit, and having part of the thread break completely could cause your soul or shadow to leave completely, sapping one of most of their life and energy.
 
 If a creature is missing its soul or shadow, its defenses against Deoric magic are drastically weakened, making it susceptible to death, mind control, or anything else the caster desires.
 
