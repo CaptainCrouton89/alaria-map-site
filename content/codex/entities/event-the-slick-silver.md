@@ -7,6 +7,7 @@ tags: ["event"]
 relations:
   - { rel: history, kind: occurredDuring, target: "era-seventh-dawn" }
   - { rel: history, kind: caused, target: "864", note: "the silvertongue plague that has collapsed Ubrik's mining economy and government" }
+  - { rel: history, kind: caused, target: "creature-silvertongue", note: "the first silvertongues were the crew and families of Lohva" }
 review:
   aiWritten: false
   action: keep
@@ -20,7 +21,7 @@ The Dnyrrak crews were chasing a rich silver seam down past the ninth gallery, d
 
 What the silver does to a living dwarf was learned from the first to taste it. It coats the mouth, then works into the blood, and the dwarf goes out of his own body. This is not madness or fever. It is a death. The thinking self leaves as cleanly as it does on any deathbed and goes where the dead go, while the body keeps standing, breathing, and hunting, run by nothing but appetite. That is why a silvertongue cannot be reasoned with, why it eats, and why there is no cure. You cannot argue a corpse out of being dead, and you cannot call back what has already crossed over.
 
-Lohva fell silent within the year. Bjerno went next, then the rest of the high galleries, faster than word of it could travel south. The Dnyrrak Cut was never sealed. By the time anyone understood that it should be, there was no one left in the north to do it.
+Lohva fell silent within the year. Bjerno went next, then the rest of the high galleries, faster than word of it could travel south. The Dnyrrak Cut was never sealed. It had been built so that it could be: three drop-stones, great stone doors hung on chains, were set to shut off the third, sixth and ninth galleries. By the time anyone understood that they should be used, there was no one left in the north to do it.
 
 <!-- author-notes -->
 Recorded origin (AD7 — "none know its origins" is banned; the strike is logged in-world): the vein formed where the Nethereal overlay runs close to the deep northern rock and a malstaric thread bleeds upward (world-systems-invariants planar row: Nethereal "carries malstaric threads"). I deliberately do NOT claim the mine physically reached Malstaris — that plane is reachable only by descent past the Wastes, which is not Ubrik's geography. The body frames it as a "shadow-seam" the earth-attuned Uline could sense but not name. Quicksilver standing in the malstaric draught took up its pull.
@@ -32,5 +33,7 @@ Flip-side coupling (AD10 — what the silvertongue deaths send across): the tran
 Date: 3358 SD (~18 yr before present 3376 SD) — recent enough for an active, accelerating collapse; after the Aldriktch founding (~3200 SD) and Myorna's admission (~3326 SD). No precededBy edge to the founding: the plague is not a consequence of the pact, and I did not want to imply causation.
 
 Onomastics (onomastics-dwarf.md, Norse deep-clan branch): "Dnyrrak Cut" = Dny- (depth) + -rrak (hard -ak place terminal, cf. Gondurak). Warden "Grømgar" = Gr- (weight) + ø umlaut + -gar terminal. Personal-name pool is thin on the sheet — Grømgar flagged PROVISIONAL until the pool grows. No person entity created for him (W3 scope is event + region + three ruins only); he is a prose-only named figure.
+
+The drop-stones were added for the campaign Four Hundred at Low Ford and are provisional. SECRET, campaign only: they are released with an iron pin, which Vekka Grømgar, the warden's daughter, still has together with the deed to the Cut. The warden's body is one of the silvertongues that take Bustorp in 3376 SD, and it still wears his chain.
 
 Edge model: this event carries caused → 864 (the collapse state) one-directionally; Ubrik surfaces it via the computed reverse, so ubrik.md adds no redundant outbound edge to this event. The three northern ruins (Lohva, Bjerno, Feyatrov) wire participatedIn → this event.

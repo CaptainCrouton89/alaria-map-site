@@ -1,0 +1,45 @@
+id: silvertongue-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Silvertongue"
+subtitle: "Medium undead, unaligned"
+defense:
+  ac: 14
+  acSource: "leather armor"
+  hp: 45
+  hitDice: "7d8 + 14"
+  speed: { walk: 40, climb: 20 }
+abilities: { str: 16, dex: 16, con: 14, int: 7, wis: 13, cha: 4 }
+skills: { perception: 3, stealth: 5 }
+damageVulnerabilities:
+  - "fire"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Pack Tactics"
+    text: "The silvertongue has advantage on an attack roll against a creature if at least one of the silvertongue's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Bare Silver"
+    text: "A creature that starts its turn grappled by the silvertongue and can see its mouth must succeed on a DC 12 Wisdom saving throw or use its action to touch the silver. A creature that touched the silver on its last turn and is still grappled repeats the save. On a failure it puts its fingers to its mouth, and it must then succeed on a DC 12 Constitution saving throw or swallow slick silver. A creature that covers its eyes, or whose friend uses an action to hold its hands, is safe until the start of its next turn. The pull ends when the grapple does. Constructs and undead are immune."
+  - name: "Slick Silver"
+    text: "A creature that swallows slick silver is unharmed at first. Its tongue and teeth turn silver within 1 minute, and its veins within a few hours. After 24 hours it dies and its body becomes a silvertongue. No spell or medicine that cures disease or poison has any effect on it."
+  - name: "Uses Tools"
+    text: "The silvertongue can open latches, work winches, dig, and set simple snares and pitfalls."
+actions:
+  - name: "Multiattack"
+    text: "The silvertongue makes two attacks: one with its pick and one with its hands or its bite."
+  - name: "Pick"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) piercing damage."
+  - name: "Hands"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) bludgeoning damage, and if the target is a Medium or smaller creature it is grappled (escape DC 13)."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature grappled by the silvertongue. *Hit:* 10 (2d6 + 3) piercing damage. The bite does not pass on slick silver."
+  - name: "Force Silver"
+    text: "The silvertongue holds slick silver to the mouth of a creature that is grappled by it and by at least one other silvertongue. The target must make a DC 13 Strength saving throw. On a failure the silver is at its lips, and it swallows the silver at the end of the silvertongue's next turn unless it escapes either grapple, or another creature uses an action to knock the silver away, before then."
