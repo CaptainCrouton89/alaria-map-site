@@ -24,7 +24,7 @@ visits:
 themes: ["escape", "freedom", "smuggling", "resistance", "found-community"]
 tags: ["campaign", "jungle", "mountains", "sea-crossing", "moral-dilemma"]
 atmosphere: dangerous
-status: draft
+status: playtest
 credits: "Authored for Alaria, December 2026."
 systems: []
 ---
