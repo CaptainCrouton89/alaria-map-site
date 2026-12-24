@@ -1,0 +1,13 @@
+# Plan for mpaso
+- plyrthasnyach (55): near its eastern edge the rumble of Thrumbling Bay is as loud as the hum of Dragon's Gate, so travelers who steer by the hum go wrong
+- mylownach, painted Mylowach (45): Wispen caravans winter among its outer western trees, out of the wind
+- tanglos-hills (50): watershed; the north side drains to the Frogsong, the southeast side to the Strangle River
+- sonagrev, painted Sonagrevi (45): Silas's sentence kept; open ground without trees, so Ziru can see anyone who crosses
+- greenglass-river (45): clear and shallow over green pebbles, which give the name; one small lake
+- white-lake (50): pale clay bottom that wind stirs up, so the lake turns white
+- hills-of-ikaros (45): fog from the Misty Valley keeps the eastern slopes green, the western slopes turn brown
+- kribus (45): runs past Ziru's lair, so people who want her permission follow it down
+- dreamburn-forest (60): named for a tree whose smoke gives vivid dreams; Burango sorts it out of its firewood
+- mthelvus (45): snowmelt from the South Wall reaches the foot by evening, so it is waded in the morning
+- lake-apa (45): boatmen waiting for loads at Apabwera fish, so fish is cheapest when trade is slow
+- roilpool (50): the Water and Fire leylines cross here and the sea boils; the heat softens the pitch in a hull
