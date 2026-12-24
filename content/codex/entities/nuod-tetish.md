@@ -11,4 +11,4 @@ relations:
 review:
   aiWritten: true
 ---
-The Nuod Terish rises in the [[519|Seawatch Mountains]] and flows north beside the road from [[manual-mph6efe2-txdd8|Chinak]], then loops away to the east and reaches the sea at [[manual-mph6d3ai-dtrjn|Buzukly]]. In dry weather wooden wheels shrink and work loose from their iron rims, so carters who stop to water their teams leave the wagons standing in the shallows overnight, and the wood swells tight again.
+The road from [[manual-mph6efe2-txdd8|Chinak]] to [[manual-mph6d3ai-dtrjn|Buzukly]] follows the Nuod Terish, a small river from the [[519|Seawatch Mountains]]. Near the end the river loops away to the east, and it reaches the sea at Buzukly. In dry weather wooden wheels shrink and work loose from their iron rims, so carters who stop to water their teams leave the wagons standing in the shallows overnight, and the wood swells tight again.
