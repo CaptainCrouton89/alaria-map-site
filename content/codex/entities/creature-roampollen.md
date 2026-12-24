@@ -2,7 +2,7 @@
 id: "creature-roampollen"
 name: "Roampollen"
 entityType: creature
-blurb: "An infectious gold spore-cloud that works the bog's song into living flesh as rot, riding fevered bodies uphill to bloom far from any swamp."
+blurb: "A drifting cloud of infectious gold spore. Those who breathe it rot, shed spore of their own, and carry it uphill far from any swamp."
 tags: ["creature", "cross-biome", "parasite", "gaeic-melodies", "disease"]
 weight: minor
 atmosphere: cursed
@@ -17,15 +17,27 @@ review:
   aiWritten: false
   action: keep
 ---
-Roampollen is a low-drifting cloud of infectious gold spore that settles on living things and teaches them the bog's song the wrong way. It is the breath of a spread gone sour, shed from the fruiting blooms of a wandering coppice or a rotted seed-stand, and it travels because the wind and the bodies it infects both move.
+Roampollen is a low-drifting cloud of gold spore that infects the people and animals it settles on. It comes from the swamp, shed by the fruiting blooms of a vagrantcoppice, which is a woodland that walks, or by a rotting stand of wanderseed. The wind carries it some of the way, and the bodies it infects carry it further.
 
 ### How it spreads
-The cloud is sparse enough to read as pollen-haze or marsh-light at a distance, a loose gold drift a traveler walks into before he knows it is there. What he breathes does not poison him outright. It lodges, and over days it works a low hum into his flesh that should not be there, a corruption of the creation-echo every living thing already carries — the song turned to rot. An infected host runs a fever, weeps gold from the eyes, and begins shedding a thin cloud of his own, so the pollen rides a living body uphill out of the swamp and blooms again wherever that body falls. It has crossed from the Plenjorn margins to the high Steadfast meadows this way, carried in the lungs of fleeing herders and the hides of bolting stock. A scarpfall's settled scree or a belwether's gathered flock can stand thick with the gold dust for weeks after the host that carried it died there. Burn the carrier-bloom and the loose cloud thins to nothing in still air within a day. The whole difficulty lies in the search — finding which fevered body, miles uphill from the bog, is breathing out the next one.
+
+The cloud is thin. From a distance it looks like pollen haze or marsh-light, and a traveler is usually inside it before he knows it is there.
+
+The spore does not poison him outright. It lodges in his body and works on him over several days. When Gaea made living things she sang, and a faint echo of that song remains in every creature she made. The swamp's plants carry the song too, and roampollen carries a spoiled version of it. As the spore takes hold, the echo in the host's own flesh spoils to match. His body gives off a low hum, and the flesh begins to rot.
+
+An infected host runs a fever and weeps gold from the eyes. Then he starts to shed a thin cloud of his own. If he walks up out of the swamp, the spore goes with him, and wherever he falls dead it blooms again from his body.
+
+Roampollen has reached the high meadows of the Steadfast Mountains this way, though they stand across the ocean from its home on the margins of Plenjorn Swamp. Herders fleeing the swamp by ship brought it over in their lungs, and the stock they brought with them carried it in their hides.
+
+Wherever a host dies, gold dust can lie thick for weeks afterward. In other highlands it has coated a flock gathered by a belwether, and the loose rock where a scarpfall had settled.
+
+Fire ends an outbreak. Once the body the spore is blooming from has been burned, the loose cloud thins to nothing within a day if the air is still. The hard part is finding the right body, which may be a feverish herder still on his feet, miles uphill from the nearest bog.
 
 ### Hooks
-*The gold fever.* A highland steading is losing people to a wasting sickness that weeps gold and passes from the sick to the well, and the hedge-healers cannot place it, because it is a swamp fever three days' climb above any swamp. The carrier is a herder who fled the Plenjorn margin a month back and has been shedding spore in the byre since. Find him before the whole valley is breathing it, and decide what is owed a man who is both the victim and the plague.
 
-*Downwind of the bloom.* A drover refuses to graze a stretch of good Steadfast meadow that stands faintly gold at dawn, swearing the stock that feed there sicken and the dogs go strange. He is right. A dead carrier lies somewhere up the slope where the bloom took fresh root in his body, and the meadow will not come clean until it is burned out — in dry highland grass, with the flock that depends on the meadow penned alongside the fire.
+*The gold fever.* A highland steading is losing people to a wasting sickness. The sick weep gold, and the well catch it from them. The hedge-healers cannot identify it, because it is a swamp fever and the steading is three days' climb above any swamp. The carrier is a herder who fled the Plenjorn margin a month ago and has been shedding spore in the byre ever since. The party has to find him before the whole valley is breathing it. Then they have to decide what to do with a sick man who never meant to infect anyone.
+
+*Downwind of the bloom.* A drover refuses to graze a stretch of good Steadfast meadow that looks faintly gold at dawn. He swears that stock sicken when they feed there and that the dogs behave strangely. He is right. A dead carrier lies somewhere up the slope, and the spore has taken root in his body and bloomed. The meadow will stay infected until the body is burned. That means lighting a fire in dry highland grass, with the flock that depends on the meadow penned close by.
 
 <!-- author-notes -->
 WHAT IT IS / NICHE. A CR 2 artillery parasite, minor weight — the batch's infection vector, the song-rot made airborne. Distinct CR-2 silhouette from the rovebramble (F3, also CR 2): roampollen is a bodiless gold cloud that fights at range and spreads by infection; the rovebramble is a solid walking thorn-mass that grapples. No residue section (minor weight, forbidden; the cloud disperses, stated in-prose).
@@ -41,3 +53,5 @@ EDGES (3, one-direction; reaches swamp pin + highland pin): attunedTo magic-gaei
 VOICE: definitional opening, no boldface, straight quotes, no negative-parallelism, no rule-of-three, burstiness. Section order open / How it spreads / Hooks — distinct from the batch's other entries.
 
 NAME: "roampollen" = roam (cross-biome travel) + pollen (head -pollen, assigned; grep-clean — no -pollen creature). Slug clean.
+
+MAP CORRECTION (prose rewrite). The earlier text had herders and stock carry the spore from Plenjorn to the Steadfast as if one lay uphill of the other. On the painted map Plenjorn (993) is on Clueanda and the Steadfast Mountains (350) are on Ve, about 3,375 miles east across the Alrock Ocean. The body now says infected herders fled by ship with their stock. The gold-fever hook keeps its original "a month ago". The sibling pages (vagrantcoppice, rovebramble, wanderseed, wayrefrain) make the same overland assumption. The belwether (Gwyndolsong) and scarpfall (Jotunhills) are also on Clueanda, so the body places them in "other highlands", away from the Steadfast.
