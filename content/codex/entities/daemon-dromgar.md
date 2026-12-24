@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Drømgar rose during the generational Lyzine war, when the Dern's concentric-ring defensive doctrine and the constant pressure of deep-debt rotations produced a clan-religion that did not need to win, only refuse to lose.
 
-**Worshipped by:** The Dern, in every concentric ring of every fortress-city, and the veterans of the deep-debt rotation who have stood at a sealed door for a full watch knowing what was on the other side. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Dern, in every concentric ring of every fortress-city, and the veterans of the deep-debt rotation who have stood at a sealed door for a full watch knowing what was on the other side.
 
 His body is the sealed door. The inner doors of every Dern fortress are carved with concentric rings — the doctrine made literal in stone — and the rite is the sealing-prayer spoken once at every full closure of an inner door. Worshippers say Drømgar is the door's refusal to open. Not the wood, not the iron, not the bar. The refusal itself. A door that opens to a knock has lapsed in worship; a door that opens because the captain inside chose to open it has done a different thing entirely, which the patron permits but does not bless.
 

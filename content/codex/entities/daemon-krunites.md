@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Krunites rose as the Uline consolidated their underground network into a coordinated extractive system and the practice of marking new veins with a spoken prayer became, in a long generation, a clan-religion.
 
-**Worshipped by:** The Uline, and miners across the shared underground network where the Uline chain-ventilation infrastructure carries breathable air past the territory of any single clan. Diaspora miners who have worked an Uline shaft once will still whisper the prayer at any new vein, regardless of where they are next employed. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Uline, and miners across the shared underground network where the Uline chain-ventilation infrastructure carries breathable air past the territory of any single clan. Diaspora miners who have worked an Uline shaft once will still whisper the prayer at any new vein, regardless of where they are next employed.
 
 The cult's defining gesture is the first-ore rite: the brief whispered prayer at the moment a pick strikes new ore for the first time, marking the vein as begun. The prayer is a count, not a poem: three words, four at most, naming the vein, the shift, and the carrier. The ore that is struck without the count is hauled out unblessed; the Uline do not stop the work, but they do not name the shaft after the patron either, and a nameless shaft is one the shadereavers reach first.
 

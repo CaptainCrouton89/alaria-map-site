@@ -17,7 +17,7 @@ relations:
 
 **Era of ascension:** Golden Age of Man (~160,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when the last hermits in his domain starved or froze three generations into the Winter — the slowest cult-collapse of the Golden-Age dead.
 
-**Worshipped by:** Fringe communities of the Golden Age, the hermit-cults that put themselves outside the city walls on principle, and the small clan-traditions that had never made the move into urbanism in the first place. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** Fringe communities of the Golden Age, the hermit-cults that put themselves outside the city walls on principle, and the small clan-traditions that had never made the move into urbanism in the first place. No living culture maintains his worship.
 
 Vrokún was the wild itself, non-instrumental: the simple unbroken presence of country that had never been used. He was not the hunt that took from the wild, which was Ezzaróth's, and not the dark depths beneath the world, which lay elsewhere. His cult was sparse by definition. To worship him with any seriousness meant going out into his domain and staying there, which meant accepting the diet, the weather, and the very high probability of not surviving long. His priesthoods, when they could be called that, were the small ascetic orders that had cut themselves off from the cities; his greatest concentrations were in the high northern forests and the unsettled river-mouths of the southern coast.
 

@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Age of Craggus (~40,000 years ago). **Cohort: dead.** **Died:** the start of the Lost Ages (30,000 BSD, about 33,400 years ago), when the Laughing Plague set watchmen to killing one another at their posts and the bells were rung for funerals until the bell-ringers also died.
 
-**Worshipped by:** The city-watch institutions of the Craggus era — gatehouse keepers, walltop sentries, the bell-ringers who kept the night-call, and the small standing guards that the rebuilt polities afforded themselves once they could. The cult was the institutional class of the kept-awake. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The city-watch institutions of the Craggus era — gatehouse keepers, walltop sentries, the bell-ringers who kept the night-call, and the small standing guards that the rebuilt polities afforded themselves once they could. The cult was the institutional class of the kept-awake. No living culture maintains his worship.
 
 Veldrath is protection-as-shield — the carried defense of the active soldier. Verréneth was protection-as-structure: the wall, the gate, the watch-fire on the tower, the bell that rung the warning. His doctrine made a doctrinal distinction between the two postures that the watch institutions defended in writing — Veldrath kept you safe while you acted; Verréneth kept you safe while you slept. The watchmen on his walls were therefore not soldiers in the Veldrath sense; they were the theological complement of the sleeping city, and their rite was the continuous attention itself. Falling asleep on watch was the only mortal sin in the cult's doctrine, and the watch-orders enforced it institutionally.
 

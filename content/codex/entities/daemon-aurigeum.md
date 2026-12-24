@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Aurigeum rose when the Aureum's break from the Uline coincided with their discovery that sunlight could be captured, decanted, and held — the liquid-sunlight technique that became the theological architecture of the entire clan, and that an early Aureum named Aurea swore her people to.
 
-**Worshipped by:** The Aureum, who keep his orthodoxy and the mirror-glass infrastructure that makes daylight available a mile below the surface. The Nydor, who pray to the same name with the inversion the Aureum consider an apostasy and the Nydor consider a clarification. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Aureum, who keep his orthodoxy and the mirror-glass infrastructure that makes daylight available a mile below the surface. The Nydor, who pray to the same name with the inversion the Aureum consider an apostasy and the Nydor consider a clarification.
 
 He is the captured sun. Aurea's oath bound the clan to channel daylight, never to hoard it; the Aureum mirror-and-glass network distributes light down shafts and through chambers that no surface visitor would think possible, and the cult is the infrastructure. A priest is a glass-tender. A vow is a maintenance schedule. Each mirror in the chain is named, and a mirror that goes unnamed will not hold the patron's light long enough to reach the next reflector. The liquid sunlight — the actual decanted substance that the Aureum draw off the prime mirrors — is treated as sworn-oath made physical. A vial broken is a vow broken. A vial poured for an unworthy reason is a heresy.
 

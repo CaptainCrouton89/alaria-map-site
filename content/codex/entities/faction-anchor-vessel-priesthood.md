@@ -1,6 +1,6 @@
 ---
 id: "faction-anchor-vessel-priesthood"
-name: "The Anchor-Vessel Priesthood"
+name: "The Daemon-Vessel Priesthood"
 entityType: faction
 blurb: "The specialist Golden-Age orders that performed the daemon-vessel rite for every other cult; the keystone class whose collapse doomed the pantheon."
 tags: ["faction", "priesthood", "golden-age"]

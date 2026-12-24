@@ -17,7 +17,7 @@ relations:
 
 **Era of ascension:** Hykravones, the Shattering. **Cohort: current.** Aelwennar is the second of the surviving-as-new-forms Druidic patrons. He came back as the long elven oral tradition itself, the unbroken song that carries elven memory across generations and was already the oldest surviving language on Alaria by the time the Landsmeet first convened.
 
-**Worshipped by:** The Druidic faction; the Amverela, Caerene, Rakiten, Ythari, Spindral, Istori, Teflin, and Starborn elves as inheritors of the Long-Song; the Sivakr, who carry his older worship beneath the newer state-mandated worship of Tiira; and every elven loremaster who has memorized a recitation longer than a single life. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Druidic faction; the Amverela, Caerene, Rakiten, Ythari, Spindral, Istori, Teflin, and Starborn elves as inheritors of the Long-Song; the Sivakr, who carry his older worship beneath the newer state-mandated worship of Tiira; and every elven loremaster who has memorized a recitation longer than a single life.
 
 His name does not break. The other Druidic patron, Eluvarin Aelweir, carries the formal double-word ancestral register; Aelwennar refuses it. Loremasters who tried to render his name in two words found the song would not pass through the seam — the recitation broke, the memorized sequence forgot itself, and the next generation would not learn the part that had been split off. The patron's name is one word because the Long-Song is one song, and the song is the patron. To break the name is to ask whether memory can survive in pieces, and the answer the patron gave to those early loremasters was: not the memory I carry.
 

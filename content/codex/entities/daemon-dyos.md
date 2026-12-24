@@ -18,7 +18,7 @@ relations:
 
 **Era of ascension:** Golden Age of Man (~150,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when a zealous follower deliberately triggered the eruption of Mount Kajiit to end the daemon wars, and the resulting volcanic winter killed Dyos's faith base along with those of nearly all the other Golden Age gods.
 
-**Worshipped by:** Warrior-priest cults of the Golden Age. The orcish region now called Yugurbas Dyos — a contested marsh between Hedroscobb and Glivornax — preserves his name in the landscape, from an ancient orcish belief that the Long Winter began there. The eruption itself was at Mount Kajiit, about 1,300 miles to the east. No living culture worships Dyos. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** Warrior-priest cults of the Golden Age. The orcish region now called Yugurbas Dyos — a contested marsh between Hedroscobb and Glivornax — preserves his name in the landscape, from an ancient orcish belief that the Long Winter began there. The eruption itself was at Mount Kajiit, about 1,300 miles to the east. No living culture worships Dyos.
 
 ### Overview
 

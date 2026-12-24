@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Golden Age of Man (~150,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when his worshippers participated more aggressively than any other faction outside Dyos's, and most were dead before the Long Winter formally killed the rest.
 
-**Worshipped by:** The blood-feud traditions of the Golden Age — clan structures whose accounting of injury crossed generations — and the covert orders that pursued grievances on behalf of polities too institutionally invested in peace to pursue them officially. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The blood-feud traditions of the Golden Age — clan structures whose accounting of injury crossed generations — and the covert orders that pursued grievances on behalf of polities too institutionally invested in peace to pursue them officially. No living culture maintains his worship.
 
 Vaelos sanctioned the war that the polities declared with all the right paperwork. Uzgaruk sanctioned the kind of war that nobody declared: the named injury that would be answered at a time of the avenger's choosing, on terms outside any institution's reach. His doctrine was deliberately unjudicial. A grievance pursued under his rite required no court's sanction, no priest's mediation, no civil law's approval; it required only that the avenger remember correctly, name the offense correctly, and act in proportion to it. The cult kept the memory infrastructure: oral genealogies of wrongs, marked stones at the locations of unresolved injuries, the small specialist orders that helped clan structures pass the accounting from one generation to the next.
 

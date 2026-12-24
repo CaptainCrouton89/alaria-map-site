@@ -2,7 +2,7 @@
 id: "daemon-krathokh"
 name: "Krathokh"
 entityType: daemon
-blurb: "Domain: the daemon-vessel rite, the moment of binding daemon to conduit; dead cohort (Golden Age); chthonic god of the act, whose death made every other Golden-Age god's death inevitable."
+blurb: "Domain: the daemon-vessel rite, the moment of binding daemon to conduit; dead cohort (Golden Age); chthonic god of the act, whose death cut the other Golden-Age gods off from their worshippers."
 weight: major
 tags: ["daemon"]
 aliases: []
@@ -18,7 +18,7 @@ relations:
 
 **Era of ascension:** Golden Age of Man (~145,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when the God War shattered the daemon-vessel priesthood and the act that constituted his worship ceased being performed across the world simultaneously. His death is the structural keystone the rest of the Golden-Age pantheon's deaths rested on.
 
-**Worshipped by:** The daemon-vessel priesthoods of the Golden Age — the trained institutional class who performed the binding rite to install daemons into living conduits, and whose work, across cultures, was the load-bearing infrastructure of every Golden-Age cult's continued material presence. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The daemon-vessel priesthoods of the Golden Age — the trained institutional class who performed the binding rite to install daemons into living conduits, and whose work, across cultures, was the load-bearing infrastructure of every Golden-Age cult's continued material presence. No living culture maintains his worship.
 
 ### Overview
 
@@ -32,7 +32,7 @@ The God War broke the priesthoods directly. The first decade saw inter-faction v
 
 Krathokh died in this attenuation. The rite that constituted his worship was no longer being performed at the cumulative volume his god-body required, and his presence on the plane thinned correspondingly, even before any of his individual priests were killed. The texts describe his absence from the rites in the late pre-eruption years as a gradual fade rather than a discrete death — the bindings simply began not taking, the way a coal gives less heat as it cools. The eruption killed what was left of the orders directly; the cold finished the rest.
 
-His death is the structural reason the Long Winter killed the Golden Age pantheon so completely. The daemon-vessel rite had been the institutional substrate for every other daemon's continued material existence; when the rite stopped, every cult was on attenuation timer regardless of whether the cold had reached its priests yet. The other gods died on their own timetables. Vassanéth went in days, Henélleth in weeks. Aedorath lasted two harvests, and Ezzaróth, her wild counterpart, outlasted her by a single decade and no more. Romath held only as long as the last kingdoms held, which was not long. Dyos died loudest, at the mountain his own follower opened, though his binding had worn through before the first ash fell. Vrokún, rooted deepest, took three generations to go cold. Every one of them died because the rite that anchored them had failed first. He is the keystone the entire collapse can be diagrammed against.
+His death is the structural reason the Long Winter killed the Golden Age pantheon so completely. The daemon-vessel rite had been the institutional substrate for every other daemon's continued material existence; when the rite stopped, every cult was on attenuation timer regardless of whether the cold had reached its priests yet. The other gods died on their own timetables. Vassanéth went in days, Henélleth in weeks. Aedorath lasted two harvests, and Ezzaróth, her wild counterpart, outlasted her by a single decade and no more. Romath held only as long as the last kingdoms held, which was not long. Dyos died loudest, at the mountain his own follower opened, though his binding had worn through before the first ash fell. Vrokún, rooted deepest, took three generations to go cold. The failed rite cut each of them off from its worshippers, and the lack of prayer then killed them. A few, such as Ahzel-Ori, kept enough worshippers to survive.
 
 > In the last years before Kajiit, a binder would set the rite exactly as he had a thousand times before, and the vessel would take nothing. Every word was right. The god of the act had simply worn too thin to lend the act its weight, so the act no longer held, so the god wore thinner still. Krathokh died inside that circle, the first of the pantheon to go and the reason the rest would follow him down.
 

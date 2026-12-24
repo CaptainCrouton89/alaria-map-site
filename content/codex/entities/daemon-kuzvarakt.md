@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Kuzvarakt rose with the Kuzagt's consolidation of the Bonnetaz salt-flat economy and the development of the religious doctrine that organized chattel slavery was a craft to be conducted on theological terms.
 
-**Worshipped by:** The Kuzagt, in the overseer-houses and the camp-shrines that abut the working salt-pans. The slave-caravans crossing Kuzagt territory pass through small wayside altars where the overseers, not the captives, leave offerings. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Kuzagt, in the overseer-houses and the camp-shrines that abut the working salt-pans. The slave-caravans crossing Kuzagt territory pass through small wayside altars where the overseers, not the captives, leave offerings.
 
 He is the patron of the chain. The Kuzagt break with the Druidic ancestor pantheon is total; an elf clan that worships Eluvarin Aelweir does not worship Kuzvarakt, and the inverse holds. The Kuzagt traded the inheritance of the elven dead for a patron whose doctrine licensed the work they had already chosen to do. The Druids regard this as an apostasy older than living memory and decline to acknowledge the Kuzagt by their ancestral elven name. The Kuzagt regard the Druids' position as sentimental.
 

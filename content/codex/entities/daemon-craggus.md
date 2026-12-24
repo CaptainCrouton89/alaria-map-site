@@ -18,7 +18,7 @@ bannerPosition: "50% 46.7%"
 
 **Era of ascension:** Age of Craggus (~45,000 years ago). **Cohort: dead.** **Died:** the start of the Lost Ages (30,000 BSD, about 33,400 years ago), when the Laughing Plague destroyed the faith base that sustained him.
 
-**Worshipped by:** All post-Long-Winter mankind during the Age of Craggus. No living culture worships Craggus; the scholarly memory of his era survives in texts. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** All post-Long-Winter mankind during the Age of Craggus. No living culture worships Craggus; the scholarly memory of his era survives in texts.
 
 ### Overview
 

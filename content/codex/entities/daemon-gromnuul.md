@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Grømnuul rose during the long reassembly of dwarven clan-religion after the Long Winter, as halls began the practice — first piecemeal, then everywhere — of keeping a written roll of the dead and reciting it aloud at the long-table fire on the night the year turned.
 
-**Worshipped by:** The First Brotherhood; the Drasnian, Uline, Dern, Hestrube, Sennites, Carillon, Gruynmar, and Grendel clans by name, and every clan-hall on Alaria that still keeps a roll of the dead. The Cendelle and the small ghost-clans recite to him even now, from refugee tables that hold only a name or two. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The First Brotherhood; the Drasnian, Uline, Dern, Hestrube, Sennites, Carillon, Gruynmar, and Grendel clans by name, and every clan-hall on Alaria that still keeps a roll of the dead. The Cendelle and the small ghost-clans recite to him even now, from refugee tables that hold only a name or two.
 
 He is the **long-table fire**, the one at the center of the clan-hall around which the ancestor-names are spoken on the year-turning night. Not the cook-fire. Not the smelter. The fire that no one cooks at because the meal it is keeping warm is the genealogy. A Drasnian elder can stand at that fire and recite seventy generations of ancestors in the right order; the recitation takes about three hours, and the fire is fed once at the end. Grømnuul is the listener.
 

@@ -17,7 +17,7 @@ relations:
 
 **Era of ascension:** Golden Age of Man (~160,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago) — among the first the God War rendered absurd. The warring factions made her cult a target and extinguished it decades before the Winter formally killed the rest.
 
-**Worshipped by:** The conflict-mediators of the Golden Age, the institutions that ritualized the granting of clemency, and the household-level traditions around the rite of forgiveness between estranged kin. No living culture maintains her worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The conflict-mediators of the Golden Age, the institutions that ritualized the granting of clemency, and the household-level traditions around the rite of forgiveness between estranged kin. No living culture maintains her worship.
 
 Romath was the daemon of the verdict. Henélleth was the daemon of its annulment, the theological annulment specifically, distinct from any human commutation or pardon, in which a soul was reset by formal rite to a condition where the offense had not occurred. The doctrine was uncompromising: forgiveness was a structural operation performed on the record, not a feeling and not a transaction, and once performed it was complete and could not be revisited. Her priests therefore had standing to override courts. The civil orders of the Golden Age tolerated this on the principle that a small leak in the verdict-system was worth the alternative, which was endless reciprocity.
 

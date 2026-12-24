@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Karnaeum rose as the Verucan dwarves consolidated their habitation inside the active vents and chamber-systems of Mount Kajiit, and the daily intimacy with magma produced a theology distinct from any forge-cult that had come before.
 
-**Worshipped by:** The Verucan, in the chamber-halls cut directly into the volcano's lower vents. Outsiders find the heat fatal in minutes; the Verucan find it the resting temperature of their own bodies. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Verucan, in the chamber-halls cut directly into the volcano's lower vents. Outsiders find the heat fatal in minutes; the Verucan find it the resting temperature of their own bodies.
 
 Karnaeum is the fire you live inside. The cultural inflection is bodily: the Verucan's obsidian-skin and the red veins that show through it are not metaphor but biology — the patron's temperature is their temperature, and a Verucan who has gone cold has gone irreligious in a way no amount of corrected practice will fix. Anger, on the Verucan account, is not a lapse from discipline but the discipline itself; the patron's fury is the engine of a measured craft, and an outsider's mistake is to read the visible heat as loss of control. The Verucan know which sentence to finish before they break the table. Karnaeum keeps the count.
 

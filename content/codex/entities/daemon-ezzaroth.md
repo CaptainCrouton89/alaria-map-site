@@ -17,7 +17,7 @@ relations:
 
 **Era of ascension:** Golden Age of Man (~155,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when the Long Winter killed the great herds and the predator cults that depended on them collapsed within a generation of their goddess's wheat-paired sister.
 
-**Worshipped by:** Golden-Age hunters, beast-keepers, and the frontier polities outside the agricultural heartlands — peoples who took meat by spear or trap rather than by plough. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** Golden-Age hunters, beast-keepers, and the frontier polities outside the agricultural heartlands — peoples who took meat by spear or trap rather than by plough. No living culture maintains his worship.
 
 There were two honest ways to eat in the Golden Age, and each had its god. Aedorath was the cultivated; Ezzaróth was what crossed the open and was killed for the table. His worship was practical to the point of secularity in the agricultural cities and central in the frontier zones, where his priests kept the kill-counts, blessed the new spears, and pronounced the rules under which a hunter was permitted to take an animal at all. The hunter who took without the rite was not damned — he was simply known to the others as the kind of man who took without the rite.
 

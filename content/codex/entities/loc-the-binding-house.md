@@ -3,7 +3,7 @@ id: "loc-the-binding-house"
 name: "The Binding-House"
 entityType: ruins
 blurb: "The sand-drowned Ederhi hall where the empire's prime mover kneels bound in a titan-bone circle, one stroke freshly broken."
-coordinates: [211, 184]
+coordinates: [210.1, 183.1]
 zoomLevel: 5
 atmosphere: dangerous
 tags: ["ederhi", "ruins", "binding-house"]
@@ -31,9 +31,7 @@ The danger is the floor, not the colossus — until the floor fails, and then th
 One stroke is already gone. The strokes that remain are all that stand between the desert and a freed Malstaris demon, and more than one party is converging on the hall to make the next cut — one to free it, one to re-key it, one to send it home — each a different stroke and a different future, and any of them, done wrong or done in a panic, looses the thing entirely. This is the floor the whole reckoning converges on. What the cuts are and where they lead the Engine's account carries; the hall is where the hands meet.
 
 <!-- author-notes -->
-COORDINATE — [211, 184], zoomLevel 5. Validated with `map dist` (read live, no build):
-- Rough target was [211,183], but that cell collides EXACTLY with the Jahazai Desert pin (657 = [211,183]). Nudged one row south to the nearest free cell that still reads as "directly beside/below the Cut."
-- From [211,184]: Cut [210,183] = 11.3 mi NW (beside/just below it); Jahazai Desert pin [211,183] = 8.0 mi N; dry well [209,182] = 22.6 mi NW; Towers of Ederhi (658) = 25.7 mi NE; Bhutag (659) = 34.5 mi W. Between the two canon anchors (25.7 vs 34.5 mi), firmly in the southern Jahazai desert (y=184 = Bhutag's latitude band), well south of the Zintacas canyon belt, on the Kazül side. `map shot --id 658 --zoom 5 --radius 8` confirmed the terrain is open dune here, not water/canyon.
+COORDINATE: [210.1, 183.1], zoomLevel 5. The Cut's shaft goes straight down to the hall, so the pin sits beside the Cut's (about a mile). Measured with `map dist`: dry well 12.4 mi NW, Towers of Ederhi (658) 26.1 mi NE, Bhutag (659) 27.4 mi W.
 - Scale 8 mi/pin-unit.
 
 EDGES:

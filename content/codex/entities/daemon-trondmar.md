@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Trøndmar coalesced as the Zwaeron's bond with the tundra wolf hardened from a hunting accommodation into a multi-generational pact, with families and packs honoring the same agreement across the lives of riders and the lives of dams.
 
-**Worshipped by:** The Zwaeron, in every camp where a wolf sleeps inside the ring of riders. The wolf-rider scouts of the deep tundra; the mixed-clan winter caravans that hire Zwaeron escorts; and the rare unbonded Zwaeron, who pray to him anyway because the bond is also the patron's promise that one is coming. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Zwaeron, in every camp where a wolf sleeps inside the ring of riders. The wolf-rider scouts of the deep tundra; the mixed-clan winter caravans that hire Zwaeron escorts; and the rare unbonded Zwaeron, who pray to him anyway because the bond is also the patron's promise that one is coming.
 
 The pact is not metaphor. A Zwaeron child is paired with a wolf-pup in the same season, and the pairing carries through the life of both — when the wolf dies, the rider mourns formally; when the rider dies, the wolf is taken by another rider only with the dying rider's spoken consent. The patron is the witness who keeps that consent honest when the snow buries everything else and there is no one within forty miles to verify what was said. A rider who claims a dead companion's wolf without the words is not punished by other Zwaeron immediately. The patron has a longer memory and arranges a track that ends with the rider alone in a place the wolf will not enter.
 

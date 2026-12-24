@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Age of Craggus (~42,000 years ago). **Cohort: dead.** **Died:** the start of the Lost Ages (30,000 BSD, about 33,400 years ago), when the Laughing Plague infected the healers who sat with its victims, no herb cured it, and her followers concluded she was either powerless or absent.
 
-**Worshipped by:** The healers, herbalists, and midwives of Craggus-era civilization — those who rebuilt the practical medicine that had been lost in the Long Winter. No living culture maintains her worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The healers, herbalists, and midwives of Craggus-era civilization — those who rebuilt the practical medicine that had been lost in the Long Winter. No living culture maintains her worship.
 
 Harath filled a gap that Craggus himself, as a god of mankind-in-aggregate, could not fill: the specificity of individual bodies healing. Her practitioners were among the most technically skilled of the Craggus era, because her worship demanded results — a healer who prayed to Harath and failed too often lost congregants. The Laughing Plague was a theological crisis she could not survive: it was caught by listening to the laughter of the infected, so a healer who sat with a patient long enough to treat him went mad too, and killed the other patients. No herb brought anyone back from it.
 

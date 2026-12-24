@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion. **Cohort: current.** Elvanweir consolidated as the Eloweir refined two civic disciplines in the same generation — toxin-craft and assembly governance — and discovered, with some surprise, that they were the same discipline differently applied.
 
-**Worshipped by:** The Eloweir, in the assembly-halls and in the apothecary-courts that adjoin them. The Eloweir maintain that the worship is civic, not popular; the patron is invoked through the institution rather than through individual prayer, and an Eloweir who keeps a personal shrine to him is considered to have misunderstood the religion. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Eloweir, in the assembly-halls and in the apothecary-courts that adjoin them. The Eloweir maintain that the worship is civic, not popular; the patron is invoked through the institution rather than through individual prayer, and an Eloweir who keeps a personal shrine to him is considered to have misunderstood the religion.
 
 Poison and democracy, on the Eloweir account, are the same craft: the precise application of a controlled substance, where the substance is sometimes a tincture and sometimes a proposition. Too little, and nothing happens; too much, and the patient dies. The work in both cases is the dose. The assembly's vote is calibrated the same way an antitoxin is, by knowing precisely how much of the opposing element the body politic can absorb without seizing, and administering exactly that. The patron is the calibration.
 

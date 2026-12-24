@@ -542,7 +542,7 @@ Three player-facing props. None carries a secret: the rubbing proves the script 
 
 ## Travel & scale
 
-Distances are straight-line miles off the codex map at 8 miles per pin-unit (one hex is five miles), measured with `map dist`, not eyeballed; real travel over dune and channel runs longer. The three new pins cluster tightly between [[659|Bhutag]] and the [[658|Towers]]: the Cut [[loc-the-jahazai-cut]] at `[210,183]`, the binding-house [[loc-the-binding-house]] at `[211,184]`, the dry well [[loc-the-dry-well]] at `[209,182]`.
+Distances are straight-line miles off the codex map at 8 miles per pin-unit (one hex is five miles), measured with `map dist`, not eyeballed; real travel over dune and channel runs longer. The three new pins cluster tightly between [[659|Bhutag]] and the [[658|Towers]]: the Cut [[loc-the-jahazai-cut]] at `[210,183]`, the binding-house [[loc-the-binding-house]] at `[210.1,183.1]`, the dry well [[loc-the-dry-well]] at `[209,182]`.
 
 | Leg | Straight-line | Shape it gives play |
 |---|---|---|
@@ -550,14 +550,14 @@ Distances are straight-line miles off the codex map at 8 miles per pin-unit (one
 | Yalami → the Cut | ~82 mi (SSE) | The job itself, "two days south," ridden hard. Long enough that the fronts move while the party rides. |
 | Bhutag → the Cut | ~27 mi (E) | A day on the dig's own supply trail. |
 | Bhutag → the dry well | ~22 mi (NE) | The cult's reach out of the necropolis town. |
-| the Cut → the binding-house | ~11 mi (SE, below ground) | Once the dig is breached, the climax is hours away, not days. |
+| the Cut → the binding-house | ~1 mi (below ground) | The hall lies under the dig. Once the main shaft is open, the climax is less than an hour away. |
 | the Cut → the dry well | ~11 mi (NW) | The channel-route's surface mouth; the cult's road runs underground from here. |
-| the dry well → the binding-house | ~23 mi | The caved-in channel, route three of three into the hall. |
+| the dry well → the binding-house | ~12 mi | The caved-in channel, route three of three into the hall. |
 | the Cut → the [[658|Towers]] | ~26 mi (NE) | An optional detour; cuttable when time is short. |
 | Yalami → the [[900|Dzobi Lands]] pin | ~21 mi (SE) | Why Nyka can deliver her warning at the hiring and be gone — the Covenant's home edge is a short flight off. |
 | the Cut → the Dzobi Lands pin | ~61 mi (NNW) | About one raptor-day. This sizes **The Reckoning** (4): refuse Nyka at the Cut and the riders are a day out, no more. |
 
-The direct ride from Yalami takes two hard days. Allow three by way of Bhutag. Advance the clocks on the road: by the time the party reaches the Cut, a portent or two has fired. The main shaft opens about four days after the hiring, so the direct ride leaves two days at the Cut and the road by Bhutag leaves one. All three routes lead to the hall, but the party taking the channel must cover at least twenty-three miles from the well. For **The Reckoning**, count one raptor-day from the Dzobi Lands.
+The direct ride from Yalami takes two hard days. Allow three by way of Bhutag. Advance the clocks on the road: by the time the party reaches the Cut, a portent or two has fired. The main shaft opens about four days after the hiring, so the direct ride leaves two days at the Cut and the road by Bhutag leaves one. All three routes lead to the hall, but the party taking the channel must cover at least twelve miles from the well. For **The Reckoning**, count one raptor-day from the Dzobi Lands.
 
 ## Resolution & aftermath
 
@@ -603,7 +603,7 @@ Muse-only entities (the School of Summoning, Asha, Qhytheryx, Tixpi) are cited b
 
 Heir is Prince Izeran throughout (person-izeran); the Kazül "Edric" was reconciled to Izeran in canon during the serialized codex gate. The Ofrenian person-edric is never referenced.
 
-binding-house coordinate is [211,184] (nudged from the registry's [211,183], which collided with the Jahazai Desert pin 657; revalidated at the codex gate).
+binding-house coordinate is [210.1,183.1], beside the Cut, whose shaft goes straight down to it.
 
 visits copied verbatim from the id-registry's complete set (25 ids). Build note: the adventure build system (build-adventures.mts, /adventures route) is unimplemented, so this file is authored to spec but does not render or build; no adventure lints were run. The codex itself was already built and gated (errors:0) — untouched here.
 

@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A quernmaw is a huge grazing animal that feeds on the ground where titans are buried, and over a long life the titan matter it swallows builds up in its blood and bones. It is the largest four-legged animal in the Kelder highlands, a gray hill of muscle under a hide hardened by blood minerals. It ambles while it grazes, slower than a person walks, but it charges faster than a person can run. The titans buried there were the first beings Azus made. Titan blood and bone are among the most valuable materials in the world. Even the traces that accumulate in a quernmaw make its carcass worth a fortune.
+A quernmaw is a huge grazing animal that feeds on the ground where titans are buried, and over a long life the titan matter it swallows builds up in its blood and bones. It is the largest four-legged animal in the Kelder highlands, a gray hill of muscle under a hide hardened by blood minerals. It ambles while it grazes, slower than a person walks, but it charges faster than a person can run. Titan blood and bone are among the most valuable materials in the world. Even the traces that accumulate in a quernmaw make its carcass worth a fortune.
 
 ### What it eats
 

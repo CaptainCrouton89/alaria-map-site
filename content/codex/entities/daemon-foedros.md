@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Seventh Dawn (~3,220 SD). **Cohort: rising.** Crystallized as the Aldriktch Trade Alliance consolidated and the alliance's cross-state notaries discovered that no national patron — neither Bylzar nor any single member-state's culture-bound god — would underwrite a contract whose parties answered to six different polities.
 
-**Worshipped by:** The Aldriktch Trade Alliance as institutional patron, and through it the clerks, scribes, factor-houses, and ledger-keepers of Erasnus, Watar, Myorna, Camaran, Bestacia, and Ubrik. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Aldriktch Trade Alliance as institutional patron, and through it the clerks, scribes, factor-houses, and ledger-keepers of Erasnus, Watar, Myorna, Camaran, Bestacia, and Ubrik.
 
 Foedros is the daemon of the breath before the seal hits the wax. Worship happens at the moment of signing and at no other moment that anyone has bothered to schedule. There is no festival, no calendar day, and the cult has not yet built a temple. There is a small chapel in the Erasnus contract-hall where notaries place a coin on the lintel before signing a treaty-grade document, and a similar one in Camaran's customs-house. That is the entire ritual architecture.
 

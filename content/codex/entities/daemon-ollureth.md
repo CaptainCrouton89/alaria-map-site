@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Golden Age of Man (~175,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when the Winter's perpetual cloud cover hid the moons for years at a stretch and her cult, anchored entirely to the visibility of the 11- and 23-day cycles, lost the anchor.
 
-**Worshipped by:** The moon-priesthoods of the Golden Age — seers, tide-readers, the small specialist orders of necromancers whose work was timed to the brief windows when the cycles of Auris and Nyxara aligned. No living culture maintains her worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The moon-priesthoods of the Golden Age — seers, tide-readers, the small specialist orders of necromancers whose work was timed to the brief windows when the cycles of Auris and Nyxara aligned. No living culture maintains her worship.
 
 Olluréth was a single daemon paired to both moons, which is the doctrinally important detail. Auris and Nyxara are not gods themselves — they are resonances of the deep cosmological pair, Aurus and Nydus, and the canonical sources are explicit that the moons do not have their own divinity. What they had instead was Olluréth: a daemon of the *worship* of the moons, whose domain was the human practice of timing work to the lunar cycles rather than the moons themselves. The distinction is the only way the theology was coherent at all, and her priesthoods defended it carefully.
 

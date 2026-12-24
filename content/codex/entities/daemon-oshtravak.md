@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Age of Craggus (~42,000 years ago). **Cohort: dead.** **Died:** the start of the Lost Ages (30,000 BSD, about 33,400 years ago), when his domain had already contracted to a thin band of remaining margin and the Laughing Plague killed his last cult of margin-dwellers in that band.
 
-**Worshipped by:** The frontier polities of the Craggus era — settlers reclaiming the slowly-thawing edges of the Long Winter waste — and the margin-dwellers whose lives were spent at the working edge between buried ground and recovering ground. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The frontier polities of the Craggus era — settlers reclaiming the slowly-thawing edges of the Long Winter waste — and the margin-dwellers whose lives were spent at the working edge between buried ground and recovering ground. No living culture maintains his worship.
 
 Oshtravak was specifically the *transitional* landscape. He was not the wild — the wild had its own gods in other ages — and he was not the cultivated rebuilt world either. He was the strip of country between them: ash from the Long Winter mixed with snowmelt from the receding ice, soil that had not been soil for about thirty thousand years coming back as soil, plant life arriving in patches in the order plant life arrives at, and the small populations of human margin-dwellers who lived at that edge and worked their way into it as it widened. His doctrine made the thawing itself the rite: a worshipper at the edge was completing the worship by living there.
 

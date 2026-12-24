@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Seventh Dawn (~3,020 SD). **Cohort: rising.** Ascended in the long aftermath of the 2900 SD Chimean invasion, as cult crystallized among Hell Creek's surface communities and the refugee diaspora whose villages the invaders did not leave standing.
 
-**Worshipped by:** The Fieri of the surface borderlands above Hell Creek, alongside scattered refugee enclaves of invaded peoples who fled the invasion path into adjacent regions. Among the Fieri the worship is syncretic — their molten-stone patron remains primary; the Ash-Bearer is held as the keeper of the count when the fire patron does not keep it. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The Fieri of the surface borderlands above Hell Creek, alongside scattered refugee enclaves of invaded peoples who fled the invasion path into adjacent regions. Among the Fieri the worship is syncretic — their molten-stone patron remains primary; the Ash-Bearer is held as the keeper of the count when the fire patron does not keep it.
 
 The cult does not pray. It recites. A prayer is the name of a specific dead person, the year they died, and the manner. Some recitations take a quarter-hour and name eighty-three people. Others name one, and that one is named every dawn for forty years. The Ash-Bearer's worshippers hold that the conquerors wanted the names lost, and that any year a name is still spoken aloud is a year their war is unfinished.
 

@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Golden Age of Man (~145,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when the cold compressed every active initiation to nothing and his cult died with its last full initiate.
 
-**Worshipped by:** The esoteric orders of the Golden Age, the mystery cults whose rites were known only to those who had passed the initiations to be told them, and the intelligence-services of the great polities — who used his shrines as cover for the practice of withheld knowledge they were professionally engaged in. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The esoteric orders of the Golden Age, the mystery cults whose rites were known only to those who had passed the initiations to be told them, and the intelligence-services of the great polities — who used his shrines as cover for the practice of withheld knowledge they were professionally engaged in. No living culture maintains his worship.
 
 Therríneth was knowledge *not* shared. Graelith was the library — the deliberate effort to make knowledge durable across hands. Brethis was prophecy — knowledge that a daemon revealed, sometimes to its receiver's cost. Therríneth was the third structural position: knowledge that humans concealed from each other, deliberately, as a religious act. His mystery cults required years of progressive initiation to learn what the higher initiates had been told; the doctrinal premise was that a secret known by everyone is a secret destroyed, and that withholding was itself the worship.
 

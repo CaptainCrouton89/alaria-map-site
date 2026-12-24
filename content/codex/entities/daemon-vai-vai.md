@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Age of Craggus (~40,000 years ago). **Cohort: dead.** **Died:** the start of the Lost Ages (30,000 BSD, about 33,400 years ago), when the Laughing Plague turned every messenger into a potential carrier, the sacred-inviolability of his heralds collapsed, and his messengers began to be killed on arrival.
 
-**Worshipped by:** The courier corps of the Craggus era, the diplomatic envoys between the rebuilt polities, and the small institutional class of heralds who carried news of birth, death, marriage, and law across regions that the wandering scholar cult ([[daemon-vossuroth|Vossuróth]]'s followers) did not reach. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The courier corps of the Craggus era, the diplomatic envoys between the rebuilt polities, and the small institutional class of heralds who carried news of birth, death, marriage, and law across regions that the wandering scholar cult ([[daemon-vossuroth|Vossuróth]]'s followers) did not reach. No living culture maintains his worship.
 
 The herald-cry was the cult-name. A messenger entering a town announced themselves by shouting *Vai-Vai!* from a hundred paces out — the doubled call doubled as identification and sacred invocation simultaneously, and the receiving households were obliged by custom to open the gate and to receive the message under the god's protection. The doctrine made the protection mutual: the herald could not lie under the cry, and the receiver could not refuse hearing under it. Where Romath in the Golden Age had been the law that needed announcing, Vai-Vai was the announcement itself, raised to sacrament.
 
