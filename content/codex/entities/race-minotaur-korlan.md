@@ -4,7 +4,7 @@ name: "Korlan"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "Slaver minotaurs of the Tykos island chain who kept the Lorean's tactical genius and cold logic while inverting their protective ethos into systematized dominance."
+blurb: "Slaver minotaurs of the Tykos island chain. They share the Lorean's tactical skill and cold logic, but hold that strength gives them the right to own weaker people."
 relations:
   - { rel: culture, kind: subraceOf, target: "race-minotaur" }
   - { rel: culture, kind: worships, target: "daemon-tareki", note: "doctrinally inverted — protection-as-captivity" }
@@ -14,11 +14,15 @@ review:
   aiWritten: false
   action: keep
 ---
-The Korlan are a people of the minotaur, not a separate biological lineage — a philosophical inversion of the Lorean's protective ethos, built around systematized dominance and the Tykos slave trade, not on any biological split from minotaur kind. The Korlan trace their lineage to the Lorean, and the connection is visible in everything except the conclusions they draw from it. They kept the tactical intelligence, the clan discipline, the capacity for cold assessment that emotion cannot cloud. What they discarded was the Lorean premise that such clarity exists to protect those in your charge. The schism is old enough that its origin is debated; the Korlan themselves consider the philosophical inversion self-evident rather than a departure. Strength justifies dominance. The Lorean arrived at the same observation and built a warrior culture around preventing anyone from exercising it unchecked. The Korlan built Slavos.
+The Korlan are the minotaur clans of the Tykos island chain, and they live by the slave trade. They are the same stock as other minotaurs and trace their lineage to the Lorean, whose habits they still share: tactical intelligence, clan discipline, and the ability to assess a situation coldly without letting emotion cloud it. The two peoples differ over what those gifts are for. A Lorean believes clear judgment exists to protect the people in their charge. The Korlan dropped that belief and hold that strength justifies dominance.
 
-Slavos is the center of the Tykos slave trade — a great market city where the Korlan's organizational genius has been applied to the movement of people with the same systematic precision that Lorean generals apply to troop deployment. Clan territories control the sourcing routes; the ruling clan of Slavos holds disproportionate power by controlling the market itself, a structural arrangement that is occasionally challenged and has not yet been successfully overturned. The accounting is meticulous, the logistics sophisticated, and the auction houses are built to last. The Korlan find abstract moral philosophy tedious in the way that Lorean find emotional decision-making tedious — as a category error committed by those who have not thought carefully enough about how things actually work.
+The Lorean also saw that the strong can dominate the weak, and they built a warrior culture around preventing anyone from doing so unchecked. The Korlan built the slave market at Slavos. Both peoples worship the daemon Tareki, patron of the duty to protect, but the Korlan teach that anyone they protect owes them for it and may be owned as payment. The split is so old that its origin is disputed. The Korlan do not regard their view as a departure from Lorean teaching, because to them it is self-evident.
 
-Seven to eight feet, bull-headed, unapologetic. Korlan clans compete for status through market share and territorial control; the forms of competition are highly ritualized, with specific acceptable and unacceptable escalations codified across generations of clan negotiation. A Korlan who violates the ritual frameworks loses face in a way that matters. A Korlan who succeeds within them is respected regardless of what the success required.
+Slavos is a great market city and the center of the Tykos slave trade. The Korlan plan the movement of captives as precisely as Lorean generals plan the deployment of troops. They keep meticulous accounts, run sophisticated logistics, and build their auction houses to last. Clan territories control the routes that bring captives in, while the ruling clan of Slavos controls the market itself, which gives it far more power than any other clan. Rival clans occasionally challenge this arrangement, but none has yet overturned it.
+
+Korlan stand seven to eight feet tall, with the heads of bulls, and they make no apology for how they live. Abstract moral philosophy bores them much as emotional decision-making bores the Lorean. They assume that anyone who raises it has not thought carefully enough about how the world works.
+
+Their clans compete for status through market share and territory. The competition is highly ritualized, and generations of negotiation between clans have set down which escalations are acceptable and which are not. A Korlan who breaks these rules suffers a serious loss of face. One who succeeds within them is respected, whatever they did to succeed.
 
 #### Aspects
 - Strength is the only argument that requires no translation
