@@ -140,7 +140,7 @@ Put the second and the last to every table. Put the first if the village had set
 1. **Do these people stay?** Korvath puts it, and then does what he has never done before and stands on a side himself. If the fish trap was built, or if someone has told him about Mattum, he stands on the side of yes.
 2. **What do we do about Mireth?** She says what she has to say. Then the assembly decides who speaks for the village from now on. It may keep her, or send somebody with her who can say no, or take the whole matter out of her hands. She votes. She has been told that she may. She stands with whichever side is smaller.
 3. **Who may leave?** If Marrun was let go, she has written. The letter came with [[person-achtomo|Achtomo]], and it is mostly about how loud [[3278|Yava]] is. If she was not let go, there are now a dozen people asking.
-4. **Do we take up arms?** Hallum puts this if he is alive and here, or Orlum. What they say depends on evening 9. If a rising was started on the false news, there are people in this room who were in it.
+4. **Do we take up arms?** Hallum puts this if he is alive and here, or Orlum. If the village sent the list on evening 6 and nobody stopped Sigvar from using it on evening 9, his call came at about day 104. Orlum's name is at the top, and he has had a bundle packed ever since. What they say depends on evening 9. If a rising was started on the false news, there are people in this room who were in it.
 5. **Where do we live?** Stay hidden, stay and stop hiding, or go.
 
 ```gm

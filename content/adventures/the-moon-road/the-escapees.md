@@ -194,6 +194,18 @@ She is in this group only if the party went to Penlang for her.
 - **Wants:** To raise the baby she is carrying somewhere that nobody will count it.
 - **Will not:** Be treated as if she were ill.
 
+### Tarrum Kellekan, 24, third group
+
+- **Skill:** Porter. He is strong, and calm in a crowd.
+- **Wants:** To hear that his father, Stennum, is getting out too.
+- **Will not:** Let his brother go in front.
+
+### Ennum Kellekan, 20, third group
+
+- **Skill:** Porter. He is fast, and a good climber.
+- **Wants:** To go in front.
+- **Will not:** Talk about their mother.
+
 ### Idra Dallekan, 16, fourth group
 
 - **Skill:** Messenger. She knows every gap in every fence at Paktala.

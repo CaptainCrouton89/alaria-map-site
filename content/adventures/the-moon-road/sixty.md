@@ -136,7 +136,9 @@ If the lamps burn, Vasco ties up at midnight, and at half past he sends for his 
 
 **Norrun,** if he was sent away on evening 2, is here. He went back to his kitchen and to Corin, and he still believes that Sibba will be freed. He sees the party before anyone else does. If nobody speaks to him, he goes to the office. If someone tells him what Vorra wrote in the manifest, he does not believe it, and then he asks which line it was on. After that he walks to Corin's door with a tray of supper and asks him about it. He keeps him there for an hour. He can come with them if someone waits for him.
 
-**Torven** does not come. He closes the gate for the last time from the outside, which he has never done before, and stands looking at it. Then he sets off along the shore. There are two hundred people in the pen at Penlang.
+**Stennum** finds his sons here if Tarrum and Ennum came back to Paktala after evening 9, with the party or with the rising. They are on the outside of the fence and he is on the inside. Let whoever speaks for him say the first word.
+
+**Torven** does not come. He closes the gate for the last time from the outside, which he has never done before, and stands looking at it. Then he sets off along the shore. There are two hundred people in the pen at Penlang. After a rising, that pen is being broken open on this same night, and he is going to meet whoever comes out.
 
 ### Under the floor
 
@@ -287,7 +289,7 @@ The party lands with the first boats.
 
 **Who meets them.** If [[person-ilva-merrekan|Ilva]] or another second guide led the third group in by about day 104, that guide has walked back alone and is here, and [[person-haldir-sennig|Haldir]] has come too, slowly, on a stick. The guide takes this column, and Haldir takes the people who land on day 114. If the second guide is still on the way to the village, or if nobody was trained, Haldir is here alone. He leads this column, and those who land later have to wait in the hollow.
 
-**The third group.** If nobody was trained, those thirty-one are here too. They have been in the hollow since they landed, and they have eaten most of the stored food. They join this column. Stennum's sons are among them, or they are waiting at the end of the walk. If he is on this beach and they are too, do not say anything clever. Let the player have it.
+**The third group.** If nobody was trained, those thirty-one are here too. They have been in the hollow since they landed, and they have eaten most of the stored food. They join this column. Stennum's sons are among them, or they are waiting at the end of the walk, unless they met him at the fence on day 100. If he is on this beach and they are too, do not say anything clever. Let the player have it.
 
 They start inland on the morning of day 111.
 
