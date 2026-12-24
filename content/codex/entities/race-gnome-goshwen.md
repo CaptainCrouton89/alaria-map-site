@@ -15,11 +15,11 @@ review:
   aiWritten: false
   action: keep
 ---
-The Goshwen, also called hill gnomes, are a gnomish people of clever tricksters and inventors. They share the same blood as other gnomes, and what sets them apart is their culture. They have been established for so long, and have scattered so widely, that each community has its own habits and quirks.
+The Goshwen are a people of the gnome, not a separate lineage — a culture of clever tricksters and inventors so long-established and widely scattered that their communities differ in habit and quirk without differing in blood.
 
-If there is one thing that can be said about Goshwen gnomes, it is that they are clever. Few of them are scholars or especially wise, and they get into trouble all the time. They are known as inventors, tricksters, comedians, thieves, and merchants. Goshwen are a good-natured, frequently witty people who have lived on Alaria for eons. While countries go to war, the Goshwen are content to lace their cities with illusions and abstain from battle. There are no Goshwen empires, no Goshwen wars, and no Goshwen invasions. Goshwen are elusive, and competent.
+If there is one thing that can be said about Goshwen gnomes, it is that they are clever. Not intelligent, nor wise—few are scholars, and they get into trouble all the time—but they are definitely clever. Inventors, tricksters, comedians, thieves, merchants—these are the professions Goshwen are known for. Goshwen are a good natured, frequently witty people, who have lived on Alaria for eons. While countries go to war, the Goswhen are content to lace their cities with illusions and abstain from battle. There are no Goshwen empires, nor Goshwen wars, or invasions. Goshwen are elusive, and competent.
 
-Goshwen culture is open and constantly changing, so their communities have split many times. The branches are now spread across Alaria, each with its own quirks and identity, but all of them still appreciate progress and wit. The Gozi, who live in the canyons of Zintacas, have been isolated the longest. Their death-keeping order, the Canyon Covenant, preserves a body of spoken knowledge called the sending, which no other branch shares. It teaches how to return a demon held in the living world to Malstaris, the plane where the shadows of the dead belong.
+Goshwen's culture of openness and constant change has resulted in numerous fragmentations of their communities. This has given rise to many different branches of Goshwen communities across Alaria with different quirks and identities. The Gozi of the Zintacas canyons, isolated longest of all, keep a death-keeping covenant—the sending, the knowledge of how a shadow-thing held in the living world is returned to where the dead belong—that no other branch shares. However, all of them maintain their appreciation for progress and wit.
 
 #### Aspects
 - Creative

@@ -11,42 +11,28 @@ review:
   aiWritten: false
   action: keep
 ---
-A planar stack is a collection of tightly grouped planes, usually holding strong connections to each other. The planes are clumped together, and sometimes they sit one above another, as they do in Alaria. The laws of nature, magic, and physics differ from one stack to the next, but the overarching structure is generally the same. As one travels from the cosmos to a planar stack, and from there to a plane, the number of dimensions steadily decreases.
+A planar stack is a collection of tightly grouped planes, usually holding strong connections to each other.
+
+A planar stack consists of a series of planes, clumped together, sometimes in a stack (like in Alaria). While the laws of nature, magic, and physics differ from one stack to the next, their overarching structure are generally the same. As one travels from the cosmos to a planar stack, to a plane, the number of dimensions steadily decrease.
 
 ### The sea of Ezz
+Every stack hangs in the same medium. The cosmos is a shoreless, timeless sea of Ezz — the thought-and-emotion substrate `person-azus` and `person-melera` forged together — and Ezz is not a place within that sea but the sea itself, balanced thought and emotion in which there floats a randomness no law can ever fully settle. A planar stack is what order looks like when it holds against that randomness: a bubble Azus sealed off from the open Ezz so that law, sequence, and category could exist inside it at all. The planes you can stand in are the insides of these bubbles; the medium between them is the bare Ezz, and nothing native to a stack crosses it easily, because to cross it is to leave order behind and enter the one expanse that was never walled.
 
-The cosmos is a shoreless, timeless sea of Ezz, and every stack hangs in it. Ezz is the substance that [[person-azus|Azus]] and [[person-melera|Melera]] forged together from equal parts of thought and emotion. It also carries a randomness that no law can fully settle. Azus made each planar stack by sealing off a bubble from the open Ezz, so that law, sequence, and category could exist inside it.
+The sea keeps no time. A stack's clock does not begin until Azus seals the bubble, and it runs only for as long as the seal holds — so the cosmos has no shared "now," and two stacks sealed in different ages sit at genuinely different points along time itself. This is why the rare passage between stacks behaves less like travel than like time travel: to leave one bubble for another is to step out of a local clock, across a medium that keeps none, and into a second clock that was wound separately and may read an eon apart. Why a sealed bubble should keep time at all, and what the seal is actually made of, belongs to `artifact-the-cage`; for a map of the cosmos it is enough that every bubble carries its own age and the sea between them carries none.
 
-Every plane a traveler can stand on is inside one of these bubbles, and only bare Ezz lies between them. Creatures native to a stack rarely cross that gap, because the order they depend on stops at the seal.
+### Major Planar Stacks
+The cosmos contains several major planar stacks, of which Alaria is the primary focus of this almanac. Other major stacks include Epyphiozath and Instruxofinum.
 
-### Time between stacks
+### Other Known Stacks
+Beyond the major stacks, there are other known planar stacks that have been visited or observed: Glyssen, Klokas, Narglon, and Lanthornia, the neighbour whose eruption rained Aether and Lanthornium down onto Alaria.
 
-The open Ezz keeps no time. A stack's clock starts when Azus seals the bubble, and it runs for as long as the seal holds. Stacks sealed in different ages are therefore at different points in time, and the cosmos has no shared present.
+### The one axis
+Foreign as the stacks are to one another, they vary along a single axis: how much of Azus's order held when the bubble was sealed, and how much of the open Ezz got in with it. Read in that light the catalog above stops being a list of curiosities and becomes a spectrum, anchored at its extremes by stacks already named here.
 
-Passage between stacks is rare, and it works more like time travel than like a voyage. A traveler leaves one clock, crosses a sea that has none, and arrives under a second clock that was started separately. The two may be an eon apart. The page on [[artifact-the-cage|the Cage of Specificity]] explains why time passes inside a stack at all.
+At one end sits Instruxofinum, order carried almost to its limit — billions of planes filed tight against one another and time very nearly stopped, a bubble so near to pure Azus that nothing inside it is permitted to change. That almost anything can be found there is the same fact stated twice: a place that let in so little randomness that nothing it ever held was allowed to decay, move on, or pass away.
 
-### Major planar stacks
+At the other end sit the bubbles where the seal failed or never set. Glyssen is an ocean of whispers and insanity whose aberrants roam across time itself — a stack in which sequence never hardened, so its creatures are not pinned to one moment the way order would pin them. Narglon is a dark that comes back in its few returners as an infective liquid of nothingness — a bubble that held so little order that what leaks from it is not a substance but the absence of one. Where Instruxofinum is too much law, these are too little, and the Ezz has the upper hand.
 
-The cosmos contains several major planar stacks, of which Alaria is the primary focus of this almanac. Other major stacks include [[plane-epyphiozath|Epyphiozath]] and [[plane-instruxofinum|Instruxofinum]].
+Alaria sits between the poles, and its place on the axis was not fixed at sealing — which is the one thing the axis is not supposed to allow. It was sealed like any other bubble, opened late with only three planes and no psyic energy at all; then its seal was breached, and the Ezz Rift let the open medium pour in, a flood of the very randomness every stack is built to keep out. A bubble at either extreme would have been undone — frozen harder, or dissolved outright. Alaria was neither. It took the inrushing Ezz and made something of it: emotion and spirit where there had been none, the bloom of Celestia, the fae as the flood's own song grown into selves. It is the bubble that survived its flooding and built on the water, which is why it alone in this almanac is worth a whole book.
 
-### Other known stacks
-
-Beyond the major stacks, there are other known planar stacks that have been visited or observed: [[plane-glyssen|Glyssen]], [[plane-klokas|Klokas]], [[plane-narglon|Narglon]], and [[plane-lanthornia|Lanthornia]]. Lanthornia is Alaria's neighbor, and an eruption there rained Aether and Lanthornium down onto Alaria.
-
-### How the stacks differ
-
-The stacks are foreign to one another, but they can be compared by how much of Azus's order held when each bubble was sealed and how much of the open Ezz got in.
-
-Instruxofinum has the most order of any known stack. Its billions of planes are packed tight against one another, and time there has very nearly stopped. Almost nothing inside it changes, decays, or passes away, so almost anything can be found there with enough searching.
-
-In Glyssen and Narglon the seal failed or never set, and the Ezz has the upper hand. Glyssen is an ocean of whispers and insanity. Events there never settled into a fixed order, so its aberrant creatures can roam across time itself. Narglon is completely dark. The few people who have returned from it came back infected with that darkness, which behaves like a liquid made of nothingness.
-
-Epyphiozath cannot be placed in this comparison. Stacks are judged by what reaches Alaria from them, such as debris, a returning traveler, or a leaking current, and nothing has ever come back from Epyphiozath.
-
-### Alaria and the Ezz Rift
-
-Alaria falls between those extremes, and it is the only known stack whose balance changed after it was sealed. Azus closed it late, with only three planes and no psyic energy at all. Long afterward its seal was breached. The breach is called the Ezz Rift, and the open Ezz poured in through it, bringing the randomness that every stack is built to keep out.
-
-A stack at either extreme would have been ruined by that flood, frozen harder or dissolved outright. Alaria survived and changed. Emotion and spirit appeared where there had been none, and Celestia bloomed. Some of the music that came in with the flood grew into the fae, who have bodies and minds of their own.
-
-Nobody knows whether the same thing could happen anywhere else. A flood of Ezz might thaw a frozen stack like Instruxofinum, and a drowned one like Glyssen might be rebuilt, but Alaria is the only stack where such a flood is known to have made life.
+Whether what moved Alaria could move any other stack is unsettled. The axis is legible only for the bubbles that gave the cosmos back something to read — debris, a returner, a leaked current; Epyphiozath has returned nothing at all, so where it falls cannot be placed, and no one knows whether a frozen stack could be thawed or a drowned one rebuilt, or whether Alaria's flood made life rather than ruin only the once.
