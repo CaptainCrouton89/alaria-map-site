@@ -2,7 +2,7 @@
 id: "3674"
 name: "Sequestria (Siquestrya)"
 entityType: region
-blurb: "South of the Sandreach Desert and east of the Sandreach Mountains lies Sequestria—a plain savannah wasteland south and west of the Free Isles."
+blurb: "A savannah wasteland on the plains south of the Sandreach Desert, held by warring centaur tribes who capture outsiders."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3674/banner.webp
 coordinates: [184, 439]
 zoomLevel: 1
@@ -11,8 +11,8 @@ relations:
   - { rel: spatial, kind: within, target: "3341" }
   - { rel: culture, kind: inhabitedBy, target: "race-centaur" }
 ---
-South of the Sandreach Desert and east of the Sandreach Mountains lies Sequestria—a plain savannah wasteland south and west of the Free Isles. North and west of this region rise the Lyagnadarr Mountains, home to Svorinthak the dragon.
+Sequestria is a wasteland of savannah plain south of the Sandreach Desert and east of the Sandreach Mountains. The Free Isles lie offshore to the north and east. The Lyagnadarr Mountains, home to Svorinthak the dragon, rise along the region's northern and western edge.
 
-Sequestria is home to warring centaur tribes engaged in constant posturing and attempts to assert dominance over each other. Each tribe is ruled by a chieftain who can be challenged by anyone willing to fight for the position. Combat follows mercy rules, and armor is rare—hard to make, slows you down, and inaccessible to most. Most warriors wield spears, bows, and scimitars.
+Warring centaur tribes hold the plain, and each is constantly posturing and trying to assert dominance over the others. A chieftain rules each tribe, and anyone willing to fight for the position can challenge the chieftain for it. Combat follows mercy rules. Most warriors wield spears, bows, and scimitars. Armor is rare because it is hard to make and slows the wearer down, and most centaurs have no way to get it.
 
-The centaur tribes generally capture and sometimes kill visitors. They don't want anyone interfering with their way of life or their tribal conflicts.
+The tribes generally capture visitors and sometimes kill them. They don't want anyone interfering with their way of life or their tribal conflicts.
