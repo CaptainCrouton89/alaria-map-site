@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-From the mountains at [[manual-mpigj4be-i5jq6|Zerqollo]], the Conak River runs east through [[1226|Chinayqax Munaga]] to [[manual-mpighkut-xsuw3|Umsalux]] on [[manual-mpighz65-gscfa|Wolfhawk Bay]]. Zerqollo sends the bodies of [[race-orc-enti|Enti]] raiders down it on rafts. About halfway, the river bends northeast around a row of gravel bars, and most of the rafts that never arrive are stuck there.
+From the mountains at [[manual-mpigj4be-i5jq6|Zerqollo]], the Conak River runs east through [[1226|Chinayaqax Munaga]] to [[manual-mpighkut-xsuw3|Umsalux]] on [[manual-mpighz65-gscfa|Wolfhawk Bay]]. Zerqollo sends the bodies of [[race-orc-enti|Enti]] raiders down it on rafts. About halfway, the river bends northeast around a row of gravel bars, and most of the rafts that never arrive are stuck there.

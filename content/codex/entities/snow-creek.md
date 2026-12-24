@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Snow Creek runs about seventy-five miles from the hills at [[manual-mpigizce-jqbff|Anno]] to the sea at [[manual-mpigherx-rpri1|Anulgix]]. It is too shallow for boats, and in summer half of its bed is dry gravel. People who have to cross [[1226|Chinayqax Munaga]] walk on the gravel, or on the ice in winter, and so keep out of the forest, which is haunted.
+Snow Creek runs about seventy-five miles from the hills at [[manual-mpigizce-jqbff|Anno]] to the sea at [[manual-mpigherx-rpri1|Anulgix]]. It is too shallow for boats, and in summer half of its bed is dry gravel. People who have to cross [[1226|Chinayaqax Munaga]] walk on the gravel, or on the ice in winter, and so keep out of the forest, which is haunted.
