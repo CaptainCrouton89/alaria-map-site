@@ -2,7 +2,7 @@
 id: "creature-chordmidge"
 name: "Chordmidge"
 entityType: creature
-blurb: "Tiny vermin that breed in the standing Faesong of a cave spring and rasp a maddening wrong-note at anything that comes to drink."
+blurb: "Tiny gnat-like vermin that breed where Faesong stands still in a cave spring and make a maddening, discordant rasp at anything that comes to drink."
 tags: ["creature", "swarm", "cave", "faesong", "vermin"]
 weight: footnote
 atmosphere: nature
@@ -16,7 +16,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A chordmidge is the pool-vermin of a song-spring — a tiny gnat-thing that breeds in standing Faesong and rasps a wrong-note at anything that comes to drink. They bloom only where the song has gone still, in a cave-pool that has stopped flowing and pooled stagnant, so a druid who finds a chordmidge swarm reads it at once: the current here is no longer moving. The swarm itself is a low grey haze over the water that lifts and turns when something approaches, and its only real weapon is the sound it makes, a maddening dissonant rasp that scrapes under the nerves and fouls the concentration of anything caught in it. They are not fae. They breed in the song but are not made of it, no more sprites than the gnats over any other still water, and they infest the pool. A spring that swarms with them is a spring no one can drink from or attune to, which in a cave where the only clean water is a pooled song-spring is reason enough to clear them — except that clearing the midges does nothing to make the still water flow again, and another bloom comes the moment it stands long enough. A party sheltering in the Deception Creek sinkholes may find the one clean pool hazed over and undrinkable, the swarm only a symptom of an upstream current that stopped moving. A druid tracking sickness through the cave-springs uses chordmidge blooms as her map, because they thicken worst exactly where a current has half-died — a pool a sweetsough left part-drained, a dirgeroot's souring carried into a side-channel, or the older Soothfell kind of wrong-song beginning to stall the flow — and the densest swarm marks the spring something larger has been at.
+Chordmidges are tiny gnat-like vermin that breed in cave springs where Faesong, the music of the imprisoned Melera, has pooled and stopped flowing. A swarm looks like a low grey haze over the water. When something comes to drink, the haze lifts and turns toward it, and the midges begin to rasp. The sound is a maddening wrong note that grates on the nerves and ruins the concentration of anyone caught in the swarm. It is their only real weapon.
+
+Fae are made of Faesong, but chordmidges are ordinary vermin that breed in it the way gnats breed in any still water. No one can drink from an infested spring or attune to it. In a cave where a song-spring is the only clean water, that is reason enough to clear them out. Killing the swarm does not start the song flowing again, though, and another one breeds once the pool has stood long enough.
+
+A druid who finds chordmidges knows at once that the current in that spring has stopped. One druid tracking a sickness through the cave springs uses the swarms as her map, because they are thickest where a current has half died. A sweetsough may have drunk part of the pool, or a dirgeroot's soured song may have run into a side channel. The older kind of wrong song, the kind the Soothfell sings, can also begin to stall a current. The densest swarm marks the spring where something larger has been at work.
+
+A party sheltering in the sinkhole caves of Deception Creek may find the one clean pool hazed over with chordmidges and undrinkable. The cause is upstream, where the current stopped moving.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
