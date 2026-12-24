@@ -35,7 +35,7 @@ The Mechanism: The curse is carried in the water itself. The kraken-matriarch's 
 
 #### Breaking the Curse
 
-The original contract between Serisa and the kraken-matriarch still exists, somewhere in the flooded lower levels of Serisa's Palace on the northern islands. The bargain can be fulfilled, renegotiated, or formally nullified, but doing any of those requires reaching the palace, dealing with whatever still lives there, and reading a language no living person understands.
+The original contract between Serisa and the kraken-matriarch still exists, somewhere in the flooded lower levels of Serisa's Palace at the northwestern tip of the peninsula. The bargain can be fulfilled, renegotiated, or formally nullified, but doing any of those requires reaching the palace, dealing with whatever still lives there, and reading a language no living person understands.
 
 #### What It Looks Like
 
@@ -52,5 +52,5 @@ Donclik Peninsula offers:
 - A ticking clock on every expedition—stay too long and you join the drowned
 - Abandoned settlements with whatever their inhabitants left behind
 - The Troughs, across the sound to the southwest, where tidal gorges offer treasure and danger
-- Serisa's Palace on the northern islands, if you're brave or foolish enough
+- Serisa's Palace at the northwestern tip of the peninsula, if you're brave or foolish enough
 - A curse to break, if you can find the contract and figure out how to use it
