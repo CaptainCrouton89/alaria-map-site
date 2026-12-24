@@ -11,4 +11,4 @@ relations:
 review:
   aiWritten: true
 ---
-No town stands on the Temtoo above [[manual-mphepdbi-ne339|Dewesi]], where it enters the [[3168|Divinity Passage]], and its water is clean enough to drink from the bank. Ships' crews row their casks a mile upstream to fill them, because the high tide makes the river salty at the mouth. A few [[race-gillykin|Gillykin]] live higher up.
+No town stands on the Temtoo above [[manual-mphepdbi-ne339|Dewesi]], where it enters the [[3168|Divinity Passage]], and its water is clean enough to drink from the bank. Ships' crews row their casks a mile upstream to fill them, because the high tide makes the river salty at the mouth.

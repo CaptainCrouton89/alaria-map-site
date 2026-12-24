@@ -8,7 +8,7 @@ zoomLevel: 5
 tags: ["fortress", "poi"]
 sources: ["all_sections_formatted/Aboyinzu.md#L1778"]
 relations:
-  - { rel: spatial, kind: within, target: "1706" }
+  - { rel: spatial, kind: within, target: "1475" }
 review:
   aiWritten: true
 ---

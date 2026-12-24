@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-The stone for the towers of [[3254|Qlyp Augo]] was cut at Tkono, on a rocky point sixteen miles to the north, and taken across the bay on barges. The quarry has since filled with water. Several hundred finished blocks are still stacked beside the landing, cut for buildings that were never begun.
+The stone for the towers of [[3254|Qlyp Augo]] was cut at Tkono, on a rocky point to the north, and taken across the bay on barges. The quarry has since filled with water. Several hundred finished blocks are still stacked beside the landing, cut for buildings that were never begun.

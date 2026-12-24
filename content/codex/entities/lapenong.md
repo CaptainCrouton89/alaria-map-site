@@ -11,4 +11,4 @@ relations:
 review:
   aiWritten: true
 ---
-Rosakoo's river, the Lapenong, runs north out of the [[3176|Gesichi Mountains]] to the [[3168|Divinity Passage]]. The people of [[manual-mphepmuf-qsdnp|Rosakoo]] wash the linen of the Gorathi warships on flat rocks just above the town. Drinking water has to be fetched from farther up, and when several ships are in port the soap reaches the sea.
+Rosakoo's river, the Lapenong, runs north out of the [[3176|Gesichi Mountains]] to the [[3168|Divinity Passage]]. The people of [[manual-mphepmuf-qsdnp|Rosakoo]] wash the linen of the Gorathi warships on flat rocks just above the town. When several ships are in port, the soap reaches the sea.
