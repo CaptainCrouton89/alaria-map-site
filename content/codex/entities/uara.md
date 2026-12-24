@@ -14,8 +14,6 @@ review:
   action: keep
   notes: "Eastern coastal town on Whitefin Bay; [261,390] easternmost, on coast - matches map. Coherent."
 ---
-An eastern coastal town on Whitefin Bay, traditionally focused on fishing and salt-drying. Uara's Scalawags are more conservative than their western cousins—less interested in philosophy and festivals, more concerned with tides and catch yields.
+Uara is a coastal town on Whitefin Bay, in the east of Poum Titch, where the Scalawag goblins have traditionally lived by fishing and drying salt. They are more conservative than the Scalawags farther west. Philosophy and festivals interest them less than the tides and the size of the catch.
 
-Officially loyalist, Uara has avoided the worst of the fighting through geography and apathy. The town has become a smuggling hub, moving goods to both sides for anyone with coin. Some call this pragmatism; Tadinu's loyalists call it treason. So far, no one has forced the issue—Uara's fish and salt are too valuable to alienate.
-
----
+In the civil war between Poum Titch's government and the northern rebels, Uara is officially loyalist. It has avoided the worst of the fighting because it lies far to the east and because few people in town care who wins. Uara has become a smuggling hub, and its smugglers move goods to both armies for anyone who can pay. The townsfolk call this pragmatism, while loyalists in Tadinu, the administrative capital, call it treason. Nobody has forced Uara to stop so far, because neither side wants to lose its fish and salt.
