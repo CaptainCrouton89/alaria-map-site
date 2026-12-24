@@ -6,6 +6,7 @@ import { getAdventuresForLocation } from '@/lib/adventures-data';
 import { calculateEntryWeight } from '@/lib/entry-weight';
 import { determineAtmosphere, getAtmosphereVisual, atmosRgba } from '@/lib/atmosphere';
 import { EntityHero } from '@/components/codex/EntityHero';
+import { FullHeightHero, PortraitPage, TagLinks } from '@/components/codex/PageLayouts';
 import { CodexBody } from '@/components/codex/CodexBody';
 import { CodexChrome } from '@/components/codex/CodexChrome';
 import { Infobox } from '@/components/codex/Infobox';
@@ -163,6 +164,18 @@ export default async function EntryPage({ params }: PageProps) {
       : undefined,
   };
 
+  // The special layouts are built around a painting, so an entry without one keeps the standard page.
+  const layout = entry.banner && !isStubEntry(entry) ? entry.layout : undefined;
+  const infobox = <Infobox entry={entry} visual={visual} neighborCoords={neighborCoords} places={places} adventuresHere={adventuresHere} />;
+  const article = (
+    <>
+      <div className="mb-4 flex justify-end empty:hidden"><EntryEditor entryId={entry.id} /></div>
+      {entry.role && <RoleChip role={entry.role} />}
+      {isStubEntry(entry) ? <StubEntry entry={entry} /> : <CodexBody entry={entry} weight={weight} accent={atmosRgba(visual, 1)} indexEntries={indexEntries} />}
+      <Statblock statblocks={entry.statblocks} />
+    </>
+  );
+
   return (
     <div
       className="min-h-screen"
@@ -176,19 +189,22 @@ export default async function EntryPage({ params }: PageProps) {
           and the Map switch this page otherwise lacks. */}
       <CodexChrome entryId={entry.id} />
 
-      <EntityHero entry={isStubEntry(entry) ? { ...entry, blurb: '' } : entry} weight={weight} visual={visual} glanceFacts={glanceFacts} />
-
-      <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col gap-10 lg:grid lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
-        <main className="min-w-0">
-          <div className="mb-4 flex justify-end"><EntryEditor entryId={entry.id} /></div>
-          {entry.role && <RoleChip role={entry.role} />}
-          {isStubEntry(entry) ? <StubEntry entry={entry} /> : <CodexBody entry={entry} weight={weight} accent={atmosRgba(visual, 1)} indexEntries={indexEntries} />}
-          <Statblock statblocks={entry.statblocks} />
-        </main>
-        <aside className="lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain">
-          <Infobox entry={entry} visual={visual} neighborCoords={neighborCoords} places={places} adventuresHere={adventuresHere} />
-        </aside>
-      </div>
+      {layout === 'portrait' ? (
+        <PortraitPage entry={entry} infobox={infobox}>{article}</PortraitPage>
+      ) : (
+        <>
+          {layout === 'full-height'
+            ? <FullHeightHero entry={entry} visual={visual} />
+            : <EntityHero entry={isStubEntry(entry) ? { ...entry, blurb: '' } : entry} weight={weight} visual={visual} glanceFacts={glanceFacts} />}
+          <div className="max-w-6xl mx-auto px-6 py-10 flex flex-col gap-10 lg:grid lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
+            <main className="min-w-0">{article}</main>
+            <aside className="lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain">
+              {infobox}
+              {layout && <TagLinks tags={entry.tags} />}
+            </aside>
+          </div>
+        </>
+      )}
     </div>
   );
 }

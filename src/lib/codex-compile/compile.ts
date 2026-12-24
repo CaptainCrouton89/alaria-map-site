@@ -13,8 +13,8 @@
  */
 import matter from 'gray-matter';
 import type { Location, LocationType } from '../../types/location.ts';
-import type { CodexEntry, EntryWeight, AtmosphereType, EntityRef, InEdge, OutEdge, SearchEntry, MonsterRole, StatblockRef, Statblock, ResolvedStatblock } from '../../types/codex.ts';
-import { MONSTER_ROLES } from '../../types/codex.ts';
+import type { CodexEntry, EntryWeight, AtmosphereType, EntityRef, InEdge, OutEdge, SearchEntry, MonsterRole, StatblockRef, Statblock, ResolvedStatblock, PageLayout } from '../../types/codex.ts';
+import { MONSTER_ROLES, PAGE_LAYOUTS } from '../../types/codex.ts';
 import { PLACEHOLDER_RE, isStubBody, isThinEntry } from '../entry-stub.ts';
 import { MENTION_SCAN_SKIP_NAMES } from './mention-scan-skipnames.ts';
 import { validateStatblocks, xpForCR, proficiencyBonusForCR, normalizeCR, wrapStatblockYaml } from './statblock-validate.ts';
@@ -65,6 +65,8 @@ interface Entity {
   /** Admin overrides for the hero banner crop/size (authored via the in-page banner editor). */
   bannerPosition?: string;
   bannerHeight?: number;
+  bannerPositionPhone?: string;
+  layout?: PageLayout;
   /** Four-way taxonomy axis: race | culture | template | creature. */
   entityCategory?: string;
   /** Non-reserved frontmatter keys (population, ruler, founded…) — shown as sidebar facts. */
@@ -103,7 +105,7 @@ function stripAuthorNotes(content: string): string {
 const RESERVED_FM = new Set([
   'id', 'name', 'entityType', 'parent', 'blurb', 'coordinates', 'zoomLevel',
   'tags', 'aliases', 'sources', 'relations', 'weight', 'atmosphere', 'review', 'category', 'banner',
-  'bannerPosition', 'bannerHeight', 'entityCategory', 'role', 'statblocks',
+  'bannerPosition', 'bannerPositionPhone', 'bannerHeight', 'layout', 'entityCategory', 'role', 'statblocks',
 ]);
 
 /** First image URL in a markdown body: `![alt](url)` or `<img src="url">`. Used as the
@@ -142,6 +144,8 @@ export function compileCodex(input: CodexCompileInput, log: CodexCompileLog = co
       banner: typeof d.banner === 'string' ? d.banner : undefined,
       bannerPosition: typeof d.bannerPosition === 'string' ? d.bannerPosition : undefined,
       bannerHeight: typeof d.bannerHeight === 'number' ? d.bannerHeight : undefined,
+      bannerPositionPhone: typeof d.bannerPositionPhone === 'string' ? d.bannerPositionPhone : undefined,
+      layout: PAGE_LAYOUTS.find((l) => l === d.layout),
       role: typeof d.role === 'string' ? (d.role as MonsterRole) : undefined,
       statblocks: Array.isArray(d.statblocks) ? (d.statblocks as StatblockRef[]) : undefined,
       metadata: Object.fromEntries(Object.entries(d).filter(([k]) => !RESERVED_FM.has(k))),
@@ -744,6 +748,8 @@ export function compileCodex(input: CodexCompileInput, log: CodexCompileLog = co
       ...(banner ? { banner } : {}),
       ...(e.bannerPosition ? { bannerPosition: e.bannerPosition } : {}),
       ...(typeof e.bannerHeight === 'number' ? { bannerHeight: e.bannerHeight } : {}),
+      ...(e.bannerPositionPhone ? { bannerPositionPhone: e.bannerPositionPhone } : {}),
+      ...(e.layout ? { layout: e.layout } : {}),
       ...(e.mechanics ? { mechanics: e.mechanics } : {}),
       sourceFile: loreFileOf(e) ?? '',
       entityFile: e.file,

@@ -50,6 +50,31 @@ const WEIGHT_DEFAULT_HEIGHT: Record<EntryWeight, number> = {
 /** Default banner crop — biases toward the upper third, matching EntityImage. */
 const DEFAULT_BANNER_POSITION = '50% 33%';
 
+interface BreadcrumbRoot { href: string; label: string }
+
+export function Breadcrumb({ entry, root = { href: '/codex', label: 'Codex' } }: { entry: CodexEntry; root?: BreadcrumbRoot }) {
+  const parent = entry.partOf ?? null;
+  return (
+    <nav
+      aria-label="Breadcrumb"
+      className="flex flex-wrap items-center gap-1 text-xs uppercase tracking-[0.12em] text-ink-muted"
+      style={{ textShadow: '0 1px 6px rgba(0,0,0,0.9)' }}
+    >
+      <Link href={root.href} className="hover:text-gold transition-colors">{root.label}</Link>
+      {parent && (
+        <>
+          <ChevronRight className="w-3 h-3 opacity-60" />
+          <Link href={`/codex/${parent.id}`} className="hover:text-gold transition-colors truncate max-w-[14rem]">
+            {parent.name}
+          </Link>
+        </>
+      )}
+      <ChevronRight className="w-3 h-3 opacity-60" />
+      <span className="text-ink/80 truncate max-w-[14rem]">{entry.name}</span>
+    </nav>
+  );
+}
+
 interface GlanceFact {
   label: string;
   value: string;
@@ -62,7 +87,7 @@ interface EntityHeroProps {
   visual: AtmosphereVisual;
   glanceFacts: GlanceFact[];
   /** First breadcrumb link. Defaults to the codex; adventures point at their own index. */
-  root?: { href: string; label: string };
+  root?: BreadcrumbRoot;
 }
 
 /**
@@ -70,7 +95,7 @@ interface EntityHeroProps {
  * breadcrumb at top, and at bottom-left: seal + title + type + blurb epigraph +
  * tag chips. Followed directly by a horizontal "at a glance" stat strip.
  */
-export function EntityHero({ entry, weight, visual, glanceFacts, root = { href: '/codex', label: 'Codex' } }: EntityHeroProps) {
+export function EntityHero({ entry, weight, visual, glanceFacts, root }: EntityHeroProps) {
   const w = WEIGHT_STYLE[weight];
   const portraitless = !entry.banner;
   const titleClass = portraitless ? 'text-4xl sm:text-5xl md:text-6xl tracking-[0.01em]' : w.title;
@@ -117,23 +142,7 @@ export function EntityHero({ entry, weight, visual, glanceFacts, root = { href: 
 
         {/* Breadcrumb — top-left overlay */}
         <div className="absolute top-0 left-0 right-0 z-10 max-w-6xl mx-auto px-6 pt-14 sm:pt-5">
-          <nav
-            aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-1 text-xs uppercase tracking-[0.12em] text-ink-muted"
-            style={{ textShadow: '0 1px 6px rgba(0,0,0,0.9)' }}
-          >
-            <Link href={root.href} className="hover:text-gold transition-colors">{root.label}</Link>
-            {parent && (
-              <>
-                <ChevronRight className="w-3 h-3 opacity-60" />
-                <Link href={`/codex/${parent.id}`} className="hover:text-gold transition-colors truncate max-w-[14rem]">
-                  {parent.name}
-                </Link>
-              </>
-            )}
-            <ChevronRight className="w-3 h-3 opacity-60" />
-            <span className="text-ink/80 truncate max-w-[14rem]">{entry.name}</span>
-          </nav>
+          <Breadcrumb entry={entry} root={root} />
         </div>
 
         {/* Bottom overlay content */}

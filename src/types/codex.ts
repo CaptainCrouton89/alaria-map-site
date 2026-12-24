@@ -125,6 +125,10 @@ export interface ResolvedStatblock extends Statblock {
   variantLabel?: string;            // switcher display name, from the entity's frontmatter ref `label` (≠ the block's own card-title `label`)
 }
 
+/** portrait: upright banner beside the text. full-height: the banner fills the first screen. */
+export const PAGE_LAYOUTS = ['portrait', 'full-height'] as const;
+export type PageLayout = (typeof PAGE_LAYOUTS)[number];
+
 export interface CodexEntry {
   id: string;
   name: string;
@@ -153,6 +157,10 @@ export interface CodexEntry {
   bannerPosition?: string;
   /** Admin override: hero banner min-height in px (else weight-derived default). */
   bannerHeight?: number;
+  /** Hero crop on phones, where a wide painting loses its sides (else bannerPosition). */
+  bannerPositionPhone?: string;
+  /** Page style; needs a banner. Left out, the entry gets the standard banner page. */
+  layout?: PageLayout;
   atmosphere?: AtmosphereType;
   coordinates?: [number, number];
   zoomLevel?: number;

@@ -5,6 +5,8 @@ entityType: person
 blurb: "Emperor of Gorath: sixty-three, elected from its own generals, kept on the throne only by new victories. The Moon Wilds defeat is unmaking him."
 aliases: ["Veramus the Unrelieved", "the Unrelieved"]
 tags: ["ruler", "npc"]
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/person-veramus/banner.webp
+layout: portrait
 ---
 Veramus is the emperor who cannot stop, because in Gorath the day you stop winning is the day the marshals elect someone else.
 

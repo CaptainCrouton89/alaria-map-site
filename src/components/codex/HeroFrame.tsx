@@ -25,6 +25,8 @@ interface HeroFrameProps {
   /** Weight-derived defaults, restored by "Reset". */
   defaultPosition: string;
   defaultHeight: number;
+  /** Fill the first screen instead of using a pixel height; the banner editor then only moves the crop. */
+  fullHeight?: boolean;
   /** Server-rendered overlay content (breadcrumb + title block). */
   children: React.ReactNode;
 }
@@ -54,6 +56,7 @@ export function HeroFrame({
   initialHeight,
   defaultPosition,
   defaultHeight,
+  fullHeight = false,
   children,
 }: HeroFrameProps) {
   const { canEdit: isAdmin } = useAuth();
@@ -174,8 +177,8 @@ export function HeroFrame({
   return (
     <header
       ref={headerRef}
-      className="relative flex flex-col justify-end overflow-hidden border-b border-border"
-      style={{ minHeight: hasBanner ? `min(${height}px, max(56.25vw, ${Math.round(height * NARROW_SCALE)}px))` : `${Math.round(height * NARROW_SCALE)}px` }}
+      className={`relative flex flex-col justify-end overflow-hidden ${fullHeight ? 'hero-full' : 'border-b border-border'}`}
+      style={fullHeight ? ({ '--crop': position, '--crop-phone': entry.bannerPositionPhone ?? position } as React.CSSProperties) : { minHeight: hasBanner ? `min(${height}px, max(56.25vw, ${Math.round(height * NARROW_SCALE)}px))` : `${Math.round(height * NARROW_SCALE)}px` }}
     >
       {/* Background: full-bleed banner image (sigil fallback handled inside) */}
       <div className="absolute inset-0">
@@ -184,7 +187,7 @@ export function HeroFrame({
           entry={entry}
           visual={visual}
           className="w-full h-full"
-          objectPosition={position}
+          objectPosition={fullHeight ? 'var(--hero-crop)' : position}
         />
       </div>
 
@@ -224,17 +227,19 @@ export function HeroFrame({
             <div className="w-52 rounded-lg border border-[#4d4436] bg-[#2c2416]/95 p-3 text-[#e8e0d0] shadow-xl backdrop-blur-sm">
               <p className="flex items-center gap-1.5 text-[11px] text-[#9a8f7a]">
                 <GripHorizontal className="h-3.5 w-3.5" />
-                Drag image · drag base to resize
+                {fullHeight ? 'Drag image' : 'Drag image · drag base to resize'}
               </p>
               <dl className="mt-2 flex justify-between text-xs tabular-nums">
                 <div>
                   <dt className="text-[10px] uppercase tracking-wide text-[#9a8f7a]">Vertical</dt>
                   <dd>{parseY(position).toFixed(0)}%</dd>
                 </div>
-                <div className="text-right">
-                  <dt className="text-[10px] uppercase tracking-wide text-[#9a8f7a]">Height</dt>
-                  <dd>{height}px</dd>
-                </div>
+                {!fullHeight && (
+                  <div className="text-right">
+                    <dt className="text-[10px] uppercase tracking-wide text-[#9a8f7a]">Height</dt>
+                    <dd>{height}px</dd>
+                  </div>
+                )}
               </dl>
               <div className="mt-3 flex items-center justify-between">
                 <button
@@ -285,7 +290,7 @@ export function HeroFrame({
             onPointerUp={endDrag}
             onPointerCancel={endDrag}
           />
-          <div
+          {!fullHeight && <div
             className="absolute inset-x-0 bottom-0 z-30 flex h-4 items-center justify-center"
             style={{ cursor: 'ns-resize', background: 'rgba(201,162,39,0.28)' }}
             onPointerDown={beginDrag('resize')}
@@ -294,7 +299,7 @@ export function HeroFrame({
             onPointerCancel={endDrag}
           >
             <GripHorizontal className="h-3 w-3 text-[#1a1612]/70" />
-          </div>
+          </div>}
           <div className="pointer-events-none absolute inset-0 z-30 ring-2 ring-inset ring-[#c9a227]/60" />
         </>
       )}
