@@ -14,7 +14,7 @@ Cold Landing is a strip of gray sand on the southwestern corner of the Moon Wild
 The shore is open, with grass and scattered trees, and a ship can see a long way into it. New arrivals are taken up the stream before dawn to a hollow under a stand of old fig trees. They wait there, without fire, until a guide has enough people for a column. The wait can last a month. The closed forest begins a day's walk inland, and on a still night the people in the hollow can hear it.
 
 > Everyone in the hollow leaves something for whoever comes next. We found a needle, half a cake of salt, and a game scratched on a flat stone with no rules to go with it. We made up some rules.
-> — Marrun Dessekan, net-weaver
+> — an escaped cooper, who waited there for twenty-three days in 3374 SD
 
 <!-- author-notes -->
 The Moon Road campaign (adv-the-moon-road), evenings 4, 5 and 10. The first group hides in the hollow from day 14 to day 42.
