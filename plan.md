@@ -1,0 +1,16 @@
+- bladewood: oak forest; camellia seeds gathered at the edge for Hamatsubaki oil
+- providence: road and river cross its south end; herons roost there in winter
+- myuta: marsh closed for herons; reeds torn loose by floods thatch Chita
+- okarisumaba (110): two streams from Thorum's side meet east of Noma; towns in order; big barges go no higher than Hamatsubaki
+- sunigama (45): cedar; wind-stunted outer trees go for fuel to Tatenuma, straight timber stands in the middle
+- blue-reach (50): Nitto to Miwatan takes a ship two flood tides, with a night at anchor between
+- slonari-bay (45): heavy goods reach Chita by ship from Kamikawa because the land track is long
+- kugotori (50): cattle have trodden the banks down, which is where Miwatan's silt comes from
+- kmokosiri (50): oak forest; deer leave for the grass in spring and return for the acorns
+- sunrise-mountains (150): the two crossings, the rivers on each side, loose eastern slopes that slide in rain
+- kiriki-tagama: three woods; crews waiting out weather use a spring
+- rippers-inlet (45): named for toothed fish that cut nets
+- fataku: clear river joined by a white one at Nakanonaka
+- perish-bay (60): two coves at the head, the southern one is the safe one
+- tirawasun (75): foreign goods go up to Kamiiso and on by track; the landslide has stopped the barges
+- yokani-cliffs (120): extent, the break at Owariasahi, soft stretch and hard stretch, fog
