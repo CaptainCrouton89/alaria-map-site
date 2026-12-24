@@ -61,7 +61,7 @@ Iypos exists because of geography. Every ship traveling between the Iron Sea and
 
 ### The Fishing Shore
 
-Peri Selir and Toilir are on the mainland, on sheltered coves along the northern shore of the Iron Sea, about 110 and 80 miles west of the city. They dry and salt their catch and send what they can spare across to Iypos's markets by boat. The arrangement is straightforward: Iypos pays the market price and asks for nothing else. The settlements answer to their own tides; Iypos is the only buyer who can move volume.
+Peri Selir and Toilir are on the mainland, on the northern shore of the Iron Sea, about 110 and 80 miles west of the city. Peri Selir is at the head of a long inlet, and Toilir is beside a headland. They dry and salt their catch and send what they can spare across to Iypos's markets by boat. After each spell of bad weather, Iypos agrees on a price for salt fish with the first boat to arrive and pays every later boat the same. It asks for nothing else. The settlements answer to their own tides; Iypos is the only buyer who can move volume.
 
 ### Military
 
@@ -93,3 +93,5 @@ Harbor Master Theodras navigates these pressures by being useful to everyone and
 - Iypos is painted on the western coast of Migos. The page used to say the southeastern coast.
 - Peri Selir and Toilir are painted on the mainland. The page used to put them on the western shore of Migos.
 - The channel south of the city is too shallow for loaded merchant ships, which is why they pass Tollgate (city-tollgate).
+- Iypos used to pay the market price. toilir.md has it agree on a price with the first boat after bad weather.
+- Peri Selir and Toilir used to be on sheltered coves. The map paints one at the head of an inlet and the other beside a headland.

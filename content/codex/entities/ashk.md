@@ -35,4 +35,4 @@ Orsino Varro, who speaks for the five captains, wants her board taken away and a
 Varro's captives have been in the hold since he arrived, and his food is running out. He means to sail within days, with or without an escort. Velkara is asking along the quay for people who can fight, and so is he.
 
 <!-- author-notes -->
-The city is on the coast because the painted map draws it there. The Ayashk Island page puts it on a central plateau.
+The city is on the coast because the painted map draws it there.

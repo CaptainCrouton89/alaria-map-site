@@ -16,7 +16,7 @@ The crumbling fortress of a pirate queen who made a bargain with the deep, and w
 
 #### The Pirate Queen
 
-Serisa was a naval warlord who controlled Donclik Sound three centuries ago. Her fleet dominated the waters between Aboyinzu and the South Sea, extracting tribute from every ship that passed. She built her palace on the northern islands to watch the sea lanes and to be close to the source of her power.
+Serisa was a naval warlord who controlled Donclik Sound three centuries ago. Her fleet dominated the waters between Aboyinzu and the South Sea, extracting tribute from every ship that passed. She built her palace at the northwestern end of the Donclik Peninsula to watch the sea lanes and to be close to the source of her power.
 
 That source wasn't her ships. It was something in the deep water.
 
@@ -34,7 +34,7 @@ It pulled the palace into the sea, killing everyone inside, and laid a curse on 
 
 #### The Ruins
 
-The palace didn't sink completely. The upper levels remain above water on the largest of the northern islands: crumbling towers, collapsed halls, and chambers open to the sky where roofs have fallen in. The architecture is maritime in style, built from sea-weathered stone with motifs of waves, ships, and tentacles worked into every surface.
+The palace didn't sink completely. The upper levels remain above water on the shore: crumbling towers, collapsed halls, and chambers open to the sky where roofs have fallen in. The architecture is maritime in style, built from sea-weathered stone with motifs of waves, ships, and tentacles worked into every surface.
 
 The lower levels are flooded. Seawater fills the basements, vaults, and dungeons, accessible only to those willing to dive. The kraken-matriarch is long dead; they don't live forever. But her spawn still nest in the submerged chambers. They remember the bargain. They're still waiting for payment.
 
@@ -49,7 +49,7 @@ Serisa's treasury was never recovered:
 
 #### What It Looks Like
 
-The islands are gray stone and black rock, permanently wet from spray and rain. Seabirds nest in every crevice, and their cries echo off the ruins constantly. The palace walls are thick with barnacles below the waterline and streaked with salt above it. Collapsed sections reveal the bones of the structure, massive stone blocks fitted together without mortar, still holding after centuries.
+This end of the peninsula is gray stone and black rock, permanently wet from spray and rain. Seabirds nest in every crevice, and their cries echo off the ruins constantly. The palace walls are thick with barnacles below the waterline and streaked with salt above it. Collapsed sections reveal the bones of the structure, massive stone blocks fitted together without mortar, still holding after centuries.
 
 The flooded levels are dark, cold, and silent except for the occasional shift of something large in the water. Bioluminescent algae provides faint light in some chambers. The walls are covered in carvings that become increasingly alien the deeper you go: Serisa's work above, something else's work below.
 
@@ -64,3 +64,6 @@ Serisa's Palace offers:
 - **The contract** that might break Donclik's Curse, if anyone can read it
 - **Treasure** worth dying for, assuming you can reach it and escape
 - **A time limit**: the curse means you can't spend long on the peninsula, so every expedition is a race against the clock
+
+<!-- author-notes -->
+- The palace used to be on islands north of the peninsula. The map paints it on the northwestern end of the peninsula, joined to the rest by land.

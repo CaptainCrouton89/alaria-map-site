@@ -2,7 +2,7 @@
 id: "1781"
 name: "Grendel Inlet"
 entityType: water
-blurb: "A shallow inlet extending south from Donclik Sound, separating the Donclik Peninsula from the Wanderlands mainland."
+blurb: "A shallow, dead-end inlet running south from Donclik Sound, between the Eshire Moors and the base of the Donclik Peninsula."
 coordinates: [333, 454]
 zoomLevel: 3
 tags: ["inlet", "geography", "water"]
@@ -10,11 +10,11 @@ sources: ["all_sections_formatted/Aboyinzu.md#L3309"]
 relations:
   - { rel: spatial, kind: within, target: "1754" }
 ---
-A shallow inlet extending south from Donclik Sound, separating the Donclik Peninsula from the Wanderlands mainland. Unlike the strategic straits found elsewhere in Alaria, Grendel Inlet is a dead-end waterway of little practical use.
+A shallow inlet extending south from Donclik Sound, between the Eshire Moors on the west and the base of the Donclik Peninsula on the east. Unlike the strategic straits found elsewhere in Alaria, Grendel Inlet is a dead-end waterway of little practical use.
 
 #### Geography
 
-The inlet cuts roughly thirty miles south from Donclik Sound before tapering into marshy shallows near Krinea Mikea. It's flanked by the Donclik Peninsula to the west (with its Argum Hills) and the mainland to the east (where the Karik Hills rise from the coast).
+The inlet cuts roughly 130 miles south from Donclik Sound before tapering into marshy shallows near Krinea Mikea. The Eshire Moors are on its western side. On the eastern side are the base of the Donclik Peninsula and the Karik Hills, which rise some miles behind the shore.
 
 The water is shallow throughout—rarely more than twenty feet deep, and often less. Sandbars shift with the tides, making navigation hazardous for anything larger than a rowboat. The bottom is silty and treacherous, prone to trapping anchors and hulls alike.
 
@@ -31,6 +31,10 @@ Occasionally, ships fleeing storms or pursuit duck into the inlet seeking shelte
 
 #### What It Looks Like
 
-Murky water between low, treeless shores. The coastline is a mix of rocky outcrops and mudflats, depending on the tide. Reeds and salt-grass grow along the waterline. The Karik Hills rise to the east, bare and wind-scoured. The Argum Hills are visible to the west across the water, equally bleak.
+Murky water between low, treeless shores. The coastline is a mix of rocky outcrops and mudflats, depending on the tide. Reeds and salt-grass grow along the waterline. The Karik Hills rise to the east, bare and wind-scoured. The Eshire Moors lie to the west across the water, equally bleak.
 
 The inlet is quiet. No fishing boats work these waters. No settlements dot the shore. Just empty coastline and the constant sound of wind and waves.
+
+<!-- author-notes -->
+- The Donclik Peninsula and its Argum Hills used to be on the western side. The map paints the Eshire Moors there, and the base of the peninsula and the Karik Hills on the east.
+- The inlet is painted about 130 miles long. The page used to say thirty.

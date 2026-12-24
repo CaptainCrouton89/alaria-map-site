@@ -28,7 +28,7 @@ The interior remains wild, unprofitable rather than forbidden. The terrain is st
 
 Shorolyn's southeastern edge comes close to Dern. Dernish loggers sometimes cross the open ground to work the forest's eastern slopes; Avalonian hunters sometimes pursue game into Dern. Neither kingdom makes an issue of minor incursions.
 
-The main road from Karahoroz to Dodi passes through a gap in the forest, following the easiest route between the kingdoms. Traffic is regular; Avalon and Dern maintain friendly relations, and trade benefits both.
+The road from Karahoroz ends at Yasyan. From there an unpaved trade track goes on to Dodi through a gap in the forest, following the easiest route between the kingdoms. Traffic is regular; Avalon and Dern maintain friendly relations, and trade benefits both.
 
 ### Settlements
 
@@ -49,3 +49,4 @@ See Avalon for broader context.
 - Extent, distance from Tarolin and the open ground before the Dern border were measured on the painted map. The page used to say the forest ran 100 miles, to the border itself, and began 50 miles from Tarolin.
 - Honor Creek runs along the northern edge, as on honor-creek.
 - Yasyan is painted inside the forest. "Taylilar" was a misspelling of Yaylilar.
+- The map paints the road from Karahoroz only as far as Yasyan, so the rest of the way to Dodi is an unpaved track. The page used to call it the main road.

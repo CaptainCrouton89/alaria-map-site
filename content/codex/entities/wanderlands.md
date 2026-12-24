@@ -38,7 +38,7 @@ The Wanderlands encompass several distinct zones:
 - **Donclik Sound**: Cursed waters that draw the unwary to drown
 - **Grendel Inlet**: A shallow, useless waterway running inland from Donclik Sound, between the Eshire Moors on the west and the base of the peninsula on the east
 - **The Troughs**: Tidal gorges at the western tip of the Eshire Moors, rich with shipwreck salvage
-- **Serisa's Palace**: Ruins of a pirate queen's fortress on the northern islands, guarded by kraken spawn
+- **Serisa's Palace**: Ruins of a pirate queen's fortress at the northwestern end of the Donclik Peninsula, guarded by kraken spawn
 
 **The Moors and Hills:**
 - **Eshire Moors**: Boggy moorland along the western mainland
@@ -128,3 +128,4 @@ Dragon's Gate offers:
 <!-- author-notes -->
 - The Wanderlands used to be a peninsula running south into the South Sea, with Central Aboyinzu to the north. The map has the South Sea on the north and the Thundering Mountains on the south.
 - The Troughs used to be on the Donclik Peninsula, and the Snakefoot Hills south of Grendenheim. The map paints the Troughs at the western tip of the Eshire Moors and the hills to the west of Grendenheim.
+- Serisa's Palace used to be on northern islands. The map paints it on the northwestern end of the Donclik Peninsula, joined to the rest by land.

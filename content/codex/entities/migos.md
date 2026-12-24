@@ -31,7 +31,7 @@ Everything that matters on Migos happens at Iypos, on the western coast, where t
 
 #### The fishing shore
 
-Iypos is the only town on Migos. The two fishing settlements that supply it, Peri Selir and Toilir, are on the mainland to the west, on sheltered coves along the northern shore of the Iron Sea. They dry and salt their catch and send what they can spare across to Iypos's markets by boat. Neither is large. Neither answers to much beyond its own tides and the price Iypos pays for fish.
+Iypos is the only town on Migos. The two fishing settlements that supply it are on the mainland to the west, along the northern shore of the Iron Sea. Peri Selir is at the head of a long inlet, and Toilir is beside a headland. They dry and salt their catch and send what they can spare across to Iypos's markets by boat. Neither is large. Neither answers to much beyond its own tides and the price Iypos pays for fish.
 
 #### Why no one holds it
 
@@ -41,3 +41,4 @@ Migos stays independent for unremarkable reasons. The harbor is valuable but sin
 - Migos is painted about 120 miles long and 60 across, with Iypos on its western coast. The page used to call it small, allow a day to cross it, and put Iypos on the southeastern coast.
 - Peri Selir and Toilir are painted on the mainland. The page used to put them on the island's western coast.
 - The water off the southern end is too shallow for loaded merchant ships (city-tollgate).
+- The two fishing settlements used to be on sheltered coves. The map paints one at the head of an inlet and the other beside a headland.

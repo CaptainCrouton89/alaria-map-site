@@ -8,7 +8,7 @@ weight: standard
 atmosphere: dangerous
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "it sways its banner-blades to the gaeic pulse so the stand reads as wind-moved reed rather than a watching thing" }
-  - { rel: culture, kind: originatedIn, target: "171", note: "Hana Mosa's open marsh margins grow the broad banner-reed it mimics, giving it cover among real stands" }
+  - { rel: culture, kind: originatedIn, target: "171", note: "the flooded clearings of Hana Mosa, a wet woodland, grow the broad banner-reed it mimics, giving it cover among real stands" }
 role: skirmisher
 statblocks:
   - { id: murkflag-dnd5e-standard, system: dnd5e, label: "Standard", cr: 4 }
@@ -27,14 +27,14 @@ A murkflag sets up where the grazers come, which means it sets up where the mars
 ### Hooks
 *The reeds that move at night.* A reed-cutter who knows his patch swears a particular stand has shifted three bends downstream over a month, against the current, and his apprentice will not work that water anymore. He is right about the stand and wrong about it being one stand; a murkflag has been sliding down his cutting-ground taking the coots he flushes.
 
-*The honor guard's wet crossing.* A wedding party fording a marsh causeway at Hana Mosa loses the bride's standard-bearer at the bank, pulled cut and screaming into the reeds while everyone assumed she had simply slipped. The banner-reeds she fell into are still there, or seem to be, and the party will not cross back until someone proves which stand is the thing that took her.
+*The honor guard's wet crossing.* A wedding party crossing a flooded causeway in the wet woodland of Hana Mosa loses the bride's standard-bearer at the bank, pulled cut and screaming into the reeds while everyone assumed she had simply slipped. The banner-reeds she fell into are still there, or seem to be, and the party will not cross back until someone proves which stand is the thing that took her.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
 WHAT IT IS / NICHE — CR 4 skirmisher in the W15 swamp plant cluster: a predatory mimic-plant that ambushes from a false reed-stand, lashes-and-drags, then relocates. Skirmisher is the literal profile: its whole tactic is hit-and-reposition (Reed-shift trait moves it after a strike), distinguishing it mechanically from the rooted soldier (drownsedge) and the rooted-spiker needlereed. Live levers: a predator that "moves at night" against the current (a locatable, deniable killer), and a creature that hides among the real thing so the party must identify which stand is lethal. No residue section — its leavings sink and feed the bench-cleaners (stated in the food-web), an ordinary sinking, no findable remnant of its own.
 
-CANON. attunedTo magic-gaeic-melodies (wave-primary) — it sways its blades on the gaeic pulse precisely so the stand reads as wind-moved reed; the song serves the camouflage, a NEW angle (mimicry-by-entrainment) distinct from the seed-singers and from B1/B2's passive hums. originatedIn "171" Hana Mosa (verified pin, Bloatloam/Needlereed's marsh) — the open margins grow the broad banner-reed it mimics.
+CANON. attunedTo magic-gaeic-melodies (wave-primary) — it sways its blades on the gaeic pulse precisely so the stand reads as wind-moved reed; the song serves the camouflage, a NEW angle (mimicry-by-entrainment) distinct from the seed-singers and from B1/B2's passive hums. originatedIn "171" Hana Mosa (verified pin, Bloatloam/Needlereed's wet woodland) — its flooded clearings grow the broad banner-reed it mimics.
 
 FOOD-WEB (within-batch + existing). Mid predator: hunts grazers drawn by quagfrond (B1); competes directly with needlereed (existing) for the grazer lanes; its escaped-cut prey feed marshbog (existing); its leavings feed drownsedge (B2) and mire-silt swarms. Named in prose.
 
@@ -45,3 +45,5 @@ EDGE: attunedTo magic-gaeic-melodies, originatedIn 171 — two outward, one dire
 VOICE: definitional opening, burstiness, straight quotes, no boldface, no "not X but Y", no rule-of-three, no differentiation header.
 
 ROLE/STATBLOCK: role skirmisher; murkflag-dnd5e-standard, CR 4. SRD analog: assassin vine / awakened-shrub mimic chassis scaled to CR 4 with a disengage-style reposition, reflavored to a banner-reed mimic.
+
+FACTS CHANGED: the map paints Hana Mosa (171) as a forest, so its ground is wet woodland. The page used to call it open marsh.

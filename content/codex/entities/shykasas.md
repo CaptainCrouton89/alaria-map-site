@@ -39,5 +39,5 @@ The Alekroin do not participate in the Shacklands slave trade. They have no inte
 **Arinsal** — A central town in the archipelago's interior, notable for its extensive aquaculture pools where the Alekroin cultivate shellfish and certain medicinal plants.
 
 <!-- author-notes -->
-- Erez used to stand near the mouth of Soso Mari. The map paints it on a separate island about 65 miles west of the Sosa Mari lettering, which is on land.
+- Erez used to stand near the mouth of Sosa Mari, as if that were a river. The map paints it on a separate island about 65 miles west of the Sosa Mari lettering, which is on land.
 - The southern land is spelled Sosa Mari, as painted. The page used to say Soso Mari.

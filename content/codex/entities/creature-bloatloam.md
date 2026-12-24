@@ -8,7 +8,7 @@ weight: standard
 atmosphere: cursed
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "its vent timing aligns with the same damp rhythm the gaeic source repeats in long pools" }
-  - { rel: culture, kind: originatedIn, target: "171", note: "Hana Mosa margins host loose loam columns where these plants can build vent pressure for repeated barrages" }
+  - { rel: culture, kind: originatedIn, target: "171", note: "the wet woodland of Hana Mosa has loose loam banks where these plants can build vent pressure for repeated barrages; others grow in Snakemarsh" }
 role: artillery
 statblocks:
   - { id: bloatloam-dnd5e-standard, system: dnd5e, label: "Standard", cr: 6 }
@@ -18,7 +18,7 @@ review:
 ---
 Bloatloam is a living gun of bog and root that can sit for weeks as a hump, then crack itself open and throw a choking cloud through every side channel at once.
 
-The body is built like a shallow dome of packed mud. In still air it reads as a hard bank of clay, and even a trained rider can miss it in dusk. It spends most of the day drawing in rot gas and channel-water then spitting it when prey lines are close enough.
+The body is built like a shallow dome of packed mud. In still air it reads as a hard bank of clay, and even a trained rider can miss it in dusk. It spends most of the day drawing in rot gas and channel-water then spitting it when prey lines are close enough. Bloatloams grow in the flooded ground of Hana Mosa, a wet woodland in eastern Avalon, and along the channels of Snakemarsh.
 
 ### The venting beat
 The burst pattern is blunt: a slow inhale under the mud, then a hard anchor shift before eruption. A bloatloam will vent a scouting puff, hold if pressure is wrong, then answer any chase with a full cloud. Anything caught in the center is slow and loud from poisoned lungs, which is good for a swamp that wins by forcing movement at the wrong speed.
@@ -42,3 +42,4 @@ GM answers:
 - DEDUP (required): clear difference from Blastspore (rooted fungal thrower); this creature shifts location, stores gas in loam mounds, and is loam/plant architecture with anchoring pressure as the main mechanic. Fungus is only part of the rot-vent ecology; the combat profile is mobile artillery rather than single-shot turret.
 - EDGE + VOICE: one `originatedIn` edge and one `attunedTo` edge, no plane-level shortcut. Voice-gate sweep found no forbidden contrast phrase.
 - NAME: "Bloatloam" = bloat (swollen with fermenting gas) + reserved head `-loam`. Grep-clean coined name; `-loam` head corpus count is 2 (Underloam + Bloatloam), legal under the ≤2 cap and ≤1 within this batch.
+- FACTS CHANGED: the map paints Hana Mosa (171) as a forest, so its ground is wet woodland. Snakemarsh (343) is a second home, because creature-sinkclay lives beside bloatloams there.

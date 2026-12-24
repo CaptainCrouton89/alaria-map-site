@@ -2,7 +2,7 @@
 id: "1799"
 name: "The Troughs"
 entityType: wilderness
-blurb: "A network of deep gorges cutting through the western Wanderlands peninsula, connecting to the sea and flooding violently with each high tide."
+blurb: "A network of deep gorges cutting through the western tip of the Eshire Moors, connecting to the sea and flooding violently with each high tide."
 coordinates: [308, 452]
 zoomLevel: 5
 tags: ["canyons", "geography", "tidal", "dangerous", "treasure"]
@@ -10,11 +10,11 @@ sources: ["all_sections_formatted/Aboyinzu.md#L3451"]
 relations:
   - { rel: spatial, kind: within, target: "1754" }
 ---
-A network of deep gorges cutting through the western Wanderlands peninsula, connecting to the sea and flooding violently with each high tide.
+A network of deep gorges cutting through the western tip of the Eshire Moors, across Donclik Sound from the Donclik Peninsula. They connect to the sea and flood violently with each high tide.
 
 #### Tidal Gorges
 
-The Troughs are narrow canyons—some barely twenty feet wide, others spanning a hundred—carved into the peninsula's rocky western edge. At low tide, they're explorable: winding stone corridors with exposed cave systems, tidal pools, and whatever the South Sea has deposited over centuries. At high tide, they become death traps. Walls of seawater rush through the narrow channels with enough force to pulverize anything caught inside.
+The Troughs are narrow canyons—some barely twenty feet wide, others spanning a hundred—carved into the rocky western edge of the moors. At low tide, they're explorable: winding stone corridors with exposed cave systems, tidal pools, and whatever the South Sea has deposited over centuries. At high tide, they become death traps. Walls of seawater rush through the narrow channels with enough force to pulverize anything caught inside.
 
 The tide tables are life-or-death knowledge here. Experienced scavengers carry watermarked staffs showing safe depths, and they *never* venture deeper than a six-hour round trip allows. The unwary have roughly fifteen minutes between "water's rising" and "water's here."
 
@@ -50,3 +50,6 @@ The Troughs offer:
 - **Creatures** that wash in from the South Sea—or that have made the flooded caves their home
 - **Access routes** to deeper cave systems that may connect to other underground locations
 - **A scavenger community** with its own politics, rivalries, and information to trade
+
+<!-- author-notes -->
+- The Troughs used to be on a peninsula. The map paints them at the western tip of the Eshire Moors.

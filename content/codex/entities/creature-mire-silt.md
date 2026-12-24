@@ -9,7 +9,7 @@ weight: minor
 atmosphere: cursed
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "the rot-mat drifts only where the gaeic rhythm lingers in heat-saturated mire" }
-  - { rel: culture, kind: originatedIn, target: "47", note: "Blisterswamp keeps channels long enough wet for black channels to knit into a moving swarm" }
+  - { rel: culture, kind: originatedIn, target: "47", note: "Blisterswamp keeps channels long enough wet for black channels to knit into a moving swarm; it also lives in the warm channels of Snakemarsh" }
 role: minion
 statblocks:
   - { id: mire-silt-dnd5e-standard, system: dnd5e, label: "Standard", cr: 0.25 }
@@ -17,7 +17,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A mire-silt is a living mat of larvae bound up in mud and channel-rot, always hungry for a body that can no longer run. It moves like a thought in the mud: suddenly on the ridge where you will set your heel, suddenly gone from where it lay, black paste still steaming where it left.
+A mire-silt is a living mat of larvae bound up in mud and channel-rot, always hungry for a body that can no longer run. It moves like a thought in the mud: suddenly on the ridge where you will set your heel, suddenly gone from where it lay, black paste still steaming where it left. Mire-silts live in Blisterswamp and in the warm, slow channels of Snakemarsh.
 
 ### Reading the rot
 Where a mire-silt gathers, the mud has already begun choosing between water and flesh. It collects thickest where swamp heat and decay overlap, then slides off the moment a fresh corpse lands somewhere new in the channel. It builds no trap and lands no surprise bite of its own. What it offers instead is testimony: a mire-silt marks, exactly, where some other creature failed to leave the channel cleanly, so a party that learns to read the black mats reads the swamp's recent dead.
@@ -38,3 +38,4 @@ GM answers:
 - FOOD-WEB: named links to Needlereed, Marshbog, Bloatloam, and Sinkclay satisfy the batch internal chain, and to an existing food sink through feeding on remains and attracting larger scavengers.
 - DEDUP (required): Distinct from Weepsilt, which is a cave scab and predatory ooze; from Straybog and Lullmire, which are drowning traps through deception. Mire-silt only grows after death and has no standstill mirror or water-plane control.
 - EDGE + VOICE: one `originatedIn` to 47 and one `attunedTo` edge, with no extra invented plane links. Voice-gate sweep was applied during prose pass and did not find forbidden contrast clauses.
+- FACTS CHANGED: Snakemarsh (343) is a second home, because creature-sinkclay lives among mire-silts there.
