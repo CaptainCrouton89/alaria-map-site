@@ -41,11 +41,11 @@ The grimoire attracts the most scholarly interest. Pre-Consumption Theoron was k
 
 ### The Krell Behavior
 
-What makes the Tomb of Theoron unique: the Krell pay attention to it.
+The Krell ignore most of the ruins in their territory, but they pay attention to the Tomb of Theoron.
 
 Worker patrols circle the complex's perimeter in regular, organized circuits that continue day and night, unlike the random scouting typical elsewhere. They don't approach the entrance. They don't attempt to excavate. They simply... watch.
 
-This behavior has continued for as long as observers have monitored the site. The Krell show no such interest in any other ruin within their territory.
+This behavior has continued for as long as observers have monitored the site. The only other ruin known to draw such interest is Jaipon, about eighty miles to the northwest, where Krell circle the old city walls, examine the stones, and stay outside.
 
 Theories include:
 
@@ -88,3 +88,4 @@ Possible answers: Why do Krell workers circle the Tomb of Theoron?
 The Crown of Binding is still working. Theoron III lies in the vault as an undead king and orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
 The Krell are keeping something in. A queen lost a whole column of workers in the tomb during the Consumption, and they came back out dead and walking. The patrols kill whatever emerges, and they have stopped it from reaching a hive.
 The stone that repels them runs through the tomb's northern wall. A queen has ordered the workers to find a gap in it, and they walk the edge of the painful ground every day to test whether it has moved.
+- The Krell also patrol the walls of Jaipon (jaipon, krell-lands), so the tomb is one of two such ruins.

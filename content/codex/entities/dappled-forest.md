@@ -2,14 +2,14 @@
 id: "91"
 name: "Dappled Forest"
 entityType: wilderness
-blurb: "A forest within Thorum."
+blurb: "A forest in southwestern Shyona, just outside the northwestern border of Thorum."
 coordinates: [541, 229]
 zoomLevel: 4
 tags: ["forest", "geography"]
 sources: ["all_sections_formatted/Ve.md#L801"]
 relations:
-  - { rel: spatial, kind: within, target: "359" }
+  - { rel: spatial, kind: within, target: "338" }
 ---
-A forest within Thorum.
+A forest in southwestern Shyona, just outside the northwestern border of Thorum.
 
 TODO

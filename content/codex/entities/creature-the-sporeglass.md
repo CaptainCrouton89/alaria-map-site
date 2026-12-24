@@ -24,7 +24,7 @@ The species hold each other in a working tension. Tanglefens running a wet chann
 
 *The ruined lane.* A river caravan takes a new lane through a collapsed clay cut, expecting a shorter trip. The first burst catches one ox, then a horse and a rider together, and by the time anyone understands the lane it is too fouled to read a way back out.
 
-*The shrine fog.* A priest-warden insists the cliff fog is a blessing and keeps a shrine lamp burning in the Snakemarsh chapel. The chapel survives because the Sporeglass cannot see the lamp and the lamp cannot see the vent, and each side blames the other when a family is found with eyes swollen shut and no mark on the skin.
+*The shrine fog.* On the edge of Snakemarsh, the grandmother of a marsh-dweller family insists the cliff fog is a blessing from the old gods and keeps a shrine lamp burning on the platform nearest the cliff. The lamp has never drawn the Sporeglass, because its light does not reach the vent, and she takes that as proof. Then three of her grandchildren are found with their eyes swollen shut and no mark on the skin. Her sons want to move the platforms, and she blames them for letting the lamp go out.
 
 *The quiet harvest.* A pair of dyers learn that spent Sporeglass film makes a fixative no other trade can match, and they have been creeping in at dawn to scrape it before the sacs refill. They want a guide who can read the recharge rhythm. They have not told that guide how the last two scrapers died.
 
@@ -46,3 +46,4 @@ STRUCTURE. Two-paragraph opening body and 4 hooks — the highest hook count in 
 STAT BLOCK (the-sporeglass-dnd5e-standard, CR 4, PB +3). Medium beast, AC 14, hp 44 = 8d8 + 8, Str 14 / Dex 18. Vent Reflex rewritten as a concrete reaction with a defined effect.
 
 VOICE: definitional opener, no boldface, no banned antithesis, escalating-but-asymmetric caravan line, 4 hooks with varied framing.
+- Snakemarsh has only scattered family groups (snakemarsh), so the chapel and its priest-warden are now a family shrine and the grandmother who tends it.
