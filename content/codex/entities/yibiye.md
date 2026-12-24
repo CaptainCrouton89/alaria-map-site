@@ -24,7 +24,7 @@ Yibiye stands on an island at the northern edge of the Free Isles. The island is
 
 The buildings are practical, with stone walls, iron fittings, and narrow windows that double as arrow slits. Visitors who have seen the marble of Kokotintin or the gilded domes of Mpehi find Yibiye gloomy. Even in the wealthiest districts, the palazzos are designed to withstand a siege. Gardens grow on the rooftops, watered by ancient aqueducts, and underground cisterns hold enough water to last for years.
 
-The city lies close to the Bay of Merchants, which makes it a valuable place to hold, and it has been attacked more often than any other city in the Free Isles. The nearby Massacre Hills are named for the soldiers who died there, among them an invasion army from Kyagos that landed three centuries ago. Yibiye has never fallen. It owes that partly to the statues in the harbor and partly to the Torvachi, who never lose track of an old enemy.
+The city lies close to the Bay of Merchants, which makes it a valuable place to hold, and it has been attacked more often than any other city in the Free Isles. The nearby Massacre Hills take their name from a battle three centuries ago. When an invasion fleet from Kyagos landed there, the Torvachi met it on shore and fifteen thousand soldiers died. Yibiye has never fallen. It owes that partly to the statues in the harbor and partly to the Torvachi, who never lose track of an old enemy.
 
 ### The Gates of Yibiye
 

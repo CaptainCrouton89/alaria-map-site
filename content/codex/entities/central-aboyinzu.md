@@ -40,7 +40,7 @@ The Frogsong River flows through Kidwood, farther east in the Elder Wilds. Its f
 
 ### States and territories
 
-Chaal Nazzerox, the massive state in the north, is also counted as part of Terrenia. Grustos and Qintas are eastern states near the Crystal Mountains. Kadroka holds territory in the south, where a paralyzed dragon named Melekas rules it. In southeastern Central Aboyinzu, Chechol extends west and south of the Deadloop and lies northwest of Dalizi. The forest of Korgül in the west is home to satyr.
+Chaal Nazzerox, the massive state in the north, is also counted as part of Terrenia. Grustos and Qintas lie to the north near the northeastern end of the Crystal Mountains. Kadroka holds territory in the south, where a paralyzed dragon named Melekas rules it. In southeastern Central Aboyinzu, Chechol extends west and south of the Deadloop and lies northwest of Dalizi. The forest of Korgül in the west is home to satyr.
 
 ### Cowardly Mountains
 

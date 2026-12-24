@@ -18,7 +18,7 @@ review:
   action: keep
   notes: "12k for Crimson Coast with Klevnaf/Istora/Tangiern three-state civil war context. Good internal conflict structure. History of elven civil war and river-based haunting lore is well integrated."
 ---
-The Crimson Coast is named for centuries of bloodshed. It lies south of the Dragon's Spine mountains, on the southwestern tip of Aboyinzu, and three states share it. Klevnaf and Istora are the two halves of a Winter Elf kingdom that split when its king was murdered, and they are still at war over his throne. Tangiern, the human kingdom to the west, stays out of it. The dead of the elven war have tainted several of the region's rivers and lakes. The taint in Murder Creek is spreading.
+The Crimson Coast is named for centuries of bloodshed. It lies south of the Dragon's Spine mountains, on the southwestern tip of Aboyinzu, and three states share it. Klevnaf and Istora are the two halves of a Winter Elf kingdom that split when its king was murdered, and they are still at war over his throne. Tangiern, the human kingdom to the west, stays out of it. Soldiers from the first years of the war still walk along the River of Wights. In Klevnaf the visions that once came to people who drank from Murder Creek have begun to reach the nearby wells.
 
 ### Geography
 
@@ -48,7 +48,7 @@ Tangiern does keep a garrison on the Suftos frontier to stop raiders. King Halva
 
 ### The haunting spreads beyond Murder Creek
 
-Murder Creek was haunted long before the war. Anyone who drinks from it sees a king being murdered. Now wells near the creek are turning dark, and people who live nearby are having visions too. They call it a curse. Those who die violently leave a residue in the water, and the fighting adds to it faster than the creek can carry it away.
+Murder Creek was haunted long before the war. Anyone who drinks from it sees a king being murdered. Now wells near the creek are turning dark, and people who live nearby are having visions too. They call it a curse. A killing leaves an echo where it happened. Every year the fighting adds more echoes along the creek, and every year people farther downstream see the killings.
 
 ### Trouble in the mountains
 
@@ -94,7 +94,7 @@ The trees of Klevnaf's sacred forest have silver bark, pale as bone, and the elv
 
 <!-- author-notes -->
 Facts changed in the prose pass, each to match another page:
-- Murder Creek: the old text said "something is using the old curse for new purposes." That contradicts the locked cause in murder-creek.md and aboyinzu.md (shadow-residue of the violently dead, accumulating from the war, with no agent behind it). The page now gives the war as the cause.
+- Murder Creek: the visions are echoes of killings at the creek, dating back to Ghy's murder. The war keeps adding to them, which is why the visions spread. No dead rise here.
 - Dragon's Spine: "impassable" became "few people cross it." The Tangier crossed it (tangiern.md) and the Hulry Hills herders watch its passes (hulry-hills.md).
 - River of Wights: "flows from haunted sources" became "haunted along its upper reaches." The Hulry Hills streams that feed it are clean (hulry-hills.md).
 - Thraken Lake: "technically in the Dragon's Spine Coast region" became "on the boundary," following thraken-lake.md, which is within Istora.

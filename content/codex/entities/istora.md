@@ -21,7 +21,7 @@ Istora is the eastern half of the Winter Elf kingdom that broke in two when Isto
 
 #### Geography
 
-Istora holds the eastern Crimson Coast. The contested Suftos Hills wall it off from Klevnaf to the west, Thraken Lake marks where its highlands give out toward the Dragon's Spine Coast in the east, and the Void closes it to the south. Almost everything that matters here sits on water. Settlements line the Sova Chyda, the sacred Winterwood straddles its middle reaches, and the northern uplands climb to the Dragon's Spine, which separates Istora from the Hag Hills. There is little flat ground and less of it is safe, so the river does the work of a road and a wall both.
+Istora holds the eastern Crimson Coast. To the west, the border with Klevnaf runs through the woods between Tuur and Svedlind. Thraken Lake lies in the northeastern highlands toward the Dragon's Spine Coast, and the Void closes the kingdom to the south. Almost everything that matters here sits on water. Settlements line the Sova Chyda, the sacred Winterwood straddles its middle reaches, and the northern uplands climb to the Dragon's Spine, which separates Istora from the Hag Hills. There is little flat ground and less of it is safe, so the river does the work of a road and a wall both.
 
 #### Economy
 
@@ -58,19 +58,19 @@ Outsiders say the Istori have turned nasty since the kingdom broke. They are not
 
 Istora fields something near a thousand trained soldiers, a little larger than Klevnaf's force, which its greater population and steadier supply can just about sustain. Its strength is equipment and drill. The open eastern roads keep weapons and armor coming. Recruits learn to fight at Bejakørn, far from the front, and the muster grounds outside Tuur turn out disciplined ranks.
 
-The weakness is the ground. To reach Klevnaf, Istora's soldiers have to climb west into the Suftos Hills and into defenses prepared to meet them. Neither kingdom can push hard into the other's country, so the war has set into a stalemate that bleeds both slowly rather than ending either.
+The weakness is the ground. On the forest roads west of Tuur, Klevnaf's soldiers can ambush a column before it has room to form ranks. Small parties of Istora's rangers can slip through to the Suftos Hills. An army would have to keep its supply road open all the way back to Tuur. Neither kingdom can push hard into the other's country, so the war has set into a stalemate that bleeds both slowly rather than ending either.
 
 ##### The Palace of Seasons
 
-Lamenrae's seat at Tuur, raised over centuries to house the monarchy through the summer months while the court wintered in what is now Klevnaf-held country. Four wings answer to the four quarters of the year, each with its own stone and its own gardens. The Winter Wing was never finished. Work stopped the year the kingdom split, and the scaffolding still stands against it, weathering, a half-built monument to the season the realm lost.
+Lamenrae's seat at Tuur, raised over centuries to house the monarchy through the summer months while the court wintered in what is now Klevnaf-held country. The builders planned a wing for each season, each with its own stone and its own gardens. The Winter Wing was never finished. Work stopped the year the kingdom split, and the scaffolding still stands against it, weathering, a half-built monument to the season the realm lost.
 
 ##### The Coronation Grove
 
-A clearing in the Winterwood where Lamenrae had herself crowned, breaking the custom that demanded the rite take place in the ancestral capital that Klevnaf now holds. Her loyalists keep it as a pilgrimage site, a place to stand where their queen took power without anyone's leave. What the grove is, and why her choosing it galled the traditionalists, the Winterwood keeps.
+A clearing in the Winterwood where Lamenrae had herself crowned, breaking the custom that demanded the rite take place in the ancestral capital that Klevnaf now holds. Her loyalists keep it as a pilgrimage site, a place to stand where their queen took power without anyone's leave. She chose the grove to claim the ancestors' blessing. To the traditionalists she had summoned the dead to witness her breaking their own law.
 
 ##### The Shrine of Reflections
 
-A temple on the bank of the Sova Chyda where elves come to sit with the river's clear water and let it still them. It predates the split, and its tradition of meditation and prophecy is old enough that Velorin the mythographer is said to have studied here before the Lost Ages closed over her. Since the war began, its priests report darker water. They describe death and fire, and a figure standing in the mist who might be Ghy, or might be Istor XXVI, or might be someone not yet dead.
+A temple on the bank of the Sova Chyda where elves come to sit with the river's clear water and let it still them. It predates the split, and its tradition of meditation and prophecy is old enough that Velorin the mythographer is said to have studied here before the Lost Ages closed over her. Since the war began, the priests have seen darker visions in the clear water. They describe death and fire, and a figure standing in the mist who might be Ghy, or might be Istor XXVI, or might be someone not yet dead.
 
 <!-- author-notes -->
 Killer of Istor XXVI (Fork D, GM-knowable, never public): Istor was killed by Lamenrae's own faction, by
@@ -98,6 +98,6 @@ Edges authored on this file: ruledBy person-lamenrae (reverse surfaces her ruler
 inhabitedBy race-elf-istori and within 2368 kept. Amrela named in prose only (memberOf 2420 already on her
 entity); no kinship edge kind exists for the Lamenrae/Taoinor/Istor relations, kept in prose.
 
-- The Hag Hills are to the north, as painted. The page put them in the southern uplands. Taoinor is Lamenrae's great-uncle.
+- The Hag Hills lie northeast of Tuur, beyond the Dragon's Spine. The page put them in the southern uplands. Taoinor is Lamenrae's great-uncle.
 - The Sova Chyda comes from the mountains around Thraken Lake. The page used to start it in the Suftos Hills.
 - Aelrein counts barges going down to the coast. She used to count carts going west, where the roads are closed.

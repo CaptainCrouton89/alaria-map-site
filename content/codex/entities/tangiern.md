@@ -2,7 +2,7 @@
 id: "2443"
 name: "Tangiern"
 entityType: region
-blurb: "A human kingdom of the Void coast, jarl-ruled and forest-backed, whose people give their dead to the open ocean and never to the ground."
+blurb: "A human kingdom of the Void coast, ruled by jarls, where families race to give their dead to the sea on the ebb tide."
 coordinates: [321, 559]
 zoomLevel: 3
 tags: ["state", "nation", "human"]
@@ -21,15 +21,15 @@ Tangiern is the largest state on the Crimson Coast by territory, and the only on
 
 ### The coast and the forest
 
-Tangiern holds the western two-thirds of the Crimson Coast. The Dragon's Spine walls it off to the north, the elven realms of Klevnaf and Istora press against its eastern march, and the Void runs unbroken along the whole southern shore. Most of the kingdom is the Fragenstor Mielthøn, the dark conifer forest the Tangier call the Forest of a Thousand Thoughts. Settlement clings to the river valleys and the coastal fringe; the deep interior is left to itself, and the people prefer it that way.
+Tangiern holds the western two-thirds of the Crimson Coast. The Dragon's Spine walls it off to the north, Klevnaf lies on its eastern march, where rangers from both elven kingdoms fight over the Suftos Hills, and the Void runs unbroken along the whole southern shore. Most of the kingdom is the Fragenstor Mielthøn, the dark conifer forest the Tangier call the Forest of a Thousand Thoughts. Settlement clings to the river valleys and the coastal fringe; the deep interior is left to itself, and the people prefer it that way.
 
 Two rivers carry the country down to the sea. The Rabbit River runs through the heartland past the capital at Nøsen, and the Magrask falls cold and fast out of the northern mountains. In the northwest stand the older woods, Hilda's Forest and the ruins of Hildaneir, which the Tangier avoid for reasons their grandparents could not name, alongside the Pools of Tragedy, dark lakes no one drinks from twice. The coast itself is poor ground for a seafaring people: rocky, fogbound, and treacherous, with few harbors worth the word. The Tangier have made the sea sacred anyway, because the sea is where they send their dead.
 
 ### Giving the dead to the Void
 
-The Tangier give their dead to the open ocean, and to nothing else. A body must never go into the ground, and above all it must never go into still inland water. On this the whole country agrees, jarl and forester and fisher alike, with a unanimity the Tangier manage on almost nothing else.
+The faith of the ebb requires the Tangier to give their dead to the open ocean. To bury a body is a disgrace. To leave one in still inland water is worse. Nearly every family in the kingdom keeps the rule when it can.
 
-The reasoning comes from the inland waters that run wrong. The Tangier point to Murder Creek, over the elven border to the east, and to the River of Wights and the Pools of Tragedy in the northwest. All three hold the violently dead and give them back, and the Tangier draw a straight line from that. A body left in still water leaves something of itself behind, they say, and what it leaves rises. The Void does not hold. Its tide runs outward past the edge of the world, and a body carried far enough out on the ebb is taken apart and cannot come back to trouble the living. So the dead go out on the falling tide, never the rising one.
+The Tangier point to Murder Creek, over the elven border to the east, where people who drink the water see a king die. In the northwest, bodies rise from the River of Wights and the Pools of Tragedy. To the Tangier these are warnings against the same mistake. Leave a body in inland water, they say, and the water will give you back some part of the dead. They believe the ebb of the Void carries the body past the edge of the world, beyond all chance of return. So the dead go out on the falling tide, never the rising one.
 
 The funeral fleet is a civic office, not a private grief. Every coastal town keeps death-boats used for no other purpose, and an inland death sets off a quiet race: the body must reach the coast and catch the next ebb before it turns. On the appointed tide it is rowed out past the last headland and given to deep water, where the current pulls it outward rather than back. A body that has turned will not be carried. The fleet will not foul the road out with rot, and the family that brings one is sent home to do the thing no Tangier wants to do, which is dig.
 
@@ -42,7 +42,7 @@ What the Tangier truly fear is a death far up the Rabbit or the Magrask in deep 
 
 Tangiern lives on timber, fur, and the Void trade. The Fragenstor yields lumber faster than any single market can take it, and Tangier ships carry worked wood and trapped fur around the shores of the Void to ports the inland kingdoms have never charted. Hunting and trapping feed the same fleets; Tangier furs are good enough that buyers tolerate the long, cold crossing to get them. Farming barely figures. The season is short, the soil is sour with centuries of pine needles, and cleared ground reverts to forest inside a generation unless it is fought for. Most food is hunted or shipped in.
 
-The capital, Nøsen, sits at the Rabbit's junction and still smells of the logging camp it grew from. Tirenthar, at the river's mouth, is the kingdom's chief port despite a coast that fights every hull that uses it. Frostrien holds the eastern road and the garrison that watches the elven march. The smaller towns are sawmills and waystations strung along the rivers, feeding timber down to the coast and the dead down with it.
+The capital, Nøsen, sits at the Rabbit's junction and still smells of the logging camp it grew from. Tirenthar, on the lower Rabbit about thirty miles inland, is the kingdom's chief port despite a coast that fights every hull that uses it. Frostrien holds the eastern road and the garrison that watches the elven march. The smaller towns are sawmills and waystations strung along the rivers, feeding timber down to the coast and the dead down with it.
 
 ### The king and his jarls
 
@@ -61,25 +61,9 @@ side nor covets elven land (the "schemer eyeing elven territory" reading is reje
 boldface and bullet lists from the prior AI stub; folded the duplicated Hildaneir subsection into a
 one-line cross-reference (Hildaneir has its own entity).
 
-SEA-BURIAL — folk belief vs reality (the withheld truth, GM-knowable). Public prose gives the Tangier
-conviction: still inland water holds a corpse's residue and feeds the haunting; the Void's ebb tide
-disperses a body past the edge of the world so it cannot return. The real mechanism (world-systems-
-invariants.md: three-strand death) is that the shadow strand goes to Malstaris regardless of where the
-body lies. Sea-burial is not magic and changes nothing cosmological. What it genuinely does is keep the
-violently dead OUT of the inhabited inland watersheds, so it really does reduce LOCAL shadow-residue
-accumulation in the rivers the Tangier drink from and live beside. The practice works, for a mundane
-reason, not the cosmological one they believe. This is the thematic INVERSE of the elven river-haunting
-(Murder Creek et al.) without making Tangiern politically dependent on the elves.
+Sea burial: The Tangier believe the ebb carries the dead beyond reach. Taking a body out to sea keeps it out of the River of Wights and the Pools of Tragedy. There the First Dark runs too slowly to carry off a dead person's shadow, and a body that retains its shadow can rise however the person died. Moving a body does nothing to the echo of a killing where it happened. Those echoes account for the visions at Murder Creek.
 
-BRATTHOLT inversion — GM-knowable answer to "quieter or worse?" (mysteries rule): The Vøllund really do
-get fragmentary "answers" from their forest dead, but the cause is the Fragenstor's ambient cognition-
-bleed (per locked-decisions Fork B: the Forest of a Thousand Thoughts effect is the loose Hildaneir
-entity's cognition-bleed), wearing the dead's remembered shapes — not the dead themselves speaking. And
-because Brattholt's bodies sit in inland ground, their shadow-residue DOES accumulate locally, slowly.
-It has not bloomed into a haunting only because Brattholt's deaths are overwhelmingly peaceful, and the
-peaceful dead leak far less shadow than the violently killed. The horror seed (unresolved in prose): a
-single violent death at Brattholt could begin what Murder Creek already is. Fork B is in-progress under
-the deep-lore writer; I reference the cognition-bleed conceptually only and author no Hildaneir lore.
+Brattholt: The Vøllund hear fragments of answers in the voices of their dead. The being at Hildaneir makes them hear their own memories in the Fragenstor. The buried dead have no part in the answers. A murder here would leave an echo where it happened, just as it would anywhere else.
 
 NAMES: coined Brattholt (holding) and Vøllund (family), Norse-coded to match the map-baked Tangier
 register (Nøsen/Snøvgar/Bejakørn/Frostrien); `grep -rliE` collision check clean for both stems.

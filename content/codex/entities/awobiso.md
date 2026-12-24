@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Western-approach gatekeeper city. Coord [199,416] = western edge of archipelago, matches prose. Keep."
 ---
-Awobiso is the westernmost city of the Free Isles and the first port of call for ships arriving from Upoceax and the Scaley Sea. The Marrovini family has controlled it for generations. They inspect every ship that comes in from the west before letting it go further, and they have grown powerful on that position, on their shipyards, and on smuggling. Their patrón, the family's ruling head, has survived twelve years of attempts on his life and has no named heir.
+Awobiso is the westernmost city of the Free Isles and the first port of call for ships arriving from the west, including those from Upoceax. The Marrovini family has controlled it for generations. They inspect every ship that comes in from the west before letting it go further, and they have grown powerful on that position, on their shipyards, and on smuggling. Their patrón, the family's ruling head, has survived twelve years of attempts on his life and has no named heir.
 
 ### The city
 
@@ -78,7 +78,7 @@ GM-true answer to who has been trying to kill Don Jacopo (per the lore-style-gui
 
 Caterina Marrovini and Don Jacopo are MENTIONS carried here only — do not author standalone person pages for either (same pattern as the other patrón mentions, per Free Isles cluster canon).
 
-Prose pass: the page used to say in places that every ship entering the Free Isles stops at Awobiso. It now says every ship entering from the west, which matches the western-approach section here and free-isles.md. The position of the Hills of the Damned (southwest, visible from the highest terraces) and the strictness of the family's order about them come from the-hills-of-the-damned.md.
+Prose pass: the page used to say in places that every ship entering the Free Isles stops at Awobiso. It now says every ship entering from the west, which matches the western-approach section here and free-isles.md. The position of the Hills of the Damned (south, visible from the highest terraces) and the strictness of the family's order about them come from the-hills-of-the-damned.md.
 
 The original succession dispute calls for unanimity as well as a full council. The lack of an heir means no one has been ratified, as in Free Isles. The suspicion about Caterina rests on the timing of the attempts and her interest in bypassing the council.
 

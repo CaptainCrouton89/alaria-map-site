@@ -16,7 +16,7 @@ The jungle here is dense but punctuated by ruins. Step pyramids rise from the ca
 
 Modern interest in Bygos Shemazari is limited by its inaccessibility. The eastern coast offers few natural harbors. The interior is trackless jungle. And the Runeglades to the south flood annually, cutting off overland approaches for months at a time.
 
-Those who have explored the region report that the ruins feel watched. Not by inhabitants—the Shemazari are long gone—but by the forest itself, or perhaps by the stone faces that stare with worn, serene expressions.
+Visitors to the ruins often feel watched. The Shemazari are long gone, and some visitors blame the stone faces on the cliffs. High above the ruins the Frialve watch from their nests and call to one another when a stranger passes below.
 
 ---
 

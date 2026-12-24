@@ -29,7 +29,7 @@ Pterodactyls perch on the arches, and water hags hunt among the falls. The water
 
 ### Urzula
 
-Urzula, the only significant settlement in the Elder Wilds outside L'Coth D'hari, stands beneath the great waterfalls north of the Archfalls, over the ruins of an ancient titan city.
+Urzula, a city built into the cliffs of Seyiy, stands beneath the great waterfalls north of the Archfalls, over the ruins of an ancient titan city.
 
 <!-- author-notes -->
 The map and the river entry give Snaptooth River for the eastward course through Bygos Shemazari. The older text called it Saploeth. The full account of the climbers, the harvest and the titan ruins is in Urzula.

@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Aboyinzu.md#L2478"]
 relations:
   - { rel: spatial, kind: within, target: "1606" }
 ---
-The Ramakemizi Mountains form the eastern boundary of Kadroka, separating the dragon-ruled savanna state from the Dalizi Confederation and Chechol beyond. They are Kadroka's lifeline, the only reliable route for external trade, and the reason the state has not been completely isolated by the Tytheri blockade.
+The Ramakemizi Mountains form the eastern boundary of Kadroka, separating the dragon-ruled savanna state from the Dalizi Confederation and Chechol beyond. They are Kadroka's lifeline, the only reliable route for long-distance trade, and the reason the state has not been completely isolated by the Tytheri blockade.
 
 #### Geography
 
@@ -26,7 +26,7 @@ Several routes cross the Ramakemizi:
 
 **The Sukinada Pass:** The primary trade route, connecting the Kadrokan city of Sukinada to the Dalizi city-states east of the range. Goods for Chechol go on north from there. Wide enough for pack trains, maintained by both sides, and patrolled to discourage bandits. Most Kadrokan external trade flows through here.
 
-**The Lagasuki Route:** A secondary passage following the Lagasuki River valley. Less traveled, more difficult, but useful when the main pass is blocked by weather or politics.
+**The Lagasuki Route:** Pack trains follow the Lagasuki valley into the western foothills. To bypass the main pass they leave the river and climb one of the steeper trails over the ridge. Few take this route unless weather or fighting has closed the main pass.
 
 **Smaller Trails:** Numerous goat paths and footways cross the mountains, known primarily to locals, smugglers, and those with reason to avoid official routes.
 
@@ -40,7 +40,7 @@ This gives the eastern cities, particularly Sukinada, disproportionate influence
 
 Beyond the mountains lies the Dalizi Confederation, a massive alliance of city-states that provides Kadroka's primary trading partners. Dalizi merchants are common in Sukinada; Kadrokan goods, particularly leather and cattle, are valued in Dalizi markets.
 
-Chechol, a territory of its own north of the Confederation, serves as an intermediary for much of this trade. The relationship is mutually beneficial: Kadroka gets access to goods they cannot produce; the Dalizi get products from the isolated western regions.
+Some merchants carry Kadrokan goods farther north into Chechol, a separate territory beyond the Confederation. On the return journey they bring goods from Chechol to the Dalizi markets and buy there for the journey back over the pass.
 
 #### Dangers
 
@@ -59,7 +59,7 @@ The dragon Melekas understands the mountains' importance and maintains careful r
 Some in Sukinada wonder how long this arrangement will last, and what happens to Kadroka's trade when the dragon finally falls silent.
 
 <!-- author-notes -->
-Changed: a local road also runs north from Ponoigari. It carries no foreign trade.
+Changed: a local road also runs north from Ponoigari. It carries local trade with the neighboring forest territories. Long-distance trade crosses the eastern passes.
 
 - Chechol is a separate territory north of the Dalizi Confederation, as on its own page. This page used to call it Dalizi territory.
 - Sukinada is painted near the southern end of the range, opposite the Dalizi city-states. The page used to run its pass straight to Chechol, which is off the northern end.

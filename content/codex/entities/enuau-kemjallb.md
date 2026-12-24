@@ -15,7 +15,7 @@ The radiant House of the Sun, a golden city-state of the Kryaaji sun elves, forb
 
 The sun elves maintain strict isolation as a sacred duty. They believe their light and their home are too pure for outsiders to touch, and that contact with the wider world would diminish what they guard. Visitors are turned away at the boundary markers, politely but with spears ready. The Lightbearer priests who patrol these borders radiate actual sunlight from their eye sockets, a reminder that the Kryaaji's faith carries literal power.
 
-Trade with the outside world occurs at designated boundary markets along the Flejdeaako Yni river, never within the city itself. Merchants leave goods at appointed places; the elves collect what interests them and leave payment. No haggling. No conversation. The system works because Kryaaji craftsmanship commands premium prices, and their Wysynnbre-trained eagles are beyond price entirely.
+Trade with the outside world occurs at designated boundary markets along the Flejdeaako Yni river, never within the city itself. Merchants leave goods at appointed places; the elves collect what interests them and leave payment. No haggling. No conversation. Merchants accept these terms because Kryaaji work commands high prices. The golden eagles called Wysynnbre never come to market.
 
 #### The Wysynnbre
 

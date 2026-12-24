@@ -24,24 +24,21 @@ He governs from the island palace at Svedlind, in the seat where Istor died, and
 <!-- author-notes -->
 GM-KNOWABLE TRUTH (Fork D — never in public prose; identical across person-istor-xxvi, person-lamenrae,
 person-amrela, and murder-creek): Taoinor is INNOCENT of the regicide. Istor XXVI was poisoned at
-Svedlind by Amrela (person-amrela), Lamenrae's senior counselor, acting for the matrilineal cause on
-what she took to be the queen-to-be's unspoken will — Istor was about to, or was believed about to, name
+Svedlind by Amrela (person-amrela), Lamenrae's senior counselor, acting on what she took to be Lamenrae's unspoken wish to defend her claim — Istor was about to, or was believed about to, name
 Taoinor his heir. Amrela then assembled the frame (the witnesses, the cupbearer). Taoinor IS guilty of
 opportunism: he seized the western half of the kingdom in the aftermath. That real guilt is what makes
 the false charge stick, and he knows it — he cannot protest the murder without defending the theft. This
 is his lore-complication: a staunch, pious Traditionalist who is genuinely innocent of the crime he is
 hanged for in the public mind and genuinely guilty of the lesser one no one is prosecuting.
 
-He does NOT know who actually did it. He suspects only that he didn't, which the world treats as exactly
-what a guilty man would say. (A GM may let him harbor a private dread that someone in the eastern court
+He does NOT know who actually did it. He knows he is innocent, and everyone who hears him say so thinks that is exactly what a guilty man would say. (A GM may let him harbor a private dread that someone in the eastern court
 moved first — never confirmed to him.)
 
 Lamenrae's certainty about him is GENUINE self-deception in the canonical reading (she did not order the
 killing, does not know Amrela was the hand); GM dial to cold cover supported by Fork D. See person-
 lamenrae / person-amrela author-notes for the full resolution and the dial.
 
-Mechanism (locked, three-strand death): haunting = shadow-residue, not curse/divine; killer left OPEN in
-all public prose. Svedlind (id 2431) is the death-site and Taoinor's seat (svedlind-capital.md: palace
+The visions at Murder Creek are echoes of the killings there. Keep Istor's killer unnamed in public prose. Svedlind (id 2431) is the death-site and Taoinor's seat (svedlind-capital.md: palace
 on the creek island, "his advisors handle most governance while he broods"). Murder Creek (2378),
 Whitewood, Suftos Hills referenced from klevnaf.md without restating region lore.
 

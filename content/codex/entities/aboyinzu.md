@@ -2,13 +2,13 @@
 id: "1388"
 name: "Aboyinzu"
 entityType: region
-blurb: "The southwestern of Alaria's three central continents: a hooked landmass of temperate coast, savanna heartlands, rainforest, and a cold southern mountain wall."
+blurb: "The southeasternmost of Alaria's three central continents: a hooked landmass of temperate coast, savanna heartlands, rainforest, and a cold southern mountain wall."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1388/banner.webp
 coordinates: [337, 512]
 zoomLevel: 0
 sources: ["all_sections_formatted/Aboyinzu.md#L1"]
 relations:
-  - { rel: spatial, kind: separatedBy, target: "2453", note: "South Sea separates Aboyinzu from Rimihuica/Shacklands to the NE" }
+  - { rel: spatial, kind: separatedBy, target: "2453", note: "The South Sea separates Aboyinzu from the Shacklands of southern Rimihuica to the north" }
   - { rel: culture, kind: inhabitedBy, target: "race-rokunuri" }
   - { rel: culture, kind: inhabitedBy, target: "race-kendor-cendoriln" }
 review:
@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Continental overview of Aboyinzu, accurate geographic description with 7 sub-regions correctly identified. Featured Regions section aligns with actual entity graph. No filler; serves well as top-level entry."
 ---
-Aboyinzu is the southwestern of Alaria's three central continents, the others being Rimihuica and Upoceax. It is close enough to both that the seas between them are crossings rather than voids. The land has a shape people remember once they have seen it on a chart: a long body that runs down from a temperate northwest, curls back on itself, and tapers into a hooked southern tail. Mountain chains slice the continent into bands, so a traveler walking from the northern coast to the far south crosses temperate states, open savanna, and rainforest before the ground turns to snow. The Deadloop, an inner sea, cuts so deep into the interior that almost nowhere inland sits far from salt water. God's Bathtub and the Sea of Daggers separate Aboyinzu from Upoceax to the west; the South Sea lies along its northeast, the crossing toward Rimihuica and the Shacklands. The southern extremity is among the coldest inhabited country in the world, a place the sun's warm band reaches only at its weakest.
+Aboyinzu lies southeast of Rimihuica and east of Upoceax, the other two central continents of Alaria. It is close enough to both that the seas between them are crossings rather than voids. The land has a shape people remember once they have seen it on a chart: a long body that runs down from a temperate northwest, curls back on itself, and tapers into a hooked southern tail. Mountain chains slice the continent into bands, so a traveler walking from the northern coast to the far south crosses temperate states, open savanna, and rainforest before the ground turns to snow. The Deadloop, an inner sea, cuts so deep into the interior that almost nowhere inland sits far from salt water. God's Bathtub and the Sea of Daggers separate Aboyinzu from Upoceax to the west; the South Sea lies along its northeast, the crossing toward Rimihuica and the Shacklands. The southern extremity is among the coldest inhabited country in the world, a place the sun's warm band reaches only at its weakest.
 
 ### Geography
 
@@ -33,7 +33,7 @@ Central Aboyinzu is less a country than a name for the interior, the savanna hea
 
 The Wanderlands lie between the Thundering Mountains and the South Sea, plains and rugged hills in the west and the old forests of Dragonsong in the east. Wispen halflings and Grendel dwarves live there. Something in the hills of Dragonsong is being held shut, a sealed passage kept under watch, and the region carries more weight in old lore than its size would suggest.
 
-The Elder Wilds cover the eastern peninsula, roughly three hundred and forty thousand square miles of rainforest that has never accepted settlement. Rivers wind through it, ruins stand in it, and most of it has never been mapped on foot. The Gamori, jungle elves who ride giant bats and hunt by night, hold the deep interior and treat the forest as theirs. Beneath the canopy, in the old lowlands, lie things older than the elves.
+The Elder Wilds cover the eastern peninsula, roughly three hundred and forty thousand square miles of rainforest. The Frialve build their homes in the canopy of Bygos Shemazari, and Urzula clings to the cliffs behind the waterfalls of Seyiy. Rivers wind through it, ruins stand in it, and most of it has never been mapped on foot. The Gamori, jungle elves who ride giant bats and hunt by night, hold the deep interior and treat the forest as theirs. Beneath the canopy, in the old lowlands, lie things older than the elves.
 
 Dragon's Spine Coast is the cold mountain country along the southern edge, named for the range that runs its length. Snow and mist sit on it most of the year. Three powers share the ground without sharing it well: a dragon in the high peaks, the dark dwarves of Emblydium who raid through hidden mountain doors for slaves, and the surface kingdoms of Dhabisa, Shunde, and Kaftaulo, which deal with both because the alternative is worse. In the Bellowing Mountains stands Azanfrain, a Gondurak fortress four thousand years old, still manned, still watching the south for the ice-things that come up out of the cold.
 
@@ -45,14 +45,14 @@ No single empire has ever held Aboyinzu. Power sits in regions, and the most int
 
 The elves of Aboyinzu live in three conditions at once. The Gamori of the Elder Wilds are present and entrenched, a nocturnal matriarchy that worships the moon, rides bats over the canopy, and raids the edges of its territory when outsiders push in. The Dark Elves are gone, destroyed in the Dragon Purge, but the Dragon's Spine is full of them anyway: their dragon-riding culture is written into the totems and carved passes of the range, and bloodlines diluted past recognition still surface near the old draconic markers. The Istori of the Crimson Coast are present but at each other's throats, glass elves who forge ice into glass and have spent decades killing one another over a throne. Three peoples, one race, and no common cause among them.
 
-The Kendor are the continent's quiet presence, aquatic and almost never seen on land. The deep-water Cendoriln hold the cold reaches off Terrenia, down in the trenches and around the thermal vents where the water stays warm enough to live in. They keep no contact with the surface states, none with the courtly Kendor of other seas, none with anyone. What they keep instead is secrets, and they have decided the surface holds nothing worth coming up for. A secret large enough might prove them wrong.
+The Kendor are the continent's quiet presence, aquatic and almost never seen on land. The deep-water Cendoriln hold the cold reaches off Terrenia, down in the trenches and around the thermal vents where the water stays warm enough to live in. They have no dealings with the surface states and often turn away even the Kendor of other seas. What little the surface knows of them comes from rare encounters with the Pelaendor. What they keep instead is secrets, and they have decided the surface holds nothing worth coming up for. A secret large enough might prove them wrong.
 
 > You'll see the lights some nights, way down, green and moving. Throw a line, drop a lamp, shout yourself hoarse. Nothing comes up. Forty years I've fished the Riptear and not once has one of them broke the surface. They watch the boats. I'd stake my hull on it.
 > — a Riptear fisher, harbor at Aal Salma
 
 The third people are the reason the southern regions count their neighbors carefully. The Rokunuri look human at rest and live among ordinary communities for months, sometimes years, before they strike. A Rokunuri at rest passes for a person. When it feeds, the neck unspools to fifteen feet and a second row of incisors comes forward out of the throat. They are fast and they are clever, and they choose the south on purpose: cold country and small settlements, where few eyes are watching. The horror of them is not the teeth. It is that one of the three named peoples of the continent is an ambush predator you cannot pick out of a crowd, and the south has learned to live with that knowledge rather than solve it.
 
-Three older forces sit under the regional politics, and each one is a lever a careful party can pull. In the Dragon's Spine, the dragon Kanzekill has spent four centuries hunting for her own true name, which was stolen from her and is now kept by some eight hundred living descendants of the Vaelish line who guard it as the one secret that holds their whole people together. As long as the Vaelish keep remembering the name, Kanzekill cannot reclaim it, so the line has built its whole existence around that one task.
+Three older forces shape life in Aboyinzu. In the Dragon's Spine, the dragon Kanzekill has spent four centuries hunting for her stolen true name. The survivors of Vael sealed it in a vessel and took it to the hidden fortress of Mountainveil. About eight hundred Vaelish live there now. The Keepers of the Name tend the vessel, and they alone know how to speak the name and command the dragon. Speaking it would give away the fortress.
 
 > She flies the south ridge every third day, regular as a tide. The second day's the safe one. Anybody tells you different is selling you a guide you don't need.
 > — saying among the Dhabisa highland drovers
@@ -63,7 +63,7 @@ The third is the haunting of the Crimson Coast, which is two different things. A
 
 In Murder Creek the bodies stay down, but anyone who drinks the water watches a king die. A killing leaves an echo in the place where it happened, and there have been so many on this creek that anyone can see them.
 
-The elven civil war has made both worse. In its first years the two sides fought along the river, and many of their soldiers are still walking there. On the creek the killing has never stopped. It has gone on for decades, and it began with the murder of the Winter Elf king Istor XXVI, when his daughter Lamenrae and his uncle Taoinor both claimed the throne. The blame for the king's death has never been settled, and the two halves of the kingdom each name the other. Meanwhile the stain from Murder Creek keeps spreading downstream.
+The elven civil war has made both worse. In its first years the two sides fought along the river, and many of their soldiers are still walking there. King Ghy was murdered on the banks of the creek more than a thousand years ago. The present war began decades ago when another Winter Elf king, Istor XXVI, was murdered and his daughter Lamenrae and his uncle Taoinor both claimed the throne. The blame for the king's death has never been settled, and the two halves of the kingdom each name the other. Meanwhile the stain from Murder Creek keeps spreading downstream.
 
 <!-- author-notes -->
 Crimson Coast haunting. It has two causes, and they must stay separate.

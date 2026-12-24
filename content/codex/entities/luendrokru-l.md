@@ -2,7 +2,7 @@
 id: "1617"
 name: "Luendrokrül"
 entityType: wilderness
-blurb: "A two-hundred-mile expanse of dense forest stretching across Central Aboyinzu, bounded by the Cowardly Mountains to the northwest and thinning into savanna grasslands to the…"
+blurb: "A dense forest two hundred miles across, between the Cowardly Mountains to the northwest and the savanna to the south and east."
 coordinates: [262, 452.5]
 zoomLevel: 3
 tags: ["forest", "geography"]

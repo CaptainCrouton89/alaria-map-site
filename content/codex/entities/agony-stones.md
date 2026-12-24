@@ -9,7 +9,6 @@ tags: ["geography", "cursed", "landmark", "danger"]
 sources: ["all_sections_formatted/Aboyinzu.md#L809"]
 relations:
   - { rel: spatial, kind: within, target: "1738" }
-  - { rel: culture, kind: inhabitedBy, target: "race-orc-tytheri" }
 ---
 They look like ruins, or a monument, or the remnants of some ancient civilization. They are none of these. The Agony Stones are the still-dying body of something that has been dying for millennia.
 
@@ -21,7 +20,7 @@ The Stones exhibit properties that should be impossible for rock:
 
 **Temperature**: The stone is warm to the touch. Not hot, but noticeably warmer than the surrounding air. Something inside is still metabolizing, impossibly slowly.
 
-**Heartbeat**: Press your ear to the rock and wait. After three or four hours, you will hear it: a single, massive pulse. Then silence. Then another, hours later. The Dying One's heart still beats.
+**Heartbeat**: At an outer formation a listener who can bear the pain for three or four hours may hear a single massive pulse through the stone. Then silence. Then another, hours later. The Dying One's heart still beats.
 
 **Movement**: The tubes creep. The movement is imperceptible to the eye, inches per year at most, but they are not static. They are reaching. Toward what, no one knows.
 
@@ -43,7 +42,7 @@ Both Kadrokans and Tytheri give the Stones a wide berth. The orcs approach only 
 
 **Sympathy Pain**: Proximity to the Stones causes your body to feel what the Dying One feels. At the edges, it's discomfort: an ache in the joints, a headache that won't fade. Hours of exposure becomes screaming agony with no visible cause. Your body is sympathizing with something that has been in torment for millennia.
 
-**Petrification Risk**: Touch the Stones for long enough and your flesh begins to harden, with the stone spreading from the point of contact. How long depends on which formation you touch. At the outer formations, where the harvesters work, it takes days. On the largest one it takes moments. The dragon Melekas landed there eight hundred years ago, and the stone was up its legs before it could tear free. It has been fused to the bedrock of Ponoigari ever since. Melekas is the most famous victim, but not the only one.
+**Petrification Risk**: Touch the Stones for long enough and your flesh begins to harden, with the stone spreading from the point of contact. How long depends on which formation you touch. At the outer formations, where the harvesters work, it takes days. On the largest one it takes moments. The dragon Melekas landed there eight hundred years ago, and the stone was up its legs before it could tear free. Melekas managed to fly back to the settlement that became Ponoigari before the stone spread far enough to ground it. The dragon has been fused to the bedrock there ever since. Melekas is the most famous victim, but not the only one.
 
 **Dream Invasion**: Sleep within five miles of the Stones and you will dream its suffering, not your own. You will experience moments of the Dying One's endless death, stretched across eons, compressed into a single night's sleep. People wake exhausted, weeping, sometimes screaming. Repeated exposure has driven people mad.
 
@@ -86,7 +85,7 @@ For those foolish or desperate enough to approach:
 
 **From the West** (Tythikerys): Orc harvesting parties know paths that minimize exposure time. They move fast, collect what they need from the outer formations, and retreat. They do not go deep. They do not linger. Even addicted to the Ichor, they fear the Stones themselves.
 
-**From the South**: The Fury Hills and Deadjack Forest provide some buffer. The forest, in particular, seems to dampen the sympathy effect slightly, whether due to distance, the trees themselves, or some other factor is unknown.
+**From the East**: Travelers coming from Deadjack Forest pass the Fury Hills and still have a long march west across the scrub. By the time the pain begins, the last trees are far behind them.
 
 There is no safe approach. There is only "less immediately fatal."
 

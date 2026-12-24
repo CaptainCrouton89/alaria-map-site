@@ -15,16 +15,16 @@ Lamenrae is the daughter of Istor XXVI and the first woman to rule the Winter El
 
 She rules from Tuur as a reformer, and the description fits her words better than her days. Lamenrae speaks of remaking elven society, of a people who consult the dead rather than obey them, of customs that bend to survival. The speeches are real and the convictions behind them may be too. But the energy goes to the war. Her counselors, the loyal ones, worry aloud that she has let vengeance crowd out governance, that the reforms are a banner she carries into Klevnaf rather than a country she is building at home. She would tell them the war comes first because the war is survival, and that reform is what waits on the far side of it. Whether the far side will arrive, or whether the war has become the point, is a thing her own court argues over when she is not in the room. Her loudest critic at home is the Tuur forge-priest Aelrein, an Ystaeria Traditionalist who calls the sale of the Winterwood timber the scattering of the ancestors. Lamenrae cannot simply silence her, because Aelrein never questions the throne, only the trade.
 
-On one matter she does not argue. Lamenrae knows that Taoinor murdered her father. She does not say she suspects it or believes it; she knows it, with a certainty that has burned past the need for evidence and unsettles even people who agree with her. She has witnesses and she has stopped caring whether they convince anyone, because conviction was never the point. The point is that the old man who took half her kingdom will answer for her father's death, and the distinction between a man who is guilty and a man who must be guilty has long since stopped meaning anything to her. Those close to her cannot always tell whether the certainty is grief that has hardened into faith or a cold thing she has decided to wear. She has never given them cause to settle the question.
+On one matter she does not argue. Lamenrae tells her council she knows Taoinor murdered her father. Her certainty unsettles even those who agree with her. She has witnesses and she has stopped caring whether they convince anyone, because conviction was never the point. The point is that the old man who took half her kingdom will answer for her father's death, and the distinction between a man who is guilty and a man who must be guilty has long since stopped meaning anything to her. Those close to her cannot always tell whether the certainty is grief that has hardened into faith or a cold thing she has decided to wear. She has never given them cause to settle the question.
 
-> I am asked, sometimes, what I would require as proof. As though there is a document my uncle might produce, a witness he might summon, a cup he might drink from now, that would return my father to his hall. There is nothing he can prove. There is only what I know. Bring me the rest of his army and we will discuss his innocence over it.
+> I am asked, sometimes, what I would require as proof. As though there is a document my great-uncle might produce, a witness he might summon, a cup he might drink from now, that would return my father to his hall. There is nothing he can prove. There is only what I know. Bring me the rest of his army and we will discuss his innocence over it.
 > — Queen Lamenrae, to her war council at Tuur
 
 <!-- author-notes -->
 GM-KNOWABLE TRUTH (Fork D — never in public prose; identical across person-istor-xxvi, person-taoinor,
 person-amrela, and murder-creek): Istor XXVI was killed by Lamenrae's OWN faction, not by Taoinor. The
 hand was her senior counselor Amrela (person-amrela), who poisoned the king at Svedlind believing she
-was carrying out Lamenrae's unspoken will to protect the matrilineal line (Istor was about to, or was
+was carrying out Lamenrae's unspoken will to protect Lamenrae's claim (Istor was about to, or was
 believed about to, name his uncle Taoinor heir). Amrela then built the case against Taoinor — the
 servants, the cupbearer (istora.md "The Accusation"). Taoinor is GUILTY of seizing the western half of
 the kingdom (opportunism), INNOCENT of the murder. The civil war rests on the frame.
@@ -38,9 +38,7 @@ instead — Fork D supports both ("Lamenrae, OR a counselor loyal to her"). If h
 inset reads as performance; as written-canonical (self-deception) it reads as honest and wrong, which
 is the more tragic and the more useful version.
 
-Mechanism (locked, three-strand death / world-systems-invariants): the haunting is shadow-residue, not
-a curse and not divine; killer left OPEN in all public prose (each faction blames the other). Lamenrae's
-matrilineal break is the precedent in play; Taoinor's near-naming is what triggered Amrela.
+The visions at Murder Creek are echoes of the killings there. Keep Istor's killer unnamed in public prose. Lamenrae is the first woman to claim the throne, through her father. Amrela acted because she thought Istor was about to name Taoinor instead.
 
 EDGES: none authored here. The reverse of `istora ruledBy person-lamenrae` (authored on istora.md by the
 Istora writer, NOT me) surfaces her rulership. The succession-war rivalry is authored ONE direction on

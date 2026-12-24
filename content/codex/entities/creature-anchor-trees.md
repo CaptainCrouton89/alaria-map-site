@@ -14,7 +14,7 @@ Anchor Trees are colossal trees scattered throughout the Elder Wilds, rising thr
 
 ### Physical description
 
-The trunk of an Anchor Tree is massive enough that a small community could live inside a hollowed section, though no one has attempted this. The roots spread for hundreds of yards and intertwine with those of the surrounding forest. The canopies form islands above the general treetop level, visible from miles away.
+The trunk of an Anchor Tree is massive enough that a small community could live inside a hollowed section, though no such dwelling is known today. The roots spread for hundreds of yards and intertwine with those of the surrounding forest. The canopies form islands above the general treetop level, visible from miles away.
 
 The wood doesn't burn easily, and it never rots. Tools made from fallen Anchor Tree branches hold an edge longer than metal. The sap, which bleeds pale gold when the bark is cut, is a mild preservative.
 
@@ -36,7 +36,7 @@ The ancient druid Minori Ezag dwells in the northeast, where three Anchor Trees 
 
 The trees show no hostility. They wait with more patience than any mortal can understand, and no one knows what they are waiting for.
 
-People who sleep beneath an Anchor Tree sometimes dream of vast, empty spaces and of voices speaking languages older than any mortal tongue. The dreams are disturbing but rarely harmful. Staying longer may have other effects, but none have been documented because no one stays long enough.
+People who sleep beneath an Anchor Tree sometimes dream of vast, empty spaces and of voices speaking languages older than any mortal tongue. The dreams are disturbing but rarely harmful. No visitor has recorded the effects of sleeping under the trees for years. Minori Ezag lives among three of them, but nobody knows how the trees have changed the druid.
 
 ### Distribution
 
@@ -67,4 +67,4 @@ The Shemazari laid their dying among the roots, and the trees took in their memo
 
 They went in alive. A plague was killing them, and the survivors cut chambers into the trunks near their cities and let the wood close behind them. The sap has preserved some of them, asleep. Nobody today knows that a trunk was ever hollowed out. Cutting into the right one would wake whoever is inside, and it could also let the plague out.
 
-They gave the trees their true names. A spirit in Celestia lasts only while a living mind remembers its true name, and the trees are a living mind that would outlast any descendants. The Shemazari recited every name to them before their cities failed. The whole people is still in Celestia, where a party could find them and ask what happened. If the trees died, the Shemazari would end with them.
+A few Shemazari had paid for the rite to learn their true names. As each lay dying, they whispered the name to the trees. The trees share a living mind, and the spirits of those few still live in Celestia because that mind remembers them. A party could find them there and ask what happened to their cities. If the trees forgot the names and nobody else remembered them, those spirits would be gone.

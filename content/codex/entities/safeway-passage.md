@@ -16,7 +16,7 @@ The only reliable route through the Cowardly Mountains, connecting the western t
 
 The Safeway Passage runs about forty miles through the Cowardly Mountains at their narrowest point. From the western foothills the path follows the canyon of the Minas River for the first third, climbs through a series of switchbacks to a high saddle, then descends through rockfall-prone slopes to the eastern side, where Horan's Hut stands.
 
-The passage is wide enough for wagons in most places, though several pinch points require careful navigation. Spring snowmelt makes the canyon section treacherous, and winter snows can close the upper reaches entirely. The optimal travel window runs from late spring through early autumn—roughly five months when the passage is reliably open.
+The passage is wide enough for wagons in most places, though several pinch points require careful navigation. Spring snowmelt makes the canyon section treacherous, and winter snows can close the upper reaches entirely. Most caravans cross between late spring and early autumn, when the saddle is usually clear of snow.
 
 Even in good conditions, the journey takes two to three days. Faster travelers have made it in one hard push, but the terrain punishes haste. Rockslides, washed-out sections, and the simple difficulty of mountain travel claim lives every year.
 

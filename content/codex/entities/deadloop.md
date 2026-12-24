@@ -20,19 +20,19 @@ The water is brackish—salt from Donclik Sound mixing with freshwater from the 
 
 Deadloop's currents flow in a rough counterclockwise pattern, driven by tidal exchange with Donclik Sound and the outflow of the southern rivers. Ships entering from the north can ride the current around the island's western shore, then exit south—a journey of several days with favorable winds.
 
-The danger comes from missing the exit channels. Ships that drift past the southern passages get caught in the eastern current, which sweeps them back north toward Donclik Sound. A full circuit of the island is nearly 500 miles, or about five days' sailing with a fair wind. Before modern navigation, crews could circle it several times, running out of fresh water and food while the cursed waters of Donclik Sound crept closer with each pass. Hence: Deadloop.
+The danger comes from missing the exit channels. Ships that drift past the southern passages get caught in the eastern current, which sweeps them back north toward Donclik Sound. A full circuit of the island is nearly 500 miles, or about five days' sailing with a fair wind. A crew that missed the southern channels three times could spend a fortnight in sight of the same island and run out of drinking water. Sailors called the sea Deadloop.
 
 #### Relationship to Donclik's Curse
 
 The curse that haunts Donclik Sound does not extend into Deadloop. The mixing of freshwater from the mainland rivers dilutes whatever essence the kraken-matriarch left behind—or perhaps the curse simply cannot survive outside the sound's boundaries. Either way, Deadloop is safe. Ships can anchor here, crews can fish these waters, and travelers can take their time.
 
-This makes Deadloop one of the only safe harbors in the region. To the north, Donclik Sound is cursed. To the east, the Wanderlands offer nothing. To the west and south, Chechol has no coast on the open ocean. Deadloop—and the city-state of Tenches at its center—controls the only reliable maritime route between Central Aboyinzu and the South Sea.
+Ships can anchor, fish and take on supplies at Mikisapi before they cross Donclik Sound. The shores of the sound offer little shelter, and crews have to cross quickly to avoid the curse. Tenches controls the harbors on the island and the trade that passes through them between Central Aboyinzu and the South Sea.
 
 #### What It Looks Like
 
 Open water stretching to the horizon in every direction, broken only by the dark line of Mikisapi Island to the east or west depending on your position. The water is gray-green and choppy, kicked up by winds that can cross more than two hundred miles of open water along the southern shore. Fishing boats work the shallows near the shores; larger vessels keep to the deeper channels where the currents run true.
 
-On clear days, you can see the Sallow Hills rising from the western shore, and sometimes the crowns of the seven Heartwood trees, which rise above the forest canopy around Tenches to the east. On foggy days—which are common—you see nothing, and navigation becomes a matter of current-reading and prayer.
+On clear days in the western channel you can see the Sallow Hills to the west and the forest of Mikisapi to the east. Near the island you can sometimes make out the crowns of the seven Heartwood trees above the canopy. On foggy days—which are common—you see nothing, and navigation becomes a matter of current-reading and prayer.
 
 #### For Adventurers
 
