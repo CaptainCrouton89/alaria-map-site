@@ -2,7 +2,7 @@
 id: "2857"
 name: "Innerrim"
 entityType: region
-blurb: "The interior of Rimihuica, where five rival states divide a jungle basin walled by mountains and the ruins of Old Tolaria lie to the northwest."
+blurb: "The interior of Rimihuica, where five states divide a jungle basin walled by mountains and the ruins of Old Tolaria lie to the northwest."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2857/banner.webp
 coordinates: [276, 270]
 zoomLevel: 1
@@ -24,7 +24,7 @@ review:
 ---
 ### Geography
 
-The Innerrim is the interior of Rimihuica. Its eastern part is the Godahi basin, a lowland of dense, dark green forest with mountains on several sides, where five states compete for territory under the canopy. What is left of Old Tolaria, a nation destroyed by its own magic, lies about four hundred miles northwest of the middle of the jungle.
+The Innerrim is the interior of Rimihuica. Its eastern part is the Godahi basin, a lowland of dense, dark green forest with mountains on several sides, which is divided among five states. What is left of Old Tolaria, a nation destroyed by its own magic, lies about four hundred miles northwest of the middle of the jungle.
 
 #### Boundaries and position
 
@@ -40,7 +40,7 @@ The Thunder Plains are open country between the Ishnit Jungles to the west and t
 
 Qet Yemani holds the west of the basin and is the largest of the five. The Tora Mazîl forest and the western swamps are in its territory. About 3,000 Ulvsjael, a wolf-people, live there in nomadic packs. Each pack has its own leader, and they have no common government. Da Trang, in the north, is the territory of the Ix'Tyrann, lizard-people known as ferocious killers.
 
-New Chimea, in the northeast, is a colony of the empire of Chimea. It holds land on both sides of the Seawatch Mountains, in the jungle and on the Emerald Coast. The empire is at war with Vystrilik, but the colony has given up on that war and is trying to take land from Da Trang instead. Vystrilik lies south of New Chimea on the eastern side of the basin and extends across the Tambrielle Mountains to the coast. Eoga is the southernmost of the five and borders the Cloud Mountains. Misty Marsh is in Eoga, and so is the Drift, where floating mats of plants shift from hour to hour and paths disappear.
+New Chimea, in the northeast, is a colony of the empire of Chimea. It holds land on both sides of the Seawatch Mountains, in the jungle and on the Emerald Coast. The empire is at war with Vystrilik, but the colony has given up on that war and is trying to take land from Da Trang instead. Vystrilik lies south of New Chimea on the eastern side of the basin and extends across the Tambrielle Mountains to the coast. Eoga is the southernmost of the five and borders the Cloud Mountains. Its people are Caerene elves who live hidden in the trees, and most of their neighbors do not know that they are there. Misty Marsh is in Eoga, and so is the Drift, where floating mats of plants shift from hour to hour and paths disappear.
 
 ### Koilos Mountains and Mighty Mountains
 
