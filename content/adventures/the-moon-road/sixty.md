@@ -97,7 +97,7 @@ A player whose first escapee is still working on the south side, in Kuloo or in 
 <!-- scene id=sixty-the-pen type=location place=manual-mphdxfo1-jx9ha tag=core must-reach=false -->
 <!-- lead to=sixty-kuloo type=geography via="the river path to the last barn" reveals=manual-mphdxtwk-r7c9d -->
 
-First, the count.
+If the camps rose on the false news, there is no count tonight. Skip to the box called "After a rising". Otherwise begin with the count.
 
 ```read-aloud
 The sun is on the water. Corin comes out on his step with the lamp and the whole town goes past the board. Inside the fence sixty people stand in six rows of ten. A guard walks along with a slate, touching the air in front of each face with his chalk. He brings the slate out. Corin adds it to the board, looks at the sail, and looks pleased. "Early," he says to nobody. "Well. Light the harbor lamps." Then he moves his own peg over and goes in to his supper.
