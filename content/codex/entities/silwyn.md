@@ -31,9 +31,9 @@ Silwyn is a prison shaped like paradise.
 
 **Northwest — Eros**: The haunted forest. Home to the Nemo, the spectral remnants of elves who sought to become one with the trees and succeeded too well. The Silzar do not go there. They do not speak of what lies among the trees. When children ask about the dark treeline on the horizon, parents change the subject.
 
-**East — Iylovia**: The war front. Dense forest where the Gyv retreated after losing the plains. The treeline marks the limit of the land the Silzar hold: mammoths cannot fight among the trees, and the forest itself seems to resist invasion. Raids strike the forest edge constantly. Some raiders leave their mammoths at the treeline and go deeper on foot, and few of those who push in too far return. They stripped the fortress of Cheykiov after it fell to betrayal.
+**East — Iylovia**: The war front. Dense forest where the Gyv retreated after losing the plains. The treeline marks the limit of the land the Silzar hold: mammoths cannot fight among the trees, and the forest itself seems to resist invasion. Raids strike the forest edge constantly. Some raiders push farther in, and few of those who go too far return. They stripped the fortress of Cheykiov after it fell to betrayal.
 
-**South — The Desert**: Beyond the Silwyn River's headwaters, the land dries to sand and stone. Mammoths cannot survive there. The Silzar cannot follow. Traders come up from the desert routes bringing metal; they leave quickly.
+**South — The Desert**: Beyond the headwaters of the [[2819|Gwyrdyr River]], which the Silzar call the Silwyn, the land dries to sand and stone. Mammoths cannot survive there. The Silzar cannot follow. Traders come up from the desert routes bringing metal; they leave quickly.
 
 **West — The Desert**: More of the same. The plains simply end where the water ends.
 
@@ -65,7 +65,7 @@ The Scar is where most of the dying happens these days.
 
 The Silzar have no cities, but they have places where the herds converge, and where the Silzar converge with them.
 
-**The River Bend**: Where the Silwyn River turns sharply east before entering Iylovia. The largest gathering ground, used in summer when water is abundant. This is where the Council of Herd-Chiefs meets, where traders come to deal, where young Silzar from different herds meet future spouses.
+**The River Bend**: Where the Gwyrdyr turns sharply east before entering Iylovia. The largest gathering ground, used in summer when water is abundant. This is where the Council of Herd-Chiefs meets, where traders come to deal, where young Silzar from different herds meet future spouses.
 
 **The South Springs**: Near the river's source, used in winter when the northern plains grow too cold. Smaller gatherings, more intimate. This is where disputes between herds are settled, or where they escalate.
 

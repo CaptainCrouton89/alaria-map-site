@@ -15,10 +15,17 @@ review:
 relations:
   - { rel: spatial, kind: within, target: "2857" }
   - { rel: spatial, kind: borders, target: "3066", note: "east" }
+  - { rel: polity, kind: atWarWith, target: "3066", note: "New Chimea is trying to take land across the eastern border" }
   - { rel: spatial, kind: borders, target: "3108", note: "west" }
   - { rel: culture, kind: inhabitedBy, target: "race-lizardfolk-ixtyrann" }
 ---
 Da Trang controls the northern reaches of the Jungles of Godahi, a territory defined by its position between the Green Mountains and the deeper jungle to the south. The nation commands the jungle interior and the vital mountain passes connecting the Godahi basin to the coastal settlements around Micah Inlet.
+
+#### The war with New Chimea
+
+New Chimea is trying to take land across Da Trang's eastern border. The colony used to fight Vystrilik beside the army of its parent empire, Chimea. It gave that war up and sent its troops here.
+
+The Ix'Tyrann are struggling to hold the border. They are far better fighters than the colony's conscripts, but each village follows its own chieftain, and many chieftains will not fight until their own village is attacked. The rulers in Nyuonaw are trying to bring them together. Nobody knows whether they can do it in time.
 
 #### Geography
 
@@ -34,3 +41,6 @@ The **Nuodyak River** flows south through the heart of Da Trang, providing the p
 #### Relations with the Coast
 
 The settlements north of the Green Mountains—Gherdikhisar, Kalemeydani, and others along Micah Inlet—are not part of Da Trang proper. While Da Trang controls the passes and extracts tolls from trade, the coastal towns maintain their own governance. This arrangement creates tension: the coast depends on mountain trade but resents Da Trang's tariffs, while Da Trang covets direct sea access but lacks the strength to hold territory beyond the mountains.
+
+<!-- author-notes -->
+- Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead. The two are enemies, never allies. Whether the Ix'Tyrann will unite is left open, as in his notes.

@@ -1,6 +1,7 @@
 ---
 id: "534"
-name: "Simonsor"
+name: "Simansor"
+aliases: ["Simonsor"]
 entityType: city
 blurb: "Major city in the north, near the Hephake mountain passes."
 coordinates: [279.22, 136.23]

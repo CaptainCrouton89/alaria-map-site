@@ -9,7 +9,7 @@ relations:
   - { rel: spatial, kind: within, target: "1974" }
   - { rel: polity, kind: capitalOf, target: "1974" }
 ---
-Lanwadar is the inland capital of Lanwadanzi, at least 49 miles west of Metato by the river road. The city sits north of the Sapphire Hills where the road from the lake meets the routes from Buga in the north and Likuyu in the south, both of which follow the River Gorn. Salt comes in from the lake and grain and hides from the interior. Most of that trade is paid for with credit from the city's lenders, and the largest lender is its ruler, Tumaini.
+Lanwadar is the inland capital of Lanwadanzi, at least 49 miles west of Metato by the river road. The city sits north of the Sapphire Hills where the road from the lake meets the road north to Buga and the road south along the Gorn to Likuyu. Salt comes in from the lake and grain and hides from the interior. Most of that trade is paid for with credit from the city's lenders, and the largest lender is its ruler, Tumaini.
 
 His loan house is a group of round thatched halls around a cattle yard. Tally sticks hang from the rafters in bundles, one bundle to a debtor, and the salt stores behind the halls are guarded day and night. A few hundred of Tumaini's own long-horned cattle graze the hills within sight of the walls. They are there to reassure people. The herds he has lent out number in the tens of thousands, and most of those animals have never existed.
 

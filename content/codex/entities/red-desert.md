@@ -26,16 +26,15 @@ Water is scarce. One river crosses the desert, from the western Shepherds' Stone
 
 The desert has no permanent inhabitants. Shepherds pass through with the winter grass, and traders occasionally cut across the desert's edge to avoid the longer route around it. Prospectors sometimes come looking for mineral deposits, though the heat makes it impractical to keep a mine running.
 
-The ruined fortress of Lurza stands at the desert's western edge. The Shailin stay away from it because their daemon, Talressses, teaches that it is cursed.
+The ruined fortress of Lurza stands at the desert's western edge. The Shailin stay away from it because their daemon, Talresses, teaches that it is cursed.
 
 ### The northern frontier
 
 The Korel, feral koren who hunt in packs, hold the land beyond the Shepherds' Stones. They do not organize invasions. If they ever did, a force that came over the western end of the range would have to cross the Red Desert before it reached the Sestran towns to the south.
 
-The desert also limits how far Sestros spreads north. The Shailin could settle the foothills of the Shepherds' Stones, but they see no reason to. Talressses teaches them to be content with what they have, and the grasslands already provide everything they need.
+The desert also limits how far Sestros spreads north. The Shailin could settle the foothills of the Shepherds' Stones, but they see no reason to. Talresses teaches them to be content with what they have, and the grasslands already provide everything they need.
 
 <!-- author-notes -->
 - Directions checked against the painted map. The Shepherds' Stones lie northeast of the desert (the text said north), and the range's central and eastern stretches have Sestran towns south of them, with no desert between. The page therefore says only a force crossing the western end would have to cross the desert; it used to say any invader from the north would.
-- Spelling of the daemon's name changed from "Talresses" to "Talressses" to match the daemon's own page.
 - Size corrected from 400 square miles to the extent of the painted red ground.
 - The river is painted from the Shepherds' Stones to the sea at Lurza. That it is seasonal was invented to fit the page's scarce water and winter floods.

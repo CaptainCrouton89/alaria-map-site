@@ -32,7 +32,7 @@ Oboru has made this worse without meaning to. He has asked the magistrates to pa
 Zhenaya, the chief magistrate, wants to agree, because he has asked for it himself and it would calm the docks. Tumbai, who speaks for the Wytrolape, is begging her to refuse. If one of them goes into the vault, he says, the petitioners will demand that the rest follow, and he has told her that his people will leave Kyorda first. Blezhaya, the widow of one of the dockhands, has not signed the petition. She wants Oboru to stay and work to support her children. The next Hollownight is twenty-six days away, and the magistrates have promised a ruling before it.
 
 <!-- author-notes -->
-- Hollownight's interval of 253 days follows plane-stars-suns-and-moons and plane-time-and-seasons. The mechanics on race-wytrolape say "2-3 days per month", which disagrees.
+- Hollownight's interval of 253 days follows plane-stars-suns-and-moons and plane-time-and-seasons.
 - The release terms follow plane-bank-of-infindior: a deposit opens on whatever condition was agreed when it was made.
 - Oboru and Tumbai are provisional names. The Wytrolape have no naming sheet.
 - Every visitor to the Bank landing at Xandur is Kyordan law. The coast at the door has no harbor painted on it.

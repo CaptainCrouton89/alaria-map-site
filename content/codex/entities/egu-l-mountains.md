@@ -23,7 +23,7 @@ The Egül rise sharply from the basin floor, their eastern faces dropping in she
 
 #### Nedgar's Castle
 
-On the western side of the range, above the basin floor, are the ruins of Nedgar's Castle, built by a hermit mage attuned to stone. Animated stone beings still patrol the halls, and the earth-stones Nedgar collected are still inside.
+On the western side of the range, above the basin floor, are the ruins of Nedgar's Castle, built by a hermit mage attuned to stone. Animated stone beings wander the halls aimlessly but bar entry to anyone not attuned to stone. The earth-stones Nedgar collected are still inside.
 
 <!-- author-notes -->
 - Stonetop Mines used to be described here as a working mine. On the map it is about 170 miles from the Egül pin, west of the basin, and it is an abandoned ruin (stonetop-mines).

@@ -27,6 +27,6 @@ Founding dated ~3200 SD to stay consistent with daemon-foedros.md, which puts Fo
 
 "Aldriktch" is used nowhere in the corpus as a place — only as the Alliance's name. I assert it here as the Watari free-harbor where the charter was signed (gives the pact's name a source). Flag if a place entity later claims the name.
 
-The five founding members are the surface states; Myorna (Sivakr) was the contested late sixth (~3326 SD), consistent with myorna.md (emerged ~50yr ago) and the faction body. Founder persons: person-corwen-hostling (Erasnus/Belenstrope halfling broker), person-qepi-sandelyx (Bestacia/Goshwen gnome jurist). Both names are new derivations from the full onomastic sheets — flagged provisional for sign-off.
+The five founding members are the surface states; Myorna (Sivakr) was the contested late sixth (within a few years of the Emergence, ~3326 SD), consistent with myorna.md (emerged ~50yr ago) and the faction body. Founder persons: person-corwen-hostling (Erasnus/Belenstrope halfling broker), person-qepi-sandelyx (Bestacia/Goshwen gnome jurist). Both names are new derivations from the full onomastic sheets — flagged provisional for sign-off.
 
 Griselian corsairs named in prose as the historical raiding threat; no edge to Griselia (591) authored (one-directional prose reference only, not in any A-wave's authoring scope).

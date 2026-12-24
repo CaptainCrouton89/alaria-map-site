@@ -35,6 +35,8 @@ The Tuktuk organize themselves by clan and village, each settlement a defensive 
 
 [[manual-mpii6bpj-2xsru|Iiunas]] is a fishing village south of Nkoko, across the strait from the dragon Lady's lair. The still water around her island is spreading toward the houses.
 
+[[manual-mpii677l-tp2tq|Unu]] is a walled village of yam growers on the same island, a day's walk west of Iiunas. It buys most of its fish from there.
+
 #### Jungles of Tyvern
 
 The interior of the Tyvern Isles is covered in thick tropical jungle, dangerous and wild. The Tuktuk have cleared areas around their villages and maintain paths between settlements, but the deep jungle remains untamed, home to predators, ruins, and things the turtle-folk prefer to avoid.

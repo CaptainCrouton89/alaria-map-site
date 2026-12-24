@@ -31,10 +31,13 @@ Around 1800 SD the silver-elf government made itself a goddess. It chose a brill
 
 ### The Chimean wars: 2900 SD–present
 
-In 2900 SD the empire of [[71|Chimea]] crossed the Pelakan Sea and invaded Gyendoveir and Yystrilik. The war has never ended, and it is the longest active conflict of the age. It keeps adding to the grievances on every side, and a campaign can use any of them.
+In 2900 SD the empire of [[71|Chimea]] crossed the Pelakan Sea and invaded Gyendoveir and [[manual-mpjrcf71-vystr|Vystrilik]]. The war has never ended, and it is the longest active conflict of the age. It keeps adding to the grievances on every side, and a campaign can use any of them.
 
 ### The present: 3376 SD
 
-Prayer-coalitions still compete to steer Bryn, the sun, because the lands it passes over get the warmth their crops need. Most of the time they keep to the [[event-solar-accord|Solar Accord]], the treaty they signed to stop killing one another over the harvest. Empires guard the straits and sacred fires they hold. The Chimean war is still being fought in the southwest.
+Prayer-coalitions still compete to steer Bryn, the sun, because the lands it passes over get the warmth their crops need. Most of the time they keep to the [[event-solar-accord|Solar Accord]], the treaty they signed to stop killing one another over the harvest. Empires guard the straits and sacred fires they hold. Chimea is still fighting [[manual-mpjrcf71-vystr|Vystrilik]] in the east of Rimihuica. Its colony there, [[3066|New Chimea]], has given up on that war and turned against [[3037|Da Trang]].
 
 Each of the two eons before the Modern Era ended in a catastrophe that warped reality. Nothing like that has happened yet in the Seventh Dawn, and Alaria's more careful record-keepers do not take the delay as proof that it never will.
+
+<!-- author-notes -->
+- Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead. "Yystrilik" was a misspelling of Vystrilik. What became of Gyendoveir is not decided.

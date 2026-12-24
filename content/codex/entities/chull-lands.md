@@ -47,7 +47,7 @@ Careful parties travel by day, when chulls are less active, though not entirely 
 
 ### Harvesting
 
-Despite the danger, the Chull Lands attract occasional hunting parties. Chull shell makes excellent armor components because it is light, strong, and resistant to piercing. The claws are valued as trophies. Few people will risk death to find out whether the meat really is edible.
+Despite the danger, hunters from [[manual-mph5rxdg-fne8f|Kagarobya]] and [[supushi|Supushi]] work the Chull Lands regularly. Kagarobya's workshops make armor from the shell, which is light, strong, and resistant to piercing. The city's law closes the hunting grounds in late spring, when the chulls spawn, but its late king leased them to a company of merchants that may hunt all year. The claws are valued as trophies. Few people will risk death to find out whether the meat really is edible.
 
 Harvesting chulls is specialized work. Professional hunters know the territory, how chulls behave, and how to kill a creature that can survive most wounds. Amateur expeditions occasionally enter the Chull Lands seeking quick profit, and only some of them return.
 

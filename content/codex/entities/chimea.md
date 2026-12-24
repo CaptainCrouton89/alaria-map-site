@@ -18,7 +18,7 @@ review:
   action: keep
   notes: "Good Chimea empire overview. Blood Mountains, Gulf of Chimea, Suki Jungle described consistently with map positions. Capital Chimus identified."
 ---
-Chimea is an expansionist empire in southwestern Ve, ruled by the Fieri, halflings from Hell Creek. Its jungles stretch from the Blood Mountains to the Gulf of Chimea. It mines land it conquered from the Aureum dwarves, and it keeps colonies across the ocean in Rimihuica. The empire takes new ground wherever it sees a chance. At present its income from Blood Mountain gems is failing while the court argues over another war in the south.
+Chimea is an expansionist empire in southwestern Ve, ruled by the Fieri, halflings from Hell Creek. Its jungles stretch from the Blood Mountains to the Gulf of Chimea. It mines land it conquered from the Aureum dwarves, and it keeps colonies across the ocean in Rimihuica. The empire takes new ground wherever it sees a chance. At present its income from Blood Mountain gems is failing while the court argues over another march on Phriorys, its southern neighbor.
 
 ### Blood Mountains
 
@@ -40,6 +40,12 @@ Chimea's southern frontier stops at the hills of Phriorys, where the Suki Jungle
 
 A fourth march is being argued in Chimus now. The war-minister, Hollin Emberling, is pushing hardest for it, even though he survived the third. Wessa Wickling leads the treasury bloc against him. She points to the cost, and to the failing supply of Blood Mountain gems that would have to pay for it.
 
+### The war in Rimihuica
+
+Chimea has been at war with [[manual-mpjrcf71-vystr|Vystrilik]], in eastern Rimihuica, since it invaded in 2900 SD, and it still means to destroy the country. An imperial army fights on the coast between New Chimea and the Vystrilik port of Garum. It used to have the colony's own troops beside it. They have left to fight the Ix'Tyrann of [[3037|Da Trang]], New Chimea's neighbor to the west.
+
+The people who govern New Chimea resent taking orders from Chimus, and they still trade with Vystrilik. The court has ordered them to stop. They answer that the money from the trade feeds the imperial army, which is true, and the court cannot afford to feed it any other way.
+
 ### Settlements
 
 Chimus, the imperial capital, stands in the southern plains and has about 40,000 people, which makes it the second-largest city in Ve. It was built for display, with broad avenues and marble government buildings.
@@ -50,3 +56,4 @@ Miltalie, Kergunyah, and Nugent are the main towns of the jungle interior. Aldav
 
 <!-- author-notes -->
 - The map and the town entries give Aldavilla and Kergunyah for the former Aldaville and Kargunyah. The Blood Mountains run along the west of Chimea to the southwest coast. Bumbaldry is in the foothills, Boggabilla on the coast, and Courangra north of the peaks. The Fieri of Hell Creek are identified in chimus.md, and the exchange of information with Orenna is described in person-toben-ashling.md.
+- Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead. The position of the imperial army and the reason the court puts up with the trade were made up to fit the crystal trade on other pages.

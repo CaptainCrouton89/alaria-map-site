@@ -16,7 +16,7 @@ review:
 ---
 The Ix'Tyrann are the most numerous and widespread of the Lizardfolk, dwelling in the swampy regions of Da Trang. Their society is built on strength and brutality, with villages ruled by the strongest chieftains who maintain power through displays of savage might. They are viewed by most civilized races as the embodiment of lizardfolk savagery, a reputation they have earned through centuries of fierce territorial conflicts.
 
-Ix'Tyrann culture values survival above all else. Weakness is not tolerated, and those who cannot contribute to the tribe's strength are cast out or consumed. This harsh philosophy has produced a people who are incredibly resilient but struggle to form alliances with other races. Even those Ix'Tyrann who become adventurers and fight for noble causes are rarely seen as heroes. Their methods are simply too brutal for polite society to accept.
+Ix'Tyrann culture values survival above all else. Weakness is not tolerated, and those who cannot contribute to the tribe's strength are cast out or consumed. This harsh philosophy has produced a people who are incredibly resilient but struggle to form alliances with other races. They find it nearly as hard to unite among themselves. New Chimea is now trying to take land on Da Trang's eastern border, and the chieftains have not yet agreed to fight it together. Even those Ix'Tyrann who become adventurers and fight for noble causes are rarely seen as heroes. Their methods are simply too brutal for polite society to accept.
 
 Their scales range from muddy brown to dark green, providing natural camouflage in their swampy homes. Battle scars are worn with pride, each one proof that a body took the wound and kept moving.
 
@@ -31,3 +31,6 @@ Da Trang holds the bones of a titan somewhere beneath its black water, and long 
 #### Aspects
 - Views everything as predator or prey
 - Values strength above mercy
+
+<!-- author-notes -->
+- Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead.

@@ -16,7 +16,7 @@ The Moon Wilds are where Gorath's conquest stops. They fill the empire's western
 
 The terrain is the same jungle that makes up the settled Jungles of Titania to the east, and somehow it is worse. The trees grow taller and shut out more light. The undergrowth is thicker and more aggressive. The floor stays dark at noon, lit in patches by bioluminescent fungus and insects that wash everything in pale blue and green, and that cold underglow is what gives the Wilds their name. On the nights the moons come full, their light finds its way through the canopy in scattered silver pools, and those are the only hours the forest floor sees anything like a natural day.
 
-The practical edge of the Wilds is the Myublin River. East of it Gorath keeps patrols and forts; west of it the empire keeps its distance. What lives past the river is the reason. The Vexlings hold the deep Wilds, and ten years of trying to take that ground from them is what convinced Gorath the ground could not be taken.
+The forest of the Wilds goes on east of the Myublin River, but the river is the line that Gorath holds. East of it Gorath keeps patrols and forts; west of it the empire keeps its distance. What lives past the river is the reason. The Vexlings hold the deep Wilds, and ten years of trying to take that ground from them is what convinced Gorath the ground could not be taken.
 
 ### The campaign that ended the March
 
@@ -52,5 +52,6 @@ Mysteries-must-have-answers — GM-facing answers (PROVISIONAL; flag for Silas; 
 
 Edges: spatial/within → 3178 (Gorath) preserved from stub. inhabitedBy → creature-vexlings authored via `codex.mts edge add` (one direction; reverse computed on creature-vexlings).
 
+- The map letters Moon Wilds across the Myublin, with forest on both banks. The page used to call the river the practical edge of the Wilds.
 - The Moon Road's people arrive by boat on the southwestern shore (faction-the-moon-road).
 - Runaways from the mainland enter from the east, and some of the freed live on the west coast. Do not name the village or give its position on this page (tovekum).

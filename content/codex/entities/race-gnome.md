@@ -32,7 +32,7 @@ Gnomes make use of the command in everyday life. When a tattooist inks a sleeve 
 - **Foxborne** (Noble Gnome) — Chivalric fox-riding gnomes of Cherry Blossom Valley, built around courtly traditions and honor above all else. See [[race-gnome-foxborne]].
 - **Bloodlings** (Vampire Gnome) — Pale vampiric gnomes of the Chimean Blood Mountains, obsessed with ancestral bloodline purity traced back thousands of years. See [[race-gnome-bloodlings]].
 - **Neka** (Wild Gnomes) — Dark-skinned jungle gnomes of the Nekanzi, masters of fire magic and oral tradition who chose survival over comfort. See [[race-gnome-neka]].
-- **Ohblex** (Gem Gnomes) — Crystalline gnomes of the Gemstone Peaks who say they were born from gems. They live on jewels, scheme against rival families, and alone know how to make the world's most precise clockwork. See [[race-gnome-ohblex]].
+- **Ohblex** (Gem Gnomes) — Crystalline gnomes born from the gems of the Gemstone Peaks. They live on jewels, scheme against rival families, and alone know how to make the world's most precise clockwork. See [[race-gnome-ohblex]].
 - **Techgnomes** (Lost Gnome) — The few survivors of a lost civilization of gnomish engineers. Their greatest invention, the mechwurm, destroyed the cities it was meant to guard. See [[race-gnome-techgnomes]].
 - **Qipi** (Sinkhole Gnome) — The smallest gnomes, green-skinned and huge-eyed. They speak in clicks that carry between the levels of their sinkhole cities in Tyberoskos. See [[race-gnome-qipi]].
 - **Qovryx** (Prophet Gnome) — Rare, alabaster-skinned oracles who can read the future when the unfinished command surfaces in their flesh. People hunt them because their magic can kill bystanders by accident. See [[race-gnome-whiteling]].
@@ -113,5 +113,5 @@ You can vanish into the undergrowth with preternatural ease. You can hide even w
 
 <!-- author-notes -->
 The content of the original unfinished command — what the inscriber was trying to make — is deliberately left open for future authoring. The load-bearing fact is that the working was interrupted and bred true incomplete, not what it was for. Do not pin its purpose without coordinating, since it would touch every gnome heritage at once.
-- The Ohblex account of birth from gems is their own explanation per race-gnome-ohblex.md, “The making.” Their monopoly is on the finest clockwork, since the guilds of Camaran make less precise instruments. The mechwurm, the Qipi clicks, the Seyiki robes and the age at which Lacirean children learn Stillspeech follow the respective heritage pages.
+- The first Ohblex were born from gems, as in Silas's notes and race-gnome-ohblex.md. Their monopoly is on the finest clockwork, since the guilds of Camaran make less precise instruments. The mechwurm, the Qipi clicks, the Seyiki robes and the age at which Lacirean children learn Stillspeech follow the respective heritage pages.
 - The height in the opening paragraph now matches the Vitals, 2.5-3.5 feet.

@@ -32,10 +32,10 @@ The Nemo still pray to Vaerivra, the daemon of the trackless forest, and they ke
 
 Ships pass close to the northern shore on their way through the Tarkhon Passage, and their captains do not land for timber. The Silzar of Silwyn, to the southeast, will not enter the forest or talk about it. The Gyv of Iylovia, across the eastern border, avoid it too, because they cannot manipulate the Nemo. They are losing their war with the Silzar, however, and a few of them want to ask the Nemo for help.
 
-The Nemo have a reason to listen. The Silzar burn whatever part of Gwyrdyr Forest they cannot hold, and Gwyrdyr is just across the border. If the forests of Eros burned, the Nemo would be released and would finally cross to Celestia. Some of them want that. Others are afraid of it, because a spirit there lasts only while someone remembers its name. The one list of their names among the living is recited once a year by the priests of the Caerene, and no Nemo knows whether it is complete.
+The Nemo have a reason to listen. The Silzar burn whatever part of Gwyrdyr Forest they cannot hold, and Gwyrdyr is just across the border. If the forests of Eros burned, the Nemo would be released and would finally cross to Celestia. Some of them want that. Others are afraid of it, because a spirit lasts there only while someone living remembers its true name. Caerene priests still recite a list of the Nemo's names every year, and the Nemo disagree about whether those are their true names.
 
 <!-- author-notes -->
 - Land, rivers and border follow the painted map. It paints no road in Eros and only two settlements, Incarceri and Operra. Operra carries the red star of a capital, so it is written as the main gathering place of the Nemo.
 - Zetras Temple is only located here. Who built it is undecided.
-- What happens if the forest dies follows race-elf-nemo.md and the first-death canon: a freed spirit crosses to Celestia and ends if nobody remembers its true name. The Caerene recitation is from daemon-vaerivra.md.
+- What happens if the forest dies follows race-elf-nemo.md and the first-death canon: a freed spirit crosses to Celestia and ends if nobody remembers its true name. The Caerene recitation is from daemon-vaerivra.md. The names on the list are ordinary ones, as in the notes of operra.md, so they would keep nobody in Celestia.
 - New here: a spirit whose tree falls passes to another old tree nearby.

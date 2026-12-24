@@ -28,7 +28,7 @@ The blood sacrifice required was... substantial. The South Naruaghin still tell 
 
 The summoning worked. The binding did not.
 
-Veleth called seven demons from the Stalactites, lesser lords by demon standards but devastatingly powerful by any mortal measure. He intended to bind them as servants using Deoric commands inscribed in the palace's architecture. A binding holds a demon by stating truly what it is, and every one that Veleth had studied was written for the shadow-natives of Malstaris. The demons of the Stalactites are a different kind of creature, so his inscriptions were false and held nothing. The demons understood this before he did.
+Veleth called seven demons from the Stalactites, lesser lords by demon standards but devastatingly powerful by any mortal measure. He intended to bind them as servants using Deoric commands inscribed in the palace's architecture. A binding holds a demon by stating truly what it is, and every one that Veleth had studied was written for the shadow-natives of Malstaris. The demons of the Stalactites are a different kind of creature, so his inscriptions were false and held nothing. At first the seven followed his orders. They stopped as soon as they realized he could not compel them.
 
 Veleth died badly. The demons then found themselves trapped by a different mechanism: the darkstone walls of the palace itself. Nobody knows what makes the walls hold, or whether Veleth intended it. The demons cannot pass beyond the palace grounds. They have tried for three hundred years.
 

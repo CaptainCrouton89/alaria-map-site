@@ -81,7 +81,7 @@ You can breathe underwater and have a swim speed of 30 feet. You suffer no disad
 
 ### Tytheri (Blood Orc) — Blood Scent
 **Passive ability.**
-You can smell blood within 1 mile and track wounded creatures with perfect accuracy. When you deal damage to a bleeding creature (one that has taken a wound), add your heart die to the damage roll. If you consume magical blood, gain +2 to all physical ability checks for 24 hours.
+You can smell blood from miles away. Within 1 mile you can track wounded creatures with perfect accuracy. When you deal damage to a bleeding creature (one that has taken a wound), add your heart die to the damage roll. If you consume magical blood, gain +2 to all physical ability checks for 24 hours.
 
 ### Xi'ivrach (Divine Orc) — Stone-Bearer's Strength
 **Passive ability.**

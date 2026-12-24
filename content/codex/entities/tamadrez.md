@@ -2,7 +2,7 @@
 id: "3337"
 name: "Tamadrez"
 entityType: region
-blurb: "The nominally independent north of Pesalolo: a scatter of creole harbor villages that buy their freedom from Gorath in coin, in silence, and in bodies."
+blurb: "A divided island country: creole harbor villages in the north that buy their freedom from Gorath, and a southern coast where Gorath takes Drasnian slaves."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3337/banner.webp
 coordinates: [202, 351]
 zoomLevel: 2
@@ -10,21 +10,21 @@ tags: ["state", "nation", "shacklands"]
 sources: ["all_sections_formatted/Rimihuica.md#L7229"]
 relations:
   - { rel: spatial, kind: within, target: "3275" }
-  - { rel: spatial, kind: borders, target: "3276", note: "S - Freedom Mountains spine divides the island" }
-  - { rel: spatial, kind: borders, target: "3305", note: "SE - Slaver's Coast (southern coast, Gorathi)" }
-  - { rel: polity, kind: tributaryOf, target: "3178", note: "slave-supply tribute; nominally independent north" }
+  - { rel: polity, kind: tributaryOf, target: "3178", note: "slave-supply levy, paid by the nominally independent north" }
 review:
   aiWritten: false
   action: keep
-  notes: "Wave-6 political body authored (W7). Northern creole coast of Pesalolo; tributary to Gorath via slave-supply levy + the navigation-fee bribe economy; resistance that waits for a succession opening. No capital pin (loose village collection)."
+  notes: "Wave-6 political body authored (W7). Covers the whole island of Pesalolo: a free creole north, and a southern coast held by Gorath. The north is tributary to Gorath via slave-supply levy + the navigation-fee bribe economy; resistance that waits for a succession opening. No capital pin (loose village collection)."
 ---
-Tamadrez is the northern half of Pesalolo, the half the Freedom Mountains keep on the far side of the slave coast, and on paper it is a free country. In practice it is the part of the island Gorath decided was not worth the cost of conquering. There is no king and no capital, only a string of harbor villages along the northern shore: Pelaka, Huka, Bakau, and a dozen smaller, each run by its own headman and represented to the empire by a Harbor-Reeve who answers for the tribute. The villages share a coast, a creole tongue three centuries in the making, and a common understanding of what their freedom is actually worth.
+Tamadrez is one country in two parts, and together they cover the island of Pesalolo. The Freedom Mountains run the length of it and divide the north from the south. Along the southern shore is the Slaver's Coast, which Gorath has controlled for three centuries. Its ships call from port to port there and carry Drasnian dwarves away to the markets of Azantir, thousands of them every year.
 
-It is worth exactly what they pay for it, and they pay constantly. Gorath does not garrison the north because it does not need to. The mountains wall it off, Agtakkeri's dragon-haunted waters wall off the sea approaches, and the only thing the empire wants from Tamadrez it can extract without ever stationing a legion there. The north's whole political life is the management of that extraction.
+The north is free on paper. In practice it is the part of the country Gorath decided was not worth the cost of conquering. There is no king and no capital, only a string of harbor villages along the northern shore: Pelaka, Huka, Bakau, and a dozen smaller, each run by its own headman and represented to the empire by a Harbor-Reeve who answers for the tribute. The villages share a coast, a creole tongue three centuries in the making, and a common understanding of what their freedom is actually worth.
+
+It is worth exactly what they pay for it, and they pay constantly. Gorath does not garrison the north because it does not need to. The mountains wall it off, Agtakkeri's dragon-haunted waters wall off the sea approaches, and the only thing the empire wants from the north it can extract without ever stationing a legion there. The north's whole political life is the management of that extraction.
 
 #### The price of not being conquered
 
-Tamadrez pays Gorath a tribute, and part of the tribute is people. The headmen are handed a levy each season, a count of bodies the north must produce for the ships, and they fill it the way such things are always filled: with debtors, with the convicted, with the surplus poor, with whoever a village can least afford to defend. It is smaller than the mass extraction of Drasnian dwarves on the southern coast, and it is the more corrosive for being self-inflicted. The Slaver's Coast is robbed. The north sells.
+The north pays Gorath a tribute, and part of the tribute is people. The headmen are handed a levy each season, a count of bodies the north must produce for the ships, and they fill it the way such things are always filled: with debtors, with the convicted, with the surplus poor, with whoever a village can least afford to defend. It is smaller than the mass extraction of Drasnian dwarves on the southern coast, and it is the more corrosive for being self-inflicted. The Slaver's Coast is robbed. The north sells.
 
 > The levy comes due at Pelaka the week after the long tides. The reeve's clerk reads the count from a slate, and the headmen who are short stand at the back and do not meet each other's eyes. No one has ever rioted on a levy day. Everyone has done the arithmetic that says it is better the man beside you than the man in your own house.
 
@@ -32,7 +32,7 @@ The rest of the tribute is service. The northern harbors provision the slaver fl
 
 #### The navigation-fee economy
 
-The thing that actually runs the north is graft, and the graft has a name. The navigation fee is a payment a village makes so that the Slavewatch patrols will be elsewhere on a chosen week. It is collected on the Tamadrezan end by the Harbor-Reeve of Pelaka, Kishuntar, who carries it down through the passes to the fortress and into the ledger of Helmo, Tribune Volso's broker. This is one mechanism with two ends, not two arrangements. What Slavewatch books as a comfort-fund donation is what a northern headman books as the cost of a quiet week. Beneath it sits a whole economy of smaller bribes, festival gifts to garrison sergeants, and brokered debts, kept turning by creole middlemen like Tamboxal who know everyone's accounts and settle them without anyone going to law.
+The thing that actually runs the north is graft, and the graft has a name. The navigation fee is a payment a village makes so that the Slavewatch patrols will be elsewhere on a chosen week. It is collected on the northern end by the Harbor-Reeve of Pelaka, Kishuntar, who carries it down through the passes to the fortress and into the ledger of Helmo, Tribune Volso's broker. This is one mechanism with two ends, not two arrangements. What Slavewatch books as a comfort-fund donation is what a northern headman books as the cost of a quiet week. Beneath it sits a whole economy of smaller bribes, festival gifts to garrison sergeants, and brokered debts, kept turning by creole middlemen like Tamboxal who know everyone's accounts and settle them without anyone going to law.
 
 The fee began as a smuggler's tool, a way to move untaxed fish and contraband past the patrols. It still does that. It also, in a fact known to almost no one, moves escaped slaves: the same patrol-blind window a village buys for its contraband will pass a column of fleeing Drasnians just as well, and the man who sets the windows has quietly made the empire's own bribe-channel the safest road off the island. The collaborator the north most despises is the reason the escape network works at all. That contradiction is not resolved anywhere; it simply sits under the coast's whole economy, paying for itself either way.
 
@@ -49,11 +49,11 @@ None of it has moved yet. The opening has not come, the gold accumulates, the ce
 <!-- author-notes -->
 Wave-6 W7 rewrite. entityType kept as region (per authoring-plan §1 row). Old blurb was a stale cross-ref to a nonexistent "Tamadrez (state)" entity — replaced with a real one-liner. review.aiWritten flipped true→false (now human-authored).
 
-EDGE AUTHORED: tamadrez (3337) → polity/tributaryOf → 3178 (gorath, existing), note "slave-supply tribute; nominally independent north".
+EDGE AUTHORED: tamadrez (3337) → polity/tributaryOf → 3178 (gorath, existing), note "slave-supply levy, paid by the nominally independent north".
 
 §4 BACKLINK ADDED (this file): named Sigvar — the Trømgar agent moving the Warcouncil of Levke's gold — in §The resistance that waits. Originating reference is W6b's person-sigvar-dnyhak. grep "\bSigvar\b" = zero hits at author time (W6b lands it).
 
-Coined Tamadrezan names referenced/created: Kishuntar, Tamboxal, Ixchanil, Achtomo — all PROVISIONAL, all zero-hit grep-clean. Existing northern towns referenced by name (not coined, not edited): Nadang (manual-mphem9k4-osaxc), Embok (manual-mphe45uj-12xw4), Pelaka (manual-mphdwy3e-jc5a0) — all within 3337.
+Coined Tamadrezan names referenced/created: Kishuntar, Tamboxal, Ixchanil, Achtomo — all PROVISIONAL, all zero-hit grep-clean.
 
 Canon matched: pesalolo.md (north/south split, Freedom Mountains spine, Drasnian dwarves = the enslaved southern population), slavewatch.md:33 (navigation-fee mechanism, Helmo/Volso), creature-agtakkeri.md (northern sea death-zone). The Tamadrezan body-levy is authored as a SMALLER, self-inflicted stream distinct from the mass Drasnian extraction in the south — does not contradict "Drasnian dwarves are the enslaved population".
 
@@ -61,3 +61,4 @@ No capital pin (loose village collection — no capitalOf, consistent with prior
 
 - The levy and the navigation fee are collected at Pelaka, and the harbor villages named are Pelaka, Huka and Bakau, all painted on the northern coast. The page used to name Nadang, which is inland south of the mountains, and Embok, which is upriver.
 - The north supplies the slave fleet overland, through the passes. The page used to have the fleet provisioned and repaired in the northern harbors, which the dragon closes to it.
+- Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. On this page "the north" means the free harbor villages. The Slaver's Coast (3305) and the Freedom Mountains (3276) are inside the country, so they are `within` it and it has no `borders` edge to them. The page used to define Tamadrez as the northern half only. Do not cut it back to the northern half.

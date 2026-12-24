@@ -4,20 +4,30 @@ name: "Swordsmen"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "The Swordsmen are a notorious seafaring people whose name strikes fear into merchant vessels across the known seas."
+blurb: "Expert swordsmen of the Drifting Isles who travel by canoe with swordfish as scouts. Some leave their tribes to become pirates."
 relations:
-  - { rel: culture, kind: worships, target: "daemon-marolan" }
+  - { rel: culture, kind: worships, target: "daemon-marolan", note: "the pirates who have left the tribes" }
 sources:
   - "races/Swordsmen.md"
 review:
   aiWritten: false
   action: keep
 ---
-The Swordsmen are a notorious seafaring people whose name strikes fear into merchant vessels across the known seas. They are bronze-skinned human seafarers, an ethnic people of humankind, not a separate lineage. Their bronze skin bears faint scale patterns, but it's their eyes that truly unnerve—beady and dark like a shark's, constantly calculating weakness and opportunity. These eyes can shift from appearing almost human to utterly predatory in an instant, betraying the cold ruthlessness that lurks beneath even the friendliest smile.
+The Swordsmen are a tribal people of the [[4209|Drifting Isles]], where the islands move with the currents. They are human, with bronze skin marked by faint scale patterns. Strangers remember their eyes, which are beady and dark like a shark's. The eyes can look almost human and then turn predatory in an instant, even while their owner is smiling.
 
-Born to the blade and raised on the deck, Swordsmen possess an almost supernatural ability to fight in the chaotic environment of ship-to-ship combat. They treat sword fighting not as an art but as a brutal necessity, incorporating dirty tricks and psychological warfare that would make honorable duelists blanch. Their techniques involve using the ship itself as a weapon—rigging, railings, and rolling decks all become extensions of their blade work.
+The tribes follow the islands as they drift, and they travel by canoe. Many of the islands lie just under the surface, where a ship would tear its keel off. A canoe seldom runs aground on them, and little is lost when it does. Swordfish swim alongside as scouts. The Swordsmen have a natural connection to these fish and hold them sacred, and they have a weaker connection to many of the sea's other hunters. They also pilot ships through the isles, and they ask to be paid in iron.
 
-The Drifting Isles that spawned them are a lawless collection of hidden ports and treacherous passages where might makes right and cunning makes rich. Young Swordsmen learn to scheme before they can properly walk, playing elaborate games of betrayal and alliance that prepare them for the cutthroat world of piracy. Even those who leave the criminal life behind carry these instincts, seeing every interaction as a negotiation and every friendship as a potential betrayal.
+### The sword
+
+Swordsmen learn the blade as children, on wet rock and in rolling canoes, and few fighters anywhere are better with one. They treat sword fighting as a brutal necessity and have no patience for the rules of a formal duel. They will fake a wound or insult a man's dead brother to make him careless, and they aim for the straps and joints of his armor. On board ship they catch hold of the rigging and strike as the deck rolls under their opponent.
+
+Children also play long games of alliance and betrayal, and the winner is usually the one who works out first what the others want. Adults use the same skill on strangers. A pilot likes to watch a captain for a while before he names his price.
+
+### The pirates
+
+Many merchants know the Swordsmen only as pirates, and believe that the whole people lives by raiding. The pirates are Swordsmen who have left their tribes. They sail in ships, and they swear to [[daemon-marolan|Marolan]] before a raid as Drachma captains do. The tribes do not raid with them.
+
+A tribe will sometimes shelter pirates who are being hunted. Canoes come out to lead them in among the islands, and a ship that follows risks being wrecked. The tribes argue about this, because the merchants who are robbed also pay for pilots. Some captains have begun to ask a pilot which tribe he comes from before they hire him. No tribe takes in a pirate who was cast out for harming a swordfish.
 
 ### Aspects
 - Born to the blade and the betrayal
@@ -45,3 +55,8 @@ You have an uncanny ability to spot opportunity and weakness. Once per day, afte
 - What would this person kill for?
 - What is this person trying to hide?
 - Who does this person answer to?
+
+<!-- author-notes -->
+- Settled from Silas's notes (Swordsmen.md): the pirates are Swordsmen who have left their tribes. The tribes sometimes shelter them and do not raid with them. This page used to make the whole people pirates.
+- The canoes, the connection to swordfish and to other ocean predators, and the shelter are from the same note. The tribes, the scouting swordfish and the pay in iron are on drifting-isles.
+- Made up here: the tribes' argument about shelter, the captains who ask a pilot's tribe, and the refusal to shelter anyone cast out for harming a swordfish.

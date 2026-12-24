@@ -42,7 +42,7 @@ Ask the players who goes first down the path. Then ask one escapee what he or sh
 
 The contact at the summit was Nelitza, a goatherd of fourteen from [[manual-mphe05mn-qgp4i|Shlek]]. She saw soldiers' fire at the ford, thought it was all over, and ran. She has the rest of the party's pay in her pocket and thinks that she has got nine people killed. She is hiding three miles below the summit.
 
-She was to take the group to the head of the Hokong river, where a vine-cutter called Tuxaro keeps canoes. The river runs down to [[manual-mphdwfwf-2xx6w|Wasoo]], on the coast of [[3337|Tamadrez]]. In Wasoo anyone who sits down in the net-shed and mends is fed, and may not be asked who they are.
+She was to take the group to the head of the Hokong river, where a vine-cutter called Tuxaro keeps canoes. The river runs down to [[manual-mphdwfwf-2xx6w|Wasoo]], on the northern coast of [[3337|Tamadrez]]. In Wasoo anyone who sits down in the net-shed and mends is fed, and may not be asked who they are.
 
 Wasoo owes Gorath four people this season. The headwoman, [[person-matanu|Matanu]], has chosen two. The harbor-reeve [[person-kishuntar|Kishuntar]] comes for all four on day 12.
 

@@ -27,7 +27,7 @@ That peace is over.
 
 A massive civil war has erupted. The northern region has declared independence from the rest of the state, and what began as political grievance has become open slaughter. Armies are assembling. Villages burn. The roads are no longer safe.
 
-The causes seem absurd to outsiders: disputes over festival rights, river toll allocations, and which capital gets to host the Philosopher's Congress. But beneath the theatrical grievances lie real fractures—northern Scalawags resent generations of taxation without representation, conscription quotas that fell disproportionately on their villages, and the perception that Tadinu's bureaucrats have grown fat while northern farmers starve.
+The causes seem absurd to outsiders: disputes over festival rights, river toll allocations, and which capital gets to host the Philosopher's Congress. This year the Congress meets in [[galagaoui|Galagaoui]]. But beneath the theatrical grievances lie real fractures—northern Scalawags resent generations of taxation without representation, conscription quotas that fell disproportionately on their villages, and the perception that Tadinu's bureaucrats have grown fat while northern farmers starve.
 
 The rebellion began when the northern council refused to send its tithe-wagons south. Tadinu sent tax collectors backed by armed escorts. The escorts never returned. Now the Stalking Fields run red, and both sides claim the other struck first.
 

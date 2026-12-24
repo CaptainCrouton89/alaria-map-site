@@ -13,7 +13,7 @@ relations:
 ---
 Misanda Mulu surrounds the southern part of Lake Tonactlet Chipe, and its eastern shore runs north almost to Mityata in Mpaso. Its lowlands are wet, fertile and thickly planted with plantains, and south of the farms the ground turns to forest. The lake reaches into the middle of the state as a narrow inlet, so its western and eastern halves are joined by boats and by the road that runs around the inlet's end through Sendabat and the capital, Sarmamayo.
 
-The western towns, Misiwada and Busemjansi, live by fishing and trade with Samani along the shore road. Mbarara and Kamaga grow food for the capital. Wola and Moragawa, farthest up the eastern shore, deal mostly with Mpaso, whose border lies just north of them. Wola builds boats, and lately its landing has been full of merchants from Mityata who take a long time to choose one. The shore road joins them to Bundiyunga and the towns farther south. Beyond Sarmamayo the Sivava Noni leads southeast toward the timber country, where villages owe the state felled trees instead of cloth.
+The western towns, Misiwada and Busemjansi, live by fishing and trade with Samani along the shore road. Mbarara and Kamaga grow food for the capital. Wola and Moragawa, farthest up the eastern shore, deal mostly with Mpaso, whose border lies just north of them. Moragawa is the market city of that shore. Wola builds boats, and lately its landing has been full of merchants from Mityata who take a long time to choose one. The shore road joins them to Bundiyunga and the towns farther south. Beyond Sarmamayo the Sivava Noni leads southeast toward the timber country, where villages owe the state felled trees instead of cloth.
 
 ### An unexpected refusal
 

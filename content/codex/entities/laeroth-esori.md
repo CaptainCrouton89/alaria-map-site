@@ -46,7 +46,7 @@ This is why confederation disputes, however heated, never escalate to war. The t
 
 Representatives gather at Laeroth Esori when major decisions must be made. Each kingdom sends four representatives, two men and two women, following ancient protocol. Meetings can last days or weeks depending on the matter at hand.
 
-Each kingdom has one vote, and two of the three carry any binding decision. The rule frustrates Lenora, which has the largest population and loses whenever Illron and Deo Esari vote together. They remind Lenora that population wasn't the basis for the original agreement.
+Each kingdom has one vote, and two of the three carry any binding decision. The rule frustrates Lenora, which has the largest population and loses whenever Illron and Deo Esari vote together. Lenora has argued that its larger population entitles it to send more representatives. The other two remind Lenora that population wasn't the basis for the original agreement.
 
 #### The session the stones are waiting for
 

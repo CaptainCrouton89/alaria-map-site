@@ -15,7 +15,7 @@ review:
   archetype: ai-ok
   action: keep
 ---
-The Dalizi Confederation is a league of forty-four states around Lake Tonactlet Chipe. Member states lie on every side of the lake, from the mountains to its north and northeast to the savanna in the west and the foothills of the Dragon's Spine in the south. They share a treaty and a way of counting money. Five more city-states lie inside the Confederation's borders and never signed the treaty. They use its money and its roads, send no delegate to its assembly and cannot call on its army. Each keeps its own ruler, its own soldiers and usually its own quarrel with the state next door.
+The Dalizi Confederation is a league of forty-four states around Lake Tonactlet Chipe. Member states lie on every side of the lake, from the mountains to its north and northeast to the savanna in the west and the foothills of the Dragon's Spine in the south. They share a treaty and a way of counting money. Five more city-states lie inside the Confederation's borders and never signed the treaty: [[1881|Buti]], [[1911|Daboni]], [[1912|Dalibela]], [[1934|Jowdo]] and [[1936|Turbuni]]. They use its money and its roads, send no delegate to its assembly and cannot call on its army. Each keeps its own ruler, its own soldiers and usually its own quarrel with the state next door.
 
 The Confederation's elected head, Paramount Makisani III, is dying. She has held office for thirty-two years and is not expected to live another two. Three candidates want her place, and none of them has the votes to take it.
 
@@ -27,7 +27,7 @@ The Mwali is the yearly assembly. Every member state sends one delegate, whateve
 
 When two states quarrel, they take the case to the Paramount. She judges it herself or names another ruler to judge in her place. The losing state can appeal to the Mwali, which can overturn the judgment by a two-thirds vote. While there is no Paramount, new cases wait. The Mwali still hears appeals from judgments already given.
 
-The only punishment the Mwali can give is expulsion, which no large state has ever faced. Three states keep armies larger than the treaty allows, and thirty delegates have never agreed to act against them. The Mwali can also change the treaty itself by a two-thirds vote. That is how Dhabisa lost its Elector's seat in the peace that ended the War of Broken Oaths.
+The treaty limits the size of each state's army and forbids armed people from one state to enter another without leave. The only punishment the Mwali can give is expulsion, which no large state has ever faced. Three states keep armies larger than the treaty allows, and thirty delegates have never agreed to act against them. The Mwali can also change the treaty itself by a two-thirds vote. That is how Dhabisa lost its Elector's seat in the peace that ended the War of Broken Oaths.
 
 The Seven Electors choose the Paramount and do nothing else. Chilala, Mpaso, Samani, Misanda Mulu, Kafula and Nikpato each have a permanent seat. When a Paramount dies, the small states draw lots for the seventh. The winning state's delegate to the Mwali casts its vote until a candidate wins four.
 
@@ -78,5 +78,5 @@ The Seven Electors sets out what each courted Elector wants and what would chang
 
 <!-- author-notes -->
 The host city for the current year, 3376, is not established. The Confederation page says only that the Electors meet wherever the Mwali sits. Name a host only if play needs the Paramount to die this year.
-The map has thirty-seven city-states and twelve larger states. The five that never signed are not named yet. Choose them from the city-states whose pages are still empty; Sumda, Kanguka and Miruyogoro are members.
+The map has thirty-seven city-states and twelve larger states. The five that never signed each say why on their own pages. Sumda, Kanguka and Miruyogoro are members.
 Mbabazi is a voice for the quotation and has no other role.

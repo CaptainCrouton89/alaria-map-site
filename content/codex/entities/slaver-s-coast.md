@@ -8,9 +8,9 @@ zoomLevel: 3
 tags: ["coast", "geography", "shacklands"]
 sources: ["all_sections_formatted/Rimihuica.md#L6936"]
 relations:
-  - { rel: spatial, kind: within, target: "3275" }
+  - { rel: spatial, kind: within, target: "3337" }
 ---
-The southern coast of Pesalolo, from Divinity Passage in the east to the Tishkung foothills in the west. Gorath has held it for three centuries, taking Drasnian dwarves for the empire's labor without treaty or negotiation. The regional framing is under Pesalolo. This entry is the operation that runs along the water.
+The southern coast of Pesalolo, from Divinity Passage in the east to the Tishkung foothills in the west. It is part of Tamadrez, the country that covers the whole island. Gorath has held this coast for three centuries, taking Drasnian dwarves for the empire's labor without treaty or negotiation. The regional framing is under Pesalolo. This entry is the operation that runs along the water.
 
 #### The extraction circuit
 
@@ -22,8 +22,9 @@ The whole circuit runs on the Slavewatch garrison's tariffs. Captains buy dockin
 
 #### The route the Moon Road steals
 
-The same predictability that makes the circuit efficient is what the escape network exploits. Slavers run east and north toward Azantir; the Moon Road runs its people the other way. Its main line goes north, over the passes of the Freedom Mountains to Wasoo on the Tamadrezan coast, and from there by boat to the Moon Wilds. An older way out leaves the island's northwestern coast, through water the empire cannot use. The northwestern approaches belong to Agtakkeri, who sinks any Gorathi hull in the channels around Shanori and so has sealed the northern sea to the slavers without meaning to protect anyone. A freed dwarf in a fishing skiff can cross water that would kill the captain who shipped him. It is the cruelest arithmetic on the coast: the dragon that drowns cargo and crew without distinction is also the single reason a small boat can run for the islands at all.
+The same predictability that makes the circuit efficient is what the escape network exploits. Slavers run east and north toward Azantir; the Moon Road runs its people the other way. Its main line goes north, over the passes of the Freedom Mountains to Wasoo on the northern coast, and from there by boat to the Moon Wilds. An older way out leaves the island's northwestern coast, through water the empire cannot use. The northwestern approaches belong to Agtakkeri, who sinks any Gorathi hull in the channels around Shanori and so has sealed the northern sea to the slavers without meaning to protect anyone. A freed dwarf in a fishing skiff can cross water that would kill the captain who shipped him. It is the cruelest arithmetic on the coast: the dragon that drowns cargo and crew without distinction is also the single reason a small boat can run for the islands at all.
 
 <!-- author-notes -->
 - The Moon Road's main line is the passes, Wasoo and the boat to the Moon Wilds. The page used to give the dragon's waters as its only way out.
 - The island is Shanori, as painted. The page used to say Shinori.
+- Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. Do not cut it back to the northern half.

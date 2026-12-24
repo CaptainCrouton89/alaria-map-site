@@ -4,7 +4,7 @@ name: "Kampaga"
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state that makes much of the forest's cloth money. Its stamp is cut in four, and any one of four families can stop the printing."
-coordinates: [315, 501]
+coordinates: [314.41, 500.62]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4583"]
 relations:

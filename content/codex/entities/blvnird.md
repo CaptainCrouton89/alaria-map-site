@@ -17,7 +17,7 @@ Blvnird is a city-state in Westrim, high in the [[2643|Baerlüen Mountains]] on 
 
 ### The roll-house
 
-A dwarf's spirit lasts in Celestia only while someone remembers its true name, so every clan-hall recites the roll of its dead on the night the year turns. The prayer goes to [[daemon-gromnuul|Grømnuul]]. Rolls burn, though, and halls are sacked or flooded. For as long as the Brotherhood has collected dues, a hall that pays them has been able to send its roll to Blvnird for safekeeping.
+On the night the year turns, the clan-halls recite the ordinary names of their dead as a prayer to [[daemon-gromnuul|Grømnuul]]. The rolls preserve the clan's history. Only someone living who remembers a dwarf's true name can keep that dwarf's spirit in Celestia. Rolls burn, though, and halls are sacked or flooded. For as long as the Brotherhood has collected dues, a hall that pays them has been able to send its roll to Blvnird for safekeeping.
 
 The rolls are cut into slate and shelved in galleries that go down into the mountain behind the city. Each autumn the halls send word of who has died. The cutters add the names, and a courier carries a copy to the hall, stands by while it is recited, and brings it back. The farthest halls run a year or two behind. A hall that has not paid gets no courier, and it recites what it can remember. Many halls keep a roll of their own and use Blvnird only as a safeguard. Those that were sacked or flooded, or were joined together from the remains of others, have nothing else.
 

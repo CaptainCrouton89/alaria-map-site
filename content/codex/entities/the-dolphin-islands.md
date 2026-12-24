@@ -21,7 +21,8 @@ review:
 ---
 West of Sheîr proper, the Dolphin Islands are sacred to the triton. Thousands of dolphins breed in these warm, protected waters. Triton warriors come to bond with the dolphins they'll ride into battle.
 
-During the annual dolphin breeding season the triton close these waters to all surface vessels. At other times a captain needs their permission to enter. Sheîr enforces both rules out of respect for the triton and for fear of making enemies of them.
+No ship may pass through the Dolphin Islands. Outside the breeding season the triton can give a captain permission to visit. In the breeding season no ship may enter. Sheîr enforces these rules out of respect for the triton and for fear of making enemies of them.
 
 <!-- author-notes -->
 - Direction from Sheîr corrected from southwest to west, about 115 miles on the map.
+- The ban on sailing through all year is from Silas's notes.

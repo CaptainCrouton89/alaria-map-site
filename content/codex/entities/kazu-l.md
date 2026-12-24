@@ -27,7 +27,7 @@ Kazül is the second civilization to hold this coast. The first was the Ederhi, 
 
 #### The strait toll
 
-Kazül is the last harbor outside the Tarkhon Empire that a ship clears on the northern shore of the Middle Sea, and that position is worth nearly as much to the throne as the glass. The water pinches into the Tarkhon Strait about 570 miles farther west. Many westbound ships put in here to refit or sell cargo before the Tarkhon officers count it at the narrows. The kingdom resents the toll the way the whole coast resents it, and unlike the rest of the coast it sees enough of the westbound traffic to make the resentment pay. Salomor's customs officers undercut the empire's where they can, and the smuggling that moves around the edge of the Tarkhon count is, without anyone saying so plainly, one of Kazül's steadier trades.
+Kazül is the last harbor outside the Tarkhon Empire that a ship clears on the northern shore of the Middle Sea, and that position is worth nearly as much to the throne as the glass. The water pinches into the Tarkhon Strait about 570 miles southwest of the port of Siqiel. Many westbound ships put in here to refit or sell cargo before the Tarkhon officers count it at the narrows. The kingdom resents the toll the way the whole coast resents it, and unlike the rest of the coast it sees enough of the westbound traffic to make the resentment pay. Salomor's customs officers undercut the empire's where they can, and the smuggling that moves around the edge of the Tarkhon count is, without anyone saying so plainly, one of Kazül's steadier trades.
 
 #### Dygalva & Seneka
 

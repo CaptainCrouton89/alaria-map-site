@@ -54,6 +54,8 @@ The Droaz runs roughly parallel, further east, draining the Purlin Hills and cen
 
 The Torga drains the southeastern jungle between the Bata Nujo and Deserted Hills, and reaches the sea at Ageito, on the southern coast. Its lowest stretch, below Aviz, is called the Sharma River. The youngest of Gorath's river corridors, the Torga valley has been actively settled over the past three generations as the empire pushes toward Nashua. It carries heavy military traffic alongside colonial barges and commerce.
 
+Two cities in the southeast matter to the army. [[manual-mphavd3j-i8l9q|Almagre]] is Gorath's port on the Sea of Seven Snakes, where recruits bound for Nashua learn to swim. [[manual-mphav9bl-xgcxh|Arez]], on the border with [[3250|Lethos]], has never had a garrison, so generals and marshals meet there in private.
+
 #### The Hill Regions
 
 Five distinct hill regions break up Gorath's jungle lowlands, each with its own character.

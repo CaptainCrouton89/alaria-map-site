@@ -1,6 +1,7 @@
 ---
 id: "manual-mphr58zv-kjc48"
-name: "Rothiemerchus"
+name: "Rothiemurchus"
+aliases: ["Rothiemerchus"]
 entityType: wilderness
 blurb: ""
 coordinates: [277, 141]

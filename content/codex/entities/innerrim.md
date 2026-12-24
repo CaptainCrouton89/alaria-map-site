@@ -34,13 +34,13 @@ The Cloud Mountains close off the south. They run from southeast to northwest an
 
 #### The Thunder Plains
 
-The Thunder Plains are open country between the Ishnit Jungles to the west and the main forest of the Godahi basin to the east. To the south, Raric Bay opens onto the Sea of Selagos, which separates mainland Rimihuica from the island of Pesalolo. Tamadrez is the northern half of that island.
+The Thunder Plains are open country between the Ishnit Jungles to the west and the main forest of the Godahi basin to the east. To the south, Raric Bay opens onto the Sea of Selagos, which separates mainland Rimihuica from the island of Pesalolo. The country of Tamadrez covers the whole of that island.
 
 #### States of the Innerrim
 
 Qet Yemani holds the west of the basin and is the largest of the five. The Tora Mazîl forest and the western swamps are in its territory. It is home to the Ulvsjael, a wolf-people who have adapted to life deep in the jungle. Da Trang, in the north, is the territory of the Ix'Tyrann, lizard-people known as ferocious killers.
 
-New Chimea, in the northeast, is a colony of the empire of Chimea. It holds land on both sides of the Seawatch Mountains, in the jungle and on the Emerald Coast. Vystrilik lies south of New Chimea on the eastern side of the basin and extends across the Tambrielle Mountains to the coast. Eoga is the southernmost of the five and borders the Cloud Mountains. Misty Marsh is in Eoga, and so is the Drift, where floating mats of plants shift from hour to hour and paths disappear.
+New Chimea, in the northeast, is a colony of the empire of Chimea. It holds land on both sides of the Seawatch Mountains, in the jungle and on the Emerald Coast. The empire is at war with Vystrilik, but the colony has given up on that war and is trying to take land from Da Trang instead. Vystrilik lies south of New Chimea on the eastern side of the basin and extends across the Tambrielle Mountains to the coast. Eoga is the southernmost of the five and borders the Cloud Mountains. Misty Marsh is in Eoga, and so is the Drift, where floating mats of plants shift from hour to hour and paths disappear.
 
 ### Koilos Mountains and Mighty Mountains
 
@@ -102,7 +102,7 @@ Ekadriel was a waystation east of Mount Tolaria, where practitioners rested and 
 
 <!-- author-notes -->
 - The page used to carry empty TODO sections titled Political Climate, What Makes It Interesting, and What Will Go Wrong. They were removed and are still unwritten. The Koilos Mountains section was also a TODO.
-- The page used to equate Pesalolo with Tamadrez. Tamadrez (3337) is only the northern half of the island.
+- Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. For a time this page said that Tamadrez was only the northern half. Do not cut it back to the northern half.
 - Vesimar's escape is stated as fact to match person-vesimar.
 - The Faewoods grew in minutes, to match 2890. The page used to say both "in an instant" and "in minutes".
 - The map puts Swampdeep northwest of the Godahi basin. The Green Mountains run along its north, not east (green-mountains-3038, da-trang). The Ishnit lies farther west in Westrim. South of the Thunder Plains, Raric Bay opens onto the Sea of Selagos, formerly spelled Selegos here.

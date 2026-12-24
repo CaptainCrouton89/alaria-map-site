@@ -2,7 +2,7 @@
 id: "daemon-mjulya"
 name: "Mjulya"
 entityType: daemon
-blurb: "Daemoness of good will; current cohort; former ally of Talressses, now his most active opponent."
+blurb: "Daemoness of good will; current cohort; former ally of Talresses, now his most active opponent."
 weight: standard
 tags: ["daemon"]
 aliases: []
@@ -18,6 +18,6 @@ review:
 
 **Worshipped by:** Communities that organize around mutual obligation: village councils, guild welfare systems, kin networks that care for their vulnerable. She has no single dedicated culture; her worship appears diffusely across many.
 
-Mjulya and Talressses were once close, allied daemons whose domains (good will and persuasion, respectively) had obvious overlap. The alliance broke when Talressses moved to steal Bylzar's followers through manipulation. Mjulya, recognizing the tactic for what it was, withdrew her followers from supporting Talressses entirely. Talressses's power collapsed in the aftermath, and he redirected his ambitions toward the Shailin halflings of Sestros.
+Mjulya and Talresses were once close, allied daemons whose domains (good will and persuasion, respectively) had obvious overlap. The alliance broke when Talresses moved to steal Bylzar's followers through manipulation. Mjulya, recognizing the tactic for what it was, withdrew her followers from supporting Talresses entirely. Talresses's power collapsed in the aftermath, and he redirected his ambitions toward the Shailin halflings of Sestros.
 
-Mjulya does not pursue Talressses; she simply unmakes what he builds. When his manufactured faith fades, as it will, her kind of worship tends to fill the space.
+Mjulya does not pursue Talresses; she simply unmakes what he builds. When his manufactured faith fades, as it will, her kind of worship tends to fill the space.

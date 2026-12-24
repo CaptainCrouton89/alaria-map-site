@@ -35,17 +35,17 @@ A spirit in Celestia lasts only while somebody living knows its true name, a sec
 
 ### Tearing a sheet
 
-A sheet can be pulled out of the robe and torn, and that frees the one spirit inside it. If somebody living knows the person's true name, the spirit goes on to Celestia. If nobody does, it ends. A sheet that has been pulled out stays whole until someone tears it.
+A sheet can be pulled out of the robe and torn, and that frees the one spirit inside it. The spirit crosses to Celestia. It lasts there only while somebody living remembers the person's true name. A sheet that has been pulled out stays whole until someone tears it.
 
-Rescuers can listen first. A few of the people in the robe know their own true names, and one who tells it to a living person has somebody to remember it, and will reach Celestia when the sheet is torn. It takes trust. Until the sheet is torn, anyone who knows the name and a little Deoric can use it to command the spirit inside.
+Rescuers can listen first. A few of the people in the robe know their own true names, and one who tells it to a living person can survive in Celestia after the sheet is torn. It takes trust. Until the sheet is torn, anyone who knows the name and a little Deoric can use it to command the spirit inside.
 
-Destroying the Graywrit tears every sheet still in the robe at once. A few of the dead reach Celestia, and most of them end. Someone who knows their own true name usually keeps it secret until they are on their deathbed, and the people the grid kills die asleep, with no chance to tell anyone. In parts of the labyrinth, families who have learned a true name now pass it on early, to a child or a sister, in case the grid takes them first.
+Destroying the Graywrit tears every sheet still in the robe at once. All the freed spirits cross to Celestia, where most of them end at once. Someone who knows their own true name usually keeps it secret until they are on their deathbed, and the people the grid kills die asleep, with no chance to tell anyone. In parts of the labyrinth, families who have learned a true name now pass it on early, to a child or a sister, in case the grid takes them first.
 
 So anyone who corners the Graywrit has a choice to make. They can kill it and end thousands of people who are still awake and talking. They can hold it still, or bargain with it, and go through the robe sheet by sheet, asking each person what they want and whether they know their true name. Or they can pull out the one they came for and run.
 
 ### Hooks
 
-*The voice in the corridor.* Ilena Marolin's husband died in his sleep in the spring. Three times since then she has heard him go past her door at night, and the last time he said her name. He told her his true name years ago, so if his sheet is torn he will reach Celestia. She will pay whoever brings him out. Last night she heard the robe go by again. Nobody in her square has died yet this month, and the wardens have already said they won't burn anyone for it. She thinks the Graywrit is staying close by to wait.
+*The voice in the corridor.* Ilena Marolin's husband died in his sleep in the spring. Three times since then she has heard him go past her door at night, and the last time he said her name. He told her his true name years ago, so if his sheet is torn he will last in Celestia as long as she remembers it. She will pay whoever brings him out. Last night she heard the robe go by again. Nobody in her square has died yet this month, and the wardens have already said they won't burn anyone for it. She thinks the Graywrit is staying close by to wait.
 
 *The buyer.* A broker is hiring people to take the Graywrit alive with its robe whole. The dead in it include officials, smugglers and at least one vault-builder, and the broker means to question them and sell what they know. It can't be beaten senseless, because the sheets all tear when it falls. She pays very well. Some of the people in the robe have heard about her, and they are asking for help.
 
@@ -56,7 +56,7 @@ So anyone who corners the Graywrit has a choice to make. They can kill it and en
 <!-- author-notes -->
 There is one Graywrit. It takes in the material worth keeping from an entry that has been removed: the dead who have been kept too long and want to end, the choice made person by person, and the king two governments both claim.
 
-A held spirit lasts while something holds it, whether or not anyone remembers it. When it is let go it reaches Celestia only if someone living knows its true name. The Graywrit does not know its victims' true names and has no use for them.
+A held spirit lasts while something holds it, whether or not anyone remembers it. When it is let go it crosses to Celestia, and it lasts there only while someone living knows its true name. The Graywrit does not know its victims' true names and has no use for them.
 
 It collects people because it has no life of its own to remember, and it wants theirs. It can be bargained with, and a story it has never heard is worth a good deal to it.
 

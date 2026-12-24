@@ -11,4 +11,4 @@ relations:
 review:
   aiWritten: true
 ---
-Families along the river who have sheep and nobody to mind them send to Retri Gali. Most of its men and women hire themselves out as shepherds, and are away for ten months of the year, seldom near a temple. When one of them dies, a tuft of wool is put in the hand before the burial, so that [[daemon-talressses|Talressses]] will see what the work was and not ask why he saw so little of them.
+Families along the river who have sheep and nobody to mind them send to Retri Gali. Most of its men and women hire themselves out as shepherds, and are away for ten months of the year, seldom near a temple. When one of them dies, a tuft of wool is put in the hand before the burial, so that [[daemon-talressses|Talresses]] will see what the work was and not ask why he saw so little of them.
