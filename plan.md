@@ -1,0 +1,17 @@
+# Plan for dalizi-shemu
+- forest-of-fear: Strangers feel a dread here after dark, and elephants are the cause of it.
+- foro-river: People looking for Riki Lake sometimes follow this river by mistake.
+- geblinir: aloes cut by Luyuge healers for burns
+- hills-of-stone-birds: Ox drivers on the track from Kafula measure their journey by the shapes of these rocks.
+- kravakus-forest: Kampaga's black cloth begins with leaves picked at the southern edge of this forest.
+- poacher-s-wood: Honey hunters may enter this wood freely, provided they carry nothing that could kill a pig.
+- shogo: One road follows this river from the hills to the sea, and there is one bridge.
+- starbreak-hills: The rock here splits into clear, shining sheets that are used in lanterns.
+- stoneshark-hills: Stone teeth from ancient sharks wash out of the gullies here, far from any sea.
+- sumeywe: Two branches from Dhabisa meet at Sumda, bringing grain down one valley and timber down the other.
+- madwood: A wood in open grassland where last year's directions are of no use.
+- notosansi-river: Herders water their cattle only on the last stretch of this river, below the forest.
+- walling-hills: Herders use these dry hills for a few weeks after the rains and pen their calves in stone rings.
+- sapphire-hills: Blue flowers gave these hills their name, and visitors still ask about the gems.
+- risen-hills: Cattle from three states share the grass on these hills.
+- fenabenzidi: Chilala's fishing families follow this river down to a lake their state does not touch.
