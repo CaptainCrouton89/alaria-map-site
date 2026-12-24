@@ -2,7 +2,7 @@
 id: "2701"
 name: "Husakas"
 entityType: wilderness
-blurb: "The southwestern reaches of the Dunes of Kunagi, where the sand sea breaks against the ancient fossil hills of Gyerekas and thins toward the Spotted…"
+blurb: "Desert in the southwestern Dunes of Kunagi where the water erases the memory of anyone who drinks it. Clans of scorpion riders live here."
 coordinates: [180, 278]
 zoomLevel: 4
 tags: ["desert", "geography", "culture"]
@@ -16,100 +16,76 @@ review:
   action: keep
   notes: "Husakas: scorpion-rider culture, cursed memory-stealing streams, Twice-Born. Geographically grounded in SW Dunes of Kunagi (coord 180,278). Specific and coherent."
 ---
-The southwestern reaches of the Dunes of Kunagi, where the sand sea breaks against the ancient fossil hills of Gyerekas and thins toward the Spotted Forest. Husakas is both a place and a people, the scorpion riders who have claimed this unforgiving territory as home for longer than anyone can remember.
+Husakas is the southwestern part of the Dunes of Kunagi, where the sand runs up against the fossil hills of Gyerekas and thins out toward the Spotted Forest. Its water destroys the memory of anyone who drinks it. The people who live here are also called the Husakas. They are clans of scorpion riders, and they have held this territory for longer than any of them can remember.
 
-Which is fitting, given what the land does to memory.
+### The cursed streams
 
-#### The Cursed Streams
+Husakas has more water than most of the deep desert. When the rare rains come, streams and creeks run for a season and collect in rocky pools and underground cisterns. Travelers dying of thirst find them, thank their luck and drink.
 
-Husakas contains something rare in the deep desert: water. Seasonal streams and creeks flow during the rare rains, collecting in rocky pools and underground cisterns. Travelers dying of thirst have praised their fortune upon finding these waters.
+Anyone who drinks loses their long-term memory, completely and permanently. It happens all at once. Victims forget their name, their family and everything that has ever happened to them, but they can still speak, use the skills they learned and recall general knowledge.
 
-Then they drink.
+The curse belongs to the region. Water carried across the border becomes ordinary and safe to drink. Inside Husakas, rain is cursed as soon as it touches the ground, and so is the water in every stream and pool. Even the morning dew can take a few memories from someone careless.
 
-The water of Husakas carries a terrible curse. Those who drink from its streams suffer complete and permanent loss of long-term memory. The loss is a clean severance, not a gradual fading. Victims forget their names, their families, their entire lives before that moment. They retain language, skills, and general knowledge, but every personal memory vanishes like morning dew.
+The scorpion riders say the curse came from the Prince who lives in the House of the Scorpion, and that he meant it as both a gift and a punishment. None of them remember enough to confirm it.
 
-The curse is bound to the region itself. Water transported beyond Husakas's borders becomes ordinary, harmless. But within this territory, every stream, every pool, every drop of rainfall that touches the ground carries the forgetting. Even the morning dew can steal pieces of you if you're not careful.
+### The scorpion riders
 
-The scorpion riders say the curse came from the House of the Scorpion, a gift and a punishment from the Prince who dwells there. Whether this is true, no one remembers.
+Husakas culture is built around two things: the giant scorpions the riders bond with, and the memories they protect even more carefully than their water.
 
-#### The Scorpion Riders
+#### The scorpion bond
 
-The Husakas people have adapted to their cursed homeland in ways that would kill outsiders. Their culture revolves around two pillars: the scorpions they bond with, and the memories they guard more jealously than water.
+The giant scorpions of Husakas grow to the size of horses, and their chitin ranges from rust-red to deep black. A rider bonds with one in a ritual of mutual venom exchange that changes both of them permanently. From then on the rider can sense the scorpion's mood, location and needs. The scorpion becomes more than an animal, though the riders find it hard to say exactly what it gains.
 
-##### Scorpion Symbiosis
+The riders depend on their scorpions for much more than transport. Carefully extracted venom paralyzes prey, so a rider can drink the animal's blood in place of water. A scorpion's body gives shade and puts out surprisingly little heat. Scorpions can also find water underground, but they cannot tell cursed water from clean. In an emergency, a rider can drink the hemolymph, the scorpion's blood, from a dying mount. Doing so breaks the bond, which is painful, and the riders consider it a terrible sacrifice.
 
-The giant scorpions of Husakas grow to the size of horses, with chitin ranging from rust-red to deep black. The riders do not tame them; they bond with them, in a ritual involving mutual venom exchange that leaves both partners permanently changed. A bonded rider can sense their scorpion's moods, location, and needs; the scorpion gains something harder to define, a connection that makes it more than animal.
+#### Guarding memory
 
-Bonded scorpions provide survival advantages beyond mere transportation:
-- Their venom, carefully extracted, can paralyze prey animals, allowing riders to drink blood for hydration
-- Scorpions can locate underground water sources—though they cannot tell cursed from clean
-- A scorpion's chitinous body provides shade, and they generate surprisingly little heat
-- In emergencies, a rider can drink the hemolymph from a dying scorpion's body, a terrible sacrifice that severs the bond painfully
+One careless sip can erase a person's past, so the Husakas value memories above any other possession. They treat a person's memories as their wealth and their soul.
 
-##### Memory as Wealth
+Memory Keepers spend their lives memorizing what the clans cannot afford to lose. They know every family's lineage, the laws and customs, where the safe water is, and the history of each feud and alliance. A Keeper never travels alone and never approaches water without three witnesses, and the whole community protects them. The Husakas consider killing a Memory Keeper worse than any other murder, because thousands of memories die with the victim.
 
-In a land where memory can be stolen by a careless sip, the Husakas prize memory above all other possessions. A person's recollections are their wealth, their identity, their soul. This has shaped their entire culture:
+Every night the riders gather for the Telling, where they share memories aloud so that several people hold each one. They include ordinary things, such as what they ate, what they saw and who they spoke to. If one of them forgets, the others can remember for them.
 
-**Memory Keepers** — Specialized individuals who dedicate their lives to memorization. They carry the lineages of every family, the laws and customs, the locations of safe water, the histories of feuds and alliances. A Memory Keeper never travels alone, never approaches water without three witnesses, and is protected by the entire community. Killing a Memory Keeper is the worst crime imaginable, worse than murder, because you've killed thousands of memories, not just one person.
+Each rider also has a name chain, made up of their own name, their parents' names, their grandparents' names and so on back through seven generations. They recite it every day. A rider who cannot finish the chain knows that something has been taken.
 
-**The Telling** — Nightly ritual where riders share memories aloud, ensuring that important knowledge exists in multiple minds. Even mundane memories are shared: what you ate, who you spoke to, what you saw. If one person forgets, others remember for them.
+### The Twice-Born
 
-**Name Chains** — Every Husakas carries a chain of names: their own, their parents', their grandparents', back seven generations. They recite this chain daily. If you cannot recite your chain, something is wrong.
+Some people who drink the cursed water die. The Husakas call the survivors the Twice-Born, and they welcome them as people reborn into the tribe. Each one is given a new name and a new family, chosen from volunteers, and is taught the customs from the beginning. The community treats them tenderly. It mourns the person who was lost and accepts the new one, and many Twice-Born go on to lead productive lives among the clans.
 
-#### The Twice-Born
+Some people drink on purpose, because they carry grief, guilt or memories they cannot live with. This ritual is called the Forgetting. It requires witnesses who will remember what the drinker has chosen to lose. The community does not judge the choice. It mourns the person who existed before.
 
-Not everyone who drinks the cursed water dies. Some survive as blank slates, the Twice-Born.
+### Geography
 
-The community cares for them with surprising tenderness. A Twice-Born is not shunned but welcomed as someone reborn into the tribe. They're given a new name, taught the customs anew, assigned a new family from volunteers. Many Twice-Born become productive members of society, their old identities mourned but their new selves accepted.
+Husakas stretches across approximately 200 miles of the southwestern Kunagi. The deeper Dunes lie to the north, including the approaches to Benshu's Promise. To the east is the Spotted Forest, where the desert begins to give way toward the Innerrim jungles. The fossil hills of Gyerekas mark the southern edge, with the Ishnit Jungles beyond them. To the west are the main Kunagi Hills, with the ruin of Sandskull at their southern end.
 
-Some people choose this fate. Those carrying unbearable grief, overwhelming guilt, or memories they cannot live with may drink deliberately, a form of death that leaves the body walking. The community does not judge this choice, but they mourn the person who existed before.
+Most of the country is sand. The dunes range from gentle swells to towering crescents, broken by rocky outcrops and by old channels that carry water only in season. Cursed water is found throughout. There are a few clean sources, usually deep wells that draw on water from beyond the region's borders, but there is no reliable way to tell clean water from cursed.
 
-The ritual is called The Forgetting, and it requires witnesses who will remember what the drinker chose to lose.
+#### The Gathering Stones
 
-#### Geography
+The Gathering Stones are a circle of wind-carved pillars in central Husakas, where the clans meet during the cool season. The circle is neutral ground. No clan may pursue a feud there, and blood may be spilled only in a formal duel. The Memory Keepers maintain an archive at the site, carving their most critical knowledge onto stone tablets in case the people who carry it are lost.
 
-Husakas stretches across approximately 200 miles of the southwestern Kunagi, bounded by:
-- **North**: The deeper Dunes, including the approaches to Benshu's Promise
-- **East**: The transition toward the Innerrim jungles, marked by the Spotted Forest
-- **South**: The fossil hills of Gyerekas, and beyond them, the Ishnit Jungles
-- **West**: The main Kunagi Hills, where Sandskull broods at the range's southern extent
+#### The Weeping Wells
 
-The terrain is classic sand desert—dunes ranging from gentle swells to towering crescents, rocky outcrops, and the occasional seasonal waterway cutting through ancient channels. The cursed streams are scattered throughout, with no reliable way to distinguish them from the rare clean water sources (there are some—usually deep wells that tap water from beyond the cursed region's borders).
+The Weeping Wells are a cluster of deep wells that reach clean water beneath the cursed layer. They were discovered generations ago, and a coalition of clans guards them fiercely. They supply enough for the riders and very little more. Outsiders can buy water here at outrageous prices, or trade for it with knowledge that the Memory Keepers think is worth preserving.
 
-##### The Gathering Stones
+#### The Bone Road
 
-A circle of wind-carved pillars in central Husakas where the scorpion rider clans meet during the cool season. Neutral ground—no feuds may be prosecuted here, no blood spilled except in formal duel. The Memory Keepers maintain archives here: carved stone tablets recording the most critical information, backup copies of what their minds hold.
+The Bone Road is a trail marked by scorpion molts and by the skeletons of people who died looking for water. It follows the seasonal stream channels, so travelers on it are never far from cursed water, and it is the most dangerous route through Husakas. Some traders use it anyway because the channels are easier to follow than the featureless dunes.
 
-##### The Weeping Wells
+### Meeting the riders
 
-A cluster of deep wells that tap clean water from beneath the cursed layer. Discovered generations ago, fiercely guarded by a coalition of clans. The wells produce limited water—enough for the riders' needs, not enough to share freely. Outsiders may purchase water here at outrageous prices, or trade knowledge that the Memory Keepers deem worth preserving.
+The scorpion riders are neither hostile nor welcoming. They trade information, and they will guide travelers for a suitable payment. They share their fires with anyone who approaches correctly, which means coming from downwind with hands visible and announcing yourself loudly.
 
-##### The Bone Road
+Away from the wells, they share water only with someone who is dying, and even then they warn the person what they are about to drink. They think it is kinder to let a stranger die of thirst than to leave them Twice-Born with no community to take them in.
 
-A trail marked by scorpion molts and the skeletons of those who died seeking water. Follows the seasonal stream channels, which means it's also the most dangerous path through Husakas. Traders sometimes use it anyway—the streams are easier to follow than the featureless dunes.
+The riders want news from beyond the desert, and metal goods, which are rare in the sands. They will also trade for a good story or an interesting memory, if it is worth preserving. Medicines are welcome, especially any that affect memory, because the clans have been trying to cure or control the curse for generations.
 
-#### Encountering the Husakas
+They are angered by anyone who wastes water, lies about their identity or history, or treats a scorpion as a mere animal. Interfering with the pilgrimage to the House of the Scorpion is also a serious offense.
 
-The scorpion riders are neither hostile nor welcoming to outsiders. They'll trade information, guide travelers for appropriate payment, and share their fires with those who approach correctly (always from downwind, with hands visible, announcing yourself loudly).
+### The pilgrimage
 
-They will not share their water unless you're dying—and even then, they'll warn you what you're drinking. They consider it a kindness to let someone die of thirst rather than live as a Twice-Born without community to catch them.
+Every two hundred years, representatives of all the Husakas clans travel to the House of the Scorpion to renew their pact with the Prince. Each pilgrim tells him something they know, then drinks cursed water from a pool in the House that takes away only what they have just told. The Prince is left with knowledge that exists nowhere else in the world.
 
-What they want from outsiders:
-- News from beyond the desert
-- Metal goods (rare in the sands)
-- Interesting memories—tell them a good story, something worth preserving
-- Medicines, particularly those affecting memory (they've been trying to cure or control the curse for generations)
+In exchange, he maintains the scorpions throughout the desert. Without him, the great scorpions would dwindle and die within a generation.
 
-What angers them:
-- Wasting water of any kind
-- Lying about your identity or history
-- Interfering with the pilgrimage to the House of the Scorpion
-- Treating scorpions as mere animals
-
-#### The Pilgrimage
-
-Every two hundred years, representatives from all Husakas clans travel to the House of the Scorpion to renew their pact with the Prince. The ritual involves gifts of memory: pilgrims tell the Prince something they know, then drink cursed water to forget it, giving him knowledge that exists nowhere else in the world.
-
-In exchange, the Prince maintains the scorpion population throughout the desert. Without him, the great scorpions would dwindle and die within a generation.
-
-The next pilgrimage is due in 47 years. Some clans have already begun preparing their offerings—memories so precious that forgetting them is genuine sacrifice.
+The next pilgrimage is due in 47 years. Some clans have already begun choosing their offerings, looking for memories precious enough that losing them will be a real sacrifice.

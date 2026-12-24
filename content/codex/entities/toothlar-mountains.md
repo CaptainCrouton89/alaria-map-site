@@ -2,65 +2,54 @@
 id: "2173"
 name: "Toothlar Mountains"
 entityType: wilderness
-blurb: "The Toothlar Mountains form the southwestern boundary of the Dalizi Highlands, a jagged wall of peaks that separates the highland interior from the lowland approaches."
+blurb: "A jagged range on the southwestern edge of the Dalizi Highlands. It has no passes, so anyone traveling between the lowlands and the highland interior has to go around it."
 coordinates: [344, 501]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L6356"]
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-The **Toothlar Mountains** form the southwestern boundary of the Dalizi Highlands, a jagged wall of peaks that separates the highland interior from the lowland approaches. The name refers to the range's profile—from the Dalizi plains, the peaks look like a row of broken teeth against the sky, sharp and irregular and vaguely threatening.
+The Toothlar Mountains form the southwestern boundary of the Dalizi Highlands, between the highland interior and the lowlands of the Dalizi Confederation. They have no passes, and nobody is known to have crossed them. The name comes from their profile. Seen from the Dalizi plains, the peaks look like a row of broken teeth.
 
-#### Geography
+### Geography
 
-The Toothlar Mountains extend roughly forty miles from the western edge of the Titan Stairs to the Cerulean Crests in the east. The range is narrow—rarely more than fifteen miles wide—but tall enough to block easy passage, with most peaks exceeding 9,000 feet and the highest reaching nearly 12,000 feet.
+The range extends roughly forty miles, from the western edge of the Titan Stairs to the Cerulean Crests in the east. It is rarely more than fifteen miles wide. Most of the peaks exceed 9,000 feet, and the highest reaches nearly 12,000 feet.
 
-The distinctive "tooth" profile comes from the range's geology. The rock is heavily fractured, with vertical jointing that promotes the formation of isolated spires and pinnacles. Erosion has sharpened these features over millennia, creating a skyline of pointed peaks separated by deep notches.
+The rock is heavily fractured, with vertical joints that split it into isolated spires and pinnacles. Millennia of erosion have sharpened the spires and cut deep notches between them, which gives the range its toothed skyline.
 
-The slopes are steep and unstable. Rockfall is common; the slopes are littered with debris from past collapses. Snow accumulates in the higher notches year-round, feeding small glaciers that add ice hazards to the already treacherous terrain.
+The slopes are steep and unstable. Rockfall is common, and debris from past collapses covers the lower ground. Snow lies in the higher notches all year and feeds small glaciers.
 
-#### Impassability
+### Why nobody gets across
 
-The Toothlar Mountains have no passes. Every attempt to find a route through the range has failed. The notches between peaks look promising from a distance but invariably dead-end at vertical walls or unstable ice. The slopes themselves are too steep and loose for safe climbing.
+Every attempt to find a route through the Toothlars has failed. From a distance the notches between the peaks look like passes, but the climbers who reach them find vertical walls or unstable ice at the far end. There are no gradual slopes to use instead, and the rock breaks away too easily to be climbed safely.
 
-This impassability shapes traffic patterns throughout the western Dalizi Highlands. Anyone traveling from the lowlands to the highland interior must go around the Toothlars—either north through the Titan Stairs and Chull Lands, or south through the Cerulean Crests and the Chalaari River valley. The mountains effectively split the western approaches in two.
+The weather adds to the danger. Sudden storms blow up out of clear skies, and climbers caught on an exposed face have no shelter.
 
-#### Why So Difficult?
+Survivors of failed crossings also report things they cannot explain. Their compasses behaved erratically, they felt watched from above, and they heard sounds from peaks that should not echo. Most people who hear these stories put them down to stress and hallucination, but the survivors' accounts agree with one another.
 
-The Toothlar Mountains present unusual difficulty even by highland standards. Other ranges in the Dalizi Highlands are passable, if dangerous. The Toothlars are simply not.
+### Going around
 
-Several factors contribute:
+Travelers from the lowlands to the highland interior have two ways around the range. The northern route goes through the Titan Stairs and the Chull Lands. The southern route goes through the Cerulean Crests and the valley of the Chalaari River, which lies east of the Crests. Either detour adds days to the journey and raises the cost of everything carried along it. Several Dalizi states have paid for improvements to these routes.
 
-**Geology.** The fractured rock creates a landscape of vertical features with no gradual slopes. Climbing is the only option, and the rock is too unstable for reliable climbing.
+The lowland states also benefit from the barrier. An army could not cross the Toothlars any more than a single climber could, so a threat from the highland interior would have to come by one of the known routes.
 
-**Ice.** Snow and ice persist in the high notches year-round, blocking the most promising routes with unstable glaciers and ice falls.
+### The Tooth-Dwellers
 
-**Weather.** The Toothlars generate their own weather patterns, with sudden storms that appear from clear skies. Climbers caught on exposed faces have no shelter.
+The southern face of the range is visible from many settlements in the Dalizi lowlands. People there tell stories about what lives on the upper peaks, and the most persistent is about beings called the Tooth-Dwellers. Nobody has seen one clearly. Witnesses describe movement on peaks too steep for humans to reach, lights in the notches at night, and occasional sounds that might be voices.
 
-**Something else.** Survivors of failed crossings report phenomena difficult to explain—compasses behaving erratically, the sensation of being watched from above, sounds from peaks that shouldn't echo. These reports are dismissed by most as stress-induced hallucinations, but they're consistent enough to suggest something unusual about the range.
+### What lives on the peaks
 
-#### The Southern Face
+This section is for the GM. The Tooth-Dwellers are real. They are a colony of about forty harpies that claimed the peaks centuries ago, and they are the other reason nobody gets across. They are intelligent and territorial, and they treat anything that enters the mountains as a threat or as prey. They have no interest in negotiating.
 
-The Toothlars' southern face overlooks the Dalizi lowlands, visible from numerous settlements as a wall of broken stone. The proximity of this impassable barrier to civilized territory has inspired legends, mostly concerning what might live in the inaccessible upper peaks.
+The harpies nest on the high pinnacles and hunt in the notches. They wait for a climber or an animal to enter the narrow space, then attack from above. They rarely descend below the snow line, so the lowland Dalizi are safe as long as they do not climb.
 
-The most persistent story involves the Tooth-Dwellers—beings of some kind that inhabit the high pinnacles. No one has seen them clearly; the reports describe movements on peaks too steep for humans to reach, lights in notches at night, occasional sounds that might be voices.
+They also account for what the survivors report. The harpies collect metal objects and hoard them in their nests, and the hoards create magnetic interference that throws off compasses nearby. The climbers felt watched because the harpies were watching them. The strange sounds were harpy calls, distorted by echoes.
 
-**GM Information:** The Tooth-Dwellers are real. They're **harpies**—a colony of approximately forty individuals that claimed the Toothlar peaks centuries ago. They're intelligent, territorial, and hostile to intruders, which explains why the mountains remain impassable despite appearing to have navigable notches.
+#### Gargoyles instead of harpies
 
-The harpies nest in the high pinnacles and use the notches as hunting grounds, waiting for climbers or animals to enter the narrow spaces before attacking from above. They're responsible for the compass anomalies (they collect metal objects, which they hoard in their nests, creating localized magnetic interference), the sensation of being watched (because intruders *are* being watched), and the unexplained sounds (harpy calls, distorted by echoes).
+If harpies feel too ordinary for your campaign, make the Tooth-Dwellers gargoyles. In this version they are stone creatures created or awakened by the Vetharak civilization, the pre-human builders whose ruins stand throughout the highlands, to guard this approach. Their makers are gone, but the gargoyles still mindlessly attack anything that tries to cross. Nobody has seen them clearly because they look like rock formations until they move.
 
-The harpies have no interest in negotiation. They view the mountains as their territory and everything that enters as either threat or prey. However, they rarely descend below the snow line—the lowland Dalizi are safe as long as they don't climb.
-
-**Alternative option:** If harpies feel too mundane, the Tooth-Dwellers could instead be **gargoyles**—stone creatures that were created (or awakened) by the Vetharak civilization to guard this approach. They've outlived their creators and continue their function mindlessly, attacking anything that attempts to cross. Their stone nature explains why they're impossible to see clearly—they look like rock formations until they move.
-
-#### Economic Impact
-
-The Toothlar Mountains' impassability increases travel costs throughout the western Dalizi Highlands. Merchants and travelers must add days to their journeys, going around rather than through. Several Dalizi states have invested in improving the alternate routes, reasoning that they can't make the Toothlars passable but can at least make the detours less painful.
-
-The mountains also provide a natural defensive barrier for the lowland states. Any threat emerging from the highland interior must approach through predictable routes; the Toothlars cannot be crossed by armies any more than by individuals.
-
-#### Related Locations
-
-- Titan Stairs — Northwest, the primary alternate route
-- Cerulean Crests — East, the southern alternate route
-- Chalaari River — Northeast, accessible via the Cerulean Crests
+<!-- author-notes -->
+- An earlier version listed the Titan Stairs as northwest of the range and the Chalaari River as northeast. The map draws the Titan Stairs to the northeast and the river to the east, beyond the Cerulean Crests. The body gives the river as east and does not give a bearing for the Titan Stairs.
+- An earlier version said the other ranges of the Dalizi Highlands are all passable. That was cut because jackal-mountains.md says the Jackal Mountains have no passes.
+- The description of the Vetharak civilization is taken from jackal-mountains.md.

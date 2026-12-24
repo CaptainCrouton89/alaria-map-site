@@ -2,7 +2,7 @@
 id: "382"
 name: "Yuki"
 entityType: city
-blurb: "A fortified city-state in the Suki Hills, standing as the first line of defense against Krell expansion into Chimean territory."
+blurb: "A fortified city-state in the Suki Hills, and the first line of defense against Krell expansion into Chimean territory."
 coordinates: [538.36, 256.51]
 zoomLevel: 4
 tags: ["citystate", "ve", "frontier", "goblin"]
@@ -12,46 +12,60 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-human" }
   - { rel: culture, kind: inhabitedBy, target: "race-goblin-aether-tapper" }
 ---
-A fortified city-state in the Suki Hills, standing as the first line of defense against Krell expansion into Chimean territory. Yuki is a city of watchers, trappers, and survivors—people who've built their lives around the knowledge that the swarm could come any day.
+Yuki is a fortified city-state in the Suki Hills, and the first line of defense against Krell expansion into Chimean territory. It is the military half of the Twin Cities; its sister city, Garlow, makes most of its weapons and supplies. Yuki's people are watchers, trappers, and survivors who live with the knowledge that the swarm could come any day.
 
 ### The aether-tapper population
 
-Yuki's most distinctive feature is its goblin population. Roughly a third of the city's twelve thousand residents are aether-tappers—the aether-producing goblin variant whose secretions fuel magical devices throughout Alaria. These goblins fled the Krell Lands during the Consumption, and their descendants have become integral to Yuki's survival.
+Roughly a third of the city's twelve thousand residents are aether-tappers, the goblins who can draw Aether out of the air and fix it into the liquid that fuels magical devices throughout Alaria. Their ancestors fled the Krell Lands during the Consumption, the Krell conquest of the country east of the hills.
 
-The aether-tappers maintain the city's defenses. Their Aether powers the alarm systems, the communication network, and the devastating trap arrays that ring the hills. A Krell scout cannot approach within two miles of Yuki without triggering enchanted sensors that alert the entire garrison.
+The aether-tappers keep the city's defenses running. Their Aether powers the alarm systems, the communication network, and the trap arrays that ring the hills. A Krell scout cannot approach within two miles of Yuki without triggering enchanted sensors that alert the entire garrison.
 
-In exchange, Yuki provides the aether-tappers with something rare: respect. Most of Ve views goblins as vermin or resources to be exploited. In Yuki, they sit on the council, own property, and are addressed as citizens. This has made the city a magnet for goblin refugees from across the region.
+In return, Yuki treats them as citizens. Most of Ve views goblins as vermin or as resources to be exploited, but here they own property and sit on the council. Goblin refugees come to the city from across the region because of it.
 
 ### Defenses
 
-Yuki's survival depends on making Krell incursions too costly to sustain. The city has developed defensive doctrine over two centuries of skirmishes:
+Yuki cannot match the Krell in numbers, so it tries to make each incursion cost them more than it gains. Two centuries of skirmishes have taught the city to rely on three things.
 
-**The Kill Zones** — The approaches to Yuki are laced with traps: pitfalls, spike arrays, poison gas vents, and alchemical fire triggers. The trappers know exactly which paths are safe; everyone else gambles. These defenses are constantly maintained and regularly repositioned to prevent Krell scouts from mapping them.
+#### The kill zones
 
-**The Watchtowers** — A network of elevated positions throughout the Suki Hills, connected by aether-powered signaling devices. Watchers rotate through these posts, observing Krell movement patterns and providing early warning of any buildup near the border.
+The approaches to Yuki are laced with pitfalls, spike arrays, poison gas vents, and alchemical fire triggers. The trappers know exactly which paths are safe, and anyone who comes without one is gambling. They maintain the traps constantly and move them often, so that Krell scouts can't map them.
 
-**The Burners** — Specialist teams equipped with alchemical incendiaries. When a Krell tunnel is discovered, the burners descend and flood it with fire. The work is dangerous, claustrophobic, and essential—a single overlooked tunnel can allow thousands of Krell to bypass surface defenses.
+#### The watchtowers
+
+A network of towers stands throughout the Suki Hills, connected by aether-powered signaling devices. Watchers rotate through these posts, tracking how the Krell move and warning the city of any buildup near the border.
+
+#### The burners
+
+The burners are specialist teams equipped with alchemical incendiaries. When a Krell tunnel is discovered, they climb down into it and flood it with fire. The work is dangerous and claustrophobic, and they can't afford to miss one. A single overlooked tunnel can let thousands of Krell bypass the surface defenses.
 
 ### Economy
 
-Yuki survives on three industries:
+Yuki lives on three industries.
 
-**Aether Production** — The aether-tappers produce a steady supply of goblin Aether, which Yuki exports to Chimea, Shyona, and the western city-states. The quality is high, the supply is reliable, and the prices are steep. Yuki can afford to be expensive because the alternative sources involve enslaving goblins, which many buyers find distasteful.
+#### Aether production
 
-**Intelligence** — Yuki knows more about the Krell Lands than any other settlement. Maps, patrol patterns, hive locations, seasonal behaviors—all of this information has value. Scholars, military planners, and treasure hunters pay well for Yuki's accumulated knowledge.
+The aether-tappers produce a steady supply of high-quality Aether, which Yuki exports to Chimea, Shyona, and the western city-states. The prices are steep. Yuki can charge them because the other sources involve enslaving goblins, which many buyers find distasteful.
 
-**Expedition Support** — Those mad enough to enter the Krell Lands usually stage from Yuki. The city provides guides (expensive), supplies (expensive), and extraction guarantees (extremely expensive, limited coverage). Most expeditions fail. Yuki profits regardless.
+#### Intelligence
+
+Yuki knows more about the Krell Lands than any other settlement does. It sells maps, patrol patterns, hive locations, and records of how the Krell behave from season to season. Scholars, military planners, and treasure hunters all pay well for them.
+
+#### Expedition support
+
+Most people mad enough to enter the Krell Lands set out from Yuki. The city sells them guides and supplies, both expensive. It also sells extraction guarantees, a promise to go in and bring the expedition out, which cost far more and cover only limited circumstances. Most expeditions fail, and Yuki is paid either way.
 
 ### Governance
 
-The Twin Cities Council consists of twelve members: six from Yuki, six from Garlow, with the goblin population guaranteed at least two seats. The council handles inter-city matters; internal affairs remain with each city's own assemblies.
+Yuki and Garlow share the Twin Cities Council, which handles matters between the two cities. It has twelve members, six from each city, and at least two of the seats are guaranteed to goblins. Each city runs its internal affairs through its own assembly.
 
-The current First Speaker is **Matron Vesara Koh**, a human woman whose family has held leadership positions since the founding. She's pragmatic, ruthless about defense spending, and surprisingly diplomatic with Chimea—whose military assistance Yuki may eventually need.
+The current First Speaker is Matron Vesara Koh, a human woman whose family has held leadership positions since the founding. She's pragmatic, ruthless about defense spending, and surprisingly diplomatic with Chimea, whose military assistance Yuki may eventually need.
 
-### The Unspoken Fear
+### The unspoken fear
 
-Everyone in Yuki knows the math. The city has twelve thousand people. The nearest Krell hive has over two hundred thousand. If a queen ever decides to swarm west, Yuki's defenses will buy time—perhaps days, perhaps weeks—but they will not hold indefinitely.
+Yuki has twelve thousand people. The nearest Krell hive has over two hundred thousand. If a queen ever decides to swarm west, Yuki's defenses will hold for days or perhaps weeks, and then they will fail. Everyone in the city knows this.
 
-The city plans for this possibility without discussing it openly. Evacuation routes are maintained. Supplies are cached along the road to Chimea. Children are taught the escape protocols as soon as they can walk.
+The city prepares for that day, though people don't discuss it openly. Evacuation routes are maintained, and supplies are cached along the road to Chimea. Children are taught the escape protocols as soon as they can walk. So far the Krell have never made a serious attempt to take the city.
 
-Yuki exists because the Krell haven't seriously tried to take it yet. Everyone hopes that continues.
+<!-- author-notes -->
+- Aether source: the page used to say the aether-tappers' secretions fuel magical devices. The Aether page (`magic-aether.md`), the Aether-tapper page and the Lanthornia page all say they draw raw Aether from the air and fix it with water, so this page now says the same.
+- Unsettled: this page gives the nearest hive over two hundred thousand Krell. That figure matches the Mother of Shells in the central Hardshells, but the Krell Lands page puts the Burrower's tunnels closest to Yuki and gives her hive no population.

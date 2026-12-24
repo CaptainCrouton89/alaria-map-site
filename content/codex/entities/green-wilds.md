@@ -2,7 +2,7 @@
 id: "2676"
 name: "Green Wilds"
 entityType: wilderness
-blurb: "The Green Wilds are what the Ishnit Jungles become when they thin enough to walk through—still dangerous, still wild, but no longer the impenetrable deathscape…"
+blurb: "Dangerous jungle east of Lise, open enough to walk through, that the Dwelyn of Enapay claim but do not control."
 coordinates: [206, 302]
 zoomLevel: 3
 tags: ["forest", "geography", "jungle"]
@@ -14,36 +14,46 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-elnir" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-caerene" }
 ---
-The Green Wilds are what the Ishnit Jungles become when they thin enough to walk through—still dangerous, still wild, but no longer the impenetrable deathscape of the deep jungle. The Dwelyn of Enapay claim this territory, but claiming and controlling are different things. Beyond the Ishtar River corridor where Lise sits, the Green Wilds belong to no one.
+The Green Wilds begin where the Ishnit Jungles thin enough to walk through. They are still dangerous, but a careful party can cross ground here that would be impassable in the deep jungle. The Dwelyn of Enapay claim the whole territory. In practice they control only the Ishtar River corridor, where their capital, Lise, sits, and nobody holds the rest.
 
-#### Character
+### Character
 
-The trees here still tower two hundred feet, but they stand far enough apart for a person to pass between them. Undergrowth chokes the forest floor—thick, tangled, but cuttable with effort. Rivers run clearer than in the Ishnit, and some game trails stay open long enough to follow. It's wilderness, not wasteland.
+The trees tower two hundred feet, as they do in the Ishnit, but they stand far enough apart for a person to pass between them. The undergrowth is thick and tangled and can be cut with effort. Rivers run clearer than in the Ishnit, and some game trails stay open long enough to follow.
 
-But it's empty wilderness. No villages. No roads. No patrols beyond the occasional Dwelyn hunting party that ventures in and—sometimes—ventures back out. The Green Wilds are the space between Enapay's claimed heartland and the Naruaghin territories to the east: a buffer zone that neither side truly holds.
+Away from the Ishtar there are no villages and no roads. The only patrols are occasional Dwelyn hunting parties, and some of those do not come back. The region is a buffer between Enapay's heartland and the Naruaghin territories to the east, and neither side truly holds it.
 
-Three rivers cut through the region: the Byzkus through the center, the Pino to the southwest, and the Morsuye marking the southern edge. Unlike the Ishtar—which flows past Lise and carries what little trade Enapay sees—these rivers run through territory no one has mapped and few have survived.
+To the north the forest thins into scrubland called the Royon, where the jungle gives way to the Dunes of Kunagi. To the south the canopy thickens until it becomes true Ishnit. Naruaghin territory lies east. A traveler who keeps going west eventually reaches the Ishtar and the Dwelyn settlements.
 
-To the north, the forest thins into scrubland called the Royon, where jungle gives way to the Dunes of Kunagi. To the south, the canopy thickens until it becomes true Ishnit. East lies Naruaghin territory. West, eventually, the Ishtar and civilization.
+### The rivers
 
-#### The Rivers
+Three rivers drain the Green Wilds into the Gulf of Norag, and none of them are safe. The Byzkus runs through the center, the Pino through the southwest, and the Morsuye marks the southern edge. What little trade Enapay sees travels on the Ishtar, past Lise. The other three run through country that no one has mapped and few have survived.
 
-Three rivers drain the Green Wilds into the Gulf of Norag. None are safe.
+### Dangers
 
-#### Dangers
+The Green Wilds are safer than the Ishnit Jungles mainly because a traveler has some chance of seeing an attack coming. Most of what lives here will still try to eat them.
 
-The Green Wilds are safer than the Ishnit Jungles, but that's a low bar. Everything here wants to eat you—the difference is that here you might see it coming.
+#### Fauna
 
-**Fauna**: Blood Monkeys drop from the canopy onto exposed necks. Monkin set traps along game trails and wait. Great cats hunt at dawn and dusk, and some have learned that humans are easier prey than jungle deer. Serpents lurk in the undergrowth—most venomous, some large enough to crush a horse. The rivers hold things that grab from below and don't let go.
+Blood Monkeys drop from the canopy onto exposed necks. Monkin set traps along the game trails and wait. Great cats hunt at dawn and dusk, and some have learned that humans are easier prey than jungle deer. Most of the serpents in the undergrowth are venomous, and some are large enough to crush a horse. In the rivers, things grab from below and don't let go.
 
-**Flora**: Singing Trees lure victims to sleep and implant their seeds. Certain vines strangle anything that brushes against them. Particular flowers poison by scent alone—you're dead before you realize you shouldn't have inhaled. The Dwelyn know which plants to avoid. Outsiders learn the hard way, if they learn at all.
+#### Flora
 
-**The Sickness**: Since the Faesong poisoning began, the Green Wilds have felt wrong. Animals behave strangely—predators that should flee from fire walk toward it instead. Plants grow in unsettling patterns, spiraling in directions that hurt to look at. Those who spend time in the deeper Wilds report troubled dreams, creative blocks, and a persistent sense that reality is slightly out of tune. Sensitive individuals—druids, bards, fae-touched—find the sensation nearly unbearable.
+Singing Trees lure victims to sleep and implant their seeds in them. Certain vines strangle anything that brushes against them. Some flowers poison by scent alone, and they kill before the victim realizes the air was dangerous. The Dwelyn know which plants to avoid. Outsiders learn by getting hurt, and some die first.
 
-#### Player Hooks
+#### The sickness
 
-**The Corrupted Ruins**: Whatever poisoned Melera Skeyad is killing Surrey Mahaila and threatening all of Enapay. Queen Teyara would give almost anything for answers—and she has the authority to grant land, titles, and dragon-favors to whoever provides them.
+Faesong, the music of Melera that runs through the region, has been poisoned, and the Green Wilds have felt wrong ever since. Predators that should flee from fire walk toward it. Plants grow in spirals that hurt to look at. People who spend time in the deeper Wilds report troubled dreams, creative blocks, and a persistent sense that the world is slightly out of tune. Druids, bards, the fae-touched and others sensitive to the song find it nearly unbearable.
 
-**River Mysteries**: The Byzkus shows signs of corruption—glowing waters, wrong-moving game, watchers beneath the surface. Following the river to its source might reveal what's happening to the Faesong. Or it might reveal something that doesn't want to be found.
+### Player hooks
 
-**The Old Ruins**: The Royon's pre-Dwelyn foundations occasionally yield artifacts. Most are worthless. Some are dangerous. A few might be valuable enough to retire on—if you survive getting them out.
+#### The corrupted ruins
+
+Whatever poisoned Melera Skeyad, a ruined city on the Byzkus, is also killing Surrey Mahaila, the emerald dragon bonded to Enapay's queens. All of Enapay is threatened with her. Queen Teyara would give almost anything for answers, and she has the authority to grant land, titles, and dragon-favors to whoever brings them.
+
+#### River mysteries
+
+The Byzkus shows signs of corruption. Its waters glow, game moves the wrong way in the current, and something watches from beneath the surface. Following the river to its source might reveal what is happening to the Faesong. It might also lead the party to something that doesn't want to be found.
+
+#### The old ruins
+
+The Royon is scattered with stone foundations older than the Dwelyn, and they occasionally yield artifacts. Most are worthless and some are dangerous. A few might be valuable enough to retire on, if the finder survives getting them out.

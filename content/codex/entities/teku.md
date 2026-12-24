@@ -2,7 +2,7 @@
 id: "4332"
 name: "Teku"
 entityType: city
-blurb: "A city-state on Survivor's Island, in the heart of the Sea of Sharks."
+blurb: "A city-state on Survivor's Island, in the middle of the Sea of Sharks, founded by shipwrecked refugees who could not leave."
 coordinates: [62, 240]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
@@ -17,100 +17,58 @@ review:
   action: keep
   notes: "Teku is an excellent city-state entry. Survival premise well-executed: Barrier Harbor, shark hunters, crossing trade. Admiral Kess Ironhull is a strong NPC. Good connection to Islands of Gold."
 ---
-A city-state on Survivor's Island, in the heart of the Sea of Sharks. Founded by people who couldn't leave, built by people who learned to thrive where nothing should survive.
+Teku is a city-state of about 8,000 people on Survivor's Island, in the middle of the Sea of Sharks. Shipwrecked refugees founded it because the sharks would not let them leave. Their descendants make a living by hunting the sharks and by guiding, supplying and repairing the ships that cross these waters.
 
 ### Position
 
-Survivor's Island sits in the middle of the Sea of Sharks—those waters so infested with aggressive sharks that normal ships avoid them entirely. The island is equidistant from everywhere useful and accessible from nowhere safe.
-
-- **North**: The central Shattered Sea, beyond the shark-infested waters
-- **South**: The Islands of Gold and their walking stone creatures
-- **East**: Distant Mueras and the Rimihuica coast
-- **West**: The Ember Isles and deeper shark waters
-
-Getting to Teku requires crossing some of the most dangerous ocean in Alaria. Getting away requires the same.
+Survivor's Island is about equally far from every useful port, and there is no safe way to reach it. The central Shattered Sea lies to the north, past the shark waters. The Islands of Gold are to the southwest. Mueras and the Rimihuica coast are a long way east, and to the west more shark water stretches toward the Ember Isles. Most ships avoid the Sea of Sharks entirely, because it is some of the most dangerous ocean in Alaria. Leaving Teku means crossing it again.
 
 ### The Sea of Sharks
 
-The waters surrounding Survivor's Island are death for unprepared vessels. Sharks here grow larger and more aggressive as you approach the center. The smallest are merely dangerous; the largest can—and do—chew through wooden hulls to reach the crews inside.
+The sharks get larger and more aggressive toward the center of the sea, where Teku is. Even the smallest are dangerous. The largest chew through wooden hulls to reach the crew inside, and anyone who falls overboard is dead within moments. The impenetrable ships of the Gruynmar can sail here safely, but even they do not linger.
 
-No one knows why the sharks here are so aggressive, so large, or so numerous. Theories include magical contamination, breeding populations isolated for millennia, or something in the deep that drives them to feed constantly.
+Nobody has found out why the sharks are so large, so numerous or so aggressive. Magical contamination is one possible cause. The sharks may also have bred in isolation for millennia, or something in the deep may be driving them to feed constantly.
 
-The Gruynmar's impenetrable ships can sail these waters safely, but even they avoid lingering. Anyone who falls overboard is dead within moments.
+### The founding
 
-### How Teku Exists
+Centuries ago, a fleet of refugee ships was blown into the Sea of Sharks while fleeing a war that has since been forgotten. Most of the ships were destroyed. Hundreds of survivors from a dozen cultures washed up on the only island of any size. When some of them tried to sail away, the sharks destroyed their boats, and the rest stayed ashore and began to build.
 
-The city exists because of desperation, adaptation, and spite.
+Over the generations their descendants learned how to go to sea and come back. They reinforce their hulls with metal, which is heavy and expensive but works. They mix poisons and repellents that discourage sharks from coming close, and they train hunters to kill the ones that do. They also know when the sharks feed, where they gather, and how to move a ship without provoking an attack.
 
-**The Founding**: Centuries ago, a fleet of refugee ships fleeing some forgotten war was blown into the Sea of Sharks. Most were destroyed. The survivors—hundreds of people from a dozen cultures—washed up on the only significant island. They couldn't leave. The sharks made that clear when they destroyed the first escape attempts.
+### The city
 
-So they stayed. They adapted. They built a city on the one place the sharks couldn't reach, and they learned to live with the monsters swimming around them.
+Teku is built into the rocky interior of the island, away from the shoreline the sharks patrol. The population rises and falls with the trade seasons.
 
-**The Adaptation**: Generations of Teku inhabitants have developed techniques for surviving shark waters:
-- Ships with metal-reinforced hulls (expensive, heavy, effective)
-- Poison and repellent compounds that discourage shark approach
-- Trained shark-hunters who can kill the beasts before they kill you
-- An intimate knowledge of shark behavior—when they feed, where they mass, how to move without triggering attack
+Ships dock in the Barrier Harbor, a lagoon closed off by stone walls and underwater metal grates. The way in is a channel laid out like a maze, with gates that have to be entered at exactly the right time. A ship that gets the timing wrong is left facing the sharks.
 
-**The Economy**: Teku survives by being the only stable settlement in the Sea of Sharks. Ships that need to cross—carrying goods between the Shattered Sea and the southern regions—stop at Teku for supplies, repairs, and guidance. The city charges premium rates because it can.
+The High Town stands on the island's central hill, where the first survivors camped. It is now the wealthiest district, and it is as far from the water as anyone in Teku can live. The shark-hunters live and train in the Hunter's Quarter.
 
-### The City
-
-Teku is built into Survivor's Island's rocky interior, away from the shoreline that the sharks patrol. The harbor is an engineering marvel: a protected lagoon with underwater barriers that keep sharks out while allowing ships to enter through a maze-like channel.
-
-**Population**: ~8,000 (fluctuates with trade seasons)
-
-**Notable Features:**
-
-- **The Barrier Harbor**: Metal grates and stone walls create a shark-free zone where ships can dock safely. The gates require precise timing to enter; mistakes mean sharks.
-
-- **The High Town**: Built on the island's central hill, where the original survivors first camped. Now the wealthiest district, as far from the water as possible.
-
-- **The Hunter's Quarter**: Where the shark-hunters live and train. These are Teku's elite—warriors who go into shark waters and come back alive.
-
-- **The Salvage Markets**: Where goods recovered from wrecked ships are sold. Teku salvagers are experts at finding and retrieving cargo from shark-infested waters.
-
-- **The Memorial**: A wall carved with the names of everyone who's died to sharks since the founding. It's very long.
+Teku's salvagers are experts at finding wrecks in shark water and bringing up the cargo, which is sold in the Salvage Markets. The city also keeps the Memorial, a very long wall carved with the name of everyone the sharks have killed since the founding.
 
 ### Government
 
-Teku is ruled by the **Shark Council**—representatives from the founding families who've held power since the city's desperate early days. The Council manages the harbor, sets trade fees, and maintains the shark defenses.
+The Shark Council rules Teku. Its members represent the founding families, who have held power since the city's first desperate years. The Council manages the harbor, sets trade fees and maintains the shark defenses.
 
-**Current Council Head**: **Admiral Kess Ironhull**, a woman who's personally killed more sharks than anyone else alive. She earned her position through demonstrated competence in shark waters and maintains it through the same.
+Admiral Kess Ironhull is the current head of the Council. She has personally killed more sharks than anyone else alive. She won the position by proving herself in shark waters, and she keeps it the same way.
 
-### The Shark Hunters
+### The shark-hunters
 
-Teku's most respected profession. Shark-hunters venture into the surrounding waters in reinforced boats, armed with specialized weapons, to kill sharks before they threaten shipping or the harbor.
+Shark-hunting is the most respected profession in Teku. Hunters go out in reinforced boats to kill sharks before they can threaten shipping or the harbor. If the hunting stopped, the shark population would grow until the animals broke through the harbor defenses. The work is well paid, and hunters are often killed doing it.
 
-This isn't sport—it's survival. The shark population must be controlled, or the creatures would eventually breach the harbor defenses. Hunters are well-paid, well-honored, and frequently killed.
+They carry harpoons and spears designed to pierce shark hide, and some tip their weapons with a slow but reliable poison. Crews also set bait to draw sharks into a place where they can be killed. The most dangerous method is to dive and attack the shark from below, and the hunters who do it are honored above the rest.
 
-**Hunting Methods:**
-- Harpoons and spears designed to penetrate shark hide
-- Poison-tipped weapons that kill slowly but surely
-- Bait traps that lure sharks into killing zones
-- Diving hunters who attack from below (the most dangerous, most honored technique)
+### The crossing trade
 
-### The Crossing Trade
+Teku is the only stable settlement in the Sea of Sharks, and most of its wealth comes from ships carrying goods between the Shattered Sea and the southern regions. Captains hire Teku pilots, who know which routes are safest at which times, and armed escort ships that can drive off an attack. They buy news of where the sharks are massing and which routes are clear. In port they take on food, fresh water and shark repellent, and have their hulls repaired and reinforced.
 
-Most of Teku's wealth comes from ships that need to cross the Sea of Sharks. These vessels pay for:
-- **Pilots**: Guides who know which routes are safest at which times
-- **Escorts**: Armed ships that can drive off shark attacks
-- **Supplies**: Fresh water, food, and shark repellent compounds
-- **Repairs**: Reinforcing hulls against shark damage
-- **Information**: Which shark masses are where, which routes are clear
+The fees are enormous. Captains pay them because a ship that crosses without help is likely to be lost.
 
-The fees are enormous. The alternative is dying.
+### Treasure hunters and other visitors
 
-### The Islands of Gold Connection
+The Islands of Gold are rich in precious metals, and colossal stone creatures hunt the ships that go there. Treasure hunters stop at Teku for supplies and guidance on the way out, and the ones who survive come back to sell their finds in the city's markets. Some of them arrive wealthy and many are desperate. Teku charges them all before they sail, and a large share of them never return.
 
-South of Teku lie the Islands of Gold—rich in precious metals but inhabited by colossal stone creatures that hunt ships. Treasure hunters heading to the Islands stop at Teku for supplies and guidance; survivors return to sell their finds in Teku's markets.
+Other visitors come to salvage cargo from wrecks. A few come to disappear, since hardly anyone will follow them across the Sea of Sharks.
 
-This creates a steady flow of desperate, wealthy, and frequently dead adventurers through the city. Teku takes their money either way.
-
-### What Brings People Here
-
-- **Crossing**: Ships that must traverse the Sea of Sharks
-- **Trade**: Goods moving between the Shattered Sea and southern regions
-- **Treasure**: Adventurers heading to the Islands of Gold
-- **Salvage**: Recovery of cargo from wrecked ships
-- **Escape**: People who want to disappear somewhere no one will follow
+<!-- author-notes -->
+- The original put the Islands of Gold due south. They are southwest on the map, and the Islands of Gold page places Teku to its northeast, so the position section now says southwest.
+- Still open: why the sharks are so large, numerous and aggressive. The style guide requires a GM answer, and it should match the Sea of Sharks page.

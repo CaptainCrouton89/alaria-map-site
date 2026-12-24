@@ -14,59 +14,55 @@ review:
   action: keep
   notes: "SW Foggy Mtns, connects Elder Mtns to central highlands; [387,495] E matches."
 ---
-The **Marrow Valley** cuts through the southwestern Foggy Mountains, a narrow defile that connects the Elder Mountains to the central highlands. The valley takes its name from Marrow Creek, which runs red with iron-rich sediment during spring melt—and from the bones that occasionally wash down with the seasonal floods.
+The Marrow Valley cuts through the southwestern Foggy Mountains, a narrow defile that connects the Elder Mountains to the central highlands. It is named for Marrow Creek, which runs red with iron-rich sediment during the spring melt and sometimes washes bones down with the seasonal floods.
 
-#### Geography
+### Geography
 
-The Marrow Valley runs roughly northeast to southwest for thirty miles, connecting the Elder Mountains plateau to the gap between the Foggy Mountains and Jackal Mountains. The valley floor is narrow—rarely more than a mile wide—with steep walls rising 2,000 to 3,000 feet on either side.
+The valley runs roughly north to south for thirty miles and bends southeast at its lower end. It connects the Elder Mountains plateau to the gap between the Foggy Mountains and the Jackal Mountains. The floor is rarely more than a mile wide, and the walls on either side rise 2,000 to 3,000 feet.
 
-Marrow Creek occupies the valley bottom, a fast-moving stream that drops nearly 1,500 feet over its course. The creek has carved the valley deeper over millennia, leaving a V-shaped profile with unstable slopes prone to rockfall. The valley floor is boulder-strewn, the debris of countless slides.
+Marrow Creek is a fast stream that drops nearly 1,500 feet over its course. Over millennia it has cut the valley into a V, with unstable slopes that shed rock often. Boulders from countless slides cover the valley floor.
 
-Vegetation is sparse. The valley walls are too steep for most plants to gain purchase, and the valley floor floods too regularly for trees to establish. Scrub grass and hardy moss cling to the rocks; little else survives.
+Little grows here. The walls are too steep for most plants to take root, and the floor floods too regularly for trees. Scrub grass and hardy moss cling to the rocks.
 
-#### The Red Water
+### The red water
 
-Marrow Creek runs clear for most of the year, but during spring snowmelt, the water turns a deep rust-red. The color comes from iron-rich deposits in the Elder Mountains—natural erosion, nothing more—but the effect is striking. From a distance, the creek appears to be running with blood.
+Marrow Creek runs clear for most of the year. During the spring snowmelt it turns a deep rust-red, and from a distance it looks like a stream of blood. The color comes from natural erosion of iron-rich deposits in the Elder Mountains.
 
-The red water carries a slightly metallic taste but is safe to drink. Local shepherds have known this for generations, but travelers often refuse to trust water that looks so unnatural. Some maintain the red color is a warning, that the water carries contamination from something in the Elder Mountains. The shepherds find this superstition amusing.
+The red water tastes slightly metallic and is safe to drink. Local shepherds have known this for generations, but travelers often refuse it. Some of them take the color as a warning that something in the Elder Mountains has contaminated the creek, which the shepherds find funny.
 
-#### The Bones
+### The bones
 
-More concerning than the water's color is its occasional cargo. Spring floods in the Marrow Valley carry debris down from the Elder Mountains—rocks, sediment, uprooted vegetation, and bones. Animal bones, mostly: mountain goats, deer, the occasional predator. But also, unmistakably, human bones.
+The spring floods also carry rocks, sediment, and uprooted plants down from the Elder Mountains, and every few years there are bones among the debris. Most come from mountain goats, deer, and the occasional predator. Some are unmistakably human, though nobody is known to live in the Elder Mountains.
 
-No one lives in the Elder Mountains. No one claims to, at least. Yet bones appear in the creek every few years, tumbled smooth by their journey down the rapids, bleached by sun and water. Most are fragmentary—a femur here, a skull there—but occasionally more complete remains appear.
+The rapids tumble the bones smooth, and sun and water bleach them. Most are single pieces, such as a femur or a skull, but more complete remains turn up from time to time.
 
-The Dalizi have theories. Some blame the Moon Goblins, suggesting the goblins dump their dead (or their meals) into the creek's headwaters. Others point to travelers who disappeared in the mountains, their remains only now washing free. A few speak of older inhabitants, of something in the Elder Mountains that predates human memory.
+The Dalizi disagree about where they come from. Some blame the Moon Goblins, who they think dump their dead, or their meals, into the creek's headwaters. Others think the bones belong to travelers who disappeared in the mountains and are only now washing free. A few talk of something in the Elder Mountains that has lived there since before human memory. Most people leave the bones where they find them, because disturbing them is considered bad luck.
 
-The bones are generally left where they're found. Disturbing them is considered bad luck.
+### The Shepherd
 
-##### The Truth (GM Information)
+This section is for the GM. The bones are the leavings of the Shepherd, a massive creature that lairs in the high Elder Mountains and has survived there since the Second Eon. It looks like a gaunt humanoid with elongated limbs, perhaps forty feet tall. Its skin resembles weatherite stone, and its eyes reflect no light.
 
-The bones come from **the Shepherd**—a massive, ancient creature that lairs in the high Elder Mountains. The Shepherd is a remnant of the Second Eon, possibly related to the sleeping titan beneath the Thundering Mountains. It resembles a vast, gaunt humanoid with elongated limbs, standing perhaps forty feet tall, with skin like weatherite stone and eyes that reflect no light.
+The Shepherd is patient and not aggressive by nature. It scavenges, and it hunts without giving chase. It waits, sometimes for years, until an animal or a person wanders close enough to catch, then drags the body back to its lair, eats what it wants, and throws the rest into the headwaters of Marrow Creek. The human bones belong to explorers, lost shepherds, and the occasional fugitive who climbed too high looking for refuge. The Shepherd does not seek out people in particular.
 
-The Shepherd is not aggressive by nature. It's a scavenger and opportunistic predator that has survived by being patient and avoiding notice. It hunts by waiting—sometimes for years—until prey wanders close enough to catch. It doesn't pursue; it simply exists in the high places, and eventually something dies near it.
+It moves mainly at night or during storms, when visibility is poor, and it can hold still for weeks at a time, looking like a rock formation. It is intelligent enough to recognize a threat and avoid it. It has no interest in the lower elevations where humans are common.
 
-The bones in Marrow Creek are the Shepherd's refuse. It drags kills back to its lair, consumes what it wants, and discards the rest into the creek's headwaters. The human bones are from travelers who ventured too high—explorers, lost shepherds, the occasional fugitive seeking refuge in the mountains. The Shepherd didn't hunt them specifically; they simply came within reach.
+The Shepherd may be related to the titan sleeping beneath the Thundering Mountains, and a connection to that titan's dreams may be what has kept it alive so long.
 
-**The Shepherd's behavior:**
-- It moves primarily at night or during storms, when visibility is poor
-- It can remain motionless for weeks, resembling a rock formation
-- It's intelligent enough to recognize threats and avoid them
-- It has no interest in descending to lower elevations where humans are common
-- It may have some connection to the titan's dreams, explaining its unnatural longevity
+A party that ventures into the high Elder Mountains could run into the Shepherd as a threat. One that approaches it carefully could learn about the Second Eon from it. It may also be standing watch over something in the mountains that must not be disturbed.
 
-**Plot hooks:** The Shepherd could be a threat if players venture into the high Elder Mountains, a source of Second Eon lore if approached carefully, or evidence of something larger—perhaps it serves a purpose, standing watch over something in the mountains that must not be disturbed.
+### Travel through the valley
 
-#### Travel and Use
+The Marrow Valley is the most practical route between the eastern and western sections of the Dalizi Highlands, though it is still a difficult one. Determined travelers can get through on foot, and pack animals can manage with care. Rockfall is a risk throughout.
 
-The Marrow Valley is the most practical route between the eastern and western sections of the Dalizi Highlands—which is to say, it's merely difficult rather than impossible. The terrain is challenging but passable for determined travelers on foot. Pack animals can manage with care, though rockfall is always a risk.
+There is no permanent trail. The seasonal floods rearrange the boulder fields, so a path that was clear one year may be blocked the next. The journey typically takes two to three days, and travelers camp on high ground away from the creek.
 
-No permanent trail exists. The seasonal floods rearrange the boulder fields regularly, and what was a clear path one year may be blocked the next. Travelers through the valley typically take two to three days, camping on high ground away from the creek.
+Traffic is light. Merchants occasionally use the valley as a shortcut between Dalizi states, hunters follow game through it into the highlands, and a few scholars come to investigate the bones. Nobody stays long.
 
-The valley sees light traffic: the occasional merchant shortcutting between Dalizi states, hunters pursuing game into the highlands, and scholars investigating the bone mystery. No one lingers.
+### Surrounding country
 
-#### Related Locations
+The Elder Mountains rise to the east and feed the creek. The Foggy Mountains stand to the northeast and form the valley's left wall. The Jackal Mountains are to the southwest, where the valley opens onto the central highlands.
 
-- Elder Mountains — Northeast, where the valley originates
-- Foggy Mountains — North, forming the valley's left wall
-- Jackal Mountains — Southwest, where the valley opens onto the central highlands
+<!-- author-notes -->
+- The valley's course was changed from northeast-southwest to north-south with a southeast bend, the Elder Mountains from northeast to east, and the Foggy Mountains from north to northeast. The painted map draws the valley and its neighbors this way. The length of thirty miles is unchanged.
+- The painted map draws the creek rising north of the valley and reaching the sea to the southeast. The text here and on the Elder Mountains page puts its headwaters in the Elder Mountains, and that is unchanged.
+- The Elder Mountains page describes ruins on its southern plateau where the Shepherd may have been left as a guardian.

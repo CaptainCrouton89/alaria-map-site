@@ -2,7 +2,7 @@
 id: "3151"
 name: "Shacklands"
 entityType: region
-blurb: "The Shacklands are not a single contiguous territory but rather a collection of southern regions united by their participation in the slave trade."
+blurb: "The slave-trading lands of southern Rimihuica, from the jungle empire of Gorath to the islands of Pesalolo and Kyagos."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3151/banner.webp
 coordinates: [282, 339]
 zoomLevel: 1
@@ -17,98 +17,77 @@ review:
   action: keep
   notes: "Specific, coherent: slave-trade-defined region, Gorath as dominant military republic, Tamadrez/Pesalolo as dwarf-slave source, Kyagos as isolated southeastern peninsula. Geographic concept (economy-defined, not border-defined) is well-articulated. No filler."
 ---
+The Shacklands are the slave-trading lands of southern Rimihuica. They run from the jungles of the mainland out to distant island chains, and many of them share no border. What puts a state in the Shacklands is its part in the trade, so the region grows or shrinks as states join the trade or leave it. The name comes from the shackles worn by enslaved dwarves.
+
+Most of the enslaved are Drasnian dwarves taken from the island of Pesalolo, though other peoples are caught in the trade too. Gorath, the military empire on the mainland, buys the most slaves and supplies the soldiers and ports that keep the trade running.
+
 ### Geography
 
-The Shacklands are not a single contiguous territory but rather a collection of southern regions united by their participation in the slave trade. The name comes from the shackles worn by enslaved dwarves, a grim legacy that defines the region's character. These scattered territories stretch across the southern reaches of Rimihuica, from the mainland jungles to distant island chains.
+Massive jungles cover much of the region, and its fortress-cities are built on ground that is hard to reach and harder to attack. The waters between the territories are dangerous, but the trade depends on them. The Sea of Selegos separates the mainland from Pesalolo, and slave ships cross it regularly. The Divinity Passage is the main shipping route between Gorath and the outside world. The Deaddorf Strait also lies within the region, and the Cindrak Sea lies to the south.
 
-#### The Concept
+#### Gorath
 
-Unlike other regions defined by geography, the Shacklands are defined by economy and practice. States belong to the Shacklands not because they share borders but because they share in the brutal commerce of slavery. This makes the region's boundaries fluid and political rather than natural.
+Gorath is the dominant power of the Shacklands and the largest territorial state on Alaria. It covers six hundred miles of jungle and three great rivers, and more than a million people live there. It has spent three centuries conquering its neighbors and is still trying to expand.
 
-The slave trade provides the economic glue holding these disparate territories together. Tamadrez supplies the labor—primarily Drasnian dwarves, though other peoples are caught in the system too. Gorath provides the demand, the military muscle, and the infrastructure. Smaller states participate as middlemen, suppliers, or simply beneficiaries of the wealth that flows through the region.
+The empire occupies the southeastern mainland. The Myjornis Mountains stand to the north, with the Inner Rim beyond them. To the east are borderlands that Gorath contests with Nashua, and to the south are the Divinity Passage and the Sea of Selegos. The western frontier is the Moon Wilds, a jungle that has defeated every attempt to conquer it. Most settlement is in the Jungles of Titania, between the Lucenia and Droaz rivers. The capital, Azantir, is the largest city in the Shacklands.
 
-##### Gorath
+Gorath is a military republic that elects its emperors from among its successful generals. Gorathi are taught to value glory, conquest, discipline and the assimilation of the peoples they defeat. Conquered armies are absorbed into the legions, so each victory leaves Gorath with more soldiers for the next war.
 
-The dominant power of the Shacklands and the largest territorial state on Alaria. Six hundred miles of jungle, three great rivers, and over a million souls organized into a militaristic empire that has spent three centuries conquering its neighbors and shows no sign of stopping.
+#### Tamadrez and Pesalolo
 
-Gorath occupies the southeastern mainland, bounded by:
-- **North**: The Myjornis Mountains, beyond which lies Nashua and the Inner Rim
-- **West**: The Moon Wilds—Gorath's most dangerous frontier
-- **South**: The Divinity Passage and the Sea of Selegos
-- **East**: Contested borderlands with Nashua
+Pesalolo is a large island in the far south, across the Sea of Selegos from the mainland. Gorath runs the Slaver's Coast along its southern shore and takes Drasnian dwarves from there. Three centuries as the main commodity of the Shacklands have shaped every part of Drasnian society on the island.
 
-Key features include:
-- **Jungles of Titania**: The settled heartland between the Lucenia and Droaz rivers
-- **Moon Wilds**: A haunted jungle that has defeated every attempt at conquest
-- **Divinity Passage**: The maritime highway connecting Gorath to the slave trade
-- **Azantir**: The capital, largest city in the Shacklands
+Tamadrez, the northern half, is independent in name. It stays that way by cooperating: it hands over a levy of its own people each season and provisions the slave ships. The threat of Gorath's army keeps it obedient. The arrangement will last for as long as Gorath finds it more profitable than conquering the north outright.
 
-Gorath operates as a military republic with elected emperors chosen from successful generals. The empire's core values—glory, conquest, discipline, assimilation—have created a state that grows stronger with every victory, absorbing conquered armies into its own legions.
+#### Kyagos
 
-##### Kyagos
+Kyagos is a mountainous island in the far southeast, south of Phirexes across the Sea of Seven Snakes. Mist hangs over its peaks all year, and jungle covers part of the lower ground. It is divided among four city-states: Tekos, Syvlius, Sy and Vassum. Syvlius, the richest of them, has just burned in a slave revolt.
 
-A mountainous, cloud-shrouded peninsula in the far southeast—almost island-like in its isolation. Kyagos is covered in peaks and perpetual mist, containing numerous city-states (Tekos, Syvlius, Sy, Vassum) and jungle territories. It lies south of Phirexes, separated by the Sea of Seven Snakes.
+### Who controls the trade
 
-##### Tamadrez
+The Shacklands have no common government. Gorath is the biggest buyer and has the strongest army, and it is willing to use its money and its soldiers to get its way. That gives it effective control of the slave trade and a great deal of influence over its neighbors.
 
-The source of the slave trade. Tamadrez covers Pesalolo, a large island in the far south separated from the mainland by the Sea of Selegos. The island's Drasnian dwarves have become the primary commodity of the Shacklands economy—a grim distinction that has shaped their entire society.
+Smaller states work as suppliers, brokers and transporters, or run secondary markets. They profit from the trade and are too weak to challenge Gorath over how it is run. Every participant stands to lose by being the first to quit, so none of them has.
 
-The relationship between Tamadrez and Gorath is exploitative but stable: Gorath operates the Slaver's Coast on Pesalolo's southern shores, taking slaves while leaving the north nominally independent. This arrangement persists only because Gorath finds it more profitable than outright conquest—for now.
+### The coin of the trade
 
-#### Surrounding Seas
+The Shacklands strike no money of their own. Their markets settle in the southern mark, which is a weight of fine silver, assayed and put on a scale. Kyagos and the Free Isles use the same standard. Gorath pays its legions in marks, and the slavers who sell along the Slaver's Coast are paid in them too. A Drasnian on the auction block at Azantir is priced in a weight of silver.
 
-- **Sea of Selegos**: Separates the mainland from Pesalolo, crossed regularly by slave ships
-- **Divinity Passage**: The main maritime corridor connecting Gorath to the outside world
-- **Deaddorf Strait**: A passage within the Shacklands region
-- **Cindrak Sea**: Southern waters
+Some of the silver Gorath spends is borrowed. Belmonte, who keeps the oldest banking house in Azantir, lends to the empire by the chestful, and the loans are secured against land the legions have not taken yet. When a campaign succeeds, Gorath repays him from the sale of the captives it brings home. When a campaign stalls, the debt can only be covered by the next one. If the wars ended, Belmonte would never get his money back, so he needs them to continue.
 
-### Political Climate
+### The Moon Wilds and the Moon Road
 
-The Shacklands lack unified governance—they're defined by participation in slavery, not political allegiance. However, Gorath's dominance creates a de facto hierarchy:
+The Moon Wilds lie west of the Poison Hills, across the Myublin River. They are the home of the Vexlings, the apex predators of that jungle. Three legions went in to conquer the Wilds and came back broken. Gorath now guards the line of the Myublin and has given up the ground beyond it.
 
-**Gorath** sets the terms. Their military power, economic might, and willingness to use both give them effective control over the slave trade and significant influence over neighboring states. They don't rule the Shacklands, but they shape it.
+Vexlings do not chase runaways, and Gorath will not follow anyone into their territory. This makes the most dangerous jungle on the continent the safest way out of the Shacklands. An escape network called the Moon Road has been taking Drasnians through it for decades. Gorath cannot close the route without going back into the Wilds.
 
-**Tamadrez** provides the supply. Their relationship with Gorath is unequal but stable—cooperation keeps them independent, and the threat of Gorath's military ensures compliance.
+The Moon Road has freed hundreds of people, which is too few to weaken Gorath. But three centuries of bondage have not made the Drasnians forget who they are, and they still run when they can.
 
-**Smaller participants** fill specialized roles: brokers, transporters, secondary markets. They profit from the system while lacking the power to challenge it.
+### One daemon, two faiths
 
-The result is an economic zone masquerading as a region. States that have nothing else in common share the taint of slavery—and the wealth it generates.
+Gorath's war-church is called the Iron of the Eternal March. It wants to erase what remains of Drasnian culture on Pesalolo, and it supplies the legions with chaplains who bless the lash. The Iron claims the forge daemon Krondeum as its patron and preaches him as a patron of conquest. The enslaved Drasnians worship Krondeum too, often at the same anvils, and to them he is a patron of craft.
 
-### The Coin of the Trade
+The church is splitting over this. One faction sees the shared worship as a bridge to the Drasnians, and the other sees it as a corruption of the faith. Neither side dares to charge the other with heresy, because an open accusation could widen the split beyond anyone's control.
 
-For a region built on one commerce, the Shacklands strike no money of their own. The markets settle in weighed silver, the same southern mark Kyagos and the Free Isles keep their scales for: fine metal assayed by weight, with no face that counts and no mint standing behind it. Gorath pays its legions in marks. The slavers who sell along the Slaver's Coast settle in marks. A Drasnian dragged onto the block at Azantir is priced in a weight of silver and bought with one.
+### What will go wrong
 
-Not all of that silver belongs to the men spending it. Belmonte, who keeps the oldest banking house in Azantir, lends to Gorath by the chestful, advances secured against ground the legions have not taken yet. A campaign that wins repays its bond out of the bodies it hauls back. One that stalls leaves a hole only the next campaign can fill. The creditor who holds the empire's debt needs the war to keep paying, which is the same as needing it never to end.
+Several threats to the slave trade are growing at once. Gorath might survive any one of them, and the danger is that they arrive together.
 
-### What Makes It Interesting
+The Vexlings used to behave like animals. Lately they have begun to fight like an army, because a creature the Gorathi call the Argent Mother has drawn them into a single hive. The forts on the Myublin will hold only until she decides to attack. If the hive comes east in force, Gorath will have to fight the enemy that has already beaten it.
 
-The Drasnian dwarves of Pesalolo built the Shacklands' economy and carry its deepest contradiction. Three centuries of bondage have not dissolved Drasnian identity. They run when they can, and the Moon Road — the escape network that moves them through the Moon Wilds — has been running them for decades. Gorath cannot close that route without entering territory the empire has already admitted defeats it. The most dangerous frontier on the continent is, for the people it has swallowed, the only way out.
+Emperor Veramus is sixty-three and has held the throne longer than any recent predecessor. He has no fresh victory to point to, and the office cannot pass to an heir. When he dies or falters, rival generals will settle the succession with their armies.
 
-The war-church that drives Gorathi expansion has produced the system's cruelest irony. The Iron of the Eternal March presses to erase Tamadrezan dwarf culture and supplies the legions' chaplains who bless the lash. But Krondeum, the forge daemon the Iron claims as its patron, is also the daemon the Drasnian bondspeople worship across the same anvils. Master and enslaved Drasnian bend knee to the same god and call him two different things. The Iron is fracturing from inside over whether this is a bridge or a corruption, and neither faction can charge the other with heresy without the split widening past what anyone can manage.
+A split in the Iron would divide the chaplains who march with the legions, and it would come while the church is making the empire's treatment of its slaves even harsher.
 
-The system does not yield to simple pressure. Freeing a runaway is not a revolution; the Moon Road frees hundreds, and Gorath is still Gorath. Every participant in the trade has a reason not to be the one who breaks it first.
-
-The Shacklands are also intensely physical places: massive jungles, dangerous waters, fortress-cities rising from impossible terrain.
-
-### What Will Go Wrong
-
-The system is stable but not static, and several pressures are working against it at once.
-
-The Moon Wilds are stirring. Something the Gorathi call the Argent Mother has drawn the Vexlings of the western jungle into a single coordinated hive, and the containment line on the Myublin River holds only so long as she lets it. If the hive comes east in force, Gorath fights a war on the one front it has already lost.
-
-Emperor Veramus is sixty-three and has held the throne longer than any recent predecessor. Gorath elects its emperors from among its generals, and Veramus has no fresh victory to point to and no heir the office can pass to. When he dies, or falters, the succession will be settled the Gorathi way, between armies.
-
-The war-church is hardening the empire's cruelty into doctrine. The Iron of the Eternal March, Gorath's martial faith, presses to erase what remains of Tamadrezan dwarf culture and supplies the legions the chaplains who bless the lash. It is also fracturing from the inside, which is a danger of a different kind.
-
-The enslaved have not forgotten, and they have a way out. Three centuries of bondage have not broken the Drasnians, and the escape network called the Moon Road moves them through the one country Gorath will not follow them into. Beyond the region, the dwarves of Trømgar have never accepted what was done to their kin, and they are watching for the empire to stumble. The grinding war with Nashua may be the stumble.
-
-None of these pressures waits on the others. The danger to the Shacklands is that they arrive together.
-
-### Moon Wilds
-
-Gorath's western frontier is the one direction the empire has stopped advancing. West of the Poison Hills, across the Myublin River, lies the Moon Wilds, a jungle the legions have never been able to hold because of what lives in it. The Vexlings, the apex predators of the Wilds, have lately stopped behaving like animals and begun behaving like an army, drawn together by the thing the Gorathi call the Argent Mother. Three legions went in to conquer the Wilds and came back broken; the empire now watches the Myublin line and cedes the rest. The grim turn is that the deadliest ground on the continent is also the safest road off it, because the Vexlings do not chase runaways and Gorath will not follow them in. The full account lives in the member entries: the Moon Wilds, the Vexlings, and the Myublin River.
+The dwarves of Trømgar, beyond the region, have never accepted what was done to their Drasnian kin. They are waiting for Gorath to stumble, and its long war with Nashua may give them the chance.
 
 <!-- author-notes -->
 Belmonte is surfaced as a mention only — no standalone page authored here; his page already exists (id person-belmonte) and the canon source is currency.md §The credit layer.
 
 The war-financing tie (Belmonte lends to Gorath by the chestful) is carried in prose only — no economy kind fits a creditor→debtor relationship, and his political alignment is already edged via person-belmonte allyOf → person-esmeraz.
+
+Facts changed in the prose pass, to agree with the member pages:
+
+- Kyagos was "a mountainous, cloud-shrouded peninsula ... almost island-like" with "numerous" city-states. kyagos.md, which was checked against the map, makes it an island with four city-states, and says Syvlius has burned.
+- Tamadrez was said to cover all of Pesalolo and to be the source of the dwarves. tamadrez.md and pesalolo.md make it the northern half only. The Drasnian extraction is Gorath's, on the southern Slaver's Coast.
+- Nashua was listed as north of Gorath as well as east. gorath.md and nashua.md put it to the east.

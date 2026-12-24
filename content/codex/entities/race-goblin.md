@@ -12,13 +12,17 @@ review:
   aiWritten: false
   action: keep
 ---
-Goblins are born in broods, from a single father and up to hundreds of mothers. A single brood-father may sire thousands of goblin children, who are all raised together, with no knowledge of their specific mother. The brood-father, over the course of his lifetime, will eventually choose exactly one queen, who will mother the next brood-father, the first born son.
+Goblins are born in broods, from a single father and up to hundreds of mothers. A single brood-father may sire thousands of goblin children, who are all raised together, with no knowledge of which mother is theirs. Over the course of his lifetime, the brood-father will eventually choose exactly one queen. Her first-born son becomes the next brood-father.
 
-Most goblins live in communities around a single goblin lineage. Therefore, all of their neighbors and friends are one's half-siblings. This can lead to bickering, but very rarely outright violent conflict. Living among siblings contributes to a camaraderie that many goblins feel towards their brood-mates.
+Most goblins live in communities built around a single lineage, so a goblin's neighbors and friends are all half-siblings. They bicker often, but very rarely come to outright violence, and many goblins feel a strong camaraderie with their brood-mates.
 
-The brood is the original accident, still running. Goblins first took shape in low, wet country where loose magic pooled in standing water and rotting leaves, the kind of substrate a stray resonance can sink into and feed on. Nearly all such resonances gutter out. One did not. It found a way to copy itself through living matter, and the copying has never stopped since. The brood structure is the shape of that first accident kept intact: a single unbroken line, brood-father to one chosen queen to the next brood-father, is the loop that carries the original working forward, and the hundreds of mothers and thousands of half-siblings are the matter it spends to keep that loop closed.
+### How goblins began
 
-This is why a goblin lineage never simply dwindles away. It cannot afford to. Open the loop and the resonance that animates the whole brood has nowhere left to run. A brood that loses its father has not lost a leader, it has lost the one thread the entire structure exists to carry, and a brood-father with no chosen queen is a working a single death from ending. The first brood and the ten-thousandth are the same command copied without a flaw, which is why goblins breed true down the whole length of their history, and why a brood holds together even through its endless bickering. Every face in the hall is the same accident as your own, set going half a step apart.
+The first goblins came from an accident of magic. In low, wet country, loose magic pooled in standing water and rotting leaves, where a stray resonance can settle and feed. Nearly all such resonances fade away. One found a way to copy itself through living matter, and it has gone on copying itself ever since. Every goblin brood is alive because of it.
+
+The resonance passes down a single line, from a brood-father, through the queen he chooses, to the son who succeeds him. The hundreds of other mothers and their thousands of children all serve to keep that line going. It copies itself without flaw, so goblins have bred true from the first brood to the ten-thousandth. Goblins of the same brood also share the same magic, which helps hold them together through all the bickering.
+
+A goblin lineage does not dwindle slowly, but it can end with one death. If a brood-father dies before he has chosen a queen, there is no heir to carry the resonance, and the magic that animates the whole brood cannot continue.
 
 > A brood-hall at first light. One long room, the sleeping mothers ranked along both walls, and at the center the brood-father's bench where the day's nursing is parceled out by a steward who keeps no records because none are needed. Every child in the hall is half-sibling to every other. None of them knows which mother is his, and by old custom none of them asks.
 

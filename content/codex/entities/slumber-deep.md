@@ -11,44 +11,40 @@ sources: ["all_sections_formatted/Rimihuica.md#L5482"]
 relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-aphoryis" }
 ---
-Slumber Deep is an abyssal trench approximately forty miles off the eastern coast of Phirexes, where the seafloor drops sharply into darkness. The trench plunges over three miles below sea level—far deeper than the surrounding ocean floor—and is the site of a Force and Water leyline intersection that produces one of the most unusual phenomena in Alarian waters.
+Slumber Deep is an abyssal trench approximately forty miles off the eastern coast of Phirexes. It plunges over three miles below sea level, far deeper than the surrounding ocean floor. A Force leyline and a Water leyline cross inside it, and at the crossing nothing can move. Ships, animals and sailors that sink into the still water hang there for good, and the sailors stay awake.
 
-Nothing moves in Slumber Deep.
+### The stasis effect
 
-#### The Stasis Effect
+Objects that drift into the stasis zone stop instantly. Currents end at its boundary. Fish that swim too deep hang suspended with their gills half open. Ships that sink toward the trench floor never reach it. They hang in the black water at whatever depth the stasis caught them, perfectly preserved, with their crews still at their posts.
 
-Where the Dynus (Force) and Pelus (Water) leylines cross, their energies reach a state of perfect opposition. Force presses inward with crushing intensity while Water resists outward with equal pressure. The result is equilibrium so complete that motion itself becomes impossible within the intersection's sphere of influence.
+Creatures caught in the stasis stay alive. They do not age or decay, and they need no food or air. They also cannot move, speak, or close their eyes. Some of the sailors trapped in the Deep have been conscious for centuries, watching the dark and waiting for a rescue that cannot reach them.
 
-Objects that drift into the stasis zone stop. Not slowly—instantly. Currents terminate at the boundary. Fish that swim too deep hang suspended, gills frozen mid-flutter. Ships that sink toward the trench floor never reach it. They hang in the black water at whatever depth the stasis caught them, perfectly preserved, crews still at their posts.
+The cause is the meeting of the two leylines, Dynus (Force) and Pelus (Water). Force presses inward and Water pushes back with equal strength, and the balance is so exact that anything between them is held in place.
 
-The stasis is not death. Creatures caught in it do not age, do not decay, do not require food or air. But they cannot move, cannot speak, cannot close their eyes. Sailors trapped in the Deep have been conscious for centuries, watching the darkness, waiting for rescue that cannot reach them.
+Full stasis fills a sphere roughly a quarter-mile across at the center of the crossing. Around it the effect weakens gradually, through a region called the Drowse by the few people who study it. Movement there slows to a fraction of normal speed. A swimmer might take an hour to move an arm. Currents crawl, and even light travels slowly, so anything moving fast looks stretched and smeared.
 
-The zone of absolute stasis occupies roughly a quarter-mile sphere at the leyline intersection's heart. But the effect weakens gradually rather than ending cleanly. The outer regions—called the Drowse by those few who study such things—slow movement to a fraction of normal speed. A swimmer might take an hour to move their arm. Currents crawl. Light propagates sluggishly, creating visual distortions where fast-moving objects appear to stretch and smear.
+### The Suspended Graveyard
 
-#### The Suspended Graveyard
+Ships have been collecting in Slumber Deep for millennia, and they hang one above another at every depth. A Chimeyan war galley lists forty degrees to port, its ballista still aimed at an enemy that is long gone. A Kendor exploration vessel rests perfectly level, its bioluminescent running lights still glowing after three thousand years. Dozens of smaller craft, mostly fishing boats and smuggler skiffs that drifted too far, cluster near the outer boundary where the Drowse begins.
 
-Over millennia, Slumber Deep has accumulated a vertical forest of the lost.
+Sailors and passengers float between and below the ships. Some are still reaching toward the surface and some are curled in on themselves. Others look merely confused, because the stasis took them before they had time to be afraid. There are sea creatures too: whales stopped mid-dive, schools of fish still in formation, and a kraken that ventured too deep and now hangs with its tentacles splayed like a star.
 
-Ships hang at every depth, their positions marking the moment they crossed into stasis. A Chimeyan war galley lists forty degrees to port, its ballista still aimed at an enemy no longer present. A Kendor exploration vessel rests perfectly level, its bioluminescent running lights still glowing after three thousand years. Dozens of smaller craft—fishing boats, smuggler skiffs, vessels that simply drifted too far—cluster near the outer boundary where the Drowse begins.
+The deepest things are the oldest. Near the trench floor hang creatures of species that went extinct before humans walked Alaria, caught at the moment of their death and preserved ever since.
 
-Between and below the ships float the bodies. Not corpses—the stasis preserves them too completely for that. Sailors and passengers, some still reaching toward the surface, some curled in upon themselves, some with expressions of confusion that never had time to become fear. Sea creatures too: whales frozen mid-dive, schools of fish suspended in perfect formation, a kraken that ventured too deep and hangs now with tentacles splayed like a grotesque star.
+### The Crushing Approaches
 
-The deepest objects are the oldest. Near the trench floor, the preserved remains of creatures that no longer exist anywhere else drift in eternal stillness—species that went extinct before humans walked Alaria, caught at the moment of their death and held there ever since.
+Anyone trying to reach the graveyard has to pass through the Crushing Approaches first. These are the outer reaches of Slumber Deep, beyond the Drowse, where the Force leyline runs without Water to balance it. Unprotected vessels implode, and bodies are compressed to a fraction of their original size. Sound grows intense enough to injure. In some sections the pressure changes so sharply from one area to the next that crossing between them tears objects apart.
 
-#### The Crushing Approaches
+The pressure also shifts, because the Force leyline pulses. An area that was merely dangerous can turn lethal in an instant, and a lethal one can briefly relax enough to survive. Experienced navigators claim to sense a rhythm in the pulses, but no one has charted a reliable safe passage.
 
-The stasis zone is dangerous, but it is not the only threat. The outer reaches of Slumber Deep, beyond the Drowse, experience the raw pressure of the Force leyline without Water's counterbalancing resistance.
+### Mirsalyenar and Aphoryis
 
-These regions—the Crushing Approaches—are zones of impossible pressure where the water itself becomes a weapon. Unprotected vessels implode. Bodies are compressed to a fraction of their original size. Sound becomes so intense that it causes physical damage. Some sections of the Approaches contain pressure differentials so extreme that moving from one area to another tears objects apart.
+The fortress of Aphoryis stands at the heart of the stasis. Its master is Mirsalyenar the Cruel, a lich who has found a way to move where nothing else can. He does not seek contact with the surface, raid shipping, or threaten coastal settlements, and it suits him that so few people know the trench for what it is.
 
-The pressure zones are not consistent. The Force leyline pulses, and the Approaches pulse with it—areas that were merely dangerous become instantly lethal, while lethally compressed zones briefly relax to survivability. Experienced navigators claim to sense a rhythm to the pulses, but no one has successfully charted a reliable safe passage.
+He is studying the leyline crossing and how two opposing forces can produce perfect stillness. What he wants the knowledge for is unknown on the surface. He may be trying to expand the stasis zone until it preserves something larger, or perhaps everything. He may also simply be waiting, since nothing in the stasis ages and he has no reason to hurry.
 
-#### Who Knows About Slumber Deep
+### Who knows about Slumber Deep
 
-Surface civilizations have fragmentary knowledge of the trench. Phirexes fishermen know to avoid the deep waters east of the swamp. Kendor records mention the Drowse as a forbidden zone, though even their underwater cities maintain no permanent presence nearby. Scholars who study leyline theory recognize that a Force/Water intersection should exist somewhere in the Sea of Seven Snakes, but most believe it lies much farther from shore.
+Fishermen from Phirexes know to avoid the deep water east of the swamp. Kendor records list the Drowse as a forbidden zone, and even their underwater cities keep no permanent presence nearby. Scholars of leyline theory have worked out that Force and Water should cross somewhere in the Sea of Seven Snakes, but most of them place the crossing much farther from shore.
 
-The Chimeyan navy lost a squadron to Slumber Deep during the War of Jade Crowns and has classified all information about the trench. Their admiralty charts show the area as "unsurveyable—extreme currents" and recommend a wide detour. They do not mention the stasis, the fortress, or the lich.
-
-Mirsalyenar prefers this arrangement. He does not seek surface contact, does not raid shipping, does not threaten coastal settlements. Whatever he is doing in Aphoryis, he does it quietly. Some scholars believe he is studying the leyline intersection itself, attempting to understand how two opposing forces can create perfect stillness. Others suspect he is trying to expand the stasis zone—to preserve something larger, or perhaps everything.
-
-The truth may be simpler and more disturbing: he may simply be waiting. In a place where time has no meaning, patience costs nothing.
+The Chimeyan navy knows more than it admits. It lost a squadron to Slumber Deep during the War of Jade Crowns and has classified all information about the trench. Its admiralty charts mark the area "unsurveyable—extreme currents" and recommend a wide detour. They do not mention the stasis, the fortress, or the lich.

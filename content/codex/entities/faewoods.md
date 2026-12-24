@@ -2,7 +2,7 @@
 id: "2890"
 name: "Faewoods"
 entityType: wilderness
-blurb: "A forest in Old Tolaria that should not exist."
+blurb: "A forest in Old Tolaria that grew in minutes when the Apparatus of Severance failed to cage the Faesong, and that still makes fae faster than anywhere else in Alaria."
 coordinates: [245, 260]
 zoomLevel: 4
 tags: ["forest", "magical", "faesong", "old-tolaria"]
@@ -16,48 +16,59 @@ review:
   action: keep
   notes: "Coherent Faewoods lore, consistent with Elderran Apparatus origin. SE placement [245,260] matches map."
 ---
-A forest in Old Tolaria that should not exist. The Faewoods were not grown—they were created in an instant when the Apparatus of Severance at Elderran attempted to cage the Faesong, and the Faesong exploded outward instead.
+The Faewoods are a forest in Old Tolaria that grew in minutes. The Tolarian mage-kings had built a machine at Elderran, the Apparatus of Severance, and one of the things they asked of it was to cage the Faesong. The Faesong burst out instead, and where it came down hardest it turned into trees. The wood is still saturated with it. Cleared ground grows back overnight, and new fae form here faster than anywhere else in Alaria.
 
-#### Origin
+### Origin
 
-When the Tolarian mage-kings activated their Apparatus, one of its functions was to compress and contain the Faesong—the emotion-and-harmony face of Ezz, Melera's imprisoned song still leaking through the world. They intended to cage it, control it, harvest it at will.
+Faesong is the music of Melera, who is imprisoned, and it leaks from her prison into the rest of the world. It carries the emotion and harmony in Ezz, the substance that pervades the world. The mage-kings meant the Apparatus to compress the Faesong and hold it, so that they could control it and harvest it whenever they liked.
 
-The Faesong did not cooperate.
+When they switched the machine on, the compressed Faesong exploded outward from Elderran in a wave. Forests came up out of bare ground wherever the wave was most intense. Trees that should have needed centuries to mature burst from the soil at full size, with the underbrush already tangled around them. Animals appeared among the trunks, or things that looked like animals. The song that made all of this has never left it, and a faint hum still runs through the wood.
 
-The compressed energy exploded outward from Elderran in a wave of raw creative force. Where it landed with greatest intensity, forests erupted from bare ground in minutes. Trees that should take centuries to mature burst fully-formed from the soil. Underbrush tangled into being. Animals—or things that looked like animals—appeared from nothing.
+### Inside the forest
 
-The Faewoods are not natural growth. They are loosed Faesong that condensed into forest, frozen at the moment of creation but still humming with the song that made them.
+Walking in the Faewoods is disorienting. The trees stand too close together, the greens are too vivid, and the shadows are deeper than the light should allow. Sounds echo strangely. The air tastes of lightning and honey.
 
-#### Nature
+Everything grows too fast. A felled tree puts up saplings from its stump within hours, and a path cut in the afternoon is overgrown by morning. The forest bears no malice toward the people who try to clear it. It simply grows faster than they can cut.
 
-Walking in the Faewoods is disorienting. The forest feels too dense, too alive, too present. Colors are slightly wrong—greens too vivid, shadows too deep. Sounds echo strangely. The air tastes of lightning and honey.
+The land changes overnight as well. A clearing may form out of the song in the evening and thin back into undergrowth by dawn. Some paths were grown by the forest itself, and they lead nowhere. Travelers catch sight of fae watching them from the edge of their vision. Some people come out of the Faewoods changed, and some never come out.
 
-The trees grow too fast. Cut one down, and saplings will sprout from the stump within hours. Clear a path, and it will be overgrown by morning. The forest actively resists being tamed, not through malevolence but through sheer fecundity—it simply grows faster than anything can be removed.
+### Who lives here
 
-There is no other world bleeding through here, no door to anywhere—the wrongness is that the Faesong never stopped condensing. Where the song pools thick enough it gathers itself into a being, and nowhere in Alaria does it pool thicker than the ground the blast left saturated. The fae of the Faewoods are not visitors from a realm of their own; they are the song of this exact soil made flesh, formed faster than anywhere else and never quite finished. Travelers glimpse them watching from just past the edge of sight, find clearings that condensed overnight and will thin back into undergrowth by morning, walk paths the forest grew to lead them nowhere. Some who enter emerge changed. Some don't emerge at all.
+#### The fae
 
-#### Inhabitants
+Fae are Faesong that has pooled thickly enough to take on a body. The blast soaked this soil with more of the song than any other ground in Old Tolaria. Fae form here more quickly than anywhere else in Alaria, and they are never quite finished. There are more of them here than in any other part of Old Tolaria. Because the song never runs thin in these woods, they are also more solid and more active than fae elsewhere, and more willing to bargain with mortals. Those bargains can go well or badly for the mortal.
 
-The Faewoods have attracted beings drawn to concentrated Faesong:
+#### The refugees' descendants
 
-**Fae** lie thicker on this ground than anywhere in Old Tolaria—not gathered here from somewhere else but made here, condensed straight out of the loosed song. They are more present than fae elsewhere: more solid, more active, more willing to treat with mortals (for good or ill), because the song that makes them never runs thin in these woods.
+When Elderran fell, some of its people fled into the forest while it was still growing, and they never left. They were flesh and blood, but the Faesong condensing around them has been slowly remaking their families ever since. Their descendants are now partway between what their ancestors were and fae. The true fae do not claim them as kin, and do not drive them out either. The descendants do not welcome outsiders.
 
-**Refugees** from Elderran's fall fled into the growing forest and never left. They are the one thing here the song did not make—flesh, not condensed Faesong—and the ceaseless condensation has been slowly rewriting them. Their descendants are neither fully what they were nor fae, caught partway across, and the true fae of the woods neither claim them nor drive them out. They do not welcome outsiders.
+#### Hermits, madmen, and seekers
 
-**Hermits, madmen, and seekers** come to the Faewoods looking for fae bargains, magical power, or escape from the world. Most find only death. A few find what they're looking for, which is often worse.
+Other people come looking for a fae bargain, for magical power, or for a way to leave the world behind. Most of them die here. A few find what they came for, and that is often worse than dying.
 
-#### Sakatia
+### Sakatia
 
-The ruined village of Sakatia lies somewhere in the Faewoods—a settlement of Old Tolaria that was swallowed when the forest erupted. Its people died or fled, but the buildings remain, slowly being consumed by growth that should not be possible.
+The ruined village of Sakatia lies somewhere in the Faewoods. It was a settlement of Old Tolaria, and the forest swallowed it when it erupted. Its people died or fled. The buildings are still there, and the growth is slowly consuming them.
 
 See: Sakatia
 
-#### Adventure Hooks
+### Adventure hooks
 
-- **Fae Bargain**: Someone made a deal in the Faewoods and now regrets it. Breaking fae contracts is possible but dangerous—and the fae who made the deal won't appreciate interference.
+#### Fae bargain
 
-- **The Growing**: The Faewoods have begun expanding again for the first time in centuries. Something has changed—perhaps the Apparatus's grip is slipping, perhaps the loosed song here has begun to sour the way the old reservoirs elsewhere have. Villages on the forest's edge are being swallowed, and the new growth feels wrong even by Faewoods standards.
+Someone made a deal in the Faewoods and now regrets it. A fae contract can be broken, but doing so is dangerous, and the fae who made this one will resent anyone who interferes.
 
-- **Lost Tolarian Knowledge**: The mage-kings maintained research outposts throughout their territory. One was in the Faewoods, containing notes on the Apparatus's design. Finding it means navigating a forest that doesn't want to be navigated.
+#### The growing
 
-- **Harvest Season**: The concentrated Faesong in the woods can be harvested—with the right tools, the right knowledge, and complete disregard for safety. Someone's paying well for Faewoods essence, no questions asked.
+The Faewoods have begun to expand for the first time in centuries. Villages on the forest's edge are being swallowed, and the new growth feels wrong even to people who know the old wood. The Apparatus may be losing its grip on what it still holds, or the Faesong here may have begun to sour, as it has in some of the old reservoirs elsewhere.
+
+#### Lost Tolarian knowledge
+
+The mage-kings kept research outposts throughout their territory, and one of them is now inside the Faewoods. It holds notes on the design of the Apparatus. A party that wants them has to find the outpost in a forest where paths close overnight.
+
+#### Harvest season
+
+The concentrated Faesong in the woods can be harvested by someone with the right tools, the right knowledge, and no regard for their own safety. A buyer is paying well for Faewoods essence and does not ask how it was gathered.
+
+<!-- author-notes -->
+- The page used to say Faesong pools thicker here than anywhere in Alaria. Enera Savaci (3515) is the deepest pool in the world, so the claim now covers Old Tolaria only. Fae still form faster here than anywhere else.

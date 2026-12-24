@@ -2,7 +2,7 @@
 id: "1991"
 name: "Elder Mountains"
 entityType: wilderness
-blurb: "The Elder Mountains rise at the southeastern corner of the Dalizi Highlands, a weathered range of ancient stone that connects the Foggy Mountains to the…"
+blurb: "A steep, nearly empty range at the southeastern corner of the Dalizi Highlands, above the Shipwreck Coast. Bones wash down from its heights, and stone foundations older than any record lie on its southern plateau."
 coordinates: [393, 494]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L4803"]
@@ -14,55 +14,42 @@ review:
   action: keep
   notes: "SE corner of highlands, connects Foggy Mtns to Shipwreck Coast; [393,494] E matches."
 ---
-The **Elder Mountains** rise at the southeastern corner of the Dalizi Highlands, a weathered range of ancient stone that connects the Foggy Mountains to the coastal cliffs above the Shipwreck Coast. The mountains take their name from their geological age—these are among the oldest exposed formations in Aboyinzu, predating the upheavals that created the younger ranges to the west.
+The Elder Mountains stand at the southeastern corner of the Dalizi Highlands, between the Foggy Mountains and the cliffs above the Shipwreck Coast. Few people travel here and nobody is known to live here. Something large does live near the summits, and bones wash down Marrow Creek. The Dalizi call it "the thing in the heights" and say no more about it.
 
-#### Geography
+Early Dalizi explorers named the range for the age of its rock. It is among the oldest exposed stone in Aboyinzu, older than the upheavals that raised the ranges to the west.
 
-The Elder Mountains extend roughly forty miles from the Marrow Valley in the northeast to the coastal lowlands in the south. They're lower than the Foggy Mountains to the north—the highest peaks barely exceed 8,000 feet—but compensate with steepness. The slopes are severe, often exceeding 45 degrees, and the rock is fractured and unstable.
+### Geography
 
-The range presents different faces to different directions. The eastern slopes drop sharply toward the Shipwreck Coast, forming the final barrier between the highlands and the sea. The western slopes descend more gradually toward the lowlands of the Dalizi Confederation. The northern face merges with the Foggy Mountains through the narrow passage of the Marrow Valley.
+The range runs roughly forty miles, from the Marrow Valley on its western side to the coastal lowlands in the south. The highest peaks barely exceed 8,000 feet, which makes them lower than the Foggy Mountains, but the climbing is hard. Many slopes are steeper than 45 degrees, and the rock is fractured and gives way underfoot.
 
-The rock is primarily granite and gneiss, heavily veined with quartz and marked by the distinctive red iron deposits that color the Marrow Creek. Erosion has carved the peaks into jagged profiles—the Elder Mountains look old, worn by time into shapes that younger ranges haven't yet achieved.
+The eastern slopes drop sharply to the Shipwreck Coast. The western slopes descend more gradually to the Marrow Valley, which is the route between the Elder Mountains and the Foggy Mountains to the north. From the plateau at the southern end, a traveler can see the Jackal Mountains to the west.
 
-#### Character of the Range
+The peaks are granite and gneiss, veined with quartz and worn into jagged shapes by erosion. Wind-bent pines grow on the lower slopes. Higher up there is only lichen and moss, and the summits are bare.
 
-The Elder Mountains are neither actively hostile like the Foggy Mountains nor merely inconvenient like the ranges farther west. They're simply empty—vast, quiet, and ancient, with an atmosphere that discourages human presence without any obvious threat.
+A party crossing the range should carry its own food and water. Game is scarce, and the only water is in scattered seeps and the upper reaches of Marrow Creek. Travelers also report that sound dies quickly here, so a shout for help may not carry far.
 
-Game is scarce. Water is limited, found only in scattered seeps and the upper reaches of Marrow Creek. The vegetation is sparse: wind-bent pines on the lower slopes, lichen and moss on the exposed heights, nothing at all on the upper peaks. The silence is notable—travelers report that sound seems to die quickly here, as if the old stone absorbs it.
+### The iron seeps
 
-The mountains are not entirely uninhabited. Something lives in the high places—something large enough to leave tracks in the snow, smart enough to avoid being seen. The bones that wash down Marrow Creek suggest it hunts, or perhaps scavenges. The Dalizi call it "the thing in the heights" and leave it at that.
+Red iron deposits streak the rock throughout the range, and they turn Marrow Creek red during the spring melt. In several places iron-rich water seeps from the rock face and collects in pools that look like blood. The water is heavy with minerals but safe to drink. The Dalizi consider the pools unlucky, though not dangerous, and the few people who travel this way use them as landmarks.
 
-##### The Truth (GM Information)
+### The thing in the heights
 
-See Marrow Valley for details on **the Shepherd**, the ancient creature that inhabits the high Elder Mountains and is responsible for the bones in the creek.
+Whatever lives in the high places leaves large tracks in the snow and is clever enough to stay out of sight. The bones in Marrow Creek, some of them human, suggest that it hunts, or perhaps scavenges.
 
-##### The Iron Seeps
+This paragraph is for the GM. The creature is the Shepherd, an ancient, gaunt giant about forty feet tall, with skin like stone. It can stand motionless for weeks and pass for a rock formation, and it kills what wanders within reach. The bones are what it discards into the creek's headwaters. The Marrow Valley page describes it in full.
 
-The red deposits that color Marrow Creek surface throughout the Elder Mountains, staining the rock in streaks of rust. In several locations, iron-rich water seeps from the rock face, creating pools with a blood-like appearance. The water is mineral-heavy but drinkable.
+### The plateau
 
-The Dalizi consider the Iron Seeps unlucky but not actively dangerous. They're used as landmarks by the few who travel this way.
+The southern end of the range flattens into a plateau at roughly 4,000 feet before dropping to the coastal lowlands. It is the only sizable level ground in the mountains, a few square miles of exposed rock and thin soil where the wind never stops and nothing grows. On clear days the Shipwreck Coast is visible from it.
 
-##### The Plateau
+Stone foundations are set into the rock here, too weathered to show what kind of building they held. They are older than the Dalizi Confederation and older than any recorded history in the region.
 
-The southern Elder Mountains flatten into a high plateau, roughly 4,000 feet in elevation, before dropping to the coastal lowlands. This plateau offers the only significant level ground in the range—a few square miles of exposed rock and thin soil. Nothing grows here; the wind is constant; the view extends to the Shipwreck Coast on clear days.
+The rest of this section is for the GM. The foundations belong to an outpost of the Vetharak civilization, the pre-human builders whose ruins stand throughout the highlands. They used it as a watching post, because the height and the eastern position gave a clear view of the Shipwreck Coast and anything approaching from the sea. It was abandoned when their civilization collapsed. The builders may have left the Shepherd behind as a guardian, or it may have moved in after they were gone. Choose whichever suits the campaign.
 
-Someone built here, once. Foundations are visible in the rock, too weathered to identify their original form. The stonework is old—older than the Dalizi Confederation, older than recorded history in this region.
+### The Elder Teeth
 
-**GM Information:** These ruins are an outpost of the same pre-human civilization that built Vetharak and the other highland structures. This was a watching post—the Elder Mountains' elevation and eastern position made it ideal for observing the Shipwreck Coast and whatever might approach from the sea. The outpost was abandoned when the civilization collapsed, and the Shepherd may have been left here as a guardian, or may have simply moved in afterward.
+Where the range meets the Shipwreck Coast, it ends in cliffs that fall hundreds of feet straight into the sea. Maritime charts call them the Elder Teeth, for their jagged outline against the sky. They are the one landmark sailors use to steer clear of this shore.
 
-##### The Eastern Cliffs
-
-Where the Elder Mountains meet the Shipwreck Coast, the range ends in dramatic cliffs plunging hundreds of feet directly into the sea. These cliffs are visible from the coastal waters—the one landmark sailors use when avoiding this treacherous shore. They're called the Elder Teeth in maritime charts, for their jagged profile against the sky.
-
-#### Historical Significance
-
-The Elder Mountains were named by early Dalizi explorers who recognized the geological antiquity of the range. The name stuck, though it's acquired other meanings over time. The mountains feel old in a way that goes beyond mere rock—there's a weight to the silence, a sense that the range has been watching whatever passed through since before memory began.
-
-The ruins on the plateau reinforce this feeling. Something existed here before the Dalizi, before anyone currently living. The mountains remember, even if no one else does.
-
-#### Related Locations
-
-- Marrow Valley — North, connecting to the Foggy Mountains
-- Foggy Mountains — North, the fog-shrouded range
-- Shipwreck Coast — East, where the mountains meet the sea
-- Jackal Mountains — West, visible from the plateau
+<!-- author-notes -->
+- The page placed the Marrow Valley to the northeast and had the western slopes descend to the lowlands of the Dalizi Confederation. The painted map draws the valley along the western side of the range, with the Jackal Mountains beyond it and the confederation far to the west, so the western slopes now descend to the valley.
+- The Shepherd's description is taken from marrow-valley.md. The Vetharak civilization and its city are described in jackal-mountains.md.

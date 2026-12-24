@@ -10,62 +10,72 @@ sources: ["all_sections_formatted/Rimihuica.md#L3422"]
 relations:
   - { rel: spatial, kind: within, target: "2758" }
 ---
-The great forest of eastern Mueras, stretching from the windswept edge of the Dustwind Plateau down to the fog-shrouded approaches of Grimreach. The Taflex is the shipyard of Mueras—its timber builds the fleets that make the merchant-kings wealthy. But the forest is older than the merchant-kings, older than Kasper, older than human memory, and the deeper reaches answer to no Mueran authority.
+The Taflex is the great forest of eastern Mueras, stretching from the windswept edge of the Dustwind Plateau down to the fog-shrouded approaches of Grimreach. Its timber builds the ships that make the merchant-kings wealthy. The forest was already old when King Kasper ruled, and it is older than any human record. The people who live in its deeper reaches answer to no Mueran authority.
 
-The forest divides roughly into three zones. The western edge, where plateau meets treeline, hosts the logging operations—camps, sawmills, and the town of Eddiwood where raw timber becomes ship-worthy lumber. The middle belt belongs to hunters, trappers, and the small settlements that serve them. The deep interior is Yngli territory, where the silent folk maintain communities invisible to those who don't know what to look for.
+The forest divides roughly into three zones. The western edge, where plateau meets treeline, holds the logging camps, the sawmills, and the town of Eddiwood, where raw timber is cut into ship lumber. The middle belt belongs to hunters, trappers, and the small settlements that serve them. The deep interior is the territory of the Yngli, a one-eyed people who cannot speak. A traveler can walk past one of their communities without noticing it.
 
-#### The Logging Edge
+### The logging edge
 
-House Vethros of Kelwin controls most logging rights in the Taflex, a monopoly nearly as valuable as their navigation privileges. The timber that builds Mueran ships must come from somewhere, and the Taflex provides. Logging camps dot the western forest edge, connected by rough tracks to Eddiwood and ultimately to the coast.
+House Vethros of Kelwin controls most logging rights in the Taflex, a monopoly nearly as valuable to them as their navigation privileges. Their camps dot the western forest edge, connected by rough tracks to Eddiwood and ultimately to the coast.
 
-The work is hard and the camps are rough. Loggers come from the Mueras Highlands—poor folk willing to trade backbreaking labor for reliable pay. House Vethros treats them fairly by Mueran standards, which means they're fed, housed, and only occasionally cheated on their wages.
+The work is hard and the camps are rough. Loggers come from the Mueras Highlands, poor folk willing to trade backbreaking labor for reliable pay. House Vethros treats them fairly by Mueran standards, which means they're fed, housed, and only occasionally cheated on their wages.
 
-The camps push deeper into the forest each decade, following the valuable timber. This brings them closer to Yngli territory, and House Vethros has learned to be careful. Loggers who cut trees marked with Yngli symbols—three parallel scratches at eye height—tend to have accidents. Tools break, ropes fray, trees fall wrong. The Yngli can't speak, but they communicate clearly enough.
+The camps push deeper into the forest each decade, following the best timber, and this brings them closer to Yngli territory. The Yngli mark their trees with three parallel scratches at eye height. Loggers who cut a marked tree tend to have accidents: tools break, ropes fray, trees fall the wrong way. House Vethros understands these as warnings and has learned to be careful.
 
-#### Eddiwood
+### Eddiwood
 
-The largest settlement in the forest, where the Taflex meets the plateau. Eddiwood exists to process timber: logs arrive from the camps, are milled into lumber, and shipped out toward the coast. The town is practical, utilitarian, and entirely uninterested in merchant-king politics. They sell to whoever pays, maintain no house allegiances, and keep their own counsel.
+Eddiwood is the largest settlement in the forest, built where the Taflex meets the plateau. Logs arrive from the camps, are milled into lumber, and are shipped out toward the coast. The town is practical and takes no interest in merchant-king politics. Its people sell to whoever pays, hold no house allegiance, and keep their opinions to themselves.
 
-Population hovers around 2,500, swelling during cutting season and shrinking in winter. The town has a rough democracy—decisions are made by whoever shows up to the town meeting, and enforcement is handled by whoever volunteers. This works better than it should, largely because everyone in Eddiwood depends on the same industry and has identical interests.
+Population hovers around 2,500, swelling during cutting season and shrinking in winter. The town runs as a rough democracy. Decisions are made by whoever shows up to the town meeting, and enforced by whoever volunteers. This works better than it should, largely because everyone in Eddiwood depends on the same industry and wants the same things from it.
 
-#### The Hunting Belt
+### The hunting belt
 
-Beyond the logging edge, the middle forest supports a different economy. Hunters and trappers work these woods, taking furs, hides, and forest products. The game here is plentiful—deer, boar, various fowl—but the real prizes are the rarer creatures. Shadow-touched animals drift up from Grimreach; their pelts and organs command premium prices. Stranger things live deeper still, and hunters who venture too far sometimes don't return.
+Beyond the logging edge, hunters and trappers work the middle forest for furs, hides, and forest products. Deer, boar, and various fowl are plentiful, but the best money is in rarer creatures. Shadow-touched animals drift up from Grimreach, and their pelts and organs command premium prices. Stranger things live deeper still, and hunters who venture too far sometimes don't return.
 
-##### Hickton
+#### Hickton
 
-A hunting town in the middle belt, smaller than Eddiwood but more established. Hickton has been here for generations, and its families know the forest intimately. The town maintains better relations with the Yngli than most Mueran settlements—partly necessity, partly genuine respect developed over decades of coexistence.
+Hickton is a hunting town in the middle belt, smaller than Eddiwood but more established. Its families have been here for generations and know the forest intimately. They get along better with the Yngli than most Mueran settlements do, partly because they have to and partly out of a respect built up over decades of living side by side.
 
-The Hickton hunters don't push into Yngli territory, and the Yngli occasionally trade with them: forest products, rare herbs, fungi with alchemical properties. The exchange is conducted in silence, through an elaborate system of gestures both communities have developed. Outsiders find it eerie; locals find it natural.
+The Hickton hunters don't push into Yngli territory, and the Yngli occasionally trade with them, bringing forest products, rare herbs, and fungi with alchemical properties. The exchange is conducted in silence, through an elaborate system of gestures both communities have developed. Outsiders find it eerie; locals find it natural.
 
-##### Sherly & Lieler
+#### Sherly and Lieler
 
-Barely more than camps, these small settlements serve as waypoints for those pushing deeper—toward Yngli communities, toward Grimreach, toward whatever lies beyond. Sherly caters to traders; Lieler to those whose business is better not discussed. Neither asks questions; neither expects answers.
+Barely more than camps, these two small settlements are waypoints for people heading deeper into the forest, whether to the Yngli communities, to Grimreach, or beyond. Sherly caters to traders. Lieler caters to people who would rather not discuss their business. Nobody in either place asks questions, and visitors shouldn't expect answers to their own.
 
-#### The Deep Taflex
+### The deep Taflex
 
 No human settlements exist in the forest's interior. This is Yngli territory.
 
-The Yngli of the Taflex are descendants of those who fled exploitation in the coastal cities—generations of the silent folk who preferred forest hardship to urban servitude. They've built communities here, invisible to casual observation: settlements in the canopy, warrens beneath root systems, camps that leave no trace when abandoned.
+The Yngli of the Taflex are descended from people who fled exploitation in the coastal cities, and who preferred a hard life in the forest to servitude in town. They live in settlements in the canopy, in warrens beneath root systems, and in camps that leave no trace when abandoned.
 
-The deep Taflex Yngli maintain their own governance. Without speech, they've developed other forms of coordination—sign language, written communication, and something that might be telepathy among their elders. They trade with the outside world when necessary, but they don't depend on it. The forest provides.
+They govern themselves. They coordinate through sign language and writing, and a few of their elders are telepaths, a rare gift among the Yngli. They trade with the outside world when necessary, but the forest gives them enough to live without it.
 
-House Vethros officially claims the entire Taflex, but they've learned not to push the claim. Logging operations that venture too deep suffer mishaps. Surveyors who mark Yngli trees for cutting disappear. The Yngli can't declare war, but they wage it effectively nonetheless.
+House Vethros officially claims the entire Taflex, and has learned not to press the claim. The Yngli have never declared war on the house, but they fight it all the same. Logging operations that go too deep suffer mishaps, and surveyors who mark Yngli trees for cutting disappear.
 
-#### Forest Hazards
+### Forest hazards
 
-The Taflex is not safe. Beyond the normal dangers of wilderness—weather, terrain, wildlife—the forest holds stranger threats.
+Weather, terrain, and wildlife are dangerous enough in the Taflex. A party may also run into the following.
 
-**Shadow Drift**: Creatures from the Darkened Coast occasionally wander up through Grimreach into the forest. These shadow-touched animals are dangerous and unpredictable, and their presence taints the local environment. Hunters prize them; wise hunters avoid them.
+#### Shadow drift
 
-**The Old Growth**: In the deepest parts of the forest, trees grow to impossible size—trunks wider than houses, canopy blocking all sunlight. The Yngli revere these groves but don't explain why. Loggers who've seen them describe a sense of being watched, evaluated, and found wanting.
+Creatures from the Darkened Coast occasionally wander up through Grimreach into the forest. These shadow-touched animals are dangerous and unpredictable, and they taint the ground they live on. Hunters prize them for the price they bring, but the more careful hunters leave them alone.
 
-**Lost Camps**: Abandoned logging camps and hunting lodges dot the forest, some decades old, some centuries. Most are simply defunct; a few are haunted by whatever killed their inhabitants. The forest has a long memory.
+#### The old growth
 
-#### The Timber Trade
+In the deepest parts of the forest, trees grow to impossible size, with trunks wider than houses and a canopy that blocks all sunlight. The Yngli revere these groves but don't explain why. Loggers who've seen them describe a sense of being watched, judged, and found wanting.
 
-Wood from the Taflex builds Mueran ships—a fact that gives the forest strategic importance far beyond its apparent value. House Vethros controls most of the supply, but other houses maintain small operations, and smuggling raw timber around Vethros oversight is a constant low-level conflict.
+#### Lost camps
 
-The best ship timber comes from trees two hundred years old or more. The Taflex has such trees in abundance—but the best stands are deeper, closer to Yngli territory. As the accessible timber is exhausted, House Vethros faces a choice: push deeper and risk Yngli retaliation, or watch their monopoly erode as timber quality declines.
+Abandoned logging camps and hunting lodges dot the forest, some decades old, some centuries. Most are simply defunct. A few are haunted by whatever killed the people who lived there.
 
-So far, they've chosen caution. But the calculation changes with each passing year.
+### The timber trade
+
+Mueras lives by its ships, and the Taflex supplies the wood for them, so the merchant-king houses compete over it. House Vethros controls most of the supply. Other houses maintain small operations, and smuggling raw timber past Vethros oversight is a constant low-level conflict.
+
+The best ship timber comes from trees two hundred years old or more. The Taflex has them in abundance, but the best stands are deeper in, closer to Yngli territory. As the accessible timber is exhausted, House Vethros faces a choice: push deeper and risk Yngli retaliation, or watch their monopoly erode as timber quality declines.
+
+So far they've chosen caution. Each year there is less good timber left at the edge, and caution costs them more.
+
+<!-- author-notes -->
+- The page used to say the elders had "something that might be telepathy." It now says a few elders are telepaths, because `race-yngli` establishes that rare telepaths exist among the Yngli.
+- Open: no recorded answer for why the Yngli revere the old growth, or what watches the loggers there.

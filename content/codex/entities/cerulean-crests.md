@@ -2,56 +2,41 @@
 id: "1882"
 name: "Cerulean Crests"
 entityType: wilderness
-blurb: "The Cerulean Crests are the southernmost major range of the Dalizi Highlands, a chain of blue-tinged peaks that marks the transition between the highland interior…"
+blurb: "A range of blue-gray, copper-rich peaks on the southern edge of the Dalizi Highlands. Miners who stay too long come down with the Blue Sickness."
 coordinates: [358, 501]
 zoomLevel: 3
 sources: ["all_sections_formatted/Aboyinzu.md#L4130"]
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-The **Cerulean Crests** are the southernmost major range of the Dalizi Highlands, a chain of blue-tinged peaks that marks the transition between the highland interior and the lowland Dalizi Confederation. The name refers to the distinctive coloration of the stone—a pale blue-gray that appears almost luminous in certain light conditions.
+The Cerulean Crests are the southernmost major range of the Dalizi Highlands, standing between the highland interior and the lowland Dalizi Confederation. They are named for their stone, a pale blue-gray colored by the copper in it. The same copper has drawn miners here for centuries, and it poisons the ones who stay too long.
 
-#### Geography
+### Geography
 
-The Cerulean Crests extend roughly fifty miles from the Toothlar Mountains in the west to the approaches to the Troyan Mountains in the east. The range is lower than the northern highland chains—most peaks fall between 7,000 and 9,000 feet—but compensates with dramatic scenery and relatively accessible terrain.
+The Crests extend roughly fifty miles, from the Toothlar Mountains in the west to the approaches to the Troyan Mountains in the east. They are lower than the highland chains to the north, with most peaks between 7,000 and 9,000 feet. There are passes at several points, and the slopes are steep but generally climbable. These are the most accessible mountains in the highlands, though they are still dangerous to cross.
 
-The blue coloration comes from a high copper content in the rock, which oxidizes to create the distinctive hue. The effect is most striking in early morning and late evening, when angled light brings out the color. At midday, the mountains look merely gray; at dawn and dusk, they glow.
+The blue comes from copper in the rock, which changes color as it oxidizes. It shows best at dawn and dusk, when the low light makes the peaks seem to glow. At midday the mountains look gray.
 
-The range is relatively gentle by Dalizi Highland standards. Passes exist at several points, and the slopes, while steep, are generally climbable. The Cerulean Crests are the most accessible mountains in the highlands—which still makes them dangerous, just less so than the alternatives.
+### Hills of Meus
 
-#### Hills of Meus
+The northern slopes descend into the Hills of Meus, a stretch of lower ground that separates the Crests from the Jackal Mountains and the Hills of False Rubies. The hills are rolling grassland with scattered rock outcrops, and they offer the easiest walking in the Dalizi Highlands.
 
-The northern slopes of the Cerulean Crests descend into the Hills of Meus, a transitional zone of lower terrain that separates the Crests from the Jackal Mountains and Hills of False Rubies. The Hills of Meus are relatively gentle—rolling grassland with scattered rock outcrops—and provide the easiest walking in the Dalizi Highlands.
+They are named for Meus, a legendary Dalizi prospector who is supposed to have found copper here before he vanished into the mountains. Treasure hunters still come looking. They disagree about whether his find was real, whether he died in the Crests, and whether there is anything left to dig up.
 
-The hills are named for Meus, a legendary Dalizi prospector who allegedly found copper deposits here before vanishing into the mountains. Whether his find was real, whether he died in the Crests, and whether any wealth remains undiscovered are questions that still motivate occasional treasure hunters.
+### Mining history
 
-#### Mining History
+The Crests have been mined on and off for centuries, and several Dalizi states have run mines here. The ore is good, but the range is remote and the terrain is difficult, so getting the copper out is expensive. A mine typically opens, works for a few decades, and closes when the easy deposits run out or the cost of transport grows too high.
 
-The Cerulean Crests have been mined intermittently for centuries. The copper that gives the mountains their color is present in extractable quantities, and several Dalizi states have operated mines in the range.
+Two small mines are working now, both in the eastern Crests, on deposits rich enough to pay for the haulage. The miners live in seasonal camps. They work through the summer and go down to the lowlands for the winter.
 
-The mining operations have always been marginal. The ore is good quality, but the remote location and difficult terrain make extraction expensive. Mines open, operate for a few decades, and close when the easy deposits are exhausted or when transport costs become unsustainable.
+### The Blue Sickness
 
-Currently, two small mining operations function in the eastern Crests, both focused on high-grade deposits that justify the logistics. The miners live in seasonal camps, working during summer and descending to the lowlands for winter.
+People who spend too long around the copper of the Crests develop the Blue Sickness. The skin turns bluish, particularly around the eyes and fingernails, and the sufferer has a metallic taste in the mouth and grows tired and weak. Severe cases damage the liver and kidneys.
 
-#### The Blue Sickness
+Most of the sick are miners and others who stay in the range for long periods. Travelers passing through rarely stay long enough to show symptoms. The Dalizi mining companies rotate their workers regularly to limit exposure, but miners still expect some degree of the sickness as a hazard of the job.
 
-Extended exposure to the copper-rich environment of the Cerulean Crests causes health effects collectively known as the Blue Sickness. Symptoms include:
+Someone who leaves the mountains early in the illness will recover. Someone who stays can be crippled by it or die.
 
-- Bluish discoloration of skin, particularly around the eyes and fingernails
-- Metallic taste in the mouth
-- Fatigue and weakness
-- Liver and kidney problems in severe cases
+### Surrounding country
 
-Miners and long-term visitors are most affected. Short-term travelers rarely stay long enough to develop symptoms. The Dalizi mining companies rotate workers regularly to prevent chronic exposure, but some degree of Blue Sickness is considered an occupational hazard.
-
-The Blue Sickness is treatable if caught early—removing the affected person from the copper-rich environment allows recovery. Left untreated, it can be debilitating or fatal.
-
-#### Related Locations
-
-- River of Petals — Primary waterway through the range
-- Hills of Meus — Northern transitional hills
-- Toothlar Mountains — West, the impassable barrier
-- Troyan Mountains — Northeast, ogre territory
-- Chalaari River — East, alternate route through the highlands
-- Hills of False Rubies — North, site of disappointing crystals
-- Rivoleta River — North, draining the Chull Lands
+The River of Petals is the main waterway through the range. The Rivoleta River comes down from the Chull Lands to the north. To the east, the Chalaari River offers another route through the highlands, and the Troyan Mountains to the northeast are ogre territory. The Toothlar Mountains close off the west and cannot be crossed. North of the range, beyond the Hills of Meus, are the Hills of False Rubies, known for red crystals that disappoint everyone who digs them up.

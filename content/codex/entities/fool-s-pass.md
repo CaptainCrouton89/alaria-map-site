@@ -14,78 +14,46 @@ review:
   action: keep
   notes: "Pass through Thundering Mtns to Wanderlands; [360,491] W matches the western crossing."
 ---
-Fool's Pass is the only known crossing through the Thundering Mountains, a treacherous route that connects the Dalizi Highlands to the Wanderlands beyond. The name is both warning and description. Only fools use this pass, but sometimes fools have no choice.
+Fool's Pass is the only known crossing through the Thundering Mountains. It connects the Dalizi Highlands to the Wanderlands in the north, and about half of the people who attempt it make it across. Most of them are running from something, and almost nobody uses the pass for trade.
 
-#### Geography
+### The route
 
-The pass cuts through the western Thundering Mountains, roughly twenty miles east of where the range meets the Titan Stairs. The route climbs from approximately 5,000 feet on the highland side to nearly 11,000 feet at the summit before descending to about 4,000 feet in the Wanderlands.
+The pass cuts through the western Thundering Mountains, roughly twenty miles east of where the range meets the Titan Stairs. From about 5,000 feet on the highland side it climbs to a summit of nearly 11,000 feet, then descends to about 4,000 feet in the Wanderlands. The whole route is only about twenty miles long, but fit travelers need three to four days to cover it.
 
-The pass is narrow throughout—rarely more than a hundred feet wide, often less. Sheer walls rise on both sides, channeling wind and funneling avalanches onto the route. The trail, such as it is, switchbacks up exposed faces, crosses unstable snowfields, and threads between rock formations that provide neither shelter nor stable footing.
+The pass is rarely more than a hundred feet wide and often much narrower. Sheer walls on both sides funnel wind and avalanches onto the trail, which switchbacks up exposed faces and crosses unstable snowfields. The rock formations along the way give no shelter and poor footing. A few protected ledges are the only safe places to camp, and a night spent anywhere else on the route is dangerous.
 
-The total distance is roughly twenty miles, but the terrain makes this a three to four day journey for fit travelers. Camp sites are limited to a few protected ledges; spending nights exposed on the route is dangerous.
+### Season and hazards
 
-#### Conditions
+The pass is open for roughly sixty days a year, from mid-summer to early autumn. For the rest of the year, deep snow, avalanches, and extreme cold make the crossing effectively impossible.
 
-Fool's Pass is passable only during a brief summer window—roughly sixty days from mid-summer to early autumn. Outside this window, snow depth, avalanche risk, and extreme cold make the crossing effectively impossible.
+The open season is still dangerous. Storms arrive without warning and can cut visibility to a few feet. Fresh snow on the surrounding peaks comes down in avalanches, and the largest have swept the whole pass clean, travelers included. The walls shed rock regularly, so people who know the route listen for the sound of stone on stone above them. Near the summit the air is thin enough to exhaust anyone who has not had time to adjust to the altitude.
 
-Even during the passable season, conditions are severe:
+There are no springs or streams along the way. Travelers carry their water or melt snow.
 
-- **Altitude.** The summit at 11,000 feet challenges unacclimated travelers with thin air and rapid exhaustion.
-- **Weather.** Storms can develop without warning, reducing visibility to feet and making the already-difficult route deadly.
-- **Avalanche.** Fresh snow on the surrounding peaks threatens to bury the route. Major avalanches have swept the pass clean, taking everything with them.
-- **Rockfall.** The walls shed debris regularly. Travelers learn to listen for the sound of stone on stone above them.
+### Who crosses
 
-The route has no water sources. Travelers must carry everything they need or melt snow.
+The first Dalizi expedition to find the pass lost half its members making the crossing. The survivors reported that only a fool would attempt it, and only a fool would need to. The name comes from that report.
 
-#### Why "Fool's Pass"?
+Roughly 20 to 30 people now attempt the pass each summer, though nobody keeps an official count. Of the half who fail, some turn back and the others die. Very few of those who reach the Wanderlands ever return this way.
 
-The name dates to the earliest Dalizi exploration of the range. The expedition that discovered the route lost half its members to the crossing. The survivors reported that only a fool would attempt it, and only a fool would need to.
+Many who try it are fugitives from justice, debts, or enemies, or exiles expelled from Dalizi territory with nowhere else to go. Treasure hunters come because they believe the Wanderlands hold something worth dying for. A few researchers cross to study the Dragonsong forest or Dragon's Gate, the humming stone arch that stands in it. Others will not discuss their reasons.
 
-The name stuck because it accurately describes who uses the pass:
+Merchants stay away, because nothing in the Wanderlands would repay the cost and risk of the trip. The Dalizi Confederation keeps no guards at the pass and stops no one from using it. The bodies of those who die there are left where they fell.
 
-- **Fugitives** — People fleeing justice, debts, or enemies who would rather face the mountains than what pursues them
-- **Exiles** — Those expelled from Dalizi territory who have nowhere else to go
-- **Adventurers** — Treasure hunters and glory seekers convinced that the Wanderlands hold something worth dying for
-- **Scholars** — Researchers investigating the Dragonsong, the Dragon's Gate, or other Wanderlands mysteries
-- **The desperate** — People with reasons they don't discuss
+### The far side
 
-Commercial traffic is essentially nonexistent. There's nothing in the Wanderlands worth the cost and risk of the crossing. The few who use the pass are traveling for personal reasons, not profit.
+The northern end of the pass comes out in the southern Wanderlands, at the approaches to the Dragonsong. This forest is the domain of the dragon Ziru, who tolerates no intrusion near Dragon's Gate, in the hills to the northeast. The country beyond the forest is no refuge either. It has no settlements and nowhere to resupply, and parts of it are cursed. Travelers need a plan for what to do next before they start the climb, along with enough food to carry it out.
 
-#### What Awaits
+### The ruined guard posts
 
-Those who survive Fool's Pass emerge in the southern Wanderlands, specifically the approaches to the Dragonsong forest. This is not an improvement in safety.
+Several ruined stone buildings stand at the highland approach to the pass. They appear to be old guard posts or waypoints, and the architecture is not Dalizi. They are empty now and slowly crumbling. Nothing left there shows who built them, or whether they were protecting the route or blocking it.
 
-The Dragonsong is the domain of the dragon Ziru, who tolerates no intrusion near the Dragon's Gate. The Wanderlands beyond are cursed, empty, and dangerous. There are no settlements, no supplies, no help.
+#### Who built them (GM information)
 
-Travelers who cross Fool's Pass had better have a plan for what comes next, because there's nothing waiting for them except more wilderness and the dragon's attention.
+The ruins were the main border fortification of the Vetharak civilization, which left ruins throughout the Dalizi Highlands. The Vetharak knew the Wanderlands were dangerous and kept a permanent garrison here. The garrison recorded who left by the pass, but its job was to stop anything from coming in. The defenses face up the pass, toward the north, because the Vetharak feared an intrusion from that side more than anything in their own territory.
 
-#### The Guardians
+The GM can decide what they feared. It may have been a dragon that held the north before Ziru, or it may have been something worse, which Dragon's Gate was built to contain. Ziru guards the Gate now. The Vetharak may have guarded it before her, with these ruins as the southern end of their defenses.
 
-Several ruined structures stand at the highland approach to Fool's Pass, apparently the remains of guard posts or waypoints. The architecture is old and unfamiliar—not Dalizi construction. Someone once maintained a presence here, controlling access to the pass.
+### Surrounding country
 
-The ruins are empty now. Whatever authority once guarded the pass is long gone. The stones remain, slowly crumbling, a reminder that someone once thought this route worth protecting, or worth blocking.
-
-**GM Information:** These structures were the Vetharak civilization's primary border fortification against whatever lay north of the mountains. The builders knew the Wanderlands were dangerous (possibly they knew about the dragon, possibly about something worse) and maintained a permanent garrison here.
-
-The garrison's purpose was not to stop travelers from leaving (though they tracked departures) but to stop things from entering. The fortifications are designed to defend against something coming down the pass, not up it. This implies the Vetharak civilization feared intrusion from the north more than anything in their own territory.
-
-What they feared may have been the dragon's predecessor, or it may have been something else entirely, something the Dragon's Gate was built to contain. The dragon Ziru guards the Gate now; perhaps the Vetharak civilization guarded it before, and these ruins are the southern anchor of that defense.
-
-#### Statistics
-
-Crossing rates are not officially tracked, but estimates suggest:
-
-- Roughly 20-30 individuals attempt the pass each year during the summer window
-- Approximately half complete the crossing successfully
-- Of those who fail, some turn back; others die
-- Very few who cross ever return through the pass
-
-The Dalizi Confederation maintains no presence at the pass. Anyone who wants to use it is free to try. Anyone who dies in the attempt is left where they fall.
-
-#### Related Locations
-
-- Thundering Mountains — The range the pass crosses
-- Titan Stairs — West, approach from the lowlands
-- Chull Lands — South, the highland interior
-- Dragonsong — North, beyond the pass
-- Dragon's Gate — Northeast, Ziru's domain
+The Titan Stairs, to the west, are the way up from the Dalizi lowlands, and their highest step merges with the approaches to the pass. The Chull Lands lie to the south, in the interior of the highlands.

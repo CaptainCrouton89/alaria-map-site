@@ -15,61 +15,45 @@ review:
   action: keep
   notes: "Coherent, on-theme exile-port concept (City of the Grieving) tightly tied to elven true-name cosmology. Claimed as Lenora member: prose explicitly places it in 'southern Lenora' on the coast, fed by Kilgre Thovrys. Coordinate (34,432) is nearest Amholia Greras CENTROID, but Amholia is an inland forest wilderness; the coastal SW strip is Lenora's. Flagging boundary nuance for reconciliation but content is keep-quality."
 ---
-The City of the Grieving. A port in southern Lenora, accessible only by river (Kilgre Thovrys) or sea. No roads connect it to the rest of the kingdom. This isolation is deliberate—Imyena Edhil exists to contain those who have committed an unforgivable sin.
+Imyena Edhil, the City of the Grieving, is a walled port in southern Lenora where elves are exiled for life if they let a dead person's true name be forgotten. It can be reached only by sea or by the river Kilgre Thovrys. No road connects it to the rest of the kingdom, and the Lenorans keep it that way on purpose.
 
-#### The Grieving
+### The Grieving
 
-In elven belief, every person's spirit persists in Celestia so long as their true name is remembered. When the last person who knows a name forgets it, that spirit is lost forever—the most permanent death possible, beyond any resurrection or communion.
+A dead elf's spirit lives on in Celestia for as long as someone remembers their true name. When the last person who knows the name forgets it, the spirit ends. No resurrection can bring it back, and no rite can speak with it again.
 
-If you are responsible for such a loss—through negligence, malice, or simple failure of memory—you have committed something unforgivable. You are **Grieving**. Your presence is spiritually contaminating. Prolonged contact with you might cause others to forget.
+Elven law treats causing such a loss as unforgivable, whether it came about through malice, negligence, or a simple failure of memory. The person responsible is called Grieving. Elves believe that the Grieving are spiritually contaminated, and that anyone who spends long enough near one may begin to forget names too. The Grieving are therefore sent to Imyena Edhil and may never leave. Their children inherit the stain and are confined with them.
 
-The Grieving are exiled to Imyena Edhil. They may never leave.
+### The city
 
-#### The City
+The walls were built to keep the Grieving in. The gates open to admit new exiles and to allow limited trade at the river docks, and no resident may leave through them.
 
-Imyena Edhil is walled. The walls aren't to keep enemies out—they're to keep the Grieving in. Gates open to receive new exiles and to allow limited trade at the river docks. They do not open for residents to depart.
+Inside, the Grieving have had millennia to build a working city. Thousands of elves live here now, and many were born here. They fish, trade on the river within the limits they are allowed, and practice crafts and art. They raise families, run schools, worship in their own temples, and hold festivals.
 
-But Imyena Edhil is a city, not a prison:
-- The Grieving have children, and those children inherit the stain
-- The city has existed for millennia; thousands of elves live here now
-- They've built their own society: fishing, river trade within limits, crafts, art
-- They have festivals, families, schools, temples—all the trappings of civilization
-- Ships can dock at the river mouth, but outsiders rarely enter the walls
+The city is beautiful, and its architecture is unlike that of other elven cities. The Grieving have a tradition of building elaborate memorials to honor names that might otherwise be lost. Visitors find the place melancholy, though not miserable. Everyone in it knows why they are there and that they will never leave.
 
-The city is beautiful. The Grieving have had centuries to build. Their architecture is distinctive—there's a tradition of elaborate memorial structures, honoring names that might otherwise be lost.
+### Escape and pursuit
 
-But there's a weight to the place. Everyone knows why they're there. Everyone knows they'll never leave. Visitors describe Imyena Edhil as melancholy but not miserable—like a funeral that has lasted for generations and become its own form of life.
+Anyone who flees Imyena Edhil is hunted down and brought back alive, because no other elven city wants the Grieving among its people. Most who run are caught before they get far. The hunters do not give up on the rest, and have tracked some of them across continents.
 
-#### Escape and Pursuit
+The Lenorans consider this a necessary spiritual quarantine and see no cruelty in it. Most of the Grieving accept their confinement, having been raised to believe in the reason for it. Escapes are attempted only occasionally.
 
-Anyone who flees Imyena Edhil is hunted. Not killed—returned. The other cities don't want the Grieving among them.
+### Trade and visitors
 
-The pursuit is relentless. Escaped Grieving have been tracked across continents. The Lenorans view this as necessary spiritual quarantine, not cruelty. The Grieving themselves mostly accept their fate—they were raised to understand it, after all.
+Ships can dock at the river mouth, but most captains avoid the city if they can. The stigma spreads to people who deal too closely with the Grieving, and few outsiders go inside the walls.
 
-Occasionally someone tries anyway. They rarely get far.
+The captains who do trade here come for the craftwork. The Grieving have a great deal of time to give to it, and they make some of Lenora's finest textiles, jewelry, and carved work. Some buyers outside the city consider the pieces unlucky. They sell anyway.
 
-#### Trade and Contact
+Visitors are allowed to dock, enter the walls, do business, and leave again. The Grieving are polite hosts who see few outsiders and are curious about the world beyond the walls. A visitor who stays too long or forms attachments may come to share their stigma. Helping one of the Grieving escape makes an enemy of every elf who believes the contamination is real.
 
-Ships can approach the river docks, but most captains avoid Imyena Edhil if they can help it. The stigma extends to those who associate too closely with the Grieving.
+### Doubts about the exile
 
-Those who do trade here find the Grieving are excellent craftspeople—they have time, after all, and nothing else to do. Imyena Edhil produces some of Lenora's finest textiles, jewelry, and carved work. The items are sometimes considered unlucky outside the city, but they sell regardless.
+Some younger Lenorans, living far from the city, doubt that the contamination is real. They ask whether the exile is just, and whether children should be punished for what their ancestors did. Elves who have met the Grieving and found them no different from anyone else ask the same things.
 
-#### For Adventurers
+These questions are dangerous to voice, because the exile has stood for millennia and rests on what elves believe about names, spirits, and death. The doubters mostly speak in whispers, or pass around academic texts in private.
 
-Imyena Edhil is not forbidden to visitors. You can dock, enter the walls, conduct business, and leave. The Grieving are polite hosts—they don't see many outsiders and tend to be curious about the world beyond their walls.
+### Hooks
 
-Just don't stay too long. Don't form attachments. And understand that if you help a Grieving escape, you'll make enemies of every elf who considers the contamination real.
-
-Potential hooks:
-- Someone important to the party is Grieving—can they be extracted?
-- A Grieving elder holds information the party desperately needs
-- An escaped Grieving has hired the party to protect them from pursuit
-- The party is hired TO pursue an escaped Grieving—do they return them?
-
-#### Questions Without Answers
-
-Some younger Lenorans, far from Imyena Edhil, quietly question whether the contamination is real. Whether exile is just. Whether children should pay for their ancestors' sins.
-
-These questions are dangerous to voice. The system has worked for millennia. The Grieving accept their fate. Challenging it challenges the entire elven understanding of names, spirits, and death.
-
-But the questions persist anyway, in whispers, in academic texts that circulate privately, in the minds of elves who've met the Grieving and found them no different from anyone else.
+- Someone important to the party is Grieving, and the party must find a way to get them out.
+- A Grieving elder holds information the party desperately needs.
+- An escaped Grieving hires the party for protection from the hunters.
+- The party is hired to pursue an escaped Grieving, and must decide whether to bring them back.

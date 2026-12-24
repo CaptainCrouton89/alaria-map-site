@@ -2,7 +2,7 @@
 id: "137"
 name: "Garlow"
 entityType: city
-blurb: "The industrial heart of the Twin Cities, Garlow produces the weapons, traps, and supplies that keep Yuki's defenses functional."
+blurb: "The manufacturing half of the Twin Cities. Garlow makes the weapons, traps, and supplies that Yuki uses to hold the border against the Krell."
 coordinates: [541.05, 259.67]
 zoomLevel: 4
 tags: ["citystate", "ve", "frontier", "industry"]
@@ -11,53 +11,54 @@ relations:
   - { rel: spatial, kind: within, target: "351" }
   - { rel: culture, kind: inhabitedBy, target: "race-human" }
 ---
-The industrial heart of the Twin Cities, Garlow produces the weapons, traps, and supplies that keep Yuki's defenses functional. Where Yuki watches the border, Garlow forges the tools that make watching worthwhile.
+Garlow is the manufacturing half of the Twin Cities. It makes the weapons, traps, and supplies that its sister city, Yuki, uses to guard the Suki Hills against the Krell.
 
 ### Character
 
-Garlow is louder, dirtier, and more practical than its sister city. Forges run day and night. Alchemical workshops fill the air with acrid smoke. Workshops produce everything from crossbow bolts to tunnel-flooding pumps. The city smells of metal, chemicals, and sweat.
+Garlow is louder, dirtier, and more practical than its sister city. Forges run day and night, and the alchemical workshops fill the air with acrid smoke. The city smells of metal, chemicals, and sweat. Its workshops turn out everything from crossbow bolts to pumps for flooding Krell tunnels.
 
-The residents are craftspeople first, soldiers second. Every adult in Garlow knows a trade—blacksmithing, alchemy, engineering, carpentry—and contributes to the Twin Cities' survival through production rather than patrol. Children apprentice as soon as they're old enough to hold tools.
+The residents are craftspeople first, soldiers second. Every adult in Garlow knows a trade, such as blacksmithing, alchemy, engineering, or carpentry, and children are apprenticed as soon as they're old enough to hold tools. Yuki's people serve the Twin Cities by patrolling. Garlow's serve by making things, and they take pride in the quality of their work. A skilled smith has more standing here than a good fighter.
 
-This industrial focus creates a different culture than Yuki's watchful vigilance. Garlow people are builders, makers, problem-solvers. They take pride in the quality of their work and measure status by skill rather than martial prowess.
+### The workshops
 
-### The Workshops
+Most of Garlow's economy runs through four production centers.
 
-Garlow's economy centers on several major production facilities:
+#### The Foundry
 
-**The Foundry** — The largest smithing operation in the Suki Hills, producing weapons, armor, and the metal components for Yuki's trap systems. Run by the Ironwright Guild, which maintains quality standards and apprenticeship programs.
+The Foundry is the largest smithing operation in the Suki Hills. It produces weapons, armor, and the metal components for Yuki's trap systems. The Ironwright Guild runs it, sets its quality standards, and manages its apprenticeships.
 
-**The Alchemist's Row** — A street of competing workshops producing poisons, incendiaries, acids, and other chemicals essential to Krell defense. The competition keeps prices reasonable and drives innovation, though occasional explosions remind everyone why the Row is located on Garlow's downwind edge.
+#### The Alchemist's Row
 
-**The Trapwright's Hall** — Where the deadliest defensive devices are designed and assembled. The guild that operates this facility guards its techniques jealously—trap designs are Garlow's most valuable intellectual property.
+The Row is a street of competing workshops that make poisons, incendiaries, acids, and other chemicals used against the Krell. The competition keeps prices reasonable and pushes the alchemists to try new mixtures. There are occasional explosions, which is why the Row is on Garlow's downwind edge.
 
-**The Aether Refineries** — Joint operations with Yuki's aether-tappers, processing raw goblin Aether into usable forms. The refineries produce everything from lamp fuel to enchantment catalysts.
+#### The Trapwright's Hall
+
+The deadliest of the Twin Cities' traps are designed and assembled here. The guild that operates the Hall guards its techniques jealously, because its trap designs are worth more than any other trade secret in Garlow.
+
+#### The Aether Refineries
+
+Garlow operates the refineries jointly with Yuki's aether-tappers, the goblins who produce raw Aether. The refineries process it into usable forms, including lamp fuel and enchantment catalysts.
+
+### Other goods
+
+Garlow also makes specialist equipment for use along the border. Its workshops build the Aether-powered signaling devices for the watchtower network. They sew sealed suits for the burner teams, who clear Krell tunnels with fire, and make masks that protect against Krell pheromones. Expedition teams use Garlow ropes, harnesses, and climbing gear.
+
+Metalwork and alchemical products are exported to Chimea and beyond, and buyers come from across Ve. Garlow steel commands premium prices, and the city's alchemicals are considered among the most reliable in the region.
 
 ### Governance
 
-Garlow maintains its own city assembly for internal matters while participating in the Twin Cities Council for shared concerns. The assembly is dominated by guild representatives—master craftspeople whose economic power translates directly into political influence.
+Garlow has its own city assembly for internal matters and sends members to the Twin Cities Council for shared concerns. Guild representatives dominate the assembly. They are master craftspeople, and they hold political power because their guilds control the city's economy.
 
-The current Assembly Speaker is **Forgemaster Daven Korr**, an aging human smith whose family has run the Foundry for four generations. He's conservative, production-focused, and skeptical of any expenditure that doesn't directly contribute to defense.
+The current Assembly Speaker is Forgemaster Daven Korr, an aging human smith whose family has run the Foundry for four generations. He's conservative, focused on production, and skeptical of any spending that doesn't directly contribute to defense.
 
 ### Relations with Yuki
 
-The Twin Cities' division of labor creates natural tensions. Yuki's watchers sometimes view Garlow as soft—civilians who don't understand the reality of the border. Garlow's craftspeople sometimes view Yuki as parasitic—warriors who consume resources without producing anything.
+The two cities resent each other a little over how the work is divided. Some of Yuki's watchers think Garlow is soft, a city of civilians who don't understand what the border is like. Some of Garlow's craftspeople call Yuki parasitic, because its warriors consume supplies and produce nothing.
 
-These tensions never escalate beyond grumbling. Both cities know they need each other. Yuki without Garlow would run out of weapons within a year. Garlow without Yuki would be overrun within a month. The arrangement works precisely because neither side can afford to let it fail.
+These tensions never go beyond grumbling, because both cities know what a split would cost them. Yuki would run out of weapons within a year without Garlow. Garlow would be overrun within a month without Yuki.
 
 ### The Refugee Quarter
 
-Garlow absorbs most of the Twin Cities' refugee population—human survivors from the Krell frontier who trickle in over the years, displaced farmers and villagers from settlements overrun or abandoned as the Krell advance has made the borderlands uninhabitable. The Refugee Quarter occupies the city's southern edge, a crowded district where newcomers learn trades and integrate into Garlow's workshop economy.
+Garlow takes in most of the Twin Cities' human refugees. They are farmers and villagers from the Krell frontier, where settlements have been overrun or abandoned as the Krell made the borderlands uninhabitable, and they have trickled in over many years. Most settle in the Refugee Quarter, a crowded district on the city's southern edge, where newcomers learn trades and find work in the workshops.
 
-The Quarter has developed its own character over generations. Cuisines from the lost kingdoms survive here. Languages that haven't been spoken outside these streets for a century persist in family homes. Cultural practices from Theoron, Valifax, and the Jaipon Confederacy blend into something new—a community defined by what was lost and what was built in its place.
-
-### What Garlow Makes
-
-Beyond weapons and traps, Garlow produces:
-
-- **Communication devices** — Aether-powered signaling equipment for the watchtower network
-- **Protective gear** — Sealed suits for the burner teams, masks against Krell pheromones
-- **Extraction equipment** — Ropes, harnesses, climbing gear for expedition teams
-- **Trade goods** — Quality metalwork and alchemical products for export to Chimea and beyond
-
-The city's reputation for quality draws buyers from across Ve. Garlow steel commands premium prices, and Garlow alchemicals are considered among the most reliable in the region.
+Many families in the Quarter descend from people who fled the kingdoms the Krell destroyed, among them Theoron, Valifax, and the Jaipon Confederacy. They still cook the food of those kingdoms, and at home some speak languages that haven't been heard outside these streets for a century. Over the generations their customs have mixed, and the Quarter now has a culture of its own.

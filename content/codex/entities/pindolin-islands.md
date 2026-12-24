@@ -2,7 +2,7 @@
 id: "2306"
 name: "Pindolin Islands"
 entityType: region
-blurb: "A sprawling archipelago stretching roughly 800 miles east-to-west and 500 miles north-to-south off the Dragon's Spine Coast, where the mountain range fragments into the sea…"
+blurb: "A cold, foggy archipelago off the Dragon's Spine Coast, about 800 miles by 500, divided among three dragons and almost empty of people."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2306/banner.webp
 coordinates: [579, 479]
 zoomLevel: 1
@@ -18,105 +18,102 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-elebria" }
   - { rel: culture, kind: inhabitedBy, target: "creature-findra-the-glassy-eyed" }
 ---
-A sprawling archipelago stretching roughly 800 miles east-to-west and 500 miles north-to-south off the Dragon's Spine Coast, where the mountain range fragments into the sea and eventually dissolves into the Abyssal Ocean. The Pindolins are cold, misty, dragon-haunted, and almost entirely uninhabited by anything that wants to stay that way.
+The Pindolin Islands are a cold, foggy archipelago off the Dragon's Spine Coast, where the mountain range breaks apart into the sea. They stretch roughly 800 miles from east to west and 500 miles from north to south before giving way to the Abyssal Ocean. Three dragons have divided the islands among themselves, and almost nobody else lives there.
 
-#### Geography
+### Geography
 
-The islands are the drowned peaks of the Dragon's Spine—the same volcanic mountain range that dominates southern Aboyinzu, here broken apart by ancient seismic activity and scattered across hundreds of miles of ocean. Individual islands range from massive (some over a hundred miles long) to barely-rocks poking above the waves.
+The islands are the drowned peaks of the Dragon's Spine, the volcanic range that dominates southern Aboyinzu. Ancient earthquakes broke this end of it apart and left the pieces scattered across hundreds of miles of ocean. Some of the islands are over a hundred miles long. Others are rocks that barely clear the waves.
 
-**The Western Pindolins**: Larger islands, closer to the mainland, connected by relatively navigable straits. This is where the few human settlements attempted to establish themselves before the dragons made that impractical.
+The western Pindolins are the larger islands, closest to the mainland, and the straits between them are fairly easy to sail. The few human settlements were founded here, before the dragons made living in the islands impractical.
 
-**The Central Pindolins**: The densest cluster, a maze of channels, hidden coves, and fog-shrouded passages. Three leylines converge here—Water, Force, and the combined Earth-Fire line that runs south. Navigation is treacherous even without the dragons.
+The central Pindolins are the densest cluster, a maze of channels and hidden coves under heavy fog. Three leylines converge here: Water, Force, and a combined Earth-Fire line that runs south. Sailing these channels would be dangerous even without the dragons.
 
-**The Eastern Pindolins (Nazish)**: The far reaches, where islands become sparse and the Abyssal shelf drops away into true oceanic depth. Local sailors call this region "Nazish"—an old word meaning roughly "where the map ends." Few return from deep exploration here.
+In the east the islands thin out and the seabed drops away into deep ocean. Local sailors call this part of the archipelago Nazish, an old word that means roughly "where the map ends."
 
-#### Climate
+### Climate
 
-Cold and wet. The Pindolins sit in a permanent collision zone between the warm Abyssal currents and the cold air masses that sweep down from the Dragon's Spine. The result is fog—thick, persistent fog that can reduce visibility to arm's length for days at a time.
+Warm currents from the Abyssal Ocean meet cold air coming down off the Dragon's Spine, and the result is fog. It can cut visibility to arm's length for days at a time. A light drizzle falls almost constantly and soaks everything. Real storms are rare, but they are violent enough to reshape coastlines, and millennia of waves have riddled the islands with sea-caves.
 
-The fog isn't always natural. Near leyline convergences, it thickens into something almost solid, resistant to wind, occasionally dense enough to suffocate. Locals call these patches "choke-banks" and navigate around them by sound and instinct. Visitors blunder in and sometimes don't blunder out.
+Near leyline convergences the fog turns unnatural. It becomes almost solid, the wind does not move it, and it is occasionally dense enough to suffocate anyone inside. Local sailors call these patches choke-banks and steer around them by sound and instinct. Visitors who do not know the signs sail straight in, and some of them die there.
 
-Rain is constant but rarely heavy—a perpetual drizzle that soaks everything without the drama of actual storms. When real storms do hit, they're violent enough to reshape coastlines. The islands are riddled with sea-caves carved by millennia of wave action.
+### The three dragons
 
-#### The Three Dragons
+Findra, the Glassy Eyed, holds the northeastern islands, where the Force leyline runs strongest. She is blind, and perceives motion and vibration through crystalline resonance spheres. She has been here for three centuries and uses the region as a laboratory for experiments on her own senses.
 
-The Pindolins are claimed by three dragons who mostly ignore each other's existence:
+Oboros, the Cunning, is a blue-scaled Water dragon who lairs in the central islands along the Water leyline. He commands the currents and the depths. He is the oldest and most patient of the three, and the most likely to bargain with intruders before attacking them. His bargains tend to favor him heavily.
 
-Findra, the Glassy Eyed, holds the northeastern islands, near where the Force leyline runs strongest. A blind dragon who sees through crystalline resonance spheres, perceiving motion and vibration rather than light. She's been here three centuries and considers the region her laboratory for sensory experimentation.
+Elebria, a lava dragon, claims the volcanic southwestern islands where the Earth and Fire leylines intersect. Lava occasionally reaches the surface there. Her scales shift between black stone and molten orange as her temperature changes. She is the most territorial of the three, and entering her waters is effectively suicide.
 
-Oboros, the Cunning, lairs in the central islands along the Water leyline. A blue-scaled dragon associated with currents, depths, and the manipulation of liquid. He's the oldest of the three, the most patient, and the most likely to bargain rather than attack—though his bargains tend to favor him significantly.
+The three keep an informal truce because they have nothing to fight over. Their territories and hunting grounds barely touch, and none of them wants what the others have. A new dragon could end that, and so could a leyline that moved. An outside threat might force them to work together or set them against each other.
 
-Elebria claims the southwestern islands where the Earth and Fire leylines intersect—a region of volcanic activity, thermal vents, and lava that occasionally reaches the surface. She's a lava dragon, her scales shifting between black stone and molten orange depending on her temperature. The most territorial of the three; entering her claimed waters is effectively suicide.
+### The leylines
 
-The dragons have established an informal truce through mutual disinterest. Their territories don't overlap meaningfully, their hunting grounds are distinct, and none of them wants what the others have. This could change if circumstances shifted—a new dragon arriving, a leyline moving, or external pressure forcing cooperation or conflict.
+The Force leyline comes in from the Dragon's Spine mainland and runs through the northeastern islands before it dissipates into the Abyssal Ocean. Along it, objects weigh more or less than they should. Things that ought to fall stay suspended, and loose objects occasionally shoot off on their own.
 
-#### The Leylines
+The Water leyline runs roughly north to south through the central islands. Water near it can flow against both wind and tide, freeze in patches in a warm sea, or boil in a cold one. Water magic is stronger here. Oboros rides the leyline to travel quickly through his territory.
 
-Three elemental leylines cross the Pindolins:
+The Earth and Fire leylines enter from the south and grow stronger as they near their intersection in Elebria's territory. They feed the volcanoes, thermal vents, and occasional lava flows there. They also create obsite, a glass-like volcanic stone that holds heat indefinitely.
 
-The Force Leyline enters from the Dragon's Spine mainland and runs through the northeastern islands before dissipating into the Abyssal Ocean. Effects include gravitational anomalies (objects weighing more or less than they should), kinetic storage (things that should fall staying suspended), and occasional spontaneous acceleration of loose objects.
+Where leylines cross or run close together, their effects combine in ways nobody can predict. The central Pindolins have at least three major convergence zones, and sensible navigators treat all of them as impassable.
 
-The Water Leyline runs roughly north-south through the central islands. Effects include current manipulation (water moving against wind and tide), temperature instability (freezing patches in warm water, boiling spots in cold), and the enhancement of water-based magic. Oboros has learned to ride this leyline like a highway.
+### Creatures
 
-The Earth-Fire Convergence enters from the south and intensifies as the two leylines approach intersection in Elebria's territory. Effects include volcanic activity, thermal vents, occasional lava flows, and the creation of obsite—a glass-like volcanic stone that holds heat indefinitely.
+#### Fog-stalkers
 
-Where leylines cross or approach each other, effects compound unpredictably. The central Pindolins contain at least three major convergence zones, all of which are considered impassable by sane navigators.
+A fog-stalker is a colony of organisms spread through a fog bank and sharing one awareness. The individual organisms are not intelligent, but a large enough colony can coordinate a hunt across miles of mist. When prey enters the fog, the colony senses it and uses tendrils of denser vapor to guide it toward a digestive core. Most victims never see what kills them.
 
-#### Creatures
+#### Kraken-spawn
 
-The Pindolins host an ecosystem adapted to cold, fog, and magical instability:
+Kraken-matriarchs live in the deepest trenches of the Abyssal Ocean, and their offspring follow warm currents into Pindolin waters. The spawn are smaller and stupider than their mothers, but still the size of a building. One can capsize a ship by accident. A hungry or territorial one will destroy a ship on purpose.
 
-**Fog-Stalkers**: Colonial organisms that exist as distributed awareness through fog banks. They're not intelligent individually, but a sufficiently large fog-stalker colony can coordinate hunting behavior across miles of mist. Prey enters the fog; the fog notices; tendrils of denser vapor guide the prey toward the colony's digestive core. Most victims never see what kills them.
+#### Thermoclaws
 
-**Kraken-Spawn**: The Abyssal Ocean hosts kraken-matriarchs in its deepest trenches. Their offspring, smaller and stupider but still building-sized, drift into Pindolin waters following warm currents. A kraken-spawn can capsize a ship by accident; they can destroy one deliberately when hungry or territorial.
+Thermoclaws are crustaceans of the volcanic southern islands, some the size of a crab and some the size of a horse. Their shells contain obsite and store heat from the thermal vents. A large one can crack steel with its pincers. In freezing water it releases stored heat until the water around it boils.
 
-**Thermoclaws**: Crustaceans adapted to the volcanic southern islands, ranging from crab-sized to horse-sized. Their shells incorporate obsite, retaining heat from thermal vents. A large thermoclaw can crack steel with its pincers and survives being submerged in freezing water by simply radiating stored heat until the water around it boils.
+#### Glass eels
 
-**Glass Eels**: Found near Force leyline concentrations, these transparent eels are effectively invisible in water. They hunt by kinetic sense, detecting the vibrations of swimming prey. A school can strip a whale to bones in minutes. Findra considers them pests and kills them when she notices them, which isn't often enough.
+These transparent eels live near concentrations of the Force leyline and are effectively invisible in water. They hunt by sensing the vibrations of swimming prey, and a school can strip a whale to the bone in minutes. Findra considers them pests and kills the ones she notices, which is too few to thin them out.
 
-**Silt-Singers**: Bottom-dwelling creatures in the deeper channels that produce low-frequency sounds as part of their mating displays. The sounds travel through water and stone, sometimes resonating with leyline energies to produce hallucinations in surface-dwellers. Sailors who hear silt-singers for too long report seeing phantom ships, lost loved ones, or "the thing that waits below."
+#### Silt-singers
 
-#### Why Anyone Comes Here
+Silt-singers live on the bottom of the deeper channels and make low-frequency sounds as part of their mating displays. The sound carries through water and stone, and sometimes resonates with leyline energy strongly enough to cause hallucinations at the surface. Sailors who listen for too long report phantom ships, lost loved ones, or "the thing that waits below."
 
-The Pindolins are not a destination. They're a place people end up through desperation, greed, or terrible navigation:
+### Why people come here
 
-**Hiding**: The islands are effectively lawless and nearly impossible to search systematically. Fugitives, pirates, and people fleeing worse fates than dragons occasionally establish temporary camps. Most don't survive long, but some do, and the Pindolins don't ask questions.
+Some people come to hide. The islands have no law and are nearly impossible to search, so pirates, fugitives, and people running from something worse than dragons set up temporary camps. Most of them die before long, though a few manage to stay. Others never meant to come at all and arrive through bad navigation.
 
-**Hunting**: The three dragons represent enormous bounties to anyone capable of claiming them. Dragon-hunters occasionally mount expeditions, usually funded by mainland lords with more money than sense. Success rate is approximately zero.
+Dragon-hunters come for the enormous bounties on Findra, Oboros, and Elebria. Their expeditions are usually paid for by mainland lords with more money than sense, and almost all of them fail.
 
-**Harvesting**: The islands produce rare materials unavailable anywhere else. Force-crystallized obsidian from Findra's territory. Obsite from the volcanic south. Kraken-bone from spawn that wash up dead. Fog-stalker cores, if you can kill one without being digested. The profit margins are extraordinary for anyone who survives.
+Harvesters come for materials found nowhere else, and those who survive make extraordinary profits. Findra's territory has Force-crystallized obsidian, and the volcanic south has obsite. Kraken-bone can be cut from dead spawn that wash ashore. Fog-stalker cores sell too, for anyone who can kill a colony without being digested by it.
 
-**Consulting Korvo**: Tidewatcher's Perch holds a man with perfect navigational knowledge of every sea in Alaria. Reaching him requires surviving the journey. Getting information requires resisting the urge to sit down.
+A few come to consult Korvo Maelish at Tidewatcher's Perch, a wooden platform on an unnamed island. He has perfect navigational knowledge of every sea in Alaria. Visitors who survive the journey must also resist the urge to sit down beside him, because three people who did so never stood up again.
 
-#### Navigation
+### Navigation
 
-The Pindolins are not charted in any meaningful sense. The fog makes visual navigation impossible for days at a time. Currents shift with leyline fluctuations. Islands occasionally sink or rise as volcanic activity reshapes the seabed.
+No reliable chart of the Pindolins exists. Fog can hide every landmark for days, the currents shift whenever the leylines fluctuate, and volcanic activity sometimes sinks an island or raises a new one.
 
-Successful navigation requires:
-- **Local knowledge**: Guides who've survived the islands long enough to learn their patterns (rare and expensive)
-- **Magical assistance**: Water mages can read currents; Force mages can sense the leyline; anyone with fog-penetrating senses has an advantage
-- **Luck**: Honestly, mostly luck
+The best help is a guide who has survived the islands long enough to learn their patterns, but such guides are rare and expensive. Water mages can read the currents, Force mages can sense their leyline, and anyone whose senses can penetrate fog has an advantage. Even a well-prepared crew depends mostly on luck.
 
-The safest approach is to skirt the edges—the western islands are survivable with caution. Going deep into the archipelago is a commitment. Going into Nazish is a death wish unless you have a very specific reason and the means to survive it.
+The safest approach is to stay at the edges. A cautious crew can survive the western islands. The deep channels are far harder to get back out of, and Nazish kills most crews who enter it without a specific purpose and the means to survive.
 
-#### Nazish (The Eastern Reaches)
+### Nazish
 
-The far eastern Pindolins, where islands become scattered and the Abyssal shelf drops away into true oceanic depth. Local sailors named it "Nazish"—an archaic term for the edge of the known world.
+Nazish is the most dangerous part of the archipelago, and few who explore it in depth return. The ocean floor falls from hundreds of feet to thousands within a few miles, at the edge called the Abyssal Shelf. Creatures live in that deep water that seldom come up to the shallows, and they are usually dangerous when they do.
 
-Nazish is where the Pindolins stop pretending to be survivable:
+A permanent bank of fog, the Fog Wall, marks the approximate boundary. It may be an enormous fog-stalker colony or an effect of the leylines, and no one has managed to study it. Some of the ships that enter never come out.
 
-**The Abyssal Shelf**: The ocean floor drops from hundreds of feet to thousands over the span of a few miles. Things live in that depth that don't come up to the shallows. When they do come up, it's rarely good.
+There are islands beyond it, some large enough to support ecosystems of their own. Expeditions that land on them find fire pits, cleared paths, and structures, but have never seen an inhabitant. The builders clearly left in a hurry, and nobody knows where they went.
 
-**The Fog Wall**: A permanent bank of fog marks the approximate boundary of Nazish, possibly a fog-stalker super-colony or a leyline effect no one has successfully studied. Ships that enter don't always emerge.
+### History
 
-**The Empty Islands**: Nazish contains islands. Some are large enough to support ecosystems. All of them are uninhabited by anything visible. Expeditions that land report finding signs of habitation—fire pits, cleared paths, structures—but never occupants. Where the builders went is unclear. That they left quickly is obvious.
+About 600 years ago the kingdom of Vael, which controlled passes through the Dragon's Spine, tried to set up trading posts in the western Pindolins. Most failed within a decade. The survivors fled when the dragon Kanzekill began her rampage on the mainland.
 
-#### History
+The three dragons arrived between about 500 and 300 years ago. Elebria was first and claimed the volcanic south. Oboros took the central waters perhaps a century later. Findra came last, driven to these shores by whatever blinded her.
 
-The Pindolins have been continuously dangerous for as long as anyone has tried to settle them:
+No surface nation claims the islands today. The tritons of Vetral hold sovereignty over the central waters on paper, under a treaty that leaves Oboros in actual control.
 
-**The Vaelish Expansion** (~600 years ago): When Vael controlled the Dragon's Spine passes, they attempted to establish trading posts in the western Pindolins. Most failed within a decade. The survivors fled when Kanzekill began her rampage on the mainland.
-
-**The Dragon Settlement** (~300-500 years ago): Elebria was first, claiming the volcanic south. Oboros arrived perhaps a century later, taking the central waters. Findra is the newest, establishing herself after whatever blinded her drove her to these shores.
-
-**The Present**: The Pindolins exist in a stable state of danger. No nations claim them. No powers contest them. The dragons ignore each other, the creatures hunt what they can, and the islands wait for anyone foolish enough to visit.
+<!-- author-notes -->
+- This page used to say that no nation claims the Pindolins. `creature-oboros-the-cunning` and `oboros-the-cunning` both describe the Vetralian Treaty, which gives Vetral theoretical sovereignty and Oboros actual control, so the History section now says so.
+- Korvo's surname, the wooden platform, and the three visitors who never stood up come from `dragon-s-spine-coast`.
+- Open: this page has Oboros arriving perhaps a century after Elebria (about 400 years ago). Both Oboros pages give him five centuries in the Pindolins, and Elebria's pages have her arriving first, about five centuries ago.
+- Open: no page says what the Fog Wall is or what happened to the builders on the Nazish islands.

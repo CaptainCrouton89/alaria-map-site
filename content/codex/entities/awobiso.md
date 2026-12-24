@@ -2,7 +2,7 @@
 id: "3733"
 name: "Awobiso"
 entityType: city
-blurb: "The gatekeepers of the Free Isles, where paranoia is policy and strangers are screened before they're welcomed."
+blurb: "A fortified shipbuilding city that inspects every ship entering the Free Isles from the west, ruled by a hunted patrón who has named no heir."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3733/banner.webp
 coordinates: [199.07, 416.52]
 zoomLevel: 5
@@ -17,63 +17,65 @@ review:
   action: keep
   notes: "Western-approach gatekeeper city. Coord [199,416] = western edge of archipelago, matches prose. Keep."
 ---
-The gatekeepers of the Free Isles, where paranoia is policy and strangers are screened before they're welcomed. Awobiso sits at the western edge of the archipelago, the first port of call for ships arriving from Upoceax and the Scaley Sea. The Marrovini family has controlled this city for generations, building their power on shipyards, smuggling networks, and the simple fact that everyone passes through their waters first.
+Awobiso is the westernmost city of the Free Isles and the first port of call for ships arriving from Upoceax and the Scaley Sea. The Marrovini family has controlled it for generations. They inspect every ship that comes in from the west before letting it go further, and they have grown powerful on that position, on their shipyards, and on smuggling. Their patrón, the family's ruling head, has survived twelve years of attempts on his life and has no named heir.
 
-#### The City
+### The city
 
-Awobiso clings to a rocky island at the western approach, its harbor carved from the cliffs rather than naturally formed. The city rises in steep terraces from the waterline, every level defensible, every street designed with chokepoints in mind. From the sea, Awobiso looks like a fortress pretending to be a city. From inside, it feels like a city preparing for siege.
+Awobiso stands on a rocky island, around a harbor that was cut out of the cliffs. The city climbs from the waterline in steep terraces. Each terrace can be defended separately, and the streets between them were laid out with deliberate chokepoints.
 
-The architecture is functional, almost military—heavy stone, reinforced doors, narrow alleys that favor defenders. There's wealth here, but it's hidden behind practical façades. A merchant's palazzo might have gilded furniture inside, but the exterior looks like a barracks. The Marrovini don't believe in advertising what they have.
+The buildings are heavy stone with reinforced doors, set along narrow alleys that favor defenders. Many of the owners are rich and take care to hide it, because the Marrovini disapprove of advertising what one has. A merchant's palazzo may be full of gilded furniture and still look like a barracks from the street.
 
-The harbor is smaller than the other cities', but its shipyards are the finest in the Free Isles. Awobiso builds the fastest smuggling craft, the most maneuverable patrol boats, and the most heavily armed merchant vessels in the region. If you want a ship that can outrun trouble, you commission it here.
+The harbor is smaller than those of the other three cities, but its shipyards are the finest in the Free Isles. They build the region's fastest smuggling craft and its most maneuverable patrol boats, along with its most heavily armed merchant ships.
 
-#### The Approach
+### The western approach
 
-Ships entering the Free Isles from the west pass through Awobiso's waters first—and the Marrovini make sure they know it. A chain of guard towers stretches along the western approaches, manned day and night, signaling to the city with mirror flashes and flag codes. Unknown vessels are hailed, inspected, and either cleared or turned away. Resistance is met with fire ships.
+A chain of guard towers stretches along the western approach to the islands. The towers are manned day and night, and they signal the city with mirror flashes and flag codes. When an unknown vessel appears, the Marrovini hail it and inspect it, then either clear it or turn it away. If it resists, they send fire ships against it.
 
-This chokepoint gives the Marrovini leverage over the other families. Tariffs collected at the western approach are technically shared, but the Marrovini take their cut first. More importantly, they see everything that comes in—and sometimes, things that were supposed to arrive simply don't. The other families resent this control but haven't found a way to break it without starting a war.
+Tariffs collected here are supposed to be shared among the four ruling families of the Free Isles, but the Marrovini take their cut first. They also know what every ship from the west is carrying, and some cargoes the other families are expecting never arrive. The other families resent this and have not found a way to end it without starting a war.
 
-#### The Marrovini Family
+### The Marrovini family
 
-The Marrovini are shipwrights, smugglers, and paranoid geniuses. They trust no one outside the bloodline and barely trust each other. Family decisions are made in closed councils where every member is checked for weapons, poisons, and enchantments before entering. Secrets shared with a Marrovini stay with that Marrovini—they don't even tell each other everything.
+The Marrovini are shipwrights and smugglers who trust no one outside the bloodline and barely trust each other. They make family decisions in closed councils, and every member is searched for weapons, poisons, and enchantments before entering. A Marrovini who learns a secret keeps it, even from the rest of the family.
 
-**Don Jacopo Marrovini**, the current patrón, is a weathered man who spent thirty years at sea before taking the family seat. He still thinks like a captain—quick decisions, harsh discipline, no tolerance for failure. His paranoia is legendary; he changes sleeping chambers nightly, employs three food tasters, and hasn't left the city in twelve years.
+Don Jacopo Marrovini, the current patrón, is a weathered man who spent thirty years at sea before he took the family seat. He still runs things like a ship's captain. He decides quickly, punishes harshly, and does not tolerate failure. He employs three food tasters, sleeps in a different chamber every night, and has not left the city in twelve years.
 
-The paranoia is earned. For all twelve of those years someone has been trying to kill him — by blade, by poison, by a stair that gave way and a fire that started inside a sealed room — and he has survived each attempt without once learning who is behind it. He changes chambers because the last patrón to sleep in a fixed bed did not wake. He can name neither the enemy nor an heir, and of those two failures the second may cost the Free Isles far more than the first.
+He has good reason to be careful. For all of those twelve years someone has been trying to kill him, with blades and with poison, and once with a stair that gave way under him. Another time a fire started inside a sealed room. He has survived every attempt without learning who is behind them. He keeps changing chambers because the last patrón to sleep in a fixed bed did not wake up.
 
-The Marrovini maintain the Free Isles' most extensive smuggling network. Goods that can't pass through legitimate channels—weapons for rebels, substances for addicts, people who need to disappear—move through Marrovini hands. The other families know about it. They use it too often to object.
+### The arena
 
-#### The Succession
+Awobiso's coliseum is the *Pozzo della Vendetta*, the Pit of Vengeance. It is the smallest and grimmest arena in the Free Isles. The Marrovini use it as their court of last resort, for disputes that mediation, money, and threats have failed to settle. Debts and grudges are fought out here, and sentences are carried out.
 
-The Marrovini make a patrón the way they make every binding decision: in full council, every member of the bloodline present in one room, no proxy and no absentee. The rule is old, and it is the reason the family has never been split by a forged will or a deathbed claim. It is also a noose. To convene the council, Jacopo would have to gather every Marrovini who might want him dead into one chamber on one night — the single thing twelve years of caution have taught him never to do. So he does not convene it. So there is no named heir.
+Two people enter the Pit and one leaves. Fights are to the death by default, and the Marrovini consider mercy a weakness. They put on none of the show that draws crowds to the other cities' arenas.
 
-If he dies unratified, the western approach loses the hand that screens every ship entering the Free Isles, and it loses it with no one entitled to take hold. The Valdrossi, the Gattorini, and whoever is left standing inside the Marrovini will all reach for the chokepoint in the same season. The Blood Pact has no arena bout for an empty chair.
+### Economy
 
-Not everyone in the family accepts the arithmetic. Caterina Marrovini, Jacopo's niece, has run the smuggling network in his name for six years, and she argues openly that the unanimity rule is a relic that will get them all killed: that a patrón can be made by the people who actually hold the docks rather than by a council that can never safely meet. She has begun signing manifests with an authority no one granted her, and the wharf bosses have begun honoring them. Half the bloodline calls her the family's only realistic future. The other half notes that the person arguing hardest to skip the council is exactly the person an assassin would need the council skipped, and that the attempts on Jacopo began the year before she came of age and have never once been aimed at her. Both halves are right. Neither can prove the part that matters, and Jacopo, who trusts no one, will not rule on it.
+Awobiso lives on shipbuilding, smuggling, and tariffs. The shipyards employ a large part of the population, including craftsmen who can build a hull fast enough to outrun pursuit or reinforce a merchant ship against pirates. Commissions come from across the Free Isles and beyond.
 
-#### The Arena
+Smuggling employs even more people, though no one discusses it in public. The Marrovini run the most extensive smuggling network in the Free Isles and take a percentage of everything that moves through it. They carry weapons for rebels and drugs for addicts, and they move people who need to disappear. The other families know about the network and use it too often to object.
 
-Awobiso's coliseum—the *Pozzo della Vendetta*, the Pit of Vengeance—is the smallest and grimmest of the Free Isles arenas. Fights here are personal: debts settled, grudges concluded, sentences carried out. There's no spectacle, no theater, just two people entering and one person leaving.
+The tariffs bring in a steady income, but the Marrovini make more from what they hide from the other families. When a ship with valuable cargo is inspected, the inspectors may record less than its manifest claimed. The difference ends up in Marrovini warehouses.
 
-The Marrovini don't care about entertainment. They care about finality. The Pit serves as the family's court of last resort—disputes that can't be resolved by mediation, money, or threats end here. The fights are to the death by default. Mercy is considered weakness.
+### What travelers should know
 
-#### Economy
+- Every ship entering the Free Isles from the west stops here first. Cooperating with the inspection makes it go faster.
+- Hiding cargo from the Marrovini is possible, but it is expensive.
+- The Hills of the Damned are visible from the city's highest terraces, southwest across the water. Do not go near them or ask about them, and avoid admitting that you know they exist. The Marrovini give no stricter order than this one.
+- Commissioning a ship takes time. The craftsmen do not rush, and the Marrovini do not pressure them.
+- Visitors who treat the Pit of Vengeance as entertainment sometimes end up fighting in it.
 
-Awobiso's economy runs on shipbuilding, smuggling, and tariffs. The shipyards employ a significant portion of the population—skilled craftsmen who can build a hull that outpaces pursuit or reinforce a merchant vessel against pirates. Commissions come from across the Free Isles and beyond.
+### The succession
 
-The smuggling operations are never discussed publicly but employ even more people. Awobiso has the expertise, the vessels, and the strategic position to move anything anywhere. The Marrovini take a percentage of everything that passes through their networks—and their networks are extensive.
+The Marrovini choose a patrón the way they make every binding decision, in full council. Every member of the bloodline must be present in one room, and no one may send a proxy. The rule is old, and because of it the family has never been split by a forged will or a deathbed claim. To follow it now, Don Jacopo would have to gather everyone in the family who might want him dead into one chamber on one night. He refuses to call the council, so he has no heir.
 
-Legitimate tariffs from the western approach provide steady income, but the real profit comes from what the Marrovini choose not to report to the other families. A ship carrying valuable cargo might be "inspected" and found to be carrying somewhat less than its manifest claimed. The difference ends up in Marrovini warehouses.
+If he dies before the council has approved a successor, no one will have the right to take over the western approach. The Valdrossi of Kokotintin and the Gattorini of Mpehi would try to seize it within the season, and so would whoever was left standing among the Marrovini. The Blood Pact, the agreement that keeps peace among the four families, settles a dispute with an arena bout between the two sides. It has no procedure for a family seat that nobody holds.
 
-#### What Travelers Should Know
+Jacopo's niece, Caterina Marrovini, has run the smuggling network in his name for six years. She argues openly that the rule requiring a full council is a relic that will get them all killed. In her view, the people who hold the docks can make a patrón themselves, without waiting for a council that can never safely meet. She has begun signing manifests with an authority no one granted her, and the wharf bosses have begun to honor them.
 
-- Every ship entering the Free Isles stops here first. Cooperation makes the process faster.
-- The Marrovini see everything. Attempting to hide cargo is possible but expensive.
-- Do not ask about the Hills of the Damned. Do not approach the Hills of the Damned. Do not acknowledge the Hills of the Damned exist if you can help it.
-- Commissioning a ship takes time. The craftsmen don't rush, and the Marrovini don't pressure them.
-- The Pit of Vengeance is not entertainment. Tourists who treat it as such sometimes end up participating.
+Half the bloodline calls her the family's only realistic future. The other half suspects her. They point out that an assassin inside the family would also need the council skipped, and that the attempts on Jacopo began the year before she came of age and have never once been aimed at her. Neither side can prove whether she is involved. Jacopo trusts no one, and he will not rule on her claim.
 
 <!-- author-notes -->
 GM-true answer to who has been trying to kill Don Jacopo (per the lore-style-guide "mysteries must have answers" rule): there is no single assassin, which is exactly why he has never identified one. The twelve years are two overlapping campaigns. The first (roughly years 1–6) was external — a rival house probing whether the western chokepoint could be taken if its gatekeeper fell; it stopped once the cost outran the prize. The second (years 6 to now) is internal — the faction behind Caterina, which wants the full-council rule broken and has concluded a living Jacopo will never permit it. Caterina has not personally ordered a death; the faction acts in her interest without her hand on it, which is why neither Jacopo nor Caterina herself can settle whether she is the family's salvation or its knife. The lore-complication (set-a-rule-then-invert: the unanimity rule vs. Caterina the patrón-in-fact) is left unresolved in-text by design. A party that investigates can uncover the two-campaign structure and the internal faction; that is the payoff.
 
 Caterina Marrovini and Don Jacopo are MENTIONS carried here only — do not author standalone person pages for either (same pattern as the other patrón mentions, per Free Isles cluster canon).
+
+Prose pass: the page used to say in places that every ship entering the Free Isles stops at Awobiso. It now says every ship entering from the west, which matches the western-approach section here and free-isles.md. The position of the Hills of the Damned (southwest, visible from the highest terraces) and the strictness of the family's order about them come from the-hills-of-the-damned.md.

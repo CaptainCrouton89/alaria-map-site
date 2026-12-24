@@ -2,7 +2,7 @@
 id: "2136"
 name: "Shipwreck Coast"
 entityType: wilderness
-blurb: "The Shipwreck Coast stretches nearly three hundred miles along the eastern margin of the Dalizi Highlands, from the Misty Valley in the north to the…"
+blurb: "Nearly three hundred miles of fogbound cliffs along the eastern edge of the Dalizi Highlands, littered with centuries of wrecks and empty of ports or villages."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2136/banner.webp
 coordinates: [406, 487]
 zoomLevel: 2
@@ -10,51 +10,41 @@ sources: ["all_sections_formatted/Aboyinzu.md#L6078"]
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-The **Shipwreck Coast** stretches nearly three hundred miles along the eastern margin of the Dalizi Highlands, from the Misty Valley in the north to the coastal plains south of the Elder Mountains. No permanent settlements exist along its length. No ports. No fishing villages. The coast earns its name honestly—the seafloor here is a graveyard of broken hulls, and the cliffs are studded with the rusted remnants of vessels that never made landing.
+The Shipwreck Coast stretches nearly three hundred miles along the eastern margin of the Dalizi Highlands, from the Misty Valley in the north to the coastal plains south of the Elder Mountains. It has no ports, no fishing villages and no permanent settlements of any kind. Broken hulls cover the seafloor, and the rusted remains of ships that never made landing are still lodged in the cliffs.
 
-#### Geography
+### Geography
 
-The coast presents an almost uniformly hostile face to the sea. Sheer cliffs rise two hundred to four hundred feet directly from the water along most of the northern and central stretches, carved by millennia of wave action into overhangs, sea caves, and treacherous undercuts. Where the cliffs relent—primarily in the south near the Elder Mountains—the beaches are narrow strips of dark volcanic sand backed by unstable scree slopes.
+Along most of the northern and central stretches, sheer cliffs rise two hundred to four hundred feet directly from the water. The waves have cut them into overhangs, sea caves and undercuts. The Banesnap Hills overlook the central stretch, and the Elder Mountains stand above the south. The cliffs give way mainly in the south, near those mountains, where narrow strips of dark volcanic sand lie below slopes of loose scree. At the northern end, the coast is briefly accessible where it meets the Misty Valley.
 
-The continental shelf drops away sharply within a mile of shore, creating a zone where deep-water swells suddenly encounter shallow rock. Combined with unpredictable currents that sweep down from the northern Wanderlands waters, this produces wave patterns that can swamp even experienced sailors. The waters remain cold year-round, fed by currents from the cursed Donclik Sound to the north.
+The continental shelf drops away sharply within a mile of shore, so deep-water swells run straight onto shallow rock. They meet unpredictable currents sweeping down from the northern Wanderlands waters, and the resulting waves can swamp a ship with an experienced crew. The water stays cold all year because some of those currents come from the cursed Donclik Sound to the north.
 
-#### Why Ships Die Here
+### Why ships die here
 
-Three factors combine to make the Shipwreck Coast lethal:
+Fog is the first danger. Moisture-laden air spills down the eastern slopes of the Foggy Mountains and blankets the coast most mornings and many evenings, cutting visibility to a few ship-lengths. Crews often hear the waves breaking against the cliffs before they see the cliffs themselves.
 
-**The Fog Bank.** The Foggy Mountains to the west earn their name from constant moisture-laden air that spills down their eastern slopes. This fog blankets the coast most mornings and many evenings, reducing visibility to ship-lengths. Vessels often don't see the cliffs until they hear the waves breaking against them.
+The currents are the second. They run parallel to the shore in complex patterns that keep shifting, and a ship fighting to stay off the rocks may be pulled sideways into a headland its crew thought was safely to port. The few sailors who know these waters work out of distant ports, and they call this sideways pull "the gathering."
 
-**The Undertow.** Currents along this coast run parallel to shore in complex, shifting patterns. A ship fighting to stay off the rocks may find itself pulled inexorably sideways toward a headland it thought was safely to port. Local sailors—the few who exist, working out of distant ports—call this phenomenon "the gathering."
+A ship that survives both still has nowhere to land. The few coves are choked with rocks, and their entrances are too narrow for anything larger than a rowboat.
 
-**No Safe Harbor.** Even if a vessel successfully navigates the fog and currents, there is simply nowhere to land. The few coves that exist are choked with rocks, their entrances too narrow for anything larger than a rowboat. Ships in distress have no refuge.
+### The wrecks
 
-#### The Wrecks
+Ships have sailed between the southern Aboyinzu coast and the Elder Wilds for centuries, and many of them ended here. Most kinds of vessel are represented: merchant ships, exploratory expeditions, refugee flotillas and the occasional warship. According to local legend, there are stretches where you can walk for miles from one wreck to the next without touching natural stone.
 
-Centuries of maritime traffic between the southern Aboyinzu coast and the Elder Wilds have left their mark. Merchant vessels, exploratory expeditions, refugee flotillas, and the occasional warship—all have contributed to the underwater detritus. Local legend claims you can walk from one wreck to the next without touching natural stone for miles in certain stretches.
+Some wrecks are visible from the cliff tops. Masts stick out of the water, hulls sit wedged in sea caves, and a few ships are impaled on rocks so close to shore that people have watched them rot over the years. The Dalizi shepherds who graze the Banesnap Hills have names for the most prominent ones, passed down through generations.
 
-Salvage operations are technically possible but rarely profitable. The cliffs make overland access to the wrecks nearly impossible, while the same currents that killed the ships make diving treacherous. A few determined salvagers work the southern stretches where beach access exists, but they speak of the work in terms of survival rather than profit.
+Salvage is possible but rarely profitable. The cliffs make it nearly impossible to reach the wrecks overland, and the currents that sank the ships are just as dangerous to divers. A few determined salvagers work the southern stretches, where there are beaches to start from. When they talk about the work, they talk about who survived it, and seldom about money.
 
-Some wrecks are visible from the cliff tops—masts protruding from the water, hulls wedged into sea caves, the occasional vessel impaled on rocks close enough to shore that its decay can be watched over years. The Dalizi have names for the most prominent ones, passed down through generations of shepherds who graze the Banesnap Hills above.
+### Why it remains empty
 
-#### Why It Remains Empty
+The Dalizi Confederation's eastern frontier ends at the Cerulean Crests and the Jackal Mountains. No state claims the highlands beyond them or the coast below. The confederation leaves both alone deliberately, after hard experience.
 
-The Dalizi Confederation's eastern frontier ends at the Cerulean Crests and Jackal Mountains. No state claims the highlands beyond, and none claim the coast. This isn't oversight—it's policy born of hard experience.
+There is little here to pay for a settlement. The land behind the cliffs cannot be farmed, and the salt spray kills any timber worth cutting. A fishing village would have no fresh water and no safe anchorage. Moon Goblins, ogres and worse hold the highlands above, so settlers would have to fight off raids from inland while every supply came in by sea, through the same waters that wreck ships. About once a generation, a merchant proposes building a lighthouse or a rescue station. The proposal dies when the cost becomes clear.
 
-The coast offers nothing. No arable land backs the cliffs. No timber worth harvesting survives the salt spray. The fishing would require establishing communities in an area with no fresh water and no safe anchorage. Every generation or so, some enterprising merchant proposes establishing a lighthouse or rescue station; every generation, the proposal dies when the cost becomes clear.
+> The sea takes what comes, and the mountains take what stays.
+> — a Dalizi saying
 
-The highlands above the coast are monster territory—Moon Goblins, ogres, and worse. Any coastal settlement would need to be supplied entirely by sea, through waters that kill ships, while simultaneously defending against raids from above.
+### Sailing past
 
-The Dalizi have a saying: *"The sea takes what comes, and the mountains take what stays."*
+Sailors with business in eastern Aboyinzu waters stay at least twenty miles offshore when passing the Shipwreck Coast in clear weather, and farther out in fog. The currents reach far from shore, and the fog can roll out over open water without warning. A ship that must come closer does so in full daylight, in the brief window between the morning fog and the evening fog, with crew watching constantly for the change in water color that means the bottom is rising.
 
-#### Navigation Warnings
-
-Sailors with business in eastern Aboyinzu waters know to stay well offshore when passing the Shipwreck Coast—twenty miles minimum in clear weather, more in fog. The currents extend far from shore, and the fog can roll out unexpectedly. Ships that must approach do so only in full daylight, during the brief window between morning fog and evening fog, with crew watching the water constantly for the telltale color change that indicates shallowing.
-
-There are no reliable charts of the underwater hazards. The seafloor here is a maze of rocks, wrecks, and sudden depth changes. Attempts to map it have added to the wreck count.
-
-#### Related Locations
-
-- Misty Valley — Northern terminus, where the coast briefly becomes accessible
-- Banesnap Hills — Coastal hills overlooking the central stretch
-- Elder Mountains — The southern highlands above the coast
-- Foggy Mountains — Source of the perpetual fog bank
+There are no reliable charts of the rocks, wrecks and sudden changes in depth. Some of the ships on the seafloor sank while trying to chart it.

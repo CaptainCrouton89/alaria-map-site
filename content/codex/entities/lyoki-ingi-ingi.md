@@ -2,7 +2,7 @@
 id: "3260"
 name: "Lyoki Ingi Ingi"
 entityType: region
-blurb: "A dense rainforest peninsula stretching south from the Shacklands interior, where the Mudzwiti goblins have built a civilization around death, dinosaurs, and the slow accumulation…"
+blurb: "A rainforest peninsula stretching south from the Shacklands interior, where Mudzwiti goblins ride utahraptors and their long-lived kings compete to build the grandest tomb."
 coordinates: [336, 384]
 zoomLevel: 3
 tags: ["jungle", "geography", "mudzwiti", "shacklands"]
@@ -17,48 +17,48 @@ review:
   action: keep
   notes: "Coherent, on-theme worldbuilding (Mudzwiti goblins, utahraptor symbiosis, tomb-legacy culture). Geography matches map: isolated jungle peninsula in the South Sea, Shykasas archipelago to the west. The 8 named villages (Chikowe, Gondowe, Chriunda, Mpakati, Kadivivire, Nanda, Baswi, Matsikiti) have map text labels but no entity pins — flagged for reconciliation."
 ---
-A dense rainforest peninsula stretching south from the Shacklands interior, where the Mudzwiti goblins have built a civilization around death, dinosaurs, and the slow accumulation of glory. The jungle canopy blocks most sunlight, creating a perpetual green twilight beneath where utahraptors hunt in packs and goblin tribes compete for territory, hunting grounds, and the honor of the grandest tombs.
+Lyoki Ingi Ingi is a dense rainforest peninsula stretching south from the Shacklands interior. It is home to the Mudzwiti, tribal goblins who ride utahraptors and spend much of their lives preparing their own tombs. The peninsula runs approximately 150 miles from its northern end to its southern tip and averages 40-50 miles wide.
 
-Lyoki Ingi Ingi runs approximately 150 miles from its northern roots to the southern tip, averaging 40-50 miles wide. The terrain is unforgiving—dense undergrowth, sudden ravines, rivers that flood without warning, and megafauna that views humanoids as convenient protein. Outsiders who enter without guides rarely return. The Mudzwiti do not offer guides.
+Eight major villages share it, each ruled by a tribal king. The kings live for centuries because they eat rare jungle plants, and they use the extra time to gather followers and treasure for their burials. Their tribes compete for territory and hunting grounds. The kings care more about which of them will have the grandest tomb and be remembered longest.
 
-Eight major villages dot the peninsula, each ruled by a tribal king whose lifespan stretches across centuries thanks to rare jungle plants that the Mudzwiti guard jealously. These kings accumulate wealth, followers, and elaborate tomb preparations over generations, competing not for territory but for legacy—who will be remembered longest, whose tomb will stand grandest, whose name will echo through the ages.
+### Geography
 
-#### The Mudzwiti Way
+The canopy blocks most of the sunlight, so the forest floor sits in green twilight all day. Undergrowth hides sudden ravines, and the rivers flood without warning. Utahraptors hunt here in packs, and they are not the only large animals that will eat a traveler.
 
-The Mudzwiti are tribal goblins who have formed a symbiotic relationship with the utahraptors that roam their jungle home. Each tribe maintains raptor bloodlines spanning generations, with individual goblins bonding to specific animals in rituals that leave both parties marked. The goblins ride their raptors into battle and hunt, wearing the skulls of fallen dinosaurs as helmets and adorning their bodies with elaborate bone piercings and ritualistic scarification.
+Maps of the interior go out of date quickly. Rivers change course with the seasons, trails become impassable within weeks, and the canopy hides the sky from anyone trying to navigate by it. The Mudzwiti find their way by raptor-scent, landmark trees, and routes remembered from one generation to the next. Outsiders who enter without a guide rarely return, and the Mudzwiti do not offer guides.
 
-Death defines Mudzwiti culture. Not death as ending—death as legacy. A Mudzwiti's life is preparation for the tomb they will leave behind. The grandest tombs contain buried servants (volunteers who achieve honor through service), accumulated treasures, and murals depicting the deceased's greatest achievements. The quality of one's tomb determines one's status in whatever comes after.
+Several ruins stand in the deep jungle. They were built thousands of years before the Mudzwiti came, though nobody knows how many thousands. Their builders were not goblins and may not have been humanoid. The Mudzwiti use some of the ruins as foundations for tombs, though they do not know what the buildings were for. Farther in, past the range of the hunting parties, live things that the Mudzwiti will admit exist but will not discuss with outsiders.
 
-The kings consume rare jungle plants that extend their lives dramatically—some have ruled for three or four centuries, accumulating vast wealth and elaborate tomb preparations. These plants grow only in specific locations, and knowledge of them is the kings' most guarded secret.
+### The Mudzwiti way
 
-#### Villages
+Each tribe keeps utahraptor bloodlines that go back generations. A goblin bonds with one particular raptor in a ritual that leaves a mark on both of them, then rides it to hunt and to war. Riders wear the skulls of fallen dinosaurs as helmets. Bone piercings and ritual scars cover their bodies.
 
-**Chikowe** — The northernmost village, closest to the mainland Shacklands. Chikowe serves as the reluctant point of contact for the rare outsiders who seek trade or passage. The village maintains a neutral ground at its northern edge where such interactions occur—foreigners do not enter the village proper.
+The Mudzwiti believe that the quality of a person's tomb decides their status in the afterlife, so they prepare for burial throughout their lives. The grandest tombs hold the dead person's treasure and murals of their greatest achievements. Servants are buried there too. They volunteer, because serving in the tomb brings them honor.
 
-**Gondowe** — A village built around an ancient stone structure that predates Mudzwiti settlement. The current inhabitants use it as a communal tomb for their kings, adding chambers and decorations with each generation. The oldest sections are no longer entered.
+Kings can prepare for longer than anyone else. Some have ruled for three or four centuries on the life-extending plants, which grow in only a few places. The kings guard the locations more closely than any other secret they have.
 
-**Chriunda** — Known for its raptor breeders, who have cultivated the most aggressive and intelligent utahraptor bloodlines in the peninsula. Warriors from across Lyoki Ingi Ingi seek Chriunda-bred mounts.
+### Villages
 
-**Mpakati** — A central village that controls access to one of the rare plant groves that extend goblin lifespans. The current king, rumored to be over 400 years old, maintains strict protocols about who may harvest and how much.
+Chikowe is the northernmost village and the closest to the mainland Shacklands. It deals, reluctantly, with the few outsiders who come seeking trade or passage. They are met on neutral ground at the village's northern edge and are not allowed into the village itself.
 
-**Kadivivire** — Perched on elevated ground above the flood line, Kadivivire has never been submerged in the seasonal deluges. The village considers this evidence of divine favor and maintains an unusually elaborate religious practice centered on elevation and ascension.
+Gondowe is built around an ancient stone structure that was there before the Mudzwiti arrived. The villagers use it as a communal tomb for their kings, and each generation adds chambers and decorations. Nobody enters the oldest sections anymore.
 
-**Nanda** — A village of craftsgoblins who specialize in bone-working, creating the intricate piercings, helmet-skulls, and decorative elements that define Mudzwiti aesthetics. Nanda work commands high trade value throughout the peninsula.
+Chriunda is known for its raptor breeders, whose utahraptors are the most aggressive and intelligent on the peninsula. Warriors come from all the other villages to get a Chriunda-bred mount.
 
-**Baswi** — The easternmost village, positioned where the jungle meets coastal waters. Baswi Mudzwiti have developed limited fishing traditions unusual for their people, and their tomb architecture incorporates shells and coral alongside the traditional bone.
+Mpakati, near the center of the peninsula, controls access to one of the groves where the life-extending plants grow. Its king is rumored to be over 400 years old. He sets strict rules about who may harvest the grove and how much they may take.
 
-**Matsikiti** — The southernmost village at the peninsula's tip, isolated and insular even by Mudzwiti standards. Matsikiti goblins maintain the oldest unbroken king-lineage in the peninsula, with oral histories stretching back over a thousand years. They consider the other villages upstarts.
+Kadivivire stands on high ground above the flood line and has never been submerged in the seasonal floods. Its people take this as a sign of divine favor. Their religious practice is unusually elaborate for the Mudzwiti and centers on height and ascension.
 
-#### Geography
+Nanda is a village of bone-workers. They make the piercings, skull helmets, and ornaments that Mudzwiti wear across the peninsula, and their work trades at a high price in every village.
 
-The jungle interior defies easy mapping. Rivers shift course seasonally, trails become impassable within weeks, and the canopy blocks celestial navigation. The Mudzwiti navigate by raptor-scent, landmark trees, and generational memory—knowledge that cannot be extracted or easily shared.
+Baswi is the easternmost village, where the jungle meets the coast. Its people do some fishing, which is unusual among the Mudzwiti, and they build shells and coral into their tombs along with the traditional bone.
 
-Several ruins dot the deep jungle—structures that predate the Mudzwiti by unknown millennia, built by hands that were not goblin and perhaps not humanoid. The Mudzwiti use some as tomb foundations but do not claim to understand them. The deepest jungle, beyond where even hunting parties venture, contains things the Mudzwiti acknowledge exist but do not discuss with outsiders.
+Matsikiti lies at the southern tip and keeps to itself even more than the other villages do. It has the oldest unbroken line of kings on the peninsula, with oral histories going back over a thousand years. Its people consider the other villages upstarts.
 
-#### Relations
+### Relations with outsiders
 
-**Shykasas**: Neutral non-interference. The Alekroin swamps border Lyoki Ingi Ingi to the west at Molleres. Both peoples are fiercely territorial, which paradoxically makes them good neighbors—neither has any interest in the other's land, and both respect clearly marked boundaries.
+The Alekroin of Shykasas hold the swamps to the west, and the two lands meet near the Alekroin settlement of Molleres. Both peoples are fiercely territorial, but neither wants the other's land. They respect clearly marked boundaries and leave each other alone.
 
-**The Shacklands**: Minimal contact. The Mudzwiti do not participate in the slave trade and have no interest in Shacklands politics. Occasionally, escaped slaves find their way into the jungle. Those who survive the journey and prove useful are sometimes adopted into villages. Most do not survive the journey.
+The Mudzwiti have little contact with the rest of the Shacklands. They take no part in the slave trade and have no interest in the region's politics. Escaped slaves occasionally flee into the jungle, and most die on the way. Survivors who prove useful are sometimes adopted into a village.
 
-**Outsiders**: Deeply unwelcome. The Mudzwiti have nothing they want from the outside world and see no reason to accommodate visitors. Explorers, treasure hunters, and would-be colonizers enter the jungle periodically. The jungle tends to resolve such incursions without Mudzwiti intervention, but when necessary, the tribes cooperate with unusual efficiency.
+Other visitors are deeply unwelcome, because the Mudzwiti want nothing from the outside world. Explorers, treasure hunters, and would-be colonizers still enter the jungle from time to time. The jungle usually kills them before the Mudzwiti have to act. When it does not, the rival tribes set their competition aside and cooperate against the intruders with unusual efficiency.

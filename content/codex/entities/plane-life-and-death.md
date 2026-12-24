@@ -11,72 +11,65 @@ review:
   aiWritten: false
   action: keep
 ---
-A creature’s life is dictated by the health and union of their soul, shadow, and spirit. At the center of their being is their spirit, which is the spark of free will and personality that defines who they are. Wrapped on either side are the soul and shadow, the astral and malstaric counterbalances of the spirit, which together give life and movement to the spirit they are bound to. While still critical to life, they do not define who the person is.
+A creature's life is dictated by the health and union of their soul, shadow, and spirit. At the center of their being is their spirit, which is the spark of free will and personality that defines who they are. Wrapped on either side are the soul and shadow, the astral and malstaric counterbalances of the spirit, which together give it life and movement. A creature needs both to live, but neither one holds any part of who the person is.
 
-#### The Soul
-The soul is made of pure positive energy from Aurus, the White Sun. A long, faint strand of it stretches all the way back to the sun. It was created by Aurus. Only Alarian creatures are energized with a soul.
+#### The soul
+The soul is made of pure positive energy from Aurus, the White Sun, who created it. A long, faint strand of it stretches all the way back to the sun. Only Alarian creatures are energized with a soul.
 
-#### The Shadow
-The shadow is made of pure negative energy from Nydus, the Black Sun. A long, faint strand of it stretches all the way back to the sun. It was created by Nydus. Only Alarian creatures are energized with a shadow.
+#### The shadow
+The shadow is made of pure negative energy from Nydus, the Black Sun, who created it. A long, faint strand of it stretches all the way back to the sun. Only Alarian creatures are energized with a shadow.
 
-#### The Spirit
-One's spirit is made of pure ezz, pulled from the swirling mass throughout the planes. Living things with both thought and emotion all have some spirit-like core consisting mainly of ezz. Life-like things from other planar stacks may not have emotion, and will be "powered" by something other than a soul and shadow. For example, some life on other planar stacks is powered with Aether.
+#### The spirit
+One's spirit is made of pure Ezz, pulled from the swirling mass throughout the planes. Living things with both thought and emotion all have some spirit-like core consisting mainly of Ezz. Life-like things from other planar stacks may not have emotion, and will be powered by something other than a soul and shadow. Some of them run on Aether, for example.
 
-### The First Death and Lyzaria's Architecture
+### Astral and malstaric threads
+Two threads of binding energy hold a creature together. The astral thread runs through the Ethereal Plane and connects the spirit, in the Material Plane, to the soul in the Astral Plane. The malstaric thread runs through the Nethereal Plane and connects the spirit to the shadow in Malstaris. Both are literal strands that magic can mend or cut.
 
-The three-strand death described above is not eternal — it is the present-day result of two distinct events separated by tens of millions of years.
+If these threads are broken, the creature dies. The freed soul floats up to the Astral Plane, the shadow sinks down to Malstaris, and the spirit fades to Celestia.
 
-Souls and shadows predate Ezz. When Alaria was first created it opened without psyic energy, and Celestia existed only as an unformed seed within Celest's sacrifice. There were no spirits yet; the Ezz that would power them had not yet flooded the planar stack. Yet death still existed, because souls and shadows still existed.
+A thread that is damaged but still holding can have serious effects on the living creature. It leaves them weaker against anything that would dominate their spirit. If part of the thread breaks completely, the soul or shadow may leave altogether and take most of the creature's life and energy with it. A creature missing its soul or shadow has drastically weakened defenses against Deoric magic, and a caster can kill it, control its mind, or do almost anything else they like to it.
 
-Lyzaria, the first titan, was the architect of mortality. In an act of radical sacrifice, she became the first being in Alaria to willingly die — and in doing so, she carved the channels that all later deaths flow through. Her soul spread across the Astral Sea, forming the substrate that every subsequent soul settles into. Her shadow became the first and most ancient presence in Malstaris. These grooves she cut into reality — the Dreaming of Lyzaria and the First Dark — were chosen acts, and they persist.
+### What happens after death
+Souls rise to the Astral Plane and persist there for a time, sometimes centuries, sometimes millennia. Eventually they drift back through to Astraeva, the raw presence of Aurus, and dissolve into his light. In time that light is drawn forth again as new souls for new lives.
 
-That original death had only two strands: soul to the Astral Plane, shadow to Malstaris. There was no spirit to thread a third path, and Celestia had not yet bloomed into a full plane. The dead were accounted for entirely by Aurus and Nydus.
+Shadows sink to Malstaris and persist there for a time as well, longer if they carry deep secrets. Eventually they drift back through to Eindumor, the raw presence of Nydus, and dissolve into his darkness. New shadows are drawn from it in turn.
 
-The third strand came with the Ezz Rift, roughly 11.5 million years after Alaria's founding. When Melera's music cracked the planar stack and Ezz flooded in, Celest's seed bloomed into Celestia, and spirit-substance became possible for the first time. Death acquired its third arc: the spirit fading to Celestia, to persist only as long as the name is remembered. This strand was threaded through the framework Lyzaria had already built — her two channels remained; the Ezz Rift added a third alongside them.
+Spirits fade to Celestia, where they last only as long as their true name is remembered. When the last being who knew that name forgets it, the spirit ends. Ezz has no reservoir that takes a spirit back and renews it, so the personality and free will that made up the person cease to exist. The soul and shadow they lived with were borrowed, and will go on to be part of countless other lives.
 
-The three-strand death mortals experience today is thus the product of two architects: Lyzaria, who carved the soul and shadow channels at the dawn of mortality, and the Ezz Rift, which added the spirit's path to Celestia after Ezz made spirit-life possible.
+### The first death
+Death did not always have three strands. The paths of the soul and shadow are about 11.5 million years older than the path of the spirit.
 
-### Astral & Malstaric Thread
-Binding the soul and shadow to the spirit is a creature's astral and malstaric thread. These threads are not metaphors—they are literal strands of binding energy that run through the Ethereal and Nethereal planes respectively.
+When Alaria was first created it had no psyic energy and no Ezz, so there were no spirits. Celestia was only an unformed seed, made when the titan-god Celest sacrificed herself. Souls and shadows already existed, which meant that death was already possible.
 
-- **Astral threads** pass through the Ethereal Plane, connecting spirits (in the Material Plane) to souls (in the Astral Plane).
-- **Malstaric threads** pass through the Nethereal Plane, connecting spirits to shadows (in Malstaris).
+Lyzaria, the first titan, was the first being in Alaria to willingly die. Her death carved the channels that every later death follows. Her soul spread across the Astral Sea and became the substrate that every later soul settles into, a presence called the Dreaming of Lyzaria. Her shadow became the First Dark, the first and most ancient presence in Malstaris. Both are still there. For millions of years afterward, the dead went only to these two places, and all that was left of them belonged to Aurus and Nydus.
 
-If these threads are broken, the creature dies, and their newly freed soul and shadow float up and sink down to the Astral Plane and Malstaris respectively, while their spirit fades to Celestia.
+The third strand came with the Ezz Rift, roughly 11.5 million years after Alaria's founding. Melera's music cracked the planar stack and Ezz flooded in. Celest's seed bloomed into the full plane of Celestia, and spirits became possible for the first time. From then on the spirit of a dying creature faded to Celestia, while its soul and shadow kept to the channels Lyzaria had made.
 
-### The Asymmetry of Death
-The fates of soul, shadow, and spirit after death are fundamentally different:
+### Thread magic
+All magic that works on the threads is Deoric, the command-language of the titans. Souls and shadows are woven from the same stuff as the threads, and Deoric can command it to mend, to sever, or to give up its vibrations. Practitioners reach the threads through the two overlay planes, the Ethereal and the Nethereal.
 
-**Souls** rise to the Astral Plane, where they persist for a time—sometimes centuries, sometimes millennia. Eventually, they drift back through to Astraeva, dissolving into Aurus's light to become raw essence once more. In time, they are drawn forth again as new souls for new lives. Souls *cycle*.
+Healers mend astral threads through the Ethereal Plane, which is why soul-healing often feels luminous and clarifying. Necromancers sever or manipulate malstaric threads through the Nethereal Plane. Their magic feels cold and invasive because it is reaching into the substrate that holds a person together.
 
-**Shadows** sink to Malstaris, where they persist for a time—particularly if they carry deep secrets. Eventually, they drift back through to Eindumor, dissolving into Nydus's darkness to become raw essence once more. In time, they are drawn forth again as new shadows for new lives. Shadows *cycle*.
+Diviners read the threads. Significant events send vibrations through the whole web of them, and a diviner can perceive both the echoes of past events and the tension building ahead of future ones.
 
-**Spirits** fade to Celestia, where they persist only as long as their true name is remembered. When the last being who knew that name forgets it, the spirit *ends*. There is no Ezz reservoir, no cosmic return and renewal. The self—the personality, the free will, the *you* that made you distinct—simply ceases to exist. This is the true finality of death in Alaria.
+### Displacement and the stolen life
+The cruelest use of thread magic puts one person's spirit into another person's living body. The rite severs the victim's spirit from the soul and shadow it was born between and unmakes it. This is the true death, and the victim is gone even if their name is remembered. Their body, soul, and shadow are left whole and still bound to one another. Another spirit can then be drawn into the body and threaded to the borrowed soul and shadow as though it had been born there.
 
-This asymmetry matters. Your soul and shadow are borrowed cosmic essence—they were never truly "yours" to begin with, and they will go on to be part of countless other lives. But your spirit is *you*. When it is forgotten, you are gone. The universe continues with new souls and shadows drawn from the same sources, but the person you were will never exist again.
+A spirit in Celestia that has no body of its own kept waiting can return to the living world only this way. That includes every daemon, since a daemon is a spirit whose own flesh has long since dissolved. It also needs people on the living side who are willing and able to work the rite.
 
-If the thread is not broken but still damaged, it can nevertheless have serious effects on the life of that being. It can make one weaker to effects that would dominate one's spirit, and having part of the thread break completely could cause your soul or shadow to leave completely, sapping one of most of their life and energy.
+A daemon who returns like this comes back mortal. It has no more reach across the boundary between planes than the person it replaced, and it ages and dies as they would have. Sometimes a devotee gives up their own life willingly, as a last gift to a dying god. More often the victim has no say. Those who still know the rite hoard it and keep it hidden, and most people who have heard of it count it among the blackest things a person can do.
 
-If a creature is missing its soul or shadow, its defenses against Deoric magic are drastically weakened, making it susceptible to death, mind control, or anything else the caster desires.
+### Beings in between
+Various names are given to the creatures with different combinations of soul, shadow, and spirit.
 
-### Thread Magic
-Those who work with the threads directly access the overlay planes. In all three cases the operative source is Deoric — the titan command-language, applied to the thread-stuff of which souls and shadows are woven, is what actually commands the threads to mend, sever, or yield their vibrations; the Ethereal and Nethereal Planes are the overlays through which practitioners reach the threads, not a separate modality.
+- Revenants keep all three by refusing to die.
+- Ghosts are freed souls adrift in the Astral Plane.
+- Shades are freed shadows in Malstaris.
+- Undead are mostly corpses moved by a shadow that was kept from leaving.
+- Specters are souls or shadows that necromancy stranded partway through an overlay plane.
+- Liches have split their own spirit, and usually live on a soul and shadow taken from someone else.
 
-- **Healers** who mend astral threads work through the Ethereal Plane, which is why soul-healing magic often feels luminous and clarifying.
-- **Necromancers** who sever or manipulate malstaric threads work through the Nethereal Plane, which is why death magic feels cold and invasive—it is literally reaching into the substrate that holds a person together.
-- **Diviners** perceive the vibrations that significant events send through the vast web of threads. The echoes of the past and the nascent tensions of the future are both readable in the thread-substrate.
+<!-- author-notes -->
+The gap between the two-strand death and the spirit's path is given as about 11.5 million years. An earlier version of this page also said "tens of millions of years" in one place, which contradicted its own later figure, plane-celestia and era-age-of-titans.
 
-### Displacement and the Stolen Life
-The threads can be made to give up their owner. The cruelest working of all severs a living person's spirit from the soul and shadow it was born between and unmakes it—the true death, the self gone past remembering—while leaving the body, the soul, and the shadow whole and still bound to one another. Into that emptied but still-living vessel another spirit can be drawn and seated, threaded to the borrowed soul and shadow as though it had been born there.
-
-This is the only road by which a spirit already fallen to Celestia can re-enter the living world without a body of its own kept waiting. A daemon, which is only such a spirit, cannot reclaim its own dissolved flesh; but it can be put into flesh taken from someone else, where there are still hands willing and able to work the rite. What is seated this way comes back mortal, not divine—housed in a borrowed body with a borrowed soul and shadow, it has no more reach across the boundary than the person it replaced, and it ages and dies on the same terms. The working ends one self to house another. It is sometimes suffered willingly, the last gift of a devotee to a dying god, and more often inflicted on someone given no say. Where the knowledge survives it is hoarded and hidden, and in most reckonings counted among the blackest things a person can do.
-
-### Beings In Between
-Various names are given to the creatures with different combinations of soul, shadow, and spirit. 
-
-- Revenants
-- Ghosts
-- Shades
-- Undead
-- Specters
-- Liches
+The one-line descriptions under "Beings in between" summarize creature-undead, creature-ghosts, creature-shades, creature-specters and creature-liches.

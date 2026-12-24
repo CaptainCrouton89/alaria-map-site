@@ -2,7 +2,7 @@
 id: "3703"
 name: "Bonnetaz"
 entityType: city
-blurb: "Bonnetaz rises from the Salt Flats like a fever dream—towers of white salt-brick and bone, their surfaces carved with geometric patterns that catch the light."
+blurb: "A Kuzagt city of white salt-brick and bone on the Salt Flats, grown rich on the labor of some forty thousand slaves in underground camps."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3703/banner.webp
 coordinates: [197.56, 395.18]
 zoomLevel: 5
@@ -12,70 +12,68 @@ relations:
   - { rel: spatial, kind: within, target: "3337" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-kuzagt" }
 ---
-Bonnetaz rises from the Salt Flats like a fever dream—towers of white salt-brick and bone, their surfaces carved with geometric patterns that catch the light. From a distance, the city appears beautiful. Up close, visitors notice that much of the "bone" ornamentation is human.
+Bonnetaz stands on the Salt Flats, a city of towers built from white salt-brick and bone and carved with geometric patterns that catch the light. From a distance it is beautiful. Up close, visitors notice that much of the bone ornamentation is human.
 
-The Kuzagt have ruled here for over a thousand years, since before humans arrived in significant numbers on this continent. Their city predates the slave camps, but the camps have made it wealthy beyond measure.
+The Kuzagt have ruled here for over a thousand years, since before humans arrived in significant numbers on this continent. The city is older than the slave camps around it, but the camps are what made it rich.
 
-#### The City
+### The city
 
-Bonnetaz is built partially above ground and partially below. The surface city contains the administrative towers, trading halls, and residences of the ruling elite. The undercity—far more extensive—houses salt-processing facilities, cisterns, storage vaults, and the entrances to the slave tunnels that radiate outward beneath the Flats.
+Bonnetaz is built partly above ground and partly below. The surface city contains the administrative towers, the trading halls, and the residences of the ruling elite. The undercity is far larger. It houses salt-processing facilities, cisterns, storage vaults, and the entrances to the slave tunnels that run outward beneath the Flats.
 
-Architecture here follows Kuzagt aesthetics: angular, asymmetrical, with sharp edges and narrow windows. Buildings are constructed from salt-brick reinforced with bone (animal and human alike) and sealed with a resinous lacquer that prevents moisture damage. The older structures have developed a yellowish patina; the newest gleam white.
+Kuzagt buildings are angular and asymmetrical, with sharp edges and narrow windows. They are made of salt-brick reinforced with animal and human bone, then sealed with a resinous lacquer that keeps out moisture. The lacquered walls yellow with age, so the oldest buildings are easy to tell from the newest, which are still gleaming white.
 
-The city lacks walls. The Kuzagt consider fortification unnecessary—the Flats themselves are defense enough. Any army crossing the salt would lose more soldiers to exposure than combat.
+The city has no walls. The Kuzagt consider the Flats defense enough, since any army crossing the salt would lose more soldiers to exposure than to combat.
 
-#### Population
+### Population
 
-Approximately twelve thousand Kuzagt dwell in Bonnetaz proper, organized into an oligarchical council of thirteen. Each council seat is hereditary within certain bloodlines, with internal succession determined by assassination, ritual combat, or occasionally democratic vote depending on the family's traditions.
+Approximately twelve thousand Kuzagt live in Bonnetaz proper, ruled by an oligarchical council of thirteen. Each council seat is hereditary within certain bloodlines. Each family settles its own succession by its own tradition, usually assassination or ritual combat and occasionally a vote.
 
-Rank is displayed through skull ornamentation. Common Kuzagt leave their distinctive cheekbone protrusions unadorned. Minor nobility embed small gems—garnets, amber, jade. Council members and their immediate families wear diamonds, sapphires, or rubies, sometimes multiple stones arranged in patterns that denote specific lineages.
+The Kuzagt display rank on their skulls. Commoners leave the bony protrusions on their cheekbones unadorned. Minor nobles embed small gems such as garnets, amber, or jade. Council members and their immediate families wear diamonds, sapphires, or rubies, sometimes several stones arranged in a pattern that identifies their lineage.
 
-The human population within the city proper is difficult to count. Perhaps three thousand work as domestic servants, skilled laborers, or specialized craftspeople—those whose talents make them too valuable for the camps. Their status falls somewhere between slave and citizen, permitted certain freedoms but never permitted to leave.
+The human population within the city is difficult to count. Perhaps three thousand work as domestic servants, skilled laborers, or specialized craftspeople, because their talents make them too valuable for the camps. Their status falls somewhere between slave and citizen. They have certain freedoms, but they are never permitted to leave.
 
-#### The Camps
+### The camps
 
-Outside the city, the slave camps stretch across the Flats in a network of underground warrens connected by tunnels. Conservative estimates place the enslaved population at forty thousand, though the Kuzagt don't share precise figures. The camps serve multiple purposes:
+Outside the city, the slave camps stretch across the Flats in a network of underground warrens connected by tunnels. Conservative estimates place the enslaved population at forty thousand, though the Kuzagt don't share precise figures.
 
-**Salt Extraction**: The primary industry. Slaves excavate salt deposits, process them into various grades, and package them for export. Work shifts follow the seasons—surface work at night during summer, daytime during winter.
+Most of the slaves work in salt extraction, the primary industry. They excavate the deposits, process the salt into various grades, and package it for export. Shifts on the surface follow the seasons, at night during summer and in daytime during winter.
 
-**Infrastructure Maintenance**: The tunnel network requires constant expansion and repair. Cave-ins are common. Workers who survive a collapse are considered lucky, not injured.
+Others expand and repair the tunnels, which need constant work. Cave-ins are common. A worker who survives one is considered lucky, whatever his injuries.
 
-**Specialized Production**: Some camps focus on specific products—particular salt grades, bone processing, or the creation of goods from human materials. Kuzagt leather workers are renowned for their craftsmanship. They do not advertise their primary material.
+Some camps specialize in a particular grade of salt, in bone processing, or in goods made from human materials. Kuzagt leather workers are known for their craftsmanship. They do not advertise that their main material is human skin.
 
-Escape from the camps is theoretically possible but practically suicidal. The Flats offer no shelter, no water, and no direction. Those who flee typically die within days. The Kuzagt recover what remains and put the bones to use.
+Escape is possible, but it is close to suicide. The Flats offer no shelter, no water, and no landmarks to steer by, and those who flee typically die within days. The Kuzagt recover the bodies and put the bones to use.
 
-#### Trade and the Ivory Hand
+### Trade and the Ivory Hand
 
-Bonnetaz does not participate directly in slave acquisition—the Kuzagt consider such work beneath them. Instead, they purchase slaves through intermediaries, primarily the Ivory Hand merchant network. This organization maintains permanent representatives in the city, handling the logistics of human trafficking while the Kuzagt focus on "productive employment."
+The Kuzagt consider capturing slaves beneath them, so they buy through intermediaries, primarily the Ivory Hand merchant network. The Hand keeps permanent representatives in the city to handle the logistics of the trade. This leaves the Kuzagt free for what they call "productive employment."
 
-The Ivory Hand connection extends beyond mere commerce. Several Bonnetaz merchants hold membership in the organization, participating in its darker activities—including the supply of sacrificial subjects for Deoric rituals. The Kuzagt officially disapprove of Deoric magic but accept payment for "specialized inventory" without asking questions.
+Several Bonnetaz merchants are themselves members of the Ivory Hand and take part in its darker business, including the supply of sacrificial subjects for Deoric rituals. The Kuzagt officially disapprove of Deoric magic, but they accept payment for "specialized inventory" without asking questions.
 
-Other exports include processed salt (various grades), bone crafts, and certain alchemical compounds produced from the Flats' unique mineral deposits. Imports focus on food, water, metal goods, and luxury items for the elite.
+The city's other exports are processed salt in various grades, bone crafts, and certain alchemical compounds made from the Flats' unusual mineral deposits. It imports food, water, metal goods, and luxuries for the elite.
 
-#### Governance
+### Governance
 
-The Council of Thirteen meets in the Pale Spire, the tallest structure in Bonnetaz. Sessions are closed to non-Kuzagt, and decisions are announced rather than debated publicly. The council handles external relations, major resource allocation, and disputes between bloodlines.
+The Council of Thirteen meets in the Pale Spire, the tallest structure in Bonnetaz. Sessions are closed to non-Kuzagt, and the council announces its decisions without any public debate. It handles external relations, major resource allocation, and disputes between bloodlines.
 
-Day-to-day administration falls to appointed overseers, each responsible for specific aspects of city function: salt production, camp management, trade, water distribution, and so forth. These positions are held by Kuzagt of middling status, ambitious enough to work hard but not powerful enough to threaten the council.
+Day-to-day administration falls to appointed overseers, each responsible for one part of the city's work, such as salt production, camp management, trade, or water distribution. The council gives these posts to Kuzagt of middling status, who are ambitious enough to work hard but not powerful enough to threaten it.
 
-The council's current composition has remained stable for nearly a century—unusual by historical standards. Some attribute this to the current prosperity; others whisper that the eldest members have found ways to extend their already considerable lifespans.
+The council's membership has been stable for nearly a century, which is unusual by historical standards. Some Kuzagt credit the current prosperity. Others whisper that the eldest members have found ways to extend their already considerable lifespans.
 
-#### Relations with Neighbors
+### Relations with neighbors
 
-**Ethadia**: The nearest significant power. Ethadian merchants trade with Bonnetaz, carrying salt and bone-goods to markets across the Gindrik Sea. This relationship is profitable for both parties and maintained through careful diplomatic neutrality. The Ethadians know what happens in the camps. They do not discuss it.
+Ethadia is the nearest significant power. Its merchants carry salt and bone goods from Bonnetaz to markets across the Gindrik Sea, a trade that profits both sides, and its diplomats stay carefully neutral to protect it. The Ethadians know what happens in the camps and do not discuss it.
 
-**Gorath**: The Kuzagt view Gorath's slave trade with contempt—clumsy, brutal, and wasteful. They consider their own practices more refined, their treatment of slaves more "efficient." Gorath considers Bonnetaz too distant and too entrenched to conquer profitably. The two powers ignore each other.
+The Kuzagt view Gorath's slave trade with contempt, as clumsy, brutal, and wasteful, and call their own treatment of slaves more "efficient." Gorath considers Bonnetaz too distant and too entrenched to conquer profitably. The two powers ignore each other.
 
-**The Free Isles**: Occasional trading partners, though the Isles' populations include many escaped slaves. Bonnetaz merchants visiting the Isles do not discuss their city's economy.
+The Free Isles trade with Bonnetaz occasionally. Many people there are escaped slaves, so Bonnetaz merchants visiting the Isles do not discuss their city's economy.
 
-#### What Outsiders Experience
+### What outsiders experience
 
-Visitors to Bonnetaz are rare and carefully managed. Those with legitimate trade purposes are housed in designated quarters near the harbor, permitted access to trading halls and select entertainment venues, and prohibited from approaching the camps or residential districts.
+Visitors to Bonnetaz are rare and carefully managed. Those with legitimate trade purposes are housed in designated quarters near the harbor. They may enter the trading halls and select entertainment venues, but the camps and residential districts are forbidden to them.
 
-The Kuzagt present a face of sophisticated commerce. Transactions are conducted with formal courtesy. Contracts are honored precisely. Violence is reserved for those who violate the rules.
+The Kuzagt treat their guests with formal courtesy and honor contracts precisely. They reserve violence for those who break the rules.
 
-Most visitors leave with valuable goods and a vague sense of unease they cannot articulate. The city is too clean, too quiet, too orderly. The Kuzagt smile with their thin lips while their dark eyes assess each guest's potential value.
+Most visitors leave with valuable goods and a sense of unease. The city is very clean, very quiet, and very orderly, and their thin-lipped, dark-eyed hosts smile while judging what each guest would be worth.
 
 Some visitors never leave at all. The Kuzagt do not discuss these disappearances.
-
----

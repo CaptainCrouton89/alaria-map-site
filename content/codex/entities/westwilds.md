@@ -2,7 +2,7 @@
 id: "981"
 name: "Westwilds"
 entityType: region
-blurb: "The Westwilds occupy the southwestern corner of Clueanda, forming a transitional zone between the frozen Northlands and the maritime regions to the south."
+blurb: "The dry southwestern corner of Clueanda, where the frozen Northlands give way to scrubland. Six orc states share its great forest, and the Twaan keep outsiders out of the northeast."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/981/banner.webp
 coordinates: [93, 127]
 zoomLevel: 1
@@ -20,142 +20,86 @@ review:
 ---
 ### Geography
 
-The Westwilds occupy the southwestern corner of Clueanda, forming a transitional zone between the frozen Northlands and the maritime regions to the south. This is the southern coast of Clueanda, stretching from Tarkhon in the east to the waters overlooking the Western Isles in the west.
+The Westwilds are the southwestern corner of Clueanda, where the frozen Northlands give way to the milder coast. In the north the tundra thins into arid scrubland. To the southeast the region meets Tarkhon along a border that includes some desert coastline. From there its shore runs west along the open ocean, within sight of the Western Isles.
 
-#### Boundaries and Position
-
-- **North**: Transitions into the Northlands; the frozen tundra gradually gives way to arid scrubland
-- **East**: Meets Tarkhon territory; some desert coastline marks this transition
-- **South**: Faces the open ocean, with the Western Isles visible offshore
-- **West**: Reaches the coast overlooking the Western Isles
-
-#### Terrain
-
-The Westwilds have a yellowish-green hue suggesting dry steppe or scrubland. The region is less fertile than the Middle Sea lands but more hospitable than the frozen north—a rugged zone of hardy grasses, wind-worn rock, and arid soil. While not a true desert, the land is parched and demanding.
-
-#### Climate Transition
-
-The Westwilds represent one of Clueanda's major climate transitions. The frozen winds from the Northlands lose much of their bite here, but the region receives little rainfall. The result is an austere landscape—neither frozen nor verdant, but something in between.
-
-### Political Climate
-
-TODO
-
-### What Makes It Interesting
-
-TODO
-
-### What Will Go Wrong
-
-TODO
-
-#### Shazuihn
-
-An orc state in the interior Westwilds, notable for its extensive forests and proximity to dangerous geothermal features.
-
-##### The Plains Beyond
-
-North of the Shazuihn Forest lie open plains marked by violent magical phenomena.
-
-###### The Scorches
-
-Northeast of Dragon Spout lies the Scorches, a region of hotsprings and geysers where geothermal activity creates a landscape of bubbling mud pots, scalding pools, and steam vents. The heat here is natural rather than magical, but no less deadly.
-
-At the heart of the Scorches is a massive boiling whirlpool where superheated water churns with such violence that it becomes super-aerated, causing anything that enters to lose buoyancy and sink immediately. Gouts of fire erupt from the whirlpool at irregular intervals, and the area is inhabited by steam elementals—creatures born from the intersection of water and fire. The Scorches are extremely dangerous, and few who venture too close to the central whirlpool survive.
-
-#### The Orc States
-
-The southern and western portions of the Westwilds are divided among six major orcish states, each controlling territory in the vast forested region:
-
-- **Glivornax**
-- **Hedroscobb** (northeast of the Plains of Oblivion)
-- **Grieb** (home to the Grieb Lakes and the Griebi people)
-- **Shazuihn** (detailed above)
-- **Tarn** (detailed below)
-- **Uhionai**
-
-These states maintain a loose confederation, cooperating for defense against external threats while fiercely competing for resources and territory within the Westwilds.
-
-##### Tarn
-
-One of the central orcish states in the Westwilds, positioned along the Grand Tolkarsus river system.
+Most of the open country is dry steppe, yellowish-green from a distance, with hardy grasses growing among wind-worn rock. The winds off the Northlands lose much of their bite by the time they arrive, but they bring little rain. The soil is poorer than in the Middle Sea lands, though people can live here far more easily than on the tundra.
 
 #### Mountains Semaphois
 
-West of the Grand Tolkarsus and south of the northern plains rise the Mountains Semaphois. To the mountains' west lies Ichneum, a large forest. North of the range are the mountains of Miphori, the Zhorheim Mountains (marking the northern edge of the forest), and the Hills of the White Terror, which stretch northeast into the Northlands.
+The Mountains Semaphois rise west of the Grand Tolkarsus, the region's great river, and south of the northern plains. The large forest of Ichneum lies on their western side. North of them stand the Mountains of Miphoris and the Zhorheim Mountains, which mark the northern edge of the forest. The Hills of the White Terror continue the high ground northeast into the Northlands.
 
-### Koshasyn
+### The orc states
 
-A small trading settlement in the clearing between Pystinwood and Milrar Forest, Koshasyn (sometimes spelled "Koshasya" on older maps) serves as the primary meeting point between the orc states, the steppe nomads, and the scattered communities of the northern Westwilds. It's not quite a town, not quite a camp—something in between that has persisted for generations without ever quite becoming permanent.
+Six orc states divide the Wildwood, the vast forest of the eastern Westwilds: Glivornax, Hedroscobb, Grieb, Shazuihn, Tarn, and Uhionai. They form a loose confederation and cooperate when an outside enemy threatens them all. The rest of the time they compete fiercely for land and resources, and Glivornax is currently at war with both Hedroscobb and Tarn.
 
-#### Geography
+Hedroscobb lies northeast of the Plains of Oblivion. Grieb holds the Grieb Lakes and is home to the Griebi people. Tarn is one of the central states and sits on the Grand Tolkarsus.
 
-Koshasyn occupies a natural clearing roughly three miles across, bounded by Pystinwood to the north, Milrar Forest to the south, and open grassland transitioning to the Steppe of Aziirn to the east. The clearing exists because of soil conditions—the ground here is rockier and less fertile than the surrounding terrain, unable to support the dense forest growth on either side.
+#### Shazuihn
 
-**The Market Ground**: The center of the clearing, where traders set up temporary stalls and permanent residents maintain a few modest buildings. Nothing is elaborate; everything is built for function over form.
+Shazuihn is the easternmost of the six, a heavily forested state with dangerous ground on its northern border. Beyond the Shazuihn Forest the land opens into plains. Void and fire leylines cross there at a place called Dragon Spout, and flames burst out of the ground without warning.
 
-**The Northern Camp**: A semi-permanent encampment where pystin sap traders from the north gather. During harvest season, dozens of sap-tappers congregate here to sell their product.
+#### The Scorches
 
-**The Steppe Gate**: The eastern edge of the clearing, where the grassland begins and steppe nomads make camp when visiting to trade. A few carved posts mark the traditional boundary.
+The Scorches lie northeast of Dragon Spout. This is a region of hot springs and geysers, with scalding pools and bubbling mud pots between the steam vents. The heat is natural, unlike the fire at Dragon Spout, and it kills just as easily.
 
-#### Function
+At the center is a huge boiling whirlpool. The water churns so violently that it fills with air and can no longer hold anything up, so whatever enters it sinks at once. Gouts of fire erupt from the whirlpool at irregular intervals. Steam elementals, creatures born where water and fire meet, live all around it. Few people who go near the whirlpool survive.
 
-Koshasyn exists because everyone needs it and no one wants to control it:
+### Koshasya
 
-**Neutral Ground**: Like Telwood to the south, Koshasyn is recognized as neutral territory. The orc states don't claim it; the northern communities don't fortify it; the steppe nomads don't raid it. Violence here is punished by exclusion—anyone who causes trouble is banned from trading.
+Koshasya is a small trading settlement in the clearing between Pystinwood and Milrar Forest. Some maps spell it "Koshasyn." Orc traders, steppe nomads, and people from the scattered communities of the northern Westwilds all come here to meet each other. It is larger than a camp and smaller than a town, and it has lasted that way for generations.
 
-**Trade Hub**: The settlement handles exchange between wildly different economies. Pystin sap goes east; steppe horses go west; orcish metalwork goes everywhere; information flows in all directions. The clearing sees more cultural exchange in a week than most regions see in a year.
+The clearing is roughly three miles across. Pystinwood borders it on the north and Milrar Forest on the south, and to the east it opens onto the grassland of the Steppe of Aziirn. The ground is rockier and less fertile than the land around it, which is why the forest never closed over it.
 
-**Information Market**: Beyond physical goods, Koshasyn trades in knowledge. News from the orc states, rumors from the steppe, reports from the northern forests—travelers share information here, and those who pay attention can learn the state of the entire region.
+Traders set up their stalls on the market ground at the center, among a few plain buildings kept by the permanent residents. The northern camp is a semi-permanent encampment for people selling pystin sap, a mild narcotic tapped from the trees of Pystinwood. Dozens of sap-tappers gather there in the harvest season. Visiting nomads camp at the Steppe Gate on the eastern edge, where a few carved posts mark the traditional boundary.
 
-#### Population
+#### Neutral ground
 
-Perhaps two hundred people live in Koshasyn year-round, maintaining the market ground, running the few permanent establishments, and facilitating trade. During peak seasons—spring and autumn—the population can swell to over a thousand as traders arrive from all directions.
+Koshasya is recognized as neutral territory, as Telwood is to the south. The orc states don't claim it, the northern communities don't fortify it, and the nomads don't raid it, because all of them need somewhere to trade. Anyone who causes trouble here is banned from trading.
 
-**The Permanent Residents**: A mix of outcasts, entrepreneurs, and people who simply prefer neutrality to belonging. They maintain the settlement's infrastructure and enforce its rules.
+Pystin sap goes east from Koshasya and steppe horses go west, while orcish metalwork sells in every direction. Travelers also trade news from the orc states, the steppe, and the northern forests. Someone who spends time listening in the market can learn the state of the whole region. A party crossing the eastern Westwilds can rest here, buy supplies, and hire a guide.
 
-**The Seasonal Visitors**: Traders, herders, diplomats, and the simply curious who pass through regularly but don't stay. Some families have visited Koshasyn every year for generations.
+#### Residents and visitors
 
-#### Why It Matters
+Perhaps two hundred people live in Koshasya all year. They are a mix of outcasts, entrepreneurs, and people who would rather not belong to any of the neighboring powers. They run the few permanent businesses, maintain the market ground, and enforce the settlement's rules.
 
-Koshasyn is a node in the regional network—a place where connections are made, deals are struck, and news travels. Its neutrality makes it valuable; its persistence makes it reliable. For players traversing the eastern Westwilds, Koshasyn offers supplies, information, guides, and a temporary respite from the wilderness's challenges.
+In spring and autumn the population can pass a thousand. The visitors are mostly traders and herders, along with diplomats and some who are only curious. Some families have come every year for generations.
 
 ### Laeire
 
-A city-state in the Westwilds.
-
-TODO
+Laeire is a city-state in the Westwilds.
 
 ### Seyiki
 
-The Seyiki, a distributed nation of dragonfly-riding gnomes, hold the Chakatann pillars in the southwestern Piktiniti Desert and sell their crystal, chitin, and locust-flour out through the port of Jüt; their people, society, and the desert itself are covered in their own entries (Seyiki, Piktiniti Desert).
+The Seyiki are a nation of dragonfly-riding gnomes, spread among the Chakatann pillars in the southwestern Piktiniti Desert. They sell crystal, chitin, and locust-flour through the port of Jüt.
 
 ### Twaan Forests
 
-The Twaan Forests are a sprawling woodland complex in the northeastern Westwilds, bounded by the Kharvorn Mountains to the east and the arid scrublands to the west and south. Three distinct forests make up this region—Turxis Golathi in the north, Sorix Melar in the west, and Zlyverth Korn in the center—though locals and the Twaan themselves treat them as one continuous territory.
+The Twaan Forests cover the northeastern Westwilds, with the Kharvorn Mountains to the east and arid scrubland to the west and south. There are three of them: Turxis Golathi in the north, Sorix Melar in the west, and Zlyverth Korn in the center. The Twaan and their neighbors treat all three as one territory.
 
-This is Twaan land. The large, bitter skaag-relatives have claimed these forests as their own, and they do not welcome outsiders. Their sprawling burrow-settlements honeycomb the ground beneath the trees, housing extended families in warrens that can stretch for miles. Above ground, the forest appears wild and trackless. Below, it's a civilization.
+The Twaan are relatives of the skaag, larger and far less friendly, and they do not welcome outsiders. They live in extended families in burrow-settlements under the trees, and a single warren can stretch for miles. A traveler on the surface sees only wild forest without a trail.
 
-#### Why They Came Here
+#### Why they came here
 
-The Twaan speak of a betrayal. The details vary by clan, but the shape of the story remains: they once lived elsewhere, among other peoples, and were driven out. Some say humans broke treaties. Others blame elves, or orcs, or simply "the world." Whatever the truth, the Twaan retreated to these forests generations ago because no one else wanted them.
+The Twaan once lived elsewhere, among other peoples, and were driven out. Every clan tells of this as a betrayal, but the clans disagree about who was to blame. Some clans say humans broke their treaties. Others accuse the elves, the orcs, or "the world." They retreated to these forests generations ago because nobody else wanted them.
 
-The Westwilds are harsh—arid scrubland with little water and less mercy. But the Earth ley line that runs through this region creates an anomaly: soil rich enough to support dense forest where none should grow. The Twaan found sanctuary in this improbable woodland, and they've defended it ever since.
+Dense forest should not be able to grow in country this dry. An Earth leyline runs through it and enriches the soil, and the Twaan have defended the woodland it feeds ever since they arrived.
 
-Their bitterness runs deep. They trade reluctantly, speak to outsiders rarely, and trust no one who isn't Twaan. Visitors who stumble into their territory are watched, guided out if they're lucky, and simply vanish if they're not. The Twaan remember what happened last time they trusted outsiders.
+They still expect to be betrayed again. They rarely speak to outsiders, trade with them reluctantly, and trust nobody who isn't Twaan. Anyone who wanders into their territory is watched. The lucky ones are guided out, and the others are never seen again.
 
-#### Relations with Neighbors
+#### Relations with neighbors
 
-**Gymlstik Goblins**: The goblin-controlled mountains to the east are a constant low-grade threat. Goblin raiders probe Twaan territory regularly, and Cirthikin hunting parties sometimes venture into the forest edges. The Twaan and goblins have fought skirmishes for generations, neither side able to gain a decisive advantage. The Burning Corridor helps—goblins don't handle fire well.
+Goblins hold the Gymlstik mountains to the east, and their raiders probe Twaan territory regularly. Hunting parties of Cirthikin, the large burrowing mantis-folk who share those mountains, sometimes enter the edges of the forest. The Twaan and the goblins have skirmished for generations without either side gaining a decisive advantage. The Twaan are helped by the Burning Corridor, a strip of living fire-trees in Zlyverth Korn, because goblins cope badly with fire.
 
-**Orc States**: The orcish nations to the south and west view the Twaan Forests with a mixture of frustration and grudging respect. Several orc states have tried to claim the fire-wood trade; all have failed. An uneasy understanding exists: the Twaan don't expand, the orcs don't invade, and both sides pretend the other doesn't exist.
+The orc states to the south and west regard the Twaan with frustration and some grudging respect. The Twaan sell the timber of the fire-trees, called fire-wood, and several orc states have tried to take over that trade. All of them failed. Now the Twaan don't expand, the orcs don't invade, and each side acts as if the other weren't there.
 
-**Everyone Else**: The Twaan don't distinguish much between humans, elves, dwarves, or anyone else. They're all outsiders. They all betrayed the Twaan (or would, given the chance). Trade happens at the forest's edge, briefly, with weapons visible. That's as friendly as it gets.
+The Twaan make little distinction between humans, elves, dwarves, and anyone else. In their view every outsider has betrayed them or would if given the chance. They trade briefly at the forest's edge and keep their weapons in view.
 
-#### What Travelers Should Know
+#### Advice for travelers
 
-- Don't enter the forest without permission. The Twaan will know you're there.
-- Don't cut any trees. Not even dead ones. Not even branches.
-- Don't approach burrow entrances. You won't see them until you're standing on one, and then you'll have a dozen angry Twaan explaining your mistake.
-- If you're escorted out, go. The alternative is not being escorted out.
-- Fire-wood can be purchased at the western edge of Sorix Melar, if you have enough gold and enough patience. The Twaan will make you wait. It's a test.
+Don't enter the forest without permission, because the Twaan will know you are there. Don't cut any wood, including dead trees and single branches. Watch for burrow entrances, which are almost impossible to see until you are standing on one and a dozen angry Twaan have come out to tell you so. If the Twaan offer to escort you out, go with them. They may not let you leave otherwise.
+
+Fire-wood is sold at the western edge of Sorix Melar to buyers with enough gold. The Twaan will make you wait for it, to test your patience.
+
+<!-- author-notes -->
+- Prose pass, facts changed to match the map and member pages. (1) The trading settlement is now spelled Koshasya, as on the map, its own pin, milrar-forest.md and pystinwood.md. This page used to call it "Koshasyn" and give "Koshasya" as the older spelling. (2) "Miphori" is now the Mountains of Miphoris, as on the map and its own page. (3) Tarkhon is to the southeast, matching this page's own borders edge and the map; the prose said east. (4) The six orc states are in the Wildwood in the eastern Westwilds, per wildwood.md and their pins; the prose said the southern and western Westwilds.
+- Removed three empty headings that held only "TODO": Political Climate, What Makes It Interesting, What Will Go Wrong. Laeire has no page, no pin and no lore beyond being a city-state here.

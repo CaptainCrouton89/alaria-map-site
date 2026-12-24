@@ -2,7 +2,7 @@
 id: "1661"
 name: "Ponoigari"
 entityType: city
-blurb: "Ponoigari is the capital of Kadroka and one of the most unusual cities in Aboyinzu."
+blurb: "The capital of Kadroka, built around and into the petrified body of its ruler, the dragon Melekas."
 coordinates: [276, 503]
 zoomLevel: 4
 tags: ["city", "capital", "settlement"]
@@ -13,80 +13,64 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-human" }
   - { rel: culture, kind: inhabitedBy, target: "race-naga" }
 ---
-Ponoigari is the capital of Kadroka and one of the most unusual cities in Aboyinzu. It is built around, upon, and into the petrified body of the dragon Melekas, who has ruled from this spot for nearly eight hundred years—unable to move, unable to leave, unable to do anything except think, speak, and occasionally breathe fire.
+Ponoigari is the capital of Kadroka, built around, upon, and into the petrified body of its ruler, the dragon Melekas. Melekas has ruled from this spot for nearly eight hundred years, ever since contact with the Agony Stones began turning the dragon's body to stone. Only the head, neck, and one foreleg still move. The dragon cannot leave, but it can think, speak, and breathe fire. It is known as the Stillbound.
 
-#### Layout
+### Layout
 
-The city radiates outward from the dragon's immobile form in roughly concentric rings:
+The city spreads outward from the dragon in roughly concentric rings. At the center is the Dragon District, which is the dragon's body itself and the palace complex built into it. The government offices, the treasury, and the quarters of the dragon's closest servants are here. Access is restricted, and an elite guard called the Stillwatch controls the entrances.
 
-**The Dragon District**: The innermost area, comprising the dragon's body itself and the palace complex built into it. Government functions, the treasury, and the quarters of the dragon's closest servants occupy this zone. Access is restricted and heavily guarded by the Stillwatch.
+Around it lies the Inner City, a wealthy residential area where the naga advisors and prominent human families have their homes near the major temples. Streets are well maintained, patrols are frequent, and the dragon looms over everything.
 
-**The Inner City**: Wealthy residential areas, major temples, the homes of naga advisors and prominent human families. Streets are well-maintained, patrols are frequent, and the dragon's presence looms—literally—over everything.
+Most of Ponoigari's people live and work in the next ring, the Middle City, among markets, craftsmen's quarters, and ordinary houses. It is a busy place where people watch what they say, because the dragon's informants are everywhere.
 
-**The Middle City**: Markets, craftsmen's quarters, ordinary residences. This is where most of Ponoigari's population lives and works. The atmosphere is busy but watchful; the dragon's informants are everywhere.
+The Outer City holds the poorer districts, the warehouses, and the camps of seasonal workers and recent arrivals. It is less orderly and less safe than the inner rings, and the informants pay it less attention.
 
-**The Outer City**: Poorer districts, warehouses, the camps of seasonal workers and recent arrivals. Less orderly, less safe, but also less scrutinized.
+Beyond the walls are the Approaches, where roads lead out to the surrounding savanna past fortifications built against Tytheri raids. No orc band has seriously threatened Ponoigari in generations, because a direct assault would have to cross ground the dragon can burn.
 
-**The Approaches**: Beyond the walls, roads lead to the surrounding savanna. Fortifications protect against Tytheri raids, though no orc band has seriously threatened Ponoigari in generations—the dragon's fire makes direct assault suicidal.
+### The Palace of the Stillbound
 
-#### The Palace of the Stillbound
+Melekas measures several hundred feet from snout to tail, and the petrified part of that body is the foundation of the palace. Builders have worked the immobile limbs and torso into the architecture over eight centuries of continuous renovation. Audience chambers are carved between the frozen legs, administrative offices stand on the great stone back, and gardens grow in the shadow of the petrified wings.
 
-The heart of Ponoigari is the dragon's body.
+The head, neck, and living foreleg occupy the central courtyard. The throne room is simply the space before Melekas's face. Petitioners approach across stone scales, watched by an eye the size of a wagon wheel, and speak their business while the dragon's breath warms the air.
 
-Melekas's petrified form—several hundred feet from snout to tail—serves as the foundation for the palace complex. The dragon's immobile limbs and torso have been incorporated into the architecture over centuries: audience chambers carved between frozen legs, administrative offices built upon the great stone back, gardens planted in the shadow of wings that will never spread again.
+Heat from the living parts of the dragon is channeled through the palace to warm it in cooler weather. Drainage systems redirect the occasional gout of flame, since Melekas still sneezes sometimes.
 
-The living portions of the dragon—head, neck, and one foreleg—occupy the palace's central courtyard. The throne room is simply the space before Melekas's face. Petitioners approach across stone scales, watched by an eye the size of a wagon wheel, and speak their business while the dragon's breath warms the air.
+### Population
 
-Heat radiating from the still-living portions of Melekas is channeled through the palace, warming the complex in cooler weather. Drainage systems redirect the occasional gout of flame (Melekas still sneezes, sometimes). The palace has adapted to its unique occupant over eight centuries of continuous renovation.
+Ponoigari is the largest city in Kadroka. Estimates of its population range from 30,000 to 50,000, and the number swells during the dry season when herders and traders come to the capital.
 
-#### Population
+Humans form the majority, and they work as farmers, merchants, craftspeople, and soldiers. Naga hold a disproportionate share of the positions of power. Their people's ancient connection to dragons gives them privileged access to Melekas, and many naga families have served the Stillbound for generations. Human resentment of this arrangement is a constant undercurrent in city politics.
 
-Ponoigari is the largest city in Kadroka, though exact population figures are uncertain. Estimates range from 30,000 to 50,000, swelling during the dry season when herders and traders come to the capital.
+Kadroka's position on the mountain trade routes also brings small populations of elves, dwarves, and other peoples, who pass through or settle for a time.
 
-**Humans** form the majority. Farmers, merchants, craftspeople, soldiers—the ordinary population of any thriving city.
+### Governance
 
-**Naga** are disproportionately represented in positions of power. Their ancient connection to dragons gives them privileged access to Melekas, and many naga families have served the Stillbound for generations. Human resentment of this arrangement is a constant undercurrent in city politics.
+All authority in Ponoigari comes from Melekas, who stays out of day-to-day administration. Eight centuries have taught the dragon patience, and human affairs move too quickly for its constant attention. Melekas sets broad policy, adjudicates major disputes, and maintains an extensive network of informants who report on anything significant.
 
-**Others**: Small populations of elves, dwarves, and other peoples pass through or settle temporarily. Kadroka's position on the mountain trade routes brings diverse visitors.
+A council of advisors handles the practical work. Most are naga, though prominent humans sit on it too. The council interprets the dragon's will, manages taxation, oversees the military, and generally keeps the city running. Any advisor who loses the dragon's favor is quickly replaced.
 
-#### Governance
+### The Stillwatch
 
-All power flows from Melekas.
+The Stillwatch is the city's elite guard and serves the dragon directly. Its members are extensively vetted before they are chosen, they are fanatically loyal, and those who betray the dragon are punished with inventive cruelty. They guard the Dragon District, protect the approaches to the palace, and act for Melekas throughout the city.
 
-The dragon does not involve itself in day-to-day administration—eight centuries have taught patience, and human affairs move too quickly for constant draconic attention. Instead, Melekas sets broad policy, adjudicates major disputes, and maintains an extensive network of informants who report on anything significant.
+In combat, the Stillwatch trains to coordinate with the dragon's fire. They know exactly how far Melekas can reach, how to herd enemies into that range, and where to shelter while flame washes over their own positions. Anyone attacking Ponoigari has to fight the guards and the dragon at the same time, and the dragon cannot be flanked and does not miss.
 
-Practical governance is handled by a council of advisors, heavily weighted toward naga but including prominent humans. The council interprets the dragon's will, manages taxation, oversees the military, and generally keeps the city running. Their authority derives entirely from Melekas; any advisor who loses the dragon's favor is quickly replaced.
+### Economy
 
-#### The Stillwatch
+The city sits where the route from the Dalizi Confederation, east over the mountains, meets the route from the forest territories to the north. The Tytheri blockade closes the sea to Kadroka, so its trade moves overland, and goods keep flowing through the capital.
 
-The city's elite guard serves the dragon directly. Stillwatch members are fanatically loyal—selection involves extensive vetting, and betrayal is punished with creative severity. They guard the Dragon District, protect the approaches to the palace, and serve as Melekas's eyes and hands throughout the city.
+Government salaries, military pay, and the dragon's household expenses put a great deal of money into the local economy. The city's artisans are known for Kadrokan leatherwork and metalwork, which they sell both at home and for export.
 
-In combat, the Stillwatch trains to coordinate with the dragon's fire. They know exactly how far Melekas can reach, exactly how to herd enemies into the kill zone, exactly how to shelter while flame washes over their positions. Attacking Ponoigari means facing soldiers who fight alongside a weapon that cannot be flanked and does not miss.
+A smaller trade comes from travelers who want to see the Stillbound. Melekas is one of the only paralyzed dragons in the known world, and visitors can come close to it for a fee, which no one would try with a dragon that can fly.
 
-#### Economy
+### Daily life
 
-Ponoigari thrives on:
+Most residents have never spoken to Melekas and never will, but everyone knows the dragon is listening through its informants. Major dissent is rare and minor grumbling is constant. People learn which topics are safe, what criticism will be tolerated, and what ambitions will draw unwanted attention.
 
-**Trade**: The city sits at the intersection of routes from the Dalizi Confederation (east, over the mountains) and the forest territories (north). Goods flow through regardless of the Tytheri blockade—just not by sea.
+In return they get genuine security. The Tytheri raids that devastate frontier settlements never reach Ponoigari, crime within the walls is swiftly punished, and the streets are orderly. Many Aboyinzu settlements are chaotic by comparison. The stability costs residents much of their freedom.
 
-**Administration**: Government salaries, military pay, and the dragon's household expenditures inject substantial currency into the local economy.
+### The dragon's condition
 
-**Craftsmanship**: Kadrokan leatherwork and metalwork are renowned. The city's artisans supply both local demand and export markets.
+Everyone in Ponoigari knows the dragon is dying. The petrification that trapped Melekas eight hundred years ago is still spreading, at a rate of inches per decade, and the line where living scale meets dead stone is visibly higher each generation. The dragon's neck moves a little less freely than it did a century ago, and the foreleg responds a little more slowly.
 
-**Dragon Tourism**: A minor but notable industry. Some travelers come simply to see the Stillbound—one of the only paralyzed dragons in the known world, accessible to visitors (for a fee) in a way that mobile dragons never are.
-
-#### Daily Life
-
-Living in Ponoigari means living under the dragon's eye.
-
-Most residents have never spoken to Melekas directly and never will. But everyone knows the dragon is there, always watching, always listening through an army of informants. Major dissent is rare; minor grumbling is constant. People adapt to surveillance—they learn what topics are safe, what criticisms will be tolerated, what ambitions will draw unwanted attention.
-
-The trade-off is genuine security. Tytheri raids that devastate frontier settlements never reach Ponoigari. Crime within the walls is swiftly punished. The streets are orderly. Compared to the chaos of many Aboyinzu settlements, the capital offers stability—at the price of freedom.
-
-#### The Dragon's Condition
-
-Everyone in Ponoigari knows the dragon is dying.
-
-The petrification that trapped Melekas eight hundred years ago continues to spread. Slowly—inches per decade—but visibly. The line where living scale meets dead stone creeps higher each generation. The dragon's neck moves a little less freely than it did a century ago. The one mobile foreleg responds a little more slowly.
-
-Scholars estimate Melekas has four or five centuries before the head goes still. The dragon knows this. The dragon's advisors know this. And everyone wonders what happens to Kadroka when the Stillbound finally becomes the Still.
+Melekas has perhaps four or five centuries before the head goes still. The dragon knows this, and so do its advisors. The council, the Stillwatch, and the city's defense all depend on Melekas, and people across the city wonder what will happen to Kadroka when the dragon can no longer speak.

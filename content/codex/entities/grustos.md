@@ -2,7 +2,7 @@
 id: "1579"
 name: "Grustos"
 entityType: region
-blurb: "A mountainous state in Central Aboyinzu defined by the uneasy coexistence of three very different peoples: the isolationist Kryaaji sun elves of Enuau Kemjallb, the…"
+blurb: "A mountainous state in Central Aboyinzu where humans share the land with isolationist sun elves, blood-mechanist goblins, and giant herders who pass through twice a year."
 coordinates: [285, 420]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -19,64 +19,52 @@ review:
   action: keep
   notes: "Grustos three-faction coexistence (sun elves Enuau Kemjallb, Aciabro goblins, nomadic giant herders) is a strong premise. Capital Cañas as human mediator hub is coherent. Light leyline passing through is a good geographic anchor."
 ---
-A mountainous state in Central Aboyinzu defined by the uneasy coexistence of three very different peoples: the isolationist Kryaaji sun elves of Enuau Kemjallb, the blood-mechanist Aciabro goblins in the high peaks, and the nomadic giant herders who pass through seasonally. The human population—concentrated in the central lowlands around Cañas—has learned to navigate between these powers, profiting where possible and staying out of the way when necessary.
+Grustos is a mountainous state in Central Aboyinzu that four peoples share uneasily. The Kryaaji, isolationist sun elves, keep to their city of Enuau Kemjallb in the west. The Aciabro, goblins who graft machinery into their bodies and run it on their own blood, live in the high peaks. Nomadic giant herders cross the state twice a year with their flocks. Most of the humans live in the central lowlands around Cañas, where they profit from their neighbors when they can and otherwise stay out of their way.
 
-The Light leyline cuts east-west through Grustos, passing directly through Enuau Kemjallb before continuing into Qintas. Whether this explains the sun elves' presence or merely validates their choice of location depends on who you ask.
+Grustos is poor by Aboyinzu standards. The mountains leave little room for farming, the Kryaaji do not share their wealth, and the Aciabro offer nothing for trade except blood-soaked machinery that almost nobody wants. The state's best income comes from the giant migrations, when seasonal trade fairs fill sleepy towns with noisy, crowded markets. The trade disappears again when the giants leave.
 
-Grustos is not wealthy by Aboyinzu standards. The mountains limit agriculture; the sun elves don't share; the goblins trade only in blood-soaked machinery no sane person wants. What prosperity exists comes from the giant herder migrations—seasonal trade fairs that briefly transform sleepy towns into chaotic markets—and from serving as a buffer between the undead horrors of Chaal Nazzerox to the west and the more civilized states to the east.
+Grustos also profits from its position. It lies between the undead empire of Chaal Nazzerox to the west and the more settled states to the east, and serves them as a buffer. If the undead break out, Grustos will be the first of these states to fall, and Qintas is next in line.
 
----
+The Light leyline runs east to west across Grustos. It passes directly through Enuau Kemjallb and continues east into Qintas. The Kryaaji believe it is no coincidence that the leyline runs through their city. They know more about what the leyline does there than they will tell outsiders.
 
-##### Sunwing Peaks
+### Cañas
 
-The western mountain range, named for the magnificent Wysynnbre—golden, luminant eagles that soar among the peaks. These are not ordinary birds. They glow with inner light, live for centuries, and bond with the Kryaaji sun elves through rituals of magical symbiosis.
+Cañas is the capital, built in the center of the state where the Giants' Corridor meets the lowland roads. Somebody had to coordinate between the peoples of Grustos, and the humans took the job. The city is plain and practical, with sturdy buildings and streets wide enough for giants to walk through during the migrations.
 
-The Kryaaji maintain eyries throughout the Sunwing Peaks, tending generations of eagle lineages. Non-elves who venture too deep into eagle territory are not attacked but are watched—and reported. The sun elves know everything that happens in their mountains.
+The ruling council spends most of its effort on keeping everyone calm. Human merchants sit on it, and so do giant clan-speakers when the herds are close enough for them to attend. One chair is reserved for the Kryaaji, who have never sent a delegate, so it is always empty. The Aciabro have no seat and have never asked for one.
 
-The Aciabro goblins also inhabit the Sunwing Peaks, in workshops carved into the rock far from the eagle eyries. The two peoples ignore each other with practiced determination.
+### Sunwing Peaks
 
-##### Giants' Corridor
+The Sunwing Peaks are the western mountain range, named for the Wysynnbre, golden eagles that glow with their own light and live for centuries. The Kryaaji keep eyries throughout the range and have tended the same eagle lineages for generations. Rituals bond an eagle to an elven handler, who can then see through the bird's eyes from far away.
 
-A broad passage between the Sunwing Peaks and the Torulius Mountains, carved by glaciers in some forgotten age. The corridor is the traditional route for nomadic giant herders bringing their flocks between summer and winter pastures.
+Outsiders who go deep into eagle territory are left unharmed, but they are watched and reported. The sun elves know everything that happens in their mountains.
 
-The giants are pastoral, not aggressive—enormous figures tending herds of equally enormous beasts, moving through human lands like ships passing fishing boats. They trade at designated stops, exchanging wool, leather, and exotic meats for manufactured goods they can't produce while nomadic. Then they move on, and the corridor falls quiet until the next migration.
+The Aciabro live in the same range, in workshops carved into the rock a long way from the eyries. Each people knows the other is there and deliberately ignores it.
 
-The corridor towns have adapted. Buildings are reinforced against accidental giant footsteps. Markets include giant-scale stalls. Children learn early to watch the ground for shadows.
+### Giants' Corridor
 
-##### Sobrevire
+The Giants' Corridor is a broad pass that ancient glaciers cut between the Sunwing Peaks and the Torulius Mountains. Giant herders use it to move their flocks between summer and winter pastures. The animals are as enormous as the people tending them. The giants are peaceful and have no quarrel with the humans whose land they cross.
 
-A substantial forest along the eastern border with Qintas, claimed by both states and controlled by neither. The Sobrevire serves as a buffer zone—Grustani woodcutters work the western edges while Qintan vintners harvest from the east, and both sides pretend the middle doesn't exist.
+They stop at designated places to trade wool, leather, and exotic meats for manufactured goods, which they cannot make on the move. Then they go on, and the corridor is quiet until the next migration.
 
-The forest is old, dense, and poorly mapped. Travelers who stray from the main roads report disorientation, lost time, and the sense of being observed. Whether this reflects actual danger or merely the forest's reputation is unclear. Most people stick to the roads.
+The towns along the route are built with giants in mind. Walls are reinforced in case somebody missteps, and the markets have giant-sized stalls. Children are taught early to watch the ground for a giant's shadow.
 
-##### Sopona Fia
+### Sopona Fia
 
-A large lake in the western region, its shores dominated by the gleaming towers of Enuau Kemjallb. The Kryaaji consider the lake sacred—its waters reflect sunlight in patterns they read for omens, and bathing in its depths is part of their religious practice.
+Sopona Fia is a large lake in the west, with the gleaming towers of Enuau Kemjallb on its shore. The lake is sacred to the Kryaaji. They read omens in the patterns of sunlight on its surface, and they bathe in its deep water as part of their worship.
 
-Outsiders are not permitted on the lake. Those who try find their boats mysteriously becalmed, their oars heavy, their progress impossible. The sun elves don't need guards when the lake itself enforces their boundaries.
+Outsiders are forbidden to go out on it. The lake itself stops anyone who tries: the boat is becalmed, the oars grow heavy, and it makes no progress however hard the crew rows. The Kryaaji do not need guards on the water.
 
-##### Cañas
+### Sobrevire
 
-The capital of Grustos, positioned centrally where the Giants' Corridor meets the lowland roads. Cañas exists because someone has to coordinate between the state's disparate populations, and the humans decided it might as well be them.
+The Sobrevire is a large, old forest on the eastern border. Grustos and Qintas both claim it and neither controls it. Grustani woodcutters work the western edge and Qintan vintners harvest the eastern one, and neither state discusses who owns the middle.
 
-The city is practical rather than beautiful—sturdy buildings, wide streets (for giant traffic during migration seasons), and a government focused on keeping everyone calm. The ruling council includes representatives from all major populations: human merchants, giant clan-speakers (when available), and a perpetually empty chair reserved for the Kryaaji, who have never sent a delegate.
+The interior is dense and poorly mapped. Travelers who stray from the main roads come back describing lost hours, confusion about which way they were walking, and a feeling of being watched. Most people stay on the roads.
 
-The Aciabro goblins are not represented. They've never asked to be.
+### Skyloft Castle
 
-##### Skyloft Castle
+Skyloft Castle is a ruined fortress on the Tasah Evikktus river, with collapsed towers and breached walls. It is centuries older than the current political arrangement in Grustos. Parts of it were built to giant scale and parts to human scale, so the two peoples may once have built it together.
 
-A ruined fortress on the Tasah Evikktus river, its towers collapsed and its walls breached. What happened to Skyloft is unclear—the records are incomplete, and the survivors (if any) didn't explain.
+The surviving records of its fall are incomplete, and they include no account from a survivor. Whatever destroyed the castle is still there. Expeditions report unstable masonry, lingering magical effects, and occasionally something moving in the lower levels.
 
-The ruins are old, predating the current political arrangement by centuries. Some architecture suggests giant construction; other elements are clearly human-scale. The fortress may have been built cooperatively, in an era when such things were possible.
-
-Whatever destroyed Skyloft left traces. The ruins are not safe. Expeditions report structural instability, residual magical effects, and—occasionally—things moving in the lower levels. Belén's economy depends on these expeditions. Belén's graveyards receive their failures.
-
----
-
-#### What Makes Grustos Interesting
-
-- **Three peoples, one territory**: Sun elves, blood-goblins, and giant herders share space with humans. The balance is delicate.
-- **The Light leyline**: Passes through Enuau Kemjallb and affects... something. The sun elves know more than they share.
-- **Giant migration seasons**: Twice yearly, the state transforms. Trade booms, then vanishes.
-- **Skyloft's secrets**: Whatever destroyed the castle is still there. Adventurers keep trying to find out what.
-- **Buffer state**: Grustos sits between Chaal Nazzerox's horrors and Qintas's civilization. If the undead break out, Grustos falls first.
+Adventurers keep going in to find out what it is. Nearby Belén lives on the money they spend, and those who die in the ruins are buried in its graveyards.

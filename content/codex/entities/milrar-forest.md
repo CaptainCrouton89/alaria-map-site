@@ -10,48 +10,54 @@ sources: ["all_sections_formatted/Clueanda.md#L4553"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-The central forest of the eastern woodland belt, Milrar sits between Pystinwood to the north and Telwood to the south. Where Pystinwood has its narcotic trees and Telwood its storied history, Milrar is simply old—ancient, dense, and deep in a way that the other forests aren't.
+The central forest of the eastern woodland belt, Milrar sits between Pystinwood to the north and Telwood to the south. It is older and denser than either of them, and people who go in far enough lose track of where they are and how long they have been there. The ruins of Milreun Palace stand deep in its old growth.
 
-#### Geography
+### Geography
 
 Milrar Forest covers roughly 50 miles east to west and 35 miles north to south, making it the largest of the three eastern forests. It lies west of the Steppe of Aziirn, south of Koshasya and Pystinwood, and north of Telwood.
 
-**The Old Growth**: The forest's core is true old growth—trees that have stood for centuries, their canopy so thick that the forest floor exists in perpetual twilight. The understory is a tangle of fallen logs, bracket fungi, and shade-loving plants. Navigation is difficult; getting lost is easy.
+The trees at the forest's core have stood for centuries, and their canopy is so thick that the forest floor stays in twilight all day. Fallen logs, bracket fungi, and shade-loving plants tangle the understory. It is hard to keep to a course here and easy to get lost.
 
-**The Koshasya Edge**: The northern boundary, where Milrar thins into the clearing around Koshasya settlement. This transitional zone shows evidence of past logging and clearing, though the forest has long since reclaimed abandoned fields.
+On its northern boundary, Milrar thins into the clearing around the Koshasya settlement. People once logged and farmed this edge. The forest has long since grown back over the fields they abandoned.
 
-**Ezra's Temptation**: A river that flows through the forest's eastern portion, named for a legendary explorer who followed it seeking the forest's heart and was never seen again. The river eventually flows southeast toward the steppe.
+A river called Ezra's Temptation flows through the eastern part of the forest and then southeast toward the steppe. It is named for a legendary explorer who followed it in search of the forest's heart and was never seen again.
 
-#### Character
+### Getting lost
 
-Milrar Forest has a reputation for swallowing people. Not through any specific danger—no monsters lurk here, no curses operate—but through sheer disorientation. The forest is so uniform, so densely layered, that travelers lose their sense of direction within hours of entering. They wander in circles. They think they're heading east when they're heading west. They emerge weeks later, miles from where they intended, if they emerge at all.
+The danger in Milrar is disorientation. The forest has no monsters and no curse on it, but it is so dense and looks so much the same in every direction that travelers lose their bearings within hours of entering. They wander in circles, or walk west believing they are heading east. Some come out weeks later, miles from where they meant to be. Others never come out.
 
-**The Silence**: Milrar is unnaturally quiet. Sound doesn't carry far through the dense growth, and the usual forest noises—birdsong, animal calls, wind in leaves—seem muted, absorbed by the trees themselves. Travelers report feeling watched by something that never reveals itself.
+The forest is also unnaturally quiet. Sound doesn't carry far through the dense growth, and birdsong, animal calls, and even the wind in the leaves are muted, as if the trees absorbed them. Travelers report feeling watched, though they never see what is watching them.
 
-**Time Distortion**: Some who spend extended periods in Milrar report that time passes strangely. Days feel longer or shorter than they should. Travelers emerge after what felt like two days to find a week has passed, or vice versa. The effect isn't magical in any detectable way—just unsettling.
+Time passes strangely for people who stay long. Days feel longer or shorter than they should. A traveler may come out after what felt like two days to find that a week has passed, or the reverse. Nobody has detected any magic behind the effect.
 
-#### Inhabitants
+### Inhabitants
 
-Milrar has no permanent settlements. The forest doesn't permit them. Attempts to establish camps or outposts have all failed—supplies rot faster than expected, buildings collapse without apparent cause, and residents develop an overwhelming urge to leave.
+Milrar has no permanent settlements. Every attempt to establish a camp or outpost has failed: supplies rot faster than expected, buildings collapse without apparent cause, and the residents develop an overwhelming urge to leave.
 
-**The Foresters**: Hunters and gatherers who work Milrar's edges, harvesting game and forest products without ever penetrating the old growth. They know better.
+The foresters are hunters and gatherers who work Milrar's edges for game and forest products. They never enter the old growth.
 
-**Passage-Seekers**: Occasional travelers who attempt to cross Milrar rather than go around. Some succeed. Most don't try twice.
+Passage-seekers are the occasional travelers who try to cross Milrar rather than go around it. Some succeed. Most don't try twice.
 
-#### Milreun Palace
+### Milreun Palace
 
-Deep in the old growth, where the trees grow thickest and the silence is absolute, stands Milreun Palace—or what remains of it. The palace predates recorded history; no chronicle names its builders or explains its purpose. It simply exists, half-consumed by the forest, its towers wrapped in ancient vines and its halls open to the sky where roofs have collapsed.
+What remains of Milreun Palace stands where the trees grow thickest and the forest is completely silent. The palace predates recorded history, and no chronicle names its builders or explains its purpose. The forest has grown over half of it. Ancient vines wrap its towers, and some of its halls are open to the sky where the roofs have collapsed.
 
-**The Structure**: What survives suggests a palace built for giants, or at least for beings with no regard for human scale. Doorways stand twenty feet tall. Staircases rise at angles too steep for comfortable climbing. The architecture follows no known tradition—the proportions are wrong, the decorative motifs abstract and unsettling.
+The palace seems to have been built for giants, or for other beings much larger than humans. Its doorways stand twenty feet tall, and its staircases are too steep to climb comfortably. The architecture follows no known tradition. Its proportions look wrong to human visitors, who also find the abstract decoration unsettling.
 
-**The Time Effect**: Milreun Palace is the heart of Milrar's time distortion. The forest's strange temporal effects grow stronger the closer one approaches. Those who enter the palace itself report hours that stretch into apparent days, or entire days that compress into moments. Some have emerged from the palace aged years despite spending only a night within its walls. Others emerged younger, though these cases are rare and never by more than a few months.
+#### Time in the palace
 
-**What Remains**: The palace's interior is largely empty—picked clean by centuries of treasure hunters who braved the forest. What couldn't be removed remains: massive stone furniture too heavy to carry, faded murals on crumbling walls, and in the deepest chamber, a throne of black stone facing an empty dais. Something once sat on that dais. Whatever it was, it's long gone.
+Milrar's time distortion is centered on the palace and grows stronger the closer a traveler gets. Inside, hours can stretch into apparent days, and entire days can compress into moments. Some people have spent a single night within the walls and come out years older. A few have come out younger, never by more than a few months.
 
-**The Guardians**: The palace isn't undefended. Those who spend too long in its halls—and "too long" varies unpredictably—attract the attention of shapes that move at the edge of vision, figures that might be shadows or might be something else. They don't attack directly, but those who see them consistently find themselves hopelessly lost when they try to leave, wandering the forest for weeks before emerging.
+#### What remains inside
 
-#### Why It Matters
+Centuries of treasure hunters have picked the interior nearly clean. They left the massive stone furniture, which was too heavy to carry, and the faded murals on the crumbling walls. In the deepest chamber, a throne of black stone faces an empty dais. Something once sat on that dais, and it is long gone.
 
-Milrar Forest is an obstacle that shapes regional geography. Traffic between the northern Westwilds and the orc states to the south routes around the forest, not through it—adding days to journeys but avoiding the very real risk of never arriving at all. The forest's reputation for swallowing people keeps the eastern forest belt largely depopulated despite its proximity to multiple settlements.
+#### The guardians
 
-The existence of Milreun Palace adds another dimension to Milrar's danger. Some believe the palace is the source of the forest's strangeness—that whatever power once resided there infected the land around it. Others believe the palace was built to contain something that still lurks in the forest's depths. Both groups agree on one thing: Milrar Forest is not natural, and Milreun Palace is why.
+People who spend too long in the halls attract the attention of shadowy figures that move at the edge of vision. How long is too long varies unpredictably. The figures don't attack directly, but those who see them consistently become hopelessly lost when they try to leave, and wander the forest for weeks before getting out.
+
+### Effect on the region
+
+Traffic between the northern Westwilds and the orc states to the south goes around Milrar. The detour adds days to the journey, and travelers accept it because those who go through may never arrive. Fear of the forest keeps the eastern forest belt largely depopulated, even though several settlements lie close by.
+
+The palace is the cause of the forest's strangeness, and there are two explanations of how. In one, a power that once resided in the palace infected the land around it. In the other, the palace was built to contain something that still lurks in the depths of the forest.
