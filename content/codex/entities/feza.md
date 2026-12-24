@@ -11,9 +11,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Stubbed: crossroads waystation in southern Iqes interior, routes from Zuko converge here, forest-products transshipment, Qindo founding families vs newer foreign-backed factors; entityType already reconciled to town in frontmatter"
+  notes: "Stubbed: crossroads waystation on Ntando's east coast, sea lane from Zuko meets forest paths here, forest-products transshipment, Qindo founding families vs newer foreign-backed factors; entityType already reconciled to town in frontmatter"
 ---
-Feza is a small crossroads town on the coast of southern Iqes, where the sea lane from Zuko in the east meets the forest paths leading west into Ntando and on to the far coast. It has a market square, a waystation inn, and a handful of trading houses. Most travelers crossing southern Iqes change here between boat and trail, so the town does far more business than its size suggests.
+Feza is a small crossroads town on Ntando's east coast in southern Iqes, where the sea lane from Zuko meets the forest paths leading west across the island. It has a market square, a waystation inn, and a handful of trading houses. Most travelers crossing southern Iqes change here between boat and trail, so the town does far more business than its size suggests.
 
 Local merchants deal mainly in timber, resins, and medicinal plants gathered in the interior, which they ship on to buyers in the coastal cities. The Qindo families who founded Feza still control the waystation trade. Over the past generation, however, agents backed by foreign money have set up in the market square.
 

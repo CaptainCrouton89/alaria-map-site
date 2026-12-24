@@ -13,8 +13,7 @@ abilities: { str: 12, dex: 18, con: 14, int: 6, wis: 14, cha: 8 }
 saves: { dex: 7, wis: 5 }
 skills: { perception: 5, stealth: 7 }
 damageResistances:
-  - "fire"
-  - "bludgeoning, piercing, slashing"
+  - "fire, bludgeoning, piercing, slashing"
 conditionImmunities:
   - "charmed"
   - "frightened"

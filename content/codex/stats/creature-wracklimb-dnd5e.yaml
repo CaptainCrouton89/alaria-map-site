@@ -25,7 +25,7 @@ languages: ["—"]
 cr: 1
 traits:
   - name: "Blind Senses"
-    text: "The Wracklimb is blind at every distance. It locates creatures by the tremor of their movement through tremorsense out to 60 feet. A creature that does not move on its turn cannot be pinpointed by the Wracklimb until it moves again; the Wracklimb has disadvantage on attack rolls against a creature it cannot pinpoint, and may move toward the last point of motion instead."
+    text: "The Wracklimb is blind at every distance. Its tremorsense pinpoints moving creatures on the same ground within 60 feet. For attack rolls, it treats a creature it pinpoints as if it could see it. A creature that does not move on its turn cannot be pinpointed by the Wracklimb until it moves again; the Wracklimb has disadvantage on attack rolls against a creature it cannot pinpoint, and may move toward the last point of motion instead."
   - name: "Made of Wrack"
     text: "When the Wracklimb drops to 0 hit points, it collapses into a scatter of debris and bone. It leaves no body to turn, raise, or salvage beyond ordinary scrap."
 actions:

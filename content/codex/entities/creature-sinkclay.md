@@ -28,7 +28,7 @@ Needlereed lines are often drawn under Sinkclay influence because it can herd pr
 ### Hooks
 *The safe road.* A runner for the smugglers who cross Snakemarsh from the Suki Hills keeps coming back from the same route, each time with a different story about where it went. There is only one route. A Sinkclay keeps moving the channel it follows, and the runner's chart is wrong again before each trip.
 
-*The missing bells.* One marsh family hangs bells on the mooring lines below its tree platform. At dusk the bells now ring from channels where the family has never tied a boat, because mud-currents are dragging the lines toward one new pit every hour. Freeing the lines means breaking the Sinkclay's rhythm and then marking one channel before the next pull starts.
+*The missing bells.* One marsh family hangs bells from the bows of its boats. At dusk a Sinkclay pulled the boats loose from the family's tree platform. Now the bells ring from a different channel each hour as the Sinkclay draws the boats toward one pit after another. To bring them home, someone must break the Sinkclay's rhythm long enough to pole them clear.
 
 *The old flood tally.* An old marsh-dweller keeps an exact tally of flood years and where each family had its platforms. One entry does not fit: a year with no storm that still left a flood scar. A Sinkclay hunt can pull fresh mud to an already dry bowl, and everyone will still call it weather.
 

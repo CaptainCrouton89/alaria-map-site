@@ -39,11 +39,11 @@ The kingdom is well-connected by road. A main route runs east from the capital a
 
 The northern reaches of Sestros give way to true desert—the Red Desert, named for its iron-rich sands that glow crimson at sunset. No one lives here permanently. Shepherds bring flocks to the desert's edges during the brief winter rains, when seasonal grasses sprout, but retreat south when the heat returns.
 
-The ruins of Lurza stand on a headland on the west coast, beside a river mouth. See Shepherds' Stones for details on that cursed place.
+The ruins of Lurza stand on a headland on the west coast, beside a river mouth. The Shailin avoid Lurza because Talressses tells them it is cursed.
 
 ### Glory River
 
-The primary waterway of central Sestros, the Glory River rises in the foothills of the Shepherds' Stones and flows south past Datta Khel and Marai Payan, then west through the kingdom's heartland to Mu. Its banks support the densest settlement in Sestros—a string of ranching towns that depend on the river for water and irrigation. Only flat-bottomed barges can use it, so most goods go by the road beside it.
+The primary waterway of central Sestros, the Glory River rises in the foothills of the Shepherds' Stones and flows south past Datta Khel and Marai Payan, then west through the kingdom's heartland to Mu. Its banks support the densest settlement in Sestros—a string of ranching towns that depend on the river for water and irrigation. The river is too shallow for anything larger than a flat-bottomed barge, so most goods go by the road beside it.
 
 The river's name comes from Shailin religious practice. They believe water that flows through Talressses's chosen land carries his blessing. Drinking from the Glory River is considered auspicious; bathing in it purifies the spirit. Whether Talressses actually blesses the water is debatable. The Shailin don't debate it.
 

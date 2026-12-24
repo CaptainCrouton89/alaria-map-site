@@ -33,7 +33,7 @@ A starving colony attacks living animals. It can strip a penned beast in minutes
 
 ### Hooks
 
-*The bird that knows the storm.* A caravan master will pay well for a tame or trained Coalcrow, because a colony taking flight is the earliest warning of a Brannvald on the burnt-country routes, and comes before the first small fires. Someone in the nearest fire-touched town claims to have a clutch raised by hand from the cinder-drifts, and wants the party to go and fetch more. The caravan master does not know whether the birds are tame, whether they are Coalcrows at all, or what the seller is really after.
+*The bird that knows the storm.* A caravan master will pay well for a tame or trained Coalcrow, because on the burnt-country routes the birds sometimes take flight before the first small fires give a Brannvald away. Someone in the nearest fire-touched town claims to have a clutch raised by hand from the cinder-drifts, and wants the party to go and fetch more. The caravan master does not know whether the birds are tame, whether they are Coalcrows at all, or what the seller is really after.
 
 *Out of season.* Coalcrows have come down to the lowland villages months early and in unnatural numbers. The carrion that should be keeping them in the high burnt country is gone, and the only food left to them is penned livestock with people guarding it. Something has cleared the burnt corridors of their dead. It may be a Brannvald roaming early, or a Corrodewright working a stretch of road that no one travels now.
 
@@ -54,4 +54,4 @@ STATBLOCK: coalcrow-dnd5e-standard.yaml, CR 6, PB +3. HP 84 (13d8+26, flat 26 = 
 
 REWRITE NOTE: the earlier text said the birds "do not fear the fire" and also that they flee a cinder-storm in a panic. The page now separates the two: ordinary and cooling fire does not trouble them (fire resistance in the statblock), an oncoming cinder-storm does. OPEN: "The bird that knows the storm" has no recorded GM answer for whether the hand-raised clutch is real or what the seller wants.
 
-FACTS CHANGED. A Brannvald also sends small fires ahead of it (creature-brannvald), so the birds are the earliest warning and no longer the only one. The statblock used to describe one Medium bird.
+FACTS CHANGED. A Brannvald also sends small fires ahead of it (creature-brannvald), so the birds can give an earlier warning than the fires. The statblock used to describe one Medium bird.
