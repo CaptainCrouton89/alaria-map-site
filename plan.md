@@ -1,0 +1,11 @@
+# Plan for gorath
+- bata-nujo-hills, 70 words: ridge between the Droaz and the Torga; west-side ore goes to the Droaz; slopes near the older mines are bare because rock is broken with fire
+- deserted-hills, 70 words: grass ridge on the Nashua side of Gorath; streams rise only at its foot, so there is no water on top late in the Dry and nobody farms it
+- droaz-river, 150 words: course and towns; log rafts go down, the army takes most of the boats; floods the lower towns every Wet
+- eel-marsh, 45 words: between Blek Run and the Myublin; smoked eel feeds the nearby forts when supply boats are late
+- eidle-falls (painted Eidlefalls), 55 words: on the stream from Pereiro to the Lucenia; bark and jars of lamp oil are carried around it; porters put sand down where a jar breaks
+- ernst-creek, 45 words: joins the Droaz between Biscainho and Carvalhais; logs cut in the Dry wait on the bank until the rains lift them
+- lucenia-river, 160 words: course and towns; how a boat travels up it, stage by stage: sea wind, oars, pilots, oxen
+- sharma-river, 50 words: lowest Torga from Aviz to Ageito; barges go up on the tide
+- torrent-creek, 50 words: steep only between Fresta and Junqueira, slow and reedy below; joins the Myublin above Rabaceira
+- tuktuk-hills, 55 words: grass hills between the Thunder Plains and the forest; herders move cattle there while the Gorger giants and mammoths cross the plains; named for a bird's call
