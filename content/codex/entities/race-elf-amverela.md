@@ -3,7 +3,7 @@ id: "race-elf-amverela"
 name: "Amverela"
 entityType: race
 entityCategory: culture
-blurb: "Most prolific and long-living elves, renowned across Alaria for extraordinary skill, wisdom, and building magnificent utopian cities."
+blurb: "The most numerous and longest-lived elves, known across Alaria for their wisdom, their extraordinary skill, and their magnificent, near-utopian cities."
 aliases: ["High Elf"]
 tags: ["playable"]
 relations:
@@ -17,11 +17,11 @@ review:
   aiWritten: false
   action: keep
 ---
-The Amverela are a people of the elf, not a separate lineage — a community defined by their long-accumulated wisdom and cultural continuity, not by distinct biology. The Amverela are the most prolific and long-living of the elves, and most interactive with the other inhabitants of Alaria. Partially due to their long life times, but especially due to their extreme wisdom, passion, and expertise, the Amverela are some of the longest running ethnic identities among all people on Alaria—having survived numerous cataclysmic events, wars, and famines while remaining relatively culturally intact.
+The Amverela, or high elves, are the most numerous and longest-lived of the elves, and the ones who deal most with Alaria's other inhabitants. They share their ancestry with other elves. What sets them apart is their culture, which has continued with few breaks for so long that each generation inherits a great store of wisdom.
 
-They place a higher value on investing in themselves, their relationships, and their communities. This has led them to building some of the most magnificent cities in Alaria—utopian, by most standards.
+Few peoples in Alaria have kept a single identity for as long. The Amverela have lived through cataclysms, wars, and famines with their culture mostly intact. Their long lives are part of the reason, but they owe more to their wisdom, their passion, and their expertise.
 
-The Amverela can be found across Alaria, and are known for their extraordinary skill in all aspects of life.
+They put a high value on investing in themselves, their relationships, and their communities. This has led them to build some of the most magnificent cities in Alaria, places that most people would call utopian. Amverela live all across Alaria and are known for their extraordinary skill in every part of life.
 
 #### Aspects
 - Centuries of wisdom
