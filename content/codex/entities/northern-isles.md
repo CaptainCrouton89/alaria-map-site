@@ -101,17 +101,9 @@ The central island of the Northern Isles, forever in the shadow of Bzulakar's Ke
 
 No one lives on Potalaptuk who hasn't been permitted by Bzulakar. What that permission requires, and why anyone would seek it, are questions best left unasked.
 
-### Bastard's Keep
-
-TODO
-
 ### Friursus
 
 Friursus is the eastern arm of Aknimchuk. The Iceberg Isles lie across the water to its east.
-
-### Peyolean Peninsula
-
-TODO
 
 <!-- author-notes -->
 - The ocean was spelled Azeros. The map prints Ocean of Azuros.

@@ -56,18 +56,6 @@ The Sand Reach Mountains are an extensive system containing:
 - **White Hills**: Home to the Thrygun orcs
 - **Dnykuul**: Hilly region south of Breia, home to the Cendelle
 
-### Political Climate
-
-TODO
-
-### What Makes It Interesting
-
-TODO
-
-### What Will Go Wrong
-
-TODO
-
 ### Deadman's Lake
 
 A large lake west of the Grognil Mountains, where they meet the northern foothills of the Kilbyurn. Deadman's Lake takes its name from the bodies preserved in its cold, deep water. They sink to the bottom, and some rise again centuries later with their faces still recognizable.

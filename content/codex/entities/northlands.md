@@ -45,18 +45,6 @@ Scattered throughout the Northlands are several Titanwurm mountain ranges—isol
 - Sotori Mountains (south of Wurmling and Jemco, just north of the eastern Krenglelan Range)—composed of the colossal vertebrae of a titanwurm
 - Jemco Mountains
 
-### Political Climate
-
-TODO
-
-### What Makes It Interesting
-
-TODO
-
-### What Will Go Wrong
-
-TODO
-
 #### The Northern Plains
 
 The vast frozen grasslands that stretch between the Titanwurm mountain ranges, on both sides of the Wurmling Mountains and south and east of the Gwyndolsong Mountains. The Beathamuir River cuts horizontally through the entire Northern Plains, one of the few sources of unfrozen water in this frozen realm. The river is massive—wide enough that in some stretches the far bank is barely visible—and fed by glacial melt from the Nysanna Range.
