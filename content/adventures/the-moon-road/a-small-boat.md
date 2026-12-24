@@ -83,7 +83,7 @@ If [[person-dorrum-varnekan|Dorrum]], Haldra or Jorrun waited in Kuloo, they com
 <!-- scene id=small-boat-mountains type=event place=manual-mphdxtwk-r7c9d tag=core must-reach=false -->
 <!-- lead to=small-boat-who-goes-first type=geography via="the river down to Wasoo" -->
 
-[[person-torven-vorekan|Torven]] chose this group for speed. They left [[manual-mphdxfo1-jx9ha|Paktala]] on the night of day 28, and Pasik lends them six mules from Kuloo to the last ford, where the mules are turned round and walk home by themselves. The group reaches Wasoo on day 36, two nights faster than usual.
+[[person-torven-vorekan|Torven]] chose this group for speed. They left [[manual-mphdxfo1-jx9ha|Paktala]] on the night of day 28, and the party meets them in Pasik's barn on day 30. Pasik lends them six mules from Kuloo to the last ford, where the mules are turned round and walk home by themselves. The group reaches Wasoo on day 36, two nights faster than usual.
 
 Do not play the whole march again. Say how strange it is to pass the same places with less fear, and point out one spot the party will remember. Then play one short scene that comes from what they did before. Choose whichever is truest.
 
