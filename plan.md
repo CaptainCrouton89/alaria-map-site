@@ -1,0 +1,25 @@
+- ethreik-river (45): rises at the foot of the Hills to Nowhere, joins the Gravus; last water for buyers bound for Estrellus
+- river-gris (80): from the Winterwood and Shiver Valley to Predatak's lake; Zwaeron sledge on its ice to go round the Hills of the Lost
+- mahandri-river (45): glass on its bed is worn smooth, so people wade in the shallows
+- ulm (70): meteorite island; visitors come by boat up the Gravus from Toli Hural so as not to cross the glass
+- north-passage (45): goblin guides send parties over open slopes a few at a time because Cirthikin feel footsteps
+- eagle-reach (40): eagles feed on what the rocs leave in the glass desert
+- neide-river (50): herds go down it because the shorter track to Javar Somon has no water
+- pelinn-river (45): wild grapes from the burned Mordon vineyards grow on its banks
+- pernedhet-bay (45): herders swim mares and foals to the islets, away from wolves
+- tarlassi-cove (45): calm water, so horses must learn the swell on land at Unueste
+- vergis-river (55): glass dust in the lower river; let the water stand overnight
+- cyrup (45): too shallow for barges, so grain for Tephrakus goes on by wagon from Savdo
+- whiterun (30): white with stone powder; feeds Winter Lake
+- ybing-river (140): course and towns; Anarak bridges it, Ta Minn's riders swim it
+- deepsound (35): deepest lake the dwarves of Argysis measured
+- rothogomos-s-domain (50): the opening the dragon tore above Othyndria, watched from Wisewatch
+- shiver-valley (45): cold air settles on the floor at night, so people camp on the slopes
+- cheyonokos (40): the old dwarf road to the wheat market at Vadif follows it
+- void-lake (45): black slate bed; its outlet is Pashchi's stream
+- hills-of-ablakacci (45): walnut trees planted along the road by the crews of Kudi
+- lazarus-river (80): course and towns; barley boats to Mejingfjord
+- rothiemerchus (45): geese walked to Traduci with tarred feet
+- maw-of-the-north (55): mountains funnel the north wind; trees lean south
+- perintes (40): no mine drains into it, so the priest-smiths of Margia quench in its water
+- browtheil-hills (50): wild horses; Oznak riders and goblins race for the colts
