@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/build-codex.mts && next build",
+    "build": "node scripts/build-codex.mts && node scripts/build-adventures.mts && next build",
     "start": "next start",
     "lint": "eslint",
     "generate-tiles": "tsx scripts/generate-tiles.ts",

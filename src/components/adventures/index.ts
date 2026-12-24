@@ -10,3 +10,5 @@ export { AdventureHero } from './AdventureHero';
 export { AdventureSpecs } from './AdventureSpecs';
 export { AdventureSigil } from './AdventureSigil';
 export { AdventureFeature } from './AdventureFeature';
+export { ChapterList } from './ChapterList';
+export { ChapterNav } from './ChapterNav';

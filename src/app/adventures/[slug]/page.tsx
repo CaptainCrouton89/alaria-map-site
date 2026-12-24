@@ -4,7 +4,7 @@ import type { AtmosphereType, CodexEntry } from '@/types/codex';
 import { atmosRgba, getAtmosphereVisual } from '@/lib/atmosphere';
 import { getAdventureBySlug } from '@/lib/adventures-data';
 import { CodexChrome } from '@/components/codex/CodexChrome';
-import { AdventureBody, AdventureInfobox, AdventureHero, AdventureSpecs } from '@/components/adventures';
+import { AdventureBody, AdventureInfobox, AdventureHero, AdventureSpecs, ChapterList } from '@/components/adventures';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -66,10 +66,11 @@ export default async function AdventurePage({ params }: PageProps) {
 
       <AdventureHero adventure={adv} heroEntry={heroEntry} visual={visual} />
       <AdventureSpecs adventure={adv} visual={visual} />
+      {adv.chapters && adv.chapters.length > 0 && <ChapterList campaign={adv} chapters={adv.chapters} visual={visual} />}
 
       <div className="mx-auto flex max-w-6xl flex-col-reverse gap-10 px-6 py-10 lg:grid lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
         <main className="min-w-0">
-          <AdventureBody adventure={adv} />
+          <AdventureBody adventure={{ content: adv.content, scenes: adv.scenes, visitsResolved: adv.visitsResolved }} />
         </main>
         <aside className="lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain">
           <AdventureInfobox adventure={adv} visual={visual} />

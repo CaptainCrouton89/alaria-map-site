@@ -69,7 +69,7 @@ export function AdventureInfobox({
   adventure,
   visual,
 }: {
-  adventure: Adventure;
+  adventure: Pick<Adventure, 'scenes' | 'visitsResolved' | 'themes' | 'tags' | 'pregens'>;
   visual: AtmosphereVisual;
 }) {
   const accent = atmosRgba(visual, 1);
