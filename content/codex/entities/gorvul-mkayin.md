@@ -16,7 +16,7 @@ The [[melkron-river|Melkron]] flows out of [[1422|Deadman's Lake]] under the wal
 
 ### The sorting yards
 
-Captives and tribute from the north are landed at the city's quays. Living clerks question each captive and write down a trade. Nearly everyone says mason, so the clerk asks to see their hands. Masons, smiths and barge hands are sent where their skill is needed, and most of the others go to dig and haul at the monuments. Grain and cut stone are weighed in the next yard by the same clerks.
+Captives and tribute from the north are landed at the city's quays. Living clerks question each captive and write down a trade. The barges need living steersmen, so anyone who claims to be one is asked to name the bends of a river that they know, in order, and then to name them again backward. People who claim a building trade are sent on to be tested at another town. Smiths go to the smithies, and most of the others go to dig and haul at the monuments. Grain and cut stone are weighed in the next yard by the same clerks.
 
 ### Twenty years
 
