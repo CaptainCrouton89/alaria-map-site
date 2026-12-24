@@ -38,7 +38,7 @@ The Thunder Plains are open country between the Ishnit Jungles to the west and t
 
 #### States of the Innerrim
 
-Qet Yemani holds the west of the basin and is the largest of the five. The Tora Mazîl forest and the western swamps are in its territory. It is home to the Ulvsjael, a wolf-people who have adapted to life deep in the jungle. Da Trang, in the north, is the territory of the Ix'Tyrann, lizard-people known as ferocious killers.
+Qet Yemani holds the west of the basin and is the largest of the five. The Tora Mazîl forest and the western swamps are in its territory. About 3,000 Ulvsjael, a wolf-people, live there in nomadic packs. Each pack has its own leader, and they have no common government. Da Trang, in the north, is the territory of the Ix'Tyrann, lizard-people known as ferocious killers.
 
 New Chimea, in the northeast, is a colony of the empire of Chimea. It holds land on both sides of the Seawatch Mountains, in the jungle and on the Emerald Coast. The empire is at war with Vystrilik, but the colony has given up on that war and is trying to take land from Da Trang instead. Vystrilik lies south of New Chimea on the eastern side of the basin and extends across the Tambrielle Mountains to the coast. Eoga is the southernmost of the five and borders the Cloud Mountains. Misty Marsh is in Eoga, and so is the Drift, where floating mats of plants shift from hour to hour and paths disappear.
 
@@ -114,3 +114,4 @@ Ekadriel was a waystation east of Mount Tolaria, where practitioners rested and 
 - The Green Mountains border the region on the north, not the east.
 - The Innerrim was described as the Godahi basin itself. The basin is its eastern part, and Old Tolaria lies about 400 miles to the northwest (old-tolaria, jungles-of-godahi).
 - The leylines under Mount Tolaria are minor local ones, separate from the great painted lines (mount-tolaria).
+- Settled from Silas's old notes: Qet Yemani is about 3,000 Ulvsjael in nomadic packs that rarely trade. It has no government, towns, farms or timber trade. Do not give it any.

@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Coherent, specific basin description; geography (mountain ring N/SE/SW, river systems per nation) consistent with map and with the 5 nation docs. The five states are described on Innerrim 2857."
 ---
-The Jungles of Godahi fill the eastern basin of the [[2857|Innerrim]], roughly 300 miles east to west and 200 miles north to south. Five states divide the jungle among them, and the Innerrim page describes them. One of the five, [[3037|Da Trang]], is a state in name only. Its people live in scattered villages and have no government.
+The Jungles of Godahi fill the eastern basin of the [[2857|Innerrim]], roughly 300 miles east to west and 200 miles north to south. Five states divide the jungle among them, and the Innerrim page describes them. One of the five, [[3037|Da Trang]], is a state in name only. Its people live in scattered villages and have no government. [[3108|Qet Yemani]] has none either, and its people are nomads.
 
 ### Geography
 
@@ -31,7 +31,7 @@ Where the ground drains poorly there are large marshes, and they are often more 
 
 ### Travel and trade
 
-Thick undergrowth and dangerous animals slow even experienced jungle travelers to 10 to 15 miles a day on foot. Most goods move by canoe and barge on the rivers. No trade route runs through Da Trang, where the Ix'Tyrann kill strangers.
+Thick undergrowth and dangerous animals slow even experienced jungle travelers to 10 to 15 miles a day on foot. Most goods move by canoe and barge on the rivers. No trade route runs through Da Trang, where the Ix'Tyrann kill strangers, or through Qet Yemani, whose packs rarely trade.
 
 The jungle exports rare hardwoods, spices, medicinal plants, dyes, feathers, pelts, and venoms. Canoes take much of this up the rivers to Vystril, and pack trains carry it over the Tambrielle passes. Flatboats carry the goods down the Vortek River. Two days above Garum the crews pay the river pilots and carry every load around the falls. At Garum they load the goods onto ships bound for markets across Alaria.
 
@@ -42,3 +42,4 @@ The jungle exports rare hardwoods, spices, medicinal plants, dyes, feathers, pel
 - The map has the Nuodyak, Greenflow, Vorlek and Ellis Gozwa meet at the lake by the Cascades.
 - The Siber and the Vorlek used to run east toward the coast. The map has both flow west to the lake at the Cascades of Ygg, so exports now cross the passes to the Vortek, as on vystril.md and vortek-river.md.
 - Da Trang has no government and no trade (Silas's old notes). It is still counted as one of the five, as on innerrim.
+- Settled from Silas's old notes: Qet Yemani is about 3,000 Ulvsjael in nomadic packs that rarely trade. It has no government, towns, farms or timber trade. Do not give it any.

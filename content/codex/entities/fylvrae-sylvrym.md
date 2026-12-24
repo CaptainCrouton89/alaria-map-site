@@ -36,7 +36,7 @@ Nearly a dozen nomadic packs roam Fylvrae Sylvrym, more ulvsjael than live toget
 
 The ulvsjael of this forest spend most of their lives as massive wolves, and they hunt together in silence. They take human form only when an emergency forces the packs to hold a council. Human shape feels wrong to them, like wearing a costume, so they keep these councils short.
 
-A pack has between thirty and a little over a hundred members. Some are content with the hunting grounds they have, while others take land from their neighbors whenever they see a chance. Skirmishes and bargaining constantly shift the borders. The balance of power changes with each generation.
+Most packs have three or four hundred members, who hunt in smaller groups and come together when there is a border to defend. The largest pack has more than a thousand. Some are content with the hunting grounds they have, while others take land from their neighbors whenever they see a chance. Skirmishes and bargaining constantly shift the borders. The balance of power changes with each generation.
 
 One pack has broken that pattern. For a century it has held roughly the central third of the forest and grown by absorbing weaker packs. Its current leader, Bjorkin, is attuned to the Void. Two places on the margins belong to no pack. The ulvsjael will not go near Deadman's Lake in the north, and none of them claims the open Carcass Hills in the south, though they hunt there now and then.
 
@@ -98,3 +98,4 @@ The first ulvsjael buried them, each one weighted with rock over the grave of so
 These stones have very little lift. They lodged in shallow pits where they struck, and the first few autumns of fallen leaves were heavy enough to hold them there. A buyer who hangs a ship from one will find that it cannot lift a rowing boat. Too few have been carried out for anyone to have learned this.
 
 - Ulvsjael live at most 80 years (race-ulvsjael), so the century belongs to the pack and not to Bjorkin himself.
+- Settled from Silas's old notes: this is the largest group of Ulvsjael in the world, in nearly a dozen packs. Qet Yemani has 3,000. The packs here used to have thirty to a hundred members each, which made fewer than that. The new sizes were made up.
