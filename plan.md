@@ -1,0 +1,17 @@
+- zetras-temple, 85 words: built on bare rock by a priest of the Evertorch; travelers can light a fire there
+- kysann, 50: duck marsh; officers from Sharvatunis shoot there
+- roykson, 50: clear, joins the muddy Felthon; casks are filled from it
+- slokum, 55: open grass with few trees, so few Nemo
+- pelokar, 50: Midton's fishing families cut thatching reeds
+- shabunu, 45: flour mills; ship's biscuit at Akhribu
+- mt-kthakli, 55: both the sea and the desert can be seen from the top
+- kestrel-bay, 50: kestrels nest there; growers put up perches among the vines
+- bloodwood-forest-manual-mpghl4i7-rrxab, 95: largest forest in Eros; red maple leaves; not the Shyona one
+- river-sorrow, 115: course; strangers follow it to Operra
+- baerlu-en-mountains, 90: terraces of the people Klor killed; goats from Blvnird
+- mt-obnrund, 50: slate for the rolls at Blvnird
+- mulsa, 45: too shallow for boats; oil goes down on donkeys
+- malasi-karkus, 60: rock hills where caravans are safe from wurms
+- righteous-peaks, 50: rain shadow; Uod buys grain from Astrelle before the snow
+- kellen, 50: course; the dwarves follow it to the grape treading
+- mote, 145: course and towns; traffic above and below Lise; five months of flood
