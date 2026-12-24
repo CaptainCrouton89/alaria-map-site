@@ -2,9 +2,16 @@
 id: "manual-mphcj97s-kx415"
 name: "Paradelhas"
 entityType: town
-blurb: ""
+blurb: "A seaside town one day from Azantir, where people dismissed from the emperor's court wait to be called back."
 coordinates: [265.37, 336.98]
 zoomLevel: 5
 relations:
-  - { rel: spatial, kind: within, target: "3151" }
+  - { rel: spatial, kind: within, target: "3178" }
+review:
+  aiWritten: true
 ---
+A boat that leaves [[3189|Azantir]] at dawn reaches Paradelhas before dark. People whom Emperor [[person-veramus|Veramus]] has dismissed from his court may not live in the capital, so they come here. Their own estates may be a month's journey away, and a summons that takes a month to answer is likely to go to somebody else.
+
+There are about seventy of them, former ministers, generals and secretaries, in rented houses along the shore. Each keeps a trunk packed. They dress for court every afternoon and walk down to meet the boat from the capital.
+
+Few still have much money, and the town lives by giving them credit. A baker who feeds the right man for three years may end up supplying the palace. One who guesses wrong is left with the bill. A disgraced general can tell how his chances stand by whether the fishmonger still delivers.
