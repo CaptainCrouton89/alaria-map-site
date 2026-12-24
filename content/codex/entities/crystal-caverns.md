@@ -50,7 +50,7 @@ For centuries before systematic harvesting began, the caverns kept the crossing 
 
 The damage is still hard to see, but it is accelerating. Minor earthquakes on the Emerald Coast have increased by 40% over the past century, and sections of the coastline have measurably subsided. The caverns are more dangerous too. Divers are being crushed by pressure differences that crews once passed through safely, and chambers that had always been stable have collapsed without warning.
 
-The states along the Emerald Coast still do not understand the danger. They ignored the warnings of the few scholars who traced the increase in earthquakes to the harvest. The nations of the Jungles of Godahi depend too heavily on the profits of the crystal trade to give it up.
+The states along the Emerald Coast still do not understand the danger. They ignored the warnings of the few scholars who traced the increase in earthquakes to the harvest. New Chimea and Vystrilik depend too heavily on the profits of the crystal trade to give it up.
 
 At the present rate of harvesting, the crossing is expected to fail within two to three centuries. If the pace increases, it could fail within decades. All the remaining crystals will shatter at the same moment and release centuries of stored force. The shockwave will travel both leylines, causing earthquakes along the entire Golus network and discharges of force along Dynus.
 
@@ -66,7 +66,7 @@ The Kendor who live nearest the caverns refuse to say what their ancestors saw t
 
 New Chimea formally controls access to the caverns. It runs the harvest from an offshore platform called Crystalwatch, and also lands crystal at a dock it leases in Garum, a port in Vystrilik. The dock stays open although New Chimea's parent empire is at war with Vystrilik, because the colony and Vystrilik both live off the crystal trade. All legal crystal trade goes through Chimeyan brokers, and unauthorized diving is punishable by execution.
 
-The network is too large to patrol completely. Smugglers from Vystrilik use secondary entrances along the coastal border, and crews from landlocked Eoga dive for the black market from hidden coves on the Vystrilik shore.
+The network is too large to patrol completely. Smugglers from Vystrilik use secondary entrances along the coastal border. They dive from hidden coves on their own shore and sell what they cut on the black market.
 
 Kendor communities hold traditional claims to certain sections of the caverns. New Chimea recognizes these claims on paper and frequently violates them. The Kendor understand that the crystals keep the crossing stable, and they have begun sabotaging harvesting operations in the most critical areas.
 
@@ -80,7 +80,7 @@ The Cendoriln keep no envoys on land. Wandering Kendor called the Pelaendor carr
 
 <!-- author-notes -->
 Wave-4 addition (crystal writer): named the Cendoriln (race-kendor-cendoriln) as the deep-cave Kendor running the sabotage, and the Pelaendor (race-kendor-pelaendor) as the wanderer-liaisons who carry warnings to surface courts. This subrace assignment is a provisional authorial pick for Silas's review/veto — the original body said only "the Kendor." Grounding: Cendoriln are deep-trench/cave specialists (master secret-keepers, willing to use fear and indirect violence; their existence among the Riptear is known only through "rare Pelaendor encounters" per race-kendor-cendoriln.md), so they fit cave-cavern habitation and covert sabotage; Pelaendor are the nomadic contact-bearers. The inhabitedBy edge to race-kendor-cendoriln lives in this file's frontmatter. The leyline cross-link edges (channels → 3030) are authored on magic-force.md and magic-earth.md, mirroring their existing channels → 1316 (Circle of Stone). No individual Kendor was named.
-- Garum belongs to Vystrilik, and New Chimea leases a dock there. Eoga has no coast on the map, so its crews use coves on the Vystrilik shore. The coastal states still do not understand the danger (emerald-coast.md). The Cendoriln keep no envoys above the water (race-kendor-cendoriln.md). The stories of the deepest chambers are attributed to the crystal divers.
+- Garum belongs to Vystrilik, and New Chimea leases a dock there. Eoga is a hidden nation with no trade (Silas's old notes), so no Eogans dive here. The coastal states still do not understand the danger (emerald-coast.md). The Cendoriln keep no envoys above the water (race-kendor-cendoriln.md). The stories of the deepest chambers are attributed to the crystal divers.
 - The dry, dark side grottoes were added because creature-glintflare lives in them.
 - Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead. This page used to call Da Trang New Chimea's ally. It also had crews from Da Trang diving here, but Da Trang has no coast on the map and no trade.
 Possible answers: What is the First Pressure?

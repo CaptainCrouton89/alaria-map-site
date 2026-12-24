@@ -59,9 +59,10 @@ A Ythari keeps within sight of their one tree, and the forest has more trees tha
 
 Before the treaty, the forest was a temple. The Caerene, a people of wood elves, ranged its canopy, and their daemon Vaerivra arose among them there. Her rite is to leave the forest free and unmarked, with no sovereign, no boundary, and no permission asked of anyone. The queen's terms say which two routes may be walked and what may never be taken. A Caerene who accepted them would be breaking the rite.
 
-So the Caerene refused to live under the treaty. They withdrew to the Green Wilds, and Vaerivra went with them. The Caerene now regard Iyaklomori as a temple where the rite is no longer kept. The Ythari who live there under the treaty never knew Vaerivra's name.
+So the Caerene of this forest refused to live under the treaty. They withdrew to the Green Wilds, and Vaerivra went with them. The Caerene now regard Iyaklomori as a temple where the rite is no longer kept. The Ythari who live there under the treaty never knew Vaerivra's name.
 
 <!-- author-notes -->
+- Most Caerene live in Eoga (Silas's old notes), whose founders came from Vystrilik. Only the ones who ranged this forest moved to the Green Wilds.
 - The reason the fae tolerate the Ythari follows race-elf-ythari.md. The alternative explanation belongs to the Illronese, whose records begin at the treaty. Kilren's loss of speech and desire follows kilren-s-palace.md.
 - Size and edges follow the painted map. The text had hundreds of square miles, a southern edge at Hassera, and grasslands called Poscuni Gretanu to the east. The map paints Porcuni Greranu as a wood north of Ishl Anore.
 - The coastal forest in Lenora is Elorshin Grera. It was "Elorshianod" here.
