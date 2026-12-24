@@ -11,9 +11,9 @@ relations:
 review:
   aiWritten: true
 ---
-People laugh out loud in Vinesso, and visitors from the rest of [[1227|Danak]] find it hard to bear. A [[race-minotaur-danaki|Danaki]] council lets two people marry only when it judges them both stable, which means that they show no strong feeling, and nobody counts as an adult before marriage. Some are never approved. Most of those stay at home and take orders from people half their age. The others move to Vinesso, on the [[lakini-river|Lakini River]] at the edge of the forest, where the council marries anyone who asks.
+People laugh out loud in Vinesso, and visitors from the rest of [[1227|Danak]] find it hard to bear. A [[race-minotaur-danaki|Danaki]] council approves a marriage only when it judges both people stable, and most Danaki count nobody as an adult before marriage. Some are never approved. Most of those stay at home and take orders from people half their age. The others move to Vinesso, on the [[lakini-river|Lakini River]] at the edge of the forest, where the council asks for one proof. Every young Danaki spends a year under provocations that they are forbidden to answer. Anyone who got through that year may marry here, however loudly they laugh.
 
-No other council recognizes these marriages. The other towns do buy Vinesso's war drums, which are made with goatskin from [[manual-mpigj1by-itb9w|Rikki]] and are the best in Danak. Nerat, a mason whom [[manual-mpigivjj-rsbww|Ildatto]] has refused permission to marry for fourteen years, has come to collect drums three times and has been offered a wedding every time. The answer is always that Ildatto would not count it.
+No other council recognizes these marriages. The other towns do buy Vinesso's war drums, which are made with goatskin from [[manual-mpigj1by-itb9w|Rikki]] and are the best in Danak. Nerat, a mason whom [[manual-mpigivjj-rsbww|Ildatto]] has refused permission to marry for fourteen years, has come to collect drums three times. Each time the council has offered to marry Nerat to Tolari, and the answer has been no. Ildatto would not count the wedding, and neither of them could lead a wall crew at home.
 
 <!-- author-notes -->
 - Typed as water before. The map paints a town marker here, and Danak lists it as a settlement.
