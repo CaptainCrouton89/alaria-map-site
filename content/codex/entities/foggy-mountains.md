@@ -18,7 +18,7 @@ The Foggy Mountains are the eastern end of the mountain wall around the Dalizi H
 
 ### Geography
 
-The range extends roughly eighty miles east to west, from the Misty Valley in the northeast to the Marrow Valley in the southwest. It meets the Elder Mountains at its southern end. To the west, saddles and ridgelines connect it to the rest of the highland chain.
+The range extends roughly one hundred and seventy miles, from the Misty Valley in the northeast to the head of the Marrow Valley in the southwest. It meets the Elder Mountains at its southern end. To the west, saddles and ridgelines connect it to the rest of the highland chain.
 
 Ancient glaciers carved the mountains into sharp peaks and deep, steep-sided basins. Most of the range is above 8,000 feet, and the highest peaks pass 12,000. Snow stays on the upper slopes year-round, while the lower ones are covered in the fog that gives the range its name.
 
@@ -75,10 +75,12 @@ Deception Creek rises in these hills and flows southeast toward the coast. It va
 
 ### Surrounding country
 
-The Misty Valley lies to the northeast, where the fog drains toward the sea. The Banesnap Hills are to the east, above the Shipwreck Coast. The Hills of Tharoz lie to the northwest, toward the Wanderlands. To the southwest, the Marrow Valley leads along the western slopes of the Elder Mountains and gives travelers a way into the western highlands.
+The Misty Valley lies to the northeast, where the fog drains toward the sea. The Banesnap Hills are to the east, above the Shipwreck Coast. The Hills of Tharoz lie to the northwest, toward the Wanderlands. To the southwest, the Marrow Valley leads along the western slopes of the Elder Mountains and gives travelers a way around the Jackal Mountains into the central highlands.
 
 <!-- author-notes -->
 - The page placed the Hills of Tharoz to the northeast in one passage and to the north in another. The painted map draws them northwest of the range, so they are now northwest.
 - The Geography section gave the fog a natural cause and the GM section said it was not natural. The public text now says only that it looks like ordinary weather.
 - The titan beneath the Thundering Mountains is described in thundering-mountains.md, and the Vetharak in jackal-mountains.md. The dream-harvest station in the Hills of the Moon Goblins is described in hills-of-the-moon-goblins.md.
 - The Marrow Valley route follows the west side of the Elder Mountains as drawn on the map and described in elder-mountains.md.
+- Length, from the map: about 170 miles, replacing eighty.
+- The Marrow Valley leads to the central highlands. The page said the western highlands.

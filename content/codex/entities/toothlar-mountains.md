@@ -13,7 +13,7 @@ The Toothlar Mountains form the southwestern boundary of the Dalizi Highlands, b
 
 ### Geography
 
-The range extends roughly forty miles, from the western edge of the Titan Stairs to the Cerulean Crests in the east. It is rarely more than fifteen miles wide. Most of the peaks exceed 9,000 feet, and the highest reaches nearly 12,000 feet.
+The range extends roughly one hundred miles from southwest to northeast, from the Dalizi plains to the western end of the Cerulean Crests. It is up to thirty miles wide. Most of the peaks exceed 9,000 feet, and the highest reaches nearly 12,000 feet.
 
 The rock is heavily fractured, with vertical joints that split it into isolated spires and pinnacles. Millennia of erosion have sharpened the spires and cut deep notches between them, which gives the range its toothed skyline.
 
@@ -29,7 +29,7 @@ Survivors of failed crossings also report things they cannot explain. Their comp
 
 ### Going around
 
-Travelers from the lowlands to the highland interior have two ways around the range. The main route around the Toothlars goes north through the Titan Stairs and the Chull Lands. The Stairs lie northeast of the range. The southern route goes through the Cerulean Crests and the valley of the Chalaari River, which lies east of the Crests. Either detour adds days to the journey and raises the cost of everything carried along it. Several Dalizi states have paid for improvements to these routes.
+Travelers from the lowlands to the highland interior go around the range to the north or the south. North of it are the Titan Stairs, the main western route into the highlands. The Chull Lands lie between the range and the Stairs, and a party willing to risk the chulls can cross them to join the Stairs at the Second Step. The southern way follows the shore country to Kisro. From there the Chalaari River valley is the main route to the central highlands, and the valley of the River of Petals is a gentler and quieter one that leads only as far as the Cerulean Crests. Any of these detours adds days to the journey and raises the cost of everything carried along it. Several Dalizi states have paid for improvements to these routes.
 
 The lowland states also benefit from the barrier. An army could not cross the Toothlars any more than a single climber could, so a threat from the highland interior would have to come by one of the known routes.
 
@@ -53,3 +53,5 @@ If harpies feel too ordinary for your campaign, make the Tooth-Dwellers gargoyle
 - An earlier version listed the Titan Stairs as northwest of the range and the Chalaari River as northeast. The text follows the painted map, which puts the Titan Stairs to the northeast and the river to the east, beyond the Cerulean Crests.
 - An earlier version said the other ranges of the Dalizi Highlands are all passable. That was cut because jackal-mountains.md says the Jackal Mountains have no passes.
 - The description of the Vetharak civilization is taken from jackal-mountains.md.
+- Size, from the map: about one hundred miles by up to thirty, replacing forty by fifteen.
+- Ways around: the Titan Stairs to the north, with the Chull Lands as a side route onto them, and the Chalaari or the River of Petals to the south.

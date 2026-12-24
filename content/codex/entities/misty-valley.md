@@ -13,27 +13,31 @@ The Misty Valley occupies a low-lying basin at the northeastern corner of the Da
 
 #### Geography
 
-The valley stretches roughly twenty miles inland from the coast, wedged between the Hills of Tharoz to the north and the Banesnap Hills to the south. At its widest, the valley floor spans perhaps five miles; at its narrowest, where the Strangle River cuts through to the sea, less than half a mile.
+The valley stretches roughly one hundred and twenty miles inland from the coast, with low hills along its northern side and the Foggy Mountains and Banesnap Hills to the south. At its widest, the valley floor spans about forty miles; at its narrowest, where the Strangle River cuts through to the sea, less than half a mile.
 
 The terrain is low and wet. The Strangle River meanders through the center, its course choked with the strangling vines that give it its name, while countless smaller streams and seeps drain the surrounding slopes. Standing water is common after rain. The soil, where soil exists rather than waterlogged peat, is dark and organic, built up over millennia from decaying vegetation.
 
-Elevation rises gradually from the coastal cliffs (roughly 200 feet) to the valley's western end (roughly 800 feet), where the terrain steepens sharply into the Foggy Mountains proper.
+Elevation rises gradually from the coastal cliffs (roughly 200 feet) to the valley's western end (roughly 800 feet), where the ground rises into the Hills of Ikaros. On the southern side the terrain steepens sharply into the Foggy Mountains proper.
 
 #### The Fog
 
-The valley earns its name honestly. Cold air draining from the Foggy Mountains meets warm, moisture-laden air from the sea, producing fog that blankets the basin on roughly two hundred days per year. The fog is thickest in morning and evening but can persist throughout the day during certain seasons.
+The valley earns its name honestly. Fog blankets the basin on most days of the year. It looks like ordinary weather, the result of cold air draining from the Foggy Mountains and meeting warm, moisture-laden air from the sea. The fog is thickest in morning and evening but can persist throughout the day during certain seasons.
 
 Visibility in heavy fog drops to twenty feet or less. The fog muffles sound, making distance difficult to judge. Navigation without landmarks, and there are few, becomes nearly impossible. Travelers who enter the valley in clear weather may find themselves trapped when fog rolls in.
 
 The fog has a distinctive smell: wet vegetation, salt from the sea, and something faintly organic that longtime visitors attribute to the peat bogs.
 
+##### What makes the fog (GM information)
+
+The fog comes from the titan that sleeps beneath the Thundering Mountains. The energy of its dreams gathers in the Foggy Mountains and makes a lasting mist there, and the mist drains down into the valley. The Foggy Mountains page describes how this works.
+
 #### Why No One Lives Here
 
 The Misty Valley offers level ground, fresh water, apparently fertile soil, and access to the sea. By every practical measure, it should support settlement. It does not, for three reasons:
 
-**The floods.** Heavy rain in the Foggy Mountains sends water cascading down into the valley faster than the Strangle can drain it. Flash floods scour the valley floor several times per year, carrying away anything not anchored to bedrock.
+**The floods.** Heavy rain in the Foggy Mountains sends water cascading down into the valley faster than the Strangle can drain it. Several times per year, flash floods scour the river channels and the gorge, carrying away anything in their path, and spread standing water across the rest of the valley floor.
 
-**The isolation.** The valley connects to nothing. The Banesnap Hills block the route south. The Hills of Tharoz guard the north, with the dragon-haunted Wanderlands beyond. The Foggy Mountains wall off the west. The only exit is the sea, and the Shipwreck Coast makes that exit theoretical.
+**The isolation.** The valley connects to nothing. The Foggy Mountains and the Banesnap Hills block the route south. To the west there are only empty hills. The Hills of Tharoz are to the southwest, with the dragon-haunted Wanderlands beyond them, and the hills to the north lead only to the forests of the Elder Wilds. The one other exit is the sea, and the Shipwreck Coast makes that exit theoretical.
 
 **The things in the fog.** Travelers report encounters in the fog: shapes that move wrong, sounds that have no source, the sensation of being followed by something that stays just out of sight.
 
@@ -63,8 +67,14 @@ The road was deliberately destroyed during the civilization's collapse, its ston
 
 #### Related Locations
 
-- Strangle River — The fog-shrouded waterway that drains the valley
-- Hills of Tharoz — North, marking the edge of the Wanderlands
-- Banesnap Hills — South, the beetle-infested coastal hills
-- Foggy Mountains — West, source of the perpetual mist
-- Shipwreck Coast — East, where the valley meets the sea
+- Strangle River: the fog-shrouded waterway that drains the valley
+- Hills of Tharoz: southwest, marking the edge of the Wanderlands
+- Banesnap Hills: south, the beetle-infested coastal hills
+- Foggy Mountains: south and southwest, source of the perpetual mist
+- Shipwreck Coast: east, where the valley meets the sea
+
+<!-- author-notes -->
+- Size, from the map: about 120 miles inland and up to forty wide, replacing twenty by five.
+- The Hills of Tharoz are southwest of the valley and the Foggy Mountains are south and southwest. The page had them north and west.
+- The fog looks natural and comes from the sleeping titan, as on foggy-mountains.md.
+- The fog was on "roughly two hundred days per year", which is every day of Alaria's two-hundred-day year. It is now most days.

@@ -2,7 +2,7 @@
 id: "2145"
 name: "South Wall"
 entityType: wilderness
-blurb: "A wall in the Thundering Mountains."
+blurb: "The sheer northern face of the Thundering Mountains, above the Dragonsong."
 coordinates: [371, 484]
 zoomLevel: 5
 tags: ["mountains", "geography"]
@@ -13,8 +13,12 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Rewrote from 41-char TODO stub: southern escarpment of Thundering Mountains, references Fool's Pass (confirmed co-member of Dalizi Highlands) as alternate crossing route"
+  notes: "Rewrote from 41-char TODO stub: northern escarpment of Thundering Mountains, above the Dragonsong; Fool's Pass is the only crossing"
 ---
-The South Wall is the southern escarpment of the Thundering Mountains — a near-vertical cliff face where the massif drops sharply onto the plains of the Dalizi Highlands below. Seen from the south, it presents as a continuous dark ridge, its upper edge jagged with wind-fractured rock towers. From the top, the full breadth of the Dalizi Confederation is visible to the southwest on clear days.
+The South Wall is the northern escarpment of the Thundering Mountains, a near-vertical cliff face where the massif drops sharply to the forests of the Dragonsong. It is named from that side, because it closes off the south of the Wanderlands. Seen from the north, it is a continuous dark ridge, its upper edge jagged with wind-fractured rock towers. From the top, the Dragonsong is visible for miles on clear days.
 
-The escarpment acts as a hard boundary between the lower Dalizi Highlands and the high interior of the Thundering Mountains. Passes through the South Wall are few and steep; the rock fractures horizontally here, creating ledges but few negotiable gradients. Traffic heading north from the confederation's eastern states routes through Fool's Pass rather than attempting the wall directly.
+Apart from Fool's Pass, well to the west, nothing crosses the South Wall. The rock fractures horizontally here, which makes ledges but few slopes that can be walked. A few mountaineers have climbed it in places and found only more snow and rock beyond the top. Only twenty or thirty people a year attempt the pass.
+
+<!-- author-notes -->
+- Position, from the map: the northern face of the range, above the Dragonsong. The page had it on the southern side, above the highlands.
+- Fool's Pass is the only pass through it. The page said they were few and steep, but Fool's Pass is the only crossing of the range.

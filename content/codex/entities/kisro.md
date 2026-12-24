@@ -2,7 +2,7 @@
 id: "manual-mph5r6im-wurpc"
 name: "Kisro"
 entityType: city
-blurb: "Mpaso's capital, 80,000 strong, built where three highland rivers enter Lake Tonactlet Chipe and priests read the mingled water as prophecy."
+blurb: "Mpaso's capital, 80,000 strong, built where the waters of three highland rivers enter Lake Tonactlet Chipe and priests read the mingled water as prophecy."
 coordinates: [359.5, 509.11]
 zoomLevel: 4
 relations:
@@ -11,7 +11,7 @@ relations:
   - { rel: spatial, kind: liesOn, target: "1867", note: "head of the northern inlet" }
   - { rel: culture, kind: inhabitedBy, target: "race-human" }
 ---
-Kisro stands at the head of a narrow inlet on the northern end of Lake Tonactlet Chipe, on the last flat ground before the land climbs toward the Cerulean Crests. The River of Petals comes in from the north, already carrying the Rivoleta. The Chalaari comes in from the northeast. All of it empties into the same few miles of sheltered water, and for part of the year the inlet runs in stripes: brown from the Chull Lands, green from the copper hills, clear snowmelt from the Troyans.
+Kisro stands at the head of a narrow inlet on the northern end of Lake Tonactlet Chipe, on the last flat ground before the land climbs toward the Cerulean Crests. The River of Petals comes in from the north, already carrying the Rivoleta. The Chalaari comes in from the northeast. All of it empties into the same few miles of sheltered water, and for part of the year the inlet runs in stripes. The Petals turns brown after rain in the marshes below Fool's Pass and green after slides in the copper hills, and beside it the Chalaari brings clear snowmelt.
 
 The Lake's Children hold that this is where the lake speaks most plainly. The Temple of Waters was built to listen, and the city grew up around people waiting for an answer.
 
@@ -19,9 +19,9 @@ The Lake's Children hold that this is where the lake speaks most plainly. The Te
 
 ### The waterfront
 
-The palace of Mpaso's kings and the Temple of Waters face each other across the river mouth, joined by a causeway that floods in the spring melt. In a high year the court and the priesthood can go two weeks without meeting, and both have been known to find this convenient.
+The palace of Mpaso's kings and the Temple of Waters face each other across the mouth of the River of Petals, joined by a causeway that floods in the spring melt. In a high year the court and the priesthood can go two weeks without meeting, and both have been known to find this convenient.
 
-The temple is a working building. Channels cut from all three rivers feed a line of stone basins, and from the lowest basin a broad stair called the Reading Steps goes down into the lake itself. Priests stand on it at dawn, knee-deep, and call out the state of the water to clerks on the landing. By midmorning the reading has been copied and carried to the fish market, where it sets the price of a boat's hire for the day. Pilgrims come for blessings. Merchants pay for early copies.
+The temple is a working building. Channels cut from both river mouths, which carry the water of all three rivers, feed a line of stone basins, and from the lowest basin a broad stair called the Reading Steps goes down into the lake itself. Priests stand on it at dawn, knee-deep, and call out the state of the water to clerks on the landing. By midmorning the reading has been copied and carried to the fish market, where it sets the price of a boat's hire for the day. Pilgrims come for blessings. Merchants pay for early copies.
 
 Behind the waterfront are the counting-houses and the cloth halls, and behind those the poorer neighborhoods run inland for the better part of an hour's walk. The people there are mostly fishing families who have moved in from the shore villages. They came for wages and kept their boats.
 
@@ -35,9 +35,9 @@ The dyers pay for it. Miners who come down with the Blue Sickness recover once t
 
 ### The valley trade
 
-Two roads out of the highlands end at Kisro. The River of Petals is the gentler one and brings down copper and wool. The Chalaari valley brings jackal pelts, prospectors, and people who would rather not say. A quarter of outfitters by the northeast gate sells rope, mules, and route advice to anyone headed up it, and buys the same gear back cheaply from the ones who return. The innkeepers there know the names of the Chalaari camps in order and will recite them for a drink. They also keep an unofficial list of parties overdue.
+Two roads out of the highlands end at Kisro. The River of Petals is the gentler and quieter one, and it brings down copper and wool. The Chalaari valley is the main route to the central highlands, and it brings jackal pelts, prospectors, and people who would rather not say. A quarter of outfitters by the northeast gate sells rope, mules, and route advice to anyone headed up it, and buys the same gear back cheaply from the ones who return. The innkeepers there know the names of the Chalaari camps in order and will recite them for a drink. They also keep an unofficial list of parties overdue.
 
-Strangers coming down out of the hills get a second look at the gate. Upriver of the city, the far bank of the Petals is highland country that Chilala conquered two generations ago, and highlanders in trouble with Chilala's tax collectors make for Kisro because it is the nearest gate with another state's guards on it. The guards ask every traveler which bank they slept on. Chilala's envoy pays well for the answers.
+Strangers coming down out of the hills get a second look at the gate. Upriver of the city, beyond Mpaso's border, the far bank of the Petals is highland country that Chilala conquered two generations ago, and highlanders in trouble with Chilala's tax collectors make for Kisro because it is the nearest gate with another state's guards on it. The guards ask every traveler which bank they slept on. Chilala's envoy pays well for the answers.
 
 ### The lamps
 
@@ -55,7 +55,7 @@ Regent-Queen Mwenekazi of Chilala means to have the next one bless her claim to 
 
 The temple answers to the faith and not to Mpaso, and most of the faithful live in Chilala. Their offerings, and Mwenekazi's, put High Priest Oketuma in his office. He will read whatever she asks him to read. He still needs a tide to read it from. A bad one, seen by eighty thousand people from their own doorsteps, is more than he can talk his way around.
 
-It may not be in the lake's hands. Ndasiro, the priest who has kept the dawn log at the Reading Steps for thirty-one years, began comparing her entries against travelers' reports from upriver. Murky water in the inlet followed rain in the Chull Lands by three days. The green signs came after slides in the Crests. She can now call most readings before the water arrives, and she has not lost her faith over it. Her conclusion is that the lake has been speaking through the rivers all along, which makes the highlands holy ground and the conquered people who tend the springs its first priests.
+It may not be in the lake's hands. Ndasiro, the priest who has kept the dawn log at the Reading Steps for thirty-one years, began comparing her entries against travelers' reports from upriver. Murky water in the inlet followed rain in the marshes below Fool's Pass by three days. The green signs came after slides in the Crests. She can now call most readings before the water arrives, and she has not lost her faith over it. Her conclusion is that the lake has been speaking through the rivers all along, which makes the highlands holy ground and the conquered people who tend the springs its first priests.
 
 Oketuma has read the log and ordered it burned. Ndasiro gave him a copy to burn. The original is somewhere on Bluehand, and the keepers of an Ancestors' Way shrine on the upper Petals have worked out the same thing from the other end. They know which creeks carry the blossom. They have been cutting timber since autumn, enough to boom the river shut.
 
@@ -72,8 +72,12 @@ The shrine-keepers are split. Some want to blackmail the palace, others want to 
 
 Ruling: Kisro is the capital of Mpaso and Gikoganze is the capital of Chilala, matching the red capital stars on the baked map. chilala.md, mpaso.md, and gikoganze.md agree with this. The map puts Kisro at the tip of the lake's northern inlet.
 
-Chalaari: chalaari-river.md says it joins a larger river system in the lowlands. The map draws it entering the lake beside Kisro. This entry follows the map.
+Chalaari: the map draws it entering the lake beside Kisro, and chalaari-river.md agrees.
 
 Names Rukandiro, Oketuma, Ndasiro, Wenzora, and Tamuko are provisional. There is no Dalizi onomastics sheet; they follow the sound of Mwenekazi, Mukwano, and Makisani. No collisions in the compiled codex.
 
-Back-references still owed: the-river-of-petals.md, chalaari-river.md, cerulean-crests.md, lake-tonactlet-chipe.md.
+Back-reference still owed: lake-tonactlet-chipe.md.
+
+The brown water comes down the Rivoleta from the marshes at the southern mouth of Fool's Pass, about 145 miles upriver, which fits Ndasiro's three days. The page had it coming from the Chull Lands, which drain west.
+
+The Chalaari valley is the main route to the central highlands, and the River of Petals is the quieter one.

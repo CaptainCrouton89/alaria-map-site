@@ -13,9 +13,9 @@ The Hills of Meus are rolling country between the Cerulean Crests and the centra
 
 ### Geography
 
-The hills cover roughly forty square miles between the eastern slopes of the Cerulean Crests and the western end of the Jackal Mountains. The terrain is gentler than anywhere else in the highlands: grassland with scattered rock outcrops, at elevations between 4,000 and 6,000 feet, on slopes a traveler can walk without climbing.
+The hills stretch about forty miles from north to south and thirty across, between the Rivoleta River at the edge of the Cerulean Crests and the Chalaari River below the western end of the Jackal Mountains. The terrain is gentler than anywhere else in the highlands: grassland with scattered rock outcrops, at elevations between 4,000 and 6,000 feet, on slopes a traveler can walk without climbing.
 
-The Rivoleta River cuts through the western hills. It provides reliable water, and most of the traffic through the region follows it. The eastern hills are drier, with water only at scattered springs.
+The Rivoleta River runs along the western side of the hills. It provides reliable water, and most of the traffic through the region follows it. The eastern hills are drier, with water only at scattered springs.
 
 Grass and low shrubs cover most of the ground, with occasional stands of pine in protected valleys. The soil is thin, though much of the highlands is bare rock and has none. In summer the grass is green, the temperatures are moderate, and a traveler can see for miles.
 
@@ -39,21 +39,23 @@ A party that finds the deposit gains a supply of dream-touched copper. It could 
 
 ### Who uses the hills
 
-The Hills of Meus are unclaimed, like most of the Dalizi Highlands. No state has extended formal authority here, and nobody lives in the hills permanently. Most of the people met here are travelers moving between the Chull Lands, the Cerulean Crests, and the eastern highlands. A few shepherds bring flocks up in the summer months, though the distance from the lowlands keeps their numbers small. Hunters come for the modest game, and prospectors still come for Meus's copper.
+The Hills of Meus are unclaimed, like most of the Dalizi Highlands. No state has extended formal authority here, and nobody lives in the hills permanently. Most of the people met here are travelers moving between the Titan Stairs, the Cerulean Crests, and the central highlands. A few shepherds bring flocks up in the summer months, though the distance from the lowlands keeps their numbers small. Hunters come for the modest game, and prospectors still come for Meus's copper.
 
-The hills are safer than most of the highlands. They are too dry for chulls, too far from the Foggy Mountains for Moon Goblins, and too far from the Troyan Mountains for ogres. Dire jackals range through occasionally, and travelers still have to reckon with the weather, the terrain, and the distance from help.
+The hills are safer than most of the highlands. They are too dry for chulls, too far from the Foggy Mountains for Moon Goblins, and the ogre clans keep to the bend of the Chalaari farther south, closer to the lowlands they raid. Dire jackals range through occasionally, and travelers still have to reckon with the weather, the terrain, and the distance from help.
 
 ### The waystation proposal
 
-The hills sit at the center of the western Dalizi Highlands, and whoever held them could watch the traffic between the Titan Stairs, the Chull Lands, the Cerulean Crests, and the approaches to the Jackal Mountains. No state has tried. An outpost in the highlands would be expensive to maintain, and the traffic isn't valuable enough to pay for one.
+The hills sit at the center of the western Dalizi Highlands, and whoever held them could watch the traffic between the Titan Stairs, the Cerulean Crests, and the approaches to the Jackal Mountains. No state has tried. An outpost in the highlands would be expensive to maintain, and the traffic isn't valuable enough to pay for one.
 
 Several Dalizi states have discussed building a waystation here, a protected stopping point for highland travelers. The proposals never advance far. Many states would share the cost while most of the benefit went to merchants and adventurers, and a joint venture on unclaimed land is difficult to negotiate.
 
 ### Surrounding country
 
-The Jackal Mountains rise to the east, and the Hills of False Rubies, known for their worthless red crystals, lie to the northeast. Travelers heading west across the hills reach the copper-rich Cerulean Crests and the River of Petals. To the east, the Chalaari River offers another route down to the lowlands.
+The Jackal Mountains rise to the east, and the Hills of False Rubies, known for their worthless red crystals, lie to the northeast. Travelers heading west across the hills reach the copper-rich Cerulean Crests and the River of Petals. The Chalaari River, along the eastern side of the hills, is the main route down to Kisro and the lake. Fool's Pass and the marshes where the Rivoleta rises are to the northwest.
 
 <!-- author-notes -->
 - The Rivoleta River was moved from the eastern hills to the western hills, and the dry side from west to east. The painted map draws the Rivoleta west of the hills and the Chalaari River east of them.
 - The titan beneath the Thundering Mountains and the city of Vetharak are described in jackal-mountains.md.
 - The painted map puts the Cerulean Crests and the River of Petals west of the hills, not south, and the main Jackal range east of them, not north.
+- Size, from the map: about forty miles by thirty, replacing "roughly forty square miles".
+- The travelers here come from the Titan Stairs by way of Stone Ford. The Chull Lands are far to the west and off this route.

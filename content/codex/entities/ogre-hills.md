@@ -2,7 +2,7 @@
 id: "2098"
 name: "Ogre Hills"
 entityType: wilderness
-blurb: "The Ogre Hills occupy the eastern Troyan Mountains, a region of broken terrain that supports the largest concentration of ogres in the Dalizi Highlands."
+blurb: "The Ogre Hills are the southwestern slopes of the Troyan Mountains, a region of broken terrain that supports the largest concentration of ogres in the Dalizi Highlands."
 coordinates: [370, 510]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L5818"]
@@ -12,13 +12,13 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Eastern Troyan Mountains, in highlands; [370,510] S matches."
+  notes: "Southwestern slopes of the Troyan Mountains, in highlands; [370,510] S matches."
 ---
-The Ogre Hills occupy the eastern Troyan Mountains, a region of broken terrain that supports the largest concentration of ogres in the Dalizi Highlands. The hills are named bluntly for their inhabitants; the Dalizi see no reason for poetry when describing monster territory.
+The Ogre Hills are the southwestern slopes of the Troyan Mountains, a region of broken terrain that supports the largest concentration of ogres in the Dalizi Highlands. The hills are named bluntly for their inhabitants; the Dalizi see no reason for poetry when describing monster territory.
 
 #### Geography
 
-The Ogre Hills cover roughly fifty square miles of broken terrain where the Troyan Mountains descend toward the approaches to the Elder Mountains. Elevations range from 4,000 to 7,000 feet, lower than the main Troyan peaks but still rugged. The terrain is a maze of narrow valleys, rocky ridges, and cave-studded hillsides that provide ideal habitat for creatures that prefer cover and ambush.
+The Ogre Hills are about sixty miles long and twenty wide, a stretch of broken terrain where the Troyan Mountains descend toward the bend of the Chalaari River and the Dalizi lowlands. Elevations range from 4,000 to 7,000 feet, lower than the main Troyan peaks but still rugged. The terrain is a maze of narrow valleys, rocky ridges, and cave-studded hillsides that provide ideal habitat for creatures that prefer cover and ambush.
 
 The vegetation is denser here than in the higher mountains: scrub oak, pine stands, and thick underbrush in the valleys. Water is relatively abundant, with several streams feeding down toward the Dalizi lowlands. The combination of cover, water, and proximity to raiding targets makes the hills prime ogre territory.
 
@@ -60,6 +60,10 @@ A valley in the southern hills where regular clan warfare has destroyed most veg
 
 #### Related Locations
 
-- Troyan Mountains — West and north, the larger range containing the hills
-- Elder Mountains — East, the ancient range beyond
-- Chalaari River — West, in the opposite direction from the hills
+- Troyan Mountains: north and east, the larger range containing the hills
+- Elder Mountains: far to the east, beyond the Troyans
+- Chalaari River: west, where travelers in the valley come within reach of the clans
+
+<!-- author-notes -->
+- Position, from the map: the southwestern slopes of the Troyans, near the bend of the Chalaari. The page had the hills at the eastern end of the range.
+- Size, from the map: about sixty miles by twenty, replacing fifty square miles.
