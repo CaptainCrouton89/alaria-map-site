@@ -17,7 +17,6 @@ visits:
   - "3306"
   - creature-vexlings
   - faction-the-moon-road
-  - person-mireth-aurevan
   - person-haldir-sennig
   - person-sigvar-dnyhak
   - person-ixchanil
@@ -27,7 +26,6 @@ visits:
   - person-renzo
   - person-veramus
   - person-idalina-cabral
-  - person-korvath-orrekan
   - person-ilva-merrekan
   - person-ruvek-sollekan
   - person-vorra-haldekan

@@ -5,7 +5,6 @@ summary: "Days 123 to 127. The last names are written down, the founder of the R
 playtime: "3–4 hours"
 visits:
   - tovekum
-  - manual-mphcqwrl-01eaj
   - manual-mphdxasg-s6po8
   - manual-mphdwfwf-2xx6w
   - "2676"
@@ -13,10 +12,8 @@ visits:
   - "3278"
   - cold-landing
   - creature-vexlings
-  - daemon-krondeum
   - person-korvath-orrekan
   - person-mireth-aurevan
-  - person-haldir-sennig
   - person-sigvar-dnyhak
   - person-idalina-cabral
   - person-nuvia
@@ -24,7 +21,6 @@ visits:
   - person-achtomo
   - person-dorrum-varnekan
   - person-ilva-merrekan
-  - person-norrun-tessekan
   - person-ruvek-sollekan
 ---
 
@@ -43,7 +39,7 @@ It is one of the players' first escapees who comes out with the bowl. Choose one
 ### What is true
 
 - The village has to decide what it is. In the spring that was an argument about food. Now there may be more than five hundred people here, and some of them know the names of generals.
-- [[person-mireth-aurevan|Mireth]] is coming. She crossed with a later landing and has walked the rest of the way alone. She arrives on the evening of day 123, whatever has happened to the queen.
+- [[person-mireth-aurevan|Mireth]] is coming. Salu has found the gap in the reef a mile south of the creek. She sailed from [[cold-landing]] on the night of day 122 with Mireth aboard, and she takes the boat through at first light on day 124, whatever has happened to the queen. Mireth has told a boat's crew where the village is. That breaks her own rule.
 - If the queen is dead, nobody will be living here next week who doesn't mean to fight for it every night. There is one way out, and it is open for three days.
 
 ### Before you start
@@ -52,10 +48,10 @@ Have the objections from [evening 6](/adventures/the-moon-road/tovekum) in front
 
 | | The hunt was stopped | The queen was wounded | The queen is dead |
 |---|---|---|---|
-| **The last few days** | Quiet | The brood has come up to the white stones every night and has not crossed | The brood has crossed every night since day 119. Everyone sleeps in canoes moored in the middle of the creek, tied side by side |
-| **Who is missing** | Those who landed later. They are a day away | Those who landed later. They are at [[cold-landing]] and cannot start before day 124 | Those who landed later are cut off at Cold Landing. Bettrum Reddekan and another charcoal-burner were taken on the first night, so there is no charcoal and the food is eaten cold |
-| **When the assembly meets** | After dark on day 124 | After dark on day 123 | At noon on day 124. It is the first ever held by daylight |
-| **What happens during it** | The rest of the column walks in | Somebody has to be fetched | The tide |
+| **The last few days** | Quiet | The brood has come up to the white stones every night and has not crossed | The brood has crossed every night since day 119. Everyone sleeps in canoes moored in the middle of the creek, tied side by side, without a light |
+| **Who is missing** | Those who landed later. They are a day away | Those who landed later. They are at Cold Landing and cannot start before day 124 | Those who landed later are cut off at Cold Landing. Bettrum Reddekan and another charcoal-burner were taken on the first night, so there is no charcoal and the food is eaten cold |
+| **When the assembly meets** | After dark on day 124 | After dark on day 124, the first night without the brood | At noon on day 124. It is the first ever held by daylight |
+| **What interrupts the evening** | The rest of the column walks in during the assembly | Somebody has to be fetched during the naming, on the night of day 123 | The tide |
 
 If the attack failed without hurting the queen, use the first column.
 
@@ -63,7 +59,11 @@ If the attack failed without hurting the queen, use the first column.
 
 Take the table from evening 6 and change it by what has happened since. The newcomers were twenty-five votes then. Now they are up to a hundred, the largest group in the shed, and most of them walked with the party. Point this out to the players. The village has become partly theirs, and the people who were here first have noticed.
 
-If the assembly voted on evening 6 to take nobody, the third group has been living beside the charcoal pits for two weeks. If it voted for thirty, the last column has been fed for three days and is not on the roll. Either way the first question tonight is theirs, and they have no vote on it.
+If the assembly voted on evening 6 to take nobody, the third group has been living beside the charcoal pits, outside the stones. If the queen was wounded or killed, Korvath went out on the night of day 119 and fetched them in himself, without asking anybody. If it voted for thirty, the last column has been fed for three days and is not on the roll. Either way the first question tonight is theirs, and they have no vote on it.
+
+### Characters who went to the hunters
+
+They need four days to walk in, and they arrive on day 123, in time for the naming. If the queen died, they walked by day and sat back to back at night with their eyes covered, and one of them is hurt. Anyone who was left on Halfway Island or at Cold Landing can arrive in Salu's boat.
 
 ### If the players do nothing
 
@@ -71,7 +71,7 @@ The village stays, hidden, with Korvath as speaker, and sends Mireth away with a
 
 ## Scene 1: Whatever you like
 <!-- scene id=what-the-village-decides-names type=event place=tovekum tag=core must-reach=false -->
-<!-- lead to=what-the-village-decides-mireth type=temporal via="somebody walks in alone at the end of the evening" reveals=person-mireth-aurevan -->
+<!-- lead to=what-the-village-decides-mireth type=temporal via="a boat comes through the reef at first light" reveals=person-mireth-aurevan -->
 
 This is the scene of ordinary life, and it takes the whole of day 123. If the queen is dead, play it by daylight, with a guard at the stones, and make it shorter. Do not leave it out.
 
@@ -81,11 +81,11 @@ Go round the players' cards. On evening 6 each escapee made something and said w
 
 ### The roll
 
-After dark, or in the afternoon if the queen was wounded or killed, Wenna opens the book. If the village has not agreed to take these people, she opens it anyway and says that writing is not deciding.
+After dark, or in the afternoon if the queen is dead, Wenna opens the book. If the village has not agreed to take these people, she opens it anyway and says that writing is not deciding.
 
 Use the same question as before: **What name do you want written?** This time let the players who were asked it first do some of the asking. Sessa Ovrekan can write now, and Wenna lets her hold the pencil.
 
-Ask it of each person from the last column whom the players know. Some answers, if you need them:
+Ask it of everyone the players know who has arrived since evening 6. People from the third group may have been here for some days, and Wenna has waited, so that their friends could be there. Some answers, if you need them:
 
 - Berrum Vellekan was a foreman. He gives his name so quietly that Wenna has to ask again. Orsa Pennekan is standing behind him. She was once in his gang. She waits to see whether he will turn round.
 - Tollum Fennekan asks whether he can think about it and come back tomorrow.
@@ -103,10 +103,12 @@ If the names were said on evening 6, Dorrum listens from the bench by the fire, 
 <!-- lead to=what-the-village-decides-assembly type=temporal via="she has come to answer to the assembly" -->
 
 ```read-aloud
-She comes in past the white stones by herself with a stick and a small bag. She is older than the picture people have of her. Hardly anyone here has a picture of her at all. A child brings her a bowl and asks what name she wants written, because that is what you say to people. She laughs, and then she has to sit down. "I've never been asked," she says. "I brought the first ones as far as the creek. Then I turned round and went back for some more."
+At first light a canoe comes up the creek with two passengers. One is a girl of seventeen, soaked to the skin and very pleased with herself. The other is an old woman with a stick and a small bag. She is older than the picture people have of her. Hardly anyone here has a picture of her at all. A child brings her a bowl and asks what name she wants written, because that is what you say to people. She laughs, and then she has to sit down. "I've never been asked," she says. "I brought the first ones as far as the creek. Then I turned round and went back for some more."
 ```
 
-If the assembly sent for her on evening 6, she has come to answer. If the party never carried the message, she has come because [[person-haldir-sennig|Haldir]] sent word, and it was time.
+If the assembly sent for her on evening 6, she has come to answer. If the party never carried the message, she has come because the last group is out of Gorath and it was time. Salu has left the boat inside the reef with [[person-achtomo|Achtomo]], who is not pleased with anybody.
+
+If the people of the later landing had no second guide, or if the queen is dead, they are in the boats as well, twelve to a boat. Mireth has told them to wait until the village has been asked.
 
 Before the assembly she wants to see two things: Tovek's grave, and the party. She asks them what she should say. She means it, and she has not been able to ask anybody that for twenty-two years. She will answer any question they still have, including where the silver comes from. If she signed the page for [[person-nuvia|Nuvia]] on evening 7, she tells them that she means to read it out.
 
@@ -125,7 +127,7 @@ She doesn't make excuses. If somebody asks what she would have done if they had 
 ## Scene 3: The assembly
 <!-- scene id=what-the-village-decides-assembly type=event place=tovekum tag=core must-reach=false -->
 <!-- lead to=what-the-village-decides-the-night type=temporal via="what the assembly has decided has to be done tonight" -->
-<!-- lead to=what-the-village-decides-the-stones type=temporal via="a man comes from the boundary stones with a message" reveals=person-idalina-cabral -->
+<!-- lead to=what-the-village-decides-the-stones type=temporal via="the woman on watch comes in from the boundary stones" reveals=person-idalina-cabral -->
 
 Use the same two sides of the room and the same rules as on evening 6. A speaker gives the name on the roll and the year. The party has no vote, and each party member may speak once. Korvath walks down the middle.
 
@@ -159,17 +161,17 @@ As before, each losing side chooses someone to say what it thinks will go wrong,
 Interrupt the last question. The people are standing on two sides, and Korvath has started to walk.
 
 ```read-aloud
-Somebody coughs, outside, in the dark. It is not one of yours. Then they come in between the posts, out of the trees, holding on to each other's sleeves: twenty people, thirty, with leaves in their hair. They have walked for ten days. They can see one small fire, with a wide empty space in front of it, and so that is where they go. They stop there, in the middle, and look at the people on the left, and at the people on the right. The old man is standing among them. He has forgotten to put his foot down.
+Somebody coughs, outside, in the dark. It is not one of yours. Then they come in between the posts, out of the trees, holding on to each other's sleeves: twenty people, thirty, with leaves in their hair. They can see one small fire, with a wide empty space in front of it, and so that is where they go. They stop there, in the middle, and look at the people on the left, and at the people on the right. The old man is standing among them. He has forgotten to put his foot down.
 ```
 
-These are the people of the later landing. Give the players anyone they know among them. If Stennum's sons are here and he is with this group, or the other way round, they find each other now.
+These are the people of the later landing. If they had a guide, they have walked for ten days. If not, they came in the boats with Mireth, the tide went out, they were cold, and they have walked up the empty creek. Give the players anyone they know among them. If Stennum's sons are here and he is with this group, or the other way round, they find each other now.
 
 Korvath does not finish his walk. He goes and gets the water. Then Wenna asks each of them what name they want written. When that is done, he puts the question again from the beginning, because now there are more people to ask.
 
 ## Scene 4: At the stones
 <!-- scene id=what-the-village-decides-the-stones type=event place=tovekum tag=optional must-reach=false -->
 
-Play this if [[person-idalina-cabral|Idalina Cabral]] turned back on evening 11, or if Teobal led the hunters and she was already with her brother. If the queen is dead, she comes in the afternoon of day 124, with her eyes on the trees and a hood in her belt.
+Play this if [[person-idalina-cabral|Idalina Cabral]] turned back on evening 11, or if Teobal led the hunters and she was already with her brother. They come on the night of day 124 if she stayed beside him on evening 11. If she went to the hunters' last camp, it is day 126 or 127, so play it after "Morning". If the queen is dead, the two of them are here only if [[person-olivar|Olivar]] walked with the column. In that case they have been sitting outside the stones with him since day 120, and the question is whether there is room for them in the boats.
 
 The woman on watch comes in and says that there are two people at the stones, humans. One of them is asking if they may come in. The other is asking if it is his turn to row.
 
@@ -194,23 +196,24 @@ There is no danger. Let the evening run on after the vote for as long as people 
 
 ### The queen was wounded
 
-The assembly is being held on the night of day 123, the last night on which the brood comes to the stones. While people are speaking there are pale lights between the trees, in a half circle, low down. Nobody mentions them. In the middle of the last question Orlum counts the front rows and says that his father hasn't come in.
+Play this during the naming, on the night of day 123. It is the last night on which the brood comes to the stones. While Wenna writes, there are pale lights between the trees, in a half circle, low down. Nobody mentions them. Then she asks for Bettrum Reddekan, to witness a name, and Orlum says that his father hasn't come in.
 
 Bettrum is at the charcoal pits, a mile up the creek and outside the stones. He stayed because a pit that is left alone burns through, and the whole village can see the glow of it. He is sitting quite still beside it with a wet sack over his head.
 
 He can be fetched by a few people who know the signs. The brood is on the ground (go back, slowly) and there is silver light on both sides (eyes down, and touch the person in front). Whoever leads has to bring them round by water. If [[person-ilva-merrekan|Ilva]] is here, she goes in front. Orlum wants to come with an axe. The brood has killed three villagers past the stones in twenty-two years, and all three were carrying one. Somebody has to get him to put it down.
 
-If they keep the rules, they bring him back. If someone breaks them, one person is hurt. If nobody goes, he walks in by himself at sunrise, grey with ash, and asks how the vote went.
+If they keep the rules, they bring him back. If someone breaks them, one person is hurt. If nobody goes, he walks in by himself at sunrise, grey with ash, and asks what he has missed. The assembly on the next night is quiet.
 
 ### The queen is dead
 
 Everyone can work this out, so tell the players all of it at once and let them plan.
 
-- **The gap.** A mile south of the creek mouth there is a gap in the reef, which can be used on days 124, 125 and 126 around low water. After that it is shut until day 147. [[person-ruvek-sollekan|Ruvek]] or Salu has found it, and is here or has sent a drawing.
-- **The tide.** Low water is an hour after dark. It opens the gap, and it also empties the creek, so nobody can sleep on the water tonight. It leaves the reef bare, which makes the gap calm. It also means that the [[creature-vexlings|Vexlings]] can walk out to it.
-- **The boats.** Sunna has thirteen pairs of canoes, lashed side by side with a deck between them. Together they carry 260 people as well as the paddlers. The Road's boats take twelve each, if the party sent for them. That is about half of the village.
-- **Where to.** The headland of the [[2676|Green Wilds]], sixty-five miles west over open water, sixteen hours each way. No Gorathi ship patrols there. The Dwelyn of Enapay claim it, and nobody has asked them. Going north is no use. [[2952|Raric Bay]] is that way, and everyone who has tried to live on it has failed.
-- **The light.** Somebody has to stand on the reef with a lamp to show the gap. For twenty-two years nobody in this village has shown a light to the sea. Whoever does it leaves last.
+- **The gap.** Salu came through it this morning. It can be used on days 124, 125 and 126 around low water, and then not until day 147. If she is not here, [[person-ruvek-sollekan|Ruvek]] has sent a drawing.
+- **The tide.** Low water is an hour after dark. The creek is full at noon and empty by nightfall, so nobody can sleep on the water tonight. The reef will be bare. That makes the gap calm, and it means that the [[creature-vexlings|Vexlings]] can walk out to it.
+- **The boats.** Sunna has thirteen pairs of canoes, lashed side by side with a deck between them. Together they carry 260 people as well as the paddlers, which is about half of the village. Each of the Road's boats that came takes twelve more.
+- **The rock island.** It lies offshore, six miles long, without a tree on it. The brood has never been seen there.
+- **Where to.** The headland of the [[2676|Green Wilds]], sixty-five miles west over open water, sixteen hours each way. No Gorathi ship patrols there. It is a dangerous forest too, and none of Ilva's signs work in it. The Dwelyn of Enapay claim it, and nobody has asked them. Their queen, Teyara, can grant land, and she wants to know what has poisoned that forest. Going north is no use. [[2952|Raric Bay]] is that way, and everyone who has tried to live on it has failed.
+- **The light.** If the canoes go through the gap in the dark, somebody has to stand on the reef with a lamp to show it. For twenty-two years nobody in this village has shown a light to the sea. Whoever does it leaves last.
 
 | Choice | What it means |
 |---|---|
@@ -218,24 +221,26 @@ Everyone can work this out, so tell the players all of it at once and let them p
 | **Everyone spends tonight on the rock island, and the first half crosses by daylight** | It is safer on the water, and there is time for only one crossing. The canoes reach a strange shore after dark, cannot land until morning, and are back too late. The others wait on the island until day 147 with what food they can carry. They are safe from the brood there, and thirsty |
 | **Stay and hold the village** | The hive settles after about six weeks. Haldir says what that will cost: somebody every few nights. Nobody will be able to burn charcoal or dig |
 
-People can choose differently from one another. Dannum stays, unless someone he respects asks him not to.
+People can choose differently from one another. If nobody holds the village, Dannum stays alone, unless someone he respects asks him not to.
 
-**Who goes in the first boats?** The party does not decide. The people at the creek do, with the players speaking for theirs, and there is an hour for it. Look at the "will not" lines on the cards. Haldra will not leave a sick person. Emmek will not be the last one out. Nerra will not let go of anybody in the water. The canoes have to go down on the afternoon ebb and wait behind the island, so whoever is in them will not see what happens in the village after dark.
+**Who goes in the first boats?** The party does not decide. The people at the creek do, with the players speaking for theirs, and there is an hour for it. Look at the "will not" lines on the cards. Haldra will not leave a sick person. Emmek will not be the last one out. Nerra will not let go of anybody in the water.
 
-**Getting everyone to the water.** The brood comes at nightfall. Four things protect the village tonight:
+**Getting everyone to the island.** Early in the afternoon the canoes go down on the ebb with the first half and land them on the rock island. Everyone else walks two miles down the bank to the outer rocks, where the children go to shout. The surf lets in only three canoes at a time. It is slow, and when it gets dark the last sixty people are still on the rocks and the brood is coming down the bank. Four things protect them:
 
-- [[person-olivar|Olivar]] and his Vexlings, if he walked with the column and somebody goes out to the stones and asks him to come one mile more.
-- Someone who can read the signs at the front.
+- Olivar and his Vexlings, if he walked with the column on evening 11. With the queen dead he has not gone home. He is sitting outside the stones, and somebody has to go out and ask him to come two miles more.
+- Someone at the front who can read the signs.
 - Someone at the back.
 - Ropes, and covered eyes.
 
-For each one missing, three people are lost. The first is hurt. The others are taken. As on evening 11, ask who is standing there before anyone knows why you want to know. Say the name once. There are boots on the mud in the morning.
+For each one missing, three people are lost. The first is hurt. The others are taken. As on evening 11, ask who is standing there before anyone knows why you want to know. Say the name once. There are boots on the rocks in the morning.
 
-**The lamp.** Give this to whoever asks for it. If two people ask, let them settle it. The player covers and uncovers a real lamp or a hand, three times, for each boat that goes through. Everybody at the table watches. Then describe the last thing the person on the reef can see: behind them the boat shed, with its one small fire still burning, because nobody could bring themselves to put it out.
+**A light in the village.** When a queen died in 3331 SD, the broods came to every house at Rabaceira that had a light in it. The party has heard this from Benvinda on evening 7 or from Tomaz on evening 11. If somebody thinks of it, and builds up the fire in the empty boat shed and hangs a lamp in every window, most of the brood goes there first. That makes up for one missing protection. It also tells everyone what a lamp on the reef will do.
 
-There is a place in the last canoe for the person with the lamp. If the four protections were all there, nothing goes wrong. If any were missing, the canoe has to go before the lamp gets to it, and the player says what happens then. It is a mile of rock with surf on one side. It could be swum by someone who has been taught.
+**The lamp.** Use this if the first half crosses tonight. An hour after dark the canoes leave the island for the gap. Give the lamp to whoever asks for it. If two people ask, let them settle it. The player covers and uncovers a real lamp or a hand, three times, for each boat that goes through. Everybody at the table watches. Then ask what the person on the reef can hear.
 
-If they stay and fight for the village, use the same four protections, once, for this night, and tell them that there are forty more.
+There is a place in the last canoe for whoever holds the lamp. If all four things protected the people on the rocks, the canoe waits, and nothing goes wrong. If one was missing, the brood is already on the reef, and the canoe has to leave before the lamp can reach it. The player says what happens then. The nearest end of the rock island is not too far for somebody who has been taught to swim.
+
+If they stay and fight for the village, use the same four protections, once, for this night, and tell them that there are five more weeks of it.
 
 ## Morning
 
