@@ -10,7 +10,7 @@ relations:
 review:
   aiWritten: true
 ---
-The Real Forest is a pine forest in the [[1913|Dalizi Wildlands]], north of [[manual-mph5opas-u7aq5|Dreamlake]]. In autumn its trees shed a pollen that mixes dreams with waking life. People who breathe it cannot tell whether they are awake or asleep, and they lose all sense of where they are. The [[manual-mph5p7yd-etzng|Merrin Thamia]] runs out of Dreamlake through the middle of the forest, and anyone who can follow it upstream will come to the druids at the lake, who help lost travelers.
+The Real Forest is a pine forest in the [[1913|Dalizi Wildlands]], north of [[manual-mph5opas-u7aq5|Dreamlake]]. In autumn its trees shed a pollen that mixes dreams with waking life, and people who breathe it cannot tell whether they are awake or where they are. The [[manual-mph5p7yd-etzng|Merrin Thamia]] runs out of Dreamlake through the middle of the forest, and anyone who can follow it upstream will come to the druids at the lake, who help lost travelers.
 
 The Pine Jester lives here, a wild and mischievous spirit that cannot be killed while the forest is alive. It likes to tell travelers that they are dreaming when they are awake, and some have jumped out of trees to wake themselves up.
 

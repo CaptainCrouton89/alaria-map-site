@@ -11,9 +11,9 @@ relations:
 review:
   aiWritten: true
 ---
-Ternor is the home of the Merchant of Glass, a cyclops who makes and sells glass weapons. He lives under the [[486|Desert of One Million Shards]], in a huge labyrinth whose walls, floors and ceilings are all glass. The entrance is on the bank of the [[manual-mph6s6fv-6xibr|Mahandri River]], near the lake around [[487|Ulm]].
+Ternor is the home of the Merchant of Glass, a cyclops who makes and sells glass weapons. He lives under the [[486|Desert of One Million Shards]], in a huge labyrinth whose walls, floors and ceilings are all glass. The entrance is near the [[manual-mph6s6fv-6xibr|Mahandri River]], a few miles above its mouth in the lake around [[487|Ulm]].
 
-The labyrinth attacks the mind with horrible visions. People see passages where there is solid glass, watch themselves die in the walls, and take their own companions for monsters, until they cannot tell what is real. None of it affects the merchant. A customer who stays at the entrance and calls for him is led in and out safely. Thieves who go in without him have to find their own way out.
+The labyrinth attacks the mind with horrible visions. People watch themselves die in the walls and take their own companions for monsters, but none of it affects the merchant. A customer who stays at the entrance and calls for him is led in and out safely. Thieves who go in without him have to find their own way out.
 
 <!-- author-notes -->
 - Silas's note gives the merchant, the glass weapons and an underground glass labyrinth of horrors that break the mind. What the horrors show people, and that the merchant leads customers through, are made up here.

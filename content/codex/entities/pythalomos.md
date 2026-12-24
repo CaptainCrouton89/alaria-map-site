@@ -13,4 +13,4 @@ relations:
 review:
   aiWritten: true
 ---
-High in the trees of the [[2712|Ishnit Jungles]], about seventy-five miles east of [[2713|Ekomorn]], is one of the lairs of the dragon [[creature-pythalomos|Pythalomos]]. Nobody on the ground can tell whether he is in it. Travelers from the west can ask the [[2798|North Naruaghin]], who distrust strangers but keep lookouts above his hunting grounds and know where he was last seen. He believes that he is a god, and if he has already eaten he may listen for a while to a captive who prays to him.
+High in the trees of the [[2712|Ishnit Jungles]], about seventy-five miles east of [[2713|Ekomorn]], is one of the lairs of the dragon [[creature-pythalomos|Pythalomos]]. Nobody on the ground can tell whether he is in it. Travelers from the west can ask the [[2798|North Naruaghin]], who distrust strangers but keep lookouts above his hunting grounds and know where he was last seen. He believes that he is the god of constrictor snakes, and if he has already eaten he may listen for a while to a captive who prays to him.

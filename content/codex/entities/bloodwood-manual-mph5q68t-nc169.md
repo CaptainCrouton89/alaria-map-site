@@ -13,7 +13,7 @@ review:
 ---
 Bloodwood is the forest south of [[1978|Misanda Mulu]] and the home of the [[race-orc-bloodreavers|Bloodreavers]]. The sap of its trees keeps blood from spoiling, and these orcs use the mixture for their tattoos and to stain their clothes, armor and weapons. Some of the blood is an enemy's and some comes from their own families, and both are used out of respect.
 
-Strangers tend to see the blood and draw their swords. The Bloodreavers are quiet people who will do anything to protect their families, and they fight often with Misanda Mulu, whose felling villages owe the state timber and cut deeper into the forest each year. A traveler who harms neither the trees nor the families is usually let through.
+Strangers tend to see the blood and draw their swords, but the Bloodreavers are quiet people who fight to protect their families. Their usual enemy is Misanda Mulu, whose felling villages owe the state timber and cut deeper into the forest each year. A traveler who harms neither the trees nor the families is usually let through.
 
 <!-- author-notes -->
 - This is the Bloodwood of Silas's note on the Bloodreavers. The Bloodwood in the Elder Wilds (bloodwood), about 770 miles north, is another forest.

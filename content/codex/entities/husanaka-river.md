@@ -10,9 +10,9 @@ relations:
 review:
   aiWritten: true
 ---
-The Husanaka rises in the western peaks of the [[1079|Krenglelan Range]], beside the valley of the earth dragon [[1080|Mitasslus]], at a spring in the lair of another dragon, [[creature-saygheod-the-forgotten|Saygheod the Forgotten]]. It runs southeast through the [[1011|Everwood]], crosses the [[1114|Piktiniti Desert]] and reaches the sea at the head of [[4270|Kettle Bay]]. Whoever drinks from it loses their long-term memory. They still know what they did that morning, but their childhood, their family and their trade are gone.
+The Husanaka rises in the western peaks of the [[1079|Krenglelan Range]], beside the valley of the earth dragon [[1080|Mitasslus]], at a spring in the lair of another dragon, [[creature-saygheod-the-forgotten|Saygheod the Forgotten]]. It runs southeast through the [[1011|Everwood]], crosses the [[1114|Piktiniti Desert]] and reaches the sea at the head of [[4270|Kettle Bay]]. Saygheod wanted to punish the world for forgetting him, so he made the water take the long-term memory of everybody who drinks it. They still know what they did that morning, but their childhood, their family and their trade are gone.
 
-The country around the river has very little other water, so thirsty people drink from it even after they have been warned. Its water becomes harmless once it leaves the desert, whether in a barrel or in the bay. A caravan can fill its barrels here, as long as it has brought enough clean water to last until then.
+There is very little other water near the river, so thirsty people drink from it even after they have been warned. The water becomes harmless once it has left the desert, and a caravan can fill its barrels here if it carries enough clean water to last until then.
 
 <!-- author-notes -->
 - The map paints the head of the river at the lair of Mitasslus. Silas's note puts its spring in the lair of Saygheod, so the page has the two dragons as neighbors.

@@ -6,7 +6,6 @@ blurb: "A collapsed gate on the ocean floor, where a diver who goes deep enough 
 coordinates: [487, 395]
 zoomLevel: 5
 relations:
-  - { rel: spatial, kind: within, target: "12" }
   - { rel: cosmology, kind: attunedTo, target: "magic-void", note: "the Void leyline is painted through the passage" }
 review:
   aiWritten: true

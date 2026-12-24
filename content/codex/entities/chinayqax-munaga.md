@@ -13,9 +13,7 @@ relations:
 review:
   aiWritten: true
 ---
-Between [[1227|Danak]] and [[1224|Atyeska]] lies the haunted forest of Chinayaqax Munaga. The Danaki and the Enti once sent envoys into it to make peace. The talks failed, the envoys were murdered, and their dead have never left. They have gone mad, and they attack orcs, minotaurs and strangers alike. [[creature-lusterwar|Lusterwar]] walk here too, warriors who came back because they love to fight, and only silvered weapons can kill them.
-
-People who have to go in do so by day and in a large group. The bark cutters of [[manual-mpigj1by-itb9w|Rikki]] shout numbers in turn, so that they know at once when somebody is missing. Anyone who only wants to get across follows [[manual-mpigid0a-0t3dw|Snow Creek]], whose gravel banks in summer and ice in winter keep them clear of the trees.
+Between [[1227|Danak]] and [[1224|Atyeska]] lies the haunted forest of Chinayaqax Munaga. The Danaki and the Enti once sent envoys into it to make peace, but the talks failed and the envoys were murdered. Their dead have gone mad, and they attack orcs, minotaurs and strangers alike. [[creature-lusterwar|Lusterwar]] walk here too, warriors who came back because they love to fight, and only silvered weapons can kill them. People who have to cross the forest follow [[manual-mpigid0a-0t3dw|Snow Creek]], on its gravel in summer and on its ice in winter, and keep out of the trees.
 
 <!-- author-notes -->
 - The name is spelled Chinayaqax Munaga, as painted. The page used to say Chinayqax Munaga.

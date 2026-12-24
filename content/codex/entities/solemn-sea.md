@@ -2,7 +2,7 @@
 id: "solemn-sea"
 name: "Solemn Sea"
 entityType: water
-blurb: "Open ocean on the western edge of the map, where crews keep blood and dead bodies out of the water."
+blurb: "Open ocean in the far west, where crews keep blood and dead bodies out of the water."
 coordinates: [15.68, 267.36]
 zoomLevel: 2
 relations:
