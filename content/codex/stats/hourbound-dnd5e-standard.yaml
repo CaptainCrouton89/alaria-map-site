@@ -1,0 +1,40 @@
+id: hourbound-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Hourbound"
+subtitle: "Medium elemental, neutral"
+defense:
+  ac: 15
+  acSource: "out of step"
+  hp: 78
+  hitDice: "12d8 + 24"
+  speed: { walk: 30 }
+abilities: { str: 10, dex: 18, con: 14, int: 12, wis: 16, cha: 10 }
+saves: { dex: 6, wis: 5 }
+skills: { insight: 7, perception: 5 }
+damageResistances:
+  - "necrotic, psychic"
+conditionImmunities:
+  - "exhaustion"
+  - "frightened"
+senses: { passivePerception: 15 }
+languages: ["the languages it knew in life"]
+cr: 4
+traits:
+  - name: "Half a Beat Early"
+    text: "The Hourbound can't be surprised and has advantage on initiative rolls. It answers a question before the speaker finishes asking it."
+  - name: "Wound Out of Time"
+    text: "When the Hourbound would take damage, roll a d6 before the damage is applied. On a 1, the wound closes as it is dealt and the Hourbound takes only half the damage. On a 6, the damage doesn't land until the end of the Hourbound's next turn, when it is applied once and doesn't trigger this trait again; if the Hourbound is reduced to 0 hit points by delayed damage, its departure has already begun, and it vanishes a moment before the blow arrives."
+  - name: "Desynced, Not Unstuck"
+    text: "A creature that casts *haste*, *slow*, or another spell that changes the speed of time in an area containing the Hourbound gains nothing against it; the Hourbound is immune to the spell. A Void-shaper's *dispel magic* (5th level or higher) ends this trait and Wound Out of Time for 1 minute. This doesn't free a living Hourbound. If its body has already been destroyed and only a remnant is left, the same spell cast by a Void-shaper frees the remnant for good."
+actions:
+  - name: "Multiattack"
+    text: "The Hourbound makes two Untimely Touch attacks."
+  - name: "Untimely Touch"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) force damage, and the target's speed is halved and it can't take reactions until the end of its next turn as its own moment slips."
+bonusActions:
+  - name: "Between Beats"
+    text: "The Hourbound moves up to half its speed. This movement doesn't provoke opportunity attacks."
+reactions:
+  - name: "Already Gone"
+    text: "When a creature the Hourbound can see makes an attack roll against it, the Hourbound imposes disadvantage on the roll. It can't use this reaction again until the start of its next turn."

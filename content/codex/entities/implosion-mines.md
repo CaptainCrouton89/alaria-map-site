@@ -16,7 +16,7 @@ review:
   action: keep
   notes: "Rewrote AI body to standard; §9-hardened the Collapse (over-extraction destabilizing the Dynus seam). Dropped legacy 'Vimlus' coinage for canon Dynus. Force edge + Heftbound being-legacy wired."
 ---
-The Implosion Mines are the ruins of an ancient dwarven civilization that mined by force rather than by pick. The dwarves of this era worked a Dynus seam that ran beneath their mountain, and they had learned to use it with a control no one has matched since. A measured pulse of force collapsed a pocket of ore-bearing rock inward, crushing it loose from the surrounding stone without bringing the roof down. The method took decades to refine and generations to master. It also, in the end, killed every dwarf who knew it.
+The Implosion Mines are the ruins of an ancient dwarven civilization that mined by force rather than by pick. The dwarves of this era worked a seam of force, the element of weight and motion, that ran beneath their mountain, and they had learned to use it with a control no one has matched since. A measured pulse of force collapsed a pocket of ore-bearing rock inward, crushing it loose from the surrounding stone without bringing the roof down. The method took decades to refine and generations to master. It also, in the end, killed every dwarf who knew it.
 
 The seam breached around 20,000 BSD. No single reckless working tore it. The dwarves had simply drawn on it too long. Each implosion took a little more force out of the seam than the seam settled back between draws, and across centuries of mining the deficit compounded, the way a well drawn faster than it fills runs dry. The seam stopped settling. Then it failed all at once. Every measured pulse the dwarves had ever spent came back out in a single moment, and an entire range folded inward onto the city in the space of a few breaths. What the breach left behind was a crater, and very little else.
 
@@ -24,9 +24,9 @@ The ground there has never gone back to behaving. Gravity pulls inward from ever
 
 > A weighted line lowered into the crater does not hang straight. It curves inward as it goes down, and below a certain depth it lies flat against the inner slope and will not come back up. Survey crews who have tried it lose the line and keep the story: that something at the bottom takes the end and holds on.
 
-The breach left things living in the ruin, after a fashion. The miners who stood closest when the seam tore did not all simply die. The force that came loose worked into some of them and stayed, and what it made still moves through the crater. Surveyors call them the Heftbound and sort them into two kinds by which way the lodged force pushes, one driven outward and one turned inward. They are the only part of the lost city that still answers a visitor.
+The dead miners still walk the ruin. The loose force was driven into some of those who stood closest to the seam as they died, and their bodies got up again. Surveyors call them the Heftbound and sort them into two kinds. Crushers fall on anything warm. Gravity Wells drag it toward them. The same thing still happens to miners in other places, when a working breaks into a seam of force.
 
-Most accounts hold that everyone died in the Collapse. The accounts are reasonable, since nothing should survive a mountain folding shut, and the Heftbound are the standing argument against them.
+Most believe everyone died in the Collapse. Most believe this.
 
 The dwarves metered the seam with one master regulator, the engine that held the whole working in balance against itself. It sat at the heart of the works, which is now the heart of the crater, under the deepest reach of the inward pull where no surveyor has ever stood. It is still down there, and it is still holding charge. Whatever keeps the crater's gravity bent the way it is bent has a source, and the source could in principle be found, broken, or made to run again.
 
@@ -40,10 +40,10 @@ Five-part ruin-legacy pattern, now complete:
 1. Terrain scar — the inward-folded crater (a Force-typed scar: collapse, not burn or freeze).
 2. Leyline instability — the Dynus seam left erratic; permanent inward-bent gravity across the crater.
 3. Adapted/spawned ecology — the Heftbound (creature-heftbound), the crater's force-bound beings; field-named Crushers (force-driven-outward) and Gravity Wells (force-turned-inward). Authored as Task 2.
-4. Knowledge gap — "most believe everyone died." The Heftbound disprove it; the method and records died with the city, so no one living can read the seam the way the dwarves did.
+4. Knowledge gap — "Most believe everyone died in the Collapse. Most believe this." is Silas's line, and whether anyone survived is his to decide. The Heftbound do not settle it, because they died there; the method and records died with the city, so no one living can read the seam the way the dwarves did.
 5. Sealed artifact — the master regulator at the crater's heart, still holding charge, the source of the bent gravity. Previously only implied; now stated.
 
-THE PLAYERS' LEVER (payoff): the master regulator is a defeatable, negotiable object, not an inert mystery. It sits at the gravity-center where the inward pull is strongest — reaching it is the dungeon. A party that recovers, breaks, or restarts it could: calm the crater (release the bent gravity, ending the Heftbound's making and the pull that traps survey crews); unleash the stored Force charge (a Dynus spillover — a second, smaller Collapse); or restart the dwarves' controlled tap and reopen implosion-mining for whoever holds it. The Heftbound guard the approach without meaning to — gravity simply runs toward the Gravity Wells, and the Crushers fall on anything warm.
+THE PLAYERS' LEVER (payoff): the master regulator is a defeatable, negotiable object, not an inert mystery. It sits at the gravity-center where the inward pull is strongest — reaching it is the dungeon. A party that recovers, breaks, or restarts it could: calm the crater (release the bent gravity, ending the pull that traps survey crews; the crater's Heftbound were all made on one day and no more are being made there); unleash the stored Force charge (a Dynus spillover — a second, smaller Collapse); or restart the dwarves' controlled tap and reopen implosion-mining for whoever holds it. The Heftbound guard the approach without meaning to — gravity simply runs toward the Gravity Wells, and the Crushers fall on anything warm.
 
 EDGES (one direction only; reverse computes at build):
 - spatial/within → 1962 (unchanged; container).

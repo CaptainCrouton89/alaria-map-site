@@ -1,0 +1,33 @@
+id: vexlings-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Vexling"
+subtitle: "Small monstrosity, unaligned"
+defense:
+  ac: 14
+  acSource: "natural armor"
+  hp: 27
+  hitDice: "6d6 + 6"
+  speed: { walk: 40, climb: 40 }
+abilities: { str: 12, dex: 16, con: 12, int: 9, wis: 14, cha: 13 }
+skills: { perception: 4, stealth: 5 }
+damageImmunities:
+  - "acid"
+senses: { darkvision: 60, passivePerception: 14 }
+languages: ["—"]
+cr: 2
+traits:
+  - name: "Spider Climb"
+    text: "The Vexling can climb difficult surfaces, including upside down on ceilings and branches, without needing to make an ability check."
+  - name: "Brood Tactics"
+    text: "The Vexling has advantage on an attack roll against a creature if at least one of the Vexling's allies is within 5 feet of the creature and the ally isn't incapacitated. A brood singles out spellcasters and officers first."
+  - name: "Silver Gaze"
+    text: "When a creature that can see the Vexling's eyes starts its turn within 30 feet of it, the Vexling can force it to make a DC 11 Wisdom saving throw if the Vexling isn't incapacitated and can see the creature. On a first failed save, the creature's speed becomes 0 until the end of its turn. If it fails again on its next turn, it is charmed and tranced: it is incapacitated and on each of its turns moves its full speed to follow the brood into the dark. The trance ends if the creature takes damage, an ally uses an action to shake or shove it, or the creature's eye contact with the Vexling that gazed at it is broken for any reason. Consecutive failed saves count only while that eye contact holds unbroken; once it breaks, the next failed save counts as a first failure. Unless surprised, a creature can avert its eyes at the start of its turn to avoid the save; it then has disadvantage on attack rolls against Vexlings until the start of its next turn."
+  - name: "Corrosive Ichor"
+    text: "When the Vexling takes piercing or slashing damage from a melee attack made within 5 feet of it, the attacker must succeed on a DC 11 Dexterity saving throw or take 5 (2d4) acid damage. Separately, when any melee attack made within 5 feet of the Vexling drops it to 0 hit points, whatever the damage type, the attacker must make that save against the dying spray instead, taking 14 (4d6) acid damage on a failed save, or half on a success. Attacks with reach weapons from 10 feet away trigger neither. Spilled ichor stays live for about an hour, then dries to inert silver grit."
+actions:
+  - name: "Mandibles"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 6 (1d6 + 3) piercing damage plus 3 (1d6) acid damage."
+bonusActions:
+  - name: "Fade into the Green"
+    text: "The Vexling takes the Disengage or Hide action. A brood that has lost half its number uses this to break contact and return later from a better position."

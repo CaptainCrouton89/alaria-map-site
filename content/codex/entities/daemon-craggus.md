@@ -32,7 +32,7 @@ During the roughly 11,600 years of the Age of Craggus, human civilization rebuil
 
 The Laughing Plague struck about 33,400 years ago and opened the Lost Ages. The disease did not kill Craggus directly; what killed him was what the Plague did to faith. The Plague's victims went mad with fever and laughed as they killed one another, and anyone who listened to the laughter for long enough caught it too. Whole congregations died at each other's hands, and people who were still sane stopped gathering to pray. That dissolved the structured faith that had sustained Craggus for more than eleven thousand years.
 
-At his peak, tens of millions contributed daily prayer: a word at planting, a gesture at dawn, the habitual devotion of a civilization that had rebuilt itself under his name. The Plague stripped it away in under a century. When Craggus had less life left in reserve than five hundred people give in a single prayer each, he died.
+At his peak, tens of millions contributed daily prayer: a word at planting, a gesture at dawn, the habitual devotion of a civilization that had rebuilt itself under his name. The Plague stripped it away in under a century. He went on spending the store of life that their prayers had given him, and very little came in to replace it. When Craggus had less life left in reserve than five hundred people give in a single prayer each, he died.
 
 No successor deity ever achieved comparable pan-human reach. The Lost Ages that followed his death were marked by exactly that loss.
 

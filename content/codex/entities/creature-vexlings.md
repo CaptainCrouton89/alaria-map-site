@@ -6,6 +6,9 @@ blurb: "The apex predators of the Moon Wilds: spider-goblin things with a hypnot
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-vexlings/banner.webp
 aliases: ["the Vexlings"]
 tags: ["moon-wilds", "gorath", "shacklands", "predator", "hive"]
+role: soldier
+statblocks:
+  - { id: vexlings-dnd5e-standard, system: dnd5e, label: "Standard", cr: 2 }
 ---
 The Vexlings are the reason Gorath's western frontier is a river and not a horizon. They are the apex predators of the Moon Wilds, and for most of the empire's three centuries the legions took them for animals: abundant, lethal, and stupid. That reading held until about ten years ago, when the things in the jungle began setting the kind of ambushes a tactician would recognize. The Gorathi name describes the effect they have on a soldier, not the creature itself. What a Vexling actually is, no one outside the Wilds can say.
 
@@ -48,13 +51,13 @@ The answer, as far as anyone in Gorath has pieced it together, is that the hive 
 
 She is better understood as an office than an individual. The hive fills the role; the creature in it is only the current occupant. This distinction is not academic, and the empire has not grasped it.
 
-General Drauso has. The man the Wilds campaign unmade has staked the largest bounty in Gorath's history on the Argent Mother's death and argued it to the throne as the blow that breaks the hive for good. The marches tell a colder story. Kill the Argent Mother and the broods do not scatter. Within a season another has risen to the role, by a process no one has watched and survived to explain. What is certain is the aftermath. A hive that was territorial becomes a hive that hunts, and it carries the grudge to the river and across it. Drauso's bounty will not solve the Moon Wilds. It is the surest way yet devised to turn a border the empire can hold into a war it cannot. He does not believe this. The throne has not been told.
+General Drauso, the man the Wilds campaign unmade, has argued the throne into posting the largest bounty in Gorath's history on the Argent Mother's death, as the blow that breaks the hive for good. The marches tell a colder story. Kill the Argent Mother and the broods do not scatter. Within a season another has risen to the role, by a process no one has watched and survived to explain. What is certain is the aftermath. A hive that was territorial becomes a hive that hunts, and it carries the grudge to the river and across it. Drauso's bounty will not solve the Moon Wilds. It is the surest way yet devised to turn a border the empire can hold into a war it cannot. He does not believe this. The throne has been warned, and does not believe it either.
 
 ### The mercy-brood
 
-Set every rule of the Vexlings down and there is one brood in the western Wilds that breaks all of them. It does not kill on sight. It shelters the people who wander into its range rather than running them down, and refugees who have come through that stretch of jungle describe being watched, escorted, and let go.
+Set every rule of the Vexlings down and there is one brood in the western Wilds that breaks all of them. It does not kill on sight. Other broods will let a frightened family pass. This one shelters the people who wander into its range, and refugees who have come through that stretch of jungle describe being watched, escorted, and let go.
 
-At the brood's center is a tranced man the Vexlings took years ago and never consumed, a Gorathi war-chaplain named Olivar. Around him the brood's behavior bent out of true. Whatever a hostage like him is to the hive, his brood treats the lost and the fleeing the way the others treat prey, and the difference has kept a thin road open through the deadliest ground on the continent.
+At the brood's center is a tranced man the Vexlings took years ago and never consumed, a Gorathi war-chaplain named Olivar. Around him the brood's behavior bent out of true. Whatever a hostage like him is to the hive, his brood protects the lost and the fleeing, and that has kept a thin road open through the deadliest ground on the continent.
 
 It costs them. The hive treats the mercy-brood as a thing gone wrong, and other broods hunt it. The aberration is real, it is rare, and it is dying by degrees. It is also the only evidence anyone has that a Vexling can choose to be something other than the worst thing in the dark.
 

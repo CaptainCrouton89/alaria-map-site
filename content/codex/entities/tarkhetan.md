@@ -22,7 +22,9 @@ Tarkhetan stands on the north shore of the Needle, the narrowest water in the Ta
 
 King Selron II governs from the Imperial Hall, a structure the Neferati founders raised six centuries ago and that every subsequent dynasty has been careful not to alter. The city's ceremonial vocabulary is still Neferati in form: the architecture, the processional routes, the feast calendars. The humans who hold it maintain the forms of what they displaced.
 
-The imperial cathedral beyond Kisne, about thirty miles northeast of the city, houses the **Evertorch**—the eternally burning flame that Neferati founders kindled from the sacred fire of Yaif. It has burned since Tarkhetan was founded, through every political transition, every dynasty change, every war. No emperor has extinguished it. No one has tried. The Evertorch is the one symbol all factions agree is too dangerous to touch. For a coronation the court travels from the Imperial Hall through Kisne to the cathedral.
+The imperial cathedral beyond Kisne, about thirty miles northeast of the city, houses the Evertorch—the eternally burning flame that Neferati founders kindled from the sacred fire of Yaif. It has burned since Tarkhetan was founded, through every political transition, every dynasty change, every war. No emperor has extinguished it. No one has tried. The Evertorch is the one symbol all factions agree is too dangerous to touch. For a coronation the court travels from the Imperial Hall through Kisne to the cathedral.
+
+![The nave of the Evertorch's cathedral beyond Kisne: Neferati sun-and-flame carving on the columns, Neferati priests closest to the fire their founders lit, and Selron II's human court watching a flame no emperor has dared put out.](https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/manual-mpha3di4-etrb5/illo-evertorch-nave.webp)
 
 Tarkhetan is a city of merchants and functionaries as much as soldiers. The strait trade fills its coffers, and its port handles more cargo than any other city in the region. Embassies from the Kingdoms of Fire maintain a permanent presence—too numerous, the court has noted, and too interested in the cathedral.
 

@@ -1,0 +1,30 @@
+id: trolls-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Troll"
+subtitle: "Large giant, chaotic evil"
+defense:
+  ac: 12
+  acSource: "natural armor"
+  hp: 114
+  hitDice: "12d10 + 48"
+  speed: { walk: 40 }
+abilities: { str: 20, dex: 8, con: 18, int: 5, wis: 8, cha: 6 }
+saves: { con: 6 }
+senses: { passivePerception: 9 }
+languages: ["Common"]
+cr: 4
+traits:
+  - name: "Runs Them Down"
+    text: "When a creature the troll can see moves out of its reach, the troll can follow: on its next turn it can take the Dash action as a bonus action, but only to move toward that creature."
+  - name: "Thick-Headed"
+    text: "The troll has disadvantage on saving throws against illusions and on Wisdom (Insight) checks. Fresh meat dropped within 30 feet of a hungry troll draws it: it must succeed on a DC 10 Wisdom saving throw or spend its next turn moving to the meat and eating it."
+actions:
+  - name: "Multiattack"
+    text: "The troll makes two attacks: one with its fist and one with its grab, or one with its fist and one bite against a creature it is grappling."
+  - name: "Fist"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage."
+  - name: "Grab"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one Medium or smaller creature. *Hit:* 12 (2d6 + 5) bludgeoning damage, and the target is grappled (escape DC 15). The troll can grapple one creature at a time."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one creature grappled by the troll. *Hit:* 16 (2d10 + 5) piercing damage."

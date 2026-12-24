@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: lurker
+statblocks:
+  - { id: agtakkeri-dnd5e-standard, system: dnd5e, label: "Standard", cr: 22 }
 ---
 The Flayed Banner. The Skinning Wind. Agtakkeri has many names among Gorathi sailors, none spoken willingly.
 
@@ -21,7 +24,7 @@ Agtakkeri's hatred of Gorath is petty, personal, and very, very old. None of it 
 
 When Gorathi explorers first charted the northern islands six centuries ago, they encountered Agtakkeri's territory. The dragon demanded tribute, the traditional arrangement between dragons and the foolish mortals who sailed near their lairs. The expedition's commander, a man named Veryx, refused. Worse, when Agtakkeri's priest-envoy arrived to negotiate, Veryx had him killed and his body displayed on the ship's prow.
 
-This insult began the grudge. The wound deepened two centuries later when another Veryx, a descendant of the original who had made his name as a dragonslayer, tracked Agtakkeri to Shinori and scarred the dragon's left eye in single combat. The dragonslayer escaped. His descendants hold minor noble titles in Azantir to this day. Agtakkeri knows their names.
+This insult began the grudge. The wound deepened four centuries later when another Veryx, a descendant of the original who had made his name as a dragonslayer, tracked Agtakkeri to Shinori and scarred the dragon's left eye in single combat. The dragonslayer escaped. His descendants hold minor noble titles in Azantir to this day. Agtakkeri knows their names.
 
 What started as a territorial dispute and metastasized through personal injury has become something like a religion for Agtakkeri. The dragon keeps a mental ledger of every Gorathi ship sunk, currently somewhere in the hundreds. It is keeping score, not protecting anyone.
 
@@ -55,7 +58,7 @@ Agtakkeri is ancient, cunning, and fights in an environment it knows perfectly. 
 More frustrating for Gorath: Agtakkeri is patient. It doesn't attack every ship, just enough to make the northern route unusable. Captains never know if this voyage will be the one. The psychological toll breaks crews faster than direct attacks ever could.
 
 ### Shinori Island
-Agtakkeri's lair occupies the eastern face of Shinori Island, a network of sea caves accessible only at low tide or by swimming through flooded tunnels. The island itself is uninhabited—even the desperate avoid it. Pukot Island to the north and the Liki Forest island to the south give Shinori wide berth.
+Agtakkeri's lair occupies the eastern face of Shinori Island, a network of sea caves accessible only at low tide or by swimming through flooded tunnels. The island itself is uninhabited—even the desperate avoid it. Pukot Island to the northeast and the Liki Forest island to the south give Shinori wide berth.
 
 The shores are scattered with wreckage: rotting ship timbers, corroded metal fittings, and bones. Many bones. Some are arranged deliberately, a dragon's idea of decoration or warning.
 
@@ -67,12 +70,12 @@ Agtakkeri's scales are the dark green of jungle canopy at twilight—almost blac
 The dragon moves through water as easily as air, capable of holding its breath for hours and striking from beneath the waves. Salt crusts the scales permanently; Agtakkeri smells of brine and something else, something chemical and choking, the residue of its poison breath.
 
 ### Hooks
-- **The Bounty Hunt**: Gorath offers enough gold to change a party's life forever. The moral weight might change them too.
+- The Bounty Hunt: Gorath offers enough gold to change a party's life forever. The moral weight might change them too.
 
-- **Protect the Monster**: Tamadrezan resistance asks the party to stop a major Gorathi dragonslaying expedition. Success means keeping a torturer alive. Failure means sealing the escape routes.
+- Protect the Monster: Tamadrezan resistance asks the party to stop a major Gorathi dragonslaying expedition. Success means keeping a torturer alive. Failure means sealing the escape routes.
 
-- **The Survivor's Revenge**: A Drasnian dwarf who watched fellow slaves drown in an Agtakkeri attack wants the dragon dead, for the innocents it murdered rather than for Gorath. They don't care about the political consequences.
+- The Survivor's Revenge: A Drasnian dwarf who watched fellow slaves drown in an Agtakkeri attack wants the dragon dead, for the innocents it murdered rather than for Gorath. They don't care about the political consequences.
 
-- **What the Dragon Knows**: Agtakkeri has observed Gorathi naval operations for two centuries. It knows shipping schedules, patrol routes, and the locations of hidden supply caches. This information could be invaluable to the right buyer, but the dragon only negotiates with those who bring it a Gorathi captain, alive.
+- What the Dragon Knows: Agtakkeri has observed Gorathi naval operations for two centuries. It knows shipping schedules, patrol routes, and the locations of hidden supply caches. This information could be invaluable to the right buyer, but the dragon only negotiates with those who bring it a Gorathi captain, alive.
 
-- **The Veryx Heir**: One of the dragonslayer's descendants has had enough of looking over their shoulder. They want to finish what their ancestor started, or broker a peace, if such a thing is possible with a dragon keeping a six-century grudge.
+- The Veryx Heir: One of the dragonslayer's descendants has had enough of looking over their shoulder. They want to finish what their ancestor started, or broker a peace, if such a thing is possible with a dragon keeping a six-century grudge.

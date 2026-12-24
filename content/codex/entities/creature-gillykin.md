@@ -5,7 +5,10 @@ entityType: creature
 blurb: "The changed descendants of the Gorathi who survived the Night of Roots, most of them living in the drowned ruins of Qlyp Augo."
 tags: ["race", "lethos", "shacklands", "transformed"]
 sources:
-  - "bestiary/Rootborn.md"
+  - "bestiary/Gillykin.md"
+role: controller
+statblocks:
+  - { id: gillykin-dnd5e-standard, system: dnd5e, label: "Rootborn Watcher", cr: 1 }
 review:
   aiWritten: false
   action: keep
@@ -66,7 +69,7 @@ The Rootborn have asked for outsiders, specifically, to carry out a task within 
 
 <!-- author-notes -->
 - 452 PR is now 3076 SD.
-- The bound part of the dead is the spirit, not the soul.
+- The bound part of the dead is the spirit, not the soul. "Woven into the jungle forever" is Silas's wording. It does not settle what happens to the Gorathi dead if the Binding breaks, which is undecided (lethos).
 - The survivors came out of the swamps days after the Night of Roots, and a few Rootborn live in Mititai (lethos).
 
 Possible answers: what is buried under Qlyp Augo, who offered the survivors the choice, what they gave up, and what the Rootborn want outsiders to do. Each of these is a complete set.

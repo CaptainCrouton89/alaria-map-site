@@ -67,6 +67,16 @@ No consensus has emerged. The Ix'Lorett continue their crafts, tend their wounde
 
 The mountains still hold. For now, that's enough.
 
+#### The Village That Stopped Waiting
+
+It was not enough for Ixkelluun, a village in the western foothills, a few miles from the bottom of the Miners' Pass. Last summer its people pulled down their glass kilns and used the bricks to build a fort across the trail. No village had ever done such a thing without the council's consent. Its soldiers let children through, with one grown person to look after them, and they carry through anyone who can't walk twenty paces. They send everyone else back up to the fighting. The defenders of the pass call it Turnback.
+
+Among the Ix'Lorett a workshop is a family, and each one has a color of glass that nobody else can make. The families argue about how a face will look from the far end of a hall, and they set each piece at a slight angle so that the light moves when you walk past. Ixkelluun made the deep blue. Its kilns are gone now. Three people know the recipe, and two of them are fighting on the pass.
+
+On the longest wall of the council's hall is a mosaic of a procession, with one figure for each village. A decision counts once it has been set into that wall. One village left the council long ago, and the others picked its figure out of the mosaic and filled the space with a picture of a curtain. They missed a hand. It is still there, resting on a column.
+
+The council cannot order the fort pulled down, because every village has to agree and Ixkelluun refuses. It cannot give the fort its consent either, because others refuse that. If every other village agreed, it could take Ixkelluun's figure out of the wall and decide without it. That has been done only once, to the village that chose to leave. Or it could let the fort stand with nothing decided, and then any village may do as it likes. Ixbrevuk, the oldest delegate, has a proposal of her own: keep the fort, but let the healers choose who goes back. She has asked for an answer before the snow melts on the pass. Nobody can remember a delegate naming a date before.
+
 #### The Forest
 
 M'Svyla is old growth, the kind of forest that remembers when different creatures walked beneath its canopy. Broadleaf trees dominate (oak, ash, and species with no common tongue names), their crowns forming a broken ceiling that filters light into green-gold shafts. The understory is dense but navigable, threaded with game trails that the Ix'Lorett have walked for generations.

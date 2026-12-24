@@ -1,0 +1,39 @@
+id: cinderbound-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Cinderbound"
+subtitle: "Medium elemental, unaligned"
+defense:
+  ac: 13
+  acSource: "packed ash"
+  hp: 67
+  hitDice: "9d8 + 27"
+  speed: { walk: 25 }
+abilities: { str: 16, dex: 10, con: 16, int: 5, wis: 10, cha: 8 }
+damageVulnerabilities:
+  - "cold"
+damageImmunities:
+  - "fire, poison"
+conditionImmunities:
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["understands the languages it knew in life but can't speak"]
+cr: 3
+traits:
+  - name: "Drawn to Heat"
+    text: "On its turn the Cinderbound moves toward the warmest creature or fire it can sense within 120 feet. A creature that carries no lit flame and is soaked in water or covered in snow or frost counts as cold, and the Cinderbound ignores it while any warmer target is in range."
+  - name: "Live Coal"
+    text: "A creature that starts its turn within 5 feet of the Cinderbound takes 3 (1d6) fire damage. Whenever the Cinderbound is subjected to fire damage, its coal-lines brighten and it regains hit points equal to half the fire damage before its immunity applies."
+  - name: "Seam-Drain"
+    text: "While the Cinderbound is within 300 feet of the open Yolus seam of the World Fire, it has disadvantage on attack rolls and loses its Live Coal trait, though it keeps its fire immunity. If it is held within 30 feet of the seam for 1 hour, the fire drains back into the seam and lets go of everything it was holding. The Cinderbound is destroyed and leaves no Lingering Heat. If the seam surges during that time (the GM decides, or rolls a 1 on a d6 every 10 minutes), the hour starts again."
+  - name: "Lingering Heat"
+    text: "When the Cinderbound drops to 0 hit points, its body falls to ash and the fire stays in that 5-foot space, still holding whatever it held. A creature that enters the space or starts its turn there takes 7 (2d6) fire damage, and flammable objects in the space ignite. Water or cold damage suppresses the heat for 1 hour. The heat moves with the ground if the ground is dug up in one piece. It ends only if it is held within 30 feet of the open seam for 1 hour, as in Seam-Drain, or if a Void-shaper casts *dispel magic* on it at 5th level or higher."
+actions:
+  - name: "Multiattack"
+    text: "The Cinderbound makes two Ash Fist attacks. It can replace one of them with Embrace."
+  - name: "Ash Fist"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) bludgeoning damage plus 3 (1d6) fire damage."
+  - name: "Embrace"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one Medium or smaller creature. *Hit:* 10 (2d6 + 3) fire damage, and the target is grappled (escape DC 13). Until the grapple ends, the target takes 7 (2d6) fire damage at the start of each of its turns, and the Cinderbound can't use Embrace on another target."

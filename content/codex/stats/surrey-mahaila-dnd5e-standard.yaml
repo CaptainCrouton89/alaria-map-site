@@ -1,0 +1,65 @@
+id: surrey-mahaila-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Surrey Mahaila"
+subtitle: "Huge dragon, lawful neutral"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 225
+  hitDice: "18d12 + 108"
+  speed: { walk: 40, climb: 40, swim: 60 }
+abilities: { str: 25, dex: 12, con: 22, int: 20, wis: 17, cha: 21 }
+saves: { dex: 6, con: 11, wis: 8, cha: 10 }
+skills: { arcana: 10, insight: 8, perception: 13 }
+damageResistances:
+  - "cold, necrotic"
+conditionImmunities:
+  - "charmed"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 23 }
+languages: ["Common", "Draconic", "Sylvan"]
+cr: 16
+traits:
+  - name: "Amphibious"
+    text: "Surrey Mahaila can breathe air and water."
+  - name: "Legendary Resistance (2/Day)"
+    text: "If she fails a saving throw, she can choose to succeed instead. While the Faesong around Lise remains poisoned she has only these two uses; if the corruption is cleansed she regains the third use she had before her sickness."
+  - name: "Faesong Sickness"
+    text: "The poisoned song has dulled her. At the start of each of her turns, roll a d6. On a 1, she can't use Slumber Breath or Maddening Song this turn, and her speed is halved until the start of her next turn. A creature that plays or sings a calming tune as an action within 30 feet of her, succeeding on a DC 15 Charisma (Performance) check, makes her next d6 roll automatically a 1 if the singer is her enemy, or prevents the roll entirely if she trusts the singer."
+  - name: "Queen's Bond"
+    text: "While Queen Teyara Greenmantle is within 1 mile and both are conscious, Surrey Mahaila knows the queen's location and can't be surprised, and the queen can't be surprised either."
+actions:
+  - name: "Multiattack"
+    text: "Surrey Mahaila makes two attacks: one with her bite and one with her coils. She can replace the bite with a use of Maddening Song."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 18 (2d10 + 7) piercing damage plus 7 (2d6) necrotic damage."
+  - name: "Coils"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 16 (2d8 + 7) bludgeoning damage, and the target is grappled (escape DC 20). Until this grapple ends, the target is restrained and takes 16 (2d8 + 7) bludgeoning damage at the start of each of its turns. She can grapple one creature at a time this way."
+  - name: "Maddening Song"
+    text: "She hums a fragment of the corrupted Faesong at one creature she can see within 60 feet. The target must succeed on a DC 18 Wisdom saving throw or take 22 (4d10) psychic damage and, until the end of its next turn, use its action only to make one melee attack against a random creature within reach, or do nothing if none is in reach. On a success, the target takes half damage and suffers no other effect."
+  - name: "Slumber Breath (Recharge 5–6)"
+    text: "She exhales dark, damp mist in a 60-foot cone. Each creature in that area must succeed on a DC 19 Constitution saving throw or fall unconscious for 1 minute. The effect ends for a creature if it takes damage or someone uses an action to shake it awake. Creatures that don't need to breathe, or that are immune to being charmed, are unaffected."
+reactions:
+  - name: "Slip the Blow"
+    text: "When a creature she can see hits her with a melee attack, she adds 4 to her AC against that attack, possibly causing it to miss, as her wet scales turn the blade."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Surrey Mahaila makes a Wisdom (Perception) check."
+  - name: "Coil Squeeze"
+    text: "Each creature grappled by her takes 16 (2d8 + 7) bludgeoning damage."
+  - name: "Dreaming Hush (Costs 2 Actions)"
+    text: "Each creature of her choice within 30 feet of her must succeed on a DC 18 Wisdom saving throw or be incapacitated until the end of its next turn as sleep drags at it."
+lairIntro: "On initiative count 20 (losing initiative ties), while she is in the Dragon's Roost, Surrey Mahaila takes a lair action to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Roots Wake"
+    text: "Roots of the great tree burst through the floor in a 20-foot square she can see within 120 feet. Each creature there must succeed on a DC 18 Strength saving throw or be restrained until initiative count 20 on the next round."
+  - name: "Sap-Dark"
+    text: "Magical darkness fills a 20-foot-radius sphere centered on a point she can see within 120 feet, lasting until initiative count 20 on the next round. Her blindsight works normally inside it."
+  - name: "The Soured Chord"
+    text: "The poisoned Faesong swells through the Roost. Each creature within 60 feet of her that can hear must succeed on a DC 15 Wisdom saving throw or have disadvantage on its next attack roll. She must also roll for Faesong Sickness again at the start of her next turn and use the lower result."
+regionalEffects:
+  - name: "Guarded Wilds"
+    text: "Within 6 miles of the Dragon's Roost, creatures hostile to Enapay have disadvantage on Wisdom (Survival) checks to navigate, as paths fold back on themselves. Before her sickness this reached across the Green Wilds; now it barely covers Lise."
+  - name: "Heavy Sleep"
+    text: "Creatures that sleep within 1 mile of the Roost dream of deep water and earth. An enemy of Enapay who finishes a long rest there must succeed on a DC 15 Wisdom saving throw or gain no benefit from it. If Surrey Mahaila dies, these effects end immediately rather than fading."

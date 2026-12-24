@@ -18,20 +18,22 @@ conditionImmunities:
   - "charmed"
   - "frightened"
 senses: { darkvision: 60, passivePerception: 14 }
-languages: ["the tongue carved on its stone"]
+languages: ["the languages it knew in life"]
 cr: 2
 traits:
   - name: "Bound to the Marker"
-    text: "The bidestone can't move more than 30 feet from the grave-marker it keeps. While within 5 feet of the marker it has advantage on saving throws and a +2 bonus to AC."
+    text: "The bidestone appears only between sunset and sunrise, and spends the day inside its grave-marker. It can't move more than 30 feet from its grave-marker. While within 5 feet of the marker it has advantage on saving throws and a +2 bonus to AC. If it is reduced to 0 hit points it returns to the stone and re-forms with all its hit points at the next sunset. If the marker is broken (AC 17, 30 hit points, immune to poison and psychic damage), the bidestone is gone for good."
   - name: "Read True, Read False"
-    text: "A creature that speaks aloud, correctly, the true name carved on the marker is not attacked by the bidestone and may ask one thing of it. A creature that mispronounces the name or defaces the marker is taken for a defiler, and the bidestone attacks it with advantage. If the carved name is fully effaced or spoken wrong three times, the bidestone has disadvantage on all attack rolls and saving throws until the name is restored, as the un-naming wears at it. It is not the risen dead, and turning the undead does nothing to it."
+    text: "The bidestone doesn't attack a creature that reads aloud, correctly, the name carved on its marker, and that creature may ask it one question. A creature is refused if it misreads the name, damages the marker, or comes within 5 feet of the marker without reading after the bidestone has warned it (no action required). The bidestone attacks a refused creature, and has advantage on its first attack roll against it. If the carved name can't be read, the bidestone warns every creature back and refuses any that come closer."
+  - name: "Not Undead"
+    text: "The bidestone is a dead person's spirit held in the living world, and not an undead. Effects that turn, rebuke or control undead don't affect it."
 actions:
   - name: "Multiattack"
     text: "The bidestone makes two Warding Strike attacks."
   - name: "Warding Strike"
     text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) force damage."
   - name: "Name a Defiler (Recharge 5–6)"
-    text: "The bidestone fixes on one creature within 30 feet that has defaced or misnamed its marker. The target must succeed on a DC 12 Wisdom saving throw or be frightened of the bidestone for 1 minute. While a creature is frightened this way, the bidestone has advantage on attack rolls against it. The target repeats the save at the end of each of its turns, ending the effect on itself on a success."
+    text: "The bidestone points at one creature within 30 feet that it has refused. The target must succeed on a DC 12 Wisdom saving throw or be frightened of the bidestone for 1 minute. While a creature is frightened this way, the bidestone has advantage on attack rolls against it. The target repeats the save at the end of each of its turns, ending the effect on itself on a success."
 reactions:
   - name: "Hold the Post"
-    text: "When a creature the bidestone can see moves within 5 feet of the marker, the bidestone makes one Warding Strike against it."
+    text: "When a creature that the bidestone has refused, and that it can see, moves within 5 feet of the marker, the bidestone makes one Warding Strike against it."

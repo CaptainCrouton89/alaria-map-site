@@ -1,0 +1,64 @@
+id: pfustias-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Pfustias"
+subtitle: "Large dragon (swamp), neutral"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 136
+  hitDice: "16d10 + 48"
+  speed: { walk: 40, fly: 60, swim: 40 }
+abilities: { str: 19, dex: 14, con: 17, int: 20, wis: 17, cha: 18 }
+saves: { dex: 6, con: 7, wis: 7, cha: 8 }
+skills: { insight: 11, perception: 11, stealth: 6, history: 9, investigation: 9 }
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+senses: { blindsight: 30, darkvision: 120, passivePerception: 21 }
+languages: ["Common", "Draconic", "three other languages"]
+cr: 10
+traits:
+  - name: "Amphibious"
+    text: "Pfustias can breathe air and water."
+  - name: "Legendary Resistance (2/Day)"
+    text: "If Pfustias fails a saving throw, she can choose to succeed instead."
+  - name: "Moss Hummock"
+    text: "While Pfustias remains motionless, she is indistinguishable from a moss-covered mound of swamp ground. A creature that hasn't seen her move needs a DC 19 Intelligence (Investigation) check to notice her."
+  - name: "Fog Sight"
+    text: "Fog, mist, and swamp murk don't obscure Pfustias's vision."
+  - name: "Price of Conversation"
+    text: "Pfustias won't fight a creature that offers her information she doesn't already have until she has heard it out. A creature that spends its action telling her something new forces her to use her next turn listening instead of attacking. Repeating something she already knows has no effect and costs her patience."
+actions:
+  - name: "Multiattack"
+    text: "Pfustias makes three attacks: one with her bite and two with her claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage plus 7 (2d6) poison damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) slashing damage."
+  - name: "Marsh Breath (Recharge 5–6)"
+    text: "Pfustias exhales a 30-foot cube of choking swamp gas that clings as heavy fog. Each creature in that area must make a DC 15 Constitution saving throw, taking 42 (12d6) poison damage on a failed save, or half as much damage on a successful one. A creature that fails is also poisoned until the end of its next turn. The area is heavily obscured until the end of Pfustias's next turn."
+  - name: "Pointed Question"
+    text: "Pfustias asks one creature within 60 feet that can hear and understand her a question about something it would rather keep hidden. The target must succeed on a DC 16 Charisma saving throw or answer truthfully in a word or a sentence. A creature that succeeds knows she tried. This is not a magical compulsion so much as her reading a face; a creature that can't see her has advantage on the save."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Pfustias makes a Wisdom (Perception) check."
+  - name: "Slide"
+    text: "Pfustias moves up to half her speed through water or fog without provoking opportunity attacks."
+  - name: "Bite (Costs 2 Actions)"
+    text: "Pfustias makes a bite attack."
+lairIntro: "On initiative count 20 (losing initiative ties), Pfustias takes a lair action to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Rising Murk"
+    text: "Fog fills a 20-foot-radius sphere centered on a point Pfustias can see within 120 feet. The area is heavily obscured until initiative count 20 on the next round."
+  - name: "Sucking Mire"
+    text: "Mud in a 20-foot square Pfustias can see within 120 feet softens. Each creature standing there must succeed on a DC 15 Strength saving throw or be restrained until initiative count 20 on the next round."
+  - name: "Leaf of the Hoard"
+    text: "Pfustias reads aloud from a letter in her nest that concerns one creature she can see or something it cares about. That creature must succeed on a DC 15 Wisdom saving throw or have disadvantage on attack rolls until the end of its next turn. Burning or soaking the hoard ends this lair action, though Pfustias will remember who did it."
+regionalEffects:
+  - name: "Whispering Reeds"
+    text: "Within 1 mile of the lair, words spoken aloud outdoors carry oddly over the water. Pfustias hears any conversation there that she chooses to listen for."
+  - name: "Lost Paths"
+    text: "Within 6 miles of the lair, the fogs of Ogzwad thicken. Creatures who don't know the swamp have disadvantage on Wisdom (Survival) checks to navigate. Should Pfustias die, these regional effects fade over the course of 1d10 days."

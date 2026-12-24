@@ -46,7 +46,7 @@ Bryn's warmth never reaches the pole. Keth-Vorun makes the ice cap colder still.
 
 Keth-Vorun has been trying to communicate for millions of years, and the singing is its language. The ideas in it are so alien that mortals hear only abstract sound. A person who listens for too long begins to understand the words. Understanding them means thinking in patterns a sane mind cannot hold, and the listener starts to go mad.
 
-This is what turned the polar expeditions back. The singing had started to make sense to them.
+This is what turned the polar expeditions back, hundreds of miles short of the pole. The singing had started to make sense to them.
 
 ### What the Nabuhe know
 

@@ -1,0 +1,62 @@
+id: xislmere-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Xislmere"
+subtitle: "Huge dragon, lawful neutral"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 243
+  hitDice: "18d12 + 126"
+  speed: { walk: 40, fly: 80, burrow: 30, swim: 40 }
+abilities: { str: 24, dex: 10, con: 24, int: 14, wis: 15, cha: 14 }
+saves: { dex: 5, con: 12, wis: 7, cha: 7 }
+skills: { insight: 7, perception: 12 }
+damageImmunities:
+  - "cold"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 22 }
+languages: ["Common", "Draconic", "Abyssal"]
+cr: 16
+traits:
+  - name: "Ice Walk"
+    text: "Xislmere can move across and climb icy surfaces without needing to make an ability check, and difficult terrain composed of ice or snow doesn't cost her extra movement. She burrows through glacier ice, leaving a tunnel behind her."
+  - name: "Bane of Chagus"
+    text: "Cold damage from Xislmere ignores a fiend's resistance to cold damage, and a fiend that is immune to cold damage takes half damage from her instead."
+  - name: "Warden of the Portal"
+    text: "Xislmere won't willingly travel more than 1 mile from the portal to Chagus. A creature that retreats past that distance is not pursued."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Xislmere fails a saving throw, she can choose to succeed instead."
+actions:
+  - name: "Multiattack"
+    text: "Xislmere can use her Frightful Presence. She then makes three attacks: one with her bite and two with her claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 18 (2d10 + 7) piercing damage plus 9 (2d8) cold damage."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 5 ft., one target. *Hit:* 14 (2d6 + 7) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 16 (2d8 + 7) bludgeoning damage."
+  - name: "Frightful Presence"
+    text: "Each creature of Xislmere's choice that is within 120 feet of her and aware of her must succeed on a DC 15 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to her Frightful Presence for the next 24 hours."
+  - name: "Cold Breath (Recharge 5–6)"
+    text: "Xislmere exhales an icy blast in a 60-foot cone. Each creature in that area must make a DC 20 Constitution saving throw, taking 58 (13d8) cold damage on a failed save, or half as much damage on a successful one. A fiend that fails the save is also restrained by rime until the end of its next turn."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Xislmere makes a Wisdom (Perception) check."
+  - name: "Tail Attack"
+    text: "Xislmere makes a tail attack."
+  - name: "Wing Attack (Costs 2 Actions)"
+    text: "Xislmere beats her wings. Each creature within 15 feet of her must succeed on a DC 20 Dexterity saving throw or take 14 (2d6 + 7) bludgeoning damage and be knocked prone. She can then fly up to half her flying speed."
+lairIntro: "On initiative count 20 (losing initiative ties), Xislmere takes a lair action inside her glacier to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Sealing Wall"
+    text: "A wall of solid ice up to 30 feet long, 10 feet high and 1 foot thick rises in a space Xislmere can see within 120 feet. Each 10-foot section has AC 13, 30 hit points, vulnerability to fire damage, and immunity to cold, poison and psychic damage."
+  - name: "Glacier Groan"
+    text: "Shards break from the ceiling above up to three points Xislmere can see within 120 feet. Each creature within 5 feet of a point must succeed on a DC 15 Dexterity saving throw or take 10 (3d6) piercing damage."
+  - name: "Chagus Stirs"
+    text: "Heat leaks through the ice from the portal 1,000 feet below. Each fiend within 120 feet of Xislmere must succeed on a DC 15 Constitution saving throw or be stunned until the end of its next turn as the cold bites through its borrowed warmth. Xislmere then regains 10 hit points."
+regionalEffects:
+  - name: "Bitter Cold"
+    text: "Within 6 miles of the glacier, the temperature never rises above freezing, and creatures without cold protection face extreme cold every hour."
+  - name: "Sealed Passes"
+    text: "Fresh snow and ice close the Knives Mountains trails within 3 miles of the glacier each night, making travel there twice as slow. A fiend that reaches the Material Plane within that range has disadvantage on Constitution saving throws. Should Xislmere die, these regional effects fade over the course of 1d10 days, and nothing then stands between Chagus and the Material Plane but the ice."

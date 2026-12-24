@@ -1,6 +1,7 @@
 ---
 id: "manual-mpigodsx-vgp23"
 name: "Gharyakax"
+aliases: ["Sharyakax"]
 entityType: town
 blurb: ""
 coordinates: [256.18, 441.45]

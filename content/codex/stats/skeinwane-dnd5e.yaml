@@ -19,23 +19,23 @@ conditionImmunities:
   - "charmed"
   - "frightened"
 senses: { darkvision: 120, blindsight: 30, passivePerception: 16 }
-languages: ["Common, and every tongue of the names it wears", "telepathy 60 ft."]
+languages: ["Common, and the languages of everyone it has robbed (except Deoric)", "telepathy 60 ft."]
 cr: 8
 traits:
   - name: "Wears a Stolen Name"
-    text: "The skeinwane speaks in the voice and true name of the last person whose name it peeled. A creature that knew that person must succeed on a DC 15 Wisdom (Insight) check to sense that something is wrong; in fog or dim light it makes that check with disadvantage."
+    text: "The skeinwane speaks in the voice of the last person whose name it took. A creature that knew that person must succeed on a DC 15 Wisdom (Insight) check to sense that something is wrong; in fog or dim light it makes that check with disadvantage. In bright light its shape gives it away, and no check is needed."
   - name: "Mist-Cloaked"
-    text: "While in fog, mist, or heavy obscurement — the standing weather of the Tolkarsus gorge — the skeinwane is invisible, and it can take the Hide action as a bonus action."
+    text: "While in fog, mist, or heavy obscurement, which is the usual weather of the Tolkarsus gorge, the skeinwane is invisible, and it can take the Hide action as a bonus action. It isn't invisible in the bright light of a lamp or torch, even in mist."
   - name: "Reads the Dying"
-    text: "The skeinwane has advantage on Peel the Name against, and on attack rolls against, any creature that is dying (at 0 hit points) or whose name it already holds."
+    text: "A creature that is dying (at 0 hit points), or whose name the skeinwane already holds, has disadvantage on its saving throw against Peel the Name, and the skeinwane has advantage on attack rolls against it."
   - name: "Held Names"
-    text: "The skeinwane carries every name it has peeled and not yet spent, and it is not undead — turning the undead does nothing to it. When it drops to 0 hit points, all held names come loose at once: a living creature whose name it held recovers that name over the next day, and a name taken from someone now dead settles to the nearest mind able to keep it."
+    text: "The skeinwane holds every true name it has taken. When it dies, a living creature whose name it held recovers that name within a day. As it dies, it tells every living person within 10 feet, by telepathy, each dead person's name that it holds and whose it was, and they remember them all. This takes no action, and it happens however the skeinwane is killed. If nobody is that close, those names are lost, and the spirits in Celestia that they belonged to end."
 actions:
   - name: "Multiattack"
     text: "The skeinwane makes two Spectral Talon attacks, or one Spectral Talon and uses Borrowed Voice."
   - name: "Spectral Talon"
     text: "*Melee Spell Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) psychic damage."
   - name: "Peel the Name (Recharge 5–6)"
-    text: "The skeinwane fixes on one creature it can see within 30 feet and lifts at its true name. The target must make a DC 15 Charisma saving throw, taking 18 (4d8) psychic damage and having its name peeled on a failure, or half as much damage and no other effect on a success. While its name is peeled, other creatures have disadvantage on checks to recall, name, or describe the target, the target can't be the willing or unwilling subject of a spell that uses its name, and the skeinwane wears the name. A creature that dies while its name is peeled has that name kept by the skeinwane, recoverable only when the skeinwane is destroyed; otherwise the name returns over the following day once the skeinwane no longer wears it."
+    text: "The skeinwane fixes on one creature with a true name that it can see within 30 feet, and takes hold of its true name. The target must make a DC 15 Charisma saving throw, taking 18 (4d8) psychic damage and losing its name to the skeinwane on a failure, or half as much damage and no other effect on a success. While the skeinwane holds a creature's true name, everyone else who knew that true name has forgotten it. They still know the creature's everyday name, but they have disadvantage on checks to recall, name, or describe the creature, and it can't be the willing or unwilling subject of a spell that uses its name. This lasts until the skeinwane dies (see Held Names). If the creature dies first, the skeinwane keeps the name."
   - name: "Borrowed Voice (Recharge 4–6)"
-    text: "The skeinwane calls one creature within 60 feet by a name it wears that is dear to that creature. The target must succeed on a DC 15 Wisdom saving throw or be charmed until the end of its next turn and use its movement on its turn to approach the skeinwane by the safest available route."
+    text: "The skeinwane calls to one creature within 60 feet in the voice of the last person whose name it took. The target must succeed on a DC 15 Wisdom saving throw, made with disadvantage if it loved that person, or be charmed until the end of its next turn and use its movement on its turn to approach the skeinwane by the safest available route."

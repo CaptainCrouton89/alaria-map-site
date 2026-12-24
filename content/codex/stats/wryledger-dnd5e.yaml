@@ -2,7 +2,7 @@ id: wryledger-dnd5e
 system: dnd5e
 variant: standard
 label: "Wryledger"
-subtitle: "Medium undead (spirit), lawful evil"
+subtitle: "Medium aberration, lawful evil"
 defense:
   ac: 13
   acSource: "deflection"
@@ -28,11 +28,11 @@ languages: ["Common, and every tongue its registers were ever kept in; reads and
 cr: 2
 traits:
   - name: "The Wrong Name Sticks"
-    text: "A creature carrying a misfiling from this wryledger's False Entry (until the curse is lifted) has the form of its name corrupted in the wider world. Other creatures have disadvantage on checks made to recall the victim's correct name or to find them by name, and any spell or effect that targets the victim through their true name (a *sending*, a scrying keyed to the name, a true-name command) fails unless the caster knows the corrupted form. The victim may begin to answer to the error."
+    text: "A creature carrying a misfiling from this wryledger's False Entry has the form of its name corrupted in the wider world. Other creatures have disadvantage on checks made to recall the victim's correct name or to find them by name, and any spell or effect that finds or contacts the victim by their everyday name fails unless the caster knows the corrupted form. The victim's true name is not affected. The victim may begin to answer to the error. For the first 23 days, *remove curse* ends the curse, and so does a full day in which everyone around the victim uses the right name. After that, it ends only if the right name, taken from a record the wryledger couldn't reach, is written back into its registers, or if the wryledger is destroyed. Destroying it doesn't mend errors that are about a generation old."
   - name: "Clerk's Distance"
     text: "The wryledger never closes to fight. It has no melee attack and takes the Disengage action as a bonus action on each of its turns, drifting back over the water to keep its range."
 actions:
   - name: "Multiattack"
     text: "The wryledger makes two False Entry attacks."
   - name: "False Entry"
-    text: "*Ranged Spell Attack:* +5 to hit, range 120 ft., one creature. *Hit:* 13 (3d8) psychic damage as a wrong name is driven home like a thrown stylus. The target must then succeed on a DC 13 Charisma saving throw or be cursed by The Wrong Name Sticks. A creature already so cursed instead takes an extra 4 (1d8) psychic damage as the error deepens."
+    text: "*Ranged Spell Attack:* +5 to hit, range 120 ft., one creature. *Hit:* 13 (3d8) psychic damage as a wrong name is driven home like a thrown stylus. If the wryledger has heard or read the target's everyday name within 120 feet of itself, the target must then succeed on a DC 13 Charisma saving throw or be cursed by The Wrong Name Sticks. Against anyone else the attack only does damage. A creature already so cursed instead takes an extra 4 (1d8) psychic damage as the error deepens."

@@ -19,7 +19,7 @@ A seamleech appears in the corridors of Zylogmus Eternus in the minutes after a 
 
 Its bite leaves the scent of that blood on a traveler for one minute, and a seamstalker will hunt anyone who carries it. The bite puts nobody in debt. A debtor is someone marked in a shrine's ledger, and a Debtpurge follows only that mark. After feeding, the seamleech hides in the first dark crack it finds and stays there until fresh blood is spilled.
 
-Hushblooms stay in shadow-friction and spread through silent mats. Tithewardens drive people to the braziers. A seamleech follows blood along the cracks in a corridor and bites whoever passes.
+A seamleech follows blood along the cracks in a corridor and bites whoever passes.
 
 Blood left on the gear of a night watch can bring out dozens. Sealing a crack with cold salt and broken chalk keeps one brood from reaching a second turn. If the guards wash the blood from their gear, then seal and dry the cracks at both changes of the watch, they can empty a nest before dawn.
 
@@ -32,7 +32,7 @@ WHAT IT IS. creature-seamleech is the CR1 feeder/minion in the required blood-de
 
 CANON SAFETY. The habitat target is canonical `region-zylogmus-eternus`. No new planes, no daemon transport claims.
 
-DEDUP CHECK. The creature is set apart from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall through ecology: this one remains in debt residue corridors, while those forms occupy shade ecology. It is also set apart from tithereave/falsethurible by behavior: this one follows residue cues, they follow devotion channels.
+DEDUP CHECK. The creature is set apart from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall through ecology: this one remains in debt residue corridors, while those forms occupy shade ecology. It is also set apart by behavior: this one follows residue cues, tithereave and falsethurible follow devotion channels, and the tithewarden drives condemned people to the braziers.
 
 EDGE DECISION. One canonical edge grounds habitat.
 

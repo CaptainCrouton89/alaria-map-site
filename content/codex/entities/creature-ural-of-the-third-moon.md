@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: brute
+statblocks:
+  - { id: ural-of-the-third-moon-dnd5e-standard, system: dnd5e, label: "Standard", cr: 15 }
 ---
 Deep, purple color. Dragon born under the Killing Moon (a.k.a. the Third Moon). Possesses all but one of the elemental stones of darkness—has them inset in his forehead, and many of the stones of void as well. 
 

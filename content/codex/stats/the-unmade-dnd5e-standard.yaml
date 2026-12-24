@@ -1,0 +1,43 @@
+id: the-unmade-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Unmade"
+subtitle: "Medium elemental (void-bound remnant), unaligned"
+defense:
+  ac: 14
+  acSource: "partial absence"
+  hp: 84
+  hitDice: "13d8 + 26"
+  speed: { walk: 10 }
+abilities: { str: 8, dex: 16, con: 14, int: 6, wis: 16, cha: 18 }
+saves: { wis: 6, cha: 7 }
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "necrotic, psychic"
+conditionImmunities:
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+senses: { blindsight: 60, passivePerception: 13 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Bound to the Canceled Point"
+    text: "The Unmade can't move more than 30 feet from the place in the lowest chamber of the Caves of Nykthos where the cancellation stopped."
+  - name: "The Quiet"
+    text: "No sound carries within 60 feet of the Unmade. Creatures in that area are deafened, and spells with verbal components can't be cast there."
+  - name: "Lightless"
+    text: "Nonmagical flames within 60 feet of the Unmade go out without smoke. Magical light there sheds only dim light."
+  - name: "Lessening"
+    text: "The Unmade can't regain hit points. When reduced to 0 hit points it thins past sight but does not end; it returns to the canceled point after 1d4 days with its hit point maximum permanently reduced by 1d10 (to a minimum of 1) and, as the one exception to this trait, with hit points equal to that new maximum. It never reaches nothing."
+actions:
+  - name: "Multiattack"
+    text: "The Unmade makes two Erasing Touch attacks."
+  - name: "Erasing Touch"
+    text: "*Melee Spell Attack:* +7 to hit, reach 5 ft., one creature. *Hit:* 14 (4d6) necrotic damage, and the target must succeed on a DC 15 Intelligence saving throw or forget why it came into the chamber until it finishes a long rest. A forgetting creature has disadvantage on Intelligence checks."
+  - name: "Lighter Than You Came (Recharge 5–6)"
+    text: "Each creature within 30 feet of the Unmade must make a DC 15 Charisma saving throw, taking 27 (6d8) psychic damage on a failed save, or half as much on a success. On a failure, one nonmagical object the creature carries, chosen by the GM, ceases to exist, leaving no tear or trace."

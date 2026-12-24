@@ -11,14 +11,17 @@ relations:
 review:
   aiWritten: false
   action: keep
+role: skirmisher
+statblocks:
+  - { id: chavux-dnd5e-standard, system: dnd5e, label: "Standard", cr: 8 }
 ---
-Chavux is a green dragon who lairs among the northern islands of the Blades and preys on the shipping that threads the strait beneath them. He is cruel in the ordinary way of green dragons, and poison is the whole of his craft: a breath that fouls the air over a deck and a bite that festers in whatever it does not kill outright. He is not large as dragons go, not yet. But he is old enough to have stopped fearing anything, and young enough to still find the work amusing, and the two together make him worse year on year.
+Chavux is a green dragon who lairs on an island in the middle of the Blades and preys on the shipping that threads the strait between the islands and the mainland. He is cruel in the ordinary way of green dragons, and poison is the whole of his craft: a breath that fouls the air over a deck and a bite that festers in whatever it does not kill outright. He is not large as dragons go, not yet. But he is old enough to have stopped fearing anything, and young enough to still find the work amusing, and the two together make him worse year on year.
 
-Like every dragon of the present world he traces to Nagayeshi, the hatch-ground at the eye of Oblivion, and like the rest of his kind he left it grown and went out into Alaria to do as he pleased. He came to Adron's waters in the Return of Dragons, the long re-emergence that carried wild dragons back across the sea after an age in which their kind had dwindled to almost nothing. Most of the returnees wandered on. Chavux found the Blades and the strait beneath them, found that the ships came through whether he troubled them or not, and stayed.
+Like every dragon of the present world he traces to Nagayeshi, the hatch-ground at the eye of Oblivion, and like the rest of his kind he left it grown and went out into Alaria to do as he pleased. He came to Adron's waters late in the Return of Dragons, the long re-emergence that has carried wild dragons back across the sea since an age in which their kind had dwindled to almost nothing. Most of the returnees wandered on. Chavux found the Blades and the strait beside them, found that the ships came through whether he troubled them or not, and stayed.
 
 ### The strait
 
-The channel below the Blades is the southwest approach to Greyport and the shipyards of Shipmarsh, and Chavux has made it his table. He does not hold the islands as a territory to rule, and he demands no tribute. He simply takes what passes when the mood is on him. A hull he wants is a hull he poisons and picks apart at his leisure; one he does not want he lets through, for reasons that are his own and probably amount to nothing. The raids come more often than they used to. The merchants read that as appetite. It is closer to boredom.
+The channel along the east side of the Blades is the southwest approach to Greyport and the shipyards of Shipmarsh, and Chavux has made it his table. He does not hold the islands as a territory to rule, and he demands no tribute. He simply takes what passes when the mood is on him. A hull he wants is a hull he poisons and picks apart at his leisure; one he does not want he lets through, for reasons that are his own and probably amount to nothing. The raids come more often than they used to. The merchants read that as appetite. It is closer to boredom.
 
 ### Untouchable
 
@@ -36,7 +39,7 @@ And the trust binds the Naga, not the world. The merchant houses of Greyport and
 
 <!-- mechanics -->
 
-Run Chavux on the Dragons statblock, one size below the baseline; he is not yet full-grown. His breath is poison rather than fire or acid: a cloud that settles over a ship's deck and keeps doing damage for several rounds instead of a single blast, and it does not disperse on its own in still air. A bite that does not kill leaves a festering wound (recurring poison damage until treated).
+Chavux has his own statblock. He is Large because he is not yet full-grown. His breath is poison rather than fire or acid: a cloud that settles over a ship's deck and keeps doing damage for several rounds instead of a single blast, and it does not disperse on its own in still air. A bite that does not kill leaves a festering wound (recurring poison damage until treated).
 
 <!-- author-notes -->
 W-chavux writer, dragon-canon mini-wave (D1). Rewrote the "Green dragon." stub into the real wild-dragon entity per the authoring contract.
@@ -53,6 +56,8 @@ CANON GUARDS:
   - Nagayeshi origin leans on existing locked canon (middle-sea.md:64 "the hatching ground of dragons since before the Naga") and the wave's B1 pick, framed "as the Naga hold" rather than as certain genealogy — no one in Adron actually knows Chavux's hatching.
   - Return of Dragons framed as re-emergence after marginalization (8,104 BSD, Great Expansion), NOT a new origin; consistent with the W-return event and adron.md's "wandered back across the sea since the Return."
   - Green = cruel/poisonous per the dragon type canon (creature-dragons.md). Poison breath, not fire/acid.
+
+LAIR AND AGE: the painted map puts him in the middle of the chain, with the strait along its east side. The Return began about eleven thousand years ago, and he is not full-grown, so he came late in it.
 
 FLAG FOR ORCHESTRATOR (pre-existing, NOT introduced by me, outside my ownership): a SECOND "Chavux" entity exists — chavux.md (id "482", entityType poi), a pinned territory POI within the Blades (416). I did not touch it (not in my file ownership). The two are not in conflict (bestiary creature vs pinned lair-POI), but if the orchestrator wants a single canonical Chavux it may want to reconcile them in a later pass. the-blades.md's inhabitedBy edge points at THIS creature entity (creature-chavux); the POI keeps its within->416.
 

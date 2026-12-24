@@ -1,0 +1,60 @@
+id: symonair-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Symonair"
+subtitle: "Huge dragon (chromatic), lawful evil"
+defense:
+  ac: 19
+  acSource: "natural armor"
+  hp: 225
+  hitDice: "18d12 + 108"
+  speed: { walk: 40, fly: 80, swim: 60 }
+abilities: { str: 25, dex: 10, con: 23, int: 16, wis: 15, cha: 19 }
+saves: { dex: 5, con: 11, wis: 7, cha: 9 }
+skills: { deception: 14, insight: 7, perception: 12, stealth: 5 }
+damageImmunities:
+  - "cold"
+senses: { blindsight: 60, darkvision: 120, passivePerception: 22 }
+languages: ["Common", "Draconic", "Orc"]
+cr: 16
+traits:
+  - name: "Amphibious"
+    text: "Symonair can breathe air and water."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Symonair fails a saving throw, he can choose to succeed instead."
+  - name: "Shadow Beneath"
+    text: "While he is submerged at least 20 feet down in his lake, Symonair is heavily obscured to creatures above the surface, and he has advantage on attack rolls against creatures in the water that can't see him."
+actions:
+  - name: "Multiattack"
+    text: "Symonair can use his Frightful Presence. He then makes three attacks: one with his bite and two with his claws."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 18 (2d10 + 7) piercing damage plus 5 (1d10) cold damage. If the target is Large or smaller and in water, it is grappled (escape DC 20). Until the grapple ends, he can't bite another target."
+  - name: "Claw"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 5 ft., one target. *Hit:* 14 (2d6 + 7) slashing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +12 to hit, reach 15 ft., one target. *Hit:* 16 (2d8 + 7) bludgeoning damage."
+  - name: "Frightful Presence"
+    text: "Each creature of his choice within 120 feet of him and aware of him must succeed on a DC 17 Wisdom saving throw or be frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. A creature that succeeds or whose effect ends is immune to his Frightful Presence for the next 24 hours."
+  - name: "Deepwater Breath (Recharge 5–6)"
+    text: "He exhales a jet of black, near-freezing lake water in a 90-foot line that is 5 feet wide. Each creature in that line must make a DC 19 Dexterity saving throw, taking 66 (12d10) cold damage and being pushed 15 feet away and knocked prone on a failed save, or half as much damage only on a successful one."
+legendaryCount: 3
+legendary:
+  - name: "Detect"
+    text: "Symonair makes a Wisdom (Perception) check."
+  - name: "Tail Attack"
+    text: "He makes a tail attack."
+  - name: "Drag Under (Costs 2 Actions)"
+    text: "He swims up to his swimming speed carrying any creature he has grappled, which must succeed on a DC 19 Constitution saving throw or lose its held breath and begin suffocating."
+lairIntro: "On initiative count 20 (losing initiative ties), while he is in Symonair Lake, Symonair takes a lair action to cause one of the following effects; he can't use the same effect two rounds in a row:"
+lair:
+  - name: "Undertow"
+    text: "Water in a 30-foot-radius sphere centered on a point he can see within 120 feet churns downward. Each creature swimming or floating there must succeed on a DC 15 Strength saving throw or be pulled 20 feet straight down."
+  - name: "Black Cold"
+    text: "Cold rises from the deep caverns. Each creature in the water within 60 feet of him must succeed on a DC 15 Constitution saving throw or have its speed halved until initiative count 20 on the next round."
+  - name: "Capsize"
+    text: "A swell heaves under one boat or raft he can see within 120 feet. It overturns unless its pilot succeeds on a DC 15 Wisdom (Vehicles: water) or Strength check, dumping everyone aboard into the lake."
+regionalEffects:
+  - name: "Silent Water"
+    text: "Within 6 miles of his caverns the lake is unnaturally still and dark; nothing on the surface casts a clear reflection, and fish shun nets."
+  - name: "No Trace"
+    text: "Boats, bodies and gear lost in the lake within 6 miles of the caverns never wash ashore. Divination magic used to locate a creature taken by Symonair fails unless its caster succeeds on a DC 17 ability check using their spellcasting ability. Should he die, these regional effects fade over 1d10 days."

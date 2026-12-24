@@ -50,7 +50,7 @@ Why bother? Because whatever Jaipon contains is supposedly worth it. The fortres
 
 Local legend speaks of figures who walk through Blisterswamp unharmed, robed shapes that appear in the steam, deliver cryptic messages to those nearby, then vanish. Chimean border guards have reported these sightings; so have Krell-watchers from Yuki.
 
-Most dismiss the stories as heat-induced hallucination. A few scholars theorize the geothermal activity has created some kind of planar weakness, the steam serving as a medium for communication from elsewhere. No one has investigated seriously, because investigating would require entering the swamp.
+Most dismiss the stories as heat-induced hallucination. The guards are right. The geothermal heat has worn the boundary thin beneath the swamp, and the steam carries what comes through it: the robed shapes are messages from beyond the Material Plane given form in the vapor, which is why they walk the blisters unharmed and vanish when the steam thins. No one has investigated seriously, because investigating would require entering the swamp.
 
 <!-- author-notes -->
 The parent changed from Chimea to the Krell Lands.

@@ -16,9 +16,9 @@ A low, rolling highland region east of the Desendrum range, the Homdrum Hills (s
 
 The Homdrum Hills occupy roughly 30 miles east to west and 45 miles north to south, forming a transitional zone between the Desendrum range and the eastern forests. The hills are low—rarely exceeding 500 feet above the surrounding plains—and uniformly grassy, with few trees and fewer landmarks.
 
-**The West Tolkarsus Passage**: The West Tolkarsus river curves around the western and northern sides of the hills, in a shallow valley that provides the easiest route past them. Most travelers follow the river rather than striking across the trackless hills.
+The West Tolkarsus Passage: The West Tolkarsus river curves around the western and northern sides of the hills, in a shallow valley that provides the easiest route past them. Most travelers follow the river rather than striking across the trackless hills.
 
-**The Drift**: A broad, shallow depression in the center of the hills where rainwater collects in spring, creating seasonal marshes that dry to cracked mud by late summer. Animals gather here during the wet season, making it a traditional hunting ground.
+The Drift: A broad, shallow depression in the center of the hills where rainwater collects in spring, creating seasonal marshes that dry to cracked mud by late summer. Animals gather here during the wet season, making it a traditional hunting ground.
 
 #### Character
 
@@ -26,15 +26,15 @@ The Homdrum Hills are aggressively ordinary. The terrain doesn't challenge; the 
 
 This unremarkability has consequences:
 
-**Lost Travelers**: Without landmarks, navigation is difficult. Travelers who leave the established paths often wander in circles, unable to distinguish one grassy rise from another. More than a few have died of exposure in terrain that posed no other threat.
+Lost Travelers: Without landmarks, navigation is difficult. Travelers who leave the established paths often wander in circles, unable to distinguish one grassy rise from another. More than a few have died of exposure in terrain that posed no other threat.
 
-**Unmarked Graves**: The hills have been crossed by armies, refugees, and migrations for centuries. Countless unmarked burials dot the landscape—bones emerging from eroded hillsides, old weapons rusting in the grass. The hills remember nothing and record nothing.
+Unmarked Graves: The hills have been crossed by armies, refugees, and migrations for centuries. Countless unmarked burials dot the landscape—bones emerging from eroded hillsides, old weapons rusting in the grass. The hills remember nothing and record nothing.
 
 #### Inhabitants
 
 Almost no one lives in the Homdrum Hills permanently. The land supports grazing but offers no shelter, no water sources (except seasonal), and no defensible positions. Nomadic herders pass through; trading caravans cross; no one stays.
 
-**The Lost Shepherd**: Local legend speaks of a shepherd who entered the hills with his flock and never found his way out. Some say he still wanders, eternally searching for the edge of the hills, his sheep long dead but still following. Herders sometimes report seeing a distant figure on the hillsides who disappears when approached.
+The Lost Shepherd: Local legend speaks of a shepherd who entered the hills with his flock and never found his way out. In the herders' telling he still wanders, eternally searching for the edge of the hills, his sheep long dead but still following. Herders sometimes report seeing a distant figure on the hillsides who disappears when approached.
 
 #### Why It Matters
 

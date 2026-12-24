@@ -1,0 +1,31 @@
+id: wind-singers-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Wind-singer"
+subtitle: "Large beast, unaligned"
+defense:
+  ac: 15
+  acSource: "natural armor"
+  hp: 142
+  hitDice: "15d10 + 60"
+  speed: { walk: 40, climb: 40 }
+abilities: { str: 22, dex: 16, con: 18, int: 6, wis: 14, cha: 9 }
+skills: { athletics: 9, perception: 5, stealth: 9 }
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["—"]
+cr: 7
+traits:
+  - name: "Shadow Fur"
+    text: "The wind-singer has advantage on Dexterity (Stealth) checks made in dim light or darkness."
+  - name: "Drop from the Canopy"
+    text: "If the wind-singer falls at least 20 feet onto a creature and hits it with a fist attack on the same turn, the target takes an extra 22 (4d10) bludgeoning damage and must succeed on a DC 17 Strength saving throw or be knocked prone. The wind-singer takes no falling damage from the drop."
+actions:
+  - name: "Multiattack"
+    text: "The wind-singer makes two fist attacks."
+  - name: "Fist"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 22 (3d10 + 6) bludgeoning damage. If both fists hit the same Medium or smaller target in one turn, it is grappled (escape DC 17)."
+  - name: "Territorial Howl (Recharge 5–6)"
+    text: "The wind-singer howls. Each creature within 60 feet that can hear it must succeed on a DC 13 Wisdom saving throw or be frightened of it for 1 minute, repeating the save at the end of each of its turns and ending the effect on itself on a success. Inside Howlwood, the trees carry the call, and every other wind-singer within several miles knows where it is."
+bonusActions:
+  - name: "Back into the Branches"
+    text: "The wind-singer climbs up to half its climbing speed without provoking opportunity attacks, carrying a creature it has grappled if that creature is Medium or smaller."

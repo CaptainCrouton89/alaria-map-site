@@ -89,7 +89,7 @@ Most captains give the twilight zone a wide berth. Those who must pass nearby sa
 
 North of the Bynü Islands are the Dragon's Teeth, a field of obsidian rocks guarded by the sea monster Qorgath and her brood, the Erzqin. The water there is also dark and hard to navigate, and Qorgath is as hostile to outsiders as the Xicrein are. A ship caught between the two can be attacked from either side.
 
-Captains disagree about whether the Xicrein have an arrangement with Qorgath. Those who doubt it think the two leave each other alone because outsiders give both of them plenty of targets.
+The Xicrein and Qorgath leave each other alone. Outsiders give both of them plenty of targets, and captains disagree about whether the peace is an agreement or only a habit.
 
 ### What brings people here
 

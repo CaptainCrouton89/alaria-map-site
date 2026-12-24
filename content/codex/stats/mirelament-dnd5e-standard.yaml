@@ -2,7 +2,7 @@ id: mirelament-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Mirelament"
-subtitle: "Medium spirit (bound-haunt), neutral"
+subtitle: "Medium elemental (haunt), unaligned"
 defense:
   ac: 15
   acSource: "natural armor"
@@ -27,26 +27,26 @@ conditionImmunities:
   - "prone"
   - "restrained"
 senses: { darkvision: 60, passivePerception: 18 }
-languages: ["Common", "the dead procession's tongue"]
+languages: ["understands Common but only sings"]
 cr: 9
 traits:
-  - name: "Unmourned Remnant"
-    text: "The mirelament reads as neither living nor undead. Magic that detects, turns, rebukes, or commands undead has no effect on it, and effects that restore the dead to life or lay a soul to rest simply fail — the people whose grief it carries took their deaths long ago, and what stands here is the mourning, not the mourned."
+  - name: "Knotted to the Channels"
+    text: "The Mirelament cannot leave the mile of flood channels where its procession drowned. It is not undead, and effects that detect, turn, rebuke or command undead do nothing to it. If it or one of its echoes is destroyed, it returns at the next nightfall with all its hit points. It has one echo for each body of the procession in the water, and gains another for each person who drowns under Grief's Pull. Each body taken out of the water and burned ends one echo, and the Mirelament ends with the last. An echo uses the statistics of a specter from the core rules, except that it is an elemental and its touch deals cold damage."
   - name: "Drowned in Its Element"
-    text: "The mirelament can move through water at full speed and is invisible while fully submerged in standing water. It has advantage on saving throws against effects that would force it from a body of water."
+    text: "The Mirelament can move through water at full speed and is invisible while fully submerged in standing water. It has advantage on saving throws against effects that would force it from a body of water."
   - name: "Innate Spellcasting"
     text: |
-      The mirelament's innate spellcasting ability is Charisma (spell save DC 16, +8 to hit with spell attacks). It can innately cast the following spells, requiring no material components:
+      The Mirelament's innate spellcasting ability is Charisma (spell save DC 16, +8 to hit with spell attacks). It can innately cast the following spells, requiring no material components:
 
       - At will: *fog cloud*, *create or destroy water*
       - 3/day each: *control water*, *hold person*
       - 1/day: *watery sphere*
 actions:
   - name: "Multiattack"
-    text: "The mirelament casts an at-will spell or uses Grief's Pull, then makes one Drowning Touch attack."
+    text: "The Mirelament casts an at-will spell or uses Grief's Pull, then makes one Drowning Touch attack."
   - name: "Drowning Touch"
     text: "*Melee Spell Attack:* +8 to hit, reach 5 ft., one creature. *Hit:* 22 (4d8 + 4) cold damage, and the target must succeed on a DC 16 Constitution saving throw or its lungs fill as if submerged: it can't speak and begins suffocating until it spends an action retching the water clear."
   - name: "Grief's Pull (Recharge 5–6)"
-    text: "The mirelament sings under its dirge in the voice of someone a target is mourning. Each creature within 60 feet that can hear it and is carrying a recent grief must succeed on a DC 16 Wisdom saving throw or be charmed for 1 minute. While charmed, the creature must use its movement on each turn to move toward the nearest deep water by the safest route it can see, and it perceives the haunt and the deep channel as a welcoming procession. A charmed creature repeats the save at the end of each of its turns and whenever it takes damage, ending the effect on a success. A creature that succeeds is immune to this mirelament's Grief's Pull for 24 hours."
+    text: "The Mirelament sings under its dirge in the voice of someone a target is mourning. Each creature within 60 feet that can hear it and is carrying a recent grief must succeed on a DC 16 Wisdom saving throw or be charmed for 1 minute. While charmed, the creature must use its movement on each turn to move toward the nearest deep water by the safest route it can see, and it sees the Mirelament and the deep channel as a procession of lantern-lit boats. A charmed creature repeats the save at the end of each of its turns and whenever it takes damage, ending the effect on a success. The effect also ends if another creature uses an action to pull it back before it reaches deep water. A creature that succeeds is immune to the Mirelament's Grief's Pull for 24 hours."
   - name: "Closing Channel (Recharge 6)"
-    text: "The mirelament works the standing water within 60 feet. It raises or drops the water level in a 20-foot-radius area: each creature in the area must succeed on a DC 16 Strength saving throw or be swept 15 feet and knocked prone, and the area becomes difficult terrain (deep water or sucking exposed mud) until the start of the mirelament's next turn."
+    text: "The Mirelament works the standing water within 60 feet. It raises or drops the water level in a 20-foot-radius area: each creature in the area must succeed on a DC 16 Strength saving throw or be swept 15 feet and knocked prone, and the area becomes difficult terrain (deep water or sucking exposed mud) until the start of the Mirelament's next turn."

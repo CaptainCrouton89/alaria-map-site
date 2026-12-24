@@ -17,6 +17,18 @@ By remaining in the material world, revenants forfeit their rights to an afterli
 
 Due to revenant's near immortality, they are forced to watch as everyone they love inevitably grows old and dies, which contributes to the slow decaying of their sanity.
 
+### Why they are rare
+
+A mother dying of fever tries to stay for her children. A soldier tries to stay until the gate is shut. Nearly everyone who tries is gone within a few breaths. At an ordinary death three things leave the body, and each is pulled a different way. The soul is drawn up out of the world, the shadow is dragged down toward Malstaris, the underworld, and the spirit, which is the person, is drawn away to Celestia, where the dead live on. A revenant has to hold on to all three by will alone. It has to go on doing that for as long as it stays.
+
+### When a revenant is killed
+
+A woman hunts down the man who murdered her. On the way home she is killed by a guard, with an ordinary sword. A day later she wakes in the field where she first died. She remembers the murder and nothing since. So she gets up and starts hunting a man who is already in his grave.
+
+Only silver kills a revenant for good. One killed with anything else wakes again, and loses its memory in this way. The corpse suffers too, and after three deaths it is too mangled to use again. Friends it made after its death are strangers to it. A careful revenant writes down what it has done and leaves the pages near the place where it died, and somebody else can find those pages first.
+
+A revenant can also leave its body without dying. It dissolves into a pool of light and shadow, and later it goes back to the same body or gets up in any other corpse that nobody else is in. What it can't leave is the world.
+
 ### Aspects
 - Unfinished business
 - [Choose one from your previous race]
@@ -49,3 +61,8 @@ As an action, you may let your concentration fall, causing you to dissolve into 
 - You cannot speak.
 
 Your physical body remains collapsed wherever you left it. You may return to it, or any other unoccupied corpse.
+
+<!-- author-notes -->
+Silas's text is everything above "Why they are rare", and the rules. The two sections under those headings were added. The loss of memory comes from his rules, and the woman, the dying mother, the soldier and the written pages are ours.
+
+His text says that a revenant gives up its afterlife. Where its spirit goes when silver kills it is not decided. Neither is what happens if there is no usable corpse where it first died. Do not answer either here.

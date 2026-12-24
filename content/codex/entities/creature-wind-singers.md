@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: lurker
+statblocks:
+  - { id: wind-singers-dnd5e-standard, system: dnd5e, label: "Standard", cr: 7 }
 ---
 Massive, solitary apes found only in Howlwood on the continent of Ve. They are the reason the Korel—who fear almost nothing—won't enter the forest's depths.
 
@@ -25,7 +28,7 @@ Their hunting method is ambush. A wind-singer will wait motionless on a branch f
 They eat anything they can catch: deer, wild pigs, large birds, the occasional Korel who wandered too deep. They cache excess kills in tree hollows, returning over several days to feed.
 
 ### The Call
-The "wind-singing" that gives both the creatures and the forest their names is territorial communication. Each night, every wind-singer in Howlwood calls to mark its territory and warn neighbors away. The sound is unlike any normal animal vocalization—a resonant, almost musical howl that rises and falls in complex patterns. Some scholars believe the calls encode information: identity, mood, recent kills, warnings about intruders.
+The "wind-singing" that gives both the creatures and the forest their names is territorial communication. Each night, every wind-singer in Howlwood calls to mark its territory and warn neighbors away. The sound is unlike any normal animal vocalization—a resonant, almost musical howl that rises and falls in complex patterns. The calls may encode information such as identity, mood, recent kills, and warnings about intruders, though no listener has proven it.
 
 The forest's acoustics amplify these calls dramatically. Sound bounces off the ancient trunks and channels through natural corridors in the canopy, carrying for miles. On the savannah outside Howlwood, the nightly chorus sounds like something between wind through ruins and distant, mournful singing.
 

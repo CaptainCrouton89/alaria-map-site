@@ -30,17 +30,21 @@ The Frostmarch Peninsula is a long landmass that juts eastward from the Celedrim
 
 #### Position and Shape
 
-- **West**: Connects to the Celedrim Plains; the two regions are layered, with the plains slanting down and the peninsula extending beneath and eastward
-- **East**: Reaches across toward the Northern Isles, forming the "underneath" section of the archipelago
-- **North**: The Ocean of Azeros and the scattered islands of the Northern Isles
-- **South**: Faces the Denrik Sea on the Kyorda coast and the open Ocean of Azeros farther east
+*West.* Connects to the Celedrim Plains; the two regions are layered, with the plains slanting down and the peninsula extending beneath and eastward.
+
+*East.* Reaches across toward the Northern Isles, forming the "underneath" section of the archipelago.
+
+*North.* The Ocean of Azeros and the scattered islands of the Northern Isles.
+
+*South.* Faces the Denrik Sea on the Kyorda coast and the open Ocean of Azeros farther east.
 
 The peninsula and Celedrim Plains create a stepped geography—the plains occupying the upper layer, with Frostmarch extending as a lower shelf beneath them, reaching eastward into the island chains.
 
 #### Nearby Features
 
-- **Plutachranes Forest**: Lies to the west of the peninsula, north of the Kharvorn sub-range Myorna
-- **Northern Isles**: The peninsula transitions into this archipelago as the land fragments into islands
+*Plutachranes Forest.* Lies to the west of the peninsula, north of the Kharvorn sub-range Myorna.
+
+*Northern Isles.* The peninsula transitions into this archipelago as the land fragments into islands.
 
 #### Notable Subregions
 
@@ -50,37 +54,49 @@ The Frostmarch Peninsula contains a remarkable diversity of terrain given its no
 
 The western half of the peninsula is dominated by massive forests that provide some shelter from the arctic winds:
 
-- **Plutachranes**: The largest forest on the approach to the peninsula, at the southeastern edge of the Celedrim Plains. Ancient conifers and hardy deciduous trees, crossed by the Mirethion River. Home to scattered Tikhaya settlements and Wytrolape communities.
-- **Buleeri T'han**: A dense forest south of Plutachranes, known for its unusual blue-tinged bark on the dominant tree species.
-- **Gysheyani**: Eastern forest region, transitioning toward the more open terrain of central Frostmarch.
+*Plutachranes.* The largest forest on the approach to the peninsula, at the southeastern edge of the Celedrim Plains. Ancient conifers and hardy deciduous trees, crossed by the Mirethion River. Home to scattered Tikhaya settlements and Wytrolape communities.
+
+*Buleeri T'han.* A dense forest south of Plutachranes, known for its unusual blue-tinged bark on the dominant tree species.
+
+*Gysheyani.* Eastern forest region, transitioning toward the more open terrain of central Frostmarch.
 
 ##### Central Regions
 
-- **Knulak**: A forest-and-lake region in the heart of the peninsula, centered on the Knulak Lakes—a cluster of interconnected bodies of water fed by glacial melt.
-- **Nevadi**: A smaller forest south of Knulak, bordering the Qynxlis Mountains.
+*Knulak.* A forest-and-lake region in the heart of the peninsula, centered on the Knulak Lakes—a cluster of interconnected bodies of water fed by glacial melt.
+
+*Nevadi.* A smaller forest south of Knulak, bordering the Qynxlis Mountains.
 
 ##### Eastern Regions
 
-- **Danak**: The northeastern highlands west of Atyeska, home to scattered Danaki minotaur villages. A region of rolling highlands and sparse forest, perpetually at war with Atyeska to the east.
-- **Atyeska**: The northeastern tip, dominated by Enti orc tribes. Dozens of villages along Wolfhawk Bay and the Geshwin Passage.
-- **Sunglint**: Northern coastal forest overlooking Startip Bay and the approaches to the Northern Isles.
+*Danak.* The northeastern highlands west of Atyeska, home to scattered Danaki minotaur villages. A region of rolling highlands and sparse forest, perpetually at war with Atyeska to the east.
+
+*Atyeska.* The northeastern tip, dominated by Enti orc tribes. Dozens of villages along Wolfhawk Bay and the Geshwin Passage.
+
+*Sunglint.* Northern coastal forest overlooking Startip Bay and the approaches to the Northern Isles.
 
 ##### Southern Regions
 
-- **Pyceuri Tuni**: Open tundra plains in the south-central peninsula.
-- **Twilight Forest**: The supernaturally darkened forest in the southeast, home to the Spindral (Quill Elves) and the dragon Ural of the Third Moon.
-- **Moyginder Forest**: Northern edge of the southern forests, transitioning toward the darkness of the Twilight Forest.
+*Pyceuri Tuni.* Open tundra plains in the south-central peninsula.
+
+*Twilight Forest.* The supernaturally darkened forest in the southeast, home to the Spindral (Quill Elves) and the dragon Ural of the Third Moon.
+
+*Moyginder Forest.* Northern edge of the southern forests, transitioning toward the darkness of the Twilight Forest.
 
 #### Bodies of Water
 
 The peninsula is ringed by significant bodies of water:
 
-- **Bay of Teeth**: Northwestern bay, named for the jagged rocks that line its shores
-- **Barlomew Inlet**: Eastern inlet separating the main peninsula from the northeastern extension
-- **Geshwin Passage**: The strait between Frostmarch and the Northern Isles, rich fishing waters for the Enti
-- **Bay of Serpents**: Southern bay near the Twilight Forest
-- **Denrik Sea**: Southern waters, beneath which lie the Darkstone Caves
-- **Wavecrash Sound**: Southeastern waters off Kyorda
+*Bay of Teeth.* Northwestern bay, named for the jagged rocks that line its shores.
+
+*Barlomew Inlet.* Eastern inlet separating the main peninsula from the northeastern extension.
+
+*Geshwin Passage.* The strait between Frostmarch and the Northern Isles, rich fishing waters for the Enti.
+
+*Bay of Serpents.* Southern bay near the Twilight Forest.
+
+*Denrik Sea.* Southern waters, beneath which lie the Darkstone Caves.
+
+*Wavecrash Sound.* Southeastern waters off Kyorda.
 
 #### Climate
 
@@ -90,10 +106,13 @@ The Frostmarch represents the edge of the arctic world. The northern part remain
 
 The Frostmarch is not a unified political entity but rather a collection of independent states, tribal territories, and lawless wilderness:
 
-- **Kyorda**: The most organized state, home to Tikhaya humans and Wytrolape giant apes, centered on the capital Xandur.
-- **Atyeska**: Enti orc tribal confederation along the eastern coast.
-- **Danak**: Danaki minotaur territories in the northeast, perpetually at war with Atyeska.
-- **Spindral Warrens**: The underground realm of the quill elves beneath the Twilight Forest, not a surface nation but a power nonetheless.
+*Kyorda.* The most organized state, home to Tikhaya humans and Wytrolape giant apes, centered on the capital Xandur.
+
+*Atyeska.* Enti orc tribal confederation along the eastern coast.
+
+*Danak.* Danaki minotaur territories in the northeast, perpetually at war with Atyeska.
+
+*Spindral Warrens.* The underground realm of the quill elves beneath the Twilight Forest, not a surface nation but a power nonetheless.
 
 ### What Makes It Interesting
 
@@ -124,7 +143,7 @@ Little is confirmed about Ural's true form. The darkness of the Twilight Forest 
 - Eyes that glow with a cold, moonlike luminescence
 - An ability to move through the darkness as if it were water
 
-Ural was born during the last Killing Moon, when looking at the night sky could kill. That is how he came to be called Ural of the Third Moon.
+Ural was born during the last Killing Moon, when looking at the night sky could kill. The Killing Moon is also called the Third Moon, which is how he came to be called Ural of the Third Moon.
 
 #### Current Status
 

@@ -32,7 +32,7 @@ They have had the time to become strange. A single elven kind can split into peo
 
 ### The daemon-descended lines
 
-The third family is smaller and follows no single rule. These are the peoples seeded by daemons who fathered or mothered children on mortals, and each such line inherits by its own terms rather than by any shared law of blood. The Children of Anubis carry the death-judge's gift down an unbroken thread, every child able to weigh a soul by touch and bound at adolescence to serve their divine ancestor or forsake him forever. Other lines run colder or stranger. What they hold in common is only the manner of their making, not a substance, so a daemon-descended people cannot be sorted into the flesh family or the made peoples. They sit beside both.
+The third family is smaller and follows no single rule. These are the peoples that began when a daemon, or some other power from beyond the world, had children with mortals or set a mark on them, and each such line inherits by its own terms rather than by any shared law of blood. The Children of Anubis carry the death-judge's gift down an unbroken thread, every child able to weigh a shadow by touch and bound at adolescence to serve Anubis or forsake him forever. Other lines run colder or stranger. What they hold in common is only the manner of their making, not a substance, so a daemon-descended people cannot be sorted into the flesh family or the made peoples. They sit beside both.
 
 ### Why a people stays itself
 

@@ -33,7 +33,7 @@ WHAT IT IS. creature-debtpurge is the CR7 enforcement soldier and construct-lean
 
 CANON SAFETY. Made-by edge uses `daemon-kuzvarakt` only, preserving the daemon-lineage defer rule. Habitat is `plane-phlethageros` plus `region-zylogmus-eternus`.
 
-DEDUP CHECK. Public text distinguishes Debtpurge from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall by behavior (enforcement-only corridor correction) and from tithereave/falsethurible by target domain (debt marks vs devotion flow).
+DEDUP CHECK. The public text compares Debtpurge only with the tithewarden, a demon that drives condemned people to the braziers, and says that it ignores the scent a seamleech or a Bloodpact leaves. Not said there: it differs from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall by behavior (it only enforces corridor routes), and from tithereave/falsethurible by target (debt marks, not prayers).
 
 EDGE DECISION. Three canonical outward edges encode creation and habitat.
 

@@ -30,7 +30,7 @@ languages: ["understands the forge-cant of its makers but can't speak"]
 cr: 1
 traits:
   - name: "Bound to the Furnace-Row"
-    text: "The Hearthember is the standing residue of one furnace-tender's last shift, left in the Ezz of the cold forge — no soul is held in it and no working that lays the dead to rest touches it. It will not leave the stretch of hearths it was set to keep warm, not to chase a fleeing enemy and not to save itself, and it ignores any creature that does not disturb its fire or step onto the grate it tends."
+    text: "The Hearthember is the standing residue of one furnace-tender's last shift, left in the Ezz of the cold forge — no soul is held in it and no working that lays the dead to rest touches it. It will not leave the stretch of hearths it was set to keep warm, not to chase a fleeing enemy and not to save itself, and it ignores any creature that does not disturb its fire or step onto the grate it tends, unless a Musterbellows has mustered it."
   - name: "Heated Body"
     text: "A creature that touches the Hearthember or hits it with a melee attack while within 5 feet takes 3 (1d6) fire damage."
 actions:

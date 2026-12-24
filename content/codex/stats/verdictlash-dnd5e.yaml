@@ -20,7 +20,7 @@ languages: ["Deoric", "telepathy 60 ft."]
 cr: 6
 traits:
   - name: "Sees the Defiled"
-    text: "The verdictlash knows whether a creature it can see holds legitimate sanctity or a remembered name. It has advantage on attack rolls against any creature branded Defiled or Unsanctified."
+    text: "The verdictlash can see any brand of defilement on a creature within its sight, but not whether the brand was deserved. It has advantage on attack rolls against any creature branded Defiled or Unsanctified."
   - name: "Scouring Light"
     text: "The verdictlash's workings ignore wards created by sanctified ground. It sheds bright light in a 20-foot radius; the light is over-bright and painful, leaving clean-edged shadows and burned outlines."
   - name: "Innate Spellcasting"
@@ -36,6 +36,6 @@ actions:
   - name: "Scourging Lash"
     text: "*Ranged Spell Attack:* +7 to hit, range 120 ft., one target. *Hit:* 11 (2d10) radiant damage plus 7 (2d6) psychic damage."
   - name: "Brand of Defilement (Recharge 5–6)"
-    text: "One creature the verdictlash can see within 60 feet must make a DC 15 Wisdom saving throw. On a failure, the target takes 27 (6d8) radiant damage and bears a Defiled stigma. While stigmatized, the creature is revealed, can't benefit from sanctuary, and custodians have advantage on checks to find it and on attack rolls against it. The stigma is lifted by *remove curse* or a cleansing rite. On a success, the target takes half as much damage and is not stigmatized."
+    text: "The verdictlash strikes one creature it can see within 60 feet. If a keeper has turned a mirror's light on a creature in range, it must choose that creature. In a sanctuary where nobody is aiming it, it chooses the unbranded creature in range that is farthest from the altar. An unbranded target must succeed on a DC 15 Wisdom saving throw or bear a Defiled stigma, and it takes no damage. A target that is already branded makes the same save, taking 27 (6d8) radiant damage on a failure or half as much on a success. While stigmatized, the creature can't benefit from being invisible, disguised or lightly covered, because the mark's light shows through cloth and illusions, though not through a wall. It can't benefit from sanctuary, and the sanctuary's keepers have advantage on checks to find it and on attack rolls against it. The stigma is lifted by *remove curse* or a cleansing rite."
   - name: "Strip Sanctuary (1/Day)"
     text: "The verdictlash scours one sanctified ward or sanctuary effect it can see within 60 feet. The effect ends."

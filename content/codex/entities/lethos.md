@@ -73,7 +73,7 @@ Ohoka is a Darkling village in the deep jungle, where the canopy is so thick tha
 
 #### Mititai
 
-Mititai is built around a spring that stays fresh and clear in the middle of a brackish swamp. Faeja, Darklings, and a few Rootborn live here and keep the oral histories of Lethos, including the true account of the Binding and the Night of Roots. They are the only people who speak the true names of the Gorathi dead, which the dead themselves whisper through the roots because they want to be remembered. The Binding holds the dead whether or not anyone remembers them. If it ever fails, a freed spirit whose true name has been forgotten will end, so the names have to be kept. The dead are the kin of the Rootborn, and for that reason Mititai lets the Rootborn cast its vote at the Vigil.
+Mititai is built around a spring that stays fresh and clear in the middle of a brackish swamp. Faeja, Darklings, and a few Rootborn live here and keep the oral histories of Lethos, including the true account of the Binding and the Night of Roots. They are the only people who speak the names of the Gorathi dead, because the dead are quieter when somebody says their names. On the worst nights of Hollownight the whole village sits up and recites the roll of the Fourth Legion from memory, one company to each house. The dead are the kin of the Rootborn, and for that reason Mititai lets the Rootborn cast its vote at the Vigil.
 
 #### Eptos
 
@@ -127,7 +127,7 @@ Facts changed in the prose pass, to agree with the map:
 - Erua was placed in the east. The map shows it in the north, northwest of Xyrionn in the central hills.
 - In “Rootborn secrets” the Rootborn initiates contact beyond Lethos. The Rootborn already receive visitors to the ruins, trade with Eptos and vote at Xyrionn (creature-gillykin and qlyp-augo).
 
-- The bound part of the Gorathi dead is the spirit, not the soul. The Binding holds a spirit whether or not it is remembered (First Death), so the names matter for the day the dead are freed.
+- The bound part of the Gorathi dead is the spirit, not the soul. The Binding holds a spirit whether or not it is remembered (First Death). The names Mititai recites are the ordinary names on the legion's roll. They quiet the dead, but they are not true names and would not keep a freed spirit in Celestia.
 - The Binding caught the dead from the start of the occupation. Three thousand vanished on the Night of Roots, and the earlier casualties are added to them.
 - Dates were given as 412 and 452 PR. They are now 3036 and 3076 SD.
 - The map spells the village Mititai, not Mintai. It has no pin.

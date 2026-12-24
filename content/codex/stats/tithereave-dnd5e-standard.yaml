@@ -25,11 +25,11 @@ languages: ["telepathy 60 ft."]
 cr: 5
 traits:
   - name: "Invisible Drift"
-    text: "The Tithereave is invisible while it has neither skimmed nor attacked since the end of its last turn. It rides the prayer-currents unseen, a slack in the air where an offering should have passed. It can enter the Material Plane by following a prayer back down to the creature that spoke it."
+    text: "The Tithereave is invisible while it has neither skimmed nor attacked since the end of its last turn. It rides the prayer-currents unseen, a slack in the air where an offering should have passed."
   - name: "Skim the Tithe"
-    text: "When a creature within 60 feet casts a spell, expends a spell slot, prays to a daemon, or invokes a daemon's boon, the Tithereave can use its reaction to skim the life-tithe owed upward by that working. The spell or prayer still functions on the Material side, but any daemon or power it would have fed receives nothing, and the Tithereave regains 9 (2d8) hit points. Nothing on the casting side reveals that the tithe was taken."
-  - name: "True Name on the Current"
-    text: "The first time the Tithereave skims a given creature, it catches that creature's true name off the current and keeps it. It has advantage on attack rolls against a creature whose name it holds and always knows that creature's location while both are on the same plane, until the name is wrested back or the Tithereave is destroyed."
+    text: "When a prayer to a daemon, or a spell that calls on one, is made within 60 feet of the Tithereave, or passes within 60 feet of it on the Psywinds, the Tithereave can use its reaction to skim the life it carries. The daemon still hears the prayer, and the spell still works, but the daemon receives no life from it, and the Tithereave regains 9 (2d8) hit points. Outside combat, it can skim a whole congregation praying together, all at once. Nothing tells the worshippers that the life was taken. Spells that don't call on a daemon give it nothing."
+  - name: "Knows the Voice"
+    text: "The first time the Tithereave skims a given creature, it learns that creature's voice. It has advantage on attack rolls against a creature whose voice it knows, and whenever that creature prays to a daemon, or casts a spell that calls on one, the Tithereave learns where it is at that moment, at any distance. The Tithereave can leave the Psywinds for the place below it, or return to them, as an action."
 actions:
   - name: "Tithe-Touch"
-    text: "*Melee Spell Attack:* +6 to hit, reach 5 ft., one creature. *Hit:* 18 (4d6 + 3) necrotic damage, and the Tithereave regains hit points equal to half the damage dealt."
+    text: "*Melee Spell Attack:* +6 to hit, reach 5 ft., one creature. *Hit:* 17 (4d6 + 3) necrotic damage, and the Tithereave regains hit points equal to half the damage dealt."

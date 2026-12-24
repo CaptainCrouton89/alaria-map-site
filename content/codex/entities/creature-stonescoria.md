@@ -19,7 +19,7 @@ A Stonescoria is an earth-scar guardian that never learned how to become ordinar
 It rises from an unfinished earth-binding and is strongest while the seam remains active, so it reads movement as heat and heat as a threat.
 Most prey never notice it until the first scoria arc hits the ground and makes the road itself wrong.
 
-It is not Lodebound, which is a rooted, still anchor, and it is not Heftbound, which makes the same pressure work for containment. Stonescoria stays mobile, because if it stops, no one remembers the scar.
+A Stonescoria stays mobile, because if it stops, no one remembers the scar.
 A caravan crossing through this scar is the exact danger shape: one line, many footprints, and one burst long enough to decide the next crossing.
 
 A Stonescoria feeds on teams and loud lines, which is why it appears strongest where people move together and where silence should have come first. The practical counter is to split groups, move heat in decoy pockets, and avoid giving it a clean rhythm.
@@ -35,5 +35,5 @@ GM answers:
 - WHAT IT IS / ROLE: `Stonescoria` is the CR5 ABERRATION artillery for Batch F-3. It is a bound-earth remnant that turns movement into range pressure through repeated scoria bursts.
 - WHAT IT DOES / BEAT: no split-on-kill residue here; the threat is area control and corridor forcing at range.
 - CANON CHECKS: tied to `magic-earth` and `region` logic from seed; no forge economy invention.
-- DEDUP (what it is not): not Lodebound (rooted and still), and not Heftbound (containment-style threat).
+- DEDUP: not Heftbound, who are dead miners moved by the force that killed them. A Stonescoria rises from an unfinished earth-binding.
 - EDGE CHOICE: one outward edge only, cosmology/attunedTo -> magic-earth.

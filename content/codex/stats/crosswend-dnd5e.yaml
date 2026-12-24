@@ -31,11 +31,11 @@ languages: ["Auran", "Giant", "understands Common but speaks only on the wind"]
 cr: 10
 traits:
   - name: "Standing Weather"
-    text: "Crosswend is the weather of the Breidlheiss Basin and cannot be permanently dispersed there. If it drops to 0 hit points within the basin, it scatters into ordinary air and reforms over the following dawn at full hit points unless it has been appeased by its true name (see *The Name It Answers To*). Reduced to 0 outside the basin, it is destroyed."
+    text: "Crosswend is the weather of the Breidlheiss Basin and cannot be permanently dispersed there. If it drops to 0 hit points within the basin, it scatters into ordinary air and reforms over the following dawn at full hit points. Reduced to 0 outside the basin, it is destroyed."
   - name: "Air Form"
     text: "Crosswend can move through a space as narrow as 1 inch wide without squeezing. It cannot be tracked by sight alone; creatures relying on sight have disadvantage on Wisdom (Perception) checks to pinpoint it while it takes no action."
   - name: "The Name It Answers To"
-    text: "Crosswend has a true name known to the Güli giants of the basin. A creature that speaks the name correctly may bargain passage and herd-leave; Crosswend will not attack it while the bargain holds. A creature that speaks the name wrongly — a guess, a mangling, a borrowed word — must succeed on a DC 16 Charisma saving throw or Crosswend turns on it for the rest of the encounter, gaining advantage on attacks against that creature."
+    text: "Crosswend has a name in Güli, known to the giants of the basin. A creature that speaks the name correctly wins passage and herd-leave, wherever it learned the name; Crosswend will not attack it while the bargain holds. A creature that speaks the name wrongly — a guess, a mangling, a wrong word bought from someone who lied — must succeed on a DC 16 Charisma saving throw or Crosswend turns on it for the rest of the encounter, gaining advantage on attacks against that creature."
   - name: "Innate Spellcasting"
     text: |
       Crosswend's innate spellcasting ability is Charisma (spell save DC 16). It can innately cast the following spells, requiring no components:
@@ -71,4 +71,4 @@ regionalEffects:
   - name: "Answered Air"
     text: "Within 6 miles of the basin floor, weather turns the instant Crosswend takes notice of a traveler — still air to gale and back — so that crossing the basin against its will is a constant fight with the wind."
   - name: "The Herds Gather"
-    text: "Grazing beasts of the high country drift toward whatever reach of the basin Crosswend is keeping, leaving the cols and passes strangely empty of game. Should Crosswend be appeased or destroyed, these effects fade over the course of 1d10 days."
+    text: "Grazing beasts of the high country drift toward whatever reach of the basin Crosswend is keeping, leaving the cols and passes strangely empty of game. Should Crosswend be destroyed, these effects fade over the course of 1d10 days."

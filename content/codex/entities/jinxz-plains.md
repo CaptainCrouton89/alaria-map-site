@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L1455"]
 relations:
   - { rel: spatial, kind: within, target: "2857" }
 ---
-The Jinxz Plains occupy the southern stretch of the central grasslands, named (according to the goblins) for the bad luck that follows anyone who crosses them wrong. Like the Shiverplains to the north, this is Scalawag goblin territory—chaotic, dangerous, and perpetually at war with itself.
+The Jinxz Plains occupy the southern stretch of the central grasslands, named (according to the goblins) for the bad luck that follows anyone who crosses them wrong. Like the Shiverplains to the northwest, this is Scalawag goblin territory—chaotic, dangerous, and perpetually at war with itself.
 
 #### The Southern Broods
 
@@ -26,14 +26,14 @@ Neither side remembers what started it. Neither side cares. The fighting continu
 
 #### Surrounding Regions
 
-To the west lies Old Tolaria and the Glass Forest—even the goblins avoid that direction. Things come out of the forest sometimes, strange things that don't follow normal rules. The broods nearest the Glass Forest have learned to recognize the warning signs and flee rather than fight.
+To the west lies the Glass Forest, the northern edge of Old Tolaria—even the goblins avoid that direction. Things come out of the forest sometimes, strange things that don't follow normal rules. The broods nearest the Glass Forest have learned to recognize the warning signs and flee rather than fight.
 
-To the east is Azawahasi, the Sharabha homeland. The lion-folk tolerate goblin raids the way a lion tolerates flies—annoying but not worth serious attention. Occasionally a brood gets too ambitious and learns why Sharabha are apex predators.
+To the east, across the False Passage, is Azawahasi, the Sharabha homeland. The lion-folk tolerate goblin raids the way a lion tolerates flies—annoying but not worth serious attention. Occasionally a brood gets too ambitious and learns why Sharabha are apex predators.
 
-To the south are the Elephant Groves, sacred to the loxodon. The goblins raid the forest edges for resources but never go deep. Something in there doesn't like them, and goblins who venture too far don't return.
+To the southwest are the Elephant Groves, sacred to the loxodon. The goblins raid the forest edges for resources but never go deep. Something in there doesn't like them, and goblins who venture too far don't return.
 
 #### The Chaos Theory
 
-Some scholars theorize that the goblin plains serve an ecological function—they're a buffer zone of chaos that prevents any single power from dominating the region. The Eloweir don't expand south because of the goblins. The Sharabha don't expand west. Old Tolaria's strangeness doesn't spread freely. The United Free Nations stay contained.
+The goblin plains work as a buffer zone of chaos that prevents any single power from dominating the region. The Eloweir don't expand south because of the goblins. The Sharabha don't expand west. Old Tolaria's strangeness doesn't spread freely. The United Free Nations stay contained.
 
 The goblins, of course, don't think about it that way. They're just living their lives—raiding, fighting, celebrating, dying, and starting over the next generation. The chaos is the point.

@@ -31,13 +31,15 @@ senses:
 cr: 10
 actions:
   - name: "Multiattack"
-    text: "The Sinktap makes two Grid Lashes."
-  - name: "Grid Lash"
-    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 14 (2d10 + 3) piercing damage."
+    text: "The sinktap makes two Feeding Line attacks. It can replace one of them with Fold Away or Life-Siphon."
+  - name: "Feeding Line"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 15 ft., one target. *Hit:* 15 (2d10 + 4) piercing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 16). The sinktap can grapple only one creature at a time. If the target is asleep, the sinktap can choose to deal no damage, and the target then stays asleep until it is freed."
   - name: "Life-Siphon"
-    text: "*Ranged Weapon Attack:* +8 to hit, range 60 ft., one target. *Hit:* 18 (4d8 + 2) necrotic damage, and the target must succeed on a DC 16 Constitution saving throw or be marked until the end of its next turn as its life-rhythm falters. A marked creature cannot regain hit points. It can spend half its movement to break the mark. If it is still marked at the end of that turn, the Sinktap draws it into the fold of its skin (see Stored Catch)."
+    text: "One creature that the sinktap is grappling or holding in its fold takes 18 (4d8) necrotic damage, or half as much with a successful DC 16 Constitution saving throw. The sinktap regains hit points equal to the damage dealt."
+  - name: "Fold Away"
+    text: "The sinktap pulls a creature it is grappling into its fold. The creature must succeed on a DC 16 Strength saving throw or be held there (see Fold). The grapple then ends."
 traits:
-  - name: "Grid Sight"
-    text: "The Sinktap senses every square marked by the Zylogmus life-grid and every living thing whose death it has been denied. As a bonus action, it can hold its focus on one nearby square and gain advantage on checks made to track creatures moving toward a sacrificial brazier in that square."
-  - name: "Stored Catch"
-    text: "The Sinktap holds one captive at a time in a fold of its skin. The captive is alive and unconscious. When the Sinktap takes a new captive, it releases the old one. When the Sinktap dies, the fold opens. A released captive falls from wherever the Sinktap is, and wakes at the end of its next turn. The Sinktap cannot regain hit points while it holds a captive."
+  - name: "Feels Sleepers"
+    text: "The sinktap knows the location of every sleeping or unconscious creature within 120 feet of it. It can move across ceilings without making an ability check, and while it is motionless on stone it is indistinguishable from a damp patch of rock."
+  - name: "Fold"
+    text: "The sinktap can hold one Medium or smaller creature in a fold of its skin. The held creature is paralyzed and has total cover against attacks and other effects from outside. Outside a fight the sinktap drains it slowly. Unless it is freed, it dies at the end of the fourth day, or of the fifth if its Constitution score is 16 or higher. If it is freed in the first two days, it recovers after a week of rest. If it is freed later, its Strength and Constitution scores are each reduced by 2 until *greater restoration* or similar magic restores them. If the sinktap takes 25 or more slashing damage in one turn, or if it dies, the held creature falls from wherever the sinktap is and lands prone. It is no longer paralyzed."

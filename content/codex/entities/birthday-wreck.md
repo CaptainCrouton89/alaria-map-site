@@ -41,11 +41,11 @@ The obvious salvage was recovered decades ago. Crystal harvesters stripped the i
 
 Despite thorough salvaging, rumors persist about treasures yet unfound:
 
-**The Vermilion Necklace**: The birthday gift commissioned for Senna, a fortune in worked gold and enchanted stones, was never recovered. Some say it went down with Senna herself, clasped around her neck in a final gesture by her father before the sinking. Others claim it was never on the ship at all, that Aldos had it delivered separately and it was stolen during the chaos of the disaster.
+*The Vermilion Necklace.* The birthday gift commissioned for Senna, a fortune in worked gold and enchanted stones, was never recovered. Survivors' families tell two stories. In one it went down with Senna herself, clasped around her neck by her father before the sinking. In the other it was never on the ship at all: Aldos had it delivered separately, and it was stolen during the chaos of the disaster.
 
-**The Uninvited Guest**: Passenger manifests recovered after the sinking listed forty-two guests. Forty-three bodies were eventually recovered or confirmed dead. Someone was aboard who wasn't supposed to be, and their locked traveling chest, marked with an unfamiliar seal, has never been found.
+*The uninvited guest.* Passenger manifests recovered after the sinking listed forty-two guests. Forty-three bodies were eventually recovered or confirmed dead. Someone was aboard who wasn't supposed to be, and their locked traveling chest, marked with an unfamiliar seal, has never been found.
 
-**The Laughter Below**: Salvagers who work the wreck too long report hearing sounds from the lower decks: music, laughter, the clink of glasses. Most dismiss this as currents moving through the ruined hull, creating sounds that tired minds interpret as celebration. Others note that the sounds are always clearest on Senna Vermilion's birthday, and that divers who follow the laughter too deep don't always surface.
+*The laughter below.* Salvagers who work the wreck too long report hearing sounds from the lower decks: music, laughter, the clink of glasses. Most dismiss this as currents moving through the ruined hull, creating sounds that tired minds interpret as celebration. Others note that the sounds are always clearest on Senna Vermilion's birthday, and that divers who follow the laughter too deep don't always surface.
 
 #### Hazards
 

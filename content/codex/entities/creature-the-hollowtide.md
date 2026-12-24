@@ -21,9 +21,9 @@ The Hollowtide is a patient pressure change wearing a body. It slides along the 
 It favors the moment between two sounds: after a pack has broken apart and before the survivor reaches hard rock. At that instant, its body slips through the seam as if the seam belongs to it, and the next heartbeat belongs to it. A creature it hits takes no turn-back, only a long pull toward the nearest rift-mouth.
 
 ### What holds the basin
-A settlement living near The Hollowtide learns to stop making bait out of panic. Blooded tools are washed before dusk in a basin where old hunters have gone quiet. Ignore that custom and the dead begin appearing in the wrong places, each one closer to the pocket that has been listening.
+The Hollowtide belongs to Malstaris, and people on the surface meet it where Malstaris lies close under the ground and a seam opens between the two. A settlement living near The Hollowtide learns to stop making bait out of panic. Blooded tools are washed before dusk in a basin where old hunters have gone quiet. Ignore that custom and the dead begin appearing in the wrong places, each one closer to the pocket that has been listening.
 
-Pitchumbra weighs the dark into a brute body and breaks under bright glare. The Hollowtide keeps its weight hidden until the seam opens for it. The Effacer empties the mind; this creature empties a route.
+Pitchumbra weighs the dark into a brute body and breaks under bright glare. The Hollowtide keeps its weight hidden until the seam opens for it. The Effacer empties people of feeling; this creature empties a route.
 
 ### Hooks
 *The missing seam.* Two wells in the same ridge now draw no shadow at dawn and drown every crossing at dusk. Every Frayfang trail stops at the same blind pocket, and only the Hollowtide reaches into that pocket without entering it.
@@ -46,7 +46,7 @@ EDGE DECISION — one edge only: `culture/worships -> daemon-lethring`, chosen o
 
 DEDUP / "WHAT IT IS NOT":
 - `creature-pitchumbra`: pitchumbra is a broad dark brute born from shattered glare and vulnerable to radiance. The Hollowtide is an ambush specialist keyed to Malstaris seam timing.
-- `creature-effacer`: the effacer drains memory and emotion through presence effects and can sweep multiple targets with shadow influence. The Hollowtide is a physical predator with no memory-drain theme.
+- `creature-effacer`: the effacer drains emotion through presence effects and can sweep multiple targets with shadow influence. The Hollowtide is a physical predator with no emotion-drain theme.
 - `creature-the-attainder`: the attainder is a name-keeper construct in the Parliament economy. The Hollowtide has no court role and no name ledger.
 
 HOOK ANSWERS:

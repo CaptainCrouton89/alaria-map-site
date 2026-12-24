@@ -19,21 +19,24 @@ Gaea made the minotaur in the likeness of the bull, one of her minor animal-chil
 
 This is the loop a minotaur lives inside. Feeling is banked, held down, treated as a weakness to be mastered, until the pressure finds its limit and breaks loose as rage. After the rage burns through, the banking starts again. The strength they are prized for and the fury that ruins them draw from the same store, and a minotaur cannot fill the one without filling the other. Most learn to time the release, to spend it on a wall that needs breaking or a line that needs folding, and to live in the long middle between.
 
-The Danaki refuse that middle. They raise their children to show nothing in the open, to pack every grief and joy down out of sight, and to loose it all at once as battle-rage on command (see [[race-minotaur-danaki]]). Every minotaur carries this loop; the Danaki simply live it in the open. What the rest spend their lives learning to hold, a Danaki is taught from the first never to hold at all.
+The Danaki refuse that middle. They raise their children to show nothing in the open, to pack every grief and joy down out of sight, and to loose it all at once as battle-rage on command (see [[race-minotaur-danaki]]). Every minotaur carries this loop; the Danaki simply live it in the open. What the rest spend their lives learning to hold, a Danaki is taught from the first to let go of on command.
 
 > Hold it down. Hold it down. Then give it to the one in front of you, all of it, and begin again.
 > — a Danaki teaching, spoken over children before their first muster
 
 ### Vitals
-- **Size:** Medium
-- **Height:** 6-7.5 feet
-- **Weight:** 200-350 pounds
+
+Size: Medium. Height: 6-7.5 feet. Weight: 200-350 pounds.
 
 ### Heritages
-- **Danaki** — Communally raised berserkers who suppress all emotion as weakness, channeling pent-up feeling into devastating rage. See [[race-minotaur-danaki]].
-- **Lorean Minotaur** — Tactically brilliant commanders who place duty and protection above all; logic governs every decision. See [[race-minotaur-lorean-minotaur]].
-- **Rentar** — Spiritually devoted Minotaur of Chechol whose peaceful faith has been covertly corrupted by the lich Gynor. See [[race-minotaur-rentar]].
-- **Korlan** — A divergent branch of the Lorean who kept the tactical genius and cold logic but inverted the protective ethos; architects of the Tykos slave trade and the great market city of Slavos. See [[race-minotaur-korlan]].
+
+*Danaki.* Communally raised berserkers who suppress all emotion as weakness, channeling pent-up feeling into devastating rage. See [[race-minotaur-danaki]].
+
+*Lorean Minotaur.* Tactically brilliant commanders who place duty and protection above all; logic governs every decision. See [[race-minotaur-lorean-minotaur]].
+
+*Rentar.* Spiritually devoted Minotaur of Chechol whose peaceful faith has been covertly corrupted by the lich Gynor. See [[race-minotaur-rentar]].
+
+*Korlan.* A divergent branch of the Lorean who kept the tactical genius and cold logic but inverted the protective ethos; architects of the Tykos slave trade and the great market city of Slavos. See [[race-minotaur-korlan]].
 
 <!-- mechanics -->
 
@@ -53,4 +56,4 @@ You may take an additional help action each round. When you take the help action
 
 ### Rentar — Divine Communion
 **Major ability.**
-Through deep meditation and prayer, you commune with what you believe are divine forces for guidance in difficult situations. Once per day, you may spend 10 minutes in spiritual communion to ask a single yes-or-no question about a course of action you are considering. The GM must answer truthfully.
+Through deep meditation and prayer, you commune with what you believe are divine forces for guidance in difficult situations. Once per day, you may spend 10 minutes in spiritual communion to ask a single yes-or-no question about a course of action you are considering. If you pray as the Pyramid of Five Sides teaches, the GM must answer truthfully. If you pray as the School of Summoning teaches, the answer comes from the lich Gynor, and the GM gives whatever answer suits him. The School's answers feel clearer than the Pyramid's. Nothing in the prayer tells you who sent them.

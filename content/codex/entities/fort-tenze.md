@@ -32,7 +32,7 @@ The Severance, about 300 years ago, passed the throne from the Neferati line to 
 
 When the new emperor's troops came to take the fortress, something went wrong.
 
-The details are disputed. Some historical accounts say the garrison's firemages lost control during the final assault, consuming themselves and the fortress in magical backlash. Others say the Neferati commander performed a desperate ritual: a curse, a summoning, a final act of spite. What's certain is that Fort Tenze burned with unnatural fire.
+The attackers' accounts and the garrison's survivors disagree. One version has the garrison's firemages losing control during the final assault, consuming themselves and the fortress in magical backlash. The other has the Neferati commander performing a desperate ritual: a curse, a summoning, a final act of spite. The ritual is what happened. The firemages burned in it, which is why the backlash story exists at all, but the fire was the commander's working, and it is why Fort Tenze burned with unnatural fire.
 
 The flames were eventually extinguished, but the wrongness remained.
 
@@ -55,7 +55,7 @@ The fortress is empty of official presence. The Pyrisi avoid it; they tell stori
 
 Smugglers use the ruins as a waypoint, taking advantage of the unguarded chokepoint. But even they don't stay long. A few hours to transfer cargo, then gone before nightfall. Nobody sleeps in Fort Tenze.
 
-Some say there's a presence in the deepest ruins, where the Neferati commander made his last stand. Treasure hunters occasionally go looking. They rarely come back.
+Smugglers say there's a presence in the deepest ruins, where the Neferati commander made his last stand. Treasure hunters occasionally go looking. They rarely come back.
 
 #### Strategic Implications
 

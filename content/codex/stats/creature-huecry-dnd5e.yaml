@@ -17,7 +17,7 @@ languages: ["Common", "Deoric"]
 cr: 6
 traits:
   - name: "Sworn Quarry"
-    text: "When the huecry learns the true name a creature swore a now-broken oath under, that creature becomes its quarry. While the quarry lives, the huecry always knows the exact direction and distance to it, on any plane, and cannot be made to lose the trail by *nondetection*, disguise, distance, or a changed face. The bond ends only when the broken oath is discharged or the quarry dies. The huecry tracks one quarry at a time."
+    text: "When the huecry is given a broken oath of debt sworn in K'rovaxi's name, and the name the debtor swore it under, the creature that swore it becomes its quarry. While the quarry lives, the huecry always knows the exact direction and distance to it, on any plane, and cannot be made to lose the trail by *nondetection*, disguise, distance, or a changed face. The bond ends only when the broken oath is discharged or the quarry dies. The huecry tracks one quarry at a time."
   - name: "Run to Ground"
     text: "The huecry has advantage on attack rolls against its quarry, and ignores difficult terrain while moving toward it."
 actions:

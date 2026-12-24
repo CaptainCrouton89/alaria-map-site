@@ -27,7 +27,7 @@ The Qipi sing into the sinkholes of Tyberoskos and read what comes back; their o
 
 ### The false return
 
-The deep is full of things that get inside a person, and a survey crew's lives can turn on telling them apart. The Effacer empties a mind out, the wanting first and the fear after it, planed away in its Malstaris reach until what is left no longer cares to leave. A qethravox leaves you full of every feeling you walked in with and adds one sentence in your own voice, until you are crowded with wanting and unable to tell which want is yours to act on. The Effacer is a native of the gray plane that was never anyone. The qethravox was made in the lower country, where the wrong answer comes back walking.
+The deep is full of things that get inside a person, and a survey crew's lives can turn on telling them apart. In its Malstaris reach the Effacer wears away what a person feels, the fear first and the wanting after it, until they no longer care to leave. A qethravox leaves you full of every feeling you walked in with and adds one sentence in your own voice, until you are crowded with wanting and unable to tell which want is yours to act on. The Effacer is a native of the gray plane that was never anyone. The qethravox was made in the lower country, where the wrong answer comes back walking.
 
 A qethravox moves and hunts on purpose, returning a living caller's own voice from below. The Unmade stays fixed in the deepest Nykthos chamber, half-erased and lessening. A graveskein hangs over a grave-field as the dead's last-thought weather and floods the living with a stranger's ending. A qethravox gives you back your own call, wrong, and comes to collect you for it.
 

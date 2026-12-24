@@ -59,7 +59,7 @@ RESOLUTION = NONE of the four banned beats, and deliberately NOT a clean disgorg
 
 DEDUP / "WHAT IT IS NOT" (required, in-body §"Not the drovenomen"): vs creature-drovenomen (CR8 leader, true-name census puppet-master). Axis: drovenomen drives via a FILED TRUE NAME (leash on the body; victim aware, helpless, watching) — the grafttome edits MEMORY (no name, no body-seizure; victim unaware, willing, certain). "A hand on a leash" vs "a forger at the desk of your memory." This is the brief's required Grafttome-NOT-drovenomen paragraph and keeps clear of the collision-13's owned true-name mechanics.
 
-CROSS-LINK (spectrum rung 3): "the lesser haze" nods DOWN to driftglyph (eats) and the §-structure contrasts overwrite vs strayrune's erase; bedlam (rung 4) references the grafttome from its side (overwrites with YOUR false past vs floods you with OTHERS' real thoughts); The Indelible (rung 5) names the same archive-lie the grafttome embodies, at cosmic scale.
+CROSS-LINK (spectrum rung 3): "the lesser haze" nods DOWN to driftglyph (eats) and the §-structure contrasts overwrite vs strayrune's erase; bedlam (rung 4) references the grafttome from its side (overwrites with YOUR false past vs floods you with OTHERS' real thoughts).
 
 EDGES (two, one direction; reverses compute): culture/originatedIn → region-zylogmus-eternus (verified) + cosmology/attunedTo → magic-psy-magic (verified). Both load-bearing (where it arose / the thought-current it writes through). Neither reverse authored.
 

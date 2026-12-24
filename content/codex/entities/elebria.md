@@ -10,6 +10,9 @@ tags: ["dragon", "earth", "fire", "pindolin-islands", "lava"]
 sources:
   - "bestiary/dragons/Elebria.md"
   - "all_sections_formatted/Aboyinzu.md#L6886"
+role: controller
+statblocks:
+  - { id: elebria-dnd5e-standard, system: dnd5e, label: "Standard", cr: 17 }
 relations:
   - { rel: spatial, kind: within, target: "2306" }
 review:

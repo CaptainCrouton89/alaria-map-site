@@ -2,7 +2,7 @@ id: creature-the-reprieve-dnd5e
 system: dnd5e
 variant: standard
 label: "The Reprieve"
-subtitle: "Large aberration (scavenger), neutral evil"
+subtitle: "Large aberration, unaligned"
 defense:
   ac: 17
   acSource: "natural armor"
@@ -12,23 +12,17 @@ defense:
 abilities: { str: 19, dex: 10, con: 20, int: 12, wis: 17, cha: 14 }
 saves: { con: 9, wis: 7 }
 skills: { perception: 7, stealth: 4 }
-damageResistances:
-  - "necrotic"
 conditionImmunities: ["charmed", "frightened"]
 senses: { darkvision: 120, blindsight: 30, passivePerception: 17 }
-languages: ["understands Common and Deoric but rarely speaks"]
+languages: ["understands Common but can't speak"]
 cr: 11
 traits:
-  - name: "Vault of Stored Deaths"
-    text: "Each monthly death a brazier averts in the Reprieve's territory is stored in its vault against the sleeper the grid would have taken. A released death kills that sleeper wherever they are. When a sleeper dies for any reason, all remaining deaths stored against them lapse."
-  - name: "Patient as the Vault"
-    text: "While it has not moved since its last turn, the Reprieve is indistinguishable from the heaped tablets of its vault (it can attempt to Hide even while observed). Its first attack against a creature that has not yet acted in combat has advantage and deals an extra 14 (4d6) necrotic damage."
-  - name: "Disgorgement"
-    text: "When the Reprieve drops to 0 hit points, each creature within 20 feet takes 21 (6d6) necrotic damage, or half as much on a successful DC 17 Constitution saving throw. All stored deaths are released together, including any being used for Spend a Stored Death. Before the next dawn, every surviving sleeper named in the vault dies, wherever they are. No one dies in their place."
+  - name: "False Appearance"
+    text: "While the Reprieve stays motionless, it is indistinguishable from a heap of stone tablets. Its first attack against a creature that has not yet acted in combat has advantage and deals an extra 14 (4d6) bludgeoning damage."
 actions:
   - name: "Multiattack"
-    text: "The Reprieve makes two slam attacks, or one slam and uses Spend a Stored Death."
+    text: "The Reprieve makes two slam attacks, or it makes one slam attack and uses Drop Its Weight."
   - name: "Slam"
     text: "*Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage."
-  - name: "Spend a Stored Death"
-    text: "The Reprieve can use this action only if a death remains in the vault. It draws on that death without releasing it and targets one creature it can see within 30 feet. The target must succeed on a DC 17 Constitution saving throw or take 27 (6d8) necrotic damage and have its speed halved until the end of its next turn as a borrowed ending settles over it; on a success it takes half damage and is not slowed. At the start of the Reprieve's next turn the death is available again if the sleeper is still alive."
+  - name: "Drop Its Weight"
+    text: "The Reprieve heaves itself up and falls on one creature within 10 feet of it. The target must make a DC 16 Strength saving throw. On a failure it takes 27 (6d8) bludgeoning damage and its speed is halved until the end of its next turn. On a success it takes half as much damage and its speed is not reduced."

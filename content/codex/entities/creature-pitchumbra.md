@@ -37,7 +37,7 @@ This is not a glassbleach. The glassbleach is a flatness, a lurker that lies sti
 
 ### Hooks
 
-*The blind minutes.* A glass-salvage crew can work safely until the seam flares. Every death has happened in the same short dazzle-window afterward, when the crew is still blind and something heavy comes up from the shadow of the old wall. They want the lair found before the next flare schedule.
+*The blind minutes.* A glass-salvage crew can work safely until the seam flares. Every death has happened in the same short dazzle-window afterward, when the crew is still blind and something heavy comes up from the shadow of the old wall. They want the lair found before the next flare.
 
 *Bright-lane guide.* A desert guide knows a path through the foothills that stays in hard light almost all day, but the route passes over glass thin enough to cut a pack animal's feet to ribbons. The shadow-lanes are faster. They are also where the pitchumbra waits.
 
@@ -52,6 +52,6 @@ WHAT IT IS. A living Sandreach aberration made from over-deep cast shadow where 
 
 CANON PROOF. magic-light says light only ever adds and that the Temple of Bryn seam still over-expresses. temple-of-bryn establishes black-glass foothills and flash-burn shadow-prints. This creature is the dark consequence of that same glare.
 
-DEDUP (now NAMED in-body, verified). Not creature-glassbleach (Batch A, A2): the glassbleach is a flat lurker that steals a victim's cast shadow off the ground and leaves them shadowless; the pitchumbra steals nothing, is a CR7 brute of corporeal dark, and IS a shadow given mass. Not creature-baregleam (Batch A, A1): the baregleam is the radiant opposite — a body of living light that floods a space and strips every shadow out of it, where the pitchumbra is the body of the deep shade that same flooding glare leaves behind (both invoke the canon "light only ever adds"; that shared line is the contrast). Not Sablebound (F5), an animate bound-haunt of the dead made by Vulus dark in Malstaris-touched deeps. The brief not-undead line is in-body, rotated mid-paragraph (never the opener), only because this one is alive, just made of dark.
+DEDUP (now NAMED in-body, verified). Not creature-glassbleach (Batch A, A2): the glassbleach is a flat lurker that steals a victim's cast shadow off the ground and leaves them shadowless; the pitchumbra steals nothing, is a CR7 brute of corporeal dark, and IS a shadow given mass. Not creature-baregleam (Batch A, A1): the baregleam is the radiant opposite — a body of living light that floods a space and strips every shadow out of it, where the pitchumbra is the body of the deep shade that same flooding glare leaves behind (both invoke the canon "light only ever adds"; that shared line is the contrast). Not a sablebound (part of Glarebound), which is a person the element of dark poured into as they died. The brief not-undead line is in-body, rotated mid-paragraph (never the opener), only because this one is alive, just made of dark.
 
 EDGE DECISION. culture/originatedIn -> 3662 because the species is endemic to the Sandreach scour-country rather than the temple building alone. No attunedTo edge was used; the creature is caused by the seam's cast shadow ecology, not a Kunus light-being.

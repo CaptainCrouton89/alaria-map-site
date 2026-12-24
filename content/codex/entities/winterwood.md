@@ -33,8 +33,8 @@ The Neth do not enter the deep Winterwood. Their ancestors learned that lesson l
 
 #### The Jotunhills Border
 
-The northern edge of the Winterwood brushes against the Jotunhills, and here the forest takes on a different character. The trees grow stunted and twisted, bent by winds that carry the cold breath of the Jotun highlands. The giants do not enter the deep forest—something there even they fear—but they hunt along the tree line, and woe to any traveler caught between the Jotun hunting parties and whatever lurks beneath the ancient canopy.
+The eastern edge of the Winterwood meets the western end of the Jotunhills, and here the forest takes on a different character. The trees grow stunted and twisted, bent by winds that carry the cold breath of the Jotun highlands. The giants do not enter the deep forest—something there even they fear—but they hunt along the tree line, and woe to any traveler caught between the Jotun hunting parties and whatever lurks beneath the ancient canopy.
 
 #### Relation to Argysis
 
-The southern edge of the Winterwood overlooks Argysis, one of the Kharvorn sub-ranges where the lake dwarves of Sennos once lived before their exile. The dwarves have no love for the forest—they remember, even after thousands of years, that the Winterwood offered no shelter during their flight northward. Some say the forest itself turned them away, its ancient intelligence recognizing that the dwarves had brought doom upon themselves and refusing to share in it.
+The southern edge of the Winterwood overlooks Argysis, one of the Kharvorn sub-ranges where the lake dwarves of Sennos once lived before their exile. The dwarves have no love for the forest—they remember, even after thousands of years, that the Winterwood offered no shelter during their flight northward. Dwarven tellings say the forest itself turned them away, its ancient intelligence recognizing that the dwarves had brought doom upon themselves and refusing to share in it.

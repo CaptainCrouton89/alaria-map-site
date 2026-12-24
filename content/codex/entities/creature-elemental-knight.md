@@ -9,6 +9,9 @@ weight: standard
 atmosphere: cursed
 sources:
   - "bestiary/Elemental Knight.md"
+role: soldier
+statblocks:
+  - { id: elemental-knight-dnd5e-standard, system: dnd5e, label: "Standard", cr: 8 }
 review:
   aiWritten: false
   action: keep
@@ -39,14 +42,14 @@ A knight fights with the drill worked into it, holding formation habits centurie
 
 You do not kill an elemental knight, because nothing in it was ever alive to kill. You break the binding. Crack the armor badly enough that the seal fails, and the element loses the one thing holding it in shape. It goes home. The fire gutters back toward Yolus the way a draft pulls a flame off a wick, and in a breath there is nothing left but cooling, empty plate. No body. No remnant. No haunt, and no name to be forgotten, because there was never a name in it. A destroyed knight leaves less behind than a dead man does. A dead man at least leaves the three roads his strands take. The knight leaves an empty suit and a little scorched ground.
 
-> The plate of a fire knight, an hour after it fell. The breastplate is split along a binding-seam, the cut edges still ticking as they cool. Inside there is nothing: no ash, no slag, no scorched bone, only the smell of a snuffed lamp and metal too hot to lift. Whatever marched in that armor for nine centuries went back where it came from and left not even a stain on the lining.
+> The plate of a fire knight, an hour after it fell. The breastplate is split along a binding-seam, the cut edges still ticking as they cool. Inside there is nothing: no ash, no slag, no scorched bone, only the smell of a snuffed lamp and metal too hot to lift. Whatever marched in that armor for all those centuries went back where it came from and left not even a stain on the lining.
 
 ### Hooks
 The standing order. A fire knight has held a stretch of empty moor for as long as anyone remembers, attacking nothing that keeps to the old road and burning anything that leaves it. It is guarding a position in a war that ended before the present kingdoms were founded. Someone has started quarrying just off the road, and the knight has noticed.
 
 The closing word. A scholar has reconstructed part of a binder's closing-word from the sigils on a dormant knight's armor, enough to believe the full word could dismiss the thing cleanly, element home and no fight. She needs the knight to stay dormant long enough to finish, and she needs someone standing between her and it if she is wrong.
 
-The wrong target. A fire knight has left its old ground and is crossing settled country in a straight line, ignoring every village and every soldier in its path. It is walking toward one person. The party is escorting that person, and no one has told them why a four-hundred-year-old war-construct wants a particular minor wizard dead.
+The wrong target. A fire knight has left its old ground and is crossing settled country in a straight line, ignoring every village and every soldier in its path. It is walking toward one person. The party is escorting that person, and no one has told them why a war-construct older than any kingdom wants a particular minor wizard dead.
 
 <!-- author-notes -->
 Element-native binding degree (design §8): the being IS the element with no ordinary strand-set, the immortal "animate but not living" register at its extreme. Death-by-degree proof: it DISSOLVES back to its plane on destruction and leaves NOTHING — no soul/shadow to cycle, no Ezz-name to forget, no death-road at all. This is the deliberate contrast with the two sibling Fire beings: Neferati (affinity-overlay) die normally via the three roads; the element-bound being (Cinderbound) leaves lingering remnants/hauntings. The Knight leaves only empty armor.

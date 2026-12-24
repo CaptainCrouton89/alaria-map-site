@@ -1,0 +1,46 @@
+id: stone-titans-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Stone Titan"
+subtitle: "Gargantuan elemental (Golus-native), unaligned"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 315
+  hitDice: "18d20 + 126"
+  speed: { walk: 40, burrow: 40 }
+abilities: { str: 26, dex: 6, con: 24, int: 3, wis: 12, cha: 4 }
+saves: { str: 13, con: 12 }
+damageVulnerabilities:
+  - "thunder"
+damageResistances:
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "unconscious"
+senses: { darkvision: 120, tremorsense: 120, passivePerception: 11 }
+languages: ["—"]
+cr: 16
+traits:
+  - name: "Earth Glide"
+    text: "The titan can burrow through nonmagical, unworked earth and stone without disturbing the material it moves through."
+  - name: "Seam-Drawn"
+    text: "While standing on a leyline stress-node, the titan regains 20 hit points at the start of its turn. Moving the fight off the seam, or breaking the node with a dispel magic cast against DC 16, ends this benefit."
+  - name: "Siege Monster"
+    text: "The titan deals double damage to objects and structures."
+  - name: "Back Into the Rock"
+    text: "When the titan drops to 0 hit points, its form disperses into the stone underfoot and leaves nothing. The ground within 20 feet settles at once; each creature there must succeed on a DC 21 Dexterity saving throw or be knocked prone."
+actions:
+  - name: "Multiattack"
+    text: "The titan makes two Slam attacks, or one Slam and one Hurl Stone."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +13 to hit, reach 15 ft., one target. *Hit:* 30 (4d10 + 8) bludgeoning damage."
+  - name: "Hurl Stone"
+    text: "*Ranged Weapon Attack:* +13 to hit, range 100/400 ft., one target. *Hit:* 34 (4d12 + 8) bludgeoning damage. The titan tears the stone from the ground it stands on."
+  - name: "Seam Heave (Recharge 5–6)"
+    text: "The ground in a 30-foot radius centered on the titan rises and folds like half-carved rock. Each other creature there must make a DC 21 Dexterity saving throw, taking 45 (10d8) bludgeoning damage and being knocked prone on a failed save, or half as much damage on a success. The area becomes difficult terrain."

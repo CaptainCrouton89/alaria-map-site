@@ -6,6 +6,9 @@ blurb: "Nyinsylys is a white dragon who claims the glacial highlands between the
 tags: ["dragon"]
 sources:
   - "bestiary/dragons/Nyinsylys.md"
+role: soldier
+statblocks:
+  - { id: nyinsylys-dnd5e-standard, system: dnd5e, label: "Standard", cr: 13 }
 review:
   aiWritten: false
   action: keep
@@ -16,4 +19,4 @@ Unlike many dragons who crave treasure, political power, or worship, Nyinsylys s
 
 This apparent passivity masks tremendous danger. Nyinsylys has destroyed expeditions that lingered too long, mining operations that cut too deep, and entire Zwaeron caravans that strayed into her hunting grounds. She does not negotiate, does not warn, and does not accept tribute. Those who displease her simply die in a storm of ice and fury.
 
-The Kyth-haunted Nirvanis Mountains to her south seem to hold no terror for her. Some scholars speculate she has some arrangement with the spirits there, or that she is old enough to remember when those mountains were inhabited by the living. Others suggest the Kyth simply recognize her as something more dangerous than themselves.
+The Kyth-haunted Nirvanis Mountains to her south seem to hold no terror for her. No one knows why. She may have some arrangement with the spirits there, or she may be old enough to remember when those mountains were inhabited by the living. It may also be that the Kyth simply recognize her as something more dangerous than themselves.

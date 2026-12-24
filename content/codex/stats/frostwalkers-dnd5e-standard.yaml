@@ -1,0 +1,40 @@
+id: frostwalkers-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Frostwalker"
+subtitle: "Medium elemental (cold-animated), unaligned"
+defense:
+  ac: 14
+  acSource: "frozen flesh"
+  hp: 59
+  hitDice: "7d8 + 28"
+  speed: { walk: 25 }
+abilities: { str: 18, dex: 9, con: 18, int: 3, wis: 10, cha: 3 }
+damageVulnerabilities:
+  - "fire"
+damageImmunities:
+  - "cold, poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["—"]
+cr: 3
+traits:
+  - name: "Cold Aura"
+    text: "A creature that starts its turn within 5 feet of the frostwalker takes 5 (2d4) cold damage. A creature in thermal gear, or one with resistance to cold damage, takes no damage from the aura for its first 3 rounds of exposure in an encounter."
+  - name: "Heat Sense"
+    text: "The frostwalker knows the direction of every fire and warm-blooded creature within 3 miles, and it perceives warm creatures within 60 feet as if it had blindsight."
+  - name: "Cold Persistence"
+    text: "If damage reduces the frostwalker to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is fire or from a critical hit. On a success, it drops to 1 hit point instead and keeps fighting with whatever limbs remain. When it is destroyed, by fire or anything else, the cold stays in the pieces and still holds whatever it was holding. A Void-shaper who casts *dispel magic* on the pieces at 5th level or higher takes the cold out."
+  - name: "Fire Pause"
+    text: "When the frostwalker starts its turn within 30 feet of a fire at least 10 feet across, it must succeed on a DC 12 Wisdom saving throw or spend its turn standing still and facing the fire."
+actions:
+  - name: "Multiattack"
+    text: "The frostwalker makes two attacks with its old weapon."
+  - name: "Old Weapon"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 8 (1d8 + 4) slashing or bludgeoning damage plus 3 (1d6) cold damage."
+  - name: "Smother"
+    text: "The frostwalker puts out one nonmagical fire it touches that fits in a 5-foot cube, or it chills a building's interior around it so that unprotected creatures there must succeed on a DC 14 Constitution saving throw at the end of each hour or gain one level of exhaustion."

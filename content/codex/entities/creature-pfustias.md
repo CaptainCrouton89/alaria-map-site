@@ -10,6 +10,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: controller
+statblocks:
+  - { id: pfustias-dnd5e-standard, system: dnd5e, label: "Standard", cr: 10 }
 ---
 A swamp dragon of unusual temperament who dwells in the Ogzwad Swamp at the southeastern edge of Phirexes. Where most dragons hoard gold and gems, Pfustias collects secrets. Where most dragons rule through terror, she watches with patient curiosity. She has lived in Phirexes for fifty years, a decade less than Queen Phendexelas, and in all that time, she has never moved against the gorgon, nor the gorgon against her.
 
@@ -59,7 +62,7 @@ She lies rarely but omits constantly. Everything she says is technically true. N
 
 ### What She Knows
 Pfustias has spent fifty years gathering information about Phirexes. She knows:
-- The truth about how the fogs came (the queen created them)
+- The truth about how the fogs came (the queen brought them)
 - The extent of the fog-binding and how it works
 - The location and disposition of the refugees
 - The internal politics of Maurevelious, including who dissents in secret
@@ -74,7 +77,7 @@ When she finally reveals it, if she ever does, it will be at the moment of maxim
 <!-- author-notes -->
 The secret Pfustias holds about Phendexelas — the sealed, warded item in her paper-hoard, "the secret the gorgon would kill to protect" — is the full truth of the queen's binding. Full GM detail lives in `person-phendexelas-the-beautiful.md` author-notes; the canonical summary:
 
-- Phendexelas did not find Phirexes alone. The daemon **Olisea** (`daemon-olisea`, current cohort, alive — the Arinsfold daemon of "the shore that becomes home" and the silence that follows the welcome) led the hunted refugee gorgon there offering sanctuary.
+- Phendexelas did not find Phirexes alone. The daemon Olisea (`daemon-olisea`, current cohort, alive — the Arinsfold daemon of "the shore that becomes home" and the silence that follows the welcome) led the hunted refugee gorgon there offering sanctuary.
 - The fog-binding is Olisea's curse, not the queen's own working. Phendexelas is the anchor-knot the curse is tied to — which is why she can fog-bind the Dengar AND why she herself can never leave Phirexes. The jailer is the longest-serving inmate.
 - Phendexelas betrayed Olisea: she usurped the worship the curse was built to channel to the daemon, making herself the people's savior-god and starving Olisea of her due (daemon prayer-economy).
 - Olisea is still alive and still watching Phirexes, an unpaid creditor waiting to collect.

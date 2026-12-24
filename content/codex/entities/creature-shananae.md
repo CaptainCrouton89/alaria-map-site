@@ -6,6 +6,9 @@ blurb: "Shananae is a white dragon who claims the western reaches of the Nysanna
 tags: ["dragon"]
 sources:
   - "bestiary/dragons/Shananae.md"
+role: brute
+statblocks:
+  - { id: shananae-dnd5e-standard, system: dnd5e, label: "Standard", cr: 20 }
 review:
   aiWritten: false
   action: keep

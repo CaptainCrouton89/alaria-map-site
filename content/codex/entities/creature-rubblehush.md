@@ -48,7 +48,7 @@ RESOLUTION BEAT = (iii) RESCUE-CLOCK — the ONE rescue-clock in the batch: a sw
 
 RESIDUE — NONE (correctly skipped; minor weight = residue section FORBIDDEN per §5). When destroyed it is an inert heap and the hush lifts — stated in one clause ("a heap gone suddenly inert" / "sound rushing back"), not a section. The batch's single residue section is the Skewmark's.
 
-"NOT UNDEAD" disclaimer — rotated: placed LATE (in "Getting them back"), brief, varied wording ("not a haunting in the strand sense... no soul, no shadow, no name is bound here... turning the dead does nothing"), never the opener. Turned into a play-tip (reach for the wrong cure, waste the clock) rather than dry hygiene. No bound-family litany (no cinderbound/galebound/heftbound/lodebound recitation anywhere).
+"NOT UNDEAD" disclaimer — rotated: placed LATE (in "Getting them back"), brief, varied wording ("not a haunting in the strand sense... no soul, no shadow, no name is bound here... turning the dead does nothing"), never the opener. Turned into a play-tip (reach for the wrong cure, waste the clock) rather than dry hygiene. No bound-family litany (no cinderbound/galebound/heftbound recitation anywhere).
 
 EDGE (one only, one direction; reverse computes): culture/originatedIn → 732 (Old Tolaria). Verified to resolve (old-tolaria.md, entityType region — originatedIn accepts a region/place). Reverse NOT authored. Prose names Old Tolaria / the Apparatus / the cordon for readability/auto-link; no second edge. (No attunedTo: the binding is kinetic collapse-force generically, not keyed to a single named magic-source seam, so an attunedTo edge would overclaim; originatedIn is the truthful single tie.)
 

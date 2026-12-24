@@ -2,54 +2,62 @@
 id: "creature-sinktap"
 name: "Sinktap"
 entityType: creature
-blurb: "A Zylogmus denizen that hangs above a grid square, steals the life-rhythm of the doomed, and keeps one living captive in a hollow under its own skin."
-tags: ["creature", "abyssal remnants", "zylogmus", "aberration", "leader"]
+blurb: "A ceiling hunter of Zylogmus that takes sleepers from their beds, drains them for days in a fold of its skin, and puts the bodies back."
+tags: ["creature", "abyssal remnants", "zylogmus", "aberration", "lurker"]
 weight: major
 atmosphere: dangerous
 relations:
-  - { rel: cosmology, kind: inhabits, target: "region-zylogmus-eternus", note: "it is a labyrinth denizen bound to life-grid cycles above the sacrificial descent lanes" }
-role: leader
+  - { rel: cosmology, kind: inhabits, target: "region-zylogmus-eternus", note: "hunts sleepers in the labyrinth's settlements, where a death in bed is blamed on the grid" }
+role: lurker
 statblocks:
   - { id: sinktap-dnd5e, system: dnd5e, label: "Standard", cr: 10 }
 review:
   aiWritten: false
   action: keep
 ---
-The sinktap is one of the few things in Zylogmus that does not move for hunger and does not move for fear. It moves for timing. The labyrinth's grid takes one sleeper a month from each square. The sinktap works faster than that. It settles over one square, hunts there every night, and keeps one captive at a time in a hollow under its own skin.
+Two people were found dead in their beds in the same lodging house in Zylogmus Eternus, nine days apart in the same month. The neighbors buried the first one and thought no more about it, because the grid kills one sleeper in every square each month. But the grid never takes two from one square in the same month. Something else had killed one of them, and it was probably still in the building.
 
-### What it steals
-To most crews, the life-grid is a rumor that keeps the dead count neat. To a sinktap it is a map with handles. It holds itself over one marked square and lets the victims’ rhythm run through it: footsteps, torch changes, short breathing at the edge of a turn, a pulse and another pulse. It does not need to touch bone immediately. It just needs the square, the heat that should still answer to the person, and a line to what the person owes now. In that rhythm it can pull a thread, and the creature below the square goes suddenly hollow.
+It was a sinktap. A sinktap is a wide, flat creature that clings to ceilings and lives on the life of sleeping people. It hunts in the labyrinth's settlements, where nobody is surprised by a death in the night.
 
-### What happens in the holding phase
-A captured being does not die the first round. It slows, goes quiet, and then stays. The sinktap does this for one creature at once, never for many. Most nights it catches nobody. When it does take another, often more than a week later, it lets the first one go, weak but alive. It does not devour everything at once, because its power is not appetite, it is debt. If a strike team finds the sinktap while it is mid-hold, the held prey is still there. The creature under it does not breathe like a corpse and does not rise like a survivor.
+### How it feeds
 
-### Why this place
-A sinktap hunts where the condemned pass on their way to a brazier. It feels their footsteps through the stone and can tell when a rescue party follows them. Its kills never spare the square.
+A sinktap spreads itself across the ceiling of a room where people sleep. In lamplight it looks like damp stone. When everyone is asleep it lowers a thin feeding line and slides the tip in behind somebody's ear. The sleeper goes limp without waking. The sinktap draws them up and closes them inside a fold of its skin.
 
-### What a slain sinktap gives back
-When a sinktap dies, the fold of skin opens and drops its one captive. The captive is alive, but the fall can kill, so a rescue party needs someone below to catch them. Killing the sinktap does nothing to heal the damage it has already done.
+They stay there, alive and unable to move, while it drains them. Most people die at the end of the fourth day, and a very strong one may last until the end of the fifth. It holds only one person at a time. When they are dead, it waits for the room to be quiet and lowers the body back into bed. A death like this doesn't spare the square. The grid still takes its own sleeper that month.
 
-*The square that must hold.* A family in the lower stacks loses a worker every ninth day. Not from combat, and not from disease. He is seen, unhurt, on his way to the brazier. Nine days later he is found alive in a shaft with his hands locked on the railing, and by then another of the family is missing. The sinktap that sits over the square lets one go when it takes the next. The latest has been gone for eight days. The family is arguing over who should walk to the brazier tomorrow to get her back, and the only way to break the pattern is to kill the sinktap and catch her when it dies.
+It returns the body because that keeps it safe. If a person disappears, people search the building. If a person is found dead in bed, people in Zylogmus blame the grid and let the room to someone else. The sinktap prefers lodging houses and barracks, where someone can be gone for a few days and nobody asks about it.
 
-*The rival that should arrive.* A Tithewarden patrol's circuit crosses the squares where the sinktap feeds. The two do not cooperate. The Tithewardens want people alive for the brazier, and the sinktap drains them slowly in its own hold. A party can force them against each other, but only by showing the patrol what has been taking its people first.
+### How to tell
 
-*The rescue ledger.* A rescue team has two choices after a capture: kill the sinktap and catch the captive as the fold opens, or send a second person into the square as bait. The first choice puts someone directly underneath the fight. The second frees the captive the moment the sinktap takes the bait, and then the team has the same rescue to make for somebody else. A marked person has a few seconds to pull away before the sinktap draws them in.
+A person killed by the grid looks asleep. A person killed by a sinktap has a round hole behind one ear, no wider than a straw, and weighs much less than they should. Few people look, since there seems to be no reason to.
+
+The surest sign is the count. Two deaths in one square in one month means that something besides the grid is killing people. Nobody knows exactly where the grid lines run, so two deaths at opposite ends of a street prove nothing, but two under one roof nearly always do. So does a death in a square where someone was burned that month, because a burning always stops the grid.
+
+That second case does a lot of harm. When a person dies in their sleep after a burning, their neighbors think the burning failed. Sometimes the wardens burn somebody else to make sure.
+
+### Getting someone out
+
+A person who has vanished from their bed may still be alive overhead. The sinktap can be cut open along the fold, or killed, and whoever is inside will drop out. The fall can kill someone that weak, so there should be somebody underneath to catch them. Someone freed in the first two days needs a week of rest. After that they never get all their strength back, unless powerful magic restores it.
+
+A sinktap that is attacked tries to leave with its catch. It is quick on a ceiling and it can squeeze through a gap a foot high, so it is best to block the ways out before anyone wakes it.
+
+### Hooks
+
+*The second burning.* A man was burned on the third of the month, and on the tenth a woman was found dead in her bed. The wardens have decided that the first burning didn't take. They have chosen a boy of fourteen for a second one tomorrow night. The woman hasn't been buried yet, and nobody has looked behind her ear.
+
+*Room six.* The owner of a lodging house has worked out that people die in room six more often than they should. She rents it cheaply, to travelers who are alone, and keeps what they leave behind. The party's guide took the room last night. This morning his bed is empty and his boots are still beside it.
+
+*Two in the barracks.* A captain lost two soldiers in their sleep this month, and he thinks someone is poisoning them. He has locked up the cook. Another soldier went missing yesterday and has been listed as a deserter, and the search parties have all been sent outside.
+
+*A rival for the patrol.* The circuit of a [[creature-tithewarden|tithewarden]] patrol passes a lodging house where a sinktap feeds. The demons want people alive for the brazier, and the sinktap is taking them first. The party could set one against the other, but only by showing the patrol what has been taking its people.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+The grid kills one sleeper a month in each square, not one a night. The sinktap has no connection to the grid. It only benefits from people expecting such deaths.
 
-WHAT IT IS — CR10 leader aberration in Zylogmus. It is a precision, square-bound predator keyed to life-grid dynamics rather than random hunger. Its food-web role is local interception: crews that cross marked sacrificial lanes run at a tempo the sinktap can exploit.
+*The second burning:* the mark is there. The sinktap is above the washhouse next door, with a child inside it who has been missing for two days.
 
-CANON COHERENCE — The creature is tied to `region-zylogmus-eternus` (megadungeon, monthly death tax square rule, gravity-inverted stack, and sacrificial lanes). No daemon lineage is claimed; it is a beast-behavior artifact of the corridor system and grid logic already set in the world model.
+*Room six:* the guide was taken last night. He is alive, and he will die at the end of the fourth day. The owner has never seen the creature. She thinks the room is cursed, and she has not wanted to know more.
 
-DEDUP — Distinct from Tithewarden (fiend/demon, sacrificial ideology, different prey scope) and Undermaul (titanic force/movement; different scale). This matters for both combat and ecology: sinktap is not a titan nor demon, so players should answer it as a mechanical predator with a local clock, not a cultic event.
+*Two in the barracks:* one soldier was killed by the grid and the other by the sinktap. The missing man is in the fold, above the bunks.
 
-EDGE CHOICE — One edge: cosmology/inhabits → region-zylogmus-eternus. This is the clean geographic anchor for a grid-lane predator. No second edge is added to avoid over-fitting.
-
-RESOLUTION BEAT — This creature is the one and only D5 member using the “holds-catch-disgorges-on-death” beat. On kill, the one captive drops from its body, alive, and can be caught. It also lets a captive go when it takes a new one. Neither release heals what the captive has already lost. This is the only creature in this batch with that beat.
-
-NO BOUND-FAMILY LITANY used. The closure is local, grid-specific, and a one-creature exception to the batch’s other closes.
-
-FACT CHANGED. The grid kills one person per square per month (region-zylogmus-eternus). The nightly hunt belongs to the sinktap.
-
-FACT CHANGED. The sinktap holds one captive, alive, until it takes another or dies. The family hook used to lose the same worker again and again. The statblock used to stun a marked target and ask it to move; the target now has until the end of its next turn to spend half its movement and break the mark.
+*A rival for the patrol:* the tithewardens have twice sensed somebody dying in the building and searched it, and none of them looked up. Once they are shown the sinktap, they will attack it. When the captive falls out, they will take him to the brazier, because he is the weakest person there. The party has to get to him first.

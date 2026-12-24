@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: soldier
+statblocks:
+  - { id: xislmere-dnd5e-standard, system: dnd5e, label: "Standard", cr: 16 }
 ---
 Xislmere resides in the far north, among the Knives Mountains. She guards the indestructible, and only current portal from the Material Plane to the Stalactites of Geth. Specifically, the portal leads to Chagus, the home of Volganor, king of demons.
 

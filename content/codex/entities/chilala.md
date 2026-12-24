@@ -137,6 +137,7 @@ The Temple of Waters stands in Mpaso, but Chilala remains the spiritual center o
 Chilala has no lake shore. The painted border closes it off eight to twenty miles north of the water. Samani holds the shore at Yumge, Boranaba, and Mataba, and Mpaso holds it from Beyhar eastward. The page had given Chilala part of the northern shore and thousands of fishing villages on it.
 Chilala's fishing people live in two places: about thirty villages on Mpaso's western shore, under the treaty of 3342 SD (see mpaso.md), and the villages on the Fenabenzidi, whose boats launch from Boranaba in Samani for a fee. Together they explain how a state without a shore has fisherfolk who work the lake.
 The River of Petals is named for its spring blossom, as on the-river-of-petals.md and kisro.md.
+The conquered highlands are the settled upper Petals valley, above Mpaso. The hills farther east are unclaimed. Chilala's trade routes to the Elder Wilds are gone, since hundreds of miles of empty mountains lie between.
 
 Possible answers: who is assassinating Mwenekazi's campaign agents, and why?
 
@@ -145,4 +146,3 @@ Shundari. The killers are among the Shunde veterans Mwenekazi hired to train her
 Rukandiro of Mpaso. He wants a letter with Mwenekazi's seal on it that he can show the other Electors, and he sent men to rob her couriers of one. The first agent fought back and died, and the robberies have ended in killing ever since. Every body has been found without its dispatch case. He has not yet found a letter that says enough.
 
 Prince Mukwano. He reads the campaign dispatches in his mother's rooms, where nobody minds because his tutors have told everyone he is slow. He passes the agents' routes to a Legitimist noble, since he expects never to rule if she becomes Paramount. He thought the agents were only being turned back at the border. He has just learned that they are dead, and he cannot tell anyone without giving himself away.
-The conquered highlands are the settled upper Petals valley, above Mpaso. The hills farther east are unclaimed. Chilala's trade routes to the Elder Wilds are gone, since hundreds of miles of empty mountains lie between.

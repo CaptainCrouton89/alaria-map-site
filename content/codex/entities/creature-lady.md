@@ -2,15 +2,18 @@
 id: "creature-lady"
 name: "Lady"
 entityType: creature
-blurb: "A teal dragon who has made her lair at the intersection of Force and Void leylines, somewhere beneath the waters or islands near the Tyvern…"
+blurb: "A teal dragon who has made her lair at the crossing of the Force and Void leylines, beneath a small island south of the Tyvern Isles."
 tags: ["dragon", "teal", "leyline"]
 sources:
   - "bestiary/dragons/Lady.md"
+role: controller
+statblocks:
+  - { id: lady-dnd5e-standard, system: dnd5e, label: "Standard", cr: 20 }
 review:
   aiWritten: false
   action: keep
 ---
-A teal dragon who has made her lair at the intersection of Force and Void leylines, somewhere beneath the waters or islands near the Tyvern archipelago. Lady is ancient, reclusive, and profoundly disinterested in the affairs of the world above. She doesn't want to be bothered, and she has arranged her existence to ensure that bothering her is nearly impossible.
+A teal dragon who has made her lair at the intersection of Force and Void leylines, beneath a small island between the Tyvern Isles and Eskiloko. Lady is ancient, reclusive, and profoundly disinterested in the affairs of the world above. She doesn't want to be bothered, and she has arranged her existence to ensure that bothering her is nearly impossible.
 
 ### The Leyline Nexus
 Lady's lair sits at the crossing of Force and Void, an unusual combination. Force governs motion, impact, kinetic power; Void governs emptiness, negation, the space between things. Where they intersect, they create stillness. Absolute stillness. The power to stop.
@@ -46,8 +49,8 @@ But getting anything from Lady requires understanding what she values, which is:
 The only approach that sometimes works is offering her something that disrupts her stillness in interesting ways. A problem she hasn't encountered. A question she can't immediately answer. A visitor who doesn't behave the way visitors usually behave. Even then, her interest is fleeting, a moment of engagement before she retreats back into indifference.
 
 ### Hooks
-- **The Stillness Spreads**: The leyline intersection is destabilizing. The zones of frozen motion around Lady's lair are expanding, creeping into waters and islands that were previously safe. Lady doesn't care. The region might.
+- The Stillness Spreads: The leyline intersection is destabilizing. The zones of frozen motion around Lady's lair are expanding, creeping into waters and islands that were previously safe. Lady doesn't care. The region might.
 
-- **What Lady Knows**: Someone needs information only Lady possesses: the location of something lost, the nature of something ancient, the answer to a question no one else can answer. Getting it requires reaching her, surviving the approach, and somehow engaging a being who has no interest in being engaged.
+- What Lady Knows: Someone needs information only Lady possesses: the location of something lost, the nature of something ancient, the answer to a question no one else can answer. Getting it requires reaching her, surviving the approach, and somehow engaging a being who has no interest in being engaged.
 
-- **Something Woke Her**: For the first time in centuries, Lady has moved. Not far, just enough for those who watch such things to notice. Something has disturbed her stillness, and whatever it is might be important enough to matter.
+- Something Woke Her: For the first time in centuries, Lady has moved. Not far, just enough for those who watch such things to notice. Something has disturbed her stillness, and whatever it is might be important enough to matter.

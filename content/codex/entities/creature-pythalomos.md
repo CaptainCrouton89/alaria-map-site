@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: controller
+statblocks:
+  - { id: pythalomos-dnd5e-standard, system: dnd5e, label: "Standard", cr: 12 }
 ---
 Dragon of constrictor snakes. A false dragon—self-declared god of constrictor snakes—who has terrorized the Ishnit Jungles for roughly four centuries. Hated by the Naruaghin and given a wide berth by all who value their lives.
 

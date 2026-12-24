@@ -2,60 +2,60 @@
 id: "creature-the-reprieve"
 name: "The Reprieve"
 entityType: creature
-blurb: "Deep in Zylogmus, the Reprieve stores up the deaths that brazier sacrifices postpone. Kill it and all those deaths happen at once."
-tags: ["creature", "zylogmus", "scavenger", "death-grid", "lurker"]
+blurb: "An ambush hunter that looks like a heap of stone tablets. Officials in Zylogmus say it holds back every death their burnings have prevented, which is a lie."
+tags: ["creature", "zylogmus", "ambush", "lurker"]
 weight: major
 atmosphere: cursed
 role: lurker
 statblocks:
   - { id: creature-the-reprieve-dnd5e, system: dnd5e, label: "Standard", cr: 11 }
 relations:
-  - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "squats in a deep vault of the labyrinth, hoarding the grid-deaths that brazier-sacrifice bought back instead of letting them be spent" }
-  - { rel: cosmology, kind: attunedTo, target: "magic-deoric", note: "the grid-death and its brazier-bought reprieve are a life-as-cost transaction; the Reprieve banks the deferred ends as Deoric life-charges, kept whole rather than discharged" }
+  - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "kept in a vault under one of the labyrinth's settlements by officials who lie about what it is" }
 review:
   aiWritten: false
   action: keep
 ---
-The Reprieve is a creature that hoards deaths in a vault deep in Zylogmus. Once a month the labyrinth's death-grid kills one sleeper in every square, painlessly and at random. A square can escape that month's death by burning someone alive in a brazier, and many of the labyrinth's governments keep sacrificial pools of people for this purpose. The officials who run the pools believe each burning cancels a death. In the squares that feed a Reprieve it only postpones one. The postponed death goes to the Reprieve's vault, far below any room the sacrifice-clerks have seen, and the creature keeps it there.
+A magistrate leads a dozen visitors down to a vault under his settlement in Zylogmus Eternus. The names of everyone the settlement has burned are carved on stone tablets there, from floor to ceiling, and more tablets lie heaped against the far wall. He asks for silence. After a minute the heap moves. Some of the visitors cry, and all of them go home and tell their neighbors that it is true.
 
-### The vault
+What they have been told is that the heap is a creature called the Reprieve. The grid kills one sleeper a month in every square of the labyrinth, and burning someone alive in a brazier spares the square for that month. The magistrates say that the death doesn't go away. They say the Reprieve takes it and keeps it, along with every other death prevented in the past eighty years. If the burnings stop, or if anyone kills the Reprieve, all those deaths will fall on the settlement in one night.
 
-When it is still, the Reprieve looks like a low heap of death-tablets and filing-slate the color of old ash, banked against the far wall of the vault. Most intruders take it for part of the room until it shifts. It seldom moves, because its food comes to it. Whenever someone burns alive in a brazier to spare a square in its territory, the death that would have taken a sleeper there travels down the filing-runs to the vault. The Reprieve feeds on the hoard slowly, the way an animal lives off a winter store.
+This is false. The burnings do spare the square, and a death that has been prevented is gone for good. The Reprieve is an animal with a clever disguise, and it could be killed tomorrow without harming anybody.
 
-Each stored death belongs to a sleeper who lived because somebody else was burned. If that sleeper later dies of something else, the death lapses and leaves the hoard. A Reprieve that has held its vault for a century holds the death of every person still alive who was spared in that time. The vault stinks of death, but there are no corpses in the hoard and the Reprieve does not raise any. A turning that would scatter the risen has no effect on it.
+### Why they lie
 
-### When it is killed
+A burning takes one life and saves one, so a settlement loses the same number of people whether it burns anyone or not. The grid chooses by chance, and it takes magistrates as often as beggars. The burnings let the magistrates do the choosing, and they choose the poor.
 
-The stored deaths stay in the vault only while the Reprieve is alive. The sleepers who were spared still carry them without knowing it. When the Reprieve dies, everyone whose death is still in the vault dies the same night, wherever they have gone. A woman spared three times dies once. Her children sleeping in her old square are safe from all three deaths. The party that killed the Reprieve will not know what it has done until the death-counts come in from the squares above.
+The poor have worked this out more than once. About eighty years ago they refused to give anyone up, and for five months there were no burnings. One of the sleepers who died was a magistrate's daughter. Then guards broke the refusal and the burnings began again. A year later the magistrates announced what they had found in the vault. They said it had come when the burnings started again, and had been storing up deaths ever since. Nobody has refused since, because people who would risk one death a month won't risk hundreds in one night.
 
-A party that means to destroy the Reprieve can spread the deaths over months by reading the tablets and releasing a few at a time. Every release still kills the person named. Each month that a square buys its way out of a death, the vault gains another entry. The rulers could stop the burnings and guard the vault until the last of those spared dies of something else. From the first month, though, the grid would take a sleeper at random in every square. The rulers and their children would be as likely to die as anyone else.
+### What it is
+
+The Reprieve is as big as a hay cart, with a flat, heavy body covered in gray plates the size and shape of carved tablets. It moves slowly and seldom. In the wild it lay among fallen stone and waited for something to walk past, and it could go for weeks between meals. When prey comes close enough, it drops its whole weight on it.
+
+It is clever enough to understand the arrangement. When a crowd comes in with lamps, it moves a little, and afterward it is given a [[creature-tallowclerk|tallowclerk]], one of the fat gray animals that people in the labyrinth raise. It leaves the magistrates alone because they feed it.
+
+It is also given people. Someone who asks too many questions about the vault is invited down for a private visit, and the door is locked behind them. The magistrates tell the family that the questions disturbed the Reprieve and it took a death back.
+
+### If the truth gets out
+
+Killing the Reprieve proves that the story is a lie, but only on the following morning, when the settlement wakes up as usual. Until then everyone believes that hundreds of them are about to die, and people will do almost anything to stop the attempt.
+
+Proof would not end the burnings either. The braziers really do work, and some families would still rather have somebody else's child burned than take their chances with the grid. It would mean that people could argue about it without being told that they are risking everyone's lives.
 
 ### Hooks
 
-*The vault that must not be opened.* A reformist faction has found a Reprieve and means to kill it on principle and free what it holds. They do not understand that everyone still alive who was spared over the past century would die in one night. The local grid-government does understand, and will use any means to stop them. One side hires the party, and neither side tells them the whole truth. If the party works it out in time, they can decide whether the city lives.
+*A private visit.* Mirelo Tarsin, a mason, was hired to carve new tablets, and he came back for a chisel and saw a man scratching the Reprieve behind its plates and feeding it, as a farmer would a pig. He told the story in a tavern. The magistrates have invited him to the vault tomorrow evening, and he thinks he is going to be paid. His wife has heard about other people who were invited.
 
-*Paying it down.* A clerk has counted the living people named on the tablets. No square has more than two dozen. If the priests stop the burnings and the clerk releases three deaths per square each month, the vault will be empty within eight months. The grid will take its own sleeper each month as well. The party has to reach the vault again and again, past everything that guards it, and each grid-square has to accept deaths it thought it had escaped. Some squares would rather pay to keep the secret than let the clerk start releasing deaths.
+*The night after.* A group of young people mean to kill the Reprieve because they think it is evil. They believe the story, and they have decided that hundreds of deaths in one night would be better than burning people forever. Whoever is left in the morning, they say, will refuse the next burning. They have asked the party to help. Half the settlement would kill them for trying, and nobody involved knows that it is safe.
 
-*The borrowed generation.* One grid-city's entire sacrificial pool has been feeding a single Reprieve for three generations, and a rival power has found out. The rival plans to kill the Reprieve as an act of war and let the stored deaths fall on the city in the night. The party can be hired to carry out the strike or to defend the vault. They might instead be sent to warn the city's rulers, who have every reason not to believe them.
+*One for our town.* A neighboring settlement is having trouble with people who refuse to be burned, and its wardens have heard about the Reprieve. They will pay well for something similar, caught alive, and they are being vague about what they want it for.
 
 <!-- author-notes -->
-GM answers: A burning in a square that feeds a Reprieve defers one death. It stays with the original sleeper wherever they go. When a sleeper dies, all other entries for that person lapse. Killing the Reprieve kills everyone still in the vault records in a single night. Releasing deaths a few at a time spreads the same loss out. Stopping the burnings and waiting for the entries to lapse exposes the whole population to the grid again.
+Nothing is stored in the vault. Killing the Reprieve sets off nothing. Do not write any entry in which prevented deaths are saved up, postponed or owed.
 
-WEIGHT/FORM: major, multi-section, and the batch's ONE residue/disgorge section ("When it is killed"). It EARNS the residue section per §5: the residue (a night of mass grid-death across the paying squares) is findable, mechanically distinct, and the live lever the whole entry turns on — not a tacked-on "what it leaves behind." Section order: opener → the hoard → dedup → residue/disgorge → hooks; the residue-as-closer shape is used HERE and nowhere else in the batch, so the five do not all end on a "what it leaves behind."
+There is no real danger in the story, and the body says so, because a GM has to know it to run the entry. The players should find it out.
 
-CR/ROLE: CR 11 lurker (creature-the-reprieve-dnd5e, 0 statlint warnings, NON-legendary by design — major, not a legendary singleton). Patient as the Vault (indistinguishable-from-furniture ambush, the lurker core), Vault of Stored Deaths (the hoard), Spend a Stored Death (non-captive necrotic discharge from the hoard), Disgorgement (the death-trigger). It is the batch's ≥CR8 entry (satisfies the spread gate; Gallvault at CR 1/8 satisfies the ≤CR1 end).
+*A private visit:* the magistrates' own old accounts are kept in the same vault, and they list the animals it has been fed. An entry from eighty years ago records what was paid to the hunters who caught the creature.
 
-BANNED-BEAT: this is the batch's ONE use of beat (ii) "holds its catch and disgorges everything on death." Allotted deliberately to the creature the brief assigned it to. No other B3 creature uses (ii); the other four resolve on non-banned levers (bookkeeping-cure, early-warning, oath-discharge ×2). (Sinktap also uses (ii) corpus-wide, but it is a different batch — the per-batch cap is what the gate checks, and within B3 only The Reprieve carries it. The sinktap dedup below keeps them distinct in fiction.)
+*The night after:* killing the creature doesn't stop this month's burning, and the magistrates will want it to go ahead. If it goes ahead, the grid kills nobody. If it is prevented, the grid kills one person in the square before the month is out, as it always does, and the magistrates will say it has begun.
 
-DEDUP / "what it is NOT" (brief requirement): explicit §"How it differs from the tap" — distinct from the sinktap, which holds a LIVING victim mid-extraction (recoverable, a rescue still possible). The Reprieve holds DEATHS ALREADY FILED — no living victim in the vault, nothing to rescue, the danger is the hoard's release not a captive's loss. The statblock now matches this: Spend a Stored Death is a non-captive necrotic discharge, not a grapple/hold/rescue-clock. Stated as the explicit axis (living-mid-extraction vs banked-ends). The public clarification about what kind of death-creature it is appears only in the Reprieve body, placed mid-entry and tied to a single neighbor-contrast (graywrit) rather than the banned bound-family litany.
-
-CANON: Zylogmus death-grid + brazier life-tithe economy consumed verbatim as settled backdrop (region-zylogmus-eternus): one painless sleep-death per square per month, a brazier-burning buys a square out. The Reprieve does NOT cause grid-deaths (the grid does, per region canon — preserved) and does NOT touch the three death-strands' routing — a completed grid-death still sends soul→Astral, shadow→Malstaris, spirit→Celestia as always; the Reprieve only DEFERS the moment of completion, banking the "end" as a charge. No fourth strand, no new way to end a spirit, no daemon, no lineage. The deferral-as-life-charge framing is anchored to magic-deoric (life-as-cost), NOT a claim that the grid's mechanism is Deoric (its cause stays "chosen by nothing identifiable").
-
-EDGES (two, both outward, verified): (1) culture/originatedIn → region-zylogmus-eternus (regional origin; corrected from cosmology/inhabits, which is for plane targets). (2) cosmology/attunedTo → magic-deoric — the grid-death/brazier-buyback is a life-as-cost transaction and the Reprieve banks the deferred ends as Deoric life-charges (brief offered magic-deoric OR plane-malstaris; chose deoric as the truer fit for a life-economy hoard, and to avoid implying the Reprieve inhabits/feeds Malstaris). Both target ids verified present. Reverse not authored.
-
-CROSS-LINK (batch + existing fauna, brief requirement): The Reprieve → hoards the deaths the brazier/grid economy buys (the batch's economic capstone). Existing-fauna links named in §"How it differs from the tap": gridfast (brazier-shadow at the paying end of the same transaction — opposite ends, one trade) and sinktap (grid life-rhythm — the dedup axis). Batch-sibling link: culldockets (B3-2) haunt the approaches to this vault and signal the keeper (named in culldocket's entry; reinforced here implicitly via the vault-finding hooks).
-
-NAME: "The Reprieve" — each bought-back death is, to the squares, a reprieve from the grid; the horror is that the reprieves are hoarded, not granted, and all called in at once on the thing's death. Definite-article singleton form (precedent: The Unsaying, The Effulgence), no compound naming-head, grep-clean (the lone "reprieve" hit corpus-wide is a common-word body usage in east-naruaghin-tribes.md, not an entity name). VOICE: no boldface, straight quotes, definitional opener, hard burstiness, no rule-of-three, no AI-vocab, one em-dash max per sentence, no scholar hedges; hook quest-givers unnamed.
-
-FACTS CHANGED. A stored death lapses if its sleeper dies of anything else, so a century-old hoard holds only the deaths of people still alive.
-The statblock now keeps the hoard in the vault and releases it in one night. It had the hoard in the body and the deaths spread over a month.
+*One for our town:* another of these animals lives in a collapsed gallery three days away.

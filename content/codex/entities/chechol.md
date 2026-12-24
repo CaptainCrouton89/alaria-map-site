@@ -2,7 +2,7 @@
 id: "1515"
 name: "Chechol"
 entityType: region
-blurb: "A landlocked territory in southeastern Central Aboyinzu, defined by three river valleys that drain northward into the Deadloop inner sea."
+blurb: "A state on the southwestern shore of the Deadloop inner sea, defined by three river valleys that drain into it."
 coordinates: [285, 475]
 zoomLevel: 3
 tags: ["region", "state"]
@@ -16,13 +16,13 @@ review:
   action: keep
   notes: "Chechol has solid river-state geography and clear capital at Sevich. Content appears reasonable in length."
 ---
-A landlocked territory in southeastern Central Aboyinzu, defined by three river valleys that drain northward into the Deadloop inner sea. Chechol sits between the vast savannas of the interior and the Dalizi Confederation to the south, a transitional zone where the flat grasslands begin to rise into the Dalizi highlands.
+A state in southeastern Central Aboyinzu, on the southwestern shore of the Deadloop inner sea, defined by three river valleys that drain into it. Chechol sits between the vast savannas of the interior and the Dalizi Confederation to the south, a transitional zone where the flat grasslands begin to rise.
 
-The landscape is rolling savanna punctuated by river-cut valleys. The valleys themselves are green and cultivated, growing wheat, vegetables, and orchards, while the highlands between them remain wild grassland dotted with Rentar monasteries. From the highlands, you can see for miles: golden grass rippling in the wind, the distant gleam of the Deadloop to the north, and the hazy rise of the Dalizi mountains to the south.
+The landscape is rolling savanna punctuated by river-cut valleys. The valleys themselves are green and cultivated, growing wheat, vegetables, and orchards, while the highlands between them remain wild grassland dotted with Rentar monasteries. From the highlands, you can see for miles: golden grass rippling in the wind, the distant gleam of the Deadloop to the northeast, and the hazy rise of the Morygun Mountains to the west.
 
 #### The Three Rivers
 
-Three river systems define Chechol's geography, each carving a valley from the southern highlands to the northern lowlands:
+Three river systems define Chechol's geography, each carving a valley from higher ground in the west and south down to the Deadloop. The Chechik, in the north, flows past Sevich and reaches the sea at Pyadrov. The Stulov, in the middle, runs past Stulovka to the coast at Naralsk. The Riki, nearest the Dalizi border, runs through Prozny and comes out at Usonzogorsk.
 
 #### Lake Ntsa
 
@@ -36,10 +36,13 @@ Travel is easiest along the river valleys, where roads connect the major towns. 
 
 #### Borders
 
-- **North**: The Deadloop inner sea and its surrounding territories
-- **East**: The Dalizi city-states (Turbuni directly borders)
-- **South**: The Dalizi highlands, rising toward Lake Tonactlet Chipe
-- **West**: The open savannas of Central Aboyinzu
+*Northeast.* The Deadloop inner sea.
+
+*East.* The Dalizi city-states (Turbuni directly borders).
+
+*South.* The western states of the Dalizi Confederation.
+
+*West.* Open savanna, then the Morygun Mountains.
 
 ##### The Pyramid of Five Sides
 
@@ -51,7 +54,7 @@ The Pyramid is tended by the Keepers of the Fifth Face, an order of Rentar monks
 
 On a ridge overlooking Lake Ntsa, technically on the border with Turbuni. The School has operated for over two thousand years, training summoners and communion practitioners who serve across Aboyinzu. Its campus includes the Spire of Calling, the Communion Halls, the Binding Grounds, and the Archives.
 
-See the full entry in magic_and_knowledge/schools/ for details.
+See [[magic-the-school-of-summoning]] for details.
 
 ##### The Holy Hills
 
@@ -61,15 +64,15 @@ The monasteries here are older and larger than those elsewhere in Chechol. Some 
 
 #### Roads and Travel
 
-**The Valley Road**
+##### The Valley Road
 
 A well-maintained road connecting Sevich to Prozny via Stulovka, running roughly north-south through the river valleys. This is Chechol's main artery. Merchants, pilgrims, and officials travel it constantly.
 
-**The Pyramid Road**
+##### The Pyramid Road
 
-A secondary route from Pyadrov to the Pyramid of Five Sides, then continuing south into the Dalizi highlands. Less traveled, more scenic, and increasingly used by Rentar moving between monasteries.
+A secondary route from Pyadrov to the Pyramid of Five Sides, then continuing south into the Dalizi Confederation. Less traveled, more scenic, and increasingly used by Rentar moving between monasteries.
 
-**Highland Tracks**
+##### Highland tracks
 
 Unmarked paths connecting the monasteries across the highlands. Outsiders need guides; the Rentar navigate by sound, smell, and landmarks invisible to others.
 

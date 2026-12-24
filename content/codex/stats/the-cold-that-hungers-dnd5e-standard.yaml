@@ -1,0 +1,75 @@
+id: the-cold-that-hungers-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "The Cold That Hungers"
+subtitle: "Gargantuan elemental (living absence), unaligned"
+defense:
+  ac: 19
+  acSource: "hollow frost"
+  hp: 370
+  hitDice: "20d20 + 160"
+  speed: { walk: 40, fly: 40, hover: true }
+abilities: { str: 24, dex: 14, con: 26, int: 10, wis: 20, cha: 22 }
+saves: { con: 15, wis: 12, cha: 13 }
+damageVulnerabilities:
+  - "force"
+damageImmunities:
+  - "cold"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+  - "unconscious"
+senses: { blindsight: 300, passivePerception: 15 }
+languages: ["—"]
+cr: 22
+traits:
+  - name: "Drinks the Heat"
+    text: "Whenever the Cold would take fire damage, it takes none and instead regains hit points equal to the fire damage dealt. Each blow that warms it feeds it."
+  - name: "Consuming Aura"
+    text: "At the start of each of the Cold's turns, each creature within 60 feet of it must succeed on a DC 23 Constitution saving throw or take 21 (6d6) cold damage. Nonmagical flames within 120 feet go out, and magical light within 120 feet sheds only dim light."
+  - name: "Feeding"
+    text: "When a creature dies within 60 feet of the Cold, the Cold regains 20 hit points. If a humanoid dies this way on the ground around the Pale Peaks and its body lies in the open, it rises as a frostwalker within the hour."
+  - name: "Wind Through Empty Spaces"
+    text: "The Cold makes no sound. One minute before it arrives anywhere, a sound like wind through empty rooms carries for 1 mile ahead of it."
+  - name: "Legendary Resistance (3/Day)"
+    text: "If the Cold fails a saving throw, it can choose to succeed instead."
+  - name: "Driven Into Dormancy"
+    text: "When the Cold drops to 0 hit points, it is not destroyed. It sinks into the ice and goes dormant beneath the Pale Peaks or the polar waste, and its regional effects begin to fade."
+actions:
+  - name: "Multiattack"
+    text: "The Cold makes two Draining Touch attacks."
+  - name: "Draining Touch"
+    text: "*Melee Weapon Attack:* +14 to hit, reach 15 ft., one target. *Hit:* 25 (4d8 + 7) bludgeoning damage plus 22 (4d10) cold damage, and the Cold regains hit points equal to the cold damage dealt. The Cold can regain hit points from Draining Touch only once per round."
+  - name: "Draw Down the Warmth (Recharge 5–6)"
+    text: "Every source of heat within 60 feet empties into the Cold. Each creature in that radius must make a DC 23 Constitution saving throw, taking 63 (18d6) cold damage and gaining one level of exhaustion on a failed save, or half as much damage on a success."
+legendaryCount: 3
+legendary:
+  - name: "Drift"
+    text: "The Cold moves up to half its flying speed."
+  - name: "Touch (Costs 2 Actions)"
+    text: "The Cold makes one Draining Touch attack."
+  - name: "Hungering Stillness (Costs 2 Actions)"
+    text: "Each creature within 30 feet must succeed on a DC 23 Constitution saving throw or have its speed reduced to 0 until the end of its next turn, motion drawn out of it like heat."
+lairIntro: "In the ice of the Bleached Ruins or wherever it has fed long enough, on initiative count 20 (losing initiative ties), the Cold takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
+lair:
+  - name: "Cold Flows Uphill"
+    text: "Air pours upward against the slope through a 20-foot-wide, 60-foot-long line. Each creature in it must succeed on a DC 15 Strength saving throw or be pushed 15 feet toward the Cold."
+  - name: "Light Bends Wrong"
+    text: "Light within a 20-foot-radius sphere bends away from its source. The area is heavily obscured until initiative count 20 on the next round."
+  - name: "The Old Ice Answers"
+    text: "Bleached ice spreads across a 20-foot square the Cold can sense. The area is difficult terrain, and a creature that starts its turn there takes 10 (3d6) cold damage."
+regionalEffects:
+  - name: "Temperature Inversions"
+    text: "Within 6 miles of the Cold, cold pools in sheltered places that should be warmer, and night frost reaches ground that sun has touched all day."
+  - name: "Fires Burn Cold"
+    text: "Within 1 mile, campfires give light but no warmth. A creature relying on one for a long rest in freezing weather must make the usual Constitution saving throw against extreme cold."
+  - name: "The Dream"
+    text: "Creatures that sleep within 6 miles dream of standing on ice under a black sky while something vast rises from the horizon. If the Cold is driven back into dormancy, these effects fade over 1d10 days."

@@ -15,11 +15,13 @@ review:
   aiWritten: false
   action: keep
 ---
-The Pale Congregation is a single fungus that fills acres of the drowned wood in Plenjorn Swamp and thinks with one mind. It moves about by sending up walking corpses, which the river-folk and the orcs of Tarn call communicants. The fungus hollows out each drowned body and rebuilds it with a web of threads called mycelium. Soft pale fruiting bodies sprout where the eyes and open mouth used to be. A communicant shambles along with its hands out, groping for whatever is near. The mind that steers it is in the ground under the grove, and it steers every other communicant there at the same time.
+The Pale Congregation is a single fungus that fills acres of the drowned wood in Plenjorn Swamp and thinks with one mind. It moves about by sending up walking corpses, which the river-folk and the orcs of Tarn call communicants. The fungus hollows out each drowned body and rebuilds it with a web of threads called mycelium. Soft pale fruiting bodies sprout where the eyes and open mouth used to be. A communicant shambles along with its hands out, groping for whatever is near. The mind that steers it is in the ground under the grove, and it steers every other communicant there at the same time. A communicant turns toward anyone who calls to it, because the Congregation has learned that people who call out will often come closer.
+
+> A drowned man comes up out of the reeds with pale flowers of fungus where his eyes and mouth were. He walks slowly, feeling ahead of him with both hands. Somebody who knew him calls his name, and he turns toward the sound.
 
 ### One mind, many bodies
 
-Dig into the floor of the grove and you find the organism itself, a mat of pale threads running through the peat, the tree roots and the bones. There are miles of thread in it, all connected. The communicants are how it moves and touches things, and it can afford to lose them. When one is cut down, the mat grows another. A party can destroy every communicant in a grove and leave the Congregation almost unharmed, because the mat is still alive under their boots.
+Dig into the floor of the grove and you find the organism itself, a mat of pale threads running through the peat, the tree roots and the bones. There are miles of thread in it, all connected. The communicants are how it moves and touches things, and it can afford to lose them. When one is cut down, the mat grows another from the next body it finds, or from the same one if it is still whole enough. A party can destroy every communicant in a grove and leave the Congregation almost unharmed, because the mat is still alive under their boots. A month later there will be just as many.
 
 ### Why the drowned wood
 
@@ -31,13 +33,13 @@ The corpse is all that remains of the person in a communicant. The fungus alone 
 
 ### The communion
 
-The Congregation also takes the living. A communicant breathes out a slow pale cloud of spores, which get into the blood of anything close by. A creature that breathes in too much stops being afraid and begins to walk, quite calmly, toward the fungus. People who were pulled out in time call it the most reasonable feeling they have ever had. They were certain that the right thing to do was lie down in the soft pale ground and rest. Those who are not pulled out do lie down, and they drown. A body that settles on the mat comes up as a communicant within days. Elsewhere in the grove it can take a season or two for the threads to reach it.
+The Congregation also takes the living. A communicant breathes out a slow pale cloud of spores, which get into the blood of anything close by. A creature that breathes in too much stops being afraid and begins to walk, quite calmly, toward the fungus. People who were pulled out in time call it the most reasonable feeling they have ever had. They were certain that the right thing to do was lie down in the soft pale ground and rest. Those who are not pulled out do lie down, and they drown in a few inches of water. A body that settles on the mat comes up as a communicant within days. Elsewhere in the grove it can take a season or two for the threads to reach it.
 
 In a fight, the Congregation uses the cloud to hold ground. It fills the space a party has to cross, and anyone who breathes it may be poisoned as well as lured. The fungus is in no hurry to kill them, since a victim who walks in and drowns gives it a whole body to use.
 
 ### What killing it costs
 
-A communicant bursts when it is finally destroyed. The spores settle into any corpses nearby, which often include the people who just died fighting it, and over the next few days the grove grows new communicants from them. A party that loses someone in the drowned wood has to get the body out, or it may come back as a communicant.
+A communicant bursts when it is finally destroyed. The spores settle into any corpses nearby, which often include the people who just died fighting it, and over the next few days the grove grows new communicants from them. A party that loses someone in the drowned wood has to carry the body out or burn it the same night, or it may come back as a communicant.
 
 There are two ways to end a Congregation. The first is to burn out the mat, which takes enough fire to dry and char acres of standing peat and is nearly impossible in a swamp. The second is to cut off its supply of bodies. The Glivornaxi would have to burn their own drowned instead of letting the river keep them, and their custom makes that very hard to ask. Even when one grove is cleared, its spores have usually reached the next one already.
 
@@ -71,6 +73,8 @@ Prose pass: the blurb now allows spores to spread to any nearby corpse, as in Fr
 
 Changed facts: both Tarn and Glivornax claim the healing water, and the fungus in hook 3 was carried upriver, either in a communicant or before one formed. The statblock now has a communicant at 0 hit points burst only once it is destroyed.
 
+In "The larder" the naturalist is right that a patch with no bodies dies. It takes longer than the naturalist expects.
+
 Possible answers: How did the communicant in "The spores went upriver" get there?
 
 A Glivornaxi war-band brought it by boat and left it by the shrine at night, to ruin the water Tarn holds.
@@ -78,3 +82,5 @@ A Glivornaxi war-band brought it by boat and left it by the shrine at night, to 
 The naturalist from "The larder" stole a warrior's body and hid it upriver, where the orcs would not search. It fruited there.
 
 A Tarni scout carried spores home in the lining of his wet coat. When his boat capsized by the shrine, he drowned. The spores took hold in his body, and the first pale growths still cling to the seams of the coat.
+
+Shazuihni raiders moved a body there on purpose, with a slab of living mat under it. They raid both the Tarni and the Glivornaxi, and drink from neither people's water.

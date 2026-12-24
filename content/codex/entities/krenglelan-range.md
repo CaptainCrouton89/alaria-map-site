@@ -10,6 +10,7 @@ tags: ["mountains", "geography"]
 sources: ["all_sections_formatted/Clueanda.md#L4289"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
+  - { rel: culture, kind: inhabitedBy, target: "creature-feriptus" }
 ---
 A vast mountain range spanning the northern Westwilds from coast to interior, the Krenglelan forms a natural barrier between the frozen Northlands and the temperate regions to the south. Its peaks are weathered granite and dark basalt, its valleys choked with ancient forest. The range is both a border and a world unto itself—home to things that predate human settlement and prefer to remain undisturbed.
 

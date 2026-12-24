@@ -32,10 +32,13 @@ No recent account describes the interior. Everything known about the tomb's layo
 
 Conservative histories estimate that Theoron III was buried with:
 
-- **The Crown of Binding** — A magical artifact supposedly capable of compelling obedience from any who hear its wearer speak
-- **Three centuries of accumulated gold and gems** — The kingdom's treasury, consolidated from the falling realm
-- **The Theoron Grimoire** — A collection of magical knowledge, possibly including necromantic techniques
-- **The bodies of his court** — Theoron III reportedly ordered his advisors and servants entombed with him
+*The Crown of Binding.* A magical artifact supposedly capable of compelling obedience from any who hear its wearer speak.
+
+*Three centuries of accumulated gold and gems.* The kingdom's treasury, consolidated from the falling realm.
+
+*The Theoron Grimoire.* A collection of magical knowledge, possibly including necromantic techniques.
+
+*The bodies of his court.* Theoron III reportedly ordered his advisors and servants entombed with him.
 
 The grimoire attracts the most scholarly interest. Pre-Consumption Theoron was known for magical experimentation that other kingdoms found disturbing. If those records survived, they might explain mysteries that have puzzled scholars for generations.
 
@@ -84,13 +87,18 @@ The tomb keeps its secrets.
 <!-- author-notes -->
 The tomb is within the Winger Mountains (376), at the southwestern end of the range, where the map paints it.
 
+Theoron III is a failed lich. The Crown of Binding holds a piece of his spirit. He died before he had finished the rite, so no new body can form beside it. He needs somebody to put the crown on. This comes from the undead audit, and Silas accepted the audit's answers as a group.
+
+Not decided, so do not state it as fact: what happens to the person who puts the crown on, what name he found, and why the Krell circle the tomb. The possible answers below cover the last two.
+
 Possible answers: Why do Krell workers circle the Tomb of Theoron?
-The Crown of Binding is still working. Theoron III lies in the vault as an undead king and orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
+The Crown of Binding is still working. The piece of Theoron III's spirit inside it orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
 The Krell are keeping something in. A queen lost a whole column of workers in the tomb during the Consumption, and they came back out dead and walking. The patrols kill whatever emerges, and they have stopped it from reaching a hive.
 The stone that repels them runs through the tomb's northern wall. A queen has ordered the workers to find a gap in it, and they walk the edge of the painful ground every day to test whether it has moved.
 - The Krell also patrol the walls of Jaipon (jaipon, krell-lands), so the tomb is one of two such ruins.
+
 Possible answers: What do the warnings mean, how was the king buried, and what happens to the parties who go in?
 
-The name is on the crown. Theoron stole the Crown of Binding from a mountain shrine, and the loyalists carried his body in through a builders' passage that starts at that shrine. Speaking the name engraved on the crown wakes him, a revenant who still means to finish his tomb. He orders whoever read it to stay and work. Two new levels hold the graves of earlier parties, and the last crew is still digging. Someone who stops their ears can reach the vault without hearing the order.
+The name is on the crown. Theoron stole the Crown of Binding from a mountain shrine, and the loyalists carried his body in through a builders' passage that starts at that shrine. Speaking the name engraved on the crown wakes the piece of his spirit inside it, which still means to finish the tomb. It orders whoever read the name to stay and work. Two new levels hold the graves of earlier parties, and the last crew is still digging. Someone who stops their ears can reach the vault without hearing the order.
 
 The tomb is a trap set around a stolen idol. The loyalists reached the vault between the Krell scouts and the swarm and sealed themselves in with the king. Theoron had taken a gold idol from a mountain temple and found the god's name on its base. The guardians flank the entrance because the priests used to call them to service by that name, and they seal the doors when they hear it. Lifting the idol releases a counterweight, which raises the king's bier and tips the thieves into a flooded shaft. A party can wedge the counterweight and leave the inscription unread.

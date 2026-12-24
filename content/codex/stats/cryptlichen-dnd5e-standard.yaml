@@ -6,8 +6,8 @@ subtitle: "Huge plant, unaligned"
 defense:
   ac: 15
   acSource: "natural armor"
-  hp: 178
-  hitDice: "17d10 + 85"
+  hp: 195
+  hitDice: "17d12 + 85"
   speed: { walk: 0 }
 abilities: { str: 18, dex: 8, con: 20, int: 12, wis: 16, cha: 14 }
 saves: { con: 9, wis: 7 }
@@ -31,11 +31,13 @@ languages: ["—"]
 cr: 10
 traits:
   - name: "Sovereign Network"
-    text: "The grey tower is one fruiting body of a single lichen-mycelial network laced through acres of the drowned wood. It senses everything touching that ground and acts as one ancient mind. Reducing the tower to 0 hit points destroys this body but not the network. The death of so central a node throws the organism into a last hard fruiting: over the following season the bog around the fallen tower crusts grey and raises a new tower from the corpses left in the area, including any the cryptlichen had been finishing. The network is ended only by firing the peat to ash across acres or by starving it of the dead."
+    text: "The grey tower is one fruiting body of a single lichen-mycelial network laced through acres of the drowned wood. It senses everything touching that ground and acts as one ancient mind. Destroying the tower destroys this body but not the network. Over the following season the bog around the fallen tower crusts grey and a new tower grows from the corpses left in the area. If they are removed or burned, the new tower takes years instead. The network is ended only by firing the peat to ash across acres or by starving it of the dead."
   - name: "Sightless Crust"
     text: "The cryptlichen is blind beyond its blindsight, sensing the world through the spores and threads it spreads. It can't be blinded, and it ignores effects that rely on sight."
   - name: "Rooted Renewal"
     text: "While the tower is in contact with marsh water or corpse-laced ground, it regains 10 hit points at the start of each of its turns. If it has taken fire damage since its last turn, this trait doesn't function. The tower dies only if it starts its turn with 0 hit points and doesn't regenerate."
+  - name: "The Bog Wakes"
+    text: "The first time the tower takes damage, spores burst from the mud within a quarter of a mile. Every bogsmut, dampfelt and sallowstool in that area knows where the attackers are. The dampfelts move toward them. The others can't move, and attack anyone who comes within reach."
   - name: "Song-Eater"
     text: "The network drinks the Gaeic creation-echo out of the dead and the air within 60 feet of the tower. A creature attempting to use a feature, spell, or bardic working drawn from Gaeic Melodies within that radius must succeed on a DC 17 Charisma saving throw or the working fails and any action spent on it is wasted, as the echo it reaches for has already been eaten."
 actions:
@@ -48,3 +50,6 @@ actions:
 bonusActions:
   - name: "The Bog Answers"
     text: "The cryptlichen rouses one lesser fungal creature (such as a bogsmut, dampfelt, or sallowstool) within 120 feet that it can sense. That creature can immediately use its reaction to move up to its speed or make one attack, directed by the network."
+regionalEffects:
+  - name: "Thin Song"
+    text: "Within 3 miles of the tower, a creature that uses a feature, spell or bardic working drawn from Gaeic Melodies must succeed on a DC 13 Charisma saving throw or it has no effect. Within 60 feet, Song-Eater applies instead. The effect ends if the tower falls, and returns when a new one grows."

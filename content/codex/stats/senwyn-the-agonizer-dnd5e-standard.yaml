@@ -1,0 +1,56 @@
+id: senwyn-the-agonizer-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Senwyn the Agonizer"
+subtitle: "Large dragon (false dragon), neutral evil"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 190
+  hitDice: "20d10 + 80"
+  speed: { walk: 40, climb: 40, swim: 40 }
+abilities: { str: 18, dex: 20, con: 18, int: 16, wis: 14, cha: 18 }
+saves: { dex: 9, con: 8, wis: 6, cha: 8 }
+skills: { deception: 8, intimidation: 8, perception: 6, stealth: 9 }
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "poisoned"
+senses: { darkvision: 120, passivePerception: 16 }
+languages: ["Common", "Draconic"]
+cr: 11
+traits:
+  - name: "Legendary Resistance (3/Day)"
+    text: "If Senwyn fails a saving throw, she can choose to succeed instead."
+  - name: "Agony Venom"
+    text: "A creature poisoned by Senwyn's venom is in agony for 1 minute. While in agony, it takes 4 (1d8) poison damage each time it takes an action and each time it moves 5 feet. At the end of each of its turns it makes a DC 16 Constitution saving throw, ending the agony on a success. *Lesser restoration*, *protection from poison*, or any effect that neutralizes poison ends it. A victim who holds still and does nothing takes no extra damage, which is exactly what Senwyn wants to watch."
+actions:
+  - name: "Multiattack"
+    text: "Senwyn makes three attacks: one with her bite and two with her rakes."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 16 (2d10 + 5) piercing damage plus 27 (6d8) poison damage, and the target is in agony from her Agony Venom."
+  - name: "Rake"
+    text: "*Melee Weapon Attack:* +9 to hit, reach 5 ft., one target. *Hit:* 12 (2d6 + 5) slashing damage."
+  - name: "Venom Spray (Recharge 5–6)"
+    text: "Senwyn sprays venom in a 30-foot cone. Each creature there must make a DC 16 Constitution saving throw, taking 36 (8d8) poison damage and falling into agony from her Agony Venom on a failed save, or half as much damage and no agony on a success."
+legendaryCount: 3
+legendary:
+  - name: "Slither"
+    text: "Senwyn moves up to half her speed without provoking opportunity attacks."
+  - name: "Make Them Move"
+    text: "One creature in agony that Senwyn can see within 60 feet must succeed on a DC 16 Wisdom saving throw or use its reaction to move up to 15 feet in a direction she chooses, taking agony damage for each 5 feet."
+  - name: "Bite (Costs 2 Actions)"
+    text: "Senwyn makes a bite attack."
+lairIntro: "On initiative count 20 (losing initiative ties), Senwyn takes a lair action to cause one of the following effects; she can't use the same effect two rounds in a row:"
+lair:
+  - name: "Poisoned Ground"
+    text: "The soil in a 20-foot-radius circle Senwyn can see within 120 feet sweats venom until initiative count 20 on the next round. A creature that enters the area or starts its turn there must succeed on a DC 15 Constitution saving throw or fall into agony from her Agony Venom."
+  - name: "Banded Swarm"
+    text: "Red, yellow, and black snakes pour from the leaf litter around one creature Senwyn can see within 120 feet. The creature must succeed on a DC 15 Dexterity saving throw or take 10 (3d6) poison damage."
+  - name: "One Survivor"
+    text: "Senwyn chooses one creature she can see. Until initiative count 20 on the next round, she and her lair effects won't harm it, and every other creature has disadvantage on saving throws against her Agony Venom."
+regionalEffects:
+  - name: "Fouled Water"
+    text: "Springs and streams within 3 miles of the lair run with traces of venom. A creature that drinks from them without boiling the water must succeed on a DC 13 Constitution saving throw or be poisoned for 1 hour."
+  - name: "Lingering Poison"
+    text: "The ground beneath a lair stays poisoned for years after Senwyn leaves it, and nothing grows there. If Senwyn dies, the fouled water clears over 1d10 days, but the lair ground stays dead."

@@ -6,6 +6,9 @@ blurb: "Niquous is a white dragon who makes his lair in the central Nysanna Rang
 tags: ["dragon"]
 sources:
   - "bestiary/dragons/Niquous.md"
+role: lurker
+statblocks:
+  - { id: niquous-dnd5e-standard, system: dnd5e, label: "Standard", cr: 6 }
 review:
   aiWritten: false
   action: keep

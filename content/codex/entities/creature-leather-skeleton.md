@@ -7,6 +7,9 @@ banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-leat
 tags: ["monster"]
 sources:
   - "bestiary/Leather Skeleton.md"
+role: minion
+statblocks:
+  - { id: leather-skeleton-dnd5e-standard, system: dnd5e, label: "Standard", cr: 1 }
 review:
   aiWritten: false
   action: keep

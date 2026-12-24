@@ -2,12 +2,12 @@
 id: "creature-wanspit"
 name: "Wanspit"
 entityType: creature
-blurb: "A Malstaris bloom-parasite that steals hushbloom shade and spits cold marks, calling gloamharrows to prey instead of killing it."
+blurb: "A small flying parasite that drinks from hushblooms and spits a cold mark onto travelers, which leads packs of gloamharrows to them."
 tags: ["creature", "malstaris", "parasite", "artillery"]
 weight: standard
 atmosphere: cursed
 relations:
-  - { rel: cosmology, kind: inhabits, target: "plane-malstaris", note: "an obligate parasite of the hushbloom; cannot make secret-shade itself and dies away from a living bloom, so it is bound wherever the blooms fruit in the gray" }
+  - { rel: cosmology, kind: inhabits, target: "plane-malstaris", note: "lives on hushblooms and dies within a day of losing its bloom" }
 role: artillery
 statblocks:
   - { id: creature-wanspit-dnd5e, system: dnd5e, label: "Standard", cr: 3 }
@@ -15,42 +15,39 @@ review:
   aiWritten: false
   action: keep
 ---
-A wanspit is a bloom-parasite that does its killing by proxy. It clamps to the fruiting body of a hushbloom, taps the cold secret-shade out of it, fills a bladder under its throat, and from a distance spits a clot of that shade onto whatever moves below, marking it. The mark is a beacon. What the wanspit calls in answer to the mark does the killing. That is the wrongness of the thing: a hunter that has traded the kill for the betrayal, and feeds because something worse always answers.
+Something wet hits the scout on the shoulder. It is a clot of dark about the size of a plum, and it is so cold that it burns. She looks up and sees nothing but the rocks. It hurts, but the wound is the least of it. She is in Malstaris, the underworld, and every gloamharrow for miles can now tell exactly where she is.
 
-### Tied to the bloom
+The thing that spat on her is a wanspit. It has gone back to its meal.
 
-The wanspit cannot make the shade it spits; it can only steal it. It is an obligate parasite of the hushbloom and nothing else, fixed to the bloom the way a tick is fixed to a flank, drawing off the concentrated secret-shade the bloom fruits and storing what it draws. Pull it from its bloom and it lives a day at most. Kill the bloom and a whole clutch of wanspits weakens at once, sluggish and short-ranged, scattering across the gray in search of another bloom most of them will not reach before the day runs out. This is the cheapest way to be rid of them: find the hushbloom they all depend on and burn it, and let the gray do the rest. Chasing the parasites means chasing things that fly and hide and spit from cover. A clutch shares its bloom with the mirkspeck swarms grazing the false shade at the root and pays them no mind — they are prey, not rivals — and the rare clutch that fastens onto a gravepall rides that walking night like a moving bloom that never guts out, fed wherever the apex carries it.
+### Living on the bloom
 
-### The mark, and what answers it
+A wanspit is about the size of a cat, with thin wings and a bladder under its throat. It lives on hushblooms, the cold fungi that grow wherever the shades of the dead have spilled some of their shadow. It clings to a cap, drinks the shadow out of it and stores some in the bladder.
 
-The clot a wanspit spits sheds a cold that does not warm out on its own. A marked creature carries a chill that anything in the gray can follow, and the things that follow it are gloamharrow packs, drawn down the wanspit's mark to the prey and, past the prey, to the bloom the wanspit came from. So the parasite and the predator run together without ever cooperating: the wanspit marks to bring the pack, the pack arrives and takes the gathered prey, and the wanspit feeds undisturbed on its bloom while the harrows work. A traveler who finds a cold clot fresh on his sleeve has a little time to burn it off at a fire or step into true light before the pack reads it, and not much.
+It can't live without that drink. A wanspit that is taken away from its bloom, or whose bloom is burned, grows weak at once and dies within a day unless it finds another. That makes burning the bloom the easiest way to get rid of them. Hunting them one at a time means climbing after small things that fly, hide and spit.
 
-This is no drinker of feeling and no eater of names. The wanspit touches neither — it skims a substance, the spilled secret-shade, and spends it as a flare. A victim it marks keeps every feeling and the whole of his name; what he loses is the cold off his own back and the privacy of his position.
+A few wanspits have an easier life. They ride on a gravepall, a huge walking mass of the same shadow, and never have to look for a bloom again.
+
+### The mark
+
+The clot leaves a cold patch that stays for about an hour. Gloamharrows, which hunt in packs, can follow it from a very long way off. They run down whoever is marked, and then go on to the bloom to eat whatever else has gathered there. While the pack is busy with the kill, the wanspits feed in peace.
+
+Holding the marked place close to a good fire will get rid of the cold, and so will stepping into sunlight. In Malstaris there is no sun, so people who travel there carry something that burns hot.
 
 ### Hooks
 
-*The cold on the sleeve.* A scout came back from the Malstaris-thin underreach with a patch of cold on her coat that three days of fire will not lift, and the dogs have started to watch the dark behind the camp. The mark itself is the thread: a wanspit can only spit what a bloom feeds it, so the cold on her coat points straight back down to a hushbloom fruiting somewhere in the reach. Follow the line to the source, burn the bloom, and the whole clutch guts out before it can mark anyone else — the chill on her coat is the map, not just the wound.
+*The cold on the sleeve.* A survey party is camped above an old mine, on ground where Malstaris lies close under the surface. Its dark leaks up there, and its creatures come up with it. Every night one of the scouts burns a cold mark off her coat, and every morning there is a new one. The dogs have begun to stare at the same part of the dark. Wanspits never go more than a mile from what they drink from, so there is a bloom somewhere near the camp, or a gravepall. A pack has already found the first two marks.
 
-*The baited road.* A caravan-master on a slab-edge route has worked out that his rivals' wagons keep getting marked at one particular bend, and that the marks bring the packs at night. Someone is keeping a hushbloom alive in the rocks above the bend and letting the wanspits do the rest. The master wants the bloom found and the parasites with it, and has not asked himself why his own wagons pass the bend untouched.
+*The baited road.* On one bend of a mountain road, wagons are marked in the evening and attacked in the night. A caravan-master has lost three rivals that way, and he is worried that he will be next. He wants the cause found. So far his own wagons have always gone past at noon, because his son draws up the timetable and insists on it. He hasn't thought about that. Somebody is tending a hushbloom in the rocks above the bend.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+WHAT IT IS: a beast-minded parasite native to Malstaris, not undead. It drinks the shadow that shades have spilled, the same thing the hushbloom grows on.
 
-WHAT IT IS / CANON. The wanspit is the FEEDER (batch-W10-1 slot 2): a Malstaris bloom-parasite (artillery, CR3) that taps the hushbloom (slot 1) and spits a marking-clot at range. It makes nothing itself — obligate dependence on the bloom is the whole ecological lever (kill the bloom, the parasites die). Slots into the scout's open lane (things that LIVE OFF the herded shade-substrate / the secret-shade shades leak), not generic shade behavior. Will-less parasite — no agenda, no identity, satisfies locked shade-canon.
+THE MARK is a patch of cold. It takes nothing from the victim and lasts an hour, as in the statblock.
 
-DEDUP / "WHAT IT IS NOT" (explicit, para 3):
-- NOT creature-effacer / creature-sallowdrift (feeling-drainers) — the wanspit skims a SUBSTANCE (secret-shade) and spends it as a marker; the victim keeps all feeling. Stated in body.
-- NOT creature-lacuna (eats the spirit/true-name strand) — the victim keeps his whole name. Stated in body.
-- NOT a shade (creature-shades, will-less husk that HOLDS): the wanspit holds borrowed shade only in a bladder, as ammunition, briefly. It is a parasite ON the ecology, not a shade.
+THIN GROUND means the same as in Hushbloom and Gravepall: a place where Malstaris lies close under the surface. Creatures that live around the blooms can come up there without a Shadowrift.
 
-CANON SAFETY. Malstaric shade = Nydus-substance, edge inhabits plane-malstaris — NOT magic-dark/Vulus. The mark is a tracking flare (cold that won't warm out; ended by fire / sunlight / Aurus-light), not a strand-operation and not a curse — it touches nothing in the three-strand death model. No daemon (Malstaris entities not daemon-eligible).
+ANSWER: in the second hook the son tends the bloom. He feeds it stray animals and sends his father's wagons through at noon, when the sun burns off any mark. The father does not know.
 
-RESOLUTION BEAT — none. The lever is the dependency / source-hunt (the mark points back to the bloom; follow it to the source and burn the bloom -> the whole clutch gutters out). The rescue-clock (race the light to the marked before the pack closes) is deliberately NOT the wanspit's resolution — that beat is carried by the gloamharrow alone, so the wanspit's hook resolves through sabotage of the kept/fruiting bloom instead. No residue section (minor mechanical residue would converge the batch; the mark is a live timed effect, not a death-residue).
+DIFFERENCES: the Effacer and its sallowdrifts (creature-effacer) take feeling. A wanspit takes only what is already in the bloom.
 
-FOOD-WEB CROSS-REFS (all four siblings by name in-body): hushbloom (its host; dies without it), gloamharrow (the pack its mark calls; runs together without cooperating), mirkspeck (the swarms it shares its bloom with, prey not rivals), gravepall (the apex a rare clutch rides like a moving bloom). The "baited road" hook is the lore-complication (someone weaponizing the parasite-predator chain as a private toll, not owning the risk to himself).
-
-EDGE: cosmology/inhabits -> plane-malstaris (verified). One direction; reverse computes.
-
-ROLE/STAT. artillery (ranged Shade-Clot with a mark rider; Multiattack two clots), CR3 PB+2. SRD chassis: Darkmantle / Needle Blight scaled to a CR3 ranged spitter. Stat math in creature-wanspit-dnd5e.yaml: HP40=9d6+9 (flat9=conMod1x9); dex save +5=mod3+PB2; Shade-Clot +5=dex3+PB2; perception+3/stealth+5; passivePerception13=10+per3. statlint clean.
-
-NAME. "Wanspit" — wan (pale, drained-of-color, the pallor of the cold it spits) + spit (its ranged attack and feeding posture). Head -spit fresh (0 corpus hits). Grep-clean. Distinct prefix from the other four (hush-/wan-/gloam-/mirk-/grave-).
+EDGE: it lives in Malstaris.

@@ -1,0 +1,30 @@
+id: ratlins-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Ratlin"
+subtitle: "Small humanoid, neutral evil"
+defense:
+  ac: 13
+  hp: 9
+  hitDice: "2d6 + 2"
+  speed: { walk: 30, climb: 20 }
+abilities: { str: 7, dex: 15, con: 12, int: 6, wis: 9, cha: 5 }
+skills: { stealth: 6 }
+senses: { darkvision: 60, passivePerception: 9 }
+languages: ["understands Common but speaks it poorly"]
+cr: 0.125
+traits:
+  - name: "Wriggler"
+    text: "The ratlin can move through any opening at least 3 inches wide without squeezing."
+  - name: "Pack Tactics"
+    text: "The ratlin has advantage on an attack roll against a creature if at least one of the ratlin's allies is within 5 feet of the creature and the ally isn't incapacitated."
+  - name: "Eats Anything"
+    text: "The ratlin is immune to disease and can eat any carrion, refuse, or spoiled food without harm."
+actions:
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 4 (1d4 + 2) piercing damage."
+  - name: "Snatch"
+    text: "The ratlin grabs one Tiny creature or object weighing no more than 15 pounds that isn't being held or worn and is within 5 feet. If it does, it can move up to its speed carrying its prize, and its speed isn't reduced. A Tiny creature can escape with a successful DC 10 Strength or Dexterity check."
+bonusActions:
+  - name: "Scuttle Off"
+    text: "The ratlin takes the Disengage or Hide action."

@@ -14,6 +14,9 @@ review:
   action: keep
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-void" }
+role: skirmisher
+statblocks:
+  - { id: void-walker-dnd5e-standard, system: dnd5e, label: "Standard", cr: 5 }
 ---
 A void walker is the void element given coherent shape and a thread of agency, and there is nothing else to it. A living thing carries a soul and a shadow, the paired halves of its life-force, with a spirit between them to call itself "I." A void walker has none of the three. It is Nilus, the canceling layer of the Elemental Planes, arranged into roughly the size and the habits of a person. Where an elemental knight needs a suit of armor and a binding to hold its plane-fragment in shape, a void walker holds itself. Proportional absence, given just enough agency to wander, is the whole of what it is.
 

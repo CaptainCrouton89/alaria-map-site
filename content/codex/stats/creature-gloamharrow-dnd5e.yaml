@@ -21,7 +21,7 @@ traits:
   - name: "Pack Tactics"
     text: "The gloamharrow has advantage on an attack roll against a creature if at least one of the harrow's allies is within 5 feet of the creature and the ally isn't incapacitated."
   - name: "Follow the Mark"
-    text: "The gloamharrow has advantage on any check to track a creature carrying a wanspit's cold mark, and it can sense the direction of the nearest hushbloom within 1 mile. A pack does not hunt the bloom or the prey directly — it follows the wanspits to the bloom and takes whatever has gathered there. Hunters who can read a harrow-pack's line can be led straight to a bloom; so can a party that does not know it is being led into one."
+    text: "The gloamharrow has advantage on any check to track a creature carrying a wanspit's cold mark, and it can sense the direction of the nearest hushbloom within 1 mile. A pack runs down whoever is marked, then goes on to the bloom and takes whatever has gathered there. It does not harm the bloom. Hunters who can read a harrow-pack's line can be led straight to a bloom; so can a party that does not know it is being led into one."
   - name: "Shade-Step"
     text: "While in dim light or darkness, the gloamharrow can take the Hide action as a bonus action, and its movement does not provoke opportunity attacks from creatures it began its turn adjacent to."
 actions:

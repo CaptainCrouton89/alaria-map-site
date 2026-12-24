@@ -39,7 +39,7 @@ Whole stretches of Jotun territory have changed hands after a scarpfall died in 
 
 ### Killing one
 
-A scarpfall can be killed for good. Break the moving mass apart, or wear it down until it can no longer hold its shape, and the charge that animated the slope is spent. That slope will not wake again.
+A scarpfall can be killed for good. Break the moving mass apart, or wear it down until it can no longer hold its shape, and the charge that animated the slope is spent. That slope will not wake again. No one died to make a scarpfall, so nothing lingers where it fell.
 
 Anyone fighting a scarpfall has to keep their footing on a moving mountainside. The only sure way to survive one is to get off the slope and let it pour itself out on empty rock, and a party pinned in a pass cannot do that. Jotun hunters teach their young to keep clear of a slope that is close to waking and to pass it in silence.
 
@@ -62,7 +62,7 @@ RESIDUE SECTION ("What the slope keeps") — THE ONE residue section in the batc
 
 RESOLUTION BEAT = NONE. Genuinely killable for good (wild elemental, no renewal) — deliberately NOT beat (i): the renewal beat is spent on the Tumulkeen this batch. The wrinkle is tactical (you must get off the slope; the pinned party can't), and the residue is terrain-permanence, not a resolution beat. No disgorge, no rescue-clock, no corpse-becomes-next (hook 3's buried captive is a Jotun-larder rescue, not the scarpfall seeding anything).
 
-DEDUP / "WHAT IT IS NOT". Nearest neighbors checked: creature-heftbound (FORCE-bound dwarves at the Implosion crater — a stalled-death haunt that DISCHARGES on death; the scarpfall is a WILD earth elemental, no death involved, leaves rock not a concussion — wholly different origin and ending; one-clause contrast to the elemental knight covers the "wild vs bound" axis in-body). creature-cragstoop (drops sky-stone — an aerial predator, unrelated). No existing earth/stone elemental or rockslide creature exists in the corpus (grep: heftbound/cragstoop/gritburr are the only highland-stone hits, none is an earth elemental), so no collision; the scarpfall opens that empty cell.
+DEDUP / "WHAT IT IS NOT". Nearest neighbors checked: creature-heftbound (miners who died as a mine broke into a force seam, at the Implosion crater and in the Wurmspine; the force in them goes off when they are broken; the scarpfall is a WILD earth elemental, no death involved, leaves rock not a concussion — wholly different origin and ending; one-clause contrast to the elemental knight covers the "wild vs bound" axis in-body). creature-cragstoop (drops sky-stone — an aerial predator, unrelated). No existing earth/stone elemental or rockslide creature exists in the corpus (grep: heftbound/cragstoop/gritburr are the only highland-stone hits, none is an earth elemental), so no collision; the scarpfall opens that empty cell.
 
 FOOD-WEB (highland cluster). Not a predator with prey — a geological hazard the OTHER batch creatures react to: the Shardscout (this batch) senses a waking scarpfall through the ground and warns of it (named on the Shardscout page only); the Jotun read and route around it; it buries the Seepcurd's springs and the Belwether's high routes as terrain. Cross-links the frost-giant ecology (larders, Shamayok, Ennros Lake/Sennos approaches) without restating the Jotunhills file.
 

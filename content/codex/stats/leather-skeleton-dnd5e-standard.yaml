@@ -1,0 +1,33 @@
+id: leather-skeleton-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Leather Skeleton"
+subtitle: "Medium humanoid (worm-ridden), unaligned"
+defense:
+  ac: 12
+  hp: 22
+  hitDice: "5d8"
+  speed: { walk: 30 }
+abilities: { str: 11, dex: 14, con: 10, int: 5, wis: 8, cha: 6 }
+conditionImmunities:
+  - "charmed"
+  - "frightened"
+senses: { passivePerception: 9 }
+languages: ["understands the languages it knew before the worms but can't speak"]
+cr: 1
+traits:
+  - name: "Seeks Company"
+    text: "The leather skeleton moves toward the nearest living humanoid it is aware of and prefers to attack one that is not yet infected."
+  - name: "Burn the Worms"
+    text: "If the leather skeleton takes fire damage, it has disadvantage on attack rolls until the end of its next turn as the worms inside it writhe."
+  - name: "Bursting Host"
+    text: "When the leather skeleton drops to 0 hit points from damage other than fire, worms spill from its skin. Each creature within 5 feet must succeed on a DC 10 Constitution saving throw or be exposed to leather-worm eggs."
+actions:
+  - name: "Multiattack"
+    text: "The leather skeleton makes two attacks: one with its bite and one with its wet scratch."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 5 (1d6 + 2) piercing damage, and the target must succeed on a DC 10 Constitution saving throw or be exposed to leather-worm eggs."
+  - name: "Wet Scratch"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 4 (1d4 + 2) slashing damage, and the target is marked until the end of the leather skeleton's next turn. A marked creature has disadvantage on its saving throw against the next leather skeleton Bite to hit it before the mark ends. The leather skeleton makes its wet scratch before its bite."
+  - name: "Leather-Worm Eggs (Disease)"
+    text: "An exposed creature shows no sign for 1d4 days. After that, at the end of each long rest its hit point maximum drops by 5 (2d4) and it cannot regain the lost amount. A creature whose maximum reaches 0 falls unconscious. It gets up 1d4 hours later as a leather skeleton, still alive, with the worms controlling its brain. *Lesser restoration* or similar magic, or a long rest spent sweating in a fire-heated room with a successful DC 12 Wisdom (Medicine) check by a caretaker, ends the disease and restores the hit point maximum it reduced."

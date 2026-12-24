@@ -2,7 +2,7 @@ id: eldcrucible-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Eldcrucible"
-subtitle: "Large fire-haunt, unaligned"
+subtitle: "Large elemental (haunt), unaligned"
 defense:
   ac: 17
   acSource: "natural armor"
@@ -34,7 +34,7 @@ traits:
   - name: "Legendary Resistance (3/Day)"
     text: "If the Eldcrucible fails a saving throw, it can choose to succeed instead."
   - name: "Bound to the Deep Forge"
-    text: "The Eldcrucible is the standing residue of an age of labor in the lowest gallery of the Celestial Forges, held in the Ezz of the place rather than in any captured soul. It cannot be turned, banished as a spirit, or laid to rest by workings that touch the dead, and it will not leave the gallery it haunts even to pursue a kill or escape destruction."
+    text: "The Eldcrucible cannot leave the lowest gallery of the Celestial Forges, even to pursue a kill or escape destruction. It is not undead, and effects that turn, rebuke or command undead do nothing to it. It lets pass, and does not attack, anyone who shows a true Vyko maker's mark and speaks the forge-cant, for as long as the mark is shown and nobody attacks it. Its Searing Presence and its regional heat stop for that time. If it is reduced to 0 hit points, it re-forms in the gallery after 24 hours unless the work stations there have been broken up."
   - name: "Molten Glare"
     text: "In the heat-shimmer and forge-glow of its gallery the Eldcrucible is heavily obscured to any creature relying on sight, and it can take the Hide action as a bonus action. A creature that has not yet seen it strike treats it as part of the shimmer."
   - name: "Searing Presence"
@@ -59,11 +59,11 @@ lair:
   - name: "Rising Slag"
     text: "A long-dead channel in the floor surges with molten residue. A 10-foot square the Eldcrucible can see within 60 feet becomes difficult terrain, and a creature that enters it or starts its turn there takes 5 (1d10) fire damage, until the next initiative count 20."
   - name: "Forge-Roar"
-    text: "The clamor of an age of unfinished work crashes through the gallery. Each creature within 30 feet of the Eldcrucible that can hear must succeed on a DC 16 Wisdom saving throw or be deafened and unable to take reactions until the next initiative count 20."
+    text: "The noise of a whole foundry at work crashes through the gallery. Each creature within 30 feet of the Eldcrucible that can hear must succeed on a DC 16 Wisdom saving throw or be deafened and unable to take reactions until the next initiative count 20."
   - name: "Snuffed Light"
     text: "The Eldcrucible pulls the warmth and glow out of a 20-foot-radius sphere within 60 feet, plunging it into magical darkness until the next initiative count 20. The Eldcrucible sees through this darkness."
 regionalEffects:
   - name: "Banked Heat"
     text: "Within 1 mile of the gallery the dead forges stay furnace-warm though no fire burns, and worked metal carried in slowly anneals soft and useless over a day."
   - name: "Upward Ash"
-    text: "In the lowest halls cinders and ash drift upward toward the Eldcrucible's gallery rather than settling. Should the Eldcrucible be destroyed, these effects fade over the course of 1d10 days."
+    text: "In the halls above the gallery, cinders and ash rise from the floor and hang in the air instead of settling. If the Eldcrucible is destroyed and can't re-form, these effects fade over the course of 1d10 days."

@@ -20,7 +20,7 @@ The wind blows from the northeast, funneled between the Mueras Highlands and the
 
 Even when the coast is calm, the plateau wind keeps blowing. During storms, it can strip flesh from bone, sandblast wood, and overturn laden carts. The storms are rare but deadly, and experienced guides watch the horizon constantly for the red clouds that come before one.
 
-Travelers sometimes hear whispers in the dust. Locals say the wind carries the voices of the dead from Kaspion, the old capital on the coast. King Kasper's death-curse killed everyone in the city and bound their ghosts there. Many of the sounds come from wind blowing through eroded rock. Some really are the voices of the dead, and travelers have trouble telling them apart.
+Travelers sometimes hear whispers in the dust. Locals say the wind carries the voices of the dead from Kaspion, the old capital near the coast. King Kasper's death-curse killed everyone in the city and bound their spirits there. Many of the sounds come from wind blowing through eroded rock. Some really are the voices of the dead, and travelers have trouble telling them apart.
 
 ### Crossing the plateau
 
@@ -60,7 +60,7 @@ Larger predators are rare. Something hunts the plateau's edges, and its tracks s
 
 Even experienced guides avoid certain sheltered valleys and canyon systems that the wind doesn't reach. They call these places "dead wind" zones. The air inside sits still and heavy, which is unsettling after the constant motion elsewhere, and the zones are haunted.
 
-No ghosts walk there as they do in Kaspion. Travelers who camp in a dead wind zone report nightmares, strange sounds, and the sense of being watched. Some don't wake at all.
+The dead do not walk there as they do in Kaspion. Travelers who camp in a dead wind zone report nightmares, strange sounds, and the sense of being watched. Some don't wake at all.
 
 Many guides blame King Kasper. They think the harm done by his death-curse drifted inland and collected in the sheltered valleys, the way water collects in low ground. Other guides think the cause is centuries older than Kasper, since the plateau was harsh country before humans kept any records.
 
@@ -87,7 +87,7 @@ The tracks are made by dust collectors of House Marolin who went mad during thei
 
 Possible answers: what haunts the dead wind zones?
 
-Kasper's death-curse drifted inland and settled in the valleys, as many guides believe. It is weaker here than in Kaspion, but it still kills some of the people who sleep in it, by stopping their hearts. It catches their spirits as they die and carries them to Kaspion, where it holds them with the rest of the dead that people call ghosts. Someone looking for a lost caravan could find its crew there and ask them what happened.
+Kasper's death-curse drifted inland and settled in the valleys, as many guides believe. It is weaker here than in Kaspion, but it still kills some of the people who sleep in it, by stopping their hearts. It catches their spirits as they die and carries them to Kaspion, where it holds them with the rest of the city's dead. Someone looking for a lost caravan could find its crew there and ask them what happened.
 
 A people older than any record of the plateau died in these valleys, sheltering from a dust storm that lasted for weeks, and they were never buried. Their bones lie under a few feet of dust. The nightmares are their last days, and the sounds are the calls they made to each other in the dark. Sleepers who do not wake have died of thirst with water beside them. Burying the bones of one valley ends the haunting in that valley.
 

@@ -1,0 +1,58 @@
+id: pythalomos-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Pythalomos"
+subtitle: "Huge dragon (false dragon), neutral evil"
+defense:
+  ac: 18
+  acSource: "natural armor"
+  hp: 207
+  hitDice: "18d12 + 90"
+  speed: { walk: 40, climb: 40, swim: 30 }
+abilities: { str: 25, dex: 14, con: 21, int: 10, wis: 14, cha: 16 }
+saves: { str: 11, dex: 6, con: 9, wis: 6 }
+skills: { athletics: 11, perception: 10, stealth: 6 }
+senses: { darkvision: 120, passivePerception: 20 }
+languages: ["Common", "Draconic"]
+cr: 12
+traits:
+  - name: "Legendary Resistance (2/Day)"
+    text: "If Pythalomos fails a saving throw, he can choose to succeed instead."
+  - name: "Canopy Patience"
+    text: "Pythalomos can stay motionless in a tree canopy for days. While he does, he has advantage on Dexterity (Stealth) checks, and a creature that walks beneath him without spotting him is surprised when he strikes."
+  - name: "Crushing Coils"
+    text: "Pythalomos can hold up to two creatures in his coils at once. A coiled creature is grappled (escape DC 19) and restrained, and it can't speak above a gasp. At the start of each of Pythalomos's turns, each coiled creature makes a DC 19 Strength saving throw. On a failure it takes 18 (4d6 + 4) bludgeoning damage; if it fails by 5 or more it takes double that, and if it fails by 10 or more it takes triple. Each failed escape attempt costs the creature 5 more on its next escape check (to a maximum DC of 29) as the coils settle tighter; the DC resets when it escapes. An ally outside the coils can use its action to make a DC 19 Strength (Athletics) check to pry one coil loose, giving the coiled creature advantage on its next save or escape check."
+  - name: "Independent Neck and Tail"
+    text: "Pythalomos's neck and tail fight as separate hunters. Holding creatures in his coils never stops him from biting or lashing with his tail, and he can make opportunity attacks with his bite and his tail separately, using one reaction for each, on each turn."
+actions:
+  - name: "Multiattack"
+    text: "Pythalomos uses his Frightful Presence. He then makes three attacks: one with his bite, one with his tail, and one with his coils."
+  - name: "Bite"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 15 ft., one target. *Hit:* 18 (2d10 + 7) piercing damage."
+  - name: "Tail"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 20 ft., one target. *Hit:* 16 (2d8 + 7) bludgeoning damage, and a Large or smaller target is pulled up to 10 feet toward Pythalomos."
+  - name: "Coils"
+    text: "*Melee Weapon Attack:* +11 to hit, reach 10 ft., one Large or smaller creature. *Hit:* 20 (3d8 + 7) bludgeoning damage, and the target is caught in his Crushing Coils if he has room for it."
+  - name: "Frightful Presence"
+    text: "Each creature of Pythalomos's choice within 120 feet that is aware of him must succeed on a DC 15 Wisdom saving throw or be frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. A creature that succeeds or whose effect ends is immune to his Frightful Presence for the next 24 hours."
+legendaryCount: 3
+legendary:
+  - name: "Neck Strike"
+    text: "Pythalomos makes a bite attack."
+  - name: "Tail Lash"
+    text: "Pythalomos makes a tail attack."
+  - name: "Tighten (Costs 2 Actions)"
+    text: "Each creature in Pythalomos's coils immediately makes the Crushing Coils saving throw."
+lairIntro: "Pythalomos keeps several lairs across the northern and central Ishnit Jungles and moves between them without pattern. In whichever one he occupies, on initiative count 20 (losing initiative ties), he takes a lair action to cause one of the following effects; he can't use the same effect two rounds in a row:"
+lair:
+  - name: "Strangler Vines"
+    text: "Vines in a 20-foot square Pythalomos can see within 120 feet tighten like his own body. Each creature on the ground there must succeed on a DC 15 Strength saving throw or be restrained until initiative count 20 on the next round."
+  - name: "Children of the Coil"
+    text: "Constrictor snakes drop from the canopy onto one creature Pythalomos can see within 120 feet. The creature must succeed on a DC 15 Dexterity saving throw or be grappled (escape DC 15) until it breaks free or until initiative count 20 on the next round."
+  - name: "The Patient Branch"
+    text: "Pythalomos slides into the canopy and becomes hidden there if no enemy can see him when he finishes, without spending movement."
+regionalEffects:
+  - name: "The God's Serpents"
+    text: "Constrictor snakes are three times as common within 6 miles of an occupied lair, and they will not attack anything Pythalomos has marked as his own."
+  - name: "Quiet Canopy"
+    text: "Within 1 mile of an occupied lair, birds and monkeys fall silent. North Naruaghin trackers read the silence as a warning; anyone else gains no warning at all. If Pythalomos dies, these effects fade over 1d10 days."

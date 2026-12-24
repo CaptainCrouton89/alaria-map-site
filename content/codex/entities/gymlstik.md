@@ -19,7 +19,7 @@ review:
   action: keep
   notes: "Coherent goblin/Cirthikin/Surry-dwarf lore; geography matches map—sub-range of Kharvorn (905) between Blueshale (SE) and Aqueandrekons (NW); North Passage member confirmed."
 ---
-Gymlstik is a sub-range of the Kharvorn Mountains, positioned between the Blueshale Peaks to the northwest and the Aqueandrekons to the southeast. Once a dwarven stronghold, it has been conquered by goblins and Cirthikin—large, burrowing, praying-mantis-like creatures—who have transformed the mountains into a vast underground domain.
+Gymlstik is a sub-range of the Kharvorn Mountains, positioned between the Aqueandrekons to the northwest and the Blueshale Peaks to the southeast. Once a dwarven stronghold, it has been conquered by goblins and Cirthikin—large, burrowing, praying-mantis-like creatures—who have transformed the mountains into a vast underground domain.
 
 #### Geography
 
@@ -29,10 +29,10 @@ The primary surface feature is the North Passage—a treacherous but navigable r
 
 #### The Surry Dwarves
 
-When the goblins and Cirthikin conquered Gymlstik, the dwarven inhabitants were driven deeper underground rather than slaughtered outright. Over generations, these refugees have become the Surry dwarves—pale, twisted creatures barely recognizable as their ancestors. They survive in the deepest tunnels, scavenging what they can and avoiding their conquerors. Some say they've developed new abilities suited to absolute darkness; others claim they've simply gone mad.
+When the goblins and Cirthikin conquered Gymlstik, the dwarven inhabitants were driven deeper underground rather than slaughtered outright. These refugees became the Surry dwarves—pale, twisted creatures barely recognizable as their ancestors. It happened in a single night, which they call the Sinking, when the floor of their founding gallery gave way and the dark from under the world washed over the whole clan. Their descendants survive in the deepest tunnels, scavenging what they can and avoiding their conquerors. They see in absolute darkness, and generations of isolation have driven many of them mad.
 
 The relationship between the surface goblins and the deep Surry is unclear. Some goblin tribes hunt them for sport; others trade with them for resources only the deep places provide.
 
 #### Blueshale Approaches
 
-The northwestern edge of Gymlstik borders the Blueshale Peaks, where the Stormfather—an earth-attuned cyclops of tremendous power—makes his home. The goblins give this border a wide berth. Whatever ancient understanding exists between the Stormfather and the mountain's other inhabitants, the goblins have learned not to test it.
+The southeastern edge of Gymlstik borders the Blueshale Peaks, where the Stormfather—an earth-attuned cyclops of tremendous power—makes his home. The goblins give this border a wide berth. Whatever ancient understanding exists between the Stormfather and the mountain's other inhabitants, the goblins have learned not to test it.

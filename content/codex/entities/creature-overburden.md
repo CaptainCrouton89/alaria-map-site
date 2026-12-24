@@ -7,8 +7,8 @@ tags: ["creature", "ruins", "construct", "force", "brute"]
 weight: major
 atmosphere: dangerous
 relations:
-  - { rel: culture, kind: originatedIn, target: "2266", note: "built by the dwarves of the Implosion Mines to work a Dynus seam by force; still running its last order in the crater its work made" }
-  - { rel: cosmology, kind: attunedTo, target: "magic-force", note: "driven by tapped Dynus force, the Kethic element of kinetic pressure that the mine was built to mine; severing it from the force-seam is the only sure way to stop it" }
+  - { rel: culture, kind: originatedIn, target: "2266", note: "built by the dwarves of the Implosion Mines to work a Dynus seam by force; still running its last order in the crater, which its digging makes wider" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-force", note: "driven by tapped Dynus force, the Kethic element of kinetic pressure that the mine was built to mine; severing it from the force-seam is one of the two sure ways to stop it" }
 role: brute
 statblocks:
   - { id: overburden-dnd5e, system: dnd5e, label: "Standard", cr: 9 }
@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Overburden is a dwarven force-engine — a forged construct the height of two miners, built to do by raw kinetic force what a pick could not, and still running the extraction order it was executing the day the Implosion Mines died. Once a year the crater of the Mines grows by a long stride, and the thing that widens it is still down there, still working, and still has no idea the mine is dead. The dwarves of the Mines did not dig the Dynus seam. They crushed down to it, imploding the rock ahead of the face and hauling the spoil, and the Overburden was the machine that drove the crushing. It was running its extraction order on the day the breach went wrong and the whole working fell in on itself. It is running the same order now. It will run it until the rock is gone or someone stops it, and it has been a very long time, and the rock is not gone.
+The Overburden is a dwarven force-engine — a forged construct the height of two miners, built to do by raw kinetic force what a pick could not, and still running the extraction order it was executing the day the Implosion Mines died. Once a year the crater of the Mines grows by a long stride, and the thing that widens it is still down there, still working, and still has no idea the mine is dead. The dwarves of the Mines worked a seam of force, the element of weight and motion, and they did not dig to it. They crushed down to it, imploding the rock ahead of the face and hauling the spoil, and the Overburden was the machine that drove the crushing. It was running its extraction order on the day the breach went wrong and the whole working fell in on itself. It is running the same order now. It will run it until the rock is gone or someone stops it, and it has been a very long time, and the rock is not gone.
 
 ### Reading the collapse
 
@@ -24,7 +24,7 @@ The Mines are a ruin you can navigate by the engine, if you are careful, because
 
 ### The last order
 
-What makes the Overburden terrible is obedience. It has a single order in it and no capacity to question one, no sense that its city died around it, no instinct of self-preservation to override the task. It does not chase. It does not defend itself past clearing whatever blocks the dig. Stand aside and let it work and it will walk past you to the face as though you were a roof-prop. But it cannot be bargained with, cannot be frightened off, and cannot be persuaded that there is nothing left worth extracting, because persuasion is not a channel it has. Every year it works, the crater is a stride wider, the unstable ground reaches a stride further toward the old surface roads, and the slow opening of the wound the Mines died of goes on entirely because the machine that made it has never been told to put down its tools.
+What makes the Overburden terrible is obedience. It has a single order in it and no capacity to question one, no sense that its city died around it, no instinct of self-preservation to override the task. It does not chase. It does not defend itself past clearing whatever blocks the dig. Stand aside and let it work and it will walk past you to the face as though you were a roof-prop. But it cannot be bargained with, cannot be frightened off, and cannot be persuaded that there is nothing left worth extracting, because persuasion is not a channel it has. Every year it works, the crater is a stride wider, the unstable ground reaches a stride further toward the old surface roads, and the slow opening of the wound the Mines died of goes on entirely because the machine has never been told to put down its tools.
 
 
 ### Standing it down
@@ -37,17 +37,17 @@ You cannot reliably break the Overburden by fighting it; it is built to survive 
 
 *The force-relic.* A force-magic guild has worked out that the Overburden runs on a live tapped seam of Dynus force, the same element the whole Mines were built to take, and wants the engine's feed-mechanism intact for study. They will fund an expedition to reach the tapped face — and they would much rather the engine were left running until they arrive, which puts them squarely against the roadwardens who want it dead yesterday.
 
-*The deeper order.* A salvager who has watched the engine for a season swears its dig has changed direction, that it is no longer widening the old face but driving toward something specific deeper in, as though the last order had a second clause no one alive ever heard. Whether the Overburden is finishing a task the Mines were destroyed before completing, and what the dwarves were really crushing down to find, is the question — and the seam it was mining was a Dynus seam, which is not a thing anyone should want an unattended engine to reach the bottom of.
+*The deeper order.* A salvager who has watched the engine for a season swears its dig has changed direction, that it is no longer widening the old face but driving toward something specific deeper in. He thinks it has a second order that no one alive has heard. It has only the one, to follow the seam, and the seam turns downward there and gets thicker. Nobody should want an unattended engine to reach the thickest part of it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
 WHAT IT IS / CANON. The CR9 RUINS-biome CONSTRUCT, role BRUTE — a dwarven force-engine still executing its last extraction order in the Implosion Mines (ruins id 2266: "ruins of a dwarven civilization that mined a Dynus seam by FORCE rather than pick, until it collapsed"). Fills the THIN construct niche (method: ruin-guardians / bound war-machines). It is a machine, never alive — no strand, deliberately distinct from the fused dead of the same site.
 
-REASON IT EXISTS HERE. Built directly on the canon of 2266 (force-mining a Dynus seam, the collapse). Extended one step without contradiction: the engine that drove the force-mining survived the collapse it caused and never received a stop-order, so it grinds on, widening the crater a stride a year — the live GM lever (a slow geological disaster with an off-switch nobody has). "Dynus" used as the force-element of the seam, consistent with creature-heftbound.md (same site: "loose Dynus force", "the Dynus seam tore").
+REASON IT EXISTS HERE. Built directly on the canon of 2266 (force-mining a Dynus seam, the collapse). Extended one step without contradiction: the engine that drove the force-mining survived the collapse and never received a stop-order, so it grinds on, widening the crater a stride a year — the live GM lever (a slow geological disaster with an off-switch nobody has). "Dynus" used as the force-element of the seam, consistent with creature-heftbound.md (same site: "loose Dynus force", "the Dynus seam tore").
 
 DEDUP / WHAT IT IS NOT (in-body §"Not one of the fused dead", placed LATE to scramble order):
-- vs creature-heftbound (the force/Implosion bound-haunt at the SAME site, id 2266, attunedTo magic-force): heftbound = the DEAD the breach fused with force (a bound-haunt, has a tangled strand, grieves); the Overburden = the MACHINE that caused the breach (a construct, never lived, no strand, does not grieve). Explicit contrast in prose. FOOD-WEB tie authored: the Overburden's first runaway press is what tore the seam that fused the Heftbound — the two share the crater. (One-direction prose link only; no edge authored to heftbound.)
+- vs creature-heftbound (the force/Implosion bound-haunt at the SAME site, id 2266, attunedTo magic-force): heftbound = miners who died in the breach with force lodged in them; the Overburden = a MACHINE that was working the seam when it failed (a construct, never lived). It did not cause the breach. Centuries of overdrawing the seam did (see implosion-mines). The two share the crater. (One-direction prose link only; no edge authored to heftbound.)
 - Distinct from the elemental-knight (the only previously-developed construct) by being a single-purpose industrial relic, not a war-construct.
 
 RESOLUTION BEAT = NONE of the four banned beats. The resolution is a PUZZLE/COMMAND-WORD lever (recover and speak the lost dwarven stand-down cant, OR sever it from the Dynus force-seam — both costly), surfaced in §"Standing it down" and seeded in hooks 1 and 2. It is faintly (i)-adjacent (fighting it is futile) but the point is the off-switch, not self-renewal, so it is not the banned (i) beat. NO death-residue section — when stopped it is just "a cold forged hulk," stated in one clause (residue cap spent on the Pallrook).

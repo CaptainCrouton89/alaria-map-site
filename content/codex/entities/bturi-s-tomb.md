@@ -15,4 +15,4 @@ review:
   action: keep
   notes: "Stub (88 chars). Tomb in southern islands. Needs expansion."
 ---
-Dungeon tomb of a lich king, filled with a lot of treasure. Bturi was a master of flesh.
+Dungeon tomb of a lich king, filled with a lot of treasure. Bturi was a master of flesh. He is dead now, but the guards he shaped out of human bodies still follow the last orders he gave them. The tomb is one of the four sites described under Sunshine Meadows.

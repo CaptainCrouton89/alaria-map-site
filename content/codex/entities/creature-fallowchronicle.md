@@ -31,15 +31,13 @@ Herders who run half-feral stock cull the same way. They spook the herd into a m
 
 ### Grazing near the registries
 
-The herds stay close to where the old outposts stood. They crop the long grass over the lesser ruins, where pale, paper-eating dustkeeps nest in the rotting archives. They also graze the approaches to the Indenture, a great registry-hall that has woken into a mind of its own and still keeps its rolls. It enrolls anything that steps onto its grounds, and the fallowchronicle, bred to be counted, does not resist.
-
-An enrolled animal looks the same as it did before, but it walks the same line each dawn. A drover who counts his stock twice will find names listed against those animals that he never gave them.
+The herds stay close to where the old outposts stood. They crop the long grass over the lesser ruins, where pale, paper-eating dustkeeps nest in the rotting archives. Some of them still walk into what is left of the numbered pens at the hour the count used to be called. They will also come to the call itself. A herd can't tell a warden's voice from anybody else's, so a person who knows the old words can muster stock that isn't theirs.
 
 ### Hooks
 
 *The thinned herd.* The fallowchronicles along one trade road have grown scarce and skittish. The herders blame wolves, but the kills are too clean and too few for a pack. Something is taking one beast from each muster, the way a person culls. The party has to find out what has learned the drill, and whether hunger is its only reason.
 
-*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the way out, a few of the animals stray onto the hall's grounds and stay behind. On the return leg they rejoin the herd and the count comes right, but the drover's roll now gives them names nobody chose. Every time they are driven away from the hall, they are back inside its old boundary wall within the hour. To get them clear, the party has to copy the particulars of each animal from the intake-roll onto a release and get it stamped at the desk in the intake hall where they were entered. Anyone who follows the animals past the wall is enrolled too.
+*Counted twice.* A drover hires the party to move a herd past a ruined registry outpost to better grazing and back. On the return leg somebody in the ruin starts calling the count. The whole herd turns off the road, files into the broken pens, and will not be driven out while the voice goes on. Two other herds are already standing there.
 
 <!-- author-notes -->
 GM answers / authoring record:
@@ -51,14 +49,13 @@ ETYMOLOGY (in-world, stated in body). The breed-line was the stockbook entry "Fa
 EXPORT THREAD (required — every B6 creature threads to Zylogmus as source). Bred as numbered stock in a Zylogmus-style registry outpost; loosed feral when the outpost died and its books went the way labyrinth records go. Carried by the single originatedIn edge + the "books went wherever the labyrinth's records go" line.
 
 CROSS-LINKS (intra-batch, in prose, un-slugged to keep prose clean):
-- B5 The Indenture — "the great woken registry-hall that still keeps its rolls": herds graze its approaches and strays get ENROLLED (drawn to walk a line, names appear against them, can't be driven off, discharge needed to free them). This is the creepy B2↔B5 link the roadmap specifies, and it seeds the second hook (which previews the Indenture's no-discharge-clause mechanic without resolving it here).
 - B1 Dustkeep — "the pale paper-eaters that nest in the rotting archives" of the same lesser outpost-ruins the herds graze around. Same outpost-ruins host both; named generically.
 
-BANNED-BEAT / RESIDUE CHECK. NO residue section (minor prey; an ordinary carcass — predators eat it; nothing findable or mechanically distinct left behind). Resolution is PURE ECOLOGY, not a banned beat: it feeds predators, and herders manage it by culling the predictable muster the same way the cats exploit it. No respawn (i), no disgorge (ii), no rescue-clock (iii) as the creature's own beat, no corpse-seeds-next (iv). (The second hook touches an enrollment-rescue situation, but that is the Indenture's mechanic surfaced as a cross-link hook, not this creature's resolution beat.)
+BANNED-BEAT / RESIDUE CHECK. NO residue section (minor prey; an ordinary carcass — predators eat it; nothing findable or mechanically distinct left behind). Resolution is PURE ECOLOGY, not a banned beat: it feeds predators, and herders manage it by culling the predictable muster the same way the cats exploit it. No respawn (i), no disgorge (ii), no rescue-clock (iii) as the creature's own beat, no corpse-seeds-next (iv).
 
-ANTI-CONVERGENCE vs B1 / the rest. Dustkeep (B1) was headerless footnote prose; this opens definitionally then runs two named sections in an unusual order — the defense (### The muster) BEFORE the predation (### What hunts it) — with the closer landing on the Indenture-enrollment cross-link rather than on a tidy ecology wrap. No rule-of-three, no "not undead" boilerplate (it is plainly a mundane bred animal — the body says so by treating it entirely as livestock; no record-magic register touched), deliberate burstiness (short clipped lines in the muster description against the longer predation paragraph).
+ANTI-CONVERGENCE vs B1 / the rest. Dustkeep (B1) was headerless footnote prose; this opens definitionally then runs two named sections in an unusual order — the defense (### The muster) BEFORE the predation (### What hunts it) — with the closer landing on the old call, which anybody can use, rather than on a tidy ecology wrap. No rule-of-three, no "not undead" boilerplate (it is plainly a mundane bred animal — the body says so by treating it entirely as livestock; no record-magic register touched), deliberate burstiness (short clipped lines in the muster description against the longer predation paragraph).
 
-DEDUP / "WHAT IT IS NOT." No near-neighbor to retire: it is an ordinary beast, not a record-spirit. It does nothing to writing as writing — it cannot be enrolled BY ITSELF into anything; the enrollment in the last paragraph is done TO it by the Indenture (B5), it is not a power of the fallowchronicle. Distinct from every record-horror in the batch (Scriveon/Foxing/Indenture) on exactly that axis: it is the thing records happen to, not a thing that does records. Kept off any name-death / spirit-strand register entirely.
+DEDUP / "WHAT IT IS NOT." No near-neighbor to retire: it is an ordinary beast, not a record-spirit. It does nothing to writing as writing — it was bred to be counted and has no power over records. Distinct from the batch's record-horrors (Scriveon and The Foxing) on exactly that axis: it is the thing records happen to, not a thing that does records. Kept off any name-death / spirit-strand register entirely.
 
 EDGE. One outward edge (minor weight needs ≥1): culture/originatedIn → region-zylogmus-eternus (verified present; entityType region; used by sibling Zylogmus fauna incl. dustkeep). Reverse computes; region file not edited. No daemon edge (no daemon involved — honors no-new-daemon + daemon-lineage defer).
 
@@ -68,15 +65,16 @@ NAME. "Fallowchronicle" — fallow (coat + standing stock) + -chronicle (head pe
 
 STATBLOCK. fallowchronicle-dnd5e, CR 4 (PB +2, XP 1100). Large beast, unaligned. SRD analog: a giant-elk/aurochs-class charger reflavored to a bred registry-herd grazer. Hand-verified vs README: AC 13 natural; HP 51 = 6d10+18 (avg 6·5.5=33 +18 = 51 ✓; flat 18 = conMod(+3)·6 ✓); skills perception 3 = wis(+1)+PB2 ✓; passivePerception 13 = 10+3 ✓; Gore +6 = str(+4)+PB2 ✓, 13 (2d8+4) = 9+4 ✓; Stamping Hooves +6, 11 (2d6+4) = 7+4 ✓; Charge extra 7 (2d6) = 7 ✓, DC 14 Str save = 8+PB2+str4 ✓. No casting, no spell DC. Roadmap had written the Charge extra as "+9 (2d6)" — corrected to 7 (2d6), the true 2d6 average, per the by-hand re-verify instruction. Statlint target 0 on fallowchronicle-dnd5e.
 
-PROSE PASS. The body now names Zylogmus Eternus, the dustkeep and the Indenture outright, still without links, because a reader could not tell what "the labyrinth", "the pale paper-eaters" and "the great woken registry-hall" were. The grazing paragraph is now its own section. No facts changed.
+PROSE PASS. The body now names Zylogmus Eternus and the dustkeep outright, still without links, because a reader could not tell what "the labyrinth" and "the pale paper-eaters" were. The grazing paragraph is now its own section. No facts changed.
 
-FACT CHANGED. The Indenture enrolls whatever enters its grounds, so the hook now says how the herd was enrolled and warns that people are caught the same way (creature-the-indenture).
-Enrolled animals that are driven off are back on the grounds within the hour, as enrolled people are.
+Possible answer: who is calling the count in "Counted twice"?
 
-The release in "Counted twice" follows the rule in the notes of creature-the-indenture. One release can list all the animals, and the party's own papers go last.
+A stock-thief. He found the outpost's stockbook, which has the words of the count in it, and he gathers other people's herds in the pens to sell.
 
 Possible answers: what is culling the herd in "The thinned herd"?
 
 A ruin-cat has learned to take the last animal to turn. She is well fed. She startles the herd into a muster to teach her half-grown cubs, and takes one animal each time. There are paw marks of two sizes under each carcass.
 
 A herder kills one animal at each muster and leaves it to be found. He wants drovers to be frightened off the road so that he can keep the grazing for his own herd. Each carcass has a knife cut across the hock, and he is the one who blames wolves loudest.
+
+The stock-thief from "Counted twice" is culling one beast at each muster, for meat.

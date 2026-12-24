@@ -27,7 +27,7 @@ Cause asserted as canon per design-elemental-system.md §9 cause #4 (a convergen
 
 DISTINCT FROM THE BLIGHT (hard guardrail, era-lost-ages.md:30–36 + author-notes:55, LOCKED): the Blight (~12,000 BSD) poisoned the Ezz a working draws on (substrate contamination, lethal). The OY eroded Ezz-COHERENCE (the identity layer) and did NOT kill. Different layer, mechanism, element, and date. Para 2 states the contrast explicitly without using "Ezz contamination"/"poisoned the Ezz" vocabulary for the OY and without suggesting the OY caused or confirmed the Blight. era-lost-ages.md:32 "no account survived to confirm it" preserved (the modern OY reading does NOT retroactively confirm the Blight's cause).
 
-NOT cold, NOT shadow/darkness (guardrails): the OY is not a cold event (do not rhyme with creature-the-cold-that-hungers' "absence that consumes warmth") and uses no darkness imagery (that is the preceding Dark Night, a Vulus/shadowrift event). The legacy trace is coherence-instability, not cold-pooling and not shadow.
+NOT cold, NOT shadow/darkness (guardrails): the OY is not a cold event (do not rhyme with creature-the-cold-that-hungers' "absence that consumes warmth") and uses no darkness imagery (that is the preceding Dark Night, a Shadowrift caused by Nydus). The legacy trace is coherence-instability, not cold-pooling and not shadow.
 
 No vindication leak: the era understood nothing; no in-world observer survived to name the cause; only the modern Kethic frame names it, and the entry says so directly. Scholar-attribution OFF — no eyewitness/specialist blockquotes; the one inset is an unattributed codex-voice scene image (§9.2 legacy illustration), per the inset convention and mirroring event-frost-fall.md's grain-pit inset.
 

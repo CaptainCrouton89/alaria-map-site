@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: lurker
+statblocks:
+  - { id: pelera-dnd5e-standard, system: dnd5e, label: "Standard", cr: 13 }
 ---
 A dark emerald dragon who claims The Glog forest and surrounding territory as her domain. Unlike Kanzekill, more than 1,200 miles to the west, who barely acknowledges the surface kingdoms in her obsessive hunt for Mountainveil, Pelera actively cultivates her reputation. She rules through fear and mystery, making the forest itself feel like her without ever needing to destroy a settlement. Every shadow might contain her. Every silence might be her approach. She is the Glog's apex predator, and she ensures no one forgets it.
 
@@ -57,16 +60,16 @@ Communication with Pelera is possible, though difficult. She speaks when she cho
 ### The Dragon and the Mermaids
 An interesting dynamic exists between Pelera's territory and the Shasalassere mermaids to the south. The mermaids have colonized underground waterways that extend north into The Glog, but they don't seem to have spread into Pelera's core territory. Whether the dragon actively prevents this, whether something about Shimmer Lake is hostile to them, or whether they simply haven't expanded that far yet remains unclear.
 
-Some scholars theorize that Pelera's Dark attunement creates conditions the mermaids avoid—that her shadow-magic contaminates the water in ways that cold-adapted, vibration-hunting predators find uncomfortable. If true, Pelera's presence might be inadvertently protecting the region from a threat worse than herself.
+One possibility is that Pelera's Dark attunement creates conditions the mermaids avoid—that her shadow-magic contaminates the water in ways that cold-adapted, vibration-hunting predators find uncomfortable. No one has proven it. If true, Pelera's presence might be inadvertently protecting the region from a threat worse than herself.
 
 ### Hooks
-**The Missing Loggers**: A logging operation has gone silent, all hands, no bodies, no signs of violence. The pattern doesn't match Pelera's usual approach, which suggests either something else is responsible or the dragon has changed her methods. Either possibility is concerning.
+The Missing Loggers: A logging operation has gone silent, all hands, no bodies, no signs of violence. The pattern doesn't match Pelera's usual approach, which suggests either something else is responsible or the dragon has changed her methods. Either possibility is concerning.
 
-**The Compact's Request**: The Rosensaw Compact wants to negotiate directly with Pelera and set formal, binding terms for safe passage through her territory, rather than the open-ended tribute they pay now. They need someone to carry the offer to the dragon and, ideally, bring back a response. The pay is excellent because the odds are poor.
+The Compact's Request: The Rosensaw Compact wants to negotiate directly with Pelera and set formal, binding terms for safe passage through her territory, rather than the open-ended tribute they pay now. They need someone to carry the offer to the dragon and, ideally, bring back a response. The pay is excellent because the odds are poor.
 
-**The Shimmer Vision**: A merchant claims the lake showed him something, a vision of an object buried in the deep forest, something valuable enough to be worth any risk. He's assembling an expedition and needs people willing to enter Pelera's territory. The dragon's response to uninvited treasure hunters is well established. The merchant believes his vision makes him special. He's probably wrong.
+The Shimmer Vision: A merchant claims the lake showed him something, a vision of an object buried in the deep forest, something valuable enough to be worth any risk. He's assembling an expedition and needs people willing to enter Pelera's territory. The dragon's response to uninvited treasure hunters is well established. The merchant believes his vision makes him special. He's probably wrong.
 
-**Pelera's Question**: A survivor of a Pelera encounter reports that the dragon asked her something: "Where is the door that wasn't there?" The question makes no sense, but Pelera seemed genuinely interested in an answer. Scholars want to know what the question means. Finding out might require asking the dragon directly.
+Pelera's Question: A survivor of a Pelera encounter reports that the dragon asked her something: "Where is the door that wasn't there?" The question makes no sense, but Pelera seemed genuinely interested in an answer. Scholars want to know what the question means. Finding out might require asking the dragon directly.
 
 <!-- author-notes -->
 - Kanzekill's lair is about 1,270 miles west of Shimmer Lake. This page used to put her to the south.

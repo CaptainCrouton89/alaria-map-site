@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: controller
+statblocks:
+  - { id: oboros-the-cunning-dnd5e-standard, system: dnd5e, label: "Standard", cr: 17 }
 ---
 A Water dragon who collects debts the way other dragons collect gold.
 
@@ -33,46 +36,46 @@ When he moves through water, he doesn't displace it. He becomes part of its flow
 ### The Cunning
 Oboros earned his epithet through centuries of demonstrated intelligence:
 
-**The Vetralian Treaty**: When triton forces attempted to claim the central Pindolins, Oboros negotiated instead of fighting. The agreement grants Vetral theoretical sovereignty in exchange for Oboros having actual control. Tritons claim territory on their maps. Oboros does whatever he wants. Both consider it victory.
+The Vetralian Treaty: When triton forces attempted to claim the central Pindolins, Oboros negotiated instead of fighting. The agreement grants Vetral theoretical sovereignty in exchange for Oboros having actual control. Tritons claim territory on their maps. Oboros does whatever he wants. Both consider it victory.
 
-**The Elebria Arrangement**: The lava dragon had held the volcanic south for about a century when Oboros arrived, and conflict seemed inevitable. Oboros proposed a gift exchange ritual that established non-aggression without formal treaty. Elebria accepted without fully understanding she'd agreed to anything. They haven't fought since.
+The Elebria Arrangement: The lava dragon had held the volcanic south for about a century when Oboros arrived, and conflict seemed inevitable. Oboros proposed a gift exchange ritual that established non-aggression without formal treaty. Elebria accepted without fully understanding she'd agreed to anything. They haven't fought since.
 
-**The Information Network**: Oboros maintains contacts among sailors, fishermen, and smugglers throughout the Dragon's Spine Coast. He trades trivial favors for news, assembling a picture of mainland affairs that most rulers would envy. He knows events sometimes before they happen.
+The Information Network: Oboros maintains contacts among sailors, fishermen, and smugglers throughout the Dragon's Spine Coast. He trades trivial favors for news, assembling a picture of mainland affairs that most rulers would envy. He knows events sometimes before they happen.
 
 ### The Lair
 A flooded volcanic caldera in the central Pindolins, a perfect circle of sheer cliffs surrounding a deep, dark lake connected to the ocean through underwater tunnels. The Water leyline runs through its heart.
 
 The lake looks empty from above. It isn't.
 
-**The Receiving Chamber**: A partially flooded cavern where Oboros conducts business. Air pockets allow breathing; ledges allow standing; the space is designed to make visitors feel precisely as small and vulnerable as they are.
+The Receiving Chamber: A partially flooded cavern where Oboros conducts business. Air pockets allow breathing; ledges allow standing; the space is designed to make visitors feel precisely as small and vulnerable as they are.
 
-**The Current Paths**: Tunnels connecting the caldera to dozens of locations throughout the central islands. Oboros can travel miles in minutes, emerging anywhere without warning.
+The Current Paths: Tunnels connecting the caldera to dozens of locations throughout the central islands. Oboros can travel miles in minutes, emerging anywhere without warning.
 
-**The Depths**: The lowest chambers, where he keeps things he values. No air-breather has seen these and reported back.
+The Depths: The lowest chambers, where he keeps things he values. No air-breather has seen these and reported back.
 
 ### Bargaining With Oboros
 Anyone can bargain with him. He encourages it.
 
 The problem is the terms.
 
-**What he offers**: Safe passage through central Pindolin waters. Information about the archipelago. Access to Water leyline enhancement for mages. Recovery of sunken cargo, vessels, or persons. Destruction of your enemies if they're in his waters.
+What he offers: Safe passage through central Pindolin waters. Information about the archipelago. Access to Water leyline enhancement for mages. Recovery of sunken cargo, vessels, or persons. Destruction of your enemies if they're in his waters.
 
-**What he wants**: Unspecified future services (his favorite). Information about mainland politics. Objects of curiosity. Occasionally, specific targets delivered alive.
+What he wants: Unspecified future services (his favorite). Information about mainland politics. Objects of curiosity. Occasionally, specific targets delivered alive.
 
-**The trap**: Oboros phrases requests as options, terms as suggestions. He never demands. He presents alternatives that all lead to the outcome he wanted. Negotiating feels collaborative until you realize you've agreed to exactly what he intended.
+The trap: Oboros phrases requests as options, terms as suggestions. He never demands. He presents alternatives that all lead to the outcome he wanted. Negotiating feels collaborative until you realize you've agreed to exactly what he intended.
 
 ### Combat
 Oboros avoids direct combat, not because he can't win but because it's wasteful and unpredictable.
 
 When unavoidable:
 
-**Water control**: In his territory, he commands currents. Whirlpools, reversed tides, focused pressure capable of crushing ships or shattering bone.
+Water control: In his territory, he commands currents. Whirlpools, reversed tides, focused pressure capable of crushing ships or shattering bone.
 
-**Depth advantage**: He drags opponents down. Water pressure does his killing.
+Depth advantage: He drags opponents down. Water pressure does his killing.
 
-**The leyline**: Near convergences, his power amplifies dramatically. Ships have simply vanished, compressed into wreckage, crews dissolved into sea.
+The leyline: Near convergences, his power amplifies dramatically. Ships have simply vanished, compressed into wreckage, crews dissolved into sea.
 
-**Escape**: His current paths allow exit faster than any pursuit. He's never needed to flee. The option exists.
+Escape: His current paths allow exit faster than any pursuit. He's never needed to flee. The option exists.
 
 ### What He Knows
 About four centuries in the Pindolins and centuries before that elsewhere:
@@ -87,13 +90,13 @@ About four centuries in the Pindolins and centuries before that elsewhere:
 This information is available. For a price. The price is always reasonable at first.
 
 ### Hooks
-- **The Debt Called In**: Someone the party cares about owes Oboros a favor from decades ago, or their ancestor did. The dragon has surfaced to collect. The terms of the original agreement were vague enough to demand almost anything.
+- The Debt Called In: Someone the party cares about owes Oboros a favor from decades ago, or their ancestor did. The dragon has surfaced to collect. The terms of the original agreement were vague enough to demand almost anything.
 
-- **The Treaty Breach**: Vetral claims Oboros has violated their agreement. Triton forces are mobilizing. Oboros insists he's done nothing wrong, technically true, but tritons don't care about technicalities. War would destabilize the entire region.
+- The Treaty Breach: Vetral claims Oboros has violated their agreement. Triton forces are mobilizing. Oboros insists he's done nothing wrong, technically true, but tritons don't care about technicalities. War would destabilize the entire region.
 
-- **The Information Broker**: Oboros knows something critical: the location of a sunken artifact, the truth about a historical mystery, the plans of a major power. He'll share it. The price is a favor, details unspecified, to be collected at his discretion.
+- The Information Broker: Oboros knows something critical: the location of a sunken artifact, the truth about a historical mystery, the plans of a major power. He'll share it. The price is a favor, details unspecified, to be collected at his discretion.
 
-- **The Succession**: Rumors suggest Oboros is preparing for something: gathering specific debts, moving assets, making arrangements. Dragons don't die of old age, but they do plan. What is he preparing for?
+- The Succession: Rumors suggest Oboros is preparing for something: gathering specific debts, moving assets, making arrangements. Dragons don't die of old age, but they do plan. What is he preparing for?
 
 <!-- author-notes -->
 - Oboros came to the Pindolins about four centuries ago, a century after Elebria. The rescue date moved from 2847 SD to 3288 SD to match.

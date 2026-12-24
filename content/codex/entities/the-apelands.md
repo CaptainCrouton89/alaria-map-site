@@ -20,6 +20,6 @@ No one has successfully studied them. Expeditions that enter the Apelands either
 - They appear to have some form of social hierarchy, though the specifics are unclear
 - They occasionally venture south into Seyiy and Bloodwood, causing devastation
 
-Why apes of this size evolved here—whether natural adaptation or magical intervention—remains unknown. Some scholars note that the Anchor Trees are particularly numerous in and around the Apelands.
+Why apes of this size evolved here—whether natural adaptation or magical intervention—remains unknown. The Anchor Trees are particularly numerous in and around the Apelands.
 
 ---

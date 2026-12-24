@@ -11,6 +11,9 @@ relations:
 review:
   aiWritten: false
   action: keep
+role: controller
+statblocks:
+  - { id: faeries-dnd5e-standard, system: dnd5e, label: "Standard", cr: 0.25 }
 ---
 Faeries are beings of light, children of Aurus the White Sun. They are native to the floating isles of the Astral Plane, where his radiance never sets, and they are made of that light rather than of any current of the Material world below.
 

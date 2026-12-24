@@ -27,9 +27,9 @@ traits:
   - name: "Bound to the Wrong"
     text: "The grudgefast can't willingly move more than 120 feet from the locus of its wrong. If the structure it haunts is substantially destroyed while the grudgefast still lives, it is not destroyed — it is unbound, loses this limit, and thereafter fixes on whoever broke its place."
   - name: "One With the Ruin"
-    text: "While within its ruin, the grudgefast can move through stone, it knows the location of anything in contact with the stone (reflected in its tremorsense), and it can make the floor and walls difficult terrain for any creature it chooses."
+    text: "While within its ruin, the grudgefast can move through stone, it knows the location of anything within 60 feet that is in contact with the stone (this is its tremorsense), and it can make the floor and walls difficult terrain for any creature it chooses."
   - name: "The Grievance Remembers"
-    text: "The grudgefast is not a revenant and not undead. The one it belonged to crossed and ended long ago; what remains is the wrong itself, worn into the place. It can't be reasoned with, turned, or satisfied by vengeance, and force alone won't lay it — only the wrong being answered."
+    text: "The grudgefast is not a revenant and not undead. The people who were wronged left the world long ago, and what remains is the wrong itself, worn into the place. It can't be reasoned with, turned, or satisfied by vengeance. It is destroyed if it drops to 0 hit points, or at once and without a fight if the wrong is put right."
 actions:
   - name: "Multiattack"
     text: "The grudgefast makes two Slamming Stone attacks, or one Slamming Stone and uses Relive the Wrong."
@@ -41,4 +41,4 @@ actions:
     text: "Masonry within 20 feet heaves up and grasps. Each creature in that area must succeed on a DC 16 Dexterity saving throw or take 10 (3d6) bludgeoning damage and be restrained by grasping stone (escape DC 16)."
 bonusActions:
   - name: "Name the Wrongdoer"
-    text: "The grudgefast fixes on one creature it can see and calls that creature's own name as the wrongdoer. The target must succeed on a DC 16 Wisdom saving throw or, until it leaves the ruin, have disadvantage on saving throws against the grudgefast and take 7 (2d6) psychic damage at the start of each of its turns."
+    text: "The grudgefast fixes on one creature it can see and calls that creature's own name as the wrongdoer. The target must succeed on a DC 16 Wisdom saving throw or, until it is outside the ruin and more than 120 feet from the grudgefast, have disadvantage on saving throws against the grudgefast and take 7 (2d6) psychic damage at the start of each of its turns. The effect also ends if the grudgefast is destroyed or laid to rest, or if it names another creature."

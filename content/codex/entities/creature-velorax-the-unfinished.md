@@ -11,6 +11,9 @@ relations:
 review:
   aiWritten: false
   action: keep
+role: controller
+statblocks:
+  - { id: velorax-the-unfinished-dnd5e-standard, system: dnd5e, label: "Standard", cr: 9 }
 ---
 A young dragon frozen above the ruins of Elderran, caught in the moment of the Apparatus of Severance's activation. She has been suspended in a state of magical unraveling for centuries: conscious, aware, and slowly going mad.
 
@@ -26,10 +29,10 @@ From a distance, Velorax appears frozen in flight above Elderran's central spire
 
 Closer inspection reveals the horror. Distinct bands of energy spiral around and through her body, each trying to separate from the others:
 
-- **Elemental fire** streams from her throat in frozen ribbons, looping back on itself
-- **Arcane formulae** manifest as glowing sigils that drift across her scales, constantly rearranging
-- **Temporal energy** creates afterimages: dozens of Veloraxes overlapping, each a fraction of a second apart
-- **Something else**: a dark, thrumming power that may be divine, may be draconic essence, may be something the mage-kings never anticipated
+- Elemental fire streams from her throat in frozen ribbons, looping back on itself
+- Arcane formulae manifest as glowing sigils that drift across her scales, constantly rearranging
+- Temporal energy creates afterimages: dozens of Veloraxes overlapping, each a fraction of a second apart
+- Something else: a dark, thrumming power that may be divine, may be draconic essence, may be something the mage-kings never anticipated
 
 She is being pulled apart and has been for centuries. The process is perhaps one percent complete.
 
@@ -43,13 +46,13 @@ Those who enter the time-dilation zone around Elderran report hearing her voice,
 ### What Freeing Her Might Mean
 The Apparatus has been slowly separating Velorax's component magics for centuries. If she were freed, if the temporal prison were broken, several outcomes are possible:
 
-**Reunification**: Her magics snap back together. She emerges whole, if changed. Possibly grateful. Possibly vengeful. Certainly traumatized by centuries of conscious dissolution.
+Reunification: Her magics snap back together. She emerges whole, if changed. Possibly grateful. Possibly vengeful. Certainly traumatized by centuries of conscious dissolution.
 
-**Completion**: Without the temporal stasis, the separation completes instantly. Velorax ceases to exist as a coherent being. Her component magics scatter into the fragments the Apparatus's scheme predicted: a mindless elemental, a churn of the power it labeled arcane, an echo of what it called divine, and whatever that dark power was.
+Completion: Without the temporal stasis, the separation completes instantly. Velorax ceases to exist as a coherent being. Her component magics scatter into the fragments the Apparatus's scheme predicted: a mindless elemental, a churn of the power it labeled arcane, an echo of what it called divine, and whatever that dark power was.
 
-**Transformation**: The partial separation has created something new. Velorax emerges as neither dragon nor elemental nor anything that has existed before. A new category of being, born from magical trauma.
+Transformation: The partial separation has created something new. Velorax emerges as neither dragon nor elemental nor anything that has existed before. A new category of being, born from magical trauma.
 
-**Explosion**: The energies held in tension are released all at once. The resulting detonation would make the original Unraveling look like a candle flame.
+Explosion: The energies held in tension are released all at once. The resulting detonation would make the original Unraveling look like a candle flame.
 
 ### Adventure Hooks
 - A dragon cult believes Velorax is their god in chrysalis, transforming into something greater. They want to accelerate the process.

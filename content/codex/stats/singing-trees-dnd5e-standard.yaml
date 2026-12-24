@@ -1,0 +1,37 @@
+id: singing-trees-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Singing Tree"
+subtitle: "Huge plant, neutral"
+defense:
+  ac: 13
+  acSource: "natural armor"
+  hp: 95
+  hitDice: "10d12 + 30"
+  speed: { walk: 0 }
+abilities: { str: 19, dex: 6, con: 17, int: 12, wis: 14, cha: 16 }
+skills: { performance: 7 }
+damageVulnerabilities:
+  - "fire"
+damageResistances:
+  - "bludgeoning, piercing"
+conditionImmunities:
+  - "deafened"
+  - "prone"
+senses: { blindsight: 60, passivePerception: 12 }
+languages: ["the languages known by the creatures that grew it"]
+cr: 3
+traits:
+  - name: "False Appearance"
+    text: "While the tree is silent and its branches are still, it is indistinguishable from an ordinary tree."
+  - name: "Song of the Dead"
+    text: "A tree that grew from a body knows everything that creature knew before it died and sings of all it saw. A creature that listens for 10 minutes without interrupting can ask one question about that dead creature's life, and the GM answers truthfully through the song. Plugging one's ears defeats the Lullaby and also defeats the listening."
+actions:
+  - name: "Multiattack"
+    text: "The tree uses its Lullaby, if available, and makes two branch attacks."
+  - name: "Branch"
+    text: "*Melee Weapon Attack:* +6 to hit, reach 15 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage."
+  - name: "Lullaby (Recharge 5–6)"
+    text: "The tree sings. Each creature within 120 feet that can hear it must succeed on a DC 13 Wisdom saving throw or fall unconscious for 1 minute. A sleeper wakes if it takes damage or another creature uses an action to shake it awake. A creature that succeeds is immune to this tree's Lullaby for 24 hours. Creatures that don't sleep are unaffected."
+  - name: "Seedfall"
+    text: "The tree drops seeds onto one unconscious creature within 15 feet. The seeds root at once: the creature takes 7 (2d6) piercing damage and is seeded. A seeded creature's hit point maximum is reduced by 7 (2d6) at each dawn until a creature uses an action to dig the roots out or a *lesser restoration* is cast on it. A seeded creature whose hit point maximum is reduced to 0 dies. A seeded creature that dies sprouts a new singing tree within a month."

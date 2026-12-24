@@ -29,19 +29,19 @@ conditionImmunities:
   - "prone"
   - "restrained"
 senses: { darkvision: 60, passivePerception: 15 }
-languages: ["understands the forge-cant of the Vyko but speaks only in the clangor of work that is not happening"]
+languages: ["understands the forge-cant of the Vyko but makes only the noise of hammering"]
 cr: 7
 traits:
   - name: "Incorporeal Movement"
     text: "The Forgewraith can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
   - name: "Bound to the Floor"
-    text: "The Forgewraith is the heat and the habit of an age of labor settled into the foundry floor, not a soul held against its will, and it cannot leave the foundry it haunts. Forced out by magic, it is drawn back to the floor at the end of its next turn. It re-enacts the smith-work the Vyko abandoned and resents anything that fouls that work — it turns first on the corruption of the Drossbloom and on intruders who disturb the line."
+    text: "The Forgewraith cannot leave the foundry floor it haunts. If it is forced out by magic, it returns to the floor at the end of its next turn. If it is reduced to 0 hit points, it re-forms there after 24 hours unless its work stations have been broken up. It is not undead, and effects that turn, rebuke or command undead do nothing to it. It attacks a Drossbloom, or anyone damaging the machinery, before any other target."
 actions:
   - name: "Multiattack"
     text: "The Forgewraith makes two Searing Touch attacks."
   - name: "Searing Touch"
     text: "*Melee Weapon Attack:* +6 to hit, reach 5 ft., one target. *Hit:* 12 (2d8 + 3) fire damage, and the target can't regain hit points until the start of the Forgewraith's next turn as the heat seals it."
   - name: "Compel the Work (Recharge 5–6)"
-    text: "The Forgewraith presses its phantom quota onto the living. Each creature of its choice within 30 feet that can see it must succeed on a DC 14 Wisdom saving throw or be compelled to mime the abandoned smith-labor — on each of its turns it must move to and work the nearest station or machinery and can take no other action. A compelled creature repeats the save at the end of each of its turns, ending the effect on a success. The effect also ends if the creature takes any damage."
+    text: "The Forgewraith presses its phantom quota onto the living. Each creature of its choice within 30 feet that can see it must succeed on a DC 14 Wisdom saving throw or be compelled to mime the abandoned smith-labor — on each of its turns it must move to and work the nearest station or machinery and can take no other action. A compelled creature repeats the save at the end of each of its turns, ending the effect on a success. A creature that has been compelled for 1 minute stops repeating the save and works until it is freed. The effect ends at once if the creature takes any damage or is carried off the floor."
   - name: "Smother the Floor"
     text: "The Forgewraith stirs the dead forge's smoke into a 20-foot-radius sphere centered on a point it can see within 60 feet. The area is heavily obscured and lightly damaging — a creature that starts its turn in it takes 5 (1d10) fire damage. The smoke lasts until the start of the Forgewraith's next turn."

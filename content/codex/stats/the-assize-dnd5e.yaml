@@ -2,7 +2,7 @@ id: the-assize-dnd5e
 system: dnd5e
 variant: standard
 label: "The Assize"
-subtitle: "Medium undead (bound spirit), lawful evil"
+subtitle: "Medium aberration (bound spirit), lawful neutral"
 defense:
   ac: 18
   acSource: "spectral robes of office"
@@ -24,26 +24,28 @@ conditionImmunities:
   - "paralyzed"
   - "poisoned"
 senses: { darkvision: 120, passivePerception: 19 }
-languages: ["Common", "Old Tolarian"]
+languages: ["Common", "Deoric", "Old Tolarian"]
 cr: 14
 traits:
   - name: "Legendary Resistance (3/Day)"
     text: "If the Assize fails a saving throw, it can choose to succeed instead."
   - name: "Unadjourned"
-    text: "The Assize is held in the world by an office that was never discharged, not by a remembered name. It reads as undead, but a successful turning only staggers it (stunned until the end of its next turn); nothing that turns, rebukes, or lays the undead to rest can end it while its bench stands and its mandate is unfulfilled. Only revoking the office (see *When the bench is broken*) closes its docket for good."
-  - name: "Aura of Jurisdiction"
-    text: "While within 60 feet of its bench, the Assize knows the exact location of any creature that has entered its court, even through walls, and any such creature has disadvantage on ability checks made to leave the court grounds unbidden."
+    text: "The court's last day repeats. When the Assize is reduced to 0 hit points it vanishes, and it returns to its bench at the next morning bell with all its hit points and its memory of what happened. If anything would move it out of the courthouse against its will, it returns to its bench instead. It is destroyed for good if it leaves willingly, which it does only after a valid writ of dissolution, signed by two mage-kings, is read aloud before the bench."
+  - name: "The Day-Book"
+    text: "A creature that enters the courthouse is written into the day-book. While its entry is open, the Assize knows where it is in the building, and it can't leave. If it tries to, by any means including teleportation, it arrives at the desk inside the front doors. A discharge closes the entry, and adjourning the court closes every entry. Getting one takes 4 hours of work in the filing office, including the two clerks' stamps, and a successful DC 15 Intelligence (Investigation) check, and a failed check costs 1 more hour. Someone else can do this work, but the visitor must sign the form and hand it in. The Assize always signs a correct one unless it has been attacked that day."
   - name: "Master of the Court"
-    text: "A creature the Assize has conscripted (see Pronounce Sentence) is treated as its ally, can be commanded by its Command the Court bonus action, and adds 5 (2d4) force damage to one weapon hit it makes each turn while it serves."
+    text: "A creature conscripted by Pronounce Sentence is treated as the Assize's ally and can be commanded by its Command the Court bonus action. Once on each of its turns, when it hits with a weapon attack, it deals an extra 5 (2d4) force damage."
+  - name: "Not Undead"
+    text: "The Assize is a person caught in a loop of time at the moment of death, and not an undead. Effects that turn, rebuke or control undead don't affect it."
 actions:
   - name: "Multiattack"
     text: "The Assize uses Pronounce Sentence if it is available, then makes two attacks with its Gavel of Office."
   - name: "Gavel of Office"
     text: "*Melee Weapon Attack:* +7 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 + 2) bludgeoning damage plus 14 (4d6) force damage as the sentence lands."
   - name: "Pronounce Sentence"
-    text: "The Assize names one creature it can see within 60 feet as in contempt of its court. The target must succeed on a DC 18 Wisdom saving throw or be conscripted for 1 minute. While conscripted, the creature is charmed by the Assize, cannot willingly move out of the court, and on each of its turns must perform a court office the Assize assigns — standing mute (taking no action), warding the bench (it cannot target the Assize), or serving as bailiff (it uses its action to attack a creature the Assize names). The target repeats the save at the end of each of its turns, ending the effect on a success. A creature that succeeds is immune to this Assize's Pronounce Sentence for 24 hours."
+    text: "The Assize names one creature it can see within 60 feet as in contempt of its court, and loses 5 hit points that it can't regain until the next morning bell. The target must succeed on a DC 18 Wisdom saving throw or be conscripted for 1 minute. While conscripted, the creature is charmed by the Assize, can't willingly leave the courtroom, and on each of its turns must perform a court office the Assize assigns — standing mute (taking no action), warding the bench (it cannot target the Assize), or serving as bailiff (it uses its action to attack a creature the Assize names). The target repeats the save at the end of each of its turns, ending the effect on a success. A creature that succeeds is immune to this Assize's Pronounce Sentence until the next morning bell."
   - name: "Empanel the Fallen (Recharge 5–6)"
-    text: "Spectral hands of the court's old dead rise in a 30-foot radius around the Assize. Each enemy in the area must succeed on a DC 18 Wisdom saving throw or be remanded — grappled (escape DC 16) and restrained until it breaks free, held fast to the floor of the dock."
+    text: "The pale hands of the court's officers reach up through the floor in a 30-foot radius around the Assize. Each enemy in the area must succeed on a DC 18 Wisdom saving throw or be remanded — grappled (escape DC 16) and restrained until it breaks free, held fast to the floor of the dock."
 bonusActions:
   - name: "Command the Court"
     text: "The Assize directs one creature it has conscripted to immediately use its reaction to move up to its speed or make one weapon attack."
@@ -58,13 +60,15 @@ legendary:
 lairIntro: "On initiative count 20 (losing initiative ties), the Assize takes a lair action to cause one of the following; it can't use the same effect two rounds in a row:"
 lair:
   - name: "The Doors Are Sealed"
-    text: "Every exit from the court is barred by a sheet of standing writ. A creature trying to leave must succeed on a DC 16 Strength check; the barriers last until the next lair action."
+    text: "The clerks slam and bar every door of the courtroom. Opening one takes an action and a successful DC 16 Strength check. The bars last until the next lair action."
   - name: "The Floor Becomes the Dock"
     text: "The court floor tilts toward the bench. The area within 40 feet of the bench is difficult terrain, and a creature that ends its turn there is pulled 10 feet toward the Assize."
   - name: "Precedent"
     text: "The Assize cites a sentence already passed. One creature that failed a saving throw against the Assize since its last turn must immediately repeat that save."
 regionalEffects:
-  - name: "The Posts Are Kept"
-    text: "Within 1 mile of the court, the lawful dead of the fallen seat keep their old offices — clerks copy empty ledgers, sentries challenge passers, criers read sentences to no one. They do not attack unless the court's order is breached."
-  - name: "The Frozen Hour"
-    text: "Within 1 mile, every clock, candle-mark, and water-glass reads the single hour of the city's fall and will not advance. Should the Assize be unseated and its office revoked, these effects fade over the next 1d10 days as the court finally adjourns."
+  - name: "The Day Repeats"
+    text: "The court day lasts 10 hours, from the morning bell until the light comes, and about a week passes outside in that time. When the bell rings, each living visitor with an open entry is back at the desk where they were first entered, with the hit points and expended abilities they had then. A visitor who has died stays dead. Each living visitor must succeed on a DC 18 Wisdom saving throw or forget something important about their life outside. After five failures a creature believes it has always worked for the court. The memories return over 1d10 days once it has left the building."
+  - name: "The Clerks"
+    text: "About sixty clerks and ushers work in the courthouse. They are held by the loop as the Assize is, and any that are reduced to 0 hit points vanish and return at the morning bell. They don't fight unless the Assize is attacked. If it is reduced to 0 hit points, they lock the archive and the filing office until the next bell."
+  - name: "The Morning Bell"
+    text: "The bell can be heard within 1 mile of the courthouse, and each time it rings, every clock and water-glass in that area returns to the hour of the court's opening. If the court is adjourned, these effects end at once."

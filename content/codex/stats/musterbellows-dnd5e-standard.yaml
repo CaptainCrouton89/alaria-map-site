@@ -26,11 +26,11 @@ conditionImmunities:
   - "prone"
   - "restrained"
 senses: { darkvision: 120, passivePerception: 19 }
-languages: ["understands the forge-cant of the Vyko but can't speak"]
+languages: ["understands the forge-cant of the Vyko but can't speak, except to call the old quota in it"]
 cr: 13
 traits:
   - name: "Bound to the Foundry Floor"
-    text: "The Musterbellows is the standing residue of a foreman's authority, held in the Ezz of the foundry rather than in any captured soul — it cannot be turned or laid to rest as the dead are. It will not leave the floor it once ran, and it answers anyone who carries a Vyko maker's mark it still reads as authority, standing its workforce down at such a sign without a fight."
+    text: "The Musterbellows is the standing residue of a foreman's authority, held in the Ezz of the foundry rather than in any captured soul — it cannot be turned or laid to rest as the dead are. It will not leave the floor it once ran, and it obeys anyone who presents a true Vyko maker's mark and knows the forge-cant, standing its workforce down for them without a fight."
   - name: "Phantom Quota"
     text: "Each allied creature within 30 feet of the Musterbellows that can see it can't be charmed or frightened and deals an extra 3 (1d6) fire damage on a hit with a weapon attack. The Musterbellows treats the lesser furnace-spirits it musters as allies whether or not they would otherwise heed it."
 actions:

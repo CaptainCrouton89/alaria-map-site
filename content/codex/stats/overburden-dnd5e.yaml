@@ -31,7 +31,7 @@ traits:
   - name: "Siege Engine"
     text: "The Overburden deals double damage to objects and structures, and ignores difficult terrain made of rubble or worked stone. Each year it works, the crater of the Implosion Mines widens by a stride."
   - name: "The Last Order"
-    text: "The Overburden executes a single extraction order and cannot be reasoned with, frightened, or turned from it. It does not pursue prey and does not defend itself beyond what stands between it and the seam; creatures that neither block its dig nor strike it are ignored. It stops only when commanded down in the makers' stand-down cant (long lost) or when severed from the Dynus force-seam that drives it."
+    text: "The Overburden executes a single extraction order and cannot be reasoned with, frightened, or turned from it. It does not pursue prey and does not defend itself beyond what stands between it and the seam; creatures that neither block its dig nor strike it are ignored. It stops when commanded down in the makers' stand-down cant (long lost), when severed from the Dynus force-seam that drives it, or when it is reduced to 0 hit points, which few parties can manage."
 actions:
   - name: "Multiattack"
     text: "The Overburden makes two slam attacks, or one slam attack and uses Pressing Collapse if it is available."

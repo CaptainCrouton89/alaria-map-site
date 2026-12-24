@@ -34,4 +34,4 @@ The village is off-limits. Warning markers surround it. The priesthood's positio
 
 Administrative records. Personal effects. Equipment. Two hundred years of accumulated dust on everything the evacuees couldn't carry.
 
-Some scholars argue that Novranas's records could be invaluable—they might explain exactly what was found where, which deposits proved dangerous, what patterns the priests noticed before the evacuation. The priesthood refuses all requests to retrieve them. The risk isn't worth it.
+Novranas's records could be invaluable. They would explain exactly what was found where, which deposits proved dangerous, what patterns the priests noticed before the evacuation. The priesthood refuses all requests to retrieve them. The risk isn't worth it.

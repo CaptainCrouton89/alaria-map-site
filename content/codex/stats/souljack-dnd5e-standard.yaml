@@ -1,0 +1,37 @@
+id: souljack-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Souljack"
+subtitle: "Medium undead (bound soul), unaligned"
+defense:
+  ac: 18
+  acSource: "white plate and bone"
+  hp: 85
+  hitDice: "10d8 + 40"
+  speed: { walk: 25 }
+abilities: { str: 18, dex: 9, con: 18, int: 3, wis: 10, cha: 1 }
+saves: { con: 7 }
+damageResistances:
+  - "necrotic"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 10 }
+languages: ["understands the commands of its binder but can't speak"]
+cr: 5
+traits:
+  - name: "Soundless"
+    text: "The souljack makes no sound at all, not even from its plate. Creatures that rely on hearing can't perceive it, and it can't be detected by sound alone."
+  - name: "Empty Vessel"
+    text: "There is no corpse inside the armor, only the clamped soul. The souljack doesn't need air, food, drink, or sleep, and magic that targets or affects corpses has no effect on it. It does only what its binder orders."
+  - name: "Rune-Clamp"
+    text: "The rune cut into the breastplate holds the soul. As an action, a creature within 5 feet can strike at it with a weapon or tool and make a DC 15 Strength (Athletics) check. On a success, the souljack takes 11 (2d10) force damage and can't use Long-Arm Grasp until the end of its next turn. When the souljack drops to 0 hit points, the clamp fails and the soul climbs free toward the Astral, faintly visible as it rises; it can't be bound again."
+actions:
+  - name: "Multiattack"
+    text: "The souljack uses Long-Arm Grasp twice, once with each hand."
+  - name: "Long-Arm Grasp"
+    text: "The souljack reaches for one creature within 10 feet; armor and shields give no protection. The target must make a DC 15 Charisma saving throw. On a failure, it takes 14 (4d6) psychic damage (spirit damage, torn from its spirit-binding) and is grappled (escape DC 15). On a success, it takes half as much damage and isn't grappled. Each hand can grapple only one creature, and a creature the souljack is already grappling has disadvantage on the saving throw against Long-Arm Grasp. A creature that has no spirit, such as a ghoul or a walking corpse, is unaffected."

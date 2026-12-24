@@ -8,6 +8,9 @@ sources: ["all_sections_formatted/Clueanda.md#L1952"]
 relations:
   - { rel: history, kind: participatedIn, target: "event-dragon-rider-era" }
   - { rel: polity, kind: protects, target: "411", when: "during the Wyrmward", note: "chose and blessed Adron's bonded riders; the dragons of the Wyrmward were hers to give" }
+role: leader
+statblocks:
+  - { id: eyatora-dnd5e-standard, system: dnd5e, label: "Standard", cr: 21 }
 ---
 Eyatora is a dragon, and she is old in a way the other dragons of the present world are not. She was hatched on Nagayeshi in the first age of dragons, while her father Nagatayora still lived and warded Gaea's world from the sky, which makes her his eldest child still living and one of the few creatures in Alaria who remembers him as a father rather than a name on a lineage. She was already ancient when Hykravones broke him open above the field, when his blood fell east and the first Naga rose from where it landed. She did not descend from that blood. She came before it. The Naga carry her father's blood; Eyatora carries his unbroken line, there from the start.
 

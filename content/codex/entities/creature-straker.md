@@ -9,6 +9,9 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: soldier
+statblocks:
+  - { id: straker-dnd5e-standard, system: dnd5e, label: "Standard", cr: 15 }
 ---
 Tidal dragon. Master of waves, beaches, seas
 

@@ -1,0 +1,31 @@
+id: faeries-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Faerie"
+subtitle: "Tiny celestial, chaotic neutral"
+defense:
+  ac: 14
+  hp: 7
+  hitDice: "3d4"
+  speed: { walk: 10, fly: 40, hover: true }
+abilities: { str: 3, dex: 18, con: 10, int: 12, wis: 13, cha: 15 }
+skills: { perception: 3, stealth: 6 }
+damageResistances:
+  - "radiant"
+senses: { passivePerception: 13 }
+languages: ["Celestial", "Common"]
+cr: 0.25
+traits:
+  - name: "Body of Light"
+    text: "The faerie sheds bright light in a 10-foot radius and dim light for an additional 10 feet. As a bonus action it can dim itself to a candle's glow; it can't put its light out, so it has disadvantage on Dexterity (Stealth) checks made in darkness."
+  - name: "Faesummer Visitor"
+    text: "The faerie crosses onto the Material plane only while Faesummer lasts. When Aurus draws off, it withdraws to the Astral isles, and no binding holds it past the season's end."
+  - name: "Song-Hearer (Innate Spellcasting)"
+    text: |
+      The faerie hears Faesong and channels it. Its spellcasting ability is Charisma (spell save DC 12, +4 to hit with spell attacks). It can innately cast the following spells, requiring no material components:
+
+      - At will: *dancing lights*, *minor illusion*
+      - 1/day each: *faerie fire*, *hideous laughter*, *sleep*
+actions:
+  - name: "Glimmer Dart"
+    text: "*Ranged Spell Attack:* +4 to hit, range 60 ft., one target. *Hit:* 4 (1d4 + 2) radiant damage, and the target can't benefit from being invisible until the end of its next turn."

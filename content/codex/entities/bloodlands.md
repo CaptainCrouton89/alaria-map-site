@@ -22,23 +22,23 @@ This is raiding country. Neither side holds it permanently. The Naruaghin push n
 
 The conflict here isn't a war in any formal sense—there are no declarations, no treaties, no clear objectives beyond "raid what you can, hold what you must." The pattern repeats:
 
-1. **Dry Season**: Naruaghin war parties move north through the Bloodlands, probing Atriik's defenses. Small raids for slaves, food, and prestige.
+*Dry Season.* Naruaghin war parties move north through the Bloodlands, probing Atriik's defenses. Small raids for slaves, food, and prestige.
 
-2. **Early Rains**: Raiding intensifies as both sides try to secure resources before the rivers flood. Major clashes are more common.
+*Early Rains.* Raiding intensifies as both sides try to secure resources before the rivers flood. Major clashes are more common.
 
-3. **Wet Season**: The Sha Sonisst floods, the jungle paths become impassable, and both sides retreat to defensible positions. Relative peace.
+*Wet Season.* The Sha Sonissi floods, the jungle paths become impassable, and both sides retreat to defensible positions. Relative peace.
 
-4. **Late Dry**: The cycle begins again.
+*Late Dry.* The cycle begins again.
 
 #### Notable Features
 
-**The Bone Field**: A stretch of open ground where a particularly bloody battle occurred generations ago. The dead were never buried properly, and bones still surface after heavy rains. Both sides avoid camping here.
+The Bone Field: A stretch of open ground where a particularly bloody battle occurred generations ago. The dead were never buried properly, and bones still surface after heavy rains. Both sides avoid camping here.
 
-**Fort Wykakas-South**: The southernmost permanent Atriik fortification, a stone-and-timber structure overlooking a Sha Sonisst ford. Manned year-round by Wykakas militia, it marks the effective limit of Atriik control.
+Fort Wykakas-South: The southernmost permanent Atriik fortification, a stone-and-timber structure overlooking a Sha Sonissi ford. Manned year-round by Wykakas militia, it marks the effective limit of Atriik control.
 
-**The Burned Villages**: At least a dozen abandoned settlements dot the Bloodlands—places where Atriik settlers tried to push south or Naruaghin groups tried to establish permanent camps. All burned, all empty.
+The Burned Villages: At least a dozen abandoned settlements dot the Bloodlands—places where Atriik settlers tried to push south or Naruaghin groups tried to establish permanent camps. All burned, all empty.
 
-**The Jungle's Edge**: Where the Bloodlands meet the Ishnit proper, the transition is abrupt. One step you're in thornscrub; the next, the jungle canopy closes overhead. Naruaghin war parties emerge from this edge without warning and vanish back into it when pursued.
+The Jungle's Edge: Where the Bloodlands meet the Ishnit proper, the transition is abrupt. One step you're in thornscrub; the next, the jungle canopy closes overhead. Naruaghin war parties emerge from this edge without warning and vanish back into it when pursued.
 
 #### Strategic Significance
 

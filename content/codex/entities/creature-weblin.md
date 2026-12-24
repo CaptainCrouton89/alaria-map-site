@@ -6,6 +6,9 @@ blurb: "Weblin, also known as plains-goblin, are short, tan, potbellied, and a s
 tags: ["race", "goblin"]
 sources:
   - "bestiary/Weblin.md"
+role: skirmisher
+statblocks:
+  - { id: weblin-dnd5e-standard, system: dnd5e, label: "Standard", cr: 0.25 }
 review:
   aiWritten: false
   action: keep

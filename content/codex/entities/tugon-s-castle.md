@@ -14,9 +14,9 @@ A fortress in Raric Bay that has stood for six centuries despite being built by 
 
 #### Tugon's Commission
 
-Tugon var Seleth was a merchant prince of the Shacklands who made his fortune in the slave trade, lost it in a shipwreck, and spent his final years obsessed with Raric Bay. His journals, held in Gorath's restricted archives, document seventeen voyages into the bay between 187 and 203 AR, each one deeper, each one longer, each one leaving him more convinced that something beneath the water was trying to communicate with him.
+Tugon var Seleth was a merchant prince of the Shacklands who made his fortune in the slave trade, lost it in a shipwreck, and spent his final years obsessed with Raric Bay. His journals, held in Gorath's restricted archives, document seventeen voyages into the bay between 2756 and 2772 SD, each one deeper, each one longer, each one leaving him more convinced that something beneath the water was trying to communicate with him.
 
-He drowned in 203 AR during his eighteenth voyage. His body was recovered from the sixty-foot line, eyes open, facing southwest.
+He died in 2772 SD during his eighteenth voyage. His body was recovered from the sixty-foot line, eyes open, facing southwest.
 
 His will, notarized three days before his death, commissioned the construction of "a fortress at the heart of Raric Bay, built to specifications that will be delivered posthumously." The specifications arrived at his architect's door two weeks after the funeral, written in Tugon's hand, the ink still wet.
 
@@ -38,9 +38,9 @@ Tugon's Castle does not decay. Salt water has surrounded it for six centuries, a
 
 More notably: the castle does not attract the death that pervades Raric Bay. Fish swim past its walls and remain alive. Birds nest in its towers without dying. The three ships that sank in the bay all went down within a mile of the castle, but their crews did not reach its stone. The castle seems to exist in a bubble of normalcy, or perhaps a bubble of different abnormality.
 
-Scholars from Nashua theorize that the castle is a lock. The thing beneath Raric Bay is a door. Tugon's Castle sits on top of it, and as long as the castle stands, the door stays shut.
+The castle is a lock. The thing beneath Raric Bay is a door. Tugon's Castle sits on top of it, and as long as the castle stands, the door stays shut.
 
-What the thing on the other side might be, why the bones face toward something southwest, and how a dead merchant knew to build the lock before he died—these questions have no answers.
+The bones face the Unfallen, buried forty miles southwest of the bay's mouth. Its pull reached Tugon in his dreams long before he died. The instructions for the lock came from the very thing it holds back.
 
 #### The Garrison
 

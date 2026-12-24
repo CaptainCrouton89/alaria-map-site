@@ -1,0 +1,42 @@
+id: heftbound-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Heftbound"
+subtitle: "Medium elemental, unaligned"
+defense:
+  ac: 17
+  acSource: "natural armor"
+  hp: 114
+  hitDice: "12d8 + 60"
+  speed: { walk: 20 }
+abilities: { str: 20, dex: 6, con: 20, int: 4, wis: 10, cha: 5 }
+saves: { str: 8, con: 8 }
+damageImmunities:
+  - "force, poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "poisoned"
+  - "prone"
+senses: { tremorsense: 60, passivePerception: 10 }
+languages: ["understands the languages it knew in life but can't speak"]
+cr: 5
+traits:
+  - name: "Weight Past Its Size"
+    text: "The Heftbound counts as Gargantuan for the purpose of being pushed, pulled, grappled, or knocked aside, and it can't be moved against its will except by an effect that also moves stone. Ordinary floors crack under it; it falls through wooden ones."
+  - name: "Crusher or Well"
+    text: "When the Heftbound is placed, the GM chooses which way its lodged force pushes. A Crusher can use Crushing Fall but not Inward Pull. A Gravity Well can use Inward Pull but not Crushing Fall, and while it is not incapacitated the ground within 30 feet of it is difficult terrain for creatures moving away from it."
+  - name: "Follows Warmth"
+    text: "On its turn the Heftbound moves toward the nearest warm, moving creature it can sense. It can be led this way by a creature that stays in front of it."
+  - name: "Seam-Drain"
+    text: "If the Heftbound is held within 30 feet of an open seam of force for 1 hour, the force drains back into the seam and lets go of everything it was holding. The Heftbound is destroyed without using Discharge. The seam in the Implosion Mines lies at the bottom of the crater, where nobody has been able to reach it."
+  - name: "Discharge"
+    text: "When the Heftbound drops to 0 hit points, the force in it goes off. Each creature within 20 feet must make a DC 16 Constitution saving throw, taking 27 (6d8) force damage and being pushed 15 feet away and knocked prone on a failed save, or half as much damage only on a success. Unsecured objects in the area are flung, and the ground in the area becomes difficult terrain. In a mine or a weak building, the GM can have the roof come down as well. The force lets go of everything it was holding, and nothing of the Heftbound is left behind. A creature that spent its last turn braced (it took the Dodge action, or is roped or anchored to something fixed) has advantage on the save."
+actions:
+  - name: "Crushing Fall (Crusher Only)"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 27 (4d10 + 5) bludgeoning damage. If the target is Large or smaller, it is knocked prone, and if it is already prone it is restrained until the end of its next turn, pinned under the weight."
+  - name: "Inward Pull (Gravity Well Only)"
+    text: "Each creature within 30 feet of the Heftbound must succeed on a DC 16 Strength saving throw or be pulled up to 15 feet straight toward it. A creature pulled into a space adjacent to it takes 16 (3d10) bludgeoning damage from the floor and debris sliding with it and is restrained until the end of its next turn. A creature roped to something fixed, or to a team hauling on the other end of the rope, has advantage on the save. Creatures and objects heavier than 500 pounds are unaffected."
+  - name: "Slam"
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 14 (2d8 + 5) bludgeoning damage."

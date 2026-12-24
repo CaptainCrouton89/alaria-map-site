@@ -23,7 +23,7 @@ traits:
   - name: "Archive Parasite"
     text: "The Hushseal lives within a record-hoard and feeds on the vermin drawn to it. It senses any creature or vermin touching a written record within 60 feet, and has advantage on attack rolls against a creature it is concealed from."
   - name: "Wax Gland"
-    text: "The Hushseal secretes a sealing wax that hardens in seconds over text, locks, and small openings. A creature can use an action to chip the wax off a record or opening with a successful DC 15 Strength check. Killing the hushseal leaves the wax in place. The registrar can issue another copy of a sealed record."
+    text: "The Hushseal secretes a sealing wax that hardens in seconds over text, locks, and small openings. A creature can use an action to chip the wax off a door or opening with a successful DC 15 Strength check. Chipping a page clean takes an hour and a successful DC 15 Dexterity check, and on a failure the writing on it is ruined. Killing the hushseal doesn't loosen wax that has set. Vellum can rewrite a sealed entry only by enrolling the person again."
 actions:
   - name: "Multiattack"
     text: "The Hushseal makes one Sealing Bite and uses Spit Wax if it is available."

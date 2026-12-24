@@ -2,12 +2,12 @@ id: sablebound-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Sablebound"
-subtitle: "Medium aberration, neutral evil"
+subtitle: "Medium elemental (dark-bound), neutral evil"
 defense:
   ac: 16
-  acSource: "shroud of substance-dark"
-  hp: 152
-  hitDice: "16d10 + 64"
+  acSource: "shroud of dark"
+  hp: 136
+  hitDice: "16d8 + 64"
   speed: { walk: 40, climb: 30 }
 abilities: { str: 16, dex: 16, con: 18, int: 14, wis: 16, cha: 18 }
 saves: { con: 8, wis: 7, cha: 8 }
@@ -20,19 +20,21 @@ senses: { blindsight: 120, darkvision: 120, passivePerception: 17 }
 languages: ["Common"]
 cr: 9
 traits:
-  - name: "Animate, Not Living"
-    text: "The sablebound is not undead. No necromancer reads a shadow-trace on it, no road to Malstaris runs beneath it, and turning the undead does nothing. The dark that displaced its strands answers a different master than death does."
-  - name: "Shroud of Substance"
-    text: "The sablebound holds a reach of worked dark around itself. The area within 20 feet of it is dim light, and it can deepen any dim light there to darkness (or back) as a bonus action; nonmagical light brought into the darkness is swallowed, and magical light of 3rd level or lower is suppressed while in it."
+  - name: "Filled with Dark"
+    text: "The sablebound is neither living nor undead. Effects that detect, turn, rebuke or control undead don't affect it. When it drops to 0 hit points, the dark sinks into the ground within 10 feet of it and keeps whatever it was holding. No light can reach that ground except the light of a glarebound, which clears it and frees what was held."
+  - name: "Only a Soul"
+    text: "A sablebound that has lost its spirit can't speak or use Call the Lost, and it never leaves the place where it died. It attacks only what comes into its dark."
+  - name: "Shroud of Dark"
+    text: "The sablebound is surrounded by dark. The area within 20 feet of it is dim light, and it can deepen any dim light there to darkness (or back) as a bonus action; nonmagical light brought into the darkness is swallowed, and magical light of 3rd level or lower is suppressed while in it. The light of a glarebound can't be suppressed this way."
   - name: "Light Anathema"
-    text: "While in bright light the sablebound has disadvantage on attack rolls and saving throws, and if it starts its turn in direct sunlight or live seam-glare it takes 14 (4d6) radiant damage."
+    text: "While in bright light the sablebound has disadvantage on attack rolls and saving throws, and if it starts its turn in direct sunlight or a glarebound's aura it takes 14 (4d6) radiant damage."
 actions:
   - name: "Multiattack"
-    text: "The sablebound makes two Grasp of Shadow attacks."
-  - name: "Grasp of Shadow"
+    text: "The sablebound makes two Grasping Dark attacks."
+  - name: "Grasping Dark"
     text: "*Melee Weapon Attack:* +7 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) cold damage, and if the target is Large or smaller it is grappled (escape DC 15) and pulled 5 feet toward the sablebound, into its dark."
   - name: "Engulfing Dark (Recharge 5–6)"
-    text: "The sablebound floods a 20-foot-radius sphere centered on itself with substance-dark for 1 round. Each creature in the area makes a DC 16 Wisdom saving throw. On a failure a creature takes 21 (6d6) cold damage, is blinded until the start of the sablebound's next turn, and is drawn 10 feet toward the sablebound; half damage and no other effect on a success."
+    text: "The sablebound floods a 20-foot-radius sphere centered on itself with dark for 1 round. Each creature in the area makes a DC 16 Wisdom saving throw. On a failure a creature takes 21 (6d6) cold damage, is blinded until the start of the sablebound's next turn, and is drawn 10 feet toward the sablebound; half damage and no other effect on a success."
 bonusActions:
-  - name: "Marshal the Unlit"
-    text: "The sablebound chooses one allied unlit creature (a shade, a lesser bound-dark fragment, or a creature it has drawn into its court) within 60 feet that it can sense. That creature can immediately move up to its speed and make one attack as a reaction."
+  - name: "Call the Lost"
+    text: "The sablebound chooses one creature within 60 feet that has been following its voice. That creature can immediately use its reaction to move up to its speed and make one attack."

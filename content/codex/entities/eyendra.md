@@ -20,18 +20,23 @@ Where Filvrae Sylvrym is wild but living, Eyendra is something else. The forest 
 
 Eyendra occupies the southeastern corner of Wycendeula, covering roughly 50,000 square miles of dense boreal forest. The terrain is shaped by glacial history: rolling hills, countless small lakes, and soil that holds water poorly, creating bogs and marshland throughout.
 
-**Key features:**
-- **Lean D'Riin**: the central forest, the oldest and most dangerous section
-- **Lean D'Kas**: the northwestern forest, slightly less treacherous
-- **Wer Azenzi**: the lake district where Riin presence pools most densely
-- **The Lygrone Valley**: the river corridor along the forest's northern edge, with the densest Riin ruins outside the trees
-- **Moornik Bay**: the eastern coast where Zor is the sole settlement
+##### Key features
+
+*Lean D'Riin.* The central forest, the oldest and most dangerous section.
+
+*Lean D'Kas.* The northwestern forest, slightly less treacherous.
+
+*Wer Azenzi.* The lake district where Riin presence pools most densely.
+
+*The Lygrone Valley.* The river corridor along the forest's northern edge, with the densest Riin ruins outside the trees.
+
+*Moornik Bay.* The eastern coast where Zor is the sole settlement.
 
 The forest grows denser and older as one moves inland. The coastal fringe, a day's travel at most, is navigable boreal woodland. Beyond that, the canopy thickens until light barely reaches the forest floor. The deepest interior has never been properly mapped.
 
 #### The Riin
 
-Two thousand years ago, the Eyendra was not empty. A civilization called the Riin flourished here, a people who practiced a form of magic that no longer exists, learned (some say) from the dragon Ezra Olkanis herself.
+Two thousand years ago, the Eyendra was not empty. A civilization called the Riin flourished here, a people who practiced a form of magic that no longer exists, learned, by Riin account, from the dragon Ezra Olkanis herself.
 
 The Riin did not build cities in the conventional sense. They grew them. Their magic bound them to the land: their settlements were living extensions of the forest, their roads were paths that the trees permitted, their governance was intertwined with spirits of place. Rather than conquer nature, they negotiated with it, and eventually became part of it.
 
@@ -87,21 +92,21 @@ Zor's foresters know exactly where the safe zone ends. They mark the boundary wi
 
 Ezra Olkanis dwells in the deep forest roughly ninety miles west of Zor, southwest of the heart of Lean D'Riin. The exact location has never been mapped. People have tried; those who get close enough don't come back to report.
 
-The dragon and the forest have merged in their own way over the millennia. Some believe she is the forest's guardian. Others believe the forest is her extension. The truth may be simpler: after thousands of years in the same place, the distinction between the two has blurred.
+The dragon and the forest have merged in their own way over the millennia. After thousands of years in the same place, the distinction between the two has blurred. She guards the forest, and the forest behaves like an extension of her.
 
 What is certain is that nothing happens in Eyendra that the dragon doesn't eventually know about. The trees are not her spies; they don't need to be. She simply listens, in whatever way a dragon listens to a forest that was once a civilization she watched rise and fall.
 
 #### Current Inhabitants
 
-**Zor** is the only permanent settlement, a city-state on Moornik Bay that survives through the dragon's sufferance and careful observation of ancient rules.
+Zor is the only permanent settlement, a city-state on Moornik Bay that survives through the dragon's sufferance and careful observation of ancient rules.
 
-**Ezra Olkanis** is the only dragon, ancient beyond reckoning, bound to this forest by ties no one fully understands.
+Ezra Olkanis is the only dragon, ancient beyond reckoning, bound to this forest by ties no one fully understands.
 
-**Wildlife** exists in normal forms along the coast and in corrupted forms deeper in. Wolves, bears, elk, the usual boreal fauna. But the animals of Lean D'Riin are different. Larger, or smaller, or wrong in ways that are hard to articulate. They don't behave like animals should.
+Wildlife exists in normal forms along the coast and in corrupted forms deeper in. Wolves, bears, elk, the usual boreal fauna. But the animals of Lean D'Riin are different. Larger, or smaller, or wrong in ways that are hard to articulate. They don't behave like animals should.
 
-**Spirits** of uncertain nature inhabit the ruins and the lakes. They are not ghosts; the Riin did not die, so they left no ghosts. But something remains that responds to attention and occasionally to speech. Scholars from Zor have documented dozens of interactions, none of them fully understood.
+Spirits of uncertain nature inhabit the ruins and the lakes. They are not ghosts; the Riin did not die, so they left no ghosts. But something remains that responds to attention and occasionally to speech. Scholars from Zor have documented dozens of interactions, none of them fully understood.
 
-**No one else.** The satyr avoid the Lygrone valley. The Ulvsjael of Filvrae Sylvrym do not cross into Eyendra. Even the hardy settlers who push into Wycendeula's other wilderness regions give this forest a wide berth. The forest has made itself understood.
+No one else. The satyr avoid the Lygrone valley. The Ulvsjael of Filvrae Sylvrym do not cross into Eyendra. Even the hardy settlers who push into Wycendeula's other wilderness regions give this forest a wide berth. The forest has made itself understood.
 
 #### For Travelers
 

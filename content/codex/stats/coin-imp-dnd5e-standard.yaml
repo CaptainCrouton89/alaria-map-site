@@ -1,0 +1,28 @@
+id: coin-imp-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Coin Imp"
+subtitle: "Tiny beast, unaligned"
+defense:
+  ac: 12
+  hp: 3
+  hitDice: "1d4 + 1"
+  speed: { walk: 10, fly: 40 }
+abilities: { str: 2, dex: 14, con: 12, int: 4, wis: 12, cha: 6 }
+skills: { perception: 3 }
+senses: { passivePerception: 13 }
+languages: ["—"]
+cr: 0
+traits:
+  - name: "Perfect Count"
+    text: "The coin imp can count any pile of coins or small objects it can see in 1 round without error, and it notices clipped, light or counterfeit coins on sight. It squawks the total aloud in a parroted voice, which is the only way it reports anything."
+  - name: "Mimicry"
+    text: "The coin imp can mimic simple sounds and short phrases it has heard, such as a merchant's prices. A creature that hears the sounds can tell they are imitations with a successful DC 11 Wisdom (Insight) check."
+  - name: "Drawn to Shine"
+    text: "The coin imp has disadvantage on Wisdom saving throws and Wisdom checks while a gem or polished coin it doesn't hold is within 10 feet and visible to it."
+actions:
+  - name: "Beak"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 1 piercing damage."
+bonusActions:
+  - name: "Snatch"
+    text: "The coin imp takes one unattended coin, gem or other shiny object weighing no more than 1 ounce within 5 feet of it."

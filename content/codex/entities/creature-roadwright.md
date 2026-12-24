@@ -56,7 +56,7 @@ ANTI-GHET (lore-complication / contrast). daemon-ghet.md: Ghet was a stone golem
 DEDUP / WHAT IT IS NOT (required — near-neighbors flagged by the dedup scan):
 - elemental-knight: a Golus plane-FRAGMENT sealed in armor (a "stone knight" already carries Golus), hollow-willed/maddened, a bound being. The roadwright has NO plane-fragment and NO bound spirit — purely mechanical (gears + a stamped survey). Stated explicitly in the "Not a knight, not a wurm" section.
 - mechwurm: gnome-built, aether-powered, a roaming predator "released from its duty." The roadwright is dwarf-built, craft-powered (Golus heads), and never chooses a direction. Contrasted by name.
-- lodebound: deep-miners with Golus FUSED into them — an earth-bound elemental remnant, low-CR, stuck. The roadwright is a MADE machine, not a fused person. (Not named in body to avoid litany; logged here.)
+- heftbound: dead miners moved by the force that killed them. The roadwright is a MADE machine, not a dead person. (Not named in body to avoid litany; logged here.)
 - the-prime-engine: a bound Malstaris demon in a dark-glass colossus. The roadwright has no demon and no glass; mechanical only. (Logged, not named in body.)
 - stone-titans: spontaneous self-organized living Golus stone. The roadwright is built, not spontaneous. (Logged.)
 
