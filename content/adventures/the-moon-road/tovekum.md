@@ -60,6 +60,22 @@ Nothing is hunting anyone this evening. When the players wait for the attack, le
 | **Rissa Lorrekan,** 21, the first child born here | To see a town |
 | **Orlum Reddekan,** 19 | To go back with weapons. His father Bettrum burns the charcoal and wishes he would talk about something else |
 
+### Who votes how
+
+This is for scene 3.
+
+Use this if you want numbers. You can also judge it by ear: a group whose reason has been answered crosses over.
+
+| Group and who speaks for it | Votes | Take more? | Set a number? | Send the list? | Volunteers only? | May Marrun go? |
+|---|---|---|---|---|---|---|
+| First households, Dannum | 60 | No | Yes | No | No | No |
+| Kitchens, Lunna | 60 | No | Yes | Half | Yes | No |
+| Canoe crews, Sunna | 50 | Yes | Yes | No | No | Half |
+| Arrivals of the last three years, Orsa | 70 | Yes | No | Half | Yes | Half |
+| The young who follow Rissa | 30 | Yes | No | No | No | Yes |
+| The young who follow Orlum | 30 | Yes | No | Yes | Yes | Yes |
+| Newcomers | up to 25 | Ask the players | | | | |
+
 ## Scene 1: The roll
 <!-- scene id=tovekum-the-roll type=event place=tovekum tag=core must-reach=false -->
 <!-- lead to=tovekum-three-days type=temporal via="the first free morning follows the first night" -->
@@ -266,21 +282,7 @@ Everyone who objects is thinking of Nessum, and somebody will say his name.
 **If the players change nothing,** she loses by about thirty-five votes. Any one good argument is enough, if the newcomers stand with her: the sandals, a contact for the Road in Yava whom she would be going to work for, or somebody trustworthy who promises to travel with her.
 
 ```gm
-**Who votes how.**
-
-Use this if you want numbers. You can also judge it by ear: a group whose reason has been answered crosses over.
-
-| Group and who speaks for it | Votes | Take more? | Set a number? | Send the list? | Volunteers only? | May Marrun go? |
-|---|---|---|---|---|---|---|
-| First households, Dannum | 60 | No | Yes | No | No | No |
-| Kitchens, Lunna | 60 | No | Yes | Half | Yes | No |
-| Canoe crews, Sunna | 50 | Yes | Yes | No | No | Half |
-| Arrivals of the last three years, Orsa | 70 | Yes | No | Half | Yes | Half |
-| The young who follow Rissa | 30 | Yes | No | No | No | Yes |
-| The young who follow Orlum | 30 | Yes | No | Yes | Yes | Yes |
-| Newcomers | up to 25 | Ask the players | | | | |
-
-**What moves them**
+**What moves them.** The numbers are in the table under "GM secrets".
 
 - **First households:** the sandals. Also Korvath, on the evening he changes his mind about anything. If he has been shamed over the letter, half of them stop following him.
 - **Kitchens:** food they can see. If people have been standing in the creek for three days, they vote to take more. A physician moves half of them on question two.
