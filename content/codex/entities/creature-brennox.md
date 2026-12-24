@@ -2,7 +2,7 @@
 id: "creature-brennox"
 name: "Brennox"
 entityType: creature
-blurb: "A titan-blooded upland grazer whose migrations calendar Deo Esari, while its shrinking herds threaten a kingdom built on living titan-substance."
+blurb: "A huge highland ox with titan-blood in its marrow. The elves of Deo Esari set their calendar by its migrations, and its herds are shrinking."
 tags: ["creature", "highland", "megafauna", "titan-blood", "soldier"]
 weight: standard
 atmosphere: nature
@@ -15,31 +15,37 @@ review:
   aiWritten: false
   action: keep
 ---
-The brennox carries titan-blood in its marrow, and the mountain elves of Deo Esari time their whole year by where it grazes. It is a grazing ox the size of a granary, slab-shouldered, slow, and patient, that moves in long lines across the high titan-grave pastures of the Farlands and crops the strange grass that grows over buried titan stock. Something in that grass, or in the ground it roots through, leaves a faint Deoric charge in the beast that eats it. The brennox is the only animal in the world that makes more titan-substance than it was born with, and that single fact has shaped a kingdom around it.
+The brennox is a grazing ox the size of a granary, and it carries titan-blood in its marrow. The mountain elves of Deo Esari time their whole year by where it grazes. Slab-shouldered, slow and patient, brennox move in long lines across the high pastures of the Farlands, cropping the strange grass that grows where titans lie buried. Something in that grass, or in the ground it roots through, leaves a faint Deoric charge in the animals that eat it. A brennox builds up more titan-substance over its life than it was born with, and Deo Esari has come to depend on what it can draw from the herds.
 
-### The year is timed to it
+### The bleeding-season
 
-Deo Esari holds the most valuable ground known — titan blood and bone, the rarest substances in the world, the required input for every piece of Deoric handmagic and every charged ritual anywhere. Most of that supply is mined, dangerous and finite. The brennox is the exception that is alive. A herd cropping the grave-pasture concentrates the charge slowly in its blood, and a living brennox can be bled, once, by a careful ritualist, for a weak but genuine draw of titan-substance that does not kill it. So the elves follow the herds. The migration sets the calendar: the spring drift up to the high pastures opens the bleeding-season, the autumn drift down closes it, and the festivals, the levies, the trade contracts all hang off those two dates. An elf of the Farlands does not ask what month it is. He asks where the brennox are.
+Titan blood and bone are the rarest substances in the world, and every piece of Deoric handmagic and every charged ritual needs one or the other. Deo Esari sits on the richest supply anywhere. Most of it is mined, which is dangerous work, and the seams are finite. The brennox gives the kingdom a small living source as well. The charge gathers slowly in the blood of a herd as it feeds on the grave-pasture. A careful ritualist can bleed a living brennox without killing it and get a weak but genuine draw of titan-substance. This works only once per animal.
 
-### Why the elves cannot save it
+The elves follow the herds, and the migration sets their calendar. The bleeding-season opens in spring, when the brennox drift up to the high pastures, and closes in autumn, when they drift back down. Festivals, levies and trade contracts are all dated from those two movements. An elf of the Farlands who wants to know the time of year asks where the brennox are.
 
-Here is the trouble the kingdom does not like said aloud. The herds are shrinking. Year on year the lines are thinner coming up the passes, and no one can stop it, because no one fully understands what the brennox needs. The grave-pasture does not regrow where it has been overcropped, or overbled, or both; the charge in the grass seems to come from the buried titan stock itself, which is not infinite and is not replaced. There is a faction in Deo Esari that wants the bleeding-season cut in half to let the herds recover, and a faction that cannot afford to, because the kingdom's debts are denominated in titan-substance and a halved season is a defaulted loan. Both are right. The brennox is dying slowly of the thing that makes it valuable, and the economy built on it cannot stop harvesting it long enough to find out whether it could have been saved.
+### The shrinking herds
+
+Fewer brennox come up the passes every year. People in Deo Esari do not like to say so aloud, and nobody has been able to stop it, because nobody fully understands what the animals need. Where a herd has grazed too hard or been bled too heavily, the grave-pasture does not grow back. The charge in the grass seems to come from the titan remains underneath, and nothing replaces those as they are used up.
+
+One faction in Deo Esari wants to cut the bleeding-season in half so that the herds can recover. Another says the kingdom cannot afford it. Deo Esari's debts are owed in titan-substance, and half a season's bleeding would not cover the payments, so the kingdom would default. Both factions are right about the danger they see. Meanwhile the bleeding goes on at the full rate, and nobody has paused it long enough to learn whether the herds can still be saved.
 
 ### What a dead one is worth
 
-A brennox that dies — of age, of a fall, of a skarrow breaking it from the herd — is not left to rot. Its bones hold the charge more durably than its blood ever did, and a brennox skeleton is a minor titan-bone find, worth a hard climb and a fight with whatever is already eating the carcass. This is the quiet second economy of the high pastures: the elves bleed the living, and the scavengers and the poachers race for the dead. A poacher who can bring down a healthy brennox and pack out the long bones has stolen from the crown directly, and Deo Esari hangs people for it, which has never once stopped them, because a single brennox skeleton is worth more than a poacher's village makes in a year.
+Brennox die of age and of falls. Some are killed by skarrows, flying predators that drop stones on a herd to break one animal away from it. The bones hold the charge longer than the blood does, so a skeleton counts as a minor find of titan bone. It is worth a hard climb, and worth fighting whatever is already eating the carcass.
 
-### When it is cornered
+Poachers race the scavengers to the dead, and some poachers kill healthy animals for the long bones. The Titanic Priesthood, which governs Deo Esari and controls its titan bone, treats that as theft from itself and hangs people for it. The hangings have never stopped the poaching, because a single skeleton is worth more than a poacher's whole village makes in a year.
 
-A brennox is not a predator and would rather walk away, but it is built like a siege engine and it fights like one when a herd is threatened. The bulls set themselves shoulder to shoulder, a living wall, and gore and stamp anything that comes inside the line — the same formation the mountain elves once drove into orcish raiding columns in the old border wars, a wall of titan-blooded beasts that a charge breaks itself against. A lone brennox is dangerous. A herd standing its ground is a fortification that bleeds and weighs forty tons.
+### When a herd is threatened
+
+A brennox would rather walk away from trouble than fight. When something threatens the herd, the bulls stand shoulder to shoulder in a line, and they gore and stamp anything that gets past the front of it. In the old border wars the mountain elves drove lines of brennox in this formation into orcish raiding columns, and charges broke against them. A lone brennox is dangerous enough. A herd standing its ground is forty tons of animals that will not give way.
 
 ### Hooks
 
-*The halved season.* The crown of Deo Esari is about to rule on whether to cut the bleeding-season to let the herds recover, and both factions want leverage before the vote. One side will pay for proof that the herds can survive the harvest; the other for proof that they cannot. The truth is gettable — by a season spent counting a herd, reading the grave-pasture, finding out what the brennox actually need — and whoever brings it back decides which way a kingdom's debts fall.
+*The halved season.* The Titanic Priesthood is about to rule on whether to halve the bleeding-season, and both factions want evidence before it does. One will pay for proof that the herds can survive the harvest as it stands, and the other for proof that they cannot. Finding the truth takes a season in the high pastures, counting a herd, studying the grass and working out what the brennox need. Whoever brings back the answer will probably decide the ruling, and with it whether the kingdom defaults on its debts.
 
-*The poacher's skeleton.* A brennox skeleton lies in a high col a week above the last village, a minor titan-bone fortune, and three parties already know it is there: a crown bleeding-warden who means to claim it for Deo Esari, a poaching ring that found it first, and whatever has been feeding on it long enough to have made the col its own. The bones are worth a war among the three. They are not worth what the thing in the col will charge for them.
+*The poacher's skeleton.* A brennox skeleton lies in a high col, a week's climb above the last village. The bones are worth a small fortune, and three parties already know about them. A bleeding-warden of the Priesthood means to claim them for Deo Esari. A poaching ring found them first and means to carry them off. The third is the creature that has been feeding on the carcass, which has been there long enough to treat the col as its territory. It is more dangerous than either of the others, and more dangerous than the bones are worth.
 
-*The grass that moved.* A brennox herd has drifted off its migration onto pasture it has never grazed, a hundred miles wrong, and the elves who follow it are quietly terrified, because the calendar runs on the herds and the herds have stopped reading. Either the grave-pasture has failed where it always grew and the beasts are hunting new ground — which means the decline is faster than anyone admitted — or something has driven them, and the only thing in that country big enough to drive a brennox herd is the wind that keeps the next basin over.
+*The grass that moved.* A brennox herd has left its migration route and is grazing a hundred miles away, on pasture no brennox has used before. The elves who follow it are frightened and are keeping the news quiet, because the whole calendar depends on the herds keeping to their route. Either the grave-pasture has failed in a place where it always grew, which would mean the decline is faster than anyone has admitted, or something drove the herd off it. The elves need someone to go back along the route and find out which.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -61,3 +67,8 @@ RESOLUTION BEAT. None of the four banned beats. The decline is a slow-famine eco
 FOOD-WEB (highland cluster): grazes the same titan-grave uplands Crosswend's basin adjoins; preyed on (calves, broken stragglers) by the skarrow; ridden by the faintleech, which weakens the animals the skarrow then culls. Cross-referenced with creature-crosswend, creature-skarrow, creature-faintleech.
 
 STATBLOCK: brennox-dnd5e.yaml, CR7. mods/saves(str10,con8)/skills(perc4)/HP(150≈13d12+65)/passive(14)/Trampling-Charge DC18(=8+3+7 STR) computed by hand; statlint --strict clean.
+
+PROSE PASS. Facts changed, with the evidence:
+- Deo Esari has no crown. The Titanic Priesthood governs it (deo-esari.md, faction-titanic-priesthood.md, farlands.md), so "the crown" is now the Priesthood, "a crown bleeding-warden" is a bleeding-warden of the Priesthood, and the "vote" on the halved season is a ruling. This supersedes "crown" in the notes above.
+- The page called the brennox the only animal in the world that makes more titan-substance than it was born with. creature-quernmaw.md describes another animal that builds up titan matter by grazing the Kelder, so the claim to be the only one was cut.
+- "The grass that moved" offered the wind of "the next basin over" (Crosswend) as a possible cause. Crosswend never leaves the Breidlheiss, which lies in the Middle Sea Lands and not in Upoceax, 2,978.6 miles from Deo Esari by map dist (3498 to 479). The wind was cut. ANSWER to the hook: the grave-pasture on the old route has failed, and nothing drove the herd. This supersedes the Crosswend option under THE DECLINE MYSTERY and the "basin adjoins" line under FOOD-WEB.
