@@ -2,7 +2,7 @@
 id: "creature-lodechord"
 name: "Lodechord"
 entityType: creature
-blurb: "A buried choir of root and stone directs a valley's singing plants. Cut down its trunks and they grow back by spring."
+blurb: "A buried choir of root and stone directs a valley's singing plants. Cut down its trunks and they grow back in a season or two."
 tags: ["creature", "plant", "gaeic-melodies", "highland", "leader"]
 weight: major
 atmosphere: dangerous
@@ -22,7 +22,7 @@ All of these plants sing an echo of the song Gaea used to create living things. 
 
 ### The choir under the valley
 
-The chord comes from the part of Gaea's song that gathered her creatures together and moved them as one. Scarpdrones and stonecarols use the same music in simpler ways, and they take their note from the lodechord. With a valley's worth of root-felt to sing through, it can move everything living in that valley.
+The chord comes from the part of Gaea's song that gathered her creatures together and moved them as one. Scarpdrones and stonecarols use the same music in simpler ways, and they take their note from the lodechord. Through the root-felt it can feel every footfall in the valley. To draw a traveler in, it needs them close enough to hear the heart-knot, within sixty feet.
 
 The lodechord leaves the hunting and most of the fighting to the other plants. On the slopes, scarpdrone thickets hold one steady note that disorients travelers. Stonecarols sing into bare rock until the stone itself rings with the note. The mats of heathbrae saplings are its nursery, tuned to the chord while they are still too small to resist it.
 
@@ -48,14 +48,14 @@ Few holdings can spare the people for a season of burning. Fewer can hold the cl
 
 *The valley they cannot keep.* A highland holding has cut the lodechord out of a deep grazing-valley three winters running. Each spring the humming has come back a little further up the slope. The family now spends more on the cutting than the grazing is worth, and they are arguing about whether to abandon the valley. Only a rival family farther down the range knows how to destroy the lodechord in a single costly season of clearing. They would rather watch their neighbors ruin themselves trying to keep the valley.
 
-*The silent range.* A whole stretch of the Steadfast has gone quiet. The scarpdrone slopes are still, the tuned faces are dead, and grazing is suddenly easy where it used to be deadly. The herders are delighted. The one old woman who knows the signs is frightened. The deep note has stopped reaching the surface because a whole chain of lodechords has been cut or has died. Either someone farther up the range has cleared more valleys than any holding could manage, or the bedrockstave beneath them has stopped singing.
+*The silent range.* A whole stretch of the Steadfast has gone quiet. The scarpdrone slopes are still, the tuned faces are dead, and grazing is suddenly easy where it used to be deadly. The herders are delighted. The one old woman who knows the signs is frightened. She has felt the deep note through the soles of her feet every day since childhood. Now she feels nothing, even on the bare rock. She wants someone to follow the chain of valleys uphill and find where the song stops.
 
-*The war-band in the valley.* A raiding company has taken a walled stronghold in a deep Steadfast valley. The raiders have no idea a lodechord lives there. The lodechord has begun to gather them. Men wander off watch and do not come back, and the captain blames the collapse in discipline on cowardice. An envoy from the neighbors under siege could use the disappearances to persuade the captain to withdraw. Unless he takes the company down out of the valley, the lodechord will draw the rest of his men away too.
+*The war-band in the valley.* A raiding company has taken a walled stronghold in a deep Steadfast valley. The raiders have no idea a lodechord lives there. The newest heart-knot has broken through the ground just below the watch platform, well within sixty feet of the sentries. Men wander off watch and do not come back, and the captain blames the collapse in discipline on cowardice. An envoy from the neighbors under siege could use the disappearances to persuade the captain to withdraw. Unless he takes the company down out of the valley, the lodechord will draw the rest of his men away too.
 
 <!-- author-notes -->
 GM answer / what it is: the leader and network-node of the highland root-singer ecology. A lodechord is the organ that takes the deep, near-inaudible bedrock-tone (from bedrockstave below) and renders it into a whole standing chord of the gaeic gathering-harmonic, conducted across a valley's root-felt; it coordinates the lesser singers (heathbrae nursery, stonecarol tuning-front, scarpdrone thicket-traps) and gathers anything that enters the valley down toward its heart-knot. Leader identity is literal: it buffs and commands the lesser singers (Conductor trait) and barely fights with its body; remove it and the slopes lose coordination. Live GM levers: a valley you cannot keep because cutting != clearing (hook 1, the beat); a silenced range that means the relay-chain is broken or the deep singer has stopped (hook 2, the upward mystery — see the possible answers below); a war-band being eaten by the valley it occupies (hook 3).
 
-This is the ONE creature in the batch carrying resolution beat i — "killing is futile, clearing buys a season." Stated explicitly in the "Clearing it" section and realized in the Distributed Node statblock trait: dropping the boles to 0 hp silences it for a season but the felt regrows a node unless the whole valley's root-felt is burned and the heart-knot destroyed past regrowth. No other creature in my batch uses beat i (heathbrae none, stonecarol none, scarpdrone fire-clearing + rescue-clock, bedrockstave a route-around/negotiate terrain-hazard resolution).
+This is the ONE creature in the batch carrying resolution beat i — "killing is futile, clearing buys a season." Stated explicitly in the "Clearing it" section and realized in the Distributed Node statblock trait: dropping the boles to 0 hp silences it for a season but the felt regrows a node unless the whole valley's root-felt and all its singers are burned and the heart-knot salted or quarried out. No other creature in my batch uses beat i (heathbrae none, stonecarol none, scarpdrone fire-clearing + rescue-clock, bedrockstave a route-around/negotiate terrain-hazard resolution).
 
 Food web (within batch + existing fauna): conducts creature-heathbrae, creature-stonecarol, creature-scarpdrone; relays creature-bedrockstave's deep tone (the explicit anchor for the apex). Cross-ref existing fauna: the lodechord "holds the chord entire" where a creature-belwether "carries one broken phrase" — stated as a single positive clause in the opening, not a contrast section, and it sharpens the canon: a belwether is what a feral fragment of this same song becomes in a beast (belwether.md: "one broken phrase of Gaea's creation-song"). Distinct from the W12 swamp leader creature-heartwode (a one-root-mind grove controlling water/paths in the Elder Wilds swamp) — lodechord is highland, conducts a song-network of other singers, and gathers via the creation-harmonic rather than water-control; this distinction lives here in notes, not the body.
 
@@ -73,8 +73,8 @@ Changed fact: the statblock now gives the regrowth time the page gives, one seas
 
 Possible answers: Why has the range in "The silent range" gone quiet?
 
-Someone has cleared the valleys that relay the song. A quarry house has paid crews to burn out one valley's root-felt each dry season because it wants the roads. The bedrockstave is unharmed and is already pushing a new lodechord up.
+Someone has cleared the valleys that relay the song. A quarry house wants the roads. Each dry season it pays crews to clear another valley, burning the root-felt and the singers and salting the heart-knot. The bedrockstave is unharmed and is already pushing a new lodechord up.
 
 The bedrockstave has turned its note to a pass farther along the range, so the lodechords here have nothing to pick up. The quarry-town on that pass does not know why its road is narrowing.
 
-A great scarpfall died across the valley that joins this range to the next and buried its lodechord. Dead scree does not carry the song. Stonecarols are rooting in the fan, and once they have tuned it the song will return all at once.
+Scarpfalls have buried the heart-knots along a whole run of adjoining valleys under fresh scree. Dead scree does not carry the song. Stonecarols are rooting in the fans. Once they have tuned the last stretch of rock, the song will return all at once.

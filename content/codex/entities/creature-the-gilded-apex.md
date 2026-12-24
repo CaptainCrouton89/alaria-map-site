@@ -2,14 +2,14 @@
 id: "creature-the-gilded-apex"
 name: "The Gilded Apex"
 entityType: creature
-blurb: "A colossal, slow-moving herbivore that turns whole migration lanes into its own field and breaks the land where it feeds, carrying the weight of the Gilded Plains and Jotunhills in one body."
+blurb: "A grazer as tall as a tower breaks up the ground around it. Within a mile of a Gilded Apex, only one route stays firm enough for a herd to cross."
 tags: ["creature", "beast", "grassland", "highland", "megamammal", "brute", "legendary"]
 weight: major
 atmosphere: cursed
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "the oldest residue in the land has tuned its hearing and gait, so the creature is anchored to old earth-sound as a body-wide pressure" }
-  - { rel: spatial, kind: within, target: "1265", note: "the Jotunhills-Widebarrow transition where old migration paths still remember a single giant gait" }
-  - { rel: culture, kind: originatedIn, target: "1265", note: "the Jotunhills-Widebarrow transition where old migration paths still remember a single giant gait" }
+  - { rel: culture, kind: originatedIn, target: "1265", note: "the highland animals graze the old crossings in the Jotunhills" }
+  - { rel: culture, kind: inhabits, target: "340", note: "a separate population grazes along the herd tracks of the Gilded Plains" }
 role: brute
 statblocks:
   - { id: the-gilded-apex-dnd5e-standard, system: dnd5e, label: "Standard", cr: 16 }
@@ -17,22 +17,23 @@ review:
   aiWritten: false
   action: keep
 ---
-The Gilded Apex is a land-shaped thing in the oldest sense: tall as a small tower, broad as a storm-front and heavier than the stone it pushes through. Its feeding cycle runs on country-scale patience, so its body becomes the main danger for any people on its route. A season of grazing can turn one corridor into the only practical crossing for every herd, caravan, and hunter behind it.
+A Gilded Apex is a horned grazer as tall as a small tower. Some live in the Jotunhills. Others graze the Gilded Plains, across the sea on Ve. An Apex remembers every crossing it has ever used. It may spend a season grazing its way back and forth across the same pass.
 
-### The field it carries
-Every line the Apex takes becomes a temporary line for others. Open grazing turns to pressure, and dead crossing turns to hard passage. Its presence changes the cost of every second strike around it, because every predator and drover near the lane has to spend strength on footing before spending it on anything else.
+### Where the ground will hold
 
-An Apex arrives without warning, but never alone in effect. It has a range where the grass bends inward around its feet, where drains open and close, where gullies fill, and where every rider can count the sound as a distance marker before they are already in it. In the distance this seems like weather. In the distance, people name it for the weather and forget it is still a living thing.
+The warning sounds like thunder. Then the rider hears the same interval between one roll and the next and feels each footfall through the saddle. Within a mile of the beast, ditches cave in, wells fail and storms break over the stock roads with little warning.
 
-### Neighbor checks
-The Gilded Apex breaks land through a living feeding clock and a territory cycle. The Indelible stores stories in its memory and makes a city of forgetting and recall; the Apex remembers route and ground the way a living beast remembers hunger and wind. Lornsward spreads as a field-mouth, Belwether compels herd motion by sound, and Quarrelhorn projects salt force from distance. The Apex carries none of those verbs. It is the lane-maker whose weight makes every nearby creature choose a worse road.
+Only one route through that mile stays firm enough for a herd. Sometimes the easiest going is along the bottom of an old rut. A moment later the sides give way and the only sound footing is out in the grass. An Apex can cross the broken ground at a run. Up close it can throw a rider down by stamping hard enough to shift the ground beneath the horse.
 
-### Pressure events
-The pass that is never a pass begins when a Jotunhills crossing used for three generations becomes a corridor of broken sod in late dusk. The same pass is still open on the map, but every crossing becomes a test of timing because the Apex has walked the same lane twice before dusk and the second lane holds nothing of the old soil.
+A belwether calls a flock after it. A Gilded Apex drives herds onto its track by breaking up the ground on either side. In the Jotunhills that can put a drover within bowshot of frightened Quarrelhorns, which spit sharp salt at anything that comes too close.
 
-*The plain that forgot a season.* A Gilded Plains farm road that should be safe through the first heat now has a line of trampled earth and no horse prints beyond it. One rider who reached the far side and came back said the land there felt too heavy to step on and turned around. By sunrise the farm elders had counted more bodies and sent for someone with a way to read pressure from distance.
+### Hooks
 
-*The broken compact.* A mining clan and a highland herding line sign an emergency compact to move one week out of a shared valley. The compact holds until the Gilded Apex chooses a second lane across it. Whoever negotiates first to hold a ford will have to move a village. Whoever moves late will have to move both.
+*The second crossing.* Drovers have used the same pass in the Jotunhills for three generations. Yesterday an Apex crossed it twice before dusk. The first time it broke up the road. The second time the road was the only ground that held. A herd is waiting at the foot of the pass, and the drovers need someone to find out when it will be safe to cross.
+
+*The farm road.* On the Gilded Plains a line of churned earth cuts across the farm road. Horse tracks stop there. The one rider who turned back says his horse could barely lift its feet. The farmers want someone who can tell from the footfalls how close the Apex is before they go out to recover the dead.
+
+*The broken compact.* A mining clan and a family of herders have a week to get both villages out of a highland valley. They agreed to take one ford each. An Apex has broken up one approach, and both villages now need the same ford. Neither side will let the other cross first for fear the beast will come back.
 
 <!-- mechanics -->
 <!-- author-notes -->
@@ -40,13 +41,13 @@ GM answers (mysteries-must-have-answers):
 
 WHAT IT IS — a CR16 brute and apex megafauna for this batch, role: brute, with legendary actions, lair, and regional effects required for the high slot. It is a body-scale ecosystem driver, not a spellcaster and not a daemon construct. Its power is weight, route-memory, and pressure.
 
-CANON + EDGE — `magic-gaeic-melodies` links it into the grassland/highland Gaeic ecology without granting it a caster role. `spatial/within 1265` and `originatedIn 1265` are verified place edges to Jotunhills and keep it in a highland corridor that also feeds into the Gilded Plains routes.
+Range: the Jotunhills and the Gilded Plains have separate populations. No herd track connects the two continents. The beast feels the Gaeic echo through the ground.
 
-DISTINCTNESS — Quernmaw and The Indelible are the non-local megas to avoid conflation with. Quernmaw is a beast that shoulders walls aside. The Indelible is mnemonic and memory-binding. Lornsward, Belwether, and Quarrelhorn are the local Gaeic megafauna neighbors to separate from: field-mouth, herd-compeller, and salt artillery respectively. The Gilded Apex is a living megabeast with a migration-lane strategy, physical lair shaping, and a body-first threat profile.
+DISTINCTNESS — Quernmaw and The Indelible are the non-local megas to avoid conflation with. Quernmaw is a beast that shoulders walls aside. The Indelible is mnemonic and memory-binding. A lornsward traps prey in its grass, a belwether leads flocks by song and a Quarrelhorn spits salt. Only the Quarrelhorn shares the Jotunhills in these accounts. The Gilded Apex is a living megabeast with a migration-lane strategy, physical lair shaping, and a body-first threat profile.
 
 ECOSYSTEM ROLE — this creature closes and opens lanes for smaller fauna. Rivestone and Ironsage both face its lane effects, while dawnlopes and Gilded Burrowers shift migration edges to avoid the new pressure. It is not the top of a static food chain; it is the thing that changes where other chains begin.
 
-AUTHOR-NOTES LAYOUT — the full mechanical package is in the companion statblock. Outward edges are one attunement, spatial containment, and one place provenance edge, one-direction only. Reverse edges and derived links are left to graph computation.
+AUTHOR-NOTES LAYOUT — the full mechanical package is in the companion statblock. Outward edges are one attunement, one origin and one habitat, one-direction only. Reverse edges and derived links are left to graph computation.
 
 VOICE — complete prose block, no banned phrase template, no boldface, no AI cadence. final author-notes is the last block.
 

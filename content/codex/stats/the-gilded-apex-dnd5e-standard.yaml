@@ -22,7 +22,7 @@ traits:
   - name: "Route Memory"
     text: "The Gilded Apex keeps a remembered line through every crossing it has ever won. It has advantage on Wisdom (Perception) checks made in its lair, and creatures moving through its territory with the intent to run a long distance have disadvantage on checks to avoid difficult terrain." 
   - name: "One-Legion Gait"
-    text: "The Gilded Apex ignores nonmagical difficult terrain and can cross rough, unstable ground at full speed. Once per turn, a creature it knocks prone by this creature must succeed on a DC 22 Strength saving throw or be carried 5 feet backward."
+    text: "The Gilded Apex ignores nonmagical difficult terrain and can cross rough, unstable ground at full speed. Once per turn, a creature the Gilded Apex knocks prone must succeed on a DC 22 Strength saving throw or be carried 5 feet backward."
 actions:
   - name: "Multiattack"
     text: "The Gilded Apex makes two Gilded Horn attacks."
@@ -54,6 +54,6 @@ regionalEffects:
   - name: "Weighted Country"
     text: "Within 1 mile of the Gilded Apex, migration lanes flatten into one practical route at a time. Travel over dry ground in that radius requires an additional minute every mile for unfamiliar parties to regain certainty in direction." 
   - name: "Echoed Furrows"
-    text: "Fresh sinked channels and collapsed runnels appear in the land while the Gilded Apex lives. Wells, ditches, and old stone lanes become unreliable, and ground noise travels farther than normal." 
+    text: "New sunken channels and collapsed runnels appear in the land while the Gilded Apex lives. Wells, ditches, and old stone lanes become unreliable, and ground noise travels farther than normal." 
   - name: "Passing Weather"
     text: "Weather along established stock routes within 1 mile turns erratic, with storms arriving in short pulses and heat moving in sudden drops. Should the Gilded Apex be killed, these effects fade over 1d10 days as the routes settle."

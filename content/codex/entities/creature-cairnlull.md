@@ -16,11 +16,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A Cairnlull is a fragment of the world's first song caught in a heap of worked stone, playing too quietly to hear and just loudly enough to pull. It looks like any other roadside cairn in Old Tolaria, a waist-high pile of dressed and broken stone marking a path or a grave, and that is the whole of its hunting. Where the ruined country's leylines leak, the old earth-song lingers in the worked stone the Tolarians left, and now and then a cairn catches enough of it to wake into a slow, patient appetite for the people who pass.
+A Cairnlull is a fragment of Gaea's creation-song caught in a heap of worked stone. From the road the tune is just loud enough to hear. It looks like any other roadside cairn in Old Tolaria, a waist-high pile of dressed and broken stone marking a path or a grave, and that is the whole of its hunting. Where the ruined country's leylines leak, the old earth-song lingers in the worked stone the Tolarians left, and now and then a cairn catches enough of it to wake into a slow, patient appetite for the people who pass.
 
 ### How it lulls
 
-The song a Cairnlull plays is small and turned inward, a single snagged bar of the creation-echo that works on the piled stone and on the mood of anyone near it. Turning the stone is the Cairnlull's own power. A bard who sings a Gaeic Melody can change a mood and nothing more. A traveler on the road feels the song as an ease, a sense that the way is long and the cairn looks a good place to sit, that there is no hurry and the path will wait. So they step off the road. They drift toward the stones, and sit, and the longer they sit the harder it is to remember why they meant to go on, and while they rest the cairn is already turning: its stones grinding around one by one to face the thing it has lulled, the path behind it closing as the marker-stones lean across it, until the traveler who meant to pause for a moment is penned in a little yard of stone that was a roadside an hour ago.
+The Cairnlull repeats a single bar of the song. A bard who sings a Gaeic Melody can change what a listener feels or notices. The Cairnlull can also turn the stones.
+
+A traveler who hears it thinks how long the road is and how comfortable the cairn looks. A few steps off the path and there is a stone just the right height to sit on. By the time the traveler thinks to get up, the stones have turned one by one to face the seat. The last two lean together across the way back to the road.
 
 Then it strikes. The cairn comes apart all at once into a brief, grinding violence, the stones rising and falling on the lulled thing in their midst before it has fully understood that the comfortable heap it sat against is the thing killing it. A Cairnlull is no brawler. It gets one good ambush out of surprise and the lull, and against anything that shook off the ease or never sat down it is slow and clumsy and easily broken. Its whole craft is in not being recognized until someone has stopped walking.
 
@@ -36,7 +38,7 @@ What actually ends one is to break the catch instead of the song. The worked sto
 
 *The cairn that moved.* A waystation on an Old Tolaria road has buried three travelers this season at a cairn that the keeper swears was a hundred paces further out last year, and is now close enough to the door that he will not go past it after dark. He wants it gone. He does not know that breaking it only buys a season, and the mason he hires to clear it has no intention of hauling the stones the half-day's distance that would actually end the thing.
 
-*The penned survey.* A surveyor mapping the leaking leylines of Old Tolaria for a southern patron has gone quiet, and the last marker on her chart sits beside a roadside cairn. She is alive, lulled, penned in a yard of turned stone a few feet off a road her relief party will walk straight past, because the path looks unbroken and the cairn looks like every other cairn, and no one searching for her thinks to wonder why this one faces the wrong way.
+*The penned survey.* A surveyor mapping the leaking leylines of Old Tolaria for a southern patron has gone quiet, and the last marker on her chart sits beside a roadside cairn. She is alive, pinned by the ankle in a yard of turned stone a few feet off a road her relief party will walk straight past, because the path looks unbroken and the cairn looks like every other cairn, and no one searching for her thinks to wonder why this one faces the wrong way.
 
 *The quarry of cursed stone.* A builder has discovered that Old Tolaria's dressed cairn-stone is the finest cut rock for a day's ride and free for the hauling, and has begun carting it off to raise a new manor. He does not know what some of those stones have caught, or that he is about to set a Cairnlull's snagged song into the walls of a house full of sleepers, where the nearest road to lull them off is the upstairs hall.
 

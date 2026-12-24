@@ -20,7 +20,7 @@ languages: ["—"]
 cr: 11
 traits:
   - name: "Distributed Node"
-    text: "The visible boles are one node of a root-felt running the whole valley. When the lodechord drops to 0 hit points, its chord falls silent and the node dies, but the felt survives: within one season, sometimes two, it pushes up a fresh node within a mile, and the network re-coordinates around it. To end a lodechord for good, the valley's root-felt must be burned out and the heart-knot destroyed past regrowth — killing the boles alone buys only a season or two."
+    text: "The visible boles are one node of a root-felt running the whole valley. When the lodechord drops to 0 hit points, its chord falls silent and the node dies, but the felt survives: within one season, sometimes two, it pushes up a fresh node within a mile, and the network re-coordinates around it. To end a lodechord for good, burn the valley's root-felt and every plant that carried the chord. Then salt the heart-knot or quarry it out below the deepest roots."
   - name: "Conductor"
     text: "Allied highland singers of its network (such as heathbrae, stonecarol, and scarpdrone) within 120 feet that can hear the lodechord add 3 (its Charisma modifier) to their damage rolls and can't be charmed or frightened. If the lodechord dies, these creatures lose this benefit and act independently and without coordination."
   - name: "Standing Chord"

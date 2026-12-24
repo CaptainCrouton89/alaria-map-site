@@ -17,7 +17,7 @@ review:
 
 **Worshipped by:** The Uihonaii orcs. Each named ancestor-tree in their long groves grew from the body of the relative whose name it carries; an Uihonaii village reads, to outsiders, as a forest of dead family.
 
-The Druidic ancestor tradition the elves carry honors renewal as cycle — passive, ecological. Uihona's renewal is labor. A body takes root by itself, but it has to be in the grove to do it. The tribe carries every one of its dead home, farther in each generation, then clears the ground, lays the body in it and tends the trunk. She accepts the work and gives back trees, and her gift cannot be received without it. The Uihonaii have no separate funeral rite. The funeral is the carrying and the laying down. The mourning is the next twenty years.
+The Druidic ancestor tradition the elves carry honors renewal as cycle — passive, ecological. Uihona's renewal is labor. A body takes root by itself, but it has to be in the grove to do it. The tribe carries every one of its dead home, farther in each generation, then clears the ground, lays the body in it and tends the trunk. They honor Uihona with that work. The grove was already turning their dead into trees long before anyone prayed to her. The Uihonaii have no separate funeral rite. The funeral is the carrying and the laying down. The mourning is the next twenty years.
 
 <!-- author-notes -->
 

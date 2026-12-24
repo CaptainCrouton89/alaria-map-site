@@ -41,7 +41,7 @@ Whole stretches of Jotun territory have changed hands after a scarpfall died in 
 
 A scarpfall can be killed for good. Break the moving mass apart, or wear it down until it can no longer hold its shape, and the charge that animated the slope is spent. That slope will not wake again.
 
-Anyone fighting a scarpfall has to keep their footing on a moving mountainside. The only sure way to survive one is to get off the slope and let it pour itself out on empty rock, and a party pinned in a pass cannot do that. The giants advise travelers to avoid the ground below a slope that is close to waking and to keep quiet near it.
+Anyone fighting a scarpfall has to keep their footing on a moving mountainside. The only sure way to survive one is to get off the slope and let it pour itself out on empty rock, and a party pinned in a pass cannot do that. Jotun hunters teach their young to keep clear of a slope that is close to waking and to pass it in silence.
 
 ### Hooks
 

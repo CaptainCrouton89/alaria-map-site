@@ -27,7 +27,7 @@ The Wildwood covers roughly 400 miles north to south and 300 miles east to west,
 
 **Central Wildwood:** The forest transitions to wetter ground as the Tolkarsus spreads into marshes and flood plains. The Plenjorn Swamp here is the source of the healing waters that every power in the region covets. Glivornax, to the west, holds the body of the swamp and its southern marshes. Tarn holds the eastern river-mouth, and the Contested Shore between them changes hands. The Yugurbas Dyos, a contested swamp-meadow transitional zone, lies between Hedroscobb and Glivornax to the south, and the two states have fought over it for longer than anyone remembers.
 
-**Northern Wildwood:** The Ryunimir Forest in the northwest is the domain of the Uhionai, older, stranger, with trees that were once orcs and orcs that will become trees. To the northeast, the lake-dotted hills of Grieb territory stretch toward Cykravikus Lake, where the aquatic Griebi fish their cold waters and answer to their hag queen.
+**Northern Wildwood:** The Ryunimir Forest in the northwest is the domain of the Uhionai, older, stranger, with trees that were once orcs and orcs that will become trees. In the hills to the northeast, the aquatic Griebi fish the cold waters of the Grieb Lakes and answer to their hag queen.
 
 **Eastern Edge:** Where the forest thins into the Steppe of Aziirn, the Shazuihni boar riders make their camps. They're not truly a forest people; they're raiders who use the forest as cover for their endless attacks on everyone else.
 

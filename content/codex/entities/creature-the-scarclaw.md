@@ -7,7 +7,7 @@ tags: ["creature", "highland", "skirmisher", "mineral", "fungal"]
 weight: minor
 atmosphere: dangerous
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "the creature reads Golus-stitched rhythm shifts as a signal for when to drive its burst leap" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "the cat feels the same pulse of the Gaeic song as the tanglefens and leaps when they break cover" }
   - { rel: culture, kind: originatedIn, target: "4466", note: "Tethryn mountain escarpments where the old seams keep old water and old stone under strange pressure" }
 role: skirmisher
 statblocks:
@@ -16,23 +16,23 @@ review:
   aiWritten: false
   action: keep
 ---
-The Scarclaw is a rangy rock-hunter of Tethryn's broken edges, all tendon and shoulder, that spends its life between hard ledges and loose shoulder-shelved dirt. It reads a cliff line before it moves, then launches from a seam with a burst that lands it where prey does not expect weight, and its claws turn the landing into a hard argument the whole time.
+The Scarclaw is a rangy cat that hunts from the cliffs of Tethryn. It moves along narrow ledges above wet gullies and waits in a cleft until something stirs in the reeds below.
 
-### A predator of seams
+### What the cat watches
 
-A Scarclaw's appetite is narrow. It does not spend much time in open ground, and it does not linger in dense brush. It uses scar ledges as a boardwalk, then drops into gullies and reed runs to hit what is already moving. A Scarclaw can keep the pace of a wounded tanglefen, and a Tethryn guide who knows this will tell you that when the little vermin go still, the cliff is about to move.
+In the gullies, tiny swimmers called tanglefens strip the film of fungus off submerged wood. They leave a glitter of wet spores behind. A goat stepping into the channel sends them darting out of cover. A guide who sees a fresh trail of spores at a crossing looks up before stepping into the water.
 
-That is the creature's hinge. Tanglefens carry the signal of a change in the moss-film, and the Scarclaw answers it, which is why the two rise and fall together over the same old channels. The Sporeglass can foul that channel by forcing a gas burst at the wrong moment, and Scarclaws on that side of the ridge either feed on the panic it makes or go hungry because every pass holds one less prey trail.
+Where a Sporeglass grows in the wet clay, a burst from its vent can throw the tanglefens clear onto the bank. A Scarclaw can pick them off there or use the cloud to close on larger prey. A pulse from a Mirethrone can delay the burst and send the cat leaping too soon.
 
 ### How it fights
 
-The Scarclaw is a light ambush predator. It wins by arriving from the wrong angle, and it is in trouble the moment a fight becomes a standing one.
+A Scarclaw needs a clear run or drop of twenty feet to put its full weight behind a leap. It can knock a grown person flat with its shoulder, then rake with both claws. If the prey keeps its feet, the cat has little room to fight on the bank.
 
 ### Hooks
 
-*The herder at the wrong ridge.* A ridge-herd loses seven goats in a dry week and blames a raiding pack across the old path. The woman watching the flock says the Scarclaw tracks tell it plainly, because every jump ends where the tangle line was chewed down and nowhere a broken hoof would land.
+*The herder at the wrong ridge.* Seven goats have gone missing in a dry week. The herders are hunting a pack on the far side of the ridge. The woman who waters the flock has found the prints of one large cat beside the pool. All seven sets of hoofprints end in the same glitter of tanglefen spores just below the ledge.
 
-*Skin for a charm.* A shrine-brother wants a Scarclaw hide for a season charm and sends three hunters in by night. The first comes back with a shoulder split by something he swears was a thrown stone, and the second comes back with a tanglefen nest in his pack and no claw at all.
+*Skin for a charm.* A shrine-brother sends three hunters out by night for a Scarclaw hide. The first comes back with a split shoulder. A stone struck him when a cat sprang from a crumbling ledge. The second has brought back a tanglefen nest for bait. The third is still on the ledge above the channel, watching the cat follow the trail of spores from the nest toward the shrine.
 
 *The closed corridor.* A survey crew maps a clean highland route in spring and finds it useless by summer: a Scarclaw has claimed the only crossing seam, and the Mirethrone in the mire below keeps the channel wet enough that the cat never has to leave. Reopening the route means deciding which of the two to move first.
 
@@ -43,7 +43,7 @@ WHAT IT IS / NICHE. CR 2, role SKIRMISHER, highland hunter with a burst-ambush p
 
 DEDUP. vs Quarrelhorn (a mobile Jotunhills grazer that spits salt shards) and vs Belwether (a ram that drives flocks by song). The Scarclaw is a light, mobile ambush predator with no mineral body and no ranged defence.
 
-EDGE (outward). cosmology/attunedTo -> magic-gaeic-melodies (Golus-seam rhythm in Tethryn). culture/originatedIn -> 4466.
+EDGE (outward). cosmology/attunedTo -> magic-gaeic-melodies (the Gaeic echo in Tethryn). culture/originatedIn -> 4466.
 
 FOOD-WEB LINKS (named siblings). Follows Tanglefen movement; rerouted by The Sporeglass's bursts; cut off when Stonegrout seals a scar; held in place by The Mirethrone's wetted channels.
 

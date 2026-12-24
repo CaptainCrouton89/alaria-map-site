@@ -45,7 +45,7 @@ The ground the stillswell held also opens up. The herds are slow to trust it, bu
 
 ### Hooks
 
-*The closing road.* A trade track has run straight across the Gilded Plains for a generation. Now the caravan beasts refuse to go past a certain mile, and the long detour is bleeding a merchant house dry. A stillswell has shifted its territory across the road. The house can move the route at ruinous cost, or it can pay someone to kill the largest thing on the plain.
+*The closing road.* A trade track has run straight across the Gilded Plains for a generation. Now the caravan beasts refuse to go past a certain mile, and the long detour is bleeding a merchant house dry. A stillswell has shifted its territory across the road. The house can move the route at ruinous cost, or it can pay someone to kill the largest hunter on the plain.
 
 *The swell against the wind.* The party is crossing the plains with a herd and its drovers from along the Kugotori. A long, low wave rolls through the grass toward the column, though there is no wind. The drovers are already running the herd the other way and shouting for the outriders to come in now. The stillswell will reach the slowest rider first, or the one who is too far out to hear.
 
@@ -72,7 +72,7 @@ STATBLOCK. stillswell-dnd5e-standard, CR15, PB+5. SRD analog: Purple Worm, refla
 
 Possible answers: What killed the stillswell in "The windfall"?
 
-Poison. The merchant house from "The closing road" drove a herd of dosed bulls into its range, and the bulls in its gullet still carry the house's brand. The meat is poisonous, and the first gristleskulks to feed are dying.
+Poison. The merchant house from "The closing road" tethered dosed bulls just outside its range and left them stamping there, and the bulls in its gullet still carry the house's brand. The meat is poisonous, and the first gristleskulks to feed are dying.
 
 Another stillswell. The wounds are bites as wide as a barn door. The winner lies still under the grass beside the carcass and takes the scavengers that come to feed, so the packs are smaller every night.
 

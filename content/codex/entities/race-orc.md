@@ -23,7 +23,7 @@ The mortals sheltering nearest the mountain should have died. Deoric, the langua
 
 Every orc since has inherited that hardiness and can live where other peoples cannot. The eruption also shaped how orcs think. They treat survival and warfare as a single discipline. Other peoples often find that alarming and call it savagery.
 
-Orcs know how they were made. Their tradition places the start of the Long Winter at Yugurbas Dyos, a marsh on the contested border between Hedroscobb and Glivornax. The orcs have kept the daemon's name for the marsh longer than anyone can remember. No one knows whether the first orcs knew who Dyos was or simply believed they had been made there.
+Orcs know how they were made. Their tradition places the start of the Long Winter at Yugurbas Dyos, a marsh on the contested border between Hedroscobb and Glivornax. The orcs have kept the daemon's name for the marsh longer than anyone can remember. No one knows whether the orcs who settled the marsh knew who Dyos was or had simply inherited the name.
 
 > Other peoples ask where they came from and answer with a story. We were spared the asking. We come from here, from the cold that ate the gods, and not one of us has ever mistaken it for a home.
 > — held among the orcs of Yugurbas Dyos

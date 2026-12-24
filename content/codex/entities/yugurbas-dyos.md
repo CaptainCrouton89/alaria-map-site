@@ -8,7 +8,7 @@ zoomLevel: 4
 tags: ["geography", "swamp", "contested"]
 sources: ["all_sections_formatted/Clueanda.md#L5406"]
 relations:
-  - { rel: spatial, kind: within, target: "1022" }
+  - { rel: spatial, kind: within, target: "1195" }
 ---
 Yugurbas Dyos is a marsh on the border between Hedroscobb and Glivornax, where the southern Wildwood gives way to the Tolkarsus watershed. The Hedroscobbi call it the Algae Fields. The Glivornaxi call it Sacred Waters. Both claim it, and they have been killing each other over it for longer than anyone remembers, in what is called the War of the Marshes.
 

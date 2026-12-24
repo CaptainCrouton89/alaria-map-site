@@ -69,6 +69,6 @@ regionalEffects:
   - name: "The Unmoving Sun"
     text: "Within 6 miles of the lair it is always blazing noon: no rain falls, the nights give no relief from the heat, and the water a traveller must carry to cross the region is twice what the distance would otherwise demand."
   - name: "The Dry Dominion"
-    text: "Wells, springs, and grass-springs within 6 miles fail or run brackish, and where the dominion's edge laps onto neighboring grassland the turf withers back to bare dirt within a season."
+    text: "Wells, springs, and grass-springs within 6 miles fail or run brackish, and the grass around the springs withers back to bare dirt within a season."
   - name: "The Gathered Court"
     text: "Scavengers, shimmer-things, and other lesser desert creatures grow numerous and bold within 6 miles, drawn to a place where everything else is dying of thirst. Should the Long Noon be destroyed, the rain returns and the wells refill over the course of 1d10 days, and the gathered creatures scatter back into the open waste."

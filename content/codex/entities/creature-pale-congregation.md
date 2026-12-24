@@ -25,13 +25,13 @@ Dig into the floor of the grove and you find the organism itself, a mat of pale 
 
 The fungus needs dead bodies that stay whole. In most country a corpse in warm standing water rots to slime within a week and is no good as a host. Plenjorn is different because the Grand Tolkarsus runs through it, carrying the healing power that Tarn and Glivornax fight over. That power works on dead flesh as well as living, and it keeps a drowned body whole and supple for months.
 
-The Glivornaxi, the orcs who guard Plenjorn, lose dozens of warriors each summer in the War of the Marshes. The river takes those bodies and preserves them, and the Congregation grows its communicants from them. A Glivornaxi whose wounds were healed in the river may later see his drowned cousins walk out of the reeds with pale growths like flowers on their faces.
+The Glivornaxi, the orcs who guard Plenjorn, lose dozens of warriors each summer in the War of the Marshes. Their kin carry the dead home from Yugurbas Dyos and lay them in the river at Plenjorn. The water preserves the bodies, and the Congregation grows its communicants from them. A Glivornaxi whose wounds were healed in the river may later see his drowned cousins walk out of the reeds with pale growths like flowers on their faces.
 
 The corpse is all that remains of the person in a communicant. The fungus alone moves it, so turning the undead has no effect. No necromancer made it or commands it.
 
 ### The communion
 
-The Congregation also takes the living. A communicant breathes out a slow pale cloud of spores, which get into the blood of anything close by. A creature that breathes in too much stops being afraid and begins to walk, quite calmly, toward the fungus. People who were pulled out in time call it the most reasonable feeling they have ever had. They were certain that the right thing to do was lie down in the soft pale ground and rest. Those who are not pulled out do lie down, and they drown. In a season or two they come back up as communicants.
+The Congregation also takes the living. A communicant breathes out a slow pale cloud of spores, which get into the blood of anything close by. A creature that breathes in too much stops being afraid and begins to walk, quite calmly, toward the fungus. People who were pulled out in time call it the most reasonable feeling they have ever had. They were certain that the right thing to do was lie down in the soft pale ground and rest. Those who are not pulled out do lie down, and they drown. A body that settles on the mat comes up as a communicant within days. Elsewhere in the grove it can take a season or two for the threads to reach it.
 
 In a fight, the Congregation uses the cloud to hold ground. It fills the space a party has to cross, and anyone who breathes it may be poisoned as well as lured. The fungus is in no hurry to kill them, since a victim who walks in and drowns gives it a whole body to use.
 
@@ -45,9 +45,9 @@ There are two ways to end a Congregation. The first is to burn out the mat, whic
 
 *The reasonable dead.* A Glivornaxi war-party went into the drowned wood to recover its honoured dead from last summer's fighting and has not come back. The scouts sent after them report the missing warriors already walking the grove, crowned in pale flowers, moving toward anyone who calls their names. The orcs cannot bring themselves to burn kin who still wear their faces. They will pay an outsider to do it, before another of them walks in to try talking the dead home.
 
-*The larder.* A naturalist working the edge of Plenjorn has worked out that the Congregation spreads because the river preserves the dead. To prove it, the naturalist means to deny the fungus a fresh corpse and watch a grove starve. The experiment needs a body the river would otherwise have kept, and the orcs would reclaim any such body for the water. The only way to get one is to steal the body of a fallen Glivornaxi warrior, and Plenjorn's guardians answer that kind of theft with spears.
+*The larder.* A naturalist working the edge of Plenjorn has worked out that the Congregation spreads because the river preserves the dead. A narrow strip of threads connects a patch of fungus at the edge of the grove to the rest of the mat. A single fallen Glivornaxi warrior lies in that patch. The naturalist wants to cut the threads and see how long the patch survives without the body. Someone will have to steal the warrior and hide him from his kin, who would put him straight back in the water. Plenjorn's guardians answer that kind of theft with spears.
 
-*The spores went upriver.* A communicant has been found a long way above the drowned wood, in clean water near a Tarni shrine. The mat does not reach that far, and a body does not drift against the current, so someone or something brought it there. If a Congregation can be seeded in the upper Tolkarsus, the river that heals the living could spread communicants through the heart of Tarn.
+*The spores went upriver.* A communicant has been found a long way above the drowned wood, in clean water near a Tarni shrine. The mat does not reach that far, and a body does not drift against the current. Someone carried the fungus upriver. If it takes root at the shrine, the current could carry spores past every Tarni landing between here and Plenjorn.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -69,7 +69,7 @@ NAMING — "Pale Congregation" (the one distributed mind = one congregation; spo
 
 Prose pass: the blurb now allows spores to spread to any nearby corpse, as in Fruiting Death. The killing-season is the summer harvest described in `yugurbas-dyos.md`. The cloud's poison follows Communion Spores in `pale-communicant-dnd5e-standard.yaml`.
 
-Changed facts: both Tarn and Glivornax claim the healing water, and the communicant in hook 3 was brought upriver, since a body cannot drift there. The statblock now has a communicant at 0 hit points burst only once it is destroyed.
+Changed facts: both Tarn and Glivornax claim the healing water, and the fungus in hook 3 was carried upriver, either in a communicant or before one formed. The statblock now has a communicant at 0 hit points burst only once it is destroyed.
 
 Possible answers: How did the communicant in "The spores went upriver" get there?
 
@@ -77,4 +77,4 @@ A Glivornaxi war-band brought it by boat and left it by the shrine at night, to 
 
 The naturalist from "The larder" stole a warrior's body and hid it upriver, where the orcs would not search. It fruited there.
 
-It walked there as a living person. A Tarni scout breathed the spores, was pulled out in time and went home. Weeks later he lay down in the water by the shrine and drowned, and the fungus grew from his body. Anyone else who was pulled out of the cloud could do the same.
+A Tarni scout carried spores home in the lining of his wet coat. When his boat capsized by the shrine, he drowned. The spores took hold in his body, and the first pale growths still cling to the seams of the coat.

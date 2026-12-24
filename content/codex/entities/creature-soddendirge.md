@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A soddendirge is a spirit made of grief that stands over the water where people have drowned. Most often the trouble starts with a bellcanticle, a ring of reeds that sings a distorted phrase from one of the Gaeic Melodies. These melodies are echoes of the song Gaea used to create living things. The reeds draw people into the water to drown, season after season.
+A soddendirge forms from the grief of people whose kin have drowned in the same stretch of water. Most often the trouble starts with a bellcanticle, a ring of reeds that sings a distorted phrase from one of the Gaeic Melodies. These melodies are echoes of the song Gaea used to create living things. The reeds draw people into the water to drown, season after season.
 
 In time the grief of those who lost someone there and the song that killed their kin take shape together. A tall column of dark water rises over that stretch of fen, hunched like a mourner, and sings the same phrase.
 
@@ -24,15 +24,15 @@ In time the grief of those who lost someone there and the song that killed their
 
 The stretch of water where the victims drowned is about a mile long. A soddendirge forms from the water and grief of that reach and cannot leave it. Beyond the edge the wraith thins back into the water. Any attempt to lure it onto better ground or cut it off from the fen fails.
 
-Destroying the wraith does not end it. The column falls back into the water and rises over the same reach about ten days later. It keeps coming back until every body in the silt has been carried out of the reach and burned.
+Destroying the wraith does not end it. The column falls back into the water and rises over the same reach at the next nightfall. It keeps coming back until every body in the silt has been carried out of the reach and burned.
 
 The Tarni who live nearest treat such a reach as closed water. They leave it unmarked and take other routes. If a soddendirge has held its mile for a generation, a generation of drowned bodies is still down in the silt beneath it.
 
 ### What it musters
 
-The drowned in that silt rise as lesser haunts, and the soddendirge commands them with its keening. Some are half-formed things that drowned after the wraith took shape. Others are bog-lights, or reed-cutters who drowned and came back with no power to think. They answer the keening and move where it sends them.
+The lesser haunts are echoes of the people who drowned here. Each body in the silt has one. Some look like bog-lights, others like reed-cutters repeating the last few strokes of a sickle. They answer the keening and move where it sends them.
 
-Alone, a haunt of this fen is a fright and little more. Within hearing of the dirge it grows steadier and bolder, and the soddendirge can aim it at a target, so the haunts of a reach fight together as one company. The wraith can afford to lose haunts in a fight. There are always more in the silt, and as long as it keeps singing, any haunt destroyed over the reach rises again by the next night.
+Alone, a haunt of this fen is a fright and little more. Within hearing of the dirge it grows steadier and bolder, and the soddendirge can aim it at a target, so the haunts of a reach fight together as one company. The wraith can afford to lose haunts in a fight. A destroyed echo returns at the next nightfall unless its body has been carried out and burned. Each body burned ends one echo.
 
 ### What it does to the living
 
@@ -55,7 +55,7 @@ WHAT IT IS — the bog-wraith of the Wave 15 cluster (Batch A): role leader, CR 
 
 CANON / DEATH HYGIENE (world-systems-invariants.md, Death row): three-strand death (soul→Astral, shadow→Malstaris, spirit→Celestia while the true name is remembered). The soddendirge is explicitly NOT undead and NOT a necromancer's work — it is a PLACE'S GRIEF knotted into a standing spirit, and turning/rebuke does nothing (stated ONCE, briefly, woven into "What it does to the living," NOT as the opener, varied wording — previously worded "you cannot rebuke water for being deep"). It makes NO claim about which strand of its drowned goes where; it is an ecological place-haunt, not a strand-mechanic. This keeps the daemon substrate/knowledge/worship gates and the strand-roads untouched. The Echomoss link is canon-true: Echomoss "reads the name you grieve from the resonance you carry and calls you off the trail in a loved one's voice" (creature-echomoss.md) and is gaeic-attuned; the soddendirge works the same grief-resonance register on its drowned's names — this is the song-death↔memory link the cluster was told to make.
 
-DEDUP — distinct from the Pale Congregation (a fungal mind that PUPPETS drowned bodies as fingers; biological, mobile across acres). The soddendirge animates nothing physical — its haunts are the drowned's own risen spirits/bog-lights, and it is BOUND to one mile, a leader that musters, not a colony that walks. Distinct from Lacuna (eats the spirit-strand/true-name; a void predator) — the soddendirge USES held names as a grief-lure, it does not consume the name-strand. Distinct from Hoargall (a cold MEMORY-gel that digests the drowned, Pelus/water-attuned, CR9 brute) — the soddendirge is a spirit-haunt leader, not an elemental gel, and shares Plenjorn with it without overlap. No "what it is not" content in the body.
+DEDUP — distinct from the Pale Congregation (a fungal mind that PUPPETS drowned bodies as fingers; biological, mobile across acres). The soddendirge animates nothing physical — its haunts are echoes of the drowned, one per body in the silt, and it is BOUND to one mile, a leader that musters, not a colony that walks. Distinct from Lacuna (eats the spirit-strand/true-name; a void predator) — the soddendirge USES held names as a grief-lure, it does not consume the name-strand. Distinct from Hoargall (a cold MEMORY-gel that digests the drowned, Pelus/water-attuned, CR9 brute) — the soddendirge is a spirit-haunt leader, not an elemental gel, and shares Plenjorn with it without overlap. No "what it is not" content in the body.
 
 CLUSTER CROSS-LINKS (prose): names the Bellcanticle as the song whose drowning made it (formerly "a bellcanticle's curdled note, most often") — it haunts where the singer's song died, the cluster's "haunts where the song died" node. Shares the fen-folk/cutters with Siphonverse and Bellcanticle. The residue it and the singer leave is what Battenstipe fruits on (covered in A5).
 
@@ -69,4 +69,4 @@ VOICE — no boldface, straight quotes, definitional opening, burstiness, no rul
 
 Prose pass: the explanation of the reeds and the song uses the public descriptions in `creature-bellcanticle.md` and `magic-gaeic-melodies.md`. The original dates the closure of the mile to three generations ago and gives no age for the path. The pet name belongs to the son, as in the original.
 
-Changed facts: the page now says outright that a destroyed soddendirge forms again after about ten days unless the bodies are removed and burned. The ten-day figure is new. The closed mile is in eastern Plenjorn because Tarn holds the eastern river-mouth.
+Changed facts: the wraith and its echoes form again at the next nightfall. Burning a recovered body ends its echo and burning the last ends the wraith. The closed mile is in eastern Plenjorn because Tarn holds the eastern river-mouth.

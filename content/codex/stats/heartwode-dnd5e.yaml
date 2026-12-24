@@ -25,7 +25,7 @@ languages: ["—"]
 cr: 9
 traits:
   - name: "One Body, Many Trunks"
-    text: "The statblock represents the grove's core. The Heartwode is a single clonal organism spread across acres as many trunks joined by one root-mat. Felling a trunk away from the core deals no lasting harm — the mat regrows it within a season — and the only way to end the whole organism is fire enough to char the entire root-mat, or to resolve why it turned hostile."
+    text: "The statblock represents the grove's core. The Heartwode is a single clonal organism spread across acres as many trunks joined by one root-mat. Felling a trunk away from the core deals no lasting harm — the mat regrows it within a season — and only fire enough to char the entire root-mat kills the organism. Removing the cause of its hostility can end the attacks without killing it."
   - name: "Rooted Vigor"
     text: "At the start of its turn, the Heartwode regains 15 hit points if it has at least 1 hit point and has not taken fire damage since its last turn."
   - name: "Thirst of the Grove"
