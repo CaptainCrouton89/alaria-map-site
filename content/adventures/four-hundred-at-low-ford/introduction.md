@@ -41,7 +41,7 @@ The camp is eight cards on the table, and nobody counts single refugees. [Runnin
 | Evening | Dates, 3376 SD | Where | What happens |
 |---|---|---|---|
 | [1. One night to pack](/adventures/four-hundred-at-low-ford/one-night-to-pack) | 10 and 11 Greysky | Low Ford | The camp crosses the river ahead of a pack of silvertongues |
-| [2. The gate at Goza](/adventures/four-hundred-at-low-ford/the-gate-at-goza) | 12 Greysky | Goza | The players argue the camp through a closed border |
+| [2. The gate at Goza](/adventures/four-hundred-at-low-ford/the-gate-at-goza) | 12 and 13 Greysky | Goza | The players argue the camp through a closed border |
 | [3. Gray skin](/adventures/four-hundred-at-low-ford/gray-skin) | 14 to 20 Greysky | Goza and Petra | Somebody is killing refugees for a bounty |
 | [4. The southern woods](/adventures/four-hundred-at-low-ford/the-southern-woods) | 20 Greysky to 3 Lowlight | The woods south of Goza | The camp walks to the sea |
 | [5. Bread and paper](/adventures/four-hundred-at-low-ford/bread-and-paper) | 4 to 7 Lowlight | Hovi | An agent buys mine deeds with bread |
@@ -128,7 +128,7 @@ Any one of the ways in the last column is enough. If the players miss one, let t
 | Refugees are killed for the bounty | Aldina; the clerk Tibbex suspects | The blue marks; Tibbex's pay-book; the ghoul called Sweeper, who buried the bodies; Aldina, if confronted |
 | The stolen grain | Zadrik; the factor; Drazvik Strugmar knows enough | Scraped marks on the sacks; Zadrik's receiving book; a pilot who saw the cargo change ships |
 | Vekka's deed and pin | Vekka | She tells them once Trust has reached 3, and by the end of evening 5 in any case; Zadrik asks after "the Grømgar paper"; Stigga remembers whose daughter she is |
-| Taluskylä is Ubrik soil | Zephryx Sandelyx; Captain Santori | Zephryx; the boundary stone at the head of the bay; the tax rolls in Kisko |
+| Taluskylä is Ubrik soil | Zephryx Sandelyx; Captain Santori | Zephryx; the boundary stone on the north shore of the bay; the tax rolls in Kisko |
 | The Madero family of Watar pays Zephryx | Zephryx and the Madero | She admits it when a ship is needed |
 | Orrik has promised to sell his family's deed | Orrik and Zadrik | Zadrik says so at Hovi; Orrik's children have new boots |
 
