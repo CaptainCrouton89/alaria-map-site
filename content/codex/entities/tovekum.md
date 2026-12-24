@@ -24,7 +24,7 @@ The creek and the sheltered water behind the island give fish, crab and shellfis
 
 One wood fire is allowed. It is small, and it is lit after dark under the roof of the boat shed. Anyone who has finished making something that day brings it there, whether it is a paddle, a net or a child's sandal. The maker lays it on a flat stone and says aloud who is going to use it. This is the old rite of Krondeum, the forge daemon. Few of them could keep it in the pens, where nothing they made was theirs to give. On most evenings there is a line.
 
-Wenna Corvekan, who is seventy, keeps the roll of names beside the same fire. She asks each newcomer what name they want written. Some give the one they were born with. Others choose a new one, and she writes it without comment. Newcomers also bring her the names of people who died in the pens, because a spirit in Celestia lasts only as long as somebody remembers its name. On the night the year turns, the names of the dead are read aloud to Grømnuul, and the reading now takes most of the night.
+Wenna Corvekan, who is seventy, keeps the roll of names beside the same fire. She asks each newcomer what name they want written. Some give the one they were born with. Others choose a new one, and she writes it without comment. Newcomers also bring her the names of people who died in the pens, because nobody there was allowed to write them down. On the night the year turns, the names of the dead are read aloud to Grømnuul, and the reading now takes most of the night.
 
 > What name do you want written? Take your time. The last person who asked you was filling in a manifest, and I am not.
 > — Wenna Corvekan, to a new arrival

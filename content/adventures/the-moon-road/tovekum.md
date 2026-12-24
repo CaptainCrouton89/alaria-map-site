@@ -85,7 +85,7 @@ Go round the table and ask each escapee, as Wenna: **What name do you want writt
 
 Sessa Ovrekan, from the second group, asks to see how hers is done. Wenna turns the book round, gives her the pencil and moves the lamp. It takes some time. Nobody behind her in the line says anything about it.
 
-Then Wenna turns to the back of the book and asks each of them a second question: **Whose names have you brought?** These are the people who died in the pens. A spirit in Celestia lasts for as long as somebody remembers its name, and once a year these are read aloud. Each escapee may give one or two. Let the players invent them, with one fact each if they like. Keep the list. It is read again at the end of the campaign.
+Then Wenna turns to the back of the book and asks each of them a second question: **Whose names have you brought?** These are the people who died in the pens. Nobody in the pens was allowed to write them down. On the night the year turns, they are read aloud to Grømnuul. Each escapee may give one or two. Let the players invent them, with one fact each if they like. Keep the list. It is read again at the end of the campaign.
 
 **The missing.** Somebody may give the name of a person who is lost and not dead: Sibba, or Tavia if she is still at Penlang, or Marrun's brother. Wenna has a list of the living and a list of the dead. She looks from one to the other. Then she turns to a clean page, rules a line across the top and asks how it is spelled. By morning people who have lived here for ten years are standing in front of her with names for the new page. Orsa Pennekan is the first. If Tavia is here, she looks up at the two names that Orsa gives. She knows both boys. They were well in the spring, and the younger one has learned to whistle.
 
