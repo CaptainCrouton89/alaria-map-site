@@ -3,14 +3,14 @@ title: "Evening 8: The tide"
 position: 80
 summary: "In Awobiso a food taster is accused of poisoning the patrón, and nobody in the city will stand for her. The bout that decides it is fought while the sea comes into the pit."
 playtime: "3–4 hours"
-visits: ["3733", "3786", "3750", "3761", event-blood-pact, person-don-jacopo-marrovini, person-caterina-marrovini, person-tommasa-lanti, person-corrado-marrovini, person-nerina, person-red-the-screaming-blade]
+visits: ["3733", "3786", event-blood-pact, person-don-jacopo-marrovini, person-caterina-marrovini, person-tommasa-lanti, person-corrado-marrovini, person-nerina, person-red-the-screaming-blade]
 ---
 
 Highsun 7 and 8, in [[3733|Awobiso]]. The players land at dawn on the 7th and have that day to ask questions. The bout is on the afternoon of the 8th, when the tide comes in. It is a trial and not one of the four questions.
 
 ## What has changed
 
-[[person-don-jacopo-marrovini|Don Jacopo]] has sent for the players. They landed in the Isles on the 1st of Greenreach, so they cannot have had a part in the older attempts on his life. Whoever holds their debt lets them go early, because every fighter has to be in Awobiso by the 13th anyway. They left Yibiye on the 6th, one day's sail away.
+[[person-don-jacopo-marrovini|Don Jacopo]] has sent for the players. They landed in the Isles on the 1st of Greenreach, so they cannot have had a part in the older attempts on his life. Whoever holds their debt lets them go early, because every fighter has to be in Awobiso by the 13th anyway. They left Yibiye on the 6th, one day's sail away. Caterina, Corrado and Tommasa were there for the play and came home a day ahead of them.
 
 Three earlier results can be seen from the ship:
 
@@ -52,30 +52,29 @@ The man is Corrado. He asks the players their names, checks them against his lis
 
 He tells them what he can:
 
-- They do not have to do it. Nobody will add to their debt if they refuse.
-- Nobody will pay them if they accept.
+- They do not have to do it. Nobody will add to their debt if they refuse, and nobody will pay them if they accept.
 - If they bring proof before the bell tomorrow, there will be no bout. He would prefer that.
 - Asked why nobody will stand for her: "Because half of them think she did it, and the other half think they know who did."
 
 They have a house on the second terrace, kept by a widow named Carmela, with one big room and a fire. They are free to go where they like in the city until the bell. Don Jacopo expects them in the chart room at noon.
 
-Tell the players that they have time for **four** visits today, and that the audience is one of them. The others can be the cell, the launching yard, Caterina, the physician or anyone else they think of. They can split up, and then each group uses its own visits. The night is quiet unless they go somewhere in it. If they decide to do nothing, Cecco, the yard boy, comes to the door at dusk to look at the arena fighters, and takes his hand out of his pocket to be shown a sword grip.
+Tell the players that they have time for **four** visits today, and that the audience is one of them. The others can be the cell, the launching yard, Caterina, the physician or anyone else they think of. They can split up, and then each group uses its own visits. If they decide to do nothing, Cecco, the yard boy, comes to the door at dusk to look at the arena fighters, and takes his hand out of his pocket to be shown a sword grip.
 
 ## The cell under the pit
 <!-- scene id=the-tide-cell type=location place=3733 tag=core must-reach=false -->
-<!-- lead to=the-tide-yard type=clue via="Pia remembers that Tommasa handed him the mallet with gloves on" reveals=person-tommasa-lanti -->
+<!-- lead to=the-tide-yard type=clue via="Pia remembers that Tommasa handed him the mallet with gloves on" -->
 <!-- lead to=the-tide-pit type=geography via="the cell opens onto the pit floor" -->
 
 ```read-aloud
 The stair goes down until you can hear the sea through the wall. There is a grating in the floor of the cell, and the water moves under it. The walls are wet up to the height of your chin. A young woman is sitting on the highest shelf with her knees drawn up. There is a clean plate beside her, and a spoon laid straight across it.
 ```
 
-Pia is quick, and tired of being brave. She has been here since the 5th of Greenreach. The guard at the door, a boy named Ennio, brings her meals, and he eats a bite of each in front of her to make her laugh.
+Pia has been here since the 5th of Greenreach. The guard at the door, a boy named Ennio, brings her meals, and he eats a bite of each in front of her to make her laugh.
 
 She tells them freely:
 
 - There are three tasters. The others, Primo and Gemma, ate the same breakfast she did. None of them has been ill for an hour.
-- Captain Sarra held all three. He charged her because she carried the plate back to the kitchen, and it was empty.
+- Captain Sarra held all three. He charged her because she carried the plate from the tasters to Don Jacopo and brought it back empty, so she was alone with it after the tasting.
 - She stood behind Don Jacopo's shoulder at the launch, as a taster does all day.
 
 She will not say why the plate was empty. She looks at the door and says that she gave her word. **She tells them if they say that they will stand for her, or if they ask what he ate that morning.** He ate nothing. He never eats on a launch day until the ship floats. The tasters eat the breakfast themselves so that the kitchen does not find out, because a man who fasts on known days is a man whose habits can be used.
@@ -88,7 +87,7 @@ If they ask what he touched, she shuts her eyes and goes through it. He touched 
 
 ## The audience
 <!-- scene id=the-tide-audience type=person place=3733 tag=core must-reach=false -->
-<!-- lead to=the-tide-yard type=clue via="his hand went numb before the ship was in the water" reveals=the-tide-yard -->
+<!-- lead to=the-tide-yard type=clue via="his hand went numb before the ship was in the water" -->
 <!-- lead to=the-tide-customs-shed type=trail via="he says his niece has answers she has not given him" reveals=person-caterina-marrovini -->
 
 At noon a guard takes the players to the chart room, searches them, and then takes them down a back stair and searches them again. They come out in the palazzo's boathouse.
@@ -106,23 +105,25 @@ What he will say, if asked directly:
 - **About that morning:** his right hand went numb before the ship was in the water. He took it for the shock of the blow. By evening it was the arm.
 - **About Caterina:** "She runs my docks better than I did. She has something to tell me and she hasn't told me. Ask her what it is. She may not mind so much if it's you."
 - **About stopping the trial:** he will do it the moment they show him how it was done. He would like it before the bell, and he will do it during the bout if he must.
-- **About the Hills of the Damned,** which can be seen through the boathouse gate: nothing. He has the gate closed.
+- **About the Hills of the Damned:** nothing. If anyone asks, he has the players shown out, and sends for them an hour later as if it had not happened.
 
 If the players threaten to tell the crowd that he fasts, he says that this would work. It would clear Pia. It would also tell every enemy he has left how to reach the next patrón. He will not stop them, and he will not trust them again.
 
-**Elarwen** is in the next room, grinding something. She is tall and unhurried. The guards dislike her, because she knows more about poisons than anyone in the city. She has said several times that the food was not the cause. Each time somebody asked her whether she was sure, and nobody asked her why. If the players ask why, she tells them:
+**If the players do not come at noon,** he sends a guard to fetch them after dark.
+
+**Elarwen** is in the next room, grinding something. She is tall and unhurried. The guards dislike her, because she knows more about poisons than anyone in the city. She has said several times that the food was not the cause. Nobody has asked her why. If the players do, she tells them:
 
 - The arm failed first and the stomach days later. A poison that is eaten works the other way round.
 - It entered through the right hand, and he must have held it for some time or gripped it hard.
 - She can test an object. She shaves a little off it into a cup of seawater with a live shrimp in it. If the shrimp stops moving before she has counted to a hundred, the object is poisoned.
 - There is no cure. She has told him so.
 
-If the players have a jar of varnish from Ortensia Serra's shop in [[3786|Yibiye]], she tests it at once. The shrimp stops at sixty. She asks them to put the jar down and wash their hands, and then to wash them again.
+If the players have a jar of varnish from Ortensia Serra's shop in [[3786|Yibiye]], she tests it at once. The shrimp stops at sixty. She tells them to wash their hands twice.
 
 ## The launching yard
 <!-- scene id=the-tide-yard type=location place=3733 tag=core must-reach=false -->
 <!-- lead to=the-tide-fire type=clue via="the old mallet is in the spoiled tallow cask" -->
-<!-- lead to=the-last-days-tommasa type=clue via="the numb fingers of the yard boy" reveals=person-tommasa-lanti -->
+<!-- lead to=the-last-days-tommasa type=clue via="the yard's roll says that Tommasa was in Yibiye on the 2nd" -->
 
 ```read-aloud
 The finished ship blocks out half the sky. Forty people are working around it on things that do not need doing. It smells of tar and wet wood, and of something like old candles, which is the tallow on the slip. On a post beside the bow there is an iron peg, and on the peg hangs a wooden mallet with its head bound in black cord. People walk around the post without looking at it.
@@ -134,7 +135,7 @@ Tommasa meets them. She is a big, plain, friendly woman with tar to the elbows. 
 
 - The water comes in from the north, along the floor, and pulls toward the west gate, which is theirs. Fight with your back to the sea gates and it will push your opponent away from you.
 - From the waist up, stop swinging and start holding.
-- She gives them a pot of tallow to rub on their arms and legs against the cold. It is clean. It is good advice too.
+- She gives them a pot of tallow to rub on their arms and legs against the cold. The tallow is clean, and the advice is good.
 
 She answers other questions kindly and shortly. Watching her, a player can see that she does everything with bare hands. If they ask whether she wore gloves on the 4th, she says that she had a cut. If they ask to see the scar, she looks at them for a moment and says that it healed well.
 
@@ -144,10 +145,10 @@ Any of these can be found by a player who looks in the right place. Let them fin
 
 | Where they look | What they find |
 |---|---|
-| The mallet on the peg | It is a copy. The cord is sticky with fresh tar and the black comes off the handle onto the hand. The head is supposed to be split, and it is whole. Nobody has noticed, because nobody has used it since the 4th |
-| The yard's roll, on a nail in the office | Tommasa was marked absent on the 2nd and 3rd of Greenreach. She had not missed two days together in eleven years. The clerk wrote "Yibiye, coffins" |
+| The mallet on the peg | It is a copy. The cord is sticky with fresh tar and the black comes off the handle onto the hand. The head is supposed to be split, and it is whole. Nobody has used it since the 4th, so nobody has noticed |
+| The yard's roll, on a nail in the office | Tommasa was marked absent on the 2nd and 3rd of Greenreach. The clerk wrote "Yibiye, coffins" |
 | Cecco, 12, the yard boy | He has two numb fingers on his left hand. He picked up the mallet when Don Jacopo dropped it. Tommasa told him it was a rope pinch and sent him to his mother for a week with full pay. He will recover, though not all the feeling will come back |
-| The tallow store | The crew are scraping old casks. There is one full cask in Tommasa's workshop, chalked "spoiled", and she will not let anyone open it. Two of the women have complained |
+| The tallow store | The crew are scraping old casks. There is one full cask in Tommasa's workshop, chalked "spoiled", and she will not let anyone open it. |
 | The cask | The real mallet, a foot down in the tallow, wrapped in oilcloth with a pair of heavy gloves. The head is split, and there is a clear shine over the black of the handle. **Tell the players that it is shiny before anyone touches it with a bare hand** |
 
 The workshop is a wooden shed on the edge of the slip, with a loft where Cecco sleeps when his mother is working. It is locked at dusk. Tommasa carries the key, and the back window does not shut.
@@ -156,13 +157,13 @@ The workshop is a wooden shed on the edge of the slip, with a loft where Cecco s
 
 ### If they confront Tommasa
 
-If they have only a suspicion, she tells them to be careful what they say in Awobiso, and it is meant as advice.
+If they have only a suspicion, she advises them to be careful what they say in Awobiso.
 
 If they put evidence in front of her and ask her straight, she does not deny it. She looks for somewhere to sit.
 
 > "I like him. I want you to know that. Nineteen years I've handed him that thing. He'd never have changed the rule, and they'd have let the whole city starve in the street waiting for a cousin. I thought it would be quick. She told me it would be quick."
 
-"She" is the varnish maker in Yibiye. She did not think of Pia. She asks the players to let her have until the end of the bout: if they win, Pia is free and nobody needs to be named. If they lose, she says, she will go to the captain herself. She means that too. She will not say who else knew, and she says without being asked that Caterina did not.
+"She" is the varnish maker in Yibiye. She did not think of Pia. She asks the players to let her have until the end of the bout: if they win, Pia is free and nobody needs to be named. If they lose, she says, Pia still will not hang, and she will see to that herself. She means it. She will not say who else knew, and she says without being asked that Caterina did not.
 
 If the players agree, note that they know. Nobody else does. If they refuse, she does not try to stop them from leaving.
 
@@ -183,6 +184,8 @@ If she has reason to trust them, because they fought for her, saved a life in Yi
 
 She does not say more, and she does not ask them to stop. As they leave she says that if they are going to find something out, she would like to hear it from them and not from her uncle.
 
+**If the players showed her the burial fund's payment in Yibiye,** she already knows, and she has not spoken to Tommasa since. She asked them for time until the trial is over or until the end of the 9th, whichever is first, and she reminds them of it.
+
 If she does not trust them, she says that she has asked nobody about the attempts, that Corrado has made a list of the times she did not ask, and that they can get it from him.
 
 ## Stopping the trial
@@ -191,7 +194,7 @@ Before the bell on the 8th, any one of these is enough to end it:
 
 - **The old mallet,** with or without Elarwen's test.
 - **The copy on the peg, together with the numb hand,** either Don Jacopo's or Cecco's.
-- **The bank's record** from evening 7: "2 Greenreach 3376. From the burial fund of the nine wharves of Awobiso, 35 marks, to Ortensia Serra, varnish maker, of Yibiye. For varnish, for coffins. Drawn in person: Tommasa Lanti." It is enough because Pia could not have paid it. The varnish for one coffin costs less than a mark.
+- **The bank's record** from evening 7: "2 Greenreach 3376. From the burial fund of the nine wharves of Awobiso, 35 marks, to Ortensia Serra, varnish maker, of Yibiye. For varnish, for coffins. Drawn in person: Tommasa Lanti." It is enough because Pia could not have paid it, and the varnish for one coffin costs less than a mark. It has to be the paper with the bank's seal. If the players have only the words, Corrado cannot use them, but Don Jacopo sends the players to the yard to look.
 - **Telling the crowd that Don Jacopo fasts.** It frees Pia, and it costs the players his trust.
 
 They can take it to Don Jacopo or to Corrado. Pia is let out within the hour. Don Jacopo asks where they found it, once. They can tell him, or say that they would rather not.
@@ -224,7 +227,7 @@ Corrado searches the fighters on both sides, sleeves, collar, boots and hair, an
 
 > **One fighter from each side stands in the pit at a time and changes places by touching a comrade's hand at the gate; anyone who says aloud that the other side is right walks out alive to work in the shipyard, and the side with nobody left to send in has lost.**
 
-Then tell them plainly: **this bout is to the death.** A palm on the sand is not a yield here. The only way out is to say "she did it", and the player who says it lives. Before any player's character would die, the other fighter stops and asks, "Do you admit it?" The character dies only if the player says no. Ask the table whether everyone still wants to go in. Anyone who does not can stand at the gate with a rope, and nobody will think less of them.
+Then tell them plainly: **this bout is to the death.** A palm on the sand is not a yield here. The only way out is to say "she did it", and the player who says it lives. Before any player's character would die, the other fighter stops and asks, "Do you admit it?" The character dies only if the player says no. Ask the table whether everyone still wants to go in. Anyone who does not can stand at the gate with a rope.
 
 ### The other side
 
@@ -238,7 +241,7 @@ The guards drew lots for this. There is one of them for each player. Use the fir
 | Mori, 30 | Hard, and in silence. He had a brother in the sealed room in 3374 | Seeing a player save someone from drowning, on either side |
 | Captain Sarra, 51, always last | Better than any single player, and he does not tire | Only the mallet. He searched the slip, the scaffolding and the crowd that morning, and he never looked at the mallet |
 
-Killing a player's character would cost the family 240 marks, so the guards have orders to get an admission. They would want one anyway.
+If a player's character is killed, the family owes the whole debt to whoever holds that character's paper, so the guards have orders to get an admission. They would rather have one anyway.
 
 ### How it plays
 
@@ -254,13 +257,12 @@ One player and one guard are in the pit. In each round, each of them does one th
 
 A fighter is beaten when they are held under, pinned against the wall or too cold to go on. Then the other one asks the question. A guard who is asked "Do you admit it?" and has heard a fact that touches them says that Pia is innocent. A guard who has heard nothing asks to be let go, and climbs out. Either way that guard is finished.
 
-**Talking wins as surely as fighting.** Nobody in the crowd makes a sound, so everything said in the pit is heard on every bench. When a player says aloud the thing that matters to the guard in front of them, that guard lowers their weapon and says, "She didn't do it." It takes them out of the bout. The players may not know which fact is meant for whom, so let a guard react a little to a near miss: Ersilia says, "What did the physician say?"
+**Talking wins as surely as fighting.** Nobody in the crowd makes a sound, so everything said in the pit is heard on every bench. When a player says aloud the thing that matters to the guard in front of them, that guard lowers their weapon and says, "She didn't do it." It takes them out of the bout. If the players come close to the right fact, let the guard help them: Ersilia says, "What did the physician say?"
 
 Things that can happen, one each round:
 
 - Ennio's helmet falls off, and he looks at Pia instead of picking it up.
 - The current takes someone's feet, and they go toward the west steps on their back.
-- A bench along the wall floats loose and can be used as a raft or a ram.
 - Sarra calls from the gate that they should finish it. None of the guards answers him.
 - Tommasa, on the third bench, has stood up. She is holding her own hands.
 
@@ -272,7 +274,7 @@ Pia is standing at the west gate behind the players, with a guard holding her sl
 
 > "Stop. I'll say it. I'll say I did it, and you can all come out of there."
 
-The players decide. **If they let her,** the bout stops at once and nobody is sentenced to the yard. Pia will hang on the morning of the Crown, five days from now. She says it in a clear voice, and then she asks for her blanket. **If they tell her to be quiet,** she is quiet, and she takes hold of the end of the rope.
+The players decide. **If they let her,** the bout stops at once and nobody is sentenced to the yard. Pia will hang on the morning of the Crown, the 13th. She says it in a clear voice, and then she asks for her blanket. **If they tell her to be quiet,** she is quiet, and she takes hold of the end of the rope.
 
 ## The fire
 <!-- scene id=the-tide-fire type=event place=3733 tag=optional must-reach=false -->
@@ -303,13 +305,15 @@ If the players do nothing, the yard crew get Cecco out with burns, the proof is 
 
 **If they won the bout,** the same is true. Corrado writes "not proved against her" in the book. The guards who gave up go to work in the yard next morning, and Don Jacopo lets them off after one day. Pia comes to the lodging with a cake she has baked and eats the first slice, from habit. The poisoner has not been found.
 
-**If they lost,** nobody has died who did not choose to. Those who said "she did it" are taken to the launching yard in wet clothes and locked in for the night. They are put to scraping casks in Tommasa's workshop, next to the one marked "spoiled". Tommasa brings them soup, sees where they are sitting, and stands there too long. Caterina signs them out in the morning. Pia is condemned and will hang on the morning of the Crown.
+**If they lost,** nobody has died who did not choose to. Those who said "she did it" are taken to the launching yard in wet clothes and locked in for the night. They are put to scraping casks in Tommasa's workshop, next to the one marked "spoiled". Tommasa brings them soup, sees where they are sitting, and stands there too long. Caterina signs them out in the morning. Pia is condemned.
 
-**If they let Pia admit the charge,** they walk out free. Pia will hang on the morning of the Crown.
+**If they let Pia admit the charge,** they walk out free, and Pia is condemned.
 
-**If they refused to stand for her,** the witnesses wait at an empty gate until the water is waist deep, and then the charge is held to be proved. Pia will hang on the morning of the Crown. Nothing is added to the players' debt. Don Jacopo still wants an answer to his question.
+**If they refused to stand for her,** the witnesses wait at an empty gate until the water is waist deep, and then the charge is held to be proved. Nothing is added to the players' debt. Don Jacopo still wants an answer to his question.
 
-**If they found nothing at all,** that is no obstacle. Cecco comes to them in evening 9, and if they miss him too, Tommasa comes herself.
+**If Pia is condemned,** Don Jacopo sets the hanging for dawn on the 13th, the morning of the Crown, so that the players have four more days to find an answer. A verdict of the Pit is final, even for a patrón, unless there is proof.
+
+**If they found nothing at all,** Cecco comes to them in evening 9, and if they miss him too, Tommasa comes herself.
 
 After the bout or the fire the ships come in with the other fighters. [[person-red-the-screaming-blade|Red]] is on the first of them. She stands on the quay by herself, and people leave a circle around her.
 
