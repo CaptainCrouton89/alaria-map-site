@@ -6,8 +6,8 @@ subtitle: "Large plant, unaligned"
 defense:
   ac: 9
   acSource: "matted fronds"
-  hp: 33
-  hitDice: "6d8 + 6"
+  hp: 32
+  hitDice: "5d10 + 5"
   speed: { swim: 5 }
 abilities: { str: 12, dex: 7, con: 13, int: 1, wis: 8, cha: 3 }
 damageVulnerabilities:

@@ -6,8 +6,8 @@ subtitle: "Large plant (spore-cloud), unaligned"
 defense:
   ac: 12
   acSource: "diffuse form"
-  hp: 39
-  hitDice: "6d8 + 12"
+  hp: 37
+  hitDice: "5d10 + 10"
   speed: { walk: 0, fly: 30, hover: true }
 abilities: { str: 5, dex: 14, con: 14, int: 3, wis: 11, cha: 6 }
 saves: { con: 4 }

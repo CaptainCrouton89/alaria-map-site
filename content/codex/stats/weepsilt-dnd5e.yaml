@@ -7,7 +7,7 @@ defense:
   ac: 8
   acSource: "amorphous"
   hp: 22
-  hitDice: "4d8 + 4"
+  hitDice: "5d6 + 5"
   speed: { walk: 5, climb: 5 }
 abilities: { str: 13, dex: 6, con: 12, int: 1, wis: 6, cha: 1 }
 damageImmunities:

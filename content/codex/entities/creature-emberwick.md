@@ -50,6 +50,6 @@ AUTHORITATIVE TIES: One outward edge:
 - cosmology/inhabits -> plane-celestial-forges (source: canonical partition; Vyko underbelly is where the relic came from and where it remains).
 No reverse edge exists on the target.
 
-CANON/NUMERIC SAFETY: One CR1 artillerist construct, statblock `creature-emberwick-dnd5e-standard`, built from 4d8+8 at con-mod +2. Passive perception in notes derived from 10 + skills.perception.
+CANON/NUMERIC SAFETY: One CR1 artillerist construct, statblock `creature-emberwick-dnd5e-standard`, built from 5d6+10 at con-mod +2. Passive perception in notes derived from 10 + skills.perception.
 
 NO BANNED RESIDUE: Footnote weight; no findable remnant section. When Emberwick is reduced to 0 hp it is scrap and cinder, which is not a gameable resolution lever on its own.

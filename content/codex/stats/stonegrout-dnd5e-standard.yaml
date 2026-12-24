@@ -6,8 +6,8 @@ subtitle: "Large monstrosity, unaligned"
 defense:
   ac: 17
   acSource: "fused shell"
-  hp: 84
-  hitDice: "13d8 + 26"
+  hp: 82
+  hitDice: "11d10 + 22"
   speed: { walk: 30, climb: 20 }
 cr: 7
 abilities: { str: 19, dex: 13, con: 14, int: 4, wis: 12, cha: 8 }

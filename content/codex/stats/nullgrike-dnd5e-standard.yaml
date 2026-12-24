@@ -6,8 +6,8 @@ subtitle: "Large aberration, unaligned"
 defense:
   ac: 16
   acSource: "warped space"
-  hp: 150
-  hitDice: "20d8 + 60"
+  hp: 153
+  hitDice: "18d10 + 54"
   speed: { walk: 30, climb: 30 }
 abilities: { str: 10, dex: 16, con: 16, int: 7, wis: 15, cha: 14 }
 saves: { con: 7, wis: 6 }

@@ -6,8 +6,8 @@ subtitle: "Small construct, unaligned"
 defense:
   ac: 14
   acSource: "interlocking rivet plates"
-  hp: 14
-  hitDice: "4d4 + 4"
+  hp: 13
+  hitDice: "3d6 + 3"
   speed: { walk: 30, climb: 30 }
 abilities: { str: 8, dex: 16, con: 12, int: 2, wis: 10, cha: 1 }
 damageImmunities:

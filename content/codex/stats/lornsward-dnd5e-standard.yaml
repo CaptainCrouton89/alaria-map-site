@@ -6,8 +6,8 @@ subtitle: "Gargantuan plant, unaligned"
 defense:
   ac: 16
   acSource: "matted root-felt"
-  hp: 138
-  hitDice: "12d12 + 60"
+  hp: 139
+  hitDice: "9d20 + 45"
   speed: { walk: 10 }
 abilities: { str: 23, dex: 8, con: 21, int: 10, wis: 16, cha: 14 }
 saves: { con: 9, wis: 7 }

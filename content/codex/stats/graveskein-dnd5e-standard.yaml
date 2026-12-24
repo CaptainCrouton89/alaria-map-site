@@ -6,8 +6,8 @@ subtitle: "Large swarm of Tiny thought-echoes, unaligned"
 defense:
   ac: 13
   acSource: "diffuse form"
-  hp: 82
-  hitDice: "15d8 + 15"
+  hp: 84
+  hitDice: "13d10 + 13"
   speed: { fly: 30, hover: true }
 abilities: { str: 3, dex: 14, con: 13, int: 5, wis: 15, cha: 16 }
 damageResistances:

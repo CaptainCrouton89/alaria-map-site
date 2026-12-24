@@ -51,6 +51,6 @@ NAME. Renamed off the over-cap -warden head. "Stonegrout" uses head -grout (corp
 
 STRUCTURE. Two body beats (seam-guardian + what-it-is-not) plus 3 hooks; the only non-article name in the batch.
 
-STAT BLOCK (stonegrout-dnd5e-standard, CR 7, PB +3). Large monstrosity. AC 17, hp 84 = 13d8 + 26, Str 19 (+4). Mineral Slam +7 to hit (PB +3, Str +4), damage now 2d8 + 4 to match the mod.
+STAT BLOCK (stonegrout-dnd5e-standard, CR 7, PB +3). Large monstrosity. AC 17, hp 82 = 11d10 + 22, Str 19 (+4). Mineral Slam +7 to hit (PB +3, Str +4), damage now 2d8 + 4 to match the mod.
 
 VOICE: definitional opener, no boldface, no banned antithesis, hooks varied (one investigative, one breach, one social-injustice).

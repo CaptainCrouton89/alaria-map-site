@@ -6,8 +6,8 @@ subtitle: "Large monstrosity, unaligned"
 defense:
   ac: 16
   acSource: "natural armor"
-  hp: 124
-  hitDice: "13d12 + 39"
+  hp: 127
+  hitDice: "15d10 + 45"
   speed: { walk: 10, burrow: 20 }
 abilities: { str: 18, dex: 13, con: 17, int: 3, wis: 12, cha: 5 }
 saves: { con: 6 }

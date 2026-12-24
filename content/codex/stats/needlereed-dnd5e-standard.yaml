@@ -6,8 +6,8 @@ subtitle: "Medium plant, unaligned"
 defense:
   ac: 15
   acSource: "reinforced reed sheath"
-  hp: 69
-  hitDice: "8d10 + 24"
+  hp: 67
+  hitDice: "9d8 + 27"
   speed: { walk: 25, climb: 20 }
 abilities: { str: 18, dex: 13, con: 16, int: 4, wis: 11, cha: 6 }
 saves:

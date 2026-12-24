@@ -7,7 +7,7 @@ defense:
   ac: 13
   acSource: "rot-toughened spores"
   hp: 14
-  hitDice: "3d6 + 3"
+  hitDice: "4d4 + 4"
   speed: { walk: 20, climb: 20 }
 abilities: { str: 3, dex: 16, con: 12, int: 1, wis: 10, cha: 4 }
 senses: { blindsight: 30, passivePerception: 10 }

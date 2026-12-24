@@ -6,8 +6,8 @@ subtitle: "Large beast, unaligned"
 defense:
   ac: 15
   acSource: "hard bracken hide"
-  hp: 78
-  hitDice: "12d8 + 24"
+  hp: 75
+  hitDice: "10d10 + 20"
   speed: { walk: 35, climb: 20 }
 abilities: { str: 18, dex: 16, con: 14, int: 4, wis: 13, cha: 9 }
 skills:

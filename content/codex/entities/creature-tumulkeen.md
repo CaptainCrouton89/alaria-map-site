@@ -58,6 +58,6 @@ EDGE (one, outward, verified): culture/originatedIn → 1990 (Durnigan Highlands
 
 NAME: "Tumulkeen" — tumul- (tumulus, the burial mound it is bound to) + keen (the Irish/Scots funeral wail — caoineadh — the sound it makes and the thing it is, a mourning with no mourner). Head -keen, distinct in batch, unreserved. grep -rli clean.
 
-STAT MATH (CR1, PB+2): cha16(+3) wis14(+2) dex14(+2) con12(+1); HP 22 = 4d8+4, flat 4 = 1·4 ✓, avg 18+4=22 ✓; saves wis +4 (2+2), cha +5 (3+2); perception +4 (2+2), stealth +4 (2+2), pp 14 = 10+4 ✓; Keening Misdirection DC 13 = 8+PB2+CHA3 ✓; Grave-Cold Touch +5 = PB2+CHA3 (spell attack) ✓; resists nonmagical b/p/s (half-real haunt). statlint --strict clean.
+STAT MATH (CR1, PB+2): cha16(+3) wis14(+2) dex14(+2) con12(+1); HP 22 = 5d6+5, flat 5 = 1·5 ✓, avg 17.5+5=22 ✓; saves wis +4 (2+2), cha +5 (3+2); perception +4 (2+2), stealth +4 (2+2), pp 14 = 10+4 ✓; Keening Misdirection DC 13 = 8+PB2+CHA3 ✓; Grave-Cold Touch +5 = PB2+CHA3 (spell attack) ✓; resists nonmagical b/p/s (half-real haunt). statlint --strict clean.
 
 VOICE: no boldface, straight quotes, definitional opener (the haunt's nature, NOT the not-undead clause), burstiness, no rule-of-three triads, no AI-vocab; ### sentence-case; hooks *italic titles*; quest-givers unnamed (the "travelling priest" and "hedge-priest" are unnamed NPCs, not roster scholars). Section order (turned-path → hygiene-woven → quieting/resolution → hooks) differs from all four siblings.

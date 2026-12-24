@@ -5,8 +5,8 @@ label: "Slagkiln"
 subtitle: "Medium elemental (fire), unaligned"
 defense:
   ac: 16
-  hp: 94
-  hitDice: "9d12 + 36"
+  hp: 93
+  hitDice: "11d8 + 44"
   speed: { walk: 40, climb: 20 }
 abilities: { str: 18, dex: 14, con: 18, int: 5, wis: 10, cha: 8 }
 saves: { str: 6, con: 6 }

@@ -6,7 +6,7 @@ subtitle: "Small ooze, unaligned"
 defense:
   ac: 11
   hp: 33
-  hitDice: "5d8 + 10"
+  hitDice: "6d6 + 12"
   speed: { walk: 20, climb: 20 }
 abilities: { str: 12, dex: 16, con: 14, int: 2, wis: 10, cha: 5 }
 skills:

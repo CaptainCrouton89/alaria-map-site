@@ -6,8 +6,8 @@ subtitle: "Medium beast, unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 75
-  hitDice: "10d10 + 20"
+  hp: 78
+  hitDice: "12d8 + 24"
   speed: { walk: 50 }
 abilities: { str: 15, dex: 17, con: 14, int: 5, wis: 13, cha: 8 }
 saves: { dex: 5 }

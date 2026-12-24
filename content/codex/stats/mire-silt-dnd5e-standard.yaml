@@ -6,8 +6,8 @@ subtitle: "Small swarm of Tiny beasts, unaligned"
 defense:
   ac: 12
   acSource: "acid-slick skin"
-  hp: 13
-  hitDice: "2d8 + 4"
+  hp: 11
+  hitDice: "2d6 + 4"
   speed: { walk: 20, swim: 10 }
 abilities: { str: 6, dex: 14, con: 14, int: 1, wis: 12, cha: 3 }
 skills: { perception: 3 }

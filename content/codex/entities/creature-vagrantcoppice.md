@@ -51,7 +51,7 @@ RESOLUTION (beat = none — and deliberately NOT beat iv, "the corpse seeds/beco
 
 EDGES (3, one-direction; swamp pin + highland pin): attunedTo magic-gaeic-melodies (the standing chord — primary), originatedIn "993" Plenjorn (gathers in the deep fens), inhabits "2604" Wurn Mountains (crosses up onto the slopes). All verified.
 
-STATBLOCK. CR 12 brute, SRD treant (CR 9) chassis scaled up and reflavored to a Gargantuan-scale walking colony: Siege Monster, False Appearance (reads as ordinary young forest), Reseeding Stride (the wake), the dulling gaeic hum at colony scale, slam multiattack + Engulfing Advance (the leading edge closing over what it overruns). Fire vulnerability is the canonical answer the hooks turn on. PB +4; all saves/skills/HP/PP computed by hand (str save 10 = +6+4, con save 9 = +5+4, wis save 6 = +2+4, perception 6 = +2+4, PP 16, hp 207 = 18·6.5+90, flat 90 = 5·18).
+STATBLOCK. CR 12 brute, SRD treant (CR 9) chassis scaled up and reflavored to a Gargantuan-scale walking colony: Siege Monster, False Appearance (reads as ordinary young forest), Reseeding Stride (the wake), the dulling gaeic hum at colony scale, slam multiattack + Engulfing Advance (the leading edge closing over what it overruns). Fire vulnerability is the canonical answer the hooks turn on. PB +4; all saves/skills/HP/PP computed by hand (str save 10 = +6+4, con save 9 = +5+4, wis save 6 = +2+4, perception 6 = +2+4, PP 16, hp 201 = 13·10.5+65, flat 65 = 5·13).
 
 VOICE: definitional opening, no boldface, straight quotes, no "not X but Y", no rule-of-three, hard burstiness, sentence-case headers. Section order and closer distinct from all four siblings (it is the only one that closes on a residue section before hooks).
 

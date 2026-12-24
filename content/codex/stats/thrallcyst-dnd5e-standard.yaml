@@ -6,8 +6,8 @@ subtitle: "Small aberration, unaligned"
 defense:
   ac: 15
   acSource: "natural armor"
-  hp: 85
-  hitDice: "13d8 + 26"
+  hp: 82
+  hitDice: "15d6 + 30"
   speed: { walk: 30, climb: 30, burrow: 5 }
 abilities: { str: 10, dex: 16, con: 14, int: 11, wis: 15, cha: 13 }
 saves: { con: 5, wis: 5 }

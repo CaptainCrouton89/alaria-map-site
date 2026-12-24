@@ -6,8 +6,8 @@ subtitle: "Medium fey (beast), unaligned"
 defense:
   ac: 15
   acSource: "natural armor and glamour-blur"
-  hp: 68
-  hitDice: "8d10 + 24"
+  hp: 67
+  hitDice: "9d8 + 27"
   speed: { walk: 30, fly: 40 }
 abilities: { str: 14, dex: 16, con: 16, int: 6, wis: 14, cha: 10 }
 saves: { con: 5, wis: 4 }

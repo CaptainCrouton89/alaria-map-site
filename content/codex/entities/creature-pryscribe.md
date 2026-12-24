@@ -52,4 +52,4 @@ EDGE — culture/originatedIn → region-zylogmus-eternus (verified id; mandated
 
 NAME — "Pryscribe": pry (the wedge-head levering rolls open) + -scribe (the archive register; the head assigned to this creature). Head -scribe: ledger-appended in both naming-head ledgers (Batch 4 block). Slug + name grep-clean.
 
-STATBLOCK (pryscribe-dnd5e, CR 5, PB +3): Medium monstrosity, AC 15, HP 98 (13d10+26), Multiattack (Prying Bite 2d8+4 + Raking Legs 2d6+4), Bloom-Sense + Shell-Cracker traits, Skitter bonus action. Statlint target: clean.
+STATBLOCK (pryscribe-dnd5e, CR 5, PB +3): Medium monstrosity, AC 15, HP 97 (15d8+30), Multiattack (Prying Bite 2d8+4 + Raking Legs 2d6+4), Bloom-Sense + Shell-Cracker traits, Skitter bonus action. Statlint target: clean.

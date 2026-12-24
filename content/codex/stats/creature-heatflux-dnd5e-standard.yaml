@@ -6,8 +6,8 @@ subtitle: "Large elemental, unaligned"
 defense:
   ac: 16
   acSource: "distorted furnace skin"
-  hp: 138
-  hitDice: "12d12 + 60"
+  hp: 136
+  hitDice: "13d10 + 65"
   speed: { walk: 20, fly: 40, hover: true }
 abilities: { str: 20, dex: 16, con: 20, int: 11, wis: 14, cha: 16 }
 saves: { dex: 7, con: 9, wis: 6 }

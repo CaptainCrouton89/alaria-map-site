@@ -5,8 +5,8 @@ label: "Shoal of Glimmerfry"
 subtitle: "Large swarm of Tiny beasts, unaligned"
 defense:
   ac: 12
-  hp: 18
-  hitDice: "4d8"
+  hp: 16
+  hitDice: "3d10"
   speed: { swim: 40 }
 abilities: { str: 3, dex: 14, con: 11, int: 1, wis: 8, cha: 4 }
 damageResistances:

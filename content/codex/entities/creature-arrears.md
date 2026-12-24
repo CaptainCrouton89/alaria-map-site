@@ -70,7 +70,7 @@ VOICE. No boldface, straight quotes, definitional opening ("a debt given a body 
 
 NAME. "Arrears" (debts in arrears — overdue, unpaid). Standalone English word, not a compound naming-head, not a reserved pattern. grep across content/codex/entities/ found only body-text "arrears" in three unrelated files (daemon-the-ladder-blesser, creature-fordreeve, person-helmo), no entity NAMED Arrears — slug creature-arrears clean.
 
-STATBLOCK. arrears-dnd5e CR16, PB+5. Large aberration. HP 238 (25d8+125; flat 125 = CON+5 × 25). Innate Spellcasting CHA-keyed: DC 20 (8+5+7), +12 to hit (5+7) — verified by hand. Reckoning Sense (hears unpaid blood-debt through walls, the through-walls brief). Open the Wound (Recharge 5–6) is the signature (reopens old wounds; no HP regain). Legendary (count 3, no lair — it wanders, so no lairIntro/regionalEffects, per README). Saves con+10/int+11/wis+10/cha+12; perception+10 → passive 20. statlint target 0w.
+STATBLOCK. arrears-dnd5e CR16, PB+5. Large aberration. HP 241 (23d10+115; flat 115 = CON+5 × 23). Innate Spellcasting CHA-keyed: DC 20 (8+5+7), +12 to hit (5+7) — verified by hand. Reckoning Sense (hears unpaid blood-debt through walls, the through-walls brief). Open the Wound (Recharge 5–6) is the signature (reopens old wounds; no HP regain). Legendary (count 3, no lair — it wanders, so no lairIntro/regionalEffects, per README). Saves con+10/int+11/wis+10/cha+12; perception+10 → passive 20. statlint target 0w.
 
 PROSE PASS. The in-body comparison with the Litanarch was cut because it defined the creature by contrast; the distinction is recorded under DEDUP above.
 

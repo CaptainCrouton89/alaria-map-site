@@ -5,8 +5,8 @@ label: "Cinderspark"
 subtitle: "Small elemental (fire), unaligned"
 defense:
   ac: 13
-  hp: 26
-  hitDice: "4d8 + 8"
+  hp: 27
+  hitDice: "5d6 + 10"
   speed: { fly: 50 }
 abilities: { str: 8, dex: 18, con: 14, int: 3, wis: 12, cha: 6 }
 saves: { dex: 6, con: 4 }

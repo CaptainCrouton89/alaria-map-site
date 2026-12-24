@@ -7,7 +7,7 @@ defense:
   ac: 15
   acSource: "resin-thick hide"
   hp: 33
-  hitDice: "5d8 + 10"
+  hitDice: "6d6 + 12"
   speed: { walk: 20, climb: 20 }
 abilities: { str: 11, dex: 16, con: 14, int: 4, wis: 12, cha: 6 }
 saves: { con: 4, dex: 5 }

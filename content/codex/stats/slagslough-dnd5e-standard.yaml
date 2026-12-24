@@ -6,8 +6,8 @@ subtitle: "Large construct, unaligned"
 defense:
   ac: 16
   acSource: "heat-shrunken plate"
-  hp: 120
-  hitDice: "14d8 + 56"
+  hp: 123
+  hitDice: "13d10 + 52"
   speed: { walk: 30 }
 abilities: { str: 20, dex: 8, con: 18, int: 4, wis: 10, cha: 8 }
 saves: { str: 8, con: 7 }

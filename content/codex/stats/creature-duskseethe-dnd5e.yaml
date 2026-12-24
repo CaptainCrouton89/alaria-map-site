@@ -6,8 +6,8 @@ subtitle: "Large swarm of Tiny beasts, unaligned"
 defense:
   ac: 12
   acSource: "size and number"
-  hp: 44
-  hitDice: "8d8 + 8"
+  hp: 45
+  hitDice: "7d10 + 7"
   speed: { walk: 25, burrow: 5, climb: 20 }
 abilities: { str: 4, dex: 15, con: 12, int: 1, wis: 9, cha: 1 }
 skills: { perception: 1 }

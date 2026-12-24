@@ -6,7 +6,7 @@ subtitle: "Small elemental (bound-haunt), unaligned"
 defense:
   ac: 13
   hp: 22
-  hitDice: "4d8 + 4"
+  hitDice: "5d6 + 5"
   speed: { walk: 0, fly: 30, hover: true }
 abilities: { str: 6, dex: 14, con: 12, int: 10, wis: 14, cha: 16 }
 saves: { wis: 4, cha: 5 }

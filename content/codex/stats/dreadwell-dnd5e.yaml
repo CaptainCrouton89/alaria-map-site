@@ -6,8 +6,8 @@ subtitle: "Medium aberration, neutral evil"
 defense:
   ac: 14
   acSource: "unnatural quickness"
-  hp: 85
-  hitDice: "10d10 + 30"
+  hp: 82
+  hitDice: "11d8 + 33"
   speed: { walk: 30, climb: 30 }
 abilities: { str: 8, dex: 16, con: 16, int: 15, wis: 18, cha: 16 }
 saves: { wis: 7, cha: 6 }

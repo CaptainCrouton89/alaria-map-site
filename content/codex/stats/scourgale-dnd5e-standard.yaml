@@ -6,8 +6,8 @@ subtitle: "Gargantuan elemental (air), unaligned"
 defense:
   ac: 17
   acSource: "diffuse, deflecting wind"
-  hp: 230
-  hitDice: "20d12 + 100"
+  hp: 232
+  hitDice: "15d20 + 75"
   speed: { fly: 90, hover: true }
 abilities: { str: 18, dex: 22, con: 20, int: 9, wis: 18, cha: 17 }
 saves: { dex: 11, con: 10, wis: 9 }
