@@ -4,7 +4,7 @@ name: "Shelwin"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "Blue-eyed halflings of Iqes, cave-ancestored and now river-coastal, navigating foreign-dominated trade cities as dockworkers and Ripmaw Sound pilots."
+blurb: "Blue-eyed halflings of Iqes whose ancestors lived in highland caves. Most now live on the coast as dockworkers and Ripmaw Sound pilots."
 relations:
   - { rel: culture, kind: subraceOf, target: "race-halfling" }
   - { rel: culture, kind: worships, target: "daemon-nellwen" }
@@ -13,12 +13,13 @@ review:
   aiWritten: false
   action: keep
 ---
-The Shelwin are a people of the halfling, not a separate lineage — a branch of the Qindo halflings displaced from highland caves to the coast by trade and conquest, their distinctiveness a matter of history and place.
+The Shelwin are the halfling branch of the Qindo, a dark-skinned, blue-eyed people who lived on Iqes long before the coral-and-mica cities rose along its coast. They share their ancestry with other halflings, and what sets them apart is their history on the island. Their oldest settlements are caves in the western highlands near Qonwabi, with mouths carved into the rock. Trade and conquest have since moved most of them to the coast. Most of the caves are now in ruins, though a few families still remember the way in.
 
-The Shelwin are the halfling branch of the Qindo people — dark-skinned, blue-eyed, and native to Iqes long before the coral-and-mica cities rose along its coast. Cave mouths carved into the western highlands near Qonwabi mark their oldest settlements, most of them ruined now, though a few families still remember the way in.
+The Qindo's piercing blue eyes look startling against dark skin. Among the Shelwin they tend toward a lighter gray-blue that sailors call "pale water." The Shelwin themselves disagree about whether the lighter shade means anything to the Qindo or is only a distinction that outsiders draw.
 
-They share the Qindo's piercing blue eyes, which look startling against dark skin and — in the Shelwin — tend toward a lighter gray-blue that sailors call "pale water." Whether this distinction carries meaning within Qindo culture or is an outsider classification is something the Shelwin themselves do not agree on.
+The families who left the highlands settled along the Shulka and Myusha rivers and on the coast. Three generations ago, foreign ring-holders, the merchant families who hold the votes on the island's council, consolidated their control of the capital, Mjiqa. The Shelwin already living on that coast were absorbed into the labor force of the city's crowded Qindo Quarter. Today most of their work is on the docks, in navigation, and in piloting small craft. The pilots who guide ships through the dangerous channels of Ripmaw Sound are almost always Shelwin.
 
-The Shulka and Myusha rivers brought them down from the highlands. Trade did, too, and conquest. Three generations ago, when the foreign ring-holders consolidated control of Mjiqa, Shelwin families already living on the coast were absorbed into the Qindo Quarter's labor economy. Dockwork, navigation, and small-craft piloting are their current strongholds. The pilots who guide ships through Ripmaw Sound's dangerous channels are almost always Shelwin.
+The Shelwin are now divided over what to do with the highland caves. Qonwabi is the nearest village to them, and the Shelwin families there have closer ties to the ruins than the families on the coast do. Some Shelwin want the caves cleared and reoccupied. Others want them left alone, because the walls are carved with symbols older than written Qindo, and they argue that people living there again would destroy the carvings.
 
-The highland caves are the live dispute. Qonwabi sits nearest the old systems, and the Shelwin families there maintain a different relationship to the ruins than the coastal diaspora does. Some want them cleared and reoccupied. Others argue the caves are a record — carved with old symbols that predate written Qindo — and that opening them to habitation would destroy what they preserve.
+<!-- author-notes -->
+The page used to say the Shulka and Myusha rivers brought the Shelwin down from the western highlands. The painted map puts both rivers on other landmasses, across the water from Qonwabi: the Shulka runs to the sea at Mjiqa, and the Myusha runs through Gyosha to Zukisani. The page now says only that families who left the highlands settled along those rivers.
