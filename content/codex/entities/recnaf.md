@@ -2,7 +2,7 @@
 id: "4439"
 name: "Recnaf"
 entityType: town
-blurb: "On the southern shore of the eastern peninsula, Recnaf is Roule's quietest city—a sheltered harbor town more focused on fishing than politics."
+blurb: "A sheltered fishing port on the southern shore of the eastern peninsula, Recnaf is the quietest city in Roule and takes little interest in politics."
 coordinates: [110.35, 385.7]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L761"]
@@ -14,8 +14,8 @@ review:
   action: keep
   notes: "Recnaf: southern shore of eastern peninsula, quiet fishing town. Coord [110,386] E matches eastern arm. Consistent."
 ---
-On the southern shore of the eastern peninsula, Recnaf is Roule's quietest city—a sheltered harbor town more focused on fishing than politics. The city lacks Fozyader's grandeur, Teldib's military importance, or Kabilcuz's historical pretensions. Locals consider this a virtue.
+Recnaf is a sheltered fishing port on the southern shore of Roule's eastern peninsula. It is the quietest city in Roule and takes little interest in politics. Fozyader is grander, Teldib has the navy, and Kabilcuz makes much of its history. Recnaf's people are glad to have none of that.
 
-Recnaf's fishing fleet is the largest in Roule, and the city's markets supply much of the nation's seafood. The work is hard, the people are practical, and outsiders who put on airs are quietly mocked. There's a stubbornness here that the other cities lack—Recnaf was settled by colonists who wanted distance from halfling high society, and that independence persists.
+The fishing fleet is the largest in Roule, and the city's markets supply much of the nation's seafood. The work is hard and the people are practical. They quietly mock outsiders who put on airs. Recnaf was settled by colonists who wanted distance from halfling high society, and their descendants are still more stubborn and independent than people in the other cities.
 
-The city maintains informal trade relationships with communities the Honey Lords would prefer not to acknowledge. Fishing boats sometimes return with cargo that didn't come from the sea. The city watch asks few questions. Recnaf takes care of its own.
+Recnaf also trades informally with communities the Honey Lords, who rule Roule, would prefer not to acknowledge. Fishing boats sometimes come home carrying smuggled goods along with the catch, or instead of it. The city watch asks few questions, because Recnaf's people look after their own.
