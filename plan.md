@@ -1,0 +1,25 @@
+- dedeba-river, 68 words: course; in the dry season villagers collect catfish from the pools
+- greenskin-hills, 54 words: named for the ogres who come down from the Ogre Hills to hunt; herders keep their cattle west of them
+- sivava-noni, 113 words: course; dry for part of the year in the middle, so rafts from far up wait for the rains (the one use of rafts in this set)
+- apoches-lake, 35 words: rain-fed, no stream; wild pigs wallow in the mud
+- chavagra-river, 58 words: forest on the west bank, grass on the east; people walk the east side
+- lake-encieris, 57 words: sandy bank with badger setts and Shyoka dens
+- magera-s-palace, 148 words: pixie-sized palace in the treetops; Luma ask Magera before they give away a totem spirit's true name
+- memory-lake, 48 words: druids stop here with lost travelers and write down what they remember; hence the name
+- merrin-thamia, 98 words: course from the mountains through Dreamlake, Memory Lake and Terwin Lake to the sea; dry bed used as a path
+- nozilus-lake, 45 words: buffalo drink on the open eastern shore; hunters come from the wooded side
+- pool-to-infinity, 48 words: low eastern bank, so the water seems to run into the sky; hence the name
+- terwin-lake, 54 words: last camp before Kroikylo's Tomb; southeastern end closed by the barriers of Cynker's Den
+- theria-river, 58 words: for part of the year it ends in a small lake 40 miles short of the bay
+- tongueroot-forest, 51 words: named for a root that numbs the mouth, sold in Moragawa for pulling teeth
+- tswili-lake, 40 words: shallow; pelicans gather in the dry season
+- venchi-lake, 48 words: last sure water before a day's walk along the dry riverbed
+- wandering-hills, 52 words: no main ridge, winding valleys; walkers look for the snow to the south
+- white-river, 61 words: white with rock powder from the glaciers in the warm months; clear pools in winter
+- windred-bluffs, 64 words: treeless headland; ships shelter in the inlet on the west side
+- backstretch-bay, 61 words: tide in the narrow passage to the southern arm; boats wait for it to turn
+- mtelriyen, 49 words: 40 miles long; rain on the peaks closes the fords by evening
+- seastone-reef, 63 words: coral as hard as granite; the water and earth leylines cross there, as painted
+- shinrel-lakes, 50 words: Shimmer Lake is one of them, so loggers leave all of them alone
+- misery-bay, 59 words: Silas's sentence kept; passenger ships to the Shrapnel Strait cross its mouth in cold spray
+- shargon-hills, 54 words: Silas's sentence kept; the traders at Blackmouth cut turf here for fuel
