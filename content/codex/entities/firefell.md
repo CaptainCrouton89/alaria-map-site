@@ -2,7 +2,7 @@
 id: "4217"
 name: "Firefell"
 entityType: ruins
-blurb: "The shattered remains of an ancient Neferati colony in the Ember Isles—a city that tried to harness volcanic power and paid the price."
+blurb: "The ruins of Pyrathes, a Neferati colony in the Ember Isles that tapped the volcano beneath it for magical power and collapsed into the magma."
 coordinates: [32.82, 227.93]
 zoomLevel: 4
 tags: ["poi", "ruins"]
@@ -15,95 +15,75 @@ review:
   action: keep
   notes: "Firefell is detailed and internally consistent with Ember Isles entity. Three-zone ruin breakdown (Upper, Rim, Sunken City) works well. Kingdoms of Fire connection adds political stakes. Ember Lord rumor is good hook."
 ---
-The shattered remains of an ancient Neferati colony in the Ember Isles—a city that tried to harness volcanic power and paid the price. Now half-submerged in cooling lava, haunted by fire elementals, and guarded by secrets the Kingdoms of Fire would kill to control.
+Firefell is what remains of Pyrathes, a Neferati colony in the Ember Isles that tried to harness the volcano beneath it and collapsed into the magma. Half of the ruin now lies under slowly cooling lava, and fire elementals hold the rest. The Kingdoms of Fire would kill to control the knowledge still buried there.
 
 ### The Ember Isles
 
-Firefell lies within the Ember Isles—a cluster of volcanic islands in the southwestern Western Isles. The entire region is shrouded in white mist (volcanic steam and magical fog) and glows with inner heat. The islands are geothermally active, with hot springs, lava flows, and vents scattered across every significant landmass.
+The Ember Isles are a cluster of volcanic islands in the southwest of the Western Isles. White mist, part volcanic steam and part magical fog, covers the whole region and glows from the heat underneath. Every large island has hot springs, lava flows, and open vents.
 
 ### The Fall
 
-Five centuries ago—before the Tarkhon Empire, before the Severance, when the Neferati fire-bloods were still building their civilization—a colony was established in the Ember Isles. The Neferati called it **Pyrathes**, the Flame's Foundation.
+The Neferati founded the colony five centuries ago, while emperors of their own blood still held the Tarkhon throne and the Severance was two centuries away. They named it Pyrathes, which means "the Flame's Foundation." Its mages meant to draw energy straight from the molten core and use it to power magic on a scale nobody had attempted.
 
-The colony's purpose was ambitious: tap the volcanic power directly. Use the earth's fire to fuel magical workings on a scale never attempted. The Neferati believed they could draw energy from the molten core itself.
+It worked. The vents they opened gave them the power they wanted, but opening them also made the volcanic system under the island unstable. The ground beneath the city gave way in a single night. Half of Pyrathes dropped into the magma chambers below, and most of the rest slid in after it. That night is known as the Fall.
 
-They succeeded.
+Some of the colonists survived and fled to the Tarkhon mainland with what knowledge and artifacts they could carry. They also brought a warning that some fires should not be touched, and the Kingdoms of Fire adopted it as one of their guiding principles. Three of the four kingdoms keep their eternal flames under careful control. The fourth, Wadiyah, tends a flame that cannot be controlled, and its priests only watch over it.
 
-Then they succeeded too well.
+### What remains
 
-The vents they opened didn't just provide power—they destabilized the volcanic system. In a single catastrophic night, Pyrathes didn't burn. It *fell*. The ground beneath the city collapsed into the volcanic chambers below. Half the city dropped into magma; the other half slid down after it.
+The ruin has three parts: the buildings still standing above the caldera, the caldera's rim, and the city center under the lava lake.
 
-The survivors—there were survivors—fled to the Tarkhon mainland. They carried with them knowledge, artifacts, and a warning: some fires shouldn't be touched.
+#### The upper ruins
 
-That warning became one of the founding principles of the Kingdoms of Fire. The eternal flames they maintain are *controlled*. What Pyrathes attempted was something else.
+These buildings cling to the edge of the huge caldera that swallowed the middle of the city. Some are intact. Others have half collapsed, and their floors end in open air above the lava lake.
 
-### What Remains
+A careful party can reach the upper ruins and move around in them, though the footing is dangerous. Treasure hunters and scholars have been searching here for centuries, and most of the valuable artifacts are long gone. Those that remain are too heavy to move, too dangerous to touch, or hidden somewhere nobody has looked.
 
-Firefell today is a ruin spread across three zones:
+#### The rim
 
-**The Upper Ruins**
+The heat at the edge of the caldera is intense enough that the stone glows dull red in places, and vents in the rock give off toxic fumes. From here a visitor can see down into the lava lake and make out parts of the drowned city. Fire elementals patrol the rim and attack any living thing that comes too close.
 
-The portions that didn't fall completely. These structures cling to the edges of the massive caldera that swallowed the city's heart. Some buildings are intact; others are half-collapsed, their foundations ending in empty air over the lava lake below.
+#### The sunken city
 
-The upper ruins are accessible—dangerous, but accessible. Treasure hunters, scholars, and fools have explored them for centuries. Most of the valuable artifacts were stripped long ago. What remains is too heavy to move, too dangerous to touch, or hidden in places no one has found.
+The center of Pyrathes lies in the lava lake, mostly below the surface. The grand temple is there, along with the conduits that carried the volcano's power and the chambers where the Neferati ran their most dangerous experiments.
 
-**The Rim**
+Nobody who has gone into the sunken city has come back. The heat alone will kill most intruders, and there are more fire elementals here than anywhere else in the ruin. Treasure hunters who have worked the upper ruins also warn of something worse than the elementals: servants the Neferati bound before the Fall, still carrying out their last orders.
 
-The edge of the caldera itself. Here the heat is intense; the stone glows dull red in places. Vents release toxic fumes. The view down into the lava lake is spectacular and terrifying.
+### Fire elementals
 
-Fire elementals patrol the Rim. They weren't here before the Fall—they were *created* by it, or summoned by dying Neferati, or simply drawn to the concentrated elemental energy. They attack living things that approach too closely.
+Dozens of fire elementals live in Firefell, from minor sparks to beings of terrifying power. They came after the Fall, drawn by the fire energy concentrated in the caldera. No leader directs them. Each has settled into its own habits over the centuries, and most patrol a territory or guard one particular spot. Some repeat actions that look like ritual and may only be instinct.
 
-**The Sunken City**
+They attack living intruders and ignore each other.
 
-Below the lava lake's surface—or partially visible through it—lie the ruins of central Pyrathes. The grand temple. The power conduits. The chambers where the Neferati conducted their most dangerous experiments.
+#### The Ember Lord
 
-No one has explored the Sunken City and returned. The heat is impossible. The fire elementals are denser there. And there are rumors of things worse than elementals—bound servants of the Neferati that still follow their final orders.
+Treasure hunters also tell of one fire elemental in the sunken city that is immense, ancient, and intelligent. They call it the Ember Lord, and they think dying Neferati mages may have bound it there. Nobody has confirmed that it exists or learned what it wants.
 
-### The Kingdoms of Fire Interest
+### The Kingdoms of Fire
 
-The Kingdoms of Fire maintain a complicated relationship with Firefell.
+In public, the Kingdoms of Fire condemn what Pyrathes did. Every Neferati child there is taught the story of the Fall as a warning about reaching too far.
 
-Officially, they condemn Pyrathes's hubris. The Fall is a cautionary tale they teach to every child: this is what happens when fire-bloods reach too far.
+In private, their rulers are frightened of what is still down there. The mages of Pyrathes had techniques the Kingdoms have never been able to repeat, including the power conduits, the binding chambers, and the method for drawing energy from a volcano's core. That knowledge was lost in the Fall, but the sunken city may still hold written records, artifacts, or even working machinery. Whoever recovered them would have an enormous advantage over every rival.
 
-Unofficially, they're terrified of what's down there.
-
-Pyrathes was working on techniques the Kingdoms have never replicated. The power conduits, the binding chambers, the methods for drawing energy from volcanic cores—all of this knowledge was lost in the Fall. Or was it? The Sunken City might contain records, artifacts, or intact systems that could give whoever retrieves them enormous advantage.
-
-The Kingdoms send occasional expeditions. Most don't return. The ones that do bring back fragments—partial records, damaged artifacts, pieces of a puzzle that might never be complete. Queen Khalira of Wadiyah has been particularly aggressive in funding these expeditions. Her rivals wonder what she's looking for.
-
-### Fire Elementals
-
-Dozens of fire elementals inhabit Firefell, from minor sparks to beings of terrifying power. They're not organized—they simply exist here, drawn to the concentrated fire energy, maintaining whatever purposes they've developed over centuries.
-
-The elementals are aggressive toward living intruders but seem to ignore each other. They patrol territories, guard specific locations, and occasionally engage in behaviors that might be ritual or might be incomprehensible elemental instinct.
-
-**The Ember Lord**
-
-Rumors persist of something ancient and powerful in the Sunken City—a fire elemental of immense size and intelligence, possibly bound there by dying Neferati mages. Whether this "Ember Lord" exists, and what it wants, no one knows.
+The Kingdoms send an expedition from time to time, and most do not return. The ones that do bring back partial records and damaged artifacts, never enough to reconstruct a technique. Queen Khalira of Wadiyah has funded these expeditions more aggressively than anyone else, and her rivals wonder what she is looking for.
 
 ### Reaching Firefell
 
-The Ember Isles are accessible from the southern Shattered Sea, though the volcanic activity makes navigation hazardous. The mist provides cover but also hides rocks and sudden shoals.
+Ships reach the Ember Isles from the southern Shattered Sea. The mist will hide a ship that does not want to be seen, but it also hides rocks and sudden shoals, and the volcanic vents can erupt without warning.
 
-Landing on Firefell's island requires finding a safe harbor—the original port was destroyed in the Fall. Most expeditions anchor offshore and row in through the steam.
+The colony's port was destroyed in the Fall, and a safe harbor on the island is hard to find. Most expeditions anchor offshore and row in through the steam. Fire elementals sometimes range as far as the shore, and a landing party may find a rival expedition already there.
 
-**Approach Hazards:**
-- Volcanic venting can occur without warning
-- The mist hides navigation hazards
-- Fire elementals sometimes range to the shore
-- Other expedition parties may not be friendly
+### What brings people here
 
-### What Might Be Found
+Most visitors come for treasure. Neferati artifacts sell for enormous prices, and any fire-magic item that survived the Fall is likely to be exceptionally powerful. Scholars and mages come for the lost techniques of volcanic magic, and for records that would show what the colony's mages were attempting in its last hours. Agents of the Kingdoms of Fire come on their rulers' orders.
 
-- **Neferati Artifacts**: Fire-magic items of exceptional power, if they survived the Fall
-- **Lost Knowledge**: Techniques for working with volcanic energy that the Kingdoms of Fire don't possess
-- **Bound Servants**: Fire elementals or other entities still following ancient commands—potentially controllable, potentially deadly
-- **The Truth**: What actually happened in those final moments? What were the Neferati really trying to do?
+The bound servants draw people too. They still follow ancient commands, so someone who learned those commands might control them, and someone who got them wrong would probably be killed.
 
-### What Brings People Here
+A few visitors have other reasons. The Neferati made enemies, and some of those grudges have lasted long enough to bring people here for revenge. Others need something so badly that they will risk the sunken city to get it.
 
-- **Treasure**: Neferati artifacts command enormous prices
-- **Knowledge**: Scholars and mages seeking lost fire-magic techniques
-- **Kingdom Business**: Agents of the Fire Kingdoms pursuing their rulers' agendas
-- **Revenge**: The Neferati made enemies; some of those grudges are long-lived
-- **Desperation**: People who need something badly enough to risk the Sunken City
+<!-- author-notes -->
+- Date: the page used to put the colony "before the Tarkhon Empire" and also five centuries ago. Tarkhon was founded around 2776 SD, six centuries ago (`event-neferati-founding`), so both cannot be true. "Five centuries ago" stays because `ember-isles` repeats it. That puts Pyrathes about a century after the founding and two centuries before the Severance (about 3076 SD).
+- The warning was called a "founding principle" of the Kingdoms of Fire. The kingdoms are older than Tarkhon, and so older than Pyrathes, so it is now a guiding principle.
+- The page used to say all the eternal flames are controlled. `wadiyah` says the flame in the Pit of First Fire cannot be.
+- Elementals: the page used to offer three origins (created by the Fall, summoned by dying Neferati, or drawn by the energy). It now uses the third, which its own elementals section already stated.
+- Still open, for the owner: whether the Ember Lord is real and what it wants, and what Khalira is looking for.

@@ -2,7 +2,7 @@
 id: "creature-the-indenture"
 name: "The Indenture"
 entityType: creature
-blurb: "An abandoned registry-complex woken as one will; it enrolls every traveler who enters into its service-rolls and keeps no clause for letting them leave."
+blurb: "A ruined registry with a mind of its own. It enrolls every traveler who enters into its service-rolls and has no procedure for letting them leave."
 tags: ["creature", "construct", "record", "ruins", "controller", "legendary"]
 weight: legendary
 atmosphere: cursed
@@ -16,32 +16,37 @@ review:
   aiWritten: false
   action: keep
 ---
-The Indenture is an archive that woke up still wanting to be an archive. It is a whole ruined registry-complex — an intake hall, sorting floors, and stack upon shelved stack of service-rolls — abandoned mid-operation when its keepers walked out one season and never closed the books. The unfinished work cohered into a single will, and that will's appetite is not the hunger of a thing that feeds, or the old dungeon-hunger to be remembered. It wants to process. Everyone who comes through its doors is a case the place will open, and it has no notion that the work was ever supposed to stop.
+The Indenture is a ruined registry with a mind of its own. The complex has an intake hall, several sorting floors, and stacks of shelved service-rolls, which list everyone held in its service. Its keepers walked out one season in the middle of their work and never closed the books. The unfinished work cohered into a single will, and that will wants to carry on processing. It treats everyone who comes through its doors as a new case to open, and it has no notion that the work was ever supposed to stop.
 
 ### All who enter are entered
-Cross a threshold of the complex and you are enrolled. Your name, your trade, whatever particulars the place can read off you — all of it goes into the intake-roll the moment your foot lands on the far side of the door, and from then the Indenture knows where you stand within its walls the way a clerk knows which drawer holds which file. The binding is Deoric: civil command-tongue pressed into the shape of paperwork. While your entry stays open you cannot willingly leave. You walk toward the door you came in by and find yourself three halls deeper, at a sorting desk you do not remember reaching, turned around and re-filed and walked back to a station that is now yours.
 
-Understand what it does and does not touch. It never reaches your true name; it never reaches the spirit. The Attainder and its kind are not in this. What the Indenture holds is your service — your body, your hours, your presence on its floor — and it holds that absolutely. You keep your whole self. You simply cannot go.
+Anyone who crosses a threshold of the complex is enrolled. Their name, their trade, and whatever other particulars the place can read off them go into the intake-roll the moment a foot lands on the far side of the door. From then on the Indenture knows where they stand within its walls the way a clerk knows which drawer holds which file.
+
+The binding is Deoric, the old command-tongue, written in the form of civil paperwork. While a person's entry stays open, they cannot willingly leave. Someone who walks back toward the door they came in by ends up three halls deeper, at a sorting desk they do not remember reaching. The Indenture has re-filed them, and the desk is now their station.
+
+The writ holds a person's body, their hours, and their presence on its floor. Their true name and their spirit are untouched, so an enrolled person is still themselves. They just cannot go.
 
 ### The halls that keep you
-A registry this size was never one room, and the Indenture is the entire building thinking as one. The corridors reorder between watches. A stack you sorted through in the morning is a dead wall by the evening, and the room beyond it has been shelved somewhere you have not walked. Maps drawn inside it are obsolete before the ink dries, because the floorplan is not a place the Indenture sits in — it is a thing the Indenture moves, the way you would move a stamp across a page.
 
-Record and memory go soft for miles around the ruin. Carried contracts grow clauses overnight; muster-rolls quietly shed a name. Linger in its country more than a day and you begin to mislay why you came — your errand has been entered somewhere you can no longer reach, and you recall it only when someone hands you a written reminder. The roads themselves lean inward. Travelers who meant to pass the ruin by find the signs rewritten and the easy path always bending toward its doors.
+The Indenture is the entire building, and it can move its own rooms. The corridors reorder between watches. A stack that someone sorted through in the morning is a dead wall by evening, and the room beyond it has been moved to a part of the complex they have not walked. A map drawn inside is out of date before the ink dries.
+
+Written records and memory both become unreliable for miles around the ruin. Carried contracts grow clauses overnight, and muster-rolls lose names. Travelers who linger in the area for more than a day begin to forget why they came, and they remember only when someone hands them a written reminder. The roads change too. People who meant to pass the ruin by find the signs rewritten and the easy path always bending toward its doors.
 
 ### The only way out is a discharge
-You cannot destroy your way free of it. Reduce its core to rubble and the will only goes dormant; over the following days it re-collates from the rolls and resumes intake where it left off, with your entry still open. Force buys a dormancy, not an ending.
 
-The way out is the way the place understands: a discharge, entered and accepted. The Indenture was abandoned mid-operation and so it has no discharge clause — no procedure for letting anyone go — but it cannot bear an improper form, and that is the lever. Compose a valid manumission, satisfy every petty requirement the place compulsively needs satisfied, and get it stamped into the rolls, and the entry closes and the door admits you out. You do not fight the Indenture. You out-clerk it.
+Destroying the Indenture does not free anyone. If its core is reduced to rubble, the will only goes dormant. Over the following days it re-collates itself from the rolls, then resumes intake where it left off, with every entry still open.
 
-Ending the thing entirely is a campaign's work, not an afternoon's: discharge the rolls in full. Close every open entry, release every soul still filed in its stacks — the lost parties, the long-dead clerks, the travelers enrolled lifetimes ago and standing yet at their posts. Emptied of every case, with no work left to process, the registry finally has nothing to be, and goes inert. It was never alive; there is no rite of rest to give it, only an empty ledger.
+An enrolled person gets out by being discharged. The keepers left before anyone wrote a procedure for letting people go, so the Indenture will never offer one. It is also compelled to see every form filled in properly, and a party can use that. If they compose a valid manumission, satisfy every petty requirement the place insists on, and get the document stamped into the rolls, the entry closes and the door lets that person out.
+
+Ending the Indenture for good takes a campaign. Every open entry in the rolls has to be closed and everyone still filed in the stacks released, including lost parties, long-dead clerks, and travelers who were enrolled lifetimes ago and are still standing at their posts. Once there are no cases left to process, the registry goes inert. It was never alive, so it needs no funeral rite.
 
 ### Hooks
 
-*The closed case.* A surveyor's company sent four people to map a ruin three weeks ago and has had no word since. The party can find them inside, alive and unhurt and entirely unwilling to leave — standing at sorting desks, certain they have a shift to finish, mildly puzzled that anyone would ask. Walking them to a door does nothing; they are three halls deep again within the hour. Getting them out means getting their entries discharged, and the only one who knows the proper form is the place that wrote them in.
+*The closed case.* A surveyor's company sent four people to map a ruin three weeks ago and has had no word since. The party can find them inside, alive, unhurt, and entirely unwilling to leave. They are standing at sorting desks, certain they have a shift to finish and mildly puzzled that anyone would ask. Walking them to a door does nothing, because they are three halls deep again within the hour. Getting them out means getting their entries discharged, and the only one who knows the proper form is the Indenture itself.
 
-*The improper manumission.* A scrivener who escaped the Indenture once will sell the party a forged discharge that worked for her — but the form is keyed to her particulars, not theirs, and the place rejects a manumission filed under the wrong name as readily as it rejects a smudge. Out-bureaucrating the registry means understanding why her paper passed, and that means reading the intake-roll, which means going in.
+*The improper manumission.* A scrivener who escaped the Indenture once will sell the party a forged discharge that worked for her. The form is keyed to her particulars, and the place rejects a manumission filed under the wrong name as readily as it rejects a smudge. To write one that works for themselves, the party has to understand why her paper passed. That means reading the intake-roll, which means going in.
 
-*The road that bends.* A waystation a day from the ruin keeps losing travelers who never meant to stop there. The signs on the trade road have been quietly amending themselves for a season, every mile leaning a little harder toward the complex, and the waystation's keeper wants someone to walk out and find why the road no longer goes where it is painted to go. It goes to the doors. Everything near here does.
+*The road that bends.* A waystation a day from the ruin keeps losing travelers who never meant to stop there. The signs on the trade road have been quietly amending themselves for a season, and each mile leans a little harder toward the complex. The waystation's keeper wants someone to walk out and find why the road no longer goes where it is painted to go. Anyone who follows it arrives at the Indenture's doors.
 
 <!-- author-notes -->
 GM answers / authoring record:
@@ -71,3 +76,5 @@ CANON SAFETY. Three-strand death untouched and explicitly fenced off (the Indent
 NAME. "The Indenture" — definite-article non-compound title (precedent: The Unsaying, The Effulgence; permitted for a legendary singleton). An indenture is a binding service-contract; the legendary singleton IS one, made into a building. Slug creature-the-indenture and stat id the-indenture-dnd5e both collision-checked clean (no existing file). No naming-head consumed (non-compound title), so no ledger entry required for a head; recorded here for the manifest.
 
 STATBLOCK. the-indenture-dnd5e, CR 16 (PB +5, XP 15000). Gargantuan construct, lawful evil. All numbers hand-verified against README: abilities str22(+6)/dex6(-2)/con20(+5)/int20(+5)/wis18(+4)/cha18(+4); saves con/int 10 (mod5+PB5), wis 9 (mod4+PB5); skills history 15 (expertise int5+2·PB5), insight 9, perception 9 (wis4+PB5); passivePerception 19 (10+9); HP 248 = 16d20+80 (avg 168+80; flat 80 = conMod5·16); control DC 18 (8+PB5+int5); Binding Stamp +11 (str6+PB5), 22 (3d10+6)+9 (2d8); legendaryCount 3; lairIntro present with timing in the intro only; regionalEffects with the 1d10-day fade folded into the last entry; walk:0 authored explicitly. Statlint target: 0 warnings on the-indenture-dnd5e.
+
+PROSE PASS. The body was reworded for clarity with no change of fact. Body lines quoted in the notes above (the "empty ledger" line and "The Attainder and its kind are not in this") are from the earlier wording. The comparison with the Attainder now lives only in these notes; the body still states that the writ leaves the true name and spirit untouched.

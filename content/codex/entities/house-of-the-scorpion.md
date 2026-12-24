@@ -2,7 +2,7 @@
 id: "2693"
 name: "House of the Scorpion"
 entityType: ruins
-blurb: "Half-buried in the northern reaches of Husakas, where the dunes pile highest against some invisible barrier, stands a palace of black chitin and sun-bleached stone."
+blurb: "A half-buried palace of black chitin and sun-bleached stone in northern Husakas, home of the half-scorpion Prince who keeps the desert's scorpions alive."
 coordinates: [176.15, 266.19]
 zoomLevel: 5
 tags: ["poi", "landmark"]
@@ -15,98 +15,114 @@ review:
   action: keep
   notes: "House of the Scorpion: rich, specific, internally consistent (Prince of Scorpions, bicentennial memory-pilgrimage). On-theme with Husakas memory-curse culture. Long but distinctive, not padded."
 ---
-Half-buried in the northern reaches of Husakas, where the dunes pile highest against some invisible barrier, stands a palace of black chitin and sun-bleached stone. The House of the Scorpion rises from the sand like the carapace of something impossibly large, its towers curving like raised tails, its gates shaped like open claws.
+The House of the Scorpion is a palace of black chitin and sun-bleached stone, half-buried in the sand of northern Husakas. The dunes pile higher here than anywhere else in the region, as if held back by an invisible barrier. From a distance the palace looks like the shell of an enormous scorpion, with towers that curve like raised tails and gates shaped like open claws.
 
-This is the origin of all scorpions in the world, or so the Husakas believe. Here dwells the Prince of Scorpions, who has maintained the desert's children since before human memory. Here the scorpion riders make their bicentennial pilgrimage, trading memories for the continued existence of their bonded partners.
+The Prince of Scorpions lives here. He is half man and half scorpion, and he has kept the desert's scorpions alive since before human memory. The Husakas believe that every scorpion in the world first came from this place. Once every two hundred years their scorpion riders make a pilgrimage to the House and give the Prince their memories, and in return he keeps their bonded mounts alive.
 
-The House is not evil. The Prince is not a monster. But neither are they safe.
+The Prince means visitors no harm, but he can easily hurt one by mistake.
 
-#### Exterior
+### Exterior
 
-The palace emerges from a massive dune that never shifts despite the endless desert winds. The structure is partially submerged. How much lies beneath the sand, no one knows. What's visible suggests something the size of a small fortress: three main towers, a central dome, connecting walls and passages that disappear into the dune at odd angles.
+The palace sticks out of a massive dune that never shifts, whatever the wind does. The visible part is about the size of a small fortress. It has three main towers and a central dome, joined by walls and passages that run into the dune at odd angles. No one knows how much more is under the sand.
 
-The architecture blends organic and constructed elements disturbingly well. Walls of fitted stone are reinforced with chitin plates. Pillars carved from rock are wrapped in what might be shed scorpion shells grown to impossible size. The black coloring comes from the chitin. The stone beneath is ordinary desert sandstone.
+The walls are fitted blocks of ordinary desert sandstone, reinforced with the plates of chitin that give the palace its black color. The carved stone pillars are wrapped in what look like shed scorpion shells, far larger than any normal scorpion could leave behind.
 
-Scorpions are everywhere. They crawl across every surface: the walls, the sand, the rare visitors who approach. Most are ordinary-sized, but some are larger: dog-sized, pony-sized, one truly massive specimen that lies coiled around the main gate like a living portcullis. They don't attack unless provoked, but they watch. They always watch.
+Live scorpions crawl over the walls, the sand and anyone who approaches. Most are ordinary in size, though some are as big as dogs or ponies. They watch visitors constantly and attack only if provoked.
 
-The entrance is through the great claw-gate, which opens only for those the Prince permits inside. Forcing entry is possible but unwise. The guardian scorpion is ancient as well as large, and the walls themselves seem to crawl when threatened.
+The way in is the great claw-gate, which opens only for people the Prince permits inside. One ancient, truly massive scorpion lies coiled around it as a guardian. A party could force the gate, but doing so is unwise. It would have to deal with the guardian, and the walls themselves seem to crawl when the House is threatened.
 
-#### Interior
+### Interior
 
-Inside, the House is larger than the exterior suggests. Chambers extend in directions that don't quite correspond to the building's visible footprint. The Husakas say the House exists partially in the scorpions' world, wherever that is, and its true size cannot be measured by human standards.
+The House is larger inside than outside. Its chambers extend well past where the outer walls should stop. The Husakas explain this by saying that part of the House stands in the scorpions' own world, though they cannot say where that world is, and that no human measurement of the building will come out right.
 
-**The Receiving Hall** — The first chamber past the gates: a high-ceilinged space where sand has drifted into dunes against the walls. Chitin pillars support a dome that lets in diffuse light through amber panels. Visitors wait here until the Prince summons them deeper.
+#### The Receiving Hall
 
-**The Gallery of Shells** — A corridor lined with mounted scorpion shells of every size and species, from thumbnail-tiny to larger than horses. These are memorials, not trophies: the shed or death-shells of every scorpion the Prince considered significant. Thousands of them, spanning millennia.
+The first chamber past the gate has a high dome held up by chitin pillars. Amber panels in the dome let in a soft light, and sand has drifted into dunes against the walls. Visitors wait here until the Prince summons them deeper.
 
-**The Memory Pool** — A circular chamber at the House's heart, containing a shallow pool of water that glows faintly amber. This is where the pilgrimage gift is given: visitors drink from the pool after telling the Prince something worth remembering. The water is connected to Husakas's cursed streams: same source, same effect. The Prince chose this punishment and this gift simultaneously, long ago.
+#### The Gallery of Shells
 
-**The Throne Chamber** — Beyond the Memory Pool, accessible only to those the Prince truly wishes to speak with. A room of living walls. The "stone" here is packed scorpions, thousands of them forming floor and ceiling and walls, shifting slowly, breathing as one. At the center, a raised dais where the Prince receives visitors.
+This corridor is lined with thousands of mounted scorpion shells, collected over millennia. They come from every species, and they range from the size of a thumbnail to larger than a horse. Each one was shed by a scorpion the Prince considered significant, or was left when it died. He keeps them as memorials.
 
-**The Depths** — No visitor has seen what lies below the main level. The Husakas say tunnels extend deep beneath the desert, connecting to every scorpion nest in Husakas, perhaps every nest in the world. The Prince can feel every scorpion through these connections. Every birth, every death, every molt and mating.
+#### The Memory Pool
 
-#### The Prince of Scorpions
+The circular chamber at the center of the House holds a shallow pool that glows faintly amber. Pilgrims drink from it after they have told the Prince a memory, and the water takes that memory from them. It comes from the same source as the cursed streams of Husakas and has the same effect. The Prince created the curse and the gift together, long ago.
 
-He was human once. The Husakas remember this, though they've forgotten his original name.
+#### The Throne Chamber
 
-The Prince stands eight feet tall when he chooses to stand. His lower body is that of a giant scorpion: eight legs, heavy tail curving overhead, stinger dripping with venom that has never been tested on a willing subject. His upper body is humanoid but wrong: the skin has a chitinous sheen, the fingers end in hooked claws, and mandibles click beneath lips that still form human words.
+Beyond the Memory Pool is the room where the Prince receives the few people he truly wishes to speak with. What looks like stone is thousands of living scorpions, packed together to form the floor, walls and ceiling. They shift slowly and breathe in unison. The Prince sits on a raised dais in the middle.
 
-His eyes are the worst part. He has too many: two large ones where human eyes should be, but also clusters of smaller eyes at his temples, on his forehead, along his jaw. They don't all focus on the same thing. When he looks at you, you're not sure which eyes are really looking.
+#### The Depths
 
-**Speech** — The Prince speaks in riddles because the transformation damaged his ability to communicate directly, not because he enjoys them. Straightforward statements come out twisted, intentions inverted, meanings layered beneath meanings. He's been trying to say something clearly for longer than the Husakas have existed. He can't.
+No visitor has seen what is below the main level. The Husakas say that tunnels run from here to every scorpion nest in Husakas, and perhaps to every nest in the world. Through them the Prince feels each scorpion's birth, molts, matings and death.
 
-**Personality** — Beneath the monstrous form and broken speech, the Prince is lonely. He's been alone in the House for thousands of years, with only scorpions for company. Visitors are rare. The pilgrimage comes only twice a century. He wants to talk, to connect, to remember what it was like to be human. But everything he says comes out wrong, and most visitors are too terrified to try parsing his riddles.
+### The Prince of Scorpions
 
-He is not malicious. He does not enjoy fear or suffering. But he is deeply, fundamentally alien now, and his instincts don't always match human expectations. He might offer water to a guest without remembering what it does. He might ask a question that sounds like a threat. He might forget that humans need to sleep, or eat, or breathe.
+The Prince was once human. The Husakas remember that much, but they have forgotten his original name.
 
-**The Transformation** — The Prince doesn't remember becoming what he is. He remembers being human, then a long darkness, then waking as he is now with the knowledge that scorpions are his responsibility. He believes he chose this, but he can't remember why. Sometimes he wonders if he was tricked. Sometimes he wonders if he was always this way and the human memories are the lie.
+He stands eight feet tall when he chooses to stand. From the waist down he is a giant scorpion, with eight legs and a heavy tail that curves over his head. The stinger drips venom, and nobody has ever volunteered to find out what it does. His upper body is shaped like a man's, but the skin has the sheen of chitin and the fingers end in hooked claws. He has human lips and speaks human words, with mandibles clicking behind them.
 
-#### The Pilgrimage
+Visitors find his eyes the hardest thing to face. Two large ones sit where a human's would, and clusters of smaller ones grow at his temples, on his forehead and along his jaw. They point in different directions, so it is hard to tell which of them are looking at you.
 
-Every two hundred years, representatives from all Husakas clans gather at the House of the Scorpion. The pilgrimage serves two purposes: to renew the pact that keeps the desert's scorpions alive, and to give the Prince something no one else in the world possesses.
+The Prince speaks in riddles because his transformation damaged his ability to speak plainly. When he tries to make a simple statement it comes out twisted, and sometimes it says the opposite of what he meant. There is something he has been trying to say clearly since before the Husakas existed, and he has never managed it.
 
-**The Approach** — Pilgrims travel together from the Gathering Stones, a journey of several days through the heart of Husakas. No clan feuds are permitted during the pilgrimage; this is sacred time. The scorpion mounts become agitated as they near the House, sensing something that draws and frightens them equally.
+He is lonely. He has lived in the House for thousands of years with only scorpions for company. Few visitors come between pilgrimages, and most of those are too frightened to work out what he is saying. He wants conversation, and he wants to remember what being human was like.
 
-**The Gift** — Each pilgrim brings a memory. Something precious, something that would be a genuine loss to forget. They tell the Prince this memory in the Receiving Hall, not the Memory Pool, not yet, speaking it aloud while he listens with all his eyes. Small memories (a favorite meal, a childhood game) are accepted but unremarkable. Significant memories (a first love, a parent's death, a moment of perfect joy or perfect horror) please the Prince visibly.
+He takes no pleasure in fear or suffering, but he has lost track of how humans live. He might offer a guest cursed water without remembering what it does, or ask a friendly question that sounds like a threat. He can forget that people need to eat, sleep or breathe.
 
-**The Forgetting** — After telling their memory, pilgrims drink from the Memory Pool. The cursed water takes what they just gave. Now the Prince alone knows this thing; the pilgrim has forgotten they ever knew it. The Memory Keepers who witness the pilgrimage record what was given, but the pilgrims themselves leave with gaps they can never fill.
+The Prince does not remember being changed. He remembers a human life, then a long darkness, then waking in this body with the knowledge that scorpions were his responsibility. He believes he chose this, but he cannot remember why. At times he suspects he was tricked. At other times he wonders whether he was always like this and the human memories are false.
 
-**The Renewal** — Once all gifts are given, the Prince descends to the Depths and does... something. The Husakas don't know what. They feel it, though: every bonded scorpion in the desert convulses briefly, then settles. The bond is renewed. The scorpions will survive another two centuries.
+### The pilgrimage
 
-#### Why Killing the Prince Would Be Catastrophic
+Every two hundred years, representatives of all the Husakas clans travel to the House to renew the pact that keeps the desert's scorpions alive. Their payment is memories, which the Prince alone will hold once the ceremony is over.
 
-Outsiders sometimes hear about the House of the Scorpion and think: monster, lair, quest. Kill the half-scorpion abomination, free the desert from its curse, be heroes.
+The pilgrims set out together from the Gathering Stones in central Husakas and cross the desert for several days. The journey is sacred, and no clan may pursue a feud while it lasts. As they get close, their scorpions become agitated, because something in the House both draws and frightens them.
 
-This would be a disaster.
+In the Receiving Hall, each pilgrim tells the Prince one memory aloud while he watches with all his eyes. It should be something the pilgrim would be sorry to lose. He accepts small memories, such as a favorite meal or a childhood game, without much interest. He is visibly pleased by a first love, a parent's death, or a moment of perfect joy or horror.
 
-The Prince is the keystone of every scorpion in the desert, possibly the world. His existence maintains theirs. If he dies, they die, all of them, everywhere, within days. The giant mounts would collapse. The ordinary scorpions would vanish. The ecosystem that depends on them would follow.
+Each pilgrim then goes to the Memory Pool and drinks. The water takes the memory they have just told, and they forget they ever had it. From then on only the Prince remembers it. The Memory Keepers, who memorize the clans' laws and histories, witness the ceremony and record what was given. The pilgrims go home with a gap that cannot be filled.
 
-For the Husakas, this would be genocide. Their culture depends on the scorpion bond. Without the great scorpions, they cannot survive the desert. They would die or be forced to abandon their homeland entirely.
+Once every memory has been given, the Prince goes down into the Depths and renews the bond. The Husakas do not know how he does it, but they can tell when it happens. Every bonded scorpion in the desert convulses for a moment and then settles, and the scorpions will live for another two centuries.
 
-The curse on the water would likely end, since the Prince seems to be its source, but the cost would be unimaginable.
+### If the Prince dies
 
-The scorpion riders know this. They protect the House out of necessity, not worship. Anyone who threatens the Prince threatens their entire people, and they respond accordingly.
+Outsiders who hear about the House sometimes decide to kill the Prince and free the desert from its curse. His death would probably end the curse on the water, since he seems to be its source. It would also kill every scorpion in the desert within days, and possibly every scorpion in the world, because his life sustains theirs. The animals that depend on scorpions would be next.
 
-#### Visiting the House
+The Husakas cannot survive the desert without their giant mounts. Those who did not die would have to abandon their homeland, and their culture, which is built on the scorpion bond, would end.
 
-Few outsiders ever see the House of the Scorpion. It's deep in the desert, far from any trade route, in territory the scorpion riders don't encourage visitors to enter. But it's not impossible to reach, and the Prince does receive guests between pilgrimages.
+The scorpion riders know this. They do not worship the Prince, but they guard the House because their lives depend on it, and they treat a threat to him as an attack on their whole people.
 
-**Getting There** — Requires either a Husakas guide (expensive, requires trust) or exceptional desert survival skills. The House is visible from miles away once you're close enough. The dune that never moves is distinctive.
+### Visiting the House
 
-**Getting In** — The guardian scorpion judges visitors by criteria no one fully understands. It seems to respond to intent: those who come to harm the Prince are denied; those who come seeking something else may be admitted. Or not. The scorpion's judgment is not always explicable.
+Few outsiders ever see the House. It is deep in the desert, far from any trade route, and the scorpion riders discourage strangers from entering the territory around it. The Prince does receive guests between pilgrimages.
 
-**Inside** — Visitors who enter are not prisoners, though they are strongly encouraged not to wander. The House is larger than it looks, the deeper chambers are dangerous, and the Prince dislikes uninvited exploration. Stay in the Receiving Hall until summoned. Accept the Prince's hospitality if offered. He can provide food, water (safe water, from outside Husakas), and shelter. Do not drink from any pool or fountain without explicit confirmation that it's safe.
+A party needs exceptional desert survival skills or a Husakas guide, who will be expensive and will have to trust them first. Once they are close, the House and its unmoving dune can be seen from miles away.
 
-**Conversation** — Speaking with the Prince requires patience. His riddles are the only way he can communicate, not a game he's playing. Listen for the meaning beneath the words. Ask clarifying questions. Don't assume threat where none is intended. He's been alone a very long time, and he's starved for connection more than anything else.
+The guardian scorpion judges everyone who comes to the gate, and it seems to sense intent. It turns away people who mean to harm the Prince. It may admit people who come for other reasons, but it sometimes refuses them too, and no one fully understands why.
 
-**Leaving** — The Prince does not hold visitors against their will. Anyone may leave at any time. But those who've seen the interior of the House sometimes find the desert changed afterward, or find themselves changed. The Prince's attention lingers.
+Guests are not prisoners, but they are strongly encouraged not to wander. The deeper chambers are dangerous, and the Prince dislikes uninvited exploration, so the safest course is to stay in the Receiving Hall until summoned. He can provide shelter, food and safe water brought from outside Husakas. Guests should not drink from any pool or fountain until someone has confirmed that it is safe.
 
-#### Adventure Hooks
+Talking with the Prince takes patience. It helps to ask clarifying questions, and to assume that a remark that sounds like a threat was probably meant as something else. He has been alone a very long time and wants company more than anything else.
 
-- **The Early Pilgrimage** — Something is wrong with the scorpions. They're dying, sickening, refusing to bond. The clans need to reach the House of the Scorpion immediately, but the pilgrimage isn't due for decades. Do they dare approach the Prince out of cycle? What will he demand in exchange for early renewal?
+Anyone may leave at any time. Some people who have been inside find that the desert seems different afterward, or that they do, and the Prince may go on paying attention to them after they are gone.
 
-- **The Translation** — A scholar believes she can help the Prince communicate clearly, breaking the riddle-curse that traps his speech. She needs escorts to reach the House and protection while she works. But what if the Prince doesn't want to be "fixed"? What if the riddles hide something he can't bear to say directly?
+### Adventure hooks
 
-- **The Pretender** — Someone is claiming to be the Prince of Scorpions' heir, demanding tribute from scorpion rider clans. The Prince has no heir. But the pretender can command scorpions in ways no ordinary person should be able to. What is their true connection to the House?
+#### The early pilgrimage
 
-- **The Merciful Assassination** — A dying Twice-Born begs the party to kill the Prince out of mercy, not hatred. She remembers nothing of her former life, but she's had visions suggesting the Prince is in agony, trapped in a form he never truly chose, maintaining a pact he wants to escape. Is any of this true? Would ending his existence be kindness or catastrophe?
+The scorpions are sickening and dying, and the healthy ones refuse to bond. The clans need the Prince's help immediately, but the next pilgrimage is decades away. They must decide whether to approach him early, without knowing what he will demand for renewing the pact ahead of time.
+
+#### The translation
+
+A scholar believes she can cure the Prince of speaking in riddles. She needs an escort to the House and protection while she works. The Prince may not want to be cured, and the riddles may be hiding something he cannot bear to say directly.
+
+#### The pretender
+
+Someone is claiming to be the Prince's heir and demanding tribute from the scorpion rider clans. The Prince has no heir, but the pretender can command scorpions in ways no ordinary person could. The party has to find out what connects this person to the House.
+
+#### The merciful assassination
+
+A dying woman begs the party to kill the Prince out of mercy. She is one of the Twice-Born, people who drank the cursed water and lost their memories, and she remembers nothing of her former life. She has had visions of the Prince in agony, trapped in a form he never truly chose and bound to a pact he wants to escape. The party has to work out whether the visions are true, and whether that would justify what his death would do to the Husakas.
+
+<!-- author-notes -->
+- The pilgrimage happens every two hundred years. An earlier version of this page also said "twice a century" in one place; that was an error, corrected to match the rest of the page, `husakas.md` and `westrim.md`.
+- The Gathering Stones named here are the circle in central Husakas described in `husakas.md`. They are not the entity "The Gathering Stones" (`282`), which is in Phriorys on Ve, so the name is deliberately left unlinked.

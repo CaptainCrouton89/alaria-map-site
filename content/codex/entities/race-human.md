@@ -13,13 +13,15 @@ review:
   action: keep
 bannerPosition: "50% 35.0%"
 ---
-Humans are resilient and abundant. They are far the most prolific across Alaria, and have the greatest breadth of culture. Contributing to their success as a species is their perseverance; just when you think you've knocked one down for good, they're back up for more.
+Humans are resilient and abundant. They are by far the most prolific people in Alaria, and have the greatest breadth of culture. Much of their success comes from perseverance; just when you think you've knocked one down for good, they're back up for more.
 
 ### Origin and kinship
 
-Humans are Gaea's work, and they were made in envy. By the time the Earth Mother turned her hand to them, the druids' elves had walked Alaria for close to two million years, skilled at everything they set out to do, and Gaea wanted a people of her own flesh to match them. So in the long stretch the chronicles call the Birth of Man, about five hundred thousand years ago, she shaped humans and beastmen from the same living substance as her earlier creatures, structured through Kethic and held fast by a true name the way every Gaea-creature is held fast. Humans were the part of that work that got away from her. She had meant to answer the elves; instead she made a people more versatile and more grasping than anything she had built before, and inside a few thousand years they had spread across the whole of Alaria.
+Gaea, the Earth Mother, made humans because she envied the elves. The druids had made the elves, who by then had walked Alaria for close to two million years and were skilled at everything they set out to do. Gaea wanted a people of her own flesh to match them. About five hundred thousand years ago, in the period the chronicles call the Birth of Man, she shaped both humans and beastmen from the same living substance as her earlier creatures. She worked through Kethic, as she always had, and gave each people a true name, which fixes what a creature is and keeps its kind from changing.
 
-Because humans are flesh of Gaea's making, they are kin to the rest of her flesh-children: the beastmen, the giants, the trolls. The lines cross where they meet. Giant blood runs in the Qord'ik of the Free Isles, and trollkin are born where human and troll come together. What humans cannot cross is the elves. Elves were cut from wood and stone and river-mud by the druids, not grown from Gaea's flesh, and the two kinds of making do not mix. There are no half-elves, however the stories run.
+Humans turned out more versatile and more grasping than Gaea had intended, and more so than anything she had made before. Within a few thousand years they had spread across the whole of Alaria.
+
+Beastmen, giants, and trolls are also Gaea's flesh, so humans can have children with any of them. The Qord'ik of the Free Isles have giant blood, and trollkin are born to human and troll parents. Humans and elves cannot have children together, because the druids made elves from wood, stone, and river-mud, and those materials do not mix with flesh. Stories about half-elves are false.
 
 ### Vitals
 - **Size:** Medium
@@ -34,7 +36,7 @@ Because humans are flesh of Gaea's making, they are kin to the rest of her flesh
 - **Vyanoweir** — Scattered remnants of a great Deoric civilization whose power to reshape reality with spoken words is nearly lost. See [[race-human-vyanoweir]].
 - **Husakas** — Nomadic scorpion-riding desert people addicted to a red dust that flows through their veins and awakens mystical power. See [[race-human-husakas]].
 - **The Guiltless** — Magically created humans incapable of deception or harm; exploited for millennia yet resilient through subtle means. See [[race-human-the-guiltless]].
-- **Qord'ik** — Tall, powerful humans of the Free Isles believed to carry giant blood; feared traders and master sailors of the southern seas. See [[race-human-qordik]].
+- **Qord'ik** — Tall, powerful humans of the Free Isles who carry giant blood; feared traders and master sailors of the southern seas. See [[race-human-qordik]].
 - **Shontobi** — Honor-bound samurai people of the great plains who ride griffons and sacred eagles, governed by strict family duty. See [[race-human-shontobi]].
 - **Tarnak** — Nomadic desert shamans of Ulkevolm who practice blood magic, commune with the dead, and ride great desert tigers. See [[race-human-tarnak]].
 - **Nuun** — Golden- or ice-eyed desert people of Kura; master traders who blend elemental magic with reverence for beauty and knowledge. See [[race-human-nuun]].
@@ -187,3 +189,6 @@ Your exposure to storm magic and high-altitude flights has made you resistant to
 ### Wendi — Aerial Charge
 **Major ability.**
 When mounted on a flying creature and you descend at least 30 feet before attacking, your first attack that round deals an additional 3d6 damage. If the attack hits, the target must make a CN 12 Might saving throw or be knocked prone.
+
+<!-- author-notes -->
+- The Qord'ik heritage line used to say they are "believed to" carry giant blood. It now states it as fact, matching race-human-qordik, race-giant, and the origin section above.
