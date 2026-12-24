@@ -17,6 +17,7 @@ const inter = Inter({
 // Reading serif for codex prose — a humanist old-style face that pairs with Cinzel.
 const ebGaramond = EB_Garamond({
   subsets: ["latin"],
+  style: ["normal", "italic"],
   variable: "--font-serif",
   display: "swap",
 });

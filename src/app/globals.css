@@ -831,12 +831,58 @@
   .codex-prose li { margin-bottom: 0.35em; }
   .codex-prose li > p { margin-bottom: 0.35em; }
 
+  /* Inset narrated scenes. Attributed quotes also get a hanging gold mark. */
   .codex-prose blockquote {
-    border-left: 2px solid var(--gold-muted);
-    padding: 0.1em 0 0.1em 1.1em;
-    margin: 0 0 1.15em;
+    margin: 2em 0;
+    padding-inline: 1.5em;
+    color: color-mix(in srgb, var(--ink) 82%, var(--parchment));
+    text-wrap: pretty;
+  }
+  .codex-prose blockquote > p { font-style: italic; }
+  .codex-prose blockquote::target-text {
+    color: var(--ink);
+    background-color: color-mix(in srgb, var(--gold) 18%, transparent);
+  }
+  .codex-prose blockquote > :last-child { margin-bottom: 0; }
+
+  .codex-prose blockquote:has(> footer) {
+    position: relative;
+    padding-inline: 2.6em 0;
+    color: var(--ink);
+  }
+  .codex-prose blockquote:has(> footer)::before {
+    content: '\201C';
+    position: absolute;
+    left: 0;
+    top: 0.04em;
+    font-size: 5em;
+    line-height: 0.8;
+    color: var(--gold);
+  }
+  .codex-prose blockquote:has(> footer) > p {
+    margin-bottom: 0.6em;
+    font-size: 1.18em;
+    line-height: 1.45;
+  }
+  .codex-prose blockquote > footer {
+    display: flex;
+    gap: 0.75em;
+    font-size: 0.82em;
+    line-height: 1.45;
     color: var(--ink-muted);
-    font-style: italic;
+  }
+  .codex-prose blockquote > footer::before {
+    content: '';
+    flex: none;
+    width: 1.75em;
+    height: 1px;
+    margin-top: 0.72em;
+    background: var(--gold-muted);
+  }
+  @media (max-width: 640px) {
+    .codex-prose blockquote { padding-inline: 0.75em; }
+    .codex-prose blockquote:has(> footer) { padding-left: 1.7em; }
+    .codex-prose blockquote:has(> footer)::before { font-size: 3.5em; }
   }
 
   /* A centered fleuron rather than a hard line — manuscript section break. */

@@ -4,6 +4,7 @@ import Link from 'next/link';
 import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { extractHeadings } from './headings';
+import { rehypeQuoteAttribution } from './quoteAttribution';
 
 /**
  * Renders an entity body (markdown) the same way the map sidebar does.
@@ -83,5 +84,5 @@ function headingComponents(content: string): Components {
 }
 
 export function MarkdownContent({ content }: { content: string }) {
-  return <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ ...components, ...headingComponents(content) }}>{content}</ReactMarkdown>;
+  return <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeQuoteAttribution]} components={{ ...components, ...headingComponents(content) }}>{content}</ReactMarkdown>;
 }
