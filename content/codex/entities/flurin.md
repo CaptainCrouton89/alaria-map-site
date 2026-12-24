@@ -25,7 +25,7 @@ The towns of Flurin lie within about 50 miles from north to south, in a scattere
 
 **Northern Waters**: Cool currents from North Agreben create comfortable temperatures for standard Kendrel. The border with Mueras's Darkened Coast brings occasional strange phenomena—darker-than-normal waters and unusual creatures drifting south.
 
-**Eastern Edge**: About 85 miles of open water separate Flurin from Atriik's coast. Its closeness to Atriik makes it the natural gateway between Kendrel civilization and surface trade.
+**Eastern Edge**: About 90 miles of open water separate Flurin from Atriik's coast. Its closeness to Atriik makes it the natural gateway between Kendrel civilization and surface trade.
 
 **Southern Border**: The Passage Gardens mark the transition to Glador—coral sculptures maintained by both kingdoms as a symbol of unity.
 
@@ -45,4 +45,4 @@ See Flurin (State) for governance, culture, and political details.
 <!-- author-notes -->
 - Watalina is painted north of Ashenia. The page used to make Ashenia the northern village.
 - Ashenia is no longer called near the Darkened Coast, which is about 260 miles away by pin.
-- Sizes measured on the painted map: Watalina to Voltunis is about 48 miles, and Atriik's coast is about 85 miles east of Watalina. The page used to say 120 and 30.
+- Sizes measured on the painted map: Watalina to Voltunis is about 48 miles, and the nearest point of Atriik's coast is about 90 miles from Watalina. The page used to say 120 and 30.
