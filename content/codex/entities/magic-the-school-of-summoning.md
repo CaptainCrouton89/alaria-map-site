@@ -29,7 +29,7 @@ The School's curriculum runs across three disciplines.
 #### Communion magic
 The art of mental contact with other minds: spirits, intelligent creatures, or entities from other planes. Students learn to project their consciousness, establish psychic links, and receive information from distant sources. This is the School's most famous and most corrupted discipline.
 
-Advanced communion techniques allow practitioners to contact multiple minds at once, hold links across vast distances, or receive "inspired" guidance during meditation. These advanced techniques are what Gynor has infiltrated. Students believe they are contacting celestial sources, but the guidance they receive passes through Gynor's filter.
+Advanced communion techniques allow practitioners to contact multiple minds at once, hold links across vast distances, or receive "inspired" guidance during meditation. These advanced techniques are what Gynor has infiltrated. He used to teach here, and he is now a lich, a mage who can come back after he is killed. Students believe they are contacting celestial sources, but the guidance they receive passes through Gynor's filter.
 
 #### Summoning
 The practical art of calling creatures from other planes and binding them to service. A summoning runs in two registers. Reaching the creature comes first, and that is communion: the summoner uses the same mental techniques the School is famous for to touch a mind on the far side of the planar boundary and hold the contact long enough to act. That much is Psywinds work. The calling and the binding are not. They are Deoric, the titans' command-language, and they are what make summoning more than an introduction. Students start with minor elementals and work up to more dangerous entities over years of training.
@@ -57,7 +57,7 @@ For four hundred years, the School was the premier institution for summoning and
 
 The arrival of the Rentar around 1600 SD created new opportunities. Rentar pilgrims sought the Pyramid, but many also studied at the School and folded its communion techniques into their spiritual practices. The School encouraged this. Rentar made devoted students, and their spiritual discipline produced excellent practitioners.
 
-#### Gynor's tenure and fall (~1730–1750 SD)
+#### Gynor's tenure and fall (~3156–3176 SD)
 Gynor arrived as a promising student and quickly showed unusual aptitude for communion magic. He rose through the ranks and eventually joined the faculty. His research into "deep communion," techniques for more profound mental contact, earned respect and interest.
 
 What the faculty didn't realize was that Gynor had moved beyond contact into *influence*. He had developed techniques to shape the minds he touched during communion, planting suggestions that felt like the recipient's own thoughts.
@@ -66,8 +66,8 @@ When his research was discovered, the faculty moved to expel him. Gynor killed t
 
 They were half right. He died. He didn't stay dead.
 
-#### The corrupted era (1750 SD to present)
-Over the past six centuries, Gynor, now a lich, has slowly corrupted the communion techniques he once helped develop. The corruption is undetectable from inside. Practitioners believe they are receiving celestial guidance, but that guidance passes through Gynor's influence.
+#### The corrupted era (3176 SD to present)
+Over the past two centuries, Gynor, now a lich, has slowly corrupted the communion techniques he once helped develop. The corruption is undetectable from inside. Practitioners believe they are receiving celestial guidance, but that guidance passes through Gynor's influence.
 
 The School has noticed something is wrong. There are psychic anomalies in the local area, communion sessions that produce unusual resonances, students who describe visions that don't quite match theoretical expectations. The faculty has investigated repeatedly, but it looks for external threats. It has never considered that the corruption might be *inside* the techniques, baked into the methods themselves.
 
@@ -131,3 +131,5 @@ Gynor decides to test his control. One morning, every communion-capable practiti
 
 <!-- author-notes -->
 Source attribution (RESOLVED, cycle-013): communion = Psywinds (planar mental contact, tagged "psy magic"); the calling and binding = Deoric ritual. The summoner inscribes a command-structure in titan-blood paste (the binding circle) compelling the called creature; the Deoric life-cost (sacrifice, thread-stress) explains the School's wards, dismissal contingencies, and incident records, and the School sustains binding from its own titan-blood stock. Herak's non-corruption follows from his Deoric medium: his summoning uses only short instrumental contact, never the receptive deep communion Gynor's filter rides. No fifth source.
+
+Gynor's return: he had hidden the object that holds a piece of his spirit in the highlands before he died (Silas's notes on Chechol). Ours: a student whose mind Gynor had already shaped led one of the masters hunting for him to the place. Gynor's new body was already lying beside the object. The student killed the master there, and Gynor took that master's soul and shadow. The three masters he killed at the School died too early and too far away to be used.
