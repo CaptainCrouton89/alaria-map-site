@@ -2,7 +2,7 @@
 id: "3304"
 name: "Thizun"
 entityType: ruins
-blurb: "A ruined temple complex on a small island northwest of the main archipelago, visible only at low tide."
+blurb: "A ruined temple complex in the forested interior of Shykasas's large western island, visible only at low tide."
 coordinates: [306.72, 384.72]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L6926"]
@@ -14,10 +14,13 @@ review:
   action: keep
   notes: "Taboo ruined temple on western/NW island; map shows Thizun on W island. Coherent mystery flavor, placement OK."
 ---
-A ruined temple complex on a small island northwest of the main archipelago, visible only at low tide. The stone architecture predates the Alekroin settlement by unknown millennia—the construction style matches no known civilization, and the carvings depict creatures that do not exist in any bestiary.
+Thizun is a ruined temple complex in Shykasas, in the forested interior of the large western island where Bixesarri stands. The tide covers it, and the ruins are visible only when the water is low. The stone buildings are thousands of years older than the Alekroin settlement of the region, though nobody knows exactly how old. Their construction matches no known civilization, and the creatures carved on them appear in no bestiary.
 
-The Alekroin consider Thizun taboo. Not from fear, exactly—they simply do not go there, following a custom so old that no one remembers its origin. When asked, they say only that "the old ones told us not to." Whether this refers to their ancestors or something else entirely remains unclear.
+The Alekroin consider Thizun taboo and do not go there. They don't seem to be afraid of the place. They are keeping a custom so old that none of them remembers how it began. An Alekroin who is asked about it will say only that "the old ones told us not to," without explaining whether the old ones were Alekroin ancestors or someone else.
 
-Treasure hunters occasionally attempt to explore the ruins. Some return with strange artifacts—geometric stones that hum faintly, metal tablets inscribed with unknown scripts. Most don't return at all. The Alekroin do not interfere with these expeditions. They also do not help.
+Treasure hunters occasionally try to explore the ruins, and most of them never return. The survivors have brought back geometric stones that hum faintly and metal tablets inscribed in unknown scripts. The Alekroin let these expeditions pass, but they give them no help.
 
-Rumors persist of something that moves in the submerged chambers when the tide rises. The Alekroin do not confirm or deny these stories. They simply don't discuss Thizun at all.
+Treasure hunters also tell stories of something that moves through the submerged chambers when the tide rises. The Alekroin will neither confirm nor deny them.
+
+<!-- author-notes -->
+Location corrected to match the painted map. The page used to put Thizun on "a small island northwest of the main archipelago." The map prints it inland, in forest, on the large western island that also holds Bixesarri and Sornas. The low-tide detail is kept from the original text; Shykasas is a swamp of tidal channels.
