@@ -2,7 +2,7 @@
 id: "3824"
 name: "Firefrost Hills"
 entityType: wilderness
-blurb: "Hills between the Grognil Mountains and the White Wastes, where an erratic fire leyline brings summer frosts and winter heat waves."
+blurb: "Hills between the Grognil Mountains and the White Wastes, where a piece torn off the fire leyline brings summer frosts and winter heat waves."
 coordinates: [133, 477]
 zoomLevel: 5
 atmosphere: ancient
@@ -12,7 +12,7 @@ relations:
   - { rel: spatial, kind: within, target: "3793" }
   - { rel: spatial, kind: borders, target: "3807", note: "S edge of Flame Kindred / Caffas territory" }
 ---
-The Firefrost Hills lie along the southeastern foot of the Grognil Mountains, southwest of the Caffas Mountains, where the land drops from mountain heights to the flat expanse of the White Wastes. They take their name from their weather. Hot air rising from the fire leyline under the hills collides with cold air sweeping north from Wycendeula, and the temperature swings suddenly. Frosts come in summer and heat waves in winter.
+The Firefrost Hills lie along the southeastern foot of the Grognil Mountains, southwest of the Caffas Mountains, where the land drops from mountain heights to the flat expanse of the White Wastes. They take their name from their weather. Hot air rising from a broken seam of the fire leyline under the hills collides with cold air sweeping north from Wycendeula, and the temperature swings suddenly. Frosts come in summer and heat waves in winter.
 
 ### Climate
 
@@ -20,7 +20,7 @@ A warm morning can turn to freezing by noon, and snow can fall one day and melt 
 
 ### The broken seam
 
-The leyline under the hills is a seam of the Yolus, the fire leyline. In the deep past something wrenched this stretch of it out of place, and it never settled again. The ground above was left broken and scorched. Where other seams give off a steady heat, this one runs hot for a season, then cold, then hot again, in no pattern anyone can predict. These changes are the underlying cause of the summer frosts and winter heat waves, because they decide how much hot air rises to meet the cold.
+The seam under the hills is a piece of the Yolus, the fire leyline. The leyline itself runs through the eastern Caffas and on to Nabledron, about 160 miles east of the hills at its nearest. In the deep past something tore this piece loose from it, and the piece never settled. The ground above was left broken and scorched. Where other seams give off a steady heat, this one runs hot for a season, then cold, then hot again, in no pattern anyone can predict. These changes are the underlying cause of the summer frosts and winter heat waves, because they decide how much hot air rises to meet the cold.
 
 The nomads watch the ground as closely as the sky. Before a thaw, a faint warmth wells up through the soil. A cold snap can also rise from the ground instead of coming down off the peaks. Because they can read these signs, the nomads are the only people able to live here.
 
@@ -38,7 +38,7 @@ Travelers heading south into Wycendeula usually pass through quickly. They camp 
 
 Withheld answer (Mysteries-must-have-answers; do not surface in player-facing prose).
 
-What ruptured the Yolus seam here: an ancient containment ward, a deliberately built Fire-elemental structure raised over the seam by a deep-past people who worked Fire on this ground long before the Wendi/Flame Kindred and before any living memory. The cause is NOT a paragon over-channel (that is the World Fire's mechanism, ~10 BSD; reusing it here would prove only one §9 cause twice). Instead: deep-time geological drift (design §6 slow seam-drift / §9 cause-menu "geological stress opening a seam") shifted the seam out from under the ward over deep time, until the displaced seam overran a containment work built for a position it no longer held.
+What ruptured the Yolus seam here: an ancient containment ward, a deliberately built Fire-elemental structure raised over the seam by a deep-past people who worked Fire on this ground long before the Wendi/Flame Kindred and before any living memory. The cause is NOT a paragon over-channel (that is the World Fire's mechanism, ~10 BSD; reusing it here would prove only one §9 cause twice). Instead: deep-time geological drift (design §6 slow seam-drift / §9 cause-menu "geological stress opening a seam") carried the leyline slowly east, while the ward went on holding the stretch it had been built over. The strain grew over deep time until that stretch tore loose and overran the containment work.
 
 Deliberate or not: deliberate. When the drift-stressed ward began to fail, its keepers brought the structure down on purpose to halt a runaway containment failure, accepting the local scar to prevent a far worse spillover. The collapsed core was never fully spent — it still throws the seam off true, and it is the players' lever (defeatable / negotiable; the mystery has a payoff). This is the "core that never went cold" referenced in the body.
 
@@ -50,6 +50,6 @@ Distinct from the World Fire: that was a later, far larger rupture of the same e
 
 Position corrected to the painted map: the page used to put the hills between the southern Caffas Mountains and the White Wastes. The map paints them against the southeastern foot of the Grognil Mountains, southwest of the Caffas, with the White Wastes to the east and southeast.
 
-Unsettled: the painted map draws the fire leyline (red) through Tüth and southeast to Nabledron, about 160 miles east of these hills at its nearest. It shows no fire leyline under them. This page, `magic-fire`, `event-fleimrut-awakening`, `caffas-mountains` and `race-human-wendi` all put the Yolus here, so the text keeps it.
+The painted map draws the fire leyline (red) through Tüth and southeast to Nabledron, about 160 miles east of these hills at its nearest, and draws none under them. The force leyline passes less than 100 miles to the northeast. The page used to put the fire leyline itself here, and now the hills hold a piece torn off it. This is our explanation, and it fits the account above: the leyline drifted east to its present line, and the part held by the ward was torn off and stayed behind. `magic-fire`, `event-fleimrut-awakening` and `race-human-wendi` speak of a seam here, which still holds.
 
 The body used to say the core "struck here long ago", which read as something that fell on the hills. The core belongs to the collapsed ward described above, so "struck" was cut.

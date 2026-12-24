@@ -16,7 +16,6 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-human-tikhaya" }
   - { rel: culture, kind: inhabitedBy, target: "race-wytrolape" }
   - { rel: culture, kind: inhabitedBy, target: "race-orc-enti" }
-  - { rel: culture, kind: inhabitedBy, target: "race-alekroin" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-spindral" }
 review:
   aiWritten: true
@@ -40,7 +39,7 @@ The peninsula and Celedrim Plains create a stepped geography—the plains occupy
 
 #### Nearby Features
 
-- **Plutochranes Forest**: Lies to the west of the peninsula, north of the Kharvorn sub-range Myorna
+- **Plutachranes Forest**: Lies to the west of the peninsula, north of the Kharvorn sub-range Myorna
 - **Northern Isles**: The peninsula transitions into this archipelago as the land fragments into islands
 
 #### Notable Subregions
@@ -94,12 +93,11 @@ The Frostmarch is not a unified political entity but rather a collection of inde
 - **Kyorda**: The most organized state, home to Tikhaya humans and Wytrolape giant apes, centered on the capital Xandur.
 - **Atyeska**: Enti orc tribal confederation along the eastern coast.
 - **Danak**: Danaki minotaur territories in the northwest, perpetually at war with Atyeska.
-- **Shykasas**: The anomalous Alekroin kingdom in the south, a jungle somehow thriving in arctic conditions.
 - **Spindral Warrens**: The underground realm of the quill elves beneath the Twilight Forest, not a surface nation but a power nonetheless.
 
 ### What Makes It Interesting
 
-The Frostmarch is a land of contrasts and ancient conflicts. The Enti-Danaki war has raged for generations with no end in sight. The Twilight Forest's supernatural darkness hides both the secretive Spindral and the terrifying dragon Ural. The Wytrolape's moon-curse creates periodic chaos during Hollownight. And in the south, the Alekroin maintain a jungle kingdom that defies all natural law.
+The Frostmarch is a land of contrasts and ancient conflicts. The Enti-Danaki war has raged for generations with no end in sight. The Twilight Forest's supernatural darkness hides both the secretive Spindral and the terrifying dragon Ural. The Wytrolape's moon-curse creates periodic chaos during Hollownight.
 
 ### What Will Go Wrong
 
@@ -107,7 +105,6 @@ The Frostmarch is a land of contrasts and ancient conflicts. The Enti-Danaki war
 - Ural of the Third Moon stirs from its long quiescence
 - The Wytrolape suffer a particularly bad Hollownight, with casualties among their Tikhaya neighbors
 - Something emerges from the Darkstone Caves beneath the Denrik Sea
-- The Shykasas jungle anomaly begins expanding—or collapsing
 
 ### Ural of the Third Moon
 
@@ -134,3 +131,7 @@ The epithet "of the Third Moon" remains unexplained. Some scholars theorize it r
 Ural's exact lair and current activities are unknown. The dragon has not been seen in force for decades, though the Spindral report periodic signs of its presence—strange darkness even by Twilight Forest standards, the distant sound of massive wings, prey animals found drained of something more than blood.
 
 Whether Ural sleeps, schemes, or simply waits is a question that keeps the Spindral ever-watchful.
+
+<!-- author-notes -->
+- The forest is spelled Plutachranes, as on the map. The page used to have Plutochranes.
+- Shykasas, the Alekroin kingdom, is in the Shacklands (shykasas), and the map paints nothing of that name here. The page used to put it on the peninsula, as a jungle in the arctic south.

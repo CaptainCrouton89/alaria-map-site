@@ -67,7 +67,7 @@ Capsa stands on the Dipindre between Todakres and Tolosa, where it can control t
 
 <!-- author-notes -->
 - River geography corrected to the painted map. This page used to make the Nioplenese a tributary of the Dipindre, with Capsa at the confluence, Petras in the upper Dipindre valley and Rhodanos in the central valley. The map draws the Nioplenese running to the east coast, and draws Petras and Rhodanos on a separate, unnamed river that reaches Phylos Bay at Rhodanos. Capsa's control of "both waterways" became control of the Dipindre and the road drawn from Capsa through Tolosa to Methons.
-- The map labels read "Methons" and "Nioplenese". The pins `methous` and `naplonese` misspell them.
+- The map labels read "Methons" and "Nioplenese". The files `methous` and `naplonese` keep an older spelling, and those pages now display Methons and Nioplenese.
 
 Possible answers: Why are the dolls failing?
 
@@ -75,7 +75,7 @@ Their charge is running out. The special stone held a trace of titan blood, and 
 
 Each doll holds the spirit of a quarryman, caught at the moment of his death. When the stone cracks the spirit is freed and crosses, and the doll stops. Repairing the cracks would keep the dolls working and the dead imprisoned.
 
-The last makers set a term on their service. The definition cut inside each doll names a number of years, and the dolls are stopping in the order in which they were made. Someone who can read Deoric could open one and find the date.
+The last makers set a term on each doll's service. They wrote the command inside it in titan-bone paste and paid for it with years of their own lives. They cut the date it would stop into the stone beside the command. A reader of Deoric can check the date without reading the whole command and turning it to ash.
 
 Possible answers: How was the craft lost?
 

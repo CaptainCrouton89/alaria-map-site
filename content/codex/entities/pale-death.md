@@ -35,11 +35,13 @@ The boundary runs roughly north-south for perhaps 60 miles, marking where the Ri
 
 No one understands how this boundary maintains itself. The Riin's merger with the land occurred two thousand years ago, yet the forest continues to defy the climate that should freeze it solid. The boundary may be weakening gradually; if so, in another thousand years Pale Death will finally claim Eyendra. But it has not shifted an inch in recorded history, and may outlast any observer.
 
-#### Kama Sa'malina Proximity
+#### Kama Sa'malina and the Forest Edge
 
-The eastern portion of Pale Death borders Eyendra's edge and, beyond it, the Kama Sa'malina lake district, the "dreaming waters" where hundreds of lakes hold fragments of Riin consciousness. The boundary effect intensifies here: travelers on the ice sometimes hear voices from the forest, catch glimpses of faces in their peripheral vision, or dream of places they've never visited.
+The Kama Sa'malina lake district presses against the northern edge of the plain. Its danger is its predators. Gilthrain hunt in its lakes, and the Pallid come down to it off the ice when winter deepens.
 
-The dreams are the worst part. Travelers who camp near the Eyendra boundary wake with memories that aren't their own: fragments of lives lived centuries ago, emotions belonging to the dead, knowledge they couldn't possibly possess. Some handle this well. Others are found weeks later, still alive but speaking only in the Riin tongue, their original personalities seemingly replaced.
+The forest edge in the east is dangerous for a different reason. Travelers on the ice there sometimes hear voices from the forest that are not speaking to them, catch glimpses of faces in their peripheral vision, or dream of places they've never visited.
+
+The dreams are the worst part. Travelers who camp near the Eyendra boundary wake with memories that aren't their own: fragments of lives lived centuries ago, emotions that belong to the Riin, knowledge they couldn't possibly possess. Some handle this well. Others are found weeks later, still alive but speaking only in the Riin tongue, their original personalities seemingly replaced.
 
 The dragon Ezra Olkanis claims the Eyendra forest as her domain. Her pact with Zor does not extend to Pale Death, but her influence sometimes does. Travelers on the ice have reported seeing her silhouette against the sunset, perched on trees at the forest's edge, watching the frozen plain with ancient patience. She doesn't intervene in what happens on the ice, but she watches.
 
@@ -100,3 +102,7 @@ If you must:
 - If you see something strange, don't investigate. Whatever is out there isn't looking for company. Let it pass.
 
 The Nabuhe say Pale Death is not evil; it simply has no concept of human survival. It doesn't want you dead; it doesn't want anything. You're meaningless to it. That indifference is worse than malice would be.
+
+<!-- author-notes -->
+- Kama Sa'malina is a separate lake district to the north, and its danger is its predators (kama-sa-malina). The page used to put fragments of Riin consciousness in its lakes.
+- The Riin did not die, so the dreams at the forest edge no longer carry the emotions of the dead.

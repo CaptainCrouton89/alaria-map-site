@@ -22,7 +22,7 @@ The trees take in sunlight during the day and release it slowly after dark. The 
 
 ### The fae
 
-Sprites, pixies, dryads and fae that nobody has named live here in great numbers. They date from the fall of Old Tolaria, when its mage-kings tried to cage the Faesong with a machine beneath Elderran called the Apparatus of Severance. The machine failed and the Faesong tore loose across the region. Its first wave washed over the living forest and mixed with the wild magic there, and the fae were born from it.
+Sprites, pixies, dryads and fae that nobody has named live here in great numbers. They date from the fall of Old Tolaria, when its mage-kings tried to cage the Faesong with a machine at the center of Elderran called the Apparatus of Severance. The machine failed and the Faesong tore loose across the region. Its first wave washed over the living forest and mixed with the wild magic there, and the fae were born from it.
 
 Some of them are friendly, or at least not hostile. They will bargain, play, and share information that may or may not be true. Others are dangerous. There are hungry spirits, tricksters who find human suffering hilarious, and predators that have learned how slow and soft two-legged creatures are.
 
@@ -65,3 +65,5 @@ The Eloweir know about the trade and catch what they can of it. Their stations w
 <!-- author-notes -->
 Map correction: this page used to call the forest the western edge of Old Tolaria and put Eloesi on its western side. The painted label sits at the head of Urchin Bay, north of the Old Tolaria lettering and of Elderran, with open water to the west and the Eloesi border to the northwest, near Helekate. The page now says northern edge and northwestern approach, and the watch stations anchor the cordon's northwestern end instead of its western end.
 The night glow was called both "trapped starlight" and stored sunlight. It is stored sunlight that looks like starlight.
+
+- The Apparatus of Severance stood at the center of Elderran, not beneath it.

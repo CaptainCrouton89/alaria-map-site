@@ -10,7 +10,7 @@ relations:
 ---
 Helmo keeps the books at Slavewatch, which in a less honest fortress would be a minor post and here is the second most dangerous job in the central Freedom Mountains. He is a small, dry man of unremarkable appearance, Gorathi by birth and bloodless by temperament, and he has worked for Tribune Kassander Volso longer than most of the garrison has been alive. The garrison calls him the Reckoner. He does not seem to mind.
 
-The navigation fee runs through Helmo. Every payment from the northern villages, forwarded up the coast through the Tamadrezan reeves, lands as an entry in his ledger: who paid, how much, for which stretch of pass, and through which night. From that ledger Volso's patrols are routed, so that a village current on its account finds the soldiers conveniently absent and a village in arrears finds them suddenly thorough. Helmo does not think of the people moving through the passes while he writes. He thinks of the columns balancing. To him the slave trade and the escape trade are the same commerce viewed from opposite ends of a page, and both pay into the same book.
+The navigation fee runs through Helmo. Every payment from the northern villages, forwarded up the coast through the Tamadrezan reeves, lands as an entry in his ledger: who paid, how much, for which stretch of pass, and through which night. From that ledger Volso's patrols are routed, so that a village current on its account finds the soldiers conveniently absent and a village in arrears finds them suddenly thorough. Helmo does not think about what moves through the passes while he writes. He thinks of the columns balancing. To him the slave trade and the smuggling trade are the same commerce, and both pay into the same book.
 
 > A debt is a debt. The cargo is a debt, the passage is a debt, the silence is a debt. I do not ask what walks through the dark. I ask whether the account is settled. It usually is.
 > — Helmo, overheard in the Slavewatch counting-room
@@ -25,3 +25,5 @@ PROVISIONAL coined Gorathi name flagged for Silas: "Helmo" (mononym + earned epi
 Role per plan §2 W4: Volso's chief broker, runs the bribe-ledger; the insurance records (slavewatch.md:75). RULE embodied: corruption is transactional, not cruel. Quietly seeded the Renzo discrepancy (the ledger's blind spot) as a hook without resolving it.
 
 Edge authored: allyOf → person-kassander-volso (I create that file this task, so target exists; should apply).
+
+- The navigation fee covers smuggled goods and escapees hidden among them. Helmo does not know about the escapees, so the page now speaks of the smuggling trade.

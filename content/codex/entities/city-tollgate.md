@@ -4,7 +4,7 @@ name: "Tollgate"
 entityType: city
 blurb: "A fortified city-state occupying a strategic island at the mouth of Phyndarr Sound—the self-proclaimed 'Gatekeepers of the North.' Tollgate charges tolls on ships passing between…"
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/city-tollgate/banner.webp
-coordinates: [40, 220]
+coordinates: [89.8, 161.5]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
 sources:
@@ -22,11 +22,11 @@ relations:
 A fortified city-state occupying a strategic island at the mouth of Phyndarr Sound—the self-proclaimed "Gatekeepers of the North." Tollgate charges tolls on ships passing between the Iron Sea and the Shattered Sea, and backs the claim with enough military force to make it stick.
 
 ### Position
-Tollgate sits on a small, rocky island at the northern entrance to Phyndarr Sound:
-- **North**: The Iron Sea and routes to Clueanda
-- **South**: Phyndarr Sound, leading to the Shattered Sea
-- **East**: The Cliffs of Syquindonos and the mainland coast
-- **West**: Open water toward Migos
+Tollgate sits on a small, rocky island at the northern entrance to Phyndarr Sound, close to the Kerstikill shore:
+- **North**: The forested coast of Goranyakak, and the channel that runs around the north and west of Migos to the Iron Sea and the routes to Clueanda
+- **South**: The broad southern basin of Phyndarr Sound, leading to the Shattered Sea
+- **East**: Kerstikill, on the mainland
+- **West**: The islands off northeastern Migos, then Migos itself, with the Iron Sea beyond it
 
 The island controls the bottleneck between the Iron Sea and everything south. Ships can bypass Tollgate, but the alternative routes add days of dangerous sailing.
 
@@ -100,3 +100,7 @@ This is why Tarkhon's standing threat against Tollgate is more than bluster and 
 - **Employment**: The Gatekeepers hire sailors, soldiers, and specialists
 - **Negotiation**: Establishing standing agreements that reduce future toll rates
 - **Espionage**: Various powers want intelligence on who's shipping what through the strait
+
+<!-- author-notes -->
+- The pin was at [40, 220], about 590 miles from the Sound, with nothing painted there. It is now on a small painted island close to the Kerstikill shore.
+- The Cliffs of Syquindonos are about 600 miles west of the Sound, so they are no longer the eastern landmark. The Iron Sea is to the west, past Migos. The page used to put it to the north.

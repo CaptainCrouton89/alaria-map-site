@@ -21,7 +21,7 @@ Named after the famed cartographer and explorer Oregeg Tolkarsus, who traveled i
 
 **The Upper Tolkarsus**: The river begins as snowmelt streams in the Nirvanis Mountains, gathering strength as it descends toward the Westwilds. The upper river is cold, fast, and largely inaccessible—only mountain goats and the most determined travelers navigate these reaches.
 
-**The West Tolkarsus**: A major northern tributary that joins the main river in the central Westwilds. The West Tolkarsus flows from highlands north of the Grelli Hills, through the Homdrum Hills, and past the eastern forests before merging with the Grand Tolkarsus. See separate entry.
+**The West Tolkarsus**: A major tributary that joins the main river in the central Westwilds. The West Tolkarsus rises at the eastern foot of the Desendrum range, curves around the Homdrum Hills, and crosses the grassland north of Pystinwood before merging with the Grand Tolkarsus. See separate entry.
 
 **The Middle Tolkarsus**: The river's middle section flows through the orc states—passing through Tarn territory, then through Plenjorn Swamp in Glivornax, and defining the eastern edge of Grieb's influence. This is where the river is most used: for fishing, for transportation, for the miraculous healing waters of Plenjorn Swamp.
 
@@ -52,3 +52,4 @@ For travelers, the Grand Tolkarsus is both guide and goal: follow it and you'll 
 <!-- author-notes -->
 - Control of Plenjorn's healing waters is divided between Glivornax and Tarn, matching `plenjorn-swamp`.
 - Grieb's seat on Cykravikus Lake is downstream of Plenjorn, so its isolation no longer comes from being upstream.
+- The West Tolkarsus is painted rising at the Desendrum range and going around the Homdrum Hills. The page used to bring it from north of the Grelli Hills and through the Homdrum Hills.

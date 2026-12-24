@@ -18,13 +18,13 @@ The range runs roughly north-south for over 200 miles, with peaks reaching 8,000
 
 **Western Slopes (Kadroka side):** Gradual descent into savanna, with foothills that support agriculture and the city of Sukinada.
 
-**Eastern Slopes (Dalizi side):** Steeper, descending into the territories of Chechol and the broader Dalizi Confederation.
+**Eastern Slopes (Dalizi side):** Steeper, descending toward the city-states of the Dalizi Confederation in the east and Chechol in the northeast.
 
 #### The Passes
 
 Several routes cross the Ramakemizi:
 
-**The Sukinada Pass:** The primary trade route, connecting the Kadrokan city of Sukinada to Chechol. Wide enough for pack trains, maintained by both sides, and patrolled to discourage bandits. Most Kadrokan external trade flows through here.
+**The Sukinada Pass:** The primary trade route, connecting the Kadrokan city of Sukinada to the Dalizi city-states east of the range. Goods for Chechol go on north from there. Wide enough for pack trains, maintained by both sides, and patrolled to discourage bandits. Most Kadrokan external trade flows through here.
 
 **The Lagasuki Route:** A secondary passage following the Lagasuki River valley. Less traveled, more difficult, but useful when the main pass is blocked by weather or politics.
 
@@ -40,7 +40,7 @@ This gives the eastern cities, particularly Sukinada, disproportionate influence
 
 Beyond the mountains lies the Dalizi Confederation, a massive alliance of city-states that provides Kadroka's primary trading partners. Dalizi merchants are common in Sukinada; Kadrokan goods, particularly leather and cattle, are valued in Dalizi markets.
 
-Chechol, the nearest Dalizi territory, serves as an intermediary for much of this trade. The relationship is mutually beneficial: Kadroka gets access to goods they cannot produce; Dalizi gets products from the isolated western regions.
+Chechol, a territory of its own north of the Confederation, serves as an intermediary for much of this trade. The relationship is mutually beneficial: Kadroka gets access to goods they cannot produce; the Dalizi get products from the isolated western regions.
 
 #### Dangers
 
@@ -60,3 +60,6 @@ Some in Sukinada wonder how long this arrangement will last, and what happens to
 
 <!-- author-notes -->
 Changed: a local road also runs north from Ponoigari. It carries no foreign trade.
+
+- Chechol is a separate territory north of the Dalizi Confederation, as on its own page. This page used to call it Dalizi territory.
+- Sukinada is painted near the southern end of the range, opposite the Dalizi city-states. The page used to run its pass straight to Chechol, which is off the northern end.

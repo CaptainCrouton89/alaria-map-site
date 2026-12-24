@@ -16,7 +16,7 @@ The name isn't metaphorical. These hills are hell to cross.
 
 #### Geography
 
-The Hellion Hills stretch roughly twenty miles east to west, forming a natural barrier between the Westwilds proper and the more hospitable Wurmspine territories to the south. To the east lies the Guiles, a dense forest that provides the only significant shade in the region. To the south, the hills descend into Kobuk, where the Coghead goblins have made their refuge.
+The Hellion Hills stretch roughly 70 miles east to west at their widest and more than 100 miles north to south, forming a natural barrier between the Westwilds proper and the more hospitable Wurmspine territories to the south. To the east lies the Guiles, a dense forest that provides the only significant shade in the region. To the south, the hills descend into Kobuk, where the Coghead goblins have made their refuge.
 
 The terrain is brutal: sharp volcanic rock, unstable slopes, sudden fissures that vent superheated steam without warning. The fire ley line keeps the ground temperature elevated year-round—snow never settles here, even in the deepest winter. In summer, the hills become genuinely dangerous; heatstroke claims unprepared travelers before the terrain does.
 
@@ -39,3 +39,6 @@ Crossing the Hellion Hills is possible but inadvisable. The terrain is treachero
 Those who must cross typically hire guides from Kobuk's Coghead goblins, who know the hills well enough to avoid the worst hazards. The goblins charge steeply for this service and accept no responsibility if clients ignore their advice.
 
 The fire ley line can be traced through the hills by following the hottest ground—useful for mages seeking to tap its power, dangerous for everyone else. Walking the ley line means walking through the most geothermally active areas, where the ground may give way without warning.
+
+<!-- author-notes -->
+- The hills are painted about 70 miles across at their widest and more than 100 from north to south. The page used to give twenty miles east to west.

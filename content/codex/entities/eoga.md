@@ -21,7 +21,7 @@ Eoga controls the southern reaches of the Jungles of Godahi, a territory defined
 
 #### Geography
 
-Eoga's territory extends roughly 80 miles east to west and 70 miles north to south. Much of this area is marginal land—swamps, marshes, and jungle too wet for easy settlement:
+Eoga's territory extends roughly 160 miles east to west. It runs about 165 miles from north to south, including a narrow strip along the Ellis Gozwa that reaches almost to the Cascades of Ygg. Much of this area is marginal land—swamps, marshes, and jungle too wet for easy settlement:
 
 - **North**: Borders Qet Yemani through the Jungles of Godahi
 - **East**: Borders Vystrilik
@@ -51,3 +51,4 @@ This reputation is partly deserved and partly cultivated—Eogan leaders find it
 <!-- author-notes -->
 - The map draws Eoga landlocked, so its Crystal Caverns divers use coves in Vystrilik (crystal-caverns).
 - The map spells the river Ellis Gozwa, not Ellis Cozwa.
+- The size follows the painted borders. The page had 80 by 70 miles.

@@ -29,7 +29,7 @@ The region earns its name from the Anchor Trees, colossal individuals scattered 
 - **North**: The South Sea and the waters separating Aboyinzu from the Shacklands
 - **East**: Eastern coastline facing the Slumbering Abyss
 - **South**: The Dalizi Highlands rise to the south
-- **West**: The Wanderlands peninsula and the South Sea
+- **West**: The Wanderlands and the South Sea
 
 #### Terrain
 
@@ -156,8 +156,6 @@ L'Coth D'hari functions as a loose republic with multiple communities and electe
 - **Paradise Inlet** — Central waterway dividing the main lobes
 - **Farthing Inlet** — Southern boundary with the Apelands
 
-See: Elder Wilds - L'Coth D'hari
-
 ### Lemru Nymor
 
 TODO
@@ -165,8 +163,6 @@ TODO
 ### Minori Ezag
 
 The territory of an ancient, powerful, and thoroughly insane druid in the northeastern Elder Wilds. Three Anchor Trees stand in unusual proximity here, the only place in the region where multiple Anchor Trees grow so close together.
-
-See: Elder Wilds - Minori Ezag | Minori Ezag (NPC)
 
 ### Runeglades
 
@@ -218,3 +214,5 @@ typed edges (attunedTo→magic-time, originatedIn→1806) live on race-sevrai.md
 this region reciprocates in PROSE only. The existing elder-wilds relations block is left untouched.
 
 No scholar attribution used (approval-gated); all assertions stated directly.
+
+- The Wanderlands are the painted country north of the Thundering Mountains, no longer called a peninsula (aboyinzu).

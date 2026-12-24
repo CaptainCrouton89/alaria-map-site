@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Small and sure-footed, the mosscony crops lichen and moss off the bare Wurmspine rock in whistling colonies hundreds strong, scattering into the scree the instant one sentry's whistle goes up. It is the bottom of the highland food web, and nearly everything in the passes lives partly off it: gritburrs latch onto them in the gravel, the Wurmspine's predators run them down, and the Uline dwarves of the Vogenfeld passes snare them by the dozen for winter meat, small game where there is little else. It is no relation to the great mountain grazers — not the unicorn-horned imalayka, not the goat-legged kimril a hunter takes for hide and a season's food — being tiny and lichen-eating, reckoned by the colony rather than the head. When a colony falls silent and quits a good slope for no cause a herder can find, it is worth a word to the Vogenfeld garrison: something the mossconies could sense has moved onto that ground, and the dwarves would far sooner learn it from an empty hillside than from the thing itself.
+Small and sure-footed, the mosscony crops lichen and moss off the bare Wurmspine rock in whistling colonies hundreds strong, scattering into the scree the instant one sentry's whistle goes up. It is the bottom of the highland food web, and nearly everything in the passes lives partly off it: gritburrs latch onto them in the gravel, the Wurmspine's predators run them down, and the Uline dwarves of the Vogenfeld passes snare them by the dozen for winter meat, small game where there is little else. It is no relation to the unicorn-horned imalayka, the great mountain grazer a hunter takes for hide and a season's food. The mosscony is tiny and lichen-eating, reckoned by the colony rather than the head. When a colony falls silent and quits a good slope for no cause a herder can find, it is worth a word to the Vogenfeld garrison: something the mossconies could sense has moved onto that ground, and the dwarves would far sooner learn it from an empty hillside than from the thing itself.
 
 <!-- author-notes -->
 GM answers:
@@ -28,10 +28,12 @@ RESOLUTION BEAT = NONE. It is the prey-base, not an encounter with a resolution;
 
 WHY HERE / FOOD-WEB (base of the Wurmspine cluster). Named links: creature-gritburr parasitizes it; the passes' predators take it; the Uline dwarves (race-dwarf-uline) of the Vogenfeld passes snare it for winter meat. It is the prey-base the whole cluster draws on, which is its entire reason to exist as an entry — and the one quiet live lever is the closer: a colony abandoning a good slope is a tripwire the Vogenfeld garrison reads, because mossconies feel a new predator move in before people do.
 
-DEDUP / "WHAT IT IS NOT" (one clause, in-body). Distinguished from the larger mountain megafauna grazers — creature-imalayka (unicorn-horned) and creature-kimril (goat-legged) — which are taken singly for hide and meat; the mosscony is tiny, lichen-grazing, colonial, and reckoned by the colony, a different ecological tier entirely.
+DEDUP / "WHAT IT IS NOT" (one clause, in-body). Distinguished from the larger mountain grazer creature-imalayka (unicorn-horned), which is taken singly for hide and meat; the mosscony is tiny, lichen-grazing, colonial, and reckoned by the colony, a different ecological tier entirely.
 
 NAMING. "Mosscony" — moss (its forage) + cony (an old word for a small rabbit-like grazer). Slug + name grep-clean (mosscony: no cross-references). Head -cony is unused corpus-wide (the lone grep hit, demonwatch's "balcony," is a substring false positive); the batch heads -maw / -stoop / bare / -burr / -cony are all distinct, ≤1 of any head.
 
-EDGE (one, outward, verified). culture/originatedIn 2462 (The Wurmspine; confirmed in compiled.json). Reverse not authored; prose names the Uline dwarves / Vogenfeld / imalayka / kimril / gritburr for auto-link. statlint --strict clean for mosscony-dnd5e-standard (unchanged this session).
+EDGE (one, outward, verified). culture/originatedIn 2462 (The Wurmspine; confirmed in compiled.json). Reverse not authored; prose names the Uline dwarves / Vogenfeld / imalayka / gritburr for auto-link. statlint --strict clean for mosscony-dnd5e-standard (unchanged this session).
 
 VOICE. No boldface; straight quotes; definitional opener; no rule-of-three triads; no AI-vocab; no scholar attribution.
+
+- The kimril are a people, so the page no longer lists them as animals that are hunted.

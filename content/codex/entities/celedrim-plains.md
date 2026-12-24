@@ -38,7 +38,7 @@ The plains are distinctly flat and open—frozen steppe rather than glaciated te
 Two significant forests cling to the southwestern margins of the plains, where they transition toward the Kharvorn Mountains:
 
 - **Winterwood Forest**: Located in the southwestern portion of the plains, directly north of Argysis (one of the Kharvorn sub-ranges)
-- **Plutochranes Forest**: Positioned north of Myorna (another Kharvorn sub-range), south of the main plains expanse, and west of the Frostmarch Peninsula
+- **Plutachranes Forest**: Positioned north of Myorna (another Kharvorn sub-range), south of the main plains expanse, and west of the Frostmarch Peninsula
 
 ### Political Climate
 
@@ -53,3 +53,6 @@ TODO
 ### What Will Go Wrong
 
 TODO
+
+<!-- author-notes -->
+- The forest is spelled Plutachranes, as on the map. The page used to have Plutochranes.

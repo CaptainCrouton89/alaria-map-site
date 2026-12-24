@@ -7,7 +7,7 @@ coordinates: [390, 568]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L7864"]
 relations:
-  - { rel: spatial, kind: within, target: "2259" }
+  - { rel: spatial, kind: within, target: "2201" }
 ---
 The Sunbeam is the central of the three rivers that run down from the mountains to the channels of the Shrapnel Strait. It rises at the eastern end of the Silver Slopes and flows west-southwest into the eastern end of the strait. The riverbed is dense with mica, pyrite and real silver flake, which wash down as runoff from the mines that the city-state of Sweivyon controls. Around midday, when the sun hits the water at the right angle, the metal reflects so much light that the whole river blazes and can be seen from miles away. That is how it got its name.
 

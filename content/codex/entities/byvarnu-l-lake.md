@@ -2,7 +2,7 @@
 id: "1510"
 name: "Byvarnül Lake"
 entityType: water
-blurb: "A broad, shallow lake in the southeastern reaches of Luendrokrül, roughly fifteen miles across at its widest point."
+blurb: "A broad, shallow lake in the middle of Luendrokrül, roughly ten miles across at its widest point."
 coordinates: [265, 454]
 zoomLevel: 5
 tags: ["lake", "geography"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Aboyinzu.md#L1043"]
 relations:
   - { rel: spatial, kind: within, target: "1617" }
 ---
-A broad, shallow lake in the southeastern reaches of Luendrokrül, roughly fifteen miles across at its widest point. The water is dark but not murky, a deep color like tea steeped too long. The lake is still. Unnaturally still. Even when wind moves through the surrounding trees, the water's surface barely ripples.
+A broad, shallow lake in the middle of Luendrokrül, roughly ten miles across at its widest point. The water is dark but not murky, a deep color like tea steeped too long. The lake is still. Unnaturally still. Even when wind moves through the surrounding trees, the water's surface barely ripples.
 
 #### The Shore Settlements
 
@@ -29,3 +29,7 @@ The Old Terrenians in the Cowardly Mountains have stories, fragments passed down
 In their telling, the builders didn't die or flee. They went through. And the door, left ajar, changed the forest around it. The settlers who came later were drawn by the opening, trying to follow, trying to understand. One by one, family by family, they found what they were looking for.
 
 The Old Terrenians don't enter Luendrokrül. They don't look toward the forest if they can help it. When asked why, they give the same answer as everyone else: "some doors shouldn't be opened, and some should never have been left open."
+
+<!-- author-notes -->
+- The lake is painted in the middle of the forest. The page used to put it in the southeast.
+- The lake is painted about ten miles long. The page used to give fifteen.

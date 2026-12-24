@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Istora as eastern Winter Elf successor state is well-developed. Queen Lamenrae/succession crisis conflict is specific and compelling. Geographic anchoring to Sova Chyda river solid. Economy and politics sections have concrete hooks."
 ---
-Istora is the eastern half of the Winter Elf kingdom that broke in two when Istor XXVI was murdered. Queen Lamenrae rules it, daughter of the dead king and the first woman ever to hold the elven throne. Her realm follows the Sova Chyda from springs in the Suftos Hills down to the Void, with the dark forest of Winterwood at its center and the voices of the ancestors at the center of that. The Istori were once known for a kind of regal patience. The war has worn it off them.
+Istora is the eastern half of the Winter Elf kingdom that broke in two when Istor XXVI was murdered. Queen Lamenrae rules it, daughter of the dead king and the first woman ever to hold the elven throne. Her realm follows the Sova Chyda from the mountains around Thraken Lake down to the Void, with the dark forest of Winterwood at its center and what the Istori hear as the voices of their ancestors at the center of that. The Istori were once known for a kind of regal patience. The war has worn it off them.
 
 #### Geography
 
@@ -47,7 +47,7 @@ The harder split runs through the forge-temples of Ystaeria, the cold-glass patr
 
 Most of Istora's forge-priests have made their peace with the queen. Aelrein has not. She keeps the forge-temple of Ystaeria at Tuur, which makes her the senior Traditionalist voice in the eastern kingdom, and she has carried the old argument past ice-glass into the Winterwood itself. The ancestors wait in that wood between their lives, she holds, and its timber is their flesh while they wait. To sell it down the coast to lowlanders who will burn it for a season's heat is to scatter the dead among people who cannot keep them. She does not call Lamenrae faithless, and she grants that the Industrialists read the same scripture in good conscience. That restraint is what gives her weight. A zealot the court could dismiss. Aelrein it has to answer.
 
-> Count the carts going west and you are counting the dead going with them. The queen prays over every one. I do not doubt her prayers. I doubt her arithmetic.
+> Count the barges going down to the coast and you are counting the dead going with them. The queen prays over every one. I do not doubt her prayers. I doubt her arithmetic.
 > — Aelrein, forge-priest of Ystaeria at Tuur
 
 The old companion traditions cross the war untouched. Foxes and snowy owls still carry messages between elves who would kill each other on sight, and now and then between factions, when no one is watching them closely enough. Hawks and wolves are newer, trained since the split for harder work than the old companions were ever asked to do.
@@ -56,7 +56,7 @@ Outsiders say the Istori have turned nasty since the kingdom broke. They are not
 
 #### Military
 
-Istora fields something near a thousand trained soldiers, a little larger than Klevnaf's force, which its greater population and steadier supply can just about sustain. Its strength is equipment and drill. The open eastern roads keep weapons and armor coming, and the muster grounds outside Tuur turn out disciplined ranks.
+Istora fields something near a thousand trained soldiers, a little larger than Klevnaf's force, which its greater population and steadier supply can just about sustain. Its strength is equipment and drill. The open eastern roads keep weapons and armor coming. Recruits learn to fight at Bejakørn, far from the front, and the muster grounds outside Tuur turn out disciplined ranks.
 
 The weakness is the ground. To reach Klevnaf, Istora's soldiers have to climb west into the Suftos Hills and into defenses prepared to meet them. Neither kingdom can push hard into the other's country, so the war has set into a stalemate that bleeds both slowly rather than ending either.
 
@@ -74,8 +74,8 @@ A temple on the bank of the Sova Chyda where elves come to sit with the river's 
 
 <!-- author-notes -->
 Killer of Istor XXVI (Fork D, GM-knowable, never public): Istor was killed by Lamenrae's own faction, by
-the hand of her senior counselor Amrela (person-amrela), to stop Istor naming Taoinor his heir and breaking
-the matrilineal precedent Lamenrae embodies. Taoinor is innocent of the murder and guilty only of seizing
+the hand of her senior counselor Amrela (person-amrela), to stop Istor naming Taoinor his heir over
+Lamenrae. Taoinor is innocent of the murder and guilty only of seizing
 the western half of the kingdom afterward. Lamenrae does not know Amrela did it; her public certainty about
 Taoinor is genuine self-deception. The full hidden truth is encoded identically on person-lamenrae,
 person-amrela, person-taoinor, person-istor-xxvi, and murder-creek. Public body here keeps the killer open
@@ -91,11 +91,13 @@ opposing the Winterwood-timber export as the sale of the ancestors. Dispute is c
 accuses the other of irreligion, per daemon-ystaeria.md. Aelrein's distinctive move is extending Ystaeria's
 cold-preservation doctrine from ice-glass to the ancestral Winterwood.
 
-Bejakørn correction: the prior draft put an "Bejakørn training grounds" inside Istora's military; Bejakørn
-(bejak-rn-town.md) is a Tangier town, not an Istori site. Replaced with the muster grounds at Tuur.
+Bejakørn is an Istori town, as on the map and its own page (bejak-rn-town.md). It holds the kingdom's armories
+and training grounds, and the army musters at Tuur.
 
 Edges authored on this file: ruledBy person-lamenrae (reverse surfaces her rulership; she authors none).
 inhabitedBy race-elf-istori and within 2368 kept. Amrela named in prose only (memberOf 2420 already on her
 entity); no kinship edge kind exists for the Lamenrae/Taoinor/Istor relations, kept in prose.
 
-Changed: the Hag Hills are to the north, as painted. The page put them in the southern uplands. Taoinor is Lamenrae's great-uncle.
+- The Hag Hills are to the north, as painted. The page put them in the southern uplands. Taoinor is Lamenrae's great-uncle.
+- The Sova Chyda comes from the mountains around Thraken Lake. The page used to start it in the Suftos Hills.
+- Aelrein counts barges going down to the coast. She used to count carts going west, where the roads are closed.

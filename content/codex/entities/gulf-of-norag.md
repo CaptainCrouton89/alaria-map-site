@@ -36,6 +36,9 @@ Merchant houses have discussed establishing a trading post, but the combination 
 
 ### Settlements
 
-No permanent settlements exist on the Gulf of Norag's shores. The nearest civilization is **Lise**, capital of Enapay, located inland along the Ishtar River delta where the jungle gives way to the Green Wilds. Naruaghin fishing camps dot the coast temporarily, abandoned when the tribes move or when dragon activity increases.
+The only permanent settlement on the gulf's mainland shore is **Inteus**, an Enapay town at the mouth of the Ishtar River. **Lise**, the capital of Enapay, is about fifty miles inland to the northeast, at the head of the river's delta. Naruaghin raiders watch the lower river and the coastal waters are cursed, so few ships ever put in at Inteus. Naruaghin fishing camps dot the coast temporarily, abandoned when the tribes move or when dragon activity increases.
 
 Ambitious merchants occasionally anchor in the gulf's eastern reaches, trading with whatever Naruaghin are willing to approach. These transactions are tense, brief, and conducted with weapons visible on both sides.
+
+<!-- author-notes -->
+- Inteus, an Enapay town, is painted at the mouth of the Ishtar (lise, enapay). The page used to say that the gulf had no settlements.

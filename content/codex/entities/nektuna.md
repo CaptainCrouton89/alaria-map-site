@@ -73,7 +73,7 @@ Astrelle is a vassal state, and Nektuna needs it because Torsnerhun stands on it
 
 #### Enymu
 
-Enymu is a loyal tributary. It sends Nektuna food and conscripts, and it gives access to the Stone Forest border. Its kings are honorable men who have never given Nektuna trouble.
+Enymu is a loyal tributary. It sends Nektuna grain, and it gives access to the Stone Forest border. Its kings are honorable men who have never given Nektuna trouble.
 
 #### Kerwin
 
@@ -86,3 +86,4 @@ The four kingdoms are nominally tributaries, but they negotiate as a bloc. They 
 <!-- author-notes -->
 - Prose pass. The page used to say the Evertorch is "sustained by Neferati traditions". evertorch.md says the flame needs no maintenance, so the page now says only that the traditions kept around it are Neferati.
 - Astrelle holds the southern shore as Nektuna's vassal (astrelle.md, torsnerhun-fortress.md). Tarkhon pays Vogenfeld to guard the passes, as recorded in event-vogenfeld-pact.md and vogenfeld.md; the old description called Vogenfeld a tributary.
+- Enymu's tribute is grain. The page used to add conscripts.

@@ -43,7 +43,7 @@ Both Kadrokans and Tytheri give the Stones a wide berth. The orcs approach only 
 
 **Sympathy Pain**: Proximity to the Stones causes your body to feel what the Dying One feels. At the edges, it's discomfort: an ache in the joints, a headache that won't fade. Hours of exposure becomes screaming agony with no visible cause. Your body is sympathizing with something that has been in torment for millennia.
 
-**Petrification Risk**: Extended contact, days rather than hours, and your flesh begins to harden. The stone spreads from the point of contact, slowly, inexorably. The dragon Melekas learned this eight hundred years ago and has been fused to the bedrock of Ponoigari ever since. Melekas is the most famous victim, but not the only one.
+**Petrification Risk**: Touch the Stones for long enough and your flesh begins to harden, with the stone spreading from the point of contact. How long depends on which formation you touch. At the outer formations, where the harvesters work, it takes days. On the largest one it takes moments. The dragon Melekas landed there eight hundred years ago, and the stone was up its legs before it could tear free. It has been fused to the bedrock of Ponoigari ever since. Melekas is the most famous victim, but not the only one.
 
 **Dream Invasion**: Sleep within five miles of the Stones and you will dream its suffering, not your own. You will experience moments of the Dying One's endless death, stretched across eons, compressed into a single night's sleep. People wake exhausted, weeping, sometimes screaming. Repeated exposure has driven people mad.
 
@@ -89,3 +89,6 @@ For those foolish or desperate enough to approach:
 **From the South**: The Fury Hills and Deadjack Forest provide some buffer. The forest, in particular, seems to dampen the sympathy effect slightly, whether due to distance, the trees themselves, or some other factor is unknown.
 
 There is no safe approach. There is only "less immediately fatal."
+
+<!-- author-notes -->
+- Petrification takes days at the outer formations and moments on the largest, where Melekas landed (central-aboyinzu). The page used to give days everywhere.

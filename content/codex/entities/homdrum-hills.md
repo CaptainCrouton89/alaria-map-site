@@ -14,9 +14,9 @@ A low, rolling highland region east of the Desendrum range, the Homdrum Hills (s
 
 #### Geography
 
-The Homdrum Hills occupy roughly 60 miles east to west and 50 miles north to south, forming a transitional zone between the Desendrum range and the eastern forests. The hills are low—rarely exceeding 500 feet above the surrounding plains—and uniformly grassy, with few trees and fewer landmarks.
+The Homdrum Hills occupy roughly 30 miles east to west and 45 miles north to south, forming a transitional zone between the Desendrum range and the eastern forests. The hills are low—rarely exceeding 500 feet above the surrounding plains—and uniformly grassy, with few trees and fewer landmarks.
 
-**The West Tolkarsus Passage**: The West Tolkarsus river curves through the northeastern portion of the hills, carving a modest valley that provides the easiest route through the region. Most travelers follow the river rather than striking across the trackless hills.
+**The West Tolkarsus Passage**: The West Tolkarsus river curves around the western and northern sides of the hills, in a shallow valley that provides the easiest route past them. Most travelers follow the river rather than striking across the trackless hills.
 
 **The Drift**: A broad, shallow depression in the center of the hills where rainwater collects in spring, creating seasonal marshes that dry to cracked mud by late summer. Animals gather here during the wet season, making it a traditional hunting ground.
 
@@ -39,3 +39,6 @@ Almost no one lives in the Homdrum Hills permanently. The land supports grazing 
 #### Why It Matters
 
 The Homdrum Hills matter primarily as an obstacle, a tedious one rather than a dangerous one. Crossing them adds days to any journey and offers nothing in return. Traders calculate whether to go around (longer but with reliable waystations) or through (shorter but with no support if something goes wrong). Most choose around.
+
+<!-- author-notes -->
+- The hills are painted about 30 miles by 45, with the West Tolkarsus going around their western and northern sides. The page used to give 60 by 50, with the river running through the northeast.

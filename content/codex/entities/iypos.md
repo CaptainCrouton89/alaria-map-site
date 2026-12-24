@@ -2,7 +2,7 @@
 id: "4262"
 name: "Iypos"
 entityType: city
-blurb: "The dominant city-state on the island of Migos—a trading hub perched on the southeastern crag, controlling the island's only sheltered deepwater harbor."
+blurb: "The dominant city-state on the island of Migos—a trading hub perched on the western crag, controlling the island's only sheltered deepwater harbor."
 coordinates: [81.79, 166.46]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
@@ -17,11 +17,11 @@ review:
   action: keep
   notes: "Iypos is well-built as a trading city-state on Migos. Harbor Council/Harbor Master Theodras is a strong political setup. Aggressive neutrality framing is consistent with the Migos entry."
 ---
-The dominant city-state on the island of Migos—a trading hub perched on the southeastern crag, controlling the island's only sheltered deepwater harbor and by that fact the island's only real worth.
+The dominant city-state on the island of Migos—a trading hub perched on the western crag, controlling the island's only sheltered deepwater harbor and by that fact the island's only real worth.
 
 ### Position
 
-Iypos occupies the southeastern coast of Migos, where the harbor provides the only accessible anchorage on the island. The city climbs the crag in terraces, from the waterfront markets to the upper districts where the wealthiest families have built their compounds into the rock.
+Iypos occupies the western coast of Migos, where the harbor provides the only accessible anchorage on the island. The city climbs the crag in terraces, from the waterfront markets to the upper districts where the wealthiest families have built their compounds into the rock.
 
 ### The City
 
@@ -47,7 +47,7 @@ The Council controls:
 - Harbor access and fees
 - Trade agreements and tariffs
 - The city militia
-- Relations with the fishing settlements at Peri Selir and Toilir on the western shore
+- Relations with the fishing settlements at Peri Selir and Toilir on the mainland
 
 ### Economy
 
@@ -56,12 +56,12 @@ Iypos exists because of geography. Every ship traveling between the Iron Sea and
 **Major Industries:**
 - **Maritime services**: Repairs, resupply, crew hiring
 - **Trade brokerage**: Connecting buyers and sellers across the Western Isles
-- **Fish trade**: Processing and brokering the catch from the western-shore settlements
+- **Fish trade**: Processing and brokering the catch from the mainland fishing settlements
 - **Information**: Iypos merchants know shipping routes, cargo values, and who's doing business with whom
 
 ### The Fishing Shore
 
-Peri Selir and Toilir sit on sheltered coves on the western coast, drying and salting their catch and sending what they can spare around to Iypos's markets by boat. The arrangement is straightforward: Iypos pays the market price and asks for nothing else. The settlements answer to their own tides; Iypos is the only buyer who can move volume.
+Peri Selir and Toilir are on the mainland, on sheltered coves along the northern shore of the Iron Sea, about 110 and 80 miles west of the city. They dry and salt their catch and send what they can spare across to Iypos's markets by boat. The arrangement is straightforward: Iypos pays the market price and asks for nothing else. The settlements answer to their own tides; Iypos is the only buyer who can move volume.
 
 ### Military
 
@@ -88,3 +88,7 @@ Harbor Master Theodras navigates these pressures by being useful to everyone and
 - **Repairs**: The best dry-dock facilities within several days' sail
 - **Information**: Iypos merchants know what is happening across the region
 - **Neutrality**: A place to do business without political entanglement
+
+<!-- author-notes -->
+- Iypos is painted on the western coast of Migos. The page used to say the southeastern coast.
+- Peri Selir and Toilir are painted on the mainland. The page used to put them on the western shore of Migos.

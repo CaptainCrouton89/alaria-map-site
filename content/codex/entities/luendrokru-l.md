@@ -53,7 +53,7 @@ The Ix'Lorett of M'Svyla, when asked about their southern neighbor, simply say t
 
 #### Byvarnül Lake
 
-The forest's heart, if it has one. A broad, still lake in the southeastern reaches, surrounded by the oldest and strangest ruins. See the dedicated entry for details.
+The forest's heart, if it has one. A broad, still lake in the middle of the forest, surrounded by the oldest and strangest ruins. See the dedicated entry for details.
 
 <!-- author-notes -->
 Changed: the forest's size and its rivers follow the painted map. The page gave four hundred miles, put the Minas along the forest's western edge, sent the Moshavril north to M'Svyla, and called the Eagerli the Egetli.

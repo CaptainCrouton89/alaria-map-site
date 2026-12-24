@@ -57,7 +57,7 @@ Enymu's substantial Craven minority lives throughout the state, but several town
 - **Stoneheart Vale**: Named for the noble family that rose from Craven commoners, this town in the eastern hills is majority Craven and proud of it.
 - **Borderwatch**: A town near the Stone Forest staffed largely by Craven Stone Wardens.
 
-Unlike in Nektuna, Craven here face no legal discrimination. They farm, trade, serve in the army, and even hold noble titles. Craven from Nektuna sometimes emigrate for better treatment.
+No law holds the Craven back in either state. In Nektuna custom and poverty do. In Enymu they farm, trade, serve in the army, and even hold noble titles. Craven from Nektuna sometimes emigrate for better treatment.
 
 #### Relationship with Nektuna
 
@@ -84,3 +84,4 @@ For now, Enymu remains loyal. But younger Enymese are asking questions. And some
 <!-- author-notes -->
 - Stone Men's skin: one Earth-leyline surge in a day, as in `race-human-stone-men`. This page used to credit generations of exposure.
 - The Old Stones stand in the central Wurn Mountains, as in `wurn-mountains`. This page used to put them in Enymu's northern hills.
+- Neither state has a law against the Craven. In Nektuna custom and poverty hold them back. The page used to say that the law there discriminates.

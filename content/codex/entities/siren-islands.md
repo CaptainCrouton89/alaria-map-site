@@ -9,7 +9,7 @@ relations:
   - { rel: spatial, kind: within, target: "4165" }
   - { rel: spatial, kind: liesOn, target: "4166" }
 ---
-The Siren Islands are a scatter of basalt stacks at the western edge of the Shattered Sea, where the volcanic plateau that forms the Cliffs of Syquindonos crumbles apart into open water. They have no harbor, no trade, and no settlement that any outsider has ever counted. What they have is the song. The song is why every chart marks the western passage in red ink, and why most captains making for the inner archipelago take the longer route east rather than save three days running close along these rocks.
+The Siren Islands are a scatter of basalt stacks at the western edge of the Shattered Sea, where the volcanic plateau that forms the Cliffs of Syquindonos crumbles apart into open water. They have no harbor, no trade, and no settlement that any outsider has ever counted. What they have is the song. The song is why every chart marks the western passage in red ink, and why most captains making for the inner archipelago take the longer route through open water to the south rather than save three days running close along these rocks.
 
 ### The islands
 
@@ -29,11 +29,11 @@ The chorus is always larger than it was the year before. Every crew lost here is
 
 ### Passing the islands
 
-The passage can be run. It is run, by ships that cannot afford the eastern detour, and the trick is old and brutal: stop every ear aboard with wax and wadding, and steer by a pilot who cannot hear at all. Deaf pilots are the most valuable hands in these waters. A few are deafened by fever or by the sea itself; others are deafened as children, on purpose, by families who have worked the Siren passage for generations and intend to keep the trade. The pilot binds himself near the tiller, reads the swell and the sky because he cannot read a shouted order, and brings the ship through on sight alone. A crew that trusts the wax and keeps its eyes on the pilot's hands lives. A crew with one cracked seal does not.
+The passage can be run. It is run, by ships that cannot afford the southern detour, and the trick is old and brutal: stop every ear aboard with wax and wadding, and steer by a pilot who cannot hear at all. Deaf pilots are the most valuable hands in these waters. A few are deafened by fever or by the sea itself; others are deafened as children, on purpose, by families who have worked the Siren passage for generations and intend to keep the trade. The pilot binds himself near the tiller, reads the swell and the sky because he cannot read a shouted order, and brings the ship through on sight alone. A crew that trusts the wax and keeps its eyes on the pilot's hands lives. A crew with one cracked seal does not.
 
-Ivory Keep, on the easternmost stack, is the only fort anyone has held on these shores. It is garrisoned by the deaf and is the pilots' station, a beacon for ships that mean to attempt the passage and a warning to those that do not.
+Ivory Keep, on a stack near the middle of the group, is the only fort anyone has held on these shores. It is garrisoned by the deaf and is the pilots' station, a beacon for ships that mean to attempt the passage and a warning to those that do not.
 
-The islands sit across the western and northern approach to the Shattered Sea, the route ships take coming down from the Iron Sea around the Cliffs of Syquindonos or hugging the Stratlan edge inbound. Tollgate and Sheîr both pay to keep the Syquindonos watchfires burning, in part to push traffic off this coast entirely. Neither will fund a light on the Siren stacks themselves. A fire there would only tell a captain he had already come close enough to hear.
+The islands sit across the western approach to the Shattered Sea, the route ships take coming in from the Stratlan Sea past the Cliffs of Syquindonos. Ships from the Iron Sea, about 380 miles to the east, come down through Phyndarr Sound and never see these rocks. Tollgate and Sheîr both pay to keep the Syquindonos watchfires burning, in part to push traffic off this coast entirely. Neither will fund a light on the Siren stacks themselves. A fire there would only tell a captain he had already come close enough to hear.
 
 > Saveli came off the rocks alive because he was below in the bilge with a fever when his ship struck, too far gone to climb toward the song with the rest of them. He remembers the chorus and nothing of the wreck. "It was not sad for us," he says. "It was sad for someone else, and there was no room in it for us at all." He has not gone back to sea.
 > — as told at Tollgate's harbor
@@ -47,4 +47,7 @@ Cosmological resolution (rectification, settled): the lament does NOT command, d
 
 Onomastics decision: chose option (a) — translated the "gaelic melodies" flavor into a sound-palette description (thin, high, modal, unresolved intervals, keening) with no real-world ethnonym. No siren name-register invented; no siren creature/race entity created. Did NOT author a siren onomastics sheet. My read: a full siren sheet is NOT warranted yet (sirens are unseen, unnamed, and have no name pool in-world); a creature entity is also not warranted this cycle (one region entry covers them). Flag only if downstream work needs to name individual sirens.
 
-Spatial edge added: liesOn -> 4166 (the Shattered Sea). Chose Shattered Sea over the Iron Sea because the Cliffs of Syquindonos sit between these islands and the Iron Sea (cliffs are ~9 units N of the stacks and border the Iron Sea on their own north face), so the islands do not directly touch the Iron Sea. liesOn the Shattered Sea is the truthful adjacency and needs no backlink.
+Spatial edge added: liesOn -> 4166 (the Shattered Sea). The Iron Sea is about 380 miles to the east, and the Piktiniti Desert is north of the cliffs. The edge needs no backlink.
+
+- Ships from the Stratlan Sea pass these islands, and ships from the Iron Sea use Phyndarr Sound. The page used to send both this way, with a detour to the east.
+- Ivory Keep is painted near the middle of the islands. The page used to put it on the easternmost stack.

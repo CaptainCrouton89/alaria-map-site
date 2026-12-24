@@ -14,11 +14,11 @@ The northernmost of the three eastern forests, Pystinwood marks where the Westwi
 
 #### Geography
 
-Pystinwood stretches roughly 40 miles east to west and 30 miles north to south, bounded by the West Tolkarsus river to the north, the Homdrum Hills to the west, and the Steppe of Aziirn to the east. A wood joined to its southeastern edge holds the clearing and settlement of Koshasya. Together with Milrar Forest and Telwood to the south, it forms a woodland belt along the steppe's western edge.
+Pystinwood stretches roughly 60 miles in each direction, with the Homdrum Hills to the west and the Steppe of Aziirn to the east. To the north, 50 to 80 miles of open grassland separate the forest from the West Tolkarsus river. A wood joined to its southeastern edge holds the clearing and settlement of Koshasya. Together with Milrar Forest and Telwood to the south, it forms a woodland belt along the steppe's western edge.
 
 **The Pale Groves**: Dense stands of pystin trees, their white bark giving the forest an eerie, luminous quality even on overcast days. The undergrowth is thin (the pystins produce chemicals that inhibit competing plants), making travel through the groves surprisingly easy.
 
-**The Tolkarsus Fringe**: The forest's northern edge, where it meets the West Tolkarsus river. The soil here is richer, supporting a more diverse woodland of oak, ash, and alder alongside the pystins.
+**The Tolkarsus Fringe**: The forest's northern edge, facing the grassland that runs up to the West Tolkarsus river. The soil here is richer, supporting a more diverse woodland of oak, ash, and alder alongside the pystins.
 
 **The Steppe Margin**: The eastern edge gradually thins, trees growing sparser and shorter as the steppe's dry conditions assert themselves. The boundary is fluid, shifting west in dry years and east in wet ones.
 
@@ -46,3 +46,4 @@ Pystinwood is a transition zone—between the Westwilds and the steppe, between 
 
 <!-- author-notes -->
 - The map puts Koshasya east-southeast of Pystinwood, not south, in a wood joined to the forest's southeastern edge.
+- The painted forest is about 60 miles across each way, with 50 to 80 miles of grassland between it and the West Tolkarsus. The page had 40 by 30 miles, with the river at its northern edge.
