@@ -24,7 +24,7 @@ review:
 ---
 The United Free Nations is a confederation of seven sovereign city-states occupying the open country between the Sharabha savanna to the north, the Jungles of Godahi to the east and south, the Foxborne valleys to the southwest, and the haunted remnants of Old Tolaria to the west. Each city-state retains its own laws, militia, and trade arrangements; the confederation holds authority only over collective defense, shared road maintenance, and inter-city disputes escalated to neutral arbitration.
 
-The seven cities confederated from pragmatic necessity. Surrounded by the Sharabha, Da Trang, Innerrim, Qet Yemani, and the unpredictable Faesong bleed out of Old Tolaria, an uncoordinated collection of independent cities would have been absorbed or vassalized within a generation. The pact is old enough that most residents have no memory of its formation, though the city-states have never resolved the internal tensions that make Federal Council sessions contentious—chiefly the ongoing crisis over the Zodine river.
+The seven cities confederated from pragmatic necessity. Surrounded by the Sharabha, Da Trang, Innerrim, Qet Yemani, and the unpredictable Faesong bleed out of Old Tolaria, an uncoordinated collection of independent cities would have been raided to ruin or absorbed within a generation. The pact is old enough that most residents have no memory of its formation, though the city-states have never resolved the internal tensions that make Federal Council sessions contentious—chiefly the ongoing crisis over the Zodine river.
 
 ### The Federal Council
 
@@ -42,7 +42,7 @@ The Zodine river drains through the confederation's interior and once supplied w
 
 **Cirstin** holds the western approaches against Old Tolaria. It maintains a small corps of warding practitioners who patrol the border to prevent Faesong bleed from Old Tolaria's shattered leylines from destabilizing the confederate interior.
 
-**Diskaya** is the confederation's largest market city, astride the main road running east toward Da Trang. Its merchant guilds operate the most extensive trading network within the confederation and are the primary financiers of Council road projects.
+**Diskaya** is the confederation's largest market city, where the roads from Ataç, Cirsin and Erdel meet. Its merchant guilds operate the most extensive trading network within the confederation and are the primary financiers of Council road projects.
 
 **Erdel** produces the finest dye pigments in the region, harvesting jungle plants from the confederation's southern fringes and processing them along the Zodine's tributary branches. Its economic output funds a disproportionate share of confederation infrastructure, a leverage its delegates deploy freely in Council.
 
@@ -55,3 +55,6 @@ The Zodine river drains through the confederation's interior and once supplied w
 *Micah Inlet* cuts into the confederation's eastern edge, providing sheltered anchorage for coastal traders. It is nominally administered by the nearest city-state but treated in practice as shared confederation territory.
 
 *Donokasi* once stood along the Zodine; its ruins are abandoned, the river still undrinkable. Periodic Council resolutions to fund remediation and resettlement have not passed.
+
+<!-- author-notes -->
+- No road runs to Da Trang on the map, and its tribes have no trade (Silas's old notes). Diskaya used to be on a main road toward it.

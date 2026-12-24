@@ -24,7 +24,7 @@ Qet Yemani is the largest of the five jungle nations, controlling the western re
 
 Qet Yemani's territory is defined by three major terrain types: the elevated forest of Tora Mazîl, the treacherous swamplands scattered throughout, and the western valleys and hills.
 
-- **North**: Borders Da Trang, with Darkwater Swamp and the Greenflow river marking the frontier
+- **North**: Borders Da Trang, with Darkwater Swamp and the Greenflow river marking the frontier. The packs of Qet Yemani often skirmish here with the Ix'Tyrann, most of all with the village of [[3044|Evurcluuh]]
 - **East**: Jungle frontiers with New Chimea and Vystrilik, with Deadwood Swamp in the eastern interior
 - **South**: Borders Eoga, where the Misty Marsh begins
 - **West**: The Hills of Anaotki and Hekat Valley mark the transition to the western highlands
@@ -37,3 +37,4 @@ Qet Yemani's territory includes four major wetlands:
 
 <!-- author-notes -->
 - The map paints the Hekat flowing north into the United Free Nations. The page used to say south.
+- The skirmishes with Da Trang are from Silas's old notes. Da Trang is scattered villages, with no state to make peace with.
