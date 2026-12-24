@@ -2,7 +2,7 @@
 id: "creature-tatterdusk"
 name: "Tatterdusk"
 entityType: creature
-blurb: "A flock of ragged, dusk-colored astral drifters that harry the big sky-movers, rasping at lift-stone and rigging and scattering the instant they are answered."
+blurb: "A ragged, dusk-colored astral flyer that mobs larger creatures and sky-ships in flocks, rasping at lift-stone and rigging and scattering when anyone fights back."
 tags: ["creature", "astral", "flyer", "skirmisher"]
 weight: minor
 atmosphere: nature
@@ -15,11 +15,15 @@ review:
   aiWritten: false
   action: keep
 ---
-A tatterdusk is a scrap of the astral current that has learned to bite. Singly it is almost nothing: a ragged dusk-grey sheet the size of a torn cloak, frayed at every edge, flat and slack on the drift until a meal of stone or a thing worth pestering crosses the lane. They never come singly. A flock of them runs the low currents in a loose shifting smear, dozens of frayed bodies darting and folding, and what one cannot do forty can — they fall on a larger astral mover or a moored sky-ship, rasp grit and chips off whatever stone they can reach, worry at the rigging, and peel away in every direction the moment anyone swings back at them.
+A tatterdusk is a small stone-eating flyer of the low astral currents, dangerous only because it travels in flocks. Its body is a dusk-grey sheet the size of a torn cloak, frayed at every edge, and it hangs flat and slack on the current until it finds stone to eat or something to harass. One alone can do very little. A flock is dozens strong, and forty of them together will attack a larger astral creature or a moored sky-ship. They rasp grit and chips off any stone they can reach and gnaw at the rigging, then fly off in every direction as soon as anyone swings at them.
 
-A single slack tatterdusk on the drift can pass for a downskiff at a glance — the same torn-cloak sheet riding the low current. The likeness ends there. A downskiff is a harmless fair-weather omen that sinks to the plains to comb seed-fluff from the thermals and, cornered, throws nothing worse than a thread of static before it slips away. A tatterdusk eats stone, never drifts alone, and never comes in peace. They eat the same loose astral rock the sunkite grazes, but a tatterdusk has no patience and no gizzard worth poaching; it gnaws a mouthful and moves, and a flock strips a drifting stone the way a gust strips a tree. For the trade, the problem is nuisance and the wrong target. A flock that swarms a hull will, in among the rigging and the rasped grit, set its little mouths to the lift-stone as readily as any other rock, and while no single tatterdusk grinds enough to matter, a deck swarmed by the whole frayed cloud loses lines and footing in the stinging grit, and can lose a dangerous bite out of the stone before the crew beats the flock off. They scatter under any real blow and re-form a lane over, which is exactly why they are hard to be rid of: kill ten and the cloud simply thins and comes back.
+From a distance, a single tatterdusk drifting slack is easy to mistake for a downskiff, another cloak-sized sheet that rides the low currents. Downskiffs are harmless. They sink to the plains to comb seed-fluff from the thermals, plainsfolk read them as a sign of fair weather, and a cornered one gives off a thread of static and slips away. A crew that takes a tatterdusk for a downskiff should expect the rest of its flock to be close by.
 
-*The lane gone ragged.* A short-haul current the local hulls trust has gone thick with tatterdusks this season, and the crews are coming in scraped, short of line, and spooked — but the old hands are less worried about the flocks than about what pushed so many onto a low, busy lane at once, because tatterdusks fray along the quiet edges of the current, not down its middle, unless something out in the deep astral has moved them.
+Tatterdusks eat the same loose astral rock that sunkites graze, but they feed in quick mouthfuls and keep moving, and a flock can strip a drifting stone in moments. Poachers ignore them, since they have no gizzard full of valuable ground stone as a sunkite does. Sky-crews cannot ignore them, because a ship hangs from a lift-stone made of that same rock and the flock will eat it as readily as any other. No single tatterdusk grinds away enough to matter. When a whole flock swarms a deck, though, the crew loses lines and footing in the stinging grit, and the lift-stone can lose a dangerous amount before they beat the flock off.
+
+Getting rid of a flock for good is hard. Any real blow scatters it, and it gathers again one lane over. If a crew kills ten, the rest still come back.
+
+*The lane gone ragged.* A short-haul current that local ships trust has filled with tatterdusks this season, and crews are coming in scraped, spooked, and short of line. The old hands are more worried about what drove the flocks there. Tatterdusks normally keep to the quiet edges of a current, and so many would crowd into the middle of a low, busy lane only if something from the deep astral had moved them.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
