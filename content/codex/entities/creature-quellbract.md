@@ -2,7 +2,7 @@
 id: "creature-quellbract"
 name: "Quellbract"
 entityType: creature
-blurb: "A leaf-bodied parasite that grafts onto a gaeic singer and folds shut around its note, going silent the moment the host does."
+blurb: "A leafy marsh parasite that folds shut around singing plants and feeds on their song. The banks those plants hold up then begin to collapse."
 tags: ["creature", "swamp", "plant", "parasite"]
 weight: standard
 atmosphere: nature
@@ -15,21 +15,29 @@ review:
   aiWritten: false
   action: keep
 ---
-A quellbract is a plant that eats song by grafting onto the thing that makes it. It looks like a clutch of broad waxy leaves, the bracts a flower throws up to shelter its bloom, except that these enclose no flower and never open toward the sun. They open toward a singer. The quellbract creeps the reed-beds on a low fringe of clinging roots until it reaches one of the gaeic stands working the old creation-melody — a needlereed line, the outer fingers of a root-mind — and there it climbs the host and folds its leaves shut around the part of it that sings.
+A quellbract is a parasitic marsh plant that feeds on song. It looks like a clutch of broad waxy leaves, the kind called bracts that a flower grows to shelter its bloom, but there is no flower inside. The leaves open toward the sound of singing and ignore the sun.
+
+It lives on the gaeic singers, the marsh plants that work the old creation-melody into the water and soil around them. A line of needlereed is one such singer, and so are the outer growths of a root-mind, the kind of creature that spreads a single body through a whole grove or valley. The quellbract creeps through the reed-beds on a low fringe of clinging roots until it reaches one of these stands. Then it climbs the host and folds its leaves shut around the part that sings.
 
 ### The graft
 
-Closed over a singer, the quellbract feeds on the melody itself as the host pours it out. It does not cut the song off at once. It muffles it, drinking the worked tune down to a thread before it can carry, the way a hand laid flat on a struck bell takes the ring out of it. The host goes on singing into the smothering leaves and almost nothing escapes, and the quellbract swells on what it drinks and sends out runners to seed more of itself along the same stand. A reed-line under a heavy infestation stands green and alive and effectively mute, working its melody into a parasite's gut instead of into the water and the root.
+Once it has closed over a singer, the quellbract drinks in the melody as the host produces it. The host keeps singing, but the leaves muffle the sound the way a hand laid flat on a struck bell does, and almost none of it gets out. The quellbract swells as it feeds and sends out runners, which seed more quellbracts along the same stand.
+
+A heavily infested reed-line still looks green and healthy. It is nearly silent, though, and very little of its melody reaches the water or the roots.
 
 ### What the quiet costs
 
-The gaeic singers do real labor — they pull the water table and hold a channel's banks, keeping a path open through mud that would otherwise close. A stand the quellbract has smothered stops doing that work, and the marsh around it answers slowly and then all at once. Banks slump. A reliable ford turns to sucking mire over a season. The drying or the slumping shows up well before anyone thinks to wade in and find the cause folded quietly over the reeds, and by then the parasite has runners through the whole stand. It will not hold still to be cut. Pried at, a quellbract whips its bracts open and lashes with the root-fringe, scrambling reed to reed faster than a wader can follow, looking for an unburned singer to close over again.
+The gaeic singers keep a marsh passable. Their melody draws on the water table and holds the channel banks firm, so a path stays open through mud that would otherwise close over it. When quellbracts smother a stand, that work stops. The change is slow at first, and then the banks slump all at once. A reliable ford can turn to sucking mire over a season, and in some places the ground dries out instead.
+
+People usually notice the damage long before anyone wades in and finds the leaves folded over the reeds. By then the runners have spread through the whole stand.
+
+Cutting a quellbract off its host is dangerous work. When someone pries at it, it whips its bracts open and lashes out with its root-fringe. It then scrambles from reed to reed faster than a wader can follow, looking for another singer to close over. Fire hurts it badly, and it will not settle on a singer that has been burned.
 
 ### Hooks
 
-*The ford that closed.* A marsh-track that has carried foot traffic for a generation has turned impassable in a single wet season, the firm reed-held banks gone to bottomless mire, and the people who depend on the crossing want to know why before the trade that uses it finds another route for good. The reeds that held the banks are still standing. They have simply gone silent, and the silence is sitting in the leaves of something no one has thought to look for.
+*The ford that closed.* A marsh-track that has carried foot traffic for a generation became impassable in a single wet season, when its firm banks turned to bottomless mire. The people who depend on the crossing want to know why before the traders who use it settle on another route for good. The reeds that held the banks are still standing, but they have gone silent. Quellbracts have closed over them, and nobody has thought to look inside the leaves.
 
-*The collector.* A hedge-singer who works minor gaeic tunes has discovered that a quellbract cut from its host while still swollen holds the smothered melody for a day or two, a stolen song he can wring out for his own small workings. He is breeding them on a captive needlereed line and means to sell the trick, and he has not yet understood that a quellbract bred for the song it steals does not stay on the line he keeps it.
+*The collector.* A hedge-singer who works minor gaeic tunes has discovered that a quellbract cut from its host while still swollen holds the stolen melody for a day or two. He can wring the song out and use it in his own small workings. He is breeding quellbracts on a captive line of needlereed and means to sell the trick. He has not yet realized that they will not stay on the line where he keeps them, and any that leave will go looking for other singers.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -43,3 +51,5 @@ FOOD WEB — parasitizes creature-needlereed and the outer growth of root-minds 
 EDGE — cosmology/attunedTo → magic-gaeic-melodies. Verified green-list target. This is the truest single edge: the creature has NO life apart from a gaeic singer's worked melody, which it consumes; attunement-by-dependence. Reverse not authored. Prose names needlereed/root-mind for readability/auto-link, no second edge.
 
 VOICE — definitional opening ("eats song by grafting onto the thing that makes it"); no boldface; straight quotes; no "not X but Y"; no triads; burstiness; italic hooks pointing to GM levers; quest-givers unnamed. NAME "quellbract" = quell (to silence) + bract (the modified leaf it resembles); grep-clean, head -bract 0-use corpus-wide.
+
+REWRITE NOTE — the public text states the fire weakness plainly: the statblock gives fire vulnerability, and the earlier text had the creature "looking for an unburned singer" when pried loose.
