@@ -28,7 +28,7 @@ Bloodpact marks the route, then seamleeches carry residue into it. A seamstalker
 
 Hushbloom forms keep close to mold surfaces and shadow-thick surfaces. This hunter stays inside pressure geometry and keeps its action in open corridor bends.
 
-Tithe-tractors such as tithereave and tithewarden track worship routes and tithe currents. This one tracks marked body movement and corridor bottlenecks.
+The tithereave tracks worship routes and tithe currents, and the tithewarden drives condemned people to the braziers. This one tracks marked body movement and corridor bottlenecks.
 
 ### Counterplay
 A sealed false marker laid on a neutral wall can lure a seamstalker into one chosen branch. If a scout drives all marked bodies into that branch, the remaining route can reopen before the second sweep.

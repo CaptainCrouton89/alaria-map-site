@@ -81,5 +81,5 @@ PROSE PASS. The page used to call being uncounted freedom from "the cull". regio
 
 PROSE PASS. Faesong comes from Melera; a creature feels it as rightness when the world is in balance (magic-faesong, Nature). The proof in the last hook concerns the current rolls, since some of the uncounted fled squares that once listed them.
 
-FACTS CHANGED. A sacrifice spares everyone in the square, listed or not, outside Vellum's stretch of the maze; the uncounted are exposed because nobody burns for the squares they sleep in.
+FACTS CHANGED. A sacrifice spares everyone in the square, listed or not; the uncounted are exposed because nobody burns for the squares they sleep in.
 In the statblock, plain proof now ends the Bound condition outright. It used to allow another save.

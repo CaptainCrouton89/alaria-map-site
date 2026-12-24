@@ -20,7 +20,7 @@ A seamleech appears in the minutes after a mark splits. It grips cloth and wet i
 
 The mark on a seamleech acts as the first route cue. It works like a lantern that points to the next turn, and that marked body becomes the next anchor point for a brood. The creature prefers the first dark seam and stays there until an unpaid line starts moving again.
 
-Hushblooms stay in shadow-friction and spread through silent mats. Tithewardens steer prayer flow and tithe traffic. A seamleech follows blood residue inside corridor faults, then drags bodies into narrow turns where marks are already dense.
+Hushblooms stay in shadow-friction and spread through silent mats. Tithewardens drive people to the braziers. A seamleech follows blood residue inside corridor faults, then drags bodies into narrow turns where marks are already dense.
 
 A single bad transfer at a night watch can seed dozens. Sealing the seep line with cold salt and broken chalk keeps one brood from reaching a second turn, and two clean transfer rites in a row can empty an active seamleech cluster before dawn.
 

@@ -21,4 +21,4 @@ relations:
 
 Aedorath was one of the great constants of the Golden Age pantheon, the one every farmer prayed to before planting and after harvest. Her cult was the most widely distributed of any Golden Age goddess precisely because it required no specialized theology, just gratitude for food. The Long Winter destroyed that relationship entirely.
 
-The cold is only half of why she went. The anchor-vessel rite that kept Aedorath present among her farmers depended on Krathokh's priesthood, and when the God War shattered those orders the binding that seated her attenuated even as the fields began to freeze.
+The cold is only half of why she went. The daemon-vessel rite that kept Aedorath present among her farmers depended on Krathokh's priesthood, and when the God War shattered those orders the binding that seated her attenuated even as the fields began to freeze.

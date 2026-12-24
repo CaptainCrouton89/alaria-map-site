@@ -25,7 +25,7 @@ A marked rider cannot stall the correction. Debtpurge holds the current line for
 ### Enforcement loop
 Debtpurge behaves like a moving correction detail, not a free predator. It pins marked riders, then moves them through designated dead-ends before releasing control.
 
-A hushbloom web makes silence by spread and shadow drift, and its shape stays close to shadowed mats while Debtpurge enforces marked debt and corridor pressure. A tithewarden field steals devotion from processions, while this one targets a ledger mark and leaves shrine-prayer routes untouched.
+A hushbloom web makes silence by spread and shadow drift, and its shape stays close to shadowed mats while Debtpurge enforces marked debt and corridor pressure. A tithewarden drives condemned people to the braziers, while this one targets a ledger mark and leaves shrine-prayer routes untouched.
 
 ### Counterplay
 A short relay can be broken by cutting a marker string and restoring a neutral checkpoint. The marked route resets for that passage when one marked creature is released before the next tide marker.

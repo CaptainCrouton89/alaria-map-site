@@ -13,7 +13,7 @@ review:
 ---
 **Domains:** Childbirth, infant survival, the first year.
 
-**Era of ascension:** Age of Craggus (~43,000 years ago) — among the earliest of the Craggus-era daemons, ascending in the same generation as Craggus himself. **Cohort: dead.** **Died:** the start of the Lost Ages (30,000 BSD, about 33,400 years ago), when the Laughing Plague set households to killing their own mothers and infants and the act she presided over became, in most polities, statistically unsurvivable.
+**Era of ascension:** Age of Craggus (~43,000 years ago) — among the earliest of the Craggus-era daemons, ascending about two thousand years into the reign of Craggus. **Cohort: dead.** **Died:** the start of the Lost Ages (30,000 BSD, about 33,400 years ago), when the Laughing Plague set households to killing their own mothers and infants and the act she presided over became, in most polities, statistically unsurvivable.
 
 **Worshipped by:** The midwives of the Craggus era, the mothers themselves at the household-rite level, and the small obstetric orders that the rebuilding polities funded out of grim necessity. Her cult was the most demographically central of the Craggus-era pantheon — every birth was hers, and the Craggus era was a civilization rebuilding from a survivor population that had been counted in tens of thousands. No living culture maintains her worship. (The worships edge is authored downstream on the worshipper, not here.)
 

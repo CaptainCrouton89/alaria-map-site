@@ -31,7 +31,7 @@ Destroy it and the cache breaks. Creatures it has half-held, if any, are release
 
 *The square that must hold.* A family in the lower stacks loses the same worker every ninth day. Not from combat, and not from disease. He is seen, unhurt, on his way to the brazier and then found later in a shaft with his hands still locked on the railing. The sinktap that sits over the square wants the second worker at that hour, and the only chance to break the pattern is to cut the square’s rhythm without feeding it a clean second beat.
 
-*The rival that should arrive.* A Tithewarden is posted for a different lane and thinks the sinktap is just a missing quartermaster. The two do not cooperate. One drains for sacrifice, one drains for cache. A party can force them against each other, but only by showing which line is supposed to take the first body.
+*The rival that should arrive.* A Tithewarden patrol's circuit crosses the squares where the sinktap feeds. The two do not cooperate. The Tithewardens want people alive for the brazier, and the sinktap drains them slowly in its own hold. A party can force them against each other, but only by showing the patrol what has been taking its people first.
 
 *The rescue ledger.* A rescue team has two choices after a capture: kill the sinktap immediately and risk a spill the team cannot move with, or wait for the sinktap to hold, hoping for enough of a body trail to pull one victim back before the next square claim. A clean kill is not always clean victory when the square is already loaded.
 

@@ -23,7 +23,7 @@ The danger is its hunger for pattern. It can stay in the corridor for a week on 
 
 ### What it is not
 
-The Tithewarden is a demon that herds the living toward the fire under demon-host authority. The altargorge has no rank and herds nothing; it cleans the remains and reads what the fire missed. The Goreflense strips the offering spray before the blood cools. The altargorge waits until the corridor is empty and the rite is finished. It cannot touch prayer and does not feed on anything that is still alive.
+The Tithewarden is a demon that herds the living toward the fire. The altargorge has no rank and herds nothing; it cleans the remains and reads what the fire missed. The Goreflense strips the offering spray before the blood cools. The altargorge waits until the corridor is empty and the rite is finished. It cannot touch prayer and does not feed on anything that is still alive.
 
 ### What comes after
 A party that kills the first altargorge in a district will often find a second one in the adjacent dead lane within an hour. That second one has already learned where the next altar keeps its leftovers. This is a food-web lever and a social problem: if the rites keep moving and the waste keeps gathering, carrion grows faster than the guards can burn it.

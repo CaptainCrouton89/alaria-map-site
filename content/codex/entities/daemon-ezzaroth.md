@@ -23,6 +23,6 @@ There were two honest ways to eat in the Golden Age, and each had its god. Aedor
 
 The Long Winter killed the beasts before it killed the grain. Calving seasons collapsed first, then the migrations stopped arriving, then the great herds of the temperate plains were gone in three winters. Ezzaróth's cult outlived Aedorath's by roughly a decade — long enough for the hunters to grasp that they had outlasted the farmers only because the predators had outlasted the prey, and to recognize, distantly, what that left them as. The last of his priests starved in a cold that no animal moved through.
 
-The decade he outlasted Aedorath bought him nothing at the root. The anchor-vessel rite that seated Ezzaróth depended on Krathokh's priesthood, and as the God War broke those orders his hold attenuated beneath him while the herds were still failing above.
+The decade he outlasted Aedorath bought him nothing at the root. The daemon-vessel rite that seated Ezzaróth depended on Krathokh's priesthood, and as the God War broke those orders his hold attenuated beneath him while the herds were still failing above.
 
 Vaelos is sanctioned war among men, not predation; Aedorath is the cultivated. Ezzaróth is the eat that does not get planted.

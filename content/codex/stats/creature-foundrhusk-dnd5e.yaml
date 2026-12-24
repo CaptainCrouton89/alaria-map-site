@@ -44,9 +44,8 @@ traits:
   - name: "Recast from Scrap"
     text: "The Foundrhusk's court does not deplete. At the end of each of its turns, if there is a destroyed construct, a Large or larger pile of metal scrap, or a metal-bearing corpse within 30 feet, the Foundrhusk draws it into its banked heat and recasts it: a CR 3 or lower construct under its command rises (or is repaired to half its hit points) at the start of the Foundrhusk's next turn. Denying it raw material — clearing scrap from its reach, or sealing the pour-channels in its shell — stops the loop.
 "
-  - name: "Inverted burden"
-    text: "Gravity inversion on the underside does not impede the Foundrhusk. It treats the rock as stable floor and walls as firm ground for movement and attack positioning.
-"
+  - name: "Shifting Footing"
+    text: "Changes in the direction of weight do not impede the Foundrhusk. It treats walls and ceilings as firm ground for movement and attack positioning."
   - name: "Relief-cant discipline"
     text: "The Foundrhusk is not compelled by pain in the usual way. It is not stunned by low or failing morale and can fight on while at half hit points or lower if the court-cant remains intact.
 "
