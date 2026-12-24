@@ -2,7 +2,7 @@
 id: "667"
 name: "Hessam"
 entityType: city
-blurb: "The capital and only true city, built around the best natural harbor on Erpeus's eastern coast."
+blurb: "The capital of Lier and its only true city, built around the best natural harbor on Erpeus's eastern coast."
 coordinates: [241.12, 189.6]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L1661"]
@@ -16,8 +16,8 @@ review:
   action: keep
   notes: "Coherent, on-theme port-city prose; eastern-harbor placement matches coords [241,190]. Retyped town→city and authored capitalOf→666 (Hessam is the true capital; Lucsha 673 retyped to town, capitalOf removed)."
 ---
-The capital and only true city, built around the best natural harbor on Erpeus's eastern coast. Hessam is where everything happens—trade, politics, the occasional assassination, and the steady flow of seekers heading to the Bay of Whispers.
+Hessam is the capital of Lier and its only true city, built around the best natural harbor on Erpeus's eastern coast. Lier's trade and politics are both conducted here, and a political quarrel occasionally ends in an assassination. Seekers pass through in a steady flow on their way to the Bay of Whispers, just outside the city, where words spoken centuries ago can still be heard.
 
-The city has the practical architecture of a place built for commerce rather than beauty. Warehouses crowd the waterfront. Merchant houses rise behind them, each family's compound trying to outdo the neighbors without appearing ostentatious. The council chambers occupy a central position, deliberately positioned to remind everyone that money governs here.
+The city was built for commerce, and its buildings are practical and plain. Warehouses crowd the waterfront, and the compounds of the merchant families rise behind them. Each family tries to outdo its neighbors without looking ostentatious. The council chambers were deliberately placed at the center of the city as a reminder that money governs Lier.
 
-The population is cosmopolitan by Erpeus standards—humans mostly, but with enough visitors from across the Middle Sea to make diversity unremarkable. The docks especially attract a mixed crowd: sailors, traders, mercenaries, scholars bound for the Bay of Whispers, and occasionally Ohblex gnomes who've ventured out of their mountains for reasons they don't explain.
+Most residents are human, but so many visitors arrive from across the Middle Sea that a foreign face draws no attention, which is unusual on Erpeus. The docks have the most mixed crowd: sailors, traders, mercenaries, and scholars bound for the bay. Now and then an Ohblex gnome comes down from the mountains of Mkinti and declines to explain why.
