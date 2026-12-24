@@ -1,0 +1,25 @@
+# Plan: witvein-northlands (12 towns and Sennos)
+
+Map and region. The map paints no border here. The lettering and the mountains put Serafyn, Fyre, Shalyre, Why, Thawlyv, Hayle and Evowyr in Witvein (1334). Tyunsikaa is at the head of the bay Nalvrayukuk, Sennos stands in Ennros Lake, and Onwin is where a stream crosses the Water leyline that also runs through the Tower of Azül.
+
+A limit from canon. The Pyoa Noi page says the stone serpent is the only permanent home the Wydlings have ever had, and is a hundred miles long. So Hayle and Thawlyv are written as places in the serpent, and the other five Witvein towns as camps on glaciers or shore ice that packs come back to.
+
+Names. Wydlings: the goblin sheet (Stravik, Xibda, Kobrit, Mudzik). Sennites: the Latin dwarf forms (Vorena, Cassum, Aurelan). The sheets have none for the Neth, so I use the Slavic-sounding human family, which the human sheet gives to cold northern peoples (Dreskaya, Khorobi). Pixies: Ikalia, Nilla.
+
+| Town | Why it is there | Kind | Particular fact | Problem or quarrel |
+|---|---|---|---|---|
+| Fyre | westernmost camp, nearest the dragon Niquous | lasting | spreads crushed black slate over a mile of glacier so that the blue-white dragon can be seen crossing it | none: the dark ice melts in summer, and three packs from the tunnels underneath move in with Fyre until autumn |
+| Hayle | the stone serpent's open mouth, western way into Pyoa Noi | short | air moves in and out of the hollow body like breath, and meat is dried in it between the teeth | none |
+| Thawlyv | in the serpent's side, twenty miles from the mouth | problem | - | frost has split a block as big as a hut off the serpent. Outsiders offer two hundred iron picks for it. One pack leader, whose people lost their ice tunnels, wants the picks to cut rooms; another says fallen stone is still the god and must be hauled inside |
+| Shalyre | head of a long fjord, where a glacier meets the sea | lasting | Wydlings lay their dead in the ice near Serafyn, and about two centuries later the glacier brings them out here, where their descendants meet them and give them to the sea | none: they disagree about what to do with bodies that no pack claims |
+| Serafyn | high on the glacier, where tunnel readers judge which passages are safe | lasting | a reader marks how long a tunnel will stand, and has to sleep in it alone for the last three nights of that time | none: the readers have grown cautious, and packs complain of good tunnels closed |
+| Why | sheltered inlet | problem | - | the sea has frozen behind a hundred narwhals, which share one shrinking breathing hole. Why wants to kill them all for two winters' meat; hunters from Evowyr want to cut a line of holes to open water, because they live off that herd every summer; the blood or the noise may bring Niquous |
+| Evowyr | easternmost camp, near the open coast; summer narwhal hunt | short | there is no wood, so doorposts, ladders and sled poles are narwhal tusk | none |
+| Onwin | stream on the Water leyline, so it never freezes | short | the open water makes a freezing fog, and people hum a tune of their own as they walk so as not to collide | none |
+| Yidlin | stream below the Gwyndolsong Mountains, on the pale (Air) leyline | lasting | the wind there carries the Neth dead so clearly that they give advice nobody asked for; couples court indoors with the shutters closed | none: people move away to make up their own minds, and the old call it desertion |
+| Enwin | head of a stream, nearest Neth town to the City of Stars | short | tribes too poor to buy a Velthari moon table buy one together; it is read aloud at midwinter and learned by heart | none |
+| Yick | head of a stream in the last hills of the Melrin Mountains | short (hard season, animals) | in the thaw the mosquitoes drive the caribou into any smoke they can find, so Yick burns wet moss on the slope above town and shoots a year's meat beside the fires | none |
+| Tyunsikaa | head of a frozen bay on the open steppe; Neth seal hunters | problem | - | an Ikriel has walked in openly with her small daughter, who is an ordinary pixie, and asks the town to raise her. One hunter lost his brother to an Ikriel and wants the mother killed; the woman who has taken the child in wants to let her visit; the elder wants the child and never the mother; the child wants her mother |
+| Sennos (city) | in Ennros Lake, which the Sennites cannot leave because of the stone called the Promise of Mythras | problem, with sections | everyone gives years of life to the lake power Orghul to go on breathing water, and the city keeps the account; the lake's Rusalka eat humans, so visitors cross only in boats that Sennites tow | a dealer on the shore has enough diamond for the sword that would break the enchantment. Those who left would no longer need Orghul's gift or pay for it, and the people who stayed could not make up the years. The young want to buy, the keeper of the account wants to refuse, and the Neth on the shore, who carry all the city's trade, would lose their living |
+
+Short 5, lasting 4, problem 3, and the city.
