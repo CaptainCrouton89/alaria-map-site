@@ -1,0 +1,26 @@
+# Plan for chaal-nazzerox
+- charmin-bay (47 words): Lekia-Mataojo sea route; since the blockade of Lekia, festival wine piles up in Mataojo
+- fields-of-winter (53 words): ash from the Smokey Hills lies on the grass like snow; grain carts crossed here
+- whisper-river (54 words): in Troyt Loofos it is heard from the wrong side, so nobody can find it by ear
+- sothills (47 words): flocks are walked sixty miles and shorn beside the market at Lomas Radiales
+- evridya (47 words): cut banks show several clays; Alejendrina's potters dig there
+- skyloft-castle (163 words): half built to giant scale, so expeditions bring ladders; guides stop at the head of the lower stairs
+- sobrevire (49 words): neither state's judges will try a crime from the middle, since that would claim the land
+- sopona-fia (54 words): outsiders' boats stop moving, so San Isidrio's inns serve fish carted from Sopona Strempele
+- berrisund (44 words): raided barges go down in groups of six or more, with an empty one in front
+- blackfin-bay (63 words): its head is silted up, which is why the empire builds its warships at Pyaal Faras
+- cowardly-mountains (144 words): weak stone slides and closes canyons, so the Old Terrenians never settle a valley with one way out
+- housan (46 words): grain from Iagyax; villages deliver quotas a day early so that collectors do not stay
+- matorkey-rive (62 words): boatmen do not land where Spiritwood reaches the bank, because its trees drop branches
+- melkron-river (156 words): course and towns; two living steersmen per barge through the Mournful Wood, waking each other
+- moshavril (52 words): birds sing along it, unlike the rest of the forest; it leads the lost down to the Eagerli
+- palacine (51 words): every line of eel traps has a gap left in it for the hags
+- rojek (46 words): forge ash blackens it below Sklevyurn, so villages there drink from wells
+- segos-river (60 words): carts go along it to Sharyakax, then barges; the banks shift, so steersmen sound it all the way
+- sk-tella (52 words): its two pools hold water in dry weather and draw antelope
+- tilswyurn-hills (58 words): the only high ground nearby; people walking from the Tasah Evikktus to M'Svyla steer by them
+- toffertine (56 words): villagers at the mouth sell pitch to the shipyards and tell the hags when a ship is nearly finished
+- tozzelak-river (59 words): Xynoth's levees from his living days, mended by dead laborers; food for the capital behind them
+- xiavekr-n (53 words): the Ix'Lorett search its gravel for mosaic stones
+- xia-lake (50 words): shallow and warm; Ix'Lorett who are regrowing a limb sit in it
+- eagerli-river (53 words): settlements near the mouth fish only the last few miles, where the banks are open grass
