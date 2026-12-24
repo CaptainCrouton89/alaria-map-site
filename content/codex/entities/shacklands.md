@@ -57,7 +57,7 @@ Some of the silver Gorath spends is borrowed. Belmonte, who keeps the oldest ban
 
 ### The Moon Wilds and the Moon Road
 
-The Moon Wilds lie west of the Poison Hills, across the Myublin River. They are the home of the Vexlings, the apex predators of that jungle. Three legions went in to conquer the Wilds and came back broken. Gorath now guards the line of the Myublin and has given up the ground beyond it.
+The Moon Wilds lie west of the Poison Hills, on both sides of the Myublin River. They are the home of the Vexlings, the apex predators of that jungle. Three legions went in to conquer the Wilds and came back broken. Gorath now guards the line of the Myublin and has given up the ground beyond it.
 
 Vexlings do not chase runaways, and Gorath will not follow anyone into their territory. This makes the most dangerous jungle on the continent the safest way out of the Shacklands. An escape network called the Moon Road has been taking Drasnians through it for decades. Gorath cannot close the route without going back into the Wilds.
 

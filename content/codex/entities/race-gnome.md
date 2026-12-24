@@ -32,7 +32,7 @@ Gnomes make use of the command in everyday life. When a tattooist inks a sleeve 
 - **Foxborne** (Noble Gnome) — Chivalric fox-riding gnomes of Cherry Blossom Valley, built around courtly traditions and honor above all else. See [[race-gnome-foxborne]].
 - **Bloodlings** (Vampire Gnome) — Pale vampiric gnomes of the Chimean Blood Mountains, obsessed with ancestral bloodline purity traced back thousands of years. See [[race-gnome-bloodlings]].
 - **Neka** (Wild Gnomes) — Dark-skinned jungle gnomes of the Nekanzi, masters of fire magic and oral tradition who chose survival over comfort. See [[race-gnome-neka]].
-- **Ohblex** (Gem Gnomes) — Crystalline gnomes of the Gemstone Peaks who say they were born from gems. They live on jewels, scheme against rival families, and alone know how to make the world's most precise clockwork. See [[race-gnome-ohblex]].
+- **Ohblex** (Gem Gnomes) — Crystalline gnomes born from the gems of the Gemstone Peaks. They live on jewels, scheme against rival families, and alone know how to make the world's most precise clockwork. See [[race-gnome-ohblex]].
 - **Techgnomes** (Lost Gnome) — The few survivors of a lost civilization of gnomish engineers. Their greatest invention, the mechwurm, destroyed the cities it was meant to guard. See [[race-gnome-techgnomes]].
 - **Qipi** (Sinkhole Gnome) — The smallest gnomes, green-skinned and huge-eyed. They speak in clicks that carry between the levels of their sinkhole cities in Tyberoskos. See [[race-gnome-qipi]].
 - **Qovryx** (Prophet Gnome) — Rare, alabaster-skinned oracles who can read the future when the unfinished command surfaces in their flesh. People hunt them because their magic can kill bystanders by accident. See [[race-gnome-whiteling]].
