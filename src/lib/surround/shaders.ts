@@ -5,12 +5,8 @@ export const SKY_VERTEX = `#version 300 es
 in vec2 corner;
 void main() { gl_Position = vec4(corner, 0.0, 1.0); }`;
 
-/**
- * Paints everything outside the world, and only the light and the night inside it. Output is
- * premultiplied and no channel may exceed alpha: colour-managed displays drop the excess, which
- * shows as a hard line where alpha reaches zero.
- */
-export const SKY_FRAGMENT = `#version 300 es
+/** The inputs, noise, moons and parchment border that every sky shader shares. */
+export const SKY_SHARED = `#version 300 es
 precision highp float;
 precision highp int;
 const float BORDER_PARTS = ${BORDER_PARTS.toFixed(1)};
@@ -32,6 +28,7 @@ uniform vec4 lost;        // the broken moon: x, y, radius in CSS pixels, and 1 
 uniform vec4 shards[${SHARDS}];  // the crack, in straight pieces: both ends in CSS pixels
 uniform vec2 widths[${SHARDS}];  // half the crack's width at those ends
 uniform vec4 rift;        // where the crack meets the edge of the fitted window, its length, and how clearly it shows
+uniform float measured;   // 1 where the border carries a scale in miles
 uniform float closer;     // how much larger the map is than when it is fitted
 uniform float rim;        // how far the glow has spread from the crack around the window's edge, 0 to 1
 out vec4 color;
@@ -264,14 +261,20 @@ vec4 parchment(vec2 w, vec2 past, out float beyond) {
   float pen = max(0.022, 0.9 * soft);
   float block = mod(miles + CHECK_MILES * 0.5, CHECK_MILES * 2.0);
   float ink = stripe(v, 0.0, pen * 1.5, soft);
-  ink = max(ink, ends * stripe(v, 0.0, bar, soft) * stripe(block, 0.0, CHECK_MILES, 1.0 / mile));
+  ink = max(ink, measured * ends * stripe(v, 0.0, bar, soft) * stripe(block, 0.0, CHECK_MILES, 1.0 / mile));
   ink = max(ink, stripe(v, bar, bar + pen, soft));
   ink = max(ink, 0.55 * smoothstep(14.0, 24.0, border) * stripe(v, 0.80, 0.80 + pen * 0.7, soft));
   ink *= 0.90 + 0.25 * layers(p + 17.0, 3.0, pixel);
   c = mix(c, vec3(0.135, 0.075, 0.040), clamp(ink, 0.0, 0.96));
   return vec4(c, cover);
-}
+}`;
 
+/**
+ * Paints everything outside the world, and only the light and the night inside it. Output is
+ * premultiplied and no channel may exceed alpha: colour-managed displays drop the excess, which
+ * shows as a hard line where alpha reaches zero.
+ */
+export const SKY_FRAGMENT = `${SKY_SHARED}
 void main() {
   vec2 px = vec2(gl_FragCoord.x, view.y * ratio - gl_FragCoord.y) / ratio;
   vec2 w = (px - world.xy) / world.z;
