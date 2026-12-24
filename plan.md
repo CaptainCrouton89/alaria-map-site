@@ -1,0 +1,23 @@
+# Plan: chaal-north-aal-salma (11 pages: three cities and two towns of Chaal Nazzerox, six towns of Aal Salma)
+
+Painted symbols: Eyovlix, Gorvul Mkayin and Sklevyurn have the city square. Eyovlix and Sklevyurn are typed as towns and will become cities. Zornos, Myavis Kaalthox, Aal Attar, Aal Bida, Birkah and Mawara have the triangle. Damad and Rass have the dot.
+
+Name: Sklvyurn becomes Sklevyurn, as painted.
+
+Region: Myavis Kaalthox is on the northwestern side of the Crystal Mountains, on the river that runs down to Zornos, with trails to Zornos and Melthrayn. No national border line is drawn there, but the ridge separates it from M'Svyla, so I would set it within Chaal Nazzerox (1410). None of the 11 is then in M'Svyla.
+
+| Town | Why it is there | Kind | Particular fact | Problem |
+|---|---|---|---|---|
+| Eyovlix (city) | upper Melkron, where loaded barges stop below the eastern mountains; forward base for the mountain campaigns | problem | between campaigns the dead stand in ranks on the city's barley land, and farmers sow the strips between the rows | the general wants to march before the snow, straight through a crop that is not ripe. The agent owes that grain and wants the dead led out by the cart road, which costs four days. The farmers want the delay for the sake of the people holding the passes |
+| Gorvul Mkayin (city) | east shore of Deadman's Lake, where the Melkron leaves it; captives and tribute from the north are sorted there | lasting | living officials who serve there for twenty years without a fault are promised burial in the lake, where the dead stay dead | the promise makes them the hardest officials in the empire to bribe, and it does not cover their families |
+| Sklevyurn (city) | the Rojek and the river from Myavis Kaalthox meet; armies gather there and slave smithies arm them | lasting | the dead dry out and shrink, so old soldiers must have their armor taken in; a corpse told to lift its arms keeps them up until it is told to lower them | the smiths set the pace of the armies; no crisis |
+| Zornos | landing on the river, at the end of the forest trail; tribute from the villages is collected there | lasting | before each collection the villages trade quota goods with one another in the yard: one short of cheese buys it from one with stone to spare | a village seen to have a surplus gets a higher quota, so each hides behind another's name |
+| Myavis Kaalthox | in the foothills where the river comes out of the mountains, beside the Frowning Forest | short | forest timber grows in curves, which suits wheel rims and the arms of siege engines; the coffins come back empty and the scratches inside are planed out | none |
+| Aal Attar | coast road and stream mouth, where two shipping lanes meet, 16 miles from Zamrat Aqabah | problem | a rich family of the capital pays the town's eleven ships to lie at anchor, ready to carry it away if war comes | the contract is up for renewal. The headwoman wants deck room for townspeople written in, the steward says there is none to spare, and the captains, whose own families would sail, want to sign |
+| Aal Bida | northern end of the coast road and the shipping lane, nearest the troll hills; many trollkin | lasting | silence never counts as consent, because trollkin think quickly and speak slowly; an offer stays open until the other side has finished answering | merchants from the capital hate the wait and come anyway, because a bargain made here is seldom disputed |
+| Birkah | coast road, stream mouth, shifting sandbars | short | the School of Charts tests its apprentices by having them chart this one harbor; the inn is papered with the failures | none |
+| Mawara | in Hiska Wessa, where the road from the north meets the river | problem | in an invasion the villages hide at camps in the forest, whose paths have never been drawn | the School of Charts has sent a surveyor to map the paths for the soldiers that some families want to hire. The elder will not have it, because the School sells maps. A boatman who lost relatives in the forest wants it drawn |
+| Damad | river, last bend of the forest, a day above the capital | short | market gardens; sound carries on the river, so couples say their vows in a boat in midstream and both banks are witnesses | none |
+| Rass | the road from Zamrat Aqabah enters the forest here | short | papers get lost in Zamrat Aqabah, and the scriveners of Rass write sworn replacements before the goods go on to the capital | none |
+
+Kinds: 4 short, 4 lasting, 3 problems. Zornos and Myavis Kaalthox depend on each other through the river trail; Rass on Zamrat Aqabah; Birkah and Mawara on the School of Charts.
