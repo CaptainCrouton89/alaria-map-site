@@ -2,7 +2,7 @@
 id: "creature-loftcap"
 name: "Loftcap"
 entityType: creature
-blurb: "A near-weightless spore-sac fungus the wind tumbles across whole countries, coughing stinging spores at whatever crowds it and fruiting wherever it finally lands."
+blurb: "A near-weightless fungus that the wind tumbles across whole countries. It coughs stinging spores at anything that crowds it and fruits wherever it lands."
 tags: ["creature", "fungal", "air", "migratory", "skirmisher"]
 weight: footnote
 atmosphere: nature
@@ -15,15 +15,17 @@ review:
   aiWritten: false
   action: keep
 ---
-A loftcap is a fungus light enough that the wind owns it, a pale gas-filled sac the size of a man's head that drifts and bounces across open country until the air goes still and drops it somewhere new to fruit. It grows nowhere on purpose. Wherever the last breeze set it down is where it lives, and the next breeze will move it again, so a single loftcap may cross a steppe, a salt-flat, and a mountain meadow in one windy season and never put down in any of them for long.
+A loftcap is a fungus that travels on the wind. It is a pale, gas-filled sac the size of a man's head, light enough to drift and bounce across open country until the air goes still. It fruits wherever it comes down, and the next breeze picks it up again. In one windy season a single loftcap may cross a steppe, a salt-flat, and a mountain meadow without staying long in any of them.
 
-A loftcap that is left alone is nearly harmless, a tumbling curiosity that herders' children chase. Crowd it, or try to pin it, and it coughs: a puff of stinging spores into the face of whatever has come too close, enough to set a grown man streaming and doubled over and a horse shying, and in that moment of coughing the loftcap bounces clear on the same wind that brought it and is twenty feet off before its victim can see straight. Its whole defense is harassment and escape. A struck one bursts in a last small cloud of spores and is gone, leaving nothing worth the burning — which is the surest way to be rid of one, since fire takes the dry sac whole and stops the cough before it starts. The danger is never the single drifter. It is the still hollow where a windy day has piled a dozen of them against a fence-line, all of them coughing at once when the stock blunders in.
+A loftcap that is left alone is nearly harmless, and herders' children chase it for fun. If something crowds it or tries to pin it down, it coughs a puff of stinging spores into the attacker's face. The spores leave a grown man doubled over with his eyes streaming, and they make a horse shy. While its victim is still coughing, the loftcap bounces away on the wind and is twenty feet off before he can see straight.
+
+A loftcap that is struck down bursts in one last small cloud of spores and leaves nothing useful behind. Fire is the surest way to be rid of one, because the dry sac burns up whole before it can cough or burst. One loftcap is a nuisance. The real danger is a sheltered hollow where a windy day has piled a dozen of them against a fence-line, because they all cough at once when the stock blunders in.
 
 ### Hooks
 
-*The choked waterhole.* A run of windy days has packed loftcaps into the one sheltered hollow on a dry stretch of range, and the waterhole at the bottom of it is now ringed with coughing fungus that turns the stock back thirsty. Clearing it is easy with fire and a still morning — but the wind that piled them there is the same wind that will pile more, and the herders want to know whether something upwind is shedding them by the score.
+*The choked waterhole.* A run of windy days has packed loftcaps into the one sheltered hollow on a dry stretch of range. They now ring the waterhole at the bottom, and their coughing turns the stock back thirsty. Fire and a still morning will clear them easily, but the same wind will bring more. The herders want to know whether something upwind is shedding them by the score.
 
-*Carried indoors.* A loftcap blew through an open shutter and grounded in the rafters of a crowded waystation common-room, and no one wants to be the one to knock down a thing that coughs poison over a full room. Whoever gets it out without setting off the burst — or simply burns it in place and risks the rest of the rafters — earns a night's free lodging and the gratitude of a great many people who would rather not have spent the night coughing.
+*Carried indoors.* A loftcap blew through an open shutter and came to rest in the rafters of a crowded waystation common-room. Nobody wants to knock it down, because it would burst over a full room. Someone could burn it where it sits, at the risk of setting the rafters alight. Whoever gets rid of it without setting off the burst earns a night's free lodging and the gratitude of everyone sleeping there.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
