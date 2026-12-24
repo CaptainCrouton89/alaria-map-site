@@ -22,7 +22,7 @@ visits:
   - person-norrun-tessekan
 ---
 
-Copy out the cards and give the players everything except the boxes marked for the GM. [Before the first evening](/adventures/the-moon-road/opening) explains how a player speaks for an escapee.
+Copy out the cards, and give each player only the card of the person he or she speaks for. Keep Norrun's card, the boxes marked for the GM and the table of where everyone is. [Before the first evening](/adventures/the-moon-road/opening) explains how a player speaks for an escapee.
 
 ## The first nine
 
@@ -104,7 +104,7 @@ The village of Tovekum is named for his great-uncle Ottum, called Tovek, who van
 
 - **Skill:** Singer and net-weaver. She can calm a frightened group, and she can make rope, nets and slings out of almost anything.
 - **Wants:** To reach her brother in the free city of [[3278|Yava]].
-- **Will not:** Spend her life in a hidden village.
+- **Will not:** Spend the rest of her life in hiding.
 - **In a vote:** She votes against anything that cannot be undone.
 - **How she talks:** Lightly, even when she means it.
 
@@ -121,7 +121,7 @@ The village of Tovekum is named for his great-uncle Ottum, called Tovek, who van
 ```gm
 Norrun told Corin about the escape. Corin had promised to free Sibba in return for a report of any runaways. Norrun expected the group to be stopped at the gate and sent back unhurt, and he went along because refusing would have given him away.
 
-He is ashamed, and he still hopes. He asks every stranger about Sibba. He gives other people his share of the food. If someone is kind to him when he is alone, he comes close to confessing, and a second kindness brings it out. Accused in front of the group, he denies it, and then he sits apart where anyone can reach him.
+He is ashamed, and he still hopes. He asks every stranger about a tall girl who hums, and nobody hears him say her name before evening 2. He gives other people his share of the food. If someone is kind to him when he is alone, he comes close to confessing, and a second kindness brings it out. Accused in front of the group, he denies it, and then he sits apart where anyone can reach him.
 
 The group decides what happens to him. The party can speak and has no vote. He will accept whatever they decide, but he will not accept being told that Sibba is dead, and nobody knows that she is. If they send him away he goes back to Corin. If they let him stay, he offers to go on sending Corin reports, and to make them false ones.
 ```
@@ -135,7 +135,7 @@ The group decides what happens to him. The party can speak and has no vote. He w
 | 3 | The others wait in a hidden camp at Cold Landing until [[person-haldir-sennig|Haldir]] has enough people for a column |
 | 4 | The second group joins them there on days 38 and 42 |
 | 5 and 6 | They walk through the jungle with the second group and reach [[tovekum]] on day 52 |
-| 7 to 9 | At Tovekum, except those who have gone back to work for the Road. Hallum goes to [[person-sigvar-dnyhak|Sigvar]] in Wasoo with the assembly's leave, or without it |
+| 7 to 9 | At Tovekum, except those who have gone back to work for the Road. If nobody plays Hallum, he goes to [[person-sigvar-dnyhak|Sigvar]] in Wasoo with the assembly's leave, or without it |
 | 10 to 12 | Wherever their choices have put them. Each should appear at least once |
 
 If Dorrum and Haldra stayed behind on evening 1, they come over the mountains with the second group. Jorrun waits with his grandmother.

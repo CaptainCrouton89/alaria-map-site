@@ -127,9 +127,9 @@ Everything in this section is for you.
 
 | Secret | Who knows at the start | How the players can learn it |
 |---|---|---|
-| Norrun informs for Corin | Norrun, Corin, one sergeant | He asks about Sibba too often. The sergeant at the ford already knows there are nine. [[person-vorra-haldekan|Vorra]] saw him called to Corin's office twice. He confesses if he is treated kindly |
+| Norrun informs for Corin | Norrun, Corin, one sergeant | He asks every stranger about his daughter. The sergeant at the ford already knows there are nine. [[person-vorra-haldekan|Vorra]] saw him called to Corin's office twice. He confesses if he is treated kindly |
 | Sibba was shipped to Azantir | Corin. Vorra wrote the entry without knowing whose daughter it was | Vorra's memory, or Corin's manifest |
-| Renzo works for the Road | Renzo, Mireth, Pasik. [[person-helmo|Helmo]] has guessed | Mireth tells the party before evening 3, or they notice his lamp |
+| Renzo works for the Road | Renzo, Mireth. [[person-helmo|Helmo]] has guessed | Mireth tells the party before evening 3, or they notice his lamp |
 | Helmo has known about Renzo for two years | Helmo | His ledger has a dot beside each of Renzo's patrols. He said nothing because no paying customer ever complained |
 | Volso must deliver forty people | Volso, Helmo | The letter in the counting-room, or Volso says so when he makes his offer |
 | [[person-kishuntar|Kishuntar]] passes runaways through the gaps that smugglers pay for | Kishuntar, Mireth, [[person-achtomo|Achtomo]], Sigvar. [[person-tamboxal|Tamboxal]] half knows | Mireth, or the matching dates in his book |
@@ -147,12 +147,21 @@ People on the Road are supposed to know one part of the route and two contacts. 
 
 Bastiao can walk out of the jungle if someone he knows stays with him and keeps talking. This is true of him. It is not a cure for the people the Vexlings have taken, and nobody in the campaign can explain it.
 
+### When somebody is missing
+
+Two people can be captured on evening 1 and two more on evening 2, so somebody whom a later chapter expects may be in a cell, or gone. Before each evening, check the names against the Road sheet. Leave absent people out of the text you read aloud, and give an ordinary line to someone who is there. Their skills, secrets and votes do not pass to anyone else. Four absences change a scene:
+
+- **[[person-ilva-merrekan|Ilva]].** Evening 5 says who can work out the signs without her.
+- **Norrun.** If he is at Slavewatch, he tells his story at the cell door on evening 3.
+- **[[person-vorra-haldekan|Vorra]].** Without her, the false papers need a party member who can copy handwriting. If she is at Slavewatch, she can still say what she wrote about Sibba.
+- **Hallum.** Nobody takes his place, and Sigvar has one recruit fewer.
+
 ## Running the Road
 
-Keep the [Road sheet](/adventures/the-moon-road/the-road-sheet) on the table where the players can see its first page. It divides the route into seven legs, and each is open, damaged or closed. Every chapter ends by telling you which legs have changed.
+Keep the [Road sheet](/adventures/the-moon-road/the-road-sheet) beside you, and give the players a copy of the parts they have learned. The sheet says what to copy and when. It divides the route into seven legs, and each is open, damaged or closed. Every chapter ends by telling you which legs have changed.
 
 - **Open.** The group gets through, with whatever trouble the chapter describes.
-- **Damaged.** The group gets through, and the party chooses one cost: two days, twenty marks of silver, or one person hurt or captured. If they choose a person, ask who steps forward before you pick anyone.
+- **Damaged.** The group gets through, and the party chooses one cost: two days, twenty marks of silver, or one person hurt or captured. If they choose a person, ask who steps forward before you pick anyone. If they choose two days, the Road sheet says what a late group misses.
 - **Closed.** Nobody can use it. The party finds another way or repairs it.
 
 Losing people should be possible, and it should seldom be sudden. Falling behind, being captured and being hurt are all more common than death. A captured person is taken to Slavewatch and can still be reached. No single failed roll loses a group.
@@ -174,9 +183,9 @@ The players may decide to do something the chapters do not expect, such as storm
 Play evenings 1, 2, 4, 5 and 6, then 8 joined with 9, then 10, then 11 joined with 12. Leave out evenings 3 and 7, and make these changes:
 
 - **Evening 1.** While the group climbs to the pass, someone on the ridge covers and uncovers a lamp three times. It is Renzo, showing that the way is clear. Pasik knows the signal but not the man.
-- **Evening 2.** Mireth tells the party about Renzo when she asks them to go on working. If anyone was captured on evening 1, Renzo gets them to [[manual-mphdxtwk-r7c9d|Kuloo]] in time to join the second group, and it costs the party twenty marks.
+- **Evening 2.** Mireth tells the party about Renzo when she asks them to go on working. If anyone was captured on evening 1 or taken for the levy, Renzo can get two people to [[manual-mphdxtwk-r7c9d|Kuloo]] in time to join the second group. It costs the party twenty marks, and the prisoners decide which two. Kishuntar takes whatever the party owes Helmo and Sergeant Couto up to the fortress on day 17.
 - **Evening 4.** A broken crate has washed up on [[halfway-island]]. It carries the house mark the party has seen on Mireth's silver chest, and it held bolts for a siege weapon.
-- **Evening 5.** Idalina leads one of her own scouting parties onto Olivar's ground, and the party meets her there. Anyone who has seen Bastiao can notice that the two belts match. Haldir says what happens when a queen dies.
+- **Evening 5.** Idalina leads one of her own scouting parties onto Olivar's ground, and the party meets her there. Anyone who has seen Bastiao can notice that the two belts match. Haldir says what happens when a queen dies. Keep the result of the meeting for evening 11.
 - **Evenings 8 and 9.** Volso makes his offer when the party comes for Pasik, and the letter from the capital is on his desk. End the first half when the thirty-one are over the mountains, and begin the second with the news about the emperor.
 - **Evenings 11 and 12.** Stop the hunt or fail to, bring the column in, and go straight to the fire where the names are written.
 

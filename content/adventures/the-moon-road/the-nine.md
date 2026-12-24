@@ -228,7 +228,7 @@ Pasik goes no farther than Kuloo. For two nights the party leads. The path climb
 You smell the bacon first. Below you the path goes down to the water, and on the far side, exactly where it comes out again, there is a fire. Eight soldiers. Their mules are tied in a row, and one of them has a boot off and is looking at his heel. Up on the ridge, where you were told there would be a lamp, there is nothing at all. The stream is very loud. Then it drops for a moment, the way streams do, and you hear one of them say, "Nine of them. And he says one's got a cough, so listen for that."
 ```
 
-Let that sentence sit. Nobody outside the pen should know how many they are. If the players start asking each other how he knows, give them time.
+Nobody outside the pen should know how many they are. If the players start asking each other how he knows, give them time.
 
 Sergeant Couto is a tired man who is good at his job and no longer likes it. He has been told to wait here all night. His soldiers get one mark each and he keeps the rest. None of them wants to die for that. The lamp on the ridge is dark because Renzo can see their fire. He won't call people up while they are there.
 
@@ -236,7 +236,7 @@ Upstream the banks are steep and the water is fast. Downstream is a waterfall. G
 
 ### What the escapees can do
 
-This is the fifth step of the lesson. Ask the players to look at their second card and tell you what that person sees here. If the skill fits, it works, or it gives the party the best chance your rules allow.
+Ask the players to look at their second card and tell you what that person sees here. If the skill fits, it works, or it gives the party the best chance your rules allow.
 
 - **Marrun** can make a rope from the hay nets. With it, people can cross a hundred paces upstream, where the noise of the water covers them. Somebody has to swim over first with the end.
 - **[[person-ilva-merrekan|Ilva]]** has been watching their mouths and shoulders. She knows which one is asleep with his eyes open, and that nobody ever looks left.
@@ -263,10 +263,10 @@ The hired characters cannot accept this. If they start to discuss it, turn to th
 
 ### How it goes
 
-- **They get past unseen, or Couto lets them go.** Within the hour the ridge shows a light. It is covered and uncovered three times.
-- **They wait.** At dawn Couto takes his men down toward Kuloo to look for the group. The way is clear, and they reach the summit on the night of day 7. That night was not paid for. A patrol of six comes along the ridge at midnight and stays for an hour. The group lies in the wet grass until it has gone. Ask who has which blanket.
-- **They fight.** The soldiers run when two of them are down. If any soldier dies, the pass is damaged, because Slavewatch will want to know who did it.
-- **It goes badly.** The soldiers catch the slowest one or two and are satisfied with that. Ask who was at the back, and why. Those people go to Slavewatch alive.
+- **They get past unseen, or Couto lets them go.** Renzo sees them on the path above the fire, and within the hour the ridge shows a light. It is covered and uncovered three times.
+- **They wait.** At dawn Couto takes his men down toward Kuloo to look for the group. The way is clear, and they reach the summit on the night of day 7. That night was not paid for. A patrol of six comes along the ridge at midnight and stays for an hour. The group lies in the wet grass until it has gone, and then the lamp shows. Ask who has which blanket.
+- **They fight.** The soldiers run when two of them are down, and the lamp shows once they have gone. If any soldier dies, the pass is damaged, because Slavewatch will want to know who did it.
+- **It goes badly.** The soldiers catch the slowest one or two and are satisfied with that. Ask who was at the back, and why. Those people go to Slavewatch alive. The lamp shows for the others.
 
 ## The summit
 
@@ -275,6 +275,8 @@ The hired characters cannot accept this. If they start to discuss it, turn to th
 ```read-aloud
 The path stops going up. You are standing in cloud with the moon behind it, so that everything is white and nothing has an edge. There is a flat slab of rock as big as a table for twenty. On it are a cheese wrapped in leaves, half a flatbread and a blanket made of goat's wool. The ashes beside it are warm. Small footprints go away from the ashes, far apart, down the north side, with goat tracks all round them. Whoever it was, they were running. For a moment the cloud opens and you can see both ways. Behind you is the sea you came from, with the lights of the ports along it. In front of you there is forest, and no lights at all.
 ```
+
+If the group came up a night late, the ashes are cold.
 
 Nobody is waiting. The person with the goats saw the soldiers and ran, with the rest of the party's pay in her pocket. The party has done what it was hired to do, and there is nobody to hand these people to.
 
@@ -293,16 +295,14 @@ If a player says that the character would turn back, ask what the escapee says t
 |---|---|
 | **All nine on the summit in the small hours after day 6** | [Evening 2](/adventures/the-moon-road/the-north-side) begins at the flat rock, before sunrise on day 7 |
 | **One night late** | Evening 2 begins a day later. The group still reaches Wasoo by day 12, tired and with nothing left to eat |
-| **Without Dorrum, Haldra and Jorrun** | Six people cross. The three come over with the second group on evening 4 |
-| **Dorrum went back** | Eight people cross. Write his name in the last column of the Road sheet, with "went back" |
 | **One or two captured** | They are at Slavewatch, and can be reached on evening 3 |
 
 ## Changes to the Road sheet
 
-Show the players [the Road sheet](/adventures/the-moon-road/the-road-sheet) for the first time now, and fill it in together.
+Give the players their own copy of the first three legs from [the Road sheet](/adventures/the-moon-road/the-road-sheet) now, and fill it in together. The full sheet names places they have not heard of.
 
 - **People moved:** write 9 for those who set out, and write by name anyone who was left, went back or was taken.
-- **The pen** is damaged if Bento was threatened or if there was a fight in the town.
+- **The pen** is damaged if Bento was threatened or paid off, or if there was a fight in the town.
 - **The trail** is open.
 - **The pass** is damaged if the twenty marks were neither paid nor owed nor forged, or if a soldier was killed.
 - **Debts:** thirty marks to Helmo by day 20, if they owed the fee or forged the receipt, and anything they promised Couto.

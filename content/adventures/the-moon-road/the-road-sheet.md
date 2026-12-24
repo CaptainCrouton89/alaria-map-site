@@ -33,17 +33,23 @@ visits:
   - person-vorra-haldekan
 ---
 
-The first three parts of this sheet can lie on the table. Keep the day calendar and the notes on damage to yourself, because they give away what is coming.
+Keep this sheet yourself, because it names the village and says what is coming. Make the players a copy, and add to it as they learn more.
+
+- **After evening 1:** legs 1 to 3, and the first group in the count of people moved.
+- **After evening 2:** legs 4 and 5, and a sixth leg that says only "Cold Landing into the jungle".
+- **After evening 5:** the full name of the sixth leg, and the seventh. Until then, head the last count "Through the jungle" and not "Reached the village".
+
+Read out each job when the party is able to do it.
 
 ## The seven legs
 
-Every leg begins open. Write its state in pencil. In play, add the seventh leg only when the players reach it.
+Every leg begins open. Write its state in pencil.
 
 | Leg | From and to | Miles | Time with a group | State |
 |---|---|---|---|---|
 | 1. The pen | Out of [[manual-mphdxfo1-jx9ha|Paktala]] | | 1 night | Open |
 | 2. The trail | Paktala to [[manual-mphdxtwk-r7c9d|Kuloo]], up the river | 15 | 2 nights | Open |
-| 3. The pass | Kuloo over [[eykoo-pass]] to the head of the Hokong river | 69 | 3 nights up, 4 down | Open |
+| 3. The pass | Kuloo over [[eykoo-pass]] to the head of the Hokong river | 69 | 3 nights up, 3 or 4 down | Open |
 | 4. Wasoo | Down the river by canoe to [[manual-mphdwfwf-2xx6w|Wasoo]], and hiding there | 20 | 1 night | Open |
 | 5. The boat | Wasoo to [[halfway-island]], then to [[cold-landing]] | 102 | 2 nights, with a day on the island between | Open |
 | 6. The jungle | Cold Landing to Tovekum | 106 | 9 to 10 days | Open |
@@ -59,6 +65,8 @@ The miles are straight lines on the map, and the walking is longer. The whole jo
 | Damaged | The group gets through, and the party chooses one cost: two days, twenty marks, or one person hurt or captured |
 | Closed | Nobody can use it until it is repaired or another way is found |
 
+A group pays the cost of a damaged leg once, however many boats or nights it needs. Before anybody chooses two days, say which departure the group would miss. Boats leave Wasoo only on the cutter's third night, so a group that misses one waits four days for the next. The cutter, the hunters, Vasco's ship and the news about the emperor keep to their dates.
+
 ## People moved
 
 | Group | Set out | Reached Wasoo | Landed | Reached the village | Lost, stayed or turned back, by name |
@@ -70,6 +78,8 @@ The miles are straight lines on the map, and the walking is longer. The whole jo
 | Total | 120 | | | | |
 
 Write names in the last column and never only a number.
+
+Keep each person in the group that he or she set out with, even if the crossing came later. Add a row for people from outside the four groups, such as prisoners brought out of Slavewatch. They need places in the boats and food like everyone else.
 
 ## Jobs between trips
 
@@ -87,9 +97,9 @@ There are four stretches of free time, and each is long enough for one job.
 | Fetch Tavia and seven others from [[manual-mphdxasg-s6po8|Penlang]] | Days 24 to 27 | Nobody else. The eight join the second group at Kuloo on day 30 | [[person-ruvek-sollekan|Ruvek]] will build boats. Eight of the second group's twenty come from Penlang |
 | Build two more boats | Days 70 to 77. They are ready by day 92 | Ruvek, once Tavia is free, and [[person-matanu|Matanu]]'s consent | Three boats carry 36 people at once, so the sixty cross in two landings. One boat needs five |
 | Teach a second guide | Days 52 to 55 | [[person-ilva-merrekan|Ilva]] and [[person-haldir-sennig|Haldir]] | The thirty-one can walk without the party. The last column can split, or lose Haldir, and still get through |
-| Forge papers for the coast | Days 13 to 19, or 70 to 77 | [[person-vorra-haldekan|Vorra]] | The pen at Paktala is emptied on a false loading order carried by [[person-torven-vorekan|Torven]]'s dock-hands, with no fight |
-| Clear the tunnel under Slavewatch | Days 24 to 27, or 70 to 77 | [[person-renzo|Renzo]] to show the way, and ten people from [[manual-mphe05mn-qgp4i|Shlek]] | A second way over the mountains, which can be used when the pass is damaged or closed |
-| Settle Wasoo's levy, if evening 2 left it open | Days 13 to 19 | Matanu | Wasoo hides the groups. Until it is settled, someone there reports them |
+| Forge papers for the coast | Days 13 to 19, or 70 to 77 | [[person-vorra-haldekan|Vorra]], or a party member who can copy handwriting | The pen at Paktala is emptied on a false loading order carried by [[person-torven-vorekan|Torven]]'s dock-hands, with no fight |
+| Clear the tunnel under Slavewatch | Days 24 to 27, or 70 to 77 | [[person-renzo|Renzo]] to show the way, or Nelitza, whose goats stand where the cold air comes out. Ten people from [[manual-mphe05mn-qgp4i|Shlek]] | A second way over the mountains, which can be used when the pass is damaged or closed |
+| Settle Wasoo's levy, if Matanu took two people or there was a fight on evening 2 | Days 13 to 19 | Matanu | Wasoo hides the groups. Until it is settled, someone there reports them |
 | Lay in food | Days 52 to 55 | The villagers. The party helps to build a stone fish trap across the creek and dig forty small plots. [[person-achtomo|Achtomo]] takes sacks to Cold Landing on his next trips | From day 110 the village can feed 540 people instead of 450 |
 | Stop the hunters' supplies | Days 70 to 77 | [[person-mireth-aurevan|Mireth]], to press [[person-nuvia|Nuvia]] | The hunters set out short of food and with one bolt-thrower fewer. See evening 11 |
 
@@ -165,7 +175,7 @@ Day 1 is the first day of Greenreach, 3376 SD. Each quarter has 25 days, so High
 | 2. The trail | Pasik is taken, or Kuloo is searched | A new contact at Kuloo, chosen by the people who live there | From Penlang by way of [[manual-mphdztd7-abkpk|Jaska]] |
 | 3. The pass | The fee is unpaid, a patrol is killed, or [[person-kassander-volso|Volso]] is replaced by an honest officer, which closes it | Sixty marks paid through [[person-kishuntar|Kishuntar]], or a hold over Volso | The tunnel under [[3306|Slavewatch]], once it is cleared |
 | 4. Wasoo | The levy is unsettled, or Matanu is betrayed. If the village is searched, it closes | The levy settled for good, or [[person-ixchanil|Ixchanil]]'s people keep watch | A beach west of the point, where one boat can load twelve people in a night. Everyone else waits in the hills for four days |
-| 5. The boat | The cutter boards the boat, or the hull is damaged | Ruvek and three days, or a new stamped paper from Kishuntar | A Wasoo fisherman as far as Halfway Island |
+| 5. The boat | The cutter boards the boat, or the hull is damaged. If the cutter is sunk or taken, the leg is closed until day 60 | Ruvek and three days for the hull. For the paper, a new stamp from Kishuntar, or from his clerk Ochela if he has gone | A Wasoo fisherman as far as Halfway Island |
 | 6. The jungle | Blood is shed on [[person-olivar|Olivar]]'s ground, or the queen is wounded. If she dies, it closes for at least a season | Four days without a column, and the dead Vexling left where it fell | The gap in the reef, on its three days |
 | 7. The village | The assembly refuses newcomers, the food runs out, or someone who knows the place is taken alive | Food. A captured person brought back before he or she talks | The hidden camp at Cold Landing, for as long as the food there lasts |
 
