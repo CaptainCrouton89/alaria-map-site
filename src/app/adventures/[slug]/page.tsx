@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import type { AtmosphereType, CodexEntry } from '@/types/codex';
 import { atmosRgba, getAtmosphereVisual } from '@/lib/atmosphere';
 import { getAdventureBySlug } from '@/lib/adventures-data';
+import { getTagsInUse } from '@/lib/codex-data';
 import { CodexChrome } from '@/components/codex/CodexChrome';
 import { AdventureBody, AdventureInfobox, AdventureHero, AdventureSpecs, ChapterList } from '@/components/adventures';
 
@@ -34,6 +35,8 @@ export default async function AdventurePage({ params }: PageProps) {
 
   const atmosphere = (adv.atmosphere ?? 'default') as AtmosphereType;
   const visual = getAtmosphereVisual(atmosphere);
+  // A tag that no codex entry carries has no tag page to link to.
+  const linkedTags = await getTagsInUse(adv.tags ?? []);
 
   // Shape the adventure as a CodexEntry-like object so EntityHero can render it. Several codex
   // components read `entry.tags` unguarded, so it must never be undefined.
@@ -43,7 +46,7 @@ export default async function AdventurePage({ params }: PageProps) {
     category: '',
     section: '',
     entityType: 'adventure',
-    tags: adv.tags ?? [],
+    tags: linkedTags,
     content: adv.content,
     sourceFile: '',
     sourceHeader: '',
@@ -73,7 +76,7 @@ export default async function AdventurePage({ params }: PageProps) {
           <AdventureBody adventure={{ content: adv.content, scenes: adv.scenes, visitsResolved: adv.visitsResolved }} />
         </main>
         <aside className="lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:overscroll-contain">
-          <AdventureInfobox adventure={adv} visual={visual} />
+          <AdventureInfobox adventure={adv} linkedTags={linkedTags} visual={visual} />
         </aside>
       </div>
     </div>
