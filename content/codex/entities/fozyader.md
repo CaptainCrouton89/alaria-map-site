@@ -16,10 +16,18 @@ review:
   action: keep
   notes: "Fozyader: explicitly capital, NE coast where Arins meets sea. Coord [104,383] + red star confirm. capitalOf edge authored. Coherent."
 ---
-The capital of Roule sprawls along the northeastern coast where the Arins Plains meet the sea. White stone buildings with red tile roofs climb gentle hills, and the harbor is a forest of masts. This is where the Honey Lords meet, where colonial policy is made, and where Roule's wealth accumulates in counting houses and vaults.
+Fozyader is the capital of Roule. It sprawls along the northeastern coast where the Arins Plains meet the sea, with white stone buildings and red tile roofs climbing gentle hills above a harbor crowded with masts. The Honey Lords, the halflings who rule Roule and own its flower-honey trade, meet here and make the nation's colonial policy. Roule's wealth is kept in the city's counting houses and vaults.
 
-The city is beautiful in the way wealthy places often are—clean streets, manicured parks, impressive public buildings. The Parliament of Flowers convenes in a domed hall at the city's heart, though real power rests with the merchant councils that meet in private clubs nearby. Halfling society here is elaborate and status-obsessed, with subtle gradations of rank indicated by hat styles, flower pins, and seating positions at public events.
+### Parliament and the merchant councils
 
-Fozyader's darker business happens in the Harbor District and the warren of streets behind the main markets. Slave auctions occur in private courtyards. Captains can be hired for any cargo, no questions asked. The city watch is efficient but selective about what it sees.
+The wealth shows in the center of the city, where the streets are clean, the parks are manicured, and the public buildings are built to impress. The Parliament of Flowers convenes there in a domed hall. The merchant councils hold the real power, and they meet in private clubs nearby.
 
-Foreign visitors find Fozyader welcoming on the surface—good food, comfortable inns, polite conversation. But there's a coldness beneath the hospitality, a sense that outsiders are being assessed for usefulness. The halflings smile, and the smiles don't reach their eyes.
+Halfling society in Fozyader is elaborate and obsessed with status. People show their rank by the style of their hats, the flower pins they wear, and where they sit at public events. The differences between one rank and the next are subtle.
+
+### The harbor district
+
+The business Fozyader does not show its visitors is done in the Harbor District and in the warren of streets behind the main markets. Slaves are auctioned there in private courtyards, and a captain can be hired to carry any cargo without being asked what it is. The city watch is efficient, but it is selective about what it sees.
+
+### Visiting the city
+
+Foreign visitors get good food, comfortable inns, and polite conversation. Underneath the courtesy their hosts are cold. The halflings' smiles do not reach their eyes, and a visitor can sense that they are working out how useful an outsider might be to them.
