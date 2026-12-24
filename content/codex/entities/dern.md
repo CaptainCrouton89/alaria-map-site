@@ -17,9 +17,7 @@ review:
   action: keep
   notes: "Dern mountain state entry well-written. Central Widebarrow peaks between Thorum and Mez, generational siege by Lyzine. Capital Dodi confirmed. Geo consistent."
 ---
-The middle child of the Widebarrow mountain states, Dern occupies the central peaks, with Mez's nightmare warrens on its southwestern border. Thorum, the next state to the north, is about 130 miles up the range, past mountains that neither kingdom governs. A kingdom defined by siege, the grinding generational kind rather than the dramatic. The Lyzine have been coming up from below for centuries. The Dernish have been pushing them back down for just as long.
-
-For full political details, see the state entry.
+The middle child of the Widebarrow mountain states, Dern occupies the central peaks, with Mez's nightmare warrens on its southwestern border. About 130 miles of unclaimed peaks separate Dern's northeastern border from Thorum. Dern has been under siege for generations. The Lyzine have been coming up from below for centuries. The Dernish have been pushing them back down for just as long.
 
 ### Settlements
 
@@ -33,7 +31,7 @@ For full political details, see the state entry.
 
 **Central Widebarrow Range** — Less dramatic than Thorum's Steadfast peaks but more extensive. Below the surface, the mountains are honeycombed with natural caves, ancient mines, and Lyzine-carved tunnels. Deeper still, below the deepest Dernish shafts, below the Lyzine tunnels, in geological strata that have never been mapped, the Hestrube move through living granite. The Dernish know they are down there. They have long since decided to leave them to it.
 
-**Promisewood** — A forest in southern Avalon, west of Dern. Dern depends on its timber for shaft supports and barricades, and has bought it from Avalon since marriage pacts allied the two royal houses three centuries ago.
+**Promisewood** — A forest in southern Avalon, west of Dern. Dern depends on its timber for shaft supports and barricades, and has bought it from Avalon since marriage pacts sealed the alliance between the two states three centuries ago.
 
 <!-- author-notes -->
 - Dern has no border with Thorum or Shyona on the map. Foster's pass now leads into the unclaimed peaks toward the Palace of Light, and its Shyonan observers are gone.

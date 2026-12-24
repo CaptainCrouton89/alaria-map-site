@@ -30,7 +30,7 @@ Everyone wants Orangeport. No one can take it without the others objecting. The 
 
 **Shyona**: The great state to the east officially disapproves of the drug trade while profiting enormously from taxing it. Shyona maintains a permanent trade delegation in Orangeport that exists primarily to ensure their cut of every transaction. They would object strenuously to Gnotobi or Sestros taking direct control.
 
-**Sestros**: The western state has less direct interest in Orange Flake but resents being cut out of the region's most profitable trade. Sestros sponsors smuggling operations that bypass Orangeport entirely, carrying product overland to alternate markets. In the rainy season, smugglers can also take it down the Cydoris River, which reaches Droughd Sound about 35 miles west of town. They maintain agents in town to monitor the competition and occasionally sabotage rivals.
+**Sestros**: The western state has less direct interest in Orange Flake but resents being cut out of the region's most profitable trade. Sestros sponsors smuggling operations that bypass Orangeport entirely, carrying product overland to alternate markets. In the rainy season, smugglers can also take it down the Cydoris River, which reaches Droughd Sound about 35 miles west of town. Sestros keeps agents in town to monitor the competition and occasionally sabotage rivals.
 
 **Criminal Syndicates**: Where there's money, there's organized crime. Multiple syndicates operate in Orangeport, some local, some with foreign backing. They handle the services the official economy won't acknowledge: smuggling, theft, murder-for-hire, and the town's extensive prostitution trade. The syndicates have an understanding with the Harbormaster—they keep violence off the main streets, and he doesn't look too closely at their operations.
 
@@ -38,7 +38,7 @@ Everyone wants Orangeport. No one can take it without the others objecting. The 
 
 ### The Droughd Sound Tariff
 
-Ships entering or leaving Droughd Sound pay a "navigation fee" that funds Orangeport's government (and lines various pockets). The rate varies depending on cargo, flag, and how well the captain knows the right people.
+Commercial vessels entering or leaving Droughd Sound owe a "navigation fee" that funds Orangeport's government (and lines various pockets). The rate varies depending on cargo, flag, and how well the captain knows the right people.
 
 Who actually collects this tariff is a source of constant negotiation. Officially, it's the Harbormaster's office. In practice, Gnotobi's agents often waive fees for their own shipments, Shyona's delegation demands their percentage, and everyone else pays according to their leverage.
 

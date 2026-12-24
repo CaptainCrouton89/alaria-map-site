@@ -2,7 +2,7 @@
 id: "360"
 name: "Tomb of Theoron"
 entityType: ruins
-blurb: "The burial complex of King Theoron III, last ruler of the Kingdom of Theoron, lies in the Winger Mountains—one of the few locations within the…"
+blurb: "Krell workers circle the tomb of King Theoron III at the southwestern end of the Winger Mountains. They never enter it."
 coordinates: [544, 281]
 zoomLevel: 5
 tags: ["ruins", "poi", "ve", "krell"]
@@ -18,7 +18,7 @@ The Kingdom of Theoron ruled the central Krell Lands for three centuries before 
 
 King Theoron III, the kingdom's final ruler, spent the last decades of his reign constructing his tomb. He drew on the kingdom's treasury, its magical resources, and rumors say darker sources to create a burial complex unlike any in Ve. The project was still incomplete when the Krell arrived.
 
-Theoron III died during the evacuation, attempting to reach his unfinished tomb rather than fleeing west with the refugees. His body was reportedly recovered by loyalists who completed the internment according to his wishes—though how they managed this during a Krell swarm remains unexplained.
+Theoron III died during the evacuation, attempting to reach his unfinished tomb rather than fleeing west with the refugees. His body was reportedly recovered by loyalists who completed the interment according to his wishes—though how they managed this during a Krell swarm remains unexplained.
 
 ### The Complex
 
@@ -60,10 +60,10 @@ None of these theories is satisfying. The Krell don't explain themselves.
 
 The Winger Mountains are the safest region within the Krell Lands—the insects avoid the interior for unknown reasons. But reaching the Wingers requires crossing active Krell territory, and the tomb itself lies near enough to the range's edge that the patrol behavior complicates approach.
 
-Successful expeditions have typically:
+Expeditions that reached the entrance have usually taken this route:
 
 1. Traveled through Snakemarsh to avoid the Hardshell hives
-2. Approached the Wingers from the south, where Krell presence is lightest
+2. Followed the western foot of the Wingers south, then turned north toward the tomb where Krell patrols are thinnest
 3. Observed the tomb patrols from concealment to identify gaps in coverage
 4. Attempted entry during patrol transitions
 
@@ -75,7 +75,7 @@ Refugees who escaped the Kingdom of Theoron carried warnings about the tomb. The
 
 "Do not wake the king. Do not take what he took. Do not speak the name he found."
 
-What these warnings mean is unclear. The refugees refuse to elaborate, insisting that some knowledge is better lost. Whether this reflects genuine magical danger or simply cultural trauma from the Consumption, no one can say.
+What these warnings mean is unclear. The families in Garlow refuse to elaborate, insisting that some knowledge is better lost. Whether this reflects genuine magical danger or simply cultural trauma from the Consumption, no one can say.
 
 What is known: every expedition that has confirmed entry to the tomb has disappeared. No bodies recovered. No equipment found. No explanation offered.
 
