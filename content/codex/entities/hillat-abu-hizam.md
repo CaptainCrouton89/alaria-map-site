@@ -16,8 +16,10 @@ review:
   action: keep
   notes: "Coherent, on-theme, geo-consistent with map placement; no contradictions with coordinates."
 ---
-The capital of Aal Salma, an ancient port city built in concentric tiers above the cliffs of Prison Bay. Its name means "Belt-Town" in the old trade tongue—a reference to the defensive walls that ring the city like bands on a barrel, each built higher than the last as the city grew upward.
+Hillat Abu Hizam is the capital of Aal Salma, an ancient port city built in concentric tiers above the cliffs of Prison Bay. Its name means "Belt-Town" in the old trade tongue, after the defensive walls that ring the city like bands on a barrel. The city grew upward, and each new wall was built higher than the last.
 
-The lowest tier holds the harbor, shipyards, and warehouses. Middle tiers contain markets, guild halls, and the famous School of Charts—a cartographic academy whose maps command premium prices across Aboyinzu. The highest tier belongs to the old merchant families, whose compounds look down on everything below.
+The lowest tier holds the harbor, shipyards, and warehouses. The middle tiers hold the markets, the guild halls, and the School of Charts, a famous cartographic academy whose maps sell at premium prices across Aboyinzu. The old merchant families live on the highest tier, in compounds that overlook the rest of the city.
 
-Hillat Abu Hizam has never been conquered. Its walls are strong, its harbor defensible, and its rulers have always been willing to pay tribute rather than fight—then outlast their would-be conquerors through patience and commerce. The current crisis in Poum Titch worries them. Wars are bad for trade, and desperate neighbors make dangerous ones.
+Hillat Abu Hizam has never been conquered. Its walls are strong and its harbor is easy to defend, but its rulers have always been willing to pay tribute to avoid a fight. They then keep trading and wait until the power demanding the tribute declines.
+
+The civil war in neighboring Poum Titch worries them. War is bad for trade, and they fear what a desperate neighbor might do. Both sides have sent envoys asking for support, and the old families are debating whether to give any.
