@@ -2,7 +2,7 @@
 id: "4437"
 name: "Samandoken"
 entityType: town
-blurb: "The western port of Samandoken faces the Inside Passage and serves as Roule's administrative center for Nylos."
+blurb: "A port on Roule's west coast where the Roulean government administers the subjugated island of Nylos and tries its resistance fighters."
 coordinates: [90.89, 391.84]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L745"]
@@ -14,8 +14,11 @@ review:
   action: keep
   notes: "Samandoken: western port facing Inside Passage, admin center for Nylos (the subjugated S island). Coord [91,392] SW faces passage. Consistent. Note: prose 'Nylos' likely == map label 'Naijos' island."
 ---
-The western port of Samandoken faces the Inside Passage and serves as Roule's administrative center for Nylos. Government officials, tax collectors, and military officers rotate through here before deployment to the subjugated islands. The city has a transient quality—people are always coming or going, and long-term residents are outnumbered by those passing through.
+Samandoken is a port at the head of a narrow inlet on Roule's west coast, and the Roulean government administers the subjugated island of Nylos from here. Nylos lies to the south, on the far side of the Inside Passage. The road from Samandoken runs south through Gundukhasi to Varhal, where ships cross to the island. Government officials, tax collectors, and military officers all spend time in Samandoken before they are posted to the subjugated islands, and at any given time the people passing through outnumber the long-term residents.
 
-Samandoken is where Nylos resistance fighters are tried and sentenced. The courthouse is the city's largest building, deliberately imposing. Executions happen in the public square. The message to any Nylosi who might be watching is clear.
+Captured Nylos resistance fighters are tried and sentenced in Samandoken. The courthouse is the largest building in town, built that size to intimidate. Executions are held in the public square as a warning to any Nylosi who might be watching.
 
-Despite its grim official function, Samandoken has a lively merchant quarter. Goods from Nylos—fish, pearls, worked coral—flow through here on their way to Roulean markets. The prices are set in Samandoken, and Nylosi sellers have no leverage to negotiate.
+The town also has a lively merchant quarter. Fish, pearls, and worked coral from Nylos are sold here on their way to Roulean markets. The prices are set in Samandoken, and the Nylosi sellers have no leverage to negotiate.
+
+<!-- author-notes -->
+- Location corrected from the painted map. The page used to say the port faces the Inside Passage. The map puts Samandoken at the head of an inlet that opens north on the west coast, with the Inside Passage on the other side of the peninsula to the south. The painted road runs Samandoken, Gundukhasi, Varhal, and the painted sea lane to Nylos leaves from Varhal.
