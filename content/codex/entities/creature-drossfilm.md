@@ -2,7 +2,7 @@
 id: "creature-drossfilm"
 name: "Drossfilm"
 entityType: creature
-blurb: "Cooled forge-runoff gone faintly alive, pooling upward as inert slag until a bare hand wakes its burning cling."
+blurb: "Thin living film of old forge-runoff that passes for dead slag on the rock overhead, then clings and burns when touched."
 tags: ["creature", "ooze", "astral", "celestial-forges", "lurker", "footnote"]
 weight: footnote
 atmosphere: dangerous
@@ -15,7 +15,9 @@ review:
   aiWritten: false
   action: keep
 ---
-A Drossfilm is a thin living skim of the dross that ran off the Vyko forges, a slick of cooled forge-runoff gone faintly alive, that pools in the high pockets and seams of the smithy-shelves — upward, against the rock, the way everything of the underside gathers against the drop instead of away from it. It lies still and dull and reads as exactly what it mostly is: a crust of spent slag not worth a second look. Brush it and it wakes, clinging to the hand or boot that touched it and biting in with the forge-heat still banked in its film. In the dead forges, the great walking threats share the room with floors and ceilings that in places are quietly waiting to be touched. Unlike a slagmote, it does not graze the slag; unlike a Hangslick, it dissolves no anchor-stone — it is the spent skim itself, waiting to cling. A drift of Clinkerswabs sweeps the loose film off the worked floors and over the edge, which is why a forge-shelf that the swabs have abandoned is the one where the Drossfilm has had time to spread — and a careful salvager reads an unswept pocket as a pocket to keep his bare hands out of.
+A Drossfilm is a thin, faintly living film of dross, the waste that ran off the star-forges of the Vyko and cooled. It is found in those abandoned smithies, on the underside of the astral islands. Like most things that live there, it gathers upward against the rock, so it pools in the high pockets and seams of the smithy-shelves. While it lies still it looks like a dull crust of spent slag. When a hand or boot brushes it, it wakes, clings to whatever touched it, and burns with the forge-heat still held in the film. Salvagers in the dead forges have larger creatures to watch for, and while they do, a patch of floor or ceiling beside them may be a Drossfilm.
+
+Clinkerswabs, the constructs that still sweep the forge floors, push loose film over the edge of the shelf along with the other debris. Where the Clinkerswabs have abandoned a shelf, the Drossfilm has had time to spread. A careful salvager checks whether a pocket has been swept and keeps bare hands out of any that has not.
 
 <!-- author-notes -->
 GM answer / lever (footnote, no mystery to resolve): the live lever is the camouflage read — a Drossfilm is indistinguishable from inert spent slag until brushed, so it punishes the reflexive grab/lean in the cluttered forges; and the tell is ecological — where Clinkerswabs (#4) still sweep, the film is cleared, so an UNSWEPT pocket is the dangerous one. A GM hands players the unswept-pocket tell and lets the careless learn it the hard way. No residue section (footnote weight forbids it; a killed Drossfilm just goes cold and inert — back to being the slag it imitates). No Hooks (footnote register, like slagmote/grippet). Resolution beat = none.
@@ -33,3 +35,5 @@ EDGE (one; one-direction, reverse computes): cosmology/attunedTo → magic-fire 
 NAME: "Drossfilm" — dross (forge scum / spent runoff; fresh forge vocabulary, 0 prior creature use) + film (a thin skim). Compound head -film, FRESH (0 corpus uses), ledger-appended; grep-clean (drossfilm = 0). Not a reserved/at-2 head.
 
 ROLE/STAT: role lurker (camouflaged as inert slag; ambush cling-and-burn on contact; Stick adhere). CR1, PB+2, Medium ooze. SRD analog: a low-CR ooze chassis (gray ooze-scaled) reflavored to a fire-attuned camouflaged forge-film. Statlint --strict computed by hand, target ok:true / 0 warnings.
+
+PROSE REWRITE: the public contrast with the slagmote and the Hangslick was cut because the page now describes the Drossfilm only by what it does. The DEDUP section above keeps the distinction: it does not graze slag and it dissolves no anchor-stone.
