@@ -8,24 +8,24 @@ zoomLevel: 5
 tags: ["sea", "geography"]
 sources: ["all_sections_formatted/Upoceax.md#L743"]
 ---
-The body of water between the Eskiloko coast, the Tyvern Isles, and the Isle of the Night. Named for the countless small islands, rocks, and reefs scattered across its surface, Scatter Sound is a maze of hazards and hiding places that rewards local knowledge and punishes overconfidence.
+Scatter Sound is the body of water between the Eskiloko coast, the Tyvern Isles, and the Isle of the Night. It is named for the countless small islands, rocks, and reefs scattered across its surface. They wreck ships whose crews don't know the water, and they give smugglers plenty of places to hide.
 
-The sound isn't deep — much of it can be waded at low tide if you know where to step. This makes it navigable for small craft but treacherous for larger vessels, whose keels find the bottom unexpectedly. The scattered islands break up waves and currents, creating calm patches next to sudden turbulence.
+The sound is shallow, and much of it can be waded at low tide by someone who knows where to step. Small craft cross it easily enough. Larger vessels are in danger of running their keels onto the bottom without warning. The islands also break up the waves and currents, so a boat can pass from a calm patch straight into rough water.
 
-#### The Gloomterror Approach
+#### The Gloomterror approach
 
-The western reaches of Scatter Sound border the Isle of the Night, where the Gloomterror Forest's unnatural darkness bleeds into the water. Sailors report that the boundary isn't sharp — you don't sail from normal water into supernatural shadow. Instead, the light dims gradually, colors fade, and by the time you realize something is wrong, you're deeper in than you meant to go.
+The western reaches of Scatter Sound border the Isle of the Night, where the unnatural darkness of the Gloomterror Forest spreads out over the water. Sailors report that it has no sharp edge. The light dims gradually and colors fade, and most crews are deeper in than they meant to go by the time they notice anything wrong.
 
-The islands nearest the Isle of the Night are avoided. They sit in permanent twilight even at noon, and the things that wash up on their shores aren't always identifiable. Fishermen who work the western sound learn exactly how far they can go — and they don't go farther.
+Sailors avoid the islands nearest the Isle of the Night. These sit in permanent twilight even at noon, and some of the things that wash up on their shores can't be identified. Fishermen who work the western sound learn exactly how far they can go, and they turn back there.
 
 #### Navigation
 
-Working Scatter Sound requires either intimate local knowledge or a willingness to move slowly and sound constantly. The channels between islands shift with storms and seasons; what was passable last month may ground you today. Both Tuktuk and Eskiloko pilots know the sound's moods, and hiring one is the only safe way for outsiders to traverse it.
+The channels between the islands shift with storms and seasons, and one that was passable last month may ground a boat today. A crew without close local knowledge has to move slowly and measure the depth constantly. Both Tuktuk and Eskiloko pilots know the sound well, and hiring one is the only safe way for outsiders to cross it.
 
-The alternative is going around — south through Winzy Strait or north past the Tyvern Isles. Most merchant traffic takes these longer routes rather than risk the sound's hazards. Only locals, smugglers, and the desperate thread their way through the scattered islands.
+The alternative is to go around, either south through Winzy Strait or north past the Tyvern Isles. Both routes are longer, but most merchant ships take one of them to avoid the sound's hazards. The boats that do thread their way between the islands belong to locals, smugglers, and people desperate enough to take the risk.
 
 #### Tensions
 
-Scatter Sound is contested water in the sense that everyone uses it and no one controls it. The Tuktuk consider it part of their ancestral territory. The Kappa consider it part of their operational area. Neither group has the ability or desire to enforce exclusive control, so both tolerate the other's presence while maintaining the option to cause problems if needed.
+Everyone uses Scatter Sound and no one controls it. The Tuktuk of the Tyvern Isles consider it part of their ancestral territory. The Kappa, the crime lords who run Moigos to the south, consider it part of the area where they operate. Neither group has the strength or the desire to shut the other out, so each tolerates the other and stays ready to make trouble if it needs to.
 
-The result is a working peace punctuated by incidents. A Tuktuk fishing boat cuts the nets of an Eskiloko competitor. A smuggler cache is raided by persons unknown. A meeting on a neutral island ends in violence. These events rarely escalate — everyone benefits too much from the sound's usefulness to let any single dispute poison the whole arrangement — but the potential for escalation keeps everyone careful.
+The peace mostly holds, with occasional incidents. A Tuktuk fishing boat cuts the nets of an Eskiloko competitor. Persons unknown raid a smuggler cache. A meeting on a neutral island ends in violence. These disputes rarely escalate, because everyone benefits too much from using the sound to let one quarrel close it. Any of them still could, and people on all sides are careful for that reason.

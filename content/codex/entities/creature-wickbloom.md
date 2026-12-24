@@ -2,7 +2,7 @@
 id: "creature-wickbloom"
 name: "Wickbloom"
 entityType: creature
-blurb: "A colony of cold-glowing cave fungus whose light is bait — the only glow in the dead-dark deep, drawing fungivores in to be cropped and eaten."
+blurb: "A colony of cave fungus that glows blue-green without heat. In the deepest passages it is often the only light, and it draws in the animals that eat it and spread its spores."
 tags: ["creature", "fungal", "cave", "prey"]
 weight: footnote
 atmosphere: nature
@@ -15,7 +15,9 @@ review:
   aiWritten: false
   action: keep
 ---
-A wickbloom is a colony of cold-glowing fungus that fruits on the bone-litter and bat-fall of the deepest cave passages, the bottom rung of a lightless food web. It throws a steady blue-green light with no heat in it, and in the deep reaches of the Caves of Nykthos — where a shaper's conjured light comes apart in the dead air and a carried flame is the only fire that holds — a wickbloom is frequently the only glow a party finds, which is exactly its trick: the light is bait, drawing the blind fungivores and the white cave-mantises that crop it and carry its spores off on their bodies, and drawing, a little behind them, the seam-oozes and the deeper things that eat fungivores. It will not root in the lowest chamber, where presence itself runs thin and even rot stops; a wickbloom that close to the bottom simply fails to take.
+A wickbloom is a colony of glowing fungus found in the deepest cave passages. It grows on bone litter and on whatever drops from the bats overhead, and it is the bottom of the food web there. Its light is a steady blue-green and gives off no heat. The light attracts fungus-eating animals, including slerps, the white mantis-like creatures that live in caves. They crop the wickbloom and carry its spores away on their bodies. Predators follow the fungus-eaters, among them the seamslake, an acid ooze that lives in cracks in the rock.
+
+In the deep reaches of the Caves of Nykthos, a shaper's conjured light falls apart and only a carried flame stays lit. A wickbloom is often the only other light a party finds there, and a party that walks toward it is heading for the same place as the predators. Wickblooms do not grow in the lowest chamber of the caves. Something there drains the presence out of whatever comes near, and even rot stops, so spores that land there never take root.
 
 <!-- author-notes -->
 WHAT IT IS — the prey-base/light-lure footnote of the FUNGAL+OOZE cave cluster. A bioluminescent fruiting-body colony at the bottom of the Caves of Nykthos food web. Footnote weight: 3-sentence body, no headers, no Hooks, no residue section (per brief). Role minion, CR 0.5.
@@ -29,3 +31,5 @@ FOOD-WEB CROSS-REF (required within the cave cluster): wickbloom (base, light-lu
 EDGE (one, one direction; reverse computes): culture/originatedIn → "916" (Caves of Nykthos). Verified target resolves (caves-of-nykthos.md, id 916). No reverse authored.
 
 NAME — "Wickbloom": wick (the cold candle-like light) + bloom (a fruiting colony / bloom). Grep-clean across content/codex/entities/. Not a reserved naming-head (bloom is not in hound/back/wade/wake/maw/kin). No bold, straight quotes, definitional opening, no rule-of-three, no scholar hedge.
+
+PROSE REWRITE — the fungivores were called "blind" in the old body, which cannot be true of animals drawn by light, so the word was cut. The "white cave-mantises" and "seam-oozes" are now named in the body as slerps and the seamslake, as the food-web note above identifies them.

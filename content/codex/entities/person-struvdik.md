@@ -2,7 +2,7 @@
 id: "person-struvdik"
 name: "Struvdik"
 entityType: person
-blurb: "Goblin oral historian; preserved the Stravlar fire-clan's living-ink genealogy tradition in written form before its extinction."
+blurb: "Goblin scholar of the Dark Ages who copied the Stravlar fire-clan's tattooed family histories into writing before the clan's main lineage was broken."
 weight: minor
 tags: ["scholar", "stub"]
 relations: []
@@ -11,4 +11,7 @@ review:
   aiWritten: true
   action: keep
 ---
-Struvdik was a goblin scholar from the Stravlar fire-clan, writing in the Dark Ages, who recognized that his people's living-ink tattoo tradition — which encoded family history in scarring patterns — would not survive the period's upheavals intact. He spent two decades translating the tattoo-record system into written Common Tongue before the Stravlar clan's main lineage was broken. His transcriptions are the only surviving record of the fire-clan genealogies going back to the Age of Craggus.
+Struvdik was a goblin scholar of the Stravlar fire-clan who lived in the Dark Ages. The Stravlar recorded their family histories on their own skin, in raised tattoos of living ink. Struvdik saw that the tradition would not survive the upheavals of the period intact, and he spent two decades translating the tattoo records into written Common Tongue. He did this work before the clan's main lineage was broken. His transcriptions are the only surviving record of the fire-clan genealogies, which go back to the Age of Craggus.
+
+<!-- author-notes -->
+The page used to say the tattoos encoded family history "in scarring patterns". Changed to raised tattoos in living ink, because race-goblin-stravlar.md says the tattoos are embossed and that scarring the skin erases the history.

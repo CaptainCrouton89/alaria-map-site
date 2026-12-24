@@ -2,7 +2,7 @@
 id: "creature-downskiff"
 name: "Downskiff"
 entityType: creature
-blurb: "A near-weightless astral drifter that sinks on settled air to skim seed-fluff from thermals, harmless omen of clear weather."
+blurb: "A harmless, near-weightless astral drifter that comes down to the plains in clear weather to feed on windblown seed-fluff."
 tags: ["creature", "astral", "flyer", "omen", "lurker"]
 weight: footnote
 atmosphere: nature
@@ -15,9 +15,11 @@ review:
   aiWritten: false
   action: keep
 ---
-A downskiff is a near-weightless thing of the low astral currents that comes down to the plains to feed on seed-fluff. It is a pale translucent sheet no wider than a cloak, flat and slack, riding the rising air over open grass and trailing fine filaments that comb thistle-down and grass-chaff out of the thermals to digest on the wing. It comes down only when the air below is settled and rising, which is why plainsfolk read a drift of them low over the steppe as a sign of a clear day or two — and read their sudden absence from a sky that had them as a sign the weather is about to turn, or that something on the ground has spooked everything aloft. It is no danger; cornered, it manages only a thread of static off its stored astral charge before it slips up and away. A downskiff is not a sunkite — it has no gizzard of milled stone and no appetite for the lift a sky-ship hangs from; it eats fluff, not rock, and the only thing it ever takes from anyone is a little of the seed the wind was carrying.
+A downskiff is a harmless, near-weightless animal of the low astral currents that comes down to the plains to feed on seed-fluff. Its body is a pale, translucent sheet no wider than a cloak. It lies flat and slack on the warm air rising over open grass and trails fine filaments that comb out thistle-down and grass-chaff, which it digests as it flies. The sunkite of the same currents grazes on astral stone and will rasp at the stone that holds up a sky-ship, but a downskiff eats only fluff and is no threat to a ship.
 
-*The sky emptied.* A caravan that has learned to trust the downskiffs sees the whole drift of them lift off the grass and climb out of sight on a windless afternoon, and the old hand riding point goes quiet — because the little drifters leave like that for weather, and for one other thing, and there is no weather coming.
+Downskiffs descend only when the air below is settled and rising, so plainsfolk who see a drift of them low over the steppe expect a clear day or two. If the drift suddenly leaves, either the weather is about to turn or something on the ground has frightened them off. A cornered downskiff lashes out with a thread of static from its stored astral charge, then slips up and away.
+
+*The sky emptied.* A caravan has learned to trust the downskiffs. On a windless afternoon the whole drift lifts off the grass and climbs out of sight, and the old hand riding point goes quiet. He can see no weather coming, so something on the ground must have scared them.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

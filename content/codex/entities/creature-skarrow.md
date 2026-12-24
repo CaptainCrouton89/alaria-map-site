@@ -2,7 +2,7 @@
 id: "creature-skarrow"
 name: "Skarrow"
 entityType: creature
-blurb: "A sky-stone-swallowing highland flyer that hovers over the Wurmspine and bombards failing pack trains with its own buoyant ballast."
+blurb: "A highland flyer that swallows buoyant sky-stone so it can hover over the Wurmspine passes, then drops the shards on struggling pack trains."
 tags: ["creature", "highland", "flyer", "sky-stone", "artillery"]
 weight: standard
 atmosphere: dangerous
@@ -15,27 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-The skarrow swallows sky-stone for ballast and spits it back as a weapon. It is a broad-winged flyer of the high frontier, gaunt and ash-colored, that holds station in air too thin for an ordinary bird to keep — and it manages that thin air by eating the one thing in the high country that wants to rise. Sky-stone, the crust-shards broken off the lower face of the Astral Plane and fallen to the mountains, is buoyant. A skarrow with a cropful of it can trade that lift against its own weight and hover where nothing else can, patient and high and almost motionless, a dark cross hung over the passes of the Wurmspine waiting for something to move below.
+The skarrow is a gaunt, ash-colored flyer with broad wings that hunts the high passes of the Wurmspine by dropping stones on whatever is crossing them. The stones are sky-stone, shards that broke off the lower crust of the Astral Plane and fell on the mountains. Sky-stone is buoyant, and a skarrow with a cropful of it can hover in air too thin to hold up an ordinary bird. Travelers who look up see a dark cross hanging almost motionless over the pass, waiting for something to move below.
 
 ### How it flies
 
-The crop is the whole trick. A skarrow that has fed on sky-stone carries a measured weight of buoyancy inside it, and it manages altitude the way a diver manages a weight-belt — swallowing more shards to hold a high hover, voiding them to stoop. This is why it can hunt the thin air over the Wurmspine where the orcs of the Wildwood and the Tarkhon frontier garrisons both lose pack animals to the altitude: the skarrow is at home exactly where its prey is failing. Spent of ballast it is an ordinary heavy bird and must land, so a skarrow harried long enough to void its whole crop can be run down on the ground. Getting it to spend the crop is the problem, because the crop is also the weapon, and it would rather drop the stone on you than waste it.
+A skarrow controls its height with the stone in its crop, much as a diver uses a weight-belt. It swallows more shards when it wants to hover higher and voids some when it wants to dive. This lets it hunt at heights where its prey is already struggling. The orcs of the Wildwood and the Tarkhon garrisons on the frontier both lose pack animals to the altitude up there, and the skarrow is comfortable in the same air.
+
+Without sky-stone it is an ordinary heavy bird and has to land. Hunters who harry one until its crop is empty can run it down on the ground. The hard part is surviving until then, because the skarrow empties its crop by dropping the stones on them.
 
 ### The bombardment
 
-A skarrow does not close to grapple if it can help it. It hunts as artillery: it hangs high, picks a target out of a herd or a column, and looses a swallowed shard in a near-vertical drop that arrives with the speed of the fall behind it, a fist-sized stone that can stave a skull or break the spine of a laden mule. Against a tight group it does worse, voiding a whole cone of milled grit and loose shards across a knot of travelers at once. It works the edges of a herd, breaking one animal off with a well-placed drop and then stooping on the cripple — and on the high frontier it has learned that a column of pack animals slowing with altitude sickness is a herd already breaking itself, which is why the skarrow and the things that ride those failing animals tend to be found in the same passes.
+A skarrow stays out of reach if it can. It hovers high above a herd or a column, picks one target, and lets a shard fall almost straight down. Sky-stone falls a long way before its buoyancy slows it, so the shard lands at full speed. It is about the size of a fist, and it can stave in a skull or break the spine of a laden mule. If travelers bunch together, the skarrow voids a wide spray of grit and loose shards over the whole group.
+
+Against a herd it works from the edges. It drops a stone to cripple one animal and separate it from the rest, then dives on it. Skarrows on the frontier have learned that a pack train slowed by altitude sickness is easier still, because the weak animals fall behind on their own. Parasites that ride sick pack animals gather in the same passes for the same reason, so a muleteer who finds one should watch for the other.
 
 ### What its crop holds
 
-A killed skarrow is worth cutting open. The crop is a pouch of sky-stone — shards and, lower down, stone the bird's gizzard has already milled to grit, which is the same buoyant filing the sky-trade smelts into the lift its hulls hang from. The grit reads like a sunkite's gizzard-filings, but the two beasts are opposites: a sunkite is a harmless astral grazer whose milled stone is an accident of feeding, while the skarrow is a Material-side mountain predator that swallows fallen sky-stone deliberately, for ballast and for ammunition. It is not a rich find. One bird is a sack of grit, not a fortune. But sky-stone is monopolized hard at the mines and the mills, and a steady supply of skarrow crops is a supply that answers to no monopoly, which is exactly why a quiet trade in them exists along the Wurmspine and exactly why the people who control the licensed stone would like that trade to stop. A skarrow shot from a height tends to fall where it was hunting, which is the worst country to go and retrieve it, so the crop-trade is run by people willing to climb.
+The crop of a dead skarrow is worth cutting open. It holds whole shards and, lower down, stone that the gizzard has ground to grit. The sky-trade needs that grit. Smiths smelt sky-stone filings with iron to make astral steel, the metal of the chains that hang a ship's hull from its lift-stone. Poachers cut the same kind of filings from the gizzard of the sunkite, a harmless grazer of the astral currents.
+
+One bird yields a sack of grit, which is no fortune. A steady supply is another matter, because the owners of the mines and mills hold a tight monopoly on sky-stone and skarrow crops come from outside it. A quiet trade in crops has grown up along the Wurmspine, and the license-holders want it stopped. The work suits people who are willing to climb, since a skarrow shot out of the air usually falls in the worst of the high country, where it was hunting.
 
 ### Hooks
 
-*The pass that closed.* A frontier supply road over the Wurmspine has become impassable — too many skarrows working it, too many pack trains coming through light a mule or a muleteer — and the garrison it feeds is starting to go hungry. The garrison wants the birds cleared. No one has asked the better question: skarrows hunt where prey is failing, and something has made this pass fail animals worse than it used to, drawing the birds in numbers the old hands have never seen.
+*The pass that closed.* So many skarrows are working one supply road over the Wurmspine that it has become impassable. Too many pack trains came through short a mule or a muleteer, and the garrison at the far end is starting to go hungry. The garrison wants the birds cleared. Skarrows gather where animals are weakening, though, and the old hands have never seen them in these numbers. Something has made this pass harder on pack animals than it used to be, and nobody has asked what.
 
-*The unlicensed grit.* A crop-trader working the high passes is undercutting the licensed sky-stone mills with grit cut from skarrow gizzards, and the mills want it ended before unlicensed lift-filing becomes something the sky-trade can buy off the books. The trader will pay for protection on the climb. The mills will pay more for the trade's source and the trader's name. Whoever takes a side is choosing who supplies the raw stock the next season's hulls will hang from.
+*The unlicensed grit.* A crop-trader in the high passes is selling grit from skarrow gizzards for less than the licensed sky-stone mills charge. The mills want the trade ended before shipbuilders get used to buying filings off the books. The trader will pay for protection on the climb. The mills will pay more for the trader's name and the place the grit comes from. Whichever side the party takes will supply the filings for next season's ship chains.
 
-*The bird that won't stoop.* A single skarrow has taken to following a particular caravan over the Wurmspine without ever attacking it — pacing the column high and patient, day after day, never dropping a stone. The muleteers think it an omen. The truth is more useful and more alarming: the caravan is carrying licensed sky-stone, and the skarrow has been tracking the cargo, not the animals, for reasons no one has worked out, because no one has had a skarrow decline to hunt them long enough to wonder why.
+*The bird that won't stoop.* A single skarrow has followed one caravan over the Wurmspine for days, hovering high above the column without dropping a stone. The muleteers think it is an omen. In fact the caravan is carrying licensed sky-stone, and the skarrow is following the cargo and ignoring the animals. Nobody has worked out why, because nobody has seen a skarrow pass up a pack train before.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -57,3 +63,5 @@ RESOLUTION BEAT. None of the four banned beats. The "pass that closed" is a why-
 FOOD-WEB (highland cluster): preys on brennox calves/broken stragglers and on faintleech-weakened pack animals; shares the high passes with the faintleech (the leech makes the prey the skarrow exploits); hunts under Crosswend's gating of the high country. Cross-referenced with creature-brennox, creature-faintleech, creature-crosswend.
 
 STATBLOCK: skarrow-dnd5e.yaml, CR6. mods/saves(dex6,wis5)/skills(perc5)/HP(98≈13d10+26)/passive(15)/Shard-Volley DC14(=8+3+3 DEX) computed by hand; statlint --strict clean.
+
+PROSE REWRITE. Two facts brought into line with other public pages. (1) The page said gizzard grit is smelted into the lift that hulls hang from. Lift comes from a single whole sky-stone; filings are smelted with iron into astral steel for the chains (plane-astral-currents, creature-sunkite), so the crop section and the "unlicensed grit" hook now say chains. (2) Why a buoyant shard falls hard enough to kill is now stated, from magic-sky-stone: the stones plummet a long way before buoyancy takes over.

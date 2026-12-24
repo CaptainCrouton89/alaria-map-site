@@ -2,7 +2,7 @@
 id: "creature-glintflare"
 name: "Glintflare"
 entityType: creature
-blurb: "A bound pocket of crystal-focused leyline-light in the deep grottoes that discharges stored glare and searing air at whatever enters its dark."
+blurb: "A small, bodiless light elemental of the deep crystal grottoes that fires beams of stored glare and bursts of searing air at whatever enters its chamber."
 tags: ["creature", "cave", "wild-elemental", "light"]
 weight: minor
 atmosphere: dangerous
@@ -15,19 +15,23 @@ review:
   aiWritten: false
   action: keep
 ---
-In the lightless grottoes that branch off the Crystal Caverns, a glintflare keeps a coal of stolen day in the pitch dark. It is a wild elemental of light, small and bodiless, a hovering knot of focused glare about the size of a curled cat that forms where a light leyline bleeds up through the grown crystal of the deep caverns and the crystal lenses the radiance the way a burning-glass concentrates the sun. The crystal gathers the leaked light; the glintflare is the gathered light holding itself together, banking the seam's slow output until it has more than it can hold, drifting its slow circuits through caverns that have never otherwise seen a single beam.
+A glintflare is a wild elemental of light that lives in the dark grottoes branching off the Crystal Caverns. It is a hovering knot of glare about the size of a curled cat, with no body inside the light. The grottoes it lives in have never had any other light.
+
+Glintflares form where Kunus, the light leyline, bleeds up through the crystal of the deep caverns. The crystal focuses the leaking light the way a burning-glass focuses the sun, and where enough of it gathers, it holds together as a creature. The glintflare stays in that one chamber, drifting around it in slow circuits and storing the light that seeps from the seam until it can hold no more.
 
 ### How it fights
 
-A glintflare is artillery, and it does not wait to be touched. Anything that enters its dark, a lantern-beam or the heat of a body, and it discharges across the open space without closing: a hard lance of stored glare that crosses the grotto in a line and burns where it lands, thrown again and again as the crystal feeds it. Pressed, or cornered against a dead-end seam, it dumps its whole bank at once in a soundless burst of light and superheated air that fills the chamber and leaves anyone caught looking at it blind and reeling in the dark — which, in a cave, is its own sentence. Then it is spent and dim and vulnerable for a while, and it retreats to a crystal seam to drink the leyline back up to full.
+A glintflare attacks anything that enters its chamber, and it shoots first. The beam of a lantern is enough to set it off, and so is the heat of a body. It keeps its distance and fires a hard lance of stored glare that crosses the grotto in a straight line and burns whatever it hits. As long as the crystal feeds it, it can keep firing.
 
-This is not the glimscar, the dark-shelled thing that hoards captured daylight behind a hide and flares it only when something cracks the shell; a glintflare has no shell and no patience, and it shoots first, from the dark it owns. Nor is it a sunscald: that is light gathered into a hunting cat-shape out at a live Kunus seam in the open sun, a body that stalks a kill. A glintflare keeps no shape and stalks nothing. It is a cave-bound pocket of crystal-lensed glare that holds one chamber and burns whatever enters it. Drown the grotto in enough light from outside, sun or a bright enough working, and a glintflare cannot find the contrast it aims by; it goes confused and quiet, which is the one way past a cavern it holds.
+If attackers press it or corner it against a dead end, it releases everything it has stored in one soundless burst of light and superheated air. The burst fills the chamber and blinds anyone looking at it. In a cave, being blinded can be a death sentence. Afterward the glintflare is dim and vulnerable for a while. It retreats to a crystal seam and draws on the leyline until it is full again.
+
+The one way to get past a glintflare without fighting it is to flood its chamber with light from outside. It aims by the contrast between its target and the surrounding dark, so sunlight or a bright enough spell leaves it confused and quiet.
 
 ### Hooks
 
-*The bright cave on a black map.* A crystal-charter's diggers, following a diamond seam off the Crystal Caverns, have lost two of their number to a grotto that "lights up and burns" the instant a lamp shows in its mouth, and the seam they want runs straight through it. The charter will pay to have the chamber cleared, and the trick of flooding it with light from a safe angle is worth more than the muscle.
+*The bright cave on a black map.* A crystal-charter's diggers were following a diamond seam off the Crystal Caverns when they lost two of their number to a grotto that "lights up and burns" the instant a lamp shows in its mouth. The seam they want runs straight through it. The charter will pay to have the chamber cleared, and a party that can work out how to flood it with light from a safe angle will do better than one that tries to fight its way in.
 
-*The lantern that wasn't.* A party benighted in the deep caverns sees a steady glow far down a side-passage and takes it for another expedition's camp, or a way out — and walks toward a thing that has been waiting in its own dark for something to enter, and that will start shooting the moment the gap is closed enough to matter.
+*The lantern that wasn't.* A party caught in the deep caverns overnight sees a steady glow far down a side passage. It looks like another expedition's camp, or a way out. The glow is a glintflare, and it will start shooting as soon as they come close enough.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -43,3 +47,5 @@ DEDUP — load-bearing vs three existing light/glare creatures, stated IN-PROSE 
 CANON / VOICE. Leyline-native light fauna is sanctioned (method §3 "MISSING wild: ... Light"; §4.2 leyline-native). No new cosmology beyond a light leyline bleeding through the cavern crystal (consistent with the Kethic/light element and leyline-bleed model). Crystal Caverns confirmed (3030). Voice: opening varied off the "is a/the X" frame (opens on the scene — the coal of stolen day in the pitch dark), straight quotes, no boldface, no rule-of-three, burstiness. Hook quest-givers unnamed (charter, party) per the attribution gate. No death-residue closer (batch ships zero).
 
 NAMING. "Glintflare" — glint (the crystal-caught gleam) + flare (the discharge). Head -flare grep-clean (0 prior name-endings; fresh). Full name grep-clean. Ledger-appended (W4-6).
+
+PROSE REWRITE. The in-prose comparison with glimscar and sunscald described under DEDUP was removed from the public text; the distinctions themselves still hold. The old text had the glintflare both drifting "through caverns" and holding one chamber. It now drifts within its one chamber, which matches creature-baregleam.md ("a fixed pocket").

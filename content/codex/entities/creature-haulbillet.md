@@ -2,7 +2,7 @@
 id: "creature-haulbillet"
 name: "Haulbillet"
 entityType: creature
-blurb: "A loader-automaton of the dead Celestial Forges that still walks one ingot down a cold supply line and crushes flat whatever stands in the route."
+blurb: "A loader-automaton that still carries ingots along one fixed route through the dead Celestial Forges and walks straight through anything standing in its way."
 tags: ["creature", "construct", "astral", "soldier"]
 weight: standard
 atmosphere: ancient
@@ -15,17 +15,27 @@ review:
   aiWritten: false
   action: keep
 ---
-A Haulbillet is a loader the star-smiths built to carry metal stock from the store to the casting-beds, and it is still carrying it, one route, one ingot, an age after the last pour went cold. It is a thing the height and breadth of a war-horse, cast in grey forge-iron with a flat cradle of a back and two arms made for lifting nothing lighter than a man, and locked in those arms is a single bar of star-stock it picked up at the store and has been walking toward a casting-bed ever since. The bed is cold. The bar will never be poured. The Haulbillet does not carry the bar because anyone needs it carried; it carries the bar because the order to carry it was never cancelled, and so it walks the route, sets the bar down at the cold bed, walks back for the next, and finds the next, and walks again.
+A Haulbillet is a loader that the Vyko, the astral elves who made the stars, built to carry metal from the store to the casting-beds of the Celestial Forges. The last pour went cold an age ago and the Vyko left, but nobody cancelled the loader's order. It picks up a bar of star-stock at the store, carries it to a cold casting-bed where it will never be poured, sets it down, and walks back for the next one.
 
-### The route is the whole of it
+The machine is as tall and as broad as a war-horse and cast in grey forge-iron. Its back is a flat cradle for cargo. Its two arms were made to lift loads at least as heavy as a man, and on the way to the bed they are locked around a single ingot.
 
-A Haulbillet has one route and will not leave it. It traces a fixed line through the foundry between the store it loads from and the bed it feeds, and that line is the entire geography of its mind. Stand off the route and it passes you without a glance, an iron draft-animal on an errand it cannot finish, intent on nothing but the next bar. Stand on the route and you are a blockage. It does not hate you and it does not fear you and it will not go around you, because going around is a deviation and the order has no clause for deviation; it lowers its shoulder and walks through, and a thing that can walk an ingot of star-stock through a stone partition walks a man through without slowing. Crews who work the dead foundry learn the routes first and the rest second. A mapped route is a safe floor on either side of a lane you do not stand in; an unmapped one is the reason a scout did not come back.
+### The route
 
-The great mechanism that still wakes the foundry runs the Haulbillets as its heavy stock — they move the weight its forgotten work would have needed moved — and where they pass, the small mending automata follow to close what the load has cracked. Put a Haulbillet down in its lane and it comes apart like any spent construct, the bar dropping from dead arms; the trouble is rarely the one in front of you and usually the route behind it, which another will be walking before the season turns.
+Each Haulbillet walks one fixed line through the foundry, between the store it loads from and the bed it feeds, and it never leaves that line. It ignores anyone standing clear of the route, even a few steps away.
+
+Anyone standing on the route is an obstruction. The loader feels no anger or fear, and its order makes no allowance for going around things, so it lowers its shoulder and keeps walking. It can carry an ingot through a stone partition, and a person does not slow it down.
+
+Crews who work the dead foundry map the loaders' routes before anything else. Once a route is marked, the floor on either side is safe from that loader. Scouts have died by walking into a lane nobody had mapped.
+
+### The rest of the foundry
+
+A great mechanism still wakes the foundry and uses the Haulbillets to move its heavy stock, for work whose purpose has been forgotten. Small mending automata called [[creature-seamrivet|Seamrivets]] follow the loaders and close the cracks their weight leaves in the iron.
+
+A destroyed Haulbillet falls apart like any other broken construct and drops its bar. That clears the route only for a while, because another loader will be walking it before the season turns.
 
 ### Hooks
 
-*The lane through the vault.* A salvage consortium has found that the only standing path into a sealed store-vault runs straight down a Haulbillet's route, and the loader will not yield the lane — it has killed two of their people who tried to cross while it was loaded. They want it stopped without bringing the partition down. The lever is the route itself: divert it, block the store end so the loop has nowhere to go, or find the foundry's old stand-down cant. Trading bodies with a thing built to walk through bodies is the worst answer.
+*The lane through the vault.* A salvage consortium has found a sealed store-vault, and the only path to it still standing runs straight down a Haulbillet's route. The loader has already killed two of their people who tried to cross while it was carrying a bar. The consortium wants it stopped without bringing down the stone partition there. Fighting it in its own lane is the most dangerous way to do that. The party could instead find a way to divert the route, or block off the store end so the loader cannot complete its loop. They could also search the foundry for the lost stand-down cant, the spoken command that once stopped the machines at the end of a shift.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers): the route's two endpoints (a store, a casting-bed) are fixed in the Haulbillet's order; the GM lever is that the loop can be broken non-violently by blocking the store end (no stock to lift = the loop stalls) or by the foundry's shift's-end stand-down cant. The deeper "why this store-vault is sealed" answer chains up to the great mechanism (Batch A1) and its overseer-logic (my Tallygauge), same as the rest of the working stock.

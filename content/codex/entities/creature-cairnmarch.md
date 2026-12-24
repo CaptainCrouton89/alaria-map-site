@@ -2,7 +2,7 @@
 id: "creature-cairnmarch"
 name: "Cairnmarch"
 entityType: creature
-blurb: "A titan-bone boundary cairn that walks its old march-line, mistaking every modern traveler for trespass."
+blurb: "A titan-bone boundary cairn that walks its old march-line and treats nearly every modern traveler as a trespasser."
 tags: ["creature", "mountain", "construct", "brute"]
 weight: standard
 atmosphere: ancient
@@ -16,28 +16,35 @@ review:
   aiWritten: false
   action: keep
 ---
-Along the old shepherd-marches of the high Kharvorn, a line of cairns still keeps a border no living people remember drawing, and one of those cairns walks. A cairnmarch is a heap of stacked mountain stone, shoulder-high, of the kind the old high-folk raised by the hundred to mark whose grazing ended where — except that this one stands over a place where a chip of titan-bone worked its way up through the scree, and the bone woke it. What walks the line now is not a beast and was never alive. It is a stone marker that has kept its single idea for so long that the idea learned to enforce itself.
+A line of old cairns runs along the shepherd-marches of the high Kharvorn, marking a border no living people remember drawing. One of those cairns walks. The old high-folk raised such markers by the hundred to show whose grazing ended where, each a shoulder-high heap of stacked mountain stone. The cairnmarch was built over a spot where a chip of titan-bone had worked its way up through the scree, and the bone woke it. It is a stone marker and was never alive, but it still guards its stretch of the border and attacks travelers who cross.
 
 ### The keystone
 
-Pull a dead cairn apart and you find rubble. Pull a cairnmarch apart and somewhere in the heap is the keystone: a hand's-length splinter of titan-bone, pale and impossibly hard, that ordinary steel will not scratch. Titan-bone does not rot the way titan-blood dried to powder did; it lies in the earth exactly as it was when the titans died, and it still resonates with the frequencies that soul and shadow are tuned to. A chip of it under a pile of stone is a faint, mindless will with nothing to want but the one purpose the stone was stacked for. The old folk meant the cairn to say here is the line. The bone gave it the power to mean it.
+A dead cairn is rubble all the way through. Somewhere inside a cairnmarch is its keystone, a pale splinter of titan-bone as long as a hand and so hard that ordinary steel will not scratch it. Titan blood dried to powder long ago, but titan-bone does not rot. It lies in the earth exactly as it was when the titans died, and it still resonates with Aurus and Nydus, the sources of soul and shadow.
+
+Under a pile of stone, that resonance amounts to a faint will without a mind. The only purpose it has is the one the stones were stacked for, which was to mark the edge of someone's land. The bone lets the cairn move, so it defends that edge.
 
 ### Why it strikes
 
-A cairnmarch has one law and it is old. The land on its side of the march is kept; anything that crosses without the right is trespass, and trespass is put down. The trouble is that the right it checks for is a thing the living have forgotten. The shepherd-folk who raised it walked the march with a token and a rite, and a person carrying neither — which is every traveler now — reads to the cairnmarch as exactly the thing it exists to stop. It does not roar or charge. It rises out of what looked like an ordinary marker, plants itself in the path, and comes apart your skull with a fist of stacked granite if you keep on across its line. Step back over the boundary and it loses interest at once. It is not hunting you. It is refusing you, and it will refuse you to death if you insist.
+The cairnmarch treats the land on its side of the march as closed. The shepherd-folk who raised it crossed with a token and a rite, and it let them pass. Almost everyone has since forgotten both, so it takes nearly every modern traveler for a trespasser.
+
+It does not roar or charge. What looked like an ordinary marker rises and plants itself in the path. Anyone who keeps walking across the line is struck with a fist of stacked granite that can break a skull. Anyone who steps back over the boundary is safe, because the cairnmarch loses interest at once and will not follow. It will kill a traveler who keeps trying to cross.
 
 ### When its stones are scattered
 
-Break a cairnmarch down and you have not killed it, because there is nothing in it to kill. The heap collapses, the stones go still, and over the next day or two they grind and shift and stack themselves back into a marker, drawn together around the bone the way iron filings draw to a lodestone. Smash it at noon and walk your goats through; by the next noon it will be standing in the path again. The keystone is the whole of the problem and the whole of the answer. To actually stop a cairnmarch, someone has to dig the splinter of titan-bone out of the rubble and carry it clean off the march — past the far end of the line the old folk drew — and titan-bone is heavy, and steel will not cut it smaller, and the stones come dragging after it the whole way as if the mountain itself were trying to take its marker back. Leave the bone anywhere along the line and the heap reassembles around it within the week. Carry it past the end and the line goes dead, and stays dead, and some valley's worth of forgotten boundary law goes quiet with it.
+Breaking a cairnmarch apart stops it only for a while. The heap collapses and the stones go still. Over the next day or two they grind and shift back into a marker, drawn to the bone the way iron filings are drawn to a lodestone. A herder who smashes one at noon can walk the goats through, but by the next noon it may be standing in the path again.
 
+To stop it for good, someone has to dig the keystone out of the rubble and carry it off the march, past the far end of the line the old folk drew. This is hard work. Titan-bone is heavy, and steel will not cut it into smaller loads. The stones drag themselves after it the whole way.
+
+If the bone is left anywhere along the line, the heap reassembles around it within the week. Once it is past the end, the stones go dead and stay dead, and the crossing is open to anyone.
 
 ### Hooks
 
-*The road that used to be allowed.* A trade track that ran a high Kharvorn saddle for three generations has started killing the people who use it — a stone marker that was always just a marker now steps into the path and breaks anyone who crosses. The carters want it gone; the one old herd-woman who still knows the march-rite says it was keeping a boundary that mattered, and that whatever it kept out is on the other side, and no one has gone to look.
+*The road that used to be allowed.* A trade track has run over a high Kharvorn saddle for three generations, past a stone marker that never moved. Now the marker steps into the path and breaks anyone who crosses. The carters want it gone. One old herd-woman still knows the march-rite, and she says the boundary mattered because it kept something out. Whatever that was is on the other side, and no one has gone to look.
 
-*The bone is worth more than the road.* Word has reached a handmagic house that a cairnmarch's keystone is a chip of titan-bone — the rarest material in the world, the only thing that holds Deoric charge — sitting unguarded in a pile of rocks on a mountain. They will pay handsomely for it dug out and carried down. The catch is that digging it out is the one thing that ends the cairnmarch, and the valley below has come, over the centuries, to rely on the line it keeps.
+*The bone is worth more than the road.* A handmagic house has heard that a cairnmarch's keystone is titan-bone, one of the rarest materials in the world. Only titan blood and bone hold a Deoric charge durably, and this piece is sitting in a pile of rocks on a mountain. The house will pay handsomely to have it dug out and carried down. Doing so ends the cairnmarch, and over the centuries the valley below has come to rely on the line it keeps.
 
-*The march runs through a shut pass.* A column turned back from a scourgale-closed pass detours along an old shepherd-march to reach the next saddle over, and walks straight into a cairnmarch that has kept that line since before the maps. Tired, cold, and already a day behind the thaw, they have to learn a forgotten right-of-way rite or scatter a thing that will only stand back up — and either way the clock the storm started is still running.
+*The march runs through a shut pass.* A scourgale, a blizzard wind with a will of its own, has closed a pass and turned back a column of travelers. They detour along an old shepherd-march to reach the next saddle over, and walk into a cairnmarch that has kept its line since before the maps were drawn. They are tired and cold, and already a day behind the thaw. They can try to learn a forgotten rite of passage, or scatter the cairnmarch and get everyone across before it stands back up. Either choice costs them time they do not have.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -63,3 +70,5 @@ No createdBy (no maker — deliberately; would mis-imply craft/daemon). No daemo
 NAMING. "Cairnmarch" — head -march (0 corpus slug-heads; not reserved by any in-flight wave). "cairn" prefix is shared with existing cairncur and the concurrent W5 Cairnlull, but the gate is on HEADS (≤1/batch, ≤2 corpus) and -march is unique; prefix re-use is not gated and "cairn" is the natural word for stacked mountain stone. Ledger-appended.
 
 STATBLOCK. cairnmarch-dnd5e-standard.yaml, CR10, brute. Reflavored from the SRD stone-golem chassis (CR10): Immutable Form, magic-weapon resilience, slam brute, plus the bespoke Re-Stacking trait (the residue lever) and Boundary-Bound (it will not cross its own march — flee across the line to escape). PB +4. All numbers computed by hand; statlint-clean target.
+
+PLAIN-PROSE REWRITE, facts changed. (1) Hook 2 called titan-bone "the only thing that holds Deoric charge" and "the rarest material in the world"; magic-titan-blood-bones says titan blood and bone both hold it and are "among the rarest", so the hook now matches. (2) The body said every living person had forgotten the token and rite, while hook 1 has an old herd-woman who knows the rite; the body and blurb now say nearly everyone.

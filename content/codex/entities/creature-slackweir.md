@@ -2,7 +2,7 @@
 id: "creature-slackweir"
 name: "Slackweir"
 entityType: creature
-blurb: "A current-aberration of the Tarkhon narrows that never surfaces — it bends the channel until ships run aground, then feeds at leisure."
+blurb: "An aberration that never surfaces. It bends the current of the Tarkhon narrows until ships run aground, then feeds on their crews."
 tags: ["creature", "aberration", "aquatic", "strait", "controller"]
 weight: standard
 atmosphere: dangerous
@@ -15,21 +15,29 @@ review:
   aiWritten: false
   action: keep
 ---
-A slackweir is a thing that hunts by moving the water instead of itself. It lies broad along the deep bed of a strait, rooted to the bottom, and it neither chases nor shows itself. What it does is take hold of the current — the whole moving body of the channel for a half-mile around it — and lean on it, setting a back-race here and a false slack there, until a ship working the narrows finds the water no longer doing what the charts promise. A captain who thinks he is in the deep channel is in the slackweir's, and the slackweir's channel ends on the rocks.
+A slackweir is a huge aberration that wrecks ships by moving the water under them. It lies broad along the deep bed of the Tarkhon narrows, rooted to the bottom, and it never surfaces or chases a ship. From there it controls the current for a half-mile around it. It can turn part of the channel back on itself or hold a stretch of it still, and a captain who believes he is following the deep channel is carried onto the rocks.
 
 ### What it does to the water
 
-The Tarkhon narrows are a throat of fast, contrary water at the best of times, and a coaster crosses them by trusting the marks and the known set of the tide. A slackweir breaks that trust without ever breaking the surface. It can pull the current sideways into a back-race that walks a hull off its line a few yards at a time, so slowly the helm corrects for it without noticing, until the ship is a cable's length from where the master swears it is. It can also make the tide itself lie: a stretch of fast water flattens into a false slack, or the flood holds an hour past its turn, and the pilot who timed the crossing against honest water runs confidently onto a bar. None of it looks like an attack. It looks like the strait being treacherous, which the strait already is, and that is exactly why the slackweir can work a narrows for years before anyone suspects the treachery has a mind behind it.
+The Tarkhon narrows are fast and contrary even without a slackweir in them. A coaster gets through by trusting the channel marks and the known set of the tide, and the slackweir makes both unreliable.
 
-When a ship grounds, the slackweir feeds. A holed or beached hull spills people into the water, and people in the water are easy in a way people on a sound deck are not; the slackweir takes them with slow surging coils and eats at leisure once the bottom has done the drowning, while the current it still controls keeps the rest of the wreck pinned where it wants it. It is in no hurry. It made the wreck. It can let the survivors tire.
+Its usual method is a back-race, a current running against the main flow. The slackweir uses it to push a hull sideways off its line a few yards at a time. The drift is so slow that the helm corrects for it without noticing, and the ship ends up a cable's length from where the master swears it is.
+
+It can also disguise the tide. A stretch of fast water goes flat and looks like slack water, or the flood keeps running an hour after it should have turned. A pilot who timed the crossing by the usual tide then runs confidently onto a bar.
+
+Crews blame the strait, which is dangerous enough to wreck ships on its own. A slackweir can work a narrows for years before anyone suspects that a creature is behind the groundings.
+
+### How it feeds
+
+A holed or beached hull spills people into the water, where they are much easier to take than on a sound deck. The slackweir takes them with slow, surging coils. It lets most of them drown first and then eats at leisure, while the current it controls keeps the wreck pinned where it wants it. It does not hurry after survivors, because it can wait for them to tire.
 
 ### Hooks
 
-*The strait that lies.* A toll-port on the Tarkhon narrows is losing ships at a rate its pilots cannot explain — sound captains running grounded on bars that the soundings say are deep, in weather that should be safe — and the harbourmaster is being blamed for charts that are not wrong. He will pay quietly to learn what is moving the water, before the port's reputation drowns with the next hull, and before someone works out the same thing he fears: that a strait whose current can be steered could be steered against any one ship on purpose.
+*The strait that lies.* A toll-port on the Tarkhon narrows is losing ships, and its pilots cannot explain why. Sound captains are running aground in safe weather, on bars where the soundings show deep water. The harbourmaster is being blamed for bad charts, although the charts are correct. He will pay quietly to learn what is moving the water before another wreck ruins the port's reputation. He also fears that someone else will find out first, and will see that a current which can be steered could be used to wreck a chosen ship.
 
-*Whose hand on the tide.* A merchant house has noticed that the groundings in the Tarkhon are not random — they fall heaviest on the hulls of one rival consortium, as if the strait itself were taking sides — and is convinced a competitor has found a way to command the slackweir, or to feed it the way you might bait a guard dog. The truth may be simpler and worse: the slackweir favors no one, and the pattern is only that the rival's ships run the narrows more often. Untangling which it is means going down to the thing itself.
+*Whose hand on the tide.* A merchant house has noticed that the groundings in the Tarkhon fall heaviest on the ships of one rival consortium. It is convinced that some competitor has learned to command the slackweir, or feeds it the way a person might bait a guard dog. The slackweir may favor no one, and the rival may lose more ships only because it sends more of them through the narrows. To find out which is true, someone has to go down to the creature itself.
 
-*The pilot who can read it.* An old strait-pilot claims he can feel the slackweir setting a false channel — a wrongness in how the water answers the rudder — minutes before it grounds a ship, and has kept his own hulls off the rocks for a decade by trusting the feeling and ignoring the charts. The admiralty wants his sense bottled into a rule any helmsman can follow; rival pilots want him discredited; and the pilot himself has begun to wonder, lately, whether the slackweir has started setting its false channels to fool a man who knows its tricks.
+*The pilot who can read it.* An old strait-pilot says he can feel the slackweir setting a false channel minutes before it grounds a ship, because the water answers the rudder wrongly. He has kept his own hulls off the rocks for a decade by trusting that feeling over the charts. The admiralty wants his sense written down as a rule any helmsman can follow, and rival pilots want him discredited. Lately the pilot has begun to wonder whether the slackweir is now setting false channels meant to fool him in particular.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

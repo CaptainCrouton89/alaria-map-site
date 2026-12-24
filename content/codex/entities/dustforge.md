@@ -2,7 +2,7 @@
 id: "3684"
 name: "Dustforge"
 entityType: city
-blurb: "A city-state in the southeastern Luquihn Desert, built around Esedin Lake—a large oasis fed by underground aquifers."
+blurb: "A mostly underground city-state in the southwestern Luquihn Desert, on the shore of Esedin Lake, known for its mushroom farms and tungsten blades."
 coordinates: [143.84, 428.96]
 zoomLevel: 4
 tags: ["citystate", "settlement"]
@@ -16,20 +16,23 @@ review:
   action: keep
   notes: "Dustforge city-state in SE Luquihn Desert, built around Esedin Lake — matches coords [144,429] adjacent lake [143,428]. Rich coherent lore (underground city, mushroom farms, dustforged tungsten weapons). On-theme, internally consistent. Independent city-state, not a regional capital."
 ---
-A city-state in the southeastern Luquihn Desert, built around Esedin Lake—a large oasis fed by underground aquifers. Dustforge is one of the few permanent settlements in the Sandreach, made possible by reliable water access and ingenious architectural adaptation to the brutal desert environment.
+Dustforge is a city-state in the southwestern Luquihn Desert, on the shore of Esedin Lake, a large oasis fed by underground aquifers. It is one of the few permanent settlements in the Sandreach. The lake gives it a reliable supply of water, and its people escape the worst of the desert by living mostly below ground.
 
-#### Geography
+### Geography
 
-Dustforge sits at the edge of Esedin Lake, where the flat desert gives way to rocky outcroppings that provide natural wind barriers. The city is largely underground, with most structures carved into the bedrock or built as reinforced bunkers. Only essential surface structures—watchtowers, trade pavilions, and the famous forges—brave the windstorms that scour the Luquihn Desert.
+The city stands where the flat desert gives way to rocky outcroppings, which break the wind. Most of its buildings are carved into the bedrock or built as reinforced bunkers to withstand the windstorms that scour the Luquihn Desert. Only what has to be on the surface is built there: the watchtowers, the trade pavilions, and the forges the city is famous for.
 
-The city's position places it roughly equidistant from Belu Jenari to the northwest and the Lyagnadarr Mountains to the south, making it a natural waypoint for travelers crossing the desert.
+Belu Jenari lies to the northwest and the Lyagnadarr Mountains to the southeast, each roughly the same distance away. Travelers crossing the desert between them stop at Dustforge on the way.
 
-##### Mushroom Trade
+### Mushroom trade
 
-The underground caverns of Dustforge host extensive mushroom farms, fed by the moisture seeping from Esedin Lake. These fungi are cultivated in carefully controlled conditions and are prized across Alaria for their unique flavors and medicinal properties. Some varieties are mildly psychoactive; others have genuine healing properties. The mushroom trade forms the backbone of Dustforge's economy.
+Mushrooms are the backbone of Dustforge's economy. They grow in large farms in the caverns under the city, where water seeps in from Esedin Lake and the growers keep conditions carefully controlled. Buyers across Alaria want them for their unusual flavors and for medicine. Some varieties do heal, and others are mildly psychoactive.
 
-##### Dustforged Weapons
+### Dustforged weapons
 
-The city's namesake comes from its legendary smiths, who have perfected the art of sintering—a technique for working metals with extremely high melting points. Dustforged weapons are made from tungsten alloys that hold an edge longer than steel and resist breaking under stress. The process requires specialized furnaces that burn hotter than conventional forges, fueled by oils extracted from certain desert creatures.
+The city is named for the work of its smiths, who have perfected sintering, a way of working metals whose melting points are extremely high. The smith packs powdered metal into shape and heats it until the grains fuse, without ever melting it. This still takes specialized furnaces that burn hotter than an ordinary forge, and the smiths fuel them with oils extracted from certain desert creatures.
 
-Dustforged blades are expensive and rare outside the city. The smiths guard their techniques jealously, and the raw materials are difficult to source.
+Dustforged weapons are made this way from tungsten alloys. They hold an edge longer than steel and resist breaking under stress. The blades are expensive, and rare outside the city, because the raw materials are hard to come by and the smiths guard their techniques jealously.
+
+<!-- author-notes -->
+Map corrections: the page used to place Dustforge in the southeastern Luquihn. The painted map puts it in the southwest, well west and south of the desert's label, so the body and blurb now say southwestern. It also put the Lyagnadarr Mountains to the south; the map draws them to the southeast and east. "Built around Esedin Lake" became "on the shore", matching the map and the page's own Geography section.

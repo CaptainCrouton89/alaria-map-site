@@ -20,6 +20,13 @@ review:
   action: keep
   notes: "Coherent confederation-of-fishing-villages premise; matches coastal map placement within Seacleft Coast. Geography (Edko Sound N, Prince's Bay S toward Gyosha) consistent with pin coords."
 ---
-A stretch of rocky coastline and sheltered bays along the Seacleft Coast, home to the most skilled fishermen in Alaria. Enavadi is less a unified nation than a confederation of fishing villages bound by shared customs, intermarriage, and a deep suspicion of outsiders. The villagers are mostly human, with Drachma seafarers married into the bloodlines over generations and a quiet community of Chargon who work the deep nets the locals leave alone. The land is poor—thin soil, few resources, no strategic value—but the waters are rich, and the Enavadi have built everything around them.
+Enavadi is a stretch of rocky coastline and sheltered bays along the Seacleft Coast, home to the most skilled fishermen in Alaria. It is a loose confederation of fishing villages held together by shared customs, intermarriage, and a deep suspicion of outsiders. Most villagers are human. Drachma seafarers have married into their families for generations, and a quiet community of Chargon works the deep nets that the other villagers leave alone.
 
-The coast runs roughly north-south, with Edko Sound and the Floss Islands forming a natural harbor complex in the north, and Prince's Bay opening to the south toward the waters around Gyosha. Between them lie a handful of fishing villages, each with its own specialty and character, collectively producing catches that feed markets across the Seacleft Coast.
+The soil is thin and the land has few resources and no strategic value, so the Enavadi live from the sea. Their waters are full of fish.
+
+The main island runs roughly southwest to northeast. Edko Sound lies along its northwestern shore, with the Floss Islands on the far side of the water, and together they form a natural harbor complex. Prince's Bay cuts into the island's southern shore, and beyond its western end lie the waters around Gyosha.
+
+A handful of fishing villages lie around the sound and the bay, each with its own specialty and character. Their combined catch feeds markets across the Seacleft Coast.
+
+<!-- author-notes -->
+Geography corrected against the painted map. The page said the coast runs north-south, with Edko Sound in the north and Prince's Bay opening south toward Gyosha. The map shows the main island running southwest to northeast, Edko Sound on its northwestern shore, Prince's Bay on its southern shore and open to the east, and Gyosha to the southwest. Dijana is painted on a separate island south of the bay.

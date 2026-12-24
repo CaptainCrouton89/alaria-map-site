@@ -2,7 +2,7 @@
 id: "creature-searpenance"
 name: "Searpenance"
 entityType: creature
-blurb: "A pilgrim seared by its own undischarged blessing into a winged penitent that hunts the living for the grace it still owes the seam."
+blurb: "The burned, winged body of a pilgrim who died carrying too much oath-light. It robs living pilgrims of theirs, trying to finish the journey."
 tags: ["creature", "light", "flyer", "soldier"]
 weight: standard
 atmosphere: cursed
@@ -15,23 +15,41 @@ review:
   aiWritten: false
   action: keep
 ---
-A searpenance is a pilgrim that finished burning instead of arriving. The roads to the Palace of Light are walked by penitents carrying oath-light hoarded for the seam — a vow bound into a cord and saved, not spent, because the faithful hold that the more light you bring to your death in that place, the better you are remembered after it. Most who die on the road die cold, the light drunk or guttered. A few die the other way. A pilgrim who falls still carrying a great undischarged oath can be over-filled by it, because light only ever adds and does not stop adding when the heart does, and the vow goes on pouring brightness into a body that can no longer hold or spend it until the body is seared into something else.
+A searpenance is the burned, winged body of a pilgrim who died on the road to the Palace of Light while carrying too much oath-light. It attacks living pilgrims and takes the light they carry.
+
+Oath-light is a vow bound as light into a cord or a stoppered lantern. Pilgrims save it up on the road so they can release it at the seam, the place under the Palace where the light leyline surfaces. The faithful hold that the more light a person brings to their death there, the better they are remembered afterward.
+
+Most pilgrims who die on the road die cold, with their light drained or burned out. A few die with a great oath still unspent. Light only ever adds, and it does not stop when the heart does. The vow goes on pouring brightness into a body that can no longer hold it or spend it, until the body is seared into a searpenance.
 
 ### What the light makes
 
-What gets up off the road is a winged thing the rough shape of the person who lay down, scoured and recast in the burning: a penitent of light, half-blind, its pilgrim's wrappings fused to a seared husk, beating up the pass on pinions of hardened glare. It is not the pilgrim. It does not remember being one, or remember anything; what drives it is the single unfinished instruction the oath was carrying when it killed its bearer — reach the seam, bring the light — and it cannot carry that out. The discharge the seam wants is a living vow freely spent, and the searpenance is neither living nor a vow anymore. So it is always short, always owing, and it makes up the deficit the only way a thing of stolen light can: it takes the carried light off pilgrims who still have theirs.
+A searpenance still has the rough shape of the person who died. It is half-blind, its pilgrim's wrappings are fused to its burned skin, and it flies up and down the pass on wings of hardened glare. It remembers nothing, including who it was. All that drives it is the instruction in the vow that killed it, which was to reach the seam and bring the light.
 
-A searpenance is not the risen dead, and the difference is worth a traveler's life to understand. When its bearer died, the three strands kept their roads — the soul up to the Astral, the shadow down to Malstaris, the self to Celestia to be remembered or forgotten — and not one of them turned back. There is no person in it refusing to die. The Glarebound of the high seam are the other case, deaths the light caught and held mid-departure with the strands still snagged in them; the searpenance is the cleaner horror, a death that finished and emptied, animated by nothing but the oath-light it was over-filled with. Speak the rites for the dead at it and they find no dead to address. It is a vow that outlived its maker, wearing his ashes for a body.
+It can never carry that instruction out. The seam accepts only a vow that a living person spends freely, and the searpenance is dead. It feels the unpaid vow as a shortage of light, so it takes more from pilgrims who still have some.
+
+Rites for the dead do nothing to a searpenance, because no part of the dead pilgrim is left in it. The soul went to the Astral, the shadow to Malstaris and the spirit to Celestia, as they do after any death. A traveler who mistakes it for a ghost and stops to pray over it can die of the mistake. The Glarebound, who also haunt the high seam, are people whose soul, shadow and spirit were caught in the light as they died and are still held there. A searpenance is an empty body moved by oath-light.
 
 ### How it collects
 
-It works a stretch of road the way a toll-keeper works a bridge. It knows the carried light by its glow — the oath-cords and stoppered lanterns the living pilgrims hold — and it comes down on them out of the glare where its own brightness hides it, and it takes. A robbed pilgrim is not always killed; often the searpenance only strips the cord and beats back up the pass, its deficit eased for another day, leaving a penitent alive and blinking and suddenly carrying nothing to the seam. The ones it kills are the ones who fight for the light it has come to collect. It will also stoop on the pipfallow that graze the road's spilled grace, taking them out of the air in passing, a small cruelty on the way to a larger errand it will never finish.
+Each searpenance works its own stretch of road. It finds pilgrims by the glow of their oath-cords and lanterns, then dives on them out of glare bright enough to hide it.
+
+It wants the light more than the kill. Often it strips the cord and flies back up the pass, satisfied for another day, and the pilgrim is left alive, blinking, with nothing to bring to the seam. The pilgrims it kills are the ones who fight to keep their light.
+
+It also snatches pipfallow out of the air as it passes. These sparrow-sized creatures graze on the scattered motes of grace that dead pilgrims leave along the road.
 
 ### Laying the debt down
 
-A searpenance can be killed, and killing one is the easy answer and the wrong one. Cut it down and the light goes out of the husk and the husk drops, and the road that made it makes another the next time a pilgrim hoards too great an oath and dies of the cold with it lit. There is a truer ending, and it is the cruel mercy at the center of the thing: finish its pilgrimage for it. Take the oath-cord off a downed searpenance, carry it the last miles to the seam, and spend it there — discharge the vow the pilgrim died owing — and the light that was driving the husk pays out all at once into the place it was always trying to reach, and the seared thing falls empty and stays down. *A way-warden who has buried too many uncorded dead asks a party going up to end the searpenance working her pass by paying what it owes: carry the dead penitent's oath to the seam, past the starving thing that wants it, and discharge it there.*
+A searpenance can be killed. The light goes out and the burned body drops. The pilgrim's vow is still unpaid, though, and the road will make another searpenance the next time someone dies of the cold with too great an oath still lit.
 
-The lasting answer is the way-wardens' rule, kept badly: no pilgrim carries an undischarged oath past the last shrine. Spend the light along the road instead of hoarding it for the seam, and a road stops breeding penitents. The faithful hate the rule. A death without a great light to bring to it is, they hold, a lesser death, and they would sooner risk the burning than arrive remembered dim.
+The kinder way to end one is to finish its pilgrimage. The dead pilgrim's oath-cord is still on the body. Someone has to ground the searpenance long enough to take the cord, carry it the last miles to the seam and release the vow there on the pilgrim's behalf. The searpenance wants the cord back and will come after whoever has it. When the vow is spent, all the light driving the creature goes into the seam at once, and the body falls empty and does not rise again.
+
+The way-wardens who watch the pilgrim road have a rule that would stop new ones from forming: no pilgrim carries an unspent oath past the last shrine. Pilgrims who spend their light at the shrines along the way have too little left to burn them. The rule is badly kept, because the faithful hate it. They hold that a death without a great light to bring to it is a lesser death, and they would rather risk the burning than be remembered dimly.
+
+### Hooks
+
+#### The warden's request
+
+A way-warden has buried too many pilgrims whose cords were gone when she found them. A searpenance is working her pass, and she asks a party on its way up to end it by paying what it owes. They must take the dead pilgrim's oath to the seam and release it there, with the searpenance trying to take it from them the whole way.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

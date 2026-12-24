@@ -2,7 +2,7 @@
 id: "3103"
 name: "Whispering Mangroves"
 entityType: wilderness
-blurb: "The eastern edge of Phirexes, where the swamps meet the Crocodile Coast."
+blurb: "Mangrove swamp on the southern coast of Phirexes, where the trees whisper constantly and their roots drag boats off course."
 coordinates: [330, 303]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5357"]
@@ -14,10 +14,14 @@ review:
   action: keep
   notes: "Corrected: 'eastern edge of Phirexes' changed to 'southern edge of Phirexes'. Pin at [330,303] sits on the southern coast (Phirexes center is NE at dist 14.8). Mangrove/Crocodile-Coast theme is geographically consistent."
 ---
-The southern edge of Phirexes, where the swamps meet the Crocodile Coast. Here the mangrove trees grow in the brackish water, their roots forming an impenetrable maze that extends for miles along the shore. The mangroves whisper constantly—a susurrus of voices just below comprehension, thousands of speakers saying things that almost make sense.
+The Whispering Mangroves grow along the southern edge of Phirexes, at the western end of the coast, where the swamps meet the Sea of Seven Snakes. The trees stand in brackish water, and their roots form a maze that runs for miles along the shore, too dense to force a way through. The mangroves whisper constantly. It sounds like thousands of people talking at once, just too quietly to make out, and a listener keeps feeling that the words are about to make sense.
 
-Old Dengar say these are the voices of those who tried to escape by sea and drowned, their spirits caught in the roots, forever trying to warn others away. The queen says they're singing her praises, the gratitude of the saved echoing through the wood. Neither explanation is comforting.
+Old Dengar, the halflings of Phirexes, say the voices belong to people who drowned trying to escape by sea. Their spirits were caught in the roots, and they are trying to warn others away. Queen Phendexelas, who rules Phirexes, says the voices are singing her praises in gratitude for being saved.
 
-The mangroves are the last barrier for anyone trying to flee Phirexes by water. Beyond them lies the Crocodile Coast with its monster-infested waters, but the mangroves themselves are danger enough. Their roots grab at boats, pulling them into dead-end channels. The whispers grow louder the deeper you go, until it sounds like screaming. Few who enter unprepared ever find their way out.
+The mangroves are the last barrier for anyone fleeing Phirexes by way of the southern shore. The roots grab at boats and pull them into dead-end channels. The whispers grow louder the deeper a boat goes, until they sound like screaming, and few people who enter unprepared ever find their way out. Those who do reach open water still have a dangerous voyage ahead. The shore to the east leads around to the Crocodile Coast, where the sea is full of monsters.
 
-Smugglers who supply the refugees have learned the safe passages—routes that the mangroves seem to tolerate, perhaps because they too hate the queen. These smugglers are the only lifeline between the refugees and the outside world.
+Smugglers have learned safe passages through the maze. The roots leave boats alone on these routes, perhaps because the mangroves hate the queen too. The smugglers use them to bring supplies to the Dengar refugees who have escaped her rule, and the refugees have no other link to the outside world.
+
+<!-- author-notes -->
+- Map correction: the page used to say the mangroves meet the Crocodile Coast, and the blurb put them on the eastern edge of Phirexes. The painted label and the pin [330, 303] are both on the south coast, at its western end, facing the Sea of Seven Snakes. The Crocodile Coast is painted along the eastern shore, so the body now places it around the coast to the east.
+- Open: the page gives two in-world explanations for the whispers (the Dengar's and the queen's) and no true cause is recorded.

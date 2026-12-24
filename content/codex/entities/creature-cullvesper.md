@@ -2,7 +2,7 @@
 id: "creature-cullvesper"
 name: "Cullvesper"
 entityType: creature
-blurb: "An astral mind-predator that reels out one fixed thought at range, leaving the rest of the mind intact but holed."
+blurb: "An astral predator that finds a mind fixed on one thought, pulls that thought out from a distance and eats it, leaving the rest of the mind intact."
 tags: ["creature", "astral", "psychic", "mind"]
 weight: standard
 atmosphere: cursed
@@ -15,35 +15,35 @@ review:
   aiWritten: false
   action: keep
 ---
-Where a mind narrows hard onto a single thing, the cullvesper finds its handle: an astral predator that draws out that one thought and leaves the rest. It is thin and luminous on the current, drawn out like a cold evening star seen through water. From a distance it seems almost still. Then someone aboard the hull repeats the same prayer under their breath, or a navigator holds the route too hard in mind, and the vesper turns.
+The cullvesper is an astral predator that eats thoughts, one at a time. It looks for a mind fixed hard on a single thing, pulls that thought out from a distance, and leaves the rest of the mind alone. Seen from a ship it is a thin, pale light stretched out along the current, like a cold evening star seen through water. It hardly seems to move until someone aboard starts repeating the same prayer under their breath, or a navigator concentrates too hard on the route. Then the cullvesper turns toward them.
 
 ### How it hunts
 
-The cullvesper hunts fixation. Generalized fear does nothing for it, and mere noise even less; what it needs is a single thought held tight enough to make a handle.
+A cullvesper needs a thought that its victim is holding tightly. General fear gives it nothing to grip, and a mind that is only noisy gives it even less. Once it has hold of a thought, it stays where it is, out beyond thrown lines and most bowshots, and reels the thought in toward its mouth.
 
-It fixes on that handle across the current and draws. The victim does not lose themself all at once. The rest of the mind stays present, frightened, and functional enough to know something precise has gone wrong. A route becomes a blank corridor. A carried message loses its middle. A beloved face may remain familiar while the reason for the grief falls out.
+Nobody aboard can see this happening. They only see what it does to the victim, who is awake, frightened, and well enough to know that one particular thing is going missing. A navigator pictures her route and finds an empty corridor. A messenger can recite the beginning and the end of a message but has lost the middle. Someone in mourning may still know a beloved face and have no idea why it makes them grieve.
 
-The feeding is visible only in its effects. The cullvesper hangs back beyond thrown lines and most bowshots, reeling the chosen thread until it thins into its mouth. If nothing breaks the draw, the thought is swallowed and the blank becomes permanent.
+If nothing interrupts the cullvesper, it swallows the thought and the gap is permanent.
 
 ### The current's third hunter
 
-Sky crews already know to fear the hailcourser, which senses volume and rams the whole mind that broadcasts too loudly. They tell quieter stories about the hushgraze, which browses calm standing-intention until plans go slack. The cullvesper is the third hunter of the current: it reads content and lifts out one fixed thought at range.
+Sky-crews know two other hunters on these currents, and each is drawn to a different state of mind. The Hailcourser senses how loud a mind is, and it rams whoever is casting, praying or far-speaking loudly enough to be noticed. The Hushgraze feeds on the calm intention of a crew at work until none of them can hold a plan. The cullvesper can tell what a mind is thinking about, and it comes for the person who cannot stop thinking about one thing.
 
-Which hunter a mind draws depends on what that mind is doing. A broadcast too loud to ignore brings the hailcourser down on the whole of it. Slack, undefended intention is what the hushgraze browses into ruin, while fixation — one thought held hard enough to grip — is the only thing the cullvesper can take. It is also not a name-eater. A lacuna takes the true-name strand and unmoors personhood; the cullvesper takes a thought, which may be priceless, but is still only one thought. And it never climbs aboard. The passenger that haunts these same lanes evicts the self behind the eyes and wears the host until the borrowed body is spent; the cullvesper enters no one. It works wholly at a distance, hooks one fixed thought across the open current, and leaves its victim still at the helm of a mind only a single room emptier.
+Rescuers can recognize its work by how little else is wrong. The victim is in control of their own body, which a host of the Passenger, a body-stealer that hunts the same lanes, is not. Their friends still know who they are, as they would not after a bite from a lacuna, which eats true names. One thought is gone, and it may have been the most valuable thing they knew.
 
-### The thought can still come back
+### Getting the thought back
 
-The mercy is timing. While the cullvesper is drawing, the thought is neither safely in the mind nor fully eaten. It is in the line. Kill the vesper before the draw finishes, or get the victim beyond the reach of its thought-sense, and the thread snaps back wrong but whole enough to settle over a short rest.
+A thought can be recovered for as long as the cullvesper is still reeling it in. The crew can kill the cullvesper before it finishes, or get the victim out of range of its thought-sense. Either way the thought snaps back into the victim's mind. It feels wrong at first and settles over a short rest.
 
-Once swallowed, it is gone. The person remains a person. They remember needing the missing thing. What they cannot do is recover the thing itself by wanting hard enough. Wanting hard enough is what brought the cullvesper in the first place.
+A thought that has been swallowed cannot be recovered. The victim remembers needing it and can recall nothing of the thing itself, however hard they try. Trying that hard is dangerous on the current, because it is the kind of concentration that attracts a cullvesper.
 
 ### Hooks
 
-*The lost route.* A navigator brings a sky-ship out of the current and cannot name the crossing she has made every season of her life. The vessel is adrift between safe lanes, and her crew remembers only that she knew the way. The cullvesper is still close enough for the thread to be recovered.
+*The lost route.* A navigator has brought her sky-ship out of the current and cannot name the crossing she has made every season of her life. The ship is adrift between safe lanes, and all her crew can remember about the route is that she knew it. The cullvesper is still close by and has not finished feeding, so the route can be recovered if the party reaches it in time.
 
-*The devotion thread.* A far-speak relay keeps failing at the same hour because an officiant on duty has fallen into a looping prayer and something in the current has begun to draw it out word by word. Breaking the habit may save the officiant. Breaking the vesper may save the relay's next message as well.
+*The devotion thread.* A relay that far-speaks messages across the current keeps failing at the same hour. The officiant on duty at that hour has fallen into repeating one prayer over and over, and a cullvesper is drawing it out of them word by word. Getting the officiant to stop praying may be enough to save them. Killing the cullvesper may also save the relay's next message.
 
-*The last image.* A mourner has lost the final memory of a dead companion's face, and the loss is fresh enough to hurt like a wound. They can describe the moment around it, the room, the hand on the doorframe, but not the face. The party is asked to hunt the thing before the blank hardens.
+*The last image.* A mourner has lost their final memory of a dead companion's face, and the loss is recent enough to be raw. They can describe the room and the companion's hand on the doorframe, but the face is missing. They ask the party to hunt down the cullvesper before it swallows the memory for good.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -57,3 +57,5 @@ DEDUP. Hailcourser senses volume and strikes the whole loud mind. Hushgraze eats
 RESCUE CLOCK. Beat iii lives here only. During the draw, the thought is held in transit. Destroy the cullvesper before the third draw, or break the line by range or mind-shield, and the thought re-settles after a short rest. After consumption it is permanently gone, but only that thought is gone.
 
 EDGE DECISION. cosmology/inhabits -> plane-astral-plane because the creature courses the astral currents of the transitional zone and hunts minds passing through those lanes.
+
+PLAIN-PROSE REWRITE. The lacuna and Passenger contrasts are now given as signs rescuers can check; the full dedup reasoning is in DEDUP above. The body keeps "beyond thrown lines and most bowshots," although every attack and sense in cullvesper-dnd5e-standard has a range of 120 feet, which is within longbow range.

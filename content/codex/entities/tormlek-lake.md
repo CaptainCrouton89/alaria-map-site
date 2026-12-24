@@ -2,7 +2,7 @@
 id: "4057"
 name: "Tormlek Lake"
 entityType: water
-blurb: "A shallow, mist-shrouded lake on the western edge of Fylvrae Sylvrym, where the forest gives way to coastal scrubland south of the Bay of Wolves."
+blurb: "A shallow, misty lake in the coastal scrubland between Fylvrae Sylvrym and the western sea, southwest of the Bay of Wolves."
 coordinates: [28, 530]
 zoomLevel: 5
 tags: ["lake", "geography"]
@@ -10,28 +10,30 @@ sources: ["all_sections_formatted/Upoceax.md#L5689"]
 relations:
   - { rel: spatial, kind: within, target: "3972" }
 ---
-A shallow, mist-shrouded lake on the western edge of Fylvrae Sylvrym, where the forest gives way to coastal scrubland south of the Bay of Wolves. The lake sits in a natural depression that floods seasonally, expanding and contracting with the rains.
+Tormlek Lake is a shallow, misty lake in the coastal scrubland west of the forest of Fylvrae Sylvrym, southwest of the Bay of Wolves. The nearest trees are about 45 miles to the east, and the sea is about 20 miles to the west. Travelers on the coastal route around the forest can stop here for food and fresh water, but the ulvsjael, the wolf-shifters who rule the forest, patrol the area around the lake.
 
-#### Geography
+### The water
 
-Tormlek Lake is broad but shallow—perhaps six miles across at its widest, but rarely more than fifteen feet deep even in the central basin. The bottom is soft mud accumulated over millennia, treacherous for wading and impossible for anchoring. Reeds and marsh grasses ring the shores, extending far into the water in shallower sections.
+The lake is about three miles across at its widest and rarely more than fifteen feet deep, even in the middle. It lies in a natural depression, so it spreads when the seasonal rains come and shrinks again afterward. Reeds and marsh grasses ring the shore and grow far out into the shallows.
 
-The lake is fed by several small streams draining the surrounding forest and by direct rainfall. A single outlet flows southwest toward the coast, though in dry seasons the lake can become entirely landlocked when evaporation exceeds inflow.
+Several small streams drain the forest to the east and join into the river that feeds the lake. Rain falling on the lake adds the rest. A single outlet leaves the southern end, runs south for about eight miles, and then turns west to the coast. In a dry season the lake can lose more water to evaporation than it takes in, and then the outlet stops flowing.
 
-Morning mist rises from the lake's surface nearly year-round, obscuring visibility across the water. The mist typically burns off by midday in summer but can persist all day in autumn and winter. This creates a landscape of shifting gray obscurity, where sounds carry strangely and distances become difficult to judge.
+The bottom is soft mud, built up over thousands of years. It is thick enough to trap anyone who wades too far from shore, and it will not hold an anchor. Between the mud and the shallow water, boats of any size are useless here.
 
-#### Character
+Mist rises from the lake nearly every morning of the year. In summer it usually burns off by midday, but in autumn and winter it can last all day. Sounds carry strangely in it and distances are hard to judge, so even people walking the shore lose their way.
 
-Tormlek Lake exists in a transitional zone between deep forest and coastal scrub. The ulvsjael don't claim it as core territory—the open terrain and shallow water don't suit their hunting tactics—but they do patrol its edges. The lake is safer than the forest interior but not safe.
+### Wildlife and the ulvsjael
 
-The shallowness and soft bottom make the lake useless for boats of any size. The mud is thick enough to trap waders who venture too far from shore. The mist makes navigation difficult even for those staying on land. Tormlek Lake is less actively dangerous than other features in this region, but it's not welcoming.
+Animals are easier to find here than in the deep forest. Waterfowl nest in the reeds, fish are plentiful in the clearer channels, and frogs and turtles live in the shallows. There is also plenty of game along the shore.
 
-Wildlife is more abundant here than in the deep forest. Waterfowl nest in the reeds; fish are plentiful in the clearer channels; frogs and turtles populate the shallows. For travelers who need food, the lake offers options—assuming they can harvest quickly and move on before attracting attention.
+The ulvsjael do not claim the lake as part of their main territory, because open ground and shallow water do not suit the way they hunt. Their patrols still make it dangerous, though less so than the forest interior. Travelers who stop for food should gather it quickly and leave before a patrol notices them.
 
-#### For Travelers
+### Stopping at the lake
 
-Tormlek Lake offers a potential stopover for those traveling the coastal route around Fylvrae Sylvrym. The southern shore, where the forest thins into scrubland, is the safest approach. Don't attempt to cross the lake directly—the soft bottom will trap you, and the mist will disorient you.
+The southern shore is the safest approach. Go around the lake and never straight across it. The water is fresh but full of silt and rotting plants, so filter it before drinking.
 
-Fresh water is readily available but should be filtered; the shallow lake accumulates sediment and organic matter. Game is plentiful along the shores. Stay out of the mist if possible—ulvsjael can navigate by scent, and you can't.
+Stay out of the mist where possible. Ulvsjael can track by scent when nobody can see, and most travelers cannot. Anyone who gets lost can find the outlet and follow it downstream to the coast.
 
-The outlet stream provides a landmark for navigation. Follow it southwest to reach the coast south of the Bay of Wolves.
+<!-- author-notes -->
+- Corrected from the painted map. The lake is drawn about three miles across (this page said six). It stands in open country about 45 miles from the nearest trees (this page put it at the forest edge, with the forest thinning along its southern shore). One river enters from the east, fed by branches inside the forest. The outlet runs south and then west and reaches the sea about 20 miles west of the lake (this page said it flowed southwest).
+- The painted label appears to read "Tormluk Lake". The page name is unchanged.

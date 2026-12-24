@@ -2,7 +2,7 @@
 id: "creature-hushfluke"
 name: "Hushfluke"
 entityType: creature
-blurb: "A finger-length fen parasite that rides larger swamp fauna in clotting swarms, drinks without ever being felt, and carries the grey wilt between hosts."
+blurb: "A finger-length fen parasite that clings to larger swamp animals in swarms. Its bite is painless, and it carries the grey wilt between hosts."
 tags: ["creature", "swamp", "parasite", "swarm", "disease"]
 weight: footnote
 atmosphere: nature
@@ -15,9 +15,11 @@ review:
   aiWritten: false
   action: keep
 ---
-The hushfluke is a finger-length flatworm of the Plenjorn fens that rides larger swamp fauna in clotting red swarms and drinks without ever being felt. Its bite carries a numbing, so a greywither hung with a hundred of them feels nothing, and so does the trade-ox a clot drops onto in the byre, and so does the Glivornaxi drover who pulls one out of his boot a day too late. They hang in the reeds as threads, then latch on as a wading thing passes and let go fat. Fish strain them from the shallows by the mouthful; a gloamtoad will take a whole clot off a passing carcass; they sit at the very bottom of the fen's web and feed nearly everything above them. The danger in them is not the blood they take. It is what they carry from one warm body to the next — the grey wilt, drunk out of a sick greywither in the deep fen and spat into a sound herd two valleys over, which is why the wasting turns up in byres no apex has come within a mile of.
+The hushfluke is a finger-length parasitic flatworm of the Plenjorn fens. It hangs in the reeds as a thin thread until an animal wades past, then latches on, drinks until it is fat with blood, and drops off. Hushflukes feed in swarms that cling together in red clots. Their bite numbs the skin, so a greywither carrying a hundred of them feels nothing. A trade-ox feels nothing either when a clot drops onto it in the byre, and a Glivornaxi drover may pull a fluke out of his boot a day after it bit him. Fish strain them from the shallows by the mouthful, and a gloamtoad will take a whole clot off a passing carcass. Nearly every animal above them in the fen eats them.
 
-*The numbered herd.* A Glivornaxi cattle-line is dying of the grey wilt with no greywither anywhere near the byre, and the drovers cannot understand it until someone thinks to check the new trade-ox bought downriver and finds it grey with sleeping flukes. The line can still be saved, but only by finding every carrier-beast in the herd and culling it before the wilt finishes the rest — and the orcs who sold the ox have a herd of their own they have not checked.
+Hushflukes are dangerous mainly because they carry the grey wilt, a wasting disease that turns the skin and then the flesh grey and kills over a matter of weeks. They pick it up from a sick greywither in the deep fen and pass it on when they bite their next host, which may be in a healthy herd two valleys away. This is why the wilt breaks out in byres that no greywither has come within a mile of.
+
+*The numbered herd.* A Glivornaxi herd is dying of the grey wilt with no greywither anywhere near the byre. The drovers cannot explain it until someone thinks to check the new trade-ox they bought downriver and finds its hide grey with sleeping flukes. The herd can still be saved if every animal carrying flukes is found and culled before the wilt kills the rest. The orcs who sold the ox have a herd of their own, and they have not checked it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

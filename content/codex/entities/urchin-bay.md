@@ -9,6 +9,6 @@ sources: ["all_sections_formatted/Clueanda.md#L821"]
 relations:
   - { rel: spatial, kind: within, target: "514" }
 ---
-The large bay south of Oyster Bay, named for the giant urchins that make it treacherous. The waters are deeper, colder, and far more dangerous. Ships that venture in report seeing massive spined shapes in the murky depths—and those are the ships that come back.
+Urchin Bay is the large bay south of Oyster Bay, named for the giant urchins that make it treacherous. Its waters are deeper and colder than Oyster Bay's, and far more dangerous. Some of the ships that venture in never come back. Crews that do return report seeing massive spined shapes in the murky depths.
 
-Rumors persist of treasure in Urchin Bay—centuries of wrecked ships accumulated on the bottom. Expeditions occasionally form to recover it. Most fail expensively.
+Centuries of wrecked ships have accumulated on the bottom, and rumors persist of treasure among them. Expeditions occasionally form to recover it. Most fail expensively.

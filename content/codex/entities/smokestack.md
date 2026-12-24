@@ -14,6 +14,6 @@ review:
   action: keep
   notes: "Smokestack volcano on New Chimea's S border shared with Vystrilik; coord [306,267] at the boundary; matches region body. Coherent."
 ---
-The volcanic peak at New Chimea's southern border, shared with Vystrilik. Smokestack perpetually vents steam and sulfurous gases—on clear days, the plume is visible from 50 miles at sea, serving as a navigation landmark for ships approaching the coast.
+Smokestack is an active volcano on New Chimea's southern border, and the border with Vystrilik runs across it. It vents steam and sulfurous gas all the time. On clear days sailors can see the plume from 50 miles out at sea, and ships approaching the coast steer by it.
 
-The volcano is active but not violently so—minor eruptions occur every few decades, producing lava flows that rarely threaten settled areas. The volcanic soil in the surrounding lowlands is extraordinarily fertile. A settlement of the same name clings to the mountain's slopes, processing sulfur and volcanic minerals.
+Minor eruptions come every few decades, and their lava flows rarely threaten settled areas. The volcanic soil makes the surrounding lowlands extremely fertile. A settlement on the slopes, also called Smokestack, processes sulfur and other volcanic minerals.

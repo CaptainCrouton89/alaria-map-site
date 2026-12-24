@@ -2,7 +2,7 @@
 id: "creature-ironfettle"
 name: "Ironfettle"
 entityType: creature
-blurb: "A binding-casting that closed wrong and never stopped leaking, stalking the ashen ruins as a hulk of corroded pact-iron that ruptures when it dies."
+blurb: "A walking hulk of corroded pact-iron, left by a binding that failed in the casting. It crushes whatever it can grip and bursts into fire when it dies."
 tags: ["creature", "daemon-spawned", "ruins", "corruption", "brute"]
 weight: standard
 atmosphere: cursed
@@ -15,19 +15,27 @@ review:
   aiWritten: false
   action: keep
 ---
-Ironfettles are failed bindings in pact-iron, each one closed around a trapped piece of fire-power so poorly that the casting still leaks and tries to finish itself. The strain began the way the forge-corruption began: a working in the Celestial Forges went bad in the casting. The worst of that corruption stayed in the machinery and ate it; this piece tore loose and walked out. It came down into the Shtaneres ruins as a hulk a head taller than a horse, corroded along every seam, glowing dull at the cracks where the trapped fire bleeds. The leak drives it through the rubble. Every moving body becomes something to grip, and every gripped thing is crushed because holding is the only behavior the wrong casting left it.
+An Ironfettle is a failed magical binding in the shape of a walking iron hulk. It is made of pact-iron closed around a trapped piece of fire-power, and it was closed so badly that the fire still leaks out. It stands a head taller than a horse. Every seam is corroded, and the cracks glow dull where the fire bleeds through.
+
+The strain began in the Celestial Forges, when a working went bad in the casting and became the forge-corruption. Most of that corruption stayed in the machinery and ate it. One piece tore loose, walked out, and came down into the Shtaneres ruins, where Ironfettles now wander the rubble. The leak keeps them moving. An Ironfettle grabs any moving body it can reach and crushes it, because gripping and holding is the only thing the failed casting still knows how to do.
 
 ### What went wrong
 
-The forges bound power into things on purpose — that was the craft. A binding that closes clean is a sealed thing, quiet, finished. The Ironfettle is what happens when the close goes wrong at the last turn: the power is caught in motion, forced through the same unfinished bind again and again, and the casting keeps tightening around a conclusion it can never reach. The leak is the symptom. Fire-current weeps out of the corroded seams, and the iron drinks it back, and the cycle has no end built into it because the end was the part that failed. Strike it with a working of your own and the botched bind spits the interference straight back at the caster, a reflex it cannot help — the casting was built to reject foreign power.
+The smiths of the forges bound power into objects as their ordinary craft. When a binding closes properly, the power is sealed inside and the object goes quiet. In an Ironfettle the binding failed at the last step, while the power was still moving. The casting keeps trying to finish, and it tightens a little more each time without ever closing. Fire seeps out through the corroded seams, the iron draws it back in, and the cycle starts again.
 
-### The danger in the dying
+The original casting was also built to reject foreign power, and that part still works. When a spell hits an Ironfettle, the binding throws some of its leaking fire back at the caster. The creature does not choose to do this and cannot stop it.
 
-The thing to know before fighting one is that killing it is the most dangerous moment. While it stands, the leak is slow and the bound fire stays mostly inside the iron. Break the frame and the binding that was holding all of it at once lets go at once. An Ironfettle that drops releases everything it was carrying in a single rupture, a gout of the bound fire thrown out in every direction, and a party that put it down at close range standing in a tight ruin corridor learns this the hard way. The ones who hunt Ironfettles deliberately bleed them down at reach and then put the last blow in from as far back as they can manage, because the corpse is the trap.
+### When one is killed
 
-### What feeds on the leak
+An Ironfettle is most dangerous at the moment it dies. While it stands, the leak is slow and most of the fire stays inside the iron. When the frame breaks, the binding gives way and all of that fire bursts out at once in every direction. A party that finishes one at close range in a narrow ruin corridor will be caught in the blast.
 
-It leaves a trail, and the trail has a low ecology of its own. Where an Ironfettle has stood a while, the slag it sheds cools into the warm metal the Scrapclout packs follow, and the Thornchar comes up thick in the cinder it scatters, and the Cindershard vermin nest in the seams of whatever it has crushed. None of them go near it living. They work the line behind it, the way scavengers work behind any large dangerous thing, and a tracker who can read a ruin can find an Ironfettle by following its scavengers forward to the place they will not go.
+People who hunt Ironfettles on purpose wear them down from a distance, then strike the last blow from as far back as they can manage.
+
+### What follows its trail
+
+An Ironfettle sheds slag and scatters cinder wherever it stands for a while, and other things in the ruins live on what it leaves. Scrapclout packs follow the warm metal as the slag cools. Thornchar grows thick in the cinder. Cindershards, a kind of slag-crusted vermin, nest in the seams of whatever the Ironfettle has crushed.
+
+None of them will go near a living Ironfettle. They keep to the trail behind it, so a tracker who knows the ruins can follow the scavengers forward to find one. It will be just past the point where they refuse to go any farther.
 
 <!-- author-notes -->
 GM answer: the in-text question — why it walks and crushes with no purpose — is answered in body: the leak drives it and "hold/crush" is the only behavior the failed binding left it. No hidden mystery beyond that; it is a brute, and the live lever is the death-rupture (kill it wrong and the corpse detonates), plus the spell-reflection that punishes casters.

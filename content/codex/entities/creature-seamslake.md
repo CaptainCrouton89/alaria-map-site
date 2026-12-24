@@ -2,7 +2,7 @@
 id: "creature-seamslake"
 name: "Seamslake"
 entityType: creature
-blurb: "An acid-ooze that lives inside stone, spread through hairline seams, waiting for the cave to wedge prey into reach — a wall that bites."
+blurb: "An acid-ooze that lives inside stone, spread through hairline seams, and dissolves whatever gets stuck in the cracks of a cave."
 tags: ["creature", "ooze", "cave", "lurker"]
 weight: minor
 atmosphere: dangerous
@@ -15,21 +15,23 @@ review:
   aiWritten: false
   action: keep
 ---
-A seamslake is an acid-ooze that lives inside the stone rather than on it. It spends its life as a film no thicker than water, spread through the hairline seams and bedding-planes of deep rock, and it feeds on whatever the cave has already trapped for it: a beast wedged dead in a crevice, a climber pinned in a chimney, the slow rain of guano and bone into a crack. When something warm and stuck comes within reach of a seam it occupies, the film gathers, pours out of the rock as a grey pseudopod, and folds the catch back into the stone to dissolve at the pace of a thing that is never in a hurry.
+A seamslake is an acid-ooze that lives inside stone. It spends its life as a film no thicker than water, spread through the hairline seams and bedding planes of deep rock, and it feeds on whatever gets stuck there. That may be a beast wedged dead in a crevice or a climber pinned in a chimney. Between larger meals it lives on the guano and bone that fall into the cracks. When something warm is caught within reach of its seam, the film gathers and pours out of the rock as a grey pseudopod, then pulls the catch back into the stone and dissolves it slowly.
 
 ### What it takes
 
-The seamslake does not hunt. It collects. In the Caves of Nykthos it works the same passages a wickbloom lights, and for the same reason a wickbloom lights them — the glow draws fungivores into the dark, the fungivores draw what eats them, and a fair share of what eats them ends the night wedged in a crack with a seamslake already spread through it. It is the cave's quiet undertaker. Whatever the lure brings down and the deeper hunters leave half-finished drains, in the end, into a seam, and the seam is rarely empty.
+In the Caves of Nykthos, seamslakes live along the same passages as the wickbloom, a glowing cave fungus. The wickbloom's light draws fungivores into the dark, and the fungivores draw predators. A fair share of those predators end the night wedged in a crack that already has a seamslake spread through it. The ooze also takes the carcasses that the cave's deeper hunters leave half eaten, once the remains drain down into its seam. With so much food coming to them, few seams in these passages are empty.
 
-### The danger and the handle
+### Dealing with one
 
-For a delving party the seamslake is a hazard of where you put your hand. It shrugs off the torch and the cold a cave-crew carries, and it cannot be starved out on any useful schedule, so the honest defense is reading the wall. A damp seam weeping in otherwise dry rock, a mineral vein gone too glossy for the stone around it, is a seamslake more often than it is water, and the deep-clans of the Aqueandrekons test a doubtful seam with a thrown stone before they ever set a palm to it. Brushed by mistake, it grabs and drags a limb into the crack and begins to drink through the skin; a weapon set against it pits and fails within a turn. Out on open floor, away from its seams, it is slow and very nearly helpless. Everything dangerous about it depends on the rock.
+For a delving party, the danger is in where they put their hands. A seamslake that is brushed by mistake grabs the limb, drags it into the crack, and begins dissolving the skin. A weapon used against it pits and fails within a turn. The ooze resists both the torches and the cold that a cave crew carries, and starving it out takes too long to be useful.
+
+The best defense is to check the wall before touching it. A damp seam weeping in otherwise dry rock is more often a seamslake than water, and so is a mineral vein that looks too glossy for the stone around it. The deep-clans of the Aqueandrekons throw a stone at a doubtful seam before they set a palm to it. On open floor, away from its seams, a seamslake is slow and nearly helpless, so a party that can draw one out of the rock has the advantage.
 
 ### Hooks
 
-*The narrow way.* The fastest route through a stretch of the deep caves runs a body-width crawl that two parties have now turned back from bleeding, the survivors swearing the wall took hold of them. A seamslake has settled the crawl, and the only quick way through the mountain is now a passage that grips. The clan that holds the upper galleries will pay to have it cleared or the route honestly re-mapped before they lose another scout to it.
+*The narrow way.* The fastest route through one stretch of the deep caves is a crawl no wider than a body. A seamslake has settled in it. Two parties have turned back bleeding, and the survivors swear the wall took hold of them. The clan that holds the upper galleries has already lost a scout there, and it will pay to have the crawl cleared, or the route honestly re-mapped, before it loses another.
 
-*The wedged dead.* A delver who went missing in the lower passages has turned up as a hand of clean bones jammed in a seam, and what they were carrying when they died — a sealed clan-record, by the shape of the case — is in the crack with the seamslake still wrapped around it. Recovering the case means reaching into a wall that will reach back, in the dark, while the thing decides whether the hand is food.
+*The wedged dead.* A delver who went missing in the lower passages has been found as a hand of clean bones jammed in a seam. The case they were carrying is still in the crack, and its shape suggests a sealed clan-record. The seamslake is wrapped around it. To recover the case, someone has to reach into the seam in the dark, where the ooze will seize any hand that comes close.
 
 <!-- author-notes -->
 WHAT IT IS — the EMPTY-niche cave ooze: an acid-slime that lives INSIDE stone seams and digests what the cave traps. Role lurker, CR 2, minor weight. Fills the ooze niche with a feeding mode distinct from every neighbor (see dedup). Natural creature, no cosmology/strand involvement.

@@ -2,7 +2,7 @@
 id: "creature-fleethaze"
 name: "Fleethaze"
 entityType: creature
-blurb: "A skittish dune herd-beast that runs itself to death chasing mirages, drawn to false water no other animal will trust."
+blurb: "A skittish herd-beast of the Luquihn dunes that runs itself to death chasing mirages no other animal there will follow."
 tags: ["creature", "desert", "prey", "herd", "skirmisher"]
 weight: footnote
 atmosphere: nature
@@ -15,11 +15,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A fleethaze is a lean, fast herd-beast of the Luquihn dunes that cannot tell true water from a lie and chases both. It runs in loose droves between the season's wells, quick and skittish and built for nothing but distance, and its one fatal flaw is the thing it is named for: a standing shimmer of false water pulls it harder than the real wells do, and it will run a herd half to death getting there. Where a noonmirage stands, fleethaze bones lie thickest. The drovers who follow the herds for meat read the desert by them — a drove streaming flat-out toward an empty hollow marks a mirage-ground better than any map, and a wise herder turns the other way.
+A fleethaze is a lean, fast herd-beast of the Luquihn dunes that cannot tell a mirage from real water. It lives in loose droves that move between the season's wells, and it is skittish and built to cover distance. A mirage that stays in one place draws it more strongly than a real well does, and a herd will run itself half to death trying to reach one. Fleethaze bones lie thickest around a noonmirage, a creature that haunts a dry well or hollow and makes a false oasis appear there.
 
-They are the base of the Kalamesh and Luquihn food web and they know it. A gyrepinion takes them off the false-oasis grounds where they mill, weak and gathered; wakepickers fall on the ones the bird leaves; the herd's whole life is spent moving and being eaten from. A fleethaze fights only to make room to run, a kick and a bolt, and a drove scatters at the first blood and re-forms a mile on, fewer.
+Drovers follow the herds for meat and use them to read the desert. When a drove runs flat-out toward an empty hollow, there is a mirage there, and the herd shows the place more reliably than any map. A sensible herder turns the other way.
 
-*The drove that points.* A caravan-scout swears a fleethaze herd has been running the same dead hollow for a week, and he wants to know what is out there worth a herd killing itself over — which is the right question asked of the wrong danger, because what the drove points at is the trap that is killing it, and it will take him too.
+Fleethaze are the base of the food web in the Luquihn and in the Kalamesh dunes in its northeast. A gyrepinion, the giant hunting bird of the Kalamesh, takes them at the false oases, where they mill about in a weak and crowded herd. Packs of wakepickers then eat what the bird leaves. A fleethaze fights only when it is cornered, and it kicks to clear enough room to bolt. The whole drove scatters when the first animal is wounded, then gathers again about a mile away with fewer in it.
+
+*The drove that points.* A caravan-scout swears that a fleethaze herd has been running to the same dead hollow for a week. He thinks there must be something valuable out there if a herd will kill itself to reach it, and he wants to know what it is. The herd is running to a mirage, and the mirage is a trap that is killing it. If the scout goes to look, it will take him too.
 
 <!-- author-notes -->
 GM answer: the fleethaze's compulsive mirage-chasing (statblock Mirage-Drawn: disadvantage vs water/oasis illusions) is the prey-base lever — a living detector of noonmirage grounds, and the bait that stocks them. The hook's answer: the dead hollow holds a noonmirage, and the drove is the warning sign, not the reward.

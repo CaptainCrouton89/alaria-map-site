@@ -9,14 +9,8 @@ sources: ["all_sections_formatted/Aboyinzu.md#L3722"]
 relations:
   - { rel: spatial, kind: within, target: "1806" }
 ---
-The coastal lowlands southeast of Seyiy, where the Elder Wilds meet the Slumbering Abyss.
+The Runeglades are the coastal lowlands southeast of Seyiy, where the Elder Wilds meet the Slumbering Abyss. They flood every year. When the seasonal rains come and the rivers swell, the entire region becomes a shallow inland sea. The jungle here has adapted to it: many trees stand on stilt roots, mats of vegetation float on the surface, and the wildlife climbs higher as the water rises instead of leaving for dry ground.
 
-The Runeglades flood every year. When the seasonal rains come and the rivers swell, the entire region becomes a shallow inland sea. The jungle here has adapted—trees with stilt roots, floating vegetation mats, wildlife that migrates vertically rather than horizontally.
+Pods of freshwater dolphins swim up from the ocean with the flood and move through the drowned forest, hunting fish driven from the deeper channels. They are more intelligent than ordinary dolphins. They follow boats and respond to calls, and the clicks and whistles they exchange appear to carry complex information.
 
-And the dolphins come.
-
-Swimming up from the ocean, pods of freshwater dolphins navigate the flooded forest, hunting fish driven from the deeper channels. They're more intelligent than they should be—following boats, responding to calls, apparently communicating among themselves with clicks and whistles that carry complex information.
-
-The local name "Runeglades" comes from markings found on certain trees and stones—patterns that might be Shemazari writing, might be natural formations, might be something else entirely. During flood season, some of these marked surfaces glow faintly beneath the water. No one has explained why.
-
----
+The local name "Runeglades" comes from patterns found on certain trees and stones. They might be Shemazari writing, natural formations, or something else entirely. During flood season some of the marked surfaces glow faintly beneath the water, and no one has explained why.

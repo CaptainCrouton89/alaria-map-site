@@ -2,7 +2,7 @@
 id: "4106"
 name: "East Whitewall"
 entityType: wilderness
-blurb: "The first major face of cliffs in Venalthier, home to the Nabuhe dwarves who have carved extensive mining operations into the frozen stone."
+blurb: "The first major line of cliffs a traveler from the north meets in Venalthier. The Nabuhe dwarves live here and mine Frostfire deep in the frozen rock."
 coordinates: [107, 589]
 zoomLevel: 3
 tags: ["cliffs", "geography"]
@@ -16,14 +16,12 @@ review:
   action: keep
   notes: "Concise; Nabuhe Frostfire-mine hook on-theme; East Whitewall placement matches coords. Keep."
 ---
-The first major face of cliffs in Venalthier, home to the Nabuhe dwarves who have carved extensive mining operations into the frozen stone.
+East Whitewall is the first major line of cliffs a traveler from the north meets in Venalthier. The Nabuhe, a clan of dwarves adapted to the region's extreme cold, live here and have carved extensive mines into the frozen stone. They survive on what those mines produce.
 
-#### Nabuhe Dwarves
+### Frostfire mines
 
-A clan of dwarves adapted to the extreme cold of Venalthier, the Nabuhe have survived in this harsh environment by mining the unique resource that makes life possible in the frozen wastes.
+Deep inside East Whitewall, the Nabuhe mine Frostfire, a magical material that burns from within and gives off heat without using any fuel. It is the only reliable source of heat in the frozen south, so people here value it above gold or gems.
 
-#### Frostfire Mines
+Frostfire also has immense power over fear. A person who wields it can stir up terror in other people and use that terror to manipulate them. Anyone who gets hold of Frostfire for warmth therefore also holds a dangerous weapon.
 
-Deep within East Whitewall, the Nabuhe mine Frostfire—a miraculous material that burns from within, emitting warmth without consuming fuel. This is the only reliable source of heat for the dwarves in the southern frozen regions, making it more valuable than gold or gems.
-
-However, Frostfire possesses a darker property: it has immense power to control people's fear. Those who wield Frostfire can manipulate the primal terror in others' hearts, granting them formidable abilities of psychological manipulation. This dual nature—life-giving warmth and mind-controlling power—makes Frostfire both essential and dangerous. The Nabuhe guard their monopoly on this resource jealously, knowing that losing control of the Frostfire trade would mean losing their survival advantage in Venalthier's brutal climate.
+The Nabuhe have a monopoly on Frostfire and guard it jealously. If they lost control of the trade, they would lose the advantage that keeps them alive in Venalthier.

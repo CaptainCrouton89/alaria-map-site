@@ -2,7 +2,7 @@
 id: "creature-drossbloom"
 name: "Drossbloom"
 entityType: creature
-blurb: "A failed Vyko casting that eats foundry machinery and grows the next slag-horror from its cooled corpse."
+blurb: "A failed Vyko casting that corrodes foundry machinery. When it is killed, its cooled remains can grow into another one."
 tags: ["creature", "aberration", "astral", "forge-failure", "brute"]
 weight: standard
 atmosphere: ominous
@@ -15,29 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A Drossbloom is what a Vyko casting becomes when the working fails and the heat keeps pouring in anyway — a thing that was meant to be a tool and is now a slow corruption with arms, eating the foundry it should have served. It does not hunger the way an animal hungers. It corrodes. Everything worked, everything cast, everything the star-smiths made to last forever pits and runs where the Drossbloom touches it, and the horror feeds on the ruin the way the forge once fed on ore.
+A Drossbloom is a Vyko casting that went wrong and came alive, a huge mass of slag and half-molten iron that corrodes any worked metal it comes near. It was meant to be a tool for the foundry. Now it feeds on the foundry, eating through machinery and castings that the star-smiths made to last forever. Killing one is only part of the job, because its remains can grow into another.
 
-### The casting that would not set
+### How a casting goes wrong
 
-Every Drossbloom traces back to a single moment on a single line: a working that drew the fire-current in and could not hold it. The Vyko cast with the Yolus fire drawn down into the forge, and a casting that took the heat wrong did not simply fail and cool. It kept taking heat. The fire-current it was meant to bind ran loose inside the half-made thing and went on running, fusing slag to half-formed iron, building a body out of its own botched making, until what climbed off the cooling-bed was a standing fault the foundry's heat keeps alive: the casting half-made, the slag fused over it, the fire still pouring in.
+The Vyko, the astral elves who forged the stars, drew fire down from the Yolus leyline into their forges and bound it into the metal as they cast. Sometimes a casting took the heat wrong and could not hold the fire. Most bad castings simply cool. This kind kept drawing in heat, and the loose fire inside it fused slag onto the half-formed iron until the thing had a body. Then it climbed off the cooling-bed. The heat of the foundry has kept it alive ever since.
 
-It is huge and graceless, a Drossbloom, a hunched mass of fused slag and run metal that drags itself along on self-grown limbs. The seams of it weep molten threads. Where it has lain a while the floor is etched and pitted, and the machinery nearest it has the soft, rotten look of iron that has been eaten from within.
+A Drossbloom is hunched and graceless, and it drags itself along on limbs it grew for itself. Molten metal weeps in threads from its seams. Where it has lain for a while the floor is etched and pitted, and the nearest machinery looks soft and rotten, like iron eaten from within.
 
-### What it does to the work
+### What it does to a foundry
 
-The Drossbloom corrodes, and in a Vyko foundry that is the worst thing a creature can do. It does not have to land a blow to do harm — standing near the great mechanisms is enough, and the seams of a construct that lingers in its presence begin to pit and run on their own. This is why the foundries fear it more than they fear anything that merely kills. The Fornace that runs the dead forge throws its woken servitors at the Drossbloom as a fault to be cleared, and loses ground to it season by season, because the corruption eats the machinery faster than the foundry can replace what it loses. A foundry that takes a Drossbloom into its lower bays and does not root it out will, given time, simply stop being a foundry.
+A Drossbloom can ruin a machine without striking it. When it lingers near a construct or one of the great mechanisms, the seams of the metal begin to pit and run. This goes on whether or not anyone is fighting it, so a foundry has more to fear from a Drossbloom than from a monster that only kills people. If one gets into the lower bays and nobody roots it out, it will in time destroy every working machine in the place.
 
-It is not subtle and it cannot be reasoned with. It corrodes. What comes near gets lashed apart, and when pressed it sheds a wave of half-molten dross that burns and eats at once. The thing to understand is that it is winning slowly, all the time, whether anyone is fighting it or not.
+The Fornace, the great construct that still runs one of the abandoned forges, has a Drossbloom in its own foundry. It treats the creature as a fault to be cleared and sends its woken servitors to attack it. It loses ground every season, because the corrosion destroys machinery faster than the foundry can replace it.
 
-### The seed it leaves
+A Drossbloom cannot be reasoned with. It lashes out at anything that comes close, and when pressed it sheds a wave of half-molten dross that burns and corrodes at once.
 
-Put a Drossbloom down and it does not bleed out or fall to pieces. It slumps, and it cools, and the run metal of it glasses over into a single dark slag-bloom on the foundry floor. Left in the standing heat of a working forge, that bloom does not stay a corpse. It thickens. Over a span of weeks it ticks and weeps and draws the ambient forge-heat into itself, and a new Drossbloom rises from the seed of the old one, the same fault running again. Hauled out of the heat, shattered, or chilled within that span, the bloom dies inert and nothing rises. So killing the Drossbloom is the easy half. The foundry that means to be rid of it has to find the seed afterward — and a foundry is a large place to hunt one cooling glassy lump that does not want to be found.
+### The slag-bloom
+
+A Drossbloom that is killed slumps where it stands. As it cools, the molten metal hardens into a single dark, glassy lump on the foundry floor, called a slag-bloom. If the slag-bloom is left in the standing heat of a working forge, it draws that heat in and thickens, ticking and weeping as it grows. After several weeks a new Drossbloom rises from it.
+
+The slag-bloom dies for good if someone shatters it, chills it, or hauls it out of the heat before then. Finding it is usually harder than killing the Drossbloom was, because a foundry is a very large place to search for one lump of slag.
 
 ### Hooks
 
-*The bay that keeps producing the same horror.* A salvage crew has killed the thing in the lower bay twice now, and twice it has come back within the month, and they have begun to suspect — correctly — that they are killing the parent and leaving the seed. They will pay well for someone who can read the foundry-heat and find the slag-bloom before it sets, because every cycle they lose more of the machinery they came to strip, and the corrosion is spreading toward the bays that still hold value.
+*The bay that keeps producing the same horror.* A salvage crew has killed the Drossbloom in the lower bay of a foundry twice, and both times it was back within the month. They have begun to suspect, correctly, that it is growing back from what they leave on the floor. They will pay well for someone who can read the heat of the foundry and find the slag-bloom before it finishes growing. Each time the creature returns they lose more of the machinery they came to strip, and the corrosion is spreading toward the bays that still hold anything valuable.
 
-*The race against the corrosion.* A Drossbloom has been eating its way toward the Fornace's own core for a season, and a gallery watcher has mapped the last machinery standing between them. When that barrier fails, the foundry's central engine will stand exposed for the first time in an age. Two factions now want to be in that bay when it happens — one to take the unspent star-fire, one to destroy the Drossbloom before it reaches the core — and the Drossbloom does not care which arrives first.
+*The race against the corrosion.* A Drossbloom has spent a season eating its way toward the core of the Fornace, and a watcher in one of the galleries has mapped the last machinery standing between them. When that machinery fails, the core will be exposed for the first time in an age. Two factions want to be in the bay when it happens. One means to take the unspent star-fire inside the core, and the other means to destroy the Drossbloom before it gets there. The Drossbloom will lash out at either of them.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

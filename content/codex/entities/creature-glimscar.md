@@ -2,7 +2,7 @@
 id: "creature-glimscar"
 name: "Glimscar"
 entityType: creature
-blurb: "A dark-shelled beast born where an over-granted sun-miracle fused rock to glass; it hoards captured daylight inside and flares it blind when struck."
+blurb: "A black-shelled beast born where a miracle granted too much sunlight and fused rock to glass; it hoards daylight inside its shell and blinds attackers with it when struck."
 tags: ["creature", "light", "mountain", "daemon-spawned"]
 weight: standard
 atmosphere: dangerous
@@ -16,27 +16,37 @@ review:
   aiWritten: false
   action: keep
 ---
-A glimscar is captured daylight that has grown a body around its hunger to keep it. It is the wrong end of an Aureum miracle. The sun-dwarves swore their whole civilization to carry light a mile underground and never to hoard it, and where that vow held, light moved down the mirror-chains and fed the deep. Where the vow broke, it pooled. A glimscar is what pooled light becomes when it is left masterless in a dead vault: a low, fast, dark-shelled thing with a furnace shut inside it, scuttling the fused glass of the scar that made it and lashing with the edge of the light it will not let go.
+A glimscar is a fast, low-slung predator with a shell of black glass and a store of captured daylight inside it. It lives in the wrecked sun-works of the Aureum, the dwarves who once piped sunlight a mile underground through chains of mirrors. The Aureum swore to keep that light moving and never to hoard it. A glimscar hoards it. It forms where a large amount of their light spilled in a dead vault with nobody left to tend it, and it fights to keep every bit it has.
 
 ### Where they wake
 
-Aurigeum holds the captured sun in trust, and his miracles are slow and measured, light decanted and passed down a chain on schedule. A glimscar is what a fast miracle leaves. When an Aureum hall went desperate — a deep-creature breach, a chain failing with the dark already coming up the shafts — and a glass-tender prayed for more light than the vessels could hold, the patron sometimes answered past the safe measure. The over-granted light burst the distribution vault, fused the rock around it to a black glass scar, and ran out raw with no chain left to carry it and no tender left to name the mirrors. In that scar, in the standing pool of spilled and sworn-over light, the radiance draws up into a shape and a appetite. The Blood Mountains hold the most of them, in the failed Aureum country Chimea overran, where the old sun-works stand dark and a few of them died loud.
+Aurigeum, the daemon the Aureum worship, holds the captured sun in trust. His miracles are normally slow and measured, with the light drawn off as a liquid and passed down the mirror-chain on a schedule. Glimscars come from the times he gave too much at once.
+
+This happened in halls that were about to fall. Creatures from the deep had broken in, or the chain was failing and the dark was already coming up the shafts, and a glass-tender prayed for more light than the vessels could hold. Sometimes Aurigeum granted it. The light burst the distribution vault and fused the surrounding rock into a scar of black glass. With no chain left to carry it and no tender left to name the mirrors, which is what lets them hold his light, it pooled in the scar. In time the pool drew together into a body with an appetite.
+
+Most glimscars live in the Blood Mountains, in the Aureum country that Chimea overran. Most of the old sun-works there went dark when their light ran out, but a few burst this way.
 
 ### The light it keeps
 
-A glimscar is made from decanted, oath-bound light shut inside a shell of cooled black glass that it carries like a lantern with the slide closed. It casts an ordinary shadow. It can lie unlit in a crack in the scar and be missed entirely. It keeps the light in, the way the Nydor keep theirs, and parts with a measure only to flay you with it. This is a hunter that has swallowed a light and means to keep it.
+The glimscar's body is Aureum light, still bound by their oath, shut inside a shell of cooled black glass. The shell works like a lantern with its slide closed. No light leaks out, so the creature casts an ordinary shadow and can lie unlit in a crack in the scar where a party may walk straight past it. It lets light out only to attack or to escape.
+
+It also takes light in. A glimscar can drink the lamplight and torchlight around it, and a gallery that has grown darker than its lamps should allow may have one nearby.
 
 ### How it fights
 
-A glimscar runs the broken glass faster than a thing its size should, edges-first, and strikes with limbs that carry a banked seam of daylight along their working faces, so the cut burns as much as it parts. It would rather not spend its hoard. Cornered, or struck hard enough to crack the shell, it vents — a soundless flash of the daylight it has been holding, thrown out in a blinding ring that scours the eyes of everything near it while the glimscar darts clear on the dazzle and is gone behind a fold of glass before the spots clear. Worse where there are more than one. A scar that has woken several will drink the light out of the air between them as they close, dimming the ground a party stands on so that the only bright thing left in the world is the flash the moment before it lands.
+A glimscar runs across broken glass faster than a creature its size should be able to. A seam of stored daylight runs along the striking edge of each limb, so its blows cut and burn together.
+
+It does not like to spend its light. When it is cornered, or hit hard enough to crack the shell, it lets some go in a soundless flash that blinds everything close to it. While its attackers are blinking, it darts away behind a fold of glass.
+
+Several glimscars together are worse. As they close in they drink the light out of the air between them, and the ground around the party goes dark. The next bright thing the party sees is the flash.
 
 ### Hooks
 
-*The Last Lamp's neighbor.* The Aureum holding Candelum in the Blood Mountains are spending a sealed century-old tank of sunlight one rationed measure at a time, and a glimscar has taken up in the dark works one gallery over, drawn to the only live light left in the range. It has not breached the Lamp. It is waiting on the light, and the defenders cannot tell whether killing it spends fewer lives than feeding it does, or whether the flash when it dies will crack the very glass they are rationing.
+*The Last Lamp's neighbor.* The Aureum resistance called the Last Lamp holds Candelum, a hidden hall in the Blood Mountains. Its sealed tank of century-old sunlight is the only live light left in the range, and the defenders ration it one measure at a time. A glimscar has been drawn to it and has settled in the dark works one gallery over. It has not broken into the hall. It is waiting for the light. The defenders could feed it from their ration or try to kill it, and they cannot tell which would cost fewer lives. They also fear that the flash when it dies will crack the glass that holds their reserve.
 
-*The buyer of dark.* A Nydor agent has worked out what a glimscar is and wants one taken alive, because a beast that drinks the light out of a room and gives nothing back is the dead-sun heresy made flesh, and the agent's masters would pay to study how it holds what it holds. Caging a thing that flares blind when it is frightened is the problem they are hiring out.
+*The buyer of dark.* The Nydor broke away from the Aureum because they believe captured light is meant to be withheld, and they run their slave camps in artificial darkness. The Aureum call this the dead-sun heresy. A Nydor agent has worked out what a glimscar is and wants one taken alive. The agent's masters would pay to study how a beast can drink the light out of a room, keep it, and give nothing back. The agent is hiring people to cage it, and the difficulty is that it lets off a blinding flash when it is frightened.
 
-*The shadow that came back.* A surveyor charting the overrun Aureum works reports that a lamp-lit gallery he mapped as safe has gone dark in the weeks since, the air in it drinking torchlight faster than the torch can give, and he will not go back in. Something woke in the scar below and is climbing toward the last warmth, and it darkens the way ahead of itself as it comes.
+*The shadow that came back.* A surveyor charting the overrun Aureum works mapped one lamp-lit gallery as safe. In the weeks since, it has gone dark. The air in it swallows torchlight faster than a torch can give it, and he will not go back in. A glimscar has woken in the scar below and is climbing toward the last warmth in the works, darkening the passages ahead of it as it comes.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

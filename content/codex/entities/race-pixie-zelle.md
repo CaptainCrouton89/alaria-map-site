@@ -4,7 +4,7 @@ name: "Zelle"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "Theocratic pixies of Zelidia, condensed from a Faesong pool gone discordant; their High Priestesses feed the hungry current with sacrifice and hide their realm from a hostile world."
+blurb: "Theocratic jungle pixies formed from a soured pool of Faesong. Their High Priestesses feed it with sacrifice and hide their realm, Zelidia, from outsiders."
 relations:
   - { rel: culture, kind: subraceOf, target: "race-pixie" }
 sources:
@@ -13,14 +13,16 @@ review:
   aiWritten: false
   action: keep
 ---
-The Zelle are a people of the pixie, not a separate bloodline — a theocratic jungle society of guarded devotion and sacrifice, condensed from a current that has gone wrong.
+The Zelle are the pixies of Zelidia, a jungle theocracy that practices blood sacrifice and keeps outsiders away. They are the same stock as other pixies, with a culture shaped by the damaged magic they came from. Their wings are deep crimson and black, as bright as a butterfly's until something threatens them, when the patterns shift to warning colours.
 
-Every pixie condenses from a pool of Faesong, the world's feeling gathered thick enough to make a self. The Zelle condensed from a pool gone bad. The current that runs under Zelidia soured long ago — it did not fall silent the way a cut grove does; it turned hungry, and the voices in it learned to want. The Zelle are what that hunger made. Their wings are deep crimson and black, butterfly-bright until something threatens them, when the patterns shift to warning colours.
+Every pixie condenses from a pool of Faesong, the emotion that runs through the world as a current of music and gathers thickly in a few places. The current under Zelidia soured long ago. A grove that is cut down falls silent, but this current kept sounding and became hungry, and the voices in it began to want things. The Zelle condensed from that soured pool.
 
-A pixie tends the current it rose from, and the Zelle are no exception — but the current they tend is sick, and tending a sick current means feeding it. Their High Priestesses commune with the deep, hungry condensations of the soured pool, the things outsiders take for dark forest gods, and they feed them with sacrifice, because a starved discord turns on its own people first. What travellers call Zelle blood magic is only the soured current answering an offering. The matriarchy wards its realm from the world not out of plain cruelty but because a hungry song cannot be let to spread, and because a people built from one have learned that everything beyond the canopy comes, in the end, to take.
+Pixies tend the current they came from, and for the Zelle that means feeding it. Deep in the soured pool are other hungry beings that condensed from it, which outsiders take for dark forest gods. The High Priestesses commune with them and feed them with sacrifice, because if the current starves it will turn on the Zelle first. Travellers call the result Zelle blood magic. It is the soured current answering an offering.
 
-Theirs is not the only pool to sour, and fae of cleaner forests feel a wrongness travel the current whenever it carries word of Zelidia, for the current is one current everywhere. But the Zelle are no one's enemy by design. They are a people doing for a sick song what every fae does for a well one — keeping it, guarding it, refusing to let it die — and the horror of them is only the horror of what they were condensed to keep.
+The matriarchy wards its realm for two reasons. The hungry song must not be allowed to spread, and the Zelle have learned to expect that anyone who comes from beyond the canopy will eventually try to take something from them.
+
+Other pools have soured besides the one under Zelidia. All Faesong is a single current, so fae in healthy forests feel that something is wrong whenever it carries word of Zelidia. The Zelle did not set out to be anyone's enemy. They guard their song and keep it alive, as all fae do, and theirs survives on sacrifice.
 
 #### Aspects
 - Tends a current gone hungry
-- Feeds the song so it will not feed first
+- Feeds the song so it will not feed on the Zelle

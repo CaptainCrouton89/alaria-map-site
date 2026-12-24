@@ -2,15 +2,20 @@
 id: "4461"
 name: "Shamerei Bay"
 entityType: water
-blurb: "The western coast of the peninsula curves inward to form Shamerei Bay, where Thrallwood meets the sea."
+blurb: "A calm, deep bay on the west coast of the Zelidia Peninsula, avoided by sailors because of the warning-marker the Zelle left at its entrance."
 coordinates: [65, 327]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L905"]
 relations:
   - { rel: spatial, kind: within, target: "4446" }
 ---
-The western coast of the peninsula curves inward to form Shamerei Bay, where Thrallwood meets the sea. The bay takes its name from Shamerei the Defiant—a merchant captain who, according to legend, refused to pay tribute to Zelidia and attempted to establish a trading post on these shores.
+Shamerei Bay is a broad curve in the western coast of the Zelidia Peninsula. Thrallwood, a swamp-forest, meets the sea along its southern shore. The bay is named for Shamerei the Defiant, a merchant captain who refused to pay tribute to Zelidia and tried to set up a trading post here.
 
-The Zelle made an example of her. They did not kill her quickly. They did not kill her crew at all—instead, they released them to spread word of what happens to those who defy the pixie kingdom. The captain's bones were woven into a warning-marker that still stands at the bay's entrance, preserved by blood-magic against rot and time.
+The Zelle, the pixies who rule Zelidia, killed her slowly. They let her crew go so that the sailors would tell other ports what happens to those who defy Zelidia. Then they wove the captain's bones into a warning-marker at the entrance to the bay. It still stands, kept from rotting by blood-magic.
 
-No ships anchor in Shamerei Bay now. The waters are safe enough—calm, deep, well-sheltered from storms. But the warning remains, and sailors give the bay a wide berth. Only smugglers and the truly desperate make landfall here, hoping to slip into Thrallwood and reach... something. Whatever they're looking for, they rarely find it.
+The water is calm, deep and well sheltered from storms, but honest ships will not anchor here because of the marker. The only people who land are smugglers and the truly desperate, who hope to slip into Thrallwood unseen and search for something inside it. They rarely find what they came for. The forest works on anyone who lingers, and after a few days they stop wanting to leave.
+
+<!-- author-notes -->
+- The painted map shows the bay on the west coast of the Zelidia Peninsula, open to the west. Thrallwood reaches only its southern shore, so the text now says so. The Phalkrene Mountains and the Kameesi Jungle meet the rest of the coast.
+- The earlier text called Zelidia a "pixie kingdom". It is a theocracy under the High Priestesses (zelidia).
+- The effect of lingering in Thrallwood comes from that page (thrallwood). What the smugglers are looking for is not settled on either page.

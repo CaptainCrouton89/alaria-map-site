@@ -14,6 +14,9 @@ review:
   action: keep
   notes: "Coherent, on-theme, geo-consistent with map placement; no contradictions with coordinates."
 ---
-A range of dry, pale hills running through Aal Salma's interior, named for their ash-colored stone and thin, dusty soil. Little grows here except scrub grass and hardy thornbushes. The hills are hot in summer, cold in winter, and unpleasant year-round.
+The Ashen Hills are a range of dry, pale hills running through Aal Salma's interior, named for their ash-colored stone and thin, dusty soil. Little grows here except scrub grass and hardy thornbushes. The hills are hot in summer, cold in winter, and unpleasant all year.
 
-Despite their barrenness, the Ashen Hills hold value. Salt deposits in the eastern reaches supply Aal Salma's preserving industry. Ancient caves riddle the rock, used variously by hermits, outlaws, and—allegedly—pre-human cultures whose carvings still mark the deepest chambers. Miners and scholars both venture into the hills, though neither finds exactly what they're looking for.
+People come for the salt and the caves. Miners dig the salt deposits in the eastern reaches, which supply Aal Salma's preserving industry. The caves are ancient and run all through the rock. Hermits live in some of them and outlaws hide in others. Pre-human cultures used them first, and their carvings still mark the deepest chambers, where scholars go to study them.
+
+<!-- author-notes -->
+The earlier text said pre-human cultures "allegedly" used the caves. The page now states it as fact, because the carvings are there. Which people made them is not yet decided.

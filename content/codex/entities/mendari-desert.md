@@ -15,20 +15,20 @@ review:
   action: keep
   notes: "Coherent Mendari Desert (western Sandreach half). Geography consistent with map: badlands around Belu Jenari form eastern edge, Hills of Gezzeri to south, no permanent settlements (vs Dustforge in Luquihn). On-theme."
 ---
-The western portion of the Sandreach, separated from the Luquihn Desert to the east by Belu Jenari and the surrounding volcanic badlands. The Mendari is generally considered the more hostile of the two great Sandreach deserts—less water, fewer landmarks, and longer stretches of featureless dunes.
+The Mendari Desert is the western portion of the Sandreach. Belu Jenari and the volcanic badlands around it separate the Mendari from the Luquihn Desert to the east. Travelers generally consider the Mendari the more hostile of the two, because it has less water, fewer landmarks, and longer stretches of featureless dunes.
 
-#### Terrain
+### Terrain
 
-The Mendari transitions from rocky scrubland near the Hills of Gezzeri in the south to vast sand seas in the north. The central region is characterized by ergs—massive dune fields where individual dunes can reach heights of three hundred feet. These dunes migrate slowly westward, driven by prevailing winds off the Luquihn.
+In the south, near the Hills of Gezzeri, the Mendari is rocky scrubland. Farther north the scrub gives way to vast seas of sand. The central region is covered by ergs, which are massive dune fields, and single dunes there can reach three hundred feet. The prevailing winds blow in off the Luquihn and push the dunes slowly westward.
 
-Unlike the Luquihn Desert, which has scattered oases and the settled presence of Dustforge, the Mendari has no permanent settlements. Water sources are rare and often seasonal—travelers must carry everything they need or know the location of hidden cisterns maintained by desert nomads.
+The Luquihn has scattered oases and the city of Dustforge, but the Mendari has no permanent settlements. Its water sources are rare, and many of them are seasonal. Travelers must carry everything they need or know where to find the hidden cisterns that the desert nomads maintain.
 
-#### The Volcanic Boundary
+### The volcanic boundary
 
-The badlands around Belu Jenari form the eastern edge of the Mendari. This transitional zone is a maze of lava fields, obsidian outcroppings, and thermal vents. The ground is treacherous—thin crusts of cooite rock can collapse into hidden voids, and pockets of volcanic gas accumulate in low areas. Few travelers cross directly through the badlands; most skirt north or south around the volcano's flanks.
+The badlands around Belu Jenari form the eastern edge of the Mendari. They are a maze of lava fields, obsidian outcroppings, and thermal vents. Thin crusts of cooled rock can collapse under a traveler into hidden voids, and volcanic gas gathers in pockets on low ground. Few people cross the badlands directly. Most go around the volcano's flanks to the north or south.
 
-#### Inhabitants
+### Inhabitants
 
-The Mendari is home to scattered bands of desert nomads who move between seasonal water sources and trade with the settlements at the desert's edges. These groups are insular and suspicious of outsiders but will sometimes guide travelers in exchange for goods they cannot produce themselves—metal tools, medicine, and news from the wider world.
+Scattered bands of nomads live in the Mendari. They move between the seasonal water sources and trade with the settlements at the desert's edges. They keep to themselves and are suspicious of outsiders, but they will sometimes guide travelers in exchange for things they cannot produce themselves, such as metal tools and medicine. They also accept news from the wider world as payment.
 
-The Gezzerin of the Hills of Gezzeri sometimes venture into the southern Mendari, but they rarely travel far from their cliff dwellings. The deep desert belongs to those who know its rhythms.
+The Gezzerin of the Hills of Gezzeri sometimes venture into the southern Mendari, but they rarely travel far from their cliff dwellings. Only the nomads know the deep desert well enough to live there.

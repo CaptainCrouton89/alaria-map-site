@@ -2,7 +2,7 @@
 id: "creature-screeveil"
 name: "Screeveil"
 entityType: creature
-blurb: "A cold-blooded cornice glider that drops from updrafts onto the scree below, easy to outlast if you wait."
+blurb: "A cold-blooded mountain glider that drops onto travelers crossing open scree. Anyone who reaches cover and waits can outlast it."
 tags: ["creature", "mountain", "flyer", "lurker"]
 weight: standard
 atmosphere: nature
@@ -15,17 +15,19 @@ review:
   aiWritten: false
   action: keep
 ---
-A screeveil hunts by falling on what passes beneath it. It is a broad grey glider, thin as a held breath and wide as a cart, that hangs on the standing updraft below a snow-cornice with its wings set and never a flap, the same dirty white as the slope behind it, waiting for something soft to cross the open scree. Then it tips off the air and drops. The first a traveler knows of a screeveil is the shadow and the cold and the weight.
+A screeveil is a broad, thin glider, as wide as a cart, that hunts by dropping on whatever passes beneath it. It lives in the Bellowing Mountains, where wind rising up the slopes holds it in place below the cornices, the overhanging ledges of snow along the ridges. It hangs there with its wings set and never flaps. It is a dirty grey-white, like the slope behind it, and hard to see from below. When a person or animal crosses the open scree, it tips out of the updraft and falls on them. Most travelers notice nothing until its shadow covers them, and then they feel the cold and the weight of it.
 
-### The cold patience
+### Surviving an attack
 
-A screeveil runs cold, and that is the whole shape of how you survive one. It cannot warm itself; it borrows what heat it gets from the sun on its wings and the updraft under them, and a screeveil that has missed a kill or lost its sun goes slow and stupid, sinking onto a ledge to wait out the chill with its blood gone to half-speed. It will not chase. It has one drop in it and then a long cold wait before it can climb to height for another. The high-country guides know this the way they know the weather: if a screeveil misses you, do not run across the open under it, where the second pass can find you — get to cover and wait, and the cold will take the fight out of it long before it takes the patience out of you. People die to screeveils by panicking into the open. They live by sitting still in the lee of a rock until the thing gives up and the slope is quiet.
+A screeveil is cold-blooded. It takes its heat from the sun on its wings and depends on the updraft to stay aloft. If it misses a kill or loses the sun, it turns stupid and moves at half its usual speed, then sinks onto a ledge to wait out the chill. It has the strength for one drop, and then it needs a long rest in the cold before it can climb high enough for another. It will not chase.
+
+The high-country guides teach travelers what to do when a screeveil misses. Get to cover, such as the sheltered side of a rock, and sit still until it gives up. The cold will tire the animal long before the wait becomes dangerous. Most people killed by screeveils panicked and ran across the open scree, where they were still in reach when it dropped a second time.
 
 ### Hooks
 
-*The pass that lost its screeveils.* A high Bellowing saddle that always had a screeveil or two hanging over its scree has gone empty of them, and the herders are uneasy, because the only thing that clears screeveils off a cornice is a scourgale waking — the gliders flee a pass before the storm seals it, and their absence is the high-country's oldest warning that the road is about to shut. Someone with business on the far side has a narrow window and a choice about whether to believe a sign read off the behaviour of birds.
+*The pass that lost its screeveils.* One high saddle in the Bellowing Mountains always had a screeveil or two hanging over its scree. Now they are gone, and the herders are uneasy. Only a waking scourgale, a blizzard wind with a will of its own, clears screeveils off a cornice. They flee before its storm seals the pass, and their absence is the oldest warning in the high country that a road is about to shut. Someone with business on the far side has little time to cross, and must decide whether to trust the herders' reading of the sign.
 
-*The shadow on the trade-track.* A merchant has lost three porters on one stretch of open scree below a cornice and thinks the track is cursed; it is only a screeveil that has learned the carters keep to a schedule. The fix is a change of habit — cross that span in the cold of dawn before the sun gives the thing its lift, in cover, in no hurry — and convincing a profit-driven house to slow its caravans for the sake of a cold-blooded bird is most of the work.
+*The shadow on the trade-track.* A merchant has lost three porters on one stretch of open scree below a cornice and thinks the track is cursed. The killer is a screeveil that has learned the carters' schedule. The carters would be safe if they crossed that stretch in the cold of dawn, before the sun gives the animal its lift, and went slowly from one piece of cover to the next. That means slowing the caravans, and the merchant's house cares about profit. Persuading it to change its schedule for an animal is most of the work.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

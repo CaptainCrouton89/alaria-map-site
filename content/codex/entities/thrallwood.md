@@ -2,19 +2,19 @@
 id: "4459"
 name: "Thrallwood"
 entityType: wilderness
-blurb: "The western slopes of the Phalkrene Mountains drain into Thrallwood—a swamp-forest that stretches to Shamerei Bay."
+blurb: "A swamp-forest below the western slopes of the Phalkrene Mountains, where an ancient compulsion turns anyone who lingers into a silent thrall."
 coordinates: [69, 335]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L881"]
 relations:
   - { rel: spatial, kind: within, target: "4446" }
 ---
-The western slopes of the Phalkrene Mountains drain into Thrallwood—a swamp-forest that stretches to Shamerei Bay. The trees here grow from standing water, their roots tangled into vast platforms of rotting vegetation. Mist rises perpetually from the warm, stagnant pools.
+Thrallwood is a swamp-forest that takes the water draining off the western slopes of the Phalkrene Mountains and stretches to the coast at Shamerei Bay. The trees grow from standing water, and their roots tangle into vast platforms of rotting vegetation. Mist rises constantly from the warm, stagnant pools.
 
-Something old claims Thrallwood, something from the same age as the titan whose skull became Pyonokraus. It is neither god nor spirit. Perhaps it served that titan once. Perhaps it was the titan's enemy. Whatever it was, it bound this place to its will, and that binding has outlasted the binder.
+The forest is under a compulsion that forces every creature in it to serve. It was laid by something as old as the titan whose skull became the city of Pyonokraus. That being was neither a god nor a spirit, and it may have been the titan's servant or its enemy. It may now be dead, asleep or somewhere else, but the compulsion still works without it.
 
-Every creature in Thrallwood serves. The beasts move in patterns too regular to be natural, patrolling routes they've walked for centuries. Birds call at precise intervals. Insects swarm in geometric formations. Even the plants seem to reach toward intruders with coordinated purpose.
+The beasts of Thrallwood patrol the same routes they have walked for centuries. Birds call at precise intervals, and insects swarm in geometric formations. Even the plants seem to reach toward intruders together.
 
-The compulsion is contagious. Those who linger in Thrallwood begin to feel the pull—an urge to walk a certain path, to guard a certain tree, to wait for instructions that never come. The longer one stays, the harder it becomes to leave. After a few days, the victim stops wanting to. After a week, they forget they ever wanted anything else.
+Visitors fall under the compulsion too if they linger. It begins as an urge to walk a certain path, to guard a certain tree, or to wait for instructions that never come. Leaving gets harder the longer a person stays. After a few days the victim no longer wants to leave, and after a week they have forgotten ever wanting anything else.
 
-Thralls wander the forest still: humans, gnomes, beasts, all moving in silent service to a master that may be dead, sleeping, or simply elsewhere. They do not speak. They do not acknowledge outsiders. But they will stop anyone from reaching whatever lies at Thrallwood's heart.
+Humans, gnomes and beasts taken this way still wander the forest as thralls. They do not speak, and they ignore outsiders until someone heads for the heart of Thrallwood. Then they move to stop that person, and they will let no one reach whatever lies there.

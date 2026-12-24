@@ -2,7 +2,7 @@
 id: "creature-verdigrime"
 name: "Verdigrime"
 entityType: creature
-blurb: "A creeping corrosion-rot of the Breian ruins that infests dead and dying automatons, then walks the captured frames at its own slow purpose."
+blurb: "A creeping rot in the Breian ruins that infests dead and dying automatons, takes over their joints, and walks them toward more metal."
 tags: ["creature", "parasite", "ruins", "ooze", "controller"]
 weight: standard
 atmosphere: ancient
@@ -15,17 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-Verdigrime is corrosion that learned to steer what it corrodes. At rest it looks like the green-and-orange rot already eating a ruin's ironwork, a film of crust spreading across a fallen plate, and a scavenger that has seen a hundred rusted frames walks past it without a second look. The difference is that this rust moves with intent. It creeps along the metalwork of the Breian ruins on a slow tide, drawn to the warmth the bleeding leyline banks in old automatons, and where it finds a machine — fallen or still standing — it climbs inside through the corrosion already there and settles in the joints.
+The Verdigrime is a living corrosion that takes control of the machines it rusts. At rest it is a film of green and orange crust on a fallen plate, and it looks exactly like the ordinary rot on the rest of a ruin's ironwork. A scavenger who has seen a hundred rusted frames will walk past it without a second look.
 
-What it does to a host is the whole of the creature. The rot fouls the metal from within, seizing some joints and freeing others to its own pull, until the frame no longer answers whatever order it once held and answers the Verdigrime instead. A seized Crustgear that should be holding one stretch of corridor gets walked, slowly and pointlessly, on a route no Shtaneres mage-wright ever set, because the rot in its joints is herding it toward more metal to spread into. The Verdigrime does not think in any way a person would recognize. It spreads, and it moves its hosts to spread further, and a ruin with one in it is a ruin where the dead machines have started, very slowly, to go somewhere.
+It creeps slowly along the metalwork of the Breian ruins, drawn by heat. The leyline that bleeds through those ruins keeps old automatons warm inside, and the Verdigrime goes to them whether they have fallen or are still standing. It climbs in through the rust already on the machine and settles in the joints.
+
+Once inside, it seizes some joints and works others loose so that it can move them itself. The machine stops following its old orders and goes where the Verdigrime takes it. A Crustgear, for example, is a small automaton built by the mage-wrights of Shtaneres to guard one stretch of corridor. An infested one leaves its post and walks a slow route that none of them ever set, because the rot in its joints is steering it toward more metal.
+
+A Verdigrime does not think in any way a person would recognize. It spreads, and it moves its hosts to places where it can spread further. The first sign of one in a ruin is often a dead machine that has started, very slowly, to walk.
 
 ### How it herds
 
-A Verdigrime cannot move fast and does not try. Its hold is patience. It infests by contact, sending the rot into a construct or a creature carrying corroded metal, and once the rot has set it can compel the host to shamble where the Verdigrime wants — toward fresh ironwork, toward another machine to bridge into, away from anything that would scrape the rot off. A handful of infested frames lurching in loose convergence is the signature of one working a ruin, and the danger to a salvage crew is less the frames themselves than what the herding means: the Verdigrime is gathering the ruin's metal into one place, and a crew that walks into the middle of that gathering is surrounded by hosts that all answer the same slow will.
+A Verdigrime cannot move fast and does not try to. It infests by touch, passing its rot into a construct or into a creature carrying corroded metal. When the rot has set, the Verdigrime can make the host shamble toward fresh ironwork or toward another machine it can cross into. It also steers its hosts away from anything that would scrape the rot off.
 
-It will infest a living body too, though a living body is poor metal and the rot takes worse hold there. A person who has carried a corroded blade through Verdigrime ground and feels the rust spreading up the steel toward the hand has a little time to drop the blade before the rot reaches skin, and a person who has felt it reach skin has a problem that scraping no longer solves.
+A handful of infested frames lurching toward the same spot means a Verdigrime is at work, gathering the ruin's metal into one place. One slow frame is a small threat to a salvage crew. The greater danger is walking into the middle of the gathering, where the crew is surrounded by hosts that the same Verdigrime controls.
 
-The Gnawrust packs that work these ruins give a Verdigrime's hosts a wide berth — the rot ruins the warm metal they came to eat — and a crew can read where the corrosion is spreading by watching the ash-pickers refuse a frame they would otherwise strip. Where the Gnawrusts will not feed, the Verdigrime has already been.
+It will infest a living body too, though the rot takes hold less well in flesh than in metal. Someone who carries a corroded blade through ground where a Verdigrime is spreading may feel the rust creeping up the steel toward their hand. They have a little time to drop the blade before the rot reaches skin. After that, scraping alone will not get rid of it, and the rot has to be burned out as well.
+
+### Reading the Gnawrusts
+
+Gnawrusts are the ash-pickers of these ruins, pack scavengers that strip fallen automatons and eat the warm metal. The rot spoils that metal, so they keep well away from a Verdigrime's hosts. A salvage crew can use this to track the corrosion. If the Gnawrusts refuse a frame they would normally strip, the Verdigrime has already been in it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -47,3 +55,5 @@ EDGE: cosmology/inhabits → 3799 (Breia, verified) — a region-level inhabits 
 NAMING-HEAD: "Verdigrime" — head -grime (assigned D4), prefix verdi- (verdigris, the green corrosion of metal). Grep-0; -grime unused in corpus. Note: "verdigris" is also a listed spare HEAD, used here only as a descriptive prefix, not as a head — no conflict.
 
 STATBLOCK: verdigrime-dnd5e-standard.yaml, CR 5, PB +3. Corrosive Infestation (DC 14 Con save; infested target controlled — the herd), Herd the Infested (bonus action: move a host + force one attack), Rust Touch (acid + permanent metal corrosion), Corroded Ground (difficult terrain). hp 98 = 13d8+39 avg 97.5; flat 39 = conMod(+3)×13. Saves con +6 / wis +4; skills perception +4; passivePerception 14. Save DC 14 = 8+PB3+conMod3; attack +5 = PB3+strMod2. Statlint --strict clean.
+
+PROSE REWRITE: "scraping no longer solves" the rot once it reaches skin now reads that scraping alone fails and the rot must also be burned out, to match the statblock (Corrosive Infestation: a creature can "scrape and burn the rot free").

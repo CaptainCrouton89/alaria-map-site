@@ -2,7 +2,7 @@
 id: "creature-slagmote"
 name: "Slagmote"
 entityType: creature
-blurb: "A small bright grazer of the abandoned Celestial Forges that eats spent star-slag and banks the leftover light in its hide, glinting in the underbelly dark."
+blurb: "A small glowing grazer of the abandoned Celestial Forges. It eats star-slag, stores the leftover light in its hide, and blinds anything that corners it."
 tags: ["creature", "astral", "celestial-forges", "skirmisher", "footnote"]
 weight: footnote
 atmosphere: nature
@@ -15,7 +15,11 @@ review:
   aiWritten: false
   action: keep
 ---
-A slagmote is a small bright grazer of the Celestial Forges, the abandoned smithies in the underbelly of the astral islands where the Vyko once hammered out the stars and let them go. It eats the spent slag — the cooled clinker and star-leavings heaped cold around the dead forges — and banks the last of the light still caught in it under its own hide, so a drift of slagmotes glints in the dark of the underbelly like coals that never quite went out. It is harmless to anything it cannot startle, and quick enough that startling it costs you: cornered, it voids the banked light in one blinding flare and flits clear before your eyes recover. A heap a slagmote has worked is picked clean of its last star-glint, which is the one cheap way a forge-prospector down in the cold smithies can read which heaps are spent and which still hold a fleck of the old craft worth carrying up — so the prospectors follow the drifts to the rich slag, and a heap the slagmotes will not touch is a heap worth asking why about. Kill one and there is nothing to keep; it only goes dark.
+A slagmote is a small glowing grazer that lives in the Celestial Forges, the abandoned smithies in the underbelly of the astral islands. The Vyko hammered out the stars there and released them, and the waste from that work still lies in cold heaps around the dead forges. Slagmotes eat this slag. A little starlight is left in it, which they store under their hides, so a drift of them feeding in the dark looks like a bed of coals that has not quite gone out.
+
+They are quick and do little harm to anyone who leaves them alone. A cornered slagmote releases all its stored light in one blinding flare, then flies off before its attacker can see again. Killing one earns nothing, because the glow goes out and leaves nothing worth keeping.
+
+Prospectors climb down to the forges to search the slag for flecks of the old Vyko craft, and slagmotes are the one cheap way to tell which heaps are worth digging. The animals gather where the slag is still rich, so prospectors follow the drifts. A heap the slagmotes have finished with has no starlight left in it, and prospectors pass it by. Sometimes they find a heap that slagmotes refuse to touch at all, and a careful crew finds out why before it starts digging.
 
 <!-- author-notes -->
 WHAT IT IS / CANON. Fills the seed's CR1 astral footnote (skirmisher). Consumes plane-celestial-forges.md verbatim (its entire content): "Abandoned forges within the underbelly of the astral islands. This is where the Vyko crafted the stars and released them into the Astral Sea." The slagmote is ambient fauna of that named place — it grazes the spent forge-slag and banks the residual star-light. Aurus is the astral sea's light (plane-astral-plane.md); the banked light it discharges is consistent with that and with the sunkite's Aurus-light-banking precedent (creature-sunkite.md), here scaled down to a footnote grazer of a different material in a different place.

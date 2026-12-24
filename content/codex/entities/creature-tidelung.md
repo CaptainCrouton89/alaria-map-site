@@ -2,7 +2,7 @@
 id: "creature-tidelung"
 name: "Tidelung"
 entityType: creature
-blurb: "A gut-symbiote whose belly grows twyl and breathes clean air; divers swallow it to cross the drowning marsh, and thieves cut it out alive."
+blurb: "A marsh animal that grows twyl in its gut and breathes out clean air. Divers swallow it to breathe underwater; thieves cut it out alive."
 tags: ["creature", "parasite", "swamp", "twyl"]
 weight: minor
 atmosphere: nature
@@ -15,19 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-A Tidelung is a swamp animal that breathes for two. It grows a knot of twyl in a gut-sac — the same crystal that gives off oxygen with no fire to feed it, the same crystal that quickens and slows with the phases of the moons — and it gives off that air the way it gives off everything else, through the gut, into the water and into whatever it is riding. On its own it is a slow, soft, palm-sized thing with no fight in it and no interest in any. What it is, in Phirexes and the choking channels of the deep marsh, is the difference between crossing a drowned passage and dying in one.
+A Tidelung is a slow, soft swamp animal about the size of a palm, and it makes air that people can breathe. It grows a knot of twyl in a sac in its gut. Twyl is a crystal that gives off oxygen without any fire or fuel, faster or slower according to the phases of the moons. The oxygen passes out through the Tidelung's gut into the water around it, or into whatever creature is carrying it. Left alone, a Tidelung does not go looking for a fight. In Phirexes and the choked channels of the deep marsh, people rely on them to get through flooded passages that would otherwise drown them.
 
-### What it is worth
+### Diving with a Tidelung
 
-The deep marsh kills two ways a body cannot fight: the water that fills a flooded run, and the heavy bad air that pools in the low places and puts a man down without a mark on him. A swallowed Tidelung answers both. While it sits in your gut, or latched to your chest under a diver's harness, you breathe — underwater, and in the drowned gas-pockets where tribute-bodies go and salvage hides. The catch is the moons. The crystal it grows runs with them, generous at the full and stingy at the dark, and a diver who took a Tidelung's air for granted on a bright night and went back down on a black one has been left short in the worst possible place. The marsh-folk know the moon-table the way sailors know tides, and the ones who do not learn it do not dive long.
+The deep marsh has two dangers that strength and skill do nothing against. Flooded runs drown people, and heavy bad air collects in the low places and kills without leaving a mark. A Tidelung protects against both. A diver swallows it live, or lets it latch to the chest under a harness, and can then breathe underwater and in the drowned gas pockets, where tribute bodies end up and salvage lies hidden.
 
-Which is why they are stolen. A grown Tidelung is a season's wages to the right buyer, and it has to come out alive to be worth anything, and it does not come out easily — cut it wrong and it is ruined, cut it from a living host and the host tends not to survive the surgery, and so the trade in them runs on careful theft and worse. There is one more thing every thief learns once. The gut that makes the air runs rich with it, and a Tidelung that meets open flame does not burn. It bursts. More than one smuggler's hut has gone up because someone brought a lamp too close to the catch.
+The supply of air depends on the moons. A Tidelung gives plenty when they are full and very little when they are dark. Divers who got used to the air on a bright night have gone back down on a dark one and run short in the middle of a flooded run. The marsh-folk learn the table of moon phases the way sailors learn the tides, and divers who skip it tend to die early.
+
+### Theft and fire
+
+A grown Tidelung sells for a season's wages to the right buyer, so people steal them. It is only worth money alive, and it is hard to remove from a host. A careless cut ruins the animal, and a host who is cut open for one usually dies. Some thieves take unswallowed Tidelungs from their owners. Others kill the diver for the one inside.
+
+Fire is the other risk. The gut is so full of oxygen that a Tidelung touched by open flame explodes. Several smugglers' huts have been destroyed because someone carried a lamp too close to the catch.
 
 ### Hooks
 
-*The moon ran out.* A salvage crew is three days into a drowned run after something valuable, breathing on a shared clutch of Tidelungs, and the moon is going dark on a schedule they misjudged. Someone has to go in after them before the air thins, through a flooded passage that needs a Tidelung to cross — and the only spare ones in the village are spoken for, held by a man who will lend them at a price chosen to hurt.
+*The moon ran out.* A salvage crew is three days into a drowned run, looking for something valuable and breathing from a shared clutch of Tidelungs. They misjudged the moon, which is now going dark. Someone has to reach them before their air gives out, and the way in is a flooded passage that cannot be crossed without a Tidelung. The only spare ones in the village belong to a man who will lend them, at a price he knows will hurt.
 
-*The breathing-trade.* A coastal house has worked out that a crate of live Tidelungs is a crate of free air, and means to corner the supply — buying up the marsh's clutches, pricing the local divers out of their own water, and shipping the things to mines and sky-docks that will pay anything to breathe. The marsh-folk who have always taken what they needed and left the rest are watching their livelihood get bought out from under them by people who do not dive and do not care, and the first Tidelung-rustler has already turned up drowned.
+*The breathing-trade.* A coastal house has realized that a crate of live Tidelungs is a crate of free air, and it means to corner the supply. It is buying up the marsh's clutches and shipping them to mines and sky-docks that will pay almost anything for breathable air. Local divers can no longer afford the animals they need to work their own water. The marsh-folk have always taken what they needed and left the rest, and they are losing their livelihood to buyers who have never dived. The first Tidelung-rustler has already turned up drowned.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

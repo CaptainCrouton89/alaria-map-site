@@ -21,12 +21,19 @@ review:
   action: keep
   notes: "Region doc; ley-line-of-fire theme coherent and on-theme. Geography matches map: western margins of Dunes of Kunagi (E), south of Righteous Peaks (N). Map-confirmed placement within Westrim 2620."
 ---
-A state in Westrim, occupying the western margins of the Dunes of Kunagi and the southeastern foothills of the mountains that separate Westrim from Tarkhon. Kura lies south of the Righteous Peaks, north of Atriik, and west of the Wyrm Teeth hills. The Ley Line of Fire bisects the nation from north to south, and the entire character of Kura—its government, its magic, its survival—is shaped by this elemental presence.
+Kura is a state in Westrim. It occupies the western margins of the Dunes of Kunagi and the southeastern foothills of the mountains that separate Westrim from Tarkhon. The Righteous Peaks rise to the north, Atriik lies to the south, and the Wyrm Teeth hills are to the southeast. The Ley Line of Fire crosses the whole nation from north to south.
 
-#### The Ley Line of Fire
+### The Ley Line of Fire
 
-The great Ley Line of Fire runs north-south through the heart of Kura, a river of elemental power visible only to those with magical sight. Along this line, fire burns hotter and faster, fire magic comes more easily, and the desert sun beats down with merciless intensity.
+The ley line is a current of elemental fire that only people with magical sight can see. Near the line, fire burns hotter and faster, fire magic comes more easily, and the desert sun is at its most punishing.
 
-The ley line explains much about Kura. The dual monarchy exists in part because controlling territory that straddles the line requires both fire attunement (to thrive near it) and water attunement (to survive away from it). The midnight fire academy at Tul Azreitnok was built where it is specifically to study the ley line's effects. And the glass trade that sustains Kura's economy relies on the intense, reliable heat the ley line provides.
+Anyone who crosses the line by day without protection risks severe burns. Fire's power wanes at night, so the crossing is safer then, but the desert turns cold after dark and the cold can kill just as surely.
 
-Crossing the ley line unprotected during the day can cause severe burns. At night, when fire's power wanes, the crossing is safer—but the desert cold that replaces the heat can be equally deadly.
+### Life along the line
+
+Two monarchs, a Nuun king and a Yngli ruler, hold court together in the capital, Bani Bari. Kura has two rulers in part because its territory lies on both sides of the ley line. People need fire attunement to thrive near the line and water attunement to survive away from it, so holding the whole country takes both.
+
+Glass sustains Kura's economy, and the glassmakers rely on the intense, steady heat the ley line provides. In the south, the academy at Tul Azreitnok teaches midnight fire, a dangerous magic whose flames burn dark and give no light. It was built there to study the ley line's effects.
+
+<!-- author-notes -->
+Fact changed in the prose pass, to agree with the painted map: the page put Kura "west of the Wyrm Teeth hills". The map draws those hills southeast of the Kura label and Bani Bari. Only the southern end of Kura, around Tul Azreitnok, is due west of them. No eastern border is drawn.

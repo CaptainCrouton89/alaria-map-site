@@ -9,4 +9,4 @@ sources: ["all_sections_formatted/Clueanda.md#L827"]
 relations:
   - { rel: spatial, kind: within, target: "514" }
 ---
-A range of hills and low mountains in south-central Eloesi. "Mountains" is generous—they're more like tall hills—but they provide timber, grazing land, and a natural barrier between the coast and the interior plains. Watchtowers dot the heights, originally built to spot approaching threats from the south.
+The Seawatch Mountains are a range of hills and low mountains in south-central Eloesi. Most of the peaks are closer to tall hills than true mountains, but the range forms a natural barrier between the coast and the interior plains. It also provides timber and grazing land. Watchtowers dot the heights, originally built to spot threats approaching from the south.

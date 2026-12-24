@@ -2,7 +2,7 @@
 id: "3099"
 name: "Grove of Migwam"
 entityType: wilderness
-blurb: "\"Migwam\" in the old Dengar tongue means \"grandmother\" or \"wise mother.\" Before the queen came, this grove in the northern reaches of Old One's Wood…"
+blurb: "The holiest site of the Dengar halflings, a ring of ancient trees Queen Phendexelas has made a shrine to herself. Its ancestral spirits no longer answer."
 coordinates: [353, 285]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L5323"]
@@ -14,8 +14,11 @@ review:
   action: keep
   notes: "Grove of Migwam, ancestral grove [353,285] on E edge near Old One's Wood; coherent. Minor: 'northern reaches of Old One's Wood' reads as NE-adjacent rather than within, fine."
 ---
-"Migwam" in the old Dengar tongue means "grandmother" or "wise mother." Before the queen came, this grove in the northern reaches of Old One's Wood was the Dengar's holiest site—a ring of ancient grandmother-trees where ancestors' ashes were scattered and their spirits were said to linger. Dengar would make pilgrimages here to seek guidance, and the ancestors would answer through rustling leaves and prophetic dreams.
+The Grove of Migwam is a ring of ancient trees in eastern Phirexes, a short way inland from the Crocodile Coast and north of the Sweet Water River. "Migwam" means "grandmother" or "wise mother" in the old Dengar tongue, and the Dengar halflings call these the grandmother-trees. Before Queen Phendexelas came, this was their holiest site. They scattered the ashes of their dead here and believed the spirits of those ancestors stayed among the trees. Pilgrims came to ask for guidance, and the ancestors answered them in the rustling of the leaves and in prophetic dreams.
 
-Now the queen has claimed the grove as a shrine to herself. She visits monthly, performing rituals she claims channel the ancestors' blessing upon her reign. The grandmother-trees have been hung with silk banners bearing her image, and an altar of white stone stands at the grove's center where she receives "the ancestors' wisdom."
+The queen has since claimed the grove as a shrine to herself. Silk banners bearing her image hang from the grandmother-trees, and an altar of white stone stands at the center. She visits once a month to perform rituals there, which she claims bring the ancestors' blessing on her reign, and she calls what she receives at the altar "the ancestors' wisdom."
 
-But the ancestors have gone silent. Since the fogs came, no pilgrim has received a true vision at Migwam. The leaves do not rustle with messages. The dreams are empty. The refugees believe the ancestors have withdrawn in disgust—or that the queen's presence has driven them away entirely. Some fear something worse: that the fogs have trapped the ancestors too, binding them as they bind the living.
+No pilgrim has had a true vision at Migwam since the queen's fogs covered Phirexes. The leaves carry no messages, and the dreams that come to pilgrims here mean nothing. The Dengar refugees who escaped her rule believe the ancestors left in disgust, or that her presence drove them out. Some of the refugees fear that the ancestors are still in the grove, trapped by the same fogs that keep the living from leaving Phirexes.
+
+<!-- author-notes -->
+- Location corrected to the painted map. The page used to put the grove "in the northern reaches of Old One's Wood." The map letters it about 95 miles northeast of that wood, on the far side of the Sweet Water River and close to the Crocodile Coast.

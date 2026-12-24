@@ -14,8 +14,8 @@ review:
   action: keep
   notes: "SE jungle — matches map."
 ---
-The southern jungle, stretching from the Killing Hills down to the coast. Less dense than Traevluong, more varied in terrain—patches of open savanna interrupt the forest, and rivers cut navigable channels toward the sea.
+Mythlias is the southern jungle of Kyagos, stretching from the Killing Hills down to the coast. It is less dense than Traevluong, the rainforest to the east, and its terrain is more varied. Patches of open savanna interrupt the forest, and boats can follow the rivers through it to the sea.
 
-Tekos draws much of its agricultural base from Mythlias. The jungle provides timber, exotic plants, and game that supplements the city-state's mine-focused economy. Farming settlements dot the northern edges where the trees thin out, though they're fortified against raids from the Killing Hills.
+The city-state of Tekos depends on mining, but much of its farming is done in Mythlias. The jungle also supplies it with timber, exotic plants, and game. Farming settlements are scattered along the northern edge, where the trees thin out, and they are fortified because raiders come down from the Killing Hills.
 
-The Kuru live here—beast-warriors who've adapted to jungle warfare in ways that make even the Sylthik nervous. They're not numerous enough to threaten the city-states directly, but they make Mythlias dangerous for anyone traveling without armed escort.
+The Kuru live in the jungle too. They are humans whose warriors fuse with the spirits of beasts, and they have adapted to jungle fighting so well that even the Sylthik, the ruling caste of the city-states, are nervous of them. There are too few Kuru to threaten a city-state directly, but anyone who travels through Mythlias without an armed escort is in danger from them.

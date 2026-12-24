@@ -12,6 +12,6 @@ review:
   action: keep
   notes: "Body matches map: island geography (Diamondback Mtns center, Hallenfell NW, Blossom Valley S, Long Reach SE peninsula) all confirmed by pin coords. Kelemyr ruins lore is on-theme. Keep."
 ---
-The mountainous island home to Keletus. The Diamondback Mountains run through its center, the Hallenfell range guards the northwest, and Blossom Valley provides the agricultural south. The southeastern peninsula—called the Long Reach—stretches toward Ve, its lighthouse towns watching the sea lanes.
+Apketrii is a mountainous island and the home of Keletus, a democracy of minotaurs. The Diamondback Mountains run through its center, and the Hallenfell range lines the northwestern shore. Most of the island's food is grown in Blossom Valley, in the south. The southeastern peninsula, called the Long Reach, points toward Ve, and the lighthouse towns along it keep watch over the sea lanes.
 
-The island's most mysterious feature is Hallenfell, where drowned ruins of a pre-minotaur civilization—the Kelemyr—emerge from cliff faces. Expeditions into the flooded halls rarely return.
+A people called the Kelemyr lived on Apketrii before the minotaurs. The ruins of their civilization are cut into the sea cliffs of Hallenfell, where doorways open in the rock and the halls behind them are flooded. Expeditions still go in, and they rarely come back.

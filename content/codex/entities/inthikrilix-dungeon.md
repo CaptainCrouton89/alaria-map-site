@@ -2,15 +2,15 @@
 id: "1337"
 name: "Inthikrilix Dungeon"
 entityType: ruins
-blurb: "On the northern side of the Nysanna Range, where water and force leylines intersect, lies the Inthikrilix Dungeon—a massive fortress carved into the mountainside."
+blurb: "A massive fortress carved into the northern side of the Nysanna Range, where water and force leylines cross. The mage Inthikrilix is entombed inside."
 coordinates: [127.93, 25.95]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6341"]
 relations:
   - { rel: spatial, kind: within, target: "1328" }
 ---
-On the northern side of the Nysanna Range, where water and force leylines intersect, lies the Inthikrilix Dungeon—a massive fortress carved into the mountainside. This network of ice-encrusted tunnels delves deep into the mountain, leading eventually to the crypt of Inthikrilix, an ancient mage who mastered both ice and force magic.
+The Inthikrilix Dungeon is a massive fortress carved into a mountain on the northern side of the Nysanna Range, at the point where a water leyline and a force leyline cross. Its ice-encrusted tunnels run deep into the mountain and end at the crypt of Inthikrilix, an ancient mage who mastered both ice and force magic.
 
-The dungeon is guarded by spirits of ice and force—ethereal beings created by the leyline convergence or bound by Inthikrilix himself. These spirits manifest as crystalline wraiths that can freeze flesh instantly or crush intruders with invisible force. The deeper one ventures into the mountain, the more powerful and numerous the guardians become, and the temperature drops to levels that can kill unprotected explorers within minutes.
+Spirits of ice and force guard the tunnels. Some were created by the crossing of the leylines, and Inthikrilix bound others himself. They appear as crystalline wraiths that can freeze flesh instantly or crush an intruder with invisible force. The guardians grow stronger and more numerous closer to the crypt. The temperature falls as well, until it is cold enough to kill an unprotected explorer within minutes.
 
-What treasures or secrets Inthikrilix left behind remain unknown. The few expeditions that have penetrated the outer chambers report that the architecture becomes increasingly alien the deeper one goes—as if the mage was building according to geometries that don't quite match the Material Plane.
+Few expeditions have made it into the outer chambers, and none has learned what treasures or secrets Inthikrilix left behind. Those that got inside report that the architecture grew more alien the deeper they went, as if the mage had built to a geometry that does not quite match the Material Plane.

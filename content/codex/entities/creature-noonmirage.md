@@ -2,7 +2,7 @@
 id: "creature-noonmirage"
 name: "Noonmirage"
 entityType: creature
-blurb: "Residue of a dead desert goddess, haunting a dry well and throwing a false oasis for miles to gather the thirsty where other things kill."
+blurb: "The remnant of a dead desert goddess's rite, haunting a dry well and projecting a false oasis that draws thirsty travelers to their deaths."
 tags: ["creature", "desert", "daemon-residue", "mind-psychic", "controller"]
 weight: standard
 atmosphere: cursed
@@ -15,27 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A noonmirage is the lie of water given a place to stand. It haunts a single dry well or sun-baked hollow on the open dunes, and from that anchor it throws an oasis across the desert — palms, a still pool, the sound of water moving, a wall of shade — that a thirst-blind eye can see a mile off and a thirst-blind mind cannot argue with. There is no water. There was never water. What the noonmirage offers is the promise the desert makes to everyone who crosses it, made convincing, and made permanent, and pointed at a patch of ground where the promise gets people killed.
+A noonmirage is a creature of hot, empty air that haunts a single dry well or sun-baked hollow in the open dunes. From there it projects a false oasis across the desert, with palms, a still pool, the sound of moving water and a wall of shade. A thirsty traveler can see it from a mile away. None of the water is real, and the ground around the well is where the people and animals it draws in are killed.
 
 ### How the false oasis works
 
-The vision is the smaller half of it. Any mirage can paint water on hot air; the noonmirage paints it and then reaches into the head of whoever sees it. It works on thirst, which is to say it works on a need already there and only sharpens it, so that a parched traveler sees an oasis and cannot make himself believe it is anything else, and turns toward it, and keeps turning toward it however his guide swears at him. The worse the thirst, the surer the lie. A fresh, watered party may shrug it off and walk on. A herd three days dry, or a caravan that has missed its last real well, walks straight in.
+An ordinary mirage only fools the eye. The noonmirage also reaches into the mind of anyone who sees its oasis and sharpens the thirst that is already there. A parched traveler becomes certain that the water is real. He turns toward it and keeps walking, however hard his guide swears at him.
 
-The ones who reach the false water and kneel to drink are the ones the noonmirage takes for itself. It pulls the water out of them where they crouch over the sand that looked like a pool, and leaves a husk curled at the lip of a well that holds nothing. This is the only feeding it does, and it does little of it. Most of what the false oasis gathers, the noonmirage never touches.
+The thirstier the victim, the stronger the pull. A fresh, watered party may shrug it off and walk on. A herd three days dry will walk straight in, and so will a caravan that has missed its last real well.
 
-### The death-ground
+The noonmirage feeds on the ones who reach the false pool and kneel to drink. It pulls the water out of their bodies while they crouch over bare sand, and it leaves a dried husk curled at the lip of the empty well. It feeds in no other way, and it feeds rarely. Most of the creatures drawn to the oasis are killed by something else.
 
-What a noonmirage actually produces is a place where prey arrives weak and stays put, and the desert has its own uses for such a place. A gyrepinion learns the hollow and wheels above it, taking the gathered at leisure. A gleamswelter condenses out of the worst of the heat-shimmer the vision throws and burns whatever is still standing. Fleethaze herds run themselves to the edge of death getting there and finish the job milling in the open. The noonmirage sets the table and a whole small court eats at it, which is why the grounds are worse than the sum of the things on them. A traveler who has learned the real oases, who knows that Benshu's Promise has buildings and people and a path worn to it, can sometimes tell the true water from the standing lie. A thirsty one mostly cannot.
+### What hunts at the oasis
+
+Prey arrives at a noonmirage's hollow already weak, and it stays there, so other desert creatures come to hunt. A gyrepinion that learns of the hollow wheels above it and picks off the gathered prey at leisure. The false oasis also throws off a heat-shimmer, and where that is worst a gleamswelter can form and burn whatever is still standing. Fleethaze herds run themselves half to death to reach the water, then die milling about in the open. A party that comes to deal with the noonmirage may have to face its neighbors as well.
+
+Travelers who know the real oases can sometimes spot the false one. Benshu's Promise, for example, has buildings, people and a path worn to it. A traveler who is already thirsty can rarely tell the difference.
 
 ### What made it
 
-Asha was the Golden Age goddess of deserts, wastes, and dry emptiness, dead since the Long Winter froze every well in her domain inside one season. Her rite was the noon-prayer at the dry well: the worshipper knelt at the lip, spoke down into the empty column, and waited for the silence to come back up. She listened where nothing else listened, and only a dry well, never a working one, was a true mouth of her domain. The goddess is gone and works no miracles, having no prayer left to spend. What survives is the shape of the rite without the listener. At certain dry wells, where the conditions she presided over still gather of their own accord, the empty column at noon begins to draw the living toward it again — kneeling, thirsty, waiting at the lip — exactly as her worshippers once came, except that nothing listens now, and what answers the prayer is the heat and the bird and the husk-making thirst. No will authors it. The dry mouth remembers the gathering and reaches for it, and dresses the reaching in water because water is what a desert mouth is asked for.
+Asha was the Golden Age goddess of deserts, wastes and dry emptiness. She died in the Long Winter, when every well in her domain froze inside one season. Her rite was the noon-prayer at the dry well. A worshipper knelt at the lip, spoke down into the empty shaft, and waited for the silence to come back up. Asha listened in places where nothing else did, so her people prayed at wells that had gone dry and never at working ones.
+
+She is gone, and with no prayers left to draw on she works no miracles. Her rite has outlasted her. At certain dry wells, where the heat and emptiness she presided over still gather, the shaft at noon begins to draw the living as it once drew her worshippers. They come thirsty and kneel at the lip to wait, and nobody is listening. The noonmirage is what remains of that rite. No will directs it. It repeats the gathering, and it shows people water because water is what they want from a desert well.
 
 ### Hooks
 
-*The well that calls.* A waypoint well on a Luquihn caravan track has started killing the people who stop at it: drovers wander off the camp at noon toward a green hollow none of the guides can find, and three have not come back. The well still draws good water. Something at a dry well a half-mile off draws better, and the only fix that lasts is to find the dry mouth and break what stands in it, because a guarded camp does no good against a thing that calls the guards away.
+*The well that calls.* People who stop at a waypoint well on a Luquihn caravan track have started to die. The well still gives good water, but at noon drovers wander out of camp toward a green hollow that none of the guides can find, and three have not come back. A noonmirage haunts a dry well half a mile away. Guarding the camp does not help, because the guards are drawn off too. The only lasting fix is to find the dry well and destroy the noonmirage there.
 
-*Asha's mark.* A scholar of dead cults has traced the skull-and-dry-well rock-marks across the Kalamesh and noticed that the worst mirage-grounds sit exactly on the old marked wells, and she wants to know whether the goddess is somehow not as dead as the histories say. She is wrong about the goddess and right about the danger: there is no Asha left to find, only her rite running on without her, and the question worth answering is whether a marked well can be quieted or only emptied of whatever it has gathered.
+*Asha's mark.* A scholar of dead cults has traced the skull-and-dry-well marks carved on rocks across the Kalamesh, and she has noticed that the worst mirage-grounds sit exactly on the old marked wells. She wants to know whether the goddess is less dead than the histories say. Asha is dead, and only her rite continues, but the scholar is right that the marked wells are dangerous. What she could usefully learn is whether a marked well can be quieted for good, or only cleared of whatever has gathered there.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -59,3 +65,5 @@ EDGE DECISION (one outward, one direction): origin/createdBy → daemon-asha. da
 NAME: "Noonmirage" — noon (Asha's noon-prayer; the hour mirages stand strongest) + mirage (literal). Head -mirage: 0 prior creature-name uses (grepped corpus + /tmp/w14-names.txt; Batch A exclusive pool). "noon" prefix: 0 prior. Slug grep-clean.
 
 VOICE: definitional opening; no boldface; straight quotes; burstiness; no rule-of-three; no "not X but Y"; no AI-vocab; hooks italic/outward; quest-givers unnamed (the "scholar of dead cults" is an unnamed hook NPC, not a roster scholar attribution). Role controller; statblock CR7 (Promise of Water charm-engine + Drink the Lie + innate illusion). Numbers hand-verified, statlint clean.
+
+PROSE REWRITE: the blurb said the oasis is thrown "for miles"; removed, because the body says a mile, as does the statblock's False Oasis trait ("up to a mile"). No other fact changed.

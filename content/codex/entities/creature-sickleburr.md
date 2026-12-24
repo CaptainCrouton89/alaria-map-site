@@ -2,7 +2,7 @@
 id: "creature-sickleburr"
 name: "Sickleburr"
 entityType: creature
-blurb: "A hooked burr of Nashua that rides out on a passerby and leaves a wasting fever — best burned off, never picked."
+blurb: "A hooked burr from the Nashua marshes that clings to passersby and gives them a wasting fever. Burn it; never pick it off."
 tags: ["creature", "parasite", "swamp", "disease"]
 weight: footnote
 atmosphere: cursed
@@ -15,7 +15,9 @@ review:
   aiWritten: false
   action: keep
 ---
-A Sickleburr is a barbed seed-case the size of a knuckle that waits in the Nashua reeds for something warm to brush past, hooks into cloth or hide, and rides out of the marsh carrying a wasting fever in its hull. The fever is the point; the plant is only its courier. It is a leftover of Ozravak, the dead Golden-Age daemon of plague, and it still does the one thing his domain ever did — moves sickness from where it is to where it is not, patiently, with no malice and no cult left to pay it off. A burr scraped off and dropped infects the next hand; a burr crushed exposes the crusher; the only safe end is fire, which the toxic-marsh villages of Nashua know, and which the carter who finds one on his load a week downriver does not. Where the fever turns up far from the marsh, someone has carried a burr out — and the old apotropaic habit comes back with it, the lintel-offerings and the gate-silences that once bought a town out of the plague-god's attention, dusted off by people who do not remember whose attention they are hiding from.
+A Sickleburr is a barbed seed-case the size of a knuckle that carries a wasting fever inside its hull. It waits in the reeds of the Nashua marshes until something warm brushes past, then hooks into cloth or hide and is carried out of the marsh. Anyone who scrapes it off and drops it leaves it to infect the next person who picks it up, and crushing it exposes whoever does the crushing. The only safe way to get rid of one is to burn it. The villages of the toxic marsh know this. A carter who finds a burr on his load a week downriver does not.
+
+The burrs are a relic of Ozravak, the Golden Age daemon of plague. He is dead and his cults are gone, but the burrs still seed themselves through the marsh and spread sickness to new places as he once did. They bear no malice toward the people they infect. When the fever breaks out far from Nashua, it means someone has carried a burr there. Frightened townspeople then go back to old customs, leaving offerings on the lintels of their houses and keeping silent at the town gate. Ozravak's worshippers once did the same so that he would not notice them, but the people who do it now no longer remember who they are hiding from.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

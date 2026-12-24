@@ -15,20 +15,26 @@ review:
   aiWritten: false
   action: keep
 ---
-The Seventh Dawn is the current age of Alaria and the most recent named period of the Modern Era. It begins at 0 SD, the calendar zero the World Fire left behind, and runs to the present, 3376 SD. The age inherited a burned world and a fresh dating system, and it spent its first centuries deciding what to do with both. What it became is the political world a traveler walks into today.
+The Seventh Dawn is the current age of Alaria and the most recent named period of the Modern Era. It begins at 0 SD, the year the calendars reset after the World Fire, and runs to the present, 3376 SD. Its first people inherited a burned world and a new way of counting years. The political world a traveler meets today grew up during this age.
 
 ### The Dark Ages: 0–231 SD
 
-The age opened in fear of the fire that had named it. The Titansworn took the World Fire for the hand of an angry titan and labored to wake Hykravones against a burning that was never coming, and they had to be put down by war before anything stable could grow. Their defeat at 231 SD closed the opening chapter and cleared the ground for everything after. The full account is in era-dark-ages.
+The age opened with people afraid that the World Fire would come again. A cult called the Titansworn believed an angry titan had caused it, and they tried to wake the titan Hykravones to protect the world from a second burning. They were wrong about the cause, and no second fire was coming. It took a war to stop them. Their defeat in 231 SD ended the Dark Ages and let stable nations begin to form. The full account is in [[era-dark-ages|The Dark Ages]].
 
 ### The Time Puzzle and the elven powers: 312–1800 SD
 
-With the Titansworn broken, the surviving peoples spread and consolidated, and the long middle of the age belongs largely to the elves. It opens with the Time Puzzle of 312 SD, the anomaly the chroniclers filed under that name. The hive elves reached the height of their power around 400 SD. Far later, in 1700 SD, the surface peoples of the Grey Mountains drove the Sivakr underground for editing the memories of those they traded with — an expulsion thorough enough that the silver elves carried the grievance below without losing a detail of it (event-sivakr-emergence). A century on, around 1800 SD, the same silver-elf government manufactured a god: Tiira, a brilliant young woman sequestered, tutored, and stripped of her own memories until she could be made to carry divinity she did not understand (daemon-tiira).
+Once the Titansworn were broken, the surviving peoples spread out and consolidated. Elves were the leading powers for much of the next fifteen centuries. The period opens with an anomaly in 312 SD that the chroniclers recorded as the Time Puzzle. The hive elves reached the height of their power around 400 SD.
+
+In 1700 SD the surface peoples of the Grey Mountains drove the Sivakr, the silver elves, underground. The Sivakr had been editing the memories of the people they traded with, and their neighbors had found out. The silver elves took the grievance below with them and kept every detail of it. [[event-sivakr-emergence|The Sivakr Emergence]] tells that story and what happened when they came back up.
+
+Around 1800 SD the silver-elf government made itself a goddess. It chose a brilliant young woman named [[daemon-tiira|Tiira]], shut her away with tutors, and erased her memories of her earlier life. She became a daemon without understanding the power she had been given.
 
 ### The Chimean wars: 2900 SD–present
 
-In 2900 SD the empire of Chimea crossed the Pelakan Sea and fell on Gyendoveir and Yystrilik. The war it began has not ended. It grinds on into the present, the longest active conflict of the age, and the grievances it has compounded are live levers a campaign can pull on.
+In 2900 SD the empire of [[71|Chimea]] crossed the Pelakan Sea and invaded Gyendoveir and Yystrilik. The war has never ended, and it is the longest active conflict of the age. It keeps adding to the grievances on every side, and a campaign can use any of them.
 
 ### The present: 3376 SD
 
-The present is the world the age built. Prayer-coalitions fight over where Bryn walks and abide, mostly, by the Solar Accord they signed to stop killing one another over the harvest. Empires hold their straits and their sacred fires. The Chimean war burns in the southwest. By the pattern of the two eons before it, the Seventh Dawn is unfinished and its closing catastrophe has not arrived — which the more careful record-keepers decline to read as proof that it never will.
+Prayer-coalitions still compete to steer Bryn, the sun, because the lands it passes over get the warmth their crops need. Most of the time they keep to the [[event-solar-accord|Solar Accord]], the treaty they signed to stop killing one another over the harvest. Empires guard the straits and sacred fires they hold. The Chimean war is still being fought in the southwest.
+
+Each of the two eons before the Modern Era ended in a catastrophe that warped reality. Nothing like that has happened yet in the Seventh Dawn, and Alaria's more careful record-keepers do not take the delay as proof that it never will.

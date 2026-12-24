@@ -2,7 +2,7 @@
 id: "creature-pipfallow"
 name: "Pipfallow"
 entityType: creature
-blurb: "A sparrow-small flitter that grazes the last scattered grace off burnt-out holy ground; where the pipfallow vanish, something larger has fed."
+blurb: "A sparrow-sized flier that feeds on the grace dead pilgrims leave behind. When the pipfallow vanish from a road, something larger is feeding there."
 tags: ["creature", "psy-magic", "prey", "skirmisher"]
 weight: minor
 atmosphere: nature
@@ -15,11 +15,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A pipfallow is a sparrow-small grazer of grace too thin for anything larger to trouble with. It lives on the fallow — the burnt-out ground a failed ascent leaves behind, where the grace a dead pilgrim carried has scattered into a faint drift of motes too sparse for a bierash to bank or a searpenance to reave. The pipfallow works that thin scatter. It flits low over the cold fields below the high passes, snatching motes out of the air the way a swift snatches gnats, never landing for long, never anywhere a thing might be waiting in the heaps.
+A pipfallow is a sparrow-sized flier that feeds on grace, the residue of the prayers pilgrims were carrying when they died on the climb to a shrine. Such a death is called a failed ascent, and the burnt-out ground it leaves is the fallow. The grace there scatters into faint drifting motes, too sparse for larger creatures such as the bierash or the searpenance to bother with. The pipfallow can live on them. It flies low over the cold fields below the high passes and snatches motes out of the air the way a swift snatches gnats. It never lands for long, and it stays away from any heap of ash where something might be waiting.
 
-It is prey, and it lives like prey: fast, nervous, gone the instant a shadow falls wrong. Bierashes take the ones that drift too low over a quiet heap. Searpenances stoop on them in passing, a mouthful on the way to a larger errand. Almost everything in the failed-ascent country that can catch a pipfallow eats one, and the pipfallow's whole defense is to be somewhere else by the time the catching starts. They go in loose scatters, a field of them lifting and resettling, and an empty patch of sky where they were is the first warning a careful traveler gets.
+Almost everything on the fallow that can catch a pipfallow eats it. Bierashes lie still among the pyre-ash, looking like part of it, and take the ones that drift too low. Searpenances, the winged husks of burned pilgrims, snatch them in passing while hunting living travelers for the light they carry. The pipfallow's only defense is speed, and it bolts at any sudden shadow. Pipfallow feed in loose flocks that lift and resettle across a field. When a whole flock lifts and does not come back down, a careful traveler takes it as the first warning of a predator.
 
-That last is the use the way-wardens make of them. A road that fed pipfallow yesterday and feeds none today has lost its grace to something with a bigger appetite, and a wide-enough silence — a whole stretch of fallow gone bare of the little flitters all at once — is the sign that reads, to anyone who knows the country, as a hostlapse come down to settle. *A tracker hired to learn why a pilgrim-road has gone quiet follows the pipfallow instead of the pilgrims: up the pass to the exact line where the little grazers stop, then the bare cold air past it, and whatever is drinking the road dry just beyond.*
+The way-wardens, who gather and burn the dead along the pilgrim roads, watch the pipfallow for this reason. If pipfallow fed on a stretch of road yesterday and none are there today, something with a bigger appetite has taken the grace. If they vanish from a long stretch all at once, a hostlapse has probably settled there. A hostlapse is a mass of dead pilgrims' prayers that acts as one mind and draws travelers to their deaths.
+
+A tracker hired to learn why a pilgrim road has gone quiet can therefore follow the pipfallow up the pass until they stop. Whatever is emptying the road is in the bare, cold stretch just beyond.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

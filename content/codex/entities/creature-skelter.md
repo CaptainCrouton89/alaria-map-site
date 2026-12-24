@@ -2,7 +2,7 @@
 id: "creature-skelter"
 name: "Skelter"
 entityType: creature
-blurb: "A scree slope that wakes when the mountain gets loud and pours downhill to kill — then settles back to stone when it goes quiet."
+blurb: "A slope of loose stone that wakes at a loud noise and slides downhill to bury whatever made it, then settles back into scree when it is quiet."
 tags: ["creature", "mountain", "elemental", "stone", "skirmisher"]
 weight: standard
 atmosphere: dangerous
@@ -15,27 +15,35 @@ review:
   aiWritten: false
   action: keep
 ---
-A skelter is an avalanche that has learned to wait. It is not a creature that rides a scree-slide; it is the slide itself, a whole slope's worth of loose stone and grit that lies as still and as ordinary as any talus-fan until something nearby is loud enough to wake it — and then it pours, with intent, downhill onto the sound.
+A skelter is a whole slope of loose stone and grit that moves on its own. At rest it looks like any other fan of scree below a cliff. When something nearby makes a loud enough noise, the slope wakes and pours downhill toward the sound.
 
 ### Roused by sound
 
-What rouses a skelter is noise, and what it does when roused is move toward the noise. A shout will do it. A horn, a rockfall, a cragstoop's dropped load of sky-stone bursting on a quiet slope, a hammer-fall echoing out of a forge-gallery — any hard sound carried through the air sets the whole slope sliding, and it slides at whatever made the din. It feeds on the sound the way a fire feeds on air; while the noise holds, the skelter comes faster and hits harder, and while it has a body at all it scours and buries whatever it reaches under a coursing weight of stone. The thing has no eyes and wants none. It hears, and it is hungry, and in a skelter those are one sense.
+Any hard sound carried through the air can wake a skelter. A shout will do it, and so will a horn, a rockfall, or a hammer-blow echoing out of a forge-gallery. A cragstoop, the great raptor that hunts these peaks by dropping sky-stones, can wake one when its load bursts on a quiet slope.
 
-This is why the Bellowing Mountains are the worst country in the world for them, and the reason is a bitter one. The range rumbles day and night — the Fengruk dwarves hammer in the hollow forge-galleries the titans cut through the rock, and the noise of all that work carries for miles and never stops. The dwarves did not make the skelters and cannot quiet them, because the din that keeps the slopes half-woken is the same din that keeps the forges lit, which is their living. A Fengruk cannot stop hammering. So the skelters of the Bellowing peaks never fully sleep, and a stretch of slope that would settle in an hour anywhere else stays poised to slide for as long as the World Forge runs, which is to say forever. The dwarves walk their own passes braced for it, and have never found a way to keep the forges and the quiet both.
+The skelter has no eyes. It finds its target by hearing alone, and it feeds on the noise as a fire feeds on air. While the noise lasts, it moves faster and hits harder. Anything it reaches is scoured by the sliding stone and buried under it.
+
+Skelters are worst in the Bellowing Mountains. The titans cut hollow forge-galleries through that range, and the Fengruk dwarves hammer in them day and night. The rumble carries for miles and almost never stops, so the skelters there stay half awake. A disturbed slope that would settle within an hour anywhere else stays ready to slide for as long as the World Forge is running.
+
+The dwarves had no part in making the skelters. The forges that keep the slopes awake are also their living, and they have found no way to run them quietly. They cross their own passes expecting the slopes to move.
 
 ### Passing one
 
-You do not fight a skelter. You can — magic bites it where steel mostly slides off, and a well-armed party can scatter one — but you cannot win the argument, because the slope it was made of is still there and the next loud day raises another. What you do instead is go quiet. Kill the noise close by and a roused skelter spends its momentum and stops; a minute of true silence undoes it, the body losing cohesion and slumping into a plain talus-fan, leaving nothing behind but the scree it always was. Travelers who know the high passes cross them muffled — hooves bound, every load lashed so nothing can clatter loose — and they keep their voices down, because a seasoned guide's worst client is the one who shouts when the stones begin to whisper.
+The best way to deal with a skelter is to go quiet. Once the noise close by stops, the skelter loses momentum and comes to a halt. After a full minute of silence it falls apart into ordinary scree and leaves nothing else behind.
 
-Mistaking a skelter for a stone titan is a fast way to die. The stone titans are deep-seam beings of Golus, old and aware, rooted in the underearth; a skelter is a surface accident, mindless, no older than the slope it lies on and gone the instant that slope goes still. There is nothing in one to reason with, and a blow cannot finish what only the quiet ends.
+It can also be fought. Most steel slides off it, but magic hurts it, and a well-armed party can scatter one. The stone is still lying on the slope afterward, though, and the next loud noise can raise another skelter from it.
+
+Travelers who know the high passes cross them muffled. They bind their animals' hooves, lash down every load so nothing can clatter loose, and keep their voices low. When a slope is about to go, the stones begin to whisper against each other. Guides dread the client who hears that and shouts.
+
+Some travelers die because they take a skelter for a stone titan and try to reason with it. Stone titans are old, aware beings of Golus, the plane of earth, and they come from deep seams underground. A skelter forms on the surface, has no mind, and is never older than the slope it lies on. Talking to it only gives it more noise to follow.
 
 ### Hooks
 
-*The slope above the dig.* A rockfall has caved part of a Fengruk forge-gallery and buried a work-crew alive, and the only way to them is down from above — but digging is noise, and the slope the rescuers must cut into is a skelter that the first stroke of a pick will wake onto them. The dwarves will pay well to have their people out. Getting them out means luring the slope off onto something else, or finding the one descent quiet enough that the mountain never hears the rescue at all.
+*The slope above the dig.* A rockfall has caved in part of a Fengruk forge-gallery and buried a work-crew alive. The only way to reach them is to dig down from above, and the slope the rescuers must cut into is a skelter. The first stroke of a pick will wake it. The dwarves will pay well to have their people out. The rescuers can lure the skelter away with a louder noise somewhere else, or look for a way down that is quiet enough to leave it asleep.
 
-*The road that won't go still.* A trade road through the Bellowing peaks has been shut half a year by a skelter on the high saddle that will not settle, no matter how softly the caravans creep through it. Something keeps that one slope loud, and no one has climbed up to learn what. Whoever does will find the cause — and have to end it before the road can reopen.
+*The road that won't go still.* A trade road through the Bellowing peaks has been shut for half a year by a skelter on the high saddle. It will not settle, however softly the caravans creep past. Something up there is keeping that one slope loud, and nobody has climbed up to find out what. The road cannot reopen until someone finds the source of the noise and stops it.
 
-*The valley that slides at nothing.* For a season the skelters of one high valley have roused with no sound any ear can catch, slopes pouring downhill under a clear and silent sky and killing herders who did nothing to wake them. The trigger is real and it comes from below: a pitch too low to hear, rising out of the sealed titan-tunnels far under the worked levels, where the Fengruk say the old dark sometimes makes a noise that is not a forge. Find what is down there making it before the whole valley comes down.
+*The valley that slides at nothing.* For a season, the skelters of one high valley have been waking when nobody can hear a sound. They pour downhill under a clear sky and have killed herders who did nothing to rouse them. The cause is a pitch too low for people to hear, rising from the sealed titan-tunnels far below the levels the dwarves work. The Fengruk say that noises sometimes come up from there that are not made by any forge. Someone has to go down and find what is making this one before the whole valley comes down.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -59,3 +67,5 @@ HOOK-2 GM ANSWER (mysteries-must-have-answers). The saddle stays loud for one of
 EDGE (one, outward, verified). culture/originatedIn 2218 (Bellowing Mountains; confirmed present in compiled.json). Reverse not authored. statlint --strict clean for skelter-dnd5e-standard (unchanged this session).
 
 VOICE. No boldface; straight quotes; definitional opener; burstiness; no rule-of-three triads; no AI-vocab; sentence-case ### headers; hooks as *italic titles.* with unnamed quest-givers (no scholar attribution).
+
+PROSE PASS. The forge noise now "almost never stops"; the old text said it never stops and that the forges run forever. The Bellowing Mountains page has rare periods, for holy days or emergencies, when all three forges fall silent together. The stone-titan paragraph no longer calls the titans "rooted," because their own page has them walking the deep seams once a century.

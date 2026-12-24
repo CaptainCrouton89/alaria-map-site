@@ -3,7 +3,7 @@ id: "race-dwarf-uline"
 name: "Uline"
 entityType: race
 entityCategory: culture
-blurb: "Industrious underground dwarves who adapted to mine life over generations; pragmatic and stubborn, masters of iron combat and air-circulation engineering."
+blurb: "Industrious, pragmatic, and stubborn dwarves whose mining camps grew into underground settlements. They ventilate their tunnels with chain-worked vents and fight with heavy iron blades and hammers."
 aliases: ["Chain Dwarf"]
 tags: ["playable"]
 relations:
@@ -17,15 +17,15 @@ review:
   aiWritten: false
   action: keep
 ---
-The Uline are a people of the dwarf, not a separate lineage — gradual mine settlement shaped a culture, not a biological divergence. The Uline originated from a particularly productive iron mine, many thousands of years ago. The mine, which had struck a rich vein of ore was so vast and deep that it would inevitably take more than a generation to complete. Rather than journey to and from the surface daily, they discovered that it was more efficient to temporarily station some dwarves within the mines for days, or even weeks at a time. With time, these temporary stations became more permanent residencies, and eventually, entire settlements. These dwarves became the Uline—named after the settlement that grew up in that first mine. Today, the Uline are the most industrious of the dwarves, preferring to live underground, mining, and making their homes in the mountains beneath the surface.
+The Uline are a dwarven culture shaped by many generations of living in mines. They are the same species as other dwarves. Many thousands of years ago, their ancestors struck a rich vein of iron ore in a mine so vast and deep that working it out would take more than a generation. Rather than journey to and from the surface daily, the miners found it more efficient to station some dwarves underground for days or even weeks at a time. These temporary stations became permanent residences, and eventually entire settlements. The dwarves who lived there became the Uline, named after the settlement that grew up in that first mine. Today, the Uline are the most industrious of the dwarves. They prefer to live underground, mining and making their homes beneath the mountains.
 
-Living underground came with several unexpected effects, that the Uline now embrace or have adapted to. Beneath the surface, there are few people who can interfere with a settlement's growth. Defense from invaders is easier when underground, which has allowed the Uline to allocate more resources towards magnificent palaces, inventions, and other intellectual efforts. Additionally, within a single generation, the number of earth attuned individuals increased drastically, enhancing the population's ability to mine and control their environment underground.
+Living underground had several effects the Uline did not expect, and they have since embraced or adapted to them. Few outsiders can interfere with a settlement's growth beneath the surface, and an underground settlement is easier to defend from invaders. This has allowed the Uline to put more of their resources towards magnificent palaces, inventions, and scholarship. Within a single generation of moving underground, the number of dwarves attuned to earth also increased drastically. These dwarves made it much easier to mine and to control the tunnels around them.
 
-However, underground life also came with several hardships. Fish, fungi, and insects are nearly the only things alive besides the monsters from the deep, and little airflow and high temperatures deep underground require complex air circulation systems in place. The Uline have gotten around this latter problem by implementing networks of air vents leading to the surface, manipulated through long chains, giving them their nickname of chain dwarves.
+Underground life also came with hardships. Apart from the monsters of the deep, fish, fungi, and insects are nearly the only things alive down there. The deep tunnels are hot and have little airflow, so the Uline have to bring in air from above. They built networks of vents leading to the surface and work them with long chains, which is how they got the nickname "chain dwarves."
 
-Even more difficult to deal with were the shadereavers and other monstrosities from the dark. While the Aureum dwarves invented huge mirrored passageways into the depths of the caves, using the sun's light to protect themselves from the creatures of the dark, the Uline resorted to iron. To this day, children are taught from a young age how to wield the heavy iron blades and hammers used to defend themselves from the monsters of the dark.
+The shadereavers and other monsters from the dark were even harder to deal with. The Aureum dwarves built passageways lined with huge mirrors to carry sunlight deep into the caves and protect themselves from these creatures. The Uline relied on iron. To this day, their children are taught from a young age to wield the heavy iron blades and hammers used to fight the monsters.
 
-Living underground has shaped the Uline into a rough, tough, and pragmatic group, but they are usually goodnatured, and even sometimes downright jolly. However, it is unwise to get into an argument with most Uline; the Uline have done things in the same way for thousands of years, and change is not something many of them are welcome to. When disagreement does arise, arbitrage usually falls on higher ranking individuals within the community, who will have final say.
+Living underground has made the Uline rough, tough, and pragmatic, but they are usually good-natured, and sometimes downright jolly. Even so, it is unwise to get into an argument with one. The Uline have done things the same way for thousands of years, and many of them do not welcome change. When a disagreement does arise, it usually goes to higher-ranking members of the community, who have the final say.
 
 #### Aspects
 - Stubborn to a fault

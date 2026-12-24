@@ -13,8 +13,10 @@ relations:
 ---
 Population: ~3,000
 
-The capital sits where the Sova Chyda emerges from the Winterwood, commanding both the river trade and access to the sacred forest. Tuur is older than the split—it served as the summer residence of the unified kingdom's monarchs, who wintered in what is now Klevnaf-controlled territory. That history makes Istora's claim to legitimacy complicated; they hold the summer palace but lost the ancestral seat.
+Tuur is the capital of Istora, the eastern of the two Winter Elf kingdoms. It sits where the Sova Chyda emerges from the Winterwood, so it controls both the river trade and access to the sacred forest.
 
-Queen Lamenrae rules from the Palace of Seasons, a graceful complex of white stone towers connected by covered bridges. The architecture reflects centuries of wealth and peace now interrupted. Recent construction—walls reinforced, towers converted to watchtowers—shows the war's impact.
+The city is older than the split between Istora and Klevnaf. The monarchs of the unified kingdom spent their summers here and their winters in the ancestral capital, which Klevnaf now holds. This complicates Istora's claim to be the legitimate kingdom, because it has the summer palace but lost the ancestral seat.
 
-Tuur's population has swelled with refugees from the contested hills and elves who chose Lamenrae's faction when the kingdom split. Housing is tight; tempers are short.
+Queen Lamenrae rules from the Palace of Seasons, a graceful complex of white stone towers connected by covered bridges. It was built over centuries of wealth and peace. Since the war with Klevnaf began, its walls have been reinforced and some of its towers converted to watchtowers.
+
+Tuur's population has swelled with refugees from the contested Suftos Hills and with elves who chose Lamenrae's faction when the kingdom split. Housing is tight, and tempers are short.

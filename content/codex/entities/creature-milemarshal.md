@@ -2,7 +2,7 @@
 id: "creature-milemarshal"
 name: "Milemarshal"
 entityType: creature
-blurb: "A twyl-driven escort construct that still walks a trade-route no one travels, guarding the empty road across every biome it once crossed."
+blurb: "An iron escort construct, driven by a twyl crystal, that still patrols a trade route abandoned centuries ago and attacks anyone it takes for a bandit."
 tags: ["creature", "construct", "migratory", "relic", "soldier"]
 weight: standard
 atmosphere: ancient
@@ -15,27 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A milemarshal is an escort-construct that still walks a trade-route whose merchants are centuries dead, guarding an empty road across every kind of country the road once crossed. It is not lost and it is not awake. It is keeping a duty that outlived the people who set it, marching the same line out of the steppe and over the passes and down through the forest the way it did when there were caravans to march beside, and there is no one left to tell it the caravans are gone.
+A milemarshal is an iron construct built to escort merchant caravans along a long trade route. The merchants have been dead for centuries and the route is abandoned, but the milemarshal still walks it, out of the steppe, over the passes and down through the forest. It has no mind that could notice the caravans have stopped coming, and nobody is left with the authority to call it off.
 
 ### The road it still walks
 
-Somewhere a road-authority built these to keep its long route safe — who, and how long ago, no surviving record agrees, and the construct itself answers no questions. A milemarshal is a lean iron figure the height of a tall man, plated and weathered, carrying a heavy hafted standard it uses as both badge and weapon. At its chest sits the thing that has kept it walking: a twyl crystal, the moon-tied stone that makes its own breath out of nothing, driving the construct's bellows-heart with no fuel to run out and no rest required. It walks a little stronger under a full pair of moons and a little slower under none, and it has never once wound down, which is why it is still on the road when everything that road served has crumbled.
+The milemarshals were built by the road-authority that kept the route safe. The surviving records disagree about who that was and how long ago it ruled, and a milemarshal does not answer questions. Each one is a lean, weathered figure in iron plate, the height of a tall man. It carries a standard on a heavy haft that is both its badge of office and its weapon.
 
-It paces its surveyed line at a traveler's walk, stops at the places waystones used to stand whether the stones are there or not, and turns at the route's old ends to walk it back. The route was laid for trade, so it crosses everything trade crossed: it comes down out of the grass onto the salt-pan, climbs the pass through the snow, and threads the forest road, indifferent to the country and faithful only to the line. People who live along a stretch of the old route know it the way they know a season. It harms no one who lets it pass, and most years it is a curiosity, an iron ghost keeping a dead appointment.
+A twyl crystal sits in its chest. Twyl gives off breathable air without using anything up, at a rate that follows the moons, and that air works the bellows that move the construct. A milemarshal therefore needs no fuel and no rest. It walks a little stronger when both moons are full and a little slower when neither is in the sky, and in all these centuries it has never stopped.
+
+It follows the line its builders surveyed at a traveler's walking pace. It halts wherever a waystone used to stand, even if the stone is gone, and at each end of the route it turns around and walks back. Because the road was laid for trade, it runs through very different country: grassland, a salt-pan, a snowbound pass, a forest. The milemarshal keeps to the line through all of it.
+
+People who live near the old route know roughly when to expect it, and they stand aside when it comes. It harms no one who lets it pass. Most years it is only a curiosity to them.
 
 ### Cargo and road-agents
 
-The milemarshal reads everyone on its route as either cargo to escort or a road-agent to put down. A traveler going the route's way, unhurried, with no weapon drawn, is cargo: the construct falls in alongside, paces them, will even guide them from one waystone-place to the next, and a small caravan that knows the trick walks the dangerous stretches of the old route under the protection of a thing nothing on the road will go near. Draw steel on the route, or block the construct's line, or move to flank the column it is escorting, and you become a road-agent, and the milemarshal answers a road-agent the way it was built to: it plants its haft across the way, holds the line, and strikes with a reach and a force that drops a bandit cold, and it does not stop until you are off the route or down. It does not pursue past the road's edge. Step clear of the surveyed line and the construct loses interest entirely, squares back onto its route, and walks on.
+A milemarshal treats everyone it meets on the route as either cargo to escort or a road-agent, meaning a bandit, to put down. Travelers count as cargo if they are going its way, unhurried, with no weapon drawn. It falls in beside them, matches their pace, and will guide them from one waystone site to the next. Bandits and beasts keep well away from it, so small caravans that know how it behaves use it as a guard through the dangerous stretches.
 
-This is the lever and the danger both. A party that understands it crosses a bandit-haunted stretch of the old road as cargo and arrives untouched. A party that does not, and draws a blade at the wrong moment, finds itself fighting a tireless iron soldier that will not be reasoned with, cannot be frightened off, and is technically, eternally, in the right.
+Anyone who draws a weapon on the route becomes a road-agent. So does anyone who blocks the milemarshal's path or moves to flank the column it is escorting. It sets its haft across the road and strikes at anyone within the weapon's long reach, hard enough to drop a bandit in one blow. It cannot be frightened or reasoned with, it does not tire, and it keeps fighting until its opponent is down or off the route.
+
+The way to escape is to step off the road. A milemarshal never pursues past the road's edge. Once its opponent is clear of the surveyed line, it loses interest, turns back to its route and walks on.
 
 ### Hooks
 
-*The escort.* A merchant who has fallen on hard times has learned that the old route through bandit country is safe to anyone the iron walker takes for cargo, and he wants to run a real caravan along it under that protection — if someone can be hired who knows exactly how to stay cargo and never, even once, road-agent, across a week on the road with nervous guards and twitchy hands.
+*The escort.* A merchant who has fallen on hard times has learned that the old route through bandit country is safe for anyone the milemarshal takes for cargo. He wants to run a real caravan along it, and he is hiring people who know exactly what the construct will tolerate. The trip takes a week. His guards are nervous, and if one of them draws a blade at the wrong moment, the milemarshal will turn on the caravan.
 
-*The blocked line.* A frontier town has grown across the old route, and the milemarshal has arrived to find its surveyed line running straight through the new market square, which the construct reads as the route blocked and the townsfolk read as a monster planting itself in their market and striking anyone who crowds it. Neither is wrong. Someone has to either move a town off a line it did not know was there or turn a construct off a duty that has no off.
+*The blocked line.* A frontier town has grown across the old route, and its new market square sits directly on the surveyed line. The milemarshal has arrived, taken the square for a roadblock, and planted itself there, striking anyone who crowds it. The townsfolk did not know the line existed and see only a monster in their market. Someone has to move the market or find a way to stop a construct that has no off switch.
 
-*The other end.* A scholar of dead roads wants to know where the route went, and the surest map is the milemarshal itself, which walks the whole line and turns at both ends. Following it means a long journey across every biome the route crossed, at a construct's tireless pace, to wherever the road once led — which may be a vanished city, a sealed pass, or a waystone standing alone in country that has forgotten there was ever a road at all.
+*The other end.* A scholar of dead roads wants to know where the route went. The best map is the milemarshal itself, since it walks the whole line and turns at both ends. Following it means a long journey through every kind of country the road crossed, behind a guide that never needs to rest. The scholar expects to find a vanished city at the far end, or a sealed pass, or perhaps a single waystone standing in country where nobody remembers a road.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

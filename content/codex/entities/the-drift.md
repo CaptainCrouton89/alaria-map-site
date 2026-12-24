@@ -14,8 +14,8 @@ review:
   action: keep
   notes: "Atmospheric wilderness in Eoga's western territory (283,283), coherent and on-theme; shifting-terrain conceit consistent with jungle wetlands. Mildly purple but keep."
 ---
-The most treacherous terrain in the Jungles of Godahi. The Drift is not a swamp in the traditional sense but a region where the land itself seems unstable—floating islands of matted vegetation drift on deeper water, channels appear and disappear, and the boundary between solid ground and drowning-depth liquid is impossible to determine.
+The Drift is a wetland in western Eoga, on the north side of the Cloud Mountains, and the most treacherous terrain in the Jungles of Godahi. Islands of matted vegetation float on water deep enough to drown in, and travelers cannot tell them from solid ground. Channels open between them and close again.
 
-The Drift earned its name from the constant motion of its surface. A path that exists in the morning may be gone by afternoon. Travelers who survive the crossing describe a surreal landscape where the horizon shifts and the ground moves beneath their feet.
+The islands never stop moving, which is how The Drift got its name. A path that exists in the morning may be gone by afternoon. Travelers who survive the crossing say they felt the ground move beneath their feet and saw the horizon shift as they walked.
 
-Despite its dangers, The Drift must be crossed to reach certain passes through the Cloud Mountains. Those seeking to travel south have few alternatives—the routes around The Drift add weeks to the journey.
+People cross it anyway because certain passes through the Cloud Mountains can only be reached that way. Anyone heading south who goes around The Drift adds weeks to the journey.

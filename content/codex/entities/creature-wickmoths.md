@@ -2,7 +2,7 @@
 id: "creature-wickmoths"
 name: "Wickmoths"
 entityType: creature
-blurb: "Blind heat-seeking cave moths of Nykthos that swarm the only warmth in the dark and smother it — even the torch no spell will relight."
+blurb: "Blind cave moths of Nykthos that swarm toward heat, biting the living and smothering torches that no spell can relight."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-wickmoths/banner.webp
 tags: ["creature", "swarm", "vermin", "subterranean", "minion"]
 weight: footnote
@@ -16,9 +16,11 @@ review:
   aiWritten: false
   action: keep
 ---
-Wickmoths are pale, eyeless cave moths of the Caves of Nykthos that have never seen anything and steer entirely by heat, and a swarm of them goes for the warmest thing in the dark with no more malice than a draft. Mostly that is a living body, and they cluster and bite and are a misery. The danger is the other warm thing they want, which is your flame. A wickmoth swarm that reaches a torch or a lamp packs onto it and smothers it out, and in Nykthos that matters more than it would anywhere else, because the caves sit under a Nilus working that cancels the leylines, and down here no conjured light will kindle and no Kethic flame will catch — the fire you carried in is the only fire you get. They are not the Unmade and they are nothing to do with the void that deadens the place; they are only ordinary vermin that have inherited a dark where nothing magical can crowd them out, and they will take your one torch and leave you to feel your way back out by the wall.
+Wickmoths are pale, eyeless moths that live in the Caves of Nykthos and find their way entirely by heat. A swarm flies toward the warmest thing near it in the dark. Usually that is a living body, and the moths cluster on it and bite. They will also go for an open flame, packing onto a torch or lamp until they smother it.
 
-*The last good torch.* A survey crew deep in Nykthos is down to a single guttering brand after a swarm took the rest, the way out is a long crawl of unmarked stone they only half-remember, and the warmth of six frightened bodies is drawing more of the moths every hour — so the dark they leave is the real fight, and the question is whether the crew moves now in the last of the light or waits for a rescue that has to find them blind.
+Losing a light is worse in Nykthos than it would be almost anywhere else. A Nilus working canceled the leylines there, so conjured light and Kethic flame will not kindle, and the only fire a party has is the fire it carried in. A party that loses its last torch to the moths has to feel its way out along the wall. Wickmoths are ordinary vermin, unrelated to the Unmade or to the void working that deadened the caves. They thrive because no magical creature competes with them there.
+
+*The last good torch.* A survey crew of six is deep in Nykthos with one guttering torch, after a swarm smothered the others. The way out is a long crawl through unmarked stone that they only half remember, and their body heat draws more moths every hour. They can start crawling now, while the torch still burns, or stay put and hope that a rescue party can find them in the dark.
 
 <!-- author-notes -->
 GM answers: A footnote swarm-vermin (role: minion, CR 1/2) — the CR 1/2 ballast of the Wave-2 barbell, filling the THIN swarm/vermin niche. Tight footnote treatment: one paragraph, no section headers, plus a single hook (per the length-follows-weight rule). NO residue section (forbidden at footnote tier; a killed swarm is just dead moths). Resolution beat = none.

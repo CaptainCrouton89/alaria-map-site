@@ -13,8 +13,8 @@ relations:
 ---
 Population: ~2,500
 
-Built directly on Murder Creek's banks, Svedlind is a city defined by its proximity to cursed water. The Winter Elves here have learned to live with the visions—children are warned not to drink directly from the creek, and the city draws its water from wells fed by cleaner tributaries. But the curse seeps. Long-term residents report dreams of the old king Ghy's assassination, the ancient killing the creek has held longest, and lately of a second murder closer in time, even without drinking the water.
+Svedlind is built directly on the banks of Murder Creek, whose water is cursed: anyone who drinks it sees a vision of a king being murdered. The Winter Elves here have learned to live with that. They warn their children not to drink from the creek, and the city takes its water from wells fed by cleaner tributaries. The curse reaches them anyway. Long-term residents who have never touched the creek water report dreams of the assassination of Ghy, the old king whose killing is the oldest the creek holds. Lately they have also begun to dream of a second, more recent murder, that of King Istor XXVI.
 
-The royal palace—such as it is—occupies an island in the creek, connected to both banks by graceful bridges. Prince Taoinor rules from here, though he rarely appears in public. His advisors handle most governance while he broods over maps and reports from the eastern front.
+The royal palace is a modest one. It occupies an island in the creek, and graceful bridges connect it to both banks. Prince Taoinor, Istor's uncle, rules from here but rarely appears in public. His advisors handle most of the governing while he broods over maps and reports from the eastern front, where Klevnaf is fighting Istora for the throne Istor left.
 
-Svedlind's architecture reflects elven aesthetics modified by centuries in this harsh climate: elegant curves in thick-walled stone, windows oriented to catch the brief summer sun, gardens that bloom in defiance of the perpetual grey.
+The city's buildings follow elven taste, adapted over centuries to a harsh climate. Their curves are elegant, but the stone walls are thick, and the windows are placed to catch the brief summer sun. The sky is grey for most of the year, and the elves keep gardens that bloom in spite of it.

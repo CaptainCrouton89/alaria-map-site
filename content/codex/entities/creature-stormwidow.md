@@ -2,7 +2,7 @@
 id: "creature-stormwidow"
 name: "Stormwidow"
 entityType: creature
-blurb: "A storm-following aberration that arrives a day ahead of the front, breaks whatever herd it finds, and leaves out of season when the weather does."
+blurb: "A lightning-charged aberration that arrives a day ahead of an out-of-season storm, breaks up whatever herd it finds, and leaves when the storm does."
 tags: ["creature", "aberration", "storm", "migratory", "brute"]
 weight: standard
 atmosphere: dangerous
@@ -15,31 +15,43 @@ review:
   aiWritten: false
   action: keep
 ---
-A stormwidow is an aberration that travels with weather and never with the season, arriving a full day before the storm it heralds and gone with the last of the wind. Herders on the open grass do not watch the horizon for it. They watch the sky, because the thing that comes before the front is the front's only warning that this storm is the wrong kind, and by the time it is among the stock the rain it brought is already an hour out.
+A stormwidow is an aberration that travels with storms. It arrives a full day before the storm does and leaves when the last of the wind dies down. The storms it brings come at the wrong time of year, so herders on the open grass watch the sky for the animal itself. It is the only warning they get. By the time a stormwidow is in among the stock, the rain is an hour away.
 
-### The day before the sky
+### The day before the storm
 
-The stormwidow comes ahead of its weather the way a bow-wave comes ahead of a hull. It is a hunched, slate-dark thing, too heavy-shouldered to fly the way its half-furled membranes suggest it should, and the pressure-fall in front of a storm carries it on wind that has not arrived yet for anyone else. A clear day with a stormwidow on it is a clear day that is about to end. The grass-clans of the eastern steppe learned to read it generations ago: a single dark shape working low across the Steppe of Aziirn under an empty sky means strike the camp, bring in the herd, and do not wait to see the cloud, because the cloud is coming and the thing under it is already here.
+The stormwidow is hunched and slate-dark, with half-furled membranes that look too small to lift its heavy shoulders. It flies anyway. The air pressure drops ahead of a storm, and the stormwidow rides a wind that nobody else can feel yet.
 
-What it does when it arrives is break things. It goes through a herd like a falling tree, slamming with a force that has lightning in it, scattering the stock into the open just as the storm closes over them, and a clan that does not get its animals penned in time loses them to the panic it sows and the weather that follows the panic in; the stormwidow barely seems to eat. It feeds, as near as anyone can tell, on the storm itself, on the charge and the churn of it, and the herd-breaking is something else, something it does the way a thing keeps a habit long after the reason has gone.
+The grass-clans of the eastern steppe learned generations ago what it means to see a single dark shape flying low across the Steppe of Aziirn under a clear sky. They strike camp and bring in the herd at once, without waiting for the first cloud.
 
-### A dead god's weather
+When the storm is nearly overhead, the stormwidow attacks the herd. It slams into the animals hard enough to knock them flat, and each blow carries lightning. The survivors bolt into the open just as the storm closes over them. A clan that has not penned its stock in time loses animals to the panic and then more to the weather.
 
-The reason is older than the steppe-clans and it is the strangest thing about the animal. The stormwidow keeps the storms of Ornath, who was the sky-daemon of lightning and the riding storm in the Golden Age, and who has been dead since the God War and the Long Winter took the elder daemons, seventy-five thousand years gone. Ornath's weather had a calendar once, a season and a discipline, the great storms loosed and called back by a god who owned them. The god is gone. The discipline is not. The stormwidow still runs the old rites on the old schedule, herding the sky's animals the way it was made to, except that there is no longer anyone keeping the calendar straight, so the storms it heralds break out of their season entirely — a summer ice-squall, a thaw-storm in the dead of the cold, weather that arrives wrong and leaves wrong because the thing conducting it is following a year that ended before there were people to keep it.
+The stormwidow barely seems to eat what it kills. It feeds on the storm, drawing on the lightning and the churning air. It breaks herds out of a habit left over from the work it once did for a god.
 
-This is why a diviner reading the seasons goes blind near one. The omens a steppe weather-reader trusts — the cast of the light, the behavior of the birds, the smell of the coming month — all assume a sky that keeps to the year. The stormwidow's sky does not. A clan that has a good reader and a stormwidow in the district will find the reader wrong about everything for as long as the thing is near, which is itself the surest sign that it is. There is a bitter complication the clans have made their peace with: the stormwidow's storms, wrong-season and ruinous as they are, are also real rain on dry grass, and a hard country does not turn down water even when it comes wearing the wrong month. Some of the southern Aziirn herders have stopped driving the thing off and started following it instead, taking the out-of-season storms as the price of grazing the clans who fear it leave empty — and burying, most years, the few of their own the storms and the herd-breaking kill.
+### Ornath's calendar
+
+That god was Ornath, the sky-daemon of lightning and storms in the Golden Age. Ornath kept the great storms to a calendar, loosing them in their season and calling them back when it ended. The stormwidow herded the storms for him. Ornath died about seventy-five thousand years ago, when the God War and the Long Winter killed the elder daemons.
+
+The stormwidow still performs Ornath's rites on the dates it remembers. Nobody has corrected that calendar since he died, and it no longer matches the year. A stormwidow may bring an ice-squall in summer or a thaw-storm in the dead of winter.
+
+It also ruins the work of anyone who predicts the weather. Steppe weather-readers judge the coming month by its smell, the cast of the light, and the behavior of the birds. All of these signs give false readings while a stormwidow is near. When a good reader is suddenly wrong about everything, that is the surest sign that there is one in the district.
+
+### Following the rain
+
+Most clans fear the stormwidow and drive it off. Its storms are ruinous, but they also drop real rain on dry grass, and some of the southern Aziirn herders have started following it for the water. They graze the land that the frightened clans leave empty. Most years they bury a few of their own people, killed by the storms or by the stormwidow when it goes for the herd.
 
 ### Killing it
 
-A stormwidow is an animal, and it can be cut and it bleeds. It can be killed if it is cornered before its storm gives it the sky, and the wards a clan hangs against the malice of the air do nothing to it. The only working that touches it is the kind that touches a brute: getting to it on a clear day, before the front it brought hands it the wind and the high ground and the dark. Once the weather closes over, the fight is already lost.
+A stormwidow is a living animal. It bleeds, and ordinary weapons can kill it. The wards that clans hang against the malice of the air do nothing to it.
+
+The time to attack is the clear day before its storm arrives, and the hunters have to corner it. Once the storm closes in, the stormwidow has strong wind to fly on and darkness to hide in, and it can stay above anyone on the ground. Hunters who have not killed it by then have lost their chance.
 
 ### Hooks
 
-*The reader who is always wrong now.* A steppe clan's trusted weather-reader has been wrong about the sky for a month, and the clan is fracturing — half want to cast her out as faithless, half fear she has been cursed. The truth is a stormwidow has settled into the district and her omens will stay false until it moves on or is killed, but proving that means finding a thing that hides under empty sky and only shows itself a day before weather that no one can predict, because predicting it is exactly what it has broken.
+*The reader who is always wrong now.* A steppe clan's trusted weather-reader has been wrong about the sky for a month, and the clan is splitting over it. Half of them want to cast her out as faithless, and the other half fear she has been cursed. The real cause is a stormwidow that has settled in the district. Her readings will stay false until it moves on or is killed. To clear her name, someone has to find it, but it stays hidden until the day before a storm, and with her readings spoiled nobody can say when the next storm will come.
 
-*The herders who follow it.* A southern Aziirn band has gone over to trailing a stormwidow for its out-of-season rain, grazing ground the fearful clans leave empty, and they are richer in grass and poorer in people for it. They will hire outsiders for the dangerous work of being near the thing when its storm breaks — and the older clans, who hold that following it is a kind of worship of a dead and forbidden god, are starting to treat the followers as something to be put down.
+*The herders who follow it.* A southern Aziirn band has taken to trailing a stormwidow for its out-of-season rain. They have more grass than their neighbors and fewer people left to work it. They will hire outsiders for the dangerous job of staying near the stormwidow when its storm breaks. The older clans say that following it amounts to worshipping a dead and forbidden god, and they are starting to talk of putting the followers down.
 
-*Out of its country.* A stormwidow has turned up far off the steppe, in settled farmland that has never seen one and has no idea what the dark shape under the clear sky means, and the season it is keeping is badly wrong for that latitude. Whoever recognizes it has a day, maybe less, to convince a disbelieving village to pen its stock and brace for weather the almanac swears cannot come — before the front arrives and proves them right the hard way.
+*Out of its country.* A stormwidow has turned up far from the steppe, over settled farmland where nobody has seen one before. The villagers do not know what the dark shape under the clear sky means, and the storm it is bringing is badly out of season for that latitude. Whoever recognizes it has a day at most to persuade them to pen their stock and brace for weather that their almanac says cannot come.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -59,3 +71,5 @@ WHY HERE / ANCHOR. Cross-biome by design (belongs to no one biome — it follows
 CANON CHECK. Long Winter / God War daemon-death timing taken from world-systems-invariants spine (~75,000 ya from now). No strand/death-soul claims. Ornath confirmed in compiled.json (palette). No scholar attribution (the weather-reader is an unnamed NPC, not a roster scholar). Voice: definitional opening, burstiness, no boldface, straight quotes, no rule-of-three.
 
 NAME. "Stormwidow" = it follows the storm the way a widow follows a hearse — out of phase, in mourning for weather whose god is dead. Head -widow: grep-clean (0 corpus creature-name hits; full "stormwidow" 0). Distinct from batch heads -wash/-thistle/-marshal/-cap. Not a reserved daemon-title/-bound/dragon pattern.
+
+PROSE REWRITE. No dates, distances or numbers changed. The body says a stormwidow leaves with its storm, while the first hook has one staying in a district for a month. Both are kept as written and the difference is unsettled.

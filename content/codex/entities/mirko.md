@@ -17,8 +17,12 @@ review:
   action: keep
   notes: "Stubbed: harbor council governance (berth-holder families), transit commerce focus, political neutrality as meeting-ground between Iqes and island coalition, small year-round population swelling in trade season"
 ---
-Mirko is the sole city-state on Gyosha Island, built along a natural harbor cut into the island's eastern cliffs. The city exists almost entirely as a function of its docks: warehousing, chandlering, minor repairs, and the commercial leverage that comes from sitting on a transit route between Iqes and the southwestern island-chains.
+Mirko is the only city-state on Gyosha Island. It stands on the north coast at the head of a long inlet, where a natural harbor cuts into the cliffs. Ships sailing between Iqes, to the southwest, and the island chains to the north stop here, and nearly everyone in the city makes a living from them. Mirko stores their cargo, sells them rope and other ship's supplies, and handles minor repairs. Its place on the route also gives its merchants leverage when they bargain.
 
-Governance is a council of the harbor's major berth-holders—the families that own the large deep-water slips can outvote everyone else combined. This has kept Mirko commercially focused and politically cautious. The city avoids formal alliance with either Iqes or any coalition of smaller states, a neutrality that occasionally makes it the preferred meeting ground for negotiations neither side wants held on the other's territory.
+The city is governed by a council of the harbor's major berth-holders. The families that own the large deep-water slips can outvote all the other members combined, and they put trade first and avoid political risk. Mirko has no formal alliance with Iqes or with any coalition of the smaller island states. Because it is neutral, rival states sometimes choose it for negotiations that neither wants to hold on the other's territory.
 
-The city is small—a few thousand permanent residents—but swells substantially during peak trading seasons when the Elorinia currents favor westward runs.
+Only a few thousand people live in Mirko all year. The population grows substantially in the peak trading seasons, when the currents of the Ocean of Elorinia favor ships sailing west.
+
+<!-- author-notes -->
+- Position corrected to the painted map. The page used to put the harbor in Gyosha's eastern cliffs; the map draws Mirko on the north coast, at the head of an inlet that opens to the northeast.
+- Trade route corrected to the painted map. The page used to say Mirko sat between Iqes and "the southwestern island-chains". Iqes is itself southwest of Mirko, and the drawn sea lane from the harbor runs northeast to join the lanes to the Floss Islands, Edko Sound and Linas.

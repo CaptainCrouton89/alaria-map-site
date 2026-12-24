@@ -2,13 +2,13 @@
 id: "784"
 name: "God's Court"
 entityType: poi
-blurb: "A massive open-air arena encircled by towering stone statues—the pantheon of a vanished people, each deity frozen in stone, staring in eternal judgment at those…"
+blurb: "A huge open-air arena ringed by statues of a vanished people's gods. Anyone who swears to tell the truth on its altar can speak nothing else."
 coordinates: [253, 232]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L2354"]
 relations:
   - { rel: spatial, kind: within, target: "783" }
 ---
-A massive open-air arena encircled by towering stone statues—the pantheon of a vanished people, each deity frozen in stone, staring in eternal judgment at those who stand at the center. The weight of those divine gazes creates a powerful zone of truth magic.
+God's Court is a huge open-air arena in the Shystani Forest, which has grown up around it. Towering stone statues ring the arena, one for each god of a people who have since vanished. All of them face the center, as if judging whoever stands there, and their gaze fills the arena with powerful truth magic. People who walk in feel the stone eyes on them.
 
-At the center of the arena stands an ancient altar. Anyone who swears to tell the truth upon this altar becomes magically bound to speak only truth—lies become impossible, evasions fail, and the full truth spills forth regardless of consequence. The Shystani forest has grown around this place, but locals still use God's Court to settle disputes, verify oaths, and force confessions from the accused. Those who enter the arena feel the stone gods' eyes boring into their souls.
+An ancient altar stands at the center. Anyone who swears on it to tell the truth is magically bound to do so. They cannot lie or dodge a question, and they tell the whole truth even when it ruins them. Locals still bring their disputes here to be settled and their oaths to be verified. They also bring people accused of crimes, to force confessions out of them.

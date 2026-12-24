@@ -2,13 +2,13 @@
 id: "3471"
 name: "Ribwood Forest"
 entityType: wilderness
-blurb: "A forest on the southern Tyvern Islands, home to a rare and valuable tree species known as ribwood."
+blurb: "A forest in the southern Tyvern Isles, the source of a rare fireproof timber called ribwood. The Tuktuk who live there ambush loggers."
 coordinates: [46, 320]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L1027"]
 relations:
   - { rel: spatial, kind: within, target: "3465" }
 ---
-A forest on the southern Tyvern Islands, home to a rare and valuable tree species known as ribwood. This remarkable wood is completely fireproof — it doesn't burn under any circumstances, making it incredibly valuable for shipbuilding. Wealthy merchants and pirates prize ribwood vessels above all others, as they're immune to fire arrows, Greek fire, and the countless other flame-based hazards of naval warfare.
+Ribwood Forest lies in the south of the [[tyvern-isles|Tyvern Isles]] and is named for the rare tree that grows there. Ribwood does not burn under any circumstances, so a ship built from it is safe from fire arrows, Greek fire and every other flame used in naval warfare. Wealthy merchants and pirates want ribwood ships more than any others and pay high prices for the timber.
 
-However, harvesting ribwood comes at a cost. The Tuktuk people live in and around the Ribwood Forest, and they fiercely resent outsiders who ravage their homeland for profit. Logging expeditions into the forest frequently end in violence, with Tuktuk warriors — particularly those from Minos village — ambushing the loggers. Despite the danger, the lure of fireproof ships ensures that treasure-seekers continue to risk the Tuktuk's wrath to harvest the precious wood.
+The [[race-tuktuk|Tuktuk]] live in and around the forest, and they hate the outsiders who cut down their homeland for profit. Tuktuk warriors ambush logging expeditions, and many of those expeditions end in bloodshed. The attackers most often come from the village of [[minos|Minos]]. Loggers keep coming anyway, because the timber is worth enough to risk the fight.

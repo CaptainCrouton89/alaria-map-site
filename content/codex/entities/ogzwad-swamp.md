@@ -10,14 +10,14 @@ relations:
   - { rel: spatial, kind: within, target: "3087" }
   - { rel: culture, kind: inhabitedBy, target: "creature-pfustias" }
 ---
-The southeastern corner of Phirexes, a remote marshland where the queen's control is weakest. Technically within her borders, Ogzwad has become a kind of neutral territory since the dragon Pfustias claimed it as her domain.
+Ogzwad Swamp is the southeastern corner of Phirexes, a remote marshland where Queen Phendexelas's control is weakest. It lies within her borders, but it has been treated as neutral territory since the dragon Pfustias claimed it as her domain.
 
-The swamp here is much like the rest of Phirexes—foggy, treacherous, full of things that want to kill you—but it lacks the queen's direct attention. Creatures here are fog-touched but not directed. The mists respond to weather rather than royal moods. It feels almost natural, in a horrible sort of way.
+The swamp is as foggy and treacherous as the rest of Phirexes, and as full of things that want to kill you, but the queen pays it little attention. Elsewhere in Phirexes the fog thickens and thins with her mood. In Ogzwad it follows the weather. The creatures here are fog-touched like those in the rest of the realm, but she does not direct them.
 
-Pfustias permits no large settlements in her territory, but she tolerates the occasional Dengar who wanders in, provided they pay appropriate tribute (usually information, sometimes alchemical compounds, occasionally something stranger). Some refugees have tried to shelter here, but the dragon's idea of "hospitality" is unpredictable.
+Pfustias permits no large settlements in her territory. She tolerates the occasional Dengar halfling who wanders in, provided they pay tribute. She usually wants information, though she sometimes accepts alchemical compounds and occasionally something stranger. Some refugees have tried to shelter here, but her hospitality is unpredictable. She may question a visitor and let them go, or she may eat them.
 
 ##### Pfustias' Lair
 
-Somewhere in the depths of Ogzwad Swamp, Pfustias has made her home. No one knows exactly where—those who've been summoned there describe being led through fog so thick they couldn't track the path, arriving at a hummock of solid ground that shouldn't exist in this waterlogged terrain.
+Pfustias lives somewhere in the depths of the swamp, and even the people she has summoned there cannot say exactly where. They describe being led through fog too thick to keep track of the path, then arriving at a hummock of solid ground in the middle of waterlogged marsh.
 
-The lair itself is said to be surprisingly comfortable: dry ground, a cave system in rock that has no business being here, and a collection of treasures that makes no conventional sense. Pfustias hoards information more than gold—books, letters, maps, the written confessions of dying men. Her nest is lined with secrets.
+The lair is surprisingly comfortable. It is a dry cave system in solid rock, which is not found in the marsh around it. Pfustias values information more than gold, and her hoard is mostly books, letters, maps, and the written confessions of dying men. She lines her nest with these papers.

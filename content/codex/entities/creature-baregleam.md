@@ -2,7 +2,7 @@
 id: "creature-baregleam"
 name: "Baregleam"
 entityType: creature
-blurb: "A drifting swarm of cave-light that strips the deep dark of concealment, laying hidden bodies and invisible magic bare in its glow."
+blurb: "A drifting swarm of living light from the deep caves. Anything hidden or invisible that its glow falls on can be plainly seen."
 tags: ["creature", "light", "cave", "wild-elemental", "flyer"]
 weight: minor
 atmosphere: dangerous
@@ -15,23 +15,29 @@ review:
   aiWritten: false
   action: keep
 ---
-A baregleam is a swarm of living cave-light that leaves nothing in the dark unkept. It forms in the deep grottoes where a Kunus seam bleeds up through grown crystal, except that here the radiance does not gather into one fierce pocket the way it usually does. It breaks. It comes apart into a drift of bright motes that move together like a school of small fish, hundreds of them, each one nothing on its own. The swarm is a little weather of light, and where it passes the dark gives up what it was holding. Camouflage goes bright. A motionless hunter is lit from every side at once, with no single shadow to hide a shape inside. Invisible magic takes on an outline it cannot shed. The baregleam does not burn and it does not bite, not really. It reveals, and in the deep galleries that is enough to get something killed.
+A baregleam is a swarm of living light that drifts through deep caves and exposes whatever is hidden there. It forms in grottoes where a seam of Kunus, the light leyline, bleeds up through grown crystal. The leaking light usually gathers into one fierce pocket. Sometimes it breaks apart instead, into hundreds of bright motes that move together like a school of small fish. A single mote can do nothing on its own.
+
+The swarm lights a space from every side at once, so a hunter holding still has no shadow to hide in and its camouflage stands out. Invisible creatures and invisible magic show a clear outline for as long as they are in the glow. The motes do little harm themselves, but in the deep galleries being seen is often enough to get something killed.
 
 ### Nothing hides in it
 
-Light only ever adds, and a baregleam is that rule turned into a hunting habit. It cannot make the dark deeper or pull a shadow longer. All it can do is pour brightness into a space until the space has no secret left, and a creature that has spent its whole life trusting the dark to keep it finds the dark simply gone. This is why the prey of the deep galleries do not fear a baregleam much, and the predators hate it. A blind cave-fish is no worse off in the light than out of it. But the ambushers — the ooze wedged in a hairline seam waiting for the cave to pinch its prey close, the long patient hunters of the lightless reaches — all of them lose the one advantage the deep ever gave them the instant the swarm drifts through. To something that kills by being unseen, a baregleam in the chamber is a ruined hunt and a lit fuse.
+Light magic can only add brightness, and the baregleam has the same limit. It cannot deepen the dark or lengthen a shadow, and it cannot dim its own glow.
 
-It is nearly harmless to anyone braced for it. The motes throw a hard radiant chip if you stand inside the swarm, enough to redden skin and dazzle an unhooded eye, no more. Close a lantern's slide, keep your sight from blowing wide in the pitch, and a baregleam is a nuisance and a warning, not a death. The deep-dwellers who go armored against it go armored against the light, not the heat.
+Prey animals in the deep galleries pay it little attention. A blind cave-fish is no worse off in the light than in the dark. Ambush predators hate it, because they depend on going unseen. One of them is an ooze that lies in hairline cracks in the rock and waits for an animal to get wedged within reach. When a baregleam drifts through, the ooze and the other patient hunters of the lightless reaches are exposed, and their hunt is ruined. A party that sees the swarm coming should be ready for it to light up something dangerous that was already in the chamber.
 
-A baregleam and a glintflare grow from the same seam-bleed and share the same grottoes, but their light behaves in opposite ways. The glintflare is a fixed pocket of focused glare; it already fires at lantern-beams and the heat of a body entering its dark, and enough outside light floods it confused and quiet. The baregleam is that counter made alive and unreliable. Drift one into a glintflare chamber and the glare-pocket loses the contrast it aims by while the swarm remains bright enough, but every lurker in the gallery can see the people carrying it.
+### Traveling near one
+
+A baregleam is a nuisance to anyone prepared for it. Standing inside the swarm reddens the skin and dazzles unshielded eyes. Travelers close the slides on their lanterns when one drifts near. They also try not to let their eyes adjust fully to the dark beforehand, because the glare is worse for eyes that have. Deep-dwellers who expect to meet one wear protection against the light and don't bother with any against heat.
+
+Baregleams share their grottoes with glintflares, which grow from the same leaking seams. A glintflare is the single fierce pocket that the light more often forms. It stays in one chamber and shoots a burning beam at any lantern or warm body that enters its dark. It aims by contrast, so enough light from outside leaves it confused and quiet. A baregleam released into the chamber will do this while the swarm stays bright enough. It also shows the people who brought it to every lurker in the gallery.
 
 ### Hooks
 
-*The cleared seam.* A crystal-charter wants a diamond seam in the deep grottoes worked, and the seam runs through a chamber a glintflare holds and burns. The known trick is to flood the chamber with light; a captured baregleam can do it if released before the diggers enter, quieting the glintflare while the swarm holds together. The cost is that the same light lays the whole crew bare to every cave-lurker waiting outside the chamber.
+*The cleared seam.* A crystal-charter wants to work a diamond seam in the deep grottoes, but the seam runs through a chamber where a glintflare burns anyone who enters. A captured baregleam, released before the diggers go in, will keep the glintflare quiet for as long as the swarm holds together. Its light will also show the whole crew to the cave-lurkers waiting outside the chamber.
 
-*The thing the swarm found.* A baregleam drifting a side-gallery has lit up a shape no one wants lit — an ambusher the deep-folk had learned to step around in the dark, now flushed bright and furious and aware that its dark is gone. The local guides will not go back in while the swarm holds the passage, and they will pay to have either the swarm driven off or the thing it exposed put down before it relocates to a darkness the baregleam can't reach.
+*The thing the swarm found.* A baregleam drifting through a side-gallery has lit up an ambusher that the deep-folk had learned to step around in the dark. The creature is furious, and it knows it can be seen. The local guides will not go back in while the swarm holds the passage. They will pay to have the swarm driven off, or to have the ambusher killed before it moves somewhere dark that the baregleam can't reach.
 
-*The honest lantern.* A deep-route guide has learned to trap a baregleam in a crystal cage and sell it as an honest lantern to caravans terrified of invisible cave-things. The cage works. It also means every smuggler, fugitive, and warded pilgrim on the route is suddenly visible at the worst possible bend, and the guide wants protection from the first client whose secret the lantern ruins.
+*The honest lantern.* A guide on a deep route has learned to trap a baregleam in a crystal cage, and sells it as an "honest lantern" to caravans terrified of invisible cave-things. The cage works. It also exposes every smuggler, fugitive and magically hidden pilgrim on the route, often at the worst possible bend. The guide wants protection from the first client whose secret the lantern gives away.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

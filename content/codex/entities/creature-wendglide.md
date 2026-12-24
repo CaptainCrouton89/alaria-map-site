@@ -2,7 +2,7 @@
 id: "creature-wendglide"
 name: "Wendglide"
 entityType: creature
-blurb: "A courier-beast that rides the prayer-current between the dunes and the daemons, grazing castoff petitions and carrying the whole ones onward up the wind."
+blurb: "A flying beast of the desert Psywinds that eats the broken prayers of passing caravans and sometimes carries a whole one toward its daemon."
 tags: ["creature", "psywinds", "flyer", "skirmisher"]
 weight: standard
 atmosphere: nature
@@ -15,21 +15,29 @@ review:
   aiWritten: false
   action: keep
 ---
-A Wendglide is a thing that lives on the prayer-current the way a gull lives on a coastline, and it makes its living off the traffic of desert petitions. It is a long, light, finned shape with no weight to speak of, built to ride the threads of thought that run between a dune-crossing's praying caravans and the daemons their prayers are bound for. Its limbs are vestigial paddles, good for clinging to a perch and nothing more; the wind that carries devotion is the only ground it keeps, and it spends its whole life there, wending the route up and back, tasting the prayers that pass.
+A Wendglide is a flying animal that lives on the Psywinds above the desert and feeds on the prayers they carry. Caravans pray as they cross the dunes, and the current takes those prayers up toward the daemons they are meant for. The Wendglide spends its whole life on that stretch of current, traveling up the route and back again and tasting the prayers as they pass.
+
+It is long, light and finned, and weighs almost nothing. Its limbs are vestigial paddles tipped with talons. They are good for clinging to a perch or holding a prayer, and little else.
 
 ### What it eats and what it carries
 
-Most of what crosses the current is waste — half-prayers, broken petitions, the drifting motes a route sheds by the thousand. A Wendglide grazes those, taking the spent scraps by the mouthful, and where the motes gather thick into a Mistorison swarm the Wendglides come to feed and thin it. The whole prayers it leaves alone, mostly. Now and then it takes one in its talons and carries it — onward up the current toward the reserve it was sent to, or, if something has trained the beast or frightened it, dropped somewhere short. A Wendglide that has learned a route knows which prayers go where, and a careful eye on the sky-trade can read the current's health off the beasts: where they wheel thick, devotion is moving; where they have left, the route has gone quiet or something larger has taken it.
+Most of what crosses the current is waste. A busy route sheds half-prayers and broken petitions by the thousand, and they drift there as motes. Wendglides graze on them by the mouthful. Where the motes gather thickly enough to form a Mistorison swarm, Wendglides come to feed and thin it out.
+
+They leave most whole prayers alone. Now and then a Wendglide picks one up in its talons and carries it up the current toward the daemon it was sent to. If the beast has been frightened, or trained to do it, it may drop the prayer somewhere short.
+
+A Wendglide that has learned a route knows which prayers go where. Travelers who know the beasts can judge a route by them. A large flock wheeling overhead means plenty of prayer is moving. If the flock has left, either few people are praying on the route or something larger has taken the Wendglides.
 
 ### Crossing one
 
-A Wendglide is no threat to a caravan it has not been set on. It scouts, it grazes, it shies from a loud working the way a bird shies from a shout. Roused — by a handler, by a territory it guards, by the wrong kind of prayer thrown where it nests — it fights as a skirmisher fights: a fast raking pass on the current and away before a blade comes up, never standing to trade blows. It is a living animal of the thought-current, breathing and breeding and dying as any beast does, and a blade kills it the same way. The danger is rarely the beast itself. It is what keeps Wendglides: a thing that governs a whole route's prayer-traffic uses them as its couriers and its eyes, and to meet the flock working in concert is to have already been seen by what flies them.
+A Wendglide is no threat to a caravan unless something has set it on them. Left to itself it scouts and grazes, and it shies away from loud magic the way a bird shies from a shout. It will fight if a handler orders it to, if someone enters a territory it guards, or if the wrong kind of prayer is sent up near its nest. Then it makes a fast raking pass with its talons and is out of reach before anyone can raise a blade. It never stays to trade blows. It breathes, breeds and dies like any other beast, and ordinary weapons kill it.
+
+The greater danger is whatever keeps the flock. The Psalter, a creature that controls all the prayer on a pilgrim route, uses Wendglides as its couriers and its eyes. A party that meets a flock working together has already been seen by its master.
 
 ### Hooks
 
-*The reader of the sky.* A caravan-master who has crossed the same dune-route for thirty years navigates partly by the Wendglides — where they wheel, the route is alive and safe; where they have gone, he turns back. This season they have abandoned a crossing that should be busy with the pilgrim-traffic, and he will not take his people across it, and he cannot say why beyond the empty sky. Something up the current has begun diverting the prayers the flock used to follow.
+*The reader of the sky.* A caravan-master has crossed the same dune route for thirty years, and he navigates partly by the Wendglides. Where they wheel, he takes the route to be safe. Where they have gone, he turns back. This season they have abandoned a crossing that should be busy with pilgrims. He refuses to take his people across it, and the empty sky is the only reason he can give. Something up the current has begun diverting the prayers the flock used to follow.
 
-*The trained courier.* A petition meant for a dying notable's daemon never arrived, though it was sent by a competent priest on a clear current — and a Wendglide was seen carrying something away from the rite in its talons and gliding off the route. The beast was set to do it. Finding who trained a courier to steal a single prayer out of the air, and why that one, is the whole of the job.
+*The trained courier.* A competent priest sent a petition to a dying notable's daemon on a clear current, and it never arrived. A Wendglide was seen leaving the rite with something in its talons and gliding off the route. Someone or something trained the beast to do it. The party has to find out who wanted that one prayer stolen, and why.
 
 <!-- author-notes -->
 GM answer / what it is: D2 of the petition-pipeline. A CR 2 skirmisher flyer — the courier/scout fauna of the desert prayer-current. It grazes spent petitions (including Mistorison swarms) and carries whole prayers up the current toward the daemons. Benign on its own; dangerous as the instrument of whatever flies it. Mysteries in hooks resolve to: (1) the abandoned crossing = The Psalter (D5) diverting the route's prayer-traffic; (2) the stolen petition = a Wendglide trained (by a person, or by The Psalter) to drop one specific prayer — the "decides whose prayer arrives" lever seen from below.
@@ -47,3 +55,5 @@ EDGE (one, one direction; reverse computes): cosmology/attunedTo → magic-psy-m
 NAME: "Wendglide" = wend (to journey, make one's way — as pilgrims and couriers wend a route) + -glide (it glides the current). Head -glide: exclusive Batch-D pool, used once, grep-verified 0 prior creature-name uses, 0 in corpus-names.txt. Slug fresh.
 
 VOICE: definitional opening; no boldface; straight quotes; burstiness; no rule-of-three; no "not X but Y"; standard-weight length (two short sections + hooks); section structure differs from the other four (it leads on diet/economy, not on a wrongness). Statblock wendglide-dnd5e-standard lints --strict clean (PB+2; Raking Pass +5 = 2+dex3, 1d6+3; Flyby; dex save +5; perception +4 = wis2+2, stealth +5; passive 14 = 10+4; hp 33 vs 6d8+6, flat 6 = con1×6).
+
+PROSE REWRITE: the page gave the beast vestigial paddle limbs and also talons (as does the statblock); the paddles are now tipped with talons so both hold. The Psalter is now named in "Crossing one", from the public text of creature-the-psalter; its part in the hooks stays hidden here.

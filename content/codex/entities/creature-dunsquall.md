@@ -2,7 +2,7 @@
 id: "creature-dunsquall"
 name: "Dunsquall"
 entityType: creature
-blurb: "A great blind dust-storm that buries caravans and redraws the dunes as it passes, closing a crossing by erasing the very map of it."
+blurb: "A huge, blind dust-storm that crosses the Sandreach each storm season, burying caravans and moving the dunes so that old routes can't be trusted."
 tags: ["creature", "desert", "wild-elemental", "sandstorm"]
 weight: standard
 atmosphere: dangerous
@@ -15,19 +15,27 @@ review:
   aiWritten: false
   action: keep
 ---
-A dunsquall is a dust-storm grown large enough and lasting enough to have a behavior, a churning brown mountain of driven sand that crosses the Sandreach each storm season and leaves the desert rearranged behind it. It has no eyes and nothing like a purpose. It rolls where the heat and the high wind carry it, a front a half-mile wide and high enough to swallow the sky, and where it passes it lifts whole dune-fields and sets them down somewhere else. A crossing that was firm gravel and a known line of cairns in the morning can be under thirty feet of new dune by dusk, and the cairns, and the well, and the caravan that trusted them.
+A dunsquall is a dust-storm that has grown large enough, and lasted long enough, to behave like a creature. It is a churning brown mountain of driven sand, a half-mile wide at the front and tall enough to blot out the sky. The heat and high wind of the Sandreach raise storms of this size every storm season. It has no eyes and wants nothing, and it rolls wherever the heat and the wind carry it.
 
-The burying is incidental and total. A dunsquall passes over the ground the train is on, and the train is gone — smothered where it stood, the animals and the people and the carts pressed down under the moving sand and left wherever the storm dropped its load. The graver harm is to the route itself. A dunsquall changes the road, erases the landmarks a crossing is navigated by, and trades the firm ground and the soft ground so that the map in a guide's head describes a desert that no longer exists. Caravans lost to a dunsquall are usually lost a week later, by a guide steering confidently across terrain the storm quietly rewrote.
+As it passes, it picks up whole dune-fields and sets them down somewhere else. A crossing that was firm gravel in the morning, marked by a line of cairns, can be under thirty feet of new sand by dusk. The well is buried with it, and so is any caravan that was on the road.
 
-The dunsquall comes each storm season; the Sandreach's heat and high wind raise one at that scale year on year. The dune-nomads live by that rhythm. They read the sky and the way the sand smells before a season's first front, and they clear the open reaches well ahead of the brown mountain. After it has passed, the work is the re-survey — walking the changed crossings, setting new cairns, learning where the firm ground went, because the old marks now stand over sand that will founder a cart axle-deep.
+### Buried trains and changed roads
+
+The storm buries people by accident. If a caravan is in its path, the moving sand smothers the people and animals where they stand and buries them with their carts, wherever the storm happens to drop its load.
+
+It kills more travelers after it has gone. The storm moves soft sand onto firm ground and leaves firm ground where the soft sand was, and it knocks down or buries many of the landmarks that guides steer by. The cairns that survive may now stand over sand that will sink a cart to its axles. Most caravans lost to a dunsquall are lost about a week later, when a guide who knew the old crossing leads them confidently onto ground that has changed.
+
+### How the nomads live with it
+
+The dune-nomads plan their year around the storm season. They watch the sky and smell the sand for signs of the first front, and they leave the open reaches well before it arrives. Once the storm has passed, they survey the desert again. They walk each changed crossing to find where the firm ground is now, and they set new cairns along it. Until that is done, nobody should trust the old marks.
 
 ### Hooks
 
-*The rewritten crossing.* A dunsquall passed over the season's main Sandreach caravan-line a month ago, and three trains have since vanished crossing ground their guides swore they knew — because the storm moved the soft sand and left the old cairns standing over a route that now founders a cart axle-deep. A caravan-house that has lost too much to call it chance wants the line re-surveyed before the next train, and wants to know whether a rival is steering trains wrong on purpose or whether the desert simply lied.
+*The rewritten crossing.* A dunsquall passed over the season's main Sandreach caravan-line a month ago. Three trains have vanished there since, all led by guides who swore they knew the ground. The storm moved the soft sand and left the old cairns standing, so the marked route now runs over ground that sinks a cart to its axles. A caravan-house has lost too much to put it down to chance. It wants the line surveyed again before the next train leaves, and it wants to know whether a rival has been steering trains wrong on purpose.
 
-*Under the new dune.* A nomad who tracked the last dunsquall's path is certain a rich train lies smothered whole under a dune the storm raised a season ago, dry and intact the way the deep sand keeps things, and wants diggers. The dune is findable. The catch is the season: dig it in the calm and the haul is yours, but the storm front that buried it runs the same reach on roughly the same calendar, and no guide can promise the next one is far enough off.
+*Under the new dune.* A nomad who tracked the last dunsquall is certain that a rich train lies under a dune the storm raised a season ago. Deep, dry sand preserves what it buries, so the cargo should be intact. The nomad can find the dune and wants diggers. The calm season is the time to dig, but dunsquall fronts cross the same reach at roughly the same time each year, and no guide can promise that the next one is far enough off to finish the dig.
 
-*The smell before the front.* A border-town that lives by the Sandreach trade is paying for a reliable read on when the season's dunsqualls will run its reach, because the old nomad who could smell a front a day out has died and taken the knack with him, and without it the town is sending trains blind into the one thing that can erase a crossing in an afternoon. The knowledge exists. It is held by a dune-cult that has no reason to give it to the town that has crowded its grazing for a generation.
+*The smell before the front.* A border-town that lives by the Sandreach trade used to rely on an old nomad who could smell a front a day before it came. The nomad has died without passing on the skill, and the town is now sending trains out with no warning of a storm that can bury a crossing in an afternoon. It will pay for a reliable way to predict when the season's dunsqualls will reach it. A dune-cult knows how, but the town has been crowding the cult's grazing land for a generation, and the cult has no reason to help.
 
 <!-- author-notes -->
 GM answers / canon-coherence:

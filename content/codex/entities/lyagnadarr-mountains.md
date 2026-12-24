@@ -17,12 +17,15 @@ review:
   action: keep
   notes: "Lyagnadarr Mtns: eastern edge bordering Siquestrya, dragon Svorinthak's domain. Matches eastern coords [170,433]."
 ---
-A rugged mountain range on the eastern edge of the Sandreach Mountains system, forming the northern and western boundary of Siquestrya. The peaks here are lower than the Drystone Mountains to the west but no less treacherous—the slopes are riddled with caves, unstable scree fields, and sudden drop-offs concealed by scrub vegetation.
+The Lyagnadarr Mountains are a rugged range on the eastern edge of the Sandreach Mountains system, and they form the northern and western boundary of Siquestrya. The peaks are lower than those of the Drystone Mountains to the west, but they are just as dangerous to cross. Caves riddle the slopes, the scree fields are unstable, and scrub vegetation hides sudden drop-offs.
 
-The Lyagnadarr Mountains are home to the Lyndwyrmspren—lesser draconic creatures that hunt in packs across the mountain slopes. These creatures make the range dangerous for casual travelers but are not the primary threat.
+Packs of lesser draconic creatures called Lyndwyrmspren hunt across the mountain slopes. They make the range dangerous for casual travelers, but the greater threat is the dragon Svorinthak.
 
-#### Svorinthak's Domain
+#### Svorinthak's domain
 
-The dragon Svorinthak claims the central Lyagnadarr as her territory. Her presence casts a shadow over the entire range—the centaur tribes of Siquestrya give the mountains wide berth, and the Bazaar of Scales at the range's western edge operates only because Svorinthak permits it (or, more likely, finds it beneath her notice).
+Svorinthak claims the central Lyagnadarr as her territory, and fear of her keeps people away from the rest of the range as well. The centaur tribes of Siquestrya give the mountains a wide berth. The Bazaar of Scales, a market in the desert north of the range, stays open only because she leaves it alone. She may have chosen to permit it, but more likely she finds it beneath her notice.
 
-See the bestiary entry for Svorinthak for full details on this dragon.
+See the bestiary entry for [[creature-svorinthak|Svorinthak]] for full details on this dragon.
+
+<!-- author-notes -->
+Map correction: this page used to put the Bazaar of Scales at the range's western edge. The painted map shows it in the Luquihn Desert, north of the range's middle stretch, so the text now says north.

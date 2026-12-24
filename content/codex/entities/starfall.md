@@ -2,7 +2,7 @@
 id: "3785"
 name: "Starfall"
 entityType: poi
-blurb: "At the center of Xabraedia lies Starfall—a pool of intense, otherworldly energy unlike anything else on Alaria."
+blurb: "A glowing purple-red pool at the center of Xabraedia, filled with the blood of a sky worm that titans destroyed."
 coordinates: [223, 423]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L3547"]
@@ -15,10 +15,8 @@ review:
   action: keep
   notes: "Starfall, extraplanar starblood pool at island center. Coherent on-theme POI. Matches map [223,423]."
 ---
-At the center of Xabraedia lies Starfall—a pool of intense, otherworldly energy unlike anything else on Alaria. The pool contains starblood, a substance that glows with a deep, alien purple-red color and twinkles with inner lights. This energy comes from a distant planar stack, having naturally coalesced here in a phenomenon that defies normal magical understanding.
+Starfall is a pool of starblood at the center of the island of Xabraedia. The liquid glows a deep purple-red, and small lights twinkle inside it. It comes from Glyssen, a world with its own separate set of planes, and its energy behaves like no magic native to Alaria.
 
-The starblood is the remnant of a massive sky worm that escaped its home plane of Glyssen and came to Alaria, where it was promptly disintegrated by a coalition of titans. The creature's blood pooled here, barely contained on this plane. When removed from the pool, the substance begins teleporting back toward Glyssen—it cannot exist far from the pool's location.
+The starblood is what remains of a massive sky worm that escaped Glyssen and came to Alaria. A coalition of titans disintegrated the worm soon after it arrived, and its blood collected here. The pool barely holds it on this plane. Starblood carried away from the pool begins teleporting back toward Glyssen, so nobody can take a sample far. People who wade in sometimes vanish. The energy absorbs some of them and pulls others toward Glyssen.
 
-Sometimes, people who enter the pool never come back, drawn into the alien energy or pulled toward the distant plane from which the starblood originates. The pool remains a site of mystery, danger, and otherworldly power.
-
-The titans unmade the worm's body. They did not unmake what a Glyssen sky-worm is underneath the body, and something stayed behind at the basin's edge after they finished and left. The Velathi call it Issoroth, for lack of any better word, and they do not call it that out loud. It has no body, so it is growing one out of the Veluminante Forest, cell by cell, decade by decade, with Starfall as the wound it grows from. The pool is not the danger. The pool is the heart of the danger, and the danger is getting larger.
+The titans destroyed the worm's body, but a bodiless remnant of the creature survived at the edge of the pool, and they left without noticing it. The Velathi, the family that rules the island from the city of Hik, call it Issoroth because they have no better word, and they avoid saying the name aloud. Issoroth is building itself a new body out of the Veluminante Forest, which surrounds the pool. The new body grows outward from Starfall cell by cell, and each decade it covers more of the island. Anyone who comes to study the pool or collect starblood has to walk through it.

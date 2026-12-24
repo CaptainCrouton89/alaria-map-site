@@ -2,7 +2,7 @@
 id: "creature-mercyburr"
 name: "Mercyburr"
 entityType: creature
-blurb: "A Plenjorn reed-parasite its host can't die of: the swamp's healing water seals every wound it opens, so it feeds on until the host wastes."
+blurb: "A thumbnail-sized parasite of the Plenjorn reeds. The swamp's healing water closes its bite around it, so it keeps feeding while the host wastes away."
 tags: ["creature", "parasite", "vermin", "swamp", "skirmisher"]
 weight: minor
 atmosphere: nature
@@ -15,25 +15,31 @@ review:
   aiWritten: false
   action: keep
 ---
-A mercyburr is a small swamp parasite that has built its whole life around the one place in the world where a host cannot bleed to death. It looks like a burr, a knot of grey hooks the size of a thumbnail, and you pick it up the way you pick up a burr — wading the Plenjorn reeds, brushing the wrong stand of cane. It sets its hooks into a vein and begins to drink. Anywhere else this would be a survivable nuisance, a leech with delusions, because a thing that small can only take so much before the wound clots or the host swats it off. In Plenjorn it is not survivable, and the reason is the water.
+A mercyburr is a small parasite that lives in the reeds of Plenjorn Swamp. It looks like a burr, a knot of grey hooks the size of a thumbnail, and people pick it up the way they pick up a burr, by wading past the wrong stand of cane. It sets its hooks into a vein and begins to drink. In most country something that small would be a nuisance, because the wound would clot or the host would swat it off. In Plenjorn the swamp's healing water lets it go on feeding for as long as it stays attached.
 
-### Why it can't be starved off
+### Why it keeps feeding
 
-The Grand Tolkarsus runs through the swamp carrying the mending the orcs of Tarn guard so closely, the water that closes even the worst wounds, and that mending does not ask what opened the wound before it heals it. A mercyburr's bite should seal over and push the parasite out within a day. Instead the river knits the flesh shut around the hooks as fast as they tear it, sealing the burr in rather than out, mending the host just enough to keep it alive and bleeding at once. So the burr is never clotted off and never flushed. It feeds, and the host does not die of the feeding, and the feeding does not stop. This is the part that has to be understood about the thing, and it is the opposite of the other horror Plenjorn is known for. The pale congregation needs its hosts dead and kept whole by the same water; a mercyburr needs its host alive, and the water obliges that too. One mends the drowned into puppets. The other keeps the living from the mercy of dying.
+The Grand Tolkarsus runs through the swamp, and its water closes even the worst wounds. The orcs of Tarn guard it closely for that reason. A mercyburr's bite should seal over and push the parasite out within a day. In this water the flesh heals around the hooks as fast as they tear it, which seals the burr in. The host loses blood the whole time and is healed just enough to survive the loss, so nobody bleeds to death from a mercyburr here, and the feeding does not stop.
+
+The same water feeds Plenjorn's other well-known horror. The Pale Congregation, a fungus that walks about in drowned corpses, needs the river to keep its dead hosts whole. A mercyburr needs the river to keep its host alive.
 
 ### The wasting
 
-A person carrying a mercyburr does not look bitten. There is no spreading wound, no rot, no obvious leak — the river sees to that, closing the surface over and over until all that shows is a small pale welt that never quite resolves. What shows instead is the wasting. They tire. They go grey at the edges, then grey through. They lose weight a healer cannot account for and ground a healer cannot give back, because the healer keeps mending a body that keeps coming undone from the inside, and nothing in the patient reads as a wound to be closed. Marsh-orcs who have lost kin this way have learned to strip a wasting man and go over him hook by hook, looking for the welt, because the wasting has a cause and the cause is the size of a thumbnail and does not want to be found.
+A person carrying a mercyburr does not look bitten. The river keeps closing the skin over the hooks, and all that shows is a small pale welt that never quite goes away. The host tires, loses weight and slowly turns grey. A healer's work does not last, because she finds no wound to close and the burr goes on draining the host after each treatment.
+
+Marsh-orcs who have lost kin this way know what to look for. When someone starts to waste, they strip him and search his skin inch by inch until they find the welt.
 
 ### Getting it off in time
 
-A mercyburr comes off easily once you find it — a firm pull, a knife under the hooks, done. The whole danger is the finding, and the clock. The longer it feeds the further down the host goes, and there is a point past which the lost ground does not come back even after the burr is gone and the patient rests, where the wasting has taken something the body will not rebuild. Pull the burr before that point and the host recovers over the following days; pull it after, and you have stopped the dying without restoring the man. Out of the mending water none of this bites so hard — a mercyburr off in the dry country is just a parasite, the wound closes normally, the host shrugs it off. It is only Plenjorn, only the healing river, that turns a thumbnail of grey hooks into a slow sentence with a deadline on it.
+Once found, a mercyburr comes off with a firm pull or a knife slid under the hooks. The hard part is finding it soon enough. The host weakens for as long as it feeds, and if the burr is pulled early he recovers over the following days. After a certain point the damage is permanent. Pulling the burr then stops the decline, but rest will not bring back the strength he has lost.
+
+Away from the healing water a mercyburr is an ordinary parasite. The bite closes normally and the host shrugs it off.
 
 ### Hooks
 
-*The patient nobody can mend.* A Tarni healer at a shrine on the upper Tolkarsus has a man going grey under her hands, and her mending only ever holds for a day before he comes undone again, and she has begun to fear the water itself has turned. It has not. There is a mercyburr on him she has not thought to look for, sealed under a welt her own craft keeps closing, and the clock on him is shorter than she knows.
+*The patient nobody can mend.* A Tarni healer at a shrine on the upper Tolkarsus has a man going grey under her hands. Her healing holds for a day and then he fails again, and she has begun to fear that the water itself has turned bad. The water is fine. He is carrying a mercyburr under a welt that her own healing keeps closing, and she has not thought to look for one. He has less time left than she knows.
 
-*The reed-cutters' season.* A Glivornaxi work-party cutting cane in a new stand of the swamp has come back wrong, all of them tiring, all of them greying, and the elders are blaming the ground and talking of abandoning a stand the clan needs. The stand is thick with mercyburrs this year, and someone has to strip and search a dozen proud warriors in time, if any of them will sit still to be searched.
+*The reed-cutters' season.* A Glivornaxi work-party went to cut cane in a new stand of the swamp, and all of them have come back tired and greying. The elders blame the ground and talk of abandoning a stand the clan needs. The real trouble is that the stand is thick with mercyburrs this year. Someone has to strip and search a dozen proud warriors in time, and first has to persuade them to sit still for it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -56,3 +62,5 @@ EDGE: culture/originatedIn → 993 (verified; same target the Pale Congregation 
 NAMING-HEAD: "Mercyburr" — compound head -burr (mercy = the river's cruel mercy that keeps the host alive; burr = the clinging reed-parasite you pick up wading), used once, no repeat. Not -jack/-hound/-bound.
 
 STATBLOCK: mercyburr-dnd5e-standard.yaml, CR 1, Tiny beast, PB +2. Statlint --strict: ok, 0 warnings.
+
+Prose pass: the blurb said the host "can't die of" the burr, while the body mentions marsh-orcs who lost kin to it. Both now say only that the host does not bleed to death; the wasting can still kill. Open conflict: the body and the rescue-clock note above make late damage permanent, but Mending's Guest in `mercyburr-dnd5e-standard.yaml` restores the lost hit point maximum after the burr is removed and the host finishes a long rest.

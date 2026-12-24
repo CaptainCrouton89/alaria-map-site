@@ -16,20 +16,11 @@ review:
   action: keep
   notes: "Knulak coherent forest-and-lake region; placement (north-central, Barlomew Inlet E, Plutachranes W) matches coords [380,126]. Keep."
 ---
-Knulak is a forest-and-lake region in the north-central Frostmarch Peninsula, named for the cluster of interconnected lakes at its center. Bordered by Barlomew Inlet to the east and the vast Plutachranes forest to the west, Knulak occupies a relatively peaceful stretch of the peninsula—far from the conflicts that plague other regions.
+Knulak is a forest-and-lake region in the north-central Frostmarch Peninsula, named for the cluster of interconnected lakes at its center. Barlomew Inlet lies to the east. To the west, a stretch of open ground separates Knulak from the vast Plutachranes forest. The region is fairly peaceful, because the wars fought elsewhere on the peninsula are far away.
 
-#### The Forest
+Most of the trees are pines and firs hardy enough to survive the long winters. They are younger than the trees in Plutachranes because Knulak was cleared at some point in the past and has since regrown. No surviving history records who or what cleared it, or when. Deer and elk are plentiful, and so are the wolves and bears that hunt them.
 
-The Knulak forest is primarily coniferous—hardy pines and firs that can survive the long winters. The trees here are younger than those in Plutachranes to the west, suggesting the region was cleared at some point in the past and has since regrown. What cleared it, and when, is not recorded in any surviving history.
+Knulak has no major cities and no organized government, and its people owe allegiance to no state. Fishing villages cluster around the lakes. Hunters use camps in the forest for part of the year, and families who prefer solitude live on isolated homesteads. These small communities support themselves and have little contact with the larger powers of the peninsula. They trade now and then with travelers passing through, but mostly keep to themselves.
 
-Wildlife is abundant: deer, elk, wolves, and bears make their homes here. The forest supports small, self-sufficient communities who have little contact with the larger powers of the peninsula.
-
-#### Settlements
-
-Knulak has no major cities or organized government—just scattered communities:
-
-- Fishing villages clustered around the lakes
-- Hunting camps used seasonally
-- Isolated homesteads of families who prefer solitude
-
-The people here are largely independent, owing allegiance to no state. They trade occasionally with travelers passing through, but mostly keep to themselves.
+<!-- author-notes -->
+The page used to say Plutachranes borders Knulak on the west. The painted map shows open ground between the two forests, so the text now says so.

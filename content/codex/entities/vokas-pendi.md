@@ -2,7 +2,7 @@
 id: "3657"
 name: "Vokas Pendi"
 entityType: wilderness
-blurb: "The southern mountain barrier of Rakite—a lower, wider range than Vokas Enrisikna, forming the boundary between the Rakiten plains and the territories beyond."
+blurb: "The mountain range along the southern edge of Rakite, lower and wider than the Vokas Enrisikna, between the Rakiten plains and the elven kingdoms."
 coordinates: [50, 403]
 zoomLevel: 4
 tags: ["mountains", "geography", "rakite"]
@@ -15,24 +15,27 @@ review:
   action: keep
   notes: "Vokas Pendi southern mountain barrier of Rakite; boundary toward Lenora. Matches map. Keep."
 ---
-The southern mountain barrier of Rakite—a lower, wider range than Vokas Enrisikna, forming the boundary between the Rakiten plains and the territories beyond. "Pendi" means "horizon" in Rakiten; the mountains are always visible on the southern skyline, a constant landmark for the tribes.
+The Vokas Pendi is the mountain range along the southern edge of Rakite. It is lower and wider than the Vokas Enrisikna in the west, and it separates the Rakiten plains from the lands to the south. "Pendi" means "horizon" in Rakiten. The mountains are always visible on the southern skyline, and the tribes use them as a landmark.
 
-#### Character
+### Character
 
-Vokas Pendi is gentler than the western range. The peaks are rounded by age, rarely exceeding four thousand feet, and the slopes are covered in scrub forest and alpine meadow. Several passable routes thread through the range, though the Rakiten rarely use them.
+The Vokas Pendi is gentler country than the western range. Age has rounded the peaks, which rarely exceed four thousand feet, and scrub forest and alpine meadow cover the slopes. Several passable routes cross the range, though the Rakiten rarely use them.
 
-The northern foothills provide winter shelter for the buffalo herds and the tribes that follow them. The south-facing slopes catch sun even in deep winter, keeping patches of grass accessible when the plains are frozen.
+Buffalo herds shelter in the northern foothills through the winter, and the tribes that follow them camp there too. South-facing slopes catch the sun even in deep winter, so the animals can still reach patches of grass when the plains are frozen.
 
-#### The Southern Border
+### The southern border
 
-Beyond Vokas Pendi lies territory the Rakiten don't claim—the transitional zone between their plains and the elven kingdoms of Lenora and Illron to the south. The mountains serve as a natural boundary, and both sides respect it.
+The Rakiten claim no land beyond the Vokas Pendi. The country on the far side lies between their plains and the elven kingdoms, with Lenora the nearer and Illron farther south. Both the Rakiten and the elves respect the mountains as the boundary.
 
-Lenoran traders occasionally cross Vokas Pendi to trade with the Rakiten, using the established passes in summer and autumn. These interactions are formal and carefully regulated—the Rakiten distrust outsiders, and the Lenorans consider the plains beneath their notice. But the trade happens: metal tools and salt flowing north, buffalo hides and grass-rope flowing south.
+Lenoran traders cross by the established passes in summer and autumn. They bring metal tools and salt north and carry buffalo hides and grass-rope home. The meetings are formal and carefully regulated, because the Rakiten distrust outsiders and the Lenorans consider the plains beneath their notice.
 
-#### The Drakwald Connection
+### The Drakwald connection
 
-The western end of Vokas Pendi merges with the Drakwald Forest, creating a zone of mixed terrain—mountain slopes forested with the same too-dense, too-quiet woods that fill the Drakwald proper. The Rakiten avoid this area entirely.
+At its western end the range runs into the Drakwald Forest. The mountain slopes there are covered in the same crowded, silent woods that fill the rest of the Drakwald, and the Rakiten avoid the area entirely.
 
-Some tribal elders believe the Drakwald's wrongness originates in these mountains—that something lies at the heart of Vokas Pendi, spreading its influence into the surrounding land. Others say the forest and mountains merely share a boundary, and the wrongness ends at the treeline.
+Rakiten elders disagree about where the trouble in the Drakwald comes from. Some believe that something lies at the heart of the Vokas Pendi and that its influence has spread into the land around it, including the forest. Others say the mountains only share a boundary with the Drakwald, and that the danger ends at the treeline. Nobody has gone to find out which of them is right.
 
-No one has checked which theory is correct.
+<!-- author-notes -->
+- The page said Lenoran traders cross "occasionally." It now gives only the seasons, because drakwald-forest.md and rakite.md both have them crossing every summer.
+- The page put Lenora and Illron side by side to the south. Illron is the southernmost of the three elven kingdoms and lies beyond Lenora, per illron.md and the map, so the page now says it is farther south.
+- The real cause behind the Drakwald is in the author notes of drakwald-forest.md. It is in the forest, so the elders who place it in the mountains are wrong.

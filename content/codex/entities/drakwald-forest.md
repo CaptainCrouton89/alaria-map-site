@@ -2,7 +2,7 @@
 id: "3502"
 name: "Drakwald Forest"
 entityType: wilderness
-blurb: "A silent woodland in Rakite's southwestern corner; the herds will not cross its treeline, and the Rakiten, who name it weklis-void, will not enter."
+blurb: "A silent woodland in Rakite's southwestern corner. The herds will not cross its treeline, and the Rakiten, who call it weklis-void, will not enter."
 coordinates: [35, 403]
 zoomLevel: 4
 tags: ["forest", "geography", "rakite", "dangerous"]
@@ -15,31 +15,31 @@ review:
   action: keep
   notes: "Drakwald Forest SW corner of Rakite between Tyror Weklis & Vokas Pendi; consistent with map coords [35,403]. Atmospheric, on-theme. Keep."
 ---
-A dense, silent woodland in the southwestern corner of Rakite, where the Tyror Weklis grasslands meet the foothills of the Vokas Pendi. The Rakiten do not enter it, and they do not explain why.
+The Drakwald is a dense, silent forest in the southwestern corner of Rakite, where the plains meet the western foothills of the Vokas Pendi. The Rakiten do not enter it, and they do not explain why.
 
-The trees themselves are nothing strange: oak, ash, and hornbeam, the same stock that grows in copses across the plains. What is wrong is how they grow. Too close, their branches laced shut overhead so that no sky shows through. The undergrowth knots past walking. And the wood is silent — not quiet, silent. The plains carry sound for miles, wind and the far rumble of the herds; the Drakwald takes all of it. Past the treeline the world goes mute, the way a heavy snowfall mutes a valley, except there is no snow and no reason for it.
+The trees are oak, ash, and hornbeam, the same kinds that grow in copses across the plains, but here they stand much too close together. Their branches lace overhead until no sky shows through, and the undergrowth is too tangled to walk through. The forest also swallows sound. Out on the plains, the wind and the rumble of distant herds carry for miles. Past the treeline a traveler hears none of it, as if heavy snow had fallen, in any season and with no snow on the ground.
 
-The Rakiten have a word for ground like this. Weklis-void: a sleeping emptiness, a hole where something was and is not. Most places they name so are small, a spring gone dry or a meadow where a herd died and the grass never came back right. The Drakwald is the largest weklis-void anyone knows of, and the only one walled in living trees. It is older than any Rakiten memory of why.
+The Rakiten call ground like this weklis-void, "a sleeping emptiness," meaning a place where something used to be and is now gone. Most of the places they give that name are small, such as a spring that went dry or a meadow where a herd died and the grass never grew back properly. The Drakwald is the largest weklis-void anyone knows of, and the only one that is a living forest. The Rakiten have avoided it for so long that they no longer remember how the ban began.
 
 ### The boundary
 
-The forest edge is a line, not a margin. Grass grows to the treeline and stops — no scattered saplings, no slow thickening of scrub, just plains and then forest, as though the border had been drawn and the wood had agreed to keep it. Buffalo will not cross it. Horses balk and turn for home, and the dogs go with them. Even the insects fall away: the grasshoppers and beetles thick in the open grass grow sparse within a bowshot of the trees.
+The edge of the forest is abrupt. Grass grows right up to the treeline and stops, with no scattered saplings or thickening scrub in between. Buffalo will not cross it. Horses balk and turn for home, and dogs go with them. Even the grasshoppers and beetles that crowd the open grass become sparse within a bowshot of the trees.
 
-The Rakiten keep their distance because the wood keeps a count. Their oral histories hold one story told many ways, and it has only one ending. A hunter follows wounded game past the treeline and does not come out. Not killed in the forest. Not found dead. The trail simply ends where the grass ends, as though he had stepped off the edge of the world.
+Rakiten oral histories explain why people stay out too. They tell one story in many versions, and it always ends the same way. A hunter follows wounded game past the treeline and does not come out. No body is ever found, and the hunter's trail stops where the grass does.
 
 ### Inside
 
-No account describes the interior, because no one who has seen it has come back to give one. From the edge the floor reads ordinary for fifty feet or so, leaf litter and a scatter of pale mushrooms, before the undergrowth closes the view. The light is wrong even at midday, the shade too deep for the canopy that casts it.
+Nobody who has gone deep into the Drakwald has come back to describe it. From the edge, the forest floor looks ordinary for about fifty feet, with leaf litter and a scatter of pale mushrooms, and then the undergrowth blocks the view. Even at midday the shade is darker than the canopy should make it.
 
-Scouts who watch the treeline speak of movement among the trunks: nothing with a shape they can name, there when seen sidelong and gone when faced. One claimed he heard voices. No words, only the rise and fall of speech, a cadence patient and very old, too faint and too strange to follow. He would not be pressed on it, and he died that winter in a hunting accident. The elders marked the timing and said nothing of it aloud.
+Scouts who watch the treeline report movement among the trunks. They glimpse it from the corner of the eye, never clearly enough to name a shape, and it is gone when they turn to look. One scout claimed he had heard voices. He could make out no words, only the rise and fall of slow, patient speech that sounded very old to him. He refused to say more when pressed, and he died that winter in a hunting accident. The elders noticed the timing and have not discussed it openly.
 
 ### What it is
 
-The Rakiten reading is the plain one. The wood is weklis-void, a place emptied of something that was once in it, and what remains is the hole, still occupied. What was taken, and by whom, the prohibition long ago reframed from lost knowledge into forbidden knowledge. The effect is the same either way: no one goes to look.
+The Rakiten believe that something was taken out of the Drakwald long ago, and that the emptied place is still occupied. They no longer know what was taken or who took it. Over the generations they have come to treat that lost knowledge as forbidden knowledge, so nobody goes to look.
 
-The Lenoran elves who have heard of it call this superstition. A forest is a forest; the Rakiten are a grassland people who mistrust trees because they have never lived among them. The objection is tidy and has one flaw, which the Lenorans grant when pressed — no Lenoran has gone to the Drakwald to settle it.
+The Lenoran elves who have heard of the forest call this superstition. In their view the Rakiten are a grassland people who mistrust trees because they have never lived among them. When pressed, the Lenorans admit that none of their own people has gone to the Drakwald to check.
 
-That gap is the danger. The taboo that has kept the Drakwald sealed is a Rakiten taboo, and it binds only the Rakiten. Lenoran traders cross the Vokas Pendi every summer and hold no such law. Neither do the Roule colonists on the coast, nor whatever surveyor eventually decides a stand of uncut hardwood is timber going to waste. The Rakiten elders have weighed warning the outsiders and chosen against it. If others mean to learn what answers when the Drakwald is entered, the elders would rather they learn it without Rakiten help.
+The ban has kept the Drakwald undisturbed, but it binds only the Rakiten. Lenoran traders cross the Vokas Pendi every summer and have no such law. Neither do the Roule colonists on the coast, and sooner or later a surveyor will decide that a stand of uncut hardwood is timber going to waste. The Rakiten elders have considered warning the outsiders and decided against it. If other people insist on finding out what answers when someone enters the Drakwald, the elders want them to do it without Rakiten help.
 
 <!-- author-notes -->
 GM-knowable cause (deliberately withheld from the public body, per the lore-style-guide "mysteries must have answers" rule — the ambiguity above is licensed because the cause is recorded here):
@@ -53,3 +53,5 @@ Why weklis-void is the truest in-world reading: the Rakiten name is correct in s
 Sunset Mountains graph edge: a directed origin edge Drakwald -> Sunset Mountains (3459) would record the shared-builders link, but the codex Infobox renders edge kinds publicly, so successorOf/ruinsOf would spoil the deliberate ambiguity. Left unauthored pending orchestrator decision; raised in the final report.
 
 Containment note: this file plus rakite.md, vokas-pendi.md, and tyror-weklis.md all place the Drakwald in Rakite (within 3604). farlands.md previously mislabeled it "Northern forest of Lenora"; corrected at the boundary to "Western forest of the Rakite plains."
+
+Prose-pass change: the opening used to say the forest stands where the Tyror Weklis meets the Vokas Pendi foothills. The painted map letters Tyror Weklis along Rakite's east coast, its pin about 179 miles from this one, and paints the Drakwald on the west coast between the southern end of the Vokas Enrisikna and the western end of the Vokas Pendi. The opening now says "the plains."

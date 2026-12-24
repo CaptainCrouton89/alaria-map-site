@@ -2,7 +2,7 @@
 id: "creature-blastspore"
 name: "Blastspore"
 entityType: creature
-blurb: "A fungus rooted in a hot seam that lobs pressurized spore-pods at anything that disturbs it — and chokes a corridor no one can reopen."
+blurb: "A fungus rooted in a hot seam that fires pressurized spore-pods at anything that disturbs it. Its spores choke a corridor until the rock is burned bare."
 tags: ["creature", "slab-underside", "wastes", "fungal", "plant", "artillery", "standard"]
 weight: standard
 atmosphere: dangerous
@@ -15,24 +15,30 @@ review:
   aiWritten: false
   action: keep
 ---
-A blastspore answers a footstep with a lobbed pod. The fungus does not move — it is a knot of pale, hardened fruiting-bodies rooted into the lip of a hot seam — but it feels the rock through that root, and when something heavy enough crosses the tremor it swings a ripened pod around and fires it, a pressurized sac driven by the seam's own heat that arcs out and bursts where it lands.
+A blastspore is a fungus that fires pods of choking spores at anything heavy enough to shake the rock near it. It grows on the underside of the Wastes, at the lip of a hot seam, one of the cracks where heat leaks out of the stone. It looks like a knot of pale, hardened fruiting-bodies, and it cannot move from the spot where it rooted. It feels footsteps through its root. When something heavy comes close, it swings a ripe pod around and fires it, using pressure built up by the heat of the seam. The pod arcs out and bursts where it lands.
 
 ### What the pod does
-The burst is a cloud, and the cloud is the point. Anything caught in it breathes spores tuned to lodge in a warm, wet lung, germinating into growth that fills the airway until the victim is coughing, half-blind, and pulling for breath that comes thin. People who survive a heavy dose cough up pale matter for a week and never quite trust the lung again. The pod is the blastspore's whole offense, and it has range and patience the prey does not.
+The burst releases a cloud of spores that lodge in warm, wet lungs and germinate there. The growth fills the airway until the victim is coughing, half-blind, and short of breath. People who survive a heavy dose cough up pale matter for a week, and their lungs never feel quite sound again. The pods are the blastspore's main weapon. They outrange most of its prey, and the fungus can wait as long as it needs to for something to come within reach.
 
 ### The corridor you cannot clear
-The worse trick is what the cloud leaves. Spores that settle in warm rock take root, so every pod a blastspore fires seeds the ground around it, and a seam-corridor the fungus has worked over for a season is not a place you fight through twice — it is spore-choked the length of it, fouling every breath, and the only answers are to abandon the route or burn the whole corridor to bare stone and wait out the regrowth. This is why a single rooted blastspore can close a crossing as surely as a collapse. There is nothing to kill in the corridor. The thing that fired is forty feet back at the seam-lip, still rooted, still ripening the next pod.
+Spores that settle on warm rock take root, so every pod also seeds the ground where it bursts. After a season of this, a corridor along the seam is choked with spores from end to end, and every breath taken in it is foul. Travelers can abandon the route, or they can burn the whole corridor to bare stone and wait out the regrowth.
+
+A single blastspore can close a crossing this way as surely as a collapse. Fighting through does not help, because there is nothing in the corridor to kill. The fungus that fired the pods is forty feet back at the lip of the seam, ripening the next one.
 
 ### What feeds it
-A blastspore roots where the dead pile up, and on the underside the dead are delivered. Its richest stands grow at seams a thrallcyst has been steering hosts toward — the parasite walks its infested prey into the spore-cloud to die, the corpse rots warm against the seam, and the fungus fruits fat on what the parasite brought. So an unaccountably heavy blastspore colony is a sign of a thrallcyst infestation upstream of it, and starving the fungus means clearing the parasite, not the fungus. The searbrood that holds the same warm seam grazes the colony's base without dislodging it, and the two foul a crossing better together than either does alone. Its very heaviest stands grow in the warm shadow beneath a clamped vaulthulk, where the seam-heat pools out of the burning rivers' glare and the dead the parasite delivers gather thickest of all.
+Blastspores feed on corpses, and a parasite called the thrallcyst brings them. It steers its infested hosts toward warm seams, where they walk into the spore-cloud and die. The bodies rot against the warm rock and the fungus grows fat on them. An unusually heavy blastspore colony is therefore a sign of a thrallcyst infestation upstream, and the way to starve the fungus is to clear out the parasite.
+
+Searbrood, the swarming vermin that defend warm seams, often share a crack with a blastspore. They graze the base of the colony without dislodging it, and a crossing held by both is worse than one held by either alone.
+
+The heaviest stands of all grow beneath a clamped vaulthulk, a hill-sized grazer that hangs from the underside for years at a time. Seam-heat pools in the shadow under its body, out of the glare of the burning rivers, and the thrallcyst's dead gather most thickly there.
 
 ### Hooks
 
-*The seam-dust crop.* A salvage guild farms a stand of blastspores from behind shielded bulkheads, cropping the ripe pods before they fire and milling the spores into a sought sedative-poison the lowtown markets call seam-dust. The crop is lucrative and the work kills croppers slowly, and a rival cell wants either the route to the stand or the stand burned — and the guild has quietly bred its colony fatter than any wild one, which means it has been feeding it, and no one has asked with what.
+*The seam-dust crop.* A salvage guild farms a stand of blastspores from behind shielded bulkheads. Its croppers cut the ripe pods before they fire and mill the spores into a sedative poison that sells in the lowtown markets as seam-dust. The trade is lucrative, and the work slowly kills the croppers. A rival cell wants to seize the route to the stand or burn the stand down. The guild has also quietly bred its colony fatter than any wild one, which means it has been feeding it, and no one has asked with what.
 
-*The corridor that closed itself.* A mapped underside route has gone unusable: a patrol that pushed through it came back coughing blood and one short, reporting a passage fouled end to end with pale haze and no creature in sight. The seam at the far end holds the blastspore that did it; the haze is the corridor it has seeded over a season, and clearing the route means burning the whole length, not killing one fungus.
+*The corridor that closed itself.* A mapped underside route has become unusable. A patrol that pushed through it came back coughing blood and one member short. They reported pale haze from one end of the passage to the other and no creature in sight. The blastspore responsible is rooted at the seam at the far end, and it has been seeding the corridor for a season. Killing it will not clear the haze. To reopen the route, someone has to burn the whole length of it.
 
-*The fruiting that won't stop.* A warm seam that always carried a small, ignorable blastspore has erupted — a colony three times its old size, firing pods at anything that passes a hundred feet off. Nothing changed at the seam. A thrallcyst infestation took hold in the crustgnaws and searbrood upstream and has been driving a steady line of dying hosts down to feed it, and the fungus will keep swelling until the parasites are cleared.
+*The fruiting that won't stop.* A warm seam has always carried one small blastspore that crews could ignore. Now the colony is three times its old size and fires pods at anything that passes within a hundred feet. The seam itself has not changed. Upstream, a thrallcyst infestation has taken hold in the crustgnaws and searbrood, and it is driving a steady line of dying hosts down to feed the fungus. The colony will keep swelling until the parasites are cleared.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

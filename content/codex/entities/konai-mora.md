@@ -2,7 +2,7 @@
 id: "1270"
 name: "Konai Mora"
 entityType: wilderness
-blurb: "East of the Bitterlands, where the mountains curve toward the coast, lies Soya Grei—a peninsula of rocky highlands overlooking Soothesong Sound."
+blurb: "A freezing white wilderness in the east of the Celedrim Plains, hunted by packs of wolf-like Mythandrulve and bordered by the giants of the Jotunhills."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1270/banner.webp
 coordinates: [322, 70]
 zoomLevel: 2
@@ -11,20 +11,30 @@ sources: ["all_sections_formatted/Clueanda.md#L5889", "all_sections_formatted/Cl
 relations:
   - { rel: spatial, kind: within, target: "1248" }
 ---
-#### Soya Grei
-
-East of the Bitterlands, where the mountains curve toward the coast, lies Soya Grei—a peninsula of rocky highlands overlooking Soothesong Sound. The name means "grey fortress" in an old Neth dialect, though no fortress stands there now. If one ever did, it has been scoured away by the elements.
-
-Soya Grei is notable for the unusual acoustic properties of its cliffs. The wind through the rock formations produces sounds that the Neth say are the voices of the dead singing to each other across the water. Soothesong Sound earned its name from these cliff-songs, which can be heard for miles on quiet nights.
-
-#### Jotunhills
-
-Southwest of Konai Mora, the mountains give way to a range of rolling highlands home to the Jotun—smaller frost giants with cold attunement and remarkable regenerative abilities. The Jotun are cunning, carnivorous, and view frozen humans as both food and status symbols.
-
-The Jotunhills are not a unified territory but rather a collection of clan holdings, each dominated by a patriarch or matriarch who maintains their position through a combination of strength, cunning, and accumulated wealth (measured in frozen corpses). The clans raid each other as readily as they raid outsiders, and the politics of Jotun society—such as it is—revolves around blood feuds, marriage alliances, and the endless competition for prestige.
-
-Human settlements give the Jotunhills a wide berth. The Winterwood's northern edge provides some barrier, and the Zwaeron have learned which routes are safer than others, but Jotun raiding parties still occasionally sweep south to carry off prisoners. Those taken alive are kept frozen in the Jotun larders until needed—a fate the Neth consider worse than death.
+Konai Mora is a massive white wilderness in the east of the Celedrim Plains. It is freezing cold and miserable to cross, and the Mythandrulve that hunt there make it incredibly dangerous.
 
 #### Mythandrulve
 
-The wider expanse of Konai Mora is a massive, white wilderness—freezing cold, miserable, and incredibly dangerous. It is home to the Mythandrulve, a predator similar to the chulpe but entirely white, resembling a wolf in form. Unlike the chulpe there is no hierarchy of control among them—just a pack, all members roughly the same size. Smaller than Terragones but larger than chulpe, with huge paws that let them run atop the snow. Think "vampire wolf gnolls" for vibe.
+The Mythandrulve are predators similar to the Chulpe, but entirely white and shaped like wolves. In size they fall between the two kinds of Chulpe, larger than a Skree and smaller than a Terrogone. Their huge paws let them run on top of the snow.
+
+They hunt in packs. All the members of a pack are roughly the same size, and none of them commands the others the way a dominant Chulpe does.
+
+#### Jotunhills
+
+Southwest of Konai Mora, the mountains give way to a range of rolling highlands called the Jotunhills. They are home to the Jotun, a smaller kind of frost giant with cold attunement and a remarkable ability to regenerate. The Jotun are cunning and carnivorous. They eat frozen humans, and they also collect them as status symbols.
+
+Each Jotun clan has its own holding in the hills, and no one rules them all. A patriarch or matriarch leads each clan and keeps that position through strength, cunning, and wealth, which the Jotun measure in frozen corpses. The clans raid each other as readily as they raid outsiders. They compete constantly for prestige, and most of their politics comes down to blood feuds and marriage alliances.
+
+Human settlements keep well away from the Jotunhills. The eastern edge of the Winterwood gives some protection, and the Zwaeron have learned which routes are safer than others. Even so, Jotun raiding parties occasionally sweep south and carry off prisoners. The Jotun keep the ones they take alive frozen in their larders until they are needed, and the Neth consider this worse than death.
+
+#### Soya Grei
+
+Soya Grei is a peninsula of rocky highlands east of the Bitterlands, where the mountains curve toward the coast. It overlooks Soothesong Sound. The name means "grey fortress" in an old Neth dialect, but no fortress stands there now. If there ever was one, the weather has worn it away completely.
+
+Wind blowing through the rock formations in Soya Grei's cliffs makes a sound like singing. The Neth say it is the voices of the dead, singing to each other across the water. On quiet nights it can be heard for miles, and Soothesong Sound is named for it.
+
+<!-- author-notes -->
+- Mythandrulve tone reference, moved here from the public text: Think "vampire wolf gnolls" for vibe.
+- The page used to say the Mythandrulve are "smaller than Terragones but larger than chulpe." Terrogones are themselves Chulpe (race-chulpe), so the smaller kind is now named as the Skree, and the spelling follows race-chulpe-terrogones.
+- The description of Konai Mora itself was in the last section and now opens the page. The old blurb described only Soya Grei.
+- The Winterwood's edge facing the Jotunhills was called its northern edge. The painted map shows the forest west of the hills, so it is now the eastern edge.

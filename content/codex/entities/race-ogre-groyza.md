@@ -15,11 +15,11 @@ review:
   aiWritten: false
   action: keep
 ---
-The Groyza are a people of the ogre, not a separate bloodline — swamp ambushers and herbalists whose way of life is shaped by the bog, not by a biological split from ogre stock.
+The Groyza are ogres who live in the murky waters and dense vegetation of the southern marshlands. They share the same ancestry as every other ogre, and their differences in build and coloring come from living in the bog.
 
-The Groyza are swamp-dwelling ogres who have made the murky waters and dense vegetation of the southern marshlands their home. A Groyza who has lived in the bog wears its colors, skin stained a greenish-brown mottle by peat water and the crushed marsh-plants they daub on for concealment, until they all but disappear against the reeds. They run leaner than their plains cousins as well, worn down by wading labor and a thin wetland diet, though still massive by any other race's standards.
+Peat water stains a Groyza's skin a mottled greenish-brown, and they deepen the color by daubing themselves with crushed marsh plants. Against the reeds they are very hard to see. They are leaner than the ogres of the plains, because they spend their days wading and the wetlands give them little to eat, but they are still massive by any other race's standards.
 
-The Groyza are master ambush predators, using the swamp's natural concealment to surprise prey and enemies alike. They are also skilled herbalists, brewing potent poisons and medicines from the unique flora of their wetland homes. Other races approach Groyza territory with extreme caution, for the swamps are full of hidden dangers—and the ogres are often the least of them.
+The Groyza hunt and fight by ambush, staying hidden in the swamp until their prey or enemy comes close. They are also skilled herbalists who brew poisons and medicines from plants unique to their wetlands. Other races enter Groyza territory with extreme caution. The swamps hold many hidden dangers, and the ogres are often the least of them.
 
 #### Aspects
 - The swamp provides

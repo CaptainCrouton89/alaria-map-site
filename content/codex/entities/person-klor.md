@@ -2,7 +2,7 @@
 id: "person-klor"
 name: "Klor the Blood Lord"
 entityType: person
-blurb: "The Tarkhon general who cleared the Eronia Range two centuries ago—honored as empire's greatest hero, remembered by others as its greatest butcher."
+blurb: "The Tarkhon general who exterminated the peoples of the southern Eronia Range two centuries ago. The empire honors him as its greatest military hero, and the descendants of the survivors remember him as a butcher."
 tags: ["npc"]
 review:
   aiWritten: false
@@ -10,10 +10,8 @@ review:
 relations:
   - { rel: history, kind: participatedIn, target: "event-klors-genocide" }
 ---
-Approximately two centuries ago, Klor conducted a systematic campaign of extermination through the southern Eronia Range, eliminating the peoples who had held those mountain passes and opening Tarkhon's southern frontier to expansion. The campaign lasted seven years. No population was left to contest the territory afterward.
+Klor was the Tarkhon general who exterminated the peoples of the southern Eronia Range about two centuries ago. They had held the mountain passes, and their removal opened Tarkhon's southern frontier to expansion. The campaign was systematic and lasted seven years. By the end of it, no population was left to contest the territory.
 
-Tarkhon's imperial histories call this the Pacification of the Eronia Range. Klor's statue stands in Tarkhetan's central square. The empire considers him its greatest military hero—the man who secured the southern border and removed a permanent threat.
+Tarkhon's imperial histories call the campaign the Pacification of the Eronia Range. The empire considers Klor its greatest military hero, crediting him with securing the southern border and removing a permanent threat. His statue stands in the central square of Tarkhetan, the imperial capital. He died of old age, with imperial honors, and holding the border he cleared still costs Tarkhon nothing.
 
-The descendants of those he killed—scattered across neighboring lands, stripped of homeland and continuity—remember the same events with different words. They have not forgotten. Neither have several regional powers that gave shelter to survivors, who carry grievances that compound with each generation.
-
-Klor died of old age in imperial honors. The southern border he cleared Tarkhon now holds without cost. The dispersed survivors and their descendants carry a grievance the empire has never had to face—yet.
+Some of the people he attacked escaped to neighboring lands, where several regional powers gave them shelter. Their descendants are still scattered across those lands. They have no homeland, and much of what tied them together as peoples was lost with it. They remember Klor as the man who murdered their people, and their anger has grown with each generation. The powers that sheltered the survivors hold grievances of their own against Tarkhon. So far, the empire has never had to answer to any of them.

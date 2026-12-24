@@ -2,7 +2,7 @@
 id: "creature-mosscony"
 name: "Mosscony"
 entityType: creature
-blurb: "A small whistling colonial alpine grazer of the Wurmspine scree that is the base of the highland food web."
+blurb: "A small mountain grazer that lives in whistling colonies on the Wurmspine scree and feeds most of the predators there."
 tags: ["creature", "mountain", "grazer", "wurmspine", "minion"]
 weight: footnote
 atmosphere: nature
@@ -15,7 +15,11 @@ review:
   aiWritten: false
   action: keep
 ---
-Small and sure-footed, the mosscony crops lichen and moss off the bare Wurmspine rock in whistling colonies hundreds strong, scattering into the scree the instant one sentry's whistle goes up. It is the bottom of the highland food web, and nearly everything in the passes lives partly off it: gritburrs latch onto them in the gravel, the Wurmspine's predators run them down, and the Uline dwarves of the Vogenfeld passes snare them by the dozen for winter meat, small game where there is little else. It is no relation to the unicorn-horned imalayka, the great mountain grazer a hunter takes for hide and a season's food. The mosscony is tiny and lichen-eating, reckoned by the colony rather than the head. When a colony falls silent and quits a good slope for no cause a herder can find, it is worth a word to the Vogenfeld garrison: something the mossconies could sense has moved onto that ground, and the dwarves would far sooner learn it from an empty hillside than from the thing itself.
+The mosscony is a small, sure-footed grazer that eats the lichen and moss growing on the bare rock of the Wurmspine. It lives in colonies hundreds strong. Sentries keep watch while the rest feed, and when one of them whistles, the whole colony scatters into the scree.
+
+Nearly everything in the passes lives partly off mossconies. Gritburrs latch onto them in the gravel, and the Wurmspine's predators run them down. The Uline dwarves of the Vogenfeld passes snare them by the dozen for winter meat, because there is little else to eat up there. A mosscony is tiny beside the unicorn-horned imalayka, the great grazer of the mountains, and people count mossconies by the colony.
+
+A colony sometimes falls silent and abandons a good slope for no cause a herder can find. It means something dangerous has moved onto the ground and the mossconies sensed it first. Herders who notice should send word to the Vogenfeld garrison, which would rather be warned by an empty hillside than by an attack.
 
 <!-- author-notes -->
 GM answers:
@@ -35,6 +39,7 @@ NAMING. "Mosscony" — moss (its forage) + cony (an old word for a small rabbit-
 EDGE (one, outward, verified). culture/originatedIn 2462 (The Wurmspine; confirmed in compiled.json). Reverse not authored; prose names the Uline dwarves / Vogenfeld / imalayka / gritburr for auto-link. statlint --strict clean for mosscony-dnd5e-standard (unchanged this session).
 
 VOICE. No boldface; straight quotes; definitional opener; no rule-of-three triads; no AI-vocab; no scholar attribution.
+
 
 - The kimril are a people, so the page no longer lists them as animals that are hunted.
 - The statblock is now a Tiny beast with 27 hit points at CR 1/2, to match the small animal on this page. It used to be Medium with 39 hit points at CR 1.

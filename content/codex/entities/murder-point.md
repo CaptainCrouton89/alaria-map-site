@@ -2,7 +2,7 @@
 id: "3415"
 name: "Murder Point"
 entityType: ruins
-blurb: "A rocky headland on Iqes's eastern coast, jutting into the dangerous waters near the Golem's Teeth."
+blurb: "A rocky headland on an island off Iqes's eastern coast, north of the Golem's Teeth, where the rulers of Iqes have their enemies thrown into the sea."
 coordinates: [56.45, 288.28]
 zoomLevel: 5
 tags: ["poi", "landmark", "history"]
@@ -10,36 +10,41 @@ sources: ["all_sections_formatted/Upoceax.md#L587"]
 relations:
   - { rel: spatial, kind: within, target: "3390" }
 ---
-A rocky headland on Iqes's eastern coast, jutting into the dangerous waters near the Golem's Teeth. The name is not metaphorical.
+Murder Point is a rocky headland at the eastern end of an island just off Iqes's eastern coast. It juts into the dangerous waters north of the Golem's Teeth. For over two centuries the people who rule Iqes have killed their enemies here by throwing them off the cliff.
 
-Murder Point has served as an execution site for over two centuries — first during the foreign merchant takeover of Iqes, when native leaders who resisted were thrown from its cliffs, and continuously since as the preferred disposal method for the ring-holders' enemies. The bodies go into the churning water below, where currents carry them into the Golem's Teeth. Few are ever recovered.
+The killings began when foreign merchants took over Iqes and native leaders resisted them. They continue under the ring-holders, the elite who now govern the island through a system of voting rings. The bodies fall into churning water, and the currents carry them into the Golem's Teeth. Few are ever recovered.
 
-#### The Original Murders
+#### The original murders
 
-When foreign merchants consolidated their control over Iqes roughly two hundred years ago, resistance concentrated among the traditional Qindo leadership — village elders, halfling clan-chiefs, and the loose council of headmen who'd governed before the outsiders arrived. These leaders were systematically eliminated.
+Foreign merchants consolidated their control over Iqes roughly two hundred years ago. The resistance came mostly from the traditional Qindo leaders: village elders, halfling clan-chiefs, and the loose council of headmen who had governed before the outsiders arrived. The merchants set out to kill them all.
 
-The merchants wanted the deaths to be public, memorable, and deniable. Murder Point provided all three. Victims were brought to the headland, accused of various crimes against commerce and order, and pushed from the cliff edge. The official story was that they'd been exiled and the sea had claimed them. Everyone knew the truth. That was the point.
+They wanted the deaths to frighten other Qindo, and they also wanted to be able to deny them. Each victim was brought to the headland, accused of crimes against commerce and order, and pushed from the cliff edge. The official story was that the victim had been exiled and lost at sea. Everyone knew what had really happened, and the merchants meant them to know.
 
-Dozens died here in the consolidation period. The Qindo remember their names. The ring-holders do not.
+Dozens died here during the takeover. The Qindo still remember their names. The ring-holders do not.
 
-#### Continuing Use
+#### Continuing use
 
-The headland never stopped serving its purpose. The voting ring system created new enemies — rivals, rebels, criminals, and those who simply knew too much. Formal execution was messy, created martyrs, invited questions. Murder Point was cleaner.
+The voting ring system made new enemies for the people in charge, including rivals, rebels, criminals, and people who simply knew too much. A formal execution was messy. It invited questions and could turn the victim into a martyr, so the ring-holders kept using the headland.
 
-A prisoner brought to the point at night, witnesses kept minimal, a brief ceremony of accusation, and then the drop. The currents did the rest. By morning, any evidence had scattered across miles of seafloor or been pulled into the rocks of the Golem's Teeth.
+They bring the prisoner at night, with as few witnesses as possible. Someone reads out a brief accusation, and the prisoner is thrown over. By morning the currents have scattered any evidence across miles of seafloor or pulled it into the rocks of the Golem's Teeth.
 
-The practice continues. Ring-holders don't discuss it openly, but everyone in Mjiqa knows what it means when someone "went to the point." The phrase has become a threat, a warning, a promise of consequences for those who cross the wrong people.
+Ring-holders don't discuss the practice openly, but everyone in Mjiqa knows what it means when someone "went to the point." People also use the phrase as a threat, or as a warning to anyone about to cross the wrong person.
 
-#### The Place Itself
+#### The headland
 
-Murder Point is not impressive to look at — a bare rock promontory perhaps a hundred feet above the waterline, scoured by wind and spray, with no structures or markers. The cliff edge is crumbling in places, undercut by centuries of waves. Standing there, you can see the Golem's Teeth to the northeast, the waters churning between the jagged rocks.
+Murder Point is a bare rock promontory perhaps a hundred feet above the waterline, scoured by wind and spray. It has no structures or markers. Centuries of waves have undercut the cliff, and the edge is crumbling in places. The Golem's Teeth are visible to the south, with rough water churning between the jagged rocks.
 
-The Qindo avoid the headland. They say the ghosts of the murdered linger there, unable to rest because their bodies were never properly buried. Some claim to have seen lights on the point at night, or heard voices calling from the cliff edge. The ring-holders dismiss these stories as native superstition.
+The Qindo avoid the place. They say the ghosts of the murdered linger there, unable to rest because their bodies were never properly buried. Qindo who have been near the point at night report lights on it, or voices calling from the cliff edge. The ring-holders dismiss these stories as native superstition.
 
-Whether superstition or truth, something about Murder Point unsettles even skeptics. The wind sounds wrong there. The shadows fall at odd angles. Animals won't approach the cliff edge. Those who've witnessed executions report that the victims sometimes seem to be pulled rather than pushed — as if something below reached up to claim them.
+Even skeptics find the headland unsettling. The wind sounds wrong there, shadows fall at odd angles, and animals won't approach the cliff edge. People who have witnessed executions report that the victims sometimes seem to be pulled over the edge, as if something below had reached up to take them.
 
-#### Significance
+#### Murder Point in play
 
-Murder Point represents Iqes's dual nature. The glittering coral cities, the proud trading culture, the sophisticated voting ring system — all of it rests on a foundation of violence and dispossession. The Qindo know this. The foreign elite prefer not to think about it.
+The foreign elite owe their coral cities, their trade and their voting rings to violence against the Qindo and the seizure of their island. Much of that violence happened at Murder Point. The Qindo know this history. The elite prefer not to think about it.
 
-For players, Murder Point is both a location and a symbol. Someone brought here is meant to disappear. Someone who escapes from here has defied the powers that rule Iqes. And someone investigating the headland's history might uncover secrets that powerful people would kill to keep buried — if killing could be done more discreetly than usual.
+A character brought here is meant to disappear. One who escapes has defied the most powerful people on Iqes. Anyone who looks into the headland's history may uncover secrets that the ring-holders would kill to keep buried.
+
+<!-- author-notes -->
+- Location corrected from the painted map. The page used to put the headland on the coast of Iqes itself, with the Golem's Teeth to the northeast. The map draws it at the eastern end of a separate island east of Mjiqa, and the Golem's Teeth run south of it.
+- Date conflict, not settled: this page puts the merchant takeover roughly two hundred years ago. `race-halfling-shelwin` says the ring-holders consolidated control of Mjiqa three generations ago.
+- Still open, for the owner: what, if anything, pulls victims off the cliff, and what causes the lights, voices, wind and shadows. No page gives a cause.

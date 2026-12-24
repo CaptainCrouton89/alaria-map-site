@@ -2,7 +2,7 @@
 id: "creature-gritburr"
 name: "Gritburr"
 entityType: creature
-blurb: "A fist of gravel on a Wurmspine pass that is really a stone-shelled tick, waiting for something warm to walk close enough to spring."
+blurb: "A stone-shelled tick of the Wurmspine passes that looks like a fist of gravel until something warm walks close enough to bite."
 tags: ["creature", "mountain", "parasite", "wurmspine", "skirmisher"]
 weight: minor
 atmosphere: nature
@@ -15,17 +15,19 @@ review:
   aiWritten: false
   action: keep
 ---
-A gritburr is a stone-shelled parasite that spends most of its life pretending to be a rock. At rest it is a fist of gray gravel like any other on a Wurmspine pass, shell drawn shut, and nothing about it gives the lie until a warm body comes within reach — it reads footfall and the heat of blood straight through the ground before it can see a thing. Then it springs, an ugly short leap onto leg or flank, bites in through hide, sets its shell-hooks, and feeds on warmth and blood until something pries it loose or it has had its fill and drops back down into the scree to digest. One is a nuisance you crush underfoot. A pass gone thick with them is a different problem.
+A gritburr is a stone-shelled parasite that lives in the loose rock of the Wurmspine passes. At rest it keeps its shell drawn shut and looks like any other fist of gray gravel. It feels footfalls and the heat of blood through the ground, so it knows a warm body is coming before it can see one. When the body is close enough, the gritburr makes a short leap onto a leg or flank, bites through the hide and sets the hooks on its shell. It feeds on warmth and blood until something pries it loose or it has had its fill, and then it drops back into the scree to digest.
 
-### The unwatched passes
+A gritburr leaves its host alive, so the same animal can be bled again. It has no interest in the dead, which it leaves to scavengers like the highland cairncur. A traveler who finds a single gritburr can pick it off and crush it underfoot. The danger comes when a pass is thick with them and every animal in a caravan is carrying several.
 
-The Wurmspine is Tarkhon's northern wall, the long broken range that holds the empire's back door shut against the orcs of the Hedroscobb — and Tarkhon, which pays for a thing only while the thing turns a profit, has all but forgotten it. The passes are held by the Uline dwarves of the Vogenfeld garrisons, fewer and poorer every year, and more resentful for it, unpaid by an empire that remembers its northern wall only when something comes over it. Scouring vermin out of the scree is the slow, thankless work that keeps a road open, and there are no longer enough dwarves with reason to do it. So the gritburrs spread. They drop onto the mossconies that graze the high scree and ride them feeding; they drop onto the pack-mules of the caravans and ride those just as well. A single one a traveler picks off and crushes. A mule-train crossing a pass riddled with them arrives at the far side a little slower each day, bled gray, some animals gone down and not getting up — and the only land road over the Wurmspine gets a fraction worse each season, because the empire will not pay to keep it good and the men who once did are drifting away.
+### The neglected passes
 
-Do not take a gritburr for an ambush-hunter, and never for a carrion-beast. It does not kill what it lands on and will not touch what is already dead, the way the highland cairncur do; it takes its meal of warmth and blood and leaves the host alive to be bled again.
+The Wurmspine is the long, broken range along Tarkhon's northern frontier, and its passes are all that separates the empire from the orcs of Hedroscobb. The Uline dwarves of Vogenfeld garrison those passes. Tarkhon owes them a yearly tribute for it, but the empire dislikes paying for anything that turns no profit, and it remembers its northern frontier only when something comes over it. What it sends now is late and short. The garrisons are smaller, poorer and more resentful every year.
 
-*The road no one is paid to keep.* A Vogenfeld pass has gone so thick with gritburrs that the last two caravans lost half their mules to them, and the carriers now refuse the route — which shuts the only land road between the empire's north and everything beyond the Wurmspine. The dwarves who garrison it know exactly how to scour a pass clean and have not been paid in three years to do it. They will clear the road for a party that makes it worth their while, or that turns up with the back-pay Tarkhon never sent.
+Keeping a road open through the passes means scouring the vermin out of the scree, which is slow work that nobody thanks the dwarves for. Too few of them are left with any reason to do it, so the gritburrs are spreading. They feed on the mossconies that graze the high scree, and they ride a caravan's pack-mules just as readily. A mule-train that crosses an infested pass gets slower each day as its animals lose blood, and some of the mules lie down and never get up. This is the only land road over the Wurmspine, and it gets a little worse each season.
 
-*What the mules are really carrying.* A caravan reaches a Tarkhon town with its mules sickening and dying days after the crossing, and a merchant who can ill afford the loss is sure a rival poisoned them. The truth is duller and worse: the animals came in riddled with gritburrs that latched on in the passes and rode down under the packs, and by now there are more of the things loose in the town's own stable-yards than anyone wants to count.
+*The road no one is paid to keep.* One Vogenfeld pass is so thick with gritburrs that the last two caravans lost half their mules. The carriers now refuse the route, which closes the only land road between the empire's north and everything beyond the Wurmspine. The dwarves who garrison the pass know exactly how to scour it clean, but they have not been paid for the work in three years. They will clear the road for a party that makes it worth their while, or for one that turns up with the back-pay Tarkhon never sent.
+
+*What the mules are really carrying.* A caravan reaches a town in Tarkhon, and days after the crossing its mules begin to sicken and die. The merchant who owns them can ill afford the loss and is sure a rival poisoned them. The real cause is gritburrs, which latched on in the passes and rode down into town hidden under the packs. They have since spread into the town's stable-yards, and there are already more of them there than anyone wants to count.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -45,3 +47,5 @@ FOOD-WEB (Wurmspine cluster). Parasitizes creature-mosscony (this batch, the col
 EDGE (one, outward, verified). culture/originatedIn 2462 (The Wurmspine; confirmed in compiled.json). Reverse not authored; prose names Tarkhon / Uline dwarves / Vogenfeld / Hedroscobb / mossconies / cairncur for auto-link. statlint --strict clean for gritburr-dnd5e-standard (unchanged this session).
 
 VOICE / SHAPE. Minor weight = short: definitional opener + one section + two folded *italic-title* hooks, deliberately with NO "### Hooks" header (a structural divergence from the standard-weight siblings, which all close on ### Hooks). No boldface; straight quotes; no rule-of-three triads; no AI-vocab; unnamed quest-givers.
+
+PROSE PASS. One fact changed to match other pages: the body used to call the Vogenfeld dwarves "unpaid" by the empire. vogenfeld.md, middle-sea.md and tarkhon.md have the yearly tribute still arriving, late and at a fraction of what was promised, so the body now says that. The three years without pay in the first hook stay, as money owed to one garrison for clearing its own pass. The contrast with ambush predators and carrion-beasts is now stated as what the gritburr does (leaves its host alive, ignores the dead).

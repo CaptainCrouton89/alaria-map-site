@@ -2,13 +2,18 @@
 id: "4447"
 name: "Kameesi Jungle"
 entityType: wilderness
-blurb: "The Kameesi Jungle dominates the northwestern peninsula of Urok—a dense, ancient rainforest where the canopy closes so thick that twilight persists even at midday."
+blurb: "An old, dense rainforest at the northern end of Urok's northwestern peninsula, held by the crimson-winged Zelle pixies. Outsiders who enter uninvited rarely leave."
 coordinates: [71, 317]
 zoomLevel: 3
 sources: ["all_sections_formatted/Greenwater_Isles.md#L815"]
 relations:
   - { rel: spatial, kind: within, target: "4446" }
 ---
-The Kameesi Jungle dominates the northwestern peninsula of Urok—a dense, ancient rainforest where the canopy closes so thick that twilight persists even at midday. The air hangs heavy with moisture and the copper-sweet smell of rotting vegetation. This is Zelle territory, and outsiders who enter uninvited rarely leave.
+The Kameesi Jungle is an ancient rainforest covering the northern end of Urok's northwestern peninsula. Its canopy is so thick that the ground stays in twilight even at midday. The air is heavy with moisture and smells of rotting vegetation, sweet with an edge of copper.
 
-The jungle teems with venomous life: serpents that drop from branches, frogs whose skin kills on contact, insects that burrow beneath flesh to lay eggs. But the true danger is the Zelle themselves—crimson-winged pixies who view every stranger as either threat or sacrifice.
+Much of the wildlife is venomous or poisonous. Serpents drop from the branches, and the skin of some frogs kills on contact. There are also insects that burrow under the flesh to lay their eggs.
+
+The Zelle are more dangerous than any of these. They are crimson-winged pixies who claim the jungle as their territory, and they treat every stranger as a threat or as a sacrifice. Outsiders who enter uninvited rarely leave.
+
+<!-- author-notes -->
+- The painted map shows the jungle covering the northern end of the northwestern peninsula, with the Phalkrene Mountains, Chitinwood and Thrallwood to the south. The page previously said the jungle dominated the whole peninsula.

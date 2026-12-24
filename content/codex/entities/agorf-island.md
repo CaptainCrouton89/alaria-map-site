@@ -2,7 +2,7 @@
 id: "3158"
 name: "Agorf Island"
 entityType: region
-blurb: "An island south of Pesalolo across the Torgan Passage; slave ships bound for Azantir thread the strait along its shore or round the island entirely."
+blurb: "An island south of Pesalolo across the Torgan Passage. Slave ships bound for Azantir sail through the strait along its northern shore or go around the island."
 coordinates: [240, 353]
 zoomLevel: 3
 tags: ["island", "geography"]
@@ -11,6 +11,13 @@ review:
   aiWritten: true
   notes: "Reauthored from a stale Kosko stub; canonical Kosko is the Bogie bog-state on Pesalolo (nation-kosko, [202,370]), not on Agorf. Body grounded in slaver-s-coast/pesalolo circuit canon; no within edge added (matches Pesalolo/Shir top-level-island precedent)."
 ---
-Agorf Island sits in open water south of Pesalolo, cut off from that larger island by the Torgan Passage. The strait is the reason anyone beyond the island's own villages bothers with it. It runs calm and well-charted, and the Gorathi slave ships working east toward Divinity Passage and the long crossing north to Azantir thread it along Agorf's northern shore. Captains who do not trust the narrows take the longer course, rounding the whole island instead. Either way, the island is the mark they steer by.
+Agorf Island lies south of Pesalolo, across the strait called the Torgan Passage. Enkasar, Galbuko, and Ngriil, the small fishing villages where its people live, get few visitors. Outsiders know the island mainly as a landmark on the slaving route to Azantir.
 
-Agorf is a waypoint, not a stop. The holding pens and port-bosses of the slaving circuit lie on the Pesalolo coast across the water; the traffic only passes here. A few small settlements hold the island — Enkasar, Galbuko, and Ngriil — fishing villages off the lane the slavers have run for three centuries.
+Gorathi slave ships have sailed past Agorf for three centuries. They load captives on the Pesalolo coast, where the port-bosses keep their holding pens, then head east for Divinity Passage and the long crossing north to Azantir. Most take the Torgan Passage along Agorf's northern shore, because the strait is calm and well charted. Captains who do not trust such narrow water sail around the south of the island, which takes longer. Both courses are steered by sight of Agorf, but the ships do not stop there.
+
+<!-- author-notes -->
+Kosko: the painted map prints KOSKO in large state lettering across this island, above the smaller label AGORF IS. The codex places Kosko on the southern margin of Pesalolo (nation-kosko, race-bogies), and its pin at [202, 370] is in open sea. This page leaves Kosko out until that is decided.
+
+Route length: pesalolo says the Torgan Passage is longer than sailing around Agorf. The map and slaver-s-coast support this page, where going around is the longer course.
+
+Villages: the map sets Enkasar, Galbuko, and Ngriil several miles inland in forest, though this page calls them fishing villages. Their own pages are empty.

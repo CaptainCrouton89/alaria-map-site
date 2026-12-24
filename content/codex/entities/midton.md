@@ -16,34 +16,33 @@ review:
   action: keep
   notes: "Coherent, on-theme. Geography matches map: isolated island S of Enymu in E Tarkhon Passage; only structure is Ekfusy fortress. Heavy thematic overlap with 2477 (garrison misery, fishing hamlet, 'men running from pasts')—could trim duplication."
 ---
-A small, rocky island in the eastern Tarkhon Passage, home to Ekfusy fortress and little else.
+Midton is a small, rocky island in the eastern Tarkhon Passage. Ekfusy fortress stands on its northern shore, and the only other settlement is a fishing hamlet on the southern coast.
 
-#### Geography
+### Geography
 
-Midton sits south of Enymu, where the Tarkhon Passage begins to widen toward the Middle Sea. The island is small—perhaps ten miles long and five wide—with rocky coastlines and sparse vegetation.
+The island lies south of Enymu, where the passage begins to widen toward the Middle Sea. It is roughly 33 miles long and 17 miles across, with a rocky coastline and no good natural harbor. Inland there are low hills covered in scrubby grass, with a few trees bent by the wind.
 
-The terrain is unremarkable: low hills, scrubby grass, a few wind-twisted trees. No natural harbors worth mentioning. The only significant structure is Ekfusy fortress on the northern shore.
+### Population
 
-#### Population
+About fifty people live in the fishing hamlet. Their ancestors were probably stranded on Midton generations ago, and the families have been too stubborn to leave. They fish, complain about the wind and avoid the soldiers.
 
-Midton has no real population. A fishing hamlet of perhaps fifty souls clings to the southern coast, their ancestors presumably stranded here generations ago and too stubborn to leave. They catch fish, curse the wind, and avoid the soldiers.
+The fortress garrison adds another 200 people, none of them permanent. Soldiers rotate in and out on tours of duty, and most count the days until they can go.
 
-The fortress garrison adds another 200, but they don't count—they're temporary, rotating in and out on tours of duty, counting the days until they can leave.
+### Strategic value
 
-#### Strategic Value
+Midton matters to the Tarkhon Empire because of its position. Any ship entering the passage from the east must pass within sight of the island, so the garrison at Ekfusy watches for hostile fleets, pirates and smugglers.
 
-Midton's only importance is its position. Ships entering the Tarkhon Passage from the east must pass within sight of the island. Ekfusy fortress watches for hostile fleets, pirates, or smugglers.
+The garrison is rarely needed. The empire's main checkpoint is the Needle, the narrowest point of the passage, which lies farther west at Tarkhetan. Ships coming from the west have already been taxed and documented there by the time they reach Midton. Ships coming from the east will be stopped there after they pass the island. The empire keeps Ekfusy as a backup in case the Needle ever misses something.
 
-In practice, this matters less than it should. The Needle catches everything. By the time ships reach Midton's longitude, they've already been taxed and documented at Tarkhetan. Ekfusy exists mostly as insurance—a backup that rarely proves necessary.
+### Conditions
 
-#### Conditions
+Life on Midton is miserable. The wind blows constantly. Soldiers have no entertainment and no opportunities for advancement, and there are no women for them to meet. They resent being posted here, and the hamlet resents having them.
 
-Life on Midton is miserable. The island offers nothing: no entertainment, no women, no opportunities. The fishing hamlet resents the garrison. The garrison resents being here. The wind blows constantly.
+Supply ships come once a month if the weather allows. Mail is slow, and news from Tarkhetan arrives weeks late.
 
-Supply ships visit monthly, weather permitting. Mail is slow. News from Tarkhetan arrives weeks late. For the soldiers stationed here, Midton might as well be another world.
+### Soldiers who want the posting
 
-#### The Blessing in Disguise
+A few men are glad to be sent to Midton. The island is far from the empire's politics and intrigues, and nobody pays attention to who is serving there. A man with a past he would rather forget can live here anonymously. The garrison asks him no questions as long as he does his job, stays out of trouble and serves out his time, and whatever he is running from is unlikely to follow him to the island.
 
-Some find Midton's isolation appealing. No politics. No intrigues. No one watching, no one caring. For men with pasts they'd rather forget, Midton offers anonymity.
-
-The garrison doesn't ask questions. Do your job, keep your head down, serve your time. Whatever you're running from, it won't follow you here.
+<!-- author-notes -->
+- Prose pass, facts changed to match the painted map. (1) The island was "perhaps ten miles long and five wide". At 4 map pixels per mile it is painted roughly 33 miles long, southwest to northeast, and about 17 miles across. (2) The page used to say that ships reaching Midton had already been taxed at Tarkhetan. The Needle is west of Midton, so that is true only of ships coming from the west. Ships from the east pass Midton first.

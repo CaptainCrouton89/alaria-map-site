@@ -13,16 +13,19 @@ review:
   action: keep
   notes: "Island penal-colony region in Ofrenia Passage. Geography matches map (island between Ofrenia mainland and Middle Sea). On-theme (Queen Alisandra/Sylke dumping ground); coherent. Subheads Pasterton/Interior; Pasterton has no pin (Telara is the only secondary settlement pinned)."
 ---
-Myastor occupies Paluva Amati, a scrubby island in the Ofrenia Passage between Ofrenia proper and the Middle Sea beyond. The landscape is uninspiring—rocky coasts, thinning forests, and scrubland that never quite becomes grassland. The island exists because ships need somewhere to stop, and Myastor has grudgingly filled that role for generations.
+Myastor occupies Paluva Amati, a scrubby island in the Ofrenia Passage between Ofrenia proper and the Middle Sea beyond. The coasts are rocky, the forests are thinning, and most of the open ground is scrub too poor to count as grassland. Ships using the passage need somewhere to stop, and for generations the islanders have grudgingly taken them in.
 
-Under Queen Alisandra's rule, Myastor has become Sylke's dumping ground. Political prisoners, failed courtiers, and anyone the queen wants forgotten end up here. The population has made the best of it, building a grim economy around human misery and passing trade.
+Queen Alisandra of Tornia uses Myastor as a penal colony. She sends political prisoners here, along with failed courtiers and anyone else she wants forgotten. The islanders have made the best of it, and most of their income now comes from the prisoners and the passing ships.
 
 #### Pasterton
 
-A fishing village on the southern coast, as far from Shipton as you can get without swimming. The residents here are the closest thing Myastor has to old families—people whose ancestors settled the island before it became a penal colony. They keep to themselves, sell fish to whoever's buying, and pretend the rest of the island doesn't exist.
+Pasterton is a fishing village on the southern coast, as far from the capital at Shipton as the island allows. Its residents are the closest thing Myastor has to old families, since their ancestors settled here before the island became a penal colony. They sell fish to whoever is buying. Otherwise they keep to themselves and pretend the rest of the island doesn't exist.
 
-#### The Interior
+#### The interior
 
-Scrubland and second-growth forest, crisscrossed by rough paths connecting the settlements. Nothing of value grows here naturally; nothing planted survives the poor soil and irregular rainfall. The interior is used for grazing goats, hiding from authority, and burying things that shouldn't be found.
+The interior is scrubland and second-growth forest, crossed by rough paths that connect the settlements. Nothing of value grows wild here, and planted crops die in the poor soil and irregular rainfall. People come to graze goats, to hide from the authorities, or to bury things they don't want found.
 
-Escaped prisoners occasionally flee into the interior. They're rarely pursued—the island is small enough that they'll emerge eventually, hungry and desperate. The locals have learned to report sightings rather than risk confrontation.
+Prisoners occasionally escape into the interior. They are rarely pursued, because the island is small enough that hunger eventually drives them back out, and by then they are desperate. The locals have learned to report a sighting rather than risk confronting an escapee themselves.
+
+<!-- author-notes -->
+- The page used to call Myastor "Sylke's dumping ground" under Queen Alisandra's rule. Alisandra rules Tornia; Sylke belongs to her brother Renato (`ofrenia`, `ofrenia-sylke`, `ofrenia-tornia`, `person-renato`). `shipton` has Alisandra appointing the island's governors, so the penal colony is now hers and the mention of Sylke is gone.

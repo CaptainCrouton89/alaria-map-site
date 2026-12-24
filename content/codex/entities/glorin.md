@@ -2,7 +2,7 @@
 id: "manual-mpk2v7lk-92aoi"
 name: "Glorin"
 entityType: region
-blurb: "A dwarven gold-mining clan-state in the Whistle-Stone Mountains, quietly rich and deliberately unremarkable."
+blurb: "A dwarven gold-mining clan-state in the Whistle-Stone Mountains that hides how rich it is."
 coordinates: [195, 168]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -13,8 +13,14 @@ relations:
   - { rel: spatial, kind: within, target: "9000" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwarf-glorindian" }
 ---
-Glorin is a dwarven clan-state built atop one of the richest gold deposits in the north, hidden inside the Whistle-Stone Mountains between Thespia to the north and Kazül to the south. Its wealth is staggering and its public face deliberately modest—plain buildings, unremarkable streets, and gold exports kept small on purpose so as not to draw attention.
+Glorin is a dwarven clan-state in the Whistle-Stone Mountains, between Thespia to the north and Kazül to the south. It sits on one of the richest gold deposits in the north and is staggeringly wealthy, which its people take care to hide. They put up plain buildings along unremarkable streets, and they keep their gold exports small so that nobody comes looking for the rest.
 
-The clan elders coordinate from the surface capital at Gamgara, above the main mine complex. Matabono works its own mine entrances in the east; Zubaydah sits in the west toward the coast and the trade routes to Kazül; and Taufig in the south, near the Kazül border, handles what modest gold leaves the mountains. The Whistle-Stone Mountains that define the clan-state are riddled with natural caverns that sing in the wind—an eerie sound to outsiders, sacred to the Glorindians who call it the voice of the mountains.
+The clan elders meet at Gamgara, the capital, a surface town above the main mine complex. Matabono, to the northeast, works the gold through its own mine entrances. Zubaydah lies southeast of the capital, toward the coast and the trade routes to Kazül. The little gold that Glorin does export goes out through Taufig, in the south near the Kazül border.
 
-The river that rises in Glorin's heights flows south into Kazül, giving life to that desert kingdom's river settlements. Glorin's hoarded gold has not gone wholly unnoticed: Morgnor, the earth-attuned dragon whose domain lies to the northwest, has taken an interest.
+Natural caverns run all through the Whistle-Stone Mountains, and they sing when the wind blows through them. Outsiders find the sound eerie. The Glorindians, the gold-eyed dwarves who live here, hold it sacred and call it the voice of the mountains.
+
+The Hesket River rises in Glorin's heights and flows southeast into Kazül, a desert kingdom whose river settlements could not survive without it. Glorin's hoard has also drawn the interest of Morgnor, the earth-attuned dragon whose domain lies to the northwest.
+
+<!-- author-notes -->
+- Directions corrected from the painted map. Matabono was "in the east" and Zubaydah "in the west"; the map puts Matabono northeast of Gamgara and Zubaydah southeast of it, on the river road to Taufig and Kazül. The river was said to flow south; it is drawn running southeast and labelled Hesket River, so the page now names it.
+- Unsettled: the map draws the red capital star at Tigili, while this page and `gamgara` make Gamgara the capital. The drawn national border also passes northeast of Gamgara, Zubaydah and Taufig, which leaves all three outside Glorin. The text keeps Gamgara as capital and all three as Glorin's towns.

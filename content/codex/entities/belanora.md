@@ -15,30 +15,34 @@ review:
   action: keep
   notes: "Belanora hill country W of Meadow Sound; coords [554,247] consistent w/ map placement. Coherent Misery-River melancholy theme, on-brand for Ve."
 ---
-A rugged hill country along the western edge of Meadow Sound, separating the coastal waters from the interior jungles. The Belanora hills rise abruptly from the lowlands, their eastern faces forming dramatic cliffs that overlook Belanorn Bay and the sound beyond.
+Belanora is a rugged hill country along the western edge of Meadow Sound, between the coast and the interior jungles. The hills rise abruptly from the lowlands. Their eastern faces are cliffs that overlook Belanorn Bay and the sound beyond.
 
 ### Geography
 
-The Belanora hills run roughly north-south for perhaps sixty miles, reaching elevations of several hundred feet above the surrounding terrain. The western slopes descend gradually into dense jungle, their ridges forested with hardwoods distinct from the lowland vegetation. The eastern slopes are steeper, in places nearly vertical where the hills meet the water.
+The hills run roughly north-south for perhaps sixty miles and stand several hundred feet above the surrounding terrain. The western slopes descend gradually into dense jungle, and the ridges on that side carry hardwoods that do not grow in the lowlands. The eastern slopes are steeper, and in places they drop almost vertically into the water.
 
-The hills create a natural barrier between the Misery River watershed and Meadow Sound. Only a few passes allow easy transit between the interior and the coast, making Belanora strategically important despite its sparse population.
+Only a few passes offer an easy crossing between the interior and the coast. The Misery River goes around the hills and enters the bay at their northern end, but its water fills people with a grief that is not their own, so many travelers cross the hills on foot to spend less time on it.
 
-### Character
+### The mood of the hills
 
-Unlike the grief-soaked jungle to the west, Belanora feels merely melancholic. The Misery River's influence doesn't penetrate the hills with the same intensity—the elevation and the rocky substrate seem to filter it somewhat. Residents describe the mood as "thoughtful rather than despairing."
+The river's grief lies heavily on the jungle to the west. In Belanora it is only a mild melancholy, because the high ground and the rock keep most of it out. Residents describe the mood as "thoughtful rather than despairing."
 
-The hills themselves are beautiful in a subdued way. Morning mists cling to the valleys. Wildflowers bloom in brief, colorful bursts during the wet season. The views from the eastern ridges—looking out over Belanorn Bay and Meadow Sound—are genuinely stunning, even if observers find themselves contemplating loss and regret while admiring them.
+Mist settles in the valleys in the morning, and wildflowers bloom briefly during the wet season. The eastern ridges have a wide view over Belanorn Bay and Meadow Sound. People who stop to admire it often find themselves thinking about loss and regret.
 
 ### Inhabitants
 
-Belanora has long served as a refuge for those unwilling to live fully under any established authority. Outlaws, exiles, deserters, and hermits find homes in the hill country's scattered settlements. No formal government exists. Communities police themselves through reputation and the understanding that everyone here has reasons for being hard to find.
+Outlaws, exiles, deserters, and hermits have long come to Belanora to live outside anyone's authority. There is no formal government. Each community keeps order through reputation, and people understand that everyone here has reasons for being hard to find.
 
-The population is small and dispersed. A few hundred people at most occupy the entire region, living in isolated homesteads or tiny villages of a dozen families. They trade with Tearfall and the other coastal settlements, offering hill products—timber, medicinal plants, small game—in exchange for salt, metal goods, and news.
+A few hundred people at most live in the whole region, in isolated homesteads or tiny villages of a dozen families. They sell timber, medicinal plants, and small game to Tearfall and the other coastal settlements, and they come home with salt, metal goods, and news.
 
-Relations with Locquine are complicated. The pixies occasionally send emissaries into Belanora, seeking things the hill-dwellers can provide—metals they don't work, foods they don't grow. These exchanges happen according to rules the pixies set and the hill-folk have learned to follow, mostly. Belanora has lost people to Locquine's unpredictable violence, but has also profited from the trade when it goes well.
+The pixies of Locquine, the city-state in the jungle to the northwest, occasionally send emissaries into the hills for metals they don't work and foods they don't grow. The pixies set the rules for these exchanges. The hill-folk have learned the rules and mostly follow them. A good trade is profitable, but the pixies turn violent without warning, and they have killed hill-folk.
 
-### Why It Matters
+### The way to Locquine
 
-Belanora is the gateway to Locquine. Anyone seeking to trade with the pixies, explore the Misery River watershed, or investigate the source of the river's grief must pass through these hills. The hill-folk have leveraged this position into a modest economy of guiding, provisioning, and information-selling.
+Anyone who sets out on foot from the bay to trade with the pixies, explore the Misery River's watershed, or look for the source of its grief has to cross these hills. The hill-folk make a modest living from them by guiding, selling provisions, and selling information.
 
-The region also serves as a buffer. Whatever has afflicted the Misery River watershed, the Belanora hills seem to contain it. The melancholy doesn't spread beyond the hills to the same degree. Shyonan authorities have occasionally proposed establishing outposts in Belanora to better monitor the interior, but the hill-folk's resistance and the region's difficult terrain have prevented any serious efforts.
+The grief is also weaker on the coastal side of the hills than in the jungle behind them. Shyonan authorities have occasionally proposed building outposts in Belanora to keep a closer watch on the interior. The hill-folk resist the idea and the terrain is difficult, so no serious attempt has been made.
+
+<!-- author-notes -->
+- Map check: the painted hills run along the western shore of Belanorn Bay for about sixty miles, and the Misery River enters the bay at their northern end, as this page now says.
+- The page used to say that anyone bound for Locquine or the Misery watershed "must pass through these hills." That is now limited to people going on foot from the bay. The map shows the river reaching the bay without crossing the hills, belanorn-bay describes traders going upriver by small boat, and water-marmoroy-river describes a barge route from the north.

@@ -2,7 +2,7 @@
 id: "creature-brimgourd"
 name: "Brimgourd"
 entityType: creature
-blurb: "A giant water-hoarding cereus whose taproot is Esedin Lake's water table — kill it and Dustforge's whole oasis sinks over days."
+blurb: "A giant cactus whose deep pulp draws up the water that fills Esedin Lake. Kill it and the oasis Dustforge depends on sinks within days."
 tags: ["creature", "desert", "plant", "megafauna", "brute"]
 weight: standard
 atmosphere: nature
@@ -15,23 +15,27 @@ review:
   aiWritten: false
   action: keep
 ---
-A brimgourd is a cereus grown so vast and so deep that it has become the oasis it lives in. Its trunk stands the height of a watchtower, fluted and spined and swollen with stored water, and its taproot goes down past where any well of Dustforge reaches, into the aquifer that feeds Esedin Lake. Its deep pulp works as the oasis's water table, drawing the aquifer up and weeping it out through the root-zone into the seep that keeps Esedin Lake on the surface instead of locked in the rock — the plant governs how much of the deep water reaches the open pool at all. Dustforge was built on Esedin Lake. Esedin Lake, the city has slowly understood, sits on the brimgourd.
+A brimgourd is a giant cereus, a columnar cactus, that keeps an oasis supplied with water. The one at Dustforge keeps Esedin Lake full. Its trunk is as tall as a watchtower, fluted, covered in spines and swollen with stored water. Its taproot goes deeper than any well in the city, into the aquifer under the lake. The pulp deep in the plant draws that water up, and it seeps out through the roots into the lake. Without the brimgourd the water would stay locked in the rock. Dustforge was built around Esedin Lake, and its people have only slowly come to understand that the lake depends on the plant.
 
-### The living cistern
+### The water in the trunk
 
-The trunk holds water by the tonne, clean and cool in a spongy core, and that fact has nearly killed the plant more than once. In a bad drought the temptation to tap it is enormous, and a careful cut does yield a few gallons; but a deep wound spills the store, weakens the draw, and the desert peoples who understand the thing treat tapping it as theft from everyone downstream of the seep. The brimgourd defends the store the way a cactus the size of a tower defends anything — by being mostly armor and spine, and by lashing. Limbs thick as roof-beams sweep anything that climbs to cut at the trunk, the spines along them opening skin to the bone, and a thing it can wrap it crushes against its own flank. When pressed hard it flexes the whole trunk and looses a sheet of spines across everything in front of it. It is slow and rooted and stupid, and none of that helps a raider who came to bleed it, because the brimgourd does not need to chase what came to it.
+The trunk holds tonnes of clean, cool water in a spongy core. A careful cut yields a few gallons. A deep wound spills the store and weakens the plant's draw on the aquifer, so less water reaches the lake. In a bad drought people are sorely tempted to cut anyway, and the brimgourd has nearly been killed that way more than once. The desert peoples who understand the plant treat tapping it as theft from everyone who drinks from the oasis.
 
-### Why killing it is the worst answer
+The brimgourd is slow and stupid, and it is rooted in place, so it only fights what comes within reach. Its rind is thick and its limbs are as heavy as roof beams. It swings them at anything that climbs up to cut the trunk, and the spines along them open skin to the bone. If it can wrap a limb around an attacker, it crushes them against its side. When it is badly pressed it flexes the whole trunk and shoots a sheet of spines across everything in front of it.
 
-The brimgourd's real danger is what it would cost to win. Kill it, burn out its core, and the seep it regulated fails: over a week or so the lake sinks, the wells of Dustforge drop, and the underground caverns the city farms its mushrooms in go dry from the roof down. A new brimgourd can root in the drained aquifer and reach depth again, but that is the work of a human lifetime, and Dustforge does not have a lifetime of stored water. So the plant sits at the center of every faction's calculation. The water-guilds want it watched and untouched; a besieger who learned what it was would want it threatened, because the threat alone is worth more than any wall; and there is always someone who believes the stored water in the trunk is worth more to them now than the oasis is to the city later. The brimgourd cannot speak for itself or take a side. It only stands there being the thing everyone's plans run through.
+### If it dies
 
-This is the same fact the cisternback turns into a windfall, run the other way. A felled cisternback is gallons of water won at the cost of one animal; a felled brimgourd is gallons of water won at the cost of the whole oasis. The wellwidow that lurks an oasis pool is hunting the drinkers; the brimgourd is the reason there is a pool to drink at. Kill the predator and the oasis is safer. Kill the brimgourd and there is no oasis.
+Fire is the surest way to kill a brimgourd, because it heals other wounds quickly and cannot heal while it burns. Once it is dead, the seep fails. Over a week or so the lake sinks and Dustforge's wells drop. The underground caverns where the city farms its mushrooms go dry from the roof down. A new brimgourd can take root over the drained aquifer, but it needs a human lifetime to reach the deep water, and Dustforge does not have that much water stored.
+
+Everyone with a stake in the city has to plan around the plant. The water-guilds want it watched and left alone. A besieger who learned what it does could threaten to burn it, and that threat would put more pressure on Dustforge than an assault on its walls. There is also always someone who would rather have the water in the trunk now than the oasis later.
+
+Hunters kill a [[creature-cisternback|cisternback]] for the gallons of water in its hump, and the cost is one animal. Killing a brimgourd for its water costs the whole oasis. A [[creature-wellwidow|wellwidow]] hides in an oasis pool and preys on whatever comes to drink, so killing it makes the oasis safer. Killing the brimgourd leaves no pool to drink from.
 
 ### Hooks
 
-*The siege lever.* A force moving on Dustforge has a spy who has worked out what the brimgourd is, and the war-council is split: storm the walls, or simply put the great cereus to the torch and let thirst open the gates in a week. The city does not yet know its enemy knows. Whoever reaches the plant first — to burn it, or to ring it with a guard the city never thought it needed — decides the siege without a wall being touched.
+*The siege lever.* An army is moving on Dustforge, and its spy has worked out what the brimgourd does. The war council is split between storming the walls and burning the plant, which would let thirst open the gates in a week. The city does not know that its enemy knows, and it has never thought to post a guard. Whoever reaches the brimgourd first, to burn it or to protect it, will decide the siege.
 
-*The drought tap.* A dry year has the outer wards of Dustforge rationing to the cup, and a guild-faction is quietly arguing to tap the brimgourd's trunk for relief now, over the water-keepers' refusal. A few deep cuts buy the city a season and weaken the seep for a generation. The argument is already turning to who controls the knife, and the water-keepers fear the first cut will not be the careful one they could have allowed.
+*The drought tap.* In a dry year the outer wards of Dustforge are rationing water by the cup. One guild faction is quietly arguing for tapping the brimgourd's trunk now, and the water-keepers refuse. A few deep cuts would supply the city for a season and weaken the seep for a generation. The two sides have begun to argue over who controls the knife. The water-keepers might have allowed one careful cut, and they fear the faction will make a deep one first.
 
 <!-- author-notes -->
 GM answer / mystery: none hidden — the lever is explicit (the plant IS the oasis; killing or bleeding it dries Dustforge). Resolution beat = killing-it-makes-things-worse / counterproductive (destroying the creature is the catastrophe, not the cure). This is the ONLY "killing makes it worse" beat in batch C and is distinct from C1's clearing-buys-a-season, C2's rescue-clock, and C4's corpse-seeds-next.

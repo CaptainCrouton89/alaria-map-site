@@ -2,7 +2,7 @@
 id: "666"
 name: "Lier"
 entityType: region
-blurb: "Lier occupies the central portion of Erpeus Island, sandwiched between the gnomish mountains of Mkinti to the south and the monastic peaks of Azuros to…"
+blurb: "The human state in the middle of Erpeus Island, which profits by carrying trade between the gnomes of Mkinti and the outside world."
 coordinates: [237, 188]
 zoomLevel: 4
 tags: ["state", "nation"]
@@ -20,24 +20,31 @@ review:
   action: keep
   notes: "Well-written region body; geography (Mkinti to S/SW, Azuros to N, Murder Hills NE) matches map adjacency. Minor: 'Gam' nested oddly under Devil's Crest heading and has no pin (possible missing entity)."
 ---
-Lier occupies the central portion of Erpeus Island, sandwiched between the gnomish mountains of Mkinti to the south and the monastic peaks of Azuros to the north. It's the human heartland of Erpeus—rolling hills, fertile valleys, and a pragmatic population that's learned to profit from its position as middleman between the secretive gnomes and the outside world.
+Lier occupies the central portion of Erpeus Island, with the gnomish mountains of Mkinti to the south and the monastic peaks of Azuros to the north. Most of the island's humans live here, among rolling hills and fertile valleys. The gnomes are secretive and deal with the outside world through Lier's merchants, who take a profit on everything that passes between them. The capital is the port of [[hessam]], on the east coast.
 
 #### Hills of Soromun
 
-Gentle hills in central Lier, the agricultural heartland. Grain, olives, and vineyards cover the slopes, feeding Lier and providing surplus for export. The villages here are quiet, prosperous places where nothing much happens—which suits the residents fine.
+The gentle hills of central Lier are its main farmland. Grain, olives, and vineyards cover the slopes. They feed the whole of Lier and leave a surplus for export. The villages are quiet and prosperous, and the people who live in them like it that way.
 
 #### Devil's Crest
 
-A line of peaks in northern Lier, where the island narrows toward Azuros. The peaks here are jagged, volcanic in origin, and largely uninhabited. Local legend claims something lives in Devil's Crest—something old, something that the gnomes know about and won't discuss.
+Devil's Crest is a line of jagged volcanic peaks in northern Lier, where the land narrows toward Azuros. Almost nobody lives there. The people of Lier tell a legend that something old lives in the peaks, and that the gnomes know what it is and refuse to discuss it. Parents repeat the story to keep children away from the cliffs.
 
-Whether the legends are true or just stories to keep children away from dangerous cliffs, most travelers avoid Devil's Crest. The passes around it add days to any journey, but days are cheaper than whatever might be waiting in those peaks.
+Most travelers avoid the peaks too. They take the passes around Devil's Crest, which adds days to a journey.
 
-##### Gam
+#### Gam
 
-A small town on the coast south of Hessam, primarily a fishing community. The waters off Gam are good for certain catches that don't school near Hessam's busy harbor.
+Gam is a small fishing town on the coast south of Hessam. Its boats bring in certain fish that do not school near Hessam's busy harbor.
 
 #### Relations with Neighbors
 
-Lier's relationship with Mkinti is symbiotic and tense. The gnomes need Lier's merchants to reach the outside world; Lier's economy depends on the gnomish trade. Neither trusts the other, and both know they're stuck together.
+Lier and Mkinti are tense partners. The gnomes need Lier's merchants to reach the outside world, and Lier's economy depends on the gnomish trade. Neither side trusts the other, and both know they cannot end the arrangement.
 
-Azuros to the north is mostly ignored. The monks don't trade, don't fight, don't participate in the world in ways Lier understands. Occasionally a merchant tries to establish commerce with the monastery; they always return frustrated and empty-handed.
+Lier mostly ignores Azuros. The monks do not trade or fight, and the people of Lier do not understand how they live. Now and then a merchant tries to open commerce with the monastery, and every one of them has come back frustrated and empty-handed.
+
+<!-- author-notes -->
+Devil's Crest moved from western Lier, on the way to Mkinti, to northern Lier, where the land narrows toward Azuros. The painted map letters it there, running northeast up to the neck of the Azuros peninsula, and its pin (489) agrees.
+
+What lives in Devil's Crest has not been decided anywhere in the codex.
+
+Gam has no pin, and the painted map shows no town on the coast south of Hessam. The map does letter a town called Aegam, inland and north of Oyechka, which has no page. Whether Gam and Aegam are the same town is undecided.

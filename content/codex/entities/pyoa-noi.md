@@ -2,7 +2,7 @@
 id: "1335"
 name: "Pyoa Noi"
 entityType: poi
-blurb: "Within the eastern Nysanna Range stands one of the most bizarre landmarks in the Northlands: Pyoa Noi, a hundred-mile-long stone serpent that twists through the…"
+blurb: "A hundred-mile-long petrified serpent in the eastern Nysanna Range. The Wydlings have hollowed it out and made it their greatest stronghold."
 coordinates: [173, 29]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6323"]
@@ -14,8 +14,8 @@ review:
   action: keep
   notes: "Petrified-serpent stronghold of the Wydlings, the Witvein region's greatest hold. Vivid and on-theme; coordinates (173,29) place it 2.2px SW inside Witvein. Member confirmed."
 ---
-Within the eastern Nysanna Range stands one of the most bizarre landmarks in the Northlands: Pyoa Noi, a hundred-mile-long stone serpent that twists through the mountains, its petrified body diving in and out of the peaks like a sea serpent frozen mid-leap.
+Pyoa Noi is a stone serpent a hundred miles long, lying across the eastern Nysanna Range in the glacier country of [[1334|Witvein]], at the northern edge of the Northlands. Its body rises over some peaks and disappears beneath others, like a sea serpent caught in the middle of a leap. It was a living creature until a gorgon of immense power turned it to stone in an ancient battle.
 
-The serpent was once a living creature of unimaginable size, turned to stone by an incredibly powerful gorgon in an ancient battle. Over centuries, the Wydlings have hollowed out the serpent's interior, creating a network of tunnels and chambers within the stone body. Pyoa Noi is their greatest stronghold—a place where the ice cannot shift and the dragons cannot easily reach them.
+The Wydlings, the ice goblins of the far north, have spent centuries hollowing out the inside, and the tunnels and chambers they cut are now their greatest stronghold. Their tunnels elsewhere in Witvein run through glaciers, which shift and can collapse within days. The ones in Pyoa Noi are cut in stone and stay where they are, and the range's dragons cannot easily reach anyone sheltering inside.
 
-The Wydlings defend Pyoa Noi fiercely from those who would mine it further. The stone of the petrified serpent has unusual properties that outside interests would love to exploit, but the Wydlings consider it sacred—the belly of a dead god, in their telling, and the only permanent home their people have ever known.
+The serpent's stone has unusual properties, and outsiders want to mine more of it. The Wydlings fight anyone who tries. They hold that the serpent is a dead god and that they live in its belly, which makes the stone sacred to them. It is also the only permanent home their people have ever had.

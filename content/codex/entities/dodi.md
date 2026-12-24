@@ -12,4 +12,4 @@ relations:
   - { rel: spatial, kind: within, target: "92" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwarf-dern", note: "Capital of Dern; inherits Dern's Dernish dwarf population" }
 ---
-The capital city of Dern, and the seat of its Dernish dwarves. Dodi is built in concentric rings—outer districts that can be sealed and given up while defenders fall back to the inner fortress—a layout shaped by generations of war against the Lyzine in the tunnels below.
+Dodi is the capital of Dern and the seat of its Dernish dwarves, who have fought the Lyzine in the tunnels below for generations. That war shaped the city's layout. Dodi is built in concentric rings around an inner fortress, and each outer district can be sealed and given up while the defenders fall back toward the center.

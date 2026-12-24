@@ -2,7 +2,7 @@
 id: "creature-swathe"
 name: "Swathe"
 entityType: creature
-blurb: "A flat ambush reptile that lies under the grass-thatch and takes the lone stray, leaving only a body-shaped swathe of pressed grass where it lay."
+blurb: "A flat ambush reptile that hides in thick grass and kills whoever is travelling alone, leaving only a body-shaped patch of pressed grass."
 tags: ["creature", "grassland", "ambush", "lurker", "reptile"]
 weight: standard
 atmosphere: dangerous
@@ -15,25 +15,37 @@ review:
   aiWritten: false
   action: keep
 ---
-A swathe is a broad, flat reptile that hunts by being a piece of the ground. It is built like nothing so much as a thing run over and left in the grass: a wide low body, splayed and almost two-dimensional, the back patterned in the exact dun and silver of wind-bent grass, the whole animal able to press itself into the thatch until the plain closes over it. It does not run anything down. It chooses a place where the grass lies thick and a track runs through it, flattens, and waits — sometimes for days — for one creature to come close, alone.
+A swathe is a broad, flat reptile that hides in the grass of the Silwyn plains and kills people and animals travelling alone. Its body is wide, low and splayed, so thin from back to belly that it looks as if something ran it over. The back is patterned in the dun and silver of wind-bent grass. When it presses itself down into the thatch, the thick mat of old stems at the base of the grass, the stems close over it and it disappears.
 
-### What strays, dies
+It does not chase its prey. It picks a spot where the grass is thick and a track runs through, flattens itself, and waits for a single creature to come close. The wait can last days.
 
-The swathe is the predator of the one who left the group. On the Silwyn grass sea this is its entire trade. A mammoth herd is nothing to it and a tight column of armed travelers is nothing to it; what it eats is the outrider gone wide to scout, the herdsman's son sent back for a dropped thing, the messenger riding alone between camps, the dawnlope calf that drifted off the edge of the herd to a better patch of green. The strike comes straight up out of grass that a moment before held nothing, takes the legs or the throat, and pulls the prey flat. Then the swathe lies over it. A grown man and his horse go down into the thatch and the grass barely moves, and the only mark left is a body-shaped patch of pressed grass — the swathe the animal is named for — that the wind has half-lifted again by morning.
+### What it hunts
 
-This is what makes it a horror to travel near rather than a beast to fight. A column crossing swathe country does not lose a battle. It loses people, one at a time, off its edges, with no sound and no sign and no body, until the survivors cannot say whether something is taking them or whether the missing simply walked off into the grass. The defence is old and the Silzar keep it without thinking: on the open plain nobody goes alone, nobody falls back alone, nobody chases the strayed beast alone. The cost of the swathe is paid in the freedom to wander.
+A swathe leaves mammoth herds alone, and it leaves a tight column of armed travellers alone too. It takes the outrider who has gone wide to scout, or the herdsman's son sent back for something he dropped. A messenger riding between camps is easy prey. So is a dawnlope calf that has drifted away from its herd toward better grazing.
 
-### Finding one before it finds you
+It strikes straight up out of the grass, seizes the legs or the throat, and pulls the prey down flat. Then it lies on top of it. A swathe can take down a grown man and his horse this way while the grass around them barely moves. The only mark left is a body-shaped patch of pressed grass, the swathe that gives the animal its name, and by morning the wind has half lifted the stems again.
 
-A swathe gives almost nothing away, but it is not nothing. It cannot hunt a path it has already killed on too recently — the pressed swathe and the blood-smell linger, and prey shies — so it moves every few days, and a country it holds shows as a slow scatter of old flattened patches with no animal to explain them. The thatch over a lying swathe is a hair too even, too combed-flat against the prevailing lean of the grass, and a steady hand with a long pole can find the edge of one from outside its reach. Burning a stretch of grass drives them off it for a season, which is why the herd-camps fire the thatch around a new ground before they trust it. None of this helps the lone rider who does not know the country. All of it helps the party that does its reading before it crosses.
+### Crossing swathe country
+
+A column crossing a swathe's ground loses people one at a time from its edges. Nobody hears anything, and no body is found. After a few days the survivors cannot tell whether something is hunting them or the missing people simply wandered off into the grass.
+
+The Silzar, the plains ogres of Silwyn, have an old defence that they keep out of habit. Nobody goes out alone on the open plain, and nobody falls behind alone. If an animal strays, no one goes after it alone. The rule works, but it means that no Silzar on the open plain is free to wander off by themselves.
+
+### Finding one before it strikes
+
+The smell of blood and the pressed grass linger after a kill, and prey avoids the place. A swathe therefore has to move every few days. Ground where one is hunting slowly fills with old flattened patches, scattered about with no animal nearby that could have made them.
+
+The grass over a hidden swathe also looks slightly wrong. It lies too evenly, combed flat against the direction the rest of the grass leans. Someone with a steady hand and a long pole can feel for the animal's edge from outside its reach.
+
+Burning a stretch of grass drives swathes off it for a season, so the herd-camps burn the thatch around a new campground before they trust it. A party that learns these signs before it sets out has a good chance of crossing safely. A lone rider who does not know the country will probably miss them.
 
 ### Hooks
 
-*The thinning escort.* A trade caravan under Silzar safe-passage has lost three outriders in four days, each gone while scouting wide, and the herd-chief escorting them is quietly certain a swathe is working their flanks and equally certain it is not his people's job to die finding it. He will point the party at the last pressed patch and no further. Whoever goes looking is doing the one thing that gets a man taken by a swathe — going out alone into the grass — on purpose.
+*The thinning escort.* A trade caravan travelling under Silzar safe-passage has lost three outriders in four days, each while scouting wide. The herd-chief escorting the caravan is privately certain that a swathe is following its flanks. He is just as certain that his people should not have to die finding it. He will point the party to the latest pressed patch, but he will not help them search. Swathes attack people who are alone, so the surest way to draw this one out is for somebody to walk into the grass as bait.
 
-*The empty saddle.* A noble's daughter rode out from a forest-edge fort to see the famous grass sea with a single guard, and the guard came back leading her horse with the saddle pressed flat and dark and no other mark on it, raving about the ground moving. The fort wants the girl, alive if the rave means she was only dragged. The grass it happened in has shown two more flattened patches since, and the thing has moved at least once.
+*The empty saddle.* A noble's daughter rode out from a forest-edge fort with a single guard to see the famous grass sea. The guard came back leading her horse, raving about the ground moving. The saddle was pressed flat and stained dark, and there was no other mark on the horse. The fort wants the girl back, and hopes the guard's raving means she was only dragged away and is still alive. Two more flattened patches have appeared in that grass since, so the swathe has moved at least once.
 
-*The fired ground.* A Silzar band has burned a wide stretch of the western grass out of season, ruining a neighbouring herd's spring graze, and swears it was clearing swathes before a gathering — but the burns are too many and too wild for that, and the real reason may be that one camp has decided a swathe can be driven onto a rival's ground rather than merely off its own.
+*The fired ground.* A Silzar band has burned a wide stretch of the western grass out of season and ruined a neighbouring herd's spring grazing. The band swears it was clearing swathes before a gathering, but there are too many fires, set too wildly, for that to be the whole story. One camp may have worked out that fire can drive a swathe onto a rival's ground as well as off its own.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

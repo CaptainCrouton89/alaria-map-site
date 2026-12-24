@@ -2,7 +2,7 @@
 id: "creature-spatewash"
 name: "Spatewash"
 entityType: creature
-blurb: "A flood-borne ooze rides the spate downstream, seeding each new floodplain it scours — this town's disaster was upstream's last year."
+blurb: "A caustic ooze that travels on river floods, dissolving whatever it reaches and leaving each floodplain poisoned for years. The town it ruins this year is usually downstream of the one it ruined last year."
 tags: ["creature", "ooze", "water", "migratory", "artillery"]
 weight: major
 atmosphere: dangerous
@@ -15,31 +15,41 @@ review:
   aiWritten: false
   action: keep
 ---
-A spatewash is an ooze that lives in the flood and travels on it, scouring one floodplain to the mud and riding the next crest down to the basin below before the water it came on has even drained. It has no home reach. It is the disaster that moved in with the high water and will move out with it, and the only reliable thing about where it will be next is that it will be lower, and downstream, and somewhere it has never been.
+A spatewash is an ooze that lives in river floods and travels on them. It strips one floodplain down to the mud, then rides the next crest into the basin below before the water it came on has drained. It has no lair and no home stretch of river. Anyone trying to predict where it will turn up next can count on only one thing: it will be somewhere farther downstream, in a place it has never been.
 
-### What rides the spate
+### How it feeds and travels
 
-The spatewash is a sheet of caustic gray sludge, thin as it travels and gathering as it feeds, the color of the silt a brown river carries in flood. On still water it is sluggish and stupid. Put it in a current and it comes alive, because moving water is the thing it is built for: it spreads itself flat across the spate, lets the flood do the work of carrying, and reaches up onto the drowned land on either side to feed as it passes. A field under two feet of floodwater is, to a spatewash, a table laid. It takes the soft things first, the worms and the drowned vermin and the swelled carcasses of stock that did not make the high ground, and it takes them by dissolving them where they lie and drinking the slurry. By the time the flood drains, the field it crossed is scoured down past the topsoil, slick and sterile and poisoned, and the ooze is two basins lower, riding the falling water toward the next inundation.
+The spatewash is a sheet of caustic gray sludge, the color of the silt a brown river carries in flood. It is thin while it travels and thickens as it feeds. On still water it is sluggish and stupid. In a current it becomes quick and active, because its body is built for moving water. It spreads itself flat across the flood, lets the water carry it, and reaches onto the drowned land on either side to feed as it passes.
 
-It grows by splitting. A spatewash that has fed well through one flood will tear in half when struck hard, or simply when it has grown too broad for the channel, and each half rides on as a whole animal. This is how a single ooze becomes a basin's recurring plague. One arrives on a hundred-year spate, feeds, splits in the scour, and the halves wash down separate channels into separate valleys, so that the disaster that visited one floodplain this decade visits four the next, none of them the same one twice.
+A field under two feet of floodwater is ideal feeding ground. The ooze takes soft things first: worms, drowned vermin, and the swollen carcasses of livestock that did not reach high ground. It dissolves them where they lie and drinks the slurry. By the time the flood drains, the field has been stripped to below the topsoil, and what remains is slick, sterile and poisoned. The ooze is already two basins lower, riding the falling water toward the next flooded land.
 
-### Reading the scour
+It multiplies by splitting. A spatewash that has fed well through a flood will tear in half when it is struck hard, or when it has grown too broad for the channel, and each half travels on as a whole animal. A single ooze can plague an entire watershed this way. One arrives on a hundred-year flood, feeds and splits, and the halves wash down separate channels into separate valleys. If one floodplain was ruined this decade, four may be ruined in the next, and none of them will be the one that was hit before.
 
-A community that has always read the high water as weather will read the spatewash's work as weather, bury the dead it took as drowning-dead, and plant again into ground that will not grow. The tell is the scour itself: a reach a spatewash crossed is cut to the subsoil in a clean wet swath that follows no channel a surveyor would expect, and nothing planted in it comes up for a long time. The other tell is livestock found on the high ground, above the waterline, with the flesh gone off them and the bones left clean — reached by the ooze as the water passed.
+### Signs that one has passed
 
-### What the water keeps
+People used to floods tend to blame the weather for what a spatewash does. They bury the people it killed as drowned, and they plant again in ground that will not grow anything.
 
-A spatewash leaves a poisoned floodplain, and that is the residue that matters, because it outlasts the ooze by years and it can be read. The scoured swath holds caustic silt worked down into the subsoil — not enough to burn a boot, but enough that the first crop sown into it fails, the second comes up stunted, and the well dug in it runs sour. A community that knows what crossed its land treats the swath the way it would treat a salted field: it leaves it fallow, it fences the stock off the sour grass, and it watches the children, because the sweetest-looking standing water in a scoured reach is the most fouled. The silt can be limed and turned and slowly brought back, over three or four seasons, by anyone who knows to do it. The ones who do not lose the field and never understand why the flood that gave their grandparents their richest ground gave them a dead swath.
+The clearest sign is the stripped ground itself. The ooze cuts a clean, wet swath down to the subsoil, and the swath follows no channel a surveyor would expect. Nothing planted in it comes up for a long time. The other sign is dead livestock on high ground, above the waterline, with the flesh gone and the bones left clean. The ooze reached up and took them as the water passed.
 
-Killing the ooze itself is the lesser problem and the rarer chance. It can be done — it is one animal, low and slow on still water, and burned or frozen on dry land it dies like any ooze and does not come back. The trouble is catching it. A spatewash on the spate is moving at the speed of the flood, which is faster than a rider on the drowned roads beside it, and it is somewhere in a brown churn that hides it completely. The window to take one is at the edges of a flood, in the slack water where it must slow to feed before the next crest, and a community that wants one dead has to know it is there, find the slack reach it is working, and reach it before the water rises again and carries it down past reach.
+### The poisoned ground
+
+The damage to the land outlasts the ooze by years. Caustic silt is worked down into the subsoil of the swath. It is too weak to burn a boot, but the first crop sown there fails, the second comes up stunted, and a well dug there runs sour.
+
+A community that knows what crossed its land treats the swath like a salted field. People leave it fallow and fence the stock off the sour grass. They also keep a close watch on their children, because the standing water that looks sweetest is the most fouled. Anyone who knows the method can bring the soil back by liming and turning it over three or four seasons. People who do not know lose the field, and they never learn why a flood ruined it when floods gave their grandparents their richest ground.
+
+### Killing one
+
+A spatewash can be killed. It is low and slow on still water, and if it is burned or frozen on dry land it dies like any other ooze and does not come back. Catching it is much harder. During a flood it moves as fast as the water, which is faster than a rider can manage on the drowned roads alongside, and the churning brown river hides it completely.
+
+The best chance comes at the edges of a flood, in slack water, where the ooze has to slow down to feed before the next crest. Hunters have to know it is there, find the slack reach where it is feeding, and get to it before the water rises again and carries it away downstream.
 
 ### Hooks
 
-*Downstream's inheritance.* A prosperous river-town has lost its best bottomland to what the council insists was a freak flood, and the planting has failed two years running on the scoured swath. A traveler who thinks to ask upstream learns the same thing happened to the next town up the year before, and the one above that the year before that, each blaming its own bad luck. Following the pattern up the watershed leads to wherever the ooze first arrived — and following it down predicts, to the basin, which town inherits it on the next spate.
+*Downstream's inheritance.* A prosperous river-town has lost its best bottomland to what the council insists was a freak flood, and planting on the stripped swath has failed two years running. A traveler who asks upstream learns that the next town up was hit the year before this one, and the town above that the year before that. Each blames its own bad luck. Following the pattern up the watershed leads to the place where the ooze first arrived. Following it down shows which town will be hit in the next flood.
 
-*The slack-water hunt.* A floodplain lord who has finally been convinced wants the thing killed before the snowmelt brings the next high water, which means finding it in the slack reaches of the draining flood and reaching it across drowned ground while it is slow enough to fight. He can offer boats and local watermen who know the channels, and a hard deadline: when the river rises again the chance is gone for a year, and the ooze is a basin lower and someone else's problem and twice as many.
+*The slack-water hunt.* A floodplain lord has finally been convinced that the ooze is real, and he wants it killed before the snowmelt brings the next high water. The hunters must find it in the slack reaches of the draining flood and cross drowned ground to reach it while it is slow enough to fight. He can offer boats and local watermen who know the channels. If the river rises first, the chance is gone for a year. By then the ooze will have moved down a basin and split, so someone else will have twice as many to deal with.
 
-*The salted ground.* A scoured swath three seasons fallow is the one piece of ground a desperate tenant family can afford to take on, and they have started planting it, not knowing why it was cheap. Whoever understands what poisoned it has to decide whether to tell them the field will fail for years yet, teach them the long work of liming it back, or stay quiet — and upstream, the slack water is going down, which means the thing that made the swath is already moving toward the next valley's good bottomland.
+*The salted ground.* A desperate tenant family has taken on a stripped swath, three seasons fallow, because it was the only land they could afford. They have started planting it without knowing why it was cheap. Someone who understands what poisoned it has to decide whether to warn them that the field will fail for years yet, teach them the long work of liming it back, or stay quiet. Meanwhile the slack water downstream is draining, and the ooze that made the swath is already moving toward the good bottomland of the next valley.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -57,3 +67,5 @@ RESOLUTION BEAT = none. It is one killable animal (burned/frozen on dry land it 
 CANON CHECK. No planar/strand/death claims. Floods, watersheds, river-folk, liming salted ground — ordinary material ecology + a Water-leyline attunement. No daemon lineage, no scholar attribution (hook quest-givers unnamed: council, floodplain lord, tenant family). Burstiness present; definitional opening; no boldface; straight quotes; no rule-of-three.
 
 NAME. "Spatewash" = spate (a river flood / freshet) + wash (a flood channel; also "to wash away"). Head -wash: grep-clean as a creature name (corpus "wash" hits are incidental words, no creature-name collision; full "spatewash" 0 hits). Distinct from the batch's other heads (-widow/-thistle/-marshal/-cap). Not a reserved daemon/dragon/-bound pattern.
+
+PROSE REWRITE, FACT CHANGE. "The salted ground" used to place the ooze that made the swath in slack water "upstream" of it. A spatewash only ever travels downstream, so the hook now puts it downstream.

@@ -2,7 +2,7 @@
 id: "15"
 name: "Brightstone Mines"
 entityType: poi
-blurb: "Underwater mines producing brightstone—crystal formations that emit brilliant, permanent light."
+blurb: "Deep triton-held mines in the Alrock Ocean, the source of brightstone, a fragile crystal that gives off brilliant, permanent light."
 coordinates: [483.71, 304.36]
 zoomLevel: 3
 sources: ["all_sections_formatted/Ve.md#L128"]
@@ -14,6 +14,10 @@ review:
   action: keep
   notes: "Brightstone Mines, triton underwater mines off SW coast; coords [484,304]. Short but coherent POI."
 ---
-Underwater mines producing brightstone—crystal formations that emit brilliant, permanent light. The mines are deep, dangerous, and entirely triton-controlled. Vetral sells brightstone sparingly, keeping prices astronomical.
+The Brightstone Mines lie deep under the Alrock Ocean, where the tritons of Vetral cut brightstone, a crystal that gives off brilliant light and never dims while it stays whole. The mines are dangerous to work, and the tritons control all of them. Vetral sells only a few stones at a time to keep the price astronomical.
 
-The stones are fragile as glass and must be harvested delicately. Broken brightstone goes dark permanently. This has led to elaborate underwater mining techniques and a lucrative smuggling trade in "cracked bright"—damaged stones that still glow faintly.
+Brightstone is as fragile as glass, so the tritons have developed elaborate methods for cutting it loose underwater without breaking it. A stone that shatters goes dark for good. One that is only cracked keeps a faint glow, and smugglers make a lucrative trade in these damaged stones, which they call "cracked bright."
+
+<!-- author-notes -->
+- The page used to say both that broken brightstone goes dark permanently and that damaged stones still glow faintly. It now says that a shattered stone goes dark and a cracked one keeps a faint glow.
+- The Alrock Ocean is named as the location because the painted map puts the mines in open water there, southwest of the Gulf of Chimea.

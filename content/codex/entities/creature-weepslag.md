@@ -2,7 +2,7 @@
 id: "creature-weepslag"
 name: "Weepslag"
 entityType: creature
-blurb: "A plague-ruin acid-sludge that files along Aglip Scha's pilgrim-ways, dissolving unclaimed dead and carrying dormant Weeping Rot in its melt."
+blurb: "An acid ooze from the plague village of Aglip Scha that crawls the pilgrim roads in columns, dissolving corpses and carrying the dormant Weeping Rot."
 tags: ["creature", "ruins", "ooze", "plague", "soldier"]
 weight: footnote
 atmosphere: cursed
@@ -15,9 +15,15 @@ review:
   aiWritten: false
   action: keep
 ---
-A Weepslag is a creeping film of plague-acid that came up out of Aglip Scha's sealed well and learned to travel, and the strange thing about it is that it travels in file. One alone is a slow red-brown slick the size of a doormat that smells of old blood and dissolves what it crawls over, slumping along the ground at a walking pace it can hold for days. They are rarely one. Where the rot-soaked ground has bred them they move in columns, a dozen or two strung nose to tail along the old pilgrim-ways, following the one ahead down the same track the faithful wore into the plains, and a column of Weepslag holds its line the way nothing else its size does — break into the middle of one and the slicks ahead and behind close on you from both sides without ever leaving the path. They dissolve the unclaimed dead the ways are littered with, the caravan-fallen and the fled villagers who never made it out, melting a body down to nothing over a night and moving on. And they carry the Weeping Rot dormant in the melt, which is the part that should frighten you, because a Weepslag that reaches the living camp brings three centuries of sealed plague with it.
+A Weepslag is an acid ooze that came up out of the sealed well at Aglip Scha, a village abandoned three centuries ago to a plague called the Weeping Rot. It is a red-brown slick the size of a doormat, it smells of old blood, and it dissolves whatever it crawls over. It moves at a walking pace and can keep that up for days. One is rarely found alone. The rot-soaked ground breeds them in numbers, and they travel nose to tail in columns of a dozen or two along the old pilgrim roads across the plains, each following the one ahead.
 
-The pilgrims of Aglip Scha keep the dead inside the village exactly where they fell and do not move them, and the Weepslag honor that boundary by accident — they cannot cross the ritual stones and shrine-line the pilgrims have laid, or will not, drawn instead out along the approach-ways to the dead nobody is guarding. So the camp outside the perimeter is safe from them only as long as the line holds and the file stays on the road. A column that finds the shrine-line broken, or a pilgrim's body fallen outside it, files toward the warmth of the living next, and the rot it carries does not stay dormant once it is in a wound. The plague-doctors who watch the site have learned to meet the files on the ways with fire, burning a column where it strings out thin, because a Weepslag is nothing one at a time and a real outbreak vector by the dozen, and the only safe Weepslag is one that never reached the camp.
+A column feeds on the unclaimed dead beside those roads: caravan travelers who died on the way, and villagers who fled the plague and never made it out. It dissolves a body completely in a night and then moves on. The Weepslag keep to the road even in a fight. Anyone who steps into the middle of a column is attacked from both sides, as the slicks ahead and behind close in along the track.
+
+Every Weepslag carries the Weeping Rot in its acid. The plague is dormant there, but it becomes active when the acid gets into a wound, and its victims weep blood as their organs liquefy. A column that reached the pilgrims' camp could start the plague again.
+
+The camp stands outside the ring of shrines and ritual stones that the pilgrims have laid around the village. Weepslag do not cross that line. This also keeps them away from the dead inside, whom the pilgrims leave exactly where they fell. The oozes go out along the roads instead, where nobody guards the bodies. The camp is safe while the shrine-line is whole and the columns stay on the road. If a column finds a break in the line, or the body of a pilgrim who died outside it, it turns toward the warmth of the living in the camp.
+
+The plague-doctors who watch the site go out to meet the columns on the roads and burn them where they are strung out thin. A single Weepslag is little threat to them. A dozen together can cause an outbreak, so the doctors try to destroy every column before it gets near the camp.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
