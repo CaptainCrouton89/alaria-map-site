@@ -1,7 +1,7 @@
 ---
 id: "manual-mph6euz5-4fnq0"
 name: "Erin's Grave"
-entityType: wilderness
+entityType: poi
 blurb: "A herder's cairn on the Oshkensi Plateau where flocks are counted."
 coordinates: [253, 213]
 zoomLevel: 5

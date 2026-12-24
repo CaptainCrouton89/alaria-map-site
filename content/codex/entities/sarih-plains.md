@@ -1,7 +1,7 @@
 ---
 id: "755"
 name: "Sarih Plains"
-entityType: poi
+entityType: wilderness
 blurb: "The northwestern Shiverplains, where goblin broods both trade with Eloesi and raid it."
 coordinates: [241, 233]
 zoomLevel: 4
