@@ -2,15 +2,18 @@
 id: "4463"
 name: "Deadwater Bay"
 entityType: water
-blurb: "At the peninsula's southern tip, Deadwater Bay earns its name."
+blurb: "A bay on the peninsula's southern coast where nothing lives and corpses do not rot."
 coordinates: [72, 341]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L921"]
 relations:
   - { rel: spatial, kind: within, target: "4450" }
 ---
-At the peninsula's southern tip, Deadwater Bay earns its name. Nothing lives here. The water is clear—too clear, sterile as glass. No fish swim in it. No seaweed clings to its rocks. No barnacles grow on the few wrecks that have drifted in. Even bacteria seem absent; corpses that wash into the bay do not rot. They simply... remain.
+Nothing lives in Deadwater Bay, on the peninsula's southern coast. The water is as clear as glass. No fish swim in it, no seaweed clings to its rocks, and no barnacles grow on the few wrecks that have drifted in. Even bacteria seem to be absent, because corpses that wash into the bay do not rot.
 
-The effect extends several hundred yards from shore. Sailors who must pass through report an oppressive silence, a sense of being watched, and a wrongness they can't articulate. Some claim the water itself feels different—heavier, more reluctant to move.
+The effect extends several hundred yards from shore. Sailors who must pass through it report an oppressive silence and a sense of being watched. They feel that something is wrong and cannot say what. Some of them claim the water itself is heavier than it should be and slower to move.
 
-No one knows what killed Deadwater Bay, or what keeps it dead. The Zelle avoid it. Pyonokraus ignores it. Even Thrallwood's compulsion seems to have no interest in this stretch of coast. Whatever happened here was thorough, and whatever lingers here is patient.
+No one knows what killed the bay or what keeps it dead. The Zelle avoid it, and Pyonokraus ignores it. Thrallwood's compulsion, which enslaves people and animals who linger in that forest, does not seem to reach this stretch of coast.
+
+<!-- author-notes -->
+- The page used to put the bay at the peninsula's southern tip. The painted map shows it along the peninsula's southern coast, between the peninsula and the north coast of Urok, open to the Chykos Strait on the west. The peninsula joins Urok at the bay's eastern end, so it has no southern tip there.
