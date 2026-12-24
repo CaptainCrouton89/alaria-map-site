@@ -95,7 +95,7 @@ Then she takes out a cloth with five marks for each member of the party in it. S
 
 - **If someone tells her what the ford was like,** including who was frightened, she listens with her mouth open. She had thought that other people were not.
 - **If someone gives her something to do,** she does it at once and well. She takes the grass out of one bell only. If that bell rings, she says, everyone lies down.
-- **If someone is hard on her,** she agrees with every word. She still leads them to the river. After that she goes home, and she does not appear again unless the party looks for her in Shlek.
+- **If someone is hard on her,** she agrees with every word. She still leads them to the river. After that she goes home without saying goodbye, and it is a long time before she will look any of them in the face.
 
 She has half a sack of oat cake at the boulder and she knows where water is. From here the walking is only cold and steep. The cloud never lifts. At one place the path has slid away and there are forty feet of wet clay with nothing to hold. The goats cross it without looking down. Ask who has a skill for this: Marrun can make a rope, [[person-ilva-merrekan|Ilva]] can see which stones the goats choose, and [[person-ruvek-sollekan|Ruvek]] can say which log will bear weight. If [[person-dorrum-varnekan|Dorrum]] is being carried, this is the worst hour of the whole journey. He offers to count for the carriers, and he does.
 

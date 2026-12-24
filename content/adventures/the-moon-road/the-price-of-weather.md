@@ -94,7 +94,7 @@ Then he looks at the porters for the first time, and says that he has something 
 - **If they forged the receipt,** he lays it on the desk beside a real one. "I looked at these for an evening," he says. "The second one is better." He wants thirty marks, and the name of whoever wrote it, so that he can offer that person a position. He is quite serious. [[person-vorra-haldekan|Vorra]] will laugh when she hears of it, and it will not be a nice laugh.
 - **If they owe nothing,** he asks them the next question anyway.
 
-He turns the ledger round. On day 5 a sergeant and seven soldiers drew eight hired mules and went out on Eykoo for two nights. No order was given, no payment is recorded, and the sergeant says that it was exercise. Helmo has had a blank space in his book for fifteen days. He would like to fill it.
+He turns the ledger round. On day 2 a sergeant and seven soldiers hired eight mules in Kuloo and took them up toward Eykoo. They were gone for a week. No order was given, no payment is recorded, and the sergeant says that it was exercise. Helmo has had a blank space in his book ever since, and he would like to fill it. If any of the soldiers did not come back, he has two blank spaces.
 
 **The true answer is worth thirty marks to him.** Sergeant Couto was paid privately, by [[person-corin|Corin]], the port-boss at Paktala. If the party tells him so, he writes it down, closes the book and strikes out the debt. He asks nothing about how they know. Any other accurate thing he doesn't have will do as well. He is glad to learn, for instance, that two of the garrison have been fishing on the Hokong with a stolen canoe.
 
@@ -108,15 +108,15 @@ Telling him about Couto has a cost. The sergeant is fined all that he earned and
 
 Helmo is called away for as long as it takes to boil an egg. The door stays open. He has left two things on the desk, and he has never in his life left anything on a desk.
 
-**The ledger.** The page for this season is ruled in columns: date, pass, patrol, officer. Beside some of the patrols there is a dot, very small and neat, in different ink. All of the dots are in the same officer's rows. It is Renzo. There are eleven this year. If somebody turns back to last year, there are more. Nothing explains them.
+**The ledger.** The page for this season is ruled in columns: date, pass, patrol, officer. Beside some of the patrols there is a dot, very small and neat, in different ink. All of the dots are in the same officer's rows. It is Renzo. There are four this year. If somebody turns back through the last two years, there are nineteen more. Nothing explains them.
 
 **The letter.** It has the seal of the capital on it.
 
 ```read-aloud
-"To the Tribune of the Passes. The Emperor observes that Slavewatch has reported the capture of runaways in every quarter for thirty years, and has delivered eleven of them. He congratulates you on your vigilance. He now wishes to see it. You will send forty, living, with the name of the person who commands this so-called Moon Road, to arrive at the port before the ninetieth day of the year. An inspector has been chosen in case you should find this difficult. He is in good health and does not drink."
+"To the Tribune of the Passes. The Emperor observes that Slavewatch has reported the capture of runaways in every quarter for thirty years, and has delivered eleven of them. He congratulates you on your vigilance. He now wishes to see it. You will send forty, living, with the name of the person who commands this so-called Moon Road, to be at the port by the fifteenth of Greysky. An inspector has been chosen in case you should find this difficult. He is in good health and does not drink."
 ```
 
-If nobody looks, Volso will tell them much of it himself at dinner.
+The fifteenth of Greysky is day 90. If nobody looks, Volso will tell them much of this himself at dinner.
 
 Helmo comes back and looks at the desk. He moves the ledger the width of a finger, so that it is straight. "Forty," he says after a time. "I have been asking myself what I would enter them as." He won't say anything more about it, today or ever.
 
