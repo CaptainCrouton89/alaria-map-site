@@ -15,9 +15,9 @@ review:
   aiWritten: false
   action: keep
 ---
-The Kendrel are a people of the kendor, not a separate biological lineage — the settled court culture of the hidden palace-fortresses, defined by mastery of etiquette and social manipulation, not by any divergence from kendor kind. The Kendrel embody the highest ideals of Kendor society—masters of etiquette, romance, and social manipulation. Their scales shimmer with pearl-like iridescence, and they decorate themselves with cultivated coral jewelry and woven kelp garments of impossible intricacy. Every movement is a calculated dance, every word chosen for maximum impact.
+The Kendrel are the settled court people of the [[race-kendor|Kendor]], and they live in hidden palace-fortresses beneath tropical reefs. They share their blood with every other Kendor. What sets them apart is a court culture built on the things Kendor society admires most: etiquette, romance, and social manipulation. Their scales shimmer with pearl-like iridescence, and they dress in cultivated coral jewelry and intricately woven kelp garments. At court they plan how they move as carefully as what they say, because both are meant to have an effect on whoever is watching.
 
-In their hidden palace-fortresses beneath tropical reefs, the Kendrel engage in elaborate games of courtship and politics that can span decades. They view violence as beneath them, preferring to destroy enemies through social exile, romantic humiliation, or financial ruin. Many Kendrel who venture to the surface world become diplomats, matchmakers, or advisors to powerful nobles who value their supernatural understanding of social dynamics.
+Courtship and politics are played as elaborate games in the palace-fortresses, and a single game can last for decades. The Kendrel view violence as beneath them. They prefer to destroy an enemy through social exile, romantic humiliation, or financial ruin. Many Kendrel who venture to the surface world become diplomats, matchmakers, or advisors to powerful nobles, who value their supernatural understanding of social dynamics.
 
 #### Aspects
 - Master of courtly intrigue
