@@ -2,7 +2,7 @@
 id: "172"
 name: "Hardshell Mountains"
 entityType: wilderness
-blurb: "A diagonal range running through the northern Krell Lands, the Hardshell Mountains are the insectoid heartland—the most densely populated Krell territory on Ve."
+blurb: "A mountain range in the northern Krell Lands, rich in metalite and home to more Krell than anywhere else on Ve."
 coordinates: [552, 259]
 zoomLevel: 4
 tags: ["mountains", "geography", "ve", "krell"]
@@ -10,50 +10,61 @@ sources: ["all_sections_formatted/Ve.md#L1509"]
 relations:
   - { rel: spatial, kind: within, target: "211" }
 ---
-A diagonal range running through the northern Krell Lands, the Hardshell Mountains are the insectoid heartland—the most densely populated Krell territory on Ve. Multiple queens have carved their hives into these peaks, their tunnels extending miles beneath the surface.
+The Hardshell Mountains run diagonally through the northern Krell Lands, and more Krell live here than anywhere else on Ve. Several queens have carved hives into the peaks, with tunnels that extend for miles underground. The rock also holds metalite, a mineral valuable enough that expeditions keep coming in after it. Most of them don't return.
 
 ### Geography
 
-The Hardshells run roughly northeast to southwest for about eighty miles, rising from the jungle floor to peaks exceeding six thousand feet. The range gets its name from the mineral composition of its rock—dense metalite deposits give the mountains a shell-like iridescence when struck by sunlight, and the stone itself resists erosion to an unusual degree.
+The Hardshells run roughly northeast to southwest for about eighty miles, rising from the jungle floor to peaks of more than six thousand feet. Dense metalite deposits give the rock a shell-like iridescence in sunlight, which is how the range got its name. The stone is also unusually slow to erode.
 
-The terrain is rugged. Cliffs, gorges, and knife-ridge peaks make surface travel difficult even without the Krell presence. Streams cascade down from the heights, feeding Snakemarsh to the south and eventually reaching Meadow Sound.
+Cliffs, gorges, and knife-edged ridges would make travel on the surface difficult even without the Krell. Streams run down from the heights to Snakemarsh in the south and Meadow Sound in the north.
 
-### The Hives
+### The hives
 
-The Hardshells host the largest concentration of Krell hives on the continent. At least five major queens maintain territory here, their domains separated by natural barriers and the scars of ancient territorial wars.
+At least five major queens hold territory in the Hardshells, the largest concentration of hives on the continent. Natural barriers separate their domains, along with ground still scarred by old wars between them.
 
-**The Mother of Shells** — The largest hive occupies the central Hardshells, ruled by a queen whose soldiers are distinguished by unusually thick carapaces. This hive alone is estimated at over two hundred thousand individuals. The Mother has held her territory for at least three human generations.
+#### The Mother of Shells
 
-**The Burrower** — A queen whose hive specializes in tunneling. Her workers have excavated an underground network that extends well beyond the mountains, possibly reaching as far as the Suki Hills. Yuki's burner teams have collapsed dozens of her tunnels over the years.
+The largest hive occupies the central Hardshells and has an estimated population of more than two hundred thousand. Its soldiers can be recognized by their unusually thick carapaces. The same queen has held this territory for at least three human generations.
 
-**The Clutch Sisters** — An unusual arrangement where three smaller queens maintain cooperative territories in the southern Hardshells. Whether this represents a genuine alliance or simply queens too weak to destroy each other remains unclear.
+#### The Burrower
 
-### The Hive Wars
+This queen's hive specializes in tunneling. Her workers have dug a network that extends well beyond the mountains and may reach as far as the Suki Hills, where the city of Yuki guards the border. Yuki's burner teams, who clear Krell tunnels with fire, have collapsed dozens of hers over the years.
 
-Krell queens compete for territory, resources, and genetic supremacy. When conflict erupts between hives, the battles can devastate entire valleys. Millions of Krell have died in these wars over the centuries—their chitin fields littering the mountain slopes, slowly being reclaimed by jungle growth.
+#### The Clutch Sisters
 
-These internal conflicts are the main reason the Krell haven't swept westward. The queens spend more energy fighting each other than expanding. Yuki's strategists actively monitor hive politics, hoping to identify patterns that might predict when a queen will turn her attention outward.
+Three smaller queens hold neighboring territories in the southern Hardshells and cooperate, which is unusual among the Krell. Outsiders can't tell whether they are true allies or are each too weak to destroy the others.
 
-### What Remains
+### The hive wars
 
-Before the Consumption, the Hardshells were home to mining communities, trading posts, and at least one small kingdom. These settlements were among the first to fall when the Krell arrived. Their ruins dot the mountains—empty towns, collapsed mine entrances, the occasional fortress still visible on defensible peaks.
+Krell queens fight each other for territory, for resources, and to make their own bloodline the dominant one. A war between two hives can devastate entire valleys. Millions of Krell have died this way over the centuries, and fields of their empty chitin litter the slopes until the jungle grows over them.
 
-The Krell ignore these structures. They have no use for buildings designed for creatures with different body plans. The ruins stand as they fell, preserved by the dry mountain air, occasionally explored by treasure hunters willing to risk the hive territories.
+These wars are the main reason the Krell haven't swept west, because the queens spend more of their strength on each other than on expanding. Yuki's strategists follow the rivalries closely. They hope to find a pattern that will warn them when a queen is about to turn her attention outward.
 
-**Irongate** — The largest pre-Krell settlement, once a mining center controlling access to the metalite deposits. Its walls still stand on a mountain saddle, its gates still closed. No one has entered in over two centuries.
+### The ruins
 
-### The Metalite
+Before the Consumption, the Krell conquest of this country, the Hardshells held mining communities, trading posts, and at least one small kingdom. They were among the first places to fall. Empty towns and collapsed mine entrances remain throughout the mountains, and a few fortresses are still visible on the more defensible peaks.
 
-The Hardshells contain rich deposits of metalite—a mineral prized for its resonance properties. Metalite alloys hold enchantments longer and more stably than standard metals, making them valuable for magical item construction.
+The Krell ignore the ruins, which were built for creatures with different bodies and are no use to them. The dry mountain air has preserved the buildings much as they were when they fell. Treasure hunters occasionally risk the hive territories to explore them.
 
-The Krell don't mine metalite. They don't use metal at all. But they've incorporated the substance into their hives regardless—metalite threads through many tunnel walls, and some soldiers have carapaces with a distinctive metallic sheen. Whether they're absorbing the mineral incidentally or deliberately remains debated.
+#### Irongate
 
-Regardless, Hardshell metalite commands extraordinary prices. A single pound is worth more than most laborers earn in a year. This has driven countless expeditions into the mountains, most of which don't return.
+Irongate was the largest settlement in the mountains before the Krell came, a mining center that controlled access to the metalite deposits. It sits on a saddle between peaks. Its walls still stand and its gates are still closed, and no one has entered in over two centuries.
+
+### Metalite
+
+Metalite is prized for its resonance. Alloys made with it hold enchantments longer and more stably than ordinary metals do, so the makers of magical items pay extraordinary prices for it. A single pound of Hardshell metalite is worth more than most laborers earn in a year.
+
+The Krell don't mine metalite or use metal of any kind, but the mineral has ended up in their hives. It threads through many of the tunnel walls, and some soldiers have carapaces with a metallic sheen. No outsider has learned whether the Krell absorb it by accident or on purpose.
 
 ### Approaching the Hardshells
 
-The Shell Road from the Suki Hills provides the most direct approach, following a river valley into the range's western foothills. This route passes close to the Burrower's territory—travelers must watch for tunnel entrances and scout patrols.
+The Shell Road is the most direct approach. It leaves the Suki Hills and follows a river valley into the range's western foothills, passing close to the Burrower's territory, so travelers have to watch for tunnel entrances and scout patrols.
 
-An alternate approach from the south passes through Snakemarsh, avoiding the densest hive concentrations but adding days of travel through difficult wetlands. Most expeditions choose the faster, more dangerous route.
+A second route comes from the south through Snakemarsh. It avoids the densest concentrations of hives but adds days of difficult travel through the wetland. Most expeditions choose the Shell Road, which is faster and more dangerous.
 
-The eastern approaches are rarely used. The terrain is worse, the hives more active, and there's no clear path back to friendly territory if things go wrong.
+The eastern approaches are rarely used. The terrain is worse there and the hives are more active, and a party that gets into trouble has no clear way back to friendly territory.
+
+<!-- author-notes -->
+- Streams: the page used to say they feed Snakemarsh to the south "and eventually" reach Meadow Sound. The map puts Meadow Sound north of the range and Snakemarsh south of it, so the page now has streams running to each.
+- The wars between the hives were called "ancient." The Krell Lands page dates the Krell's arrival to around 3100 SD, under three centuries ago, so they are now "old."
+- No answer is recorded yet for what is behind Irongate's closed gates, or whether the Krell take in metalite on purpose.

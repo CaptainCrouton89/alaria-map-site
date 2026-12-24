@@ -17,48 +17,48 @@ review:
   action: keep
   notes: "Detailed and specific — river names, navigation notes, Neka gnome villages, cultural flavor. Geo content matches map (SW Urok rivers, Nekanzi Jungle NE peninsula, Firespine leyline). No obvious fabrications."
 ---
-A large island in the Greenwater Isles.
+Urok is a large island in the Greenwater Isles. The Neka gnomes hold the jungle on its northeastern peninsula, and the theocracy of Xoth dominates the southeast. SW Urok, the southwestern part of the island, is divided among independent city-states and villages.
 
-### The Rivers of SW Urok
+### The rivers of SW Urok
 
-SW Urok is defined by its waterways. The mountains catch rain; the rivers carry it to the sea; and along those rivers, civilization clusters.
+Rain falls on the Tethryn and Pearly mountains and runs down to the sea in a dozen named rivers. Most settlements in SW Urok stand along them.
 
-#### Northern Rivers
+#### Northern rivers
 
-**Pteyalune River**: Flows north from the Tethryn Mountains toward Deadwater Bay. Cold, clear water that grows increasingly lifeless as it approaches that cursed shore. Fish swim the upper reaches; the lower river is sterile. Locals believe the Pteyalune once flowed warm and full of life before "something happened" to the bay. Now it carries that death upstream, a little further each generation.
+The Pteyalune River flows north from the Tethryn Mountains to Deadwater Bay, where nothing lives. Its water is clear and cold. Fish swim in the upper reaches, but the lower river is sterile, and the lifeless stretch creeps a little further upstream with each generation. People along the river believe it ran warm and full of fish until something happened to the bay.
 
-**Freolian River**: The main water-road from Xi Chin's region southeast toward the interior. Named for the Freolian family, merchant-explorers who first mapped its navigable stretches. Good fishing, moderate current, lined with trading posts. If you're traveling from the Tethryn Mountains to the southern city-states by water, you start on the Freolian.
+The Freolian River is the main water route from the country around Xi Chin southeast into the interior. Travelers going by boat from the Tethryn Mountains to the southern city-states start here. The current is moderate, the fishing is good, and trading posts line the banks. It is named for the Freolian family, merchant-explorers who first mapped the stretches a boat can use.
 
-**Myestrones**: Less a river than a network—"hundred streams" in an old trade tongue. The Myestrones drain the Pearly Mountains' northern faces, dozens of creeks and brooks converging into tributaries that eventually feed the Freolian. Locals navigate by knowing which stream leads where; outsiders get lost within hours.
+The Myestrones are a network of dozens of creeks and brooks that drain the northern faces of the Pearly Mountains. The name means "hundred streams" in an old trade tongue. The streams join into tributaries that eventually feed the Freolian. Locals find their way by knowing where each stream leads, and outsiders get lost within hours.
 
-#### Western Rivers
+#### Western rivers
 
-**Vyandrik River**: The major western artery, flowing from the Pearly Mountains into Phiona Bay. Wide, slow, navigable for much of its length. Fishing villages cluster at its mouth, and shallow-draft boats can travel surprisingly far inland—nearly to the mountain foothills in the wet season.
+The Vyandrik River is the largest river in the west. It runs wide and slow from the Pearly Mountains to Phiona Bay, with fishing villages clustered at its mouth. Boats can use much of its length, and in the wet season a shallow-draft boat can get nearly to the foothills.
 
-**Prelapon River**: Joins the Vyandrik from the south, draining the Pearly Mountains' western slopes. Faster current, prone to dramatic seasonal flooding. The name means something like "after the washing"—supposedly named for a legendary flood that "washed away the old and left behind the new." The Prelapon's floods are destructive but fertilizing; the river-valley farms produce the best yields in SW Urok.
+The Prelapon River drains the western slopes of the Pearly Mountains and joins the Vyandrik from the south. It runs faster than the Vyandrik and floods badly in season. The floods are destructive, but they also leave the soil fertile, and the farms in this valley have the best yields in SW Urok. The name means roughly "after the washing." Local legend traces it to a great flood that "washed away the old and left behind the new."
 
-**Expation River**: Flows down the western coast into Phiona Bay from the north. Local legend claims the name is a corruption of "Expatriate's River"—named by exiles from some forgotten conflict who settled its banks rather than return home. The exiles are long gone, absorbed into the fishing villages, but the name persists.
+The Expation River flows down the western coast and enters Phiona Bay from the north. Villagers there say the name is a corruption of "Expatriate's River," after exiles from a forgotten conflict who settled on the banks because they would not go home. The exiles were absorbed into the fishing villages long ago.
 
-#### Central Rivers
+#### Central rivers
 
-**Thyogres River**: The great central artery of SW Urok. The Thyogres rises in the highlands between the Tethryn and Pearly ranges, flows south through the mountain pass, skirts the eastern edge of Tyberoskos, and eventually reaches the sea near South Reach. It's the primary trade route through the interior—wide, deep, and slow enough for heavy cargo vessels. Control of Thyogres River traffic has been fought over for centuries; currently, no single power dominates, and tolls are collected by whoever holds the nearest bank.
+The Thyogres River is the main trade route through the interior, wide, deep and slow enough for heavy cargo vessels. It rises in the highlands between the Tethryn and Pearly ranges and flows south through the mountain pass. From there it skirts the eastern edge of the Tyberoskos forest and reaches the sea near South Reach. Rival powers have fought over its traffic for centuries. None of them controls it now, so whoever holds the nearest bank collects the toll.
 
-**Suverain River**: Flows southward through western Tyberoskos, parallel to the Thyogres but smaller and wilder. The name suggests "sovereign"—perhaps once a boundary between territories now forgotten. The Suverain disappears underground in several places, a product of Tyberoskos's limestone geology, making it unreliable for navigation.
+The Suverain River runs south through western Tyberoskos, parallel to the Thyogres but smaller and wilder. It drops underground in several places because Tyberoskos sits on limestone, so boats cannot rely on it. The name resembles "sovereign," and the river may once have marked a border between territories that no longer exist.
 
-#### Southern Rivers
+#### Southern rivers
 
-**Peonie River**: Flows past Wisgarrd toward the coast, clear water over a rocky bed, famous for the flowering plants that grow thick along its banks. The peonies bloom in late spring, carpeting the riverbanks in pink and white. Wisgarrd's jewelers have drawn inspiration from the flowers for centuries—peonie motifs appear in their oldest and most traditional designs.
+The Peonie River flows past the city-state of Wisgarrd toward the coast, clear water over a rocky bed. It is named for the peonies that grow thickly along it and cover the banks in pink and white in late spring. Wisgarrd's jewelers have copied the flowers for centuries, and peonies appear in their oldest and most traditional designs.
 
-**Maun River**: The river that gives Maun its name—or perhaps Maun gave the river its name; scholars argue. Either way, the city straddles it, connected by bridges of increasing architectural ambition as you move from the outskirts toward the School. The Maun is shallow enough to ford in places but deep enough for small boats, making the city a natural crossroads.
+The Maun River runs through the city-state of Maun and shares its name. Nobody there can say whether the city or the river had the name first. The river is shallow enough to ford in places and deep enough elsewhere for small boats, which makes the city a natural crossroads. Bridges connect the two banks, and their architecture grows more ambitious from the outskirts toward the School of Music and Theater.
 
-**Mneri River**: Southwest of Maun, reaching the sea at Threshold. Smaller and wilder than its neighbors, with rapids in its upper reaches that make navigation difficult. The name is old, its meaning forgotten—possibly derived from a language that predates the current inhabitants.
+The Mneri River lies southwest of Maun and reaches the sea at the harbor town of Threshold. It is smaller and wilder than its neighbors, and rapids make the upper reaches difficult for boats. Its name is old and its meaning is forgotten. It may come from a language older than the peoples who live there now.
 
-#### Eastern River
+#### Eastern river
 
-**Siddaneas River**: Flows along the eastern edge of SW Urok, marking the approximate boundary with Xoth territory. The river is less a border than a convenient reference point—Xoth's influence extends somewhat west of it, and independent settlements exist somewhat east. But when locals say "across the Siddaneas," they mean "in Xoth's sphere," and they lower their voices when they say it.
+The Siddaneas River flows along the eastern edge of SW Urok and is the approximate boundary with Xoth. Xoth's influence extends somewhat west of the river, and some independent settlements lie east of it. When locals say "across the Siddaneas," they mean "in Xoth's sphere," and they lower their voices to say it.
 
 ### Nekanzi Jungle
 
-The northeastern peninsula of Urok, dominated by dense rainforest split by the Firespine—a surface breach of the Yolus fire leyline. Home to the Neka gnomes, a confederacy of five villages (Tyunigogo, Hyhi, Kanamazi, Yanayazi, and Sygozoki) who have built their culture around negotiating with the fire spirits that emerge from the leyline. The Neka are territorial but trade through Tyunigogo with outsiders, offering fire-resistant materials and distinctive flame-touched metalwork from Sygozoki's spirit-powered forges.
+Dense rainforest covers the northeastern peninsula of Urok. It is split by the Firespine, a fissure where the Yolus fire leyline breaks the surface and fire spirits emerge. The Neka gnomes live here in a confederacy of five villages: Tyunigogo, Hyhi, Kanamazi, Yanayazi and Sygozoki. Much of their culture is built around negotiating with the spirits.
 
-See the full entry in Nekanzi Jungle for details on the villages, the Firespine, and Neka society.
+The Neka guard their territory and trade with outsiders only through Tyunigogo. They sell fire-resistant materials and flame-touched metalwork from Sygozoki, where spirits power the forges. The Nekanzi Jungle entry covers the villages, the Firespine and Neka society in detail.
