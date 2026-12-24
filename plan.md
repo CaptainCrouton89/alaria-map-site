@@ -1,0 +1,17 @@
+- duyon, 45w: stream from the Desendrum Mountains to the Unsan; Ridge Clans winter their flocks beside it when snow closes the passes
+- toredsten, 50w: joins the Mesuska at Wormresten; the outer bank of its big bend is soft clay that falls in every spring
+- unsan, 150w: course and towns in order; where a boat has to be carried (beaver dam at Haexoe, stepping stones at Riuwe)
+- meseuska-river (painted Mesuska), 65w: boats stop at the stream from the Springs of Vyowehr and wait for a Lacirean guide
+- wormresten, 45w: western arm of Ryunimir; black soil, big earthworms, badgers
+- ryunimir, 140w: any old tree may be a person; what that means for fire, timber and farmland
+- tolkarsus-lake, 50w: Griebi messengers from Rogifor get into the water here and leave their wet blankets for the next one
+- sov-vyowehi, 55w: outflow of the southern spring pools; false healing water is bottled from it
+- pebble-lakes, 45w: five shallow lakes that freeze to the bottom, so no fish; geese in autumn
+- blisterpool-lake, 50w: a gravel bar in it is the one place in Deadwalk where a party can lie down at night
+- elerei-lake (painted Elerei Lakes), 50w: about two dozen small lakes, flat boats carried from one to the next
+- blister-creek, 50w: deep in spring, ankle-deep by late summer, so people cross Deadwalk early in the year
+- shydos, 45w: wild bees; beeswax for the candles of Lacire
+- cykavikus-lake, 150w: rivers in and out; Griebi hag queen on the bottom; how the Zirindoleth crews fish above her
+- dur, 45w: the river drops its mud here; shallow except for one channel
+- symonair, 60w: the end of the lake above the dragon's caverns; boats from Phyndarr Sound turn back at posts below it
+- forest-of-archus, 50w: big feral boar descended from Shazuihni mounts lost in raids
