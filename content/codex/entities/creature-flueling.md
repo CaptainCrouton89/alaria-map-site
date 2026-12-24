@@ -2,12 +2,12 @@
 id: "creature-flueling"
 name: "Flueling"
 entityType: creature
-blurb: "A ceiling ooze in Wastes flues that waits where crews lean on stone, then drops from the upside-down sky with no warning."
+blurb: "An ooze that coats the walls and ceilings of flues in the Wastes and drops on anyone who leans on the stone."
 tags: ["creature", "ooze", "wastes", "underground"]
 weight: footnote
 atmosphere: dangerous
 relations:
-  - { rel: cosmology, kind: inhabits, target: "region-the-wastes", note: "the Wastes’ inverted gravity keeps its drips and pools pressed against the underside rock where travelers pass by handhold" }
+  - { rel: cosmology, kind: inhabits, target: "region-the-wastes", note: "coats the walls and ceilings of the flues where travelers shelter from the tornadoes" }
 role: lurker
 statblocks:
   - { id: flueling-dnd5e, system: dnd5e, label: "Standard", cr: 1 }
@@ -15,9 +15,9 @@ review:
   aiWritten: false
   action: keep
 ---
-A flueling is not a beast in the old sense of the word. It is an upside-down sheet of old heat and mineral film that clings to the undersides of Wastes flues and waits for a body to press toward it. Inversion is the first thing crews forget on the slab, and the flueling waits for that forgotten fact: a rider who reaches for a wall instead of a handhold is already choosing the wrong side of the rock.
+A flueling is an ooze, a thin sheet of heat-soaked mineral film that coats the walls and ceilings of flues in the Wastes. A flue is a narrow shaft or tunnel where hot air once vented through the rock, and crews use them to get out of the tornado. The flueling waits there for a body to press toward it. A traveler who puts a hand out to steady themselves, without looking at the wall first, has already touched it.
 
-It drips when something is attached to it. A miner leaning hard on seam-railing, a runner bracing in a torch-lit shaft, a scavenger trying to sleep while clipped to a wire, all present the same thing the flueling wants — contact. The ooze hangs up by its own gravity, gathers as a smooth glob in every crack, then drops a hard strand of itself onto flesh and straps as though the person were a knot to be weighted. If a crew crosses the same wall three minutes apart, the flueling can mark each run by changing its contact points and catch the last one first.
+It moves when something touches the rock near it. A miner leaning hard on a rail, a runner bracing in a torch-lit shaft, and a scavenger trying to sleep while clipped to a wire all give the flueling what it wants, which is contact. The ooze gathers into a smooth glob in the cracks overhead, then drops a heavy strand of itself onto flesh and straps and pulls. If a crew crosses the same wall three minutes apart, the flueling can mark each run by changing its contact points and catch the last one first.
 
 That does not make it a cave oozing like a Seamslake. A Seamslake lives in a hairline seam where water and pressure keep it thin and low and still; the flueling lives in dry flues where the rock face itself is the hunting line. It is not a Slakeskin either, because a Slakeskin only exists long enough to drag a climber into a drop, while the flueling turns the wall itself into an ambush and does not leave anything but a slick patch where it fed.
 
@@ -30,14 +30,16 @@ That does not make it a cave oozing like a Seamslake. A Seamslake lives in a hai
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS — The flueling is a footnote-weight CR1 lurker ooze rooted in the slab-underside flue network. It has no social drive, no reason to leave the Wastes surface, and no long-range mobility. It exists where inverted gravity and exposed anchor seams give it the right edge over leaning crews.
+WHAT IT IS — The flueling is a footnote-weight CR1 lurker ooze rooted in the flues of the Wastes. It has no social drive, no reason to leave the Wastes, and no long-range mobility. It lives where crews lean on the rock.
 
-CANON COHERENCE — The region is Wastes: inverted gravity, burning rivers, and storm-scoured terrain where crews travel by fixed rails and hanging lines. The creature’s edge is the gravity inversion from part A (everything drifts toward the rock), not a new law or new biome. The Wastes also have tornadic currents, but this is a wall-hunter, not a storm drifter, so its presence is tied specifically to the under-structure and not a new weather niche.
+CANON COHERENCE — The region is the Wastes: burning rivers and storm-scoured terrain where crews shelter in flues and travel by fixed rails. Weight there pulls toward Emphathum, so the ooze hangs on walls and ceilings and drops onto people on the floor.
 
-DEDUPE — Not Seamslake (seam-based, cave-floor concealment). Not Slakeskin (clings a wet face and grabs handholds when climbing). The flueling’s threat is ceiling inversion plus contact catch, and it feeds where crews brace to the underside.
+DEDUPE — Not Seamslake (seam-based, cave-floor concealment). Not Slakeskin (clings a wet face and grabs handholds when climbing). The flueling's threat is that it drops from above when someone touches the wall.
 
 FOOD-WEB CLARITY — It is prey for the same crews hunting Wracklimb refuse and for crews that later move near Sumpgrip and Seepcurd zones; it is one of several carcass and wall predators in the Wastes but does not consume the same niche because it only lands on contact, not on track or current.
 
 EDGES — One clean edge was chosen per requirement: cosmology/inhabits → region-the-wastes. This is the true spatial anchor and the only required relation. Reverse relation is not authored.
 
 No banned death-residue section is used on this footnote creature. There is no lore-valuable carcass detail; the danger is immediate encounter loss and route corruption.
+
+FACT CHANGED. The page used to rest on inverted gravity. The flueling is now an ordinary wall and ceiling ooze.

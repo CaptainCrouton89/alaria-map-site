@@ -15,8 +15,8 @@ senses: { darkvision: 60, passivePerception: 10 }
 languages: ["—"]
 cr: 0.25
 traits:
-  - name: "Underside Cling"
-    text: "The crustgnaw moves across walls, ceilings, and the inverted reaches of the slab's underside as easily as level ground, ignoring the uneven pull and needing no check to keep its grip."
+  - name: "Rock Cling"
+    text: "The crustgnaw moves across walls and ceilings as easily as level ground, needing no check to keep its grip, and has advantage on saving throws against being moved by wind."
   - name: "Crust-Grazer"
     text: "The crustgnaw can rasp away the mineral crust it feeds on, clearing a 5-foot track of bare stone in a minute. It takes no notice of anything that is not crust, food, or the thing about to eat it."
 actions:

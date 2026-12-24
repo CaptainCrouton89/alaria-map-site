@@ -10,13 +10,13 @@ role: brute
 statblocks:
   - { id: hangslick-dnd5e-standard, system: dnd5e, label: "Standard", cr: 8 }
 relations:
-  - { rel: cosmology, kind: attunedTo, target: "magic-sky-stone", note: "it feeds on the buoyant sky-stone of the slab's lower crust, and shares its substance's upward pull — it drips toward the rock, not away from it" }
-  - { rel: culture, kind: originatedIn, target: "3368", note: "endemic to the clung undersides of the Floating Islands of Aleve Akribus, where the sky-trade moors hardest and the anchor-stone is richest" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-sky-stone", note: "it feeds on the buoyant sky-stone in the undersides of floating islands, and its own body has the same upward pull" }
+  - { rel: culture, kind: originatedIn, target: "3368", note: "endemic to the undersides of the Floating Islands of Aleve Akribus, where the sky-trade moors hardest and the anchor-stone is richest" }
 review:
   aiWritten: false
   action: keep
 ---
-A Hangslick is an ooze that eats the rock sky-ships moor to. It feeds on sky-stone, the iridescent, buoyant rock of the slab's lower crust, and its body is made of the same material. Sky-stone pulls up toward the underside, so a Hangslick drips upward. It clings to the underbelly as a thin skin and seeps up into the seams and pockets of the crust, slowly dissolving the stone wherever it gathers. The ships moored a few feet below hang from clamps set in that stone.
+A Hangslick is an ooze that eats the rock sky-ships moor to. It feeds on sky-stone, the iridescent, buoyant rock of the astral islands' lower crust, and its body is made of the same material. Sky-stone pulls upward, so a Hangslick drips upward. It clings to the underside of a floating island as a thin skin and seeps up into the seams and pockets of the crust, slowly dissolving the stone wherever it gathers. The ships moored a few feet below hang from clamps set in that stone.
 
 ### What it eats
 
@@ -47,7 +47,7 @@ Salvagers who do not know the signs cut these lumps out of the seams and sell th
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS / CANON. The CR8 ooze brute of the slab-underside batch, filling the EMPTY ooze niche (method §3: ZERO oozes existed before this effort; each must differ in feeding + residue, not colour). The spark — "an encrusting ooze that hangs from the underside and DRIPS UPWARD (buoyant), dissolving the sky-stone anchor-points sky-ships clamp to; it eats the moorings, not the ships" — is delivered straight, with the buoyancy grounded in its substance: it is MADE of sky-stone and so shares sky-stone's upward pull (magic-sky-stone.md: stones broken off the lower crust of the Astral Plane, the buoyant matter of the slab). The live lever is a trade-route closer of a new kind: not a predator that eats ships (sunkite already does the visible version) but a thing that silently makes every mooring on a shelf a lie. Consistent with plane-astral-plane / sunkite canon: ships moor by clamping to dense lower-crust sky-stone; losing the anchor drops the hull.
+WHAT IT IS / CANON. The CR8 ooze brute of the slab-underside batch, filling the EMPTY ooze niche (method §3: ZERO oozes existed before this effort; each must differ in feeding + residue, not colour). The spark — "an encrusting ooze that hangs from the underside and DRIPS UPWARD (buoyant), dissolving the sky-stone anchor-points sky-ships clamp to; it eats the moorings, not the ships" — is delivered straight, with the buoyancy grounded in its substance: it is MADE of sky-stone and so shares sky-stone's upward pull (magic-sky-stone.md: stones broken off the lower crust of the Astral Plane, the buoyant matter of the astral islands). The live lever is a trade-route closer of a new kind: not a predator that eats ships (sunkite already does the visible version) but a thing that silently makes every mooring on a shelf a lie. Consistent with plane-astral-plane / sunkite canon: ships moor by clamping to dense lower-crust sky-stone; losing the anchor drops the hull.
 
 THE RESIDUE SECTION (this is the ONE residue section in my batch of 5, and it earns the test: findable + mechanically distinct + a live GM lever). "What a killed one leaves" = the false anchor-stone: the slick's banked half-dissolved sky-stone sets into a lump that looks like prime dense stock, rings near-right, holds in calm weather, and fails under load. Salvagers sell it as anchor-stock; it drops ships down the line. This is NOT the bound-family litany and NOT a death-cosmology remnant (an ooze has no strand) — it is an ecological/economic residue with a body count and a faction (chandlers who can read the flawed grain vs salvagers who can't). The contrast is drawn against ONE thing only — "good anchor-stone" — not a recited neighbour-list. Resolution beat: the residue is a lever, not one of the four banned beats; no "killing is futile" / disgorge / rescue-clock / corpse-seeds framing.
 
@@ -62,3 +62,5 @@ EDGES (two; one-direction, reverse computes):
 NAME: "Hangslick" — hang (it clings to the underside, weeping upward) + slick (a film/sheet of ooze). Compound head -slick, FRESH (0 corpus uses), ledger-appended; grep-clean (hangslick = 0; Ichorlick is -lick, distinct). Not a reserved/at-2 head.
 
 ROLE/STAT: role brute (high HP/CON ablative ooze, corrodes stone and gear, Split). CR8, PB+3, Large ooze. SRD analog: black pudding / ochre jelly scaled to CR8 and reflavored from acid-everything to a sky-stone-specific dissolver that climbs the underside. Statlint --strict computed by hand, target ok:true / 0 warnings.
+
+FACT CHANGED. Sky-stone was said to come from the lower crust of the slab. It comes from the lower crust of the Astral Plane's islands (magic-sky-stone). The Hangslick lives under floating islands in the sky, where weight is ordinary and sky-stone pulls up.

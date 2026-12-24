@@ -25,17 +25,17 @@ cr: 5
 traits:
   - name: "Phalanx Drill"
     text: "The tithewarden has advantage on melee attack rolls against a creature if at least one of the tithewarden's allies is within 5 feet of that creature and the ally isn't incapacitated."
-  - name: "Warden's Mark"
-    text: "The tithewarden automatically senses any creature that has been condemned to a brazier, and any creature that is bleeding or below half its hit points, within 120 feet — even through stone. It can't be surprised by such a creature."
+  - name: "Senses the Condemned"
+    text: "The tithewarden senses any creature within 120 feet that has been condemned to a brazier, is bleeding, or is below half its hit points, even through stone. Such a creature can't surprise it."
   - name: "Lightless Sight"
     text: "The tithewarden's darkvision sees normally through magical darkness."
 actions:
   - name: "Multiattack"
     text: "The tithewarden makes two attacks with its barbed goad."
   - name: "Barbed Goad"
-    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) piercing damage plus 3 (1d6) fire damage. If the target is a creature, the tithewarden can drive it 5 feet in a direction of the tithewarden's choice."
-  - name: "Frightful Writ (Recharge 5–6)"
-    text: "The tithewarden announces a creature's debt to the labyrinth in a voice felt in the chest. Each creature of the tithewarden's choice within 30 feet that can hear or sense it must succeed on a DC 13 Wisdom saving throw or be frightened of the tithewarden for 1 minute. While frightened this way, a creature must move toward the nearest sacrificial brazier on its turn if it can. A frightened creature can repeat the save at the end of each of its turns, ending the effect on a success."
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 12 (2d8 + 3) piercing damage plus 3 (1d6) fire damage. If the target is a creature, the tithewarden can drive it 5 feet in a direction of the tithewarden's choice. When it is moving a captive along, it uses the shaft instead, which drives the target 5 feet and deals no damage."
+  - name: "Sentence (Recharge 5–6)"
+    text: "The tithewarden tells the people in front of it, in a voice they feel in their chests, that they are going to burn. Each creature of its choice within 30 feet that can hear it must succeed on a DC 13 Wisdom saving throw or be frightened of the tithewarden for 1 minute. While frightened this way, a creature must move toward the nearest sacrificial brazier on its turn if it can. It repeats the save at the end of each of its turns, ending the effect on a success."
 reactions:
   - name: "Hooked Reach"
     text: "When a creature within 10 feet of the tithewarden moves out of its reach, the tithewarden makes one Barbed Goad attack against it."

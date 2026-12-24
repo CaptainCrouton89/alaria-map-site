@@ -2,7 +2,7 @@
 id: "creature-tithewarden"
 name: "Tithewarden"
 entityType: creature
-blurb: "A lesser demon of Phlethageros, a rank of Volganor's host that patrols the megadungeon to herd the condemned to the braziers, keeping the blood-tithe flowing."
+blurb: "A demon shut inside Zylogmus since the labyrinth was sealed. It drives people to the braziers, because it wants the burnings to go on."
 tags: ["creature", "demon", "phlethageros", "zylogmus", "soldier"]
 weight: standard
 atmosphere: cursed
@@ -10,44 +10,48 @@ role: soldier
 statblocks:
   - { id: tithewarden-dnd5e-standard, system: dnd5e, label: "Standard", cr: 5 }
 relations:
-  - { rel: cosmology, kind: inhabits, target: "plane-phlethageros", note: "native rank-and-file of the demon host under the Stalactites of Geth; patrols the under-galleries on Volganor's writ" }
+  - { rel: cosmology, kind: inhabits, target: "plane-phlethageros", note: "a demon of the Stalactites of Geth, trapped in the labyrinth when the way in was closed" }
 review:
   aiWritten: false
   action: keep
 ---
-A tithewarden is a lesser demon of Phlethageros, one rank of the great host that serves Volganor beneath the Stalactites of Geth, and its work is to keep the labyrinth's blood-tithe flowing to the fire. The Stalactites promised demons by the thousand, flying down their lava-shedding length to hunt anything that moves below, and the tithewarden is the foot of that host — a patroller set to a duty, drilled to it, and very hard to talk out of it. It walks the under-galleries of Zylogmus on a circuit, and what it is circuiting for is the tithe: the condemned, the weak, the ones a sector has already given over to the dungeon, moved to a brazier and burned so that a square of the labyrinth might be spared its monthly death.
+Four soldiers with folded wings come down a gallery in Zylogmus Eternus, walking in step. They are a head taller than a man, with hides like cooled slag, and they carry barbed goads longer than they are. An old man is limping along in front of them. When he slows down, the nearest one pushes him along with the shaft of its goad. There is a brazier at the end of the gallery, and he can already see the light of it.
 
-### What it is
-A demon built like a soldier and ranked like one. It stands a head taller than a man, plated in a hide that has the dull sheen of cooled slag, and it carries a barbed goad longer than itself, a reach-weapon for driving things that do not want to be driven. Wings fold along its back, more for the long drop down from the Stalactites than for any grace in the air. It does not bluster and it does not toy. A tithewarden that has marked you simply begins, with the patience of a thing that has done this for an age, to put you where it needs you, and it can feel the tithe-marked and the bleeding through a hundred feet of stone, so there is no sector of its circuit where ducking out of sight is enough.
+They are tithewardens, demons from the host of [[creature-volganor|Volganor]], the King of Demons. The rest of that host lives in the Stalactites of Geth, on the far side of the Meat Grinder, the ceiling of gears and blades that nothing gets through. The tithewardens were already inside the labyrinth when it was sealed, and they have been shut in ever since. No more can come, because the rest of the host has never found the few cracks in the slab that lead round the Meat Grinder, and the smugglers who use them take care not to be followed. When one is killed, there is one fewer for good.
 
-### The circuit
-The tithewardens patrol in rank, and where two or three share a stretch they fight as a drilled line, herding with the goad rather than killing outright, because a body driven to the brazier on its own feet pays the tithe more cleanly than one carried. They sweep the galleries between curfews, when the shadows of the dead have gone back to wherever the dead go by day and the living are out and moving. A creature the warden judges owed to the fire it does not kill. It frightens, and it drives, and it walks the thing toward the nearest brazier on a writ no court issued and no appeal will lift. Only a creature that fights, or a creature that has nothing the labyrinth wants, does a tithewarden simply cut down where it stands.
+### What they want
 
-### The bargain no one admits to
-The rule in Zylogmus is that the demons are the enemy, and mostly the rule holds. The tithewardens kill, and herd the helpless to a death by fire, and answer to a King of Demons who would see the whole labyrinth rendered down to tithe. But the braziers are also the only thing standing between a grid-square and the painless, unstoppable death that takes one sleeper a month from every square left unfed, and a brazier kept burning by a tithewarden's herding is a brazier that spares the square. So some sectors have stopped fighting the wardens and started feeding them, walking their own condemned out to meet the patrol on a schedule the warden comes to expect, buying the grid's mercy with the labyrinth's cruelty. It is not an alliance and the wardens do not regard it as one. It is a demon doing exactly what it would do anyway, and a frightened people arranging their dead to suit it, and pretending the arrangement is theirs.
+Every month the grid kills one sleeper in each square of the labyrinth, painlessly. If someone is burned alive in a brazier, the square is spared that month. The same number of people die either way. The tithewardens prefer the burnings, because burning hurts, and because it makes people choose which of their neighbors will die.
+
+So they keep the burnings going. They take people who have been condemned and have run away. If a settlement has nobody condemned, they take whoever is weakest. They don't care whether a square is spared, and they have never explained themselves to anyone who asked.
+
+### The patrol
+
+Tithewardens walk the same circuits for years at a time. They go out by day, when people are about, and they fight in a line and cover each other. They try not to kill anyone they can drive to a brazier on foot. They will kill a person who fights back.
+
+One can sense a condemned person or a bleeding one from more than a hundred feet away, through solid stone. Hiding in the next room is no use. Distance is, because a patrol seldom leaves its circuit for long.
+
+### Settlements that help them
+
+Everyone in the labyrinth will say that the demons are the enemy. Even so, some settlements have an arrangement with a patrol. They bring out their condemned on an agreed day, and the tithewardens burn them and leave everyone else alone. The settlement gets its square spared, and its own people don't have to do the pushing.
+
+The human officials who arrange burnings are called wardens too, and they dislike the comparison. The demons had the name first.
 
 ### Hooks
-*The brazier that went cold.* A sector that fed its tithewarden patrol for a generation has lost it — killed by rivals, or recalled, no one is sure — and now the braziers along that stretch are guttering for want of a hand to keep them fed, and the monthly death has come back to squares that had forgotten it. The holders want the patrol restored or a new one drawn down from the Stalactites, and there are factions who would pay as much to keep it gone, since whoever controls a sector's tithe controls who lives to the next moon.
 
-*The short tithe.* A sector's condemned have run out — a bad season, a drained sacrificial pool — and the tithewardens have noticed the rhythm break. The patrol that was content to be fed is now taking the tithe where it finds it, off the keepers themselves, and the holders are quietly hiring outsiders to be numbers, to bring numbers, or to break the patrol before it works through the people who used to command it. Whoever takes the work learns how the feeding was timed, which is worth more to that sector's rivals than the pay.
+*The patrol that didn't come.* A settlement has handed its condemned to the same three tithewardens for a generation. This month the patrol didn't come on its day. Somebody killed all three, and there won't be any others. Nobody in the settlement has ever had to burn a person with their own hands, and the month is nearly over. Half of them want to hire someone to do it. The other half want to find out who killed the demons, and thank them.
 
-*The writ on a living name.* A tithewarden has marked someone who is not condemned — a traveler, a defector, a name a sector wants gone — and a marked creature cannot simply hide, because the warden feels the mark through stone and will follow the circuit to it across weeks. Lifting the mark means reaching the thing that set it, somewhere up the ranks toward the Stalactites, and convincing or killing it before the patient, unhurried patrol arrives to walk its quarry to the fire.
+*Nobody condemned.* A settlement has stopped condemning people. The patrol came on the usual day and found no one waiting, so it took the magistrate's clerk. It will be back next month. The magistrate wants the tithewardens killed before then, and she would like it done quietly, because the next settlement on their circuit depends on them.
+
+*Marked.* A traveler was sentenced to burn in a town she had never visited before, on the word of a man who owes her money. She got away. Now a patrol has sensed her twice in one week, and it has started to leave its circuit to follow her. The tithewardens will lose interest if the sentence is withdrawn. The man who accused her sits on the court.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+Nothing can pass the Meat Grinder. A few cracks in the slab lead from the Wastes round to the labyrinth (region-zylogmus-eternus), but the demons of the Stalactites of Geth have not found them, so no more can come. The tithewardens were inside when the way was closed. That is our answer and not from Silas's notes. His notes say that a powerful demon "infiltrated and corrupted" the elder brother's spell. They don't say whether any demons were inside the kingdom when the way was closed. Do not have more of them arrive, and do not have orders reach them from Volganor.
 
-WHAT IT IS — the EMPTY demon-planar niche the place text promises and never delivered (method §3 THIN demon row; biome matrix row 5: "lesser demons under Volganor (body text PROMISES these and they don't exist)"; cosmology-culture-seeds.md Stalactites-of-Geth class). Role soldier, CR 5. A lesser, ranked, disciplined demon of Volganor's host that enforces Zylogmus's sacrifice economy. Lawful evil by design — an ORDERED demon, distinct from the chaotic-intruder demons, which makes the soldier role and the tithe-enforcer concept cohere.
+Do not write that a brazier goes cold when a patrol is lost. A brazier can go out, but rarely, and losing a patrol does not cause it.
 
-CANON consumed — creature-stalactites-of-geth.md (mountain-scale Malstaris hangers reaching down to the Wastes; "flying demons and devils reside in the stalactites, hunting anything that moves below"; lava flows) + creature-volganor.md (Volganor, King of Demons, lord of all the Stalactites of Geth) + region-zylogmus-eternus.md (the braziers: burning a sacrifice in a brazier spares a grid-square its monthly painless death; sacrificial pools; the condemned given to the dungeon; curfews; shadows of the dead at night). The tithewarden is the rank that makes the brazier/tithe economy a live, patrolled thing. plane-phlethageros.md (home to Zylogmus and the Stalactites). SUBSTRATE GATE honored (world-systems-invariants.md:39): Malstaris/Geth demons are NOT daemon-eligible — the tithewarden is a demon, NOT a daemon; no createdBy/daemon-lineage edge, no reproduction claim. Daemon-gate fully untouched.
+*The patrol that didn't come:* people from the next settlement killed them, after the patrol took a child there.
 
-DEDUP / "WHAT IT IS NOT" (required — multiple near-neighbor demons) — stated in-prose in "Not the others": plathk (creature-plathk.md = random ravenous planar intruders, serve no one) vs the tithewarden (native, ranked, posted, disciplined); the skelhound (animal/bred instinct) vs the warden (thinking servant of a will above its own); and Volganor himself (the King/throne) vs the warden (the lowest commissioned rank). Also distinct from red-devils (creature-red-devils.md, an undeveloped footnote). No collision.
+*Nobody condemned:* the next settlement hands over its prisoners on the day after this one. If the patrol is killed, it will have to burn them itself or let them go.
 
-LORE-COMPLICATION (rule then grounded inversion, left unresolved) — RULE: the demons are the enemy. INVERSION: a brazier kept fed by a tithewarden's herding is the only thing sparing a grid-square the monthly grid-death, so some sectors FEED the patrol rather than fight it, buying the grid's mercy with the labyrinth's cruelty — and the wardens don't regard it as a bargain at all. Tension unresolved (method §5 / lore-complication rule). Sectors kept UNNAMED/descriptive (the region file names no Zylogmus factions; inventing a proper-noun faction would be a canon-expansion risk).
-
-RESIDUE — NONE (correctly skipped; not the residue slot, and a fiend's body is unremarkable — it is unmade back to its plane when destroyed; I do not claim a remnant). Resolution beat: NONE.
-
-EDGE (one, one direction; reverse computes): cosmology/inhabits → plane-phlethageros (the brief's mandated PLANE edge-kind for the demon-planar slot; inhabits is correctly plane-targeted per entity-relations.md). Target verified (plane-phlethageros.md). Reverse NOT authored. Volganor named in prose for auto-link (no second edge; worships targets a daemon and Volganor is a demon, not a daemon — so no worships edge).
-
-NAME — "tithewarden" = tithe (the blood-tithe/sacrifice it enforces) + warden (a folk-name the labyrinth-factions gave the rank; the demons share no name of their own). grep-clean (slug + name; -warden is not a reserved compound head). Avoids the daemon-title -er/Witness pattern and the Vr-/Kr-/-okh/-eth demon-onomastic clusters.
-
-STATLINT (by hand) — CR 5, PB +3. str +3, con +3, wis +2, cha +2. goad +6 (3+3); fear DC 13 (8+3+2 cha); saves str +6, con +6, wis +5; skills perception +5, intimidation +5; passive 15; HP 13d8+39 = 97.5 → 97. VOICE: definitional opening, no boldface, straight quotes, burstiness, no rule-of-three, hook quest-givers unnamed, no scholar hedges.
+*Marked:* the tithewardens can sense that she is condemned because a real court passed a real sentence. The court's clerk knows that the accusation was false.

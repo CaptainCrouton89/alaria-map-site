@@ -10,7 +10,7 @@ role: controller
 statblocks:
   - { id: skarn-dnd5e-standard, system: dnd5e, label: "Standard", cr: 7 }
 relations:
-  - { rel: culture, kind: originatedIn, target: "region-the-wastes", note: "a living locus of the underside's warped physics; cannot exist away from the radiation and torn matter of the Wastes" }
+  - { rel: culture, kind: originatedIn, target: "region-the-wastes", note: "formed by the warped physics of the Wastes and nowhere else; a few have crawled through the cracks in the slab into Zylogmus Eternus" }
 review:
   aiWritten: false
   action: keep
@@ -25,7 +25,7 @@ The worst of it is close to the body. Anyone who lingers there feels their own f
 
 ### How a skarn forms
 
-In parts of the Wastes, on the underside of the world, the warped physics winds so tight that it starts to move on its own. It takes on a rough shape and an appetite, and crawls away as a skarn.
+In parts of the Wastes, on the underside of the world, the warped physics winds so tight that it starts to move on its own. It takes on a rough shape and an appetite, and crawls away as a skarn. Skarns form nowhere else. A few have crawled down a crack in the slab as far as Emphathum and then up another, and come out in Zylogmus Eternus, the labyrinth below the Wastes.
 
 The Wastes also produces the [[creature-scoryn|scoryn]], which starts as carcasses. Tornadoes slam the dead together and radiation welds them into one animal. Dead, a scoryn is a heap of irradiated parts. A skarn leaves something worth far more.
 
@@ -33,13 +33,13 @@ The Wastes also produces the [[creature-scoryn|scoryn]], which starts as carcass
 
 When a skarn dies, its warped zone collapses inward onto the cooling body. This takes the better part of a minute. What remains is a fist-sized lump of glassy stone with a knot of bent space frozen at its center, still giving off the same faint, sickly light the living skarn did. The underside-runners call it a press-stone, and it is the reason anyone hunts a creature that kills most of its hunters.
 
-A press-stone set against a lock melts the lock to slag. Worked into a blade, it ruins any armor the blade so much as grazes. Buried under a rival's gallery, it begins to warp the rock within a season and fouls the workings overhead. The presses of Zylogmus Eternus, the labyrinth below the Wastes, pay for these stones, and the smiths who can cut them pay more. Every press-stone is also slowly killing the courier who carries it, warping the body a little at a time.
+A press-stone set against a lock melts the lock to slag. Worked into a blade, it ruins any armor the blade so much as grazes. Buried under a rival's gallery, it begins to warp the rock within a season and fouls the workings overhead. The presses of Zylogmus Eternus pay for these stones, and the smiths who can cut them pay more. Nothing passes the Meat Grinder that lies between the Wastes and the labyrinth, so couriers take the stones the long way round, down one crack and up another. Every press-stone slowly kills the courier who carries it, warping the body a little at a time.
 
 ### Where a skarn dies
 
 A skarn killed in the open leaves a stone that can be carried off, then sold or locked away. If it dies penned inside a vault, a deep gallery or a sealed hold, the collapsing zone can set into the walls instead. The warp is then a permanent part of the structure. No one can pry it loose, and no one can safely live beside it.
 
-The only remedy is to abandon the place, wall it off, and mark the dead zone on the charts. This has happened often enough to leave the underside with sealed reaches and with corridors that no longer go where the old maps say. The factions there agree that certain doors are not to be opened, and they rarely explain why.
+The only remedy is to abandon the place, wall it off, and mark the dead zone on the charts. Over the ages this has happened often enough to leave the labyrinth with sealed reaches and with corridors that no longer go where the old maps say. The factions there agree that certain doors are not to be opened, and they rarely explain why.
 
 ### Hooks
 
@@ -67,3 +67,5 @@ EDGE (one, one direction; reverse computes): culture/originatedIn → region-the
 NAME — "skarn" = the geology term for contact-metamorphic rock formed where intruding magma alters the surrounding country rock (exactly what the beast does to the matter around it); a geology-rooted coinage in the established Wastes register (cf. scoryn ← scoria). grep-clean (slug + name). No reserved compound head, no reserved cluster.
 
 STATLINT (by hand) — CR 7, PB +3. str +4, con +4, wis +2. slam +7 (4+3); Warping Aura / Warp Flesh DC 15 (8+3+4 con); saves con +7, wis +5; skills perception +5; passive 15; HP 15d10+60 = 142.5 → 142, flat 60 = conMod 4 × 15. VOICE: definitional opening, no boldface, straight quotes, burstiness, no rule-of-three, hook quest-givers unnamed.
+
+FACT ADDED. The page now says how skarns and press-stones reach the labyrinth: by the cracks in the slab, down one from the Wastes and up another (region-zylogmus-eternus, plane-material-plane).
