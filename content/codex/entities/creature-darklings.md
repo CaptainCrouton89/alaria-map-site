@@ -2,7 +2,7 @@
 id: "creature-darklings"
 name: "Darklings"
 entityType: creature
-blurb: "Pitch-black goblins with an affinity for darkness that borders on the supernatural."
+blurb: "Pitch-black goblins of Lethos who hunt inside a darkness that only they can see through."
 tags: ["race", "lethos", "shacklands", "goblinoid"]
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-dark", note: "inborn Vulus affinity — the darkness the Darklings command, worked as substance through the Lethos shadow-layer" }
@@ -12,65 +12,68 @@ review:
   aiWritten: false
   action: keep
 ---
-Pitch-black goblins with an affinity for darkness that borders on the supernatural. The Darklings of Lethos are one of the peninsula's three native peoples, and perhaps the most unsettling to outsiders, silent hunters who move through shadows as easily as fish move through water.
+The Darklings are pitch-black goblins who can call up darkness and see perfectly inside it. They are one of the three native peoples of Lethos, alongside the Faeja and the druids, and the one outsiders find most unsettling. They hunt in silence and move through shadows as easily as fish move through water.
 
 ### Appearance
-Darklings stand three to four feet tall, slight and wiry, with skin so deeply black it seems to absorb light rather than reflect it. Their eyes are large and dark-adapted, gleaming with reflected light in a way that makes them visible even when the rest of their body is not. Their movements are unnaturally quiet, and they have learned to still their breathing until it makes no sound at all.
+Darklings stand three to four feet tall, slight and wiry, with skin so deeply black it seems to absorb light. Their eyes are large and adapted to the dark, and they gleam with reflected light, so the eyes are often visible when the rest of the body is not. They move very quietly and have learned to still their breathing until it makes no sound at all.
 
-In the darkness they command, Darklings are effectively invisible—even their eyes seem to disappear, leaving nothing but the impression of being watched.
+Inside the darkness they make, Darklings are effectively invisible. Even the gleam of their eyes disappears, though a person standing nearby may still feel watched.
 
-### The Darkness
-The Darklings' defining trait is their relationship with darkness itself.
+### The darkness
+Every Darkling is born with a magical attunement to shadow. Nobody has to teach it to them. A Darkling can call darkness, thicken it, and shape it, and the shadows nearby shift to hide them.
 
-All Darklings possess an innate magical attunement to shadow and absence of light. It is part of what they are, born in every Darkling rather than taught. A Darkling can call darkness, thicken it, shape it. The shadows around a Darkling move with intent, obscuring and concealing.
+Ordinary light fails against this darkness. Torches, lanterns, and even daylight filtered through the canopy grow dim and go no further. Magical light can get through, but it is weakened. Darklings see perfectly inside their own darkness, and outsiders see nothing.
 
-More significantly, Darkling darkness cannot be pierced by ordinary means. Normal light (torches, lanterns, even daylight filtered through canopy) dims and fails against it. Only magical light can penetrate, and even that is muted, weakened. Within their darkness, Darklings see perfectly. Outsiders see nothing.
+Three centuries ago, the druids performed the Binding, a ritual that holds the Gorathi dead in the jungle of Lethos. The Darklings supplied the darkness the ritual needed. That darkness still helps contain the dead, and it is part of the reason Lethos is gloomy even at noon.
 
-This ability has made them invaluable to Lethos. When the druids performed the Binding three centuries ago, it was the Darklings who provided the shadow-component of the ritual, the darkness that helps trap and contain the Gorathi dead. The supernatural gloom that blankets Lethos, even at noon, is partly their doing. The darkness the Darklings command is Vulus, the element worked as a substance; the power that actually holds the Gorathi dead is the shade-energy of Malstaris, the death-plane, and the two are confused only because they share a word.
+Two different powers are at work in the Binding, and people confuse them because both are called dark. The Darklings draw darkness through Vulus, a layer of the Elemental Planes. They shape that darkness as a substance. The power that holds the Gorathi dead is the shade-energy of Malstaris, the death-plane.
 
-For all that the shadow is part of what they are, it follows none of them past death. A killed Darkling dies the ordinary mortal death: each strand goes where it is owed, the soul up to the Astral, the shadow down to Malstaris, the spirit to Celestia for as long as the name is still spoken, and the Vulus affinity ends with the body and leaves nothing behind in the dark.
+A Darkling who is killed dies as any other mortal does. The soul goes up to the Astral and the shadow goes down to Malstaris, while the spirit goes to Celestia and lasts there as long as anyone remembers the Darkling's true name. The Vulus affinity ends with the body and leaves nothing behind in the dark.
 
 ### Culture
-Darklings live in small villages throughout Lethos, though their largest concentration is in Ohoka, deep in the jungle where the canopy is so thick that daylight never reaches the forest floor. They are primarily nocturnal, most active during the hours of true darkness, though they can function during the day if necessary.
+Darklings live in small villages throughout Lethos. The largest concentration is in [[manual-mphqpe6f-25e2g|Ohoka]], deep in the jungle where the canopy is so thick that daylight never reaches the forest floor. They are mostly nocturnal, though they can function during the day if necessary.
 
-Their diet consists mainly of rodents and bats—creatures of the dark, like themselves. They are skilled trappers and hunters, capable of catching prey that other races cannot even perceive. They eat their meat raw or smoked, rarely cooked; open flames are uncomfortable for them, too bright, too revealing.
+They are skilled trappers and hunters who live mainly on rodents and bats, and they can catch prey that other races cannot even perceive. They eat their meat raw or smoked and rarely cook it, because open flames are uncomfortably bright for them and give away where they are.
 
-Darkling society is loosely organized around family groups, with elders commanding respect through demonstrated skill and wisdom rather than inherited authority. They have no written language; history and knowledge are passed through oral tradition, often in the form of songs sung in near-total darkness.
+Darkling society is loosely organized around family groups. Elders earn respect through skill and wisdom, and their authority is not inherited. The Darklings have no written language. They pass down history and knowledge by word of mouth, often in songs sung in near-total darkness.
 
-They are not hostile to the other peoples of Lethos, but neither are they warm. Darklings keep their own counsel, share little with outsiders, and prefer to be left alone. When they do interact with Faeja or the occasional outsider, they are polite but brief, always seeming eager to return to the shadows.
+They live peacefully with the other peoples of Lethos. They also keep their own counsel, share little with outsiders, and prefer to be left alone. When they do deal with the Faeja or the occasional outsider, they are polite but brief, and always seem eager to return to the shadows.
 
 ### Role in Lethos
-The Darklings serve two critical functions in Lethos.
+The Darklings maintain the darkness in the Binding, which fades without regular tending. Those of Ohoka perform rituals and walk the boundaries to keep it deep enough to contain the dead. If they stopped, the Binding would weaken, and the Gorathi souls woven into the jungle might escape or lash out.
 
-First, they maintain the darkness component of the Binding. The supernatural shadow that pervades Lethos requires active tending—the Darklings of Ohoka perform rituals and boundary-walks that keep the darkness deep enough to contain the dead. Without them, the Binding would weaken, and the Gorathi souls woven into the jungle might find ways to escape or lash out.
+They are also the main defense force of Lethos. When bandits, Gorathi deserters, or adventurers who won't take no for an answer enter the jungle, the Darklings handle them. They surround their targets with darkness, strike without warning, and vanish before anyone can hit back. Bodies are rarely found. Rumors of what happens to those who threaten Lethos have spread through the Shacklands and discourage others from trying.
 
-Second, they serve as Lethos's primary defense force. When threats enter the jungle—bandits, Gorathi deserters, curious adventurers who won't take no for an answer—the Darklings handle them. They move through darkness that their targets cannot see through, strike without warning, and vanish before retaliation is possible. Bodies are rarely found. Rumors of what happens to those who threaten Lethos spread through the Shacklands, discouraging others from trying.
+A Gorathi merchant at [[altimarloch|Altimarloch]] heard a Darkling trader describe how the Darklings fight: they "will fuck you up in the dark." The merchant left Lethos the next morning.
 
-The phrase "will fuck you up in the dark" is apparently how the Darklings themselves describe their combat approach, according to one Gorathi merchant who heard it from a Darkling trader at Altimarloch. The merchant left Lethos the next morning.
+### Relations with others
+The Faeja are the majority population of Lethos, and the Darklings work alongside them to maintain the Binding. The two peoples do not socialize much, but they respect each other's work and do not come into conflict.
 
-### Relations with Others
-**Faeja**: Respectful coexistence. The Faeja are the majority population of Lethos, and the Darklings work alongside them to maintain the Binding. They do not socialize extensively, but neither do they conflict. Each people has their role; each respects the other's contribution.
+The Darklings are warier of the Rootborn, whose ancestors were Gorathi occupiers. Three centuries have passed since then, and the Rootborn have proven their commitment to Lethos by staying and guarding [[3254|Qlyp Augo]]. The Darklings accept them as fellow inhabitants, if not quite as kin.
 
-**Rootborn**: Wary tolerance. The Darklings remember what the Rootborn's ancestors were, Gorathi occupiers. But three centuries have passed, and the Rootborn have proven their commitment to Lethos by remaining and guarding Qlyp Augo. The Darklings accept them as fellow inhabitants, if not quite as kin.
+They have a deep respect for the druids. Their partnership is older than the Gorathi occupation, and the Darklings still defer to the druids of [[manual-mphcnazg-3849y|Erua]] on anything to do with the ritual.
 
-**Druids**: Deep respect. The druids designed the Binding; the Darklings helped power it. There is an old partnership here, predating the occupation, and the Darklings still defer to the druids of Erua on matters relating to the ritual.
+Darklings do not trust anyone from outside Lethos. They have seen outsiders occupy, exploit, and destroy, and their darkness is partly a defense against them.
 
-**Outsiders**: Suspicion. Darklings do not trust those who come from outside Lethos. They have seen what outsiders do—occupy, exploit, destroy. The darkness they command is as much defense as heritage.
+### The druids among them
+The druids of Lethos live pocketed away in hermit cottages throughout the jungle. They are a separate and older people who made the elves. They have longer ears and paler skin than their elven descendants, and they are slowly dying out. Their nature magic is far stronger than that of the elves, and it made the Binding possible.
 
-### The Druids Among Them
-"The druids also live here, pocketed away in hermit cottages."
+Most of them are at Erua, where those who performed the Binding three centuries ago still linger. The ritual tied them to the land in a way that prevents true death, so they age and weaken but cannot fully pass on. The Darklings bring them food and water, tend to their needs, and listen when they speak of the Binding's health.
 
-The original Darklings entry mentions druids living in Lethos, and this remains true. The druids are not Darklings—they are something older, the forefathers of elves according to some accounts. They have longer ears, paler skin, and are slowly dying out as a people. But their nature magic is far stronger than that of their elven descendants, and it was this power that made the Binding possible.
+### Player encounters
+#### The unseen watchers
+The party realizes they are being followed. The followers are Darkling scouts, who watch without attacking while they decide whether these outsiders are a threat. If the party behaves respectfully and moves through Lethos without causing harm, the scouts eventually leave. If the party does harm, the scouts treat them as they treat any other threat to Lethos.
 
-The druids live in isolated cottages throughout Lethos, but their main concentration is at Erua, where those who performed the Binding three centuries ago still linger. The ritual tied them to the land in ways that prevent true death—they age, they weaken, but they cannot fully pass on. The Darklings bring them food and water, tend to their needs, and listen when they speak of the Binding's health.
+#### Trade at Altimarloch
+A Darkling trader offers rare herbs and poisons at Altimarloch. The trader speaks little, bargains hard, and seems to know more about the party than they should. If treated fairly, the trader might share a warning about the paths ahead. If insulted, the trader simply leaves, and the party finds the jungle harder to navigate afterward.
 
-If the Darklings are the darkness of Lethos, the druids are its roots.
+#### Ohoka's hunters
+Something has entered Lethos that threatens the Binding, and the Darklings of Ohoka need help. They could handle the threat themselves, but that would pull them away from their ritual duties. They are willing to pay well for capable outsiders. They are not willing to explain why this threat matters so much.
 
-### Player Encounters
-**The Unseen Watchers** — The party realizes they're being followed. Not attacked, not threatened, just watched. Darkling scouts are evaluating whether these outsiders are a threat. If the party behaves respectfully and moves through Lethos without causing harm, the watchers will eventually disappear. If not...
+#### The darkness speaks
+A party member with darkness-related magic finds that their abilities work differently in Lethos. The darkness here is thicker and more responsive, and something in it seems to recognize them. The Darklings might have answers if the party is willing to ask.
 
-**Trade at Altimarloch** — A Darkling trader offers rare herbs and poisons at Altimarloch. They speak little, bargain hard, and seem to know more about the party than they should. If treated fairly, they might share a warning about the paths ahead. If insulted, they simply leave, and the party finds the jungle harder to navigate afterward.
-
-**Ohoka's Hunters** — Something has entered Lethos that threatens the Binding. The Darklings of Ohoka need help. They could handle the threat themselves, but doing so would pull them away from their ritual duties. They're willing to pay well for capable outsiders. They are not willing to explain why this threat matters so much.
-
-**The Darkness Speaks** — A party member with darkness-related magic finds that their abilities work differently in Lethos. The darkness here is thicker, more responsive, and something in it seems to recognize them. The Darklings might have answers, if they're willing to ask.
+<!-- author-notes -->
+- The druids were "the forefathers of elves according to some accounts." The page now says they made the elves, following faction-druids.md and race-elf.md.
+- The page gave "three native peoples" without naming the other two. They are named here as the Faeja and the druids, from the list of inhabitants in lethos.md, where the fourth group, the Rootborn, descends from Gorathi.
+- Vulus is the layer through which Darklings draw elemental darkness (magic-dark). A spirit lasts in Celestia while the true name is remembered, even if it is not spoken (First Death).

@@ -18,48 +18,58 @@ review:
   action: keep
   notes: "Coherent, on-theme tribal-confederation lore (Dwelyn war, dragon Surrey Mahaila, jungle-fringe culture). Geography roughly map-consistent: sits in Ishnit Jungle fringe between dragon territories Pythalomos (E) and Senwyn (S). Long but not generic filler. Keep. NOTE: pin shares identical coords [136,296] with 2798 North Naruaghin — coord collision needs reconciliation (one pin misplaced)."
 ---
-The East Naruaghin occupy the borderlands between the Ishnit Jungles and the Green Wilds of Enapay. Once the most prosperous of the three tribal confederations, they are now locked in an existential war with the Dwelyn—a conflict they were losing badly until Surrey Mahaila fell ill.
+The East Naruaghin occupy the borderlands between the Ishnit Jungles and the Green Wilds of Enapay. They were once the most prosperous of the three Naruaghin tribal confederations. Now they are fighting the Dwelyn of Enapay for survival, and they were losing badly until Surrey Mahaila, the dragon bonded to the Dwelyn queen, fell ill.
 
-#### Territory
+### Territory
 
-The eastern tribes claim the jungle fringe where dense Ishnit growth gives way to the more open Green Wilds. This transitional zone offers the best hunting in all Naruaghin territory—game is plentiful, rivers are navigable, and the soil supports cultivation. It's also why the Dwelyn want it.
+The eastern tribes claim the jungle fringe, where the dense growth of the Ishnit gives way to the more open Green Wilds. It has the best hunting in all Naruaghin territory. Game is plentiful, boats can use the rivers, and the soil is good enough to farm. The Dwelyn want the land for the same reasons.
 
-#### Culture
+### Culture
 
-The East Naruaghin have adapted more than their kin. Contact with Enapay—first through trade, then through war—has forced them to organize. Where other Naruaghin tribes fight in loose warbands, the East have developed something approaching military discipline.
+Contact with Enapay, first through trade and then through war, has changed the East Naruaghin more than their kin. Other Naruaghin fight in loose warbands. The eastern tribes have had to organize, and their warriors now fight with something close to military discipline.
 
-**War Councils**: The eastern tribes coordinate through councils of war-leaders who meet regularly to plan strategy. This is unprecedented among Naruaghin, who traditionally settle disputes through individual combat.
+#### War councils
 
-**Fortified Settlements**: Eastern villages feature defensive earthworks, sharpened-stake perimeters, and elevated watchtowers. They've learned that the Dwelyn don't fight like Naruaghin—they fight like an army.
+The war-leaders of the eastern tribes meet regularly to plan strategy together. No Naruaghin had done this before, because their tradition is to settle disputes by individual combat.
 
-**Trophy Beads**: The East Naruaghin have adopted a version of the Dwelyn bead tradition, wearing strings of Dwelyn teeth and bone fragments to mark their kills. It began as mockery but has become genuine cultural practice.
+#### Fortified settlements
 
-#### The Dwelyn War
+Eastern villages are ringed with earthworks and sharpened stakes, and lookouts keep watch from towers. The tribes began building these defenses when they learned how much more organized a Dwelyn army was than a Naruaghin warband.
 
-The conflict began three generations ago when Dwelyn expansion pushed into traditional East Naruaghin hunting grounds. Initial skirmishes escalated into sustained warfare. For decades, the Dwelyn dominated—their queen's dragon, Surrey Mahaila, could devastate entire war-parties with a single pass.
+#### Trophy beads
 
-Then Surrey Mahaila fell ill.
+The Dwelyn wear beads made from the enemies they have killed. East Naruaghin warriors started copying them as mockery, stringing together Dwelyn teeth and bits of bone to count their own kills. The joke has since become a custom they take seriously.
 
-The dragon's sickness has transformed the war. Dwelyn raids have become cautious. Their queen no longer rides to battle. The East Naruaghin have pressed their advantage, reclaiming territory and launching counter-raids into the Green Wilds themselves.
+### The Dwelyn war
 
-But the tribes know this reprieve may be temporary. If the Dwelyn cure their dragon, the war returns to its former balance. If they don't, the East Naruaghin might finally drive their enemies from the jungle entirely—or the Dwelyn might grow desperate enough to attempt something drastic.
+The war began three generations ago, when the Dwelyn expanded into traditional East Naruaghin hunting grounds. Skirmishes grew into sustained fighting, and for decades the Dwelyn had the upper hand. Their queen rode Surrey Mahaila into battle, and the dragon could destroy an entire war-party in a single pass.
 
-#### Dragon Relations
+Since the dragon fell ill, the queen no longer rides to battle and Dwelyn raids have become cautious. The East Naruaghin have retaken territory and begun launching raids of their own into the Green Wilds.
 
-The East Naruaghin occupy a narrow corridor between the territories of Pythalomos and Senwyn. Neither dragon hunts here regularly—they prefer the deeper jungle where prey can't escape. This relative safety from dragon predation is one reason the eastern tribes have grown strong enough to resist the Dwelyn.
+The tribes know the advantage may not last. If the Dwelyn cure their dragon, they will regain the upper hand. If they cannot, the East Naruaghin may finally drive them out of the jungle, unless the Dwelyn grow desperate enough to try something drastic first.
 
-The tribes maintain a wary respect for Surrey Mahaila, despite the war. The emerald dragon is ancient, and Naruaghin oral tradition speaks of her presence long before the Dwelyn arrived. Some shamans whisper that the dragon's sickness is a punishment—though for what, they cannot agree.
+### Dragon relations
 
-#### Relations with Other Tribes
+East Naruaghin land is a narrow corridor between the territories of two other dragons, Pythalomos and Senwyn. Neither hunts here regularly, because both prefer the deeper jungle, where prey has less chance of escape. Losing fewer people to dragons is one reason the eastern tribes have grown strong enough to resist the Dwelyn.
 
-The other Naruaghin view the East with complicated feelings. The South raid them for resources and warriors; the North consider them corrupted by foreign contact. Yet when major threats emerge—dragon attacks, demon incursions—the East can call on tribal solidarity. Blood is blood.
+The tribes still hold a wary respect for Surrey Mahaila, despite the long war with the Dwelyn. The emerald dragon is ancient, and Naruaghin oral tradition speaks of her living here long before the Dwelyn arrived. Some eastern shamans say privately that her sickness is a punishment, but they cannot agree on what she is being punished for.
 
-The East Naruaghin increasingly see themselves as the Naruaghin future: organized, disciplined, capable of facing external threats. They pity their cousins, trapped fighting dragons and demons while the East builds something that might last.
+### Relations with other tribes
 
-#### Notable Locations
+The South Naruaghin raid the eastern tribes for resources and warriors. The North Naruaghin consider them corrupted by foreign contact. The East can still call on both for help against a major threat such as a dragon attack or a demon incursion.
 
-**Ishtar Ford**: The main crossing point on the Ishtar River, and the de facto border between Naruaghin and Dwelyn territory. Both sides maintain camps here during truces; both sides have burned the other's camps during offensives.
+The East Naruaghin increasingly believe that all Naruaghin will have to become as organized and disciplined as they are to defend themselves. They pity their cousins, who spend their strength fighting dragons and demons. The eastern tribes hope they can keep working together long after the war is over.
 
-**The Raid Camps**: Semi-permanent military encampments where eastern warriors gather before strikes into Dwelyn territory. Locations shift regularly to avoid retaliation.
+### Notable locations
 
-**Bone Hill**: A prominent hill where the East Naruaghin display the skulls of slain Dwelyn warriors. It serves as both trophy display and territorial marker. The Dwelyn have burned it twice; the Naruaghin have rebuilt it three times.
+#### Ishtar Ford
+
+The ford is the main crossing on the Ishtar River and the de facto border between Naruaghin and Dwelyn territory. Both sides keep camps here during truces, and each has burned the other's camp during offensives.
+
+#### The raid camps
+
+Eastern warriors gather in these semi-permanent camps before striking into Dwelyn territory. The camps move regularly so that the Dwelyn cannot find them and retaliate.
+
+#### Bone Hill
+
+The East Naruaghin display the skulls of slain Dwelyn warriors on this prominent hill, both as trophies and to mark the edge of their territory. The Dwelyn have burned the display twice. The East Naruaghin have rebuilt it three times.

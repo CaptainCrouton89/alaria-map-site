@@ -3,7 +3,7 @@ id: "plane-celestia"
 name: "Celestia"
 entityType: plane
 banner: "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/plane-celestia/banner.webp"
-blurb: "Celestia's creation required two events separated by 11.5 million years."
+blurb: "The mirrored far side of the Material Plane, where daemons live and the spirits of the dead last until their true names are forgotten."
 tags: ["planes"]
 sources:
   - "cosmology_and_religion/alarian_planar_stack/planes/Celestia.md"
@@ -11,48 +11,63 @@ review:
   aiWritten: false
   action: keep
 ---
-### Origin
-Celestia's creation required two events separated by 11.5 million years.
+### Nature
+Celestia is the home of daemons and the place where the spirits of the dead go. It is a reflection of the Material Plane, but it lacks the typical life that exists there. The plane is shaped by the thoughts and beliefs of the living, so it shows the world as mortals understand it, which can differ from how the world physically is. Where there is thought on the Material Plane, there is a counterpart in Celestia.
 
-During the Lyzaria Era (23.5–18 million years ago), the titan-god Celest poured her essence into a pocket dimension. Her two siblings had already begun dissolving into the forces they embodied — Aurus toward the persistence of souls, Nydus toward the dissolution of shadow. Between those two pulls there was no stable ground for a third being who belonged to neither.
+You reach it by crossing the world's outer edge. Walk far enough in any cardinal direction and you wrap around the edge into Celestia, arriving at the mirrored counterpart of the place you left. A city on the western rim of the Material Plane has its reflection on the eastern rim of Celestia. Digging down through the stone leads somewhere else entirely: to Phlethageros, the physical underside of the world, and the hells.
+
+Because belief shapes the plane, nobody inside it can alter it directly. Daemons who want opulent palaces must encourage their followers to build them in the material realm, so that the reflections can be enjoyed in Celestia.
+
+### Origin
+Celestia was made in two stages, 11.5 million years apart. The titan-god Celest made an empty vessel, and the Ezz released by Melera's music later filled it.
+
+The first stage came during the Lyzaria Era (23.5–18 million years ago), when Celest poured her essence into a pocket dimension. Her two siblings had already begun dissolving into the forces they embodied. Aurus was becoming the force that makes souls persist, and Nydus the force that dissolves shadows. Celest belonged to neither, and if she had stayed between them, one or the other would in time have overwritten her.
 
 > *"Celest did not flee a quarrel between siblings. She faced a slower danger: a self caught between the soul-pole and the shadow-pole is overwritten, in time, by one or the other. The seed was no hiding place. It was the only shape in which she could stay herself."*
 > — Velorin of Istora
 
-Her sacrifice was preservation, then, not surrender. A titan-god cannot truly die, only transform, and Celest's transformation was unlike her siblings'. Where Aurus and Nydus diffused into impersonal force, she went dormant, folding her selfhood into the seed and sealing it there. What rests in Celestia's core is a genuine identity, ancient and asleep: present without will, able to act on nothing. The Ezz that later filled the plane insulates that core completely. She cannot reach the surface across it, nor transmit the Deoric she was made of.
+A titan-god cannot truly die, only transform. Aurus and Nydus spread out into impersonal forces, while Celest went dormant and sealed her selfhood inside the pocket dimension, which is called the seed. She is still in Celestia's core, ancient and asleep, with no will and no power to act. The Ezz that later filled the plane insulates the core completely. She cannot reach the surface through it, and she cannot transmit the Deoric she was made of.
 
-For its first 11.5 million years the seed sheltered no one. No spirit had yet existed; there was nothing to receive. It was a vessel built before its purpose — bounded, hidden, Deorically patterned, with the form of a sanctuary and nothing inside to keep. Celestia's later reputation as a refuge for the dead is a mortal reading turned backward onto an empty room.
+For its first 11.5 million years the seed was small, hidden and empty, because no spirit had yet existed. Mortals who speak of Celestia as a refuge made for the dead are mistaken. The dead began to arrive only after the plane had changed.
 
-Then came the Ezz Rift (12 million years ago). When Melera's music fractured the Alarian Planar Stack and Ezz poured in, it gathered around Celest's seed, the only Deorically shaped non-corporeal vessel in Alaria. The flood condensed into the one form built to hold it, the way iron filings settle onto a magnet. The old phrase that Ezz resonated with Celest's song names this Deoric attraction; Velorin grants that her dormant presence may emit a faint Deoric field, the "song" mortals later heard. The pocket dimension bloomed into a full plane, peeling away from the Material Plane to become its mirror-image flip side.
+That change was the Ezz Rift, 12 million years ago. Melera's music fractured the Alarian Planar Stack and Ezz poured in. It gathered around Celest's seed the way iron filings settle onto a magnet, because the seed was the only non-corporeal vessel in Alaria with a Deoric shape. The pocket dimension bloomed into a full plane and peeled away from the Material Plane to become its mirror image.
 
-This dual origin explains Celestia's strange nature: its core is Celest's dormant self, which is why spirits persist there at all, while its substance is Ezz, which is why it reflects the thoughts and beliefs of the living. The titan-god made the vessel. Melera's music filled it.
+An old phrase says that the Ezz resonated with Celest's song. It refers to this Deoric attraction. Velorin grants that Celest's dormant presence may give off a faint Deoric field, and that this field is the "song" mortals later heard.
 
-### Nature
-Celestia is the home of daemons. It is a reflection of the world but lacking any of the typical life that exists in the material realm. The plane is shaped by the thoughts and beliefs of the living—the world as mortals understand it, not as it physically is. Where there is thought on the Material Plane, there is a counterpart in Celestia.
-
-Celestia is the Material Plane's mirror flip-side, a reflection across the world's outer edge. This is distinct from Phlethageros, which is the physical underside reached by descending through the slab. Walk far enough in any cardinal direction and you do not fall off the world; you cross the edge into Celestia, arriving at the mirrored counterpart of the place you left (a city on the western rim of the Material Plane has its reflection on the eastern rim of Celestia). The two axes never meet: down through stone leads to Phlethageros and the hells; outward across the horizon leads to the reflected world of the dead and their daemons.
-
-Since the plane is shaped by belief rather than physical law, it cannot be directly altered by those within it. Daemons who seek opulent palaces must encourage their followers to build them in the material realm so their reflections can be enjoyed within Celestia.
+Both stages still show in how the plane works. Spirits can persist in Celestia because Celest's dormant self is at its core. It reflects the thoughts and beliefs of the living because its substance is Ezz.
 
 ### Spirits in Celestia
-Spirits arrive here upon death, after their soul rises to the Astral Plane and their shadow sinks to Malstaris. Unlike souls and shadows, which cycle through cosmic reservoirs to be renewed, spirits in Celestia face a different fate.
+When a person dies, their soul rises to the Astral Plane, their shadow sinks to Malstaris, and their spirit fades to Celestia. Your spirit carries your free will and personality. In Celestia you have no body, only this spirit.
 
-While in Celestia, you have no body—only a spirit—and cannot die by any means except Ezz-forged weapons, which sever your will from your spirit. Survival depends entirely on the prayers of those who knew your true name. Upon death, your spirit fades to Celestia, where it lasts until your true name is forgotten.
+A spirit lasts as long as its true name is remembered. Praying for the dead is one way to keep a name in memory. The only weapon that can kill a spirit while its name is still remembered is one forged from Ezz. It severs the will from the spirit.
 
-When a spirit is forgotten, it does not return to some cosmic source. It simply ends. The spirit—the part of you that was you, your free will and personality—ceases to exist entirely. Souls cycle through Aurus. Shadows cycle through Nydus. But spirits made of Ezz have no such reservoir. The self that made you distinct is gone, irrevocably, forever. This is the true finality of death in Alaria. Soul and shadow separate at the moment of death, but the spirit ends only when it is forgotten.
+Once the name is forgotten, the spirit ceases to exist and nothing can bring it back. Souls cycle through Aurus and shadows through Nydus. Both are renewed. Spirits are made of Ezz, which has no such reservoir.
 
-A few spirits do more than linger. The rare spirit that held generative command of Deoric in life can reach back across the boundary and work upon the material realm. These are the daemons, and they may be worshipped as gods.
+A few spirits can reach back across the boundary and work upon the material realm. These are the daemons, and they may be worshipped as gods. Only a mortal with a spirit made of Ezz can become a daemon. In life that mortal had to be able to compose in Deoric, the language of the titans. They had to build commands they had never spoken before, set one command inside another, and control how far each one reached. A speaker who only recited memorized phrases does not qualify, however many phrases they had learned and however potent those were.
 
-The qualification is exact, and it is settled before death. What counts is whether a spirit could compose in Deoric while it lived: build, nest, and scope commands it had never spoken before. A speaker who only recited memorized phrases never crossed that line, however many phrases it had learned and however potent they were. The threshold is categorical, the way ice either is or is not water, and no spirit can earn the crossing once dead. Deoric falls silent in Celestia, so the grammar a daemon holds is whatever it carried through the moment it died, and nothing more. Like any spirit, it then persists only while its true name is remembered and prayed to. Let that worship lapse, and even a daemon ends.
+No spirit can learn to compose in Deoric after death. The oldest daemons spent their mortal lives studying the Vyanoweir reconstruction and still know parts of the grammar lost when the libraries burned. Through the Psywinds a daemon can watch its worshippers perform rituals. In this way it can refine what it knew in life, but only slowly and by accident.
+
+The living must also worship the spirit by its true name. Each prayer gives it a little of the worshipper's life. A daemon spends this reserve on miracles and needs enough left to stay alive. It can die by spending too much, or starve if the prayers stop.
 
 ### Travel to Celestia
-Willingly going to Celestia requires leaving your shadow and soul behind. Unless they are somehow preserved on the material plane, they will never rebind to your spirit, making it impossible to ever return to the material realm.
+Going to Celestia willingly means leaving your shadow and soul behind. You can return to your own body only if your soul and shadow are preserved on the Material Plane so they can bind to your spirit again.
 
-During the Golden Age (roughly 200,000 to 75,000 years before the Seventh Dawn), some who crossed to Celestia alive did exactly this: they created anchor-vessels on the material side—physical objects or preserved bodies that kept their soul and shadow tethered while their spirit lived in Celestia. These anchors worked because they maintained the material binding that the soul and shadow normally hold through a living body; as long as the anchor persisted, the separation was not permanent. Some kept anchor-vessels for tens of thousands of years, allowing them to return if they chose. The God War (approximately 75,000 years before the Seventh Dawn) destroyed most of these anchors—deliberately, in many cases—trapping the spirits within Celestia permanently. The few who might have returned found their material-side tethers gone. What fragments of anchor-vessels survived are relics of a practice almost entirely lost.
+During the Golden Age (roughly 200,000 to 75,000 years ago), some who crossed to Celestia alive found a way to preserve them. They created anchor-vessels on the material side, which were physical objects or preserved bodies that kept their soul and shadow tethered while their spirit lived in Celestia. An anchor did the work a living body normally does in holding soul and shadow, so the separation was not permanent as long as the anchor lasted. Some people kept theirs for tens of thousands of years and could return if they chose.
 
-There is one road back that needs no anchor at all, and it is the reason the anchor-craft was ever thought the gentler art. A spirit already fallen to Celestia, its own soul and shadow long since dissolved, cannot be restored to a body of its own—but it can be put into a body taken from someone else. The working is done on the material side: it unwinds the living owner's spirit from the soul and shadow it was born between and ends it, the true death, then draws the waiting spirit down from Celestia into the emptied flesh to bind with the borrowed soul and shadow. A daemon brought across this way comes back a mortal, in a stolen life, with no more reach across the boundary than the person it displaced, and it dies as that person would have. The rite destroys one self to house another, and for that reason the knowledge of it is hidden, hoarded, and in most ages forbidden. The strand-mechanics of the unwinding are described in Life and Death.
+The God War, approximately 75,000 years ago, destroyed most of these anchors, many of them deliberately. The spirits who lost their anchors were stranded in Celestia, permanently cut off from their own bodies. The craft is almost entirely lost, and the fragments of anchor-vessels that survived are relics of it.
+
+People considered the use of anchors the gentler practice because the only way back without one requires killing someone. A spirit whose own soul and shadow have long since dissolved cannot be restored to a body of its own, but it can be put into a body taken from another person. The rite is performed on the material side. It unwinds the living owner's spirit from their soul and shadow and ends it, which is the true death. It then draws the waiting spirit down from Celestia into the emptied body and binds it to the borrowed soul and shadow.
+
+A daemon has no body of its own left to return to. This rite is its only way back, and it returns as a mortal. It has no more reach across the boundary than the person it displaced, and it dies as that person would have. Those who know the rite hide and hoard it, and in most ages it has been forbidden. Life and Death describes how the unwinding works.
 
 ### Magic in Celestia
-Deoric does not function on Celestia. The Ezz that fills the plane disrupts the absolute commands of Deoric speech, so even the most accomplished spirits cannot work a single casting within it. The masters who reside there reach across the boundary instead, acting through their worshippers on the Material Plane. This is how a daemon grants a miracle, and the mechanism is narrower than the word suggests.
+Deoric does not function in Celestia. The Ezz that fills the plane disrupts the absolute commands of Deoric speech, so even the most accomplished spirits cannot work a single casting there. Daemons reach across the boundary instead and act through their worshippers on the Material Plane. This is how a daemon grants a miracle.
 
-A daemon does not hand its worshipper the language. It cannot place the first grammar in an untaught head, and it cannot raise a working out of someone who holds none. The worshipper must already command enough Deoric to begin composing the working in ritual, carrying the structure as far as mortal skill reaches. Only then can the daemon help. Perceiving the half-formed working through the Psywinds, it refines the structure as the worshipper builds, nesting a clause past what mortal skill could reach alone or pulling an over-wide command back to its intended scope. The grammar that lets a mortal begin comes from nowhere in Celestia. It is learned on the Material Plane, from a living teacher who has himself crossed into composing novel Deoric, or from the inert texts that still preserve it: surviving Vyanoweir reconstructions, and the titan inscriptions still legible to those trained to read them. A daemon can sharpen a speaker who already speaks. It cannot make one.
+The worshipper has to provide the blood sacrifice and begin the working. They must already command enough Deoric to start composing it in ritual, and they carry the structure as far as their own skill reaches. The daemon perceives the half-formed working through the Psywinds and refines it as the worshipper builds. It might add an inner command too complex for a mortal to manage alone, or narrow a command that would have affected more than the worshipper intended.
+
+A daemon cannot teach Deoric to a worshipper who has none, and it cannot draw a working out of them. That first grammar has to be learned on the Material Plane. One source is a living teacher who can already compose novel Deoric. The other is a collection of texts that preserve the language without carrying an active spell: surviving Vyanoweir reconstructions, and the titan inscriptions still legible to those trained to read them.
+
+<!-- author-notes -->
+An ordinary spirit lasts while its true name is remembered (Life and Death); prayer is one way to remember it. An Ezz-forged weapon can still sever it. For daemons, the rules on worship and the cost of miracles also apply: the life held in reserve must stay above the minimum. Magic: Deoric describes the sacrifice, the old Vyanoweir texts and the small refinements a daemon can make after death. The ability to compose must already be there at death. A lost anchor rules out return to the original body; the stolen-body rite in Life and Death is the only way a daemon can return.
+
+The Golden Age and the God War were dated here in "years before the Seventh Dawn." They are now given in "years ago," with the same figures, to match era-golden-age-of-man, era-god-war-and-long-winter and the rule that deep prehistory is dated in approximate years ago.

@@ -2,7 +2,7 @@
 id: "3206"
 name: "Kyagos"
 entityType: region
-blurb: "A mountainous island roughly 400 miles across, Kyagos rises from the waters between the Sea of Seven Snakes and the Alrock Ocean like a clenched…"
+blurb: "A mountainous peninsula where a slave revolt has destroyed Syvlius, the richest of four city-states. Slaves in the other three are watching."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3206/banner.webp
 coordinates: [367, 355]
 zoomLevel: 2
@@ -16,44 +16,52 @@ review:
 relations:
   - { rel: culture, kind: inhabitedBy, target: "race-human-sylthik" }
 ---
-A mountainous island roughly 400 miles across, Kyagos rises from the waters between the Sea of Seven Snakes and the Alrock Ocean like a clenched fist of stone. The Aktarvkus Mountains dominate the interior—an impassable tangle of peaks, ravines, and wind-scoured passes that effectively divides the island into isolated coastal territories. This geography explains why Kyagos never unified into a single nation: four city-states emerged independently around the island's rim, each controlling its own slice of coast and whatever mountain approaches it could defend.
+Kyagos is a mountainous peninsula roughly 400 miles across, lying between the Sea of Seven Snakes and the Alrock Ocean. The Aktarvkus Mountains fill the interior with peaks and ravines, and the few passes through them are swept by wind. Crossing is so difficult that Kyagos never became a single nation. Four city-states grew up separately around the range instead: Vassum in the northwest, Syvlius beside Lake Shikaya, Tekos in the south, and Sy in the east. Each held its own stretch of coast and whatever mountain approaches it could defend.
 
-The Sylthik who rule these city-states measure worth in scars. Cheek-scars mark rank—one for minor distinction, five for the highest lords. Outsiders receive handkerchiefs around their necks marking them as rightless visitors. The economy runs on mining, the mines run on slaves, and for three centuries the Drasnian dwarves shipped from Gorath's Slaver's Coast have extracted Kyagos's legendary gems and metals from the deep shafts beneath the mountains. The trade settles the way the whole southern sea settles, in weighed silver rather than minted coin (worn openly here, and scarred like the men who carry it), priced against the cross-rate the Adron banks publish a continent away.
+The Sylthik are the human ruling caste of Kyagos. They ruled all four cities until the revolt and still rule three. They show rank with scars cut into the cheek. One scar marks a minor distinction, and the highest lords have five. Visitors are made to wear a handkerchief around the neck, which tells everyone that the law gives them no rights.
 
-That arrangement shattered recently. Syvlius, the largest and wealthiest city-state, burned. Slaves rose, a trade tower fell, and the Dead Moon Tribe swept down from Moonwood to finish what the uprising started. The other three city-states now face an island transformed—one quarter in chaotic ruin, the native humans emboldened, and every remaining slave watching to see what happens next.
+The economy depends on mining, and slaves do the mining. For three centuries, Drasnian dwarves shipped from Gorath's Slaver's Coast have dug gems and metals out of deep shafts under the mountains. Traders here pay in weighed silver, as they do across the southern sea, and value it by the exchange rate that the Adron banks publish a continent away. The people of Kyagos wear their silver openly and cut scars into it to match their own.
 
-#### Towns & Villages
+Recently the slaves of Syvlius rebelled. It was the largest and wealthiest of the city-states, and it burned. The trade tower that linked it to the astral current was pulled down, and the Dead Moon Tribe came south from Moonwood to help finish off the city. The tribe are the humans who held Kyagos before the Sylthik, and the victory has emboldened them. A quarter of Kyagos is now in chaos. Vassum, Tekos, and Sy still stand, and the slaves they hold are watching to see what happens next.
 
-The city-states don't exist in isolation. Smaller settlements dot the coasts and mountain approaches—mining camps grown into permanent towns, fishing villages that supply the cities, waypoints on the few safe routes through the interior. Most owe allegiance to whichever city-state controls their region, though that control has always been lighter than the city-states pretend.
+### Towns and villages
 
-##### Vassum's Sphere
+Smaller settlements lie along the coasts and the mountain approaches. Some are mining camps that grew into permanent towns, some are fishing villages that supply the cities, and others are stops on the few safe routes through the interior. Most owe allegiance to the city-state that holds the surrounding territory. The cities have less control over these settlements than they claim.
 
-**Eleza** — A mining town in the foothills southeast of Vassum, positioned where the road toward Mount Essel begins its climb. Before the revolution, Eleza processed ore coming down from smaller mountain operations before it continued to Vassum's warehouses. Now it's swollen with refugees who couldn't afford passage into Vassum proper.
+#### Vassum's territory
 
-**Eko** — Fishing village on the western coast, technically under Vassum's protection but practically independent. The villagers pay nominal tribute and otherwise ignore the city-state's existence. Their boats work the Sea of Seven Snakes despite the pirate risk—the fishing is good, and they know the coastal waters better than any raider.
+Eleza is a mining town in the foothills southeast of Vassum, where the road toward Mount Essel begins to climb. Before the revolution it processed ore from the smaller mountain operations and sent it on to Vassum's warehouses. Now it is crowded with refugees who could not afford passage into Vassum itself.
 
-**Tissen** — Southwestern coastal town near where the Jungula Serpentine peninsula meets the main island. Vassum uses Tissen as a naval outpost, such as it is—a few patrol boats watching for smugglers and pirates. The posting is considered punishment duty.
+Eko is a fishing village on the river that meets the western coast at Tissen. It is officially under Vassum's protection, but the villagers pay a token tribute and otherwise ignore the city. Their boats go downriver to work the coast even though pirates hunt there, because the fishing is good and they know those waters better than any raider does.
 
-##### Syvlius's Ruins
+Tissen stands on the coast southwest of Vassum, near the place where the Jungula Serpentine peninsula meets the rest of Kyagos. Vassum calls it a naval outpost, though the fleet is only a few patrol boats watching for smugglers and pirates. Sailors consider a posting there a punishment.
 
-**Shaz** — A waypoint town on the mountain roads between Vassum and Syvlius. Before the revolution, merchant caravans rested here; guards rotated through on patrol duty. Now Shaz is caught between factions—Drasnian refugees fleeing the chaos, Dead Moon patrols pushing south, and Vassum interests trying to maintain the trade route. No one's in charge.
+#### Around the ruins of Syvlius
 
-**Eiv** — Small settlement on the approaches to Syvlius, close enough that the smoke from the burning city was visible for days. Most residents fled during the revolution. Those who remained are now under the loose authority of whatever Drasnian faction controls the nearby district of the ruined city.
+Shaz is a stop on the mountain road between Vassum and Syvlius. Merchant caravans used to rest here, and guards rotated through on patrol. Today nobody is in charge. Drasnian refugees pass through on their way out of the ruined city, Dead Moon patrols are pushing south, and agents of Vassum are trying to keep the trade route open.
 
-**Shia** — Village on the shores of Lake Shikaya, now absorbed into the refugee camps that ring the lake. The distinction between "Shia village" and "Shikaya camps" has blurred—it's all one sprawling, chaotic settlement of freed slaves trying to build something new.
+Eiv is a small settlement on the approach to Syvlius, close enough that its people could see the smoke for days while the city burned. Most of them fled during the revolution. Those who stayed answer loosely to whichever Drasnian faction holds the nearest district of the city.
 
-##### Tekos's Territory
+Shia was a village on the shore of Lake Shikaya. The refugee camps that ring the lake have grown around it until nobody can say where the village ends. The whole shore is now one disorderly settlement of freed slaves who are trying to build something new.
 
-**Kilum** — Town in the southern foothills where the Tyatach River emerges from the Killing Hills. Kilum exists in a state of permanent tension—Kuru raiders come down from the hills regularly, and the town's militia has more combat experience than Tekos's actual army. The Tekosi lords resent this competence.
+#### Tekos's territory
 
-**Vim** — Eastern town near Lake Teklan, primarily agricultural. Vim's farms feed Tekos; Tekos's guards theoretically protect Vim. Since the revolution, those guards have been pulled back to the city, leaving Vim increasingly exposed to Kuru probing from the west.
+Kilum stands on a stream in the southern foothills, north of the Tyatach River and northwest of the Killing Hills. Kuru raiders come down from the hills so regularly that Kilum's militia has seen more combat than Tekos's army has. The lords of Tekos resent the militia for being better at the job.
 
-**Lus** — Southeastern settlement in the Mythlias jungle, as far from Tekos's direct control as you can get while still nominally being part of the city-state. Lus survives by trading with anyone—Tekosi merchants, Kuru hunters, even the occasional Ulvsjael who wanders out of Traevluong. The Tekosi consider this treasonous flexibility; the Lusians consider it survival.
+Vim is a farming town on the Sygum River, east of Lake Teklan. Its farms feed Tekos, and in return Tekos is supposed to guard it. Since the revolution those guards have been called back to the city, and Kuru scouts from the west are testing how well Vim can defend itself.
 
-##### Sy's Border
+Lus lies to the southeast in the Mythlias jungle, at the limit of the territory Tekos claims. The Lusians survive by trading with anyone who comes, including Tekosi merchants, Kuru hunters, and now and then an Ulvsjael werewolf who has wandered out of Traevluong. Tekos considers this treason.
 
-**Sygosa** — The largest settlement outside the four city-states, positioned on the southeastern coast where the Sygum River meets the sea. Sygosa serves as Sy's primary port—the city itself sits inland, away from the werewolf-haunted coast, so Sygosa handles maritime trade. It's a tense place, with silver worn openly and weapons never far from hand.
+#### Sy's port
 
-##### The Unaffiliated
+Sygosa is the largest settlement outside the four city-states. It stands on the southeastern coast at the mouth of the Sygum River and handles Sy's sea trade, since Sy itself was built inland, away from the werewolves who haunt the coast. People in Sygosa are always on edge. They wear silver openly and keep their weapons close to hand.
 
-**Istriv** — A fishing village on the far southwestern coast, in the no-man's-land between Vassum's reach and the Sea of Sighs. Istriv owes allegiance to no city-state and pays tribute to none. The villagers are poor, isolated, and stubbornly independent. They fish the dangerous waters near Viper Rapids and sell their catch to whoever shows up with coin.
+#### Outside the city-states
+
+Istriv is a fishing village on the far southwestern coast, on the Sea of Sighs and beyond Vassum's reach. It owes allegiance to no city-state and pays tribute to none. The villagers are poor and isolated, and they mean to stay independent. They fish the dangerous waters near Viper Rapids and sell their catch to anyone who can pay.
+
+<!-- author-notes -->
+- Eko was described as a village on the western coast whose boats work the Sea of Seven Snakes. The map draws it about 40 miles inland, on the river that reaches the sea at Tissen, and the water off Tissen is the Sea of Sighs. The text now follows the map.
+- The four city-states were described as standing around the island's rim. The map draws all four inland, around and among the mountains. The text now says they grew up around the range.
+- Kyagos was called an island. The map shows continuous land through Jungula Serpentine and the Sherivreen Jungle to Lethos, matching the peninsula in eoga and the original shacklands. The Sylthik are the human ruling caste (race-human-sylthik), and their rule in Syvlius ended with the revolt (syvlius).
+- The map draws Kilum on a separate stream north of the Tyatach, not where that river leaves the Killing Hills, and Vim on the Sygum east of Lake Teklan rather than by the lake.

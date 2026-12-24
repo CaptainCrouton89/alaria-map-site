@@ -2,7 +2,7 @@
 id: "3250"
 name: "Lethos"
 entityType: region
-blurb: "A waterlogged jungle peninsula extending south into the Sea of Sighs, Lethos is one of the smallest and strangest states in the Shacklands."
+blurb: "On this flooded jungle peninsula in the Sea of Sighs, druids bound the souls of three thousand Gorathi occupiers to the land."
 coordinates: [308, 349]
 zoomLevel: 3
 tags: ["state", "nation", "jungle", "shacklands"]
@@ -19,96 +19,110 @@ review:
   action: keep
   notes: "Coherent, on-theme Binding/Night-of-Roots narrative. Map-consistent: jungle peninsula into Sea of Sighs, borders Gorath to north, within Shacklands. Body names 7 villages but only 4 have pins (Ohoka/Tanekaha[=Tanekala]/Erua/Eptos); Altimarloch/Mangaone/Mintai + Qlyp Augo ruins lack pins. Explicitly councilless (Vigil) => no capital, matches no city pin. Keep."
 ---
-A waterlogged jungle peninsula extending south into the Sea of Sighs, Lethos is one of the smallest and strangest states in the Shacklands. Its five thousand inhabitants, Faeja, Darklings, druids, and the changed folk of Qlyp Augo, live scattered across seven villages in a land that is as much water as earth. The jungle here grows from standing pools; the trees rise from brackish floods; the paths between villages are more canoe routes than roads.
+Lethos is a jungle peninsula that extends south into the Sea of Sighs, and it is one of the smallest states in the Shacklands. Much of it is under water. The trees grow out of standing pools and brackish floods, and people travel between villages mostly by canoe. About five thousand people live here, in seven villages and the ruins of Qlyp Augo. They are Faeja, Darklings, druids, and the Rootborn, who are the changed descendants of Gorathi occupiers.
 
-Travelers from Gorath speak of Lethos with a particular silence. The empire's archives note it as "tribute-exempt, do not garrison," and no Gorathi soldier has set foot past the border in three hundred years. The official explanation is that Lethos has nothing worth taking: no farmland, no ore, no population worth assimilating. The unofficial explanation is older, stranger, and spoken only in certain taverns after too much wine: "the jungle remembers."
+Gorath, the empire across the border, conquered Lethos once and lost it. No Gorathi soldier has crossed the border in three hundred years. The empire's archives list Lethos as "tribute-exempt, do not garrison," and the official explanation is that it has no farmland, no ore, and too few people to be worth assimilating. Gorathi travelers avoid talking about the place. In certain taverns, after too much wine, they give an older reason: "the jungle remembers."
 
-#### The Binding of Qlyp Augo
+### The Binding of Qlyp Augo
 
-Three centuries ago, Gorath did conquer Lethos.
+Gorath's Fourth Legion crossed the border in the dry season of 412 PR and met little resistance. The Faeja withdrew into the deep jungle, and the Darklings hid in caves and ruins. Within two years the empire had built a provincial capital at Qlyp Augo, with stone towers and administrative buildings standing on filled swampland. It held a garrison of three thousand, along with the families and merchants who followed any Gorathi occupation.
 
-The Fourth Legion crossed the border in the dry season of 412 PR, meeting little resistance. The Faeja melted into the deep jungle; the Darklings retreated into caves and ruins. Within two years, the empire had established a provincial capital at what is now Qlyp Augo: stone towers rising from filled swampland, administrative buildings, a garrison of three thousand, and the families and merchants who followed any Gorathi occupation.
+The occupation lasted forty years. Reports to Azantir, the imperial capital, described the province as stable and mentioned only minor incidents. Soldiers wandered off patrol and were not found. There were strange sounds at night, and the men felt they were being watched.
 
-For forty years, the occupation held. The jungle was difficult, the natives elusive, but the province was stable enough. Reports to Azantir mentioned minor incidents: soldiers who wandered off patrol and weren't found, strange sounds at night, a persistent sense of being watched. Nothing actionable.
+The Faeja and Darklings were too few, too scattered, and too poorly armed to win a war. The druids who lived among them proposed a ritual instead. It would bind the soul of every Gorathi who died in Lethos to the land, so that the dead became part of the jungle along with their hatred and fear. The Faeja elders agreed, and the Darklings supplied the darkness the ritual needed. This was the Binding. Forty years passed before enough Gorathi soldiers had died for the ritual to work.
 
-The druids changed that.
+The jungle changed as the dead accumulated. Patrols found trees in different positions than the day before, and familiar paths led to places they did not know. Soldiers woke screaming from dreams of drowning, of being pulled into the earth, or of faces they recognized pressed against the inside of tree bark. The Darklings' darkness grew deeper, and things that were not Darklings began to move in it.
 
-The Faeja and Darklings couldn't win a conventional war: they were too few, too scattered, too poorly armed. But the druids who lived among them remembered older ways. They proposed a ritual that would bind the souls of the dying to the land itself. Every Gorathi who died in Lethos would not pass on. They would become part of the jungle: their hatred, their fear, their final moments woven into the trees and water and darkness.
+The provincial records end on the 15th of Third Quarter, 452 PR. That night is now called the Night of Roots. The next morning, Gorathi scouts from a border outpost found Qlyp Augo silent, with every building intact and every door closed. Three thousand people were gone. There were no bodies, no blood, and no signs of a fight. Roots had grown up through the stone floors overnight and run through every room, and when the scouts looked closely they saw the shapes of hands and screaming faces in them.
 
-The Faeja elders agreed. The Darklings provided the darkness. The druids began the Binding.
+A few hundred people survived. They came out of the swamps days later, no longer fully human, because the jungle had changed them and accepted them as its own. They became the Rootborn, and their descendants still live in the ruins.
 
-It took forty years because that's how long it took for enough soldiers to die.
+Gorath sealed the provincial records. Some were lost, and the empire deliberately destroyed the rest. One standing order survives in the military archives at Azantir: "Lethos is forbidden."
 
-The change was gradual. Patrols reported that the jungle felt wrong: trees in different positions than yesterday, familiar paths leading to unfamiliar places. Soldiers woke screaming from dreams of drowning, of being pulled into the earth, of faces they recognized pressed against the inside of bark. The darkness the Darklings commanded grew deeper, and things moved in it that weren't Darklings.
+### The Vigil
 
-Then came the Night of Roots.
+Lethos is governed by a council. Outsiders call it an "open council," and the locals call it the Vigil. Representatives of the seven villages meet twice a year at Xyrionn, a castle-sized tree stump in the central hills, and more often in a crisis. They settle disputes between villages and decide how to deal with the outside world. Their main work is maintaining the Binding.
 
-The provincial records end on the 15th of Third Quarter, 452 PR. The next morning, Gorathi scouts from a border outpost found Qlyp Augo silent. Every building stood intact. Every door was closed. Inside, nothing: no bodies, no blood, no signs of violence. Three thousand people simply gone. The only trace was the roots. Roots had grown up through the stone floors overnight, threading through every room, and when the scouts looked closely, they found the roots had shapes. Hands. Faces. The impression of screaming mouths.
+The bound souls strain to get free, and they strain hardest on Hollownight, when both moons are new. The seven villages stand where the Binding is weakest. Each one keeps shrines, performs rituals, and walks a set boundary to keep the dead quiet, and the Vigil coordinates that work.
 
-The survivors, a few hundred who'd somehow been changed rather than taken, emerged from the swamps days later. They were no longer fully human. The jungle had accepted them as its own. They became the Rootborn.
+No single person leads the Vigil, and a decision needs the agreement of at least five villages. This makes Lethos slow to act. It also makes the state very hard to take over, since there is no king to assassinate and no capital to capture.
 
-Gorath does not speak of what happened at Qlyp Augo. The provincial records were sealed, then lost, then deliberately destroyed. But somewhere in the military archives in Azantir, there is a single standing order: "Lethos is forbidden."
+### The seven villages
 
-#### The Watching Council
+Few of the villages have more than a few hundred residents. They are built on stilts or floating platforms so that they can move with the seasonal floods.
 
-Lethos is governed by what outsiders call an "open council," but the locals call the Vigil. Representatives from each of the seven villages meet at Xyrionn twice yearly, more often in times of crisis, to coordinate the ongoing maintenance of the Binding.
+#### Tanekaha
 
-The Binding requires tending. The souls woven into the jungle strain against their imprisonment, especially during the double-new moons of Hollownight. The seven villages are positioned at key points along the peninsula where the Binding's weave is thinnest, and each village maintains shrines, rituals, and boundary-walks that keep the dead quiescent. The Vigil coordinates these efforts, resolves disputes between villages, and makes decisions about contact with the outside world.
+Tanekaha lies near the Sea of Sighs. Most of its residents are Faeja who fish in waters other sailors avoid. They report that the Binding extends into the sea around the peninsula. Crews that sail too close have nightmares of drowning soldiers, and several captains swear they have seen Gorathi legionnaires marching beneath the waves.
 
-There is no single leader. Decisions require consensus from at least five villages. This makes Lethos slow to act but almost impossible to subvert: there is no king to assassinate, no capital to conquer.
+#### Altimarloch
 
-#### The Seven Villages
+Altimarloch is the largest village, and the closest to the rough track that passes for a road to Gorath. It handles what little lawful contact there is with the outside world. A few traders come, and now and then a traveler looking for something in the jungle. Gorathi officials occasionally deliver notices of the tribute exemption, and they never stay overnight. The Darklings here are more used to outsiders than those anywhere else in Lethos, though they are still wary of them.
 
-The villages of Lethos are small, rarely exceeding a few hundred residents. They are built on stilts or floating platforms, designed to move with the seasonal floods. Each has a character shaped by its position and role in maintaining the Binding.
+#### Mangaone
 
-**Tanekala** — The southernmost village, perched where the jungle meets the Sea of Sighs. Tanekala's residents are primarily Faeja fishers who venture into waters other sailors avoid. They report that the Binding extends into the sea around the peninsula: ships that approach too closely find their crews plagued by nightmares of drowning soldiers, and some captains swear they've seen Gorathi legionnaires marching beneath the waves.
+Mangaone is a Faeja village deep in the flooded interior, and the only way in is by canoe. Its residents are herbalists and poison-makers who tend gardens of the toxic plants that thrive in the soil of Lethos. They supply the other villages with medicines and ceremonial compounds, including the toxins that certain Binding rituals require.
 
-**Altimarloch** — The largest village, closest to what passes for a road to Gorath. Altimarloch handles the rare legitimate contact with the outside world: traders brave enough to enter Lethos, the occasional Gorathi official delivering tribute-exemption notices (they never stay overnight), and the even rarer traveler seeking something in the jungle. The Darklings here are the most comfortable with outsiders, though "comfortable" is relative.
+#### Erua
 
-**Mangaone** — A Faeja village deep in the flooded interior, accessible only by canoe. Mangaone's residents are herbalists and poison-crafters, tending gardens of the toxic plants that flourish in Lethos's unique soil. They supply the other villages with medicines, ceremonial compounds, and the specific toxins used in certain Binding rituals.
+Erua stands on one of the few patches of solid high ground in northern Lethos, northwest of Xyrionn. It is the druids' village. The druids who performed the Binding three centuries ago are still dying. The ritual needs them alive to anchor it and will not let them die. Part of Erua serves as a hospice for them, and part is a shrine. The other villages bring them food and comfort, and the druids maintain the deepest layer of the Binding's magic.
 
-**Erua** — Perched on one of the few areas of solid high ground in eastern Lethos, Erua is the village of the druids. Or rather, what remains of them. The druids who performed the Binding three centuries ago are still here, still alive, still dying. The ritual requires living anchors, and they have been unable to fully die ever since. Erua is part village, part hospice, part shrine. The other villagers bring them food and comfort; in return, the druids maintain the deepest layer of the Binding's magic.
+#### Ohoka
 
-**Ohoka** — A Darkling village in the deep jungle, where the canopy is so thick that true daylight never reaches the forest floor. Ohoka's residents are the keepers of the darkness, the specialists who ensure that the supernatural shadow blanketing Lethos remains deep enough to hide and strong enough to trap. They are also the closest thing Lethos has to a military: when threats arise, Ohoka's hunters move through the darkness to eliminate them.
+Ohoka is a Darkling village in the deep jungle, where the canopy is so thick that daylight never reaches the ground. Its residents maintain the supernatural darkness that covers Lethos, keeping it deep enough to hide the villages and strong enough to trap intruders. Ohoka's hunters are also the closest thing Lethos has to an army. They use the darkness to find threats and kill them.
 
-**Mintai** — Built around a freshwater spring that somehow remains clear despite the brackish swamp surrounding it, Mintai is the village of memory. Its residents, a mix of Faeja, Darklings, and a few Rootborn, maintain the oral histories of Lethos, including the true account of the Binding and the Night of Roots. They are the only ones who speak the names of the Gorathi dead, because someone must remember them to keep them bound.
+#### Mintai
 
-**Eptos** — The newest village, established only a century ago near the ruins of Qlyp Augo. Eptos serves as a buffer between the ruins and the living jungle, monitoring the Rootborn and ensuring that whatever sleeps in the drowned towers stays sleeping. Its residents are grim, fatalistic, and drink more than the other villages consider healthy.
+Mintai is built around a spring that stays fresh and clear in the middle of a brackish swamp. Faeja, Darklings, and a few Rootborn live here and keep the oral histories of Lethos, including the true account of the Binding and the Night of Roots. They are the only people who speak the names of the Gorathi dead. The dead stay bound only while someone remembers them, so the names have to be kept.
 
-#### The Jungle That Remembers
+#### Eptos
 
-Lethos is dangerous to outsiders in ways that have nothing to do with conventional threats.
+Eptos is the newest village, founded a century ago near the ruins of Qlyp Augo. Its residents watch the Rootborn and try to make sure that whatever sleeps in the drowned towers does not wake. They are grim, fatalistic people, and the other villages think they drink too much.
 
-The Binding did what it was designed to do: it wove the souls of three thousand dead Gorathi into the land itself. But souls are not passive things. They strain. They hate. They remember. A traveler walking the jungle paths might feel watched, might hear whispers in languages they don't speak, might wake from sleep convinced someone was standing over them. These are the dead, pressing against the boundaries of their prison.
+### Dangers of the jungle
 
-Worse things happen to those who stay too long.
+The souls of three thousand Gorathi are bound into this land, and they are conscious and angry. A traveler on the jungle paths may feel watched, hear whispers in a language they do not speak, or wake up certain that someone was standing over them. The longer an outsider stays, the more dangerous Lethos becomes.
 
-The darkness in Lethos is unnatural. Even at noon, even in clearings, the light feels thin, filtered through something that isn't just canopy. At night, the darkness is absolute: thick enough to feel against your skin, deep enough that even magical light seems muted. The Darklings command this darkness, shape it, move through it freely. Outsiders are not so lucky.
+The light is thin even at noon in an open clearing. At night the darkness is total. It is thick enough to feel against the skin, and it dims magical light. Darklings can shape it and move through it freely. Outsiders cannot.
 
-The water cannot be trusted. Pools that look shallow go down forever. Rivers run in directions that change between visits. Thirst becomes dangerous. Water is everywhere, but the wrong water kills slowly, filling the drinker's dreams with the last moments of soldiers who drowned three centuries ago.
+The water is unreliable. Some pools that look shallow have no bottom, and rivers change direction between one visit and the next. Finding safe drinking water is a serious problem despite the floods. The wrong water kills slowly, and it fills the drinker's dreams with the last moments of soldiers who drowned three centuries ago.
 
-And then there are the roots.
+Roots grow through the soil, up out of the water, and along the trunks of trees. Most are ordinary. A few carry pieces of the Binding, and these are almost impossible to pick out. They reach for living people, usually to absorb them into the Binding and only rarely to kill them outright. A traveler who sleeps too close may wake to find roots growing through their blanket, their clothes, and their flesh. The villagers know how to treat this, and outsiders do not.
 
-They grow everywhere in Lethos: through the soil, up through the water, along the surfaces of trees. Most are ordinary. Some are not. The roots that carry pieces of the Binding are subtle, almost invisible, and they reach for the living, rarely to kill and more often to incorporate. To remember. A traveler who sleeps too close to the wrong roots might wake to find them growing through their blanket, their clothing, their flesh. The villages know how to treat this. Outsiders don't.
+### Relations with Gorath
 
-#### Relations with Gorath
+Gorath's standing orders forbid military operations in Lethos. The army's memory of the Night of Roots is distorted, and officially denied, but it is strong enough that no ambitious general proposes changing them. Emperor Veramus has not tried either. He is sixty-three and needs a victory to keep his throne, so he has pushed for gains in Nashua, on the coast, in the slave-pens, and in the Moon Wilds all at once. No emperor in three centuries has been more desperate, and he still leaves Lethos alone.
 
-Lethos exists because Gorath allows it to.
+The empire could hurt Lethos without sending a soldier. It could apply economic pressure, tighten the border, or encourage bandits and raiders. It does none of these. The tribute exemption officially records Lethos as too poor to tax, border patrols stay on their own side, and merchants who trade with Lethos face no penalty.
 
-This is both more and less true than it appears. Gorath's standing orders forbid military operations in Lethos, and the institutional memory of the Night of Roots, however distorted and denied, ensures that no ambitious general proposes changing this. Not even now. Emperor Veramus is sixty-three and unmaking himself by opening every front he can reach to prove he can still win one; he has reached for Nashua, for the coast, for the slave-pens, and for the Moon Wilds all at once. He has not reached for Lethos. Whatever the sealed order in the Azantir archives actually knows, the peninsula remains the one border the most desperate emperor in three centuries still will not cross. But the empire could still make Lethos's existence difficult through economic pressure, border enforcement, or simply encouraging bandits and raiders.
+People in Lethos disagree about the reason. Many put it down to fear. Others think Gorath has calculated that it is cheaper to let Lethos watch the Sea of Sighs than to garrison the peninsula itself. A few whisper that someone in Azantir knows the truth about the Binding, and understands that a war with Lethos would end by setting the dead free.
 
-Instead, Gorath does none of these things. Lethos receives a "tribute exemption," a bureaucratic category that officially recognizes it as too poor to be worth taxing. Gorathi border patrols stay on their side of the line. Merchants who trade with Lethos face no official sanctions.
+### Player hooks
 
-Some in Lethos believe this is fear. Others believe it's calculation: better to have someone watching the Sea of Sighs than to garrison the peninsula yourself. A few whisper that someone in Azantir knows the truth about the Binding and understands that a war with Lethos would not end with Lethos defeated. It would end with the dead finally released.
+#### The Binding weakens
 
-#### Player Hooks
+The druids of Erua report that the Binding has been weakening for decades. The rituals take more effort every year, the dead are more restless, and the roots are more aggressive. The druids need someone to find out why, and whether it can be reversed.
 
-**The Binding Weakens** — The druids of Erua report that the Binding has been weakening for decades. The maintenance rituals require more effort each year; the dead are more restless; the roots grow more aggressively. Someone needs to find out why, and whether it can be reversed.
+#### Rootborn secrets
 
-**Rootborn Secrets** — A Rootborn has contacted outsiders for the first time in living memory, claiming to have information about something buried beneath Qlyp Augo. Something the original Gorathi found. Something that might be why the druids chose this particular place for the Binding.
+For the first time in living memory, a Rootborn has sought out people from beyond Lethos. They claim to know about something buried beneath Qlyp Augo, which the Gorathi found during the occupation. It may be the reason the druids chose that place for the Binding.
 
-**Veleth's Heir** — The druid at Xyrionn is finally dying, truly dying, after centuries of maintaining their vigil. They need a successor, someone willing to learn the maze, the Binding, and the names of three thousand dead. They're looking beyond Lethos, because everyone in Lethos knows what the job actually requires.
+#### Veleth's heir
 
-**Gorathi Descendants** — Somewhere in Azantir, an old family keeps records of the Fourth Legion. They know their ancestors disappeared in Lethos three centuries ago. They've hired adventurers to enter Qlyp Augo and find proof of what happened, or perhaps find survivors.
+Veleth, the druid who lives in the root maze at Xyrionn, has kept watch there for centuries and is now dying. They need a successor who will learn the maze, the Binding, and the names of three thousand dead. Veleth is looking outside Lethos, because everyone in Lethos knows what the job requires.
 
-**The Sea Remembers** — Ships near Lethos have been disappearing with increasing frequency. The Faeja of Tanekala believe the Binding is spreading, that the dead are no longer content with the jungle, that they're reaching into the Sea of Sighs. If this continues, the major shipping lanes around the peninsula will become impassable.
+#### Gorathi descendants
+
+An old family in Azantir keeps records of the Fourth Legion and knows that its ancestors disappeared in Lethos three centuries ago. The family is hiring adventurers to enter Qlyp Augo and bring back proof of what happened, or find survivors.
+
+#### The sea remembers
+
+Ships near Lethos are disappearing more and more often. The Faeja of Tanekaha believe the Binding is spreading, and that the dead are now reaching out of the jungle into the Sea of Sighs. If it continues, the major shipping lanes around the peninsula will become impassable.
+
+<!-- author-notes -->
+Facts changed in the prose pass, to agree with the map:
+
+- The village was spelled "Tanekala". The map label and the pin (tanekaha.md) both read Tanekaha.
+- Tanekaha was called the southernmost village. On the map Mangaone lies well south of it. The page now says only that Tanekaha is near the Sea of Sighs.
+- Erua was placed in the east. The map shows it in the north, northwest of Xyrionn in the central hills.
+- In “Rootborn secrets” the Rootborn initiates contact beyond Lethos. The Rootborn already receive visitors to the ruins, trade with Eptos and vote at Xyrionn (creature-gillykin and qlyp-augo).

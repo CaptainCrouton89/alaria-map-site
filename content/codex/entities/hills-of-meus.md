@@ -2,68 +2,58 @@
 id: "2023"
 name: "Hills of Meus"
 entityType: wilderness
-blurb: "The Hills of Meus are a transitional zone between the Cerulean Crests and the central Dalizi Highlands, a region of rolling terrain that provides the…"
+blurb: "Rolling grassland between the Cerulean Crests and the Jackal Mountains, with the easiest walking in the Dalizi Highlands. Prospectors still search it for the copper that Meus found."
 coordinates: [364, 502]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L5065"]
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-The Hills of Meus are a transitional zone between the Cerulean Crests and the central Dalizi Highlands, a region of rolling terrain that provides the easiest walking in an otherwise difficult landscape. The hills are named for Meus, a legendary Dalizi prospector whose fate became a cautionary tale about highland wealth.
+The Hills of Meus are rolling country between the Cerulean Crests and the central Dalizi Highlands, and they offer the easiest walking in an otherwise difficult landscape. They are named for Meus, a Dalizi prospector who found a fortune in copper three centuries ago and disappeared when he went back for it. The Dalizi tell his story as a warning about highland wealth.
 
-#### Geography
+### Geography
 
-The Hills of Meus cover roughly forty square miles between the northern Cerulean Crests and the southern slopes of the Jackal Mountains. The terrain is gentler than anywhere else in the highlands—rolling grassland with scattered rock outcrops, elevations between 4,000 and 6,000 feet, and slopes manageable without climbing.
+The hills cover roughly forty square miles between the eastern slopes of the Cerulean Crests and the western end of the Jackal Mountains. The terrain is gentler than anywhere else in the highlands: grassland with scattered rock outcrops, at elevations between 4,000 and 6,000 feet, on slopes a traveler can walk without climbing.
 
-The Rivoleta River cuts through the eastern hills, providing reliable water along a corridor that sees most of the traffic through the region. The western hills are drier, with water available only from scattered springs.
+The Rivoleta River cuts through the western hills. It provides reliable water, and most of the traffic through the region follows it. The eastern hills are drier, with water only at scattered springs.
 
-The vegetation is primarily grass and low shrubs, with occasional stands of pine in protected valleys. The soil is thin but present—a luxury in the rocky highlands. During summer, the hills are almost pleasant: green grass, moderate temperatures, and visibility that extends for miles.
+Grass and low shrubs cover most of the ground, with occasional stands of pine in protected valleys. The soil is thin, though much of the highlands is bare rock and has none. In summer the grass is green, the temperatures are moderate, and a traveler can see for miles.
 
-#### The Legend of Meus
+### The legend of Meus
 
-According to Dalizi tradition, Meus was a prospector from the lowland state of Kagoro who explored the Cerulean Crests three centuries ago. He allegedly found a deposit of pure copper, not ore requiring smelting but native copper in sheets and nuggets, easily extracted and immensely valuable.
+Meus came from the lowland state of Kagoro and explored the Cerulean Crests three centuries ago. According to Dalizi tradition, he found native copper there, lying in sheets and nuggets that needed no smelting. It was easy to extract and immensely valuable.
 
-Meus returned to the lowlands with samples and organized an expedition to exploit his find. The expedition entered the hills that now bear his name and was never seen again. Subsequent searches found no trace of Meus, his party, or the copper deposit.
+He returned to the lowlands with samples and organized an expedition to exploit the find. The expedition entered the hills that now bear his name and was never seen again. Later searches found no trace of Meus, his party, or the copper.
 
-Theories about Meus's fate include:
+The Dalizi explain the disappearance in several ways. The plainest account is that the expedition died of exposure, starvation, or accident, and the bodies were never found. Others hold that a rival learned of the find and had the party killed, or that they met one of the highlands' many other dangers. There are also Dalizi who believe the deposit was cursed and that Meus found something he shouldn't have.
 
-- **Lost in the highlands** — The expedition died of exposure, starvation, or accident, and the bodies were never found
-- **Killed by rivals** — Someone learned of the find and eliminated the competition
-- **Killed by something else** — The highlands have many dangers; Meus may have encountered one
-- **The deposit was cursed** — Some Dalizi believe Meus found something he shouldn't have
+Prospectors have searched the hills and the surrounding Cerulean Crests ever since. None have found the deposit, and many have died looking.
 
-The legend has inspired centuries of prospectors to search the Hills of Meus and the surrounding Cerulean Crests. None have found Meus's deposit. Many have found their own graves.
+### What Meus found
 
-**GM Information:** Meus was real, and he did find a copper deposit—but it wasn't natural copper. He stumbled upon one of the Vetharak civilization's abandoned mining sites, where they had extracted copper for their dream-channeling infrastructure. The "sheets and nuggets" he found were refined copper left behind when the site was abandoned.
+This section is for the GM. Meus was real, and so was his copper, but it had already been refined. He had stumbled on an abandoned mining site of the Vetharak civilization, the pre-human builders whose ruins stand throughout the highlands. They extracted copper here for the works that channeled the dreams of the titan sleeping beneath the Thundering Mountains. The sheets and nuggets were refined metal they left behind when they abandoned the site.
 
-The site is real and still exists, buried under centuries of sediment in a narrow canyon in the eastern Cerulean Crests. What Meus didn't realize, and what killed his expedition, is that the site is also a dream-node, and the refined copper is saturated with the titan's dream-energy. Extended exposure causes vivid hallucinations, disorientation, and eventually a waking dream-state from which victims don't return. Meus and his expedition are still there, in a sense—their bodies died of exposure while their minds wandered the titan's dreams.
+The site still exists, buried under centuries of sediment in a narrow canyon in the eastern Cerulean Crests. It is also a dream-node, a place where the titan's dream-energy gathers, and the refined copper is saturated with that energy. Extended exposure causes vivid hallucinations and disorientation, and eventually a waking dream from which victims don't return. This is what killed the expedition. Meus and his people died of exposure in the canyon while their minds wandered the titan's dreams, and their minds are still there.
 
-**Plot hook:** Finding the Meus deposit would give access to dream-touched copper, which could be valuable for certain magical applications—or could be used to deliberately enter the titan's dream-space. The deposit is also evidence of the Vetharak civilization's presence, potentially leading to Vetharak proper.
+A party that finds the deposit gains a supply of dream-touched copper. It could be valuable for certain kinds of magic, or it could be used to enter the titan's dream-space deliberately. The site is also evidence of the Vetharak civilization, and it could lead a party to the city of Vetharak itself.
 
-#### Current Status
+### Who uses the hills
 
-The Hills of Meus are technically unclaimed, like most of the Dalizi Highlands. No state has extended formal authority here, and no permanent population exists. The hills are used by:
+The Hills of Meus are unclaimed, like most of the Dalizi Highlands. No state has extended formal authority here, and nobody lives in the hills permanently. Most of the people met here are travelers moving between the Chull Lands, the Cerulean Crests, and the eastern highlands. A few shepherds bring flocks up in the summer months, though the distance from the lowlands keeps their numbers small. Hunters come for the modest game, and prospectors still come for Meus's copper.
 
-- **Travelers** — Anyone moving between the Chull Lands, the Cerulean Crests, and the eastern highlands
-- **Shepherds** — Occasional grazing during summer months, though the distance from the lowlands limits this
-- **Prospectors** — Optimists still searching for Meus's copper
-- **Hunters** — The hills support modest game populations
+The hills are safer than most of the highlands. They are too dry for chulls, too far from the Foggy Mountains for Moon Goblins, and too far from the Troyan Mountains for ogres. Dire jackals range through occasionally, and travelers still have to reckon with the weather, the terrain, and the distance from help.
 
-The lack of major hazards makes the Hills of Meus a relative haven. There are no chulls (too dry), no Moon Goblins (too far from the Foggy Mountains), and no ogres (too distant from the Troyan range). Dire jackals range through occasionally, and the usual highland hazards (weather, terrain, isolation) apply, but the hills are safer than most highland areas.
+### The waystation proposal
 
-#### Strategic Value
+The hills sit at the center of the western Dalizi Highlands, and whoever held them could watch the traffic between the Titan Stairs, the Chull Lands, the Cerulean Crests, and the approaches to the Jackal Mountains. No state has tried. An outpost in the highlands would be expensive to maintain, and the traffic isn't valuable enough to pay for one.
 
-The Hills of Meus occupy a central position in the western Dalizi Highlands, providing relatively easy movement between the major terrain features. Control of the hills would allow monitoring of traffic between the Titan Stairs, the Chull Lands, the Cerulean Crests, and the approaches to the Jackal Mountains.
+Several Dalizi states have discussed building a waystation here, a protected stopping point for highland travelers. The proposals never advance far. Many states would share the cost while most of the benefit went to merchants and adventurers, and a joint venture on unclaimed land is difficult to negotiate.
 
-No one has bothered. The traffic isn't valuable enough to justify establishing a presence, and maintaining any outpost in the highlands would be expensive. The hills remain a through-route, not a destination.
+### Surrounding country
 
-Several Dalizi states have discussed building a waystation in the Hills of Meus—a protected stopping point for highland travelers. The proposals never advance far. The cost would be shared among many states, the benefit would accrue mainly to merchants and adventurers, and the political complexities of joint ventures in unclaimed territory make negotiation difficult.
+The Jackal Mountains rise to the east, and the Hills of False Rubies, known for their worthless red crystals, lie to the northeast. Travelers heading west across the hills reach the copper-rich Cerulean Crests and the River of Petals. To the east, the Chalaari River offers another route down to the lowlands.
 
-#### Related Locations
-
-- Cerulean Crests — South, the copper-rich mountains
-- Rivoleta River — East, cutting through the hills
-- River of Petals — South, accessible via the hills
-- Hills of False Rubies — Northeast, the disappointing crystals
-- Jackal Mountains — North, the central spine
-- Chalaari River — East, alternate route to the lowlands
+<!-- author-notes -->
+- The Rivoleta River was moved from the eastern hills to the western hills, and the dry side from west to east. The painted map draws the Rivoleta west of the hills and the Chalaari River east of them.
+- The titan beneath the Thundering Mountains and the city of Vetharak are described in jackal-mountains.md.
+- The painted map puts the Cerulean Crests and the River of Petals west of the hills, not south, and the main Jackal range east of them, not north.

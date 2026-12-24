@@ -44,7 +44,7 @@ Two of these places matter most. Enera Savaci, in the middle of Amholia Greras, 
 
 Melera can be freed by playing Faesong in one of these places, loudly enough and for long enough that the world there follows the live music and stops following the Score. It has to be true Faesong. Most bards who touch it only reproduce fragments, so a party will probably need a druid who can hear the whole melody, and enough people to protect the players until it takes hold.
 
-If it works, time stops running in order in that place. Things that happened years apart may happen together, and what is real there depends on what Melera is singing. The change cannot be undone, and it can spread beyond the grove where it began. A GM should treat success as the end of the current age. Melera owes nothing to the people who freed her, and she has had more than a billion years of captivity to come out of.
+If it works, time stops running in order in that place. Things that happened years apart may happen together, and what is real there depends on what Melera is singing. The change cannot be undone, and it can spread beyond the grove where it began. A GM should treat success as the end of the current eon. Melera owes nothing to the people who freed her, and she has had more than a billion years of captivity to come out of.
 
 ### Who stands in the way
 

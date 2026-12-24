@@ -10,52 +10,56 @@ sources: ["all_sections_formatted/Rimihuica.md#L2745"]
 relations:
   - { rel: spatial, kind: within, target: "2758" }
 ---
-The elevated northwestern interior of Mueras, a region of rocky, wind-scoured hills separating the Hammer Coast from the approaches to Labyrinth Sound. The Highlands are the forgotten corner of Mueras—too poor to interest the merchant-kings, too harsh to support large populations, but stubbornly inhabited by those who value freedom over comfort.
+The Mueras Highlands are the elevated northwestern interior of Mueras, a region of rocky, wind-scoured hills separating the Hammer Coast from the approaches to Labyrinth Sound. They are too poor to interest the merchant-kings and too harsh to support a large population. The people who stay are herders and miners who value freedom over comfort.
 
-The terrain rises from the coastal settlements to perhaps a thousand feet above sea level, then rolls in broken waves of rock and thin soil toward the Dustwind Plateau. Sparse vegetation clings to sheltered valleys; the exposed ridges are bare stone, polished by wind and time. Rain falls here more often than on the plateau below, but the rocky ground sheds water quickly, leaving little for human use.
+The terrain rises from the coastal settlements to perhaps a thousand feet above sea level, then rolls in broken waves of rock and thin soil toward the Dustwind Plateau. Sparse vegetation clings to sheltered valleys, while the exposed ridges are bare stone, polished by the wind. Rain falls here more often than on the plateau below, but the rocky ground sheds water quickly and leaves little for people to use.
 
-#### The Commons
+### The commons
 
-The Highlands are sometimes called "the commons"—the one part of Mueras no merchant-king has bothered to claim. The soil won't support farming, the harbors don't exist, and the mineral deposits are too scattered to monopolize profitably. What remains is grazing land for those hardy enough to work it and mines for those desperate enough to dig.
+The Highlands are sometimes called "the commons" because no merchant-king has claimed them. The soil won't support farming, there are no harbors, and the mineral deposits are too scattered to monopolize profitably. That leaves grazing land for those hardy enough to work it and mines for those desperate enough to dig.
 
-The commons folk owe allegiance to no house. They pay no harbor fees, swear no pilot oaths, and answer to no council. This makes them poor by coastal standards—they have no access to the trade networks that create Mueran wealth—but free in ways the city-dwellers aren't. A commons herder owns his flock, his time, and his choices.
+The commons folk owe allegiance to no house. They pay no harbor fees, swear no pilot oaths, and answer to no council. They are poor by coastal standards, because they have no access to the trade networks that create Mueran wealth, but they have freedoms the city-dwellers lack. A commons herder owns his flock and decides for himself how to spend his days.
 
-#### Yngli Herders
+### Yngli herders
 
-The primary inhabitants of the Highlands are Yngli herding communities, tending small flocks of the hardy goats that can survive on scrub vegetation and rocky terrain. The Yngli presence here predates human settlement—these hills were among the first places the silent folk fled when they left the coastal cities generations ago.
+Most of the people in the Highlands are Yngli, a one-eyed people who cannot speak. Their herding communities tend small flocks of hardy goats that can survive on scrub and rocky ground. The Yngli were here before any humans settled the hills, which were among the first places they fled to when they left the coastal cities generations ago.
 
-The Highland Yngli maintain a semi-nomadic existence, moving their flocks between seasonal grazing areas. They've developed breeds of goat specifically suited to the terrain: small, agile animals that can climb near-vertical rock faces and survive on vegetation other livestock would reject. The wool and milk sustain the herders; surplus is traded at the plateau's edge.
+The Highland Yngli are semi-nomadic and move their flocks between seasonal grazing areas. They have bred goats to suit the terrain: small, agile animals that can climb near-vertical rock faces and live on vegetation other livestock would reject. The herders live on the wool and milk, and trade the surplus at the plateau's edge.
 
-Communication between Yngli communities relies on visual signals—patterns of colored cloth hung from prominent rocks, smoke signals, and the elaborate sign language all Yngli share. A message can cross the Highlands in hours, passing from community to community faster than any rider.
+Yngli communities send messages to one another by sight. They hang patterns of colored cloth from prominent rocks, light smoke signals, and use the elaborate sign language all Yngli share. Passed from community to community, a message can cross the Highlands in hours, faster than any rider.
 
-#### Mining Operations
+### Mining operations
 
-Scattered through the Highlands are small mining operations extracting iron and copper from shallow deposits. The ore quality is mediocre, the working conditions harsh, and the profits thin—but the mines provide employment for humans who have no other options and metal for communities that can't afford imported goods.
+Small mines are scattered through the Highlands, extracting iron and copper from shallow deposits. The ore is mediocre, the working conditions are harsh, and the profits are thin. The mines still provide work for humans who have no other options, and metal for communities that can't afford imported goods.
 
-Most mines are independent operations, family-owned and family-worked. A few larger operations have backing from minor merchant families hoping to establish a foothold outside the major houses' control. These backed mines produce slightly more efficiently but answer to distant masters who care only about output.
+Most mines are independent, owned and worked by a single family. A few larger ones are backed by minor merchant families hoping to establish a foothold outside the major houses' control. The backed mines produce slightly more efficiently, but they answer to distant owners who care only about output.
 
-The relationship between miners and Yngli herders is complex. They share the Highlands, compete for water in dry seasons, and occasionally clash over grazing rights near mine tailings. But they also trade—Yngli wool and goat products for metal tools and hardware—and a rough mutual respect has developed over generations.
+Miners and Yngli herders compete for water in dry seasons and occasionally clash over grazing rights near mine tailings. They also depend on each other for trade, with Yngli wool and goat products going to the mines in exchange for metal tools and hardware. Over generations the two groups have developed a rough mutual respect.
 
-#### Highland Mercenaries
+### Highland mercenaries
 
-When the merchant-kings need expendable muscle, they recruit from the Highlands. Commons folk know the terrain, can survive on minimal supplies, and have few qualms about violence—life in the Highlands doesn't encourage gentleness. The pay for mercenary work is good by Highland standards; the survival rate is not.
+When the merchant-kings need fighters they can afford to lose, they recruit from the Highlands. Commons folk know the terrain, can survive on minimal supplies, and have few qualms about violence after the lives they have led. The houses pay well by Highland standards, and many recruits die on the job.
 
-Highland mercenaries serve as caravan raiders, scouts, irregular soldiers, and occasionally assassins. They're deployed against rival houses' interests, never against the recruiting house's own operations—a mercenary who attacks his employer's caravans won't find future work. The arrangement is understood by all parties, and a kind of professionalism has developed around it.
+Highland mercenaries serve as caravan raiders, scouts, irregular soldiers, and occasionally assassins. The house that hires them sends them against its rivals. A mercenary who attacks his own employer's caravans won't find work again, and everyone involved understands this, so most of them keep to their contracts.
 
-Veterans who survive their mercenary years sometimes return to the Highlands with enough coin to establish their own herds or mines. Others develop a taste for violence and coin that the Highlands can't satisfy. These become permanent mercenaries, hiring out to whoever pays, eventually dying in some distant conflict. Few grow old in this profession.
+Veterans who survive sometimes return to the Highlands with enough coin to start their own herds or mines. Others develop a taste for violence and coin that the Highlands can't satisfy. They hire out permanently to whoever pays, and most of them die in some distant conflict. Few grow old in this profession.
 
-#### The Cave Networks
+### The cave networks
 
-The Highlands are honeycombed with caves—some natural, carved by water through limestone; others artificial, remnants of old mining operations or deliberate excavation. Local legend claims the caves connect, forming a network that spans the entire Highland region and extends down to the coast.
+The Highlands are honeycombed with caves. Some are natural, carved by water through limestone, and others are old mine workings or were dug deliberately. The commons folk tell a legend that the caves all connect, forming a network that spans the entire region and extends down to the coast.
 
-The legends may have truth. Yngli communities use certain cave systems for shelter during storms, for storage, and for purposes they don't discuss with outsiders. Human explorers who've mapped portions of the network report extensive passages, some clearly worked by intelligent hands, leading in directions that would eventually reach Labyrinth Sound—or beneath it.
+There is some evidence for the legend. Human explorers who have mapped portions of the network report extensive passages, some clearly worked by intelligent hands, leading in directions that would eventually reach Labyrinth Sound or run beneath it. Yngli communities use certain caves for storage, for shelter during storms, and for purposes they won't discuss with outsiders.
 
-What lives in the deeper caves is unclear. The Yngli won't discuss it. Human miners who dig too deep sometimes break into existing passages and report strange sounds, odd air currents, and occasionally glimpses of movement in the darkness. Most seal these breaches immediately. The few who don't tend to have accidents shortly afterward.
+The Yngli also refuse to discuss what lives in the deeper caves. Human miners who dig too deep sometimes break into existing passages, and they report strange sounds, odd air currents, and occasional glimpses of movement in the darkness. Most seal the breach immediately. The few who don't tend to have accidents shortly afterward.
 
-#### Relations with the Coast
+### Relations with the coast
 
-The Highlands exist in a strange relationship with coastal Mueras—ignored by the merchant-kings, yet essential to their operations. Highland timber (what little exists) supplements Taflex supplies. Highland ore provides metal for tools and ships. Highland mercenaries fight their proxy wars. Highland goat products feed workers too poor for better.
+The merchant-kings depend on Highland labor and supplies even though they leave the herders and miners to govern themselves. The little timber that grows here supplements the supply from the Taflex Forest. Highland ore provides metal for tools and ships, Highland goat products feed workers too poor for anything better, and Highland mercenaries fight the houses' proxy wars.
 
-This relationship is entirely on coastal terms. The merchant-kings take what they need, pay as little as possible, and offer nothing in return except the negative: they don't claim the Highlands, don't tax the herders, don't regulate the mines. For the commons folk, this is enough. They've seen what merchant-king attention does to a place, and they prefer neglect.
+The coast sets the terms. The merchant-kings take what they need and pay as little as possible. In return they leave the Highlands unclaimed, the herders untaxed, and the mines unregulated. For the commons folk, this is enough. They have seen what happens to places the merchant-kings take an interest in, and they prefer to be neglected.
 
-The arrangement is stable but not permanent. As the Taflex timber grows scarcer and shadow-trade becomes more profitable, some houses are looking at the Highlands with new interest. Rich mineral deposits may lie deeper than current operations reach. The cave networks might offer alternative routes bypassing pilot-guild control. The commons' independence may be a luxury the merchant-kings eventually decide they can't afford.
+That neglect may not last. As Taflex timber grows scarcer and the shadow-trade becomes more profitable, some houses are looking at the Highlands with new interest. Rich mineral deposits may lie deeper than the current mines reach, and the caves might offer routes that bypass the pilot guilds, who control passage through Labyrinth Sound. If either proves true, the merchant-kings may decide they can no longer afford to leave the commons independent.
+
+<!-- author-notes -->
+- What lives in the deeper caves, who worked the passages, and what causes the accidents that befall miners who leave a breach open have not been settled.
+- The Highlands are unclaimed, but they are not the only unclaimed part of Mueras. `mueras.md` says no merchant-king has claimed the Beak either.

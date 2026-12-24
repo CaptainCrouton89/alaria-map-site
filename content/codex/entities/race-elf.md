@@ -12,13 +12,15 @@ review:
   aiWritten: false
   action: keep
 ---
-Elves are a race of fiercely independent, ancient, culturally rich people. With lifespans five times the length of a humans', elves have a much broader perspective on life and the world around them, and a lot more time to explore and refine their passions. Wars, politics, and the frivolities of other races are far less important to most elven cultures.
+Elves are a race of fiercely independent, ancient, culturally rich people. With lifespans five times the length of a human's, elves have a much broader perspective on life and the world around them, and a lot more time to explore and refine their passions. Wars, politics, and the frivolities of other races are far less important to most elven cultures.
 
 ### Origin and kinship
 
-Elves are not Gaea's work. They were made by the druids, the ancient nature-race that came into the world alongside Gaea and worked Faesong, the ambient music of Melera, rather than her Kethic. The druids never died of natural causes, but they were being killed off all the same, thinning across the millions of years until only a handful were left. Before they were gone they made successors. Around two and a half million years ago, in the span the elves themselves call the Walk of Elves, the druids shaped a people from the branches of trees, the stone and mud of riverbeds, and a measure of their own life, and made them in their own image: the pointed ears, the slender build, the long sight, the same love of growing things. Elves were skilled at whatever they turned to, and they spread fast, sharing the world with the dragons for an age.
+The druids made the elves. The druids are an ancient nature-race who came into the world alongside Gaea, the Earth Mother. She made her creatures through Kethic, and the druids worked with Faesong, the ambient music of Melera. Druids never die of natural causes, but they can be killed, and over millions of years so many have been killed that only a handful remain. As their numbers fell, they decided to make a people to come after them.
 
-The substance they were cut from is why elves stand apart from the rest of Alaria's peoples. The flesh family of humans, beastmen, giants, and trolls was grown by Gaea through Kethic, and those lines cross freely with one another. Elves were crafted instead, from wood and stone and river-mud, and that making does not mix with flesh. Elves cannot interbreed with the flesh family. Half-elves do not exist, whatever a hopeful story claims, and the heritages that descend from the three druidic substances remain elven through and through.
+They did this around two and a half million years ago, in the period elves call the Walk of Elves. The druids shaped the first elves from the branches of trees and the stone and mud of riverbeds, and gave them a measure of their own life. They made the elves in their own image, with pointed ears, a slender build, long sight, and a love of growing things. Elves were skilled at whatever they turned to. They spread fast, and for an age they shared the world with the dragons.
+
+Elves cannot have children with humans, beastmen, giants, or trolls. Gaea grew those four peoples from flesh, so they can have children with one another, but wood, stone, and river-mud do not mix with flesh. Stories about half-elves are false. Every heritage descended from those three materials is fully elven.
 
 ### Vitals
 - **Size:** Medium
@@ -26,25 +28,25 @@ The substance they were cut from is why elves stand apart from the rest of Alari
 - **Weight:** 100-180 pounds
 
 ### Heritages
-- **Amverela** (High Elf) — Most prolific and long-living heritage, known across Alaria for extraordinary wisdom, skill, and building magnificent utopian cities. See [[race-elf-amverela]].
-- **Caerene** (Wood Elf) — Olive-skinned isolationist forest dwellers who emphasize balance, fate, and immediate justice with no second chances. See [[race-elf-caerene]].
-- **Vyko** (Astral Elf) — Void-traversing elves with deep indigo star-speckled skin; their cosmic journeys grant commanding presence and patience that frustrates shorter-lived races. See [[race-elf-vyko]].
-- **Eloweir** (Sea Elf) — Proud coastal elves known for poison mastery, skilled soldiers, water magic attunement, and sophisticated democratic governance. See [[race-elf-eloweir]].
-- **Teflin** (Crimson Elf) — Reddish-skinned elves of Hik cursed by Deoric magic granting agelessness but burning them with accumulated power requiring ritual bloodletting. See [[race-elf-teflin]].
+- **Amverela** (High Elf) — The most prolific and longest-lived heritage, known across Alaria for their wisdom, their skill, and the magnificent, near-utopian cities they build. See [[race-elf-amverela]].
+- **Caerene** (Wood Elf) — Olive-skinned forest dwellers who keep away from outsiders. They value balance and fate, and they punish a wrong at once, with no second chances. See [[race-elf-caerene]].
+- **Vyko** (Astral Elf) — Elves with deep indigo, star-speckled skin. Their journeys beyond the Material Plane have given them a commanding presence and a patience that frustrates shorter-lived races. See [[race-elf-vyko]].
+- **Eloweir** (Sea Elf) — Proud coastal elves with sophisticated democratic governments and skilled soldiers. Their natural gift for water magic works only in salt water. They are known for their mastery of poisons. See [[race-elf-eloweir]].
+- **Teflin** (Crimson Elf) — Reddish-skinned elves of Hik under a Deoric curse. It keeps them from aging, but its power builds up and burns them until they release it through ritual bloodletting. See [[race-elf-teflin]].
 - **Kuzagt** (Bone Elf) — Tall, skull-faced elves of Bonnetaz's salt flats who maintain vast human slave camps, viewing humans as invaders to be exploited. See [[race-elf-kuzagt]].
-- **Nemo** (Lost Ones) — Ghostly descendants of Caerene who sought forest-immortality; eternally trapped as cold, bitter spirits that can never truly die or live. See [[race-elf-nemo]].
-- **Kryaaji** (Sun Elf) — Sacred isolationist elves of the golden House of the Sun, trainers of luminant Wysynnbre eagles and keepers of their own Bryn sect. See [[race-elf-kryaaji]].
-- **Istori** (Glass Elf) — Ice-glass-forging elves of frozen Istora, torn between traditionalists preserving culture through art and industrialists weaponizing their unbreakable craft. See [[race-elf-istori]].
+- **Nemo** (Lost Ones) — Ghostly descendants of Caerene who tried to become immortal by joining with the forest. They are cold, bitter spirits bound to the trees, unable to die while the forest lives and unable to live again. See [[race-elf-nemo]].
+- **Kryaaji** (Sun Elf) — Elves who consider it a sacred duty to keep outsiders out of the House of the Sun, their golden palace. They train the luminant Wysynnbre eagles and keep their own sect of the Order of Bryn. See [[race-elf-kryaaji]].
+- **Istori** (Glass Elf) — Elves of frozen Istora who forge ice-glass that only magical weapons or extraordinary force can break. Traditionalists want it kept for art and the preservation of their culture, and industrialists want to make weapons from it. See [[race-elf-istori]].
 - **Sivakr** (Silver Elf) — Gray-skinned underground elves of Myorna who measure status by intellect and settle disputes through ritualized memory duels. See [[race-elf-sivakr]].
-- **Starborn** (Star Elf) — Mountain observatory elves who maintain the stars' positions through nightly ritual, practicing cosmic neutrality to preserve universal harmony. See [[race-elf-starborn]].
-- **Dark Elves** (Shadow Elf) — Extinct dragon-rider elves of Aboyuinzu destroyed in the Dragon Purge; diluted bloodlines may persist near ancient draconic totems. See [[race-elf-dark-elves]].
-- **Ythari** (Heartwood Elf) — Each Ythari is quickened from a single tree's seed; their spirit lodges in the heartwood and they die the moment that tree dies. Solitary; no settlements, no nation. See [[race-elf-ythari]].
-- **Rakiten** (Plains Elf) — Towering bronze-skinned plains elves who communicate exclusively through elaborate sign language and organize society around visual sight-bonds. See [[race-elf-rakiten]].
-- **Xalahir** (Blood Elf) — Cursed vampiric elves who traded nature for immortal hunger; eternal wanderers who feed on populations and vanish before victims realize the truth. See [[race-elf-xalahir]].
+- **Starborn** (Star Elf) — Elves who live inside the stars and sometimes come down to mountain observatories. They keep the stars in position through nightly ritual and stay neutral in worldly affairs, believing that universal harmony depends on it. See [[race-elf-starborn]].
+- **Dark Elves** (Shadow Elf) — Dragon riders of Aboyinzu whose civilization was destroyed in the Dragon Purge. Their line is thought to be extinct. Children with their ashen skin are still born in remote communities, and many of them feel drawn to the old draconic totems. See [[race-elf-dark-elves]].
+- **Ythari** (Heartwood Elf) — Solitary elves with no settlements and no nation. Each Ythari and their tree grow from the same seed. The spirit of the elf lives in the heartwood, and the elf dies the moment the tree dies. See [[race-elf-ythari]].
+- **Rakiten** (Plains Elf) — Towering, bronze-skinned plains elves who speak only in an elaborate sign language. Their society is organized around sight-bonds, groups whose members keep one another in view as they travel. See [[race-elf-rakiten]].
+- **Xalahir** (Blood Elf) — Cursed, vampiric elves whose ancestors traded their connection to nature for immortality and a hunger for blood. They wander from place to place, feed on the people there, and leave before anyone realizes what they are. See [[race-elf-xalahir]].
 - **Xicrein** (Island Elf) — Dark-featured island elves of the Bynü Tribes who wage silent clan wars through honorable assassination with oyster-shell blades. See [[race-elf-xicrein]].
-- **Spindral** (Quill Elf) — Void-attuned underground elves who fled dragon Ural, bearing light-absorbing midnight quills and surfacing only to hunt and watch for their enemy. See [[race-elf-spindral]].
-- **Gamori** (Jungle Elf) — Nocturnal giant-bat-riding jungle elves; matriarchal moon-worshippers who have rejected civilization for canopy savagery and territorial raids. See [[race-elf-gamori]].
-- **Laeren** (Three Kingdoms Elf) — Settled, treaty-bound elves of the Farlands who have kept one oath for four thousand years and guard the true names of their dead as fiercely as their borders. See [[race-elf-laeren]].
+- **Spindral** (Quill Elf) — Void-attuned elves who fled underground from the dragon Ural. They have midnight-black quills that absorb light, and they surface only to hunt and to watch for their old enemy. See [[race-elf-spindral]].
+- **Gamori** (Jungle Elf) — Nocturnal jungle elves who patrol the canopy on giant bats and raid anyone who enters their territory. They are matriarchal, worship the moon, and have rejected civilization. See [[race-elf-gamori]].
+- **Laeren** (Three Kingdoms Elf) — Settled elves of the Farlands who have kept one treaty for four thousand years. They guard their borders closely and memorize the true names of their dead. See [[race-elf-laeren]].
 
 <!-- mechanics -->
 
@@ -185,3 +187,9 @@ You have a giant bat companion that serves as your mount. The bat has the statis
 ### Gamori (Jungle Elf) — Echolocation
 **Passive ability.**
 Like your bat mount, you can navigate by sound. By making small clicking sounds, you gain blindsight out to 30 feet, allowing you to detect invisible creatures and navigate in total darkness. You have A2 on perception checks that rely on hearing.
+
+<!-- author-notes -->
+- The page used to say the druids made elves "before they were gone." faction-druids.md has a few druids still living, so the page no longer implies they died out.
+- The Starborn summary used to call them mountain observatory elves. race-elf-starborn.md has them living inside the stars and only visiting the observatories, so the summary now follows that page.
+- Spelling corrected from "Aboyuinzu" to "Aboyinzu", following aboyinzu.md, whose author notes call the other form a typo.
+- The Dark Elves' civilization fell, but the inherited marks and the pull toward the totems persist per race-elf-dark-elves.md. The saltwater limit and the exceptions to the strength of ice-glass follow Sea Blood and Ice-Glass Transmutation below the mechanics marker. The shared seed follows race-elf-ythari.md.

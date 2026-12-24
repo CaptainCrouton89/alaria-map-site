@@ -2,7 +2,7 @@
 id: "2463"
 name: "Astrelle"
 entityType: region
-blurb: "A vassal state of Nektuna, occupying the southern shore of the Tarkhon Passage directly across from the imperial capital."
+blurb: "A vassal state of Nektuna on the southern shore of the Tarkhon Passage, directly across the water from the imperial capital."
 coordinates: [123, 218]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -20,58 +20,40 @@ review:
   action: keep
   notes: "Geography map-confirmed: coastal strip on southern shore of Tarkhon Passage, across from imperial capital Tarkhetan (2574, N across water). Vassal-of-Nektuna/Tarkhon framing consistent. Coherent, specific worldbuilding (Duchess Ysmera, niece Vethira wed to King Selron II). Minor conversational AI padding ('depends on who you ask','Both, probably') could be trimmed but content is sound."
 ---
-A vassal state of Nektuna, occupying the southern shore of the Tarkhon Passage directly across from the imperial capital. Astrelle's strategic position—hosting two of the empire's most critical fortresses—gives it leverage far beyond its size.
+Astrelle is a vassal state of Nektuna on the southern shore of the Tarkhon Passage, directly across the water from Tarkhetan, the imperial capital. It is a small state, but two of the empire's most critical fortresses stand on its land. Tarkhon needs them to hold the strait, so Astrelle has far more bargaining power than its size would suggest.
 
-#### Position and Borders
+### Position and borders
 
-Astrelle occupies the northern coast of the Rimihuica continent, facing Nektuna across the strait:
-- **North**: The Tarkhon Passage (water)
-- **South**: The Eronia Range foothills
-- **West**: Territories leading toward the Kingdoms of Fire
-- **East**: The passage widening toward the Middle Sea
+Astrelle occupies a narrow strip of Rimihuica's northern coast. The Tarkhon Passage runs along its northern side, with Nektuna on the far shore. To the east the passage widens toward the Middle Sea. The foothills of the Eronia Range mark the southern edge, and the territories to the west lead toward the Kingdoms of Fire.
 
-The state is essentially a coastal strip, its importance entirely derived from its position across from Tarkhetan.
+Like Nektuna, Astrelle has mild winters and hot, dry summers. The coastline is rocky, and olive groves and vineyards cover the hillsides behind it. Toward the Eronia Range the land climbs, and the country gets rougher and emptier the higher it goes.
 
-#### Political Status
+### Vassalage
 
-Astrelle was absorbed into Nektuna's orbit roughly two centuries ago through a combination of marriage alliances and economic pressure. The absorption was peaceful—Astrelle's rulers recognized they couldn't resist Tarkhon's power and negotiated the best terms they could.
+Nektuna absorbed Astrelle roughly two centuries ago, through marriage alliances and economic pressure. The takeover was peaceful. Astrelle's rulers knew they could not resist Tarkhon's power, so they negotiated the best terms they could get.
 
-The current arrangement makes Astrelle a vassal state:
-- Self-governing in internal matters
-- Subordinate to Tarkhetan in foreign policy
-- Required to host and support imperial fortresses
-- Required to provide troops for imperial defense
+Under those terms Astrelle governs its own internal affairs and follows Tarkhetan in foreign policy. It must host and support the imperial fortresses, and it must provide troops for the empire's defense. In return it receives protection and preferential trade terms. Astrellans do not agree on whether the bargain is fair.
 
-In exchange, Astrelle receives preferential trade terms and protection. Whether this is a fair bargain depends on who you ask.
+### The fortresses
 
-#### Duchess Ysmera
+Torsnerhun stands at the Needle, the narrowest point of the strait, facing Tarkhetan. Firemages on both shores can burn any ship that tries to run the passage without permission. Sharvatunis, on the eastern coast, watches for fleets coming from the Middle Sea.
 
-The current ruler of Astrelle is **Duchess Ysmera**, a shrewd woman in her sixties who has navigated vassal politics for three decades.
+Tarkhon cannot keep control of the strait without Astrelle's cooperation, which gives the duchess something to bargain with. The fortresses are effectively imperial territory. Tarkhon keeps troops there permanently, and their officers take orders directly from Tarkhetan. If the state ever made a serious attempt at independence, the garrisons would quickly be turned against it.
 
-Ysmera's niece, **Vethira**, is married to King Selron II—making the duchess both vassal and family to the crown. This creates awkward dynamics. Is she representing Astrelle's interests at court, or is she there to keep Astrelle in line? Both, probably.
+### Duchess Ysmera
 
-Ysmera walks a careful path: loyal enough to avoid imperial displeasure, independent enough to maintain Astrelle's dignity. She advocates for her people where she can and accepts what she cannot change.
+Duchess Ysmera rules Astrelle. She is a shrewd woman in her sixties who has spent three decades managing her state's place under the empire. Her niece Vethira is married to King Selron II, so the duchess is both the crown's vassal and its relative by marriage. That puts her in an awkward position. She speaks for Astrelle's interests at court, and the crown also relies on her to keep Astrelle in line.
 
-#### Terrain and Climate
+She stays loyal enough to avoid the empire's displeasure and independent enough to protect Astrelle's dignity. She argues for her people where she can and accepts what she cannot change.
 
-Similar to Nektuna—warm Mediterranean climate, rocky coastline, olive groves and vineyards on the hillsides. The land rises toward the Eronia Range in the south, becoming rougher and less populated as elevation increases.
+### The Astrellans
 
-#### Population
+Most Astrellans are human, with smaller numbers of Craven and other peoples. They share Nektuna's language, customs and religion, which centers on the Evertorch in Tarkhetan. Even so, they call themselves Astrellans and do not consider themselves Nektunans.
 
-Astrelle is primarily human, with smaller populations of Craven and others. The people are culturally similar to Nektuna—same language, same customs, same religion centered on the Evertorch—but they maintain a distinct identity as Astrellans rather than Nektunans.
+Some of them quietly resent being vassals, above all the old noble families, who have not forgotten that Astrelle was once independent. Most people have adapted. They benefit from the trade terms, and they know that open defiance would be a catastrophe.
 
-There's a quiet resentment of vassal status among some Astrellans, particularly the old noble families who remember independence. But most have adapted. The trade benefits are real. The alternative—defiance—would be catastrophic.
+### Economy
 
-#### Economy
+Astrelle lives mainly by farming olives, grapes for wine, and grain. Fishing and minor trade add to that, and the fortresses bring in some business. The large profits are made across the water in Tarkhetan.
 
-Astrelle's economy is largely agricultural—olives, wine, grain—supplemented by fishing and minor trade. The fortresses bring some economic activity, but the real money flows through Tarkhetan across the water.
-
-Astrellans complain that they do the work while Nektuna takes the profit. This is largely true. But they also acknowledge that without Nektuna's protection, someone else would take both the work and the profit.
-
-#### The Awkward Position
-
-Astrelle hosts two of the empire's most critical fortresses. This gives Duchess Ysmera leverage—Tarkhon needs Astrelle's cooperation to maintain control of the strait.
-
-But it also makes Astrelle a permanent military zone. Imperial troops are always present. Imperial officers report to Tarkhetan, not to the duchess. In theory, Astrelle governs itself. In practice, the fortresses are imperial territory that happens to be surrounded by Astrellan land.
-
-If Astrelle ever seriously considered independence, those fortresses would turn inward very quickly.
+Astrellans complain that they do the work while Nektuna takes the profit, and they are largely right. They also admit that without Nektuna's protection, some other power would take over both the work and the profit.

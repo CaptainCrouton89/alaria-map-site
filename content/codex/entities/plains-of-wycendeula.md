@@ -16,54 +16,47 @@ review:
   action: keep
   notes: "Eastern grassland, satyr occupation; coords [137,508] E match. Coherent and on-theme."
 ---
-A vast grassland stretching across eastern Wycendeula, from the Kilbyurn Mountains in the west to the shores of God's Bathtub in the east. The plains are fertile, well-watered by several river systems, and completely overrun with satyrs.
+The Plains of Wycendeula are a vast grassland in the east of Wycendeula, running from the Kilbyurn Mountains in the west to the shores of God's Bathtub in the east. The soil is fertile and several river systems water it, but nobody farms here. The plains belong to the satyrs, who drive out anyone who tries to settle, and the cities of an older human civilization lie buried under the grass.
 
-#### The Satyr Occupation
+### The satyr occupation
 
-The plains hold perhaps a hundred thousand satyrs scattered across thousands of temporary camps. Buffalo hide tents dot the landscape; herds of wild cattle and horses provide sustenance. The satyr follow the herds, moving with the seasons, leaving little permanent mark on the land.
+Perhaps a hundred thousand satyrs live on the plains, scattered across thousands of temporary camps. They sleep in buffalo-hide tents and live off herds of wild cattle and horses. When the herds move with the seasons the satyrs follow them, and an abandoned camp leaves little trace.
 
-Despite the fertile soil, no farming exists. The satyr lack the social organization to establish agriculture—or perhaps they simply don't want to. Attempts by outsiders to settle the plains have universally failed, overwhelmed by sheer numbers before any fortification could be completed.
+The satyrs have never been organized enough to farm, and they look down on settled life in any case. Outsiders have tried to settle the plains many times. Every attempt has failed, because the satyrs overran the settlers before they could finish a fortification.
 
-Despite having no formal government, rumors of a self-proclaimed king of the satyr have begun to spread. A satyr of dark and mysterious origins, with ambitions to unite all of the satyr. These rumors terrify Balduahr, the smaller dwarven kingdom in the southwest, which would have no hopes of defending itself if all of the satyr across Wycendeula united.
+The satyrs have no formal government, but rumors are spreading of one who calls himself their king and means to unite them all. Nobody knows where he came from, and the stories told about him are dark. The rumors terrify Balduahr, the small dwarven kingdom in the southwest. If every satyr in Wycendeula marched together, Balduahr could not defend itself.
 
-#### What Lies Beneath
+### The buried civilization
 
-The satyr are not the first inhabitants of these plains.
+Humans lived on these plains in the distant past. They built cities and temples, joined them with roads, and farmed the land between. All of it now lies under centuries of accumulated earth.
 
-Beneath the grass and topsoil lie the remains of a human civilization that flourished here in the distant past—cities, roads, temples, and farms, now buried under centuries of accumulated earth. The satyr ignore these ruins; they have no interest in the past and no use for stone buildings. But the ruins are there, waiting.
+Pieces of it surface regularly. Erosion exposes foundation stones, burrowing animals turn up metal objects, and floods cut carved fragments out of the riverbanks. The satyrs ignore these finds, since they have no interest in the past and no use for stone buildings.
 
-Evidence of the old civilization surfaces regularly: foundation stones exposed by erosion, metal objects turned up by burrowing animals, carved fragments in riverbanks where floods cut through the soil. The architecture suggests a prosperous, organized society—nothing like the nomadic camps that occupy the surface today.
+No surviving record says what happened to the humans. They may have been conquered, driven out, or absorbed by the satyrs, or destroyed by something else. Nor is it known whether the satyrs invaded or simply migrated here. The satyrs have no oral history of a conquest. As far as they are concerned, the plains have always been theirs.
 
-What happened to them remains unclear. The satyr arrived at some point—migrated, invaded, or simply drifted in—and the humans are gone. Whether they were conquered, displaced, absorbed, or destroyed by something else entirely, no records survive to say. The satyr themselves have no oral history of the conquest; as far as they're concerned, the plains have always been theirs.
+### Ways into the ruins
 
-#### The Deep Ruins
+In a few places the rivers or the collapsing ground have opened a way down to the deeper structures.
 
-The surface evidence hints at what lies below. In a few locations, natural features have exposed deeper structures:
+The Mydruli and its tributaries have cut through the buried city layer, exposing walls, floors, and the occasional intact chamber. Most of these chambers are flooded or collapsed. Some can still be entered, and treasure hunters willing to risk the satyrs sometimes explore them.
 
-**River-Cut Foundations**: The Mydruli and its tributaries have carved through the buried city layer in places, revealing walls, floors, and occasionally intact chambers. Most are flooded or collapsed, but some remain accessible. Treasure hunters who brave the satyr occasionally investigate these sites.
+Elsewhere the ground has fallen into old basements, cisterns, or tunnels. The satyrs avoid these sinkholes and say they are haunted or cursed. Explorers who have climbed down report extensive underground construction, largely intact, with no light or sound in it.
 
-**Sinkhole Exposures**: The plains have several areas where the ground has collapsed into underground voids—basements, cisterns, or tunnel systems from the old civilization. The satyr avoid these sinkholes, claiming they're haunted or cursed. Explorers who've descended report extensive underground construction, largely intact but dark and silent.
+The valley of the Lygrone River has the densest ruins on the plains, and more of them stand above ground than anywhere else. It also has noticeably fewer satyrs. They will not say whether something in the valley frightens them now or whether they remember something that happened there.
 
-**The Lygrone Valley**: The area around the Lygrone River shows unusually dense evidence of habitation. Surface ruins are more common here, and the satyr population is notably thinner. Something about the valley discourages them—or something they remember discourages them, even if they won't say what.
+### Treasure hunters and their theories
 
-#### Archaeological Interest
+Any expedition large enough to excavate a site draws the attention of the satyrs. A small group can sometimes slip through, but it cannot stay long enough to study much. The few artifacts recovered so far, mostly by treasure hunters, suggest that the buried people were skilled metalworkers and architects with extensive trade connections.
 
-The buried civilization of Wycendeula represents one of Alaria's great historical mysteries. Who were they? How advanced? Why did they fall? The answers lie beneath the plains, preserved by the same satyr occupation that prevents investigation.
+Treasure hunters have three explanations for the fall of the civilization. One blames the same forces that created the White Wastes or the cursed places in the Grognil Mountains. Another blames the satyrs, who would have arrived in overwhelming numbers and taken what they wanted. The least common holds that the humans retreated underground to escape destruction and are still alive in the deepest levels.
 
-Serious archaeological work is effectively impossible. Any expedition large enough to excavate is large enough to attract satyr attention. Small groups can sometimes slip through, but they can't stay long enough to accomplish meaningful study. The few artifacts that have been recovered—mostly by treasure hunters—suggest a culture with advanced metallurgy, sophisticated architecture, and extensive trade connections. Beyond that, speculation outpaces evidence.
+### Crossing the plains
 
-Some scholars theorize the civilization's fall is connected to the same forces that created the White Wastes or the cursed features of the Grognil Mountains. Others suggest the satyr themselves were the cause—that they arrived in overwhelming numbers and simply took what they wanted. A minority view holds that the humans are still there, somehow, in the deepest levels—that the civilization retreated underground rather than face destruction.
+A small group can often cross without trouble if it avoids the camps and keeps moving, because the satyrs are not uniformly hostile. Large groups and slow caravans draw their attention, as does anyone who appears to be settling. Satyr bands attack when they see an opportunity. They have little organization, but they are dangerous in numbers.
 
-The truth, whatever it is, waits beneath the grass.
+The land has its own hazards. Buffalo herds can trample careless travelers, and predators follow the herds. The distances are long, there is no shelter, and travelers depend on the rivers for water. Sinkholes open without warning over the buried ruins, and some of the spaces below are occupied.
 
-#### Traveling the Plains
+The few established routes cross the northern plains near the White Wastes, where there are fewer satyrs and traders from the Caffas Mountains occasionally pass. The southern routes through the Lygrone valley are faster, but fewer people take them. Travelers there report the same unease that seems to keep the satyrs out.
 
-Crossing the Plains of Wycendeula is possible but risky. The satyr are not uniformly hostile—small groups are often ignored, especially if they avoid camps and keep moving. But large groups, slow-moving caravans, or anyone who appears to be settling will draw attention.
-
-The main hazards:
-- **Satyr bands**: Opportunistic rather than organized, but dangerous in numbers
-- **Wildlife**: Buffalo herds can trample the unwary; predators follow the herds
-- **Distance**: The plains are vast, water sources are the rivers, and shelter is nonexistent
-- **The buried ruins**: Sinkholes appear without warning; what's underneath isn't always empty
-
-The few established routes cross the northern plains near the White Wastes, where satyr density is lower and Caffas traders occasionally pass. Southern routes through the Lygrone valley are faster but less traveled—the satyr may avoid the area, but travelers report the same unease.
+<!-- author-notes -->
+- The satyrs' contempt for settled life follows race-satyr.md. Treasure hunters are the group already recovering artifacts here; their explanations for the fall are the three old theories, not established history. The ruins and artifacts support inferences about wealth, organization and trade, not a measured trade distance.

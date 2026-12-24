@@ -2,7 +2,7 @@
 id: "607"
 name: "Iylovia"
 entityType: region
-blurb: "The forests of lies."
+blurb: "The forest homeland of the Gyv, who manipulate minds through speech and are losing a war to the Silzar of Silwyn."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/607/banner.webp
 coordinates: [200, 229]
 zoomLevel: 2
@@ -20,94 +20,80 @@ review:
   action: keep
   notes: "Region body coherent and strongly map-consistent: W=Silwyn war front, N=Eros, E=coast/Gray Isles, S=Howlwood/Graymist all confirmed by drawn borders. Lengthy 'rules for outsiders' section is padded but on-theme. References capital Theochori + Krania/Balastafika/Malesi (Theochori & Balastafika lack pins)."
 ---
-The forests of lies. That's what outsiders call Iylovia, and they're not wrong. Every tree casts shadows. Every shadow hides a Gyv. And every Gyv is working an angle you haven't figured out yet.
+Iylovia is the forest homeland of the Gyv, a people who can plant a thought in someone's mind by talking to them. Outsiders call it the forests of lies, because almost every Gyv they meet there wants something and will not say what it is. The Gyv treat each other the same way.
 
-Iylovia is beautiful—dense woodland stretching from the contested western border to the eastern coastal ports, cut by silver rivers and dotted with settlements that range from fortress-towns to quiet trading villages. The forests are ancient, the timber valuable, the textiles exquisite. Travelers come for trade and leave with excellent goods and the nagging feeling that they've been cheated somehow.
+The country is beautiful. Dense, ancient woodland runs from the contested western border to the ports on the eastern coast, cut by silver rivers and dotted with settlements that range from fortress-towns to quiet trading villages. Travelers come to buy timber and fine textiles. They leave with excellent goods and a suspicion that they were cheated, which is usually correct and very hard to prove.
 
-They probably have. They just can't prove it.
+Iylovia is also losing a war. The Silzar, the plains ogres of Silwyn, are pushing in from the west, and the Gyv cannot unite to stop them because no Gyv trusts another. The forests once sheltered a sprawling civilization. Now they are full of refugees and desperate fighters, and many people no longer plan more than a few seasons ahead.
 
-But beneath the surface scheming, Iylovia is dying. The Silzar push from the west. The Gyv can't unite to stop them. The forests that once sheltered a sprawling civilization now shelter refugees, desperate fighters, and people who've started measuring their future in seasons rather than generations.
+### Geography and borders
 
-#### Geography & Borders
+The war front is in the west, where Gwyrdyr Forest runs along the border with Silwyn. Silzar raiders and Gyv ambushers clash there every few days, and a traveler following the border passes another burned village every few miles.
 
-**West — Silwyn**: The war front. Gwyrdyr Forest runs along the border, a killing ground where Silzar raiders clash with Gyv ambushers. Every few miles, another burned village. Every few days, another skirmish. The border isn't a line—it's a wound.
+To the north is Eros, a forest haunted by the Nemo, the spirits of elves bound to the trees. The Gyv avoid it as thoroughly as the Silzar do. The Nemo cannot be manipulated, and that frightens the Gyv more than any physical threat. A few desperate Gyv talk in private about asking the Nemo to help against the Silzar. Most who hear the idea call it insane, but some of them are considering it anyway.
 
-**North — Eros**: The haunted forest. The Gyv avoid it as thoroughly as the Silzar do. The Nemo cannot be manipulated, and that terrifies the Gyv more than any physical threat. Some desperate voices whisper about reaching out to Eros, using the Nemo against the Silzar. Most think this is insane. Some are considering it anyway.
+The east is open coast, with the Gray Isles lying offshore. Trade ships keep Iylovia supplied, and more and more Gyv are using them to leave.
 
-**East — The Coast**: Open water. The Gray Isles lie offshore. Trade ships come and go. This is Iylovia's lifeline—and increasingly, its escape route.
+In the south, the forests thin out past Howlwood and into the Graymist region before giving way to other territories. The south sees less fighting than the west. Its settlements are scattered and little developed, and some of what lives in the old woods is best left undisturbed.
 
-**South — Howlwood and Beyond**: The forests thin into the Graymist region, eventually giving way to other territories. Less contested than the west, but also less developed. Scattered settlements, ancient woods, things that prefer not to be disturbed.
+### The rivers
 
-#### The Rivers
+The River Sorrow flows through the northwestern war zone, and its name comes from the number of people who have died in the settlements along its banks. The Gwyrdyr River is the main waterway of the west and becomes navigable at Malesi. Trade and troops both move along it when the Silzar are not raiding it.
 
-**River Sorrow**: Flows through the northwestern war zone. Named for obvious reasons. Its banks are lined with settlements that have seen too much death.
+The Skleidyon River cuts through the middle of Iylovia and passes the capital, Theochori. It is the safest trade route in the country, and most of what is left of Gyv civilization depends on it.
 
-**Gwyrdyr River**: The main waterway of western Iylovia, emerging at Malesi. Trade and troops move along this river—when the Silzar aren't raiding it.
+The Odrigi River runs through the eastern regions toward the coast. The eastern Gyv control it, along with all the trade it carries. Farther south, the Savarin River connects the interior settlements of the southeast to the coastal ports, and it carries more traffic as the west collapses. The Torpastros River lies in the far southeast, at the edge of Gyv territory and well away from the war. Some Gyv are buying land there in case they have to flee.
 
-**Skleidyon River**: Cuts through the heart of Iylovia, passing through the capital at Theochori. The safest trade route, the spine of what remains of Gyv civilization.
+### The forests
 
-**Odrigi River**: Flows through the eastern regions toward the coast. Eastern Gyv control this water, and eastern Gyv control the trade it enables.
+#### Gwyrdyr Forest
 
-**Savarin River**: Southeastern waterway, connecting interior settlements to coastal ports. Growing in importance as the west collapses.
+More blood has been shed in Gwyrdyr than anywhere else in the region. The Silzar raid it from the plains, and the Gyv ambush them among the trees. The villages are fortified, and the people in them are suspicious even by Gyv standards.
 
-**Torpastros River**: Far southeastern river, at the edge of Gyv territory. Quiet. Removed from the war. Some Gyv are buying land here, just in case.
+The Gyv know how to use this ground. They hide in the dense undergrowth, set ambushes on the narrow paths, and use the way sound carries here to make noises seem to come from the wrong direction. Silzar who push in too deep rarely return. The forest is shrinking all the same, because the Silzar burn whatever they cannot hold, and the treeline retreats a little further every year.
 
-#### The Forests
+#### Hagwood
 
-Each of Iylovia's forests has its own character—shaped by geography, history, and the Gyv who've lived among them.
+Hagwood is the center of Iylovia's timber industry. Its logging is carefully managed, and the wood goes to construction, to export, and to the constant repair of settlements damaged in the war.
 
-##### Gwyrdyr Forest
+The Gyv who live here scheme less than most and care more about getting the work done. The lumber camps run on written contracts and clear schedules, and they are about as honest as Gyv ever get. An outsider who needs goods without intrigue should come here first.
 
-The war forest. This woodland has seen more blood than any other place in the region. Silzar raids push in from the plains; Gyv ambushes strike back from the trees. The villages here are fortified, their people hard-eyed and suspicious even by Gyv standards.
+#### Howlwood
 
-Gwyrdyr has become a killing ground. The Gyv have learned to use every advantage the terrain offers—dense undergrowth for hiding, narrow paths for ambush, acoustic tricks that make sounds echo from wrong directions. Silzar who push too deep tend not to return.
+This southern forest is named for the howling heard in it at night. The Gyv insist that there are no wolves in Howlwood. Asked what is howling, they avoid the question. Something lives in the forest, and the local Gyv have an arrangement with it that they will not explain to outsiders.
 
-But the forest is shrinking. The Silzar burn what they can't hold. Every year, the treeline retreats a little further.
+Howlwood is remote and sparsely settled, and the Gyv who live there want to be left alone. They have little contact with the war in the west or the trade in the east. They guard their own borders.
 
-##### Hagwood
+#### Graymist Forest
 
-Working forest. This is where Iylovia's timber industry is centered—carefully managed logging that provides wood for construction, export, and the endless repair of war-damaged settlements.
+Fog rolls in from Graymist Lake and covers this southeastern forest more often than not. It is a very quiet place, and the Gyv use it to hide things. Exiles settle here, and treasure is buried here. Secrets that even the Gyv want forgotten end up here too. The communities are small and keep to themselves, and they make a point of not noticing who or what passes through.
 
-Hagwood is practical, populated by practical Gyv. Less scheming here, more focus on getting work done. The lumber camps operate on written contracts, clear schedules, and as much honesty as Gyv ever manage. This is where you come to get things, not to play games.
+### Major settlements
 
-##### Howlwood
+#### Theochori
 
-Southern forest named for the sounds that echo through it at night. Not wolves—the Gyv claim there are no wolves in Howlwood. Then what howls? The Gyv don't answer directly.
+The capital stands where the Skleidyon River emerges from Spinefir Forest. The Council of Silence meets here, in a chamber where speaking is forbidden. Members debate in writing and pass their arguments back and forth over days. The process is agonizingly slow, but the Gyv have found no other way to govern without manipulating each other, and even this one does not always prevent it.
 
-Howlwood is remote, sparsely settled, and home to Gyv who want to be left alone. The communities here have little contact with the war in the west or the trade in the east. They watch their own borders and keep their own secrets.
+#### Krania
 
-Something lives in Howlwood. The Gyv have some arrangement with it. Outsiders are not invited to learn the details.
+Krania is a fortress-city in the north and the anchor of the Gwyrdyr defense. It has held against the Silzar for decades behind thick walls, with a garrison that suspects everyone. The city runs on written communication and strict protocols. It is more militarized than anywhere else in Iylovia, and its people trust each other more than other Gyv do because they could not hold the walls otherwise.
 
-##### Graymist Forest
+#### Balastafika
 
-The southeastern forest, wrapped in fog more often than not. The mist rolls in from Graymist Lake and settles among the trees, creating an atmosphere of soft gray silence.
+Balastafika is a central city on the edge of Astrella Forest. It is an administrative center and a market town, and it has become a refuge for Gyv fleeing the war in the west. The city is crowded and tense, and many of the newcomers have lost everything. Crime is high, and people trust each other even less than Gyv usually do.
 
-Graymist is where things go to be hidden. Exiles settle here. Treasures are buried here. Secrets that even the Gyv want forgotten end up in Graymist. The communities are small and keep to themselves, and they're very good at not seeing things that pass through.
+#### Malesi
 
-#### Major Settlements
+Malesi is the trading town where the Gwyrdyr River becomes navigable, so goods and travelers for the west pass through it. The Silzar have raided it several times. The Gyv rebuild it after each raid because it is too valuable to abandon, but it is too exposed to be made secure.
 
-**Theochori**: The capital. A city of whispers built where the Skleidyon River emerges from Spinefir Forest. The Council of Silence meets here in a chamber where speaking is forbidden. Debates happen in writing, passed back and forth over days. It's agonizingly slow, but it's the only way the Gyv can govern without manipulating each other.
+### Traveling in Iylovia
 
-In theory.
+Bandits are rare in the forests, since the Gyv have other ways of taking from travelers. The danger is that nearly everyone a traveler meets is probably trying to manipulate them. Outsiders should follow a few rules:
 
-**Krania**: Northern fortress-city anchoring the Gwyrdyr defense. Krania has held against Silzar pressure for decades, its walls thick and its garrison paranoid. The city is organized around written communication and strict protocols—more militarized than anywhere else in Iylovia, more willing to trust because they have to.
-
-**Balastafika**: Central city on the edge of Astrella Forest. Administrative center, market town, and refuge for Gyv fleeing the western war. Balastafika is crowded, tense, and full of newcomers who've lost everything. Crime is high. Trust is low. Even by Gyv standards.
-
-**Malesi**: Where the Gwyrdyr River reaches navigable water. Trading town, transit point, and target. Malesi has been raided multiple times but rebuilt each time—too valuable to abandon, too exposed to truly secure.
-
-#### Traveling in Iylovia
-
-The forests are safe in the sense that bandits rarely operate here—the Gyv have other ways of taking from travelers. The forests are dangerous in the sense that everyone you meet is probably manipulating you.
-
-**Rules for outsiders**:
-
-- Speak as little as possible. Writing is safer.
+- Speak as little as possible, and do business in writing.
 - Assume every deal has hidden terms.
-- Never accept hospitality without understanding what you're agreeing to.
-- The helpful stranger is working an angle. So is the unfriendly one.
-- If a Gyv seems trustworthy, they're very good at their job.
+- Never accept hospitality without understanding what you are agreeing to in return.
+- Expect a helpful stranger to want something, and an unfriendly one too.
+- A Gyv who seems trustworthy may be especially good at deceiving you.
 
-The eastern trade routes are most accessible to outsiders. Merchants come and go; the Gyv need their goods too much to make trade impossible. The west is war zone—outsiders are suspected of being spies, and both sides might be right. The central forests are Gyv territory in the purest sense, where the games are played by Gyv rules and outsiders are pieces to be used.
-
-Welcome to Iylovia. Watch your words.
+The eastern trade routes are the easiest for outsiders. Merchants come and go, because the Gyv need their goods too much to drive them off. In the western war zone, both sides suspect outsiders of spying, and sometimes they are right. The central forests see the fewest concessions to visitors. The Gyv there deal by their own customs, and they will use an outsider in their schemes against each other if they can.

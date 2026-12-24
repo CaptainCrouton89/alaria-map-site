@@ -2,7 +2,7 @@
 id: "2368"
 name: "Crimson Coast"
 entityType: region
-blurb: "The Crimson Coast earns its name honestly."
+blurb: "On Aboyinzu's cold southwestern coast, Klevnaf and Istora fight over a murdered Winter Elf king's throne. The human kingdom of Tangiern stays neutral."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2368/banner.webp
 coordinates: [310, 574]
 zoomLevel: 1
@@ -18,95 +18,90 @@ review:
   action: keep
   notes: "12k for Crimson Coast with Klevnaf/Istora/Tangiern three-state civil war context. Good internal conflict structure. History of elven civil war and river-based haunting lore is well integrated."
 ---
-The Crimson Coast earns its name honestly. This is a land stained by centuries of bloodshed—ancient regicides, fractured kingdoms, and the slow grinding violence of elven civil war. South of the Dragon's Spine mountains, three states cling to existence in a region where the very rivers remember old murders and the forests harbor things that predate the elves themselves.
+The Crimson Coast is named for centuries of bloodshed. It lies south of the Dragon's Spine mountains, on the southwestern tip of Aboyinzu, and three states share it. Klevnaf and Istora are the two halves of a Winter Elf kingdom that split when its king was murdered, and they are still at war over his throne. Tangiern, the human kingdom to the west, stays out of it. The dead of the elven war have tainted several of the region's rivers and lakes. The taint in Murder Creek is spreading.
 
-#### Boundaries and Position
+### Geography
 
-- **North**: The Dragon's Spine mountains form an impassable barrier, their southern faces dropping into the Hag Hills and the headwaters of the region's rivers
-- **East**: The Dragon's Spine Coast, where Thraken Lake marks the transition to different political realities
-- **South**: The Void—the great purple-dark ocean that bounds all of southern Aboyinzu
-- **West**: The coastline curves around Tangiern's western reaches, past the Pools of Tragedy
+The Dragon's Spine closes off the north. Its southern slopes drop into the Hag Hills and feed the region's rivers, and few people cross it, so the larger powers of the continent have never stepped in to stop the fighting. To the east the land runs into the Dragon's Spine Coast, with Thraken Lake on the boundary. The south is all shoreline on the Void, the purple-dark ocean that borders the whole of southern Aboyinzu. That shoreline curves around the western end of Tangiern, past the Pools of Tragedy.
 
-The region occupies the southwestern tip of Aboyinzu, isolated from the continent's larger powers by the Dragon's Spine. This geographic isolation has allowed the Crimson Coast's internal conflicts to fester without outside intervention—or resolution.
+Conifer forest covers most of the country, broken by river valleys and coastal hills. In the west, the Fragenstor Mielthøn fills most of Tangiern with dark pine and spruce. The older Hilda's Forest stands in the northwestern corner, near the Hulry Hills. The Suftos Hills run north to south through the middle of the region. Both elven kingdoms claim the hills and fight over them. The Winter Elves once ruled the entire coast, and each of their two kingdoms still holds a sacred forest: Whitewood in Klevnaf and Winterwood in Istora.
 
-#### Terrain
-
-The Crimson Coast is dominated by vast conifer forests broken by river valleys and coastal hills. Moving west to east:
-
-**Western Forests**: The enormous Fragenstor Mielthøn covers most of Tangiern, a seemingly endless expanse of dark pine and spruce. Hilda's Forest occupies the northwestern corner, older and stranger than its neighbor.
-
-**Central Hills**: The Suftos Hills run north-south through the region's heart, forming the contested border between Klevnaf and Istora. The Hulry Hills anchor the northwest.
-
-**Eastern Woodlands**: Whitewood (in Klevnaf) and Winterwood (in Istora) are smaller but no less significant—sacred groves to the Winter Elves who once ruled the entire region.
-
-**Waterways**: Rivers carve through the landscape in patterns that mirror political divisions. The River of Wights flows from haunted sources in the northwest. Murder Creek divides what remains of the old elven kingdom. The Sova Chyda sustains Istora's settlements. The Rabbit River provides Tangiern's primary trade route to the sea.
+Each state depends on a river of its own. Tangiern ships its goods to the sea down the Rabbit River, its main trade route. Murder Creek runs through Klevnaf, west of the present border with Istora. The Sova Chyda supplies Istora's settlements. The River of Wights flows from the northwestern highlands, feeds the Pools of Tragedy and empties into the Void.
 
 #### Climate
 
-Cold maritime conditions prevail. Winters are long and bitter, with snow lingering in the forests from late autumn through early spring. Summers are brief and cool, with frequent fog rolling in from the Void. The Dragon's Spine creates a rain shadow that makes the eastern reaches slightly drier than the perpetually damp western forests.
+The coast is cold and wet. Winters are long and bitter, with snow in the forests from late autumn to early spring. Summers are short and cool, with frequent fog off the Void. The Dragon's Spine casts a rain shadow over the eastern reaches, which are slightly drier than the western forests.
 
-### Political Climate
+### The war for the elven throne
 
-The Crimson Coast exists in a state of cold war that periodically turns hot.
+When King Istor XXVI was murdered, his daughter Lamenrae accused her father's uncle, Taoinor, and refused him the throne. Taoinor's supporters, most of them in the western territories, rejected her authority. The kingdom broke in two along Murder Creek. Lamenrae now rules Istora in the east and Taoinor rules Klevnaf in the west. Each claims the whole realm.
 
-**The Succession Crisis**: When Istor XXVI was murdered, his daughter Lamenrae accused her father's uncle Taoinor of the crime and refused him the throne. Taoinor's supporters—primarily those in the western territories—rejected her authority. The kingdom split along Murder Creek, with each faction claiming to be the true continuation of the Winter Elf realm.
+A party can back either side in good faith. Lamenrae may be right that Taoinor killed her father. Lamenrae is the first woman to rule the Winter Elves. Taoinor and his supporters argue that accepting a queen would break a tradition they are bound to keep.
 
-**Tangiern's Position**: The human kingdom on the western coast pays the elven war very little mind. An old forest-passage toll to the unified crown lapsed when the crown broke, and neither Klevnaf nor Istora has the reach to press a successor to it; Tangiern garrisons the Suftos frontier against raiders and otherwise looks the other way. The Tangier are a seafaring people, and their real concern is the Void at their backs, not the elves dying over a throne in the east.
+Most of the time the war is a standoff, with stretches of open fighting. The villages in the Suftos Hills were evacuated or destroyed in the first years of the split, and rangers from both kingdoms now hunt each other there. Their skirmishes are becoming more frequent. An assassination or a massacre could bring back full-scale war, and so could anything either side takes for a betrayal.
 
-**The Suftos Buffer**: The hills between Klevnaf and Istora have become a depopulated no-man's-land. Villages were evacuated or destroyed in the first years of the split. Now it's patrol territory—elven rangers from both sides hunting each other through the rocks and scrub.
+### Tangiern stays out
 
-### What Makes It Interesting
+The Tangier are a seafaring people, and they care more about the Void and its trade than about who wins the elven throne. They once paid the unified elven crown a toll to use its forest passages. The toll lapsed when the kingdom broke, and neither Klevnaf nor Istora is strong enough to demand it again. Both would like Tangier steel or Tangier grain, and neither can force the kingdom to supply them.
 
-**A War With No Good Guys**: Lamenrae may be right that Taoinor murdered her father—but Taoinor may be right that a queen is an unacceptable break with tradition. Players can support either claim without being obviously wrong.
+Tangiern does keep a garrison on the Suftos frontier to stop raiders. King Halvard would rather not pay for it. The longer the war lasts, the more raiders and deserters cross west into his territory, and one bad season there could pull Tangiern into the fighting.
 
-**Cursed Geography**: Murder Creek, the Pools of Tragedy, the River of Wights—the land itself remembers violence. This creates supernatural hazards alongside political ones. Drinking from the wrong stream might show you visions of an ancient assassination.
+### The haunting spreads beyond Murder Creek
 
-**The Third Player**: Tangiern has survived by simply not caring who wins. The kingdom faces seaward, toward the Void and its trade, and treats the eastern war as a border nuisance to be garrisoned rather than a contest to be won. Both elven factions would like Tangier steel or Tangier grain; neither can compel it.
+Murder Creek was haunted long before the war. Anyone who drinks from it sees a king being murdered. Now wells near the creek are turning dark, and people who live nearby are having visions too. They call it a curse. Those who die violently leave a residue in the water, and the fighting adds to it faster than the creek can carry it away.
 
-**Ancient Secrets**: Hilda's Forest and the ruins of Hildaneir predate even the Winter Elves. The Fragenstor Mielthøn hides things that remember when this land had different masters.
+### Trouble in the mountains
 
-### What Will Go Wrong
+For generations the Crimson Coast has had no trouble from the Dragon's Spine. Refugees now arriving from the Dragon's Spine Coast say that something in the mountains is stirring. In time it will turn south toward the Crimson Coast.
 
-**Escalation**: The cold war is heating up. Border skirmishes are becoming more frequent. One major incident—an assassination, a massacre, a perceived betrayal—could trigger open warfare.
-
-**The Frontier Hardens**: The Suftos garrison is a standing expense Halvard would rather not carry, and the longer the elven war grinds on, the more raiders and deserters spill west into Tangier ground. A bad season on that frontier could drag the seaward kingdom into a war it has no interest in fighting.
-
-**The Curse Spreads**: Murder Creek's waters are spreading their influence. Wells near the creek are going dark. People are having visions they shouldn't have. Something is using the old curse for new purposes.
-
-**Dragon's Spine Stirring**: The mountains to the north have been quiet for generations. That's changing. Refugees from the Dragon's Spine Coast bring stories of increased activity—and whatever's waking up there will eventually look south.
+### Notable places
 
 #### River of Wights
 
-Flows from the northwestern highlands past the Pools of Tragedy and into the Void. The name is earned—the river's upper reaches are genuinely haunted, and bodies dumped in the river don't always stay down. Fishermen along its lower stretches learn quickly which stretches to avoid after dark.
+The upper reaches are haunted. Bodies thrown into the river sometimes rise again, and even on the lower river fishermen avoid certain stretches after dark.
 
 #### Pools of Tragedy
 
-A cluster of dark lakes in the northwestern Crimson Coast, fed by the River of Wights. Local legend holds that each pool marks where a great sorrow occurred—a massacre, a suicide, a betrayal. The water is safe to drink but tastes of grief. Travelers who camp near the pools report dreams of losses they've never experienced, mourning people they've never known.
+The water of these dark lakes is safe to drink but tastes of grief. Travelers who camp beside them dream of losses they never suffered and mourn people they never met. Local stories trace each pool to a massacre, a suicide or a betrayal.
 
 #### Lake of Rainbows
 
-A surprisingly beautiful lake in western Tangiern, its waters producing prismatic effects in the morning light due to mineral content from surrounding springs. The cheerful name feels incongruous in the Crimson Coast—locals say the lake predates the region's troubles, a remnant of when this land was something other than what it's become.
+Minerals from the surrounding springs make this lake in western Tangiern throw rainbow colors in the morning light. It is a beautiful place, and locals say it is older than any of the region's troubles.
 
 #### Thraken Lake
 
-Technically in the Dragon's Spine Coast region to the east, but visible from Istora's highlands. A large mountain lake that marks the boundary between regions. The Istori consider it the edge of their world—beyond Thraken, different powers hold sway.
+The Istori can see this large mountain lake from their highlands. They call it the edge of their world because other powers rule beyond it.
 
 #### Suftos Hills
 
-The contested spine of the region, running north-south between Klevnaf and Istora. Rocky, scrub-covered terrain broken by sudden ravines and hidden valleys. Before the split, this was hunting ground for the Winter Elf nobility. Now it's a war zone—depopulated, dangerous, and haunted by the ghosts of the conflict's early casualties.
+Before the split, the Winter Elf nobility hunted in these rocky hills. Scrub, sudden ravines and hidden valleys make it easy to set an ambush. The hills are haunted by those who died in the first years of the war. Most villages are empty, though soldiers and their families live in Avuul again.
 
 #### Fragenstor Mielthøn
 
-The great forest of Tangiern—hundreds of square miles of dark conifer woodland covering most of the kingdom's territory. The name is Old Tangier for "Forest of a Thousand Thoughts," referencing the forest's reputation for inducing strange mental states in those who travel too deep. Most of Tangiern's population lives at its edges or along river clearings; the deep forest remains largely unexplored and is said to contain ruins from before human settlement.
+Tangiern's great forest covers hundreds of square miles. Its name is Old Tangier for "Forest of a Thousand Thoughts," because travelers deep in the forest sometimes remember conversations they never had. Most of the kingdom's population lives along the forest's edges or in clearings by the rivers. The interior is largely unexplored. Foresters tell of ruins there from before humans settled the coast, and things still live there that remember the land under its former rulers.
 
 #### Hilda's Forest
 
-An ancient woodland in the northwest, smaller but older than the Fragenstor Mielthøn. The forest takes its name from a legendary figure—Hilda the Wanderer, who supposedly lived here before the Winter Elves arrived. The ruins of Hildaneir lie within, though what Hildaneir was remains debated. The elves avoided this forest even when they ruled the entire region.
-
-#### Whitewood
-
-A silver-barked forest in Klevnaf, sacred to the Winter Elves. The trees here are pale as bone, their leaves producing a distinctive rustling that the elves interpret as ancestral voices. Logging is forbidden; the forest is maintained as a shrine to the old ways. Taoinor's faction draws spiritual legitimacy from their control of Whitewood.
+Hilda's Forest is smaller and older than the Fragenstor Mielthøn. It predates the Winter Elves, who avoided it even when they ruled the whole coast. It takes its name from Hilda the Wanderer, who in Tangier legend lived here before the elves arrived.
 
 #### Hildaneir
 
-A spiral of cold black stone in Hilda's Forest, older than the elves and built of a dark material that matches no local geology. It was raised to bind something, and the binding is failing now that the one who kept its vigil has been forgotten. The Winter Elves left it alone even when they ruled the whole coast. See Hildaneir.
+Deep in Hilda's Forest, the ruins of Hildaneir form a spiral of cold black stone unlike any local rock. The spiral predates the elves. It was built to bind something, and the binding has been failing ever since its keeper, Hilda the Wanderer, was forgotten.
+
+#### Whitewood
+
+The trees of Klevnaf's sacred forest have silver bark, pale as bone, and the elves hear the voices of their ancestors in the rustling of the leaves. Logging is forbidden, and the forest is kept as a shrine to the old ways. Holding it gives Taoinor's faction much of its religious authority.
+
+<!-- author-notes -->
+Facts changed in the prose pass, each to match another page:
+- Murder Creek: the old text said "something is using the old curse for new purposes." That contradicts the locked cause in murder-creek.md and aboyinzu.md (shadow-residue of the violently dead, accumulating from the war, with no agent behind it). The page now gives the war as the cause.
+- Dragon's Spine: "impassable" became "few people cross it." The Tangier crossed it (tangiern.md) and the Hulry Hills herders watch its passes (hulry-hills.md).
+- River of Wights: "flows from haunted sources" became "haunted along its upper reaches." The Hulry Hills streams that feed it are clean (hulry-hills.md).
+- Thraken Lake: "technically in the Dragon's Spine Coast region" became "on the boundary," following thraken-lake.md, which is within Istora.
+- Hildaneir: the line in the Hilda's Forest section saying its nature "remains debated" was cut, because this page and hildaneir.md both say it is a binding.
+
+Open: what has become active in the Dragon's Spine is not settled anywhere. Kanzekill has ruled and raged in the western mountains for four centuries (dragon-s-spine-coast.md), so the page now says only that the Crimson Coast has had no trouble from the mountains.
+
+Istor XXVI's killer stays open in public prose. The answer is in the author notes of person-istor-xxvi.md.
+
+The historical split along Murder Creek is kept as in Istor XXVI. The present border on the painted map runs east of both the creek and the Suftos Hills label. Avuul is occupied again (Avuul, village). Murder Creek distinguishes the ancient haunting from its current spread, and Hildaneir names Hilda as the keeper in public.

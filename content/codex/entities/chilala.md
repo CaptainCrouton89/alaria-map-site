@@ -2,7 +2,7 @@
 id: "1895"
 name: "Chilala"
 entityType: region
-blurb: "The largest state in the Dalizi Confederation—by population, by territory, by economic output, and by ambition."
+blurb: "The largest state in the Dalizi Confederation, whose Regent-Queen, Mwenekazi, is campaigning to become the next Paramount."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1895/banner.webp
 coordinates: [352, 506]
 zoomLevel: 4
@@ -17,119 +17,118 @@ review:
   action: keep
   notes: "Chilala as dominant Dalizi state seeking Paramount leadership is a good political hook. Capital is Gikoganze; Kisro belongs to Mpaso (corrected to match the map). Mwenekazi's political campaign adds immediate conflict."
 ---
-The largest state in the Dalizi Confederation—by population, by territory, by economic output, and by ambition. Chilala holds a stretch of the northern shore of Lake Tonactlet Chipe and dominates the Lakeshore Circle's politics. Its ruler, Regent-Queen Mwenekazi, is positioning to become the next Paramount, and everyone knows what that would mean: the end of the Confederation as a loose alliance, and the beginning of Chilala hegemony.
+Chilala is the largest state in the Dalizi Confederation by territory, population, and economic output. More people live in it than in the next three states combined. It runs from a stretch of the northern shore of Lake Tonactlet Chipe up into the highlands to the northeast, taking in good fishing grounds and productive farmland, and it controls the trade routes to the Elder Wilds. Its capital, Gikoganze, lies inland, two days' ride from the lake that the state's fortunes depend on.
 
-The state stretches from the lake shore into the highlands northeast, encompassing rich fishing grounds, productive farmland, and control of trade routes to the Elder Wilds. Its population exceeds the next three states combined. Its capital, Gikoganze, lies inland, two days' ride from the lake the state's fortunes depend on. Its armies—while less professional than Shunde's—can field more soldiers than any other member state.
+Chilala dominates the politics of the Lakeshore Circle, and its ruler, Regent-Queen Mwenekazi, is working to become the next Paramount of the whole Confederation. The Confederation is a loose alliance, set up so that no one state could control the rest. Its other members expect that to end if she wins. Chilala's neighbors fear it, and even the allies who rely on its protection resent how much say it has over them.
 
-Chilala's neighbors fear it. Chilala's allies benefit from its protection while resenting its dominance. The Confederation's political structure was designed to prevent any single state from becoming too powerful. Chilala is testing whether that design can hold.
+### Government
 
-#### Government
+#### The regency
 
-**The Regency**
+Chilala's throne belongs to Prince Mukwano, a boy of thirteen. He inherited it five years ago, when his father drowned in Lake Tonactlet Chipe. His mother, Mwenekazi, governs "until the prince comes of age."
 
-Chilala is technically ruled by **Prince Mukwano**, a boy of thirteen who inherited the throne when his father drowned in Lake Tonactlet Chipe five years ago. In practice, power lies with his mother, **Regent-Queen Mwenekazi**, who governs "until the prince comes of age."
+Mukwano turns eighteen in five years, and Mwenekazi has given no sign that she will step down when he does. All his tutors are loyal to her. They teach him a good deal of philosophy and art and very little statecraft, and his public appearances are scheduled and closely managed. There are courtiers in Gikoganze who whisper that she is keeping him unprepared on purpose.
 
-Mwenekazi has shown no indication she plans to surrender power when Mukwano turns eighteen in five years. Court observers note that the prince's education emphasizes philosophy and arts rather than statecraft. His tutors are all Mwenekazi loyalists. His scheduled public appearances are carefully managed. Some whisper that he's being deliberately kept unprepared.
+Mwenekazi is brilliant, patient, and ruthless. She has spent the five years of her regency taking control of Chilala's administration, replacing the old nobility with people who owe their positions to her. Her informants work throughout the Confederation. She is the most dangerous politician in Dalizi, and she knows it.
 
-The Regent-Queen herself is brilliant, ruthless, and patient. She's spent five years consolidating control over Chilala's administration, replacing old nobility with her creatures and building a network of informants throughout the Confederation. She's the most dangerous politician in Dalizi, and she knows it.
+#### The court
 
-**The Court**
+Four factions compete at court. The Queen's Circle are Mwenekazi's loyalists, who profit from her rule and will fight to keep it. The Legitimists are nobles who want Prince Mukwano to rule in his own right, partly because they expect him to be easier to influence than his mother. The Old Families are ancient bloodlines who resent the lowborn favorites she has promoted over them. The Temple Faction are priests of the Lake's Children who want religious policy to favor their faith.
 
-Chilala's court is a snake pit of competing factions:
+Mwenekazi keeps the last three from uniting against her by letting each believe it may still get what it wants. She gives the Legitimists reasons to hope, bribes the Old Families, and makes a public show of her devotion to the lake.
 
-- **The Queen's Circle**: Mwenekazi's loyalists, who profit from her rule and will fight to maintain it
-- **The Legitimists**: Nobility who want Prince Mukwano to rule in his own right (and who expect to influence him more easily than his mother)
-- **The Old Families**: Ancient bloodlines who resent Mwenekazi's lowborn favorites
-- **The Temple Faction**: Lake's Children priests who want religious policy to favor their faith
+### Culture
 
-Mwenekazi plays these factions against each other expertly. She gives the Legitimists just enough hope. She bribes the Old Families just enough. She makes public displays of Lake's Children devotion. No faction can unite against her because each believes it might still get what it wants.
+#### The Lake's Children
 
-#### Culture
+Chilala is the spiritual center of the Lake's Children faith and home to most of its followers. They worship the lake as a living god, hold its depths sacred, and read its moods as prophecy. Every major decision in the state, from a royal marriage to a military campaign, must first be blessed by lake-sign. The sign may be a particular pattern of waves, the way a shoal of fish arranges itself, or a dream revealed to a priest.
 
-**Lake's Children Heartland**
+This gives the priesthood the power to hold up the government. The faith's holiest site, the Temple of Waters, stands across the border in Kisro, the capital of Mpaso, but its rulings are obeyed in Chilala too. When the High Priest declares that the lake "speaks against" a royal edict, the edict waits. Mwenekazi has spent years cultivating the temple's support. The current High Priest owes his office to her and will give the reading she asks for, provided the signs allow it. She still has to handle him carefully.
 
-Chilala is the spiritual center of the Lake's Children faith. The lake is a living god; its moods are prophecy; its depths are sacred. Every significant decision—from royal marriages to military campaigns—must be blessed by lake-sign: a particular pattern of waves, a configuration of fish, a dream revealed to the priests.
+#### The fishing villages
 
-This gives the Lake's Children priesthood enormous power. The Temple of Waters stands across the border in Kisro, the capital of Mpaso, but its word carries here all the same: when the High Priest declares that the lake "speaks against" a royal edict, the edict waits. Mwenekazi has spent years cultivating temple support, and the current High Priest is her creature—but the relationship remains delicate.
+Thousands of fishing villages line the lake shore, and their families have worked the same waters for generations. The fisherfolk make up most of Chilala's common people. They are hardworking and superstitious, and they are more loyal to the lake and its priests than to nobles who live far away.
 
-**Fisher Culture**
+Mwenekazi has won them over. She cut back the nobles' fishing monopolies, paid for temple schools in the coastal villages, and visited even the smallest communities in person. The fisherfolk adore her, and they will fight for her if she asks.
 
-The lake shore is home to thousands of fishing villages, where communities have harvested the waters for generations. These fisherfolk form Chilala's common population—hardworking, superstitious, loyal to the lake and its priests rather than to distant nobility.
+#### The conquered highlands
 
-Mwenekazi has cultivated fisher support carefully. She's reduced noble fishing monopolies, funded temple schools in coastal villages, and made public visits to even the smallest communities. The fisherfolk adore her. They'll fight for her if she asks.
+Chilala conquered the highlands northeast of the lake two generations ago. The people there keep their own highland culture and follow the Ancestors' Way. They pay their taxes and obey the law, and they quietly resent being ruled from Gikoganze.
 
-**Highland Integration**
+Mwenekazi has tried to win them over with development projects and religious tolerance, with mixed results. The highlands are still the least stable part of the state, and they could revolt if Chilala faced a serious crisis.
 
-The highland territories northeast of the lake were conquered two generations ago. Their population—Ancestors' Way followers with highland culture—has never fully integrated. They pay taxes, obey laws, and quietly resent Gikoganze's rule.
+### The campaign for Paramount
 
-Mwenekazi has tried to win highland loyalty through development projects and religious tolerance. Results are mixed. The highlands remain Chilala's least stable region, and if the state faces serious crisis, highland revolt is possible.
+Mwenekazi has been campaigning discreetly since the health of the current Paramount, Makisani, began to fail. She needs the votes of four Electors. So far she is sure only of Chilala's own, and she counts Kafula's as probable.
 
-#### The Paramount Campaign
+#### What she promises
 
-Mwenekazi wants the Paramount seat. She's been campaigning—discreetly—since Paramount Makisani's health began to fail.
+She changes her argument to suit the state she is talking to. To those that fear instability, she says, "The Confederation needs strong leadership. Only Chilala has the resources to provide it."
 
-**Her Pitch**
+To those that fear Shunde: "Better me than a military strongman who'll turn the Confederate Army on internal enemies."
 
-To states that fear instability: "The Confederation needs strong leadership. Only Chilala has the resources to provide it."
+To those that want prosperity: "Lake trade benefits everyone. A Chilala Paramount would invest in infrastructure, reduce internal tariffs, grow the economy."
 
-To states that fear Shunde: "Better me than a military strongman who'll turn the Confederate Army on internal enemies."
+#### What she intends
 
-To states that want prosperity: "Lake trade benefits everyone. A Chilala Paramount would invest in infrastructure, reduce internal tariffs, grow the economy."
+As Paramount, Mwenekazi would use Chilala's resources to give the office real power. She would build a proper Confederate Army under her own command and centralize tax collection, and she would set precedents that later Paramounts could not undo. The Confederation would keep its constitution on paper and be run as a Chilala empire. States that allied with her early would benefit. Most of the others would lose their autonomy, and the few that resisted would be crushed.
 
-**Her Reality**
+#### Who stands in her way
 
-Mwenekazi's Paramountcy would transform the Confederation. She'd use Chilala's resources to make the position powerful—building a real Confederate Army under her command, centralizing tax collection, establishing precedents that future Paramounts couldn't undo. The Confederation would become, effectively, a Chilala empire with a thin constitutional veneer.
+Shunde will never support her. Its general, Shundari, sees her as a threat and has ambitions of his own. Lanwadanzi fears that a strong Paramount would end its independence in trade, and the smaller states are afraid of being absorbed.
 
-Some states would benefit—those who ally with Chilala early. Most would lose autonomy. A few would resist and be crushed.
+Mpaso holds an Elector's vote, and its king, Rukandiro, will not say how he means to cast it. Mwenekazi wants to force his hand by having the priests announce the lake's blessing on her at the temple in his own capital.
 
-**Her Obstacles**
+Of the votes she still needs, Mwenekazi has the best chance of winning Kafula's. Kafula has held grudges against her family for centuries. She is betting she can persuade the state to set them aside.
 
-- **Shunde** will never support her. General Shundari sees her as a threat and has his own ambitions.
-- **Lanwadanzi** fears her. A strong Paramount would threaten their trade autonomy.
-- **Mpaso** holds an Elector's vote, and King Rukandiro will not say how he means to cast it. Mwenekazi wants the lake to answer for him, with a blessing read at the temple in his own capital.
-- **The smaller states** are scared. Chilala dominance means absorption.
-- **Kafula** has genealogical grudges against Mwenekazi's bloodline dating back centuries.
+### Military
 
-Currently, Mwenekazi has one confirmed Elector vote (Chilala itself) and one probable vote (Kafula, whose grudges might flip). She needs four. The campaign continues.
+Chilala can field more soldiers than any other member state, though they are less professional than Shunde's. The core of the army is 8,000 professional soldiers, well equipped, adequately trained, and loyal to the Regent-Queen. Chilala can also call up at least 20,000 militia from the fishing villages and farms. These recruits are enthusiastic but poorly trained.
 
-#### Military
+The state also keeps the only fleet in the Confederation. It is a small force of armed fishing boats, good enough to patrol the lake and keep pirates down. By treaty the boats shelter in Mpaso's harbor at Kisro, and they depend on Mpaso's lighthouses to get in after dark.
 
-Chilala's army is large but uneven. The core is 8,000 professional soldiers—well-equipped, adequately trained, loyal to the Regent-Queen. Beyond that, Chilala can call up 20,000+ militia from the fishing villages and farming communities—enthusiastic but poorly trained.
+Mwenekazi has been quietly making the army more professional, so that it will be ready if civil war comes. She has hired Shunde veterans to train it and is spending money on equipment.
 
-The state also maintains a small lake fleet: armed fishing boats, really, but effective for patrol and piracy suppression. No other Confederation state has naval capacity. By treaty the fleet shelters in Mpaso's harbor at Kisro, and it depends on Mpaso's lighthouses to get in after dark.
+### Notable locations
 
-Mwenekazi has been quietly professionalizing the army, hiring Shunde veterans as trainers and investing in equipment. If civil war comes, Chilala will be ready.
+#### Gikoganze
 
-#### Notable Locations
+The capital and seat of the royal court is in the state's northwest, below the Toothlar Mountains. One road runs south from it through Muholenzi and Paila toward the lake, and every report from the fishing villages comes up that road. Gikoganze is smaller than Kisro, across the border, and Mwenekazi's court is sensitive about the comparison.
 
-**Gikoganze (Capital)**
+#### The Temple of Waters
 
-The seat of the royal court, in the state's northwest below the Toothlar Mountains. One road runs south from it through Muholenzi and Paila toward the lake, and every report from the fishing villages comes up that road. Mwenekazi governs the Confederation's largest state from a city smaller than the one across the border at Kisro, and her court is sensitive about the comparison.
+The temple in Kisro is a complex of pools, channels, and meditation chambers where priests interpret the lake's will. Pilgrims come from across the Confederation to seek blessings. A pronouncement from the High Priest can move markets or bring down a government.
 
-**The Temple of Waters**
+#### The River of Petals
 
-The Lake's Children's holiest site, in Kisro, the capital of neighboring Mpaso—a complex of pools, channels, and meditation chambers where priests interpret the lake's will. Pilgrims come from across the Confederation to seek blessings. The High Priest's pronouncements can move markets and topple governments.
+This river flows south out of the Cerulean Crests and enters Lake Tonactlet Chipe at Kisro. It is named for the flowering trees along its banks. It also marks the boundary between the older part of Chilala and the conquered highlands, and to travelers who cross it, the far bank feels like a different state.
 
-**The River of Petals**
+### Player hooks
 
-A river flowing south out of the Cerulean Crests and into Lake Tonactlet Chipe at Kisro, named for the flowering trees along its banks. The river marks the boundary between core Chilala and the conquered highlands. Crossing it means entering territory that doesn't quite feel like the same state.
+#### The regency
 
-#### Player Hooks
+Prince Mukwano secretly wants to rule, and he is smarter than his tutors report. He needs allies from outside his mother's network.
 
-**The Regency**
+A Legitimist noble hires the party to "educate" the prince. The real job is to break Mwenekazi's control over him.
 
-- Prince Mukwano secretly wants to rule. He's smarter than his tutors report. He needs allies outside his mother's network.
-- A Legitimist noble hires the party to "educate" the prince—code for breaking Mwenekazi's control over him.
-- Mwenekazi suspects a plot against her regency and wants investigators. She pays well and punishes failure.
+Mwenekazi suspects a plot against her regency and wants investigators. She pays well and punishes failure.
 
-**The Campaign**
+#### The campaign
 
-- An Elector state hires the party to find dirt on Mwenekazi—anything that might dissuade voters.
-- Mwenekazi hires the party to secure a wavering Elector's vote. Methods are at their discretion.
-- Someone is assassinating Mwenekazi's campaign agents. She wants to know who—and she wants them stopped.
+One of the Elector states hires the party to find dirt on Mwenekazi, anything that might dissuade voters.
 
-**The Highlands**
+Mwenekazi hires the party to secure a wavering Elector's vote. She leaves the methods to them.
 
-- Highland rebels contact the party, seeking weapons or mercenaries.
-- Mwenekazi wants the highland situation stabilized before the succession. She needs operatives who can work without official backing.
-- An Ancestors' Way temple in the highlands has discovered something that could embarrass the Lake's Children—or unite the faiths against a common enemy.
+Someone is assassinating Mwenekazi's campaign agents. She wants to know who it is, and she wants them stopped.
+
+#### The highlands
+
+Highland rebels contact the party, looking for weapons or mercenaries.
+
+Mwenekazi wants the highlands stabilized before the succession. She needs operatives who can work without official backing.
+
+An Ancestors' Way temple in the highlands has discovered something that could embarrass the Lake's Children, or unite the two faiths against a common enemy.
+
+<!-- author-notes -->
+Kafula: earlier text listed Kafula both as an obstacle (centuries-old genealogical grudges) and as Mwenekazi's one probable vote. The page now says she counts the vote as probable because she expects to talk Kafula out of the grudges.
+The Temple of Waters stands in Mpaso, but Chilala remains the spiritual center of the faith. kisro.md puts most of the faithful in Chilala and explains how far the High Priest will go to give the reading Mwenekazi wants.

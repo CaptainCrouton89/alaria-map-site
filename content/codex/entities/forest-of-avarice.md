@@ -2,7 +2,7 @@
 id: "1563"
 name: "Forest of Avarice"
 entityType: wilderness
-blurb: "A dense, ancient woodland marking the eastern boundary of Echem Yiakraxes, the Forest of Avarice earned its name from the prospectors and treasure-hunters who enter…"
+blurb: "An ancient forest on the eastern edge of Echem Yiakraxes, where prospectors follow trails of treasure and even the Terrogones refuse to hunt."
 coordinates: [306, 442]
 zoomLevel: 4
 tags: ["forest", "geography", "dangerous", "fae"]
@@ -10,46 +10,43 @@ sources: ["all_sections_formatted/Aboyinzu.md#L1494"]
 relations:
   - { rel: spatial, kind: within, target: "1475" }
 ---
-A dense, ancient woodland marking the eastern boundary of Echem Yiakraxes, the Forest of Avarice earned its name from the prospectors and treasure-hunters who enter seeking fortune and emerge—if they emerge—empty-handed and changed. The Terrogones who dominate the plains refuse to hunt beneath its canopy. Local Aboyinzan peoples consider this the most damning warning possible: if apex predators won't go there, neither should you.
+The Forest of Avarice is a dense, ancient woodland on the eastern boundary of Echem Yiakraxes. It is named for the prospectors and treasure-hunters who go in after a fortune. Many never come out, and those who do come out empty-handed and changed. The Terrogones, the huge Chulpe predators that dominate the plains, refuse to hunt beneath its canopy. The Aboyinzan peoples who live nearby take the predators' refusal to enter as the strongest possible warning.
 
-#### The Boundary
+### The boundary
 
-The transition from savanna to forest happens unnaturally fast. One moment, sparse grass and open sky. The next, towering hardwoods with canopies so thick that noon looks like dusk. The tree line runs roughly north-south, separating the Terrogone killing grounds from the Deadloop's eastern shores. It's not a natural forest edge—more like a wall, as if something drew a line and said *this far, no further*.
+The savanna turns to forest within a few steps. Sparse grass and open sky give way to towering hardwoods, with a canopy so thick that noon looks like dusk. The tree line runs roughly north to south, between the Terrogone hunting grounds and the coast where the Deadloop meets Donclik Sound. It is too abrupt to be natural, and it looks as if something laid it out on purpose.
 
-This is the only direction the Terrogones don't expand. Family groups that control territory near the forest's edge are notably less aggressive than their inland cousins, as if they've learned that some boundaries shouldn't be tested. Prey animals that flee into the trees rarely come back out, but neither do the Terrogones pursue them. An unspoken truce, enforced by something inside.
+The Terrogones expand their territory in every direction except east into the forest. Family groups that hold territory near the trees are noticeably less aggressive than those farther inland. When prey flees into the forest they let it go, and it rarely comes back out. Something inside keeps them away.
 
-#### What Lives Within
+### What lives within
 
-The forest hosts a predator ecosystem entirely separate from the plains—and possibly more dangerous. Confirmed inhabitants include:
+The forest has its own predators, separate from those of the plains and possibly more dangerous. Greenwing stalkers are six-legged ambush hunters that pose as fallen logs until prey steps close enough to grab. Their camouflage is nearly perfect. Whisper moths are the size of dinner plates, and their wings beat at a pitch too low to hear, which causes disorientation and mild hallucinations. A swarm can keep travelers walking in circles for days.
 
-- **Greenwing stalkers**: Six-legged ambush predators that mimic fallen logs until prey steps close enough to grab. Their camouflage is near-perfect.
-- **Whisper moths**: Insects the size of dinner plates whose wing-beats produce subsonic frequencies that cause disorientation and mild hallucinations. Swarms can drive travelers in circles for days.
-- **Something that speaks**: Multiple survivors report hearing voices calling their names from deeper in the forest. No one who followed the voices has returned to describe the source.
+Survivors also report voices calling their names from deeper in the forest. Many of those calls come from the [[creature-echomoss|echomoss]], a moss that lures travelers off the trail by imitating people they love. No one who followed a voice has returned to describe what was making it.
 
-The deeper one goes, the stranger the wildlife becomes. Trees grow in spirals. Clearings appear and vanish between visits. Time behaves inconsistently—travelers have emerged after what felt like hours to find days have passed, or vice versa. Fae influence is suspected but unconfirmed.
+The forest gets stranger toward its center. Trees grow in spirals, and clearings appear and vanish between visits. Time is unreliable as well. Some travelers have come out after what felt like hours to find that days had passed, and others have spent what felt like days inside and lost only hours. The neighboring peoples suspect the fae, but nobody has confirmed it.
 
-#### The Name
+### The treasure
 
-"Avarice" didn't come from nothing. Early explorers reported finding things in the forest—coins, jewelry, weapons of exceptional make—lying in plain sight on the forest floor. Those who picked them up found more treasures deeper in. Those who kept following the trail didn't come back.
+Early explorers reported finding coins, jewelry, and weapons of exceptional make lying in plain sight on the ground. Anyone who picked up a piece found more of it farther in. The explorers who kept following the trail did not come back.
 
-Current theory holds that something in the forest *baits* intruders. Whether this is a predator's hunting strategy, fae mischief, or something more purposeful is unknown. What's clear is that the forest rewards greed with disappearance.
+The treasure may be bait. A predator could be using it to hunt, the fae might be playing a game, or something else might have left it there for another purpose.
 
-The few who've resisted temptation and turned back describe an almost physical sensation of *wanting*—a pull toward the forest's heart that had nothing to do with the treasures visible and everything to do with treasures imagined. Some survivors develop lasting compulsions, dreaming of the forest for years afterward, convinced that what they truly desire waits inside.
+The few people who saw the treasure and turned back describe a strong, almost physical pull toward the center of the forest. What drew them on was the thought of finding the very thing they wanted most. Some of them develop lasting compulsions. They dream of the forest for years and become convinced that the thing they most want is waiting inside it.
 
-#### Relationship with the Plains
+### The forest and the plains
 
-The Forest of Avarice and Echem Yiakraxes exist in strange equilibrium. The Terrogones control the open ground; whatever inhabits the forest controls the canopy. Neither encroaches on the other.
+The Terrogones hold the open ground, whatever lives in the forest holds the trees, and neither moves against the other. The Aboyinzan peoples have several explanations. One is that the forest is older than the Terrogones' presence here, and that they settled in Echem Yiakraxes because it gave them a border they could defend. Another is that the forest stops the Terrogones from spreading east toward more populated country, and so protects the Deadloop settlements by accident.
 
-Some scholars speculate that this arrangement predates the Terrogones—that they were drawn to Echem Yiakraxes specifically *because* the forest created a defensible border. Others believe the forest's presence is what prevents the Terrogones from expanding east toward more populated regions, making it an accidental bulwark protecting the Deadloop settlements.
+A few of the Aboyinzans suspect a connection with Nyavminthk Castle, a sealed ruin on the plains. They think the Terrogones guarding the castle and the creatures in the forest serve the same master, or at least the same purpose.
 
-A minority theory suggests coordination: that whatever guards Nyavminthk Castle and whatever lurks in the Forest of Avarice serve the same master, or at least the same purpose.
+### For adventurers
 
-#### For Adventurers
+A party that needs to get into Terrogone territory can use the forest as a back door, trading the danger of the open plains for the danger under the trees. On the way they will find treasure on the ground, and they have to decide whether any of it is safe to pick up.
 
-The Forest of Avarice offers:
+Other parties may come for the forest itself. A party could investigate whether the fae are behind the shifting clearings and the lost days. It could also try to identify the voices the echomoss cannot account for. The Terrogones fear nothing else in the natural world, so a party may also be sent to learn what keeps them out.
 
-- **A back door** into Terrogone territory, for those willing to trade one danger for another
-- **Treasures that may or may not be bait**—risk assessment is the adventure
-- **Fae or fae-adjacent mysteries** for parties interested in the strange over the violent
-- **The voice** calling from deeper in, which someone eventually has to investigate
-- **The question** of what could make Terrogones, creatures that fear nothing in the natural world, refuse to enter
+<!-- author-notes -->
+- Location corrected to the map. The page used to say the forest separates the plains from "the Deadloop's eastern shores." The map draws it on a headland at the eastern edge of Echem Yiakraxes, with Donclik Sound to the north and east and the Deadloop's northern channel to the south.
+- The echomoss is the source of many of the voices, not all of them (see `creature-echomoss`).
+- Still undecided: whether the treasure is bait, who or what leaves it, what keeps the Terrogones out, and whether either mystery is connected to Nyavminthk Castle. The original adventure hook leaves the purpose of the treasure open. Local warnings do not keep everyone out (see the guide in Echomoss).

@@ -2,7 +2,7 @@
 id: "2179"
 name: "Troyan Mountains"
 entityType: wilderness
-blurb: "The Troyan Mountains form the southern wall of the Dalizi Highlands, a range of broken peaks and deep valleys that separates the highland interior from…"
+blurb: "The Troyan Mountains are the southern wall of the Dalizi Highlands, a maze of ridges and deep valleys between the highland interior and the lowland Dalizi states."
 coordinates: [375, 507]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L6414"]
@@ -14,60 +14,53 @@ review:
   action: keep
   notes: "Southern wall of Dalizi Highlands; [375,507] S matches map."
 ---
-The **Troyan Mountains** form the southern wall of the Dalizi Highlands, a range of broken peaks and deep valleys that separates the highland interior from the lowlands of the Dalizi Confederation. Named for an ancient Dalizi hero who allegedly died fighting giants in these peaks, the mountains are best known today for the ogre clans that make the Ogre Hills their home.
+The Troyan Mountains are the southern wall of the Dalizi Highlands, a range of broken peaks and deep valleys between the highland interior and the lowlands of the Dalizi Confederation. The range is named for the ancient hero Troyan, who died fighting giants here according to Dalizi legend. Lowlanders today know it mostly for the ogre clans of the Ogre Hills, on its southwestern slopes.
 
-#### Geography
+### Geography
 
-The Troyan Mountains extend roughly sixty miles from the Chalaari River in the west to the approaches to the Elder Mountains in the east. The range is lower than the Jackal Mountains to the north—most peaks fall between 8,000 and 10,000 feet—but covers more area, sprawling across a width of twenty to thirty miles.
+The range runs roughly sixty miles, from the Chalaari River in the west to the approaches to the ancient Elder Mountains in the east, and is twenty to thirty miles wide. Most of its peaks stand between 8,000 and 10,000 feet, lower than those of the Jackal Mountains to the north, which form the central spine of the highlands. From the western peaks, travelers can see the Cerulean Crests farther west.
 
-The terrain is complex: multiple parallel ridges separated by deep valleys, with numerous side canyons and box ends. Unlike the relatively uniform Jackal range, the Troyans are a maze. Travelers who enter without guides rarely find their way out by the route they intended.
+Several parallel ridges run through the Troyans, with deep valleys between them and side canyons that often end in a wall of rock. It is easy to get lost. Travelers who enter without a guide rarely come out by the route they planned.
 
-The southern slopes descend gradually toward the Dalizi lowlands, becoming progressively more hospitable. The northern face is steeper, dropping sharply into the valleys that separate the Troyans from the Jackal Mountains.
+The southern slopes descend gradually toward the Dalizi lowlands and become easier to live on the lower they get. The northern face is steeper and drops sharply into the valleys that separate the Troyans from the Jackal Mountains.
 
-#### The Legend of Troyan
+### Travel and settlement
 
-According to Dalizi legend, Troyan was a warrior-chief who lived in the early days of the Confederation, when the highland ranges were home to giants rather than the scattered monsters of today. The giants raided the lowland settlements regularly, taking cattle, crops, and people.
+Dalizi settlement stops at the southern slopes. Shepherds graze flocks in the lower valleys in summer, and hunters follow game as high as they dare, but nobody lives in the mountains year-round except the ogres.
 
-Troyan organized a coalition of Dalizi states to push into the mountains and break the giants' power. The campaign lasted three years and cost thousands of lives, but it succeeded—the giants were driven from the southern ranges, their strongholds destroyed, their numbers reduced to scattered survivors.
+The usual way through is the Chalaari River valley at the western end, which leads into the central highlands. Even that route is quiet. Perhaps a dozen parties use it in a month of good weather.
 
-Troyan himself died in the final battle, fighting a giant chieftain on a peak that still bears no name. His body was never recovered. The Dalizi named the entire range for him, though they lost track of which specific mountain saw his end.
+### The legend of Troyan
 
-Whether the legend is accurate remains debated. Giants certainly existed—their bones occasionally surface in the mountains—but whether they were organized enough to conduct raids, or whether a single campaign broke their power, is less certain.
+In Dalizi legend, Troyan was a warrior-chief in the early days of the Confederation, when giants lived in the highland ranges. They regularly raided the lowland settlements for cattle, crops, and people. Troyan persuaded a group of Dalizi states to march into the mountains together and break the giants' power.
 
-#### The Ogre Hills
+The campaign lasted three years and cost thousands of lives. By the end the giants' strongholds were destroyed, and the few survivors had been driven out of the southern ranges and scattered. Troyan died in the final battle, fighting a giant chieftain on a peak that still has no name. His body was never recovered. The Dalizi named the whole range after him, and have since lost track of which mountain he died on.
 
-The eastern Troyan Mountains contain a distinct subrange of lower hills occupied by ogre clans. These are the Ogre Hills, home to perhaps a thousand ogres divided among several competing groups.
+Giants did live here, and their bones still surface in the mountains from time to time. It is less certain whether they were organized enough to raid the lowlands or whether a single campaign broke their power.
 
-The ogres are not the giants of legend—they're smaller, less powerful, and considerably less organized. They raid the lowlands occasionally, but their attacks are opportunistic rather than systematic. The Dalizi have learned to coexist with them through a combination of armed patrols, fortified villages, and the occasional punitive expedition.
+#### Giant's Fall
 
-The ogres prefer the broken terrain of the hills, where their strength and knowledge of the ground give them advantages. They don't venture into the higher Troyans, possibly due to territorial disputes with whatever occupies those peaks.
+Giant's Fall is a cliff in the central Troyans that drops nearly a thousand feet to a boulder field. In the legend, Troyan killed a giant here by pushing it off the edge. Giant bones have been found in the area, which proves that giants lived nearby but does not prove the story.
 
-#### Current Status
+### The Ogre Hills
 
-The Troyan Mountains mark the practical northern boundary of Dalizi settlement. The lowland states extend to the mountain's southern slopes; the peaks themselves are empty wilderness. Shepherds graze flocks in the lower valleys during summer; hunters pursue game as high as they dare; no one stays year-round.
+The southwestern slopes of the Troyans drop into a separate stretch of lower, broken hills, home to perhaps a thousand ogres in several competing clans. These ogres are smaller and weaker than the giants of the legend, and much less organized. They raid the lowlands occasionally, when they see an easy chance. The Dalizi live with the threat by fortifying their villages, sending out armed patrols, and now and then marching into the hills to punish the clans.
 
-The mountains are crossed by the Chalaari River valley to the west, which offers a route into the central highlands. This is the most traveled path through the Troyans, though "traveled" is relative—perhaps a dozen parties per month in good weather.
+The ogres prefer the hills because they know the ground and can use their strength there. They stay out of the higher Troyans, possibly because something else already claims those peaks.
 
-##### Ogre Hills
+### The empty temples
 
-A distinct region of broken, lower terrain in the eastern Troyans, home to the ogre clans. See the dedicated entry for details.
+Several stone buildings stand in the high Troyans, with pillared entrances and inner chambers. They look like temples. Whatever they once held is gone, and nothing left inside shows who built them or what was worshipped there. The architecture matches no known Dalizi or giant construction.
 
-##### Giant's Fall
+#### What the temples are (GM information)
 
-A cliff in the central Troyans where, according to legend, Troyan slew a giant by pushing it off the edge. The cliff drops nearly a thousand feet to a boulder field below. Giant bones have been found in the area, though whether this confirms the legend or merely indicates that giants lived here is disputed.
+The temples are dream-shrines built by the Vetharak civilization, the pre-human people who also left the other ruins in the Dalizi Highlands. A titan sleeps beneath the Thundering Mountains, and Vetharak priests came to these shrines to enter its dreams and try to guide its sleeping thoughts. Each shrine sits above a node in the leyline network that carries the titan's dream-energy, and its inner chambers were designed to put people into a trance.
 
-##### The Empty Temples
+The GM can choose why the shrines are empty. The Vetharak may have stripped them before fleeing the highlands. Another possibility is that the connection to the dream preserved the buildings while everything inside them decayed.
 
-Several structures in the high Troyans appear to be temples of some kind—stone buildings with pillared entrances and interior chambers. They're empty now, stripped of any contents, with no indication of who built them or what was worshipped. The architectural style doesn't match any known Dalizi or giant construction.
+The chambers still work. Anyone who sleeps in one may share the dreams of the titan, a being older than humanity, and glimpse fragments of its memories. The dreams can overwhelm a sleeper, drive them mad, or leave them craving another night in the chamber. Some dreamers never wake up.
 
-**GM Information:** These temples were built by the Vetharak civilization as dream-shrines—places where priests could enter the titan's dream-space and attempt to guide its sleeping thoughts. Each temple sits above a node in the leyline network that channels the titan's dream-energy, and the interior chambers were designed to induce trance states.
-
-The temples are empty because the civilization stripped them before fleeing (if they fled) or because the dream-connection preserved the spaces from the decay that claimed everything else. The interiors still function as entry points to the titan's dream—anyone who sleeps in the inner chambers may find themselves dreaming the titan's dreams, experiencing fragmentary visions of a consciousness older than human memory. This is not safe. The titan's dreams can be overwhelming, addictive, or maddening, and some dreamers don't wake up at all.
-
-#### Related Locations
-
-- Ogre Hills — East, ogre territory within the range
-- Jackal Mountains — North, the central spine of the highlands
-- Chalaari River — West, route through the mountains
-- Elder Mountains — East, the ancient range beyond
-- Cerulean Crests — Southwest, visible from the western peaks
+<!-- author-notes -->
+- Cut the claim that this range "covers more area" than the Jackal Mountains. The figures on the two pages contradict it: about 60 by 20-30 miles here, about 100 by 30 miles on `jackal-mountains`.
+- The painted map puts the Cerulean Crests west of the Troyans and the Ogre Hills on their southwestern slopes. The description of the hills as eastern in ogre-hills.md conflicts with the map. The ogres live there year-round, so the seasonal limit on settlement applies to the Dalizi.
+- Still open: what keeps the ogres out of the higher Troyans. No page names it.

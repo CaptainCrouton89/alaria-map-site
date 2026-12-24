@@ -2,7 +2,7 @@
 id: "4194"
 name: "Cliffs of Shondromos"
 entityType: wilderness
-blurb: "A secondary cliff formation west of the Cliffs of Syquindonos—smaller but equally treacherous, marking where the Stratlan Sea meets the Western Isles."
+blurb: "A line of sea cliffs east of the Cliffs of Syquindonos, lower but just as treacherous, with thousands of caves used by smugglers and cultists."
 coordinates: [46, 174]
 zoomLevel: 4
 tags: ["cliffs", "geography"]
@@ -10,88 +10,56 @@ sources: ["all_sections_formatted/Western_Isles.md#L286"]
 relations:
   - { rel: spatial, kind: within, target: "4165" }
 ---
-A secondary cliff formation west of the Cliffs of Syquindonos—smaller but equally treacherous, marking where the Stratlan Sea meets the Western Isles. The Shondromos cliffs are known for their honeycombed structure: thousands of sea caves riddle the rock, creating a maze that smugglers, cultists, and stranger things call home.
+The Cliffs of Shondromos are a line of sea cliffs east of the Cliffs of Syquindonos, on the northern edge of the Western Isles. They are the smaller of the two formations and just as treacherous. Thousands of sea caves run through the rock and join into a maze, and smugglers, cultists, and stranger things live in it.
 
 ### Geography
 
-The Cliffs of Shondromos extend along the northwestern edge of the Western Isles:
-- **North**: The transition to the Cliffs of Syquindonos
-- **South**: The Shattered Sea and the Bynü Islands beyond
-- **East**: The northern Western Isles and Kettle Bay
-- **West**: The empty Stratlan Sea
+The cliffs look southeast over the Iron Sea. Kettle Bay lies to the west, on the way to Syquindonos. To the south the water breaks up into the islands of the Shattered Sea, with the Bynü Islands beyond.
 
-The cliffs are lower than Syquindonos—rarely exceeding 300 feet—but what they lack in height they make up in complexity. The rock here is softer, more prone to erosion, riddled with passages that have been carved by water and time.
+Shondromos rarely rises above 300 feet, which makes it lower than Syquindonos. Its rock is also softer. Water has been cutting passages through it for a very long time, and it is still eroding.
 
-### The Honeycomb
+### The honeycomb
 
-The Shondromos cliffs are famous for their caves, thousands of them, penetrating deep into the rock and connecting in ways no one has fully mapped.
+The cave system is known as the honeycomb. It has entrances at several levels, and high tide puts some of them underwater. Passages inside link openings that are far apart on the cliff face, and a few chambers are large enough to hold a ship, for a crew that knows the way in. Collapses close routes and leave dead ends, so the layout changes over the years.
 
-**Cave Characteristics:**
+Nobody has mapped the whole system. A newcomer without a local guide will almost certainly get lost, which is why the caves are such a good place to hide things.
 
-- Multiple entrances at different levels, some underwater at high tide
-- Internal passages that connect distant openings
-- Chambers large enough to hold ships, if you know how to reach them
-- Collapses and dead ends that change the layout over years
+### Who lives here
 
-The honeycomb makes the cliffs simultaneously dangerous and valuable. Dangerous because navigation is nearly impossible without local knowledge. Valuable because the caves can hide anything.
+#### The smugglers
 
-### Who Lives Here
+Several smuggling operations keep bases in the caves. Their ships slip in through underwater entrances, unload in the inner chambers, and leave by a different opening once the cargo has gone overland. Customs inspectors from Jüt and Sheîr hate the place.
 
-**The Smugglers**
+#### The cultists
 
-Several smuggling operations use the Shondromos caves as bases. Ships slip in through underwater entrances, unload in hidden chambers, and emerge from different openings after their cargo has been moved overland. Customs inspectors from Jüt and Sheîr hate the place.
+Various religious groups have claimed caves here over the years, because the cliffs are isolated and nobody is watching. Some worship sea gods and hold their rituals at the waterline. Others have darker purposes and don't want witnesses.
 
-**The Cultists**
+#### The hermits
 
-Various religious groups have claimed Shondromos caves over the years. Some worship sea gods, performing rituals where saltwater meets stone. Others have darker purposes. The isolation and secrecy attract those who don't want witnesses.
+Some people in the caves simply want to be left alone. They are refugees, exiles, and philosophers who prefer solitude. They look after their own caves, fish for food, and avoid everyone.
 
-**The Hermits**
+#### The others
 
-Not everyone in the caves is criminal or insane. Some are simply people who want to be left alone—refugees, exiles, philosophers who prefer solitude. They maintain their caves, fish for food, and avoid everyone.
-
-**The Others**
-
-Persistent rumors claim something else lives in the deeper caves—creatures that predate human arrival, entities drawn to the darkness, or simply very large predators that have learned the maze better than any person. Explorers occasionally don't return. Whether this is cave hazards or something hunting them, no one can prove.
+Explorers occasionally go into the deeper caves and don't return. The caves are dangerous enough to explain it, but there are persistent rumors of something hunting down there. Some of the stories describe creatures that were here before humans arrived, and some describe entities drawn to the dark. The plainest version is a very large predator that has learned the maze better than any person. Nobody has proof of any of them.
 
 ### Kettle Bay
 
-The cliffs partially enclose Kettle Bay—a body of water that would be an excellent harbor if it weren't surrounded by the honeycomb.
+The cliffs partly enclose Kettle Bay on its eastern side. The water is calm and sheltered from storms, with good anchorage. It would be an excellent harbor if the honeycomb didn't open onto it. There are cave mouths all along the waterline, and any of them might hold smugglers, cultists, or worse, so ships at anchor post guards around the clock.
 
-The bay is calm, sheltered from storms, with good anchorage. It's also riddled with cave openings at waterline, any of which might contain smugglers, cultists, or worse. Ships anchoring in Kettle Bay post guards constantly.
+The bay is busy anyway. Ships come in to wait out storms, traders meet contacts who prefer discretion, and explorers use it to prepare for expeditions into the caves.
 
-Despite the risks, the bay sees regular use. Ships needing shelter from storms, traders meeting contacts who prefer discretion, and explorers planning cave expeditions all pass through.
+### The deep caves
 
-### The Deep Caves
+Behind the waterline openings, the honeycomb runs back into passages that have not seen light in centuries. Explorers have found fresh water far underground, and mineral deposits that include some valuable metals. They have also found the bones of creatures that no longer exist, and ruins whose carved chambers are older than any human presence here. Nobody knows who built the ruins. Symbols are cut into the rock in languages no one recognizes.
 
-Beyond the waterline openings, the Shondromos honeycomb extends into true caves—dark passages that haven't seen light in centuries.
+Two things from the stories have never been found. One is the Heart of Shondromos, a massive central chamber said to connect all the caves. The other is the Deep Dwellers, the name given to whatever lives in the parts no one returns from.
 
-**What Explorers Have Found:**
+### Getting in
 
-- Freshwater sources deep underground
-- Mineral deposits including some valuable metals
-- Ruins of unknown origin—carved chambers that predate human presence
-- Bones of creatures that no longer exist
-- Carved symbols in languages no one recognizes
+The easiest approach is through Kettle Bay, where several guide services operate. A party needs a boat small enough for the cave passages and someone who knows the way. Local guides charge steep fees. They know the outer caves well and avoid the deeper ones.
 
-**What Explorers Haven't Found (Yet):**
+Smugglers and worshippers make up some of the traffic. Scholars come to study the caves, the ruins, or the creatures, and explorers come to learn what is in the depths. Other people come to disappear, when the Foggy Isles would not hide them thoroughly enough.
 
-- The legendary "Heart of Shondromos"—supposedly a massive central chamber connecting all the caves
-- The "Deep Dwellers"—whatever lives in the parts no one returns from
-- Any reliable map of the full system
-
-### Getting In
-
-Accessing the Shondromos caves requires:
-- Local knowledge (hired guides work the area, for steep fees)
-- Appropriate boats (small enough to navigate cave passages)
-- Courage or foolishness (the distinction is unclear)
-
-The easiest approach is through Kettle Bay, where several guide services operate. These guides know the outer caves well; the deeper areas, they avoid.
-
-### What Brings People Here
-
-- **Smuggling**: Moving goods outside official channels
-- **Research**: Scholars studying the caves, the ruins, or the creatures
-- **Worship**: Religious groups with purposes best conducted in darkness
-- **Hiding**: People who need to disappear more thoroughly than the Foggy Isles provide
-- **Exploration**: Those who need to know what's in the depths
+<!-- author-notes -->
+- Position corrected to the drawn map. The page used to put these cliffs west of Syquindonos, on the northwestern edge of the Western Isles, with Syquindonos to the north, Kettle Bay to the east, and the Stratlan Sea to the west. The map label runs along the coast east of Kettle Bay, above Devil's Strait and Wurm Maw Bay, and Syquindonos is west of Kettle Bay.
+- Open: the page gives no true answer for what lives in the deep caves, who carved the ruins, or whether the Heart of Shondromos exists.

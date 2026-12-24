@@ -2,7 +2,7 @@
 id: "4175"
 name: "Aikon Tidal Islands"
 entityType: region
-blurb: "A chain of low-lying islands north of Sheîr where the tides reshape reality twice daily."
+blurb: "A chain of low-lying islands north of Sheîr, joined into one stretch of walkable land by each low tide and cut apart again by each high tide."
 coordinates: [82, 200]
 zoomLevel: 4
 tags: ["archipelago", "geography"]
@@ -19,72 +19,54 @@ review:
   action: keep
   notes: "Aikon Tidal Islands is distinctive and well-developed: twice-daily land migration, Tide-Counters class, Drowned City mystery. The tidal farming and navigation hazard mechanics are coherent."
 ---
-A chain of low-lying islands north of Sheîr where the tides reshape reality twice daily. At high tide, only scattered peaks rise above the water. At low tide, a vast expanse of land emerges—temporary territory that the Aikon people have learned to use.
+The Aikon Tidal Islands are a chain of low-lying islands north of Sheîr. At high tide only scattered peaks show above the water. At low tide the sea drains off the land between them, and the Aikon people walk down to farm and forage on it until the water comes back. This happens twice a day.
 
 ### Position
 
-The Aikon Tidal Islands stretch across the waters north of Sheîr:
-- **South**: Sheîr and its scattered islands
-- **East**: The Xibli Islands
-- **North**: Open water toward Phyndarr Sound
-- **West**: The Shattered Sea proper
+Sheîr and its scattered islands lie to the south, and the Xibli Islands to the east. To the north is open water toward Phyndarr Sound, and to the west is the main body of the Shattered Sea.
 
-The islands sit on an unusually shallow shelf—deep enough to submerge at high tide, shallow enough to drain almost completely at low tide.
+The islands sit on an unusually shallow shelf. High tide covers it, and low tide drains it almost completely.
 
-### The Tidal Rhythm
+### The tidal rhythm
 
-The transformation is dramatic. At high tide, the Aikon Islands are a scattered archipelago—perhaps twenty visible peaks rising from the sea, separated by channels of varying depth. At low tide, a single connected landmass emerges, miles across, with the former peaks now hills on a temporary plain.
+At high tide the Aikon Islands are perhaps twenty peaks, separated by channels of varying depth. At low tide they are the hills on a single plain, miles across. The exposed seabed is firm sand and rock, easy to walk on, and parts of it can be farmed in the short time before the water returns.
 
-The exposed seabed is firm sand and rock, walkable and even farmable in the brief windows between tides. The Aikon people have built their entire civilization around exploiting these windows.
+The tides follow Alaria's moons, chiefly Nyxara, whose 23-day cycle sets the extreme tides. Certain lunar alignments pull the low tide out further and expose more land. Others raise the high tide over peaks that are normally safe.
 
-Tidal cycles follow Alaria's moons—primarily Nyxara, whose 23-day cycle determines the extreme tides. During certain lunar alignments, the low tides expose even more land; during others, the high tides submerge peaks that are normally safe.
+### The Aikon people
 
-### The Aikon People
+The islanders are humans who call themselves the Tidewalkers. Their only permanent buildings stand on the peaks, built of stone so that they survive being submerged in an extreme high tide. People sleep there and store their valuables there.
 
-The inhabitants of these islands are humans who've adapted their entire way of life to the tidal rhythm. They call themselves the **Tidewalkers**, and their culture revolves around precise knowledge of when the waters will rise and fall.
+As the tide goes out, people stream down from the peaks. They plant and harvest fast-growing crops in the nutrient-rich sand, collect shellfish from the exposed beds, and pick up whatever the water has left behind. Others use the time to travel between peaks that are separate islands at high tide. They work fast, because everything has to be gathered before the sea returns and sends them all back uphill.
 
-**Permanent Settlements**: The peak islands hold the only permanent structures—stone buildings that can withstand submersion during extreme high tides. These are home bases, sleeping quarters, and storage for valuables.
+Travelers on the seabed keep to paths the Aikon have memorized, each one safe only at certain stages of the tide. Anyone who takes the wrong path at the wrong time drowns.
 
-**Tidal Farms**: At low tide, the Aikon work the exposed seabed. They plant fast-growing crops in the nutrient-rich sand, harvest shellfish from exposed beds, and collect materials deposited by the retreating water. Everything must be gathered before the tide returns.
+The Aikon have lived this way for centuries, and their children learn the rhythm before they can walk. Visitors find it exhausting and terrifying.
 
-**Tidal Paths**: The Aikon have memorized paths across the exposed seabed—routes that are safe to walk at various stages of the tidal cycle. Walking the wrong path at the wrong time means drowning.
+#### The Tide-Counters
 
-**The Tide-Counters**: A specialized class of Aikon who track lunar cycles, predict tidal extremes, and announce the safe windows for different activities. Getting this wrong means death; the Tide-Counters are revered and rigorously trained.
+The Tide-Counters are a specialized class of Aikon who track the lunar cycles, predict the extreme tides, and announce when it is safe to farm, travel, or forage. A wrong prediction kills people, so they are rigorously trained. The other Aikon revere them.
 
-### The Twice-Daily Migration
+### What the tides reveal
 
-Aikon life involves constant movement. As the tide retreats, people stream down from the peaks onto the exposed land. They work frantically—farming, gathering, traveling between peaks that are islands at high tide but connected at low. As the tide returns, everyone climbs back to safe ground.
+The Aikon tend the Tidal Gardens on the seabed, with beds of shellfish, seaweed, and fast-growing vegetables. Stone paths called the Old Roads cross the sand. Aikon ancestors laid them, and the present islanders maintain and extend them.
 
-This happens twice every day. The Aikon have been doing it for centuries.
-
-Children learn the rhythm before they can walk. Visitors find it exhausting and terrifying. The Aikon find it normal.
-
-### What the Tides Reveal
-
-The exposed seabed isn't just mud and sand. The tides reveal:
-
-- **Tidal Gardens**: Cultivated beds of shellfish, seaweed, and fast-growing vegetables
-- **The Shipwreck Fields**: Wrecked vessels from centuries of navigation errors, slowly being absorbed by the sand
-- **The Old Roads**: Stone paths laid down by Aikon ancestors, now maintained and extended
-- **The Drowned Ruins**: Structures from before the Aikon arrived—no one knows who built them or why they're underwater now
+In the Shipwreck Fields, vessels lost to centuries of navigation errors are slowly sinking into the sand. The Drowned Ruins are older than the Aikon settlement of the islands, and nobody knows who built them or why they are now underwater.
 
 ### The Drowned City
 
-At the lowest extreme tides—occurring only a few times each year—parts of an ancient city emerge from the seabed. Carved stone walls, broken columns, the remnants of what might have been temples or palaces.
+A few times a year, at the lowest of the extreme tides, parts of an ancient city emerge from the seabed. Carved stone walls and broken columns stand among the remains of large buildings that may have been temples or palaces.
 
-The Aikon don't build there. They don't linger there. They believe the Drowned City belongs to whoever lived there before, and that staying too long invites their attention.
+The Aikon do not build there or linger there. They believe the city still belongs to the people who lived in it, and that anyone who stays too long will attract their attention.
 
-Some outsiders have tried to excavate during extreme low tides. None have returned with anything valuable. Some haven't returned at all.
+Outsiders have tried to excavate the city during these tides. None have come back with anything valuable, and some have not come back at all.
 
 ### Navigation
 
-Sailing through the Aikon Islands requires precise tidal knowledge. Channels that are navigable at high tide become impassable shallows at low tide. Routes that are open at low tide are underwater at high tide. Ships have run aground in waters that seemed deep enough, only to find the tide was falling.
+Captains need to know exactly when the tide will turn. At low tide the shipping channels are too shallow to use, and at high tide the footpaths between islands are underwater. Captains have entered water that seemed deep enough and run aground because the tide was falling.
 
-The Aikon offer pilot services—guides who know exactly which routes are safe when. The fees are reasonable. The alternative is losing your ship.
+Aikon pilots know which routes are safe at which hours, and they guide ships through for a reasonable fee. Captains who refuse a pilot risk losing the ship.
 
-### What Brings People Here
+### What brings people here
 
-- **Tidal Harvests**: The exposed seabed produces unique materials—shells, plants, minerals deposited by the sea
-- **Safe Passage**: Aikon pilots guide ships through the treacherous tidal channels
-- **The Drowned City**: Treasure hunters who think they can explore during extreme low tides
-- **Curiosity**: Scholars studying the tidal adaptation, the Drowned City, or the unique ecology
+Captains come to hire pilots, and buyers come for shells, plants, and minerals that the sea leaves on the flats. Some of these finds are unique to the islands. Treasure hunters come for the Drowned City, convinced they can explore it during an extreme low tide. Scholars come to study the city too, along with the unusual ecology and the way the Aikon have adapted to the tides.

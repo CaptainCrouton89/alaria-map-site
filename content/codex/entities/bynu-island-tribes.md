@@ -2,7 +2,7 @@
 id: "4184"
 name: "Bynü Island Tribes"
 entityType: region
-blurb: "A sprawling archipelago in the western Shattered Sea, shrouded in permanent magical twilight."
+blurb: "An archipelago in the western Shattered Sea where it is always dusk and the Xicrein elves kill anyone who enters uninvited."
 coordinates: [36, 202]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -17,103 +17,87 @@ review:
   action: keep
   notes: "Rich, coherent world-building for Xicrein elves and their twilight archipelago. Good internal consistency (Grim Nautili, Dragon's Teeth connection, tribal breakdown). Dragon's Teeth adjacency noted correctly."
 ---
-A sprawling archipelago in the western Shattered Sea, shrouded in permanent magical twilight. Home to the Xicrein elves, who kill anyone foolish enough to enter their waters uninvited.
+The Bynü Islands are a sprawling archipelago in the western Shattered Sea where a magical twilight never lifts. They are home to the Xicrein elves, who kill anyone who enters their waters uninvited.
 
-### Position and Borders
+### Position and borders
 
-The Bynü Islands occupy the western reaches of the Shattered Sea:
-- **North**: Open water toward the Siren Islands and the Cliffs of Syquindonos
-- **East**: The central Shattered Sea and Knova's distant lights
-- **South**: The Drifting Isles and deeper Shattered Sea
-- **West**: The Stratlan Sea—the edge of the known world
+The islands lie at the western edge of the Shattered Sea. To the northwest, open water leads toward the Siren Islands and the Cliffs of Syquindonos. The central Shattered Sea is to the east, where the lights of Knova show in the distance. The sea deepens to the south, with the Drifting Isles to the southeast. To the west is the Stratlan Sea, the edge of the known world.
 
-The border between "Bynü waters" and "safe waters" is not marked on any chart. The Xicrein know where it is. Outsiders learn when they see the light begin to dim.
+No chart marks where Bynü waters begin. The Xicrein know the line exactly. A foreign crew finds out it is close when the daylight starts to dim.
 
-### The Twilight Zone
+### The twilight zone
 
-Approaching the Bynü Islands, ships notice the light changing. The sun seems to fade. Shadows lengthen. By the time you're among the outer islands, it's permanent dusk, an eternal half-light between night and day that never changes.
+A ship sailing in passes from daylight to dusk over roughly an hour. The sun fades and the shadows lengthen, and by the time the ship is among the outer islands the light has settled into a dusk that stays the same at every hour. Deep in Bynü territory the sun is a dim glow that never climbs above the horizon. The stars are visible but faint, so a navigator cannot rely on them.
 
-The twilight boundary is a gradient. The transition takes roughly an hour of sailing. Once you're deep in Bynü territory, the sun is a dim glow on the horizon that never rises higher. Stars are visible but muted. Navigation by celestial observation becomes unreliable.
-
-This phenomenon appears to be magical, but its source is unknown. Theories include:
-- Ancient elven enchantment
-- Planar bleeding from a realm of eternal dusk
-- The presence of something beneath the islands that drinks light
-- Simple curse, origin forgotten
+The twilight appears to be magical, and no outsider knows its source. Sailors who work the Shattered Sea offer four explanations: an ancient elven enchantment, a leak from a plane where it is always dusk, something beneath the islands that absorbs light, or a curse whose origin has been forgotten.
 
 ### Terrain
 
-**The Overhangs**
+#### The overhangs
 
-The most distinctive feature of the Bynü Islands is their massive rock overhangs. Sea cliffs rise from the dark water, then curve outward, creating sheltered spaces beneath. Some overhangs extend hundreds of feet, casting the waters below in even deeper shadow.
+Sea cliffs rise from the dark water and curve outward at the top, leaving sheltered space beneath them. Some of these overhangs extend hundreds of feet, and the water below is darker still.
 
-The Xicrein build in these sheltered spaces—cave complexes, hanging villages, structures that cling to cliff faces in ways that seem impossible. Looking up from the water, you might not see them at all.
+The Xicrein build in the shelter of the rock. They live in cave complexes and hanging villages, and some of their buildings cling to cliff faces that look too sheer to hold them. A crew looking up from the water may not see any of it.
 
-**The Dark Forests**
+#### The dark forests
 
-Island interiors are covered in twilight-adapted vegetation. The palm trees have black leaves; flowers bloom in shades of gray and deep purple; everything photosynthesizes differently here. The forests are dense, silent, and full of things that watch.
+The forest plants of the interior have adapted to the twilight. Even the way they turn light into food is different here. Palm trees grow black leaves, and flowers bloom gray and deep purple. The forests are dense and silent, and anyone walking through them is being watched.
 
-**The Waters**
+#### The waters
 
-The sea around Bynü absorbs light. Surface water is dark as ink. You can't see below the surface at all—which means you can't see the Xicrein warriors swimming beneath your hull until they attack.
-
-The darkness isn't pollution or sediment. It's just... dark. Magical, probably. Terrifying, definitely.
+The sea around the islands absorbs light, and its surface is as dark as ink. The darkness is probably magical, since neither pollution nor sediment accounts for it. Nobody on deck can see below the surface. Xicrein warriors use this to swim beneath a hull unseen until they attack.
 
 ### Climate
 
-The twilight affects temperature as well as light. The islands are cooler than the surrounding sea—comfortable for the Xicrein, chilly for visitors used to tropical waters. Humidity is constant; a thin mist often hangs in the air.
+The islands are cooler than the surrounding sea. The Xicrein find this comfortable, but visitors used to tropical waters feel the chill. The air is always humid, and a thin mist often hangs in it.
 
-Rain comes frequently but gently. Storms from outside the twilight zone seem to weaken as they enter Bynü territory—another unexplained phenomenon.
+Rain is frequent and gentle. Storms seem to weaken as they cross into the twilight, and outsiders cannot explain that either.
 
-### The Outer Islands
+### The outer islands
 
-The boundary islands where the twilight first begins. These are the most dangerous waters for outsiders—where ships realize they've gone too far and the Xicrein are already watching.
+The twilight begins at the outer islands, and these are the most dangerous waters for outsiders. By the time a crew realizes it has gone too far, the Xicrein are already watching the ship.
 
-Warning signs dot the outer islands: stakes with skulls, wrecked ships deliberately left visible, symbols painted in what might be blood. The Xicrein make clear that their border is defended.
+The Xicrein mark the border with stakes topped with skulls and with symbols painted in what might be blood. They also leave wrecked ships where passing crews will see them.
 
-The only outsiders who linger are Drachma. A few families of the seafaring humans keep a trading camp at the twilight's edge, suffered there under an old truce, bartering iron and the news the Xicrein cannot gather any other way. They do not sail deeper, and they do not ask to.
+The only outsiders who linger are Drachma. A few families of these seafaring humans keep a trading camp at the edge of the twilight, which the Xicrein tolerate under an old truce. The Drachma barter iron, along with news the Xicrein cannot gather any other way. They do not sail deeper, and they do not ask to.
 
-**The Grim Nautili**
+#### The Grim Nautili
 
-South of the main archipelago lies a region called the Grim Nautili—a scattered cluster of rocks and small islands where the Xicrein dispose of their kills. Bones, wrecks, and rotting cargo float in the dark water. Ships passing too close can smell death before they see it.
+South of the main archipelago is a scattered cluster of rocks and small islands called the Grim Nautili. The Xicrein do not bury their enemies. They dump the bodies here for the sea to take, and bones, wrecks and rotting cargo float in the dark water. A ship that passes too close smells the dead before it sees them, and most captains take the warning.
 
-The Nautili serves as both warning and disposal site. The Xicrein don't bury their enemies; they feed them to the sea.
+### The inner islands
 
-### The Inner Islands
+The twilight is at its deepest in the inner islands, and the Xicrein are bolder there. Outsiders have never mapped them. What is known comes from a handful of survivors over the centuries, whose accounts are fragmentary, confused and possibly unreliable. They describe five territories, each held by a different tribe.
 
-Deeper in the archipelago, the twilight is absolute and the Xicrein grow bolder. These islands have never been mapped by outsiders. What little is known comes from the handful of survivors over centuries—and their accounts are fragmentary, confused, possibly unreliable.
+The Cliffdweller Territories in the north are sheer-sided islands where the elves live in cliff-face caves. Attackers would have to climb while archers shot down at them.
 
-**The Cliffdweller Territories** (north): Vertical islands where the elves live in cliff-face caves. Attacking these islands would require climbing while under arrow fire from above.
+The Deeproot Forests cover the center. Little of the dusk gets through the canopy, so the forest floor is almost completely dark. The Deeproot tribe hunts from the trees, and intruders never see what kills them.
 
-**The Deeproot Forests** (center): Dense vegetation so thick that the twilight beneath the canopy is nearly complete darkness. The Deeproot tribe hunts from the trees; intruders never see what kills them.
+In the Tidewater Shallows to the south, the Tidewatcher tribe lives partly in the water. Its people have adapted to the darkness below the surface and can hold their breath for an unsettling length of time.
 
-**The Tidewater Shallows** (south): Where the Tidewatcher tribe lives partially in the water. They've adapted to the darkness below the surface and can hold their breath for unsettling lengths of time.
+Survivors place the Stonetongue Archives in the east and describe them as the place where the Stonetongue tribe keeps the oral histories of the Xicrein. No outsider has confirmed the existence of the Archives.
 
-**The Stonetongue Archives** (east): Rumored location of the Xicrein's oral histories, maintained by the Stonetongue tribe. No outsider has confirmed this exists.
-
-**The Nightsinger Reaches** (west): Territory of the tribe whose sonic magic is most developed. Ships near these islands have reported hearing singing before their crews went mad.
+The Nightsinger Reaches in the west belong to the tribe with the most developed sonic magic. Ships near these islands have reported hearing singing before their crews went mad.
 
 ### Navigation
 
-Don't.
+No reliable charts of Bynü waters exist. The Xicrein do not share what they know, and the few expeditions that returned brought back no useful maps. Currents shift unpredictably. Islands seem to move, which is probably an illusion caused by the twilight.
 
-No reliable charts exist for Bynü waters. The Xicrein don't share their knowledge, and the few expeditions that returned did so without useful maps. Currents shift unpredictably. Islands seem to move—probably an optical illusion caused by the twilight, probably.
+Most captains give the twilight zone a wide berth. Those who must pass nearby sail fast and armed, and they do not stop for anything.
 
-The only safe approach to Bynü territory is to not approach at all. Ships give the twilight zone a wide berth. Those that must pass nearby sail fast and armed, and they don't stop for anything.
+### The Dragon's Teeth
 
-### The Dragon's Teeth Connection
+North of the Bynü Islands are the Dragon's Teeth, a field of obsidian rocks guarded by the sea monster Qorgath and her brood, the Erzqin. The water there is also dark and hard to navigate, and Qorgath is as hostile to outsiders as the Xicrein are. A ship caught between the two can be attacked from either side.
 
-North of the Bynü Islands lie the Dragon's Teeth—obsidian rocks guarded by Qorgath and her Erzqin. The two regions share dark water, dangerous navigation, and absolute hostility to outsiders. Ships caught between them face death from two directions.
+Captains disagree about whether the Xicrein have an arrangement with Qorgath. Those who doubt it think the two leave each other alone because outsiders give both of them plenty of targets.
 
-Some scholars speculate the Xicrein and Qorgath have an arrangement. Others think the dragon and the elves simply don't bother each other—they have no reason to, when outsiders provide plenty of targets.
+### What brings people here
 
-### What Brings People Here
+Some crews have no choice. Storms blow them off course, or they are running from enemies who will not follow them into the twilight. Others come for rumored Xicrein artifacts, ancient treasure, or materials found only in the twilight. Scholars come to study the twilight and the history of the Xicrein, and a few people come because they do not believe the warnings.
 
-Nothing should bring people here. But:
+Most do not return, and the few who do rarely try again.
 
-- **Desperation**: Ships blown off course, crews fleeing enemies who won't follow into the twilight
-- **Greed**: Rumors of Xicrein artifacts, twilight materials, ancient treasures
-- **Curiosity**: Scholars who want to understand the twilight, the Xicrein, the history
-- **Foolishness**: People who don't believe the warnings
-
-Most don't return. The few who do rarely try again.
+<!-- author-notes -->
+- Qorgath was called a dragon here. Changed to a sea monster to match `creature-qorgath`, `dragon-s-teeth` and `western-isles`.
+- The source of the twilight has no settled answer anywhere in the codex. The four explanations in the body are sailors' guesses, and the real cause still needs to be decided.
+- Directions follow the painted map. The Siren Islands and the Cliffs of Syquindonos are northwest of Bynü, the Dragon's Teeth north, and the Drifting Isles southeast.

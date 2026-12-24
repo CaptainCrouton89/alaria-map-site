@@ -2,7 +2,7 @@
 id: "2676"
 name: "Green Wilds"
 entityType: wilderness
-blurb: "The Green Wilds are what the Ishnit Jungles become when they thin enough to walk through—still dangerous, still wild, but no longer the impenetrable deathscape…"
+blurb: "Dangerous jungle east of Lise, open enough to walk through, that the Dwelyn of Enapay claim but do not control."
 coordinates: [206, 302]
 zoomLevel: 3
 tags: ["forest", "geography", "jungle"]
@@ -14,36 +14,51 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-elnir" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-caerene" }
 ---
-The Green Wilds are what the Ishnit Jungles become when they thin enough to walk through—still dangerous, still wild, but no longer the impenetrable deathscape of the deep jungle. The Dwelyn of Enapay claim this territory, but claiming and controlling are different things. Beyond the Ishtar River corridor where Lise sits, the Green Wilds belong to no one.
+The Green Wilds begin where the Ishnit Jungles thin enough to walk through. They are still dangerous, but a careful party can cross ground here that would be impassable in the deep jungle. The Dwelyn of Enapay claim the whole territory. Their capital, Lise, stands on the Ishtar River. Their control extends only as far as their settlements and patrol routes.
 
-#### Character
+### Character
 
-The trees here still tower two hundred feet, but they stand far enough apart for a person to pass between them. Undergrowth chokes the forest floor—thick, tangled, but cuttable with effort. Rivers run clearer than in the Ishnit, and some game trails stay open long enough to follow. It's wilderness, not wasteland.
+The trees tower two hundred feet, as they do in the Ishnit, but they stand far enough apart for a person to pass between them. The undergrowth is thick and tangled and can be cut with effort. Rivers run clearer than in the Ishnit, and some game trails stay open long enough to follow.
 
-But it's empty wilderness. No villages. No roads. No patrols beyond the occasional Dwelyn hunting party that ventures in and—sometimes—ventures back out. The Green Wilds are the space between Enapay's claimed heartland and the Naruaghin territories to the east: a buffer zone that neither side truly holds.
+In the deep forest there are no permanent villages. The Caerene camp high in the canopy, where even Dwelyn hunters can pass beneath them without seeing a hammock. Nobody builds roads here. The Dwelyn follow game trails that boughgrazers keep open as they feed. The only patrols this far in are occasional Dwelyn hunting parties, and some of them never return.
 
-Three rivers cut through the region: the Byzkus through the center, the Pino to the southwest, and the Morsuye marking the southern edge. Unlike the Ishtar—which flows past Lise and carries what little trade Enapay sees—these rivers run through territory no one has mapped and few have survived.
+To the north the forest thins into scrubland called the Royon, where the jungle gives way to the Dunes of Kunagi. To the east it reaches the sea. To the west are the Dwelyn settlements along the Ishtar. Farther west and to the southwest, the canopy thickens into the Ishnit Jungles. The forest between the settlements and the East Naruaghin hunting grounds serves as a buffer that neither side controls.
 
-To the north, the forest thins into scrubland called the Royon, where jungle gives way to the Dunes of Kunagi. To the south, the canopy thickens until it becomes true Ishnit. East lies Naruaghin territory. West, eventually, the Ishtar and civilization.
+### The rivers
 
-#### The Rivers
+Three rivers drain the Green Wilds into the Sea of Selagos, and none of them are safe. The Byzkus runs through the center, the Pino through the southwest, and the Morsuye marks the southern edge. What little trade Enapay sees travels on the Ishtar, past Lise. The other three run through country that no one has mapped and few have survived.
 
-Three rivers drain the Green Wilds into the Gulf of Norag. None are safe.
+### Dangers
 
-#### Dangers
+The Green Wilds are safer than the Ishnit Jungles mainly because a traveler has some chance of seeing an attack coming. Most of what lives here will still try to eat them.
 
-The Green Wilds are safer than the Ishnit Jungles, but that's a low bar. Everything here wants to eat you—the difference is that here you might see it coming.
+#### Fauna
 
-**Fauna**: Blood Monkeys drop from the canopy onto exposed necks. Monkin set traps along game trails and wait. Great cats hunt at dawn and dusk, and some have learned that humans are easier prey than jungle deer. Serpents lurk in the undergrowth—most venomous, some large enough to crush a horse. The rivers hold things that grab from below and don't let go.
+Blood Monkeys drop from the canopy onto exposed necks. Monkin set traps along the game trails and wait. Great cats hunt at dawn and dusk, and some have learned that humans are easier prey than jungle deer. Most of the serpents in the undergrowth are venomous, and some are large enough to crush a horse. In the rivers, things grab from below and don't let go.
 
-**Flora**: Singing Trees lure victims to sleep and implant their seeds. Certain vines strangle anything that brushes against them. Particular flowers poison by scent alone—you're dead before you realize you shouldn't have inhaled. The Dwelyn know which plants to avoid. Outsiders learn the hard way, if they learn at all.
+#### Flora
 
-**The Sickness**: Since the Faesong poisoning began, the Green Wilds have felt wrong. Animals behave strangely—predators that should flee from fire walk toward it instead. Plants grow in unsettling patterns, spiraling in directions that hurt to look at. Those who spend time in the deeper Wilds report troubled dreams, creative blocks, and a persistent sense that reality is slightly out of tune. Sensitive individuals—druids, bards, fae-touched—find the sensation nearly unbearable.
+Singing Trees lure victims to sleep and implant their seeds in them. Certain vines strangle anything that brushes against them. Some flowers poison by scent alone, and they kill before the victim realizes the air was dangerous. The Dwelyn know which plants to avoid. Outsiders usually learn which plants are dangerous by getting hurt. A first encounter can be fatal.
 
-#### Player Hooks
+#### The sickness
 
-**The Corrupted Ruins**: Whatever poisoned Melera Skeyad is killing Surrey Mahaila and threatening all of Enapay. Queen Teyara would give almost anything for answers—and she has the authority to grant land, titles, and dragon-favors to whoever provides them.
+Faesong, the music of Melera that runs through the region, has been poisoned, and the Green Wilds have felt wrong ever since. Predators that should flee from fire walk toward it. Plants grow in spirals that hurt to look at. People who spend time in the deeper Wilds report troubled dreams, creative blocks, and a persistent sense that the world is slightly out of tune. Druids, bards, the fae-touched and others sensitive to the song find it nearly unbearable.
 
-**River Mysteries**: The Byzkus shows signs of corruption—glowing waters, wrong-moving game, watchers beneath the surface. Following the river to its source might reveal what's happening to the Faesong. Or it might reveal something that doesn't want to be found.
+### Player hooks
 
-**The Old Ruins**: The Royon's pre-Dwelyn foundations occasionally yield artifacts. Most are worthless. Some are dangerous. A few might be valuable enough to retire on—if you survive getting them out.
+#### The corrupted ruins
+
+The poisoned Faesong is killing Surrey Mahaila, the emerald dragon bonded to Enapay's queens. The sickness has spread to Melera Skeyad, a ruined city on the Byzkus, and threatens all of Enapay. Nobody knows what poisoned the song. Queen Teyara would give almost anything for answers, and she has the authority to grant land, titles, and dragon-favors to whoever brings them.
+
+#### River mysteries
+
+The Byzkus shows signs of corruption. Hunters report that its waters glow strange colors at night and game moves against the current. They feel as if something is watching them from just beneath the surface. Following the river to its source might reveal what is happening to the Faesong. It might also lead the party to something that doesn't want to be found.
+
+#### The old ruins
+
+The Royon is scattered with stone foundations older than the Dwelyn, and they occasionally yield artifacts. Most are worthless and some are dangerous. A few might be valuable enough to retire on, if the finder survives getting them out.
+
+<!-- author-notes -->
+- The painted map places the East Naruaghin on the Ishnit fringe west of Lise and the sea east of the Wilds. The Byzkus, Pino and Morsuye empty into the Sea of Selagos. The Ishtar, on the other side of the peninsula, reaches the Gulf of Norag.
+- Control follows the settlements and patrol routes in enapay.md and westrim.md. The deep forest has temporary camps (race-elf-caerene.md) and game trails used as roads (creature-boughgrazer.md).
+- The sickness reached Melera Skeyad after it afflicted Surrey Mahaila (artifact-the-cage.md, magic-faesong.md). Its first cause is unknown (creature-surrey-mahaila.md). The watcher is a sensation reported by hunters (byzkus-river.md).

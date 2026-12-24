@@ -3,7 +3,7 @@ id: "person-gaea"
 name: "Gaea"
 entityType: person
 banner: "https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/person-gaea/banner.webp"
-blurb: "The Earth Mother; creator of flesh life through the language Kethic; now diffused into the world she made."
+blurb: "The Earth Mother made the flesh races through Kethic. After millions of years of creation, she is spread thin through the living things she made."
 weight: legendary
 tags: ["primordial", "creator", "earth"]
 relations:
@@ -13,37 +13,42 @@ relations:
   - { rel: cosmology, kind: sourceOf, target: "race-sharabha" }
   - { rel: cosmology, kind: sourceOf, target: "race-naga" }
 ---
-Gaea rose alongside the Ezz Rift, born from the flood of psyic energy that transformed Alaria roughly 12 million years ago. She was not made by the titans. She emerged from the material realm itself — the world's own answer to the emotional substrate the Ezz had become. From the first she was strongest here, in the material plane, though not bound to it; her presence spread across Alaria's full geography, but she was most fully herself with her hands, figuratively and otherwise, in the ground.
+Gaea is the Earth Mother who made the flesh races of Alaria. About 12 million years ago the Ezz Rift flooded the world with psyic energy, bringing emotion to Alaria. Gaea arose from the earth itself in response to that flood. The titans had no hand in her birth.
+
+Her presence spread throughout Alaria. Although she was never bound to the Material Plane, her power was greatest there from the first, especially when she worked with the ground itself.
 
 ### Nature
 
-Gaea's power is Kethic, the language she named and shaped. Where Deoric is the titans' command tongue that reshapes reality at the cost of life, Kethic channels the caster's own psyic energy through Alaria's leylines and into the Elemental Planes, a bridge of raw emotion structured outward. Casting Kethic draws on the caster's own psyic reserve. At mortal scale that reserve replenishes naturally — a practitioner who works Kethic for an afternoon is not measurably diminished by it. At cosmological scale and duration the arithmetic is different: psyic energy poured through the leylines disperses into the broader Ezz via the Psywinds faster than it returns, and what disperses at that rate does not come back. A mortal never approaches that threshold. Gaea, pouring herself through Kethic into every creature she made across millions of years, did, cumulatively and totally.
+Gaea's power is Kethic, the language she named and shaped. Deoric, the command tongue of the titans, reshapes reality and costs life. Kethic runs on the caster's own emotion. The caster sends their psyic energy through Alaria's leylines into the Elemental Planes and uses those planes to shape the result.
+
+In ordinary use, mortals recover the energy they spend this way. A practitioner who works Kethic for an afternoon is not measurably diminished by it. Gaea worked on a far larger scale, pouring herself into every creature she made for millions of years. The Psywinds carried her spent energy out into the wider Ezz faster than she could replenish it. Over time she lost nearly all of it for good. No mortal has ever worked Kethic on that scale.
 
 ### The flesh life of Alaria
 
-In the aeons following the Ezz Rift, Gaea filled Alaria with creatures. Mammoths, rocs, scorpions, the great dinosaurs — a terrestrial ecology assembled through Kethic, each creature a shaped expression of psyic energy given physical form. This is the flesh family: beings made from Gaea's substance, defined by it, sharing a common origin in the material world she inhabited.
+In the aeons after the Ezz Rift, Gaea filled Alaria with creatures: mammoths, rocs, scorpions, and the great dinosaurs. She made each one through Kethic, giving her own psyic energy a physical body.
 
-Later she made the beastmen, minor animal-children, scattered and varied, and finally humans, around 500,000 years ago. Giants and trolls come from the same root.
+Her peoples came later. Around 500,000 years ago she made the beastmen, her minor animal-children. Their many kinds lived scattered across Alaria. Humans were the last people she made. Giants and trolls are her work too. These four peoples are called the flesh family, because all of them were made from Gaea's own substance.
 
-The flesh family shares more than a creator. Humans, beastmen, giants, and trolls can interbreed. Half-giants are documented in recorded history; trollkin exist in every city with a troll quarter. The shared origin is the mechanism: Kethic-made bodies recognize each other at the level of substance. Druid-crafted races (elves, shaped from wood and stone and river-mud) do not share this origin and cannot cross with the flesh family.
+That shared substance is why humans, beastmen, giants, and trolls can have children together. Half-giants appear in recorded history, and trollkin live in every city with a troll quarter. Elves are outside the family. The druids shaped them from wood and stone and river-mud, and they cannot have children with any of Gaea's peoples.
 
 ### The sacred three
 
-Among all her creations, three stand apart. Nagatayora, the First Dragon. Ulvma, the First Wolf. Shara Bolasi, the First Lion. These were not minor animal-children. They were Gaea's sons, shaped with full intent and given something close to her own depth of feeling. Their descendants are the Naga, the Ulvsjael, and the Sharabha. No other beastmen hold this status.
+Gaea made three children to guard the world. Her sons were Nagatayora, the First Dragon, and Shara Bolasi, the First Lion. Her daughter Ulvma was the First Wolf. Gaea deliberately gave all three feelings nearly as deep as her own. The Naga descend from Nagatayora, the Ulvsjael from Ulvma, and the Sharabha from Shara Bolasi. The sacred three rank above all the beastmen.
 
-The three are not interchangeable. Nagatayora descended into rage at Hykravones; Ulvma stayed with the armies and died among them; Shara Bolasi stood alone and fell. Each inheritance is different, and the cultures that grew from each bear the mark of that difference. What all three share is the scale of what Gaea put into them.
+All three died fighting the titan Hykravones in the Shattering. Nagatayora died in a rage. The Naga inherited his temper and his long memory for a wrong. Ulvma fought and died among the mortal armies. Her descendants prize loyalty to the pack. Shara Bolasi held his ground alone when the soldiers beside him broke ranks. The Sharabha still put themselves between danger and the people behind them.
 
 ### Diffusion
 
-Gaea is far less active in the current age. She has dispersed rather than departed.
+By the time the dragon Eyachria challenged Gaea for the care of Alaria about 600,000 years ago, Gaea had already spent most of her strength. She could no longer match Eyachria. Nagatayora ended the challenge by killing the dragon.
 
-The Kethic she spent over 12 million years of creation diffused into the Ezz via the Psywinds and did not come back. At that scale and duration, the global Ezz substrate could not refill what she poured out. She thinned herself into her own creations. When Eyachria challenged her roughly 600,000 years ago, she had already spent most of what she was; the aeons of making had cost her the reserve to match it.
+Gaea is far less active today. Over 12 million years of creation she spent more psyic energy than the Ezz could restore to her. That loss left her spread thin through her own creations. Losing worshippers had nothing to do with it. Gaea is independent of prayer because she is not a daemon.
 
-She did not diminish because she lost worshippers to a rival power. She diminished because Kethic spent at the scale and duration of world-making does not return; used without restraint across deep time, it drew more from the Ezz than could ever refill.
-
-Gaea is still present. She is not a daemon waiting on prayers; she is an Earth Mother dispersed through the world she built. The ground over which Kethic flows still carries her pattern. Those who listen carefully enough describe her as a song in the ground rather than a voice: ambient, sourceless, everywhere.
+The ground where Kethic flows still carries her pattern. People who listen closely describe a faint song in the ground, audible everywhere, with no single source.
 
 <!-- author-notes -->
 Eyachria is referenced here but no entity exists yet for it; add a cosmology edge when the Eyachria entity is created.
-No race-troll or race-beastmen entity exists in the codex; Gaea's creation of trolls and beastmen is stated in prose only.
+There is no `race-troll` entity. `race-beastman.md` covers the beastmen and `race-trollkin.md` confirms the origin of trolls. Both creations are still stated here in prose only.
 Dormancy = Kethic self-expenditure (cosmology-decisions.md §8). Interbreeding rules are also stated in race-elf.md.
+Prose pass: the sacred three are now "two sons and a daughter" (was "Gaea's sons"), per canon-invariants (Races row), person-ulvma.md and person-shara-bolasi.md. Eyachria's death at Nagatayora's hands is taken from era-reign-of-dragons.md.
+
+The flesh races replace an unsupported numerical claim about most creatures. The qualifier on mortal recovery follows `magic-kethic.md`, "The cost". `race-beastman.md` dates the beastmen to the Birth of Man just before humans. The children's purpose and the traits of their descendants follow `creature-nagatayora.md`, `person-ulvma.md`, `person-shara-bolasi.md`, `race-naga.md`, `race-ulvsjael.md` and `race-sharabha.md`.

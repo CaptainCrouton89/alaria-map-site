@@ -15,63 +15,49 @@ review:
   action: keep
   notes: "Velkoreth titan/Frostfire lore is distinctive and on-theme; matches Whitewall placement (NE)."
 ---
-A massive cliff formation rising between West Whitewall and East Whitewall, forming the central portion of Venalthier's northern ice barrier. The Face takes its name from a natural rock formation visible in the cliff that resembles a colossal human visage—though whether it is truly natural remains a matter of debate among those few who have seen it.
+The Face is a cliff between West Whitewall and East Whitewall, in the middle of the ice barrier across northern Venalthier. It is named for the colossal face visible in the rock, which belongs to a dead titan called Velkoreth the Watchful. The Nabuhe dwarves of East Whitewall know this and keep it from outsiders. The few outsiders who have seen the cliff argue over whether the face is natural or carved.
 
-#### Geography
+### The cliff
 
-The Face stretches roughly 80 miles along the boundary between the glaciated south and the Tundra Oblivio to the north. Unlike the pure ice of West Whitewall or the rock-and-ice composite of East Whitewall, The Face is predominantly exposed stone—dark volcanic basalt that has resisted glacial erosion where the softer surrounding terrain has been carved away.
+The Face runs roughly 80 miles along the boundary between the glaciers to the south and Tundra Oblivio to the north. West Whitewall is pure ice and East Whitewall is ice over rock, but most of The Face is bare volcanic basalt, dark and hard enough that the glaciers wore away the softer ground around it and left it standing.
 
-The cliffs rise 600-800 feet from the glacier surface, their faces nearly vertical in most sections. The rock is heavily fractured, with deep horizontal cracks that create the appearance of stacked layers and vertical fissures that have widened over millennia of freeze-thaw cycling.
+The cliffs rise 600-800 feet above the glacier and are nearly vertical in most places. Deep horizontal cracks make the rock look like stacked layers. Vertical fissures cut across them, widened by thousands of years of freezing and thawing.
 
-At the center of the formation, visible from miles away on clear days, the cliff face bears an uncanny resemblance to a human face in profile—a jutting brow, the hollow of an eye socket, a straight nose, thin lips, a strong chin. The features are too precise to dismiss as coincidence, too weathered to be obviously carved. The Face stares eternally north, toward Tundra Oblivio and the lands beyond.
+On a clear day the titan's face is visible in the center of the cliff from miles away. It looks like a human face in profile. It has a jutting brow, a hollow eye socket, a straight nose, thin lips and a strong chin. The features are too precise to be chance and too weathered to look carved. They point north, toward the tundra.
 
-#### What It Actually Is
+### Velkoreth the Watchful
 
-The Face is a titan—one of the colossal beings that walked Alaria before the God War, killed in battle and frozen into the cliff where it fell.
+Titans were colossal beings that walked Alaria before the God War. Nabuhe oral histories describe the last days of this one. Velkoreth fled south at the height of the God War, chased by forces that no longer exist, and was killed in battle here. Magical cold froze the body where it fell against the volcanic rock, and that cold still radiates from the bones. The skull and upper torso fused with the basalt, and both look as though they have turned to stone.
 
-The Nabuhe know this. Their oral histories describe the final days of the titan called Velkoreth the Watchful, who fled south during the God War's climax, pursued by forces that no longer exist. Velkoreth died here, its body flash-frozen by magical cold that still radiates from its bones millennia later. The "cliff" is its skull and upper torso, petrified and fused with the volcanic rock it fell against. The features aren't carved or coincidental—they're the actual face of a dead god-thing, preserved by ice and time.
+Velkoreth's heart is still decaying, very slowly, deep inside the mountain. Its life force seeps out and crystallizes as Frostfire, the fuel the Nabuhe harvest and the only dependable heat in Venalthier. The supply is finite. When it runs out, Velkoreth will be fully dead. Until then the titan is frozen partway between life and death.
 
-The Nabuhe don't discuss this with outsiders because they serve as Velkoreth's wardens. Their ancestors made a pact: they would watch the body, ensure nothing disturbed it, and receive in return the Frostfire that bleeds from the titan's slowly-decaying heart deep within the mountain. The Frostfire isn't a natural resource—it's Velkoreth's life force, crystallized and harvestable. The supply will eventually run out; when it does, the titan will be truly dead rather than merely frozen between states.
+The Nabuhe have the Frostfire by a pact their ancestors made. In return they watch the body and make sure nothing disturbs it. They keep the titan secret because other things remember the God War, and if one of them learned that Velkoreth was not quite dead, it might come to finish the killing.
 
-This is why the Nabuhe discourage western travel from East Whitewall. This is why they maintain silence. The titan is dead but not gone, and some knowledge invites attention from things that remember the God War and might want to finish what was started.
+### The Eye
 
-#### Approach and Access
+The eye socket is a hollow about 100 feet across, and the titan's eye is still in it, partly liquid. Visitors find a warm pool. The vitreous fluid inside the eye has mixed there with meltwater and with tears that still seep from ducts in the surrounding bone. The warmth comes from the same slow decay that makes Frostfire, and the eye itself is still alive.
 
-The Face can be approached from three directions:
+Anyone who drinks from the Eye receives fragments of Velkoreth's memories. The titan was called the Watchful because it observed everything, and it had been gathering knowledge for thousands of years before the God War. A drinker might see an ancient battle, the rise and fall of a civilization, or the faces of beings that no longer exist. Many are overwhelmed. Some come away speaking languages no one recognizes, or describing places that are gone.
 
-**From Tundra Oblivio (north)**: The glacier rises gradually until it meets the cliff base. Travelers can walk across the ice to within touching distance of the rock, though the journey across the tundra is dangerous and the cliff offers no shelter once reached.
+Adults who survive the experience gain real knowledge, such as historical facts, forgotten techniques and the locations of buried things. They also carry the titan's memories alongside their own from then on, which enriches some of them and drives others mad. The Nabuhe forbid their children to go near the Eye because a child's mind cannot hold what Velkoreth saw.
 
-**From Pale Death (south)**: The southern approach requires climbing the glacier that banks against the cliff's southern face. The ice is crevassed and unstable, making this route more dangerous than the northern approach despite being shorter.
+Reaching the Eye means climbing about 400 feet straight up, over fractured bone that looks like basalt. The Nabuhe maintain a hidden route for their own use. Outsiders have to find their own way.
 
-**From East Whitewall (east)**: The Nabuhe territory connects to The Face's eastern end, but the Nabuhe discourage visitors from traveling in that direction. No formal prohibition exists, but Nabuhe guides become unavailable and warnings about ice conditions multiply when western travel is discussed.
+### Getting there
 
-#### The Eye
+The safest approach is from the north, across Tundra Oblivio. The glacier rises gradually to the base of the cliff, and a traveler can walk right up to the rock. The tundra crossing is still dangerous, and there is no shelter at the end of it.
 
-Within the face formation, the eye socket—a deep concavity approximately 100 feet across—contains the titan's actual eye, still partially liquid after all these millennia.
+The southern approach, from Pale Death, is shorter and more dangerous. The glacier banks against the back of the cliff there, and climbing it means crossing unstable ice full of crevasses.
 
-The Eye is not water. It's vitreous fluid from Velkoreth's preserved ocular globe, mixed with meltwater and titan tears that still seep from ducts in the surrounding bone. The warmth comes from residual life—the same slow decay that produces Frostfire. The Eye is, in a very real sense, still alive.
+From the east, Nabuhe territory runs up to the end of The Face. The Nabuhe have no formal rule against going west, but they discourage it. When a visitor raises the idea, guides become unavailable and warnings about the ice multiply. They will not say why, though they have watched The Face for centuries.
 
-Drinking from the Eye doesn't induce visions—it grants access to Velkoreth's memories. The titan was called "the Watchful" because it observed everything, accumulating millennia of knowledge before the God War. Those who drink the Eye fluid experience fragments of that observation: battles witnessed, civilizations rising and falling, the faces of beings who no longer exist. The experience is often overwhelming. Some who drink can't process what they learn and emerge speaking languages no one recognizes or describing places that don't exist anymore.
+Those who make the journey are mostly scholars, mystics and the very curious. Apart from the Eye, the cliff has nothing for a traveler to use.
 
-The Nabuhe forbid their children from approaching the Eye not out of superstition but out of knowledge: a child's mind cannot contain what Velkoreth saw. Adults who drink and survive gain genuine knowledge—historical facts, forgotten techniques, the locations of buried things. The price is carrying a dead titan's memories alongside your own, which some find enriching and others find maddening.
+### The birds
 
-Reaching the Eye requires climbing the cliff face—approximately 400 feet of vertical ascent on fractured bone that resembles basalt. The Nabuhe maintain a hidden route for their own use; outsiders must find their own way up.
+The largest seabird colonies in Venalthier nest on The Face. Thousands of birds fill the horizontal cracks in the breeding season, because the rock is slightly warmer than the ice around it. Their guano streaks the basalt white, and some visitors think the streaks look like writing in an unknown script.
 
-#### Wildlife
+Only the birds live on the cliff. Insects cannot survive here, and mammals never den among the rocks. Even the warm pool in the Eye has no fish. At times the birds seem to react to something people cannot sense. Travelers should leave if the birds fall silent.
 
-The Face hosts the largest seabird colonies in Venalthier. Thousands of birds nest in the cliff's horizontal cracks during breeding season, taking advantage of the thermal anomaly that keeps the rock slightly warmer than the surrounding ice. Their guano streaks the dark basalt white in places, creating patterns that some observers claim form writing in unknown scripts.
-
-The birds are the only consistent life on The Face. No mammals den in the cliffs; no fish swim in the Eye's waters despite its temperature; no insects survive the conditions. Just the birds, wheeling and crying above the ice, and the vast stone face staring forever north.
-
-#### For Travelers
-
-The Face is a destination for scholars, mystics, and the deeply curious. It offers no practical resources, no shelter, and no safety. The journey to reach it is dangerous; remaining near it offers no particular benefit beyond satisfying curiosity.
-
-If you must visit:
-
-- **Approach from the north** if possible. The glacier crossing is brutal but more predictable than the southern crevasse fields.
-- **Don't drink from the Eye** unless you're prepared for consequences you can't predict.
-- **Note the Nabuhe silence**. They've watched The Face for centuries and they don't discuss it. There's a reason.
-- **Watch the birds**. Their movements sometimes suggest they're reacting to things humans can't perceive. When they go silent, leave.
-
-The Face has watched the north for longer than human memory. Whatever it is—natural formation, ancient sculpture, or something else entirely—it will continue watching long after any visitor has gone.
+<!-- author-notes -->
+- The skull looks like stone where it has fused with the basalt. The earlier text said it had petrified, but titan bone does not decay or weather (magic-titan-blood-bones, `Titan bones`).

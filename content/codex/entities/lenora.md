@@ -21,44 +21,56 @@ review:
   action: keep
   notes: "Good coverage of three major rivers, settlement list, and Landsmeet governance. Capital Jien Asari identified. Content is precise and internally consistent."
 ---
-The agricultural heartland of the elven confederation, occupying the fertile lowlands and coastal forests of the western Farlands. Largest of the three kingdoms by population (~400,000), governed by the Landsmeet — a council of the landholding families.
+Lenora is the farming kingdom of the elven confederation. It occupies the fertile lowlands and coastal forests of the western Farlands, and its grain feeds the other two kingdoms as well as its own people. With about 400,000 inhabitants it is the largest of the three by population. It is governed by the Landsmeet, a council of the landholding families.
 
-#### Geography
+Settlement is dense here. Much of the land has been cleared for farms, and roads run where the other kingdoms mostly have trails.
 
-Lenora occupies the territory between the Ocean of Elorinia (west), the Kelder Mountains (east), and the Amholia Greras forest (south). The terrain is primarily forested lowland and fertile plains.
+### Geography
 
-**Major Features:**
+Lenora lies between the Ocean of Elorinia on the west and the Kelder Mountains on the east. The Amholia Greras forest closes off the south. Most of the kingdom is forested lowland and fertile plain.
 
-- **Elorshianod**: Coastal forest running north-south along the western shore. Unlike Illron's Iyaklomori Grera, Elorshianod is settled and worked—river towns dot the banks of the Kilgre Kevi and Kilgre Apnuk.
-- **Starluck Hills**: Southern hill country separating Lenora from Amholia Greras. Named for phosphorescent fungi that bloom on autumn nights.
-- **Vokas Pendl**: Northern mountain spur where the Kilgre Kevi originates.
-- **Drakwald Forest**: Northern forest bordering the empty wilderness.
+Elorshianod, the coastal forest, runs north to south along the western shore. Elves live and work in it, unlike Illron's forest of Iyaklomori Grera, where the fae allow no settlement. River towns stand along the banks of the Kilgre Kevi and the Kilgre Apnuk.
 
-**Rivers:**
+The Starluck Hills in the south separate Lenora's farmland from Amholia Greras. They are named for the phosphorescent fungi that bloom there on autumn nights. In the north, the Vokas Pendi mountains divide Lenora from the plains of Rakite. The Drakwald Forest lies beyond them in Rakite's southwestern corner, at the edge of the empty wilderness.
 
-- **Kilgre Kevi**: Northern river, from Vokas Pendl through Elorshianod to coast
-- **Kilgre Apnuk**: Central river with many tributaries, feeds the capital at Jien Asari
-- **Kilgre Thovrys**: Southern river, feeding the isolated port of Imyena Edhil
+Three rivers cross the kingdom. The Kilgre Kevi, in the north, rises in the Vokas Pendi and flows through Elorshianod to the coast. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital. The Kilgre Thovrys, in the south, reaches the sea at Imyena Edhil.
 
-#### Major Settlements
+### Major settlements
 
-- **Jien Asari**: Capital, inland on the Kilgre Apnuk
-- **Eilren Thalas**: Primary port, southwestern coast
-- **Imyena Edhil**: The City of the Grieving, isolated port accessible only by river or sea
-- **Galaena Ancalen, Imsegroth, Ufa Caelora**: Coastal settlements along Kilgre Kevi
+The capital, Jien Asari, stands inland on the Kilgre Apnuk. The main port is Ellren Thalas, on the southwestern coast. Imsegroth, Ufa Caelora, and Galaena Ancalen are coastal settlements along the Kilgre Kevi.
 
-#### The Landsmeet and the grievance
+Imyena Edhil, the City of the Grieving, is an isolated port that can be reached only by river or by sea. An elf who lets a dead person's true name be forgotten is exiled there for life, and the exile extends to their children. The city is walled to keep them in.
 
-Lenora is the productive, crowded heartland of the Farlands — dense settlement, cleared farmland, roads where the other kingdoms keep only trails — and it is governed by the Landsmeet, the council of its landholding houses. It feeds the entire confederation. It also resents the confederation, and the resentment has stopped being old and quiet.
+### The grievance
 
-The complaint is arithmetic before it is anything else. Lenora's contribution to the confederation — grain, timber, labor — was fixed when the Three Kingdoms Treaty was signed at Laeroth Esori four thousand years ago, and never once reopened. At four-thousand-year-old rates the tithe has become grotesque. The breadbasket subsidizes Illron, which produces almost nothing material, and Deo Esari, which sits on the world's titan-bone monopoly and sends less labor than the farms it eats from. Under the one-kingdom-one-voice rule, besides, Lenora's four hundred thousand are outvoted two to one whenever Illron and Deo Esari close ranks on a question of tradition, which is most of the time. The Landsmeet has begun to demand that the contribution be reopened at Laeroth Esori, where the memory stones witness every word and no one can later pretend the terms were other than they were.
+Lenora owes the confederation a contribution of grain, timber, and labor. The amount was fixed when the Three Kingdoms Treaty was signed at Laeroth Esori four thousand years ago, and it has never been renegotiated. The Landsmeet argues that Lenora pays far more than its share. Illron receives Lenoran grain and produces almost nothing material in return. Deo Esari controls nearly all of the world's titan bone, eats food grown on Lenoran farms, and sends the confederation less labor than Lenora does.
 
-#### Three faces of one refusal
+Each kingdom has one voice regardless of its size, so when Illron and Deo Esari agree on a question of tradition, Lenora loses two to one. They agree most of the time.
 
-The demand to renegotiate is the mildest of three pressures, and the three are one pressure seen from different angles: a generation that will no longer treat a four-thousand-year-old arrangement as a fixed feature of the world.
+Lenorans have resented this for a long time, and they used to keep it to themselves. Now the Landsmeet is demanding that the three kingdoms renegotiate the contribution at Laeroth Esori. The memory stones there preserve every word spoken, so nobody could later misstate the new terms.
 
-The most dangerous is a secession. Myrelin Aelvanor, head of the largest landholding house, has drafted a proposal — not filed, circulating among the houses she trusts — for Lenora to leave the confederation outright and buy titan bone directly from Deo Esari at a price the confederation's rules currently forbid. The plan is sound, which is exactly what frightens Illron and Deo Esari: the figure most able to dissolve the treaty is not its enemy but its most productive member, moving in plain self-interest.
+### The secession draft
 
-The strangest is the question of the Grieving. Young Lenorans who have visited Imyena Edhil — the walled city downriver where elves who let a true name be forgotten are exiled for life, their children after them — come back unconvinced the contamination is real, and have begun organizing a formal challenge to the exile law on the ground that the doctrine is myth and not fact. To Lenora this is an argument about justice. To Illron it is closer to terror, because Illron's whole existence rests on elven respect for ancient covenants — the fae treaty that keeps Iyaklomori Grera survivable is one such covenant — and if Lenora can repudiate one four-thousand-year article of faith merely because it has stopped believing in it, no covenant is safe.
+Myrelin Aelvanor, head of the largest landholding house, wants to go further. She has drafted a proposal for Lenora to leave the confederation and buy titan bone directly from Deo Esari, at a price the confederation's rules forbid. She has not filed it. For now it is circulating among the houses she trusts.
 
-The three threads will meet at the next Landsmeet session at Laeroth Esori, where lies are uncomfortable and a promise is kept by stone. What the stones cannot do is make a people go on believing what it has stopped believing, and that is the one thing Lenora's neighbors most need from it.
+Illron and Deo Esari are frightened of the plan because it would work. Lenora is the confederation's most productive member, and it would be better off outside. If it leaves, the treaty is finished.
+
+### The challenge to the exile law
+
+Some young Lenorans have visited Imyena Edhil and met the Grieving. Elven doctrine holds that whoever lets a dead person's true name be lost may cause others to forget names too, if they spend long enough together. The visitors came home unconvinced, and they have begun organizing a formal challenge to the exile law on the ground that the doctrine is a myth.
+
+In Lenora this is an argument about justice. Illron sees a threat to its survival. The Illronese can live beside Iyaklomori Grera only because of their treaty with the fae, and that treaty holds only as long as elves honor ancient agreements. If Lenora can throw out a four-thousand-year-old law because people have stopped believing in it, Illron fears that elves may one day treat the fae treaty the same way.
+
+### The next session at Laeroth Esori
+
+The Landsmeet delegation will raise all three matters when the confederation next meets at Laeroth Esori. Deliberate lies cause physical discomfort there, and the stones record every promise. Illron and Deo Esari need Lenora to believe that the old agreements still bind all three kingdoms. Some younger Lenorans have already lost that belief.
+
+<!-- author-notes -->
+Changes made in the prose pass:
+
+- "Eilren Thalas" is now "Ellren Thalas," per the map and ellren-thalas.md. "Vokas Pendl" is now "Vokas Pendi," per vokas-pendi.md.
+- The page listed the Drakwald as a northern forest of Lenora. It is in the southwestern corner of Rakite, per the map, drakwald-forest.md, and rakite.md.
+- The page called the coming meeting a "Landsmeet session at Laeroth Esori." The Landsmeet is Lenora's own council. The meeting is a confederation session that a Landsmeet delegation will attend, per laeroth-esori.md.
+- The page said the other kingdoms have only trails. It now says "mostly," because farlands.md gives Illron a coastal road.
+- The coastal forest is "Elorshianod" here, in farlands.md, and in iyaklomori-grera.md, but "Elorshin Grera" on the map and in elorshin-grera.md. Not settled.
+- Per laeroth-esori.md, the stones preserve a record of promises. The enchantment does not enforce compliance. The usual split on tradition does not settle the outcome of the next session.

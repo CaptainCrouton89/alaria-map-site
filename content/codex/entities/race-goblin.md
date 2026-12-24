@@ -12,13 +12,17 @@ review:
   aiWritten: false
   action: keep
 ---
-Goblins are born in broods, from a single father and up to hundreds of mothers. A single brood-father may sire thousands of goblin children, who are all raised together, with no knowledge of their specific mother. The brood-father, over the course of his lifetime, will eventually choose exactly one queen, who will mother the next brood-father, the first born son.
+Goblins are born in broods, from a single father and up to hundreds of mothers. A single brood-father may sire thousands of goblin children, who are all raised together, with no knowledge of which mother is theirs. A brood-father can choose only one queen in his lifetime. Her first-born son becomes the next brood-father.
 
-Most goblins live in communities around a single goblin lineage. Therefore, all of their neighbors and friends are one's half-siblings. This can lead to bickering, but very rarely outright violent conflict. Living among siblings contributes to a camaraderie that many goblins feel towards their brood-mates.
+Most goblins live in communities built around a single lineage. They grow up treating all their neighbors and friends as half-siblings. They bicker often, but very rarely come to outright violence, and many goblins feel a strong camaraderie with their brood-mates.
 
-The brood is the original accident, still running. Goblins first took shape in low, wet country where loose magic pooled in standing water and rotting leaves, the kind of substrate a stray resonance can sink into and feed on. Nearly all such resonances gutter out. One did not. It found a way to copy itself through living matter, and the copying has never stopped since. The brood structure is the shape of that first accident kept intact: a single unbroken line, brood-father to one chosen queen to the next brood-father, is the loop that carries the original working forward, and the hundreds of mothers and thousands of half-siblings are the matter it spends to keep that loop closed.
+### How goblins began
 
-This is why a goblin lineage never simply dwindles away. It cannot afford to. Open the loop and the resonance that animates the whole brood has nowhere left to run. A brood that loses its father has not lost a leader, it has lost the one thread the entire structure exists to carry, and a brood-father with no chosen queen is a working a single death from ending. The first brood and the ten-thousandth are the same command copied without a flaw, which is why goblins breed true down the whole length of their history, and why a brood holds together even through its endless bickering. Every face in the hall is the same accident as your own, set going half a step apart.
+The first goblins came from an accident of magic. In low, wet country, loose magic pooled in standing water and rotting leaves. Traces of magic, called resonances, can settle there and feed on the decaying leaves. Nearly all of them fade away. One began copying itself through living matter and has gone on doing so ever since. Every goblin brood depends on it.
+
+In each brood the resonance passes from the brood-father through his chosen queen to the son who succeeds him. The other mothers and their children sustain that magic. In a large brood there may be hundreds of mothers and thousands of children. The resonance copies the same command without error, so goblins have bred true from the first brood to the ten-thousandth. Sharing the same magic helps keep a brood together through all the bickering.
+
+A goblin lineage ends abruptly. If a brood-father dies before he has chosen a queen, there is no heir to carry the resonance. That one death ends the magic that sustains the whole brood.
 
 > A brood-hall at first light. One long room, the sleeping mothers ranked along both walls, and at the center the brood-father's bench where the day's nursing is parceled out by a steward who keeps no records because none are needed. Every child in the hall is half-sibling to every other. None of them knows which mother is his, and by old custom none of them asks.
 
@@ -29,17 +33,17 @@ This is why a goblin lineage never simply dwindles away. It cannot afford to. Op
 
 ### Heritages
 - **Scalawag** — Mischievous, communal goblins born into enormous broods; fiercely loyal to their lineage and devoted to vibrant culture and absurd pursuits. See [[race-goblin-scalawag]].
-- **Etherweaver** — Reserved goblins born with an attunement to non-basic elements; form smaller broods with stronger individual identity than their Scalawag cousins. See [[race-goblin-etherweaver]].
-- **Coghead** — Goblins of Kobuk who graft aether-fed augmentations into their own flesh, a surviving fragment of a lost craft, holding gnomish tinkering in contempt. See [[race-goblin-coghead]].
+- **Etherweaver** — Reserved goblins born with an affinity for light, dark, force, time, or void. Growing up in small broods gives them a stronger sense of individual identity than their Scalawag cousins have. See [[race-goblin-etherweaver]].
+- **Coghead** — Goblins of Kobuk who still practice part of a lost craft. They use handmagic to graft tools and lenses powered by Aether into their bodies and scorn gnomes for making devices they can put down. See [[race-goblin-coghead]].
 - **Darkling** — Pitch-black shadow goblins of Lethos who subsist on rodents and bats, wielding impenetrable darkness that only they can see through. See [[race-goblin-darkling]].
 - **Rudding** — Vengeful, justice-driven goblins of the Copper Hills who practice Deoric enchantment, ride domesticated Desert Mammoths, and prize copper above all. See [[race-goblin-rudding]].
 - **Blitzling** — Electric goblins of the hills south of the Dunes of Kunagi who accumulate and discharge devastating bursts of static electricity. See [[race-goblin-blitzling]].
-- **Mudzwiti** — Tribal jungle goblins adorned with bone piercings who ride utahraptors into battle and build elaborate tombs for their centuries-long-lived kings. See [[race-goblin-mudzwiti]].
-- **Spine Goblin** — Goblins afflicted with a leprosy-like disease that drives bones through their skin; they weaponize the deformity by binding spikes to exposed bone. See [[race-goblin-spine-goblin]].
+- **Mudzwiti** — Jungle tribes who wear bone piercings and ride utahraptors into battle. Their kings live for centuries, and the tribes build elaborate tombs for them. See [[race-goblin-mudzwiti]].
+- **Spine Goblin** — Goblins born with the effects of a disease like leprosy that forced their ancestors' bones through their skin. They bind spikes to the exposed bone to use as weapons. See [[race-goblin-spine-goblin]].
 - **Wydling** (Icelings) — Pale blue frost goblins of the frozen north; patient nomadic hunters who track prey across the tundra in small family packs. See [[race-goblin-wydling]].
-- **Stravlar** — Fire-attuned goblin scholars whose embossed tattoos record family history in living ink; skin scarring is considered a tragedy greater than death. See [[race-goblin-stravlar]].
-- **Aciabro** — Goblins whose handmagic-cut augmentations run on their own blood, a surviving fragment of a lost craft, bound to a ruinous need to remake themselves. See [[race-goblin-aciabro]].
-- **Xibli** — Blue-skinned aquatic goblins of the islands around Melrox living semi-aquatic lives in intertidal zones as freedom-loving hedonists. See [[race-goblin-xibli]].
+- **Stravlar** — Fire-attuned goblin scholars, now scattered. Their raised tattoos record family history in living ink. They fear a scar more than death because it can erase the record. See [[race-goblin-stravlar]].
+- **Aciabro** — Goblins who use what survives of an ancient craft to graft mechanisms into their bodies with handmagic. Every graft runs on their blood. They cannot stop adding more, even as the grafts starve their own flesh. See [[race-goblin-aciabro]].
+- **Xibli** — Blue-skinned goblins of the islands around Melrox who live both on land and in the sea. They prize freedom and pleasure, sleep on the beach, and hold parties in the surf. See [[race-goblin-xibli]].
 
 <!-- mechanics -->
 
@@ -126,3 +130,4 @@ Your skin secretes a slick coating that makes you difficult to hold. You have A2
 
 <!-- author-notes -->
 The origin substrate is deliberately left ungeographic ("low, wet country") rather than pinned to a named swamp. If a future author wants to site the first brood, coordinate first; the self-copying brood-loop is the load-bearing canon here, not the location.
+- The general account allows siblings to share a mother when one father has thousands of children by hundreds of mothers. The brood-hall inset keeps the original wording. Brood sizes follow the Etherweaver and Wydling pages. The examples of Coghead grafts, the inherited Spine Goblin condition, the scattering of the Stravlar and the cost of Aciabro grafts follow their heritage pages.

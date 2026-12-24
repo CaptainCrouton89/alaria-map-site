@@ -2,42 +2,34 @@
 id: "1823"
 name: "Seyiy"
 entityType: wilderness
-blurb: "The central highlands of the Elder Wilds—a dramatic region of hills, waterfalls, and treacherous terrain."
+blurb: "The central highlands of the Elder Wilds, where rivers drop through gorges and over cliffs on their way to three coasts."
 coordinates: [396, 447]
 zoomLevel: 3
 sources: ["all_sections_formatted/Aboyinzu.md#L3655"]
 relations:
   - { rel: spatial, kind: within, target: "1806" }
 ---
-The central highlands of the Elder Wilds—a dramatic region of hills, waterfalls, and treacherous terrain. Seyiy rises from the surrounding lowland jungle like a rumpled blanket, its rivers carving deep valleys and plunging over cliff faces.
+Seyiy is the central highlands of the Elder Wilds, a region of hills, waterfalls, and treacherous ground. It rises from the surrounding lowland jungle like a rumpled blanket, and its rivers have carved deep valleys and plunge over cliff faces.
 
-#### Terrain
+### Terrain
 
-Seyiy is defined by its elevation changes. Rolling hills give way to sudden drops. Rivers that flow placidly through the lowlands become rushing torrents here, tumbling over falls and through rocky gorges. The constant mist from so many waterfalls creates a unique microclimate—cooler, wetter, and thick with plant growth that clings to every surface.
+Rolling hills give way to sudden drops. Rivers that flow placidly through the lowlands are rushing torrents here, tumbling over falls and through rocky gorges. So many waterfalls keep a constant mist in the air, which makes Seyiy cooler and wetter than the jungle below it. Plants grow thickly on every surface.
 
-#### River Systems
+### River systems
 
-From Seyiy's heights, water drains in three directions:
-- **North** — Three major rivers flow north through Bloodwood to empty into Farthing Inlet
-- **West** — Numerous rivers descend through North Aphenlein and Aphenlein to Thrumbling Bay
-- **East** — The Saploeth River and its tributaries flow through Bygos Shemazari to the eastern coast
+Water drains from Seyiy in three directions. Three major rivers flow north through Bloodwood and empty into Farthing Inlet. To the west, numerous rivers descend through North Aphenlein and Aphenlein to Thrumbling Bay. The Snaptooth River and its tributaries run east through Bygos Shemazari to the coast.
 
-These rivers are the only practical highways through the Elder Wilds. Overland travel through the jungle is nearly impossible; the rivers offer routes—difficult and dangerous, but navigable.
+Overland travel through the jungle is nearly impossible, so these rivers are the only practical highways through the Elder Wilds. They are difficult and dangerous, but a boat can get through.
 
-#### Archfalls
+### Archfalls
 
-In the southern reaches of Seyiy lies the Archfalls—a maze of waterfalls, ancient stonework, and death.
+The Archfalls are a maze of waterfalls and ancient stonework in the southern reaches of Seyiy. Moss-covered stone arches span the cascades, and the masonry is crumbling. The arches are older than the Shemazari and may date from the time of the titans. Who built them, and what for, has been forgotten.
 
-Moss-covered stone arches span the cascades, creating a labyrinth of spray and crumbling masonry. The origin of these arches is unknown; they predate the Shemazari and may be titan-era construction. Whatever purpose they once served has been forgotten. Now they serve as perches for pterodactyls, hunting grounds for water hags, and graves for the unwary.
+Pterodactyls perch on the arches, and water hags hunt among the falls. The water carries brain-eating amoebae. Between these, the slick stone, and the sheer drops, the Archfalls are one of the most hazardous places in the Elder Wilds, and many careless travelers have died here. Beautiful dove-like creatures with four wings also drift through the spray. They appear to be harmless, though no one has studied them closely enough to be certain.
 
-The water here harbors brain-eating amoebae. Quad-winged dove-like creatures drift through the spray—beautiful and apparently harmless, though no one has studied them closely enough to be certain. The combination of dangerous fauna, deadly parasites, slick stone, and sheer drops makes Archfalls one of the most hazardous locations in the Elder Wilds.
+### Urzula
 
-#### Urzula
+Urzula, the only significant settlement in the Elder Wilds outside L'Coth D'hari, stands beneath the great waterfalls north of the Archfalls, over the ruins of an ancient titan city.
 
-North of the Archfalls, built beneath massive waterfalls, sits the city of Urzula—the only significant settlement in the Elder Wilds outside L'Coth D'hari.
-
-Urzula clings to cliff faces and occupies caves behind the falling water. Climbers hang from ropes, harvesting the plants that grow in the perpetual mist—rare herbs, medicinal mosses, bioluminescent fungi. The city is accessible only by dangerous climbing routes or by navigating the treacherous rivers.
-
-Beneath modern Urzula lie the ruins of an ancient titan city. The current inhabitants know the ruins are there—they occasionally find artifacts, strange inscriptions, chambers of unknown purpose—but they've never fully explored what lies below. The depths are dangerous, and Urzula's people are more interested in surviving the present than excavating the past.
-
----
+<!-- author-notes -->
+The map and the river entry give Snaptooth River for the eastward course through Bygos Shemazari. The older text called it Saploeth. The full account of the climbers, the harvest and the titan ruins is in Urzula.

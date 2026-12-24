@@ -17,36 +17,54 @@ review:
   action: keep
   notes: "Coherent stone-doll-decline lore; geography matches map (Todakres in NW foothills, Methons SW coast on Phylos Bay, valley settlements W). Keep."
 ---
-The southwestern state on Petrona Septia Island, Ios occupies the lands between the Screech Peaks and the sea. Once a prosperous civilization that solved the problem of labor through magical automation, Ios is now in slow decline — its animated stone servants are breaking down, the art of creating them is lost, and the society built around their labor is struggling to adapt.
+Ios is the southwestern state on Petrona Septia Island, between the Screech Peaks and the sea. For generations its heavy labor was done by stone dolls, servants animated by magic to farm the fields, build the towns and carry freight. The dolls are now breaking down, and nobody alive knows how to make new ones. Ios was prosperous while they worked. It has been declining slowly since they began to fail, because its economy was built around their labor.
 
-The terrain varies from mountain foothills around the capital Todakres, through river valleys where most settlements cluster, to the Koilos forest in the south. The Dipindre River and its tributary the Nioplenese provide water and transportation, while the coast offers limited access to the sea through the shallow harbor at Methons.
+The capital, Todakres, stands in the mountain foothills. Most of the other settlements are in the river valleys to the west, and the Koilos forest covers the south. The Dipindre and Nioplenese rivers supply water and carry small boats. Access to the sea is limited, since the harbor at Methons is too shallow for merchant ships.
 
-#### Rivers
+### Rivers
 
-**Dipindre River**: The main waterway of Ios, flowing from the Screech Peaks southwest through the heart of the state before reaching the coast near Methons. The river valley is where most of Ios's population lives — the land is fertile, the water is reliable, and the terrain is gentler than the surrounding hills and mountains.
+#### Dipindre River
 
-Settlements dot the Dipindre's banks: Tolosa and Capsa in the middle reaches, with smaller villages and farms throughout. The river is navigable for small boats, though nothing like the commerce that flows through Moigos's waterways.
+The Dipindre is the main river of Ios. It flows southwest from the Screech Peaks to the coast at Methons. Capsa and Tolosa stand on its middle reaches, with smaller villages and farms all along its banks. Most of the population lives in its valley, where the land is fertile and gentler than the hills around it, and the water is reliable. Small boats can travel the river, but it carries far less trade than the rivers of Moigos to the north.
 
-**Nioplenese River**: A tributary joining the Dipindre from the east, draining the lands between the mountains and the Koilos forest. The Nioplenese valley is less populated than the main river, but the eastern settlements depend on it for water and transportation.
+#### Nioplenese River
 
-#### Capital and Cities
+The Nioplenese drains the land between the mountains and the Koilos forest, and flows to the island's east coast. Fewer people live in its valley than along the Dipindre. The eastern settlements depend on it for water and transport.
 
-**Todakres** — The capital of Ios, built into the foothills of the Screech Peaks where the mountains provide natural defenses and the high ground offers strategic advantage. Todakres is old — older than the current state, older than the stone doll tradition, old enough that no one remembers who built the original fortifications.
+### Capital and cities
 
-The city is vertical, climbing the mountainside in terraces connected by stairs and ramps. The stone dolls that once handled all heavy labor made this possible — goods could be carried up endless stairs by tireless servants, water could be hauled from the river below, waste could be removed without human effort. Now, with the dolls failing, the upper terraces are being abandoned. The population is slowly migrating downward, leaving empty buildings and broken mechanisms behind.
+#### Todakres
 
-The ruling families of Ios maintain their estates in Todakres, clinging to traditions established when the stone dolls made such luxury possible. They're aware of the crisis. They have no idea how to solve it.
+Todakres is built into the foothills of the Screech Peaks, where the mountains and the high ground make it hard to attack. Its original fortifications are older than the state and older than the stone dolls, and no one remembers who built them.
 
-**Methons** — The coastal city, such as it is. Methons sits on Phylos Bay where the Dipindre River reaches the sea, but the harbor is shallow and silted — suitable for fishing boats, not merchant vessels. What little maritime trade Ios conducts happens here, with goods transferred to smaller craft that can navigate the difficult approaches.
+The city climbs the mountainside in terraces joined by stairs and ramps. Stone dolls made it possible to live that way. They carried goods up the stairs, hauled water from the river below and took the waste away. With the dolls failing, people are abandoning the upper terraces and moving down the slope, leaving empty buildings and broken mechanisms behind them.
 
-Methons has always been secondary to Todakres. The stone dolls made coastal access less important — why trade by sea when your automated servants can carry anything overland? Now that the dolls are failing, Methons's limitations are becoming a serious problem. Ios can't easily import what it needs or export what it produces.
+The ruling families still keep their estates in Todakres and hold to customs that began when dolls did the work. They know the dolls are failing, and they have no plan for replacing them.
 
-#### Settlements
+#### Methons
 
-**Petras** — A hill town in the upper Dipindre valley, known for quarrying the stone used to make the dolls. The quarries still operate, producing building materials, but the specialized stone that went into doll construction was exhausted generations ago — or so the craftspeople claim. Some believe deposits remain undiscovered.
+The city of Methons stands on Phylos Bay at the mouth of the Dipindre. Its harbor is shallow and silted, so fishing boats can use it and merchant vessels cannot. The little sea trade Ios has comes through here, on small craft that take cargo off the larger ships and bring it in through the shallows.
 
-**Rhodanos** — A farming community in the central valley, one of the most productive agricultural areas in Ios. The stone dolls worked the fields here within living memory. Now humans must do the work, and the fields are shrinking as the labor force proves inadequate.
+Methons has always mattered less than Todakres. While the dolls could carry anything overland, Ios had little reason to trade by sea or to worry about the harbor. Now it struggles to import what it needs and to export what it produces.
 
-**Tolosa** — A market town where the Dipindre valley widens, serving as a trading hub for the surrounding settlements. Tolosa has adapted better than most to the loss of the dolls — it was always a place of commerce rather than production, and commerce can continue even when production falters.
+### Settlements
 
-**Capsa** — A town at the confluence of the Dipindre and Nioplenese rivers, strategically positioned to control traffic on both waterways. Capsa has a defensive tradition, having served as a strongpoint in various conflicts, and maintains walls that most Ios settlements lack.
+#### Petras
+
+Petras is a hill town on a smaller river north of the Dipindre. Petras once supplied the stone for the dolls, and its quarries still produce building stone. The town's craftspeople say the special stone that went into the dolls ran out generations ago. There may be deposits that nobody has found.
+
+#### Rhodanos
+
+Rhodanos is a farming community on Phylos Bay, at the mouth of the river that runs down from Petras. Its land is among the most productive in Ios. Dolls worked these fields within living memory. People do the work now, and there are too few of them, so less land is farmed each year.
+
+#### Tolosa
+
+Tolosa is a market town where the Dipindre valley widens, and the surrounding settlements trade there. It has coped with the loss of the dolls better than most of Ios because it always lived by buying and selling, and trade can go on even while the farms and quarries produce less.
+
+#### Capsa
+
+Capsa stands on the Dipindre between Todakres and Tolosa, where it can control traffic on the river and on the road to the coast. It has been a strongpoint in several conflicts and still maintains its walls. Most settlements in Ios have none.
+
+<!-- author-notes -->
+- River geography corrected to the painted map. This page used to make the Nioplenese a tributary of the Dipindre, with Capsa at the confluence, Petras in the upper Dipindre valley and Rhodanos in the central valley. The map draws the Nioplenese running to the east coast, and draws Petras and Rhodanos on a separate, unnamed river that reaches Phylos Bay at Rhodanos. Capsa's control of "both waterways" became control of the Dipindre and the road drawn from Capsa through Tolosa to Methons.
+- The map labels read "Methons" and "Nioplenese". The pins `methous` and `naplonese` misspell them.

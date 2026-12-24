@@ -2,7 +2,7 @@
 id: "creature-fallowchronicle"
 name: "Fallowchronicle"
 entityType: creature
-blurb: "A herd-beast bred and numbered in a lost registry outpost; loosed, it still musters into counted ranks, which makes it easy prey."
+blurb: "A herd-beast bred and numbered at a lost registry outpost. The herds run feral now but still form ranks when startled, and predators have learned to exploit it."
 tags: ["creature", "prey", "herd", "ruins", "soldier"]
 weight: minor
 atmosphere: nature
@@ -15,23 +15,31 @@ review:
   aiWritten: false
   action: keep
 ---
-The fallowchronicle is a heavy, fallow-coated grazer — ox-shouldered, deer-faced, a brand burned into one haunch — that cannot be alarmed without falling into rank. Startle a herd and it does not scatter. It musters. Each animal wheels to a fixed place against its neighbors, horns turned outward, and stands the way it was bred to stand: counted, in order, a wall where a stampede should be.
+The fallowchronicle is a heavy, fallow-coated grazer with the shoulders of an ox, the face of a deer, and a brand burned into one haunch. When something startles a herd, the animals form ranks instead of scattering. Each one wheels to a fixed place beside its neighbors, turns its horns outward, and stands there in the order it was bred to keep.
 
-These were never wild beasts. The breed-line was entered in the stockbook of a registry outpost as the Fallow Chronicle — fallow for the coat and the standing stock, chronicle for the running roll the keepers amended at every count — and the animals were raised to be tallied. Docile under the iron, easy to drive into numbered pens, quick to take their filed positions when a warden called the count. Then the outpost emptied. The books went wherever the labyrinth's records go when an outpost dies, and the herds walked out through broken fences into the ruin-country and the trade roads. The name outlived the paperwork. The drill outlived the keepers.
+The breed was never wild. It comes from a registry outpost run in the style of Zylogmus Eternus, the great labyrinth on the underside of the world. The keepers entered the line in their stockbook as the Fallow Chronicle. "Fallow" meant both the coat and the standing stock, and the "chronicle" was the running roll they amended at every count. They bred the animals to be easy to tally: docile under the branding iron, easily driven into numbered pens, and quick to take their assigned positions when a warden called the count. Then the outpost was abandoned and its books were lost. The herds walked out through the broken fences into the ruin-country and onto the trade roads, where they are still called fallowchronicles and still line up as if for a count.
 
 ### The muster
 
-A mustered herd is a hard thing to break by force. The bulls take the outer file and present horn; the cows and calves close behind them; the whole body tightens and holds, and an animal that would bolt alone will stand all day so long as its neighbors are at its flanks. A lone fallowchronicle is a nervous, ordinary deer-thing that runs. Two or three together stop running and start counting, and a charging bull off that formation hits like a dropped cart.
+The formation is called a muster, and it is hard to break by force. The bulls take the outer file and present their horns while the cows and calves close up behind them. An animal that would bolt on its own will stand all day so long as its neighbors are at its flanks. A lone fallowchronicle is as nervous as any deer, and it runs. Two or three together will stop running and form up, and a bull that charges out of the formation hits like a dropped cart.
 
 ### What hunts it
 
-The muster is also why the fallowchronicle feeds half the predators between the ruins. A stampede is chaos, and chaos is hard to hunt; a muster is a diagram. Wolves learn the assembly in a season, and the big ruin-cats learn it faster — they do not try the wall of horns at all. They wait for it. They read which animal is still wheeling to its bred place and take it in the turn before it arrives, because the herd's instinct is to fill the formation, not to defend the straggler filling it. The drill that keeps the herd alive against a thing that panics it gets the slow ones killed against a thing that has watched the drill before. Herders who run half-feral stock cull the same way the cats do: spook the muster, take the edge of it, leave the wall standing for next season.
+The muster works against anything that relies on panicking the herd. It fails against a predator that has seen it before, because the animals go to the same places every time, and so the fallowchronicle feeds half the predators between the ruins. Wolves learn the pattern in a season. The big ruin-cats learn it faster, and they leave the wall of horns alone. A cat waits for the muster to start, picks out an animal that is still wheeling toward its place, and takes it before it gets there. The rest of the herd keeps filling the formation and does not come to the straggler's defense.
 
-The herds drift where the old outposts stood. They crop the long grass over the lesser registry-ruins — the same broken outbuildings where the pale paper-eaters nest in the rotting archives — and they graze the approaches to the great woken registry-hall that still keeps its rolls. That last is a quiet danger nobody brands into the stockbook: where a herd strays too near the hall's thresholds, animals come back changed in no way you can see, drawn to walk the same line each dawn, and a drover who counts his stock twice finds names against them he never gave. The hall has entered them. It enrolls anything that crosses its ground, and a fallowchronicle, bred to be counted, offers no resistance at all to being written down.
+Herders who run half-feral stock cull the same way. They spook the herd into a muster, take animals from the edge, and leave the rest standing for next season.
 
-*The thinned herd.* A trade road's fallowchronicle stock has gone scarce and skittish; the herders blame wolves, but the kills are too clean and too few — something is taking one beast per muster, the way a person culls, not the way a pack feeds. What learned the drill, and is it only hungry?
+### Grazing near the registries
 
-*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the return leg the count is wrong — by names, not heads — and the beasts that gained an entry will not be driven away from the hall's road. Getting them clear means getting them discharged from rolls that keep no clause for letting anything leave.
+The herds stay close to where the old outposts stood. They crop the long grass over the lesser ruins, where pale, paper-eating dustkeeps nest in the rotting archives. They also graze the approaches to the Indenture, a great registry-hall that has woken into a mind of its own and still keeps its rolls. It enrolls anything that crosses its ground, and the fallowchronicle, bred to be counted, does not resist.
+
+An enrolled animal looks the same as it did before, but it walks the same line each dawn. A drover who counts his stock twice will find names listed against those animals that he never gave them.
+
+### Hooks
+
+*The thinned herd.* The fallowchronicles along one trade road have grown scarce and skittish. The herders blame wolves, but the kills are too clean and too few for a pack. Something is taking one beast from each muster, the way a person culls. The party has to find out what has learned the drill, and whether hunger is its only reason.
+
+*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the return leg the drover counts the right number of beasts, but the roll gives some of them names nobody chose. Those animals refuse to leave the road to the hall. To get them clear, the party must have them discharged from the hall's rolls, which have no clause for letting anything leave.
 
 <!-- author-notes -->
 GM answers / authoring record:
@@ -59,3 +67,5 @@ CANON SAFETY. No planar/strand/death/magic claim — it is a beast. Zylogmus dea
 NAME. "Fallowchronicle" — fallow (coat + standing stock) + -chronicle (head per the B6 pool; the running stock-roll). Head -chronicle grep-clean as a NAME COMPOUND across content/codex/entities (the bare-word "chronicle"/"Chronicle" hits are common-noun usage in annals/era prose, not name heads); corpus-0 as a head. Single-use in batch; not retired/at-2 (record-heads already taken — -writ/-nomen/-ledger/-cipher/-quench/-tap/-stride — do not include -chronicle). Locked in both naming-head ledgers under Wave 9 / Batch 6 (context/naming-head-ledger.md line 107). Slug creature-fallowchronicle collision-checked clean.
 
 STATBLOCK. fallowchronicle-dnd5e, CR 4 (PB +2, XP 1100). Large beast, unaligned. SRD analog: a giant-elk/aurochs-class charger reflavored to a bred registry-herd grazer. Hand-verified vs README: AC 13 natural; HP 51 = 6d10+18 (avg 6·5.5=33 +18 = 51 ✓; flat 18 = conMod(+3)·6 ✓); skills perception 3 = wis(+1)+PB2 ✓; passivePerception 13 = 10+3 ✓; Gore +6 = str(+4)+PB2 ✓, 13 (2d8+4) = 9+4 ✓; Stamping Hooves +6, 11 (2d6+4) = 7+4 ✓; Charge extra 7 (2d6) = 7 ✓, DC 14 Str save = 8+PB2+str4 ✓. No casting, no spell DC. Roadmap had written the Charge extra as "+9 (2d6)" — corrected to 7 (2d6), the true 2d6 average, per the by-hand re-verify instruction. Statlint target 0 on fallowchronicle-dnd5e.
+
+PROSE PASS. The body now names Zylogmus Eternus, the dustkeep and the Indenture outright, still without links, because a reader could not tell what "the labyrinth", "the pale paper-eaters" and "the great woken registry-hall" were. The grazing paragraph is now its own section. No facts changed.

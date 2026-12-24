@@ -2,7 +2,7 @@
 id: "2017"
 name: "Hills of False Rubies"
 entityType: wilderness
-blurb: "The Hills of False Rubies rise at the western edge of the Jackal Mountains, a cluster of red-tinted terrain that has attracted and ruined treasure…"
+blurb: "Red hills at the western edge of the Jackal Mountains, full of worthless quartz that looks like ruby. Mining expeditions have been going bankrupt here for generations."
 coordinates: [366, 498]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L5022"]
@@ -14,43 +14,35 @@ review:
   action: keep
   notes: "Western edge of Jackal Mountains; [366,498] W matches. On-theme treasure-hunter lore."
 ---
-The **Hills of False Rubies** rise at the western edge of the Jackal Mountains, a cluster of red-tinted terrain that has attracted and ruined treasure hunters for generations. The hills are named for their abundance of crystals that look remarkably like rubies—and are worth nothing.
+The Hills of False Rubies are a cluster of red-tinted hills at the western edge of the Jackal Mountains. They are full of crystals that look remarkably like rubies and are worth nothing. Treasure hunters have been ruining themselves over them for generations.
 
-#### Geography
+### Geography
 
-The Hills of False Rubies occupy roughly fifteen square miles at the point where the Jackal Mountains descend toward the Chull Lands. The terrain is lower than the main peaks—most elevations fall between 4,000 and 6,000 feet—but still rugged, with steep ravines and exposed rock faces.
+The hills cover roughly fifteen square miles where the Jackal Mountains descend toward the Chull Lands. Most elevations fall between 4,000 and 6,000 feet, lower than the main peaks, but the ground is still rugged, with steep ravines and exposed rock faces.
 
-The distinctive red coloration comes from iron oxides in the bedrock, which stain the soil and rock surfaces in shades ranging from rust to deep crimson. In certain light, the entire hillside seems to glow red. Crystals of various sizes protrude from exposed rock faces, catching the light in ways that look remarkably valuable.
+Iron oxides in the bedrock stain the soil and rock in shades from rust to deep crimson, and in certain light whole hillsides seem to glow red. Crystals of various sizes stick out of the exposed rock and catch the light.
 
-The crystals are quartz, colored by iron impurities. They're attractive enough for jewelry but worthless as gemstones. A trained eye can spot the difference immediately; untrained eyes have been fooled often enough to give the hills their name.
+The crystals are quartz, colored by iron impurities. They are pretty enough to wear as jewelry but worthless as gemstones. A trained eye can tell them from rubies immediately. Untrained eyes have been fooled often enough to give the hills their name.
 
-#### History of Exploitation
+### Failed expeditions
 
-The Hills of False Rubies have attracted would-be miners since the Dalizi Confederation first expanded into the region. The first expeditions returned with carts full of "rubies" and tales of wealth beyond imagining. The subsequent collapse, when merchants examined the haul and pronounced it worthless, bankrupted several prominent families.
+Would-be miners have been coming here since the Dalizi Confederation first expanded into the region. The first expeditions returned with carts full of "rubies" and stories of enormous wealth. Then merchants examined the haul and pronounced it worthless, and several prominent families went bankrupt.
 
-Each generation, it seems, must learn the lesson again. Someone discovers the hills, sees the crystals, and becomes convinced that the previous failures must have missed the real deposits. They organize an expedition, invest heavily, and return with the same worthless quartz. The hills don't contain rubies. They never did.
+The same thing has happened in every generation since. Someone finds the crystals and decides that the earlier expeditions must have missed the real deposits. They raise money, invest heavily in a new expedition, and come back with the same quartz. There are no rubies in the hills and there never were.
 
-The most recent significant venture was the Kerikos Mining Company's 3,341 SD expedition, which spent three years systematically excavating the hills. They found iron deposits (too remote to be profitable), copper traces (too scattered to mine), and hundreds of pounds of false rubies. The company dissolved; its investors lost everything.
+The most recent large venture was the Kerikos Mining Company's expedition of 3,341 SD, which spent three years systematically excavating the hills. It found iron too remote to mine at a profit, traces of copper too scattered to mine at all, and hundreds of pounds of false rubies. The company dissolved, and its investors lost everything.
 
-#### Current Status
+### The hills today
 
-The hills are effectively abandoned. The mining attempts left scars on the landscape—abandoned shafts, rusting equipment, collapsed tunnels—but nature is slowly reclaiming them. The few travelers who pass through the hills do so on their way somewhere else.
+The hills are effectively abandoned. The miners left open shafts, collapsed tunnels, and rusting equipment, which plants are slowly covering. The few travelers who come through are on their way somewhere else.
 
-Locals use the false rubies for decoration, since the crystals are attractive even if valueless. Children in the nearby Dalizi states sometimes collect them as curiosities. Merchants in distant markets occasionally encounter "Dalizi rubies" being sold to the gullible—the scam is old enough that most buyers know better.
+Prospectors still turn up occasionally, each convinced of succeeding where whole companies failed. Some think the earlier expeditions dug in the wrong places, or that real rubies lie just below the false ones. Others believe the crystals are called worthless by people who want to keep the real wealth hidden. Most of them leave disappointed, and some die here. Dire jackals range into the hills from the Jackal Mountains, and it is easy to fall or get lost among the ravines.
 
-#### The Persistence of Hope
+Locals use the crystals as decoration, and children in the nearby Dalizi states sometimes collect them as curiosities. In distant markets, swindlers occasionally offer them for sale as "Dalizi rubies." The scam is old enough that most buyers know better.
 
-Despite the well-documented failures, someone always believes. Perhaps the previous expeditions looked in the wrong places. Perhaps real rubies lie just below where the false ones surface. Perhaps the stories of worthlessness are deliberate misdirection, spread by those who want to keep the real wealth hidden.
+### Surrounding country
 
-The hills attract occasional prospectors even now, individuals convinced they'll succeed where companies failed. Most leave disappointed. Some don't leave at all—the hills are home to dire jackals ranging from the Jackal Mountains, and the terrain offers plenty of places to fall or become lost.
+The Jackal Mountains rise to the east, and the Chull Lands are the low ground to the west. To the southwest the terrain eases into the Hills of Meus, grassy slopes with occasional rock outcrops that mark the boundary between the Jackal Mountains and the Cerulean Crests. They offer the easiest passage between the central highlands and the valley of the Rivoleta River. The Cerulean Crests lie beyond them and are visible from the higher points of the False Rubies.
 
-#### The Hills of Meus
-
-Southwest of the False Rubies, the terrain transitions into the Hills of Meus, a somewhat gentler landscape that marks the boundary between the Jackal Mountains system and the Cerulean Crests. The Hills of Meus are unremarkable—grassy slopes with occasional rock outcrops—but they offer the easiest passage between the central highlands and the Rivoleta River valley.
-
-#### Related Locations
-
-- Jackal Mountains — East, the central spine they descend from
-- Chull Lands — North, the lowland beyond
-- Hills of Meus — Southwest, transitional terrain toward the Cerulean Crests
-- Cerulean Crests — South, visible from the higher points
+<!-- author-notes -->
+- The Chull Lands were moved from north of these hills to the west, and the Cerulean Crests from south to southwest beyond the Hills of Meus. The painted map draws them there, and jackal-mountains.md also puts the Chull Lands to the west.

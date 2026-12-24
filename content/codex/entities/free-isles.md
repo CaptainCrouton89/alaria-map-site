@@ -2,7 +2,7 @@
 id: "3725"
 name: "Free Isles"
 entityType: region
-blurb: "A western Upoceax archipelago of four wealthy trading city-states, each ruled by one of the great merchant families under the Blood Pact."
+blurb: "An archipelago off the east coast of Upoceax with four wealthy trading city-states, each ruled by a merchant family under the Blood Pact."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3725/banner.webp
 coordinates: [204, 418]
 zoomLevel: 1
@@ -26,58 +26,66 @@ review:
 ---
 ### Geography
 
-The Free Isles are a western Upoceax archipelago, bounded by the Bay of Merchants to the north, the Scaley Sea and Belter Bay to the west, the Unsettling Bay and Strait of Curses to the south, and The Spout channel to the east. Xabraedia (3781) lies east across The Spout—a separate neighboring region, not part of this archipelago.
+The Free Isles are an archipelago off the east coast of Upoceax. The Bay of Merchants lies to the north, Belter Bay to the southwest and the Scaley Sea to the south. Farther south are the Unsettling Bay and, to the southeast, the Strait of Curses. On the east side, a channel called The Spout separates the archipelago from the neighboring island of Xabraedia, which is a region of its own.
 
-The island cluster is populated by diverse peoples: Chargon, Nyolci, Eloweir, Swuigrach, Craven, Ayblek, Shapers, and Qord'ik. The cities are massive, opulent trading ports that have attracted merchants from across Alaria—colorful and beautiful, and deadly if you ask the wrong questions. Every city maintains at least one coliseum built for gladiatorial combat, which here is law as much as entertainment.
+Chargon, Nyolci, Eloweir, Swuigrach, Craven, Ayblek, Shapers, and Qord'ik all live here. The cities are huge, opulent trading ports, colorful and beautiful, and they draw merchants from across Alaria. They are also dangerous for anyone who asks the wrong questions. Every city has at least one coliseum for gladiatorial combat, and the fights there settle legal disputes as well as entertain the crowds.
 
-### Political Climate
+### Political climate
 
-The Free Isles operate without kings, councils, or any pretense of democracy. Each city-state is ruled by whichever family currently holds enough muscle, money, and blood-debt to keep the others in line. They call their leaders *patróns*—a title earned, not inherited, though dynasties form when a family stays vicious enough across generations.
+Each ruling family treats its city as private property. It holds power for as long as it can keep its rivals in line with money, armed force and the blood-debts it can collect. No king or council governs the archipelago, and there are no elections. The head of a ruling family is called the *patrón*. The title has to be earned and does not pass automatically to an heir, but a family that stays ruthless enough can hold it for generations.
 
-#### The Four Families
+#### The four families
 
-The major cities aren't governed—they're *owned*. Four great families control the western archipelago, each holding one city-state as their seat:
+Each of the four great families rules from a different port:
 
-- **The Valdrossi** of Kokotintin: The wealthiest and most powerful, their fingers in every port and every pocket
-- **The Gattorini** of Mpehi: Golden and cursed, blessed by their chained dragon Bathemiel
-- **The Torvachi** of Yibiye: Old magic, old grudges, guardians of the gates
-- **The Marrovini** of Awobiso: Shipwrights and smugglers, masters of the western approach
+- The Valdrossi of Kokotintin are the wealthiest and most powerful of the four, with business interests in every port.
+- The Gattorini of Mpehi owe their fortune to the dragon Bathemiel, chained beneath their city. Its gift lets each patrón turn objects to gold by touch and eventually drives them mad.
+- The Torvachi of Yibiye hold grudges for generations and use ancient magic to maintain the Gates, two colossal statues that wake to defend the harbor.
+- The Marrovini of Awobiso are shipwrights and smugglers who control the western approach to the archipelago.
 
-The families maintain a fragile peace through the *Patto di Sangue*—the Blood Pact—an agreement that disputes are settled in the arena, not the streets. This hasn't prevented assassinations, poisonings, and "accidents," but it keeps the ports open and the trade flowing. Across The Spout in Xabraedia, the Velathi of Hik operate as a fifth power with their own interests; the Blood Pact does not fully bind them.
+The families keep a fragile peace through the *Patto di Sangue*, the Blood Pact, in which they agreed to settle their disputes in the arena and keep them off the streets. There are still assassinations, poisonings, and murders passed off as accidents, but the ports stay open and trade keeps moving. Across The Spout in Xabraedia, the Velathi of Hik are a fifth power with their own interests. They follow the pact when it suits them.
 
-#### The Pact's Fault Lines
+#### Threats to the pact
 
-The Blood Pact assumes a great deal. It assumes every grievance has two living parties who both stay inside the world and both prefer the arena to burning the ports down. None of that is guaranteed, and it is failing on three fronts at once. The pact was never a peace so much as an arrangement for routing disputes, and an arrangement has no answer for a dispute it was not built to route.
+The Blood Pact can settle a dispute only when both parties are alive, can be made to appear, and would rather fight in an arena than burn the ports down. Three problems now threaten the pact.
 
-The first front is a vacancy no one can fill. The Marrovini hold the western approach, and the Marrovini make a patrón only in full council — which their patrón, Don Jacopo, dares not convene while someone he cannot name keeps trying to kill him. If he dies without a ratified heir, the chokepoint that screens every western arrival has no gatekeeper, and the other three families reach for it in the same hour. There is no arena bout for an empty chair.
+The first is the Marrovini succession. The family can choose a patrón only in full council, and the current patrón, Don Jacopo, dares not call one while someone he cannot identify keeps trying to kill him. The Marrovini screen every ship that arrives from the west. If Jacopo dies without a ratified heir, nobody will have the authority to do that, and the other three families will all try to seize the approach at once. The pact has no rule for deciding who controls the western approach while the Marrovini seat is vacant.
 
-The second is older and stranger. In Mpehi the Gattorini owe their gold to the chained dragon beneath the city, and the dragon's price has come due as a demand the family cannot meet in quiet. When that becomes common knowledge, the others will want it answered outside the arena, in an emergency council the pact never imagined, because the pact has no procedure for a house with a dragon problem. That gap is the opening the Velathi of Hik have waited for. They are not bound by the pact, and a broker who stands outside the rules profits most when the rules give way.
+The second is in Mpehi. Bathemiel now wants a price for its gold that the Gattorini cannot pay, and they cannot keep the demand secret for long. When the other families find out, they will want to deal with it in an emergency council, because the pact has no procedure for a family in debt to a dragon. The Velathi of Hik have been waiting for a chance like this to broker a settlement outside the pact and charge for it.
 
-The third undoes the arena itself. The coliseum only settles a grudge if the loser cannot simply leave, and someone with resources the four families cannot place has been asking after the Spire of Ascension in the southern islands — the one structure that opens a door out of the world. A party that can step outside the planar stack owes nothing to a coliseum floor. The pact's whole logic is that there is nowhere else to go.
+The third threat concerns the Spire of Ascension in the southern islands. A door at its summit leads out of the world, beyond the reach of any arena verdict. For several years someone with considerable resources has been asking how the door opens and, above all, what has come back through it. None of the four families has identified the inquirer.
 
-#### The Arenas
+#### The arenas
 
-Blood sport isn't entertainment in the Free Isles—it's law. Grievances are settled in the coliseum, debts paid in blood, crowds fed on spectacle. The current champion is **Red, the Screaming Blade**—a massive Chargon woman who fights with twin curved swords and has never lost a bout. She's sponsored by the Valdrossi but answers to no one.
+Arena combat has the force of law in the Free Isles. People bring their grievances to the coliseum and pay their debts there in blood, in front of a crowd that has come for the spectacle. The current champion is Red, the Screaming Blade, a massive Chargon woman who fights with twin curved swords and has never lost a bout. The Valdrossi sponsor her, but she takes orders from no one.
 
-#### Freedom's Price
+#### Freedom's price
 
-"Free" is a complicated word here. The Isles are officially abolitionist—escaped slaves from Kyagos and the Shacklands find refuge, and slave ships are seized in Free Isles waters. But refugees often find themselves indentured to the families, working off "protection fees" and "passage debts" that never shrink. Some end up in the arenas. The families see no contradiction.
+The Free Isles are officially abolitionist. They seize slave ships in their waters and give refuge to people who have escaped slavery in Kyagos and the Shacklands. Many of those refugees then find themselves indentured to the families, working off "protection fees" and "passage debts" that never shrink. Some end up fighting in the arenas. The families see no contradiction in this.
 
-### The Mark
+### The mark
 
-The Free Isles do not mint. They weigh. Money here is fine silver, assayed and set on a balance, and the unit is the mark — a standard weight of it that every port keeps a scale to check. Each of the four families casts and stamps its own marks, the Valdrossi striking theirs at Kokotintin and the Gattorini at Mpehi, and the stamp is a claim rather than a guarantee. What actually holds is the weight. A Valdrossi mark and a Gattorini mark are cut to the same benchmark, so the two ride a scale the same, and a Kokotintin moneychanger still bites both and assays both before crediting either. Below the mark the small trade runs on cut silver. Deeper inland, past where any stamp is trusted, the smallest dealings fall back to salt and bolts of cloth.
+Money in the Free Isles is fine silver, valued by weight. The unit is the mark, a standard weight of silver, and every port keeps a scale to check it. There is no central mint. Each of the four families casts marks and stamps them with its own symbol, so the Valdrossi strike theirs at Kokotintin and the Gattorini strike theirs at Mpehi. All of them are supposed to weigh the same, but nobody takes the stamp as proof. A moneychanger in Kokotintin will bite and assay a Valdrossi mark as carefully as a Gattorini one before crediting either.
 
-The silver answers to no one in the Isles, but it still answers to a number set far away. The families price their marks against the iron reckoning of the Middle Sea only because the Royal Adrak Bank in Adron publishes a cross-rate heavy enough to hold, and they quote against it even though no Adron coin ever crosses a Free Isles table. A patrón who has never handled an iron piece sets his prices against one every morning.
+Smaller purchases are made in cut silver. Farther inland, where no family's stamp is trusted, people use salt and bolts of cloth for the smallest dealings.
 
-### Notable Locations
+No one in the Isles sets the value of silver against foreign money. That rate is published by the Royal Adrak Bank in Adron, which compares silver with the iron coinage of the Middle Sea and is the only bank large enough to make its figure stick. Each morning the patróns use that rate to set their prices in marks, even though no Adron coin changes hands in the Isles.
 
-- **Massacre Hills** — Haunted promontory near Yibiye, site of an ancient slaughter
-- **Hills of the Damned** — Cursed territory near Awobiso, result of a failed spirit binding
-- **Tower Yprazi** — Sealed spire at the heart of the Hills of the Damned
-- **Sunshine Meadows** — Cursed hills in the southern islands, filled with blinding creatures
-- **Spire of Ascension** — A point somewhere in the archipelago said to lead outside the planar stack entirely
+### Notable locations
+
+The Massacre Hills are a haunted promontory near Yibiye. When an invasion fleet from Kyagos landed there three centuries ago, the Torvachi met it in battle and fifteen thousand soldiers died.
+
+The Hills of the Damned, near Awobiso, have been cursed since a Marrovini patrón tried to bind a spirit there and failed. Tower Yprazi, a sealed spire, stands at their center.
+
+Sunshine Meadows is a stretch of cursed hills in the southern islands, full of creatures that can blind a traveler with focused sunlight. The Spire of Ascension stands there too. The door at its top leads out of the planar stack entirely.
 
 <!-- author-notes -->
 Valdrossi and Gattorini are mentions only here; their pages are carried inside kokotintin.md and mpehi.md respectively. Do not author standalone pages for them.
 
-The silver-to-iron cross-rate dependency on the Royal Adrak Bank is carried in prose only (Mark section) — no economy kind fits a monetary peg, and the body is emphatic that no goods trade crosses ("no Adron coin ever crosses a Free Isles table"), so tradesWith would be false.
+The silver-to-iron cross-rate dependency on the Royal Adrak Bank is carried in prose only (Mark section). No economy kind fits a monetary peg, and quoting Adron rates does not establish a goods trade with Adron.
+
+Location: this page used to call the Isles a "western Upoceax archipelago". The pins put them east of the mainland (Isles at x 204, Sequestria at 184, the northeastern Sunshine Coast at 167), and sandreach.md and sequestria-siquestrya.md agree. "Western approach" is still right for Awobiso, which faces the mainland.
+
+The Massacre Hills battle was "ancient" here; the-massacre-hills.md dates it three centuries ago. The Spire was "somewhere in the archipelago" in the location list; spire-of-ascension.md puts it in Sunshine Meadows.
+
+The painted map puts the Scaley Sea south of the Free Isles, not west. The Massacre Hills records fifteen thousand deaths without saying the whole army died. The Blood Pact has no way to fill a vacant seat; neither account requires the patrón to fight in person. Xabraedia describes when the Velathi follow the pact. The details of the inquiry and the effects of the gift come from Spire of Ascension and Bathemiel respectively.

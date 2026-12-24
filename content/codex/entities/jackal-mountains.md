@@ -2,7 +2,7 @@
 id: "2040"
 name: "Jackal Mountains"
 entityType: wilderness
-blurb: "The Jackal Mountains form the central spine of the Dalizi Highlands, a vast wall of stone that separates the eastern ranges from the western approaches…"
+blurb: "The central range of the Dalizi Highlands, about one hundred miles of granite peaks with no passes. Packs of dire jackals hunt its lower slopes, and its interior has never been mapped."
 coordinates: [378, 499]
 zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L5223"]
@@ -14,63 +14,70 @@ review:
   action: keep
   notes: "Central spine of Dalizi Highlands; [378,499] central, matches map. Coherent."
 ---
-The Jackal Mountains form the central spine of the Dalizi Highlands, a vast wall of stone that separates the eastern ranges from the western approaches to the Dalizi Confederation. Named for the packs of dire jackals that hunt the lower slopes, the mountains are the largest single range in the highlands and the primary reason no roads cross from east to west.
+The Jackal Mountains are the central spine of the Dalizi Highlands, lying between the eastern ranges and the western approaches to the Dalizi Confederation. They are named for the packs of dire jackals that hunt the lower slopes. No road crosses the highlands from east to west, and these mountains are the main reason.
 
-#### Geography
+### Geography
 
-The Jackal Mountains stretch roughly one hundred miles from the Foggy Mountains in the east to the Titan Stairs in the west, with an average width of thirty miles. The range runs roughly east-west, forming an almost continuous barrier of peaks exceeding 10,000 feet. The highest summit, unnamed on any map, reaches approximately 14,000 feet.
+The range runs roughly east to west for about one hundred miles, from the Foggy Mountains to the Titan Stairs, and averages thirty miles in width. Its peaks form an almost continuous barrier more than 10,000 feet high. The tallest summit reaches approximately 14,000 feet and has no name on any map.
 
-The mountains are young by geological standards, their peaks still sharp and unweathered. The slopes are steep and unstable, prone to rockfall in summer and avalanche in winter. Snow covers the upper elevations year-round; glaciers occupy the highest cirques. The rock is primarily granite, dark gray and iron-hard.
+The mountains are young, and their peaks are still sharp. Most of the rock is hard, dark gray granite. The slopes are steep and unstable, with rockfalls in summer and avalanches in winter. Snow covers the upper elevations all year, and glaciers fill the highest cirques.
 
-The range has no passes. Travelers who need to cross the Dalizi Highlands must go around the Jackal Mountains, either through the Marrow Valley to the east or through the Chull Lands and Titan Stairs to the west. Both routes add days to any journey; both are dangerous for their own reasons.
+The range has no passes, so travelers have to go around it. The eastern route follows the Marrow Valley, and the western route goes through the Chull Lands and the Titan Stairs. Either one adds days to a journey. The Marrow Valley is prone to rockfall, and the Chull Lands are infested with chulls, aggressive crustaceans the size of large dogs.
 
-#### The Dire Jackals
+### The dire jackals
 
-The mountains' namesake inhabitants are significantly larger than common jackals—adults stand three feet at the shoulder and can weigh over a hundred pounds. They hunt in coordinated packs of ten to twenty individuals, using tactics that suggest unsettling intelligence.
+An adult dire jackal stands three feet at the shoulder and can weigh over a hundred pounds, far more than a common jackal. The packs number ten to twenty and hunt with unsettling intelligence. They have learned to ambush travelers at narrow points along the game trails, where some of the pack cuts off the retreat while the rest close in.
 
-Dire jackals prey primarily on the mountain goats and deer that graze the lower slopes, but they're opportunistic. They'll take livestock, pack animals, or humans if the opportunity presents itself. They've learned to ambush travelers at narrow points along game trails, cutting off retreat while the pack closes in.
+Their usual prey is the mountain goats and deer that graze the lower slopes. They will also take livestock, pack animals, or people when they get the chance.
 
-The jackals are most active at dawn and dusk, their yipping calls echoing through the valleys. Experienced travelers know to be inside shelter by dusk and to wait until full light before moving. The space between is jackal time.
+The jackals are most active at dawn and dusk, when their yipping carries through the valleys. Experienced travelers are inside shelter by dusk and don't set out again until full light.
 
-#### Interior Terrain
+### The interior
 
-Few have penetrated deep into the Jackal Mountains, and those who have describe a landscape of vertical rock and hidden valleys. The range is riddled with box canyons that lead nowhere, cliffs that appear climbable until halfway up, and slopes that look gentle from a distance but prove impassable up close.
+Few people have gone deep into the range. Those who have describe sheer rock and hidden valleys, with many box canyons that dead-end. Some cliffs look climbable until a climber is halfway up, and slopes that seem gentle from a distance turn out to be impassable up close.
 
-Water is scarce on the surface but abundant underground. Springs emerge from the rock at scattered points, their locations known only to those who've explored extensively. The vegetation is alpine meadow in the lower valleys, bare rock and ice above.
+There is little water on the surface but plenty underground. It comes out of the rock at scattered springs, and only people who have explored the range extensively know where they are. Alpine meadow grows in the lower valleys. Above that there is only bare rock and ice.
 
-##### The Hills of False Rubies
+#### The Hills of False Rubies
 
-At the western edge of the Jackal Mountains, a cluster of red-tinted hills has attracted and disappointed treasure hunters for generations. The hills are rich in red crystals that look remarkably like rubies—until examination reveals them as worthless quartz colored by iron impurities.
+A cluster of red-tinted hills stands at the western edge of the range. They are full of red crystals that look remarkably like rubies, and treasure hunters have been coming for them for generations. The crystals are quartz, colored by iron impurities, and they are worthless.
 
-#### The Central Mystery
+### The unmapped heart
 
-The heart of the Jackal Mountains has never been mapped. The few expeditions that pushed past the outer slopes and the jackal packs reported finding strange features: carved stone that predates any known civilization, cave mouths that exhale warm air, valleys where the snow melts despite the altitude.
+The center of the Jackal Mountains has never been mapped. A few expeditions have made it past the jackal packs and the outer slopes. They reported carved stone older than any known civilization, cave mouths that breathe out warm air, and high valleys where the snow melts despite the altitude.
 
-One expedition—the Muyinba Survey of 3,287 SD—claimed to have found a city built into the mountainside, its windows glowing with light despite apparent abandonment. The expedition returned with three survivors out of twelve, none of whom could lead anyone back to what they'd seen. Subsequent expeditions found nothing.
+The Muyinba Survey of 3,287 SD claimed to have found a city built into a mountainside. It appeared to be abandoned, yet its windows were glowing. Twelve people went on that expedition and three came back, and none of the three could lead anyone to the city again. Later expeditions found nothing.
 
-The Dalizi don't explore the Jackal Mountains. They go around them, and they encourage others to do the same.
+The Dalizi do not explore the Jackal Mountains. They go around, and they encourage others to do the same.
 
-##### The Truth (GM Information)
+### The city of Vetharak
 
-The glowing city is real. It's called Vetharak, and it was built by the same civilization that constructed the ruins throughout the Dalizi Highlands—a pre-human culture that understood the titan sleeping beneath the Thundering Mountains and built their society around managing its dreams.
+This section is for the GM. The glowing city is real, and its name is Vetharak. It was built by the pre-human civilization whose ruins stand throughout the Dalizi Highlands. These people knew that a titan sleeps beneath the Thundering Mountains, and they built their society around managing its dreams.
 
-Vetharak still functions because it's powered by the titan's dream-energy, channeled through leyline conduits that the builders installed. The city maintains itself: lights glow, doors open and close, mechanisms operate. But no living inhabitants remain. The original population either died, fled, or transformed into something else when their civilization collapsed.
+Vetharak still runs on the titan's dream-energy, which reaches it through leyline conduits the builders installed. The city maintains itself. Its lights glow, its doors open and close, and its mechanisms operate, but none of its people are still living there. The machinery has been venting heat for millennia, which is why the explorers found warm caves and valleys without snow.
 
-**What happened to them (choose one or combine):**
-- **The Hollow Ones**: The inhabitants didn't die—they became the city. Their consciousness merged with Vetharak's systems during a magical catastrophe, and they now exist as the city's animating intelligence. They're not hostile, but they're no longer human in any meaningful sense. The city "remembers" visitors and may try to absorb them into itself.
-- **The Ascended**: The inhabitants achieved a form of transcendence, shedding physical form to exist as pure thought within the titan's dream. They're still there, in a sense, but they've forgotten how to interact with material beings.
-- **The Fled**: The inhabitants saw what was coming—some catastrophe, some prophecy—and abandoned Vetharak before it arrived. The city runs on automatic, waiting for masters who will never return. The catastrophe they fled may still be pending.
+The city is hard to find twice because it lies partly within the titan's dream-space, and its location shifts with the titan's sleeping thoughts. A party that wants to reach it reliably has to learn the patterns of those dreams or enter the dream directly.
 
-**Why can't anyone find it twice?** The city exists partially within the titan's dream-space. Its location shifts based on the titan's sleeping thoughts. To find Vetharak reliably, one would need to understand the titan's dream-patterns—or enter the dream directly.
+### What happened to the builders
 
-The warm cave mouths and snowless valleys are side effects of Vetharak's power systems, venting heat from processes that have run continuously for millennia.
+When the Vetharak civilization collapsed, the people of the city may have died, fled, or survived in another form. The GM can use any of the following explanations or combine them.
 
-#### Related Locations
+#### The Hollow Ones
 
-- Thundering Mountains — North, the continuation of the highland wall
-- Rattlespit Hills — Northern transitional terrain
-- Hills of False Rubies — Western edge, site of the disappointing crystals
-- Troyan Mountains — South, separated by the Chalaari River valley
-- Marrow Valley — East, route to the Foggy Mountains
-- Chull Lands — West, the lowland between ranges
-- Titan Stairs — Northwest, the western highland approach
+A magical catastrophe merged the minds of the inhabitants with the city's systems, and together they are now the intelligence that runs Vetharak. They mean visitors no harm, though little is left in them of the people they were. The city remembers its visitors and may try to absorb them.
+
+#### The Ascended
+
+The inhabitants shed their bodies and now exist as pure thought within the titan's dream. They have forgotten how to interact with material beings.
+
+#### The Fled
+
+The inhabitants learned that a catastrophe was coming, perhaps from a prophecy, and abandoned Vetharak before it arrived. The city has run by itself ever since, and its builders will never return. The catastrophe they fled may still be on its way.
+
+### Surrounding country
+
+The Rattlespit Hills lie between the Jackal peaks and the Thundering Mountains to the north. To the south, deep valleys separate the Jackals from the Troyan Mountains. The Chalaari River flows south past the western end of the Troyans. To the east, the Marrow Valley leads to the Foggy Mountains. The Chull Lands are the low ground to the west, and the Titan Stairs, the western approach to the highlands, lie to the northwest.
+
+<!-- author-notes -->
+- This page used to call the Jackal Mountains the largest single range in the highlands. The claim was cut because thundering-mountains.md gives that range over one hundred and fifty miles of length and thirty to forty miles of width, against one hundred by thirty here.
+- The Chalaari was named as the valley separating the Jackals and Troyans. The painted river flows south from near the Hills of False Rubies, west of the Troyans. The valleys between them are unnamed in troyan-mountains.md.

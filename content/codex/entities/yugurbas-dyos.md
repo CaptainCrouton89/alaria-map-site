@@ -2,7 +2,7 @@
 id: "1206"
 name: "Yugurbas Dyos"
 entityType: wilderness
-blurb: "The bloody ground between Hedroscobb and Glivornax—a transitional marsh where the southern Wildwood gives way to the Tolkarsus watershed."
+blurb: "A contested marsh between Hedroscobb and Glivornax, where the southern Wildwood gives way to the Tolkarsus watershed and the two orc states fight over the algae each summer."
 coordinates: [126, 161]
 zoomLevel: 4
 tags: ["geography", "swamp", "contested"]
@@ -10,77 +10,62 @@ sources: ["all_sections_formatted/Clueanda.md#L5406"]
 relations:
   - { rel: spatial, kind: within, target: "1022" }
 ---
-The bloody ground between Hedroscobb and Glivornax—a transitional marsh where the southern Wildwood gives way to the Tolkarsus watershed. The Hedroscobbi call it the Algae Fields. The Glivornaxi call it Sacred Waters. Both call it theirs, and both have been dying over it for a century.
+Yugurbas Dyos is a marsh on the border between Hedroscobb and Glivornax, where the southern Wildwood gives way to the Tolkarsus watershed. The Hedroscobbi call it the Algae Fields. The Glivornaxi call it Sacred Waters. Both claim it, and they have been killing each other over it for more than a century in what is called the War of the Marshes.
 
-#### Geography
+### Geography
 
-Yugurbas Dyos occupies roughly fifty miles of borderland between the two orc states. It's not quite swamp, not quite forest—a soggy transitional zone where streams from the higher ground spread into marshes, meadows flood seasonally, and thick beds of the distinctive blue-green algae that the Hedroscobbi prize grow in the still waters.
+The marsh covers roughly fifty miles of borderland. Streams from the higher ground spread out here into bogs and meadows that flood with the seasons, and thick beds of blue-green algae grow wherever the water is still.
 
-**The Algae Beds:** The real prize. These shallow pools and slow streams host the specific algae species that, when properly treated and combined with iron, creates the Hedroscobbi's signature corrosive armor. The algae grows elsewhere in the Tolkarsus watershed, but nowhere as abundantly as here.
+In the shallow pools and slow streams of the Algae Beds, the Hedroscobbi harvest one species of blue-green algae. Their smiths treat it and mix it with iron to make their corrosive armor. The same algae grows elsewhere in the Tolkarsus watershed, but nowhere as abundantly as here.
 
-**The Wet Meadows:** Seasonal flooding creates grasslands that are sometimes passable, sometimes waist-deep in water. Armies have bogged down here; raiders have vanished without trace. Knowing when and where to move is everything.
+Between the beds lie the Wet Meadows. Travelers can cross this grassland in some seasons and find it waist-deep in water in others. Armies have bogged down here, and raiding parties have vanished without a trace.
 
-**The Drowned Forest:** Ancient trees killed by rising water levels stand skeletal and gray throughout the region. They provide cover, landmarks, and firewood—but they also create a haunting, maze-like terrain where it's easy to get lost.
+Dead trees stand all through the region, gray and bare, killed long ago when the water rose. Travelers take cover in the Drowned Forest and gather firewood there. They use the trees as landmarks, though the forest is a maze and people get lost in it easily.
 
-#### Why It Matters
+### Why the two states fight
 
-The War of the Marshes has been fought over Yugurbas Dyos for over a century. The stakes:
+Hedroscobb cannot make its armor without the algae, and without the armor it would be a large orc state that its neighbors could beat. The forges need a constant supply, and the richest beds are here.
 
-**For Hedroscobb:** The algae is essential. Without it, they can't produce their armor. Without their armor, they're just another orc state—large, but not unstoppable. The forges need a constant supply, and Yugurbas Dyos has the richest beds outside Glivornax proper.
+The Glivornaxi see themselves as guardians of the entire Tolkarsus watershed. The waters of Yugurbas Dyos feed the rest of it, so damage here is carried downstream. Letting Hedroscobb strip the beds bare would betray the duty their state is built on.
 
-**For Glivornax:** The Glivornaxi see themselves as guardians of the entire Tolkarsus watershed. Yugurbas Dyos is part of that system—its waters feed into the greater network, and what happens here affects everything downstream. Beyond that, allowing Hedroscobb to strip-mine the algae would be a betrayal of everything they stand for.
+Other powers are content to see the war go on, because it keeps both states too busy to expand. Tarn benefits, and Vogenfeld benefits more. If either side won decisively, the balance of power in the Wildwood would shift with it.
 
-**For Everyone Else:** The war keeps both states focused on each other instead of expanding. Tarn appreciates this. Vogenfeld appreciates this more. If either side won decisively, the balance of power in the Wildwood would shift dramatically.
+### The fighting year
 
-#### The Seasonal Conflict
+The fighting follows the annual algae bloom. In summer the water recedes and exposes the beds, and Hedroscobb sends in armed harvesting parties called Gatherers, who cut as much as they can before the Glivornaxi respond. Glivornaxi patrols hunt them through the marsh, and people die on both sides. Every year the Hedroscobbi carry some of the algae home, and every year the Glivornaxi stop them from taking the rest.
 
-Fighting in Yugurbas Dyos follows the algae bloom cycle:
+In spring and fall both sides keep patrols in the marsh. Skirmishes are frequent, but the ground is too dangerous for either state to commit a large force. In winter the floods make the marsh impassable. The fighting stops, and both sides prepare for the next harvest.
 
-**Dry Season (Summer):** The marshes recede, the algae beds are exposed, and this is when the Hedroscobbi send their Gatherer expeditions. Armed parties move in to harvest as much algae as they can before the Glivornaxi respond.
+### Crossing the marsh
 
-**Patrol Season (Spring/Fall):** Both sides maintain patrols. Skirmishes are common. Small parties clash, retreat, and clash again. Neither side commits fully because the terrain is too dangerous for major operations.
+The water level changes constantly, and the solid paths are hard to see. Travelers steer by the drowned trees, most of which look alike. Even travelers who know the paths should expect to get wet and cold. It is easy to lose the way.
 
-**Flood Season (Winter):** The marshes become impassable. Fighting stops. Both sides regroup and prepare for the next year's harvest.
+The Glivornaxi have mapped the paths and memorized how the water moves, and they train to fight in waist-deep muck. On this ground they are nearly unbeatable. The Gatherers make up for it with speed. They wear lighter armor than other Hedroscobbi troops, strike at specific beds, and try to be gone before a patrol arrives.
 
-**The Harvest War:** Every summer, the same pattern repeats. Hedroscobbi Gatherers enter the marshes. Glivornaxi patrols intercept them. People die. The Hedroscobbi take what algae they can; the Glivornaxi prevent what harvesting they can. Neither side ever wins completely.
+### Landmarks
 
-#### The Terrain
+The Stone Markers are ancient boundary stones, worn and covered in moss. They are older than the war, and no one remembers who placed them. Each side claims they mark the true border in its favor.
 
-Moving through Yugurbas Dyos requires:
-- Knowledge of the water levels (which change constantly)
-- Understanding of the solid paths (which aren't always obvious)
-- Ability to navigate by the drowned trees (which all look similar)
-- Acceptance that you will get wet, cold, and lost
+The Bleeding Pool is a large algae bed that turns red in certain seasons. The Glivornaxi hold it sacred and say the water remembers those who died defending it. The Hedroscobbi say the red is a different species of algae, useless for smithing.
 
-**The Glivornaxi Advantage:** They know this terrain. They've mapped the paths, memorized the water patterns, and trained to fight in waist-deep muck. On their ground, they're nearly unbeatable.
+The Ghost Village is the ruin of a settlement from before the war. Both sides claim it was originally theirs. It is too dangerous to live in now, and it stands empty.
 
-**The Hedroscobbi Adaptation:** The Gatherers are lighter-armored than regular Hedroscobbi forces—they have to be. They move fast, hit specific algae beds, and try to extract before the patrols arrive. It's more like raiding than conventional warfare.
+The Watcher Trees are several massive drowned oaks used as observation posts. Whoever holds them can see movement across miles of marsh, and they change hands constantly.
 
-#### Notable Features
+### What a party can find here
 
-**The Stone Markers:** Ancient boundary stones from before the current conflict, placed by someone—no one remembers who. Both sides claim they mark the "true" border in their favor. The stones are worn, weathered, and covered in moss.
+Algae samples are worth a fortune to the right buyer, and Hedroscobb itself will pay for them. Decades of fighting have left weapons, armor and supplies in the mud. The boundary stones could show who drew the first border here, if someone worked out who placed them.
 
-**The Bleeding Pool:** A large algae bed that turns red during certain seasons. The Glivornaxi say this is sacred—the waters remember those who died defending them. The Hedroscobbi say it's just a different algae species that happens to be useless for smithing.
+The marsh is also a way between Hedroscobb and Glivornax territory for anyone willing to risk it. In theory it could be neutral ground for negotiations.
 
-**The Ghost Village:** Ruins of a settlement that existed before the war. Both sides claim it was theirs originally. No one lives there now—it's too dangerous.
+### Adventure hooks
 
-**The Watcher Trees:** Several massive drowned oaks that serve as observation posts. Whoever holds them can see movement across miles of marsh. Control shifts constantly.
+- Guide a Hedroscobbi Gatherer expedition through the Glivornaxi patrols.
+- Help Glivornaxi defenders stop an unusually large Hedroscobbi incursion.
+- Find out why the algae yields are declining, and whether someone is poisoning the beds.
+- Find and recover the body of a diplomat who disappeared in the marsh.
+- Discover what the ancient boundary stones mean.
+- Broker a ceasefire. It is probably impossible, but someone is paying the party to try.
 
-#### What Players Might Find
-
-Yugurbas Dyos is dangerous but offers opportunities:
-
-- **Algae samples** worth a fortune to the right buyers (or to Hedroscobb directly)
-- **Lost equipment** from decades of fighting—weapons, armor, supplies
-- **The truth** about the ancient boundary stones and who placed them
-- **Neutral ground** where negotiations might happen (theoretically)
-- **Passage** between Hedroscobb and Glivornax territory (if you're willing to risk it)
-
-#### Adventure Hooks
-
-- Guide a Hedroscobbi Gatherer expedition through Glivornaxi patrols
-- Help Glivornaxi defenders stop an unusually large Hedroscobbi incursion
-- Investigate why the algae yields are declining—is someone poisoning the beds?
-- Find and recover the body of a diplomat who disappeared in the marshes
-- Discover what the ancient stone markers actually mean
-- Broker a ceasefire (probably impossible, but someone's paying you to try)
+<!-- author-notes -->
+- The page used to say both that the algae grows nowhere as abundantly as here and that these are the richest beds "outside Glivornax proper." The second phrase was cut, because `wildwood.md` also puts the richest beds in Yugurbas Dyos.

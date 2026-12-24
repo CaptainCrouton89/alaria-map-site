@@ -2,7 +2,7 @@
 id: "2326"
 name: "Shasalassere Mountains"
 entityType: wilderness
-blurb: "A sprawling mountain range south of The Screech and the Gaplands, forming the backbone of this section of the Dragon's Spine before the land breaks…"
+blurb: "A high, cold mountain range south of The Screech and the Gaplands. Blind, predatory mermaids live in the lakes beneath it."
 coordinates: [446, 570]
 zoomLevel: 4
 tags: ["mountains", "geography", "mermaids", "danger"]
@@ -10,76 +10,74 @@ sources: ["all_sections_formatted/Aboyinzu.md#L7896"]
 relations:
   - { rel: spatial, kind: within, target: "2201" }
 ---
-A sprawling mountain range south of The Screech and the Gaplands, forming the backbone of this section of the Dragon's Spine before the land breaks apart into the Shrapnel Strait. The Shasalassere Mountains are forbidding by any standard—high, cold, and perpetually wrapped in mist—but their true horror lies below the surface. The mountains are riddled with subterranean lakes, and the lakes are home to something that should not exist this far from the sea.
+The Shasalassere Mountains are a sprawling range south of The Screech and the Gaplands. They form the backbone of this stretch of the Dragon's Spine, on the south coast far east of the Shrapnel Strait. The range is high, cold, and almost always wrapped in mist, but the worst danger is underground. The rock is riddled with subterranean lakes, and mermaids live in them.
 
-#### The Shasalassere Mermaids
+### The Shasalassere mermaids
 
-Sometime in the distant past—centuries ago at minimum, possibly millennia—mermaids traveled up the rivers that drain the Shasalassere slopes and found their way into the underground lake system that honeycomb the range. There they remain: colonies of pale, eyeless creatures that have adapted to absolute darkness and perpetual cold, feeding on the blind fish that share their waters and, when opportunity presents, on anything warm-blooded foolish enough to approach their lakes.
+Centuries ago at least, and possibly millennia ago, mermaids traveled up the rivers that drain the Shasalassere slopes and found their way into the lakes beneath the range. Their colonies are still there, in total darkness and constant cold. They feed on the blind fish that share their waters, and on any warm-blooded creature that comes too close to a lake.
 
-The Shasalassere mermaids bear little resemblance to the sea-dwelling merfolk of other regions. Generations in darkness have left them completely unpigmented—white skin, white hair, milky eyes that no longer function. They navigate by sound and vibration, detecting prey through the water with precision that makes sight unnecessary. Their teeth have grown sharper, their fingers have developed webbing and claws, and their behavior has lost whatever social complexity merfolk normally possess.
+They look little like the merfolk of the sea. Their skin and hair are white, and their milky eyes do not work. They find prey by sound and by vibrations in the water, precisely enough that they have no need of sight. They have sharper teeth than sea merfolk, webbed and clawed fingers, and none of the social life merfolk normally have.
 
-They are not intelligent in any way travelers can negotiate with. They don't speak, don't make tools, don't seem to communicate beyond simple hunting coordination. They emerge from the water with terrifying speed, drag prey under, and tear it apart. Groups that lose members to the mermaids rarely recover bodies.
+Travelers cannot negotiate with them. The mermaids don't speak or make tools, and they don't seem to communicate beyond simple coordination while hunting. They burst out of the water, drag their prey under, and tear it apart. Groups that lose members to them rarely recover the bodies.
 
-The mermaids' range has expanded over time. They've colonized every connected lake system in the Shasalassere, and their underground waterways extend north into the foothills of The Screech and west toward the Pinnacles of Rosensaw. Any body of water with underground connections might contain them. Any river flowing from these mountains might carry them.
+Their range has grown over time. They have colonized every connected lake system in the Shasalassere, and their underground waterways extend north into the foothills of The Screech and west toward the Pinnacles of Rosensaw. Any body of water with an underground connection might contain them, and so might any river that flows out of these mountains.
 
-#### Geography
+### Geography
 
-The Shasalassere Mountains rise to over ten thousand feet at their highest points—taller than The Screech to the north but less dramatic in profile. The slopes are steep but not vertical, covered in permanent snow at higher elevations and scrubby vegetation below the tree line. The rock is predominantly granite, weathered into rounded shapes that contrast with The Screech's sharp spires.
+The Shasalassere Mountains rise to over ten thousand feet at their highest points. They are taller than The Screech to the north, but less dramatic in profile. The slopes are steep but not vertical, with permanent snow at higher elevations and scrubby vegetation below the tree line. The rock is mostly granite, weathered into rounded shapes that contrast with The Screech's sharp spires.
 
-The mountains' most significant feature isn't visible from outside: a vast network of caves, tunnels, and underground lakes carved by water over millions of years. The system connects the Shasalassere range internally and links to underground waterways extending for hundreds of miles in multiple directions. This network made the mermaid colonization possible and makes containment impossible.
+Beneath the range is a vast network of caves, tunnels, and underground lakes, carved by water over millions of years. It runs through the whole of the Shasalassere and links to underground waterways that extend for hundreds of miles in several directions. The mermaids spread through this network, and it has too many ways out for anyone to contain them.
 
-Surface water is abundant—streams and rivers drain every slope, fed by snowmelt and rainfall. Most of these waterways connect to the underground system somewhere along their course. The Birintine River flows north through the Pinnacles to the Gaplands; the streams that feed the Murky Lakes drain east through The Screech; countless smaller watercourses eventually reach the sea.
+Streams and rivers drain every slope, fed by snowmelt and rainfall, and most of them connect to the underground system somewhere along their course. Some of the streams drain east through The Screech and feed the Murky Lakes. Countless smaller ones eventually reach the sea. The Birintine River is a separate system. It rises in the Pinnacles and flows north through the Gaplands, clear of the mermaids' caves.
 
-#### Avoiding the Mermaids
+### Avoiding the mermaids
 
-Travelers through the Shasalassere have developed rules for survival:
+Travelers through the Shasalassere have worked out rules for survival. The first is never to camp near water. The mermaids can leave it for short periods, long enough to snatch someone from the shore and drag them back, and any campsite within fifty feet of a lake, river, or stream is within their reach.
 
-**Never camp near water.** The mermaids can leave the water for short periods—long enough to snatch prey from the shore and drag it back. Any campsite within fifty feet of a lake, river, or stream is a campsite within mermaid range.
+The second is never to wade or swim, because the mermaids are faster in water than anything with legs. Travelers cross rivers by bridge, by boat, or by very careful rock-hopping. The third is never to drink directly from the source. Mermaids lurk in the shallows, waiting for animals or people to lower their heads. Travelers fill containers from a distance and drink away from the water's edge.
 
-**Never wade or swim.** The mermaids are faster in water than anything with legs. Fording rivers requires bridges, boats, or very careful rock-hopping. Swimming is suicide.
+There are two warning signs. A mermaid moving underwater leaves a V-shaped wake that doesn't match the current or the wind, and experienced travelers avoid any water that shows one. The mermaids also find their way by listening to the echoes of their clicks. The sound carries through water and sometimes through air. Anyone who hears clicking near water should move away immediately.
 
-**Never drink directly from the source.** Mermaids have been known to lurk in shallows, waiting for animals or people to lower their heads to drink. Fill containers from a distance; drink away from the water's edge.
+People who follow all of these rules are still sometimes taken. The mermaids are numerous, and they will wait a long time for a meal.
 
-**Watch for ripples.** Mermaids moving underwater create distinctive patterns—V-shaped wakes that don't match current or wind. Experienced travelers learn to read water surfaces and avoid any body of water showing suspicious movement.
+### The Shasalassere Way
 
-**Listen for clicking.** The mermaids echolocate using a distinctive clicking sound that carries through water and sometimes through air. Hearing clicks near water is a warning to move away immediately.
+People travel through the Shasalassere despite the danger because the mountains contain the most direct route between the Gaplands and the Shrapnel Strait region. Going around adds weeks to any journey.
 
-The rules help. They don't guarantee safety. The mermaids are patient, numerous, and hungry.
+The established path is called the Shasalassere Way. It is maintained by guides who have spent lifetimes learning which water sources are safe, or at least less dangerous, and which routes stay farthest from the mermaids. Crossing the mountains on the Way takes roughly eight days on foot. Guides charge substantial fees and refuse to guarantee anything.
 
-#### The Shasalassere Route
+The route enters the mountains from the north at Rosensaw Pass, which is too high and dry for the mermaids and so relatively safe. Halfway through is Whisper Lake, a surface lake that the guides claim has no underground connections. Travelers camp there, though no one sleeps easily.
 
-Despite the dangers, people travel through the Shasalassere. The mountains contain the most direct route between the Gaplands and the Shrapnel Strait region, and the alternative—going around—adds weeks to any journey.
+The Blind Mile is a stretch where the route has to follow a river valley. Guides insist on crossing it only in daylight and in groups, with someone watching the water at all times. The last stage is the Southern Descent, which takes travelers down toward the routes leading west to the Shrapnel Strait. These lower elevations are safer, because the water flows too fast for the mermaids to ambush anyone effectively.
 
-The **Shasalassere Way** is the established path, maintained by guides who've spent lifetimes learning which water sources are safe (or at least less dangerous) and which routes minimize exposure to mermaid territory. The journey takes roughly eight days on foot. Guides charge substantial fees and refuse to guarantee anything.
+### Other wildlife
 
-Key waypoints include:
+Mountain goats graze the higher slopes and have learned to avoid water that the mermaids have colonized. Water where goats drink is probably safe. Raptors hunt the lower slopes, where prey animals gather around the few safe water sources. The birds have no reason to fear the mermaids and sometimes nest above their lakes.
 
-**Rosensaw Pass**, where the route enters the mountains from the north. The pass itself is relatively safe—too high and dry for the mermaids.
+The blind cave fish of the underground lakes are the mermaids' main food. They have never been properly catalogued, because no one wants to study the lakes closely enough to do it.
 
-**Whisper Lake**, a surface lake halfway through the mountains that guides claim has no underground connections. Travelers camp here, though no one sleeps easily.
+Travelers tell stories of things that live in the deeper caves, things even the mermaids avoid. The guides don't go that deep, and they won't discuss it.
 
-**The Blind Mile**, a stretch where the route necessarily follows a river valley. Guides insist on traveling this section only during daylight, in groups, with constant water-watching.
+### Hooks
 
-**Southern Descent**, where the route drops toward the Shrapnel Strait approaches. The lower elevations are actually safer—the water here flows too fast for the mermaids to ambush effectively.
+#### The Source
 
-#### What Lives Here (Besides Mermaids)
+A scholar believes the Shasalassere mermaids spread from a single starting point, and that finding and destroying it might allow the underground lakes to be reclaimed. He wants to hire an expedition. Most people think he's insane.
 
-The Shasalassere aren't entirely devoid of normal life:
+#### The Safe Lake
 
-**Mountain goats** graze the higher slopes, having learned to avoid water sources that the mermaids have colonized. Their avoidance behavior serves as a useful indicator—where goats drink is probably safe.
+A prospector claims to have found a major underground lake completely free of mermaids, with mineral deposits that would be worth a fortune if they could be extracted. He needs help reaching it, protecting the operation, and getting the minerals out past the mermaids.
 
-**Raptors** hunt the lower slopes, taking advantage of prey animals concentrated near the few safe water sources. The birds have no reason to fear the mermaids and sometimes nest above mermaid lakes.
+#### The Mermaid Speaker
 
-**Blind cave fish** populate the underground lakes—the mermaids' primary food source. The fish have never been properly catalogued; no one wants to study the lakes closely enough to do so.
+A woman in the Gaplands claims she can communicate with the Shasalassere mermaids, and that the contact she has made might allow negotiation. The guides want to know if she's a fraud, a madwoman, or something more dangerous.
 
-**Rumors persist** of other things in the deeper caves—things the mermaids themselves avoid. The guides don't discuss this. They don't go that deep.
+#### The Winter Crossing
 
-#### Hooks
+During the coldest months some of the underground lakes freeze, which may trap or kill the mermaids. A merchant consortium wants to know if winter travel through the Shasalassere is safer, and they're willing to pay someone to find out firsthand.
 
-**The Source**: A scholar believes the Shasalassere mermaids must have come from somewhere—a specific starting point from which they spread. Finding and destroying this source might allow the underground lake system to be reclaimed. The scholar wants to hire an expedition. Most people think he's insane.
-
-**The Safe Lake**: A prospector claims to have found a major underground lake completely free of mermaids—and rich with mineral deposits that would be worth a fortune if they could be extracted. He needs help reaching it, protecting the operation, and getting the extracted minerals out past the mermaids.
-
-**The Mermaid Speaker**: A woman in the Gaplands claims she can communicate with the Shasalassere mermaids—that she's established some form of contact that might allow negotiation. The guides want to know if she's a fraud, a madwoman, or something more dangerous.
-
-**The Winter Crossing**: During the coldest months, some of the underground lakes freeze, potentially trapping or killing the mermaids. A merchant consortium wants to know if winter travel through the Shasalassere might be safer—and they're willing to pay for someone to find out firsthand.
+<!-- author-notes -->
+- The eight days on foot are the mountain crossing. `gaplands` describes Rosensaw Pass as leading to the Shasalassere and eventually to routes to Shrapnel Strait. The strait is far west of this stretch of coast (568.2 miles between pins 2326 and 2332), not where the range meets the sea.
+- The Birintine River used to be listed here among the rivers draining this range. `the-birintine-river` has it rising in the central Pinnacles and avoiding mermaid-colonized systems, and the map draws it that way, so this page now agrees.
+- The opening used to call the mermaids something that should not exist "this far from the sea". The map puts the range on the south coast, so the phrase was cut.
+- The mermaids' pallor, blindness, teeth and claws used to be explained as change over generations in the dark. Locked canon says species do not biologically drift, so the traits stay and the explanation was cut. What made them differ from sea merfolk is undecided.

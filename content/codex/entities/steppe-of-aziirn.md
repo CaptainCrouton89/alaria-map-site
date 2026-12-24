@@ -2,7 +2,7 @@
 id: "1141"
 name: "Steppe of Aziirn"
 entityType: wilderness
-blurb: "A vast expanse of dry grassland stretching east from the three eastern forests (Pystinwood, Milrar, and Telwood) toward the distant Kharvorn Mountains and the territories…"
+blurb: "A dry, windswept grassland several hundred miles across, stretching from the three eastern forests of the Westwilds to the Kharvorn Mountains."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1141/banner.webp
 coordinates: [173, 131]
 zoomLevel: 2
@@ -11,38 +11,42 @@ sources: ["all_sections_formatted/Clueanda.md#L4849"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-A vast expanse of dry grassland stretching east from the three eastern forests (Pystinwood, Milrar, and Telwood) toward the distant Kharvorn Mountains and the territories beyond. The steppe is named for Aziirn, a legendary figure—variously described as a giant, a hero, or a god—who is said to have walked these plains in ages past, his footsteps so heavy they flattened the land.
+The Steppe of Aziirn is a vast expanse of dry grassland stretching east from the three eastern forests (Pystinwood, Milrar, and Telwood) toward the distant Kharvorn Mountains and the territories beyond. The steppe takes its name from the legend of Aziirn, who walked these plains in ages past with footsteps so heavy they flattened the land. Depending on who tells the story, he was a giant, a hero, or a god.
 
-#### Geography
+### Geography
 
-The Steppe of Aziirn covers an enormous area—several hundred miles east to west and north to south—though its exact boundaries are disputed. For practical purposes, the steppe begins where the eastern forests end and continues until the terrain changes: mountains to the east, more fertile land to the south, frozen tundra to the north.
+The steppe runs several hundred miles east to west and about as far north to south. Its exact boundaries are disputed, but for practical purposes it begins where the eastern forests end and continues until the terrain changes. That means mountains to the east, more fertile land to the south, and frozen tundra to the north.
 
-**The West Edge**: Where the steppe meets the eastern forests. This transitional zone shifts with climate—the forests advance during wet periods, the steppe during dry ones. The boundary has moved miles in either direction within living memory.
+On the west edge, the line between forest and grass shifts with the climate. The forests advance during wet periods and the steppe advances during dry ones, and the boundary has moved miles in either direction within living memory.
 
-**The Grand Tolkarsus Valley**: The river cuts across the southern portion of the steppe, its valley a ribbon of green through otherwise endless grass. Most travel across the steppe follows the river.
+The Grand Tolkarsus cuts across the southern portion of the steppe. Its valley is a strip of green through the dry grass, and most travel across the steppe follows the river.
 
-**The Central Plains**: The heart of the steppe—flat, dry, and featureless. The grass grows waist-high in spring and dies to brown stubble by late summer. Navigation depends on sun position and stars; there are no landmarks.
+The central plains are flat and dry. The grass grows waist-high in spring and dies to brown stubble by late summer. There are no landmarks here, so travelers navigate by the sun and stars.
 
-**The Eastern Rise**: The steppe gradually gains elevation toward the east, eventually becoming the foothills of the Kharvorn range. This eastern portion receives slightly more rainfall, supporting scattered trees and richer grass.
+Toward the east the ground gradually rises until it becomes the foothills of the Kharvorn range. This eastern rise receives slightly more rain than the rest of the steppe, enough for scattered trees and richer grass.
 
-#### Climate
+### Climate
 
-The steppe is defined by its climate: hot summers, bitter winters, little rainfall, and constant wind. The soil is fertile enough, but the lack of water limits what can grow. Grasses dominate; trees survive only along watercourses.
+Summers on the steppe are hot, winters are bitter, and little rain falls in either. The soil is fertile enough, but the lack of water limits what can grow. Grass covers most of the ground, and outside the eastern rise trees survive only along watercourses.
 
-**The Wind**: The steppe is never still. Wind blows from the east in summer, from the north in winter, varying in intensity but never stopping. Travelers learn to turn their backs to it or go mad.
+The wind never stops. It blows from the east in summer and from the north in winter, and only its strength varies. Travelers learn to turn their backs to it or go mad.
 
-**Seasonal Extremes**: Summer temperatures can kill; winter temperatures can kill faster. The steppe offers no shelter—no forests, no hills, no caves. Survival depends on preparation.
+Summer heat can kill, and winter cold can kill faster. Across most of the steppe there are no forests, hills, or caves to shelter in, so travelers have to carry what they need to survive. The exception is Lev's Salvation, a granite tor on the eastern rise with caves and a year-round spring.
 
-#### Inhabitants
+### Inhabitants
 
-**Nomadic Herders**: The steppe's primary inhabitants are nomadic peoples who follow grazing animals—horses, cattle, sheep—across the grasslands according to seasonal patterns. These groups are diverse, speaking different languages and following different customs, but sharing an understanding of steppe survival.
+Most of the people who live on the steppe are nomadic herders. They follow their horses, cattle, and sheep across the grasslands from one seasonal pasture to the next. The groups speak different languages and keep different customs, but they all know how to survive here.
 
-**The Empty Quarter**: The central steppe is genuinely uninhabited for much of the year. Even the nomads avoid the deepest interior during the harsh seasons. Anyone encountered there is either lost, desperate, or extremely dangerous.
+The central steppe is called the Empty Quarter, and it is uninhabited for much of the year. Even the nomads avoid its deepest interior during the harsh seasons. Anyone encountered there is either lost, desperate, or extremely dangerous.
 
-**Border Communities**: Where the steppe meets other terrain—along rivers, at forest edges, in foothills—small settled communities survive. These serve as trade points between the nomads and the wider world.
+Small settled communities survive where the steppe meets other terrain: along rivers, at forest edges, and in the foothills. The nomads come to them to trade with the wider world.
 
-#### Why It Matters
+### Crossing the steppe
 
-The Steppe of Aziirn is primarily an obstacle. It separates the Westwilds from the Kharvorn region, the orc states from the eastern territories, the known from the unknown. Crossing it is possible but difficult; avoiding it is usually easier. The steppe's emptiness creates a buffer zone that has shaped politics for centuries—invasions bog down, trade routes detour, and populations stay separated.
+The steppe lies between the Westwilds and the Kharvorn region, and between the orc states and the territories to the east. Crossing it is possible but difficult, and going around is usually easier. Trade routes detour, invasions bog down in the grass, and the peoples on either side have had little contact. This has shaped the politics of the region for centuries.
 
-The Grand Tolkarsus provides the only practical route across the steppe's southern portion, making Tarn's control of the river strategically important far beyond the immediate region.
+The Grand Tolkarsus valley is the only practical route across the southern steppe. The orc state of Tarn controls a stretch of the middle river, which gives it influence far beyond its own borders.
+
+<!-- author-notes -->
+- Tarn controls a stretch of the middle Grand Tolkarsus, not the whole river. The Tarn page puts it at roughly 60 miles, and the Grand Tolkarsus page identifies the stretch in Plenjorn Swamp.
+- The restriction on trees away from watercourses now excludes the eastern rise, where this page describes scattered trees. The claim that the steppe offers no shelter now allows for the caves and year-round spring described in Lev's Salvation.

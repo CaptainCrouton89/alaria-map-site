@@ -2,7 +2,7 @@
 id: "2686"
 name: "Gyerekas"
 entityType: wilderness
-blurb: "The southern boundary of the Dunes of Kunagi, where the sand sea breaks against a range of low, strange hills that aren't hills at all."
+blurb: "A fossilized coral reef on the southern boundary of the Dunes of Kunagi, where the Husakas scorpion riders trade with outsiders under a truce."
 coordinates: [173, 283]
 zoomLevel: 4
 tags: ["hills", "geography"]
@@ -15,66 +15,60 @@ review:
   action: keep
   notes: "Gyerekas: fossilized-reef Bone Garden marking southern desert boundary. Specific geology + Husakas cultural framing. Map-consistent (173,283), on-theme."
 ---
-The southern boundary of the Dunes of Kunagi, where the sand sea breaks against a range of low, strange hills that aren't hills at all. Gyerekas is a fossilized reef—the remains of an ocean floor from an age when the desert was seafloor, now thrust up and exposed by geological forces older than human memory.
+Gyerekas is a fossilized reef on the southern boundary of the Dunes of Kunagi. From a distance it looks like a range of low, oddly shaped hills. The desert was once the floor of a shallow sea, and when the land rose, the reef rose with it. The Husakas, the scorpion riders who live in the sands to the north, call it the Bone Garden. It is their main meeting ground with outsiders, and clan feuds are suspended there.
 
-The Husakas call it the Bone Garden. They're not far wrong.
+### The ancient reef
 
-#### The Ancient Reef
+The sea covered this country millions of years ago. Coral grew across its floor, shellfish the size of wagons burrowed in the mud, and the warm, clear water was full of animals that left no descendants. When the sea retreated, their remains hardened into stone where they lay.
 
-Millions of years ago, a shallow sea covered what is now the Dunes of Kunagi. Coral grew in vast formations, shellfish the size of wagons burrowed in the muck, and creatures that left no descendants swam in warm, clear waters. When the sea retreated and the land rose, it left behind a graveyard frozen in stone.
+The hills are fossil coral heads, and some of them stand fifty feet above the sand. Wind has cut the pale gray-white rock into spires, arches, hollow domes and whorls that look as if they had grown that way. Dark mineral veins run through it. It rings hollow when struck.
 
-The "hills" of Gyerekas are fossilized coral heads, some rising fifty feet above the surrounding sand. Wind erosion has carved them into fantastic shapes—spires, arches, hollow domes, and whorled formations that look disturbingly organic. The rock is pale gray-white, veined with darker mineral deposits, and rings hollow when struck.
+Between the coral heads the old seabed lies bare, made of shell, bone and sediment pressed into rock. Giant ammonite spirals stick out of the ground beside ribcages as big as ship frames. Teeth the size of swords lie loose on the surface.
 
-Between the coral formations, the ancient seabed lies exposed: compressed layers of shell, bone, and sediment hardened into stone. Giant ammonite spirals jut from the ground. The ribcages of creatures with no modern name arc like the frames of sunken ships. Teeth the size of swords lie scattered like dropped coins.
+### What people come for
 
-#### Resources
+The ancient shells hold deposits of pure crystallized salt from the vanished sea. This fossil salt has a reputation for being purer than salt from any modern source and for keeping food longer. It sells at premium prices across the desert. The Husakas know which formations hold the best deposits and extract it carefully.
 
-The reef draws treasure seekers despite its dangers:
+They also sell memory dust, a powder ground from certain fossils. Desperate people pay fortunes for it because they believe it restores lost memories. The Husakas have tested the dust extensively on the Twice-Born, their name for people who have lost their pasts by drinking from the cursed streams. The dust has never restored a memory. The riders find the trade distasteful, but it pays well, and they never correct the buyers.
 
-**Fossil Salt** — The ancient shells contain deposits of pure, crystallized salt from the vanished sea. This salt commands premium prices in desert trade—it's said to be more pure than any modern source, and some claim it has preservative properties beyond ordinary salt. The Husakas extract it carefully, knowing the formations that yield the best deposits.
+Coral stone is strong and takes a fine polish, so wealthy patrons in distant cities want it for decorative work. Cutting it out is difficult and dangerous. A single wagonload can fund a caravan for years.
 
-**Memory Dust** — Certain fossils, when ground fine, produce a powder that desperate people believe can restore lost memories. It doesn't work—the Husakas have tested it extensively on their Twice-Born—but that doesn't stop outsiders from paying fortunes for it. The scorpion riders consider this trade distasteful but profitable. They never correct the buyers.
+Scholars and collectors pay extraordinary sums for well-preserved fossils, including whole ammonites and skeletons with the bones still in place. Unusual formations also fetch high prices. People have picked the reef over for generations, but the wind keeps stripping sand away and uncovering more.
 
-**Coral Stone** — The fossilized coral is surprisingly strong and takes a beautiful polish. Wealthy patrons in distant cities prize Gyerekas coral for decorative work. Extracting it is difficult and dangerous, but a single wagon-load can fund a caravan for years.
+### The Bone Gardens
 
-**Intact Specimens** — Scholars and collectors pay extraordinary sums for well-preserved fossils: complete ammonites, articulated skeletons, unusual formations. The reef has been picked over for generations, but new specimens still emerge as wind strips away covering sand.
+The central region of the reef is called the Bone Gardens. The fossil beds are densest and most exposed here. Stone ribs and spiral shells, bleached white by the sun, stand as thick as a forest for miles.
 
-#### The Bone Gardens
+It is easy to get lost here. The fossils form natural mazes and block the view in every direction. Echoes come back from the wrong side, and the wind moans through the hollow coral. The scorpion riders train here, on the reasoning that a rider who can find a way through the Gardens can find a way through anything.
 
-The central region of Gyerekas, where the fossil beds are densest and most exposed. Here, the ancient seabed creates a landscape like nothing else in Alaria—a forest of stone ribs and spiral shells, bleached white by countless suns, stretching for miles.
+At the center is the Leviathan's Rest, the nearly complete skeleton of an enormous animal that no one has identified. The skull alone is thirty feet long and full of curved teeth the size of swords. The spine runs back two hundred feet before it disappears into a dune. The Husakas leave offerings at its base and will not camp within sight of it.
 
-Walking through the Bone Gardens is disorienting. The formations create natural mazes, block sightlines, and play tricks with sound. Echoes bounce unpredictably. Winds moan through hollow coral like breath through a skull. The scorpion riders use it for training: if you can navigate the Gardens, you can navigate anywhere.
+### The coral caves
 
-At the Gardens' heart lies the **Leviathan's Rest**—the nearly complete skeleton of something enormous. The skull alone is thirty feet long, filled with teeth like curved swords. The spine stretches back two hundred feet before disappearing into a dune. No one knows what it was. The Husakas leave offerings at its base and do not camp within sight of it.
+Many of the coral heads are hollow, and people have sheltered in them for generations. The caves are cool by day, warm enough at night, and out of the wind and sand.
 
-#### The Coral Caves
+Several have chambers large enough for dozens of people, and the Husakas clans hold moots in them. Only the Gathering Stones, in central Husakas, matter more as neutral meeting ground. The largest chamber is the Chamber of Echoes, where words spoken at one end can be heard clearly at the other, a hundred feet away.
 
-The hollow coral formations create natural shelters throughout Gyerekas—cool in the day's heat, warm enough at night, protected from wind and sand. These caves have been used for generations:
+Hermits live in the smaller caves, some of them for decades. They include outcasts, mystics, people in mourning and people who have gone mad. The Husakas respect their privacy but check on them from time to time.
 
-**Clan Moots** — Several large coral formations contain chambers big enough for dozens of people. The Husakas clans use these as neutral meeting grounds, second only to the Gathering Stones in importance. The largest is the **Chamber of Echoes**, where words spoken at one end can be heard clearly at the other, a hundred feet away.
+#### The deep warrens
 
-**Hermit Dens** — Smaller caves throughout the reef house those who've chosen solitude: outcasts, mystics, the grieving, and the mad. The Husakas respect their privacy but check on them periodically. Some hermits have lived in the reef for decades.
+Below the surface caves, tunnels follow old water channels down through the reef rock. Most are tight squeezes, though some open into larger chambers. No one has explored the deepest of them, because the way is hard to find and because something lives there.
 
-**The Deep Warrens** — Below the surface caves, a network of passages extends into darkness. These natural tunnels follow ancient water channels through the reef rock. Most are tight squeezes, but some open into larger chambers. What lies in the deepest warrens is unknown—exploration has been limited by the difficulty of navigation and the things that occasionally emerge from below. Pallid, eyeless creatures adapted to utter darkness. The Husakas seal known entrances when they can.
+The creatures in the deep warrens are known as the Dwellers Below. They are pale, eyeless and adapted to complete darkness. The riders have caught glimpses of them backing away from torchlight and heard them scratching behind sealed entrances. A few emerge from the warrens from time to time, though never in force. People who go too deep do not always return. The Husakas know which passages to avoid and block the entrances with stone when they can.
 
-#### Dangers
+### Dangers on the surface
 
-**Collapse** — The coral formations are ancient and weathered. Hollow chambers can give way without warning, dropping climbers into the rubble or sealing cave entrances. The reef shifts constantly, grain by grain, and structures that stood for millennia can fall in an instant.
+The old, weathered reef shifts constantly, grain by grain. Hollow chambers can give way without warning. A collapse can drop a climber into the rubble or seal a cave with people inside. Formations that have stood for millennia can fall in an instant.
 
-**The Dwellers Below** — Something lives in the deepest warrens. The Husakas don't know what—glimpses only, pale shapes retreating from torchlight, scratching sounds from sealed tunnels. They've learned which passages to avoid, which cave entrances to block with stone. Whatever dwells below has never emerged in force, but those who venture too deep don't always return.
+Fine sand fills the gaps between the coral heads. When the temperature shifts it can behave like quicksand, and it is most unstable at dawn and dusk. Experienced travelers test their footing at those hours.
 
-**Sand Traps** — The spaces between coral formations fill with fine sand that can behave like quicksand during temperature shifts. Experienced travelers know to test their footing, especially at dawn and dusk when the sand is most unstable.
+The reef runs roughly forty miles from east to west. Its formations look alike, the moving sand changes the landmarks, and few routes run straight for long. Travelers without a guide can wander for days within a few miles of safety.
 
-**Getting Lost** — The reef extends for roughly forty miles east to west, and navigation is treacherous. The formations all look similar, landmarks shift as sand moves, and the maze-like structure defeats simple direction-finding. Without a guide, travelers can wander for days within a few miles of safety.
+### Trade and truce
 
-#### Encountering Gyerekas
+Caravans heading south toward the jungles or north into the deep desert often stop at Gyerekas to trade, hire guides or rest in the shade of the caves. The scorpion riders keep several semi-permanent camps along the northern edge, where the sand gives way to fossil stone.
 
-The reef serves as the primary meeting ground between the Husakas and outsiders. Caravans heading south toward the jungles, or north into the deep desert, often pause at Gyerekas to trade, hire guides, or simply rest in the coral caves' shade.
+The camps sell fossil salt, coral stone and memory dust. They also hire out guides, who are expensive but essential for crossing the reef. The riders tell travelers what conditions are like in Husakas itself, and which caves and formations to stay out of.
 
-The scorpion riders maintain semi-permanent camps at several points along the reef's northern edge, where the sand gives way to fossil stone. These camps offer:
-- Guides through the reef (expensive but essential)
-- Trade in fossil salt, coral stone, and "memory dust"
-- Information about conditions in Husakas proper
-- Warnings about which caves and formations to avoid
-
-The reef is considered neutral territory—clan feuds are suspended within Gyerekas, and violence against traders or travelers is punished severely. This makes it the safest place in the region to encounter the scorpion riders, if safety is a relative term.
+The whole reef is neutral territory. Clans at feud put the quarrel aside while they are inside it, and anyone who attacks a trader or traveler is punished severely. For outsiders, it is the safest place in the region to meet the scorpion riders.

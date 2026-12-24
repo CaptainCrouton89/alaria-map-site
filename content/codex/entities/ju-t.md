@@ -2,7 +2,7 @@
 id: "1058"
 name: "Jüt"
 entityType: city
-blurb: "A port city of roughly twenty thousand people positioned on Kettle Bay, where the Westwilds coast meets the sea."
+blurb: "A port city of roughly twenty thousand people on Kettle Bay, with the only significant harbor on this stretch of the Westwilds coast."
 coordinates: [29.2, 176.32]
 zoomLevel: 5
 tags: ["city", "state", "port", "geography"]
@@ -13,66 +13,52 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-gnome-goshwen" }
   - { rel: culture, kind: inhabitedBy, target: "race-orc-thrygun" }
 ---
-A port city of roughly twenty thousand people positioned on Kettle Bay, where the Westwilds coast meets the sea. Jüt is the region's window to the outside world—the only significant harbor on this stretch of coastline, and the place where the Westwilds' strange goods reach the broader markets.
+Jüt is a port city of roughly twenty thousand people on Kettle Bay, on the coast of the Westwilds. It has the only significant harbor on this stretch of coastline, and it is where the strange goods of the Westwilds are sold on to the rest of the world.
 
-#### Role
+### Trade
 
-Jüt survives by being useful to everyone.
+Jüt doesn't produce much itself. It's a city of warehouses, trading houses, hostels, and middlemen, and it lives by handling other people's goods. The locals joke that Jüt's main export is convenience.
 
-The city sits at a crossroads: Seyiki merchants bring pillar-crystals and dragonfly chitin down from the desert. Melodian traders arrive with resonant wood and rare botanicals. Lacirean caravans, making the long, careful journey through the Walking Forest and Tenekee Woods, carry spring water and Grayl-amber worth fortunes. Ships from the Western Isles bring metal, textiles, luxury goods, and everything else the land-locked interior can't produce.
+Seyiki merchants come down from the desert with fragments of twyl crystal from their pillars, along with dragonfly chitin and locust products such as flour, oil, and dried insects. Now and then they bring a Postronamas artifact, which is rare and valuable. Melodian traders sell their own crafts, the resonant wood of the pipe-willow, and plants that grow nowhere else.
 
-Jüt doesn't produce much itself. It's a city of warehouses, trading houses, hostels, and middlemen. The locals joke that Jüt's main export is convenience.
+Lacirean caravans make a long, careful journey through the Walking Forest and the Tenekee Woods. They carry herbs from the forest, water from the Springs of Vyowehr, and Grayl-amber, and the water and amber are worth fortunes. Lacireans also hire themselves out in Jüt as guides.
 
-#### Character
+The orc states send furs, worked leather, and gemstones from Ruby Rock, which are cursed. Buyers take those at their own risk. Orc mercenaries sign contracts here too.
 
-Rough, pragmatic, polyglot.
+Ships from the Western Isles bring what the landlocked interior can't produce. They carry metal, especially iron and steel, as well as textiles, spices, luxury goods, and weapons. They also bring slaves. The slave trade is technically illegal and widely practiced.
 
-The streets of Jüt echo with half a dozen languages. Gnomes bargain with orcs bargain with human sailors bargain with whoever else has washed up this week. The architecture is functional—stone and timber, built to withstand salt air and the occasional storm, not to impress. The wealthy merchants live in fortified compounds; everyone else makes do.
+### Life in the city
 
-Crime is present but managed. The Jüt Council—a rotating body of the city's most successful trading houses—maintains order through a combination of paid militia, negotiated truces, and pragmatic tolerance. Violence is bad for business; everyone knows this. But theft, smuggling, and sharp dealing are facts of life.
+Half a dozen languages are spoken in the streets, where gnomes, orcs, and human sailors bargain with each other and with whoever else has washed up this week. The buildings are plain stone and timber, made to withstand salt air and the occasional storm. The wealthy merchants live in fortified compounds, and everyone else makes do.
 
-The city has a reputation for accepting anyone. Criminals fleeing justice elsewhere find Jüt willing to overlook their pasts, as long as they behave locally and have something to offer. This makes Jüt cosmopolitan in ways that more "civilized" cities aren't—and dangerous in ways they aren't either.
+Theft, smuggling, and sharp dealing are facts of life. Violence is less common because it is bad for business. The Jüt Council, made up of the city's most successful trading houses, keeps order with a paid militia and negotiated truces, and it tolerates a good deal of the rest.
 
-#### The Cliffs
+The city has a reputation for accepting anyone. Criminals fleeing justice elsewhere find Jüt willing to overlook their pasts, as long as they behave locally and have something to offer. A visitor can meet people here from almost anywhere, and some of them are dangerous.
 
-Jüt is built into the base of the Cliffs of Shondromos—a dramatic wall of pale limestone rising from the sea to the east. The cliffs provide shelter from storms and a natural barrier against landward attack. The harbor itself is carved from a natural inlet where the cliffs recede.
+### The cliffs
 
-The cliff face is riddled with caves at waterline. Officially, these belong to the city. Unofficially, smugglers have used them for generations, and the militia engages in endless cat-and-mouse with operators who know the cave systems better than any guard.
+Jüt stands on the western shore of Kettle Bay, built into the base of pale limestone cliffs that rise from the sea. The Cliffs of Shondromos lie on the eastern side of the bay. The cliffs behind Jüt shelter the city from storms and block attackers coming overland. The harbor is a natural inlet where the cliffs recede.
 
-#### Defenses
+The cliff face is riddled with caves at the waterline. Officially, these belong to the city. In practice smugglers have used them for generations, and they know the cave systems better than any guard. The militia keeps hunting them anyway.
 
-Being the only port means Jüt is everyone's target.
+### Defenses
 
-Pirates from the Western Isles raid when they think the city is weak. Orc warbands from the interior occasionally decide that raiding is easier than trading. Desperate communities, such as pillar-settlements that had a bad locust season or forest villages displaced by the Walking Forest's movement, sometimes arrive as threats rather than traders.
+As the only port on this coast, Jüt attracts raiders from every side. Pirates from the Western Isles attack when they think the city is weak. Orc warbands from the interior occasionally decide that raiding is easier than trading. Desperate communities sometimes arrive as threats too, such as pillar-settlements that had a bad locust season or forest villages displaced by the Walking Forest's movement.
 
-Jüt's response is layered:
+The militia is well funded, well equipped, and experienced. Service in it is prestigious, and it is one of the few ways an outsider can become a citizen. On the landward side the city has walls of moderate size and solid construction. With the cliff at the city's back, attackers can approach from only a few directions.
 
-**The Militia:** Well-funded, well-equipped, and experienced. Service in the militia is prestigious—it's one of the few paths to citizenship for outsiders.
+At sea, Jüt keeps a small but capable fleet. It can discourage casual piracy and escort valuable shipments through dangerous waters.
 
-**The Walls:** Landward, Jüt is fortified. The walls aren't massive, but they're solid, and the cliff at the city's back means attackers can only approach from limited directions.
+The city also pays tribute to anyone it can't afford to fight. Some goes to the orc states, which could overwhelm Jüt if they united. Some goes to certain Western Isles captains, who guarantee safe passage for ships flying Jüt's flag. Others are added to the list from year to year. The payments are expensive, but they cost less than a war.
 
-**Protection Payments:** Jüt pays tribute in multiple directions. To the orc states that could overwhelm them if united. To certain Western Isles captains who guarantee safe passage for Jüt-flagged ships. To whoever else needs paying this year. It's expensive, but cheaper than war.
+### Government
 
-**Naval Power:** Jüt maintains a small but capable fleet—enough to discourage casual piracy and escort valuable shipments through dangerous waters.
+The twelve most powerful trading houses each send representatives to the Jüt Council, and leadership positions rotate among them every year. Ordinary decisions need a majority, and controversial ones need a supermajority.
 
-#### Trade Goods
+The Council is corrupt, factional, and inefficient. It holds together because the houses have too much to lose from instability to let their disputes turn into open violence. They break deadlocks by negotiation or bribery, and occasionally by a strategic assassination, though that is considered gauche.
 
-What flows through Jüt:
+Apart from militia service, citizenship depends on owning property or belonging to a guild. Non-citizens can live and work in the city but have no political voice. Most traders don't mind, since they aren't staying.
 
-**From Seyiki:** Twyl crystal fragments, dragonfly chitin, locust products (flour, oil, dried insects), Postronamas artifacts (rare and valuable)
-
-**From Melodia:** Pipe-willow wood, unique botanicals, Melodian crafts
-
-**From Lacire:** Waters of Vyowehr, Grayl-amber, Walking Forest herbs, guidance services
-
-**From the Western Isles:** Metal (especially iron and steel), textiles, spices, luxury goods, weapons, slaves (technically illegal but widely practiced)
-
-**From the Orc States:** Furs, worked leather, gemstones from Ruby Rock (cursed, buyer beware), mercenary contracts
-
-#### Governance
-
-The Jüt Council consists of representatives from the twelve most powerful trading houses, rotating through leadership positions on an annual basis. Decisions require majority agreement; controversial matters require supermajority.
-
-The system is corrupt, factional, and inefficient—but it works. The trading houses have too much to lose from instability to let disputes escalate into violence. Deadlocks are resolved through negotiation, bribery, or occasionally strategic assassination (though the last is considered gauche).
-
-Citizenship in Jüt is tied to property ownership or guild membership. Non-citizens can live and work in the city but have no political voice—which suits most traders fine, since they're not staying anyway.
+<!-- author-notes -->
+- Prose pass: the page said the cliffs rise "from the sea to the east." The drawn map puts Jüt on the western shore of Kettle Bay, with the water to its east and cliffs along both sides of the bay, so the page now gives the city's position that way.
+- The city was said to stand at the base of the Cliffs of Shondromos. The map, the Shondromos page and the Stratlan Sea page all put those cliffs east of Kettle Bay. Jüt still stands beneath the limestone cliffs on its own shore.

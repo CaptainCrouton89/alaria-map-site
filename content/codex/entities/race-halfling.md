@@ -4,18 +4,22 @@ name: "Halfling"
 entityType: race
 entityCategory: race
 tags: ["playable"]
-blurb: "Halflings possess an uncanny ability to thrive where others merely survive."
+blurb: "A small people formed when Ezz pooled in the unclaimed places between other peoples, with a knack for spotting advantages everyone else misses."
 sources:
   - "races/Halfling.md"
 review:
   aiWritten: false
   action: keep
 ---
-Halflings possess an uncanny ability to thrive where others merely survive. Their small stature grants them a unique perspective on the world—quite literally seeing it from a different angle than the tall folk. This has given them an almost supernatural knack for finding hidden advantages in any situation, turning disadvantages into opportunities with an ease that larger races find deeply unsettling. Each halfling culture has taken this adaptability to extremes, creating societies that flourish in conditions that would break other peoples.
+Halflings have an uncanny ability to thrive where others struggle to survive. Being small, they see the world from a different angle than the tall folk do. That gives them an almost supernatural knack for spotting advantages others miss in any situation. They turn disadvantages into opportunities with an ease that larger peoples find deeply unsettling. Each halfling culture has taken this adaptability to an extreme and flourishes in conditions that would break other peoples.
 
-That knack runs deeper than cleverness, and to see why means going back to how halflings were made, which is to say not the way other peoples were made at all. Gaea shaped the flesh-races. The druids cut the elves from wood and river-mud. Catastrophe forged others in a single hard stroke. Halflings answer to none of these. When Ezz flooded Alaria and most of it woke into the great forces that drive the world, a little of it caught and set in an emptier place: the unclaimed margin between settled peoples, the corner no one was looking at, the particular feeling of being overlooked that until then had belonged to no one, because no one had been small enough to live inside it. Ezz is thought and feeling made substrate, and it sets to the shape of whatever it pools in. Here it pooled in an absence and froze the way water freezes around a single flaw, all at once. What set was a people, and it has held that shape ever since.
+The knack comes from how halflings were made. Gaea shaped some peoples from flesh. The druids made the elves from wood, stone, and river-mud. Other peoples came into being all at once in a catastrophe. Halflings were formed by Ezz, the substance of thought and feeling that flooded Alaria. Most of that Ezz gave the world spirit and emotion. Animals began to feel, and even the sun woke and gained a will of its own. A little of it pooled in the unclaimed margins between settled peoples, in corners no one was watching.
 
-So halflings are, as nearly as the world lets the words be literal, made of the gap. That is the quiet engine under the famous luck. A halfling is never wholly out of place because a halfling is the thing places forget to count, and the unclaimed advantage in any room is plain to them because they are themselves the unclaimed thing, reading its own kind. The taller peoples felt all this long before they could explain it, and they explained it badly: half a person, half-made, half-people. The slur is older than any of the reasons later given for it. It is also the one honest outside witness to where halflings come from.
+Ezz takes the shape of whatever it pools in. Until then no one had been small enough to live in those corners. There the Ezz took the form of a feeling no one had ever known: what it was like to be overlooked. The Ezz froze around it all at once, the way water freezes around a flaw, and became the first halflings. Their nature has not changed since.
+
+This is also the source of their famous luck. Halflings are made of what other people overlook, so they readily spot the opportunities everyone else in a room has missed. A halfling is never entirely out of place, because people forget to count them.
+
+The taller peoples sensed something of this long before they could explain it, and they put it badly. They called halflings "half a person," "half-made," and "half-people." The slur is older than any of the reasons later given for it, and it is the only outside account that comes close to the truth of where halflings come from.
 
 > They called us half-people before they could say why. They were nearer the truth than they meant to be. We are the half the world left out, and we have made a fine life of walking around in it.
 > — a saying kept among the Nameless of the Hills of Dolor
@@ -26,16 +30,16 @@ So halflings are, as nearly as the world lets the words be literal, made of the 
 - **Weight:** 60-90 pounds
 
 ### Heritages
-- **Belenstrope** — Noble merchant halflings of Erasnus who trade in influence, information, and generational social debts with the same precision others use for gold. See [[race-halfling-belenstrope]].
-- **Fieri** — Underground halflings beneath Hell Creek in Chimea who built a volcanic civilization from spite and molten stone, believing the fires below chose them over the soft surface folk. See [[race-halfling-fieri]].
-- **Dengar** — Swamp alchemists of the Phirexes who transform toxic bog materials into expertise, and celebrate survived disasters with the philosophy that the worse it gets, the better it was. See [[race-halfling-dengar]].
-- **Wispen** — Silver-skinned nomadic halflings whose bare touch absorbs the histories of objects; they are the greatest trackers and investigators in Grendenheim, weaponizing a burden others would call a curse. See [[race-halfling-wispen]].
-- **Shailin** — Yellow-eyed halflings of Sestros guided by daemon whispers from Talresses; they build cities for kings not yet born and maintain armies for wars not yet declared, aging strangely as their bodies argue about when they're supposed to be. See [[race-halfling-shailin]].
-- **Windorf** — Seafaring halflings who chart courses through possibility space rather than physical waters, trading luck itself as currency and storing fortune in whalebone dice. See [[race-halfling-windorf]].
-- **Whiteling** — Undead halflings risen from extreme emotional turmoil who retain perfect memory but lose all empathy, haunting former communities and using shared recollections as weapons against those they once loved. See [[race-halfling-whiteling]].
-- **Hookling** — Halflings of the frozen wastes of Morelous who obsessively track every calorie and breath of warmth, and consciously switch between hibernative Conservation Mode and peak-performance Expenditure Mode. See [[race-halfling-hookling]].
-- **Arinsfold** — Colonial merchant halflings of the Greenwater Isles who built a wealthy mercantile empire on emptied land, govern through a Parliament of Flowers that decorates over merchant-council rule, and do not speak of who lived there before. See [[race-halfling-arinsfold]].
-- **Nameless Ones** — Desert halflings of the Hills of Dolor who took the "half-people" slur for their own, carry no family name, and reckon a person only by what they have done since the wells took them in. See [[race-halfling-nameless]].
+- **Belenstrope** — Noble merchant halflings of Erasnus who trade in influence and information, and track social debts across generations as precisely as others track gold. See [[race-halfling-belenstrope]].
+- **Fieri** — Halflings who built cities beneath Hell Creek in Chimea to spite the surface folk who abandoned them. They channel magma to heat their homes and forges. They hate the people above, whom they consider soft, and believe the fires below chose the Fieri over them. See [[race-halfling-fieri]].
+- **Dengar** — Swamp alchemists of the Phirexes who make useful compounds from toxic bog materials. They hold festivals for the disasters they survive. Their saying, "the worse it gets, the better it was," means that once you survive something awful, everything else seems wonderful by comparison. See [[race-halfling-dengar]].
+- **Wispen** — Silver-skinned nomadic halflings whose bare touch absorbs the histories of objects. Others would call it a curse, but it has made them the greatest trackers and investigators in Grendenheim. See [[race-halfling-wispen]].
+- **Shailin** — Yellow-eyed halflings of Sestros guided by daemon whispers from Talresses. They build cities for kings not yet born and maintain armies for wars not yet declared. They age strangely, and can look decades older or younger than they are. See [[race-halfling-shailin]].
+- **Windorf** — Seafaring halflings whose navigators chart the odds of events at sea to find routes where favorable winds are most likely and pirates least likely. They trade luck itself as currency and store it in whalebone dice. See [[race-halfling-windorf]].
+- **Whiteling** — Undead halflings risen from extreme emotional turmoil who keep perfect memory but lose all empathy. They haunt their former communities and use shared memories as weapons against those they once loved. See [[race-halfling-whiteling]].
+- **Hookling** — Halflings of the frozen wastes of Morelous who count every calorie and every breath of warm air. They learn to control their metabolism. In Conservation Mode they slow it almost to hibernation. In Expenditure Mode they burn through food quickly to move faster and work harder. See [[race-halfling-hookling]].
+- **Arinsfold** — Merchant colonists of the Greenwater Isles. After a plague killed most of the humans on Roule and the survivors fled inland, the Arinsfold built a wealthy trading empire on their land. They do not speak of the people they displaced. Their Parliament of Flowers debates at length while merchant councils make the real decisions. See [[race-halfling-arinsfold]].
+- **Nameless Ones** — Desert halflings of the Hills of Dolor who took the "half-people" slur for their own, carry no family name, and judge a person only by what they have done since arriving at the desert wells. See [[race-halfling-nameless]].
 
 <!-- mechanics -->
 

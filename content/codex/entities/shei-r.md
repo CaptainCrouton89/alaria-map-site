@@ -18,97 +18,69 @@ review:
   action: keep
   notes: "Sheîr is well-developed: Bledreon culture, island tiers (Inner Ring, Drift, Far Reach), Phyndarr Sound trade route, raptor cavalry. 'Eastern edge of Western Isles' matches coords [78,207]."
 ---
-A sprawling island kingdom on the eastern edge of the Western Isles, where the Shattered Sea meets the Tarkhon coast. Home to the Bledreon Islanders—sailors with dual-lid eyes who've worked these waters for centuries.
+Sheîr is an island kingdom on the eastern edge of the Western Isles, where the Shattered Sea meets the Tarkhon coast. It holds a small strip of mainland, where the capital sits, and dozens of islands spreading west into the Shattered Sea. Its people are the Bledreon Islanders, sailors with a second, clear eyelid who have worked these waters for centuries.
 
-### Position and Borders
+### Position and borders
 
-Sheîr occupies the transitional zone between the Western Isles and Tarkhon:
-- **East**: The Tarkhon coast and Sea of Merchants
-- **West**: The Shattered Sea and Drifting Isles
-- **North**: Phyndarr Sound, leading toward Knova
-- **South**: Open water toward Istokos and the Dolphin Islands
+The Sea of Merchants lies between Sheîr and the Tarkhon coast to the east. The Shattered Sea and the Dolphin Islands lie to the west, and the Drifting Isles to the southwest. Phyndarr Sound is to the north. To the south, open water runs toward Istokos.
 
-The kingdom claims a small mainland strip (where the capital sits) plus dozens of islands spreading westward into the Shattered Sea. The boundary between "Sheîr islands" and "independent islands" is mostly theoretical—islanders acknowledge borders when convenient and ignore them otherwise.
+The kingdom's western limit is hard to place. Islanders on that side call themselves subjects of Sheîr when it is convenient and ignore the border the rest of the time.
 
-### Terrain and Climate
+### Terrain and climate
 
-**The Mainland Strip**
+#### The mainland strip
 
-A narrow coastal territory running along the Tarkhon border. Rolling hills give way to rocky coastline. The capital city occupies the best natural harbor; smaller settlements dot the coast where fishing is good.
+The mainland is a narrow coastal territory along the Tarkhon border, with rolling hills that drop to a rocky shore. The capital occupies the best natural harbor, and smaller settlements sit wherever the fishing is good. Summers are warm and dry and winters are mild. Olives, grapes, and grain all grow here, and the strip is more productive than most of the kingdom's islands.
 
-The climate is Mediterranean—warm, dry summers and mild winters. The mainland grows olives, grapes, and grain. It's more productive than most of Sheîr's territory.
+#### The islands
 
-**The Islands**
-
-The islands vary wildly. Some are lush with timber and fresh water. Others are bare rock with nothing but seabirds. The larger islands support permanent communities; the smallest serve as fishing camps, hideouts, or navigational hazards.
-
-Most islands are volcanic remnants—steep-sided with narrow beaches. The waters between them are treacherous, full of reefs and currents that the Bledreon know by heart and outsiders learn the hard way.
+Most of the islands are the remains of volcanoes, steep-sided with narrow beaches. Some have timber and fresh water, while others are bare rock where only seabirds live. The larger ones support permanent communities. The smallest are used as fishing camps or hideouts, and some are simply hazards to steer around. The water between them is full of reefs and strong currents. The Bledreon know these waters by heart. A captain from elsewhere can run onto a reef before realizing it is there.
 
 ### Phyndarr Sound
 
-The northern waters between Sheîr and the route to Knova. Phyndarr Sound is relatively calm compared to the Shattered Sea proper—wide enough for easy sailing, sheltered from the worst storms.
-
-This makes the Sound a major trade route. Ships traveling between Tarkhon and the northern Western Isles pass through here. Sheîr collects tolls, offers pilots, and occasionally raids vessels that haven't paid proper respect.
+The Merchant's Run to Knova passes through Phyndarr Sound. It is wide enough for easy sailing and sheltered from the worst storms, so ships traveling between Tarkhon and the northern Western Isles use it as a major trade route. Sheîr controls the eastern shore of the Sound, where it collects tolls from foreign ships and hires out pilots. It also occasionally raids ships whose captains have not shown the kingdom proper respect.
 
 ### The Seat
 
-Sheîr's capital city sits on the mainland coast, built around a natural harbor. Stone walls enclose the old city; newer districts sprawl along the waterfront and into the hills behind.
+The capital is called the Seat. It is built around a natural harbor on the mainland coast, with stone walls around the old city and newer districts spreading along the waterfront and into the hills behind. Its orderly streets, formal architecture, and mainland customs make it feel closer to Tarkhon than to the Western Isles. Bledreon from the islands come to trade and rarely stay longer than they have to.
 
-**Notable Features:**
-- **The Driftwood Palace**: Royal residence, named for the throne carved from ancient ship timbers
-- **The Raptor Pens**: Walled compounds where noble families breed and train their mounts
-- **The Harbor Quarter**: Dense waterfront district where mainland trade meets island commerce
-- **The Treaty Stone**: A ceremonial marker where the Ghost Treaty with the Neferati was signed
-
-The Seat feels more Tarkhon than Western Isles—orderly streets, formal architecture, mainland customs. Island Bledreon visit for trade but rarely stay longer than necessary.
+The king lives in the Driftwood Palace, named for a throne carved from ancient ship timbers. Noble families breed and train their riding raptors in walled compounds called the Raptor Pens. Mainland and island merchants do business in the Harbor Quarter, a crowded district on the waterfront. The Treaty Stone is a ceremonial marker at the place where Sheîr and the Neferati signed the Ghost Treaty.
 
 ### The Inner Ring
 
-The islands closest to the mainland, within a day's sail of the Seat. These islands are most influenced by capital politics—their elders attend court, their ships carry official cargoes, their communities acknowledge the king's authority (mostly).
+The Inner Ring is the group of islands within a day's sail of the Seat. Capital politics matter most here. The islands' elders attend court, their ships carry official cargoes, and their communities mostly accept the king's authority.
 
-**Notable Islands:**
-- **Thornback**: Largest of the Inner Ring, with a proper town and shipyards
-- **Salt Haven**: Major fishing center, supplies much of the capital's food
-- **The Twins**: Two islands flanking the main approach to the Seat's harbor—heavily fortified
+Thornback is the largest island in the Ring and has a proper town and shipyards. Salt Haven is a major fishing center that supplies much of the capital's food. The Twins are two heavily fortified islands on either side of the main approach to the Seat's harbor.
 
 ### The Drift
 
-The central island clusters where traditional Bledreon culture survives strongest. Here the king is a distant concept, elders rule absolutely, and freedom means answering to no one you don't choose.
+The Drift is the central group of island clusters, and traditional Bledreon culture is strongest here. The king has little presence. Each community's elders have absolute rule over it, and islanders believe a free person answers only to leaders they have chosen.
 
-The Drift is hard to navigate for outsiders. Islands shift in fog and storm; the Bledreon know the waters, but charts are deliberately vague. This is both defense and privacy—the Drift's people don't want visitors.
+Outsiders have trouble navigating the Drift because its islands shift in fog and storm. The Bledreon know the waters and keep their charts deliberately vague, both to defend the islands and to discourage visitors.
 
-**Notable Features:**
-- **Elder Kresh's Hall**: Unofficial capital of the island faction, on an island whose name outsiders aren't told
-- **The Gathering Rocks**: Natural amphitheater where island elders meet during disputes
-- **Storm-Singer's Shrine**: Sacred site where Bledreon pray before dangerous voyages
+Elder Kresh's Hall is the unofficial capital of the island faction. It stands on an island whose name outsiders are not told. When there is a dispute, the island elders meet at the Gathering Rocks, a natural amphitheater. Bledreon pray at Storm-Singer's Shrine before dangerous voyages.
 
 ### The Far Reach
 
-The westernmost islands, barely connected to Sheîr's government at all. These communities acknowledge the king exists, pay no taxes, and handle their own affairs completely. Some are barely distinguishable from independent pirate havens, and many of those are Drachma—the seafaring humans whose ships work the length of the Western Isles, crewing alongside Bledreon islanders and answering to no king at all.
+The Far Reach is the westernmost group of islands. Its communities acknowledge that the king exists, but they pay him no taxes and run their own affairs. Some are hard to tell apart from independent pirate havens. Many of the people in those havens are Drachma, seafaring humans whose ships work the length of the Western Isles. The Drachma crew alongside Bledreon islanders and answer to no king.
 
-The Far Reach borders the true Shattered Sea. Sailors here navigate waters where maps fail and magic interferes with compasses. Only the most experienced Bledreon captains operate this far out.
+Beyond the Far Reach is the true Shattered Sea, where maps are unreliable and magic interferes with compasses. Only the most experienced Bledreon captains sail this far out.
 
-### Navigation and Trade
+### Navigation and trade
 
-Sheîr controls the eastern approach to the Western Isles. Ships traveling from Tarkhon to the Shattered Sea either pass through Sheîr's waters or take much longer routes.
+Sheîr controls the eastern approach to the Western Isles. Ships sailing from Tarkhon to the Shattered Sea must pass through its waters or take a much longer route. The kingdom charges tolls, supplies pilots for the dangerous passages, and keeps the best charts of the local waters. Captains who cooperate sail safely. Those who refuse have to face the reefs without a pilot, and they may be raided.
 
-This gives Sheîr significant leverage. They charge tolls, offer pilots for treacherous passages, and maintain the best charts of local waters. Captains who cooperate sail safely. Captains who don't... don't.
+There are three major routes. The Merchant's Run goes from the Seat through Phyndarr Sound toward Knova and beyond. The Drift Passage cuts through the central islands and is fast, but dangerous without a local guide. The Southern Track goes around Sheîr's islands toward Istokos and the Sea of Sharks.
 
-**Major Routes:**
-- **The Merchant's Run**: From The Seat through Phyndarr Sound toward Knova and beyond
-- **The Drift Passage**: Through the central islands—fast but dangerous without local guidance
-- **The Southern Track**: Around Sheîr's islands toward Istokos and the Sea of Sharks
+### The three tolls
 
-### The corridor's second gate
+A captain sailing from the Middle Sea to the Shattered Sea by way of Phyndarr Sound pays three tolls. The Tarkhon Empire collects the first far to the east at the Tarkhon Strait, where it taxes everything leaving the inner sea. The ship then crosses the Sea of Merchants to Sheîr. The kingdom collects the second toll for passage through the eastern islands, where captains also hire pilots and buy charts. Tollgate collects the third at the northern mouth of Phyndarr Sound.
 
-A cargo coming from the Middle Sea to the Shattered Sea travels one road, and Sheîr sits across the middle of it. The first toll is taken far to the east, at the Tarkhon Strait, where the Tarkhon Empire taxes everything leaving the inner sea. A hull that has paid the strait still has to cross the Sea of Merchants and thread the eastern islands, and that water is Sheîr's. The kingdom sells the pilots, the charts, and the safe approach, and charges for all three. North of here the route runs into Phyndarr Sound, where Tollgate takes a third toll at the Sound's mouth.
+The Seat is content with its place in this arrangement, because it profits from imperial trade without owing the empire fealty. Its quarrel is with Tollgate, which taxes northbound ships that have already paid Sheîr. Sheîr has proposed that the two run the tolls together and split the money, and the Gatemaster of Tollgate refuses to share anything. Each power regards the other as the upstart.
 
-Sheîr makes no apology for being the middle hand. The Seat is more Tarkhon than Western Isles by temperament, and the kingdom is content to profit from imperial trade without owing the empire fealty. What galls the Seat is not Tarkhon but Tollgate, which taxes the same northbound hulls a second time after they have already paid Sheîr. Sheîr has proposed sharing the work and splitting the take; the Gatemaster of Tollgate refuses to share anything. The two powers have never agreed on which of them is the upstart.
+### What brings people here
 
-### What Brings People Here
+Visitors come through the Seat to trade between Tarkhon and the Western Isles, or to hire a pilot and buy charts for the Shattered Sea. Others come for ships, since Bledreon shipyards build the best in the region. Bledreon sailors and raptor cavalry can be hired as mercenaries at premium prices. Smugglers come for the islands, which offer countless places to hide goods and ships.
 
-- **Trade**: The Seat is the gateway between Tarkhon and the Western Isles
-- **Ships**: Bledreon shipyards produce the best vessels in the region
-- **Passage**: Pilots and charts for the Shattered Sea
-- **Mercenaries**: Bledreon sailors and raptor cavalry for hire (at premium prices)
-- **Smuggling**: The islands offer countless places to hide goods and ships
+<!-- author-notes -->
+- On the painted map the Dolphin Islands are west of Sheîr, not south, and the Drifting Isles southwest. The route through Phyndarr Sound to Knova is the Merchant's Run. Sheîr collects from foreign ships on the eastern shore and Tollgate at the northern entrance, as described in phyndarr-sound.md and city-tollgate.md.

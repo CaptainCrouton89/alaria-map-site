@@ -17,11 +17,13 @@ Dwarves are a short but hearty people, and are generally more pragmatic than the
 
 ### Origin
 
-Dwarves are the youngest of the old peoples, and they were made by a disease. About thirty thousand years ago the Laughing Plague came to Alaria out of the plane of Glyssen and drove nearly everyone it touched into a fevered, murderous, laughing madness. A few in every population proved naturally resistant. They did not go mad, but the sickness still worked on them, and the ones who lived sealed themselves away from the laughter in the deep stone while the surface tore itself apart above.
+Dwarves are the youngest of the old peoples. They owe their existence to the Laughing Plague, which reached Alaria in 30,000 BSD from Glyssen, a world with its own set of planes. Nearly everyone who caught it went mad with fever and laughed as they killed. A few people in every population were naturally resistant. The disease affected their bodies, but they kept their sanity. Those who survived sealed themselves deep underground to escape the laughter while the infected killed one another on the surface.
 
-What happened in the deep was more than survival. Down in the old places the rock is threaded with titan-bone, and titan-bone holds Deoric, the command-language that costs life to speak. Pressed against the living stone of the Stone Elemental Plane and its Kethic current, that buried Deoric woke and spent itself on the survivors all at once. It burned the plague out of them, and the cure took the life-price Deoric always takes, paid by the Deoric itself as it consumed away in the working. In the same stroke it wrote the stone into the survivors and fixed it there. They came up shorter, harder, slower to age, set against the world the way rock is set against everything, and their children were born the same. It was a single event, not a slow adaptation to life underground, that ended with a new species where the plague-survivors had gone in. It is why the Uline and the Hestrube run so close to earth and stone in their blood; the alignment is older than either culture, struck into the whole race at its making.
+The rock where the survivors took shelter contains veins of titan-bone charged with Deoric, the titans' language of command. Here the living rock of the Stone Elemental Plane presses close to Alaria. A current of Kethic, the magic of the elements, passed from that rock into the bone and released the entire charge at once. It cured the survivors of the plague. Deoric always costs life, usually the speaker's. This time the charge itself paid that cost and was spent in full.
 
-The plague never ended. It still circulates in the deepest tunnels, down among the Kackles, and the Uline hold the line against it the way their ancestors first did, by keeping to the deep stone and not letting the laughter back up into the light.
+The same discharge fixed the nature of stone in the survivors' bodies. They came up shorter, harder, and slower to age, with a stubbornness to match, and their children were born the same way. The change happened in a single event, and it made a new species. It is also why the Uline and the Hestrube have such a strong affinity for earth and stone. The whole race has carried that affinity since it was made, long before either culture existed.
+
+The plague still circulates in the deepest tunnels, down among the Kackles. Hearing the laughter for long enough can infect a listener. Like their ancestors, the Uline live deep underground and keep the laughter from reaching the surface.
 
 ### Vitals
 - **Size:** Medium
@@ -30,25 +32,25 @@ The plague never ended. It still circulates in the deepest tunnels, down among t
 
 ### Heritages
 - **Drasnian** (Stout Dwarf) — Eldest and most populous heritage, dispersed across Alaria through trade, war, and enslavement; value education, money, and cultural legacy. See [[race-dwarf-drasnian]].
-- **Uline** (Chain Dwarf) — Industrious underground dwarves who adapted to mine life over generations; pragmatic and stubborn, masters of iron combat and air-circulation engineering. See [[race-dwarf-uline]].
-- **Aureum** (Sun Dwarf) — Sun-worshipping underground dwarves who harness liquid sunlight to ward off darkness; law, honor, and the sanctity of one's word define their culture. See [[race-dwarf-aureum]].
+- **Uline** (Chain Dwarf) — Industrious dwarves whose mining camps grew into permanent settlements over generations. Pragmatic and stubborn, the Uline are experts at ventilating mines and fighting with iron blades and hammers. See [[race-dwarf-uline]].
+- **Aureum** (Sun Dwarf) — Sun-worshipping dwarves who once lit halls a mile underground with liquid sunlight to ward off darkness; those works are now ruins, but the scattered communities that remain still live by law, honor, and the sanctity of one's word. See [[race-dwarf-aureum]].
 - **Glorindian** (Gold Eyes) — Golden-eyed dwarves from eastern mountain gold mines with supernatural metal-sensing; secretive and nomadic due to a long history of exploitation. See [[race-dwarf-glorindian]].
-- **Hestrube** (Graylings, Stone Dwarves) — Living-stone dwarves from deep caverns where elemental magic merged earth and flesh; patient as mountains, they move through solid rock at will. See [[race-dwarf-hestrube]].
+- **Hestrube** (Graylings, Stone Dwarves) — Elemental magic turned the flesh of a whole dwarven colony to living stone deep underground. Their descendants can stay still for decades and move through solid rock at will. See [[race-dwarf-hestrube]].
 - **Grendel** (Chord Dwarves) — Wandering caravan dwarves whose culture centers on music, storytelling, and fierce clan loyalty; their harmonies can influence emotions and inspire extraordinary feats. See [[race-dwarf-grendel]].
 - **Verucan** — Volcanic dwarves with glowing red-veined obsidian skin who build civilization inside active volcanoes; sacred fury and passion drive their forge mastery. See [[race-dwarf-verucan]].
 - **Yorinthian** (Winter Dwarves) — Frost-touched dwarves serving dragon goddess Nabuhe in frozen Hannoweir; cruel and rigid, they believe strength is only earned through suffering. See [[race-dwarf-yorinthian]].
-- **Strømgodden** (Battle Dwarves) — Battle-devoted dwarves of Trømgar whose spiked armor turns their bodies into weapons; glorious combat is a sacred offering and rite of passage. See [[race-dwarf-stromgodden]].
+- **Strømgodden** (Battle Dwarves) — Dwarves of Trømgar who offer glorious combat to their gods. Making the spiked armor that turns their bodies into weapons is a rite of passage. See [[race-dwarf-stromgodden]].
 - **Nydor** (Dark Dwarves) — Aureum breakaway who embraced darkness; tusked, ash-skinned master slavers of Emblydium who trade war machines for captives under the black sun. See [[race-dwarf-nydor]].
 - **Velwey** (Dream Dwarves) — Dream-harvesting dwarves of Movasi who extract and crystallize dreams via hallucinogens, Psy dream-walking, and Deoric ritual; not a playable race. See [[race-dwarf-velwey]].
-- **Surry** (White Dwarves) — Translucent-skinned deep-cave dwarves adapted to total darkness; pragmatic cannibals who view all flesh as sustenance in their resource-scarce fungal kingdom. See [[race-dwarf-surry]].
+- **Surry** (White Dwarves) — Deep-cave dwarves whose skin turned translucent and whose eyes gained sight in total darkness in a single night. Little besides fungi grows in their kingdom, so they eat any flesh they can get, including that of other dwarves. See [[race-dwarf-surry]].
 - **Gruynmar** — Bronze-skinned seafaring dwarves who live on iron clan-ships; sole keepers of gunpowder secrets, feared naval warriors with deep clan loyalty. See [[race-dwarf-gruynmar]].
-- **Fengruk** (Forgewardens) — Sacred smiths of Gondurak who treat the forge as a life metaphor; patient teachers shaped by the belief that hardship and discipline temper true potential. See [[race-dwarf-fengruk]].
-- **Cendelle** (Celestial Draugr) — Ancient guardians of portals to Celesté beneath Dnykuul; millennia of planar exposure grants silvery-flecked eyes and awareness of otherworldly presences; true-name exposure makes them vulnerable to mental attack. See [[race-dwarf-cendelle]].
+- **Fengruk** (Forgewardens) — Sacred smiths of Gondurak and patient teachers. They believe hardship and discipline bring out the best in a person much as a smith tempers metal. See [[race-dwarf-fengruk]].
+- **Cendelle** (Celestial Draugr) — Dwarves who guard the ancient portals to Celesté beneath Dnykuul. When the first portal tore open, the wardens closest to it gained silver-flecked eyes and the ability to sense otherworldly presences. Their true names were partly exposed. Their descendants inherited all three traits, and anyone who learns part of a Cendelle's name has an advantage in a mental attack. See [[race-dwarf-cendelle]].
 - **Sennites** (Lake Dwarf) — Slimy green-skinned lake-adapted dwarves of Sennos who traded forbidden Deoric secrets with deep entities to survive a flooding catastrophe; reviled for valuing survival over honor. See [[race-dwarf-sennites]].
 - **Zwaeron** (Tundra Dwarf) — Gray-blue, frizzy orange-haired tundra dwarves who abandoned mines for the open snow; nomadic dire wolf riders who scorn underground life and prize freedom. See [[race-dwarf-zwaeron]].
-- **Dernish** — Siege-adapted mountain dwarves of the central Widebarrow whose concentric capital and deep-debt service rotations are built around the generational Lyzine threat from below. See [[race-dwarf-dern]].
+- **Dernish** — Mountain dwarves of the central Widebarrow who have fought the Lyzine for generations. They built their capital in rings so they could seal off the outer districts during a siege. Every family owes a "deep-debt," a turn providing fighters to guard the tunnels below. See [[race-dwarf-dern]].
 - **Carillon** — Artisan-academic dwarves of Urok's southwestern coast whose twin city-states, Maun and Wisgarrd, devoted themselves to music, theater, gem-craft, and magical enchantment with dwarven rigor. See [[race-dwarf-carillon]].
-- **Trakkozur** — Weathered deep-cavern dwarves of Eoga who seem primitive but are the ancient wardens who chained the titan Hykravones in Deoric beneath the Cascades of Ygg. See [[race-dwarf-trakkozur]].
+- **Trakkozur** — Travelers often take these weathered cave dwarves of Eoga for a poor mining clan. Their ancestors bound the titan Hykravones beneath the Cascades of Ygg with a command in Deoric. The Trakkozur still guard him. See [[race-dwarf-trakkozur]].
 
 <!-- mechanics -->
 
@@ -149,3 +151,9 @@ You know fragments of the language of truth. As an action, you may spend 5 HP to
 ### Zwaeron (Tundra Dwarf) — Wolf Rider
 **Passive ability.**
 You gain the Beast Companion talent as a racial ability (it does not count towards the number of talents you have). Your companion is a dire wolf with the statistics of a warhorse but with a bite attack (1d8 damage) instead of hooves. If your wolf dies, you may spend a month in the tundra to bond with a new one. You have A2 on all checks related to wolves, canines, and tracking in snow. You are immune to the effects of extreme cold and suffer no penalties from snow, ice, or blizzard conditions.
+
+<!-- author-notes -->
+- The Aureum heritage line used to describe a living underground civilization. It now matches race-dwarf-aureum, where the sun-works are ruins and only scattered communities remain.
+- The Cendelle heritage line used to credit "millennia of planar exposure" for their traits. It now matches race-dwarf-cendelle, where a single tearing of a Celesté threshold made them.
+- The detail that the plague spreads through its laughter comes from era-lost-ages.
+- The start date and prolonged exposure follow era-lost-ages.md. The date is 30,000 BSD, not 30,000 years before 3376 SD. Glyssen is a separate stack per plane-the-cosmos.md. The Uline settled deep to mine iron per race-dwarf-uline.md. The armor rite, single night of the Surry change, later change of the Hestrube and duties of the Dernish and Trakkozur follow their heritage pages. The mental attack condition follows Celestial Resonance.

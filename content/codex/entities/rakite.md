@@ -2,7 +2,7 @@
 id: "3604"
 name: "Rakite"
 entityType: region
-blurb: "The grass-sea northwest of the Kelder Mountains, home to the sign-speaking Rakiten, who follow the buffalo and hold every river sacred from source to sea."
+blurb: "The grasslands northwest of the Kelder Mountains, home to the sign-speaking Rakiten, who follow the buffalo and hold every river sacred from source to sea."
 coordinates: [51, 400]
 zoomLevel: 3
 tags: ["state", "nation", "elven", "plains", "rakite"]
@@ -18,37 +18,51 @@ review:
   archetype: ai-ok
   action: keep
 ---
-The plains northwest of the Kelder Mountains, held by the Rakiten — towering, sign-speaking elves who follow the buffalo across a grass-sea that runs from the western mountains down to the Bejeweled Sea. Rakite is not a kingdom in the way its neighbors are. It has no capital, no standing council, no border a surveyor could draw, and it does not belong to the elven confederation that binds Lenora, Illron, and Deo Esari to the south. What holds it together is a people, a law, and a lake.
+Rakite is the open grassland northwest of the Kelder Mountains, running from the western mountains down to the Bejeweled Sea. It is the country of the Rakiten, towering elves who speak only in sign and follow the buffalo. They have no capital, no standing council, and no border a surveyor could draw. The tribes share a language, a law that protects the rivers, and a lake where they all meet once a year. Rakite stands outside the elven confederation that binds Lenora, Illron, and Deo Esari to the south.
 
-#### The land
+### The land
 
-Rakite tilts from west to east, and so does every drop of its water. The rivers rise as snowmelt in the western heights — the Vokas Enrisikna and the Vokas Pendi — and run east across the plains: the Ver Kanis in the north, the Ver Pes through the forested middle country, and, below the gathering lake, the Ver Neles, the slow river that carries the whole land's water out to the coast. Between them the grass stretches unbroken for days at a stride. The Rakiten read it the way coastal peoples read a sea, and the rivers are the nearest thing the country has to roads.
+Rakite slopes from west to east, and its rivers follow the slope. Snowmelt from the Vokas Enrisikna in the west feeds the Ver Kanis, which crosses the north. The Ver Pes rises where that range meets the lower Vokas Pendi along the south. It crosses the middle of Rakite, running brown with sediment through the forested hills of the Extolmni Furis before it empties into Kro Shiik. The Ver Neles drains that lake and carries its water slowly east to the coast.
 
-The features that anchor this otherwise trackless space each carry their own entry:
+Between the rivers the grass is unbroken for days of walking. The Rakiten find their way by reading it, much as sailors read the sea. Everyone else should stay near a river, since the rivers are the nearest thing the country has to roads.
 
-- Kro Shiik — the shallow central lake, the gathering water, where every tribe meets once a year.
-- Ver Pes — the central river, brown with forest sediment, fording the Extolmni Furis before it feeds the lake.
-- Ver Neles — the lazy eastern outflow that drains Kro Shiik toward the sea, and the river Roule's colonists dam.
-- Tyror Weklis — the southern grasslands, winter range, sheltered in the rain-shadow of the Vokas Pendi.
-- Extolmni Furis — the forested hills of the middle country, crossed for travel and never camped in.
-- Drakwald Forest — the silent woodland in the southwestern corner the Rakiten will not enter.
+Kro Shiik is a long, shallow lake in the center of Rakite, and its name means "gathering water." South of it lies Tyror Weklis, the grassland where the herds and the tribes spend the winter, because the Vokas Pendi shelters it from the worst of the snow. Hunters and migrating tribes cross the Extolmni Furis along the Ver Pes but never camp there. In the southwestern corner is the Drakwald Forest, which no Rakiten will enter.
 
-#### The people
+### The people
 
-The Rakiten gave up spoken language entirely and communicate in an intricate sign, and they organize into sight-bonds — communities held together by a shared line of sight, where a single gesture can cross an encampment in moments. They keep a gift-economy, not a market, and unprovoked violence shames the giver more than the struck. Their patron is Vaeloten, the daemon of silence and the seen gesture, and a Rakiten rite is a sign held steady under the witness of everyone who can see it. The full account of the people, their making from river-clay over stone, and their other patrons belongs to the Rakiten entry; this is their country, not their anatomy.
+The Rakiten gave up spoken language entirely. They live in sight-bonds, communities whose members stay within view of one another, so that a single gesture can cross an encampment in moments. Goods pass between them as gifts, and they keep no markets. A Rakiten who starts a fight without provocation is shamed more than the person he struck.
 
-#### A river is one body
+The druids shaped the Rakiten from river-clay over a frame of stone. Among their patrons is Vaeloten, the daemon of silence and the seen gesture. In his rites a priest holds a sign steady while everyone who can see it bears witness.
 
-One law every tribe keeps, whatever else divides them, concerns water. The Rakiten hold a river to be a single living body from its springs in the western hills to its mouth at the sea — gathering water where it pools at Kro Shiik, departing water where the Ver Neles carries it on. To foul a river is the gravest crime a Rakiten can commit, graver than killing, because the harm of a fouled river travels to everyone below it and to the country itself. And fouling is not only dirt. A river must move. A river that has been stopped is not a slow river; it is a dead one. This is the law the rest of Rakite's troubles are testing, from the colony downstream to, quietly, one of Rakite's own strongest tribes.
+### The river law
 
-#### What governs Rakite
+Every tribe keeps one law, whatever else divides them. The Rakiten hold that a river is a single living body from its springs in the western hills to its mouth at the sea. They call it the gathering water where it pools at Kro Shiik, and the departing water where the Ver Neles carries it on. Fouling a river is the gravest crime a Rakiten can commit. It is worse than killing, because the harm reaches everyone who lives downstream and the country itself.
 
-Rakite sits outside the confederation entirely, and trades with it on terms that are formal, friendly, and distant. Its only pan-tribal institution is the Kro Shiik convocation, the five-day autumn gathering where the tribes broker marriages, settle feuds, carry news, and try — usually in vain — to decide anything as one people. Decisions there require consensus, and a people this independent rarely reaches it. The convocation has its own entry; what matters to the region is that when the plains must answer a question together, this is the only place an answer can be given, and lately it has not been able to give one.
+Stopping a river counts as fouling it, even if the water stays clean. The Rakiten believe a river has to move to live, so a dammed river is a dead one.
 
-#### The colony downstream
+The colonists of Roule are breaking this law on the lower Ver Neles, and one of the strongest groups in Rakite has broken it too. In the last drought the sight-bonds of the Ver Pes delta dammed the Ver Lakei, a narrow tributary in their winter range, so that rival tribes would have to ask their permission to water their herds. Nobody at the yearly gathering has been willing to accuse them.
 
-The pressure that is changing all of this comes from the east, downstream, where the Ver Neles reaches the sea. Three centuries after a plague hollowed out their home islands' interior, the halfling Honey Lords of Roule planted colonial villages — Kilik, Ilyasca, Golyayla — along the lower river, on land they insist was empty, and they dam and divert it to water foreign crops. A downstream dam does real harm to the river above it: it backs the channel into warm, stagnant slackwater, and in dry years it strands the reaches into rotting, disconnected pools, so that the gathered sacred water no longer departs. The colonists call this practical water rights. The Rakiten call it the stilling of the departing water — the killing of a living body — and at each convocation the smoke of burned grass stands a little closer on the eastern horizon. Roule has now sent a land-factor to offer payment for the diverted flow, a courtesy built to force the Rakiten to price a sacred river or be cast as the obstacle to a fair bargain. Whether the tribes answer with envoys or with riders is the question the convocation has deferred for twenty years.
+### The convocation
 
-#### The Drakwald
+The tribes act together only at the Kro Shiik convocation, a five-day gathering held at the lake each autumn. They arrange marriages there, settle feuds, and trade news. They also try to decide matters that affect all of Rakite, but a decision needs the consent of every tribe, and they rarely reach one. For the last twenty years they have failed to agree on what to do about Roule.
 
-In the southwestern corner, where the grass meets the Vokas Pendi foothills, stands the Drakwald: a woodland so silent the herds will not cross its treeline and no tribe will enter it. The Rakiten call such a place weklis-void, a sleeping emptiness — a hole where something was and is not. They do not go in, and they do not explain why, and the forest's own entry is as far as the matter has ever been pressed.
+Dealings with the elven confederation are friendly, formal, and limited to trade.
+
+### The colony downstream
+
+Roule is ruled by the Honey Lords, halflings whose ancestors settled it three centuries ago and took over the land after a plague emptied it of most of its native humans. About twenty years ago they began planting villages along the lower Ver Neles. There are now three, Kilik, Ilyasca, and Golyayla, on land the colonists insist was empty. They dam the river and divert it to water foreign crops.
+
+The dams damage the river upstream as well. The water behind them backs up, warm and stagnant, and in dry years the channel shrinks to a string of rotting pools. In those years the water that gathers at Kro Shiik no longer reaches the sea. The colonists call this practical water rights. The Rakiten call it the stilling of the departing water, and they regard it as a killing. The colonists also burn off the grass to clear new fields, and at each convocation the smoke on the eastern horizon is a little closer.
+
+Roule has now sent a land-factor, Wendel Corvos, to offer the convocation a yearly payment for the diverted water. Either answer helps Roule. If the tribes accept, they have put a price on a sacred river. If they refuse, Roule can say it offered a fair bargain and was turned down. Some of the Rakiten want to move the herds farther away, and some want to ride east and destroy the colony. Every autumn the largest group asks the others to put off the decision for another year.
+
+### The Drakwald
+
+The Drakwald stands where the grass meets the foothills of the Vokas Pendi. The wood is silent, and the herds will not cross its treeline. Rakiten oral histories tell of hunters who followed wounded game inside and never came out. The Rakiten call such a place weklis-void, "a sleeping emptiness," meaning that something was once there and is now gone. They will not explain the ban to outsiders, and the elders have decided against warning the colonists or the Lenoran traders who cross the mountains every summer.
+
+<!-- author-notes -->
+- Roule dating corrected in the prose pass. The page had the villages planted "three centuries after a plague hollowed out their home islands' interior." Per roule.md, race-halfling-arinsfold.md and kabilcuz.md, the halflings landed on Roule three centuries ago and the plague followed within two generations. Per kilik.md, the villages are about twenty years old.
+- The page used to hint that "one of Rakite's own strongest tribes" was testing the river law. It now names the Ver Pes delta sight-bonds and the Ver Lakei dam, from faction-kro-shiik-convocation.md and water-kro-shiik.md. The three positions on Roule and Wendel Corvos's name come from the same pages.
+- The Vokas Pendi is placed along the south, per vokas-pendi.md and tyror-weklis.md. The page had called both ranges "western heights."
+- The real cause behind the Drakwald is in the author notes of drakwald-forest.md.
+- The two mountain sources and the outflow follow ver-kanis.md, ver-pes.md and ver-neles.md. The loss of continuous flow in dry years follows water-kro-shiik.md. The rival sight-bonds, not their animals, request water per faction-kro-shiik-convocation.md.

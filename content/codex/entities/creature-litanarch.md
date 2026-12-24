@@ -2,7 +2,7 @@
 id: "creature-litanarch"
 name: "Litanarch"
 entityType: creature
-blurb: "A spirit that hoards the true names of the dead to stay unforgettable, ruling a court of haunts whose names only it still remembers."
+blurb: "A spirit that keeps itself from fading by reciting the true names of the dead. The haunts it rules depend on it to remember them."
 tags: ["creature", "spirit", "death-strand", "true-name", "leader"]
 weight: legendary
 atmosphere: cursed
@@ -15,35 +15,43 @@ review:
   aiWritten: false
   action: keep
 ---
-A litanarch is a spirit that kept itself from being forgotten by taking the work of remembrance away from the living. The third strand of a person, the spirit and the true name, goes up to Celestia at death and lasts only while that name is still held somewhere in living memory; let it slip out of every mind and the spirit ends for good, with no road left under it. That rule unmakes the unnamed dead by the thousand. The litanarch learned to live on the far side of it. It holds the true names of dozens of the dead and recites them without pause, so that it can never quite fall out of the world the way the forgotten do, and so that those names belong to it alone.
+A litanarch is a spirit that steals the names of the dead so that it will never be forgotten itself. The spirit is the third strand of a person, the one that carries the true name. At death it passes to Celestia and lasts only while someone remembers that name. Once nobody does, the spirit ends for good, and thousands of the unnamed dead have ended that way. The litanarch found a way around the rule. It holds the true names of dozens of the dead and recites them without pause, and as long as it keeps reciting, it cannot fade.
 
 ### The hoard
 
-It takes a name at the one moment the strand is reachable from outside, the crossing, when a person is dying or freshly dead and the spirit hangs loose at the boundary. It lifts the true name then and enters it into the litany it keeps. After that the litanarch is the only thing that still remembers that person — not their kin, not the page they were written on, only the spirit reciting them in the dark of a dead city. The held dead are not free of it. They persist because it says their names and for no other reason, and the day it stops saying a name is the day that one ends. The hoard is a debt the kept can never pay down. They go on existing entirely on loan from the thing that took them.
+The litanarch can take a name only while a person is dying or newly dead, when the spirit has come loose but has not yet crossed to Celestia. It lifts the true name out and adds it to the litany. Even a written record of the name no longer helps. In almost every case the family forgets the dead person entirely and the litanarch alone remembers.
+
+The spirits it holds are its captives. Each one goes on existing because the litanarch says its name, and if the litanarch leaves a name out, that spirit ends the same day. They depend entirely on the thing that took them, and nothing they do for it will ever earn their release.
 
 ### The court
 
-The litanarch reigns in Shtaneres, a city of Breia that died in a single instant. When the fire-and-air leyline tore loose and the detonation went through the streets, thousands were killed in the same breath, and the death-boundary tore along with them. The litanarch outlasted every one of them. The lesser haunts that still wander the ruin keep their shape only because the litanarch holds their names; they are the stranded, the ones the catastrophe caught mid-transit, and they are its subjects now. It moves through the broken streets at the head of a court that exists at its word. Stop its mouth and the court goes out all at once. They know this, and it is the whole of its rule over them.
+The litanarch reigns in Shtaneres, a city of Breia that died in a single instant. The junction of the fire and air leylines tore loose, and the detonation went through the streets and killed thousands of people at once. It also tore the boundary between the living and the dead, so some of those spirits were caught partway through their crossing and stranded in the ruin. The litanarch outlasted everyone in the city.
+
+The stranded spirits are its subjects now. They are lesser haunts who still wander the ruin, and they keep their shape only because the litanarch holds their names. It moves through the broken streets with this court behind it. If it were silenced, the whole court would end at once. The haunts know this, and it is the only reason they obey.
 
 ### The rite it keeps
 
-What the litanarch keeps is a rite gone wrong. In life the daemon Borráath set the spoken name at the family meal and the name handed down at a death, the register of a line; the litanarch keeps that devotion and has bent it into a hoard of other people's names.
+The litany is a corrupted form of an old household rite. Before he became a daemon, Borráath taught families to speak their names at the shared meal and to hand a name down when someone died. In this way each house kept a register of its line. The litanarch is still devoted to that practice, but the register it keeps is filled with names stolen from other families.
 
 ### What killing it costs
 
-The litanarch can be killed, and a clean killing blow ends it. The cost lands in the same breath. Every name it alone still held goes out of the world the instant it dies, and the whole court of the forgotten ends with it, permanently, because there was no one else left to remember any of them. Killing the thing that owns them does not free them. It finishes them. There is one way through, and it is slow work done before the blow falls. A handful of the court are not wholly the litanarch's, because they are still half-held by living kin downriver — a grandmother her grandchildren never quite stopped naming, a brother a sister still grieves. Those few can be reclaimed. Find the family, give them back the full name and the proper grieving, and the spirit comes loose from the court and takes its own road across, out of the litanarch's reach for good. Save the ones who can still be saved that way. Then the killing blow only releases the rest into a forgetting that was already theirs the day they were taken.
+The litanarch can be killed, and a clean killing blow ends it. Every name that it alone still held is forgotten in the same moment, and those spirits end permanently with it. Killing it does not free them, because nobody else is left to remember who they were.
+
+A few of the court can be saved first, though it is slow work. Their living kin downriver never forgot them completely: a grandmother whose grandchildren still use her name now and then, a brother whose sister still grieves for him. If the party finds the family, gives them back the full name, and sees the dead person properly grieved, that spirit leaves the court and crosses on its own. The litanarch cannot reach it again. Once everyone whose kin still remember something of them has been reclaimed, killing the litanarch ends only the spirits who had no other hope of being remembered.
 
 ### Hooks
 
-*The recitation on the death-day.* Every year on the same evening, a family in a downriver town hears a voice none of them taught speak a dead grandmother's whole name and the long account of her deeds, more complete than any of them could give. It is bait. The litanarch is calling them upriver to the dead city, and the perfect recitation is the lure set on the hook.
+*The recitation on the death-day.* Every year on the same evening, a family in a downriver town hears a strange voice speak their dead grandmother's whole name and a long account of her deeds, more complete than any of them could give. The voice is the litanarch's, and it is bait. It wants the family to follow the recitation upriver to the dead city.
 
-*The names won't keep.* A frontier town's recent dead will not stay remembered, their names sliding off their own children within a week of the burial. Something is reaching out past Shtaneres and drawing name-thieves toward it to bring it fresh names, and the town sits at the edge of that reach. Whoever follows the thefts upriver finds a court that has begun to grow.
+*The names won't keep.* A frontier town cannot remember its recent dead. Within a week of a burial, even the dead person's children have lost the name. The litanarch has begun reaching out past Shtaneres and drawing name-thieves to it, so that they will bring it fresh names, and the town sits at the edge of that reach. Whoever follows the thefts upriver finds that the court has begun to grow.
 
-*The noble who would be kept.* A dying noble fears the ordinary forgetting that ends a spirit more than he fears death, and he has worked out what the litanarch offers — to be held forever as a subject rather than risk fading out of the world. He means to bargain his way into the hoard. Someone has hired a crew to stop him before he reaches the ruin, or to deliver him there; the contract does not say which, and the two people who signed it do not agree.
+*The noble who would be kept.* A dying noble is less afraid of death than of being forgotten afterward, and he has worked out what the litanarch offers. He would rather be held forever as its subject than risk his spirit ending, so he means to bargain his way into the hoard. Two people have signed a contract hiring a crew to deal with him. One wants him stopped before he reaches the ruin and the other wants him delivered there, and the contract does not say which.
 
-*The reclamation contract.* A Breia salvage company will pay well to clear whatever reigns in Shtaneres so the site can finally be worked. They do not know that the killing blow erases a dozen of the old dead in the same instant it lands, and they do not know that some of those dead are their own crew's ancestors, kept in a court none of the living can see.
+*The reclamation contract.* A Breia salvage company will pay well to clear whatever reigns in Shtaneres so the site can finally be worked. The company does not know that the killing blow will also end dozens of the old dead. Some of them are ancestors of its own crew, held in a court that none of the living can see.
 
 <!-- author-notes -->
+The family exception applies to partial memories of a few captives, not every surviving descendant. The junction has two leylines (shtaneres and breia), whatever caused the catastrophe.
+
 GM answers (mysteries-must-have-answers):
 
 CANON. Third strand consumed verbatim from world-systems-invariants.md / systems/first-death.md: soul→Astral, shadow→Malstaris, spirit (self + true name)→Celestia, the spirit lasting ONLY while the name is remembered somewhere, forgotten = permanently ended with no road left. The litanarch lives on the far side of that one rule. SPIRIT STRANDED MID-TRANSIT extends the specter "soul/shadow held mid-transit" precedent to the THIRD strand (same move the lacuna cluster runs); flagged as an extension, not a new mechanic. VIOLENT MASS DEATH WEARS THE BOUNDARY THIN reuses the lacuna's battlefield framing (thin places at deathbeds/battlefields/worn boundaries) — flagged as extension. Shtaneres (id 3677) is an EXISTING ruins entity: "an ancient city in Breia, built at the intersection of fire and air leylines... destroyed long ago... by magical catastrophe." I assert NOTHING new about the leyline mechanic beyond "the detonation killed the city in an instant" — consistent with the existing entity's fire/air-leyline catastrophe; I do not touch Hermelia's Spires / the fire-spine, which is a later structure risen from the ruins. Breia named for autolink, lore not restated.
@@ -54,10 +62,12 @@ DEDUP / WHAT IT IS NOT (stated in body, "Not the name-eater"):
 - vs revenant: not addressed here (handled by grudgefast); the litanarch is a name-hoarder, not a wronged person kept by will.
 NOT UNDEAD: aberration (spirit); rotated disclaimer is "Kept From Crossing" in the statblock and "no road runs beneath it" register, never the opener.
 
-RESOLUTION BEAT = NONE (decisive-kill-with-a-cost), per batch tally (4×none + 1×disgorge). NO residue section, NO rescue-clock. The killing blow IS decisive; the cost is the moral lever (it erases the dozen it alone remembered). INVERSION (grounded, per lore-complication): a few of the court are still half-held by living kin downriver and CAN be reclaimed — named and grieved by that family — at which point they leave the court and cross on their own. Save those first; the blow then only releases the rest into a forgetting already theirs. This keeps the strand-loss honestly permanent while handing the GM a live moral choice.
+RESOLUTION BEAT = NONE (decisive-kill-with-a-cost), per batch tally (4×none + 1×disgorge). NO residue section, NO rescue-clock. The killing blow IS decisive; the cost is the moral lever (it erases the dozens it alone remembered). INVERSION (grounded, per lore-complication): a few of the court are still half-held by living kin downriver and CAN be reclaimed — named and grieved by that family — at which point they leave the court and cross on their own. Save those first; the blow then only releases the rest into a forgetting already theirs. This keeps the strand-loss honestly permanent while handing the GM a live moral choice.
 
 EDGE (one only, one direction; reverse computes): culture/worships → daemon-borraath. Justification: Borráath = fatherhood/lineage/INHERITANCE OF NAME (the lineage register, the spoken name at the meal), a dead Golden Age daemon (~75kya). The litanarch keeps that devotion turned monstrous — the worship of the inherited name bent into a hoard of stolen ones. Authored worshipper-side; reverse computes; deliberately NOT createdBy (avoids the deferred daemon-spawning/lineage mechanic — the daemon is principle-in-prose and object of worship, never the litanarch's maker). NO second edge: Shtaneres/Breia stay prose-only autolinks. Target daemon-borraath verified to resolve.
 
 NAME. "Litanarch" — coined: litany (the unceasing recitation of held names) + -arch (ruler of the court). The -arch head is distinct from the batch's other heads (-fast/-wane/-stone/-mote) and not a retired/saturated pattern. grep -ri "litanarch" across content/codex/ = clean before commit.
 
 ROLE/STATBLOCK: role leader (Recite the Roll / Recite a Name buff its remembered court; The Court Heeds It; Sovereign's Rebuke); CR 14, PB +5; SRD chassis ~lich/archmage-tier solo with legendary + lair + regional effects. Toll a Name is the signature (Entered → name taken into the hoard on death). Hoard of Names trait carries the on-death "every name it alone held is forgotten" cost. No scholar attribution (approval-gated); hook quest-givers unnamed.
+
+PROSE PASS. The reclamation hook said the killing blow erases "a dozen" of the dead; now "dozens," matching the opening paragraph and the statblock's Hoard of Names trait. The names-won't-keep hook now says outright that the "something" reaching past Shtaneres is the litanarch.

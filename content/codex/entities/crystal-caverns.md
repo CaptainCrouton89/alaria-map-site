@@ -16,81 +16,68 @@ review:
   action: keep
   notes: "Crystal Caverns: submarine leyline-intersection lore beneath New Chimea's coast; geography consistent with coastal coord [306,257]. Very long (~8.6k chars) but specific and on-theme, not generic filler; keep."
 ---
-The Crystal Caverns lie beneath the coastal waters of New Chimea, a network of submarine caves that extends for miles beneath the seafloor. They are the only known location where Force and Earth leylines intersect underwater, and this intersection has produced something unique: crystals that grow under magical pressure, storing immense kinetic potential within their lattices.
+The Crystal Caverns are a network of submarine caves beneath the coastal waters of New Chimea, running for miles under the seafloor. They are the only known place where a Force leyline and an Earth leyline cross underwater. The crystals that grow at the crossing store enormous amounts of kinetic energy, and they are among the most prized magical resources on the Emerald Coast.
 
-The crystals are among the most valuable magical resources on the Emerald Coast. They are also keeping the region from tearing itself apart.
+Those crystals also absorb the strain between the two leylines. New Chimea is cutting them out faster than they grow back, and the coast has begun to shake and sink as a result.
 
-#### The Leyline Intersection
+### The leyline crossing
 
-Where the Dynus (Force) and Golus (Earth) leylines cross, their energies do not harmonize. They grind.
+The two leylines are Dynus, which carries Force, and Golus, which carries Earth. Golus energy holds stone still. Dynus energy is always pushing to be released, so the two strain against each other where they meet. If nothing relieved that strain, shockwaves would run down both leylines and could set off earthquakes across the Emerald Coast.
 
-The Earth leyline seeks stability—stone wants to be stone, unmoved and eternal. The Force leyline is pure kinetic potential, energy seeking release, pressure demanding outlet. Where they meet, these opposing natures create friction at a metaphysical level. Left unchecked, the intersection would destabilize catastrophically, sending shockwaves through both leylines that could trigger earthquakes across the Emerald Coast.
+The crystals relieve it. Over millennia, Golus energy has grown them in the rock around the crossing, where they soak up the excess Force and hold it. They grow slowly and keep absorbing for centuries, so the older a crystal is, the more power it contains.
 
-The crystals are the Earth leyline's solution.
+The growing crystals also made the caves, by displacing the stone around them. The chambers and passages that divers swim through today were opened this way. The network is still expanding, too slowly for a human observer to notice.
 
-Over millennia, the Golus energy has grown crystalline formations that absorb excess Force energy, converting destructive pressure into stored potential. The crystals are pressure valves—safety mechanisms that prevent the intersection from achieving critical instability. They grow slowly, accumulating force magic over centuries, and the older crystals contain proportionally more stored power.
+### What the crystals do
 
-The caverns exist because the crystals carved them. As formations grew, they displaced stone, creating the network of chambers and passages that divers now navigate. The caves continue to expand as new crystals form, though the process is far too slow for human observation.
+The crystals light the caverns a shifting blue-white. Small ones glow steadily. Larger and older ones are brighter, and the largest flare and dim in a slow rhythm that follows the pulses of the leyline.
 
-#### Crystal Properties
+When a crystal shatters, it releases its stored force in the direction that force was moving when the crystal absorbed it. This property is called "frozen intent." A crystal that grew in an underwater current may fire a horizontal blast. One that grew during an earthquake may discharge straight down into the stone. The oldest and largest have absorbed so many forces over the centuries that they fire in several directions at once, and nobody can predict which.
 
-The crystals pulse with visible force energy, casting the caverns in shifting blue-white light. Their glow intensifies with size and age—the smallest formations emit a steady luminescence, while the largest ancient crystals flare and dim in slow rhythms, their stored energy ebbing and flowing with the leyline's pulses.
+Experienced harvesters read a crystal before they cut it. Striations inside it show the direction of the force, and variations in color suggest how strong it is. A skilled reader can tell which formations to leave alone, but even the ones judged fit to harvest can go off.
 
-Each crystal contains what scholars call "frozen intent": force magic shaped by purpose. The crystals store directed kinetic energy. When a crystal shatters, the released force doesn't explode randomly. It executes.
+### The harvest
 
-A crystal that formed while absorbing the force of an underwater current might release that force as a horizontal blast when broken. One that grew during an earthquake might discharge its energy downward, into the stone. The oldest and largest crystals have absorbed so many different forces over so many centuries that their release patterns become unpredictable—multiple vectors of destruction firing simultaneously in different directions.
+New Chimea controls the main approaches to the caverns and has built an industry on them. Its crystal divers are mostly Kendor citizens, or humans with magical water-breathing. They train from youth and spend years learning to read formations before they are permitted to harvest.
 
-Experienced harvesters learn to read the crystals before cutting. The internal structure reveals the crystal's dominant "intent"—striations that indicate directional force, color variations that suggest magnitude, patterns that experienced eyes can interpret as warnings or opportunities. A skilled crystal reader can identify which formations are relatively safe to harvest and which should be left untouched.
+A diver separates the crystal from the cavern wall with a specialized chisel, striking at precise angles and in a set rhythm so that the stored energy is not triggered. The work depends on a feel for the crystal's internal structure. The failure rate among harvesters is about one in fifty. Divers regularly die in the caverns.
 
-Relatively safe. Never actually safe.
+Intact crystals go up to the surface for mages and artificers. They power siege weapons that strike with impossible momentum, and barriers that repel physical attacks. Shipwrights build them into astral ships to provide emergency acceleration when the Aether engines fail. A single large crystal can be worth more than a merchant vessel.
 
-#### The Harvest
+### The failing balance
 
-New Chimea controls the primary approaches to the Crystal Caverns and has built an industry around their exploitation. Crystal divers are trained from youth, typically Kendor citizens or humans with magical water-breathing, and spend years learning to read formations before they're permitted to harvest.
+For centuries before systematic harvesting began, the caverns kept the crossing stable. New crystals grew to absorb new pressure, and old ones were compressed into the deepest stone. Each crystal cut from the wall leaves the crossing less able to absorb pressure. New Chimea's crews remove them faster than they can regrow.
 
-The standard technique involves specialized chisels that separate crystals from the cavern walls without triggering their stored energy. This requires precise angles, specific rhythms of impact, and an intuitive understanding of the crystal's internal structure. A successful harvest produces intact crystals that can be transported to the surface, where mages and artificers use them in a variety of applications.
+The damage is still hard to see, but it is accelerating. Minor earthquakes on the Emerald Coast have increased by 40% over the past century, and sections of the coastline have measurably subsided. The caverns are more dangerous too. Divers are being crushed by pressure differences that crews once passed through safely, and chambers that had always been stable have collapsed without warning.
 
-Force crystals power siege weapons that strike with impossible momentum. They enable barriers that repel physical attacks. They're used in the construction of astral ships, providing emergency acceleration when conventional Aether engines fail. A single large crystal can be worth more than a merchant vessel.
+The states along the Emerald Coast still do not understand the danger. They ignored the warnings of the few scholars who traced the increase in earthquakes to the harvest. The nations of the Jungles of Godahi depend too heavily on the profits of the crystal trade to give it up.
 
-The failure rate among harvesters is approximately one in fifty. The caverns add new bodies regularly.
+At the present rate of harvesting, the crossing is expected to fail within two to three centuries. If the pace increases, it could fail within decades. All the remaining crystals will shatter at the same moment and release centuries of stored force. The shockwave will travel both leylines, causing earthquakes along the entire Golus network and discharges of force along Dynus.
 
-#### The Stability Crisis
+### The deepest chambers
 
-The Emerald Coast nations do not understand what they are doing.
+The caverns extend far beyond the areas divers can safely reach. The passages to the deepest chambers are too narrow for ordinary exploration, or choked with crystal, or under too much pressure. Surface divers who go too far do not return, so no verified account of these chambers exists on land.
 
-Every crystal removed from the caverns represents stored force energy that is no longer dampening the leyline intersection. In the centuries before systematic harvesting began, the caverns maintained perfect equilibrium—new crystals grew to absorb new pressure, old crystals were compressed into the deepest stone, and the intersection remained stable.
+Crystal divers tell stories about them all the same. They describe crystals the size of houses, holding force from before humans arrived on the Emerald Coast, and crystals that have grown together into something like architecture, as if the Earth leyline were trying to build. They also describe chambers where the force in the crystals distorts the water into phantom movements and half-seen shapes, and they think that force may be starting to become aware.
 
-The balance no longer holds. New Chimea's harvesting operations have removed crystals faster than they can regrow. The intersection is destabilizing.
+The Kendor who live nearest the caverns refuse to say what their ancestors saw there. They do have a name for something in the depths, the First Pressure. It may be a crystal, a larger formation, or a living entity. It is older than the crossing, and it may be the reason the two leylines cross here.
 
-The signs are subtle but accelerating. The Emerald Coast has experienced a 40% increase in minor earthquakes over the past century. Sections of coastline have subsided by measurable amounts. The caverns themselves are becoming more dangerous—pressure differentials that divers once navigated safely now crush the unwary, and previously stable chambers have collapsed without warning.
+### Access and territorial claims
 
-A few scholars have noticed the correlation between harvesting and seismic activity. Their warnings have been ignored. The crystal trade is too profitable, and the nations of the Jungles of Godahi cannot afford to surrender it.
+New Chimea formally controls access to the caverns. It runs harvesting stations from the port of Garum and from an offshore platform called Crystalwatch. All legal crystal trade goes through Chimeyan brokers, and unauthorized diving is punishable by execution.
 
-The intersection will eventually reach a critical point. When it does, the remaining crystals will shatter simultaneously, releasing centuries of accumulated force magic in a single catastrophic event. The resulting shockwave will propagate through both leylines, triggering earthquakes along the entire Golus network and force discharges along the Dynus leyline.
+The network is too large to patrol completely. Smugglers from Vystrilik use secondary entrances along the coastal border, and Eoga runs black-market dives from hidden coves. Da Trang is supposed to be New Chimea's ally, but it has been caught harvesting without permission as well.
 
-Current estimates suggest this will occur within two to three centuries if harvesting continues at present rates. Accelerated harvesting could trigger it within decades.
+Kendor communities hold traditional claims to certain sections of the caverns. New Chimea recognizes these claims on paper and frequently violates them. The Kendor understand that the crystals keep the crossing stable, and they have begun sabotaging harvesting operations in the most critical areas.
 
-#### The Deepest Chambers
+### The Cendoriln sabotage
 
-The Crystal Caverns extend far beyond the areas that divers can safely reach. The deepest chambers—accessible only through passages too narrow, too pressure-intensive, or too crystal-choked for conventional exploration—contain formations unlike anything seen in the harvested regions.
+The saboteurs are Cendoriln, deep-cave Kendor whose claims here predate New Chimea by centuries. They hold the chambers nearest the crossing. No surface diver has ever come back from those galleries. The Cendoriln can tell how well the crystals are absorbing the pressure at the crossing.
 
-Rumors persist of crystals the size of houses, pulsing with accumulated force from before humans arrived on the Emerald Coast. Of crystals that have grown together into structures that resemble architecture, as if the Earth leyline were trying to build something. Of chambers where the stored intent in the crystals creates visible distortions in the water, phantom movements and half-seen shapes that suggest the force magic is beginning to achieve something like awareness.
+For generations they resisted passively. They kept to their own sections, refused to trade in cut crystal, and let the harvesters believe the deep galleries were impassable. The earthquakes ended their patience. They now foul safe routes and mark sound crystals as unstable. Sometimes they steer an overconfident crew into a chamber that closes behind it, and because those divers never surface, the next crew gets no reliable account of what happened.
 
-The Kendor who live nearest the caverns refuse to speak of what their ancestors saw in the deepest places. They refer to something called the First Pressure—a crystal or formation or entity that predates the intersection itself, that may have caused the leylines to cross in this specific location.
-
-No verified accounts of the deepest chambers exist. The divers who venture too far don't return, and the crystals keep their secrets in frozen silence.
-
-#### Access and Territorial Claims
-
-New Chimea maintains formal control over Crystal Cavern access, operating harvesting stations from the coastal city of Garum and the offshore platform known as Crystalwatch. All legal crystal trade flows through Chimeyan brokers, and unauthorized diving is punishable by execution.
-
-In practice, the cavern network is too extensive to patrol completely. Smugglers from Vystrilik access secondary entrances along the coastal border. Eoga runs black-market diving operations from hidden coves. Even Da Trang, supposedly allied with New Chimea, has been caught operating unauthorized harvests.
-
-The Kendor communities maintain traditional claims to certain cavern sections, which New Chimea technically recognizes but frequently violates. Relations between surface harvesters and Kendor inhabitants remain tense—the Kendor understand the stabilization function that surface nations ignore, and they have begun sabotaging harvesting operations in the most critical areas.
-
-The communities running the sabotage are Cendoriln, the deep-cave Kendor whose claims here predate New Chimea by centuries. They hold the chambers nearest the intersection, galleries no surface diver reaches and returns from, and they read the crystal balance the way a geomancer reads a failing fault. For generations their resistance was passive: they kept to their own sections, refused to trade in cut crystal, and let the harvesters believe the deep galleries were simply impassable. The seismic toll ended that patience. Now they work against the operations directly, fouling safe routes and marking sound crystals as unstable, or steering an overconfident crew toward a chamber that closes behind it; a diver who never surfaces leaves no account the next crew will trust. What warning reaches land comes through the Pelaendor, the wanderers who carry word to the coastal courts that the harvest is unmaking the thing it sells.
-
-A quiet war is being fought in the Crystal Caverns. New Chimea assumes it is about profit. The Kendor know it is about survival.
+The Cendoriln keep no envoys on land. Wandering Kendor called the Pelaendor carry their warnings to the coastal courts. They explain that the Kendor are trying to stop the collapse of the caverns. New Chimea still thinks the fight is over profits.
 
 <!-- author-notes -->
 Wave-4 addition (crystal writer): named the Cendoriln (race-kendor-cendoriln) as the deep-cave Kendor running the sabotage, and the Pelaendor (race-kendor-pelaendor) as the wanderer-liaisons who carry warnings to surface courts. This subrace assignment is a provisional authorial pick for Silas's review/veto — the original body said only "the Kendor." Grounding: Cendoriln are deep-trench/cave specialists (master secret-keepers, willing to use fear and indirect violence; their existence among the Riptear is known only through "rare Pelaendor encounters" per race-kendor-cendoriln.md), so they fit cave-cavern habitation and covert sabotage; Pelaendor are the nomadic contact-bearers. The inhabitedBy edge to race-kendor-cendoriln lives in this file's frontmatter. The leyline cross-link edges (channels → 3030) are authored on magic-force.md and magic-earth.md, mirroring their existing channels → 1316 (Circle of Stone). No individual Kendor was named.
+- Garum is called a port because garum.md identifies it as a town on the coast of Vystrilik. The coastal states still do not understand the danger (emerald-coast.md). The Cendoriln keep no envoys above the water (race-kendor-cendoriln.md). The stories of the deepest chambers are attributed to the crystal divers.

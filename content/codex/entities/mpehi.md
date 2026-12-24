@@ -2,7 +2,7 @@
 id: "3761"
 name: "Mpehi"
 entityType: city
-blurb: "The city of gold and chains, where a dragon sleeps beneath the streets and the ruling family's touch turns flesh to metal."
+blurb: "A gilded Free Isles city-state built over a chained dragon, whose bargain with the ruling Gattorini lets their patrón turn objects to gold by touch."
 coordinates: [203.49, 418.85]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation", "free-isles"]
@@ -16,42 +16,55 @@ review:
   action: keep
   notes: "Coherent, on-theme (Gattorini/Bathemiel/gold). Placement matches map cluster center. Keep."
 ---
-The city of gold and chains, where a dragon sleeps beneath the streets and the ruling family's touch turns flesh to metal. Mpehi is the second wealthiest of the Free Isles city-states, and the most feared. The Gattorini family has held power here for longer than anyone can count, bound to their patron Bathemiel by a bargain whose terms have been forgotten—but whose price is still being paid.
+Mpehi is the second wealthiest of the Free Isles city-states and the most feared. The Gattorini family has ruled it for longer than anyone can count. Their wealth comes from Bathemiel, a dragon chained in the caverns beneath the city, which gives each patrón, the family's ruling head, the power to turn objects to gold by touch. The exact words of that bargain are sealed in a vault that no later patrón has been able to open.
 
-#### The City
+### The city
 
-Mpehi sprawls across a cluster of connected islets linked by bridges of gold-veined stone. The architecture is heavy, fortress-like, built from dark volcanic rock quarried from the island's interior—but every surface gleams with gilded ornamentation. Gold leaf covers domes, lines doorframes, traces patterns on street cobblestones. The effect is gaudy, overwhelming, deliberately intimidating. This is a city that wants you to know it could buy you.
+Mpehi covers a cluster of islets joined by bridges of gold-veined stone. Its buildings are as heavy as fortresses, made of dark volcanic rock quarried from the island's interior and covered in gilding. There is gold leaf on the domes and around the doorframes, and gold patterns run across the cobblestones. The effect is gaudy, and the Gattorini intend it to intimidate visitors.
 
-The streets are narrow and winding, designed centuries ago to confuse invaders. Old fortifications have been converted into pleasure houses and gambling dens, arrow slits now windows for watching the crowds below. The harbor is smaller than Kokotintin's but fiercely defended—chain booms can seal it in minutes, and the watchtowers are always manned.
+The streets are narrow and winding because they were laid out centuries ago to confuse invaders. The old fortifications now hold pleasure houses and gambling dens, where customers watch the crowds below through the arrow slits. The harbor is smaller than Kokotintin's and heavily defended. Its watchtowers are always manned, and chain booms can seal it in minutes.
 
-Beneath the city, in caverns that predate human settlement, Bathemiel sleeps. The dragon's presence can be felt in subtle ways: warmth rising through the stones, a faint vibration during deep night, the occasional tremor that sends gold-plated fixtures rattling. The Gattorini palazzo sits directly above the primary cavern. They call it the Golden Seat.
+Bathemiel sleeps in caverns that are older than any human settlement here. People in the city notice the dragon as warmth rising through the stones and a faint vibration late at night. Now and then a tremor rattles the gold-plated fixtures. The Gattorini palazzo, called the Golden Seat, stands directly above the main cavern.
 
-#### The Gattorini Family
+### The Gattorini family
 
-The Gattorini are the oldest of the four families, and the strangest. Their obsession with gold extends beyond wealth—they believe it purifies, protects, sanctifies. Family members are ritually gilded at important life moments: gold leaf pressed to the forehead at birth, golden jewelry bonded to the flesh at coming-of-age, golden death masks sealed over faces before burial. The family crypt is said to contain centuries of golden corpses. Outsiders read the gilding as vanity. Within the family it is nearer to a pact with the gift itself: every patrón who has wielded Bathemiel's blessing comes, in the end, to feel gold creeping through their own flesh, the blood thickening toward metal and the heart slowly setting, and the ritual is the Gattorini meeting that terror on its own terms — claiming the gold before it can claim them. It never works. Most patróns spend their last years certain the change has reached them, and several have died clawing at their skin.
+The Gattorini are the oldest of the four ruling families of the Free Isles, and the strangest. They believe gold purifies and protects whatever it covers, and that it makes a thing holy. A newborn has gold leaf pressed to the forehead. At coming-of-age, golden jewelry is bonded to the flesh, and before burial a golden death mask is sealed over the face. The family crypt may hold centuries' worth of gilded bodies.
 
-**Donna Serephina** rules with cold efficiency, maintaining Mpehi's position through calculated marriages, strategic violence, and the ever-present threat of her touch. Cross her, and your most prized possession becomes worthless gold—your ship's wheel, your heirloom blade, your wife's portrait. She rarely needs to demonstrate twice.
+Outsiders take the gilding for vanity, but the family does it out of fear. Every patrón who has used Bathemiel's gift has come to feel gold creeping through their own body, with the blood thickening toward metal and the heart slowly setting. The Gattorini gild themselves in the hope that gold they have chosen to wear will not take them by force. The rites have never stopped the fear. Most patróns spend their last years certain that the change has reached them, and several have died clawing at their skin.
 
-The family maintains a corps of golden-masked enforcers called the *Mani d'Oro*—the Golden Hands. They're recognizable by their gilded masks, golden gauntlets, and absolute silence. They don't make threats. They make examples.
+The current patrón, Donna Serephina, is cold and efficient. She keeps Mpehi's position through calculated marriages, violence when it is useful, and the threat of her touch. She punishes people who cross her by turning the possession they value most to gold, which ruins it for them. It might be a ship's wheel, an heirloom blade, or a portrait of the victim's wife. She rarely has to do it to the same person twice.
 
-#### The Arena
+Her enforcers are the *Mani d'Oro*, the Golden Hands. They wear gilded masks and golden gauntlets, and they never speak. They give no warning before they hurt someone, and they do it where others will see the result.
 
-Mpehi's coliseum—the *Fossa d'Oro*, the Golden Pit—is smaller than Kokotintin's but more brutal. The fights here tend toward lethality; survival rates are lower, and the crowds prefer decisive endings. The arena floor is sprinkled with gold dust before each match, turning the sand glittering and slick.
+### The arena
 
-Gladiators who please the Donna receive gilded weapons and armor—worthless for combat but invaluable as status symbols. Champions are sometimes offered a choice: a fortune in gold, or one touch from the Donna's bare hand on an object of their choosing. Most take the fortune. The smart ones take the touch.
+Mpehi's coliseum is the *Fossa d'Oro*, the Golden Pit. It is smaller than Kokotintin's and more brutal. Fewer gladiators survive their bouts here, and the crowds prefer a fight that ends decisively. Before each match the sand is sprinkled with gold dust, which makes it glitter and leaves it slick underfoot.
 
-#### Economy
+Gladiators who please the Donna receive gilded weapons and armor, which are useless in a fight and highly prized as status symbols. She sometimes offers a champion a choice between a fortune in gold and one touch of her bare hand on an object the champion names. Most take the fortune, but a champion who chooses the right object could get more gold from a single touch.
 
-Mpehi's economy runs on gold and fear. The Gattorini don't need to trade—they can create wealth from nothing—but they choose to, maintaining the pretense of legitimate commerce. Their real power comes from lending: Gattorini gold funds half the merchant ventures in the Free Isles, and the interest rates are murderous. Default, and the Mani d'Oro come calling.
+### Economy
 
-The city also specializes in luxury goods: goldsmiths, jewelers, artisans who work with precious metals. Rich merchants from across Alaria commission work here, paying premium prices for the prestige of Mpehi craftsmanship. Much of this gold is transformed by the Donna personally, guaranteeing authenticity.
+The Gattorini can make gold whenever they want it, so they have no need to earn money by trade. They trade anyway, to keep up the appearance of legitimate commerce. Their real power comes from lending. Gattorini gold funds half the merchant ventures in the Free Isles, at murderous rates of interest, and the Mani d'Oro collect from anyone who defaults.
 
-#### The Dragon's Price
+The city is also known for its goldsmiths, its jewelers, and other artisans who work in precious metals. Rich merchants from across Alaria commission pieces here and pay a premium for the prestige of Mpehi work. The Donna makes much of the gold herself, so buyers can be sure it is genuine.
 
-Bathemiel's bargain is coming due. Donna Serephina has begun dreaming of golden hands—her own hands—reaching up from the earth and pulling her down into the caverns. The dreams are getting more frequent. The dragon's messages, once cryptic, have become demands: *bring me the blood of a willing sacrifice. Bring me a soul that chooses the chain.*
+### The dragon's price
 
-The Donna hasn't told her family. She's been quietly researching alternatives—ancient texts, planar scholars, anyone who might know how to break a dragon's bargain. So far, nothing. The Blood Pact offers her nothing here either: there is no arena bout to win and no council ruling that can discharge a debt owed to the thing beneath the city, which is the other reason she keeps it quiet—the day the families learn of it, they will reach past the pact rather than honor a procedure it never had. The Gattorini have been paying Bathemiel's price for centuries. Soon, someone will have to pay the principal.
+For centuries the Gattorini have paid for Bathemiel's gift by tending the caverns and keeping its chains sound. Now the dragon is asking for a life as well, and someone will soon have to answer it. Donna Serephina dreams that her own hands, now gold, reach up out of the earth and pull her down into the caverns. The dreams are coming more often. The dragon's messages used to be cryptic, and now they are demands: *bring me the blood of a willing sacrifice. Bring me a soul that chooses the chain.*
 
-The oldest layer of the family papers says plainly what the dragon is asking for, and the Donna has read it. Bathemiel does not want out. It wants to be let go, to die having paid, and the only coin it will take is a living soul that chooses the chain in its place. Knowing this has changed nothing about how she spends her days: every hour with planar scholars, learning how to break the bargain, is an hour spent perfecting the one outcome that guarantees the dragon never gets what it asked for. Free the Gattorini of Bathemiel and you leave Bathemiel chained forever, its debt standing and its patience finally spent.
+The oldest of the family papers explain what this means, and the Donna has read them. Bathemiel chained itself, as penance for something it did, and it does not want to be freed. It wants to finish paying its debt and die. According to the papers, it can do that only if a living soul freely chooses to take its place in the chains.
 
-The family tried the other road exactly once. Don Vittore Gattorini, a patrón of the early centuries, understood the bargain and went down to honor it, alone and ungauntleted, offering himself for the chain. He never came back up, and the dragon did not die. The account of what he found is kept in the family papers, not the sealed vault, and Serephina is the first patrón in generations to have read it through. It is why she wears the gauntlets. It is why she has not gone down.
+The family has tried this once. Don Vittore Gattorini, a patrón of the early centuries, understood what the dragon was asking for and went down alone, without gauntlets, to offer himself. The chains closed on him and he never came back up, but the dragon did not die. A willing substitute also has to be able to bear the dragon's whole penance, and no mortal soul can, so a second mortal volunteer would fail the same way. The account of what he found is kept with the family papers, outside the sealed vault, and Serephina is the first patrón in generations to have read it through. It is the reason she wears gauntlets and the reason she has not gone down herself.
+
+She is looking for a way to break the bargain instead, and has been quietly searching ancient texts and consulting planar scholars. So far she has found nothing. If she succeeds, the Gattorini will be free of Bathemiel, but the dragon will stay chained forever, with its debt unpaid and its patience gone. She knows this and keeps looking.
+
+She has told no one in her family about the dreams or the demand, and she is hiding both from the other three ruling families. The Blood Pact sends disputes between the families to the arena, but no bout or council ruling can settle a debt to a dragon. Once the other families learn what Bathemiel is asking for, they will go outside the pact and call an emergency council to force an answer.
+
+<!-- author-notes -->
+- The gift works on objects only. The blurb used to say the family's touch "turns flesh to metal", which contradicted creature-bathemiel ("non-living matter"). The patróns' sense of gold spreading through their own bodies is the madness that comes with the gift.
+- The bargain's terms used to be "forgotten" here. creature-bathemiel and the Chained Caverns page (3763) both say they are sealed in a vault no later patrón has opened. The family papers are separate from the vault and can be read.
+- Don Vittore is still chained below; creature-bathemiel holds the full account, and the reason given here for his failure comes from it. Keep the two pages consistent.
+- That Bathemiel chained itself as penance, and that the Gattorini pay for the gift by tending the caverns and chains, come from creature-bathemiel. The emergency council outside the Blood Pact comes from free-isles.
+- Open: creature-bathemiel says the gift works on "matter that has never lived", but the ship's wheel and the portrait here would be wood and canvas.
+
+- The original treats the contents of the family crypt as a report. The possible value of a champion's choice is an inference, not a guarantee from the Donna.

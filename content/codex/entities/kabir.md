@@ -2,7 +2,7 @@
 id: "2519"
 name: "Kabir"
 entityType: region
-blurb: "The northeastern Kingdom of Fire, facing the Sea of Merchants."
+blurb: "The northwestern Kingdom of Fire, facing the Sea of Merchants."
 coordinates: [97, 223]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -22,49 +22,54 @@ review:
   action: keep
   notes: "Trimmed King Rashaan character bio, detailed merchant house breakdowns (Emberfin/Coalgrip/Ashmarket), and speculative Calculation section ('in a century...'); kept lighthouse flame, position/borders, culture, military, Tarkhon trade tension."
 ---
-The northeastern Kingdom of Fire, facing the Sea of Merchants. The wealthiest of the four kingdoms, built on trade rather than tradition. Where Yaif preserves the past and Gissemari creates beauty, Kabir makes money—and uses that money to maintain Neferati influence in a world that would rather forget them.
+Kabir is the northwestern Kingdom of Fire, facing the Sea of Merchants, and the wealthiest of the four. Its money comes from trade, and it uses that money to keep the Neferati influential in a world that would rather forget them.
 
-#### Position and Borders
+### Position and borders
 
-Kabir occupies the northeastern portion of the Neferati peninsula:
-- **West**: Yaif
-- **South**: Gissemari
-- **North and East**: The Sea of Merchants, with direct access to major trade routes
+Kabir occupies the northwestern corner of the Neferati peninsula. Yaif lies to the east and Gissemari to the south. The Sea of Merchants is to the north and west, and the major trade routes across it are within easy reach of Kabir's ports.
 
-The coastline is gentler here than in Yaif—natural harbors, sandy beaches between volcanic headlands, and ports that have welcomed traders for millennia.
+The coast is gentler here than in Yaif. Sandy beaches run between volcanic headlands, and traders have been putting in at its natural harbors for millennia.
 
-#### The Flame of the Lighthouse
+### The Flame of the Lighthouse
 
-Kabir's Eternal Flame burns in the **Great Lighthouse of Kabir**—a tower rising from a rocky promontory at the harbor's mouth. The flame has guided ships safely to port since before human memory, never wavering, visible forty miles at sea. The priests who tend it are also harbor pilots, guiding ships through the treacherous approaches. Sacred fire put to practical use: a duality that defines the kingdom.
+Each Kingdom of Fire keeps an Eternal Flame. Kabir's burns in the Great Lighthouse of Kabir, a tower on a rocky promontory at the mouth of the harbor of Al Iwash, the capital. Ships have steered by it since before human memory. It never wavers, and it can be seen from forty miles out at sea. The approaches to the harbor are treacherous, so the priests who tend the flame also work as harbor pilots and guide ships in.
 
-#### Terrain and Climate
+### Terrain and climate
 
-Hot but less arid than Yaif, thanks to sea breezes and more reliable rainfall. The coastal lowlands support intensive agriculture—vegetables, fruits, and the famous Kabiri peppers that burn hotter than any spice known. Most of Kabir's population clusters along the coast, where the trade is.
+Kabir is hot, but sea breezes and more reliable rain keep it less arid than Yaif. Farms cover the coastal lowlands, growing vegetables, fruit, and the Kabiri peppers, which burn hotter than any other known spice. Most of the population lives along the coast, where the trade is.
 
-#### Ruler and Merchant Houses
+### Ruler and merchant houses
 
-**King Rashaan** is fifty-two years old, pragmatic to a fault, and believes the Neferati will thrive through economic power rather than military confrontation. He rose from the great merchant houses—trading families that hold Kabir's real power, accumulated over generations—and no king has successfully defied them. Rashaan argues consistently on the Council of Four Flames for maintaining workable relations with Tarkhon and waiting for economic leverage to achieve what force cannot. His detractors call him a collaborator; he calls them people who don't understand how power works.
+King Rashaan is fifty-two and pragmatic to a fault. He came up through the great merchant houses, the trading families who have built up their power over generations and who hold most of it in Kabir. No king has successfully defied them.
 
-#### Culture
+On the Council of Four Flames, where the four Neferati monarchs settle common policy, Rashaan always makes the same case. He wants to keep workable relations with the Tarkhon Empire until the Neferati have enough economic leverage to win what they could not take by force. His detractors call him a collaborator. He says they do not understand how power works.
 
-Kabir is innovative where Yaif is traditional, but its innovation is commercial rather than artistic. New financial instruments, new trade routes, new ways of moving goods and money—Kabir invents these the way Gissemari invents art. The Neferati passion here channels into deal-making; a great trade is transcendent. Fire ceremonies are shorter than elsewhere—time is money.
+### Culture
 
-#### Military
+Kabiri merchants devise new financial instruments and find new ways to move money. They also open trade routes for their goods. Neferati are a passionate people, and in Kabir the passion goes into deal-making: closing a great trade is a transcendent experience. Fire ceremonies are shorter than in the other kingdoms because everyone has business to get back to.
 
-Kabir maintains a significant navy to protect its trade routes and enough land forces to defend its borders. But the kingdom prefers to solve problems with money rather than blood—its wealth is its military strength.
+### Military
 
-#### Kabir and the Bloc
+Kabir keeps a significant navy to protect its trade routes and enough soldiers to defend its borders. It would rather pay to end a dispute than fight over it, and its wealth protects it more than its forces do.
 
-The most prosperous kingdom in the Fire bloc contributes the most to it: funding the Council of Four Flames, subsidizing Wadiyah when harvests fail, bankrolling any military buildup. This gives Kabir leverage but also obligation. The other kingdoms resent their dependence on Kabiri money even as they accept it.
+### Kabir and the bloc
 
-#### Relationship with Tarkhon
+The four kingdoms act together as a political bloc, and Kabir contributes the most to it. It funds the Council of Four Flames, subsidizes Wadiyah when the harvests fail there, and would pay for any military buildup. This gives Kabir leverage over the others, but it also means they expect the money to keep coming. They accept it and resent having to depend on it.
 
-Kabir has the closest relationship with Tarkhon of any Fire kingdom. The kingdom trades through Tarkhon-controlled ports; Kabiri merchants operate in Tarkhetan; Kabiri ships pay Tarkhon tariffs. Any conflict would devastate that trade, making Rashaan reluctant to antagonize. But Rashaan is still Neferati—he remembers the Severance and believes the Evertorch belongs to the Fire. He's just not willing to burn his kingdom's economy to prove it.
+### Relationship with Tarkhon
 
-#### Relationship with Other Kingdoms
+Kabir is closer to Tarkhon than any other Kingdom of Fire. It trades through ports that Tarkhon controls, its merchants do business in the imperial capital of Tarkhetan, and its ships pay Tarkhon's tariffs. A conflict would devastate that trade, so Rashaan is reluctant to antagonize the empire.
 
-**With Yaif**: Distant but respectful. Yaif provides spiritual legitimacy; Kabir provides money.
+He shares the Neferati grievance all the same. Neferati founded Tarkhon and lit the Evertorch, the sacred fire in Tarkhetan, and they lost the throne to a human line at the Severance three centuries ago. Rashaan still resents the loss of the throne and believes the Evertorch belongs to the Kingdoms of Fire. He will not wreck his kingdom's economy to prove it.
 
-**With Gissemari**: Friendly. Kabir funds many Gissemari artists and commissions work for its merchant houses. Art and commerce mix well.
+### Relationship with other kingdoms
 
-**With Wadiyah**: Tense. Queen Khalira calls Rashaan a traitor to Neferati values. The Council meetings can get heated.
+Relations with Yaif are distant but respectful. Yaif, the most traditional of the four, gives the bloc its spiritual legitimacy, and Kabir gives it money.
+
+Gissemari is a friend. Kabir funds many Gissemari artists, and its merchant houses commission work from them.
+
+Relations with Wadiyah are tense. Queen Khalira calls Rashaan a traitor to Neferati values, and Council meetings between the two can get heated.
+
+<!-- author-notes -->
+- Directions corrected against the map: Kabir is the northwestern corner of the peninsula, with Yaif to the east (as in this page's `borders` edges and in yaif.md) and the Sea of Merchants to the north and west. The page previously called Kabir northeastern, with Yaif to the west and the sea to the north and east.
+- Rashaan is fifty-two and the Severance was three centuries ago. His opposition to it is a political conviction, as in person-rashaan.md, not a personal memory.

@@ -2,7 +2,7 @@
 id: "4252"
 name: "Istokos"
 entityType: region
-blurb: "A southern island nation in the Western Isles, home to the Chargon—an eel race that has rejected their aquatic heritage in favor of land-dwelling and…"
+blurb: "An island nation in the southern Western Isles, ruled by Chargon noble houses who gave up the sea for bloodline magic and now dread the touch of water."
 coordinates: [75, 230]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -17,81 +17,72 @@ review:
   action: keep
   notes: "Istokos is richly built: Chargon eel-people, bloodline houses, sea-phobia inversion. House island breakdown is creative and consistent. The abandoned aquatic reefs add depth. Commoner/noble tension well-developed."
 ---
-A southern island nation in the Western Isles, home to the Chargon—an eel race that has rejected their aquatic heritage in favor of land-dwelling and bloodline magic. The architecture, culture, and geography of Istokos all reflect this strange inversion: a sea people terrified of the sea.
+Istokos is an island nation in the southern Western Isles and the home of the Chargon, an eel people who once lived underwater. They gave up the sea to live on land and practice bloodline magic, and their nobles now dread the touch of water. Nobles keep their buildings sealed against rain and leave any work that might get them wet to commoners. That includes piloting, fishing, and unloading ships.
 
-### Position and Borders
+### Position and borders
 
-Istokos occupies a cluster of islands in the southern Shattered Sea:
-- **North**: The Sea of Merchants and Sheîr's southern reaches
-- **West**: Open water toward the Sea of Sharks
-- **South**: The Sea of Sharks and the Islands of Gold
-- **East**: Distant view of Mueras and the Rimihuica coast
+Istokos lies south of the most dangerous part of the Shattered Sea, in water that is calmer but still treacherous. Sheîr lies to the north and the Sea of Merchants to the northeast. The Sea of Sharks stretches west and south of Istokos, with the Islands of Gold to the southwest. The coast of Rimihuica is to the east, and Mueras is a distant sight to the southeast.
 
-The islands are positioned south of the main Shattered Sea chaos, in calmer but still treacherous waters. Reefs and shoals make navigation difficult for outsiders; Chargon pilots, all commoners who can risk water exposure, guide foreign ships.
+Reefs and shoals make the islands hard for outsiders to navigate, so foreign ships rely on Chargon pilots. All of the pilots are commoners, because commoners can risk getting wet.
 
-### Terrain and Climate
+### Terrain and climate
 
-**The Islands**
+The nation has one large central island and perhaps thirty smaller ones. All of them are volcanic, with steep rocky shores and jungle in the interior. Streams and springs supply plenty of fresh water, though the nobility avoids touching even that when possible.
 
-Istokos consists of one large central island and perhaps thirty smaller ones. All are volcanic in origin, with steep rocky shores giving way to jungle interiors. Fresh water is abundant—streams and springs feed the islands, though the nobility avoids contact with even fresh water when possible.
+The climate is tropical and warm all year. A monsoon season tests the elaborate systems the Chargon have built to keep the rain off. Visitors find the constant humidity oppressive, but it does not seem to bother the Chargon.
 
-The climate is tropical: warm year-round, with a monsoon season that tests the Chargon's elaborate rain-protection systems. Humidity is constant and oppressive to visitors; the Chargon seem unbothered.
+The sea around the islands is warm and clear. Coral reefs ring the larger islands, and the schools of fish are massive. The Chargon hunted here when they lived in the water, and some part of them still yearns to go back. The currents between the islands are dangerous. The Chargon know them perfectly, but foreign ships regularly run aground on unmarked shoals.
 
-**The Waters**
+### The house islands
 
-The seas around Istokos are warm, clear, and full of life. Fish schools are massive. Coral reefs ring the larger islands. This was once a paradise for aquatic hunters—and some part of the Chargon still yearns for it.
+Several of the smaller islands around the main one belong to noble houses. Each house has its own bloodline magic.
 
-Currents between islands are dangerous. The Chargon know them perfectly, but foreign ships regularly run aground on unmarked shoals.
+House Murk is the ruling bloodline, and its home estate is on Murk Isle. The mist that always covers the island comes from the family's magic, which is called Sight Beyond. Visitors see only what the Murk want them to see.
 
-### The House Islands
+House Spark holds Spark Reef. The family has stocked the surrounding water with creatures that carry electrical charges, and anyone who swims there without permission dies.
 
-Surrounding the main island, smaller islands are noble house domains:
+House Coil claims a small island called Coil's Shadow, which seems to have more caves and passages than an island that size could hold. Assassins train there in infiltration and escape.
 
-**Murk Isle**: Home estate of House Murk, the ruling bloodline. The island is perpetually shrouded in mist, a manifestation of their Sight Beyond magic rather than natural fog. Visitors see only what the Murk want them to see.
+House Slick lives on Slick Stone, a steep, rocky island with no safe place to land. Members of the family can climb surfaces that nobody else can.
 
-**Spark Reef**: House Spark's territory. The surrounding waters are dangerous—the Spark have seeded the reef with creatures that carry electrical charges. Unauthorized swimmers die.
+House Depths controls an island known as the Depths. Members of the family can sense structural weaknesses that nobody else can, and for generations they have followed them to dig out extensive complexes underground.
 
-**Coil's Shadow**: House Coil claims a small island that seems to have more caves and passages than its size should allow. Assassins train here in infiltration and escape.
+### The commoner islands
 
-**Slick Stone**: House Slick's domain, a steep rocky island with no safe landing points. Their bloodline lets them climb surfaces no one else can reach.
+Chargon without bloodline magic live on the southern islands, which have none of the elaborate water protection found in noble territory. Commoners fish, sail, and dive freely. Some nobles consider them contaminated, and others pity them.
 
-**The Depths**: House Depths controls an island with extensive underground complexes. They've excavated for generations, following structural weaknesses only they can sense.
+Drachma share these southern ports. These black-haired human traders and pirates settled in the commoner harbors generations ago, and they do not care how the Chargon rank bloodlines. They are valued because they will captain long voyages on the open sea, which no Chargon house will do itself.
 
-### The Commoner Islands
+The largest commoner settlement is Wetside, a fishing village that reverses noble customs on purpose. Its buildings are open to the rain, its streets flood during storms, and its people swim regularly. The villagers use the name in defiance of the nobles.
 
-Southern islands house the commoner Chargon—those without bloodline magic. These islands lack the elaborate water-protection systems of the noble territories. Commoners fish, sail, and dive freely. Some nobles consider them contaminated; others consider them pitiable.
+### The abandoned reefs
 
-Drachma share these southern ports. The black-haired human traders and pirates settled the commoner harbors generations ago, indifferent to bloodline ranking and valued for the long open-sea runs no Chargon house will captain itself.
+The Chargon lived in the reefs southwest of Istokos before they moved onto land. At low tide the ruins of their old buildings are visible, made of carved coral and shaped stone.
 
-The largest commoner settlement is **Wetside**—a fishing village that deliberately inverts noble customs. Buildings are open to rain. Streets flood during storms. Residents swim regularly. The name is both description and defiance.
+Nobles are forbidden to go there. Commoners sometimes dive in the ruins to look for artifacts or to feel closer to their past. Some of the divers never return, and nobody on the islands knows whether they died, fled, or chose to stay underwater.
 
-### The Abandoned Reefs
+### Navigation and approach
 
-Southwest of Istokos lie reefs that the Chargon inhabited in their aquatic days. Ruins of underwater structures are visible at low tide—carved coral, shaped stone, the remnants of a civilization that chose to abandon its home.
+A foreign ship must stop at a designated anchorage and request a pilot. The commoner pilots guide it through the reef channels and charge a substantial fee.
 
-The reefs are forbidden to nobility. Commoners sometimes dive there, seeking artifacts or simply connecting with their past. Some never return. Whether they die, flee, or simply choose to stay beneath the waves, no one knows.
+The Chargon deliberately leave their waters unmapped, and the available charts show only the approved approach routes. A captain who tries another way in risks the reefs and the currents. There is also a rumor that House Spark has altered some sea creatures to attack intruders.
 
-### Navigation and Approach
+The Welcome Reef is the official anchorage for trading vessels. Commoner pilots are available for hire there. At the Dry Dock, ships are inspected before any noble will come near them. Wet decks are dried and standing water is removed. The main port is Kargak Harbor, at the capital, but nobles never set foot on its docks.
 
-Foreign ships approaching Istokos must stop at designated anchorages and request pilots. Chargon commoners guide vessels through the reef channels—and charge substantial fees.
+### Trade across the Sea of Sharks
 
-The waters are deliberately unmapped. Charts show only the approved approach routes. Anyone attempting to navigate independently risks reefs, currents, and (rumor claims) creatures that the Spark have modified to attack intruders.
+Istokos sits at the northern edge of the Sea of Sharks. Most captains sail around it, but the Chargon are unusually willing to trade across it. The noble houses already go to great lengths to keep out of the water and reckon that as long as they stay aboard they are safe. The Drachma who captain the long voyages face sharks large enough to chew through a wooden hull.
 
-**Approach Points:**
-- **The Welcome Reef**: Official anchorage for trading vessels. Commoner pilots available for hire.
-- **The Dry Dock**: Where ships undergo inspection before nobles will approach them. Wet decks are dried; any standing water is removed.
-- **Kargak Harbor**: The main port, but nobles never set foot on the actual docks.
+The Chargon may have fled to these islands in the first place because the sharks would discourage pursuit. The sharks still deter anyone tempted to follow them into the water.
 
-### The Sea of Sharks Connection
+### What brings people here
 
-Istokos sits at the northern edge of the Sea of Sharks—those shark-infested waters that even experienced sailors avoid. The Chargon's rejection of the sea makes them uniquely willing to trade across these waters; they simply refuse to fall in.
+Many visitors come to hire someone with bloodline magic. House Murk seers, House Coil assassins, and House Spark warriors are all available at premium rates. Merchants come because Istokos handles the goods that move between the Shattered Sea and the Sea of Sharks.
 
-The Chargon may have originally fled to these islands because the sharks would discourage anyone from following them into the water. If so, the strategy worked, and continues to work.
+Scholars and mages come to learn why a sea people rejected water. Collectors pay well for pre-Ascension Chargon relics from the abandoned reefs. People who need to disappear go to the commoner islands, where few questions are asked and there are excellent places to hide.
 
-### What Brings People Here
-
-- **Bloodline Services**: House Murk seers, House Coil assassins, House Spark warriors—all available for hire at premium rates
-- **Trade**: Istokos handles goods moving between the Shattered Sea and the Sea of Sharks
-- **Curiosity**: The Chargon's rejection of water fascinates scholars and mages
-- **Artifacts**: The abandoned reefs contain pre-Ascension Chargon relics, valuable to collectors
-- **Refuge**: Commoner Istokos asks few questions and provides excellent places to disappear
+<!-- author-notes -->
+- The original placed Mueras to the east. The map shows it to the southeast, with other parts of the Rimihuica coast due east, so the position section now says that.
+- Still open: what happens to the divers who do not return from the abandoned reefs. The style guide requires a GM answer here.
+- Still open: "pre-Ascension" is not defined on any page. It probably refers to the Chargon leaving the water.
+- The Sea of Merchants lies northeast and the Islands of Gold southwest on the map. Most traffic goes around the Sea of Sharks (sea-of-sharks.md). The confidence about staying dry belongs to the nobles, who negotiate from covered platforms in kargak.md, while Drachma captain the long voyages. Sharks can break through wood, as described in teku.md.

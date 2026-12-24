@@ -2,7 +2,7 @@
 id: "500"
 name: "Eidlsandres"
 entityType: city
-blurb: "Eidlsandres doesn't exist."
+blurb: "A gnomish city-state hidden in the Bygone Hills by centuries of illusion magic. Almost nobody outside knows it exists."
 coordinates: [252, 232]
 zoomLevel: 4
 tags: ["citystate", "city", "state", "nation"]
@@ -12,54 +12,50 @@ relations:
   - { rel: spatial, kind: within, target: "630" }
   - { rel: culture, kind: inhabitedBy, target: "race-gnome-goshwen" }
 ---
-Eidlsandres doesn't exist. Ask the goblins of the plains, and they'll tell you the Bygone Hills are cursed—people who go in don't come out. Ask the Eloweir, and they'll shrug and say they've never had reason to explore those hills. Ask anyone else, and they've never heard of the place.
+Eidlsandres is a gnomish city-state hidden in the Bygone Hills, and almost nobody outside it knows it exists. The goblins of the plains will tell you the hills are cursed and that people who go in don't come out. The Eloweir shrug and say they've never had reason to explore them. Anyone else has never heard of the place.
 
-That's by design.
+The gnomes have worked for generations to keep it that way. An air leyline runs through the hills and powers their illusions, which cover the approaches with false paths, phantom terrain and misleading landmarks.
 
-Hidden in the Bygone Hills, protected by generations of accumulated illusion magic, Eidlsandres is a gnomish city-state that has perfected the art of not being found. The air leyline running through the hills powers an intricate web of deceptions—false paths, phantom terrain, misleading landmarks—that keeps the outside world out and the gnomes safely invisible.
+### The hidden city
 
-#### The Hidden City
+Eidlsandres sits in a valley that doesn't appear on any map and can't be found by any conventional means. Its buildings are set into hillsides and under overhangs in the gnomish way, so they blend into the landscape even where no magic covers them.
 
-Eidlsandres itself sits in a valley that doesn't appear on any map and can't be found by any conventional means. The architecture is distinctly gnomish—built into hillsides, under overhangs, blending with the landscape even without magical concealment. The gnomes could hide without illusions; the magic just makes it certain.
+The city is larger than an outsider would expect of such an isolated place. The gnomes have been building here for centuries without interruption, and they have libraries and public spaces as well as homes and workshops. They make or grow almost everything they need.
 
-The city is larger than its isolation would suggest. Centuries of uninterrupted building have created a sophisticated settlement with libraries, workshops, homes, and public spaces. The gnomes want for nothing they can provide themselves, which turns out to be almost everything.
+A council of master illusionists governs the city. It meets in a chamber at the leyline's strongest point, where air magic pools and the most complex spells can be sustained indefinitely.
 
-The council of master illusionists governs from a chamber at the leyline's strongest point, where the air magic pools and the most complex spells can be sustained indefinitely.
+### The Bygone Hills
 
-#### The Bygone Hills
+Most intruders never get past the hills around the city. Every path through them is false, and every landmark is placed to mislead. Over the centuries the gnomes have also reshaped the ground itself, adding dead ends, hidden drops and circular routes.
 
-The hills surrounding Eidlsandres are the first line of defense—and for most intruders, the last. Every path through the hills is false. Every landmark is positioned to mislead. The terrain itself has been altered over centuries to create natural dead ends, hidden drops, and circular routes that lead nowhere.
+Travelers lose their bearings gradually. They believe they're making progress while they walk in spirals. A pass ahead of them turns out to be an image projected over a cliff face, and when they try to go back, the way they remember is wrong.
 
-Travelers who enter the Bygone Hills experience a gradual disorientation. They think they're making progress, but they're walking in spirals. They think they see a pass through the hills, but it's a projected image over a cliff face. They think they remember the way they came, but they don't.
+Most eventually wander out, confused and frustrated, certain they've been through haunted or cursed land. Others starve, or fall into a concealed hazard. The goblins of the plains have lost enough of their own over the generations that they now avoid the hills entirely.
 
-Most eventually wander out, confused and frustrated, certain they've been through haunted or cursed land. Some don't make it out—lost, starving, or falling into concealed hazards. The goblins of the plains have learned, through generations of loss, to simply avoid the hills entirely.
+### The air leyline
 
-#### The Air Leyline
+The leyline is the reason the gnomes chose this location. It is a major one, and it surfaces at several points within the protected zone.
 
-A major air leyline runs through the Bygone Hills, surfacing at several points within the protected zone. This leyline is Eidlsandres's power source—the reason the gnomes chose this location and the foundation of everything they've built.
+Air magic has a natural affinity with illusion, misdirection and subtle influence, and the gnomes have spent centuries learning to draw on the leyline for their defenses. Their illusions bend light around obstacles and redirect sound. They can even mask a smell or fabricate one.
 
-Air magic has natural affinity with illusion, misdirection, and subtle influence. The gnomes have spent centuries learning to tap the leyline's power for their defensive works. The resulting illusions aren't crude phantasms but sophisticated reality alterations—light bent around obstacles, sounds redirected, even smells masked or fabricated.
+The gnomes consider the places where the leyline surfaces the most sacred sites in Eidlsandres, and they guard them more heavily than any others. Damage to them would undo centuries of work on the illusions.
 
-The leyline's physical manifestation points are the most sacred and guarded locations in Eidlsandres. Damaging them would unravel centuries of work.
+### The agricultural valleys
 
-#### The Agricultural Valleys
+The gnomes grow grains, vegetables and fruit trees in several hidden valleys within the hills, and graze livestock in concealed meadows. Springs and streams supply fresh water.
 
-Self-sufficiency requires food. The gnomes cultivate several hidden valleys within the hills, growing grains, vegetables, and fruit trees. Livestock graze in concealed meadows. Springs and streams provide fresh water.
+The same illusions that hide the city hide the farmland, which can be reached only by someone who knows the real paths. The spells that maintain the illusions are woven into the landscape here, so the farmers watch over them while they tend their crops.
 
-These agricultural areas are protected by the same illusions as the city—invisible from outside, accessible only to those who know the real paths. Gnomish farmers tend their fields with one eye on their crops and one on the maintenance spells woven into the landscape.
+### What outsiders experience
 
-#### What Outsiders Experience
+A goblin approaching the Bygone Hills sees rocky, sparse ground that doesn't look worth exploring. If they enter anyway, the paths seem clear but lead nowhere. Landmarks shift between glances, and the sun seems to move wrong. After hours or days of wandering they emerge where they started, or somewhere else entirely, with no clear memory of what happened.
 
-A goblin approaching the Bygone Hills sees unremarkable terrain—rocky, sparse, not worth exploring. If they enter anyway, they find themselves on paths that seem clear but lead nowhere. Landmarks shift between glances. The sun seems to move wrong. After hours or days of fruitless wandering, they emerge back where they started, or somewhere else entirely, with no clear memory of what happened.
+A mage, or someone with unusual sensitivity, might notice the illusions. The edges shimmer if you look too hard, and the paths feel wrong even when they look right. Noticing is little help, because the illusions are layered and anyone who sees through one finds another beneath it.
 
-A more perceptive intruder—a mage, perhaps, or someone with unusual sensitivity—might notice the illusions. The edges shimmer if you look too hard. The paths feel wrong even when they look right. But noticing the deception doesn't help; the illusions are layered, and penetrating one just reveals another beneath it.
+The gnomes monitor their borders through scrying and subtle magic. When someone gets too close to the truth, they usually adjust that person's memory, strengthen the misdirection, or lay a compulsion to leave. Violence is a last resort, and in centuries of isolation they have rarely needed it.
 
-The gnomes monitor their borders through scrying and subtle magic. If someone gets too close to the truth, they take action—usually a targeted memory adjustment, a stronger misdirection, a compulsion to leave. Violence is a last resort, and in centuries of isolation, it's rarely been necessary.
+### Why they hide
 
-#### Why They Hide
+After so many generations in hiding, the story of the flight to the hills has almost passed into myth. The gnomes know their ancestors fled, but no one remembers whether they were escaping persecution, war or a magical threat. They still believe that the outside world is dangerous and that they are safe only while it has forgotten them.
 
-The gnomes of Eidlsandres have been hiding so long that the original reason has become almost mythological. They know their ancestors fled something—persecution, war, magical threat—but the specifics have faded. What remains is the conviction that the outside world is dangerous, that exposure means risk, and that safety lies in being forgotten.
-
-Some younger gnomes wonder if the threat has passed, if isolation is still necessary. The elders respond with the same answer they've given for generations: the outside world hasn't earned trust, and Eidlsandres has everything it needs. Why take chances?
-
-And so the illusions persist, the city remains hidden, and the Bygone Hills keep their secrets.
+Some younger gnomes wonder if the threat has passed and whether the city still needs to hide. The elders give the answer they've given for generations: the outside world hasn't earned trust, and Eidlsandres has everything it needs. Why take chances?

@@ -10,38 +10,37 @@ sources: ["all_sections_formatted/Clueanda.md#L4513"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-A forest on the southern edge of the Piktiniti Desert, spilling down toward the coast where the land becomes less arid. Melodia is named for its most distinctive quality: the trees sing.
+A forest on the southern edge of the Piktiniti Desert, spilling down toward the coast where the land becomes less arid. Melodia is named for the sound its trees make in the wind, which is close enough to music that visitors call it singing.
 
-#### The Music
+### The music
 
-Melodia is dominated by pipe-willows—a species found nowhere else in Alaria. Their trunks are hollow and resonant, riddled with natural apertures that catch the wind. When air moves through the forest, the trees produce tones: low drones, high whistles, harmonics that shift with wind strength and direction.
+Most of the trees in Melodia are pipe-willows, a species found nowhere else in Alaria. Their trunks are hollow and full of small openings that catch the wind. Moving air makes them sound, from low drones to high whistles, and the harmonics shift with the wind's strength and direction.
 
-On calm days, the forest is silent. On gentle-breeze days, something like music drifts through the trees—melodies that seem almost intentional, chords that resolve in satisfying ways. On stormy days, the forest becomes a cacophony audible for miles: a roaring, discordant symphony that can disorient travelers and even cause physical pain.
+On calm days the forest is silent. In a gentle breeze it produces melodies that seem almost intentional, with chords that resolve. In a storm it becomes a discordant roar audible for miles, loud enough to disorient travelers and even cause physical pain.
 
-The trees aren't conscious. They don't compose. But something about their structure, their spacing, the way their apertures have evolved, creates patterns that the ear interprets as music.
+The pipe-willows have no awareness of the music. What sounds like a composed melody comes from the shape and spacing of the trunks and the way the openings have evolved.
 
-#### Origins
+### Origins
 
-The pipe-willows contain trace deposits of twyl crystal in their wood—the same mineral that defines the Piktiniti Desert. This isn't natural. The forest grows along the paths of ancient Postronamas irrigation channels, now dry and buried. Whatever the Postronamas were doing here—whether deliberately creating a living instrument or simply allowing twyl-enriched water to feed these trees—Melodia is their legacy.
+The Postronamas, whose empire once ruled the Piktiniti, engineered the pipe-willows. The forest grows along the paths of their irrigation channels, which are now dry and buried. Those channels carried water enriched with twyl, the crystal found throughout the desert's soil, and the trees still hold trace deposits of it in their wood. The Postronamas built their power on a network of resonating twyl crystals. They may have designed the forest to produce music by natural resonance as a counterpart to that network. The music could also have arisen by accident when twyl from the water got into the trees. The crystal network eventually drove its makers mad. The forest has no such effect.
 
-Some scholars believe Melodia was intentional: a Postronamas project to create music through natural resonance, a counterpart to their crystal-powered network. Others think it's an accident—twyl contamination that happened to create something beautiful rather than maddening.
+### The Melodians
 
-#### The Melodians
+A small population lives in the forest and reads its music for weather, danger, and mood. Many of these Melodians are descended from Postronamas who fled the crystal-madness and found that they could live safely with this kind of resonance. They keep fragments of the old knowledge, including techniques for working with twyl and an understanding of harmonics, and they put it to gentler use than their ancestors did.
 
-A small population of forest-dwellers has made Melodia their home—people who've learned to read the forest's music for weather, danger, and mood.
+Singing is sacred to them, and their religious ceremonies are entirely vocal. They hold that silence is spiritually dangerous, so a Melodian who cannot sing is considered cursed or dying. They also believe the forest's songs carry messages from their ancestors, from spirits, and from the land itself. Learning to interpret those messages takes a lifetime.
 
-The Melodians are musicians by culture. Singing is sacred; their religious ceremonies are entirely vocal. Silence is spiritually dangerous—a Melodian who cannot sing is considered cursed or dying. They believe the forest's songs carry messages from ancestors, from spirits, from the land itself. Learning to interpret those messages is a lifetime's work.
+### Visiting the forest
 
-Many Melodians are Postronamas descendants who fled the crystal-madness and found, in this naturally musical forest, a healthier relationship with resonance. Their culture has fragments of old Postronamas knowledge—techniques for working with twyl, understanding of harmonics—but transformed into something gentler.
+Visitors find Melodia disorienting. Whenever the wind blows, the music is constant and makes conversation difficult. It can also affect mood. A minor key can make visitors melancholy, and a progression of major chords can leave them elated. Some travelers report vivid dreams or recovered memories after spending time there.
 
-#### The Sound
+The Melodians say the forest responds to the people inside it, and travelers often feel that the music matches their own emotional state.
 
-For visitors, Melodia is disorienting. The constant music (when there's wind) makes conversation difficult. The tones can trigger emotional responses—melancholy on minor-key days, elation when the harmonics align into major progressions. Some travelers report vivid dreams or recovered memories after spending time in Melodia.
+### Resources
 
-The Melodians say the forest responds to those within it. Whether this is literally true or simply projection, travelers often feel that Melodia's music reflects their own emotional states.
+Pipe-willow wood resonates better than any other, and instrument makers pay well for it. Harvesting it requires permission from the Melodians, who consider the trees semi-sacred. It also requires careful technique, because a pipe-willow cut wrong lets out a shriek that can deafen.
 
-#### Resources
+Herbs and fungi that grow nowhere else are found here too, possibly because of the twyl in the soil. Alchemists pay well for them.
 
-Pipe-willow wood is valuable for musical instruments—its resonance properties are unmatched. But harvesting it requires Melodian permission (they consider the trees semi-sacred) and careful technique (cutting a pipe-willow wrong produces a shriek that can deafen).
-
-The forest also contains unique herbs and fungi that grow nowhere else, possibly influenced by twyl in the soil. Alchemists pay well for Melodian botanicals.
+<!-- author-notes -->
+The empire page calls the trees "Postronamas-engineered," so their origin is explicit here. Whether the Postronamas intended the music or it arose by accident through twyl contamination remains open. The original attributed both views to unnamed scholars.

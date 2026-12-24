@@ -2,91 +2,59 @@
 id: "4324"
 name: "Stratlan Sea"
 entityType: water
-blurb: "The deep, empty waters west of the Western Isles—the edge of the known world."
+blurb: "The deep, empty ocean west of the Western Isles. No ship that has sailed more than about 500 miles into it has come back."
 coordinates: [12, 211]
 zoomLevel: 3
 tags: ["sea", "geography"]
 sources: ["all_sections_formatted/Western_Isles.md#L1624"]
 ---
-The deep, empty waters west of the Western Isles—the edge of the known world. Beyond the Stratlan Sea lies nothing that any sailor has found and returned to report. Ships that venture too far west don't come back.
+The Stratlan Sea is the deep, empty ocean west of the Western Isles, and sailors call it the edge of the world. The furthest anyone has sailed into it and returned is perhaps 500 miles. Ships that go beyond that don't come back, and nobody in the Isles knows what happens to them.
 
 ### Geography
 
-The Stratlan Sea begins where the Western Isles end:
-- **East**: The Shattered Sea, the Bynü Islands, the Cliffs of Shondromos
-- **North**: The open waters beyond the Iron Sea
-- **South**: Unknown
-- **West**: Unknown
+The sea begins where the Western Isles end. To the east are the Shattered Sea, the Bynü Islands, and the Cliffs of Syquindonos. To the north are the open waters beyond the Iron Sea. Its southern and western limits are unknown.
 
-The transition from the Shattered Sea to the Stratlan is gradual—islands become sparser, depths increase, and eventually there's nothing but open water in every direction.
+There is no sharp line between the Shattered Sea and the Stratlan. Sailing west, a crew sees fewer and fewer islands while the water gets deeper, until there is open ocean in every direction.
 
-### The Edge of the World
+### The waters
 
-Sailors call the Stratlan Sea the "edge of the world" because, practically speaking, it is. The furthest west anyone has sailed and returned is perhaps 500 miles into the Stratlan. Beyond that, nothing.
+Near the Western Isles, the Stratlan is ordinary ocean. It is deep and cold, with far less life in it than the Shattered Sea, and its currents are predictable.
 
-**What Explorers Report:**
+Further out, the currents become erratic. They sometimes reverse without warning or carry a ship in circles. Storms appear from nowhere, and dead calms last for days. Ships taking soundings have played out thousands of feet of line without touching bottom, and some crews came home convinced that the sea has no bottom at all.
 
-- Increasingly empty water with no islands, reefs, or features
-- Unusual weather patterns—storms that appear from nowhere, dead calms that last for days
-- Compass irregularities that grow worse the further west you travel
-- A growing sense of wrongness that affects crews psychologically
-
-**What Explorers Don't Report:**
-
-Anything beyond a certain distance. Ships that pass that threshold don't return. Whether they sink, are lost, or find something they can't escape, no one knows.
-
-### Theories
-
-Scholars and sailors have many theories about the Stratlan Sea:
-
-**The Void**: The world simply ends somewhere out there. The Stratlan gives way to nothing—a boundary between existence and non-existence.
-
-**The Far Shore**: Another continent lies beyond the Stratlan, but the distance is too great. Ships run out of supplies before reaching it.
-
-**The Barrier**: Something prevents ships from proceeding—a magical ward, a planar boundary, or creatures that destroy intruders.
-
-**The Trap**: Something in the Stratlan captures ships. They're not destroyed; they're taken somewhere. Where, no one can say.
-
-**The Loop**: The Stratlan wraps back on itself. Ships that sail far enough west end up approaching from the east, but something in the crossing erases their memories—or their existence.
-
-### The Waters
-
-Near the Western Isles, the Stratlan is normal ocean—deep, cold, relatively lifeless compared to the teeming Shattered Sea. Further out:
-
-**Depth**: The Stratlan is deep. Ships taking soundings have played out thousands of feet of line without touching bottom. There may be no bottom at all; the sea seems to extend downward indefinitely.
-
-**Currents**: Near the islands, currents flow predictably. Further out, they become erratic, sometimes reversing without explanation or carrying ships in circles.
-
-**Life**: Sea life thins as you travel west. Eventually, nothing lives in the water at all—no fish, no plants, no creatures of any kind.
+Sea life thins toward the west. Crews who have gone far enough report water with nothing living in it, not even plants. There are no islands or reefs either. The emptiness wears on people, and crews describe a sense of wrongness that grows the longer they sail.
 
 ### Navigation
 
-The Stratlan Sea defeats navigation:
+Compasses fail gradually. The needle is a little off at first, and the error grows with every day's sailing west until it spins or settles on a direction that means nothing. The stars go wrong too. They shift from their usual positions, and then unfamiliar constellations appear, until a navigator can no longer steer by them.
 
-**Celestial**: Stars appear different in the deep Stratlan—shifted positions, unfamiliar constellations. Celestial navigation becomes unreliable, then impossible.
-
-**Magnetic**: Compasses behave erratically, spinning or pointing in directions that correspond to nothing.
-
-**Dead Reckoning**: Without reliable references, dead reckoning accumulates errors rapidly. Ships lose track of their position within days.
-
-### Who Sails Here
-
-Most sailors avoid the Stratlan entirely. Those who venture in have reasons:
-
-**Fishermen**: The edges of the Stratlan support different fish species than the Shattered Sea. Fishing boats work the boundary waters but don't go deep.
-
-**Bynü Proximity**: The Xicrein twilight islands extend toward the Stratlan. Ships fleeing the Bynü sometimes end up in Stratlan waters by accident.
-
-**Explorers**: Periodically, someone funds an expedition to discover what lies beyond. These expeditions don't return.
-
-**The Desperate**: Ships fleeing pursuit sometimes take their chances with the Stratlan. Their pursuers don't follow.
+That leaves dead reckoning, which means estimating position from speed, heading, and time. With no star or compass to correct it, the errors pile up quickly, and a ship loses track of its position within days.
 
 ### The Last Light
 
-Sailors who've gone furthest into the Stratlan and returned describe "the Last Light"—a point where, looking back, the sun seems to dim. Beyond the Last Light, the sky darkens even at midday.
+The sailors who have gone furthest and returned describe a point they call the Last Light. When they look back from there, the sun seems to dim. Ahead, the sky is dark even at midday. They can't tell whether the dimming is a trick of the light, a magical effect or a sign that they're near the edge of the world. Nobody who has sailed on into that darkness has returned.
 
-Whether this is optical phenomenon, magical effect, or proximity to whatever ends the known world, no one can say. Those who pass the Last Light don't come back to explain.
+### What sailors think is out there
 
-### What Brings People Here
+Sailors in the Western Isles argue over five explanations for the missing ships, and each has a name.
 
-Nothing should. The Stratlan Sea is empty, dangerous, and ultimately fatal to those who venture too deep. It is a boundary, the edge beyond which the world offers nothing but mystery and death.
+The Void is the belief that the world stops somewhere out there and the sea gives way to nothing. The Far Shore is a continent on the other side, so distant that ships run out of supplies before they reach it.
+
+The Barrier is something that stops ships from going on. It might be a magical ward, the boundary of another plane, or creatures that destroy intruders. Those who believe in the Trap think the ships survive, and that something in the Stratlan captures them and takes them somewhere else.
+
+In the Loop, the sea wraps around the world. A ship that sails far enough west ends up approaching from the east, but the crossing erases the crew's memories, or erases the crew.
+
+### Who sails here
+
+Most sailors avoid the Stratlan entirely. Fishing boats work its eastern edge, where they catch species that don't live in the Shattered Sea, and they don't go deep.
+
+Some ships arrive by accident. The twilight islands of the Xicrein elves extend toward the Stratlan, and a crew fleeing the Bynü Islands sometimes ends up in its waters. Others come on purpose because they are being chased and have run out of better choices. Their pursuers don't follow them in.
+
+Every so often, someone funds an expedition to find out what lies beyond. None that pushed past the known distance has returned.
+
+<!-- author-notes -->
+- East border corrected from the Cliffs of Shondromos to the Cliffs of Syquindonos. `cliffs-of-shondromos` was moved to match the drawn map and is now east of Kettle Bay, and `cliffs-of-syquindonos` gives the Stratlan as the open water to its west.
+- The page used to say that expeditions don't return, and also quoted explorers who had returned. It now says that none returned from past the known distance (about 500 miles).
+- What canon says about the missing ships: crossing the world's outer edge in any direction leads into Celestia, at the mirrored counterpart of the crossing point (`plane-celestia`, `overview-cosmology`). Return needs a soul or shadow anchor kept on the material side. That would explain ships that reach the edge. Still to be decided: whether the edge is close enough to account for every loss past 500 miles, and what causes the Last Light and the compass and star changes.
+- The five explanations and the bottomless sea are sailors' beliefs. The Material Plane is a slab of finite thickness, so the sea does have a bottom.
+- `creature-bellgulf` has bellgulfs returning scarred from the Stratlan and hints at a deep predator there. The lifeless water here is what crews have seen from the surface.

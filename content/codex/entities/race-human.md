@@ -13,13 +13,15 @@ review:
   action: keep
 bannerPosition: "50% 35.0%"
 ---
-Humans are resilient and abundant. They are far the most prolific across Alaria, and have the greatest breadth of culture. Contributing to their success as a species is their perseverance; just when you think you've knocked one down for good, they're back up for more.
+Humans are resilient and abundant. They are by far the most prolific people in Alaria, and have the greatest breadth of culture. Much of their success comes from perseverance; just when you think you've knocked one down for good, they're back up for more.
 
 ### Origin and kinship
 
-Humans are Gaea's work, and they were made in envy. By the time the Earth Mother turned her hand to them, the druids' elves had walked Alaria for close to two million years, skilled at everything they set out to do, and Gaea wanted a people of her own flesh to match them. So in the long stretch the chronicles call the Birth of Man, about five hundred thousand years ago, she shaped humans and beastmen from the same living substance as her earlier creatures, structured through Kethic and held fast by a true name the way every Gaea-creature is held fast. Humans were the part of that work that got away from her. She had meant to answer the elves; instead she made a people more versatile and more grasping than anything she had built before, and inside a few thousand years they had spread across the whole of Alaria.
+Gaea, the Earth Mother, made humans because she envied the elves. The druids had made the elves, who by then had walked Alaria for close to two million years and were skilled at everything they set out to do. Gaea wanted a people of her own flesh to match them. About five hundred thousand years ago, in the period the chronicles call the Birth of Man, she shaped both humans and beastmen from the same living substance as her earlier creatures. She used Kethic, the elemental magic she had used for all her creations. She gave each people a true name that fixes what they are from one generation to the next.
 
-Because humans are flesh of Gaea's making, they are kin to the rest of her flesh-children: the beastmen, the giants, the trolls. The lines cross where they meet. Giant blood runs in the Qord'ik of the Free Isles, and trollkin are born where human and troll come together. What humans cannot cross is the elves. Elves were cut from wood and stone and river-mud by the druids, not grown from Gaea's flesh, and the two kinds of making do not mix. There are no half-elves, however the stories run.
+Humans turned out more versatile and more grasping than Gaea had intended, and more so than anything she had made before. Within a few thousand years they had spread across the whole of Alaria.
+
+Beastmen, giants, and trolls are also Gaea's flesh, so humans can have children with any of them. The Qord'ik of the Free Isles have giant blood, and trollkin are born to human and troll parents. Humans and elves cannot have children together, because the druids made elves from wood, stone, and river-mud, and those materials do not mix with flesh. Stories about half-elves are false.
 
 ### Vitals
 - **Size:** Medium
@@ -33,26 +35,26 @@ Because humans are flesh of Gaea's making, they are kin to the rest of her flesh
 - **Oznak** — Proud, fiercely competitive humans of Central North Alaria whose culture revolves around mastery of the blade and earned skill. See [[race-human-oznak]].
 - **Vyanoweir** — Scattered remnants of a great Deoric civilization whose power to reshape reality with spoken words is nearly lost. See [[race-human-vyanoweir]].
 - **Husakas** — Nomadic scorpion-riding desert people addicted to a red dust that flows through their veins and awakens mystical power. See [[race-human-husakas]].
-- **The Guiltless** — Magically created humans incapable of deception or harm; exploited for millennia yet resilient through subtle means. See [[race-human-the-guiltless]].
-- **Qord'ik** — Tall, powerful humans of the Free Isles believed to carry giant blood; feared traders and master sailors of the southern seas. See [[race-human-qordik]].
-- **Shontobi** — Honor-bound samurai people of the great plains who ride griffons and sacred eagles, governed by strict family duty. See [[race-human-shontobi]].
+- **The Guiltless** — Humans whom magic prevents from deceiving, stealing, or deliberately hurting others. After millennia of exploitation they have learned subtle ways to resist. They can compel someone to answer a question truthfully. See [[race-human-the-guiltless]].
+- **Qord'ik** — Tall, powerful humans of the Free Isles who carry giant blood; feared traders and master sailors of the southern seas. See [[race-human-qordik]].
+- **Shontobi** — Samurai of the great plains bound by honor and strict duties to their families. Their nobles ride griffons into battle, and their sacred eagles hunt alongside them. See [[race-human-shontobi]].
 - **Tarnak** — Nomadic desert shamans of Ulkevolm who practice blood magic, commune with the dead, and ride great desert tigers. See [[race-human-tarnak]].
 - **Nuun** — Golden- or ice-eyed desert people of Kura; master traders who blend elemental magic with reverence for beauty and knowledge. See [[race-human-nuun]].
 - **Temptari** — Mountain-dwelling spiritual humans who read the currents of time and weather; their timemasters advise rulers across Alaria. See [[race-human-temptari]].
 - **Kuru** — Southern humans who fuse with beast spirits through skull rituals, gaining primal power at the cost of human speech. See [[race-human-kuru]].
-- **Shapers** — Silver-eyed humans capable of true physical transformation who can mimic any humanoid; their eyes never change form. See [[race-human-shapers]].
+- **Shapers** — Humans who can change their bodies to match any humanoid they have seen. Their silver eyes never change. See [[race-human-shapers]].
 - **Bledreon** — Dual-lidded desert people of Sheîr who prize water above all else and see clearly through the fiercest sandstorms. See [[race-human-bledreon]].
-- **Gezzerin** — Scarification-covered humans of the Hills of Gezzeri who hide from giants through guerrilla warfare and cliff-face settlements. See [[race-human-gezzerin]].
+- **Gezzerin** — Guerrilla fighters of the Hills of Gezzeri. They build into cliff faces to stay out of the giants' reach and scar their skin in patterns that make them harder to see against the rocks. See [[race-human-gezzerin]].
 - **Inavolin** — Bronze-skinned sky knights of Breia who form sacred bonds with griffins from childhood and live in mountain citadels. See [[race-human-inavolin]].
-- **Qindo** — Blue-skinned, charming sailors with sapphire eyes who run on their own time and blur the line between merchant and pirate. See [[race-human-qindo]].
+- **Qindo** — Charming, blue-skinned sailors with sapphire eyes who are notoriously late. In their ports it can be hard to tell a merchant from a pirate. See [[race-human-qindo]].
 - **Stone Men** — Gray-skinned humans of the Wurn Mountains; stoic, fiercely independent, and deeply wary of lowland authority. See [[race-human-stone-men]].
 - **Wendi** — Strawberry-blonde drake-riding warriors who hurl lightning spears at giants and hold death-defying sky races. See [[race-human-wendi]].
-- **Shyona** — Ceremonious, craft-obsessed humans of Ve's northeastern plains who prize family honor, blade-dancing arts, and deliberate provincial governance. See [[race-human-shyona]].
-- **Drevaya** — Small, austere monastic culture born to the Shogi Monastery on the peaks of northern Erpeus; few among the foreign trainees they teach. See [[race-human-drevaya]].
-- **Sylthik** — Scar-ranked ruling caste of Kyagos's four city-states, grown rich on slave-worked mines and reeling since the largest, Syvlius, burned beneath them. See [[race-human-sylthik]].
-- **Tidewalkers** — Islanders of the Aikon shallows whose every day is set by the twice-daily tide, sent onto the drained seabed and back by the Tide-Counters who call the safe windows. See [[race-human-tidewalkers]].
-- **Vaelish** — Some eight hundred survivors of the dragon-burned Kingdom of Vael, hidden four centuries in the fortress of Mountainveil and guarding the true name of the dragon that hunts them. See [[race-human-vaelish]].
-- **Pyrisi** — Stocky, stubborn islanders of Pyris blended from human and dwarven stock past any record; dry-stone farmers, fishers, and masons who want only to be left alone. See [[race-human-pyrisi]].
+- **Shyona** — A people of Ve's northeastern plains who prize ceremony, fine craftsmanship, family honor, and blade-dancing. Their council of provincial lords takes its time reaching decisions. See [[race-human-shyona]].
+- **Drevaya** — A small, austere community born in the mountain villages around Shogi Monastery in northern Erpeus. The foreign students they teach there outnumber them. See [[race-human-drevaya]].
+- **Sylthik** — The rulers of Kyagos's four city-states wear scars on their cheeks to show their rank. Slaves in the mines made them rich. Since Syvlius, the largest city, burned, the rulers of the other three fear the same fate. See [[race-human-sylthik]].
+- **Tidewalkers** — Islanders who work the exposed seabed of the Aikon shallows twice a day at low tide. The Tide-Counters tell them when it is safe to go down and when they must come back. See [[race-human-tidewalkers]].
+- **Vaelish** — About eight hundred descendants of refugees from the Kingdom of Vael. For four centuries the community has hidden in the fortress of Mountainveil, guarding the true name of the dragon who burned their kingdom and still hunts them. See [[race-human-vaelish]].
+- **Pyrisi** — Stocky, stubborn islanders of Pyris whose human and dwarven ancestors intermarried before records began. They are farmers, fishers, and dry-stone masons who want only to be left alone. See [[race-human-pyrisi]].
 
 <!-- mechanics -->
 
@@ -187,3 +189,7 @@ Your exposure to storm magic and high-altitude flights has made you resistant to
 ### Wendi — Aerial Charge
 **Major ability.**
 When mounted on a flying creature and you descend at least 30 feet before attacking, your first attack that round deals an additional 3d6 damage. If the attack hits, the target must make a CN 12 Might saving throw or be knocked prone.
+
+<!-- author-notes -->
+- The Qord'ik heritage line used to say they are "believed to" carry giant blood. It now states it as fact, matching race-human-qordik, race-giant, and the origin section above.
+- The Guiltless and Shaper limits follow Blessed Curse and Perfect Mimicry. The Shontobi account of the nobles' mounts and Eagle Companion distinguish the griffon from the hunting bird. The descriptions of the Gezzerin scars, Drevaya villages, three remaining Sylthik cities, Vaelish descendants and Pyrisi masonry follow their heritage pages.

@@ -2,7 +2,7 @@
 id: "3716"
 name: "Castle Alexandr"
 entityType: ruins
-blurb: "Castle Alexandr stands on a promontory overlooking the channel between Bonnetaz and the Strymün Isles—a fortress of dark stone utterly unlike the salt-and-bone architecture of…"
+blurb: "Empty fortress of dark stone above the shipping channel to Bonnetaz. Food never spoils here, and recent occupants have all gone within weeks."
 coordinates: [199.56, 380.13]
 zoomLevel: 5
 tags: ["poi", "fortress", "ruins"]
@@ -10,36 +10,35 @@ sources: ["all_sections_formatted/Upoceax.md#L2960"]
 relations:
   - { rel: spatial, kind: within, target: "3317" }
 ---
-Castle Alexandr stands on a promontory overlooking the channel between Bonnetaz and the Strymün Isles—a fortress of dark stone utterly unlike the salt-and-bone architecture of its Kuzagt neighbors. The castle predates Kuzagt settlement by centuries, possibly millennia.
+Castle Alexandr stands on a promontory overlooking the channel between Bonnetaz and the Strymün Isles. It is a fortress of dark stone, in a region where its Kuzagt neighbors build with salt-brick and bone. The castle is older than the Kuzagt settlement here by centuries, and possibly by millennia.
 
-#### History
+### History
 
-No records survive to explain who built Castle Alexandr or why. The architecture suggests human construction—the proportions are wrong for elves—but no human civilization in the region's known history possessed the engineering skill evident in its construction. The walls are fitted stone blocks, each weighing tons, joined without mortar in a technique that modern builders cannot replicate.
+No record survives of who built Castle Alexandr or why. Its proportions are wrong for elves, which suggests human builders, but no human civilization known in the region had the skill to raise it. The walls are made of fitted stone blocks that weigh tons each, joined without mortar by a technique modern builders cannot replicate.
 
-The name itself is a mystery. "Alexandr" appears in no Kuzagt genealogy, no Ethadian chronicle, no surviving document from any regional power. The castle simply is, and has been, for as long as anyone can remember.
+The name is no help either. "Alexandr" appears in no Kuzagt genealogy, no Ethadian chronicle, and no surviving document from any other power in the region.
 
-The Kuzagt occupied the castle briefly after establishing Bonnetaz, intending to use it as a watchtower and naval base. They abandoned it within a decade. The official explanation cites "strategic considerations." The unofficial explanation—shared only among council members—involves incidents the Kuzagt refuse to describe.
+The Kuzagt occupied the castle soon after they established Bonnetaz, intending to use it as a watchtower and naval base. They abandoned it within a decade. Their official explanation is "strategic considerations." Members of the Kuzagt council know that the garrison left because of a series of incidents, which they refuse to describe to anyone else.
 
-#### Current State
+### Inside the castle
 
-The castle stands empty but not ruined. Its walls remain intact, its towers upright, its gates functional. This is peculiar. Abandoned structures in the salt environment should corrode and crumble. Castle Alexandr does not.
+The castle is empty but undamaged. Salt air should have corroded the gates and crumbled the stone long ago, yet the walls are intact, the towers are upright, and the gates still work.
 
-Visitors report that the interior is spotlessly clean—no dust, no debris, no signs of animal habitation. Furniture remains in place, preserved as if the occupants stepped out moments ago. Food left in the kitchens does not rot. Water in the cisterns remains fresh.
+Visitors report that the interior is spotlessly clean, without dust, debris, or any sign of animals. The furniture is still in place, as if the occupants had stepped out moments ago. Food left in the kitchens does not rot, and the water in the cisterns stays fresh.
 
-The castle does not welcome extended stays. Those who attempt to sleep within its walls experience dreams of drowning, of darkness, of something vast and patient waiting beneath the sea. Most leave by morning. Some leave immediately. A few do not leave at all.
+People who try to sleep within the walls dream of drowning, of darkness, and of something vast waiting patiently beneath the sea. Some leave at once, and most are gone by morning. A few never leave the castle.
 
-#### Strategic Position
+### Control of the channel
 
-Despite its unsettling nature, Castle Alexandr's position makes it valuable. The promontory commands the main shipping channel between the Gindrik Sea and the approach to Bonnetaz. Any power controlling the castle could effectively blockade Kuzagt trade.
+The promontory commands the main shipping channel between the Gindrik Sea and the approach to Bonnetaz. Anyone who held the castle could blockade Kuzagt trade through the channel. The Kuzagt make sure the castle stays empty. They patrol the waters nearby, discourage explorers, and spread true stories about the dangers inside the castle.
 
-The Kuzagt solve this problem by ensuring no one controls it. They patrol the waters nearby, discourage explorers, and spread stories emphasizing the castle's dangers. These stories are not exaggerated.
+From time to time an ambitious captain or a group of desperate refugees claims the castle as a base. The Kuzagt do not interfere with them, because they have learned that they only need to wait. The new occupants are gone within weeks, and sometimes within days.
 
-Periodically, ambitious captains or desperate refugees attempt to claim Castle Alexandr as a base of operations. The Kuzagt do not interfere. They simply wait. Within weeks—sometimes days—the new occupants are gone.
+### The cellars
 
-#### What Lies Beneath
+The cellars run deeper than the rock of the promontory should allow. Explorers who have gone down report passages with no end that they could find, opening into larger and larger chambers. The deepest chamber anyone has reached was found by a Kuzagt expedition. It lies hundreds of feet below sea level and has seawater in it. The survivors of that expedition refused to discuss what else they found.
 
-The castle's cellars extend downward farther than the promontory's geology should allow. Explorers who have descended report passages that seem to continue indefinitely, opening into chambers of increasing size. The deepest reached—according to a Kuzagt expedition whose survivors refused to discuss their findings—contained seawater despite lying hundreds of feet below sea level.
+Something lives in the depths. It may be asleep, or it may be waiting. The Kuzagt have sealed the cellar entrance with salt, bone, and old magic. They check the seals regularly, and so far the seals are intact. As long as the castle stands and the seals hold, the Kuzagt see no reason to do more.
 
-Something lives in the depths. Or something sleeps there. Or something waits. The Kuzagt have sealed the cellar entrance with salt, bone, and old magic, and they check those seals regularly.
-
-The castle remains standing. The seals remain intact. The Kuzagt consider this sufficient.
+<!-- author-notes -->
+- The map shows the castle overlooking the channel to the Strymün Isles, with other shipping routes reaching Bonnetaz from the south. A blockade from the castle could stop trade through the channel.
