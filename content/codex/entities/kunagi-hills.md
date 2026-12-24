@@ -46,4 +46,4 @@ Caravans pause at the hills' eastern foot to rest, resupply, and nerve themselve
 
 **The Last Water**: A cluster of springs at the hills' eastern base, the final reliable water source before the desert crossing. Control of these springs gives Shinii leverage over the caravan trade.
 
-**Blitzling Territory**: The northern Kunagi Hills merge into the Shyalaviin range (also called Malasi Karkus), where Blitzling creatures are known to dwell. Shinii's northern patrols avoid this area.
+**Blitzling Territory**: The Kunagi Hills meet the Shyalaviin range northeast of Shinii. The Blitzlings live there. Shinii's northern patrols avoid this area.

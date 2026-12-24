@@ -22,7 +22,7 @@ The Gulf of Norag represents an untapped trade route. Ships traveling between th
 
 No one controls the gulf. The Naruaghin tribes don't build ships. The Dwelyn of Enapay maintain no naval presence. The waters are technically unclaimed, which means they belong to whoever's willing to fight for them.
 
-Merchant houses have discussed establishing a trading post, but the combination of Demonwatch's curse, the warring tribes, and three territorial dragons within striking distance has deterred every attempt.
+Merchant houses have discussed opening a trading post at Inteus. So far the curse on the waters, Naruaghin raids on the lower river and the two dragons that hunt along the coast have kept them away.
 
 ### Navigation Hazards
 

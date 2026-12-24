@@ -38,7 +38,7 @@ The Troikan Strait carries almost no trade. Ios, on Petrona Septia Island, is on
 
 ### The three elven kingdoms
 
-The settled elven kingdoms begin south of the Vokas Pendi mountains. Lenora, Illron, and Deo Esari share it, and they have been bound together by the Three Kingdoms Treaty since they signed it at Laeroth Esori about 4,000 years ago.
+The settled elven kingdoms begin south of the Vokas Pendi mountains. Lenora, Illron, and Deo Esari have been bound together by the Three Kingdoms Treaty since they signed it at Laeroth Esori about 4,000 years ago.
 
 #### Lenora
 
@@ -50,7 +50,7 @@ Elves who let a dead person's true name be forgotten are exiled to Imyena Edhil,
 
 #### Illron
 
-Illron is the southernmost kingdom and the most traditional. Its borders are wide, but most of the land inside them is Iyaklomori Grera, a vast forest that belongs to the fae under an ancient treaty. No elven settlement is permitted there. The Illronese live around its edges, which leaves them the least usable land of the three kingdoms and the smallest population. A road joins the coastal settlements of A'valenor, Olymethemar, and Hassera. The capital, Ishla'Anore, and the town of E'lethelas stand on the forest's eastern margin.
+Illron is the southernmost kingdom and the most traditional. Its borders are wide, but most of the land inside them is Iyaklomori Grera, a vast forest that belongs to the fae under an ancient treaty. The treaty forbids the Illronese to settle there. The fae allow the Ythari elves to live among the trees, each bound to a single tree from birth. The Illronese live around its edges, which leaves them the least usable land of the three kingdoms and the smallest population. A road joins the coastal settlements of A'valenor, Olymethemar, and Hassera. The capital, Ishla'Anore, and the town of E'lethelas stand on the forest's eastern margin.
 
 Three rivers cross the forest: the Kilgre Venora in the north, the Ver Ta'Eres in the center, and the Ver Suterela in the south. The road along the Kilgre Venora is one of only two routes the fae allow elves to use.
 
@@ -84,7 +84,7 @@ The Ver Kanis flows east from the Vokas Enrisikna mountains to the Bejeweled Sea
 
 #### Kro Shiik
 
-Kro Shiik is a long, shallow lake in the center of Rakite. Its name means "gathering water" in Rakiten. Every Rakiten tribe meets here once a year, at the autumn equinox, for a five-day convocation where they arrange marriages, negotiate, and settle disputes by consensus.
+Kro Shiik is a long, shallow lake in the center of Rakite. Its name means "gathering water" in Rakiten. Every Rakiten tribe meets here each autumn for a five-day convocation where they arrange marriages, negotiate, and settle disputes by consensus.
 
 The marshy southeastern bank is called the Bone Shore. Buffalo have died there in winter crossings for generations, and the Rakiten hold the place sacred because they believe the animals' spirits stay.
 

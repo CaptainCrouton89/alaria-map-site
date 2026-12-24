@@ -38,7 +38,7 @@ People who spend a long time in the Guiles have trouble remembering why they ent
 
 #### Sound
 
-Voices seem to come from the wrong direction, and an echo can arrive before the sound that made it. At times everyone in a party hears the whole forest go silent at once, and the noise returns just as suddenly.
+Voices seem to come from the wrong direction, and an echo sometimes seems to come before the shout that made it. At times everyone in a party hears the whole forest go silent at once, and the noise returns just as suddenly.
 
 ### Surviving the Guiles
 

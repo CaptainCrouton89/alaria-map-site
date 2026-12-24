@@ -30,7 +30,7 @@ Sestros occupies the most habitable portion of western Ve. The terrain transitio
 **Boundaries:**
 - **North**: Shepherds' Stones (mountain border with Edari)
 - **East**: Hills of Dolor and the Dunes of Evioli (borders with the independent city-states)
-- **South**: Tukiwood and the northern slopes of the Widebarrow Mountains
+- **South**: Tukiwood and the open grassland along the border with Avalon
 - **West**: Nuin Bay and the open coast
 
 The kingdom is well-connected by road. A main route runs east from the capital at Mu, following the Glory River through the central grasslands before splitting—one branch heading northeast toward Shyona, the other southeast toward the Widebarrows.
@@ -43,13 +43,13 @@ The ruins of Lurza stand at the desert's western edge, where it meets the Shephe
 
 ### Glory River
 
-The primary waterway of central Sestros, the Glory River rises in the foothills of the Shepherds' Stones and flows east-southeast through the kingdom's heartland. Its banks support the densest settlement in Sestros—a string of ranching towns that depend on the river for water, irrigation, and transport.
+The primary waterway of central Sestros, the Glory River rises in the foothills of the Shepherds' Stones and flows south past Datta Khel and Marai Payan, then west through the kingdom's heartland to Mu. Its banks support the densest settlement in Sestros—a string of ranching towns that depend on the river for water, irrigation, and transport.
 
 The river's name comes from Shailin religious practice. They believe water that flows through Talressses's chosen land carries his blessing. Drinking from the Glory River is considered auspicious; bathing in it purifies the spirit. Whether Talressses actually blesses the water is debatable. The Shailin don't debate it.
 
 ### Tukiwood
 
-The southern forest marks the transition between Sestros and the wilder lands beyond. Tukiwood is temperate woodland—oaks, maples, and scattered evergreens—that provides timber, game, and a buffer against whatever comes out of the Widebarrow foothills.
+The southern forest marks the transition between Sestros and the wilder lands beyond. Tukiwood is temperate woodland—oaks, maples, and scattered evergreens—that provides timber, game, and cover for the Shailin if an army ever marches north from Avalon.
 
 Logging operations work the forest's northern edges, but the Shailin don't push deep. Talressses teaches contentment with what one has. The deep woods remain largely unexplored.
 

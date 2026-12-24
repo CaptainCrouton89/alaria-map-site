@@ -26,7 +26,7 @@ They communicate through deep vocalizations that carry for miles through the jun
 When bands encounter each other, violence is common. Territorial battles can destroy significant swaths of forest, leaving smashed trees and torn vegetation in their wake.
 
 ### Territory
-The Apelands proper lie south of L'Coth D'hari, across Farthing Inlet. This is their core territory, but they occasionally venture south into Seyiy and Bloodwood, causing devastation wherever they pass.
+The Apelands proper lie south of L'Coth D'hari, between Breathless Bay and Farthing Inlet. This is their core territory, but they occasionally venture south into Seyiy and Bloodwood, causing devastation wherever they pass.
 
 The Gamori of L'Coth D'hari hunt around the Apelands but do not enter. Whatever sacred hunting traditions they observe, the great apes are not considered appropriate prey, or perhaps the prey is considered too dangerous even for them.
 

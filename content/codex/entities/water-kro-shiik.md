@@ -24,7 +24,7 @@ The lake is shallow, rarely more than fifteen feet at its deepest, and warm enou
 The basin itself is a practical thing, and the Rakiten treat it as one: a source of water, food, and a fixed point in a landscape that has none. The water is another matter. Kro Shiik is the gathering water — the place where the living river the Rakiten hold sacred from source to sea pools before it departs eastward down the Ver Neles. The mud is mundane. The flow through it is not, and the difference between the two is the whole of the country's quarrel with the colony downstream.
 
 ### The convocation
-Once a year, at the autumn equinox, tribal leaders gather at Kro Shiik for the annual convocation, the only time all Rakiten tribes come together in one place. Camps ring the lake, arranged by tradition: each tribe has its customary location, and disputes over placement have been known to derail entire gatherings.
+Once a year, in autumn, tribal leaders gather at Kro Shiik for the annual convocation, the only time all Rakiten tribes come together in one place. Camps ring the lake, arranged by tradition: each tribe has its customary location, and disputes over placement have been known to derail entire gatherings.
 
 The convocation lasts five days. The first is for arriving and establishing camps. The second through fourth are for discussion, negotiation, and the resolution of inter-tribal disputes. The fifth is for leave-taking and the ceremonies that mark the end of gathering season.
 

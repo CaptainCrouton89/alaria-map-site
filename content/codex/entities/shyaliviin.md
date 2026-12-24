@@ -1,8 +1,8 @@
 ---
 id: "2816"
-name: "Shyaliviin"
+name: "Shyalaviin"
 entityType: wilderness
-blurb: "Hills just south of the Eronia range that poke into the northern edge of the Dunes of Kunagi."
+blurb: "The hills on the southwestern edge of the Dunes of Kunagi where the Blitzlings live."
 coordinates: [151, 267]
 zoomLevel: 3
 tags: ["hills", "geography"]
@@ -11,6 +11,6 @@ relations:
   - { rel: spatial, kind: within, target: "2634" }
   - { rel: culture, kind: inhabitedBy, target: "race-goblin-blitzling" }
 ---
-Hills just south of the Eronia range that poke into the northern edge of the Dunes of Kunagi. This region, also known as Malasi Karkus, is home to the Blitzling—creatures that inhabit these transitional hills between the mountains and the desert sands.
+Shyalaviin lies in the hills on the southwestern edge of the Dunes of Kunagi, about eighty miles northeast of Shinii. The Blitzlings live in a settlement of the same name.
 
 See also: Dunes of Kunagi

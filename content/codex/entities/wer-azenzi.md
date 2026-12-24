@@ -16,7 +16,7 @@ The name is Riin. No one knows exactly what it means anymore, possibly "gatherin
 
 #### Geography
 
-Wer Azenzi comprises roughly two dozen lakes. The first lie about 120 miles west of Zor, and the rest stretch northwest through the forest for about a hundred miles. The lakes vary from small ponds to bodies covering several acres, connected by streams and marshy ground.
+Wer Azenzi comprises dozens of lakes. The first lie about 120 miles west of Zor, and the rest stretch northwest through the forest for about a hundred miles. Some are ponds. The larger lakes are over a mile across. Streams and marshy ground connect them.
 
 The terrain is dense boreal forest, old growth that has never been cut, canopy thick enough to block most direct sunlight. The lakes create clearings in the canopy, pockets where sky is visible and light reaches the ground. These clearings should be welcoming. Instead, they feel exposed. Watched.
 

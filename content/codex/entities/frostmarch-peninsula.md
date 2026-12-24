@@ -33,7 +33,7 @@ The Frostmarch Peninsula is a long landmass that juts eastward from the Celedrim
 - **West**: Connects to the Celedrim Plains; the two regions are layered, with the plains slanting down and the peninsula extending beneath and eastward
 - **East**: Reaches across toward the Northern Isles, forming the "underneath" section of the archipelago
 - **North**: The Ocean of Azeros and the scattered islands of the Northern Isles
-- **South**: Faces the open waters of the Azeros
+- **South**: Faces the Denrik Sea on the Kyorda coast and the open Ocean of Azeros farther east
 
 The peninsula and Celedrim Plains create a stepped geography—the plains occupying the upper layer, with Frostmarch extending as a lower shelf beneath them, reaching eastward into the island chains.
 
@@ -50,7 +50,7 @@ The Frostmarch Peninsula contains a remarkable diversity of terrain given its no
 
 The western half of the peninsula is dominated by massive forests that provide some shelter from the arctic winds:
 
-- **Plutachranes**: The largest forest on the peninsula, covering much of the northwest. Ancient conifers and hardy deciduous trees, crossed by the Mirethion River. Home to scattered Tikhaya settlements and Wytrolape communities.
+- **Plutachranes**: The largest forest on the approach to the peninsula, at the southeastern edge of the Celedrim Plains. Ancient conifers and hardy deciduous trees, crossed by the Mirethion River. Home to scattered Tikhaya settlements and Wytrolape communities.
 - **Buleeri T'han**: A dense forest south of Plutachranes, known for its unusual blue-tinged bark on the dominant tree species.
 - **Gysheyani**: Eastern forest region, transitioning toward the more open terrain of central Frostmarch.
 
@@ -61,7 +61,7 @@ The western half of the peninsula is dominated by massive forests that provide s
 
 ##### Eastern Regions
 
-- **Danak**: The northwestern reaches, home to scattered Danaki minotaur villages. A region of rolling highlands and sparse forest, perpetually at war with Atyeska to the east.
+- **Danak**: The northeastern highlands west of Atyeska, home to scattered Danaki minotaur villages. A region of rolling highlands and sparse forest, perpetually at war with Atyeska to the east.
 - **Atyeska**: The northeastern tip, dominated by Enti orc tribes. Dozens of villages along Wolfhawk Bay and the Geshwin Passage.
 - **Sunglint**: Northern coastal forest overlooking Startip Bay and the approaches to the Northern Isles.
 
@@ -92,7 +92,7 @@ The Frostmarch is not a unified political entity but rather a collection of inde
 
 - **Kyorda**: The most organized state, home to Tikhaya humans and Wytrolape giant apes, centered on the capital Xandur.
 - **Atyeska**: Enti orc tribal confederation along the eastern coast.
-- **Danak**: Danaki minotaur territories in the northwest, perpetually at war with Atyeska.
+- **Danak**: Danaki minotaur territories in the northeast, perpetually at war with Atyeska.
 - **Spindral Warrens**: The underground realm of the quill elves beneath the Twilight Forest, not a surface nation but a power nonetheless.
 
 ### What Makes It Interesting
@@ -124,7 +124,7 @@ Little is confirmed about Ural's true form. The darkness of the Twilight Forest 
 - Eyes that glow with a cold, moonlike luminescence
 - An ability to move through the darkness as if it were water
 
-The epithet "of the Third Moon" remains unexplained. Some scholars theorize it refers to an ancient calendar, a cosmic alignment, or perhaps something the dragon consumed or destroyed long ago.
+Ural was born during the last Killing Moon, when looking at the night sky could kill. That is how he came to be called Ural of the Third Moon.
 
 #### Current Status
 

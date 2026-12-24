@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L1027"]
 relations:
   - { rel: spatial, kind: within, target: "732" }
 ---
-The Glass Forest is the northern edge of Old Tolaria, the first place the wild magic touched when that empire fell and the easiest part of its ruins to reach. Faesong, the music of Melera, runs through it unchecked. The trees gleam and bend light in ways that hurt to look at, the woods are full of fae, and at night the whole forest glows.
+The Glass Forest is the northern edge of Old Tolaria, the easiest way into the ruins of the fallen empire. Faesong, the music of Melera, runs through it unchecked. The trees gleam and bend light in ways that hurt to look at, the woods are full of fae, and at night the whole forest glows.
 
 ### Why "Glass"
 
@@ -42,7 +42,7 @@ The eastern side of the forest meets the goblin plains. The Scalawag broods ther
 
 Urchin Bay lies to the west, and the land along its northern shore leads northwest to Eloesi. The Eloweir, the sea elves of Eloesi, keep watch stations on this side for anything that wanders out. Most of what they meet is harmless, such as a confused fae, an awakened animal, or the occasional talking plant. Some of it is dangerous.
 
-The stations are part of the cordon, the line of watch-forts and trackers that the Innerrim states maintain around Old Tolaria to catch what leaks out. They anchor its northwestern end, and theirs is the busiest stretch of all. The rest of the border is impassable, so most of what escapes the ruins comes out through the Glass Forest. Other parts of the cordon see a slow trickle. The Eloweir see a steady stream, and they have far too few stations for the work.
+The stations are part of the cordon, the line of watch-forts and trackers that the Innerrim states maintain around Old Tolaria to catch what leaks out. They anchor its northwestern end, and theirs is the busiest stretch of all. The rest of the border is almost impassable, so most of what escapes the ruins comes out through the Glass Forest. Other parts of the cordon see a slow trickle. The Eloweir see a steady stream, and they have far too few stations for the work.
 
 ### Traveling through
 
@@ -58,7 +58,7 @@ The Eloweir are practical about all of it. They let harmless things go and destr
 
 ### The smugglers' road
 
-Smugglers use the Glass Forest for the same reason the monsters do: it is the one passable way out of Old Tolaria. Treasure hunters carry Tolarian relics out through it, and some of the Krakersport guides make more from what they bring back than from the herbalists they escort in. The goods might be a focus-stone or a sealed Tolarian text. Now and then it is a live rift-beast in a cage, for a buyer who wants one.
+Smugglers use the Glass Forest for the same reason the monsters do: it is the only route out of Old Tolaria they can count on. Treasure hunters carry Tolarian relics out through it, and some of the Krakersport guides make more from what they bring back than from the herbalists they escort in. The goods might be a focus-stone or a sealed Tolarian text. Now and then it is a live rift-beast in a cage, for a buyer who wants one.
 
 The Eloweir know about the trade and catch what they can of it. Their stations were built to stop monsters wandering into Eloesi, though, and the watchers are poorly placed to notice a man walking out with his pockets full.
 

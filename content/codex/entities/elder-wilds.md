@@ -42,7 +42,7 @@ The Elder Wilds are dominated by massive rainforest, with dense canopy, tangled 
 
 #### Why It's Empty
 
-Three points of interest across 340,000 square miles. The Elder Wilds are wilderness that refuses habitation, not frontier waiting for settlement.
+Even along the rivers, travelers can go for days without seeing a house.
 
 The beasts here are simply not worth the cost. Forty-foot apes roam the Apelands, territorial and violent. Pterodactyls hunt from the Archfalls. Water hags lurk in the river systems. Brain-eating amoebae infest the pools. Shadow hounds stalk the blue ruins of Everlong. The flooded Aphenlein forests can't support permanent structures: the moats shift seasonally, and anything built sinks.
 
@@ -154,7 +154,7 @@ L'Coth D'hari functions as a loose republic with multiple communities and electe
 - **Thorne** — Domain of an ancient druid who predates the Gamori
 - **Breathless Bay** — Western inlet, fog-shrouded and still
 - **Paradise Inlet** — Central waterway dividing the main lobes
-- **Farthing Inlet** — Southern boundary with the Apelands
+- **Farthing Inlet** — South of the Apelands, across the water from Bloodwood
 
 ### Lemru Nymor
 

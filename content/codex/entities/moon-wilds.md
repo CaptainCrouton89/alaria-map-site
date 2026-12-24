@@ -2,7 +2,7 @@
 id: "manual-mphcqwrl-01eaj"
 name: "Moon Wilds"
 entityType: wilderness
-blurb: "The jungle on Gorath's western edge that the empire has never held, home to the Vexlings and the one reliable road off the continent."
+blurb: "The jungle on Gorath's western edge that the empire has never held, home to the Vexlings and the one reliable road out of Gorath."
 coordinates: [240, 316]
 zoomLevel: 3
 tags: ["jungle", "gorath", "shacklands", "dangerous", "frontier"]

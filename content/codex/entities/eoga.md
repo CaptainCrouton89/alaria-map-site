@@ -36,11 +36,7 @@ Eoga has no coast. Vystrilik lies between it and the sea, so Eogan crews that di
 
 The Cloud Mountains form Eoga's southern boundary, rising 8,000-10,000 feet in a dramatic escarpment. The range is named for the perpetual cloud cover that blankets its peaks—moisture from the jungle below condenses as it rises, creating an environment of constant rain and fog.
 
-The mountains contain passes leading to:
-- **Phirexes**: The swamp-nation to the southeast
-- **Kyagos**: The mountainous peninsula far to the south
-
-These passes are high, cold, and dangerous, crossing through terrain utterly different from the jungle below.
+Dylania collects tolls on the high, cold passes south toward Gorath. Travelers bound for Phirexes or Kyagos still have a long journey after they cross. Phirexes lies about 350 miles east of Dylania. The Kyagos peninsula is far to the southeast, beyond Lethos.
 
 #### Political Character
 

@@ -2,7 +2,7 @@
 id: "1821"
 name: "The Apelands"
 entityType: wilderness
-blurb: "South of L'Coth D'hari, across Farthing Inlet, lies a stretch of rainforest dominated by its most dangerous inhabitants: the great apes."
+blurb: "South of L'Coth D'hari, between Breathless Bay and Farthing Inlet, lies a stretch of rainforest dominated by its most dangerous inhabitants: the great apes."
 coordinates: [391, 420]
 zoomLevel: 3
 sources: ["all_sections_formatted/Aboyinzu.md#L3626"]
@@ -10,7 +10,7 @@ relations:
   - { rel: spatial, kind: within, target: "1806" }
   - { rel: culture, kind: inhabitedBy, target: "creature-great-apes-of-the-apelands" }
 ---
-South of L'Coth D'hari, across Farthing Inlet, lies a stretch of rainforest dominated by its most dangerous inhabitants: the great apes.
+South of L'Coth D'hari, between Breathless Bay and Farthing Inlet, lies a stretch of rainforest dominated by its most dangerous inhabitants: the great apes.
 
 These are not ordinary primates. The apes of the Apelands stand forty feet tall, covered in dark fur, possessed of terrifying strength and violent territorial instincts. They roam the forest in loose bands, battling each other for dominance, and killing anything they perceive as a threat.
 

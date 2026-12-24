@@ -33,7 +33,7 @@ Zor must not disturb the interior. The dragon's primary demand. Certain ruins ar
 
 Zor must report what it observes. Changes in the forest. Unusual activity. Strangers asking questions about the interior. The dragon wants to know what happens at her borders. Zor's Watchers maintain constant observation and send reports through channels established centuries ago.
 
-Zor may take from the forest's edge. The coastal fringe, roughly twenty miles deep, is open for extraction. Timber, herbs, game, freshwater: all permitted. Beyond that invisible boundary, permission ends.
+Zor may take from the forest's edge. The coastal fringe, roughly twenty miles deep, is open for extraction. Timber, herbs, game, freshwater: all permitted. Farther inland the only exception is drinking water for travelers on the permitted route to Wer Azenzi and at the lakes they may visit.
 
 The dragon may demand service. Rarely invoked, but part of the pact: when the dragon requires something, Zor provides it. This has meant guides, supplies, specific artifacts, and occasionally people with particular skills. Those summoned to the interior usually return. Usually.
 

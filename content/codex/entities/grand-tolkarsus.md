@@ -23,9 +23,9 @@ Named after the famed cartographer and explorer Oregeg Tolkarsus, who traveled i
 
 **The West Tolkarsus**: A major tributary that joins the main river in the central Westwilds. The West Tolkarsus rises at the eastern foot of the Desendrum range, curves around the Homdrum Hills, and crosses the grassland north of Pystinwood before merging with the Grand Tolkarsus. See separate entry.
 
-**The Middle Tolkarsus**: The river's middle section flows through the orc states—passing through Tarn territory, then through Plenjorn Swamp in Glivornax, and defining the eastern edge of Grieb's influence. This is where the river is most used: for fishing, for transportation, for the miraculous healing waters of Plenjorn Swamp.
-
 **The Steppe Crossing**: The Grand Tolkarsus crosses the southern Steppe of Aziirn, its valley the only green corridor through the dry grassland. Travel across the southern steppe follows the river; there is no other practical route there.
+
+**The Middle Tolkarsus**: From the steppe the river turns west through Tarn, south of the Grieb Lakes. Tarn holds the eastern end of Plenjorn Swamp, where the river enters it. Glivornax holds most of the swamp downstream. People fish and carry goods along this stretch, and the wounded come to bathe in Plenjorn's healing waters.
 
 **The Lower Tolkarsus**: The final stretch flows through increasingly marshy terrain before reaching Cykravikus Lake. The river slows here, spreading into multiple channels through wetland and floodplain.
 

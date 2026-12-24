@@ -19,13 +19,13 @@ The Kilbyurn Mountains run north to south through the middle of Wycendeula. They
 
 #### The Empty Mountains
 
-No one lives in the Kilbyurn Mountains. Hermits and bandits stay away, and the satyrs of the plains and the ulvsjael of the forest both keep their distance. The dwarves of Balduahr know better than to try. Expeditions from Balduahr in centuries past attempted to establish mining outposts; none survived longer than a season. The Kilbyurns lack leyline activity, which rules out magical corruption—what they have instead is a concentration of apex predators and territorial megafauna that has never been successfully culled.
+No one lives in the Kilbyurn Mountains. Hermits and bandits stay away, and the satyrs of the plains and the ulvsjael of the forest both keep their distance. The dwarves of Balduahr know better than to try. Expeditions from Balduahr in centuries past attempted to establish mining outposts; none survived longer than a season. The Izzus seam at Deadman's Lake does not reach the high valleys, and the failed mining sites show no sign of magical corruption—what they have instead is a concentration of apex predators and territorial megafauna that has never been successfully culled.
 
 #### Rivers and Headwaters
 
 The Kilbyurn range is the source of several major rivers:
 
-- **Buzagi Wempu**: A fast, cold river originating in the northern Kilbyurns, flowing northeast to eventually feed the Shizander.
+- **Buzagi Wempu**: A fast, cold river originating in the northern Kilbyurns, flowing southeast from Deadman's Lake to join the Shizander.
 - **Tyerferniin**: A southern river draining toward the Eceraen foothills.
 - **Mydruli River**: The largest river system in eastern Wycendeula, originating in the central Kilbyurns, fed by glacial melt.
 

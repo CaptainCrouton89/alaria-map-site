@@ -21,7 +21,7 @@ The dominant city-state on the island of Migos—a trading hub perched on the we
 
 ### Position
 
-Iypos occupies the western coast of Migos, where the harbor provides the only accessible anchorage on the island. The city climbs the crag in terraces, from the waterfront markets to the upper districts where the wealthiest families have built their compounds into the rock.
+Iypos occupies the western coast of Migos, where the harbor provides the island's only sheltered deepwater anchorage. The city climbs the crag in terraces, from the waterfront markets to the upper districts where the wealthiest families have built their compounds into the rock.
 
 ### The City
 

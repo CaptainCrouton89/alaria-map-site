@@ -65,11 +65,11 @@ The name is literal. The plain is pale: white ice, white snow, white sky. And it
 
 Beneath Pale Death's ice live the glassworms, massive serpentine creatures, 40-80 feet long, composed of transparent crystalline flesh that makes them nearly invisible against the ice. They sense vibrations through the frozen surface and hunt by ambush, bursting through the snow layer to seize prey before retreating below.
 
-The glassworms are ancient. Fossils suggest they've existed since before the region froze, adapting as their temperate homeland became polar wasteland. Their crystalline bodies don't generate heat; they're as cold as the ice itself, which is how they survive temperatures that would kill warm-blooded creatures. They eat anything organic: travelers, bears, seals that wander too far inland, even frozen corpses.
+The glassworms are ancient. Fossils show the same crystalline bodies in rock laid down before the region froze. Their crystalline bodies don't generate heat; they're as cold as the ice itself, which is how they survive temperatures that would kill warm-blooded creatures. They eat anything organic: travelers, bears, seals that wander too far inland, even frozen corpses.
 
 The Nabuhe know exactly what the glassworms are. They hunt them occasionally: glassworm flesh, when properly prepared, provides months of nutrition, and the crystalline organs have alchemical value. But hunting glassworms is extremely dangerous, and the Nabuhe only attempt it when other food sources fail.
 
-The bodies found in terror were people who saw a glassworm before it struck. The creatures are nearly invisible, but not quite, and the moment of recognition brings a very specific expression. The bodies found smiling were lured to the surface by the worms' secondary hunting method: glassworms can project illusions of warmth, shelter, and safety, drawing exhausted travelers toward their position. Victims who die this way look peaceful because they genuinely believed they were walking toward rescue.
+The bodies found in terror were people who saw a glassworm before it struck. The creatures are nearly invisible, but not quite, and the moment of recognition brings a very specific expression. The bodies found smiling were lured across the ice by the worms' second hunting method: glassworms can project illusions of warmth, shelter, and safety, drawing exhausted travelers toward their position. Victims who die this way look peaceful because they genuinely believed they were walking toward rescue.
 
 The bodies never found were taken below the ice. Glassworms cache food, storing corpses in subsurface chambers for later consumption. The tunnels shift as the glacier flows, which is why searches fail: the bodies are there, but not where they were taken.
 

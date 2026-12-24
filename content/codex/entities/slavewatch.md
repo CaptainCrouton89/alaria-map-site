@@ -32,7 +32,7 @@ Escaped slaves use the same gaps, and the garrison does not know it. A group tha
 
 ### The fortress
 
-Slavewatch occupies a spur of the Gesichi Mountains where three major passes converge. The original structure was a Drasnian watchtower from before the Gorathi arrival, and two centuries of expansion have turned it into a substantial fortification. Its walls are local stone and blend into the mountainside. The main keep commands views of all three passes and the coastal lowlands beyond.
+Slavewatch occupies a spur of the Apuindi Mountains where three major passes converge. The original structure was a Drasnian watchtower from before the Gorathi arrival, and two centuries of expansion have turned it into a substantial fortification. Its walls are local stone and blend into the mountainside. The main keep commands views of all three passes and the coastal lowlands beyond.
 
 The garrison numbers approximately two hundred soldiers, though this fluctuates. Most are Gorathi regulars on an extended "frontier posting." It is meant to be a punishment detail, but the bribes are good enough that veterans request it. Kassander only accepts soldiers he can trust to keep their mouths shut.
 

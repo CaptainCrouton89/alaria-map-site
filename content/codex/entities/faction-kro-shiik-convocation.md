@@ -13,13 +13,13 @@ review:
   archetype: ai-ok
   action: keep
 ---
-Once a year, at the autumn equinox, every Rakiten tribe brings its sight-bonds to the shore of Kro Shiik for five days, and for those five days the scattered plains-people are briefly a single body. The convocation is the only institution Rakite has. There is no capital to govern from, no standing council between gatherings, no chief whose word carries past his own sightline. What pan-Rakiten decisions exist are made here or not at all, and mostly they are not.
+Each autumn every Rakiten tribe brings its sight-bonds to the shore of Kro Shiik for five days, and for those five days the scattered plains-people are briefly a single body. The convocation is the only institution Rakite has. There is no capital to govern from, no standing council between gatherings, no chief whose word carries past his own sightline. What pan-Rakiten decisions exist are made here or not at all, and mostly they are not.
 
 ### How it decides
 
 Business is conducted entirely in sign, in the open, where every tribe with a line of sight is a witness — the form of worship the Rakiten owe Vaeloten, the daemon of the seen gesture, for whom a thing done unwitnessed is a thing not done. Camps ring the lake in an order fixed by tradition, and the order is itself a record: the sight-bonds of the Ver Pes delta hold the western shore by the freshest inflowing water, a position their ancestors earned and they have never surrendered, and a dispute over placement has more than once ended a gathering before it began. Decisions require consensus. In practice this means the tribes are too independent, too watchful of one another, and too attached to their own ways to agree on anything that costs them, so the convocation excels at the things consensus does not block — marriages brokered, feuds settled, news and trade carried home — and stalls on everything that would commit the whole people to one course.
 
-### Envoys or riders
+### The dispute over Roule
 
 The course it cannot commit to is what to do about Roule. The halfling colony on the lower Ver Neles dams and bleeds the river the Rakiten hold sacred from source to sea, and three positions have hardened across twenty autumns of deferral. One bond would withdraw further, move the herds, and let distance solve what it has always solved. One would ride east and end the colony in a season. The largest faction is the one that cannot choose between them and asks, each year, for another year. The smoke of burned grass stands closer on the eastern horizon at every gathering, and how near the patience is to ending is the thing the tribes read in it.
 

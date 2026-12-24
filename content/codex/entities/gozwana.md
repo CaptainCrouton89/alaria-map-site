@@ -14,7 +14,7 @@ review:
   action: keep
   notes: "One-liner (163 chars): river waypoint in northern Eoga on Ellis Gozwa. Fine stub."
 ---
-A town in northern Eoga along the Ellis Gozwa river. Gozwana is positioned where the river enters Eoga's territory, making it a natural waypoint for river traffic.
+A town in northern Eoga along the Ellis Gozwa river. Boats coming south from the Cascades of Ygg pass Eddletress before they reach Gozwana.
 
 <!-- author-notes -->
 - The river is the Ellis Gozwa. The page used to spell it Cozwa.

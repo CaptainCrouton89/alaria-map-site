@@ -18,7 +18,7 @@ relations:
   - { rel: spatial, kind: borders, target: "3046", note: "south" }
   - { rel: culture, kind: inhabitedBy, target: "race-ulvsjael-ulvskyn" }
 ---
-Qet Yemani is the largest of the five jungle nations, controlling the western reaches of the Jungles of Godahi. Its vast territory encompasses the great Tora Mazîl forest, extensive swamplands, and the western highlands where the jungle meets the mountains. Where other jungle nations measure their domains in tens of miles, Qet Yemani spans over 120 miles from its eastern borders to the Hekat Valley in the west.
+Qet Yemani is the largest of the five jungle nations, controlling the western reaches of the Jungles of Godahi. Its vast territory encompasses the great Tora Mazîl forest, extensive swamplands, and the western highlands where the jungle meets the mountains. From the Cascades of Ygg on its eastern border, Qet Yemani stretches about 230 miles west to the Hekat Valley.
 
 #### Geography
 

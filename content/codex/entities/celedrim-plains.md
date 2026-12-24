@@ -35,7 +35,7 @@ The plains are distinctly flat and open—frozen steppe rather than glaciated te
 
 #### Notable Forests
 
-Two significant forests cling to the southwestern margins of the plains, where they transition toward the Kharvorn Mountains:
+Two significant forests cling to the southern margins of the plains, where they transition toward the Kharvorn Mountains:
 
 - **Winterwood Forest**: Located in the southwestern portion of the plains, directly north of Argysis (one of the Kharvorn sub-ranges)
 - **Plutachranes Forest**: Positioned north of Myorna (another Kharvorn sub-range), south of the main plains expanse, and west of the Frostmarch Peninsula
