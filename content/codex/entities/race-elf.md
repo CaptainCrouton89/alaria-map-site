@@ -189,6 +189,7 @@ You have a giant bat companion that serves as your mount. The bat has the statis
 Like your bat mount, you can navigate by sound. By making small clicking sounds, you gain blindsight out to 30 feet, allowing you to detect invisible creatures and navigate in total darkness. You have A2 on perception checks that rely on hearing.
 
 <!-- author-notes -->
+- Most Caerene live in Eoga, a hidden, peaceful nation of 10,000 (Silas's notes). Eoga forgives wrongs. The wandering camps keep the older law.
 - The page used to say the druids made elves "before they were gone." faction-druids.md has a few druids still living, so the page no longer implies they died out.
 - The Starborn summary used to call them mountain observatory elves. race-elf-starborn.md has them living inside the stars and only visiting the observatories, so the summary now follows that page.
 - Spelling corrected from "Aboyuinzu" to "Aboyinzu", following aboyinzu.md, whose author notes call the other form a typo.

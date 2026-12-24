@@ -46,9 +46,9 @@ High, cold passes lead south toward Gorath, and some of them can only be reached
 
 The country is 160 miles across, and it has less than one person to a square mile. Most Eogans live in villages of two or three hundred people, a hundred feet above the ground. Their houses are part of the trees, shaped from living branches over many years, so there is no cut timber and no cleared land to give a village away. The fruit trees they planted stand among wild ones and look like more jungle. They fish at night. Cooking fires are lit only in rain or fog, when smoke looks like mist.
 
-Their tools are alive too. A bow or a paddle is grown into shape from a branch and never allowed to die. It is kept in wet moss when nobody is using it, and a crack in it closes within days, as a cut in bark does. The animals have been raised to help. Eogans have fed and healed the monkeys and birds around their villages for thousands of years, and each generation of animals learns from the last to do what it is asked. No elf can hear the Faesong, and none of this depends on it. It comes from long practice.
+Their tools are alive too. A bow or a paddle is grown into shape from a branch and never allowed to die. A few leaves grow at one end, and fine roots at the other. Between uses it stands in the light with its roots in wet moss. A crack closes within days, as a cut in bark does. The animals have been raised to help. Eogans have fed and healed the monkeys and birds around their villages for thousands of years, and each generation of animals learns from the last to do what it is asked. No elf can hear the Faesong, and none of this depends on it. It comes from long practice.
 
-Old charts from Vystrilik mark three Eogan villages on the river: [[3052|Eddletress]], [[3053|Gozwana]] and [[3054|Lyfus]]. Boat crews use the names for stretches of bank and have never seen a house at any of them. All three villages are still there, up in the trees, and they know about every boat long before it arrives.
+Old charts from Vystrilik mark three Eogan villages on the river: [[3052|Eddletress]], [[3053|Gozwana]] and [[3054|Lyfus]]. Boat crews use the names for stretches of bank and have never seen a house at any of them. All three villages are still there, up in the trees. Lookouts at the lake and on both branches below Lyfus send word when a boat heads their way.
 
 A crew that goes ashore in the wrong place is discouraged by degrees. First, monkeys steal its food. By the next morning the marks it cut on the trees are covered with moss, and its boat has come untied and drifted half a mile downstream. Nearly every adult in Eoga has trained with a bow since early childhood, so a crew that goes on anyway is watched by archers the whole time. An arrow beside somebody's foot has always been enough to end it.
 
@@ -74,9 +74,9 @@ The founders also changed the law. The oldest Caerene law punishes a wrong at on
 
 Few people have ever found an Eogan village, and nobody who did was harmed. What they are offered depends on who they are. [[person-gaea|Gaea]] made humans, beastmen, giants and trolls, and the Ulvsjael, Naga and Sharabha descend from her three children, who died at the Last Line. If someone from any of these peoples finds Eoga, the Eogans gladly give that person anything they ask for. They do not bargain, and they do not ask what it is for. It might be a house, a living bow, a healer for a sick child, or forty archers. When a request is dangerous the council asks for volunteers, and it has always had enough.
 
-Anyone else, including another elf, is given a meal, the care of a healer, and a guide back to the river. In a mixed party, the Eogans turn to the human or the Ulvsjael and ask what they would like.
+Anyone else, including another elf, is given a meal, the care of a healer, and a guide back to the river. In a mixed party, the Eogans ask each visitor from one of Gaea's peoples what they would like.
 
-Visitors are asked to tell nobody. The Eogans do not threaten them or keep them from leaving. If a visitor talks, the village they saw hangs its doorways with vines, and its people move in with their neighbors for a year or two. Anyone who comes to look finds trees.
+Visitors are asked to tell nobody. The Eogans do not threaten them or keep them from leaving. When a visitor goes home, the villagers hang vines over their doorways and move in with their neighbors for a year or two. The lookouts stay. Anyone who comes to look finds trees.
 
 > In 3341 SD a trapper named Corven broke his leg on the bank at Gozwana and woke up in a house inside a tree. Everyone who came to see him asked what he would like. He said honey, to be polite, and by evening there were nine jars beside the bed. He told the story for the rest of his life. Friends went back with him twice to look for the house, and all they found was a good place to camp.
 
@@ -84,9 +84,9 @@ Visitors are asked to tell nobody. The Eogans do not threaten them or keep them 
 
 A human named Tobren reached Eoga four days ago. He was a conscript in [[3066|New Chimea]]'s war against Da Trang, and he ran away. Lookouts at Eddletress carried him up from the riverbank, starving. Now he has asked for something. Forty-three others from his company are hiding on the Siber River near [[3023|Hell's Paradise]], 80 miles to the northeast. The colony hangs deserters, and he wants all of them brought to live in Eoga.
 
-Nobody on the council has spoken of refusing him. Its twelve members are tied, six to six, over how to do it. Ithrela, the oldest, wants to send fighters now and bring the deserters down the rivers by night. The way passes the Cascades of Ygg, and an ancient compact forbids any army to come within ten miles of the falls, so the soldiers hunting them would have to turn back. Nerivel, the youngest, does not trust the colony to respect the compact. She wants to draw the soldiers off first, which would take a month. When Tobren left them, the deserters had enough food for three weeks. That was eleven days ago.
+Nobody on the council has spoken of refusing him. Its twelve members are tied, six to six, over how to do it. Ithrela, the oldest, wants to send guides now. The deserters would leave their weapons behind and come down the rivers by night, a few at a time in fishing boats. The way passes the Cascades of Ygg, and an ancient compact forbids any army to come within ten miles of the falls, so the soldiers hunting them would have to turn back. Nerivel, the youngest, does not trust the colony to respect the compact. She wants to send a boatload of food now and lay a false trail up the Siber to draw the soldiers away. She reckons it will be a month before it is safe to bring the deserters downriver. When Tobren left them eleven days ago, the deserters had twenty-one days of food.
 
-Tobren could settle the argument by saying which plan he prefers. He does not know that, and the council is ashamed to tell him, because it would put the danger on him. Any other human who found them could settle it in the same way. Eoga would also welcome help from strangers who can travel the rivers openly.
+Tobren could settle the argument by saying which plan he prefers. He does not know that, and the council is ashamed to tell him, because it would put the danger on him. Anyone else from one of Gaea's peoples who found them could settle it in the same way. Eoga would also welcome help from strangers who can travel the rivers openly.
 
 #### The dwarves of Dylania
 
@@ -102,7 +102,7 @@ The mistake has given Eoga a name for treachery. Foreign envoys make agreements 
 - Also from his notes: animals do anything they are asked, houses are built into the trees, tools repair themselves, nearly every adult is a capable archer, and a small elite force serves as fighters, envoys and healers. No elf can hear the Faesong (race-elf-caerene), so here the animals are raised to help and the tools are living wood.
 - His notes say both that Caerene culture gives no second chances and that Eoga values forgiveness. The answer is that Eoga forgives and the camps of the Green Wilds keep the older law.
 - Made up here: the number of seats and how voting works, the eighty volunteers, the true names of the dead, the reason for giving up the old law, the old charts, how crews are turned back, Corven, Tobren, Ithrela, Nerivel and the deserters.
-- The founders kept the old Caerene law. That does not decide which heritage the elves of Vystrilik belong to, which is still open.
+- The founders gave up the old Caerene law when they settled in Eoga. That does not decide which heritage the elves of Vystrilik belong to, which is still open.
 - The map draws Eoga landlocked. No Eogans dive at the Crystal Caverns.
 - The map spells the river Ellis Gozwa, not Ellis Cozwa.
 - The size follows the painted borders. The page had 80 by 70 miles.

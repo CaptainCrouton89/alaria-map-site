@@ -60,6 +60,7 @@ The Shacklands are the continent's grimmest ground, and the cruelty is structura
 > — a saying among Drasnian runaways
 
 <!-- author-notes -->
+- Most Caerene live in Eoga, a hidden, peaceful nation of 10,000 (Silas's notes). Eoga forgives wrongs. The wandering camps keep the older law.
 - The map spells the sea Selagos, not Selegos.
 - The Innerrim was described as the Godahi basin itself, with Old Tolaria at its center. The basin is the eastern part, and Old Tolaria lies about 400 miles to its northwest.
 - The Needle is the narrowest water in the Tarkhon Strait, not a headland.

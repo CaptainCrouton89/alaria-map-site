@@ -2,7 +2,7 @@
 id: "3108"
 name: "Qet Yemani"
 entityType: region
-blurb: "The western Godahi jungle, where about 3,000 of the wolf people live in nomadic packs. A man who came back with strange powers is gathering the largest."
+blurb: "About 3,000 Ulvsjael roam the western Godahi jungle in packs. A man who returned with strange powers now leads the largest pack."
 coordinates: [271, 272]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -35,7 +35,7 @@ The **Hekat River** flows north through the western portion of Qet Yemani, drain
 
 Four large wetlands lie in Qet Yemani. [[3115|Oto Q'Azadi]] is the highest, a marsh on the plateau of Tora Mazîl where thousands of birds nest during the rains. Its water runs southeast into [[3116|Darkwater Swamp]], on the border with Da Trang, where the packs keep flat-bottomed boats for raiding.
 
-[[3117|Dreamroot Marsh]], in the south, is named for a plant whose root gives visions, and kills people who prepare it badly. The river that leaves it flows east into [[3118|Deadwood Swamp]], where the trees are dead and wounds do not heal. The packs go around Deadwood.
+[[3117|Dreamroot Marsh]], in the south, is named for a plant whose root gives visions, and kills people who prepare it badly. The river that leaves it flows east into [[3118|Deadwood Swamp]], where the trees are dead. Travelers say that wounds taken in the swamp heal poorly. The packs go around Deadwood.
 
 #### The packs
 
@@ -64,7 +64,7 @@ Six camping grounds have been used for so long that maps mark them as towns. A t
 - [[3122|Uvedr]], at the edge of Deadwood Swamp, is where wounded fighters wait until they heal.
 - [[3123|Chemwa]], where two rivers meet, is where dreamroot is washed.
 - [[3124|Dy]], in Oskwatch Valley, has dry caves where several packs leave their small children during the rains.
-- [[3125|Tel Askati]], in the south, is sheltering twelve people who left the largest pack in the country.
+- [[3125|Tel Askati]], in the south, is sheltering twelve people who left what is now the largest pack in the country.
 
 It is now late in the rains. The rivers should fall in about thirty days.
 
@@ -72,7 +72,7 @@ It is now late in the rains. The rivers should fall in about thirty days.
 
 The packs hunt or gather nearly everything they use, and they rarely trade. The exception is colored beads. Ulvsjael braid them into their hair, and when they take wolf form the hair becomes the fur of the neck and shoulders, with the beads still in it. Beads show wealth and power. A strongman gives one to somebody who has done the pack a service, and people can say what each of theirs was for. Old beads pass from parent to child.
 
-Beads click when the wearer moves, so hunters take them out. A stranger who meets Ulvsjael wearing beads has met people who came to talk. If they are wearing none, they are hunting.
+Beads click when the wearer moves, so hunters take them out. A party coming to talk leaves its beads in. If the whole party has taken them out, it means to move quietly.
 
 New beads come from outside. A few times a year hunters carry furs north to the wall of [[439|Ataç]] and are paid in glass beads, and packs in the south sometimes climb to [[2996|Vykus]] for beads of dyed yew. Outsiders almost never come to them. One who arrives with a bag of good beads will be allowed to stay the night and explain.
 
@@ -84,11 +84,11 @@ The Ix'Tyrann of Evurcluuh throw enemy dead into the [[nuodyak|Nuodyak]], which 
 
 #### The man who came back
 
-At the start of the rains an Ulvsjael man walked into a camp on Tora Mazîl and challenged its strongman, Oskedr. Some of the older people knew him. He had left the jungle many years before. Oskedr took wolf form and charged. The man stayed in human shape and did not touch him, and Oskedr was thrown to the ground from ten feet away and could not get up until he was allowed to.
+At the start of the rains a pack on Tora Mazîl took in an Ulvsjael man. He challenged its strongman, Oskedr. Some of the older people knew him. He had left the jungle many years before. Oskedr took wolf form and charged. The man stayed in human shape and did not touch him, and Oskedr was thrown to the ground from ten feet away and could not get up until he was allowed to.
 
-The pack had about 80 people then. It now has about 250, the most anyone can remember in one pack, and others join every few days. Oskedr stayed and hunts for him. The man is generous. He gives away more beads in a month than most strongmen do in a lifetime, and he has not said where he got them. When people ask where he has been, he says that he will tell them when there are enough of them to hear it.
+The pack had about 80 people then. It now has about 250, the most anyone in Qet Yemani can remember in one pack, and others join every few days. Oskedr stayed and hunts for him. The man is generous. He gives away more beads in a month than most strongmen do in a lifetime, and he has not said where he got them. When people ask where he has been, he says that he will tell them when there are enough of them to hear it.
 
-He has not taken an advisor. Oskedr's partner Halmra had advised that pack for nineteen years, and she told him that no strongman decides alone. He thanked her and went on deciding alone. She left the same night with eleven others and is now at Tel Askati, where she is looking for somebody who can travel outside the jungle and find out what happened to him there.
+He has not taken an advisor. Oskedr's partner Halmra had advised that pack for nineteen years, and she told the new strongman that he could not decide alone. He thanked her and went on deciding alone. She left the same night with eleven others and is now at Tel Askati, where she is looking for somebody who can travel outside the jungle and find out what happened to him there.
 
 His camp is on the eastern side of Tora Mazîl, a day's walk from Darkwater Swamp. So many people cannot feed themselves in one place for long, and they will have to move when the rivers fall. His hunters expect him to lead them against [[3044|Evurcluuh]], a village of 300 about seventy-five miles to the east. No pack has ever been big enough to take it. Other strongmen are more worried that he will come to their camps first.
 

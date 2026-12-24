@@ -101,6 +101,7 @@ Old Tolaria took its name from this peak, the highest point in the region. The m
 Ekadriel was a waystation east of Mount Tolaria, where practitioners rested and stored reagents on the climb to the citadel. Most of it has collapsed. One wing imploded when the Apparatus failed, and its entrance is pinched shut by warped stone. That wing gives off a harmonic that Faesong practitioners call "a voice trying to get out."
 
 <!-- author-notes -->
+- Most Caerene live in Eoga, a hidden, peaceful nation of 10,000 (Silas's notes). Eoga forgives wrongs. The wandering camps keep the older law.
 - The page used to carry empty TODO sections titled Political Climate, What Makes It Interesting, and What Will Go Wrong. They were removed and are still unwritten. The Koilos Mountains section was also a TODO.
 - Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. For a time this page said that Tamadrez was only the northern half. Do not cut it back to the northern half.
 - Vesimar's escape is stated as fact to match person-vesimar.
