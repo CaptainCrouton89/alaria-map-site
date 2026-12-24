@@ -8,7 +8,6 @@ zoomLevel: 3
 sources: ["all_sections_formatted/Aboyinzu.md#L3952"]
 relations:
   - { rel: spatial, kind: within, target: "1864" }
-  - { rel: spatial, kind: borders, target: "1776", note: "N (across Thundering Mountains, into Wanderlands)" }
   - { rel: culture, kind: inhabitedBy, target: race-human }
 ---
 A mountainous highland region positioned **north and northeast** of Lake Tonactlet Chipe. This is a geographic designation referring to the elevated, rugged terrain east of the main confederation. The Highlands are characterized by peaks, valleys, and difficult terrain.
@@ -23,12 +22,11 @@ The Hills of Tharoz are windy, unclaimed ridges northwest of the Foggy Mountains
 
 ### The forest to the south
 
-South of the Troyan Mountains, the high country gives way to the ancient forest of the Dalizi Wildlands, which spreads east of Lake Tonactlet Chipe. Leylines cross there, and old powers live under the trees.
-
-Deep in the forest lies Mirror Lake, the stillest of the Reflection Lakes. Its surface looks like polished glass. It is believed that if you can find your reflection in the lake's mirrored surface, you will see your true self—and within that reflection, discover your true name. Many seekers have journeyed to Mirror Lake in search of this revelation, though few claim to have succeeded in glimpsing what the waters reveal.
+South of the Troyan Mountains, the high country gives way to the ancient forest of the Dalizi Wildlands, which spreads southeast of Lake Tonactlet Chipe. Leylines cross there, and old powers live under the trees. Deep in the forest are the [[1919|Reflection Lakes]]. The stillest of them is Mirror Lake, where people go to look for their true names.
 
 <!-- author-notes -->
 - The Hills of Tharoz section repeated wilderness-hills-of-tharoz.md word for word. It is now a short summary, and the hills are northwest of the Foggy Mountains, as on the map.
 - "Ways in" gives the three routes as they are on titan-stairs.md, chalaari-river.md and the-river-of-petals.md.
-- The page put an "Eastern Forest" where the map paints mountains. The painted forest is south of the Troyans and east of Lake Tonactlet Chipe, in the Dalizi Wildlands.
-- Mirror Lake is now one of the Reflection Lakes, which are painted in that forest at [381, 527]. No Mirror Lake is painted there.
+- The page put an "Eastern Forest" where the map paints mountains. The painted forest is south of the Troyans and southeast of Lake Tonactlet Chipe, in the Dalizi Wildlands.
+- Mirror Lake is one of the Reflection Lakes, which are painted in that forest at [381, 527]. Its description is on reflection-lakes.md.
+- The border with Dragonsong is declared on dragonsong.md only.

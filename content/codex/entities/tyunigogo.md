@@ -11,7 +11,7 @@ relations:
 ---
 *"Where the Fire Meets the Sea"*
 
-The northeastern-most Neka settlement, Tyunigogo occupies a strip of coastline where the jungle thins enough to see the sky. It's the only village with direct access to the Shriyen Passage, the strait separating Urok from Rimihuica's Ishnit Jungles, and this geography has shaped its character entirely.
+The northeastern-most Neka settlement, Tyunigogo occupies a strip of coastline where the jungle thins enough to see the sky. It's the only village with direct access to the Shriyan Passage, the strait separating Urok from Rimihuica's Ishnit Jungles, and this geography has shaped its character entirely.
 
 Tyunigogo is the gateway. All legitimate trade with the outside world passes through here. Foreign ships anchor in the small natural harbor, their crews confined to the "cooling zone"—a cleared area at the beach's edge where the jungle's heat gives way to sea breeze. Neka traders come down to meet them, transactions are conducted, and the foreigners leave. Those who try to proceed further without escort are turned back. Those who try repeatedly disappear.
 
@@ -22,4 +22,7 @@ But they haven't softened. Tyunigogo's elders remember why the cooling zone exis
 **Hooks:**
 - Foreign traders seeking rare goods must negotiate Tyunigogo's protocols
 - Smugglers try to bypass the village through Swindle Sound—with mixed results
-- Occasionally, something from across the Shriyen Passage washes up on shore
+- Occasionally, something from across the Shriyan Passage washes up on shore
+
+<!-- author-notes -->
+- Shriyan is the painted spelling. The page used to say Shriyen.

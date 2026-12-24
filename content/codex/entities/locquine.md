@@ -2,7 +2,7 @@
 id: "224"
 name: "Locquine"
 entityType: city
-blurb: "A city-state deep in the jungles of southern Ve, ruled by pixies whose perception of reality has fundamentally diverged from that of other races."
+blurb: "A city-state deep in the jungles of eastern Ve, ruled by pixies whose perception of reality has fundamentally diverged from that of other races."
 coordinates: [550.47, 241.11]
 zoomLevel: 4
 tags: ["citystate", "ve", "pixie", "fae"]
@@ -14,9 +14,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Locquine pixie city-state. Southern Ve jungles, autonomous. Misery River flows to Belanorn Bay from this area. Geo consistent."
+  notes: "Locquine pixie city-state. Eastern Ve jungles, autonomous. Misery River flows to Belanorn Bay from this area. Geo consistent."
 ---
-A city-state deep in the jungles of southern Ve, ruled by pixies whose perception of reality has fundamentally diverged from that of other races. Outsiders call them insane. The Locquine pixies call everyone else blind.
+A city-state deep in the jungles of eastern Ve, ruled by pixies whose perception of reality has fundamentally diverged from that of other races. Outsiders call them insane. The Locquine pixies call everyone else blind.
 
 ### The Discordant Court
 
@@ -51,3 +51,6 @@ The Five rotate. When one dies or "ascends" (a process the pixies celebrate but 
 The pixies of Locquine are not broken. They function according to a logic that incorporates information others cannot access. When they stare at empty space, they're watching the truth-lines. When they laugh at nothing, they've perceived something genuinely funny in the pattern of reality. When they attack without provocation, they've seen a threat that hasn't manifested yet.
 
 Whether this makes them prophets or psychotics is an ongoing debate among scholars. The pixies themselves find the question meaningless.
+
+<!-- author-notes -->
+- The page used to put the city in southern Ve. The map letters the continent's name to the west of it at the same latitude.

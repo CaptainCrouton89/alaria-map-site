@@ -14,7 +14,7 @@ A tributary of the Honor River, flowing west along the northern edge of Shorolyn
 
 ### Course
 
-Honor Creek rises in the mountains east of Shorolyn Forest and flows west along the forest's northern edge past Sarihalliler and Civicvler. It then turns south past Karahoroz and joins the Honor River near Sukanrli, about 85 miles east of Tarolin. Counting its bends, it is nearly 200 miles long, and several settlements along its banks depend on it.
+Honor Creek rises in the mountains east of Shorolyn Forest and flows west along the forest's northern edge past Sarihalliler and Civicvler. It then turns south. About nine miles north of Karahoroz it takes in a branch that comes out of Shorolyn Forest and passes the city. From there it runs west and then south to join the Honor River near Sukanrli, about 85 miles east of Tarolin. Counting its bends, it is nearly 200 miles long, and several settlements along its banks depend on it.
 
 The creek is shallow and fast-moving, tumbling over rocky beds in the higher stretches before slowing as it approaches the main river. Not navigable, but reliable for water supply and small-scale irrigation.
 
@@ -36,3 +36,4 @@ See Honor River and Avalon for broader context.
 <!-- author-notes -->
 - Course, length and order of the towns follow the painted map. The creek is 134 miles in a straight line from source to junction and 198 miles along the drawn line. The page used to say it split from the Honor River east of Tarolin and ran 40 miles.
 - The visions are stated as fact, as on the-vision-pools.
+- Karahoroz is on a branch of the creek, as painted and as on karahoroz.md. The page used to run the creek itself past the city.

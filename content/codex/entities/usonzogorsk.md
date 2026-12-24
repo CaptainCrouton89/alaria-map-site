@@ -1,6 +1,7 @@
 ---
 id: "manual-mphq5k24-zopk9"
-name: "Usonzogorsk"
+name: "Usoznogorsk"
+aliases: ["Usonzogorsk"]
 entityType: town
 blurb: ""
 coordinates: [295.38, 474.41]

@@ -1,7 +1,7 @@
 ---
 id: "2398"
 name: "Feycreek"
-entityType: wilderness
+entityType: water
 blurb: "A small stream in northwestern Tangiern where fey activity is unusually high."
 coordinates: [296.6, 545.4]
 zoomLevel: 5
@@ -15,3 +15,4 @@ The Tangier will give their dead to no inland water, but Feycreek they avoid for
 
 <!-- author-notes -->
 - The pin was on the Winterwood, far to the east. The creek is painted from Lovelake to the sea, west of the River of Wights.
+- The type was wilderness. Feycreek is a stream, so it is now water.
