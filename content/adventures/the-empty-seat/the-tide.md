@@ -32,7 +32,7 @@ The truth, for you only:
 
 - **Pia,** 24, one of Don Jacopo's three food tasters, wants to live. She knows something that would clear her, and she has sworn to him not to tell it.
 - **Don Jacopo** wants to know how the poison got into him. He knows that Pia is innocent, and he has told nobody.
-- **Captain Ruggero Sarra,** who commands the guard, wants somebody to have done it. He was standing three paces from the patrón that morning.
+- **Captain Egidio Sarra,** who commands the guard, wants somebody to have done it. He was standing three paces from the patrón that morning.
 - **Tommasa** wants Pia saved without having to confess. She will help the players in every way except one.
 - **[[person-caterina-marrovini|Caterina]]** wants the trial over. She suspects her own supporters, and she has not asked them.
 - **[[person-corrado-marrovini|Corrado Marrovini]]** reads out the charge because it is his office. He half believes it.
@@ -59,7 +59,7 @@ He tells them what he can:
 
 They have a house on the second terrace, kept by a widow named Carmela, with one big room and a fire. They are free to go where they like in the city until the bell. Don Jacopo expects them in the chart room at noon.
 
-Tell the players that they have time for **four** visits today, and that the audience is one of them. The others can be the cell, the launching yard, Caterina, the physician or anyone else they think of. They can split up, and then each group uses its own visits. The night is quiet unless they go somewhere in it. If they decide to do nothing, Vanni, the yard boy, comes to the door at dusk to look at the arena fighters, and takes his hand out of his pocket to be shown a sword grip.
+Tell the players that they have time for **four** visits today, and that the audience is one of them. The others can be the cell, the launching yard, Caterina, the physician or anyone else they think of. They can split up, and then each group uses its own visits. The night is quiet unless they go somewhere in it. If they decide to do nothing, Cecco, the yard boy, comes to the door at dusk to look at the arena fighters, and takes his hand out of his pocket to be shown a sword grip.
 
 ## The cell under the pit
 <!-- scene id=the-tide-cell type=location place=3733 tag=core must-reach=false -->
@@ -70,11 +70,11 @@ Tell the players that they have time for **four** visits today, and that the aud
 The stair goes down until you can hear the sea through the wall. There is a grating in the floor of the cell, and the water moves under it. The walls are wet up to the height of your chin. A young woman is sitting on the highest shelf with her knees drawn up. There is a clean plate beside her, and a spoon laid straight across it.
 ```
 
-Pia is quick, and tired of being brave. She has been here since the 5th of Greenreach. The guard at the door, a boy named Zeno, brings her meals, and he eats a bite of each in front of her to make her laugh.
+Pia is quick, and tired of being brave. She has been here since the 5th of Greenreach. The guard at the door, a boy named Ennio, brings her meals, and he eats a bite of each in front of her to make her laugh.
 
 She tells them freely:
 
-- There are three tasters. The others, Berto and Zita, ate the same breakfast she did. None of them has been ill for an hour.
+- There are three tasters. The others, Primo and Gemma, ate the same breakfast she did. None of them has been ill for an hour.
 - Captain Sarra held all three. He charged her because she carried the plate back to the kitchen, and it was empty.
 - She stood behind Don Jacopo's shoulder at the launch, as a taster does all day.
 
@@ -84,7 +84,7 @@ If they ask what he touched, she shuts her eyes and goes through it. He touched 
 
 **If the players tell her to say this to Corrado,** she will, but he will ask Don Jacopo, and Don Jacopo will not confirm it in public. That is the players' problem to solve in the audience.
 
-**If they do not visit her,** she sends Zeno to them after dark with one sentence: "Ask him what he ate."
+**If they do not visit her,** she sends Ennio to them after dark with one sentence: "Ask him what he ate."
 
 ## The audience
 <!-- scene id=the-tide-audience type=person place=3733 tag=core must-reach=false -->
@@ -146,11 +146,11 @@ Any of these can be found by a player who looks in the right place. Let them fin
 |---|---|
 | The mallet on the peg | It is a copy. The cord is sticky with fresh tar and the black comes off the handle onto the hand. The head is supposed to be split, and it is whole. Nobody has noticed, because nobody has used it since the 4th |
 | The yard's roll, on a nail in the office | Tommasa was marked absent on the 2nd and 3rd of Greenreach. She had not missed two days together in eleven years. The clerk wrote "Yibiye, coffins" |
-| Vanni, 12, the yard boy | He has two numb fingers on his left hand. He picked up the mallet when Don Jacopo dropped it. Tommasa told him it was a rope pinch and sent him to his mother for a week with full pay. He will recover, though not all the feeling will come back |
+| Cecco, 12, the yard boy | He has two numb fingers on his left hand. He picked up the mallet when Don Jacopo dropped it. Tommasa told him it was a rope pinch and sent him to his mother for a week with full pay. He will recover, though not all the feeling will come back |
 | The tallow store | The crew are scraping old casks. There is one full cask in Tommasa's workshop, chalked "spoiled", and she will not let anyone open it. Two of the women have complained |
 | The cask | The real mallet, a foot down in the tallow, wrapped in oilcloth with a pair of heavy gloves. The head is split, and there is a clear shine over the black of the handle. **Tell the players that it is shiny before anyone touches it with a bare hand** |
 
-The workshop is a wooden shed on the edge of the slip, with a loft where Vanni sleeps when his mother is working. It is locked at dusk. Tommasa carries the key, and the back window does not shut.
+The workshop is a wooden shed on the edge of the slip, with a loft where Cecco sleeps when his mother is working. It is locked at dusk. Tommasa carries the key, and the back window does not shut.
 
 **The copy is enough to clear Pia** when it is put together with the numb hand. She has been in a cell since the 5th and cannot have made it. It does not say who did.
 
@@ -190,7 +190,7 @@ If she does not trust them, she says that she has asked nobody about the attempt
 Before the bell on the 8th, any one of these is enough to end it:
 
 - **The old mallet,** with or without Elarwen's test.
-- **The copy on the peg, together with the numb hand,** either Don Jacopo's or Vanni's.
+- **The copy on the peg, together with the numb hand,** either Don Jacopo's or Cecco's.
 - **The bank's record** from evening 7: "2 Greenreach 3376. From the burial fund of the nine wharves of Awobiso, 35 marks, to Ortensia Serra, varnish maker, of Yibiye. For varnish, for coffins. Drawn in person: Tommasa Lanti." It is enough because Pia could not have paid it. The varnish for one coffin costs less than a mark.
 - **Telling the crowd that Don Jacopo fasts.** It frees Pia, and it costs the players his trust.
 
@@ -232,9 +232,9 @@ The guards drew lots for this. There is one of them for each player. Use the fir
 
 | Guard | How they fight | What makes them say that Pia is innocent |
 |---|---|---|
-| Zeno, 22 | Badly. He has brought her every meal since she was locked up | Any fact at all, or one word from Pia |
+| Ennio, 22 | Badly. He has brought her every meal since she was locked up | Any fact at all, or one word from Pia |
 | Fabrizio, 35 | From behind his shield, giving ground | The breakfast. He carried the plates down, and the tasters were laughing with their mouths full |
-| Orsola, 48 | Clean and patient. A strong swimmer, and better the deeper it gets | Elarwen's account: the arm failed before the stomach did |
+| Ersilia, 48 | Clean and patient. A strong swimmer, and better the deeper it gets | Elarwen's account: the arm failed before the stomach did |
 | Mori, 30 | Hard, and in silence. He had a brother in the sealed room in 3374 | Seeing a player save someone from drowning, on either side |
 | Captain Sarra, 51, always last | Better than any single player, and he does not tire | Only the mallet. He searched the slip, the scaffolding and the crowd that morning, and he never looked at the mallet |
 
@@ -254,11 +254,11 @@ One player and one guard are in the pit. In each round, each of them does one th
 
 A fighter is beaten when they are held under, pinned against the wall or too cold to go on. Then the other one asks the question. A guard who is asked "Do you admit it?" and has heard a fact that touches them says that Pia is innocent. A guard who has heard nothing asks to be let go, and climbs out. Either way that guard is finished.
 
-**Talking wins as surely as fighting.** Nobody in the crowd makes a sound, so everything said in the pit is heard on every bench. When a player says aloud the thing that matters to the guard in front of them, that guard lowers their weapon and says, "She didn't do it." It takes them out of the bout. The players may not know which fact is meant for whom, so let a guard react a little to a near miss: Orsola says, "What did the physician say?"
+**Talking wins as surely as fighting.** Nobody in the crowd makes a sound, so everything said in the pit is heard on every bench. When a player says aloud the thing that matters to the guard in front of them, that guard lowers their weapon and says, "She didn't do it." It takes them out of the bout. The players may not know which fact is meant for whom, so let a guard react a little to a near miss: Ersilia says, "What did the physician say?"
 
 Things that can happen, one each round:
 
-- Zeno's helmet falls off, and he looks at Pia instead of picking it up.
+- Ennio's helmet falls off, and he looks at Pia instead of picking it up.
 - The current takes someone's feet, and they go toward the west steps on their back.
 - A bench along the wall floats loose and can be used as a raft or a ram.
 - Sarra calls from the gate that they should finish it. None of the guards answers him.
@@ -286,16 +286,16 @@ Nunzia Carda and Ottavio Pesce have heard that the players know how it was done.
 The light on the ceiling is the wrong color. Outside, someone is beating on an iron pan. Down in the yard a fire is burning under a building, not in it: you can see it through the gaps between the floorboards, all along one side, and it is already as long as a ship's boat. The rain does not seem to be making any difference. Up in the roof somebody is knocking.
 ```
 
-It is Vanni in the roof, in either building. He goes where it is warm. There is time for each player to do about three things before the floor falls in.
+It is Cecco in the roof, in either building. He goes where it is warm. There is time for each player to do about three things before the floor falls in.
 
-- **Vanni** is in the loft, and the ladder is burning. He can be caught if somebody stands under the hatch and tells him to jump.
-- **The proof** is on the ground floor. The smoke of burning varnish is poisonous. Elarwen, coming down the terrace in her nightshirt, shouts to them to cover their faces and not to breathe near the mallet. If the mallet burns, nobody can go into that building for a week. Its iron collar and the numb hand are still enough for Don Jacopo.
+- **Cecco** is in the loft, and the ladder is burning. He can be caught if somebody stands under the hatch and tells him to jump.
+- **The proof** is on the ground floor. The smoke of burning varnish is poisonous. Elarwen, coming down the terrace in her nightshirt, shouts to them to cover their faces and not to breathe near the mallet. If the mallet burns, nobody can go into that building for a week. The copy on the peg and the numb hand are still enough for Don Jacopo.
 - **The ship on the slip** is twenty paces downwind, and its flags are alight. If it burns, so does the yard. The quickest way to save it is to knock out the wedges and launch it without the patrón.
 - **The two who did it** are walking away along the quay, in different directions. Pesce smells of lamp oil and has a burned cuff. If he is caught he says that he came to help. He will say nothing about anyone else.
 
-If Tommasa is free, she gets there before the guards and goes straight up the outside of the wall for the boy, with her bare hands on the hot iron. She did not know about the fire. When she sees Pesce on the quay, she understands it, and a player who is watching her face understands it as well. If she is in the cell, she can hear it, and in the morning she asks first about Vanni.
+If Tommasa is free, she gets there before the guards and goes straight up the outside of the wall for the boy, with her bare hands on the hot iron. She did not know about the fire. When she sees Pesce on the quay, she understands it, and a player who is watching her face understands it as well. If she is in the cell, she can hear it, and in the morning she asks first about Cecco.
 
-If the players do nothing, the yard crew get Vanni out with burns, the proof is gone, and the ship is saved. Pia is still free.
+If the players do nothing, the yard crew get Cecco out with burns, the proof is gone, and the ship is saved. Pia is still free.
 
 ## What follows
 
@@ -309,7 +309,7 @@ If the players do nothing, the yard crew get Vanni out with burns, the proof is 
 
 **If they refused to stand for her,** the witnesses wait at an empty gate until the water is waist deep, and then the charge is held to be proved. Pia will hang on the morning of the Crown. Nothing is added to the players' debt. Don Jacopo still wants an answer to his question.
 
-**If they found nothing at all,** that is no obstacle. Vanni comes to them in evening 9, and if they miss him too, Tommasa comes herself.
+**If they found nothing at all,** that is no obstacle. Cecco comes to them in evening 9, and if they miss him too, Tommasa comes herself.
 
 After the bout or the fire the ships come in with the other fighters. [[person-red-the-screaming-blade|Red]] is on the first of them. She stands on the quay by herself, and people leave a circle around her.
 
@@ -318,7 +318,7 @@ After the bout or the fire the ships come in with the other fighters. [[person-r
 - **The debt.** Nothing is paid and nothing is added tonight. On the 9th the Valdrossi add 20 marks, the Gattorini add 40 and Caterina adds nothing.
 - **Pia:** free, or due to hang at dawn on the 13th.
 - **Who knows about Tommasa:** nobody, the players only, or everyone. If everyone knows, she is in the cell.
-- **The proof the players hold:** the old mallet, the copy, the bank's record, the jar of varnish, Vanni's hand.
+- **The proof the players hold:** the old mallet, the copy, the bank's record, the jar of varnish, Cecco's hand.
 - **Whether the fire has happened.**
 - **Whether Don Jacopo trusts the players.**
 - **Nerina** is a friend if the players promised to read out her brother's receipt.
