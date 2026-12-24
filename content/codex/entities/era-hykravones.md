@@ -15,41 +15,47 @@ review:
   aiWritten: false
   action: keep
 ---
-Hykravones, the Shattering, is the catastrophe that ended the Gaeaic Eon. It lasted a single year, 10,210 to 10,209 BSD — roughly 13,500 years ago — and in that year one returning titan undid most of what twelve million years of life had built. The Modern Era opens at its close.
+Hykravones, the Shattering, is the catastrophe that ended the Gaeaic Eon. It lasted a single year, 10,210 to 10,209 BSD, roughly 13,500 years ago. In that year one returning titan destroyed most of what living peoples had built over the eon's twelve million years. The Modern Era begins where it ends.
 
 ### The Gray Prince returns
 
-Hykravones is a titan, called the Gray Prince. He left Alaria long before the rest of his kind did. While his kin still walked the world, he withdrew into the space between dimensions and did not come back, and so he was already gone when the Ezz flood drove the remaining titans to madness and death. Whatever he went looking for out there, he was absent for the whole of the change.
+The catastrophe is named for the titan who caused it. Hykravones, called the Gray Prince, left Alaria while the rest of his kind still walked the world. He withdrew into the space between dimensions and stayed there, so he was already gone when the Ezz flood drove the other titans to madness and death.
 
-When he returned, millions of years later, nothing he remembered was left. The titans were dead. Gaea had filled the world with her own life and her own order, and her children kept it. The Gray Prince looked at a world that had erased his, and the rage that took him did not stop. He began taking Alaria apart.
+He came back millions of years later and recognized nothing. The titans were dead. Gaea had filled the world with her own life and her own order, and her children guarded it. The Gray Prince was enraged that every trace of his own world had been replaced, and he began taking Alaria apart.
 
 ### The War Against the Gray Prince
 
-Gaea's children led the defense, and several of the older peoples stood with them, the Vystrilik of that age among them. The daemons of Celestia helped where they could, but their help came late and came scattered. Each daemon weighed the cost of spending itself against the risk of losing its followers and its reach, and most of them hedged. By the time they understood there would be no followers left to lose, the war was already past saving.
+Gaea's children led the defense, and several of the older peoples stood with them, including the Vystrilik of that age. The daemons of Celestia sent help, but it came late and in pieces. A daemon pays for its miracles out of the life its worshippers give it in prayer, and each one weighed the cost of spending that reserve against the risk of losing its followers. Most of them held back. By the time they understood that the Gray Prince would leave them no followers at all, the war was already lost.
 
-The last stand is remembered as the Last Line. Gaea's three children fell there. Nagatayora, the First Dragon, was the first of the three to die, his body broken open above the field. Shara Bolasi, the First Lion, held his stretch of the front alone after the rank beside him broke, and was killed where he stood. Ulvma, the Wolf-mother, fought inside the mortal ranks rather than apart from them, and was the last of the three to fall. What their deaths made of the ground and the people on it belongs to the histories of the Sharabha, the Ulvsjael, and the Naga.
+The defenders made their last stand at a battle remembered as the Last Line, and Gaea's three children died there. Nagatayora, the First Dragon, fell first, when his body was broken open in the air above the field. Shara Bolasi, the First Lion, held his stretch of the front alone after the rank beside him broke, and was killed where he stood. Ulvma, the Wolf-mother, fought inside the mortal ranks and was the last of the three to fall.
 
-> The Last Line, in its final hour. The rank beside Shara Bolasi has broken and run, and the lion-father has not moved from his stretch of the front. Overhead the sky is still burning where Nagatayora came apart. Somewhere in the press behind, the wolf-mother is still fighting among the mortal ranks, the last of the three left standing. None of them will see the morning.
+> The Last Line, in its final hour. The rank beside Shara Bolasi has broken and run, and the lion-father has not moved from his stretch of the front. Overhead the sky is still burning where Nagatayora came apart. Somewhere in the press behind, the wolf-mother is still fighting among the mortal ranks. None of them will see the morning.
 
 ### What survived, and what rose
 
-The Gray Prince won. Nearly every civilization was destroyed, and the world was thrown thousands of years back. Nearly every daemon died with its worshippers, its reach cut off at the root.
+The Gray Prince won. He destroyed nearly every civilization and set the world back thousands of years. Nearly every daemon died along with its worshippers.
 
-A daemon is only as alive as it is remembered. Worship is how it stays remembered: each prayer carries a little life across the boundary between planes, and that tribute both holds the daemon's name in the world and pays for everything it does. Stop the prayer and the name falls quiet; leave it quiet long enough and the daemon is forgotten, and a forgotten daemon does not come back. This is why the daemons died with their people and not apart from them. The Shattering did not have to hunt them. It only had to kill the mouths that spoke their names.
+A daemon lasts only as long as it is remembered. Each prayer carries a little of the worshipper's life across the boundary between planes, and that life keeps the daemon's name alive and pays for everything the daemon does. When the prayers stop for long enough, the daemon is forgotten, and a forgotten daemon is gone for good. The Gray Prince never had to hunt the daemons in Celestia. He killed the people who prayed to them, and the daemons were forgotten.
 
-A few were carried out of it by their own faithful, and the carrying was an ugly thing. A daemon cannot simply walk back into the world; the way out of Celestia opens only for a spirit that left a body waiting, and these had left none. So their priests took a body that already had someone in it. The rite unwinds the living owner's spirit from the soul and shadow it was born between and snuffs it out, the true death that leaves nothing behind to remember, and into the emptied body, still warm and still wearing another self's soul and shadow, it draws the daemon down out of Celestia to take the vacant place. Sometimes the one unmade gave themselves up for their god and went willingly. More often they did not. Either way a person was ended so that a daemon could wear their life.
+#### Daemons in stolen bodies
 
-What comes back is no longer a daemon. Seated in stolen flesh it has given up the things that made it one: no reserve of worship, no miracles, no reach across the boundary. It is a mortal now, in a borrowed body, with a borrowed soul and shadow, and it ages and bleeds and dies on the same terms as the one it displaced. That is the whole of what the rite buys, one borrowed lifetime, paid for with a stranger's entire existence and with everything the daemon had been worshipped for.
+A few daemons were saved by their own priests, at the cost of a living person each time. A spirit can leave Celestia and return to life only if it has a body waiting, and the daemons' own bodies were long gone. So the priests used someone else's. Their rite cut the victim's spirit away from the soul and shadow it was born with and destroyed it, a true death that left nothing of the person even in Celestia. Then it drew the daemon's spirit down into the emptied body, which was still warm and still held the victim's soul and shadow. Some victims were devotees who gave themselves up willingly for their god. Most were not willing.
 
-Some who came back this way did more than live the borrowed years out. They had children, and the children had children, and the line held. A few of the peoples walking Alaria now were begun by a god who became a person in a body that was not its own and then simply lived. Which peoples is not for this telling, and what marks such a line from any other, if anything does, belongs to their own histories and not to the history of the war.
+A daemon that returns this way becomes mortal. It loses its reserve of worship, its miracles, and its reach across the boundary between planes. It ages, bleeds, and dies as the person it replaced would have done, so the rite buys it one lifetime.
 
-Not every survivor paid in someone else's life. A rarer few never took flesh at all. Rather than be reborn into a stolen body they rooted what they were into something the elves would keep alive for its own sake: Aelwennar into the Long-Song, the memory the elves recite to stay themselves, and Eluvarin Aelweir into the First Grove and the laying of the dead beneath it. These displaced no one and became no one's heirs. They stayed daemons, dormant in a form, and patrons of the Druids. Theirs was the quieter road through the Shattering, and almost none who looked for it found it.
+Some of these former daemons had children, and their families lasted. A few of the peoples living in Alaria now descend from them.
 
-A second inheritance came up out of the battlefield itself. From the blood and soil of Gaea's fallen children rose three peoples: the Sharabha from the lion, the Ulvsjael from the wolf, the Naga from the dragon. Each keeps its own account of how it began, and each of those accounts begins at the Last Line.
+#### Daemons who took root
+
+A smaller number of daemons survived without taking anyone's body. They bound themselves to something the elves would keep alive for its own sake. Aelwennar went into the Long-Song, the memory the elves recite to stay themselves. Eluvarin Aelweir went into the First Grove, where the elves lay their dead. Both lay dormant in their new forms but remained daemons, and they are patrons of the Druids. They founded no bloodlines. Almost every other daemon who looked for a way to do the same failed to find one.
+
+#### The peoples of the Last Line
+
+Three new peoples came from the blood that Gaea's children shed on the battlefield and the soil it soaked into: the Sharabha from the lion, the Ulvsjael from the wolf, and the Naga from the dragon. Each people has its own account of how it began, and all three accounts start at the Last Line.
 
 ### The dormancy
 
-When there was little left worth breaking, the Gray Prince stopped. He did not die, and nothing drove him off. He went down into the earth and slept. The histories hold that he is still there, somewhere under Alaria, and that he will wake again to finish the work he left undone. The Elves of the Gray Order have spent the age since searching for the place he lies, certain the world is owed his return.
+When there was little left worth breaking, the Gray Prince stopped. No one had killed him or driven him off. He went down into the earth and slept. The histories hold that he is still there, somewhere under Alaria, and that he will wake again to finish the work he left undone. The Elves of the Gray Order have spent the age since searching for the place where he lies, because they believe the world is owed his return.
 
 <!-- author-notes -->
 "The Vystrilik of that age" are now reciprocated by the modern Vystrilik nation entity (manual-mpjrcf71-vystr, entityType region), which is framed as named for and claiming descent from them (see its body's third paragraph). The bare prose token "Vystrilik" auto-links to that entity via the build's name-scan; the link is therefore correct, not a collision. Humans predate the Shattering by roughly 490,000 years (person-gaea: humans ~500,000 years ago; Shattering ~13,500 years ago), so a human people standing at the Last Line is coherent.

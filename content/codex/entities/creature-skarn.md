@@ -2,7 +2,7 @@
 id: "creature-skarn"
 name: "Skarn"
 entityType: creature
-blurb: "A living knot of the Wastes' warped physics; matter and flesh distort in the zone around it, and its death sets a coveted press-stone."
+blurb: "A beast formed from the Wastes' warped physics. Rock and flesh twist out of shape around it, and its death leaves a valuable press-stone."
 tags: ["creature", "wastes", "radiation", "controller", "threat"]
 weight: standard
 atmosphere: dangerous
@@ -15,26 +15,39 @@ review:
   aiWritten: false
   action: keep
 ---
-A skarn is a knot of the Wastes' broken physics worn into the shape of a beast, and the matter around it does not stay the matter it was. Where it goes, the world goes wrong in a slow circle: stone buckles, air thickens, a thrown spear arrives somewhere its thrower did not aim, and flesh inside the circle is pulled out of true against its own grain. The thing at the center of all this is alive, after a fashion, and it is hungry, after a fashion, but the danger of a skarn was never its hunger. The danger is the zone. A skarn is the rare horror you lose to without it ever touching you, because by the time you are close enough to strike it your own body has begun to come apart in your hands.
+A skarn is a beast formed from the warped physics of the Wastes, and everything close to it bends out of shape. Stone buckles and the air thickens. A thrown spear lands somewhere its thrower did not aim. Flesh twists too, so a fighter who walks up to a skarn may be dying before the creature has touched them. It is alive and it does get hungry, but the warped zone around it kills far more people than its appetite does.
 
 ### The warp it carries
-The skarn does not throw the warp like a weapon. It leaks it, the way a hot stone leaks heat, in a field that hangs about it some twenty feet on every side and never switches off. Inside that field nothing holds its shape under load. The ground rises and folds where there is no force to fold it, so that crossing the last stretch to the skarn takes twice the steps it should. A bowstring loosed through the field sends its arrow warping off true. And a creature that lingers in the worst of it feels its own substance dragged against the weave of itself, a wrongness the body reads as heat and poison together, and that leaves the limbs slow and the wound, afterward, knit a little crooked. The skarn fights by making the place around it a place you cannot fight well in, and then waiting for the place to do most of the work.
 
-### Native to the break
-A scoryn and a skarn come out of the Wastes by opposite routes, and that difference is the whole of what a skarn is. A scoryn is matter the Wastes welded — a carcass and a tornado and a soaking of radiation slammed together into a brute that holds because the force that ruined it is the force that fused it. The scoryn is a thing the country made. The skarn is the country's brokenness itself, given just enough shape and appetite to crawl, a locus where the warped physics of the underside has wound tight enough to move on its own. The scoryn carries its damage as scars in its body. The skarn carries its damage as a field outside its body, and projects it onto everything in reach. Kill a scoryn and you have a heap of irradiated parts. Kill a skarn and you have something stranger, and worth more.
+The warp leaks out of a skarn the way heat comes off a hot stone. It reaches about twenty feet in every direction, moves with the creature, and never switches off. Inside it the ground rises and folds, so crossing the last stretch to the skarn takes twice the steps it should. Arrows shot through the zone veer off course.
 
-### What it leaves behind
-When a skarn dies, the field has to go somewhere, and it does not disperse. It crushes inward. Over the better part of a minute the whole warped zone collapses toward the cooling body and sets, hard, into a single fist-sized lump of glassy stone with a frozen knot of bent space caught in its heart — a press-stone, the underside-runners call it, and it goes on shedding the same faint sick-light the living skarn shed. A press-stone is the reason people hunt a thing that mostly kills its hunters. Set against a lock it slags the lock; worked into a blade it ruins armor the blade only grazes; buried under a rival's gallery it will, given a season, begin to warp the rock and foul the workings overhead. The presses of Zylogmus pay for them, the smiths who can cut them pay more, and every one of them is killing the courier who carries it the slow way the Wastes kills everything, a little crooked, a little at a time.
+The worst of it is close to the body. Anyone who lingers there feels their own flesh being pulled out of line, a sensation like heat and poison together. Their limbs grow slow, and the wounds they carry away heal slightly crooked. The skarn lets the zone do most of its fighting. It waits while the people inside weaken.
 
-### Laying the zone to rest
-A skarn killed in the open leaves only the press-stone, and a press-stone can be carried off and used or sold or locked away, which is dangerous but at least finite. A skarn killed in the wrong place is a different problem. If it dies pinned in a vault, a deep gallery, a sealed hold, the collapsing field can set into the walls themselves instead of a portable stone, fixing a permanent warp into the structure that no one can pry loose and no one can safely live beside. The only true way to lay that to rest is to abandon the place to it, wall it off, and chart the ruin around the dead zone — which is how the underside ends up with its sealed reaches, its corridors that no longer go where the old maps say, its rooms behind doors that the factions agree, without quite explaining why, are simply not to be opened.
+### How a skarn forms
+
+In parts of the Wastes, on the underside of the world, the warped physics winds so tight that it starts to move on its own. It takes on a rough shape and an appetite, and crawls away as a skarn.
+
+The Wastes also produces the [[creature-scoryn|scoryn]], which starts as carcasses. Tornadoes slam the dead together and radiation welds them into one animal. Dead, a scoryn is a heap of irradiated parts. A skarn leaves something worth far more.
+
+### The press-stone
+
+When a skarn dies, its warped zone collapses inward onto the cooling body. This takes the better part of a minute. What remains is a fist-sized lump of glassy stone with a knot of bent space frozen at its center, still giving off the same faint, sickly light the living skarn did. The underside-runners call it a press-stone, and it is the reason anyone hunts a creature that kills most of its hunters.
+
+A press-stone set against a lock melts the lock to slag. Worked into a blade, it ruins any armor the blade so much as grazes. Buried under a rival's gallery, it begins to warp the rock within a season and fouls the workings overhead. The presses of Zylogmus Eternus, the labyrinth below the Wastes, pay for these stones, and the smiths who can cut them pay more. Every press-stone is also slowly killing the courier who carries it, warping the body a little at a time.
+
+### Where a skarn dies
+
+A skarn killed in the open leaves a stone that can be carried off, then sold or locked away. If it dies penned inside a vault, a deep gallery or a sealed hold, the collapsing zone can set into the walls instead. The warp is then a permanent part of the structure. No one can pry it loose, and no one can safely live beside it.
+
+The only remedy is to abandon the place, wall it off, and mark the dead zone on the charts. This has happened often enough to leave the underside with sealed reaches and with corridors that no longer go where the old maps say. The factions there agree that certain doors are not to be opened, and they rarely explain why.
 
 ### Hooks
-*The commission for a corpse.* A cutter who works press-stones will pay a small fortune for a fresh skarn killed cleanly in open ground, where the field can set into a portable stone instead of into terrain — and the catch is in the words clean and open, because the skarn in question has backed itself into a flooded gallery where a kill will warp the whole chamber to slag, and getting it out into a space where its death is worth something is most of the job.
 
-*The widening dead.* A skarn has settled across a climb-shaft that three sectors depend on, and its zone is creeping wider by the week as the thing feeds on the warped rock it makes, closing the route a span at a time. The sectors cannot wait it out and cannot fight in it, and they are looking for anyone who can reach the center of a zone that ruins everyone who enters before they arrive.
+*The commission for a corpse.* A cutter who works press-stones will pay a small fortune for a skarn killed cleanly in open ground, where the zone can set into a portable stone. The skarn in question has backed itself into a flooded gallery. Killing it there would warp the whole chamber to slag and leave nothing to sell, so most of the job is getting it out into the open alive.
 
-*The room they will not open.* A sealed hold deep in the labyrinth holds something a faction badly wants, behind a door their own forebears welded shut and struck off every chart — and the reason, an old hand finally admits, is that a skarn died in there an age ago and the whole room is a fixed warp now, a press-stone the size of a chamber. Whatever is inside is still inside. So is the dead zone, and it has had a very long time to deepen.
+*The widening dead.* A skarn has settled across a climb-shaft that three sectors depend on. It feeds on the rock it warps, and its zone is creeping wider by the week, closing the route a span at a time. The sectors cannot wait it out, and their own fighters are ruined before they get close enough to strike. They are looking for anyone who can reach the center.
+
+*The room they will not open.* A faction badly wants something that lies in a sealed hold deep in the labyrinth. Their own forebears welded the door shut and struck the room off every chart. An old hand finally admits the reason: a skarn died in there an age ago, and the warp set into the whole chamber as if it were one huge press-stone. Whatever the faction wants is still inside, and the warp has had all that time to deepen.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
