@@ -1,0 +1,22 @@
+# Plan for frostmarch
+- barlowmew-inlet, 45 words: smelt spawn in its southern creeks each spring; families from southern Knulak come down the Xixes to net and dry them
+- bay-of-teeth, 55: rocks along the shores; ships keep to the middle and steer by the long narrow island there
+- the-long-reach, 40: autumn storms throw seaweed on its beaches; the Danaki cart it to the fields of Thagrund
+- valley-of-thagrund, 120: Danak's farmland, west of the mountains while the towns are east; grain carried home over the mountains; clans settle complaints there after harvest
+- bay-of-serpents, 45: named for long kelp that looks like swimming snakes
+- moyginder-forest, 45: caribou from Pyceuri Tuni winter in it
+- nevadi, 40: birch bark for the small boats of the Xixes
+- qynxis-mountains, 60: three rivers rise in it, none to the Denrik Sea
+- startip-bay, 45: whales feed at the ice edge in spring, and Yagintax hunts them
+- sunglint, 40: freezing spray coats the trees with ice, hence the name
+- tunurki, 45: the Phelmur witnesses follow it east on the way to Danak
+- tustakwin-river, 50: char swim up from Startip Bay to Yesizhi
+- conak-river, 65: the rafts of the dead from Zerqollo to Umsalux catch on gravel bars at the bend halfway
+- crashing-coast, 50: open to the ocean; one small inlet to shelter in
+- lakini-river, 45: Vinesso's drum makers soak goatskins in it
+- shashuski-river, 45: carries soapstone pebbles to Kanaax, used as net weights
+- snow-creek, 50: too shallow for boats in summer; gravel banks to walk on, ice in winter
+- wolfhawk-bay, 50: two capes hold the ice in, so it opens later than Startip Bay
+- qyunkinak, 45: spring floods over open ground; geese nest there
+- radkitk-sound, 45: small arms drain at low tide; bears dig clams
+- pyceuri-tuni, 45: top soil thaws to bog in summer; easier to cross in winter
