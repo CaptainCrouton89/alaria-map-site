@@ -1,0 +1,19 @@
+# Plan for northlands
+- beathamuir (130 words): course from Anu'Itiklik to the North Sea, tributaries; Neth hunt caribou from boats as the herds swim it
+- widow-river (50): soothsayers bound for Yidlin follow it
+- widow-creek (45): gray with rock flour; water has to stand before it is drunk
+- widowpeak (45): too steep to hold snow, dark against the white range, used as a landmark
+- camp-widow (45): summer seal-hunting camp; meat kept in pits cut in the glacier
+- end-river (45): last running water for travelers going south
+- silent-river (45): under ice most of the year; the sound of water means thin ice
+- parchine-river (55): flows north, so it thaws upstream first and floods the plain
+- tunkey (45): beaver dams have made its valley a marsh
+- godwatch (50): pilgrims' stone hut under the aurora of the Anderegnons
+- mingrign-kusi, painted Mingring Kusi (55): mining company's fort on a lake; ash stored until sledges leave
+- northpeak (50): painted as a ruin; old skyship stop on an astral current
+- onquela (45): inlet where driftwood collects; Atowatowa fetch it for sledges
+- niquous (45): lair; wrecked sledges lie below it
+- shananae (45): lair in a glacier; only the tunnels she uses stay open
+- hill-of-the-white-terror, painted Hills (50): named for blown snow that hides everything; people camp on the south side
+- xivix (45): dragon's lair painted at the south end of the Senaveer; ungrazed lichen
+- zorheim (50): visitors go through the Cendelle first
