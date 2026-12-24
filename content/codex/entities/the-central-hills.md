@@ -2,7 +2,7 @@
 id: "443"
 name: "The Central Hills"
 entityType: wilderness
-blurb: "Unnamed hills rise in Azawahasi's central region, breaking up the flat expanse of the surrounding grassland."
+blurb: "Low, unnamed hills in the middle of the Azawahasi grassland, where Sharabha tribes camp and meet at certain times of year."
 coordinates: [268, 241]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L315"]
@@ -14,6 +14,6 @@ review:
   action: keep
   notes: "On-theme; coords 268,241 sit at Azawahasi center, consistent with 'central region' hills + seasonal-camp meeting ground. Keep."
 ---
-Unnamed hills rise in Azawahasi's central region, breaking up the flat expanse of the surrounding grassland. The hills aren't dramatic—rolling terrain rather than peaks—but they provide valuable variety: sheltered camps during storms, vantage points for spotting game, and reliable springs that don't dry up in the hot season.
+The hills in the middle of Azawahasi have no name of their own. They are low and rolling, with flat grassland all around them. The Sharabha tribes who follow the herds use them for shelter when storms cross the plains, and hunters climb them to spot game. Their springs keep running through the hot season.
 
-Several important seasonal camps cluster in the central hills. Tribes converge here during certain times of year, making the hills a natural meeting ground where news is exchanged, marriages are arranged, and inter-tribal disputes are settled.
+Several of the tribes' important seasonal camps are close together here, so tribes that spend most of the year apart meet in the hills at certain times. They trade news and arrange marriages. Disputes between tribes are settled here too.
