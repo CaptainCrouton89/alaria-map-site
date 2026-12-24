@@ -6,7 +6,7 @@ category: races
 atmosphere: civilization
 blurb: "The peoples who share the world, where their lineages came from, and the substance-deep lines that keep them apart."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/overview-races/banner.webp
-bannerPosition: "50% 57.4%"
+bannerPosition: "50% 50.3%"
 bannerPositionPhone: "17% 30%"
 layout: full-height
 ---
