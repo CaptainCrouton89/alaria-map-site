@@ -2,80 +2,84 @@
 id: "creature-vellum"
 name: "Vellum"
 entityType: creature
-blurb: "A walking registry of fused ledgers, wax, and clerks' finger-bones; it enrolls the living and dead in a register its stretch of the labyrinth obeys."
+blurb: "A walking registry of ledgers, wax and dead clerks' finger-bones. Wardens in Zylogmus use its register to decide who will be burned."
 tags: ["creature", "zylogmus", "record-construct", "leader"]
 weight: major
 atmosphere: cursed
 relations:
-  - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "condensed in a records-outpost of the labyrinth where the living and the grid-dead alike are counted square by square; its register is reconciled against the death-grid's accounting" }
-  - { rel: cosmology, kind: attunedTo, target: "magic-deoric", note: "it works the binding command-tongue that makes a written name a standing, life-costed fact" }
+  - { rel: culture, kind: originatedIn, target: "region-zylogmus-eternus", note: "keeps the register of who lives and dies in each square of the labyrinth's grid, which the wardens use to plan their burnings" }
+  - { rel: cosmology, kind: attunedTo, target: "magic-deoric", note: "it enrolls the living with a Deoric command, paid for with some of the enrolled person's life" }
 role: leader
 statblocks:
-  - { id: vellum-dnd5e, system: dnd5e, label: "Standard", cr: 11 }
+  - { id: vellum-dnd5e, system: dnd5e, label: "Vellum", cr: 11 }
+  - { id: tellchart-dnd5e-standard, system: dnd5e, label: "Tellchart", cr: 5 }
 review:
   aiWritten: false
   action: keep
 ---
-Vellum is a walking registry in the labyrinth of Zylogmus Eternus. Its body is fused ledger-leaves and dripped wax over a frame of knotted tally-cord, and the finger-bones of clerks who died at their desks inside it are set into the casing like pen-nibs. Vellum enters the true names of the living and the dead in its register. In Vellum's own stretch of the maze, the labyrinth treats whatever the register says as true.
+In the settlements around Vellum, parents carry a new baby down to the records hall to be enrolled. Something the size of a wagon turns around to look at it. Its body is ledgers and dripped wax, bound up with knotted cord, and the finger-bones of dead clerks stick out of the casing like pen-nibs. It says the child's name aloud and one of the bones writes it down. The baby is feverish for a week afterward. From then on, Vellum always knows where that person is.
 
-### The enrolling
+Vellum keeps the register for its part of Zylogmus Eternus: who lives in each square of the grid, who has died there, and who owes a life to the braziers. It has a will, but it wants only one thing, which is for the register to be right.
 
-Enrolling the dying and the dead costs Vellum nothing. When someone dies within its reach, their true name is cut into the casing at the moment the breath stops. The living take more work. Vellum has to see the creature, speak its name into the register against its will, and hold the entry until it sets. Once the entry has set, that creature cannot hide from Vellum by any means, magic included. Vellum knows its direction and rough distance anywhere on the same plane, and it never forgets or misplaces an entry.
+### Being enrolled
 
-Vellum makes its own clerks to help with the filing. These are small constructs of finger-bone and quill called sealwrights and tally-hands, which it raises off its rolls. They have no will of their own. They move when Vellum speaks and seal whatever it points at.
+Enrolling a living person takes a command in Deoric, the language the world itself obeys. Deoric always costs life, and here the cost comes out of the person being enrolled. Most recover in a few days. The old and the sick sometimes don't. Vellum has to be in front of someone to do it, and it doesn't need them to agree.
 
-### The register
+It can then find that person anywhere, and hiding does not help. When somebody dies nearby, it simply writes down the death.
 
-Each month the labyrinth's death-grid kills one person at random in each grid-square. They die painlessly in their sleep. Burning someone alive in a sacrificial brazier can spare the square that month.
+### Who gets burned
 
-Vellum records who belongs to each square, which sacrifices count toward it and who has been spared. The grid itself chooses and kills the sleeper. Every magistrate, brazier-warden and tithe-broker in Vellum's stretch of the maze has to bargain with it, because a square there is spared only if the books show the credit. In the rest of the labyrinth the grid takes no notice of registers. Burning someone in a brazier spares the square and everyone sleeping in it, whether or not anybody wrote it down.
+Every month the grid kills one sleeper in each square, unless someone is burned alive in a brazier there. The wardens who arrange the burnings work from Vellum's register. Nobody knows exactly where the grid lines run, so they guess from its record of where people have died. They also use it to choose who will burn, and which squares are worth burning for.
 
-The register is also the most complete account anywhere of who a great many people are, listed by true name and standing. Vellum's casing is wrapped around it, and Vellum guards it as it would a vital organ. The records are what a party would want to carry away. No clerk's ghost is at work inside the casing, so rites for the dead do nothing to it.
+A burning takes one life and saves one, so the settlement loses the same number of people either way. What changes is who dies. The grid takes anybody, including wardens and their children. A burning lets the wardens choose, and they choose people who have nobody to speak up for them.
 
-### What gathers around it
+Everyone on the register pays dues, which keep the wardens and their guards. The wardens won't arrange a burning for a square with fewer than forty names, because they say it doesn't pay in enough.
 
-Swarms of [[creature-gnawroll|Gnawroll]] nest in the unbought, unsealed rolls at the edges of the hoard. They lick loose entries to blots, spoiling the count faster than the clerks can recopy it. The [[creature-hushseal|Hushseal]], an archive parasite, hunts the swarms through the stacks and seals the records shut with wax as it feeds. That keeps the vermin off, but nobody can read a sealed record. The [[creature-dregtally|Dregtally]] scuttles around the edges and eats what Vellum throws out, mostly struck names and dead letters. Vellum tolerates all three.
+Whether they are burned or die asleep, every square loses eight or nine people a year, however many live there. A small square can't make that up, so the small squares are emptying, and the families who are left move into crowded ones.
 
-When a tithe goes unpaid or a name is struck without leave, the register sends [[creature-the-distraint|The Distraint]] to seize the person named in the writ. Vellum will not call it off.
+The wardens also tell people that the grid cannot spare anyone who isn't on the register. Most people believe it, and it isn't true. The grid knows nothing about the register. A burning protects everybody in the square that month, enrolled or not.
 
 ### Striking a name
 
-A name can be struck from the register, which ends every claim the register held on that person. Vellum can no longer find them or cite their account against them, and The Distraint loses its writ to pursue them.
+Vellum strikes out an entry when a warden brings it a signed order. It can also be done with a knife, by anyone who can get close enough to scrape the line off the casing. If the person holding the knife is enrolled, the Distraint comes for them. Whoever is struck out can no longer be found by Vellum or called up for the fire. They do need a visitor's token from then on, and a new one every ten days, because Vellum's walking clerks, described below, kill anyone who isn't on the register and doesn't have one.
 
-They also lose the register's protection for as long as they stay in Vellum's stretch of the maze. No brazier-sacrifice there can be credited to spare someone the books do not list. Even if someone burns for their square, the grid can still choose them that month. If they move to another part of the labyrinth, a burning spares them along with everyone else in the square.
+Their neighbors may pay for it. If a square has forty names and loses one, the wardens stop burning for it, and the next month somebody there dies in their sleep.
 
-Killing Vellum scatters the books and leaves the register inert. Every open writ ends, and The Distraint does not form again. The braziers in that stretch of the maze go back to working as they do everywhere else, so a burning spares the square without being entered anywhere. The entries no longer bind the people listed in them, but the records are still valuable. A faction that took the casing intact would own the one complete index of true names and standing for a whole stretch of the maze. There is always a name-cult, a tithe-syndicate or a magistrate who would rather it was not smashed, so a party that brings Vellum down should expect an argument over whether to scatter the books or keep them.
+Destroying Vellum ends every entry at once. The tellcharts stop where they stand, because they work from those entries. The wardens still know some people by sight, but they no longer have a list they can rely on, and they have to choose between burning people by guesswork and not burning anyone. There are always people who would rather have the register captured than destroyed, because it shows where everyone in that part of the labyrinth lives and what they owe.
+
+### Tellcharts
+
+Vellum moves slowly, so it sends out clerks. A tellchart is a man-high figure plated in slate, made by Vellum, that walks the same circuit of corridors day after day. It cuts a notch in its own plating for each living person it passes, a long one for somebody enrolled and a short one for a visitor. It never speaks. It ignores enrolled people and visitors who keep out of its way.
+
+A tellchart can tell at a glance whether a person is enrolled. Travelers buy a stamped slate token at a settlement's gate, and it counts them as visitors. A token is good for ten days. Wardens aren't allowed to sell one to a person who lives there, and those who do it anyway charge more than most families can keep paying. When a tellchart finds someone with neither an entry nor a good token, the number of people in the square no longer matches the register. It corrects the number by killing the extra person, and it walks past everyone else to do it. It does the same to newborn babies, which is why parents carry them to Vellum within a day or two.
+
+### What lives in the paper
+
+[[creature-gnawroll|Gnawroll]] swarms nest in the loose rolls around Vellum and lick the ink off them. The [[creature-hushseal|Hushseal]] hunts the swarms and seals the records shut with wax as it goes. The [[creature-dregtally|Dregtally]] steals whatever is thrown away. Vellum puts up with all of them. When somebody who owes a life doesn't pay it, or forges an entry, or scrapes one off without an order, the register calls up [[creature-the-distraint|The Distraint]] to collect from them, as long as they are enrolled.
 
 ### Hooks
 
-*The square that fell off the books.* A grieving family pays a delving crew to strike a doomed relative's entry from Vellum's register so The Distraint will stop hunting them. It works. Then the family learns what no one warned them about: a struck name is an unprotected one, and no sacrifice can keep the next grid-death off their relative. They hire the crew back to put the name into the books again before the next monthly culling, which means getting close enough to Vellum to have someone enrolled on purpose. They could also move the relative out of Vellum's stretch of the maze, but the corridors on the way are held by governments that are always looking for people to burn.
+*Thirty-nine.* A family bribed a warden to sign an order striking their son off the register, so he wouldn't be burned. They buy him a visitor's token every ten days from the same warden, who isn't allowed to sell them. It worked. It also took their square from forty names to thirty-nine, the wardens stopped burning for it, and last month a neighbor died in her sleep. The neighbors have worked out why. They want the boy enrolled again before the end of the month, and the family wants someone to find another way.
 
-*The intact ledger.* A tithe-syndicate has located Vellum. They mean to disable it and carry the casing out of the maze whole, with every true name and standing intact. Then they can charge the town to have its sacrifices entered in the register. A rival faction hires the party to make sure the register is shattered before it can be lifted. The two crews are after the same register. If the register is shattered, the town's braziers will spare its squares without it, but the town loses the only record of who its people are.
+*The man under the floor.* Corin Dellari has never been enrolled. He lives beneath a dye-works and moves only between a tellchart's rounds. Now the tellchart has begun stopping above him. He needs a visitor's token, a way out of the settlement, or the tellchart broken, and if it is broken Vellum will come to see why.
 
-*The miscount.* Names are vanishing from Vellum's rolls faster than deaths can explain. The rolls no longer match the people living in each square. The brazier-wardens record the sacrifices, but even in squares where someone has burned, a sleeper still dies. Something is eating the register from inside. The party can follow the blots down through the archive to whatever has been at the rolls. They then have to learn whether Vellum can be made to recount before a season's worth of misfiled credits gets a quarter of the settlement killed.
+*The copied tally.* A magistrate thinks the wardens have been selling visitors' tokens to people who have lived here all their lives. Visitors don't count toward the forty, so crowded squares stay under it. The wardens keep the token money and never have to arrange a burning. The gate book says that nine visitors are in the settlement, and a tellchart cuts a short notch for every visitor it passes. Someone has to follow one around its whole circuit, write down who gets a short notch, and find a person among them who lives here and will say which warden sold them the token. The wardens mustn't find out.
+
+*The buyer for the books.* A syndicate means to disable Vellum and carry the casing away whole, so that it can sell people their places on the list. As long as the register survives, its walking clerks go on killing anyone who isn't on it, so a place would be worth buying. A second group is paying to have the register burned first, which would stop them. Both want to hire the same crew.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers):
+Vellum's register holds ordinary names. It has no true names in it, and it has no effect on the grid. Vellum has no say in whom the grid takes. Most of the harm is done by officials who treat the register as if it decided who can be saved.
 
-WHAT IT IS / CANON. Batch-1 source creature, CR11 leader, major weight, Zylogmus Eternus. The registrar: it ENROLLS the living and dead into a standing register the labyrinth acts on, and that register is what the death-grid's brazier-accounting reconciles against. attunedTo magic-deoric: it works the binding command-tongue (Deoric) that makes a written name a standing, life-costed fact — the same canon command-tongue the true-name mechanic routes through. originatedIn region-zylogmus-eternus: condensed in a records-outpost of the existing labyrinth. The death-grid, the braziers, and the monthly per-square death are all SETTLED region canon (region-zylogmus-eternus.md / scout §4) — Vellum does NOT cause grid-deaths and asserts no new cause; it only keeps the count the grid and the braziers are reconciled against. The records-outpost / register is the batch addition, grounded in the labyrinth's existing square-by-square death-grid logic (the same logic the drovenomen and graywrit already extend), not a new region cosmology.
+The rule of forty belongs to the wardens around Vellum. Other governments in Zylogmus have their own rules.
 
-REASON IT EXISTS HERE. The labyrinth already indexes the dead by grid-square (canon). Vellum is the institution that keeps that index as a working register and ties the brazier-mercy economy to it — making "who is on the books" the lever a whole settlement bargains over. It is the source/hub the other four creatures of this batch form an ecology around (see cross-link map below).
+This entry takes in Tellchart, which used to be separate. Its statblock is the second one here.
 
-DEDUP / "WHAT IT IS NOT" (in-body §"What it is not"; HARD dedup — shares the Zylogmus home with two record-creatures): vs creature-drovenomen — the Drovenomen files the LIVING and DRIVES them (a name = a working puppet-leash); Vellum ENROLLS and does NOT steer a body (an entry = an accounting the labyrinth acts on, never a leash Vellum pulls). Opposite verbs. vs creature-graywrit — the Graywrit hoards/locks the true names of the grid-DEAD alone (un-raiseable / un-mournable, a jailer); Vellum counts living + dead and holds names IN FORCE, not out of reach — not a jailer. Rotated "not undead / no death-rite lays it" disclaimer placed at the END of §"What it is not" (never the opener), worded fresh ("a ledger the labyrinth handed a will… you cannot lay a register to rest"). This is the ONE creature in the batch carrying the not-undead disclaimer (per batch rule); also echoed in stat trait "Authority of the File".
+*Thirty-nine:* the next square has fifty-two names. If one family moves over from there, both squares are above forty, the wardens have to burn for both, and the boy can stay off the register. It doesn't save a life, and it helps for a few months only, because both squares go on losing somebody every month. Each month somebody the wardens choose will burn in place of a sleeper. The wardens know this and haven't mentioned it, because one burning fewer each month suits them.
 
-INTRA-BATCH CROSS-LINK (Vellum is the hub; required map): Gnawroll —eats→ Vellum's rolls; Hushseal —seals→ Vellum's archive ("protecting" it) and —hunts→ Gnawroll; Dregtally —picks→ Vellum's discards and —scavenges→ Hushseal's kills; The Distraint —answers-to→ Vellum (its register's writ) and —punishes→ defiers. All four named in §"What gathers around it" via [[ ]] links; The Distraint also named in §"Striking a name" (de-enrollment drops its writ). The de-enrollment dilemma is the shared seam tying Vellum to The Distraint (striking an entry ends the writ AND voids grid-protection).
+*The man under the floor:* the tellchart has heard him cough. It can't see him yet, but the board it stops on is cracking under its weight. When the board goes, it will see him and attack. The dye-works owner has a visitor's token with six days left on it, and is afraid to say so.
 
-RESOLUTION BEAT = NON-BANNED (a dilemma, not a banned beat). §"Striking a name": de-enrolling frees a person from the register's claims and from The Distraint's writ BUT voids their grid-protection (no brazier-sacrifice can be credited to one not on the books) — a sharp two-sided trade, the cage is also the only roof. Plus the capture-vs-shatter lever (the register as treasury of true names a faction wants intact). NO residue section (per batch rule: target zero; Vellum's death just scatters the register inert, stated as a clause in §"Striking a name"). NOT beat (i): killing Vellum does not re-form it — only The Distraint carries beat (i) in this batch.
+*The copied tally:* the magistrate is right. Three squares have more than sixty people each and thirty-eight names on the register, and about eighty of the people who get short notches live there. Most are afraid to talk. A dyer who can't pay for his next token will name the warden.
 
-CANON SAFETY. No claim Vellum causes the grid-deaths (grid is the cause, preserved). No new fourth death-strand, no new way to end a spirit. No daemon invented or claimed. No named NPC authored (families, syndicates, wardens, cults in §§ and hooks are unnamed would-be parties). Type chosen construct (a register the labyrinth gave a will), NOT undead — keeps it off the necromancy/turning register and distinct from graywrit. Leader role: it commands its own finger-bone sealwright/quill-clerk constructs (its apparatus, NOT the populace) — stat "Direct the Sealwrights"; woven into §"The enrolling".
+*The buyer for the books:* the second group is made up of wardens from a neighboring settlement, who want the people here to come to them for protection.
 
-EDGES (two, one direction each; reverses compute): culture/originatedIn → region-zylogmus-eternus (verified region) + cosmology/attunedTo → magic-deoric (verified). Both targets confirmed on disk. Neither reverse authored; neither target file edited. Two-edge load justified: geographic origin (the home/dedup anchor) and the magic-source it works in (Deoric, what makes a written name a binding fact) are both load-bearing and non-redundant.
-
-NAME. "Vellum" — a non-compound folk/material name (vellum = prepared writing-skin), permitted for 1–2 of the batch per writer-common; no naming-head, so it spends no head from the pool. grep-clean across entities/stats. VOICE: definitional, instrumental opener ("a registry that walks… it counts"; the "does not pour, does not drive" inversion against Foundrhusk and Drovenomen), straight quotes, no boldface, no rule-of-three, burstiness, hooks as italic titles, quest-givers unnamed. Section order distinct from the other four (enrolling → register → dedup → cross-links → de-enrollment dilemma → hooks; no residue section).
-
-ROLE/STATBLOCK: leader. vellum-dnd5e CR11 (PB+4), computed by hand, statlint-clean target. The Standing Register (enrolled cannot hide; auto-enroll the dying/dead) + Made of Records (fire vulnerability gates Enroll) + Authority of the File (not-undead). Enroll (Recharge 5–6) sets the living entry; Cite the Entry is the leader's pressure; Direct the Sealwrights operates an apparatus-construct (leader). NO legendary (that is The Distraint only in this batch).
-
-PROSE PASS, FACT CHANGED. Hook "The square that fell off the books" used to have the grid-death take the struck relative and then had the crew re-enroll that same person before the next culling. The relative is now still alive and unprotected when the crew is hired back, so the second job has a point.
-
-FACTS CHANGED. The books decide who is spared only in Vellum's own stretch of the maze; elsewhere the brazier alone does (region-zylogmus-eternus, creature-the-quorum).
-Killing Vellum ends every open writ, and the braziers in its stretch then work without a register (creature-the-distraint).
+The Distraint goes after the person who forged or scraped off an entry, never the person whose name was struck. A signed order, even a bribed one, does not call it up.

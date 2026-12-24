@@ -23,7 +23,7 @@ They are not undead and they raise nothing; they only clean. A lone cairncur is 
 
 ### Hooks
 
-*Read the curs.* A relief column climbing to reinforce a held pass crests a ridge to find the slope below boiling with cairncurs and no living thing standing. The garrison they came to save is already the offering. Whether anyone up there is wounded rather than dead is a question the jacks are answering as the column watches, and the captain has minutes to decide whether to charge in or fall back and report.
+*Read the curs.* A relief column climbing to reinforce a held pass crests a ridge to find the slope below boiling with cairncurs and no living thing standing. The garrison they came to save is already the offering. Whether anyone up there is wounded rather than dead is a question the curs are answering as the column watches, and the captain has minutes to decide whether to charge in or fall back and report.
 
 *The field that should be clean.* Cairncurs have gathered and will not disperse on a stretch of empty upland where no battle was fought and no body lies, waiting on dead that have not yet been made. Someone means to make them there, and the beasts smell the plan before the killers have arrived.
 

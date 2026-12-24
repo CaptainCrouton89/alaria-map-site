@@ -25,7 +25,7 @@ A foliox on its own is easy meat. It cannot see much past its own nose and will 
 
 A herd is dangerous. When something threatens it, the adults wheel together and close into a ring around the calves with their horns facing out. They hold their ground, and they do not scatter or chase what frightened them. The behavior is instinct, and a herd will do it even in a gallery where nothing hunts foliox anymore.
 
-Two predators made the ring necessary. The pryscribe, a silverfish the size of a hunting dog, can pick at the edges of it all night without pulling a beast loose, so it mostly takes strays and the sick. The gallowstride does better. It hunts from the ceiling and drops onto a beast from above, where the horns cannot reach.
+Two predators made the ring necessary. The pryscribe, a silverfish the size of a hunting dog, can pick at the edges of it all night without pulling a beast loose, so it mostly takes strays and the sick. The gallowstride does better. It hunts from the ceiling and hooks a beast from above, where the horns cannot reach.
 
 ### Living mops
 
@@ -35,7 +35,7 @@ The herd is also tied up in the labyrinth's sacrifices. An invisible grid divide
 
 ### Hooks
 
-*The untended herd.* The party finds a foliox herd cropping mildew in a gallery with no keepers anywhere. The animals are calm and well fed. Someone was paying that square's monthly debt with these animals, or with their own lives. The party has to find out which before they know whether the herd is salvage they can claim or evidence of what happened to its keepers.
+*The untended herd.* The party finds a foliox herd cropping mildew in a gallery with no keepers anywhere. The animals are calm and well fed. Either the keepers were trading animals for people to burn, and fled when that failed, or they went to the brazier themselves. The party has to find out which before they know whether the herd is salvage they can claim or evidence of what happened to its keepers.
 
 *Buy the mops.* A failing corridor will sell its herd to clear a debt, and a rival corridor wants to buy. The party is hired to drive the animals there, through galleries that hold pryscribe and gallowstride. The herd is nearly blind, and it will stop and form its ring whenever something threatens it. The seller has not mentioned that these animals are the only thing keeping the mold in its own corridor under control.
 
@@ -59,3 +59,5 @@ EDGE — culture/originatedIn → region-zylogmus-eternus (verified id; mandated
 NAME — "Foliox": folio (the leaf/page of the stacks it grazes) + ox (the beast it is). Folk-name head (-ox), per the locked spread. Ledger-appended in both naming-head ledgers (Batch 4 block). Slug + name grep-clean.
 
 STATBLOCK (foliox-dnd5e, CR 4, PB +2): Large beast, AC 14, HP 93 (11d10+33), Multiattack (Gore 2d8+4 + Stamping Hooves 1d12+4), Phalanx + Placid Grazer + Charge traits. Statlint target: clean.
+
+Only a person burned alive spares a square, so the herd can't pay the debt itself. The gallowstride hooks its prey from the ceiling and does not drop onto it.

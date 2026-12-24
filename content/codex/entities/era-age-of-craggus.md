@@ -19,7 +19,7 @@ The Age of Craggus spans 45,000–~33,400 years ago. It began when Craggus, a yo
 
 ### The Rise of the King: ~45,000 years ago
 
-The tribe began spreading the word of Craggus, who grew in power and slowly began to lift civilization out of despair. Over the next thousand years, Craggus' name became more and more known. With magnificent effort, he pushed back the ice age, ending millions of years of desolation. He was seen as a hero and became the one god to whom nearly all mankind prayed.
+The tribe began spreading the word of Craggus, who grew in power and slowly began to lift civilization out of despair. Over the next thousand years, Craggus' name became more and more known. With magnificent effort, he pushed back the ice age, ending some thirty thousand years of desolation. He was seen as a hero and became the one god to whom nearly all mankind prayed.
 
 ### Craggus' Reign: 45,000–~33,400 years ago
 
@@ -29,3 +29,5 @@ Craggus' reign came to an end with the start of the Laughing Plague, which destr
 
 <!-- author-notes -->
 - A few Golden Age daemons, Ahzel-Ori among them, survived the God War and Long Winter, so Craggus is no longer called the sole god or said to enter an empty Celestia.
+
+The Long Winter ran from about 75,000 to 45,000 years ago (`era-god-war-and-long-winter`).

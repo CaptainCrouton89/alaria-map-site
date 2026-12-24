@@ -13,13 +13,13 @@ abilities: { str: 12, dex: 16, con: 18, int: 18, wis: 19, cha: 20 }
 saves: { int: 8, wis: 8, cha: 9 }
 skills: { perception: 8, insight: 8, persuasion: 9, deception: 9 }
 senses: { blindsight: 60, passivePerception: 18 }
-languages: ["Telepathy 120 ft.", "understands Bledreon, Nuun, and Trade but rarely speaks aloud"]
+languages: ["Telepathy 120 ft.", "understands Nuun, Trade, and the languages of the desert nomads but rarely speaks aloud"]
 cr: 11
 traits:
   - name: "Legendary Resistance (3/Day)"
     text: "If the Psalter fails a saving throw, it can choose to succeed instead."
   - name: "Keeper of the Route"
-    text: "The Psalter holds the true name of every creature that has prayed on the pilgrim-route it governs. Against a creature whose name it holds, it has advantage on attack rolls and on saving throws, and it always knows that creature's direction and distance while both are on the same plane."
+    text: "The Psalter knows the voice and everyday name of every creature that has prayed on the pilgrim-route it governs. It has advantage on attack rolls and saving throws against such a creature, and whenever one of them prays, it knows that creature's direction and distance if both are on the same plane. Outside a fight, it chooses which of the prayers made on its route reach the daemon and which don't, and the worshipper can't tell. It can't grant a prayer or make the daemon grant one."
   - name: "Master of the Route"
     text: "The Psalter commands the lesser current-fauna of its crossing — Mistorison swarms, wendglides, reaplitanies, and galecreeds. Such creatures within 120 feet of it act on its will, and while they can sense it they have advantage on attack rolls against any target the Psalter has marked with Withhold the Petition."
   - name: "Innate Spellcasting"
@@ -35,7 +35,7 @@ actions:
   - name: "Petition Bolt"
     text: "*Ranged Spell Attack:* +9 to hit, range 120 ft., one target. *Hit:* 18 (4d8) psychic damage."
   - name: "Withhold the Petition"
-    text: "The Psalter declares that one creature it can sense within 120 feet sends nothing up the current. The target must succeed on a DC 17 Wisdom saving throw or, for 1 minute, gain no benefit from any spell or prayer it casts or receives and automatically fail Constitution saving throws to maintain concentration. The target repeats the save at the end of each of its turns, ending the effect on a success."
+    text: "The Psalter shuts one creature it can sense within 120 feet off from the Psywinds. The target must succeed on a DC 17 Wisdom saving throw or, for 1 minute, gain no benefit from any spell or prayer it casts or receives and automatically fail Constitution saving throws to maintain concentration. The target repeats the save at the end of each of its turns, ending the effect on a success."
   - name: "Bend the Route (Recharge 5–6)"
     text: "The Psalter reaches into a whole congregation at once. Each creature in a 30-foot radius must succeed on a DC 17 Wisdom saving throw or be charmed until the end of its next turn and compelled, while charmed, to move and act toward an aim the Psalter chooses — a direction of march, a target to surround, a petition to take up."
 legendaryCount: 3

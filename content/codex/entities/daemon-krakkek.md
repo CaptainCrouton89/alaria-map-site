@@ -13,7 +13,7 @@ review:
 ---
 **Domains:** Failed sacrifice, the broken altar, theology that didn't take.
 
-**Era of ascension:** Age of Craggus (~38,000 years ago) — among the later of the Craggus-era daemons, ascending only after the foundational cults of the rebuild were already established. **Cohort: dead.** **Died:** Lost Ages (~30,000 years ago), when the Laughing Plague tipped over a cult that had always been thin and would in any case never have consolidated.
+**Era of ascension:** Age of Craggus (~38,000 years ago) — among the later of the Craggus-era daemons, ascending only after the foundational cults of the rebuild were already established. **Cohort: dead.** **Died:** the start of the Lost Ages (30,000 BSD, about 33,400 years ago), when the Laughing Plague tipped over a cult that had always been thin and would in any case never have consolidated.
 
 **Worshipped by:** The cults at the margins of the Craggus-era pantheon — the small specialist orders whose rites were never widely adopted, the village shrines whose deities never named themselves, the failed missions of the larger cults into regions that did not take to them. Krakkek was the god of *all* of them at once, taken collectively as a category. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
 
@@ -25,3 +25,5 @@ The Plague tipped him over almost incidentally. A cult that had been small and w
 
 <!-- author-notes -->
 Deliberate deviation from register-a recipe. "Krakkek" is hard-initial and hard-throughout but uses a terminal -ek rather than the recipe's -kh, and the doubled medial -kk- is geminate in a register-c manner that the chthonic recipe does not specify. Reason: the name itself is a register-failure, which is theologically appropriate for the god of failed cults. The doctrine treated this as deliberate — a properly-formed theonym would have been a contradiction of what he was for, and the cult preserved a name that, like the rites it commemorated, did not quite take.
+
+Changed fact: the date of death is 30,000 BSD, about 33,400 years ago (era-lost-ages).

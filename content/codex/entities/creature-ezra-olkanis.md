@@ -10,7 +10,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The dragon called Ezra Olkanis has dwelt in the Eyendra forest for longer than any human civilization on Upoceax has existed. The name itself is Riin, the language of a people who no longer exist as individuals, and translates roughly to "the one who remained." Whether the dragon chose this name or the Riin gave it to her is a question no one alive can answer.
+The dragon called Ezra Olkanis has dwelt in the Eyendra forest for longer than any human civilization on Upoceax has existed. The name itself is Riin and translates roughly to "the one who remained." The Riin gave up their separate selves to the forest about two thousand years ago, and only one of them, Ekri, still lives as an individual. Whether the dragon chose this name or the Riin gave it to her is a question no one alive can answer.
 
 ### Appearance
 Ezra Olkanis is vast even by dragon standards, though she moves with a stillness that makes her seem smaller until she chooses otherwise. Her scales have taken on the colors of the forest over millennia: deep greens and browns, bark-textured in places, with patches of moss and lichen that grow on her undisturbed. Her eyes are the amber of old sap, and they move slowly, tracking things mortals cannot see.
@@ -33,7 +33,7 @@ Ezra Olkanis was old before the Riin built their first settlement. By the time t
 
 What is certain: when the Riin reached the culmination of their art, when they attempted the final merger that would bind them permanently to Eyendra, the dragon did not stop them. Whether she couldn't, or wouldn't, or simply chose to see what would happen, the result was the same. The Riin did not die. They diffused. The forest absorbed them, or they became the forest, or some combination that mortal language cannot capture.
 
-Now Ezra Olkanis is the only being alive who knew them as they were: every Riin face, every name, every conversation across two thousand years of civilization. Whether she carries this as burden or treasure, whether she grieves or simply observes, she has not said.
+Ekri, sealed in a tower on the ice of Venalthier, remembers the Riin of her own time. Ezra Olkanis is the only being alive who remembers the whole people: every Riin face, every name, every conversation across two thousand years of civilization. Whether she carries this as burden or treasure, whether she grieves or simply observes, she has not said.
 
 She may be waiting for the Riin to reconstitute, on the theory that the diffusion was not permanent and given enough time they will coalesce back into individuals. She may be ensuring they never do. Or her aims may have nothing to do with the Riin at all, and she is simply territorial in the way dragons are territorial, the Riin connection incidental. Her behavior supports any of these interpretations.
 
@@ -73,10 +73,13 @@ Treasure, if it exists, is not gold or gems. Ezra Olkanis collects Riin artifact
 ### Hooks
 - **The boundary moved.** Zor's foresters report that the safe extraction zone has shrunk—trees they've harvested for generations are now responding badly to approach. The dragon has sent no word explaining the change. Is she tightening control, or is something else happening in the interior that requires a larger buffer?
 
-- **The dragon spoke.** For the first time in two centuries, Ezra Olkanis sent word to Zor's ruling council. A single sentence: "Something is moving in Wer Azenzi." No one knows what this means, but the council is seeking outsiders to investigate—Zor's own people are bound by the pact not to enter the lake region.
+- **The dragon spoke.** For the first time in two centuries, Ezra Olkanis sent word to Zor's ruling council. A single sentence: "Something is moving in Wer Azenzi." No one knows what this means. Zor's Watchers have traced the disturbance to a lake the pact forbids the city's people to approach, so the council is seeking outsiders to investigate.
 
 - **A Riin artifact surfaced.** A trader arrived in Zor with an object clearly of Riin make—a small stone that hums when touched and shows images of faces no one recognizes. He claims he found it on the coast, washed up after a storm. If true, the interior is reaching outward. If false, someone has been where they shouldn't.
 
 - **The dragon wants to talk.** Word reaches the party that Ezra Olkanis has requested a meeting—specifically with outsiders, specifically those with no connection to Zor. She has never done this before. What she wants, and why now, is unknown. Getting to her lair alive is the first challenge.
 
 - **Zor is pushing boundaries.** A faction within Zor's government believes the dragon is dead, gone, or exaggerated. They've begun planning expeditions into the interior to test the pact's enforcement. The traditionalist faction is horrified and seeking help—either to stop the expeditions or to warn the dragon before she demonstrates exactly how present she still is.
+
+<!-- author-notes -->
+One Riin, Ekri, still lives as an individual. Zor's people may visit Wer Azenzi for up to three days, but not the forbidden lake.
