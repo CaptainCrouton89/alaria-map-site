@@ -2,7 +2,7 @@
 id: "2857"
 name: "Innerrim"
 entityType: region
-blurb: "The Innerrim is the vast jungle basin at the heart of Rimihuica—a dark green sea of dense forest filling the continental interior."
+blurb: "A jungle basin in the interior of Rimihuica, walled by mountains and divided among five rival states. It also holds the ruins of Old Tolaria."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2857/banner.webp
 coordinates: [276, 270]
 zoomLevel: 1
@@ -24,103 +24,84 @@ review:
 ---
 ### Geography
 
-The Innerrim is the vast jungle basin at the heart of Rimihuica—a dark green sea of dense forest filling the continental interior. This is the "Godahi basin," a lowland region surrounded by mountains on multiple sides, where competing states carve out territory amid the endless canopy.
+The Innerrim is the jungle basin that fills the interior of Rimihuica. It is a lowland of dense, dark green forest with mountains on several sides, and it is also called the Godahi basin. Five states compete for territory under the canopy. The basin also holds what is left of Old Tolaria, a nation destroyed by its own magic.
 
-#### Boundaries and Position
+#### Boundaries and position
 
-- **North**: Bordered by the Middle Sea region and Ofrenia; Swampdeep (a saltwater swamp/bayou) lies to the northeast
-- **East**: The Green Mountains, Seawatch Mountains, and Tambrielle Mountains form an east-west barrier separating Innerrim from the Emerald Coast
-- **South**: The Cloud Mountains run from southeast to northwest, separating the basin from the Shacklands (particularly Gorath)
-- **West**: Transitions into Westrim; the Ishnit Jungles and Thunder Plains mark the western and southwestern edges
+To the north the Innerrim meets the Middle Sea region and Ofrenia, with the saltwater swamp and bayou of Swampdeep to the northeast. On the east, the Green Mountains, the Seawatch Mountains, and the Tambrielle Mountains separate it from the Emerald Coast.
+
+The Cloud Mountains close off the south. They run from southeast to northwest and divide the basin from the Shacklands, Gorath in particular. To the west the Innerrim gives way to Westrim, with the Ishnit Jungles on the western edge and the Thunder Plains on the southwestern one.
 
 #### The Thunder Plains
 
-A significant geographic feature—the open plains that form the gap between the Ishnit Jungles to the west and the main Innerrim jungle mass. South of the Thunder Plains lies the Sea of Selegos.
+The Thunder Plains are the open gap between the Ishnit Jungles to the west and the main mass of the Innerrim jungle. South of them is the Sea of Selegos, which separates mainland Rimihuica from the island of Pesalolo. Tamadrez is the northern half of that island.
 
-#### States of the Innerrim (Clockwise from West)
+#### States of the Innerrim
 
-The basin is divided among several competing powers:
+Qet Yemani holds the west of the basin. It is home to the Ulvsjael, a wolf-people who have adapted to life deep in the jungle. Da Trang, in the north, is the territory of the Ix'Tyrann, lizard-people known as ferocious and deadly killers.
 
-- **Qet Yemani** (West): Home to the Ulvsjael, wolf-people who have adapted to the jungle depths
-- **Da Trang** (North): Territory of the Ix'Tyrann, ferocious lizard-people and deadly killers
-- **New Chimea** (East): A colonial state extending from the old empire of Chimea. Unusually, it spans across the eastern mountain range, holding territory in both the Innerrim jungles and on the Emerald Coast
-- **Vystrilik** (Southeast): Another state that crosses the mountain divide, with lands in both the jungle basin and coastal regions
-- **Eoga** (South): The southernmost Innerrim state, bordering the Cloud Mountains
+New Chimea, in the east, is a colonial state of the old empire of Chimea. Its territory crosses the eastern mountains, so it holds land both in the Innerrim jungle and on the Emerald Coast. Vystrilik, in the southeast, also has land on both sides of the mountains. Eoga is the southernmost of the five and borders the Cloud Mountains.
 
-#### Surrounding Seas
+### Koilos Mountains and Mighty Mountains
 
-- **Sea of Selegos**: South of the Thunder Plains, separating mainland Rimihuica from Pesalolo island (Tamadrez)
-
-### Political Climate
-
-TODO
-
-### What Makes It Interesting
-
-TODO
-
-### What Will Go Wrong
-
-TODO
-
-### Koilos Mountains
-
-TODO
-
-#### Emyrron the Vile
-
-A dragon in the Mighty Mountains.
-
-TODO
+The Koilos Mountains and the Mighty Mountains are two ranges in the western Innerrim. A dragon called Emyrron the Vile lives in the Mighty Mountains.
 
 ### Old Tolaria
 
-The ruins of what was once one of the most magically advanced civilizations in Alaria. Old Tolaria fell in a single catastrophic moment when its mage-kings attempted to unweave the fundamental nature of magic itself. What remains is a blighted landscape of magical instability, haunted forests, and the slowly-decaying remnants of a once-great nation.
+Old Tolaria was one of the most magically advanced civilizations in Alaria. It fell in a single moment, when its mage-kings tried to pull magic apart into separate kinds. The land is still blighted. Magic is unstable there, the forests are haunted, and the ruins of the old nation are slowly decaying.
 
-#### The Fall
+#### The fall
 
-Old Tolaria's mage-kings pursued magical knowledge without restraint. They believed magic was too entangled—elemental, arcane, divine, and fae energies all bleeding into each other, impossible to isolate or perfect. They built the Apparatus of Severance in their capital of Elderran to separate these magical traditions into pure, controllable forms.
+The mage-kings pursued magical knowledge without restraint. They believed that magic was too entangled, because elemental, arcane, divine, and fae energies all bled into each other and none could be isolated or perfected. In their capital, Elderran, they built a machine called the Apparatus of Severance to separate these traditions into pure forms they could control.
 
-The activation of the Apparatus ended Old Tolaria as a functioning nation. The backlash created the Faewoods in an instant, tore holes in reality across the region, and left Elderran trapped in a temporal catastrophe that runs to this day. What became of the mage-kings themselves was never settled. Many were caught in the dilation at the city's heart and may still be alive there, frozen in the instant of their greatest triumph and their worst failure. At least one is reckoned to have fled before the end. Vesimar the Unsevered escaped the severance he had helped design, and the stories that still circulate place him loose in the world long after the rest of his line went silent. The population fled or died. Within a generation, Old Tolaria survived only in memory and ruin.
+Switching it on ended Old Tolaria as a nation. The backlash grew the Faewoods in minutes and tore holes in reality across the region. It also broke the flow of time in Elderran, where the disaster is still going on today. The population fled or died, and within a generation nothing was left of Old Tolaria except memories and ruins.
+
+Many of the mage-kings were caught at the center of the city, where time runs slowest. They may still be alive there, frozen at the moment of their greatest triumph and their worst failure. At least one got out. Vesimar the Unsevered had helped design the Apparatus, and he fled before it could catch him. He is still at large, long after the rest of his line went silent.
 
 #### Elderran
 
-The former capital, now a frozen apocalypse. Time itself was shattered by the Apparatus, creating a zone of temporal distortion where the catastrophe is eternally ongoing. A young dragon named Velorax hangs frozen above the central spire, caught in the moment of her own unmaking. The Apparatus continues to run, slowly completing the work the mage-kings began.
+Elderran is the ruined former capital. The Apparatus shattered time there, and inside the distorted zone the city's destruction has never finished happening. A young dragon named Velorax hangs frozen above the central spire, caught as the machine began to pull her apart. The Apparatus is still running, and it is slowly completing the work the mage-kings began.
 
 See: Elderran
 
 #### Gnarwood Forest
 
-A forest in the northern reaches of Old Tolaria, one of the few regions relatively unaffected by the Apparatus's backlash. The Gnarwood's trees are ancient and twisted, growing in strange spirals—the mark of a mild magical contamination that predates the fall and never touched the deeper structure of the wood. Small communities of woodcutters and hunters eke out a living here, carefully avoiding the more unstable areas to the south.
+The Gnarwood is in the north of Old Tolaria, and the backlash left it mostly unharmed. Its ancient trees are twisted and grow in strange spirals. The cause is a mild magical contamination that is older than the fall and never reached deep into the wood. Small communities of woodcutters and hunters scrape a living here and keep away from the more unstable land to the south.
 
 #### Lodrian Hills
 
-Rolling hills in the western portion of Old Tolaria, now largely depopulated. The hills are dotted with the ruins of estate houses and small fortifications—the country retreats of Tolarian nobility, abandoned when their owners died or fled. Treasure hunters pick through these ruins regularly, though the most valuable finds were claimed generations ago.
+The Lodrian Hills are rolling country in the west of Old Tolaria, and few people live there now. Tolarian nobles kept country retreats here, and the ruins of their estate houses and small forts still dot the hills. The owners died or fled. Treasure hunters pick through the ruins regularly, although the most valuable finds were taken generations ago.
 
 #### Grailwood Forest
 
-A smaller forest south of the Gnarwood, notable for the quality of its timber before the fall. Now the Grailwood is strange—trees grow in geometric patterns, undergrowth arranges itself in spirals, and animals behave with uncanny coordination. The Apparatus's backlash knitted the forest into some form of collective consciousness; the trees, undergrowth, and animals act as one slow mind. Whether that mind is dangerous or merely unsettling, no one who has gone in to test it has come back to settle the question.
+The Grailwood is a smaller forest south of the Gnarwood. Before the fall it was known for the quality of its timber. The backlash joined its trees, undergrowth, and animals into a single slow mind. The trees now grow in geometric patterns, the undergrowth arranges itself in spirals, and the animals move together with uncanny coordination. People have gone in to find out whether the forest is dangerous, and none of them have come back.
 
 #### Elaphant Groves
 
-Once famous orchards that supplied fruit to the Tolarian elite. The groves still produce—the trees still flower, still bear fruit—but eating the produce is unwise. Those who do report strange dreams, prophetic visions, and in some cases permanent alterations to their perception of time. The fruit fetches high prices among certain mages and mystics despite (or because of) these effects.
+These orchards once supplied fruit to the Tolarian elite, and the trees still flower and bear. Eating the fruit is unwise. People who do so report strange dreams and prophetic visions, and some have had their perception of time permanently altered. Certain mages and mystics pay high prices for it, some of them because of these effects.
 
 #### Faewoods
 
-The most dramatic result of the Apparatus's activation. When the mage-kings attempted to cage the Faesong, it exploded outward and created a forest in minutes. The Faewoods are loosed Faesong condensed into forest—beautiful, deadly, and utterly unnatural. The song pools so thick here that it never stopped condensing into fae; they are made on this ground, not bleeding in from anywhere else.
+The Faewoods are the most dramatic result of the disaster. The mage-kings used the Apparatus to try to cage the Faesong, the music that fae are made from. It exploded outward and condensed into a forest within minutes. The forest is beautiful, deadly, and wholly unnatural. The song is still so thick here that new fae keep forming out of it on this ground.
 
 See: Faewoods
 
 ##### Sakatia
 
-A village of Old Tolaria swallowed by the Faewoods when they erupted. The ruins remain, slowly being consumed by impossible growth. Some of the villagers were absorbed into the forest itself, their faces visible in bark, their hands reaching from root systems.
+Sakatia was a village of Old Tolaria, and the Faewoods swallowed it when they erupted. The forest is slowly consuming the ruins. Some of the villagers were absorbed into it, and their faces can be seen in the bark and their hands reaching out of the roots.
 
 See: Sakatia
 
 #### Mount Tolaria
 
-The peak that gave Old Tolaria its name, visible from most of the region on clear days. Mount Tolaria was sacred to the nation's founders, believed to be the site where the first Tolarian mages received their gifts. The mountain itself is relatively stable magically, protected by ancient wards that predate the mage-kings' hubris. A few hermits and refugees live in caves on its slopes, avoiding the chaos below.
+Old Tolaria took its name from this peak, which is visible from most of the region on clear days. The nation's founders held it sacred and believed that the first Tolarian mages received their gifts here. Wards older than the mage-kings protect the mountain and keep its magic fairly stable. A few hermits and refugees live in caves on its slopes to stay clear of the chaos below.
 
 #### Ekadriel
 
-A fortified monastery built into a cliff face on Mount Tolaria's eastern slope. The monks who lived here practiced a form of magical meditation designed to harmonize different magical traditions—the opposite of what the mage-kings attempted. When the Apparatus activated, Ekadriel was protected by its wards and its philosophy. The monastery still stands, still inhabited by the descendants of its original monks, who maintain their practice and occasionally offer shelter to travelers who can find them.
+Ekadriel is a fortified monastery built into a cliff on the eastern slope of Mount Tolaria. Its monks practiced a form of magical meditation meant to bring different magical traditions into harmony, while the mage-kings were working to separate them. When the Apparatus was switched on, the monastery's wards and the monks' practice protected it. Descendants of the original monks still live there and keep up the meditation. They occasionally offer shelter to travelers who manage to find them.
+
+<!-- author-notes -->
+- The page used to carry empty TODO sections titled Political Climate, What Makes It Interesting, and What Will Go Wrong. They were removed and are still unwritten. The Koilos Mountains section was also a TODO.
+- The page used to equate Pesalolo with Tamadrez. Tamadrez (3337) is only the northern half of the island.
+- Vesimar's escape is stated as fact to match person-vesimar.
+- The Faewoods grew in minutes, to match 2890. The page used to say both "in an instant" and "in minutes".
