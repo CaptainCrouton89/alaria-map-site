@@ -10,28 +10,26 @@ sources: ["all_sections_formatted/Upoceax.md#L2002"]
 relations:
   - { rel: spatial, kind: within, target: "3521" }
 ---
-A ruined processing settlement in Eshbya Hills, within Deo Esari's territory. Abandoned 200 years ago during the southern contamination crisis.
+Myrth is a ruined village in Eshbya Hills, within Deo Esari's territory, where raw titan bone was once processed. It was abandoned 200 years ago during the southern contamination crisis, and the Titanic Priesthood, which governs Deo Esari, still forbids anyone to enter.
 
-#### History
+### History
 
-Myrth was where raw titan bone became usable material. The village housed workshops, kilns, and storage facilities where bone was cleaned, treated, and prepared for transport to the main Kelder settlements.
+Bone from the southern quarries came to Myrth to be cleaned, treated, and prepared for transport to the main Kelder settlements. The village had workshops and kilns for the work and storehouses for the bone. Processing was delicate, and the priests who specialized in it spent their lives learning the proper techniques.
 
-Processing was delicate work. The priests who specialized in it spent their lives learning the proper techniques. When the contamination appeared, these specialists were among the first to show symptoms—they'd been handling concentrated materials from across the southern sites.
+Those priests handled concentrated material from sites all across the south. When the contamination appeared, they were among the first to show symptoms.
 
-#### The Evacuation
+### The evacuation
 
-Myrth was evacuated along with Novranas and Salenial. The processing equipment was left behind. Partially processed materials sat in the workshops, never completed.
+Myrth was evacuated along with Novranas and Salenial. The priests and workers were moved to quarantine settlements, where the specialists died over the following decades without passing on what they knew. Their equipment stayed behind in Myrth, and so did the bone they had been working on, still half-processed in the workshops.
 
-The priests and workers were relocated to quarantine settlements. Their specialized knowledge died with them over the following decades.
+### Current state
 
-#### Current State
+The equipment is still in the workshops. It is valuable in its own right, because it was built for techniques that took generations to develop. All of it may be contaminated, though, and the priesthood won't risk recovering it.
 
-Myrth remains off-limits. The processing equipment is still there—valuable in itself, representing techniques that took generations to develop. But it's all potentially contaminated, and the priesthood won't risk recovering it.
+Some of the half-processed bone may still be dangerous, and some may be perfectly safe. The priesthood treats everything in Myrth as hazardous until proven otherwise.
 
-Some of the partially processed materials in the workshops may still be dangerous. Some may be perfectly safe. The priesthood's approach is to assume everything in Myrth is hazardous until proven otherwise.
+### Lost knowledge
 
-#### Lost Knowledge
+Myrth's specialists knew how to process the southern deposits. They understood the subtle differences between one site's bone and another's, and they could identify dangerous material by sight. Two centuries of accumulated knowledge died with them.
 
-The contamination didn't just kill people. It killed expertise. The priests who knew how to process southern deposits, who understood the subtle differences between sites, who could identify dangerous material by sight—they're gone. Two centuries of accumulated knowledge, lost.
-
-Modern Deo Esari works the northern Kelder sites using techniques that may be less refined than what the southern specialists developed. The priesthood acknowledges this. They consider it an acceptable cost.
+Deo Esari now works the northern Kelder sites, with techniques that may be less refined than the ones used at Myrth. The priesthood admits this and considers it an acceptable cost.
