@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Seventh Dawn is the current age of Alaria and the most recent named period of the Modern Era. It begins at 0 SD, the year the calendars reset after the World Fire, and runs to the present, 3376 SD. Its first people inherited a burned world and a new way of counting years. The nations, treaties, and wars a traveler meets today all took their present shape during this age.
+The Seventh Dawn is the current age of Alaria and the most recent named period of the Modern Era. It begins at 0 SD, the year the calendars reset after the World Fire, and runs to the present, 3376 SD. Its first people inherited a burned world and a new way of counting years. The political world a traveler meets today grew up during this age.
 
 ### The Dark Ages: 0–231 SD
 
@@ -31,10 +31,10 @@ Around 1800 SD the silver-elf government made itself a goddess. It chose a brill
 
 ### The Chimean wars: 2900 SD–present
 
-In 2900 SD the empire of [[71|Chimea]] crossed the Pelakan Sea and invaded Gyendoveir and Yystrilik. The war has never ended, and it is the longest active conflict of the age. Each generation of fighting has added grievances that a campaign can use. The cult of [[daemon-ash-bearer|the Ash-Bearer]], for example, still recites the names of the invasion's dead, and its members smuggle the lists across borders.
+In 2900 SD the empire of [[71|Chimea]] crossed the Pelakan Sea and invaded Gyendoveir and Yystrilik. The war has never ended, and it is the longest active conflict of the age. It keeps adding to the grievances on every side, and a campaign can use any of them.
 
 ### The present: 3376 SD
 
-Prayer-coalitions still compete to steer Bryn, the sun, because the lands it passes over get the warmth their crops need. Most of the time they keep to the [[event-solar-accord|Solar Accord]], the treaty they signed to stop killing one another over the harvest. Empires guard the straits and sacred fires they hold. The Tarkhon Empire has both: it taxes the strait its capital was founded to command, and the Evertorch burns in that capital's cathedral. The Chimean war is still being fought in the southwest.
+Prayer-coalitions still compete to steer Bryn, the sun, because the lands it passes over get the warmth their crops need. Most of the time they keep to the [[event-solar-accord|Solar Accord]], the treaty they signed to stop killing one another over the harvest. Empires guard the straits and sacred fires they hold. The Chimean war is still being fought in the southwest.
 
 Each of the two eons before the Modern Era ended in a catastrophe that warped reality. Nothing like that has happened yet in the Seventh Dawn, and Alaria's more careful record-keepers do not take the delay as proof that it never will.
