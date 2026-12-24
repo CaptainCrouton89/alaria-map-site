@@ -19,7 +19,7 @@ Four people matter here:
 - **Captain [[person-lucerin-santori|Lucerin Santori]]** commands the garrison. She wants to take her soldiers home. She carries out written orders, even ones she knows are unlawful, until somebody hands her another paper. "I have an order. Do you have anything I can put on top of it?" "I know all their names. I would like to go on knowing all their names."
 - **Dagrun Hølmar** is forewoman of the chain-works, sixty and loud. She wants three cold furnaces lit. She keeps the key to every empty house, each with its owner's name on a tag. "You can sleep in it. You can't have it. That's Hrold's house, and you'll wipe your feet."
 - **[[person-renaro-tovellin|Renaro Tovellin]]** is the young magistrate who brings the terms from [[478|Rathscar]]. He wants a text that is fair and says what it means. "Show me the word you object to. Not the sentence, the word."
-- **Fiorin Dellori** is a soldier of nineteen who writes a clear hand, so he has to write the list. He hates it. "I only write what they say. Please spell it for me."
+- **Fiorin Dellori** is a soldier of nineteen who writes a clear hand, so he has to write the list. He hates it. "I only write what they say."
 
 The danger is ninety [[creature-silvertongue|silvertongues]]. They left Bustorp in the first days of Deepcold and are coming along the bay road from [[865|Kisko]]. They reach the town on the night of the 13th.
 
@@ -56,7 +56,7 @@ Dagrun wants people indoors before dark. Santori wants names first. She says exa
 
 Dagrun then hands out keys. She reads each tag aloud before she lets go of it. Let the players see one house: a table laid for five, a child's height marked on the door frame, and a floor that somebody has clearly washed this week.
 
-**What Dagrun wants to know.** She has never learned where the ships took her neighbors. Santori knows only that they sailed west. They are in the grain halls at [[manual-mphr471a-m34fc|Adnar]], and they have written home many times. Their letters went by way of Rathscar and were kept there. Zephryx has seen the people, and mentions it as a curiosity: "Taluskylä? There's a whole hall of you in Adnar. They complain about the bread." If Zephryx is not here, the ship's master knows it. Dagrun sits down on the nearest step and asks for every name anyone can remember. From then on she will do nearly anything for the players. When Tovellin hears about the letters, he asks for the dates and says he thinks he knows which cupboard they are in.
+**What Dagrun wants to know.** She has never learned where the ships took her neighbors. Santori knows only that they sailed west. They are in the grain halls at [[manual-mphr471a-m34fc|Adnar]], and they have written home many times. Their letters went by way of Rathscar and were kept there. Zephryx has seen the people, and mentions it as a curiosity: "Taluskylä? There's a whole hall of you in Adnar. They complain about the bread." If Zephryx is not here, the ship's master knows it. Dagrun puts her keys down and asks for every name anyone can remember. From then on she will do nearly anything for the players. When Tovellin hears about the letters, he asks for the dates and says he thinks he knows which cupboard they are in.
 
 ### The cold furnace
 <!-- scene id=taluskyla-the-cold-furnace type=event place=manual-mph6m4h9-gkhng tag=core must-reach=false -->

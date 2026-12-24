@@ -101,7 +101,7 @@ A vessel in transit may lie up for ten days to make repairs. Zephryx says so. Br
 - **Shame him.** He is easy to shame, and it is not much use, because he agrees. If a player reads his number back to him and asks what it was for, he lets in the sick, the children and whoever is carrying them. The rest camp on the Cleared Mile. The households are back together in the morning, since he does not check who comes to visit.
 - **Bribe someone.** Nekwen is insulted. Two of his sawyers are not, and they will leave a side door open for one household. The others see it happen. Trust drops by 1 unless the players asked the camp first which household it should be.
 - **Sneak around through the woods.** Hard. Carts cannot do it, and a whole camp leaves a trail. They are found in the sheds in the morning. Nekwen lets them stay without weapons because it is easier than writing it down, and he does not trust the players again until they give him a reason.
-- **Force the gate.** Forty sawyers with twenty crossbows would lose to the camp, and people would die on both sides. Sigrak will not do it. If the players start giving orders for it, Stigga stands in front of the gate herself and asks them to spell the names of the ones they expect to lose.
+- **Force the gate.** Forty sawyers with twenty crossbows would lose to the camp, and people would die on both sides. Sigrak will not do it. If the players start giving orders for it, Stigga stands in front of the gate herself.
 
 ### Where the camp sleeps
 
@@ -110,6 +110,8 @@ A vessel in transit may lie up for ten days to make repairs. Zephryx says so. Br
 | **In, by the raft** | The camp has Goza's timber-drying sheds for ten days, dry and out of the wind |
 | **In, without weapons** | The same sheds. Nornak is angry, and Trust drops by 1. If a player proposes that the weapons go into a locked store and that Sigrak holds the key, Nekwen agrees, and nobody is angry |
 | **Refused** | The camp turns back five miles to [[loc-the-cleared-mile|the Cleared Mile]], on a cold night among burnt stumps and nine turf huts. Health drops by 1. Nekwen comes out after them in the dark with a cart of planks and the stew, in his own time |
+
+If the players shamed Nekwen, the sick are indoors and the rest are on the Mile for one night, and Health does not drop. If they bribed the sawyers, one household is in the sheds and the others count as refused. If they sneaked in, use the second row.
 
 The players can walk through the gate in every version. If the camp is out on the Mile, play the gatehouse scene before they leave for it.
 
@@ -196,5 +198,7 @@ After supper Tibbex comes to the camp with a handcart. On it are a row of small 
 Bekkar comes back safely with the water, and is the one who tells Brannek. Nekwen has the pay-house nailed shut by midnight and sends the book to Petra under his own seal. Aldina hears the hammering and is gone by morning.
 
 Ask the players whether Nekwen should read the names out at the gate. If they say yes, the killings are public. If not, he and the capital keep it quiet, and the camp knows. The bounty has ended at Goza either way. Bestacia's offer of the Cleared Mile then reaches the camp by letter at Hovi, in [evening 8](/adventures/four-hundred-at-low-ford/where-to), signed by the First Speaker.
+
+The camp rests at Goza, or on the Mile, until the 20th. Nobody will sell it enough food, and everyone who trades on the river says that bread and ships are at Hovi. Zephryx's crates are released that week, and she has to take them to the coast. She tells Stigga that she will find the camp at Hovi, and that nobody is to sign anything before she does.
 
 Go on to [The southern woods](/adventures/four-hundred-at-low-ford/the-southern-woods).

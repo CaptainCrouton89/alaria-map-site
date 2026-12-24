@@ -47,7 +47,7 @@ Each player can win **one thing** for these people tonight. They need only ask w
 - **A promise about work.** [[person-sigrak-nornak|Sigrak]]'s people will not be hired as guards against other refugees. Kolvar's older children will not be hired at all.
 - **One day a year.** Someone suggests that they should all meet. [[person-orrik-torgak|Orrik]] works out aloud what it would cost, and then says that he'll pay for the first one.
 
-**[[person-vekka-gromgar|Vekka]].** If she still has the Cut's deed, Zadrik asks her for it one last time. She says no, and he writes that down too. If her deed was sold, her household is at Gruvhak, and a letter has come from her: they have a stove, and there is room. If the Table sits, she is not sailing. She has come down to see them off, and tells every household that the law of [[864|Ubrik]] still counts them.
+**[[person-vekka-gromgar|Vekka]].** If she still has the Cut's deed and Zadrik is still buying, he asks her for it one last time. She says no, and he writes that down too. If her deed was sold, her household is at Gruvhak, and a letter has come from her: they have a stove, and there is room. If the Table sits, she is not sailing. She has come down to see them off, and tells every household that the law of [[864|Ubrik]] still counts them. Her household goes to Gruvhak with her. Cross it off the list and move its card there.
 
 **If anyone will not go,** they can stay on the quay. Ragna has work and Asla has ovens. Move the card to Hovi.
 

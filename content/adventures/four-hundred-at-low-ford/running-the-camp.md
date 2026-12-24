@@ -17,6 +17,8 @@ Put the cards of everyone who is travelling in a row. When a household stays som
 
 **Show a household through one person.** When a card matters, bring in somebody with a name. The leader will do if you have nobody else.
 
+**When a chapter names someone whose household has gone,** give the part to anyone who is present. If the scene needs something only they know, they have told Stigga.
+
 ## The three tracks
 
 Each track runs from 0 to 5.
@@ -47,18 +49,14 @@ The camp turn closes each of evenings 1 to 9 and takes about ten minutes.
 
 **3. Look at the tracks.**
 
-- **Health 0:** one household is too ill to travel. The players choose which. Its card stays at the nearest shelter, and Health returns to 1.
-- **Trust 0:** one household leaves. Its card says where it goes. Trust returns to 1.
+- **Health 0:** one household is too ill to travel. The players choose which. Rundgar never stays behind, and Grømgar and Torgak do not until evening 6 is over. Their sick ride with the others. The card of the household that stays is left at the nearest shelter, and Health returns to 1.
+- **Trust 0:** one household leaves. You choose which, and the note under its card says where it goes. Trust returns to 1.
 
 The tracks never kill anybody. They change who is still travelling.
 
 Ask each player to say what their character is doing during one of the jobs. One sentence each is plenty.
 
-Once the players have won the grain at Hovi in evening 5, Food goes to 5. Stop tracking it, and skip the first step from then on.
-
-### An example
-
-It is the end of evening 2. Food is 2, Health is 2 and Trust is 3. Food drops to 1. The players choose Find food, which puts it back to 2, and Hold a supper with the Kolvar household. The camp has its kitchen wagon, so the supper raises Trust by 2, to 5. The game master plays two minutes of supper, in which the children demand to know which character would win in a fight. Next time the players will have three jobs.
+Once the players have won the grain at Hovi in evening 5, Food goes to 5. Stop tracking it, and skip the first step from then on. From then on Strundak's help raises Health by 1 and Trust by 1 instead.
 
 ## Improvements
 
@@ -86,7 +84,7 @@ On the first evening three loads out of five fit on the carts. Until a Build job
 
 ## How each evening starts
 
-Stigga reads out how many names are on her roll, and what has changed since the last time. Use this instead of a recap. "Four hundred and twelve this morning. One born, one gone. The Torgaks have a new wheel and would like it noticed." After evening 1 the number depends on your table, so nothing in this book prints it.
+Stigga reads out how many names are on her roll, and what has changed since the last time. Use this instead of a recap. "One born, one gone, and the rest of us are here. The Torgaks have a new wheel and would like it noticed." After evening 1 the number depends on your table, so nothing in this book prints it.
 
 Then let the players tell you what they are worried about. It is usually the evening's business already.
 

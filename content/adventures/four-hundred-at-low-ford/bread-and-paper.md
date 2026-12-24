@@ -16,7 +16,7 @@ The camp reaches the sea and finds 2,000 other refugees already there. A polite 
 | **If the players remember the relief cart** | Its sacks carried the mark of [[manual-mphr471a-m34fc|Adnar]]: a black sheaf over three waves. If nobody remembers, the camp still has some of the empty sacks, with the mark on the outside |
 | **If Vekka has told them about the deed** | They know why Zadrik wants "the Grømgar paper". If not, she tells them this evening |
 | **If Food is 0 or 1** | Orrik is close to selling. See his scene |
-| **If the killings are public** | People here have heard that dwarves' names were read out at Petra, and who arranged it. They are readier to listen to the players |
+| **If the killings are public** | People here have heard that dwarves' names were read out in Bestacia, and who arranged it. They are readier to listen to the players |
 | **If a household left because Trust reached 0** | Torgak and Uldrak are here, and can be won back. So is Strundak, at a farm outside the town, if it left during evening 4 |
 
 ## What is going on
@@ -46,7 +46,7 @@ The gate is open, and a guard with a lantern counts you in. Behind the wall ther
 
 Hovi has a stone wall on its landward side, with one gate that is shut at dusk. All 2,600 people here sleep inside it, and since Bustorp fell nobody argues about that. Ragna Skelgar meets the camp at the edge of the quay with a lantern and a ring of keys. She has no food to give. She does have an empty ore shed with a sound roof, and she gives them that. "It's dusty. It's red dust, it won't hurt you. You'll look a bit cooked for a week."
 
-**[[person-stigga-rundgar|Stigga]] reads the roll** in the doorway of the shed. When she has finished, an old man from under one of the boats asks whether she would mind writing down his family as well. By dark there is a line. Nobody has counted these people before.
+**[[person-stigga-rundgar|Stigga]] reads the roll** in the doorway of the shed. When she has finished, an old man from under one of the boats asks whether she would mind writing down his family as well. By dark there is a line. Nobody has counted these people before. If the third grave in the woods still has no name, a woman in the line looks at the carving that Stigga copied and says, "Morgak Hestrun. My brother." Stigga writes him in.
 
 Later that night Stigga writes to every harbor she can think of. She says that four hundred people need a home before midwinter, and she asks for an answer at Hovi. Two of these letters are answered in evening 8.
 
@@ -88,8 +88,8 @@ That night [[person-vekka-gromgar|Vekka]] asks one or two of the players to help
 
 If they do not know yet, she tells them now: "There's something I should have put on the list of what we're carrying." If she told them earlier, she shows them the paper itself and says that she has now heard what it is worth.
 
-- **The deed** is to the Dnyrrak Cut, below [[manual-mph6l3k1-799a4|Lohva]]. The air shafts of the whole northern field are worked from it. Strugmar needs it, or everything else they have bought is useless.
-- **The seat.** Whoever holds the deed to a main shaft, and has worked in it, may sit at the Wardens' Table. Vekka worked in the Cut as an apprentice. The Table can make law only when a northern and a southern warden sit together, and no northern warden has sat for years. Strugmar could buy the deed and still have no seat, because nobody from Watar has ever worked a shift there.
+- **The deed** is to the Dnyrrak Cut, below [[manual-mph6l3k1-799a4|Lohva]]. Without it, everything else that Strugmar has bought in the north is useless.
+- **The seat.** Vekka holds the deed to a main shaft and has worked in it, so she may sit at the Wardens' Table. If she and a southern warden sit together, Ubrik can make law again. Strugmar could not use the seat, because nobody from Watar has ever worked a shift in the Cut.
 - **The pin.** With the deed is a three-sided iron pin as long as her forearm. It releases three stone doors, called drop-stones, that would shut off the deep galleries where the slick silver is. Nobody lived long enough to use it.
 
 She has not decided. "I could feed everyone in that shed with this. I've been sitting here trying to find the reason I'm not doing it." If the players ask what she wants, she says she wants to go home. She knows how it sounds.
@@ -103,10 +103,10 @@ She looks at them for a while, and does it that same day. She does not argue, an
 - The camp has a ship, once, to one harbor. Stigga holds the two crowns for the whole camp.
 - Vekka keeps the pin. The contract does not mention it, and Zadrik does not know that it exists. She will still lend it to anyone who goes to close the Cut.
 - Her household will not sail on that ship. It goes up to [[loc-gruvhak|Gruvhak]] with the players in evening 6 and stays there, because [[person-vendmar|Vendmar]] has work for people who know timber. Move its card to Gruvhak then.
-- The Wardens' Table cannot be restored in this campaign.
+- Unless she gets the deed back, the Wardens' Table cannot be restored.
 - Mark the deed as sold on the camp sheet.
 
-The players can still find out about the grain afterward, and prove it. A contract stands even if the buyer is a thief, but if the theft is proved in public, Ragna impounds every deed Zadrik bought at Hovi, this one included, and **Vekka gets it back.** The camp must then give back the two crowns and the ship.
+The players can still find out about the grain afterward, and prove it. A contract stands even if the buyer is a thief, but if the theft is proved in public, Ragna impounds every deed Zadrik bought at Hovi, this one included, and **Vekka gets it back.** The camp must then give back the two crowns and the ship. Mark the deed as hers again. If this happens before evening 6, her household stays with the camp and the Table can be restored. If it happens later, her household stays at Gruvhak, and she and Vendmar can agree to sit.
 
 ## The sacks
 <!-- scene id=bread-and-paper-the-sacks type=location place=manual-mph6lst7-r196z tag=core must-reach=false -->
@@ -121,7 +121,7 @@ The players have two days in Hovi, the 5th and the 6th. Let them go where they l
 
 If they do not follow it up, use any of these:
 
-- **Asla's bakehouse.** About 900 sacks have been emptied so far, and some of them have become coats. She has kept the rest since Zadrik told her that he would rather not say where the wheat came from. There are about 700, folded, in the loft over the cold ovens. She has never turned one inside out, and when a player does it, she sits down on the floor. She will testify to anything they like.
+- **Asla's bakehouse.** About 900 sacks have been emptied so far, and some of them have become coats. She has kept the rest since Zadrik told her that he would rather not say where the wheat came from. There are about 700, folded, in the loft over the cold ovens. She has never turned one inside out, and when a player does it, she turns the next one, and the one after that, and does not speak until she has done ten. She will testify to anything they like.
 - **The scraping.** Any sack held up to the light has a thin patch on one side, about two hands wide. Somebody went over it with a knife.
 - **Jekkra.** Fishers say that the Madero pilot bought drinks for everybody one night last winter and cried. A year ago, on 17 Greysky, she brought a Myornic ship called the *Grey Heron* to an anchorage off the mouth of the strait. It was so full that it steered like a barn. She watched sacks go across to a Strugmar ship until morning. She saw the sheaf on them.
 
@@ -256,7 +256,7 @@ If the players ask him kindly, he is relieved. If they shout, he shouts back. "F
 
 One of these is enough if Food is at 2 or more when the players talk to him. Otherwise it takes two.
 
-**If he sells,** his household sails for Gravo on the 7th. It is a friendly parting. He gives the players an iron hinge he made for them and tells them that it is a bad one, he was in a hurry. Move the card to Gravo. His household is safe there. If the theft has been proved, Zadrik cannot buy anything, and Orrik stays, and complains about the money he has lost.
+**If he sells,** his household sails for Gravo on the 7th. It is a friendly parting. He gives the players an iron hinge he made for them and tells them that it is a bad one, he was in a hurry. Move the card to Gravo. His household is safe there. If the theft was proved before the harbor, Zadrik cannot buy anything, and Orrik stays, and complains about the money he has lost.
 
 ## Every oven lit
 <!-- scene id=bread-and-paper-the-ovens type=social place=manual-mph6lst7-r196z tag=core must-reach=false -->

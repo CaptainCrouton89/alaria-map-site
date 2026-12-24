@@ -38,6 +38,7 @@ The fire is burning on its own with nothing hung over it. People have come in th
 Stigga reads these first. Leave a breath after each one. If a player wants to read some of them, she hands over the book.
 
 - The fourteen woodcutters of Bustorp. [[person-sigrak-nornak|Sigrak]] says them with her, from memory.
+- The other people of Bustorp who did not reach the ford. The Nornak household has been writing their names down since Goza, and they fill four pages. Stigga reads the seven guards. Then she says that the Nornaks will read the rest themselves, afterward, for anyone who wants to stay. If the Nornaks live somewhere else, they have sent the pages, and she reads them.
 - **Tykk Nornak.** She reads the whole line: "Gate guard, of Bustorp. With us one day." If the players know how he spent it, one of them may say so.
 - **[[person-vekka-gromgar|Vekka's]] father,** "Grømgar, warden of the Dnyrrak Cut." If Vekka is here, she reads that one.
 - The people killed for the bounty, if the players learned their names: Varrik Dolgar, Ulda Dolgar, Morgak Hestrun, Thurga Brennak, Eskil Vorrud, Drunna Feldrak, Jorvak Torgak, Runa Uldrak, Tovrik Rundgar, Bornak Strundak and Sorren Skardak. If the players promised Sweeper that these would be read again, this keeps the promise.

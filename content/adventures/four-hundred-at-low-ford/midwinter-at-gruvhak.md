@@ -31,7 +31,8 @@ The pack that took [[manual-mph6lkdy-1aurb|Bustorp]] has left the town. It is ab
 | **If it is not** | Hodrak still looks into every mouth. The camp will not agree to live here until this is settled. See the bargain |
 | **If the Table sits again** | Vekka is met at the gate as warden of the Cut. The bargain can be written down as law |
 | **If Vekka sold the deed** | Her household has lived here since Lowlight. They have aired the houses |
-| **If the players visited Rusala** | They may have copied the drawing of the Long Drift. Vendmar's grandfather boarded the drift up, few people remember it, and Vendmar has never known that a drawing of it exists |
+| **If Hodrak was tested in the yard in evening 6** | Everyone knows about his filling. Leave out the mirror. He still takes the low gate alone, because he thinks that nobody should have to stand next to him, and he says so if he is asked. On midwinter night the guards still step away from him, because a test in Lowlight says nothing about tonight. He asks for the nail again |
+| **If the players visited Rusala** | They may have copied the drawing of the Long Drift. Vendmar's grandfather boarded the drift up, and few people remember it. Vendmar has not seen the drawing, and it has not occurred to him that the drift is a way in |
 
 ### Opening
 <!-- scene id=midwinter-at-gruvhak type=location place=loc-gruvhak tag=core must-reach=false -->
@@ -39,7 +40,7 @@ The pack that took [[manual-mph6lkdy-1aurb|Bustorp]] has left the town. It is ab
 <!-- lead to=gruvhak-the-preparations type=clue via="cold air is coming through the boards behind the lower stables" -->
 
 ```read-aloud
-The street goes up the hill in the snow, with forty stone houses on each side. Every door is shut and there is no smoke. Somebody has swept all the steps. Miners are standing about by the wall with brooms in their hands, looking as if they had just happened to be there.
+The street goes up the hill in the snow, with forty stone houses on each side. Every door is shut and there is no smoke. Somebody has dug a path to every one of them. Miners are standing about by the wall with shovels in their hands, looking as if they had just happened to be there.
 ```
 
 **Choosing houses.** Vendmar hands [[person-stigga-rundgar|Stigga]] a ring of 200 keys, and tells her that he does not know which is which. Let every household choose, and ask each player to choose one house too. Give them one detail each to find inside: a height chart on a doorpost that stops at a child of nine; a table laid for five; a very good stove; a cat, which is not leaving.
@@ -94,7 +95,7 @@ Play the camp turn, the last of the campaign. If the players choose Scout, tell 
 <!-- scene id=gruvhak-the-vote type=social place=loc-gruvhak tag=core must-reach=false -->
 <!-- lead to=gruvhak-the-preparations type=temporal via="a guard comes in while the votes are being counted" -->
 
-Each household still travelling has one vote, and more than half carries it. If Vekka's household has been living here since Lowlight, it does not vote, because it has already answered. The players may speak to each leader first.
+Each household still travelling has one vote, and more than half carries it. A household that was living here before the camp arrived does not vote, because it has already answered. The players may speak to each leader first.
 
 | Leader | Leans | What moves them |
 |---|---|---|

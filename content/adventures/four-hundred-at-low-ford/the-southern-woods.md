@@ -15,8 +15,8 @@ Bread and ships are at [[manual-mph6lst7-r196z|Hovi]], on the far side of the hi
 | **Present** | Everyone still travelling, and Sweeper |
 | **If two households stayed at Goza** | Their leaders are not here. Give their lines to someone else |
 | **If the sick are not riding** | Dorrim Rundgar has a handcart to himself. Use it wherever this chapter says "the sick-cart" |
-| **If the killings are already known** | Sweeper's graves give the last six victims their names |
-| **If they are not** | The graves are how the players find out. See "If this is the first they have heard" |
+| **Sweeper's graves** | They give the last six victims their names |
+| **If the bounty is still running** | The players can end it from here by letter. See "If the bounty is still running" |
 | **If the Cleared Mile has not been offered** | It comes by letter at Hovi in evening 8. Nothing here needs it |
 
 Stigga reads out the number of names before the camp leaves the last field. Behind her someone is telling the smallest children that there is no such thing as a ghoul, and Ketta is telling them that there is.
@@ -171,9 +171,7 @@ When it is over Sweeper is standing at the end of the row, very straight, as a s
 
 Let that go as it goes. Sweeper may spell it. She may say that it was only ever what she did, and it isn't a name, and Stigga may say that Smith was once the same. If a player speaks, let their words decide it.
 
-### If this is the first they have heard
-
-If the players do not yet know why these people died, the graves show them. Each body was cut in the same place, inside the arm. Sweeper has seen the woman carry the pieces to Goza, and has seen her come back with money. Stigga's dates do the rest.
+### If the bounty is still running
 
 The players can send word. Two of Sigrak's guards can be in Goza in two days with a letter and a copy of Stigga's page, and they catch up with the camp at Hovi. [[person-nekwen-tavoryx|Nekwen]] opens the barrels himself, and Tibbex hands him the book.
 

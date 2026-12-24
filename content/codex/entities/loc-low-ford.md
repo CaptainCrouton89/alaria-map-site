@@ -10,9 +10,9 @@ relations:
 review:
   aiWritten: true
 ---
-Low Ford is a refugee camp on the river road in the west of Ubrik, just inside the border with Bestacia. About 350 Uline dwarves live here on the east bank, beside a crossing shallow enough for loaded carts. They came down the road past [[manual-mph6lkdy-1aurb|Bustorp]], 21 miles to the northeast, which had no room for them. The gate at [[goza|Goza]], 13 miles to the west, does not let Ubrik dwarves through. The first carts stopped at the ford in Highsun and have been here ever since.
+Low Ford is a refugee camp on the river road in the west of Ubrik, just inside the border with Bestacia. About 350 Uline dwarves live here on the east bank, beside a crossing shallow enough for loaded carts. They came down the road past [[manual-mph6lkdy-1aurb|Bustorp]], 21 miles to the northeast, which could not feed them. The gate at [[goza|Goza]], 13 miles to the west, does not let Ubrik dwarves through. The first carts stopped at the ford in Highsun and have been here ever since.
 
-The camp is seven households of about fifty people, each with its own fire and its own trade. The Skardak household has strung a chain across the river as a handrail, and the Torgak household shoes horses for farmers from the other side. There are mushroom beds under the bank and a school in a covered wagon. [[person-stigga-rundgar|Stigga Rundgar]], who used to be a town clerk, speaks for everyone and keeps the roll.
+The camp is seven households of about fifty people, each with its own fire and its own trade. The Skardak household has strung a chain across the river as a handrail, and the Torgak household shoes horses for farmers from the other side. There are mushroom beds under the bank and a school in a covered wagon. [[person-stigga-rundgar|Stigga Rundgar]], who used to keep the registers of the survey hall at [[manual-mph6leog-0m8mw|Rusala]], speaks for everyone and keeps the roll.
 
 [[529|Erasnus]] sends a cart of flour when it can. The last one came in Goldreap. Now the nights have started to freeze, and the camp argues every evening about whether to go on asking Bestacia together or to let each household make its own bargain.
 

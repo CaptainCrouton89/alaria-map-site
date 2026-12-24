@@ -14,13 +14,13 @@ Play this chapter if most of the camp chose [[loc-the-cleared-mile|the Cleared M
 
 Two votes decide it. The camp votes on whether to accept. Seven delegates of Bestacia's chartered houses vote on whether to give. Both happen on midwinter day, and the second is not finished when the alarm sounds.
 
-The danger is ninety [[creature-silvertongue|silvertongues]]. They left [[manual-mph6lkdy-1aurb|Bustorp]] in the first days of Deepcold and are coming down the river road. They reach the Mile on the night of the 13th.
+The danger is ninety [[creature-silvertongue|silvertongues]]. They left [[manual-mph6lkdy-1aurb|Bustorp]] in the first days of Deepcold and are coming down the river road. They stop at every empty farm and search it, so they are slow. They reach the Mile on the night of the 13th.
 
 People who matter here:
 
 - **[[person-nekwen-tavoryx|Nekwen Tavoryx]]** still keeps the gate, and his order still stands. "I've stopped reading it out. People know it. I know it."
 - **Quillex Veltheryx**, timber owner and delegate, speaks for those who are against. He lost two sawyers to the woods and thinks this will end in more funerals. He is honest, and he listens. "Everyone tells me they're good people. I'm sure they are. So were the charcoal burners."
-- **Wilpi Copperborne** and **Ovelyx Inkborne**, of the committees on roads and on health, are delegates too. She has a new sum. He has a nail on a string around his neck.
+- **Wilpi Copperborne** and **Ovelyx Inkborne**, of the committees on roads and on health, are delegates too. She has a new sum. If Petra accepted the nail test, he has a nail on a string around his neck. If not, he is still frightened, and wants to be shown something.
 - **Sweeper**, the ghoul who buried the dead, looks after this stretch of road now. Nobody asked her to.
 
 ## Evening 9: Nine huts and a well
@@ -163,7 +163,7 @@ Between the two evenings the camp digs, builds and thatches. Ask each player wha
 By dusk it stands at three for and three against. The last vote is Quillex's. He has spoken against it all afternoon, and he has not cast it. He will not say yes to a sad story. These help:
 
 - **A sum.** What Goza loses each year because the road is not safe. Wilpi has the figures and is hoping to be asked for them.
-- **The nail,** if anyone still says the word "plague." Ovelyx lifts his own off its string.
+- **The nail,** if anyone still says the word "plague." Ovelyx lifts his own off its string, if he has one.
 - **The truth,** told by the players before somebody else tells it, whether it is about the killings or about who is sweeping the road.
 - **His sawyers.** Sweeper knows where they are. She buried them as well, and kept a button. Nobody has ever been able to tell him.
 

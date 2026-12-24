@@ -17,7 +17,7 @@ Two letters arrive at [[manual-mph6lst7-r196z|Hovi]], and the camp has five offe
 | **If silence was traded for the grain** | Zadrik is at his table as usual. The fishers will not lend boats to the one camp that eats |
 | **If the grain was stolen** | The camp has been moved to the boat sheds by the river. Zadrik offers it nothing, and his guards watch the quay |
 | **If the theft was missed** | The sacks, the book and Jekkra are all still here. The players can prove it tonight, with the scenes in [evening 5](/adventures/four-hundred-at-low-ford/bread-and-paper) |
-| **If the Cut's deed was sold** | A Strugmar ship is waiting to carry the whole camp, once, to one harbor. Vekka's card is at Gruvhak |
+| **If the Cut's deed was sold, and Vekka has not got it back** | A Strugmar ship is waiting to carry the whole camp, once, to one harbor. Vekka's card is at Gruvhak |
 
 ## What is going on
 
@@ -40,7 +40,7 @@ The pack at Bustorp has eaten what was there. In the next few days it will move,
 <!-- lead to=where-to-a-ship type=clue via="Zephryx came in on a ship that nobody at Hovi has hired" reveals=person-zephryx-sandelyx -->
 
 ```read-aloud
-A ship comes in under one sail, with ice on her ropes. Before she has tied up, a gnome in a very large coat jumps the gap to the quay, slips, and sits down hard. She holds two letters over her head to keep them out of the slush. "Nobody move," she says. "Which of you is the speaker?"
+A ship comes in under one sail, with ice on her ropes. Before she has tied up, a gnome in a very large coat jumps the gap to the quay, slips, and sits down hard. She holds two letters over her head to keep them out of the slush. "Nobody move," she says. "Where's Stigga?"
 ```
 
 Stigga wrote to every harbor she could think of on the camp's first night at Hovi, and two have answered. Zephryx fetched the Adnar letter herself. The one from Taluskylä had got as far as [[lepti|Lepti]] on a ship carrying chain.
@@ -129,7 +129,7 @@ There are four ways to get a ship. The last one is always there.
 
 | Ship | When | Price |
 |---|---|---|
-| **Strugmar's**, a large clean cargo ship | The Cut's deed was sold. Otherwise only if Zadrik is still trading with the camp | If the Cut's deed was sold, the ship is already paid for. If not, he wants every other deed in the camp, and gives no money. Orrik knows exactly what his is worth |
+| **Strugmar's**, a large clean cargo ship | The Cut's deed was sold and has not come back. Otherwise only if Zadrik is still trading with the camp | If the Cut's deed was sold, the ship is already paid for. If not, he wants every other deed in the camp, and gives no money. Orrik knows exactly what his is worth |
 | **The Madero's**, the *Fair Measure*, which brought Zephryx | Always, if somebody asks her who is paying for it | The camp lets her put its name on her case against the strait fee |
 | **The fishers' boats**, fourteen of them | The theft was proved in front of the harbor | Nothing. On the night before they sail, each boat's family insists on giving its passengers supper |
 | **An old ore ship**, the *Sideboard*, which Ragna has been trying to get rid of | Always | She leaks. Someone has to mend her in two days and someone has to pump all the way. If the camp has nothing to mend her with, Health drops by 1 |
@@ -180,7 +180,7 @@ If the theft was proved at Hovi or the players have Zadrik's book, a fast boat f
 - **Do not anchor.** The fee is charged on ships at anchor. The tide runs through the narrows for four hours, and a ship that keeps moving owes nothing. Zephryx knows this, Jekkra will have told anyone at Hovi who asked her about the strait, and a player can work it out by asking what the fee is *for*. Sailing past three patrol ships in the dark without stopping is hard. Doing it in daylight with Zephryx reading the charter through a speaking trumpet is harder, and people will talk about it for years.
 - **Offer him the nail test.** His sailors will not board a ship full of Ubrik dwarves until they are sure. Show them how to be sure, and they want to know whether they can keep the nail. He lets the ship go in return for the knowledge.
 - **Talk about Krsov.** The town's one large ship was seized at [[lepti|Lepti]] in the quarrel over the fee, with her crew. Zephryx stopped at Lepti for the letter and talked to them. She, or anyone who asked her about it, can say that the crew are well and have been feeding the animals on the quay. That is worth more to his sailors than the fee is, and he knows it.
-- **Pay.** An obol is a day's wages, and the camp does not have four hundred of them. He will take something as a pledge, such as the forge. If the Cut's deed was sold, Stigga can pay him out of the two crowns. Either way she asks for a receipt before anyone else thinks of it. It says that he has charged a fee on people as cargo, and Zephryx needs exactly that for her case.
+- **Pay.** An obol is a day's wages, and the camp does not have four hundred of them. He will take something as a pledge, such as the forge. If the camp still has the two crowns from the Cut's deed, Stigga can pay him out of them. Either way she asks for a receipt before anyone else thinks of it. It says that he has charged a fee on people as cargo, and Zephryx needs exactly that for her case.
 - **Hide the book, or read it to him.** He can be fooled by the wrong book, and Stigga owns several. Or a player can read him the page out loud on his own deck, where his sailors can hear. He would rather not know, and he would much rather that they did not.
 
 **What it costs**

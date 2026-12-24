@@ -21,7 +21,7 @@ Four people matter here:
 - **Corra Lathen** is forewoman of the dockers. Her brother drove wagons on the Ubrik road and did not come back. She is decent, tired and frightened. "I'm not a cruel woman. I've got four children asleep a street from that hall."
 - **Hestan Pennel**, eighteen, is a docker on Corra's crew and curious about everything. "What's in this one, then?"
 
-The hidden danger is already on the ship. At [[manual-mph6lst7-r196z|Hovi]], one of [[person-zadrik-gradmar|Zadrik's]] men put a small crate in among the ballast, right up in the bow, marked as ore samples for the Strugmar office at Luditz. It holds one sealed flask of [[event-the-slick-silver|slick silver]], which he bought from a scavenger who had taken it off a burned silvertongue. This happens whichever ship the camp takes. If the camp came in the fishers' boats, the crate is on the largest one. It should have been dropped at Luditz on the way up the inlet, but nobody had told the ship's master, and he passed the town in the dark. Zadrik does not know about it. He keeps honest books, and this is not in them.
+The hidden danger is already on the ship. At [[manual-mph6lst7-r196z|Hovi]], one of [[person-zadrik-gradmar|Zadrik's]] men put a small crate in among the ballast, right up in the bow, marked as ore samples for the Strugmar office at Luditz. It holds one sealed flask of [[event-the-slick-silver|slick silver]], which he bought from a scavenger who had taken it off a burned silvertongue. This happens whichever ship the camp takes. If the camp came in the fishers' boats, the crate is on the largest one. Nobody told the ship's master, so it was never put off at Luditz, and Zadrik does not know about it.
 
 ## Evening 9: Security
 
@@ -92,7 +92,7 @@ She has said nothing, because Strugmar's friends decide which pilots work. She c
 
 Her statement needs a marked sack to go with it. If the players have none, she has a piece of one. She cut it from a sack that split that night, to patch her bag, and the sheaf is still on it.
 
-**Two false trails.** People in Adnar will tell the players about other grain. A Watari merchant named Drovek Halmar is storing grain at Šafov until the price goes up. That is lawful, he bought it himself, and none of it is the missing cargo. The largest bakery at Bazlamac puts sawdust in the loaves it sells for refugees. That is a crime and explains the stomach cramps, but it is a separate one. A party that wants to do something about either can tell Merrin Wendling, who writes it down and underlines it.
+**Two false trails.** People may also mention grain stored at Šafov and sawdust in the bread from Bazlamac. Neither has anything to do with the missing cargo.
 
 ### The bargain
 <!-- scene id=adnar-the-bargain type=event place=manual-mphr471a-m34fc tag=core must-reach=false -->
@@ -130,7 +130,7 @@ Supper is in Hall Nine. The camp chalks out its own squares, and the children of
 | **Date** | 13 Deepcold, midwinter. The feast is called the Hearthhold, and every house puts a lamp in each window |
 | **Place** | Adnar: Hall Nine, the quay and the square |
 | **Present** | Everyone from evening 9. Merrin has gone back to Erdene unless the players asked her to stay |
-| **If the crate was found early** | Hestan is safe. A docker saw it carried ashore, and the rumor starts anyway. Leave out the scene called The crate |
+| **If the crate was found early** | Hestan is safe. Leave out the scene called The crate. If the flask came ashore, a docker saw it carried off the ship. If it went overboard, one of the sailors has told the story in the town. The rumor brings the crowd either way |
 | **If Bekkar is alive** | He will offer his mouth to the crowd before anyone asks |
 | **If the nail test is law at Gruvhak** | The written order from [[person-vendmar|Vendmar]], or from the Table if it sits, can be read out. It helps with the older dwarves and with Corra |
 | **If Aldina serves the camp** | Keep her out of sight. A fire mage at a grain hall is the worst thing the crowd could see |
@@ -201,6 +201,7 @@ Run it as three steps. At each one, ask the players what they do, and let a good
 
 - The flask, held by someone steady, with a cloth ready and everyone three paces back. Draw the nail across the silver and let them watch it close. Then cover it.
 - A filling. If Bekkar is alive, he volunteers: "Finally, somebody wants to look at them." If he is not, one of the older people in the hall comes forward, or a player does.
+- If the flask is gone, scratch the filling and then have the person put out their tongue. The dwarves in the crowd have seen silvertongues, and they know that the whole tongue turns silver. Ask one of them to say so aloud. This is slower, and Corra will want a second person tested before she believes it.
 
 **3. Someone from the town goes next.** This is what turns it. As long as only refugees are tested, it is something done to refugees.
 
@@ -231,7 +232,7 @@ Settle these before you stop:
 - **The test.** Mirwen writes it into the harbor rules in one line: *Anyone may ask for the nail test. Whoever asks takes it first.* Erasnus has no law on the subject yet. This is the first.
 - **The gates.** Nobody in Adnar can now say that a sick dwarf might be hiding it. Zephryx, if she is here, is already writing to four governments.
 - **The vote.** If it failed at noon, any leader may change their mind. If a household wants a village and not a port, Mirwen mentions that dwarves from these halls have been living in empty houses at Yenice, up on the hill road, and that somebody honest ought to go and look at how that is being run.
-- **The flask.** Someone has to decide what becomes of it. It can stay in an iron box in the contract-hall, as evidence. It can be sunk in the deepest part of the inlet. Embrik would like to be asked.
+- **The flask,** if they still have it. Someone has to decide what becomes of it. It can stay in an iron box in the contract-hall, as evidence. It can be sunk in the deepest part of the inlet. Embrik would like to be asked.
 - **Taluskylä's people.** Hall Four and the camp now share a wall. If the players ever told them about the swept doorsteps, an old man from Hall Four gives them a key and asks them to look in if they are passing.
 
 If anyone asks where the pack is, nobody in Adnar knows yet. It went to [[loc-gruvhak|Gruvhak]] that week, and Vendmar's people held the shaft-head. A ship brings the news after Newlight.
@@ -263,4 +264,4 @@ Zephryx brings this in [evening 8](/adventures/four-hundred-at-low-ford/where-to
 <!-- author-notes -->
 Provisional: Corra Lathen and Hestan Pennel (halfling sheet, English forms), the twelve halls, about 300 Taluskylä people in Hall Four, the tally sticks, where the flask in the crate came from, Merrin asking for the deeds back with her invoice, and the pack going to Gruvhak in this ending. That last point follows the ending on the quay at Hovi. Jekkra, the *Grey Heron*, the mark on the sacks and the price of the cargo are from the Hovi chapter.
 
-Letter dates: one ship carries both letters. It leaves Taluskylä on 17 Lowlight, reaches Adnar five days later, leaves on the 23rd and is at Hovi on 1 Deepcold. A quarter has 25 days.
+Letter dates: the letter from Taluskylä leaves on 17 Lowlight on a ship carrying chain, and waits at Lepti. Zephryx leaves Adnar with the other letter on the 23rd, picks up the first one at Lepti, and is at Hovi on 1 Deepcold. A quarter has 25 days.

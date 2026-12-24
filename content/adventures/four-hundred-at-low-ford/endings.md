@@ -11,7 +11,7 @@ Use the camp sheet and the places where the eight cards lie. Under each heading 
 
 **Together in one place.** Six or more cards lie together. Stigga has what she wanted, and does not know what to do with her evenings. She and Orrik have found something new to argue about, and the children have added it to the play.
 
-**In two or three places.** Letters go back and forth with every cart and ship. Stigga keeps one roll for all of them and sends each household a fair copy at Newlight. When a family in one place has a bad winter, the others hear of it within the month and send something.
+**In a few places.** Three to five cards lie together, and the rest are elsewhere. Letters go back and forth with every cart and ship. Stigga keeps one roll for all of them and sends each household a fair copy at Newlight. When a family in one place has a bad winter, the others hear of it within the month and send something.
 
 **Mostly scattered.** No more than two cards lie together. Four hundred people have become bakers, dockers, smiths and guards in a dozen towns. Most of them have a roof. They miss one another more than they expected to. Stigga has an address for every one of them, and writes.
 
@@ -51,9 +51,9 @@ They are home, or near it. There were three hundred people in houses built for 1
 
 ### Strugmar's ships
 
-The passage is quick and the money is real. The households live in different ports in [[884|Watar]], where they work hard and are paid on time. Orrik's household is at [[886|Gravo]], where the shipyards always need iron, and he does well. Within a year he is lending money to bring the others together for the holidays, and he has stopped saying that they were being sentimental.
+The passage is quick and the work is real. The households live in different ports in [[884|Watar]], where they work hard and are paid on time. Orrik's household is at [[886|Gravo]], where the shipyards always need iron, and he does well. Within a year he is lending money to bring the others together for the holidays, and he has stopped saying that they were being sentimental.
 
-- **If the theft was proved,** the deeds come back in a sealed packet with no letter. The households hold their own mines again, although nobody can live in them yet.
+- **If the theft was proved,** they paid nothing. The households still hold their own mines, although nobody can live in them yet.
 - **If it was not,** Strugmar has the deeds, and the camp has nothing left that it could sell.
 
 ## Ubrik
@@ -69,7 +69,7 @@ The passage is quick and the money is real. The households live in different por
 **The Cut is closed.** The packs still have the silver in their flasks, and when that is gone they can make no more of their kind. There are thousands of them left, and they are as dangerous as ever. But new ones become rarer every season, and people who keep count begin to notice.
 
 - **If the ninth stone was dropped,** the upper galleries can be worked again one day. Vekka intends to be there.
-- **If the third was dropped,** the field is shut for generations. The lamp-keepers of Apola have moved their last lamp a mile farther north.
+- **If the third was dropped,** the field is shut for generations. If the people of Apola stayed, they have moved their last lamp a mile farther north.
 
 **The Cut is open.** Bustorp is not the last town. The packs go on filling their flasks and moving toward wherever people are. The pin is still in Vekka's keeping, or the camp knows where it was lost, and somebody could try again.
 
@@ -79,7 +79,7 @@ In neither case is there a cure. People ask Embrik about it, and he tells them t
 
 **Law in one country.** Wherever it is law, the killings stop and the gate has no excuse. Travelers carry the news, and some of them carry a nail.
 
-**Used in several.** Three or more of these have taken it up: Gruvhak, the gate at Goza, Taluskylä, Adnar and Hovi. The rumor that a dwarf can hide the plague for weeks begins to die out. Refugees are still poor, and many towns still do not want them. They have to find some other reason to give.
+**Used in several.** Two or more of these have taken it up: Gruvhak, the gate at Goza, Taluskylä, Adnar and Hovi. The rumor that a dwarf can hide the plague for weeks begins to die out. Refugees are still poor, and many towns still do not want them. They have to find some other reason to give.
 
 **Known only to the camp.** Four hundred people know it, and they talk. It will take years. In the meantime it saves people one at a time, whenever somebody from the camp happens to be standing nearby.
 
@@ -95,7 +95,7 @@ In neither case is there a cure. People ask Embrik about it, and he tells them t
 
 **Paid for, or returned.** Drazvik Strugmar settles the invoice without a word of apology. No court ever rules on the contract, and [[person-merrin-wendling|Merrin Wendling]] sleeps well.
 
-**Eaten at Hovi.** The harbor had bread for about fifty days. If the theft was proved, Strugmar owes Adnar the price as well. If it was not, Adnar is still waiting and does not know who ate it.
+**Eaten at Hovi.** The harbor had bread for about fifty days, and Strugmar owes Adnar the price as well.
 
 **Still in the warehouse.** Zadrik goes on buying mines with it, one loaf at a time. The Alliance court still has the case, and the court still has no date for it.
 
@@ -109,7 +109,7 @@ Use only the ones your players will ask about.
 - **Sweeper** is still hungry. If the names were read again at Newlight, a birch broom is found the next morning, leaning on the camp's gate or left on the last doorstep in Goza. It is a good one, and nearly new.
 - **[[person-zephryx-sandelyx|Zephryx Sandelyx]]** has finally found a case that matters, and there are four hundred people in it. She has learned most of their names. The Madero have received her resignation, with footnotes.
 - **[[person-zadrik-gradmar|Zadrik Gradmar]]** keeps honest books. If they were used against him, he corrected two figures in the evidence before he signed it.
-- **Hodrak**, if he is alive, sat on Embrik's stool and opened his mouth once the nail test reached Gruvhak. If it did not, he still turns his face away when he laughs.
+- **Hodrak**, if he is alive, takes the nail test in front of the other guards on the first of every month, if it is law at Gruvhak. If it is not, he still puts his hand over his mouth when he yawns.
 - **[[person-lucerin-santori|Lucerin Santori]]** has asked for her company to be brought home, in writing, for the ninth time. If the camp came to Taluskylä, her soldiers are not in such a hurry any more.
 - **[[person-mirwen-tollen|Mirwen Tollen]]** works with the shutters open, if the players met her. If not, she has three thousand people to feed and is still doing the sum.
 - **[[person-oxwen-amberyskos|Oxwen Amberyskos]]** has cleared out a drawer, or has bought a lock for it.

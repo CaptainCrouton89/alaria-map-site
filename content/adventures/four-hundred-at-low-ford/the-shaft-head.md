@@ -15,8 +15,9 @@ The players take Vekka up to Gruvhak, where the guards kill anyone with silver i
 | **Present** | The players, [[person-vekka-gromgar|Vekka]], [[person-brannek-skardak|Brannek]], [[person-gruda-kolvar|Gruda]], and two of the older children: Sunna, 13, and Halvar, 12. The rest of the camp stays at Hovi |
 | **What they should have** | The nail test, which Embrik showed them on the first night. Brannek has a pocketful of nails in any case |
 | **If Embrik was asked about Gruvhak** | They know that Hodrak killed one of his patients. He may also have told them something about Hodrak. See below |
-| **If Vekka sold the deed** | Her whole household walks up with the players and stays. The Table cannot be restored, and everything else in this chapter still works |
+| **If Vekka sold the deed and has not got it back** | Her whole household walks up with the players and stays. The Table cannot be restored, and everything else in this chapter still works |
 | **If Skardak or Nornak left the camp earlier** | They are here. Brannek's people are timbering a gallery. [[person-sigrak-nornak|Sigrak]]'s people are on the gate, and he hates the work |
+| **If Skardak stayed behind at Goza or in a shelter, or Kolvar is not with the camp** | Dorga Skardak, who came on with the camp, takes Brannek's part. Sunna and Halvar came on too, because each has an aunt in another household, and the aunts have come up with them |
 
 ## What is going on
 
@@ -175,7 +176,7 @@ If Vekka has the deed, she and Vendmar can be Ubrik's lawful government by suppe
 
 Vekka has no chair, because there has not been a northern one here for years. Brannek has made one out of a cart tail during the discussion.
 
-If the Table sits, ask the players to help write the law down. They get to choose the words. Vendmar signs it, and so does she. Their copy then carries both signatures, and it is the law of Ubrik and not only the rule of one mine.
+If the Table sits, ask the players to help write the law down. They get to choose the words. Vendmar signs it, and so does she. Their copy then carries both signatures, and it is the law of Ubrik and not only the rule of one mine. Vendmar also signs a sheet that lets Vekka act for the Table wherever the camp goes. Note it on the camp sheet, because Taluskylä will ask for it.
 
 ### What he offers the camp
 
@@ -207,7 +208,7 @@ Supper is in the washhouse, because it is the only room that is big enough and w
 - **Brannek** has drawn a new gate on the back of a shift list. It is really two gates, with a yard between them. "You let them through the first," he says, "and they're very pleased with themselves."
 - **Vekka** is looking at the pin. If she has not told Vendmar about it, she does now. He puts down his cup. "Three stones," he says. "He used to say that somebody ought to test them."
 
-The last road leads north. If the players mean to close the Cut, they can start from here on the 14th, after two days' rest. Otherwise they walk back down to Hovi, leaving on the 13th and arriving on the evening of the 14th. A group that goes north by sea sails from there on the 15th. Gruda and the children go back in either case with Vendmar's ore carts.
+The last road leads north. If the players mean to close the Cut, they can start from here on the 14th, after two days' rest. Otherwise they ride down to Hovi on Vendmar's ore carts on the 13th, and arrive after dark. A group that goes north by sea sails from there on the 14th. Gruda and the children go back on the same carts in either case.
 
 Play the camp turn for the camp at Hovi. Let one of the players be [[person-stigga-rundgar|Stigga]] for a minute, and read out what has happened there while they were gone. If the players choose Scout, tell them what the pin does and where it goes.
 
@@ -215,5 +216,5 @@ Play the camp turn for the camp at Hovi. Let one of the players be [[person-stig
 
 <!-- author-notes -->
 Made up here and provisional: Yrsa, Ulla Dulmar, Toren Dulmar, Eydis Varnak, Sunna and Halvar, the shift with three questions, the signed copy of the law.
-Eydis Varnak is the patient whom Embrik mentions in the first evening and on his card.
+Eydis Varnak is the patient whom Embrik mentions on his card.
 Closing the Cut starts on 14 Lowlight, and its land route starts at Gruvhak.

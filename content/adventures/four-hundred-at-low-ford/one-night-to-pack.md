@@ -172,7 +172,7 @@ The camp has been here since Highsun, and it owns more than it can move. Countin
 
 Stigga asks the players to choose. She has a reason. "Whoever decides this, somebody will be angry with them all winter. We have to live with each other. You don't."
 
-The players may hear each leader out, ask the camp to vote, or simply decide. Any of these is fine. The leaders whose loads stay behind do not leave over it. Grenna pats the beds as if they were a horse. Orrik takes the hammers and says that he will carry them himself.
+The players may hear each leader out, ask the camp to vote, or simply decide. The leaders whose loads stay behind do not leave over it. Grenna pats the beds as if they were a horse. Orrik takes the hammers and says that he will carry them himself.
 
 **If the players find room for a fourth load, let it work.** The children can each carry a book or a slate. Brannek's timber floats, and the river runs to Goza, so it can go down on a rope with people walking it along the bank. It takes time, though. When you come to the ford, play the third stretch twice.
 
@@ -189,7 +189,7 @@ Play this while the camp is loading. Tykk is helping to carry things. He has wor
 He has been thinking about what to do with his day. He asks what they would do. **The choice is his.** The players can argue, help or keep him company. If they say nothing, he chooses to hold the ford.
 
 - **Hold the ford.** He has noticed something. The silvertongues that caught him let go once he had swallowed it, and the others walked straight past him. He thinks that they will do it again. He could take a lamp and a horn up the track into the northern hills and make a lot of noise. "They'd follow it. For a bit, anyway. And I'm quite loud." The camp gains a great deal of time. He does not come back.
-- **Travel with the camp.** He crosses with everyone else and rides on a cart all the next day, wherever the children are not. In the late afternoon the camp reaches some empty charcoal-burners' huts, and he asks to stop there.
+- **Travel with the camp.** He crosses with everyone else and rides on a cart all the next day, wherever the children are not. In the late afternoon the camp reaches some empty charcoal-burners' huts, and he asks to stop there. Embrik has the medicine ready before sunset, and there is a fire afterward.
 - **Be killed kindly.** Embrik has medicine that will put him to sleep. Sigrak sits with him, and so may the players. It can be done tonight or at the huts tomorrow, and there is a fire afterward.
 - **Walk away.** He goes up the north road by himself so that nobody has to do anything. Let someone point out that his body will get up again and hunt. If nobody goes with him and nothing is arranged, that is what happens.
 
@@ -198,7 +198,7 @@ He would like three things first, and the players can manage all of them. He wan
 ```gm
 **Before you play this,** check that the table is happy with it. If not, Tykk takes the lamp and the horn, thanks everyone and goes. That version needs two minutes.
 
-**Mark his end on the camp sheet.** It was a hard one if he was killed against his will, or left to walk off alone. Evening 2 asks. If he walked off and nothing was arranged, his body can be in the pack at midwinter, and Sigrak will know it.
+**Mark his end on the camp sheet.** It was a hard one if he was killed against his will, or left to walk off alone. Evening 2 asks. If he held the ford, or walked off with nothing arranged, his body can be in the pack at midwinter, and Sigrak will know it.
 
 Whatever he chooses, his name is read at [Newlight](/adventures/four-hundred-at-low-ford/newlight).
 ```

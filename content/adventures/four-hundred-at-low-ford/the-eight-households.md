@@ -49,7 +49,7 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 
 ```gm
 - **Her secret:** she carries the deed to the Dnyrrak Cut in an oilcloth, with the iron pin that drops its stone doors. She tells the players in the first quiet moment after Trust has reached 3, and by the end of evening 5 in any case. She says it as a practical matter: "There's something I should have put on the list of what we're carrying."
-- **If Trust reaches 0 and they leave:** they start back toward the north, and stop at Urola because the road is closed. The players can reach them there in evening 7. Vekka lends them the pin.
+- **If Trust reaches 0 before the end of evening 6:** Vekka stays, because she has business at Hovi, and then at Gruvhak. Choose another household. **After evening 6:** they start back toward the north, and stop at Urola because the road is closed. The players can reach them there in evening 7. Vekka lends them the pin.
 - **Her father:** after the first evening she knows that his body is still walking. She does not talk about it unless someone else does.
 ```
 
@@ -71,7 +71,7 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 
 ```gm
 - **His secret:** he has promised to sell his family's gallery at Bjerno to Strugmar's agent at Hovi, and has had a small payment. His children have new boots, and a player who asks about them gets a short answer. He is not a traitor, and he has harmed nobody. His deed has no seat at the Wardens' Table.
-- **If Trust reaches 0 and they leave:** they go ahead to Hovi. The players meet them there in evening 5 and can win them back.
+- **If Trust reaches 0 and they leave:** they go ahead to Hovi. The players meet them there in evening 5 and can win them back. After evening 5 they stay at Hovi, where there is work for smiths.
 - **Also of this household:** Jorvak Torgak, Orrik's cousin, left the camp in Highsun.
 ```
 
@@ -164,7 +164,7 @@ His brother **Bekkar** has two silver fillings, a large laugh and a supply of te
 
 ```gm
 - **Their help** is a clue. Tell the players something true about the evening's problem that a child could have seen by being small, bored and nearby.
-- **If Trust reaches 0 and they leave:** Gruda takes the children to whichever household has treated them best, and both cards go together. The other household chooses the place.
+- **If Trust reaches 0 and they leave:** Gruda takes the children to whichever household has treated them best, and both cards go together. The other household chooses the place. It cannot be Rundgar, or Grømgar before the end of evening 6.
 - **At Taluskylä** the four attuned children are on the list of people to be sent away.
 ```
 
@@ -176,7 +176,7 @@ Put this card down in the second scene of evening 1.
 >
 > - **Leader:** Sigrak, 41
 > - **They were:** the gate guards of Bustorp and their families, and the neighbors who got out with them
-> - **They want:** to make up for shutting the gate
+> - **They want:** to be of use to somebody
 > - **Once, they can help:** they hold a line for one fight
 > - **They will not forgive:** being told to give up their weapons
 
@@ -187,7 +187,7 @@ Put this card down in the second scene of evening 1.
 - "Where do you want us?"
 
 ```gm
-- **What he has not said:** he shut Bustorp's gate with fourteen woodcutters outside. He tells the players if they ask him directly what happened, and he expects to be hated for it. He knows all fourteen names.
+- **What he has not said:** he shut Bustorp's gate with fourteen woodcutters outside, and he wants to make up for it. He tells the players if they ask him directly what happened, and he expects to be hated for it. He knows all fourteen names.
 - **If Trust reaches 0 and they leave:** they go to Gruvhak to stand guard at the shaft-head. The players find them there in evening 6.
 ```
 

@@ -234,7 +234,7 @@ The answer is the two books. Tibbex writes dates and Stigga writes names, they h
 
 ### The offer
 
-However the day went, Amberyskos ends it with a proposal. **Bestacia will offer the camp [[loc-the-cleared-mile|the Cleared Mile]]:** a mile of open ground on the river road, five miles east of Goza, with a well and nine huts. (If the camp has been sleeping there, Grenna already has opinions about the well.) In return the camp guards the road against ghouls. If the killings are not public, silence about them is part of the price.
+However the day went, Amberyskos ends it with a proposal. **Bestacia will offer the camp [[loc-the-cleared-mile|the Cleared Mile]]:** a mile of open ground on the river road, five miles east of Goza, with a well and nine huts. (If the camp has been sleeping there, Grenna already has opinions about the well.) In return the camp guards the road against ghouls. If the players have raised the killings and agreed to keep quiet, silence is part of the price. If they have not raised them, Amberyskos says only that the council would prefer not to be asked about the pay-house, and will not explain.
 
 The First Speaker cannot give away land. The council can, and it votes on such things once a year, at midwinter. "Seven of them will have to come and look at it, and they will all bring aunts." Until then the camp may leave **two households** at Goza, no more, and must feed the rest itself.
 
@@ -253,10 +253,11 @@ Then there is supper. Start it with [[person-gruda-kolvar|Gruda's]] children. Th
 - If **Bekkar** is home, he is wrapped in three blankets with no voice left, and people are telling *him* jokes. He holds up fingers to mark them out of ten.
 - If he is dead, Embrik has his buckets. After a while he starts on the one about the ore, gets it wrong, and the people around him put it right between them, a line each.
 - **Nekwen** crosses out 1,140 in his notebook and asks Stigga how she rules her columns. He would like to keep names from now on.
+- **Zephryx** is packing. Her crates have been released, and she has to take them to the coast. She tells Stigga that she will find the camp at Hovi, and that nobody is to sign anything before she does.
 
 **If the players have not met Aldina yet,** she walks into the firelight now, alone, with a purse in her hand. She has run out of places to be. She puts the purse on the counter of the wagon beside the bread. "That's all of it," she says. "I don't know who to give it to." Play "Facing Aldina" here. Then let Grenna send everybody back to their soup.
 
-**Which households stay.** Goza will shelter two at most until midwinter, or none if the players prefer. Move those cards to one side and write "Goza" on them. They cannot give their help while they are away from the camp. Any that stay will be waiting if the camp comes back, and will vote with the others. If the camp settles somewhere else, they can follow in the spring or stay for good. Stigga dislikes the whole idea, and it costs no Trust if the players ask the camp first.
+**Which households stay.** Goza will shelter two at most until midwinter, or none if the players prefer. Rundgar, Grømgar and Torgak will not be among them. Stigga has the roll to keep, and Vekka and Orrik each say that they have business at Hovi and do not say what it is. Move the cards of the households that stay to one side and write "Goza" on them. They cannot give their help while they are away from the camp. Any that stay will be waiting if the camp comes back, and will vote with the others. If the camp settles somewhere else, they can follow in the spring or stay for good. Stigga dislikes the whole idea, and it costs no Trust if the players ask the camp first.
 
 Now play the camp turn.
 

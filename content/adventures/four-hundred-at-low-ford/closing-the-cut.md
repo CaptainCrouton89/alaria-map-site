@@ -41,7 +41,7 @@ Either one closes the vein, and either one counts as closing the Cut.
 **What people want**
 
 - **Vekka** wants to go home one day. She will argue for the ninth stone and will not order anyone down to it. "If we drop the third, it's safe, and it's over. I know that's meant to sound like a good thing." "I know those ladders. I could do them asleep. I do, most nights."
-- **Dorga Skardak**, 29, is one of [[person-brannek-skardak|Brannek's]] chain-hands. She wants to see the largest winch in Ubrik before she dies, and preferably not on the same day. "Three stones on one drum. Whoever built that was showing off, and I'd like to shake his hand." If the Skardak household has gone elsewhere, she has come back for this.
+- **Dorga Skardak**, 29, is one of [[person-brannek-skardak|Brannek's]] chain-hands. She wants to see the largest winch in Ubrik before she dies, and preferably not on the same day. "Three stones on one drum. Whoever built that was showing off, and I'd like to shake his hand." If the Skardak household has gone elsewhere, she has stayed with the camp or come back for this.
 - **Hadda Ulmrik** of Apola wants oil for her lamps and will not say how badly. "Forty lamps. Thirty-nine if you're the sort who counts from the wrong end."
 
 ## Setting out
@@ -241,7 +241,7 @@ The group is home on the 25th if it goes back through Kisko and Leuna.
 
 ### Closing the evening
 
-Play the camp turn with the camp at Hovi. The travelers walk in while it is going on. Stigga has kept a line open for each of them, and she fills in the word *back*. If the Apola people came, she asks them to spell everything.
+Play the camp turn with the camp at Hovi. The travelers walk in while it is going on. Stigga has kept a line open for each of them, and she fills in the word *back*. If the Apola people came, she writes them in.
 
 **What this evening settles**
 
