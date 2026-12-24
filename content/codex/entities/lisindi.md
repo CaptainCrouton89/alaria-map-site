@@ -16,11 +16,9 @@ Lisindi stands where the [[jiba-river|Jiba]] joins the [[fyuniti|Fyuniti]], and 
 
 Nkusi, captain of the town guard, wants to cut the riverbank just below the pool. A flood would then carry the ooze out over the low ground to the west and drain away, leaving it on dry land, where it can be burned.
 
-That low ground holds the last good fields that Shaditi has. Its headwoman, Mukansanga, does not refuse. The ooze ruined her town once, and she would like to see it burn. But her people would then live entirely on the high fields that [[manual-mpih536p-oqqjf|Buro]] has lent them, and Buro can ask for those back after any harvest. If Lisindi obtains a lease on them for twenty years, in writing, Shaditi will bring its own hoes and help to dig.
+That low ground holds the last good fields that Shaditi has. Its headwoman, Mukansanga, would like to see the ooze burn. But her people would then live entirely on the fields that [[manual-mpih536p-oqqjf|Buro]] lends them, and Buro can ask for those back after any harvest. If Lisindi gets a written lease on them for twenty years, Shaditi will help to dig.
 
-Nkusi says that his town has no business making bargains over land in Buro. The owners there have been asked, and want to know what Lisindi will give them for it. Some in Lisindi would sooner go into the pool after the ooze, where it is slow. Nkusi will not send his guards into water over their heads.
-
-Neither town can give the other orders. The Jiba is very low this year, and the cut has to be finished before the rains.
+Nkusi says that his town should not have to bargain over land in Buro. Nobody has offered to go into the pool after the ooze instead. The Jiba is very low this year, and the cut has to be finished before the rains.
 
 <!-- author-notes -->
 The ooze follows the Spatewash page: it moves only downstream, is sluggish on still water, and dies if burned or frozen on dry land. Nkusi tried a dead goat as bait once, and the ooze did not leave the water. It would come out for something as large as an ox.
