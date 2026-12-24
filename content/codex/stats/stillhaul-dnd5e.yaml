@@ -33,6 +33,6 @@ actions:
   - name: "Grasping Limb"
     text: "*Melee Weapon Attack:* +7 to hit, reach 15 ft., one target. *Hit:* 13 (2d8 + 4) bludgeoning damage. If the target is a Large or smaller creature, it is grappled (escape DC 15). The stillhaul does not need to see a creature already in its still water to seize it."
   - name: "Drag Under"
-    text: "The stillhaul swims up to its speed without provoking opportunity attacks and pulls each creature grappled by it along. A creature dragged beneath the surface is restrained (escape DC 15); while restrained this way and unable to breathe water, it must hold its breath or begin to drown."
+    text: "The stillhaul swims up to its speed without provoking opportunity attacks and pulls each creature grappled by it along. Each creature the stillhaul pulls is restrained (escape DC 15) if it ends the move underwater; while restrained this way it can't breathe, even if it can breathe water, and must hold its breath or begin to suffocate."
   - name: "Riptide (Recharge 5–6)"
-    text: "The stillhaul breaks its own calm into a sudden, silent pull. Each creature within 20 feet of it must succeed on a DC 15 Strength saving throw or be pulled 20 feet toward the stillhaul and knocked prone; a creature pulled into open water is dragged under as it falls."
+    text: "The stillhaul breaks its own calm into a sudden, silent pull. Each creature within 20 feet of it that lacks the blessing of a priest of Tromaran must succeed on a DC 15 Strength saving throw or be pulled 20 feet toward the stillhaul and knocked prone; a creature pulled into open water is dragged under as it falls."

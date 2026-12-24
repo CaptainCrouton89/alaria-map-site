@@ -25,20 +25,20 @@ East of Morgnor's mountains, north of Glorin, west of Stipen, southwest of Ta Mi
 
 #### The Salty Hills
 
-A range of hills running north-south through the center of Thespia, dividing the western farmlands from the eastern settlements closer to Stipen.
+A range of hills running northwest to southeast near Thespia's eastern edge, between the farmlands and the border with Stipen. Tutton and Embrulton stand at their western foot.
 
 #### Western Settlements
 
-Waterrun, Amerstad, Telford, Yunbery, and Cricklade lie in the western part of Thespia, closer to the dragon mountains. These towns live in Morgnor's shadow and have historically been the most cautious about provoking him.
+Waterrun, Amerstad, Tefford, Yunbery, and Cricklade lie in the western part of Thespia, closer to the dragon mountains. These towns live in Morgnor's shadow and have historically been the most cautious about provoking him.
 
 #### Northern Settlements
 
-Dadleigh and Syozlus in the north, near the border with Ta Minn.
+Dadleigh and Syozdun in the north, near the border with Ta Minn.
 
 #### Eastern Settlements
 
-Tutton and Embrulton in the east, closer to Stipen and the coast. More connected to outside trade.
+Ruthin, Tutton, and Embrulton in the east, closer to Stipen. More connected to outside trade.
 
 #### Southern Settlements
 
-Ronnymede, Wediton, Everdein, Camerdon, Lewes, and Fellsay in the south, bordering Glorin.
+Wedlton, Everdein, Lewes, and Fellsay in the south. Runnymede, on the Tiburo River between Geordon and Everdein, and Camerdun, west of Lewes, are ruins.

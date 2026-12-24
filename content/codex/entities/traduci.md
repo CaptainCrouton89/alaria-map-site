@@ -1,7 +1,7 @@
 ---
 id: "533"
 name: "Traduci"
-entityType: town
+entityType: city
 blurb: "Major city in the west, gateway to the Crags of Geth and trade with the Griselian goblin city-states."
 coordinates: [275.15, 140.66]
 zoomLevel: 5
