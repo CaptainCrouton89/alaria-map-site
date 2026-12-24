@@ -1,0 +1,17 @@
+# Plan for northern-isles
+- fathre-morn (60w): largest forest on Pherezi Imnuttut; amber hunters cut firewood at its edge and stop where the trees stand in rows, which is Elnir ground
+- pitte-ank (40w): caribou shelter there from the wind off the Bruthweur Sea
+- lovre-ank (50w): six-legged hares, altered by the Elnir who lives there, have spread into the hills
+- iceberg-isles (55w): islands and icebergs look alike; an island shows a line of dark rock at the waterline
+- zemkach, painted Zemkachi (60w): 30 miles across at the waist; a crew stuck in the northern ice can drag boats over to Lightning Strait
+- bruthweur-sea (60w): the wind fails at the edge of the Whispering Sea; icebergs collect there and ships have to row
+- lightning-strait (60w): only way by ship to Turwind from the west, because the channel south of the long peninsula is closed at its western end
+- norswell-sea (110w): between Ve and Pherezi Imnuttut; Shyona's cod boats, frozen spray, uncharted north side
+- turwind (55w): landing at the mouth of the River of Swords; crews that must leave put the date in a cairn, because parties come back from the Timeless Wastes late
+- river-of-swords (55w): two streams from Giantfell; travelers break the ice blades with poles to reach water
+- ryusus (40w): hill giants drive sheep down its valley to eat seaweed
+- soyakruk (45w): frozen to its bed most of the year, then the easiest way for a sledge into Giantfell
+- jawey-river (40w): ships sailing along the island fill casks in the sheltered anchorage at its mouth
+- crevakus (55w): canyon maze; heat keeps the tops free of snow, so there is grass and musk oxen graze
+- shiftshaft (60w): natural shaft on the force leyline; what falls in stops in midair
+- rymeus: not written; the painted label under its pin reads Ryusus, a duplicate
