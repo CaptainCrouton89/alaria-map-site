@@ -95,7 +95,7 @@ Clock: The Re-Keying (4 segments).
 Impulse — End the sacrilege. A shadow-native chained to labor among the living, held past its hour and denied its home, is the one true abomination; it has lain open under the sand long enough.
 
 Grim portents:
-1. A raptor circles the Cut; a Gozi envoy delivers a final warning at Yalami, twenty miles from the frontier.
+1. A raptor circles the Cut; a Gozi envoy delivers a final warning at Yalami, a short flight from the Dzobi Lands.
 2. The keeper makes contact at the dig — stop, and let us send it home, or we send the riders. Refused, the riders mass at the [[900|Dzobi]] line.
 3. The raptors descend on the camp or the hall to halt the sacrilege, or Nyka reaches the circle to perform the sending.
 
@@ -384,7 +384,7 @@ Portable Bang. This beat is the relocated home of the adventure's signature choi
 <!-- scene id=the-towers-of-ederhi type=location place=658 tag=optional must-reach=false -->
 <!-- lead to=the-drowned-hall type=clue via="how to approach the circle, and exactly which stroke must not be cut" reveals=creature-the-prime-engine -->
 
-Hook — The spires that glassed their own makers stand a day north of the [[loc-the-jahazai-cut|Cut]]. The only people who could read the script ringing the buried Engine are sealed inside this glass, frozen in the posture of the stroke that killed them, and the same script rings the king's seal.
+Hook — The spires that glassed their own makers stand twenty-six miles northeast of the [[loc-the-jahazai-cut|Cut]]. The only people who could read the script ringing the buried Engine are sealed inside this glass, frozen in the posture of the stroke that killed them, and the same script rings the king's seal.
 
 ```read-aloud
 The dunes give way to glass. A dozen spires of it climb out of the sand, fused and seamless, clearer than any furnace could pour, faintly cold-lit from within where the afternoon does not reach. One spire near the edge has been cut clean through by treasure-takers — a flat polished face, two centuries old — and threaded through the cut, like a darker vein in the glass, is the curve of a spine and a single lifted hand. Across every surface, fine hooked marks run unbroken: the same script that rings the king's seal, and the chips the fence in Bhutag buys by weight.
@@ -545,17 +545,17 @@ Distances are straight-line miles off the codex map at 8 miles per pin-unit (one
 | Leg | Straight-line | Shape it gives play |
 |---|---|---|
 | [[manual-mphaf71n-1e7jp|Yalami]] → [[659|Bhutag]] | ~80 mi (S) | Two hard days down the supply road. Frame it hard, or fill one leg with a Pressure beat; the heir's clock starts the moment they sign. |
-| Yalami → the Cut | ~82 mi (SE) | The job itself, "two days south," ridden hard. Long enough that the fronts move while the party rides. |
+| Yalami → the Cut | ~82 mi (SSE) | The job itself, "two days south," ridden hard. Long enough that the fronts move while the party rides. |
 | Bhutag → the Cut | ~27 mi (E) | A day on the dig's own supply trail. |
 | Bhutag → the dry well | ~22 mi (NE) | The cult's reach out of the necropolis town. |
-| the Cut → the binding-house | ~11 mi (SE, below ground) | Beside and below the camp. Once the dig is breached, the climax is hours away, not days. |
+| the Cut → the binding-house | ~11 mi (SE, below ground) | Once the dig is breached, the climax is hours away, not days. |
 | the Cut → the dry well | ~11 mi (NW) | The channel-route's surface mouth; the cult's road runs underground from here. |
 | the dry well → the binding-house | ~23 mi | The caved-in channel, route three of three into the hall. |
-| the Cut → the [[658|Towers]] | ~26 mi (NE) | A day’s ride each way; cuttable when time is short. |
-| Yalami → the [[900|Dzobi]] frontier | ~21 mi (SE) | Why Nyka can deliver her warning at the hiring and be gone — the Covenant's home edge is a short flight off. |
-| the Cut → the Dzobi frontier | ~61 mi (NW) | About one raptor-day. This sizes **The Reckoning** (4): refuse Nyka at the Cut and the riders are a day out, no more. |
+| the Cut → the [[658|Towers]] | ~26 mi (NE) | An optional detour; cuttable when time is short. |
+| Yalami → the [[900|Dzobi Lands]] pin | ~21 mi (SE) | Why Nyka can deliver her warning at the hiring and be gone — the Covenant's home edge is a short flight off. |
+| the Cut → the Dzobi Lands pin | ~61 mi (NNW) | About one raptor-day. This sizes **The Reckoning** (4): refuse Nyka at the Cut and the riders are a day out, no more. |
 
-Pacing consequences, concretely: the two-day approach from Yalami is what licenses the fiction clocks to advance off-screen before the party ever sees the circle — by the time they reach the Cut, a portent or two has fired. Once they are at the dig cluster the geography collapses: the well and the hall each lie within about eleven miles and a shaft's depth of the Cut, so the dig gives the fastest way down. Allow a full day for the channel from the well. And the Dzobi frontier sitting ~61 miles off is the literal length of The Reckoning clock — the Covenant's threat is exactly one raptor-day away the whole adventure.
+The direct ride from Yalami takes two hard days. Allow three by way of Bhutag. Advance the clocks on the road: by the time the party reaches the Cut, a portent or two has fired. All three routes lead to the hall, but the party taking the channel must cover at least twenty-three miles from the well. For **The Reckoning**, count one raptor-day from the Dzobi Lands.
 
 ## Resolution & aftermath
 
