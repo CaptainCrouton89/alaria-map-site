@@ -1,0 +1,18 @@
+# Plan for kadroka
+- dutunimaka, 45w: antelope of the dry scrub come to it to drink; Tytheri hunt them where the river turns west
+- hurikono, 45w: herds near Lonesome Lake are watered here, because animals keep away from the lake
+- ichi-lake, 45w: no river in or out; Tytheri scrape salt from its shore to cure meat
+- melekas, 50w: the dragon in the rock under Ponoigari; points to Ponoigari
+- mount-panji, 45w: porters carry snow from its summit to the rich houses of Ponoigari
+- sikuri-river, 100w: course and towns; frontier below Arigaska, boats kept on the Kadrokan bank at night in the dry season
+- lake-of-rainbows, 45w: mineral springs color it in the morning light
+- sea-of-daggers, 90w: named for the long splinters of ice that drift north in it; ships cross at the northern end
+- blechium, 40w: hard ferns on its banks, green when the grass is brown
+- ember-creek, 45w: runs orange after rain, from the iron of the Bleeding Mountains
+- haunted-hills, 50w: the talking ravens of Deadjack Forest feed here, hence the name
+- mezube, 130w: course and towns; full at Masadizi, small at Bwarutana, because the farms take the water
+- spinefish-lakes, 45w: small fish with sharp back spines; how herons eat them
+- lovelake, 45w: cranes dance in pairs on its shore in spring
+- riki-lake, 45w: fishers from Voronskoye split and dry the catch on racks before the long walk home
+- cinder-run, 45w: carries pumice to the beach; Tangier sailors gather it to scour decks
+- barren-hills, 45w: Silas's sentence kept; sea wind has stripped the tops to gravel, grass only in the hollows
