@@ -21,12 +21,23 @@ review:
   action: keep
   notes: "Trimmed: removed invented settlements (Valeria, Trenton/Greymill, Sculpton, Shardak, Canfaldo, Dagmanton, Welldale) and corrected spellings to pinned forms (Bankstad, Oysterton, Elissmar, Pastureton). Replaced with compact correct-spellings paragraph. Kept intro paragraphs and Gulf of Joswik; removed Valeria reference from Gulf section."
 ---
-Joswik occupies southern Ofrenia, a land of mountains, fertile valleys, and windswept plateau. It's the largest of the three Ofrenian sibling kingdoms by area—alongside Tornia in the north and Sylke in the center-west, all three ruled by members of the same founding house whose inheritance has curdled into a barely-managed feud. Much of Joswik's territory is difficult terrain: the Gnomestone Mountains in the south, the Oshkensi Plateau in the southwest, and rugged interior hills that have always made centralized rule difficult.
+Joswik occupies southern Ofrenia, a land of mountains, fertile valleys, and windswept plateau. It is the largest by area of the island's three kingdoms. Tornia holds the north, and Sylke lies across the middle between them. All three are ruled by siblings of the same founding house, and their quarrel over the inheritance has come close to open war. The Gnomestone Mountains fill the southeast of Joswik and the Oshkensi Plateau the southwest. Rugged hills cover much of the interior between them, and no ruler has ever found it easy to govern the whole kingdom from one capital.
 
-Prince Edric governs from Padena, the youngest of the three siblings, watching his sister Alisandra's armies sit on the contested northern border and bracing for the war the whole island expects. The landscape that makes Joswik hard to govern also makes it hard to conquer, and everyone knows Alisandra will try eventually. What the island does not know is that Edric has spent years trying to head the war off, sending offer after offer north to settle the border and share the Gulf tolls. Every one of them has failed, and he has never been able to learn why. The answer is that his peace overtures never reach his sister intact; they pass through Sylke first, and his brother Renato sees to it that what arrives in Catalina reads as bad faith. Edric does not suspect him. No one suspects Sylke.
+Prince Edric, the youngest of the three siblings, governs from Padena. The armies of his sister, Queen Alisandra of Tornia, sit on the contested northern border, and the whole island expects her to invade. The terrain that makes Joswik hard to govern would also make it hard to conquer, so Edric is preparing to defend it.
 
-The kingdom's settlements are scattered across the interior and coast: Bankstad, Elissmar, and Oysterton handle the western and southern trade; Clifton, Pastureton, and Treeton anchor the interior valleys; Croysten and Partsmouth serve the eastern ports. Smaller communities—Brown, Hart, Shadowfalls, Erin's Grave—are spread across the hills with no obvious pattern beyond the roads that connect them to Padena.
+He has also spent years trying to prevent the war, which the rest of the island does not know. He has sent offer after offer north to settle the border and share the Gulf tolls. Every one has failed, and he has never learned why. The offers pass through Sylke on their way to Catalina, Alisandra's capital, and their brother Prince Renato, who rules Sylke, has them altered there. By the time Alisandra reads them, they look like bad faith. Edric does not suspect Renato, and neither does anyone else.
+
+The kingdom's settlements are scattered across the interior and the coast. Oysterton on the west coast and Elissmar in the south handle the western and southern trade. Croysten is a river town a short way south of Padena, and Treeton lies in the northern interior. In the east, Bankstad and Pastureton are inland towns beside the Gnomestone Mountains, while Clifton and Partsmouth are ports. The smaller communities of Brown, Hart, Shadowfalls, and Erin's Grave are spread across the hills, linked to Padena by road.
 
 #### The Gulf of Joswik
 
-The waters off Joswik's southeastern coast, opening into the Middle Sea. The gulf provides sheltered anchorage for the kingdom's fishing fleets and coastal traders, with Partsmouth commanding the best harbor on its shore.
+The Gulf of Joswik lies off the kingdom's southeastern coast and opens into the Middle Sea. Joswik's fishing fleets and coastal traders shelter there. The best harbor for ships working the gulf is at Partsmouth, farther north on the east coast.
+
+<!-- author-notes -->
+Corrected against the painted map during the plain-prose rewrite:
+- Sylke spans the middle of the island from coast to coast (was "center-west").
+- The Gnomestone Mountains are in Joswik's southeast (was "south").
+- Bankstad is an inland eastern town (was listed with the western and southern trade). Clifton is an east-coast port (was listed with the interior valleys). Croysten is an inland river town just south of Padena (was listed with the eastern ports).
+- Partsmouth, painted as "Portsmouth", is on the northeast coast facing the Ofrenia Passage, north of the Gulf of Joswik (was "commanding the best harbor on its shore").
+
+Unsettled: the painted map gives Joswik a land border with Sylke only. Tornia and Joswik do not touch, although this page, ofrenia-tornia.md, ofrenia.md and person-edric.md all describe a contested border between them.
