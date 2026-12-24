@@ -15,8 +15,14 @@ review:
   action: keep
   notes: "Rewrote from stub: name-giving peak, Tolarian summit citadel, glassified stone ruins, erratic leyline discharge, ambient incantation echoes."
 ---
-The peak that gave Old Tolaria its name rises at the region's heart — the highest fixed point in a landscape that is otherwise unreliable. Before the cataclysm, the Tolarian mage-kings built their primary observatory and ritual citadel on its summit, choosing the altitude for both its clear sight lines and its proximity to the leylines that converged beneath the mountain's roots. From here the dynasty charted the seam-work that would become the Apparatus of Severance, and watched the sky for the alignments their great machine was timed against.
+Mount Tolaria is the peak that gave Old Tolaria its name. It stands in the south of the region, at the northern edge of the Mighty Mountains. The land in Old Tolaria shifts, and this is the highest point in it that stays where it is.
 
-That citadel is gone now, sheared away when the Apparatus failed beneath Elderran and unmade the empire that built it. What remains on the summit is a flat expanse of fused stone — the rock itself glassified by heat or magic or both — ringed by the stubs of foundation walls. The leylines still converge here, but they no longer carry structured power. They pulse erratically, discharging arcs of wild magic visible from the surrounding forest on dark nights.
+Before the cataclysm, the Tolarian mage-kings had their main observatory and ritual citadel on the summit. They chose it for its clear view in every direction and for the leylines that meet beneath the mountain's roots. The Apparatus of Severance, the machine they built at Elderran to separate the world's magics, was partly planned here. The mage-kings charted its work on the Izzus seam, the time-layer of the Elemental Planes, and watched the sky for the alignments that would tell them when to switch it on.
 
-Climbers who reach the summit report that the air near the ruins carries voices — fragments of incantations spoken so many times they've worn grooves into the place itself. Whether this is genuine memory or something stranger is debated by those who study Old Tolaria from a safe distance.
+When the Apparatus went wrong, it destroyed their empire and sheared the citadel off the mountain. The summit is now a flat expanse of rock fused to glass, ringed by the stubs of the foundation walls. The leylines still meet below it, but their power has run wild. It comes in irregular pulses and throws off arcs of wild magic that can be seen from the surrounding forest on dark nights.
+
+Climbers who reach the ruins hear voices in the air, reciting fragments of incantations. The mage-kings spoke these spells here so many times that the place still repeats them.
+
+<!-- author-notes -->
+- The page used to put the mountain at the region's heart. The map puts it in the south of Old Tolaria, at the northern edge of the Mighty Mountains, about 50 miles south of Elderran.
+- The page used to leave open whether the voices were memory or "something stranger", and whether heat or magic fused the summit. The voices are now stated as the spells the place has kept, and the fusing is tied to the Apparatus.
