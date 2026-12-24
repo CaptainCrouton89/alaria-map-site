@@ -2,7 +2,7 @@
 id: "manual-mphr17fc-63qkp"
 name: "Sandi"
 entityType: town
-blurb: "River town on the mountain road north of Simonsor that makes locked chests for shipping Hephake silver. Some are arriving empty."
+blurb: "River town on the mountain road north of Simansor that makes locked chests for shipping Hephake silver. Some are arriving empty."
 coordinates: [278.06, 133.35]
 zoomLevel: 5
 relations:

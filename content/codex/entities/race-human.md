@@ -35,7 +35,7 @@ Beastmen, giants, and trolls are also Gaea's flesh, so humans can have children 
 - **Oznak** — Proud, fiercely competitive humans of Central North Alaria whose culture revolves around mastery of the blade and earned skill. See [[race-human-oznak]].
 - **Vyanoweir** — Scattered remnants of a great Deoric civilization whose power to reshape reality with spoken words is nearly lost. See [[race-human-vyanoweir]].
 - **Husakas** — Nomadic scorpion-riding desert people addicted to a red dust that flows through their veins and awakens mystical power. See [[race-human-husakas]].
-- **The Guiltless** — Humans whom magic prevents from deceiving, stealing, or deliberately hurting others. After millennia of exploitation they have learned subtle ways to resist. They can compel someone to answer a question truthfully. See [[race-human-the-guiltless]].
+- **The Guiltless** — Humans whom magic prevents from lying, stealing or doing anyone harm. After millennia of exploitation they have learned subtle ways to resist. They can compel someone to answer a question truthfully. See [[race-human-the-guiltless]].
 - **Qord'ik** — Tall, powerful humans of the Free Isles who carry giant blood; feared traders and master sailors of the southern seas. See [[race-human-qordik]].
 - **Shontobi** — Samurai of the great plains bound by honor and strict duties to their families. Their nobles ride griffons into battle, and their sacred eagles hunt alongside them. See [[race-human-shontobi]].
 - **Tarnak** — Nomadic desert shamans of Ulkevolm who practice blood magic, commune with the dead, and ride great desert tigers. See [[race-human-tarnak]].
@@ -94,7 +94,7 @@ However, you are dependent on the dust. If you go more than a week without consu
 
 ### The Guiltless — Blessed Curse
 **Passive ability.**
-You are magically incapable of lying, stealing, or intentionally harming others. You automatically fail any attempt to deceive, pickpocket, or make attack rolls against sentient creatures. However, this absolute goodness grants you protection - you have advantage on all saving throws against hostile magic, and creatures attempting to harm you take disadvantage on their attack rolls as the universe itself seems to conspire to protect the innocent.
+You are magically incapable of lying, stealing, or harming others. You automatically fail any attempt to deceive, pickpocket, or make attack rolls against sentient creatures. However, this absolute goodness grants you protection - you have advantage on all saving throws against hostile magic, and creatures attempting to harm you take disadvantage on their attack rolls as the universe itself seems to conspire to protect the innocent.
 
 Additionally, your complete honesty allows you to speak uncomfortable truths that others cannot. Once per day, you may ask any creature a direct question, and they are compelled to answer truthfully if they understand you.
 
@@ -193,7 +193,7 @@ When mounted on a flying creature and you descend at least 30 feet before attack
 
 <!-- author-notes -->
 - The Qord'ik heritage line used to say they are "believed to" carry giant blood. It now states it as fact, matching race-human-qordik, race-giant, and the origin section above.
-- The Guiltless and Shaper limits follow Blessed Curse and Perfect Mimicry. The Shontobi account of the nobles' mounts and Eagle Companion distinguish the griffon from the hunting bird. The descriptions of the Gezzerin scars, Drevaya villages, three remaining Sylthik cities, Vaelish descendants and Pyrisi masonry follow their heritage pages.
+- The Shaper limit follows Perfect Mimicry. The Shontobi account of the nobles' mounts and Eagle Companion distinguish the griffon from the hunting bird. The descriptions of the Gezzerin scars, Drevaya villages, three remaining Sylthik cities, Vaelish descendants and Pyrisi masonry follow their heritage pages.
 - The Bledreon are islanders whose second eyelid keeps out salt spray (shei-r). Heat Endurance, written for a desert people, became Sea Endurance.
 - Vael fell a little over four centuries ago.
 - A Kuru stays in beast form until they spend an action to end it, and still saves at each long rest.
