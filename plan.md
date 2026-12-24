@@ -1,0 +1,16 @@
+# Plan for free-nations
+- hekat-river (60 words): when it falls after the rains, the packs walk along its gravel bars instead of cutting through the forest
+- cirsin-sound (55): salt is boiled in sheds on the south shore, beside the Cirsin-Diskaya road
+- flitwoods (50): boats that reach Alacayir after the toll stairs close tie up here for the night
+- jade-hills (45): named for the grass; too thin a soil to plow, so sheep, and wool for Diskaya
+- plains-of-taussig (50): herders keep cattle off the wardens' posts, because a cow that scratches on one puts the string out of tune
+- toverik (55): Diskaya forbade its dyers to empty vats into it after Donokasi was lost
+- urach (50): Kalemeydani's militia builds a bridge over it in training each year and takes it down again
+- zikatas-domari (110): course; the river of Alacayir. Rises around Cherry Blossom River Valley, takes in the Hekat, meets the Aarus on the Plains of Taussig, and the two reach Cirsin as one river. People go by road, cargo by river
+- estus (45): its one stream draws herds in the hot season, and the tribes follow
+- gooly-sool (45): geese in winter; fowlers from Cirsin
+- greenflow (45): trees meet over it, and the green light gives the name
+- paratheen (45): feeds the fountain at the door of Gherdikhisar's library
+- ellis-gozwa (110): course, fork at Lyfus; crews carry all their food because they find nobody to buy from
+- misty-marsh (55): cold mountain streams meet warm water, so mist lies until noon; Eogans cook under it
+- siber-river (60): its mouth is inside the ten miles round the Cascades that no army may enter, so soldiers cannot use it to reach the Vorlek
