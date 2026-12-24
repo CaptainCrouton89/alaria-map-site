@@ -49,7 +49,7 @@ The hard part is reaching it. The colony has spent its long life putting its her
 
 *The fed predator.* Something large and territorial has denned at the boundary of an infested system and kills anyone who tries to enter. A hold that needs the tunnel reopened has put a bounty on it. The beast is the easy part of the job. The Underfold spent a year leaving kills there for the beast. If the hunters kill it, the colony will lure another predator the same way. The tunnel stays open only if the moot is burned.
 
-*The smell that followed them out.* A party fought its way into an Underfold, killed its fruiting bodies and got out alive. Weeks later they notice that animals behave strangely around them, bunching and waiting when they ought to flee. The colony learned their scent and bound a warning to it. Every infested cave on the continent now recognizes that smell as a threat and prepares before they arrive. Treating it as a curse does nothing, because the warning is chemical, and the party has no way to answer it in kind.
+*The smell that followed them out.* A party fought its way into an Underfold, killed its fruiting bodies and got out alive. Weeks later they notice that animals behave strangely around them, bunching and waiting when they ought to flee. The party's leather gear still carries the scent the colony uses to make a herd stand still. It lasts for weeks. If they enter another infested cave the grazers will bunch up around them, giving the local colony time to pen them in. Leaving the leather outside stops it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

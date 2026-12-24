@@ -75,7 +75,7 @@ The three cuts as a table the GM works against one circle:
 - Re-key (rewrite the yoke) — slow, fragile, generative work needing titan-blood paste and the original statement to crib. Success names a new master; a smudge resolves as Free.
 - Banish (sever the anchor) — slower and more precise than freeing, the only clean end. Needs someone who already knows which strokes are the anchor and can recognize them without reading the charged text. Success sinks the unmoored shadow home to Malstaris.
 
-A bound demon is intelligent and patient; play it reading the circle for the flaw and steering events, by inches, toward the careless hand that frees it.
+A bound demon can spend years studying the circle for flaws without following the inscription through as a command. It waits for a careless hand to make the damage worse.
 
 <!-- author-notes -->
 SOURCING — built on the ratified demon-binding cosmology (the adventure's single source of truth) and the locked corpus; nothing re-derived:

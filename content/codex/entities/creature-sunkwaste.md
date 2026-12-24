@@ -25,7 +25,7 @@ The sunkwaste wakes when something heavy enough crosses above it. A full caravan
 
 There is rarely a fight. By the time the survivors understand what happened, the ground is flat again and the sunkwaste is forty feet down, digesting. It will not feed again that season.
 
-Only one viable caravan track crosses the dead-city peninsula, and it bends in a hard arc to stay clear of the sunkwaste's reach. The arc adds days to the crossing. It has done so for generations, and no living drover remembers a time when the track ran straight. Most of the people who follow the detour have never seen the danger and do not believe in it. A trade-house that straightened the route would save a week on every crossing, but it would first have to be sure the leviathan was dead, and no one ever has been.
+Only one viable caravan track crosses the dead-city peninsula, and it bends in a hard arc to stay clear of the sunkwaste's reach. When the well on the short route went brackish, caravans began going a week out of their way to reach the next line of sweet wells. No living drover remembers a time when the track ran straight. Most of the people who follow the detour have never seen the danger and do not believe in it. A trade-house that straightened the route would save a week on every crossing, but it would first have to be sure the leviathan was dead, and no one ever has been.
 
 ### What it does to the ground
 
@@ -33,7 +33,7 @@ A buried sunkwaste draws groundwater down to itself across a wide reach. The wel
 
 The oldest guides track it this way, by keeping a map of which wells have failed. The dead ground drifts slowly as the sunkwaste relocates, so the route has to be surveyed again every few decades. The tomb-watchers of Al G'hesh call the silent reach cursed. The guides who cross for a living know there is an animal asleep under it and plan around its appetite.
 
-One caravaneer guild runs its route along the very edge of the dead ground. Pack-hunters, raiders, and lesser burrowers all avoid sand where a leviathan hunts, which makes the margin the safest mile on the peninsula for a caravan that keeps to the line and stays spread out. The guild once lost members to a single careless night camp pitched too tight. It still runs the margin, because the open desert has killed more of its people.
+One caravaneer guild carries enough water to skip the dry wells and runs its route along the very edge of the dead ground. Pack-hunters, raiders, and lesser burrowers all avoid sand where a leviathan hunts, which makes the margin the safest mile on the peninsula for a caravan that keeps to the line and stays spread out. The guild once lost members to a single careless night camp pitched too tight. It still runs the margin, because the open desert has killed more of its people.
 
 ### Whether it can be killed
 

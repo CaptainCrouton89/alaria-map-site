@@ -16,9 +16,9 @@ They are right about the order. They are wrong about the thing.
 
 ### The borrowed prayer
 
-The rite is not theirs, and it was never meant for this. Out in the dunes between Bhutag [[659]] and the Cut stands a well gone dry generations ago, its lip cut with the skull-and-empty-well marks of Asha [[daemon-asha]] — the Golden-Age goddess of dry places, dead these tens of thousands of years, who was prayed to only at wells that had failed, because a working well had its own occupants and an empty one did not. She listened where nothing else was listening. Sahja [[person-sahja]] found the marks, recovered the noon-prayer from them, and turned it downward — not into the empty column the old goddess required, but at the hall the dig had broken into beneath it.
+The rite is not theirs, and it was never meant for this. Out in the dunes between Bhutag [[659]] and the Cut stands a well gone dry generations ago, its lip cut with the skull-and-empty-well marks of Asha [[daemon-asha]] — the Golden-Age goddess of dry places, dead these tens of thousands of years, who was prayed to only at wells that had failed, because a working well had its own occupants and an empty one did not. She listened where nothing else was listening. Sahja [[person-sahja]] found the marks, recovered the noon-prayer from them, and began speaking it down the shaft toward the buried hall.
 
-That is the flaw the cult cannot hear in its own liturgy. Asha's prayer worked because the shaft ended in nothing. This shaft no longer ends in nothing. There is something at the bottom of it now, and every noon the Unbinding speaks straight down at it.
+She believes the prisoner can hear every word along twelve miles of broken conduit. The old prayer depended on nobody listening.
 
 ### The grievance is real
 

@@ -25,6 +25,6 @@ PROSE-ONLY — Davret does not know (or will not admit) that Izeran funds him or
 
 CHANGED FACTS:
 - Davret's pace decides when the main shaft opens. It no longer controls every faction, because two other routes reach the chamber (loc-the-binding-house.md).
-- He saw the ring weeks ago through a hole the sand has closed. The main shaft is still about two days off (loc-the-jahazai-cut.md).
+- He saw the ring weeks ago through a hole the sand has closed. The shaft opens four days after the hiring, two days after a direct ride or one after the trip through Bhutag.
 - Reading the ring would burn it, starting with the yoke (magic-deoric.md, creature-the-prime-engine.md).
 - The page no longer says nothing at the Towers glows. The Towers' glass is faintly luminescent at night (towers-of-ederhi.md).
