@@ -30,7 +30,7 @@ Smaller settlements lie along the coasts and the mountain approaches. Some are m
 
 #### Vassum's territory
 
-Eleza is a mining town in the foothills southeast of Vassum, where the road toward Mount Essel begins to climb. Before the revolution it processed ore from the smaller mountain operations and sent it on to Vassum's warehouses. Now it is crowded with refugees who could not afford passage into Vassum itself.
+Eleza is a mining town in the foothills southeast of Vassum, where the road toward Mount Essel begins to climb. It crushes ore from the smaller mountain operations and sends it on to Vassum's warehouses. Since the revolution it has also been crowded with refugees who could not afford passage into Vassum itself.
 
 Eko is a fishing village on the river that meets the western coast at Tissen. It is officially under Vassum's protection, but the villagers pay a token tribute and otherwise ignore the city. Their boats go downriver to work the coast even though pirates hunt there, because the fishing is good and they know those waters better than any raider does.
 

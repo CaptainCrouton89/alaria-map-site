@@ -15,7 +15,7 @@ review:
   archetype: ai-ok
   action: keep
 ---
-The Dalizi Confederation is a league of forty-four states around Lake Tonactlet Chipe. Member states lie on every side of the lake, from the mountains to its north and northeast to the savanna in the west and the foothills of the Dragon's Spine in the south. They share a treaty and a way of counting money. Five more city-states lie inside the Confederation's borders and never signed the treaty. They use its money and its roads, send no delegate to its assembly and cannot call on its army. Each keeps its own ruler, its own soldiers and usually its own quarrel with the state next door.
+The Dalizi Confederation is a league of forty-four states around Lake Tonactlet Chipe. Member states lie on every side of the lake, from the mountains to its north and northeast to the savanna in the west and the foothills of the Dragon's Spine in the south. They share a treaty and a way of counting money. Five more city-states lie inside the Confederation's borders and never signed the treaty: [[1881|Buti]], [[1911|Daboni]], [[1912|Dalibela]], [[1934|Jowdo]] and [[1936|Turbuni]]. They use its money and its roads, send no delegate to its assembly and cannot call on its army. Each keeps its own ruler, its own soldiers and usually its own quarrel with the state next door.
 
 The Confederation's elected head, Paramount Makisani III, is dying. She has held office for thirty-two years and is not expected to live another two. Three candidates want her place, and none of them has the votes to take it.
 
@@ -78,5 +78,5 @@ The Seven Electors sets out what each courted Elector wants and what would chang
 
 <!-- author-notes -->
 The host city for the current year, 3376, is not established. The Confederation page says only that the Electors meet wherever the Mwali sits. Name a host only if play needs the Paramount to die this year.
-The map has thirty-seven city-states and twelve larger states. The five that never signed are not named yet. Choose them from the city-states whose pages are still empty; Sumda, Kanguka and Miruyogoro are members.
+The map has thirty-seven city-states and twelve larger states. The five that never signed each say why on their own pages. Sumda, Kanguka and Miruyogoro are members.
 Mbabazi is a voice for the quotation and has no other role.
