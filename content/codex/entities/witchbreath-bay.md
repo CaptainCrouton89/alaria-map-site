@@ -2,15 +2,18 @@
 id: "628"
 name: "Witchbreath Bay"
 entityType: water
-blurb: "The southern edge of the Jinxz Plains meets Witchbreath Bay, an unsettling body of water with a dire reputation."
+blurb: "A bay on the southeastern edge of the Jinxz Plains, avoided for its sudden fogs and the dreams of drowned things it gives anchored crews."
 coordinates: [260, 246]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L1481"]
 relations:
   - { rel: spatial, kind: within, target: "440" }
 ---
-The southern edge of the Jinxz Plains meets Witchbreath Bay, an unsettling body of water with a dire reputation. Strange fogs roll off the water without warning, thick and disorienting. Ships that anchor in the bay report disturbing dreams—visions of drowned things, voices from beneath the waves.
+Witchbreath Bay lies on the southeastern edge of the Jinxz Plains, and most travelers avoid it. Thick fog rolls in off the water without warning, and people caught in it lose their bearings. Crews who anchor in the bay report disturbing dreams of drowned things and of voices calling from beneath the waves.
 
-Even the goblins avoid Witchbreath Bay. That's saying something—Scalawags will raid nearly anything, go nearly anywhere. But the bay feels wrong in a way that penetrates even goblin recklessness. Broods that camp too close to the water's edge report members wandering off in the night, walking into the fog, never returning.
+The Scalawag goblins of the plains will raid nearly anything and go nearly anywhere, but the bay frightens even them. Broods that camp too close to the shore have had members get up in the night and walk into the fog. None of them came back.
 
-Elders in surrounding regions tell stories of something sleeping in the deep water, something that dreams, something that shouldn't be awakened. Whether this is truth or legend, the bay remains avoided by anyone with sense.
+Elders in the surrounding regions say that something is asleep in the deep water. They say that it dreams, and they warn people not to wake it.
+
+<!-- author-notes -->
+Map check: the painted bay sits on the southeastern side of the Jinxz Plains, so the earlier "southern edge" was corrected to "southeastern edge" in the blurb and body.
