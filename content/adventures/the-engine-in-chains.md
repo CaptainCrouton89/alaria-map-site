@@ -542,7 +542,7 @@ Three player-facing props. None carries a secret: the rubbing proves the script 
 
 ## Travel & scale
 
-Distances are straight-line miles off the codex map at 8 miles per pin-unit (one hex is five miles), measured with `map dist`, not eyeballed; real travel over dune and channel runs longer. The three new pins cluster tightly between [[659|Bhutag]] and the [[658|Towers]]: the Cut [[loc-the-jahazai-cut]] at `[210,183]`, the binding-house [[loc-the-binding-house]] at `[210.1,183.1]`, the dry well [[loc-the-dry-well]] at `[209,182]`.
+Distances are straight-line miles off the codex map at 8 miles per pin-unit (one hex is five miles), measured with `map dist`, not eyeballed; real travel over dune and channel runs longer. The three new pins cluster tightly between [[659|Bhutag]] and the [[658|Towers]]: the Cut [[loc-the-jahazai-cut]] at `[210,183]`, the [[loc-the-binding-house|binding-house]] at `[210.1,183.1]`, the [[loc-the-dry-well|dry well]] at `[209,182]`.
 
 | Leg | Straight-line | Shape it gives play |
 |---|---|---|
