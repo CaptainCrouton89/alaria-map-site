@@ -6,7 +6,7 @@ blurb: "Captain of the Camaran garrison at Taluskylä, who wants to bring her 12
 tags: ["npc"]
 weight: minor
 relations:
-  - { rel: polity, kind: protects, target: "manual-mph6m4h9-gkhng", note: "commands the Camaran garrison there" }
+  - { rel: possession, kind: guards, target: "manual-mph6m4h9-gkhng", note: "captain of the Camaran garrison there since 3374 SD" }
 review:
   aiWritten: true
 ---

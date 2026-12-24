@@ -3,16 +3,16 @@ title: "Evenings 9 and 10: Midwinter at Adnar"
 position: 92
 summary: "A crowded grain port has room in its halls, and wants security for it."
 playtime: "Two evenings of 3–4 hours"
-visits: ["manual-mphr471a-m34fc", "529", "530", "manual-mphr1adq-znw45", "manual-mph6m4h9-gkhng", "manual-mph6lst7-r196z", person-mirwen-tollen, person-merrin-wendling, person-zadrik-gradmar, person-drazvik-strugmar, person-zephryx-sandelyx, person-stigga-rundgar, person-vekka-gromgar, person-orrik-torgak, person-brannek-skardak, person-grenna-strundak, person-embrik-uldrak, person-sigrak-nornak, person-gruda-kolvar, event-the-slick-silver, race-halfling-belenstrope]
+visits: ["manual-mphr471a-m34fc", creature-silvertongue, race-halfling-belenstrope, person-mirwen-tollen, person-merrin-wendling, "529", "manual-mph6lst7-r196z", person-zadrik-gradmar, event-the-slick-silver, person-zephryx-sandelyx, "manual-mph6m4h9-gkhng", "manual-mphr1adq-znw45", "530", person-drazvik-strugmar, person-vendmar, person-stigga-rundgar, person-vekka-gromgar, person-orrik-torgak, person-brannek-skardak, person-grenna-strundak, person-embrik-uldrak, person-sigrak-nornak, person-gruda-kolvar, loc-gruvhak]
 ---
 
-Play this chapter if most of the camp chose [[manual-mphr471a-m34fc|Adnar]] in [evening 8](/adventures/four-hundred-at-low-ford/where-to). Evening 9 is the arrival and the bargain. Evening 10 is the vote, a frightened crowd, and the midwinter feast. No silvertongues come here. The danger is what people do when they are afraid of them. Only the households that came are here. If a scene names someone who stayed behind, give the part to anyone who is present.
+Play this chapter if most of the camp chose [[manual-mphr471a-m34fc|Adnar]] in [evening 8](/adventures/four-hundred-at-low-ford/where-to). Evening 9 is the arrival and the bargain. Evening 10 is the vote, a frightened crowd, and the midwinter feast. No [[creature-silvertongue|silvertongues]] come here. The danger is what people do when they are afraid of them. Only the households that came are here. If a scene names someone who stayed behind, give the part to anyone who is present.
 
 ## What is going on
 
-Adnar is a grain port of about 2,000 halflings with 3,000 refugees in its grain halls. It offers the camp a hall and full rights as residents: they may work, own property, and speak at the town meeting. It wants security for their keep. It was cheated over its last big contract, and it has stopped trusting anyone's word. The security it has in mind is the deed to the Dnyrrak Cut.
+Adnar is a grain port of about 2,000 [[race-halfling-belenstrope|Belenstrope halflings]], with 3,000 refugees in its grain halls. It offers the camp a hall and full rights as residents: they may work, own property, and speak at the town meeting. It wants security for their keep. It was cheated over its last big contract, and it has stopped trusting anyone's word. The security it has in mind is the deed to the Dnyrrak Cut.
 
-The town is hungry because a season's grain never arrived. That grain was stolen, and the players may be able to prove it. If they can, the Strugmar trading house owes Adnar the price of the cargo, which would feed everyone here until harvest, and nobody needs Vekka's deed.
+The town is hungry because a season's grain never arrived. That grain was stolen, and the players may be able to prove it. If they can, the Strugmar trading house owes Adnar the price of the cargo. It was 2,400 sacks of wheat, worth 12 crowns, and that money would feed everyone in the halls until spring. Then nobody needs Vekka's deed.
 
 Four people matter here:
 
@@ -21,7 +21,7 @@ Four people matter here:
 - **Corra Lathen** is forewoman of the dockers. Her brother drove wagons on the Ubrik road and did not come back. She is decent, tired and frightened. "I'm not a cruel woman. I've got four children asleep a street from that hall."
 - **Hestan Pennel**, eighteen, is a docker on Corra's crew and curious about everything. "What's in this one, then?"
 
-The hidden danger is already on the ship. At [[manual-mph6lst7-r196z|Hovi]], one of [[person-zadrik-gradmar|Zadrik's]] men paid a deckhand to stow a small crate in the bow, marked as ore samples for the Strugmar office at Luditz. It holds one sealed flask of slick silver. This happens whichever ship the camp takes. The crate should have been dropped at Luditz on the way up the inlet, but ice kept the ship from putting in. Zadrik does not know about it. He keeps honest books, and this is not in them.
+The hidden danger is already on the ship. At [[manual-mph6lst7-r196z|Hovi]], one of [[person-zadrik-gradmar|Zadrik's]] men paid a deckhand to stow a small crate in the bow, marked as ore samples for the Strugmar office at Luditz. It holds one sealed flask of [[event-the-slick-silver|slick silver]], which he bought from a scavenger who had taken it off a burned silvertongue. This happens whichever ship the camp takes. If the camp came in the fishers' boats, the crate is on the largest one. It should have been dropped at Luditz on the way up the inlet, but nobody had told the ship's master, and he passed the town in the dark. Zadrik does not know about it. He keeps honest books, and this is not in them.
 
 ## Evening 9: Security
 
@@ -29,12 +29,12 @@ The hidden danger is already on the ship. At [[manual-mph6lst7-r196z|Hovi]], one
 |---|---|
 | **Date** | 7 Deepcold, 3376 SD. If the strait held the ship up, 8 Deepcold |
 | **Place** | Adnar, at the head of a long inlet |
-| **Present** | Mirwen, Corra, Hestan, the households that came, and Zephryx if she sailed with them. Merrin Wendling arrives on the 9th |
+| **Present** | Mirwen, Corra, Hestan, the households that came, and [[person-zephryx-sandelyx|Zephryx]] if she sailed with them. Merrin Wendling arrives on the 9th |
 | **If they still have their waybill** | The Erasnus council hired the players to take one cart to Low Ford. The clerk knows the seal and rows them ashore at once |
-| **If the theft is proved** | The players bring Zadrik's receiving book, a marked sack, or witnesses from Hovi. Use the first way to settle the bargain |
-| **If it is not proved** | A witness is in Adnar. See the pilot, below |
-| **If they promised Strugmar silence** | They can still speak, and it breaks their word. Merrin will ask whether they are sure |
-| **If the Cut's deed is sold** | They have no deed to offer. The other three ways to settle the bargain still work |
+| **If the theft is proved** | The players carry one of three proofs: Zadrik's receiving book with the letter in it; a sack turned inside out to show the mark, together with Jekkra's signed statement; or the paper Zadrik gave them for their silence. Use the first way to settle the bargain |
+| **If they have only a sack, or nothing** | A sack shows where the grain was packed, and not who sold it. Jekkra the pilot follows the camp to Adnar and can prove the rest. See the pilot, below |
+| **If they promised Strugmar silence** | The paper is proof, and showing it breaks the promise written on it. Merrin will ask whether they are sure |
+| **If the Cut's deed is sold** | Vekka's household is at Gruvhak, and there is no deed to offer. The other three ways to settle the bargain still work |
 
 ### Opening
 <!-- scene id=midwinter-at-adnar type=location place=manual-mphr471a-m34fc tag=core must-reach=false -->
@@ -49,7 +49,7 @@ A dozen grain halls stand along the water, each as long as a street, with washin
 
 **Getting ashore.** Nobody will use force. The players can go in the clerk's boat and see Mirwen themselves. They can show the letter with her own offer in it, which the clerk had not been told about. The Alliance charter lets a ship in transit lie up for ten days to make repairs, and Zephryx, or any player who remembers Goza, will think of that. Or they can simply let the clerk go back and describe the children. Within the hour the ship is given a berth.
 
-**Hall Nine.** The camp gets a hall that was emptied yesterday, by moving people into the other eleven. It is dry, very large, and smells of barley. Grenna goes straight down to the undercroft, which is dark, damp and even in temperature, and comes back up looking ten years younger.
+**Hall Nine.** The camp gets a hall that was emptied yesterday, by moving people into the other eleven. Mirwen had it made ready and then lost her nerve. It is dry, very large, and smells of barley. Grenna goes straight down to the undercroft, which is dark, damp and even in temperature, and comes back up looking ten years younger.
 
 **People from Taluskylä.** In Hall Four are about 300 dwarves from [[manual-mph6m4h9-gkhng|Taluskylä]], who were listed and shipped away in the spring of 3375. They ask everyone who lands whether their houses are still standing. If the players have read the letter from Taluskylä, they can say that the doorsteps are swept.
 
@@ -69,7 +69,7 @@ Show the players a hand coming up out of the crowd with a small child in it, bei
 - **Lift people up.** The grain hoist over the yard still works. Skardak can have it swinging in a minute, with a net on it.
 - **Stop the pushing.** The back cannot see the front. Someone high up, with a loud voice and one clear instruction, can turn the last ranks around. "Sit down" works better than "stand back."
 
-Stigga solves the rest without being asked. She has found the tally-house's bin of old tally sticks. She snaps each one in two and gives half to each family, and they can go home until a clerk holds up the half that matches. Nobody has to stand in line again. The Belenstrope clerks watch her with something like love.
+**What always happens tonight.** Stigga solves the rest without being asked. She has found the tally-house's bin of old tally sticks. She snaps each one in two and gives half to each family, and they can go home until a clerk holds up the half that matches. Nobody has to stand in line again. The Belenstrope clerks watch her with something like love.
 
 If the players do nothing useful, several people are hurt, and Health drops by 1. The bar comes up in the end because Mirwen lifts it herself.
 
@@ -77,17 +77,20 @@ If the players do nothing useful, several people are hurt, and Health drops by 1
 
 ### The pilot
 <!-- scene id=adnar-the-pilot type=person place=manual-mphr471a-m34fc tag=optional must-reach=false -->
-<!-- lead to=adnar-the-bargain type=clue via="a sworn account of the grain changing ships at the strait" -->
+<!-- lead to=adnar-the-bargain type=clue via="a signed account of the grain changing ships at the strait" -->
 
-Use this if the theft is not proved, or if the players' proof is thin.
+Use this if the theft is not proved, or if the players have a sack and nothing else.
 
-Gubrek is a dwarblin pilot from Madero who works the strait. He is drinking at the quay with his back to the wall. In Greysky last year he guided a Myornic grain ship to an anchorage behind the headland and watched its cargo go across to Strugmar hulls, all night, by lantern. Two sacks fell in the water. They had ADNAR on them in black. He has said nothing, because Strugmar decides which pilots work.
+Jekkra is a dwarblin pilot who works for the Madero family. The players may have met her at Hovi. Her boat ties up a day behind the camp, and they find her on the quay with her back to a wall and a drink that she is not drinking. On 17 Greysky last year she brought a Myornic ship, the *Grey Heron*, to an anchorage off the mouth of the strait with a full load of wheat. Then she watched the sacks go across to a Strugmar ship until morning. Every one had a black sheaf over three waves painted on it. The players know that mark, because it was on the flour sacks in the relief cart they guarded at the start.
 
-He came here because he heard about the bread. "I thought, I'll just go and look. Then I looked."
+She has said nothing, because Strugmar's friends decide which pilots work. She came here because she had heard about the bread. "I thought, I'll just go and look. Then I looked."
 
-- **He will swear to it** if he has somewhere to live afterward, or if Zephryx tells him that the Madero family would be delighted.
-- **He will swear to it** if a player takes him through Hall Four and says nothing at all.
-- **He can prove it without swearing.** He kept a scrap of sacking to mend his bag with. Half the A is still on it.
+- **She will sign a statement** if Mirwen gives her a berth here in writing. Mirwen will, as soon as anyone asks her to her face.
+- **She will sign** if Zephryx tells her that the Madero family would be delighted. It is true, and Zephryx then has to explain how she knows.
+- **She will sign** if a player walks her through Hall Four and says nothing at all.
+- **If they shout at her,** she goes back to her boat, and they have to try something else.
+
+Her statement needs a marked sack to go with it. If the players have none, she has a piece of one. She cut it from a sack that split that night, to patch her bag, and the sheaf is still on it.
 
 **Two false trails.** People in Adnar will tell the players about other grain. A Watari merchant named Drovek Halmar is storing grain at Šafov until the price goes up. That is lawful, he bought it himself, and none of it is the missing cargo. The largest bakery at Bazlamac puts sawdust in the loaves it sells for refugees. That is a crime and explains the stomach cramps, but it is a separate one. A party that wants to do something about either can tell Merrin Wendling, who writes it down and underlines it.
 
@@ -101,17 +104,17 @@ The town's terms are a hall, bread, and the rights of residents from the day the
 
 **Four ways to settle it:**
 
-1. **Prove the theft.** Put the evidence in front of her. She reads it twice, takes off her rings, and asks for more paper. Strugmar owes Adnar the price of the cargo. She will not go to court. She will send [[person-drazvik-strugmar|Drazvik Strugmar]] an invoice, with a copy of the evidence and a polite note saying who will see it next if it is not paid. He will pay, because a public hearing would cost him the northern deeds as well. The council advances the money tonight against what Strugmar owes. **No security is needed.**
+1. **Prove the theft.** Put the evidence in front of her. She reads it twice, takes off her rings, and asks for more paper. Strugmar owes Adnar 12 crowns. She will not go to court. She will send [[person-drazvik-strugmar|Drazvik Strugmar]] an invoice, with a copy of the evidence, a request for the deeds that were bought with that bread, and a polite note saying which governments will see it next. He will agree to all of it, because he knows that she would do it. The council advances the money tonight, and it buys bread until spring. "By then I expect you to be working," she says. **No security is needed.** If the proof is the paper Zadrik gave them for their silence, Strugmar may ask for the price of those 300 sacks, one and a half crowns. Merrin takes it off the bill before he can, and the camp owes it to Adnar in work.
 2. **Lodge the deed.** Vekka must agree. She will ask for two conditions, and gets them: it cannot be sold while any of the eight households is living, and she may come and read it whenever she likes. A lodged deed still counts as hers, and she keeps her seat at the Table.
-3. **Offer the camp's work.** Brannek can roof over the yard between the halls. Grenna can fill the undercrofts of twelve grain halls with mushrooms and feed several hundred people by spring. Stigga has already fixed the bread line. Mirwen can do this sum, and she does it aloud. It comes out in the camp's favor, by eleven loaves a day.
+3. **Offer the camp's work.** Brannek can roof over the yard between the halls. Grenna can fill the undercrofts of twelve grain halls with mushrooms and feed several hundred people from early in Kindling. Stigga has already fixed the bread line. Mirwen can do this sum, and she does it aloud. It comes out in the camp's favor, by eleven loaves a day.
 4. **Offer a signature.** Every leader signs for all the others. It is weak security, and Belenstrope merchants respect it more than they can explain. The town accepts it for one winter, and will ask again at Kindling.
 
 If nothing is settled tonight, the camp stays in Hall Nine as guests until the ice clears, and the leaders vote on the town's terms as they stand.
 
-Zadrik may have warned Strugmar's office about the players. If so, a letter has arrived offering to stand surety for the camp in exchange for the deed. Merrin passes it across the table without comment and watches what they do.
+If Zadrik is still at his table in Hovi, he has written to Strugmar's office about the players, and a letter has arrived offering to stand surety for the camp in exchange for the deed. Merrin passes it across the table without comment and watches what they do.
 
 ```gm
-If the theft is proved here, note it as proved for the endings. Adnar's people get the price of their grain. The court at Aldriktch never rules, which is what Merrin wanted.
+If the theft is proved here, note it as proved for the endings. Adnar's people get the price of their grain. The deeds that Zadrik bought come back before Newlight, in a box, with no letter. If the Cut's deed was sold, it is in the box too. It goes back to Vekka, and the camp owes Strugmar the two crowns he paid for it. The court at Aldriktch never rules, which is what Merrin wanted.
 
 If it is not proved, the case stays open and the camp can still settle here.
 ```
@@ -127,9 +130,9 @@ Supper is in Hall Nine. The camp chalks out its own squares, and the children of
 | **Date** | 13 Deepcold, midwinter. The feast is called the Hearthhold, and every house puts a lamp in each window |
 | **Place** | Adnar: Hall Nine, the quay and the square |
 | **Present** | Everyone from evening 9. Merrin has gone back to Erdene unless the players asked her to stay |
-| **If the crate was found early** | Hestan is safe. A docker saw it carried ashore, and the rumor starts anyway |
+| **If the crate was found early** | Hestan is safe. A docker saw it carried ashore, and the rumor starts anyway. Leave out the scene called The crate |
 | **If Bekkar is alive** | He will offer his mouth to the crowd before anyone asks |
-| **If the nail test is law at Gruvhak** | Vendmar's written order can be read out. It helps with the older dwarves and with Corra |
+| **If the nail test is law at Gruvhak** | The written order from [[person-vendmar|Vendmar]], or from the Table if it sits, can be read out. It helps with the older dwarves and with Corra |
 | **If Aldina serves the camp** | Keep her out of sight. A fire mage at a grain hall is the worst thing the crowd could see |
 
 ### The vote
@@ -140,14 +143,14 @@ The leaders meet at noon in Hall Nine. Each household still travelling has one v
 
 | Leader | Leans | What moves them |
 |---|---|---|
-| **Stigga** (Rundgar) | Yes | Everyone under one roof, with rights in writing |
-| **Vekka** (Grømgar) | No, if the deed is asked for | Yes, if it is safe or her two conditions are met. Adnar is a long way from home, and she says so |
-| **Orrik** (Torgak) | Yes | Docks always need iron, and halflings pay on time |
-| **Brannek** (Skardak) | Undecided | Yes, if he gets the roof to build. No, if the work is carrying sacks |
-| **Grenna** (Strundak) | No, until she is promised the undercroft | She does not need a field. She needs something in writing that says it is hers |
-| **Embrik** (Uldrak) | Yes, if the nail test is used here | Mirwen says she must think about it, and puts her hand over her mouth |
-| **Sigrak** (Nornak) | Yes | The town has no guards at all and would like some |
-| **Gruda** (Kolvar) | Yes | Nobody here cares who can feel stone. There is already a school in Hall Two |
+| **[[person-stigga-rundgar|Stigga]]** (Rundgar) | Yes | Everyone under one roof, with rights in writing |
+| **[[person-vekka-gromgar|Vekka]]** (Grømgar) | No, if the deed is asked for | Yes, if it is safe or her two conditions are met. Adnar is a long way from home, and she says so |
+| **[[person-orrik-torgak|Orrik]]** (Torgak) | Yes | Docks always need iron, and halflings pay on time |
+| **[[person-brannek-skardak|Brannek]]** (Skardak) | No, until there is something to build | The roof over the yard would do it. Carrying sacks would not |
+| **[[person-grenna-strundak|Grenna]]** (Strundak) | No, until she is promised the undercroft | She does not need a field. She needs something in writing that says it is hers |
+| **[[person-embrik-uldrak|Embrik]]** (Uldrak) | Yes, if the nail test is used here | Mirwen says she must think about it, and puts her hand over her mouth |
+| **[[person-sigrak-nornak|Sigrak]]** (Nornak) | Yes | The town has no guards at all and would like some |
+| **[[person-gruda-kolvar|Gruda]]** (Kolvar) | Yes | Nobody here cares who can feel stone. There is already a school in Hall Two |
 
 What the players did counts as well. Orrik votes no if the camp left Hovi hungry. If the Cut's deed was sold, Vekka's card is no longer here.
 
@@ -157,7 +160,7 @@ What the players did counts as well. Orrik votes no if the camp left Hovi hungry
 <!-- scene id=adnar-the-crate type=event place=manual-mphr471a-m34fc tag=core must-reach=false -->
 <!-- lead to=adnar-the-crowd type=trail via="a docker runs into the town shouting that there is silver on the ship" -->
 
-Corra's crew is clearing the last of the hold. Right up in the bow, Hestan has found a small, heavy crate with a Strugmar mark on it, and he has it open. Ketta and two other children are on the quay beside the ship, sliding on the ice. She stops, turns to the hull, and starts shouting for the players: "It's in there! Somebody's let it out!"
+Corra's crew is clearing the last of the hold. Right up in the bow, Hestan has found a small, heavy crate with a Strugmar mark on it, and he has it open. Ketta and two other children are sliding on the ice along the quay. Level with the bow she stops, turns to the hull, and starts shouting for the players: "It's in there! It's the same as by the water casks!"
 
 The players can be on the ship in a minute. Hestan is kneeling in the hold with an old miner's flask in his lap, and the stopper is in his other hand.
 
@@ -231,7 +234,7 @@ Settle these before you stop:
 - **The flask.** Someone has to decide what becomes of it. It can stay in an iron box in the contract-hall, as evidence. It can be sunk in the deepest part of the inlet. Embrik would like to be asked.
 - **Taluskylä's people.** Hall Four and the camp now share a wall. If the players ever told them about the swept doorsteps, an old man from Hall Four gives them a key and asks them to look in if they are passing.
 
-If anyone asks where the pack is, nobody in Adnar knows, and no ship has brought news of it.
+If anyone asks where the pack is, nobody in Adnar knows yet. It went to [[loc-gruvhak|Gruvhak]] that week, and Vendmar's people held the shaft-head. A ship brings the news after Newlight.
 
 Mark where the eight cards lie and go on to [Newlight](/adventures/four-hundred-at-low-ford/newlight).
 
@@ -239,7 +242,7 @@ Mark where the eight cards lie and go on to [Newlight](/adventures/four-hundred-
 
 Zephryx brings this in [evening 8](/adventures/four-hundred-at-low-ford/where-to).
 
-> The Tally-House, Adnar, 21 Lowlight, 3376 SD
+> The Tally-House, Adnar, 23 Lowlight, 3376 SD
 >
 > To whoever speaks for the dwarves of Low Ford
 >
@@ -256,3 +259,8 @@ Zephryx brings this in [evening 8](/adventures/four-hundred-at-low-ford/where-to
 > Mirwen Tollen, Harbor-reeve
 >
 > *In another hand, underneath:* She means yes. Bring warm things. Her clerks
+
+<!-- author-notes -->
+Provisional: Corra Lathen and Hestan Pennel (halfling sheet, English forms), the twelve halls, about 300 Taluskylä people in Hall Four, the tally sticks, where the flask in the crate came from, Merrin asking for the deeds back with her invoice, and the pack going to Gruvhak in this ending. That last point follows the ending on the quay at Hovi. Jekkra, the *Grey Heron*, the mark on the sacks and the price of the cargo are from the Hovi chapter.
+
+Letter dates: one ship carries both letters. It leaves Taluskylä on 17 Lowlight, reaches Adnar five days later, leaves on the 23rd and is at Hovi on 1 Deepcold. A quarter has 25 days.

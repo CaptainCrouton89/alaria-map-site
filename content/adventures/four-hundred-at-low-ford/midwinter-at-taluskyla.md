@@ -3,14 +3,14 @@ title: "Evenings 9 and 10: Midwinter at Taluskylä"
 position: 91
 summary: "There are houses and work in a harbor town under a foreign garrison, for people willing to be listed."
 playtime: "Two evenings of 3–4 hours"
-visits: ["manual-mph6m4h9-gkhng", "manual-mphr471a-m34fc", "manual-mph6m7c0-xcm7v", "478", "477", "865", "864", person-lucerin-santori, person-renaro-tovellin, person-doravin-selmari, person-zephryx-sandelyx, person-vekka-gromgar, person-stigga-rundgar, person-orrik-torgak, person-brannek-skardak, person-grenna-strundak, person-embrik-uldrak, person-sigrak-nornak, person-gruda-kolvar, person-vendmar, creature-silvertongue, race-dwarf-uline]
+visits: ["manual-mph6m4h9-gkhng", "864", "477", person-lucerin-santori, person-renaro-tovellin, "478", creature-silvertongue, "865", "manual-mph6m7c0-xcm7v", person-zephryx-sandelyx, person-vendmar, "manual-mphr471a-m34fc", person-doravin-selmari, person-stigga-rundgar, person-vekka-gromgar, person-orrik-torgak, person-brannek-skardak, person-grenna-strundak, person-embrik-uldrak, person-sigrak-nornak, person-gruda-kolvar]
 ---
 
 Play this chapter if most of the camp chose [[manual-mph6m4h9-gkhng|Taluskylä]] in [evening 8](/adventures/four-hundred-at-low-ford/where-to). Evening 9 is the arrival and the bargain. Evening 10 is the vote, the attack that night, and the midwinter feast. Only the households that came are here. If a scene names someone who stayed behind, give the part to anyone who is present.
 
 ## What is going on
 
-Taluskylä is an Ubrik town of about 400 dwarves, and a [[477|Camaran]] company of 120 soldiers has held it since 3374 SD. It has ninety empty houses and a chain-works that needs hands. Camaran will let the camp have both. In return, every dwarf who is attuned to earth must be written on a list and sent away. That is about fifty people from the camp, and some are children.
+Taluskylä is a town of about 400 dwarves in [[864|Ubrik]], and a [[477|Camaran]] company of 120 soldiers has held it since 3374 SD. It has ninety empty houses and a chain-works that needs hands. Camaran will let the camp have both. In return, every dwarf who is attuned to earth must be written on a list and sent away. That is about fifty people from the camp, and four of them are children from Gruda's school.
 
 The houses are empty because it has happened here before. In the spring of 3375 the garrison listed the town's own attuned dwarves and shipped them out, and their families went too.
 
@@ -29,9 +29,9 @@ The danger is ninety [[creature-silvertongue|silvertongues]]. They left Bustorp 
 |---|---|
 | **Date** | 8 Deepcold, 3376 SD. If the crossing was slow, 9 Deepcold |
 | **Place** | Taluskylä, on the south shore of [[manual-mph6m7c0-xcm7v|Rathscar Bay]] |
-| **Present** | Santori, Dagrun, Tovellin, Fiorin, the households that came, and Zephryx if she sailed with them |
-| **If the Table is restored** | Vekka and Vendmar are Ubrik's lawful government and can invite the camp to settle here. This is the strongest answer to the list |
-| **If the players have been to Kisko** | They may carry the tax rolls, which show that Taluskylä pays its tax to Ubrik |
+| **Present** | Santori, Dagrun, Tovellin, Fiorin, the households that came, and [[person-zephryx-sandelyx|Zephryx]] if she sailed with them |
+| **If the Table is restored** | Vekka and [[person-vendmar|Vendmar]] are Ubrik's lawful government and can invite the camp to settle here. This is the strongest answer to the list |
+| **If the players have been to Kisko** | They may have Voska's stamped page from the tax rolls. It shows that the town's chain-makers still send their tax to Ubrik every Goldreap, which the garrison does not know. A receipt for Dagrun comes with it |
 | **If they have neither** | Zephryx's charter and Tovellin's own wording both work tonight. The boundary stone can be reached in the days before the vote |
 | **If Kolvar did not come** | Ketta is not here. Use an attuned adult from any household, such as one of Brannek's shaft builders |
 
@@ -93,7 +93,7 @@ Stigga puts her hand up. She was a clerk for forty years, and she asks him to re
 
 Tovellin can change the text on his own authority if he is given a reason he could defend. He cannot lift the ban on magic, and nobody here can. **Any one of these is enough to strike the third term:**
 
-- **The town is in Ubrik.** Camaran's statutes stop at Camaran's border. Zephryx can argue this for an hour from the Alliance charter, which names the south shore of the bay as Ubrik's. The tax rolls from Kisko prove it in one page. So does the stone (next scene).
+- **The town is in Ubrik.** Camaran's statutes stop at Camaran's border. Zephryx can argue this for an hour from the Alliance charter, which names the south shore of the bay as Ubrik's. The stamped page from Kisko proves it at once. When it is read out, Santori turns to look at Dagrun, who has been sending the purse past her every year and is now studying the ceiling. The boundary stone proves it too (next scene).
 - **The Table invites them.** If Vekka and Vendmar sit together again, a letter from both, or from Vekka with Vendmar's written agreement, makes the camp settlers under Ubrik law. Camaran's soldiers are then guests.
 - **The word is wrong.** The statutes forbid anyone to practice magic. Feeling stone is not a practice, any more than having good ears is. If a player says something like this, Tovellin goes very still and then starts writing. He will want an example, and Santori can give him one from this afternoon.
 
@@ -104,7 +104,7 @@ Tovellin can change the text on his own authority if he is given a reason he cou
 ```gm
 Tovellin has a petition of his own lying unanswered in Rathscar. He may mention it if someone asks why he cares: "It is being considered." Leave it there. Nothing in this campaign says what becomes of it.
 
-If a player warns him that the consul means to use it against him, he thanks them politely and asks how they could know. Leave that there too.
+If a player warns him that the [[person-doravin-selmari|First Consul]] means to use it against him, he thanks them politely and asks how they could know. Leave that there too.
 ```
 
 ### The boundary stone
@@ -143,14 +143,14 @@ The leaders meet in the hall at noon. Stigga reads the terms as they now stand. 
 
 | Leader | Leans | What moves them |
 |---|---|---|
-| **Stigga** (Rundgar) | Yes, if everyone can stay | No, if fifty people have to leave: "I will not cross out names to get a roof" |
-| **Vekka** (Grømgar) | Yes | It is Ubrik, and it is on the road home |
-| **Orrik** (Torgak) | Yes | Wages, paid every ten days, and a real forge |
-| **Brannek** (Skardak) | Yes | Two more furnaces to rebuild. Laboring work alone would lose him |
-| **Grenna** (Strundak) | No | The houses belong to other people and there is no land. The dry tunnels under the cold furnaces would hold her beds, if somebody shows her |
-| **Embrik** (Uldrak) | Yes, if the nail test is used here | Santori will agree to it at once if asked. She has soldiers with fillings |
-| **Sigrak** (Nornak) | Yes, if his people keep their weapons | Santori wants them locked up. She will accept a joint watch |
-| **Gruda** (Kolvar) | No, while there is a list | Yes as soon as the third term is struck. Four of her children would be on it, and Ketta is one |
+| **[[person-stigga-rundgar|Stigga]]** (Rundgar) | Yes, if everyone can stay | No, if fifty people have to leave: "I will not cross out names to get a roof" |
+| **[[person-vekka-gromgar|Vekka]]** (Grømgar) | Yes | It is Ubrik, and it is on the road home |
+| **[[person-orrik-torgak|Orrik]]** (Torgak) | Yes | Wages, paid every week, and a real forge |
+| **[[person-brannek-skardak|Brannek]]** (Skardak) | Yes | Two more furnaces to rebuild. Laboring work alone would lose him |
+| **[[person-grenna-strundak|Grenna]]** (Strundak) | No | The houses belong to other people and there is no land. The tunnels under the furnaces are dark and stay warm, and would hold her beds, if somebody shows her |
+| **[[person-embrik-uldrak|Embrik]]** (Uldrak) | Yes, if the nail test is used here | Santori will agree to it at once if asked. She has soldiers with fillings |
+| **[[person-sigrak-nornak|Sigrak]]** (Nornak) | Yes, if his people keep their weapons | Santori wants them locked up. She will accept a joint watch |
+| **[[person-gruda-kolvar|Gruda]]** (Kolvar) | No, while there is a list | Yes as soon as the third term is struck. Four of her children would be on it, and Ketta is one |
 
 What the players did counts as well. Orrik votes no if the camp left Hovi hungry. If the Cut's deed was sold, Vekka's card is no longer here.
 
@@ -255,7 +255,7 @@ Mark where the eight cards lie and go on to [Newlight](/adventures/four-hundred-
 
 Zephryx brings this in [evening 8](/adventures/four-hundred-at-low-ford/where-to).
 
-> Taluskylä, 19 Lowlight, 3376 SD
+> Taluskylä, 17 Lowlight, 3376 SD
 >
 > To the speaker of the dwarves lately of Low Ford
 >
@@ -270,3 +270,8 @@ Zephryx brings this in [evening 8](/adventures/four-hundred-at-low-ford/where-to
 > If you still wish to come, come before midwinter. The forewoman asks me to add that you should bring your own bedding, and that everyone must wipe their feet.
 >
 > Lucerin Santori, Captain
+
+<!-- author-notes -->
+Provisional: Dagrun Hølmar and Hrold (dwarf sheet, Norse branch), Fiorin Dellori (human sheet, Romance family), the blocked flue, the letters kept in Rathscar, the border riders who tipped the stone, the wording of the order to Santori, and the pack drawing off to the west at dawn. Voska and her stamped page are from the chapter on closing the Cut.
+
+The boundary stone stands where the painted border reaches the water, on the north shore about seven miles west of Rathscar. That is about 20 miles from Taluskylä by boat.

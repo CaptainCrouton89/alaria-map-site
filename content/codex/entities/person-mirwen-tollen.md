@@ -6,7 +6,7 @@ blurb: "Harbor-reeve of Adnar, a halfling who cannot refuse anyone to their face
 tags: ["npc"]
 weight: minor
 relations:
-  - { rel: polity, kind: protects, target: "manual-mphr471a-m34fc", note: "harbor-reeve; assigns berths, halls and bread" }
+  - { rel: culture, kind: originatedIn, target: "manual-mphr471a-m34fc", note: "harbor-reeve of the town for nine years" }
 review:
   aiWritten: true
 ---
