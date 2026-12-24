@@ -11,4 +11,4 @@ relations:
 review:
   aiWritten: true
 ---
-Strangers dislike Arzachny, and they stop there anyway, because it is a day's travel from the sea and the next beds are a day farther up the [[1519|Riki]]. Ask the price of an onion, and you will be told it in the morning. People here think a quick answer is a careless one, and they sleep on every question. The inn has its price painted on the door, so that nobody has to ask. Merchants who know the town send a boy a day ahead with a list.
+Ask the price of an onion in Arzachny, and you will be told it in the morning. People here think a quick answer is a careless one, and they sleep on every question. The inn has its price painted on the door, so that nobody has to ask. The town is a day's travel from the sea, and the next beds are a day farther up the [[1519|Riki]]. Merchants who know it send a boy a day ahead with a list.

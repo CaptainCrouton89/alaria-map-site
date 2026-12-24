@@ -2,7 +2,7 @@
 id: "manual-mpigxuor-sellp"
 name: "Kudur"
 entityType: town
-blurb: "A road town whose inns keep live lungfish on the shelf, asleep in blocks of dried mud."
+blurb: "A road town on the lake whose inns carry their kitchens down to the bank whenever the traffic changes from carts to boats."
 coordinates: [350.05, 520.4]
 zoomLevel: 5
 relations:
@@ -11,4 +11,4 @@ relations:
 review:
   aiWritten: true
 ---
-The inns of Kudur keep their fish on a shelf. When the pools behind the shore dry up, lungfish burrow into the mud and sleep until the rain returns. People dig them out in blocks, and a fish will stay alive in its block for months. Travelers coming up the road from [[1978|Misanda Mulu]] choose one in the evening. It soaks in a tub overnight, wakes up, and is stewed with plantains for breakfast.
+The inns of Kudur have two front doors, one on the road and one on the lake. In the dry months travelers from [[1978|Misanda Mulu]] come up by cart, and supper is cooked beside the road. When the rains turn the road to mud they come by boat, and each inn carries its hearthstones, pots and benches down to the bank. The food is fish and plantains at either door. The first inn to move gets the first boats, but one that moves too early spends a week cooking for nobody.

@@ -12,7 +12,7 @@ relations:
 review:
   aiWritten: true
 ---
-The last meadows on the [[1518|Stulov]] that nobody has plowed feed every cow in Yeletity, and the monastery on the hill has asked to have them. It has more monks than its gardens can support, and wants to plow the meadows this season.
+The last meadows on the [[1518|Stulov]] that nobody has plowed feed every cow in Yeletity, and the monastery on the hill has asked to have them. Its gardens feed the monks it has. It means to take in many more novices next year, and wants to plow the meadows this season to be ready for them.
 
 The city council must answer. For as long as any councilor has served, it has taken each hard question up to the abbot and done what he said, and it sees nothing odd in asking him about his own monastery's request. This time it has two answers. The abbot, Venar, now prays in the way taught at the Pyramid of Five Sides, and the guidance he receives has become strange. He told the councilors that he had seen a heron standing in a doorway, and that he did not know what it meant. The prior, Sorean, prays as [[magic-the-school-of-summoning|the School of Summoning]] teaches. His guidance was plain: the monks should have the meadows, all of them.
 
