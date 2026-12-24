@@ -60,7 +60,7 @@ The passage is quick and the work is real. The households live in different port
 
 **The Wardens' Table sits again.** Vekka and Vendmar disagree about nearly everything, and they do it in the same room, on the record. Ubrik can make laws, sign treaties and send an envoy who has to be received. The first law is the nail test. Buyers of northern deeds find that they now need the Table's leave.
 
-**Vendmar holds on alone.** The south stays in Ubrik hands for as long as he is alive. He is seventy-one. If Vekka still has the deed, her seat is waiting, and either of them may yet walk to the other's door.
+**Vendmar holds on alone.** The south stays in Ubrik hands for as long as he is alive. He is seventy-one. If Vekka still has the deed, the northerners can still elect her, and either of them may yet walk to the other's door.
 
 **Strugmar owns the north.** With the Cut, its deeds are worth something, and the house can wait thirty years for the silvertongues to go. Vekka still has the iron pin if nobody has used it. She wears it on a cord. Someone will ask her for it one day.
 

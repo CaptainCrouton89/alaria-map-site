@@ -70,7 +70,7 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 - "Pride's a grand thing. You can't put it in a pot."
 
 ```gm
-- **His secret:** he has promised to sell his family's gallery at Bjerno to Strugmar's agent at Hovi, and has had a small payment. His children have new boots, and a player who asks about them gets a short answer. He is not a traitor, and he has harmed nobody. His deed has no seat at the Wardens' Table.
+- **His secret:** he has promised to sell his family's gallery at Bjerno to Strugmar's agent at Hovi, and has had a small payment. His children have new boots, and a player who asks about them gets a short answer. He is not a traitor, and he has harmed nobody. A gallery's deed does not let him stand for the Wardens' Table.
 - **If Trust reaches 0 and they leave:** they go ahead to Hovi. The players meet them there in evening 5 and can win them back. After evening 5 they stay at Hovi, where there is work for smiths.
 - **Also of this household:** Jorvak Torgak, Orrik's cousin, left the camp in Highsun.
 ```

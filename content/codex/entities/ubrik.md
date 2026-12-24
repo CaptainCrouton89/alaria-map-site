@@ -27,7 +27,7 @@ The capital is Kisko, built into a mountainside above Cricket Valley. Most of it
 
 ### The Wardens' Table
 
-Ubrik never had a crown. It was governed by the Wardens' Table, made up of the wardens of the main shafts in the great northern and southern fields, who settled disputes among themselves and divided the deep work between their fields. A warden sits at the Table only if they hold the deed to a main shaft and have worked in it. The Table can make law only when at least one northern and one southern warden sit together, so that neither field can bind the other.
+Ubrik is a democracy and never had a crown. It was governed by the Wardens' Table. The people of the great northern and southern fields each elected their own wardens, who settled disputes among themselves and divided the deep work between their fields. Only somebody who holds the deed to a main shaft and has worked in it can stand for election, so power stayed with the few families who own the most. A warden who sells the deed loses the seat. The Table can make law only when at least one northern and one southern warden sit together, so that neither field can bind the other.
 
 The Table fell apart as the northern wardens died in their own shafts. Its surviving members are in the south and have no authority over the abandoned north. No northern warden has sat for years, so Ubrik has had no way to pass a law, sign a treaty or answer its neighbors with one voice.
 
@@ -89,6 +89,6 @@ Prose rewrite, map corrections (checked with map shot): the page put refugee cam
 Campaign corrections (Four Hundred at Low Ford, adv-four-hundred-at-low-ford), all provisional:
 - The painted map prints the capital as Kisko. The page that holds it is grothak.md, id 865.
 - "The last several years" of deed-buying became two years, to match watar.md.
-- New rules: a seat at the Table needs a main shaft's deed and work done in that shaft, and a law needs one northern and one southern warden. The Dnyrrak Cut works the northern field's air shafts and has three drop-stones.
+- New rules: a warden is elected by the people of the field, and only somebody with a main shaft's deed who has worked in that shaft can stand; a law needs one northern and one southern warden. The Dnyrrak Cut works the northern field's air shafts and has three drop-stones.
 - This page describes the morning of 10 Greysky, 3376 SD. Bustorp has not fallen.
-- Not public: Vekka Gromgar holds the deed to the Cut, which gives her the only northern seat that can still be filled. The bread at Zadrik's table is baked from the grain that Adnar was owed.
+- Not public: Vekka Gromgar holds the deed to the Cut, which makes her the only person who can still be elected to a northern seat. The bread at Zadrik's table is baked from the grain that Adnar was owed.

@@ -89,7 +89,7 @@ That night [[person-vekka-gromgar|Vekka]] asks one or two of the players to help
 If they do not know yet, she tells them now: "There's something I should have put on the list of what we're carrying." If she told them earlier, she shows them the paper itself and says that she has now heard what it is worth.
 
 - **The deed** is to the Dnyrrak Cut, below [[manual-mph6l3k1-799a4|Lohva]]. Without it, everything else that Strugmar has bought in the north is useless.
-- **The seat.** Vekka holds the deed to a main shaft and has worked in it, so she may sit at the Wardens' Table. If she and a southern warden sit together, Ubrik can make law again. Strugmar could not use the seat, because nobody from Watar has ever worked a shift in the Cut.
+- **The seat.** Wardens are elected by the people of their field. Only somebody who holds the deed to a main shaft and has worked in it can stand, and Vekka is the last northerner who can. If the northerners elect her and she sits down with a southern warden, Ubrik can make law again. Strugmar could not stand, because nobody from Watar has ever worked a shift in the Cut.
 - **The pin.** With the deed is a three-sided iron pin as long as her forearm. It releases three stone doors, called drop-stones, that would shut off the deep galleries where the slick silver is. Nobody lived long enough to use it.
 
 She has not decided. "I could feed everyone in that shed with this. I've been sitting here trying to find the reason I'm not doing it." If the players ask what she wants, she says she wants to go home. She knows how it sounds.
@@ -245,7 +245,7 @@ Play this whenever the players take an interest in the boots, or on the 7th at t
 
 [[person-orrik-torgak|Orrik]] promised his family's gallery at Bjerno to one of Zadrik's buyers in the summer. The boots were part of the payment. The rest was a sack of flour, which he gave to [[person-grenna-strundak|Grenna]] for the pot and said he had found. The empty sack is still in his cart, and the mark is on the inside. He is to sign the deed itself here, and get passage to [[886|Gravo]] in Watar for his fifty people, with work in a shipyard. He has told nobody, because he knew how they would look at him.
 
-If the players ask him kindly, he is relieved. If they shout, he shouts back. "Four pairs of boots. You want to know what I sold? I sold a hole with my dead uncle in it, and my girls have dry feet. Write *that* down." He has harmed no one. The deed is his, and it has no seat at the Table.
+If the players ask him kindly, he is relieved. If they shout, he shouts back. "Four pairs of boots. You want to know what I sold? I sold a hole with my dead uncle in it, and my girls have dry feet. Write *that* down." He has harmed no one. The deed is his, and a gallery does not let its owner stand for the Table.
 
 **What could change his mind:**
 

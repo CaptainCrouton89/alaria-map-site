@@ -161,7 +161,9 @@ In the first two cases, mark **the nail test as law at Gruvhak**. The players al
 
 ### Does the Table sit?
 
-If Vekka has the deed, she and Vendmar can be Ubrik's lawful government by supper. They have to agree to it, and they have reasons not to.
+If Vekka has the deed, she and Vendmar can be Ubrik's lawful government by supper. The northerners have to elect her, and the two of them have to agree to sit together. They have reasons not to.
+
+- **The vote.** A warden is elected by the people of the field, and about sixty of Vendmar's miners fled here from the north. Vekka shows them the deed in the yard and says what she would do with the seat. Ask the players whether one of them speaks for her. The miners vote by putting a nail in one of two buckets, and she wins. The camp votes the same way when she gets back to Hovi, and the count is added to the paper.
 
 - **He** needs to know that she will not sell, and that she can work. If she did the shift, he does know. He is afraid of the first thing she will ask.
 - **She** will not sit beside a man who lets people be burned. "My father wrote down what he did on the day he did it. It killed everybody, and he still wrote it down. What did you write?"
@@ -169,8 +171,8 @@ If Vekka has the deed, she and Vendmar can be Ubrik's lawful government by suppe
 
 | Result | How it comes about | What follows |
 |---|---|---|
-| **Restored on terms** | He reads the nine names in the yard, and says which two were innocent. She takes her seat | The Table sits again. Its first law is the nail test, in every mine and town in Ubrik |
-| **Restored** | The killings have already stopped, and neither asks more of the other | The same, and Ulla Dulmar still wants to hear it from him. He tells her by the end of the evening |
+| **Restored on terms** | He reads the nine names in the yard, and says which two were innocent. She takes the seat she was elected to | The Table sits again. Its first law is the nail test, in every mine and town in Ubrik |
+| **Restored** | The northerners have elected her, the killings have already stopped, and neither asks more of the other | The same, and Ulla Dulmar still wants to hear it from him. He tells her by the end of the evening |
 | **Refused** | The killings go on, or she cannot forgive him, or he cannot trust her | No Table. She says that she will come back when he has read the names out. He can still do that later |
 | **No deed** | Vekka sold it | No Table. He can make the nail test the rule of his own mine, and no further. He tells her that he would have been glad to sit with her |
 
