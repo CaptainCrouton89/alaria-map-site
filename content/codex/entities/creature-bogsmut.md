@@ -30,6 +30,6 @@ EDGE (one only, one direction; reverse computes): culture/originatedIn → "993"
 
 CANON. Purely biological — a puffball / smut-fungus analogue (real crop smut + Lycoperdon puffball spore-cough). No death-strand, daemon, or magic claim, so the deferred gates are untouched. Not undead, raises nothing — no disclaimer needed at footnote scale since it animates nothing.
 
-DEDUP. Distinct from pale-congregation (mycelial PUPPETEER of the drowned dead), bloatloam (gas-venting artillery — a living gun that vents choking cloud through channels; bogsmut is a passive single-burst spore-puffball that harms only by blinding, not a weaponized vent), mulchsop (forest-floor ooze). Name/slug grep-clean; head "-smut" 0 prior uses corpus-wide, 1 in batch.
+DEDUP. Distinct from pale-congregation (mycelial PUPPETEER of the drowned dead), bloatloam (gas-venting artillery — a living gun that vents choking cloud through channels; bogsmut is a passive puffball that bursts when touched or struck, dealing poison damage and briefly blinding and choking creatures that fail the save), mulchsop (forest-floor ooze). Name/slug grep-clean; head "-smut" 0 prior uses corpus-wide, 1 in batch.
 
 BEAT none. RESIDUE none. VOICE: definitional opener, straight quotes, no boldface, no rule-of-three, hard burstiness (long disturbance sentence against the short marsh-runner contrast). STATBLOCK bogsmut-dnd5e-standard, CR0.5, PB+2: HP 18 (4d6+4; flat 4 = conMod1·4); AC 10; speed walk 0 (sessile fruit); Spore Burst DC 11 (8+PB2+con1); passive 9 (10+wisMod−1); statlint --strict target 0w.
