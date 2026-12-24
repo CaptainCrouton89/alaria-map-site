@@ -55,7 +55,7 @@ The Northern Isles are threaded with named bodies of water:
 
 #### The Iceberg Isles
 
-A chain of smaller, heavily glaciated islands stretching across the northern archipelago. These islands are essentially floating mountains of ice with rocky cores, calving massive icebergs into the surrounding waters. Navigation through the Iceberg Isles is nearly impossible—the shifting ice, hidden rocks, and freezing temperatures destroy most vessels that attempt it.
+A chain of smaller, heavily glaciated islands stretching across the northern archipelago. Ice covers them almost completely, and their glaciers drop massive icebergs into the surrounding waters. Navigation through the Iceberg Isles is nearly impossible—the shifting ice, hidden rocks, and freezing temperatures destroy most vessels that attempt it.
 
 ### Political Climate
 
@@ -110,3 +110,4 @@ Friursus is the eastern arm of Aknimchuk. The Iceberg Isles lie across the water
 - Aknimchuk had a small trading settlement here. Its own page says no one lives there, and the map paints no town on it.
 - Friursus was listed as an island in the Iceberg Isles. The map paints it as the eastern arm of Aknimchuk.
 - The map prints Passage of Hagül (the page had Hagol) and Peyolean Peninsula (the page had Peyleten).
+- The Iceberg Isles used to be floating mountains of ice with rocky cores. The map paints them as islands.

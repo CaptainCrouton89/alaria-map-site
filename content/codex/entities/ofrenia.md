@@ -35,7 +35,7 @@ Sylke is poor and small, and Renato has made that the safest disguise on the isl
 
 #### The land
 
-The island climbs from the coastal lowlands of the Gilded Coast in the north through rough interior country before it opens onto the Oshkensi Plateau in the southwest and the Gnomestone Mountains in the southeast. The Gulf of Joswik cuts into the southeastern coast, the island's best-sheltered anchorage and its busiest fishing grounds, and one of the waters Renato's staged raids work best in. The terrain of the middle of the island, all of it in Sylke, is the quiet engine of the whole arrangement: it is broken enough to choke easy movement between north and south, which is why the Bridgeton road matters as much as it does and why neither neighbor has ever marched an army through Sylke.
+The Gilded Peaks rise close to the sea along the Gilded Coast in the northwest. Rough interior country runs south from there to the Oshkensi Plateau in the southwest and the Gnomestone Mountains in the southeast. The Gulf of Joswik cuts into the southeastern coast, the island's best-sheltered anchorage and its busiest fishing grounds, and one of the waters Renato's staged raids work best in. The terrain of the middle of the island, all of it in Sylke, is the quiet engine of the whole arrangement: it is broken enough to choke easy movement between north and south, which is why the Bridgeton road matters as much as it does and why neither neighbor has ever marched an army through Sylke.
 
 In the south stands Myrnal's Tower, the broken upper reach of a stronghold raised by the air wizard Myrnal. It was shattered long ago and has never come down. The ruin still hangs suspended in the air where its maker left it, and southbound crews use it to fix their position before they make for the Gulf.
 
@@ -43,3 +43,4 @@ In the south stands Myrnal's Tower, the broken upper reach of a stronghold raise
 - Sylke corrected from the center-west to the whole middle of the island, and the Bridgeton highway from the west to the east, as painted.
 - Tornia and Joswik share no border. Alisandra's contested border is with Sylke.
 - The map paints a road down each coast, and Sylke holds both.
+- The Gilded Coast used to have lowlands and to be in the north. The map paints mountains close to the sea there, on the northwestern shore.

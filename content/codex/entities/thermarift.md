@@ -7,7 +7,7 @@ coordinates: [505, 60]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6496"]
 relations:
-  - { rel: spatial, kind: within, target: "1346" }
+  - { rel: spatial, kind: within, target: "manual-pherezi-imnuttut" }
 review:
   aiWritten: true
   archetype: ai-ok

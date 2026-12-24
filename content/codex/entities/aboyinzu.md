@@ -100,4 +100,4 @@ Naming: the continent is spelled "Aboyinzu" throughout, and "Aboyuinzu" is a for
 Crimson Coast's local name for the southern ocean. "Slumbering Abyss"
 (Elder Wilds member) deliberately NOT elevated to a cross-continent sea name.
 
-- The Wanderlands are painted north of the Thundering Mountains, with the South Sea on their northern coast. The sealed passage is Dragon's Gate, inland in the Sonagrev hills. The page used to call the region a southern peninsula with the passage at its southern tip, and to put the South Sea along the continent's south.
+- The Wanderlands are painted north of the Thundering Mountains, with the South Sea on their northern coast. The sealed passage is Dragon's Gate, inland in the Sonagrevi hills. The page used to call the region a southern peninsula with the passage at its southern tip, and to put the South Sea along the continent's south.

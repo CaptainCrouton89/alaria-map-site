@@ -96,7 +96,7 @@ The peninsula is ringed by significant bodies of water:
 
 *Denrik Sea.* Southern waters, beneath which lie the Darkstone Caves.
 
-*Wavecrash Sound.* Southeastern waters off Kyorda.
+*Wavecrash Sound.* Southwestern waters, off Xandur in Kyorda.
 
 #### Climate
 
@@ -156,3 +156,4 @@ Whether Ural sleeps, schemes, or simply waits is a question that keeps the Spind
 - Shykasas, the Alekroin kingdom, is in the Shacklands (shykasas), and the map paints nothing of that name here. The page used to put it on the peninsula, as a jungle in the arctic south.
 - The ocean is spelled Azuros and the mountains Qynxis, as on the map. The page used to have Azeros and Qynxlis.
 - The Knulak Lakes are fed by snowmelt and warm springs (the-knulak-lakes). The page used to say glacial melt.
+- Wavecrash Sound used to be in the southeast. The map letters it along the southwestern coast, off Xandur.

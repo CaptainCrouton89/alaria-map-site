@@ -65,7 +65,7 @@ The Titan Stairs, to the west, are the way up from the Dalizi lowlands, and the 
 
 Possible answers: what did the Vetharak fear from the north?
 
-A dragon. One held the Dragonsong long before Ziru and raided through the pass for the refined copper the Vetharak kept in the Cerulean Crests. The garrison wounded it so badly that it went home to die. Its bones have turned to stone in a cave in the Sonagrev hills, with the heads of the garrison's harpoons embedded in them, and Ziru lets nobody near it.
+A dragon. One held the Dragonsong long before Ziru and raided through the pass for the refined copper the Vetharak kept in the Cerulean Crests. The garrison wounded it so badly that it went home to die. Its bones have turned to stone in a cave in the Sonagrevi hills, with the heads of the garrison's harpoons embedded in them, and Ziru lets nobody near it.
 
 What is behind Dragon's Gate. The arch opened once while the Vetharak were alive, and a creature came through that spoke in the voices of the dead to draw people back to the arch with it. It reached the pass before the garrison drove it back and closed the way behind it. Ziru watches the arch for the same reason they did. The wall of the northernmost post, under the rockfall, has a carving of the arch that shows which of its dark veins to wedge apart to close it.
 

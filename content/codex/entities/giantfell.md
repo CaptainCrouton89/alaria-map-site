@@ -7,7 +7,7 @@ coordinates: [502, 74]
 zoomLevel: 3
 sources: ["all_sections_formatted/Clueanda.md#L6506"]
 relations:
-  - { rel: spatial, kind: within, target: "1346" }
+  - { rel: spatial, kind: within, target: "manual-pherezi-imnuttut" }
   - { rel: culture, kind: inhabitedBy, target: "race-giant-hill" }
 review:
   aiWritten: true
