@@ -12,7 +12,7 @@ defense:
 abilities: { str: 14, dex: 18, con: 16, int: 5, wis: 14, cha: 8 }
 saves: { dex: 6 }
 skills: { perception: 4, stealth: 6 }
-senses: { darkvision: 90, blindsight: 10, passivePerception: 14 }
+senses: { blindsight: 60, passivePerception: 14 }
 languages: ["—"]
 cr: 4
 traits:

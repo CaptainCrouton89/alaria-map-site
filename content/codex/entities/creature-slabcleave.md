@@ -19,7 +19,7 @@ Where a fault in the Wastes wants to heal, a slabcleave arrives first and then k
 The body is a seam-heavy pile of stone with a living will, and it does not move quietly until it decides where the break should be made.
 A person only notices it after the split starts: one crack, one pull, one new body pulling the same direction, and one more chance to fail.
 
-A slabcleave is not Wracklimb, the blind motion-tracking debris construct, and it is not an Underrake, the ceiling-crawler that falls without touching the ground first. It does not wait for the tremor to pass; it makes itself part of that tremor.
+A slabcleave is not Wracklimb, the blind motion-tracking debris construct, and it is not an Underrake, the ceiling-crawler that reaches down and pulls its prey up the rock. It does not wait for the tremor to pass; it makes itself part of that tremor.
 It can do its most dangerous thing even after a lethal hit: the first split remains in the fight long enough for a second strike.
 
 A slabcleave is fed by crossing crews, loose salvage lines, and anything that stays in the same fault for too long. It can be stalled by sealing the line and pulling people off the axis it wants, which makes the response tempo-heavy instead of a damage check.
@@ -38,3 +38,5 @@ GM answers:
 - DEDUP: not Wracklimb (passive debris tracker; no pressure-split persistence) and not Underrake (ceiling-hunt mode without this ground-split continuation).
 - EDGE CHOICE: one outward edge only, cosmology/inhabits -> region-the-wastes.
 - ROLE GATE: brute role stays unique for this batch and avoids duplicating another brute from this packet.
+
+FACT CHANGED. The underrake used to be described here as falling on its prey. Its own page has it reach down and pull prey up.

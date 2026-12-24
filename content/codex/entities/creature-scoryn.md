@@ -44,7 +44,7 @@ There is a way to end a scoryn and not just kill it, and it is nearly impossible
 
 *The cartographer's crossing.* A party of surveyors from the surface will pay well for an escort past a scoryn. They refuse to say why they need a map of this part of the Wastes. The pay assumes one scoryn. The Wastes does not promise to keep to the count, and a kill on the way out only seeds the ground for the way back.
 
-*The one that keeps its skull.* Three times in two years, travelers on the same stretch of rock have seen a scoryn with the same second skull. The head turns to follow one traveler at a time. The beast lets easier prey walk by and waits for the one the second head has been watching. No one knows whether the place is making the same monster again on purpose or whether one scoryn has simply managed not to die.
+*The one that keeps its skull.* Three times in two years, travelers on the same stretch of rock have seen a scoryn with the same second skull. The head turns to follow one traveler at a time. The beast lets easier prey walk by and waits for the one the second head has been watching. No one knows whether the storms keep building a new scoryn around the same skull or whether one scoryn has simply managed not to die.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -55,7 +55,7 @@ CANON PHYSICS (plane-material-plane.md; region-the-wastes.md; creature-stalactit
 
 "WHAT IT LEAVES BEHIND" (residue-by-contrast, ecological key not death-cosmology — the scoryn is a living monstrosity with an ordinary three-strand death, NOT element-bound, so I do NOT invoke the soul/shadow/spirit remnant framework): the contrast is that an ordinary beast's corpse FEEDS SCAVENGERS and is gone; the scoryn's corpse stays welded and irradiated and becomes SEED-STOCK for the next scoryn via the next tornado. The place recycles its own monsters. This is the distinct residue and it is stated in-prose by contrast.
 
-"LAYING TO REST" analog = "Ending one for good": remove the parts from the radiation's reach (off the underside) OR burn them to nothing in a lava-river. Both are real, knowable, and nearly impossible from the fight site — so most scoryn are merely killed and re-form. The third hook ("keeps its skull") seeds the rare individual that persists/individuates, left deliberately open (place making the same monster vs. one scoryn surviving) — answer not fixed, a GM lever.
+"LAYING TO REST" analog = "Ending one for good": remove the parts from the radiation's reach (off the underside) OR burn them to nothing in a lava-river. Both are real, knowable, and nearly impossible from the fight site — so most scoryn are merely killed and re-form. The third hook ("keeps its skull") is a mystery; its possible answers are at the end of these notes.
 
 EDGE (one only, one direction; reverse computes): cosmology/inhabits → region-the-wastes (the assigned edge; target verified to exist, region-the-wastes.md). Reverse NOT authored on region-the-wastes. No createdBy (no maker — emergent). Respects the daemon-gate: no daemon lineage, no daemon involvement at all.
 
@@ -66,3 +66,9 @@ VOICE: no boldface, straight quotes, definitional opening ("A scoryn is a beast 
 FACT CHANGED. The climbers used to come up out of Zylogmus through its ceiling, which nobody has passed alive. They now come through cracks in the slab.
 
 FACT CHANGED. The scoryn used to hang from the slab over a fall to Malstaris, with the lava-rivers overhead. Weight on the underside pulls toward Emphathum, so it stands on the ground of the Wastes. The lava-rivers run across that ground, and what falls from overhead is lava and ash from the Stalactites of Geth, whose flying demons hunt it.
+
+Possible answers: what does the second head want in "The one that keeps its skull"?
+
+One scoryn has lived for years and has learned to kill whoever is leading. Once the guide is dead, the rest lose the road back to the crack and are easy to run down. The body carries the same scars every time it is seen. Travelers can get past it by hiding who is leading.
+
+The storms keep building a new body around the same skull. Its one working eye follows the brightest lamp, and the body goes after whatever the eye is fixed on. Everything but the skull is different each time. To end it, the skull has to be carried out of the Wastes or burned in a lava-river. Travelers can draw it off with a lamp left on a rock.

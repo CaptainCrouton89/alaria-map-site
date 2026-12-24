@@ -17,7 +17,7 @@ review:
 ---
 Four soldiers with folded wings come down a gallery in Zylogmus Eternus, walking in step. They are a head taller than a man, with hides like cooled slag, and they carry barbed goads longer than they are. An old man is limping along in front of them. When he slows down, the nearest one pushes him along with the shaft of its goad. There is a brazier at the end of the gallery, and he can already see the light of it.
 
-They are tithewardens, demons from the host of [[creature-volganor|Volganor]], the King of Demons. The rest of that host lives in the Stalactites of Geth, on the far side of the Meat Grinder, the ceiling of gears and blades that nothing gets through. The tithewardens were already inside the labyrinth when it was sealed, and they have been shut in ever since. No more can come, because the rest of the host has never found the few cracks in the slab that lead round the Meat Grinder, and the smugglers who use them take care not to be followed. When one is killed, there is one fewer for good.
+They are tithewardens, demons from the host of [[creature-volganor|Volganor]], the King of Demons. The rest of that host lives in the Stalactites of Geth, on the far side of the Meat Grinder, the ceiling of gears and blades that nothing gets through. The tithewardens were already inside the labyrinth when it was sealed, and they have been shut in ever since. No more can come. The rest of the host knows where the cracks in the slab open on the Wastes, but those cracks lead down to Emphathum, and the way up into the labyrinth is a different crack, somewhere among the floating rocks there. Smugglers find it by running guide ropes from rock to rock, and they take the ropes up after each crossing. A demon that goes down after them gets lost in a hundred miles of floating rock and darkness. When one is killed, there is one fewer for good.
 
 ### What they want
 
@@ -46,7 +46,7 @@ The human officials who arrange burnings are called wardens too, and they dislik
 *Marked.* A traveler was sentenced to burn in a town she had never visited before, on the word of a man who owes her money. She got away. Now a patrol has sensed her twice in one week, and it has started to leave its circuit to follow her. The tithewardens will lose interest if the sentence is withdrawn. The man who accused her sits on the court.
 
 <!-- author-notes -->
-Nothing can pass the Meat Grinder. A few cracks in the slab lead from the Wastes round to the labyrinth (region-zylogmus-eternus), but the demons of the Stalactites of Geth have not found them, so no more can come. The tithewardens were inside when the way was closed. That is our answer and not from Silas's notes. His notes say that a powerful demon "infiltrated and corrupted" the elder brother's spell. They don't say whether any demons were inside the kingdom when the way was closed. Do not have more of them arrive, and do not have orders reach them from Volganor.
+Nothing can pass the Meat Grinder. The demons of the Stalactites of Geth know the cracks that open on the Wastes, but those lead down to Emphathum, and the way into the labyrinth is a different crack among the floating rocks (region-zylogmus-eternus). They have not found it, so no more can come. The tithewardens were inside when the way was closed. That is our answer and not from Silas's notes. His notes say that a powerful demon "infiltrated and corrupted" the elder brother's spell. They don't say whether any demons were inside the kingdom when the way was closed. Do not have more of them arrive, and do not have orders reach them from Volganor.
 
 Do not write that a brazier goes cold when a patrol is lost. A brazier can go out, but rarely, and losing a patrol does not cause it.
 
@@ -55,3 +55,5 @@ Do not write that a brazier goes cold when a patrol is lost. A brazier can go ou
 *Nobody condemned:* the next settlement hands over its prisoners on the day after this one. If the patrol is killed, it will have to burn them itself or let them go.
 
 *Marked:* the tithewardens can sense that she is condemned because a real court passed a real sentence. The court's clerk knows that the accusation was false.
+
+FACT CHANGED. The rest of the host used not to know about the cracks at all. It hunts at their mouths in the Wastes (creature-scoryn), so what it lacks is the way across Emphathum. The guide ropes are ours.

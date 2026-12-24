@@ -59,3 +59,5 @@ NAME — "gallowstride" = gallows (the drop that kills) + stride (a ceiling-walk
 STATLINT (by hand) — CR 4, PB +2. dex +4 → claw/Pitch to-hit +6; save DC 14 (8+2+4, keyed to the precise dex hook); HP 11d8+33 = 82.5 → 82; saves dex +6; skills perception +4, stealth +6; passive 14. VOICE: definitional opening, no boldface, straight quotes, burstiness, no rule-of-three, hook quest-givers unnamed.
 
 FACT CHANGED. Prey used to fall off the slab toward Malstaris. Weight on the underside pulls toward Emphathum, so prey now falls down the labyrinth's shafts, onto a lower floor or into the abyss.
+
+STATBLOCK CHANGED. It used to have darkvision 90 and blindsight 10. It hunts by sound and its eyes are tiny, so it now has blindsight 60 and no darkvision, like the skelhound.

@@ -69,3 +69,5 @@ NAME — "skarn" = the geology term for contact-metamorphic rock formed where in
 STATLINT (by hand) — CR 7, PB +3. str +4, con +4, wis +2. slam +7 (4+3); Warping Aura / Warp Flesh DC 15 (8+3+4 con); saves con +7, wis +5; skills perception +5; passive 15; HP 15d10+60 = 142.5 → 142, flat 60 = conMod 4 × 15. VOICE: definitional opening, no boldface, straight quotes, burstiness, no rule-of-three, hook quest-givers unnamed.
 
 FACT ADDED. The page now says how skarns and press-stones reach the labyrinth: by the cracks in the slab, down one from the Wastes and up another (region-zylogmus-eternus, plane-material-plane).
+
+The few skarns that reached the labyrinth crossed Emphathum by chance. The demons of the Stalactites of Geth have not found the way (creature-tithewarden).

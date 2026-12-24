@@ -16,3 +16,4 @@ Huge lava flows pour forth from the stalactites, and flying demons and devils re
 
 <!-- author-notes -->
 - The stalactites are part of the Material slab and hang from its underside. The page used to hang them from Malstaris, which lies further down, past the Wastes.
+- The demons know the cracks that open on the Wastes and hunt there. They have not found the way across Emphathum to the crack that leads up into Zylogmus Eternus (creature-tithewarden).

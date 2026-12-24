@@ -39,7 +39,7 @@ An enrolled animal looks the same as it did before, but it walks the same line e
 
 *The thinned herd.* The fallowchronicles along one trade road have grown scarce and skittish. The herders blame wolves, but the kills are too clean and too few for a pack. Something is taking one beast from each muster, the way a person culls. The party has to find out what has learned the drill, and whether hunger is its only reason.
 
-*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the way out, a few of the animals stray onto the hall's grounds and stay behind. On the return leg they rejoin the herd and the count comes right, but the drover's roll now gives them names nobody chose. Every time they are driven away from the hall, they are back inside its old boundary wall within the hour. To get them clear, the party has to copy the particulars of each animal from the intake-roll onto a release and get the hall to stamp it. Anyone who follows the animals past the wall is enrolled too.
+*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the way out, a few of the animals stray onto the hall's grounds and stay behind. On the return leg they rejoin the herd and the count comes right, but the drover's roll now gives them names nobody chose. Every time they are driven away from the hall, they are back inside its old boundary wall within the hour. To get them clear, the party has to copy the particulars of each animal from the intake-roll onto a release and get it stamped at the desk in the intake hall where they were entered. Anyone who follows the animals past the wall is enrolled too.
 
 <!-- author-notes -->
 GM answers / authoring record:
@@ -72,3 +72,11 @@ PROSE PASS. The body now names Zylogmus Eternus, the dustkeep and the Indenture 
 
 FACT CHANGED. The Indenture enrolls whatever enters its grounds, so the hook now says how the herd was enrolled and warns that people are caught the same way (creature-the-indenture).
 Enrolled animals that are driven off are back on the grounds within the hour, as enrolled people are.
+
+The release in "Counted twice" follows the rule in the notes of creature-the-indenture. One release can list all the animals, and the party's own papers go last.
+
+Possible answers: what is culling the herd in "The thinned herd"?
+
+A ruin-cat has learned to take the last animal to turn. She is well fed. She startles the herd into a muster to teach her half-grown cubs, and takes one animal each time. There are paw marks of two sizes under each carcass.
+
+A herder kills one animal at each muster and leaves it to be found. He wants drovers to be frightened off the road so that he can keep the grazing for his own herd. Each carcass has a knife cut across the hock, and he is the one who blames wolves loudest.
