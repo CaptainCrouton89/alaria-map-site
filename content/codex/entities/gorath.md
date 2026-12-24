@@ -52,7 +52,7 @@ The Lucenia is Gorath's spine, flowing south from the Myjornis Mountains through
 
 The Droaz runs roughly parallel, further east, draining the Purlin Hills and central Jungles of Titania. The Droaz valley is Gorath's logging heartland; the great bloodwood and ironwood groves that supply the empire's construction and export industries cluster along its banks. Log rafts float downstream to coastal mills and export docks.
 
-The Torga drains the southeastern jungle between the Bata Nujo and Deserted Hills, emptying near the eastern coast. The youngest of Gorath's river corridors, the Torga valley has been actively settled over the past three generations as the empire pushes toward Nashua. It carries heavy military traffic alongside colonial barges and commerce.
+The Torga drains the southeastern jungle between the Bata Nujo and Deserted Hills, and reaches the sea at Ageito, on the southern coast. Its lowest stretch, below Aviz, is called the Sharma River. The youngest of Gorath's river corridors, the Torga valley has been actively settled over the past three generations as the empire pushes toward Nashua. It carries heavy military traffic alongside colonial barges and commerce.
 
 #### The Hill Regions
 
@@ -77,3 +77,4 @@ The jungle sustains Gorath: its timber, its exotic resources, its very identity 
 <!-- author-notes -->
 - Sea of Selagos was misspelled Selegos.
 - The Jungles of Titania used to lie between the Lucenia and the Droaz. The map letters them from the Poison Hills across the Lucenia toward the Droaz, as their own page says.
+- The map letters the lowest stretch of the Torga as the Sharma River and brings it to the sea at Ageito. The page used to end it near the eastern coast.

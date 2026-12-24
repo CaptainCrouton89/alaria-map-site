@@ -6,7 +6,7 @@ blurb: "A forested, hilly island at the southern end of the Tyvern Isles, where 
 coordinates: [42, 321]
 zoomLevel: 3
 relations:
-  - { rel: spatial, kind: within, target: "3341" }
+  - { rel: spatial, kind: within, target: "3342" }
   - { rel: culture, kind: inhabitedBy, target: "race-tuktuk" }
   - { rel: culture, kind: inhabitedBy, target: "race-human" }
 review:
@@ -19,3 +19,6 @@ The Tuktuk live in the eastern forest and along its shores. The hills and the we
 People here live on fish, goats and garden plots cleared from the forest. There are no roads. Neighbors a day or two apart use footpaths, and everyone else goes by boat around the coast. Hill people and Tuktuk trade with each other at [[manual-mpii4p95-djfp5|Ugna]], at the head of the southern inlet. [[manual-mpii525k-vij2i|Trokos]], at the head of the northern one, is the fort where the forest Tuktuk shelter in wartime.
 
 The island's one great source of wealth is [[3471|Ribwood Forest]]. Ships built from its timber cannot be set on fire, and merchants and pirates pay enough for it that logging crews keep coming. The Tuktuk do not allow the trees to be cut. Warriors from [[manual-mpii4y56-cn0qu|Minos]], on the east coast, ambush the crews in the forest, while [[manual-mpii4rag-r2a5e|Mkoto]], on the south coast, lets them land and sells them food. The two villages are kin and have argued about it for as long as the loggers have been coming.
+
+<!-- author-notes -->
+- Region set to the Seacleft Coast, which lists Eskiloko among its islands. It was Upoceax.

@@ -32,8 +32,8 @@ Flurin stretches roughly 120 miles north to south, a scattered constellation of 
 ### Major Settlements
 
 - **Azulora** (capital): Spiral of coral towers rising from a submerged volcanic cone. Population ~8,000.
-- **Watalina**: Surface-accessible trade port, primary interface with Atriik.
-- **Ashenia**: Northern fishing village near the Darkened Coast.
+- **Watalina**: Northernmost settlement, a surface-accessible trade port, primary interface with Atriik.
+- **Ashenia**: Fishing village between Watalina and Azulora.
 - **Voltunis**: Southern border town at the Passage Gardens.
 
 ### Character
@@ -41,3 +41,7 @@ Flurin stretches roughly 120 miles north to south, a scattered constellation of 
 More cosmopolitan than Glador, more commercially-minded than Pelaria. Flurin has developed extensive infrastructure for air-breathers and maintains the closest relationships with surface nations. The Pelaendor subrace dominates, their practical pragmatism suited to constant dealings with outsiders.
 
 See Flurin (State) for governance, culture, and political details.
+
+<!-- author-notes -->
+- Watalina is painted north of Ashenia. The page used to make Ashenia the northern village.
+- Ashenia is no longer called near the Darkened Coast, which is about 260 miles away by pin.

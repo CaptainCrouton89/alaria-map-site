@@ -15,4 +15,7 @@ The slave ship Constanza is stuck on the sandbar at Ork Navis. When her captain,
 
 He owes money on them and wants them alive. Vormak, who speaks for them, has answered through the planks that they will come out when there are boats alongside and no Gorathi on deck.
 
-The only boats belong to the village. Its people are free Drasnians, left alone because they sell fish and water to passing ships. Their headwoman, Kelda, could take everyone to Agorf Island, forty-five miles across the Torgan Passage, in two nights. Gorath would burn the village for it, so her own hundred and thirty people would have to go too. About half are willing.
+The only boats belong to the village. Its people are free Drasnians, left alone because they sell fish and water to passing ships. Their headwoman, Kelda, could take everyone to Agorf Island, about twenty-six miles across the Torgan Passage, in two nights. Gorath would burn the village for it, so her own hundred and thirty people would have to go too. About half are willing.
+
+<!-- author-notes -->
+- Agorf Island is about 26 miles away on the map. The page used to say 45.

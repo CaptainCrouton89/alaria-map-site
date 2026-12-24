@@ -19,7 +19,7 @@ review:
 ---
 Tornia is the northernmost of the three Ofrenian kingdoms. It controls the island's richest coastal lowlands and its most active northern ports. Queen Alisandra rules from the capital at Catalina, on a river delta at the western end of Gem Crest Bay. The kingdom takes its name from the older town of Tornia, which overlooks the same bay.
 
-Tornia is the most densely settled of the three kingdoms. Northpoint stands on the coast at the island's northern tip, and Oakheart lies inland near Blue Lake. The other main settlements are Milthras, Ylidor, the paired market towns of Riverton & Bexley, and Corvalin, the merchant quarter just below Catalina.
+Tornia is the most densely settled of the three kingdoms. Northpoint stands on the coast at the island's northern tip, and Oakheart lies inland near Blue Lake. The other main settlements are Milthras, Yelsdee, the paired market towns of Riverton & Bexley, and Corvalin, the merchant quarter just below Catalina.
 
 The kingdom's only land border is with Sylke, which lies to the south and southwest and keeps to itself. Sylke stretches from one coast to the other, so it separates Tornia from Joswik, the southern kingdom ruled by Alisandra's brother Edric. The border is openly contested. It has shifted over the years through negotiation and skirmish, and it holds now only because Alisandra has fortified it. She expects her war to be with Edric, and to reach Joswik her army has to cross Sylke or go by sea.
 
@@ -31,4 +31,4 @@ What reaches her from Edric's court is a steady run of insults and withdrawn off
 - Border corrected to the painted map. The page used to give Tornia a contested southern border with Joswik and put Sylke to the west. The map draws Sylke from the west coast to the Ofrenia Passage, between the other two, so Tornia and Joswik do not touch. The contested, fortified line is therefore the one with Sylke. The `borders` edge to Joswik (630) was removed.
 - Catalina corrected from "the northern coast" to the western end of Gem Crest Bay, where the map paints it.
 - The page used to say the kingdom has eight settlements. The map paints about twenty inside the border, so the count was removed.
-- Mithras and Ryerton corrected to Milthras and Riverton, the painted spellings.
+- Milthras, Riverton and Yelsdee are the painted spellings.

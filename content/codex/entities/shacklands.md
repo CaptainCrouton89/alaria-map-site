@@ -37,7 +37,7 @@ Gorath is a military republic that elects its emperors from among its successful
 
 Pesalolo is a large island in the far south, across the Sea of Selagos from the mainland. Gorath runs the Slaver's Coast along its southern shore and takes Drasnian dwarves from there. Three centuries as the main commodity of the Shacklands have shaped every part of Drasnian society on the island.
 
-Tamadrez, the northern half, is independent in name. It stays that way by cooperating: it hands over a levy of its own people each season and provisions the slave ships. The threat of Gorath's army keeps it obedient. The arrangement will last for as long as Gorath finds it more profitable than conquering the north outright.
+Tamadrez, the northern half, is independent in name. It stays that way by cooperating: it hands over a levy of its own people each season and sends supplies for the slave ships over the mountains, because the dragon Agtakkeri keeps the fleet out of northern waters. The threat of Gorath's army keeps it obedient. The arrangement will last for as long as Gorath finds it more profitable than conquering the north outright.
 
 #### Kyagos
 
@@ -95,3 +95,4 @@ Facts changed in the prose pass, to agree with the member pages:
 
 - Shykasas and Lyoki Ingi Ingi lie inside the region but take no part in the slave trade, as their own pages say.
 - The Jungles of Titania used to lie between the Lucenia and the Droaz. The map letters them on both sides of the Lucenia, so settlement is now along the two rivers.
+- Tamadrez's supplies go overland, as on `tamadrez`.

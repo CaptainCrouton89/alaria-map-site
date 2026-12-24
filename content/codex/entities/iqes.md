@@ -19,7 +19,7 @@ review:
   action: keep
   notes: "Coherent island-nation lore; geography corrected to the painted map (several islands; see author notes)."
 ---
-Iqes is a state of several heavily forested islands in the Seacleft Coast, about 190 miles from north to south and 160 from west to east. Ntando lies in the west. Qwonga, with the city of Simphiwe, lies in the northwest. The eastern island holds Mjiqa, the capital, and Zuko. Iqes also holds the port of Zukisani on Gyosha, the island to the north. People and goods cross between the islands by boat.
+Iqes is a state of several heavily forested islands in the Seacleft Coast, about 190 miles from north to south and 160 from west to east. Ntando lies in the west. Qwonga, with the city of Simphiwe, lies in the northwest. Vetyeka, the eastern island, holds Mjiqa, the capital, and Zuko. Iqes also holds the port of Zukisani on Gyosha, the island to the north. People and goods cross between the islands by boat.
 
 Iqes is home to the Qindo people, humans and halflings with dark bluish skin and piercing sapphire eyes. Political power lies largely with foreign-descended merchant families who control the glittering coastal cities.
 
@@ -31,7 +31,7 @@ The islands are covered in dense forest and ringed by waters that range from mer
 
 The river's upper reaches flow through traditional Qindo territory, lined with fishing villages and small farming communities. As it approaches Mjiqa, the banks become increasingly developed, with warehouses, docks, the estates of ring-holders who want river access without living in the crowded capital.
 
-**Myusha River**: The northern river, on Gyosha. It flows west through the forest and reaches the sea at Zukisani, a port on Gyosha's west coast that belongs to Iqes. Slower and broader than the Shuikra, the Myusha serves the forests of western Gyosha and the fishing grounds around the Pin Isles. The name reportedly means "gentle water" or "mother river" in old Qindo.
+**Myusha River**: The northern river, on Gyosha. It flows west through the forest and reaches the sea at Zukisani, a port on Gyosha's west coast that belongs to Iqes. Slower and broader than the Shuikra, the Myusha serves the forests of western Gyosha and the fishing grounds around the Sculpin Isles. The name reportedly means "gentle water" or "mother river" in old Qindo.
 
 The Myusha valley is more integrated than the Shuikra. Qindo and foreign-descended communities mix more easily here, the result of generations of intermarriage and shared economic interests. Zukisani, at the river's mouth, reflects this relative harmony.
 
@@ -53,3 +53,4 @@ The Myusha valley is more integrated than the Shuikra. Qindo and foreign-descend
 - Menzi was a river town on the Shuikra here. The map letters it on a small island north of Mjiqa.
 - Feza was in the southern interior here. The map puts it on the east coast of Ntando.
 - Qindo skin is dark bluish, as on `race-human-qindo`. The page used to say dark-skinned.
+- Vetyeka is the name painted on the eastern island.

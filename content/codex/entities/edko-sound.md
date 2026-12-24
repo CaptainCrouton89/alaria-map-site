@@ -29,7 +29,7 @@ Enavadi families have worked the same grounds for generations, their territories
 
 Edko Sound is not always calm. When storms break across the Floss Islands, the resulting chop can be deadly to small boats. The currents reverse twice yearly in ways that affect fish movements for weeks. Certain wind patterns create standing waves that can swamp an unwary vessel.
 
-Every Enavadi fisherman learns to read these moods. The old tide-charts maintained by Krizan village record generations of observations: current patterns, storm approaches, seasonal shifts. These charts are copied but never sold; they represent accumulated knowledge that outsiders cannot simply purchase.
+Every Enavadi fisherman learns to read these moods. The old tide-charts maintained by Krizán village record generations of observations: current patterns, storm approaches, seasonal shifts. These charts are copied but never sold; they represent accumulated knowledge that outsiders cannot simply purchase.
 
 Outsiders who attempt to fish Edko Sound without local knowledge rarely succeed. The waters look deceptively simple: calm, sheltered, full of fish. But the fish move in patterns that follow the currents, and the currents follow rules that take years to learn. Visiting fishermen typically give up within a season, convinced their Enavadi counterparts are using magic. They're not. They're using a thousand years of watching the same water.
 

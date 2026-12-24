@@ -31,4 +31,4 @@ GM lever (live, unresolved): Corvalin's war-risk pricing is an undeclared econom
 
 References updated this wave so the rename is consistent: ofrenia-tornia.md settlement list (Besnoumeru → Corvalin). The Izzus references in artifact-the-labyrinth.md and creature-hourbound.md that pointed at "the merchant district of Tornia" were repointed to Besnoumeru-in-Nektuna (2561), since that identity no longer lives here.
 
-Onomastics: "Corvalin" is a coined Romance-family human name (per onomastics-human.md Family 1: soft consonants, -in terminal attested in Gezzerin/Inavolin), chosen to sit with Tornia's other Romance members (Catalina, Milthras, Ylidor). grep -rli collision check: clean.
+Onomastics: "Corvalin" is a coined Romance-family human name (per onomastics-human.md Family 1: soft consonants, -in terminal attested in Gezzerin/Inavolin), chosen to sit with Tornia's other Romance members (Catalina, Milthras, Yelsdee). grep -rli collision check: clean.

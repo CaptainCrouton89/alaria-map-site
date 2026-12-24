@@ -9,7 +9,7 @@ sources: ["all_sections_formatted/Clueanda.md#L1503"]
 relations:
   - { rel: polity, kind: capitalOf, target: "630" }
   - { rel: spatial, kind: within, target: "630" }
-  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human kingdoms; royal governance (King Salomor, Prince Izeran, Queen Alisandra) and named human political structures described" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human" }
 review:
   aiWritten: true
   archetype: ai-ok
@@ -24,3 +24,4 @@ Since Tornia's army began to gather, Padena has swelled with refugees. Tent citi
 
 <!-- author-notes -->
 - Tornia has not invaded yet, so the refugees now date from the gathering of its army.
+- The relation note about who lives here named King Salomor and Prince Izeran, who are not Ofrenian.

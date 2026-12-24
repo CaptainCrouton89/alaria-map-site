@@ -23,7 +23,8 @@ The Twin Throne sits at the exact center, a palace of fused glass and sandstone.
 
 **Population**: ~45,000
 
-The city is famous for its glass—windows, vessels, lenses, and art pieces of extraordinary clarity and color. The foundries run day and night, drawing on the ley line's power. Glass caravans depart weekly for the coastal ports and the dwarven cities to the northwest.
+The city is famous for its glass—windows, vessels, lenses, and art pieces of extraordinary clarity and color. The foundries run day and night, drawing on the ley line's power. Glass caravans depart weekly for the coastal ports and the dwarven cities to the north.
 
 <!-- author-notes -->
 - The city stands about 30 miles west of the Ley Line of Fire, as painted. The page used to put the city across the line and the palace directly over it.
+- The dwarven cities are north, as painted. The page used to say northwest.

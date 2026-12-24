@@ -39,7 +39,7 @@ The Seacleft Coast is an archipelago region. Its major islands and island-groups
 - **Enavadi**
 - **Linas**: a city-state in the Starfish Isles, and the northernmost state
 
-Smaller formations scattered throughout: The Pin Isles, The Floss Islands, The Scattered Islands, Starfish Isles, Torguli Islands, Shardmaw Isles, Golem's Teeth.
+Smaller formations scattered throughout: The Sculpin Isles, The Floss Islands, The Scattered Islands, Starfish Isles, Torguli Islands, Shardmaw Isles, Golem's Teeth.
 
 #### Terrain
 
@@ -77,5 +77,5 @@ The Shardmaw Isles are escalating from tolerated piracy to organized raiding. Re
 - Eskiloko was a northeastern neighbor here. The map paints it as an island between the Tyvern Isles and Petrona Septia Island, so its border edge is removed and it is in the list.
 - The Bejeweled Sea was the eastern water here. On the map it is southeast, and the Chykos Strait and the Agreben Sea are on the east.
 - Linas, not Enavadi, is the northernmost state. It is about 49 miles north of Edkovic.
-- The Pin Isles are uninhabited, so they take no side against Iqes.
+- The Sculpin Isles are uninhabited, so they take no side against Iqes.
 - Iqes is several islands on the map. The river was spelled Shulka here, and the map paints Shuikra.

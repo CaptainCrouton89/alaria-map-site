@@ -13,10 +13,10 @@ The defining feature of western Mueras: a maze of channels threading between cli
 
 No captain unfamiliar with these waters attempts Labyrinth Sound without a licensed pilot. The pilot guilds are controlled by the merchant-kings—each house maintains pilots for their section of the Sound, and passage fees fund the oligarchy. Killing a rival's pilots is often more effective than killing the rival himself.
 
-The major passages, from north to south:
+The major passages and inlets, from north to south:
 - **Hammer Passage**: Northern entry, controlled by House Hammren from the twin fortress-ports
 - **Hennipin Gate**: The passage up Cliff Reach to Hennipin and the overland road to Bazz, controlled from Hennipin
-- **Kelwin Throat**: Narrows, notoriously difficult, controlled from Kelwin
+- **Kelwin Throat**: A short dead-end inlet, notoriously difficult, with Kelwin at its head. No route passes through it, but House Vethros trains its pilots there
 
 ##### Cliff Beach
 
@@ -24,3 +24,4 @@ A rare stretch of accessible shoreline along the western edge of Labyrinth Sound
 
 <!-- author-notes -->
 - Hennipin is painted north of Kelwin, on Cliff Reach. The page used to list the Hennipin Gate last, as a southern passage into Corpse Bay.
+- The Kelwin Throat is the inlet that ends at Kelwin, as painted. The page used to list it as a passage.
