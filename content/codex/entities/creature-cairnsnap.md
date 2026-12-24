@@ -2,7 +2,7 @@
 id: "creature-cairnsnap"
 name: "Cairnsnap"
 entityType: creature
-blurb: "A rooted grave-meadow bloom that fattens on buried dead and snaps its husk shut on whatever crops the too-rich grass above."
+blurb: "A rooted plant that feeds on the buried dead in grave-meadows and snaps its husk shut on animals that graze the rich grass above."
 tags: ["creature", "plant", "grass", "ambush", "brute"]
 weight: minor
 atmosphere: nature
@@ -15,15 +15,15 @@ review:
   aiWritten: false
   action: keep
 ---
-A cairnsnap is a rooted plant that grows in mass-graves and eats the things that come to graze them. It looks like nothing — a low fat tangle of grave-grass and bracken, lusher than the meadow around it because its roots run straight down into the buried dead and draw up what no thin steppe soil could give. That richness is its lure. Grazing animals favor the deep green over a battlefield-meadow, crop their way toward the lushest patch, and reach the cairnsnap, whose husk has been lying open and flat as ground the whole time and which closes over a feeding muzzle faster than a thing can pull its head back.
+A cairnsnap is a rooted plant that grows in mass graves and eats the animals that come to graze there. From above it looks like a low, fat tangle of grave-grass and bracken, lusher than the meadow around it because its roots run straight down into the buried dead and feed on them. The thin steppe soil could never grow grass that rich on its own. Grazing animals prefer the deep green, so they crop their way across the meadow toward the lushest patch, where the cairnsnap's husk lies open and flat against the ground. When an animal puts its muzzle down to feed, the husk closes on it faster than the animal can pull its head back.
 
-It cannot move. A cairnsnap is rooted where it grew and will die where it grew; it has no ambush in it but stillness and the bait of better grass. What it has instead is hold and patience. The closed husk is fibrous and strong, and a caught beast thrashes itself bloody against it while the plant works tighter and crushes, in no hurry, drawing the body down to rot into the same root that lured it. A grave-meadow thick with cairnsnaps reseeds itself this way: the richest fields over the oldest battles carry the most of them, because every kill the husks make is another body fed into the ground that grows the next bloom. The Meadow of Laughing, where the dead lie close as cordwood under the grass, grows them by the hundred.
+A cairnsnap can never leave the spot where it grew, so it depends on stillness and good grass to bring prey within reach. Once the husk has closed, it is fibrous and strong enough to hold a beast that is thrashing itself bloody. The plant slowly tightens until it has crushed its catch, then draws the body down to rot among its roots. Each kill puts another body into the ground to feed the next bloom, which is why the richest fields over the oldest battles have the most cairnsnaps. In the Meadow of Laughing, where the dead lie close as cordwood under the grass, they grow by the hundred.
 
-People who work such fields treat a cairnsnap the way they treat a covered well — a known hazard you learn the look of and step around. The richest, flattest, greenest patch in a grave-meadow is the one you do not let your animals into, and a herder who keeps to the thinner grass keeps his stock. Burned out it stays dead; cut at the crown it dies; the only people it reliably takes are the ones who do not know that the best grass on a killing-field is the most dangerous.
+People who work these fields treat a cairnsnap the way they treat a covered well. They learn what it looks like and step around it. Herders keep their animals off the richest, flattest, greenest patch in a grave-meadow and graze them on the thinner grass. A cairnsnap can be killed for good by burning it out or cutting it at the crown. The people it catches are mostly strangers who do not know that the best grass on an old battlefield is the most dangerous.
 
-*The good grass over the grave.* A drover crossing the Meadow of Laughing has lost three beasts to the lush ground and means to burn a path of safe grazing through the field, but the meadow is a war-grave the local dead still tend, and the people who keep it answer a fire across their ancestors the way they would answer grave-robbing.
+*The good grass over the grave.* A drover crossing the Meadow of Laughing has lost three beasts to the lush ground and means to burn a path of safe grazing through the field. The meadow is a war-grave, and the local people still tend the dead in it. They will answer a fire set across their ancestors the way they would answer grave-robbing.
 
-*The richest acre.* A grain factor wants the deep soil under a cairnsnap field broken for planting, having worked out that ground which grows grass that good would grow a fortune in barley — and has not understood that the soil is rich because it is full of the dead and guarded by the blooms that feed on them, and that clearing it means pulling a hundred husks off a hundred buried soldiers.
+*The richest acre.* A grain factor wants the deep soil under a cairnsnap field broken for planting, having worked out that ground which grows grass that good would grow a fortune in barley. He has not understood that the soil is rich because it is full of the dead, or that the blooms feeding on them will snap at anyone who comes to clear it. Breaking the field means pulling a hundred husks off a hundred buried soldiers.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
