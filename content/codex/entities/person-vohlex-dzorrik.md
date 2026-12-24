@@ -2,7 +2,7 @@
 id: "person-vohlex-dzorrik"
 name: "Vohlex Dzorrik"
 entityType: person
-blurb: "The covenant-breaker — a Dzobi-frontier raptor-rider who would wield or free the buried demon against caste-kingdom Kazül rather than banish it home."
+blurb: "A Gozi raptor-rider from the Dzobi border who broke with the Canyon Covenant. He wants to turn the demon buried in Kazül against the kingdom instead of sending it home."
 weight: minor
 tags: ["npc"]
 relations:
@@ -11,11 +11,23 @@ review:
   aiWritten: false
   action: keep
 ---
-Vohlex Dzorrik rode the Dzobi border longer than anyone the covenant would care to admit, and the border is where he lost his faith. The Dzobi Lands are the most remote stretch of Zintacas, the southwestern frontier where the canyons run down into Kazül, and for years his work was to watch that edge. What he watched was the caste-kingdom creeping onto it — Kazüli toll-houses and customs men where there had been open canyon, a rigid order of nobles and trapped laborers pressing north against ground the tribes once held without asking anyone's leave. The keepers up in the high canyons reckon the buried thing by the law of death. Vohlex came to reckon it by the border.
+Vohlex Dzorrik is a Gozi raptor-rider who has broken with the Canyon Covenant, the death-keepers of Zintacas. The covenant wants to banish the demon buried under Kazül's desert. Vohlex wants to use it against Kazül.
 
-He broke with the covenant over the one act it was built to perform. The keepers hold the sending so the demon can be returned to Malstaris and the sacrilege undone; Vohlex holds that the demon is the only weapon that could ever answer Kazül for the border, the toll, and the laborers it buries alive in a class they are born into. Send it home, and the tribes throw away the one thing the desert kingdom truly fears. So he would keep it instead — wield it, if a master's key can be put in his hand, and free it onto Kazül if it cannot. To him the sending is not sacred knowledge but a surrender the keepers have rehearsed for generations, and Nyka Vyntheryx's level certainty is the surrender wearing the face of a rite.
+He rode the Dzobi border longer than anyone in the covenant cares to admit. The Dzobi Lands lie southwest of the canyons, on the Kazül side of the present border, though the Gozi still count them as the most remote part of Zintacas. For years his work was to watch that edge, and he saw Kazül creep across it. Toll-houses and customs men appeared in what had been open canyon. Behind them came the kingdom's caste order, with its nobles and its trapped laborers, pushing northeast onto ground the tribes had once held without asking anyone's leave. The keepers in the high canyons judge the demon by the law of death, which says it must go back where it belongs. After those years on the border, Vohlex came to judge it by what it could do to Kazül.
 
-This is a real schism, not a difference of temper. He is a raptor-rider, which means he answers to no canyon and can be at the circle from anywhere; his grievance is true, which is what makes him dangerous to argue with; and he is correct that the covenant would rather lose the weapon than keep it. At the climax he is the loose hand — a fourth claimant who might converge with the freeing-cult to break the binding for his own ends, or seize the heir's re-keying and turn the demon on the kingdom that has been eating his frontier. The covenant has not unmade him and does not discuss him. That a death-keeping order produced the one Gozi who would chain the dead thing back into the world, for cause, is left open, because no keeper has an answer to the part of his case that is true.
+### The break with the covenant
+
+The covenant's keepers memorize the sending, the knowledge of how to return a bound demon to Malstaris, the plane of shadows it was taken from. They mean to use it on this demon and undo the sacrilege of its capture. Vohlex believes the demon is the only weapon that could make Kazül answer for the border, the tolls and the laborers it traps for life in the class they were born into. If the keepers send it home, he argues, the tribes will have thrown away the one thing Kazül truly fears.
+
+His first choice is to command the demon himself. The Ederhi binding that holds it can be rewritten to name a new master, and he wants that master to be him. If that cannot be done, he will free the demon and let it loose on Kazül. He regards the sending as a surrender that the keepers have rehearsed for generations and mistaken for a sacred rite. When Nyka Vyntheryx, the keeper sent to perform it, speaks of it with her usual calm certainty, he hears her giving up.
+
+The covenant has not cast him out, and its members do not discuss him. They have no answer to the part of his case that is true. Kazül really has taken the land, and the covenant really would rather lose the weapon than keep it. The keepers also cannot explain how an order sworn to send the demon home produced the one Gozi who would keep it chained in the living world, and with good cause.
+
+### At the binding-circle
+
+Vohlex answers to no canyon tribe, and his raptor can bring him to the demon's binding-circle from anywhere. Three other parties want the demon. Nyka means to banish it. The Unbinding, a cult among the laborers digging toward the circle, means to free it. Prince Izeran of Kazül has hired a binder to rewrite the binding in his own name.
+
+Vohlex is the fourth claimant, and he could go either of two ways. He might join the cult in breaking the binding, since a freed demon loose in Kazül serves his purpose too. Or he might seize the prince's rewriting for himself and turn the demon on the kingdom that has been taking his frontier. Anyone who tries to talk him out of it has to begin by admitting that his grievance is just.
 
 <!-- author-notes -->
 - New NPC for "The Engine in Chains" — the lore-complication inversion (canon-required per `.claude/rules/lore-complication.md`): the named, grounded exception that breaks the covenant's rule. Wildcard at the climax (fourth claimant / converges with the Unbinding). Non-pinned (off-map cast), no coordinates.
@@ -27,3 +39,4 @@ This is a real schism, not a difference of temper. He is a raptor-rider, which m
   - Byname "Dzorrik": a frontier byname derived from the canon place-name Dzobi (Dzobi Lands, the SW Zintacas frontier he rides) — Dzo- onset lifted directly from "Dzobi" (so the Dz- onset is grounded in an existing in-locale canon proper noun, not extrapolated) + hard exotic -rrik terminal (doubled -rr-, hard k stop — within the gnome exotic palette; uses none of the forbidden dwarven umlauts or orc apostrophes). The sheet's "outsider-coined geographic label that sticks" custom, extended to a toponymic rider-byname ("Dzorrik," of the Dzobi border).
   - Collision check: `grep -rliE "vohlex|dzorrik"` across `content/codex/entities/` and `docs/` returned zero. Clean.
 - Did NOT run `alaria-codex build`.
+- PROSE PASS, facts changed: (1) The page put the Dzobi Lands inside Zintacas. The painted border runs northeast of the "Djobi Lands" label, so they are drawn on the Kazül side; the page now says so and keeps "the most remote part of Zintacas" (`dzobi-lands.md`) as the Gozi's own reckoning. (2) Kazül pushes northeast, not north: Zintacas lies northeast of it on the map and in `kazu-l.md`. (3) The Unbinding, Izeran and his binder, previously only alluded to, are named from `faction-the-canyon-covenant.md`.
