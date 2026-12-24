@@ -25,7 +25,7 @@ A frozen, windblasted wasteland in the northwestern Northlands, Anu'Itiklik stre
 
 Anu'Itiklik is more than cold; it is scoured. The relentless wind strips away anything not rooted or weighted down. Snow doesn't accumulate here; it blows horizontally across the permafrost in a perpetual white blur. Exposed rock is polished smooth. Anything left on the surface for more than a few days will be worn to nothing or buried beneath drifts that form and vanish with the shifting gales.
 
-The region sits in the wind-shadow of no mountains. Air currents from the North Sea and the polar wastes beyond the Nysanna Range converge here, creating a natural wind tunnel hundreds of miles wide. The Atowatowa say the wind here is the breath of the dead, exhaled from Celestia and sweeping south to remind the living that all things pass.
+The region sits in the wind-shadow of no mountains. Air currents from the North Sea, beyond the Nysanna Range, converge here, creating a natural wind tunnel hundreds of miles wide. The Atowatowa say the wind here is the breath of the dead, exhaled from Celestia and sweeping south to remind the living that all things pass.
 
 #### The Atowatowa
 

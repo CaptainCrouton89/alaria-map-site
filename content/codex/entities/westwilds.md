@@ -66,7 +66,7 @@ In spring and autumn the population can pass a thousand. The visitors are mostly
 
 ### Seyiki
 
-The Seyiki are a nation of dragonfly-riding gnomes, spread among the Chakatann pillars in the western Piktiniti Desert. They sell crystal, chitin, and locust-flour through the port of Jüt.
+The Seyiki are a nation of dragonfly-riding gnomes, spread among the Chakatana pillars in the western Piktiniti Desert. They sell crystal, chitin, and locust-flour through the port of Jüt.
 
 ### Twaan Forests
 
@@ -80,3 +80,4 @@ An Earth leyline sustains the three Twaan Forests in the dry northeast, where th
 - Cut the section on Laeire, a city-state with no page, no pin and no other lore.
 - Shazuihn is no longer called heavily forested, matching `shazuihn`.
 - Toilir and Peri Selir follow their own pages.
+- Chakatana is spelled as on the painted map (was Chakatann).

@@ -28,7 +28,7 @@ Merchant houses have discussed opening a trading post at Inteus. So far the curs
 
 **The Coral Maze**: Shallow reefs extend miles from shore, with channels that shift seasonally as storms rearrange the coral. Local knowledge is essential.
 
-**Jungle Rivers**: The Mote and several smaller waterways dump fresh water and debris into the gulf, creating unpredictable currents and reducing visibility near shore.
+**Jungle Rivers**: The Mote, the Ngyruin and several smaller rivers dump fresh water and debris into the gulf, creating unpredictable currents and reducing visibility near shore.
 
 **Weather**: Sudden tropical squalls blow in from the open sea with little warning. The gulf's shallow waters become violent chop in heavy weather.
 
@@ -36,7 +36,7 @@ Merchant houses have discussed opening a trading post at Inteus. So far the curs
 
 ### Settlements
 
-The only permanent settlement on the gulf's mainland shore is **Inteus**, an Enapay town at the mouth of the Mote, which the Dwelyn call the Ishtar. **Lise**, the capital of Enapay, is about fifty miles inland to the northeast, at the head of the river's delta. Naruaghin raiders watch the lower river and the coastal waters are cursed, so few ships ever put in at Inteus. Naruaghin fishing camps dot the coast temporarily, abandoned when the tribes move or when dragon activity increases.
+The only permanent settlement on the gulf's mainland shore is **Inteus**, an Enapay town at the mouth of the Mote, which the Dwelyn call the Ishtar. **Lise**, the capital of Enapay, is about fifty miles inland to the northeast, at the head of the river's delta. Naruaghin raiders watch the lower river and the coastal waters are cursed, so few ships ever put in at Inteus. The [[ngyruin|Ngyruin]], the largest river of the East Naruaghin, reaches the gulf about seventy miles west of the town, and the tribes farm its lower banks. Naruaghin fishing camps dot the coast temporarily, abandoned when the tribes move or when dragon activity increases.
 
 Ambitious merchants occasionally anchor in the gulf's eastern reaches, trading with whatever Naruaghin are willing to approach. These transactions are tense, brief, and conducted with weapons visible on both sides.
 
@@ -44,3 +44,4 @@ Ambitious merchants occasionally anchor in the gulf's eastern reaches, trading w
 - Inteus, an Enapay town, is painted at the mouth of the Mote (lise, enapay). The page used to say that the gulf had no settlements.
 - The route through the gulf would open direct trade between the Greenwater Isles and Enapay. The page used to say it would shorten voyages to the western mainland, which lies on the other side of the Ishnit peninsula.
 - The map letters the river Mote. Ishtar is its Dwelyn name, and the page used to give only that.
+- The Ngyruin is painted as a large river, with its mouth about 70 miles west of Inteus. The page used to name only the Mote.

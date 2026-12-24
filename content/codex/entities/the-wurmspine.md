@@ -21,12 +21,15 @@ The massive mountain range that forms Tarkhon's northern frontier, separating th
 - **Murth**: The dual mountains of Mt. Disyus and Mt. Arn, home to Rhea scholars and human merchants
 - **Wurn Mountains**: Eastern alpine range home to the Stone Men
 - **Fireknife Mountains**: Volcanic range northeast of the Wurn, marking Kerwin's border
-- **Freedom's Way**: Mountain passes and highlands west of Vogenfeld
+- **Freedom's Way**: Unguarded mountain passes in the east, about 450 miles from Vogenfeld
 - **Silver Hills**: Rolling mineral-rich highlands
 - **Mt. Thryke**: Major peak in Morgnor's Cradle territory
 - **Morgnor's Cradle**: Dragon-ruled mountains northwest of Thespia
-- **Hills of Nowhere**: Remote highland region
+- **Hills to Nowhere**: Remote highland region
 - **Kobuk**: Mountain territory home to surviving Coghead goblins
 - **Hills of Hellion**: Treacherous peaks along the range's edge
 
 The Wurmspine serves as both barrier and boundary—protecting Tarkhon from northern invasion while defining the limits of imperial influence. Control of the Wurmspine passes has determined the fate of empires; the dwarves of Vogenfeld have held these passes for centuries, though their loyalty grows strained as Tarkhon forgets its obligations.
+
+<!-- author-notes -->
+- Freedom's Way was placed west of Vogenfeld. The map paints it about 450 miles east of there. The Hills to Nowhere were called the Hills of Nowhere.

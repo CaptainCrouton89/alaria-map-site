@@ -19,8 +19,8 @@ The Royko rises in the Remakemizi Mountains and flows southwest past Noka, Gomat
 #### Tributaries
 
 **From the North (Kadrokan territory):**
-- **Moiatai River**: Drains the Lonesome Lake region and joins the Royko near Gaku
-- **Hurikono**: Stream system feeding the Moiatai
+- **Moiatai River**: Comes down from the Morygun Mountains through the Penor Syalki and joins the Royko just above Gaku
+- **Hurikono**: Comes down from the hills north of Lonesome Lake, passes near the lake and joins the Moiatai about twenty miles above Gaku
 
 **From the East:**
 - **Sikuri River**: Comes down from the Remakemizi Mountains past Ponoigari, Arigaska and Dranabaru, and joins the Royko in the Bloodswamp
@@ -49,3 +49,4 @@ In Kadrokan territory, the upper tributaries support limited boat traffic—prim
 - Upper course: the map letters the river through Seyezka and Ibasaka Royko River. The page used to call that stretch the Noara and start the Royko at the Bloodswamp. The Moiatai was spelled Molotai.
 - Source: the map paints two streams from the Remakemizi Mountains meeting between Noka and Gomato, and letters neither. The one through Noka is taken as the Royko, because Noka's page puts the town on the upper Royko. The page used to give no source.
 - The Sikuri is painted coming from the mountains in the east, and the Lagasuki joins it at Arigaska. The page used to list the Sikuri as a southern tributary from the north.
+- The Moiatai is painted coming from the Morygun Mountains through the Penor Syalki, and the Hurikono passing near Lonesome Lake. The page used to bring the Moiatai from the country around the lake.

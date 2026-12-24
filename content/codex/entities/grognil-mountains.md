@@ -19,7 +19,7 @@ The Grognil Mountains are a rugged, uninhabited range in the southwest of the Sa
 
 ### Why nobody lives here
 
-Winters in the Grognil are brutal and the summers are short. The Caffas Mountains have hot springs and thermal vents that make their cold survivable, but the Grognil has none. Water is scarce, and most of it is frozen solid for the greater part of the year. The exception is Larsoia Lake, in the center of the range, where underground springs keep some of the water open.
+Winters in the Grognil are brutal and the summers are short. The Caffas Mountains have hot springs and thermal vents that make their cold survivable, but the Grognil has none. Water is scarce, and most of it is frozen solid for the greater part of the year. The exception is Lysosia Lake, in the center of the range, where underground springs keep some of the water open.
 
 The force leyline that gives the Ironbound of the western Caffas their magic runs through the eastern Grognil before it reaches their territory. They occasionally send patrols along that side of the range, but the patrols never stay long. Expeditions into the Grognil report an unease they cannot shake and a sense of being watched from empty ridgelines. Nobody has found the cause. It may be an effect of the leyline, a predator defending its territory, or something older than either.
 
@@ -34,6 +34,7 @@ Etar's Lake is the highest lake in the range, and the only ways up to it are tre
 The lake is frozen solid for most of the year. People who have camped beside it claim that shadows sometimes move beneath the ice, even when nothing is swimming in the water.
 
 <!-- author-notes -->
-- This page used to say that every water source in the range freezes solid for most of the year. `larsoia-lake.md` says underground springs keep sections of that lake from freezing completely, so Larsoia is now given as the exception.
+- This page used to say that every water source in the range freezes solid for most of the year. `larsoia-lake.md` says underground springs keep sections of that lake from freezing completely, so that lake is now given as the exception.
 - Open: no cause is recorded for the unease, the lost parties and moving cairns at Liar's Lake, or the four Etars and the shadows under the ice. Each needs a GM answer.
 - Etar's Lake has no pin or page of its own, and it was not found on the painted map around the range.
+- Lysosia Lake is the painted spelling. The page used to have Larsoia Lake.

@@ -25,7 +25,7 @@ Aknimchuk runs about 440 miles from north to south, from the top of Scheyolonae 
 
 #### Strange waters, stranger fauna
 
-The volcanic ground does not make Aknimchuk hospitable. It makes it strange. Vents, hot springs, and pockets of buried heat sustain creatures that live nowhere else and tolerate nothing milder. Ice salamanders the size of hounds den in the caves of northern Scheyolonae and hunt in packs. Things adapted to ash and sulfur hold the volcanic slopes. In central Scheyolonae the Iceburn Lakes never fully freeze, and their water scalds and freezes the skin at the same touch, faintly luminous on dark nights and prized by the few alchemists who can get a flask of it south. Between the fire and the ice there is little a person could eat, and a great deal that would happily eat a person.
+The volcanic ground does not make Aknimchuk hospitable. It makes it strange. Vents, hot springs, and pockets of buried heat sustain creatures that live nowhere else and tolerate nothing milder. Things adapted to ash and sulfur hold the volcanic slopes. In central Scheyolonae the Iceburn Lakes never fully freeze, and their water scalds and freezes the skin at the same touch, faintly luminous on dark nights and prized by the few alchemists who can get a flask of it south. Ice salamanders the size of hounds den in the caves among the lakes and hunt in packs. Between the fire and the ice there is little a person could eat, and a great deal that would happily eat a person.
 
 #### Smokey Bay
 
@@ -42,3 +42,4 @@ Changed to match the painted map:
 - The volcanoes were said to cover the southern half. The map paints them across the west of the island, south of Scheyolonae.
 - The strait was spelled Passage of Hagol. The map prints Hagül.
 - The Tomb of Angi was called the only sign of people on the whole island. Mgryllis, typed as ruins, is painted on the northeastern arm of Friursus.
+- The ice salamanders were placed in northern Scheyolonae. The map paints their cave among the Iceburn Lakes.

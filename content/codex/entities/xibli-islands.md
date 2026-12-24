@@ -16,17 +16,17 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Gift-economy archipelago, coherent & on-theme. Geography matches map: E of Alkron Tidal Islands (4175), N open water, E toward mainland/Tarkhon coast. Lengthy with padded Military/Festival sections but internally consistent specific worldbuilding, not generic filler. Could trim length but content keeps."
+  notes: "Gift-economy archipelago, coherent & on-theme. Geography matches map: E of Alkron Tidal Islands (4175), S of Melrox Island, W of the Wastes of Al G'hesh. Lengthy with padded Military/Festival sections but internally consistent specific worldbuilding, not generic filler. Could trim length but content keeps."
 ---
 A scattered archipelago east of the Alkron Tidal Islands, where the inhabitants have built their entire culture around competitive gift-giving. The Xibli don't trade; they give, and the giving creates debts that shape every relationship.
 
 ### Position
 
-The Xibli Islands occupy waters between the Alkron Tidal Islands and the Sea of Merchants:
+The Xibli Islands occupy waters between the Alkron Tidal Islands and the Wastes of Al G'hesh:
 - **West**: The Alkron Tidal Islands
-- **East**: The Sea of Merchants and the Tarkhon coast
+- **East**: The desert peninsula of [[manual-mpkmfw20-zmzyd|the Wastes of Al G'hesh]]
 - **South**: Sheîr's northern reaches
-- **North**: Open water toward Phyndarr Sound
+- **North**: [[manual-mph9r4cg-3z250|Melrox Island]], a large grassy island whose shores also belong to the Xibli
 
 The islands are stable ground compared to their tidal neighbors, volcanic remnants with good harbors and reliable land.
 
@@ -92,3 +92,6 @@ This makes Xibli politics complicated. Attacking one family might trigger obliga
 - **Alliances**: Entering the gift system creates relationships that can be called upon later
 - **Status**: Successfully navigating Xibli gift-culture earns respect across the Western Isles
 - **Challenge**: Some merchants treat the Xibli as a game to master: can they profit within the gift system?
+
+<!-- author-notes -->
+- The map paints Melrox Island to the north and the Wastes of Al G'hesh to the east. The page used to give open water and the Sea of Merchants, which is farther away.

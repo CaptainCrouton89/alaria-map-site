@@ -24,8 +24,11 @@ Ogres stand about half as tall as a grown giant, and they built their vaults to 
 
 ### The buyers
 
-Some of the buyers are ogres. They walk for two weeks from [[3897|Ulle Alari]], where many of the survivors live, looking for a mother's loom or a tribe's festival drums. The chief charges them the same as anyone else and considers that fair. Many of his people are uneasy about it, and a looter who recognizes what an ogre is searching for will sometimes choose it as his own share and give it to her outside the gate.
+Some of the buyers are ogres. They walk for two weeks from [[3897|Ulfe Alari]], where many of the survivors live, looking for a mother's loom or a tribe's festival drums. The chief charges them the same as anyone else and considers that fair. Many of his people are uneasy about it, and a looter who recognizes what an ogre is searching for will sometimes choose it as his own share and give it to her outside the gate.
 
 ### Zremmad Khag
 
 The nearest ruin, [[3901|Zremmad Khag]], lies about eighty miles to the west. [[3880|Morgrad]]'s river rises beside it, and Morgrad says that the ruin is therefore Morgrad's. Parties from the two cities meet there every summer. So far they have thrown stones and insults, and each has gone home with whatever it could carry.
+
+<!-- author-notes -->
+- Ulfe Alari is the painted spelling. The page used to have Ulle Alari.

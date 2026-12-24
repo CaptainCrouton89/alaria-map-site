@@ -29,7 +29,7 @@ Outsiders may enter, but they keep the silence. Those who cannot are confined to
 
 Lacire's founders were survivors of the Postronamas Empire, gnomes who fled the collapse of everything their people had built.
 
-When the deep crystals beneath Enimogos broke the minds of the Postronamas leaders, the madness ran outward along the resonance network, pillar to pillar, until the empire tore itself apart inside a single generation. Most who survived it died soon after. Some climbed the Chakatann pillars and became the Seyiki. Some fled into the singing forest of Melodia. One band ran the other way, east, away from every humming stone, past the Woods of Systoril and into the Walking Forest, where no pillar had ever stood and no crystal sang. They were dying of thirst when they reached the springs.
+When the deep crystals beneath Enimogos broke the minds of the Postronamas leaders, the madness ran outward along the resonance network, pillar to pillar, until the empire tore itself apart inside a single generation. Most who survived it died soon after. Some climbed the Chakatana pillars and became the Seyiki. Some fled into the singing forest of Melodia. One band ran the other way, east, away from every humming stone, past the Woods of Systoril and into the Walking Forest, where no pillar had ever stood and no crystal sang. They were dying of thirst when they reached the springs.
 
 They drank, and the springs gave them dreams. The Waters of Vyowehr carry something of the Grayls' slow awareness, and those who drink at the source sometimes dream true. What the founders dreamed was how to live in Ierya: what to do, what never to do, how to share a forest with beings who measure time and sound on another scale. No voice struck the bargain, because the Grayls cannot bear a voice. The agreement passed through the water, in sleep. Lacireans call it the Compact.
 
@@ -57,3 +57,4 @@ What the Grayls bring is their own substance: shavings, bark, sap, and now and t
 
 <!-- author-notes -->
 - Lacire is painted in the eastern part of the Walking Forest. The page used to put it at the forest's heart.
+- Chakatana is spelled as on the painted map (was Chakatann).

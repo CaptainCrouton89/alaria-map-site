@@ -57,7 +57,7 @@ War drums announce formal conflicts, the deep booming that carries for miles, su
 
 Three lakes lie in the open country west and south of Satyr Wood, each serving as a ritual center for the surrounding territory:
 
-Noso Lake sits near the coast, fed by streams running down from the forest interior. The western shore touches the edge of Falsehaven Bay's coastal wetlands. This is where satyrs who deal with the outside world, rare as that is, conduct their business. The war-bands here are considered slightly tainted by contact with non-satyrs, but also more worldly and better supplied.
+Noso Lake sits near the coast, fed by the Blueras River. The western shore touches the edge of Falsehaven Bay's coastal wetlands. This is where satyrs who deal with the outside world, rare as that is, conduct their business. The war-bands here are considered slightly tainted by contact with non-satyrs, but also more worldly and better supplied.
 
 Pirison Lake lies in open country west of the forest, on the Blueras River about ten miles east of Noso Lake. The largest of the three lakes is also the political center of the satyrs. They hold their great seasonal gatherings here. When the moons align properly, roughly twice per year, war-bands from across Satyr Wood converge here for ceremonies that combine worship, politics, and ritualized violence. Challenges between Pipe-Lords are settled at Pirison. Alliances are forged and broken. The lake's shores have seen more satyr blood than any battlefield.
 
@@ -78,6 +78,7 @@ Satyr Wood is bounded by geography as much as by satyr choice. Falsehaven Bay to
 To the south, the forest thins into grassland, and the satyrs have little interest in open terrain that doesn't suit their fighting style. To the north lies more forest, eventually connecting to the broader wilderness of Central Aboyinzu. Satyr expansion in that direction has been slow; there's always more fighting to do closer to home.
 
 <!-- author-notes -->
+- The Blueras feeds Noso Lake, as painted. The page used to say that streams from the forest interior did.
 - The wood is about 125 by 50 miles and starts about 25 miles inland of Falsehaven Bay, as painted. The page used to say three hundred miles by seventy-five, starting at the bay.
 - All three lakes are outside the trees, as painted. The page used to put Pirison Lake in the heart of the forest.
 - Veryl Creek reaches the sea south of Falsehaven Bay and touches neither lake. The page used to join it to Pirison Lake and the Pythol.

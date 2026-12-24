@@ -3,14 +3,14 @@ id: "person-ysolveth"
 name: "Ysolveth"
 entityType: person
 weight: major
-blurb: "A Starborn who broke the order's cosmic neutrality, steering two titan-glass stars toward a convergence above the foothill city of Ilthenvar."
+blurb: "A Starborn who broke the order's cosmic neutrality, steering two titan-glass stars toward a convergence above the mountain city of Ilthenvar."
 tags: ["starborn"]
 relations:
   - { rel: cosmology, kind: inhabits, target: "plane-stars-suns-and-moons" }
 ---
 Ysolveth is a Starborn, one of the elven tenders who live inside the titan-glass stars and keep their cores burning, and Ysolveth has stopped keeping the rule that makes a tender worth trusting. For something over sixty-seven years, Ysolveth has been moving two stars on purpose.
 
-The order's whole discipline is neutrality. A tender guides a wayward star back to its appointed course and rekindles it when its light fails, and a tender takes no part in the affairs of the world below, because the work depends on the stars holding their proper places and a tender who began choosing where they should go would be a danger past reckoning. Ysolveth does exactly that. Working from within the orbs as any tender does, Ysolveth has been easing two stars off their courses and toward each other, toward a single point of convergence fixed above one place on the ground: the Nysanna foothill where the Velthari keep their watch-tower, the city outsiders call the City of Stars.
+The order's whole discipline is neutrality. A tender guides a wayward star back to its appointed course and rekindles it when its light fails, and a tender takes no part in the affairs of the world below, because the work depends on the stars holding their proper places and a tender who began choosing where they should go would be a danger past reckoning. Ysolveth does exactly that. Working from within the orbs as any tender does, Ysolveth has been easing two stars off their courses and toward each other, toward a single point of convergence fixed above one place on the ground: the valley in the [[1325|Melrin Mountains]] where the Velthari keep their watch-tower, the city outsiders call the City of Stars.
 
 The order knows the shape of this failure because it happened once before, at the largest scale there is. Koras, sole tender of the sun, broke the same neutrality to serve Bryn, the sun's awakened spirit, and held the Sunless Vigil for five centuries to draw a Xaphkiel's corruption out of the solar core and keep the light alive. Koras is revered for it. Ysolveth's break runs the other way. Where Koras broke neutrality to save the light entrusted to him, Ysolveth breaks it to bend two lights toward an end no one sanctioned and no one else can read. By the order's own reckoning that is the graver crime, and the order has begun to watch Ysolveth, quietly and from a distance, the way the cautious watch a thing they are not yet certain they can stop.
 
@@ -30,3 +30,6 @@ What Ysolveth ultimately intends is left open for the table. None of the followi
 - A devotion or a defiance. The act may be worship of something the order does not name, or a deliberate repudiation of the neutrality doctrine itself, the convergence built as proof that a tender can choose.
 
 Do not tie Ysolveth's purpose to any settled faction or cult; the point is that no one below, and no one in the order, yet knows. The Velthari layer is firm: their public lore stays at "someone is doing this, we cannot say who or why." This entity is the only place Ysolveth is named.
+
+<!-- author-notes -->
+- Ilthenvar is painted in the Melrin Mountains (was the Nysanna foothills).

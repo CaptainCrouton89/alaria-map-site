@@ -12,7 +12,7 @@ relations:
   - { rel: spatial, kind: within, target: "981" }
   - { rel: economy, kind: produces, target: "magic-twyl" }
 ---
-A vast arid expanse south of the Everwood, the Piktiniti is less a sea of sand dunes than a harsh shrubland: cracked earth, scrub vegetation, and stony barrens stretching to the horizon. The desert exists because the Everwood to the north has drained the water table dry, pulling every drop of moisture northward to feed its immortal growth.
+A vast arid expanse south of the Everwood, the Piktiniti is less a sea of sand dunes than a harsh shrubland: cracked earth, scrub vegetation, and stony barrens stretching to the horizon. The desert exists because the Everwood to the north has drained the water table dry, pulling most of the moisture northward to feed its immortal growth.
 
 #### The Twyl
 
@@ -28,7 +28,7 @@ Beneath the Piktiniti lie the ruins of the Postronamas, an ancient civilization 
 
 The Postronamas discovered that concentrated twyl does more than produce oxygen: it resonates. The crystals hum at frequencies below conscious hearing, and those who meditate in their presence can achieve extraordinary mental states. Postronamas leaders used massive crystal caves as meditation chambers, granting themselves enhanced perception, magical sensitivity, and according to some accounts, genuine psychic abilities.
 
-They built an empire spanning the western Westwilds, constructing the Chakatann pillars as a resonance network that amplified their crystal-magic to continental scales. For centuries, they dominated the region.
+They built an empire spanning the western Westwilds, constructing the Chakatana pillars as a resonance network that amplified their crystal-magic to continental scales. For centuries, they dominated the region.
 
 Then they pushed too deep.
 
@@ -60,8 +60,12 @@ Most plants in the Piktiniti are dangerous.
 
 **Heat:** The Piktiniti is searingly hot during the day and surprisingly cold at night. Temperature swings kill the unprepared.
 
-**Dehydration:** Water is scarce. The Everwood has stolen it all. Wells must be dug deep, and many water sources are actually trap plants in disguise.
+**Dehydration:** Water is scarce. The Everwood takes most of it. The [[manual-mpgh76zk-tpaqr|Husanaka River]] crosses the desert to [[4270|Kettle Bay]], but anyone who drinks from it here forgets their past. Wells must be dug deep, and many water sources are actually trap plants in disguise.
 
-#### The Chakatann Pillars
+#### The Chakatana Pillars
 
-The western Piktiniti is defined by the Chakatann region, the grid of Postronamas pillars that once formed the empire's resonance network. See separate entry.
+The western Piktiniti is defined by the Chakatana region, the grid of Postronamas pillars that once formed the empire's resonance network. See separate entry.
+
+<!-- author-notes -->
+- Chakatana is spelled as on the painted map (was Chakatann).
+- The map paints several rivers in the desert, so the Everwood takes most of the water (was all of it). The Husanaka comes from `husanaka-river`.

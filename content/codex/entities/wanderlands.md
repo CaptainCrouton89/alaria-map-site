@@ -44,7 +44,7 @@ The Wanderlands encompass several distinct zones:
 - **Eshire Moors**: Boggy moorland along the western mainland
 - **Karik Hills**: Barren hills east of Grendel Inlet
 - **Argum Hills**: Low hills on the Donclik Peninsula's eastern bulge
-- **Gray Hills**: Hills in central Grendenheim
+- **Gray Hills**: Low, empty hills north of Grendenheim, joined to the Karik Hills
 - **Snakefoot Hills**: Prominent range west of Grendenheim
 
 **The Pastoral Heart:**
@@ -126,6 +126,7 @@ Dragon's Gate offers:
 - Potential planar connections for campaigns dealing with portals, other realms, or dragon origins
 
 <!-- author-notes -->
+- The Gray Hills used to be listed in central Grendenheim. They are painted north of it.
 - The Wanderlands used to be a peninsula running south into the South Sea, with Central Aboyinzu to the north. The map has the South Sea on the north and the Thundering Mountains on the south.
 - The Troughs used to be on the Donclik Peninsula, and the Snakefoot Hills south of Grendenheim. The map paints the Troughs at the western tip of the Eshire Moors and the hills to the west of Grendenheim.
 - Serisa's Palace used to be on northern islands. The map paints it on the northwestern end of the Donclik Peninsula, joined to the rest by land.

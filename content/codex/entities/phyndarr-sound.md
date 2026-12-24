@@ -17,8 +17,8 @@ Phyndarr Sound is a broad gulf in the mainland coast and the main waterway betwe
 The Sound opens to the south and is enclosed on its other sides:
 - **West**: Migos, with the Iron Sea beyond it
 - **North**: The forested mainland of Goranyakak
-- **East**: Kerstikill in the northeast and the Plains of Oblivion in the southeast
-- **South**: Open water, then the Whisper Isles, the Mumbling Isles and the Shattered Sea
+- **East**: Kerstikiil in the northeast and the Plains of Oblivion in the southeast
+- **South**: Open water, then the Whisper Isles, the Murmuring Isles and the Shattered Sea
 
 The Sound is about 175 miles long from north to south. Its northern arm is 25 to 50 miles wide, and the southern basin spreads to as much as 140. At the northern end a channel runs around the north and west of Migos to the Iron Sea. Loaded merchant ships have to take it, because the water between the southern end of Migos and Knova is too shallow for them. Local fishing boats use the short way south of Migos.
 
@@ -40,9 +40,9 @@ The Sound is well-charted compared to the Shattered Sea's chaos. Main channels a
 
 - **The Northern Gate**: Where the Sound meets the channel around Migos to the Iron Sea. Deep water, strong currents during certain tides, but manageable for experienced captains.
 
-- **The Narrows**: The tightest part of the Sound, about 25 miles wide, between the islands off northeastern Migos and the Kerstikill shore. The tide runs fast through it, and ships have to keep clear of the rocks around the islands.
+- **The Narrows**: The tightest part of the Sound, about 25 miles wide, between the islands off northeastern Migos and the Kerstikiil shore. The tide runs fast through it, and ships have to keep clear of the rocks around the islands.
 
-- **The Southern Mouth**: Where the Sound opens toward the Whisper Isles and the Mumbling Isles. Beyond them the orderly channels dissolve into the maze of the Shattered Sea; pilots are essential beyond this point.
+- **The Southern Mouth**: Where the Sound opens toward the Whisper Isles and the Murmuring Isles. Beyond them the orderly channels dissolve into the maze of the Shattered Sea; pilots are essential beyond this point.
 
 ### Control Points
 
@@ -94,3 +94,4 @@ Captains sailing between the northern and central Western Isles can pay for pass
 - The Foggy Isles are far to the west, so they are gone from this page. The drifting fog comes from the haze painted over the Whisper Isles.
 - Sheîr is about 335 miles south and holds only the Watchfires. Knova's patrols come from the south.
 - Shoals between Migos and Knova keep loaded merchant ships on the route past Tollgate (city-tollgate).
+- Kerstikiil and the Murmuring Isles are named as on the painted map (were Kerstikill and the Mumbling Isles).

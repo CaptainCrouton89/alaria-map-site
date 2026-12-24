@@ -7,7 +7,7 @@ coordinates: [41, 1]
 zoomLevel: 5
 sources: ["all_sections_formatted/Clueanda.md#L6295"]
 relations:
-  - { rel: spatial, kind: within, target: "1321" }
+  - { rel: spatial, kind: within, target: "1328" }
 ---
 The highest peak in the western Nysanna Range, and by some measures the highest point in all of Clueanda. Top of the World rises where the planar membrane between Material and Celestia grows gossamer-thin—so thin that on clear nights, observers claim to see the faint shapes of spirits moving on the other side.
 
@@ -17,3 +17,4 @@ The peak is why the Atowatowa are so hostile to outsiders in general and to the 
 
 <!-- author-notes -->
 - The stop at Djokun comes from `djokun`.
+- The peak is painted in the western Nysanna Range, so that is its region (was Anu'Itiklik).

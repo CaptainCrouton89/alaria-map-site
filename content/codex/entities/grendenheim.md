@@ -19,4 +19,4 @@ The silver-skinned [[race-halfling-wispen|Wispen]] halflings have no towns, and 
 A Wispen can send out soul and shadow separately, and lends one or the other to the things around the camp. A wagon backs out of a rut by itself, and a kettle walks to the fire. Visitors should ask before they pick anything up or sit down on it.
 
 <!-- author-notes -->
-- From Silas's note on the Wispen: the silver skin, the soul and shadow that separate, and the homes that are alive. race-halfling-wispen does not have the last two yet.
+- From Silas's note on the Wispen: the silver skin, the soul and shadow that separate, and the homes that are alive.

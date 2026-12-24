@@ -24,7 +24,7 @@ The Carcasse Hills stretch roughly 140 miles east to west and 70 miles north to 
 
 The soil here is thin and alkalite, supporting only sparse grass and scrub brush. The underlying stone is a pale limestone shot through with ancient fossite deposits—the compressed remains of creatures from an era before recorded history. Rain and wind have carved the exposed rock into strange shapes: arches, pillars, and formations that resemble skeletal remains at the right angle.
 
-Several rivers drain through the hills, their channels cutting shallow valleys between the ridges. The Vanjas is the largest, running northwest into the forest, where the Davreed joins it. The smaller Voules River flows south toward the Eceraen foothills. The water runs clear here, filtered through the limestone, though it carries a slightly mineral taste.
+Several rivers drain through the hills, their channels cutting shallow valleys between the ridges. The Vanjas is the largest, running northwest into the forest, where the Davreed joins it. The smaller Voules River flows south past the eastern end of the Eceraen foothills and becomes the [[melyen-river|Melyen]], which crosses [[manual-mpihzt0w-8ry2f|Tundra Oblivio]] to the [[manual-mpihyyf5-f1xtw|Dismar Deep]]. The water runs clear here, filtered through the limestone, though it carries a slightly mineral taste.
 
 #### Why "Carcasse" Hills
 
@@ -67,4 +67,4 @@ The fossils embedded in the limestone might be valuable, but extracting them tak
 <!-- author-notes -->
 - The map spells the name Carcasse Hills. The old spelling is an alias.
 - The size is measured on the painted map. The page used to say 40 by 20 miles.
-- The Vanjas is the hills' largest river, as painted. The page used to give that place to the Voules, which fits the thin unlettered stream running south.
+- The Vanjas is the hills' largest river, as painted. The page used to give that place to the Voules, which fits the thin unlettered stream running south. That stream is painted as the beginning of the Melyen.

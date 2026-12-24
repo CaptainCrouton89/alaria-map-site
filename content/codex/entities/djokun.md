@@ -7,12 +7,12 @@ blurb: "The Atowatowa's one permanent city, a sheltered valley where the giant c
 coordinates: [39.31, 3.45]
 zoomLevel: 5
 relations:
-  - { rel: spatial, kind: within, target: "1321" }
+  - { rel: spatial, kind: within, target: "1328" }
   - { rel: culture, kind: inhabitedBy, target: "creature-atowatowa" }
 review:
   aiWritten: true
 ---
-Three thousand Atowatowa live in Djokun, together with about thirty caribou that stand fourteen feet at the shoulder. The caribou are kept indoors at night, in halls with doors twenty feet high. Their keepers live in the same halls, on a shelf level with the animals' backs, where the warmth collects. The wind that scours the rest of Anu'Itiklik passes over this valley, which lies deep between two peaks of the western Nysanna Range. A stream runs south from it to a small lake.
+Three thousand Atowatowa live in Djokun, together with about thirty caribou that stand fourteen feet at the shoulder. The caribou are kept indoors at night, in halls with doors twenty feet high. Their keepers live in the same halls, on a shelf level with the animals' backs, where the warmth collects. The wind that scours Anu'Itiklik passes over this valley, which lies deep between two peaks of the western Nysanna Range. A stream runs south from it to a small lake.
 
 The Atowatowa are nomads, and Djokun is the one place where they stay all year. It belongs to all the clans, and the wind-callers who live here govern it. They also lead the funeral processions of great leaders, which rest in Djokun before climbing Top of the World, twenty-four miles to the northeast. The dead leader's caribou goes back to the halls and is given to someone else. Visiting clans bring meat, hides, and fat for the lamps.
 
@@ -32,3 +32,4 @@ Outsiders do not see any of this unless a clan brings them. A stranger found alo
 
 <!-- author-notes -->
 - The painted map marks it with the legend's Citystate symbol.
+- The city is painted in the western Nysanna Range, so that is its region (was Anu'Itiklik).

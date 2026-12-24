@@ -33,7 +33,7 @@ Everyone at Goza has read it as "keep the dwarves out." That is what it was mean
 Nobody has put this together yet. Three people each hold a piece, and they are all within shouting distance.
 
 - **[[person-nekwen-tavoryx|Nekwen Tavoryx]]**, the gate-captain, is a gnome of fifty-three with a notebook. He wants a rule he can follow without being ashamed of it. "I don't need it to be a good reason. I need it to be written down." "One thousand, one hundred and forty. That's before you. I send the number in every quarter and I ask whether they had any questions."
-- **[[person-zephryx-sandelyx|Zephryx Sandelyx]]**, a jurist of twenty-six from [[460|Pastrova]], has been arguing since breakfast about nine crates of door hinges. She wants a case that matters. "It says 'shipping.' It doesn't say 'ships.' Isn't that lovely?" "Oh, are they with you? All of them? Can you *row*?"
+- **[[person-zephryx-sandelyx|Zephryx Sandelyx]]**, a jurist of twenty-six from [[460|Pástrova]], has been arguing since breakfast about nine crates of door hinges. She wants a case that matters. "It says 'shipping.' It doesn't say 'ships.' Isn't that lovely?" "Oh, are they with you? All of them? Can you *row*?"
 - **Zeka**, nineteen, works the boom for the militia. She has heard that the plague is catching and that dwarves hide it, and she is loud because she is scared. "My mother lives forty steps from this gate." She has a silver tooth.
 
 In the gatehouse, three bounty hunters are drinking. They are tonight's danger, and the players will not learn how much of one until the next evening.

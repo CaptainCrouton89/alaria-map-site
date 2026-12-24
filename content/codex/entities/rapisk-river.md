@@ -11,6 +11,9 @@ relations:
 review:
   aiWritten: true
 ---
-The Rapiski River runs through the western [[1114|Piktiniti Desert]] to [[1058|Jüt]], where it enters Kettle Bay. Two streams from the [[1011|Everwood]] join to form it, and on its way it passes among the pillars of [[998|Chakatann]], with [[manual-mpig9391-hguod|Tilinki]] to the west and [[bhuku|Bhuku]] to the east.
+The Rapiski River runs through the western [[1114|Piktiniti Desert]] to [[1058|Jüt]], where it enters Kettle Bay. Two streams from the [[1011|Everwood]] join to form it, and on its way it passes among the pillars of [[998|Chakatana]], with [[manual-mpig9391-hguod|Tilinki]] to the west and [[bhuku|Bhuku]] to the east.
 
 There is little other fresh water between the pillars and the coast, so the [[nation-seyiki|Seyiki]] fly their cargo along the river, where the hauler dragonflies can stop and drink.
+
+<!-- author-notes -->
+- Chakatana is spelled as on the painted map (was Chakatann).

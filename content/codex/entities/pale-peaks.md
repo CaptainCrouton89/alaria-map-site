@@ -2,7 +2,7 @@
 id: "2298"
 name: "Pale Peaks"
 entityType: wilderness
-blurb: "The southernmost mountains of the Dragon's Spine, rising beyond the Shrapnel Strait in a wall of ice-sheathed stone."
+blurb: "A range of ice-sheathed mountains in the Dragon's Spine, between the Bellowing Mountains and the southern sea."
 coordinates: [397, 568]
 zoomLevel: 4
 tags: ["mountains", "geography", "frontier"]
@@ -13,7 +13,7 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-ice-wyrms" }
   - { rel: culture, kind: inhabitedBy, target: "creature-the-cold-that-hungers" }
 ---
-The southernmost mountains of the Dragon's Spine, rising beyond the Shrapnel Strait in a wall of ice-sheathed stone. The Pale Peaks mark the edge of the known world in this region. Beyond them lies only the southern polar waste, a frozen expanse that no expedition has successfully crossed. The Fengruk of Azanfrain watch these mountains constantly, because what lives in them occasionally decides to come north.
+The Pale Peaks are a wall of ice-sheathed stone in the Dragon's Spine, directly south of the Bellowing Mountains and northeast of the Shrapnel Strait. On their southern side the glaciers come down almost to a broken coast, where rocks and islets run out into the sea. In winter the sea freezes along that coast, and no expedition has found out how far the ice goes. The Fengruk of Azanfrain watch these mountains constantly, because what lives in them occasionally decides to come north.
 
 #### The Color of Death
 
@@ -23,9 +23,9 @@ Fengruk geologists attribute this to the ice composition, claiming its high mine
 
 #### The Frozen Frontier
 
-The Pale Peaks are technically traversable during summer months, when the ice retreats enough to expose passes through the range. Explorers have documented routes leading south, mapped the near glaciers, and catalogued the wildlife, mostly arctic-adapted predators and the herds of ice-dwelling ungulates they hunt.
+The Pale Peaks are technically traversable during summer months, when the ice retreats enough to expose passes through the range. Explorers have documented routes south to the coast, mapped the near glaciers, and catalogued the wildlife, mostly arctic-adapted predators and the herds of ice-dwelling ungulates they hunt.
 
-No one has returned from attempting to cross the polar waste beyond. Expeditions that venture more than a hundred miles south of the peaks simply vanish. The Fengruk stopped sending exploratory parties three centuries ago after losing four in succession. They've concluded that whatever lies beyond the Pale Peaks doesn't want to be found.
+In winter a party can walk on from the coast over the sea ice. Those that go more than a hundred miles south of the peaks simply vanish. The Fengruk stopped sending exploratory parties three centuries ago after losing four in succession. They've concluded that whatever lies beyond the Pale Peaks doesn't want to be found.
 
 #### The Threats
 
@@ -33,7 +33,7 @@ Azanfrain exists because the Pale Peaks occasionally disgorge creatures that don
 
 **Frostwalkers** are humanoid figures of animated ice and frozen flesh, not undead in the traditional sense but not alive either. They come north in deep winter in groups of three to twelve, through the passes below Azanfrain or across the strait when it freezes, and seem drawn toward heat sources. A frostwalker that reaches a settlement will attempt to extinguish every fire, kill every warm-blooded creature, and freeze every building before moving on to the next target. They don't communicate, don't negotiate, and don't retreat.
 
-The Fengruk believe frostwalkers are corpses animated by the polar cold itself, the bodies of explorers and animals that died in the southern waste, somehow preserved and mobilized by whatever force rules there. This theory is unproven but widely accepted.
+The Fengruk believe frostwalkers are corpses animated by the cold itself, the bodies of explorers and animals that died in the range, somehow preserved and mobilized by whatever force rules there. This theory is unproven but widely accepted.
 
 **Ice wyrms** are serpentine creatures ranging from twenty to over a hundred feet in length, capable of swimming through ice as easily as fish swim through water. They are not dragons, with no wings, no breath weapons, and no apparent intelligence, but they are large enough and dangerous enough that the distinction matters little when one surfaces beneath a village.
 
@@ -60,4 +60,5 @@ The ice that holds the ruins is not the seasonal freeze of the modern peaks. It 
 The Fengruk do not know who built them, and they do not investigate. Some doors, they say, are better left frozen shut.
 
 <!-- author-notes -->
+- The range is on the mainland south of the Bellowing Mountains, with open sea about 50 miles south of the label, as painted. The page used to put it across the Shrapnel Strait, at the edge of a southern polar waste that the map does not have. The lost expeditions now went out over the winter sea ice.
 - The Pale Peaks join the Bellowing Mountains by land, as painted, and Azanfrain guards the passes there. The page used to make the frozen strait the only way north.

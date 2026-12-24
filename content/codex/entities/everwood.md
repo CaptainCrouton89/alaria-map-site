@@ -47,10 +47,13 @@ But the Everwood regenerates with terrifying speed. Within weeks of a fire, new 
 
 #### The Water Drain
 
-The Everwood's root network extends far beyond the visible forest, reaching deep into the water table and drinking greedily. South of the Everwood, the land becomes the Piktiniti Desert, and the desert exists largely because the Everwood has drained it dry. Every drop of water that would flow southward is instead pulled north, feeding the immortal forest's endless growth.
+The Everwood's root network extends far beyond the visible forest, reaching deep into the water table and drinking greedily. South of the Everwood, the land becomes the Piktiniti Desert, and the desert exists largely because the Everwood has drained it dry. Most of the water that would flow southward is instead pulled north, feeding the immortal forest's endless growth. What is left runs out of the forest in a few rivers.
 
 #### Autumn
 
 For a few weeks each year, the leaves fall. The canopy thins, and for the first time, the sky becomes visible from the forest floor. Light reaches the understory, and the fungal growths retreat into dormancy.
 
 This is the safest time to travel the Everwood: the spores are less active, the Myushli more sluggish, the roots slower to grasp. But it's also the driest time, and the accumulated deadfall is at its most dangerous. Many fires begin in autumn.
+
+<!-- author-notes -->
+- The map paints several rivers running out of the forest into the desert, so the roots take most of the water (was every drop).

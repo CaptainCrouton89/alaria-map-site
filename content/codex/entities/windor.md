@@ -50,11 +50,11 @@ Two Windorf captains have each caught a walking corpse on the coast of Chaal Naz
 
 The Council's official position is that the undead do not exist. The borders are sealed to the empire and to anyone who comes from it, and no Windorf may trade there. Trade with Aal Salma goes on as usual, and so do the stories the Salmani sailors tell in Gorstraat. The Council has a reason for not listening. Windor has no army, only the Wardens who fight the trolls, and once it admits that the dead are marching north it will have to say what it means to do about them.
 
-Smugglers make fortunes out of the ban. They sail down the west coast with grain and salt cod, land at night in the bay north of the Gray Citadel, and carry the sacks inland. The citadel is a fortress that the empire has never taken. It is crowded with refugees and always close to starving, so people there will hand over a wedding ring for a sack of barley. The smugglers buy luck for the voyage at the Council's own Bureau of Fortune, where the clerks write down the destination as "south" and ask nothing else.
+Smugglers make fortunes out of the ban. They sail down the west coast with grain and salt cod and cross [[manual-mph562kg-3gw7k|Devil's Spine]], a bay where colossal stone creatures walk on the bottom and sink ships. From a ship the creatures look like reefs, so the smugglers cross by daylight and keep far away from every reef. They wait for dark only to land, north of the Gray Citadel, and then carry the sacks inland. The citadel is a fortress that the empire has never taken. It is crowded with refugees and always close to starving, so people there will hand over a wedding ring for a sack of barley. The smugglers buy luck for the voyage at the Council's own Bureau of Fortune, where the clerks write down the destination as "south" and ask nothing else.
 
 One of the smugglers, Marwen Rushling, was the second captain to bring a body home, and she has worked out what went wrong. A corpse that gets up by itself near one of the empire's obsidian monuments falls down again when it is taken far enough away. The empire's soldiers do not, because a necromancer has cast a spell on each one to make it obey. She is offering good money for a soldier, delivered in chains, and she means to walk it into the Council Hall.
 
-Marwen has been inside the Gray Citadel, and she knows that a few smugglers cannot carry enough grain to keep it alive. Once the Council has to believe her, she will ask it to send Windor's whole fishing fleet to bring the refugees out, and Wardens to guard them on the two days' walk from the citadel to the boats. The other smugglers would rather she failed, because an open rescue would end the trade that is making them rich.
+Marwen has been inside the Gray Citadel, and she knows that a few smugglers cannot carry enough grain to keep it alive. Once the Council has to believe her, she will ask it to send Windor's whole fishing fleet to bring the refugees out, and Wardens to guard them on the two days' walk from the citadel to the boats. The fleet would have to cross Devil's Spine too, twice. The other smugglers would rather she failed, because an open rescue would end the trade that is making them rich.
 
 There is a danger she does not know about. The empire's king, Xynoth Azkonor, can look through the eyes of any one of his soldiers at a time. If he chose this one while it was standing in the Council Hall, he would see everyone in the room.
 
@@ -68,3 +68,5 @@ These two corpses got up near a monument and nobody had bound them, so they fell
 Name only the Gray Citadel as a place the smugglers supply. Why Melthrayn still stands is a secret, kept in Melthrayn's author notes.
 
 The river at Nylen has no painted name. Lavischois and Paperode are painted on the west coast, so they are listed with the fishing villages.
+
+- The smugglers' bay is Devil's Spine, and how they cross it follows devil-s-spine.

@@ -42,7 +42,7 @@ traits:
   - name: "Legendary Resistance (3/Day)"
     text: "If the Cold fails a saving throw, it can choose to succeed instead."
   - name: "Driven Into Dormancy"
-    text: "When the Cold drops to 0 hit points, it is not destroyed. It sinks into the ice and goes dormant beneath the Pale Peaks or the polar waste, and its regional effects begin to fade."
+    text: "When the Cold drops to 0 hit points, it is not destroyed. It sinks into the ice and goes dormant beneath the Pale Peaks or the sea to the south of them, and its regional effects begin to fade."
 actions:
   - name: "Multiattack"
     text: "The Cold makes two Draining Touch attacks."

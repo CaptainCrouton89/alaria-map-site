@@ -13,7 +13,7 @@ role: controller
 statblocks:
   - { id: the-cold-that-hungers-dnd5e-standard, system: dnd5e, label: "Standard", cr: 22 }
 ---
-The Cold That Hungers is the name the Fengruk give to whatever killed the titan Vorukar during the Second Eon. The stonescripts do not describe it directly. They describe only its effects: winter that moved with purpose, cold that consumed rather than preserved, and a presence so vast that Vorukar's death merely wounded it. The entity has not been seen since the Sundering, but the Fengruk believe it still exists, dormant somewhere beneath the Pale Peaks or the polar waste beyond.
+The Cold That Hungers is the name the Fengruk give to whatever killed the titan Vorukar during the Second Eon. The stonescripts do not describe it directly. They describe only its effects: winter that moved with purpose, cold that consumed rather than preserved, and a presence so vast that Vorukar's death merely wounded it. The entity has not been seen since the Sundering, but the Fengruk believe it still exists, dormant somewhere beneath the Pale Peaks or the sea to the south of them.
 
 ### What the Stonescripts Say
 The Fengruk records of Vorukar's death are fragmented, damaged by the very cataclysm they describe. What survives paints a picture of something that defies normal categorization:
@@ -44,14 +44,14 @@ The Void's shadow: A connection to Nilus, the Void plane, filtered through ice a
 None of these accounts can be verified. The Cold That Hungers, if it exists, has not manifested in any form that can be studied.
 
 ### The Frostwalker Connection
-The Fengruk believe frostwalkers are extensions of the Cold That Hungers, fragments of its nature wearing stolen forms rather than servants in any organized sense. When something dies in the polar waste, the Cold fills the absence, animating the corpse with a pale reflection of its own hunger for warmth.
+The Fengruk believe frostwalkers are extensions of the Cold That Hungers, fragments of its nature wearing stolen forms rather than servants in any organized sense. When something dies in the Pale Peaks, the Cold fills the absence, animating the corpse with a pale reflection of its own hunger for warmth.
 
 This would explain several frostwalker characteristics: their single-minded pursuit of heat, their complete lack of self-preservation, their apparent inability to communicate or negotiate. None of this is instinct. They are symptoms of something larger, probes sent north to feed the greater absence they serve.
 
 If this theory is correct, every frostwalker that reaches a settlement and extinguishes its fires is feeding the Cold That Hungers. Every life frozen contributes to something growing stronger in the south.
 
 ### The Ice Wyrm Question
-Ice wyrms are harder to fit into the theory. They are clearly alive in ways frostwalkers are not. They eat, they grow, they avoid danger when possible. One reading holds they evolved naturally in the polar environment, with no connection to the Cold.
+Ice wyrms are harder to fit into the theory. They are clearly alive in ways frostwalkers are not. They eat, they grow, they avoid danger when possible. One reading holds they evolved naturally in the glaciers, with no connection to the Cold.
 
 Another points to the wyrms' ice-swimming ability, a property that seems to violate normal physics, and suggests they are a different kind of manifestation. Where frostwalkers are the Cold's hunger given form, ice wyrms might be its patience: predators that wait in the frozen dark, striking when opportunity presents, holding the Cold's presence in place without actively spreading it.
 
@@ -105,4 +105,6 @@ The Dream: Multiple Fengruk have reported the same nightmare: standing on ice un
 Vorukar's Bones: A scholar claims to have found evidence that something of Vorukar survived the Sundering, that the titan's remains lie beneath the strait, and that the Force energy he released in his final moments is still contained there. If this reservoir could be accessed, it might provide a weapon against the Cold. Or it might release something that should stay contained.
 
 <!-- author-notes -->
+- The map has open sea south of the Pale Peaks. The page used to put a polar waste there.
+
 "The Warm Corpse" is the same captured frostwalker as "The Warm One" in creature-frostwalkers.md. The possible answer is there.

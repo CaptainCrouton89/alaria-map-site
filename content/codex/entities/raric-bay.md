@@ -52,7 +52,7 @@ See: Tugon's Castle
 
 #### What Lies Beyond
 
-Southwest of Raric Bay, past the mouth, the open sea continues for three hundred miles to the Shacklands coast. Charts show nothing unusual. Ships cross that water regularly without incident.
+Southwest of Raric Bay, past the mouth, the [[manual-mphcs1u5-mge8p|Sea of Selagos]] continues for about 270 miles to [[manual-mphcrkzw-dyizg|Pukot Island]], off the north coast of [[3275|Pesalolo]]. Charts show nothing unusual. Ships cross that water regularly without incident.
 
 But ships that clear the mouth and then turn southwest, the way the bones are facing, report their compasses spinning, their navigators becoming confused, their crews developing sudden and irrational fear. Most turn back. Those that don't find nothing. They return, eventually, and they don't speak of what they saw.
 
@@ -105,6 +105,8 @@ The line has not moved since the castle was built, and hardly anyone worries abo
 Yegnoth, they say, is another such wound. The black stone, vothrakalin, is the same substance: primordial matter that predates the separation of positive and negative energy. The Vyko have watched both sites for three thousand years. The patterns match. The math is identical. If they're right, Raric Bay and Yegnoth are not isolated problems. They're pressure points where the older chaos is still pushing against the walls Azus built, trying to dissolve the order that makes death, and life, function the way they're supposed to.
 
 <!-- author-notes -->
+- The land southwest of the bay is Pukot Island, about 270 miles from the mouth, as painted. The page used to say three hundred miles to the Shacklands coast.
+
 Changed: ships turn southwest after clearing the mouth, because land blocks that heading from the bay's center.
 
 Changed: the Unfallen never had a soul, a shadow or a spirit, and only the creatures it kills today have all three; Ezz is no longer called chaos here; the last settlement is dated 2992 SD instead of 423 AR.

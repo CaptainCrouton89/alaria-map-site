@@ -20,7 +20,7 @@ Three routes cross Iqes Sound:
 
 **The Coastal Run**: A route hugging the shores of Ntando and the eastern island, connecting the smaller ports and fishing villages. The traffic is mostly local: Qindo fishermen, coastal traders, small merchants who can't afford privateer protection and rely on being too poor to rob.
 
-**The Eastern Passage**: The route southeast through the rocky channels between the eastern island and the Tyvern Isles, then north toward the Golem's Teeth and beyond to Ederri and the deeper Agreben Sea. Less traveled, more dangerous, used by ships heading to the salvage operations at Shredwreck or the truly desperate seeking the Voidlock Passage.
+**The Eastern Passage**: The route southeast through the rocky channels between the eastern island and the Tyvern Isles, then north toward the Golem's Teeth and beyond to Ederri and the deeper Agreben Sea. Less traveled, more dangerous, used mostly by ships heading to the salvage operations at Shredwreck.
 
 #### The Privateer Presence
 
@@ -39,3 +39,4 @@ Fog is common in spring and autumn, reducing visibility to ship-lengths and maki
 <!-- author-notes -->
 - The page used to put the sound between Iqes and the mainland, with Ripmaw Sound to the west. On the map it lies among the islands, with Ripmaw Sound to the north and the Tyvern Isles to the south.
 - Mjiqa is not on this sound, so the page no longer says most foreign trade reaches Iqes this way. The map draws no shipping lane in the sound; the lanes from Mjiqa run past Menzi and Shredwreck.
+- The Eastern Passage no longer leads to the Voidlock Passage, which the map paints about 3,500 miles east.

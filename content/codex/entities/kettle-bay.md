@@ -15,7 +15,7 @@ Kettle Bay is a long, sheltered bay on the northern shore of the Shattered Sea. 
 ### Geography
 
 Kettle Bay runs about eighty miles from north to south. It is forty-five miles across at its widest, just south of Jüt, and narrows to about twenty-seven at the mouth:
-- **North**: The head of the bay, where a river comes in
+- **North**: The head of the bay, where the [[manual-mpgh76zk-tpaqr|Husanaka River]] comes in. Its water is safe to drink here, but upstream in the [[1114|Piktiniti Desert]] it takes the memories of anyone who drinks it
 - **East**: Cliffs, and behind them a broad headland. The Cliffs of Shondromos begin about seventy-five miles away on its far side
 - **South**: The mouth, opening to the Shattered Sea at the Dragon's Teeth
 - **West**: Jüt, under its own pale limestone cliffs
@@ -80,3 +80,4 @@ The guides know the outer caves of Shondromos well. They maintain relationships 
 - Size and position follow the painted map: about 80 miles north to south and 45 across (was three miles across), mouth to the south.
 - The Cliffs of Shondromos are about 75 miles east of the bay across a headland, 180 miles by sea. The bay's waterline caves are its own.
 - Jüt claims the whole bay and enforces only its harbor (the page used to say the bay belongs to no one).
+- The river at the head of the bay is the Husanaka, from `husanaka-river`.

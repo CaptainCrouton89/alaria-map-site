@@ -57,7 +57,7 @@ Kasper's death-curse fell heaviest on the stretch of coast running west from Kas
 
 ### The Beak of Mueras
 
-The Beak is the peninsula at the southern end of Mueras, with North Agreben to the east. It is the poorest region of Mueras. People live by fishing, by running ferries to the southern islands, and by farming the rare patches of arable soil. No merchant-king family has claimed the Beak, because there is too little profit in it to support the way they live.
+The Beak is the peninsula at the southern end of Mueras, with North Agreben to the east. The water between it and the [[2780|Watchkeep Isles]] to the west is also called the [[manual-mpii8aj6-y9hr3|Beak of Mueras]]. It is the poorest region of Mueras. People live by fishing, by running ferries to the southern islands, and by farming the rare patches of arable soil. No merchant-king family has claimed the Beak, because there is too little profit in it to support the way they live.
 
 ### Taflex Forest
 
@@ -79,3 +79,4 @@ Eddiwood processes timber from the Taflex. The town stands on the western edge o
 - Port Perish was spelled Port Perith. The painted map reads Port Perish.
 - The walkers in the Walker Depths go to Corpse Bay, pushed by the sea currents, as on `corpse-bay`. The First Dark is a different current and only explains why they get up.
 - Measured between the painted marks: North Hammer Point to Blof Point is about 253 miles, South Hammer Point to Blof Point about 220, and Port Echo to Eddiwood about 21. The two Hammer Points share one pin, which sits beside South Hammer Point.
+- The map letters Beak of Mueras on the water west of the peninsula, which has its own page.

@@ -19,7 +19,7 @@ Petra is the capital of [[457|Bestacia]], a charming, well-organized gnome city 
 
 The government operates through elected councils. Debates are lively, decisions are slow, and everyone has opinions. The republic's chartered houses send delegates to a council that meets under the First Speaker, [[person-oxwen-amberyskos|Oxwen Amberyskos]], and the council hands most questions to committees. Any resident may attend a committee and speak for as long as a sand-glass runs. Regulars bring cushions.
 
-Everything said at a hearing is written into the public record, a set of bound volumes that fills the cellar of the council house. Entries cannot be struck out, only answered by a later entry. Lawyers from [[460|Pastrova]] spend weeks down there. A Petran who loses a quarrel with a neighbor will sometimes pay for a hearing just to have the matter written down.
+Everything said at a hearing is written into the public record, a set of bound volumes that fills the cellar of the council house. Entries cannot be struck out, only answered by a later entry. Lawyers from [[460|Pástrova]] spend weeks down there. A Petran who loses a quarrel with a neighbor will sometimes pay for a hearing just to have the matter written down.
 
 ### The question of the camps
 

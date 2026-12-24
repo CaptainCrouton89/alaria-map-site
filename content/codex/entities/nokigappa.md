@@ -3,7 +3,7 @@ id: "manual-mphdwcgp-fc0za"
 name: "Nokigappa"
 entityType: town
 blurb: "A fishing town in mourning, where nobody may launch a boat for forty days and the year's largest shoal has just arrived."
-coordinates: [220, 339]
+coordinates: [219.64, 339.61]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "3337" }
@@ -15,3 +15,6 @@ Nokigappa's headwoman died two weeks ago. For forty days after a headwoman or he
 Ixtamon, who leads the boat crews, wants to sail at once. The headwoman's son, Nuxamar, forbids it. His mother kept the full forty days for her own father in a hungry year, and he will not have less done for her.
 
 Boats from Bakau are already netting the shoal, and will sell Nokigappa the catch at half price. The town has silver for about a quarter of what it owes. Some of Ixtamon's crewmen are talking about going out at night to cut the Bakau nets.
+
+<!-- author-notes -->
+- The pin is on the painted town, on the shore at the mouth of the Muti. It used to be in the sea.

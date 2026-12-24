@@ -10,8 +10,9 @@ relations:
 review:
   aiWritten: true
 ---
-The sand of Forever Beach is perfect for hourglasses, and glassmakers in [[652|Kazül]] pay well for it. The beach is on a tiny island southeast of [[753|Porizzon Island]], where the Time leyline crosses the sea, and a person ages about a month for every hour spent ashore. Things that are not alive age much faster, so gatherers leave the boat at anchor and swim in with glass jars, which last. The sand goes on aging whatever it touches after it has been taken away, and it is sold in sealed glass.
+Forever Beach is on a tiny island southeast of [[753|Porizzon Island]], where the Time leyline crosses the sea. Sand makes perfect hourglass sand, and glassmakers in [[652|Kazül]] pay well for it. The beach causes you to age much faster though, and non-living things age even faster. A person ages about a month for every hour spent ashore. Gatherers leave the boat at anchor and swim in with glass jars, which last. The sand goes on aging whatever it touches after it has been taken away, and it is sold in sealed glass.
 
 <!-- author-notes -->
 - The painted map puts this beach in the Middle Sea, on the leyline lettered Time.
+- The sentences "Sand makes perfect hourglass sand." and "The beach causes you to age much faster though, and non-living things age even faster." are Silas's. They were on the Sandreach page.
 - Chosen for this page: the month for each hour, and that the sand keeps some of its power after it leaves the beach.

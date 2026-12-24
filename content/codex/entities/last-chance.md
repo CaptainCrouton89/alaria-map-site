@@ -9,7 +9,7 @@ sources: ["all_sections_formatted/Clueanda.md#L6331"]
 relations:
   - { rel: spatial, kind: within, target: "1328" }
 ---
-Last Chance is a ruined fortress high on a north-facing slope at the eastern end of the Nysanna Range. Beyond the mountains lie the North Sea and the polar wastes. The fortress got its name because it was the last place where a skyship on the northern astral current could safely dock before being carried out into the storms and ice.
+Last Chance is a ruined fortress high on a north-facing slope at the eastern end of the Nysanna Range. Beyond the mountains lies the North Sea. The fortress got its name because it was the last place where a skyship on the northern astral current could safely dock before being carried out into the storms and ice.
 
 Astral currents follow paths as fixed as those of ocean currents. One of the major northern routes comes up from the southeast across the Celedrim Plains, crosses the mountains at Last Chance, and runs northwest over the North Sea into storms that never let up. A skyship without enough Aether to break free of the current was swept into those storms and did not return. Last Chance was built as a waystation for ships in that kind of trouble. A crew could refuel there or make repairs, and if the ship was past saving they could abandon it and stay behind on solid ground.
 

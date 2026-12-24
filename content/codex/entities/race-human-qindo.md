@@ -9,6 +9,8 @@ relations:
   - { rel: culture, kind: subraceOf, target: "race-human" }
   - { rel: culture, kind: worships, target: "daemon-velarion" }
   - { rel: culture, kind: worships, target: "daemon-marolan" }
+  - { rel: culture, kind: worships, target: "person-loyera" }
+  - { rel: culture, kind: worships, target: "person-rodton" }
 sources:
   - "races/Human.md"
 review:
@@ -26,3 +28,6 @@ The blue did not come from the sea, whatever the Qindo tell their customers. It 
 #### Aspects
 - Time is a suggestion
 - Silver tongue
+
+<!-- author-notes -->
+- Loyera and Rodton were added to the gods they worship. Silas's note on the daemons lists the Qindo as their worshippers.

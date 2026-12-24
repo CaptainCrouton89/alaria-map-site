@@ -2,7 +2,7 @@
 id: "2238"
 name: "Findra, the Glassy Eyed"
 entityType: poi
-blurb: "A Force dragon who lairs in the northeastern Pindolin Islands, on the small island northwest of Tidewatcher's Perch."
+blurb: "A Force dragon who lairs at the northwestern end of the Pindolin Islands, on the small island northwest of Tidewatcher's Perch."
 coordinates: [551, 417]
 zoomLevel: 5
 tags: ["dragon", "force", "pindolin-islands"]
@@ -13,9 +13,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent, on-theme Force-dragon NPC. Geo accurate: lairs NE Pindolins, NW of Tidewatcher's Perch (551,417 vs 567,423) — matches map. Cross-refs Oboros/Elebria/Korvo consistently. Long but rich, not filler."
+  notes: "Coherent, on-theme Force-dragon NPC. Geo accurate: lairs at the NW end of the Pindolins, NW of Tidewatcher's Perch (551,417 vs 567,423) — matches map. Cross-refs Oboros/Elebria/Korvo consistently. Long but rich, not filler."
 ---
-A Force dragon who lairs in the northeastern Pindolin Islands, on the small island northwest of Tidewatcher's Perch. Findra lost her eyes three centuries ago and replaced them with something better.
+A Force dragon who lairs at the northwestern end of the Pindolin Islands, on the small island northwest of Tidewatcher's Perch. Findra lost her eyes three centuries ago and replaced them with something better.
 
 #### The Blinding
 
@@ -29,7 +29,7 @@ Findra disagreed.
 
 #### The Eyes
 
-She spent decades in her lair, experimenting. The Force leyline that runs through the northeastern Pindolins gave her the raw material. She harvested crystalline formations from the island's volcanic glass deposits—obsidian shot through with leyline energy, already half-attuned to kinetic forces.
+She spent decades in her lair, experimenting. The Force leyline that runs through the northern Pindolins gave her the raw material. She harvested crystalline formations from the island's volcanic glass deposits—obsidian shot through with leyline energy, already half-attuned to kinetic forces.
 
 The first attempts failed. The second attempts failed worse. She destroyed miles of coastline in her rages.
 
@@ -102,3 +102,6 @@ Findra has lived in the Pindolins for three centuries and perceived more of them
 - The exact rhythm of the Force leyline's pulse, which has been changing for the past decade in ways she doesn't like
 
 She shares this information rarely and unpredictably. Sometimes she's generous with knowledge; sometimes she kills people for asking. The pattern, if there is one, relates to the resonance of the asker's heartbeat. Calm hearts get answers. Frightened hearts get eaten.
+
+<!-- author-notes -->
+- Her island is painted at the northwestern end of the archipelago, 134 miles from Tidewatcher's Perch. The page used to say northeastern.

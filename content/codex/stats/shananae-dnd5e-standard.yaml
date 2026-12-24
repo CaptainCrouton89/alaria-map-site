@@ -56,5 +56,5 @@ lair:
 regionalEffects:
   - name: "Turned Air"
     text: "Within 6 miles of the lair, the air currents shift whenever she hunts. A creature that can speak with or sense the wind (an Atowatowa wind-caller, or anyone with a feature or spell that reads weather) knows she is aloft and roughly which way she flies."
-  - name: "Western Approaches"
+  - name: "Eastern Approaches"
     text: "Freezing fog lightly obscures the land within 6 miles of the lair, and the paths toward Top of the World within that range take twice as long to travel. Should Shananae die, these regional effects fade over the course of 1d10 days."

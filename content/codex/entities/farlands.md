@@ -44,7 +44,7 @@ The settled elven kingdoms begin south of the Vokas Pendl mountains. Lenora, Ill
 
 Lenora occupies the fertile lowlands and coastal forests, and its farms feed the whole confederation. It has the largest population of the three kingdoms, about 400,000, and is governed by the Landsmeet, a council of landholders.
 
-Three rivers water it. The Kilgre Kevi, in the north, rises in the Vokas Pendl and runs to the coast through Elorshin Grera, a coastal forest with river towns and a working timber trade. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital, Jien Asari. The Kilgre Thovrys, in the south, runs to the port of Imyena Edhil.
+Three rivers water it. The Kilgre Kevi, in the north, begins at Wlelenora, where the Ver Rhon meets the river from Wiserin, and runs to the coast through Elorshin Grera, a coastal forest with river towns and a working timber trade. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital, Jien Asari. The Kilgre Thovrys, in the south, runs to the port of Imyena Edhil.
 
 Elves who let a dead person's true name be forgotten are exiled to Imyena Edhil, the City of the Grieving, in southern Lenora. Its walls keep them in. Visitors arrive by river or sea, since no road reaches the city.
 
@@ -102,9 +102,10 @@ Changes made in the prose pass:
 - Lenora's demand to renegotiate and the secession draft are summarized from lenora.md.
 - The makers of the Sunset Mountains ruins are identified in the author notes of drakwald-forest.md and jeh-bli.md.
 - Jeh Bli is hundreds of miles from the elven kingdoms, not from all its neighbors: map dist from 3547 to 3596 and 4442 gives 88.9 and 138.2 miles. The course of the Ver Kanis follows ver-kanis.md, and the Ver Neles begins at the lake. The largest group at the convocation follows faction-kro-shiik-convocation.md.
-- Length and wilderness follow the painted map: about 1,000 miles from the Troikan Strait to the Peleletra Hills, with about 220 miles of empty country north of the Ver Kanis. The text had 600 miles and two-thirds.
+- Length and wilderness follow the painted map: about 1,000 miles from the Troikan Strait to the Peleltra Hills, with about 220 miles of empty country north of the Ver Kanis. The text had 600 miles and two-thirds.
 - The confederation decides by majority: one vote for each kingdom, and two of the three carry a question.
 - The coastal forest in Lenora is Elorshin Grera, as on the map and its own page. It was "Elorshianod" here.
 - The Ver Pes rises on the northern side of the central Vokas Pendl, as painted. The page used to put its source where the two ranges meet, about 80 miles farther west.
 - Kro Shiik is painted about four and a half miles by three and a half. The page used to call it long.
 - Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.
+- The Kilgre Kevi begins at Wlelenora, as painted and as on `kigre-kevi`. The page used to have it rise in the Vokas Pendl.

@@ -24,12 +24,12 @@ Qet Yemani is the western part of the [[3061|Jungles of Godahi]]. It is the larg
 
 Qet Yemani's territory is defined by three major terrain types: the elevated forest of Tora Mazîl, the treacherous swamplands scattered throughout, and the western valleys and hills.
 
-- **North**: Borders the United Free Nations, with Da Trang to the northeast, where Darkwater Swamp and the Greenflow river mark the frontier. The packs of Qet Yemani often skirmish on that frontier with the Ix'Tyrann, most of all with the village of [[3044|Evurcluuh]]
+- **North**: Borders the United Free Nations, with Da Trang to the northeast, where the border runs a few miles beyond Darkwater Swamp and the Greenflow river. The packs of Qet Yemani often skirmish on that frontier with the Ix'Tyrann, most of all with the village of [[3044|Evurcluuh]]
 - **East**: Meets Vystrilik only at the lake below the Cascades of Ygg. A narrow strip of Eoga along the Ellis Gozwa forms the rest of the border, with Deadwood Swamp in the eastern interior
 - **South**: Borders Eoga, where the Misty Marsh begins
-- **West**: The Hills of Anaotki and Hekat Valley mark the transition to the western highlands
+- **West**: The Hills of Anadki and Hekat Valley mark the transition to the western highlands
 
-The **Hekat River** flows north through the western portion of Qet Yemani, draining the Hekat Valley. It crosses into the [[872|United Free Nations]] and joins the river that passes [[425|Alacayir]]. The **Greenflow** runs along the northeastern border with Da Trang.
+The **Hekat River** flows north through the western portion of Qet Yemani, draining the Hekat Valley. It crosses into the [[872|United Free Nations]] and joins the river that passes [[425|Alacayir]]. The **Greenflow** runs southeast from Darkwater Swamp to the lake below the Cascades of Ygg, a few miles inside the border with Da Trang.
 
 #### Swamps and Marshes
 
@@ -93,6 +93,8 @@ He has not taken an advisor. Oskedr's partner Halmra had advised that pack for n
 His camp is on the eastern side of Tora Mazîl, a day's walk from Darkwater Swamp. So many people cannot feed themselves in one place for long, and they will have to move when the rivers fall. His hunters expect him to lead them against [[3044|Evurcluuh]], a village of 300 about seventy-five miles to the east. No pack has ever been big enough to take it. Other strongmen are more worried that he will come to their camps first.
 
 <!-- author-notes -->
+- The Hills of Anadki were spelled Anaotki.
+- The map paints the Greenflow inside Qet Yemani, about 12 miles from the border at its middle and closer near the lake. The page used to make it the border.
 - The map paints the Hekat flowing north into the United Free Nations. The page used to say south.
 - Settled from Silas's old notes: Qet Yemani is about 3,000 Ulvsjael in nomadic packs that rarely trade. It has no government, towns, farms or timber trade. Leaders are strongmen who defer to an advisor. Beads are wealth, infighting is rare and skirmishes with Da Trang are common. Do not turn it back into a state with trading towns.
 - The painted settlements are camping grounds that packs return to. The map spells one of them Chemwa.

@@ -18,13 +18,9 @@ That civilization is gone. A few years ago, a massive warband of hill giants fro
 
 The ruined ogre cities are now picked over by scavengers, treasure hunters, and the occasional desperate refugee. The giants stripped obvious valuables, but ogre engineering hid many things in ways giants couldn't be bothered to find. The ruins are dangerous—unstable structures, lingering ogre traps, and creatures that have moved into the abandoned spaces.
 
-##### Sypha Kestil
-
-The northernmost of the ruined cities, positioned to watch the approaches from Triuci. Sypha Kestil's walls were the first to fall when the giants came. The ruins are relatively picked-over, having been accessible longest, but the city's underground granaries may still hold preserved supplies—and whatever was locked in the vaults beneath the citadel.
-
 ##### Drigard Gakh
 
-A ruined city-state in the northern plateau, once a military stronghold. Its armories were legendary among the ogres.
+The northernmost of the ruined cities, on the lake [[syphos-kestrl|Syphos Kestrl]]. It was a military stronghold that watched the approaches from Triuci, and its walls were the first to fall when the giants came. Its armories were legendary among the ogres. Scavengers camp in the ruins, but the underground granaries and the vaults beneath the citadel may not be empty yet.
 
 ##### Grug Rirmor
 
@@ -32,7 +28,7 @@ A ruined city-state in the central plateau. Grug Rirmor was the ogres' administr
 
 ##### Urkrakr
 
-A ruined city-state on the eastern plateau edge.
+A ruined city-state on the plateau's northeastern edge, below the Hills of Gezzeri.
 
 ##### Cherruzil
 
@@ -44,6 +40,9 @@ The southernmost of the major ruins, positioned on the plateau's edge overlookin
 
 #### Mina's House
 
-A strange structure near Cherruzil that predates the ogre civilization—or at least, the ogres claimed it did. Mina's House is a squat stone building with no windows and a single door that opens onto a staircase descending into darkness. The ogres avoided it. Treasure hunters who've explored report that the stairs go down much farther than should be possible, and that something lives at the bottom.
+The house of an ogre woman, about 24 miles southwest of Cherruzil. It is covered in enchantments that protect it from the giants who invaded from the north, and it is a sanctuary for anyone in need.
 
-The identity of "Mina" is unknown. The name comes from ogre records.
+<!-- author-notes -->
+- The city Sypha Kestil is gone. The map paints no such city, only the lake Syphos Kestrl beside Drigard Gakh. What the page said of it is now said of Drigard Gakh, the northernmost ruin.
+- Urkrakr is painted on the northeastern edge. The page used to put it on the eastern edge.
+- Mina's House follows the page mina-s-house, which is Silas's text. The page used to have a windowless building older than the ogres, with something living below it.
