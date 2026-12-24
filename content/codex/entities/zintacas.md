@@ -18,30 +18,38 @@ review:
   action: keep
   notes: "Coherent, on-theme canyon-nation writeup; geography (canyon country S of Stipen, coastal E edge) matches map. Casual author voice ('Utah/Arizona vibes'). Subheads (Sighing Canyons=765, Lizard's Back=774, villages, raptors) are real leads. Keep."
 ---
-A tribal Gozi (Goshwen) nation in the canyon country south of Stipen. Red rock gorges, towering stone spires, mesas, and endless sky. Utah/Arizona vibes—harsh, beautiful, and deadly to outsiders who don't know the terrain.
+Zintacas is the canyon country south of Stipen, a land of red rock gorges, tall stone spires and mesas under a huge open sky. It belongs to the Gozi, a branch of the Goshwen gnomes. The country is harsh and beautiful, and it kills outsiders who don't know the terrain.
 
-The Gozi fly on great raptors that hunt the canyons. Tribal society, no central government, deeply isolated, and they like it that way.
+The Gozi live in tribes and have no central government. They fly on great raptors that hunt the canyons. They are deeply isolated, and they like it that way.
 
 #### The Sighing Canyons
 
-The central canyon system that gives Zintacas its character. Deep gorges carved by ancient rivers, now home to raptor nests and Gozi villages built into cliff faces. The wind through the canyons creates an eerie sighing sound—hence the name.
+The main canyon system runs through the western half of Zintacas. Ancient rivers carved its gorges, and raptors now nest there alongside Gozi villages built into the cliff faces. The canyons are named for the eerie sighing sound the wind makes as it blows through them.
 
 #### The Lizard's Back
 
-A ridge formation along the northern border with Stipen, marking the transition from forest to canyon country.
+This ridge runs along the northern border with Stipen, where the forest gives way to canyon country.
 
 #### Villages
 
-Scattered through the canyons: Nod, Tilik, Pil, Kilam, Shraz, Fimli, Hechaw, Shyat, and others. Most are built into cliff faces or perched on mesa tops—accessible primarily by raptor.
+The villages of Zintacas include Nod, Tiktik, Pil, Kellum, Shrug, Findl, Hechün and Shyakl. Most are built into cliff faces or perched on mesa tops, and people mostly reach them by raptor.
 
-#### The Raptors
+#### The raptors
 
-Great hunting birds, large enough to carry a gnome rider. Sacred to the Gozi, who breed and train them as partners rather than mounts. The raptors hunt the gorges for prey, and the Gozi hunt with them. To harm a raptor is to declare war on all tribes.
+The raptors are hunting birds large enough to carry a gnome. The Gozi hold them sacred. They breed and train the birds, treat them as partners, and hunt the gorges alongside them. Anyone who harms a raptor has declared war on every tribe.
 
 #### The death-keepers
 
-The Gozi are a death-honoring people, and among the tribes there is a covenant older than its keepers can date. They give their dead to the raptors and the open sky rather than the tomb, so that nothing is held back from the planes the dead are owed to — part of why the raptors are reckoned sacred and harming one is war. The covenant's keepers preserve the sending: the spoken knowledge of how a shadow-thing held in the living world is returned to where the dead belong, against a day most Gozi never see. They revere the order of death itself, never any power within it. The Canyon Covenant carries that charge, and its quarrel with the buried Ederhi workings at the Kazül border is its own.
+The Gozi give their dead to the raptors and the open sky. They believe a tomb can hold back parts of the dead that should pass on to other planes. This is part of why the raptors are sacred and why harming one means war.
 
-#### The Canyon Defense
+The Gozi death-keepers belong to an order called the Canyon Covenant. It is so old that its own keepers cannot date it. They memorize a spoken body of knowledge called the sending, which explains how to return a demon held in the living world to the plane where the shadows of the dead belong. Most Gozi never see it used. The keepers revere the order of death itself and do not worship any power within it.
 
-Outsiders who enter Zintacas without invitation rarely survive. The terrain is lethal without local knowledge, and the Gozi on their raptors can strike from anywhere. No army has ever successfully invaded the canyon country. Most don't try.
+The covenant now has a use for the sending. The Ederhi, a lost people whose ruins lie in the desert to the south, left a demon bound beneath what is now Kazül, and the keepers want it sent home.
+
+#### The canyon defense
+
+Outsiders who enter Zintacas without an invitation rarely survive. The terrain is lethal without local knowledge, and Gozi riders can strike from any direction. No army has ever successfully invaded the canyon country, and most never try.
+
+<!-- author-notes -->
+- The original opening described the look of the place as "Utah/Arizona vibes." Use that as the visual reference for art and description.
+- PROSE PASS, facts changed: (1) Six village names now match the labels printed on the map: Tilik is Tiktik, Kilam is Kellum, Shraz is Shrug, Fimli is Findl, Hechaw is Hechün, and Shyat is Shyakl. Nod and Pil already matched. The map prints Shyakl as an area label with no settlement symbol, and the codex types Hechün as ruins; this page still lists both as villages, as the original did. (2) The Sighing Canyons were called central; the map draws them in the western half of the country. (3) The Ederhi workings were placed at the Kazül border; the Binding-House pin and faction-the-canyon-covenant.md both put them well inside Kazül. The demon and the Ederhi are named and explained from that page's public text.
