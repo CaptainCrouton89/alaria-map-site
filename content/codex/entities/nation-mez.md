@@ -54,9 +54,9 @@ Size: Small
 
 Quality: High
 
-Enrollment: Every adult fights when the queen calls, on pain of death
+Enrollment: Voluntary
 
-- Every adult Lyzine is a warrior. Their exoskeletons provide natural armor equivalent to mail; their venom paralyzes; their web glands allow them to control terrain in ways no surface army can match. A single Lyzine is worth three human soldiers. A coordinated horde is a nightmare.
+- Every adult Lyzine can fight, but only volunteers join the queen's raiding parties. Their exoskeletons provide natural armor equivalent to mail; their venom paralyzes; their web glands allow them to control terrain in ways no surface army can match. A single Lyzine is worth three human soldiers. A coordinated horde is a nightmare.
 - Raids are the primary military activity. A queen sends her warriors up into Dern to capture slaves, seize resources, and remind the dwarves above who the true masters are. Raids follow seasonal patterns: heavier in winter when Dernish patrols are thinner, lighter in summer when the surface is more vigilant.
 - Large-scale assaults happen every few decades, when a particularly ambitious queen unites multiple hordes for a major push. These are the events that reshape borders. The last major offensive was forty years ago; the next could come tomorrow.
 - Lyzine fight with natural weapons (venom, claws, webs) supplemented by captured or crafted arms. Their weapons tend toward the elegant: thin rapiers, curved daggers, weighted nets. Heavy armor is rare; their exoskeletons suffice, and mobility matters more than protection in tunnel fighting.

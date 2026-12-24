@@ -25,7 +25,7 @@ There are no paved roads. Inland towns are joined by cart tracks, and everything
 
 ### King and assembly
 
-Keletans elect their king, who commands the navy and speaks for the country abroad. Laws are made by an assembly that any adult citizen may attend. The present king is Varrosh. Loreans are ashamed to let feeling influence a decision, so public life here is quiet, slow and very thorough.
+Every ten years the people of Keletus elect a new king. Anyone can stand. The king commands the navy and speaks for the country abroad, and must step down after ten years. Laws are made by an assembly that any adult citizen may attend. The present king is Varrosh. Loreans are ashamed to let feeling influence a decision, so public life here is quiet, slow and very thorough.
 
 Officers serve foreign rulers on contract, and each ruler pays Keletus a large yearly fee for each of them. Those fees pay for the navy. The arrangement depends on neutrality, because no ruler would give a fleet to an officer whose own country might become an enemy. Varrosh has therefore refused to take a side in the war between [[7|Vetral]] and [[8|Bfaspeik]] to the south. He has turned down the tritons' request for ships and the gold that Bfaspeen brood mothers offered him for help. Many Keletans are uneasy about it. They are brought up to protect the weak, and the tritons are losing.
 
@@ -36,4 +36,4 @@ Officers serve foreign rulers on contract, and each ruler pays Keletus a large y
 [[manual-mphbwlyd-91mou|Lelekai]], the second city, builds the ships, from timber that has lain for years in the mud at [[manual-mphbwgvr-d52lw|Nokos]]. Its food comes north from [[466|Blossom Valley]] through [[perikles|Perikles]], where the valley's fruit is dried. Farther east, [[manual-mphbwwm5-wfqa3|Kallias]] is the home of the island's great temple, and [[menelos|Menelos]] is a village of officers who have exiled themselves. At [[niklandrus|Niklandrus]] boats are dragged overland from one coast to the other. [[manual-mphbx537-8i92i|Laodike]] is the last harbor before the open ocean.
 
 <!-- author-notes -->
-The older page called Keletus a democracy and also gave it a king. The king is therefore an elected one. How long a king serves is not settled. The southeastern peninsula has no name; do not call it the Long Reach.
+The southeastern peninsula has no name; do not call it the Long Reach.
