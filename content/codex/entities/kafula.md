@@ -13,15 +13,15 @@ relations:
   - { rel: history, kind: participatedIn, target: "event-the-gasoro-record", note: "the cheated heirs were living in Kafula, and their descendants rule it" }
   - { rel: culture, kind: inhabitedBy, target: "race-human" }
 ---
-Kafula is a cattle state on the inland savanna, about four hundred miles west of Kisro. One river runs the length of it, coming down from the foothills in the south, passing Sendashemene and the chief city, Kazisezi, and then turning west into Shunde. Kafula's ruler, Bahizi, holds one of the votes that will choose the next Paramount. He is also head of the Gasoro, a family that was cheated out of its land in Chilala 264 years ago. The descendant of the people who did it is asking for his vote.
+Kafula is a cattle state on the inland savanna, about four hundred miles west of Kisro. One river runs the length of it, coming down from the foothills in the south, passing Sendashemene and the chief city, Kyengazi, and then turning west into Shunde. Kafula's ruler, Bahizi, holds one of the votes that will choose the next Paramount. He is also head of the Gasoro, a family that was cheated out of its land in Chilala 264 years ago. The descendant of the people who did it is asking for his vote.
 
 ### The river and the herds
 
 Most of the people live along the river. Plantain groves cover the banks, with grain fields behind them and open grass beyond. In the rains the herders drive their long-horned cattle out onto the grass. In the dry season every herd comes back to the river, and the chiefs decide which village may use which stretch of bank. Most lawsuits in Kafula begin with somebody's cows in somebody else's plantains.
 
-Families beside the groves also grow fig trees for their bark. They strip it in the wet months, beat it into cloth with grooved mallets and take it to Kazisezi to be stamped. The stamped cloth pays Kafula's debts and buys the salt it cannot make.
+Families beside the groves also grow fig trees for their bark. They strip it in the wet months, beat it into cloth with grooved mallets and take it to Kyengazi to be stamped. The stamped cloth pays Kafula's debts and buys the salt it cannot make.
 
-The easiest road to market follows the river to Kyobale, the capital of Shunde, 37 miles west of Kazisezi. A rougher track leads east to Mgangugu. Kafula joined Shundari's campaign against the Koldkin cattle raiders in 3370 SD, and its men kept the raiders' herds from the river while his held the wells. Bahizi knows that a quarrel with General Shundari could close the better road, so he receives the general's envoys politely and tells them nothing.
+The easiest road to market follows the river to Kyobale, the capital of Shunde, 37 miles west of Kyengazi. A rougher track leads east to Mgangugu. Kafula joined Shundari's campaign against the Koldkin cattle raiders in 3370 SD, and its men kept the raiders' herds from the river while his held the wells. Bahizi knows that a quarrel with General Shundari could close the better road, so he receives the general's envoys politely and tells them nothing.
 
 ### The reciters
 
@@ -37,9 +37,9 @@ She cannot easily give it. The false record is what allowed her to marry a king,
 
 His own court is divided. Nyakiza, his senior reciter, is seventy-four and has performed the scene of the refusal all her life. She tells him that a private apology would be a second bribe. Bahizi's nephew Rutonde commands the young herders and cares less about words. He says that if the Gasoro name is restored, the land at Paila should come with it.
 
-### The herd outside Kazisezi
+### The herd outside Kyengazi
 
-This season the dispute has become a practical problem. Mwenekazi has sent four hundred head of cattle, and she has sent them on the hoof. They arrived in the dry season and are standing on the common bank outside Kazisezi with their Chilala drovers, eating grass that three villages need.
+This season the dispute has become a practical problem. Mwenekazi has sent four hundred head of cattle, and she has sent them on the hoof. They arrived in the dry season and are standing on the common bank outside Kyengazi with their Chilala drovers, eating grass that three villages need.
 
 By Kafula custom a ruler accepts a gift of cattle by drinking the first morning's milk. Bahizi has not drunk. Sending the herd home would be a public refusal and might end the bargaining. Keeping it without drinking costs him the patience of the villages, and the grass will last about twenty more days.
 
@@ -55,4 +55,3 @@ If the talks fail, Kafula's vote is open again. Shundari is one day's ride down 
 Bahizi's claim is true. The written proof exists, and its location is in the author-notes of The Gasoro Record. Bahizi does not know that it survives.
 Bahizi would accept a confession heard by the Electors alone, without a public crowd. He has told nobody, because Nyakiza would object. This is the concession a good negotiator can win from him.
 If he adopts Mukwano without a confession, Nyakiza will refuse to add the boy to the recital, and people in Kafula will treat the adoption as void.
-The baked map labels the city at this pin Kyengazi. The entity name Kazisezi is used here.

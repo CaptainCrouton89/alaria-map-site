@@ -16,4 +16,4 @@ Bosingar rents out armor for ships. The city stands at the southwestern corner o
 
 At Teku the plates are supposed to be exchanged for a set of Teku's own, rented for the southern half of the crossing, and sent back on the next ship going north. Few ships go north, so far more iron leaves Bosingar than comes home. The rest lies in a yard in Teku. When the shark-hunters there need to mend a boat they take a plate from the pile, and Teku calls this a storage fee.
 
-The Drachma families who own the plates have complained for years. A deposit does not help, because a captain who is not coming back counts it as part of the price. The families cannot press Teku too hard, since without its harbor nobody would make the crossing at all.
+The Drachma families who own the plates charge enough to pay for a new set every time, but new iron reaches the city only once a year. When they run out, captains wait in the harbor until a ship brings plates back from Teku. The families cannot press Teku too hard, since without its harbor nobody would make the crossing at all.

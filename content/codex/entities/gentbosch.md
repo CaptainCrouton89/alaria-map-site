@@ -12,8 +12,8 @@ relations:
 review:
   aiWritten: true
 ---
-Gentbosch keeps sheep at the head of a river within a day's walk of the southern hills. [[creature-trolls|Trolls]] come down to raid, mostly in spring and autumn. They hunt at night and rely on surprise.
+At dusk in the raiding seasons, a brood of goblins carries fiddles, drums and pot lids out to the sheepfolds of Gentbosch, at the head of the river, and plays until dawn. [[creature-trolls|Trolls]] come down from the southern hills to raid, mostly in spring and autumn. They hunt at night and rely on surprise, so they keep away from a fold where so many people are awake.
 
-The Drizbik brood of [[race-goblin-scalawag|Scalawag]] goblins came here to escape the war in [[1444|Poum Titch]]. In the raiding seasons they play at the sheepfolds from dusk until dawn on fiddles, drums and pot lids, and trolls keep away from a fold where so many people are awake. The farmers pay them in mutton and let them live in the shearing barn.
+The musicians are the Drizbiks, [[race-goblin-scalawag|Scalawags]] who came here to escape the war in [[1444|Poum Titch]]. The farmers pay them in mutton and let them live in the shearing barn.
 
 The folds stand at the edge of the village. The families in the nearest houses have not had a quiet spring since the brood arrived and want the folds moved out of earshot. The farmers will not keep sheep where nobody would hear a raid. The Drizbiks have offered to learn some slower songs.

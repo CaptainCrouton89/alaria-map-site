@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Carts wait at Ruroaneti. The town beats fig bark into cloth, and the only clear, level ground between the groves and the river is the road, so on dry days the wet cloth is spread there from one end of town to the other. It is lifted in the late afternoon. Cloth with a hoofprint on it cannot be stamped at [[2050|Kazisezi]]. A driver who will not wait has to buy whatever his oxen step on.
+Carts wait at Ruroaneti. The town beats fig bark into cloth, and the only clear, level ground between the groves and the river is the road, so on dry days the wet cloth is spread there from one end of town to the other. It is lifted in the late afternoon. Cloth with a hoofprint on it cannot be stamped at [[2050|Kyengazi]]. A driver who will not wait has to buy whatever his oxen step on.

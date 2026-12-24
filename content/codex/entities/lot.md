@@ -2,7 +2,7 @@
 id: "lot"
 name: "Lot"
 entityType: town
-blurb: "The town at the end of the road, where goblins hunt truffles on their hands and knees, by smell."
+blurb: "A forest town where goblins hunt truffles on their hands and knees, by smell."
 coordinates: [250.4, 391.72]
 zoomLevel: 5
 relations:
@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-The road from [[manual-mpigqs11-oawuw|Iate]] ends at Lot, where a stream comes out of the western forest. The town lives on truffles. Pigs can find them but eat what they find, so the goblins of Lot do the sniffing themselves, crawling under the oaks in leather knee pads. Good sniffers will not touch onions or pipe smoke in the season.
+The goblins of Lot crawl under the oaks in leather knee pads, sniffing for truffles. Pigs can find them too, but they eat what they find. The whole town lives on the trade, and good sniffers will not touch onions or pipe smoke in the season. Buyers come up the road from [[manual-mpigqs11-oawuw|Iate]], which ends here, where a stream comes out of the western forest.
