@@ -4,7 +4,7 @@ name: "Shailin"
 entityType: race
 entityCategory: race
 tags: ["playable"]
-blurb: "Yellow-eyed halflings of Sestros shaped by daemon prophecies from Talresses; they build for futures not yet arrived and age strangely."
+blurb: "Yellow-eyed halflings of Sestros shaped by daemon prophecies from Talressses; they build for futures not yet arrived and age strangely."
 relations:
   - { rel: culture, kind: subraceOf, target: "race-halfling" }
   - { rel: culture, kind: worships, target: "daemon-talressses" }
@@ -14,20 +14,34 @@ review:
   aiWritten: false
   action: keep
 ---
-The yellow-eyed Shailin of Sestros live in a constant state of anticipatory readiness, their entire culture shaped around prophecies that always seem just about to come true. Their daemon whispers different things to each of them—fragments of possible futures, warnings about paths not taken, promises of glory that require just one more sacrifice. They build their cities with empty throne rooms for kings not yet born, maintain armies for wars not yet declared, and teach their children skills for professions that don't yet exist. Every Shailin carries a small journal where they record their personal prophecies, creating vast libraries of contradictory futures that their scholars desperately try to reconcile. The most respected members of society are those whose prophecies have almost come true—the "Nearly Blessed" who were so close to their destiny that they could taste it.
+The Shailin are the yellow-eyed halflings of Sestros. They live in constant readiness for prophecies that always seem just about to come true. Their daemon, Talressses, whispers something different to each of them. One hears a fragment of a possible future, another a warning about a path not taken, and another a promise of glory that needs just one more sacrifice.
 
-The Shailin have developed elaborate rituals around decision-making, using their daemon whispers like a twisted magic 8-ball. Before any major choice, they perform "future readings" where they listen to the whispers while considering each option, trusting that Talresses will guide them correctly. That this frequently leads to disaster doesn't shake their faith—clearly, the disaster was necessary for the greater destiny still to come. Their architecture reflects this temporal confusion, with buildings constructed for purposes that might become clear someday, doors that open onto walls (for now), and staircases that lead nowhere (yet). They age strangely, sometimes looking decades older or younger than their actual years, as if their bodies can't quite agree on when they're supposed to be.
+They plan their lives around what they hear. Their cities have empty throne rooms for kings not yet born, and they maintain armies for wars not yet declared. Children are taught skills for professions that don't yet exist. Every Shailin carries a small journal of their personal prophecies, and the collected journals fill vast libraries of futures that contradict each other. The most respected people in Shailin society are the "Nearly Blessed," whose prophecies almost came true.
+
+Before any major choice, a Shailin performs a "future reading." They consider each option in turn while listening to the whispers, and trust Talressses to guide them to the right one. This frequently leads to disaster. The Shailin keep their faith anyway, because they take each disaster as a necessary step toward a greater destiny still to come.
+
+Their architecture follows the same reasoning. They put up buildings whose purpose they expect to learn someday. Some doors open onto blank walls and some staircases lead nowhere, because the rooms they are meant to reach have not been built yet.
+
+The Shailin also age strangely. One may look decades older or younger than their actual years.
 
 ### The Spoken Throne and the reconcilers
 
-Two Shailin institutions grew out of the prophecy and the journals. The first is the throne. Sestros is ruled by a single monarch, the Spoken Throne, whom Talressses names and validates with a public miracle, and who governs as the god's mouth rather than in their own right. The current holder, the old king Halwen, is the third of the line. The Shailin treat each accession-miracle as settled proof and have never built any law to choose a ruler without one, which is a quiet structural danger the rest of western Ve has begun to notice even if the Shailin have not.
+Sestros is ruled by a single monarch, called the Spoken Throne. Talressses names each new monarch and proves the choice with a public miracle. The monarch then governs as the god's mouth, and every decree is given out as his word. The current holder, the old king [[person-halwen|Halwen]], is the third of the line. The Shailin treat each accession miracle as settled proof, and they have never written a law for choosing a ruler without one. If Halwen dies and no miracle follows, Sestros has no lawful way to fill the throne. The rest of western Ve has begun to notice this danger, but the Shailin have not.
 
-The second is the order that tends the journals. Because every Shailin's recorded futures contradict every other's, Sestros keeps a scholar-body, the Concordance at Mu, whose work is to reconcile the mass of conflicting prophecy into one authoritative reading. Most Shailin think of them as harmless clerks. What the order actually does with all that counting is its own matter, addressed in the Concordance's own record; the short version is that some of them have learned more from the arithmetic of faith than a faithful people would want known.
+The journals have their own keepers. [[faction-the-concordance|The Concordance]], an order of scholars at Mu, works to reconcile the mass of conflicting prophecy into one authoritative reading. Most Shailin think of its members as harmless clerks. In the course of that work, an inner circle of the order compared the miracles Talressses has performed with the prayers his people have offered. They concluded that he is no oracle, and that the power he draws from prayer is nearly spent. They have told no one outside the order.
 
 ### The making
 
-Halflings are made of an absence, the unclaimed margin of not-belonging that the Ezz flood froze into a people. The Shailin are that same flood caught in a different gap. Where the rest of their kind set in the margin of the overlooked place, the corner no one watches, the Shailin founders set in the margin of the unarrived moment, the not-yet that belongs to no present. In the country that is now Sestros the flooding Ezz ran thin on the present and thick on the time that had not yet come, and the halflings who froze there froze out of step with the now. It set once and has held in them since. Their eyes carry the yellow of it, the color of a thing watched from a long way off in time, and their flesh never agreed to sit in one present, so a Shailin runs years ahead of or behind their own age and no two of them weather alike. All of this is older than their faith. The whispers of Talresses, the thrones kept empty for unborn kings, the journals full of contradictory prophecy, every bit of that is a culture raised to explain a people who were already living a step ahead of themselves before any daemon thought to speak to them.
+Halflings were formed when the flood of Ezz, the substance of thought and feeling, pooled in the unclaimed margins between other peoples and froze there. Most halflings came from places that everyone else overlooked. The Shailin came from a gap in time. In the country that is now Sestros, the flooding Ezz held very little of the present and a great deal of the time that had not yet come. The halflings who froze there froze out of step with the present, and their descendants still are.
+
+This is why their eyes are yellow and why they age as they do. A Shailin's body runs years ahead of or behind their true age, and no two of them age alike.
+
+The Shailin were like this long before they had their faith. They were already living a step ahead of themselves when Talressses first spoke to them. The empty thrones and the journals of contradictory prophecy came later, as part of a culture that grew up to explain what they already were.
 
 #### Aspects
 - My time will come, as was foretold
 - Every failure brings me closer to destiny
+
+<!-- author-notes -->
+- The daemon's name is spelled Talressses here to match daemon-talressses.md. This page used both "Talresses" and "Talressses" before.
+- The Concordance's conclusion is summarized from the public text of faction-the-concordance.md. The page previously only hinted at it.
