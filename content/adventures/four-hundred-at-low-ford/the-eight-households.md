@@ -12,11 +12,12 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 ## Rundgar, the clerks
 
 > **RUNDGAR**
-> **Leader:** Stigga, 66, who speaks for the camp
-> **They were:** clerks of the survey hall at Rusala
-> **They want:** everyone settled in one place
-> **Once, they can help:** the whole camp obeys one hard order without argument
-> **They will not forgive:** breaking up the camp without asking
+>
+> - **Leader:** Stigga, 66, who speaks for the camp
+> - **They were:** clerks of the survey hall at Rusala
+> - **They want:** everyone settled in one place
+> - **Once, they can help:** the whole camp obeys one hard order without argument
+> - **They will not forgive:** breaking up the camp without asking
 
 [[person-stigga-rundgar|Stigga]] wears a gray shawl and has ink on her thumb. She lets people finish, then tells them which part was wrong. She writes down everyone who leaves, and where they are going.
 
@@ -33,11 +34,12 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 ## Grømgar, the people from Lohva
 
 > **GRØMGAR**
-> **Leader:** Vekka, 34
-> **They were:** miners at Lohva, where the plague began
-> **They want:** to go home one day
-> **Once, they can help:** they know one safe way into or out of any northern shaft
-> **They will not forgive:** selling the north
+>
+> - **Leader:** Vekka, 34
+> - **They were:** miners at Lohva, where the plague began
+> - **They want:** to go home one day
+> - **Once, they can help:** they know one safe way into or out of any northern shaft
+> - **They will not forgive:** selling the north
 
 [[person-vekka-gromgar|Vekka]] is spare, quick and practical, and stands where she can see the door. She will talk about ladders for an hour. She changes the subject when anyone mentions the strike.
 
@@ -54,11 +56,12 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 ## Torgak, the smiths
 
 > **TORGAK**
-> **Leader:** Orrik, 50
-> **They were:** ironworkers at Bjerno
-> **They want:** money, and an end to waiting
-> **Once, they can help:** they repair or make any one iron thing overnight
-> **They will not forgive:** still being hungry after Hovi
+>
+> - **Leader:** Orrik, 50
+> - **They were:** ironworkers at Bjerno
+> - **They want:** money, and an end to waiting
+> - **Once, they can help:** they repair or make any one iron thing overnight
+> - **They will not forgive:** still being hungry after Hovi
 
 [[person-orrik-torgak|Orrik]] is broad and loud, and does arithmetic aloud when he is worried. He has four children and carries the smallest on his shoulders while he argues.
 
@@ -75,11 +78,12 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 ## Skardak, the builders
 
 > **SKARDAK**
-> **Leader:** Brannek, 45
-> **They were:** builders of chains and air shafts in Kisko
-> **They want:** work worth doing
-> **Once, they can help:** they build a gate, a bridge or a hoist in a day
-> **They will not forgive:** being offered nothing but laboring work
+>
+> - **Leader:** Brannek, 45
+> - **They were:** builders of chains and air shafts in Kisko
+> - **They want:** work worth doing
+> - **Once, they can help:** they build a gate, a bridge or a hoist in a day
+> - **They will not forgive:** being offered nothing but laboring work
 
 [[person-brannek-skardak|Brannek]] is long-armed and cheerful, and touches everything. He tests rails and doorframes while other people are talking, and tells their owners what he found.
 
@@ -95,11 +99,12 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 ## Strundak, the cooks
 
 > **STRUNDAK**
-> **Leader:** Grenna, 58
-> **They were:** cooks and mushroom growers at Urola
-> **They want:** ground where Grenna's beds will grow
-> **Once, they can help:** they feed everyone for one evening, and Food goes up by 2
-> **They will not forgive:** a home with no land of their own
+>
+> - **Leader:** Grenna, 58
+> - **They were:** cooks and mushroom growers at Urola
+> - **They want:** ground where Grenna's beds will grow
+> - **Once, they can help:** they feed everyone for one evening, and Food goes up by 2
+> - **They will not forgive:** a home with no land of their own
 
 [[person-grenna-strundak|Grenna]] is round and slow-moving and misses nothing. She feeds people before she listens to them. Her coat smells of cellar.
 
@@ -116,11 +121,12 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 ## Uldrak, the healers
 
 > **ULDRAK**
-> **Leader:** Embrik, 61, tooth-puller
-> **They were:** healers and barbers at Rotkola
-> **They want:** no more killings over silver
-> **Once, they can help:** they save one named person from a wound or an illness
-> **They will not forgive:** a place that refuses the nail test
+>
+> - **Leader:** Embrik, 61, tooth-puller
+> - **They were:** healers and barbers at Rotkola
+> - **They want:** no more killings over silver
+> - **Once, they can help:** they save one named person from a wound or an illness
+> - **They will not forgive:** a place that refuses the nail test
 
 [[person-embrik-uldrak|Embrik]] is thin and stooped, with very steady hands. He speaks quietly, and more quietly still when he is angry.
 
@@ -141,11 +147,12 @@ His brother **Bekkar** has two silver fillings, a large laugh and a supply of te
 ## Kolvar, the school
 
 > **KOLVAR**
-> **Leader:** Gruda, 19, teacher
-> **They were:** 31 children, and the people who look after them
-> **They want:** to keep the children together
-> **Once, they can help:** the children noticed something the adults missed, and the players get one clue
-> **They will not forgive:** a home that shuts out the four children attuned to earth
+>
+> - **Leader:** Gruda, 19, teacher
+> - **They were:** 31 children, and the people who look after them
+> - **They want:** to keep the children together
+> - **Once, they can help:** the children noticed something the adults missed, and the players get one clue
+> - **They will not forgive:** a home that shuts out the four children attuned to earth
 
 [[person-gruda-kolvar|Gruda]] looks younger than she is and has stopped minding. She counts under her breath. She is never rude and never gives way.
 
@@ -166,11 +173,12 @@ His brother **Bekkar** has two silver fillings, a large laugh and a supply of te
 Put this card down in the second scene of evening 1.
 
 > **NORNAK**
-> **Leader:** Sigrak, 41
-> **They were:** the gate guards of Bustorp and their families, and the neighbors who got out with them
-> **They want:** to make up for shutting the gate
-> **Once, they can help:** they hold a line for one fight
-> **They will not forgive:** being told to give up their weapons
+>
+> - **Leader:** Sigrak, 41
+> - **They were:** the gate guards of Bustorp and their families, and the neighbors who got out with them
+> - **They want:** to make up for shutting the gate
+> - **Once, they can help:** they hold a line for one fight
+> - **They will not forgive:** being told to give up their weapons
 
 [[person-sigrak-nornak|Sigrak]] is square, soft-spoken and very tired. He stands on the outside of any group, facing away from it. He answers what he is asked and adds nothing.
 

@@ -2,7 +2,7 @@
 title: "How it ended"
 position: 900
 summary: "What became of the camp, and of everyone it met on the way."
-visits: ["477", "884", person-merrin-wendling, person-nekwen-tavoryx, person-aldina-corveri, person-zephryx-sandelyx, person-zadrik-gradmar, person-lucerin-santori, person-mirwen-tollen, person-oxwen-amberyskos, person-orrik-torgak]
+visits: ["477", "884", "886", person-merrin-wendling, person-nekwen-tavoryx, person-aldina-corveri, person-zephryx-sandelyx, person-zadrik-gradmar, person-lucerin-santori, person-mirwen-tollen, person-oxwen-amberyskos, person-orrik-torgak]
 ---
 
 Use the camp sheet and the places where the eight cards lie. Under each heading below, read or retell the one paragraph that fits your table. They combine freely. All of them describe the year after the campaign.
@@ -51,7 +51,7 @@ They are home, or near it. There were three hundred people in houses built for 1
 
 ### Strugmar's ships
 
-The passage is quick and the money is real. The households live in different ports in [[884|Watar]], where they work hard and are paid on time. Orrik does well. Within a year he is lending money to bring the others together for the holidays, and he has stopped saying that they were being sentimental.
+The passage is quick and the money is real. The households live in different ports in [[884|Watar]], where they work hard and are paid on time. Orrik's household is at [[886|Gravo]], where the shipyards always need iron, and he does well. Within a year he is lending money to bring the others together for the holidays, and he has stopped saying that they were being sentimental.
 
 - **If the theft was proved,** the deeds come back in a sealed packet with no letter. The households hold their own mines again, although nobody can live in them yet.
 - **If it was not,** Strugmar has the deeds, and the camp has nothing left that it could sell.
@@ -113,7 +113,7 @@ Use only the ones your players will ask about.
 - **[[person-lucerin-santori|Lucerin Santori]]** has asked for her company to be brought home, in writing, for the ninth time. If the camp came to Taluskylä, her soldiers are not in such a hurry any more.
 - **[[person-mirwen-tollen|Mirwen Tollen]]** works with the shutters open, if the players met her. If not, she has three thousand people to feed and is still doing the sum.
 - **[[person-oxwen-amberyskos|Oxwen Amberyskos]]** has cleared out a drawer, or has bought a lock for it.
-- **[[person-orrik-torgak|Orrik's]]** children have outgrown their new boots.
+- **[[person-orrik-torgak|Orrik's]]** children have outgrown their new boots. If he sold his deed at Hovi and sailed, the household lives at [[886|Gravo]], Watar's shipbuilding city, and he sends the camp a crate of good nails at Newlight.
 
 ## The worst honest ending
 
