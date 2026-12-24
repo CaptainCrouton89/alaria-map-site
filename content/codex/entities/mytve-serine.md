@@ -2,9 +2,15 @@
 id: "manual-mpihjitp-8rj20"
 name: "Mytve Serine"
 entityType: town
-blurb: ""
+blurb: "The last town below the passes to Rakite, where returning traders pool the gifts they were given and divide them."
 coordinates: [55.28, 408.18]
 zoomLevel: 5
 relations:
-  - { rel: spatial, kind: within, target: "3604" }
+  - { rel: spatial, kind: liesOn, target: "manual-mpihk22v-15t8s" }
+review:
+  aiWritten: true
 ---
+Two trails from the south meet on the upper Ver Rhon at Mytve Serine, the last town before the passes over the Vokas Pendi. Traders go up in summer with salt and metal tools. The Rakiten beyond the mountains keep no markets and answer a gift with a gift, so one trader may come back with a dozen buffalo hides and another with a coil of grass-rope. In Mytve Serine they put everything in one hall and divide it in proportion to the value of the goods each trader carried north.
+
+<!-- author-notes -->
+- No region is set. The painted map puts the town south of the Vokas Pendi, which is as far as the Rakiten claim, and draws no border there.
