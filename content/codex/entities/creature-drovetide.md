@@ -2,7 +2,7 @@
 id: "creature-drovetide"
 name: "Drovetide"
 entityType: creature
-blurb: "A quarter-mile line of grass-runners that herds bigger game by sound, driving panicked prey onto whatever waits to kill."
+blurb: "A quarter-mile line of small grass-runners that uses noise to drive herds, and people, toward waiting predators, then feeds on what is left."
 tags: ["creature", "grass", "swarm", "swarm-vermin", "controller"]
 weight: standard
 atmosphere: nature
@@ -15,27 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A drovetide is a swarm that drives. Thousands of small grass-runners, none longer than a hand, move across the steppe as one long line a quarter-mile wide, and the line does not hunt the way a pack hunts. It cannot bring down anything its own size. What it does is make noise and motion in front of a herd, a wall of hiss and shudder that a grazing animal will turn away from every time, and it uses that to push — to steer a herd of something far larger across miles of open grass and onto the one piece of ground where the herd has nowhere left to go.
+A drovetide is a swarm of thousands of small grass-runners, none longer than a hand, that herds much larger animals across the steppe. The swarm moves as a single line a quarter-mile wide. A grass-runner cannot bring down anything its own size, so the drovetide lives on what other predators kill. It hisses and shakes the grass in front of a herd, and grazing animals always turn away from the noise. By choosing where to make it, the drovetide can steer a herd across miles of open grass to a place the herd cannot escape from, where something larger is waiting to feed.
 
 ### How a herd is moved
 
-Watch a drovetide work and you see almost nothing, which is the point. The grass-runners stay down in the sward; what crosses the plain is a line of disturbance, grass laying over and springing back, a dry rushing sound like wind that is not blowing. A grazing beast meets that line and shies from it. The drovetide reads the shy and pours sound to the side the herd must not take, closing it off, opening the one way it wants the herd to run, and it does this for hours, patient as weather, until a herd that began grazing loose on open steppe is funneled tight down a draw or out onto a tongue of land or up against a cut bank — somewhere a thing that runs cannot keep running. Then the line falls quiet. The drovetide does not close in for a kill. It has no kill in it. It has only ever been moving the herd to a place, and the place is the weapon.
+The grass-runners stay down in the grass, so a person watching a drive sees very little of them. A line of grass bends and springs back as it crosses the plain, with a dry rushing sound like wind, even when the air is still.
 
-### What walks behind the drove
+When the herd shies from the line, the drovetide watches which way it turns. It gets louder on the side it wants closed and stays quiet on the side it wants the herd to take. It can keep this up for hours. A herd that began the day grazing loose on the open steppe ends up packed into a draw, out on a tongue of land, or against a cut bank, with no room left to run. Then the drovetide goes quiet and leaves the killing to the predators.
 
-A drovetide makes the kill-ground; something else makes the kill. The line drives a herd onto a cut bank where the steppe lions are already lying up, or out onto the salt-flat where the great raptors take the stragglers, or into a box draw where a single big predator can hold the mouth and feed for a week. The drovetide takes its share after, working through what the killers leave, swarming a carcass down to clean bone in a night. It is the steppe's beater, and the apex hunters of the Aziirn grass have learned to read it the way a hawk reads a hound — a drovetide on the move means meat is being brought to someone, and the someones gather. This is why the line is far more dangerous than its own little bodies suggest. By itself a drovetide can panic and scatter a party but barely wound it. The trouble is that the drovetide has spent the last three hours deciding where you will be standing when it goes quiet, and it has been steering you toward whoever it feeds.
+### The predators that follow it
 
-### Reading the grass before it reads you
+A drovetide takes a herd where predators already hunt. It may push the animals against a cut bank where steppe lions are lying up, or out onto the salt-flat where the great raptors take the stragglers. In a box draw, one big predator can hold the mouth and feed for a week. The drovetide eats last. It swarms over what the killers leave and can strip a carcass to clean bone in a night.
 
-Plainsfolk who live with the drovetide do not fight the line — there is nothing to fight, only grass and a sound. They read it. A wall of hiss that keeps closing one direction and leaving another open is not weather; it is a drive, and the open way is the trap, and the answer is to break for the closed side and take the noise rather than the funnel. A drove pushed hard the wrong way loses its grip; the line cannot hold a quarry that charges into it instead of turning from it, because the whole working depends on the herd's own fear doing the steering. Caravans on the Aziirn tracks post a listener at dusk for exactly this, and a good listener is worth more than a guard, because a guard can only fight what arrives and a listener can tell the company it is being herded before the jaws at the far end of the drive are anything they can see.
+The large hunters of the Aziirn grass have learned that a moving drovetide is bringing them meat, and they gather when they notice one. This is what makes it so dangerous to travelers. By itself a drovetide can panic a party and scatter it, but it does little real harm. By the time it goes quiet, though, it may have spent three hours steering the party toward the predators it feeds.
+
+### How to break a drive
+
+The people of the plains do not try to fight a drovetide, because the runners are small, spread out, and hidden in the grass. They learn to recognize a drive and get out of it. The sign is a wall of hissing that keeps closing off one direction and leaving another open. The open way leads to the predators, so the right response is to charge straight into the noise. The drovetide depends on its quarry being too frightened to do this, and it cannot hold anything that runs through the line.
+
+Caravans on the Aziirn tracks post a listener at dusk to catch the sound early. A good listener is worth more than a guard. A guard can only fight what reaches the caravan, while a listener can warn the company that it is being herded before the predators are in sight.
 
 ### Hooks
 
-*The funnel at the dry wash.* A trade track across the Steppe of Aziirn has lost two caravans in a season at the same dry wash, both found scattered and stripped, and the survivors all tell the same story of a dusk wind that was not wind and a feeling of being pushed. Something has set up a kill at the wash — a drovetide and whatever it feeds — and the track will stay closed until the company that owns it learns to break the drive instead of running where it opens.
+*The funnel at the dry wash.* A trade track across the Steppe of Aziirn has lost two caravans in one season at the same dry wash. Both were found scattered and stripped. The survivors all describe a rushing sound at dusk that was not the wind, and a feeling of being pushed. A drovetide is driving travelers into the wash, where the predators it feeds are waiting. The track will stay closed until the company that owns it learns to break through the line instead of running the way it leaves open.
 
-*The drove that changed its master.* An Aziirn herd-clan has used a resident drovetide for generations, letting it cull their own beasts at a set bank and taking the cleaned ground in trade, an old quiet arrangement. This year the line has begun driving toward a different bank, and the clan does not know what new killer has moved in at the far end of its own drive, or whether the drovetide is steering their cattle to a thing that will not stop at cattle.
+*The drove that changed its master.* An Aziirn herd-clan has had an arrangement with a resident drovetide for generations. The clan lets it cull their own beasts at a set bank, and in return they get the use of the ground it cleans. This year the drovetide has begun driving toward a different bank. The clan does not know what new killer is waiting there, or whether it will stop at cattle.
 
-*The listener went deaf.* A caravan-master's hired listener — the one who reads the drives — was hurt on the last crossing and can no longer trust her ears, and she will pay to be guided one last time across the open stretch where she knows a drovetide runs, so she can teach the reading to someone before she is no use to anyone. The crossing is the lesson, and the drove does not pause for lessons.
+*The listener went deaf.* A caravan-master's hired listener was hurt on the last crossing and can no longer trust her ears. She will pay to be guided one last time across an open stretch where she knows a drovetide runs, so that she can teach someone else to recognize a drive while she still can. The lesson requires a real drive, so her escort will have to walk into one and get her out again.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
