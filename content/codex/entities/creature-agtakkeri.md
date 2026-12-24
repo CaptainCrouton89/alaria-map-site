@@ -44,7 +44,7 @@ The survivors are those who jump before the attack and swim for the islands. Agt
 
 And yet.
 
-Because of Agtakkeri, the northern approaches to Tamadrez are impassable for Gorathi vessels. Small boats fleeing the Slave Coast can slip through waters no imperial captain will enter. The dragon has saved more escaped slaves than any underground railroad. It cares nothing for them; it cares about hurting Gorath.
+Because of Agtakkeri, the northern approaches to Tamadrez are all but closed to Gorathi vessels. Small boats fleeing the Slave Coast can slip through waters that imperial captains enter only on the emperor's direct orders. The dragon has saved more escaped slaves than any underground railroad. It cares nothing for them; it cares about hurting Gorath.
 
 This creates an impossible moral situation. Agtakkeri is a monster. It tortures people to death. It drowns innocents along with slavers. But it is also the single greatest check on Gorathi naval power in the region. Kill the dragon, and Gorath's ships can finally seal the northern escape routes. Leave it alive, and the screaming continues.
 
@@ -84,3 +84,5 @@ The dragon moves through water as easily as air, capable of holding its breath f
 - The island is spelled Shanori, as painted. The page used to have Shinori.
 - A storm drove the Pukot crew into the western coves, where the dragon keeps its prisoners (shinori-island). Pukot is too far away for the sound to carry.
 - The sea caves are reached from the air, or by swimming at low tide, as shinori-island has it.
+
+- A Gorathi warship did get through several years ago and burned a northern town (tamadrez), so the waters are not closed completely. `shinori-island` already allowed for ships under imperial orders.

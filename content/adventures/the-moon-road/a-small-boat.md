@@ -207,7 +207,7 @@ For each thing on the list that the party did not put right, he notices one, and
 
 **If the torches get close to the eight,** go to the players who speak for them. Ask each one what he or she does. Someone can lead the sailors off by making a noise elsewhere and be caught alone. Someone can slip into the water and hold on to the rocks. Nerra will take two others with her and does not let go. They can stay still and hope. Whatever they choose, they are the ones who choose it.
 
-**If anyone is found,** Pinhel sits down on his stool for a moment. Then he does his duty as tidily as he can. He arrests the people he has seen and takes Achtomo's paper. He does not search for more, because more would mean staying past dawn and being late. The prisoners go to Rabaceira on day 42 and from there to Slavewatch. The party can stop it that night in several ways:
+**If anyone is found,** Pinhel sits down on his stool for a moment. Then he does his duty as tidily as he can. He arrests the people he has seen and takes Achtomo's paper. He does not search for more, because more would mean staying past dawn and being late. He does not write down that a Wasoo boat brought them. That is a breach of the treaty, and he does not want to be the man who got a village burned. The prisoners go to Rabaceira on day 42 and from there to Slavewatch. The party can stop it that night in several ways:
 
 - Offer him a report with nothing in it. For forty marks and a promise that this boat will never be here again on a first night, he has seen some fishermen.
 - Make him late. A cut anchor cable or an empty cask costs him the tide, and he will leave without searching or questioning anyone.

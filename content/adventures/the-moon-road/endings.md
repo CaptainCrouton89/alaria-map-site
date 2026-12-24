@@ -66,6 +66,8 @@ If the players ask whether they won, read them the names of the people who got o
 | It waited | [[person-ixchanil|Ixchanil]] still has her people, and [[person-sigvar-dnyhak|Sigvar]] has his crates. The emperor fell down once. They all saw how close it was |
 | The camps refused | [[person-torven-vorekan|Torven]] and the others will choose their own day. Trømgar pays and is no longer asked. Sigvar has written to Trømgar to explain this, and he has not ruled any sheets |
 
+If people in the north rose as well, the treaty is broken. Nobody in Wasoo knows yet whether a warship will come.
+
 ### 3. Who holds Slavewatch?
 
 | Look at | Result |

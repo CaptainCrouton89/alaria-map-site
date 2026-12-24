@@ -15,7 +15,7 @@ The city is the only major deepwater port between Screamstrait and the Slave Coa
 
 This makes Yava untouchable.
 
-Gorath could reach it. The imperial navy is more than capable of sailing around Pesalolo and burning the city to the waterline. But doing so would destabilize trade across the entire region—including Gorath's own legitimate commerce. Every major trading power has made clear, through diplomatic channels, that destroying Yava would have consequences.
+Gorath could reach it. The imperial navy is more than capable of sailing around Pesalolo and burning the city to the waterline. Several years ago one of its warships burned a northern town that had sheltered runaways, which a treaty forbids the northern towns to do. But burning Yava would destabilize trade across the entire region—including Gorath's own legitimate commerce. Every major trading power has made clear, through diplomatic channels, that destroying Yava would have consequences.
 
 So Gorath pretends Yava is a minor fishing town beneath imperial notice. Yava pretends it doesn't shelter escapees from the Slave Coast. Everyone maintains the fiction because the alternative hurts everyone's bottom line.
 
@@ -26,3 +26,6 @@ So Gorath pretends Yava is a minor fishing town beneath imperial notice. Yava pr
 The closest thing Tamadrez has to a capital, though no one would call it that officially. When Tamadrezan leaders need to coordinate—which is rarely—they meet in Yava. When escaped slaves make it through the mountains and need to disappear, many end up here. When Gorathi deserters want a new life, Yava doesn't ask about their past.
 
 The city faces southwest, toward Screamstrait and the wider world, deliberately turning its back on the Slave Coast hundreds of miles to the east. This orientation is architectural and philosophical. Yava wants nothing to do with Gorath's business—as long as Gorath leaves it alone.
+
+<!-- author-notes -->
+- The treaty and the burned town come from Silas's own notes (`Tamadrez`). His note binds the northerners. Whether it binds Yava, at the southwestern tip, is not settled. Trade is what protects the city.

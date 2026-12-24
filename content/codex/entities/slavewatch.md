@@ -11,7 +11,7 @@ relations:
   - { rel: spatial, kind: within, target: "3276" }
   - { rel: spatial, kind: controlsPassage, target: "eykoo-pass" }
 ---
-Slavewatch is a Gorathi fortress carved into the central Freedom Mountains, overlooking the Slaver's Coast and the shipping lanes that connect the slave ports to Divinity Passage. It was built to monitor the mountain passes and prevent escaped slaves from reaching the northern coast. After two centuries its garrison makes its real money by taking bribes from both sides of the trade it is supposed to police.
+Slavewatch is a Gorathi fortress carved into the central Freedom Mountains, overlooking the Slaver's Coast and the shipping lanes that connect the slave ports to Divinity Passage. It was built to monitor the mountain passes and prevent escaped slaves from reaching the northern coast. A treaty forbids the northern towns to take runaways in, and Slavewatch is there to stop them before they reach one. After two centuries its garrison makes its real money by taking bribes from both sides of the trade it is supposed to police.
 
 ### Purpose
 
@@ -29,11 +29,11 @@ The northern villages need the patrols to look away from their smuggling. A vill
 
 The slavers need news of the ports. Slavewatch tells them which coastal towns are accepting new cargo and which are temporarily "full." Captains who donate generously to the garrison's "comfort fund" also receive favorable docking assignments and advance warning of inspection schedules.
 
-Escaped slaves use the same gaps, and the garrison does not know it. A group that reaches a pass on a night when a village has paid gets through, and a group that comes a night later may be caught. Only Kishuntar, the Tamadrezan harbor-reeve who forwards the fees, and a handful of people who work with him know that the fee shelters runaways as well as contraband. Kassander finds the system beautifully profitable.
+Escaped slaves use the same gaps, and the garrison does not know it. A group that reaches a pass on a night when a village has paid gets through, and a group that comes a night later may be caught. Only Kishuntar, the Tamadrezan harbor-reeve who forwards the fees, and a handful of people who work with him know that the fee shelters runaways as well as contraband. If Gorath found out, it could treat every village that had paid as having broken the treaty. Kassander finds the system beautifully profitable.
 
 ### The fortress
 
-Slavewatch occupies a spur of the Apuindi Mountains where three major passes converge. The western pass climbs from Jaska and comes down at Kodlang. The middle one runs under the fortress walls to Shlek. The eastern one, Eykoo Pass, crosses the ridge twelve miles from the keep and is the hardest of the three to watch. The original structure was a Drasnian watchtower from before the Gorathi arrival, and two centuries of expansion have turned it into a substantial fortification. Its walls are local stone and blend into the mountainside. The main keep commands views of all three passes and the coastal lowlands beyond.
+Slavewatch occupies a spur of the Apuindi Mountains where three major passes converge. The western pass climbs from Jaska and comes down at Kodlang. The middle one runs under the fortress walls to Shlek. The eastern one, Eykoo Pass, crosses the ridge twelve miles from the keep and is the hardest of the three to watch. The original structure was a Drasnian watchtower from before the Gorathi arrival, and two centuries of expansion have turned it into a substantial fortification. Its walls are local stone and blend into the mountainside. The main keep commands views of all three passes and the coastal lowlands beyond. The lookouts' sight is enhanced by magic, and in clear daylight they can pick out one person on a trail miles away. They cannot see through cloud, which covers the passes on most nights, so the garrison sends out patrols as well.
 
 The garrison numbers approximately two hundred soldiers, though this fluctuates. Most are Gorathi regulars on an extended "frontier posting." It is meant to be a punishment detail, but the bribes are good enough that veterans request it. Kassander only accepts soldiers he can trust to keep their mouths shut.
 
@@ -93,3 +93,5 @@ Possible answers: what is moving in the sealed Drasnian tunnels
 - A barrowgrind (creature-barrowgrind). It broke in from below, drawn by the hollow floors of a Drasnian burial vault, and it is undermining the keep.
 
 The Moon Road campaign (adv-the-moon-road) uses the first of these answers. Renzo hides runaways in the sealed tunnels, never more than eight at once. Beyond his hiding place is a hall where the first Drasnian builders carved the names of their dead for Grømnuul. From the hall a passage runs two miles north and comes out above the trail to Shlek. It is blocked by a rockfall that ten people could clear in a night. No public page may say so.
+
+- The treaty comes from Silas's own notes (`Tamadrez`), and the magically enhanced sight from his note `Slavewatch`. Made up: the sight needs clear daylight. Without that limit nobody could cross the passes at night, as the Moon Road does. The kind of magic is not settled.

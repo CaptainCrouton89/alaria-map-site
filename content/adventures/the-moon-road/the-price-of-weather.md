@@ -196,6 +196,7 @@ Then he gets up and fills their cups, and says what he wants. He says it plainly
 - He has to give the emperor forty people. He would much rather that they weren't the party's. He doesn't wish to know when the next ones are coming. If they pay, they'll have their night. He keeps his word. If he didn't, nobody would pay him.
 - He also has to give the emperor a name. It is only one name. If they tell him who leads the Road, a clear night costs forty marks again, for as long as he lives. He will put it in writing.
 - He will not have them followed or searched. If they say no, they may finish the stew.
+- He won't report the villages for breaking the treaty, though Gorath burned a town for it. He would have to say who sold them the nights.
 
 He believes that this is a good bargain for everyone. He can answer whatever they throw at him, and he never raises his voice.
 
@@ -270,7 +271,7 @@ Three sorts of answer are possible. He takes any answer politely.
 
 | They name | What happens by day 30 |
 |---|---|
-| **[[person-mireth-aurevan|Mireth]]** | Her description is on every quay from Pelaka to Henjung. Someone in Wasoo recognizes it. She gets away in the bottom of a canoe and lives in the hills. [[person-matanu|Matanu]]'s village is searched. Wasoo is closed from day 30 to day 39 and damaged after that |
+| **[[person-mireth-aurevan|Mireth]]** | Her description is on every quay from Pelaka to Henjung. Someone in Wasoo recognizes it. She gets away in the bottom of a canoe and lives in the hills. [[person-matanu|Matanu]]'s village is searched. If the soldiers had found runaways there, Gorath could have burned it. Wasoo is closed from day 30 to day 39 and damaged after that |
 | **Kishuntar** | He hears of it on the way down, from Ochela, who read the order upside down. He goes on complaining for the rest of that day. In the night he takes a small boat. Nobody carries the fee any longer, so the pass is damaged, and the party must bring the silver to Helmo itself |
 | **[[person-torven-vorekan|Torven]]** | Corin locks him in the stone offices on day 27. He says nothing at all. The twenty he has chosen still get out on day 28, because his dock-hands open the gate. They get him out two days later, and he lives in the cane from then on. The pen is damaged |
 | **[[person-achtomo|Achtomo]]** | Soldiers come to Wasoo for him, and he has an hour's warning. After that he cannot be seen on deck. On evening 4 Salu takes the tiller and answers the cutter's captain. Her father lies under the nets, takes up one of the twelve places and gives advice. The boat leg is damaged until the soldiers leave on day 52 |

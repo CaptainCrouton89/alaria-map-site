@@ -240,7 +240,7 @@ Tell the players that this is a good place to ask each escapee who had heard the
 
 The first half arrives on the morning of day 108 and the second on day 109.
 
-- **Open:** the benches in the net-shed are full by breakfast. Nobody asks anybody who they are. Sixty people are given sixty needles. The nets have never been in better order.
+- **Open:** the benches in the net-shed are full by breakfast. Nobody asks anybody who they are. Everyone knows that sixty runaways are enough to get the village burned under the treaty. Sixty people are given sixty needles. The nets have never been in better order.
 - **Damaged:** somebody is coming to count. If the levy was never settled, the reeve's men want two more people tomorrow. If the village refused the levy, soldiers from the fortress look in every few days. [[person-matanu|Matanu]] says so at the door, before anyone sits down. Twenty marks will buy a delay. Or the second half stays in the hills for two days. Or somebody goes in place of a person from the village, and she will not ask for that. Someone may offer.
 - **Closed:** there are soldiers in the village, or the village will not have the party back. [[person-ixchanil|Ixchanil]]'s people meet the canoes two miles upstream and lead everyone into the hills. The boats come round to a beach west of the point after dark on day 109, and there is time to load only twelve, however many boats there are. Twelve more go from the same beach on day 113, and twelve on every fourth night after that. The others wait in the hills and eat cold food.
 
