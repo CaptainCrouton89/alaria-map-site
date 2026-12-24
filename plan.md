@@ -1,0 +1,17 @@
+# Plan for pesalolo-east
+- paratong, 60 words: four towns in order; coast boats only as far as the tide reaches, poled boats above
+- fontala, 45 words: brings down mud from bare hills; the mangroves at Bakau root in it
+- gindrik-sea, 130 words: what lies on each side; no land between the Strymün Isles and Windor, so ships call at Regina before crossing
+- apuindi-mountains, 90 words: the three passes and where each comes down; old Drasnian stone piles mark the paths in cloud
+- jobanga, 50 words: two streams join at Jaska; Gillykin live along it, each alone and miles apart
+- eykoo, 60 words: three branches meet at Kuloo, and which one leads where
+- gesichi-mountains, 90 words: forest on the south side, thin scrub on the north; no town on the north shore from Henjung to Rosakoo, so boats carry their own water
+- wedan, 120 words: Drasnian harbor that refused to sell captives and was emptied by raiders; slave crews shelter by the quay while runaways hide uphill and wait for boats from Sibaya
+- torgan-passage, 110 words: 15 miles at the narrowest, opposite Wedan; ships keep to the Pesalolo side
+- mekagas, 45 words: white with starch from Pem; fish gather at the mouth to feed on it
+- kopang, 45 words: numbered stones of the unfarmed fields stand on the banks, and boatmen use the numbers to say where they are
+- feejaka, 55 words: Gillykin mark the channel; tobacco from Serik goes by the footpath while the markers are gone
+- lapenong, 45 words: laundry of the warships at Rosakoo; drinking water is drawn above it
+- ejo (painted Ejoo), 35 words: gray clay from its banks seals the hatches at Solang
+- temtoo, 45 words: no town above Dewesi; crews row past the reach of the tide to fill casks
+- misi, 40 words: less than ten miles long, too shallow for boats; the people of Jian's boat sheds garden on its banks
