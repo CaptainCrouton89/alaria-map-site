@@ -1,0 +1,23 @@
+# Plan: thorum-shyona (13 pages: one city, twelve towns)
+
+Names of people. No sheet covers Thorum on its own. Its people are dwarves with some descendants of Shyonan settlers, so I use the Norse side of the dwarf sheet for dwarves (Brodgar, Torgunn, Hadrak) and the clan endings -mar, -gar and -ak. The painted town names of the west (Gorskiy, Stefanovo, Pichor) stay as they are. In Shyona I use Japanese-style names, as on the finished towns: Gensuke, Otama, Suzu, Rokuzo, Kayo, Yoshinari. I use none that the finished towns of Shyona already have.
+
+Region, from the painted border: Dorley, Gorskiy, Pichor and Stefanovo are in Thorum. Tochiya is about 30 miles north of the border, Hiraoka a few miles north of it, and Oyachi and Somi just east of it, so all four are in Shyona with Hiajo, Aokijima, Motojiku, Kuttyan and Chita.
+
+| Town | Region | Why it is there | Kind | Particular fact | Problem or disagreement |
+|---|---|---|---|---|---|
+| Dorley (capital) | Thorum | under the highest passes, which the old clans hold; one steep track up from Gorskiy | city, problem, with sections | a clan has a seat among the elders because it holds a pass; the streets are roofed with stone for the winter | the rock has closed one clan's pass for good (the bedrockstave). Without that clan's vote the grain bounty loses, and the grain must go down the track before snow shuts it |
+| Stefanovo | Thorum | farms between two streams, a few miles from the jungle that belongs to Locquine | problem | - | pixies have fenced off the best barley terrace with vines and let nobody in, and the barley is ripe. Cut the fence, wait, or pay singers to talk to them. The answer (the terrace is about to slide) is in the notes |
+| Aokijima | Shyona | sheep hills beside the road from Tochiya to the forest | problem | a belwether, the ram whose call makes animals and people follow it | it stands on a ledge with 260 sheep and two herders. The flock's owner wants it shot, a herder's wife forbids that, and a deaf woman offers to walk in and rope the men first |
+| Chita | Shyona | port where the Myuta enters Slonari Bay | problem | - | the headman bet the town quay on a board game and lost. The town had kept the boats he won with the same bet a year before |
+| Tochiya | Shyona | largest; five ways meet, and gravestones of Thorum stone are sold here | lasting | people choose their gravestones while alive and leave them standing beside the roads, with the names painted red until they die | a stone may be no taller than its owner, so the rich order wide ones, and the roads are getting narrow |
+| Hiraoka | Shyona | the road ends at the foot of the pass to Thorum | lasting | families on the two sides share their children, winter in the lowlands and summer in the mountains; the clan that holds the pass takes toll from adults and nothing from children, so the children carry the trade | the clan wants a limit on the loads, and nobody agrees when childhood ends |
+| Hiajo | Shyona | river road between Kitanuma and Tochiya | lasting | the road goes through a gate so low that everyone bows, so enemies walk through it toward each other to make peace | dwarves walk through upright, and people argue over whether a peace made with one counts |
+| Somi | Shyona | road from the north meets the track to Chita | lasting | the track goes a long way round because the straight way, along the river, is a lord's heron marsh, closed all year for ten days of hunting | carters want to cross in spring; the innkeepers live off the hunt and the detour |
+| Gorskiy | Thorum | head of a valley where the track from Dorley meets the road east | lasting | the light of the Palace can be seen from a shelf above the town, and families who sent a child there climb up to look | after a bad harvest only those families have grain, and the neighbors who blame them have to borrow it; some of the parents want their children back |
+| Pichor | Thorum | last town before the western peaks, end of the track | short (hard season) | every house has a stone wedge on its uphill side, like the bow of a ship, to split avalanches | none |
+| Motojiku | Shyona | end of the road, on the river that faces the wild plains of Edari | short | flat roofs with benches: in dry months the herds of Edari come down to drink and scholars rent places to count them | none |
+| Kuttyan | Shyona | river and road at the edge of the Dappled Forest | short | ropes young trees into curves, for dwarves who want arched timbers for their mines | none |
+| Oyachi | Shyona | road stop under the last mountain of Thorum | short | everybody in town has the same surname | none |
+
+Four short, five lasting, four with a problem.
