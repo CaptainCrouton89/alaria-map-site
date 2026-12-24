@@ -2,45 +2,41 @@
 id: "1982"
 name: "Deception Creek"
 entityType: water
-blurb: "Deception Creek flows from the Hills of the Moon Goblins through the southern Foggy Mountains before disappearing into a sinkhole system several miles from the…"
+blurb: "A creek in the southern Foggy Mountains that repeatedly drops into flooded caves and resurfaces miles away, on its way toward the Shipwreck Coast."
 coordinates: [401, 489]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L4733"]
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-**Deception Creek** flows from the Hills of the Moon Goblins through the southern Foggy Mountains before disappearing into a sinkhole system several miles from the Shipwreck Coast. The name refers to the creek's frustrating habit of vanishing underground, reappearing miles away, and generally refusing to behave as water should.
+Deception Creek flows from the Hills of the Moon Goblins through the southern Foggy Mountains, then disappears for good into a sinkhole system several miles from the Shipwreck Coast. Along the way it repeatedly drops underground and comes back up miles from where it vanished. Nobody has managed to follow it to the sea.
 
-#### Course (Such As It Is)
+### Course
 
-The creek originates in the Hills of the Moon Goblins, fed by springs that surface in the saddle between those hills and the main mass of the Foggy Mountains. The water is cold and clear at its source, with a faintly mineral taste that some find unpleasant.
+The creek is fed by springs that surface in the saddle between the hills and the main mass of the Foggy Mountains, northwest of the coast. At its source the water is cold and clear, with a faint mineral taste that some people find unpleasant.
 
-From its source, Deception Creek flows southeast toward the coast—for about four miles. Then it vanishes into a limestone sinkhole, dropping into an underground system that riddles the eastern slopes. The creek reappears three miles to the south, surfaces for another two miles, vanishes again, and repeats this pattern at least twice more before its final disappearance into a cave system that presumably empties into the sea.
+It runs southeast toward the coast for about four miles, then falls into a limestone sinkhole and enters the caves that riddle the eastern slopes. It reappears three miles to the south, stays on the surface for another two miles, and vanishes again. This happens at least twice more before the creek goes into its last cave system, which presumably empties into the sea.
 
-Travelers who try to follow the creek toward the coast invariably lose it. Those who try to follow it upstream fare no better. The underground stretches are not navigable—the caves flood completely during rain.
+Travelers who try to follow the creek toward the coast always lose it, and those who try to trace it upstream fare no better. The underground stretches are no use as a route, because the caves flood completely when it rains.
 
-#### Why "Deception"?
+### How it got its name
 
-The Dalizi named this creek after several expeditions attempted to use it as a route to the coast. Each time, the parties followed the water until it vanished, then tried to pick up its trail on the far side of the underground section. Each time, they found themselves somewhere other than where they expected—sometimes miles from where the creek should have resurfaced.
+The Dalizi named the creek after several expeditions tried to use it as a route to the coast. Each party followed the water until it vanished, then tried to pick it up again on the far side of the underground section. Every time, they ended up somewhere they had not expected to be, sometimes miles from where the creek should have resurfaced.
 
-The current theory is that the underground system has multiple outlets, and the creek doesn't always emerge from the same one. Rain, seasonal variation, or underground rockfalls may redirect the flow. Whatever the cause, the creek cannot be trusted for navigation.
+The caves have several outlets, and the creek does not always come out of the same one. Rain, the change of seasons, or a rockfall underground can redirect it, so a traveler cannot rely on directions from someone who followed it before.
 
-There's a Dalizi proverb: *"Trust the creek to find the sea, trust yourself to find the creek."* It means something like "everyone reaches the same destination eventually, but the path will deceive you."
+The Dalizi have a proverb about it: *"Trust the creek to find the sea, trust yourself to find the creek."* It means something like "everyone reaches the same destination eventually, but the path will deceive you."
 
-#### The Sinkhole Country
+### The sinkhole country
 
-The terrain around Deception Creek is riddled with sinkholes, caves, and sudden drops. The limestone bedrock has been dissolved over millennia into a maze of underground passages, some flooded, some dry, most unexplored. The surface terrain is deceptively solid—grass grows over thin crusts that can collapse under a traveler's weight.
+The land around the creek is full of sinkholes, caves, and sudden drops. Over millennia, water has dissolved the limestone into a maze of passages. Some are flooded and some are dry, and most are unexplored. The ground above looks solid, but in places the grass grows over a thin crust that can collapse under a traveler's weight.
 
-Shepherds avoid this area entirely. The handful of explorers who have investigated the cave systems report extensive passages, underground pools, and evidence of habitation by something that leaves claw marks on the walls.
+Shepherds avoid the area entirely. The handful of explorers who have gone into the caves report long passages and underground pools. They also found claw marks on the walls, left by something that lives there.
 
-**GM Information:** The claw marks come from **cave crawlers**—eyeless, amphibious predators that evolved in the flooded cave systems. They're roughly dog-sized, with pale, smooth skin, powerful limbs ending in hooked claws, and jaws full of needle-like teeth. They hunt by vibration and scent, and they're well-adapted to the lightless, flooded tunnels.
+### What lives in the caves (GM information)
 
-Cave crawlers are territorial and aggressive, but they rarely venture far from water. They're the reason Deception Creek seems to vanish into "impassable" caves—the caves are physically navigable, but anything that enters is attacked. The creatures are too numerous and too well-suited to their environment to eliminate; expeditions that tried to push through the caves lost members to attacks from the water, the walls, and above.
+The claw marks come from cave crawlers, eyeless amphibious predators that evolved in these flooded caves. A cave crawler is roughly the size of a dog, with pale, smooth skin and powerful limbs that end in hooked claws. Its jaws are full of needle-like teeth. It hunts by vibration and scent, so darkness and floodwater do not hinder it.
 
-The cave crawlers are not connected to the Vetharak civilization or the titan—they're simply ordinary predators that colonized the cave system and thrived. However, their presence may explain why the Moon Goblins don't expand in this direction despite their proximity; even dream-touched goblins don't want to fight cave crawlers in flooded tunnels.
+Cave crawlers are territorial and aggressive, but they rarely go far from water. They are the main reason the caves are thought to be impassable. Outside the floods a person can physically get through, but the crawlers attack anything that enters. Expeditions that tried to push on lost members to attacks from the water, the walls, and overhead. There are too many crawlers, too well suited to the caves, for anyone to wipe them out.
 
-#### Related Locations
-
-- Hills of the Moon Goblins — Northwest, source of the creek
-- Foggy Mountains — The range the creek cuts through
-- Shipwreck Coast — East, where the creek presumably reaches the sea underground
+The crawlers are ordinary animals that colonized the caves and thrived. They have no connection to the titan asleep beneath the highlands or to the Vetharak, the vanished civilization that harvested its dreams. They may, however, be why the Moon Goblins have not expanded in this direction although they live so close. The titan's dream-energy has changed those goblins, and even they do not want to fight cave crawlers in flooded tunnels.

@@ -2,7 +2,7 @@
 id: "creature-soddendirge"
 name: "Soddendirge"
 entityType: creature
-blurb: "A bog-wraith risen where a gaeic song drowned, holding a reach no cleric can clear and mustering the lesser haunts that share it."
+blurb: "A bog-wraith that forms where a gaeic song has drowned people for years. It commands the lesser haunts of its mile of fen, and no cleric can turn it."
 tags: ["creature", "spirit", "swamp", "haunt", "leader"]
 weight: major
 atmosphere: cursed
@@ -16,25 +16,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A soddendirge is the grief of a drowned place stood upright over the water. It forms on a reach where a gaeic song has pulled the living in to drown season after season — a bellcanticle's curdled note, most often — until the dying and the song and the grief of everyone who lost someone to it knot together into one standing thing. It looks like a tall stoop of dark water that holds its shape, hunched the way a mourner hunches, and it sings. The note it sings is the drowned phrase: the same song that took the reach, now held by the thing the reach became.
+A soddendirge is a spirit made of grief that stands over the water where people have drowned. It forms on a reach of fen where a gaeic song, most often a bellcanticle's curdled note, has drawn the living in to drown season after season. In time the deaths, the song, and the grief of everyone who lost someone there knot together into a single wraith. It looks like a tall column of dark water that holds its shape, hunched the way a mourner hunches, and it sings the same song that drowned its dead.
 
 ### Where it rose
 
-The reach makes the wraith, and the reach holds it. A soddendirge cannot leave the stretch of water its drowned came from; it is knotted to that mile of fen the way a stain is knotted to cloth, and beyond that mile it simply thins back into the water. This is the first thing to understand about hunting one. You cannot draw it out and you cannot starve it of its ground, because the ground is what it is. The Tarni who live nearest these reaches treat them as closed water — unmarked, uncrossed, left to the thing that holds them — and a soddendirge that has held its mile for a generation has a generation of drowned still down in the silt under it, which is the second thing to understand.
+A soddendirge cannot leave the stretch of water its drowned came from. That stretch is about a mile of fen, and past the edge of it the wraith thins back into the water. Hunters cannot lure it out onto better ground, and they cannot cut it off from the reach, because the reach is what it is made from.
+
+The Tarni who live nearest treat such a reach as closed water. They put up no markers, they do not cross it, and they leave it to the wraith. If a soddendirge has held its mile for a generation, a generation of drowned bodies is still down in the silt beneath it.
 
 ### What it musters
 
-Those drowned do not lie quiet. A soddendirge keens over its reach the way a leader keeps a line, and the lesser haunts that rose with it — the half-formed things that drowned afterward, the bog-lights, the drowned cutters that never knotted into anything that could think — answer the keening and move where it sends them. Alone, a haunt of this fen is a fright and little more. Under the dirge it is steadied, heartened, and aimed, and a reach that holds a soddendirge holds a whole drowned company that fights as one because one thing is singing them. The wraith spends them freely. There are always more in the silt, and a haunt put down over the reach is back up by the next dark, because the thing that raised it never stopped singing.
+The drowned in that silt rise as lesser haunts, and the soddendirge commands them with its keening. Some are half-formed things that drowned after the wraith took shape. Others are bog-lights, or reed-cutters who drowned and came back with no power to think. They answer the keening and move where it sends them.
+
+Alone, a haunt of this fen is a fright and little more. Within hearing of the dirge it grows steadier and bolder, and the soddendirge can aim it at a target, so the haunts of a reach fight together as one company. The wraith spends them freely. There are always more in the silt, and a haunt put down over the reach is back up by the next dark, because the singing that raised it has not stopped.
 
 ### What it does to the living
 
-A soddendirge kills the way the reach killed: it drowns. Its touch fills a living thing's lungs with cold water that is not there, taking the breath and the strength to draw the next one, and a creature it holds long enough simply goes down the way the drowned went down, unmarked and unstruck. The keening does the rest, scattering the will of anyone close enough to hear it and calling, under the fright, in voices the listeners know — because the names the drowned were called by are still held by the kin who grieve them, and the soddendirge sings on exactly that grief, the way the Echomoss of the upland forests calls a griever off the trail in a loved one's voice. No necromancer raised the soddendirge and no priest can lay it: a cleric's turning passes over it without catching, because it is a place's grief knotted into a spirit, a stain on a mile of water that holds a shape, and you cannot rebuke water for being deep.
+A soddendirge kills by drowning. At its touch a victim's lungs seem to fill with cold water, which takes the breath and then the strength to draw another. A creature it holds long enough goes down and dies without a mark on it.
+
+Its keening breaks the will of anyone close enough to hear. Under the fright, listeners hear voices they know calling to them. The kin of the drowned still hold the names they called them by, and the soddendirge draws those names out of their grief and sings them. The Echomoss of the upland forests works on grief in the same way when it calls a mourner off the trail in a loved one's voice.
+
+A cleric's turning passes over a soddendirge without effect, and no priest can lay it to rest. No necromancer raised it. It is the grief of a place, and turning has no hold on that.
 
 ### Hooks
 
-*The closed mile.* A stretch of Plenjorn the Tarni have left uncrossed for three generations now sits across the only dry route between two villages whose old path went around it — and the going-around route has just been lost to a widening bellcanticle ring upstream. The villages need the closed mile opened, which means ending the soddendirge that holds it, which the Tarni will tell any outsider plainly cannot be done by killing the thing on the water. The way through is to recover the drowned the dirge musters — every body still in the silt — and burn them out of its reach, and the Tarni custom against burning kin makes that a harder ask than any fight.
+*The closed mile.* Two villages in Plenjorn have always been joined by a path that went around a stretch the Tarni have left uncrossed for three generations. A widening bellcanticle ring upstream has just cut that path off, and the only dry route left runs through the closed mile. The villages need it opened, which means ending the soddendirge that holds it. The Tarni will tell any outsider plainly that killing the thing on the water will not do it. The way to end it is to recover every body still in the silt, carry them all out of its reach, and burn them. Tarni custom is against burning kin, which makes this a harder thing to ask of them than any fight.
 
-*The name it sang back.* A grieving woman walked into the closed mile after she heard her drowned son calling her by the pet-name only she used for him, and she has not come out. The soddendirge caught that name off her grief and sang it back in his voice to draw her in, and she is alive yet, sinking slow at the edge of the reach where the dirge wants her. The thing has begun working grief instead of waiting for it, and whoever goes after her will be hunting a wraith that already knows the names of everyone who loved its drowned.
+*The name it sang back.* A grieving woman heard her drowned son calling to her across the closed mile, using the pet-name that only she ever had for him. She walked in after him and has not come out. The soddendirge took that name from her grief and sang it back in his voice to draw her in. She is still alive, sinking slowly at the edge of the reach. The wraith used to wait for the grieving to come to it, and now it has begun calling them. Whoever goes after her will be hunting something that already knows the names of everyone who loved its drowned.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

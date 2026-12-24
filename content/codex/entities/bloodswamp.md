@@ -10,73 +10,56 @@ sources: ["all_sections_formatted/Aboyinzu.md#L898"]
 relations:
   - { rel: spatial, kind: within, target: "1606" }
 ---
-The Bloodswamp is a large wetland in southwestern Kadroka where the region's major rivers converge before flowing into Tytheri territory. It marks the effective border between Kadrokan civilization and the orc-controlled scrublands to the south—and it is named for the battles that have been fought there for centuries.
+The Bloodswamp is a large wetland in southwestern Kadroka where the region's major rivers converge before flowing into Tytheri territory. It is the effective border between Kadroka and the orc-controlled scrublands of Tythikerys to the south, and it is named for the battles that have been fought there for centuries.
 
-#### Geography
+### Geography
 
-The swamp forms where the Royko River's tributaries—the Sikuri, the Noara, and smaller streams—merge into a single drainage. The terrain is a maze of channels, pools, reed beds, and sodden ground. During the wet season, the swamp expands dramatically; during the dry season, it contracts to a still-substantial core of permanent wetland.
+The swamp forms where the Royko River's tributaries (the Sikuri, the Noara, and smaller streams) merge into a single drainage. The terrain is a maze of channels, pools, reed beds, and sodden ground. At its largest, in the wet season, it measures roughly 15-20 miles north to south and 30-40 miles east to west. In the dry season it shrinks to a core of permanent wetland that is still large.
 
-**Approximate dimensions**: 15-20 miles north-south, 30-40 miles east-west at maximum wet-season extent.
+### The name
 
-#### The Name
+Kadroka and the Tytheri have fought over this wetland for as long as they have been in conflict. Orc raiding parties push north through the swamp and Kadrokan forces try to stop them. The dead sink into the muck, and their blood mixes with the water. The locals say the reeds grow taller here because of what feeds them.
 
-"Bloodswamp" is not poetic exaggeration.
+When the water drops in the dry season, bones surface. Some are human, some are orc, and some come from older things. The locals collect them, burn some, and sell others. What the fighting leaves behind is the swamp's main trade.
 
-For as long as Kadroka and the Tytheri have been in conflict, this wetland has been contested ground. Orc raiding parties push north through the swamp; Kadrokan forces try to stop them. Bodies sink into the muck. Blood mixes with the water. Some say the reeds grow taller here because of what feeds them.
+### Strategic importance
 
-During dry seasons when the water level drops, bones surface—human, orc, and older things. The locals collect them, burn some, sell others. War is the swamp's economy.
+For the Tytheri, the swamp is difficult terrain that provides water and cover during the long push into Kadrokan territory. Experienced raiders know paths through the worst of it. Less experienced ones drown.
 
-#### Strategic Importance
+For Kadroka, the swamp is the last defensible line before the savanna heartland. Fortified positions on dry ground overlook the main channels, but raiders can always find another route around them.
 
-The Bloodswamp is both obstacle and gateway.
+Neither side can hold the Bloodswamp. It is too large and too easy to infiltrate, and its channels keep changing. Both sides keep people there, send out patrols, and fight when they meet.
 
-**For the Tytheri**: The swamp is difficult terrain, but it provides water and cover during the long push into Kadrokan territory. Experienced raiders know paths through the worst of it. Less experienced ones drown.
+### Naga troops
 
-**For Kadroka**: The swamp is the last defensible line before the savanna heartland. Naga troops excel in this terrain; human forces struggle. Fortified positions on dry ground overlook the main channels, but there are always alternative routes.
+Naga troops do well in the swamp, where human soldiers struggle. They move through water silently, see in the murky depths, and keep fighting in conditions that exhaust ordinary infantry. Some of the most successful defenses against Tytheri raids were organized by naga commanders who know the terrain intimately.
 
-Neither side can truly *hold* the Bloodswamp. It is too large, too mutable, too easy to infiltrate. Instead, both sides maintain presence, conduct patrols, and fight when they meet.
+This gives the naga political influence throughout Kadroka. Human generals cannot dismiss naga contributions when naga soldiers are the ones holding the line.
 
-#### Ecology
+### Ecology
 
-The swamp supports a rich and dangerous ecosystem:
+Dense reed beds and floating mats of vegetation cover much of the swamp, with gnarled trees on the higher ground. Some of the plants yield natural painkillers, hallucinogens, or poisons. Kadrokan herbalists know which are which; outsiders often do not.
 
-**Flora**: Dense reed beds, floating vegetation mats, gnarled trees on the higher ground. Some plants have developed interesting properties—natural painkillers, hallucinogens, poisons. Kadrokan herbalists know which are which; outsiders often do not.
+Crocodilian creatures patrol the deeper channels, and venomous snakes occupy the shallows. Swamp cats and massive serpents hunt unwary travelers along with their usual prey. Clouds of biting insects make any long stay miserable.
 
-**Fauna**: Crocodilian creatures patrol the deeper channels. Venomous snakes occupy the shallows. Clouds of biting insects make extended stays miserable. Larger predators—swamp cats, massive serpents—hunt both prey and unwary travelers.
+The water also carries disease. Parasites, infections, and swamp fevers afflict anyone who drinks it untreated or spends too long in the wet. Kadrokan troops rotate frequently because of this, and Tytheri raiders push through quickly for the same reason.
 
-**Disease**: The water breeds illnesses. Parasites, infections, and swamp fevers afflict those who drink untreated water or spend too long in the wet. Kadrokan troops rotate frequently; Tytheri raiders push through quickly for the same reason.
+### Settlements
 
-#### Settlements
+There are no permanent settlements within the swamp proper, because flooding makes permanent construction impractical. Temporary camps, outposts, and watch stations dot its margins.
 
-No permanent settlements exist within the swamp proper. The nearest substantial population centers are:
+The nearest large populations are in two Kadrokan cities. Dranabaru, to the north, overlooks the swamp's northern edge and houses most of the garrison forces. Arigaska, to the east, is a frontier city that faces threats from both the swamp and the savanna.
 
-- **Dranabaru** (north): Kadrokan city overlooking the swamp's northern edge, housing most of the garrison forces.
-- **Arigaska** (east): Frontier city that faces both swamp and savanna threats.
+### Crossing the swamp
 
-Temporary camps, outposts, and watch stations dot the swamp's margins, but flooding makes permanent construction impractical.
+Travelers coming from Kadroka in the north can get directions to known paths from Kadrokan patrols, who charge a fee and ask questions about their business. Going south means going toward the orcs, and that attracts attention.
 
-#### Naga Presence
+Travelers coming from Tythikerys in the south have only the paths that orc raiders made. Anyone on them who is not an orc should expect to be found by orcs, and a Tytheri war party is far more dangerous than anything that lives in the swamp.
 
-The Bloodswamp is where Kadroka's naga population proves most valuable.
+A few individuals, among them humans, naga, and members of other peoples, know the swamp well enough to guide others through it safely. They are expensive and not always available, and most won't take anyone into Tytheri territory.
 
-Naga troops operate in the swamp with an ease human soldiers cannot match. They move through water silently, see in the murky depths, and fight effectively in environments that exhaust ordinary infantry. Some of the most successful defenses against Tytheri raids have been organized by naga commanders who understand the terrain intimately.
+### What lies below
 
-This military importance reinforces naga political influence in Kadroka generally. Human generals cannot dismiss naga contributions when naga soldiers are the ones holding the line.
+Weapons, armor, and other war material have been sinking into the muck for centuries. Scavengers retrieve what they can reach, but the deeper layers are untouched, and they hold remains from every conflict fought here. Anyone who wants to dig for them has to do it among the swamp's predators and fevers, with patrols from both sides crossing the same ground.
 
-#### Crossing the Swamp
-
-For travelers (or adventurers) who need to pass through:
-
-**From the North** (Kadroka): Kadrokan patrols can provide guidance to known paths—for a fee, and with questions about your business. Going south means going toward the orcs; that attracts attention.
-
-**From the South** (Tythikerys): Good luck. Any path you find was made by orc raiders. If you're not an orc, the orcs will find you. The swamp's dangers pale compared to meeting a Tytheri war party.
-
-**Guides**: A few individuals—human, naga, and otherwise—know the swamp well enough to navigate it safely. Their services are expensive and their availability is unpredictable. Most won't guide anyone into Tytheri territory.
-
-#### What Lies Below
-
-The swamp has accumulated centuries of battle detritus.
-
-Weapons, armor, and other war material sink into the muck and stay there. Scavengers retrieve what they can reach, but the deeper layers remain untouched. Somewhere below the surface is a layered record of every conflict fought here—an archaeological treasure trove for anyone willing to dig through a monster-infested, disease-ridden, actively contested war zone.
-
-Rumors persist of older things beneath the battlefield debris. The swamp existed before Kadroka, before the Tytheri. What people fought here in earlier ages, and what they left behind, is unknown.
+The scavengers also tell of older things beneath the battlefield debris. The swamp existed before Kadroka and before the Tytheri. Nobody knows who fought here in earlier ages or what they left behind.

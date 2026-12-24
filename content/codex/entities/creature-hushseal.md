@@ -2,7 +2,7 @@
 id: "creature-hushseal"
 name: "Hushseal"
 entityType: creature
-blurb: "An archive parasite that hunts paper-vermin by sealing entries shut with hardening wax — and strands everyone who needed the records it suffocates."
+blurb: "An archive parasite that hunts paper-vermin and seals records shut with hardening wax, stranding everyone who needed to read them."
 tags: ["creature", "zylogmus", "parasite", "controller"]
 weight: standard
 atmosphere: cursed
@@ -16,29 +16,35 @@ review:
   aiWritten: false
   action: keep
 ---
-A hushseal is a long, soft-shelled thing that lives in record-hoards and protects them by killing what they are for. It is a parasite, drawn to the warmth of paper and the vermin paper attracts, and it tends an archive the way a thing tends a feeding-ground — driving off the spoilers, keeping the rolls whole. The trouble is its method. A hushseal protects a record by sealing it shut, and a sealed record is safe from everything, including the people who needed to read it.
+A hushseal is a long, soft-shelled parasite that lives in the record-hoards of Zylogmus Eternus. It is drawn to the warmth of paper and to the vermin that paper attracts, and it treats an archive as its feeding-ground, driving off anything that would spoil the rolls. It protects a record by sealing it shut under hard wax. Vermin can't eat a sealed record, and the people who need it can't read it either.
 
 ### What it seals
 
-The hushseal carries a gland of wax that hardens in seconds, and it lays that wax over anything it judges at risk: a line of text, a lock, a doorway, the gap under a door, the throat of anything that gets close. Spat across an entry, the wax sets into a blank glossy shell — the words still under there, sealed, unreadable, unrevisable. Spat across a passage it closes it like a stopper in a bottle. Bite something and the wax films its throat, so it cannot shout, cannot speak a spell, cannot call for the rest of its crew until the stuff cracks loose. In a fight the hushseal tries to *quiet* — to wall the room into sealed pieces and take the noisy ones out of the conversation, sealing exits behind the living until the archive is still again.
+The hushseal has a gland of wax that hardens in seconds. It lays the wax over anything it judges to be at risk, such as a line of text, a lock, or the gap under a door. Spat across an entry, the wax sets into a blank, glossy shell. The words are still there underneath, but nobody can read or revise them. Spat across a doorway or a passage, it closes the way like a stopper in a bottle.
+
+Its bite leaves a film of wax in the victim's throat. Until the wax cracks loose, the victim can't shout for help or speak a spell. In a fight the hushseal bites the loudest intruders first and seals the exits behind the rest, cutting the room into closed-off pieces. It keeps going until the archive is quiet again.
 
 ### What it farms
 
-It came to the archives for the [[creature-gnawroll|Gnawroll]]. The swarms breed in unsealed rolls and the hushseal hunts them through the stacks, running down half-spent swarms and devouring them, and where it cannot catch them it seals the rolls so they have nothing left to eat. To a hushseal this is gardening. It is a parasite on [[creature-vellum|Vellum]]'s record-hoard — it neither serves the register nor opposes it, it simply lives in the warm crowded archive and farms the vermin Vellum's loose paper draws, sealing as it goes, leaving the count "protected" and unusable in equal measure. The only thing that robs it is the [[creature-dregtally|Dregtally]], which trails the hushseal to pick over the vermin-husks and sealed scraps it leaves.
+The hushseal came to the archives for the [[creature-gnawroll|Gnawroll]], the swarms of paper-lice that breed in unsealed rolls. It hunts them through the stacks and devours the swarms that are already half spent. Where it can't catch them, it seals the rolls so they have nothing left to eat.
+
+Many of these rolls belong to [[creature-vellum|Vellum]], the walking registry that keeps the labyrinth's accounts. The hushseal is a parasite on Vellum's hoard and has no interest in the register itself, for or against. It lives in the warm, crowded archive and eats the vermin that Vellum's loose paper draws, and more of the count becomes unreadable as it feeds. Only the [[creature-dregtally|Dregtally]] steals from it, trailing behind to pick over the vermin-husks and sealed scraps it leaves.
 
 ### The stranded
 
-A seal is the problem, not the death. The wax is what someone built a life on top of. A grid-protection proof that says which square a family is credited to. The only record that an oath was ever sworn. When the hushseal seals an entry, that proof goes dark, and the person who needed it discovers, too late, that the document keeping them alive is now a blank shell of wax. And killing the hushseal does not fix it: a seal already set is hardened wax with no creature behind it, and it stays sealed after the thing that made it is dead. The recourse is institutional. The real fix is to get the entry re-issued through the registrar — go to Vellum and have the record enrolled fresh. Failing that you can try to chip the wax loose by main force, or catch the hushseal still at work and interrupt it before it sets the stuff over the line you came for. None of that is fast, and the maze does not wait.
+People in the labyrinth stay alive by their paperwork. Every month the death-grid kills a random person in each grid-square, unless someone has been burned in a brazier to spare that square, and the credit for the sacrifice has to show in the records. A hushseal may seal the grid-protection proof that says which square a family is credited to, or the only record that an oath was ever sworn. The people who depend on that document usually find out too late that it is now a blank shell of wax.
 
-It would be easy to mistake the hushseal for the [[creature-graywrit|Graywrit]], since both put records beyond reach, but they touch nothing of the same. The Graywrit hoards the true names of the grid-dead, a claim on the spirit-strand itself — it locks souls, not paper. The hushseal claims no spirit and no name; it works only the written form, the physical word and the door and the throat. It seals the living's records shut. What it strands is paperwork, and paperwork in this labyrinth is the difference between a credited square and a culled one.
+Killing the hushseal does not open anything it has already sealed. The wax has set, and it stays set after the creature is dead. The surest remedy is to go to Vellum, the registrar, and have the entry issued again. Failing that, the wax can be chipped loose by force. A party that catches the hushseal still at work can also interrupt it before it covers the line they came for. All of this takes time, and the monthly deaths come on schedule regardless.
+
+The hushseal works only on physical things: writing, doors and throats. It has no hold on anyone's spirit or true name. When the name of someone the grid killed has gone missing, the culprit is the [[creature-graywrit|Graywrit]], which files away the true names of the grid-dead.
 
 ### Hooks
 
-*The proof under the wax.* A family is about to be culled by the grid-death because the brazier-warden cannot find their protection-credit — and the credit exists, sealed under a hushseal's wax in the archive, blank and unreadable since the night the thing came through. The party has until the monthly culling to either chip the original loose intact or get Vellum to re-issue the entry, with a hushseal still nesting somewhere in the stacks between them and the rolls.
+*The proof under the wax.* A family is about to be culled by the grid-death because the brazier-warden cannot find their protection-credit. The credit exists. It is in the archive under a hushseal's wax, and has been unreadable since the night the creature came through. The party has until the monthly culling to chip the original loose intact or get Vellum to re-issue the entry, and the hushseal is still nesting somewhere in the stacks between them and the rolls.
 
-*Sealed in.* A delving crew shelters in a record-vault and a hushseal seals the only door behind them, then starts walling the room into quiet pieces and filming throats so no one can call out. The fight is a controller's puzzle — break the seals or break the thing — and the longer it runs the more of the archive goes silent and shut around them.
+*Sealed in.* A delving crew shelters in a record-vault, and a hushseal seals the only door behind them. It starts walling the room into pieces and filming throats so no one can call out. The crew can break the seals or kill the creature. The longer the fight runs, the more of the archive is sealed shut around them.
 
-*The censor's patron.* A magistrate has worked out that a hushseal can be steered toward particular shelves with the right bait, and has been quietly feeding it onto the records of his rivals — every inconvenient deed and debt sealed blank, untraceable, "lost to vermin." Proving it means catching the thing in the act over a specific entry, and the magistrate would much rather the party's own paperwork got sealed first.
+*The censor's patron.* A magistrate has worked out that a hushseal can be steered toward particular shelves with the right bait. He has been quietly setting it on the records of his rivals, and every inconvenient deed and debt ends up sealed blank, untraceable, "lost to vermin." Proving it means catching the hushseal in the act over a specific entry. The magistrate would much rather the party's own paperwork got sealed first.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -60,3 +66,5 @@ EDGES (two, one direction each): culture/originatedIn → region-zylogmus-eternu
 NAME. "Hushseal" — head -seal (locked in both naming-head ledgers under Wave 9; grep-clean across entities/stats; -seal not on retired/at-2 lists and not among the taken record-heads -writ/-nomen/-ledger/-cipher/-quench/-tap/-stride). "Hush" = the silencing/quieting it does; "seal" = the wax and the closing. VOICE: definitional opener ("protects them by killing what they are for" — the inversion), straight quotes, no boldface, no rule-of-three, burstiness, hooks as italic titles, quest-givers unnamed. Section order distinct (seals → farms → stranded+dedup → hooks; no residue).
 
 ROLE/STATBLOCK: controller. hushseal-dnd5e CR6 (PB+3), computed by hand, statlint-clean target. Wax Gland (the persistent-seal mechanic, ties to §"The stranded") + Archive Parasite. Sealing Bite (silences — controller) + Spit Wax (restrain/seal exits — controller) + Cull the Roll bonus (devours a bloodied Gnawroll swarm, heals — ties to §"What it farms"). DCs 15 = 8+PB3+wis4.
+
+PROSE PASS. The in-body contrast paragraph with creature-graywrit was cut to a short pointer at the end of §"The stranded"; the full dedup reasoning is the DEDUP note above.

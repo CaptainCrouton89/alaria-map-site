@@ -2,7 +2,7 @@
 id: "creature-the-passenger"
 name: "The Passenger"
 entityType: creature
-blurb: "A bodiless current-predator that rides into an undefended mind, evicts the self that lived there, and wears the host until the body is used up."
+blurb: "A bodiless predator of the Psywinds that enters an undefended mind, pushes the owner aside, and drives the body until it is used up."
 tags: ["creature", "psywinds", "astral", "mind", "leader"]
 weight: standard
 atmosphere: cursed
@@ -16,27 +16,37 @@ review:
   aiWritten: false
   action: keep
 ---
-The Passenger is a thing with no body of its own, and it solves that the only way it can: it takes yours. It is the predator the Psywinds were always going to grow, the one the lore-keepers warn of without ever quite describing — a hunter of the thought-current that drifts the open lanes looking for a mind with no one minding it, and when it finds one it goes in. It does not kill the body. It evicts the tenant. The self that lived behind the eyes is shoved to the rim of its own skull, awake and screaming and unable to move a finger, while the Passenger settles into the controls and drives.
+The Passenger is a predator with no body of its own, so it takes other people's. It drifts the Psywinds, the currents that carry every living creature's thoughts, and hunts along the open sky-lanes for a mind that nobody is guarding. When it finds one, it goes in and takes control of the body. The person it belongs to is still in there, awake and screaming, pushed to the edge of their own mind and unable to move a finger. Lore-keepers warn travelers about the Passenger, though they have never managed to describe it.
 
-### The eviction
+### Taking a host
 
-A defended mind it cannot take. A mind doing its work — alert, willing, holding its own purpose — is a house with the door barred, and the Passenger slides past it on the current and goes looking for an easier one. What it wants is a mind left open: a sleeper, a drunk, a man knocked senseless, and best of all a mind that has been emptied of its will and left running idle. It rides into that gap and unseats whoever was there. From the outside almost nothing shows. The body sits up, stretches, says good morning in the right voice, knows the names of everyone at the table and the history between them, because the Passenger keeps the host's memories the way a thief keeps the keys he lifted with the coat. What it does not keep is the care. It spends the body like money it did not earn, and the host wears down a little more with each day it is ridden — too long without rest, too far past hunger, worked until the borrowed flesh simply stops. It is no ghost and was never a person; it leaves no road to any plane of the dead, because it does not die the way a person dies — it lets go of a spent body and drifts off to find a fresh one.
+The Passenger cannot take a defended mind. Anyone who is alert, willing, and holding to a purpose of their own is safe from it, and it will drift past them to look for someone easier. It wants a sleeper, a drunk, or a man knocked senseless. Best of all is a mind that has been emptied of its will and left running idle.
+
+From the outside almost nothing shows. The body sits up, stretches, and says good morning in the right voice. It knows the names of everyone at the table and the history between them, because the Passenger has all of the host's memories.
+
+It has no concern for the host's health. It goes too long without sleep and ignores hunger, and the host wears down a little more with each day it is ridden, until the body stops working. The Passenger then lets go and drifts off to find another. It was never a person and it is no ghost. It does not die the way a person dies, and no part of it passes on to any plane of the dead.
 
 ### Where it waits
 
-It haunts the places where open minds collect, and the richest of those is a becalmed sky-crew. When a Hushgraze has grazed a hull's worth of will flat and left the crew slack and planless at their stations, it has also rung a dinner bell. The Passenger comes a lane over to a ship gone quiet, where every mind aboard has been emptied of the one thing that kept the door shut, and it boards the way nothing else can board a ship — through a man, into the man behind him. The drifting wrecks of the trade-lanes, found days on with a crew alive and wrong, are not always the Hushgraze's work finished. Sometimes one of the slack crew has stopped being slack, and is steering the ship somewhere of its own, wearing the captain's face and the captain's voice and waiting to be believed. It is drawn, too, to the old mind-dense ruins where prayer and far-speech still pool — the broken trade-tower of Syvlius keeps a standing rumor of travelers who came back from it as someone they had not been before.
+The Passenger haunts places where unguarded minds collect, and the best of these is a becalmed sky-ship. A Hushgraze feeds on intention, and when it has fed on a crew they sit slack at their stations, unable to hold a plan. That leaves every mind aboard open. A Passenger will come from a lane away to reach a ship in that state. It enters one crewman, and from him it can move on to the next.
+
+Ships are sometimes found drifting off the trade-lanes days later, with the crew alive and something wrong with them. Often the Hushgraze is the whole explanation. On some of these ships, though, one of the crew is no longer slack. The Passenger is steering the ship somewhere of its own choosing, with the captain's face and the captain's voice, and waiting for someone to believe it.
+
+It is also drawn to ruins that once held a great many minds, where prayer and far-speech still pool. The broken trade-tower of Syvlius has a lasting rumor attached to it, of travelers who came back from there as someone they had not been before.
 
 ### Which one is still themselves
 
-The mercy is narrow and it runs on doubt. A host is not dead while it is ridden, only displaced — pinned at the edge of its own mind, present, unable to act. Force the Passenger out, by an effect that ends possession or by pressing the body to the brink the rider will abandon, and the tenant drops back into the controls, exhausted and aged a little and entirely themselves. The trouble is never the cure. The trouble is the question, because the Passenger keeps the face and the memories and the voice, and on a crew of a dozen where one has been taken and is steering them all wrong, the live problem is not how to evict it; it is which crewman is still themselves. The Passenger knows it is being hunted before anyone says so out loud, and it will spend the host to the bone and slip to the next open mind in the room rather than be caught wearing the one it has worn too long.
+A person being ridden can be saved. They are present the whole time and only lack control of their body. An effect that ends possession will force the Passenger out. So will bringing the body close to death, because the Passenger abandons a host at that point. The owner then regains control, exhausted and aged a little, and is entirely themselves again.
+
+The hard part is working out who has been taken. The Passenger has the host's face, voice, and memories. If one member of a crew of twelve is steering the rest wrong, the rescuers have to find out which one before they can do anything about it. The Passenger will know it is being hunted before anyone says so out loud. It will work the host to the point of collapse and slip into the next open mind in the room to avoid being caught.
 
 ### Hooks
 
-*The captain who came back changed.* A merchant hull is recovered drifting off its lane, the crew alive and starving and becalmed — all but the captain, who is brisk, lucid, and giving orders, and whose orders are taking the ship somewhere it has no cargo for. The crew are too grazed to notice. Whoever boards to help has a day, maybe two, before the captain's body gives out under what is riding it and the Passenger steps quietly into the rescuer standing nearest.
+*The captain who came back changed.* A merchant ship is recovered drifting off its lane with its crew alive, starving, and becalmed. Only the captain is brisk and lucid. He is giving orders, and they are taking the ship somewhere it has no cargo for. The crew are too badly grazed to notice. Whoever boards to help has a day, maybe two, before the captain's body gives out and the Passenger moves quietly into the nearest rescuer.
 
-*The heir who slept badly.* A great house's heir took a fever, slept three days, and woke wrong — the same in every particular his mother can name, and a stranger in every one she cannot. She will not accuse her own son of being a hollow worn by something off the current, and she cannot shake the certainty, and she wants someone from outside to tell her which it is before the wedding that joins two houses puts the thing that wears her son inside the other family's walls.
+*The heir who slept badly.* The heir of a great house took a fever, slept for three days, and woke up wrong. His mother cannot name a single thing about him that has changed, and she is certain he is a stranger. She will not accuse her own son of being ridden by something off the Psywinds. She wants someone from outside to tell her whether he is, and she needs the answer before his wedding joins two houses and puts the thing inside the other family's walls.
 
-*The thing that learned to wait.* A Passenger that has worn many bodies has stopped spending them fast. One has learned to ride lightly, rest its host, pass for a person for months — and it has chosen a person worth being, a magistrate, a guild-master, a quiet power. The host beneath is still alive and still pinned and has been screaming behind its own eyes for half a year. Freeing them means proving, to people who have dealt with the magistrate all that time, that the magistrate has not been home since spring.
+*The thing that learned to wait.* One Passenger has worn many bodies and has learned to make them last. It rides lightly, rests its host, and can pass for a person for months. It has chosen someone with quiet power, such as a magistrate or a guild-master. The host is still alive, and has been trapped and screaming behind their own eyes for half a year. Freeing them means convincing people who have dealt with the magistrate all that time that they have been dealing with something else since spring.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

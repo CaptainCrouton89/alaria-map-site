@@ -15,29 +15,39 @@ review:
   aiWritten: false
   action: keep
 ---
-A cragstoop is a bird-shape the size of a fishing boat that hunts by dropping stones it has swallowed. It rides the cold updrafts over the Bellowing Mountains on wings it hardly needs to move, a dark cross against the high haze, and it kills the way a landslide kills — from straight above, with no warning the ground can give.
+A cragstoop is a bird of prey the size of a fishing boat that hunts by dropping stones it has swallowed. It rides the cold updrafts over the Bellowing Mountains on wings it hardly needs to move, and from the ground it looks like a dark cross against the high haze. It kills from straight above, and its prey gets no warning except a passing shadow.
 
 ### How it stays up
 
-A cragstoop hangs in the air, and the trick of it lives in its crop. Sky-stones break off the underside of the Astral Plane in its great quakes and fall into the world, then float back up, because their weight runs backward; the small light ones never rise far and drift in a low band a few hundred feet over the peaks. The cragstoop swallows them. It carries a crop packed with the things, a stone ballast it trims against its own weight the way a sky-ship hangs trimmed beneath its lift-stone, and that is how a creature so large loafs on a thermal half a day without a wingbeat. Spend the ballast and it must climb on muscle until it can gulp more. It works the low band only. The dense stones that reach as high as the stars belong to the Xaphriel, and a cragstoop has no more business up there than a gull has on the sea floor.
+The cragstoop is held up by the sky-stones in its crop. Sky-stones break off the underside of the Astral Plane in its great quakes and fall into the world, then float back up, because their weight runs backward. The small, light ones never rise far. They drift in a low band a few hundred feet over the peaks, and the cragstoop swallows them there.
+
+It trims this load of stone against its own weight, the way a sky-ship hangs beneath its lift-stone, so even a creature this large can loaf on a thermal for half a day without a wingbeat. Once it has dropped its stones it must climb on muscle until it can gulp more. It feeds only from the low band. The dense stones that reach as high as the stars belong to the Xaphriel, and a cragstoop never flies that high.
 
 ### The drop
 
-Hunting, it climbs above its quarry — a mountain sheep, a mule strung on a switchback — and voids a stone. A single sky-stone shard let go from a few hundred feet hits like a sling-bolt and does not stop at the first thing it strikes. A cornered or frightened cragstoop empties its whole crop at once, and that load becomes a battering rain that flattens what is under it before the shards bury themselves, work loose, and float back up out of the holes they punched. This is the cragstoop's entire art. It does not stoop to grapple unless the kill is already down. It is artillery with feathers, and the dangerous moment is never the dive — it is the shadow that crosses you and keeps climbing.
+To hunt, a cragstoop climbs above its quarry, perhaps a mountain sheep or a mule strung on a switchback, and voids a stone. A single shard let go from a few hundred feet hits like a sling-bolt and does not stop at the first thing it strikes. The bird uses its talons only once the prey is down.
+
+A cornered or frightened cragstoop empties its whole crop at once, and the falling stones flatten what is under them. The shards bury themselves, then work loose and float back up out of the holes they punched.
+
+The moment of danger comes before anything falls, when the bird's shadow crosses a traveler and the bird keeps climbing.
 
 ### Over the Bellowing forges
 
-The range suits it. The Bellowing Mountains are volcanic and riddled by the titans into hollow forge-galleries, and the Fengruk dwarves hammer in those galleries day and night, so the peaks rumble like a held storm — the sound the mountains are named for. The dwarves prize what a cragstoop carries. A crop of low-band sky-stone is lift, and lift is the costliest thing in the sky-trade, dearer than the steel the Fengruk are famous for; a hunter who downs one and cuts the stones from the wreck before they work loose has skipped the price of mining or buying a single shard. So the dwarves hunt the bird that hunts their flocks and their open forge-yards, and a downed cragstoop pays for the dozen mules it killed getting downed. One catch is worth knowing twice: a cragstoop hit hard enough to die voids its load on the way down, so the crew bringing one in over a worked slope had best not be standing beneath it. The dwarves' hammering is not the only thing that noise wakes, either — a full drop crashing onto a still slope can rouse a skelter, and more than one bird has had its kill swept off under a slide of roused scree before it could land on the carcass.
+The Bellowing Mountains are volcanic, and the titans riddled them with hollow forge-galleries. The Fengruk dwarves hammer in those galleries day and night, and the rumble of that work gives the mountains their name. Cragstoops hunt the dwarves' flocks and drop stones on their open forge-yards.
 
-A cragstoop is not a sunkite, whatever a sky-trader half-remembers. A sunkite is a grazer of the high astral currents that rasps stone for food and is a hazard because it cannot tell a ship's lift-stone from any other rock; it carries milled grit in its gut that smiths buy as filings. The cragstoop never leaves the Material side, eats meat, and swallows whole fallen shards on purpose — as ballast, and as ammunition. It does not mistake your lift-stone for a meal. It drops rock on your head because you are the meal.
+The dwarves hunt them back, partly for what they carry. Lift is the costliest thing in the sky-trade, dearer than the steel the Fengruk are famous for, and a crop full of low-band sky-stone is lift that nobody had to mine or buy. A hunter has to cut the stones out of the carcass before they work loose and float away. One downed cragstoop pays for the dozen mules it killed during the hunt.
+
+A cragstoop hit hard enough to die voids its load on the way down, so a crew bringing one in over a worked slope has to stay out from under it. The noise is a second danger. A full drop crashing onto a still slope can rouse a skelter, and more than one cragstoop has lost its kill under a slide of roused scree before it could land on the carcass.
+
+Sky-traders sometimes confuse the cragstoop with the sunkite, a grazer of the high astral currents that rasps stone for food and carries milled grit in its gut, which smiths buy as filings. A sunkite endangers a ship by grazing on its lift-stone. A cragstoop never leaves the Material side and eats meat, so it ignores a ship's lift-stone and hunts the people.
 
 ### Hooks
 
-*The shadow over the World Forge.* A cragstoop has taken to working the open yards of Sildraz, and the Fengruk want it dead — but it has learned the reach of their bolt-throwers and drops from just past it. The bounty is large. The hard part is recovering the bird's crop before the freed stones float off the wreck, and doing it before the cragstoop's dying salvo comes down on the smelters.
+*The shadow over the World Forge.* A cragstoop has taken to working the open yards of Sildraz, and the Fengruk want it dead. It has learned the reach of their bolt-throwers and drops from just past it. The bounty is large, but the dwarves also want the crop recovered before the freed stones float off the carcass, and they want the bird brought down where its dying salvo will miss the smelters.
 
-*The lift-stone shortcut.* Cheap low-band sky-stone has started turning up in a port that should have none, and the lift-merchants are losing their shirts to it. Someone has found a cragstoop eyrie and is robbing the crops of its kills, selling the most expensive thing in the sky for the cost of climbing to a ledge nothing should be able to climb. A house wants the source. Another house wants the climber.
+*The lift-stone shortcut.* Cheap low-band sky-stone has started turning up in a port that should have none, and the lift-merchants are losing their shirts to it. Someone has found a cragstoop eyrie, on a ledge that should be impossible to climb, and is robbing the crops there, selling the most expensive thing in the sky for the cost of the climb. One merchant house wants to find the source. Another wants to find the climber.
 
-*The bird that learned the road.* A cragstoop drops on a Fengruk ore-road every crossing, and the dwarves can neither reroute — it is the only road off that shoulder — nor afford the guards, their purses gone to forge-debt and the range's endless quarrels over who owes whom heat. They will pay in work, not coin: a season of the World Forge for a crew that ends the bird.
+*The bird that learned the road.* A cragstoop drops on every crossing of a Fengruk ore-road. The dwarves cannot reroute, because it is the only road off that shoulder of the mountain. They cannot afford guards either, with their purses gone to forge-debt and the range's endless quarrels over who owes whom heat. They will pay in work instead of coin: a season of the World Forge for a crew that ends the bird.
 
 <!-- author-notes -->
 GM answers:

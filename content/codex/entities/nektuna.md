@@ -2,7 +2,7 @@
 id: "2555"
 name: "Nektuna"
 entityType: region
-blurb: "The imperial heartland of the Tarkhon Empire, controlling both shores of the Needle—the strait's narrowest point and the key to everything."
+blurb: "The imperial heartland of the Tarkhon Empire. It holds the north shore of the Needle, the narrowest point of the strait, and its vassal Astrelle holds the south."
 coordinates: [126, 197]
 zoomLevel: 3
 tags: ["state", "nation"]
@@ -17,66 +17,71 @@ review:
   action: keep
   notes: "Corrected: Position/Borders North changed from 'Enymu' to 'Vogenfeld' (2582); East changed from 'Tarkhon Passage' to 'Enymu and Stone Forest' (Enymu is E dist ~30 from Nektuna). Relationships section 'to the north' changed to 'to the east'. Content otherwise sound; Tarkhetan capital, Evertorch, Needle all confirmed."
 ---
-The imperial heartland of the Tarkhon Empire, controlling both shores of the Needle—the strait's narrowest point and the key to everything.
+Nektuna is the imperial heartland of the Tarkhon Empire and the site of its capital, Tarkhetan. It controls both shores of the Needle, the narrowest point of the strait. Tarkhetan stands on the north shore, and Torsnerhun fortress faces it from the south shore, in the vassal state of Astrelle. Ships cannot pass between them without the empire's permission, and the empire's power rests on that.
 
-#### Position and Borders
+### Position and borders
 
-Nektuna occupies the central position in Tarkhon's territory:
-- **North**: Vogenfeld (tributary region)
-- **South**: The strait itself, with Astrelle (vassal) on the opposite shore
-- **West**: Pyris Island (controlled territory)
-- **East**: Enymu (agricultural tributary) and the Stone Forest
+Nektuna lies at the center of Tarkhon's territory. The strait runs along its southern edge, with Astrelle on the opposite shore. To the north is Vogenfeld, a tributary region. To the east are the Stone Forest and Enymu, the farming state that pays tribute to the empire. Pyris Island, off to the west, is Nektunan territory.
 
-The Needle—where Tarkhetan faces Torsnerhun fortress across the narrowest water—is the geographic heart of Tarkhon's power.
+### Terrain and climate
 
-#### Terrain and Climate
+The climate is warm and Mediterranean, with mild winters and hot, dry summers. The coast alternates between rocky cliffs and sheltered harbors. Tarkhetan has the best natural harbor on the strait, which is why it became the capital. Behind the harbor the land rises in a series of hills, each topped with a fortification or a noble estate, and olive groves and vineyards cover the slopes outside the city walls.
 
-Warm Mediterranean climate with mild winters and hot, dry summers. The land rises from the harbor in a series of hills, each topped with fortifications or noble estates. Olive groves and vineyards cover the slopes outside the city walls.
+### Tarkhetan
 
-The coastline alternates between rocky cliffs and protected harbors. Tarkhetan occupies the best natural harbor on the strait, which is why it became the capital.
+Tarkhetan is built on hills overlooking the Needle. From the palace walls you can see clear across the water to Torsnerhun. The higher a district stands, the richer its residents are.
 
-#### Tarkhetan
+#### The Old City
 
-The capital of the Tarkhon Empire, built on hills overlooking the Needle. From the palace walls, you can see clear across to Torsnerhun fortress on the Astrelle shore.
+The Old City covers the highest hills. The oldest and wealthiest noble families have their estates here, close to the royal palace and the great cathedral where the Evertorch burns.
 
-The city is divided into districts by elevation and wealth:
+#### The Middle City
 
-**The Old City** — The highest hills. Noble estates, the royal palace, the great cathedral where the Evertorch burns. Wealth, power, and ancient blood.
+Merchants and successful craftsmen live on the lower slopes, among the guild halls. Most of the city's business is done here, and a trader who makes a fortune in Tarkhetan usually makes it in this district.
 
-**The Middle City** — Lower slopes. Merchant houses, guild halls, the homes of successful craftsmen. Where business happens and fortunes are made.
+#### The Waterfront
 
-**The Waterfront** — Along the harbor. Warehouses, shipyards, tenements, taverns, brothels. Craven make up the majority. The smell of fish, tar, and humanity.
+The Waterfront runs along the harbor and smells of fish, tar, and too many people. Its warehouses and shipyards stand among tenements, taverns, and brothels. Most of the people who live here are Craven.
 
-**The Undercity** — Tunnels, cellars, forgotten passages beneath the streets. Smugglers, thieves, and things that don't like sunlight.
+#### The Undercity
 
-#### The Evertorch Cathedral
+Tunnels, cellars, and forgotten passages run beneath the streets. Smugglers and thieves use them, and so do creatures that avoid sunlight.
 
-The great cathedral at Tarkhetan's heart, where the Evertorch has burned without interruption for six centuries. The flame is the empire's holiest symbol—rulers are crowned in its light, the most binding oaths are sworn before it.
+### The Evertorch cathedral
 
-The Neferati founders brought sacred fire north from Yaif and kindled it here when they established Tarkhetan. It has never moved. The cathedral was built around it, growing grander over centuries as the empire grew wealthy.
+The Evertorch has burned in Tarkhetan's cathedral without interruption for six centuries. It is the empire's holiest symbol. Rulers are crowned in its light, and the most binding oaths are sworn before it.
 
-The cathedral is also a center of fire magic. Ritual work occurs here, sustained by both the Evertorch's power and the fire leyline running beneath the Old City.
+The city's Neferati founders brought sacred fire north from Yaif and kindled the Evertorch when they established Tarkhetan. The flame has never been moved. The cathedral was built around it and made grander over the centuries as the empire grew wealthy. It is also a center of fire magic, where rituals draw on both the Evertorch and the fire leyline beneath the Old City.
 
-What the human clergy don't like to discuss: the Evertorch is a Neferati creation, lit by Neferati hands, sustained by Neferati traditions. It burns with fire from Yaif. The Kingdoms of Fire haven't forgotten.
+The cathedral's clergy are human, and they do not like to discuss where the flame came from. Neferati lit it with fire from Yaif, and the traditions kept around it are Neferati too. The Kingdoms of Fire, the four Neferati monarchies in the empire's southwest, have not forgotten this.
 
-#### The Fire Leyline
+### The fire leyline
 
-A leyline of fire runs beneath Tarkhetan, concentrated under the Old City. Children born here sometimes manifest fire attunement—and those who do are claimed by the Firemage Corps.
+A leyline of fire runs beneath Tarkhetan and is concentrated under the Old City. Children born in the city sometimes manifest fire attunement, and the Firemage Corps claims those who do. The Corps trains them in the Citadel of Flames, which sits on the leyline's strongest point. A trained firemage can burn a ship from the city walls.
 
-The Corps' Citadel of Flames sits on the leyline's strongest point, training mages who can burn ships from the city walls.
+### The harbor
 
-#### The Harbor
+Tarkhetan's harbor is the busiest port in the region. Ships from across Alaria arrive and depart at all hours, and their cargoes are inspected and taxed before they are sent onward.
 
-Tarkhetan's harbor is the busiest port in the region. Ships from across Alaria arrive and depart at all hours, their cargoes taxed, inspected, and sent onward.
+Natural breakwaters shelter the harbor and leave an attacker few ways in. Any hostile fleet that tried would come within range of the firemages on the walls, so an attack by sea has almost no chance of success.
 
-The harbor is protected by both geography (natural breakwaters, defensible approaches) and magic (firemages on the walls can burn any hostile fleet). This combination makes Tarkhetan's harbor essentially unassailable by naval attack.
+### Relationships
 
-#### Relationships
+#### Astrelle
 
-**With Astrelle**: Vassal state across the Needle. Astrelle hosts Torsnerhun fortress, making it strategically vital. The current Duchess Ysmera is also the queen's aunt—family ties complicate the overlord-vassal relationship.
+Astrelle is a vassal state, and Nektuna needs it because Torsnerhun stands on its land. Its ruler, Duchess Ysmera, is also the queen's aunt, so any dispute between overlord and vassal is a family quarrel as well.
 
-**With Enymu**: Loyal tributary to the east. Provides food, conscripts, and access to the Stone Forest border. The honorable kings of Enymu have never given Nektuna trouble.
+#### Enymu
 
-**With Kerwin**: Distant and nominal. King Ulyas pays tribute but effectively governs himself. He was ancient when Tarkhon was founded—and he remembers things the current dynasty would prefer stayed forgotten.
+Enymu is a loyal tributary. It sends Nektuna food and conscripts, and it gives access to the Stone Forest border. Its kings are honorable men who have never given Nektuna trouble.
 
-**With the Kingdoms of Fire**: Complex. They're nominally tributary but act as a bloc. They remember founding the empire the humans now rule. The relationship is stable but fragile.
+#### Kerwin
+
+Kerwin is far away, and its place in the empire is mostly nominal. King Ulyas pays tribute but governs as he likes. He was already ancient when Tarkhon was founded, and he remembers things the current dynasty would prefer stayed forgotten.
+
+#### The Kingdoms of Fire
+
+The four kingdoms are nominally tributaries, but they negotiate as a bloc. They remember that Neferati founded the empire humans now rule. The relationship is stable for now, and it would not take much to break it.
+
+<!-- author-notes -->
+- Prose pass. The page used to say the Evertorch is "sustained by Neferati traditions". evertorch.md says the flame needs no maintenance, so the page now says only that the traditions kept around it are Neferati.

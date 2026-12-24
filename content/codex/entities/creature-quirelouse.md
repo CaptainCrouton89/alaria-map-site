@@ -2,7 +2,7 @@
 id: "creature-quirelouse"
 name: "Quirelouse"
 entityType: creature
-blurb: "A swollen archive-louse whose gut ferments a record-blight it spits at range — a self-spreading rot that eats the rolls and the hands that turn them."
+blurb: "A hog-sized archive louse that spits record-blight, a self-spreading rot that eats the rolls and the hands that turn them."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-quirelouse/banner.webp
 tags: ["creature", "zylogmus", "swarm-vermin", "artillery", "blight"]
 weight: major
@@ -17,37 +17,41 @@ review:
   aiWritten: false
   action: keep
 ---
-A quirelouse is a booklouse that did not stop growing. It is the same fingernail vermin that lives in every roll in Zylogmus Eternus — but this one found the deep stacks, and the deep stacks fed it for a century on ink, including the Deoric-charged ink of the true-name records. Now it is the size of a hog, dragging a translucent abdomen swollen tight with black slurry, and that slurry is the deadliest thing in the archive. The grim joke of the stacks is that nothing was summoned and nothing was cursed to make it. It is just the bookworm, finally too big.
+A quirelouse is a booklouse that has grown to the size of a hog. Ordinary booklice are the size of a fingernail and live in every roll in Zylogmus Eternus. This one found its way into the deep stacks and fed there for a century on ink, including the Deoric-charged ink of the true-name records. It now drags a translucent abdomen swollen tight with black slurry, and that slurry is the deadliest thing in the archive. Nobody summoned or cursed it into being. The clerks' grim joke is that the thing killing them is only the bookworm, finally too big.
 
-### the ferment
+### The ferment
 
-The animal itself is almost an afterthought hung off the gut. The legs have thinned to struts that barely carry the weight; the mouthparts still work but the beast eats little now, because the abdomen is no longer a stomach so much as a vat. Through the stretched translucent shell you can watch the slurry move — a slow fermenting black, decades of ingested ink and parchment and record reduced to a churning rot under pressure. A quirelouse does not rush. It drags itself through the deepest galleries at a crawl, and it has all the time it needs, because the thing it carries does the hunting for it.
+Most of the animal is gut. Its legs have thinned to struts that barely carry the weight. The mouthparts still work, but it eats little now, because its abdomen has become a fermenting vat. Through the stretched shell you can watch the slurry churn: decades of swallowed ink and parchment, rotting under pressure. A quirelouse crawls through the deepest galleries and never hurries. It has no need to chase anything, because the slurry kills at a distance.
 
-### the blight
+### The blight
 
-At range it voids a clot of that slurry, and the clot is the record-blight: a rot that spreads on its own once it lands. It eats parchment and ink to slime; tanned leather slumps into wet ruin, and the page is not where it stops. It eats the flesh that handles an infected document, because the slurry carries Deoric charge gone bad — the true-name records the louse fed on were written in a magic that costs life to use, and the degraded charge leaking through the rot still demands that price. So a clerk who picks up a blighted roll sickens the way the roll does. The blight grows in him, and it grows in whatever he touches next. The louse never has to close the distance. It spits. Then the gallery rots toward it.
+The quirelouse attacks by spitting a clot of slurry. The clot carries the record-blight, a rot that keeps spreading on its own after it lands. Parchment and ink turn to slime, and tanned leather slumps into wet ruin.
 
-### the apex of the stacks
+The blight also eats the flesh of anyone who handles an infected document. The true-name records the louse fed on were written in Deoric, a magic that costs life to use. Their charge has gone bad inside the gut, and it still takes that price from whoever touches the rot. A clerk who picks up a blighted roll begins to rot as the roll does, and he passes the blight to whatever he touches next. One clot can spread through a gallery this way while the louse stays where it is.
 
-Everything in the ink food web ends at the quirelouse, including the food web. Its blight kills blotcreel and marginscroll in their galleries. Foliox take it from the infected mold; the pryscribe flees a blighted gallery and is right to flee. But the rot does not leave a dead place behind it. Where the blight has eaten everything down to slime, fresh mold blooms thick on the ruin. Blotcreel breed in that mold, and the cycle reseeds itself in the louse's wake. The quirelouse is not killing the web. It is the part of the web that turns the stacks over and starts them again — and the new bloom is exactly what feeds the next louse, somewhere, slowly, toward its own century.
+### The apex of the stacks
 
-### when a gallery goes dark
+The quirelouse sits at the top of a food web that runs on ink and mold, and its blight can empty a gallery of everything below it. Blotcreel and marginscroll die where they live. Foliox catch the blight from the mold they graze on. The pryscribe, which hunts the vermin, flees a blighted gallery.
 
-A gallery a quirelouse claims goes dark. The rolls rot, the clerks sicken and die, no one will enter, and the corridor empties around it. An established blight is cleansed by one thing only: fire. You burn the gallery entire — rolls and walls, beast inside — and you accept that everything written there is gone.
+Life comes back quickly. Once the blight has eaten everything down to slime, fresh mold grows thick on the ruin. Blotcreel breed in the mold, and the other animals follow them in. Somewhere in that new growth another booklouse may start on its own century of feeding.
 
-The trouble is that Zylogmus runs on the death-grid, and a gallery's squares are spared their monthly death only while a sacrificial brazier there is fed. Burn out a blighted gallery and you cook the brazier cold and scatter the people who tended it — so cleansing the blight surrenders those squares back to the grid, and the monthly deaths resume along the path the fire took. Kill the blight and you condemn the square. Most corridors choose the blight they can wall off over the deaths they cannot, and a quirelouse gallery sits behind seals for years because no one can afford the cure.
+### When a gallery goes dark
 
-And there are those who do not want it cured at all. A registry-faction in the deep stacks farms quirelice on purpose, keeping them alive long enough to harvest the blight as a weapon. A clot in a rival's archive rots a century of their records to slime; a clot among their handlers does worse. To that faction the louse is not a disaster to be contained. It is the most patient siege engine in the world, and it breeds itself.
+When a quirelouse claims a gallery, the rolls rot and the clerks sicken and die. Soon no one will enter, and the corridor around it empties. Once the blight is established, only fire will cleanse it. The whole gallery has to burn with the beast inside, and everything written there is lost.
+
+Burning it has a second cost. An invisible grid divides Zylogmus, and every month one random person in each square dies in their sleep unless someone has been burned alive in a sacrificial brazier to spare that square. A fire big enough to cleanse a gallery also puts its brazier out of use and scatters the people who tended it. The monthly deaths then resume in every square the fire passed through. Most corridors would rather wall the blight off than bring the deaths back, so a quirelouse gallery can sit behind seals for years.
+
+One registry-faction in the deep stacks wants the blight to continue. It farms quirelice and keeps them alive long enough to harvest the slurry as a weapon. A clot planted in a rival's archive rots a century of records to slime, and a clot among the rival's handlers kills them too. It works slowly, but the faction needs no army to use it, and the lice breed more of themselves.
 
 ### Hooks
 
-*The walled gallery.* A corridor has kept a quirelouse sealed behind brick for six years and paid to keep it sealed, because the brazier two doors down spares forty squares from the grid and the fire that would kill the louse would cook that brazier cold. The party is hired to retrieve something from inside the seal. Everyone already knows it cannot be burned on the way out.
+*The walled gallery.* A corridor has kept a quirelouse sealed behind brick for six years, and has paid to keep it sealed. The brazier two doors down spares forty squares from the grid, and a fire hot enough to kill the louse would put that brazier out. The party is hired to retrieve something from inside the seal. They are told before they go in that they cannot burn the gallery on the way out.
 
-*Harvested.* Records are rotting in archives that have no louse — a rival corridor away, a sealed vault, a courier's locked case. Someone is farming the blight and posting it. Find the registry-faction that breeds the lice before the next clot lands somewhere that matters, and decide what to do about a weapon that cannot be un-invented.
+*Harvested.* Records are rotting in archives that have no louse: a rival corridor's, a sealed vault, a courier's locked case. Someone is farming the blight and posting it. The party has to find the registry-faction that breeds the lice before the next clot lands somewhere that matters. Killing the lice will not make anyone forget how the weapon is made, so they also have to decide what to do about the people who know.
 
-*Cure or condemn.* A blighted gallery can finally be burned — the party has the means and the writ. But the herders who feed its brazier are still down there, and burning the blight resumes the monthly deaths along the whole corridor the fire clears. The cure and the cost are the same act. There is no version where everyone lives.
+*Cure or condemn.* A blighted gallery can finally be burned, and the party has the means and the writ to do it. The herders who feed its brazier are still down there. Burning the gallery also brings the monthly deaths back along the whole corridor the fire clears, so people will die even if the herders get out. If the party leaves the gallery alone, the blight goes on killing.
 
-*The hog in the dark.* Something the size of a hog is dragging itself through the deep galleries below an inhabited corridor, slow and certain, and it has not spat yet. There is a window — narrow, closing — to deal with it before the first clot lands and the gallery starts to die. After that the only answer left is fire.
+*The hog in the dark.* Something the size of a hog is dragging itself through the deep galleries below an inhabited corridor. It has not spat yet. The party has a short time to deal with it before the first clot lands and the gallery starts to die. After that, the only answer left is fire.
 
 <!-- author-notes -->
 GM answers / build log:

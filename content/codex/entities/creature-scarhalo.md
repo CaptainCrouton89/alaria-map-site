@@ -2,7 +2,7 @@
 id: "creature-scarhalo"
 name: "Scarhalo"
 entityType: creature
-blurb: "A grace-predator that nests in the scar a major miracle tears in the prayer-current, banking the bleeding grace and spending it as a radiant lance."
+blurb: "A predator that nests where a major miracle has torn the Psywinds. It drinks the grace leaking from the tear and fires it back as a lance of light."
 tags: ["creature", "psywinds", "astral", "elemental", "miracle", "artillery"]
 weight: standard
 atmosphere: sacred
@@ -16,27 +16,35 @@ review:
   aiWritten: false
   action: keep
 ---
-A scarhalo is a predator that nests in the wound a miracle leaves behind. When a daemon answers a great prayer — spends the life out of its reserve to work a major miracle in the world — that grace has to travel somewhere to manifest, and it travels back down the Psywinds to the place the miracle happens. The arrival is violent. It tears the current where it lands, and the tear does not close: it hangs at the manifestation point as a persistent scar, a slow wound in the thought-current that bleeds residual grace for years after the miracle that made it has passed into story. The scarhalo nests at that scar. It drinks the bleed, banks what it drinks as a corona of stored light wrapped around its own body, and spends that light the way a siege engine spends a stone — in a single searing lance flung down the lane at whatever it has chosen to kill.
+A scarhalo is a predator that nests in the wound a miracle leaves behind. When a daemon answers a great prayer, it spends life out of its own reserve, and that life travels down the Psywinds as grace to the place where the miracle happens. A major miracle arrives hard enough to tear the current. The tear hangs open at that spot as a scar and leaks leftover grace for years. The scarhalo drinks the leak and stores it as a corona of light around its body. When it attacks, it releases that light in a single searing lance.
 
 ### The scar
 
-A major miracle is expensive: near ninety of the units the priests reckon a god's reserve in, withdrawn and burned to bend the world hard. Most of that life spends itself doing the work. What tears the current is the overspill — the part of the surge that will not fit cleanly into the small mortal event it was called down to cause — and the scar it leaves is sized to the miracle that made it. Big miracles leave big scars. A scar bleeds grace for as long as it stays open, which is years, and a bleeding scar is a standing larder. That is why the scarhalo will not leave one: it nests, it drinks, it drives off rivals, and it holds the ground for as long as the grace runs. A scar heals on its own slow schedule, when it has finished leaking grace and not a day before, so a nest once taken tends to stay taken.
+A major miracle costs a daemon nearly ninety of the units that priests use to reckon a god's reserve. Most of that life is used up in doing the work. The rest is more than the event on the ground can absorb, and this overspill is what tears the current. Bigger miracles leave bigger scars.
 
-### The halo, and what it costs to take it
+A scar closes only when it has finished leaking, and until then it feeds whatever holds it. A scarhalo will not leave its nest while the grace runs, and it drives off any rival that comes to drink. A nest once taken tends to stay taken.
 
-The corona a scarhalo banks is the scar's grace concentrated and held, and cut from a freshly downed one while it is still bright, it works like a minor miracle in the hand. It will mend a body the way a daemon's smaller answers do, a parcel of stored life good for one use and then gone. This is worth a great deal to a great many people — to field-healers with no god of their own to petition, and to the faithful who would rather harvest a miracle than wait to be granted one. So scarhalos are hunted. And the hunting kills.
+### Harvesting the halo
 
-The catch is in the cutting. Banked grace is a charge held under pressure, and a hand that opens the halo wrong does not get a parcel of healing; it gets the whole charge at once, a discharge of raw radiance that has killed more would-be harvesters than the living scarhalo ever did. The grace does not care whether it mends or burns. That depends entirely on whether the one holding the knife knew the work. A scarhalo killed and simply left alone keeps nothing worth taking — the halo goes dark within the hour and the grace bleeds back into the scar it was drawn from, so the prize belongs only to a hand quick and skilled enough to take it clean. And there is a worse trap folded under the first: a fresh major miracle, the very event the faithful gather to witness, tears a new scar and draws scarhalos to it within days. The pilgrims who came to see a god's answer are exactly the crowd a grace-predator arrives to hunt, lances first, while they are still on their knees giving thanks.
+The halo can be cut from a freshly downed scarhalo while it is still bright. A clean cut yields a parcel of grace that heals like a daemon's minor miracle. It works once. Field-healers with no god of their own to petition will pay well for one, and so will believers who would rather harvest a miracle than wait to be granted one, so scarhalos are hunted.
 
-### Across the current from the ashcenser
+The halo is a charge held under pressure. If the cutter opens it wrong, all the grace comes out at once as a burst of raw radiance, and these bursts have killed more would-be harvesters than living scarhalos ever have. The cutter also has to be quick. Within an hour of the creature's death the halo goes dark, and its grace drains back into the scar it came from.
 
-It is easy to mistake a scarhalo for an ashcenser at distance. Both work the prayer-current, both gather where it runs strange, and a sky-crew that confuses the two reads the lane exactly backward. They feed at opposite ends of the same flow. An ashcenser eats failed prayer: worship climbing the current that died before it reached a god, the spent dead-end of the petition, the asking that never arrived. A scarhalo eats spent miracle: grace coming back down the current after a god has answered, the residue of the reply, the answer already given. One is the question that fell short. The other is the answer's exhaust. They mirror each other across the current — the scavenger of the climb and the scavenger of the return — and where a great miracle has lately been worked you will often find both, ashcensers thick over the worship that poured up to ask for it and scarhalos nesting in the scar the granting tore on the way down. A scarhalo will stoop on the ashcensers too, given the opening, and on the mothgild drifts beneath them. Grace-fed and fast, it takes the slower scavengers on the dive.
+### Danger to pilgrims
+
+A fresh major miracle draws scarhalos to its new scar within days. It also draws the faithful, who gather to see what their god has done. The scarhalos hunt these crowds, and they open with their lances, often while the pilgrims are still on their knees giving thanks.
+
+### Ashcensers and mothgilds
+
+At a distance a scarhalo is easily mistaken for an ashcenser, since both gather where the prayer-current runs strangely. A sky-crew needs to tell them apart, because they mean opposite things. Ashcensers eat prayers that failed on the way up, so a crowd of them shows that worship is not reaching its god. A scarhalo eats what is left of a miracle on its way down, so its presence shows that a god has answered.
+
+Both often turn up where a great miracle has lately been worked. The ashcensers feed on the failed prayers among all the worship that went up to ask for it, and the scarhalos nest in the scar it left. Given an opening, a scarhalo will dive on the slower ashcensers, and on the mothgild drifts beneath them.
 
 ### Hooks
 
-*The clean cut.* A frontier town with no temple of its own has come to lean on scarhalo grace for its healing, and the parcel-cutter who knew the work has just died of a bad cut, taking the knowledge into the ground with them. The town wants the party to bring in someone who can harvest clean, or to learn the cut themselves. The job is less a hunt than a problem of nerve: a downed scarhalo, a halo straining under pressure, a fifteen-foot circle of onlookers who will all burn if the cut slips, and a buyer one valley over who will pay whether or not anyone here survives the cutting.
+*The clean cut.* A frontier town with no temple of its own has come to rely on scarhalo grace for its healing. The one cutter who knew the work has just died of a bad cut without teaching anyone else. The town wants the party to bring in someone who can harvest clean, or to learn the cut themselves. Bringing down the scarhalo is the easier half of the job. Then someone has to open a straining halo with a crowd of onlookers pressed around it, and everyone within fifteen feet will burn if the knife slips. A buyer one valley over will pay for the parcel whether or not anyone here survives the cutting.
 
-*Pilgrims to a hunting ground.* Word has run ahead that a god worked a true miracle at a remote shrine, and the faithful are already on the roads to stand where it happened. The party is hired to escort the first column — and the danger is not bandits. The miracle tore a fresh scar, the scar is bleeding, and the scarhalos are already arriving to nest, so the holy site the pilgrims are walking toward is turning hour by hour into open ground where the predators lance anything that gathers in the light. Someone has to decide whether to turn a column of the faithful back from the answer to their prayers, or walk them in under the lances and hope to thin the nest first.
+*Pilgrims to a hunting ground.* Word has spread that a god worked a true miracle at a remote shrine, and the faithful are already on the roads to stand where it happened. The party is hired to escort the first column. Bandits are the least of the danger. The miracle tore a fresh scar at the shrine, and scarhalos are already arriving to nest in it. More come by the hour, and they lance anything that gathers in the light. Someone has to decide whether to turn the column back from the answer to its prayers, or to walk it in under the lances and hope to thin the nest first.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

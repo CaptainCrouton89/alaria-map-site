@@ -2,7 +2,7 @@
 id: "1729"
 name: "Tenches"
 entityType: city
-blurb: "A city-state at the heart of Mikisapi Forest, built around an ancient grove that the trees have never reclaimed."
+blurb: "A neutral city-state in a clearing at the center of Mikisapi Forest, built around an ancient grove of seven trees."
 coordinates: [301.52, 464.16]
 zoomLevel: 4
 tags: ["citystate", "nation", "neutral"]
@@ -11,55 +11,50 @@ relations:
   - { rel: spatial, kind: within, target: "1475" }
   - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human states; named human governance (Regent-Queen Mwenekazi, capital cities, confederation councils, old families described)" }
 ---
-A city-state at the heart of Mikisapi Forest, built around an ancient grove that the trees have never reclaimed. Tenches controls the only safe maritime route between Central Aboyinzu and the South Sea, and has parlayed that position into wealth, influence, and careful neutrality.
+Tenches is a city-state at the center of Mikisapi Forest, on the island in the middle of the Deadloop. It is built around an ancient grove, in a clearing that the forest has never reclaimed. Tenches controls the only safe maritime route between Central Aboyinzu and the South Sea. That position has made it wealthy and influential, and it protects both by staying neutral.
 
-#### The City
+### The city
 
-Tenches occupies a natural clearing in the forest's center—roughly two miles across, perfectly circular, with the **Heartwood Grove** at its exact center. The clearing has existed longer than anyone can remember; the trees simply stop at its edge, as if held back by an invisible line.
+The clearing is a perfect circle roughly two miles across, with the Heartwood Grove at its exact center. It has existed longer than anyone can remember. The trees simply stop at its edge, as if held back by an invisible line.
 
-The city is built in concentric rings around the Heartwood. The innermost ring holds the Grove Council's halls, temples, and the homes of the old families. The middle rings contain merchants, craftsmen, and the prosperous middle class. The outer rings house workers, newcomers, and the three road-gates that connect to the island's harbors.
+The city is built in concentric rings around the Heartwood. The innermost ring holds the Grove Council's halls, the temples, and the homes of the old families. Merchants, craftsmen, and the prosperous middle class live in the middle rings. Workers and newcomers live in the outer rings, where three road-gates open onto the roads to the island's harbors.
 
-Population hovers around fifteen thousand, swelling during trade seasons and shrinking in winter. Buildings are constructed from Mikisapi timber and local stone, rarely more than three stories tall—the Grove Council forbids anything that might overshadow the Heartwood. The streets are unpaved but packed hard by centuries of foot traffic, swept clean daily by city workers.
+The population is around fifteen thousand. It swells during trade seasons and shrinks in winter. Buildings are made of Mikisapi timber and local stone, and they are rarely more than three stories tall because the Grove Council forbids anything that might overshadow the Heartwood. The streets are unpaved but packed hard by centuries of foot traffic, and city workers sweep them clean every day.
 
-#### Government
+### Government
 
-The **Grove Council** rules Tenches absolutely. Seven elders serve for life, chosen through a process that involves isolation in the Heartwood Grove until a new councillor "becomes clear." The council handles all major decisions: trade agreements, timber quotas, diplomatic relations, criminal sentencing.
+The Grove Council rules Tenches absolutely. Its seven elders serve for life. They are chosen through a process that involves isolation in the Heartwood Grove until a new councillor "becomes clear." The council handles all major decisions, including trade agreements, timber quotas, diplomatic relations, and criminal sentencing. It says that it is interpreting the will of the Heartwood, which it learns through dreams and omens and by communing with the trees.
 
-Day-to-day administration falls to appointed officials who serve at the council's pleasure. The system is efficient, opaque, and resistant to outside influence. Foreign powers have tried to bribe, threaten, and infiltrate the council for centuries. None have succeeded for long—the forest has a way of revealing secrets, and the council has a way of acting on them.
+Appointed officials handle day-to-day administration and serve at the council's pleasure. The system is efficient, and outsiders can see very little of how it works. Foreign powers have tried for centuries to bribe, threaten, and infiltrate the council, and none have succeeded for long. The forest tends to expose their secrets, and the council acts on what comes out.
 
-#### Economy
+### Economy
 
-Tenches' wealth comes from three sources:
+Every ship passing through the Deadloop pays a transit tariff at one of the island's harbors. The rates are high enough to profit the city and low enough that no alternative route is worth the danger. Captains grumble, but they pay.
 
-**Transit tariffs.** Every ship passing through Deadloop pays fees at one of the island's harbors. The rates are reasonable—high enough to profit, low enough that alternatives aren't worth the danger. Captains grumble, but they pay.
+Mikisapi wood is valuable, and Tenches controls all cutting rights. The Grove Council sets strict quotas to keep the timber scarce and the price high. Anyone who tries to harvest it without permission is exiled, loses their goods, and is blacklisted from all trade with Tenches.
 
-**Timber exports.** Mikisapi wood is valuable, and Tenches controls all cutting rights. The Grove Council sets strict quotas, maintaining scarcity and high prices. Attempting to harvest timber without permission results in exile, seizure of goods, and blacklisting from all Tenches trade.
+The city also sells its neutrality. Enemies can meet here and negotiate without fear of ambush, and the council charges handsomely for hosting sensitive meetings.
 
-**Sanctuary services.** Tenches is neutral ground. Enemies can meet here safely, negotiations can proceed without fear of ambush, and secrets shared in Tenches stay in Tenches. This service isn't free—the council charges handsomely for hosting sensitive meetings—but it's reliable. No one has successfully violated Tenches' neutrality in living memory.
+### Neutrality
 
-#### The Neutrality
+Tenches refuses to take sides in regional conflicts. The Grove Council hosts negotiations, shelters refugees for a fee, and maintains diplomatic relations with every power in the region, including those at war with each other.
 
-Tenches refuses to take sides in regional conflicts. The Grove Council hosts negotiations, shelters refugees (for appropriate fees), and maintains diplomatic relations with every power in the region—including those at war with each other.
+Violence within the city limits is judged immediately. The sentence is exile, imprisonment, or death, depending on severity, and the guilty party's faction is held collectively responsible. If a Chechol soldier starts a fight, Chechol pays reparations. No one has successfully violated the city's neutrality in living memory, and Tenches is one of the safest cities in Aboyinzu.
 
-This neutrality is enforced absolutely. Violence within city limits results in immediate judgment: exile, imprisonment, or death depending on severity. The guilty party's faction is held collectively responsible—if a Chechol soldier starts a fight, Chechol pays reparations. This system has made Tenches one of the safest cities in Aboyinzu.
+The same rule covers information. What is said in Tenches stays in Tenches. The council knows more secrets than any spy network, and it keeps them all.
 
-The council's neutrality extends to information. What's said in Tenches stays in Tenches. The council knows more secrets than any spy network, and they keep them all.
+### What it looks like
 
-#### What It Looks Like
+Tenches is a city of wood and stone under a circle of open sky, with forest on every side. The buildings are handsome but modest, with carved wooden facades, slate roofs, and flower boxes in the windows. The streets are clean and calm, and the people are prosperous.
 
-A city of wood and stone under a circle of open sky, surrounded by endless forest. The buildings are handsome but modest—carved wooden facades, slate roofs, flower boxes in windows. The streets are clean, the people prosperous, the atmosphere calm.
+The seven great trees of the Heartwood Grove are visible from anywhere in the city, and their branches spread over the central district. At dawn and dusk, light catches the leaves and turns the grove to gold.
 
-The Heartwood Grove dominates the skyline. The seven great trees are visible from anywhere in the city, their branches spreading over the central district like protective hands. At dawn and dusk, light catches the leaves and turns the grove to gold.
+The harbors are busier than the city itself. Ships load and unload, merchants haggle, and sailors spend their wages in rowdy dockside taverns.
 
-The harbors are busier than the city itself—ships loading and unloading, merchants haggling, sailors spending their wages in dockside taverns. The contrast between the quiet inner city and the rowdy harbors is striking.
+### For adventurers
 
-#### For Adventurers
+A party crossing the Deadloop will find a safe harbor here in a dangerous region, along with traders who have connections to every major power around it. Tenches is also the place to arrange a meeting that could not happen anywhere else.
 
-Tenches offers:
+Political intrigue surrounds the Grove Council, because nobody outside it knows how it reaches its decisions. Locals believe absolutely that the Heartwood speaks to the elders. Outsiders suspect the council of running a con that has lasted for centuries, and a party could be the ones to find out.
 
-- **Safe harbor** in a region surrounded by dangers
-- **Neutral ground** for meetings that couldn't happen elsewhere
-- **Political intrigue** around the Grove Council and its mysterious decision-making
-- **Trade connections** to every major power in the region
-- **The Heartwood mystery**—do the trees really speak, or is the council playing a centuries-long con?
-- **Forest expeditions** into Mikisapi's depths, seeking ruins, spirits, or things older still
+Expeditions leave the city for the depths of Mikisapi, looking for ruins, spirits, or things older than either.

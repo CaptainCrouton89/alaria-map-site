@@ -17,60 +17,44 @@ review:
   action: keep
   notes: "Solid Knova entry. Iron Academy / Seatower / Blackwater well-integrated. Triton compact gives polity strong identity. The blurb says 'northern Western Isles' which matches map coords [67,194]."
 ---
-An archipelago in the northern Western Isles, south of the Iron Sea. Famous as the home of the Iron Academy—the greatest combat school in Alaria—and its sister institutions Seatower and Blackwater.
+Knova is an archipelago in the northern Western Isles, south of the Iron Sea. It is the home of the Iron Academy, the greatest combat school in Alaria, whose Commandant rules the islands from the Academy's fortress. Two sister institutions have islands of their own. Seatower keeps watch over the shipping lanes, and Blackwater holds the archives and teaches logistics. The triton defend the surrounding sea, and in exchange the Academy trains their warriors for free.
 
-### Position and Borders
+### Position and borders
 
-Knova occupies a cluster of rocky islands in the northeastern Shattered Sea:
-- **North**: The Iron Sea, leading to Clueanda's Westwilds
-- **South**: The Shattered Sea proper, toward the Drifting Isles
-- **East**: Open water leading to Sheîr and the Tarkhon coast
-- **West**: The Foggy Isles and deeper Shattered Sea
+Knova is a cluster of rocky islands in the northeastern Shattered Sea. The Iron Sea lies to the north, with Clueanda's Westwilds beyond it. To the south is the Shattered Sea proper, toward the Drifting Isles. Open water to the east leads to Sheîr and the Tarkhon coast, and to the west are the Foggy Isles and the deeper Shattered Sea.
 
-The archipelago sits at a natural crossroads—ships traveling between the Iron Sea and the Sea of Merchants often pass within sight of Knova's fortresses. This makes it valuable for trade and dangerous for enemies.
+Ships traveling between the Iron Sea and the Sea of Merchants often pass within sight of Knova's fortresses. The traffic makes the islands valuable for trade, and it means an enemy fleet using the same route has to pass those fortresses too.
 
-### Terrain and Climate
+### Terrain and climate
 
-The islands are volcanic remnants—steep-sided, rocky, with little arable land. What they lack in farmland they make up in mineral wealth: iron deposits run through every major island, with copper and tin in the smaller outcroppings.
+The islands are the remains of volcanoes, steep and rocky, with little land that can be farmed. Their wealth is in metal. Iron runs through every major island, and the smaller outcroppings hold copper and tin.
 
-The climate is temperate maritime with frequent storms. Fog rolls in without warning. The waters between islands hide rocks that have claimed countless ships—the triton patrols know safe passages that outsiders don't.
+The climate is temperate and maritime, with frequent storms and fog that rolls in without warning. Rocks hidden in the channels between the islands have sunk countless ships. The triton patrols know the safe passages, and outsiders do not.
 
-### The Main Island
+### The main island
 
-The largest island rises sharply from the sea, its central peak dominated by the **Iron Academy fortress**. The harbor is a narrow channel between two spurs of rock, easily blocked and heavily defended. Behind the fortress, the mountainside is terraced with training grounds, dormitories, and forges. Those slopes belong to the Drachma—the seafaring humans who fill the Academy's dormitories and man its forges. Their black-haired recruits and the smiths who arm them make up most of Knova's land-dwelling population, while the triton hold the water.
+The largest island rises sharply from the sea to a central peak, where the Iron Academy fortress stands. Its harbor is a narrow channel between two spurs of rock, heavily defended and easy to block. Behind the fortress, the mountainside is terraced with training grounds, dormitories, and forges.
 
-The fortress itself is built from local stone reinforced with iron—the walls have a metallic sheen in sunlight. The main gate faces the harbor; smaller gates lead to training grounds and the mine tunnels that honeycomb the mountain's interior.
+Most of the people who live on land in Knova are Drachma, black-haired seafaring humans. They fill the Academy's dormitories as recruits and work its forges as smiths.
 
-**Notable Features:**
-- **The Serpent Skull**: A massive sea-serpent skull displayed in the central courtyard—trophy of Commandant Vesk's legendary kill
-- **The Iron Throne**: The Commandant's seat, forged from weapons taken from defeated challengers
-- **The Deep Forges**: Smithies built into the mountain, using natural heat vents for metalworking
-- **The Proving Grounds**: Terraced training areas where students fight for advancement
+The fortress is built of local stone reinforced with iron, which gives the walls a metallic sheen in sunlight. The main gate faces the harbor. Smaller gates open onto the training grounds and onto the mine tunnels that run all through the mountain.
 
-### The Lesser Islands
+A massive sea-serpent skull, the Serpent Skull, is displayed in the central courtyard. Commandant Vesk killed the animal, and the story is famous. The Commandant's seat is the Iron Throne, forged from the weapons of defeated challengers. Below, in the Deep Forges, smiths work metal over natural heat vents inside the mountain. Students fight each other for advancement on the terraces outside, which are called the Proving Grounds.
 
-Dozens of smaller islands dot the archipelago:
+### The lesser islands
 
-- **The Training Rocks**: Bare outcroppings used for survival exercises and punishment details
-- **The Iron Veins**: Mining islands, pocked with tunnels and served by work crews
-- **Garrison Points**: Small fortified positions watching approach routes
-- **The Proving Ground**: An island used for final examinations—students are dropped there with minimal equipment and must survive, fight, or reach extraction points
+Dozens of smaller islands surround the main one, and the Academy uses many of them. Students are sent to the Training Rocks, a group of bare outcroppings, for survival exercises and as punishment. The Iron Veins are mining islands, pocked with tunnels and worked by crews. Small fortified positions called the Garrison Points watch the approach routes.
 
-### The Triton Waters
+Final examinations take place on an island called the Proving Ground, which is separate from the terraces of nearly the same name at the fortress. Students are dropped there with minimal equipment. To pass, they must survive, fight, or reach an extraction point.
 
-The sea around Knova belongs to the triton. Their patrols are constant and deadly—any ship approaching without permission faces warriors rising from the depths to investigate.
+### The triton waters
 
-The triton maintain underwater camps in the deeper waters between islands. They know every current, every rock, every safe passage. This knowledge is Knova's greatest defense.
+The sea around Knova belongs to the triton, who patrol it constantly. They know every current, rock, and safe passage in it, and that knowledge is Knova's best defense.
 
-**Undersea Features:**
-- **The Deep Barracks**: Triton living quarters carved into underwater cliff faces
-- **The Hunting Grounds**: Waters where triton warriors practice combat
-- **The Serpent's Grave**: Where Commandant Vesk killed the great sea-serpent—triton consider it sacred
+They keep underwater camps in the deeper water between the islands. Their living quarters, the Deep Barracks, are carved into submerged cliff faces, and their warriors practice combat in waters called the Hunting Grounds. The place where Vesk killed the great sea-serpent is known as the Serpent's Grave, and the triton consider it sacred.
 
 ### Navigation
 
-Approaching Knova without a guide is suicide. The waters between islands hide rocks that don't show on standard charts. Currents shift unpredictably. And the triton don't warn intruders before attacking.
+Visitors need permission and a guide. They request permission from Sheîr or arrange an escort through official channels. The triton then meet the ship at an agreed point and lead it in through the safe passages.
 
-Legitimate visitors request permission from Sheîr or arrange escort through official channels. The triton will meet authorized ships at designated points and guide them through safe passages.
-
-Unauthorized approaches end one of two ways: the rocks get you, or the triton do.
+A ship that comes without permission or a guide will almost certainly be lost. The currents shift unpredictably, and many of the rocks between the islands are missing from standard charts. If the ship stays off the rocks, triton warriors rise from the depths to investigate it, and they attack intruders without warning.

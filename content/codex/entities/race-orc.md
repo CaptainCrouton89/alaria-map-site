@@ -4,20 +4,26 @@ name: "Orc"
 entityType: race
 entityCategory: race
 tags: ["playable"]
-blurb: "Orcs are a diverse and hardy race known for their physical prowess, tribal cultures, and fierce independence."
+blurb: "Orcs are a hardy, clan-based people, first made by the eruption that ended the God War, who live in places that would kill most other races."
 sources:
   - "races/Orc.md"
 review:
   aiWritten: false
   action: keep
 ---
-Orcs are a diverse and hardy race known for their physical prowess, tribal cultures, and fierce independence. Found across many different environments on Alaria, orcs hold ground in conditions that would kill most other races outright. Their societies are typically clan-based, with strong traditions of warfare, survival, and loyalty to their chosen family groups.
+Orcs are a diverse and hardy race known for their physical prowess, tribal cultures, and fierce independence. They live in many different environments across Alaria, including desert, tundra, swamp, and ruins, and they hold ground in conditions that would kill most other races outright. Their societies are typically clan-based, with strong traditions of warfare, survival, and loyalty to their chosen family groups.
 
-While often misunderstood by other races as purely savage, orcish cultures are rich with tradition, spiritual practices, and complex social structures. Their natural resilience and strength have allowed them to carve out territories in some of the most hostile environments on Alaria.
+Other races often take orcs for savages. Orcish cultures have their own traditions, spiritual practices, and complex social structures, and their resilience and strength have let them carve out territories in some of the most hostile environments on Alaria.
 
-That resilience is the oldest thing an orc carries, older than any generation that could have taught it, because orcs were made by the worst thing ever to happen to the world. When the God War ended, it ended at Mount Kajiit, where a zealot of the daemon Dyos forced the volcano open as a sacrifice on a scale no working had ever spent before. The eruption bought the world's survival at the price of the world as it had been, and dropped the Long Winter over everything that lived. Whatever mortals were sheltering nearest the mountain should have died there with the rest. Instead the sacrifice caught them. Deoric is always paid for in life, and a working that size loosed far more command than its single purpose could spend; the overflow washed across the survivors at the epicenter and rewrote them where they stood, in one stroke, into something hard enough to outlast the winter that was busy killing the Golden Age. They came up out of the ash as the first orcs.
+### Origin
 
-Nearly everything other peoples find alarming about orcs runs back to that morning. The resilience, the reach across desert and tundra and swamp and ruin, the turn of mind that treats survival and warfare as one discipline rather than two: every one of these is the standing shape of beings forged in the single most destructive hour Alaria has on record. What other peoples read as savagery is only the imprint of that morning. Orcs carry the knowledge more plainly than any outside study of them ever has. The marsh now called Yugurbas Dyos, contested ground between Hedroscobb and Glivornax, sits on the site of the Long Winter's origin, and the orcish tradition that keeps the name has kept it longer than anyone can account for. Whether the first orcs knew whose name they were cutting into the ground or only knew that the place had made them, their descendants have never once let it go.
+The first orcs were made by the eruption that ended the God War, the war the daemons of the Golden Age fought over their worshippers. A zealot of the daemon Dyos forced the volcano Mount Kajiit to erupt as a sacrifice, larger than any made before it. The eruption stopped the war and saved the world from it. It also began the Long Winter, which destroyed the Golden Age.
+
+The mortals sheltering nearest the mountain should have died. Deoric, the language of command that drove the sacrifice, is always paid for in life, and this sacrifice released far more power than the eruption needed. The excess washed over the survivors at the mountain and changed their bodies all at once, making them hardy enough to live through the winter that followed. They came up out of the ash as the first orcs.
+
+Every orc since has inherited that hardiness, and it is why orcs can settle where other peoples cannot. It also shaped how they think. Orcs treat survival and warfare as a single discipline, which is much of what other peoples find alarming about them and call savagery.
+
+Orcs know how they were made, and they remember it in a place name. Yugurbas Dyos is a marsh on the contested border between Hedroscobb and Glivornax, and in orcish tradition it is the place where the Long Winter began. The name is older than anyone can account for. It is not known whether the first orcs knew that Dyos was a daemon when they gave the marsh his name, or knew only that the place had made them. Their descendants have kept it ever since.
 
 > Other peoples ask where they came from and answer with a story. We were spared the asking. We come from here, from the cold that ate the gods, and not one of us has ever mistaken it for a home.
 > — held among the orcs of Yugurbas Dyos

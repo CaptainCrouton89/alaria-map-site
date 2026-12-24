@@ -2,7 +2,7 @@
 id: "creature-vaulthulk"
 name: "Vaulthulk"
 entityType: creature
-blurb: "A mountain of clinging bulk that hangs from the slab's underside for decades; the warm refuge in its shadow shelters half the underside's small life."
+blurb: "A hill-sized grazer that hangs from the slab's underside for decades. The warm pocket beneath it shelters half the underside's small life."
 tags: ["creature", "slab-underside", "wastes", "megafauna", "earth", "brute", "standard"]
 weight: standard
 atmosphere: dangerous
@@ -15,24 +15,32 @@ review:
   aiWritten: false
   action: keep
 ---
-On the underside the pull runs off the stone, away from the slab and down into the long fall toward Malstaris, and everything alive down here spends its strength refusing it. The vaulthulk refuses it harder and more completely than anything else. It does not scrabble claw over claw to hold a grip the gray country keeps trying to break; it defeats the pull once and for good. A vaulthulk finds a rich field of crust, sets the ring of mineral holdfasts that fringe its bulk, and clamps — and then it hangs, a hill of plated flesh clamped against the rock, and for years at a stretch it does not let go.
+The vaulthulk is a hill of plated flesh that clamps itself to the underside of the slab and hangs there for years at a stretch, sometimes for decades. Gravity on the underside pulls away from the rock, toward the long fall to Malstaris, and most of what lives there spends its strength holding on. A vaulthulk hardly has to try. When it finds a rich field of mineral crust, it sets the ring of mineral holdfasts that fringes its body, clamps them to the stone, and stays.
 
 ### The hang
-A vaulthulk is near to sessile. It grazes — the same mineral crust the crustgnaw rasps, taken at a scale that strips a field bare in a season through a slow creeping foot the size of a barge — but it does this without ever really moving, working the crust within reach and then, once in a great while, hauling itself a slow hundred yards to fresh ground and clamping again. Its holdfasts fuse to the stone over years until prying one loose takes the rock with it. Nothing on the underside is heavy enough to shove a clamped vaulthulk, and nothing is patient enough to wait one out.
+A vaulthulk eats the same mineral crust the crustgnaw does, but on a scale that strips a field bare in a season. It grazes through a slow, creeping foot the size of a barge, working whatever crust lies within reach. Once in a great while it unclamps, hauls itself a hundred yards to fresh ground, and clamps down again.
+
+Over the years its holdfasts fuse to the stone, until prying one loose brings the rock away with it. Nothing on the underside is heavy enough to shove a clamped vaulthulk off its spot, and nothing lives there that can wait for it to leave.
 
 ### The warm shadow
-What matters about a vaulthulk is the life it shelters. Under its clamped bulk the seam-warmth pools in a still pocket, walled off from the burning rivers' glare and the daily tornado, and that pocket is the richest address on the underside. Crustgnaws crowd the crust there. Searbrood seal every seam in the lee of it. A blastspore fruits in the warm dark, and the scavengers a thrallcyst's delivered corpses draw in gather where it is warm enough to linger. The vaulthulk shelters all of them and grazes some of them and sweeps searbrood off the rock by the sheet, and notices none of it. A whole small world lives in the lee of one indifferent giant that would not register its extinction.
+Heat leaks out of the underside through cracks in the rock called seams. Beneath a clamped vaulthulk that heat collects in a still pocket, shielded from the glare of the burning rivers and from the daily tornado. More small life crowds into that pocket than anywhere else on the underside.
+
+Crustgnaws graze the crust there, and searbrood colonies seal themselves into every seam. Blastspore fungus fruits in the warm dark. The parasite called the thrallcyst steers its hosts there to die, and scavengers gather to feed on the corpses. The vaulthulk eats some of its lodgers along with the crust and sweeps searbrood off the rock by the sheet. It notices none of them.
 
 ### When it lets go
-A vaulthulk that dies leaves no carcass on the underside. It loses its grip — the way everything down here eventually loses its grip — and it falls up, a hill's worth of dead flesh dropping away from the rock into the long fall toward Malstaris, gone inside an afternoon, leaving only the bare ring of fused holdfasts scarred into the stone where it hung. What it leaves is not a body. It is a hole. The warm pocket it sheltered goes cold and lit and open within days, and the refuge scatters or dies with it — the crustgnaws picked off in the open, the searbrood crowding onto the few seams left, the blastspore stand starving in the chill. Crews that hunt a vaulthulk for its holdfasts — the fused mineral anchors are prized by builders who need to fix a thing against the inverted pull — learn this the hard way. Kill the giant and you have not cleared the country. You have ended it. The old underside hands keep a rule about it that they will not always explain: you do not drop a vaulthulk you have to live near.
+A dead vaulthulk loses its grip and drops away from the rock into the long fall toward Malstaris. The whole body is gone inside an afternoon. All that stays behind is a ring of fused holdfasts, scarred into the stone where it hung.
+
+Within days the pocket it sheltered is cold and open to the glare. Crustgnaws are picked off in the open, searbrood crowd onto the few seams left, and the blastspore stand starves in the chill. Whatever cannot find another warm place dies.
+
+Crews hunt vaulthulks for the holdfasts, which are prized by builders who need to anchor something against the inverted pull. Many learn too late that killing the animal ruins the country around it. Old underside hands have a rule that you do not drop a vaulthulk you have to live near, though they will not always explain why.
 
 ### Hooks
 
-*The holdfast claim.* A salvage outfit has staked a clamped vaulthulk for its holdfast-anchors, worth a fortune to the deep builders who fight the inverted pull for a living, and means to kill it and cut them free. A second faction lives off the warm pocket in its shadow — they crop the seam-dust, harvest the vermin, shelter their crossing under it — and they understand exactly what dropping the giant does to a stretch of underside. The two claims cannot both win, and the beast that is the prize for one is the roof over the other.
+*The holdfast claim.* A salvage outfit has staked a claim on a clamped vaulthulk. Its holdfasts are worth a fortune to the deep builders, and the outfit means to kill it and cut them free. A second faction lives off the warm pocket beneath it, where they crop seam-dust, harvest the vermin, and shelter when they cross the underside. They know exactly what will happen to that stretch if the vaulthulk falls. Only one side can have what it wants.
 
-*The hill that moved.* A vaulthulk that hung in the same place for a generation, fixed enough that crews navigated by it and a small harvesters' camp grew up in its warm lee, has unclamped and begun its slow hundred-yard creep to fresh crust. The landmark is wrong now, the maps that used it are wrong, and the camp has days before the warm pocket it was built under follows the giant or simply ends. No one has ever seen what makes a vaulthulk decide to move, and no one in the camp can make it stop.
+*The hill that moved.* One vaulthulk hung in the same place for a generation. Crews navigated by it, and a small harvesters' camp grew up in the warmth beneath it. Now it has unclamped and begun its slow hundred-yard creep to fresh crust. Every map that used it as a landmark is wrong, and the camp has days before the warm pocket moves off with the vaulthulk or disappears. No one has ever seen what makes a vaulthulk decide to move, and no one in the camp can make it stop.
 
-*The cold pocket.* A stretch of underside that was warm and crowded and safe has gone suddenly cold — a vaulthulk died or moved off, and now everything that lived in its shadow is spilling out across the bare crust in every direction looking for warmth: searbrood swarming seams they never held, blastspore spores blowing into open corridors, the whole displaced web pressing into the salvage routes at once. The route is fouled for a season, and the cause is a mile away and already gone.
+*The cold pocket.* A stretch of underside that was warm, crowded, and safe has suddenly gone cold because a vaulthulk a mile away died or moved off. Everything that lived beneath it is spilling across the bare crust in search of warmth. Searbrood are swarming seams they never held before, blastspore spores are blowing into open corridors, and all of it is reaching the salvage routes at once. The routes will be fouled for a season, and the vaulthulk that caused it is already gone.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

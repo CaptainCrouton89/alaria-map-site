@@ -3,7 +3,7 @@ id: "3972"
 name: "Fylvrae Sylvrym"
 aliases: ["Filvrae Sylvrym"]
 entityType: wilderness
-blurb: "One of Alaria's largest continuous forests, Fylvrae Sylvrym blankets the western half of Wycendeula—a sea of ancient trees stretching roughly 700 miles north to south…"
+blurb: "An old-growth forest covering the western half of Wycendeula, hunted by nearly a dozen ulvsjael packs and seeded with buried skystones."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3972/banner.webp
 coordinates: [83, 507]
 zoomLevel: 2
@@ -20,60 +20,60 @@ review:
   action: keep
   notes: "Large western forest of Wycendeula, ulvsjael territory; coords [83,507] match W-center. Coherent. NOTE duplicate of 3905 Filvrae Sylvrym (same concept, typo variant)."
 ---
-One of Alaria's largest continuous forests, Fylvrae Sylvrym blankets the western half of Wycendeula—a sea of ancient trees stretching roughly 700 miles north to south and 600 miles from the Bay of Wolves to the Kilbyurn Mountains. The forest has no roads, no settlements, no safe paths. It belongs entirely to the ulvsjael.
+Fylvrae Sylvrym covers the western half of Wycendeula and is one of the largest continuous forests in Alaria. It runs roughly 700 miles north to south, and 600 miles from the Bay of Wolves to the Kilbyurn Mountains. There are no roads or settlements in it, and no route through it is safe. The ulvsjael hold all of it, and they hunt the people who come in.
 
-#### The Forest Itself
+### Under the canopy
 
-Fylvrae Sylvrym is old growth throughout. Trees here measure their ages in millennia; some of the heartwood oaks predate the God War. The canopy is dense enough to create perpetual twilight at ground level, broken only by rivers and the occasional clearing where something massive has fallen.
+The whole forest is old growth. Most of the trees are thousands of years old, and some of the heartwood oaks were standing before the God War. The canopy is so thick that the ground stays in twilight all day, except along the rivers and in the occasional clearing where something massive has fallen.
 
-The undergrowth is surprisingly navigable in most areas—centuries of shade have prevented the explosive ground-level growth found in younger forests. What grows instead are fungi, moss carpets, and shade-tolerant ferns. The smell is rich decay and wet earth, punctuated by the sharp green scent of crushed fern where something large has passed.
+Centuries of shade have kept the undergrowth low, so most of the forest is easy enough to walk through. Fungi, moss, and ferns cover the ground. The air smells of wet earth and rot. A sharp green smell of crushed fern means something large has passed by recently.
 
-Wildlife is abundant but wary. Deer, boar, and smaller game populate the forest in numbers, but they've learned caution. Anything that moves casually through Fylvrae Sylvrym doesn't survive long.
+Deer, boar, and smaller game are plentiful, but they are wary and hard to approach. Animals that move carelessly here are soon eaten.
 
-#### The Ulvsjael
+### The ulvsjael
 
-Nearly a dozen nomadic packs roam Fylvrae Sylvrym—the largest concentration of ulvsjael anywhere in the world. These are not the cursed werewolves of northern Alaria, transformed by magic and trapped between forms. The ulvsjael are true-born wolf-kin, descended from Ulvma, Gaea's wolf son. They were born this way. Their parents were born this way. Their line stretches back millions of years.
+Nearly a dozen nomadic packs roam Fylvrae Sylvrym, more ulvsjael than live together anywhere else in the world. They are born as they are. Their ancestors drank the blood of Ulvma, Gaea's wolf-daughter, when she fell fighting the titan Hykravones about 13,500 years ago, and the change has passed from parent to child ever since. The werewolves of northern Alaria are a different thing: they were transformed by a curse and are stuck between two forms.
 
-The ulvsjael spend most of their existence in wolf form, massive creatures that hunt in coordinated silence. Only in times of extreme circumstance do councils convene in human form—and even then, the gatherings are brief. Human shape feels wrong to them, a costume worn for necessity.
+The ulvsjael of this forest spend most of their lives as massive wolves, and they hunt together in silence. They take human form only when an emergency forces the packs to hold a council. Human shape feels wrong to them, like wearing a costume, so they keep these councils short.
 
-The packs range in size from thirty to over a hundred individuals. Territory boundaries shift constantly through skirmish and negotiation. Some packs are relatively peaceful, content with their hunting grounds. Others are aggressive, expanding whenever opportunity presents. The balance of power reshuffles every generation.
+A pack has between thirty and a little over a hundred members. Some are content with the hunting grounds they have, while others take land from their neighbors whenever they see a chance. Borders shift constantly through skirmishes and bargaining, and within a generation the strongest pack is usually a different one.
 
-Rumors persist that some packs have interbred with cursed werewolves from the north, incorporating transformation magic into bloodlines that never needed it. The purpose—if true—would be to expand their power, perhaps to produce offspring capable of infiltrating human society. No one has confirmed this. No one who could confirm it has survived to report.
+There is a rumor that some packs have been breeding with the cursed werewolves of the north. The packs are supposed to want more power from it, and perhaps children who could pass unnoticed among humans. Nobody who went looking for proof has come back.
 
-#### Hidden Wealth
+### Buried skystones
 
-Beneath the forest floor lie hundreds of skystones—astral fragments that drifted down during some ancient cataclysm and were buried by millennia of leaf fall and root growth. A single skystone can fetch enough gold to buy a merchant ship. The forest floor is a fortune waiting to be claimed.
+Hundreds of skystones lie under the forest floor. They are fragments of the Astral Plane that came down in an ancient cataclysm, and thousands of years of fallen leaves and roots have buried them. One stone can sell for enough gold to buy a merchant ship.
 
-No one claims it.
+The ulvsjael have no use for skystones and do not trade them. They leave them in the ground, and they kill people who come to dig because those people are in their territory. Now and then a treasure hunter gets out with a stone. Far more of them vanish. A traveler who is only lost is in the same danger, because the packs hunt every intruder.
 
-The ulvsjael don't use skystones, don't trade them, and don't seem to care about them. But they care very much about their territory. Treasure hunters who enter the forest occasionally emerge with stones. Far more often, they simply vanish. The packs don't distinguish between innocent travelers and would-be thieves. All intruders are prey.
+### Rivers
 
-#### Navigation and Rivers
+The rivers are the only landmarks a traveler can rely on. The largest is the Twilight River, which flows west to the Bay of Wolves. The Lilsau drains the southern forest near the Eceraen foothills. There are too many smaller tributaries to count, and most have no name that outsiders know. The satyr do not go deep enough to name them, and the ulvsjael do not share the names they use.
 
-The only reliable features for navigation are the rivers, which thread through the forest like veins. The Twilight River is the largest, flowing west toward the Bay of Wolves. The Lilsau drains the southern reaches near the Eceraen foothills. Smaller tributaries are too numerous to name, and most lack names anyway—the satyr who might have named them don't enter, and the ulvsjael don't share their terms.
+Walking along a riverbank is faster than walking through the trees, and much more dangerous. Every animal in the forest has to drink, so the packs do most of their hunting along the rivers.
 
-The rivers are also the primary hunting corridors for the packs. Prey must drink; the ulvsjael know this. Traveling along a riverbank is faster than pushing through the undergrowth but significantly more dangerous.
+### The edges of the forest
 
-#### The Edges
+The margins are slightly safer than the interior. Along the Bay of Wolves the trees thin into marsh and scrub. Near the Eceraen Mountains, higher ground and rocky soil open gaps in the canopy. The Kilbyurn foothills have some positions a small group could defend.
 
-The forest's margins are slightly less deadly. Along the Bay of Wolves coast, the trees thin into marshland and scrub. Near the Eceraen Mountains, altitude and rocky soil create gaps in the canopy. Around the Kilbyurn foothills, the transition to mountain terrain provides some defensible positions.
+Dwarves from Balduahr occasionally patrol the eastern edge to check where the boundary lies, and they rarely step inside it. Satyr from the plains sometimes come in from the east when food is short, but they seldom go far. On the western coast, a few shipwreck survivors have made it out alive by moving fast and staying out of the interior.
 
-The Balduahr dwarves occasionally patrol the eastern forest edge, more to confirm the boundary than to enter. Satyr from the plains sometimes venture in from the east during lean seasons, though they rarely go deep. Along the western coast, the occasional shipwreck survivor has made it out alive—but only by moving fast and avoiding the interior entirely.
+Travelers crossing Wycendeula go around. They can follow the coast along the Bay of Wolves, take the mountain passes through the Kilbyurns, or make the long eastern journey across the satyr plains. The ulvsjael do not sell or bargain for passage through the forest.
 
-For practical purposes, Fylvrae Sylvrym is impassable. The only routes through Wycendeula go around it: the coastal passage along the Bay of Wolves, the mountain passes through the Kilbyurns, or the long eastern route across the satyr plains. Any path through the forest leads through ulvsjael territory, and the ulvsjael don't negotiate passage.
+### Deep winter and Faesummer
 
-#### Seasonal Patterns
+Heavy snow falls in deep winter, muffling sound and covering trails. The cold does not trouble the packs, but it slows their prey, so they hunt more. Fighting between packs is also at its worst then, because each one pushes into its rivals' land while the rivals are away hunting.
 
-The forest has two notable seasonal shifts:
+Faesummer is the long warm phase when Aurus, the White Sun, drifts close to the world and its light grows stronger. In Fylvrae Sylvrym the canopy seems to thin, although the trees have lost no leaves, and shafts of intense light reach the ground. The ulvsjael retreat to the deepest shade and hunt only at dawn and dusk. The light is also why they avoid the eastern plains, where there is no cover from it.
 
-**Deep Winter**: Snow falls heavily in Fylvrae Sylvrym, muffling sound and obscuring trails. The packs are more active in winter—the cold doesn't bother them, but it slows their prey. This is when territorial conflicts peak, as packs push boundaries while rivals are hunting elsewhere.
+### Crossing the forest
 
-**Faesummer**: When the Faesummer phenomenon intensifies light magic across Alaria, Fylvrae Sylvrym experiences peculiar effects. The canopy seems to thin despite no physical change, allowing shafts of intense light to pierce the gloom. The ulvsjael retreat to the deepest shade during these periods, hunting only at dawn and dusk. Some scholars speculate this vulnerability is why they avoid the eastern plains, which offer no cover from the light.
+Go around if there is any way to do it. A party that has to cross should stay close to water but off the banks, and travel light and fast, because supplies attract attention. The best times to move are dawn and dusk, when the packs are least active. During Faesummer those are the hours when they hunt.
 
-#### For Travelers
+A hunting pack makes no sound until its prey is trapped. Anyone who hears wolves close by is already surrounded, and can only hope the pack is not hungry.
 
-Don't.
+Leave the skystones alone. A pack may let a small party go if it looks harmless and keeps moving, but it will not knowingly let anyone leave with a stone.
 
-If circumstances absolutely require passage through the forest, stay near water but not on the banks. Move during transitions—dawn and dusk—when pack activity is lowest. Travel light and fast; supplies attract attention. If you hear wolves, you're already surrounded—they don't vocalize until the hunt is decided. Pray to whatever powers you honor that they're not hungry.
-
-Most importantly: don't take skystones. The packs may let a small party pass if they seem transient and unthreatening. They never let thieves leave. Whatever you dig up isn't worth what follows you out.
+<!-- author-notes -->
+- Ulvsjael origin corrected. This page used to call Ulvma Gaea's wolf son and give the line "millions of years." The locked races canon makes Ulvma the wolf-mother and the one daughter of the sacred three, and `race-ulvsjael` and `era-hykravones` start the people at the Last Line (10,210-10,209 BSD, roughly 13,500 years ago).
+- Faesummer is described as in `event-faesummer`: a phase of Aurus's drift, not a season of the calendar year.

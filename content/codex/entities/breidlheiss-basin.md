@@ -2,7 +2,7 @@
 id: "479"
 name: "Breidlheiss Basin"
 entityType: region
-blurb: "A high mountain basin ringed by the Gül Mountains—Ngül to the north, Egül to the east, Sorgül to the southeast—forming the heartland of the Güli giants."
+blurb: "The high mountain basin where the Güli giants graze their herds, walled by the Ngül Mountains to the north, the Egül to the east and the Sorgül to the southeast."
 coordinates: [319, 145]
 zoomLevel: 4
 tags: ["region", "giants"]
@@ -19,43 +19,47 @@ review:
   action: keep
   notes: "Merged duplicate 934 (Breidleheis region) into canonical 479 (Breidlheiss Basin) per human-authorized reconciliation. Folded region body, blurb, tags, and edges (borders 477 W, within 388 Clueanda, borders 411 S); 934's children repointed to 479. Coherent Güli giant basin; ringed by Ngül(N pin480), Egül(E pin939), Sorgül(SE pin977); capital Gülheim NW."
 ---
-A high mountain basin ringed by the Gül Mountains—Ngül to the north, Egül to the east, Sorgül to the southeast—forming the heartland of the Güli giants. The name means "Broad Pasture" in the giants' tongue, and for millennia this sheltered valley has been their home.
+The Breidlheiss Basin is the heartland of the Güli giants, a high valley walled on three sides by the Gül Mountains. The Ngül range closes it off to the north, the Egül to the east, and the Sorgül to the southeast. Its name means "Broad Pasture" in the giants' tongue, and they have lived here for millennia. On the open western side, the human republic of Camaran is mining land the giants consider theirs.
 
-#### The Basin
+### The pasture
 
-Breidleheis sits at elevation, protected from the worst lowland weather by the surrounding peaks. The basin floor is alpine meadow—tough grasses, hardy wildflowers, and scattered copses of wind-twisted pine. In summer, the meadows explode with color; in winter, they lie buried under snow that the giants consider merely inconvenient.
+The peaks shelter the basin from the worst of the lowland weather. Its floor is alpine meadow, covered in tough grass and hardy wildflowers, with scattered copses of wind-twisted pine. In summer the meadows are bright with flowers. In winter they are buried in snow, which the giants treat as a minor inconvenience.
 
-The basin supports enormous herds of aurochs and mountain sheep, tended by giant shepherds who have followed the same seasonal patterns for longer than human civilization has existed. The giants don't farm—they consider agriculture beneath them—but they've shaped the basin's ecology through selective hunting and herd management for so many generations that the distinction is academic.
+Enormous herds of aurochs and mountain sheep graze here. Giant shepherds move them along seasonal routes that are older than human civilization. The giants consider farming beneath them, but generations of herding and selective hunting have shaped what grows and lives in the basin as thoroughly as farming would have.
 
-#### Giant Society
+### The clans and their king
 
-The Güli are mountain giants—fifteen to twenty feet tall, gray-skinned, patient, and proud. They live in extended clan groups of twenty to fifty individuals, each claiming traditional grazing territories within the basin. Disputes between clans are settled through ritualized contests: wrestling, stone-throwing, and the recitation of lineage (a giant who can trace their ancestry further back wins significant prestige).
+The Güli are mountain giants, fifteen to twenty feet tall and gray-skinned. They are patient, and they are proud. They live in extended clans of twenty to fifty, and each clan claims its own traditional grazing territory. When two clans quarrel, they settle it with a ritual contest of wrestling, stone-throwing, or reciting lineage. A giant who can trace their ancestors further back than a rival wins great prestige.
 
-**Filgerran II** rules as king from Gülheim, but his authority is more ceremonial than absolute. The clans govern themselves; Filgerran settles inter-clan disputes, leads in times of war, and represents the Güli to outsiders. He has held the throne for over two centuries and shows no sign of dying soon.
+Filgerran II has been king for over two centuries and is in no danger of dying soon. He rules from Gülheim, a magical fortress on the northwestern edge of the basin, built to his scale alone. The clans govern themselves from day to day. The king settles the disputes they cannot, leads them in war, and speaks for the Güli to outsiders.
 
-The giants worship mountain spirits and their own ancestors. Standing stones mark territorial boundaries and sacred sites throughout the basin. The largest concentration is at **Gülheim**, where the stones form a processional avenue leading to Filgerran's fortress.
+The giants worship mountain spirits and their own ancestors. They raise standing stones to mark sacred sites and the boundaries between territories. The largest group of stones is at Gülheim, where they line a processional avenue leading to the king's fortress.
 
-#### The Lowlanders
+### Lowlanders in the basin
 
-Humans and other small folk exist in Breidleheis on giant sufferance. A few mining operations (notably Stonetop Mines in the Egül Mountains) operate with explicit permission, paying tribute in refined metal. Traders occasionally visit the basin's edge, though venturing deeper requires a giant escort.
+Humans and other small folk are here only because the giants allow it. A few mines operate with the giants' permission and pay tribute in refined metal. Traders sometimes come to the edge of the basin, but they need a giant escort to go any deeper.
 
-The giants view lowlanders with bemused condescension—useful insects, occasionally amusing, not worth the effort of exterminating. This attitude can shift quickly if a lowlander gives offense. The giants have long memories and longer arms.
+Most giants think of lowlanders as useful insects, occasionally amusing and not worth the effort of exterminating. That changes quickly when a lowlander gives offense. Giants remember an insult for a very long time, and they have a long reach.
 
-#### The Camaran Frontier
+### The Camaran frontier
 
-To the west, Camaran runs mining operations in the foothills, encroaching on giant territory while insisting the giants have no legitimate land claims. When giants retaliate, Camaran launches "defensive" expeditions and claims more land as security buffer.
+Camaran runs mines in the foothills west of the basin and insists that the giants have no legitimate claim to the land. When the giants strike back at the mines, Camaran sends out an expedition, calls it defensive, and claims more land as a security buffer.
 
-The situation is morally grey: Camaran portrays giants as savage aggressors, but the aggression is largely retaliatory. Some Camarans who've dealt with the Ngül Mountain communities know giants can coexist peacefully with smaller folk—but admitting this would threaten mining interests.
+Stonetop Mines was lost this way. Human crews once worked it with the giants' permission and paid them a share of the metal. As Camaran's claims spread through the foothills, the Güli withdrew that permission and the crews abandoned the shafts. Both sides still claim the ruin.
 
-#### Threats
+Camaran tells its citizens that the giants are savage aggressors, although most giant attacks are retaliation. Some Camarans know better, because they have dealt with the communities in the Ngül Mountains, where smaller folk live peacefully beside the giants. Saying so in Camaran would threaten the mining interests.
 
-Breidleheis is remarkably peaceful by Alarian standards. The giants have no serious external enemies—Camaran and Adron both know better than to provoke them, and the mountains themselves deter casual invasion. Internal conflicts are ritualized and rarely lethal.
+### Will the king march?
 
-The greatest threat is complacency. Filgerran II has begun looking west toward Camaran, wondering if his people have grown soft in their isolation. Some younger giants share his restlessness. If the king decides to march, the lowlands will burn—but so far, he has not decided.
+The basin is peaceful for now. Neither Camaran nor Adron, the kingdom to the south, wants to provoke the giants into open war, and the mountains discourage any casual invasion. Contests between the clans rarely kill anyone.
 
-#### Notable Locations
+Filgerran has begun to look west toward Camaran and wonder whether his people have grown soft in their isolation. Some of the younger giants are as restless as he is. He has not decided to march. If he does, the lowlands will burn.
 
-- **Gülheim**: Filgerran II's magical fortress, built to his scale alone
-- **Stonetop Mines**: Human-giant joint mining operation in the Egül Mountains
-- **Swinehead Forest**: Sacred hunting grounds in the southern basin
-- **Lost Lake**: Forbidden waters in the Sorgül Mountains—the giants refuse to speak of what lies beneath
+### Forest and lake
+
+Swinehead Forest, in the south of the basin, is the giants' sacred hunting ground. Young giants go there alone to kill one of its enormous boars and return as adults.
+
+Lost Lake lies high in the Sorgül Mountains. The giants hold its waters forbidden, and they refuse to speak of what lies beneath them.
+
+<!-- author-notes -->
+Stonetop Mines: this page used to call it a working human-giant mine in the Egül Mountains. The printed map marks it with the purple ruin symbol in the foothills west of the basin, southwest of Gülheim, and stonetop-mines.md describes it as abandoned, so this page now treats it as a ruin on the Camaran frontier. egu-l-mountains.md still describes it as working, on the western slopes of the Egül.

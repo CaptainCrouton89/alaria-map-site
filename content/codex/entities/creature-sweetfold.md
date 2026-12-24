@@ -15,27 +15,35 @@ review:
   aiWritten: false
   action: keep
 ---
-Sweetfold is a meadow that closes. Across the high tableland it looks like the softest ground in a hard country — flower and sedge and turf so inviting that an exhausted traveler's body decides to lie down before the mind has finished the thought — and that invitation is the whole of the hunt. Lie down in sweetfold and it folds over you. The mat draws up around a resting body and seals, slow and gentle and without any hurry at all, because the plant has nowhere to be and its food is not going anywhere now.
+Sweetfold is a carnivorous plant that looks like a patch of alpine meadow and closes over anything that lies down on it. It grows on the Xeltri Plateau, where its flowers, sedge, and soft turf look like the most comfortable ground in a hard country, and an exhausted traveler is easily tempted to rest there. Once a body is lying still, the mat draws up around it and seals. The plant does this slowly and gently, because sleeping prey is not going anywhere.
 
-### Not the grass it grows among
+The ogres who once held the plateau kept sweetfold in check. Since their civilization fell, it has spread across the tableland with nobody to cut it back.
 
-The thing to understand first is that sweetfold is not the pasture it hides in, and on the Xeltri Plateau that distinction is a survival skill. Real alpine meadow covers the tableland in great reaches, and a brennox herd or a band of travelers crosses it daily without harm. Sweetfold grows in patches through that ordinary grass, indistinguishable until you are standing on it — the same flowers, the same soft turf, the same smell only sweeter, heavier, more like the inside of a warm room than the outside of a cold mountain. The people who still cross the plateau learn to read the difference: a patch of meadow that is a little too green for the season, a little too still when the wind moves the grass around it, a little too eager to be rested on. The ones who do not learn lie down in the wrong green and are gone by morning.
+### Telling it from real meadow
 
-### The rest it offers
+Real alpine meadow covers great reaches of the plateau, and brennox herds and bands of travelers cross it daily without harm. Sweetfold grows in patches through that ordinary grass, with the same flowers and the same turf. Most people cannot tell the two apart until they are standing on it.
 
-The lure is chemical and it is patient. Sweetfold exhales a heavy restful scent that gets into the blood of anything close and tells it, gently, that the right thing to do is stop walking and lie down in the soft ground and sleep. On a creature already worn down by altitude and cold the suggestion is nearly irresistible, which is why sweetfold thrives exactly where travelers arrive most exhausted, at the top of the long climbs onto the tableland. A creature that lies down does not feel the closing as an attack. It feels it as warmth. By the time the fold has sealed and the slow crush has begun, the suggestion has done its work and the prey, often, does not struggle at all.
+The people who still cross the plateau learn the signs. A sweetfold patch is slightly too green for the season, and it stays still when the wind moves the grass around it. It smells like the rest of the meadow, only sweeter and heavier, more like the inside of a warm room than a cold mountainside. It also looks unusually inviting to lie on, which experienced travelers treat as a warning. Those who miss the signs and bed down on it are gone by morning.
 
-### When it closes
+### The scent
 
-If the lure fails — if a party recognizes the ground and tries to back off it — sweetfold stops being patient and becomes what it really is, which is strong. The mat throws up heavy fronds that lash and grip, drags a caught creature down into itself, and folds over the prone the way it would over a sleeper, except now it crushes in earnest. It cannot chase. It creeps, barely, shifting its mat a few feet a season toward better ground, so the one mercy is that sweetfold is a place you can leave if you can break its grip and stay on your feet. The soldier's discipline kills it: keep your footing, keep your party upright, and burn it. Fire is the one thing the wet alpine turf cannot protect it from, and a sweetfold patch put properly to the torch does not come back from its roots — the crown burns with the mat, and that is the end of that patch. The plateau is large, though, and full of patches, and no one has the fire to burn them all.
+Sweetfold gives off a heavy, restful scent that gets into the blood of any creature close by and makes it want to stop walking, lie down, and sleep. A creature already worn down by altitude and cold finds the urge nearly irresistible. For that reason sweetfold does best at the top of the long climbs onto the tableland, where travelers arrive most exhausted.
+
+Prey that lies down feels the mat closing as warmth. By the time the fold has sealed and begun its slow crush, the scent has taken full effect, and often the victim does not struggle at all.
+
+### Fighting it
+
+If a party recognizes the ground and tries to back off, sweetfold attacks. The mat throws up heavy fronds that lash and grip, and it drags a caught creature down into itself. It folds over anyone who falls prone just as it would over a sleeper, but this time it crushes hard from the start.
+
+It cannot chase. A patch creeps only a few feet a season toward better ground, so anyone who can break its grip and stay standing can walk away. The way to kill it is to keep the whole party on its feet and burn it. The wet alpine turf does not protect it from fire, and a patch that has been thoroughly burned does not grow back from its roots, because the crown burns with the mat. Clearing the plateau is another matter. It is large and full of patches, and no one has the fire to burn them all.
 
 ### Hooks
 
-*The tableland road.* A trade route the ogres' descendants want to reopen runs straight across the Xeltri Plateau, and the surveyors keep losing people — a scout who lay down to rest at the day's end, a porter who wandered off the line. The route can be made safe, patch by burned patch, but the work is slow and someone is in a hurry, and the surveyors have started arguing about whether the thing eating their people is the meadow or each other.
+*The tableland road.* Ogres who survived the fall of the plateau want to reopen a trade route that runs straight across it, and their surveyors keep losing people. A scout lay down to rest at the end of the day, and a porter wandered off the line. The route can be made safe by burning it clear one patch at a time, but the work is slow and someone is in a hurry. The surveyors have started to argue about whether the meadow is killing their people or whether they are killing each other.
 
-*What the ogres knew.* The ruins of the ogre civilization on the plateau include terraced fields where sweetfold plainly grew in deliberate rows, fenced and tended, which means the ogres did not merely tolerate it — they farmed it, for something. A scholar of the dead tableland wants to know what a fallen people wanted from a carnivorous meadow badly enough to keep it, and the answer is in the ruins, guarded now by the unchecked descendants of the same crop the ogres once kept on a leash.
+*What the ogres knew.* The ogre ruins on the plateau include terraced fields where sweetfold was plainly grown in rows, fenced and tended. The ogres were farming it for something. A scholar who studies the plateau's fallen cities wants to know what made a carnivorous meadow worth keeping, and will need someone to go in and find out. The answer is in the ruins, and the old crop now grows wild all around them.
 
-*The green that climbed.* A patch of sweetfold has been found well below the plateau, downslope, where it has no business growing, and if it is spreading off the tableland then every soft pasture in the high country becomes a question. Either its seed has found a new way down — on the wind, on an animal, on a boot — or someone has carried it, and a meadow that closes on sleepers is a quiet thing to plant in a rival's grazing land.
+*The green that climbed.* A patch of sweetfold has been found well below the plateau, where it has no business growing. If it is spreading off the tableland, no soft pasture in the high country can be trusted. Its seed may have found a new way down, on the wind, on an animal, or on a boot. Or someone carried it there on purpose, because a meadow that closes on sleepers is a quiet thing to plant in a rival's grazing land.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -57,3 +65,5 @@ RESOLUTION BEAT. None of the four banned beats. Resolution is a clean kill (burn
 FOOD-WEB (highland cluster): takes what lies down — the brennox calves and travelers that the altitude, the cold, the faintleech (creature-faintleech), or a skarrow's harrying have already worn to exhaustion; it is the plateau's patient bottom-feeder on everything the high country wears out. Cross-referenced with creature-brennox, creature-faintleech, creature-skarrow.
 
 STATBLOCK: sweetfold-dnd5e.yaml, CR4. mods/saves(con5)/skills(stealth3 expertise, perc3)/HP(76≈9d10+27)/passive(13)/Lure DC13(=8+2+3 CON)/grapple DC14(=8+2+4 STR), fire vulnerability, computed by hand; statlint --strict clean.
+
+PROSE PASS. "The ogres' descendants" in the tableland road hook became ogres who survived the fall, because xeltri-plateau.md (3888) and triuci.md both date the hill giants' destruction of the ogre cities to a few years ago. The sentence on the ogres keeping sweetfold in check is this page's own blurb and originatedIn note, moved into the body.
