@@ -29,7 +29,7 @@ The pack that took [[manual-mph6lkdy-1aurb|Bustorp]] has left the town. It is ab
 | **If it is not** | Hodrak still looks into every mouth. The camp will not agree to live here until this is settled. See the bargain |
 | **If the Table sits again** | Vekka is met at the gate as warden of the Cut. The bargain can be written down as law |
 | **If Vekka sold the deed** | Her household has lived here since Lowlight. They have aired the houses |
-| **If the players visited Rusala** | They may have copied the drawing of the Long Drift. Vendmar has been looking for it for years |
+| **If the players visited Rusala** | They may have copied the drawing of the Long Drift. Vendmar's grandfather boarded the drift up, few people remember it, and Vendmar has never known that a drawing of it exists |
 
 ### Opening
 <!-- scene id=midwinter-at-gruvhak type=location place=loc-gruvhak tag=core must-reach=false -->
