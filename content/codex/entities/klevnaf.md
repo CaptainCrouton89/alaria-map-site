@@ -26,7 +26,7 @@ Klevnaf occupies the central coastal strip of the Crimson Coast, wedged between 
 
 #### Economy
 
-War has strangled the economy. Before the split Klevnaf traded with Istora across the creek and collected a passage-toll from Tangiern; both are gone now. What is left is subsistence: fishing the coast, working the cleared lowlands, salvaging what the border skirmishes leave behind. Equipment wears out faster than it can be replaced, and young elves who should be drilling are in the fields instead, because the kingdom has to eat before it can fight.
+War has strangled the economy. Before the split Klevnaf traded with Istora across the Suftos Hills and collected a passage-toll from Tangiern; both are gone now. What is left is subsistence: fishing the coast, working the cleared lowlands, salvaging what the border skirmishes leave behind. Equipment wears out faster than it can be replaced, and young elves who should be drilling are in the fields instead, because the kingdom has to eat before it can fight.
 
 One asset would change all of this, and no one is permitted to touch it. The Whitewood's silver timber is worth more than anything else Klevnaf owns, hard and pale and prized wherever Istori craft is known. Taoinor has forbidden the axe in the sacred forest. The ruling pleases the traditionalists and infuriates the soldiers, who watch priceless trees stand untouched while their spear-points dull.
 
@@ -34,7 +34,7 @@ One asset would change all of this, and no one is permitted to touch it. The Whi
 
 The sharpest argument for the axe does not come from the soldiers. It comes from the forge-temple, and it is made on holy grounds, which is what makes it dangerous.
 
-A faction of Klevnaf's Istori worship Ystaeria, the cold that preserves, the same patron honored across the creek in Istora. Their forge-priest Elowir holds that the Whitewood is wasted by being left to stand. Ystaeria's domain is preservation, and worked silver-wood would outlast its makers by centuries; cut, shaped, and sold abroad, the timber would be preserved in use and would pay for the war that is the only thing keeping Klevnaf alive. To let the grove rot on the stump, Elowir argues, is the real sacrilege. He is not a greedy elf. He is a devout one, and he can recite the derivations as well as any traditionalist, which is precisely why Taoinor cannot simply wave him off.
+A faction of Klevnaf's Istori worship Ystaeria, the cold that preserves, the same patron honored across the hills in Istora. Their forge-priest Elowir holds that the Whitewood is wasted by being left to stand. Ystaeria's domain is preservation, and worked silver-wood would outlast its makers by centuries; cut, shaped, and sold abroad, the timber would be preserved in use and would pay for the war that is the only thing keeping Klevnaf alive. To let the grove rot on the stump, Elowir argues, is the real sacrilege. He is not a greedy elf. He is a devout one, and he can recite the derivations as well as any traditionalist, which is precisely why Taoinor cannot simply wave him off.
 
 The dispute stays civil, the way the Ystaeria schism stays civil everywhere it surfaces. Neither side calls the other faithless. They accuse each other of bad arithmetic and worse theology, in writing, and the writing accumulates while the trees keep standing. Taoinor's ban holds for now. Elowir's congregation grows a little each winter the war fails to end.
 
@@ -54,7 +54,7 @@ Foxes and snowy owls work as companions and messengers here, a practice older th
 
 #### Military
 
-Klevnaf fields perhaps eight hundred trained soldiers. That is a real force for a small kingdom and nowhere near enough to settle the war, so the realm fights the war its ground allows. Murder Creek is a natural wall, and the Whitewood offers cover for ambush without end. The weakness is supply. The fighting has dragged on long enough that stockpiles are thin and gear is failing, and every season more of the young are pulled off training to keep the kingdom fed.
+Klevnaf fields perhaps eight hundred trained soldiers. That is a real force for a small kingdom and nowhere near enough to settle the war, so the realm fights the war its ground allows. The Suftos Hills shield the border, Murder Creek is a second barrier behind them, and the Whitewood offers cover for ambush without end. The weakness is supply. The fighting has dragged on long enough that stockpiles are thin and gear is failing, and every season more of the young are pulled off training to keep the kingdom fed.
 
 ##### Mercy Falls
 
@@ -63,3 +63,6 @@ The waterfall where the Suftos Hills drop toward the coast is a monument to the 
 ##### The Listening Grove
 
 A clearing in the Whitewood where the ancestral voices are said to carry clearest. Elves come to commune with the dead, for counsel or for comfort. Since the split it has been closed to anyone not of Klevnaf, which Istora's traditionalists take as theft, because the ancestors in that grove are theirs too. It is one of the smaller wounds of the war, and one of the least likely to heal.
+
+<!-- author-notes -->
+Changed: the border with Istora is at the Suftos Hills, and Murder Creek is inside Klevnaf. The creek is only where the kingdom first split (Istor XXVI, Crimson Coast).

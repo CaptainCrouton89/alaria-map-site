@@ -49,4 +49,12 @@ Other parties may come for the forest itself. A party could investigate whether 
 <!-- author-notes -->
 - Location corrected to the map. The page used to say the forest separates the plains from "the Deadloop's eastern shores." The map draws it on a headland at the eastern edge of Echem Yiakraxes, with Donclik Sound to the north and east and the Deadloop's northern channel to the south.
 - The echomoss is the source of many of the voices, not all of them (see `creature-echomoss`).
-- Still undecided: whether the treasure is bait, who or what leaves it, what keeps the Terrogones out, and whether either mystery is connected to Nyavminthk Castle. The original adventure hook leaves the purpose of the treasure open. Local warnings do not keep everyone out (see the guide in Echomoss).
+- Local warnings do not keep everyone out (see the guide in Echomoss).
+
+Possible answers: What sets out the treasure, what keeps the Terrogones out, and is Nyavminthk Castle involved?
+
+A fae court, formed from Faesong that has pooled under the trees, as in the Mumbling Forest. Fae can take the wanting out of anyone who comes near them. The Terrogones feel it at the tree line and lose the urge to hunt. The treasure is what earlier visitors were carrying, lying where they put it down once they no longer cared about it. The court notices people who want something badly and draws them in. The castle is not involved.
+
+The power that made the Chulpe. It worked in Nyavminthk Castle and set two guards around it: the Terrogones on the plains, and the forest on the side that faces the sea. What it wrote into the Terrogones forbids them to go under the trees. The treasure stops people who come from the coast. They follow it to the middle of the forest and never reach the castle, and the forest puts every piece back after they die. The same mark is on the coins and on the castle's fused gates, so a party that compares them can prove the connection.
+
+Nobody. The treasure is what the dead were carrying. Greenwing stalkers eat the body and leave the metal, and there is more of it deeper in because that is where most people die. The pull, the shifting clearings and the lost days are hallucinations caused by whisper moths. Terrogones can hear the moths' wings, which people cannot, and the sound makes them ill. They keep away from the trees, and the groups that live nearest are the least aggressive. The castle is not involved.

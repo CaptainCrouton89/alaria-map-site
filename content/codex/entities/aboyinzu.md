@@ -92,13 +92,9 @@ this passage can be tightened to say so.
 Rokunuri: no onomastics sheet exists (docs/worldbuilding/onomastics/ has no onomastics-rokunuri.md),
 so no Rokunuri proper names are used — descriptive reference only.
 
-Anchor Trees — what they are "waiting for" is an unresolved canon thread (the dossier frames it as an
-open hook, not a settled answer). Per the open-thread / mysteries rules I did NOT invent a hard
-cosmological resolution, since that risks colliding with locked titan/Celestia canon in
-world-systems-invariants.md. Public prose is framed so the waiting reads as a known disposition plus
-an actionable lever (the druids beginning to "remember on the trees' behalf"), not a hollow
-"nobody knows." Knowable facts asserted: distributed consciousness; titan corpses bound by druids;
-Faesong + Deoric binding; pre-emotion memory. If/when canon decides the trees' purpose, tighten here.
+Anchor Trees: possible answers to what they are waiting for are in the author notes of creature-anchor-trees.
+Facts asserted here: a distributed consciousness; titan corpses bound by druids; a Faesong and Deoric
+binding; memory from before emotion.
 
 Naming flags carried from the dossier: race-elf and race-rokunuri files spell the continent
 "Aboyuinzu" (typo); correct spelling "Aboyinzu" used throughout. "the Void" is used only as the

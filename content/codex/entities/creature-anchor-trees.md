@@ -52,3 +52,19 @@ The oldest Anchor Trees often stand near Shemazari ruins. No one knows whether t
 
 <!-- author-notes -->
 The age of the trees dates their origin, not the beginning of their wait. The link to the great apes is conjecture, and the Shemazari account leaves what happened at the trees unknown.
+
+Possible answers: What are the Anchor Trees waiting for?
+
+The titans who fled. Many of them left for distant planar stacks when the Ezz Rift came, and the trees expect them back. The low note that Faesong practitioners hear is a signal to guide them. If one answered it, it would arrive in a world still full of the emotion that drove it away.
+
+The end of emotion. The titans under the trees died because they could not bear to feel, and the trees remember the world before that. If Melera were freed, she would draw her music back into herself and the current eon would end (see person-melera). The trees expect emotion to go with it. Anyone who tries to free her by playing true Faesong beside an Anchor Tree will hear the trees' own note rise to join in.
+
+The druids. The song that bound the titans into the earth was never finished, and its last verse was meant to put their memories to sleep. The druids who began it are dead or scattered. Minori Ezag may have worked out the missing verse by listening to the three trees in the northeast. Singing it would end the trees' shared consciousness.
+
+Possible answers: What does "went into the trees" mean?
+
+The Shemazari laid their dying among the roots, and the trees took in their memories as they had taken in the titans'. Some of the voices people hear when they sleep beneath the oldest trees are Shemazari. A dreamer who went back often enough could learn to read the inscriptions that no scholar has deciphered.
+
+They went in alive. A plague was killing them, and the survivors cut chambers into the trunks near their cities and let the wood close behind them. The sap has preserved some of them, asleep. Nobody today knows that a trunk was ever hollowed out. Cutting into the right one would wake whoever is inside, and it could also let the plague out.
+
+They gave the trees their true names. A spirit in Celestia lasts only while a living mind remembers its true name, and the trees are a living mind that would outlast any descendants. The Shemazari recited every name to them before their cities failed. The whole people is still in Celestia, where a party could find them and ask what happened. If the trees died, the Shemazari would end with them.

@@ -24,11 +24,11 @@ Mpehi covers a cluster of islets joined by bridges of gold-veined stone. Its bui
 
 The streets are narrow and winding because they were laid out centuries ago to confuse invaders. The old fortifications now hold pleasure houses and gambling dens, where customers watch the crowds below through the arrow slits. The harbor is smaller than Kokotintin's and heavily defended. Its watchtowers are always manned, and chain booms can seal it in minutes.
 
-Bathemiel sleeps in caverns that are older than any human settlement here. People in the city notice the dragon as warmth rising through the stones and a faint vibration late at night. Now and then a tremor rattles the gold-plated fixtures. The Gattorini palazzo, called the Golden Seat, stands directly above the main cavern.
+Bathemiel sleeps in caverns that are older than any human settlement here. People in the city notice the dragon as warmth rising through the stones and a faint vibration late at night. Now and then a tremor rattles the gold-plated fixtures. The Gattorini palazzo, called the Golden Seat, stands directly above the main cavern. One way down is under the palace, and another opens about thirty miles to the north on the same island. The family keeps both sealed.
 
 ### The Gattorini family
 
-The Gattorini are the oldest of the four ruling families of the Free Isles, and the strangest. They believe gold purifies and protects whatever it covers, and that it makes a thing holy. A newborn has gold leaf pressed to the forehead. At coming-of-age, golden jewelry is bonded to the flesh, and before burial a golden death mask is sealed over the face. The family crypt may hold centuries' worth of gilded bodies.
+The Gattorini have ruled longer than any of the other three great families of the Free Isles, and they are the strangest of the four. Only the Torvachi of Yibiye come from an older bloodline. The Gattorini believe gold purifies and protects whatever it covers, and that it makes a thing holy. A newborn has gold leaf pressed to the forehead. At coming-of-age, golden jewelry is bonded to the flesh, and before burial a golden death mask is sealed over the face. The family crypt may hold centuries' worth of gilded bodies.
 
 Outsiders take the gilding for vanity, but the family does it out of fear. Every patrón who has used Bathemiel's gift has come to feel gold creeping through their own body, with the blood thickening toward metal and the heart slowly setting. The Gattorini gild themselves in the hope that gold they have chosen to wear will not take them by force. The rites have never stopped the fear. Most patróns spend their last years certain that the change has reached them, and several have died clawing at their skin.
 
@@ -65,6 +65,9 @@ She has told no one in her family about the dreams or the demand, and she is hid
 - The bargain's terms used to be "forgotten" here. creature-bathemiel and the Chained Caverns page (3763) both say they are sealed in a vault no later patrón has opened. The family papers are separate from the vault and can be read.
 - Don Vittore is still chained below; creature-bathemiel holds the full account, and the reason given here for his failure comes from it. Keep the two pages consistent.
 - That Bathemiel chained itself as penance, and that the Gattorini pay for the gift by tending the caverns and chains, come from creature-bathemiel. The emergency council outside the Blood Pact comes from free-isles.
-- Open: creature-bathemiel says the gift works on "matter that has never lived", but the ship's wheel and the portrait here would be wood and canvas.
+- The gift works on anything that is not alive when touched, so a wooden wheel and a painted canvas both turn to gold (creature-bathemiel).
+- Changed: the Gattorini have ruled longest, and the Torvachi are the older bloodline. The page called the Gattorini the oldest family.
 
 - The original treats the contents of the family crypt as a report. The possible value of a champion's choice is an inference, not a guarantee from the Donna.
+
+- Added: the painted Bathemiel mark, 33 miles north of the city, is a second entrance to the caverns.

@@ -29,7 +29,7 @@ Two rivers carry the country down to the sea. The Rabbit River runs through the 
 
 The Tangier give their dead to the open ocean, and to nothing else. A body must never go into the ground, and above all it must never go into still inland water. On this the whole country agrees, jarl and forester and fisher alike, with a unanimity the Tangier manage on almost nothing else.
 
-The reasoning sits a day's sail to the east, where the elven rivers run wrong. The Tangier point to Murder Creek, the River of Wights, and the Pools of Tragedy, water that holds the violently dead and gives them back, and they draw a straight line from it. A body left in still water leaves something of itself behind, they say, and what it leaves rises. The Void does not hold. Its tide runs outward past the edge of the world, and a body carried far enough out on the ebb is taken apart and cannot come back to trouble the living. So the dead go out on the falling tide, never the rising one.
+The reasoning comes from the inland waters that run wrong. The Tangier point to Murder Creek, over the elven border to the east, and to the River of Wights and the Pools of Tragedy in the northwest. All three hold the violently dead and give them back, and the Tangier draw a straight line from that. A body left in still water leaves something of itself behind, they say, and what it leaves rises. The Void does not hold. Its tide runs outward past the edge of the world, and a body carried far enough out on the ebb is taken apart and cannot come back to trouble the living. So the dead go out on the falling tide, never the rising one.
 
 The funeral fleet is a civic office, not a private grief. Every coastal town keeps death-boats used for no other purpose, and an inland death sets off a quiet race: the body must reach the coast and catch the next ebb before it turns. On the appointed tide it is rowed out past the last headland and given to deep water, where the current pulls it outward rather than back. A body that has turned will not be carried. The fleet will not foul the road out with rot, and the family that brings one is sent home to do the thing no Tangier wants to do, which is dig.
 
@@ -92,3 +92,5 @@ magic element.
 
 EDGES: added polity/ruledBy → person-halvard (authored on this region, reverse computes onto Halvard).
 Kept within → 2368 (Crimson Coast) and culture/inhabitedBy → race-human.
+
+Changed: only Murder Creek is to the east. The River of Wights and the Pools of Tragedy are in the northwest.

@@ -33,3 +33,9 @@ Urzula, the only significant settlement in the Elder Wilds outside L'Coth D'hari
 
 <!-- author-notes -->
 The map and the river entry give Snaptooth River for the eastward course through Bygos Shemazari. The older text called it Saploeth. The full account of the climbers, the harvest and the titan ruins is in Urzula.
+
+Possible answers: Who built the arches at the Archfalls, and what were they for?
+
+Titans built them to keep the river out of their city, whose ruins are under Urzula to the north. The arches divided the water and carried it around the city. As they collapse, more of it reaches the chambers under Urzula, which is why the depths flood and why creatures are washed up out of them. Rebuilding two or three of the arches would drain the lower chambers and open them to whoever got there first (see nation-urzula).
+
+The druids built them when they buried the titans. The arches stood along the road by which the bodies were brought, and each one holds a line of the binding song. A Faesong practitioner who passes under them in order hears the song, with a gap for every arch that has fallen. The Climbers' Guild of Urzula knows where the fallen stones lie, and a practitioner who found them could recover the missing lines.

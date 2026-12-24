@@ -2,8 +2,8 @@
 id: "1617"
 name: "Luendrokrül"
 entityType: wilderness
-blurb: "A four-hundred-mile expanse of dense forest stretching across Central Aboyinzu, bounded by the Cowardly Mountains to the northwest and thinning into savanna grasslands to the…"
-coordinates: [266, 443]
+blurb: "A two-hundred-mile expanse of dense forest stretching across Central Aboyinzu, bounded by the Cowardly Mountains to the northwest and thinning into savanna grasslands to the…"
+coordinates: [262, 452.5]
 zoomLevel: 3
 tags: ["forest", "geography"]
 sources: ["all_sections_formatted/Aboyinzu.md#L1896"]
@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Luendrokrül as abandoned ancient forest is distinct from M'Svyla (inhabited) and other forests. The Safeway Passage, Old Terrenians, and mysterious Listeners create specific adventuring hooks. Cowardly Mountains sub-section is well-developed. Body is primarily in parent entity (Central Aboyinzu) but matches here."
 ---
-A four-hundred-mile expanse of dense forest stretching across Central Aboyinzu, bounded by the Cowardly Mountains to the northwest and thinning into savanna grasslands to the south and east. Unlike its northern neighbor M'Svyla, which is cultivated, inhabited, and deliberately shaped by the Ix'Lorett, Luendrokrül is abandoned. Something lived here once. The forest swallowed it.
+A two-hundred-mile expanse of dense forest stretching across Central Aboyinzu, bounded by the Cowardly Mountains to the northwest and thinning into savanna grasslands to the south and east. Unlike its northern neighbor M'Svyla, which is cultivated, inhabited, and deliberately shaped by the Ix'Lorett, Luendrokrül is abandoned. Something lived here once. The forest swallowed it.
 
 #### Character
 
@@ -35,13 +35,13 @@ The deepest ruins, near Byvarnül Lake, are the oldest and strangest. The archit
 
 #### The Rivers
 
-Three rivers define Luendrokrül's hydrology:
+Two rivers drain Luendrokrül, and a third rises in the mountains beside it:
 
-**Minas River** flows along the western edge, marking an approximate boundary between the forest and the foothills of the Cowardly Mountains. Its water runs unusually clear; locals say nothing lives in it, though no one can explain why.
+**Minas River** rises at the Safeway Passage and flows west out of the Cowardly Mountains, away from the forest. Its water runs unusually clear; locals say nothing lives in it, though no one can explain why.
 
-**Moshavril River** cuts through the forest's northern reaches before joining tributaries that eventually feed into M'Svyla's watershed. The healthiest section of forest, if Luendrokrül can be called healthy anywhere.
+**Moshavril River** cuts through the forest's northern reaches, then turns south and joins the Eagerli. The healthiest section of forest, if Luendrokrül can be called healthy anywhere.
 
-**Egetli River** drains the eastern forest, flowing south toward the grasslands. Settlements along the Egetli's southern reaches are the closest thing to civilization that borders Luendrokrül directly, and even they keep their distance from the treeline.
+**Eagerli River** runs east from Byvarnül Lake, drains the eastern forest and empties into the Deadloop. Settlements along its lower reaches are the closest thing to civilization that borders Luendrokrül directly, and even they keep their distance from the treeline.
 
 #### Why the Passage Exists
 
@@ -54,3 +54,8 @@ The Ix'Lorett of M'Svyla, when asked about their southern neighbor, simply say t
 #### Byvarnül Lake
 
 The forest's heart, if it has one. A broad, still lake in the southeastern reaches, surrounded by the oldest and strangest ruins. See the dedicated entry for details.
+
+<!-- author-notes -->
+Changed: the forest's size and its rivers follow the painted map. The page gave four hundred miles, put the Minas along the forest's western edge, sent the Moshavril north to M'Svyla, and called the Eagerli the Egetli.
+
+Changed: the pin is on the painted name. It was on M'Svyla's pin, about 80 miles to the north.

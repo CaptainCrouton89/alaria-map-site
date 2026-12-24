@@ -24,8 +24,11 @@ The Tytheri are Kajiit-born orcs like every other line, but the trait that sets 
 
 Within their society, Tythmasters—orcs fed the richest concentrations of this magical blood—grow to enormous size, reaching 10 feet in height as they become the leaders of their people. But the ichor exacts a price: long-term consumption deadens emotion until violence is the only thing that makes them feel alive.
 
-These orcs are constantly at war with neighboring Kadroka, whose dragon-king they have trapped through means they do not fully understand. Their entire culture revolves around blood, combat, and the pursuit of ever-greater physical power—a pursuit that has become an addiction with no cure.
+These orcs are constantly at war with neighboring Kadroka. They boast that they trapped its ruler, the dragon Melekas, but they had no part in it. About eight hundred years ago the dragon landed on the Agony Stones for a closer look, and its body has been turning to stone ever since. Their entire culture revolves around blood, combat, and the pursuit of ever-greater physical power—a pursuit that has become an addiction with no cure.
 
 #### Aspects
 - Hunter who smells blood on the wind
 - Devoted to the crimson path
+
+<!-- author-notes -->
+Changed: the Agony Stones crippled Melekas, as in Central Aboyinzu and Agony Stones. The Tytheri only take the credit.

@@ -22,7 +22,7 @@ The Crimson Coast is named for centuries of bloodshed. It lies south of the Drag
 
 ### Geography
 
-The Dragon's Spine closes off the north. Its southern slopes drop into the Hag Hills and feed the region's rivers, and few people cross it, so the larger powers of the continent have never stepped in to stop the fighting. To the east the land runs into the Dragon's Spine Coast, with Thraken Lake on the boundary. The south is all shoreline on the Void, the purple-dark ocean that borders the whole of southern Aboyinzu. That shoreline curves around the western end of Tangiern, past the Pools of Tragedy.
+The Dragon's Spine closes off the north. Its southern slopes feed the region's rivers, and the Hag Hills lie beyond it to the northeast. Few people cross the range, so the larger powers of the continent have never stepped in to stop the fighting. To the east the land runs into the Dragon's Spine Coast, with Thraken Lake on the boundary. The south is all shoreline on the Void, the purple-dark ocean that borders the whole of southern Aboyinzu. That shoreline curves around the western end of Tangiern, past the Pools of Tragedy.
 
 Conifer forest covers most of the country, broken by river valleys and coastal hills. In the west, the Fragenstor Mielthøn fills most of Tangiern with dark pine and spruce. The older Hilda's Forest stands in the northwestern corner, near the Hulry Hills. The Suftos Hills run north to south through the middle of the region. Both elven kingdoms claim the hills and fight over them. The Winter Elves once ruled the entire coast, and each of their two kingdoms still holds a sacred forest: Whitewood in Klevnaf and Winterwood in Istora.
 
@@ -100,8 +100,18 @@ Facts changed in the prose pass, each to match another page:
 - Thraken Lake: "technically in the Dragon's Spine Coast region" became "on the boundary," following thraken-lake.md, which is within Istora.
 - Hildaneir: the line in the Hilda's Forest section saying its nature "remains debated" was cut, because this page and hildaneir.md both say it is a binding.
 
-Open: what has become active in the Dragon's Spine is not settled anywhere. Kanzekill has ruled and raged in the western mountains for four centuries (dragon-s-spine-coast.md), so the page now says only that the Crimson Coast has had no trouble from the mountains.
+Kanzekill has ruled and raged in the western mountains for four centuries (dragon-s-spine-coast.md), so the page says only that the Crimson Coast has had no trouble from the mountains.
 
 Istor XXVI's killer stays open in public prose. The answer is in the author notes of person-istor-xxvi.md.
 
 The historical split along Murder Creek is kept as in Istor XXVI. The present border on the painted map runs east of both the creek and the Suftos Hills label. Avuul is occupied again (Avuul, village). Murder Creek distinguishes the ancient haunting from its current spread, and Hildaneir names Hilda as the keeper in public.
+
+Changed: the Hag Hills are to the northeast, on the far side of the range, as painted. The page put them on the southern slopes.
+
+Possible answers: What is stirring in the Dragon's Spine?
+
+Kanzekill is searching farther from her lair than she ever has, because the vessel that holds her true name has left Mountainveil. A Vaelish deserter carried it out and is traveling with the refugees, most of whom do not know. Outside the fortress nothing hides it from her, so she is following it. She will turn south when the vessel does, and whoever holds it may be able to command her (see creature-kanzekill).
+
+The Nydor of Emblydium have opened a new door on the southern slopes. The refugees come from frontier villages that the slave raiders emptied. They heard digging under their houses before people began to disappear, and they never saw who came. When the raiders come farther south, people will vanish from villages on both sides of the elven border, and each kingdom will blame the other.
+
+Frostwalkers from the Pale Peaks are moving west along the range. Azanfrain watches the Shrapnel Strait, and the groups that went around it met nobody. They put out every fire they find and freeze the houses from the inside, so the refugees describe cold and darkness and cannot name an enemy. Frostwalkers go toward heat. Once the mountain villages are dead, the nearest large fires will be the towns of Istora.

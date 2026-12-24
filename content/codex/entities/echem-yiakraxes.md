@@ -2,7 +2,7 @@
 id: "1549"
 name: "Echem Yiakraxes"
 entityType: wilderness
-blurb: "A vast killing ground in northwestern Central Aboyinzu, Echem Yiakraxes is Terrogone territory—and everyone knows it."
+blurb: "A vast killing ground in northern Central Aboyinzu, Echem Yiakraxes is Terrogone territory—and everyone knows it."
 coordinates: [292, 440]
 zoomLevel: 3
 tags: ["savannah", "plains", "geography", "terrogone", "dangerous"]
@@ -12,7 +12,7 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-chulpe-terrogones" }
   - { rel: culture, kind: inhabitedBy, target: "race-chulpe-skree" }
 ---
-A vast killing ground in northwestern Central Aboyinzu, Echem Yiakraxes is Terrogone territory, and everyone knows it. The name translates roughly from Old Aboyinzan as "the Empty Throne," though whether this refers to some forgotten kingdom or the Terrogones' unchallenged dominion is lost to history. Caravans route around it. Armies avoid it. The few explorers who've returned describe endless tan grass under a bleached sky, the silence broken only by wind and the distant crack of bones.
+A vast killing ground in northern Central Aboyinzu, Echem Yiakraxes is Terrogone territory, and everyone knows it. The name translates roughly from Old Aboyinzan as "the Empty Throne," though whether this refers to some forgotten kingdom or the Terrogones' unchallenged dominion is lost to history. Caravans route around it. Armies avoid it. The few explorers who've returned describe endless tan grass under a bleached sky, the silence broken only by wind and the distant crack of bones.
 
 #### The Claimed Land
 
@@ -56,3 +56,6 @@ Echem Yiakraxes offers:
 - **Ancient secrets** the Terrogones are protecting, which means someone powerful wants them protected
 - **Survival challenges** that test resource management, stealth, and the wisdom to know when to turn back
 - **The question** that drives the foolhardy: what could possibly be worth guarding this hard?
+
+<!-- author-notes -->
+Changed: the region is in the north of Central Aboyinzu, as painted. The page said northwest.

@@ -36,7 +36,7 @@ The Torvachi maintain the Gates through rituals handed down within the family. T
 
 ### The Torvachi family
 
-The Torvachi are the oldest bloodline in the Free Isles, and they remind people of it often. Their family records go back further than anyone else's and list every alliance, betrayal, debt, and offense in detail. The grandchildren of someone who crossed a Torvachi may still be paying for it.
+The Torvachi are the oldest bloodline in the Free Isles, and they remind people of it often. The Gattorini of Mpehi have ruled for longer, but they cannot trace their family back as far. The Torvachi family records go back further than anyone else's and list every alliance, betrayal, debt, and offense in detail. The grandchildren of someone who crossed a Torvachi may still be paying for it.
 
 Don Aurelio Torvachi is the current patrón, the family's ruling head. He is a thin, precise man who speaks softly and forgets nothing. He keeps a file on every significant person in the Free Isles, covering their secrets, their weaknesses, and their families. He rarely uses what he knows directly. He lets interest build on a debt and calls it in when it will give him the most influence.
 
@@ -64,3 +64,13 @@ The city also profits from ships passing through the Bay of Merchants. Many of t
 
 <!-- author-notes -->
 The Gates are statues, as described in the harbor section. The original says Don Aurelio rarely uses his information directly and lets interest accumulate on debts.
+
+Changed: the Torvachi are the oldest bloodline, and the Gattorini of Mpehi have ruled longest.
+
+Possible answers: Who made the Gates, what is bound in them, and who laid the foundations?
+
+Titans did both. The foundation blocks are carved in Deoric, worn almost past reading, and the Torvachi have never let anyone who knows Deoric see them. Nothing with a mind is bound in the statues. Each has a titan bone inside it, inscribed with one command, which is to guard the harbor. The inscription does not wear out, but every awakening spends life. The channels in the blocks carry the willing blood to the bones, and each gift stores enough life for the next awakening. What breaks the minds of attacking crews is the command, spoken aloud in Deoric.
+
+An older people laid the foundations and bound two demons to guard their harbor. They were gone before the first humans landed. The binding circle is drawn in titan-blood along the channels, which run through the foundations and all the way around the harbor. The statues have the demons' own proportions. The binding has to be paid for with life, and the willing blood does that. If a generation passes without it, the part of the inscription that gives the demons their orders fails first. They would still be in the harbor, and they would no longer have to obey anyone (see magic-demon-binding).
+
+Giants did both, when the Free Isles were a stopping place for giants working the southern coasts (see race-human-qordik). The carvings on the blocks are lineages, and a Güli elder would recognize the form. The channels carried water to the cisterns the city still uses. Each statue holds the spirit of a giant who agreed to guard the harbor. It was caught at the moment of death, and the willing blood is what holds it. If the rite stopped, the spirits would be free and the statues would never wake again.

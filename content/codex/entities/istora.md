@@ -21,7 +21,7 @@ Istora is the eastern half of the Winter Elf kingdom that broke in two when Isto
 
 #### Geography
 
-Istora holds the eastern Crimson Coast. The contested Suftos Hills wall it off from Klevnaf to the west, Thraken Lake marks where its highlands give out toward the Dragon's Spine Coast in the east, and the Void closes it to the south. Almost everything that matters here sits on water. Settlements line the Sova Chyda, the sacred Winterwood straddles its middle reaches, and the southern uplands climb into the Hag Hills along the Dragon's Spine border. There is little flat ground and less of it is safe, so the river does the work of a road and a wall both.
+Istora holds the eastern Crimson Coast. The contested Suftos Hills wall it off from Klevnaf to the west, Thraken Lake marks where its highlands give out toward the Dragon's Spine Coast in the east, and the Void closes it to the south. Almost everything that matters here sits on water. Settlements line the Sova Chyda, the sacred Winterwood straddles its middle reaches, and the northern uplands climb to the Dragon's Spine, which separates Istora from the Hag Hills. There is little flat ground and less of it is safe, so the river does the work of a road and a wall both.
 
 #### Economy
 
@@ -33,7 +33,7 @@ The export that keeps the treasury solvent, and divides the realm, is Winterwood
 
 Lamenrae is young for an elf, perhaps two centuries, sharp and angry in roughly equal measure. Her father was killed, her father's uncle Taoinor seized the western half of the kingdom in the aftermath, and tradition expects her to be grateful for the half she kept. She is not.
 
-Her court divides over what the war is for. One side treats the succession crisis as a chance to remake an elven society they had long found stifling, and backs the queen's reforms as proof that the old rules can be broken without the sky coming down. The hawks want one thing only, Taoinor beaten and the kingdom made whole, and tolerate the reforms as a way to pay for it. A quieter set believe the war cannot be won at all, and are uneasy about saying so. Lamenrae speaks the language of the reformers and spends her nights on the work of the hawks. Her advisors worry that a queen this fixed on her uncle is not governing so much as waiting.
+Her court divides over what the war is for. One side treats the succession crisis as a chance to remake an elven society they had long found stifling, and backs the queen's reforms as proof that the old rules can be broken without the sky coming down. The hawks want one thing only, Taoinor beaten and the kingdom made whole, and tolerate the reforms as a way to pay for it. A quieter set believe the war cannot be won at all, and are uneasy about saying so. Lamenrae speaks the language of the reformers and spends her nights on the work of the hawks. Her advisors worry that a queen this fixed on her great-uncle is not governing so much as waiting.
 
 She believes, and says, that Taoinor murdered her father. The case against him was assembled by her senior counselor Amrela: servants who put him near the king's chambers that night, a cupbearer who swears the wine smelled wrong. None of it would convict him, and his people call the witnesses bought. Lamenrae has stopped trying to prove anything. She wants Taoinor dead, and proof has become beside the point.
 
@@ -97,3 +97,5 @@ Bejakørn correction: the prior draft put an "Bejakørn training grounds" inside
 Edges authored on this file: ruledBy person-lamenrae (reverse surfaces her rulership; she authors none).
 inhabitedBy race-elf-istori and within 2368 kept. Amrela named in prose only (memberOf 2420 already on her
 entity); no kinship edge kind exists for the Lamenrae/Taoinor/Istor relations, kept in prose.
+
+Changed: the Hag Hills are to the north, as painted. The page put them in the southern uplands. Taoinor is Lamenrae's great-uncle.

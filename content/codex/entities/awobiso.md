@@ -59,7 +59,7 @@ The tariffs bring in a steady income, but the Marrovini make more from what they
 
 - Every ship entering the Free Isles from the west stops here first. Cooperating with the inspection makes it go faster.
 - Hiding cargo from the Marrovini is possible, but it is expensive.
-- The Hills of the Damned are visible from the city's highest terraces, southwest across the water. Do not go near them or ask about them, and avoid admitting that you know they exist. The Marrovini give no stricter order than this one.
+- The Hills of the Damned are visible from the city's highest terraces, south across the water. Do not go near them or ask about them, and avoid admitting that you know they exist. The Marrovini give no stricter order than this one.
 - Commissioning a ship takes time. The craftsmen do not rush, and the Marrovini do not pressure them.
 - Visitors who treat the Pit of Vengeance as entertainment sometimes end up fighting in it.
 
@@ -81,3 +81,5 @@ Caterina Marrovini and Don Jacopo are MENTIONS carried here only — do not auth
 Prose pass: the page used to say in places that every ship entering the Free Isles stops at Awobiso. It now says every ship entering from the west, which matches the western-approach section here and free-isles.md. The position of the Hills of the Damned (southwest, visible from the highest terraces) and the strictness of the family's order about them come from the-hills-of-the-damned.md.
 
 The original succession dispute calls for unanimity as well as a full council. The lack of an heir means no one has been ratified, as in Free Isles. The suspicion about Caterina rests on the timing of the attempts and her interest in bypassing the council.
+
+Changed: the Hills of the Damned are due south of the city on the map. The page said southwest.
