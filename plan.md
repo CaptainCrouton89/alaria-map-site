@@ -1,0 +1,25 @@
+# Plan for al-g-hesh
+- grim-nautili (45): Drachma traders look among the wrecks for the names of missing ships
+- devil-s-strait (50): lets ships pass under the Cliffs of Shondromos and stay clear of the Foggy Isles; 770 miles north of the other one
+- fya-haa (45): a dragon, painted sea-green among far southwestern islands; its back looks like one more islet
+- mumbling-isles (painted Murmuring Isles) (45): the tide between the islands makes a low sound; ships from the silent Whisper Isles listen for it
+- bones-keep (50): watchtower of white coral, given up because no noble would cross water to command it
+- bay-of-wizards (60): steam off the hot black cliffs gave the name; two sea lanes
+- hali-kaburi (120): two streams meet at El Djele; turns west a few miles short of Liar's Bay and crosses all of Kabir
+- smugglers-sound (40): inlets too shallow for merchant ships, so fishing boats use them
+- thieve-s-channel (painted Thieves' Channel) (45): loose shell bottom, anchors drag
+- hali-dasu (120): what goes down and up it; boats stop at Al Harajah
+- hali-inab (40): seasonal river, bed used as a cart road when dry
+- kana-jakel-mountains (110): border with Kura on the crest; four rivers; crossing from Al Harajah
+- lake-oko (45): in Gissemari, drains to Kura
+- malodrab (100): Kura's river to Sal'emri Bay; date palms; bridge at Al Muqlib
+- ixzus-t-heyem (35): tombs above ground on platforms because the stream floods
+- muur (40): stone steps where the dead were washed
+- pnoi (40): landing place for coffins, ramp without steps
+- nizzir-al-dakas (45): ossuary shelves arranged by family
+- xurexes (45): quarry town, stone coffin lids cut with a blank for the name
+- rastabuuli-castle (45): guarded the tombs; water-merchants camp in it
+- suureiin (45): painted as a dragon; it eats Barrowtusks
+- zorin (45): keepers dig clay for sealing wells
+- tombs-of-al-g-hesh (90): the first tombs, on an island; keepers burn hushblooms every year
+- liar-s-bay (50): two inlets look like river mouths and have no river
