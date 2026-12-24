@@ -56,18 +56,6 @@ Located at the northeastern tip of Luquihn Desert, where the desert meets the co
 
 The eastern edge of the Sandreach and Siquestrya regions meets the sea along several distinct coastal zones:
 
-### Political Climate
-
-TODO
-
-### What Makes It Interesting
-
-TODO
-
-### What Will Go Wrong
-
-TODO
-
 #### Forever Beach
 
 Sand makes perfect hourglass sand. Magical sand with all sorts of time-related properties. The beach causes you to age much faster though, and non-living things age even faster.

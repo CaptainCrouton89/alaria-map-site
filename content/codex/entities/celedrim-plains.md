@@ -44,16 +44,6 @@ Two significant forests cling to the southern margins of the plains, where they 
 
 Ikriel move across the Celedrim Plains in numbers no survey has accurately assessed. The frost pixies — which build nothing, hold no territory, and eat flesh — thrive on the frozen steppe precisely because nothing else does. They are scattered across the full expanse, singly and in small groups, and travelers crossing the plains without heat and without guards have a consistent habit of disappearing.
 
-TODO
-
-### What Makes It Interesting
-
-TODO
-
-### What Will Go Wrong
-
-TODO
-
 <!-- author-notes -->
 - The forest is spelled Plutachranes, as on the map. The page used to have Plutochranes.
 - The ocean is spelled Azuros, as on the map. The page used to have Azeros.
