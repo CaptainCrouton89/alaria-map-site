@@ -163,7 +163,7 @@ The players have time for three talks before the bell, or for one speech to the 
 | [[person-livio|Livio]] | Take out his wax to listen to the players | Somebody he trusts promises that nobody will command him |
 | [[person-tally|Tally]] | Move to the smaller side, because "it lengthens the count" | A player gives it a number it does not have, such as Red's seven blows in Yibiye |
 | [[person-sorelin|Sorelin]] | Change sides and bring one neutral fighter with her | The players' claimant promises the debtors something in writing |
-| [[person-marzio|Marzio]] | Take the face of anyone the players name, for one exchange | He is asked in front of the others, by his own name and without a mask |
+| [[person-marzio|Marzio]] | Take the face of anyone the players name, if he has seen that person, for one exchange | He is asked in front of the others, by his own name and without a mask |
 | [[person-nerina|Nerina]] | Tell the players which two fighters are likely to change sides | She is given her brother Ciro's receipts |
 
 If the players promise something for a claimant who has not agreed to it, Nerina knows, and says so.
@@ -243,7 +243,7 @@ An order binds Livio if he understands it and knows that it is meant for him. Wa
 
 There is no warning left to give today. If a player commands him, every fighter sees it. Livio and the fighters on his side become enemies. All the others are neutral for good, including friends, and nobody can be won over for the rest of the bout. If one of Emilio's people commands him, any Valdrossi fighter except Red will leave if asked. An order that only undoes somebody else's order does not count as commanding him.
 
-Ordering him to kill someone kills Livio. If a player comes close to saying it, tell them so before he moves.
+If somebody orders Livio to kill, he has to try, and he dies the moment he has killed. If a player comes close to saying it, tell them so before he moves.
 
 ### Stopping Red
 

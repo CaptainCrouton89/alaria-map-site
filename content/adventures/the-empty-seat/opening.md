@@ -133,7 +133,7 @@ The same eight fighters keep coming back as opponents, partners and friends. Wha
 | [[person-livio|Livio]] | 31, a Craven. Must obey any order, so he fights with wax in his ears | To be free of orders | They never give him one | Valdrossi |
 | [[person-tally|Tally]] | An Ayblek with four arms. Counts every blow struck in the arenas and feels nothing for anyone | To see its count finished | They give it an accurate number for a bout it missed | Gattorini |
 | [[person-sorelin|Sorelin]] | Eloweir, from a city that votes. Organizes the debtors in secret | A vote among the fighters, and a strike | They keep her secret in evening 4 | Gattorini |
-| [[person-marzio|Marzio]] | 38, a Shaper, the star of Yibiye's theater. Can take on anyone's face | To be applauded as himself | They praise him when he has no mask on, or save him in evening 6 | Corrado, then the Valdrossi |
+| [[person-marzio|Marzio]] | 38, a Shaper, the star of Yibiye's theater. Can take on the face of anyone he has seen | To be applauded as himself | They praise him when he has no mask on, or save him in evening 6 | Corrado, then the Valdrossi |
 | [[person-nerina|Nerina]] | 34, a Nyolci who fights with a net and sells news to Don Aurelio | To free her brother Ciro from his debt | They find Ciro's receipts | Caterina |
 
 ## How a bout works

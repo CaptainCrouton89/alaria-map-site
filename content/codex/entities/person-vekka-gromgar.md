@@ -19,4 +19,4 @@ Vekka means to go home. Most of the camp takes this for grief, but she talks abo
 <!-- author-notes -->
 Provisional: her given name and age (34), and that she was off shift on the day of the strike. "Grømgar" is the only name the strike page gives the warden. The campaign treats it as his household name.
 
-SECRET, campaign only: she holds the deed to the Dnyrrak Cut and the iron pin that releases its drop-stones. The deed carries the Cut's seat at the Wardens' Table, because she has worked in the shaft. She tells anyone who asks that her father's papers were left in Lohva. Her father's body is one of the silvertongues in the pack that takes Bustorp, and it still wears his warden's chain.
+SECRET, campaign only: she holds the deed to the Dnyrrak Cut and the iron pin that releases its drop-stones. Because she holds it and has worked in the shaft, the people of the northern field can elect her to the Wardens' Table. She tells anyone who asks that her father's papers were left in Lohva. Her father's body is one of the silvertongues in the pack that takes Bustorp, and it still wears his warden's chain.

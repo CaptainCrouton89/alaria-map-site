@@ -27,7 +27,7 @@ The truth, for you only:
 
 ## Who wants what
 
-- **[[person-marzio|Marzio]],** 38, directs the play. He is a Shaper and can take any face, but his eyes always stay silver. He wants a good play. He also wants to be applauded as himself once, and he would never say so.
+- **[[person-marzio|Marzio]],** 38, directs the play. He is a Shaper and can take the face of anyone he has seen, but his eyes always stay silver. He wants a good play. He also wants to be applauded as himself once, and he would never say so.
 - **[[person-caterina-marrovini|Caterina Marrovini]],** 29, wants to be allowed to claim the seat openly. She thinks that settling it with a play is absurd, and she has learned all the lines.
 - **[[person-corrado-marrovini|Corrado Marrovini]],** 60, wants the council rule kept. He does not want to win by a trick.
 - **[[person-tommasa-lanti|Tommasa Lanti]],** 55, boss of the launching yard in Awobiso, came with Caterina and is hauling ropes backstage. She wants Caterina to win and will pay for it.
@@ -42,7 +42,7 @@ The truth, for you only:
 <!-- lead to=the-bank-of-memories type=clue via="the bank's clerk on the quay says that any debtor may see their own file" -->
 
 ```read-aloud
-Two stone figures stand in the sea on either side of the harbor mouth, each as tall as a tower. Their faces are worn smooth. The crew stop talking while the ship passes between them. Behind the harbor the city is gray and narrow, with iron on every window. Somebody has pasted a painted sheet to the first wall on the quay, and it is still wet. It shows a woman, a door and a knife.
+Two stone figures stand in the sea on either side of the harbor mouth, each as tall as a tower. Their faces are worn smooth. The crew stop talking while the ship passes between them. Behind the harbor, red and yellow awnings hang over narrow streets. The walls are gray stone, with iron on every window. Somebody has pasted a painted sheet to the first wall on the quay, and it is still wet. It shows a woman, a door and a knife.
 ```
 
 A boy from the theater reads the sheet to them if they ask:
@@ -220,7 +220,7 @@ Let the players hear the applause before you tell them the result. The cheap sea
 - Mirella snaps a fan shut on somebody's sword and curtsies.
 - Lazzaro dies for a very long time. He gets up to correct his position and dies again.
 - Nerina's net comes down over the best fighter, and she ties it shut while she looks the other way.
-- Marzio, on the far side of a crowd, has the face of a player's mother. The musicians stop. If you do not know what she looks like, ask the player.
+- Marzio, on the far side of a crowd, has the face of the player who is looking at him. The musicians stop.
 
 **Things that go wrong,** one in each act, for either side to use:
 

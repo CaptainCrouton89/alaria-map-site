@@ -111,7 +111,7 @@ If the players prove this, Strugmar owes Adnar the price of the cargo, even if t
 Vekka has the deed to the Dnyrrak Cut, the mine where the plague began, and the iron pin that drops its stone doors. She has told nobody.
 
 - The whole northern field gets its air through the Cut. Strugmar has been buying the north for two years, and what it owns is worth little without this one paper.
-- The deed gives her a seat at the Wardens' Table, Ubrik's government. The Table can make law only when a northern and a southern warden sit together. No northern warden has sat for years. If Vekka and [[person-vendmar|Vendmar]] sit down together, Ubrik has a government again.
+- The deed lets her stand for a northern seat at the Wardens' Table, Ubrik's elected government. The Table can make law only when a northern and a southern warden sit together. No northern warden has sat for years. If the northerners elect Vekka, and she and [[person-vendmar|Vendmar]] sit down together, Ubrik has a government again.
 
 ### Taluskylä
 

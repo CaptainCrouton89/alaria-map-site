@@ -17,4 +17,4 @@ He has four children and no wish to see them spend a winter in a tent. Nobody is
 <!-- author-notes -->
 Provisional: the name and age, the second-hand forge, the trade with Bestacian farmers.
 
-SECRET, campaign only: he still has the deed to his family's gallery at Bjerno, and he has promised to sell it to Zadrik Gradmar, Strugmar's agent at Hovi. He took a small payment in advance, and his children have new boots. A gallery carries no seat at the Wardens' Table. He is not a traitor. He thinks the others are being sentimental and that somebody has to be practical.
+SECRET, campaign only: he still has the deed to his family's gallery at Bjerno, and he has promised to sell it to Zadrik Gradmar, Strugmar's agent at Hovi. He took a small payment in advance, and his children have new boots. The deed to a gallery does not let its owner stand for the Wardens' Table. He is not a traitor. He thinks the others are being sentimental and that somebody has to be practical.

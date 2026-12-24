@@ -135,7 +135,7 @@ If a player speaks for Perrum, ask that player beforehand, in private, whether t
 
 If somebody grabs him from behind or tries to take the knife, he strikes out, and either that person or the Vexling is wounded. If he is given time, he puts the knife away himself, inside his shirt, and the leaves begin to move again. That evening he sits alone. If someone sits down with him, he shows them the knife. He made it, and it is good work. He asks them to walk behind him tomorrow, so that he knows who is there.
 
-**If a Vexling is wounded,** the blood is silver-white and burns whatever it touches. Whoever struck in close is hurt, and so is anyone beside them. The other thirty go up into the trees all at once and are not seen again that day. The column is not attacked. For the rest of the evening the Vexlings keep twice as far off, and Olivar knows. See "Changes to the Road sheet".
+**If a Vexling is wounded,** the blood is silver-white and burns through whatever it touches. A splash of it on bare skin can kill. Here most of it lands on clothing, which has to come off at once. Whoever struck in close is still left with a deep burn, and so is anyone beside them. The other thirty go up into the trees all at once and are not seen again that day. The column is not attacked. For the rest of the evening the Vexlings keep twice as far off, and Olivar knows. See "Changes to the Road sheet".
 
 **If someone meets the eyes,** describe it as a welcome, as being expected somewhere. A touch breaks it. The next person in line is close enough to touch them, and that is what the first rule is for.
 

@@ -34,7 +34,7 @@ One of them wants something else.
 Since last winter she has been finding dead people in her woods with a piece cut out of them. She was made to put things in order, and she could not leave them like that. She buried them. She wants two things:
 
 - **For it to stop.** "I have only the one spade."
-- **For their names to be read.** She knows that a dead person's spirit lasts while its name is remembered. A ghoul has no spirit and will have nothing to be remembered. "You have something, after. I thought somebody ought to see to it."
+- **For their names to be read.** She believes that reading out a dead person's everyday name helps their spirit to last. She is mistaken, because only a living person's memory of the true name does that, and hardly anyone knows theirs. She is right that a ghoul has no spirit. "You have something, after. I thought somebody ought to see to it."
 
 She is always hungry, and says so in the way another person would mention a bad knee. Play her as polite, exact and rather dry. She has been alone for a long time and enjoys conversation. People may laugh with her. Nobody at the table should have reason to laugh at her.
 

@@ -10,13 +10,13 @@ review:
   aiWritten: false
   action: keep
 ---
-The Unbinding works the same shafts that pay it. Its people haul spoil and carry water up the Jahazzi Cut [[loc-the-jahazai-cut]], and those who can get a day off set out before dawn for a dry well in the dunes, eleven miles away, and pray there at noon toward the thing their own picks are uncovering. The goal is plain and close: reach the circle in the buried hall, and cut the chained thing loose. They are certain that when it stands the green the desert lost will rise with it, and the order that bought their grandparents into the digging caste will go down into the sand it came from.
+The Unbinding works the same shafts that pay it. Its people haul spoil and carry water up the [[loc-the-jahazai-cut|Jahazzi Cut]], and those who can get a day off set out before dawn for a dry well in the dunes, eleven miles away, and pray there at noon toward the thing their own picks are uncovering. The goal is plain and close: reach the circle in the buried hall, and cut the chained thing loose. They are certain that when it stands the green the desert lost will rise with it, and the order that bought their grandparents into the digging caste will go down into the sand it came from.
 
 They are right about the order. They are wrong about the thing.
 
 ### The borrowed prayer
 
-The rite is not theirs, and it was never meant for this. Out in the dunes between Bhutag [[659]] and the Cut stands a well that went dry tens of thousands of years ago. Its lip is cut with the skull-and-empty-well marks of Asha [[daemon-asha]], the Golden-Age goddess of dry places. The well was already dry when her worshippers marked it. Asha herself is long dead. She was prayed to only at wells that had failed, because a working well had its own occupants and an empty one did not. She listened where nothing else was listening. Sahja [[person-sahja]] found the marks, recovered the noon-prayer from them, and began speaking it down the shaft toward the buried hall.
+The rite is not theirs, and it was never meant for this. Out in the dunes between [[659|Bhutag]] and the Cut stands a well that went dry tens of thousands of years ago. Its lip is cut with the skull-and-empty-well marks of [[daemon-asha|Asha]], the Golden-Age goddess of dry places. The well was already dry when her worshippers marked it. Asha herself is long dead. She was prayed to only at wells that had failed, because a working well had its own occupants and an empty one did not. She listened where nothing else was listening. Sahja [[person-sahja]] found the marks, recovered the noon-prayer from them, and began speaking it down the shaft toward the buried hall.
 
 She believes the prisoner can hear every word along twelve miles of broken conduit. The old prayer depended on nobody listening.
 
@@ -24,7 +24,7 @@ She believes the prisoner can hear every word along twelve miles of broken condu
 
 Strip the theology away and the anger under it is sound. Kazül's caste laws hold the digging families where they were born, bonded to the shafts and the glass-pits, paid in scrip that buys back only the right to keep digging. The find that cracked the hall open is being worked by people who will never own a handful of what comes out of it. The Unbinding did not invent that wound; it named a culprit and offered a way to make someone pay. To a laborer with a kinsman dead in a collapse and a debt that outlived him, "the kingdom stole the thing that fed us, and we can take it back" is not madness. It is the only account anyone has ever offered that puts the fault where the diggers already know it sits.
 
-So the rank and file are mostly not zealots. They are the dispossessed, and this is the first thing that ever treated their grievance as true. Tesha [[person-tesha]] still wears her dig-tags and has not decided she is a cultist; she is at the well for her kin, not for the god. Break the Unbinding by force and you hand the unjust order a win and call it mercy. That is the knot the cult ties around anyone who would simply stop it — and it is a real knot, not a trick.
+So the rank and file are mostly not zealots. They are the dispossessed, and this is the first thing that ever treated their grievance as true. [[person-tesha|Tesha]] still wears her dig-tags and has not decided she is a cultist; she is at the well for her kin, not for the god. Break the Unbinding by force and you hand the unjust order a win and call it mercy. That is the knot the cult ties around anyone who would simply stop it — and it is a real knot, not a trick.
 
 ### What the cult has wrong
 

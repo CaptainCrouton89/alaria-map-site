@@ -249,7 +249,7 @@ Play the camp turn with the camp at Hovi. The travelers walk in while it is goin
 |---|---|
 | **The Cut is closed** | Mark Yes on the camp sheet. The pack at midwinter has one full flask left |
 | **It is still open, or this evening was skipped** | Mark No. The carriers get home. At midwinter the pack has about a dozen full flasks and tries to take people alive. Nothing else is lost |
-| **The third stone fell** | The northern field is closed for generations. The Cut's deed still gives its seat at the Table, and the land above ground is still theirs. It is worth little to a buyer now |
+| **The third stone fell** | The northern field is closed for generations. The holder of the Cut's deed can still stand for the Table, and the land above ground is still theirs. It is worth little to a buyer now |
 | **The ninth stone fell** | The north can be mined again one day, and the deed is worth as much as before |
 | **The deed had been sold** | The mine that Strugmar bought is shut. Zadrik hears of it within the week, and writes it down |
 | **They have Voska's stamped page** | It proves at Taluskylä whose town it is |
