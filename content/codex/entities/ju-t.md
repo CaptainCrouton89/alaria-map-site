@@ -37,7 +37,7 @@ The city has a reputation for accepting anyone. Criminals fleeing justice elsewh
 
 ### The cliffs
 
-Jüt stands on the western shore of Kettle Bay, built into the base of pale limestone cliffs that rise from the sea. The Cliffs of Shondromos lie on the eastern side of the bay. The cliffs behind Jüt shelter the city from storms and block attackers coming overland. The harbor is a natural inlet where the cliffs recede.
+Jüt stands on the western shore of Kettle Bay, built into the base of pale limestone cliffs that rise from the sea. The Cliffs of Shondromos are a separate line of cliffs, two days' sail away around the headland on the far side of the bay. The cliffs behind Jüt shelter the city from storms and block attackers coming overland. The harbor is a natural inlet where the cliffs recede.
 
 The cliff face is riddled with caves at the waterline. Officially, these belong to the city. In practice smugglers have used them for generations, and they know the cave systems better than any guard. The militia keeps hunting them anyway.
 
@@ -47,7 +47,7 @@ As the only port on this coast, Jüt attracts raiders from every side. Pirates f
 
 The militia is well funded, well equipped, and experienced. Service in it is prestigious, and it is one of the few ways an outsider can become a citizen. On the landward side the city has walls of moderate size and solid construction. With the cliff at the city's back, attackers can approach from only a few directions.
 
-At sea, Jüt keeps a small but capable fleet. It can discourage casual piracy and escort valuable shipments through dangerous waters.
+At sea, Jüt keeps a small but capable fleet. It can discourage casual piracy and escort valuable shipments through dangerous waters. The Council claims the whole of Kettle Bay, which is eighty miles long, but the fleet is only large enough to police the harbor. Ships anchored elsewhere in the bay pay the city nothing and get no protection from it.
 
 The city also pays tribute to anyone it can't afford to fight. Some goes to the orc states, which could overwhelm Jüt if they united. Some goes to certain Western Isles captains, who guarantee safe passage for ships flying Jüt's flag. Others are added to the list from year to year. The payments are expensive, but they cost less than a war.
 
@@ -61,4 +61,5 @@ Apart from militia service, citizenship depends on owning property or belonging 
 
 <!-- author-notes -->
 - Prose pass: the page said the cliffs rise "from the sea to the east." The drawn map puts Jüt on the western shore of Kettle Bay, with the water to its east and cliffs along both sides of the bay, so the page now gives the city's position that way.
-- The city was said to stand at the base of the Cliffs of Shondromos. The map, the Shondromos page and the Stratlan Sea page all put those cliffs east of Kettle Bay. Jüt still stands beneath the limestone cliffs on its own shore.
+- The city was said to stand at the base of the Cliffs of Shondromos. Those cliffs begin about 75 miles east of Kettle Bay, across a headland, and are about 180 miles from Jüt by sea. Jüt still stands beneath the limestone cliffs on its own shore.
+- Jüt claims all of Kettle Bay and enforces only its harbor.

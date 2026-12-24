@@ -27,11 +27,11 @@ Toward the east the ground gradually rises until it becomes the foothills of the
 
 ### Climate
 
-Summers on the steppe are hot, winters are bitter, and little rain falls in either. The soil is fertile enough, but the lack of water limits what can grow. Grass covers most of the ground, and outside the eastern rise trees survive only along watercourses.
+Summers on the steppe are hot, winters are bitter, and little rain falls in either. The soil is fertile enough, but the lack of water limits what can grow. Grass covers most of the ground, and outside the eastern rise trees survive only along watercourses. The one exception is Ezra's Temptation, a wood on the western side of the steppe whose roots reach water deep under an old riverbed.
 
 The wind never stops. It blows from the east in summer and from the north in winter, and only its strength varies. Travelers learn to turn their backs to it or go mad.
 
-Summer heat can kill, and winter cold can kill faster. Across most of the steppe there are no forests, hills, or caves to shelter in, so travelers have to carry what they need to survive. The exception is Lev's Salvation, a granite tor on the eastern rise with caves and a year-round spring.
+Summer heat can kill, and winter cold can kill faster. Across most of the steppe there are no forests, hills, or caves to shelter in, so travelers have to carry what they need to survive. The exceptions are Ezra's Temptation, where travelers camp under the outer trees, and Lev's Salvation, a granite tor on the eastern rise with caves and a year-round spring.
 
 ### Inhabitants
 
@@ -48,5 +48,7 @@ The steppe lies between the Westwilds and the Kharvorn region, and between the o
 The Grand Tolkarsus valley is the only practical route across the southern steppe. The orc state of Tarn controls a stretch of the middle river, which gives it influence far beyond its own borders.
 
 <!-- author-notes -->
-- Tarn controls a stretch of the middle Grand Tolkarsus, not the whole river. The Tarn page puts it at roughly 60 miles, and the Grand Tolkarsus page identifies the stretch in Plenjorn Swamp.
+- Tarn controls a stretch of the middle Grand Tolkarsus, not the whole river. The Tarn page puts it at roughly 60 miles, above Plenjorn Swamp and including the river-mouth on the swamp's eastern side.
 - The restriction on trees away from watercourses now excludes the eastern rise, where this page describes scattered trees. The claim that the steppe offers no shelter now allows for the caves and year-round spring described in Lev's Salvation.
+- Names Ezra's Temptation as a wood on the steppe, matching its own page.
+- Ezra's Temptation stands on open grass with no stream, so it is the exception to the rule about watercourses.

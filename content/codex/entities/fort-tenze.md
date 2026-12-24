@@ -28,9 +28,9 @@ Or they would, if the fortress still functioned.
 
 Fort Tenze was built during the Neferati era, one of several fortresses securing Tarkhon's control of the passage. For centuries it functioned as intended, garrisoned, maintained, watching the western approaches.
 
-During the Severance (~300 years ago), the civil war that ended Neferati rule, Fort Tenze's garrison chose the losing side. They held for the Neferati claimant while the human faction took Tarkhetan itself.
+The Severance, about 300 years ago, passed the throne from the Neferati line to a human dynasty without a war. Fort Tenze's garrison refused to accept it. They declared for a Neferati claimant and shut the gates, while the rest of the empire went on as before.
 
-When the victors came to take the fortress, something went wrong.
+When the new emperor's troops came to take the fortress, something went wrong.
 
 The details are disputed. Some historical accounts say the garrison's firemages lost control during the final assault, consuming themselves and the fortress in magical backlash. Others say the Neferati commander performed a desperate ritual: a curse, a summoning, a final act of spite. What's certain is that Fort Tenze burned with unnatural fire.
 
@@ -64,3 +64,6 @@ The absence of Fort Tenze creates a gap in Tarkhon's defenses. Smugglers exploit
 This costs the crown money, but not enough to justify another attempt at rebuilding. Some on the royal council want to try anyway, with priests, exorcists, whatever it takes. Others say the risk isn't worth it.
 
 And some whisper that certain parties (smugglers, merchants who profit from contraband, even foreign powers) would prefer Fort Tenze stay ruined. Perhaps some of them are ensuring it stays that way.
+
+<!-- author-notes -->
+- The Severance was a quiet succession, not a civil war, matching `event-the-severance`. The garrison's refusal and the assault on the fort stay.

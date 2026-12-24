@@ -35,7 +35,7 @@ The Cogheads in Kobuk are the ones who are left. There are perhaps three thousan
 
 ### Geography
 
-Kobuk covers a stretch of the Wurmspine roughly thirty miles from north to south. Its valleys are steep-sided, its passes are narrow, and its peaks rise above the treeline. The surface is bare rock and thin soil with little growing on it. The Cogheads have deliberately made it look even less inviting, and they keep nearly everything they have underground.
+Kobuk covers a stretch of the Wurmspine roughly 120 miles from north to south and 70 across at its widest. Three thousand people can't fill that much ground. They live under the middle of it and watch the rest from scattered posts. Its valleys are steep-sided, its passes are narrow, and its peaks rise above the treeline. The surface is bare rock and thin soil with little growing on it. The Cogheads have deliberately made it look even less inviting, and they keep nearly everything they have underground.
 
 Toward the Hellion Hills in the north, the ground grows hotter and more volcanic. The Cogheads keep watch-posts along that border to monitor the volcanic hazards and anyone approaching. To the northeast is the Guiles, a forest that misleads the senses of anyone who enters it.
 
@@ -43,7 +43,7 @@ East of the mountains is the Desert of One Million Shards, and to the west is th
 
 ### The Warrens
 
-The Cogheads call their network of tunnels and underground halls the Warrens. It has four kinds of district.
+The Cogheads call their network of tunnels and underground halls the Warrens. It lies under the middle of Kobuk and has four kinds of district.
 
 #### The forges
 
@@ -109,6 +109,27 @@ Don't mention Echea or ask about the genocides, and don't suggest that the Coghe
 
 <!-- author-notes -->
 - Borders corrected against the painted map in the prose pass. The page had "more Wurmspine territory" to the east and "the Westwilds and Twaan Forest territory" to the west. The map shows the Desert of One Million Shards (486) to the east, the Steppe of Aziirn to the west, and the Twaan forest of Zlyverth Korn to the north, beyond the Guiles (1164). The Wurmspine continues south from Kobuk, toward Tarkhon's frontier.
-- Unsettled: the page gives Kobuk as roughly thirty miles north to south. At 8 miles per pin unit, the Hellion Hills pin is about 107 miles north of the Kobuk pin and the Hills to Nowhere pin about 72 miles south.
+- Size from the painted map: about 120 miles north to south and 70 across (was 30 miles long). The Warrens take up only the middle.
 - Unsettled: `race-goblin-coghead` says the Cogheads moved into a vast hollowed-out work left from the older age. This page says they expanded natural caves and old mining tunnels.
-- Unsettled: what the Perpetual Engine does, and what is in the sealed chambers of the Deeps, have no recorded answer.
+
+Possible answers: what the Perpetual Engine does
+
+It fixes the Aether that every graft in Kobuk draws on. If it stopped, most of the adults would be crippled within days, which is why the Cogheads won't discuss it.
+
+It draws heat off the fire leyline and keeps the vents under the Warrens from erupting. The forges run on what it leaves.
+
+It drives nothing now. The Keepers know this and let Echea think it is a weapon.
+
+Possible answers: what is in the sealed chambers of the Deeps
+
+Workshops of the lost age, with grafted workers inside who are still alive and waiting for orders.
+
+A refuge sealed from the inside against the Blight of Arcanus. They raised a ward that cut the Ezz inside off from the rest of the world, but the Blight had already reached it. Everyone in the refuge is dead, and the Ezz behind the ward is still poisoned. It kills anyone who works Kethic, Faesong or Psywind magic there until the ward is broken.
+
+Possible answers: what Estrellus is (a city painted about 40 miles southeast of the Kobuk pin; its own page is empty)
+
+The surface market where outsiders come to buy star-metal.
+
+A lost-age city standing above the Deeps. The Cogheads mine it for relics and keep outsiders away.
+
+A town of traders from Tarkhon. The Cogheads tolerate it as a buffer and watch it closely.

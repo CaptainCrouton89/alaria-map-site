@@ -36,21 +36,21 @@ Hedroscobb lies northeast of the Plains of Oblivion. Grieb holds the Grieb Lakes
 
 #### Shazuihn
 
-Shazuihn is the easternmost of the six, a heavily forested state with dangerous ground on its northern border. North of the Shazuihn Forest the land opens into plains. Void and fire leylines cross there at a place called Dragon Spout, and flames burst out of the ground without warning.
+Shazuihn is the easternmost of the six, with dangerous ground on its northern border. Its boar-riders move their herds along the thinning eastern edge of the Wildwood and out onto the steppe. North of the Shazuihn Forest the land opens into plains. Void and fire leylines cross there at a place called Dragon Spout, and flames burst out of the ground without warning.
 
 #### The Scorches
 
-The Scorches lie northeast of Dragon Spout. This is a region of hot springs and geysers, with scalding pools and bubbling mud pots between the steam vents. The heat is natural, unlike the fire at Dragon Spout, and it kills just as easily.
+The Scorches lie northeast of Dragon Spout. This is a region of hot springs and geysers, with scalding pools and bubbling mud pots between the steam vents. The vents give off a gas that collects in the hollows overnight. Around midday the wind carries it back against the hot rock at the vents, and flames run across the low ground until it burns off. The heat is natural, unlike the fire at Dragon Spout, and it kills just as easily.
 
-At the center is a huge boiling whirlpool. The water churns so violently that it fills with air and can no longer hold anything up, so whatever enters it sinks at once. Gouts of fire erupt from the whirlpool at irregular intervals. Steam elementals, creatures born where water and fire meet, live all around it. Few people who go near the whirlpool survive.
+At the center is a huge boiling whirlpool. The water churns so violently that it fills with air and can no longer hold anything up, so whatever enters it sinks at once. Fresh gas rises through it against hot vents at all hours, so gouts of fire erupt from the whirlpool at irregular intervals. Steam elementals, creatures born where water and fire meet, live all around it. Few people who go near the whirlpool survive.
 
 ### Koshasya
 
-Koshasya is a small trading settlement in the clearing between Pystinwood and Milrar Forest. Some maps spell it "Koshasyn." It is the main meeting place for orc traders, steppe nomads, and people from the scattered communities of the northern Westwilds. It is larger than a camp and smaller than a town, and it has lasted that way for generations.
+Koshasya is a small trading settlement in a clearing in the woods southeast of Pystinwood. Some maps spell it "Koshasyn." It is the main meeting place for orc traders, steppe nomads, and people from the scattered communities of the northern Westwilds. It is larger than a camp and smaller than a town, and it has lasted that way for generations.
 
-The clearing is roughly three miles across. Pystinwood borders it on the north and Milrar Forest on the south, and to the east it opens onto the grassland of the Steppe of Aziirn. The ground is rockier and less fertile than the land around it, which is why the forest never closed over it.
+The clearing is roughly three miles across. The wood around it is joined to the southeastern edge of Pystinwood, and Milrar Forest lies to the west-southwest. A trail runs east through about 35 miles of trees to the Steppe of Aziirn, a day's ride away. The ground is rockier and less fertile than the land around it, which is why the forest never closed over it.
 
-Traders set up temporary stalls on the Market Ground at the center of the clearing, among a few plain buildings kept by the permanent residents. Traders from the north sell pystin sap, a mild narcotic tapped from the trees of Pystinwood, at the semi-permanent Northern Camp. Dozens of sap-tappers gather there in the harvest season. Visiting nomads camp at the Steppe Gate on the eastern edge, where a few carved posts mark the traditional boundary.
+Traders set up temporary stalls on the Market Ground at the center of the clearing, among a few plain buildings kept by the permanent residents. Traders from the north sell pystin sap, a mild narcotic tapped from the trees of Pystinwood, at the semi-permanent Northern Camp. Dozens of sap-tappers gather there in the harvest season. Visiting nomads camp at the Steppe Gate on the eastern edge, where the trail from the steppe comes in and a few carved posts mark the traditional boundary.
 
 #### Neutral ground
 
@@ -64,10 +64,6 @@ Perhaps two hundred people live in Koshasya all year. They are a mix of outcasts
 
 In spring and autumn the population can pass a thousand. The visitors are mostly traders and herders, along with diplomats and some who are only curious. Some families have come every year for generations.
 
-### Laeire
-
-Laeire is a city-state in the Westwilds.
-
 ### Seyiki
 
 The Seyiki are a nation of dragonfly-riding gnomes, spread among the Chakatann pillars in the western Piktiniti Desert. They sell crystal, chitin, and locust-flour through the port of Jüt.
@@ -78,4 +74,8 @@ An Earth leyline sustains the three Twaan Forests in the dry northeast, where th
 
 <!-- author-notes -->
 - Prose pass, facts changed to match the map and member pages. (1) The trading settlement is now spelled Koshasya, as on the map, its own pin, milrar-forest.md and pystinwood.md. This page used to call it "Koshasyn" and give "Koshasya" as the older spelling. (2) "Miphori" is now the Mountains of Miphoris, as on the map and its own page. (3) Tarkhon is to the southeast, matching this page's own borders edge and the map; the prose said east. (4) The six orc states are in the Wildwood in the eastern Westwilds, per wildwood.md and their pins; the prose said the southern and western Westwilds.
-- Removed three empty headings that held only "TODO": Political Climate, What Makes It Interesting, What Will Go Wrong. Laeire has no page, no pin and no lore beyond being a city-state here.
+- Removed three empty headings that held only "TODO": Political Climate, What Makes It Interesting, What Will Go Wrong.
+- Koshasya's clearing is inside the wood joined to Pystinwood's southeastern edge, a day's ride from the steppe (was between Pystinwood and Milrar, opening onto the steppe).
+- The Scorches' vents catch fire at midday, matching `scorches`.
+- Cut the section on Laeire, a city-state with no page, no pin and no other lore.
+- Shazuihn is no longer called heavily forested, matching `shazuihn`.

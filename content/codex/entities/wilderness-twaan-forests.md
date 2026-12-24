@@ -3,7 +3,7 @@ id: "wilderness-twaan-forests"
 name: "Twaan Forests"
 entityType: wilderness
 blurb: "Three forests in the northeastern Westwilds, home to the Twaan, who sell a little fireproof timber and drive off anyone who comes to take it."
-coordinates: [112, 120]
+coordinates: [200, 94]
 zoomLevel: 3
 tags: ["forest", "twaan", "ley lines", "fire", "geography"]
 sources:
@@ -14,7 +14,7 @@ review:
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-The Twaan Forests are a sprawling woodland in the northeastern Westwilds, bounded by the Kharvorn Mountains to the east and arid scrubland to the west and south. There are three of them: Turxis Golathi in the north, Sorix Melar in the west, and Zlyverth Korn in the center. The Twaan and the other locals treat all three as one continuous territory.
+The Twaan Forests are a sprawling woodland in the northeastern Westwilds, bounded by the Kharvorn Mountains to the east and arid scrubland to the west and south. There are three of them: Turxis Golathi in the north, Sorix Melar in the west, and Zlyverth Korn in the south. The Twaan and the other locals treat all three as one continuous territory.
 
 The Twaan are relatives of the skaag, larger and more bitter, and they do not welcome outsiders. Their burrow-settlements honeycomb the ground beneath the trees, housing extended families in warrens that can stretch for miles. A traveler on the surface sees only wild forest without a trail.
 
@@ -55,3 +55,6 @@ The Twaan don't distinguish much between humans, elves, dwarves, or anyone else.
 - Don't approach burrow entrances. You won't see them until you're standing on one, and then you'll have a dozen angry Twaan explaining your mistake.
 - If the Twaan offer to escort you out, go. They may not let you leave otherwise.
 - Fire-wood can be purchased at the western edge of Sorix Melar, if you have enough gold and enough patience. The Twaan will make you wait, as a test.
+
+<!-- author-notes -->
+- Pin moved from [112, 120], far to the west, to [200, 94], in forest among the three. Zlyverth Korn is the southern forest on the painted map (was the center).

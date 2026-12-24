@@ -26,7 +26,7 @@ actions:
   - name: "Multiattack"
     text: "The cragstoop makes two attacks with Loose Shard, or two Talon attacks, or one of each."
   - name: "Talon"
-    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) slashing damage."
+    text: "*Melee Weapon Attack:* +8 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) slashing damage. The cragstoop uses this attack only against a creature that is prone, incapacitated, or at 0 hit points, unless the cragstoop itself is on the ground."
   - name: "Loose Shard"
     text: "*Ranged Weapon Attack:* +7 to hit, range 120/480 ft., one target directly below the cragstoop. *Hit:* 17 (2d12 + 4) bludgeoning damage as a dropped sky-stone shard punches down out of the thin air."
   - name: "Ballast Drop (Recharge 5–6)"

@@ -81,3 +81,13 @@ Hephake officially claims sovereignty over the region but has never attempted to
 Travelers crossing Wind Gap can get shelter, food, and guidance through the pass at the Watchtower in exchange for labor or trade goods. The Condemned ask few questions about a visitor's past, given their own.
 
 They will not open the caves for any price or any reason, and they watch visitors closely to make sure no one tries.
+
+<!-- author-notes -->
+
+Possible answers: what is in the caves
+
+A place where the wall to Malstaris is weak. During an old Shadowrift a Devourer came up through it, on the night the aurora walked, and it had to go back when the rift closed. It waits on the Malstaris side of the same spot for the next Shadowrift. The seals can't prevent a rift, but they bar the way up through the caves.
+
+A traveler who crossed to Celestia alive, which is close here as it is at Top of the World. Their preserved body lies in the caves as the anchor that would let them return. They tried once, on the night the aurora walked, and the wardens' seals stopped them. The traveler's spirit still exists because the Speakers learn its true name by heart, as part of a ritual they no longer understand. Breaking the seals lets the traveler come back. Destroying the body strands them in Celestia.
+
+Nothing any more. Whatever it was is gone, and the seals themselves, cut into titan bone, are what is worth stealing.

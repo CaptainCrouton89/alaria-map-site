@@ -14,13 +14,13 @@ Milrar is the middle of the three eastern forests of the Westwilds. Pystinwood t
 
 ### Geography
 
-Milrar Forest covers roughly 50 miles east to west and 35 miles north to south, making it the largest of the three eastern forests. It lies west of the Steppe of Aziirn, south of Koshasya and Pystinwood, and north of Telwood.
+Milrar Forest covers roughly 25 miles east to west and 35 miles north to south, making it the smallest of the three eastern forests. It fills the neck of woodland between Pystinwood to the north and Telwood to the south, west of the Steppe of Aziirn. The trading settlement of Koshasya is about 50 miles from its center, to the east-northeast.
 
 The trees at the forest's core have stood for centuries, and their canopy is so thick that the forest floor stays in twilight all day. Fallen logs, bracket fungi, and shade-loving plants tangle the understory. It is hard to keep to a course here and easy to get lost.
 
-On its northern boundary, Milrar thins into the clearing around the Koshasya settlement. People once logged and farmed this edge. The forest has long since grown back over the fields they abandoned.
+On its northern boundary, Milrar thins into younger woods toward Pystinwood. People once logged and farmed this edge. The forest has long since grown back over the fields they abandoned.
 
-A river called Ezra's Temptation flows through the eastern part of the forest and then southeast toward the steppe. It is named for a legendary explorer who followed it in search of the forest's heart and was never seen again.
+Ezra's Temptation, a separate wood on the steppe east of Koshasya, is named for an explorer who set out to map Milrar. He took that wood for a cut-off piece of the same forest, went in, and never came back.
 
 ### Getting lost
 
@@ -61,3 +61,13 @@ People who spend too long in the halls attract the attention of shadowy figures 
 Traffic between the northern Westwilds and the orc states to the south goes around Milrar. The detour adds days to the journey, and travelers accept it because those who go through may never arrive. Fear of the forest keeps the eastern forest belt largely depopulated, even though several settlements lie close by.
 
 Both explanations for what happens in Milrar hold that the forest is unnatural and that Milreun Palace is the reason. In one, a power that once resided in the palace infected the land around it. In the other, the palace was built to contain something that still lurks in the depths of the forest.
+
+<!-- author-notes -->
+- Size from the painted map: 25 by 35 miles, the smallest of the three eastern forests (was 50 by 35, the largest). Koshasya is about 50 miles east-northeast and no longer touches the forest.
+- Ezra's Temptation is a separate wood, matching its own page (was a river).
+
+Possible answers: who built the palace, what sat on the dais, what the guardians are, and why the forest is as it is
+
+A court. Giants built the palace for a ruler who wanted to outlive his rivals. An instrument on the dais slowed time for whoever sat on the black throne. Thieves took it long ago (one possible hiding place is in the notes of `ezra-s-temptation`), but the working never ended and has spread into the forest. The figures are the ruler's servants, still inside one moment, who lead visitors away from a throne room they believe is occupied. If the instrument is brought back to the dais, it can be shut off.
+
+A prison. Giants built it to hold one person, who was kept on the dais while a warden watched from the throne. The bent time was the lock. The prisoner got loose from the dais and never got out of the forest, and is the one travelers feel watching them. The figures are the last of the giant wardens, who confuse people on purpose to keep them away from the prisoner.

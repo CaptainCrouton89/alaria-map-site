@@ -14,7 +14,7 @@ The Cliffs of Shondromos are a line of sea cliffs east of the Cliffs of Syquindo
 
 ### Geography
 
-The cliffs look southeast over the Iron Sea. Kettle Bay lies to the west, on the way to Syquindonos. To the south the water breaks up into the islands of the Shattered Sea, with the Bynü Islands beyond.
+The cliffs look southeast over Devil's Strait and Wurm Maw Bay. Kettle Bay lies about seventy-five miles to the west, across a broad headland, and Syquindonos is beyond it. To the south the water breaks up into the islands of the Shattered Sea, with the Bynü Islands beyond.
 
 Shondromos rarely rises above 300 feet, which makes it lower than Syquindonos. Its rock is also softer. Water has been cutting passages through it for a very long time, and it is still eroding.
 
@@ -44,9 +44,9 @@ Explorers occasionally go into the deeper caves and don't return. The caves are 
 
 ### Kettle Bay
 
-The cliffs partly enclose Kettle Bay on its eastern side. The water is calm and sheltered from storms, with good anchorage. It would be an excellent harbor if the honeycomb didn't open onto it. There are cave mouths all along the waterline, and any of them might hold smugglers, cultists, or worse, so ships at anchor post guards around the clock.
+The nearest good anchorage is Kettle Bay, on the other side of the headland. It is about 180 miles away by sea, or two days' sail. The bay has cliffs and waterline caves of its own, and they do not connect to the honeycomb.
 
-The bay is busy anyway. Ships come in to wait out storms, traders meet contacts who prefer discretion, and explorers use it to prepare for expeditions into the caves.
+Most expeditions start there. Explorers hire guides and buy supplies in the bay, and smugglers working the honeycomb sell cargo to ships at anchor outside Jüt's harbor.
 
 ### The deep caves
 
@@ -56,10 +56,32 @@ Two things from the stories have never been found. One is the Heart of Shondromo
 
 ### Getting in
 
-The easiest approach is through Kettle Bay, where several guide services operate. A party needs a boat small enough for the cave passages and someone who knows the way. Local guides charge steep fees. They know the outer caves well and avoid the deeper ones.
+Nearly everyone comes by sea from Kettle Bay, where several guide services are based. A party needs a boat small enough for the cave passages and someone who knows the way. Local guides charge steep fees. They know the outer caves well and avoid the deeper ones.
 
 Smugglers and worshippers make up some of the traffic. Scholars come to study the caves, the ruins, or the creatures, and explorers come to learn what is in the depths. Other people come to disappear, when the Foggy Isles would not hide them thoroughly enough.
 
 <!-- author-notes -->
 - Position corrected to the drawn map. The page used to put these cliffs west of Syquindonos, on the northwestern edge of the Western Isles, with Syquindonos to the north, Kettle Bay to the east, and the Stratlan Sea to the west. The map label runs along the coast east of Kettle Bay, above Devil's Strait and Wurm Maw Bay, and Syquindonos is west of Kettle Bay.
-- Open: the page gives no true answer for what lives in the deep caves, who carved the ruins, or whether the Heart of Shondromos exists.
+- Kettle Bay is about 75 miles west across a headland (180 miles by sea), so none of these caves open on it. The cliffs face Devil's Strait and Wurm Maw Bay (was the Iron Sea).
+
+Possible answers: what lives in the deep caves
+
+The builders' descendants. A few dozen pale, nearly blind people still tend the carved chambers and kill anyone who finds them.
+
+One old predator. It hunts by sound and can only reach the deep passages at high water, so a party that goes in and out on a falling tide never meets it.
+
+People. The smuggling ring based furthest in kills anyone who finds its route, and it spreads the rumor of the Deep Dwellers itself.
+
+Possible answers: who carved the ruins
+
+Early elves, kin of the Xicrein. The symbols are a script their descendants have lost.
+
+Servants of the dragons, in the Reign of Dragons. The largest chambers were cut to the size of their masters.
+
+Possible answers: whether the Heart of Shondromos exists
+
+It exists. It is flooded except at the lowest tide of the year, when it can be entered on foot for a few hours.
+
+It existed and collapsed. The dead ends deep in the honeycomb all point toward the place where it was.
+
+It never existed. Guides invented it to sell longer trips.

@@ -34,6 +34,8 @@ traits:
     text: "The scourgale can move through a space as narrow as 1 inch wide without squeezing, and it occupies the space of any creature it shares the saddle with. A creature that ends its turn inside the scourgale's space takes 7 (2d6) cold damage."
   - name: "Woken by Sound"
     text: "The scourgale lies dormant as thin, flat air and takes no actions until roused. Any sound louder than a normal speaking voice made within 1 mile rouses it, and a deliberate loud noise — a horn, a bell, a marching column — rouses it at once. Once roused it remains active for the rest of the season; silence no longer settles it. While dormant it is effectively unaware and has vulnerability to nothing, but the first creature to make a loud sound near it has no surprise against what follows."
+  - name: "Scattered, Not Slain"
+    text: "When the scourgale drops to 0 hit points, it scatters into ordinary wind, and its whiteout, lair actions and regional effects end at once. Snow already on the ground remains. It gathers again in the same pass 1d4 days later with all its hit points. If its season has not ended, it is still roused when it returns."
   - name: "Legendary Resistance (3/Day)"
     text: "If the scourgale fails a saving throw, it can choose to succeed instead."
   - name: "Whiteout"

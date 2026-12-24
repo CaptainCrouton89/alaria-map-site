@@ -45,7 +45,7 @@ Several villages dot the interior and southern coast, home to farming families w
 
 On the island's eastern coast stand the ruins of Fort Tenze, once a vital fortress guarding the western approaches to the strait.
 
-Fort Tenze has been abandoned for three centuries, ever since the Severance—the civil war that ended Neferati rule. The garrison sided with the losing faction. When the victors came to take the fortress, something went wrong. The place burned with unnatural fire and has been cursed ever since.
+Fort Tenze has been abandoned for three centuries, ever since the Severance, when the last Neferati emperor's line ended and the throne passed quietly to a human dynasty. Fort Tenze's garrison alone refused to serve the new emperor. When imperial troops came to take the fortress, something went wrong. The place burned with unnatural fire and has been cursed ever since.
 
 Three attempts to rebuild have failed. Workers suffer accidents, disappearances, madness. The Pyrisi avoid the ruins. They tell stories to keep children away. Even smugglers don't stay long.
 
@@ -64,3 +64,6 @@ Pyris is technically part of Nektuna, governed from Tarkhetan. In practice, the 
 The island pays taxes, provides sailors, and hosts the cursed ruins of a fortress nobody wants to rebuild. In exchange, Tarkhetan mostly leaves them alone.
 
 It's not a bad arrangement. The Pyrisi have survived worse.
+
+<!-- author-notes -->
+- The Severance was a quiet succession, not a civil war, matching `event-the-severance`. Fort Tenze is the one garrison that refused it.

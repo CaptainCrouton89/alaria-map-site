@@ -46,3 +46,11 @@ Treasure hunters come to Chakatann for intact crystal cores, which are worth for
 
 <!-- author-notes -->
 The voices between pillars are travelers' reports, and removal of a core appears to activate the defenses. The original does not establish either mechanism with certainty. The reference to "perhaps stranger things" the network could do was cut because it named no further ability.
+
+Possible answers: what the pillar defenses do
+
+The nearest pillars sound at the pitch that drove the Postronamas mad. Anyone near the stolen core loses sleep, then judgment, until the core is put back or carried more than ten miles from any pillar.
+
+The core is what holds the fused stone rigid. Without it the column cracks from the top and falls, usually within the hour, with the thief still climbing down.
+
+A pulse runs out through the sand, and sand dragons come to it. The empire trained them to answer, and their descendants still do.

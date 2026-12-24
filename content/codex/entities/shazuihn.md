@@ -31,7 +31,7 @@ Shazuihn isn't truly a territory in the conventional sense—it's wherever the b
 
 **The Blood Road:** The main raiding path west into Hedroscobb territory. Generations of raids have worn it into the land—a route any Shazuihni child could follow blindfolded.
 
-**The Scorches:** Geothermal region to the north with hotsprings, geysers, and unpredictable fire eruptions. Too dangerous for regular habitation but used as a retreat when enemies pursue—the Shazuihni know the safe paths, and invaders don't.
+**The Scorches:** Geothermal region to the northeast with hotsprings, geysers, and vents whose gas catches fire around midday. Too dangerous for regular habitation but used as a retreat when enemies pursue—the Shazuihni know the safe paths and the safe hours, and invaders don't.
 
 **Dragon Spout:** Where void and fire leylines intersect, creating eruptions of unnatural flame. The Shazuihni avoid it but use it as a boundary marker.
 
@@ -39,7 +39,7 @@ Shazuihn isn't truly a territory in the conventional sense—it's wherever the b
 
 - **West:** Hedroscobb (primary raiding target)
 - **Northwest:** Tarn (secondary raiding target)
-- **North:** The Scorches
+- **Northeast:** The Scorches
 - **East:** Steppe of Aziirn
 - **South:** Wurmspine Mountains region
 
@@ -52,3 +52,6 @@ Continental, transitioning from forest to steppe. Cold winters, hot summers. The
 The Shazuihni are a constant drain on the other orc states. Their raids bleed Hedroscobb and Tarn year after year, preventing either from ever fully concentrating their forces elsewhere. In a strange way, the eternal raids help maintain the Wildwood's balance—no one can grow too strong while the boar-riders keep attacking.
 
 If anyone ever united or eliminated the Shazuihni, the entire regional dynamic would shift.
+
+<!-- author-notes -->
+- The Scorches lie to the northeast (was north) and burn at midday (was unpredictably), matching `scorches`.
