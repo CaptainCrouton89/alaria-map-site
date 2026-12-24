@@ -13,10 +13,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Tight, war-context hook. Grain requisition for Alisandra's army is specific and consistent with the Tornia political situation."
+  notes: "Tight, war-context hook. Grain requisition under occupation is specific and consistent with the Tornia political situation."
 ---
-Market towns in the agricultural heart of Tornia. The farmland here is rich, and these towns serve as collection points for grain and produce—now requisitioned for Alisandra's army at "fair" prices that aren't.
+Market towns in the agricultural heart of Tornia. The farmland here is rich, and these towns serve as collection points for grain and produce—now requisitioned by occupation authorities at "fair" prices that aren't.
 
 <!-- author-notes -->
-- Queen Alisandra is Tornia's own ruler, so the mention of an occupation was removed.
 - Ryerton corrected to Riverton, the painted name at this pin.

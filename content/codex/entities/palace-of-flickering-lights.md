@@ -32,7 +32,7 @@ Inside, the Palace is a maze of high-ceilinged chambers and narrow corridors, al
 
 #### The Inhabitants
 
-Approximately two hundred Sarakiel live in the Palace, the descendants of a band of Fallen Sarakiel who came here and built the Palace a thousand years ago. They still have wings, vestigial things now, too weak to lift them but too much a part of their identity to remove. They still have the pale skin and luminous eyes of their celestial ancestors. They still practice the rituals of purification that Sarakiel believe will one day restore them to the stars.
+Approximately two hundred Sarakiel live in the Palace, the descendants of a squadron of Fallen Sarakiel who came here and built the Palace a thousand years ago. They still have wings, vestigial things now, too weak to lift them but too much a part of their identity to remove. They still have the pale skin and luminous eyes of their celestial ancestors. They still practice the rituals of purification that Sarakiel believe will one day restore them to the stars.
 
 But they've been on the ground a long time.
 
@@ -71,5 +71,5 @@ Others whisper about the leylines. The glow in the marble is Kunus, the Light el
 And a few, the oldest, the most devout, whisper about return. Not to the stars, but to relevance. A thousand years of hiding has accomplished nothing. Maybe it's time to be angels again, even if they have to do it on foot.
 
 <!-- author-notes -->
-- The founders used to be a squadron that fell a thousand years ago. Per race-fallen-angels.md there was one fall, in deep prehistory, so the founders were already grounded and the thousand years counts from the building of the Palace.
+- The squadron built the Palace long after the Fall. Per race-fallen-angels.md there was one fall, in deep prehistory, so the founders were already grounded and the thousand years counts from the building of the Palace.
 - The palace is on the western side of Tyror Miig, as painted. The page used to put it at the northern edge.

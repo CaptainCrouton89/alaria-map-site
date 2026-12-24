@@ -40,7 +40,7 @@ The plague still circulates in the deepest tunnels, down among the Kackles. Hear
 - **Verucan** — Volcanic dwarves with glowing red-veined obsidian skin who build civilization inside active volcanoes; sacred fury and passion drive their forge mastery. See [[race-dwarf-verucan]].
 - **Yorinthian** (Winter Dwarves) — Frost-touched dwarves serving dragon goddess Nabuhe in frozen Hannoweir; cruel and rigid, they believe strength is only earned through suffering. See [[race-dwarf-yorinthian]].
 - **Strømgodden** (Battle Dwarves) — Dwarves of Trømgar who offer glorious combat to their gods. Making the spiked armor that turns their bodies into weapons is a rite of passage. See [[race-dwarf-stromgodden]].
-- **Nydor** (Dark Dwarves) — Aureum breakaway who embraced darkness; tusked, ash-skinned master slavers of Emblydium who trade war machines for captives. See [[race-dwarf-nydor]].
+- **Nydor** (Dark Dwarves, also called Dwarves of the Black Sun) — Aureum breakaway who embraced darkness; tusked, ash-skinned master slavers of Emblydium who trade war machines for captives. See [[race-dwarf-nydor]].
 - **Velwey** (Dream Dwarves) — Dream-harvesting dwarves of Movasi who extract and crystallize dreams via hallucinogens, Psy dream-walking, and Deoric ritual; not a playable race. See [[race-dwarf-velwey]].
 - **Surry** (White Dwarves) — Deep-cave dwarves whose skin turned translucent and whose eyes gained sight in total darkness in a single night. Little besides fungi grows in their kingdom, so they eat any flesh they can get, including that of other dwarves. See [[race-dwarf-surry]].
 - **Gruynmar** — Bronze-skinned seafaring dwarves who live on iron clan-ships; sole keepers of gunpowder secrets, feared naval warriors with deep clan loyalty. See [[race-dwarf-gruynmar]].
@@ -158,4 +158,4 @@ You gain the Beast Companion talent as a racial ability (it does not count towar
 - The detail that the plague spreads through its laughter comes from era-lost-ages.
 - The start date and prolonged exposure follow era-lost-ages.md. The date is 30,000 BSD, not 30,000 years before 3376 SD. Glyssen is a separate stack per plane-the-cosmos.md. The Uline settled deep to mine iron per race-dwarf-uline.md. The armor rite, single night of the Surry change, later change of the Hestrube and duties of the Dernish and Trakkozur follow their heritage pages. The mental attack condition follows Celestial Resonance.
 - Gruynmar characters buy powder from the clan-ships instead of making it, since the method never leaves the ships (race-dwarf-gruynmar).
-- The Nydor line no longer mentions a black sun. The Black Sun is Nydus, which hangs over Malstaris, and Emblydium is on the Material Plane.
+- Dwarves of the Black Sun refers to where the Nydor came from. The Black Sun is Nydus, which hangs over Malstaris. Emblydium, where they live, is on the Material Plane and has an ordinary sky.
