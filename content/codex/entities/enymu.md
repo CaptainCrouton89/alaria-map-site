@@ -71,7 +71,7 @@ King Aldric IV keeps the compact for reasons that do not flatter him. He believe
 
 His advisors are less naive. Lord Councillor Beren handles most negotiations with Tarkhetan precisely because he doesn't trust Nektuna's envoys. Marshal Kira Stoneheart maintains Enymu's military at respectable strength because she knows that respect requires capability.
 
-For now, Enymu remains loyal. But younger Enymese are asking questions. And someday King Aldric IV will learn what Selron II really thinks of him.
+For now, Enymu remains loyal. But younger Enymese are asking questions, and fourteen farms at Sakkhebenu are refusing to send their wheat to the Grain Exchange, the first open refusal the kingdom has seen. And someday King Aldric IV will learn what Selron II really thinks of him.
 
 #### Points of Interest
 
@@ -86,3 +86,4 @@ For now, Enymu remains loyal. But younger Enymese are asking questions. And some
 - The Old Stones stand in the central Wurn Mountains, as in `wurn-mountains`. This page used to put them in Enymu's northern hills.
 - Neither state has a law against the Craven. In Nektuna custom and poverty hold them back. The page used to say that the law there discriminates.
 - Zaru and Kubuna are named as small ports, because the map paints both on the southern coast with shipping lanes.
+- The refusal at Sakkhebenu comes from `sakkhebenu`.

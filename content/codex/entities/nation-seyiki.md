@@ -18,7 +18,7 @@ relations:
 A distributed nation of dragonfly-riding gnomes living among the Chakatann pillars—the massive stone monuments left by the fallen Postronamas Empire in the western Piktiniti Desert.
 
 ### Overview
-Seyiki isn't a single city but a network of pillar-communities, each hosting between 200 and 2,000 gnomes in carved chambers along the pillar sides. The pillars rise hundreds of feet from the desert floor, and the Seyiki have adapted to vertical life: children learn to fall (safely, using wingsuit-robes) before they learn to climb.
+Seyiki isn't a single city but a network of pillar-communities, each hosting between 200 and 2,000 gnomes in carved chambers along the pillar sides. The largest, Tilinki, has 2,000 in its pillar and 3,000 more in a mud-brick town at its foot. The pillars rise hundreds of feet from the desert floor, and the Seyiki have adapted to vertical life: children learn to fall (safely, using wingsuit-robes) before they learn to climb.
 
 Below many pillars lie saltwater lakes—remnants of ancient seas now trapped in desert basins. The giant dragonflies the Seyiki ride have adapted to tolerate saltwater, using the lakes as breeding grounds.
 
@@ -49,14 +49,14 @@ Seyiki warriors are fantastic fighters despite their small size. Their combat do
 The dragonfly-mounted cavalry is feared across the region. War-dancer breeds are fast, maneuverable, and aggressive. A Seyiki warband can harry an army indefinitely, picking off stragglers, raiding supply lines, and never committing to a fight they might lose.
 
 ### Relations
-**Jüt:** Primary trading partner. The coastal city is the Seyiki's window to the wider world. Relations are commercial and cordial.
+**Jüt:** Primary trading partner. The coastal city is the Seyiki's window to the wider world. Relations are commercial, and were cordial until last winter, when riders from Narodo took barley from a warehouse in the city and a guard died. Jüt now fines every Seyiki load.
 
 **The Orc States:** Distant but wary. The orcs control the inland Westwilds; the Seyiki control the desert pillars. Neither has much the other wants, so conflict is rare.
 
 **Treasure Hunters:** A constant irritation. Outsiders seeking crystal cores are tolerated if they ask permission; those who try to claim pillars by force discover why the Seyiki have held this territory for millennia.
 
 ### Notable Locations
-See atlas entry for Chakatann. The pillars themselves are the notable locations—each one a vertical village with its own character, history, and specializations.
+See atlas entry for Chakatann. The pillars themselves are the notable locations—each one a vertical village with its own character, history, and specializations. The main towns are [[manual-mpig9391-hguod|Tilinki]], [[narodo|Narodo]], [[pelemele|Pelemele]], [[alasoko|Alasoko]], [[fonorati|Fonorati]], [[leroko|Leroko]] and [[bhuku|Bhuku]].
 
 ### Player Hooks
 - Hire Seyiki guides to cross the Piktiniti safely
@@ -64,3 +64,7 @@ See atlas entry for Chakatann. The pillars themselves are the notable locations�
 - Join a Reaping—outsiders who prove themselves worthy earn Seyiki respect
 - Investigate a pillar whose crystal core has begun humming *wrong*
 - Mediate a dispute between pillar-communities threatening to escalate into inter-pillar war
+
+<!-- author-notes -->
+- Tilinki's ground town and the fine in Jüt come from `tilinki` and `narodo`. The page used to call relations with Jüt cordial.
+- The seven towns are the ones painted on the map.

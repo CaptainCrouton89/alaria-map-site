@@ -16,7 +16,7 @@ review:
   aiWritten: false
   archetype: ai-ok
   action: keep
-  notes: "Coherent, on-theme dragon-domain region. Map confirms mountain territory NW of Thespia. Border claims mostly match: Thespia SE/E (correct), Deadwalk W/NW (correct). Glorin SE per prose but map labels GLORIN to the S."
+  notes: "Coherent, on-theme dragon-domain region. Map confirms mountain territory NW of Thespia. Borders follow the map: Thespia SE, Glorin S, Deadwalk W."
 ---
 The domain of Morgnor, an ancient earth-attuned dragon who rules over Etherweaver goblins in the Wurmspine Mountains northwest of Thespia. The goblins mine precious metals and enchant them for the dragon's ever-growing hoard.
 
@@ -36,10 +36,11 @@ The goblins here are Etherweavers—born with attunements to time, void, force, 
 
 #### Borders
 
-- **East**: Thespia (formerly paid tribute; Queen Akta has stopped)
-- **Southeast**: Glorin (hiding massive gold wealth; Morgnor has noticed)
-- **Northwest**: Deadwalk (wasteland)
+- **Southeast**: Thespia (formerly paid tribute; Queen Akta has stopped)
+- **South**: Glorin (hiding massive gold wealth; Morgnor has noticed)
+- **West**: Deadwalk (wasteland)
 - **North**: Mountains continuing toward the coast
 
 <!-- author-notes -->
 - The towns are spelled as painted: Shegwat, Notwurst and Scundl (were Shegaat, Norwun and Scuilli). Lagunas, Telleni and Goldir are not painted and look like misreadings of Lyzuras, Tefferi and Gobon. Kilkoos and Ioket were missing.
+- The border list follows the map and this page's own relations. It used to have Thespia east, Glorin southeast and Deadwalk northwest.

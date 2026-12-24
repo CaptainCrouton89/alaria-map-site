@@ -8,7 +8,8 @@ zoomLevel: 3
 tags: ["mountains", "geography"]
 sources: ["all_sections_formatted/Rimihuica.md#L1476"]
 relations:
-  - { rel: spatial, kind: within, target: "2484" }
+  - { rel: spatial, kind: within, target: "2462" }
+  - { rel: spatial, kind: borders, target: "2484", note: "south" }
   - { rel: culture, kind: inhabitedBy, target: "race-human-stone-men" }
 ---
 The Wurn Mountains are the eastern alpine stretch of the Wurmspine and form Enymu's northern border. They are home to the Stone Men, a human people with gray skin as hard as rock, who live in isolated valleys below the peaks and want to be left alone. They also hold the passes, so anyone crossing the range has to deal with them.
@@ -35,7 +36,7 @@ Most of them are herders. Their sheep and goats graze the alpine meadows and pro
 
 Stone Men communities are scattered through the valleys. Most are a cluster of stone houses around a central meeting hall, and a village of a few hundred people counts as large.
 
-Grayhaven is the largest, with perhaps 800 residents. It controls the main pass between Enymu and the territories beyond. High Watch is a fortress-village overlooking the northern approaches, and its people consider themselves guardians against whatever lies past the mountains.
+Grayhaven is the largest, with perhaps 800 residents. It controls the main pass between Enymu and the territories beyond. High Watch is a fortress-village overlooking the northern approaches, and its people consider themselves guardians against whatever lies past the mountains. Mygon, Sharn and Alinguard lie in the western valleys, and Shadorn, Sheprun, Tinrel and Daplock in the eastern ones. Daplock keeps a lookout post over a northern valley that High Watch cannot see.
 
 ### The Old Stones
 
@@ -47,9 +48,9 @@ The ring is made of the same deep stone as the titan crystals that grow among th
 
 ### Relations with Enymu
 
-Trade with the lowlands is regular but unfriendly. The Stone Men bring wool, cheese, and mountain herbs to lowland markets and buy metal tools, grain, and the occasional luxury. Both sides profit, and neither pretends to like the other. Lowlanders are unsettled by the Stone Men's gray skin, blunt speech, and unfamiliar customs. The Stone Men think lowlanders are soft, dishonest, and too concerned with appearances.
+Trade with the lowlands is regular but unfriendly. The Stone Men bring wool, cheese, and mountain herbs to lowland markets and buy metal tools, grain, and the occasional luxury. Some of the herders bring their flocks down to winter at Nenusir. Both sides profit, and neither pretends to like the other. Lowlanders are unsettled by the Stone Men's gray skin, blunt speech, and unfamiliar customs. The Stone Men think lowlanders are soft, dishonest, and too concerned with appearances.
 
-Occasionally a band of Stone Men raids lowland farms. Most raiders are young warriors proving themselves, though some bands are organized and come for wealth. Enymu's army responds, there is fighting, and eventually the two sides negotiate. This has been going on for centuries. Neither side wants a full war, because the Stone Men can't conquer the lowlands and Enymu can't pacify the mountains.
+Occasionally a band of Stone Men raids lowland farms. Most raiders are young warriors proving themselves, though some bands are organized and come for wealth. Enymu's army responds, there is fighting, and eventually the two sides negotiate. Late each autumn the raiders come down to Djenoru, recite what they took, and pay for it in wool and cheese. This has been going on for centuries. Neither side wants a full war, because the Stone Men can't conquer the lowlands and Enymu can't pacify the mountains.
 
 ### Beyond the mountains
 
@@ -84,3 +85,5 @@ Beasts hardened by the same Earth surge that made the Stone Men. Their hide is g
 Creatures known elsewhere in the Wurmspine, such as the mosscony and the skelter, under local names.
 
 Descendants of the grafted beasts, if those are what came down.
+- Region: the painted border of Enymu runs south of the range, so it is within the Wurmspine, like the Fireknife and Fleimrut Mountains. It used to be within Enymu.
+- The seven villages are the ones painted in the range. Grayhaven and High Watch have no pins.

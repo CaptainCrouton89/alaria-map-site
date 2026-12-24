@@ -29,8 +29,11 @@ Qet Yemani's territory is defined by three major terrain types: the elevated for
 - **South**: Borders Eoga, where the Misty Marsh begins
 - **West**: The Hills of Anaotki and Hekat Valley mark the transition to the western highlands
 
-The **Hekat River** flows south through the western portion of Qet Yemani, draining the Hekat Valley. The **Greenflow** runs along the northeastern border with Da Trang.
+The **Hekat River** flows north through the western portion of Qet Yemani, draining the Hekat Valley. It crosses into the [[872|United Free Nations]] and joins the river that passes [[425|Alacayir]]. The **Greenflow** runs along the northeastern border with Da Trang.
 
 #### Swamps and Marshes
 
 Qet Yemani's territory includes four major wetlands:
+
+<!-- author-notes -->
+- The map paints the Hekat flowing north into the United Free Nations. The page used to say south.

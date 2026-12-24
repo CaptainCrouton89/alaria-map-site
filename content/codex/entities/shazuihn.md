@@ -21,11 +21,11 @@ review:
   action: keep
   notes: "Shazuihn: orc state, geothermal Scorches NE. Matches map placement [156,164] interior/eastern Westwilds. Interior members for own worker."
 ---
-The easternmost orc state, occupying the borderlands where the Wildwood thins into the Steppe of Aziirn. The Shazuihni are boar-riding raiders who attack constantly and build nothing permanent. They're the most feared and least understood of the six orc nations.
+The easternmost orc state, occupying the borderlands where the Wildwood thins into the Steppe of Aziirn. The Shazuihni are boar-riding raiders who attack constantly and build little that lasts. They're the most feared and least understood of the six orc nations.
 
 #### Geography
 
-Shazuihn isn't truly a territory in the conventional sense—it's wherever the boar-riders happen to be. Their "land" consists of the forest margins, scattered woodland patches, and the western edge of the steppe where their herds graze.
+Shazuihn isn't truly a territory in the conventional sense—it's wherever the boar-riders happen to be. Their "land" consists of the forest margins, scattered woodland patches, and the western edge of the steppe where their herds graze. There are a dozen towns in it, and one of them, Tokakh, moves to a fresh clearing every fifth spring.
 
 **The Rooting Grounds:** Semi-permanent camps where the boar herds graze and breed. These shift seasonally but remain sacred to the Shazuihni. Attacking the Rooting Grounds is the surest way to provoke unified Shazuihni retaliation.
 
@@ -55,3 +55,4 @@ If anyone ever united or eliminated the Shazuihni, the entire regional dynamic w
 
 <!-- author-notes -->
 - The Scorches lie to the northeast (was north) and burn at midday (was unpredictably), matching `scorches`.
+- The map paints twelve towns. The page used to say that the Shazuihni build nothing permanent. The moves of Tokakh come from `tokakh`.
