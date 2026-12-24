@@ -22,7 +22,7 @@ The spires make the range appear more impassable than it actually is. The gaps b
 
 **Rosensaw Pass** (western) is the most heavily traveled, connecting the Gaplands directly to the northern Shasalassere approaches. The pass was cleared and maintained by the original Rosensaw settlers four generations ago.
 
-**Birintine Gap** (central) follows the river of the same name south toward Birintine Lake and The Glog. The route is less developed than Rosensaw Pass but provides access to the logging regions.
+**Birintine Gap** (central) follows the river of the same name north toward Birintine Lake and The Glog. The route is less developed than Rosensaw Pass but provides access to the logging regions.
 
 **Eastern Needle** (eastern) offers a secondary route to the Shasalassere Way, useful when the main pass is blocked by weather. The eastern route is steeper and narrower, passing between some of the tallest spires in the range.
 
@@ -63,3 +63,6 @@ The real hazards are environmental:
 **The Singing Spire**: One particular pinnacle has begun producing sounds that listeners interpret as words—not the usual wind-harmonics but what seems like speech in an unknown language. A hermit who lived near the spire has disappeared. Scholars and Compact security are both interested in investigating.
 
 **The Climber's Challenge**: A wealthy patron is offering a substantial prize for the first successful ascent of Rosensaw's Needle, but only if accomplished within the next month, before the seasonal weather closes the high routes. Several climbing teams are assembling. Not all of them plan to win through skill alone.
+
+<!-- author-notes -->
+- The Birintine River flows north to Birintine Lake (the-birintine-river), so Birintine Gap runs north.

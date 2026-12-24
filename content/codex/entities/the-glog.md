@@ -37,7 +37,7 @@ Birintine Lake lies in the forest's western reaches, fed by the Birintine River 
 
 Lake Morgan sits in the northwestern corner of the forest and is drained by the Erginya River, which flows north to the sea. It is colder and deeper than Birintine Lake, and the forest around it is particularly dense. Local legend holds that something besides fish lives in the depths, something big enough to capsize a boat that strays too far from shore.
 
-The Lonely Lakes form a chain across the northern forest and may once have been a single larger body of water. They are called lonely because nothing seems to live in or around them. The lakes are empty of fish. Even the waterfowl pass them by, and animals go elsewhere to drink. The water is clear, cold, and perfectly still. Most travelers avoid the lakes.
+The Lonely Lakes form a chain near the northeastern coast, beyond the edge of the trees, and may once have been a single larger body of water. They are called lonely because nothing seems to live in or around them. The lakes are empty of fish. Even the waterfowl pass them by, and animals go elsewhere to drink. The water is clear, cold, and perfectly still. Most travelers avoid the lakes.
 
 ### Settlement
 
@@ -55,7 +55,7 @@ The forest fills the ground between the Gaplands to the west and The Screech to 
 
 The Northern Shore follows the coastline and avoids the forest entirely, but it requires boats or a difficult scramble across tidal flats. It is the safest route and the longest.
 
-The Glog Road cuts directly through the forest along higher ground, which is damp where the rest is flooded. Cairns mark the way, and the travelers who use the road do what little maintenance it gets. The crossing takes roughly four days on foot and passes within twenty miles of Shimmer Lake.
+The Glog Road cuts directly through the forest along higher ground, which is damp where the rest is flooded. Cairns mark the way, and the travelers who use the road do what little maintenance it gets. From the Birintine River to the foothills of The Screech is about 240 miles by road, roughly thirteen days on foot. A deep bay divides the forest, and the road crosses its southern inlet where the water is about six miles wide. Fishing crews ferry travelers over in summer. At other times people walk around the end of the inlet through the foothills, which adds about twenty miles and at least a day. The last stretch passes within twenty miles of Shimmer Lake.
 
 The Southern Edge skirts the forest along the foothills of The Screech and the Shasalassere Mountains. It is drier than the road but longer, and the mountain approaches have their own hazards.
 
@@ -77,3 +77,28 @@ Animals have been found dead near the Lonely Lakes, frozen solid although the ai
 
 <!-- author-notes -->
 - Pelera is Dark-attuned with dark emerald green scales (creature-pelera, `The Shadow in the Forest` and `Appearance`). Calling her a green dragon suggests poison breath (creature-dragons, `The forms a dragon takes`). The loggers leave part of their harvest rather than their catch, and the offerings disappear without anyone seeing Pelera collect them, as in creature-pelera.
+- The road was "four days" on this page. Birintine Lake is 157 miles in a straight line from Shimmer Lake, and the road has to go around or across the bay, so the crossing is now about 240 miles with the ferry and 260 without it, measured along the painted coast, at about 18 miles a day. The bay that divides the forest is painted on the map.
+
+Possible answers: What emptied the logging camp?
+
+Shasalassere mermaids took the crew. Their flooded tunnels extend north under The Glog, and the camp had dug a new well that broke into one. The crew went one or two at a time over several nights, which is why there are no bodies and no sign of a fight.
+
+A family of the Rosensaw Compact marched them away. It is secretly cutting a route through the Pinnacles that avoids the Compact's passes and needed experienced crews who would not be missed until autumn. The loggers are alive, under guard, and digging.
+
+Pelera has them, and this time she wants workers. She is holding the crew at Shimmer Lake to raise something from the submerged structure, and she will let them go or eat them once it is out.
+
+Possible answers: What is in Lake Morgan?
+
+One enormous eel. It feeds beside a titan bone in the lakebed and has grown for centuries without dying. It strikes at the shadows of boats because it takes them for rivals.
+
+A guardian of worked stone. It stands on the roof of a drowned watchtower from before the Sundering and hits anything that passes directly over the building. A boat that keeps to the shore is never touched, and the scholar's expedition would be anchored right above it.
+
+A crippled dragon hiding from Pelera. It cannot fly and it cannot leave. The fishing families at the mouth of the Erginya bring it food, it keeps strangers off the lake, and they refuse to talk about it because Pelera would kill them all if she knew.
+
+Possible answers: What freezes the animals at the Lonely Lakes?
+
+A frostwalker lies on the bottom of the largest lake. It came ashore on ice long ago and sank. It draws the heat out of any warm creature that stands at the water's edge, and has emptied the lakes the same way.
+
+The water does it. Cold-Kethic seeps up through the lakebed and stays liquid until something living drinks it, then freezes the drinker from the inside. It keeps this property in a sealed bottle, and that is what the other parties want.
+
+An inscription does it. A Deoric working beneath the lakes holds a chamber shut by freezing whatever comes near it, and it spends the life of each animal it kills to keep working. The wildlife is gone, so its hold is weakening, and one of the other parties plans to feed it people.

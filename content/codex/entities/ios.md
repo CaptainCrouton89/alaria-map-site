@@ -68,3 +68,19 @@ Capsa stands on the Dipindre between Todakres and Tolosa, where it can control t
 <!-- author-notes -->
 - River geography corrected to the painted map. This page used to make the Nioplenese a tributary of the Dipindre, with Capsa at the confluence, Petras in the upper Dipindre valley and Rhodanos in the central valley. The map draws the Nioplenese running to the east coast, and draws Petras and Rhodanos on a separate, unnamed river that reaches Phylos Bay at Rhodanos. Capsa's control of "both waterways" became control of the Dipindre and the road drawn from Capsa through Tolosa to Methons.
 - The map labels read "Methons" and "Nioplenese". The pins `methous` and `naplonese` misspell them.
+
+Possible answers: Why are the dolls failing?
+
+Their charge is running out. The special stone held a trace of titan blood, and work uses it up. Dolls that have stood idle for years still move well, so the ruling families' ceremonial dolls are the most valuable ones left.
+
+Each doll holds the spirit of a quarryman, caught at the moment of his death. When the stone cracks the spirit is freed and crosses, and the doll stops. Repairing the cracks would keep the dolls working and the dead imprisoned.
+
+The last makers set a term on their service. The definition cut inside each doll names a number of years, and the dolls are stopping in the order in which they were made. Someone who can read Deoric could open one and find the date.
+
+Possible answers: How was the craft lost?
+
+One Petras family held the secret and told no one else. All of them died in a single quarry collapse. Their workshop was in the collapsed gallery and has never been dug out.
+
+The ruling families killed the makers, who had threatened to stop work. They seized a notebook they cannot read and still keep it in Todakres.
+
+The makers left when the special stone ran out. They went north to Moigos under other names, and their descendants there know enough of the craft to be useful and enough of the story to be afraid of Ios.

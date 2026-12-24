@@ -41,9 +41,9 @@ The cold air that flows off the plateau drives the weather across the rest of Ve
 
 Near the plateau's center is a shallow depression perhaps 20 miles across. Compasses go wrong here. Visitors suffer headaches and nausea, and they dream of drowning in ice. The cause is the piece of the third moon buried underneath.
 
-Alaria had three moons until the Ezz Rift, 12 million years ago. When the Rift flooded the world with Ezz, the third moon shattered. Most of the pieces burned up or fell into the oceans. One major fragment, perhaps a mile across, struck Selengreyb while it was still temperate land and buried itself deep in the bedrock. The glaciers formed over it later, and it now lies under hundreds of feet of ice.
+Alaria had three moons until the Ezz Rift, 12 million years ago. When the Rift flooded the world with Ezz, the third moon shattered. Most of the pieces burned up or fell into the oceans. One major fragment, perhaps a mile across, struck Selengreyb while it was still temperate land and buried itself deep in the bedrock. Cold was already spreading north from the pole, out of the prison described under the Akratian Plateau, but it had not come this far. When it did, glaciers formed over the fragment, which now lies under hundreds of feet of ice.
 
-The moon was made of something other than ordinary stone. The fragment still holds crystallized connections to the Astral Plane and the Elemental Planes, a property called concentrated planar resonance. It is magnetic, which is what disturbs the compasses. It also gives off low-level planar radiation, which causes the headaches and nausea. The dreams are the fragment's own memories of the moon's last moments as it fell.
+The moon was made of celestial glass, the material the titans used for the sun and the stars. The fragment no longer shines, but it still holds crystallized connections to the Astral Plane and the Elemental Planes, a property called concentrated planar resonance. It is magnetic, which is what disturbs the compasses. It also gives off low-level planar radiation, which causes the headaches and nausea. The dreams are the fragment's own memories of the moon's last moments as it fell.
 
 People who stay too long stop wanting to leave. They become convinced that the moon is about to tell them something important if they listen a little longer.
 
@@ -55,3 +55,5 @@ With a piece of the moon to study, magicians could develop new ways to travel be
 
 <!-- author-notes -->
 - Ezz Rift: the earlier text said the Rift created the planar stack. Locked canon has Azus closing the stack about 23.5 million years ago and the Rift flooding it with Ezz 12 million years ago, so the page now says the Rift flooded the world.
+- The third moon was celestial glass (plane-stars-suns-and-moons). Selengreyb is one of its real fragment sites.
+- The cold from Keth-Vorun reached Selengreyb after the Rift (akratian-plateau).

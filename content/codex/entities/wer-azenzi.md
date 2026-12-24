@@ -24,7 +24,7 @@ The terrain is dense boreal forest, old growth that has never been cut, canopy t
 
 The Riin built settlements throughout what is now Eyendra, and many of those settlements stood near the Wer Azenzi lakes. When the Riin merged with the forest, their presence didn't distribute evenly. It concentrated in certain places. The lakes are among the densest concentrations.
 
-This means the Riin are more present at Wer Azenzi than elsewhere in Eyendra. They aren't conscious or communicating, just there, in a way that can be felt. Standing at the shore of a Wer Azenzi lake produces a sensation of proximity, not being alone, even when you are. The feeling intensifies near certain lakes and at certain times, following patterns no one has successfully mapped.
+This means the Riin are more present at Wer Azenzi than elsewhere in Eyendra. They are dimly aware, the way a sleeper is aware of someone in the room, and they do not try to speak to visitors. The only person they call to is Ekri, the last of their people who is still separate, in her tower on the ice of Venalthier. Standing at the shore of a Wer Azenzi lake produces a sensation of proximity, not being alone, even when you are. The feeling intensifies near certain lakes and at certain times, following patterns no one has successfully mapped.
 
 #### What the Lakes Do
 
@@ -62,3 +62,6 @@ These rules are enforced through the same mechanisms as other pact terms: violat
 - **Someone came back changed.** A hunter who spent too long at Wer Azenzi has returned to Zor speaking fluent Riin, a language no living person knows. He doesn't remember learning it. He doesn't remember much of anything clearly. But he can read the Archive documents that have baffled scholars for centuries, and what he's reading is disturbing him.
 
 - **The pull has victims.** Multiple people from Zor have gone missing after reporting being drawn toward a specific Wer Azenzi lake. Their families want answers, but investigating means entering the lake region and possibly experiencing the pull firsthand. The council is debating whether to act and how.
+
+<!-- author-notes -->
+- The merged Riin are dimly aware. The page said they were not conscious, but ekri-towers has them calling to Ekri.

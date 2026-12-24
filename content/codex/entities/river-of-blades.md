@@ -15,4 +15,7 @@ No one boats the River of Blades. The glass would shred any hull within minutes.
 
 Despite—or because of—its dangers, the River of Blades attracts a specific clientele. Weaponsmiths prize volcanic obsidian for certain ritual blades, and the Glass Fields produce some of the finest natural specimens in Alaria. Collection expeditions from Durkarn make the journey several times a year, harvesting glass under the protection of heavily armored handlers. The obsidian trade is small but lucrative.
 
-The river empties into the strait through a delta of black sand—pulverized glass worn down by the current. The delta settlement, if it can be called that, is a seasonal camp of obsidian traders and the few pilots willing to navigate the eastern strait channels. They call the place Blackmouth, and it has no permanent structures.
+The river empties into the channel north of the Shargon Hills, south of the main Shrapnel Strait, through a delta of black sand, which is glass worn down by the current. The delta settlement, if it can be called that, is a seasonal camp of obsidian traders and the few pilots willing to work that channel. They call the place Blackmouth, and it has no permanent structures.
+
+<!-- author-notes -->
+- The river reaches the channel north of the Shargon Hills, separate from the main strait, as on the map and in shrapnel-strait.

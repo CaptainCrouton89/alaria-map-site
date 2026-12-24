@@ -2,7 +2,7 @@
 id: "4158"
 name: "West Whitewall"
 entityType: wilderness
-blurb: "The western end of the Whitewall, an ice cliff across southern Venalthier where the continental glaciers meet the sea. Nobody lives here, and falling ice can swamp small ships that come within a mile."
+blurb: "The western end of the Whitewall, an inland ice cliff on the northern edge of Venalthier's ice. It looks northeast over Tundra Oblivio, and a gap at its southeastern end is the easiest way up."
 coordinates: [55, 581]
 zoomLevel: 3
 tags: ["cliffs", "glacier", "geography"]
@@ -15,36 +15,35 @@ review:
   action: keep
   notes: "Trimmed For Travelers boilerplate; kept Geography, Character, Ice Shelf, Approaches, What Lies Beyond, and Comparison table."
 ---
-West Whitewall is the western end of the great Whitewall, a continuous ice cliff that stretches across southern Venalthier where the continental glaciers meet the sea. The Scepter Mountains disappear under the ice sheet here. Their last peaks show as nunataks, points of bare rock sticking up through the glacier, and past those the range is completely buried.
+West Whitewall is the western end of the great Whitewall, the line of cliffs where Venalthier's ice stops and Tundra Oblivio begins. It is a wall of glacier ice standing on dry land, and the nearest sea is about 160 miles to the west. To the northeast is flat permafrost. Behind the top of the wall, the ice plain of Morelous runs southwest toward the Crystal Coast.
 
-### Geography
+### The cliff
 
-West Whitewall runs for roughly 150 miles along the southwestern coast of Venalthier, where the glacier front meets the Dismar Deep. The cliffs rise 200-400 feet above the waterline and continue 100 feet or more below it. At the wall face the ice is typically 500-600 feet thick in total.
+West Whitewall runs for roughly 150 miles from northwest to southeast. Its face is bare ice, 200-400 feet high. At the northwestern end the coastal mountains sink beneath the glacier. The last peaks show as nunataks, points of bare rock sticking up through the ice, and past those the range is completely buried.
 
-The wall is the edge of a glacier that flows slowly from the interior ice cap to the sea. Chunks break off regularly and drift into the Dismar Deep as icebergs, and fresh ice moves forward to replace them. From a distance the wall looks still. Anyone close to it hears booming cracks carry across the water as new fissures open, then a crash when a section collapses.
+The wall is the edge of a glacier that creeps northeast out of the interior. As the ice behind pushes forward, pieces of the face lean out, crack and fall onto the tundra. From a distance the wall looks still. Anyone close to it hears booming cracks carry across the flats as new fissures open, then a crash when a section collapses. Broken ice lies in a belt along the foot of the cliff, and some of the blocks are as big as houses. In the brief summer thaw the belt melts into shallow streams that freeze again within weeks.
 
-East Whitewall belongs to the same glacial system, but there the ice covers a rock cliff and is fairly stable. The Nabuhe dwarves have carved homes into it, and their Frostfire mines control the region's supply of heat. Reaching them is difficult, but the routes are established.
+East Whitewall belongs to the same glacial system, but there the ice covers a rock cliff and is fairly stable. The Nabuhe dwarves have carved homes into it, and their Frostfire mines control the region's supply of heat. Nobody can do the same here. A tunnel cut into West Whitewall would reach the face with the moving ice and fall with it. The few rock outcrops are too small and exposed for a settlement, and the wall has no Frostfire.
 
-Anything built on West Whitewall would eventually fall into the sea with the ice. The few rock outcrops are too small and exposed for a settlement. The wall has no Frostfire or other useful resources and no strategic value. Travelers come to see it or to get past it, and use it as a landmark for the end of habitable land.
+Birds avoid nesting on a face that can give way at any moment, and there is nothing at its foot for them to eat. Few places on the surface of Alaria have less life. Between crashes of falling ice, the only sounds are the groan of the glacier and the wind.
 
-The ice can give way at any moment, so birds avoid nesting on the face and seals stay off the ice below it. Few places on the surface of Alaria have less life. Between crashes of falling ice, the only sounds are the groan of the glacier and the wind.
+### The gap
 
-### The ice shelf
+At its southeastern end West Whitewall breaks off, and the cliffs that lead on to The Face start again about 13 miles farther east. Between the two, the glacier comes down to the tundra as a long slope. It is the easiest way onto the ice from the north. Everywhere else along West Whitewall a party has to climb the face.
 
-South of the wall face, the glacier continues underwater and resurfaces as a floating ice shelf. The shelf extends 20-30 miles into the Dismar Deep before it breaks up into separate icebergs.
+The slope is cut by crevasses. New snow bridges them every winter, and a bridge that held a loaded sled last year may not hold a person this year. A careful party with ropes and probing poles needs two days to reach the top.
 
-Most of the shelf is flat and solid enough to walk on, but crossing it is dangerous. Crevasses open without warning, and pressure ridges block the way entirely in places. Ice that looks solid may be only inches thick over deep water. Sections also break away and drift out to sea with anyone who is standing on them. Ships stay well clear of the shelf because of the icebergs it sheds.
+The gap matters because of who does not control it. The Nabuhe charge for Frostfire and take tolls at Scepter Gap on the road to the coast. A party that comes up here from Tundra Oblivio can cross Morelous without paying them. The outcasts of Morya use the gap when they have something to sell on the coast, or when they have stolen Frostfire and want to be rid of it. The Nabuhe have a second reason to dislike this traffic. Anyone at the top of the slope can walk east along the cliffs to The Face, where the Nabuhe do not want visitors. They sometimes post a pair of watchers above the slope in good weather, and the watchers offer to guide strangers somewhere else.
 
 ### Approaches
 
-Ships can approach from the west, across the Dismar Deep, and view the wall from a safe distance. Coming closer than a mile is risky. Falling ice can raise waves that swamp small vessels, and ice extending underwater from the wall can damage a hull. There is no way ashore from the water.
+From the north, travelers cross Tundra Oblivio. The tundra has no shelter and no landmarks until the wall itself comes into view as a white line along the horizon. The usual mistake is to camp in the lee of the cliff, which keeps off the wind and stands directly under the falling ice. Anyone who knows the wall stays at least half a mile from the face.
 
-From the north, the glacier rises gradually out of Tundra Oblivio, and permafrost gives way to ice sheet over 10-15 miles. Crevasses become more frequent along the way, until it is obvious that the ice ahead is impassable. Travelers on foot can get within view of the wall face but cannot safely reach the edge.
+From the northwest, travelers can follow the edge of the mountains to the place where rock disappears under ice. The ground becomes more dangerous the farther they go, because the glacier is thin over the buried ridges and full of cracks.
 
-From the northwest, travelers can follow the edge of the southern Scepter peaks to the place where ice meets rock at the wall. The ground becomes more dangerous the farther they go, as the mountains sink beneath the glacier.
+From Morelous, on the ice side, the edge is hard to see. The plain slopes gently down toward it and then ends. Wide cracks run parallel to the edge for several hundred yards back, and each marks a piece of the cliff that will be the next to fall.
 
-### The polar ocean
-
-South of the ice shelf and its icebergs, the Dismar Deep opens toward the polar ocean. Few ships have gone that way, and none has explored it extensively. Their crews report endless ice floes, persistent fog, and magnetic anomalies that make navigation unreliable.
-
-Rumors persist of land beyond the ice, either islands or a southern continent, glimpsed through breaks in the fog. Nobody has confirmed a sighting.
+<!-- author-notes -->
+- Location: the page used to describe a sea cliff on the Dismar Deep with an ice shelf and icebergs. The painted cliff is inland, between Tundra Oblivio and Morelous, so the page now describes that. The floating ice, the polar ocean and the rumored southern land are on akratian-plateau, whose painted edge is a sea cliff.
+- The painted cliff line has a break of about 13 miles between West Whitewall and the cliffs of The Face. The gap section describes that break.
+- The coastal range at the northwestern end is labeled Srendar Mountains on the map. wilderness-scepter-mountains describes the same coast under the name Scepter Mountains, so this page leaves the range unnamed.

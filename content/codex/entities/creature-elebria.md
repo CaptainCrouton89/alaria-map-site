@@ -93,3 +93,11 @@ One of the fire elementals near the convergence has grown too large for Elebria 
 
 <!-- author-notes -->
 - This page used to call Elebria the oldest of the three Pindolin dragons. `creature-oboros-the-cunning`, `oboros-the-cunning` and `2306` (Pindolin Islands) all give that to Oboros, so the opening now says she was the first to settle, which matches the History section here and on `2306`.
+
+Possible answers: Why does Elebria isolate herself?
+
+She was the "burning terror". She lost control of her own heat in the Dragon's Spine and burned settlements she had not meant to touch, along with the only other dragon she had ever let live near her. She stays where nothing around her can burn, and she kills visitors quickly because she fears being near them for long.
+
+She is wounded. A titan-bone spearhead is lodged under her breastbone, and only the heat of the convergence keeps the wound closed. If the Furnace goes on cooling she will begin to die, and she will then have to accept help from someone who can reach the spearhead.
+
+She is guarding something. The larger elemental she killed before it was complete keeps trying to form again, and each attempt is stronger. She drives ships off because living creatures close to the convergence feed it. The "burning terror" was the first one, which she chased to the islands and killed there.

@@ -13,6 +13,9 @@ The western coast of SW Urok curves inward to form Phiona Bay, a broad shallow a
 
 Phiona Bay is treacherous for the unwary. Sandbars shift with the seasons, submerged rocks lurk where charts say clear water should be, and the currents run strange near the river mouths. Local pilots know the channels; outsiders founder. The fishing villages along the shore make good money guiding merchant ships to safe anchorage—and salvaging those that didn't pay for guidance.
 
-The Vyandrik River empties into the bay's northern reach, wide and slow and navigable for shallow-draft vessels. The Prelapon joins it from the south, faster and prone to seasonal flooding. Together they drain most of the Pearly Mountains' western slopes, carrying silt that builds the sandbars and makes the bay's navigation so unpredictable.
+The Thyogres River enters the bay from the east, wide, slow and deep enough for heavy cargo vessels, so most of the ships that hire pilots are bound for its mouth. The Suverain comes in from the south out of the Tyberoskos forest. It is smaller and wilder, and boats cannot rely on it. Both rivers carry the silt that builds the sandbars and makes the bay's navigation so unpredictable.
 
 On feast days commemorating Phiona's Walk, small boats with candle-lit shrines drift across the bay after sunset. Some say the candles burn for days without going out. Others say that's just good wax and wishful thinking.
+
+<!-- author-notes -->
+- The rivers that enter the bay are the Thyogres and the Suverain, as on the map. The page used to name the Vyandrik and Prelapon, which reach the coast farther north.

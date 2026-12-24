@@ -2,7 +2,7 @@
 id: "2283"
 name: "Mountainveil"
 entityType: city
-blurb: "A hidden fortress in the southern Dragon's Spine, built four centuries ago by survivors of the Kingdom of Vael after Kanzekill destroyed their realm."
+blurb: "A hidden fortress in the western Dragon's Spine, built a little over four centuries ago by survivors of the Kingdom of Vael after Kanzekill destroyed their realm."
 coordinates: [309.75, 537.15]
 zoomLevel: 5
 tags: ["fortress", "hidden", "force-leyline", "vael"]
@@ -11,7 +11,7 @@ relations:
   - { rel: spatial, kind: within, target: "2201" }
   - { rel: culture, kind: inhabitedBy, target: "race-human-vaelish" }
 ---
-A hidden fortress in the southern Dragon's Spine, built four centuries ago by survivors of the Kingdom of Vael after Kanzekill destroyed their realm. Mountainveil uses the Force leyline to render itself unreachable. It can still be seen, but subtle misdirections turn away anyone who draws near.
+A hidden fortress in the western Dragon's Spine, built a little over four centuries ago by survivors of the Kingdom of Vael after Kanzekill destroyed their realm. Mountainveil uses the Force leyline to render itself unreachable. It can still be seen, but subtle misdirections turn away anyone who draws near.
 
 #### The Veil
 
@@ -29,7 +29,7 @@ Mountainveil itself is unremarkable, a stone fortress built into a cliffside, la
 
 What makes Mountainveil extraordinary is what it contains:
 
-**The Survivors of Vael**: Descendants of the kingdom Kanzekill destroyed, now five centuries removed from the original refugees. They've maintained their identity, their rituals, and their purpose: keep the dragon's name hidden, keep the fortress secret, wait for... something. The original plan, if there was one, has been lost to time. Now they simply endure.
+**The Survivors of Vael**: Descendants of the kingdom Kanzekill destroyed, now a little over four centuries removed from the original refugees. They've maintained their identity, their rituals, and their purpose: keep the dragon's name hidden, keep the fortress secret, wait for... something. The original plan, if there was one, has been lost to time. Now they simply endure.
 
 **The Enumerable Riches**: The treasure Kanzekill seeks isn't gold; it's the accumulated knowledge of Vael, including the ritual that stole her true name. Books, artifacts, magical implements salvaged during the flight. And somewhere among them, the vessel containing the name itself.
 
@@ -69,8 +69,11 @@ Mountainveil is stable but stagnant. Several pressures threaten to shatter the e
 
 #### Location
 
-Mountainveil lies somewhere in the southern Dragon's Spine, within a day's flight of Kanzekill's lair. The exact location is unknown to everyone outside the fortress, and to most inside, who have never left and couldn't retrace the route if they tried.
+Mountainveil lies in the western Dragon's Spine, about 65 miles east of Kanzekill's lair. The exact location is unknown to everyone outside the fortress, and to most inside, who have never left and couldn't retrace the route if they tried.
 
 The Force leyline passes directly beneath it, continuing east toward the city-state that bears the fortress's name: Mountainveil the city, which has no connection to Mountainveil the fortress beyond an ironic coincidence of naming.
 
 See also: Kanzekill
+
+<!-- author-notes -->
+- Moved from "southern" to "western" Dragon's Spine to match the map: 64.3 miles east of Kanzekill's lair. Vael fell a little over four centuries ago on every page.

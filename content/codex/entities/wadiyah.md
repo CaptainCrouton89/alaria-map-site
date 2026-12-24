@@ -27,7 +27,8 @@ The southernmost and most isolated of the Kingdoms of Fire. While other kingdoms
 
 Wadiyah occupies the southern tip of the Neferati peninsula:
 - **North**: Gissemari
-- **South, East, and West**: Open ocean
+- **East**: The Kana Jakel Mountains
+- **South and West**: Open ocean
 
 The most isolated of the four kingdoms, separated from the others by mountains and distance. This isolation has bred independence, and resentment.
 
@@ -106,3 +107,6 @@ Unlike the other kingdoms, Wadiyah's military isn't defensive. It's built to att
 **With Gissemari**: Cold. Prince-Consort Vhelan's artistic focus seems frivolous to Khalira. She has no use for beauty that doesn't serve the cause.
 
 **With Tarkhon**: None. Wadiyah has no diplomatic relationship with Tarkhetan, no merchants in its markets, no presence at court. Khalira refuses to engage with the thieves who stole the Neferati empire.
+
+<!-- author-notes -->
+- The eastern side is mountains on the map (the Kana Jakel range), not coast.

@@ -27,7 +27,7 @@ The Kharvorn Mountains are a massive diagonal range that defines the heart of Cl
 
 - **Northwest terminus**: Meets the eastern tip of the Nysanna Range at approximately a 120-degree angle
 - **Southeast terminus**: Ends near Adron, where the mountains give way to the coastal states of the Middle Sea
-- **North**: The Celedrim Plains and their forests (Winterwood, Plutochranes) lie beyond the range
+- **North**: The Celedrim Plains and their forests (Winterwood, Plutachranes) lie beyond the range
 - **South**: The temperate Middle Sea region and its coastal kingdoms
 
 #### Climate Barrier
@@ -45,7 +45,7 @@ The Kharvorn comprises numerous distinct mountain ranges along its length, from 
 - **Gymelstik**
 - **Argysis** (Winterwood Forest lies to its north)
 - **Hephake**
-- **Myorna** (Plutochranes Forest lies to its north)
+- **Myorna** (Plutachranes Forest lies to its north)
 - **Ngül**
 
 ### Political Climate
@@ -66,7 +66,7 @@ TODO
 
 #### Egül Mountains
 
-A sub-range of the Kharvorn Mountains, positioned north of the giant-infested basin that lies between Camaran (to the west) and Adron (to the south). This region is remote and treacherous, avoided by most travelers.
+A sub-range of the Kharvorn Mountains, positioned east of the giant-infested basin that lies between Camaran (to the west) and Adron (to the south). This region is remote and treacherous, avoided by most travelers.
 
 ##### Nedgar's Castle
 
@@ -138,10 +138,13 @@ The northern arm of the Gül Mountains, forming the upper boundary of the Breidl
 
 #### Geography
 
-The Ngül are lower and more weathered than the central Kharvorn peaks, their slopes gentled by millennia of wind and ice. Deep valleys cut between the mountains, providing sheltered grazing land for the giant herds. The northern faces drop steeply toward the lowlands of Camaran and Adron.
+The Ngül are lower and more weathered than the central Kharvorn peaks, their slopes gentled by millennia of wind and ice. Deep valleys cut between the mountains, providing sheltered grazing land for the giant herds. The northern faces drop steeply toward the Plutachranes Forest. The basin lies to the south, with the lowlands of Camaran and Adron beyond it.
 
 #### Giant Holdings
 
 Most Güli clans maintain permanent winter lodges in the Ngül valleys—massive stone structures sized for giants, often built into cliff faces or around natural hot springs. Summer sees the clans disperse across the basin to follow their herds, but winter draws them back to ancestral territories passed down through generations.
 
-The largest concentration of giants lives in the eastern Ngül, near Gülheim. Proximity to the king brings prestige (and obligations), making these territories the most contested in inter-clan politics.
+The largest concentration of giants lives at the southwestern end of the Ngül, near Gülheim. Proximity to the king brings prestige (and obligations), making these territories the most contested in inter-clan politics.
+
+<!-- author-notes -->
+- The Egül are east of the basin, Camaran and Adron are south of the Ngül, and Gülheim is at the southwestern end of the Ngül, as on the map.

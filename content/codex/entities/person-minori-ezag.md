@@ -13,7 +13,7 @@ review:
 An extremely powerful and thoroughly insane druid who dwells in the northeastern Elder Wilds, where three Anchor Trees stand in unusual proximity.
 
 ### Nature
-Minori Ezag's age is unclear but certainly measured in centuries, possibly millennia. Their gender is ambiguous or perhaps irrelevant—they have lived alone in the wilderness so long that such distinctions seem to have lost meaning. They are one of the greater druids, immortal unless killed by violence.
+Minori Ezag is older than any record. Their gender is ambiguous or perhaps irrelevant—they have lived alone in the wilderness so long that such distinctions seem to have lost meaning. They are one of the greater druids, immortal unless killed by violence.
 
 Their power is immense. Their sanity is not.
 
@@ -27,4 +27,5 @@ Travelers who pass too close to their territory find themselves... redirected. N
 ### The Three Trees
 The three Anchor Trees near Minori Ezag's territory are the only ones in the Elder Wilds that stand so close together—within a few hundred yards of each other. Some speculate that Minori Ezag has become attuned to the collective consciousness of the Anchor Trees—that they hear what the trees remember, perceive what the trees perceive. Whether the druid chose this location because of the trees, or whether their presence has somehow caused the unusual proximity, is unknown.
 
-See: Elder Wilds - Minori Ezag
+<!-- author-notes -->
+- Druids arrived with the Ezz flood about twelve million years ago and do not age (faction-druids), so the page no longer gives an age in centuries or millennia.

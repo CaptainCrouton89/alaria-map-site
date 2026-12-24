@@ -22,7 +22,7 @@ The region's defining feature is accessibility. Three major routes converge here
 
 **The Glog Road** leads east through the forest toward The Screech and the eastern coast.
 
-**The Rosensaw Pass** runs south through the Pinnacles, providing access to the Shasalassere region and eventually to the routes leading to the Shrapnel Strait.
+**The Rosensaw Pass** runs south through the Pinnacles, to the Shasalassere Mountains and over them to the south coast, where ships put in from late spring until the autumn storms and carry travelers west to the Shrapnel Strait.
 
 This convergence makes the Gaplands strategically important despite their modest size. Whoever controls the crossroads controls movement along the southern Dragon's Spine.
 
@@ -87,3 +87,6 @@ The system is stable but increasingly resented. The Compact's tariffs have risen
 **The Third Road**: A surveyor claims to have found a pass through the Pinnacles that would bypass the existing Rosensaw Pass entirely, allowing traffic to avoid Compact tariffs. Multiple parties want the surveyor's maps—including the Compact, who want them destroyed.
 
 **Dragon Diplomacy**: Pelera has been ranging further west than usual, and the Compact is considering whether to negotiate, fight, or flee. They're looking for people with dragon experience to advise them—or to deliver a message to the dragon herself.
+
+<!-- author-notes -->
+- The Shrapnel Strait is about 480 miles west. The road through Rosensaw Pass ends on the south coast, and the rest of the journey is by ship.

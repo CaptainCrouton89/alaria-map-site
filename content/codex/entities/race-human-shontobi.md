@@ -4,7 +4,7 @@ name: "Shontobi"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "Honor-bound samurai people of the great plains who ride griffons and sacred eagles, governed by strict family duty and ancestral obligation."
+blurb: "Honor-bound samurai people of the great plains who ride griffons and hunt with sacred eagles, governed by strict family duty and ancestral obligation."
 relations:
   - { rel: culture, kind: subraceOf, target: "race-human" }
   - { rel: culture, kind: worships, target: "daemon-velarion" }

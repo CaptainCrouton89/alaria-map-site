@@ -28,10 +28,14 @@ Titans populated all three planes. Their most epic civilizations rose in the dep
 
 Lyzaria was obsessed with endings. She chose to die — the first titan to willingly end her own existence. When she did, her soul rose to the Astral Plane and her shadow sank to Malstaris, carving the two original channels every later death flows through. Her soul spread across the Astral Sea and became the foundational substrate that later souls settle into, a presence called the Dreaming of Lyzaria. Her shadow became the first and most ancient of the Shadow Lords: the First Dark. At this moment mortality had two strands only; a third would not exist until Ezz reshaped the world.
 
-Celest, youngest of the titan-gods, sacrificed herself by pouring her essence into a pocket dimension — the protected seed of Celestia. Her transformation differed from her brothers': she did not diffuse but went dormant, a sleeping selfhood sealed in the seed's core. For 11.5 million years the seed stayed small and hidden, sheltering no one, for nothing had yet died to enter it.
+Celest, youngest of the titan-gods, sacrificed herself by pouring her essence into a pocket dimension — the protected seed of Celestia. Her transformation differed from her brothers': she did not diffuse but went dormant, a sleeping selfhood sealed in the seed's core. For 11.5 million years the seed stayed small and hidden, sheltering no one. Beings had died, but Celestia receives spirits, and no spirit existed until the Rift.
 
 ### The Ezz Rift: 12 million years ago
 
-The reign of titans ended with the Ezz Rift — a world flood that began when Melera, in a desperate effort to call for aid from her prison, sent out a ripple of music. It was weak, but it was just enough to cause the Alarian Planar Stack to fracture, causing Ezz to pour in. As Alaria filled with Ezz, Melera's music filled the world. Emotions had never been felt by the titans, and they drove them mad. Titans, naturally ageless, killed themselves in droves to escape the unfamiliar feelings. Those who could fled the plane, abandoning their cities, and flew to the cosmos.
+The reign of titans ended with the Ezz Rift — a world flood that began when Melera, in a desperate effort to call for aid from her prison, sent out a ripple of music. It was weak, but it was just enough to cause the Alarian Planar Stack to fracture, causing Ezz to pour in. As Alaria filled with Ezz, Melera's music filled the world. Emotions had never been felt by the titans, and they drove them mad. Titans, naturally ageless, killed themselves in droves to escape the unfamiliar feelings. Those who could fled the plane, abandoning their cities, and flew to the cosmos. A very few stayed in Alaria and lived on. One of them, Velkoreth the Watchful, survived until the God War and died at The Face in Venalthier.
 
 The dead titan bodies that remain on Alaria are great sources of magical power, even today, and their scarcity is a source of enormous conflict wherever they are found.
+
+<!-- author-notes -->
+- Survivors: Velkoreth (the-face) and the dreaming titan of the Southern Wasting (event-titan-contamination) both outlasted the Rift.
+- Celestia stood empty because spirits did not exist before the Rift. The earlier text said nothing had died yet, but Lyzaria had.

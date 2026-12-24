@@ -16,7 +16,7 @@ The westernmost mountains overlooking the Shrapnel Strait, named in an old Vaeli
 
 From the highest Miramar summits, observers can see weather systems approaching from the southern ocean, ship movements throughout the western strait, and smoke signals from as far as the Dalizi highlands to the north. Before the fall of Vael, the kingdom maintained a chain of signal towers along the Miramar ridge, capable of relaying messages across hundreds of miles in under an hour.
 
-Most of those towers are ruins now. Kanzekill's rages have knocked down what five centuries of weather didn't, and the surface kingdoms lack the resources—or the desire to attract attention—to rebuild them. But the foundations remain, and a few of the lower towers still function as informal waypoints for travelers crossing the western Dragon's Spine.
+Most of those towers are ruins now. Kanzekill's rages have knocked down what four centuries of weather didn't, and the surface kingdoms lack the resources—or the desire to attract attention—to rebuild them. But the foundations remain, and a few of the lower towers still function as informal waypoints for travelers crossing the western Dragon's Spine.
 
 The village of Kanzekill, perched in the eastern Miramar foothills, maintains the last operational signal tower. They use it primarily to warn neighboring settlements when the dragon is hunting, though the system has degraded to simple fire signals rather than the complex flag codes the Vaelish once employed.
 
@@ -31,3 +31,6 @@ The largest of these lakes, Mirror Tarn, sits in a natural amphitheater at about
 Two viable passes cut through the Miramar range. The Slickrun Gap follows the river valley down to the strait coast, requiring no climbing but considerable care on the polished stone. The High Shoulder crosses the ridge at about six thousand feet, offering a faster route but demanding real mountaineering skill.
 
 Neither route is safe during Kanzekill's active hunting periods. The dragon uses the Miramar thermals for altitude, and she's been known to snatch travelers from exposed positions. Locals time their crossings around her patterns, watching for the warning signals from the towers that still function.
+
+<!-- author-notes -->
+- The towers have stood empty for a little over four centuries, since the fall of Vael.

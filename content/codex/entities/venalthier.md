@@ -29,14 +29,14 @@ Venalthier is the frozen polar region occupying the extreme southwest of Upoceax
 - **North**: The Eceraen Mountains (running east-west) separate Venalthier from Wycendeula; Tundra Oblivio lies between the mountains and the Whitewalls
 - **East**: The Sea of Daggers and its extension, the Frozen Sea; the impossible boundary with Eyendra forest
 - **South**: Open polar ocean; the Akratian Plateau extends toward the unexplored pole
-- **West**: Dismar Deep, the southwestern ocean; the Crystal Coast and Scepter Mountains
+- **West**: Dismar Deep, which meets the land along the northwestern shore; the Crystal Coast and Scepter Mountains
 
 ##### Northern Transition
 
 **Tundra Oblivio**: The windswept wasteland between the Eceraen Mountains and the Whitewall barrier. Contains the Blerian Hills and the settlement of Morya (~200 souls surviving on Nabuhe-supplied Frostfire).
 
 **The Whitewalls**: The great ice cliffs marking Venalthier's northern edge:
-- **West Whitewall**: Pure glacier, constantly calving into the Dismar Deep
+- **West Whitewall**: An inland cliff of pure glacier ice between Morelous and Tundra Oblivio, dropping blocks onto the tundra below; a gap at its southeastern end is the easiest way up
 - **The Face**: Mysterious cliff formation with a face-like profile, containing the warm Eye pool
 - **East Whitewall**: Ice over rock, home to the Nabuhe dwarves and their Frostfire mines
 
@@ -46,7 +46,7 @@ Venalthier is the frozen polar region occupying the extreme southwest of Upoceax
 
 **Pale Death**: The central-eastern plain of featureless white, notorious for claiming travelers. Its eastern edge meets the impossible boundary of Eyendra forest, where polar conditions end and living boreal forest begins instantly.
 
-**Ekri Towers**: Twin black spires of unknown origin rising from the ice between Morelous and Selengreyb, the only structures in Venalthier's interior.
+**Ekri Towers**: Twin black spires rising from the ice between Morelous and Selengreyb, the only permanent structures in Venalthier's interior. The Riin built them about 2,500 years ago, and their last keeper is still alive inside one of them.
 
 ##### Southern Plateaus
 
@@ -78,7 +78,10 @@ The Nabuhe don't rule Venalthier; they simply survive it better than anyone else
 
 Beyond the Nabuhe territory, Venalthier is lawless in the truest sense. No authorities, no enforcement, no structure. Survival is the only law, and the ice enforces it impartially.
 
-What draws the rare outsider here is what the ice preserves: the dead titan beneath The Face whose body yields Frostfire, the black Ekri Towers of unknown make, and the buried things the interior plains have swallowed. Each is detailed in its own entry. The constant is that nothing in Venalthier is harvested cheaply, and the cold takes its price first.
+What draws the rare outsider here is what the ice preserves: the dead titan beneath The Face whose body yields Frostfire, the black Ekri Towers left by the Riin, and the buried things the interior plains have swallowed. Each is detailed in its own entry. The constant is that nothing in Venalthier is harvested cheaply, and the cold takes its price first.
 
 Ikriel colonies persist throughout the interior plains. The frost pixies, settlement-less, flesh-eating winter loners found wherever cold environments eliminate competition, reach their highest concentrations here, drawn by the same absence of governance that frustrates everyone else. They are among the most reliably present of Venalthier's dangers, if not the most dangerous.
 
+<!-- author-notes -->
+- West Whitewall is an inland cliff, as painted. It was listed as calving into the Dismar Deep.
+- Ekri Towers: built by the Riin (ekri-towers). They were listed as of unknown origin. The Nabuhe way stations in morelous are only semi-permanent.

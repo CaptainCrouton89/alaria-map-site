@@ -38,3 +38,11 @@ The Fengruk believe Vorukar's remains lie at the bottom. They have chosen to lea
 
 <!-- author-notes -->
 - The killing blow and the release of Force coincide. The surviving Fengruk account in creature-the-cold-that-hungers says Vorukar released all his Force himself. The winter crossing and the garrison's efforts to prevent it follow pale-peaks, `The Ice Bridge`. On the painted map, the Slickrun and Sunbeam reach opposite ends of the main strait. The River of Blades reaches a separate channel north of the Shargon Hills. The three mouths support different trades (slickrun, sunbeam-river, river-of-blades); Blackmouth is seasonal.
+
+Possible answers: What makes the pulses in the Sundering Hole?
+
+Vorukar's bones make them. Titan bone does not decay, and his skeleton still holds some of the Force he released. It discharges every few minutes, the same resonance that makes Vorukar's Tooth ring when struck. Anyone who moves the bones sets off a small Sundering.
+
+A piece of the Cold That Hungers is trapped there. The blast that opened the strait buried it under the seabed, and the pulse is the creature drawing in heat. The water around it is colder than it should be, and the pulses grow stronger in the winters when the strait freezes.
+
+The tide makes them. It surges through flooded caves that run south under the Pale Peaks, and the caves breathe with it. Ice wyrms use the same caves to reach the northern shore in years when there is no ice bridge, which would explain sightings the garrison at Azanfrain has been unable to account for.

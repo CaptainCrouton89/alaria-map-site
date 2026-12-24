@@ -31,7 +31,8 @@ Gissemari occupies the southern-central portion of the Neferati peninsula:
 - **North**: Kabir
 - **Northeast**: Yaif
 - **Southwest**: Wadiyah
-- **East and West**: Coastline and the Sea of Merchants
+- **East**: The Kana Jakel Mountains, which the border follows
+- **West**: Coastline on the Sea of Merchants
 
 The terrain is more varied here than in the other kingdoms: volcanic highlands, fertile valleys, and a coastline of hidden coves and artist retreats.
 
@@ -72,3 +73,6 @@ Gissemari trades in excellence, not volume. Forge-marked works command extraordi
 **With Wadiyah**: Uneasy. Queen Khalira has little patience for art that doesn't serve political ends.
 
 **With Tarkhon**: Complicated by commerce. Gissemari sells to anyone who can pay. Some Neferati find this distasteful; Gissemari artists argue their works carry Neferati culture into the enemy's homes, a conquest of aesthetic rather than arms.
+
+<!-- author-notes -->
+- The eastern side is mountains on the map (the Kana Jakel range), not coast.
