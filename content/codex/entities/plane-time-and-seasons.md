@@ -38,7 +38,7 @@ The year has four warm quarters followed by four cool ones.
 7. Deepcold is the coldest quarter.
 8. Stillturn is when the cold breaks and the sun starts back toward Kindling.
 
-The names describe the year as the north has it, and the south uses the same names while its own warm and cool quarters run the other way. They also describe only the season the coalitions agreed to. If a coalition defects, Highsun can be cold, or Goldreap can stay warm a quarter past its turn.
+The names describe the year as the north has it. The south keeps the same calendar and the same new year, but its seasons run the other way: the warmth returns there with Greysky, Deepcold is the hottest quarter, the harvest is in Stillturn, and midwinter is in Highsun. The names also describe only the season the coalitions agreed to. If a coalition defects, Highsun can be cold, or Goldreap can stay warm a quarter past its turn.
 
 ### Seasons and the Accord
 
@@ -85,7 +85,7 @@ The week follows Auris's cycle. It begins at new moon and reaches full moon at i
 
 ### Reckoning and eras
 
-All of history is dated in SD and BSD. "Seventh Dawn" marks the current age, and the present is 3376 SD. SD years count forward from calendar zero (0 SD), which the surviving calendars fixed just after the World Fire of approximately 10 BSD. BSD years count backward from the same point.
+All of history is dated in SD and BSD. "Seventh Dawn" marks the current age, and the present is 3376 SD. SD years count forward from calendar zero (0 SD), which the surviving calendars fixed about ten years after the World Fire of approximately 10 BSD. BSD years count backward from the same point.
 
 ### The Great Cycle
 
@@ -107,5 +107,5 @@ Prose pass, facts aligned with other pages:
 - A coalition can change the length of a season, not the 25 days of a civil quarter (Solar Accord and the calendar). The singing is Faesong, as on the Bryn page.
 - The three example dates now fit one unbroken 11-day week. Day count = year x 200 + (quarter - 1) x 25 + (day - 1). Marketday, 14 Highsun 3376 SD is the fixed point, because the calendar reference uses it too; the Time Puzzle's weekday changed from Fireday to Lazyday and the end of the Dark Ages war from Patrons' Day to Gather.
 - The two ends of the Great Cycle are 12,650 years apart, which is 2,530,000 days or exactly 10,000 cycles of 253 days, so the same alignment falls at both. The page used to give Brightnight to the second.
-- The quarter names follow the north's seasons.
+- The quarter names follow the north's seasons, and the south's seasons are opposite. The source is Silas's note "Time and Seasons", which puts one day on the "northern-summer solstice/southern-winter solstice". The south is the lower half of the map, with a second coordinate above 320. Near the middle, a date is better given without a season.
 - The holiday list describes the northern year. The south's warm and cool quarters run the other way.

@@ -13,11 +13,11 @@ Neither side could afford a second spring like it. The farmers had no walls that
 
 ### The road and the winter ground
 
-The charter protects two pieces of land. The first is the Way, a strip of the corridor floor six hundred paces wide. Nobody may plough it, fence it or build on it, and a herder who comes through with a flock may pull down whatever is in the road and owes nothing for the damage. The second is the winter ground beside the Way below Belén. From the first day of Greysky to the last day of Stillturn the clans may rest their flocks there and trade. At Newlight they must be moving, and the farmers sow the ground behind them. The sheep leave it well dunged.
+The charter protects two pieces of land. The first is the Way, a strip of the corridor floor six hundred paces wide. Nobody may plough it, fence it or build on it, and a herder who comes through with a flock may pull down whatever is in the road and owes nothing for the damage. The second is the winter ground beside the Way below Belén. From Newlight, the first day of Kindling, to the last day of Goldreap the clans may rest their flocks there and trade. On the first day of Greysky they must be moving, and the farmers sow the ground behind them. The sheep leave it well dunged.
 
 On either piece of land, a moving flock may not be stopped, seized or taxed, and the farmers may not fence their crop against it. Anywhere else a sheep is a trespasser like any other. The charter had to say what moving meant, so it does: a flock is moving if it never sleeps two nights running on the same ground. It does not say that the flock has to be going anywhere. For 287 years nobody noticed.
 
-A flock that sleeps a second night on the Way, or on the winter ground after Newlight, may be seized once two witnesses have sworn to both nights. The rule has no force in the high grass at the northern end of the valley, where the clans spend the summer. No farmer or town has ever claimed that land. A flock penned by force still counts as moving. Its herders need a witness too.
+A flock that sleeps a second night on the Way, or on the winter ground once Greysky has begun, may be seized once two witnesses have sworn to both nights. The rule has no force in the high grass at the northern end of the valley, where the clans spend the summer. No farmer or town has ever claimed that land. A flock penned by force still counts as moving. Its herders need a witness too.
 
 ### The chairs
 
@@ -35,3 +35,4 @@ It can refuse to hear the elves, and nothing in the record changes. It can count
 
 <!-- author-notes -->
 Date 3089 SD is invented. Silas's direction: the Spanish sheep drives, with a moving flock better protected in law than a house. Width, dates and the two-night test are invented here and used by can-as, bele-n, giant-s-corridor, faction-the-hindmost.
+The dates follow the southern seasons (plane-time-and-seasons): Kindling to Goldreap is the cold half of the year here, and the warmth returns with Greysky.

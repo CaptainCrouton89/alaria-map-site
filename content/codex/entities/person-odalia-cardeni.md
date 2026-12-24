@@ -8,7 +8,7 @@ tags: ["npc", "trader"]
 ---
 Odalia Cardeni has traded at the Kryaaji boundary markets for nineteen years without hearing a sun elf speak. She leaves cloth and copper at the appointed stones along the Flejdeaako Yni, goes away, and comes back to find goldwork or her own goods untouched.
 
-Last Goldreap the council at Cañas put a toll on everything bought at those markets. She went to the capital to object and was told the matter was closed. The decision had been unanimous, and the Kryaaji themselves had agreed to it. Nobody in the room seemed to find this strange. Cardeni went home to San Isidrio, copied the decision out by hand, and left it at the stones with her next load of cloth, to see whether it was true.
+Last Stillturn the council at Cañas put a toll on everything bought at those markets. She went to the capital to object and was told the matter was closed. The decision had been unanimous, and the Kryaaji themselves had agreed to it. Nobody in the room seemed to find this strange. Cardeni went home to San Isidrio, copied the decision out by hand, and left it at the stones with her next load of cloth, to see whether it was true.
 
 The copy was gone when she came back, with a small gold weight in its place. The elves had bought it. She has taken them the council's decisions ever since, copied from the sheets posted on the council house door, and they have paid for every one. Proposals go up on the door too, after their first sitting, with the line about consent already written in.
 
