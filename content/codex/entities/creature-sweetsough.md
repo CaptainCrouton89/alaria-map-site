@@ -2,7 +2,7 @@
 id: "creature-sweetsough"
 name: "Sweetsough"
 entityType: creature
-blurb: "A bodiless appetite that drinks the Faesong out of a meadow-spring grove and leaves it silent and dead — the opposite of a soured pool's wrong-song."
+blurb: "A nearly bodiless creature that drinks the Faesong out of a meadow spring and its grove, leaving the place silent and dead."
 tags: ["creature", "wild-elemental", "grass", "faesong", "lurker"]
 weight: standard
 atmosphere: cursed
@@ -16,27 +16,37 @@ review:
   aiWritten: false
   action: keep
 ---
-A sweetsough is an appetite with almost no body, a gathered hunger of one thin patch of the world that drinks the Faesong out of a grove and leaves the place silent. It is a wild-elemental, which is to say it is a place's own emptiness given a will to feed. Where a dirgeroot sours a spring and the spring goes on singing wrong, a sweetsough does the opposite and the worse thing. It does not corrupt the song. It swallows it, down to nothing, and a grove a sweetsough has drunk does not sing at all.
+A sweetsough is a creature of pure hunger with almost no body. It settles over a spring in a meadow grove and drinks the Faesong that has pooled there until none is left. Faesong is Melera's music, which runs faintly through the whole world and gathers in old, undisturbed places. A sweetsough is a wild elemental, formed when one thin patch of the world gains a will of its own and starts to feed. A spring soured by a dirgeroot goes on singing, but out of tune. A spring drained by a sweetsough makes no song at all.
 
 ### The grove that goes quiet
 
-The first to know is the druid, if a grove still has one near enough to feel it. A clean song-pool sits under the senses as rightness, a hum just below hearing that says the place is whole. When a sweetsough settles into a meadow-spring it drinks that hum down by degrees over a day and a night, and a druid attuned to the pool feels the rightness fade into a flat dead quiet, the way a held note fails when the breath behind it runs out. The fae go with it. Pixies condensed from that exact patch of current thin and discondense as the song they are made of is drunk thinner, and where the pool is wholly drained none condense again, because there is nothing left for them to gather out of. A meadow that fed a small court for a thousand years goes empty in two days. The current refills only as fast as undisturbed ground gathers song, which is to say over years, and a great many groves on the Gilded Plains that the old songs name as living are quietly dead and have been for a generation, drunk dry by a thing that moved on the moment there was nothing more to take.
+If a druid still lives near the grove, the druid is the first to know. A clean pool of Faesong gives off a hum just below hearing, and to anyone attuned to it the place feels whole. When a sweetsough moves in, the hum fades over a day and a night until the druid can feel nothing there.
+
+The fae disappear along with the song. Pixies are Faesong that has condensed into a body, and each one belongs to the patch of ground it formed from. As the sweetsough drinks, the pixies grow thin and then come apart. No new ones can form in a drained pool, because there is no song left to make them. A meadow that supported a small court for a thousand years can be empty in two days.
+
+Faesong takes years to gather again, and only where the ground is left undisturbed. Many groves on the Gilded Plains that the old songs describe as living have been dead for a generation. A sweetsough drained each of them and moved on when nothing was left to drink.
 
 ### How it feeds
 
-The sweetsough does not hunt flesh and has no use for a kill. What it eats is the current itself, and the song the fae are condensed from is only the richest pooling of a thing that runs, faint, through everything alive. Every creature carries a little of it, the thread of feeling that a druid would call its resonance and that a sweetsough reads simply as something to drink. So a person who crosses a feeding sweetsough feels the faint song in them tapped and pulled thin, and what remains is a flatness — a grey, apathetic emptiness where a moment before there was fear or anger or the ordinary push of wanting to be elsewhere. People drained this way and left to live describe a season afterward in which nothing felt like much of anything, the colour gone out of the days, and the worst of it is that the feeling comes back so slowly they cannot say when they were robbed.
+A sweetsough has no interest in meat and gains nothing from a kill. It wants Faesong, and a little of that runs through every living creature. Druids call this faint thread of feeling a creature's resonance. A pool full of fae is the richest meal a sweetsough can find, but it will drink from a person who crosses its path while it is feeding.
 
-### Hunting a thing with no body
+The victim feels their emotions being pulled out of them. Someone who was frightened or angry a moment ago, or badly wanted to leave, stops caring about any of it. People who survive describe a season afterward when nothing felt like much of anything and the days seemed to have no colour. The feeling returns so slowly that many of them cannot say when they lost it.
 
-A sweetsough is barely there to fight. At rest and feeding it is a faint warp in the air over the spring, a heat-shimmer of silence that the eye slides past and the ear cannot place, and it is at its most diffuse exactly when it is doing the most harm. It does not ambush for meat, but it ambushes all the same, because a still feeding sweetsough is nearly impossible to find and a moving one gives itself away, so it waits on the grove and lets the grove draw its drink to it. None of this is undeath, whatever a frightened traveler decides about a dead-quiet wood — there is no corpse in it and no necromancy on it, and a grove a sweetsough emptied is not the same as a grove an axe cut still, which goes honestly quiet and is merely felled. This one was drunk. The silence is a thing that was done to it by something that is still hungry and still near, and the only reliable way to find the drinker is to stop looking for a shape and start watching for the place where the song is going out.
+### Finding one
+
+A feeding sweetsough looks like a faint heat-shimmer in the air above the spring, and it makes no sound. It spreads itself thinnest while it feeds, so it is hardest to see when it is doing the most harm. Movement gives it away. For that reason it stays still over the spring and lets the song flow to it, and anyone who walks into the grove may be within its reach before they notice it.
+
+Searching for its shape rarely works. The reliable method is to find the spot where the song is draining away, because the sweetsough will be there. A druid attuned to the grove can feel that spot.
+
+Frightened travelers often blame a silent wood on the undead, but a search will turn up no corpse and no trace of necromancy. Cutting down a grove also silences it, and in that case the stumps explain the quiet. If a grove has just gone silent and nobody has taken an axe to it, a sweetsough has probably drained it and is still close by and hungry.
 
 ### Hooks
 
-*The spring that stopped singing.* A plains druid sends word that a string of meadow-springs along one watercourse have gone dead in sequence, each falling silent a few days after the last, and the line of dead groves points like a finger toward a settled spring that a village still drinks from and still believes is holy. Something is working its way down the water drinking the song out of one pool after another, and it will reach the village's spring in a week, and the only person who can feel where it is right now is the druid who is too old to make the walk.
+*The spring that stopped singing.* A plains druid sends word that the meadow springs along one watercourse are going dead in sequence, each a few days after the last. The next in line is a spring that a village drinks from and believes is holy. A sweetsough is working its way along the water and will reach the village in a week. The druid is the only person who can feel where it is now, and is too old to make the walk.
 
-*The flattened man.* A caravan guard who took a night-watch alone at a grass-spring has come back wrong — not hurt, not sick, just emptied, indifferent to his pay, his people, the road ahead, sitting where he is put and stirring for nothing. No healer can find a thing the matter, because nothing is the matter in the body. A sweetsough tapped him in the dark and drank the resonance thin, and whether he comes back to himself depends on whether anyone thinks to ask a druid instead of a physician.
+*The flattened man.* A caravan guard stood a night watch alone at a grassland spring and came back changed. He has no wound and no illness, but he no longer cares about his pay, his people, or the road ahead. He sits where he is put. Healers find nothing wrong because his body is fine. A sweetsough drank from him in the dark, and whether he recovers depends on someone thinking to ask a druid instead of a physician.
 
-*The grove they want emptied.* Someone has worked out what a dead grove is worth: a sweetsough-drained song-pool is a pool with no fae left to guard it and no current left to ward it, open ground where a thriving court once made a place unenterable. A party that wants a holy spring stripped of its pixie wardens has been trying to lure or herd a sweetsough onto it, knowing that a lureshuck can root in the husk afterward and bait the dead rim-grove with a false court. What grows in a grove drunk dry is rarely better than what stood there before.
+*The grove they want emptied.* A group wants to get into a holy spring that its pixie wardens have made impossible to enter. They have realized that a sweetsough would remove both the pixies and the Faesong that protects the place, and they have been trying to lure or herd one onto it. They also know that a lureshuck can take root in a drained grove. If one does, it will use false lights and song to imitate the lost fae court, and it will seize whoever comes to look.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
