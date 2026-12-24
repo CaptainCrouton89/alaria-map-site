@@ -91,7 +91,7 @@ The escapees choose for themselves. If the party has a plan that depends on Ilva
 
 This is the scene of ordinary life. Run it while they eat, before anyone sets out.
 
-Two people are quarrelling about a blanket. One of them carried it all morning and the other one has it. Because nobody may speak, they are doing it in Ilva's signs, which everyone was taught on the beach, and there are only eleven of those. They mean things like *go back the way you came, slowly* and *water is coming* and *something matters more than you do*. They are being used here with great feeling. Soon a dozen people have joined in on one side or the other.
+Two people are quarrelling about a blanket. One of them carried it all morning and the other one has it. Because nobody may speak, they are doing it in Ilva's signs, which everyone has learned on the walk, and there are only eleven of those. They mean things like *go back the way you came, slowly* and *water is coming* and *something matters more than you do*. They are being used here with great feeling. Soon a dozen people have joined in on one side or the other.
 
 Ask the players to put their hands on the table and stop talking. They may use the signs from evening 5, and they may invent others. Several people in the column invent one for the man with the blanket. If Ilva is here, she asks to have it shown to her again, slowly, and adds it to her list as the twelfth.
 
