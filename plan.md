@@ -1,0 +1,26 @@
+# Plan for celedrim
+- foundry (58 words): A Sivakr ironworks on an Earth leyline, casting the doors that close Myorna's tunnels.
+- silver-creek (54 words): Stream beside the road from Kaodath to Maugus, with grains of silver in its gravel.
+- camp-hozkyun (73 words): Abandoned fur traders' huts on the northern steppe, now used to shelter wolves.
+- dolari-goyfos (57 words): Mountains between Konai Mora and Soothesong Sound, with deep snow on the seaward side and bare rock on the other.
+- forbidden-coast (54 words): Snowy shore below the Blistering Mountains, closed to all travelers by the valkyries.
+- gelreyin (41 words): Fast forest stream in the Plutachranes where otters keep holes open in the winter ice.
+- lokeyin (51 words): Slow western headwater of the Mirethion, with cloudberry bogs along its banks.
+- lost-lakes (52 words): Small lakes on the open steppe that disappear under drifted snow for most of the year.
+- mirethion (122 words): The main river of the Plutachranes, flowing east to Radkitk Sound.
+- moonlight-castle (65 words): Ruined white castle in the Dreamplains, easiest to find on a moonlit night.
+- mordion (49 words): Headland from which Neth seal hunters watch for the first open water of the year.
+- okagi-river (57 words): River from the Plutachranes to Ennros Lake, which leaves driftwood on a treeless shore.
+- ruby-river (49 words): Stream from the mountains of Hephake to the Wisdom River, lined with red-barked willow.
+- shardspires (52 words): Mountain range on the northern coast of the Celedrim Plains, split by frost into thin blades of rock.
+- starvation-hills (60 words): Hills where the Neth keep stores of dried fish for travelers caught by snow.
+- tower-of-glass (69 words): Ruined beacon tower in the Shardspires, brought down when frost split the peak beneath it.
+- wildgard (52 words): Stream from the Ngül Mountains to the Mirethion, with canoe racks at the end of its deep water.
+- wisdom-river (56 words): River from Argysis and Hephake to Ennros Lake, followed by the Neth who carry iron to Sennos.
+- zosuun (53 words): The lair of the dragon Zosuun, near the northwestern tip of Gümloskos.
+- malydia (48 words): The lair of a dragon in the mountains of Shargon, near the Neth fishing camps.
+- skelgro-d (52 words): Stream from the Egül Mountains through the blue-barked trees of Buleeri T'han to Havloc Inlet.
+- gorthe-hills (48 words): Low hills east of the Bitterlands, with the first grass a traveler from the west will find.
+- soya-grei (98 words): Open, rolling country between Soothesong Sound and Radkitk Sound, known for its singing cliffs.
+- wavecrash-sound (61 words): The water off Xandur, sheltered from the Denrik Sea by a chain of rocky islands.
+- plutachranes (103 words): Forest of conifers and hardy broadleaf trees north of the Kharvorn, drained by the Mirethion.
