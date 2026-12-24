@@ -16,13 +16,15 @@ review:
   aiWritten: false
   action: keep
 ---
-A Wracklimb is a walking heap of the Wastes' leavings — splintered debris, scoured plating, and the long bones of the chimeric dead — fitted together into a rough, lopsided body that walks. No one builds it and no spirit moves it; the Wastes' daily tornadoes pile the wrack into the same scoured hollows over and over, and now and then a pile stands up. It is blind, with no eyes and nothing that wants them. It feels the ground instead, the tremor of anything moving across the flats, and it shambles toward that, slow and patient and strong enough to break a person in half with one bone-club limb. Hold still and it loses you; it cannot find what does not move. Keep moving and it keeps coming, all day if it has to, because it has nothing else to do and nowhere else to be.
+A Wracklimb is a rough, lopsided body made of the debris that litters the Wastes: splintered wreckage, scoured plating, and the long bones of dead chimeric beasts. Nobody builds one. The tornadoes that cross the Wastes nearly every day drop this wrack into the same scoured hollows again and again, and now and then a pile stands up and walks.
 
-The bone in it is only the sturdiest scrap in the heap, picked up the way the rest of the wrack was and holding no dead thing's strand. Break it apart and it is debris again, a scatter of wrack on the flats. The Wastes will pile some of it back into the next one, in the next storm, in the same hollow, but that is the country, not the corpse.
+It has no eyes. It feels the tremor of anything moving across the flats and shambles toward it, slowly and patiently, and one blow from a bone-club limb is strong enough to break a person in half. A Wracklimb loses track of anyone who holds still. It will follow someone who keeps moving all day, because it does not tire and has nothing else to do.
 
-*The thing in the salvage field.* A scavenger crew working a tornado-scoured hollow keeps losing members to something that walks out of the wrack at the edge of sight, and they have not worked out that the safe move is to stop running. Whoever they hire learns the trick — stand still and it cannot find you — fast, or not at all.
+The bones are scrap like the rest of the heap, and nothing of the dead beasts' souls, shadows, or spirits remains in them. A Wracklimb that is broken apart becomes ordinary debris again, scattered over the flats. Later storms sweep some of it back into the same hollow, where it may become part of another Wracklimb.
 
-*Walked toward the caravan.* A Wracklimb has fixed on the steady tremor of a wheel-road and is shambling down it toward a waystation, slow but unswerving, and the station's people want it stopped before it arrives, not understanding that the road's own traffic is what keeps calling it on.
+*The thing in the salvage field.* A scavenger crew working a tornado-scoured hollow keeps losing people to something that walks out of the wrack at the edge of sight. The survivors run whenever it appears, and they have not worked out that running is how it finds them. They want to hire someone to deal with it, and whoever takes the job will need to learn quickly to stand still.
+
+*Walked toward the caravan.* A Wracklimb has fixed on the steady tremor of traffic on a wheel-road and is shambling along the road toward a waystation. It is slow, but it does not turn aside. The station's people want it stopped before it arrives, and they do not understand that the road's own traffic is drawing it on. Every wagon they send out or let in gives it something to follow.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
