@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L5386"]
 relations:
   - { rel: spatial, kind: within, target: "4054" }
 ---
-Three coastal lakes along Wycendeula's eastern shore where the White Wastes meet God's Bathtub. The lakes—Pugrai D'had, Pugrai Shisk, and Pugrai Naihim—share a common characteristic that has puzzled scholars: their waters are unnaturally still.
+Three coastal lakes along Wycendeula's eastern shore where the White Wastes meet God's Bathtub. The lakes—Pugrai D'had, Pugrai Shisk, and Pugrai Naihim—share one strange trait: their waters are unnaturally still.
 
 #### The Stillwater Phenomenon
 
@@ -20,12 +20,12 @@ This effect intensifies closer to the lakes' centers. Boats attempting to cross 
 
 #### The Leyline Connection
 
-The force leyline passes through this region, and most scholars attribute the stillwater phenomenon to its influence. The leyline—associated with kinetic manipulation and motion arrest—appears to bleed into the water table. The effect is strongest in Pugrai Naihim, the largest lake, and weakest in Pugrai Shisk.
+The force leyline passes through this region, and it causes the stillwater phenomenon. The leyline—associated with kinetic manipulation and motion arrest—appears to bleed into the water table. The effect is strongest in Pugrai Naihim, the largest lake, and weakest in Pugrai D'had, the shallowest.
 
-The fire leyline also crosses nearby (both converge at Nabledron to the north), but fire's influence is less apparent. Water temperature in the lakes is slightly elevated year-round, preventing full freezing even in winter.
+The fire leyline also crosses nearby (both converge at Nabledron to the southeast), but fire's influence is less apparent. Water temperature in the lakes is slightly elevated year-round, preventing full freezing even in winter.
 
 #### The Pugrai Name
 
-"Pugrai" appears in no known language spoken in modern Wycendeula. The satyr adopted the name from whoever came before them. Some scholars connect it to ancient human tongues from before the plains fell; others suggest it predates human settlement entirely.
+"Pugrai" appears in no known language spoken in modern Wycendeula. The satyr adopted the name from whoever came before them, and its origin, whether an ancient human tongue from before the plains fell or something older than human settlement, is unknown.
 
 The word's meaning is unknown, though its consistent application to stillwater features suggests it was descriptive rather than commemorative.

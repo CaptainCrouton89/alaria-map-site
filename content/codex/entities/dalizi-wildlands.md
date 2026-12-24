@@ -2,7 +2,7 @@
 id: "1913"
 name: "Dalizi Wildlands"
 entityType: region
-blurb: "A lake in the Dalizi Wildlands."
+blurb: "A wild region that holds the Pool to Infinity and Nykotheryx Amberylika, an ancient forest where dark elf spirits live on in dragon totems."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1913/banner.webp
 coordinates: [382, 536]
 zoomLevel: 1
@@ -26,4 +26,6 @@ A lake in the Dalizi Wildlands.
 
 An ancient forest, once home to the Dark Elves. Ancient dragon totems of bone and silver dot the forest. Unbeknownst to many, these totems hold the spirits of powerful dark elves. Rather than go to Celestia, powerful dark elven leaders preferred to remain on the material plane. Like daemons of Celestia, the spirits in these totems still have power. Unlike spirits of Celestia, they will not fade upon being forgotten. Those who find their true names are likely to be showered in power as thanks.
 
-Within the forest live the Luma, crystaline and irridescent pixies that live among the upper reaches of the forest, and the Shyoka Saseidi, gnomish caretakers of the forest.
+The spirits are asleep, and one wakes when somebody speaks its true name. The Luma are the only people who still know those names, so anyone who wants the reward usually has to win over a Luma first. The same name would let somebody who knows Deoric, the language of commands, control the spirit, so a Luma does not give one away lightly. The totem is what keeps a spirit here. If it is broken, the spirit goes on to Celestia if someone living knows its true name, and otherwise it ends.
+
+Within the forest live the Luma, crystalline and iridescent pixies that live among the upper reaches of the forest, and the Shyoka Saseidi, gnomish caretakers of the forest.
