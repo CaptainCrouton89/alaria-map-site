@@ -60,9 +60,9 @@ As an action, when you touch a willing or incapacitated creature with bare skin 
 
 ### Luma (Grove Keepers) — Grove Memory
 **Passive ability.**
-You have formed a mystical bond with the ancient trees of the world. By touching any tree that is at least 50 years old and concentrating for one minute, you can access the memories stored within its rings. You may ask up to three questions about events that occurred within two miles of the tree during its lifetime. The GM will provide you with accurate historical information, though events from the distant past may be presented as symbolic visions requiring interpretation. The exception is a grove that another Luma tends. There the GM gives the version of events that Luma settled on, and does not tell you that it has been altered.
+You have formed a mystical bond with the ancient trees of the world. By touching any tree that is at least 50 years old and concentrating for one minute, you can access the memories stored within its rings. You may ask up to three questions about events that occurred within two miles of the tree during its lifetime. The GM will provide you with accurate historical information, though events from the distant past may be presented as symbolic visions requiring interpretation. If another Luma has altered a memory, the GM gives you that Luma's version without telling you it was altered.
 
 You can use this ability once per day, but if you spend an hour in meditation with a grove of trees (rather than just one tree), you can ask an additional question and extend the range to five miles. Ancient trees (500+ years old) may hold especially detailed memories and can sometimes show you brief glimpses of magical phenomena or significant supernatural events.
 
 <!-- author-notes -->
-- Grove Memory used to be accurate everywhere. race-pixie-luma has each Luma edit what its own grove remembers, so another Luma's grove now gives the edited version.
+- Grove Memory used to be accurate everywhere. race-pixie-luma has each Luma edit what its own grove remembers, so Grove Memory now returns another Luma's edits wherever they remain in the rings.

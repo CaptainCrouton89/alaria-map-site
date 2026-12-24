@@ -19,7 +19,7 @@ A cragsurge is a blind flying creature that hunts boats by sound. It has a hooke
 
 ### The sound off the water
 
-The Dragon's Teeth are a field of sea-stacks and reefs with no fixed channel through them, and no ship goes in. The sea creature Qorgath nests there, and her crustacean brood, the Erzqin, sink whatever enters. Coasters keep to the open water along the northern edge, between the outermost stacks and the mainland cliffs on either side of the mouth of Kettle Bay. Loose rocks lie in that passage too, and a ship that drifts south is lost, so crews go slowly and carefully, and their work makes small, steady noises the whole way.
+No ship gets through the Dragon's Teeth. There is no fixed channel between the sea-stacks and reefs, and the Erzqin, the crustacean brood of the sea creature Qorgath, turn ships back or sink them. Qorgath herself destroys any ship that gets as far as her nest. Coasters keep to the open water along the northern edge, between the outermost stacks and the mainland cliffs on either side of the mouth of Kettle Bay. Off the headlands, rocks just below the surface force coasters close to the outer stacks. A ship that drifts south risks meeting the Erzqin. Crews work slowly past the rocks, making small, steady noises as they go.
 
 Cragsurges roost high on those outermost stacks in colonies that turn the rock white with guano. They sleep through the surf and the gulls, because those sounds never stop. What wakes them is the rhythm of people working on the water, which stands out from the surf. A cragsurge can place a sound on the flat surface to within a few feet, the way a man in a dark room can point at a dripping tap.
 
@@ -31,7 +31,7 @@ The kills draw scavengers. When a volley knocks a sailor into the water or leave
 
 Every coaster who works this coast knows the defense, which is to go quiet. A cragsurge cannot find what it cannot hear. If a ship stops all noise on deck and drifts along the passage on a slack tide, the colony takes it for a floating log and sleeps on.
 
-Going quiet is also the most dangerous way to sail past a reef. Nobody can shout orders to the helm, so the crew works by hand-signs, and a drifting ship can be carried onto the loose rocks or south into the field. A silent ship may be holed on a rock, and a noisy one will be attacked by the colony. Some captains run it loud and fast and gamble on speed. The safer crews wait for slack water until fear or weather makes waiting impossible.
+Going quiet is also the most dangerous way to sail past a reef. Nobody can shout orders to the helm, so the crew works by hand-signs, and a drifting ship can be carried onto the rocks or south into the field. A silent ship may be holed on a rock, and a noisy one will be attacked by the colony. Some captains run it loud and fast and gamble on speed. The safer crews wait for slack water until fear or weather makes waiting impossible.
 
 ### Hooks
 
@@ -60,4 +60,4 @@ NAME — "Cragsurge": crag (the sea-stacks it nests on) + surge (its diving rush
 
 STATBLOCK — creature-cragsurge-dnd5e.yaml, CR 2, PB +2. Custom flyer-artillery (giant-eagle/pteranodon frame + ranged spit). Echolocation (blindsight by sound; defeated by silence/deafening), Keen Hearing, Flyby. Stone-Shot (ranged primary), Raking Talons (melee), Battering Volley (Recharge 5–6 AoE). Mods/saves/DCs/HP/passive computed by hand; statlint clean.
 
-CORRECTION: no ship goes through the Dragon's Teeth (dragon-s-teeth.md, western-isles.md). The painted map shows open water, roughly 10 to 15 miles wide, between the northern stacks and the mainland headlands at Kettle Bay, and that is the passage meant here.
+CORRECTION: no ship goes through the Dragon's Teeth (dragon-s-teeth.md, western-isles.md). The painted map shows open water, roughly 10 to 15 miles wide, between the northern stacks and the mainland headlands at Kettle Bay, and that is the passage meant here. The rocks off the headlands are made up. They give ships a reason to pass close enough to the stacks for a cragsurge to hear them.

@@ -25,7 +25,7 @@ Fifteen thousand years later the Vyanoweir libraries burned. Each scroll had com
 
 Only a handful of individuals with Vyanoweir blood remain. They carry a faint trace of their ancestors' power, and many do not know their heritage until a moment of great need wakes the magic in them.
 
-Among the scattered remnants are the Jae-Kai, nomads who have adapted their ancestral magic to herd spirits across the [[1141|Steppe of Aziirn]]. Every year they make a pilgrimage to Estornum Agnostus on the [[994|Plains of Oblivion]], the ruined installation where the seam-scribes cut their inscription, and pay homage there to their lost civilization.
+Among the scattered remnants are the Jae-Kai, nomads who have adapted their ancestral magic to herd spirits across the [[1141|Steppe of Aziirn]]. Every year they make a pilgrimage to Estornum Agnostus, the ruined installation on the [[994|Plains of Oblivion]] where the seam-scribes cut their inscription, and pay homage there to their lost civilization.
 
 #### Aspects
 - The last echo of a great civilization
@@ -35,4 +35,4 @@ Among the scattered remnants are the Jae-Kai, nomads who have adapted their ance
 Work with your GM. This culture is nearly gone.
 
 <!-- author-notes -->
-- The Jae-Kai herd spirits on the Steppe of Aziirn (steppe-of-aziirn) and go to the Plains of Oblivion only for the yearly pilgrimage. The page used to put the herding on the plains.
+- The yearly pilgrimage to Estornum Agnostus now names the Plains of Oblivion (plains-of-oblivion). The Jae-Kai herd spirits on the Steppe of Aziirn (steppe-of-aziirn).

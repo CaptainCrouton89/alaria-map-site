@@ -39,7 +39,7 @@ Two clear oozes found on land are easy to confuse with it. The slakeskin coats t
 
 *The cold that follows the kill.* A salvage company that has dredged the trench for years has noticed that hollowbrines turn up wherever a gravewell has been feeding. They arrive weeks after the gravewell's press-stones, the dense lumps it crushes its prey into, have dropped to the floor. A crew that works a hold too soon after a gravewell claims the area finds it full of jelly. The company wants the cycle proven so it can time its dives around it. Someone will have to work a stretch that a gravewell has freshly claimed and reach into the hollows a hollowbrine would fill first.
 
-*The cold trade.* A coastal alchemist will pay well for a hollowbrine taken alive in a sealed cold-jar. A creature that draws heat out of flesh is worth a fortune to anyone who needs to keep goods from spoiling or a wound from turning feverish. The catch has to be netted in the dark on the trench floor, miles down, and brought up without letting it grip the diver carrying the jar. It disperses as soon as it is hurt, and it dies if it is allowed to warm.
+*The cold trade.* A coastal alchemist will pay well for a hollowbrine taken alive in a sealed cold-jar. A creature that draws heat out of flesh is worth a fortune to anyone who needs to keep goods from spoiling or a wound from turning feverish. Even inside a diving bell, the divers need magic to survive the pressure. Miles down, on the trench floor, they have to net the jelly in the dark and bring it up without letting it grip whoever carries the jar. It disperses as soon as it is hurt, and it dies if it is allowed to warm.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

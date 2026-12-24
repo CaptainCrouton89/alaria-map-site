@@ -47,7 +47,7 @@ The time to attack is the clear day before its storm arrives, and the hunters ha
 
 ### Hooks
 
-*The reader who is always wrong now.* A steppe clan's trusted weather-reader has been wrong about the sky for a month, and the clan is splitting over it. Half of them want to cast her out as faithless, and the other half fear she has been cursed. The real cause is a stormwidow that has come back to the district with one out-of-season storm after another for a month. Her readings will stay false until it stops coming back or is killed. To clear her name, someone has to find it, but it shows itself only on the day before a storm, and with her readings spoiled nobody can say when the next storm will come.
+*The reader who is always wrong now.* A steppe clan's trusted weather-reader has been wrong about the sky for a month, and the clan is splitting over it. Half of them want to cast her out as faithless, and the other half fear she has been cursed. The real cause is a stormwidow that has come back to the district with one out-of-season storm after another for a month. Each time it comes near, it spoils her forecast for the coming month. To clear her name, someone has to spot it on the clear day before a storm, and nobody knows when the next one will come.
 
 *The herders who follow it.* A southern Aziirn band has taken to trailing a stormwidow for its out-of-season rain. They have more grass than their neighbors and fewer people left to work it. They will hire outsiders for the dangerous job of staying near the stormwidow when its storm breaks. The older clans say that following it amounts to worshipping a dead and forbidden god, and they are starting to talk of putting the followers down.
 

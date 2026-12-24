@@ -36,7 +36,7 @@ Mobbing works well against the small predators of the Wastes, and a party of adv
 
 *The blastspore in the brood's seam.* A crew reports a warm seam held by an unusually fat, untroubled searbrood colony. A blastspore, a fungus that fires pods of choking spores, has rooted in the same crack and is fruiting hard. The searbrood graze around its base, and its spores drive off the larger animals they can't handle themselves. A party that comes expecting only vermin will walk into a spore cloud with the searbrood already on their legs.
 
-*The warmth that moved.* A caravan has used one seam as a safe, warm halt for years. Now the searbrood there swarm travelers they never troubled before, although nothing about the seam itself has changed. A vaulthulk a mile off died, the tornadoes carried its body away, and the warm pocket it sheltered went cold. Every searbrood colony for some distance has crowded onto the few seams left, and three broods' worth of soldiers now defend this one.
+*The warmth that moved.* A caravan has used one seam as a safe, warm halt for years. Now the searbrood there swarm travelers they never troubled before, although nothing about the seam itself has changed. A vaulthulk a mile off has died, and the warm pocket it sheltered went cold. Every searbrood colony for some distance has crowded onto the few seams left, and three broods' worth of soldiers now defend this one.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

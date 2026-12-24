@@ -33,3 +33,4 @@ Long before the living ink and the tattoo-records, the Stravlar were a brood tha
 
 <!-- author-notes -->
 - Struvdik's transcriptions used to be the source for how the main lineage ended. They were made before it ended (person-struvdik), so they now cover only the time before.
+- How the main lineage ended: its last brood-father died before he had chosen a queen, which left no heir to carry the resonance (race-goblin). This is made up.

@@ -2,7 +2,7 @@
 id: "creature-wakepicker"
 name: "Wakepicker"
 entityType: creature
-blurb: "A scavenging bird of the Kalamesh dunes that follows a gyrepinion to its kills in packs. A circling column of them means death."
+blurb: "A scavenging bird of the Kalamesh dunes. Packs follow a gyrepinion to its kills. A circling column of them is a sign of death."
 tags: ["creature", "desert", "flyer", "scavenger", "pack", "soldier"]
 weight: minor
 atmosphere: nature

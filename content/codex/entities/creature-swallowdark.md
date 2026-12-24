@@ -17,11 +17,11 @@ review:
 ---
 A swallowdark is an ambush gulper the size of a fishing smack that lies against a channel wall crusted in weed until something passes within reach of its mouth. It is built for one stretch of water: a narrows, a strait, a throat of sea where the traffic has to pass close and slow and cannot go around. The Tarkhon narrows are the finest such throat in the western world, the one door between the Middle Sea and the open ocean, and a swallowdark has wedged itself into the deep channel under that door. It leaves the ships alone and quietly eats the people who crew them. The strait is still open, but some captains now refuse the passage, and the tolls that a whole empire lives on are falling.
 
-### What it costs the toll
+### Lost tolls
 
-Tarkhon's toll runs on the strait being the only way through, and the strait being the only way through runs on hulls being willing to pass. A swallowdark wears away the second thing. It does not ram. It does not surface and roar. It lies on the bottom of the narrows where the water is darkest, and when a becalmed hull drifts over or a longboat puts men in the water at the narrows, it rises under them and takes one, and goes back down, and is not seen. A crew loses a man at the rail in the night and calls it a slip. Loses a second the next narrows-crossing and calls it bad luck. By the third the word is out that the Tarkhon passage eats sailors now.
+Tarkhon collects a toll each time a ship passes the Needle. A swallowdark can cost the empire a ship's toll without sinking the ship. It does not ram. It does not surface and roar. It lies on the bottom of the narrows where the water is darkest, and when a becalmed hull drifts over or a longboat puts men in the water at the narrows, it rises under them and takes one, and goes back down, and is not seen. A crew loses a man at the rail in the night and calls it a slip. Loses a second the next narrows-crossing and calls it bad luck. By the third the word is out that the Tarkhon passage eats sailors now.
 
-Most ships still run the strait, because there is no other way out of the Middle Sea. A growing number of captains refuse. They sell their cargo short of the strait or wait in port for better news, and the tolls fall a little further each month. The empire burns ships that refuse to pay, but it has no answer for ships that never come.
+Most ships still run the strait, because there is no other way out of the Middle Sea. A growing number of captains refuse. They sell their cargo short of the strait or wait in port for better news, and Tarkhon collects a little less each month. The empire burns ships that refuse to pay, but it has no answer for ships that never come.
 
 ### What it takes, and for how long
 

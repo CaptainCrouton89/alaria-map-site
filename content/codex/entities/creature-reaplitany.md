@@ -31,7 +31,7 @@ The difficulty is doing this in the middle of a devout crowd. The worshippers be
 
 ### Hooks
 
-*The pilgrimage that turned.* A large pilgrimage crossed the dunes to its shrine and attacked the shrine's keepers instead of praying. The pilgrims were all devout, and none of them can explain why it felt so plainly right. A Reaplitany has settled over the shrine and has learned that it can use a crowd as a weapon. The next pilgrimage is larger, and it arrives in a week.
+*The pilgrimage that turned.* A large pilgrimage crossed the dunes to its shrine. The pilgrims were still chanting their prayer when they turned on the shrine's keepers. The pilgrims were all devout, and none of them can explain why it felt so plainly right. A Reaplitany has settled over the shrine and has learned that it can use a crowd as a weapon. The next pilgrimage is larger, and it arrives in a week.
 
 *The vote on the current.* A confederation of caravans chooses its route each season by a massed prayer-rite. Every house prays together, and their pooled intent is read as a sign of the daemon's favor. For three seasons the rite has chosen a road that suits one house suspiciously well. That house has bribed no one. It found a Reaplitany, learned which way the creature bends a crowd, and now lets it attend the rite.
 
