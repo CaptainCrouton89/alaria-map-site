@@ -63,4 +63,4 @@ NAMING-HEAD: "Mercyburr" — compound head -burr (mercy = the river's cruel merc
 
 STATBLOCK: mercyburr-dnd5e-standard.yaml, CR 1, Tiny beast, PB +2. Statlint --strict: ok, 0 warnings.
 
-Prose pass: the blurb said the host "can't die of" the burr, while the body mentions marsh-orcs who lost kin to it. Both now say only that the host does not bleed to death; the wasting can still kill. Open conflict: the body and the rescue-clock note above make late damage permanent, but Mending's Guest in `mercyburr-dnd5e-standard.yaml` restores the lost hit point maximum after the burr is removed and the host finishes a long rest.
+Prose pass: the blurb said the host "can't die of" the burr, while the body mentions marsh-orcs who lost kin to it. Both now say only that the host does not bleed to death; the wasting can still kill. Mending's Guest in `mercyburr-dnd5e-standard.yaml` agrees with the rescue-clock note: hit point maximum lost in the first seven days returns after the burr is removed and the host finishes a long rest, and what is lost after the seventh day is permanent without *greater restoration* or similar magic.

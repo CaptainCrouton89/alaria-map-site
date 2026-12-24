@@ -8,7 +8,7 @@ weight: major
 atmosphere: dangerous
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-gaeic-melodies", note: "its command-thrum is a long earth-song line that runs through old mossed springs" }
-  - { rel: culture, kind: originatedIn, target: "171", note: "Hana Mosa wet valleys where mire-wood, high gullies, and old root seams meet" }
+  - { rel: culture, kind: originatedIn, target: "3", note: "a wet high valley of the Widebarrow Mountains, where mire-wood, high gullies and old root seams meet" }
 role: controller
 statblocks:
   - { id: the-mirethrone-dnd5e-standard, system: dnd5e, label: "Standard", cr: 11 }
@@ -34,7 +34,7 @@ Guides who mistake it for a Heartwode, the root-mind that grows and shelters a l
 
 ### Hooks
 
-*The bell under wet stone.* A village in Hana Mosa rings its bell to guide travelers across the mire. The bell sounds the same as ever, but anyone who follows it now arrives at the wrong road and the wrong ford. The Mirethrone has shifted the water and mud until the whole mire carries the sound astray, and every peal sends people somewhere different.
+*The bell under wet stone.* A village in a wet valley of the Widebarrow Mountains rings its bell to guide travelers across the mire. The bell sounds the same as ever, but anyone who follows it now arrives at the wrong road and the wrong ford. The Mirethrone has shifted the water and mud until the whole mire carries the sound astray, and every peal sends people somewhere different.
 
 *The delayed season.* A governor orders one full season of open transit on a high route and forbids all other movement. The plan works only if every camp agrees to send out no scouts at all. The Mirethrone can hold its pulse and keep the route open for a day, then shut it for three. The settlement is losing grain and lives during the closures, and it needs someone to find the safe point in the cycle to cross.
 
@@ -47,7 +47,7 @@ WHAT IT IS / NICHE. CR 11, role CONTROLLER, highland-swamp terrain-control ancho
 
 DEDUP. vs Heartwode (grove root-mind that grows/shelters a forest), vs Sallowfen (water-table held in balance), vs Lornsward (centerless field-wide organism): explicit "what it is not" section. The Mirethrone unbalances water to schedule a basin and has a fightable crown.
 
-EDGE (outward). cosmology/attunedTo -> magic-gaeic-melodies. culture/originatedIn -> 171 (Hana Mosa).
+EDGE (outward). cosmology/attunedTo -> magic-gaeic-melodies. culture/originatedIn -> 3 (Widebarrow Mountains), because the map paints Hana Mosa as a level forest.
 
 FOOD-WEB LINKS (named siblings). Sets the timing that governs Tanglefen migration; can suppress or expose Sporeglass vents; bends Scarclaw hunting arcs; can hold Stonegrout in a controlled shut pattern across a cycle.
 
@@ -55,7 +55,7 @@ NAME. "The Mirethrone" — definite-article descriptive, no capped/retired head.
 
 DE-TRIAD. Old lines 23/25/27 were three tidy X-Y-and-Z triads. Reworked: opener pairs Scarclaw+Sporeglass then names Stonegrout separately (not a triad); the water/vent line is now two clauses, not three; the "layered wall" line is two-part ("dead stems over wet pouches, threaded through with mineral root"), and the call sequence is "calls / roots answer / goes still" recast as cause-and-effect rather than parallel triple.
 
-STAT BLOCK (the-mirethrone-dnd5e-standard, CR 11, PB +4). Huge plant. AC 16, hp 127 = 15d10 + 45, Str 18 (+4). Thorn Lash +8 to hit (PB +4, Str +4), damage now 2d10 + 4 to match the mod. Vague traits (Root Pulse / Rooted Lull / Canopy Command) rewritten as concrete 5e effects or cut.
+STAT BLOCK (the-mirethrone-dnd5e-standard, CR 11, PB +4). Huge plant. AC 16, hp 142 = 15d12 + 45, Str 18 (+4). Thorn Lash +8 to hit (PB +4, Str +4), damage now 2d10 + 4 to match the mod. Vague traits (Root Pulse / Rooted Lull / Canopy Command) rewritten as concrete 5e effects or cut.
 
 VOICE: definitional opener, no boldface, no banned antithesis, triads broken, 3 hooks with varied framing.
 

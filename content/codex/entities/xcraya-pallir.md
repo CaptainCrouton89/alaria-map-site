@@ -1,15 +1,18 @@
 ---
 id: "3886"
 name: "Xcraya Pallir"
-entityType: water
-blurb: "A region in Malo Kon Greikh."
-coordinates: [80, 469]
+entityType: wilderness
+blurb: "The mountain range on the southern edge of Malo Kon-Greikh."
+coordinates: [97, 469]
 zoomLevel: 4
-tags: ["region", "geography"]
+tags: ["mountains", "geography"]
 sources: ["all_sections_formatted/Upoceax.md#L4191"]
 relations:
   - { rel: spatial, kind: within, target: "3859" }
 ---
-A region in Malo Kon Greikh.
+The mountain range on the southern edge of Malo Kon-Greikh.
 
 TODO
+
+<!-- author-notes -->
+- The map letters the name along the mountain range south of the Xcraya valley. The page used to be a water entity pinned on the river near Egzahd.

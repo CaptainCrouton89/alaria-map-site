@@ -3,7 +3,7 @@ id: "3231"
 name: "Tekos"
 entityType: city
 tags: ["citystate"]
-blurb: "The southern city-state, built on the shores of Lake Teklan where the mountains give way to Mythlias jungle."
+blurb: "The southern city-state, built on the shores of Lake Teklan in the southern mountains of Kyagos."
 coordinates: [372, 361]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L6297"]
@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Southern city-state near Lake Teklan — matches map placement (SE)."
 ---
-The southern city-state, built on the shores of Lake Teklan where the mountains give way to Mythlias jungle. Tekos was always the most traditional of the four city-states—conservative, hierarchical, deeply invested in the scar-ranking system and the social order it represented.
+The southern city-state, built on the shores of Lake Teklan in the southern mountains of Kyagos. The Killing Hills lie to the south, and the Mythlias jungle is beyond them. Tekos was always the most traditional of the four city-states—conservative, hierarchical, deeply invested in the scar-ranking system and the social order it represented.
 
 The city sits roughly 35 miles from the astral current, on the opposite side of the mountains from Syvlius. Before the revolution, this was a disadvantage—Tekos had to route its exports through Syvlius's infrastructure, paying tolls and accepting dependency. Now that dependency is severed, and Tekos faces a choice: build its own connection to the astral trade, or accept permanent economic decline.
 
@@ -31,3 +31,4 @@ The city-state is also dealing with increased Kuru activity from the Killing Hil
 
 <!-- author-notes -->
 - The Sylthik of Kyagos are the human ruling caste (race-human-sylthik), not the serpent-folk (race-sylthik).
+- The page used to put Tekos where the mountains give way to the Mythlias jungle. The map paints mountains on every side of the city, with the Killing Hills to the south and Mythlias beyond them.

@@ -46,7 +46,7 @@ A choirabyss can be wounded. A strong enough attack can drive it off a shelf or 
 
 If the choirabyss does die, its court breaks up and the water is clear for a season. Then the silence wakes another old mind farther down, which begins to sing in its place. The trench is deep enough to hold many of them.
 
-The practical answer is to leave its water. A crew that gets above the depth where the broadcast carries is free of it. After that, someone has to close the salvage lines and pilgrim routes that keep bringing crews back to the wrecks within its reach. Without new bodies to feed on, the lesser creatures scatter and go back to hunting for themselves.
+The practical answer is to leave its water. A crew that sails out of the water where the broadcast carries is free of it. After that, someone has to close the salvage lines and pilgrim routes that keep bringing crews back to the wrecks within its reach. Without new bodies to feed on, the lesser creatures scatter and go back to hunting for themselves.
 
 Captains who understand this mark the affected water in black on their charts and do not sail it for a generation. Captains who cannot afford to lose the route call that cowardice, and they hire heroes to open it.
 
@@ -54,7 +54,7 @@ Captains who understand this mark the affected water in black on their charts an
 
 *The hymn in the pump.* A deep-water salvage rig above the Slumber Deep has begun losing workers to quiet mistakes. Valves have been opened in the wrong order, and one diver swam down with full air in his tank and no memory of deciding to go. The rig owner wants the creature below killed before the investors hear a word. The old pilots want the rig to leave, because they recognize these mistakes as the start of the song's hold on a crew and know that worse ones follow.
 
-*The court rises.* Siltgleaners are coming up in numbers along a stretch of coast where no large kill has been found. The local fishers read them as death omens, and they are right to be afraid, because a choirabyss may be moving to new feeding water and driving the scavengers up ahead of its court. If it is, every wreck and reef in its path will fill with creatures that attack together, which makes them far more dangerous than they are when each hunts for itself.
+*The court rises.* Siltgleaners are coming up in numbers around the salvage ships over the trench, where no large kill has been found. The crews read them as death omens, and they are right to be afraid, because a choirabyss may be moving to new feeding water and driving the scavengers up ahead of its court. If it is, every wreck in its path will fill with creatures that attack together, which makes them far more dangerous than they are when each hunts for itself.
 
 *The captain who came back singing.* A captain wrecked in the black water was rescued after three days adrift. He came home with useful chart corrections, and with the choirabyss's command hidden underneath all of them. His advice is saving ships in the short term while it slowly steers the whole company toward the deep channel where the broadcast is strongest. He is honest and sane, and he is the best navigator in the house. Exposing him means proving that the choirabyss is still listening through him.
 
@@ -86,4 +86,6 @@ EDGE — culture/originatedIn → 3126 (Slumber Deep). Verified: slumber-deep.md
 
 NAME — "Choirabyss": choir (the mind-song/court) + abyss (deep, Slumber Deep). Head -abyss (palette C), grep-clean on name lines. Slug collision-checked clean. Not a daemon-title pattern, not a reserved suffix.
 
-STATBLOCK — creature-choirabyss-dnd5e.yaml, CR 11, PB +4. Aboleth-like leader frame but not a direct copy: The Broadcast (telepathic pressure and court coordination), Deep Court (bonus-action command to allies), tentacles with psychic bleed, Call to the Choir (control/charm), Maddening Call recharge AoE. DC 16 from Cha + PB. Mods/saves/skills/HP/passive computed by hand; statlint clean.
+STATBLOCK — creature-choirabyss-dnd5e.yaml, CR 11, PB +4. Aboleth-like leader frame but not a direct copy: The Broadcast (telepathic pressure and court coordination), Deep Court (bonus-action command to allies), tentacles with psychic bleed, Call to the Choir (control/charm), Maddening Call recharge AoE. The regional effect, The Song in Claimed Water, reaches crews sailing over the creature's water, far beyond the 120-foot combat traits; it is what wrecks ships in the body text. DC 16 from Cha + PB. Mods/saves/skills/HP/passive computed by hand; statlint clean.
+
+FACTS CHANGED. The hook "The court rises" is over the trench, because the Slumber Deep is more than 300 miles from land and siltgleaners live only there. A crew escapes the song by sailing out of the claimed water; the page used to say by rising above a certain depth, though ships at the surface are affected.

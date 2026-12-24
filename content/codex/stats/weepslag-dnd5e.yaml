@@ -2,16 +2,16 @@ id: weepslag-dnd5e
 system: dnd5e
 variant: standard
 label: "Weepslag"
-subtitle: "Medium ooze, unaligned"
+subtitle: "Small ooze, unaligned"
 defense:
   ac: 8
-  hp: 22
-  hitDice: "3d8 + 9"
+  hp: 19
+  hitDice: "3d6 + 9"
   speed: { walk: 10, climb: 10 }
 abilities: { str: 12, dex: 6, con: 16, int: 2, wis: 6, cha: 1 }
 skills: { stealth: 0 }
 damageResistances:
-  - "acid, cold, fire"
+  - "acid, cold"
 conditionImmunities:
   - "blinded"
   - "charmed"

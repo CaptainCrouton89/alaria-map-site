@@ -2,7 +2,7 @@
 id: "1284"
 name: "Pelmar Mountains"
 entityType: wilderness
-blurb: "The Pelmar Mountains form the northeastern spur of the greater Kharvorn range, rising where the Celedrim Plains give way to the frozen approaches of the…"
+blurb: "The Pelmar Mountains form the northern end of the greater Kharvorn range, between the Celedrim Plains and the Nysanna Range."
 coordinates: [208, 13]
 zoomLevel: 3
 tags: ["mountains"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L5967"]
 relations:
   - { rel: spatial, kind: within, target: "905" }
 ---
-The Pelmar Mountains form the northeastern spur of the greater Kharvorn range, rising where the Celedrim Plains give way to the frozen approaches of the Nysanna Range. They serve as a transitional zone between the windswept grasslands to the south and the true arctic to the north—still bitterly cold, but not yet the killing ground of the higher peaks.
+The Pelmar Mountains form the northern end of the greater Kharvorn range, rising where the Celedrim Plains give way to the frozen approaches of the Nysanna Range. They serve as a transitional zone between the windswept grasslands to the south and the true arctic to the north—still bitterly cold, but not yet the killing ground of the higher peaks.
 
 #### Character
 
@@ -31,3 +31,4 @@ This makes the Pelmars a natural refuge for those who don't want to be found—e
 <!-- author-notes -->
 - Hephake claims the range on paper and has never enforced it (was claimed by no nation), matching `the-watchtower`.
 - Added the Watchtower as the one large settlement.
+- The Pelmars are painted at the northern tip of the Kharvorn. The page used to call them its northeastern spur.

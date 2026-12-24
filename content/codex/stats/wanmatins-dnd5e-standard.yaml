@@ -17,4 +17,4 @@ traits:
     text: "The wanmatin moves with the prayer-current and can hover. Reduced to 0 hit points, it simply disperses, leaving nothing behind."
 actions:
   - name: "Mournful Touch"
-    text: "*Melee Spell Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 4 (1d4 + 1) psychic damage, and the target hums a stranger's grief — it can't take reactions until the end of its next turn."
+    text: "*Melee Spell Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 3 (1d4 + 1) psychic damage, and the target hums a stranger's grief — it can't take reactions until the end of its next turn."

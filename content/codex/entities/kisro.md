@@ -43,7 +43,7 @@ Strangers coming down out of the hills get a second look at the gate. Upriver of
 
 Mpaso has no fleet. The armed boats that keep pirates off the northern water belong to Chilala, and by treaty they shelter in Kisro's harbor. Kisro's merchants are glad of them and count them every evening.
 
-To get in, the boats need Mpaso's help. The shores of the inlet run down to two more of its towns, Tukudodi on the west and Uvite on the east, and each keeps the lighthouse on its own side. A pilot coming home after dark lines up the two lamps and steers between them. Without both, the shelf on the eastern side will take the bottom out of a hull.
+To get in, the boats need Mpaso's help. The shores of the inlet run down to two more of its towns, Tukudodi on the west and Uvite on the east, and each keeps the lighthouse on its own side. A pilot coming home after dark keeps one lamp on each hand and steers midway between them. Without both, the shelf on the eastern side will take the bottom out of a hull.
 
 Chilala pays for the oil and Mpaso tends the flame. The Uvite lamp has gone dark four nights this season. Uvite blames bad oil. Tamuko, the senior harbor pilot, has tested the oil and says there is nothing wrong with it, and she believes someone is timing how the patrol boats manage without the light. She has told the harbormaster. She has not been told what he did about it.
 
@@ -55,7 +55,7 @@ Regent-Queen Mwenekazi of Chilala means to have the next one bless her claim to 
 
 The temple answers to the faith and not to Mpaso, and most of the faithful live in Chilala. Their offerings, and Mwenekazi's, put High Priest Oketuma in his office. He will read whatever she asks him to read. He still needs a tide to read it from. A bad one, seen by eighty thousand people from their own doorsteps, is more than he can talk his way around.
 
-It may not be in the lake's hands. Ndasiro, the priest who has kept the dawn log at the Reading Steps for thirty-one years, began comparing her entries against travelers' reports from upriver. Murky water in the inlet followed rain in the marshes below Fool's Pass by three days. The green signs came after slides in the Crests. She can now call most readings before the water arrives, and she has not lost her faith over it. Her conclusion is that the lake has been speaking through the rivers all along, which makes the highlands holy ground and the conquered people who tend the springs its first priests.
+It may not be in the lake's hands. Ndasiro, the priest who has kept the dawn log at the Reading Steps for thirty-one years, began comparing her entries against travelers' reports from upriver. Murky water in the inlet followed rain in the marshes below Fool's Pass by three days. The green signs came after slides in the Crests. Her log also records the depth of the water in the temple channels. A rise runs a day ahead of the murk. A sudden fall means that a slide has blocked a stream, and the green follows when the water breaks through. She can now call most readings before the water arrives, and she has not lost her faith over it. Her conclusion is that the lake has been speaking through the rivers all along, which makes the highlands holy ground and the conquered people who tend the springs its first priests.
 
 Oketuma has read the log and ordered it burned. Ndasiro gave him a copy to burn. The original is somewhere on Bluehand, and the keepers of an Ancestors' Way shrine on the upper Petals have worked out the same thing from the other end. They know which creeks carry the blossom. They have been cutting timber since autumn, enough to boom the river shut.
 
@@ -81,3 +81,5 @@ Back-reference still owed: lake-tonactlet-chipe.md.
 The brown water comes down the Rivoleta from the marshes at the southern mouth of Fool's Pass, about 145 miles upriver, which fits Ndasiro's three days. The page had it coming from the Chull Lands, which drain west.
 
 The Chalaari valley is the main route to the central highlands, and the River of Petals is the quieter one.
+- The harbor lamps stand on opposite shores, so a pilot steers midway between them. The page had the pilot line them up.
+- Ndasiro's forewarning comes from the water depth in the temple channels. The page gave no means.

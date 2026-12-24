@@ -24,10 +24,10 @@ The Celedrim Plains are a vast frozen steppe occupying the northeastern interior
 
 #### Boundaries and Position
 
-- **North**: Bordered by the Ocean of Azeros; mountains dot the coastline
+- **North**: Bordered by the Ocean of Azuros; mountains dot the coastline
 - **South**: The Kharvorn Mountains form the southern boundary, their diagonal line running from northwest to southeast
 - **West**: Transitions into the Northlands where the Nysanna Range and Kharvorn Mountains meet
-- **East**: Extends to the Ocean of Azeros and transitions into the Frostmarch Peninsula
+- **East**: Extends to the Ocean of Azuros and transitions into the Frostmarch Peninsula
 
 #### Terrain
 
@@ -56,3 +56,4 @@ TODO
 
 <!-- author-notes -->
 - The forest is spelled Plutachranes, as on the map. The page used to have Plutochranes.
+- The ocean is spelled Azuros, as on the map. The page used to have Azeros.

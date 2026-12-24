@@ -42,9 +42,11 @@ THE LEVER (load-bearing hook) — the warren-collapse-under-cavalry hazard. A so
 
 SOLDIER-CASTE — noted in lore per the seed (broader-skulled jaw-heavy mobbers). Not separately statted; a warden runs as a sodkin with a slightly stronger bite. Kept to lore to honor the "tight/minor weight" instruction.
 
-CANON COHERENCE — Azawahasi (id 440) is canon Sharabha (race-sharabha) savanna homeland, no settlements, big herds of antelope/wildebeest/elephants, real lions hunting alongside the lion-folk (azawahasi.md). The sodkin sits under all of that as small prey and invents nothing about the Sharabha. Cross-belt link: the Azawahasi sodkin and the Silwyn sicklehound (creature-sicklehound) share the southern grass belt; the sicklehound file names colony-burrowers as coursing prey and this file names the grass-belt packs as predators — prose-only being↔being cross-reference (no edge-kind fits predator↔prey). The culture seed's "Grasstusk bull" is the Sharabha's prized MEGA-prey; the sodkin is deliberately the opposite end of the size scale, so no dedup collision.
+CANON COHERENCE — Azawahasi (id 440) is canon Sharabha (race-sharabha) savanna homeland, no settlements, big herds of antelope/wildebeest/elephants, real lions hunting alongside the lion-folk (azawahasi.md). The sodkin sits under all of that as small prey and invents nothing about the Sharabha. Cross-belt link: the Azawahasi sodkin and the Silwyn sicklehound (creature-sicklehound) share the southern grass belt; this file names the grass-belt packs as predators, and the public text of the sicklehound page does not mention sodkins — prose-only being↔being cross-reference (no edge-kind fits predator↔prey). The culture seed's "Grasstusk bull" is the Sharabha's prized MEGA-prey; the sodkin is deliberately the opposite end of the size scale, so no dedup collision.
 
 EDGE (one only, one direction; reverse computes):
 - culture/originatedIn → 440 (Azawahasi). Verified target resolves to azawahasi.md. Reverse NOT authored on Azawahasi. Prose names Sharabha/Plains of Eregnar for readability; no second edge.
 
 NO scholar hedges; no boldface; straight quotes; no rule-of-three triads. Hook NPCs unnamed. Statblock validated at 0 statlint warnings (sodkin-dnd5e-standard).
+
+CORRECTION: statblock is Tiny, 10 hp (3d4 + 3), to match an animal no larger than a fat hare.

@@ -8,7 +8,7 @@ weight: standard
 atmosphere: dangerous
 relations:
   - { rel: cosmology, kind: attunedTo, target: "magic-fire", note: "element-native: it is the heat and driven dust of the deep dune-sea cohered into one willful body, the noon given a purpose" }
-  - { rel: culture, kind: worships, target: "daemon-zarn-ik", note: "willful, not mindless; it keeps the waste for the living daemon of dust and sun, driving caravans deep and burying them as tithe — the dune-cults read it as zarn-ik's own breath" }
+  - { rel: culture, kind: worships, target: "daemon-zarn-ik", note: "willful, not mindless; it keeps the waste for the living daemon whom the caravan peoples worship as the watcher over the road through the sand, driving caravans deep and burying them as tithe — the dune-cults read it as zarn-ik's own breath" }
 role: leader
 statblocks:
   - { id: sunscour-dnd5e-standard, system: dnd5e, label: "Standard", cr: 15 }
@@ -32,7 +32,7 @@ A loaded caravan has only one or two workable ways across a desert this size. Th
 
 A town on the far edge of the Kunagi that lives by the dune trade can wake to find a standing haze over its only usable crossing. The haze does not lift on its own. Going around it means taking carts through soft sand, which in high summer kills a caravan as surely as the storm would. Sunscour can shut down a kingdom's overland trade as completely as a besieging army, and it makes no demands that anyone could meet to end it.
 
-The dune-cults that tend its shrines have an explanation. They teach that the storm keeps the road for Zarn'ik, the living daemon of dust and sun, and that the caravans it buries are offerings it holds for him.
+The dune-cults that tend its shrines have an explanation. They teach that the storm keeps the road for Zarn'ik, the living daemon whom the caravan peoples worship as the watcher over the road through the sand, and that the caravans it buries are offerings it holds for him.
 
 ### Why you cannot wait it out
 
@@ -63,10 +63,12 @@ DEDUP — the load-bearing non-collision is vs SUNSCALD (creature-sunscald.md: "
 
 EDGES (two, one direction each; reverses compute):
 - cosmology/attunedTo → magic-fire (verified magic entity). Element-native nature: it IS the heat/dust of the dune-sea given a body. Chosen over magic-light precisely to differentiate from sunscald.
-- culture/worships → daemon-zarn-ik (verified daemon; worships accepts a daemon target). Justified: Sunscour is WILLFUL ("the noon given a purpose," a leader, not a mindless element), and its deliberate burying-as-tithe + the dune-cults' vigil make a worship relation true in-world, not just cult belief — the storm keeps the waste for zarn-ik (the LIVING daemon of dust and sun, palette-confirmed). This is NOT daemon-spawned (banned niche): it is element-native (attunedTo) and devotionally aligned (worships), never createdBy a daemon. Daemon-lineage mechanic untouched.
+- culture/worships → daemon-zarn-ik (verified daemon; worships accepts a daemon target). Justified: Sunscour is WILLFUL ("the noon given a purpose," a leader, not a mindless element), and its deliberate burying-as-tithe + the dune-cults' vigil make a worship relation true in-world, not just cult belief — the storm keeps the waste for zarn-ik (the living daemon whom the caravan peoples worship as the watcher over the road through the sand). This is NOT daemon-spawned (banned niche): it is element-native (attunedTo) and devotionally aligned (worships), never createdBy a daemon. Daemon-lineage mechanic untouched.
 
 CANON. Kunus/light = sunscald's seam; I kept Sunscour off the light register to avoid contradicting it. zarn-ik confirmed LIVING (not a dead-cohort daemon), so present-tense worship is coherent (Asha, the dead-cohort desert daemon, was deliberately NOT used here to keep a present-tense devotion). No new cosmology asserted beyond a fire-element seam under the Kunagi (consistent with leyline-native fauna, method §4.2). Hook quest-givers unnamed (factor, nomad, caravan-house) per scholar-attribution gate.
 
 NAMING. "Sunscour" — sun (heat/glare) + scour (it scours the track/well/cairn away). Head -scour grep-clean (0 prior name-endings; fresh). Not a reserved/daemon-title pattern. Ledger-appended (W4-6).
 
 PROSE REWRITE. Blurb changed from "the one road across the Kunagi dunes" to "the caravan crossings": this page's body gives one or two workable crossings, and dunes-of-kunagi.md names two (the northern-rim road and the southwestern approach). The daemon's name is spelled Zarn'ik in the body to match daemon-zarn-ik.md.
+
+ZARN'IK. The page used to call him the daemon of dust and sun. His domains are the watch at sea and clear sight (daemon-zarn-ik); the caravan peoples worship him in a second form as the watcher over the road. That the storm is his breath is only what the dune-cults believe.

@@ -2,12 +2,12 @@ id: stooptalon-dnd5e
 system: dnd5e
 variant: standard
 label: "Stooptalon"
-subtitle: "Large beast, unaligned"
+subtitle: "Medium beast, unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 84
-  hitDice: "13d10 + 13"
+  hp: 71
+  hitDice: "13d8 + 13"
   speed: { walk: 10, fly: 90 }
 abilities: { str: 14, dex: 18, con: 12, int: 4, wis: 16, cha: 10 }
 saves: { dex: 7 }

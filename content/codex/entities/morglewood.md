@@ -2,7 +2,7 @@
 id: "3756"
 name: "Morglewood"
 entityType: wilderness
-blurb: "The northern forest of Xabraedia, between the city of Hik and the north coast, where Velathi crews burn back the spreading Veluminante."
+blurb: "The forest that covers the north of Xabraedia, east and northeast of the city of Hik, where Velathi crews burn back the spreading Veluminante."
 coordinates: [223, 416]
 zoomLevel: 5
 tags: ["forest", "geography", "free-isles", "xabraedia"]
@@ -16,7 +16,7 @@ review:
   action: keep
   notes: "Morglewood, normal forest N buffer vs Starfall. Coherent on-theme. DUPLICATE pin: 3747 'Morglwood' shares coords [223,416] and content."
 ---
-Morglewood is the northern forest of Xabraedia, between the city of Hik and the island's northern coast. It is dense, dark, and ordinary, which is surprising on this island. The Veluminante, the purple forest that Starfall has changed, begins at Morglewood's southern edge and is trying to grow into it. The Velathi of Hik send crews to that edge every season to burn back the trees that have turned.
+Morglewood covers the northern part of Xabraedia, from just east of the city of Hik to the northern and eastern coasts. It is dense, dark, and ordinary, which is surprising on this island. The Veluminante, the purple forest that Starfall has changed, begins at Morglewood's southern edge and is trying to grow into it. The Velathi of Hik send crews to that edge every season to burn back the trees that have turned.
 
 ### The forest
 
@@ -53,3 +53,6 @@ North of the forest, Xabraedia faces the Bay of Merchants. The shore and the wat
 The coast is clean mainly because Issoroth is putting its growth elsewhere. Long ago it turned west and south toward the open water, where nothing stands in its way, and the crews at Morglewood have only had to deal with the slower creep north. They could not hold the line against its full growth.
 
 The Velathi keep watch on the northern coast all the same. The watchers face inland, toward the treeline, and check how much closer it has come since last year. If an outsider asks what they are looking at, they do not explain.
+
+<!-- author-notes -->
+- The forest starts just east of Hik and covers the whole north of the island, as painted. The page used to put it between Hik and the northern coast.

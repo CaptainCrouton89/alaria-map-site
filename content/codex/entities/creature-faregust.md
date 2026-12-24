@@ -10,7 +10,7 @@ role: skirmisher
 statblocks:
   - { id: creature-faregust-dnd5e, system: dnd5e, label: "Standard", cr: 2 }
 relations:
-  - { rel: cosmology, kind: inhabits, target: "3844", note: "ranges seasonally onto the Giant Lands grassland fringe that borders the Sandreach dune-edge; one half of its two-biome life" }
+  - { rel: cosmology, kind: inhabits, target: "3844", note: "ranges seasonally onto the Giant Lands grassland, across the Hills of Gezzeri from the Sandreach dunes; one half of its two-biome life" }
 review:
   aiWritten: false
   action: keep
@@ -30,7 +30,7 @@ GM answers (mysteries-must-have-answers):
 
 WHAT IT IS / SLOT. F2, Wave 14 Batch F: CR2 skirmisher, CROSS-BIOME (desert + grass). Minor weight — three body paragraphs + one hook. The live GM lever: it is a living drought-forecast (its travel DIRECTION reliably signals which adjacent biome is dying a season ahead of the wells) AND a disease/seed VECTOR that links two ecologies that would otherwise stay separate. The hook ties it straight to F5 (the Long Noon's dry dominion) as the wrong-way-crossing alarm.
 
-CANON GEOGRAPHY. Sandreach (3662) borders the Giant Lands (3844) to the SW per the canon-ids doc §1/§5 — the one real desert↔grass border in the palette, so the faregust's two-biome life sits on verified geography. The cisternback (existing desert herd/megafauna, water-calendar) is named in prose as the herd that suffers faregust-borne sickness — food-web link, no edge needed.
+CANON GEOGRAPHY. The Giant Lands (3844) lie southwest of the Sandreach (3662). On the painted map the Hills of Gezzeri (3832) lie between them, so the two share no border and the faregust crosses the hills to get from one to the other. The cisternback (existing desert herd/megafauna, water-calendar) is named in prose as the herd that suffers faregust-borne sickness — food-web link, no edge needed.
 
 DEDUP (anti-clone vs §4):
 - creature-cisternback (desert herd/megafauna, "migration sets the calendar"): a WATER-HOARDING grazer whose herd-migration is the calendar. Faregust is a lean SKIRMISHER courser, not a water-hoarder, and its signal is DIRECTION-of-crossing (which biome is dying), a different lever than a fixed seasonal calendar; named alongside cisternback to keep them distinct, not merged.
@@ -39,7 +39,7 @@ DEDUP (anti-clone vs §4):
 
 EDGE (one, one direction; reverse computes): cosmology/inhabits → "3844" (verified on disk: content/codex/entities/giant-lands.md). Chose inhabits the GRASS side (Giant Lands) rather than originatedIn the desert, precisely to make the cross-biome claim load-bearing on the edge: the faregust genuinely dwells across the border, and anchoring the grass half is what makes it a bridge rather than a desert beast that wanders. inhabits validly targets a place (entity-relations.md). The Sandreach dune-edge is named richly in prose. Reverse NOT authored. No daemon/magic edge — a mundane beast, no cosmological claim would be true.
 
-CANON. No planar/death/magic claims. Drought, herd sickness, and the desert/grass border are mundane ecology. Not undead, not daemon-touched; no disclaimer needed.
+CANON. No planar/death/magic claims. Drought, herd sickness, and the crossing between desert and grass are mundane ecology. Not undead, not daemon-touched; no disclaimer needed.
 
 FOOD-WEB CROSS-LINKS (prose, by name): the cisternback herds (existing) foul their range against faregust-borne sickness; within Batch F, faregusts flee and founder at the Long Noon's dry dominion (hook) and at the rim of a drownsand's sink (see those notes). One reekbask-style scavenger trails desert kills but faregust is too fast to be common reekbask prey — left unstated to avoid forcing a link.
 

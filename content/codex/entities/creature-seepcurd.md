@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A seepcurd is an ooze that looks like the scum on cold standing water, and it drowns animals that come to drink. It lives in the high springs and rock-seeps of the Durnigan plateau, where the meltwater runs cold even at the height of the dry season. Most of the time it lies still as a pale curdled film on the surface of a pool. Silt-scum gathers on every upland spring, and nobody can tell the two apart by looking. A seepcurd can wait like this for days.
+A seepcurd is an ooze that looks like the scum on cold standing water, and it drowns animals that come to drink. It lives in the high springs and rock-seeps of the Durnigan plateau, where the spring water runs cold even at the height of the dry season. Most of the time it lies still as a pale curdled film on the surface of a pool. Silt-scum gathers on every upland spring, and nobody can tell the two apart by looking. A seepcurd can wait like this for days.
 
 ### The springs herders avoid
 
@@ -57,3 +57,5 @@ NAME: "Seepcurd" — seep (the rock-seep/spring it lives in) + curd (the cold cu
 STAT MATH (CR2, PB+2): str16(+3) con16(+3); HP 45 = 6d8+18, flat 18 = 3·6 ✓, avg 27+18=45 ✓; stealth 0 = DEX(-2)+PB2 ✓; pp 9 = 10 + wisMod(-1), no perception skill ✓ (lint fallback to wisMod); Engulf/Pseudopod DC 13 / +5 = 8+PB2+STR3 / PB2+STR3 ✓; immune acid+cold (cold-spring ooze), standard ooze condition-immunity set. statlint --strict clean.
 
 VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of-three triads, no AI-vocab; ### sentence-case; hooks *italic titles*; quest-givers unnamed. Minor-weight silhouette: shorter, three short sections + two folded hooks under a ### Hooks header — distinct shape from Scarpfall (major, residue+resolution) and Shardscout (footnote, no headers).
+
+CORRECTION. The springs are spring water and no longer meltwater: the Durnigan plateau is watered by seasonal rains and has no snow or ice.

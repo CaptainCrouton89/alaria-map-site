@@ -13,7 +13,7 @@ The Misty Valley occupies a low-lying basin at the northeastern corner of the Da
 
 #### Geography
 
-The valley stretches roughly one hundred and twenty miles inland from the coast, with low hills along its northern side and the Foggy Mountains and Banesnap Hills to the south. At its widest, the valley floor spans about forty miles; at its narrowest, where the Strangle River cuts through to the sea, less than half a mile.
+The valley stretches roughly one hundred and twenty miles inland from the coast, with low hills along its northern side and the Foggy Mountains and Bonesnap Hills to the south. At its widest, the valley floor spans about forty miles; at its narrowest, where the Strangle River cuts through to the sea, less than half a mile.
 
 The terrain is low and wet. The Strangle River meanders through the center, its course choked with the strangling vines that give it its name, while countless smaller streams and seeps drain the surrounding slopes. Standing water is common after rain. The soil, where soil exists rather than waterlogged peat, is dark and organic, built up over millennia from decaying vegetation.
 
@@ -37,7 +37,7 @@ The Misty Valley offers level ground, fresh water, apparently fertile soil, and 
 
 **The floods.** Heavy rain in the Foggy Mountains sends water cascading down into the valley faster than the Strangle can drain it. Several times per year, flash floods scour the river channels and the gorge, carrying away anything in their path, and spread standing water across the rest of the valley floor.
 
-**The isolation.** The valley connects to nothing. The Foggy Mountains and the Banesnap Hills block the route south. To the west there are only empty hills. The Hills of Tharoz are to the southwest, with the dragon-haunted Wanderlands beyond them, and the hills to the north lead only to the forests of the Elder Wilds. The one other exit is the sea, and the Shipwreck Coast makes that exit theoretical.
+**The isolation.** The valley connects to nothing. The Foggy Mountains and the Bonesnap Hills block the route south. To the west there are only empty hills. The Hills of Tharoz are to the southwest, with the dragon-haunted Wanderlands beyond them, and the hills to the north lead only to the forests of the Elder Wilds. The one other exit is the sea, and the Shipwreck Coast makes that exit theoretical.
 
 **The things in the fog.** Travelers report encounters in the fog: shapes that move wrong, sounds that have no source, the sensation of being followed by something that stays just out of sight.
 
@@ -59,17 +59,17 @@ Some argue the Drowned Road never existed, that it was a cartographer's fantasy 
 
 Treasure hunters occasionally search for the Road, reasoning that any trail worth mapping must have led somewhere worth reaching.
 
-**GM Information:** The Drowned Road was real, and it was built by the Vetharak civilization as a supply route to a now-submerged coastal facility. The facility was constructed to observe (and possibly interact with) whatever lies beneath the Shipwreck Coast. The Vetharak believed something significant rested on the seafloor, and they built this road to access it.
+**GM Information:** The Drowned Road was real, and it was built by the Vetharak civilization as a supply route to a now-submerged coastal facility. The facility was built to watch something on the seafloor off the Shipwreck Coast: a severed hand of the titan that sleeps beneath the Thundering Mountains. The hand has turned to stone, but it still moves when the titan dreams, and the Vetharak read its movements to learn how deeply the titan slept.
 
-The road was deliberately destroyed during the civilization's collapse, its stones scattered and its route flooded. This wasn't erosion; it was demolition. Whatever the coastal facility was monitoring, the Vetharak decided it was better that no one reach it.
+The road was deliberately destroyed during the civilization's collapse, its stones scattered and its route flooded. The Vetharak did this themselves. They feared that someone would quarry the hand for titan bone, and that the titan would feel it and stir.
 
-**Plot hook:** The coastal facility still exists, partially submerged at the base of the sea cliffs. It contains records of what the Vetharak were watching, and possibly a way to reach it. The something in the sea may be connected to the titan, to the Dragon's Gate, or to something else entirely.
+**Plot hook:** The coastal facility still exists, partially submerged at the base of the sea cliffs. It holds centuries of records of the hand's movements, and a flooded passage that leads out along the seafloor to the hand itself. Anyone who compares the records with the hand today can tell how close the titan is to stirring. Anyone who cuts into the hand brings it closer.
 
 #### Related Locations
 
 - Strangle River: the fog-shrouded waterway that drains the valley
 - Hills of Tharoz: southwest, marking the edge of the Wanderlands
-- Banesnap Hills: south, the beetle-infested coastal hills
+- Bonesnap Hills: south, the beetle-infested coastal hills
 - Foggy Mountains: south and southwest, source of the perpetual mist
 - Shipwreck Coast: east, where the valley meets the sea
 
@@ -78,3 +78,5 @@ The road was deliberately destroyed during the civilization's collapse, its ston
 - The Hills of Tharoz are southwest of the valley and the Foggy Mountains are south and southwest. The page had them north and west.
 - The fog looks natural and comes from the sleeping titan, as on foggy-mountains.md.
 - The fog was on "roughly two hundred days per year", which is every day of Alaria's two-hundred-day year. It is now most days.
+- What the Vetharak watched on the seafloor: a severed hand of the titan beneath the Thundering Mountains. The page gave no answer.
+- Spelling: Bonesnap Hills, as on the painted map.

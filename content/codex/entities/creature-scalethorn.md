@@ -42,4 +42,4 @@ DEDUP: distinct from ordinary thornbush/assassin-vine analogs by the ash-soil-so
 
 NAMING-HEAD: "-scale" (assigned, locked); grep-0 as a creature name (the word appears only in unrelated places/races). Scale (its scaled canes) + thorn. Not -ash, not -slag.
 
-STATBLOCK: scalethorn-dnd5e-standard.yaml, CR 1, PB +2. HP 26 (4d8+8, flat 8 = conMod·N). Thorn Lash +4 (1d8+2 pierce), DC 12 (8+PB+strMod) Str save or restrained. False Appearance + Choking Roots (difficult terrain it extends). Fire resistance (origin). blindsight 30 (eyeless plant), passive 10. Statlint --strict: 0 warnings for this id.
+STATBLOCK: scalethorn-dnd5e-standard.yaml, CR 1, PB +2. HP 26 (4d8+8, flat 8 = conMod·N). Thorn Lash +4 (1d8+2 pierce), DC 12 (8+PB+strMod) Str save or restrained. False Appearance + Choking Roots (difficult terrain it extends). Fire immunity (origin). blindsight 30 (eyeless plant), passive 10. Statlint --strict: 0 warnings for this id.

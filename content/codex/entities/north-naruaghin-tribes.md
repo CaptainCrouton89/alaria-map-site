@@ -27,7 +27,7 @@ The northern tribes claim the jungle from Ekomorn's edge to the foothills where 
 
 Where other Naruaghin tribes venerate their draconic heritage through warfare and conquest, the North Naruaghin have turned inward. They are ancestor-worshippers who believe the spirits of the dead stand between the living and what lurks in Ekomorn's depths.
 
-**Shadow Vigils**: Warriors take rotating watches at the rift's edge, monitoring for emergence events. When shadows rise from the cracks—and they do, unpredictably—drums sound through the jungle to warn neighboring villages.
+**Shadow Vigils**: Warriors take rotating watches on the Watcher's Spine, the ridge that overlooks the rift, because no one will go near the pit itself. When shadows rise from the cracks—and they do, unpredictably—drums sound through the jungle to warn neighboring villages.
 
 **Bone Temples**: North Naruaghin temples are built from the bones of their honored dead, arranged in intricate patterns believed to ward against the dark. These structures serve as both religious sites and defensive positions.
 
@@ -43,8 +43,12 @@ The North Naruaghin are the most isolationist of their people. They rarely parti
 
 #### Notable Locations
 
-**Ekomorn's Edge**: The sacred/forbidden boundary. Warriors patrol here but never descend.
+**Ekomorn's Edge**: The ground along the rift, sacred and forbidden. Nobody enters it.
 
-**Keth-Voram**: The largest North Naruaghin settlement, built into a system of caves three miles from the rift. The caves can be sealed with massive stone doors when shadows rise.
+**Keth-Voram**: The largest North Naruaghin settlement, built into a system of caves about a day's walk from the rift. The caves can be sealed with massive stone doors when shadows rise.
 
 **The Watcher's Spine**: A ridgeline overlooking both the rift and Pythalomos's favorite hunting grounds. The tribe maintains permanent lookouts here.
+
+<!-- author-notes -->
+- The page used to have warriors patrolling the rift's edge. `ekomorn` says the Naruaghin won't go near the pit, so they watch from the ridge.
+- Keth-Voram was three miles from the rift and is now about a day's walk away, for the same reason.

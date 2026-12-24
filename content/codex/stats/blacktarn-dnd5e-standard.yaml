@@ -19,7 +19,7 @@ traits:
   - name: "Mire-Footed"
     text: "The blacktarn ignores difficult terrain made of mud, peat, reeds, or shallow water, and it can't be knocked prone while it has at least one foot in such ground."
   - name: "Ponderous Rush"
-    text: "If the blacktarn moves at least 20 feet in a straight line toward a creature and then hits it with a Gore on the same turn, the target takes an extra 10 (3d6) bludgeoning damage and must succeed on a DC 16 Strength saving throw or be knocked prone. The blacktarn can move through the spaces of Medium or smaller creatures, which must make this save or be knocked prone as it passes."
+    text: "If the blacktarn moves at least 20 feet in a straight line toward a creature and then hits it with a Gore on the same turn, the target takes an extra 10 (3d6) bludgeoning damage and must succeed on a DC 17 Strength saving throw or be knocked prone. The blacktarn can move through the spaces of Medium or smaller creatures, which must make this save or be knocked prone as it passes."
 actions:
   - name: "Multiattack"
     text: "The blacktarn makes one Gore attack and one Stamp attack."
@@ -28,4 +28,4 @@ actions:
   - name: "Stamp"
     text: "*Melee Weapon Attack:* +9 to hit, reach 5 ft., one prone target. *Hit:* 20 (3d8 + 6) bludgeoning damage."
   - name: "Bellowing Wallow (Recharge 5–6)"
-    text: "The blacktarn churns the ground beneath it into sucking mire. Each creature within 15 feet must succeed on a DC 16 Strength saving throw or be restrained by the soft bottom until it uses an action to pull free (Strength check, DC 16). The affected area becomes difficult terrain until the next time the blacktarn moves out of it."
+    text: "The blacktarn churns the ground beneath it into sucking mire. Each creature within 15 feet must succeed on a DC 17 Strength saving throw or be restrained by the soft bottom until it uses an action to pull free (Strength check, DC 17). The affected area becomes difficult terrain until the next time the blacktarn moves out of it."

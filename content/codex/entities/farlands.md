@@ -80,11 +80,11 @@ Rakite is the plains country northwest of the Kelder Mountains. The Rakiten who 
 
 #### The rivers
 
-The Ver Kanis flows east from the Vokas Enrisikna mountains to the Bejeweled Sea. Farther south, the Ver Pes rises where the Vokas Enrisikna meet the Vokas Pendi and feeds Kro Shiik. The Ver Neles drains the lake toward the eastern coast. These rivers are the closest thing Rakite has to roads. By Rakiten custom anyone may drink from a river or cross it, but fouling one is the gravest crime a Rakiten can commit. Colonists from Roule, who have built villages in the east, break that law every day with their dams and the runoff from their farms.
+The Ver Kanis flows east from the Vokas Enrisikna mountains to the Bejeweled Sea. Farther south, the Ver Pes rises on the northern slopes of the Vokas Pendi and feeds Kro Shiik. The Ver Neles drains the lake toward the eastern coast. These rivers are the closest thing Rakite has to roads. By Rakiten custom anyone may drink from a river or cross it, but fouling one is the gravest crime a Rakiten can commit. Colonists from Roule, who have built villages in the east, break that law every day with their dams and the runoff from their farms.
 
 #### Kro Shiik
 
-Kro Shiik is a long, shallow lake in the center of Rakite. Its name means "gathering water" in Rakiten. Every Rakiten tribe meets here each autumn for a five-day convocation where they arrange marriages, negotiate, and settle disputes by consensus.
+Kro Shiik is a small, shallow lake in the center of Rakite. Its name means "gathering water" in Rakiten. Every Rakiten tribe meets here each autumn for a five-day convocation where they arrange marriages, negotiate, and settle disputes by consensus.
 
 The marshy southeastern bank is called the Bone Shore. Buffalo have died there in winter crossings for generations, and the Rakiten hold the place sacred because they believe the animals' spirits stay.
 
@@ -101,7 +101,9 @@ Changes made in the prose pass:
 - The Drakwald is in the southwestern corner of Rakite, per drakwald-forest.md and rakite.md. The page had said "western."
 - Lenora's demand to renegotiate and the secession draft are summarized from lenora.md.
 - The makers of the Sunset Mountains ruins are identified in the author notes of drakwald-forest.md and jeh-bli.md.
-- Jeh Bli is hundreds of miles from the elven kingdoms, not from all its neighbors: map dist from 3547 to 3596 and 4442 gives 88.9 and 138.2 miles. The river courses follow ver-kanis.md, ver-pes.md and ver-neles.md; the Ver Neles begins at the lake. The largest group at the convocation follows faction-kro-shiik-convocation.md.
+- Jeh Bli is hundreds of miles from the elven kingdoms, not from all its neighbors: map dist from 3547 to 3596 and 4442 gives 88.9 and 138.2 miles. The course of the Ver Kanis follows ver-kanis.md, and the Ver Neles begins at the lake. The largest group at the convocation follows faction-kro-shiik-convocation.md.
 - Length and wilderness follow the painted map: about 1,000 miles from the Troikan Strait to the Peleletra Hills, with about 220 miles of empty country north of the Ver Kanis. The text had 600 miles and two-thirds.
 - The confederation decides by majority: one vote for each kingdom, and two of the three carry a question.
 - The coastal forest in Lenora is Elorshin Grera, as on the map and its own page. It was "Elorshianod" here.
+- The Ver Pes rises on the northern side of the central Vokas Pendi, as painted. The page used to put its source where the two ranges meet, about 80 miles farther west.
+- Kro Shiik is painted about four and a half miles by three and a half. The page used to call it long.

@@ -18,7 +18,7 @@ The Jahazai Cut is a shaft sunk into open desert between Bhutag and the Towers o
 
 Three factions want what waits at the bottom, and the Cut is the widest way down to it. Two other routes reach the same chamber, one through the deep catacombs at Bhutag and one along a caved-in water-channel under a dry well in the dunes. Both are cramped and dangerous, and few people know of either. The dig first broke through at the edge of the hall weeks ago, and people could crawl in as far as the ring until the sand closed the hole. The crew is now timbering a main shaft wide enough to keep the sand out. At the present pace the shaft will open about four days after the hiring at Yalami. Anyone riding straight from Yalami will have two days at the camp before the crew breaks through. The people pushing hardest to make it go faster are the ones who understand least what they are racing toward, and the few who understand it cannot stop the work without giving themselves away.
 
-The crew is Bhutag labor, dispossessed and underpaid, and a good half of it now prays quietly that the buried thing is a god. One of them is already dead — hauled up from the breach with the skin of one arm turned to dark Ederhi glass, because he cut where he should not have. On paper the expedition answers an antiquarian endowment that asks for nothing but the right to publish. On paper.
+The crew is Bhutag labor, dispossessed and underpaid, and a good half of it now prays quietly that the buried thing is a god. One of them is already dead — hauled up from the breach with one arm and half his face turned to dark Ederhi glass, because he cut where he should not have. On paper the expedition answers an antiquarian endowment that asks for nothing but the right to publish. On paper.
 
 While the first hole was open, diggers on the night shift saw a thin line of light below the reach of their lamps. The titan-bone script still glows after all these years, except where the pick broke it.
 
@@ -35,3 +35,4 @@ CHANGED FACTS:
 - The script is more than fifteen thousand years old. It was finished before the Glassing, about 12,000 BSD. The page used to say thirteen thousand.
 - The dig sets the deadline for the main shaft only. The Bhutag catacombs and the dry-well channel also reach the chamber (loc-the-binding-house.md). The page used to say nobody could reach it without the dig.
 - A first hole reached the ring weeks ago, which is when the rubbings were taken and the stroke was broken. The shaft opens four days after the hiring, two days after a direct ride or one after the trip through Bhutag.
+- The dead laborer had one arm and half his face turned to glass, as on `person-sahja`. The page used to give only the arm.

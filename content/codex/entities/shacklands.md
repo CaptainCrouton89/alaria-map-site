@@ -29,7 +29,7 @@ Massive jungles cover much of the region, and its fortress-cities are built on g
 
 Gorath is the dominant power of the Shacklands and the largest territorial state on Alaria. It covers six hundred miles of jungle and three great rivers, and more than a million people live there. It has spent three centuries conquering its neighbors and is still trying to expand.
 
-The empire occupies the southeastern mainland. The Myjornis Mountains stand to the north, with the Innerrim beyond them. To the east are borderlands that Gorath contests with Nashua, and to the south are the Divinity Passage and the Sea of Selagos. The western frontier is the Moon Wilds, a haunted jungle that has defeated every attempt to conquer it. Most settlement is in the Jungles of Titania, between the Lucenia and Droaz rivers. The capital, Azantir, is the largest city in the Shacklands.
+The empire occupies the southeastern mainland. The Myjornis Mountains stand to the north, with the Innerrim beyond them. To the east are borderlands that Gorath contests with Nashua, and to the south are the Divinity Passage and the Sea of Selagos. The western frontier is the Moon Wilds, a haunted jungle that has defeated every attempt to conquer it. Most settlement is in the Jungles of Titania, along the Lucenia and Droaz rivers. The capital, Azantir, is the largest city in the Shacklands.
 
 Gorath is a military republic that elects its emperors from among its successful generals. Gorathi are taught to value glory, conquest, discipline and the assimilation of the peoples they defeat. Conquered armies are absorbed into the legions, so each victory leaves Gorath with more soldiers for the next war.
 
@@ -94,3 +94,4 @@ Facts changed in the prose pass, to agree with the member pages:
 - Nashua was listed as north of Gorath as well as east. gorath.md and nashua.md put it to the east.
 
 - Shykasas and Lyoki Ingi Ingi lie inside the region but take no part in the slave trade, as their own pages say.
+- The Jungles of Titania used to lie between the Lucenia and the Droaz. The map letters them on both sides of the Lucenia, so settlement is now along the two rivers.

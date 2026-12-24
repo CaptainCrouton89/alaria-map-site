@@ -33,12 +33,12 @@ A starving colony attacks living animals. It can strip a penned beast in minutes
 
 ### Hooks
 
-*The bird that knows the storm.* A caravan master will pay well for a tame or trained Coalcrow, because a colony taking flight is the only early warning of a Brannvald on the burnt-country routes. Someone in the nearest fire-touched town claims to have a clutch raised by hand from the cinder-drifts, and wants the party to go and fetch more. The caravan master does not know whether the birds are tame, whether they are Coalcrows at all, or what the seller is really after.
+*The bird that knows the storm.* A caravan master will pay well for a tame or trained Coalcrow, because a colony taking flight is the earliest warning of a Brannvald on the burnt-country routes, and comes before the first small fires. Someone in the nearest fire-touched town claims to have a clutch raised by hand from the cinder-drifts, and wants the party to go and fetch more. The caravan master does not know whether the birds are tame, whether they are Coalcrows at all, or what the seller is really after.
 
 *Out of season.* Coalcrows have come down to the lowland villages months early and in unnatural numbers. The carrion that should be keeping them in the high burnt country is gone, and the only food left to them is penned livestock with people guarding it. Something has cleared the burnt corridors of their dead. It may be a Brannvald roaming early, or a Corrodewright working a stretch of road that no one travels now.
 
 <!-- author-notes -->
-GM answer / lever: a Coalcrow colony is a living early-warning system for the cross-biome fire hazards — its panic-flight is the table's free read on an incoming Brannvald (F5). The live lever runs two ways: a party can exploit the birds (read them, tame them, sell the warning) or be threatened by them (a starved flock turning on livestock and lone travelers when its carrion supply is cleared out). CR 6 skirmisher: Flyby + Flock Tactics + a recharge Cinder Screech, built for hit-and-run mobbing, not a stand-up fight. The statblock represents the colony's fighting strength as a single flock-creature (the standard 5e abstraction), not a swarm template.
+GM answer / lever: a Coalcrow colony is a living early-warning system for the cross-biome fire hazards — its panic-flight is the table's free read on an incoming Brannvald (F5). The live lever runs two ways: a party can exploit the birds (read them, tame them, sell the warning) or be threatened by them (a starved flock turning on livestock and lone travelers when its carrion supply is cleared out). CR 6 skirmisher: Flyby + Flock Tactics + a recharge Cinder Screech, built for hit-and-run mobbing, not a stand-up fight. The statblock is a flock, a Medium swarm of Tiny beasts, and a large colony is several flocks.
 
 Canon: inhabits → plane-celestial-forges (verified id). The Coalcrow nests in the abandoned Vyko star-forges and ranges out on the heat-plumes — consistent with the Celestial Forges as the abandoned forge-plane in the astral underbelly. Beast, not aberration or undead; an ordinary (if fire-adapted) carrion bird, so no strand/soul claim is needed and none is made.
 
@@ -50,6 +50,8 @@ EDGE choice: inhabits over attunedTo, because the bird's defining tie is its roo
 
 NAMING-HEAD: "-coal" (assigned, locked); grep-0 as a creature name. Coal + crow, a sooted forge-bird. Not -ash, not -slag.
 
-STATBLOCK: coalcrow-dnd5e-standard.yaml, CR 6, PB +3. HP 85 (13d8+26, flat 26 = conMod·N). Beak +7 (2d6+4 pierce + 1d6 fire). Cinder Screech (Recharge 5–6): DC 13 (8+PB+conMod) Con cone, fire + blinded. Flyby + Flock Tactics for the skirmisher role. Saves dex +7 / wis +5, perception +5 → passive 15. Statlint --strict: 0 warnings for this id.
+STATBLOCK: coalcrow-dnd5e-standard.yaml, CR 6, PB +3. HP 84 (13d8+26, flat 26 = conMod·N). Beak +7 (2d6+4 pierce + 1d6 fire). Cinder Screech (Recharge 5–6): DC 13 (8+PB+conMod) Con cone, fire + blinded. Flyby + Flock Tactics for the skirmisher role. Saves dex +7 / wis +5, perception +5 → passive 15. Statlint --strict: 0 warnings for this id.
 
 REWRITE NOTE: the earlier text said the birds "do not fear the fire" and also that they flee a cinder-storm in a panic. The page now separates the two: ordinary and cooling fire does not trouble them (fire resistance in the statblock), an oncoming cinder-storm does. OPEN: "The bird that knows the storm" has no recorded GM answer for whether the hand-raised clutch is real or what the seller wants.
+
+FACTS CHANGED. A Brannvald also sends small fires ahead of it (creature-brannvald), so the birds are the earliest warning and no longer the only one. The statblock used to describe one Medium bird.

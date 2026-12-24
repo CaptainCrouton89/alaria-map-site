@@ -9,7 +9,7 @@ tags: ["island", "geography"]
 sources: ["all_sections_formatted/Rimihuica.md#L811"]
 relations:
   - { rel: spatial, kind: within, target: "2455" }
-  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human settlements; named human governance (councils, merchant guilds, Federal Council, merchant families) and civic structures" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human" }
 review:
   aiWritten: true
   archetype: ai-ok
@@ -46,3 +46,4 @@ A few men are glad to be sent to Midton. The island is far from the empire's pol
 
 <!-- author-notes -->
 - Prose pass, facts changed to match the painted map. (1) The island was "perhaps ten miles long and five wide". At 4 map pixels per mile it is painted roughly 33 miles long, southwest to northeast, and about 17 miles across. (2) The page used to say that ships reaching Midton had already been taxed at Tarkhetan. The Needle is west of Midton, so that is true only of ships coming from the west. Ships from the east pass Midton first.
+- Removed the relation note about a Federal Council, which governs only the United Free Nations.

@@ -27,7 +27,7 @@ Size is the gift Gaea gave them, and for most giants size has decided everything
 
 ### Vitals
 - **Size:** Huge
-- **Height:** 12-16 feet
+- **Height:** 12-16 feet; the Güli stand 15-20 feet
 - **Weight:** 2000-4000 pounds
 
 ### Aspects
@@ -43,3 +43,6 @@ Your strength is legendary. You can wield heavy weapons in one hand without pena
 ### Tough Skin
 **Passive ability.**
 Your skin is like leather armor. You have +2 to all defense rolls against physical attacks. The damage threshold for taking wounds increases by 2 for you (you take wounds from 12+ damage instead of 10+).
+
+<!-- author-notes -->
+- The Güli height comes from race-giant-guli and breidlheiss-basin.

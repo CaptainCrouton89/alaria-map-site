@@ -28,7 +28,7 @@ Tamadrez pays Gorath a tribute, and part of the tribute is people. The headmen a
 
 > The levy comes due at Pelaka the week after the long tides. The reeve's clerk reads the count from a slate, and the headmen who are short stand at the back and do not meet each other's eyes. No one has ever rioted on a levy day. Everyone has done the arithmetic that says it is better the man beside you than the man in your own house.
 
-The rest of the tribute is service. The northern harbors provision the slaver fleet, repair its hulls, sell it rope and salt fish and fresh water, and ask no questions about the cargo two coves over. This is the bargain that keeps the legions out: be useful enough to be worth more standing than razed, and poor enough that razing earns nothing.
+The rest of the tribute is service. The northern harbors provision the slaver fleet without ever seeing it, because Agtakkeri keeps Gorathi ships out of northern waters. They send rope, salt fish and ship's timber over the mountain passes to the ports of the Slaver's Coast, and ask no questions about the cargo loaded there. This is the bargain that keeps the legions out: be useful enough to be worth more standing than razed, and poor enough that razing earns nothing.
 
 #### The navigation-fee economy
 
@@ -60,3 +60,4 @@ Canon matched: pesalolo.md (north/south split, Freedom Mountains spine, Drasnian
 No capital pin (loose village collection — no capitalOf, consistent with prior review note).
 
 - The levy and the navigation fee are collected at Pelaka, and the harbor villages named are Pelaka, Huka and Bakau, all painted on the northern coast. The page used to name Nadang, which is inland south of the mountains, and Embok, which is upriver.
+- The north supplies the slave fleet overland, through the passes. The page used to have the fleet provisioned and repaired in the northern harbors, which the dragon closes to it.

@@ -6,8 +6,8 @@ subtitle: "Tiny beast, unaligned"
 defense:
   ac: 14
   acSource: "small and slick"
-  hp: 22
-  hitDice: "5d6 + 5"
+  hp: 21
+  hitDice: "6d4 + 6"
   speed: { walk: 10, swim: 40, climb: 10 }
 abilities: { str: 6, dex: 16, con: 12, int: 2, wis: 11, cha: 4 }
 saves: { dex: 5 }
@@ -21,7 +21,7 @@ traits:
   - name: "Painless Latch"
     text: "A creature the Mercyburr attaches to does not feel it take hold — only a cold prickle, easily mistaken for a leech or a thorn. Until the host makes a Wisdom (Perception) check, is told, or strips down to look, it has no prompt to notice the burr is still feeding."
   - name: "Mending's Guest"
-    text: "While its host stands in the healing water of the Grand Tolkarsus, or carries that water's blessing, the Mercyburr cannot bleed the host to death — the river seals the wound as fast as the burr opens it, so the host neither dies nor flushes the parasite out. The host instead wastes: its hit point maximum drops by 2 (1d4) each day the burr stays attached, recovered only after the burr is removed and the host finishes a long rest. Away from the mending water a latched Mercyburr is an ordinary, survivable parasite; in it, the burr can feed without end."
+    text: "While its host stands in the healing water of the Grand Tolkarsus, or carries that water's blessing, the Mercyburr cannot bleed the host to death — the river seals the wound as fast as the burr opens it, so the host neither dies nor flushes the parasite out. The host instead wastes: its hit point maximum drops by 2 (1d4) each day the burr stays attached. What it lost in the first 7 days returns once the burr is removed and the host finishes a long rest. What it lost after the seventh day is permanent unless *greater restoration* or similar magic restores it. Away from the mending water a latched Mercyburr is an ordinary, survivable parasite; in it, the burr can feed without end."
 actions:
   - name: "Latch"
     text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 6 (1d6 + 3) piercing damage, and if the target is Large or smaller the Mercyburr attaches to it. While attached the Mercyburr moves with the target, has advantage on attack rolls against it, and at the start of each of the target's turns the target takes 3 (1d6) necrotic damage and the Mercyburr regains hit points equal to that damage. The burr can be pulled off with a successful DC 13 Strength check, which ends the attachment."

@@ -24,7 +24,7 @@ People who drink the lake water report prophetic dreams for several nights after
 
 ### Nisk
 
-Nisk, the smallest crater, is dry. Frost-shattered stone fills the bowl, and scattered across the floor are fragments of a dark metalite that matches no known ore. Some of the fragments stay warm to the touch however cold the air is. A few have been recovered and traded south, where artificers pay handsomely for them.
+Nisk, the smallest crater, is dry. Frost-shattered stone fills the bowl, and scattered across the floor are fragments of a dark variety of metalite that has not been found anywhere else. Some of the fragments stay warm to the touch however cold the air is. A few have been recovered and traded south, where artificers pay handsomely for them.
 
 The Neth say Nisk is where a star fell and died. They leave small carvings, braided grass, and other tokens of remembrance at the crater's rim, and they refuse to tell outsiders who or what the offerings honor.
 
@@ -33,3 +33,6 @@ The Neth say Nisk is where a star fell and died. They leave small carvings, brai
 Emtus is the strangest of the three, because travelers have trouble noticing it. The crater is certainly there, but people who approach it find their attention sliding away, and they walk past or around it without meaning to. Mapping expeditions have tried to chart the interior and come back with contradictory results. Some members report a shallow, empty bowl and others insist it contains ruins. Still others cannot remember reaching the crater at all.
 
 The object that fell at Emtus may have damaged reality itself as well as the ground.
+
+<!-- author-notes -->
+- Metalite is a known mineral, mined in `hardshell-mountains`. Only this dark variety is unique to Nisk.

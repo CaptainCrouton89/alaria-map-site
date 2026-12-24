@@ -2,12 +2,12 @@ id: creature-pipfallow-dnd5e
 system: dnd5e
 variant: standard
 label: "Pipfallow"
-subtitle: "Small beast, unaligned"
+subtitle: "Tiny beast, unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
   hp: 31
-  hitDice: "7d6 + 7"
+  hitDice: "9d4 + 9"
   speed: { walk: 10, fly: 50 }
 abilities: { str: 6, dex: 17, con: 12, int: 4, wis: 14, cha: 7 }
 skills: { perception: 4, stealth: 5 }

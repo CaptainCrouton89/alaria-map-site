@@ -37,8 +37,9 @@ Elk, mountain goats, marmots, and eagles live in the range. The wildlife is ordi
 
 The noises at night are harder to explain. Rakiten hunters report voices echoing off the canyon walls, speaking languages that do not sound like Orcish, Elvish, or anything else they recognize. They also hear drumming that seems to come from inside the mountains. Occasionally they see light on distant peaks where no fire should be burning.
 
-The orcs call the mountains *keth-vorai*, "stone that remembers." The Rakiten call them *enris-weklis*, "grey sleep." Neither people has tried to find the source of the sounds.
+The orcs call these mountains by the same name they give the high peaks of the Sunset Mountains, *keth-vorai*, "stone that remembers." The Rakiten call them *enris-weklis*, "grey sleep." Neither people has tried to find the source of the sounds.
 
 <!-- author-notes -->
 - Position corrected in the prose pass. The page and its blurb had the range separating the plains from the Jeh Bli wilderness, with the western slopes dropping toward Jeh Bli and the Butterfly Forest. The map draws the ocean coast directly west of the range, and both Jeh Bli and the Butterfly Forest to the north. The ocean's name is from farlands.md.
 - No page records what causes the voices, drumming and lights. The author notes of jeh-bli.md and drakwald-forest.md identify the makers of the *keth-vorai* ruins in the Sunset Mountains, but do not mention this range.
+- The orcs' name *keth-vorai* is shared with the high peaks of the Sunset Mountains, per farlands.md and jeh-bli.md.

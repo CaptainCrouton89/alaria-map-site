@@ -6,7 +6,7 @@ subtitle: "Tiny monstrosity (parasite), unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 13
+  hp: 12
   hitDice: "5d4"
   speed: { walk: 5, fly: 40 }
 abilities: { str: 4, dex: 16, con: 11, int: 3, wis: 12, cha: 6 }

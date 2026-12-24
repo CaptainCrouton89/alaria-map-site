@@ -40,7 +40,7 @@ Alchemists prize the Ichor for other applications: potent painkillers, flesh-har
 
 Both Kadrokans and Tytheri give the Stones a wide berth. The orcs approach only in small, carefully-timed harvesting parties. No one lives in the Stones. The reasons are visceral:
 
-**Sympathy Pain**: Proximity to the Stones causes your body to feel what the Dying One feels. At the edges, it's discomfort: an ache in the joints, a headache that won't fade. Hours of exposure becomes screaming agony with no visible cause. Your body is sympathizing with something that has been in torment for millennia.
+**Sympathy Pain**: Proximity to the Stones causes your body to feel what the Dying One feels. At the edges, it's discomfort: an ache in the joints, a headache that won't fade. Hours of exposure becomes screaming agony with no visible cause. Your body is sympathizing with something that has been in torment for millennia. The pain usually starts about ten miles out. On bad days a fainter form of it reaches much farther, as far as Redreed Lake, about fifty miles to the south.
 
 **Petrification Risk**: Touch the Stones for long enough and your flesh begins to harden, with the stone spreading from the point of contact. How long depends on which formation you touch. At the outer formations, where the harvesters work, it takes days. On the largest one it takes moments. The dragon Melekas landed there eight hundred years ago, and the stone was up its legs before it could tear free. Melekas managed to fly back to the settlement that became Ponoigari before the stone spread far enough to ground it. The dragon has been fused to the bedrock there ever since. Melekas is the most famous victim, but not the only one.
 
@@ -81,11 +81,13 @@ Melekas wants to know. Melekas is not sure anyone should find out.
 
 For those foolish or desperate enough to approach:
 
-**From the North** (Kadrokan territory): The land transitions from savanna to rocky scrubland before reaching the Stones. The sympathy effect begins at roughly ten miles distance, subtle at first, then intensifying. Kadrokan patrols turn back at the five-mile mark.
+**From the North** (Kadrokan territory): The land transitions from savanna to rocky scrubland before reaching the Stones. The sympathy effect usually begins at roughly ten miles, subtle at first, then intensifying. Kadrokan patrols turn back at the five-mile mark.
 
 **From the West** (Tythikerys): Orc harvesting parties know paths that minimize exposure time. They move fast, collect what they need from the outer formations, and retreat. They do not go deep. They do not linger. Even addicted to the Ichor, they fear the Stones themselves.
 
-**From the East**: Travelers coming from Deadjack Forest pass the Fury Hills and still have a long march west across the scrub. By the time the pain begins, the last trees are far behind them.
+**From the East**: Travelers coming from Deadjack Forest cross the Fury Hills and still have about seventy miles of open scrub to march across, heading west. By the time the pain begins, the last trees are far behind them.
+
+**From the South**: There is only open scrub between the Stones and Redreed Lake, where Tytheri warbands camp in the driest months.
 
 There is no safe approach. There is only "less immediately fatal."
 
@@ -93,3 +95,5 @@ There is no safe approach. There is only "less immediately fatal."
 - Petrification takes days at the outer formations and moments on the largest, where Melekas landed (central-aboyinzu). The page used to give days everywhere.
 
 - Changed: the ichor still bleaches other drinkers, but Tytheri are born pale (race-orc-tytheri).
+- The sympathy effect usually starts at ten miles and on bad days reaches Redreed Lake, about 50 miles south (redreed-lake, tythikerys). It stops short of Deadjack Forest, about 70 miles east.
+- The Fury Hills and Deadjack Forest are east of the Stones, as painted. The south has only scrub and the lake.

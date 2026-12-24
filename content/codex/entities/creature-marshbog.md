@@ -29,11 +29,11 @@ The cleanest warning is the wake. A marshbog spends everything in one sideways l
 When a marshbog kills, Mire-silt arrives quickly and breaks down the remains before predators can claim the same body. Needlereed may follow this wake to a place where another ambush line is close, while Sinkclay exploits the churned margin after repeated lurches and Bloatloam uses the opened lane for its gas. In hunting terms, the marshbog is both predator and noise maker: it provides the disturbance that lets Sinkclay time its lure channel.
 
 ### Hooks
-*The crossing that keeps slipping.* A watchman at a ferry garrison keeps three reed bridges in use and swears all of them hold. One by one they fail only when the watchman leaves them alone. The marshbog uses those lurch lines to drag one runner at a time.
+*The crossing that keeps slipping.* A family in Snakemarsh keeps three reed bridges between its tree platforms, and the old man who tends them swears that all three hold. One by one they fail, and only when he leaves them alone. The marshbog uses those lurch lines to drag one runner at a time.
 
-*The drowned messenger.* A horn relay from a village to a shrine goes out through one of the shallow corridors. Every messenger returns only once they can swim a long stretch without their feet touching firm ground, a sign the marshbog has taken a route and remade the current.
+*The drowned messenger.* Two families who rarely deal with each other send a runner between their platforms through one of the shallow corridors. The runners used to wade the whole way. Now they have to swim a long stretch without their feet touching firm ground, a sign that the marshbog has taken the route and remade the current, and the last runner has not come back.
 
-*The bell at the edge.* Villagers can hear a low thump when a marshbog runs close, but only some nights. A monk says the sound is a warning from below-ground spirits. It is the marshbog's chest bell; if they miss the first thump, they miss the second.
+*The bell at the edge.* Families on the platforms can hear a low thump when a marshbog runs close, but only some nights. One grandfather says the sound is a warning from spirits under the mud. It is the marshbog's chest bell; if they miss the first thump, they miss the second.
 
 <!-- author-notes -->
 GM answers:
@@ -42,3 +42,5 @@ GM answers:
 - FOOD-WEB: named links to Mire-silt, Needlereed, Bloatloam, and Sinkclay satisfy internal five-way coherence: it creates carcasses for the minion, follows reed lines, and sets up channel churn for control predators.
 - DEDUP (required): Distinct from Lullmire and Brimsump by speed and method: no mirror-ground control, no basin-wide flood system, no ooze body, no spore source. It hunts by burst pressure strike.
 - EDGE + VOICE: one `originatedIn` and one `attunedTo` edge only; no extra plane links. No banned voice-gate pattern used.
+
+CORRECTION. The hooks now fit Snakemarsh's few hundred people, who live in family groups on tree platforms. The ferry garrison, village, shrine and monk are gone.

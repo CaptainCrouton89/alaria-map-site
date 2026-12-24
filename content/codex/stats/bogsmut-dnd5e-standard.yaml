@@ -28,7 +28,7 @@ traits:
   - name: "Sessile Fruit"
     text: "The bogsmut can't move. It is one swollen fruiting body of a wider rot-mat in the reed-roots; sensing the marsh through the tremor of anything that wades or probes near it."
   - name: "Bursting Skin"
-    text: "When a creature the bogsmut can sense moves within 5 feet of it, or whenever it takes bludgeoning, piercing, or slashing damage, it immediately uses Spore Burst if available, releasing its load before it can be carefully cut clear."
+    text: "When a creature or an object touches it, or whenever it takes bludgeoning, piercing, or slashing damage, it immediately uses Spore Burst if available, releasing its load before it can be carefully cut clear."
 actions:
   - name: "Spore Burst (Recharge 5–6)"
     text: "The bogsmut splits and coughs its spores into a 10-foot-radius cloud centered on itself. The area is lightly obscured until the start of the bogsmut's next turn. Each creature in the area must make a DC 11 Constitution saving throw, taking 7 (2d6) poison damage on a failure, or half as much on a success. A creature that fails is also blinded and unable to speak above a cough until the end of its next turn as the spore-fog cakes its eyes and throat."

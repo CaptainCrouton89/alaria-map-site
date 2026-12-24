@@ -34,7 +34,7 @@ Enymu occupies the northeastern portion of Tarkhon's core territory:
 - **East**: Frontier territories, eventually leading to Kerwin
 - **South**: The Tarkhon Passage (Midton Island and Ekfusy fortress lie offshore)
 
-The Tarkhon Passage runs along much of Enymu’s southern border. Small vessels trade along the coast, but there are no large harbors.
+The Tarkhon Passage runs along much of Enymu’s southern border. There are small ports at Zaru, the capital, and at Kubuna, but no large harbors. Tarkhon controls the passage, so ships from these ports sail only as far as the empire allows.
 
 #### Terrain and Climate
 
@@ -85,3 +85,4 @@ For now, Enymu remains loyal. But younger Enymese are asking questions. And some
 - Stone Men's skin: one Earth-leyline surge in a day, as in `race-human-stone-men`. This page used to credit generations of exposure.
 - The Old Stones stand in the central Wurn Mountains, as in `wurn-mountains`. This page used to put them in Enymu's northern hills.
 - Neither state has a law against the Craven. In Nektuna custom and poverty hold them back. The page used to say that the law there discriminates.
+- Zaru and Kubuna are named as small ports, because the map paints both on the southern coast with shipping lanes.

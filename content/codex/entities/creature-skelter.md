@@ -23,7 +23,7 @@ Any hard sound carried through the air can wake a skelter. A shout will do it, a
 
 The skelter has no eyes. It finds its target by hearing alone, and it feeds on the noise as a fire feeds on air. While the noise lasts, it moves faster and hits harder. Anything it reaches is scoured by the sliding stone and buried under it.
 
-Skelters are worst in the Bellowing Mountains. The titans cut hollow forge-galleries through that range, and the Fengruk dwarves hammer in them day and night. The rumble carries for miles and almost never stops, so the skelters there stay half awake. A disturbed slope that would settle within an hour anywhere else stays ready to slide for as long as the World Forge is running.
+Skelters are worst in the Bellowing Mountains. The titans cut hollow forge-galleries through that range, and the Fengruk dwarves hammer in them day and night. The rumble carries for miles and almost never stops, so the skelters there stay half awake. Anywhere else, a disturbed slope settles soon after the noise stops. Here it stays ready to slide for as long as the World Forge is running.
 
 The dwarves had no part in making the skelters. The forges that keep the slopes awake are also their living, and they have found no way to run them quietly. They cross their own passes expecting the slopes to move.
 
@@ -64,8 +64,12 @@ FOOD-WEB / CLUSTER. Bellowing cluster cross-link to creature-cragstoop, named in
 
 HOOK-2 GM ANSWER (mysteries-must-have-answers). The saddle stays loud for one of two reasons; the canonical answer is a cragstoop that has taken to voiding its sky-stone loads onto that one slope (a creature to find and move, and a live cluster cross-link). Alternate, if a GM wants no second creature: a hidden ventilation shaft the titans cut now funnels the World Forge's din straight onto that saddle, so the slope hears the forges as if standing in them — sealing or rerouting the vent settles it. Hook-3's sub-audible trigger is the canon "What Lies Beneath": "occasionally, sounds rise from the depths, and they are not the sounds of forges" (paraphrased, not quoted) — something in the sealed titan-tunnels is making a pitch below hearing.
 
-EDGE (one, outward, verified). culture/originatedIn 2218 (Bellowing Mountains; confirmed present in compiled.json). Reverse not authored. statlint --strict clean for skelter-dnd5e-standard (unchanged this session).
+EDGE (one, outward, verified). culture/originatedIn 2218 (Bellowing Mountains; confirmed present in compiled.json). Reverse not authored. statlint --strict clean for skelter-dnd5e-standard.
 
 VOICE. No boldface; straight quotes; definitional opener; burstiness; no rule-of-three triads; no AI-vocab; sentence-case ### headers; hooks as *italic titles.* with unnamed quest-givers (no scholar attribution).
 
 PROSE PASS. The forge noise now "almost never stops"; the old text said it never stops and that the forges run forever. The Bellowing Mountains page has rare periods, for holy days or emergencies, when all three forges fall silent together. The stone-titan paragraph no longer calls the titans "rooted," because their own page has them walking the deep seams once a century.
+
+CHANGED FACTS.
+- A skelter settles soon after the noise stops, because a full minute of silence ends it. The page used to say within an hour.
+- It has no eyes, so the statblock no longer gives it darkvision and lists it as immune to being blinded.

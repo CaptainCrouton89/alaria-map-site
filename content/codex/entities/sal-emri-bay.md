@@ -22,4 +22,4 @@ Al Harajah is on the far side of the Kana Jakel Mountains from the bay, about 17
 <!-- author-notes -->
 - Al Harajah was described as the furthest upriver of the Sal'emri settlements. The map prints it in Gissemari, north of the Kana Jakel Mountains and on a different river, and `al-harajah.md` places it within Gissemari. It is no longer listed with the bay's towns. Its riverside site, the highland crossing, and the glass trade fit the map and are unchanged. `al-harajah.md` has no text, so this section is the only description of the town.
 - The settlements were described as part of Mueras. The map's border reaches the bay at its northwestern tip and puts all five towns in Kura, which agrees with the `within` edges on their own pages.
-- On the map, one river passes Sirm al Banna, Al Khamilah, and Al Muqlib in that order and meets the bay at Sha'ra. `al-khamilah.md` puts Al Khamilah at the river mouth, and `al-muqlib.md` puts Al Muqlib upriver from it.
+- On the map, one river passes Sirm al Banna, Al Khamilah, and Al Muqlib in that order and meets the bay at Sha'ra.

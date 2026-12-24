@@ -8,10 +8,12 @@ defense:
   acSource: "fused glass plating"
   hp: 45
   hitDice: "7d8 + 14"
-  speed: { walk: 30 }
+  speed: { walk: 20 }
 abilities: { str: 16, dex: 9, con: 14, int: 3, wis: 11, cha: 1 }
 damageVulnerabilities:
-  - "thunder"
+  - "bludgeoning, thunder"
+damageResistances:
+  - "piercing, slashing"
 damageImmunities:
   - "poison, psychic"
 conditionImmunities:
@@ -30,7 +32,7 @@ traits:
   - name: "Perimeter Order"
     text: "The shardwarden patrols the bounds of a structure long since buried. It attacks any creature that enters the perimeter it walks but does not pursue beyond it; a creature that leaves the bounded area is ignored until it crosses back in."
   - name: "Glass Body"
-    text: "The shardwarden is made of old, stressed desert-glass. It is immune to a blade's edge but brittle to concussion (see vulnerabilities); a critical hit from a thunder source or a bludgeoning weapon shatters one limb or lens, and the GM may impose a lasting impairment."
+    text: "The shardwarden is made of old, stressed desert-glass. It turns a blade's edge but is brittle to concussion (see its resistances and vulnerabilities); a critical hit from a thunder source or a bludgeoning weapon shatters one limb or lens, and the GM may impose a lasting impairment."
 actions:
   - name: "Multiattack"
     text: "The shardwarden makes two Glass Fist attacks."

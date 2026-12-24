@@ -66,7 +66,7 @@ Bata Nujo Hills east of the Droaz mark the transition to the expanding frontier,
 
 The Deserted Hills run along Gorath's eastern edge as a natural buffer with Nashua. The name is misleading: they are sparsely populated rather than empty, the result of difficult terrain and proximity to the active front. Military outposts watch for Ix'Vasyla incursions; the few civilians here are stubborn settlers or those who benefit from reduced imperial attention.
 
-Jungles of Titania fill the heart of Gorath between the Lucenia and Droaz, the empire's central jungle expanse and the original territory from which Gorathi power spread. See that entry for detail.
+Jungles of Titania fill the heart of Gorath between the Poison Hills and the Droaz, with the Lucenia running through the middle. They are the empire's central jungle expanse and the original territory from which Gorathi power spread. See that entry for detail.
 
 #### The Wilds Between
 
@@ -76,3 +76,4 @@ The jungle sustains Gorath: its timber, its exotic resources, its very identity 
 
 <!-- author-notes -->
 - Sea of Selagos was misspelled Selegos.
+- The Jungles of Titania used to lie between the Lucenia and the Droaz. The map letters them from the Poison Hills across the Lucenia toward the Droaz, as their own page says.

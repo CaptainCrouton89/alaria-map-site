@@ -7,8 +7,8 @@ defense:
   ac: 14
   acSource: "matted root"
   hp: 68
-  hitDice: "9d8 + 27"
-  speed: { walk: 10 }
+  hitDice: "8d10 + 24"
+  speed: { walk: 0 }
 abilities: { str: 16, dex: 13, con: 16, int: 5, wis: 12, cha: 9 }
 saves: { con: 5 }
 skills: { perception: 3 }

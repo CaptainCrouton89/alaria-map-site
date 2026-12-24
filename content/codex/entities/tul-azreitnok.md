@@ -18,4 +18,7 @@ Tul Azreitnok is a fortress in the hills and dunes of southern Kura, and an acad
 
 The founders had two reasons to build here. The fortress stands on the Ley Line of Fire, which supplies the raw elemental power the mages use in their experiments. It is also about eighty miles south of Bani Bari, Kura's capital. Midnight fire experiments often go catastrophically wrong, and the distance keeps the city out of danger when they do.
 
-The academy accepts students from anywhere in Alaria. Most come from peoples with a natural bond to fire, chiefly the Neferati and the Yngli, and now and then a dwarven runesmith enrolls. About one student in five is killed or permanently maimed during training. Those who graduate are among the most feared battle-mages in the world.
+The academy accepts students from anywhere in Alaria. Most come from peoples with a natural bond to fire, chiefly the Neferati and the golden-eyed Nuun of Kura, and now and then a dwarven runesmith enrolls. About one student in five is killed or permanently maimed during training. Those who graduate are among the most feared battle-mages in the world.
+
+<!-- author-notes -->
+- The Yngli are attuned to force, not fire (`race-yngli`), so the Nuun replace them among the peoples with a bond to fire.

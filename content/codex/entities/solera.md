@@ -13,6 +13,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Capital city, seat of Soleri family. Bustling port city, Dwarblin merchant culture. Short but coherent and specific."
+  notes: "Capital city, seat of Soleri family. Inland trading city at the foot of the mountains, Dwarblin merchant culture. Short but coherent and specific."
 ---
-The capital, seat of the Soleri family. A bustling port city where deals are made in every tavern and warehouse. The harbor is crowded with merchant vessels; the streets are crowded with traders, sailors, and opportunists. Wealth is displayed openly—the Dwarblin have nothing to prove to anyone but themselves.
+The capital, seat of the Soleri family. Solera is a bustling inland city at the foot of the mountains, about 28 miles from the west coast, and deals are made in every tavern and warehouse. A road runs southeast to Brumov, where it meets the roads from Gravo and Luditz. The streets are crowded with traders, carters, and opportunists. Wealth is displayed openly, because the Dwarblin have nothing to prove to anyone but themselves.
+
+<!-- author-notes -->
+- The page used to call Solera a port with a harbor. The map paints it inland.

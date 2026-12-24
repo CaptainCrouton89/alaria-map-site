@@ -2,24 +2,28 @@
 id: "3472"
 name: "Winzy Strait"
 entityType: water
-blurb: "A narrow passage of water at the southern end of the Tyvern island chain, separating the archipelago from the lands to the south."
+blurb: "A narrow passage of water between Eskiloko and the north coast of Petrona Septia Island."
 coordinates: [38, 330]
 zoomLevel: 5
 tags: ["sea", "geography"]
 sources: ["all_sections_formatted/Upoceax.md#L1033"]
 ---
-A narrow passage of water at the southern end of the Tyvern island chain, separating the archipelago from the lands to the south. The strait is named for an old word meaning "wind-path": the passage funnels air currents into unpredictable gusts that make sailing tricky and swimming inadvisable.
+A narrow passage of water between Eskiloko and the north coast of Petrona Septia Island. The strait is named for an old word meaning "wind-path": the passage funnels air currents into unpredictable gusts that make sailing tricky and swimming inadvisable.
 
-Winzy Strait sees little traffic. No major trade routes pass through it; the waters lead to regions that generate neither significant exports nor demand for imports. Ships that use the strait are typically local fishing vessels, Tuktuk boats moving between their islands, or the occasional traveler who specifically wants to reach somewhere that most people don't go.
+Merchant ships use Winzy Strait to go around the reefs of Scatter Sound. Few of them stop, because the only harbors nearby are Ugna and Mkoto, two small places on the Eskiloko shore at the eastern end. Fishing boats and Tuktuk boats use the strait too.
 
 #### Character
 
 The strait is unremarkable in most respects: deep enough for navigation, free of the hazards that plague Scatter Sound, lacking the supernatural dangers of the Isle of the Night's approaches. Its main challenge is the wind, which accelerates through the narrow passage and shifts direction without warning. Sailors who know the strait time their crossings carefully; those who don't find themselves fighting crosswinds that turn a simple passage into exhausting work.
 
-The shores on both sides are sparsely populated. The southern Tyvern islands hold a few Tuktuk villages that watch the strait more from habit than necessity. The mainland coast to the south is... quiet. Whatever lies in that direction doesn't attract attention or visitors.
+The shores on both sides are sparsely populated. The Eskiloko shore to the north holds a few Tuktuk villages that watch the strait more from habit than necessity. The southern shore is the north coast of Petrona Septia Island. It is covered by Alegheim forest, where Blink Creek runs into the strait and the Kappa keep hidden meeting places.
 
-#### Isolation
+#### Unwatched water
 
-Winzy Strait's lack of strategic or commercial importance has left it largely ignored by the powers that contest other waterways in the region. The Tuktuk don't patrol it heavily; the Kappa have no interest in it; no one fights over passage rights because no one particularly wants to pass through.
+No power patrols the strait or charges a toll there, because ships only pass through.
 
-This isolation has its own value. The strait is useful precisely because no one watches it. People who want to move without being noticed, who want to reach places without explaining why, who want to leave the more trafficked waters behind, they use Winzy Strait. They come in small numbers, but steadily enough that the local Tuktuk have learned not to ask questions about the occasional unfamiliar boat.
+People who want to move unnoticed use it for that reason. One more boat among the passing merchant ships draws no attention, and nobody asks where it is going. They come in small numbers, but steadily enough that the local Tuktuk have learned not to ask questions about the occasional unfamiliar boat.
+
+<!-- author-notes -->
+- The page used to put the strait at the southern end of the Tyvern Isles, with the mainland to the south. On the map Eskiloko is on the north and Petrona Septia Island on the south.
+- The page used to say no trade route passed through. The map draws a shipping lane along the strait, and `scatter-sound` sends merchant ships this way.

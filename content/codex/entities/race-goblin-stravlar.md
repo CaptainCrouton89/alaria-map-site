@@ -19,7 +19,7 @@ The Stravlar are a goblin subrace marked by extensive, embossed tattoos that cov
 
 Fire-attuned scholars, merchants, and guild leaders, the Stravlar valued knowledge and preservation above all else. A Stravlar treated physical scarring as a tragedy greater than death: scar the skin and you erase the history. Their communities maintained vast oral and visual libraries, the eldest members serving as living archives whose skin held the stories of generations.
 
-The Dark Ages broke them. The fire-clan's main lineage was severed in that period. The circumstances are known only through Struvdik's transcriptions, made in the decades before the collapse, which capture genealogies stretching back to the Age of Craggus. Those transcriptions are the only surviving record of what the Stravlar were before.
+The Dark Ages broke them. The fire-clan's main lineage was severed in that period. No account of how it happened survives. What is known of the clan before then comes only from Struvdik's transcriptions, made in the decades before the collapse, which capture genealogies stretching back to the Age of Craggus.
 
 No homeland remains. The communities that once sustained the tattoo tradition are gone, and the Stravlar who persist are scattered. A significant number were taken as slaves by dwarven powers in the aftermath of the Dark Ages collapse, most of them held in the Nydor dwarven kingdom of Emblydium. Dwarven metallurgical operations prized Stravlar fire attunement for forge and smelting work, and the enslaved Stravlar brought techniques no dwarf smith had independently developed. The terms of that captivity are not recorded in any document that survives outside dwarven archives.
 
@@ -30,3 +30,6 @@ Long before the living ink and the tattoo-records, the Stravlar were a brood tha
 #### Aspects
 - My skin is my story
 - Fire in the ink
+
+<!-- author-notes -->
+- Struvdik's transcriptions used to be the source for how the main lineage ended. They were made before it ended (person-struvdik), so they now cover only the time before.

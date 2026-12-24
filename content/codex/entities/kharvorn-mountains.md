@@ -41,8 +41,8 @@ The Kharvorn comprises numerous distinct mountain ranges along its length, from 
 - **Pelmar Mountains**
 - **The Knives**
 - **Nirvanis Mountains**
-- **Aquendrakons**
-- **Gymelstik**
+- **Aqueandrekons**
+- **Gymlstik**
 - **Argysis** (Winterwood Forest lies to its north)
 - **Hephake**
 - **Myorna** (Plutachranes Forest lies to its north)
@@ -136,3 +136,4 @@ The largest concentration of giants lives at the southwestern end of the Ngül, 
 
 <!-- author-notes -->
 - The Egül are east of the basin, Camaran and Adron are south of the Ngül, and Gülheim is at the southwestern end of the Ngül, as on the map.
+- Aqueandrekons and Gymlstik are now spelled as painted (were Aquendrakons and Gymelstik).

@@ -2,7 +2,7 @@
 id: "4117"
 name: "Morelous"
 entityType: wilderness
-blurb: "The western expanse of Venalthier's frozen interior, stretching from the Crystal Coast in the northwest to the West Selengreyb lowlands in the south."
+blurb: "The western expanse of Venalthier's frozen interior, from the Crystal Coast in the northwest to the cliffs along the West Selengreyb slope in the south."
 coordinates: [29, 589]
 zoomLevel: 3
 tags: ["plains", "ice", "geography"]
@@ -16,7 +16,7 @@ review:
   action: keep
   notes: "Trimmed Fauna, Weather Patterns, and For Travelers boilerplate; kept Geography, The Teeth, and The Route to Scepter Mountains sections."
 ---
-The western expanse of Venalthier's frozen interior, stretching from the Crystal Coast in the northwest to the West Selengreyb lowlands in the south. Morelous is marginally more hospitable than Pale Death to the east. Conditions are no better, but occasional rocky outcrops provide minimal shelter and navigation points.
+The western expanse of Venalthier's frozen interior, stretching from the Crystal Coast in the northwest to the line of cliffs that separates it from the West Selengreyb slope in the south. Morelous is marginally more hospitable than Pale Death to the east. Conditions are no better, but occasional rocky outcrops provide minimal shelter and navigation points.
 
 #### Geography
 
@@ -46,3 +46,5 @@ The journey covers approximately 150 miles across Morelous proper, following a c
 
 Trade goods move along this route: Frostfire from the Nabuhe mines heading toward the coast for export; imported grain, metal tools, and luxuries heading back. The route's danger limits trade volume; only the most essential or valuable goods justify the risk.
 
+<!-- author-notes -->
+- The southern edge is a painted line of cliffs, and West Selengreyb beyond it is a slope (west-selengreyb). The page used to call it lowlands. Which side of the cliffs is higher is not decided.

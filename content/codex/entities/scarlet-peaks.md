@@ -22,3 +22,8 @@ A dramatic mountain range in the southeastern Sandreach Mountains, known for the
 The Scarlet Peaks rise sharply from the surrounding terrain, forming a barrier between the Drystone Mountains to the north and the coastal lowlands of Siquestrya to the southeast. The range is younger and more jagged than the weathered Drystone, with sheer cliff faces and narrow passes that make travel difficult.
 
 The fire leyline passes through the western Scarlet Peaks before continuing south toward Wycendeula, and pockets of volcanic activity dot the range—hot springs, sulfur vents, and the occasional minor eruption. The iron in the stone may itself be a product of ancient volcanic activity.
+
+A few high valleys also hold cold, spring-fed pools with small stands of old trees around them. Faesong gathers at these pools, and pixies form there. [[3839|Bettle Lake]] is the largest of these waters.
+
+<!-- author-notes -->
+- The cold pools and small groves were added because creature-wispshrike nests at song-pools in these mountains. The stands of trees are too small to show on the map, which paints the range bare.

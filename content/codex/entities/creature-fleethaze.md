@@ -2,7 +2,7 @@
 id: "creature-fleethaze"
 name: "Fleethaze"
 entityType: creature
-blurb: "A skittish herd-beast of the Luquihn dunes that runs itself to death chasing mirages no other animal there will follow."
+blurb: "A skittish herd-beast of the Luquihn dunes that runs itself to death chasing mirages."
 tags: ["creature", "desert", "prey", "herd", "skirmisher"]
 weight: footnote
 atmosphere: nature
@@ -37,3 +37,5 @@ EDGE DECISION (one, one direction): cosmology/inhabits → 3689 (place). Present
 NAME: "Fleethaze" — fleet (swift; also the fleeting mirage) + haze (the heat-haze it chases). Head -haze: 0 prior creature-name uses (grepped; the one "haze" hit in creature-grafttome is prose "the lesser haze", not a name; Batch A exclusive pool). "fleet" prefix: 0 prior. Slug grep-clean.
 
 VOICE: definitional opening; no boldface; straight quotes; burstiness; no rule-of-three; no "not X but Y"; no AI-vocab; single italic hook; unnamed NPC.
+
+CHANGED FACT. Other thirsty animals follow mirages too, as `creature-noonmirage` says. The blurb used to say that no other animal there would.

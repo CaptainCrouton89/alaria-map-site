@@ -8,7 +8,7 @@ zoomLevel: 3
 sources: ["all_sections_formatted/Rimihuica.md#L2934"]
 relations:
   - { rel: spatial, kind: within, target: "2758" }
-  - { rel: culture, kind: inhabitedBy, target: "race-human", note: "Human settlements; named human governance (councils, merchant guilds, Federal Council, merchant families) and civic structures" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human" }
 review:
   aiWritten: true
   archetype: ai-ok
@@ -22,3 +22,6 @@ A small archipelago off the western coast of the Beak, comprising three inhabite
 **Freed**: Named for the freed slaves who settled here after Kasper's fall—Kasper had maintained slave galleys, and the rebellion liberated their crews. The descendants maintain a fierce independence and a deep hatred of anything resembling centralized authority. They fish, they trade, they emphatically do not pay taxes to any merchant-king.
 
 **Giorga**: The smallest inhabited island, little more than a fishing village clustered around a natural harbor. Notable mainly for its shrine to the sea-gods, which draws occasional pilgrims.
+
+<!-- author-notes -->
+- Removed the relation note about a Federal Council, which governs only the United Free Nations.

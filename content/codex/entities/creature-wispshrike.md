@@ -22,7 +22,7 @@ A wispshrike is a small bird of prey that eats pixies, and it catches them by im
 
 The wispshrike carries a scrap of Faesong in its hide and can shape it into a drifting glow with a thread of song beneath it. Near a thick pool, a light like that normally means a fae is close by. The copy is almost impossible to tell from the original by looking, because a real fae is made of the same Faesong.
 
-A pixie takes the glow for another pixie and drifts over to it. At wetter pools, where the same current condenses into Faeja, the water-fae are fooled the same way and die the same way. People come to it too. A lost traveler may take the light for a sign of help, and hunters climb the peaks specifically to find fae-lights. Others simply think it is lovely and want to be closer. The wispshrike will attack any of them. It hides in cover above the light and strikes once something has drifted close enough underneath.
+A pixie takes the glow for another pixie and drifts over to it. At wetter pools the same current condenses into water-fae, and they are fooled and killed the same way. People come to it too. A lost traveler may take the light for a sign of help, and hunters climb the peaks specifically to find fae-lights. Others simply think it is lovely and want to be closer. The wispshrike will attack any of them. It hides in cover above the light and strikes once something has drifted close enough underneath.
 
 Its first attack comes from a distance. While it holds the glamour, the bird stores more light than the lure uses up, and it can throw the surplus from cover as a single lance of burning song-light. A direct hit kills a pixie outright. For anything larger that came expecting to swat a bird, it is a nasty surprise.
 
@@ -55,7 +55,7 @@ WHAT IT IS / CANON. A CR4 flyer artillery, the cluster's predator OF the fae, ai
 
 DEDUP / WHAT IT IS NOT (in-body, titled "Where it learned the trick"). The near-neighbor is creature-giltrook.md — same borrowed-Faesong glamour. Explicit different-USE contrast: giltrook = glamour to make you NOT look (eye-sliding concealment, hides worked corpses); wispshrike = glamour to make you look and come closer (a baited ambush). Stated that neither learned it from the other — both independently bent loose fae-art to their own hunger (no invented shared lineage). Distinct also from a real fae: the wispshrike WEARS the song, a real pixie IS the condensed song.
 
-CLUSTER CROSS-REFS (prose only). Giltrook (named, the glamour contrast). Pixies (race-pixie) and Faeja as prey, the condensed fae that guard a thick pool (magic-faesong.md: fae tend and ward the current without mercy). The live lever is the canon guardian-role: thinning a court leaves a pool undefended and open to cutters/foulers — a wispshrike-worked range is a range of pools quietly losing their wardens.
+CLUSTER CROSS-REFS (prose only). Giltrook (named, the glamour contrast). Pixies (race-pixie) and water-fae as prey, the condensed fae that guard a thick pool (magic-faesong.md: fae tend and ward the current without mercy). The live lever is the canon guardian-role: thinning a court leaves a pool undefended and open to cutters/foulers — a wispshrike-worked range is a range of pools quietly losing their wardens.
 
 ROLE = artillery. Primary is the ranged Glamour-Lance (a stored bolt of the borrowed song-light, modeled on the sunkite's stored-light lance — creature-sunkite.md), talons a weak melee backup; fragile up close, a flyer built to lance-and-leave (Flyby). The Borrowed Glamour lure is the controller-flavored setup that feeds the artillery payoff.
 
@@ -66,3 +66,5 @@ EDGES (one direction; reverse computes). (1) cosmology/attunedTo → magic-faeso
 NAME. "Wispshrike" — wisp (a will-o'-the-wisp / drifting false light, the lure) + shrike (the butcher-bird, a real raptor that impales prey; the predatory register). Grep-clean across content/codex/entities/; head "-shrike" first corpus use (≤2 gate); not a retired/at-2 head. Slug creature-wispshrike collision-checked clean.
 
 ROLE/STATBLOCK. wispshrike-dnd5e.yaml CR4 artillery, Small fey (beast), unaligned. PB+2. SRD analog: a blood-hawk/giant-owl-scale raptor chassis given a ranged radiant Glamour-Lance + a fae-light charm lure. DC 13 = 8+PB2+CHA3 (Borrowed Glamour, CHA-keyed glamour). Glamour-Lance +5 = PB2+CHA3 (ranged spell attack). Talons +5 = DEX3+PB2. HP 58 = 9d8+18. passivePerception 14 = 10+4. statlint clean, 0 warnings.
+
+FACT CHANGED: its prey at wetter pools is water-fae. The page used to say Faeja, but each Faeja is bound to one stretch of the Lethos jungle.

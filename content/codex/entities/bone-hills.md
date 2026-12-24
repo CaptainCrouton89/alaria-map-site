@@ -2,7 +2,7 @@
 id: "3711"
 name: "Bone Hills"
 entityType: wilderness
-blurb: "The Bone Hills rise from the southern edge of the Salt Flats—a low range of weathered ridges that mark the transition from salt pan to…"
+blurb: "A low range of weathered, fossil-filled ridges on the southwestern edge of the Salt Flats, where the salt pan gives way to true desert."
 coordinates: [189, 395]
 zoomLevel: 5
 tags: ["hills", "geography"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L2926"]
 relations:
   - { rel: spatial, kind: within, target: "3700" }
 ---
-The Bone Hills rise from the southern edge of the Salt Flats—a low range of weathered ridges that mark the transition from salt pan to true desert. The name predates Kuzagt settlement, though the elves have certainly contributed to its appropriateness.
+The Bone Hills rise from the southwestern edge of the Salt Flats, a low range of weathered ridges that mark the transition from salt pan to true desert. The name predates Kuzagt settlement, though the elves have certainly contributed to its appropriateness.
 
 #### Geology
 
@@ -42,3 +42,4 @@ Certain excavations have uncovered remains that resist extraction—bones that m
 
 <!-- author-notes -->
 - The page now sits within the Salt Flats (3700).
+- The hills are on the southwestern edge of the Salt Flats, as painted. The page used to say southern.

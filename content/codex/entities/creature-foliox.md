@@ -25,7 +25,7 @@ A foliox on its own is easy meat. It cannot see much past its own nose and will 
 
 A herd is dangerous. When something threatens it, the adults wheel together and close into a ring around the calves with their horns facing out. They hold their ground, and they do not scatter or chase what frightened them. The behavior is instinct, and a herd will do it even in a gallery where nothing hunts foliox anymore.
 
-Two predators made the ring necessary. The pryscribe, a silverfish the size of a hunting dog, can pick at the edges of it all night without pulling a beast loose, so it mostly takes strays and the sick. The gallowstride does better. It hunts from the ceiling and hooks a beast from above, where the horns cannot reach.
+Two predators made the ring necessary. The pryscribe, a silverfish the size of a hunting dog, can pick at the edges of it all night without pulling a beast loose, so it mostly takes strays and the sick. The gallowstride does better. It hunts from the ceiling, reaches down where the horns cannot protect a beast, and hooks it. Then it pulls the beast off its feet and throws it down an open shaft. A herd is in the most danger where its gallery opens onto a drop.
 
 ### Living mops
 
@@ -52,7 +52,7 @@ FOOD-WEB CROSS-LINKS (named in prose) — crops the ink/mildew/mold bloom the ve
 
 NO RESIDUE (honest — an ordinary carcass; the keepers butcher it; "the beasts are eaten down" states it in-clause). NO banned beat.
 
-DEDUP — no near-neighbor conflict (it is the only mundane grazer/livestock in the Zylogmus bestiary). No name-mechanics, no spirit-strand, no undeath. Kept to this note at standard weight (no dedup header — there is no confusable neighbor to disambiguate, unlike the pryscribe/gallowstride pair).
+DEDUP — the tallowclerk (creature-tallowclerk) is the other grazing herd animal kept in Zylogmus. Foliox are kept to eat mold, and tallowclerks are bred for fat to feed the braziers. No name-mechanics, no spirit-strand, no undeath. Kept to this note at standard weight (no dedup header).
 
 EDGE — culture/originatedIn → region-zylogmus-eternus (verified id; mandated region edge for endemic archive fauna). Reverse not authored.
 
@@ -60,4 +60,4 @@ NAME — "Foliox": folio (the leaf/page of the stacks it grazes) + ox (the beast
 
 STATBLOCK (foliox-dnd5e, CR 4, PB +2): Large beast, AC 14, HP 93 (11d10+33), Multiattack (Gore 2d8+4 + Stamping Hooves 1d12+4), Phalanx + Placid Grazer + Charge traits. Statlint target: clean.
 
-Only a person burned alive spares a square, so the herd can't pay the debt itself. The gallowstride hooks its prey from the ceiling and does not drop onto it.
+Only a person burned alive spares a square, so the herd can't pay the debt itself. The gallowstride hooks its prey from the ceiling and throws it down a shaft, as its own page says. It does not drop onto it.

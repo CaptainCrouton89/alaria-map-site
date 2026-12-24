@@ -32,9 +32,9 @@ languages: ["—"]
 cr: 13
 traits:
   - name: "Storm Body"
-    text: "The dunsquall is a churning mountain of driven sand, not flesh. It can move through a space as narrow as a hand's width without squeezing, and it can enter a hostile creature's space and stop there. A creature that starts its turn in the dunsquall's space takes 18 (4d8) bludgeoning damage from the driven sand and must succeed on a DC 16 Constitution saving throw or be deafened and choking, unable to speak or cast a spell with a verbal component, until the start of its next turn."
+    text: "The dunsquall is a churning mountain of driven sand, not flesh. This statblock covers the core of the storm, the part that can be fought. The whole front is a half-mile wide. It can move through a space as narrow as a hand's width without squeezing, and it can enter a hostile creature's space and stop there. A creature that starts its turn in the dunsquall's space takes 18 (4d8) bludgeoning damage from the driven sand and must succeed on a DC 16 Constitution saving throw or be deafened and choking, unable to speak or cast a spell with a verbal component, until the start of its next turn."
   - name: "Engulfing Murk"
-    text: "The dunsquall and everything within 15 feet of it is heavily obscured to other creatures; the air for 60 feet beyond is lightly obscured. The dunsquall itself ignores this obscurement."
+    text: "The dunsquall and everything within 15 feet of it is heavily obscured to other creatures. Blowing sand lightly obscures everything else in the half-mile front. The dunsquall itself ignores this obscurement."
 actions:
   - name: "Multiattack"
     text: "The dunsquall makes two Sand-Slam attacks."

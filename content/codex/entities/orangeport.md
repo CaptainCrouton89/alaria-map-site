@@ -70,10 +70,11 @@ The slave trade is officially prohibited. Unofficially, "indentured labor contra
 
 **Keshwindi**: Goldwatch mercenaries are a common sight, escorting shipments from Gnotobi. They spend money, keep to themselves, and cause less trouble than most armed groups passing through.
 
-**Shyona**: The elephant in the room. Shyona could crush Orangeport militarily but tolerates its independence because controlling the town would mean taking responsibility for the drug trade. Easier to condemn from a distance while collecting taxes.
+**Shyona**: The elephant in the room. Shyona could crush Orangeport militarily but tolerates its independence because controlling the town would mean taking responsibility for the drug trade. Easier to condemn from a distance while collecting taxes. Orange Flake shipped from Orangeport to western Shyona lands at Boseura, at the mouth of the Gray River, where it is taxed like any other cargo.
 
 **Sestros**: Competitors and occasional partners. Sestros-backed smugglers use Orangeport as a base while working against Gnotobi's interests. The contradictions don't seem to bother anyone.
 
 <!-- author-notes -->
 - A little Orange Flake avoids the port, overland or down the Cydoris in the wet season (cydoris-river).
 - The parent changed from Sestros to Ve, because the town is independent and lies east of the Hills of Dolor, Sestros's eastern border.
+- Boseura receives Orange Flake by sea from Orangeport (boseura).

@@ -28,7 +28,7 @@ Small shrines stand along the forest's edge, kept by priests who help pilgrims i
 
 People are free to enter Goldwood and to work in it. Loggers cut the golden-barked trees along the northern edges for furniture and ritual implements. The wood is prized for its color and durability, and the Temptari consider anything made from it auspicious for an elderly owner.
 
-The forest also provides game, nuts, and medicinal plants. Avalon's priests declare every child's path in life at age eight, and those declared for forestry spend part of their training here, learning to take from the forest without diminishing it.
+The forest also provides game, nuts, and medicinal plants. Avalon's priests declare every child's path in life at age eight, and those declared for forestry train in Promisewood. Many are sent to Goldwood for their first work once they have finished, and use here what they learned about taking from a forest without diminishing it.
 
 ### Location
 
@@ -36,3 +36,5 @@ The eastern edge of Goldwood is roughly 30 miles west of Tarolin, the capital. T
 
 <!-- author-notes -->
 Corrected against the painted map. The page used to say that Goldwood covers roughly 80 square miles, that it stops at the edge of the Honor River valley, and that the main road to Ismail skirts its northern edge. The map draws trees continuously from around Mekenk to around Orenonu (54 miles apart by `map dist`), with both the river and the road running through them; 80 square miles would be under four map hexes. The old "30 miles west of Tarolin" matches the eastern edge of the trees. The Goldwood pin is 64 miles from Tarolin.
+
+Foresters train only in Promisewood, as on the-training-grounds. The page used to put part of their training in Goldwood.

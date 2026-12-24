@@ -34,9 +34,10 @@ Humans taken alive are frozen and stored in Jotun larders until they are needed,
 
 ### Shamayok Hills
 
-The eastern reaches of the Jotunhills, overlooking Ennros Lake and the approaches to the lake city of Sennos, are called the Shamayok Hills. A particularly aggressive clan claims them. Its hunting parties regularly come down toward the lake settlements, which makes the eastern trade routes treacherous. The Sennosi have fortified their northern approaches because of these raids, and caravans traveling to or from the city hire guards who know the giants' patterns.
+The eastern reaches of the Jotunhills, overlooking Ennros Lake and the approaches to the lake city of Sennos, are called the Shamayok Hills. A particularly aggressive clan claims them. Its hunting parties regularly come down toward the lake settlements, which makes the eastern trade routes treacherous. The Sennites, who cannot leave Ennros Lake, have fortified the northern shallows because of these raids. Outsiders run the caravans that trade with them at the shore, and hire guards who know the giants' patterns.
 
 Some Shamayok Jotun have developed a taste for the preserved fish made by the lake dwarves of Sennos. Other clans find this distasteful. It has made Shamayok raiders slightly more interested in a caravan's cargo than in captives, though they still take both.
 
 <!-- author-notes -->
 Map correction: this page used to say the Winterwood's northern edge stood between the Jotunhills and "the lands to the south". The painted map puts the Winterwood west of the range, with its eastern tree line facing the hills. The land directly south of the range is Ennros Lake and Sennos. The text now follows the map.
+- The Sennites used to be called Sennosi here and seemed to travel with caravans. They cannot leave Ennros Lake (promise-of-mythras.md), so outsiders run the caravans.

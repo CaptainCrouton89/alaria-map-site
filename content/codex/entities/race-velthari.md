@@ -26,7 +26,7 @@ The Velthari govern themselves by the ledger, and slowly. Seven Watchers hold th
 
 Two trades keep them alive, and they sell in two directions.
 
-The first trade is sold to the ground. The Neth tribes of the northern tundra buy the Velthari's Auris and Nyxara tables, because a Neth soothsayer's communion with the wind answers most strongly when the bright moon rides full, and a tribe that knows that hour to the day holds a season's edge over one that still reads the moon by eye. The Wydling packs that range south toward the Nysanna buy hunt-timing tables, because the white dragon Niquous patrols that country on circuits that follow the cold-fronts the Velthari log, and a pack that can read the table can set its hunt for the gap when the dragon is somewhere else. Neither product is prophecy. Both are arithmetic done on better observations than anyone else can make.
+The first trade is sold to the ground. The Neth tribes of the northern tundra buy the Velthari's Auris and Nyxara tables, because a Neth soothsayer's communion with the wind answers most strongly when the bright moon rides full, and a tribe that knows that hour to the day holds a season's edge over one that still reads the moon by eye. The Wydling packs that range far west along the Nysanna buy hunt-timing tables, because the white dragon Niquous patrols the country they cross on circuits that follow the cold-fronts the Velthari log, and a pack that can read the table can set its hunt for the gap when the dragon is somewhere else. Neither product is prophecy. Both are arithmetic done on better observations than anyone else can make.
 
 The second trade is sold to the sky. Ilthenvar sits beneath the high band of sky-stones that drift over the Nysanna, the dense rock that breaks loose from the underside of the Astral Plane in its earthquakes and floats up to ride just below the stars, and the city is the last clear ground-station from which a safe passage up through that band can be charted. Sky-ships running cargo north buy Velthari route-charts before they climb. The craft is not the Velthari's invention; they plot to the grid of waypoints and altitudes the gnome cartographer Tybalexyn set down during the Great Expansion, and their charts are her foundational work kept current against a band of sky that never stops moving.
 
@@ -39,3 +39,6 @@ The doctrine has one flaw, and the council has spent two generations hiding it. 
 #### Aspects
 - Measure it; do not worship it
 - A record is worth only what it can be trusted to say
+
+<!-- author-notes -->
+- Ilthenvar is about 820 miles west of Witvein, the Wydling home on the northern slopes of the eastern Nysanna, so the packs reach it by ranging west along the mountains. This used to say south.

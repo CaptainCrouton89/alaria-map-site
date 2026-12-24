@@ -2,11 +2,14 @@
 id: "1472"
 name: "Micah Falls"
 entityType: water
-blurb: "Where the mountains drop sharply toward the eastern lowlands, the Tyarah's tributaries cascade down in a series of waterfalls collectively called Micah Falls."
+blurb: "A series of waterfalls on a river from the Throatslit Mountains, with a largest drop of nearly two hundred feet."
 coordinates: [256, 379]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L712"]
 relations:
   - { rel: spatial, kind: within, target: "1444" }
 ---
-Where the mountains drop sharply toward the eastern lowlands, the Tyarah's tributaries cascade down in a series of waterfalls collectively called Micah Falls. The largest drop is nearly two hundred feet. The falls are visible from miles away on clear days, a white streak against the green mountainside. A small shrine to fortune stands at the base, maintained by travelers who survived the mountain crossing.
+Where the Throatslit Mountains drop sharply toward the lowlands, a river comes down in a series of waterfalls collectively called Micah Falls, then runs south. The largest drop is nearly two hundred feet. The falls are visible from miles away on clear days, a white streak against the green mountainside. A small shrine to fortune stands at the base, maintained by travelers who survived the mountain crossing.
+
+<!-- author-notes -->
+- The falls used to be on tributaries of the Tyurah. The map paints them on a separate river about 65 miles east of the Tyurah lettering.

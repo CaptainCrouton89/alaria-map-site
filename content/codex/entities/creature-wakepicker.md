@@ -2,8 +2,8 @@
 id: "creature-wakepicker"
 name: "Wakepicker"
 entityType: creature
-blurb: "A pack scavenger of the Kalamesh dunes that follows a gyrepinion to its kills. A circling column of them is a sign of death."
-tags: ["creature", "desert", "scavenger", "pack", "soldier"]
+blurb: "A scavenging bird of the Kalamesh dunes that follows a gyrepinion to its kills in packs. A circling column of them means death."
+tags: ["creature", "desert", "flyer", "scavenger", "pack", "soldier"]
 weight: minor
 atmosphere: nature
 relations:
@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A wakepicker is a pack scavenger of the Kalamesh dunes that finds its food by following a bigger hunter. The hunter is the gyrepinion, a huge bird of prey that circles high over one stretch of the dunes and dives on whatever gathers below. Wakepickers watch it all day. They learn its route from where it circles and where it dives, and when it folds its wings to drop, the pack starts moving and is on its way before the kill is finished. The pack leaves the search for prey to the bird.
+A wakepicker is a scavenging bird of the Kalamesh dunes that flies in packs and finds its food by following a bigger hunter. The hunter is the gyrepinion, a huge bird of prey that circles high over one stretch of the dunes and dives on whatever gathers below. Wakepickers watch it all day. They learn its route from where it circles and where it dives, and when it folds its wings to drop, the pack starts moving and is on its way before the kill is finished. The pack leaves the search for prey to the bird.
 
 Packs are thickest around the mirage-grounds, the dry hollows where a noonmirage throws up a false oasis and thirsty animals crowd in to drink. The gyrepinion hunts there because the prey is weak and bunched together, and the wakepickers live by cleaning up what it kills.
 
@@ -41,3 +41,5 @@ EDGE DECISION (one, one direction): culture/originatedIn → 3683. Chose origina
 NAME: "Wakepicker" — wake (the gyrepinion's hunting-wake it follows; also a death-wake) + picker (a carrion-picker). Head -picker: 0 prior creature-name uses (grepped corpus + /tmp/w14-names.txt; Batch A exclusive pool). "wake" prefix: 0 prior as a name-prefix. Slug grep-clean.
 
 VOICE: definitional opening; no boldface; straight quotes; burstiness; no rule-of-three; no "not X but Y"; no AI-vocab; one italic hook; unnamed NPCs.
+
+CORRECTION: wakepickers are flying birds. Statblock speed is walk 20, fly 50.

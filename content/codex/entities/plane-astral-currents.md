@@ -39,7 +39,7 @@ A smaller loop over the Elder Wilds and the Alaric Ocean. Less commercially impo
 The northeastern current sweeps over the Alaric Ocean, the Frost Marches, and the Northern Isles. Extremely dangerous. The route passes through regions plagued by blizzards, dragons, and the hostile environment of the far north. Few ships attempt it; fewer return.
 
 #### The Nysanna Loop
-The far northwestern current clips the Nysanna Range at the North Sea. Massive storms, territorial dragons, and perpetual blizzards make this route effectively impassable. Last Chance, a fortress refueling station on the range's edge, marks the point of no return; ships swept past it are rarely seen again.
+The far northwestern current clips the Nysanna Range at the North Sea. Massive storms, territorial dragons, and perpetual blizzards make this route effectively impassable. Last Chance, a ruined fortress on the range's edge, marks the point of no return. Ships once refueled there, but it has been abandoned for centuries, and those swept past it are rarely seen again.
 
 #### Southern Currents
 Several currents exist in the far south and southwest, but they are commercially useless. Some loop off the edge of the known map, meaning ships would be carried into Celestia, the flip-side of the Material Plane, with no practical way to return. Others are isolated circuits with no connection to the main network. The southern seas remain the domain of traditional ocean shipping.
@@ -105,7 +105,7 @@ Tower construction is expensive. The structures must withstand the forces of shi
 The atmosphere at docking towers resembles a high-security port more than a casual harbor. The stakes are too high for informality. A mishandled mooring can cost a fortune in lost cargo, a damaged ship, or a drifting astral stone. Tower operators run tight operations with strict protocols.
 
 #### Mountain Bridges
-In mountainous regions, the current passes close enough to peaks that ships can reach fixed platforms, bridges extending from cliffsides at current altitude. These are cheaper to build than freestanding towers but limited to specific geography. The Nysanna Range's Last Chance is the most famous example: a fortress-monastery built on a mountain bridge at the edge of passable sky routes.
+In mountainous regions, the current passes close enough to peaks that ships can reach fixed platforms, bridges extending from cliffsides at current altitude. These are cheaper to build than freestanding towers but limited to specific geography. The Nysanna Range's Last Chance was the most famous example: a fortress built on a mountain bridge at the edge of passable sky routes, now a ruin and abandoned for centuries.
 
 ### Major Trade Hubs
 The sky trade concentrates wealth in specific locations:
@@ -196,3 +196,4 @@ The peoples of Alaria view the sky trade variously:
 
 <!-- author-notes -->
 Changed: the Ophrenian Loop no longer crosses the Western Isles, which the rest of the page leaves out of the sky trade; added the few islands that dip into the transitional zone, the same rule as plane-celestial-forges, so salvagers can reach the star-forges without entering the true Astral Sea. The crews out in that sea sail boats built on the islands (creature-the-sounding).
+- Last Chance is an abandoned ruin, as its own page says. It used to be described here as a working fortress-monastery.

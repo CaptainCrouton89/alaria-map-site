@@ -28,10 +28,10 @@ conditionImmunities:
   - "unconscious"
 senses: { darkvision: 60, passivePerception: 10 }
 languages: ["Ignan"]
-cr: 3
+cr: 2
 traits:
   - name: "Spent Fire"
-    text: "The Flarestoke is a banked pocket of old forge-heat with no fuel of its own. It sheds bright light in a 15-foot radius and dim light for another 15 feet, and it cannot enter water without dousing: it takes 11 (2d10) cold damage at the start of each turn it begins in a body of water, and a creature can douse it for that same damage by emptying a large vessel of water over it."
+    text: "The Flarestoke is a banked pocket of old forge-heat with no fuel of its own. It loses 5 hit points each time it uses Ember Lash and 10 hit points each time it uses Flare. It can't regain hit points lost this way, and at 0 hit points it goes out. It sheds bright light in a 15-foot radius and dim light for another 15 feet, and it cannot enter water without dousing: it takes 11 (2d10) cold damage at the start of each turn it begins in a body of water, and a creature can douse it for that same damage by emptying a large vessel of water over it."
   - name: "Heat Mirage"
     text: "The air around the Flarestoke buckles with rising heat. A creature relying on sight has disadvantage on ranged attack rolls against it from more than 30 feet away."
 actions:

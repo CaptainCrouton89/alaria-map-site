@@ -33,9 +33,9 @@ The tribes converge in Tyror Weklis as autumn ends, gathering in the river valle
 
 **Pendi's Foot**: The transition zone where the plains meet the Vokas Pendi foothills. Hunting parties range into the mountains for elk and bear, returning with meat and stories of what lives higher up.
 
-#### The Drakwald Border
+#### The Drakwald taboo
 
-The southwestern edge of Tyror Weklis gives way to the Drakwald Forest, a dense woodland that the Rakiten avoid. The grass doesn't grow under those trees. The buffalo don't enter. The tribes have learned not to either.
+The Drakwald Forest, a dense woodland that the Rakiten avoid, lies far from the winter camps. It is about 180 miles to the west, at the other end of the Vokas Pendi. The grass doesn't grow under those trees. The buffalo don't enter. The tribes have learned not to either.
 
 Rakiten oral tradition speaks of a time when hunters chased game into the Drakwald and didn't return. Not killed—just gone, their trails ending at the treeline as if they'd walked into another world. The taboo against entering has held for generations.
 
@@ -48,3 +48,6 @@ Now it's the front line.
 The Rakiten can see the smoke from Roule cooking fires on clear winter days. They can smell the burning when the colonists clear new fields. Some of the younger warriors want to ride east and deal with the problem. The elders counsel patience—winter is no time for conflict, and the outsiders might leave on their own.
 
 They've been counseling patience for twenty years.
+
+<!-- author-notes -->
+- The Drakwald used to border Tyror Weklis on the southwest. The painted map puts it 179 miles west.

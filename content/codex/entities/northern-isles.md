@@ -2,7 +2,7 @@
 id: "1346"
 name: "Northern Isles"
 entityType: region
-blurb: "The Northern Isles are a broad, fragmented archipelago occupying the northeastern waters of Clueanda, scattered across the Ocean of Azeros."
+blurb: "The Northern Isles are a broad, fragmented archipelago occupying the northeastern waters of Clueanda, scattered across the Ocean of Azuros."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1346/banner.webp
 coordinates: [436, 64]
 zoomLevel: 0
@@ -14,21 +14,21 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Archipelago NE waters of Clueanda in Ocean of Azeros; coord [436,64] matches E edge. Long but coherent."
+  notes: "Archipelago NE waters of Clueanda in Ocean of Azuros; coord [436,64] matches E edge. Long but coherent."
 bannerPosition: "50% 22.5%"
 ---
 ### Geography
 
-The Northern Isles are a broad, fragmented archipelago occupying the northeastern waters of Clueanda, scattered across the Ocean of Azeros. The island chain resembles the Canadian arctic archipelago—a wide, tall region of relatively large islands broken by narrow, icy straits and channels.
+The Northern Isles are a broad, fragmented archipelago occupying the northeastern waters of Clueanda, scattered across the Ocean of Azuros. The island chain resembles the Canadian arctic archipelago—a wide, tall region of relatively large islands broken by narrow, icy straits and channels.
 
 #### Position and Extent
 
 - **West**: The Frostmarch Peninsula forms the mainland anchor, transitioning from continental land into the island chain
-- **South**: The Ocean of Azeros separates the isles from the Celedrim Plains coastline
-- **North**: The Ocean of Azeros extends beyond the islands toward the polar ice
+- **South**: The Ocean of Azuros separates the isles from the Celedrim Plains coastline
+- **North**: The Ocean of Azuros extends beyond the islands toward the polar ice
 - **East**: Open ocean
 
-The Ocean of Azeros surrounds and permeates the archipelago, stretching from north of the Celedrim Plains across the entire top of this region.
+The Ocean of Azuros surrounds and permeates the archipelago, stretching from north of the Celedrim Plains across the entire top of this region.
 
 #### Climate
 
@@ -37,10 +37,9 @@ The islands are uniformly icy, though conditions worsen progressively toward the
 #### Major Islands
 
 - **Pherezi Imnuttut**: The massive eastern landmass, roughly 1000 miles long, containing Blizrynthine, Giantfell, the Hills of Insanity, and the Timeless Wastes
-- **Aknimchuk**: Northwestern volcanic island with the Ashy Mountains, Scheyolonae, and the only ice-free harbor in the archipelago
+- **Aknimchuk**: Northwestern volcanic island with the Ashy Mountains, Scheyolonae, and the only ice-free harbor in the archipelago; its eastern arm is called Friursus
 - **Potalaptuk**: Central island where Bzulakar's Keep dominates the landscape
 - **Soki**: Island south of Potalaptuk
-- **Friursus**: Northern island in the Iceberg Isles chain
 - **Zemkachi**: Eastern island near Lightning Strait
 - **Moon Dog**: Small island cluster in the central archipelago
 
@@ -52,7 +51,7 @@ The Northern Isles are threaded with named bodies of water:
 - **Bruthweur Sea**: Eastern waters between the central islands and Pherezi Imnuttut
 - **Iron Strait**: Southern passage connecting the Northern Isles to the Frostmarch Peninsula's northeastern waters
 - **Lightning Strait**: Eastern passage near Zemkachi, known for sudden electrical storms
-- **Passage of Hagol**: Western strait separating Aknimchuk from the mainland
+- **Passage of Hagül**: Western strait separating Aknimchuk from the mainland
 
 #### The Iceberg Isles
 
@@ -65,7 +64,7 @@ The Northern Isles have no unified government and few permanent settlements. Pow
 - **Bzulakar** dominates the central archipelago through sheer magical supremacy. No one challenges him; no one could.
 - **Gelnor** keeps the Shroud Isles fog-bound and himself with them, a self-exile atoning for a crime he buried centuries ago
 - **Pherezi Imnuttut** is essentially lawless—whatever creatures inhabit Giantfell and the Hills of Insanity answer to no authority
-- **Aknimchuk's** small trading settlement operates on frontier justice and mutual necessity
+- **Aknimchuk** has no inhabitants. Ships shelter in Smokey Bay and leave
 
 The isles attract those who wish to disappear: exiles, criminals, mad wizards, and others who find civilization intolerable. They come here knowing they will likely die, preferring that to whatever awaits them elsewhere.
 
@@ -108,8 +107,14 @@ TODO
 
 ### Friursus
 
+Friursus is the eastern arm of Aknimchuk. The Iceberg Isles lie across the water to its east.
+
+### Peyolean Peninsula
+
 TODO
 
-### Peyleten Peninsula
-
-TODO
+<!-- author-notes -->
+- The ocean was spelled Azeros. The map prints Ocean of Azuros.
+- Aknimchuk had a small trading settlement here. Its own page says no one lives there, and the map paints no town on it.
+- Friursus was listed as an island in the Iceberg Isles. The map paints it as the eastern arm of Aknimchuk.
+- The map prints Passage of Hagül (the page had Hagol) and Peyolean Peninsula (the page had Peyleten).

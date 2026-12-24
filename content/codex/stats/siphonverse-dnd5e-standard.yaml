@@ -6,8 +6,8 @@ subtitle: "Small plant, unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 72
-  hitDice: "11d8 + 22"
+  hp: 71
+  hitDice: "13d6 + 26"
   speed: { walk: 10, climb: 20 }
 abilities: { str: 10, dex: 16, con: 14, int: 6, wis: 13, cha: 15 }
 saves: { dex: 6, wis: 4 }

@@ -29,7 +29,7 @@ traits:
   - name: "Swarm"
     text: "The swarm can occupy another creature's space and vice versa, and can move through any opening large enough for a Tiny insect. The swarm can't regain hit points or gain temporary hit points."
   - name: "Stoneboring"
-    text: "The swarm burrows through worked stone and mortar as easily as through soil, leaving the dressed blocks honeycombed. A structure the swarm has nested in sheds stone steadily, and a section it has worked for a full day collapses on a failed DC 13 check by anyone who stresses it. This is why Nyavminthk keeps losing its walls."
+    text: "The swarm burrows through worked stone and mortar as easily as through soil, leaving the dressed blocks honeycombed. A structure the swarm has nested in sheds stone steadily, and a section it has worked for a full day collapses on a failed DC 13 check by anyone who stresses it. This is why Fool's Keep keeps losing its walls."
   - name: "Nest Defense"
     text: "The swarm has advantage on attack rolls against any creature within 30 feet of its nest, and does not flee while the nest is threatened."
 actions:

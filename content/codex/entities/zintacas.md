@@ -32,7 +32,7 @@ This ridge runs along the northern border with Stipen, where the forest gives wa
 
 #### Villages
 
-The villages of Zintacas include Nod, Tiktik, Pil, Kellum, Shrug, Findl, Hechün and Shyakl. Most are built into cliff faces or perched on mesa tops, and people mostly reach them by raptor.
+The villages of Zintacas include Nod, Tiktik, Pil, Kellum, Shrug and Findl. Most are built into cliff faces or perched on mesa tops, and people mostly reach them by raptor. [[manual-mphagyxt-9ay2t|Whicel]], a farming village on the southern flats, has no raptors, and its people walk everywhere. [[wyum|Wyum]], at the top of the Sighing Canyons, is the one town that strangers may walk to, and they come there to trade. Shyakl is the canyon country around Findl and Nod. Hechün, on the western border, is a ruin.
 
 #### The raptors
 
@@ -52,4 +52,5 @@ Outsiders who enter Zintacas without an invitation rarely survive. The terrain i
 
 <!-- author-notes -->
 - The original opening described the look of the place as "Utah/Arizona vibes." Use that as the visual reference for art and description.
-- PROSE PASS, facts changed: (1) Six village names now match the labels printed on the map: Tilik is Tiktik, Kilam is Kellum, Shraz is Shrug, Fimli is Findl, Hechaw is Hechün, and Shyat is Shyakl. Nod and Pil already matched. The map prints Shyakl as an area label with no settlement symbol, and the codex types Hechün as ruins; this page still lists both as villages, as the original did. (2) The Sighing Canyons were called central; the map draws them in the western half of the country. (3) The Ederhi workings were placed at the Kazül border; the Binding-House pin and faction-the-canyon-covenant.md both put them well inside Kazül. The demon and the Ederhi are named and explained from that page's public text.
+- PROSE PASS, facts changed: (1) Six village names now match the labels printed on the map: Tilik is Tiktik, Kilam is Kellum, Shraz is Shrug, Fimli is Findl, Hechaw is Hechün, and Shyat is Shyakl. Nod and Pil already matched. Shyakl and Hechün are no longer listed as villages: the map prints Shyakl as an area label with no settlement symbol and marks Hechün as ruins. (2) The Sighing Canyons were called central; the map draws them in the western half of the country. (3) The Ederhi workings were placed at the Kazül border; the Binding-House pin and faction-the-canyon-covenant.md both put them well inside Kazül. The demon and the Ederhi are named and explained from that page's public text.
+- Added Whicel and Wyum, from their own pages.

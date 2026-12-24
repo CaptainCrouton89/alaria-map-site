@@ -15,7 +15,7 @@ A city-state of approximately twelve thousand occupying a defensible shelf betwe
 
 #### Location
 
-Sweivyon sits at roughly 6,500 feet elevation, accessible only through a handful of mountain passes that ice over completely during winter months. The Sunbeam River rises about eighty miles southeast of the city and flows west-southwest to the Shrapnel Strait, carrying mineral runoff that the city captures through an elaborate catchment system.
+Sweivyon sits at roughly 6,500 feet elevation, accessible only through a handful of mountain passes that ice over completely during winter months. The Sunbeam River rises about eighty miles east-southeast of the city, at the eastern end of the Silver Slopes, and flows west-southwest to the Shrapnel Strait. Sweivyon controls the mines there and captures their mineral runoff through an elaborate catchment system.
 
 The city's de facto port is Glintwater, a smaller settlement at the Sunbeam's mouth. Boats can go about fifteen miles upriver. A portage road connects that stretch to Sweivyon.
 
@@ -24,3 +24,6 @@ The city's de facto port is Glintwater, a smaller settlement at the Sunbeam's mo
 Sweivyon smells like money and sulfur—the refineries run constantly, and the wealth shows in silver-inlaid architecture, ostentatious markets, and the calculating demeanor of a population raised to think in terms of investments and returns.
 
 For full political, economic, and cultural details, see the city-state entry: Sweivyon
+
+<!-- author-notes -->
+- The Sunbeam never passes the city on the map. Its source and course follow sunbeam-river.

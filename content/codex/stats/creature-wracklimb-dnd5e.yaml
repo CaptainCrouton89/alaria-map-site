@@ -7,8 +7,8 @@ defense:
   ac: 14
   acSource: "natural armor (debris and plating)"
   hp: 52
-  hitDice: "7d10 + 14"
-  speed: { walk: 30 }
+  hitDice: "8d8 + 16"
+  speed: { walk: 20 }
 abilities: { str: 16, dex: 8, con: 15, int: 1, wis: 8, cha: 1 }
 damageImmunities:
   - "poison, psychic"
@@ -20,12 +20,12 @@ conditionImmunities:
   - "paralyzed"
   - "petrified"
   - "poisoned"
-senses: { blindsight: 30, tremorsense: 60, passivePerception: 9 }
+senses: { tremorsense: 60, passivePerception: 9 }
 languages: ["—"]
 cr: 1
 traits:
   - name: "Blind Senses"
-    text: "The Wracklimb is blind beyond 30 feet. It locates creatures by the tremor of their movement through tremorsense out to 60 feet. A creature that does not move on its turn cannot be pinpointed by the Wracklimb until it moves again; the Wracklimb has disadvantage on attack rolls against a creature it cannot pinpoint, and may move toward the last point of motion instead."
+    text: "The Wracklimb is blind at every distance. It locates creatures by the tremor of their movement through tremorsense out to 60 feet. A creature that does not move on its turn cannot be pinpointed by the Wracklimb until it moves again; the Wracklimb has disadvantage on attack rolls against a creature it cannot pinpoint, and may move toward the last point of motion instead."
   - name: "Made of Wrack"
     text: "When the Wracklimb drops to 0 hit points, it collapses into a scatter of debris and bone. It leaves no body to turn, raise, or salvage beyond ordinary scrap."
 actions:

@@ -26,11 +26,11 @@ The creature's command begins with a sink pit and grows into an acoustic pull th
 Needlereed lines are often drawn under Sinkclay influence because it can herd prey toward their ambush angles. Marshbog gets close prey whenever Sinkclay pulls people into shallower margins. Bloatloam likes the gaps left by that mud-work, while Mire-silt consumes the results quickly so the next cycle leaves little hard evidence at the pit edge.
 
 ### Hooks
-*The safe road.* A district courier keeps returning from the same route, each time with different stories about where the road had gone. There is one road, but Sinkclay has moved where it believes the road should be, and the courier keeps trying to walk into a map no one wrote.
+*The safe road.* A runner for the smugglers who cross Snakemarsh from the Suki Hills keeps coming back from the same route, each time with a different story about where it went. There is only one route. A Sinkclay keeps moving the channel it follows, and the runner's chart is wrong again before each trip.
 
-*The missing bells.* Temple bells from a riverside chapel ring at dusk from places not connected by any bridge. The line is pulled by mud-currents toward one new pit every hour. Breaking the line requires pulling Sinkclay off its rhythm and then marking one channel before the next pull starts.
+*The missing bells.* One marsh family hangs bells on the mooring lines below its tree platform. At dusk the bells now ring from channels where the family has never tied a boat, because mud-currents are dragging the lines toward one new pit every hour. Freeing the lines means breaking the Sinkclay's rhythm and then marking one channel before the next pull starts.
 
-*The old flood ledger.* A village elder has an exact ledger of flood years and where each family camped. One number does not fit: a year with no storm yet a flood scar. A Sinkclay hunt can pull fresh mud to an already dry bowl, and everyone will still call it weather.
+*The old flood tally.* An old marsh-dweller keeps an exact tally of flood years and where each family had its platforms. One entry does not fit: a year with no storm that still left a flood scar. A Sinkclay hunt can pull fresh mud to an already dry bowl, and everyone will still call it weather.
 
 <!-- author-notes -->
 GM answers:
@@ -39,3 +39,5 @@ GM answers:
 - FOOD-WEB: explicit internal chain: Mire-silt processes the aftermath, Needlereed and Marshbog respond to herded movement, and Bloatloam works from channel shifts created by Sinkclay. This gives the five creatures reciprocal ecology and one-way pressure both ways.
 - DEDUP (required): distinct from Straybog/Lullmire/Brimsump because it shapes channel flow with clay mechanics while staying short of basin-wide water-table intelligence. Its play pattern is terrain creation and redirection, rather than mirror-ground trick or single voice-call.
 - EDGE + VOICE: one directed `originatedIn` and one `attunedTo`; no banned plane/inhabits mismatch. Voice-gate sweep found no forbidden contrast phrase.
+
+- FACTS CHANGED: the hooks had a district courier, a riverside chapel and a village elder. Snakemarsh (343) has only a few hundred people, in scattered family groups on tree platforms, so the hooks now use a smugglers' runner, one family's mooring bells and an old marsh-dweller's tally.

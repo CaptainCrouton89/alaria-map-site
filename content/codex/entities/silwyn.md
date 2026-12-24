@@ -9,16 +9,15 @@ zoomLevel: 2
 tags: ["state", "nation", "region"]
 sources: ["all_sections_formatted/Rimihuica.md#L3173"]
 relations:
-  - { rel: spatial, kind: borders, target: "539", note: "N" }
+  - { rel: spatial, kind: borders, target: "539", note: "NW" }
   - { rel: spatial, kind: borders, target: "607", note: "NE" }
   - { rel: spatial, kind: within, target: "2620" }
   - { rel: culture, kind: inhabitedBy, target: "race-ogre-silzar" }
-  - { rel: culture, kind: inhabitedBy, target: "race-ogre-groyza" }
 review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Region body. On-theme grass-sea/Silzar lore; geography section matches map (N=Eros 539, E/NE=Iylovia 607, S/W=desert/no pinned region). Coherent. Keep."
+  notes: "Region body. On-theme grass-sea/Silzar lore; geography section matches map (NW=Eros 539, E/NE=Iylovia 607, S/W=desert/no pinned region). Coherent. Keep."
 ---
 The grass sea. Miles of rolling plains rippling in the wind, broken only by the dark shapes of mammoth herds moving like storms across the horizon. This is Silwyn, homeland of the Silzar, the plains ogres who rose from hunted prey to regional terror in a single generation.
 
@@ -30,7 +29,7 @@ Travelers who cross it during a raid speak of it with nightmares.
 
 Silwyn is a prison shaped like paradise.
 
-**North — Eros**: The haunted forest. Home to the Nemo, the spectral remnants of elves who sought to become one with the trees and succeeded too well. The Silzar do not go north. They do not speak of what lies north. When children ask about the dark treeline on the horizon, parents change the subject.
+**Northwest — Eros**: The haunted forest. Home to the Nemo, the spectral remnants of elves who sought to become one with the trees and succeeded too well. The Silzar do not go there. They do not speak of what lies among the trees. When children ask about the dark treeline on the horizon, parents change the subject.
 
 **East — Iylovia**: The war front. Dense forest where the Gyv retreated after losing the plains. The treeline marks the limit of the land the Silzar hold: mammoths cannot fight among the trees, and the forest itself seems to resist invasion. Raids strike the forest edge constantly. Some raiders leave their mammoths at the treeline and go deeper on foot, and few of those who push in too far return. They stripped the fortress of Cheykiov after it fell to betrayal.
 
@@ -74,3 +73,4 @@ The Silzar have no cities, but they have places where the herds converge, and wh
 
 <!-- author-notes -->
 - The page said no Silzar goes deep into the forest. `iylovia.md` and `cheykiov.md` both have raiders far inside it.
+- Eros is to the northwest, as painted; the page used to say north. The Groyza ogres live in the southern marshlands, so they are no longer listed here.

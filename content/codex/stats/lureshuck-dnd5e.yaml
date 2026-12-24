@@ -17,7 +17,7 @@ languages: ["—"]
 cr: 2
 traits:
   - name: "False Court"
-    text: "The lureshuck throws a hollow glamour of pale lights and faint song, mimicking a gathered fae court where none remains. A creature that sees or hears it must succeed on a DC 11 Wisdom saving throw or move toward the grove on its turn, certain that water, help, or some wonder waits there. The creature repeats the save at the end of each of its turns and whenever it takes damage."
+    text: "The lureshuck throws a hollow glamour of pale lights and faint song, mimicking a gathered fae court where none remains. A creature that sees or hears it must succeed on a DC 11 Wisdom saving throw or move toward the grove on its turn, certain that a fae gathering, with music, company and a welcome, waits there. The creature repeats the save at the end of each of its turns and whenever it takes damage."
   - name: "False Seeming"
     text: "While it stays motionless, the lureshuck is indistinguishable from ordinary dead desert brush."
 actions:

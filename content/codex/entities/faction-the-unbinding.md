@@ -16,7 +16,7 @@ They are right about the order. They are wrong about the thing.
 
 ### The borrowed prayer
 
-The rite is not theirs, and it was never meant for this. Out in the dunes between Bhutag [[659]] and the Cut stands a well gone dry generations ago, its lip cut with the skull-and-empty-well marks of Asha [[daemon-asha]] — the Golden-Age goddess of dry places, dead these tens of thousands of years, who was prayed to only at wells that had failed, because a working well had its own occupants and an empty one did not. She listened where nothing else was listening. Sahja [[person-sahja]] found the marks, recovered the noon-prayer from them, and began speaking it down the shaft toward the buried hall.
+The rite is not theirs, and it was never meant for this. Out in the dunes between Bhutag [[659]] and the Cut stands a well that went dry tens of thousands of years ago. Its lip is cut with the skull-and-empty-well marks of Asha [[daemon-asha]], the Golden-Age goddess of dry places. The well was already dry when her worshippers marked it. Asha herself is long dead. She was prayed to only at wells that had failed, because a working well had its own occupants and an empty one did not. She listened where nothing else was listening. Sahja [[person-sahja]] found the marks, recovered the noon-prayer from them, and began speaking it down the shaft toward the buried hall.
 
 She believes the prisoner can hear every word along twelve miles of broken conduit. The old prayer depended on nobody listening.
 
@@ -44,3 +44,4 @@ The cult will reach the circle by its own road. The dry well bottoms into a cave
 
 CHANGED FACT: the cult prays at noon, as in the rest of this page, loc-the-dry-well.md and person-sahja.md. The opening used to say by night.
 CHANGED FACT: the cult could not use the channel until now. The first shaft showed where it led, and the last sandfall has only just been cleared.
+- CHANGED FACT: the well was dry before Asha's worshippers marked it, tens of thousands of years ago. The page used to say generations ago.

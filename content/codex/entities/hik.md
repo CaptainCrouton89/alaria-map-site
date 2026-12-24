@@ -57,7 +57,7 @@ Seraveth spends much of each day putting off one decision. Her relative Myrela V
 
 ### The arena
 
-Hik has no ordinary coliseum. Its fights are held in the *Labirinto delle Ombre*, the Labyrinth of Shadows, a sprawling maze built into the edge of the Veluminante. The purple light is stronger there than in the city, and reality is less stable.
+Hik has no ordinary coliseum. Its fights are held in the *Labirinto delle Ombre*, the Labyrinth of Shadows, a sprawling maze built into the edge of the Veluminante, about 30 miles southeast of the city. Spectators travel a day's ride to reach it. The purple light is stronger there than in the city, and reality is less stable.
 
 The maze rearranges itself between bouts, and shadows interfere in the fighting without warning. Some combatants report opponents who were not there, or figures in the corners that watched and took no part. Deaths are rare, and the Labyrinth itself seems to prevent them. The experience still changes people, and champions from other cities often refuse to come back.
 
@@ -73,7 +73,7 @@ Trade with the Free Isles is steady but wary. Ships dock, load their cargo and l
 
 ### The Veluminante
 
-The Veluminante begins south of Hik and fills the interior of the island around Starfall, which lies southeast of the city. Its trees grow in impossible spirals, glowing fungi carpet the ground, and the wildlife has changed in unsettling ways. The Velathi go in regularly and strongly discourage anyone else from doing so.
+The Veluminante begins about 30 miles southeast of Hik, a day's ride from the city, and fills the interior of the island around Starfall. Its trees grow in impossible spirals, glowing fungi carpet the ground, and the wildlife has changed in unsettling ways. The Velathi go in regularly and strongly discourage anyone else from doing so.
 
 People who enter without a Velathi guide often do not return, and some of those who do come back changed. The forest responds to intention. Hostile visitors meet hostile phenomena, and visitors the Velathi vouch for find the path clearer.
 
@@ -96,3 +96,4 @@ Open conflict: race-elf-teflin.md puts the cursed titan-bone inscription somewhe
 Starfall's direction (southeast of Hik) comes from the painted map. Hik is on Xabraedia and is not one of the Free Isles capitals, so it is compared with them and not counted among them.
 
 Myrela Velathi is brought over from the public text of creature-issoroth.md, because the decision Seraveth avoids made no sense without her. Whether she is real or something Issoroth made is deliberately unresolved. Do not settle it here.
+- The edge of the Veluminante is about 30 miles southeast of the city, measured on the painted map to where the purple ground starts. The trees beside the city are Morglewood. The page used to say the forest began south of Hik and gave no distance.

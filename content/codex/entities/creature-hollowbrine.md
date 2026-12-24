@@ -29,7 +29,7 @@ The jelly is much colder than the water around it, and it pulls the warmth out o
 
 A settled hollowbrine has no visible edge and does not move, so a diver cannot tell a crevice full of water from a crevice full of jelly by looking. Touch gives it away, but by then the diver's hand is already going numb. Everyone who works the Slumber Deep follows the same rule: never reach into a hollow on the trench floor with a bare hand.
 
-Experienced divers probe a hollow first with a weighted line or a cold iron rod. If a hollowbrine is inside, it grips the rod, and the divers move on. Killing one earns them nothing. It is a living creature rather than an undead one, and when it dies it slumps out of the hollow and disperses into the water. Only the husk it was digesting remains, and that is not worth carrying up.
+Experienced divers probe a hollow first with a weighted line or a cold iron rod. If a hollowbrine is inside, the jelly drags at the rod where water would let it move freely, and the divers move on. Killing one earns them nothing. It is a living creature rather than an undead one, and when it dies it slumps out of the hollow and disperses into the water. Only the husk it was digesting remains, and that is not worth carrying up.
 
 Two clear oozes found on land are easy to confuse with it. The slakeskin coats the shaft wall below a sinkhole, where climbers mistake it for solid handholds. The glasswake lies in the open on the salt flats, where it looks like a pool of water and dries out anything that wades in. The hollowbrine lives underwater and hides inside cavities.
 
@@ -39,7 +39,7 @@ Two clear oozes found on land are easy to confuse with it. The slakeskin coats t
 
 *The cold that follows the kill.* A salvage company that has dredged the trench for years has noticed that hollowbrines turn up wherever a gravewell has been feeding. They arrive weeks after the gravewell's press-stones, the dense lumps it crushes its prey into, have dropped to the floor. A crew that works a hold too soon after a gravewell claims the area finds it full of jelly. The company wants the cycle proven so it can time its dives around it. Someone will have to work a stretch that a gravewell has freshly claimed and reach into the hollows a hollowbrine would fill first.
 
-*The cold trade.* A coastal alchemist will pay well for a hollowbrine taken alive in a sealed cold-jar. A creature that draws heat out of flesh is worth a fortune to anyone who needs to keep goods from spoiling or a wound from turning feverish. The catch has to be netted in the dark at thirty fathoms and brought up without letting it grip the diver carrying the jar. It disperses as soon as it is hurt, and it dies if it is allowed to warm.
+*The cold trade.* A coastal alchemist will pay well for a hollowbrine taken alive in a sealed cold-jar. A creature that draws heat out of flesh is worth a fortune to anyone who needs to keep goods from spoiling or a wound from turning feverish. The catch has to be netted in the dark on the trench floor, miles down, and brought up without letting it grip the diver carrying the jar. It disperses as soon as it is hurt, and it dies if it is allowed to warm.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -59,3 +59,5 @@ EDGE — culture/originatedIn → 3126 (Slumber Deep). Verified: slumber-deep.md
 NAME — "Hollowbrine": hollow (the cavity it fills) + brine. Head -brine (palette C), grep-clean on name lines (only "Brinegrub" exists, brine as PREFIX, not a -brine head). Slug creature-hollowbrine collision-checked clean. Not a reserved pattern.
 
 STATBLOCK — creature-hollowbrine-dnd5e.yaml, CR 1, PB +2. Amorphous ooze chassis (gray ooze / ochre jelly analog) reflavored from acid to cold-leaching. False Stillness (the occupancy ambush), Amorphous, Heat Sense, blindsight. Chill Grasp inflicts cold + grapple + ongoing cold drain. Fire vulnerability (the burn-it-out counter). Mods/HP/escape DC computed by hand; statlint clean.
+
+FACTS CHANGED: a probing rod drags because the jelly is thick. The rod is cold, so the hollowbrine does not react to it. A live one is netted on the trench floor, miles down, where the page used to say thirty fathoms.

@@ -14,7 +14,7 @@ Yegnoth is a vertical shaft forty miles across that runs down through the Myjorn
 
 #### The walls
 
-The walls are made of a dark, glassy substance unlike any natural stone. Nobody has managed to take a sample. Chisels skate off it, picks shatter against it, and spells slide off without effect. It is warm to the touch in any weather. At night, faint glowing veins pulse deep inside the glass in a pattern that repeats every 23 days, the same length as the cycle of the moon Nyxara.
+The walls are made of a dark, glassy substance unlike any natural stone. Nobody has managed to take a sample since the builders of Tugon's Castle quarried this glass six centuries ago, and nobody knows how they cut it or how they survived. Chisels skate off it, picks shatter against it, and spells slide off without effect. It is warm to the touch in any weather. At night, faint glowing veins pulse deep inside the glass in a pattern that repeats every 23 days, the same length as the cycle of the moon Nyxara.
 
 #### The rim
 
@@ -36,5 +36,5 @@ The Vyko elves of nearby Vykus have lived in these mountains for three thousand 
 
 <!-- author-notes -->
 - The old closing line said of the Vyko, "They know something." What they know is on the Raric Bay page: they hold that Yegnoth is a wound of the same kind as the bay, and that the wall glass (vothrakalin) is primordial matter.
-- Tugon's Castle is built of this same glass, quarried in the Myjornis Mountains six centuries ago. That conflicts with the claim here that nobody has taken a sample. Unsettled.
+- Tugon's Castle is built of this same glass, quarried in the Myjornis Mountains six centuries ago. The page used to say that nobody had ever taken a sample, and now says that nobody has since then.
 - The painted map shows a dark chasm about forty miles wide from west to east at the pin, which agrees with the width given here.

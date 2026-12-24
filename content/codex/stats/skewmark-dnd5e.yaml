@@ -8,7 +8,7 @@ defense:
   acSource: "warped space"
   hp: 112
   hitDice: "15d10 + 30"
-  speed: { walk: 30 }
+  speed: { walk: 20 }
 abilities: { str: 11, dex: 16, con: 14, int: 15, wis: 16, cha: 13 }
 saves: { dex: 6, wis: 6 }
 skills: { perception: 6, stealth: 6 }

@@ -8,7 +8,7 @@ zoomLevel: 3
 tags: ["state", "nation"]
 sources: ["all_sections_formatted/Clueanda.md#L291"]
 relations:
-  - { rel: spatial, kind: borders, target: "759", note: "W — across the goblin Jinxz Plains buffer" }
+  - { rel: spatial, kind: borders, target: "759", note: "NW, by land past the Redwood" }
   - { rel: spatial, kind: within, target: "2857" }
   - { rel: culture, kind: inhabitedBy, target: "race-sharabha-sharadin" }
   - { rel: culture, kind: inhabitedBy, target: "race-sharabha-sharakari" }
@@ -16,7 +16,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent, on-theme nomadic-Sharabha region. Map-confirmed: no city pins inside (matches 'no cities/settlements'); western land transitions to goblin Jinxz Plains/Shiverplains (matches western-border section); peninsula with eastern/southern sea coast (matches Eastern Coast section)."
+  notes: "Coherent, on-theme nomadic-Sharabha region. Map-confirmed: no city pins inside (matches 'no cities/settlements'); the False Passage lies between it and the goblin Jinkz Plains to the west, and the land route to the Shiverplains is in the northwest (matches western-border section); peninsula with eastern/southern sea coast (matches Eastern Coast section)."
 ---
 Azawahasi is Sharabha homeland, a vast expanse of savanna and grassland where the lion-folk have roamed since Shara Bolasi's blood transformed the land. There are no cities here, no permanent settlements, just the endless grass, the great herds, and the tribes that follow them. The landscape is beautiful in a harsh way: golden plains stretching to the horizon, scattered acacia trees, and skies so big they make you feel small.
 
@@ -24,7 +24,7 @@ The Sharabha live as their ancestors did, nomadic, proud, bound by honor codes o
 
 #### Plains of Eregnar
 
-The southern heartland of Azawahasi, named for a legendary Sharabha hero whose deeds are still sung around campfires. The Plains of Eregnar are prime hunting ground, open grassland that supports enormous herds of antelope, wildebeest, and the massive creatures the Sharabha prize as worthy prey.
+The northwestern heartland of Azawahasi, named for a legendary Sharabha hero whose deeds are still sung around campfires. The Plains of Eregnar are prime hunting ground, open grassland that supports enormous herds of antelope, wildebeest, and the massive creatures the Sharabha prize as worthy prey.
 
 Multiple tribes range across the Plains, following the seasonal movements of the herds. Territorial boundaries exist but are fluid, negotiated through gift exchange and ritual rather than fences or markers. A tribe that needs to cross another's territory asks permission; refusing without good reason is a serious breach of honor.
 
@@ -38,7 +38,7 @@ A few tribes specialize in coastal living, hunting the seabirds and marine mamma
 
 #### The Western Border
 
-Azawahasi's western edge transitions into the goblin plains: first the Jinxz Plains, then the Shiverplains beyond. The border is wherever Sharabha territory ends and goblin chaos begins, not a line drawn on any map.
+The False Passage, an arm of the sea, separates Azawahasi from the goblins of the Jinkz Plains to the west. The land route to the goblin plains is in the northwest, past the Redwood to the Shiverplains. Nobody has drawn that border on a map. It is wherever Sharabha territory ends and goblin chaos begins.
 
 Relations with the Scalawag broods are tense but stable. The goblins raid occasionally; the Sharabha retaliate devastatingly. Neither side commits to full warfare because neither side would benefit. The goblins get occasional loot and entertainment; the Sharabha get practice and a reminder not to grow complacent.
 
@@ -61,3 +61,8 @@ Visiting Azawahasi without tribal connections is difficult and potentially dange
 Outsiders who want to enter properly must find a tribe willing to host them, which means gifts, introductions, and patience. The Sharabha aren't hostile to strangers, but they don't trust easily. Prove yourself honorable and you'll be welcomed; prove yourself otherwise and you'll be asked to leave, or made to leave.
 
 Merchants from the United Free Nations have established relationships with some coastal tribes, conducting careful gift-exchange trade for Sharabha leather and beadwork. These relationships took years to build and are guarded jealously by the merchants who maintain them.
+
+<!-- author-notes -->
+- The Plains of Eregnar were called the southern heartland. The map letters them along the northwestern part of Azawahasi.
+- The western border was described as open land running into the goblin plains. The map paints the False Passage between Azawahasi and the Jinkz Plains.
+- The map spells the name Jinkz. This page used to have Jinxz.

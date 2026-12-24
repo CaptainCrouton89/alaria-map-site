@@ -108,15 +108,14 @@ The ruins are inhabited by shadow hounds, creatures of Malstaric origin that hav
 
 The northern peninsula of the Elder Wilds, a multi-lobed landmass of dense jungle surrounded by the South Sea. Territory of the Gamori, an elven people obsessed with death, transformation, and the sacred hunt.
 
-L'Coth D'hari functions as a loose republic with multiple communities and elected leadership. The Gamori consider the Elder Wilds their hunting grounds and rarely welcome outsiders.
+L'Coth D'hari functions as a loose republic of matriarchal communities, each of which elects women to lead it. The Gamori consider the Elder Wilds their hunting grounds and rarely welcome outsiders.
 
 #### Sub-locations
 
 - **Eriyen** — The primary gathering place of the republic
 - **Thorne** — Domain of an ancient druid who predates the Gamori
-- **Breathless Bay** — Western inlet, fog-shrouded and still
+- **Breathless Bay** — Western inlet, fog-shrouded and still, with the Apelands on its southern shore
 - **Paradise Inlet** — Central waterway dividing the main lobes
-- **Farthing Inlet** — South of the Apelands, across the water from Bloodwood
 
 ### Minori Ezag
 
@@ -130,3 +129,5 @@ Floods every year. Dolphins swim up from the ocean.
 
 - The Forest of Statues, the Stillness, the Sevrai and Ciri are in Adron, in Clueanda, where the map paints the forest. Their text and notes moved to forest-of-statues.
 - The Wanderlands are the painted country north of the Thundering Mountains, no longer called a peninsula (aboyinzu).
+- Farthing Inlet is off the list of places in L'Coth D'hari. The map paints it south of the Apelands, between them and Bloodwood.
+- The Gamori communities elect women as leaders, which joins the republic here to the matriarchy on race-elf-gamori.

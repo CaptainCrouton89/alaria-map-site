@@ -17,7 +17,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent war-dwarf nation, geography matches map (Thunderdark Peaks core, Nashua SW, Phirexes E across Croaking Briars). NOTE: body claims Duskwood Forest & Whispering Mangroves are 'within Trømgar's borders'—map shows both belong to Phirexes (3087). Prose hedges 'claims vs controls' so acceptable as disputed-frontier framing, not a hard error."
+  notes: "Coherent war-dwarf nation, geography matches map (Thunderdark Peaks core, Nashua SW, Phirexes E across Croaking Briars). Duskwood Forest and Whispering Mangroves are in Phirexes (3087), claimed by Trømgar."
 ---
 Stone, steel, and blood. Trømgar rises from the Thunderdark Peaks like a clenched fist: a nation of fortress-cities carved into mountainsides, inhabited by dwarves who have made warfare itself into religion. The Strømgodden fight as worship, offering every battle as sacrifice to their war-gods and measuring a life's worth by the glory of its ending.
 
@@ -28,7 +28,7 @@ Every settlement here is a fortress. The armor worn into battle bristles with sp
 Trømgar occupies the Thunderdark Peaks in the eastern Inner Rim, a compact but fiercely defended territory roughly 200 miles across. The borders are defined by:
 - **Southwest**: Nashua and the toxic marshlands of the Ix'Vasyla
 - **East**: The Croaking Briars, a living thorn-barrier separating Trømgar from Phirexes
-- **Southeast**: The Duskwood Forest and Whispering Mangroves, edge territories claimed but lightly held
+- **Southeast**: The Duskwood Forest and Whispering Mangroves, across the border in Phirexes, which Trømgar claims but does not hold
 - **North**: Highland wilderness stretching toward colder regions
 
 The terrain is predominantly mountainous, with steep peaks, deep valleys, and the carved fortress-settlements that make Trømgar nearly impossible to conquer. The eastern slopes descend into forested foothills before meeting the supernatural barriers of the Croaking Briars.
@@ -47,17 +47,17 @@ Every Strømgodden settlement is a fortress first and a city second. Architectur
 
 #### The Eastern Territories
 
-Beyond the mountain core, Trømgar claims territory extending to the coast, though "claims" and "controls" are different things.
+East of the mountains, Trømgar claims a forest and a stretch of coast that lie across the border in Phirexes. It controls neither.
 
 ##### Duskwood Forest
 
-A dense forest with permanent twilight beneath its canopy, technically within Trømgar's borders but practically ungoverned. The Strømgodden send occasional patrols but have little interest in forest territory. Their culture is stone and steel, not wood and shadow.
+A dense forest with permanent twilight beneath its canopy, across the border in Phirexes. Trømgar claims it, but the Strømgodden only send occasional patrols and have little interest in forest territory. Their culture is stone and steel, not wood and shadow.
 
-The Duskwood's valuable resources (bioluminescent fungi, medicinal mosses, rare flowers) are harvested by others, including Phirexan subjects operating under their queen's authority. This jurisdictional ambiguity has never quite risen to conflict, partly because the Strømgodden don't care enough about forest products to fight for them.
+The Duskwood's valuable resources (bioluminescent fungi, medicinal mosses, rare flowers) are harvested by others, including Phirexan subjects operating under their queen's authority. The rival claims have never quite risen to conflict, partly because the Strømgodden don't care enough about forest products to fight for them.
 
 ##### Whispering Mangroves
 
-The coastal mangroves mark Trømgar's theoretical southeastern extent, though no Strømgodden settlement exists there. The mangroves are unsuitable for dwarven habitation, wet, confusing, and haunted by whispers that the superstitious find unsettling.
+The coastal mangroves lie just across the border in Phirexes. Trømgar claims them but has no settlement there. The mangroves are unsuitable for dwarven habitation, wet, confusing, and haunted by whispers that the superstitious find unsettling.
 
 Smugglers and refugees use the mangroves as transit routes, moving between Phirexes and the open sea. The Strømgodden are vaguely aware of this traffic but consider it beneath their concern. Chasing humans through swamps is not how glory is won.
 
@@ -94,3 +94,6 @@ Old passages beneath the Thunderdark Peaks reach past any surviving map: abandon
 Grøndar Kaldmar's people pay well for quiet work that moves slaves north along the Moon Road or coin south into it; Brynja Vornmar's hawks want a war and would welcome anyone who could open a road to one. The two will not thank you for serving the other.
 
 The Strømgodden don't trust outsiders easily. But they respect courage, honor combat prowess, and remember those who fight beside them. Prove yourself in battle, and doors open. Fail, and you're simply another soft lowlander who couldn't handle the mountains.
+
+<!-- author-notes -->
+- The Duskwood Forest and the Whispering Mangroves used to lie within Trømgar's borders. The painted border runs down the eastern side of the Thunderdark Peaks, west of both, so they lie in Phirexes and Trømgar only claims them.

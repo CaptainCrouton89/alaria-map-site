@@ -14,7 +14,7 @@ Deadjack Forest is a dense woodland in southeastern Kadroka, positioned between 
 
 #### Geography
 
-The forest covers approximately 55 miles east-west and 70 miles north-south, filling a basin between the Fury Hills to the west and the Haunted Hills to the southeast. The terrain is uneven, with rocky outcrops breaking through the forest floor and seasonal streams that flood during the wet season.
+The forest covers approximately 60 miles east-west and 75 miles north-south, filling a basin between the Fury Hills to the west and the Haunted Hills to the southeast. The terrain is uneven, with rocky outcrops breaking through the forest floor and seasonal streams that flood during the wet season.
 
 #### The Trees
 
@@ -28,7 +28,7 @@ Walking through the Deadjack Forest feels like walking through a graveyard. The 
 
 The Deadjack Forest has one notable property: it seems to dampen the sympathy effect from the Agony Stones.
 
-The pain around the Stones reaches only about ten miles and never comes as far as the trees. But people who drink the Agony Ichor carry the Dying One's pain with them, and it strikes them wherever they go without a dose. Within the forest, the phantom pain and emotional disturbance of withdrawal is noticeably reduced. Not eliminated—they still feel something—but muted compared to withdrawal in open terrain.
+The pain around the Stones usually starts about ten miles out. On bad days a fainter form of it reaches about fifty miles, as far as Redreed Lake, and even then it stops short of the trees. But people who drink the Agony Ichor carry the Dying One's pain with them, and it strikes them wherever they go without a dose. Within the forest, the phantom pain and emotional disturbance of withdrawal is noticeably reduced. Not eliminated—they still feel something—but muted compared to withdrawal in open terrain.
 
 Why this occurs is unknown. Theories include:
 - The trees absorb or redirect whatever emanates from the Stones
@@ -64,4 +64,4 @@ Most who attempt this route are doing so at Melekas's behest, seeking knowledge 
 <!-- author-notes -->
 Changed: size, bearings and distances are measured on the painted map. The page put the Fury Hills to the north and the Agony Stones just to the south, and gave the forest as 30 miles by 20.
 
-Changed: the forest mutes the pain of ichor withdrawal. The page had it mute the pain of being near the Stones, which stops about ten miles from them.
+Changed: the forest mutes the pain of ichor withdrawal. The page had it mute the pain of being near the Stones, which usually stops about ten miles from them and on bad days reaches about fifty (redreed-lake).

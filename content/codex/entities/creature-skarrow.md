@@ -2,7 +2,7 @@
 id: "creature-skarrow"
 name: "Skarrow"
 entityType: creature
-blurb: "A highland flyer that swallows buoyant sky-stone so it can hover over the Wurmspine passes, then drops the shards on struggling pack trains."
+blurb: "A highland flyer that swallows buoyant sky-stone so it can hover over the Wurmspine and Deo Esari, then drops the shards on struggling animals below."
 tags: ["creature", "highland", "flyer", "sky-stone", "artillery"]
 weight: standard
 atmosphere: dangerous
@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The skarrow is a gaunt, ash-colored flyer with broad wings that hunts the high passes of the Wurmspine by dropping stones on whatever is crossing them. The stones are sky-stone, shards that broke off the lower crust of the Astral Plane and fell on the mountains. Sky-stone is buoyant, and a skarrow with a cropful of it can hover in air too thin to hold up an ordinary bird. Travelers who look up see a dark cross hanging almost motionless over the pass, waiting for something to move below.
+The skarrow is a gaunt, ash-colored flyer with broad wings that hunts the high passes of the Wurmspine by dropping stones on whatever is crossing them. The stones are sky-stone, shards that broke off the lower crust of the Astral Plane and fell on the mountains. Skarrows also live over the high pastures of Deo Esari in the Farlands, where they take calves and stragglers from the brennox herds. Sky-stone is buoyant, and a skarrow with a cropful of it can hover in air too thin to hold up an ordinary bird. Travelers who look up see a dark cross hanging almost motionless overhead, waiting for something to move below.
 
 ### How it flies
 
@@ -33,7 +33,7 @@ Against a herd it works from the edges. It drops a stone to cripple one animal a
 
 The crop of a dead skarrow is worth cutting open. It holds whole shards and, lower down, stone that the gizzard has ground to grit. The sky-trade needs that grit. Smiths smelt sky-stone filings with iron to make astral steel, the metal of the chains that hang a ship's hull from its lift-stone. Poachers cut the same kind of filings from the gizzard of the sunkite, a harmless grazer of the astral currents.
 
-One bird yields a sack of grit, which is no fortune. A steady supply is another matter, because the owners of the mines and mills hold a tight monopoly on sky-stone and skarrow crops come from outside it. A quiet trade in crops has grown up along the Wurmspine, and the license-holders want it stopped. The work suits people who are willing to climb, since a skarrow shot out of the air usually falls in the worst of the high country, where it was hunting.
+One bird yields a sack of grit, which is no fortune. A steady supply is another matter, because merchant houses and state navies own the large stones, the smiths who mill filings hold a tight monopoly on those, and skarrow crops come from outside it. A quiet trade in crops has grown up along the Wurmspine, and the smiths want it stopped. The work suits people who are willing to climb, since a skarrow shot out of the air usually falls in the worst of the high country, where it was hunting.
 
 ### Hooks
 
@@ -65,3 +65,5 @@ FOOD-WEB (highland cluster): preys on brennox calves/broken stragglers and on fa
 STATBLOCK: skarrow-dnd5e.yaml, CR6. mods/saves(dex6,wis5)/skills(perc5)/HP(98≈13d10+26)/passive(15)/Shard-Volley DC14(=8+3+3 DEX) computed by hand; statlint --strict clean.
 
 PROSE REWRITE. Two facts brought into line with other public pages. (1) The page said gizzard grit is smelted into the lift that hulls hang from. Lift comes from a single whole sky-stone; filings are smelted with iron into astral steel for the chains (plane-astral-currents, creature-sunkite), so the crop section and the "unlicensed grit" hook now say chains. (2) Why a buoyant shard falls hard enough to kill is now stated, from magic-sky-stone: the stones plummet a long way before buoyancy takes over.
+
+CORRECTIONS. Skarrows now have a second range over Deo Esari in the Farlands, because creature-brennox has them killing calves there; the hooks stay in the Wurmspine. Sky-stone falls and is not mined, so the monopoly belongs to the smiths who mill filings, and the large stones to merchant houses and state navies (magic-sky-stone, creature-sunkite).

@@ -24,11 +24,10 @@ The Royko forms in the Bloodswamp where the Sikuri River and other tributaries c
 - **Hurikono**: Stream system feeding the Molotai
 - **Sikuri River**: Southern tributary joining at the Bloodswamp
 
-**From the South (Tythikerys):**
-- **Dutunimako River**: Flows to Redreed Lake rather than the Royko proper, but part of the same watershed
-
 **From the East:**
-- **Lagasuki River**: Drains the Ramakemizi foothills, joining the system through Kadrokan territory
+- **Lagasuki River**: Drains the Remakemizi foothills, joining the system through Kadrokan territory
+
+The Dutunimaka, farther south in Tythikerys, is a separate river. It runs through Redreed Lake to the sea.
 
 #### Significance
 
@@ -36,10 +35,14 @@ The Royko is the only permanent water source through most of Tythikerys. The orc
 
 For Kadroka, the Royko represents frustration. The river drains their territory, carries their water, and empties into a bay they cannot use. Every drop that flows past the Bloodswamp benefits the orcs who raid Kadrokan settlements.
 
-Proposals to dam or divert the Royko surface periodically in Kadrokan policy discussions. All have been rejected as impractical—the engineering would be massive, the location would be in contested territory, and the orcs would certainly attack any such project.
+Proposals to dam or divert the Royko surface periodically in Kadrokan policy discussions. All have been rejected as impractical, because the engineering would be massive, the location would be in contested territory, and the orcs would certainly attack any such project.
 
 #### Navigation
 
 The Royko is navigable by small boats through much of Tythikerys, though no one sane attempts it. The orcs don't build boats, but they watch the river, and any vessel would be an obvious target.
 
 In Kadrokan territory, the upper tributaries support limited boat traffic—primarily for fishing and local transport rather than long-distance trade.
+
+<!-- author-notes -->
+- The Dutunimaka is no longer a tributary. The painted map has it run through Redreed Lake to the coast without meeting the Royko. The page also spelled it Dutunimako.
+- Spelling: the painted label reads Remakemizi. The page had Ramakemizi.

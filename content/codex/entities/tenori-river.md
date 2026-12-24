@@ -14,4 +14,7 @@ review:
   action: keep
   notes: "River: flows from NE of Adrak S along Drakespine, empties at Shipmarsh. Geography matches map (Shipmarsh SW). Coherent."
 ---
-The economic spine of Adron. Flows from the highlands northeast of Adrak, runs south along the Drakespine Mountains, and empties into the sea at Shipmarsh. Most internal trade moves along this river.
+The economic spine of Adron. Flows from the highlands northeast of Adrak past Norvichik and Shurazi, runs south along the Drakespine Mountains, and empties into the sea at Shipmarsh. Most internal trade moves along this river.
+
+<!-- author-notes -->
+- Norvichik and Shurazi were added. The map paints both on the river above Adrak.

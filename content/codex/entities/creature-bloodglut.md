@@ -19,7 +19,7 @@ A bloodglut is a swarm of tiny, pale ovoids that never moves like a hunter. It i
 
 A fresh bloodglut forms overnight in the dead seams of a corridor when the offering basin overflows, then spreads across the stone and into the cloth that carried the victim there. It does not hunt. It follows. The only thing that slows it is distance from blood and the heat of a still-warm brazier. It can cross a corridor in a day, then collapse back into a damp, dead film the hour after it dries. It begins only after the offering has passed the lip and the floor is still warm.
 
-Its value in the blood-economy is that it is one of the first cleaners. When a bloodglut finds a spill, the nearby spirits of pain-thick cloth and raw gore are gone by dawn. Where goreflenses tear the cut open before the burning, enough blood can run into the drains to feed several swarms.
+Its value in the blood-economy is that it is one of the first cleaners. When a bloodglut finds a spill, the nearby spirits of pain-thick cloth and raw gore are gone by dawn. Goreflenses feed before it does, on the victim, at the moment of the cut. The bloodglut comes after them and takes the blood that reaches the floor. A goreflense hooks the cut wide open, and enough blood can run into the drains to feed several swarms, so bloodgluts thicken faster in corridors where goreflenses are established. The other scavengers come after the bloodglut.
 
 ### Hooks
 
@@ -45,3 +45,5 @@ RESIDUE. NONE (forbidden on footnote weight).
 RESOLUTION BEAT = NONE. A bloodglut is ordinary vermin: kill the swarm, scrub the stone, and it is gone. The encounter is the swarm itself and the damage it does to the rite while it feeds — a straight extermination, not a logistics puzzle.
 
 NAME: `Bloodglut` is the naming hook for a clot that eats blood. Head `-glut` is fresh within this batch; corpus check still sees existing `Slagglut`, so this is a one-off in a live branch and must be tracked as a Wave-11 naming proposal.
+
+FEEDING ORDER: the goreflense feeds first, on the victim. The bloodglut follows on the floor spill, and the other scavengers follow the bloodglut. This matches creature-goreflense.

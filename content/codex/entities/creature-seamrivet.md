@@ -29,14 +29,14 @@ The Fornace, the great mechanism that still wakes the dead foundry, also puts th
 
 A salvage crew can stand among a few Seamrivets and lose nothing but time. Fighting a full swarm is a mistake. The machines repair each other faster than a blade can break them, so the fight goes on until the crew leaves or is overwhelmed.
 
-The way to stop a swarm is the silence-cant, the spoken command that shut down the foundry's machines at the end of each shift. The heavier wardens obey it too. It has been forgotten since the Vyko left, so a crew that wants to use it has to recover it first.
+The way to stop a swarm is the stand-down cant, the spoken command that shut down the foundry's machines at the end of each shift. The haulers obey it too. The Slagwards on the doors do not, and getting past one takes its own counter-sign or a maker's mark. The stand-down cant has been forgotten since the Vyko left, so a crew that wants to use it has to recover it first.
 
 ### Hooks
 
 *The seam that should not close.* A salvage crew has spent three days cutting into a sealed casting-bed. Every night a swarm of Seamrivets comes out of the dark and rivets the cut closed, faster than the crew can open it. The crew wants the swarm gone. Walling it out is the cheap answer and leaves the cause in place. To end the repairs for good, someone has to learn why a hundred Seamrivets are assigned to that one bed. Something is sealed beneath it, and the forge's old orders still say it must be kept whole.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers): the casting-bed in the hook reads as a "fault that wants closing" because the great mechanism (Batch A1, the forge-lord that still wakes the foundry) has flagged it as an active work-site — there is something sealed beneath it the old workflow still treats as in-progress. The Seamrivets are only executing the flag; the answer to "why this bed" lives one rung up, with A1 and the overseer-logic (Tallygauge, my B5). The silence-cant that stands them down is the same shift's-end command the heavier wardens (slagward, my Haulbillet) answer to.
+GM answers (mysteries-must-have-answers): the casting-bed in the hook reads as a "fault that wants closing" because the great mechanism (Batch A1, the forge-lord that still wakes the foundry) has flagged it as an active work-site — there is something sealed beneath it the old workflow still treats as in-progress. The Seamrivets are only executing the flag; the answer to "why this bed" lives one rung up, with A1 and the overseer-logic (Tallygauge, my B5). The stand-down cant is the same end-of-shift command the Haulbillet answers to. A Slagward needs its own counter-sign or a maker's mark.
 
 CANON: maintenance construct of the Celestial Forges — the abandoned Vyko star-forges in the underbelly of the astral islands (plane-celestial-forges, verified). No cosmological claim beyond "the Vyko hammered out the stars," matching the plane's blurb and the slagward precedent. A construct carries no death-strand; I make no soul/haunt claim, so the "not undead" disclaimer is skipped entirely (rotated off — it would be filler here).
 
@@ -46,6 +46,6 @@ EDGE: cosmology/inhabits → plane-celestial-forges (verified). One direction. P
 
 NAMING-HEAD: head -rivet (locked, B1). Grep-clean: no creature NAME ends in -rivet on disk (substring hits were ironclag/nullcraw/vowslate/the-distraint body text, not names). Prefix "Seam-" for the seam-mending function.
 
-STATBLOCK: seamrivet-dnd5e-standard, CR 1/2, PB +2. Minion kit: low HP (4d6+4=18, flat 4 = conMod 1 × 4), Rivet-Driver melee (+4 = dex 2 + PB 2), Work in Number (mob advantage), Mending Mandate (heals 1d6+1 to constructs, the attrition lever). No perception skill, passive 10 = 10 + wisMod 0. Statlint --strict: clean for this id.
+STATBLOCK: seamrivet-dnd5e-standard, CR 1/2, PB +2. Minion kit: low HP (5d4+5=17, flat 5 = conMod 1 × 5), Rivet-Driver melee (+4 = dex 2 + PB 2), Work in Number (mob advantage), Mending Mandate (heals 1d6+1 to constructs, the attrition lever). No perception skill, passive 10 = 10 + wisMod 0. Statlint --strict: clean for this id.
 
 REWRITE NOTES: the blurb said "palm-sized" while the body and these notes said "fist-sized"; the blurb now says fist-sized. The "great mechanism" (A1) is now named in the body as the Fornace, matching creature-fornace and creature-cogdrudge.

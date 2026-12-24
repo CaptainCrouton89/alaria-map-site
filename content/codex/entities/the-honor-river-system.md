@@ -11,8 +11,12 @@ relations:
 ---
 The **Honor River** rises in the eastern highlands and flows westward through Avalon's heart, eventually emptying into Munari Inlet. Its valley contains the kingdom's best farmland and most of its population.
 
-**Honor Creek** branches northeast from the main river, draining the Pathanul region. The creek's waters are said to reveal glimpses of the future to those who drink from certain pools—though the priests warn that unguided visions bring madness more often than wisdom.
+**Honor Creek** joins the main river from the northeast, draining the hills east of Shorolyn Forest. Certain pools along the creek give glimpses of the future to those who drink from them, though the priests warn that unguided visions bring madness more often than wisdom.
 
 **Honor Moss** is the marshy region where the river slows near Tarolin, spreading into wetlands thick with reeds and waterfowl. The Moss produces medicinal herbs used in time-magic rituals.
 
-**Pale Run** flows through the southern forests, eventually joining the river systems that drain toward Chimea.
+**Pale Run** flows north through Promisewood and joins the Honor River at Tarolin.
+
+<!-- author-notes -->
+- Honor Creek and the Pale Run follow the painted map. The page used to have the creek drain Pathanul and the Pale Run flow toward Chimea.
+- The visions are stated as fact, as on the-vision-pools.

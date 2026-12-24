@@ -14,9 +14,9 @@ The eastern forest of Avalon, covering the highlands where the kingdom approache
 
 ### Geography
 
-Shorolyn Forest spreads across eastern Avalon's rising terrain, roughly 100 miles from the settled lowlands to the Dern border. The forest thickens and the trees grow shorter as elevation increases; the highest reaches are more scrubland than true forest.
+Shorolyn Forest spreads across eastern Avalon's rising terrain, about 80 miles from west to east and 70 from north to south. Open ground separates it from the Dern border, only a few miles wide in the southeast and about 25 miles wide in the east. The forest thickens and the trees grow shorter as elevation increases; the highest reaches are more scrubland than true forest.
 
-The Honor Creek flows through Shorolyn's western portion, draining northeast from the main Honor River. Several smaller streams descend from the highlands, eventually feeding the same watershed.
+Honor Creek comes down from the mountains to the east and flows along Shorolyn's northern edge before turning south toward the Honor River. Several smaller streams descend from the highlands, eventually feeding the same watershed.
 
 ### Character
 
@@ -26,7 +26,7 @@ The interior remains wild, unprofitable rather than forbidden. The terrain is st
 
 ### Border Zone
 
-Shorolyn's eastern edges approach Dern. The border is poorly defined; mountains don't follow straight lines, and neither does the forest. Dernish loggers sometimes work Shorolyn's eastern slopes; Avalonian hunters sometimes pursue game into Dern. Neither kingdom makes an issue of minor incursions.
+Shorolyn's southeastern edge comes close to Dern. Dernish loggers sometimes cross the open ground to work the forest's eastern slopes; Avalonian hunters sometimes pursue game into Dern. Neither kingdom makes an issue of minor incursions.
 
 The main road from Karahoroz to Dodi passes through a gap in the forest, following the easiest route between the kingdoms. Traffic is regular; Avalon and Dern maintain friendly relations, and trade benefits both.
 
@@ -34,13 +34,18 @@ The main road from Karahoroz to Dodi passes through a gap in the forest, followi
 
 Several towns cluster around Shorolyn's edges:
 - **Karahoroz**: The city on the forest's western edge, hub of eastern Avalon
-- **Civicvler**, **Sarihalliler**, **Kochisar**: Towns in the northeast, near Honor Creek
-- **Yasyan**, **Taylilar**: Towns on the forest's southern edge
+- **Civicvler**, **Sarihalliler**, **Kochisar**: Towns on the northern and northeastern edges, along Honor Creek
+- **Yaylilar**: A town at the forest's southwestern edge
 
-The interior has no permanent settlements, just logging camps that move as operations shift.
+Yasyan, on the road southeast from Karahoroz, is the only town inside the forest. The rest of the interior has just logging camps that move as operations shift.
 
 ### Location
 
-Shorolyn Forest fills eastern Avalon between the Honor River valley and the Dern border, roughly 50 miles east of Tarolin at its nearest point.
+Shorolyn Forest fills much of eastern Avalon between the Honor River valley and the open ground along the Dern border, roughly 95 miles east of Tarolin at its nearest point.
 
 See Avalon for broader context.
+
+<!-- author-notes -->
+- Extent, distance from Tarolin and the open ground before the Dern border were measured on the painted map. The page used to say the forest ran 100 miles, to the border itself, and began 50 miles from Tarolin.
+- Honor Creek runs along the northern edge, as on honor-creek.
+- Yasyan is painted inside the forest. "Taylilar" was a misspelling of Yaylilar.

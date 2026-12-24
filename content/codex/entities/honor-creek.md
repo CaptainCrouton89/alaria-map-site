@@ -2,7 +2,7 @@
 id: "185"
 name: "Honor Creek"
 entityType: water
-blurb: "A tributary of the Honor River, branching northeast through Shorolyn Forest before joining the main watercourse."
+blurb: "A tributary of the Honor River, flowing west along the northern edge of Shorolyn Forest, then south to join the river near Sukanrli."
 coordinates: [527, 240]
 zoomLevel: 5
 tags: ["river", "creek", "geography", "ve", "avalon"]
@@ -10,20 +10,20 @@ sources: ["all_sections_formatted/Ve.md#L1640"]
 relations:
   - { rel: spatial, kind: within, target: "18" }
 ---
-A tributary of the Honor River, branching northeast through Shorolyn Forest before joining the main watercourse. The creek drains the northeastern highlands and passes through terrain where the Temptari believe glimpses of the future can be found—for those foolish enough to seek them.
+A tributary of the Honor River, flowing west along the northern edge of Shorolyn Forest, then south to join the river near Sukanrli. The creek drains the northeastern highlands, and certain pools along it give glimpses of the future to anyone who drinks from them.
 
 ### Course
 
-Honor Creek splits from the Honor River roughly 20 miles east of Tarolin, flowing northeast through the edge of Shorolyn Forest before curving back to rejoin the main watershed. The total length is perhaps 40 miles—a modest waterway by Ve standards, but significant for the settlements along its banks.
+Honor Creek rises in the mountains east of Shorolyn Forest and flows west along the forest's northern edge past Sarihalliler and Civicvler. It then turns south past Karahoroz and joins the Honor River near Sukanrli, about 85 miles east of Tarolin. Counting its bends, it is nearly 200 miles long, and several settlements along its banks depend on it.
 
 The creek is shallow and fast-moving, tumbling over rocky beds in the higher stretches before slowing as it approaches the main river. Not navigable, but reliable for water supply and small-scale irrigation.
 
 ### Settlements
 
 Several towns cluster along Honor Creek:
-- **Civicvler**: Near the creek's headwaters, in the Shorolyn Forest
-- **Sarihalliler**: Downstream, where the terrain begins to level
-- **Kochisar**: Near where the creek approaches the main Honor River system
+- **Kochisar**: Nearest the headwaters, on a southern branch of the creek
+- **Sarihalliler**: Downstream, where the southern branch meets the main creek and the terrain begins to level
+- **Civicvler**: The farthest downstream of the three, near the bend where the creek turns south
 
 These towns are small, dependent on forestry and the creek's water supply. Their priests maintain shrines warning visitors about the vision pools, and perhaps maintaining records of who goes looking for them.
 
@@ -32,3 +32,7 @@ These towns are small, dependent on forestry and the creek's water supply. Their
 Honor Creek flows through northeastern Avalon, roughly 30 miles from the Dern border at its closest point.
 
 See Honor River and Avalon for broader context.
+
+<!-- author-notes -->
+- Course, length and order of the towns follow the painted map. The creek is 134 miles in a straight line from source to junction and 198 miles along the drawn line. The page used to say it split from the Honor River east of Tarolin and ran 40 miles.
+- The visions are stated as fact, as on the-vision-pools.

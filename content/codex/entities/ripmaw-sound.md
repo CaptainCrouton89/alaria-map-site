@@ -2,13 +2,13 @@
 id: "3430"
 name: "Ripmaw Sound"
 entityType: water
-blurb: "The western waters between Iqes and the Upoceax mainland, Ripmaw Sound earned its name from the volcanic rock formations that lurk beneath its surface."
+blurb: "The water between Ntando and Qwonga, two of the islands of Iqes, named for the volcanic rock formations that lurk beneath its surface."
 coordinates: [41, 290]
 zoomLevel: 5
 tags: ["sea", "geography", "hazard"]
 sources: ["all_sections_formatted/Upoceax.md#L703"]
 ---
-The western waters between Iqes and the Upoceax mainland, Ripmaw Sound earned its name from the volcanic rock formations that lurk beneath its surface. Ships that stray from the known channels find their hulls ripped open by jagged basalt ridges invisible until the moment of impact.
+Ripmaw Sound is the water between Ntando and Qwonga, two of the islands of Iqes. It earned its name from the volcanic rock formations that lurk beneath its surface. Ships that stray from the known channels find their hulls ripped open by jagged basalt ridges invisible until the moment of impact.
 
 The sound is navigable (generations of Qindo sailors have mapped safe passages through its dangers), but the channels shift. Volcanic activity continues deep below, slowly raising new ridges and collapsing old ones. Charts more than a decade old are unreliable. Charts from outsiders are worthless.
 
@@ -20,7 +20,7 @@ The ridges run roughly north-south in parallel lines, remnants of ancient lava f
 
 #### Navigation
 
-Passage through Ripmaw Sound requires either a local pilot or extraordinary luck. The Qindo villages along the Ntando coast produce pilots who hire out to foreign vessels, one of the few reliable sources of outside income for the traditional communities. These pilots are well-paid and well-respected, even by the foreign elite in Mjiqa who otherwise dismiss Ntando as backwards.
+Passage through Ripmaw Sound requires either a local pilot or extraordinary luck. The Qindo villages along the Ntando coast, Zendile above all, produce the pilots who hire out to foreign vessels. Almost all of these pilots are Shelwin, the Qindo halflings. Their fees are one of the few reliable sources of outside income for the traditional communities. These pilots are well-paid and well-respected, even by the foreign elite in Mjiqa who otherwise dismiss Ntando as backwards.
 
 The piloting tradition is closely guarded. Routes are taught within families, passed from parent to child through years of apprenticeship. Attempts to chart the sound systematically have failed; the channels shift too frequently, and the pilots have no interest in making their knowledge obsolete.
 
@@ -43,3 +43,6 @@ Sailors who work Ripmaw Sound speak of things in the water: shapes glimpsed in t
 But the old Qindo pilots pour offerings into certain waters and avoid certain channels regardless of the tide. They say the sound has moods, and a wise sailor learns to read them. What creates those moods, whether currents, pressure, or something with intentions, they decline to specify.
 
 The wrecks that litter the seafloor between the ridges attract scavengers. Some of those scavengers are fish. Some are larger. The pilots know which wrecks to avoid, and they don't explain why.
+
+<!-- author-notes -->
+- The sound lies between two islands of Iqes, as painted, with no mainland on either side. The pilots are mostly Shelwin, as on `race-halfling-shelwin` and `zendile`.

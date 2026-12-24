@@ -39,3 +39,6 @@ actions:
 bonusActions:
   - name: "Command the Court"
     text: "The choirabyss chooses one allied aquatic creature within 120 feet that can understand its telepathic commands. That creature can immediately move up to half its swim speed without provoking opportunity attacks, or make one weapon attack against a target the choirabyss can sense."
+regionalEffects:
+  - name: "The Song in Claimed Water"
+    text: "The choirabyss's broadcast reaches crews sailing over the water it has claimed, however deep it lies. Each creature aboard a ship in that water must make a DC 16 Wisdom saving throw at the end of each day. On a failed save, the creature makes small mistakes and has disadvantage on ability checks to sail, navigate, or handle lines. After three failed saves, it also tries to steer the ship for the deepest water it can reach. These effects end when the ship leaves the claimed water or the choirabyss dies."

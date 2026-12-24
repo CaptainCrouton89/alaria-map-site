@@ -27,7 +27,7 @@ When the herd shies from the line, the drovetide watches which way it turns. It 
 
 A drovetide takes a herd where predators already hunt. It may push the animals against a cut bank where steppe lions are lying up, or out onto the salt-flat where the great raptors take the stragglers. In a box draw, one big predator can hold the mouth and feed for a week. The drovetide eats last. It swarms over what the killers leave and can strip a carcass to clean bone in a night.
 
-The large hunters of the Aziirn grass have learned that a moving drovetide is bringing them meat, and they gather when they notice one. This is what makes it so dangerous to travelers. By itself a drovetide can panic a party and scatter it, but it does little real harm. By the time it goes quiet, though, it may have spent three hours steering the party toward the predators it feeds.
+The large hunters of the Aziirn grass have learned that a moving drovetide is bringing them meat, and they gather when they notice one. This is what makes it so dangerous to travelers. By itself a drovetide can panic a party and scatter it. It bites anyone who stays in the middle of the line, but a party that keeps moving gets clear of it. The steering is the greater danger. By the time the drovetide goes quiet, it may have spent three hours pushing the party toward the predators it feeds.
 
 ### How to break a drive
 
@@ -37,7 +37,7 @@ Caravans on the Aziirn tracks post a listener at dusk to catch the sound early. 
 
 ### Hooks
 
-*The funnel at the dry wash.* A trade track across the Steppe of Aziirn has lost two caravans in one season at the same dry wash. Both were found scattered and stripped. The survivors all describe a rushing sound at dusk that was not the wind, and a feeling of being pushed. A drovetide is driving travelers into the wash, where the predators it feeds are waiting. The track will stay closed until the company that owns it learns to break through the line instead of running the way it leaves open.
+*The funnel at the dry wash.* The trade track along the Grand Tolkarsus valley, in the south of the Steppe of Aziirn, has lost two caravans in one season at the same dry wash, which opens off the valley. Both were found scattered and stripped. The survivors all describe a rushing sound at dusk that was not the wind, and a feeling of being pushed. A drovetide is driving travelers into the wash, where the predators it feeds are waiting. The track will stay closed until the caravan company that uses it learns to break through the line instead of running the way it leaves open.
 
 *The drove that changed its master.* An Aziirn herd-clan has had an arrangement with a resident drovetide for generations. The clan lets it cull their own beasts at a set bank, and in return they get the use of the ground it cleans. This year the drovetide has begun driving toward a different bank. The clan does not know what new killer is waiting there, or whether it will stop at cattle.
 
@@ -60,4 +60,8 @@ RESIDUE / BEAT. NO death-residue section (a killed swarm is just dead small bodi
 
 NAME. "Drovetide" = drove (to drive a herd; a driven herd) + -tide (a moving line/flood that comes on like a tide). Naming-head -tide: grep-clean, 0 prior slug uses (tidelung starts with tide, does not end on it), ledger-checked across both waves. Full name + slug grep-clean. Not a retired/at-2 head, not a reserved pattern.
 
-STATBLOCK. drovetide-dnd5e-standard, CR4, PB+2. Built as a Gargantuan swarm of Tiny beasts (swarm trait + standard swarm condition-immunity set + b/p/s resistance). Driving Clamor (Recharge 4-6) = the controller signature (DC 13 Wis = 8+PB2+con3, forces full-speed movement in the swarm's chosen direction, or frighten if no open lane). All mods/skills(perception 3=wis1+PB2)/HP(12d10+36=102, flat36=con3*12)/passive(13) computed by hand; statlint --strict clean.
+STATBLOCK. drovetide-dnd5e-standard, CR4, PB+2. Built as a Gargantuan swarm of Tiny beasts (swarm trait + standard swarm condition-immunity set + b/p/s resistance). Driving Clamor (Recharge 4-6) = the controller signature (DC 13 Wis = 8+PB2+con3, forces full-speed movement in the swarm's chosen direction, or frighten if no open lane; a creature that charges into the swarm's space is immune until the end of its next turn, and allies that can hear it have advantage). All mods/skills(perception 3=wis1+PB2)/HP(12d10+36=102, flat36=con3*12)/passive(13) computed by hand; statlint --strict clean.
+
+CHANGED FACTS.
+- The dry wash opens off the Grand Tolkarsus valley, which `steppe-of-aziirn` calls the only practical route across the southern steppe. The hook used to put the track anywhere on the steppe.
+- A drovetide bites anyone who stays in the middle of the line, as in the statblock. The page used to say it does little real harm.

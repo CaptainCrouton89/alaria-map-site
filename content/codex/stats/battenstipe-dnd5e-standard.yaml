@@ -24,6 +24,8 @@ traits:
     text: "The battenstipe roots only in song-residue — the slick of melody-rot left where a gaeic working has soured or a song-haunt has passed. In such ground it regrows a burst sporestalk over 1d4 days. Cut off from residue, it cannot reproduce."
   - name: "Spore Bloom"
     text: "When the battenstipe takes fire or slashing damage, each creature within 5 feet must succeed on a DC 13 Constitution saving throw or be poisoned until the end of its next turn as a puff of spores is knocked loose."
+  - name: "Wasting Spores"
+    text: "A living creature that fails a saving throw against Spore-Burst or Bursting Sporestalk is infected with a disease if it is below its hit point maximum or breathes in the spores. It develops a wasting cough, and after each long rest it must make a DC 13 Constitution saving throw. On a failure, its hit point maximum is reduced by 3 (1d6) until the disease ends. The disease ends after two successes, or when magic cures it. If the disease reduces the creature's hit point maximum to 0, the creature dies as new stalks sprout from its body."
 actions:
   - name: "Multiattack"
     text: "The battenstipe makes two Spore-Burst attacks."

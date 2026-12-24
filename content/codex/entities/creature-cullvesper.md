@@ -19,7 +19,7 @@ The cullvesper is an astral predator that eats thoughts, one at a time. It looks
 
 ### How it hunts
 
-A cullvesper needs a thought that its victim is holding tightly. General fear gives it nothing to grip, and a mind that is only noisy gives it even less. Once it has hold of a thought, it stays where it is, out beyond thrown lines and most bowshots, and reels the thought in toward its mouth.
+A cullvesper needs a thought that its victim is holding tightly. General fear gives it nothing to grip, and a mind that is only noisy gives it even less. Once it has hold of a thought, it stays where it is, out beyond thrown lines, up to about 120 feet away, and reels the thought in toward its mouth.
 
 Nobody aboard can see this happening. They only see what it does to the victim, who is awake, frightened, and well enough to know that one particular thing is going missing. A navigator pictures her route and finds an empty corridor. A messenger can recite the beginning and the end of a message but has lost the middle. Someone in mourning may still know a beloved face and have no idea why it makes them grieve.
 
@@ -58,4 +58,4 @@ RESCUE CLOCK. Beat iii lives here only. During the draw, the thought is held in 
 
 EDGE DECISION. cosmology/inhabits -> plane-astral-plane because the creature courses the astral currents of the transitional zone and hunts minds passing through those lanes.
 
-PLAIN-PROSE REWRITE. The lacuna and Passenger contrasts are now given as signs rescuers can check; the full dedup reasoning is in DEDUP above. The body keeps "beyond thrown lines and most bowshots," although every attack and sense in cullvesper-dnd5e-standard has a range of 120 feet, which is within longbow range.
+PLAIN-PROSE REWRITE. The lacuna and Passenger contrasts are now given as signs rescuers can check; the full dedup reasoning is in DEDUP above. The body gives the feeding distance as up to about 120 feet, the range of every attack and sense in cullvesper-dnd5e-standard. That is within bow range.

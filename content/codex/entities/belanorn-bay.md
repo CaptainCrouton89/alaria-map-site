@@ -19,9 +19,9 @@ A sheltered bay at the western end of Meadow Sound, where the Misery River depos
 
 ### Geography
 
-Belanorn Bay cuts into the coast where the Belanora hills meet the jungle lowlands. The eastern and southern shores are steep—the Belanora hills descend sharply to the waterline, creating dramatic cliffs in places. The western and northern shores are gentler, where river sediment has built up over millennia.
+Belanorn Bay cuts into the coast where the Belanora hills meet the jungle lowlands. The western and southern shores are steep, where the Belanora hills drop to the water in cliffs. The northern and eastern shores are gentler, and river sediment has built up in the north.
 
-The bay is relatively deep, capable of accommodating large vessels. Several natural harbors indent the coastline, though none have developed into significant ports. The Misery River enters at the bay's northwestern corner, spreading into a marshy delta before the waters mix.
+The bay is relatively deep, capable of accommodating large vessels. Several natural harbors indent the coastline, though none have developed into significant ports. The Misery River enters at the bay's northern end, spreading into a marshy delta before the waters mix.
 
 ### The Diluted Grief
 
@@ -35,7 +35,7 @@ Even so, the bay's waters aren't entirely normal. Fish caught here taste faintly
 
 A handful of small fishing villages cling to the bay's shores, populated by hardy souls willing to trade psychological comfort for the bay's abundant catches. These communities tend toward the stoic and laconic—people here don't smile much, but they don't complain either. Depression runs high, but so does a peculiar resilience.
 
-The largest settlement, **Tearfall**, occupies a sheltered harbor on the eastern shore. Perhaps two hundred people live there, supporting themselves through fishing, limited trade with upriver communities, and serving as guides for the occasional expedition into Locquine territory. Tearfall's residents have developed rituals to manage the bay's influence: communal singing each evening, mandatory rest days, and a tradition of sharing meals that seems to ward off the worst of the isolation.
+The largest settlement, **Tearfall**, occupies a sheltered harbor on the western shore, at the foot of the Belanora hills. Perhaps two hundred people live there, supporting themselves through fishing, limited trade with upriver communities, and serving as guides for the occasional expedition into Locquine territory. Tearfall's residents have developed rituals to manage the bay's influence: communal singing each evening, mandatory rest days, and a tradition of sharing meals that seems to ward off the worst of the isolation.
 
 ### Trade
 
@@ -49,6 +49,11 @@ The artifacts command the highest prices. Weavings from Locquine that show fragm
 
 ### Navigation
 
-Entering Belanorn Bay from Meadow Sound requires careful navigation. Sandbars shift seasonally as the Misery River deposits and redistributes sediment. The Belanora cliffs on the eastern approach can create treacherous currents. Local pilots from Tearfall offer their services, though finding them requires knowing where to look.
+Entering Belanorn Bay from Meadow Sound requires careful navigation. Sandbars shift seasonally as the Misery River deposits and redistributes sediment. The Belanora cliffs along the southern side of the entrance can create treacherous currents. Local pilots from Tearfall offer their services, though finding them requires knowing where to look.
 
 The bay's waters are calmer than Meadow Sound, protected from the worst weather by the surrounding hills. This makes it a popular refuge during storms—ships will anchor in Belanorn Bay rather than risk the sound's choppier waters, accepting the melancholic dreams as a fair trade for safety.
+
+<!-- author-notes -->
+- The Belanora hills are on the bay's western and southern shores, as painted and as on belanora. The page used to put them on the east.
+- The Misery enters at the northern end, at about [557, 244].
+- Tearfall is on the western shore, where the Mourner's Path (the-hill-roads) can reach it without crossing the bay.

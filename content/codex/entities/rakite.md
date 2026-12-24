@@ -22,11 +22,11 @@ Rakite is the open grassland northwest of the Kelder Mountains, running from the
 
 ### The land
 
-Rakite slopes from west to east, and its rivers follow the slope. Snowmelt from the Vokas Enrisikna in the west feeds the Ver Kanis, which crosses the north. The Ver Pes rises where that range meets the lower Vokas Pendi along the south. It crosses the middle of Rakite, running brown with sediment through the forested hills of the Extolmni Furis before it empties into Kro Shiik. The Ver Neles drains that lake and carries its water slowly east to the coast.
+Rakite slopes from west to east, and most of its rivers follow the slope. Snowmelt from the Vokas Enrisikna in the west feeds the Ver Kanis, which crosses the north. The Ver Pes rises on the northern slopes of the Vokas Pendi, the lower range along the south. It crosses the middle of Rakite, running brown with sediment along the western edge of the forested Extolmni Furis before it empties into Kro Shiik. The Ver Neles drains that lake and carries its water slowly east to the coast.
 
 Between the rivers the grass is unbroken for days of walking. The Rakiten find their way by reading it, much as sailors read the sea. Everyone else should stay near a river, since the rivers are the nearest thing the country has to roads.
 
-Kro Shiik is a long, shallow lake in the center of Rakite, and its name means "gathering water." South of it lies Tyror Weklis, the grassland where the herds and the tribes spend the winter, because the Vokas Pendi shelters it from the worst of the snow. Hunters and migrating tribes cross the Extolmni Furis along the Ver Pes but never camp there. In the southwestern corner is the Drakwald Forest, which no Rakiten will enter.
+Kro Shiik is a small, shallow lake in the center of Rakite, and its name means "gathering water." Southeast of it lies Tyror Weklis, the grassland where the herds and the tribes spend the winter, because the Vokas Pendi shelters it from the worst of the snow. Migrating tribes pass the Extolmni Furis along the Ver Pes valley. Hunters go into the hills by day, and nobody camps there. In the southwestern corner is the Drakwald Forest, which no Rakiten will enter.
 
 ### The people
 
@@ -36,7 +36,7 @@ The druids shaped the Rakiten from river-clay over a frame of stone. Among their
 
 ### The river law
 
-Every tribe keeps one law, whatever else divides them. The Rakiten hold that a river is a single living body from its springs in the western hills to its mouth at the sea. They call it the gathering water where it pools at Kro Shiik, and the departing water where the Ver Neles carries it on. Fouling a river is the gravest crime a Rakiten can commit. It is worse than killing, because the harm reaches everyone who lives downstream and the country itself.
+Every tribe keeps one law, whatever else divides them. The Rakiten hold that a river is a single living body from its springs in the mountains to its mouth at the sea. They call it the gathering water where it pools at Kro Shiik, and the departing water where the Ver Neles carries it on. Fouling a river is the gravest crime a Rakiten can commit. It is worse than killing, because the harm reaches everyone who lives downstream and the country itself.
 
 Stopping a river counts as fouling it, even if the water stays clean. The Rakiten believe a river has to move to live, so a dammed river is a dead one.
 
@@ -65,4 +65,6 @@ The Drakwald stands where the grass meets the foothills of the Vokas Pendi. The 
 - The page used to hint that "one of Rakite's own strongest tribes" was testing the river law. It now names the Ver Pes delta sight-bonds and the Ver Lakei dam, from faction-kro-shiik-convocation.md and water-kro-shiik.md. The three positions on Roule and Wendel Corvos's name come from the same pages.
 - The Vokas Pendi is placed along the south, per vokas-pendi.md and tyror-weklis.md. The page had called both ranges "western heights."
 - The real cause behind the Drakwald is in the author notes of drakwald-forest.md.
-- The two mountain sources and the outflow follow ver-kanis.md, ver-pes.md and ver-neles.md. The loss of continuous flow in dry years follows water-kro-shiik.md. The rival sight-bonds, not their animals, request water per faction-kro-shiik-convocation.md.
+- The source of the Ver Kanis follows ver-kanis.md, and the outflow follows ver-neles.md. The loss of continuous flow in dry years follows water-kro-shiik.md. The rival sight-bonds, not their animals, request water per faction-kro-shiik-convocation.md.
+- The Ver Pes follows the painted map: it rises on the northern slopes of the Vokas Pendi and runs around the western side of the Extolmni Furis. The page had it rise where the two ranges meet and cross the hills.
+- Kro Shiik is small on the map, where the page called it long, and Tyror Weklis is southeast of it, where the page said south.

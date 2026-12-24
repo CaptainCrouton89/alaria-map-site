@@ -47,7 +47,7 @@ They also account for what the survivors report. The harpies collect metal objec
 
 #### Gargoyles instead of harpies
 
-If harpies feel too ordinary for your campaign, make the Tooth-Dwellers gargoyles. In this version they are stone creatures created or awakened by the Vetharak civilization, the pre-human builders whose ruins stand throughout the highlands, to guard this approach. Their makers are gone, but the gargoyles still mindlessly attack anything that tries to cross. Nobody has seen them clearly because they look like rock formations until they move.
+If harpies feel too ordinary for your campaign, make the Tooth-Dwellers gargoyles. In this version they are stone creatures created or awakened by the Vetharak civilization, the pre-human builders whose ruins stand throughout the highlands, to guard this approach. Their makers are gone, but the gargoyles still mindlessly attack anything that tries to cross. They run on the dream-energy of the titan asleep beneath the Thundering Mountains, and that energy is what turns the compasses. The sounds are stone grinding on stone as they shift their footing. There are no metal hoards in this version. Nobody has seen the gargoyles clearly because they look like rock formations until they move.
 
 <!-- author-notes -->
 - An earlier version listed the Titan Stairs as northwest of the range and the Chalaari River as northeast. The text follows the painted map, which puts the Titan Stairs to the northeast and the river to the east, beyond the Cerulean Crests.
@@ -55,3 +55,4 @@ If harpies feel too ordinary for your campaign, make the Tooth-Dwellers gargoyle
 - The description of the Vetharak civilization is taken from jackal-mountains.md.
 - Size, from the map: about one hundred miles by up to thirty, replacing forty by fifteen.
 - Ways around: the Titan Stairs to the north, with the Chull Lands as a side route onto them, and the Chalaari or the River of Petals to the south.
+- The gargoyle version now has its own causes for the compasses and the sounds. thundering-mountains.md has the titan's dreaming turn compasses.

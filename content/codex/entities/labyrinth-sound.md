@@ -15,9 +15,12 @@ No captain unfamiliar with these waters attempts Labyrinth Sound without a licen
 
 The major passages, from north to south:
 - **Hammer Passage**: Northern entry, controlled by House Hammren from the twin fortress-ports
-- **Kelwin Throat**: Central narrows, notoriously difficult, controlled from Kelwin
-- **Hennipin Gate**: Southern passage into Corpse Bay, controlled from Hennipin
+- **Hennipin Gate**: The passage up Cliff Reach to Hennipin and the overland road to Bazz, controlled from Hennipin
+- **Kelwin Throat**: Narrows, notoriously difficult, controlled from Kelwin
 
 ##### Cliff Beach
 
 A rare stretch of accessible shoreline along the western edge of Labyrinth Sound—one of the few places small boats can land without a harbor. Used by smugglers, fishermen too poor for harbor fees, and occasionally by those fleeing merchant-king justice. The cliffs above are honeycombed with caves, some natural, some carved. Local legend claims the caves connect to older passages beneath the Mueras Highlands.
+
+<!-- author-notes -->
+- Hennipin is painted north of Kelwin, on Cliff Reach. The page used to list the Hennipin Gate last, as a southern passage into Corpse Bay.

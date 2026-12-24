@@ -48,4 +48,6 @@ RESIDUE / BEAT. NO death-residue; resolution beat = none.
 
 NAME. "Gristleskulk" = gristle (the scrap-meat it works) + -skulk (its furtive, snatch-and-flee manner; also a collective for a group of foxes/jackals). Naming-head -skulk: grep-clean, 0 prior slug uses, distinct within batch, not retired/at-2; appended to the repo ledger Wave 10 block.
 
-STATBLOCK. gristleskulk-dnd5e-standard, CR3, PB+2. Reflavored jackal/dhole: Pack Tactics + Carrion Sense (smell advantage, winds kills miles off) + Snatch and Bolt (BA Disengage/Dash, the skirmisher signature) + Worrying Bite (1d8+3, +1d6 on prone/bloodied). HP 52 = 8d8+16 (con+2·8); skills perception 3 (wis1+PB2), stealth 5 (dex3+PB2); darkvision 60; passive 13; all hand-computed. Statlint --strict clean.
+STATBLOCK. gristleskulk-dnd5e-standard, CR3, PB+2. Reflavored jackal/dhole: Pack Tactics + Carrion Sense (smell advantage, winds kills miles off) + Snatch and Bolt (BA Disengage/Dash, the skirmisher signature) + Worrying Bite (1d8+3, +1d6 on prone/bloodied). Small, HP 44 = 8d6+16 (con+2·8); skills perception 3 (wis1+PB2), stealth 5 (dex3+PB2); darkvision 60; passive 13; all hand-computed. Statlint --strict clean.
+
+SIZE. The statblock was Medium with 52 hit points. It is now Small, to match a body the size of a jackal.

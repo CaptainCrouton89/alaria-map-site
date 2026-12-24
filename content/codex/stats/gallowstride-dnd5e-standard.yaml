@@ -16,6 +16,8 @@ senses: { blindsight: 60, passivePerception: 14 }
 languages: ["—"]
 cr: 4
 traits:
+  - name: "Blind Hunter"
+    text: "The gallowstride hunts by sound. It is blind beyond the range of its blindsight, and it can't use its blindsight while deafened."
   - name: "Shifting Footing"
     text: "The gallowstride can climb any surface, including ceilings, without an ability check. The uneven, shifting pull of Zylogmus never dislodges it, and difficult terrain made of unstable footing costs it no extra movement."
   - name: "Drop-Hunter"

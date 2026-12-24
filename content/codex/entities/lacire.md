@@ -2,7 +2,7 @@
 id: "1084"
 name: "Lacire"
 entityType: city
-blurb: "A city of perhaps fifteen thousand people built on and around the Springs of Vyowehr, deep within Ierya at the heart of the Walking Forest."
+blurb: "A city of perhaps fifteen thousand people built around the Springs of Vyowehr, deep within Ierya, in the eastern part of the Walking Forest."
 coordinates: [104.21, 134.75]
 zoomLevel: 5
 tags: ["city", "state", "geography"]
@@ -11,7 +11,7 @@ relations:
   - { rel: spatial, kind: within, target: "1186" }
   - { rel: culture, kind: inhabitedBy, target: "race-gnome-lacirean" }
 ---
-A city of perhaps fifteen thousand people built on and around the Springs of Vyowehr, deep within Ierya at the heart of the Walking Forest. Lacire is the only permanent settlement of any size in the entire forest, and it survives for one reason: its people have given up speech.
+A city of perhaps fifteen thousand people built on and around the Springs of Vyowehr, deep within Ierya, in the eastern part of the Walking Forest. Lacire is the only permanent settlement of any size in the entire forest, and it survives for one reason: its people have given up speech.
 
 #### The city of silence
 
@@ -54,3 +54,6 @@ Hostile forces that enter the Walking Forest find the paths closing behind them,
 Outside the walls, at the forest's edge, sits the Grayl Market, a trading post where Grayls sometimes come to deal with mortals in silence.
 
 What the Grayls bring is their own substance: shavings, bark, sap, and now and then a larger piece cut from their own bodies, a thing that costs them something mortals do not fully understand. They were hunted for that material for most of their history, which makes the offering of it stranger still. What they take in trade is stranger yet. Seeds from far-off places. Memories someone has written down. Descriptions of music, signed in silence, which seem to mean something to them. Accounts of places that stay where they are put. A transaction can run for days, because the Grayls will not bargain on any clock a mortal finds comfortable. For those with the patience, the goods are worth a fortune.
+
+<!-- author-notes -->
+- Lacire is painted in the eastern part of the Walking Forest. The page used to put it at the forest's heart.

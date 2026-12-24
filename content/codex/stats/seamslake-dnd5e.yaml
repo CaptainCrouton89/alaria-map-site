@@ -6,7 +6,7 @@ subtitle: "Medium ooze, unaligned"
 defense:
   ac: 8
   hp: 45
-  hitDice: "6d10 + 12"
+  hitDice: "7d8 + 14"
   speed: { walk: 20, climb: 20 }
 abilities: { str: 15, dex: 6, con: 14, int: 2, wis: 6, cha: 2 }
 skills: { stealth: 0 }

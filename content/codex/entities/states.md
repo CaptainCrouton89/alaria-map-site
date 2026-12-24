@@ -26,6 +26,6 @@ A Winter Elf kingdom controlling the central coastal strip. Klevnaf claims legit
 
 #### Istora
 
-The eastern Winter Elf kingdom, ruled by Queen Lamenrae—daughter of the murdered Istor XXVI. The Istori consider Klevnaf traitors and usurpers. Their realm follows the Sova Chyda river from the Suftos Hills to the sea. Capital: **Tuur**.
+The eastern Winter Elf kingdom, ruled by Queen Lamenrae—daughter of the murdered Istor XXVI. The Istori consider Klevnaf traitors and usurpers. Their realm follows the Sova Chyda river from the mountains around Thraken Lake to the sea. Capital: **Tuur**.
 
 *See: Istora*

@@ -18,7 +18,7 @@ Melera is one of the two beings who made Ezz, the substrate every plane hangs in
 
 ### The mourned seed
 
-There was a cosmos before this one. It ran its course and collapsed, before the first of the three eons that Alaria's history counts. Two things survived in the ash and condensed in the timeless Ezz-sea. The order that had been saved from the old cosmos became Azus. Someone wept for the emotion the old world lost in the collapse. That lost emotion became Melera.
+There was a cosmos before this one. It ran its course and collapsed, before the first of the three eons that Alaria's history counts. Two things survived in the ash and condensed in a timeless void. The order that had been saved from the old cosmos became Azus. Someone wept for the emotion the old world lost in the collapse. That lost emotion became Melera.
 
 Both of them dread seeing it happen again. Azus deals with that fear by sorting things and sealing them shut. Melera makes things. She believes that when something beautiful is lost, the right response is to create more of it.
 
@@ -72,3 +72,4 @@ GM-true and wiring notes (stripped from public output):
 - Prose pass, facts aligned with other pages: the Rift made Celestia bloom from the seed Celest had already planted (canon-invariants), where this page had said the Rift seeded it. Melera Skeyad is a ruined city on a hill (2683), where this page had called it "drowned reservoirs".
 
 - Melera leaves the cost of the song unpaid. The world may pay it later or elsewhere, or it may go unpaid indefinitely (event-the-forging-of-ezz).
+- The ash churned in a timeless void, because Ezz was not forged until about 1.3 billion years ago (event-the-forging-of-ezz). The page used to put the ash in an "Ezz-sea".

@@ -27,7 +27,7 @@ Driftthistles turn up in every kind of open country because they can take hold w
 
 ### How it fights
 
-A ripe driftthistle attacks from a distance. It snaps a runner like a sling and throws a barbed seed-head as far as a long bowshot. The barbs drive through cloth and hide and stick there, and they carry an irritant that makes the wound swell, burn, and itch unbearably. A struck animal bolts, and a struck man can think about little except the pain. The plant keeps throwing as fast as it can load, from a crown of hundreds of seed-heads.
+A ripe driftthistle attacks from a distance. It snaps a runner like a sling and throws a barbed seed-head as far as sixty yards. The barbs drive through cloth and hide and stick there, and they carry an irritant that makes the wound swell, burn, and itch unbearably. A struck animal bolts, and a struck man can think about little except the pain. The plant keeps throwing as fast as it can load, from a crown of hundreds of seed-heads.
 
 Anyone who gets close has to deal with the runners as well. They lash and cling like barbed whips, and they can hold a man in place while the plant fires seed-heads into him at arm's length.
 
@@ -61,3 +61,5 @@ RESOLUTION BEAT = none. It is self-limiting by nature (one season, then carried 
 CANON CHECK. No planar/strand/death claims — ordinary plant ecology + an Air-leyline attunement. Steppe of Aziirn (1141) named in prose as a core range / corridor tie to the batch siblings; not edged. No daemon, no scholar attribution (hook NPCs unnamed: clan, border-lord, caravan). Voice: definitional opening varied off the "is a/the X that…" frame ("owns a pasture for one season and is gone the next"); burstiness; no boldface; straight quotes; no rule-of-three.
 
 NAME. "Driftthistle" = drift (wind-carried, never settled) + thistle (a barbed, spined, seed-casting plant). Head -thistle: grep-clean (0 corpus creature-name hits; full "driftthistle" 0). Distinct from batch heads -wash/-widow/-marshal/-cap. "Drift" prefix is shared with no batch name (loftcap uses "loft", deliberately renamed off "drift" to avoid a prefix echo). Not a reserved pattern.
+
+RANGE. Sixty yards is the 180-foot long range of Seed-Volley in the statblock.

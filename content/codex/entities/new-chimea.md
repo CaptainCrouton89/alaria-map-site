@@ -38,12 +38,12 @@ The **Siber River** flows southwest through New Chimea's western jungle, past He
 
 Hell's Paradise is a stretch of jungle in southwestern New Chimea. Here the crystal caravans ford the Siber before turning southeast toward Vystril. The region earned its name from the combination of exceptional natural beauty and extreme danger—crystalline streams, flowering trees, and abundant wildlife exist alongside venomous creatures, carnivorous plants, and quicksand bogs. Travelers who survive the crossing speak of it as the most beautiful and terrifying landscape in the Jungles.
 
-###### Smokestack
+#### Smokestack
 
-A settlement on the slopes of the Smokestack volcano, specializing in sulfur extraction and mineral processing. The town serves as a waystation for travelers crossing between New Chimea and Vystrilik. Crews hauling force crystals from the coast near New Chimus to Vystril take the longer road through Domri's Pass, Oswald and Hell's Paradise. Heat from the volcano can crack a crystal and release the force stored in it. The crews stop at Smokestack on the way home with empty wagons.
+A settlement on the slopes of the Smokestack volcano, specializing in sulfur extraction and mineral processing. It is about 100 miles east of Hell's Paradise, on the short road south to Vystrilik, and travelers between the two countries rest there. Crews hauling force crystals from the coast near New Chimus to Vystril take the longer road through Domri's Pass, Oswald and Hell's Paradise. Heat from the volcano can crack a crystal and release the force stored in it. The crews stop at Smokestack on the way home with empty wagons.
 
 <!-- author-notes -->
 - Vystrilik ships from Garum, so New Chimea's sea power sets it apart, and direct access to the ocean does not.
 - Measured on the map: the coast is about 160 miles end to end (it was 120), and the southwestern corner is about 140 miles inland (it was 80). The ocean is to the north and Vystrilik holds the coast east of Cayor.
-- Crystal wagons avoid Smokestack, as on hell-s-paradise.
+- Loaded crystal wagons avoid Smokestack, as on hell-s-paradise. The town has its own section because the volcano is 102 miles east of Hell's Paradise on the map.
 - The page now says New Chimea is a colony of Chimea, as on innerrim, chimea and rimihuica.

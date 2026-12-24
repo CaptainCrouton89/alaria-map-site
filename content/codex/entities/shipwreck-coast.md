@@ -14,7 +14,7 @@ The Shipwreck Coast stretches nearly three hundred miles along the eastern margi
 
 ### Geography
 
-Along most of the northern and central stretches, sheer cliffs rise two hundred to four hundred feet directly from the water. The waves have cut them into overhangs, sea caves and undercuts. The Banesnap Hills overlook the central stretch. In the south, the Elder Mountains end in the cliffs sailors call the Elder Teeth. Just south of those cliffs, slopes of loose scree run down to narrow beaches of dark volcanic sand. At the northern end, the Misty Valley gives travelers a way to the cliff tops. The Strangle River falls from the cliff face straight into the sea there, with no beach below.
+Along most of the northern and central stretches, sheer cliffs rise two hundred to four hundred feet directly from the water. The waves have cut them into overhangs, sea caves and undercuts. The Bonesnap Hills overlook the central stretch. In the south, the Elder Mountains end in the cliffs sailors call the Elder Teeth. Just south of those cliffs, slopes of loose scree run down to narrow beaches of dark volcanic sand. At the northern end, the Misty Valley gives travelers a way to the cliff tops. The Strangle River falls from the cliff face straight into the sea there, with no beach below.
 
 The continental shelf drops away sharply within a mile of shore, so deep-water swells run straight onto shallow rock. They meet unpredictable currents sweeping down from the northern Wanderlands waters, and the resulting waves can swamp a ship with an experienced crew. The water stays cold all year because some of those currents come from the cursed Donclik Sound to the north.
 
@@ -30,7 +30,7 @@ A ship that survives both still has nowhere to land. The few coves are choked wi
 
 Ships have sailed between the southern Aboyinzu coast and the Elder Wilds for centuries. Merchant ships have gone down here, along with ships on voyages of exploration, refugee flotillas and the occasional warship. According to local legend, there are stretches where you can walk for miles from one wreck to the next without touching natural stone.
 
-Some wrecks are visible from the cliff tops. Masts stick out of the water, hulls sit wedged in sea caves, and a few ships are impaled on rocks so close to shore that people have watched them rot over the years. The Dalizi shepherds who graze the Banesnap Hills have names for the most prominent ones, passed down through generations.
+Some wrecks are visible from the cliff tops. Masts stick out of the water, hulls sit wedged in sea caves, and a few ships are impaled on rocks so close to shore that people have watched them rot over the years. The Dalizi shepherds who graze the Bonesnap Hills have names for the most prominent ones, passed down through generations.
 
 Salvage is possible but rarely profitable. The cliffs make it nearly impossible to reach the wrecks overland, and the currents that sank the ships are just as dangerous to divers. A few determined salvagers work the southern stretches, where there are beaches to start from. Their accounts of the dives say more about how they survived than about what they earned.
 
@@ -52,3 +52,4 @@ There are no reliable charts of the rocks, wrecks and sudden changes in depth. S
 <!-- author-notes -->
 - The northern approach reaches the cliff tops. misty-valley.md describes fresh water and repeated floods there, and strangle-river.md ends the river in a waterfall with no beach. The southern beaches begin just south of the Elder Teeth, and elder-mountains.md says the same.
 - Ogres no longer threaten the coast. Their hills are on the southwestern side of the Troyans, more than two hundred miles away.
+- Spelling: Bonesnap Hills, as on the painted map.

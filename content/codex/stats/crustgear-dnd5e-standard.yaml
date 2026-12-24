@@ -27,7 +27,7 @@ traits:
   - name: "Immutable Form"
     text: "The Crustgear is immune to any spell or effect that would alter its form."
   - name: "Seized Post"
-    text: "The Crustgear's legs are corroded fast to the floor. Its walk speed is reduced to a shuffle of a few feet, it can't be moved against its will from the stretch of corridor it guards, and it has advantage on saving throws against being knocked prone or pushed."
+    text: "The Crustgear's legs are corroded fast to the floor. Its walk speed is reduced to a shuffle of a few feet, it can't be moved against its will from the stretch of corridor it guards, and it has advantage on saving throws against being knocked prone or pushed. When a Verdigrime infests a Crustgear, the rot eats through the crust and frees the legs. This trait then stops applying, and the Verdigrime can move the Crustgear up to its speed of 5 feet with Herd the Infested."
   - name: "Lost Clearance"
     text: "A creature that gives the Shtaneres clearance-cant, or that carries a maker's sigil the Crustgear still reads as authority, can pass unharmed and can order the construct to lower its arm without a fight. The cant is otherwise lost with the city's mage-wrights."
 actions:

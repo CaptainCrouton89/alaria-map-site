@@ -16,7 +16,7 @@ Skywatch is an ancient, ruined observatory near the summit of one of the tallest
 
 The ruins stand on a shelf of rock just below the cloud line, where the builders had a clear view of the sky in every direction. No surviving record says who those builders were. They worked in a pale stone that glows faintly at night, and they cut channels and openings into the walls that line up with particular stars and moons at set times of year. The angles and proportions are the work of people who knew a great deal of astronomy and mathematics.
 
-The instruments are long gone. Some were looted, and the rest were destroyed or crumbled to dust. The building itself still partly works. On certain nights, when the moons and stars line up with the openings, the channels fill with light and the walls hum with magic.
+No instrument still works. Some were looted, and the broken remains of the rest still hang in the observation hall, where the Misnomer lives. The building itself still partly works. On certain nights, when the moons and stars line up with the openings, the channels fill with light and the walls hum with magic.
 
 ### The climb
 
@@ -35,8 +35,8 @@ Changes made in the prose rewrite:
 
 - The page used to say Skywatch stands on an air leyline. The painted map draws no air leyline here. The nearest lines are the water leyline, roughly 30 miles northeast, and the earth leyline, roughly 30 miles southwest. The air-magic use now rests on altitude, which follows magic-air.md: the air layer presses closest high in the open atmosphere.
 - The page used to list astronomy as one of three debated theories. creature-misnomer.md says astronomers worked here and charted the true names of stars, so the page now states that as fact. Air magic and the watchtower remain possible further uses.
+- The page used to say the instruments were gone. creature-misnomer.md has the spirit hanging among the broken instruments, so their remains are still in the hall.
 
 Unsettled:
 
 - What the falling dark was, whether it came, and who built Skywatch have no answer on any page.
-- This page says the instruments are gone. creature-misnomer.md has the spirit hanging among the broken instruments.

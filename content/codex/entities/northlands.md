@@ -59,11 +59,11 @@ TODO
 
 #### The Northern Plains
 
-The vast frozen grasslands that stretch between the Titanwurm mountain ranges, west of the Wurmling Mountains and south of the Gwyndolsong Mountains. The Beathamuir River cuts horizontally through the entire Northern Plains, one of the few sources of unfrozen water in this frozen realm. The river is massive—wide enough that in some stretches the far bank is barely visible—and fed by glacial melt from the Nysanna Range.
+The vast frozen grasslands that stretch between the Titanwurm mountain ranges, on both sides of the Wurmling Mountains and south and east of the Gwyndolsong Mountains. The Beathamuir River cuts horizontally through the entire Northern Plains, one of the few sources of unfrozen water in this frozen realm. The river is massive—wide enough that in some stretches the far bank is barely visible—and fed by glacial melt from the Nysanna Range.
 
 #### Nysanna Range
 
-The massive east-west mountain chain that forms the northern boundary of the Northlands, marking the edge of habitable territory before the polar wastes. The tallest mountains in the world, home to two white dragons, the Wydling ice goblins, and countless glaciers. See the dedicated Nysanna Range entry for details.
+The massive east-west mountain chain that forms the northern boundary of the Northlands, marking the edge of habitable territory before the North Sea. The tallest mountains in the world, home to two white dragons, the Wydling ice goblins, and countless glaciers. See the dedicated Nysanna Range entry for details.
 
 #### Wurmling Mountains
 
@@ -72,3 +72,7 @@ One of the Titanwurm mountain ranges scattered throughout the Northlands, the Wu
 ### The Plumes
 
 The Plumes are a small region with frequent, intense geysers of fire and steam. Crabs live around the edge of the holes in the ground, feeding off the archea that grow in the hot vents. Docile Magma Snails are throughout.
+
+<!-- author-notes -->
+- The Northern Plains lie on both sides of the Wurmling Mountains, as the painted label does. The page used to put them only to the west.
+- The North Sea coast runs along the north side of the Nysanna Range. The page used to put polar wastes there.

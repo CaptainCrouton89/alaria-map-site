@@ -70,10 +70,14 @@ TODO
 
 ### Deadman's Lake
 
-A large lake in the southwestern foothills where the Grognil Mountains descend toward the White Wastes. Deadman's Lake earned its name from the bodies—the water is cold, deep, and for reasons no one fully understands, corpses that enter the lake don't decompose. They sink to the bottom and stay there, preserved indefinitely.
+A large lake west of the Grognil Mountains, where they meet the northern foothills of the Kilbyurn. Deadman's Lake earned its name from the bodies—the water is cold, deep, and for reasons no one fully understands, corpses that enter the lake don't decompose. They sink to the bottom, and some rise again centuries later with their faces still recognizable.
 
 #### The Depths
 
-Fishermen who've worked Deadman's Lake describe seeing bodies on the bottom in clear water—some recent, some ancient, all perfectly preserved. There are hundreds, perhaps thousands. Some appear to be victims of violence; others look like they simply lay down and drowned. A few wear armor and clothing styles that haven't been seen in centuries.
+Travelers who have crossed Deadman's Lake describe seeing bodies deep in the clear water, some recent, some ancient, all perfectly preserved. There are hundreds, perhaps thousands, and some drift back up to the surface. Some appear to be victims of violence; others look like they simply lay down and drowned. A few wear armor and clothing styles that haven't been seen in centuries.
 
-No one knows why the lake preserves the dead. Some theorize it's connected to the proximity of the White Wastes and whatever curse affects that region. Others suggest the lake sits on a minor void or time leyline that arrests decay. The locals don't speculate—they fish the lake because the fish are plentiful, and they don't swim in it because they're not stupid.
+No one knows why the lake preserves the dead. Some theorize it's connected to whatever curse affects the White Wastes, on the far side of the Grognil. Others suggest the lake sits on a minor void or time leyline that arrests decay. The locals don't speculate. The lake has no fish to bring them out on the water, and they don't swim in it because they're not stupid.
+
+<!-- author-notes -->
+- Deadman's Lake is west of the Grognil, as painted, and the White Wastes are on the other side of those mountains. The section used to put the lake on the slope toward the Wastes.
+- Deadman's Lake has no fish, and some of its dead come back to the surface (deadman-s-lake-3942). The section used to have fishermen, plentiful fish and bodies that stayed on the bottom.

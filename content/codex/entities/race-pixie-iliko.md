@@ -20,6 +20,8 @@ The Iliko are the pixies of the southern Ve jungles, the people of the city outs
 
 Every pixie is condensed Faesong, the world's emotion gathered thickly enough in one place to become a person, and every pixie can feel the emotions of whatever is nearby. Faesong is one half of Ezz. The other half is the Psywinds, which carry thought. The Iliko condense where the two run hard against each other, and that gives them a sense no other pixie has. Another pixie feels what a creature feels. An Iliko reads what it means and what it intends.
 
+The Iliko also drink from the Misery River and bathe in it. The water does not give them the truth-lines. It lets them hear deeper Faesong than other pixies can, and it lets them share the grief of whatever lies at the river's source.
+
 Iliko children live among the truth-lines from their first breath and are taught to read them the way other children learn to read faces. By adulthood the reading is constant and takes no effort. They use it when they raise a wall of woven vine and when they meet a predator in the dark. Learning it takes a whole Iliko childhood, so an outsider who comes to it late cannot be taught.
 
 Their wings are the pale, translucent green of new leaves, and light is always moving across them in slow bands.
@@ -47,3 +49,5 @@ All dealing goes through five Iliko called the Five Who Speak. They alone will p
 Truth-lines grounding (now stated in-body per the fae rectification): the perception is real, not delusion. The truth-lines are the thought/intention face of Ezz — the Psywinds, the twin of the Faesong the Iliko are condensed from — running as visible currents of meaning. The Iliko condense at the confluence where the two faces of one Ezz meet, which is why they alone among emotion-face pixies read meaning rather than feeling. The body now names this grounding as canon. The prophets-or-lunatics ambiguity it preserves is social (are they wise or mad?), not cosmological — that question stays open, per the Locquine city entry (id 224).
 
 "Ascension" (referenced in the Locquine entry, where a member of the Five Who Speak "ascends" and is replaced): an Iliko whose truth-line sight grows total stops perceiving the material world as separate from the lines. They cease acting as an individual and effectively dissolve into the pattern the others read. The body is left behind or simply not found. The pixies celebrate it as completion, not death. Withheld from player-facing text by design; this is the GM-side answer.
+
+- The Iliko have two separate gifts: the truth-lines, from where they condense, and a deeper hearing of Faesong, from the Misery River (the-weeping-wood). What lies at the river's source is Melera's sheared-off sorrow (person-melera).

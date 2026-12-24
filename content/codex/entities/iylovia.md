@@ -10,7 +10,7 @@ tags: ["state", "nation", "region"]
 sources: ["all_sections_formatted/Clueanda.md#L1305"]
 relations:
   - { rel: spatial, kind: borders, target: "2817", note: "W" }
-  - { rel: spatial, kind: borders, target: "539", note: "N" }
+  - { rel: spatial, kind: borders, target: "539", note: "NW" }
   - { rel: spatial, kind: borders, target: "586", note: "E (offshore)" }
   - { rel: spatial, kind: within, target: "2620" }
   - { rel: culture, kind: inhabitedBy, target: "race-gyv" }
@@ -30,7 +30,7 @@ Iylovia is also losing a war. The Silzar, the plains ogres of Silwyn, are pushin
 
 The war front is in the west, where Gwyrdyr Forest runs along the border with Silwyn. Silzar raiders and Gyv ambushers clash there every few days, and a traveler following the border passes another burned village every few miles.
 
-To the north is Eros, a forest haunted by the Nemo, the spirits of elves bound to the trees. The Gyv avoid it as thoroughly as the Silzar do. The Nemo cannot be manipulated, and that frightens the Gyv more than any physical threat. A few desperate Gyv talk in private about asking the Nemo to help against the Silzar. Most who hear the idea call it insane, but some of them are considering it anyway.
+To the northwest is Eros, a forest haunted by the Nemo, the spirits of elves bound to the trees. The Gyv avoid it as thoroughly as the Silzar do. The Nemo cannot be manipulated, and that frightens the Gyv more than any physical threat. A few desperate Gyv talk in private about asking the Nemo to help against the Silzar. Most who hear the idea call it insane, but some of them are considering it anyway.
 
 The east is open coast, with the Gray Isles lying offshore. Trade ships keep Iylovia supplied, and more and more Gyv are using them to leave.
 

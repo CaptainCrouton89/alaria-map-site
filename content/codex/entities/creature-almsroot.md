@@ -67,3 +67,5 @@ NAME. "Almsroot" — alms (a tithe/charity given) + root (the plant). A root fed
 ROLE/STATBLOCK: CR9 controller; rooted (walk 0); fire vulnerability + Regeneration as the kill-lever (forcing the "fire in a wet fen" problem); Living Larder trait carries the rescue-clock arithmetic; DC 16 = 8 + PB4 + CHA4 on Soporific Bloom / False Footing; Root Tendril +9 = STR5+PB4, grapple escape DC 16. SRD analog: a shambling-mound / treant-style plant grappler reflavored to a lure-larder controller. statlint clean at 0 warnings.
 
 PROSE PASS: the body now names the Uihonaii (previously "the orcs of the long groves") and states outright that Uihona made the Almsroot, matching the createdBy edge. No other facts changed.
+
+STATBLOCK FACT CHANGED: Engulfing Cradle used to deal damage every turn without end. The damage now stops once the victim falls into the stupor or drops to 0 hit points, so people survive in the cradle for weeks as the page says.

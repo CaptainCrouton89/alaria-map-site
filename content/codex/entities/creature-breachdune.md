@@ -21,7 +21,7 @@ The animal is shaped like a great blunt wedge. Overlapping armor plates the colo
 
 When animals cross above it, the breachdune feels their weight as tremors. It follows the most crowded part of the group without surfacing, then heaves its whole body straight up through that one spot. Sand blows out in a wall and animals are thrown off their feet. The rest of the herd bolts in every direction while the mouth closes on whatever stood directly above. The breachdune takes one or two beasts and sinks back under the churned sand before the survivors have finished running.
 
-The first instant is the most dangerous. A breachdune that misses is clumsy in the open, and it digs itself back under rather than give chase. It hunts heavy prey that smaller predators cannot bring down, including full-grown cisternbacks and the desert mammoths that cross Kunagi. It will also take a longthirst caught on open sand, and longthirsts keep away from ground where they know a breachdune hunts.
+The first instant is the most dangerous. A breachdune that misses is clumsy in the open, and it digs itself back under rather than give chase. It hunts heavy prey that smaller predators cannot bring down, including full-grown cisternbacks and the desert mammoths that cross Kunagi.
 
 When a breachdune moves onto a well-traveled Kunagi route, caravans begin to disappear on the same dune-field. Searchers find churned sand and scattered cargo, with no bodies and no sign of raiders. Traffic stops. A trade house that wants the road back has to kill an animal nobody can see or lose a week of travel going around it.
 
@@ -34,10 +34,12 @@ CANON: pure ecology, no cosmological/planar/strand claim, so world-systems-invar
 
 DEDUP vs existing desert/wastes fauna: distinct from creature-sandshroud (a FLAT sand-swimmer that rises under bunched CROWDS and hunts massed feet — the breachdune is a HUGE bulk that erupts straight up through one dense point and uses the blast to scatter; after review this Sandshroud differentiation is REMOVED from the public body and kept here only, with the body defining the single-point breach geometry positively); from creature-wellwidow (a buried oasis ambusher that waits at one well for thirst to deliver prey — breachdune actively tracks and heaves under moving herds); from creature-barrowtusk (a wastes digger-GRAZER keystone that furrows crust while feeding — breachdune is a sand-swimming PREDATOR, not a grazer, and lives in Kunagi not the Wastes). Distinct from my own B5 (sunkwaste): the breachdune erupts under single prey/small targets and does NOT swallow whole; sunkwaste is the near-mythic route-closer that swallows — the two are deliberately kept apart in scale and signature.
 
-FOOD WEB (prose, by name): takes the heaviest prey — cisternback adults, desert mammoth (existing), and even longthirst (B3) avoids its ground; contrasted with sandshroud by ambush geometry. Caravans named as the human side of the food web.
+FOOD WEB (prose, by name): takes the heaviest prey — cisternback adults and desert mammoth (existing); contrasted with sandshroud by ambush geometry. Caravans named as the human side of the food web.
 
 EDGE (one, outward): culture/originatedIn → 2651 (Dunes of Kunagi). Verified exists; originatedIn targets a PLACE (satisfied). One direction; reverse not authored. Chose originatedIn (a species with a clear home dune-system that shaped its body) over inhabits.
 
 NAME: "Breachdune" — it breaches the surface (as a whale breaches) of the dune. Head -dune from batch B's exclusive pool, used once, 0 prior as a name suffix (grep: 0 names end in "dune"). Full name grep-clean (0 corpus, 0 entities).
 
 VOICE (reworked after review): no Sandshroud name in the body — breach geometry defined POSITIVELY ("the strike is a single point"). No boldface, straight quotes, burstiness, no rule-of-three, no AI-vocab, no "not X but Y". Standard weight, NO death-residue section. STRUCTURE (read-five variation): section order INVERTED — opens danger-first (how caravans read breachdune ground) before the biology, the reverse of the others; NO formal `### Hooks` block — both levers (the silenced route a trade house must clear; the guide who knows the rule but not the reason) are integrated into the closing prose. Resolution beat is small-scale route danger, distinct from longthirst's endurance and sunkwaste's whole-route closure.
+
+CHANGED FACT. The longthirst is out of the food web. It lives in the Sandreach, about 1,380 miles from the Dunes of Kunagi.

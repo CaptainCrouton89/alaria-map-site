@@ -8,7 +8,7 @@ defense:
   acSource: "natural armor"
   hp: 136
   hitDice: "16d10 + 48"
-  speed: { walk: 20 }
+  speed: { walk: 0 }
 abilities: { str: 12, dex: 12, con: 16, int: 14, wis: 16, cha: 10 }
 saves: { con: 7, int: 6, wis: 7 }
 skills: { perception: 7, insight: 7 }

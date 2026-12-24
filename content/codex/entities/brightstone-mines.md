@@ -7,7 +7,7 @@ coordinates: [483.71, 304.36]
 zoomLevel: 3
 sources: ["all_sections_formatted/Ve.md#L128"]
 relations:
-  - { rel: spatial, kind: within, target: "1" }
+  - { rel: spatial, kind: within, target: "6" }
 review:
   aiWritten: true
   archetype: ai-ok
@@ -21,3 +21,4 @@ Brightstone is as fragile as glass, so the tritons have developed elaborate meth
 <!-- author-notes -->
 - The page used to say both that broken brightstone goes dark permanently and that damaged stones still glow faintly. It now says that a shattered stone goes dark and a cracked one keeps a faint glow.
 - The Alrock Ocean is named as the location because the painted map puts the mines in open water there, southwest of the Gulf of Chimea.
+- The mines are now listed within the Alrock Ocean. They used to be listed within Ve, the continent.

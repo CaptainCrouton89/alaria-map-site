@@ -2,20 +2,20 @@
 id: "1982"
 name: "Deception Creek"
 entityType: water
-blurb: "A creek in the southern Foggy Mountains that repeatedly drops into flooded caves and resurfaces miles away, on its way toward the Shipwreck Coast."
+blurb: "A creek in the southern Foggy Mountains that repeatedly drops into flooded caves and resurfaces miles away, on its way to the sea at the Shipwreck Coast."
 coordinates: [401, 489]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L4733"]
 relations:
   - { rel: spatial, kind: within, target: "1865" }
 ---
-Deception Creek flows from the Hills of the Moon Goblins through the southern Foggy Mountains, then disappears for good into a sinkhole system several miles from the Shipwreck Coast. Along the way it repeatedly drops underground and comes back up miles from where it vanished. Nobody has managed to follow it to the sea.
+Deception Creek flows from the Hills of the Moon Goblins through the southern Foggy Mountains and reaches the sea at the Shipwreck Coast. Along the way it repeatedly drops underground and comes back up miles from where it vanished. The Dalizi know both ends of the creek, but nobody has managed to follow it from one to the other.
 
 ### Course
 
 The creek is fed by springs that surface in the saddle between the hills and the main mass of the Foggy Mountains, northwest of the coast. At its source the water is cold and clear, with a faint mineral taste that some people find unpleasant.
 
-It runs southeast toward the coast for about four miles, then falls into a limestone sinkhole and enters the caves that riddle the eastern slopes. It reappears three miles to the south, stays on the surface for another two miles, and vanishes again. This happens at least twice more before the creek goes into its last cave system, which presumably empties into the sea.
+It runs southeast toward the coast for about ten miles, then falls into a limestone sinkhole and enters the caves that riddle the eastern slopes. It reappears five miles to the south, stays on the surface for another six miles, and vanishes again. This happens at least twice more before the creek surfaces for the last time a few miles from the coast and runs into the sea.
 
 Travelers who try to follow the creek toward the coast always lose it, and those who try to trace it upstream fare no better. The underground stretches are no use as a route, because the caves flood completely when it rains.
 
@@ -43,3 +43,5 @@ The crawlers are ordinary animals that colonized the caves and thrived. They hav
 
 <!-- author-notes -->
 - The crawlers colonized the caves, as the original GM account says. The claim that they evolved there was removed because Alaria's species do not change through biological drift.
+- The creek reaches the sea, as painted. The page had it disappear for good into a sinkhole miles short of the coast.
+- The stretches above and below ground are longer than before (they were four, three and two miles), because the painted creek runs about 44 miles in a straight line from source to mouth.

@@ -6,8 +6,8 @@ subtitle: "Huge plant, unaligned"
 defense:
   ac: 16
   acSource: "interlocking bark-and-stem plating"
-  hp: 127
-  hitDice: "15d10 + 45"
+  hp: 142
+  hitDice: "15d12 + 45"
   speed: { walk: 20, climb: 20 }
 cr: 11
 abilities: { str: 18, dex: 8, con: 16, int: 14, wis: 15, cha: 18 }

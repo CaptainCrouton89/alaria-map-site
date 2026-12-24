@@ -17,7 +17,7 @@ Rolling hills give way to sudden drops. Rivers that flow placidly through the lo
 
 ### River systems
 
-Water drains from Seyiy in three directions. Three major rivers flow north through Bloodwood and empty into Farthing Inlet. To the west, numerous rivers descend through North Aphenlein and Aphenlein to Thrumbling Bay. The Snaptooth River and its tributaries run east through Bygos Shemazari to the coast.
+Water drains from Seyiy in three directions. Three major rivers flow north past the eastern edge of Bloodwood and meet at the head of Farthing Inlet, near Urzula. To the west, numerous rivers descend through North Aphenlein and Aphenlein to Thrumbling Bay. The Snaptooth River and its tributaries run east through Bygos Shemazari to the coast.
 
 Overland travel through the jungle is nearly impossible, so these rivers are the only practical highways through the Elder Wilds. They are difficult and dangerous, but a boat can get through.
 
@@ -41,3 +41,5 @@ Titans built them to keep the river out of a settlement of theirs beside the Arc
 The druids built them when they buried the titans. The arches stood along the road by which the bodies were brought, and each one holds a line of the binding song. A Faesong practitioner who passes under them in order hears the song, with a gap for every arch that has fallen. The Climbers' Guild of Urzula knows where the fallen stones lie, and a practitioner who found them could recover the missing lines.
 
 Changed: in the first possibility the arches protected a ruin beside the Archfalls. It had them protect the city under Urzula, which is far to the north on rivers that drain away from it.
+
+Changed: the three northern rivers pass east of Bloodwood and meet beside Urzula, as painted. The page had them flow through the forest.

@@ -24,7 +24,7 @@ review:
 ---
 An Oznak horse theocracy on the western Middle Sea coast—vast grassy steppes ruled by the Kazigh, the chief horse shaman. The Ta Minn are cavalry warriors who once expanded freely across the plains, generation after generation, until they ran out of open grass and into settled neighbors on every side. They call that long outward push the Ride, and the borders it left them are simply the lines where it stopped.
 
-West of the Crags of Geth (Griselia), south of the Browthiel Hills, with a jagged coastline along the Middle Sea to the south.
+West of the Crags of Geth (Griselia), with the Browtheil Hills to the east, above Mrophi Inlet, and a jagged coastline along the Middle Sea to the south.
 
 #### Ta Akikis
 
@@ -39,3 +39,6 @@ The pressure is one-sided in its origin. Anarak is a military state hungry for r
 #### The Chedwin Strait
 
 The strait along Ta Minn's southwestern coast, separating the mainland from islands and connecting to the broader Middle Sea.
+
+<!-- author-notes -->
+- The Browtheil Hills are painted on the coast to the east. The page used to put them to the north and spell them Browthiel.

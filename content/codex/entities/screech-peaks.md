@@ -2,7 +2,7 @@
 id: "3440"
 name: "Screech Peaks"
 entityType: wilderness
-blurb: "A jagged mountain range running roughly northeast to southwest across Petrona Septia Island, dividing the landmass into distinct regions."
+blurb: "A jagged mountain range running roughly northwest to southeast across Petrona Septia Island, dividing the landmass into distinct regions."
 coordinates: [39, 347]
 zoomLevel: 4
 tags: ["mountains", "geography"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L779"]
 relations:
   - { rel: spatial, kind: within, target: "3346" }
 ---
-A jagged mountain range running roughly northeast to southwest across Petrona Septia Island, dividing the landmass into distinct regions. Ios occupies the southwestern slopes, Rilyn sits in the Puma Wood on the northeastern side, and Moigos spreads across the lowlands to the north. The peaks are not especially tall, none reaching above the treeline for more than a few hundred feet, but they're steep, broken, and difficult to traverse.
+A jagged mountain range running roughly northwest to southeast across Petrona Septia Island, dividing the landmass into distinct regions. Ios occupies the southwestern slopes, Rilyn sits in the Puma Wood on the northeastern side, and Moigos spreads across the lowlands to the north. The peaks are not especially tall, none reaching above the treeline for more than a few hundred feet, but they're steep, broken, and difficult to traverse.
 
 The name comes from the creatures that inhabit the upper reaches: flying predators whose hunting calls echo across the peaks at night. The sound is distinctive, a rising shriek that carries for miles, and gives the mountains their grim reputation.
 
@@ -49,3 +49,6 @@ The northeastern slopes of the Screech Peaks are gentler, descending into the Pu
 Beyond the screechers, the Screech Peaks present standard mountain hazards: unstable slopes, sudden weather changes, difficult terrain, and the simple danger of getting lost in unfamiliar country. The passes are safe enough for experienced travelers in good weather. The higher elevations are dangerous for anyone.
 
 Rumors persist of other things in the peaks: ruins from before any current settlement, cave systems that descend into darkness, creatures stranger than the screechers. Whether these stories are true or simply the embellishments that accumulate around any wild place, the Screech Peaks remain largely unexplored above the treeline.
+
+<!-- author-notes -->
+- The range used to run northeast to southwest. The painted map runs it northwest to southeast.

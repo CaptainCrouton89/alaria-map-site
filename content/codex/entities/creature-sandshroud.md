@@ -57,4 +57,4 @@ CR/ROLE — CR 4 lurker. Statblock sandshroud-dnd5e.yaml: blind (blindsight 30 +
 EDGE (one, one direction; reverse computes):
 - culture/originatedIn → "3662" (Sandreach). Verified the target resolves: content/codex/entities/sandreach.md, id "3662". Geographic-origin claim, the only outward canon edge. No reverse authored on sandreach.md.
 
-CANON — Sandreach geography consumed from sandreach.md / luquihn-desert.md: Luquihn city-states (Dustforge, Ulkevolm), caravan traffic, the sand-sea spanning N Upoceax. No cosmological claim made (none needed). No scholar hedges; assertions direct. Name "Sandshroud" grep-checked clean (no entity collision on sandshroud/shroud as a name).
+CANON — Sandreach geography consumed from sandreach.md / luquihn-desert.md: Luquihn city-states (Dustforge), caravan traffic, the sand-sea spanning N Upoceax. Ulkevolm lies on the western edge of the Mendari, outside the Luquihn. No cosmological claim made (none needed). No scholar hedges; assertions direct. Name "Sandshroud" grep-checked clean (no entity collision on sandshroud/shroud as a name).

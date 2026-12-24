@@ -30,4 +30,7 @@ The business Fozyader does not show its visitors is done in the Harbor District 
 
 ### Visiting the city
 
-Foreign visitors get good food, comfortable inns, and polite conversation. Underneath the courtesy their hosts are cold. The halflings' smiles do not reach their eyes, and a visitor can sense that they are working out how useful an outsider might be to them.
+Foreign visitors get good food, comfortable inns, and polite conversation. The halflings' warmth is real, and so are their smiles. The same hosts are also working out how useful a visitor might be to them. Someone who stays more than a few days notices it.
+
+<!-- author-notes -->
+- The hosts used to be cold underneath their courtesy. Their warmth is now real, following race-halfling-arinsfold.md.

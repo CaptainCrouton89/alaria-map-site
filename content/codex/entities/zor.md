@@ -59,7 +59,7 @@ The Telling serves a practical purpose: survival education disguised as civic ri
 
 Zor maintains an Archive of Riin materials: documents, artifacts, and records recovered over centuries from the coastal fringe. The collection exists partly from scholarly interest, partly from practical necessity: understanding the Riin might help Zor survive them.
 
-The Archive is housed in a fortified building near the council hall, maintained by a small order of scholars. They've pieced together fragments over generations: a rough vocabulary, some grammatical structures, guesses at historical events. But the full meaning of most documents remains opaque. Nobody in Zor has ever spoken Riin fluently, and the scholars have no one to check their guesses against.
+The Archive is housed in a fortified building near the council hall, maintained by a small order of scholars. They've pieced together fragments over generations: a rough vocabulary, some grammatical structures, guesses at historical events. But the full meaning of most documents remains opaque. Nobody in Zor spoke Riin fluently until a hunter recently came back from Wer Azenzi speaking it, so the scholars had no one to check their guesses against.
 
 Some materials are restricted. The reason isn't fear of dangerous knowledge; it's that certain artifacts have demonstrated... effects. Documents that induce headaches when read too long. Objects that feel warm in ways that have nothing to do with temperature. The Archive learned caution through experience.
 
@@ -130,4 +130,4 @@ The commercial district along the waterfront, where trade happens and foreigners
 
 <!-- author-notes -->
 - Some lakes at Wer Azenzi are forbidden, and the rest may be visited for up to three days, counted from arrival, as on wer-azenzi.
-- Ekri, the last independent Riin, speaks the language. Nobody in Zor does.
+- Ekri, the last independent Riin, speaks the language. Nobody in Zor did until the hunter on wer-azenzi came back speaking it. The page used to say that nobody there ever had.

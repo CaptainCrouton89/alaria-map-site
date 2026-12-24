@@ -48,4 +48,4 @@ EDGE choice: inhabits over attunedTo — its defining tie is origin (born in the
 
 NAMING-HEAD: "-corrode" (assigned, locked); grep-0 as a creature name. Corrode + -wright (a maker/worker, here ironic — it unmakes). Not -slag (capped), not -ash.
 
-STATBLOCK: corrodewright-dnd5e-standard.yaml, CR 8, PB +3. HP 142 (15d10+60, flat 60 = conMod·N). Slam +7 (2d8+4 + 1d6 acid). Corrode trait (nonmagical metal armor −1 AC / weapon −1 damage, cumulative, classic reflavored). Warp Ground (Recharge 5–6): DC 15 (8+PB+conMod) area, difficult terrain + restrain. Drawn to Metal trait (the homing lever). Saves str/con +7, perception +4 → passive 14. Statlint --strict: 0 warnings for this id.
+STATBLOCK: corrodewright-dnd5e-standard.yaml, CR 8, PB +3. HP 127 (15d8+60, flat 60 = conMod·N). Slam +7 (2d8+4 + 1d6 acid). Corrode trait (nonmagical metal armor −1 AC / weapon −1 damage, cumulative; a weapon is destroyed at −3 and armor at −5). Warp Ground (Recharge 5–6): DC 15 (8+PB+conMod) area, difficult terrain + restrain. Drawn to Metal trait (the homing lever). Saves str/con +7, perception +4 → passive 14. Statlint --strict: 0 warnings for this id.

@@ -16,7 +16,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent Alekroin swamp-kingdom flavor; matches archipelago placement. Settlement subheads (Sornas, Bixesarri, Erez, Ansalonga, Molleres, Arinsal) correctly seed members. Sornas has no pin (missing). Soso Mari named as river-mouth in body but pin 3303 is a bay."
+  notes: "Coherent Alekroin swamp-kingdom flavor; matches archipelago placement. Settlement subheads (Sornas, Bixesarri, Erez, Ansalonga, Molleres, Arinsal) correctly seed members. Sornas has no pin (missing). Sosa Mari (3303) is the forested southern land, with a bay on its south shore."
 ---
 A saltwater swamp kingdom sprawling across a broken archipelago southwest of Kyagos, where the Alekroin have ruled as apex predators for millennia. The landscape is a maze of tidal channels, mangrove thickets, and flooded grasslands—terrain that would swallow armies but yields its secrets to those who evolved within it. Outsiders call it inhospitable. The Alekroin call it home.
 
@@ -30,10 +30,14 @@ The Alekroin do not participate in the Shacklands slave trade. They have no inte
 
 **Bixesarri** — A town on the outer archipelago where the few foreign traders permitted in Shykasas conduct their business. Alekroin rarely enter the trading posts themselves; intermediaries handle the actual exchanges.
 
-**Erez** — A southern settlement near the mouth of Soso Mari, functioning as an informal coastwatch. The Alekroin stationed here track all vessel movements in the surrounding waters.
+**Erez** — A settlement on the southwestern island, across the water west of Sosa Mari, functioning as an informal coastwatch. The Alekroin stationed here track all vessel movements in the surrounding waters.
 
 **Ansalonga** — A town at the edge of Turiik Forest, serving as a staging ground for hunting expeditions. Young Alekroin from across Shykasas travel here to prove themselves.
 
 **Molleres** — An eastern settlement near the border with Lyoki Ingi Ingi. Relations with the Mudzwiti goblins of the jungle are neither friendly nor hostile—both peoples respect territorial boundaries and leave each other alone.
 
 **Arinsal** — A central town in the archipelago's interior, notable for its extensive aquaculture pools where the Alekroin cultivate shellfish and certain medicinal plants.
+
+<!-- author-notes -->
+- Erez used to stand near the mouth of Soso Mari. The map paints it on a separate island about 65 miles west of the Sosa Mari lettering, which is on land.
+- The southern land is spelled Sosa Mari, as painted. The page used to say Soso Mari.

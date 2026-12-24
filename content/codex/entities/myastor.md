@@ -2,7 +2,7 @@
 id: "702"
 name: "Myastor"
 entityType: region
-blurb: "Myastor occupies Paluva Amati, a scrubby island in the Ofrenia Passage between Ofrenia proper and the Middle Sea beyond."
+blurb: "Myastor is a scrubby island in the Ofrenia Passage between Ofrenia proper and the Middle Sea beyond."
 coordinates: [272, 199]
 zoomLevel: 4
 tags: ["state", "nation"]
@@ -11,9 +11,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Island penal-colony region in Ofrenia Passage. Geography matches map (island between Ofrenia mainland and Middle Sea). On-theme (Queen Alisandra/Sylke dumping ground); coherent. Subheads Pasterton/Interior; Pasterton has no pin (Telara is the only secondary settlement pinned)."
+  notes: "Island penal-colony region in Ofrenia Passage. Geography matches map (island between Ofrenia mainland and Middle Sea). On-theme (Queen Alisandra's penal colony); coherent. Subheads Pasterton/Interior; Pasterton has no pin (Teleron is the only secondary settlement pinned)."
 ---
-Myastor occupies Paluva Amati, a scrubby island in the Ofrenia Passage between Ofrenia proper and the Middle Sea beyond. The coasts are rocky, the forests are thinning, and most of the open ground is scrub too poor to count as grassland. Ships using the passage need somewhere to stop, and for generations the islanders have grudgingly taken them in.
+Myastor is a scrubby island in the Ofrenia Passage between Ofrenia proper and the Middle Sea beyond. Paluva Amati is the open scrubland in its southeast. The coasts are rocky, the forests are thinning, and most of the open ground is scrub too poor to count as grassland. Ships using the passage need somewhere to stop, and for generations the islanders have grudgingly taken them in.
 
 Queen Alisandra of Tornia uses Myastor as a penal colony. She sends political prisoners here, along with failed courtiers and anyone else she wants forgotten. The islanders have made the best of it, and most of their income now comes from the prisoners and the passing ships.
 
@@ -29,3 +29,4 @@ Prisoners occasionally escape into the interior. They are rarely pursued, becaus
 
 <!-- author-notes -->
 - The page used to call Myastor "Sylke's dumping ground" under Queen Alisandra's rule. Alisandra rules Tornia; Sylke belongs to her brother Renato (`ofrenia`, `ofrenia-sylke`, `ofrenia-tornia`, `person-renato`). `shipton` has Alisandra appointing the island's governors, so the penal colony is now hers and the mention of Sylke is gone.
+- Paluva Amati is the scrubland in the southeast, as painted. The page used to give that name to the whole island.

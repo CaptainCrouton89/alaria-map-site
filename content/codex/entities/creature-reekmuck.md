@@ -31,7 +31,7 @@ The reekmuck swallows marsh muck and packs it into a dense wad in a gizzard low 
 
 The eyes suffer worst. The spray cakes them shut, and anyone left blind and alone in a Nashua channel is likely to be dead within minutes. By then the reekmuck is already climbing, out of reach before anyone can aim a shot back. It circles while it packs the gizzard again, and it will keep this up all day against a party caught on open marsh.
 
-About half of the dangerous creatures in Nashua kill by infection, and the chokedamps of the southern marshes hunt inside a cloud of choking gas. Precautions against either are wasted on a reekmuck, which gives off no gas and carries no disease. The useful precaution is to keep a watch on the sky.
+About half of the dangerous creatures in Nashua kill by infection, and the chokedamps of the toxic marshes hunt inside a cloud of choking gas. Precautions against either are wasted on a reekmuck, which gives off no gas and carries no disease. The useful precaution is to keep a watch on the sky.
 
 ### Hooks
 
@@ -63,4 +63,4 @@ ROLE/STAT: artillery (Caustic Sling ranged + blind, Flyby kiting, immune to pois
 
 NAME: "Reekmuck" — reek (the poison fume-stench of Nashua) + muck (the caustic wad it slings). Head -muck, palette E, 0-count, grep-clean (creature-reekmuck free). The substance-y register matches corpus neighbors (Chokedamp, Cankerwade). Locked in the ledger.
 
-PROSE PASS: no facts changed. The in-body contrast with chokedamp and the disease-carriers is now one short paragraph about which precautions work; the full dedup reasoning is above. The Ix'Vasyla still do not tame the birds; the body says "wild reekmucks."
+PROSE PASS: the chokedamps are placed in the toxic marshes, which fill central and western Nashua; the south is drier scrubland. The Caustic Sling's blindness now lasts until someone uses an action to clear the eyes, to match the body. The in-body contrast with chokedamp and the disease-carriers is now one short paragraph about which precautions work; the full dedup reasoning is above. The Ix'Vasyla still do not tame the birds; the body says "wild reekmucks."

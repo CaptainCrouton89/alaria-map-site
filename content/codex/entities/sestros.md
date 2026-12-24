@@ -37,19 +37,19 @@ The kingdom is well-connected by road. A main route runs east from the capital a
 
 ### Red Desert
 
-The northern reaches of Sestros give way to true desert—the Red Desert, named for its iron-rich sands that glow crimson at sunset. Few live here permanently. Shepherds bring flocks to the desert's edges during the brief winter rains, when seasonal grasses sprout, but retreat south when the heat returns.
+The northern reaches of Sestros give way to true desert—the Red Desert, named for its iron-rich sands that glow crimson at sunset. No one lives here permanently. Shepherds bring flocks to the desert's edges during the brief winter rains, when seasonal grasses sprout, but retreat south when the heat returns.
 
-The ruins of Lurza stand at the desert's western edge, where it meets the Shepherds' Stones. See Shepherds' Stones for details on that cursed place.
+The ruins of Lurza stand on a headland on the west coast, beside a river mouth. See Shepherds' Stones for details on that cursed place.
 
 ### Glory River
 
-The primary waterway of central Sestros, the Glory River rises in the foothills of the Shepherds' Stones and flows south past Datta Khel and Marai Payan, then west through the kingdom's heartland to Mu. Its banks support the densest settlement in Sestros—a string of ranching towns that depend on the river for water, irrigation, and transport.
+The primary waterway of central Sestros, the Glory River rises in the foothills of the Shepherds' Stones and flows south past Datta Khel and Marai Payan, then west through the kingdom's heartland to Mu. Its banks support the densest settlement in Sestros—a string of ranching towns that depend on the river for water and irrigation. Only flat-bottomed barges can use it, so most goods go by the road beside it.
 
 The river's name comes from Shailin religious practice. They believe water that flows through Talressses's chosen land carries his blessing. Drinking from the Glory River is considered auspicious; bathing in it purifies the spirit. Whether Talressses actually blesses the water is debatable. The Shailin don't debate it.
 
 ### Tukiwood
 
-The southern forest marks the transition between Sestros and the wilder lands beyond. Tukiwood is temperate woodland—oaks, maples, and scattered evergreens—that provides timber, game, and cover for the Shailin if an army ever marches north from Avalon.
+The border with Avalon runs through the kingdom's southern forest. Tukiwood is temperate woodland—oaks, maples, and scattered evergreens—that provides timber, game, and cover for the Shailin if an army ever marches north from Avalon.
 
 Logging operations work the forest's northern edges, but the Shailin don't push deep. Talressses teaches contentment with what one has. The deep woods remain largely unexplored.
 
@@ -79,3 +79,9 @@ Not everyone in Sestros has failed to ask what the miracles cost. The Concordanc
 Sestros controls the overland route across northern Ve. Anyone traveling between the western coast and Shyona, the Dunes of Evioli, or the eastern lands must pass through Sestran territory unless they want to risk Edari or sail around the continent. The Shailin don't exploit this. Hospitality is a virtue Talressses demands, and their strategic position gives them quiet leverage they rarely need to use.
 
 The kingdom also produces the finest textiles on Ve, possibly in the world. Sestran silk is a luxury good everywhere it reaches, and the merchants who trade in it make fortunes.
+
+<!-- author-notes -->
+- No one lives in the Red Desert all year, as on red-desert.
+- Lurza is painted on the coast, well west of the Shepherds' Stones.
+- The Glory River takes nothing larger than a flat-bottomed barge, as on glory-river.
+- The border with Avalon runs through Tukiwood on the map.

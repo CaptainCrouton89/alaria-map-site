@@ -1,6 +1,7 @@
 ---
 id: "3859"
-name: "Malo Kon Greikh"
+name: "Malo Kon-Greikh"
+aliases: ["Malo Kon Greikh"]
 entityType: region
 blurb: "The dominant giant nation of the southern Giant Lands, a loose confederation of city-states in the Xcraya River Valley and the highlands around it."
 coordinates: [95, 460]
@@ -16,19 +17,19 @@ review:
   action: keep
   notes: "Good detail on giant confederation structure, 12 city-states named with distinct identities. Xcraya River Valley geography is coherent. Prisoner Hills and Xcraya Pallir features add depth."
 ---
-Malo Kon Greikh is the dominant giant nation of the southern Giant Lands, a loose confederation of twelve city-states in the Xcraya River Valley and the highlands around it. Its people, the [[race-giant-greikh|Greikh]], maintain cities, trade, and practice politics as well as war. Their civilization is crude by human standards, but the savage hill giants of [[3840|Triuci]] have nothing like it.
+Malo Kon-Greikh is the dominant giant nation of the southern Giant Lands, a loose confederation of twelve city-states in the Xcraya River Valley and the highlands around it. Its people, the [[race-giant-greikh|Greikh]], maintain cities, trade, and practice politics as well as war. Their civilization is crude by human standards, but the savage hill giants of [[3840|Triuci]] have nothing like it.
 
 ### Geography
 
-The nation covers the valley floor and the hills on either side of it. To the north it runs up against the [[3888|Xeltri Plateau]], where the border is only loosely defined. To the east it stops at the Gezzeri River, across from the [[3820|Drystone Mountains]].
+The nation covers the valley floor and the hills on either side of it. To the north it runs up against the [[3888|Xeltri Plateau]], where the border is only loosely defined. To the east it ends along the upper Gezzeri River, in the foothills of the [[3820|Drystone Mountains]]. To the south it ends at the mountains of [[3886|Xcraya Pallir]].
 
 #### Xcraya River Valley
 
-The Xcraya River and its tributaries water the fields and carry traffic between the city-states. The valley is fertile, and everything the giants raise in it is built to their scale: huge varieties of grain, orchards with trees so large that one orchard would pass for a forest elsewhere, and pastures of enormous cattle. These farms feed the giant population.
+The Xcraya River and its tributaries water the fields and carry traffic between the city-states. The valley is fertile, and everything the giants raise in it is built to their scale: huge varieties of grain, orchards with trees so large that one orchard would pass for a forest elsewhere, and pastures of enormous cattle. These farms feed the giant population. Downstream of Ulbrizil the river spreads into a marsh in the wet season, and the land there floods.
 
 #### Gezzeri River
 
-The Gezzeri flows south from the [[3832|Hills of Gezzeri]] and forms the eastern boundary. Giants live on the west side. [[3799|Breia]] and other human settlements lie to the east. Both sides regularly cross the river to raid each other.
+The Gezzeri rises in the Drystone Mountains, runs west past Vrommol, and then turns south to join the Xcraya. Its upper course, east of Vrommol, is the frontier. Giants hold the country to the west, and [[3799|Breia]] and other human settlements lie to the east. Both sides regularly cross the river to raid each other.
 
 #### Prisoner Hills
 
@@ -36,7 +37,7 @@ This rough hill country lies in the west, just south of Ulbrizil. It is named fo
 
 #### Xcraya Pallir
 
-The Xcraya spreads out here into a broad, marshy floodplain before it reaches the southern lowlands. The land floods seasonally. The city-states have no effective control beyond it, so it marks the southern limit of Malo Kon Greikh.
+Xcraya Pallir is the mountain range along the southern side of the valley. The great forest of [[3972|Fylvrae Sylvrym]] begins on its far side. The city-states have no effective control beyond the mountains, so the range marks the southern limit of Malo Kon-Greikh.
 
 ### Politics
 
@@ -50,7 +51,7 @@ The city-states can act together against an outside threat, though they do it sl
 
 [[3900|Zord Oshbag]] is in the north, near the border with the Xeltri Plateau. Its giants loot the ruined ogre cities on the plateau, and buyers now come to Zord Oshbag for the ogre artifacts they bring back. [[3885|Vrommol]], on the Gezzeri River in the east, both trades with the settlements of Breia and raids them. [[3858|Kregkard]] is a prosperous city in the eastern valley, known for metalworkers who make weapons and tools for giant hands.
 
-Two southern city-states look outward for trade. [[3856|Kebuz Bakh]] has access to the lowland trade routes, and [[3884|Vog Dridril]], on the Xcraya, deals with regions further south.
+Two southern city-states look outward for trade. [[3856|Kebuz Bakh]] has access to the lowland trade routes, and [[3884|Vog Dridril]], on the Xcraya, deals with regions downriver.
 
 [[3898|Xhodon]], in the western valley, herds the massive cattle that are the basis of the giants' diet. [[3854|Egzahd]] lies in the hill country of the southwest, and [[3857|Khurgril]] is in the west near the [[3576|Mathavia Mountains]]. [[3882|Ulbrizil]] is the westernmost of the twelve, built where the valley meets the mountains.
 
@@ -61,5 +62,7 @@ Changes made against the painted map during the plain-prose rewrite:
 - Morgrad: the page put it at the confluence of the Xcraya and its major tributaries. The map draws it on a northern tributary, upstream of the confluence.
 - Vog Dridril: the page put it near the valley's end. The map draws it midway along the river.
 - Xhodon: the page put it in the upper valley. The Xcraya runs west to the sea, so Xhodon is downstream of most of the cities. The page now says only "western valley".
-
-Unsettled: the map draws the Xcraya Pallir label along the mountain range south of the valley, while this page describes a floodplain and the Xcraya Pallir entity is typed as water.
+- Name: the map letters it Malo Kon-Greikh, with a hyphen. The old spelling is an alias.
+- Xcraya Pallir: the page called it a floodplain. The map letters the name along the mountain range south of the valley. The seasonal marsh is now an unnamed stretch of the Xcraya below Ulbrizil.
+- Gezzeri River: the page had it flowing south from the Hills of Gezzeri as the eastern boundary. The map draws it from the Drystone Mountains west past Vrommol and then south into the Xcraya.
+- Vog Dridril's trade: the page sent it south, where the map has mountains and the wolf forest. It now goes down the river.

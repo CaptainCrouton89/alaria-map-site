@@ -15,5 +15,4 @@ The orc and goblin tribes of the Wastes draw their water from the upper river an
 
 <!-- author-notes -->
 - This page used to say the river ends in Pugrai Naihim. The painted map shows it meeting the Yuforhi and then entering Pugrai D'had. Naihim lies on a separate river to the southeast, downstream of Pugrai Shisk. The text now follows the map.
-- Unsettled: `pugrai-naihim.md` still says the Elmynfrosk feeds Naihim from the north, and `pugrai-d-had.md` and `the-krelfassa.md` say the Krelfassa empties into D'had. The map takes the Krelfassa past Mylentonuri straight to the sea.
 - Unsettled: nothing in the lore says whether anything really lives in the slow water.

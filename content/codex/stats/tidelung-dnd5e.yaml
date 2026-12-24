@@ -2,12 +2,12 @@ id: tidelung-dnd5e
 system: dnd5e
 variant: standard
 label: "Tidelung"
-subtitle: "Small monstrosity, unaligned"
+subtitle: "Tiny monstrosity, unaligned"
 defense:
   ac: 13
   acSource: "natural armor"
-  hp: 39
-  hitDice: "6d8 + 12"
+  hp: 40
+  hitDice: "9d4 + 18"
   speed: { walk: 5, swim: 20 }
 abilities: { str: 8, dex: 15, con: 14, int: 3, wis: 11, cha: 7 }
 saves: { con: 4 }

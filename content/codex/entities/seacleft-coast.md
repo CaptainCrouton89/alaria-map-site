@@ -9,7 +9,6 @@ zoomLevel: 1
 sources: ["all_sections_formatted/Upoceax.md#L7"]
 relations:
   - { rel: spatial, kind: within, target: "3341" }
-  - { rel: spatial, kind: borders, target: "manual-mpii5qyj-9mpv2", note: "NE" }
   - { rel: spatial, kind: borders, target: "3476", note: "S" }
 review:
   aiWritten: true
@@ -24,7 +23,7 @@ The Seacleft Coast occupies the northwestern edge of Upoceax—a rugged coastal 
 
 #### Boundaries and Position
 
-- **Northeast**: Eskiloko
+- **East**: The Chykos Strait and the Agreben Sea
 - **South**: The Farlands, across the Troikan Strait
 - **West**: Ocean of Elorinia
 
@@ -32,11 +31,13 @@ The Seacleft Coast occupies the northwestern edge of Upoceax—a rugged coastal 
 
 The Seacleft Coast is an archipelago region. Its major islands and island-groups running roughly south to north:
 
-- **Petrona Septia Island** (southernmost) — contains the states of Ios and Moigos
+- **Petrona Septia Island** (southernmost): contains the states of Ios and Moigos
+- **Eskiloko**: hills in the west and Ribwood Forest in the east
 - **Tyvern Isles**
-- **Iqes** — large forested island; the region's most populous state
-- **Gyosha** — rocky island; capital Mirko
-- **Enavadi** (northernmost confirmed state)
+- **Iqes**: a state of several large forested islands, and the region's most populous
+- **Gyosha**: rocky island; capital Mirko
+- **Enavadi**
+- **Linas**: a city-state in the Starfish Isles, and the northernmost state
 
 Smaller formations scattered throughout: The Pin Isles, The Floss Islands, The Scattered Islands, Starfish Isles, Torguli Islands, Shardmaw Isles, Golem's Teeth.
 
@@ -47,13 +48,14 @@ The defining feature is the coastline itself—high cliffs dropping dramatically
 #### Surrounding Waters
 
 - **Ocean of Elorinia**: The western ocean
-- **Bejeweled Sea**: Eastern waters, between the Seacleft Coast and the interior
+- **Chykos Strait** and **Agreben Sea**: The eastern waters
+- **Bejeweled Sea**: The sea to the southeast, beyond the Chykos Strait
 
 ### Political Climate
 
 No single power governs the Seacleft Coast. The island states maintain informal independence, bound loosely by shared dependence on maritime trade. Iqes is by far the largest and wealthiest, with its foreign-descended merchant families treating the surrounding island-states as informal tributaries—offering protection and market access in exchange for favorable docking rights and first purchase on goods.
 
-The smaller islands resist this arrangement at every opportunity. The Pin Isles and Tyvern Isles have historically aligned against Iqes's commercial dominance; Gyosha's city-state of Mirko plays both sides, collecting tariffs from ships that prefer its harbor to Mjiqa's crowded docks.
+The smaller islands resist this arrangement at every opportunity. The Tyvern Isles have historically aligned against Iqes's commercial dominance; Gyosha's city-state of Mirko plays both sides, collecting tariffs from ships that prefer its harbor to Mjiqa's crowded docks.
 
 Piracy is the region's constant background problem. The Shardmaw Isles and The Scattered Islands in particular shelter vessels of contested legality—whether a ship is a privateer or a pirate depends almost entirely on who owns the cargo it just seized.
 
@@ -65,10 +67,15 @@ The waters are visually extraordinary: deep blue-green channels cutting between 
 
 ### What Will Go Wrong
 
-Iqes's merchant families are overextended. Their commercial dominance depends on the Shulka River trade route and control of Mjiqa's docks—both of which are under quiet challenge from a coalition of smaller island-states pooling resources. If the coalition establishes a rival free port, Iqes loses its pricing power and the entire regional balance shifts overnight.
+Iqes's merchant families are overextended. Their commercial dominance depends on the Shuikra River trade route and control of Mjiqa's docks—both of which are under quiet challenge from a coalition of smaller island-states pooling resources. If the coalition establishes a rival free port, Iqes loses its pricing power and the entire regional balance shifts overnight.
 
 The Shardmaw Isles are escalating from tolerated piracy to organized raiding. Recent attacks on vessels flagged to Gyosha have pushed Mirko toward requesting formal Iqes military support—which would give Iqes an excuse to station warships in Gyosha harbor, something the city-state has resisted for years.
 
 <!-- author-notes -->
 - The Troikan Strait is the boundary with the Farlands, per troikan-strait. The Vokas Enrisikna are inland.
 - The islands are listed by their pins, south to north. Petrona Septia is the southernmost and faces the Farlands across the Troikan Strait. The list had started with the Tyvern Isles.
+- Eskiloko was a northeastern neighbor here. The map paints it as an island between the Tyvern Isles and Petrona Septia Island, so its border edge is removed and it is in the list.
+- The Bejeweled Sea was the eastern water here. On the map it is southeast, and the Chykos Strait and the Agreben Sea are on the east.
+- Linas, not Enavadi, is the northernmost state. It is about 49 miles north of Edkovic.
+- The Pin Isles are uninhabited, so they take no side against Iqes.
+- Iqes is several islands on the map. The river was spelled Shulka here, and the map paints Shuikra.

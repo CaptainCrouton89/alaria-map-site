@@ -30,4 +30,4 @@ traits:
     text: "While the swarm shares the space of a Large or larger beast, it has three-quarters cover and moves with its host at no cost to its own movement. It does not willingly leave a living host until the host falls."
 actions:
   - name: "Burrowing Bites"
-    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 7 (2d6) piercing damage, or 3 (1d6) if the swarm has half its hit points or fewer. A beast of Large size or larger that takes this damage must succeed on a DC 10 Constitution saving throw or spend its next turn moving at random and unable to take the Dash action, maddened by the itch."
+    text: "*Melee Weapon Attack:* +4 to hit, reach 0 ft., one creature in the swarm's space. *Hit:* 7 (2d6) piercing damage, or 3 (1d6) if the swarm has half its hit points or fewer. A beast of Large size or larger that takes this damage must succeed on a DC 10 Constitution saving throw or use its next turn to Dash in a random direction, maddened by the itch."

@@ -48,4 +48,7 @@ The truth may be simpler: the lake is strange, and strange things are best avoid
 
 #### Location
 
-Lonesome Lake lies roughly 40 miles north of Ponoigari, accessible via the road toward Phaerhom and the northern forests. The Hurikono stream system passes nearby but does not connect to the lake.
+Lonesome Lake lies about 80 miles northwest of Ponoigari. No road runs to it. The nearest one passes through Kadroka's northern villages, south of the lake, and travelers leave it there and go north across the grassland. The Hurikono stream system passes nearby but does not connect to the lake.
+
+<!-- author-notes -->
+- Distance and road, from the map: about 80 miles northwest of Ponoigari, with no road. The page had 40 miles north, on a road toward Phaerhom.

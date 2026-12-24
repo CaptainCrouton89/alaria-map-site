@@ -14,9 +14,9 @@ The largest forest in Avalon, dominating the southern reaches of the kingdom whe
 
 ### Geography
 
-Promisewood covers over 200 square miles of southern Avalon, a mix of deciduous and evergreen forest that thickens as elevation increases toward the mountains. The northern edges are managed—logging operations, hunting grounds, training camps—while the deep interior remains wild and largely unvisited.
+Promisewood spreads across about 100 miles of southern Avalon from west to east and 60 from north to south, with open ground between its denser stands. It is a mix of deciduous and evergreen forest that thickens as elevation increases toward the mountains. The northern edges are managed for logging and hunting. The deep interior is wild, and outsiders almost never see it. The training camps are hidden there.
 
-The **Pale Run** river flows through the forest's heart, draining toward the systems that eventually reach Chimea. The river valley creates a natural corridor through the woods, but the corridor is controlled; not everyone may use it.
+The **Pale Run** river flows north through the forest's heart from the Widebarrow Mountains and joins the Honor River at Tarolin. The river valley creates a natural corridor through the woods, but the corridor is controlled; not everyone may use it.
 
 ### Restricted Access
 
@@ -31,3 +31,8 @@ Critics suggest other reasons: the training methods might disturb outsiders, or 
 Promisewood's southern reaches approach Chimean territory. The forest doesn't stop at the border; it merges into Chimea's jungle-edge woodlands through a contested zone where neither kingdom maintains clear control. Smugglers sometimes use the forest routes to move goods between Avalon and Chimea without passing through official channels.
 
 The Ecclesiarch presumably knows about this. He hasn't ordered it stopped, which the priests interpret as tacit acceptance—the smuggling must serve some purpose in his visions.
+
+<!-- author-notes -->
+- Size corrected from "over 200 square miles" to the extent of the painted trees.
+- The training camps are in the deep interior, as on the-training-grounds. The page also listed them on the northern edges.
+- The Pale Run flows north to Tarolin on the map. The page used to have it drain toward Chimea.

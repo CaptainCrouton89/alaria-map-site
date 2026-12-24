@@ -2,12 +2,12 @@ id: gristleskulk-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Gristleskulk"
-subtitle: "Medium beast, unaligned"
+subtitle: "Small beast, unaligned"
 defense:
   ac: 13
   acSource: "natural"
-  hp: 52
-  hitDice: "8d8 + 16"
+  hp: 44
+  hitDice: "8d6 + 16"
   speed: { walk: 40 }
 abilities: { str: 13, dex: 16, con: 14, int: 4, wis: 13, cha: 7 }
 skills: { perception: 3, stealth: 5 }
