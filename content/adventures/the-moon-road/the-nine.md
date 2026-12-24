@@ -8,7 +8,6 @@ visits:
   - "3306"
   - manual-mphdxfo1-jx9ha
   - manual-mphdxtwk-r7c9d
-  - manual-mphdxasg-s6po8
   - manual-mphdyb2l-6gfla
   - eykoo-pass
   - race-gillykin

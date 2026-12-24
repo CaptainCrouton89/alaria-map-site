@@ -10,16 +10,13 @@ visits:
   - manual-mphdxasg-s6po8
   - manual-mphdztd7-abkpk
   - manual-mphdwfwf-2xx6w
-  - manual-mphcqwrl-01eaj
   - eykoo-pass
   - halfway-island
   - cold-landing
-  - tovekum
   - race-gillykin
   - person-corin
   - person-vasco
   - person-torven-vorekan
-  - person-helmo
   - person-renzo
   - person-kassander-volso
   - person-matanu
@@ -32,6 +29,7 @@ visits:
   - person-vorra-haldekan
   - person-dorrum-varnekan
   - person-norrun-tessekan
+  - person-korvath-orrekan
   - person-sigvar-dnyhak
 ---
 
@@ -89,8 +87,8 @@ Most of the people from the earlier groups are across the sea by now. Lay out th
 |---|---|---|---|
 | Hedda Correkan, 70, laundress | Knows everybody's business, and remembers it kindly | To be useful to the last | Be carried while somebody younger is limping |
 | Tollum Fennekan, 38, cane-cutter | Can keep walking after everyone else has stopped | To find out what he likes | Hurry a child |
-| Wenna Ostrekan, 26, cook's help | Lies beautifully to people in uniform | To run a kitchen with a door she can close | Apologize |
-| Brannum Kellekan, 51, cooper | Strong, patient, good with a lever | To see his two sons, who went out with the third group | Speak about his wife |
+| Belda Ostrekan, 26, cook's help | Lies beautifully to people in uniform | To run a kitchen with a door she can close | Apologize |
+| Stennum Kellekan, 51, cooper | Strong, patient, good with a lever | To see his two sons, who went out with the third group | Speak about his wife |
 
 A player whose first escapee is still working on the south side, in Kuloo or in Wasoo can meet that person on the way, and may speak for both.
 
@@ -111,12 +109,12 @@ Now the party has until midnight.
 
 | If | Then |
 |---|---|
-| **[[person-vorra-haldekan|Vorra]] forged papers for the coast** | A loading order in Corin's own hand says that the sixty go to the outer mooring tonight, to save the tide. Torven's dock-hands present it. The guards open the main gate, yawning, and one of them holds a lantern for the old people. The party waits in the cane past the first bend. Wenna, or whoever speaks for her, has to answer one question: "Since when does he load at night?" |
-| **There are no papers** | Idra knows eleven gaps in the fence. The largest takes one person at a time and comes out behind the cookhouse. Sixty people need two hours. The guard goes round every half hour, and someone has to keep him busy |
+| **[[person-vorra-haldekan|Vorra]] forged papers for the coast** | A loading order in Corin's own hand says that the sixty go to the outer mooring tonight, to save the tide. Torven's dock-hands present it. The guards open the main gate, yawning, and one of them holds a lantern for the old people. The party waits in the cane past the first bend. Belda, or whoever speaks for her, has to answer one question: "Since when does he load at night?" |
+| **There are no papers** | Idra knows every gap in the fence. The largest takes one person at a time and comes out behind the cookhouse. Sixty people need two hours. The guard goes round every half hour, and someone has to keep him busy |
 | **[[person-norrun-tessekan|Norrun]] has been sending false reports** | Corin believes that the escape is planned for [[manual-mphdxasg-s6po8|Penlang]], and has lent the port-boss there half his guards. Twelve are left. Use the gaps, and leave out the half-hour rounds |
 | **The camps rose on the false news** | See the box below |
 | **The pen is damaged** | There is a second fence, and there are dogs. Two days are not to be had here. The group pays twenty marks to a guard, or one person stays behind to be found, so that the others are not looked for until morning. Ask who |
-| **The pen is closed** | Nobody goes in or out after dusk, and the gaps are nailed up. Brannum can lift the cookhouse wall off its sill with a cart pole and three friends. It makes a noise. The group is chased as far as the river, and one person is hurt |
+| **The pen is closed** | Nobody goes in or out after dusk, and the gaps are nailed up. Stennum can lift the cookhouse wall off its sill with a cart pole and three friends. It makes a noise. The group is chased as far as the river, and one person is hurt |
 
 ```gm
 **After a rising.** The pen was broken open on the night of day 98. Corin and his guards have shut themselves in the stone offices. The dwarves hold the dock, and they have lit the harbor lamps to show that they do. Many have already gone into the forest. Sixty people want to take the Road, and Torven has their names. Others want to stay and hold the port, and they are not fools. The garrison of Slavewatch marches on day 103.
@@ -140,13 +138,17 @@ If the lamps burn, Vasco ties up at midnight, and at half past he sends for his 
 
 **Torven** does not come. He closes the gate for the last time from the outside, which he has never done before, and stands looking at it. Then he sets off along the shore. There are two hundred people in the pen at Penlang.
 
+### Under the floor
+
+Vorra has asked for one thing. Whenever Corin burned a page of his manifests, she wrote it out again from memory and hid it under the floor of the clerks' room. The pages are still there, beside the office where he is eating his supper. It takes one quiet person ten minutes. Nothing on the Road depends on it, so tell the players that. If somebody brings the pages out, they go to the village, and people there will find out which ship took whom.
+
 ### The board
 
 Hedda has thought of something. There is a peg on the board for each of the sixty. The townspeople have moved each other's pegs for twenty years. If somebody asks them, will they do it for sixty more?
 
-They will, if the pen is open or if Bento is their friend. Nobody says that they have agreed to it. On the evening of day 101 Corin stands on his step with an empty pen behind him and an angry captain beside him, and every peg goes over to the right. He looks at the board for a long time. It has never been wrong. He writes that sixty people have died of fever, and he sends nobody after them.
+They will, if the pen is open or if Bento is their friend. Nobody says that they have agreed to it. All through day 101 Corin has the town searched while Vasco shouts at him. At dusk he stands on his step with an empty pen behind him, and every peg goes over to the right. He looks at the board for a long time. It has never been wrong. He writes that sixty people have died of fever, and he sends nobody after them.
 
-If nobody thinks of the board, twelve guards start up the river at noon on day 101. They reach Kuloo that night.
+If nobody thinks of the board, there are sixty pegs on the left that evening. Twelve guards start up the river at first light on day 102. After a rising, leave this scene out. Corin is in no position to count anyone.
 
 ## Leg 2: The trail and Kuloo
 
@@ -159,7 +161,7 @@ They spend day 101 in the reeds. Mikuli, the [[race-gillykin]] with the platform
 It is an hour before dawn, and the last barn on the northern path is full. It was full before half of you had got through the door. Thirty people are standing in the lane with nowhere to go. Down the lane a shutter opens. Someone looks out and sees what there is to see. The shutter closes. Then the door beside it opens, and a woman in a nightshirt says, "Well, don't stand there. Four. I can take four."
 ```
 
-The houses on this lane have no windows facing the path. For years that has been the town's way of not knowing. Tonight it has to know. Doors open one after another. "Three." "Two, if they don't mind the dog." Tolani, who is twenty and has waited a long time for someone to ask her, is running from house to house with a list.
+This lane goes to bed early and keeps its shutters closed. For years that has been the town's way of not knowing. Tonight it has to know. Doors open one after another. "Three." "Two, if they don't mind the dog." Tolani, who is twenty and has waited a long time for someone to ask her, is running from house to house with a list.
 
 Whoever the party left in charge here is the one directing them: Pasik if he was brought out, or else the contact chosen on [evening 8](/adventures/the-moon-road/one-link). If no one was chosen, it is his sister Chimalu. She is against it, and she has already put water on.
 
@@ -176,15 +178,15 @@ Most of the sixty are barefoot. In the middle of Pasik's barn, or on the river b
 
 Nobody here has ever chosen a pair of shoes. Go round the table and ask each player what their escapee is holding. Then ask what is wrong with it.
 
-People trade. Somebody has found a left boot in red leather and is asking everyone, with great courtesy, about the right one. Brannum tries on eleven pairs and goes back to the first. Hedda takes a dancing slipper, puts it inside her shirt, and then takes something sensible. Tollum stands there holding two that fit and doesn't know whether he likes them. Nobody has ever asked. Let him take as long as he needs.
+People trade. Somebody has found a left boot in red leather and is asking everyone, with great courtesy, about the right one. Stennum tries on nine pairs and goes back to the first. Hedda takes a dancing slipper, puts it inside her shirt, and then takes something sensible. Tollum stands there holding two that fit and doesn't know whether he likes them. Nobody has ever asked. Let him take as long as he needs.
 
 The red one turns up. Someone was sitting on it.
 
 ### Two halves
 
-Sixty people on one path can be heard for a mile. They have to go in two halves, a night apart. The sixty settle who goes when, and the players speak for their people. Brannum wants to go first, because of his sons. Emmek must not be the last one out. The party has to divide as well. Ask each player which half each of their characters is walking with.
+Sixty people on one path can be heard for a mile. They have to go in two halves, a night apart. The sixty settle who goes when, and the players speak for their people. Stennum wants to go first, because of his sons. Emmek must not be the last one out. The party has to divide as well. Ask each player which half each of their characters is walking with.
 
-If there was a rising, the garrison comes down the fortress road on the evening of day 103, just as the second half is leaving by the other path. They lie in the ferns and listen to two hundred soldiers go by.
+If there was a rising, the garrison leaves Slavewatch on day 103 and comes down the fortress road. Anyone on the northern path sees its torches in the next valley, a long line of them, going the other way. Anyone on the fortress road, bound for the quarry, has to lie in the ferns while it goes by. Afterward the road ahead is empty.
 
 ## Leg 3: The mountain
 
@@ -198,7 +200,7 @@ Play this for the half that has more of the players in it. Use the row that fits
 | **Open** | The fee is paid, or [[person-kassander-volso|Volso]] has reasons of his own to look away. At the last ford there is nobody. The ashes of the fire from evening 1 have grass in them |
 | **Damaged** | A patrol walks the ridge every two hours. They pay it, or they wait two days among the rocks for cloud, or somebody leads it away and is caught |
 | **Closed, with the tunnel cleared** | They take the fortress road for two nights and a dry stream bed for a third, to the old quarry. Sixty people walk through the mountain [[3306|Slavewatch]] is built on, and past the names of its builders. They come out above the trail to Shlek |
-| **Closed, with the tunnel blocked** | They go in by the quarry all the same, because there is nowhere else. Ten people could clear the rockfall in a night. Sixty people do it in two hours, in a line, passing stones from hand to hand toward the hall. Brannum stands at the front. The Road has a tunnel now |
+| **Closed, with the tunnel blocked** | They go in by the quarry all the same, because there is nowhere else. Ten people could clear the rockfall in a night. Thirty people do it in about three hours, in a line, passing stones from hand to hand toward the hall. Stennum stands at the front. The Road has a tunnel now |
 
 Volso may have been promised a large group on evening 8, in exchange for Pasik. If so, this is the group, and he has forty soldiers at the last ford. The sixty have a right to know that before they start up the path. Someone in the party has to tell them.
 
@@ -237,12 +239,16 @@ Tell the players that this is a good place to ask each escapee: *You thought he 
 The first half arrives on the morning of day 108 and the second on day 109.
 
 - **Open:** the benches in the net-shed are full by breakfast. Nobody asks anybody who they are. Sixty people are given sixty needles. The nets have never been in better order.
-- **Damaged:** the levy is still two people short, and the reeve's men come for it tomorrow. [[person-matanu|Matanu]] says so at the door, before anyone sits down. Twenty marks will buy one more delay. Or the second half stays in the hills for two days. Or somebody goes in place of a person from the village, and she will not ask for that. Someone may offer.
-- **Closed:** soldiers are in the village. [[person-ixchanil|Ixchanil]]'s people meet the canoes two miles upstream and lead everyone into the hills. The boats come round to a beach west of the point after dark on day 109, and there is time to load only twelve. The others wait four days, eat cold food, and go down to the same beach on the night of day 113.
+- **Damaged:** somebody is coming to count. If the levy was never settled, the reeve's men want two more people tomorrow. If the village refused the levy, soldiers from the fortress look in every few days. [[person-matanu|Matanu]] says so at the door, before anyone sits down. Twenty marks will buy a delay. Or the second half stays in the hills for two days. Or somebody goes in place of a person from the village, and she will not ask for that. Someone may offer.
+- **Closed:** there are soldiers in the village, or the village will not have the party back. [[person-ixchanil|Ixchanil]]'s people meet the canoes two miles upstream and lead everyone into the hills. The boats come round to a beach west of the point after dark on day 109, and there is time to load only twelve. The others wait four days, eat cold food, and go down to the same beach on the night of day 113.
+
+If Norrun has been living here and sending his false reports, he has cooked for sixty. He asks each of them about a tall girl who hums, and he fills the bowl before they answer.
 
 **If the group has the names.** When [[person-dorrum-varnekan|Dorrum]] went back to Paktala on evening 1, he spent his last month teaching. Each of the sixty was given five or six names. They haven't told anyone. Here in the shed, with nothing to do but mend, one of them begins to say hers under her breath, and the man beside her goes on with his. It goes all the way down the bench. If some of the sixty have been lost on the way, there are gaps, and everyone keeps silent for as long as each gap would take. Write down how many names are missing.
 
-**If he is alive** at the village, or if he died after others had learned some of the names, Hedda asks what became of the smith. Tell her.
+The twenty-second name is Mattum Orrekan. Whoever has it says it like all the others. His brother [[person-korvath-orrekan|Korvath]] is the speaker at the village, and he does not know that anyone remembers.
+
+**If Dorrum is alive** at the village, or if he died after others had learned some of the names, Hedda asks what became of the smith. Tell her.
 
 ## Leg 5: The boats
 
@@ -266,7 +272,7 @@ They reach [[halfway-island]] before light on day 110. Someone has to stay there
 
 - **If someone stays,** the leg counts as open. Two hours after dark the boats are lying in the cove, waiting. There is a sail to the east, and it goes behind the point. Ask that player to say when it is safe. Everybody waits for the answer. Then let the player do it with a real lamp or a hand: once, twice, three times.
 - **If the party asks Tixamo,** the fisherman, he does it. He is frightened, and he brings his own oil.
-- **If nobody stays,** one of the new cutters comes round the point at midnight. With three boats, one of them turns back to draw it away, and its twelve people land on day 114. With one boat, they throw twenty marks' worth of nets and gear overboard to outrun it, or one person goes over the side with a lantern on a plank. Ask who.
+- **If nobody stays,** one of the new cutters comes round the point at midnight. With three boats, one of them turns back to draw it away, and its passengers land on day 114. With one boat, they throw twenty marks' worth of nets and gear overboard to outrun it, or one person goes over the side with a lantern on a plank. Ask who.
 
 ## The landing
 
@@ -281,9 +287,9 @@ The party lands with the first boats.
 
 **Who meets them.** If [[person-ilva-merrekan|Ilva]] or another second guide led the third group in by about day 104, that guide has walked back alone and is here, and [[person-haldir-sennig|Haldir]] has come too, slowly, on a stick. The guide takes this column, and Haldir takes the people who land on day 114. If the second guide is still on the way to the village, or if nobody was trained, Haldir is here alone. He leads this column, and those who land later have to wait in the hollow.
 
-**The third group.** If nobody was trained, those thirty-one are here too. They have been in the hollow since the end of evening 8, and they have eaten most of the stored food. They join this column. Brannum's sons are among them, or they are waiting at the end of the walk. If he is on this beach and they are too, do not say anything clever. Let the player have it.
+**The third group.** If nobody was trained, those thirty-one are here too. They have been in the hollow since they landed, and they have eaten most of the stored food. They join this column. Stennum's sons are among them, or they are waiting at the end of the walk. If he is on this beach and they are too, do not say anything clever. Let the player have it.
 
-Haldir has something to tell them. For three nights the trees have been going quiet at the wrong times. He doesn't know why. They start on the morning of day 111.
+They start inland on the morning of day 111.
 
 End the evening on [[cold-landing]] with the names. Read out everyone in the last column of the Road sheet, and say where each of them is.
 
@@ -295,7 +301,8 @@ Take this table to [evening 11](/adventures/the-moon-road/the-queen). Subtract a
 |---|---|---|---|---|---|
 | **Three boats** | 36 | 60 | | | |
 | **Three boats, the second half delayed by two or four days** | 30 | 60 | | | |
-| **Three boats, one turned back for the cutter** | 24, or 18 if the second half was delayed | 60 | | | |
+| **Three boats, one turned back for the cutter** | 24 | 60 | | | |
+| **The same, with the second half delayed as well** | 20 | 56 | 60 | | |
 | **Three boats, Wasoo closed** | 12 | 48 | 60 | | |
 | **One boat** | 12 | 24 | 36 | 48 | 60 |
 
@@ -304,7 +311,7 @@ If the first half lost two days on the mountain, it missed the boats of day 109.
 - **In the column on evening 11:** everyone who landed on day 110, the party, the guide, and the third group if it was waiting. They leave on day 111 and come to the edge of Olivar's ground on day 116.
 - **Four days behind:** those who landed on day 114, if there is a second guide to lead them.
 - **At Cold Landing:** everyone else who has landed. They hide in the hollow.
-- **In Wasoo or the hills:** those who have not crossed yet, and [[person-mireth-aurevan|Mireth]].
+- **In Wasoo or the hills:** those who have not crossed yet, and [[person-mireth-aurevan|Mireth]], who comes over with a later landing. The village has asked her to answer for something in person.
 - **On Halfway Island until the night of day 114:** whoever kept the lamp.
 
 ## Changes to the Road sheet
