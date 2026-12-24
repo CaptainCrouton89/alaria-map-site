@@ -9,6 +9,6 @@ zoomLevel: 1
 review:
   aiWritten: true
 ---
-The Norswell Sea separates the continent of [[1|Ve]] from [[manual-pherezi-imnuttut|Pherezi Imnuttut]], the easternmost large island of the [[1346|Northern Isles]]. The crossing is about 800 miles. Fishing towns on the north coast of [[338|Shyona]], such as [[mitoko|Mitoko]], work the southern edge for cod.
+The Norswell Sea separates the continent of [[1|Ve]] from [[manual-pherezi-imnuttut|Pherezi Imnuttut]], the easternmost large island of the [[1346|Northern Isles]]. The crossing from Shyona is about 800 miles. Fishing towns on the north coast of [[338|Shyona]], such as [[mitoko|Mitoko]], work the southern edge for cod.
 
 In winter the spray freezes where it lands. A boat that stays out too long grows heavy with ice and can roll over, so the crews carry mallets and beat it off the rails and rigging. Few of them go far north even in summer, and Shyona has no good chart of the opposite shore.

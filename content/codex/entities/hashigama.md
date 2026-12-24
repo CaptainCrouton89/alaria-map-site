@@ -12,4 +12,4 @@ relations:
 review:
   aiWritten: true
 ---
-Hashigama is a fir forest on the western side of [[338|Shyona]]'s northern peninsula, with the temple town of [[intoji|Intoji]] in the middle of it. The biggest trees beside the road to [[tokuchinoura|Tokuchinoura]] were cut long ago, and young fir and birch have grown up in their place. Timber crews now work in the northern half, where the old trees are.
+The temple town of [[intoji|Intoji]] stands in the middle of Hashigama, a forest of fir and oak on the western side of [[338|Shyona]]'s northern peninsula. The biggest trees beside the road to [[tokuchinoura|Tokuchinoura]] were cut long ago, and young fir and birch have grown up in their place. Timber crews now work in the northern half, where the old trees are.

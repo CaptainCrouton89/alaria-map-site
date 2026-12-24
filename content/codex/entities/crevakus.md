@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Crevakus is the maze of canyons at the center of [[1355|Blizrynthine]], about 90 miles from end to end. The [[1356|Thermarifts]] burn at the bottom. Their heat keeps the snow from settling on some of the flat ground between the canyons, and musk oxen come there to graze on moss.
+Crevakus is the maze of canyons at the center of [[1355|Blizrynthine]], a little over a hundred miles from end to end. The [[1356|Thermarifts]] burn at the bottom. Their heat keeps the snow from settling on some of the flat ground between the canyons, and musk oxen come there to graze on moss.

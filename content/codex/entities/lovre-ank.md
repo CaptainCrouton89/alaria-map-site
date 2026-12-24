@@ -11,4 +11,4 @@ relations:
 review:
   aiWritten: true
 ---
-A long inlet reaches in from the eastern coast of [[manual-pherezi-imnuttut|Pherezi Imnuttut]] and ends beside Lovre Ank, the smallest of the island's three named forests. The hares here have six legs. An [[race-elnir|Elnir]] who lives in the forest made them that way, and they have spread into the hills to the south.
+A long inlet reaches in from the southeastern coast of [[manual-pherezi-imnuttut|Pherezi Imnuttut]] and ends beside Lovre Ank, the smallest of the island's three named forests. The hares here have six legs. An [[race-elnir|Elnir]] who lives in the forest made them that way, and they have spread into the hills to the south.

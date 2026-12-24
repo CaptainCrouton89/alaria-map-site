@@ -12,4 +12,4 @@ relations:
 review:
   aiWritten: true
 ---
-The Bladewood is an oak forest between [[manual-mph50mkv-y70r8|Shimizu]] and [[hamatsubaki|Hamatsubaki]], in southern [[338|Shyona]]. Camellias grow along its edge, and in autumn people from Hamatsubaki spread mats under them and collect the fallen seeds for the town's oil presses.
+Camellias grow along the edge of the Bladewood, an oak forest between [[manual-mph50mkv-y70r8|Shimizu]] and [[hamatsubaki|Hamatsubaki]] in southern [[338|Shyona]]. In autumn people from Hamatsubaki spread mats under the camellias and collect the fallen seeds for the town's oil presses.

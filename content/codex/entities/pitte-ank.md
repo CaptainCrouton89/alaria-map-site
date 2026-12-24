@@ -2,7 +2,7 @@
 id: "manual-mph4o0my-m2907"
 name: "Pitte Ank"
 entityType: wilderness
-blurb: "A spruce forest in the west of Pherezi Imnuttut where caribou shelter from the sea wind."
+blurb: "A spruce forest in the west of Pherezi Imnuttut where an Elnir has grafted willow branches onto the trees."
 coordinates: [466, 97]
 zoomLevel: 4
 relations:
@@ -11,4 +11,4 @@ relations:
 review:
   aiWritten: true
 ---
-Pitte Ank is a spruce forest near the western coast of [[manual-pherezi-imnuttut|Pherezi Imnuttut]], northeast of [[manual-mph4o9xh-c2b0f|Fathre Morn]]. Caribou shelter in it when the wind blows off the [[1371|Bruthweur Sea]], but they keep out of the part where an [[race-elnir|Elnir]] has set the trees in rows.
+Pitte Ank is a spruce forest near the western coast of [[manual-pherezi-imnuttut|Pherezi Imnuttut]], northeast of [[manual-mph4o9xh-c2b0f|Fathre Morn]]. An [[race-elnir|Elnir]] lives in it and has grafted willow branches onto many of the spruces. In autumn their leaves turn yellow among the needles, and a party that sees them is close to the Elnir's home.
