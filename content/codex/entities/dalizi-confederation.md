@@ -27,7 +27,7 @@ The Mwali is the yearly assembly. Every member state sends one delegate, whateve
 
 When two states quarrel, they take the case to the Paramount. She judges it herself or names another ruler to judge in her place. The losing state can appeal to the Mwali, which can overturn the judgment by a two-thirds vote. While there is no Paramount, new cases wait. The Mwali still hears appeals from judgments already given.
 
-The only punishment the Mwali can give is expulsion, which no large state has ever faced. Three states keep armies larger than the treaty allows, and thirty delegates have never agreed to act against them. The Mwali can also change the treaty itself by a two-thirds vote. That is how Dhabisa lost its Elector's seat in the peace that ended the War of Broken Oaths.
+The treaty limits the size of each state's army and forbids armed people from one state to enter another without leave. The only punishment the Mwali can give is expulsion, which no large state has ever faced. Three states keep armies larger than the treaty allows, and thirty delegates have never agreed to act against them. The Mwali can also change the treaty itself by a two-thirds vote. That is how Dhabisa lost its Elector's seat in the peace that ended the War of Broken Oaths.
 
 The Seven Electors choose the Paramount and do nothing else. Chilala, Mpaso, Samani, Misanda Mulu, Kafula and Nikpato each have a permanent seat. When a Paramount dies, the small states draw lots for the seventh. The winning state's delegate to the Mwali casts its vote until a candidate wins four.
 

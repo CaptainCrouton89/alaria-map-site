@@ -57,7 +57,7 @@ Tanekaha lies near the Sea of Sighs. Most of its residents are Faeja who fish in
 
 #### Altimarloch
 
-Altimarloch is the largest village, and the rough track that passes for a road to Gorath ends there. The track runs northwest past Drummond to the border, about eighty miles away. Two streams also cross the border, one past Opeia and the other past Lamares, and join the Torga River in Gorath. The village handles what little lawful contact there is with the outside world. A few traders come, and now and then a traveler looking for something in the jungle. Gorathi officials occasionally deliver notices of the tribute exemption, and they never stay overnight. The Darklings here are more used to outsiders than those anywhere else in Lethos, though they are still wary of them.
+Altimarloch is the largest village, and the rough track that passes for a road to Gorath ends there. The track runs northwest past Drummond to the border, about eighty miles away, and enters the Gorathi city of [[manual-mphav9bl-xgcxh|Arez]] by its south gate. Two streams also cross the border, one past Opeia and the other past Lamares, and join the Torga River in Gorath. The village handles what little lawful contact there is with the outside world. A few traders come, and now and then a traveler looking for something in the jungle. Gorathi officials occasionally deliver notices of the tribute exemption, and they never stay overnight. The Darklings here are more used to outsiders than those anywhere else in Lethos, though they are still wary of them.
 
 #### Mangaone
 

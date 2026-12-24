@@ -36,9 +36,9 @@ Apart from Nylen, the capital, and Roye, the market town for the eastern village
 
 Coastal Villages (Hanssevelde, Gorstraat, Mazits, Hanset, Lavischois, Paperode): Fishing communities. The first three are on the northern shore, and the others are on the west coast. Gorstraat handles most trade with Aal Salma. Hanssevelde is the largest fishing harbor. Mazits sits on a bay at the base of a small peninsula, isolated but picturesque.
 
-Lowland Villages (Biesestraat, Egelplas, Naast, Panottes, Gentbosch, Zalfen, Utsenstraat, Bergwijk): Agricultural communities scattered across the farming country. Most are unremarkable in the best way—quiet, prosperous, boring. Biesestraat, where the farm country meets the sea, is the largest, serving as a local market center for surrounding farmsteads.
+Lowland Villages (Biesestraat, Egelplas, Naast, Panottes, Gentbosch, Zalfen, Utsenstraat, Bergwijk): Agricultural communities scattered across the farming country. Most are unremarkable in the best way—quiet, prosperous, boring. Trolls raid Panottes and Gentbosch, the two nearest the southern hills. Biesestraat, where the farm country meets the sea, is the largest, serving as a local market center for surrounding farmsteads.
 
-Mountain-Fringe Villages (Vaken, Comines, Aulnois, Schonburg): Settlements along the narrow strip where the mountains come down almost to the sea. These are the frontline communities, the ones that see troll raids firsthand. They're more fortified than their lowland cousins—palisades, watch towers, gates that close at dusk. Vaken hosts a permanent Warden garrison. Schonburg has old walls from a previous era, when things were worse.
+Mountain-Fringe Villages (Vaken, Comines, Aulnois, Schonburg): Settlements along the narrow strip where the mountains come down almost to the sea. These are the frontline communities, the ones that see troll raids most often. They're more fortified than their lowland cousins—palisades, watch towers, gates that close at dusk. Vaken hosts a permanent Warden garrison. Schonburg has old walls from a previous era, when things were worse.
 
 ##### The river at Nylen
 
@@ -67,4 +67,4 @@ These two corpses got up near a monument and nobody had bound them, so they fell
 
 Name only the Gray Citadel as a place the smugglers supply. Why Melthrayn still stands is a secret, kept in Melthrayn's author notes.
 
-The river at Nylen has no painted name. Lavischois and Paperode are painted on the west coast, so they are listed with the fishing villages. Nothing else is written about them.
+The river at Nylen has no painted name. Lavischois and Paperode are painted on the west coast, so they are listed with the fishing villages.

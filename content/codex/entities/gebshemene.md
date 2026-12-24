@@ -10,7 +10,7 @@ relations:
 review:
   aiWritten: true
 ---
-Two clans live in Gebshemene, a landing on the [[mpika|Mpika]] about 14 miles above [[1946|Kampaga]]. The Nyonde and the Sagati are bound to insult each other whenever they meet, and neither may take offense. They also dig each other's graves.
+Two clans live in Gebshemene, a landing on the [[mpika|Mpika]] about 18 miles above [[1946|Kampaga]]. The Nyonde and the Sagati are bound to insult each other whenever they meet, and neither may take offense. They also dig each other's graves.
 
 The headman, Mukamira, is a Sagati. Last month a Nyonde woman named Nyirahabi met him at the landing, in front of a full boat, and asked whether his fence was tired, since it had walked so far. Everyone laughed. The fence around his bean field has been moving a little every year, but nobody had dared to say so. The next morning his neighbor asked for the land back.
 

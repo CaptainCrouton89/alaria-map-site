@@ -65,4 +65,4 @@ Tendwa's own mother was hidden here as a girl in 3316. Zaninka knows. Only desce
 
 Strazik wants the terrace, the kiln and a quiet wedding. He would settle for a lifetime lease if it let his wife stay on the land after his death.
 
-The town's pin on the map is mogayale.md, a town page with no text yet.
+The town's own page is mogayale.md.
