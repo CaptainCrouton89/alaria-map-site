@@ -25,7 +25,7 @@ traits:
   - name: "Scar-Bound"
     text: "The scarhalo will not willingly leave the miracle-scar it nests in for as long as the scar still bleeds grace, and holds the nest against rivals while the grace runs."
   - name: "Flyby"
-    text: "The scarhalo doesn't provoke opportunity attacks when it flies out of an enemy's reach. It works the drifts of the current in stoops, taking mothgilds and even ashcensers on the dive."
+    text: "The scarhalo doesn't provoke opportunity attacks when it flies out of an enemy's reach. It dives on mothgilds and even ashcensers that drift close to its scar."
 actions:
   - name: "Multiattack"
     text: "The scarhalo makes one Talon attack and one Searing Mote attack, or two Talon attacks."

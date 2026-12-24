@@ -2,7 +2,7 @@
 id: "event-the-sunless-vigil"
 name: "The Sunless Vigil"
 entityType: event
-blurb: "Five hundred years when the sun's celestial-glass core was corrupted and Koras fought alone to reignite it; the bond between Koras and Bryn deepened after."
+blurb: "The five centuries Koras spent alone restoring the sun's corrupted core, which began the lasting bond between Koras and Bryn."
 tags: ["event", "solar", "cosmology"]
 relations: []
 review:
@@ -23,9 +23,10 @@ When the sun caught again, it was not the same sun. The seam never fully closed.
 
 ### What it left
 
-The Sunless Vigil is why the inversion between Koras and Bryn is permanent. Before the corruption, Koras tended a construct. After it, Koras served a person who had refused to die, and the two of them had spent five hundred years keeping each other alive in the dark. The bond between them dates from the Vigil and no mortal has ever stood close enough to describe it.
+The Sunless Vigil is when Koras became Bryn's caretaker. Before the corruption, Koras tended the sun with the order's usual detachment, as one more star to be kept burning. After it, Koras served a person who had refused to die, and the two of them had spent five hundred years keeping each other alive in the dark. The bond between them dates from the Vigil, and no mortal has ever stood close enough to describe it.
 
 The event also gives the Dawnless their oldest argument. The world survived five hundred years of a sleeping sun, they point out, and rebuilt afterward. If Bryn was allowed to rest once, the suffering was not unbearable, and the sun's eventual stillness need not be the catastrophe the theocracies preach. The sun-tax churches answer that the world nearly died and was saved only because one Starborn refused to stop fighting. Both sides are arguing about the same five hundred years.
 
 <!-- author-notes -->
 Distinct from the Lost Ages "Dark Night" (shadowrift-caused, ~12,000 BSD, era-lost-ages.md) per the cycle-015 user gate — that one is NOT created as an entity and the string "Dark Night" is deliberately kept out of this file and out of person-bryn's body to avoid the mention-scan auto-linking the two. The Sunless Vigil is solar/Starborn, placed in deep prehistory (post-Bryn-Awakening, during the Sarakiel/Xaphkiel celestial war, well before the Lost Ages). No causation edge to era-lost-ages. Undated on purpose. Cause = a Xaphkiel core-strike (canon: plane-stars-suns-and-moons.md:21, race-fallen-angels-xaphkiel). The seam in the core that "never fully closed" is the live GM hook: if it reopens, another Vigil, and the Dawnless would have reason to help it along. No outgoing edge (relations: []); graph presence comes from person-koras's incoming participatedIn.
+- Koras is an elf, so the Vigil falls after the Walk of Elves, 2.5 million years ago. Bryn had long been awake when Koras began tending the sun, and until the Vigil Koras kept the order's neutrality; the page used to say Koras had tended a construct.

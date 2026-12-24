@@ -17,7 +17,7 @@ bannerPosition: "50% 47.2%"
 Bryn is the awakened spirit of the sun. It has never walked or drawn breath and belongs to neither the gods nor the titans. The sun crosses the sky because Bryn wants to move, and Bryn's path shifts toward the people who sing to it. Alaria's seasons depend on that singing, and so does the power of the churches that control who may sing.
 
 ### The awakening
-During the Age of Titans, the sun was a mindless construct. It was the largest of the titan-crafted stars, an immense orb of celestial glass that followed preset paths across the sky like a wound clock. The Starborn Koras tended it, and it had no will of its own.
+During the Age of Titans, the sun was a mindless construct. It was the largest of the titan-crafted stars, an immense orb of celestial glass that followed preset paths across the sky like a wound clock. It had no tender and no will of its own.
 
 When the Ezz Rift flooded Alaria ~12 million years ago, everything with structure gained the potential for spirit. Animals gained emotion. Titans who had never felt anything were overwhelmed and went mad. The sun had no earlier consciousness to be shattered, so the flood woke it instead of breaking it. It gained a spark of spirit, with a will and the capacity to want things. That consciousness is Bryn. It is still only partly awake by mortal standards.
 
@@ -29,7 +29,7 @@ The one desire everyone can see is that Bryn wants to move. The titans' preset p
 Bryn is also lonely. It is the only consciousness of its kind, and in ~12 million years awake it has had only brief moments of contact with the tiny creatures below. It cherishes those who speak to it, and it remembers them.
 
 ### The faithful
-Bryn's cult is small but ancient. Its members are navigators, farmers, and seasonal priests who perform rituals to commune with the sun directly. When they sing, the sun hears them. When the northern monasteries raise their dawn hymns, the sun responds. This is why seasons exist: Bryn's path across the sky shifts toward whichever congregations sing loudest and truest, and the warmth goes with it.
+The worship of Bryn began as a small, scattered cult, and the Order of Bryn is now its church. The faithful are navigators, farmers, and seasonal priests who perform rituals to commune with the sun directly. When they sing, the sun hears them. When the northern monasteries raise their dawn hymns, the sun responds. This is why seasons exist: Bryn's path across the sky shifts toward whichever congregations sing loudest and truest, and the warmth goes with it.
 
 ![A hillside monastery's dawn-choir sings Bryn onto its summer trail at sunrise — the prayer-coalition whose hymns decide where the sun walks.](https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/codex-landing-bryn-rite/banner.webp)
 
@@ -43,7 +43,7 @@ The northern Moonwatchers have borrowed the cult's logic. If hymns can send the 
 
 Because singing steers the sun, whoever organizes the singing controls the harvest. The groups of congregations that do this are called prayer-coalitions. Over time, the ones that held Bryn's path longest became the ones that held political power, and they wrote laws to keep it.
 
-The law of light is the oldest governing principle in a dozen nations. It says that only sanctioned voices may sing to the sun. Unauthorized prayer-coalitions are illegal, and forming one is sometimes a capital crime. Where the law is enforced, a sun-tax follows. This is a tithe on warmth itself, levied against communities in Bryn's path and paid to the ecclesiastical bodies that maintain the approved singing schedule. The theocracies that collect the sun-tax also control the only legal means of moving Bryn, so they can shift the sun away from any community that refuses to pay.
+The law of light came out of the Solar Accord, and a dozen nations now govern by it. It says that only sanctioned voices may sing to the sun. Unauthorized prayer-coalitions are illegal, and forming one is sometimes a capital crime. Where the law is enforced, a sun-tax follows. This is a tithe on warmth itself, levied against communities in Bryn's path and paid to the ecclesiastical bodies that maintain the approved singing schedule. The theocracies that collect the sun-tax also control the only legal means of moving Bryn, so they can shift the sun away from any community that refuses to pay.
 
 ### Sun-wars
 
@@ -66,9 +66,9 @@ A heretical sect called the Dawnless wants Bryn to be allowed to rest. They beli
 The Dawnless point out that Bryn did not choose to wake and never agreed to carry the world's seasons. Every Bryn-priest admits in private that the sun is a person. The Dawnless conclude that a person has the right to stop.
 
 ### Koras and Bryn
-The Starborn Koras still tends the sun's celestial glass core and maintains its brilliant light. Before the awakening Koras was the sun's master. Now Koras serves Bryn as a caretaker, and Bryn decides where the sun goes.
+The Starborn Koras still tends the sun's celestial glass core and maintains its brilliant light. Koras is an elf and first came to the sun when Bryn had been awake for millions of years. For a long time Koras kept it as the Starborn keep any star. Now Koras serves Bryn as a caretaker, and Bryn decides where the sun goes.
 
-That change was settled during the Sunless Vigil. For five hundred years the sun's core was corrupted, and Koras fought alone to reignite it while the world below went dark and cold. The bond between them deepened over those centuries, and Koras knows Bryn better than any other being does. No mortal knows what they say to each other, because no mortal can reach the heart of the sun.
+That change came with the Sunless Vigil. For five hundred years the sun's core was corrupted, and Koras fought alone to reignite it while the world below went dark and cold. The bond between them formed over those centuries, and Koras knows Bryn better than any other being does. No mortal knows what they say to each other, because no mortal can reach the heart of the sun.
 
 <!-- author-notes -->
 - Sunless latitudes: the page used to say Bryn's warmth "has never reached" the far north and south, then described the generations when it did. It now says today's coalitions cannot reach them, matching region-sun-forsaken-north, region-sun-forsaken-south and event-solar-accord.
@@ -76,3 +76,5 @@ That change was settled during the Sunless Vigil. For five hundred years the sun
 - The solar order: "Prayer alone determines where Bryn walks" is now singing. Locked seasons canon has Faesong move Bryn, and daemon prayer is a separate mechanism. "Prayer-coalition" stays as the established name.
 
 - The surviving animals retain their old traits, as in the original and the locked rules for species. The penalty for preaching the Dawnless doctrine comes from plane-time-and-seasons. The original says that Bryn has never walked or breathed and that the sun will exist long after Celestia bloomed.
+- Koras came to the sun long after it woke, because elves are far younger than the Ezz Rift. The page no longer calls Koras the sun's master before the awakening.
+- The cult was small once and is now the Order of Bryn's church. The law of light dates from the Solar Accord, matching event-solar-accord.

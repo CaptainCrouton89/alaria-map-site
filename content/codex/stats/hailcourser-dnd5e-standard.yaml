@@ -16,7 +16,7 @@ damageResistances:
   - "psychic"
 conditionImmunities:
   - "charmed"
-senses: { blindsight: 120, darkvision: 30, passivePerception: 15 }
+senses: { blindsight: 120, passivePerception: 15 }
 languages: ["—"]
 cr: 7
 traits:

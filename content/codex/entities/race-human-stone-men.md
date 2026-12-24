@@ -20,8 +20,11 @@ They herd sheep on perilous cliffs and defend their flocks from mountain lions w
 
 ### The making
 
-Their skin did not harden by living among the rocks, whatever the lowland saying claims. It hardened in a day. The Wurn range sits over a vein of the Earth leyline, the channel that runs up from the Elemental Plane of stone, and once that vein broke its banks. A founding community caught in the surge was flooded with the raw force of the stone-plane, and the force did to their flesh what it does to loose ground: it set. Those who lived came out gray and stone-hard, the change fixed in them and bred true in the children after, and the Stone Men have carried it down every line since. They keep to the high peaks above that same vein and give their prayers to Drevun, whom they hold answerable for the day the mountain came up through their skin.
+Their skin did not harden by living among the rocks, whatever the lowland saying claims. It hardened in a day. The Wurn range sits over a vein of the Earth leyline, the channel that runs up from the Elemental Plane of stone, and once that vein broke its banks. A founding community caught in the surge was flooded with the raw force of the stone-plane, and the force did to their flesh what it does to loose ground: it set. Those who lived came out gray and stone-hard, the change fixed in them and bred true in the children after, and the Stone Men have carried it down every line since. They keep to the high peaks above that same vein and give their prayers to Drevun, whom they hold answerable for the day the mountain came up through their skin. Drevun died about 44,000 years ago, and nothing answers them.
 
 #### Aspects
 - Hard as rock
 - Actions speak louder than words
+
+<!-- author-notes -->
+- Drevun was dead long before the surge (daemon-drevun). The Stone Men pray to him and nothing answers.

@@ -37,7 +37,7 @@ traits:
   - name: "Fire Absorption"
     text: "Whenever the Fornace is subjected to fire damage, it takes no damage and instead regains a number of hit points equal to the fire damage dealt."
   - name: "The Old Foundry Wakes"
-    text: "The Fornace is the will that still runs the dead Vyko forges. While it is active, the cold machinery around it stirs — lesser constructs that have stood spent for an age rise and resume their forgotten tasks within 1 mile, and any construct of the foundry that drops to 0 hit points within 120 feet of the Fornace is restored to 1 hit point at the start of the Fornace's next turn unless the killing damage was fire. Putting the Fornace down for good ends this; the work it has woken winds down over the following season."
+    text: "The Fornace is the will that still runs the dead Vyko forges. While it is active, the cold machinery around it stirs — lesser constructs that have stood spent for an age rise and resume their forgotten tasks within 1 mile, and any construct of the foundry that drops to 0 hit points within 120 feet of the Fornace is restored to 1 hit point at the start of the Fornace's next turn unless the killing damage was fire. Putting the Fornace down for good ends this; the work it has woken winds down over the following weeks."
 actions:
   - name: "Multiattack"
     text: "The Fornace makes two Forge-Iron Slam attacks. It can replace one of them with Issue the Old Orders."
@@ -71,4 +71,4 @@ regionalEffects:
   - name: "Standing Heat"
     text: "The air within 1 mile holds a dry forge-heat that does not disperse, and metal carried through it warms to the touch."
   - name: "The Cant on the Walls"
-    text: "Forge-cant glyphs along the foundry walls within 1 mile light faintly and answer simple maker's commands, as they did when the Vyko worked here. Should the Fornace be destroyed, these regional effects fade over the course of 1d10 days."
+    text: "Forge-cant glyphs along the foundry walls within 1 mile light faintly and answer simple maker's commands, as they did when the Vyko worked here. Should the Fornace be destroyed, these regional effects fade over the following weeks, as the woken constructs wind down."

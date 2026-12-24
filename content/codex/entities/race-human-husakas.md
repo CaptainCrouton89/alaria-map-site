@@ -20,6 +20,10 @@ From childhood, the Husakas consume small amounts of the red dust daily, allowin
 
 The Husakas form close bonds with giant scorpions that serve as both mounts and companions, capable of navigating the treacherous desert terrain and defending against the many dangers that lurk beneath the sands.
 
+The streams and pools of their homeland are cursed. One drink erases every personal memory a person has, though they can still speak and use their skills. The clans drink from a few guarded wells of clean water, and they gather each night to tell one another their memories, so that no memory is held by only one person.
+
+The clans also sell red dust to the Spotted Ones, the people of mixed Husakas and Chule descent who live in the oases of the Spotted Forest. Those with Husakas blood are born needing it, and the blooms do not grow there.
+
 ### The making
 
 The Husakas were not always bound to the dust. The binding traces to one founding generation of harvesters, trapped by a failed migration at the bloom-field where the titan-charge ran richest, who lived on nothing but the red dust through a long dry season. Because the dust carries a real Deoric charge, what happened to them was not poisoning but definition. The charge did not pass through their blood that season so much as settle into it, and the children born afterward came already needing it. That is the breed-true moment the clans still count their generations from. Every Husakas since carries the dependence from birth, opening the same Deoric pathway titan blood has always opened, now written into the line itself rather than taken fresh each lifetime.
@@ -27,3 +31,6 @@ The Husakas were not always bound to the dust. The binding traces to one foundin
 #### Aspects
 - The red dust flows through my veins
 - Always moving, never settling
+
+<!-- author-notes -->
+- The memory-erasing streams come from husakas, and the dust trade with the Spotted Ones from spotted-forest.

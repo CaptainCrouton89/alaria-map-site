@@ -19,7 +19,7 @@ The Fornace is the central engine of a Vyko foundry, a huge construct that held 
 
 ### What the Vyko built it to be
 
-The Celestial Forges hang from the undersides of the astral islands. The Vyko, or astral elves, hammered out stars there. Whether they finished the work or gave it up, they left the forges behind. A working foundry of that age ran on a hundred machines, and the Fornace was the one that ran the rest. It banks the heat the others draw on and sets the order of the line. It speaks through the machinery in the forge-cant, the command language of the foundry. That is how it wakes the stokers and sends the haulers down the rails. Sentries take their orders to guard a threshold in the same cant.
+The Celestial Forges hang from the undersides of the astral islands. Most ride far too high for a ship, and the foundries salvage crews have entered are on the few islands that dip into the low currents. The Vyko, or astral elves, hammered out stars there. Whether they finished the work or gave it up, they left the forges behind. A working foundry of that age ran on a hundred machines, and the Fornace was the one that ran the rest. It banks the heat the others draw on and sets the order of the line. It speaks through the machinery in the forge-cant, the command language of the foundry. That is how it wakes the stokers and sends the haulers down the rails. Sentries take their orders to guard a threshold in the same cant.
 
 When the smiths walked out, most of the constructs on the floor wound down and stopped, because they were waiting for an order. The Fornace was built to give orders, so it kept giving them.
 
@@ -37,7 +37,7 @@ A foundry that wakes produces unspent star-iron and finished castings of a craft
 
 The Fornace is also losing ground inside its own walls. A Drossbloom, a failed casting that corrodes nearby worked metal, has begun eating the machinery in the lower bays. To the Fornace this is a fault on the line to be cleared, and it will throw its woken servitors at the corruption without ever grasping that the corruption is winning. The work of generations of Vyko smiths left a haunting called a Forgewraith. It drifts across the floor repeating their movements and still follows the orders of the Fornace as best it can. Every order is a step in making a star.
 
-No one alive holds the forge-cant authority to tell the Fornace to stand down. The Vyko smiths who held it are an age gone. A maker's mark or a counter-sign that still carries their authority would give its owner control of a foundry. A written record might do as well. A Slagward, one of the sentries posted in the deeper halls, may still be guarding such a record. Several people have died looking for one.
+No one alive holds the forge-cant authority to tell the Fornace to stand down. The Vyko smiths who held it are an age gone, and the Vyko living north of Gorath have forgotten the craft and its commands. A maker's mark or a counter-sign that still carries their authority would give its owner control of a foundry. A written record might do as well. A Slagward, one of the sentries posted in the deeper halls, may still be guarding such a record. Several people have died looking for one.
 
 ### Hooks
 
@@ -66,8 +66,11 @@ DEDUP / what it is NOT (author-notes only): distinct from Slagward (a single sen
 
 NAMING-HEAD: NON-COMPOUND legendary name per the plan (A1 coins a single word / "The ___", no productive head). "Fornace" (archaic/Latinate for furnace, fornax — the star-forge constellation echo). Grep-0 across content/codex/entities/ and 0 name-field hits corpus-wide. Not a banned head; not a compound.
 
-STATBLOCK: fornace-dnd5e-standard.yaml, CR 16, PB +5. Full legendary kit: legendary actions (Detect, Slam, Stoke a Servitor, Vent Heat) with legendaryCount 3, lair actions (Molten Seam, The Line Resumes, Bellows-Blast) with lairIntro, regional effects (The Glow Returns, Standing Heat, The Cant on the Walls; fade 1d10 days folded into the last). All mods/saves/skills/HP-vs-hitDice/PP computed by hand: STR 26 (+8), CON 24 (+7), WIS 16 (+3); saves str 13/con 12/wis 8 (mod+PB5); perception 8, PP 18; HP 284 vs 21d12+147 (avg 283.5, flat 147 = conMod7·21). Breath DC 20 = 8+5+CON7. statlint --strict: ok, 0 warnings.
+STATBLOCK: fornace-dnd5e-standard.yaml, CR 16, PB +5. Full legendary kit: legendary actions (Detect, Slam, Stoke a Servitor, Vent Heat) with legendaryCount 3, lair actions (Molten Seam, The Line Resumes, Bellows-Blast) with lairIntro, regional effects (The Glow Returns, Standing Heat, The Cant on the Walls; fade over the following weeks, folded into the last). All mods/saves/skills/HP-vs-hitDice/PP computed by hand: STR 26 (+8), CON 24 (+7), WIS 16 (+3); saves str 13/con 12/wis 8 (mod+PB5); perception 8, PP 18; HP 284 vs 21d12+147 (avg 283.5, flat 147 = conMod7·21). Breath DC 20 = 8+5+CON7. statlint --strict: ok, 0 warnings.
 
 PROSE PASS (facts changed): "the Vyko are gone" now reads "the smiths are gone", because race-elf-vyko is a living, playable people north of Gorath; only the smiths who held the forge-cant authority are lost. "Every construct wound down except this one" now reads "most of the constructs", because creature-cogdrudge and creature-slagward (and this page's own Cogdrudge example) have constructs that never stopped.
 
 The Fornace speaks through the machinery (fornace-dnd5e-standard). The Drossbloom corrodes nearby worked metal (creature-drossbloom). The last hook leaves the approach to the door open: creature-slagward says a sentry can ignore a visitor who does not try to cross the threshold.
+- Woken constructs and the regional effects all wind down over weeks, in the text and the statblock.
+- The living Vyko hold none of the forge-cant authority. Only a mark, counter-sign or record from the smiths would work.
+- The foundries people reach are on the few islands low enough for ships (plane-celestial-forges).

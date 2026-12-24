@@ -21,7 +21,7 @@ traits:
   - name: "Run to Ground"
     text: "The saltharrier has advantage on attack rolls against any creature that is prone or restrained, including prey that has foundered in the salt-crust."
   - name: "Sure-Crusted"
-    text: "The saltharrier ignores the brittle salt-crust of the Wastes as difficult terrain and does not break through it where heavier creatures founder. It moves across crust that swallows its prey without slowing or leaving a track."
+    text: "The saltharrier ignores the brittle salt-crust of the Al G'hesh flats as difficult terrain and does not break through it where heavier creatures founder. It moves across crust that swallows its prey without slowing or leaving a track."
 actions:
   - name: "Multiattack"
     text: "The saltharrier makes two attacks: one with its bite and one with its claw."

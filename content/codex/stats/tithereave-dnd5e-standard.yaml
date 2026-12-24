@@ -25,7 +25,7 @@ languages: ["telepathy 60 ft."]
 cr: 5
 traits:
   - name: "Invisible Drift"
-    text: "The Tithereave is invisible while it has neither skimmed nor attacked since the end of its last turn. It rides the prayer-currents unseen, a slack in the air where an offering should have passed."
+    text: "The Tithereave is invisible while it has neither skimmed nor attacked since the end of its last turn. It rides the prayer-currents unseen, a slack in the air where an offering should have passed. It can enter the Material Plane by following a prayer back down to the creature that spoke it."
   - name: "Skim the Tithe"
     text: "When a creature within 60 feet casts a spell, expends a spell slot, prays to a daemon, or invokes a daemon's boon, the Tithereave can use its reaction to skim the life-tithe owed upward by that working. The spell or prayer still functions on the Material side, but any daemon or power it would have fed receives nothing, and the Tithereave regains 9 (2d8) hit points. Nothing on the casting side reveals that the tithe was taken."
   - name: "True Name on the Current"

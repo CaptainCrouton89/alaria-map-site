@@ -70,3 +70,4 @@ VOICE: no boldface, straight quotes, definitional opening (a quiet mind is invis
 ROLE/STAT: brute (heavy charge-and-ram, high HP, big melee DPR, extra psychic on a beaconing target; Beacon Frenzy reaction-rush toward a caster). CR 7. Numbers by hand: PB+3; attacks +7 = 3+str4(19); Slam prone DC 15 = 8+3+str4; HP 136 = 16×5.5+48, flat 48 = con3×16; saves str+7/con+6; perception+5 = wis2+3; passive 15 = 10+5; blindsight-keyed-to-loud explained in Drawn to the Loud. Statlint --strict clean.
 
 The original gives two hunting grounds. The sky-trade is not confined to the Astral Sea (plane-the-skies). Prayers travel by the Psywinds to Celestia, which lies to the side of the stack (plane-celestia). The last hook describes the strength of the signal without extending the range in hailcourser-dnd5e-standard.
+- The statblock no longer has darkvision, because the Hailcourser has no eyes and cannot find a quiet mind.

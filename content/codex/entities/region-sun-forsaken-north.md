@@ -12,7 +12,7 @@ review:
   archetype: ai-ok
   action: keep
 ---
-The Sun-Forsaken North is the latitude beyond which Bryn never comes. No prayer-coalition has ever held Bryn's path this far from the equatorial belt for long enough to matter; the singing required would exhaust any congregation before the warmth arrived. The cold here is structural, not seasonal.
+The Sun-Forsaken North is the far northern country that Bryn no longer warms. None of today's prayer-coalitions can draw Bryn's path this far from the equatorial belt, because the singing required would exhaust any congregation before the warmth arrived. The cold lasts all year.
 
 ### A history of warmth
 
@@ -32,3 +32,4 @@ The ruins themselves attract a particular kind of desperate interest. The record
 No coordinates assigned — this is a conceptual/world-spanning region representing the entire permanently-cold far north, not a specific mapped area. No within edge added: no single existing entity serves as a sensible geographic parent for a world-spanning polar concept. Clueanda (id: 388) covers the frozen northwestern crown and could nominally overlap, but the sun-forsaken north extends beyond any one continent.
 
 Sun elves and the Vykus may have a role in the sun-ward history of this region; that thread is explicitly open — do not specify.
+- The opening used to say Bryn never comes here and was never held here for long. It is now limited to today's coalitions, because the page's own history has warm windows of a generation or two.
