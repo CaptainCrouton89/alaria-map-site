@@ -2,12 +2,12 @@
 id: "manual-mpha799m-qhikl"
 name: "Trickle Creek"
 entityType: water
-blurb: ""
+blurb: "A creek west of Glorin that dries up in the Wastes of Dezolos."
 coordinates: [191, 170]
 zoomLevel: 5
 relations:
   - { rel: spatial, kind: within, target: "9000" }
+review:
+  aiWritten: true
 ---
-
-<!-- author-notes -->
-- Painted outside Glorin's border, so it belongs to the Middle Sea Lands. It used to be set within Glorin.
+Trickle Creek rises in the hills northwest of [[574|Gamgara]] and runs south into the [[883|Wastes of Dezolos]], where no water lasts longer than a day. It dries up there, long before the coast. The empty bed goes on south to the Middle Sea. A full waterskin is also dry by the next day, so only a rider on a fast horse should try to follow it.
