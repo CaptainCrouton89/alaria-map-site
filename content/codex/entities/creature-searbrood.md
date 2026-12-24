@@ -2,7 +2,7 @@
 id: "creature-searbrood"
 name: "Searbrood"
 entityType: creature
-blurb: "A colony vermin of the radiation seams that boils off the rock in a defending sheet, mobbing anything that breaches the warmth they hold."
+blurb: "Finger-long colony vermin that live in the warm radiation seams of the slab's underside and swarm anything that disturbs their heat."
 tags: ["creature", "slab-underside", "wastes", "fire", "swarm", "vermin", "minor"]
 weight: minor
 atmosphere: dangerous
@@ -15,24 +15,28 @@ review:
   aiWritten: false
   action: keep
 ---
-A searbrood is a seam-bound colony vermin that boils off the warm rock in a defending sheet to pin anything that breaches its heat. The finger-long vermin pack their whole life into the cracks where the seam-heat leaks, and they treat any crossing body as a thing to be driven back off that warmth. The brood does not hunt you. It evicts you.
+Searbrood are finger-long vermin that live in colonies on the underside of the slab, packed into the cracks where heat leaks out of the rock. When anything disturbs a colony's crack, its soldiers pour out in a sheet and swarm the intruder. They want it driven away from the heat, and they have no interest in hunting it.
 
 ### What the warmth is worth
-The radiation seams are the only steady heat on a stretch of underside otherwise lit and cooked only by the burning rivers running their courses far overhead. A seam that vents reliable warmth is a fortune to small life, and the searbrood is what holds one. A colony seals itself into the crack, grazes the same mineral crust the crustgnaw rasps, and breeds a soldier caste — larger, harder vermin whose only work is to boil out and mob whatever opens the seam to the cold. They are not only defending young. They are defending a temperature, and they will spend the colony to keep it.
+The cracks are called radiation seams, and they give the only steady heat on their stretch of the underside. The other source of heat and light is the burning rivers, which run far overhead. A seam that vents reliably can keep a great deal of small life alive, so a searbrood colony that finds one seals itself inside and defends it.
+
+The colony feeds on the same mineral crust that the crustgnaw rasps off the rock. It also breeds a caste of soldiers, which are larger and harder than the rest. Their only work is to boil out and mob whatever opens the seam to the cold. They are protecting the heat as much as the young, and the colony will sacrifice itself to keep the seam warm.
 
 ### How the mobbing goes
-A searbrood does not bite to kill. It bites to hold. The brood swarms up a leg in a clinging, gnawing mat that grows heavier by the second, weighing the limb down until a creature that meant to step over a seam finds it cannot lift its foot to step away — and a thing pinned at a seam-mouth in the dark is a thing other, larger residents have time to reach. That is the soldier's whole trade: it does not finish the kill, it fixes you in place at the worst possible address on the underside.
+Searbrood bite to hold on. The soldiers swarm up a leg in a gnawing mat that gets heavier by the second, until a creature that meant to step over the seam can't lift its foot to step away. The larger animals that live around the seam then have time to reach it in the dark. Most of the danger comes from being stuck there when they arrive.
 
-### Where it sits in the web
-The searbrood grazes the crust alongside the crustgnaw and competes with it for the warm rind near a seam. It is prey, in turn, for the things that work those seams: a thrallcyst will bore into a brood-vermin as readily as anything else and steer the whole infested curl toward a hotter crack, and a vaulthulk's slow reach sweeps a held fissure clean when its grazing passes over it. Its defense is built for the underside's small predators, not for a party — which is exactly why a party that treats a colony as a monster to be cleared, rather than a wall to be skirted, bleeds for the mistake.
+### Neighbors and predators
+Searbrood compete with crustgnaws for the warm crust near a seam. The parasite called the thrallcyst will bore into a searbrood as readily as any other host, then steer the infested animal toward a hotter crack. The vaulthulk, a hill-sized grazer that creeps along the underside, sweeps whole colonies out of their cracks as it feeds.
+
+Mobbing works well against the small predators of the underside, and a party of adventurers is a much bigger intruder than it is suited to stop. The colony will still fight them for the seam. A party that tries to clear it out will take injuries it could have avoided by going around.
 
 ### Hooks
 
-*The seam that won't reopen.* A salvage line runs through a warm seam-crossing that has gone shut — a searbrood colony has sealed it, and every convoy now bleeds an hour and a few people peeling the brood off boots and faces before it can cross. The factory of it is the problem: burn the brood out and the seam cools, and a cold seam is a seam the next colony does not bother to hold, so the crossing stays open but stops being warm, and the small life the route quietly depended on goes with it.
+*The seam that won't reopen.* A salvage route runs through a warm seam-crossing that a searbrood colony has sealed. Every convoy now loses an hour and a few people peeling the vermin off boots and faces before it can cross. Burning the colony out would open the crossing, but the seam would cool, and no new colony will bother to hold a cold seam. The small life that lived on its warmth would go too, and the route has quietly depended on it.
 
-*The blastspore in the brood's seam.* A crew reports a warm seam held by an unusually fat, untroubled searbrood — and a blastspore fungus rooted into the same crack, fruiting hard. The two are not at war. The brood grazes the fungus's base and the fungus's spores drive off the larger things the brood cannot, and a party that walks in expecting only vermin walks into a choking spore-cloud with the brood already on their legs.
+*The blastspore in the brood's seam.* A crew reports a warm seam held by an unusually fat, untroubled searbrood colony. A blastspore, a fungus that fires pods of choking spores, has rooted in the same crack and is fruiting hard. The searbrood graze around its base, and its spores drive off the larger animals they can't handle themselves. A party that comes expecting only vermin will walk into a spore cloud with the searbrood already on their legs.
 
-*The warmth that moved.* A seam a caravan had used as a safe warm halt for years has suddenly gone hostile, the brood swarming travelers who never troubled it before. The seam did not change. A vaulthulk a mile off let go and fell, the warm pocket it sheltered went cold, and every searbrood colony for a stretch has crowded onto the few seams left — this one now defended by three broods' worth of soldiers instead of one.
+*The warmth that moved.* A caravan has used one seam as a safe, warm halt for years. Now the searbrood there swarm travelers they never troubled before, although nothing about the seam itself has changed. A vaulthulk a mile off let go of the rock and fell, and the warm pocket it sheltered went cold. Every searbrood colony for some distance has crowded onto the few seams left, and three broods' worth of soldiers now defend this one.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
